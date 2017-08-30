@@ -4,8 +4,8 @@ sr: "0.232.163"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/527"
 title: "Internationales Übereinkommen vom 2. Dezember 1961 zum Schutz von Pflanzenzüchtungen, revidiert in Genf am 10. November 1972, 23. Oktober 1978 und 19. März 1991"
 lang: "de"
-version: "2014-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20140924/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-527-20140924-de-pdf-a.pdf"
+version: "2017-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20170831/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-527-20170831-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 5. Oktober 20071
 Schweizerische Ratifikationsurkunde hinterlegt am 1. August 2008
 In Kraft getreten für die Schweiz am 1. September 2008
 
-(Stand am 24. September 2014)
+(Stand am 31. August 2017)
 
 Kapitel I: Begriffsbestimmungen
 Art. 1
@@ -51,6 +51,9 @@ v)
 
 Züchterrecht: das in diesem Übereinkommen vorgesehene Recht des Züchters;
 
+vi) Sorte: eine pflanzliche Gesamtheit innerhalb eines einzigen botanischen Taxons der untersten bekannten Rangstufe, die, unabhängig davon, ob sie voll
+den Voraussetzungen für die Erteilung eines Züchterrechts entspricht,
+
 AS 2008 3909; BBl 2004 4155
 1
 Art. 1 Abs. 1 des BB vom 5. Okt. 2007 (AS 2008 3897)
@@ -67,13 +70,17 @@ SR 0.232.162
 
 Gewerblicher Rechtsschutz
 
-vi) Sorte: eine pflanzliche Gesamtheit innerhalb eines einzigen botanischen Taxons der untersten bekannten Rangstufe, die, unabhängig davon, ob sie voll
-den Voraussetzungen für die Erteilung eines Züchterrechts entspricht,
-– durch die sich aus einem bestimmten Genotyp oder einer bestimmten
+–
+
+durch die sich aus einem bestimmten Genotyp oder einer bestimmten
 Kombination von Genotypen ergebende Ausprägung der Merkmale definiert werden kann,
-– zumindest durch die Ausprägung eines der erwähnten Merkmale von
+zumindest durch die Ausprägung eines der erwähnten Merkmale von
 jeder anderen pflanzlichen Gesamtheit unterschieden werden kann und
-– in Anbetracht ihrer Eignung, unverändert vermehrt zu werden, als Einheit angesehen werden kann;
+in Anbetracht ihrer Eignung, unverändert vermehrt zu werden, als Einheit angesehen werden kann;
+
+–
+–
+
 vii) Vertragspartei: ein Vertragsstaat dieses Übereinkommens oder eine zwischenstaatliche Organisation, die eine Vertragsorganisation dieses Übereinkommens ist;
 viii) Hoheitsgebiet, im Zusammenhang mit einer Vertragspartei: wenn diese ein
 Staat ist, das Hoheitsgebiet dieses Staates, und wenn diese eine zwischenstaatliche Organisation ist, das Hoheitsgebiet, in dem der diese zwischenstaatliche Organisation gründende Vertrag Anwendung findet;
@@ -112,19 +119,18 @@ auf alle Pflanzengattungen und -arten.
 
 (2) Neue Verbandsmitglieder: Jede Vertragspartei, die nicht durch die Akte von
 1961/1972 oder die Akte von 1978 gebunden ist, wendet dieses Übereinkommen an
+i)
 
 2
-
-Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
-
-0.232.163
-
-i)
 
 von dem Zeitpunkt an, in dem sie durch dieses Übereinkommen gebunden
 wird, auf mindestens 15 Pflanzengattungen oder -arten und
 
+Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
+
 ii)
+
+0.232.163
 
 spätestens vom Ende einer Frist von zehn Jahren nach diesem Zeitpunkt an
 auf alle Pflanzengattungen und -arten.
@@ -170,18 +176,16 @@ Neuheit
 (1) Kriterien: Die Sorte wird als neu angesehen, wenn am Tag der Einreichung des
 Antrags auf Erteilung eines Züchterrechts Vermehrungsmaterial oder Erntegut der
 Sorte
-3
-
-0.232.163
-
-Gewerblicher Rechtsschutz
-
 i)
 
 im Hoheitsgebiet der Vertragspartei, in der der Antrag eingereicht worden
 ist, nicht früher als ein Jahr und
+3
 
+0.232.163
 ii)
+
+Gewerblicher Rechtsschutz
 
 im Hoheitsgebiet einer anderen Vertragspartei als der, in der der Antrag eingereicht worden ist, nicht früher als vier Jahre oder im Fall von Bäumen und
 Reben nicht früher als sechs Jahre
@@ -640,9 +644,6 @@ x)
 Allgemein fasst er alle Beschlüsse für ein erfolgreiches Wirken des Verbandes.
 
 (6) Abstimmungen:
-
-12
-
 a)
 
 Jedes Verbandsmitglied, das ein Staat ist, hat im Rat eine Stimme.
@@ -653,11 +654,13 @@ Jedes Verbandsmitglied, das eine zwischenstaatliche Organisation ist, kann
 in Angelegenheiten, für die es zuständig ist, die Stimmrechte seiner Mitgliedstaaten, die Verbandsmitglieder sind, ausüben. Eine solche zwischenstaatliche Organisation kann die Stimmrechte ihrer Mitgliedstaaten nicht
 ausüben, wenn ihre Mitgliedstaaten ihr jeweiliges Stimmrecht selbst ausüben, und umgekehrt.
 
+(7) Mehrheiten: Ein Beschluss des Rates bedarf der einfachen Mehrheit der abgegebenen Stimmen; jedoch bedarf ein Beschluss des Rates nach Absatz 5 Nummer ii,
+12
+
 Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
 
 0.232.163
 
-(7) Mehrheiten: Ein Beschluss des Rates bedarf der einfachen Mehrheit der abgegebenen Stimmen; jedoch bedarf ein Beschluss des Rates nach Absatz 5 Nummer ii,
 vi oder vii, Artikel 28 Absatz 3, Artikel 29 Absatz 5 Buchstabe b oder Artikel 38
 Absatz 1 einer Dreiviertelmehrheit der abgegebenen Stimmen. Enthaltungen gelten
 nicht als Stimmabgabe.
@@ -708,13 +711,14 @@ b)
 
 Die Zahl der Beitragseinheiten wird in ganzen Zahlen oder Bruchteilen hiervon ausgedrückt; dabei darf ein Bruchteil nicht kleiner als ein Fünftel sein.
 
+(3) Beiträge, Anteil jedes Verbandsmitglieds:
+
 13
 
 0.232.163
 
 Gewerblicher Rechtsschutz
 
-(3) Beiträge, Anteil jedes Verbandsmitglieds:
 a)
 
 Für jedes Verbandsmitglied, das zum Zeitpunkt, zu dem es durch dieses
@@ -863,18 +867,17 @@ Generalsekretär hinterlegt.
 (3) Stellungnahme des Rates: Jeder Staat, der dem Verband nicht angehört, sowie
 jede zwischenstaatliche Organisation ersuchen vor Hinterlegung ihrer Beitrittsurkunde den Rat um Stellungnahme, ob ihre Rechtsvorschriften mit diesem Übereinkommen vereinbar sind. Ist der Beschluss über die Stellungnahme positiv, so
 kann die Beitrittsurkunde hinterlegt werden.
-
-16
-
-Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
-
 Art. 35
-
-0.232.163
 
 Vorbehalte
 
 (1) Grundsatz: Vorbehaltlich des Absatzes 2 sind Vorbehalte zu diesem Übereinkommen nicht zulässig.
+16
+
+Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
+
+0.232.163
+
 (2) Möglichkeit einer Ausnahme:
 a)
 
@@ -933,17 +936,16 @@ Inkrafttreten; Unmöglichkeit, einer früheren Akte beizutreten
 
 (1) Erstmaliges Inkrafttreten: Dieses Übereinkommen tritt einen Monat nach dem
 Zeitpunkt in Kraft, in dem fünf Staaten ihre Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde hinterlegt haben, wobei mindestens drei der genannten
-
+Urkunden von Vertragsstaaten der Akte von 1961/1972 oder der Akte von 1978
+hinterlegt sein müssen.
+(2) Weiteres Inkrafttreten: Jeder Staat, auf den Absatz 1 nicht zutrifft, oder jede
+zwischenstaatliche Organisation werden durch dieses Übereinkommen einen Monat
 17
 
 0.232.163
 
 Gewerblicher Rechtsschutz
 
-Urkunden von Vertragsstaaten der Akte von 1961/1972 oder der Akte von 1978
-hinterlegt sein müssen.
-(2) Weiteres Inkrafttreten: Jeder Staat, auf den Absatz 1 nicht zutrifft, oder jede
-zwischenstaatliche Organisation werden durch dieses Übereinkommen einen Monat
 nach dem Zeitpunkt gebunden, in dem sie ihre Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde hinterlegt haben.
 (3) Unmöglichkeit, der Akte von 1978 beizutreten: Nach dem Inkrafttreten dieses
 Übereinkommens nach Absatz 1 kann keine Urkunde über den Beitritt zur Akte von
@@ -981,18 +983,18 @@ Aufrechterhaltung wohlerworbener Rechte
 Dieses Übereinkommen schränkt keine Züchterrechte ein, die auf Grund des Rechtes
 der Vertragsparteien oder einer früheren Akte oder infolge anderer Übereinkünfte
 zwischen Verbandsmitgliedern als dieses Übereinkommen erworben worden sind.
+Art. 41
+
+Urschrift und amtliche Wortlaute des Übereinkommens
+
+(1) Urschrift: Dieses Übereinkommen wird in einer Urschrift in deutscher, englischer und französischer Sprache unterzeichnet; bei Unstimmigkeiten zwischen den
 
 18
 
 Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
 
-Art. 41
-
 0.232.163
 
-Urschrift und amtliche Wortlaute des Übereinkommens
-
-(1) Urschrift: Dieses Übereinkommen wird in einer Urschrift in deutscher, englischer und französischer Sprache unterzeichnet; bei Unstimmigkeiten zwischen den
 verschiedenen Wortlauten ist der französische Wortlaut massgebend. Die Urschrift
 wird beim Generalsekretär hinterlegt.
 (2) Amtliche Wortlaute: Der Generalsekretär stellt nach Konsultierung der Regierungen der beteiligten Staaten und der beteiligten zwischenstaatlichen Organisationen amtliche Wortlaute in arabischer, italienischer, japanischer, niederländischer
@@ -1015,7 +1017,7 @@ Staat und jeder anderen zwischenstaatlichen Organisation auf deren Ersuchen begl
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich am 24. September 20145
+Geltungsbereich am 31. August 20175
 Vertragsstaaten
 
 Ratifikation
@@ -1031,7 +1033,7 @@ Australien
 Belarus
 Bulgarien
 Costa Rica
-Dänemarka
+Dänemark a
 Deutschland
 Dominikanische Republik
 Estland
@@ -1044,6 +1046,8 @@ Island
 Israel
 Japan
 Jordanien
+Kanada
+Kenia
 Kirgisistan
 Korea (Süd-)
 Kroatien
@@ -1052,17 +1056,14 @@ Litauen
 Marokko
 Mazedonien
 Moldau
-Niederlandeb
+Montenegro
+Niederlande b
 Oman
 Österreich
 Panama
 Peru
 Polen
 Rumänien
-Russland
-Schweden
-Schweiz
-Serbien
 
 15. September 2005 B
 
@@ -1099,6 +1100,10 @@ Serbien
 1996
 24. November 1998 B
 24. September 2004 B
+19. Juni
+2016
+11. April
+2016 B
 26. Mai
 2000 B
 7. Dezember 2001 B
@@ -1111,6 +1116,8 @@ Serbien
 4. April
 2011 B
 28. September 1998 B
+24. August
+2015 B
 14. Oktober
 1996
 22. Oktober
@@ -1125,12 +1132,6 @@ Serbien
 2003 B
 16. Februar
 2001 B
-24. März
-1998 B
-18. Dezember 1997
-1. August
-2008
-5. Dezember 2012 B
 
 10. Juli
 2014
@@ -1166,6 +1167,10 @@ Serbien
 24. Dezember 1998
 24. Oktober
 2004
+19. Juli
+2016
+11. Mai
+2016
 26. Juni
 2000
 7. Januar
@@ -1180,6 +1185,7 @@ Serbien
 2011
 28. Oktober
 1998
+24. September 2015
 24. April
 1998
 22. November 2009
@@ -1192,21 +1198,16 @@ Serbien
 2003
 16. März
 2001
-24. April
-1998
-24. April
-1998
-1. September 2008
-5. Januar
-2013
 
 5
 
 20
 
-2005
+AS 2008 3909, 2011 1923, 2014 3279 und 2017 4849.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
-AS 2008 3909, 2011 1923 und 2014 3279. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2005
 
 Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
 
@@ -1219,10 +1220,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Russland
+Schweden
+Schweiz
+Serbien
 Singapur
 Slowakei
 Slowenien
 Spanien
+Tansania
 Tschechische Republik
 Tunesien
 Türkei
@@ -1233,6 +1239,12 @@ Vereinigte Staaten*
 Vereinigtes Königreich
 Vietnam
 
+24. März
+1998 B
+18. Dezember 1997
+1. August
+2008
+5. Dezember 2012 B
 30. Juni
 2004 B
 12. Mai
@@ -1241,6 +1253,8 @@ Vietnam
 1999 B
 18. Juni
 2007
+22. Oktober
+2015 B
 24. Oktober
 2002 B
 31. Juli
@@ -1256,6 +1270,13 @@ Vietnam
 3. Dezember 1998
 24. November 2006 B
 
+24. April
+1998
+24. April
+1998
+1. September 2008
+5. Januar
+2013
 30. Juli
 2004
 12. Juni
@@ -1264,6 +1285,7 @@ Vietnam
 1999
 18. Juli
 2007
+22. November 2015
 24. November 2002
 31. August
 2003
@@ -1279,18 +1301,13 @@ Vietnam
 1999
 24. Dezember 2006
 
-*
-
-a
-b
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite des Internationalen Verbands zum
 Schutz von Pflanzenzüchtungen: www.upov.int/index_en.html eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Übereinkommen gilt nicht für die Färöer und Grönland.
-Für das Königreich in Europa.
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Das Übereinkommen gilt nicht für die Färöer und Grönland.
+b Für das Königreich in Europa.
 
 21
 

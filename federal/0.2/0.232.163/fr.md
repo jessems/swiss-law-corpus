@@ -4,8 +4,8 @@ sr: "0.232.163"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/527"
 title: "Convention internationale du 2 décembre 1961 pour la protection des obtentions végétales, révisée à Genève les 10 novembre 1972, 23 octobre 1978 et 19 mars 1991"
 lang: "fr"
-version: "2014-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20140924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-527-20140924-fr-pdf-a.pdf"
+version: "2017-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20170831/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-527-20170831-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,12 +21,14 @@ Approuvée par l’Assemblée fédérale le 5 octobre 20071
 Instrument de ratification déposé par la Suisse le 1er août 2008
 Entrée en vigueur pour la Suisse le 1er septembre 2008
 
-(Etat le 24
+(Etat le 31
 
-septembre 2014)
+août 2017)
 
-Chapitre premier
+Chapitre I
+
 Définitions
+
 Art. 1
 
 Définitions
@@ -58,6 +60,7 @@ plus bas connu qui, qu’il réponde ou non pleinement aux conditions pour
 l’octroi d’un droit d’obtenteur, peut être:
 – défini par l’expression des caractères résultant d’un certain génotype ou
 d’une certaine combinaison de génotypes,
+
 RO 2008 3909; FF 2004 3929
 1
 Art. 1 al. 1 de l’AF du 5 oct. 2007 (RO 2008 3897)
@@ -83,20 +86,19 @@ conforme;
 
 –
 
-vii) on entend par «Partie contractante» un Etat, ou une organisation intergouvernementale, partie à la présente Convention;
+vii) on entend par «Partie contractante» un État, ou une organisation intergouvernementale, partie à la présente Convention;
 viii) on entend par «territoire», en relation avec une Partie contractante, lorsque
-celle-ci est un Etat, le territoire de cet Etat et, lorsque celle-ci est une organisation intergouvernementale, le territoire sur lequel s’applique le traité constitutif de cette organisation intergouvernementale;
+celle-ci est un État, le territoire de cet État et, lorsque celle-ci est une organisation intergouvernementale, le territoire sur lequel s’applique le traité constitutif de cette organisation intergouvernementale;
 ix) on entend par «service» le service visé à l’art. 30.1)ii);
 x)
 
 on entend par «Union» l’Union internationale pour la protection des obtentions végétales fondée par l’Acte de 1961 et mentionnée dans l’Acte de
 1972, dans l’Acte de 1978 et dans la présente Convention;
 
-xi) on entend par «membre de l’Union» un Etat partie à l’Acte de 1961/1972 ou
+xi) on entend par «membre de l’Union» un État partie à l’Acte de 1961/1972 ou
 à l’Acte de 1978, ou une Partie contractante.
 
-Chapitre II
-Obligations générales des parties contractantes
+Chapitre II Obligations générales des parties contractantes
 Art. 2
 
 Obligation fondamentale des Parties contractantes
@@ -106,7 +108,7 @@ Art. 3
 
 Genres et espèces devant être protégés
 
-(1) Etats déjà membres de l’Union: Chaque Partie contractante qui est liée par
+(1) États déjà membres de l’Union: Chaque Partie contractante qui est liée par
 l’Acte de 1961/1972 ou par l’Acte de 1978 applique les dispositions de la présente
 Convention,
 i)
@@ -152,12 +154,11 @@ accordent ou accorderont par la suite à ses nationaux, le tout sans préjudice 
 droits prévus par la présente Convention et sous réserve de l’accomplissement par
 lesdits nationaux et lesdites personnes physiques ou morales des conditions et formalités imposées aux nationaux de ladite autre Partie contractante.
 (2) «Nationaux»: Aux fins du paragraphe précédent on entend par «nationaux»,
-lorsque la Partie contractante est un Etat, les nationaux de cet Etat et, lorsque la
+lorsque la Partie contractante est un État, les nationaux de cet État et, lorsque la
 Partie contractante est une organisation intergouvernementale, les nationaux de l’un
-quelconque de ses Etats membres.
+quelconque de ses États membres.
 
-Chapitre III
-Conditions de l’octroi d’un droit d’obtenteur
+Chapitre III Conditions de l’octroi d’un droit d’obtenteur
 Art. 5
 
 Conditions de la protection
@@ -171,7 +172,7 @@ ii)
 
 distincte;
 
-iii) homogène; et
+iii) homogène, et
 iv) stable.
 (2) Autres conditions: L’octroi du droit d’obtenteur ne peut dépendre de conditions
 supplémentaires ou différentes de celles mentionnées ci-dessus, sous réserve que la
@@ -193,16 +194,16 @@ i)
 sur le territoire de la Partie contractante auprès de laquelle la demande a été
 déposée, depuis plus d’un an et
 
-3
-
-0.232.163
 ii)
-
-Propriété industrielle
 
 sur un territoire autre que celui de la Partie contractante auprès de laquelle la
 demande a été déposée, depuis plus de quatre ans ou, dans le cas des arbres
 et de la vigne, depuis plus de six ans.
+3
+
+0.232.163
+
+Propriété industrielle
 
 (2) Variétés de création récente: Lorsqu’une Partie contractante applique la présente Convention à un genre végétal auquel ou une espèce végétale à laquelle il
 n’appliquait pas précédemment la présente Convention ou un Acte antérieur, elle
@@ -210,9 +211,9 @@ peut considérer qu’une variété de création récente existant à la date de
 la vente ou la remise à des tiers décrite dans ledit paragraphe a eu lieu avant les
 délais définis dans ledit paragraphe.
 (3) «Territoires» dans certains cas: Aux fins du par. 1), les Parties contractantes qui
-sont des Etats membres d’une seule et même organisation intergouvernementale
+sont des États membres d’une seule et même organisation intergouvernementale
 peuvent, lorsque les règles de cette organisation le requièrent, agir conjointement
-pour assimiler les actes accomplis sur les territoires des Etats membres de cette
+pour assimiler les actes accomplis sur les territoires des États membres de cette
 organisation à des actes accomplis sur leur propre territoire; elles notifient, le cas
 échéant, cette assimilation au Secrétaire général.
 Art. 7
@@ -240,14 +241,7 @@ La variété est réputée stable si ses caractères pertinents restent inchang�
 de ses reproductions ou multiplications successives, ou, en cas de cycle particulier
 de reproductions ou de multiplications, à la fin de chaque cycle.
 
-4
-
-Protection des obtentions végétales. Conv. internationale révisée en 1991
-
-0.232.163
-
-Chapitre IV
-Demande d’octroi du droit d’obtenteur
+Chapitre IV Demande d’octroi du droit d’obtenteur
 Art. 10
 
 Dépôt de demandes
@@ -256,11 +250,18 @@ Dépôt de demandes
 droit d’obtenteur.
 (2) Date des demandes subséquentes: L’obtenteur peut demander l’octroi d’un droit
 d’obtenteur auprès des services des autres Parties contractantes sans attendre qu’un
+
+4
+
+Protection des obtentions végétales. Conv. internationale révisée en 1991
+
+0.232.163
+
 droit d’obtenteur lui ait été délivré par le service de la Partie contractante qui a reçu
 la première demande.
 (3) Indépendance de la protection: Aucune Partie contractante ne peut refuser
 d’octroyer un droit d’obtenteur ou limiter sa durée au motif que la protection n’a pas
-été demandée pour la même variété, a été refusée ou est expirée dans un autre Etat
+été demandée pour la même variété, a été refusée ou est expirée dans un autre État
 ou une autre organisation intergouvernementale.
 Art. 11
 
@@ -268,10 +269,9 @@ Droit de priorité
 
 (1) Le droit; sa durée: L’obtenteur qui a régulièrement fait le dépôt d’une demande
 de protection d’une variété auprès de l’une des Parties contractantes («première
-demande») jouit, pour effectuer le dépôt d’une demande d’octroi d’un droit d’obtenteur pour la même variété auprès du service d’une autre Partie contractante
-(«demande subséquente»), d’un droit de priorité pendant un délai de 12 mois. Ce
-délai est compté à partir de la date du dépôt de la première demande. Le jour du
-dépôt n’est pas compris dans ce délai.
+demande») jouit, pour effectuer le dépôt d’une demande d’octroi d’un droit d’obtenteur pour la même variété auprès du service d’une autre Partie contractante («demande subséquente»), d’un droit de priorité pendant un délai de 12 mois. Ce délai
+est compté à partir de la date du dépôt de la première demande. Le jour du dépôt
+n’est pas compris dans ce délai.
 (2) Revendication du droit: Pour bénéficier du droit de priorité, l’obtenteur doit,
 dans la demande subséquente, revendiquer la priorité de la première demande. Le
 service auprès duquel la demande subséquente a été déposée peut exiger du demandeur qu’il fournisse, dans un délai qui ne peut être inférieur à trois mois à compter
@@ -284,18 +284,12 @@ retirée, d’un délai approprié à compter du rejet ou du retrait pour fourni
 de la Partie contractante auprès duquel il a déposé la demande subséquente, tout
 renseignement, document ou matériel requis par les lois de cette Partie contractante
 en vue de l’examen prévu à l’art. 12.
-(4) Evénements survenant durant le délai de priorité: Les événements survenant
+(4) Événements survenant durant le délai de priorité: Les événements survenant
 dans le délai fixé au par. 1), tels que le dépôt d’une autre demande, ou la publication
 ou l’utilisation de la variété qui fait l’objet de la première demande, ne constituent
 pas un motif de rejet de la demande subséquente. Ces événements ne peuvent pas
 non plus faire naître de droit de tiers.
-
-5
-
-0.232.163
 Art. 12
-
-Propriété industrielle
 
 Examen de la demande
 
@@ -305,7 +299,13 @@ la variété en culture ou effectuer les autres essais nécessaires, faire effec
 en culture ou les autres essais nécessaires, ou prendre en compte les résultats des
 essais en culture ou d’autres essais déjà effectués. En vue de cet examen, le service
 peut exiger de l’obtenteur tout renseignement, document ou matériel nécessaire.
+
+5
+
+0.232.163
 Art. 13
+
+Propriété industrielle
 
 Protection provisoire
 
@@ -318,11 +318,10 @@ qui, après l’octroi du droit, requièrent l’autorisation de l’obtenteur c
 aux dispositions de l’art. 14. Une Partie contractante peut prévoir que lesdites mesures ne prendront effet qu’à l’égard des personnes auxquelles l’obtenteur aura
 notifié le dépôt de la demande.
 
-Chapitre V
-Les droits de l’obtenteur
+Chapitre V Les droits de l’obtenteur
 Art. 14
 
-Etendue du droit d’obtenteur
+Étendue du droit d’obtenteur
 
 (1) Actes à l’égard du matériel de reproduction ou de multiplication:
 a)
@@ -347,13 +346,6 @@ l’autorisation de l’obtenteur est requise pour les actes mentionnés aux poi
 du par. 1)a) accomplis à l’égard du produit de la récolte, y compris des plantes
 entières et des parties de plantes, obtenu par utilisation non autorisée de matériel de
 reproduction ou de multiplication de la variété protégée, à moins que l’obtenteur ait
-
-6
-
-Protection des obtentions végétales. Conv. internationale révisée en 1991
-
-0.232.163
-
 raisonnablement pu exercer son droit en relation avec ledit matériel de reproduction
 ou de multiplication.
 (3) Actes à l’égard de certains produits: Chaque Partie contractante peut prévoir
@@ -363,6 +355,13 @@ fabriqués directement à partir d’un produit de récolte de la variété prot
 par les dispositions du par. 2) par utilisation non autorisée dudit produit de récolte, à
 moins que l’obtenteur ait raisonnablement pu exercer son droit en relation avec ledit
 produit de récolte.
+
+6
+
+Protection des obtentions végétales. Conv. internationale révisée en 1991
+
+0.232.163
+
 (4) Actes supplémentaires éventuels: Chaque Partie contractante peut prévoir que,
 sous réserve des art. 15 et 16, l’autorisation de l’obtenteur est également requise
 pour des actes autres que ceux mentionnés aux points i) à vii) du par. 1)a).
@@ -383,8 +382,7 @@ Aux fins du sous-al. a)i), une variété est réputée essentiellement dérivée
 d’une autre variété («variété initiale») si
 i) elle est principalement dérivée de la variété initiale, ou d’une variété
 qui est elle-même principalement dérivée de la variété initiale, tout en
-conservant les expressions des caractères essentiels qui résultent du
-génotype ou de la combinaison de génotypes de la variété initiale,
+conservant les expressions des caractères essentiels qui résultent du génotype ou de la combinaison de génotypes de la variété initiale,
 ii) elle se distingue nettement de la variété initiale et,
 iii) sauf en ce qui concerne les différences résultant de la dérivation, elle
 est conforme à la variété initiale dans l’expression des caractères essentiels qui résultent du génotype ou de la combinaison de génotypes de la
@@ -393,8 +391,7 @@ variété initiale.
 c)
 
 Les variétés essentiellement dérivées peuvent être obtenues, par exemple,
-par sélection d’un mutant naturel ou induit ou d’un variant somaclonal,
-sélection d’un individu variant parmi les plantes de la variété initiale, rétrocroisements ou transformation par génie génétique.
+par sélection d’un mutant naturel ou induit ou d’un variant somaclonal, sélection d’un individu variant parmi les plantes de la variété initiale, rétrocroisements ou transformation par génie génétique.
 
 Art. 15
 
@@ -407,13 +404,7 @@ aux actes accomplis dans un cadre privé à des fins non commerciales;
 
 ii)
 
-aux actes accomplis à titre expérimental; et
-
-7
-
-0.232.163
-
-Propriété industrielle
+aux actes accomplis à titre expérimental, et
 
 iii) aux actes accomplis aux fins de la création de nouvelles variétés ainsi que, à
 moins que les dispositions de l’art. 14.5) ne soient applicables, aux actes
@@ -425,18 +416,24 @@ variété afin de permettre aux agriculteurs d’utiliser à des fins de reprodu
 multiplication, sur leur propre exploitation, le produit de la récolte qu’ils ont obtenu
 par la mise en culture, sur leur propre exploitation, de la variété protégée ou d’une
 variété visée à l’art. 14.5)a)i) ou ii).
+
+7
+
+0.232.163
 Art. 16
 
-Epuisement du droit d’obtenteur
+Propriété industrielle
 
-(1) Epuisement du droit: Le droit d’obtenteur ne s’étend pas aux actes concernant
+Épuisement du droit d’obtenteur
+
+(1) Épuisement du droit: Le droit d’obtenteur ne s’étend pas aux actes concernant
 du matériel de sa variété ou d’une variété visée à l’art. 14.5) qui a été vendu ou
 commercialisé d’une autre manière sur le territoire de la Partie contractante concernée par l’obtenteur ou avec son consentement, ou du matériel dérivé dudit matériel,
 à moins que ces actes
 i)
 
 impliquent une nouvelle reproduction ou multiplication de la variété en
-cause; ou
+cause, ou
 
 ii)
 
@@ -459,9 +456,9 @@ plantes, et
 
 iii) tout produit fabriqué directement à partir du produit de la récolte.
 (3) «Territoires» dans certains cas: Aux fins du par. 1), les Parties contractantes qui
-sont des Etats membres d’une seule et même organisation intergouvernementale
+sont des États membres d’une seule et même organisation intergouvernementale
 peuvent, lorsque les règles de cette organisation le requièrent, agir conjointement
-pour assimiler les actes accomplis sur les territoires des Etats membres de cette
+pour assimiler les actes accomplis sur les territoires des États membres de cette
 organisation à des actes accomplis sur leur propre territoire; elles notifient, le cas
 échéant, cette assimilation au Secrétaire général.
 Art. 17
@@ -471,13 +468,6 @@ Limitation de l’exercice du droit d’obtenteur
 (1) Intérêt public: Sauf disposition expresse prévue dans la présente Convention,
 aucune Partie contractante ne peut limiter le libre exercice d’un droit d’obtenteur
 autrement que pour des raisons d’intérêt public.
-
-8
-
-Protection des obtentions végétales. Conv. internationale révisée en 1991
-
-0.232.163
-
 (2) Rémunération équitable: Lorsqu’une telle limitation a pour effet de permettre à
 un tiers d’accomplir l’un quelconque des actes pour lesquels l’autorisation de
 l’obtenteur est requise, la Partie contractante intéressée doit prendre toutes mesures
@@ -488,7 +478,14 @@ Réglementation économique
 
 Le droit d’obtenteur est indépendant des mesures adoptées par une Partie contractante en vue de réglementer sur son territoire la production, le contrôle et la commercialisation du matériel des variétés, ou l’importation et l’exportation de ce matériel. En tout état de cause, ces mesures ne devront pas porter atteinte à l’application
 des dispositions de la présente Convention.
+
+8
+
+Protection des obtentions végétales. Conv. internationale révisée en 1991
+
 Art. 19
+
+0.232.163
 
 Durée du droit d’obtenteur
 
@@ -497,8 +494,7 @@ Durée du droit d’obtenteur
 date d’octroi du droit d’obtenteur. Pour les arbres et la vigne, cette durée ne peut être
 inférieure à 25 années, à compter de cette date.
 
-Chapitre VI
-Dénomination de la variété
+Chapitre VI Dénomination de la variété
 Art. 20
 
 Dénomination de la variété
@@ -528,12 +524,6 @@ d’une espèce voisine.
 par l’obtenteur auprès du service. S’il est avéré que cette dénomination ne répond
 pas aux exigences du par. 2), le service refuse de l’enregistrer et exige que l’obtenteur propose, dans un délai prescrit, une autre dénomination. La dénomination est
 enregistrée par celui-ci en même temps qu’est octroyé le droit d’obtenteur.
-9
-
-0.232.163
-
-Propriété industrielle
-
 (4) Droits antérieurs des tiers: Il n’est pas porté atteinte aux droits antérieurs des
 tiers. Si, en vertu d’un droit antérieur, l’utilisation de la dénomination d’une variété
 est interdite à une personne qui, conformément aux dispositions du par. 7), est
@@ -545,6 +535,12 @@ tenu d’enregistrer la dénomination ainsi proposée, à moins qu’il ne const
 ce cas, il exige que l’obtenteur propose une autre dénomination.
 (6) Information mutuelle des services des Parties contractantes: Le service d’une
 Partie contractante doit assurer la communication aux services des autres Parties
+9
+
+0.232.163
+
+Propriété industrielle
+
 contractantes des informations relatives aux dénominations variétales, notamment de
 la proposition, de l’enregistrement et de la radiation de dénominations. Tout service
 peut transmettre ses observations éventuelles sur l’enregistrement d’une dénomination au service qui a communiqué cette dénomination.
@@ -558,8 +554,7 @@ fabrique ou de commerce, un nom commercial ou une indication similaire, à la
 dénomination variétale enregistrée. Si une telle indication est ainsi associée, la
 dénomination doit néanmoins être facilement reconnaissable.
 
-Chapitre VII
-Nullité et déchéance du droit d’obtenteur
+Chapitre VII Nullité et déchéance du droit d’obtenteur
 Art. 21
 
 Nullité du droit d’obtenteur
@@ -576,16 +571,10 @@ ii)
 que, lorsque l’octroi du droit d’obtenteur a été essentiellement fondé sur les
 renseignements et documents fournis par l’obtenteur, les conditions fixées
 aux art. 8 et 9 n’étaient pas effectivement remplies lors de l’octroi du droit
-d’obtenteur; ou
+d’obtenteur, ou
 
 iii) que le droit d’obtenteur a été octroyé à une personne qui n’y avait pas droit,
 à moins qu’il ne soit transféré à la personne qui y a droit.
-10
-
-Protection des obtentions végétales. Conv. internationale révisée en 1991
-
-0.232.163
-
 (2) Exclusion de tout autre motif: Aucun droit d’obtenteur ne peut être annulé pour
 d’autres motifs que ceux mentionnés au par. 1).
 Art. 22
@@ -593,11 +582,12 @@ Art. 22
 Déchéance de l’obtenteur
 
 (1) Motifs de déchéance:
+
+10
+
 a)
 
-Chaque Partie contractante peut déchoir l’obtenteur du droit qu’elle lui a
-octroyé s’il est avéré que les conditions fixées aux art. 8 et 9 ne sont plus
-effectivement remplies.
+Chaque Partie contractante peut déchoir l’obtenteur du droit qu’elle lui a octroyé s’il est avéré que les conditions fixées aux art. 8 et 9 ne sont plus effectivement remplies.
 
 b)
 
@@ -605,15 +595,20 @@ En outre, chaque Partie contractante peut déchoir l’obtenteur du droit qu’e
 lui a octroyé si, dans un délai prescrit et après mise en demeure:
 i) l’obtenteur ne présente pas au service les renseignements, documents
 ou matériel jugés nécessaires au contrôle du maintien de la variété,
-ii) l’obtenteur n’a pas acquitté les taxes dues, le cas échéant, pour le maintien en vigueur de son droit, ou
+
+Protection des obtentions végétales. Conv. internationale révisée en 1991
+
+0.232.163
+
+ii)
+
+l’obtenteur n’a pas acquitté les taxes dues, le cas échéant, pour le maintien en vigueur de son droit, ou
 iii) l’obtenteur ne propose pas, en cas de radiation de la dénomination de la
 variété après l’octroi du droit, une autre dénomination qui convienne.
-
 (2) Exclusion de tout autre motif: Aucun obtenteur ne peut être déchu de son droit
 pour d’autres motifs que ceux mentionnés au par. 1).
 
-Chapitre VIII
-L’union
+Chapitre VIII L’union
 Art. 23
 
 Membres
@@ -633,13 +628,7 @@ Art. 25
 Organes
 
 Les organes permanents de l’Union sont le Conseil et le Bureau de l’Union.
-
-11
-
-0.232.163
 Art. 26
-
-Propriété industrielle
 
 Le Conseil
 
@@ -653,9 +642,16 @@ du Président est de trois ans.
 session ordinaire une fois par an. En outre, le Président peut réunir le Conseil à son
 initiative; il doit le réunir dans un délai de trois mois quand un tiers au moins des
 membres de l’Union en a fait la demande.
-(4) Observateurs: Les Etats non membres de l’Union peuvent être invités aux
-réunions du Conseil à titre d’observateurs. A ces réunions peuvent également être
+(4) Observateurs: Les États non membres de l’Union peuvent être invités aux
+réunions du Conseil à titre d’observateurs. À ces réunions peuvent également être
 invités d’autres observateurs, ainsi que des experts.
+
+11
+
+0.232.163
+
+Propriété industrielle
+
 (5) Missions du Conseil: Les missions du Conseil sont les suivantes:
 i)
 
@@ -677,7 +673,7 @@ vii) examiner et approuver le budget de l’Union et fixer la contribution de
 chaque membre de l’Union;
 viii) examiner et approuver les comptes présentés par le Secrétaire général;
 ix) fixer la date et le lieu des conférences prévues par l’art. 38, et prendre les
-mesures nécessaires à leur préparation; et
+mesures nécessaires à leur préparation, et
 x)
 
 d’une manière générale, prendre toutes décisions en vue du bon fonctionnement de l’Union.
@@ -685,20 +681,14 @@ d’une manière générale, prendre toutes décisions en vue du bon fonctionnem
 (6) Nombre de voix:
 a)
 
-12
-
-Chaque membre de l’Union qui est un Etat dispose d’une voix au Conseil.
-
-Protection des obtentions végétales. Conv. internationale révisée en 1991
+Chaque membre de l’Union qui est un État dispose d’une voix au Conseil.
 
 b)
 
-0.232.163
-
 Toute Partie contractante qui est une organisation intergouvernementale
 peut, sur des questions de sa compétence, exercer les droits de vote de ses
-Etats membres qui sont membres de l’Union. Une telle organisation intergouvernementale ne peut exercer les droits de vote de ses Etats membres si
-ses Etats membres exercent leur droit de vote, et vice versa.
+États membres qui sont membres de l’Union. Une telle organisation intergouvernementale ne peut exercer les droits de vote de ses États membres si
+ses États membres exercent leur droit de vote, et vice versa.
 
 (7) Majorités: Toute décision du Conseil est prise à la majorité simple des suffrages
 exprimés; toutefois, toute décision du Conseil en vertu des par. 5)ii), vi) et vii) et en
@@ -714,7 +704,13 @@ l’approbation du Conseil et en assure l’exécution. Il lui présente des rap
 gestion et sur les activités et la situation financière de l’Union.
 (3) Personnel: Sous réserve des dispositions de l’art. 26.5)iii), les conditions de
 nomination et d’emploi des membres du personnel nécessaire au bon fonctionnement du Bureau de l’Union sont fixées par le règlement administratif et financier.
+12
+
+Protection des obtentions végétales. Conv. internationale révisée en 1991
+
 Art. 28
+
+0.232.163
 
 Langues
 
@@ -729,7 +725,7 @@ Finances
 (1) Recettes: Les dépenses de l’Union sont couvertes
 i)
 
-par les contributions annuelles des Etats membres de l’Union;
+par les contributions annuelles des États membres de l’Union;
 
 ii)
 
@@ -739,8 +735,8 @@ iii) par des recettes diverses.
 (2) Contributions: unités:
 a)
 
-La part de chaque Etat membre de l’Union dans le montant total des contributions annuelles est déterminée par référence au montant total des dépenses
-à couvrir à l’aide des contributions des Etats membres de l’Union et au
+La part de chaque État membre de l’Union dans le montant total des contributions annuelles est déterminée par référence au montant total des dépenses
+à couvrir à l’aide des contributions des États membres de l’Union et au
 nombre d’unités de contribution qui lui est applicable aux termes du par. 3).
 Ladite part est calculée conformément au par. 4).
 
@@ -748,29 +744,23 @@ b)
 
 Le nombre des unités de contribution est exprimé en nombres entiers ou en
 fractions d’unité, aucune fraction ne pouvant être inférieure à un cinquième.
-13
-
-0.232.163
-
-Propriété industrielle
 
 (3) Contributions: part de chaque membre:
 a)
 
 Le nombre d’unités de contribution applicable à tout membre de l’Union qui
 est partie à l’Acte de 1961/1972 ou à l’Acte de 1978 à la date à laquelle il
-devient lié par la présente Convention est le même que celui qui lui était
-applicable immédiatement avant ladite date.
+devient lié par la présente Convention est le même que celui qui lui était applicable immédiatement avant ladite date.
 
 b)
 
-Tout Etat membre de l’Union indique au moment de son accession à
+Tout État membre de l’Union indique au moment de son accession à
 l’Union, dans une déclaration adressée au Secrétaire général, le nombre
 d’unités de contribution qui lui est applicable.
 
 c)
 
-Tout Etat membre de l’Union peut, à tout moment, indiquer, dans une déclaration adressée au Secrétaire général, un nombre d’unités de contribution
+Tout État membre de l’Union peut, à tout moment, indiquer, dans une déclaration adressée au Secrétaire général, un nombre d’unités de contribution
 différent de celui qui lui est applicable en vertu des al. a) ou b) ci-dessus. Si
 elle est faite pendant les six premiers mois d’une année civile, cette déclaration prend effet au début de l’année civile suivante; dans le cas contraire,
 elle prend effet au début de la deuxième année civile qui suit l’année au
@@ -781,45 +771,42 @@ a)
 
 Pour chaque exercice budgétaire, le montant d’une unité de contribution est
 égal au montant total des dépenses à couvrir pendant cet exercice à l’aide
-des contributions des Etats membres de l’Union divisé par le nombre total
-d’unités applicable à ces Etats membres.
+des contributions des États membres de l’Union divisé par le nombre total
+d’unités applicable à ces États membres.
 
+13
+
+0.232.163
 b)
 
-Le montant de la contribution de chaque Etat membre de l’Union est égal au
-montant d’une unité de contribution multiplié par le nombre d’unités applicable à cet Etat membre.
+Propriété industrielle
+
+Le montant de la contribution de chaque État membre de l’Union est égal au
+montant d’une unité de contribution multiplié par le nombre d’unités applicable à cet État membre.
 
 (5) Arriérés de contributions:
 a)
 
-Un Etat membre de l’Union en retard dans le paiement de ses contributions
+Un État membre de l’Union en retard dans le paiement de ses contributions
 ne peut – sous réserve des dispositions de l’al. b) – exercer son droit de vote
 au Conseil si le montant de son arriéré est égal ou supérieur à celui de la
 contribution dont il est redevable pour la dernière année complète écoulée.
-La suspension du droit de vote ne libère pas cet Etat membre de ses obligations et ne le prive pas des autres droits découlant de la présente Convention.
+La suspension du droit de vote ne libère pas cet État membre de ses obligations et ne le prive pas des autres droits découlant de la présente Convention.
 
 b)
 
-Le Conseil peut autoriser ledit Etat membre de l’Union à conserver
-l’exercice de son droit de vote aussi longtemps qu’il estime que le retard
-résulte de circonstances exceptionnelles et inévitables.
+Le Conseil peut autoriser ledit État membre de l’Union à conserver
+l’exercice de son droit de vote aussi longtemps qu’il estime que le retard résulte de circonstances exceptionnelles et inévitables.
 
 (6) Vérification des comptes: La vérification des comptes de l’Union est assurée,
-selon les modalités prévues dans le règlement administratif et financier, par un Etat
-membre de l’Union. Cet Etat membre est, avec son consentement, désigné par le
+selon les modalités prévues dans le règlement administratif et financier, par un État
+membre de l’Union. Cet État membre est, avec son consentement, désigné par le
 Conseil.
 (7) Contributions des organisations intergouvernementales: Toute Partie contractante qui est une organisation intergouvernementale est exemptée du paiement de
 contributions. Si, néanmoins, elle décide de payer des contributions, les dispositions
 des par. 1) à 4) seront applicables par analogie.
 
-14
-
-Protection des obtentions végétales. Conv. internationale révisée en 1991
-
-0.232.163
-
-Chapitre IX
-Application de la convention; autres accords
+Chapitre IX Application de la convention; autres accords
 Art. 30
 
 Application de la Convention
@@ -839,21 +826,28 @@ iii) assure l’information du public par la publication périodique de renseign
 – les dénominations proposées et approuvées.
 (2) Conformité de la législation: Il est entendu qu’au moment du dépôt de son
 instrument de ratification, d’acceptation, d’approbation ou d’adhésion, chaque
-Etat ou organisation intergouvernementale doit être en mesure, conformément à sa
+État ou organisation intergouvernementale doit être en mesure, conformément à sa
 législation, de donner effet aux dispositions de la présente Convention.
+
+14
+
+Protection des obtentions végétales. Conv. internationale révisée en 1991
+
 Art. 31
 
-Relations entre les Parties contractantes et les Etats
-liés par des Actes antérieurs
+0.232.163
 
-(1) Relations entre Etats liés par la présente Convention: Seule la présente Convention s’applique entre les Etats membres de l’Union qui sont liés à la fois par la
+Relations entre les Parties contractantes et les États liés par
+des Actes antérieurs
+
+(1) Relations entre États liés par la présente Convention: Seule la présente Convention s’applique entre les États membres de l’Union qui sont liés à la fois par la
 présente Convention et par un Acte antérieur de la Convention.
-(2) Possibilité de relations avec des Etats non liés par la présente Convention: Tout
-Etat membre de l’Union non lié par la présente Convention peut déclarer, par une
+(2) Possibilité de relations avec des États non liés par la présente Convention: Tout
+État membre de l’Union non lié par la présente Convention peut déclarer, par une
 notification adressée au Secrétaire général, qu’il appliquera le dernier Acte de la
 Convention par lequel il est lié dans ses relations avec tout membre de l’Union lié
 par la présente Convention seulement. Dès l’expiration d’un délai d’un mois à
-compter de la date de cette notification et jusqu’à ce que l’Etat membre de l’Union
+compter de la date de cette notification et jusqu’à ce que l’État membre de l’Union
 qui a fait la déclaration devienne lié par la présente Convention, ledit membre de
 l’Union applique le dernier Acte par lequel il est lié dans ses relations avec chacun
 des membres de l’Union liés par la présente Convention seulement, tandis que celuici applique la présente Convention dans ses relations avec celui-là.
@@ -864,48 +858,46 @@ Arrangements particuliers
 Les membres de l’Union se réservent le droit de conclure entre eux des arrangements particuliers pour la protection des variétés, pour autant que ces arrangements
 ne contreviennent pas aux dispositions de la présente Convention.
 
-15
-
-0.232.163
-
-Propriété industrielle
-
-Chapitre X
-Dispositions finales
+Chapitre X Dispositions finales
 Art. 33
 
 Signature
 
-La présente Convention est ouverte à la signature de tout Etat qui est membre de
+La présente Convention est ouverte à la signature de tout État qui est membre de
 l’Union le jour de son adoption. Elle est ouverte à la signature jusqu’au 31 mars
 1992.
 Art. 34
 
 Ratification, acceptation ou approbation; adhésion
 
-(1) Etats et certaines organisations intergouvernementales:
+(1) États et certaines organisations intergouvernementales:
 a)
 
-Tout Etat peut, conformément au présent article, devenir partie à la présente
+Tout État peut, conformément au présent article, devenir partie à la présente
 Convention.
 
 b)
 
-Toute organisation intergouvernementale peut, conformément au présent
-article, devenir partie à la présente Convention:
+Toute organisation intergouvernementale peut, conformément au présent article, devenir partie à la présente Convention:
 i) si elle a compétence pour des questions régies par la présente Convention,
 ii) si elle a sa propre législation prévoyant l’octroi et la protection de droits
-d’obtenteurs liant tous ses Etats membres, et
+d’obtenteurs liant tous ses États membres, et
 iii) si elle a été dûment autorisée, conformément à ses procédures internes,
 à adhérer à la présente Convention.
 
-(2) Instrument d’accession: Tout Etat qui a signé la présente Convention devient
+15
+
+0.232.163
+
+Propriété industrielle
+
+(2) Instrument d’accession: Tout État qui a signé la présente Convention devient
 partie à la présente Convention en déposant un instrument de ratification,
-d’acceptation ou d’approbation de la présente Convention. Tout Etat qui n’a pas
+d’acceptation ou d’approbation de la présente Convention. Tout État qui n’a pas
 signé la présente Convention ou toute organisation intergouvernementale devient
 partie à la présente Convention en déposant un instrument d’adhésion à la présente
 Convention. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont déposés auprès du Secrétaire général.
-(3) Avis du Conseil: Tout Etat qui n’est pas membre de l’Union ou toute organisation intergouvernementale demande, avant de déposer son instrument d’adhésion,
+(3) Avis du Conseil: Tout État qui n’est pas membre de l’Union ou toute organisation intergouvernementale demande, avant de déposer son instrument d’adhésion,
 l’avis du Conseil sur la conformité de sa législation avec les dispositions de la présente Convention. Si la décision faisant office d’avis est positive, l’instrument
 d’adhésion peut être déposé.
 Art. 35
@@ -917,88 +909,80 @@ la présente Convention.
 (2) Exception possible:
 a)
 
-16
-
-Nonobstant les dispositions de l’art. 3.1), tout Etat qui, au moment où il
-devient partie à la présente Convention, est partie à l’Acte de 1978 et qui, en
-ce qui concerne les variétés multipliées par voie végétative, prévoit la protection sous la forme d’un titre de propriété industrielle autre qu’un droit
-
-Protection des obtentions végétales. Conv. internationale révisée en 1991
-
-0.232.163
-
+Nonobstant les dispositions de l’art. 3.1), tout État qui, au moment où il devient partie à la présente Convention, est partie à l’Acte de 1978 et qui, en ce
+qui concerne les variétés multipliées par voie végétative, prévoit la protection sous la forme d’un titre de propriété industrielle autre qu’un droit
 d’obtenteur a la faculté de continuer à la prévoir sans appliquer la présente
 Convention auxdites variétés.
+
 b)
+
+Tout État qui se prévaut de cette faculté notifie ce fait au Secrétaire général
+au moment où il dépose son instrument de ratification, d’acceptation ou
+d’approbation de la présente Convention, ou d’adhésion à celle-ci. Cet État
+peut, à tout moment, retirer ladite notification.
 
 Art. 36
 
-Tout Etat qui se prévaut de cette faculté notifie ce fait au Secrétaire général
-au moment où il dépose son instrument de ratification, d’acceptation ou
-d’approbation de la présente Convention, ou d’adhésion à celle-ci. Cet Etat
-peut, à tout moment, retirer ladite notification.
-Communications concernant les législations et les genres
-et espèces protégés; renseignements à publier
+Communications concernant les législations et les genres et espèces
+protégés; renseignements à publier
 
 (1) Notification initiale: Au moment du dépôt de son instrument de ratification,
 d’acceptation ou d’approbation de la présente Convention ou d’adhésion à celle-ci,
-chaque Etat ou organisation intergouvernementale notifie au Secrétaire général:
+chaque État ou organisation intergouvernementale notifie au Secrétaire général:
 i)
 
-sa législation régissant les droits d’obtenteur; et
+sa législation régissant les droits d’obtenteur, et
 
 ii)
 
-la liste des genres et espèces végétaux auxquels il appliquera, à la date à
-laquelle il deviendra lié par la présente Convention, les dispositions de la
-présente Convention.
+la liste des genres et espèces végétaux auxquels il appliquera, à la date à laquelle il deviendra lié par la présente Convention, les dispositions de la présente Convention.
 
 (2) Notification des modifications: Chaque Partie contractante notifie sans délai au
 Secrétaire général:
+
+16
+
 i)
 
-toute modification de sa législation régissant les droits d’obtenteur; et
+toute modification de sa législation régissant les droits d’obtenteur, et
 
 ii)
 
 toute extension de l’application de la présente Convention à d’autres genres
 et espèces végétaux.
 
+Protection des obtentions végétales. Conv. internationale révisée en 1991
+
+0.232.163
+
 (3) Publication de renseignements: Le Secrétaire général publie, sur la base de
 communications reçues de la Partie contractante concernée, des renseignements sur
 i)
 
 la législation régissant les droits d’obtenteur et toute modification dans cette
-législation; et
+législation, et
 
 ii)
 
-la liste des genres et espèces végétaux mentionnée au par. 1)ii) et toute
-extension mentionnée au par. 2)ii).
+la liste des genres et espèces végétaux mentionnée au par. 1)ii) et toute extension mentionnée au par. 2)ii).
 
 Art. 37
 
 Entrée en vigueur; impossibilité d’adhérer aux Actes antérieurs
 
 (1) Entrée en vigueur initiale: La présente Convention entre en vigueur un mois
-après que cinq Etats ont déposé leurs instruments de ratification, d’acceptation,
+après que cinq États ont déposé leurs instruments de ratification, d’acceptation,
 d’approbation ou d’adhésion, sous réserve que trois au moins desdits instruments
-aient été déposés par des Etats parties à l’Acte de 1961/1972 ou à l’Acte de 1978.
-(2) Entrée en vigueur subséquente: Tout Etat qui n’est pas touché par le par. 1), ou
+aient été déposés par des États parties à l’Acte de 1961/1972 ou à l’Acte de 1978.
+(2) Entrée en vigueur subséquente: Tout État qui n’est pas touché par le par. 1), ou
 toute organisation intergouvernementale, devient lié par la présente Convention un
-mois après la date à laquelle cet Etat ou cette organisation dépose son instrument de
+mois après la date à laquelle cet État ou cette organisation dépose son instrument de
 ratification, d’acceptation, d’approbation ou d’adhésion.
 (3) Impossibilité d’adhérer à l’Acte de 1978: Aucun instrument d’adhésion à l’Acte
 de 1978 ne peut être déposé après l’entrée en vigueur de la présente Convention
-conformément au par. 1); toutefois, tout Etat qui, selon la pratique de l’Assemblée
+conformément au par. 1); toutefois, tout État qui, selon la pratique de l’Assemblée
 générale des Nations Unies, est considéré comme un pays en développement peut
-17
-
-0.232.163
-
-Propriété industrielle
-
-déposer un tel instrument jusqu’au 31 décembre 1995 et tout autre Etat peut déposer
+déposer un tel instrument jusqu’au 31 décembre 1995 et tout autre État peut déposer
 un tel instrument jusqu’au 31 décembre 1993, même si la présente Convention entre
 en vigueur avant cette date.
 Art. 38
@@ -1008,8 +992,8 @@ Révision de la Convention
 (1) Conférence: La présente Convention peut être révisée par une conférence des
 membres de l’Union. La convocation d’une telle conférence est décidée par le Conseil.
 (2) Quorum et majorité: La conférence ne délibère valablement que si la moitié au
-moins des Etats membres de l’Union y sont représentés. Pour être adopté, un texte
-révisé de la Convention doit recueillir la majorité des trois quarts des Etats membres
+moins des États membres de l’Union y sont représentés. Pour être adopté, un texte
+révisé de la Convention doit recueillir la majorité des trois quarts des États membres
 de l’Union présents et votants.
 Art. 39
 
@@ -1023,6 +1007,12 @@ est réputée constituer également la notification de la dénonciation de tout 
 antérieur par lequel la Partie contractante dénonçant la présente Convention est liée.
 (3) Date de prise d’effet: La dénonciation prend effet à l’expiration de l’année civile
 suivant l’année dans laquelle la notification a été reçue par le Secrétaire général.
+17
+
+0.232.163
+
+Propriété industrielle
+
 (4) Droits acquis: La dénonciation ne saurait porter atteinte aux droits acquis, à
 l’égard d’une variété, en vertu de la présente Convention ou d’un Acte antérieur
 avant la date à laquelle la dénonciation prend effet.
@@ -1040,35 +1030,30 @@ Original et textes officiels de la Convention
 
 (1) Original: La présente Convention est signée en un exemplaire original en
 langues française, anglaise et allemande, le texte français faisant foi en cas de différences entre les textes. Ledit exemplaire est déposé auprès du Secrétaire général.
-(2) Textes officiels: Le Secrétaire général établit, après consultation des gouvernements des Etats et des organisations intergouvernementales intéressés, des textes
+(2) Textes officiels: Le Secrétaire général établit, après consultation des gouvernements des États et des organisations intergouvernementales intéressés, des textes
 officiels de la présente Convention dans les langues arabe, espagnole, italienne,
 japonaise et néerlandaise, et dans les autres langues que le Conseil peut désigner.
+Art. 42
+
+Fonctions du dépositaire
+
+(1) Transmission de copies: Le Secrétaire général transmet des copies certifiées
+conformes de la présente Convention aux États et aux organisations intergouvernementales qui ont été représentés à la Conférence diplomatique qui l’a adoptée et, sur
+demande, à tout autre État et à toute autre organisation intergouvernementale.
+(2) Enregistrement: Le Secrétaire général fait enregistrer la présente Convention
+auprès du Secrétariat de l’Organisation des Nations Unies.
+(Suivent les signatures)
 
 18
 
 Protection des obtentions végétales. Conv. internationale révisée en 1991
 
-Art. 42
-
 0.232.163
 
-Fonctions du dépositaire
+Champ d’application le 31 août 20175
+Entrée en vigueur
 
-(1) Transmission de copies: Le Secrétaire général transmet des copies certifiées
-conformes de la présente Convention aux Etats et aux organisations intergouvernementales qui ont été représentés à la Conférence diplomatique qui l’a adoptée et, sur
-demande, à tout autre Etat et à toute autre organisation intergouvernementale.
-(2) Enregistrement: Le Secrétaire général fait enregistrer la présente Convention
-auprès du Secrétariat de l’Organisation des Nations Unies.
-(Suivent les signatures)
-
-19
-
-0.232.163
-
-Propriété industrielle
-
-Champ d’application le 24 septembre 20145
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
@@ -1080,13 +1065,14 @@ Autriche
 Azerbaïdjan
 Bélarus
 Bulgarie
+Canada
 Corée (Sud)
 Costa Rica
 Croatie
-Danemarka
+Danemark a
 Espagne
 Estonie
-Etats-Unis*
+États-Unis*
 Finlande
 France
 Géorgie
@@ -1096,23 +1082,21 @@ Islande
 Israël
 Japon
 Jordanie
+Kenya
 Kirghizistan
 Lettonie
 Lituanie
 Macédoine
 Maroc
 Moldova
+Monténégro
 Oman
 Organisation africaine de la
 propriété intellectuelle (OAPI)
 Ouzbékistan
 Panama
-Pays-Basb
+Pays-Bas b
 Pérou
-Pologne
-République dominicaine
-République tchèque
-Roumanie
 
 15 septembre
 25 juin
@@ -1121,6 +1105,7 @@ Roumanie
 9 novembre
 5 décembre
 24 mars
+19 juin
 7 décembre
 12 décembre
 1er août
@@ -1137,12 +1122,14 @@ Roumanie
 3 juin
 24 novembre
 24 septembre
+11 avril
 26 mai
 30 juillet
 10 novembre
 4 avril
 8 septembre
 28 septembre
+24 août
 22 octobre
 
 2005 A
@@ -1152,6 +1139,7 @@ Roumanie
 2004 A
 2002 A
 1998 A
+2016
 2001 A
 2008 A
 2001 A
@@ -1168,12 +1156,14 @@ Roumanie
 1996
 1998 A
 2004 A
+2016 A
 2000 A
 2002 A
 2003 A
 2011 A
 2006 A
 1998 A
+2015 A
 2009 A
 
 15 octobre
@@ -1183,6 +1173,7 @@ Roumanie
 9 décembre
 5 janvier
 24 avril
+19 juillet
 7 janvier
 12 janvier
 1er septembre
@@ -1199,12 +1190,14 @@ Roumanie
 24 avril
 24 décembre
 24 octobre
+11 mai
 26 juin
 30 août
 10 décembre
 4 mai
 8 octobre
 28 octobre
+24 septembre
 22 novembre
 
 2005
@@ -1214,6 +1207,7 @@ Roumanie
 2004
 2003
 1998
+2016
 2002
 2009
 2001
@@ -1230,12 +1224,14 @@ Roumanie
 1998
 1998
 2004
+2016
 2000
 2002
 2003
 2011
 2006
 1998
+2015
 2009
 
 10 juin
@@ -1243,57 +1239,46 @@ Roumanie
 22 octobre
 14 octobre
 8 juillet
-15 juillet
-16 mai
-24 octobre
-16 février
 
 2014 A
 2004 A
 2012 A
 1996
 2011 A
-2003 A
-2007 A
-2002 A
-2001 A
 
 10 juillet
 14 novembre
 22 novembre
 24 avril
 8 août
-15 août
-16 juin
-24 novembre
-16 mars
 
 2014
 2004
 2012
 1998
 2011
-2003
-2007
-2002
-2001
 
 5
 
-20
+RO 2008 3909, 2011 1923, 2014 3279, 2017 4849.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
-Entrée en vigueur
+19
 
-RO 2008 3928, 2011 1923, 2014 3279. Une version du champ d’application mise à jour
-est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+0.232.163
 
-Protection des obtentions végétales. Conv. internationale révisée en 1991
+Propriété industrielle
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Pologne
+République dominicaine
+République tchèque
+Roumanie
 Royaume-Uni
 Russie
 Serbie
@@ -1302,12 +1287,17 @@ Slovaquie
 Slovénie
 Suède
 Suisse
+Tanzanie
 Tunisie
 Turquie
 Ukraine
 Union européenne
 Vietnam
 
+15 juillet
+16 mai
+24 octobre
+16 février
 3 décembre
 24 mars
 5 décembre
@@ -1316,21 +1306,19 @@ Vietnam
 29 juin
 18 décembre
 1er août
+22 octobre
 31 juillet
 18 octobre
 19 décembre
 29 juin
 24 novembre
 
-*
-
-a
-b
-
-0.232.163
-
 Entrée en vigueur
 
+2003 A
+2007 A
+2002 A
+2001 A
 1998
 1998 A
 2012 A
@@ -1339,12 +1327,17 @@ Entrée en vigueur
 1999 A
 1997
 2008
+2015 A
 2003 A
 2007 A
 2006 A
 2005 A
 2006 A
 
+15 août
+16 juin
+24 novembre
+16 mars
 3 janvier
 24 avril
 5 janvier
@@ -1353,12 +1346,17 @@ Entrée en vigueur
 29 juillet
 24 avril
 1er septembre
+22 novembre
 31 août
 18 novembre
 19 janvier
 29 juillet
 24 décembre
 
+2003
+2007
+2002
+2001
 1999
 1998
 2013
@@ -1367,24 +1365,18 @@ Entrée en vigueur
 1999
 1998
 2008
+2015
 2003
 2007
 2007
 2005
 2006
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes peuvent être consultés
-à l’adresse du site Internet de l’Union internationale pour la protection des obtentions
-végétales: www.upov.int ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-La Convention ne s’applique pas aux îles Féroé ni au Groenland.
-Pour le Royaume en Europe.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes peuvent être consultés à
+l’adresse du site Internet de l’Union internationale pour la protection des obtentions végétales: www.upov.int ou obtenus à la Direction du droit international public (DDIP), Section
+des traités internationaux, 3003 Berne.
+a La Convention ne s’applique pas aux îles Féroé ni au Groenland.
+b Pour le Royaume en Europe.
 
-21
-
-0.232.163
-
-22
-
-Propriété industrielle
+20
