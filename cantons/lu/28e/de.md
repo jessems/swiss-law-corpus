@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "28e"
 title: "Verordnung über die kantonalen Bevölkerungsbefragungen"
 lang: "de"
-version: "2013-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/28e/versions/2561/show_as_json"
+version: "2017-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/28e/versions/3131/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11749"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die kantonalen Bevölkerungsbefragungen
 
-vom 05.03.2013 (Stand 01.04.2013)
+vom 05.03.2013 (Stand 01.09.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -66,7 +66,7 @@ beschliesst:
 
 <sup>1</sup> Die umfassenden Befragungen finden alle vier Jahre im zweiten Halbjahr statt, das nächste Mal im Jahr 2015.
 
-<sup>2</sup> Die themenspezifischen Befragungen finden alle vier Jahre im zweiten Halbjahr statt, erstmals im Jahr 2013.
+<sup>2</sup> Die themenspezifischen Befragungen finden im Bedarfsfall statt. Der Regierungsrat bestimmt den jeweiligen Erhebungszeitpunkt. \*
 
 ###### § 6 Auswertung und Veröffentlichung
 
@@ -87,12 +87,14 @@ G 2013 54
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 05.03.2013 | 01.04.2013 | Erstfassung | G 2013 54 |
+| § 5 Abs. 2 | 04.07.2017 | 01.09.2017 | geändert | G 2017-080 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 05.03.2013 | 01.04.2013 | Erlass | Erstfassung | G 2013 54 |
+| 04.07.2017 | 01.09.2017 | § 5 Abs. 2 | geändert | G 2017-080 |
 
 [^1]: SRL Nr. 28a
 [^2]: SRL Nr. 28a
