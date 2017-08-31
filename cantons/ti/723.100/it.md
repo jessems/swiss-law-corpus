@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "723.100"
 title: "Legge sui Consorzi"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/106279/it"
+version: "2017-09-01"
+source: "https://www.lexfind.ch/tolv/106286/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20224"
 format: "pdf"
 ---
 
-9.1.4.1
+723.100
+
 Legge
 sui Consorzi
 (del 21 luglio 1913)
@@ -17,40 +18,35 @@ IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 su proposta del Consiglio di Stato,
 decreta:
-CAPITOLO I
-Consorzi per opere di sistemazione di acque, di premunizione ecc.
-Art. 1
-I laghi, fiumi, torrenti ed altri corsi d’acqua del Cantone, dovranno essere sistemati e
-corretti con adatte opere. A tale effetto si potrà rettificare o deviare il corso delle acque e togliere
-qualunque ostacolo, che impedisca il regolare deflusso, distruggendo anche ripari già esistenti.
-Dovranno pure eseguirsi le opere di premunizione, consolidamento, piantagione ed imboschimento
-necessarie per prevenire od arrestare gli scoscendimenti, le frane e le valanghe.
-Art. 2
-Laddove si trovano stagni, terreni acquitrinosi, sterili od incolti, suscettibili di coltivazione
-o anche solo di miglior cultura, dovranno essere eseguite le opere necessarie onde renderli il
-meglio che si possa produttivi.
-1
+Capitolo I
+Consorzi per opere di sistemazione di acque, di premunizione, ecc.
+1Qualora esigenze di sicurezza le rendano necessarie, sono da realizzare adeguate
+Art. 11
+opere di premunizione dai pericoli naturali.
+2Interventi di sistemazione e correzione di corsi d’acqua e rive lacustri devono essere realizzati
+considerando in modo adeguato il miglioramento della situazione ecomorfologica.
+3Gli interventi di premunizione, consolidamento, piantagione e imboschimento necessari per
+prevenire o arrestare gli scoscendimenti, le frane e le valanghe devono altresì considerare gli
+aspetti ecomorfologici e l’inserimento paesaggistico delle opere.
 
+Art. 22
+I consorzi promuovono e realizzano progetti di rivitalizzazione e rinaturazione dei corsi
+d’acqua e delle rive lacustri.
 1Dette opere si eseguiranno e manterranno a mezzo e a spese dei consorzi quando
-Art. 3
+Art. 33
 dalle medesime derivi vantaggio a tutta la collettività o a più di un interessato e ne sia riconosciuta
 la pubblica utilità.
 2Il sussidiamento delle stesse da parte del Cantone è regolato dalla Legge sui territori soggetti a
-2
-pericoli naturali del 29 gennaio 1990.
-3
-
+pericoli naturali del 29 gennaio 1990.4
 1Nel caso di opere di interesse generale, dovranno far parte del consorzio tutti i
-Art. 4
+Art. 45
 Comuni, gli altri enti pubblici e le aziende pubbliche, nonché gli enti e le aziende private che
 esercitano un’attività di interesse generale, ai quali dalle opere derivi un vantaggio.
 2Nel caso di opere di prevalente interesse particolare, dovranno far parte del consorzio tutti i privati
 e le persone giuridiche, comprese quelle di diritto pubblico, ai quali dalle opere derivi un vantaggio
 particolare.
-4
-
 1Le spese saranno ripartite tra i membri del consorzio in proporzione al vantaggio che
-Art. 5
+Art. 56
 loro deriva.
 2Nel caso di consorzi costituiti secondo l’articolo 4 capoverso 1, il Comune può prelevare contributi
 a carico dei proprietari e dei titolari di diritti reali o di altri diritti. È applicabile la Legge sui contributi
@@ -65,24 +61,24 @@ c) ove ne sia il caso, i rilievi tecnici delle località che hanno relazione col
 delle relative mappe di comprensorio, la classificazione delle zone che potranno risentire
 vantaggio e la stima delle proprietà o degli enti soggetti al consorzio;
 d) il riparto della spesa fra gli interessati.
+
+Art. modificato dalla L 19.6.2017; in vigore dal 1.9.2017 - BU 2017, 297.
+Art. modificato dalla L 19.6.2017; in vigore dal 1.9.2017 - BU 2017, 297.
+3 Art. modificato dalla L 9.2.1987; in vigore dal 1.4.1987 - BU 1987, 79.
+4 Cpv. introdotto dalla L 29.1.1990; in vigore dal 4.9.1995 - BU 1990, 96 e BU 1995, 401.
+5 Art. modificato dalla L 9.2.1987; in vigore dal 1.4.1987 - BU 1987, 79.
+6 Art. modificato dalla L 9.2.1987; in vigore dal 1.4.1987 - BU 1987, 79.
+1
+2
+
+1
+
+723.100
 Art. 7
 Le spese occorrenti per le suddette operazioni saranno anticipate dallo Stato e
 rimborsate dal consorzio.
 Il Consiglio di Stato potrà tuttavia esigere la presentazione degli atti di cui all’art. 6 ovvero la
 anticipazione delle spese occorrenti per i medesimi, salvo regresso verso il consorzio.
-
-1
-
-Art. modificato dalla L 9.2.1987; in vigore dal 1.4.1987 - BU 1987, 79.
-Cpv. introdotto dalla L 29.1.1990; in vigore dal 4.9.1995 - BU 1990, 96 e BU 1995, 401.
-3
-Art. modificato dalla L 9.2.1987; in vigore dal 1.4.1987 - BU 1987, 79.
-4
-Art. modificato dalla L 9.2.1987; in vigore dal 1.4.1987 - BU 1987, 79.
-2
-
-1
-
 1Approvati gli atti, il Consiglio di Stato dichiara la pubblica utilità delle opere e ordina il
 Art. 8
 deposito degli atti stessi, durante il termine di un mese, presso gli uffici dei registri dei distretti
@@ -97,22 +93,15 @@ dell’art. 6.
 Art. 9
 Ogni opposizione deve, sotto perenzione, essere insinuata al Consiglio di Stato per
 iscritto entro il termine di deposito.
-5
-
-1I ricorsi che contestano la pubblica utilità sono decisi dal Gran Consiglio.
-Art. 10
+Art. 107 1I ricorsi che contestano la pubblica utilità sono decisi dal Gran Consiglio.
 2Cresciuta in giudicato la dichiarazione di pubblica utilità, il Consiglio di Stato pronuncia sulle altre
 opposizioni e costituisce il consorzio fissandone la sede.
 3Contro le decisioni del Gran Consiglio e del Consiglio di Stato è dato ricorso al Tribunale
 cantonale amministrativo.
-
 Art. 11
 Il consorzio acquista la personalità giuridica per il fatto del decreto governativo che
 l’istituisce.
-6
-
-Art. 12
-Entro breve termine dalla pubblicazione del decreto istituente il Consorzio, i membri
+Art. 128 Entro breve termine dalla pubblicazione del decreto istituente il Consorzio, i membri
 componenti il medesimo si riuniscono in assemblea su avviso del Consiglio di Stato, pubblicato nel
 Foglio ufficiale e comunicato per posta ad ogni interessato.
 L’assemblea è presieduta dal rappresentante dello Stato.
@@ -132,8 +121,7 @@ La delegazione sarà composta di tre o cinque membri e di due supplenti.
 di Stato potrà esigere che faccia parte della delegazione un rappresentante dello Stato da lui
 scelto.
 § 2.Per i consorzi di maggiore importanza il Consiglio di Stato potrà, volta per volta, autorizzare la
-7
-nomina di un numero maggiore di delegati, al massimo undici e di quattro supplenti.
+nomina di un numero maggiore di delegati, al massimo undici e di quattro supplenti.9
 Art. 15
 La convocazione delle assemblee ha luogo mediante avviso pubblico nel Foglio ufficiale
 del Cantone e comunicato per posta agli interessati.
@@ -145,6 +133,15 @@ Art. 17
 
 I membri della delegazione stanno in carica quattro anni e sono sempre rieleggibili.
 
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 38.
+Art. modificato dalla L 9.2.1987; in vigore dal 1.4.1987 - BU 1987, 79.
+9 Paragrafo introdotto dal DL 2.12.1920; in vigore dal 1.10.1920 - BU 1920, 481.
+7
+8
+
+2
+
+723.100
 Art. 18
 Il Consorzio è rappresentato dalla delegazione. Questa provvede alla esecuzione delle
 opere e gestisce gli interessi del consorzio.
@@ -153,23 +150,9 @@ convocata, la propria gestione.
 Art. 19
 Per far fronte alle spese occorrenti saranno prese a mutuo dalla delegazione le somme
 necessarie.
-
-5
-
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 38.
-Art. modificato dalla L 9.2.1987; in vigore dal 1.4.1987 - BU 1987, 79.
-7
-Paragrafo introdotto dal DL 2.12.1920; in vigore dal 1.10.1920 - BU 1920, 481.
-6
-
-2
-
 Tali mutui dovranno essere estinti entro termine adeguato alle circostanze, da fissarsi dalla
 delegazione, salva approvazione governativa.
-8
-
-Art. 20
-È riconosciuta un’ipoteca legale sopra tutti i beni soggetti al consorzio per il pagamento
+Art. 2010 È riconosciuta un’ipoteca legale sopra tutti i beni soggetti al consorzio per il pagamento
 dei rispettivi contributi. Essa non richiede per la sua validità l’iscrizione nel registro fondiario.
 L’eventuale iscrizione viene effettuata in base al riparto preventivo dei contributi approvato
 dall’autorità competente, finché il consuntivo non è accertato. Il credito dipendente dai contributi,
@@ -183,11 +166,8 @@ Art. 22
 Mediante il decreto che riconosce la pubblica utilità, si riterrà implicitamente accordata
 l’autorizzazione alla espropriazione degli occorrenti immobili e diritti ed agli scavi d’ogni genere per
 l’estrazione dei materiali necessari.
-9
-
-Art. 23
-Nessuno può erigere né rettificare ripari senza il consenso del Consiglio di Stato.
-§. Il contravventore è passibile di una multa non inferiore ai fr. 50.—da applicarsi dal dipartimento
+Art. 2311 Nessuno può erigere né rettificare ripari senza il consenso del Consiglio di Stato.
+§. Il contravventore è passibile di una multa non inferiore ai fr. 50.-- da applicarsi dal dipartimento
 delle pubbliche costruzioni. Contro la decisione dipartimentale sono ammessi i rimedi di diritto
 previsti dalla procedura sulle contravvenzioni attribuite ad autorità amministrative cantonali.
 §. Potranno inoltre essere distrutte le nuove opere a tutta spesa del contravventore, quando le
@@ -210,39 +190,31 @@ Art. 26
 Se la delegazione consortile non provvede ai propri incombenti, il Consiglio di Stato
 potrà infliggerle multe e prendere quelle deliberazioni che spetterebbero alla medesima: in casi
 gravi potrà anche pronunciarne la destituzione, nominando un amministratore che gestisca il
-10
-consorzio fino a che entri in funzione la nuova delegazione.
-11
-Le risoluzioni prese dal Consiglio di Stato in applicazione del presente articolo sono definitive.
+consorzio fino a che entri in funzione la nuova delegazione.12
+Le risoluzioni prese dal Consiglio di Stato in applicazione del presente articolo sono definitive.13
 Art. 27
 Quando circostanze speciali lo giustifichino, il Consiglio di Stato può:
 a) variare la estensione od il comprensorio ovvero anche la classificazione delle zone o le stime
 di un consorzio esistente, ferma stante la procedura degli art. 8 e 9;
 b) decretare la fusione di due o più consorzi, salvo ricorso al Gran Consiglio.
-La sistemazione o definizione dei rispettivi rapporti patrimoniali avverranno a norma della legge 4
-12
-luglio 1906 sulla formazione di nuovi Comuni.
-Art. 28
-Nessun consorzio potrà essere sciolto se non in forza di uno speciale decreto del
-Consiglio di Stato.
-CAPITOLO II
-Consorzio per altri scopi di utilità pubblica
 
-8
-
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 474; precedente modifica: BU 1921,
-117.
-9
-Art. modificato dalla L 19.4.1966; in vigore dal 1.7.1966 - BU 1966, 253.
+Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 474; precedente modifica: BU
+1921, 117.
+11 Art. modificato dalla L 19.4.1966; in vigore dal 1.7.1966 - BU 1966, 253.
+12 Cpv. modificato dal DL 27.12.1920; in vigore dal 25.2.1921 - BU 1921, 117.
+13 Cpv. introdotto dalla L 19.4.1966; in vigore dal 1.7.1966 - BU 1966, 253.
 10
-Cpv. modificato dal DL 27.12.1920; in vigore dal 25.2.1921 - BU 1921, 117.
-11
-Cpv. introdotto dalla L 19.4.1966; in vigore dal 1.7.1966 - BU 1966, 253.
-12
-Cpv. privato della validità dalla L 6.3.1945; in vigore dal 24.4.1945 - BU 1945, 85.
 
 3
 
+723.100
+La sistemazione o definizione dei rispettivi rapporti patrimoniali avverranno a norma della legge 4
+luglio 1906 sulla formazione di nuovi Comuni.14
+Art. 28
+Nessun consorzio potrà essere sciolto se non in forza di uno speciale decreto del
+Consiglio di Stato.
+Capitolo II
+Consorzio per altri scopi di utilità pubblica
 Art. 29
 Quando l’interesse pubblico lo richieda il Consiglio di Stato può, dietro istanza di uno o
 più interessati o d’ufficio, decretare la istituzione di consorzi obbligatori per l’esecuzione di
@@ -255,63 +227,56 @@ Art. 31
 In caso d’urgenza il Consiglio di Stato prima della istituzione del consorzio, potrà
 eseguire le opere occorrenti ad evitare guasti o danni, per conto del consorzio istituendo, che
 dovrà, a costituzione avvenuta, rimborsare la relativa spesa.
-13
-
-Art. 31bis
+Art. 31bis15
 Il Consiglio di Stato, senza far luogo all’istituzione del consorzio può obbligare gli
 interessati a partecipare in equa misura nelle spese occorrenti per eseguire o mantenere un’opera
 dichiarata di pubblica utilità a mente degli art. 1, 2 quando la stessa sia di proporzioni limitate o
 quando altre circostanze lo giustifichino.
-14
-
-Art. 31ter
+Art. 31ter16
 Qualora il consorzio non dovesse provvedere ai propri incombenti, il Consiglio di
 Stato, in caso di urgenza e previa diffida, potrà eseguire le opere occorrenti ad evitare guasti o
 danni per conto e a spese del consorzio.
-15
-
-1Le decisioni della delegazione consortile e dell’assemblea possono essere impugnate
-Art. 32
+Art. 3217 1Le decisioni della delegazione consortile e dell’assemblea possono essere impugnate
 con ricorso al Consiglio di Stato.
 2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
-
 Art. 33
 Le comunicazioni a mezzo posta previste da questa legge sono fatte per invio non
 raccomandato.
 Art. 34
-Per i laghi e corsi d’ acqua promiscui rimangono riservate le disposizioni delle
+Per i laghi e corsi d’acqua promiscui rimangono riservate le disposizioni delle
 convenzioni internazionali.
 Art. 35
 È concesso ai consorzi esistenti o soggetti a questa legge, il termine di un anno per
-presentare al Consiglio di Stato il rispettivo regolamento contemplato dall’ articolo 25.
+presentare al Consiglio di Stato il rispettivo regolamento contemplato dall’articolo 25.
 Art. 36
-La legge 9 giugno 1853 e le successive sue modificazioni, la lettera g) dell’ art. 2 della
+La legge 9 giugno 1853 e le successive sue modificazioni, la lettera g) dell’art. 2 della
 legge 12 maggio 1877 sul contenzioso amministrativo ed ogni altra disposizione incompatibile,
 sono abrogate.
 Restano invece ferme le disposizioni di legge relative a consorzi per determinate opere e fini
-16
-(strade circolari e parziali, assicurazioni servizi pubblici, ecc.).
+(strade circolari e parziali, assicurazioni servizi pubblici, ecc.).18
 Art. 37
-La presente legge entrerà in vigore
+La presente legge entrerà in vigore19 trascorsi i termini per l’esercizio del diritto di
 referendum.
-
-17
-
-trascorsi i termini per l’ esercizio del diritto di
-
-Pubblicata nel BU 1913, 207.
-
-13
-
+Norma transitoria
+Cpv. privato della validità dalla L 6.3.1945; in vigore dal 24.4.1945 - BU 1945, 85.
 Art. introdotto dal DL 27.12.1920; in vigore dal 25.2.1921 - BU 1921, 117.
-Art. introdotto dalla L 9.2.1987; in vigore dal 1.4.1987 - BU 1987, 79.
-15
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 38; precedente modifica: BU
+16 Art. introdotto dalla L 9.2.1987; in vigore dal 1.4.1987 - BU 1987, 79.
+17 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 38; precedente modifica: BU
 1966, 253.
-16
-Cpv. modificato dal DL 27.12.1920; in vigore dal 25.2.1921 - BU 1921, 117.
-17
-Entrata in vigore: 16 settembre 1913 - BU 1913, 207.
+18 Cpv. modificato dal DL 27.12.1920; in vigore dal 25.2.1921 - BU 1921, 117.
+19 Entrata in vigore: 16 settembre 1913 - BU 1913, 207.
 14
+15
 
 4
+
+723.100
+Art. 3820 I consorzi per opere di sistemazione di acque, premunizione, ecc. adeguano il loro
+regolamento nel senso indicato dalle modifiche degli art. 1 e 2 entro due anni dalla loro entrata in
+vigore.
+Pubblicata nel BU 1913, 207.
+
+20
+
+Art. introdotto dalla L 19.6.2017; in vigore dal 1.9.2017 - BU 2017, 297.
+5
