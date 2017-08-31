@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/851"
 title: "Verordnung vom 4. Dezember 2009 über den Nachrichtendienst der Armee (V-NDA)"
 short: "V-NDA"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/851/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-851-20100101-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/851/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-851-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.291
 
 (V-NDA)
-vom 4. Dezember 2009 (Stand am 1. Januar 2010)
+vom 4. Dezember 2009 (Stand am 1. September 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 99 des Militärgesetzes vom 3. Februar 19951 (MG),
@@ -78,7 +78,7 @@ SR 510.10
 
 510.291
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 c.
 
@@ -114,9 +114,10 @@ Zusammenarbeit mit dem Nachrichtendienst des Bundes
 
 1 Der NDA arbeitet insbesondere in den gemeinsamen thematischen Bereichen nach
 
-den Artikeln 1 des Bundesgesetzes vom 3. Oktober 20082 über die Zuständigkeiten
-im Bereich des zivilen Nachrichtendienstes und 99 Absatz 1 MG eng mit dem Nachrichtendienst des Bundes (NDB) zusammen. NDA und NDB pflegen einen regelmässigen Informationsaustausch und unterstützen sich gegenseitig bei der Erfüllung
-ihrer Aufgaben.
+dem Nachrichtendienstgesetz vom 25. September 20152 und nach Artikel 99 Absatz
+1 MG eng mit dem Nachrichtendienst des Bundes (NDB) zusammen.3 NDA und
+NDB pflegen einen regelmässigen Informationsaustausch und unterstützen sich
+gegenseitig bei der Erfüllung ihrer Aufgaben.
 2 NDA und NDB betreiben ein gemeinsames Zentrum zur Darstellung und Auswer-
 
 tung der sicherheitsrelevanten Lage. Der NDB hat die organisatorische Leitung des
@@ -136,12 +137,15 @@ des; dieser wird vom NDB geführt.
 6 Im Aktivdienst regelt der Bundesrat die Kompetenzen des NDA.
 
 2
+3
 
 2
 
 SR 121
+Fassung gemäss Anhang 4 Ziff. II 10 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 
-Nachrichtendienst der Armee
+Nachrichtendienst der Armee. V
 
 Art. 6
 
@@ -154,12 +158,9 @@ Zusammenarbeit mit ausländischen Dienststellen
 Aufnahme regelmässiger Kontakte zu ausländischen Nachrichtendiensten
 bedarf der Zustimmung des Bundesrates.
 
-2 Alle
-
-Kontakte zu ausländischen Nachrichtendiensten werden durch den NDB
-koordiniert. Dazu legt dieser eine gemeinsame Partnerdienstpolitik fest und erstellt
-eine Kontaktplanung.
-
+2 Zur Koordination der Kontakte zu ausländischen Nachrichtendiensten legt der
+NDA mit dem NDB eine gemeinsame Partnerdienstpolitik fest und erstellt eine
+Kontaktplanung.4
 3 Partnerdienstkontakte werden grundsätzlich durch den NDB und den NDA ge-
 
 meinsam geführt. Der Direktor oder die Direktorin des NDB kann Ausnahmen
@@ -202,17 +203,20 @@ und Persönlichkeitsprofilen
 
 Der NDA kann die für einen Armeeeinsatz notwendigen Personendaten mit Einschluss von besonders schützenswerten Personendaten und Persönlichkeitsprofilen
 bearbeiten:
+4
+
+Fassung gemäss Anhang Ziff. 4 der V vom 16. Aug. 2017 über die Aufsicht über die
+nachrichtendienstlichen Tätigkeiten, in Kraft seit 1. Sept. 2017 (AS 2017 4231).
 
 3
 
 510.291
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 a.
 
-zum Schutz von Angehörigen der Armee, ihrer Mitarbeiterinnen und Mitarbeiter sowie ihrer Infrastruktur und Quellen vor sicherheitsgefährdenden
-oder geheimdienstlichen Tätigkeiten;
+zum Schutz von Angehörigen der Armee, ihrer Mitarbeiterinnen und Mitarbeiter sowie ihrer Infrastruktur und Quellen vor sicherheitsgefährdenden oder geheimdienstlichen Tätigkeiten;
 
 b.
 
@@ -230,7 +234,7 @@ Ausnahme von der Publizierung der Datensammlungen
 1 Datensammlungen, die im Rahmen der Informationsbeschaffung nach Artikel 99
 
 Absatz 2 MG angelegt wurden, werden nicht im Register der Datensammlungen
-nach Artikel 11a des Bundesgesetzes vom 19. Juni 19923 über den Datenschutz
+nach Artikel 11a des Bundesgesetzes vom 19. Juni 19925 über den Datenschutz
 aufgeführt, wenn dies die Informationsbeschaffung gefährden würde.
 2 Der NDA informiert den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauf-
 
@@ -249,8 +253,7 @@ dies zur Erfüllung seiner gesetzlichen Aufgaben notwendig ist; oder
 
 b.
 
-die Bearbeitung der entsprechenden Personendaten in den gesetzlichen
-Zuständigkeitsbereich der empfangenden Stelle fällt.
+die Bearbeitung der entsprechenden Personendaten in den gesetzlichen Zuständigkeitsbereich der empfangenden Stelle fällt.
 
 2 Mit
 
@@ -271,7 +274,7 @@ informationsersuchenden Stelle gegeneinander ab.
 
 a.
 
-3
+5
 
 4
 
@@ -280,14 +283,13 @@ dem NDA weitergeben;
 
 SR 235.1
 
-Nachrichtendienst der Armee
+Nachrichtendienst der Armee. V
 
 510.291
 
 b.
 
-inländische und ausländische Sicherheitsorgane, mit denen der NDA
-zusammenarbeitet; sowie
+inländische und ausländische Sicherheitsorgane, mit denen der NDA zusammenarbeitet; sowie
 
 c.
 
@@ -306,8 +308,7 @@ wenn die betroffene Person der Weitergabe zustimmt.
 b.
 
 Die Identität der ausländischen Sicherheitsorgane wird geheimgehalten, ausser wenn:
-1. das ausländische Sicherheitsorgan der Weitergabe der Information
-zustimmt; oder
+1. das ausländische Sicherheitsorgan der Weitergabe der Information zustimmt; oder
 2. die Weitergabe der Information die Weiterführung der Zusammenarbeit
 mit dem ausländischen Sicherheitsorgan nicht gefährdet.
 
@@ -331,87 +332,34 @@ Grundsätze
 1 Der NDA stellt die Rechtmässigkeit seines Handelns im Sinne einer Selbstkontrol-
 
 le sicher.
-2 Die
+2 Die Aufsicht über den NDA erfolgt gestützt auf Artikel 99 Absatz 5 MG durch die
 
-Verwaltungskontrolle erfolgt durch die Nachrichtendienstliche Aufsicht
-gemäss Artikel 32 der Verordnung vom 4. Dezember 20094 über den Nachrichtendienst des Bundes.
-Art. 13
+unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten.6
+Art. 13–157
 
-1 Die
+6
+7
 
-Nachrichtendienstliche Aufsicht
-
-Nachrichtendienstliche Aufsicht ist eine VBS-interne Kontrollinstanz des
-
-VBS.
-2 Sie überprüft die Tätigkeiten des NDA auf Rechtmässigkeit, Zweckmässigkeit und
-
-Wirksamkeit. Dabei berücksichtigt sie die Prioritäten, die durch die Nachrichtenbedürfnisse der politischen Instanzen vorgegeben sind.
-4
-
-SR 121.1
+Fassung gemäss Anhang Ziff. 4 der V vom 16. Aug. 2017 über die Aufsicht über die
+nachrichtendienstlichen Tätigkeiten, in Kraft seit 1. Sept. 2017 (AS 2017 4231).
+Aufgehoben durch Anhang Ziff. 4 der V vom 16. Aug. 2017 über die Aufsicht über die
+nachrichtendienstlichen Tätigkeiten, mit Wirkung seit 1. Sept. 2017 (AS 2017 4231).
 
 5
 
 510.291
-Art. 14
 
-Organisation und Verwaltung
-
-Auskunfts- und Akteneinsichtsrecht der Nachrichtendienstlichen
-Aufsicht
-
-1 Die Mitarbeiterinnen und Mitarbeiter des NDA sind verpflichtet, der Nachrichten-
-
-dienstlichen Aufsicht vollständig und wahrheitsgetreu Auskunft zu erteilen und
-Einsicht in die Akten und in die Informationssysteme zu gewähren. Sie sind in
-diesem Umfang vom Amtsgeheimnis entbunden.
-2 Die Nachrichtendienstliche Aufsicht kann im Rahmen ihrer Kontrollpflicht Aus-
-
-künfte und Akteneinsicht bei anderen Stellen des Bundes verlangen, soweit diese
-Informationen einen Bezug zur Zusammenarbeit dieser Stellen mit dem NDA aufweisen.
-3 Den Mitarbeiterinnen und Mitarbeitern des Bundes dürfen aufgrund wahrheitsge-
-
-mässer Äusserungen gegenüber der Nachrichtendienstlichen Aufsicht keine Nachteile erwachsen.
-Art. 15
-
-Kontrollplan und Berichterstattung
-
-1 Die Nachrichtendienstliche Aufsicht erstellt jährlich einen Kontrollplan. Dieser
-
-bedarf der Genehmigung durch den Chef oder die Chefin des VBS.
-2 Die Nachrichtendienstliche Aufsicht stimmt den Kontrollplan mit der parlamenta-
-
-rischen Aufsicht ab.
-3 Der Chef oder die Chefin des VBS kann ausnahmsweise Kontrollen ausserhalb des
-
-Kontrollplans bewilligen.
-4 Die Nachrichtendienstliche Aufsicht erstattet dem Chef oder der Chefin des VBS
-
-jährlich Bericht über die durchgeführten Kontrollen.
-5 Der Chef oder die Chefin des VBS orientiert jährlich den Bundesrat und die parla-
-
-mentarische Aufsicht.
+Militärische Organisation und Verwaltung
 
 8. Abschnitt: Archivierung
 Art. 16
 1 Der NDA bietet nicht mehr benötigte oder zur Vernichtung bestimmte Daten dem
 
 Bundesarchiv zur Archivierung an.
-2 Er bietet die aus dem direkten Verkehr mit ausländischen Sicherheitsdiensten und
-
-aus der operativen Beschaffung stammenden klassifizierten Daten und Akten nicht
-zur Archivierung an. Er bewahrt diese in Absprache mit dem Bundesarchiv intern
-auf und vernichtet sie nach 45 Jahren.
+2 …8
 3 Er vernichtet die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten.
 
 Vorbehalten bleiben weitere gesetzliche Bestimmungen über die Datenvernichtung.
-
-6
-
-Nachrichtendienst der Armee
-
-510.291
 
 9. Abschnitt: Schlussbestimmungen
 Art. 17
@@ -438,10 +386,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-7
-
-510.291
-
 8
 
-Organisation und Verwaltung
+6
+
+Aufgehoben durch Anhang Ziff. 4 der V vom 16. Aug. 2017 über die Aufsicht über die
+nachrichtendienstlichen Tätigkeiten, mit Wirkung seit 1. Sept. 2017 (AS 2017 4231).
