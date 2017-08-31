@@ -1,621 +1,362 @@
 ---
 jurisdiction: "VS"
 number: "413.113"
-title: "Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen"
+title: "Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/100751/de"
+version: "2017-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.113/versions/2333/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19645"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.113
 
-Reglement
-über die Ergänzungsprüfung für die
-Zulassung von Inhaberinnen und Inhabern
-eines eidgenössischen
-Berufsmaturitätszeugnisses zu den
-universitären Hochschulen
-vom 24.02.2016 (Stand 01.02.2016)
+Reglement<br>über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen \*
+
+vom 24.02.2016 (Stand 01.09.2017)
 
 Der Staatsrat des Kantons Wallis
-eingesehen das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli
-1962;
-eingesehen die Verordnung über die Ergänzungsprüfung für die Zulassung
-von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 2. Februar 2011;
-eingesehen das Reglement der Schweizerischen Konferenz der kantonalen
-Erziehungsdirektoren (EDK) über die Ergänzungsprüfung für die Zulassung
-von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 17. März 2011;
-eingesehen die Richtlinien der Schweizerischen Maturitätskommission
-betreffend die Prüfungsinhalte und -verfahren der Ergänzungsprüfung Passerelle Berufsmaturität - universitäre Hochschulen vom Januar 2012;
+
+eingesehen das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli 1962;
+
+eingesehen die Verordnung über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 2. Februar 2011;
+
+eingesehen das Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 17. März 2011;
+
+eingesehen die Richtlinien der Schweizerischen Maturitätskommission betreffend die Prüfungsinhalte und -verfahren der Ergänzungsprüfung Passerelle Berufsmaturität - universitäre Hochschulen vom Januar 2012;
+
 eingesehen das Reglement über die Schulzeit am Gymnasium und die Maturitätsprüfungen vom 10. Juni 2009;
+
 auf Antrag des Departements für Bildung und Sicherheit,
-beschliesst: 1)
 
-1)
+beschliesst:[^1]
 
-Im vorliegenden Reglement gilt die Bezeichnung der Person oder Funktion ausnahmslos für Mann und Frau.
-* Änderungstabellen am Schluss des Erlasses
+# 1 Allgemeines
 
-1
+###### Art. 1 Geltungsbereich
 
-413.113
-1 Allgemeines
-Art. 1
+<sup>1</sup> Dieses Reglement legt die Zulassungsbedingungen und Bestehensnormen für das Passerelle-Jahr Dubs fest, das im Kanton Wallis angeboten wird und Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses als Passerelle zu den universitären Hochschulen dient. \*
 
-Geltungsbereich
+<sup>2</sup> Es enthält die Bestimmungen zur Durchführung und den Ablauf des Schuljahres.
 
-Dieses Reglement legt die Zulassungsbedingungen und Bestehensnormen für das Passerelle-Jahr Dubs fest, das im Kanton Wallis angeboten
-wird und Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses als Passerelle zu den universitären Hochschulen dient.
-1
+###### Art. 2 Definition
 
-Es enthält die Bestimmungen zur Durchführung und den Ablauf des
-Schuljahres.
-2
+<sup>1</sup> Das Passerelle-Jahr Dubs bietet Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses die Möglichkeit, einen einjährigen Kurs zur Vorbereitung auf die Ergänzungsprüfung zu besuchen. \*
 
-Art. 2
+<sup>2</sup> Die Passerelle Dubs ist eine Studienrichtung der Mittelschule.
 
-Definition
+###### Art. 3 Zweck der Ergänzungsprüfung
 
-Das Passerelle-Jahr Dubs bietet Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses die Möglichkeit, einen einjährigen
-Kurs zur Vorbereitung auf die Ergänzungsprüfung zu besuchen.
-1
+<sup>1</sup> Das Zeugnis zur bestandenen Ergänzungsprüfung gilt zusammen mit dem eidgenössischen Berufsmaturitätszeugnis oder mit dem gesamtschweizerisch anerkannten Fachmaturitätszeugnis als einer schweizerischen oder schweizerisch anerkannten kantonalen gymnasialen Matura gleichwertiger Abschluss. \*
 
-2
+###### Art. 4 Anerkannte Schulen
 
-Die Passerelle Dubs ist eine Studienrichtung der Mittelschule.
+<sup>1</sup> Wie in Artikel 3 Absatz 3 der Verordnung über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen vom 2. Februar 2011 festgelegt, kann die Schweizerische Maturitätskommission (nachfolgend: SMK) auf Antrag eines Kantons eine Schule mit eidgenössisch anerkannter gymnasialer Maturität ermächtigen, die Ergänzungsprüfung selber abzunehmen. Voraussetzung ist, dass die Schule einen einjährigen Kurs führt, der auf die Prüfung vorbereitet. \*
 
-Art. 3
+<sup>2</sup> Der Staat Wallis erkennt das Zeugnis zur bestandenen Ergänzungsprüfung folgender Schulen an:
 
-Zweck der Ergänzungsprüfung
+- a) Kollegium Spiritus Sanctus Brig;
+- b) Lycée-Collège de l'Abbaye St-Maurice.
 
-Das Zeugnis zur bestandenen Ergänzungsprüfung gilt zusammen mit dem
-eidgenössischen Berufsmaturitätszeugnis als gleichwertiger Abschluss einer schweizerischen oder schweizerisch anerkannten kantonalen gymnasialen Matura.
-1
+<sup>3</sup> Unter Vorbehalt der Anerkennung durch die SMK kann der Staatsrat weitere Bildungsinstitutionen vorschlagen.
 
-Art. 4
+# 2 Zulassung und Durchführung des Vorbereitungskurses
 
-Anerkannte Schulen
+###### Art. 5 Zulassung
 
-Wie in Artikel 3 Absatz 3 der Verordnung über die Ergänzungsprüfung für
-die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen
-Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 2. Februar 2011 festgelegt, kann die Schweizerische Maturitätskommission
-(nachfolgend: SMK) auf Antrag eines Kantons eine Schule mit eidgenössisch anerkannter gymnasialer Maturität ermächtigen, die Ergänzungsprüfung selber abzunehmen. Voraussetzung ist, dass die Schule einen einjährigen Kurs führt, der auf die Prüfung vorbereitet.
-1
+<sup>1</sup> Zum Vorbereitungskurs zugelassen sind Kandidatinnen und Kandidaten, die ein eidgenössisches Berufsmaturitätszeugnis oder ein gesamtschweizerisch anerkanntes Fachmaturitätszeugnis erworben haben. \*
 
-Der Staat Wallis erkennt das Zeugnis zur bestandenen Ergänzungsprüfung folgender Schulen an:
-2
+<sup>2</sup> Kandidatinnen und Kandidaten, die bei Ablauf der Anmeldefrist noch kein Berufsmaturitätszeugnis oder Fachmaturitätszeugnis vorweisen können, werden unter Vorbehalt des nachträglichen Nachweises des erforderlichen Ausweises zugelassen. \*
 
-a)
-b)
+<sup>3</sup> Die Zulassungen werden bis zur Ausschöpfung der verfügbaren Plätze "sur Dossier" validiert.
 
-2
+<sup>4</sup> Die Anzahl Plätze ist im Prinzip auf 25 pro Klasse beschränkt. \*
 
-Kollegium Spiritus Sanctus Brig;
-Lycée-Collège de l'Abbaye St-Maurice.
+<sup>5</sup> Das für Bildung zuständige Departement (nachfolgend: das Departement genannt) kann, falls notwendig, zusätzliche Zulassungsbedingungen festlegen. \*
 
-413.113
-Unter Vorbehalt der Anerkennung durch die SMK kann der Staatsrat weitere Bildungsinstitutionen vorschlagen.
-3
+<sup>6</sup> Kandidatinnen und Kandidaten, die die Ergänzungsprüfung der SMK zweimal nicht bestanden haben (endgültiges Nichtbestehen), werden nicht zugelassen.
 
-2 Zulassung und Durchführung des Vorbereitungskurses
-Art. 5
+###### Art. 6 Organisation und Dauer der Ausbildung
 
-Zulassung
+<sup>1</sup> Der Staatsrat bestimmt die Normen zur Eröffnung von Klassen.
 
-Zum Vorbereitungskurs zugelassen sind Kandidatinnen und Kandidaten,
-die ein eidgenössisches Berufsmaturitätszeugnis erworben haben.
-1
+<sup>2</sup> Die Passerelle Dubs ist ein einjähriger Vorbereitungskurs, der sich in zwei Semester aufteilt.
 
-Kandidatinnen und Kandidaten, die bei Ablauf der Anmeldefrist noch kein
-Berufsmaturitätszeugnis vorweisen können, werden unter Vorbehalt des
-nachträglichen Nachweises des erforderlichen Ausweises zugelassen.
-2
+###### Art. 7 Unterrichtssprache
 
-Die Zulassungen werden bis zur Ausschöpfung der verfügbaren Plätze
-"sur Dossier" validiert.
-3
+<sup>1</sup> Die Sprache, in der an der Schule offiziell unterrichtet wird, gilt als Sprache I.
 
-Die Anzahl Plätze ist auf 25 pro Klasse beschränkt. Jede anerkannte
-Schule kann pro Schuljahr eine Klasse eröffnen.
-4
+<sup>2</sup> … \*
 
-Das Departement für Bildung und Sicherheit (nachfolgend: das Departement) kann, falls notwendig, zusätzliche Zulassungsbedingungen festlegen.
-5
+###### Art. 8 Unterrichtsfächer
 
-Kandidatinnen und Kandidaten, die die Ergänzungsprüfung der SMK zweimal nicht bestanden haben (endgültiges Nichtbestehen), werden nicht zugelassen.
-6
+<sup>1</sup> Es werden folgende Fächer unterrichtet:
 
-Art. 6
-1
+- a) Sprache I (Deutsch, bzw. Französisch);
+- b) \* Sprache II (Französisch oder Englisch, bzw. Deutsch oder Englisch);
+- c) Mathematik;
+- d) Naturwissenschaften (Biologie, Chemie und Physik);
+- e) Geistes- und Sozialwissenschaften (Geschichte und Geografie).
 
-Organisation und Dauer der Ausbildung
+###### Art. 9 Bildungsinhalte und Verfahren
 
-Der Staatsrat bestimmt die Normen zur Eröffnung von Klassen.
+<sup>1</sup> Der Kanton Wallis übernimmt die von der SMK festgelegten Bildungsziele und -inhalte, Prüfungsverfahren und Beurteilungskriterien sowie die Bestehensnormen gemäss Artikel 11 der Verordnung über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen vom 2. Februar 2011. \*
 
-Die Passerelle Dubs ist ein einjähriger Vorbereitungskurs, der sich in zwei
-Semester aufteilt.
-2
+###### Art. 10 Während des Jahres erzielte Noten \*
 
-Art. 7
+<sup>1</sup> Während des Jahres finden an bestimmten, den Kandidatinnen und Kandidaten angekündigten Daten obligatorische Zwischenbeurteilungen statt. Die Ergebnisse dieser Beurteilungen dienen lediglich als Anhaltspunkt. \*
 
-Unterrichtssprache
+<sup>2</sup> … \*
 
-Die Sprache, in der an der Schule offiziell unterrichtet wird, gilt als Sprache I.
-1
+<sup>3</sup> … \*
 
-Französisch bzw. Deutsch ist zwingend die zweite Unterrichtssprache
-(Sprache II).
-2
+<sup>4</sup> Die während des Schuljahrs erzielten Noten fliessen in die Berechnung der Abschlussnoten der Ergänzungsprüfung nicht mit ein.
 
-3
+# 3 Prüfungsverfahren
 
-413.113
-Art. 8
-1
+## 3.1 Zulassung
 
-Unterrichtsfächer
+###### Art. 11 Zulassung zur Ergänzungsprüfung
 
-Es werden folgende Fächer unterrichtet:
+<sup>1</sup> Die Zulassung zur Prüfungssession können nur Kandidatinnen und Kandidaten beantragen, die folgende Bedingungen kumulativ erfüllen:
 
-a)
-b)
-c)
-d)
-e)
+- a) \* …
+- b) sämtliche im Studienprogramm vorgesehenen Kurse wurden besucht; und
+- c) das Total der Absenzen beträgt unabhängig vom Grund nicht mehr als 20 Prozent aller erteilten Kurse. Jede Absenz muss begründet und berechtigt sein.
 
-Sprache I (Deutsch, bzw. Französisch);
-Sprache II (Französisch, bzw. Deutsch);
-Mathematik;
-Naturwissenschaften (Biologie, Chemie und Physik);
-Geistes- und Sozialwissenschaften (Geschichte und Geografie).
+<sup>2</sup> Das Departement kann ausnahmsweise die Zulassung von Kandidatinnen und Kandidaten bewilligen, die die unter Absatz 1 Buchstabe c des vorliegenden Reglements vorgesehenen Bedingungen nicht erfüllen. \*
 
-Art. 9
+<sup>3</sup> Es obliegt der Schuldirektion, die Kandidatinnen und Kandidaten schriftlich über die geltenden Bestimmungen zu informieren.
 
-Bildungsinhalte und Verfahren
+###### Art. 12 Anmeldung zur Prüfung
 
-Der Kanton Wallis übernimmt die von der SMK festgelegten Bildungsziele
-und -inhalte, Prüfungsverfahren und Beurteilungskriterien sowie die Bestehensnormen gemäss Artikel 11 der Verordnung über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom
-2. Februar 2011.
-1
+<sup>1</sup> Die Kandidatinnen und Kandidaten müssen entsprechend den Weisungen des Departements bei ihrer Schulleitung folgende Dokumente hinterlegen:
 
-Art. 10
+- a) ein schriftliches Gesuch zur Zulassung zur Ergänzungsprüfung mittels des offiziellen Anmeldeformulars;
+- b) eine Zahlungsbestätigung für die Anmeldegebühr, deren Höhe vom Departement festgelegt wird.
 
-Bestehen des Schuljahres
+## 3.2 Prüfungen
 
-Das Bestehen des Schuljahres ist an obligatorische Zwischenbeurteilungen geknüpft, die während des Jahres zu bestimmten, den Kandidatinnen
-und Kandidaten angekündigten Daten stattfinden.
-1
+### 3.2.1 Durchführung der Ergänzungsprüfung
 
-Das Jahr gilt als bestanden, wenn die Kandidatin/der Kandidat während
-des Jahres in den unter Artikel 17 erwähnten Fächern, für die eine Prüfung
-abgelegt wird, ein Total von mindestens 20 Punkten erreicht.
-2
+###### Art. 13 Prüfungssession
 
-Die Noten der Zwischenprüfungen werden gemäss Artikel 19, 20 und 22
-des vorliegenden Reglements vergeben und berechnet.
-3
+<sup>1</sup> Die Prüfung wird in einer einzigen Session als Gesamtprüfung abgelegt, die grundsätzlich während der üblichen Session der Maturitätsprüfungen stattfindet.
 
-Die während des Schuljahrs erzielten Noten fliessen in die Berechnung
-der Abschlussnoten der Ergänzungsprüfung nicht mit ein.
-4
+###### Art. 14 Prüfungsaufsicht
 
-4
+<sup>1</sup> Die Prüfungen finden unter dem Vorsitz eines Vertreters der kantonalen Mittelschulkommission und unter Mitarbeit von Experten statt, die von der jeweiligen Schuldirektion und vom Departement vorgeschlagen werden.
 
-413.113
-3 Prüfungsverfahren
-3.1 Zulassung
-Art. 11
+<sup>2</sup> Das Departement ist damit beauftragt, innerhalb der kantonalen Schulen, die die Passerelle Dubs anbieten, für einen einheitlichen Schwierigkeitsgrad und Bewertungsmodus zu sorgen.
 
-Zulassung zur Ergänzungsprüfung
+###### Art. 15 Durchführung der Prüfungen
 
-Die Zulassung zur Prüfungssession können nur Kandidatinnen und Kandidaten beantragen, die folgende Bedingungen kumulativ erfüllen:
-1
+<sup>1</sup> Die Durchführung und die Beaufsichtigung der Prüfungen obliegen der Direktion der entsprechenden Schule unter der Kontrolle des Departements.
 
-a)
-b)
-c)
+<sup>2</sup> Die Daten müssen dem Departement zur Genehmigung unterbreitet werden.
 
-der einjährige Vorbereitungskurs wurde bestanden;
-sämtliche im Studienprogramm vorgesehenen Kurse wurden besucht;
-und
-das Total der Absenzen beträgt unabhängig vom Grund nicht mehr als
-20 Prozent aller erteilten Kurse. Jede Absenz muss begründet und
-berechtigt sein.
+<sup>3</sup> Wenn die Umstände es rechtfertigen, kann das Departement auf Antrag der Schuldirektion ausserordentliche Prüfungen durchführen.
 
-Das Departement kann ausnahmsweise die Zulassung von Kandidatinnen
-und Kandidaten bewilligen, die die unter Absatz 1 Buchstabe a und c des
-vorliegenden Reglements vorgesehenen Bedingungen nicht erfüllen.
-2
+###### Art. 16 Anwesenheit von Drittpersonen
 
-Es obliegt der Schuldirektion, die Kandidatinnen und Kandidaten schriftlich
-über die geltenden Bestimmungen zu informieren.
-3
+<sup>1</sup> Es sind nur folgende Personen berechtigt, den Prüfungen beizuwohnen: die Aufsichtspersonen, die Lehrperson, der Experte, der Schuldirektor, der Schulinspektor sowie die Vertreter des Departements und der SMK.
 
-Art. 12
+### 3.2.2 Bestehensnormen
 
-Anmeldung zur Prüfung
+###### Art. 17 Prüfungsfächer
 
-Die Kandidatinnen und Kandidaten müssen entsprechend den Weisungen
-des Departements bei ihrer Schulleitung folgende Dokumente hinterlegen:
-1
+<sup>1</sup> Die Ergänzungsprüfungen werden in folgenden Fächern abgelegt:
 
-a)
-b)
+- a) Sprache I (Deutsch, bzw. Französisch);
+- b) \* Sprache II (Französisch oder Englisch, bzw. Deutsch oder Englisch);
+- c) Mathematik;
+- d) Naturwissenschaften (Biologie, Chemie und Physik);
+- e) Geistes- und Sozialwissenschaften (Geschichte und Geografie).
 
-ein schriftliches Gesuch zur Zulassung zur Ergänzungsprüfung mittels
-des offiziellen Anmeldeformulars;
-eine Zahlungsbestätigung für die Anmeldegebühr, deren Höhe vom
-Departement festgelegt wird.
+###### Art. 18 Form und Dauer der Prüfung
 
-3.2 Prüfungen
-3.2.1 Durchführung der Ergänzungsprüfung
-Art. 13
+<sup>1</sup> Die Prüfungen finden in folgender Form und Dauer statt:
 
-Prüfungssession
+- a) Sprache I: schriftliche (4 Stunden) und mündliche Prüfung (15 Minuten mit 15 Minuten Vorbereitungszeit);
+- b) Sprache II: schriftliche (3 Stunden) und mündliche Prüfung (15 Minuten mit 15 Minuten Vorbereitungszeit);
+- c) Mathematik: schriftliche (3 Stunden) und mündliche Prüfung (15 Minuten ohne Vorbereitungszeit);
+- d) Naturwissenschaften (Biologie, Chemie und Physik): schriftliche Prüfung (4 Stunden, aufgeteilt in drei Teile mit je 80 Minuten Prüfungsdauer und einer Pause von 15 Minuten zwischen den einzelnen Teilen);
+- e) Geistes- und Sozialwissenschaften (Geschichte und Geografie): schriftliche Prüfung (4 Stunden, aufgeteilt in zwei Teile mit je 2 Stunden Prüfungsdauer und einer Pause von 15 Minuten zwischen den beiden Teilen).
 
-Die Prüfung wird in einer einzigen Session als Gesamtprüfung abgelegt,
-die grundsätzlich während der üblichen Session der Maturitätsprüfungen
-stattfindet.
-1
+###### Art. 19 Notenskala
 
-5
+<sup>1</sup> Der Wert jeder schriftlichen und mündlichen Prüfung ist in den folgenden Noten auszudrücken:
 
-413.113
-Art. 14
+- a) 6; 5.5; 5; 4.5 und 4 für genügende Leistungen;
+- b) 3.5; 3; 2.5; 2; 1.5 und 1 für ungenügende Leistungen.
 
-Prüfungsaufsicht
+<sup>2</sup> Die Note 1 kann gegeben werden, wenn die Antwort verweigert wird oder Betrug vorliegt.
 
-Die Prüfungen finden unter dem Vorsitz eines Vertreters der kantonalen
-Mittelschulkommission und unter Mitarbeit von Experten statt, die von der
-jeweiligen Schuldirektion und vom Departement vorgeschlagen werden.
-1
+###### Art. 20 Berechnung und Vergabe der Noten
 
-Das Departement ist damit beauftragt, innerhalb der kantonalen Schulen,
-die die Passerelle Dubs anbieten, für einen einheitlichen Schwierigkeitsgrad
-und Bewertungsmodus zu sorgen.
-2
+<sup>1</sup> Die Punktzahl ist die Summe der Noten in den fünf Fächern, die alle gleich gewichtet werden.
 
-Art. 15
+<sup>2</sup> In den Fächern mit schriftlichen und mündlichen Prüfungen ist die Schlussnote das arithmetische Mittel beider Prüfungen. \*
 
-Durchführung der Prüfungen
+<sup>3</sup> Die Notendurchschnitte werden auf den Hundertstel berechnet und nach dem üblichen System auf eine halbe Note auf- oder abgerundet (z.B. 5.24 = 5.0; 4.25 = 4.5). \*
 
-Die Durchführung und die Beaufsichtigung der Prüfungen obliegen der Direktion der entsprechenden Schule unter der Kontrolle des Departements.
-1
+<sup>4</sup> Für die Bereiche Naturwissenschaften und Geistes- und Sozialwissenschaften bestimmen die Ergebnisse der einzelnen Teilprüfungen zu gleichen Teilen die Endnote.
 
-Die Daten müssen dem Departement zur Genehmigung unterbreitet werden.
-2
+<sup>5</sup> Die Noten der schriftlichen und mündlichen Prüfungen werden gemeinsam vom Examinator und dem Experten festgelegt. Der Examinator schlägt eine Note vor, über die der Experte letztlich entscheidet.
 
-Wenn die Umstände es rechtfertigen, kann das Departement auf Antrag
-der Schuldirektion ausserordentliche Prüfungen durchführen.
-3
+### 3.2.3 Prüfungsverfahren
 
-Art. 16
+###### Art. 21 Ergänzungsprüfungen
 
-Anwesenheit von Drittpersonen
+<sup>1</sup> Die Vergabe des Zeugnisses ist an das Bestehen der Ergänzungsprüfung geknüpft.
 
-Es sind nur folgende Personen berechtigt, den Prüfungen beizuwohnen:
-die Aufsichtspersonen, die Lehrperson, der Experte, der Schuldirektor, der
-Schulinspektor sowie die Vertreter des Departements und der SMK.
-1
+###### Art. 22 Bestehensnormen
 
-3.2.2 Bestehensnormen
-Art. 17
-1
+<sup>1</sup> Die Prüfung ist bestanden, wenn die Kandidatin oder der Kandidat:
 
-Die Ergänzungsprüfungen werden in folgenden Fächern abgelegt:
+- a) mindestens 20 Punkte erreicht;
+- b) nicht mehr als zwei Noten unter 4 hat; und
+- c) keine Note unter 2 hat.
 
-a)
-b)
-c)
-d)
-e)
+<sup>2</sup> Die Prüfung ist nicht bestanden, wenn die Kandidatin oder der Kandidat:
 
-6
+- a) die Voraussetzungen nach Absatz 1 nicht erfüllt;
+- b) ohne rechtzeitige Angabe triftiger Gründe der Prüfung fernbleibt;
+- c) ohne Bewilligung die angefangene Prüfung nicht fortsetzt;
+- d) sich unerlaubter Hilfsmittel bedient oder sich andere Unredlichkeiten zu Schulden kommen lässt.
 
-Prüfungsfächer
+###### Art. 23 Betrug
 
-Sprache I (Deutsch, bzw. Französisch);
-Sprache II (Französisch, bzw. Deutsch);
-Mathematik;
-Naturwissenschaften (Biologie, Chemie und Physik);
-Geistes- und Sozialwissenschaften (Geschichte und Geografie).
+<sup>1</sup> Jeder Betrug kann mit Sanktionen bestraft werden und hat das Einschreiten der Aufsichtsperson oder des Experten zur Folge. Solange die Sanktion nicht verhängt ist, setzt die Kandidatin/der Kandidat die Prüfung fort.
 
-413.113
-Art. 18
-1
+<sup>2</sup> In allen Fällen von Betrug richtet die Aufsichtsperson oder der Experte unmittelbar einen schriftlichen Bericht an die Schuldirektion. Diese hört die Kandidatin/den Kandidaten so bald wie möglich an. Sie leitet den Bericht und das Protokoll der Anhörung zusammen mit ihrem Strafantrag sofort an den Präsidenten der kantonalen Mittelschulkommission weiter. Die Kommission legt die Strafe fest, die vom Ausschluss von den Prüfungen bis zum Verlust des Anrechts auf das Zeugnis gehen kann.
 
-Form und Dauer der Prüfung
+<sup>3</sup> Während der schriftlichen Prüfungen ist es den Kandidatinnen und Kandidaten verboten, den Saal zu verlassen.
 
-Die Prüfungen finden in folgender Form und Dauer statt:
+<sup>4</sup> Die Bestimmungen dieses Artikels und die Liste der vom Departement gemäss Richtlinien der SMK bewilligten Hilfsmittel werden den Kandidatinnen und Kandidaten vor der Prüfungssession ausdrücklich mitgeteilt.
 
-a)
-b)
-c)
-d)
+###### Art. 24 Rückzug während der Prüfungssession
 
-e)
+<sup>1</sup> Zieht sich eine Kandidatin/ein Kandidat während der Session zurück, hat sie/er nicht bestanden. Vorbehalten bleiben Fälle höherer Gewalt, über die das Departement entscheidet.
 
-Sprache I: schriftliche (4 Stunden) und mündliche Prüfung (15 Minuten mit 15 Minuten Vorbereitungszeit);
-Sprache II: schriftliche (3 Stunden) und mündliche Prüfung (15 Minuten mit 15 Minuten Vorbereitungszeit);
-Mathematik: schriftliche (3 Stunden) und mündliche Prüfung (15 Minuten ohne Vorbereitungszeit);
-Naturwissenschaften (Biologie, Chemie und Physik): schriftliche Prüfung (4 Stunden, aufgeteilt in drei Teile mit je 80 Minuten Prüfungsdauer und einer Pause von 15 Minuten zwischen den einzelnen Teilen);
-Geistes- und Sozialwissenschaften (Geschichte und Geografie):
-schriftliche Prüfung (4 Stunden, aufgeteilt in zwei Teile mit je 2 Stunden Prüfungsdauer und einer Pause von 15 Minuten zwischen den
-beiden Teilen).
+###### Art. 25 Wiederholung der Prüfung
 
-Art. 19
+<sup>1</sup> Besteht ein Kandidat oder eine Kandidatin die Prüfung nicht, ist er oder sie ein zweites und letztes Mal zur ordentlichen Session zugelassen, darf aber die Kurse des Passerelle-Jahres nicht noch mal besuchen. \*
 
-Notenskala
+<sup>2</sup> Die Fächer, in denen eine Abschlussnote von mindestens 5.0 erzielt wurde, gelten als abgeschlossen und fliessen unverändert in die Berechnung der Punkte der zweiten und letzten Session mit ein. \*
 
-Der Wert jeder schriftlichen und mündlichen Prüfung ist in den folgenden
-Noten auszudrücken:
-1
+<sup>3</sup> Die Kandidatin/der Kandidat, die/der die Prüfung wiederholt, muss erneut die volle Einschreibegebühr bezahlen.
 
-a)
-b)
+###### Art. 26 Angaben auf dem Zeugnis
 
-6; 5.5; 5; 4.5 und 4 für genügende Leistungen;
-3.5; 3; 2.5; 2; 1.5 und 1 für ungenügende Leistungen.
+<sup>1</sup> Das vom Departement ausgestellte Zeugnis über die bestandene Ergänzungsprüfung enthält:
 
-Die Note 1 kann gegeben werden, wenn die Antwort verweigert wird oder
-Betrug vorliegt.
-2
+- a) die Aufschrift "Schweizerische Eidgenossenschaft" sowie die Kantonsbezeichnung;
+- b) Angaben zur Schule und dem Standort-Kanton;
+- c) \* der Vermerk "Zeugnis zur Ergänzungsprüfung Passerelle, ausgestellt nach Verordnung über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen vom 2. Februar 2011 und Reglement der EDK über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen vom 17. März 2011";
+- d) Angaben zur Kandidatin/zum Kandidaten: Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) sowie Geburtsdatum;
+- e) \* Angaben zum Typus des Berufsmaturazeugnisses oder des Fachmaturitätszeugnisses und Ausstellungsdatum;
+- f) die Angaben des Schuljahres, in dem die Inhaberin oder der Inhaber die Schule besucht hat;
+- g) die in den Fächern und Teilbereichen erzielten Noten;
+- h) der Hinweis, wonach das Zeugnis schweizweit anerkannt ist;
+- i) die Unterschrift der Schuldirektion und der zuständigen kantonalen Behörde sowie Ort und Datum.
 
-Art. 20
+###### Art. 27 Notenblatt zur Ergänzungsprüfung
 
-Berechnung und Vergabe der Noten
+<sup>1</sup> Das Notenblatt als Beilage zum Diplom enthält den Namen der Inhaberin/des Inhabers sowie die Unterschrift des Schuldirektors.
 
-Die Punktzahl ist die Summe der Noten in den fünf Fächern, die alle
-gleich gewichtet werden.
-1
+<sup>2</sup> Es gibt Auskunft über die erzielten Noten gemäss Artikel 19, 20 und 22 des vorliegenden Reglements.
 
-In den Fächern mit schriftlichen und mündlichen Prüfungen ist die
-Schlussnote das arithmetische Mittel beider Prüfungen.
-2
+# 4 Beschwerdeverfahren
 
-Die Notendurchschnitte werden auf den Hundertstel berechnet und nach
-dem üblichen System auf Zehntel auf- oder abgerundet (z.B. 5.29 = 5.3;
-4.25 = 4.3; 3.54 = 3.5).
-3
+###### Art. 28 Rechtsweg und Beschwerdeverfahren
 
-Für die Bereiche Naturwissenschaften und Geistes- und Sozialwissenschaften bestimmen die Ergebnisse der einzelnen Teilprüfungen zu gleichen Teilen die Endnote.
-4
+<sup>1</sup> Gegen Verfügungen des Departements im Zusammenhang mit dem vorliegenden Reglement kann innert 30 Tagen seit deren Eröffnung beim Staatsrat Beschwerde eingereicht werden.
 
-7
+<sup>2</sup> Das Beschwerdeverfahren richtet sich nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 (VVRG).
 
-413.113
-Die Noten der schriftlichen und mündlichen Prüfungen werden gemeinsam
-vom Examinator und dem Experten festgelegt. Der Examinator schlägt eine
-Note vor, über die der Experte letztlich entscheidet.
-5
+<sup>3</sup> Folgende Verfügungen können Gegenstand einer Beschwerde bilden:
 
-3.2.3 Prüfungsverfahren
-Art. 21
+- a) die Zulassung zur Ergänzungsprüfung;
+- b) die Sanktionen bei Betrug;
+- c) die Verweigerung des Zeugnisses zur bestandenen Ergänzungsprüfung.
 
-Ergänzungsprüfungen
+# 5 Schlussbestimmungen
 
-Die Vergabe des Zeugnisses ist an das Bestehen der Ergänzungsprüfung
-geknüpft.
-1
+###### Art. 29 Unvorgesehene Fälle
 
-Art. 22
-1
+<sup>1</sup> Für die Kandidatinnen und Kandidaten gelten die Bestimmungen des allgemeinen Reglements über die Mittelschulen vom 17. Dezember 2003 sowie die Weisungen des Departements.
 
-Die Prüfung ist bestanden, wenn die Kandidatin oder der Kandidat:
+<sup>2</sup> Alle unvorgesehenen Fälle fallen in die Zuständigkeit des Departements.
 
-a)
-b)
-c)
-2
+###### Art. 30 Inkrafttreten
 
-Bestehensnormen
+<sup>1</sup> Das vorliegende Reglement tritt am 1. Februar 2016 in Kraft.
 
-mindestens 20 Punkte erreicht;
-nicht mehr als zwei Noten unter 4 hat; und
-keine Note unter 2 hat.
+CSW BO/Abl. 11/2016
 
-Die Prüfung ist nicht bestanden, wenn die Kandidatin oder der Kandidat:
+# Änderungstabelle - Nach Beschluss
 
-a)
-b)
-c)
-d)
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 24.02.2016 | 01.02.2016 | Erlass | Erstfassung | BO/Abl. 11/2016 |
+| 26.04.2017 | 01.09.2017 | Erlasstitel | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 1 Abs. 1 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 2 Abs. 1 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 3 Abs. 1 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 4 Abs. 1 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 5 Abs. 1 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 5 Abs. 2 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 5 Abs. 4 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 7 Abs. 2 | aufgehoben | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 8 Abs. 1, b) | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 9 Abs. 1 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 17 Abs. 1, b) | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 20 Abs. 2 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 26 Abs. 1, c) | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 26 Abs. 1, e) | geändert | BO/Abl. 18/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 1 Abs. 1 | geändert | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 5 Abs. 5 | geändert | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 10 | Titel geändert | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 10 Abs. 1 | geändert | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 10 Abs. 2 | aufgehoben | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 10 Abs. 3 | aufgehoben | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 11 Abs. 1, a) | aufgehoben | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 11 Abs. 2 | geändert | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 20 Abs. 3 | geändert | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 25 Abs. 1 | geändert | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 25 Abs. 2 | geändert | BO/Abl. 44/2017 |
 
-die Voraussetzungen nach Absatz 1 nicht erfüllt;
-ohne rechtzeitige Angabe triftiger Gründe der Prüfung fernbleibt;
-ohne Bewilligung die angefangene Prüfung nicht fortsetzt;
-sich unerlaubter Hilfsmittel bedient oder sich andere Unredlichkeiten
-zu Schulden kommen lässt.
+# Änderungstabelle - Nach Artikel
 
-Art. 23
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 24.02.2016 | 01.02.2016 | Erstfassung | BO/Abl. 11/2016 |
+| Erlasstitel | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 1 Abs. 1 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 1 Abs. 1 | 25.10.2017 | 01.08.2017 | geändert | BO/Abl. 44/2017 |
+| Art. 2 Abs. 1 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 3 Abs. 1 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 4 Abs. 1 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 5 Abs. 1 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 5 Abs. 2 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 5 Abs. 4 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 5 Abs. 5 | 25.10.2017 | 01.08.2017 | geändert | BO/Abl. 44/2017 |
+| Art. 7 Abs. 2 | 26.04.2017 | 01.09.2017 | aufgehoben | BO/Abl. 18/2017 |
+| Art. 8 Abs. 1, b) | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 9 Abs. 1 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 10 | 25.10.2017 | 01.08.2017 | Titel geändert | BO/Abl. 44/2017 |
+| Art. 10 Abs. 1 | 25.10.2017 | 01.08.2017 | geändert | BO/Abl. 44/2017 |
+| Art. 10 Abs. 2 | 25.10.2017 | 01.08.2017 | aufgehoben | BO/Abl. 44/2017 |
+| Art. 10 Abs. 3 | 25.10.2017 | 01.08.2017 | aufgehoben | BO/Abl. 44/2017 |
+| Art. 11 Abs. 1, a) | 25.10.2017 | 01.08.2017 | aufgehoben | BO/Abl. 44/2017 |
+| Art. 11 Abs. 2 | 25.10.2017 | 01.08.2017 | geändert | BO/Abl. 44/2017 |
+| Art. 17 Abs. 1, b) | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 20 Abs. 2 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 20 Abs. 3 | 25.10.2017 | 01.08.2017 | geändert | BO/Abl. 44/2017 |
+| Art. 25 Abs. 1 | 25.10.2017 | 01.08.2017 | geändert | BO/Abl. 44/2017 |
+| Art. 25 Abs. 2 | 25.10.2017 | 01.08.2017 | geändert | BO/Abl. 44/2017 |
+| Art. 26 Abs. 1, c) | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 26 Abs. 1, e) | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
 
-Betrug
-
-Jeder Betrug kann mit Sanktionen bestraft werden und hat das Einschreiten der Aufsichtsperson oder des Experten zur Folge. Solange die Sanktion
-nicht verhängt ist, setzt die Kandidatin/der Kandidat die Prüfung fort.
-1
-
-In allen Fällen von Betrug richtet die Aufsichtsperson oder der Experte unmittelbar einen schriftlichen Bericht an die Schuldirektion. Diese hört die
-Kandidatin/den Kandidaten so bald wie möglich an. Sie leitet den Bericht
-und das Protokoll der Anhörung zusammen mit ihrem Strafantrag sofort an
-den Präsidenten der kantonalen Mittelschulkommission weiter. Die Kommission legt die Strafe fest, die vom Ausschluss von den Prüfungen bis
-zum Verlust des Anrechts auf das Zeugnis gehen kann.
-2
-
-Während der schriftlichen Prüfungen ist es den Kandidatinnen und Kandidaten verboten, den Saal zu verlassen.
-3
-
-8
-
-413.113
-Die Bestimmungen dieses Artikels und die Liste der vom Departement gemäss Richtlinien der SMK bewilligten Hilfsmittel werden den Kandidatinnen
-und Kandidaten vor der Prüfungssession ausdrücklich mitgeteilt.
-4
-
-Art. 24
-
-Rückzug während der Prüfungssession
-
-Zieht sich eine Kandidatin/ein Kandidat während der Session zurück, hat
-sie/er nicht bestanden. Vorbehalten bleiben Fälle höherer Gewalt, über die
-das Departement entscheidet.
-1
-
-Art. 25
-
-Wiederholung der Prüfung
-
-Besteht eine Kandidatin/ein Kandidat die Prüfung nicht, kann sie/er ein
-letztes Mal zur ordentlichen Session zugelassen werden, wenn sie/er alle
-Kurse des Passerelle-Jahres erneut besucht hat.
-1
-
-In den Fächern, in denen sie/er mindestens eine Prüfungsnote von 5.0 erzielt hat, wird sie/er vom Kursbesuch und der Prüfung dispensiert. In diesem Fall werden die Noten übernommen und fliessen in die Berechnung
-der Punkte der zweiten und letzten Session mit ein.
-2
-
-Die Kandidatin/der Kandidat, die/der die Prüfung wiederholt, muss erneut
-die volle Einschreibegebühr bezahlen.
-3
-
-Art. 26
-
-Angaben auf dem Zeugnis
-
-Das vom Departement ausgestellte Zeugnis über die bestandene Ergänzungsprüfung enthält:
-1
-
-a)
-b)
-c)
-
-d)
-
-die Aufschrift "Schweizerische Eidgenossenschaft" sowie die Kantonsbezeichnung;
-Angaben zur Schule und dem Standort-Kanton;
-der Vermerk "Zeugnis zur Ergänzungsprüfung Passerelle, ausgestellt
-nach Verordnung über die Ergänzungsprüfung für die Zulassung von
-Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 2. Februar 2011
-und Reglement der EDK über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 17.
-März 2011";
-Angaben zur Kandidatin/zum Kandidaten: Name, Vorname, Heimatort
-(für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) sowie Geburtsdatum;
-9
-
-413.113
-e)
-f)
-g)
-h)
-i)
-
-Angaben zum Typus des Berufsmaturazeugnisses und Ausstellungsdatum;
-die Angaben des Schuljahres, in dem die Inhaberin oder der Inhaber
-die Schule besucht hat;
-die in den Fächern und Teilbereichen erzielten Noten;
-der Hinweis, wonach das Zeugnis schweizweit anerkannt ist;
-die Unterschrift der Schuldirektion und der zuständigen kantonalen
-Behörde sowie Ort und Datum.
-
-Art. 27
-
-Notenblatt zur Ergänzungsprüfung
-
-Das Notenblatt als Beilage zum Diplom enthält den Namen der
-Inhaberin/des Inhabers sowie die Unterschrift des Schuldirektors.
-1
-
-Es gibt Auskunft über die erzielten Noten gemäss Artikel 19, 20 und 22
-des vorliegenden Reglements.
-2
-
-4 Beschwerdeverfahren
-Art. 28
-
-Rechtsweg und Beschwerdeverfahren
-
-Gegen Verfügungen des Departements im Zusammenhang mit dem vorliegenden Reglement kann innert 30 Tagen seit deren Eröffnung beim
-Staatsrat Beschwerde eingereicht werden.
-1
-
-Das Beschwerdeverfahren richtet sich nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976
-(VVRG).
-2
-
-3
-
-Folgende Verfügungen können Gegenstand einer Beschwerde bilden:
-
-a)
-b)
-c)
-
-10
-
-die Zulassung zur Ergänzungsprüfung;
-die Sanktionen bei Betrug;
-die Verweigerung des Zeugnisses zur bestandenen Ergänzungsprüfung.
-
-413.113
-5 Schlussbestimmungen
-Art. 29
-
-Unvorgesehene Fälle
-
-Für die Kandidatinnen und Kandidaten gelten die Bestimmungen des allgemeinen Reglements über die Mittelschulen vom 17. Dezember 2003 sowie die Weisungen des Departements.
-1
-
-2
-
-Alle unvorgesehenen Fälle fallen in die Zuständigkeit des Departements.
-
-Art. 30
-1
-
-Inkrafttreten
-
-Das vorliegende Reglement tritt am 1. Februar 2016 in Kraft.
-
-11
-
-413.113
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-24.02.2016
-
-12
-
-Inkrafttreten
-01.02.2016
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 11/2016
-
-413.113
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-24.02.2016
-
-Inkrafttreten
-01.02.2016
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 11/2016
-
-13
+[^1]: Im vorliegenden Reglement gilt die Bezeichnung der Person oder Funktion ausnahmslos für Mann und Frau.
