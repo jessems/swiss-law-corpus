@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "151.2"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/81218/de"
+version: "2017-09-01"
+source: "https://www.lexfind.ch/tolv/81223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16433"
 format: "pdf"
 ---
@@ -14,10 +14,11 @@ Gesetzessammlung des Kantons St.Gallen
 151.2
 
 Gemeindegesetz
-vom 21. April 2009 (Stand 1. Januar 2017)
+vom 21. April 2009 (Stand 1. September 2017)
 
 Der Kantonsrat des Kantons St.Gallen
-hat von der Botschaft der Regierung vom 11. März 20081 Kenntnis genommen und
+hat von der Botschaft der Regierung vom 11. März 2008 1 Kenntnis genommen
+und
 erlässt
 als Gesetz:2
 
@@ -53,7 +54,6 @@ Spezialgemeinden sind:
 a) die Schulgemeinden;
 b) die Ortsgemeinden;
 c) die ortsbürgerlichen Korporationen;
-d) die örtlichen Korporationen.
 1
 
 1
@@ -66,6 +66,7 @@ Art. 96 in Bezug auf nebenamtliche Angestellte von Gemeinden ab 1. Januar 2013.
 nGS 44-102
 
 151.2
+d) die örtlichen Korporationen.
 Bestand und Aufgaben der Schulgemeinden richten sich nach der Gesetzgebung
 über die Volksschulen.
 2
@@ -76,8 +77,8 @@ Rechtsetzung
 a) Arten
 
 Die Gemeinde setzt Recht durch die Gemeindeordnung sowie durch Reglemente
-und Vereinbarungen. Diese ordnen allgemein verbindlich Rechte und Pflichten der
-Gemeinde und der Bürgerinnen und Bürger sowie die Organisation der Behörden.
+und Vereinbarungen. Diese ordnen allgemein verbindlich Rechte und Pflichten
+der Gemeinde und der Bürgerinnen und Bürger sowie die Organisation der Behörden.
 1
 
 2
@@ -130,16 +131,17 @@ Ist die öffentliche Auflage vorgeschrieben, werden Gegenstand, Ort und Dauer
 der Auflage sowie eine allfällige Rechtsmittelfrist amtlich bekannt gemacht.
 1
 
-Art. 8
-1
-
 2
+
+151.2
+Art. 8
 
 Gemeindewappen
 
+1
+
 Die politische Gemeinde führt ein Wappen.
 
-151.2
 2
 
 Die Wappen werden in einem kantonalen Wappenverzeichnis aufgeführt.
@@ -230,8 +232,7 @@ der Anerkennung durch das zuständige Departement. Dieses kann eine Minderheit z
 1
 
 Die örtliche Korporation erfüllt einzelne Aufgaben, die nicht von der politischen
-Gemeinde übernommen worden sind, wie Versorgung mit Wasser und Elektrizität,
-öffentliche Beleuchtung oder Abwasserreinigung.
+Gemeinde übernommen worden sind, wie Versorgung mit Wasser und Elektrizität, öffentliche Beleuchtung oder Abwasserreinigung.
 2
 
 Art. 17
@@ -310,7 +311,7 @@ Die Bürgerschaft übt an der Urne die ihr vorbehaltenen Befugnisse aus.
 Der Rat besorgt die laufenden Geschäfte und stellt dem Parlament Anträge.
 
 2. Gemeinde mit Bürgerversammlung
-a) Kompetenzen der Bürgerschaf
+a) Kompetenzen der Bürgerschaft
 Art. 22
 
 (3.2.)
@@ -319,8 +320,7 @@ Art. 22
 Zuständigkeit gemäss Gesetz
 a) obligatorische Abstimmungen
 
-Die Bürgerschaft wählt die Vorsitzende oder den Vorsitzenden und die Mitglieder
-des Rates sowie die Mitglieder der Geschäftsprüfungskommission.
+Die Bürgerschaft wählt die Vorsitzende oder den Vorsitzenden und die Mitglieder des Rates sowie die Mitglieder der Geschäftsprüfungskommission.
 1
 
 Die Gemeindeordnung kann die Wahl der oder des Vorsitzenden eines Ressorts
@@ -364,10 +364,13 @@ Vollzugsjahr den Kredit beschlossen hat;
 c) Geschäftsreglement von Rat, Kommissionen der Verwaltung und Geschäftsprüfungskommission.
 1
 
-Die Gemeindeordnung oder referendumspflichtige Reglemente können Vollzugsvorschriften des Rates vom Referendum ausnehmen.
+Die Gemeindeordnung oder referendumspflichtige Reglemente
+Vollzugsvorschriften des Rates vom Referendum ausnehmen.
 2
 
 Art. 25
+
+können
 
 Grundsatzabstimmungen
 
@@ -375,10 +378,9 @@ Grundsatzabstimmungen
 kann der Rat eine Abstimmung anordnen.
 1
 
-Das Ergebnis der Grundsatzabstimmung bindet den Rat bei der Ausarbeitung des
-in Aussicht genommenen Beschlusses. In seiner Stellungnahme ist der Rat jedoch
-frei. Die Bindung erstreckt sich nicht auf spätere Verfahren, in denen die gleiche
-Frage wieder aufgegriffen wird.
+Das Ergebnis der Grundsatzabstimmung bindet den Rat bei der Ausarbeitung
+des in Aussicht genommenen Beschlusses. In seiner Stellungnahme ist der Rat jedoch frei. Die Bindung erstreckt sich nicht auf spätere Verfahren, in denen die
+gleiche Frage wieder aufgegriffen wird.
 2
 
 6
@@ -407,7 +409,8 @@ Gemeindeordnung dies bestimmt, eine Minderheit es verlangt. Die Vorlage
 kann trotzdem nach Massgabe von Bst. b behandelt werden.
 3
 
-Gemeindeordnung, Jahresrechnung, Voranschlag und Steuerfuss werden der Bürgerversammlung vorgelegt. Ein Drittel der Bürgerversammlung kann für die
+Gemeindeordnung, Jahresrechnung, Voranschlag und Steuerfuss werden der
+Bürgerversammlung vorgelegt. Ein Drittel der Bürgerversammlung kann für die
 Schlussabstimmung zur Gemeindeordnung die Urnenabstimmung verlangen.
 4
 
@@ -474,8 +477,7 @@ Art. 30
 
 Unterlagen
 
-Mit dem Tag der Bekanntmachung werden bis zur Bürgerversammlung öffentlich
-aufgelegt:
+Mit dem Tag der Bekanntmachung werden bis zur Bürgerversammlung öffentlich aufgelegt:
 a) Gutachten und Anträge des Rates;
 b) Jahresrechnung, Amtsbericht und Voranschlag;
 c) Anträge der Geschäftsprüfungskommission.
@@ -485,7 +487,8 @@ Bürgerschaft oder Rat können beschliessen, dass die Unterlagen vollständig od
 auszugsweise jeder Stimmbürgerin und jedem Stimmbürger oder jeder Haushaltung oder auf Verlangen zugestellt werden. Werden sie den Haushaltungen zugestellt, kann jede Stimmbürgerin und jeder Stimmbürger die Unterlagen verlangen.
 2
 
-Der Stimmausweis wird den Stimmberechtigten spätestens acht Tage vor der Bürgerversammlung zugestellt.
+Der Stimmausweis wird den Stimmberechtigten spätestens acht Tage vor der
+Bürgerversammlung zugestellt.
 3
 
 Art. 31
@@ -499,8 +502,7 @@ vorweisen.
 8
 
 151.2
-Nichtstimmberechtigte werden als Zuhörende zugelassen, wenn ihnen ein getrennter Platz zugewiesen werden kann. Sie beteiligen sich nicht an Verhandlungen
-und Abstimmungen.
+Nichtstimmberechtigte werden als Zuhörende zugelassen, wenn ihnen ein getrennter Platz zugewiesen werden kann. Sie beteiligen sich nicht an Verhandlungen und Abstimmungen.
 2
 
 Der Rat kann einzelne Anträge durch nichtstimmberechtigte Fachpersonen erläutern lassen.
@@ -597,7 +599,9 @@ b) Änderungsanträge
 
 Stimmberechtigte können zu einem Gegenstand Änderungsanträge stellen.
 
-Liegen mehrere Änderungsanträge zum gleichen Gegenstand vor, werden die Änderungsanträge einander gegenübergestellt, bis ein bereinigter Hauptantrag vorliegt.
+Liegen mehrere Änderungsanträge zum gleichen Gegenstand vor, werden die
+Änderungsanträge einander gegenübergestellt, bis ein bereinigter Hauptantrag
+vorliegt.
 2
 
 Der bereinigte Hauptantrag wird der Schlussabstimmung unterstellt. Sie wird
@@ -656,8 +660,8 @@ c) unklares Ergebnis
 Die Abstimmung wird wiederholt, wenn die Stimmenzählerinnen und Stimmenzähler über das Ergebnis im Zweifel sind.
 1
 
-Ist auch das Ergebnis der wiederholten Abstimmung unklar, werden die Stimmen
-nach Anordnung der Versammlungsleiterin oder des Versammlungsleiters laut gezählt.
+Ist auch das Ergebnis der wiederholten Abstimmung unklar, werden die Stimmen nach Anordnung der Versammlungsleiterin oder des Versammlungsleiters
+laut gezählt.
 2
 
 Art. 43
@@ -683,17 +687,14 @@ Art. 44
 
 b) Voranschlag und Steuerfuss
 
-Werden zu einzelnen Posten des Voranschlags Anträge gestellt, ist über diese und
-nachher über den bereinigten Voranschlag zu beschliessen.
+Werden zu einzelnen Posten des Voranschlags Anträge gestellt, ist über diese
+und nachher über den bereinigten Voranschlag zu beschliessen.
 1
 
-Ist nicht sofort feststellbar, welche Erhöhung oder Verminderung des Steuerfusses
-die Annahme eines Antrags erfordert, kann dieser nur verworfen oder zur Berichterstattung dem Rat überwiesen werden.
+Ist nicht sofort feststellbar, welche Erhöhung oder Verminderung des Steuerfusses die Annahme eines Antrags erfordert, kann dieser nur verworfen oder zur Berichterstattung dem Rat überwiesen werden.
 2
 
-Wird die Änderung des Steuerfusses beantragt, ist ein bestimmter Steuerfuss vorzuschlagen. Wird Herabsetzung verlangt, sind gleichzeitig zahlenmässig bestimmte
-Anträge auf Änderung des Voranschlags zu stellen, damit ein Aufwandüberschuss
-vermieden werden kann.
+Wird die Änderung des Steuerfusses beantragt, ist ein bestimmter Steuerfuss vorzuschlagen. Wird Herabsetzung verlangt, sind gleichzeitig zahlenmässig bestimmte Anträge auf Änderung des Voranschlags zu stellen, damit ein Aufwandüberschuss vermieden werden kann.
 3
 
 11
@@ -711,8 +712,7 @@ dem Aufgabenbereich der Gemeinde gestellt werden. Der Rat beantwortet diese
 Fragen mündlich oder schriftlich bis spätestens an der nächsten Bürgerversammlung.
 2
 
-Werden Anträge gestellt, deren Behandlung in die Zuständigkeit der Bürgerschaft
-fällt, können sie beraten, zur Begutachtung und Ausarbeitung eines Beschlussentwurfs an den Rat gewiesen oder verworfen werden.
+Werden Anträge gestellt, deren Behandlung in die Zuständigkeit der Bürgerschaft fällt, können sie beraten, zur Begutachtung und Ausarbeitung eines Beschlussentwurfs an den Rat gewiesen oder verworfen werden.
 3
 
 Art. 46
@@ -811,8 +811,8 @@ Bürgerversammlung aufzeichnet.
 
 Versuch und Gehilfenschaft sind strafbar.
 
-Die Vorschriften des Schweizerischen Strafgesetzbuches über Vergehen gegen den
-Volkswillen bleiben vorbehalten.
+Die Vorschriften des Schweizerischen Strafgesetzbuches über Vergehen gegen
+den Volkswillen bleiben vorbehalten.
 3
 
 Art. 52
@@ -835,7 +835,7 @@ unaufschiebbaren Geschäfte an. Für die Behandlung der übrigen Geschäfte ordn
 er eine neue Bürgerversammlung an.
 2
 
-c) Geschäfsprüfung
+c) Geschäftsprüfung
 Art. 53
 
 (3.2.3.)
@@ -860,8 +860,7 @@ Art. 54
 b) Aufgaben
 1. Prüfung von Amts- und Haushaltsführung
 
-Die Geschäftsprüfungskommission handelt ohne Weisungen des Rates und erfüllt
-ihre Aufgaben selbständig und unabhängig.
+Die Geschäftsprüfungskommission handelt ohne Weisungen des Rates und erfüllt ihre Aufgaben selbständig und unabhängig.
 1
 
 Sie prüft die Amts- und Haushaltsführung des Rates und der Verwaltung im abgelaufenen Jahr sowie die Anträge des Rates über Voranschlag und Steuerfuss für
@@ -927,8 +926,8 @@ a) Bestellung
 
 Die Gemeindeordnung bestimmt die Zahl der Mitglieder des Parlamentes.
 
-Das Parlament wird von der Bürgerschaft in sachgemässer Anwendung der Vorschriften über die Wahl des Kantonsrates gewählt. Die Gemeindeordnung kann für
-die Wahlvorbereitung andere Fristen vorsehen.
+Das Parlament wird von der Bürgerschaft in sachgemässer Anwendung der Vorschriften über die Wahl des Kantonsrates gewählt. Die Gemeindeordnung kann
+für die Wahlvorbereitung andere Fristen vorsehen.
 2
 
 Art. 59
@@ -994,7 +993,8 @@ sachgemäss angewendet.
 1
 
 Die Gemeindeordnung kann vorsehen, dass die Kontrolle des Finanzhaushalts
-anstelle eines aussenstehenden Revisionsunternehmens durch eine interne und unabhängige Kontrollstelle erfolgt. Die Kontrollstelle ist durch eine in Revisionsfragen ausgewiesene Fachperson zu leiten, die durch das Parlament gewählt wird.
+anstelle eines aussenstehenden Revisionsunternehmens durch eine interne und
+unabhängige Kontrollstelle erfolgt. Die Kontrollstelle ist durch eine in Revisionsfragen ausgewiesene Fachperson zu leiten, die durch das Parlament gewählt wird.
 2
 
 Art. 63
@@ -1097,8 +1097,8 @@ Art. 69*
 
 Stimmfähigkeit und Stimmberechtigung
 
-Stimmfähigkeit und Stimmberechtigung in den Gemeinden richten sich nach den
-Vorschriften der Kantonsverfassung.
+Stimmfähigkeit und Stimmberechtigung in den Gemeinden richten sich nach
+den Vorschriften der Kantonsverfassung.
 1
 
 In den örtlichen Korporationen kann die Gemeindeordnung den Kreis der
@@ -1107,8 +1107,7 @@ Stimmberechtigten erweitern.
 
 Als nicht stimmfähige Entmündigte nach Art. 31 Bst. b der Kantonsverfassung
 vom 10. Juni 20014 gelten Personen, die wegen dauernder Urteilsunfähigkeit unter
-umfassender Beistandschaft stehen oder durch eine mit der Vorsorge 5 beauftragten
-Person vertreten werden.
+umfassender Beistandschaft stehen oder durch eine mit der Vorsorge 5 beauftragten Person vertreten werden.
 3
 
 Art. 70
@@ -1175,9 +1174,7 @@ Referendumsbegehren über Jahresrechnung und Voranschlag haben die beanstandeten
 diese zu ändern sind.
 1
 
-Begehren auf Änderung des Steuerfusses haben einen bestimmten Steuerfuss vorzuschlagen. Wird Herabsetzung verlangt, sind gleichzeitig zahlenmässig bestimmte
-Anträge auf Änderung des Voranschlags zu stellen, damit ein Aufwandüberschuss
-vermieden werden kann.
+Begehren auf Änderung des Steuerfusses haben einen bestimmten Steuerfuss vorzuschlagen. Wird Herabsetzung verlangt, sind gleichzeitig zahlenmässig bestimmte Anträge auf Änderung des Voranschlags zu stellen, damit ein Aufwandüberschuss vermieden werden kann.
 2
 
 Art. 75
@@ -1493,13 +1490,6 @@ Das öffentlich-rechtliche Arbeitsverhältnis wird durch Reglement geordnet. Ist
 nichts anderes bestimmt, wird das Personalgesetz vom 25. Januar 20116 sachgemäss angewendet.
 2
 
-6
-
-24
-
-sGS 143.1.
-
-151.2
 Art. 96
 1
 
@@ -1535,14 +1525,25 @@ Art. 99
 
 Schweigepflicht
 
-Behördemitglieder, Verwaltungspersonal und Beauftragte sind zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet, die gemäss besonderer Vorschrift
-oder gemäss ihrer Natur geheim zu halten sind. Vorbehalten bleiben die Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 20148.*
+Behördemitglieder, Verwaltungspersonal und Beauftragte sind zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet, die gemäss besonderer Vorschrift oder gemäss ihrer Natur geheim zu halten sind. Vorbehalten bleiben die
+Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 20148.*
 1
 
 Die Pflicht zur Verschwiegenheit bleibt auch nach dem Ausscheiden aus dem
 Amt bestehen.
 2
 
+6
+7
+8
+
+24
+
+sGS 143.1.
+In Bezug auf nebenamtliche Angestellte von Gemeinden in Vollzug ab 1. Januar 2013.
+sGS 140.2.
+
+151.2
 Vorbehalten bleiben besondere gesetzliche Vorschriften über die Aufhebung der
 Schweigepflicht.
 3
@@ -1555,15 +1556,6 @@ Behördemitglieder, Verwaltungspersonal und Beauftragte sind nach Massgabe
 der Gesetzgebung disziplinarisch, strafrechtlich und vermögensrechtlich verantwortlich.
 1
 
-7
-8
-
-In Bezug auf nebenamtliche Angestellte von Gemeinden in Vollzug ab 1. Januar 2013.
-sGS 140.2.
-
-25
-
-151.2
 Der Rat, die Geschäftsprüfungskommission oder das Parlament sind zuständig
 zur Erhebung einer Straf- oder Schadenersatzklage.
 2
@@ -1571,7 +1563,7 @@ zur Erhebung einer Straf- oder Schadenersatzklage.
 Die Regierung kann anstelle der Gemeinde handeln, wenn erhebliche Gemeindeinteressen verletzt wurden und keine Gemeindebehörde Straf- oder Schadenersatzklage erhebt.
 3
 
-4. Geschäfsordnung
+4. Geschäftsordnung
 Art. 101
 
 (5.4.)
@@ -1609,6 +1601,9 @@ g) Zirkulationsbeschlüsse und Verfügungen des Präsidiums, die seit der letzte
 Sitzung ergangen sind.
 1
 
+25
+
+151.2
 Art. 104
 1
 
@@ -1619,13 +1614,6 @@ Verhandlungen und Protokoll sind nicht öffentlich.
 Vorbehalten bleiben die Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 20149. *
 2
 
-9
-
-26
-
-sGS 140.2.
-
-151.2
 3
 
 …*
@@ -1682,6 +1670,13 @@ sowie Ausgaben und Einnahmen der Investitionsrechnung eines Rechnungsjahres
 aus.
 2
 
+9
+
+26
+
+sGS 140.2.
+
+151.2
 3
 
 Die Bestandesrechnung weist Aktiven und Passiven bei Rechnungsabschluss aus.
@@ -1693,9 +1688,6 @@ Rechnungsjahr
 
 Rechnungsjahr ist das Kalenderjahr.
 
-27
-
-151.2
 Art. 110
 
 Bestandesrechnung
@@ -1705,8 +1697,8 @@ ohne dass die Erfüllung öffentlicher Aufgaben beeinträchtigt wird. Das Verwal
 1
 
 Die Passiven bestehen aus Fremdkapital, Sondervermögen und Eigenkapital.
-Sondervermögen wird durch Widmung, Reglement oder Beschluss der Bürgerschaft bezeichnet. Das Eigenkapital besteht aus dem Vermögen, das die Summe des
-Fremdkapitals und des Sondervermögens übersteigt.
+Sondervermögen wird durch Widmung, Reglement oder Beschluss der Bürgerschaft bezeichnet. Das Eigenkapital besteht aus dem Vermögen, das die Summe
+des Fremdkapitals und des Sondervermögens übersteigt.
 2
 
 Das Finanzvermögen wird nach allgemein anerkannten kaufmännischen Grundsätzen bewertet und verwaltet.
@@ -1745,12 +1737,12 @@ Voranschlag
 
 Für das Rechnungsjahr wird ein Voranschlag erstellt.
 
+27
+
+151.2
 Der Voranschlag führt, nach Kontenrahmen gegliedert, den zu erwartenden Aufwand und Ertrag sowie die zu erwartenden Ausgaben und Einnahmen auf. Erhebliche Abweichungen gegenüber dem Voranschlag des vorangehenden Rechnungsjahres werden begründet.
 2
 
-28
-
-151.2
 Art. 114
 
 Ausgleich von Aufwand und Ertrag
@@ -1775,8 +1767,8 @@ Der Steuerfuss wird so angesetzt, dass der Voranschlag der Laufenden Rechnung
 ausgeglichen ist.
 2
 
-Der Steuerfuss kann tiefer angesetzt werden, wenn der Aufwandüberschuss durch
-Eigenkapital gedeckt ist.
+Der Steuerfuss kann tiefer angesetzt werden, wenn der Aufwandüberschuss
+durch Eigenkapital gedeckt ist.
 3
 
 Art. 116
@@ -1813,13 +1805,13 @@ Dringliche und gebundene Ausgaben
 
 Der Rat kann ohne Kredit eine Ausgabe tätigen, wenn:
 a) eine Verzögerung die Interessen der Gemeinde erheblich gefährdet oder schädigt;
-b) Gesetzgebung, Erlasse der Gemeinde oder andere rechtliche Verpflichtungen
-keinen grösseren Ermessensbereich offenlassen.
 1
 
-29
+28
 
 151.2
+b) Gesetzgebung, Erlasse der Gemeinde oder andere rechtliche Verpflichtungen
+keinen grösseren Ermessensbereich offenlassen.
 Art. 119
 
 Finanzbedarf der Schulgemeinde
@@ -1879,9 +1871,9 @@ d) Übersicht über die Finanzierungsmöglichkeiten.
 
 10
 
-30
-
 sGS 951.1.
+
+29
 
 151.2
 Art. 123
@@ -1939,7 +1931,7 @@ Die Gründung und die Auflösung selbständiger öffentlich-rechtlicher Unterneh
 Reglement und Vereinbarung werden dem zuständigen Departement zur Kenntnis gebracht.
 3
 
-31
+30
 
 151.2
 Art. 126
@@ -2001,7 +1993,7 @@ Art. 130
 Ertragsüberschüsse werden nach kaufmännischen Grundsätzen für Abschreibungen und Rückstellungen verwendet. Der verbleibende Reingewinn wird dem allgemeinen Gemeindehaushalt zugewiesen.
 1
 
-32
+31
 
 151.2
 Aufwandüberschüsse werden vom Unternehmen und, soweit dies nicht möglich
@@ -2015,7 +2007,8 @@ Art. 131
 
 Zuständigkeit und Organisation
 
-Die Gemeinde kann eine öffentlich-rechtliche Körperschaft oder Anstalt mit eigener Rechtspersönlichkeit gründen.
+Die Gemeinde kann eine öffentlich-rechtliche Körperschaft oder Anstalt mit
+eigener Rechtspersönlichkeit gründen.
 1
 
 2
@@ -2069,7 +2062,7 @@ Die Gemeinde ist nach Massgabe der Gesetzgebung zur Zusammenarbeit mit
 anderen Gemeinwesen verpflichtet.
 1
 
-33
+32
 
 151.2
 Sie hat insbesondere anderen öffentlichen Verwaltungen im Kanton Rechtshilfe
@@ -2096,7 +2089,8 @@ a) Grundsatz
 
 Die Gemeinde kann durch Vereinbarung:
 a) Verwaltungspersonal und Einrichtungen einer anderen Gemeinde zur Verfügung stellen;
-b) gemeinsame Kommissionen und Verwaltungspersonal einsetzen oder gemeinsame Einrichtungen schaffen;
+b) gemeinsame Kommissionen und Verwaltungspersonal einsetzen oder
+gemeinsame Einrichtungen schaffen;
 c) Gemeindeverbände und Zweckverbände gründen.
 1
 
@@ -2104,8 +2098,8 @@ Art. 137
 
 b) Vereinbarung mit ausserkantonalen Gemeinwesen
 
-Allgemein verbindliche Vereinbarungen mit ausserkantonalen Gemeinwesen sind
-nur gemäss besonderer gesetzlicher Vorschrift oder aufgrund einer interkantonalen Vereinbarung zulässig.
+Allgemein verbindliche Vereinbarungen mit ausserkantonalen Gemeinwesen
+sind nur gemäss besonderer gesetzlicher Vorschrift oder aufgrund einer interkantonalen Vereinbarung zulässig.
 1
 
 Ein Gemeindeverband oder Zweckverband mit ausserkantonalen Gemeinwesen
@@ -2125,7 +2119,7 @@ Sie kann auf Verlangen von zwei Dritteln der Mitglieder einen Antrag zum Beschlu
 dem Verbandsinteresse dienen und den ablehnenden Mitgliedern zumutbar sein.
 2
 
-34
+33
 
 151.2
 Art. 139
@@ -2149,7 +2143,8 @@ Der Zweckverband ist eine aus Gemeinden bestehende öffentlich-rechtliche Körpe
 Er dient der gemeinsamen Erfüllung einer oder mehrerer sachlich zusammenhängender Gemeindeaufgaben.
 2
 
-Körperschaften und Anstalten, die Gemeindeaufgaben erfüllen, können ihm angehören, wenn sie zum Verbandszweck eine besondere Beziehung haben.
+Körperschaften und Anstalten, die Gemeindeaufgaben erfüllen, können ihm
+angehören, wenn sie zum Verbandszweck eine besondere Beziehung haben.
 3
 
 Art. 141
@@ -2188,7 +2183,7 @@ Die Vereinbarung kann vorsehen, dass der Verwaltungsrat aus der Mitte der Delegi
 Die Vorschriften dieses Erlasses für Gemeinden mit Parlament werden sachgemäss angewendet.
 3
 
-35
+34
 
 151.2
 Art. 144
@@ -2252,16 +2247,16 @@ Die Räte der beteiligten Gemeinden informieren die Bürgerschaft jährlich übe
 Geschäftsführung und Haushalt des Zweckverbandes.
 3
 
+35
+
+151.2
 Art. 149
-1
 
 Eintritt und Austritt
 
 Von neuen Mitgliedern kann eine angemessene Einkaufssumme verlangt werden.
+1
 
-36
-
-151.2
 Austretende Mitglieder haben keinen Anspruch auf Entschädigung, wenn die
 Vereinbarung nichts anderes vorsieht. Sie haften für Verbindlichkeiten des Verbandes, die während der Dauer ihrer Mitgliedschaft entstanden sind.
 2
@@ -2314,20 +2309,22 @@ Die Verbandsvereinbarung bestimmt wenigstens:
 a) Name, Mitglieder und Sitz;
 b) die Verbandsaufgaben;
 c) die Zuständigkeiten der Verbandsorgane. Für den Gemeindeverband mit Bürgerversammlung werden die Vorschriften dieses Gesetzes über Gemeinden
-mit Bürgerversammlung, für den Gemeindeverband mit Parlament die Vorschriften dieses Gesetzes über die Gemeinden mit Parlament sachgemäss angewendet;
+mit Bürgerversammlung, für den Gemeindeverband mit Parlament die Vorschriften dieses Gesetzes über die Gemeinden mit Parlament sachgemäss
+angewendet;
+1
+
+36
+
+151.2
 d) Finanzierungsgrundsätze;
 e) Voraussetzungen und Verfahren für Beitritt und Austritt;
 f) das Auflösungsverfahren.
-1
-
-37
-
-151.2
 Art. 154
 
 Ergänzende Vorschriften
 
-Die Vorschriften dieses Erlasses über den Zweckverband werden sachgemäss angewendet, soweit er nichts anderes bestimmt.
+Die Vorschriften dieses Erlasses über den Zweckverband werden sachgemäss
+angewendet, soweit er nichts anderes bestimmt.
 1
 
 IX. Staatsaufsicht
@@ -2377,6 +2374,9 @@ Die Regierung übt die Oberaufsicht aus.
 Die Vorschriften dieses Erlasses über die Aufsicht durch die Departemente werden sachgemäss angewendet.
 2
 
+37
+
+151.2
 Art. 158
 
 Departement
@@ -2389,9 +2389,6 @@ c) Genehmigungen;
 d) Aufhebung von Verfügungen.
 1
 
-38
-
-151.2
 Art. 159
 
 b) Massnahmen
@@ -2429,6 +2426,9 @@ Untersuchungen
 Die Aufsichtsbehörde kann jederzeit Einsicht in die Akten nehmen, Behördemitglieder und Verwaltungspersonal befragen sowie auf andere geeignete Weise Sachverhalte abklären.
 1
 
+38
+
+151.2
 2. Rechtsschutz
 Art. 162
 
@@ -2446,9 +2446,6 @@ Die Aufsichtsbehörde stellt der anzeigenden Person eine schriftliche Stellungna
 Ist die Anzeige offensichtlich unbegründet, kann die anzeigende Person zur Zahlung einer Gebühr und zum Ersatz der entstandenen Kosten verpflichtet werden.
 3
 
-39
-
-151.2
 Art. 163*
 
 Abstimmungsbeschwerde
@@ -2481,24 +2478,21 @@ wenn sie in der Versammlung gerügt worden sind oder wenn die Beschwerdeführeri
 Sorgfalt unmöglich war, die Verfahrensmängel wahrzunehmen oder zu rügen.
 2
 
-Die Beschwerde ist innert vierzehn Tagen seit Bekanntwerden des Beschwerdegrundes, spätestens innert vierzehn Tagen seit der Abstimmung, einzureichen. Das
-zuständige Departement sagt die Abstimmung ab oder hebt sie auf, wenn der Verfahrensmangel von entscheidendem Einfluss auf das Ergebnis sein könnte, gewesen ist oder hätte sein können.
+Die Beschwerde ist innert vierzehn Tagen seit Bekanntwerden des Beschwerdegrundes, spätestens innert vierzehn Tagen seit der Abstimmung, einzureichen.
+Das zuständige Departement sagt die Abstimmung ab oder hebt sie auf, wenn der
+Verfahrensmangel von entscheidendem Einfluss auf das Ergebnis sein könnte,
+gewesen ist oder hätte sein können.
 3
 
+39
+
+151.2
 Art. 165
 
 c) ergänzende Vorschriften
 
 Soweit dieser Erlass nichts anderes bestimmt, richtet sich die Abstimmungsbeschwerde sachgemäss nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196511 über die Erhebung von Rekursen.
 1
-
-11
-
-40
-
-sGS 951.1.
-
-151.2
 
 X. Schlussbestimmungen
 Art. 166
@@ -2547,31 +2541,31 @@ Art. 171
 c) Aufgabenerfüllung von Ortsgemeinden und ortsbürgerlichen Korporationen
 
 Ortsgemeinden und ortsbürgerliche Korporationen, die Aufgaben nach Art. 207
-des Gemeindegesetzes vom 23. August 197916 in der bisherigen Fassung übertragen
-haben, nehmen diese Aufgaben innert zwei Jahren seit Vollzugsbeginn dieses Erlasses wieder selbständig wahr und wählen ihre Organe.
+des Gemeindegesetzes vom 23. August 197916 in der bisherigen Fassung übertragen haben, nehmen diese Aufgaben innert zwei Jahren seit Vollzugsbeginn dieses
+Erlasses wieder selbständig wahr und wählen ihre Organe.
 1
 
-Vorbehalten bleiben die Vorschriften des Gemeindevereinigungsgesetzes vom
-17. April 200717 über die Aufhebung von Gemeinden.
-2
-
+11
 12
 13
 14
 15
 16
-17
 
+40
+
+sGS 951.1.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 36–29 (sGS 151.2).
 nGS 36–29 (sGS 151.2).
 sGS 151.2.
-sGS 151.3.
-
-41
 
 151.2
+Vorbehalten bleiben die Vorschriften des Gemeindevereinigungsgesetzes vom
+17. April 200717 über die Aufhebung von Gemeinden.
+2
+
 Art. 172
 1
 
@@ -2595,7 +2589,32 @@ den Pilotversuchen.
 Es stellt den betroffenen Gemeinden die zur Umsetzung dieses Nachtrags erforderlichen Grundlagen zur Verfügung und unterstützt sie beim Vollzug.
 3
 
-42
+Art. 179*
+
+g) Ausnahmebewilligung
+
+Das zuständige Departement kann Gemeinden aus wichtigen Gründen bewilligen, ihren Finanzhaushalt nach den Bestimmungen des Gemeindegesetzes vom
+21. April 2009 in der Fassung vor Vollzugsbeginn dieses Nachtrags zu führen. Die
+Ausnahmebewilligung kann für höchstens zwei Jahre ab Vollzugsbeginn dieses
+Nachtrags erteilt werden.
+1
+
+Als wichtige Gründe nach Abs. 1 dieser Bestimmung gelten insbesondere:
+a) ein unverhältnismässiger Mehraufwand gegenüber der Anwendung der Bestimmungen dieses Nachtrags ab Vollzugsbeginn;
+b) unvorhersehbare Personalausfälle;
+c) nicht rechtzeitig zur Verfügung stehende technische Hilfsmittel.
+2
+
+Für Gemeinden mit einer Ausnahmebewilligung nach Abs. 1 dieser Bestimmung
+wird das Finanzausgleichsgesetz vom 23. September 2007 in der Fassung vor
+Vollzugsbeginn dieses Nachtrags angewendet.
+3
+
+17
+
+sGS 151.3.
+
+41
 
 151.2
 
@@ -2613,6 +2632,7 @@ Art. 112
 Art. 120, Abs. 2
 Art. 163
 Art. 178
+Art. 179
 Anhang 1
 
 Änderungstyp
@@ -2627,6 +2647,7 @@ aufgehoben
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 Name und Inhalt geändert
 
@@ -2643,6 +2664,7 @@ nGS-Fundstelle
 2014-037
 45–81
 2018-099
+2018-099
 2014-037
 
 Erlassdatum
@@ -2657,6 +2679,7 @@ Erlassdatum
 29.01.2013
 28.01.2014
 03.08.2010
+28.06.2016
 28.06.2016
 28.01.2014
 
@@ -2673,6 +2696,7 @@ keine Angabe
 01.01.2014
 keine Angabe
 01.01.2017
+01.09.2017
 01.01.2014
 
 Änderungstyp
@@ -2688,6 +2712,7 @@ Name und Inhalt geändert
 geändert
 geändert
 aufgehoben
+eingefügt
 eingefügt
 
 nGS-Fundstelle
@@ -2739,23 +2764,27 @@ Anhang 1
 18.11.2014
 18.11.2014
 28.06.2016
+28.06.2016
 
 18.11.2014
 18.11.2014
 18.11.2014
 01.01.2017
+01.09.2017
 
 Art. 99, Abs. 1
 Art. 104, Abs. 2
 Art. 104, Abs. 3
 Art. 178
+Art. 179
+
+42
 
 2015-003
 2015-003
 2015-003
 2018-099
-
-43
+2018-099
 
 151.2
 Anhang1
