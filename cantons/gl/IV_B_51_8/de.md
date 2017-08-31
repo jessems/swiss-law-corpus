@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "IV B/51/8"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/33918/de"
+version: "2017-09-01"
+source: "https://www.lexfind.ch/tolv/33919/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6888"
 format: "pdf"
 ---
 
 IV B/51/8
 Reglement über die Berufsmaturität
-Vom 9. März 2015 (Stand 1. September 2015)
+Vom 9. März 2015 (Stand 1. September 2017)
 
 Die Berufsbildungskommission,
 gestützt auf Artikel 15 Absatz 2 der Verordnung über die Berufsfachschulen
@@ -50,16 +50,13 @@ des ersten Semesters der dritten oder einer höheren Klasse des Gymnasiums die B
 Prüfungsfrei in die Ausrichtung Technik, Architektur, Life Sciences eintreten kann, wer im Semesterzeugnis des zweiten Semesters der zweiten Klasse der Sekundarschule des Kantons Glarus in den Fächern Deutsch und
 Mathematik (zählt doppelt) einen Notendurchschnitt von mindestens 5,0 erreicht hat.
 3
-Prüfungsfrei in die BM2 der Ausrichtung Wirtschaft und Dienstleistungen
-eintreten kann:
-a.
-wer gemäss eidgenössischem Fähigkeitszeugnis (EFZ) Kaufleute erweiterte Grundbildung (E-Profil) eine Gesamtnote von mindestens 4,5
-erreicht hat;
-b.
-wer gemäss eidgenössischem Fähigkeitszeugnis (EFZ) Detailhandelsfachleute oder Kaufleute B-Profil eine Gesamtnote von mindestens 4,8
-erreicht hat und genügende Kenntnisse im Rechnungswesen sowie
-Französischkenntnisse auf Niveau B1 nachweisen kann.
-
+Prüfungsfrei in die BM2 eintreten kann, wer über ein eidgenössisches Fähigkeitszeugnis (EFZ) in einer einschlägigen beruflichen Grundbildung verfügt und diese abgeschlossen hat mit einer Gesamtnote von: *
+a. * 5,3 bei weniger als 1600 Lektionen schulische Grundbildung gemäss
+Bildungsverordnung;
+b. * 5,0 bei mindestens 1600 Lektionen schulische Grundbildung gemäss
+Bildungsverordnung.
+4
+Ein prüfungsfreier Eintritt ist in den gleichen Fällen zulässig, wenn im zweitletzten Semesterzeugnis der Berufsfachschule (ohne Sport) ein entsprechender Durchschnitt erreicht wurde. *
 1)
 
 GS IV B/51/3
@@ -69,6 +66,9 @@ SBE 2015 05
 1
 
 IV B/51/8
+5
+
+Die Berufsbildungskommission erlässt eine Liste der einschlägigen beruflichen Grundbildungen. *
 Art. 4
 
 Gewichtung der Fächer der Aufnahmeprüfung
@@ -79,30 +79,41 @@ Die Prüfungsfächer werden je nach Ausrichtung der Berufsmaturität wie
 folgt gewichtet:
 Fächer
 
-Mathematik
+Technik,
+Architektur
+und Life
+Sciences
+Mathematik 2
 Deutsch
+1
 Französisch
 Englisch
-Wirtschaft und Gesellschaft
+Wirtschaft *
 
 Art. 5
 
-Technik, Architek- Wirtschaft und
-tur und Life
-Dienstleitungen,
-Sciences
-Typ Wirtschaft
-(BM1)
+Natur, Land- Gesundheit
+schaft und und SoziaLebensmittel les *
+*
 2
-2
+2*
 1
+1
+*
+1
+*
+*
+
+Wirtschaft
+und Dienstleistungen
+(nur BM1) *
+2
 1
 1
 
-Wirtschaft und
-Dienstleitungen,
-Typ Wirtschaft
-(BM2)
+Wirtschaft
+und Dienstleistungen
+(nur BM2) *
 1
 1
 1
@@ -152,16 +163,15 @@ Absenz aus wichtigen Gründen
 Wer Prüfungen aus wichtigen Gründen nicht antreten oder zu Ende führen
 kann, hat die Schulleitung umgehend zu informieren.
 2
-Der Verhinderungsgrund ist zu belegen. Werden medizinische Gründe geltend gemacht, ist ein ärztliches Zeugnis vorzulegen.
-2
 
 IV B/51/8
+2
+
+Der Verhinderungsgrund ist zu belegen. Werden medizinische Gründe geltend gemacht, ist ein ärztliches Zeugnis vorzulegen.
 3
-
 Die Schulleitung ordnet eine Nachprüfung innert angemessener Frist an.
-Gründe, die vor oder während der Prüfung bereits erkennbar waren, kön nen nicht nachträglich geltend gemacht werden.
 4
-
+Gründe, die vor oder während der Prüfung bereits erkennbar waren, kön nen nicht nachträglich geltend gemacht werden.
 Art. 10
 
 Absenz ohne wichtigen Grund
@@ -203,6 +213,334 @@ wenn eine Kandidatin oder ein Kandidat unerlaubte Hilfsmittel verwendet
 oder zu verwenden versucht, während einer Prüfung unerlaubterweise mit
 Dritten kommuniziert oder die Zulassung mit unrichtigen oder unvollständigen Angaben erwirkt hat.
 2
-Die Schulleitung kann bei ihren Entscheiden über das Bestehen der Berufsmaturität besonderen Umständen angemessen Rechnung tragen.
+Die Schulleitung kann bei ihren Entscheiden über das Bestehen der
+Berufsmaturität besonderen Umständen angemessen Rechnung tragen.
 
 3
+
+IV B/51/8
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+07.03.2017
+
+01.09.2017
+
+Art. 3 Abs. 3
+
+geändert
+
+SBE 2017 05
+
+07.03.2017
+
+01.09.2017
+
+Art. 3 Abs. 3, a.
+
+geändert
+
+SBE 2017 05
+
+07.03.2017
+
+01.09.2017
+
+Art. 3 Abs. 3, b.
+
+geändert
+
+SBE 2017 05
+
+07.03.2017
+
+01.09.2017
+
+Art. 3 Abs. 4
+
+eingefügt
+
+SBE 2017 05
+
+07.03.2017
+
+01.09.2017
+
+Art. 3 Abs. 5
+
+eingefügt
+
+SBE 2017 05
+
+07.03.2017
+
+01.09.2017
+
+Art. 4 Abs. 1, Tabelle,
+
+umbenannt
+
+SBE 2017 05
+
+geändert
+
+SBE 2017 05
+
+umbenannt
+
+SBE 2017 05
+
+eingefügt
+
+SBE 2017 05
+
+eingefügt
+
+SBE 2017 05
+
+geändert
+
+SBE 2017 05
+
+geändert
+
+SBE 2017 05
+
+umbenannt
+
+SBE 2017 05
+
+geändert
+
+SBE 2017 05
+
+"Natur, Landschaft und
+Lebensmittel"
+07.03.2017
+
+01.09.2017
+
+Art. 4 Abs. 1, Tabelle,
+"Mathematik" / "Gesundheit und Soziales"
+
+07.03.2017
+
+01.09.2017
+
+Art. 4 Abs. 1, Tabelle,
+"Gesundheit und Soziales"
+
+07.03.2017
+
+01.09.2017
+
+Art. 4 Abs. 1, Tabelle,
+"Wirtschaft und Dienstleistungen (nur BM1)"
+
+07.03.2017
+
+01.09.2017
+
+Art. 4 Abs. 1, Tabelle,
+"Wirtschaft und Dienstleistungen (nur BM2)"
+
+07.03.2017
+
+01.09.2017
+
+Art. 4 Abs. 1, Tabelle,
+"Französisch" / "Natur,
+Landschaft und
+Lebensmittel"
+
+07.03.2017
+
+01.09.2017
+
+Art. 4 Abs. 1, Tabelle,
+"Englisch" / "Gesundheit und Soziales"
+
+07.03.2017
+
+01.09.2017
+
+Art. 4 Abs. 1, Tabelle,
+"Wirtschaft"
+
+07.03.2017
+
+01.09.2017
+
+Art. 4 Abs. 1, Tabelle,
+"Wirtschaft" / "Gesundheit und Soziales"
+
+4
+
+IV B/51/8
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 3 Abs. 3
+
+07.03.2017
+
+01.09.2017
+
+geändert
+
+SBE 2017 05
+
+Art. 3 Abs. 3, a.
+
+07.03.2017
+
+01.09.2017
+
+geändert
+
+SBE 2017 05
+
+Art. 3 Abs. 3, b.
+
+07.03.2017
+
+01.09.2017
+
+geändert
+
+SBE 2017 05
+
+Art. 3 Abs. 4
+
+07.03.2017
+
+01.09.2017
+
+eingefügt
+
+SBE 2017 05
+
+Art. 3 Abs. 5
+
+07.03.2017
+
+01.09.2017
+
+eingefügt
+
+SBE 2017 05
+
+Art. 4 Abs. 1, Tabelle,
+
+07.03.2017
+
+01.09.2017
+
+umbenannt
+
+SBE 2017 05
+
+07.03.2017
+
+01.09.2017
+
+geändert
+
+SBE 2017 05
+
+07.03.2017
+
+01.09.2017
+
+umbenannt
+
+SBE 2017 05
+
+07.03.2017
+
+01.09.2017
+
+eingefügt
+
+SBE 2017 05
+
+07.03.2017
+
+01.09.2017
+
+eingefügt
+
+SBE 2017 05
+
+07.03.2017
+
+01.09.2017
+
+geändert
+
+SBE 2017 05
+
+07.03.2017
+
+01.09.2017
+
+geändert
+
+SBE 2017 05
+
+07.03.2017
+
+01.09.2017
+
+umbenannt
+
+SBE 2017 05
+
+07.03.2017
+
+01.09.2017
+
+geändert
+
+SBE 2017 05
+
+"Natur, Landschaft und
+Lebensmittel"
+Art. 4 Abs. 1, Tabelle,
+"Mathematik" / "Gesundheit und Soziales"
+Art. 4 Abs. 1, Tabelle,
+"Gesundheit und Soziales"
+Art. 4 Abs. 1, Tabelle,
+"Wirtschaft und Dienstleistungen (nur BM1)"
+Art. 4 Abs. 1, Tabelle,
+"Wirtschaft und Dienstleistungen (nur BM2)"
+Art. 4 Abs. 1, Tabelle,
+"Französisch" / "Natur,
+Landschaft und
+Lebensmittel"
+Art. 4 Abs. 1, Tabelle,
+"Englisch" / "Gesundheit und Soziales"
+Art. 4 Abs. 1, Tabelle,
+"Wirtschaft"
+Art. 4 Abs. 1, Tabelle,
+"Wirtschaft" / "Gesundheit und Soziales"
+
+5
