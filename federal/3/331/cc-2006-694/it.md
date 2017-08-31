@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
 title: "Ordinanza del 29 settembre 2006 sul casellario giudiziale (Ordinanza VOSTRA)"
 lang: "it"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20170301-it-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20170901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul casellario giudiziale
 331
 
 (Ordinanza VOSTRA)
-del 29 settembre 2006 (Stato 1° marzo 2017)
+del 29 settembre 2006 (Stato 1° settembre 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 367 capoversi 3 e 6 del Codice penale1 (CP) e
@@ -956,53 +956,29 @@ Casellario giudiziale
 mediante una procedura di richiamo, dati concernenti sentenze di cui all’articolo 366
 capoversi 1, 2, 3 lettere a, b e d e 3bis CP nonché procedimenti penali pendenti
 (art. 367 cpv. 3 CP).58
-4 Il Servizio delle attività informative della Confederazione può inoltre accedere
-mediante procedura di richiamo ai dati concernenti sentenze di cui all’articolo 366
-capoversi 1, 2, 3 lettere a, b e d e 3bis CP nonché procedimenti penali pendenti, se
-l’adempimento dei compiti seguenti lo richiede (art. 367 cpv. 3 CP):59
-
-a.
-
-prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 LMSI, nella misura
-in cui rientra nel suo settore di competenza;
-
-b.
-
-trasmissione di informazioni all’Ufficio europeo di polizia (Europol) ai sensi
-dell’articolo 355a CP, nella misura in cui Europol necessita di tali dati per
-gli scopi di cui alla lettera a;
-
-c.
-
-esame delle misure di respingimento nei confronti di stranieri secondo la
-legge federale del 16 dicembre 2005 sugli stranieri nonché preparazione delle decisioni di espulsione ai sensi dell’articolo 121 capoverso 2 della Costituzione federale;
-
-d.
-
-trasmissione di informazioni ad autorità estere di sicurezza nell’ambito di
-richieste di nullaosta (richieste clearing); i dati la cui trasmissione non rientra nell’interesse della persona in questione possono essere trasmessi unicamente con il suo consenso.60
-
+4 ...59
 5 Le autorità cantonali di polizia degli stranieri possono accedere mediante procedu-
 
 ra di richiamo ai dati concernenti sentenze di cui all’articolo 366 capoversi 1, 2 e 3
 lettere a, b e d e 3bis CP nonché procedimenti penali pendenti, nella misura in ciò è
-necessario per le decisioni secondo la legge federale del 16 dicembre 200561 sugli
-stranieri che devono essere prese in base a dati penali.62
+necessario per le decisioni secondo la legge federale del 16 dicembre 200560 sugli
+stranieri che devono essere prese in base a dati penali.61
 6 Le autorità di cui ai capoversi 2–5 possono consultare le sentenze che contengono
 
 un’espulsione dalla Svizzera finché l’interessato è soggetto a quest’ultima. Se è più
 lungo, il termine previsto nell’articolo 369 capoversi 1–5 CP determina la durata
-della possibilità di consultazione.63
+della possibilità di consultazione.62
 Art. 22
 
 Estratti rilasciati ad autorità svizzere su richiesta scritta
 
 1 Le seguenti autorità non collegate a VOSTRA possono richiedere, sotto forma di
 
-un estratto di VOSTRA, i dati concernenti sentenze di cui all’articolo 366 capo-
+un estratto di VOSTRA, i dati concernenti sentenze di cui all’articolo 366 capoversi 1, 2, 3 lettere a, b e d e 3bis CP, necessari all’adempimento dei compiti elencati:63
 
 58
 59
+
 60
 61
 62
@@ -1012,21 +988,21 @@ un estratto di VOSTRA, i dati concernenti sentenze di cui all’articolo 366 cap
 
 Introdotto dal n. I dell’O del 14 dic. 2007 (RU 2008 51). Nuovo testo giusta il n. I dell’O
 del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
-Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4461).
-Introdotto dal n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
+Introdotto dal n. 13 dell’all. all’O del 12 dic. 2008 (RU 2008 6305). Abrogato dal n. II 4
+dell’all. 4 all’O del 16 ago. 2017 sulle attività informative, con effetto dal 1° set. 2017
+(RU 2017 4151).
 RS 142.20
 Introdotto dal n. I 10 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
 vigore dal 1° mar. 2017 (RU 2017 563).
 Introdotto dal n. I 10 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
 vigore dal 1° mar. 2017 (RU 2017 563).
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
 
 331
 
 O VOSTRA
 
-versi 1, 2, 3 lettere a, b e d e 3bis CP, necessari all’adempimento dei compiti elencati:64
 a.
 
 le autorità di cui all’articolo 367 ca- per l’adempimento dei loro compiti
@@ -1048,38 +1024,27 @@ nazionale:
 d.
 
 le autorità tutorie cantonali e
-comunali65:
+comunali64:
 
 per la pronuncia e la revoca di misure
-tutorie66;
+tutorie65;
 
-e. 67 le autorità cantonali competenti per per la pronuncia e la revoca della
+e. 66 le autorità cantonali competenti per per la pronuncia e la revoca della
 la privazione della libertà personale privazione della libertà a fini assistena fini assistenziali:
 ziali;
 f.
 
-le autorità cantonali competenti per per controlli di sicurezza civili e milil’esecuzione dei controlli di sicutari secondo l’articolo 2 capoverso 4
+le autorità cantonali competenti per per controlli di sicurezza civili e militari secondo l’articolo 2 capoverso 4
+l’esecuzione dei controlli di siculettera c LMSI67;
 rezza relativi alle persone:
-lettera c LMSI68;
 
 g.
 
 le autorità federali e cantonali com- per l’espletamento di procedure di
-grazia;
 petenti in materia di grazia:
+grazia;
 
-h.69 …
-i.
-
-64
-65
-
-66
-
-67
-68
-69
-
+h.68 …
 il servizio federale competente per
 la protezione delle persone conformemente all’articolo 22 capoverso 1 LMSI:
 
@@ -1088,8 +1053,27 @@ sussistono indizi secondo cui potrebbero costituire un pericolo per persone
 degne di protezione giusta l’articolo 22
 capoverso 1 LMSI;
 
-Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4461).
+j.69 l’Autorità federale di sorveglianza
+dei revisori:
+
+per la concessione o la revoca delle
+abilitazioni di revisori e periti revisori
+nonché per l’irrogazione di misure nei
+confronti delle persone fisiche attive
+per conto di imprese di revisione sotto
+sorveglianza statale.
+
+i.
+
+64
+
+65
+
+66
+67
+68
+69
+
 Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle
 persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: autorità cantonali di
 protezione degli adulti e dei minori.
@@ -1101,6 +1085,7 @@ diritto delle persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013.
 RS 120
 Abrogata dal n. I dell’O del n. I dell’O del 14 dic. 2007, con effetto dal 15 feb. 2008
 (RU 2008 51).
+Introdotta dal n. II dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
 
 15
 
@@ -1108,50 +1093,27 @@ Abrogata dal n. I dell’O del n. I dell’O del 14 dic. 2007, con effetto dal 1
 
 Casellario giudiziale
 
-j.70 l’Autorità federale di sorveglianza
-dei revisori:
-
-per la concessione o la revoca delle
-abilitazioni di revisori e periti revisori
-nonché per l’irrogazione di misure nei
-confronti delle persone fisiche attive
-per conto di imprese di revisione sotto
-sorveglianza statale.
-
-1bis L’autorità cantonale secondo l’articolo 316 capoverso 1bis del Codice civile71
+1bis L’autorità cantonale secondo l’articolo 316 capoverso 1bis del Codice civile70
 
 può richiedere, sotto forma di un estratto di VOSTRA, i dati concernenti sentenze di
 cui all’articolo 366 capoversi 1, 2, 3 lettere a, b e d e 3bis CP e procedimenti penali
 pendenti ai fini della verifica dell’idoneità dei futuri genitori adottivi secondo
-l’articolo 5 capoverso 6 dell’ordinanza del 29 giugno 201172 sull’adozione.73
+l’articolo 5 capoverso 6 dell’ordinanza del 29 giugno 201171 sull’adozione.72
 1ter Le autorità non collegate a VOSTRA possono richiedere, per l’adempimento dei
 
-compiti elencati nell’articolo 367 capoverso 2bis CP, un estratto concernente sentenze di cui all’articolo 366 capoversi 1, 2, 3 e 3bis CP.74
+compiti elencati nell’articolo 367 capoverso 2bis CP, un estratto concernente sentenze di cui all’articolo 366 capoversi 1, 2, 3 e 3bis CP.73
 1quater Le autorità non collegate a VOSTRA di cui all’articolo 367 capoversi 2 lettere c–l e 2septies CP nonché ai capoversi 1 lettere b–j e 1bis del presente articolo possono consultare le sentenze che contengono l’espulsione dalla Svizzera finché l’interessato è soggetto a quest’ultima. Se è più lungo, il termine previsto nell’articolo 369
-capoversi 1–5 CP determina la durata della possibilità di consultazione.75
+capoversi 1–5 CP determina la durata della possibilità di consultazione.74
 2 A tale scopo le autorità presentano richiesta scritta all’UFG o al servizio di coordi-
 
-namento cantonale.76
-Art. 22a77
+namento cantonale.75
+Art. 22a76
 
 Comunicazione di dati alla Segreteria di Stato della migrazione
 
 Per il trasferimento dei dati riguardanti le espulsioni nel sistema centrale
 d’informazione sulle migrazioni (SIMIC), l’UFG comunica spontaneamente alla
 Segreteria di Stato della migrazione i dati seguenti:
-
-70
-71
-72
-73
-
-74
-75
-76
-77
-
-16
-
 a.
 
 le sentenze passate in giudicato in cui è ordinata un’espulsione;
@@ -1164,7 +1126,27 @@ c.
 
 le modifiche riguardanti l’espulsione.
 
-Introdotta dal n. II dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
+Art. 23
+
+Estratti rilasciati ad autorità estere
+
+1 L’UFG rilascia, su richiesta, estratti del casellario alle autorità estere soltanto se
+
+previsto da una convenzione, da un trattato internazionale o da una legge formale
+oppure se lo Stato richiedente concede la reciprocità.
+2 Il DFGP può emanare istruzioni circa il rilascio di estratti alle autorità estere.
+
+70
+71
+72
+
+73
+74
+75
+76
+
+16
+
 RS 210
 RS 211.221.36
 Introdotto dal n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione (RU 2011 3637 5195).
@@ -1183,28 +1165,18 @@ vigore dal 1° mar. 2017 (RU 2017 563).
 
 O VOSTRA
 
-Art. 23
-
-Estratti rilasciati ad autorità estere
-
-1 L’UFG rilascia, su richiesta, estratti del casellario alle autorità estere soltanto se
-
-previsto da una convenzione, da un trattato internazionale o da una legge formale
-oppure se lo Stato richiedente concede la reciprocità.
-2 Il DFGP può emanare istruzioni circa il rilascio di estratti alle autorità estere.
-
 Art. 24
 
-Estratto per privati. Principi78
+Estratto per privati. Principi77
 
 1 Soltanto l’UFG è abilitato al rilascio di estratti a privati.
 2 Il privato deve comprovare la propria identità.
 3 L’UFG può rilasciare un estratto su una terza persona unicamente con il consenso
 
-scritto di quest’ultima.79
+scritto di quest’ultima.78
 Art. 25
 
-Estratto per privati. Contenuto80
+Estratto per privati. Contenuto79
 
 1 L’estratto rilasciato a privati riporta i seguenti dati personali (all. 1 n. 1):
 
@@ -1227,13 +1199,8 @@ indirizzo (n. 1.10).
 2 Se il casellario giudiziale contiene una sentenza da riportare nell’estratto rilasciato
 
 a privati giusta l’articolo 371 CP, vengono indicati i seguenti dati su sentenze (all. 1
-n. 4) o su decisioni successive e decisioni d’esecuzione nonché dati relativi all’esecuzione (all. 1 n. 5):81
+n. 4) o su decisioni successive e decisioni d’esecuzione nonché dati relativi all’esecuzione (all. 1 n. 5):80
 1.
-
-78
-79
-80
-81
 
 data della sentenza, della notifica e del passaggio in giudicato nonché autorità giudicante (n. 4.2);
 
@@ -1257,6 +1224,26 @@ tipo e durata della pena principale nonché forma dell’esecuzione (senza condi
 
 in caso di pena pecuniaria: numero di aliquote giornaliere nonché ammontare e valuta della singola aliquota giornaliera (n. 4.12);
 
+7.
+
+in caso di pena con la sospensione condizionale parziale: durata complessiva
+nonché durata della parte della pena con la condizionale (n. 4.13);
+
+8.
+
+ammontare e valuta delle multe, pene detentive sostitutive (n. 4.14);
+
+9.
+
+durata del periodo di prova (n. 4.15);
+
+10. tipo di misura (n. 4.16);
+
+77
+78
+79
+80
+
 Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 4461).
 Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
@@ -1272,28 +1259,14 @@ giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 
 Casellario giudiziale
 
-7.
-
-in caso di pena con la sospensione condizionale parziale: durata complessiva
-nonché durata della parte della pena con la condizionale (n. 4.13);
-
-8.
-
-ammontare e valuta delle multe, pene detentive sostitutive (n. 4.14);
-
-9.
-
-durata del periodo di prova (n. 4.15);
-
-10. tipo di misura (n. 4.16);
-11.82 in caso di interdizione di esercitare un’attività e di divieto di avere contatti e
+11.81 in caso di interdizione di esercitare un’attività e di divieto di avere contatti e
 di accedere ad aree determinate: contenuto secondo il dispositivo della sentenza, senza menzione del nominativo della persona con cui è vietato il contatto, data d’inizio, durata secondo il dispositivo della sentenza, informazioni
 sulla sospensione dell’interdizione o del divieto (data di inizio e di fine
 dell’esecuzione), data di un eventuale nuovo inizio della decorrenza del termine e data prevista di fine dell’interdizione o del divieto (n. 4.17);
 12. menzione di un’eventuale norma di condotta o assistenza riabilitativa
 (n. 4.19);
 13. pene accessorie (n. 4.20);
-13bis.83 in caso di espulsione: durata dell’espulsione secondo il dispositivo della
+13bis.82 in caso di espulsione: durata dell’espulsione secondo il dispositivo della
 sentenza (n. 4.22);
 14. data della decisione (n. 5.2);
 15. autorità giudicante (n. 5.3);
@@ -1310,7 +1283,13 @@ sentenza (n. 4.22);
 25. pena residua (n. 5.13);
 26. esecuzione successiva della pena con la condizionale (n. 5.14);
 27. grazia e amnistia (n. 5.15);
-
+28.83 in caso di interdizione di esercitare un’attività e di divieto di avere contatti
+e di accedere ad aree determinate: dati di cui al numero 11, informazioni
+sull’interdizione o sul divieto cui si riferisce la decisione ulteriore, nuovo
+contenuto secondo il dispositivo della decisione, senza menzione del nominativo della persona con cui è vietato il contatto, informazioni sulla nuova
+durata, data di passaggio in giudicato della modifica, data di sospensione
+dell’interdizione o del divieto, informazioni sulle misure di accompagnamento (n. 5.16);
+81
 82
 83
 
@@ -1320,18 +1299,13 @@ Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 201
 (RU 2014 4461).
 Introdotto dal n. I 10 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
 vigore dal 1° mar. 2017 (RU 2017 563).
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
 
 331
 
 O VOSTRA
 
-28.84 in caso di interdizione di esercitare un’attività e di divieto di avere contatti
-e di accedere ad aree determinate: dati di cui al numero 11, informazioni
-sull’interdizione o sul divieto cui si riferisce la decisione ulteriore, nuovo
-contenuto secondo il dispositivo della decisione, senza menzione del nominativo della persona con cui è vietato il contatto, informazioni sulla nuova
-durata, data di passaggio in giudicato della modifica, data di sospensione
-dell’interdizione o del divieto, informazioni sulle misure di accompagnamento (n. 5.16);
-29.85 in caso di espulsione, i seguenti dati relativi all’esecuzione rilevati successivamente: la data di partenza effettiva o, se tale data non è conosciuta, la
+29.84 in caso di espulsione, i seguenti dati relativi all’esecuzione rilevati successivamente: la data di partenza effettiva o, se tale data non è conosciuta, la
 data di partenza stabilita dall’autorità d’esecuzione nonché il motivo della
 partenza: rinvio coatto, estradizione, trasferimento ai fini dell’esecuzione
 della sanzione all’estero, partenza volontaria (n. 5.17).
@@ -1339,7 +1313,7 @@ della sanzione all’estero, partenza volontaria (n. 5.17).
 
 secondo l’articolo 371 CP andrebbe riportata nell’estratto rilasciato a privati, su
 quest’ultimo figura la menzione: non figura nel casellario giudiziale.
-Art. 25a86
+Art. 25a85
 
 Estratto per privati. Calcolo del periodo durante il quale i dati
 figurano nell’estratto per privati conformemente all’articolo 371
@@ -1347,38 +1321,18 @@ capoverso 4 CP
 
 1 Per una sentenza che non contiene nessuna delle sanzioni di cui all’articolo 369
 CP, ma che contiene un’interdizione o un divieto secondo l’articolo 67 capoversi 2,
-3 o 4 o 67b CP oppure secondo l’articolo 50 capoverso 2, 3 o 4 o 50b CPM87, il
+3 o 4 o 67b CP oppure secondo l’articolo 50 capoverso 2, 3 o 4 o 50b CPM86, il
 termine di riferimento ai sensi dell’articolo 369 CP è di dieci anni dal passaggio in
 giudicato. In applicazione dell’articolo 371 capoverso 4 CP, la sentenza non compare più nell’estratto per privati cinque anni dopo il passaggio in giudicato. Si applica l’articolo 371 capoverso 5 CP.
 2 Per una sentenza che non contiene né una sanzione di cui all’articolo 369 CP né
 
 un’interdizione o un divieto secondo il capoverso 1, ma che contiene un’interdizione
-o un divieto secondo l’articolo 16a DPMin88, il termine di riferimento ai sensi
+o un divieto secondo l’articolo 16a DPMin87, il termine di riferimento ai sensi
 dell’articolo 369 CP è di sette anni dal passaggio in giudicato. In applicazione
 dell’articolo 371 capoverso 4 CP, se sono adempiute le condizioni di cui all’articolo 371 capoverso 2 CP, la sentenza non compare più nell’estratto per privati tre
 anni e mezzo dopo il passaggio in giudicato. Si applica l’articolo 371 capoverso 5
 CP.
-
-84
-85
-86
-87
-88
-
-Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
-Introdotto dal n. I 10 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
-vigore dal 1° mar. 2017 (RU 2017 563).
-Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
-RS 321.0
-RS 311.1
-
-19
-
-331
-
-Casellario giudiziale
-
-Art. 25b89
+Art. 25b88
 
 Estratto specifico per privati. Principi
 
@@ -1391,7 +1345,27 @@ all’articolo 371a capoverso 2 CP.
 3 L’UFG può rilasciare un estratto su una terza persona unicamente con il consenso
 
 scritto di quest’ultima.
-Art. 25c90
+
+84
+85
+86
+87
+88
+
+Introdotto dal n. I 10 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+RS 321.0
+RS 311.1
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+
+19
+
+331
+
+Casellario giudiziale
+
+Art. 25c89
 
 Estratto specifico per privati. Attestazione del datore di lavoro o
 dell’organizzazione
@@ -1428,20 +1402,13 @@ deve presentare un estratto specifico per privati.
 4 L’UFG verifica la correttezza del contenuto delle attestazioni mediante controlli a
 
 campione.
-Art. 25d91
+Art. 25d90
 
 Estratto specifico per privati. Contenuto
 
 1 L’estratto specifico per privati riporta in ogni caso i seguenti dati personali (all. 1
 
 n. 1):
-
-89
-90
-91
-
-20
-
 a.
 
 cognome, cognome di nascita, nome (n. 1.2);
@@ -1458,14 +1425,6 @@ d.
 
 indirizzo (n. 1.10).
 
-Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
-Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
-Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
-
-O VOSTRA
-
-331
-
 2 Se il casellario giudiziale contiene una sentenza che deve figurare nell’estratto
 
 specifico per privati giusta l’articolo 371a capoverso 3 CP o secondo il capoverso 4
@@ -1478,13 +1437,25 @@ capoverso 4 del presente articolo, su quest’ultimo figura la menzione: «Non �
 alcuna interdizione di esercitare un’attività e alcun divieto di avere contatti e di
 accedere ad aree determinate pronunciati a tutela di minori o di altre persone particolarmente vulnerabili».
 
+89
+90
+
+20
+
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+
+O VOSTRA
+
+331
+
 4 Nell’estratto
 
 specifico per privati figurano anche le sentenze che contengono
 un’interdizione dell’esercizio di una professione secondo le precedenti versioni del
-CP o del CPM92 pronunciate a tutela di minori o di altre persone particolarmente
+CP o del CPM91 pronunciate a tutela di minori o di altre persone particolarmente
 vulnerabili.
-Art. 25e93
+Art. 25e92
 
 Estratto specifico per privati. Definizione delle attività per le quali
 può essere chiesto un estratto specifico per privati secondo
@@ -1493,16 +1464,11 @@ l’articolo 371a CP
 1 Le espressioni «attività professionale» e «attività extraprofessionale organizzata»
 
 sono definite nell’articolo 67a capoverso 1 CP e nell’articolo 50a capoverso 1
-CPM94.
+CPM93.
 2 Sono
 
 considerate attività implicanti il contatto regolare con minorenni o altre
 persone particolarmente vulnerabili:
-
-92
-93
-94
-
 a.
 
 le attività esercitate specificamente a contatto diretto con minorenni o altre
@@ -1522,6 +1488,17 @@ l’attività principale del privato in questione;
 b.
 
 altre attività, esercitate soprattutto o regolarmente in istituti che offrono servizi di cui alla lettera a; sono fatte salve le attività per le quali è certo che, a
+causa della loro ubicazione o del loro orario, non possono implicare alcun
+contatto con minorenni o altre persone particolarmente vulnerabili.
+
+3 Sono considerate particolarmente vulnerabili ai sensi dell’articolo 67 capoverso 2
+
+CP le persone che, a causa della loro età, di una malattia o di una deficienza fisica o
+psichica di lunga durata, dipendono dall’aiuto di terzi nelle attività della vita quotidiana o nella determinazione della loro esistenza.
+
+91
+92
+93
 
 RS 321.0
 Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
@@ -1533,20 +1510,13 @@ RS 321.0
 
 Casellario giudiziale
 
-causa della loro ubicazione o del loro orario, non possono implicare alcun
-contatto con minorenni o altre persone particolarmente vulnerabili.
-3 Sono considerate particolarmente vulnerabili ai sensi dell’articolo 67 capoverso 2
-
-CP le persone che, a causa della loro età, di una malattia o di una deficienza fisica o
-psichica di lunga durata, dipendono dall’aiuto di terzi nelle attività della vita quotidiana o nella determinazione della loro esistenza.
-
 Sezione 7: Diritto all’informazione delle persone interessate
 Art. 26
 1 Ogni persona può chiedere all’UFG se in VOSTRA esiste un’iscrizione sul suo
 
 conto. All’occorrenza può consultare l’iscrizione completa che la concerne; sono
 fatte salve le restrizioni del diritto d’accesso secondo l’articolo 9 della legge federale
-del 19 giugno 199295 sulla protezione dei dati (LPD).
+del 19 giugno 199294 sulla protezione dei dati (LPD).
 2 Chi intende far valere il proprio diritto all’informazione deve comprovare la pro-
 
 pria identità e presentare una domanda scritta.
@@ -1567,12 +1537,12 @@ Sicurezza dei dati
 
 a.
 
-l’ordinanza del 26 settembre 200396 sull’informatica nell’Amministrazione
+l’ordinanza del 26 settembre 200395 sull’informatica nell’Amministrazione
 federale;
 
 b.
 
-l’ordinanza del 14 giugno 199397 relativa alla legge federale sulla protezione
+l’ordinanza del 14 giugno 199396 relativa alla legge federale sulla protezione
 dei dati.
 
 2 Le autorità collegate prendono, nel proprio settore, provvedimenti adeguati d’or-
@@ -1581,21 +1551,6 @@ dine organizzativo e tecnico.
 3 L’UFG provvede affinché sia controllato, presso le autorità collegate, il rispetto dei
 
 provvedimenti di sicurezza informatica.
-
-95
-96
-97
-
-22
-
-RS 235.1
-RS 172.010.58
-RS 235.11
-
-331
-
-O VOSTRA
-
 Art. 28
 
 Verbale d’aggiornamento
@@ -1609,16 +1564,30 @@ Esigenze tecniche
 
 cabili nell’ambito della tecnologia dell’informazione e della comunicazione della
 Confederazione.
+94
+95
+96
+
+22
+
+RS 235.1
+RS 172.010.58
+RS 235.11
+
+331
+
+O VOSTRA
+
 2 Il DFGP emana istruzioni in merito ai particolari.
 
 Sezione 9: Emolumenti e ripartizione dei costi
 Art. 30
 
-Emolumenti per estratti per privati ed estratti specifici per privati98
+Emolumenti per estratti per privati ed estratti specifici per privati97
 
 1 L’UFG riscuote un emolumento di 20 franchi per il rilascio di un estratto per
 
-privati o di un estratto specifico per privati.99
+privati o di un estratto specifico per privati.98
 2 Se per la medesima persona sono chiesti più estratti, l’emolumento di 20 franchi è
 
 riscosso per ogni estratto.
@@ -1628,7 +1597,7 @@ riscosso per ogni estratto.
 zione di terzi, le prestazioni in relazione al traffico dei pagamenti e all’incasso
 nonché nell’ambito della trasmissione, della comunicazione e del trattamento delle
 ordinazioni.
-5 Per il resto è applicabile l’ordinanza generale dell’8 settembre 2004100 sugli emo-
+5 Per il resto è applicabile l’ordinanza generale dell’8 settembre 200499 sugli emo-
 
 lumenti.
 Art. 31
@@ -1646,14 +1615,23 @@ necessarie sul loro territorio.
 
 utilizzati.
 
-98
+Sezione 10: Ricerca, pianificazione e statistica
+Art. 32
+
+Diritto applicabile
+
+Il trattamento di dati personali rilevati da VOSTRA per scopi di ricerca, pianificazione e statistica è retto dall’articolo 22 della LPD100.
+
+97
 
 Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 4461).
-99
+98
 Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 4461).
-100 RS 172.041.1
+99
+RS 172.041.1
+100 RS 235.1
 
 23
 
@@ -1661,12 +1639,6 @@ Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 201
 
 Casellario giudiziale
 
-Sezione 10: Ricerca, pianificazione e statistica
-Art. 32
-
-Diritto applicabile
-
-Il trattamento di dati personali rilevati da VOSTRA per scopi di ricerca, pianificazione e statistica è retto dall’articolo 22 della LPD101.
 Art. 33
 
 Comunicazione dei dati ’
@@ -1685,7 +1657,7 @@ Art. 34
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 1° dicembre 1999102 sul casellario giudiziale informatizzato è
+L’ordinanza del 1° dicembre 1999101 sul casellario giudiziale informatizzato è
 abrogata.
 Art. 35
 
@@ -1694,11 +1666,9 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
 101
-102
 
 24
 
-RS 235.1
 [RU 1999 3509, 2000 2964, 2003 3669 all. n. 7 5267 all. n. 1, 2004 4813 all. n. 9,
 2006 939]
 
@@ -1706,7 +1676,7 @@ RS 235.1
 
 O VOSTRA
 
-Allegato 1103
+Allegato 1102
 (art. 10 cpv. 1)
 
 Dati e campi di dati di VOSTRA
@@ -1814,7 +1784,7 @@ Numero di riferimento usato dall’autorità responsabile del procedimento
 
 Imputazioni
 
-103
+102
 
 Aggiornato dal n. II cpv. 1 dell’O del 19 nov. 2014 (RU 2014 4461) e dal n. I 10 dell’O
 del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017
@@ -2040,7 +2010,7 @@ Autorità estera richiesta
 
 Casellario giudiziale
 
-Allegato 1a104
+Allegato 1a103
 (art. 11a cpv. 4)
 
 Dati e campi di dati relativi all’ordinazione di estratti per privati
@@ -2145,7 +2115,7 @@ Data e ora dell’iscrizione elettronica della domanda presso l’UFG
 
 Commento del supporto tecnico
 
-104
+103
 
 28
 
@@ -2297,7 +2267,7 @@ Descrizione dell’attività del privato presso il datore di lavoro o l’organi
 
 VOSTRA. O
 
-Allegato 2105
+Allegato 2104
 (art. 8 cpv. 3 e 10 cpv. 2)
 
 Diritto di trattamento dei dati del casellario giudiziale da parte di autorità federali
@@ -2326,7 +2296,7 @@ attribuito ai
 dati personali
 (numero
 sistematico
-105
+104
 
 A
 
@@ -2352,7 +2322,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -2424,7 +2394,7 @@ Nuovo testo giusta il n. II 13 dell’all. 4 all’O del 4 dic. 2009 sul Servizi
 dell’O del 3 dic. 2010 (RU 2010 5971), dal n. 3 dell’all. 3 all’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone (RU 2011 1031), dal n. II dell’O
 del 14 nov. 2012 (RU 2012 6071), dal n. II cpv. 3 dell’O del 19 nov. 2014 (RU 2014 4461) e dal n. I 10 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
 giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563)..
-106 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004
+105 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004
 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 
 31
@@ -2495,7 +2465,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -2807,7 +2777,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -3021,7 +2991,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -3281,7 +3251,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -3536,7 +3506,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -3757,7 +3727,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -4008,7 +3978,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -4170,7 +4140,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -4402,7 +4372,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -4532,7 +4502,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -4715,7 +4685,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -4942,7 +4912,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -5261,7 +5231,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -5544,7 +5514,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -5646,7 +5616,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -5819,7 +5789,7 @@ persone
 Segreteria
 di Stato
 della
-migrazione106
+migrazione105
 
 Segreteria Segreteria
 di Stato di Stato
@@ -5951,7 +5921,7 @@ E
 
 Casellario giudiziale
 
-Allegato 3107
+Allegato 3106
 (art. 8 cpv. 3 e 10 cpv. 2)
 
 Diritto di trattamento dei dati del casellario giudiziale da parte di autorità cantonali
@@ -5965,7 +5935,7 @@ Nome del campo di dati
 Numero d’identità (numero A
 sistematico progressivo)
 
-107
+106
 
 Previa richiesta scritta
 
@@ -5993,14 +5963,14 @@ cantonale
 
 Autorità
 Autorità
-tutorie108 e
+tutorie107 e
 competenti
 autorità
 per la privacompetenti in zione della
 materia di
 libertà peradozione
 sonale a fini
-assistenziali109
+assistenziali108
 
 Autorità
 Autorità
@@ -6016,7 +5986,7 @@ sicurezza
 relativi alle
 persone
 secondo la
-LMSI110
+LMSI109
 
 A
 
@@ -6037,11 +6007,11 @@ A
 Nuovo testo giusta il n. II dell’O del 14 dic. 2007 (RU 2008 51). Aggiornato dal n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione (RU 2011 3637), dal n. II
 cpv. 3 dell’O del 19 nov. 2014 (RU 2014 4461) e dal n. I 10 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU
 2017 563).
-108 Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: autorità di
+107 Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: autorità di
 protezione degli adulti e dei minori.
-109 Colonna priva d’oggetto dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il
+108 Colonna priva d’oggetto dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il
 1° gen. 2013.
-110 RS 120
+109 RS 120
 
 48
 
