@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Legge federale del 21 marzo 2003 sull'energia nucleare (LENu)"
 short: "LENu"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20160701-it-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20170901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’energia nucleare
 732.1
 
 (LENu)
-del 21 marzo 2003 (Stato 1° luglio 2016)
+del 21 marzo 2003 (Stato 1° settembre 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 90 della Costituzione federale1;
@@ -1859,8 +1859,8 @@ dello scopo della presente legge.
 quelli concernenti procedimenti e sanzioni amministrativi o penali. Altri dati personali degni di particolare protezione possono essere elaborati soltanto se indispensabile per il trattamento del caso singolo.
 3 I dati possono essere conservati elettronicamente.
 
-Sezione 7:26 …
-Art. 76
+Sezione 7: …
+Art. 7626
 
 Capitolo 7:
 Garanzia del finanziamento della disattivazione e dello smaltimento
@@ -2415,9 +2415,10 @@ Esecuzione
 2 Può delegare l’emanazione di prescrizioni, a seconda della loro portata, al Diparti-
 
 mento o a servizi subordinati.
-3 L’autorità designata dal Consiglio federale tiene un servizio centrale che procura,
+3 L’autorità designata dal Consiglio federale gestisce un servizio centrale che procu-
 
-elabora e trasmette dati, nella misura in cui l’esecuzione della presente legge, la prevenzione dei reati e il procedimento penale lo esigano.
+ra, elabora e trasmette dati, nella misura in cui l’esecuzione della presente legge e
+della LRaP 38, nonché la prevenzione dei reati e il procedimento penale lo esigano.39
 4 Le autorità concedenti e di vigilanza sono tenute al segreto d’ufficio e adottano nel
 
 loro ambito tutte le precauzioni necessarie per evitare lo spionaggio economico.
@@ -2435,11 +2436,16 @@ per quanto necessario all’esecuzione della presente legge.
 
 36
 37
+38
+39
 
 34
 
 RS 311.0. Ora: art. 69 e 70.
 RS 313.0
+RS 814.50
+Nuovo testo giusta il n. II 10 dell’all. alla LF del 25 set. 2015 sulle attività informative, in
+vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
 
 Energia nucleare. LF
 
@@ -2555,7 +2561,7 @@ essere smaltiti come scorie radioattive. Il Consiglio federale può prevedere ec
 a scopi di ricerca; si applica per analogia l’articolo 34 capoversi 2 e 3. L’Assemblea
 federale può prorogare di dieci anni al massimo il termine decennale mediante
 decreto federale semplice. Il termine è prorogato di quattro anni a decorrere dal 1°
-luglio 2016.38
+luglio 2016.40
 Art. 107
 
 Referendum e entrata in vigore
@@ -2566,13 +2572,13 @@ Referendum e entrata in vigore
 tive popolari «Moratoria più» e «Corrente senza nucleare» siano ritirate o respinte.
 3 Il Consiglio federale determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° febbraio 200539
-n. II/6 dell’all.: 1° gennaio 200540
+Data dell’entrata in vigore: 1° febbraio 200541
+n. II/6 dell’all.: 1° gennaio 200542
 
-38
-
-39
 40
+
+41
+42
 
 36
 
@@ -2593,20 +2599,20 @@ I
 I seguenti atti normativi sono abrogati:
 1.
 
-legge federale del 23 dicembre 195941 sull’uso pacifico dell’energia nucleare;
+legge federale del 23 dicembre 195943 sull’uso pacifico dell’energia nucleare;
 
 2.
 
-decreto federale del 6 ottobre 197842 concernente la legge sull’energia
+decreto federale del 6 ottobre 197844 concernente la legge sull’energia
 nucleare.
 
 II
 Le seguenti leggi federali sono modificate come segue:
-...43
+...45
 
-41
-42
 43
+44
+45
 
 [RU 1960 571, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1, 1995 4954,
 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1].
