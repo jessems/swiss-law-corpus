@@ -1,18 +1,19 @@
 ---
 jurisdiction: "TI"
 number: "563.200"
-title: "Regolamento della legge sulla collaborazione fra la Polizia cantonale e le Polizie comunali"
+title: "Regolamento della legge sulla collaborazione fra la polizia cantonale e le polizie comunali"
 lang: "it"
-version: "2014-04-18"
-source: "https://www.lexfind.ch/tolv/130780/it"
+version: "2017-09-01"
+source: "https://www.lexfind.ch/tolv/130785/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23243"
 format: "pdf"
 ---
 
-1.4.2.5.1
+563.200
+
 Regolamento
-della legge sulla collaborazione fra la Polizia cantonale
-e le Polizie comunali
+della legge sulla collaborazione fra la polizia cantonale
+e le polizie comunali
 (del 27 giugno 2012)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -21,10 +22,10 @@ richiamata la legge sulla collaborazione fra la Polizia cantonale e le Polizie c
 decreta:
 Regioni di polizia comunale
 (art. 7 LCPol)
-1Le otto regioni di polizia comunale stabilite nell’art. 7 cpv. 1 LCPol, in applicazione del
+1Le sette regioni di polizia comunale stabilite nell’art. 7 cpv. 1 LCPol, in applicazione
 Art. 1
-principio di coerenza territoriale (art. 7 cpv. 2 LCPol) e del principio di polizia di prossimità, si
-compongono dei comuni elencati nell’Allegato 1 al presente regolamento.
+del principio di coerenza territoriale (art. 7 cpv. 2 LCPol) e del principio di polizia di prossimità, si
+compongono dei comuni elencati nell’Allegato 1 al presente regolamento.1
 2In ogni regione di polizia comunale, il servizio di polizia di prossimità è garantito da tutti i corpi di
 polizia comunale strutturati presenti nella stessa, mentre il coordinamento del servizio è di
 competenza del corpo di polizia del comune polo e del suo comandante (art. 6 LCPol).
@@ -65,11 +66,15 @@ Convenzione
 1I comuni sprovvisti di un corpo di polizia strutturato sono tenuti alla conclusione di una
 Art. 3
 convenzione (contratto di prestazione) con il comune polo, o con una polizia strutturata della
+1
+
+Cpv. modificato dal R 5.7.2017; in vigore dal 1.9.2017 - BU 2017, 191.
+1
+
+563.200
 propria regione, ritenuto il criterio di uniformità per tipologia, quantità e qualità dei servizi erogati
 (parità di trattamento; art. 2 cpv. 5).
-
 2I comuni sprovvisti di un corpo di polizia finanziano l’esecuzione dei compiti di sicurezza che
-
 concernono la loro giurisdizione territoriale, nel contesto regionale, con controprestazioni
 patrimoniali. Entità e natura delle controprestazioni patrimoniali vengono liberamente definite tra le
 parti, ritenuto il criterio fondamentale per cui l’entità del contributo deve poggiarsi su di una base
@@ -78,19 +83,21 @@ Nella formula calcolatoria che porta all’identificazione del costo pro-capite 
 polizia, le parti possono ritenere ulteriori criteri oggettivi, anche di tipo qualitativo.
 3In caso di disaccordo tra le parti in relazione alle controprestazioni patrimoniali, il fabbisogno di
 servizi di polizia finalizzato alla garanzia di un adeguato effettivo ai sensi dell’art. 2 cpv. 2,
-espresso in termini di agenti (art. 3 LCPol), ed il relativo costo pro-capite, vengono calcolati in
+espresso in termini di agenti (art. 3 LCPol), ed il relativo costo pro capite, vengono calcolati in
 base ad una formula fattoriale che ritenga quale elemento principale l’imputazione del territorio
 comunale e della popolazione residente ad uno spazio funzionale, così come individuato nella
 Scheda R1 del Piano Direttore cantonale, ritenuto un coefficiente massimo di fabbisogno di servizi
 di polizia di un agente di polizia uniformato operativo ogni 500 unità di popolazione residente
 permanente nelle zone centrali ed un coefficiente minimo di fabbisogno di servizi di polizia di un
-agente di polizia uniformato operativo ogni 2000 unità di popolazione residente permanente nelle
-zone di montagna.
+agente di polizia uniformato operativo ogni 2500 unità di popolazione residente permanente nelle
+zone di montagna.2
 4Il Dipartimento delle istituzioni regola per mezzo di un’apposita direttiva i dettagli del modello
 calcolatorio fattoriale di cui al precedente capoverso, fondandolo su elementi quantitativi e
-qualitativi. Il modello calcolatorio fattoriale contenuto nella direttiva trova parimenti applicazione in
-caso di disaccordo tra le parti nell’ambito di un eventuale conferimento, successivo all’entrata in
-vigore della convenzione, di ulteriori competenze di polizia sulla base dell’art. 2 cpv. 3.
+qualitativi. Tra gli elementi qualitativi è prioritario ponderare una maggiore necessità di agenti per
+le zone di frontiera o laddove si manifestano fenomeni particolari. Il modello calcolatorio fattoriale
+contenuto nella direttiva trova parimenti applicazione in caso di disaccordo tra le parti nell’ambito
+di un eventuale conferimento, successivo all’entrata in vigore della convenzione, di ulteriori
+competenze di polizia sulla base dell’art. 2 cpv. 3.3
 5Ai corpi di polizia dei comuni polo ed ai corpi di polizia comunale strutturati sono di principio
 riconosciuti gli stessi rimborsi finanziari in vigore per la polizia cantonale. Il Dipartimento delle
 istituzioni regola con un’apposita direttiva i dettagli dei rimborsi finanziari per le deleghe di cui
@@ -123,16 +130,24 @@ Contestazioni
 Art. 6
 disdetta deve essere sottoposta ad un tentativo di conciliazione d’innanzi alla Sezione degli enti
 locali.
+2
+3
+
+2
+
+Cpv. modificato dal R 5.7.2017; in vigore dal 1.9.2017 - BU 2017, 191.
+Cpv. modificato dal R 5.7.2017; in vigore dal 1.9.2017 - BU 2017, 191.
+
+563.200
 2In assenza di conciliazione, decide il Consiglio di Stato in prima istanza (art. 15 LCPol).
+
 Norma transitoria
 1I comuni privi di un corpo di polizia comunale strutturato, sono tenuti a dotarsene o a
 Art. 7
 sottoscrivere un’apposita convenzione con un comune dotato di un corpo di polizia comunale
 strutturato della medesima regione (art. 7 LCPol) o direttamente con il comune polo entro tre anni
 dall’entrata in vigore del presente regolamento.
-
 2In caso di mancato adempimento a questo obbligo il Consiglio di Stato impone l’affiliazione del
-
 comune interessato ad un corpo di polizia comunale strutturato (art. 4 cpv. 4 LCPol), definendo
 contestualmente i costi per le prestazioni fornite.
 Entrata in vigore
@@ -141,17 +156,13 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e deg
 esecutivi ed entra in vigore il 1° settembre 2012.
 
 Pubblicato nel BU 2012, 253.
-1
-
-Allegato 1
+Allegato 14
 (art. 7 LCPol)
-Le otto regioni di polizia comunale con il relativo comune polo, sono così composte:
 REGIONE I (Mendrisiotto sud, comune polo Chiasso)
 Chiasso, Balerna, Breggia, Morbio Inferiore, Novazzano, Vacallo.
 REGIONE II (Mendrisiotto nord, comune polo Mendrisio)
 Mendrisio, Arogno, Bissone, Brusino Arsizio, Castel San Pietro, Coldrerio, Maroggia, Melano, Riva
 San Vitale, Rovio, Stabio.
-
 REGIONE III (Luganese, comune polo Lugano)
 Lugano, Agno, Alto Malcantone, Aranno, Astano, Bedano, Bedigliora, Bioggio, Cademario,
 Cadempino, Canobbio, Capriasca, Caslano, Collina d’Oro, Comano, Croglio, Cureglia, Curio,
@@ -160,40 +171,39 @@ Miglieglia, Monteceneri, Monteggio, Morcote, Muzzano, Neggio, Novaggio, Origlio,
 Ponte Capriasca, Ponte Tresa, Porza, Pura, Savosa, Sessa, Sorengo, Torricella-Taverne,
 Vernate, Vezia, Vico Morcote.
 REGIONE IV (Bellinzonese sud, comune polo Giubiasco)
-Giubiasco, Cadenazzo, Camorino, Gudo, Pianezzo, Sant’Antonino, Sant’Antonio, Sementina.
-REGIONE V (Bellinzonese nord, comune polo Bellinzona)
-Bellinzona, Arbedo Castione, Claro, Gnosca, Gorduno, Lumino, Moleno, Monte Carasso, Preonzo.
+soppressa
+REGIONE V (Bellinzonese, comune polo Bellinzona)
+Bellinzona, Arbedo Castione, Cadenazzo, Lumino, Sant’Antonino.
 REGIONE VI (Locarnese est e Valle Maggia, comune polo Locarno)
 Locarno, Avegno Gordevio, Bosco Gurin, Brione sopra Minusio, Brione Verzasca, Campo
 Vallemaggia, Cerentino, Cevio, Corippo, Cugnasco-Gerra, Frasco, Gambarogno, Gordola,
-Gresso, Isorno, Lavertezzo, Lavizzara, Linescio, Maggia, Mergoscia, Minusio, Mosogno, Muralto,
-Onsernone, Orselina, Sonogno, Tenero-Contra, Terre di Pedemonte, Vergeletto, Vogorno.
+Lavertezzo, Lavizzara, Linescio, Maggia, Mergoscia, Minusio, Muralto, Onsernone, Orselina,
+Sonogno, Tenero-Contra, Terre di Pedemonte, Vogorno.
 REGIONE VII (Locarnese ovest, comune polo Ascona)
 Ascona, Brissago, Centovalli, Losone, Ronco sopra Ascona.
 REGIONE VIII (Riviera, Blenio e Leventina, comune polo Biasca)
-Biasca, Acquarossa, Airolo, Bedretto, Blenio, Bodio, Cresciano, Dalpe, Faido, Giornico, Iragna,
-Lodrino, Osogna, Personico, Pollegio, Prato Leventina, Quinto, Serravalle, Sobrio.
+Biasca, Acquarossa, Airolo, Bedretto, Blenio, Bodio, Dalpe, Faido, Giornico, Personico, Pollegio,
+Prato Leventina, Quinto, Riviera, Serravalle.
+
+Allegato modificato dal R 5.7.2017; in vigore dal 1.9.2017 - BU 2017, 191; precedente modifica: BU
+2014, 199.
+4
+
+3
+
+563.200
 Allegato 2
 (art. 3 cpv. 2 LCPol)
 Elenco dei compiti conferibili alle polizie comunali (inclusi gli agenti dei posti misti)
 A) Compiti di base (conferiti automaticamente con l’entrata in vigore della LCPol e del
 RLCPol)
 1.
-1
-
-Circolazione stradale
-
-Condizioni
-
-Allegato modificato dal R 15.4.2014; in vigore dal 18.4.2014 - BU 2014, 199.
-
 1.1
 
 1.2
 1.3
 
 1.4
-
 1.5
 
 2.
@@ -208,15 +218,13 @@ Allegato modificato dal R 15.4.2014; in vigore dal 18.4.2014 - BU 2014, 199.
 3.
 3.1
 3.2
-
 3.3
 3.4
-3.5
 
-3.6
+4
 
-3.7
-
+Circolazione stradale
+Condizioni
 (LCStr e relative
 Ordinanze)
 Tutte le competenze
@@ -288,25 +296,34 @@ assicurare i luoghi e le tracce.
 Infortuni sul lavoro
 Solo come primo intervento per
 assicurare i luoghi e le tracce.
+
+563.200
+3.5
+
 Interventi per ricoveri
-Come intervento in supporto alla
 coatti di persone
-competente autorità decidente
-bisognose di assistenza (medici, autorità tutorie ed altre
+bisognose di assistenza
 psichiatrica
-previste dall’art. 20 LASP).
 Allagamenti e
-Solo come primo intervento per
 scoscendimenti
+
+Come intervento in supporto alla
+competente autorità decidente
+(medici, autorità tutorie ed altre
+previste dall’art. 20 LASP).
+3.6
+Solo come primo intervento per
 assicurare i luoghi, le tracce e la
 sicurezza pubblica.
-Incendi, esplosioni e
+3.7 Incendi, esplosioni e
 Solo come primo intervento per
 inquinamenti
 assicurare i luoghi, le tracce e la
-
 sicurezza pubblica.
+4.
+Contravvenzione alla
 Secondo le vigenti disposizioni
+LStup
 della normativa cantonale e gli
 accordi particolari con la
 competente autorità di
@@ -363,20 +380,11 @@ ambulante (art. 3)
 sequestri in materia di
 legge concernente la
 raccolta di funghi (art. 5)
-4.
-
-Contravvenzione alla
-LStup
-
 B) Compiti ulteriormente conferibili (solo con apposita e specifica delega singola del
 Consiglio di Stato, d’intesa con la competente autorità di perseguimento penale)
 6.
 6.1
 6.2
-6.3
-6.4
-6.5
-6.6
 
 Reati del CP perseguiti a Condizioni
 querela di parte
@@ -384,92 +392,85 @@ Lesioni semplici (art. 123 Quelle fissate nella decisione di
 cifra 1 CP)
 delega.
 Vie di fatto (art. 126 cpv. 1 Quelle fissate nella decisione di
+5
+
+563.200
 CP)
 delega.
 Furto di lieve entità (art. Quelle fissate nella decisione di
 139 cifra 1 e 172ter CP)
 delega.
-Danneggiamento (art. 144 Quelle fissate nella decisione di
+6.4 Danneggiamento (art. 144 Quelle fissate nella decisione di
 cpv. 1 CP)
 delega.
-Diffamazione (art. 173 CP) Quelle fissate nella decisione di
+6.5 Diffamazione (art. 173 CP) Quelle fissate nella decisione di
 delega.
-Calunnia (art. 174 CP)
+6.6 Calunnia (art. 174 CP)
 Quelle fissate nella decisione di
 delega.
-
-6.7
-
-Ingiuria (art. 177 CP)
-
-6.8
-
-Abuso di impianti di
+6.7 Ingiuria (art. 177 CP)
+Quelle fissate nella decisione di
+delega.
+6.8 Abuso di impianti di
+Quelle fissate nella decisione di
 telecomunicazioni (art.
+delega.
 179septies CP)
-6.9 Minaccia (art. 180 cpv. 1
+6.9 Minaccia (art. 180 cpv. 1 Quelle fissate nella decisione di
 CP)
+delega.
 6.10 Violazione di domicilio
+Quelle fissate nella decisione di
 (art. 186 CP)
+delega.
 6.11 Esibizionismo (art. 194
+Quelle fissate nella decisione di
 CP)
+delega.
 7.
 Altri reati
+Condizioni
 7.1 Inchieste per infrazione
-(semplice e bagatellare)
+Quelle fissate nella decisione di
+(semplice e bagatellare) delega.
 alla LStup
 7.2 Competenza
+Quelle fissate nella decisione di
 contravvenzionale in
+delega.
 materia di legge di
 applicazione della legge
 federale sul commercio
 ambulante
-
-Quelle fissate nella decisione di
-delega.
-Quelle fissate nella decisione di
-delega.
-Quelle fissate nella decisione di
-delega.
-Quelle fissate nella decisione di
-delega.
-Quelle fissate nella decisione di
-delega.
-Condizioni
-Quelle fissate nella decisione di
-delega.
-Quelle fissate nella decisione di
-delega.
+6.3
 
 LEGENDA
-CP: codice penale svizzero del 21 dicembre 1937
+CP:
 CPP:
-codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura
-penale)
-LCStr:
-legge federale sulla circolazione stradale del 19 dicembre 1958
-OCCS:
-ordinanza sul controllo della circolazione stradale del 28 marzo 2007
-LACS:
-legge di applicazione alla legislazione federale sulla circolazione stradale e la tassa sul
-traffico pesante del 24 settembre 1985
-RLACS: regolamento della legge cantonale di applicazione alla legislazione federale sulla
-circolazione stradale del 2 marzo 1999
+
+codice penale svizzero del 21 dicembre 1937
+codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di
+procedura penale)
+LCStr: legge federale sulla circolazione stradale del 19 dicembre 1958
+OCCS: ordinanza sul controllo della circolazione stradale del 28 marzo 2007
+LACS: legge di applicazione alla legislazione federale sulla circolazione stradale
+e la tassa sul traffico pesante del 24 settembre 1985
+RLACS: regolamento della legge cantonale di applicazione alla legislazione
+federale sulla circolazione stradale del 2 marzo 1999
 LPol:
 legge sulla polizia del 12 dicembre 1989
 LStr:
 legge federale sugli stranieri del 16 dicembre 2005
 Lear:
 legge sugli esercizi alberghieri e sulla ristorazione del 1. giugno 2010
-RLear:
-regolamento della legge sugli esercizi alberghieri e sulla ristorazione del 16 marzo
-2011
-LStup:
-legge federale sugli stupefacenti e sulle sostanze psicotrope del 3 ottobre 1951 (Legge
-sugli stupefacenti)
+RLear: regolamento della legge sugli esercizi alberghieri e sulla ristorazione del
+16 marzo 2011
+LStup: legge federale sugli stupefacenti e sulle sostanze psicotrope del 3 ottobre
+1951 (Legge sugli stupefacenti)
 LOC:
 legge organica comunale del 10 marzo 1987
-LASP:
-legge sull’assistenza sociopsichiatrica del 2 febbraio 1999
+LASP: legge sull’assistenza sociopsichiatrica del 2 febbraio 1999
 Lorp:
 legge sull’ordine pubblico del 29 maggio 1941
+
+6
