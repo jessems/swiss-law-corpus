@@ -5,17 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Loi du 21 mars 2003 sur l'énergie nucléaire (LENu)"
 short: "LENu"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20160701-fr-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20170901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Loi sur l’énergie nucléaire
+Loi
+sur l’énergie nucléaire
 
 732.1
 
 (LENu)
-du 21 mars 2003 (Etat le 1er juillet 2016)
+du 21 mars 2003 (Etat le 1er septembre 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 90 de la Constitution1,
@@ -71,11 +72,7 @@ les articles nucléaires et les déchets radioactifs à faible rayonnement.
 3 Les dispositions de la LRaP sont applicables à moins que la présente loi n’en dis-
 
 pose autrement.
-Art. 3
 
-Définitions
-
-Dans la présente loi, on entend par:
 RO 2004 4719
 1
 RS 101
@@ -87,8 +84,15 @@ RS 814.50
 1
 
 732.1
+Art. 3
 
 Energie nucléaire
+
+Définitions
+
+Dans la présente loi, on entend par:
+
+2
 
 a.
 
@@ -161,16 +165,14 @@ tiers,
 3. le commerce à l’étranger d’articles nucléaires ou de déchets radioactifs
 à partir du territoire suisse;
 
+Energie nucléaire. LF
+
 l.
+
+732.1
 
 Fermeture: le remblayage et la mise sous scellés de toutes les parties souterraines et de la galerie d’accès d’un dépôt en profondeur, à l’issue de la phase
 d’observation;
-
-2
-
-Energie nucléaire. LF
-
-732.1
 
 m. Retraitement: le démontage mécanique des éléments combustibles usés, la
 dissolution chimique de l’oxyde combustible et la séparation en uranium,
@@ -225,6 +227,12 @@ sécurité des installations et des matières nucléaires ou que des matières n
 puissent être dérobées. Ces mesures seront autant que possible classifiées.
 4 Le Conseil fédéral fixe les mesures nécessaires.
 
+3
+
+732.1
+
+Energie nucléaire
+
 Chapitre 3
 
 Articles nucléaires
@@ -236,12 +244,6 @@ Régime de l’autorisation
 1 Quiconque manipule des matières nucléaires doit être titulaire d’une autorisation
 
 de l’autorité désignée par le Conseil fédéral.
-3
-
-732.1
-
-Energie nucléaire
-
 2 Le Conseil fédéral peut introduire le régime de l’autorisation:
 
 a.
@@ -303,10 +305,6 @@ l’importation, l’exportation, le transit ou le courtage d’articles nucléa
 2 Le Conseil fédéral peut, pour se conformer aux accords internationaux, prévoir de
 
 n’accorder aucune autorisation pour certains Etats ou groupes d’Etats.
-3 Le Conseil fédéral peut prévoir d’alléger le régime de l’autorisation ou d’y déro-
-
-ger, notamment en cas de fourniture à des Etats qui sont parties aux accords internationaux sur la non-prolifération des armes nucléaires ou qui participent à des
-mesures de contrôle soutenues par la Suisse.
 
 4
 5
@@ -318,9 +316,13 @@ RS 732.44
 
 Energie nucléaire. LF
 
-Art. 9
-
 732.1
+
+3 Le Conseil fédéral peut prévoir d’alléger le régime de l’autorisation ou d’y déro-
+
+ger, notamment en cas de fourniture à des Etats qui sont parties aux accords internationaux sur la non-prolifération des armes nucléaires ou qui participent à des
+mesures de contrôle soutenues par la Suisse.
+Art. 9
 
 Exportation pour retraitement
 
@@ -976,20 +978,20 @@ jusqu’au transfert.
 4 La dissolution de la société responsable de l’évacuation est soumise à l’approba-
 
 tion du département.
-
-12
-
-Energie nucléaire. LF
-
 Art. 32
-
-732.1
 
 Programme de gestion des déchets
 
 1 Les personnes tenues d’évacuer les déchets radioactifs élaborent un programme de
 
 gestion des déchets. Celui-ci contient également un plan de financement qui s’étend
+
+12
+
+Energie nucléaire. LF
+
+732.1
+
 jusqu’à la mise hors service des installations nucléaires. Le Conseil fédéral fixe le
 délai de mise sur pied du programme.
 2 L’autorité désignée par le Conseil fédéral examine le programme. Le département
@@ -1039,9 +1041,6 @@ actifs en dehors des installations nucléaires.
 que ne proviennent pas de Suisse mais sont destinés à être évacués en Suisse peut
 exceptionnellement être accordée si les conditions énoncées à l’art. 7 sont remplies,
 et:
-
-7
-
 a.
 
 si la Suisse a approuvé dans une convention internationale l’importation
@@ -1061,6 +1060,12 @@ d.
 si le destinataire a formellement convenu avec l’expéditeur, en accord avec
 l’Etat dont proviennent les déchets, que l’expéditeur les reprendra au besoin.
 
+3 Une autorisation d’exporter des déchets radioactifs aux fins de les conditionner est
+
+accordée si les conditions énoncées à l’art. 7 sont remplies, et:
+
+7
+
 RS 814.50
 
 13
@@ -1069,9 +1074,6 @@ RS 814.50
 
 Energie nucléaire
 
-3 Une autorisation d’exporter des déchets radioactifs aux fins de les conditionner est
-
-accordée si les conditions énoncées à l’art. 7 sont remplies, et:
 a.
 
 si l’Etat destinataire a approuvé dans une convention internationale l’importation dans ce but des déchets radioactifs;
@@ -1135,14 +1137,8 @@ Teneur de l’autorisation
 
 a.
 
-14
-
 les grandes lignes des études, en particulier l’emplacement approximatif et
 l’étendue des forages et des constructions souterraines prévus;
-
-Energie nucléaire. LF
-
-732.1
 
 b.
 
@@ -1154,6 +1150,12 @@ c.
 l’ampleur de la documentation géologique.
 
 2 L’autorisation est limitée dans le temps.
+
+14
+
+Energie nucléaire. LF
+
+732.1
 
 Section 3
 
@@ -1206,13 +1208,6 @@ Phase d’observation et fermeture du dépôt en profondeur
 1 Le propriétaire du dépôt en profondeur doit présenter un projet mis à jour de phase
 
 d’observation et un projet de fermeture éventuelle:
-
-15
-
-732.1
-
-Energie nucléaire
-
 a.
 
 lorsque la mise en dépôt des déchets radioactifs est terminée;
@@ -1228,6 +1223,13 @@ fermeture si la sécurité durable de l’homme et de l’environnement est assu
 3 Après la fermeture dans les règles, le Conseil fédéral peut ordonner une période de
 
 surveillance supplémentaire.
+
+15
+
+732.1
+
+Energie nucléaire
+
 4 Après la fermeture ou au terme de la période de surveillance supplémentaire, le
 
 Conseil fédéral constate que le dépôt en profondeur n’est plus régi par la législation
@@ -1268,13 +1270,7 @@ que les informations qui les concernent. Il peut communiquer à d’autres Etats
 des organisations internationales des données y relatives.
 7 Le Conseil fédéral prescrit le marquage durable du dépôt en profondeur.
 
-16
-
-Energie nucléaire. LF
-
 Art. 41
-
-732.1
 
 Remise et utilisation de données géologiques
 
@@ -1283,6 +1279,10 @@ Remise et utilisation de données géologiques
 construction du dépôt en profondeur seront, à sa demande, remis gratuitement à la
 Confédération.
 2 Le Conseil fédéral règle l’accès à ces données et leur utilisation. Il veille à préserver les intérêts des propriétaires des données géologiques.
+
+16
+
+Energie nucléaire. LF
 
 Chapitre 6
 Section 1
@@ -1293,6 +1293,8 @@ Autorisation générale
 Art. 42
 
 Ouverture de la procédure
+
+732.1
 
 La demande d’autorisation générale doit être adressée avec les documents requis à
 l’Office fédéral de l’énergie (office). Ce dernier vérifie si le dossier est complet et,
@@ -1327,17 +1329,7 @@ Participation du canton d’implantation
 Le département associe le canton d’implantation, ainsi que les cantons et Etats situés
 à proximité immédiate de l’emplacement prévu, à la préparation du projet de décision d’octroi de l’autorisation générale. Les préoccupations du canton d’implantation, ainsi que des cantons et Etats situés à proximité immédiate, sont prises en
 compte dans la mesure où elles n’entravent pas le projet de manière disproportionnée.
-
-8
-
-RS 172.010
-
-17
-
-732.1
 Art. 45
-
-Energie nucléaire
 
 Mise à l’enquête et publication
 
@@ -1356,6 +1348,16 @@ Objections et oppositions
 écrit à l’office des objections dûment motivées à l’octroi de l’autorisation générale.
 L’office peut prolonger le délai de trois mois au plus sur demande motivée. Les
 objections sont reçues sans frais; il n’est pas accordé de dépens.
+8
+
+RS 172.010
+
+17
+
+732.1
+
+Energie nucléaire
+
 2 Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur
 
 la procédure administrative (PA)9 peut faire opposition devant l’office dans les trois
@@ -1393,18 +1395,6 @@ l’autorisation générale avec les charges éventuelles décidées par elle et
 
 générale est sujette au référendum.
 
-9
-10
-
-18
-
-RS 172.021
-RS 172.010
-
-Energie nucléaire. LF
-
-732.1
-
 Section 2
 Autorisation de construire une installation nucléaire et autorisation
 de procéder à des études géologiques
@@ -1418,6 +1408,22 @@ de l’autorisation de procéder à des études géologiques est régie par les 
 de la présente loi et subsidiairement par celles de la PA11 et de la loi fédérale du
 20 juin 1930 sur l’expropriation (LEx)12.
 2 L’autorisation couvre toutes les autorisations requises par le droit fédéral.
+9
+10
+11
+12
+
+18
+
+RS 172.021
+RS 172.010
+RS 172.021
+RS 711
+
+Energie nucléaire. LF
+
+732.1
+
 3 Aucune autorisation ni aucun plan relevant du droit cantonal n’est requis. Le droit
 
 cantonal est pris en compte dans la mesure où il n’entrave pas le projet de manière
@@ -1441,10 +1447,6 @@ Art. 51
 Droit d’expropriation
 
 Le requérant dispose du droit d’expropriation pour:
-
-11
-12
-
 a.
 
 construire, exploiter et désaffecter une installation nucléaire nécessitant une
@@ -1465,15 +1467,7 @@ d.
 de terrassement et de démolition qui sont situés à proximité immédiate de
 l’installation projetée et qui lui sont directement utiles.
 
-RS 172.021
-RS 711
-
-19
-
-732.1
 Art. 52
-
-Energie nucléaire
 
 Piquetage et gabarits
 
@@ -1493,6 +1487,13 @@ Consultation, publication et mise à l’enquête
 1 L’office transmet la demande d’autorisation aux cantons concernés et les invite à
 
 se prononcer dans les trois mois. Si la situation le justifie, il peut prolonger ce délai.
+
+19
+
+732.1
+
+Energie nucléaire
+
 2 La demande d’autorisation doit être publiée dans les organes officiels des cantons
 
 et des communes concernés ainsi que dans la Feuille fédérale, et mise à l’enquête
@@ -1524,23 +1525,7 @@ LEx doivent être adressées à l’office.
 3 Les communes font valoir leurs droits par voie d’opposition.
 4 L’art. 46, al. 3, s’applique aux parties domiciliées à l’étranger.
 
-13
-14
-15
-16
-
-20
-
-RS 711
-RS 711
-RS 172.021
-RS 711
-
-Energie nucléaire. LF
-
 Art. 56
-
-732.1
 
 Elimination des divergences au sein de l’administration fédérale
 
@@ -1554,15 +1539,35 @@ Décision
 Lorsqu’il accorde l’autorisation, le département statue également sur les oppositions
 à l’expropriation.
 Art. 58
+1 Après
 
 Procédure d’estimation, envoi en possession anticipé
-
-1 Après
 
 clôture de la procédure d’autorisation, une procédure d’estimation est
 ouverte au besoin devant la commission d’estimation, conformément à la LEx18.
 Seules les prétentions qui ont été produites sont prises en considération; l’art. 38
 LEx est réservé.
+
+13
+14
+15
+16
+17
+18
+
+20
+
+RS 711
+RS 711
+RS 172.021
+RS 711
+RS 172.010
+RS 711
+
+Energie nucléaire. LF
+
+732.1
+
 2 L’office transmet au président de la commission d’estimation les plans approuvés,
 
 le plan d’expropriation, le tableau des droits expropriés ainsi que les prétentions qui
@@ -1593,21 +1598,7 @@ contre l’atteinte au droit de la propriété foncière sont exclus.
 5 Le dédommagement porte un intérêt à compter du moment où l’atteinte au droit de
 
 propriété prend effet.
-
-17
-18
-19
-
-RS 172.010
-RS 711
-RS 711
-
-21
-
-732.1
 Art. 60
-
-Energie nucléaire
 
 Participation des cantons à l’évacuation des matériaux d’excavation,
 de terrassement ou de démolition
@@ -1624,6 +1615,16 @@ pour l’entreposage des matériaux et fixer les charges et conditions nécessai
 utilisation. En pareil cas, les dispositions de la présente section sur la procédure sont
 applicables. Le canton désigne dans un délai de cinq ans les sites nécessaires à
 l’évacuation des matériaux.
+
+19
+
+RS 711
+
+21
+
+732.1
+
+Energie nucléaire
 
 Section 3
 Autorisation d’exploiter une installation nucléaire, désaffectation d’une
@@ -1659,15 +1660,6 @@ visées aux sections 1 à 3.
 3 Dans la procédure d’octroi d’un permis d’exécution par les autorités de surveil-
 
 lance, le requérant a seul qualité de partie.
-20
-
-22
-
-RS 172.021
-
-Energie nucléaire. LF
-
-732.1
 
 Section 5
 
@@ -1693,6 +1685,16 @@ de façon significative la durée d’exploitation, notamment par le remplacemen
 
 d’exploiter, à l’autorisation de procéder à des études géologiques ou à la décision
 relative à la désaffectation ou à la fermeture rend nécessaire la modification de
+20
+
+22
+
+RS 172.021
+
+Energie nucléaire. LF
+
+732.1
+
 l’autorisation ou de la décision, laquelle se fera selon la procédure respective de leur
 attribution.
 3 Si les modifications ne s’écartent pas de manière importante d’une autorisation ou
@@ -1731,14 +1733,9 @@ l’installation.
 3 Le Conseil fédéral décide du transfert de l’autorisation générale. Il requiert au pré-
 
 alable l’avis du canton d’implantation.
+4 L’autorisation
 
-23
-
-732.1
-
-Energie nucléaire
-
-4 L’autorisation de construire et l’autorisation d’exploiter sont transférées avec
+de construire et l’autorisation d’exploiter sont transférées avec
 l’autorisation générale. Elles ne peuvent être transférées séparément.
 5 Dans la procédure de transfert de l’autorisation générale, seuls sont parties le
 
@@ -1763,6 +1760,17 @@ si le détenteur de l’autorisation, malgré un rappel, ne s’est pas acquitt�
 charge ou d’une tâche qui lui avait été imposée par une décision.
 
 2 Le Conseil fédéral décide du retrait de l’autorisation générale.
+
+21
+
+RS 172.021
+
+23
+
+732.1
+
+Energie nucléaire
+
 3 La décision du Conseil fédéral est soumise à l’approbation de l’Assemblée fédé-
 
 rale.
@@ -1798,19 +1806,7 @@ construction n’ont pas commencé dans le délai fixé.
 3 L’extinction de l’autorisation générale entraîne l’extinction de l’autorisation de
 construire et de l’autorisation d’exploiter.
 
-21
-22
-
-24
-
-RS 172.021
-RS 172.021
-
-Energie nucléaire. LF
-
 Art. 69
-
-732.1
 
 Maintien de certaines dispositions qui conditionnent l’autorisation
 
@@ -1831,6 +1827,11 @@ Autorités de surveillance
 
 1 Les autorités de surveillance sont:
 
+22
+23
+
+24
+
 a.
 
 s’agissant de la sécurité et de la sûreté nucléaires, l’Inspection fédérale de la
@@ -1840,6 +1841,13 @@ l’Inspection fédérale de la sécurité nucléaire23;
 b.
 
 d’autres organes désignés par le Conseil fédéral.24
+
+RS 172.021
+RS 732.2
+
+Energie nucléaire. LF
+
+732.1
 
 2 Nul ne peut donner d’instructions techniques aux autorités de surveillance, qui sont
 
@@ -1873,23 +1881,6 @@ Tâches et compétences des autorités de surveillance
 1 Les autorités de surveillance examinent les projets qui leur sont soumis et veillent à
 
 ce que les détenteurs d’autorisations et d’articles nucléaires assument leurs obligations conformément à la présente loi.
-
-23
-24
-25
-
-RS 732.2
-Nouvelle teneur selon l’art. 25 ch. 2 de la L du 22 juin 2007 sur l’IFSN, en vigueur depuis
-le 1er janv. 2009 (RO 2007 5635; FF 2006 8383).
-Nouvelle teneur selon l’art. 25 ch. 2 de la L du 22 juin 2007 sur l’IFSN, en vigueur depuis
-le 1er janv. 2008 (RO 2007 5635; FF 2006 8383).
-
-25
-
-732.1
-
-Energie nucléaire
-
 2 Elles ordonnent toutes les mesures nécessaires et conformes au principe de la pro-
 
 portionnalité qui permettent de maintenir la sécurité nucléaire et la sûreté.
@@ -1909,7 +1900,21 @@ Le contrôle aux frontières incombe aux organes douaniers.
 des déchets radioactifs présents dans les installations nucléaires suisses. La comptabilité inclut également les matières nucléaires et les déchets radioactifs qui se trouvent à l’étranger pour autant qu’ils soient en la possession d’un détenteur
 d’autorisation suisse. Elle renseigne de manière complète sur leur utilisation, leur
 traitement et leur lieu de stockage.
+
+24
+25
+
+Nouvelle teneur selon l’art. 25 ch. 2 de la L du 22 juin 2007 sur l’IFSN, en vigueur depuis
+le 1er janv. 2009 (RO 2007 5635; FF 2006 8383).
+Nouvelle teneur selon l’art. 25 ch. 2 de la L du 22 juin 2007 sur l’IFSN, en vigueur depuis
+le 1er janv. 2008 (RO 2007 5635; FF 2006 8383).
+
+25
+
+732.1
 Art. 73
+
+Energie nucléaire
 
 Obligation d’informer et de fournir des documents, accès
 
@@ -1941,13 +1946,6 @@ Protection des données
 1 Les autorités accordant les autorisations et les autorités de surveillance peuvent
 
 traiter des données personnelles dans les limites de la présente loi.
-
-26
-
-Energie nucléaire. LF
-
-732.1
-
 2 Elles ne sont autorisées à traiter que les données personnelles sensibles qui portent
 
 sur les poursuites et sur les sanctions administratives ou pénales. Elles ne peuvent
@@ -1968,6 +1966,17 @@ Fonds de désaffectation et fonds d’évacuation des déchets
 1 Le fonds de désaffectation assure le financement de la désaffectation et du déman-
 
 tèlement des installations nucléaires mises hors service ainsi que celui de l’évacuation des déchets ainsi produits (coûts de désaffectation).
+26
+
+26
+
+Abrogée par le ch. 70 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2005 3875).
+
+Energie nucléaire. LF
+
+732.1
+
 2 Le
 
 fonds d’évacuation des déchets assure le financement de l’évacuation des
@@ -1998,17 +2007,6 @@ merce avec l’approbation du département et si l’installation n’est pas re
 autre société, les cotisations versées par elle reviennent aux fonds. Elles servent à
 financer la désaffectation de l’installation et l’évacuation des déchets. Le Conseil
 fédéral définit l’affectation du solde éventuel.
-26
-
-Abrogée par le ch. 70 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
-1er janv. 2007 (RO 2006 2197 1069; FF 2005 3875).
-
-27
-
-732.1
-
-Energie nucléaire
-
 Art. 79
 
 Prestations des fonds
@@ -2038,6 +2036,12 @@ usuel du marché.
 
 fédéral, les autres cotisants et créanciers du fonds en question sont tenus de couvrir
 la différence au moyen de versements complémentaires proportionnels à leur cotisation.
+27
+
+732.1
+
+Energie nucléaire
+
 3 L’obligation de fournir des versements complémentaires existe également:
 
 a.
@@ -2072,12 +2076,6 @@ marché.
 4 Les fonds sont exonérés de tous les impôts directs fédéraux, cantonaux et commu-
 
 naux.
-28
-
-Energie nucléaire. LF
-
-732.1
-
 5 Le Conseil fédéral règle les modalités; il fixe les bases du calcul des cotisations et
 
 les grandes options de la politique de placement de cet argent. Il peut réunir les
@@ -2092,6 +2090,10 @@ des déchets
 des installations nucléaires, les propriétaires de ces installations constituent des provisions en application de l’art. 669 du code des obligations27 et en s’appuyant sur les
 coûts calculés par le fonds d’évacuation des déchets.
 2 Ils doivent en outre:
+
+27
+
+28
 
 a.
 
@@ -2108,6 +2110,11 @@ c.
 présenter à l’autorité désignée par le Conseil fédéral le rapport de l’organe
 de révision attestant le respect du plan de constitution des provisions pour
 risques et charges et l’affectation exclusive de ces provisions.
+RS 220
+
+Energie nucléaire. LF
+
+732.1
 
 3 L’organe de révision vérifie les plans de financement et d’investissement à long
 
@@ -2146,16 +2153,6 @@ exécuter pour exercer leur devoir de surveillance d’une installation donnée.
 
 annuelle de surveillance destinée à couvrir les coûts de surveillance non imputables
 à une installation spécifique. Cette taxe est calculée sur la base des coûts moyens des
-27
-
-RS 220
-
-29
-
-732.1
-
-Energie nucléaire
-
 cinq années précédentes; elle est répartie entre les installations nucléaires au prorata
 des émoluments dus par leurs détenteurs.
 3 Le Conseil fédéral règle les modalités.
@@ -2189,7 +2186,15 @@ Dédommagement pour atteinte à la souveraineté cantonale
 
 1 S’il exerce des droits régaliens des cantons, que ce soit en raison des études géolo-
 
-giques visées à l’art. 35, de la construction d’un dépôt en profondeur ou de l’établissement d’une zone de protection, le titulaire de l’autorisation doit verser au canton un dédommagement intégral.
+giques visées à l’art. 35, de la construction d’un dépôt en profondeur ou de l’éta-
+
+29
+
+732.1
+
+Energie nucléaire
+
+blissement d’une zone de protection, le titulaire de l’autorisation doit verser au canton un dédommagement intégral.
 2 Un dédommagement intégral au sens de l’al. 1 doit également être versé lorsque la
 construction d’une centrale nucléaire entraîne l’utilisation de droits d’eau cantonaux.
 3 En cas de litige, la commission d’estimation fixe le montant du dédommagement
@@ -2216,13 +2221,6 @@ La Confédération peut verser des contributions à des organisations internatio
 actives dans le domaine de l’utilisation pacifique de l’énergie nucléaire, notamment
 en faveur de la non-prolifération des armements nucléaires, de la sécurité, de la santé
 et de l’environnement et participer à des projets internationaux.
-28
-
-30
-
-RS 711
-
-Energie nucléaire. LF
 
 Chapitre 9
 
@@ -2232,11 +2230,15 @@ Art. 88
 
 Infractions aux mesures de sécurité et de sûreté
 
-732.1
-
 1 Sera puni de l’emprisonnement ou de l’amende jusqu’à 500 000 francs quiconque,
 
 intentionnellement:
+
+28
+29
+
+30
+
 a.
 
 fabrique ou livre des composants défectueux qui sont destinés à une centrale
@@ -2253,6 +2255,15 @@ c.
 en manipulant des matières nucléaires ou des déchets radioactifs, néglige de
 prendre les mesures de protection qui sont déterminantes pour assurer la
 sécurité nucléaire ou la sûreté.
+
+RS 711
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
+
+Energie nucléaire. LF
+
+732.1
 
 2 Quiconque met sciemment en danger la vie ou la santé d’un grand nombre de per-
 
@@ -2284,26 +2295,10 @@ c.30 ne déclare pas ou déclare de manière inexacte des articles nucléaires o
 déchets radioactifs destinés à l’importation, à l’exportation ou au transit;
 d.
 
-29
-
-30
-
 personnellement ou par personne interposée, livre, transmet ou procure à
 titre d’intermédiaire des articles nucléaires ou des déchets radioactifs à un
 acquéreur final ou à un lieu de destination autre que celui qui est mentionné
 dans l’autorisation;
-
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-Nouvelle teneur selon le ch. 13 de l’annexe à la L du 18 mars 2005 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
-
-31
-
-732.1
-
-Energie nucléaire
 
 e.
 
@@ -2331,6 +2326,9 @@ installation nucléaire
 1 Sera puni de l’emprisonnement ou d’une amende de 500 000 francs au plus qui-
 
 conque, intentionnellement:
+
+30
+
 a.
 
 construit ou exploite une installation nucléaire sans autorisation;
@@ -2339,9 +2337,18 @@ b.
 
 contrevient aux obligations liées à l’autorisation d’exploiter une installation
 nucléaire (art. 22 et 38), à la désaffectation (art. 26) ou à l’évacuation des
+
+Nouvelle teneur selon le ch. 13 de l’annexe à la L du 18 mars 2005 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
+
+31
+
+732.1
+
+Energie nucléaire
+
 déchets radioactifs ou à la fermeture d’un dépôt en profondeur (art. 31 et 39,
 al. 1 et 2);
-
 c.
 
 accomplit sans autorisation des actes portant atteinte à la zone de protection
@@ -2367,9 +2374,6 @@ Violation du secret
 1 Sera puni de l’emprisonnement ou d’une amende de 500 000 francs au plus qui-
 
 conque, intentionnellement:
-
-32
-
 a.
 
 pour les révéler ou les rendre accessibles à des personnes non autorisées ou
@@ -2382,10 +2386,6 @@ b.
 
 révèle ou rend accessibles de tels faits ou de tels dispositifs à des personnes
 non autorisées.
-
-Energie nucléaire. LF
-
-732.1
 
 2 Si l’auteur de l’infraction agit par négligence, il sera puni de l’emprisonnement de
 
@@ -2408,6 +2408,9 @@ Contraventions
 1 Sera puni des arrêts ou d’une amende de 100 000 francs au plus quiconque, inten-
 
 tionnellement:
+
+32
+
 a.
 
 refuse de donner des informations, de fournir des documents, d’accorder
@@ -2417,7 +2420,11 @@ b.
 
 contrevient à l’obligation de faire une déclaration, un contrôle ou une comptabilité ou d’établir un dossier imposés par la présente loi ou par une ordonnance d’exécution;
 
+Energie nucléaire. LF
+
 c.
+
+732.1
 
 contrevient d’une autre manière à la présente loi, à l’une de ses dispositions
 d’exécution dont la violation est déclarée punissable ou à une décision se
@@ -2445,17 +2452,7 @@ et 91 est punissable même si son acte n’est pas réprimé là où il l’a co
 
 punissable commis à l’étranger si l’acte principal est punissable par le droit suisse,
 quelle que soit la législation de l’Etat où il a été commis.
-
-31
-
-RS 313.0
-
-33
-
-732.1
 Art. 96
-
-Energie nucléaire
 
 Prescription des contraventions
 
@@ -2476,7 +2473,30 @@ Confiscation de valeurs ou créances compensatrices
 
 Les valeurs confisquées et les créances compensatrices sont dévolues à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage
 des valeurs patrimoniales confisquées35.
+31
+32
+
+33
+34
+
+35
+
+RS 313.0
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2004 sur le partage des
+valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36b
+de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002 423).
+RS 312.4
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2004 sur le partage des
+valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36c
+de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002 423).
+RS 312.4
+
+33
+
+732.1
 Art. 99
+
+Energie nucléaire
 
 Rapport avec le code pénal
 
@@ -2499,32 +2519,6 @@ sont tenus de dénoncer au Ministère public de la Confédération les infractio
 présente loi qu’ils découvrent ou dont ils ont connaissance dans l’exercice de leurs
 fonctions.
 
-32
-
-33
-34
-
-35
-36
-37
-
-34
-
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2004 sur le partage des
-valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36b
-de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002 423).
-RS 312.4
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2004 sur le partage des
-valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36c
-de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002 423).
-RS 312.4
-RS 311.0. Actuellement «art. 69 et 70».
-RS 313.0
-
-Energie nucléaire. LF
-
-732.1
-
 Chapitre 10 Dispositions finales
 Art. 101
 
@@ -2534,11 +2528,11 @@ Exécution
 2 Il peut déléguer au département ou à des services subordonnés la compétence
 
 d’édicter des prescriptions, en tenant compte de leur portée.
-3 L’autorité
+3 L’autorité désignée par le Conseil fédéral entretient un service central chargé de
 
-désignée par le Conseil fédéral entretient un service central chargé
-d’acquérir, de traiter et de transmettre les données nécessaires pour exécuter la présente loi, pour prévenir les délits et pour réprimer ceux qui ont été commis.
-
+rechercher, de traiter et de transmettre les données nécessaires pour exécuter la
+présente loi et la LRaP38, pour prévenir les délits et pour réprimer ceux qui ont été
+commis.39
 4 Les autorités accordant les autorisations et les autorités de surveillance sont tenues
 
 au secret de fonction et prennent toutes les précautions nécessaires pour empêcher
@@ -2554,7 +2548,23 @@ Entraide administrative en Suisse
 Les services fédéraux compétents ainsi que les organes de police des cantons et des
 communes peuvent se transmettre et faire connaître aux autorités de surveillance les
 informations nécessaires à l’exécution de la présente loi.
+36
+37
+38
+39
+
+34
+
+RS 311.0. Actuellement «art. 69 et 70».
+RS 313.0
+RS 814.50
+Nouvelle teneur selon le ch. II 10 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+
+Energie nucléaire. LF
+
 Art. 103
+
+732.1
 
 Entraide administrative avec des autorités étrangères
 
@@ -2589,12 +2599,6 @@ les accidents et autres événements ayant trait à la sécurité.
 
 communiquer les données mentionnées à l’al. 2 si l’autorité étrangère donne
 l’assurance:
-35
-
-732.1
-
-Energie nucléaire
-
 a.
 
 que ces données ne seront traitées qu’à des fins conformes à la présente loi;
@@ -2635,7 +2639,12 @@ nucléaires.
 2 Dans la limite des crédits ouverts, il peut conclure des accords sur la participation
 de la Suisse à des projets internationaux au sens de l’art. 87.
 
+35
+
+732.1
 Art. 105
+
+Energie nucléaire
 
 Abrogation et modification du droit en vigueur
 
@@ -2666,14 +2675,8 @@ retraitement pendant une période de dix ans à compter du 1er juillet 2006. Dur
 laps de temps, ils doivent être évacués en tant que déchets radioactifs. Le Conseil
 fédéral peut prévoir des exceptions aux fins de la recherche, l’art. 34, al. 2 et 3,
 s’appliquant par analogie. L’Assemblée fédérale peut, par arrêté fédéral simple,
-36
-
-Energie nucléaire. LF
-
-732.1
-
 prolonger ce délai de dix ans au plus. Le délai est prolongé de quatre ans à compter
-du 1er juillet 2016.38
+du 1er juillet 2016.40
 Art. 107
 
 Référendum et entrée en vigueur
@@ -2684,13 +2687,15 @@ Référendum et entrée en vigueur
 populaires «MoratoirePlus» et «Sortir du nucléaire» sont retirées ou rejetées.
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er février 200539
-Ch. II 6 de l’annexe: 1er janvier 200540
+Date de l’entrée en vigueur: 1er février 200541
+Ch. II 6 de l’annexe: 1er janvier 200542
 
-38
-
-39
 40
+
+41
+42
+
+36
 
 Phrase introduite par le ch. I de l’AF du 14 juin 2016 concernant la prolongation du
 moratoire sur l’exportation d’éléments combustibles usés pour le retraitement, en vigueur
@@ -2698,12 +2703,9 @@ depuis le 1er juil. 2016 (RO 2016 2129; FF 2015 7887).
 O du 10 déc. 2004 (RO 2004 5391).
 ACF du 10 nov. 2004.
 
-37
+Energie nucléaire. LF
 
 732.1
-
-Energie nucléaire
-
 Annexe
 (art. 105)
 
@@ -2712,23 +2714,29 @@ I
 Sont abrogés:
 1.
 
-la loi du 23 décembre 1959 sur l’énergie atomique41;
+la loi du 23 décembre 1959 sur l’énergie atomique43;
 
 2.
 
-l’arrêté fédéral du 6 octobre 1978 concernant la loi sur l’énergie atomique42.
+l’arrêté fédéral du 6 octobre 1978 concernant la loi sur l’énergie atomique44.
 
 II
 Les actes législatifs ci-après sont modifiés comme suit:
-…43
+…45
 
-41
-42
 43
-
-38
+44
+45
 
 [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9,
 1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4].
 [RO 1979 816, 2001 283]
 Les mod. peuvent être consultées au RO 2004 4719.
+
+37
+
+732.1
+
+38
+
+Energie nucléaire

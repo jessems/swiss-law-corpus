@@ -4,8 +4,8 @@ sr: "732.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Kernenergiegesetz vom 21. März 2003 (KEG)"
 lang: "en"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20160701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20160701-en-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20170901/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20170901-en-pdf-a.pdf"
 format: "pdf"
 ---
 

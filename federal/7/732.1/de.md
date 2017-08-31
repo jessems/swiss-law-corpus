@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Kernenergiegesetz vom 21. März 2003 (KEG)"
 short: "KEG"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20160701-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kernenergiegesetz
 732.1
 
 (KEG)
-vom 21. März 2003 (Stand am 1. Juli 2016)
+vom 21. März 2003 (Stand am 1. September 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 90 der Bundesverfassung1,
@@ -66,12 +66,6 @@ nukleare Güter und radioaktive Abfälle mit geringer Strahlenwirkung.
 
 3 Soweit dieses Gesetz nichts anderes bestimmt, gelten die Vorschriften des StSG.
 
-Art. 3
-
-Begriffe
-
-In diesem Gesetz bedeuten:
-
 AS 2004 4719
 1
 SR 101
@@ -83,8 +77,15 @@ SR 814.50
 1
 
 732.1
+Art. 3
 
 Kernenergie
+
+Begriffe
+
+In diesem Gesetz bedeuten:
+
+2
 
 a.
 
@@ -143,16 +144,16 @@ von Verträgen betreffend das Anbieten, Erwerben oder Weitergeben
 von nuklearen Gütern und radioaktiven Abfällen, ungeachtet des Ortes,
 wo sich nukleare Güter und radioaktive Abfälle befinden,
 2. der Abschluss solcher Verträge, wenn die Leistung durch Dritte erbracht werden soll,
-3. der Handel von schweizerischem Territorium aus mit nuklearen Gütern
-und radioaktiven Abfällen im Ausland;
-
-2
 
 Kernenergiegesetz
 
+3.
 l.
 
 732.1
+
+der Handel von schweizerischem Territorium aus mit nuklearen Gütern
+und radioaktiven Abfällen im Ausland;
 
 Verschluss: Verfüllen und Versiegeln aller untertägigen Teile und des Zugangsstollens des geologischen Tiefenlagers nach Abschluss der Beobachtungsphase;
 
@@ -2412,18 +2413,19 @@ Vollzug
 an das Departement oder nachgeordnete Stellen übertragen.
 3 Die vom Bundesrat bezeichnete Behörde unterhält eine Zentralstelle, die Daten
 
-beschafft, bearbeitet und weitergibt, soweit es der Vollzug dieses Gesetzes, die
-Deliktsverhütung und die Strafverfolgung erfordern.
+beschafft, bearbeitet und weitergibt, soweit es der Vollzug dieses Gesetzes, des
+StSG39, die Deliktsverhütung und die Strafverfolgung erfordern.40
 4 Die Bewilligungs- und Aufsichtsbehörden sind zur Wahrung des Amtsgeheimnis-
 
 ses verpflichtet und treffen in ihrem Bereich alle zur Verhinderung der Wirtschaftsspionage nötigen Vorsichtsmassnahmen.
 5 Der Bundesrat kann die Kantone zum Vollzug heranziehen.
-
 35
 
 36
 37
 38
+39
+40
 
 34
 
@@ -2433,6 +2435,9 @@ vom 23. Dez. 1959 (AS 2004 3503; BBl 2002 441).
 SR 312.4
 SR 311.0. Heute: die Art. 69 und 70.
 SR 313.0
+SR 814.50
+Fassung gemäss Anhang Ziff. II 10 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in
+Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
 
 Kernenergiegesetz
 
@@ -2560,16 +2565,14 @@ Absatz 3 und 66 Absatz 2 sind sinngemäss anwendbar.
 1. Juli 2006 nicht zur Wiederaufarbeitung ausgeführt werden. Sie sind während
 dieser Zeit als radioaktive Abfälle zu entsorgen. Der Bundesrat kann zu Forschungszwecken Ausnahmen vorsehen, wobei sinngemäss Artikel 34 Absätze 2 und 3 gilt.
 Die Bundesversammlung kann die Frist von zehn Jahren durch einfachen Bundesbeschluss um höchstens zehn Jahre verlängern. Die Frist wird ab dem 1. Juli 2016
-um vier Jahre verlängert.39
+um vier Jahre verlängert.41
 Art. 107
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat veröffentlicht das Gesetz im Bundesblatt, wenn die Volksinitiativen
 
-«Moratorium Plus» und «Strom ohne Atom» zurückgezogen oder verworfen werden.
-39
+41
 
 36
 
@@ -2581,13 +2584,16 @@ Kernenergiegesetz
 
 732.1
 
+2 Der Bundesrat veröffentlicht das Gesetz im Bundesblatt, wenn die Volksinitiativen
+
+«Moratorium Plus» und «Strom ohne Atom» zurückgezogen oder verworfen werden.
 3 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Februar 200540
-mit Ausnahme von Ziffer II/6 des Anhangs: 1. Januar 200541.
+Datum des Inkrafttretens: 1. Februar 200542
+mit Ausnahme von Ziffer II/6 des Anhangs: 1. Januar 200543.
 
-40
-41
+42
+43
 
 V vom 10. Nov. 2004 (AS 2004 5391).
 BRB vom 10. Nov. 2004
@@ -2606,19 +2612,19 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Atomgesetz vom 23. Dezember 195942
+Atomgesetz vom 23. Dezember 195944
 
 2.
 
-Bundesbeschluss zum Atomgesetz vom 6. Oktober 197843
+Bundesbeschluss zum Atomgesetz vom 6. Oktober 197845
 
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…44
+…46
 
-42
-43
 44
+45
+46
 
 38
 
