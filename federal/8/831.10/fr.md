@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)"
 short: "LAVS"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20170101-fr-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20170901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-vieillesse et survivants
 831.10
 
 (LAVS)1
-du 20 décembre 1946 (Etat le 1er janvier 2017)
+du 20 décembre 1946 (Etat le 1er septembre 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34quater de la constitution2,3
@@ -2483,10 +2483,10 @@ d.
 aux autorités d’instruction pénale, lorsqu’il s’agit de dénoncer ou de prévenir
 un crime;
 
-dbis.238 au Service de renseignement de la Confédération (SRC) et aux organes de
-sûreté cantonaux à l’intention du SRC, lorsque les conditions visées à
-l’art. 13a de la loi fédérale du 21 mars 1997 instituant des mesures visant au
-maintien de la sûreté intérieure (LMSI)239 sont remplies;
+dbis.238 au Service de renseignement de la Confédération (SRC) ou aux organes de
+sûreté des cantons à son intention, lorsqu’il existe une menace concrète pour
+la sûreté intérieure ou extérieure au sens de l’art. 19, al. 2, de la loi fédérale
+du 25 septembre 2015 sur le renseignement239;
 e.
 
 232
@@ -2496,6 +2496,7 @@ e.
 236
 237
 238
+
 239
 
 36
@@ -2516,9 +2517,10 @@ Introduite par le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AV
 vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
 Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 RS 431.01
-Introduit par le ch. 8 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4473, 2010 7147).
-RS 120
+Introduite par le ch. 8 de l’annexe à la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4473,
+2010 7147). Nouvelle teneur selon le ch. II 14 de l’annexe à la LF du 25 sept. 2015 sur le
+renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+RS 121
 
 Assurance-vieillesse et survivants. LF
 
@@ -2532,7 +2534,7 @@ loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite240;
 les lois fiscales;
 6.241 aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448,
 al. 4, CC242;
-7.243 au SRC ou aux organes de sûreté cantonaux à l’intention du SRC lorsque les conditions visées à l’art. 13a de la LMSI sont remplies.244
+7.243 …244
 2 Les données nécessaires à la lutte contre le travail au noir peuvent être communi-
 
 quées conformément aux art. 11 et 12 de la loi du 17 juin 2005 sur le travail au
@@ -2570,6 +2572,7 @@ particulièrement importants.
 
 242
 243
+
 244
 245
 246
@@ -2582,8 +2585,9 @@ Introduit par le ch. 26 de l’annexe à la LF du 19 déc. 2008 (Protection de l
 des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725;
 FF 2006 6635).
 RS 210
-Introduit par le ch. 8 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4473 2010 7147).
+Introduit par le ch. 8 de l’annexe à la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4473
+2010 7147). Abrogé par le ch. II 14 de l’annexe à la LF du 25 sept. 2015 sur le
+renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3453; FF 2002 763).
 RS 822.41

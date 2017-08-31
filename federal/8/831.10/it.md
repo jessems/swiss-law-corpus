@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Legge federale del 20 dicembre 1946 sull'assicurazione per la vecchiaia e per i superstiti (LAVS)"
 short: "LAVS"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20170101-it-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20170901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ su l’assicurazione per la vecchiaia e per i superstiti
 831.10
 
 (LAVS)1
-del 20 dicembre 1946 (Stato 1° gennaio 2017)
+del 20 dicembre 1946 (Stato 1° settembre 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34quater della Costituzione federale2 (Cost.);3
@@ -983,8 +983,8 @@ Esecuzione forzata e compensazione delle rendite101
 a.
 
 i crediti derivanti dalla presente legge, dalla LAI103, dalla legge federale del
-25 settembre 1952104 sulle indennità di perdita di guadagno in caso di servizio militare o di protezione civile e dalla legge federale del 20 giugno 1952
-sugli assegni familiari nell’agricoltura;
+25 settembre 1952104 sulle indennità di perdita di guadagno in caso di servizio militare o di protezione civile e dalla legge federale del 20 giugno
+1952105 sugli assegni familiari nell’agricoltura;
 
 b.
 
@@ -993,12 +993,12 @@ per la vecchiaia, i superstiti e l’invalidità;
 
 c.
 
-i crediti per la restituzione di rendite e indennità giornaliere dell’assicurazione obbligatoria contro gli infortuni, dell’assicurazione militare, dell’assicurazione contro la disoccupazione e dell’assicurazione contro le malattie.105
+i crediti per la restituzione di rendite e indennità giornaliere dell’assicurazione obbligatoria contro gli infortuni, dell’assicurazione militare, dell’assicurazione contro la disoccupazione e dell’assicurazione contro le malattie.106
 
 II. Diritto alla rendita di vecchiaia
-Art. 21106
+Art. 21107
 
-Rendita semplice107
+Rendita semplice108
 
 1 Hanno diritto a una rendita di vecchiaia:
 
@@ -1026,6 +1026,7 @@ morte del beneficiario.
 105
 106
 107
+108
 
 Abrogato dal n. I della LF del 19 dic. 1963, con effetto dal 1° gen. 1964 (RU 1964 277;
 FF 1963 1209).
@@ -1040,6 +1041,7 @@ delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 
 RS 831.20
 RS 834.1. Ora: LF del 25 set. 1952 sulle indennità di perdita di guadagno per chi presta
 servizio e in caso di maternità
+RS 836.1
 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
@@ -1052,8 +1054,8 @@ Rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 10
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Art. 22108
-Art. 22bis 109
+Art. 22109
+Art. 22bis 110
 
 Rendita completiva
 
@@ -1061,8 +1063,8 @@ Rendita completiva
 
 razione per l’invalidità fino al sorgere del diritto alla rendita di vecchiaia, continuano
 a ricevere la rendita completiva fino al momento in cui il coniuge acquisisce il diritto alla rendita di vecchiaia o di invalidità. La persona divorziata è parificata alla persona coniugata, se provvede in maniera preponderante ai figli che le sono assegnati e
-non può pretendere per sé una rendita d’invalidità o di vecchiaia.110
-2 In deroga all’articolo 20 LPGA111, la rendita completiva va versata al coniuge che
+non può pretendere per sé una rendita d’invalidità o di vecchiaia.111
+2 In deroga all’articolo 20 LPGA112, la rendita completiva va versata al coniuge che
 
 non ha diritto alla rendita:
 a.
@@ -1076,12 +1078,12 @@ su sua richiesta, se i coniugi vivono separati;
 
 c.
 
-d’ufficio, se i coniugi sono divorziati.112
+d’ufficio, se i coniugi sono divorziati.113
 
 3 Sono salve disposizioni diverse pronunciate dal giudice civile nei casi di cui al
 
-capoverso 2.113
-Art. 22ter 114
+capoverso 2.114
+Art. 22ter 115
 
 Rendita per i figli
 
@@ -1092,19 +1094,19 @@ i figli elettivi, affiliati dopo che sia sorto il diritto a una rendita di vecch
 rendita dell’assicurazione per l’invalidità anteriore a quella di vecchiaia, non esiste
 alcun diritto a una rendita completiva, salvo qualora si tratti di figli dell’altro coniuge.
 2 La rendita per figli è versata di regola come la rendita cui è connessa. Sono salve le
-disposizioni sull’impiego appropriato (art. 20 LPGA115) come pure le disposizioni
-diverse imposte dal giudice civile. Il Consiglio federale può disciplinare il versa108
-109
-
+disposizioni sull’impiego appropriato (art. 20 LPGA116) come pure le disposizioni
+diverse imposte dal giudice civile. Il Consiglio federale può disciplinare il versa109
 110
+
 111
 112
-
 113
 
 114
 
 115
+
+116
 
 16
 
@@ -1132,10 +1134,10 @@ Assicurazione per la vecchiaia e per i superstiti. LF
 831.10
 
 mento per casi speciali, in deroga all’articolo 20 LPGA, segnatamente per figli di
-genitori separati o divorziati.116
+genitori separati o divorziati.117
 
-III.117 Diritto alla rendita vedovile
-Art. 23118
+III.118 Diritto alla rendita vedovile
+Art. 23119
 
 Rendita vedovile
 
@@ -1172,7 +1174,7 @@ con la morte della vedova o del vedovo.
 5 Il diritto rinasce se il nuovo matrimonio è dichiarato nullo o è sciolto. Il Consiglio
 federale disciplina i dettagli.
 
-Art. 24119
+Art. 24120
 
 Disposizioni particolari
 
@@ -1185,16 +1187,16 @@ dei diversi matrimoni.
 2 Oltre alle cause di estinzione di cui all’articolo 23 capoverso 4, il diritto alla rendi-
 
 ta per vedovi si estingue quando l’ultimo figlio compie i 18 anni.
-116
+117
 
 Nuovo testo del per. 2 e 3 giusta il n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale
 del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991
 II 178 766, 1994 V 897, 1999 3896).
-117 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore
+118 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore
 dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
-118 Vedi anche le disp. fin della mod. del 7 ott. 1994 (10a revisione dell’AVS) alla fine del
-presente testo.
 119 Vedi anche le disp. fin della mod. del 7 ott. 1994 (10a revisione dell’AVS) alla fine del
+presente testo.
+120 Vedi anche le disp. fin della mod. del 7 ott. 1994 (10a revisione dell’AVS) alla fine del
 presente testo.
 
 17
@@ -1203,7 +1205,7 @@ presente testo.
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Art. 24a120
+Art. 24a121
 
 Coniugi divorziati
 
@@ -1233,10 +1235,10 @@ Concorso di rendite vedovili con rendite di vecchiaia o d’invalidità
 
 Se una persona soddisfa contemporaneamente le condizioni per la concessione di
 una rendita per superstiti e di una rendita di vecchiaia o di una rendita secondo la
-LAI121, è versata soltanto la rendita più elevata.
+LAI122, è versata soltanto la rendita più elevata.
 
 IV. Diritto alla rendita per orfani
-Art. 25122
+Art. 25123
 
 Rendita per orfani
 
@@ -1254,12 +1256,12 @@ muore.
 sa, ma al più tardi fino a 25 anni compiuti. Il Consiglio federale può stabilire che
 cosa si intende per formazione.
 
-120
+121
 
 Vedi anche le disp. fin della mod. del 7 ott. 1994 (10a revisione dell’AVS) alla fine del
 presente testo.
-121 RS 831.20
-122 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore
+122 RS 831.20
+123 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore
 dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 
 18
@@ -1268,13 +1270,13 @@ Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 
-Art. 26 a 28123
-Art. 28bis 124
+Art. 26 a 28124
+Art. 28bis 125
 
 Concorso con altre rendite
 
 Se un orfano soddisfa contemporaneamente le condizioni di una rendita per orfani e
-una rendita vedovile o una rendita secondo la LAI125, è versata soltanto la rendita
+una rendita vedovile o una rendita secondo la LAI126, è versata soltanto la rendita
 più elevata. Se entrambi i genitori sono deceduti, il confronto avviene in base alla
 somma delle due rendite per orfani.
 
@@ -1286,7 +1288,7 @@ Beneficiari: rendite complete e rendite parziali
 1 Possono pretendere una rendita ordinaria di vecchiaia o per superstiti tutti gli
 
 aventi diritto ai quali possono essere computati almeno un anno intero di reddito, di
-accrediti per compiti educativi o assistenziali, oppure i loro superstiti.126
+accrediti per compiti educativi o assistenziali, oppure i loro superstiti.127
 2 Le rendite ordinarie sono assegnate in forma di:
 
 a.
@@ -1295,10 +1297,10 @@ rendite complete agli assicurati che hanno un periodo di contributo completo;
 
 b.
 
-rendite parziali agli assicurati che hanno un periodo di contributo incompleto.127
+rendite parziali agli assicurati che hanno un periodo di contributo incompleto.128
 
 I. Norme per il calcolo delle rendite ordinarie
-Art. 29bis 128
+Art. 29bis 129
 
 Disposizioni generali per il calcolo della rendita
 
@@ -1313,13 +1315,13 @@ alla rendita o decesso).
 2 Il Consiglio federale disciplina il computo dei mesi di contribuzione trascorsi
 durante l’anno di inizio del diritto alla rendita, dei periodi di contributo precedenti il
 
-123
 124
-
 125
+
 126
 127
 128
+129
 
 Abrogati dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS) ), con effetto dal 1°
 gen. 1997 (RU 1996 2466; FF 1990 II 1)
@@ -1340,8 +1342,8 @@ Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigo
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-1° gennaio dell’anno che segue quello in cui ha compiuto i 20 anni e degli anni concessi in più.129
-Art. 29ter 130
+1° gennaio dell’anno che segue quello in cui ha compiuto i 20 anni e degli anni concessi in più.130
+Art. 29ter 131
 
 Periodo di contributo completo
 
@@ -1363,7 +1365,7 @@ c.
 durante i quali possono essere computati accrediti per compiti educativi o
 d’assistenza.
 
-Art. 29quater 131 Reddito annuo medio
+Art. 29quater 132 Reddito annuo medio
 1. Principio
 La rendita è calcolata in base al reddito annuo medio. Esso si compone:
 a.
@@ -1378,7 +1380,7 @@ c.
 
 degli accrediti per compiti assistenziali.
 
-Art. 29quinquies 132 2. Redditi risultanti da un’attività lucrativa.
+Art. 29quinquies 133 2. Redditi risultanti da un’attività lucrativa.
 Contributi delle persone che non esercitano un’attività lucrativa
 1 Sono presi in considerazione soltanto i redditi risultanti da un’attività lucrativa sui
 
@@ -1392,7 +1394,7 @@ nell’articolo 5 capoverso 1; essi sono computati come reddito di un’attivit�
 comune vengono ripartiti e attribuiti per metà a ciascuno dei coniugi. La ripartizione
 è effettuata se:
 
-129
+130
 
 a.
 
@@ -1404,12 +1406,12 @@ una persona vedova ha diritto a una rendita di vecchiaia;
 
 Vedi anche le disp. fin della mod. del 7 ott. 1994 (10a revisione dell’AVS) alla fine del
 presente testo.
-130 Originario art. 29bis. Introdotto dal n. I della LF del 21 dic. 1956 (RU 1957 275).
+131 Originario art. 29bis. Introdotto dal n. I della LF del 21 dic. 1956 (RU 1957 275).
 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore
 dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
-131 Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
-1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 132 Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
+1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
+133 Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 
 20
@@ -1420,7 +1422,7 @@ c.
 
 831.10
 
-il matrimonio è sciolto mediante divorzio.133
+il matrimonio è sciolto mediante divorzio.134
 
 4 Tuttavia, sottostanno alla ripartizione e all’attribuzione reciproca soltanto i redditi
 
@@ -1431,21 +1433,21 @@ tra il 1° gennaio che segue il compimento dei 20 anni e il 31 dicembre che
 precede l’insorgere dell’evento assicurato da parte del coniuge che ha per
 primo diritto alla rendita; e
 
-b.134 in periodi durante i quali entrambi i coniugi sono stati assicurati presso
+b.135 in periodi durante i quali entrambi i coniugi sono stati assicurati presso
 l’assicurazione svizzera per la vecchiaia e per i superstiti.
 5 Il capoverso 4 non è applicabile all’anno civile in cui il matrimonio è contratto o
 
-sciolto.135
+sciolto.136
 6 Il Consiglio federale disciplina la procedura. Stabilisce in particolare quale cassa di
 
-compensazione debba procedere alla ripartizione dei redditi.136
-Art. 29sexies 137 3. Accrediti per compiti educativi
+compensazione debba procedere alla ripartizione dei redditi.137
+Art. 29sexies 138 3. Accrediti per compiti educativi
 1 Un accredito per compiti educativi è computato agli assicurati per gli anni durante i
 
 quali essi esercitano l’autorità parentale su uno o più fanciulli che non hanno ancora
 compiuto i 16 anni. Tuttavia, ai genitori che esercitano in comune l’autorità parentale non sono accordati due accrediti cumulativi. Il Consiglio federale disciplina i
 dettagli, in particolare l’assegnazione dell’accredito per compiti educativi, nei casi in
-cui:138
+cui:139
 a.
 
 uno o entrambi i genitori abbiano in custodia fanciulli senza però esercitare
@@ -1461,18 +1463,18 @@ c.
 le condizioni per l’assegnazione di un accredito per compiti educativi non
 siano adempite per l’intero anno civile;
 
-d.139 genitori divorziati o non coniugati esercitano in comune l’autorità parentale.
+d.140 genitori divorziati o non coniugati esercitano in comune l’autorità parentale.
 2 L’accredito per compiti educativi corrisponde al triplo dell’importo della rendita di
 vecchiaia annua minima secondo l’articolo 34 al momento dell’inizio del diritto alla
 rendita.
 
-133
 134
 135
 136
 137
 138
 139
+140
 
 Vedi anche le disp. fin della mod. del 7 ott. 1994 (10a revisione dell’AVS) alla fine del
 presente testo.
@@ -1500,12 +1502,12 @@ Assicurazione per la vecchiaia, i superstiti e l’invalidità
 civili di matrimonio è ripartito per metà tra i coniugi. Tuttavia, la ripartizione interessa unicamente gli accrediti acquisiti durante il periodo tra il 1° gennaio dell’anno
 che segue il compimento dei 20 anni e il 31 dicembre che precede l’insorgere
 dell’evento assicurato da parte del coniuge che ha per primo diritto alla rendita.
-Art. 29septies 140 4. Accrediti per compiti assistenziali
+Art. 29septies 141 4. Accrediti per compiti assistenziali
 1 Gli assicurati che si occupano di parenti in linea ascendente o discendente o di fra-
 
 telli e sorelle che beneficiano di un assegno per grandi invalidi dell’AVS, dell’AI,
 dell’assicurazione obbligatoria contro gli infortuni o dell’assicurazione militare, con
-un’invalidità almeno di grado medio, hanno diritto a un accredito per compiti assistenziali se possono raggiungere facilmente le persone che assistono.141 Essi devono
+un’invalidità almeno di grado medio, hanno diritto a un accredito per compiti assistenziali se possono raggiungere facilmente le persone che assistono.142 Essi devono
 far valere tale diritto ogni anno per scritto. Sono parificati ai parenti i coniugi, i
 suoceri e i figliastri.
 2 Per i periodi nei quali sussiste contemporaneamente il diritto all’accredito per
@@ -1513,7 +1515,7 @@ suoceri e i figliastri.
 compiti educativi non possono essere assegnati accrediti per compiti assistenziali.
 3 Il Consiglio federale può precisare il criterio della facile raggiungibilità di cui al
 
-capoverso 1.142 Esso disciplina la procedura nonché l’assegnazione dell’accredito
+capoverso 1.143 Esso disciplina la procedura nonché l’assegnazione dell’accredito
 per compiti assistenziali nei casi in cui:
 a.
 
@@ -1545,20 +1547,20 @@ tito per metà tra i coniugi. Tuttavia, la ripartizione interessa unicamente gli
 acquisiti durante il periodo tra il 1° gennaio dell’anno che segue il compimento dei
 20 anni e il 31 dicembre che precede l’insorgere dell’evento assicurato per il coniuge
 che ha per primo diritto alla rendita.
-140
+141
 
 Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
-141 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
-vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 142 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
+vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
+143 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
 vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 
 22
 
 Assicurazione per la vecchiaia e per i superstiti. LF
 
-Art. 30143
+Art. 30144
 
 831.10
 
@@ -1571,17 +1573,17 @@ fattori di rivalutazione.
 2 La somma dei redditi rivalutati derivanti da un’attività lucrativa e gli accrediti per
 
 compiti educativi e assistenziali sono divisi per il numero di anni di contribuzione.
-Art. 30bis 144
+Art. 30bis 145
 
-Prescrizioni per il calcolo delle rendite145
+Prescrizioni per il calcolo delle rendite146
 
-Il Consiglio federale emana prescrizioni per il calcolo delle rendite.146 A tale scopo
-può arrotondare per eccesso o per difetto il reddito determinante e le rendite.147 Esso
+Il Consiglio federale emana prescrizioni per il calcolo delle rendite.147 A tale scopo
+può arrotondare per eccesso o per difetto il reddito determinante e le rendite.148 Esso
 può emanare disposizioni sul computo delle frazioni di anni di contribuzione e dei
 corrispondenti redditi e prevedere che gli anni di contribuzione e i redditi di
 un’attività lucrativa nel periodo di tempo per il quale fu erogata una rendita
-d’invalidità non siano computati.148
-Art. 30ter 149
+d’invalidità non siano computati.149
+Art. 30ter 150
 
 Conti individuali
 
@@ -1592,22 +1594,22 @@ Consiglio federale precisa i particolari.
 2 I redditi di un’attività lucrativa, ottenuti da un lavoratore e dai quali il datore di
 
 lavoro ha trattenuto i contributi legali, sono annotati nel conto individuale, anche se
-il datore di lavoro non ha versato i contributi alla cassa di compensazione.150
+il datore di lavoro non ha versato i contributi alla cassa di compensazione.151
 3 I redditi soggetti a contribuzione dei lavoratori sono annotati nel conto individuale
 sotto l’anno in cui sono stati versati. I redditi sono tuttavia annotati sotto l’anno in
 cui è stata esercitata l’attività lucrativa se il lavoratore:
 
 a.
 
-143
 144
-
 145
+
 146
 147
 148
 149
 150
+151
 
 non lavora più per il datore di lavoro quando il salario gli viene versato;
 
@@ -1636,19 +1638,19 @@ b.
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-fornisce la prova che il reddito soggetto a contribuzione proviene da un’attività lucrativa esercitata in un anno precedente e per la quale sono stati versati contributi inferiori a quello minimo.151
+fornisce la prova che il reddito soggetto a contribuzione proviene da un’attività lucrativa esercitata in un anno precedente e per la quale sono stati versati contributi inferiori a quello minimo.152
 
 4 I redditi delle persone che esercitano un’attività lucrativa indipendente, dei dipen-
 
 denti il cui datore di lavoro non è tenuto a pagare contributi e delle persone senza
-attività lucrativa sono sempre annotati sotto l’anno per il quale sono fissati i contributi.152
-Art. 31153 154 Determinazione di una nuova rendita
+attività lucrativa sono sempre annotati sotto l’anno per il quale sono fissati i contributi.153
+Art. 31154 155 Determinazione di una nuova rendita
 Se deve essere fissata una nuova rendita di vecchiaia in seguito all’insorgere del
 diritto alla rendita del coniuge o allo scioglimento del matrimonio, le regole di
 calcolo applicabili al primo caso di rendita sono determinanti. La nuova rendita
 calcolata in base a queste disposizioni dev’essere aggiornata.
-Art. 32155
-Art. 33156 157 Rendita per superstiti
+Art. 32156
+Art. 33157 158 Rendita per superstiti
 1 La rendita vedovile e per orfani è calcolata in base alla durata di contribuzione e al
 
 reddito annuo medio della persona deceduta, che è composto dal reddito non ripartito e dagli accrediti per compiti educativi o assistenziali. Rimane salvo il capoverso 2.
@@ -1658,9 +1660,8 @@ durata di contribuzione e al reddito annuo medio, determinato secondo i principi
 generali (art. 29quater segg.), di ciascuno dei genitori.
 3 Se la persona assicurata muore prima di aver compiuto i 45 anni, al suo reddito
 
-medio dell’attività lucrativa158 per il calcolo della rendita per superstiti viene aggiunto un supplemento percentuale. Il Consiglio federale stabilisce i tassi corrispondenti in base all’età dell’assicurato al momento del decesso.
+medio dell’attività lucrativa159 per il calcolo della rendita per superstiti viene aggiunto un supplemento percentuale. Il Consiglio federale stabilisce i tassi corrispondenti in base all’età dell’assicurato al momento del decesso.
 
-151
 152
 153
 154
@@ -1668,6 +1669,7 @@ medio dell’attività lucrativa158 per il calcolo della rendita per superstiti 
 156
 157
 158
+159
 
 24
 
@@ -1689,33 +1691,33 @@ Rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 10
 
 Assicurazione per la vecchiaia e per i superstiti. LF
 
-Art. 33bis 159
+Art. 33bis 160
 
 831.10
 
-Commutazione di una rendita d’invalidità160
+Commutazione di una rendita d’invalidità161
 
 1 Le rendite di vecchiaia o per superstiti che sostituiscono una rendita in conformità
 
-della LAI161 sono calcolate fondandosi sugli stessi elementi che per la rendita di
+della LAI162 sono calcolate fondandosi sugli stessi elementi che per la rendita di
 invalidità, se deriva un vantaggio all’avente diritto.
 1bis Il calcolo della rendita dei coniugi dev’essere adeguato giusta il capoverso 1 se le
-condizioni della ripartizione e dell’attribuzione reciproca del reddito sono soddisfatte.162
+condizioni della ripartizione e dell’attribuzione reciproca del reddito sono soddisfatte.163
 2 Se la rendita d’invalidità è stata calcolata in conformità dell’articolo 37 capover-
 
-so 2 della LAI, le prescrizioni di questo articolo si applicano per analogia alla rendita di vecchiaia o alla rendita per i superstiti, il cui calcolo si fonda sugli stessi elementi che per la rendita d’invalidità.163
+so 2 della LAI, le prescrizioni di questo articolo si applicano per analogia alla rendita di vecchiaia o alla rendita per i superstiti, il cui calcolo si fonda sugli stessi elementi che per la rendita d’invalidità.164
 3 Se le rendite ordinarie di vecchiaia o per i superstiti sostituiscono rendite straordi-
 
 narie d’invalidità calcolate in conformità degli articoli 39 capoverso 2 e 40 capoverso 3 LAI, dette rendite ordinarie importano, se la durata di contribuzione è intera,
 almeno il 133 1/3 per cento dell’ammontare minimo della corrispondente rendita
-completa.164
+completa.165
 4 Per il calcolo della rendita di vecchiaia di una persona il cui coniuge beneficia o ha
 
 beneficiato di una rendita d’invalidità, il reddito annuo medio determinante al momento dell’insorgere della rendita d’invalidità è considerato come reddito giusta
 l’articolo 29quinquies per la durata di riscossione della rendita. Se il grado d’invalidità
-è inferiore al 60 per cento, è presa in considerazione soltanto una frazione corrispondente del reddito medio annuo.165 Il Consiglio federale disciplina i dettagli e la
-procedura.166
-Art. 33ter 167
+è inferiore al 60 per cento, è presa in considerazione soltanto una frazione corrispondente del reddito medio annuo.166 Il Consiglio federale disciplina i dettagli e la
+procedura.167
+Art. 33ter 168
 
 Adeguamento delle rendite all’evoluzione dei prezzi e dei salari
 
@@ -1724,16 +1726,16 @@ Adeguamento delle rendite all’evoluzione dei prezzi e dei salari
 rendite ordinarie all’evoluzione dei prezzi e dei salari fissando, su proposta della
 Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità,
 un nuovo indice delle rendite.
-159
 160
 161
 162
 163
 164
-
 165
+
 166
 167
+168
 
 Introdotto dall’art. 82 della LF del 19 giu. 1959 su l’assicurazione per l’invalidità,
 in vigore dal 1° gen. 1960 (RU 1959 845; 1958 975).
@@ -1763,7 +1765,7 @@ Assicurazione per la vecchiaia, i superstiti e l’invalidità
 2 L’indice
 
 delle rendite corrisponde alla media aritmetica dell’indice dei salari,
-determinato dalla Segreteria di Stato d’economia168, e dell’indice nazionale dei
+determinato dalla Segreteria di Stato d’economia169, e dell’indice nazionale dei
 prezzi al consumo.
 3 Il Consiglio federale propone, secondo la situazione finanziaria dell’assicurazione,
 
@@ -1771,14 +1773,14 @@ di modificare il rapporto fra i due valori degli indici menzionati nel capoverso
 4 Il Consiglio federale adegua anzitempo le rendite ordinarie qualora l’indice nazio-
 
 nale dei prezzi al consumo abbia subìto, in un anno, un aumento di oltre il 4 per
-cento.169
+cento.170
 5 Il Consiglio federale può emanare prescrizioni completive, arrotondare per eccesso
 
 o per difetto l’indice delle rendite e disciplinare la procedura per l’adeguamento
 delle rendite.
 
-II. Rendite complete170
-Art. 34171
+II. Rendite complete171
+Art. 34172
 
 Calcolo e importo della rendita completa
 1. Rendita di vecchiaia
@@ -1813,16 +1815,16 @@ moltiplicato per 8/600.
 
 3 L’importo massimo della rendita corrisponde al doppio dell’importo minimo.
 
-168
+169
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta
 mod. è tenuto conto in tutto il presente testo
-169 Nuovo testo giusta il n. I della LF del 13 dic. 1991, in vigore dal 1° gen. 1992
+170 Nuovo testo giusta il n. I della LF del 13 dic. 1991, in vigore dal 1° gen. 1992
 (RU 1992 1286; FF 1991 I 181).
-170 Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore
+171 Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore
 dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
-171 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore
+172 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore
 dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 
 26
@@ -1837,8 +1839,8 @@ dodici volte il suo ammontare e l’importo massimo a partire da un reddito annu
 medio determinante uguale o superiore a settantadue volte l’importo minimo.
 5 L’importo minimo della rendita completa di vecchiaia di 1175 franchi corrisponde
 
-a un indice delle rendite di 213,6 punti.172
-Art. 35173
+a un indice delle rendite di 213,6 punti.173
+Art. 35174
 
 2. Somma delle due rendite per coniugi
 
@@ -1862,14 +1864,14 @@ comunione domestica in seguito ad una decisione giudiziaria.
 ma delle rendite non ridotte. Il Consiglio federale disciplina i dettagli, in particolare
 la riduzione delle due rendite assegnate agli assicurati con durata di contribuzione
 incompleta.
-Art. 35bis 174
+Art. 35bis 175
 
 3. Supplemento accordato alle vedove e ai vedovi beneficiari di una
 rendita di vecchiaia
 
 Le vedove e i vedovi beneficiari di una rendita di vecchiaia hanno diritto a un supplemento del 20 per cento sulla propria rendita. La rendita e il supplemento non
 devono superare l’importo massimo della rendita di vecchiaia.
-Art. 35ter 175
+Art. 35ter 176
 
 4. Rendita per figli
 
@@ -1879,24 +1881,24 @@ per figli, le due rendite per figli devono essere ridotte qualora superino il 60
 cento della rendita massima di vecchiaia. L’articolo 35 si applica per analogia per
 determinare le modalità di riduzione.
 
-172
+173
 
 Nuovo importo e livello dell’indice giusta l’art. 3 e 4 dell’O 15 del 15 ott. 2014 sugli
 adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal
 1° gen. 2015 (RU 2014 3335).
-173 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore
+174 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore
 dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
-174 Introdotto dal n. I della LF del 19 dic. 1963 (RU 1964 277; FF 1963 1209). Nuovo testo
+175 Introdotto dal n. I della LF del 19 dic. 1963 (RU 1964 277; FF 1963 1209). Nuovo testo
 giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997
 (RU 1996 2466; FF 1990 II 1). Vedi anche le disp. fin. di detta mod. alla fine del presente
 testo
-175 Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
+176 Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 
 27
 
 831.10
-Art. 36176
+Art. 36177
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
@@ -1904,7 +1906,7 @@ Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 La rendita vedovile è pari all’80 per cento della rendita di vecchiaia corrispondente
 al reddito annuo medio determinante.
-Art. 37177
+Art. 37178
 
 6. Rendita per orfani
 
@@ -1920,7 +1922,7 @@ per analogia per determinare le modalità di riduzione.
 3 I figli trovatelli ricevono una rendita per orfani pari al 60 per cento della rendita
 
 massima di vecchiaia.
-Art. 37bis 178
+Art. 37bis 179
 
 7. Concorso di rendite per orfani e rendite per figli
 
@@ -1928,23 +1930,23 @@ Se per la medesima persona sono riunite le condizioni che danno diritto a una re
 analogia per determinare le modalità di riduzione.
 
 III. Rendite parziali
-Art. 38179
+Art. 38180
 
 Calcolo
 
 1 La rendita parziale corrisponde a una frazione della rendita completa calcolata
 
-conformemente agli articoli 34 a 37.180
+conformemente agli articoli 34 a 37.181
 2 Per il calcolo della frazione, è determinante il rapporto arrotondato tra il numero
 degli anni interi di contribuzione dell’assicurato e quello degli assicurati della sua
-classe d’età, come pure delle modificazioni apportate ai tassi di contribuzione.181
+classe d’età, come pure delle modificazioni apportate ai tassi di contribuzione.182
 
-176
 177
 178
 179
 180
 181
+182
 
 28
 
@@ -1967,17 +1969,17 @@ Assicurazione per la vecchiaia e per i superstiti. LF
 
 3 Il Consiglio federale emana disposizioni particolari sulla graduazione delle rendi-
 
-te.182
+te.183
 
-IV. Età flessibile per il godimento della rendita183
-Art. 39184
+IV. Età flessibile per il godimento della rendita184
+Art. 39185
 
 Possibilità ed effetto del rinvio
 
 1 Le persone aventi diritto a una rendita di vecchiaia possono rinviare, di un anno
 
 almeno e di cinque anni al massimo, l’inizio del godimento della rendita, con facoltà
-di revocare il rinvio durante tale periodo, per la scadenza di un determinato mese.185
+di revocare il rinvio durante tale periodo, per la scadenza di un determinato mese.186
 2 La rendita di vecchiaia rinviata e, se del caso, la rendita per superstite a essa succe-
 
 dente, sono aumentate del controvalore attuariale della prestazione non ricevuta.
@@ -1985,7 +1987,7 @@ dente, sono aumentate del controvalore attuariale della prestazione non ricevuta
 
 uomini e per le donne, e istituisce la procedura. Può escludere il rinvio per certi
 generi di rendite.
-Art. 40186
+Art. 40187
 
 Possibilità ed effetto dell’anticipazione
 
@@ -2000,15 +2002,15 @@ seguente a quello in cui hanno compiuto 63 o 62 anni. Durante il periodo di godi
 ridotte.
 3 Il Consiglio federale stabilisce le aliquote di riduzione secondo i principi attua-
 
-riali.187
-
-182
+riali.188
 
 183
+
 184
 185
 186
 187
+188
 
 Introdotto dal n. I della LF del 30 giu. 1972 (RU 1972 2314; FF 1971 II 729). Nuovo testo
 giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen. 1997
@@ -2030,32 +2032,32 @@ presente testo.
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-V. Riduzione delle rendite ordinarie188
-Art. 41189
+V. Riduzione delle rendite ordinarie189
+Art. 41190
 
-Riduzione per soprassicurazione190
+Riduzione per soprassicurazione191
 
-1 In deroga all’articolo 69 capoversi 2 e 3 LPGA191, le rendite per figli e per orfani
+1 In deroga all’articolo 69 capoversi 2 e 3 LPGA192, le rendite per figli e per orfani
 
 sono ridotte nella misura in cui, insieme con la rendita del padre o della madre,
 superino il 90 per cento del reddito annuo medio determinante per il calcolo di
-quest’ultima.192
-2 Il Consiglio federale stabilisce tuttavia un importo minimo.193
+quest’ultima.193
+2 Il Consiglio federale stabilisce tuttavia un importo minimo.194
 3 Il Consiglio federale emana disposizioni particolari e prescrizioni speciali sulle
 
-rendite parziali.194
+rendite parziali.195
 
-C. Rendite straordinarie195
-Art. 42196
+C. Rendite straordinarie196
+Art. 42197
 
 Beneficiari
 
 1 Hanno diritto a una rendita straordinaria i cittadini svizzeri con domicilio e dimora
 
-abituale (art. 13 LPGA197) in Svizzera che possono far valere lo stesso numero di
+abituale (art. 13 LPGA198) in Svizzera che possono far valere lo stesso numero di
 anni d’assicurazione della loro classe d’età, ma non possono pretendere una rendita
 ordinaria poiché non sono stati obbligati a pagare contributi durante un anno almeno
-prima del sorgere del diritto alla rendita.198 Lo stesso diritto spetta ai loro superstiti.
+prima del sorgere del diritto alla rendita.199 Lo stesso diritto spetta ai loro superstiti.
 2 Chiunque
 
 benefici d’una rendita deve adempire personalmente le esigenze di
@@ -2066,7 +2068,6 @@ domicilio e dimora abituale in Svizzera.
 virtù di una convenzione bilaterale o di usi internazionali, non appartengono all’assicurazione per la vecchiaia, i superstiti e l’invalidità dello Stato di domicilio, sono
 parificati ai coniugi di cittadini svizzeri domiciliati in Svizzera.
 
-188
 189
 190
 191
@@ -2077,6 +2078,7 @@ parificati ai coniugi di cittadini svizzeri domiciliati in Svizzera.
 196
 197
 198
+199
 
 30
 
@@ -2110,46 +2112,46 @@ Importo delle rendite straordinarie
 
 1 Le rendite straordinarie sono pari all’importo minimo delle rendite ordinarie com-
 
-plete corrispondenti. È fatto salvo il capoverso 3.199
-2 …200
-3 In deroga all’articolo 69 capoversi 2 e 3 LPGA201, le rendite straordinarie per figli
+plete corrispondenti. È fatto salvo il capoverso 3.200
+2 …201
+3 In deroga all’articolo 69 capoversi 2 e 3 LPGA202, le rendite straordinarie per figli
 
 e per orfani sono ridotte in quanto, aggiunte alle rendite del padre e della madre,
-superino l’importo massimo stabilito dal Consiglio federale.202
+superino l’importo massimo stabilito dal Consiglio federale.203
 
 D. Assegno per grandi invalidi, contributo per l’assistenza e mezzi
-ausiliari203
-Art. 43bis 204
+ausiliari204
+Art. 43bis 205
 
 Assegno per grandi invalidi
 
 1 Hanno diritto all’assegno per grandi invalidi i beneficiari di rendite di vecchiaia o
 
-di prestazioni complementari con domicilio e dimora abituale (art. 13 LPGA205) in
+di prestazioni complementari con domicilio e dimora abituale (art. 13 LPGA206) in
 Svizzera, che presentano un’invalidità (art. 9 LPGA) di grado elevato, medio o
-lieve.206 La rendita di vecchiaia anticipata è parificata al godimento di una rendita di
-vecchiaia.207
+lieve.207 La rendita di vecchiaia anticipata è parificata al godimento di una rendita di
+vecchiaia.208
 1bis Il diritto all’assegno per una grande invalidità di grado lieve decade in caso di
-soggiorno in istituto.208
+soggiorno in istituto.209
 2 Il diritto all’assegno per grandi invalidi sorge il primo giorno del mese in cui tutte
 
 le condizioni sono soddisfatte, ma al più presto dal momento in cui l’assicurato fu
 grande invalido di grado elevato, medio o lieve per un anno intero, senza interru-
 
-199
 200
 201
 202
-
 203
 
 204
 
 205
-206
 
+206
 207
+
 208
+209
 
 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
@@ -2181,24 +2183,24 @@ FF 2005 1839).
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-zione. Esso si estingue alla fine del mese nel quale le condizioni di cui al capoverso 1 non sono più adempiute.209
+zione. Esso si estingue alla fine del mese nel quale le condizioni di cui al capoverso 1 non sono più adempiute.210
 3 L’assegno mensile per grandi invalidi di grado elevato ammonta all’80 per cento,
 
 quello per grandi invalidi di grado medio al 50 per cento e quello per grandi invalidi
 di grado lieve al 20 per cento dell’importo minimo della rendita di vecchiaia previsto
-dall’articolo 34 capoverso 5.210
+dall’articolo 34 capoverso 5.211
 4 La persona grande invalida che, fino al momento in cui ha raggiunto l’età di pen-
 
 sionamento, ha beneficiato di un assegno per grandi invalidi dell’assicurazione per
 l’invalidità o ha fatto valere il diritto di riscuotere la rendita anticipata, riceve
-un’indennità per lo meno uguale a quella ricevuta fino ad allora.211
+un’indennità per lo meno uguale a quella ricevuta fino ad allora.212
 4bis Il Consiglio federale può prevedere una prestazione proporzionale all’assegno
 per grandi invalidi dell’assicurazione contro gli infortuni nel caso in cui la grande
-invalidità sia solo in parte addebitabile a un infortunio.212
-5 Le disposizioni della LAI 213 sono applicabili per analogia alla valutazione
+invalidità sia solo in parte addebitabile a un infortunio.213
+5 Le disposizioni della LAI 214 sono applicabili per analogia alla valutazione
 
-della grande invalidità.214 Spetta agli uffici per l’assicurazione invalidità di determinare, per le casse di compensazione, il grado della grande invalidità215. Il Consiglio federale può promulgare prescrizioni complementari.
-Art. 43ter 216
+della grande invalidità.215 Spetta agli uffici per l’assicurazione invalidità di determinare, per le casse di compensazione, il grado della grande invalidità216. Il Consiglio federale può promulgare prescrizioni complementari.
+Art. 43ter 217
 
 Contributo per l’assistenza
 
@@ -2206,21 +2208,21 @@ La persona che, fino al momento in cui ha raggiunto l’età di pensionamento o 
 fatto valere il diritto di riscuotere la rendita di vecchiaia anticipata, ha beneficiato di
 un contributo per l’assistenza versato dall’assicurazione per l’invalidità continua a
 riceverlo per un importo al massimo equivalente a quello ricevuto fino a quel momento. Al diritto al contributo per l’assistenza e alla sua entità si applicano per
-analogia gli articoli 42quater–42octies LAI217.
-
-209
+analogia gli articoli 42quater–42octies LAI218.
 
 210
 
 211
+
 212
-
 213
-214
 
+214
 215
+
 216
 217
+218
 
 32
 
@@ -2249,28 +2251,28 @@ Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 
-Art. 43quater 218 Mezzi ausiliari
+Art. 43quater 219 Mezzi ausiliari
 1 Il Consiglio federale stabilisce a quali condizioni i beneficiari di rendite di vec-
 
 chiaia o di prestazioni complementari con domicilio e dimora abituale in Svizzera
-(art. 13 LPGA219) che abbisognano di apparecchi costosi per spostarsi, per stabilire
+(art. 13 LPGA220) che abbisognano di apparecchi costosi per spostarsi, per stabilire
 contatti con il proprio ambiente o per attendere autonomamente alla propria persona,
-hanno diritto a mezzi ausiliari.220
+hanno diritto a mezzi ausiliari.221
 2 Esso stabilisce in quali casi i beneficiari di rendite di vecchiaia o di prestazioni
 
 complementari con domicilio e dimora abituale in Svizzera hanno diritto a mezzi
-ausiliari per esercitare un’attività lucrativa o svolgere le loro mansioni abituali.221
+ausiliari per esercitare un’attività lucrativa o svolgere le loro mansioni abituali.222
 3 Esso indica i mezzi ausiliari consegnati o sussidiati dall’assicurazione; ne discipli-
 
-na la consegna, come pure la procedura, e stabilisce quali norme della LAI222 sono
+na la consegna, come pure la procedura, e stabilisce quali norme della LAI223 sono
 applicabili.
 
-E.223 Disposizioni varie
-Art. 43 quinquies 224 Vigilanza sull’equilibrio finanziario
+E.224 Disposizioni varie
+Art. 43 quinquies 225 Vigilanza sull’equilibrio finanziario
 Il Consiglio federale fa esaminare periodicamente se lo sviluppo finanziario dell’assicurazione è equilibrato e sottopone il risultato di tale esame alla Commissione
 federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità. Se necessario
-propone un emendamento della legge.225
-Art. 44226
+propone un emendamento della legge.226
+Art. 44227
 
 Versamento delle rendite e degli assegni per grandi invalidi
 
@@ -2280,10 +2282,9 @@ rio o postale. A sua richiesta, possono essere versati direttamente al beneficia
 Consiglio federale disciplina la procedura.
 2 Le rendite parziali il cui importo non supera il 10 per cento della rendita minima
 
-completa sono versate, in deroga all’articolo 19 capoversi 1 e 3 LPGA227, una volta
-218
-
+completa sono versate, in deroga all’articolo 19 capoversi 1 e 3 LPGA228, una volta
 219
+
 220
 221
 222
@@ -2292,6 +2293,7 @@ completa sono versate, in deroga all’articolo 19 capoversi 1 e 3 LPGA227, una 
 225
 226
 227
+228
 
 Originario art. 43ter. Introdotto dal n. I della LF del 4 ott. 1968 (RU 1969 120; FF 1968 I
 671). Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal 1° gen. 1979 (RU 1978 391 ; FF 1976 III 1).
@@ -2319,15 +2321,15 @@ Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 all’anno posticipatamente in dicembre. L’avente diritto può chiedere un versamento
 mensile.
-Art. 45228
-Art. 46229
+Art. 45229
+Art. 46230
 
 Ricupero di rendite e assegni per grandi invalidi non riscossi
 
 1 Il
 
 diritto al pagamento arretrato è disciplinato nell’articolo 24 capoverso 1
-LPGA230.
+LPGA231.
 
 2 Se l’assicurato fa valere il diritto a un assegno per grandi invalidi più di dodici
 
@@ -2340,19 +2342,19 @@ dodici mesi a partire dal momento in cui ha avuto conoscenza di tali fatti.
 
 LPGA, il pagamento di rendite ordinarie di vecchiaia arretrate, per le quali vale il
 rinvio.
-Art. 47231
-Art. 48232
-Art. 48bis a 48sexies 233
-
-228
+Art. 47232
+Art. 48233
+Art. 48bis a 48sexies 234
 
 229
 
 230
-231
 
+231
 232
+
 233
+234
 
 34
 
@@ -2379,22 +2381,22 @@ Assicurazione per la vecchiaia e per i superstiti. LF
 
 Capo quarto: Organizzazione
 A. In generale
-Art. 49234
+Art. 49235
 
 Regola
 
 L’assicurazione per la vecchiaia e per i superstiti è applicata, sotto la vigilanza della
-Confederazione (art. 76 LPGA235), dai datori di lavoro, dai lavoratori, dalle casse di
+Confederazione (art. 76 LPGA236), dai datori di lavoro, dai lavoratori, dalle casse di
 compensazione professionali, dalle casse di compensazione cantonali, dalle casse di
 compensazione della Confederazione e da un Ufficio centrale di compensazione.
-Art. 49a236
+Art. 49a237
 
 Trattamento di dati personali
 
 Gli organi incaricati di applicare la presente legge o di controllarne o sorvegliarne
 l’esecuzione possono trattare o far trattare dati personali, compresi dati degni di
 particolare protezione e profili della personalità, di cui necessitano per adempiere i
-compiti conferiti loro dalla presente legge, segnatamente per:237
+compiti conferiti loro dalla presente legge, segnatamente per:238
 a.
 
 calcolare e riscuotere i contributi assicurativi;
@@ -2421,19 +2423,19 @@ f.
 
 allestire statistiche;
 
-g238 assegnare o verificare il numero d’assicurato.
-Art. 49b239
-Art. 50240
-
-234
+g239 assegnare o verificare il numero d’assicurato.
+Art. 49b240
+Art. 50241
 
 235
+
 236
 237
 238
 239
-
 240
+
+241
 
 Nuovo testo giusta il n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
@@ -2457,14 +2459,14 @@ Abrogato dal n. I dell’O dell’AF del 21 giu. 2002, con effetto dal 1° gen. 
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Art. 50a241
+Art. 50a242
 
 Comunicazione di dati
 
 1 Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati
 
 di applicare la presente legge o di controllarne o sorvegliarne l’esecuzione possono
-comunicare i dati, in deroga all’articolo 33 LPGA242:243
+comunicare i dati, in deroga all’articolo 33 LPGA243:244
 a.
 
 ad altri organi incaricati di applicare la presente legge, nonché di controllarne o sorvegliarne l’esecuzione, qualora ne necessitino per adempiere i
@@ -2475,27 +2477,25 @@ b.
 agli organi di altre assicurazioni sociali, qualora, in deroga all’articolo 32
 capoverso 2 LPGA, l’obbligo di comunicazione sia sancito da una legge federale;
 
-bbis.244 agli organi di un’altra assicurazione sociale e ad altri servizi o istituzioni
+bbis.245 agli organi di un’altra assicurazione sociale e ad altri servizi o istituzioni
 autorizzati a utilizzare il numero d’assicurato, qualora i dati siano necessari
 per assegnare o verificare tale numero;
-bter.245 ai servizi incaricati dell’esercizio della banca dati centrale per documentare lo stato civile o incaricati di gestire il sistema d’informazione per il settore degli stranieri e dell’asilo, qualora i dati siano necessari per assegnare o
+bter.246 ai servizi incaricati dell’esercizio della banca dati centrale per documentare lo stato civile o incaricati di gestire il sistema d’informazione per il settore degli stranieri e dell’asilo, qualora i dati siano necessari per assegnare o
 verificare tale numero;
 c.
 
 agli organi della statistica federale, conformemente alla legge federale del
-9 ottobre 1992246 sulla statistica federale;
+9 ottobre 1992247 sulla statistica federale;
 
 d.
 
 alle autorità istruttorie penali, qualora ne necessitino per denunciare o impedire un crimine;
 
-dbis.247 al Servizio delle attività informative della Confederazione (SIC) o agli
-organi di sicurezza dei Cantoni, a destinazione del SIC, qualora i presupposti
-di cui all’articolo 13a della legge federale del 21 marzo 1997248 sulle misure
-per la salvaguardia della sicurezza interna (LMSI) siano adempiuti;
+dbis.248 al Servizio delle attività informative della Confederazione (SIC) o agli organi di sicurezza dei Cantoni a destinazione del SIC, qualora sussista una
+minaccia concreta per la sicurezza interna o esterna secondo l’articolo 19
+capoverso 2 della legge federale del 25 settembre 2015249 sulle attività informative;
 e.
 
-241
 242
 243
 244
@@ -2504,13 +2504,13 @@ e.
 247
 248
 
+249
+
 36
 
 in singoli casi e su richiesta scritta e motivata:
 1. alle autorità d’assistenza sociale, qualora ne necessitino per determinare
 o modificare prestazioni, chiederne la restituzione o prevenire pagamenti indebiti,
-2. ai tribunali civili, qualora ne necessitino per giudicare una controversia
-relativa al diritto di famiglia o successorio,
 
 Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2749;
 FF 2000 205).
@@ -2522,37 +2522,37 @@ in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
 Introdotta dal n. I della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS),
 in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
 RS 431.01
-Introdotta dal n. 8 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
-(RU 2012 3745; FF 2007 4613, 2010 6923).
-RS 120
+Introdotta dal n. 8 dell’all. alla LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010
+6923). Nuovo testo giusta il n. II 14 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+RS 121
 
 Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 
-3.
+2.
 
-ai tribunali penali e alle autorità istruttorie penali, qualora ne necessitino per accertare un crimine o un delitto,
+ai tribunali civili, qualora ne necessitino per giudicare una controversia
+relativa al diritto di famiglia o successorio,
+3. ai tribunali penali e alle autorità istruttorie penali, qualora ne necessitino per accertare un crimine o un delitto,
 4. agli uffici d’esecuzione, conformemente agli articoli 91, 163 e 222 della
-legge federale dell’11 aprile 1889249 sulla esecuzione e sul fallimento,
+legge federale dell’11 aprile 1889250 sulla esecuzione e sul fallimento,
 5. alle autorità fiscali, qualora ne necessitino per l’applicazione delle leggi
 in materia fiscale,
-6.250 alle autorità di protezione dei minori e degli adulti, conformemente
-all’articolo 448 capoverso 4 del Codice civile251,
-252
-7. al SIC o agli organi di sicurezza dei Cantoni, a destinazione del SIC,
-qualora i presupposti di cui all’articolo 13a LMSI siano adempiuti. 253
+6.251 alle autorità di protezione dei minori e degli adulti, conformemente
+all’articolo 448 capoverso 4 del Codice civile252,
+7.253 ... 254
 2 Le autorità federali, cantonali e comunali interessate possono comunicare i dati
 
 necessari per la lotta contro il lavoro nero conformemente agli articoli 11 e 12 della
-legge del 17 giugno 2005254 contro il lavoro nero.255
+legge del 17 giugno 2005255 contro il lavoro nero.256
 3 In deroga all’articolo 33 LPGA, i dati d’interesse generale in relazione all’applica-
 
 zione della presente legge possono essere pubblicati. L’anonimato degli assicurati
-dev’essere garantito.256
+dev’essere garantito.257
 4 Negli altri casi, in deroga all’articolo 33 LPGA, i dati possono essere comunicati a
 
-terzi alle condizioni seguenti:257
+terzi alle condizioni seguenti:258
 a.
 
 per i dati non personali: se la comunicazione è giustificata da un interesse
@@ -2570,24 +2570,26 @@ dell’assicurato.
 
 della persona interessata.
 
-249
 250
-
 251
+
 252
 253
+
 254
 255
 256
 257
+258
 
 RS 281.1
 Introdotto dal n. 26 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto
 delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
 FF 2006 6391).
 RS 210
-Introdotto dal n. 8 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
-(RU 2012 3745; FF 2007 4613, 2010 6923).
+Introdotto dal n. 8 dell’all. alla LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010
+6923). Abrogato dal n. II 14 dell’all. alla LF del 25 set. 2015 sulle attività informative,
+con effetto dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
 Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3453; FF 2002 715).
 RS 822.41
@@ -2608,7 +2610,7 @@ Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 può prevedere la riscossione di un emolumento qualora sia necessario un particolare
 dispendio di lavoro.
-Art. 50b258
+Art. 50b259
 
 Procedura di richiamo
 
@@ -2618,24 +2620,24 @@ curati e al registro centrale delle prestazioni correnti (art. 71 cpv. 4):
 a.
 
 l’Ufficio centrale del 2° pilastro, nell’ambito dell’articolo 24d della legge
-federale del 17 dicembre 1993259 sul libero passaggio;
+federale del 17 dicembre 1993260 sul libero passaggio;
 
 b.
 
 le casse di compensazione, gli uffici dell’AI e l’ufficio federale competente,
 per i dati necessari all’adempimento dei compiti conferiti loro dalla presente
-legge e dalla LAI260;
+legge e dalla LAI261;
 
-c.261 gli assicuratori contro gli infortuni secondo la legge federale del 20 marzo
-1981262 sull’assicurazione contro gli infortuni, per verificare il diritto dei
+c.262 gli assicuratori contro gli infortuni secondo la legge federale del 20 marzo
+1981263 sull’assicurazione contro gli infortuni, per verificare il diritto dei
 beneficiari di rendite in corso;
-d.263 l’assicurazione militare, per verificare il diritto dei beneficiari di rendite in
+d.264 l’assicurazione militare, per verificare il diritto dei beneficiari di rendite in
 corso.
 2 Il Consiglio federale disciplina la responsabilità per la protezione dei dati, i dati da
 
 raccogliere e i termini di conservazione, l’accesso ai dati, la collaborazione fra
-utenti, la sicurezza dei dati nonché la partecipazione ai costi da parte degli assicuratori contro gli infortuni e dell’assicurazione militare.264
-Art. 50c265
+utenti, la sicurezza dei dati nonché la partecipazione ai costi da parte degli assicuratori contro gli infortuni e dell’assicurazione militare.265
+Art. 50c266
 
 Numero d’assicurato
 
@@ -2643,7 +2645,7 @@ Numero d’assicurato
 
 a.
 
-ha il domicilio o la dimora abituale in Svizzera (art. 13 LPGA266);
+ha il domicilio o la dimora abituale in Svizzera (art. 13 LPGA267);
 
 b.
 
@@ -2651,18 +2653,18 @@ abita all’estero e versa contributi o percepisce prestazioni o fa domanda per
 ottenerne.
 
 2 Il numero d’assicurato è inoltre assegnato a una persona se risulta necessario:
-258
 259
 260
 261
-
 262
-263
 
+263
 264
 
 265
+
 266
+267
 
 38
 
@@ -2699,7 +2701,7 @@ nei rapporti con un servizio o un’istituzione che ha il diritto di utilizzarlo
 3 Il numero d’assicurato non deve essere composto in modo tale da permettere di
 
 risalire alla persona cui esso è assegnato.
-Art. 50d267
+Art. 50d268
 
 Utilizzazione sistematica del numero d’assicurato quale numero
 d’assicurazione sociale
@@ -2713,7 +2715,7 @@ diritto.
 
 cantonali possono utilizzare sistematicamente il numero d’assicurato per adempiere i
 loro compiti legali.
-Art. 50e268
+Art. 50e269
 
 Utilizzazione sistematica del numero d’assicurato in altri settori
 
@@ -2745,19 +2747,19 @@ le istituzioni preposte all’educazione.
 
 sistematicamente il numero d’assicurato per adempiere i loro compiti se lo prevede
 una legge cantonale.
-Art. 50f269
+Art. 50f270
 
 Comunicazione del numero d’assicurato nell’ambito dell’esecuzione
 del diritto cantonale
 
 I servizi e le istituzioni che utilizzano sistematicamente il numero d’assicurato conformemente all’articolo 50d capoverso 2 o all’articolo 50e capoversi 2 e 3 possono
-267
+268
 
 Introdotto dal n. I della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS),
 in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-268 Introdotto dal n. I della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS),
-in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
 269 Introdotto dal n. I della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS),
+in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+270 Introdotto dal n. I della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS),
 in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
 
 39
@@ -2782,7 +2784,7 @@ c.
 
 nel caso specifico, è stata consentita dalla persona interessata o le circostanze permettono di presumere tale consenso.
 
-Art. 50g270
+Art. 50g271
 
 Misure di sicurezza
 
@@ -2821,17 +2823,17 @@ Compiti
 
 1 I datori di lavoro devono prelevare i contributi del dipendente su ogni salario ai
 
-sensi dell’articolo 5 capoverso 2.271
-2 …272 273
-270
+sensi dell’articolo 5 capoverso 2.272
+2 …273 274
+271
 
 Introdotto dal n. I della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS),
 in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-271 Nuovo testo giusta il n. I della LF del 4 ott. 1968, in vigore dal 1° gen. 1969
+272 Nuovo testo giusta il n. I della LF del 4 ott. 1968, in vigore dal 1° gen. 1969
 (RU 1969 120; FF 1968 I 671).
-272 Abrogato dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS) ), con effetto dal 1°
+273 Abrogato dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS) ), con effetto dal 1°
 gen. 1997 (RU 1996 2466; FF 1990 II 1)
-273 Vedi anche le disp. fin della mod. del 7 ott. 1994 (10a revisione dell’AVS) alla fine del
+274 Vedi anche le disp. fin della mod. del 7 ott. 1994 (10a revisione dell’AVS) alla fine del
 presente testo.
 
 40
@@ -2845,11 +2847,11 @@ Assicurazione per la vecchiaia e per i superstiti. LF
 indicazioni date dai dipendenti nella domanda per ottenere il certificato di assicurazione. Essi sono tenuti a regolare periodicamente, con le casse di compensazione,
 alle quali sono affiliati, il conto dei contributi riscossi sui salari, di quelli dovuti da
 essi e delle rendite e degli assegni per grandi invalidi versati, e a dare le indicazioni
-necessarie per la tenuta dei conti individuali dei dipendenti.274
+necessarie per la tenuta dei conti individuali dei dipendenti.275
 4 Il Consiglio federale può assegnare ai datori di lavoro altri compiti relativi alla
 
 riscossione dei contributi o al pagamento delle rendite.
-Art. 52275
+Art. 52276
 
 Responsabilità
 
@@ -2860,27 +2862,27 @@ nalmente o per negligenza grave, le prescrizioni dell’assicurazione.
 
 bri dell’amministrazione e tutte le persone che si occupano della gestione o della
 liquidazione. Se più persone sono responsabili dello stesso danno, esse rispondono
-solidalmente per l’intero danno.276
+solidalmente per l’intero danno.277
 3 Il diritto al risarcimento del danno si prescrive in due anni dal momento in cui la
 
 cassa di compensazione competente ha avuto conoscenza del danno, ma in ogni caso
 in cinque anni dall’insorgere del danno. Questi termini possono essere interrotti. Il
-datore di lavoro può rinunciare a eccepire la prescrizione. Se il diritto penale prevede un termine di prescrizione più lungo, si applica tale termine.277
+datore di lavoro può rinunciare a eccepire la prescrizione. Se il diritto penale prevede un termine di prescrizione più lungo, si applica tale termine.278
 4 La cassa di compensazione competente fa valere il diritto al risarcimento del danno
 
-mediante decisione formale.278
-5 In deroga all’articolo 58 capoverso 1 LPGA279, in caso di ricorso è competente il
+mediante decisione formale.279
+5 In deroga all’articolo 58 capoverso 1 LPGA280, in caso di ricorso è competente il
 
 tribunale delle assicurazioni del Cantone in cui il datore di lavoro è domiciliato.
 6 La responsabilità di cui all’articolo 78 LPGA è esclusa.
 
-274
 275
-
 276
+
 277
 278
 279
+280
 
 Nuovo testo giusta il n. I della LF del 30 giu. 1972, in vigore dal 1° gen. 1973
 (RU 1972 2314; FF 1971 II 729).
@@ -2903,16 +2905,16 @@ Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 C. Casse di compensazione
 I. Casse di compensazione professionali
-Art. 53280
+Art. 53281
 
 1 Condizioni
-a. Costituzione di casse di compensazione dei datori di lavoro281
+a. Costituzione di casse di compensazione dei datori di lavoro282
 
 1 Sono autorizzate a costituire casse di compensazione professionali una o più asso-
 
 ciazioni professionali svizzere, come pure una o più associazioni interprofessionali
-svizzere o regionali, di datori di lavoro o di persone che esercitano un’attività lucrativa indipendente, qualora:282
-a.283 si possa prevedere, secondo il numero dei membri e la composizione delle
+svizzere o regionali, di datori di lavoro o di persone che esercitano un’attività lucrativa indipendente, qualora:283
+a.284 si possa prevedere, secondo il numero dei membri e la composizione delle
 associazioni, che la costituenda cassa di compensazione comprenderà almeno 2000 datori di lavoro oppure persone esercitanti un’attività lucrativa indipendente, o incasserà contributi di almeno 50 milioni di franchi l’anno;
 b.
 
@@ -2925,7 +2927,7 @@ cassa di compensazione o se una siffatta associazione intende partecipare alla g
 in comune della cassa.
 Art. 54
 
-b. Costituzione di casse di compensazione paritetiche284
+b. Costituzione di casse di compensazione paritetiche285
 
 1 Una associazione di impiegati od operai oppure parecchie di siffatte associazioni
 
@@ -2938,11 +2940,11 @@ impiegati od operai alle quali appartengano, sia a una sola sia a tutte insieme,
 cento almeno degli impiegati od operai membri della cassa di compensazione.
 2 Se le associazioni di impiegati od operai fanno uso del diritto loro conferito nel
 
-capoverso 1, le associazioni dei datori di lavoro e quelle di impiegati od operai inte280
-281
+capoverso 1, le associazioni dei datori di lavoro e quelle di impiegati od operai inte281
 282
 283
 284
+285
 
 42
 
@@ -2965,11 +2967,11 @@ ressate devono stabilire insieme un regolamento della cassa che disciplini tutte
 questioni importanti relative alla gestione di essa.
 3 A giudicare le controversie sorte nello stabilire il regolamento della cassa è compe-
 
-tente un tribunale arbitrale, i cui membri sono scelti nel proprio seno dalla Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità285. Nelle
+tente un tribunale arbitrale, i cui membri sono scelti nel proprio seno dalla Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità286. Nelle
 sue decisioni, il tribunale arbitrale è tenuto a ripartire in parti uguali tra le associazioni di datori di lavoro e quelle di impiegati od operai i diritti e i doveri derivanti
-dalla gestione della cassa.286 Le decisioni del tribunale arbitrale possono essere
-impugnate mediante ricorso al Tribunale amministrativo federale.287 Il Consiglio
-federale disciplina la procedura d’arbitrato.288
+dalla gestione della cassa.287 Le decisioni del tribunale arbitrale possono essere
+impugnate mediante ricorso al Tribunale amministrativo federale.288 Il Consiglio
+federale disciplina la procedura d’arbitrato.289
 4 Le associazioni di impiegati o di operai che non accettano la decisione del Tribu-
 
 nale perdono il diritto alla partecipazione paritetica all’amministrazione della cassa;
@@ -2982,7 +2984,7 @@ Art. 55
 
 associazioni che intendono costituire una cassa di compensazione devono
 prestare garanzia per il risarcimento dei danni, di cui rispondono conformemente
-all’articolo 78 LPGA289 e all’articolo 70 della presente legge.290
+all’articolo 78 LPGA290 e all’articolo 70 della presente legge.291
 
 2 La garanzia deve essere prestata, a scelta delle associazioni, mediante:
 
@@ -3002,18 +3004,18 @@ atto di fideiussione.
 
 la cassa di compensazione incasserà presumibilmente nel corso di un anno, tuttavia
 essa deve importare al minimo 200 000 franchi, e non deve sorpassare 500 000 franchi. Se la differenza tra la somma effettiva dei contributi e quella presunta sorpassa
-il 10 per cento, la garanzia dev’essere adeguata.291
+il 10 per cento, la garanzia dev’essere adeguata.292
 4 Il Consiglio federale emanerà le disposizioni particolari relative alla garanzia.
 
-285
 286
 287
-
 288
+
 289
 290
-
 291
+
+292
 
 Nuova denominazione giusta il n. II lett. a della LF del 4 ott. 1968, in vigore dal
 1° gen. 1969 (RU 1969 120; FF 1968 I 671).
@@ -3092,9 +3094,9 @@ g.
 
 la revisione della cassa e il controllo dei datori di lavoro;
 
-h.292 la partecipazione, nel caso di più associazioni fondatrici, delle associazioni
+h.293 la partecipazione, nel caso di più associazioni fondatrici, delle associazioni
 alla prestazione della garanzia nel senso dell’articolo 55 e l’ordinamento del
-regresso nei casi in cui sono applicabili l’articolo 78 LPGA293 e l’articolo 70
+regresso nei casi in cui sono applicabili l’articolo 78 LPGA294 e l’articolo 70
 della presente legge.
 Art. 58
 
@@ -3103,12 +3105,12 @@ Organizzazione
 
 1 L’organo supremo di una cassa di compensazione professionale è il comitato direttivo della cassa.
 
-292
+293
 
 Nuovo testo giusta il n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
 766, 1994 V 897, 1999 3896).
-293 RS 830.1
+294 RS 830.1
 
 44
 
@@ -3180,7 +3182,7 @@ contributi per un ammontare inferiore a 1 milione di franchi l’anno. L’impor
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 applicabile alle casse di compensazione costituite tra il 1° gennaio 1973 e l’entrata in
-vigore della presente disposizione è di 10 milioni di franchi.294
+vigore della presente disposizione è di 10 milioni di franchi.295
 3 Il Consiglio federale emana le disposizioni particolari sulla liquidazione delle casse
 di compensazione professionali.
 
@@ -3192,7 +3194,7 @@ Decreti cantonali
 1 Ogni Cantone istituisce, con decreto speciale, una cassa di compensazione canto-
 
 nale avente carattere di ente autonomo di diritto pubblico.
-2 Il decreto cantonale deve essere approvato dalla Confederazione295 e contenere dis-
+2 Il decreto cantonale deve essere approvato dalla Confederazione296 e contenere dis-
 
 posizioni su:
 a.
@@ -3216,7 +3218,7 @@ e.
 le revisioni della cassa e i controlli dei datori di lavoro.
 
 III. Casse di compensazione della Confederazione
-Art. 62296
+Art. 62297
 
 Costituzione e compiti
 
@@ -3228,14 +3230,14 @@ dell’amministrazione federale e delle aziende federali.
 
 l’assicurazione facoltativa e di eseguire i compiti ad essa assegnati da convenzioni
 internazionali e di versare le prestazioni spettanti a persone all’estero. La cassa di
-compensazione affilia inoltre gli studenti assicurati in virtù dell’articolo 1a capoverso 3 lettera b.297 298
+compensazione affilia inoltre gli studenti assicurati in virtù dell’articolo 1a capoverso 3 lettera b.298 299
 
-294
 295
-
 296
+
 297
 298
+299
 
 46
 
@@ -3269,14 +3271,14 @@ la fissazione, la riduzione e il condono dei contributi;
 
 b.
 
-la fissazione delle rendite e degli assegni per grandi invalidi299;
+la fissazione delle rendite e degli assegni per grandi invalidi300;
 
-c.300 la riscossione dei contributi e il pagamento delle rendite e degli assegni per
+c.301 la riscossione dei contributi e il pagamento delle rendite e degli assegni per
 grandi invalidi;
 d.
 
 l’allestimento del conto dei contributi riscossi, delle rendite e degli assegni
-per grandi invalidi301 pagati con i propri affiliati (datori di lavoro, persone
+per grandi invalidi302 pagati con i propri affiliati (datori di lavoro, persone
 che esercitano un’attività lucrativa indipendente e persone che non esercitano un’attività lucrativa) da una parte, e con l’Ufficio centrale di compensazione, dall’altra parte;
 
 e.
@@ -3285,7 +3287,7 @@ la tassazione d’ufficio e l’applicazione della procedura di diffida e di ese
 
 f.
 
-la tenuta dei conti individuali302;
+la tenuta dei conti individuali303;
 
 g.
 
@@ -3299,7 +3301,7 @@ all’assicurazione tutte le persone tenute a pagare dei contributi.
 Consiglio federale può affidare alle casse di compensazione altri compiti
 nell’ambito della presente legge. Esso disciplina la collaborazione tra le casse di
 compensazione e l’Ufficio centrale di compensazione e provvede a un impiego
-opportuno d’attrezzature tecniche.303
+opportuno d’attrezzature tecniche.304
 
 4 La Confederazione e, con l’approvazione del Consiglio federale, i Cantoni e le
 
@@ -3308,13 +3310,13 @@ particolare quelli relativi alla protezione dei militari e della famiglia.
 5 Le casse di compensazione possono affidare a terzi l’esecuzione di determinati
 
 compiti; necessitano a tal fine dell’autorizzazione del Consiglio federale. L’autorizzazione può essere subordinata a condizioni e oneri. Gli incaricati e il loro personale
-sottostanno all’obbligo del segreto secondo l’articolo 33 LPGA304; sono tenuti a
-rispettare le prescrizioni della presente legge relative al trattamento e alla comunica299
-300
+sottostanno all’obbligo del segreto secondo l’articolo 33 LPGA305; sono tenuti a
+rispettare le prescrizioni della presente legge relative al trattamento e alla comunica300
 301
 302
 303
 304
+305
 
 Nuova locuzione giusta il n. II lett. b della LF del 4 ott. 1968, in vigore dal 1° gen. 1969
 (RU 1969 120; FF 1968 I 671).
@@ -3336,10 +3338,10 @@ Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 zione di dati. La responsabilità di cui all’articolo 78 LPGA e all’articolo 70 della
 presente legge per i compiti svolti da terzi resta alle associazioni fondatrici o ai
-Cantoni.305
+Cantoni.306
 Art. 64
 
-Affiliazione alle casse e obbligo di informare306
+Affiliazione alle casse e obbligo di informare307
 
 1 Sono affiliati alle casse di compensazione professionali tutti i datori di lavoro e le
 persone esercitanti un’attività lucrativa indipendente, che fanno parte di una delle
@@ -3357,26 +3359,26 @@ datori di lavoro non tenuti al pagamento dei contributi.
 l’età ordinaria di pensionamento ma hanno raggiunto il limite d’età fissato dal Consiglio federale restano affiliati quali persone senza attività lucrativa alla cassa di
 compensazione precedentemente competente. Il Consiglio federale può stabilire che
 il loro coniuge senza attività lucrativa e tenuto a pagare i contributi sia affiliato alla
-stessa cassa di compensazione.307
+stessa cassa di compensazione.308
 3 L’affiliazione di un datore di lavoro a una cassa di compensazione si estende a tutti
 
 gli impiegati e operai per i quali egli è tenuto a versare dei contributi.
 3bis Le persone assicurate in virtù dell’articolo 1a capoverso 4 lettera c sono affiliate
 
-alla stessa cassa di compensazione del coniuge.308
+alla stessa cassa di compensazione del coniuge.309
 4 Il Consiglio federale emana le disposizioni sull’affiliazione di datori di lavoro e di
-persone esercitanti un’attività lucrativa indipendente, che fanno parte di più associazioni professionali o che esercitano la loro attività in più di un Cantone.309
+persone esercitanti un’attività lucrativa indipendente, che fanno parte di più associazioni professionali o che esercitano la loro attività in più di un Cantone.310
 5 I datori di lavoro, le persone esercitanti un’attività lucrativa indipendente, le per-
 
 sone che non hanno un’occupazione lucrativa e gli assicurati dipendenti da datori di
 
-305
-
 306
+
 307
 308
-
 309
+
+310
 
 48
 
@@ -3398,13 +3400,13 @@ Assicurazione per la vecchiaia e per i superstiti. LF
 831.10
 
 lavoro non tenuti al pagamento dei contributi, devono, se non sono già affiliati,
-annunciarsi alla cassa cantonale di compensazione.310
-6 In deroga all’articolo 35 LPGA311, le controversie sull’affiliazione alle casse di
+annunciarsi alla cassa cantonale di compensazione.311
+6 In deroga all’articolo 35 LPGA312, le controversie sull’affiliazione alle casse di
 
 compensazione sono giudicate dal competente ufficio federale. La sua decisione può
 essere invocata dalle casse di compensazione e dalle persone interessate entro
-30 giorni dal ricevimento dell’avviso riguardante l’affiliazione.312
-Art. 64a313
+30 giorni dal ricevimento dell’avviso riguardante l’affiliazione.313
+Art. 64a314
 
 Competenza per la determinazione e il versamento delle rendite per
 coniugi
@@ -3435,17 +3437,17 @@ Art. 66
 
 Organi delle casse e degli uffici di revisione e di controllo
 
-1 …314
+1 …315
 2 Il gerente di una cassa di compensazione professionale e il suo supplente non
 
 devono essere in rapporto di servizio qualsiasi con le associazioni fondatrici.
 
-310
 311
 312
-
 313
+
 314
+315
 
 Introdotto dal n. I della LF del 30 giu. 1972, in vigore dal 1° gen. 1973 (RU 1972 2314;
 FF 1971 II 729).
@@ -3505,10 +3507,10 @@ Copertura delle spese di amministrazione
 vano dai loro membri (datori di lavoro, persone che esercitano un’attività lucrativa
 indipendente, dipendenti il cui datore di lavoro non è tenuto a pagare contributi,
 persone che non esercitano un’attività lucrativa e persone assicurate facoltativamente secondo l’art. 2) contributi commisurati alla capacità economica delle persone
-tenute a pagarli.315 È applicabile l’articolo 15. Il Consiglio federale può prendere le
+tenute a pagarli.316 È applicabile l’articolo 15. Il Consiglio federale può prendere le
 misure atte ad impedire che le aliquote dei contributi per le spese dell’amministrazione non differiscano troppo da una cassa all’altra.
 
-315
+316
 
 50
 
@@ -3526,7 +3528,7 @@ fissato dal Consiglio federale, che terrà equamente conto della struttura di og
 singola cassa di compensazione e dei compiti che le incombono.
 2bis Per la procedura di conteggio semplificata di cui agli articoli 2 e 3 della legge del
 
-17 giugno 2005316 contro il lavoro nero alle casse di compensazione vengono concesse indennità prelevate dal Fondo di compensazione AVS e il cui importo è stabilito dal Consiglio federale.317
+17 giugno 2005317 contro il lavoro nero alle casse di compensazione vengono concesse indennità prelevate dal Fondo di compensazione AVS e il cui importo è stabilito dal Consiglio federale.318
 3 I contributi alle spese di amministrazione prelevati in virtù del capoverso 1, e i sus-
 
 sidi concessi in virtù del capoverso 2, devono essere impiegati esclusivamente per
@@ -3535,7 +3537,7 @@ coprire le spese di amministrazione delle casse di compensazione e delle loro ag
 
 fessionali paritetiche, le associazioni fondatrici possono conchiudere convenzioni
 particolari, le quali devono essere inserite nel regolamento delle casse.
-Art. 70318
+Art. 70319
 
 Responsabilità per danni
 
@@ -3545,8 +3547,8 @@ dell’assicurazione per la vecchiaia e i superstiti per i danni derivanti da at
 commessi dai loro organi di cassa o da singoli funzionari violando, intenzionalmente
 o per negligenza grave, le prescrizioni. Le pretese di risarcimento sono fatte valere
 dal competente ufficio federale mediante decisione. La procedura è disciplinata dalla
-legge federale del 20 dicembre 1968319 sulla procedura amministrativa.
-2 Le pretese di risarcimento di assicurati e terzi di cui all’articolo 78 LPGA320 devo-
+legge federale del 20 dicembre 1968320 sulla procedura amministrativa.
+2 Le pretese di risarcimento di assicurati e terzi di cui all’articolo 78 LPGA321 devo-
 
 no essere fatte valere presso la competente cassa di compensazione; quest’ultima
 statuisce mediante decisione.
@@ -3565,17 +3567,17 @@ nel caso del capoverso 2, se il danneggiato non inoltra la sua richiesta entro
 un anno dal momento in cui ha conosciuto il danno, ma in tutti i casi entro
 dieci anni dal giorno in cui è stato commesso l’atto che l’ha cagionato.
 
-316
 317
+318
 
 RS 822.41
 Introdotto dal n. 6 dell’all. alla L del 17 giu. 2005 contro il lavoro nero, in vigore dal
 1° gen. 2008 (RU 2007 359; FF 2002 3243).
-318 Nuovo testo giusta il n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+319 Nuovo testo giusta il n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
 766, 1994 V 897, 1999 3896).
-319 RS 172.021
-320 RS 830.1
+320 RS 172.021
+321 RS 830.1
 
 51
 
@@ -3602,7 +3604,7 @@ Costituzione e compiti
 centrale di compensazione.
 2 L’Ufficio centrale regola periodicamente i conti dei contributi riscossi, delle rendi-
 
-te e degli assegni per grandi invalidi321 versati, con le casse di compensazione. Esso
+te e degli assegni per grandi invalidi322 versati, con le casse di compensazione. Esso
 sorveglia il regolamento dei conti e può, a questo fine, esaminare sul posto i conti
 delle casse di compensazione ed esigere documenti giustificativi.
 3 L’Ufficio centrale provvede a che le somme provenienti dai saldi dei conti siano
@@ -3613,35 +3615,35 @@ prestazione di anticipi alle casse, esso può emettere direttamente degli assegn
 Fondo di compensazione AVS.
 4 L’Ufficio centrale tiene:
 
-a.322 un registro centrale degli assicurati che contiene sia i numeri d’assicurato
+a.323 un registro centrale degli assicurati che contiene sia i numeri d’assicurato
 assegnati agli assicurati sia le casse di compensazione che tengono un conto
 individuale per un assicurato;
 b.
 
 un registro centrale delle prestazioni correnti che contiene le prestazioni in
 denaro allo scopo di evitare pagamenti indebiti, di agevolare l’adeguamento
-delle prestazioni e di notificare i decessi alle casse di compensazione.323
+delle prestazioni e di notificare i decessi alle casse di compensazione.324
 
 5 L’Ufficio centrale provvede affinché tutti i conti individuali dell’assicurato siano
 
-presi in considerazione nel caso di assegnazione della rendita.324
+presi in considerazione nel caso di assegnazione della rendita.325
 
-321
+322
 
 Nuova locuzione giusta il n. II lett. b della LF del 4 ott. 1968, in vigore dal 1° gen. 1969
 (RU 1969 120; FF 1968 I 671).
-322 Nuovo testo giusta il n. I della LF del 23 giu. 2006 (Nuovo numero d’assicurato
+323 Nuovo testo giusta il n. I della LF del 23 giu. 2006 (Nuovo numero d’assicurato
 dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-323 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+324 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2749; FF 2000 205).
-324 Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2749;
+325 Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2749;
 FF 2000 205).
 
 52
 
 Assicurazione per la vecchiaia e per i superstiti. LF
 
-Art. 71a325
+Art. 71a326
 
 831.10
 
@@ -3654,11 +3656,11 @@ Art. 72
 
 Autorità di vigilanza
 
-1 Per svolgere le sue funzioni di vigilanza secondo l’articolo 76 LPGA326, il Consi-
+1 Per svolgere le sue funzioni di vigilanza secondo l’articolo 76 LPGA327, il Consi-
 
 glio federale può incaricare il competente ufficio federale di impartire istruzioni agli
 enti incaricati dell’attuazione dell’assicurazione allo scopo di garantire un’applicazione unitaria. Inoltre, può autorizzare l’ufficio federale ad allestire tavole vincolanti
-per il calcolo dei contributi e delle prestazioni.327
+per il calcolo dei contributi e delle prestazioni.328
 2 I funzionari delle casse che non adempiono i loro compiti in conformità delle pre-
 
 scrizioni, nei casi di mancanza grave ai propri doveri, devono essere revocati dal
@@ -3676,18 +3678,18 @@ sue istruzioni, un rapporto sulle revisioni e i controlli da essi eseguiti confo
 rilevati.
 5 Gli organi esecutivi mettono annualmente a disposizione del Consiglio federale i
 
-dati statistici necessari.328
+dati statistici necessari.329
 
-325
+326
 
 Introdotto dal n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
 1994 V 897, 1999 3896).
-326 RS 830.1
-327 Nuovo testo giusta il n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+327 RS 830.1
+328 Nuovo testo giusta il n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
 766, 1994 V 897, 1999 3896).
-328 Introdotto dal n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
+329 Introdotto dal n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
 
 53
@@ -3699,43 +3701,43 @@ Assicurazione per la vecchiaia, i superstiti e l’invalidità
 Art. 73
 
 Commissione federale dell’assicurazione per la vecchiaia, i superstiti
-e l’invalidità329
+e l’invalidità330
 
 1 Il Consiglio federale nomina una commissione federale dell’assicurazione per la
 
-vecchiaia, i superstiti e l’invalidità330, nella quale devono essere rappresentati in
+vecchiaia, i superstiti e l’invalidità331, nella quale devono essere rappresentati in
 adeguata proporzione gli assicurati, le associazioni economiche svizzere, gli istituti
-di assicurazione …331, la Confederazione e i Cantoni. La Commissione può istituire
+di assicurazione …332, la Confederazione e i Cantoni. La Commissione può istituire
 delle sottocommissioni per la trattazione di questioni speciali.
 2 La Commissione, oltre ai compiti indicati espressamente nella presente legge, dà
 
 parere al Consiglio federale sulle questioni relative all’applicazione e all’ulteriore
 sviluppo dell’assicurazione per la vecchiaia e per i superstiti. Il Consiglio federale
 può assegnarle altri compiti. Essa ha il diritto di fare, di propria iniziativa, proposte
-al Consiglio federale.332
+al Consiglio federale.333
 
 Capo quinto: …
-Art. 74 a 83333
+Art. 74 a 83334
 
 Capo sesto: Contenzioso
-Art. 84334
+Art. 84335
 
 Foro speciale
 
-In deroga all’articolo 58 capoverso 1 LPGA335, i ricorsi contro decisioni delle casse
+In deroga all’articolo 58 capoverso 1 LPGA336, i ricorsi contro decisioni delle casse
 cantonali di compensazione sono giudicati dal tribunale delle assicurazioni del luogo
 in cui ha sede la cassa di compensazione.
 
-329
 330
 331
-
 332
-333
 
+333
 334
 
 335
+
+336
 
 54
 
@@ -3760,25 +3762,25 @@ Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 
-Art. 85336
-Art. 85bis 337
+Art. 85337
+Art. 85bis 338
 
 Autorità federale di ricorso
 
-1 In deroga all’articolo 58 capoverso 2 LPGA338, i ricorsi di persone all’estero sono
+1 In deroga all’articolo 58 capoverso 2 LPGA339, i ricorsi di persone all’estero sono
 
 giudicati dal Tribunale amministrativo federale. Il Consiglio federale può prevedere
 che tale competenza sia attribuita al tribunale delle assicurazioni del Cantone in cui
-ha domicilio o sede il datore di lavoro dell’assicurato.339
+ha domicilio o sede il datore di lavoro dell’assicurato.340
 2 La procedura è gratuita per le parti. Tuttavia, i costi possono essere accollati alla
 
-parte che procede in modo temerario o sconsiderato.340
+parte che procede in modo temerario o sconsiderato.341
 3 Se l’esame preliminare, anteriore o posteriore a uno scambio di scritti, rileva che il
 ricorso al Tribunale amministrativo federale è inammissibile o manifestamente
 infondato, un giudice unico può, con motivazione sommaria, pronunciare la non
-entrata in materia o il rigetto.341
+entrata in materia o il rigetto.342
 
-Art. 86342
+Art. 86343
 
 Capo settimo: Disposizioni penali relative alla parte prima
 Art. 87
@@ -3793,16 +3795,16 @@ sottrae, in tutto o in parte, all’obbligo di pagare i contributi,
 chiunque, nella sua qualità di datore di lavoro, versa a un lavoratore salari da cui
 sono stati dedotti i contributi e, invece di pagare alla cassa di compensazione i
 contributi dovuti dal lavoratore, li utilizza lui stesso o li adopera per soddisfare altre
-pretese,343
-336
-
+pretese,344
 337
+
 338
 339
 340
 341
 342
 343
+344
 
 Abrogato dal n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
@@ -3831,12 +3833,12 @@ chiunque viola l’obbligo del segreto oppure, nell’applicazione della present
 abusa del suo ufficio, quale organo o funzionario, a danno di terze persone o a suo
 vantaggio,
 chiunque non ottempera all’obbligo di comunicazione che gli incombe (art. 31
-cpv. 1 LPGA344),345
+cpv. 1 LPGA345),346
 chiunque, nella sua qualità di revisore o di aiuto revisore, procedendo a una revisione o a un controllo, oppure alla stesura o alla presentazione del rapporto di revisione o di controllo viola in modo grave i suoi doveri,
-chiunque utilizza sistematicamente il numero d’assicurato senza esserne autorizzato,346
+chiunque utilizza sistematicamente il numero d’assicurato senza esserne autorizzato,347
 è punito, sempreché non si tratti di un crimine o di un delitto cui è comminata una
-pena più grave, con una pena pecuniaria sino a 180 aliquote giornaliere.347
-Art. 88348
+pena più grave, con una pena pecuniaria sino a 180 aliquote giornaliere.348
+Art. 88349
 
 Contravvenzioni
 
@@ -3846,9 +3848,9 @@ chiunque si oppone a un controllo ordinato dall’autorità competente o in qual
 modo lo impedisce,
 chiunque non riempie o riempie in modo non conforme al vero i moduli prescritti,
 chiunque, nell’utilizzare sistematicamente il numero d’assicurato, non adotta misure
-ai sensi dell’articolo 50g capoverso 2 lettera a,349
+ai sensi dell’articolo 50g capoverso 2 lettera a,350
 è punito con la multa, sempreché non si verifichi una fattispecie indicata
-nell’articolo 87.350
+nell’articolo 87.351
 Art. 89
 
 Infrazioni commesse nelle aziende
@@ -3860,13 +3862,13 @@ penali indicate negli articoli 87 e 88 si applicano alle persone che hanno agito
 avrebbero dovuto agire per essa; tuttavia la persona giuridica, la società o il titolare
 della ditta individuale è, di regola, solidalmente responsabile per il pagamento della
 multa e delle spese.
-344
 345
 346
 347
 348
 349
 350
+351
 
 56
 
@@ -3891,14 +3893,14 @@ Assicurazione per la vecchiaia e per i superstiti. LF
 2 Il capoverso 1 si applica anche alle infrazioni commesse nell’azienda di una corpo-
 
 razione o di una istituzione di diritto pubblico.
-Art. 90351
+Art. 90352
 
 Notificazione delle sentenze e delle dichiarazioni di non doversi
 procedere
 
 Le sentenze e le dichiarazioni di non doversi procedere devono essere comunicate
 immediatamente nel loro testo integrale alla cassa di compensazione che ha denunciato il reato.
-Art. 91352
+Art. 91353
 
 Multe d’ordine
 
@@ -3906,13 +3908,13 @@ Multe d’ordine
 
 punibile secondo gli articoli 87 e 88, è punito dalla cassa di compensazione, previo
 ammonimento, con una multa d’ordine fino a 1000 franchi. In caso di recidiva nei
-due anni seguenti può essere pronunciata la multa fino a 5000 franchi.353
+due anni seguenti può essere pronunciata la multa fino a 5000 franchi.354
 2 La decisione di multa deve indicare i motivi e può essere impugnata con un ricorso.
 
 Capo ottavo: Disposizioni diverse relative alla parte prima
-Art. 92354
-Art. 92a355
-Art. 93356
+Art. 92355
+Art. 92a356
+Art. 93357
 
 Informazione dell’assicurazione contro la disoccupazione
 
@@ -3922,13 +3924,13 @@ notificategli dalle casse di compensazione. Se constata che una persona che ha
 riscosso un’indennità giornaliera dell’assicurazione contro la disoccupazione ha
 realizzato, nello stesso periodo, un reddito da attività lucrativa, ne informa d’ufficio,
 per ulteriori chiarimenti, il servizio competente dell’assicurazione contro la disoccupazione.
-351
 352
 353
 354
 355
-
 356
+
+357
 
 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
 vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
@@ -3950,7 +3952,7 @@ dal 1° gen. 2008 (RU 2007 359; FF 2002 3243).
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Art. 93bis357
+Art. 93bis358
 
 Informazione della Segreteria di Stato della migrazione
 
@@ -3967,8 +3969,8 @@ speciale.
 
 mente le spese sostenute dall’Ufficio centrale di compensazione e dalle casse di
 compensazione per il confronto, la trasmissione e la gestione dei dati.
-Art. 94358
-Art. 95359
+Art. 94359
+Art. 95360
 
 Assunzione delle spese e tasse postali
 
@@ -3986,20 +3988,20 @@ c.
 
 della cassa di compensazione indicata nell’articolo 62 capoverso 2 per quanto derivino dall’applicazione dell’assicurazione per la vecchiaia e per i superstiti. Le spese risultanti dall’applicazione dell’assicurazione facoltativa
 sono rimborsate soltanto fino a concorrenza dell’ammontare non coperto dai
-contributi per le spese di amministrazione.360 361
+contributi per le spese di amministrazione.361 362
 
 1bis Il Fondo di compensazione AVS rimborsa inoltre alla Confederazione le altre
 spese derivanti dall’applicazione dell’assicurazione per la vecchiaia e per i superstiti
 e da un’informazione generale degli assicurati in merito ai contributi e alle prestazioni. Dopo aver consultato il consiglio d’amministrazione del Fondo di compensazione AVS, il Consiglio federale fissa l’importo che può essere utilizzato per
-l’informazione degli assicurati.362
+l’informazione degli assicurati.363
 
-357
 358
-
 359
+
 360
 361
 362
+363
 
 58
 
@@ -4024,41 +4026,41 @@ Assicurazione per la vecchiaia e per i superstiti. LF
 1ter Il Fondo di compensazione AVS assume anche le spese sostenute dalla Confede-
 
 razione per effettuare o far effettuare studi scientifici sull’attuazione e sugli effetti
-della presente legge al fine di migliorare il funzionamento dell’assicurazione.363
+della presente legge al fine di migliorare il funzionamento dell’assicurazione.364
 1quater Su richiesta dell’ufficio federale competente, il Fondo di compensazione AVS
-assume le spese per lo sviluppo di applicazioni informatiche che comportino agevolazioni sia per le casse di compensazione sia per gli assicurati e i datori di lavoro.364
+assume le spese per lo sviluppo di applicazioni informatiche che comportino agevolazioni sia per le casse di compensazione sia per gli assicurati e i datori di lavoro.365
 2 Il Fondo di compensazione AVS assume le tasse postali derivanti dall’applicazione
 
-dell’assicurazione per la vecchiaia e per i superstiti.365 Esse devono essere rifuse in
+dell’assicurazione per la vecchiaia e per i superstiti.366 Esse devono essere rifuse in
 una cifra globale all’amministrazione postale. Il Consiglio federale emanerà le
 disposizioni particolari delimitanti l’affrancatura in blocco.
 3 Le spese derivanti all’Ufficio centrale di compensazione dall’applicazione della
-legge federale del 20 giugno 1952366 sugli assegni familiari nell’agricoltura e le
-spese per l’affrancatura in blocco sono coperte in conformità degli articoli 18 capoverso 4 e 19 di tale legge.367
+legge federale del 20 giugno 1952367 sugli assegni familiari nell’agricoltura e le
+spese per l’affrancatura in blocco sono coperte in conformità degli articoli 18 capoverso 4 e 19 di tale legge.368
 
-Art. 95a368
-Art. 96369
-Art. 97370
+Art. 95a369
+Art. 96370
+Art. 97371
 
 Revoca dell’effetto sospensivo
 
 La cassa di compensazione può, nella sua decisione, togliere l’effetto sospensivo a
 un eventuale ricorso anche se la decisione riguarda prestazioni in denaro; per il resto
 trova applicazione l’articolo 55 capoversi 2–4 della legge federale del 20 dicembre
-1968371 sulla procedura amministrativa.
+1968372 sulla procedura amministrativa.
 
-363
 364
 365
 366
 367
 368
-
 369
 
 370
 
 371
+
+372
 
 Introdotto dal n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore
 dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
@@ -4087,15 +4089,15 @@ RS 172.021
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Art. 98372
-Art. 99373
-Art. 100374
-Art. 101375
-Art. 101bis 376 Sussidi per l’assistenza alle persone anziane
+Art. 98373
+Art. 99374
+Art. 100375
+Art. 101376
+Art. 101bis 377 Sussidi per l’assistenza alle persone anziane
 1 L’assicurazione può accordare sussidi alle spese di personale e di organizzazione
 
 delle istituzioni private di utilità pubblica attive a livello nazionale per l’esecuzione
-dei seguenti compiti a favore delle persone anziane:377
+dei seguenti compiti a favore delle persone anziane:378
 a.
 
 consulenza, assistenza e occupazione;
@@ -4106,26 +4108,26 @@ corsi che servono a mantenere oppure a migliorare le facoltà intellettuali o
 fisiche, a permettere di attendere autonomamente alla propria persona e a
 stabilire contatti col proprio ambiente;
 
-c.378 coordinamento e sviluppo;
-d.379 formazione continua per il personale ausiliario.
+c.379 coordinamento e sviluppo;
+d.380 formazione continua per il personale ausiliario.
 2 Il versamento dei sussidi avviene mediante contratti di prestazioni. Il Consiglio
 
 federale stabilisce i criteri di sussidio e fissa i limiti massimi dei sussidi. Può subordinare il loro versamento ad altre condizioni e oneri. L’Ufficio federale competente
 conclude i contratti di prestazioni e disciplina il calcolo dei sussidi e i dettagli delle
-condizioni per la loro concessione.380
-372
-
+condizioni per la loro concessione.381
 373
-374
 
+374
 375
+
 376
 377
-
 378
 
 379
+
 380
+381
 
 60
 
@@ -4158,17 +4160,17 @@ Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 
-3 …381
+3 …382
 4 L’assicurazione non sussidierà le spese di cui al capoverso 1 se già sussidiate in
 
 virtù di altre leggi federali.
-Art. 101ter382
+Art. 101ter383
 
 Parte seconda: Finanziamento
 Capo primo: Mezzi finanziari
-Art. 102383
+Art. 102384
 
-Norma384
+Norma385
 
 1 Le prestazioni dell’assicurazione per la vecchiaia e per i superstiti sono finanziate
 
@@ -4177,23 +4179,23 @@ a.
 
 i contributi degli assicurati e dei datori di lavoro;
 
-b.385 il contributo della Confederazione;
+b.386 il contributo della Confederazione;
 c.
 
 gli interessi del Fondo di compensazione AVS;
 
-d.386 le entrate provenienti dal regresso contro i terzi responsabili.
-2 L’assegno per grandi invalidi è finanziato esclusivamente dalla Confederazione.387
-
-381
+d.387 le entrate provenienti dal regresso contro i terzi responsabili.
+2 L’assegno per grandi invalidi è finanziato esclusivamente dalla Confederazione.388
 
 382
 
 383
+
 384
 385
 386
 387
+388
 
 Abrogato dal n. II 24 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
@@ -4215,7 +4217,7 @@ dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 61
 
 831.10
-Art. 103388
+Art. 103389
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
@@ -4224,11 +4226,11 @@ Contributo federale
 1 Il contributo della Confederazione ammonta al 19,55 per cento delle uscite annue
 
 dell’assicurazione; da questo importo è dedotto il contributo all’assegno per grandi
-invalidi conformemente all’articolo 102 capoverso 2.389
+invalidi conformemente all’articolo 102 capoverso 2.390
 2 La Confederazione devolve inoltre all’assicurazione il prodotto della tassa sulle
 
 case da gioco.
-Art. 104390
+Art. 104391
 
 Copertura del contributo della Confederazione
 
@@ -4237,7 +4239,7 @@ Copertura del contributo della Confederazione
 tabacco e delle bevande distillate. Essa lo preleva dalla riserva prevista nell’articolo 111.
 2 L’importo residuo è coperto mediante le risorse generali.
 
-Art. 105 e 106391
+Art. 105 e 106392
 
 Capo secondo:
 Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti
@@ -4249,17 +4251,17 @@ Costituzione
 
 chiaia e per i superstiti (Fondo di compensazione AVS), è costituito un fondo indipendente, cui vanno accreditate tutte le entrate di cui all’articolo 102 e addebitate
 tutte le prestazioni in conformità della parte prima, capo terzo, nonché le uscite
-fondate su regressi secondo gli articoli 72–75 LPGA392 e i sussidi previsti
-nell’articolo 69 capoverso 2 della presente legge.393
-
-388
+fondate su regressi secondo gli articoli 72–75 LPGA393 e i sussidi previsti
+nell’articolo 69 capoverso 2 della presente legge.394
 
 389
 
 390
+
 391
 392
 393
+394
 
 62
 
@@ -4285,10 +4287,10 @@ Assicurazione per la vecchiaia e per i superstiti. LF
 
 2 La Confederazione versa ogni mese il suo contributo al Fondo di compensazione
 
-AVS.394
+AVS.395
 3 Il Fondo di compensazione AVS non deve, di regola, scendere sotto un importo
 
-uguale a quello delle uscite di un anno.395
+uguale a quello delle uscite di un anno.396
 Art. 108
 
 Impiego di capitali e contabilità
@@ -4297,7 +4299,7 @@ Impiego di capitali e contabilità
 
 garantita la sua integrità e frutti un rendimento ottimale corrispondente al mercato.
 In ogni tempo, devono essere tenute a disposizione liquidità sufficienti per versare
-alle casse di compensazione i saldi dei conti a loro favore e per accordare loro anticipi.396
+alle casse di compensazione i saldi dei conti a loro favore e per accordare loro anticipi.397
 2 Il conto d’esercizio, il bilancio e un conto particolareggiato della situazione patrimoniale devono essere pubblicati.
 
 Art. 109
@@ -4308,7 +4310,7 @@ Amministrazione
 
 razione per la vecchiaia, i superstiti e l’invalidità, un Consiglio di amministrazione
 composto di 11 membri. Gli assicurati, le associazioni economiche svizzere e la
-Confederazione devono essere adeguatamente rappresentati.397 Il Consiglio di
+Confederazione devono essere adeguatamente rappresentati.398 Il Consiglio di
 amministrazione decide dell’impiego del Fondo di compensazione AVS, vigila
 sull’esecuzione delle proprie decisioni e presenta i rendiconti. Esso può formare
 delle sottocommissioni per l’esecuzione o la vigilanza di singole operazioni o di
@@ -4317,22 +4319,22 @@ certe specie di esse.
 
 di amministrazione e delle sue commissioni, l’organizzazione del segretariato e
 l’esecuzione delle sue decisioni.
-Art. 110398
+Art. 110399
 
 Esenzione fiscale
 
 Il Fondo di compensazione AVS è esonerato dalle imposte secondo l’articolo 80
-LPGA399; è fatta salva la riscossione di imposte sulla sostanza per quanto concerne
-394
-
+LPGA400; è fatta salva la riscossione di imposte sulla sostanza per quanto concerne
 395
 
 396
-397
 
+397
 398
 
 399
+
+400
 
 Nuovo testo giusta il n. II 24 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
@@ -4358,36 +4360,36 @@ Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 gli immobili che non hanno alcun rapporto necessario e diretto con l’attività amministrativa del Fondo di compensazione AVS.
 
-Capo terzo: Riserva della Confederazione400
-Art. 111401
+Capo terzo: Riserva della Confederazione401
+Art. 111402
 I proventi dell’imposizione sul tabacco e sulle bevande distillate sono accreditati di
 volta in volta alla riserva della Confederazione a favore dell’assicurazione per la
 vecchiaia, i superstiti e l’invalidità. La riserva non produce interessi.
-Art. 112402
+Art. 112403
 
 Capo quarto: …
-Art. 113 a 153403
+Art. 113 a 153404
 
-Parte terza:404 Relazione con il diritto europeo
-Art. 153a405
+Parte terza:405 Relazione con il diritto europeo
+Art. 153a406
 1 Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono
 
 stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno
 o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti
 di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione
 della presente legge, si applicano i seguenti atti normativi nella versione vincolante
-per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999406 tra la
+per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999407 tra la
 Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati mem-
 
-400
 401
 402
 403
 404
-
 405
 
 406
+
+407
 
 64
 
@@ -4414,19 +4416,19 @@ Assicurazione per la vecchiaia e per i superstiti. LF
 bri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
 a.
 
-regolamento (CE) n. 883/2004407;
+regolamento (CE) n. 883/2004408;
 
 b.
 
-regolamento (CE) n. 987/2009408;
+regolamento (CE) n. 987/2009409;
 
 c.
 
-regolamento (CEE) n. 1408/71409;
+regolamento (CEE) n. 1408/71410;
 
 d.
 
-regolamento (CEE) n. 574/72410.
+regolamento (CEE) n. 574/72411.
 
 2 Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che
 
@@ -4435,7 +4437,7 @@ Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agl
 o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del
 Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in
 merito alle prestazioni che rientrano nel campo d’applicazione della presente legge,
-si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960411 istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
+si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960412 istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
 a.
 
 regolamento (CE) n. 883/2004;
@@ -4461,14 +4463,14 @@ Convenzione AELS.
 membri della Comunità europea», «Stati dell’Unione europea» e «Stati della Comunità europea» designano gli Stati cui si applica l’Accordo sulla libera circolazione
 delle persone.
 
-407
 408
-
 409
 
 410
 
 411
+
+412
 
 Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile
 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
@@ -4491,7 +4493,7 @@ RS 0.632.31
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Parte quarta:412 Disposizioni finali
+Parte quarta:413 Disposizioni finali
 Art. 154
 
 Attuazione ed esecuzione
@@ -4504,12 +4506,12 @@ determinate disposizioni particolari relative all’organizzazione.
 2 Il Consiglio federale è incaricato di eseguire la presente legge e di emanare le rela-
 
 tive disposizioni esecutive.
-Art. 155413
+Art. 155414
 
-Disposizioni finali della modifica del 28 giugno 1974414
-Disposizioni finali della modifica del 24 giugno 1977415
+Disposizioni finali della modifica del 28 giugno 1974415
+Disposizioni finali della modifica del 24 giugno 1977416
 (9a revisione dell’AVS)
-a. Primo adeguamento delle rendite da parte del Consiglio federale416
+a. Primo adeguamento delle rendite da parte del Consiglio federale417
 1 Il primo adeguamento delle rendite avviene allorché l’indice nazionale dei prezzi al
 consumo raggiunge 175,5 punti. In tale momento, l’indice delle rendite giusta l’articolo 33ter capoverso 2 della LAVS, come anche i suoi componenti indice dei prezzi
 e indice dei salari, saranno stabiliti a 100 punti.
@@ -4523,18 +4525,18 @@ spondentemente i limiti di reddito stabiliti negli articoli 42 capoverso 1 della
 e 2 capoverso 1 della legge federale del 19 marzo 1965 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC), nonché la
 tavola scalare giusta gli articoli 6 e 8 della LAVS.
 
-412
 413
+414
 
 Originaria parte terza.
 Introdotto dal n. I 1 della LF del 5 ott. 1984 (RU 1985 2002; FF 1981 III 677). Abrogato
 dal n. II 39 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto
 federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-414 RU 1974 1589. Abrogate dal n. II 39 della LF del 20 mar. 2008 concernente
+415 RU 1974 1589. Abrogate dal n. II 39 della LF del 20 mar. 2008 concernente
 l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437;
 FF 2007 5575).
-415 RU 1978 391 n. III 1; FF 1976 III 1
-416 Questo adeguamento ha avuto luogo il 1° gen. 1980 [art. 2 dell’O del 17 set. 1979
+416 RU 1978 391 n. III 1; FF 1976 III 1
+417 Questo adeguamento ha avuto luogo il 1° gen. 1980 [art. 2 dell’O del 17 set. 1979
 sull’entrata in vigore integrale della 9a revisione dell’AVS – RU 1979 1365].
 
 66
@@ -4543,18 +4545,19 @@ Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 
-b. a d.417 …
-e. Applicazione del regresso nei confronti di terzi responsabili418
-Gli articoli 72–75 LPGA419 si applicano ai casi in cui l’evento che motiva il risarcimento si è verificato dopo l’entrata in vigore delle presenti disposizioni.
+b. a d.418 …
+e. Applicazione del regresso nei confronti di terzi responsabili419
+Gli articoli 72–75 LPGA420 si applicano ai casi in cui l’evento che motiva il risarcimento si è verificato dopo l’entrata in vigore delle presenti disposizioni.
+
 f. Applicazione del nuovo articolo 30 capoversi 2 e 2bis della LAVS
 L’articolo 30 capoversi 2 e 2bis della LAVS s’applica alle rendite sorte dopo la sua
 entrata in vigore. Alle rendite in corso a tale momento s’applicano le disposizioni
 previgenti, anche in caso di cambiamento del genere di rendita.
-g.420 …
 
-Disposizioni finali della modifica del 20 marzo 1981421
-Disposizione finale della modifica del 7 ottobre 1983422
-Disposizioni finali della modifica del 7 ottobre 1994423
+g.421 …
+Disposizioni finali della modifica del 20 marzo 1981422
+Disposizione finale della modifica del 7 ottobre 1983423
+Disposizioni finali della modifica del 7 ottobre 1994424
 (10a revisione dell’AVS)
 a. Assoggettamento
 1 Le persone finora assicurate in conformità all’articolo 1 capoverso 1 lettera c
@@ -4567,16 +4570,17 @@ applica il nuovo diritto.
 periodo inferiore a tre anni possono chiedere, d’intesa con il datore di lavoro,
 l’adesione all’assicurazione entro il termine di un anno a partire dell’entrata in
 vigore della presente modificazione.
-417
-418
 
+418
 419
+
 420
 421
-
 422
 
 423
+
+424
 
 Abrogate dal n. II 39 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
@@ -4601,7 +4605,7 @@ RU 1996 2466 II n. 1; FF 1990 II 1
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-b.424 …
+b.425 …
 c. Introduzione di un nuovo sistema di rendite
 1 Le nuove disposizioni si applicano a tutte le rendite che insorgono dopo il 31 di-
 
@@ -4665,7 +4669,7 @@ a ogni coniuge è accordato un accredito transitorio giusta il capoverso 3.
 
 6 Se ne deriva una rendita più elevata per i coniugi, la donna sposata può chiedere
 
-dal 1° gennaio 1997, che la rendita per coniugi del marito sia sostituita da due ren424
+dal 1° gennaio 1997, che la rendita per coniugi del marito sia sostituita da due ren425
 
 68
 
@@ -4712,8 +4716,8 @@ semplice di vecchiaia era stata fissata unicamente in base ai loro redditi e sen
 prendere in considerazione gli accrediti per compiti educativi.
 10 I nuovi redditi determinanti non devono provocare prestazioni inferiori. Il Consiglio federale emana disposizioni relative alle modalità di calcolo.
 
-d. Aumento dell’età di pensionamento delle donne e introduzione della rendita
-anticipata
+d. Aumento dell’età di pensionamento delle donne e introduzione della
+rendita anticipata
 1 L’età di pensionamento della donna è fissata a 63 anni quattro anni dopo l’entrata
 
 in vigore della decima revisione dell’AVS e a 64 anni otto anni dopo la sua entrata
@@ -4732,11 +4736,13 @@ quattro anni dopo l’entrata in vigore, al compimento dei 63 anni per gli uomin
 
 1° gennaio 2001 e il 31 dicembre 2009 sono ridotte della metà del tasso di riduzione
 giusta l’articolo 40 capoverso 3.
+
 e. Soppressione della rendita completiva per la moglie nell’AVS
 1 L’età minima richiesta per la moglie che pretende una rendita completiva, giusta il
 
 previgente articolo 22bis capoverso 1, è adeguata come segue: per ogni anno civile
 trascorso a partire dell’entrata in vigore del nuovo articolo 22bis capoverso 1, il previgente limite di età di 55 anni è aumentato di un anno.
+
 69
 
 831.10
@@ -4746,8 +4752,9 @@ Assicurazione per la vecchiaia, i superstiti e l’invalidità
 2 La rendita completiva a favore della moglie accordata ad un assicurato che benefi-
 
 cia di una rendita di vecchiaia anticipata dev’essere ridotta conformemente all’articolo 40 capoverso 3.
-f. Nuove disposizioni concernenti la rendita per vedove e introduzione della
-rendita per vedovi
+
+f. Nuove disposizioni concernenti la rendita per vedove e introduzione
+della rendita per vedovi
 1 Il diritto alla rendita vedovile per le donne divorziate che hanno compiuto i 45 anni
 
 il 1° gennaio 1997 è retto dalle disposizioni attualmente vigenti se non sussiste nessun diritto alla prestazione giusta il nuovo articolo 24a.
@@ -4756,8 +4763,9 @@ il 1° gennaio 1997 è retto dalle disposizioni attualmente vigenti se non sussi
 si applicano anche agli eventi assicurati verificatisi prima del 1° gennaio 1997.
 Nondimeno, le prestazioni sono concesse solo su richiesta e al più presto a partire
 dall’entrata in vigore.
+
 g. Mantenimento del diritto previgente
-1 L’articolo 2 del decreto federale del 19 giugno 1992425 concernente il migliora-
+1 L’articolo 2 del decreto federale del 19 giugno 1992426 concernente il migliora-
 
 mento delle prestazioni AVS e AI e il loro finanziamento si applica anche dopo il
 31 dicembre 1995 per le rendite il cui diritto è sorto prima del 1° gennaio 1997.
@@ -4769,51 +4777,56 @@ revisione.
 
 dipendenti o ai loro superstiti conformemente all’articolo 51 capoverso 2 possono
 continuare a versare le rendite alle stesse condizioni.
-h. Prestazioni accordate a cittadini di Stati che non hanno concluso convenzioni di sicurezza sociale con la Svizzera
+
+h. Prestazioni accordate a cittadini di Stati che non hanno concluso
+convenzioni di sicurezza sociale con la Svizzera
 L’articolo 18 capoverso 2 si applica anche qualora l’evento assicurato si sia verificato prima del 1° gennaio 1997, purché i contributi AVS non siano già stati rimborsati all’assicurato. Il diritto alla rendita ordinaria sorge tuttavia al più presto con
 l’entrata in vigore. L’articolo 18 capoverso 3 si applica per le persone alle quali i
 contributi AVS non sono ancora stati rimborsati e il cui diritto al rimborso non è
 ancora caduto in prescrizione.
 
-Disposizioni finali della modifica del 19 marzo 1999426
-1 Il decreto federale del 4 ottobre 1985427 che stabilisce i contributi, federale e cantonale, all’assicurazione vecchiaia e superstiti è abrogato.
-2 …428
+Disposizioni finali della modifica del 19 marzo 1999427
+1 Il decreto federale del 4 ottobre 1985428 che stabilisce i contributi, federale e cantonale, all’assicurazione vecchiaia e superstiti è abrogato.
+2 …429
 
-425
 426
 427
+428
+429
 
 70
 
 [RU 1992 1982, 1995 510 3517 n. I 5]
 RU 1999 2374 n. I 9 2385 cpv. 2 n. 2 lett. d; FF 1999 3
 [RU 1985 2006, 1996 3441]
+Abrogato dal n. I 12 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto
+dal 1° gen. 2005 (RU 2004 1633; FF 2003 4857).
 
 Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 
-Disposizioni finali della modifica del 23 giugno 2000429
+Disposizioni finali della modifica del 23 giugno 2000430
 1 I cittadini svizzeri che vivono in uno Stato membro della Comunità europea e sono
 
 assicurati facoltativamente all’entrata in vigore della presente legge possono restarlo
 durante 6 anni consecutivi al massimo a contare dall’entrata in vigore della presente
-legge430. Quelli di loro che hanno già compiuto il 50° anno di età al momento
+legge431. Quelli di loro che hanno già compiuto il 50° anno di età al momento
 dell’entrata in vigore della presente legge possono restare assicurati fino all’età
 legale del pensionamento.
 2 I cittadini svizzeri che vivono in uno Stato al di fuori della Comunità europea e
 
 sono assicurati facoltativamente al momento dell’entrata in vigore della presente
-legge431 possono restarlo finché adempiono le condizioni d’assicurazione.
+legge432 possono restarlo finché adempiono le condizioni d’assicurazione.
 3 Le prestazioni assistenziali attualmente versate agli Svizzeri all’estero continuano a
 esserlo dopo l’entrata in vigore della presente legge fino a concorrenza dell’ammontare ricevuto finora, fintantoché essi adempiono le condizioni in materia di reddito.
 
-Disposizioni finali della modifica del 14 dicembre 2001432
+Disposizioni finali della modifica del 14 dicembre 2001433
 1 Le persone assoggettate all’assicurazione facoltativa al momento dell’entrata in
 
-vigore della legge federale relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo del 21 giugno 2001433 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio
+vigore della legge federale relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo del 21 giugno 2001434 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio
 (AELS) che risiedono in Islanda, nel Liechtenstein o in Norvegia possono rimanere
-assoggettate a detta assicurazione durante sei anni consecutivi al massimo a decorrere dall’entrata in vigore della modifica del 14 dicembre 2001434. Chi ha già compiuto 50 anni al momento dell’entrata in vigore di detta modifica può rimanere
+assoggettate a detta assicurazione durante sei anni consecutivi al massimo a decorrere dall’entrata in vigore della modifica del 14 dicembre 2001435. Chi ha già compiuto 50 anni al momento dell’entrata in vigore di detta modifica può rimanere
 assicurato fino all’età legale di pensionamento.
 2 Le prestazioni assistenziali attualmente versate ai cittadini svizzeri che vivono in
 
@@ -4821,22 +4834,25 @@ Islanda, nel Liechtenstein o in Norvegia continueranno ad esserlo anche dopo l�
 ricevevano fino a quel momento, fintanto che adempieranno le condizioni in materia
 di redditi.
 
-428
-429
+Disposizione finale della modifica del 19 dicembre 2003436
+
 430
 431
 432
 433
 434
+435
+436
 
-Abrogato dal n. I 12 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto
-dal 1° gen. 2005 (RU 2004 1633; FF 2003 4857).
 RU 2000 2677; FF 1999 4303
 In vigore dal 1° apr. 2001.
 In vigore dal 1° apr. 2001.
 RU 2002 685; FF 2001 4435
 RS 0.632.31
 In vigore dal 1° giu. 2002.
+RU 2004 1633. Abrogate dal n. II 39 della LF del 20 mar. 2008 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437;
+FF 2007 5575).
 
 71
 
@@ -4844,10 +4860,9 @@ In vigore dal 1° giu. 2002.
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Disposizione finale della modifica del 19 dicembre 2003435
-Disposizioni finali della modifica del 17 dicembre 2004436
+Disposizioni finali della modifica del 17 dicembre 2004437
 1 Le persone che vivono a Cipro, in Estonia, Lettonia, Lituania, Malta, Polonia,
-Repubblica ceca, Repubblica slovacca, Slovenia o Ungheria e sono assicurate facoltativamente all’entrata in vigore del Protocollo del 26 ottobre 2004437 relativo all’estensione dell’Accordo sulla libera circolazione ai nuovi Stati membri della Comunità europea, possono restarlo durante sei anni consecutivi al massimo a contare
+Repubblica ceca, Repubblica slovacca, Slovenia o Ungheria e sono assicurate facoltativamente all’entrata in vigore del Protocollo del 26 ottobre 2004438 relativo all’estensione dell’Accordo sulla libera circolazione ai nuovi Stati membri della Comunità europea, possono restarlo durante sei anni consecutivi al massimo a contare
 dall’entrata in vigore del Protocollo. Coloro che hanno già compiuto il 50° anno di
 età al momento dell’entrata in vigore della presente modifica possono restare assicurati fino all’età legale del pensionamento.
 2 Le prestazioni assistenziali attualmente corrisposte a cittadini svizzeri residenti a
@@ -4858,7 +4873,7 @@ misura anche dopo l’entrata in vigore del Protocollo del 26 ottobre 2004 relat
 all’estensione dell’Accordo sulla libera circolazione ai nuovi Stati membri della CE,
 finché adempiono le condizioni di reddito.
 
-Disposizioni finali della modifica del 23 giugno 2006438
+Disposizioni finali della modifica del 23 giugno 2006439
 1 A tutte le persone che al momento dell’entrata in vigore della presente modifica
 
 sono in possesso di numeri d’assicurato secondo il diritto anteriore è assegnato un
@@ -4870,45 +4885,42 @@ sente modifica può essere assegnato un numero d’assicurato secondo il diritto
 utilizzare il numero d’assicurato secondo il diritto anteriore per un periodo di cinque
 anni.
 
-Disposizione transitoria relativa alla modifica del 6 ottobre 2006439
+Disposizione transitoria relativa alla modifica del 6 ottobre 2006440
 1 Fino all’entrata in vigore di un disciplinamento cantonale relativo al finanziamento
 
 dell’assistenza e delle cure a domicilio, i Cantoni fissano il sussidio alle istituzioni
 private di utilità pubblica (Spitex) che ricevevano sussidi AVS conformemente
 all’articolo 101bis del diritto previgente, sulla base dei salari dell’anno precedente e
-435
-
-436
+dell’aliquota percentuale determinante per l’ammontare del contributo nell’anno
+civile prima dell’entrata in vigore della legge federale del 6 ottobre 2006441 che
+emana e modifica atti legislativi per la nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (NPC). Essi
 437
 438
 439
+440
+441
 
 72
 
-RU 2004 1633. Abrogate dal n. II 39 della LF del 20 mar. 2008 concernente
-l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437;
-FF 2007 5575).
 RU 2006 979; FF 2004 5203 5863
 RU 2006 995
 RU 2007 5259; FF 2006 471
 RU 2007 5779; FF 2005 5349
+RU 2007 5779
 
 Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 
-dell’aliquota percentuale determinante per l’ammontare del contributo nell’anno
-civile prima dell’entrata in vigore della legge federale del 6 ottobre 2006440 che
-emana e modifica atti legislativi per la nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni (NPC). Essi
 pagano inoltre 30 franchi per ogni giornata di permanenza nell’istituto diurno e un
 franco per ogni pasto consegnato.
-2 …441
+2 …442
 
-Disposizioni transitorie della modifica del 13 giugno 2008442
+Disposizioni transitorie della modifica del 13 giugno 2008443
 1 Le persone che vivono in Bulgaria o in Romania e sono assicurate facoltativamente
 
-all’entrata in vigore del Protocollo del 27 maggio 2008443 relativo all’estensione
+all’entrata in vigore del Protocollo del 27 maggio 2008444 relativo all’estensione
 dell’Accordo del 21 giugno 1999 sulla libera circolazione ai nuovi Stati membri
 della Comunità europea (Bulgaria e Romania), possono restarlo durante sei anni
 consecutivi al massimo a contare dall’entrata in vigore del Protocollo. Coloro che
@@ -4918,28 +4930,29 @@ hanno già compiuto il 50° anno di età al momento dell’entrata in vigore del
 Bulgaria o in Romania continueranno ad essere loro versate nella stessa misura
 anche dopo l’entrata in vigore del Protocollo del 27 maggio 2008 relativo all’estensione dell’Accordo sulla libera circolazione ai nuovi Stati membri della CE (Bulgaria e Romania), fintantoché adempiono le condizioni di reddito.
 
-Disposizione transitoria della modifica del 17 giugno 2011444
+Disposizione transitoria della modifica del 17 giugno 2011445
 Computo delle deduzioni ammissibili secondo il diritto fiscale
 L’articolo 9 capoverso 4 si applica a tutti i redditi provenienti da un’attività lucrativa
 indipendente comunicati dalle autorità fiscali dopo l’entrata in vigore della presente
 modifica.
 
-Disposizioni transitorie della modifica del 17 giugno 2016445
+Disposizioni transitorie della modifica del 17 giugno 2016446
 1 Le persone che risiedono in Croazia e sono assicurate facoltativamente, all’entrata
 
-in vigore del Protocollo del 4 marzo 2016446 all’Accordo del 21 giugno 1999447 tra
+in vigore del Protocollo del 4 marzo 2016447 all’Accordo del 21 giugno 1999448 tra
 la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati
-440
-441
-
+membri, dall’altra, sulla libera circolazione delle persone, relativo alla partecipazione, in qualità di parte contraente, della Repubblica di Croazia, a seguito della sua
+adesione all’Unione europea, possono restare assicurate durante sei anni consecutivi
+al massimo a contare dall’entrata in vigore di detto Protocollo. Chi ha già compiuto
 442
+
 443
 444
 445
 446
 447
+448
 
-RU 2007 5779
 Abrogato dal n. I 4 della LF del 22 giu. 2007 sulla nuova impostazione della perequazione
 finanziaria e ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal 1° gen.
 2008 (RU 2007 5953; FF 2007 607).
@@ -4956,9 +4969,6 @@ RS 0.142.112.681
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-membri, dall’altra, sulla libera circolazione delle persone, relativo alla partecipazione, in qualità di parte contraente, della Repubblica di Croazia, a seguito della sua
-adesione all’Unione europea, possono restare assicurate durante sei anni consecutivi
-al massimo a contare dall’entrata in vigore di detto Protocollo. Chi ha già compiuto
 50 anni al momento dell’entrata in vigore della presente modifica, può restare assicurato fino all’età legale di pensionamento.
 2 Le prestazioni assistenziali attualmente corrisposte a cittadini svizzeri residenti in
 
@@ -4972,9 +4982,9 @@ Assicurazione per la vecchiaia e per i superstiti. LF
 831.10
 Allegato
 
-Tariffa dei dazi sui tabacchi448
+Tariffa dei dazi sui tabacchi449
 
-448
+449
 
 Abrogata dall’art. 46 lett. a della LF del 21 mar. 1969 sull’imposizione del tabacco, con
 effetto dal 1° gen. 1970 (RU 1969 663; FF 1968 II 580).
