@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Ordinanza del 4 dicembre 2000 sulla medicina della procreazione (OMP)"
 short: "OMP"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20170101-it-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20170901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla medicina della procreazione
 810.112.2
 
 (OMP)
-del 4 dicembre 2000 (Stato 1° gennaio 2017)
+del 4 dicembre 2000 (Stato 1° settembre 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14 e 25 capoverso 3 della legge federale del 18 dicembre 19981
@@ -25,36 +25,47 @@ ordina:
 
 Capitolo 1: Autorizzazione
 Sezione 1: Oggetto
-Art. 1
-Necessita dell’autorizzazione di cui all’articolo 8 capoverso 1 della legge chi, a
-titolo indipendente o quale responsabile di un’équipe:
+Art. 12
+Necessita dell’autorizzazione di cui all’articolo 8 capoverso 1 della legge chi, quale
+titolare di un’autorizzazione cantonale all’esercizio della professione sotto la propria
+responsabilità professionale o quale responsabile di un’équipe:
 a.
 
 applica metodi di procreazione;
 
 b.
 
-prende in consegna gameti od oociti impregnati allo scopo di conservarli o
-procura spermatozoi donati, senza applicare egli stesso metodi di procreazione.
+prende in consegna gameti, oociti impregnati o embrioni in vitro allo scopo
+di conservarli o procura spermatozoi donati, senza applicare egli stesso metodi di procreazione.
 
 Sezione 2: Condizioni di autorizzazione
-Art. 2
+Art. 23
 
-Qualifiche richieste per applicare la procreazione
-con assistenza medica
+Qualifiche richieste per applicare la procreazione con assistenza
+medica
 
-1 Chi applica metodi di procreazione necessita del titolo federale di perfezionamento
+1 Chi applica metodi di procreazione necessita:
 
-in ginecologia e ostetricia con una formazione approfondita in endocrinologia ginecologica e medicina della riproduzione oppure deve disporre di un titolo estero di
-perfezionamento equivalente e riconosciuto. Inoltre, è necessaria l’autorizzazione
-cantonale per svolgere un’attività professionale indipendente.
-2 Se il richiedente intende limitare l’attività all’inseminazione mediante sperma di un
-donatore, è sufficiente che oltre all’autorizzazione cantonale per svolgere un’attività
-professionale indipendente disponga del titolo federale di perfezionamento in ginecologia e ostetricia o di un titolo estero di perfezionamento equivalente e riconosciuto.
+a.
+
+del titolo federale di perfezionamento in ginecologia e ostetricia con una
+formazione approfondita in endocrinologia ginecologica e medicina della riproduzione oppure deve disporre di un titolo estero di perfezionamento
+equivalente e riconosciuto; e
+
+b.
+
+dell’autorizzazione cantonale all’esercizio della professione sotto la propria
+responsabilità professionale.
 
 RU 2000 3068
 1
 RS 810.11
+2
+Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017
+(RU 2017 3651).
+3
+Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017
+(RU 2017 3651).
 
 1
 
@@ -62,36 +73,84 @@ RS 810.11
 
 Medicina e dignità umana
 
-3 Sino all’entrata in vigore della revisione della legge federale del 19 dicembre
+2 Chi limita l’attività all’inseminazione mediante sperma di un donatore necessita:
 
-18772 sul libero esercizio delle arti salutari nella Confederazione Svizzera, i relativi
-titoli di perfezionamento FMH sono considerati equivalenti ai titoli federali di perfezionamento secondo i capoversi 1 e 2.
-Art. 3
+a
+
+del titolo federale di perfezionamento in ginecologia e ostetricia o di un titolo estero di perfezionamento equivalente e riconosciuto; e
+
+b.
+
+dell’autorizzazione cantonale all’esercizio della professione sotto la propria
+responsabilità professionale.
+
+Art. 34
 
 Qualifiche richieste per la conservazione e la mediazione di gameti
 
-1 Chi prende in consegna gameti od oociti impregnati allo scopo di conservarli o
+Chi prende in consegna gameti, oociti impregnati o embrioni in vitro allo scopo di
+conservarli o procura spermatozoi donati, senza applicare egli stesso metodi di
+procreazione, necessita:
+a.
 
-procura spermatozoi donati, senza applicare egli stesso metodi di procreazione,
-abbisogna di un titolo federale di perfezionamento in medicina o di un titolo estero
-di perfezionamento riconosciuto. Inoltre, è necessaria l’autorizzazione cantonale per
-svolgere un’attività professionale indipendente
-2 Sino all’entrata in vigore della revisione della legge federale del 19 dicembre
+di un titolo federale di perfezionamento in medicina o di un titolo estero di
+perfezionamento riconosciuto; e
 
-18773 sul libero esercizio delle arti salutari nella Confederazione Svizzera, per
-l’esercizio della professione ai sensi del capoverso 1 è sufficiente il diploma federale
-di medico o un attestato scientifico equivalente.
-Art. 4
+b.
 
-Laboratori
+dell’autorizzazione cantonale all’esercizio della professione sotto la propria
+responsabilità professionale.
 
-1 I laboratori vanno posti sotto la direzione di un medico o di una persona provvista
+Art. 45
 
-di una formazione universitaria adeguata nel campo della veterinaria, odontoiatria,
-farmacia, chimica, fisica, biochimica, biologia o microbiologia.
-2 Il Dipartimento federale dell’interno può determinare le esigenze relative al perfe-
+Laboratorio di medicina della procreazione
 
-zionamento della persona che dirige il laboratorio.
+1 Chi applica metodi di procreazione necessita di un laboratorio di medicina della
+
+procreazione che adempie le seguenti condizioni:
+a.
+
+il laboratorio è posto sotto la direzione di una persona che:
+1. ha concluso una formazione universitaria secondo la legge del 23 giugno 20066 sulle professioni mediche o ha conseguito un master nel
+campo della biologia o della chimica presso una scuola universitaria accreditata conformemente alla legge federale del 30 settembre 20117 sulla promozione e sul coordinamento del settore universitario svizzero o
+presso una scuola universitaria estera riconosciuta o accreditata dallo
+Stato,
+2. ha conseguito un titolo di perfezionamento professionale ritenuto adeguato dall’autorità di vigilanza, e
+3. si tiene costantemente aggiornata sullo stato della scienza e della tecnica mediante un’adeguata formazione continua;
+
+b.
+
+esso impiega personale dotato delle competenze e qualifiche professionali
+necessarie;
+
+c.
+
+esso dispone di un sistema di gestione della qualità adatto ai metodi offerti e
+conforme alle disposizioni di cui all’allegato 2.
+
+2 Il Dipartimento federale dell’interno può aggiornare l’allegato 2 in base agli svi-
+
+luppi internazionali o ai progressi della tecnica. Riguardo agli aggiornamenti che
+4
+5
+6
+7
+
+2
+
+Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017
+(RU 2017 3651).
+Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017
+(RU 2017 3651).
+RS 811.11
+RS 414.20
+
+Medicina della procreazione. O
+
+810.112.2
+
+potrebbero tradursi in ostacoli tecnici al commercio, esso procede d’intesa con il
+Dipartimento federale dell’economia, della formazione e della ricerca.
 Art. 5
 
 Uso degli spermatozoi donati
@@ -120,27 +179,19 @@ dell’articolo 24 della legge e dell’articolo 17 della presente ordinanza.
 
 3 Qualsiasi modifica va annunciata all’autorità di vigilanza.
 
-2
-3
-
-2
-
-[CS 4 295; RU 2000 III 1 1891, 2002 I 3 701, 2006 2197 all. n. 88. RU 2007 4031
-art. 61]. Vedi oggi: L del 23 giu. 2006 sulle professioni mediche (RS 811.11).
-[CS 4 295; RU 2000 III 1 1891, 2002 I 3 701, 2006 2197 all. n. 88. RU 2007 4031
-art. 61]. Vedi oggi: L del 23 giu. 2006 sulle professioni mediche (RS 811.11).
-
-Medicina della procreazione. O
-
-Art. 6
-
-810.112.2
+Art. 68
 
 Consulenza e cure
 
-Alla domanda d’autorizzazione per l’applicazione di metodi di procreazione vanno
-acclusi il piano di consulenza e di cure socio-psicologiche di cui all’articolo 9 capoverso 2 lettera c della legge e il piano di consulenza genetica di cui all’articolo 9
-capoverso 3 della legge.
+1 Alla domanda d’autorizzazione per l’applicazione di metodi di procreazione va
+
+accluso il piano di consulenza e di cure socio-psicologiche di cui all’articolo 9
+capoverso 2 lettera c della legge.
+2 Per l’applicazione di metodi di procreazione che prevedono l’esame del patrimonio
+
+genetico di gameti o embrioni in vitro o la selezione di spermatozoi donati e intesi a
+evitare la trasmissione di una malattia grave, va accluso anche il piano di consulenza
+genetica di cui all’articolo 6a della legge.
 Art. 7
 
 Informazioni sui collaboratori scientifici
@@ -161,6 +212,18 @@ Competenza
 
 bile della sanità pubblica nel Cantone in cui è esercitata l’attività di cui all’articolo 8
 capoverso 1 della legge.
+
+8
+
+Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017
+(RU 2017 3651).
+
+3
+
+810.112.2
+
+Medicina e dignità umana
+
 2I
 
 Cantoni possono designare un’altra autorità che disponga della competenza
@@ -173,57 +236,25 @@ Autorizzazione
 
 metodi determinati.
 2 L’autorizzazione può essere limitata nel tempo nonché vincolata a oneri e condizioni.
-3 Se l’autorità di vigilanza non ne limita la durata e il diritto cantonale relativo
+3 ...9
 
-all’esercizio di un’attività professionale indipendente non fissa un limite d’età inferiore, l’autorizzazione è valida sino al raggiungimento del 70° anno d’età da parte
-del richiedente. Su richiesta, essa può essere prolungata per una durata determinata,
-purché sussistano le condizioni per il rilascio.
-Art. 10
+Art. 1010
 
 Vigilanza
 
 1 Entro un anno dal rilascio dell’autorizzazione, l’autorità di vigilanza fa effettuare
 
-da un perito un’ispezione senza preavviso. In seguito, l’ispezione senza preavviso ha
-luogo ogni qualvolta ve ne sia la necessità, ma almeno una volta ogni due anni.
+un’ispezione da un perito. In seguito, l’ispezione ha luogo ogni qualvolta ve ne sia la
+necessità, ma almeno una volta ogni tre anni.
 2 L’autorità di vigilanza può far capo a un perito indipendente.
-3 Alle persone incaricate dell’ispezione va garantito in qualsiasi momento l’accesso
-ai locali e alle installazioni destinati all’esercizio della professione.
+3 Se il laboratorio è accreditato ai sensi dell’ordinanza del 17 giugno 199611 sull’ac-
 
-3
+creditamento e sulla designazione, l’autorità di vigilanza può rinunciare, totalmente
+o in parte, alla verifica del sistema di gestione della qualità.
+4 Il Servizio di accreditamento svizzero notifica all’autorità di vigilanza, entro un
 
-810.112.2
-Art. 11
-
-Medicina e dignità umana
-
-Revoca
-
-L’autorità di vigilanza revoca l’autorizzazione se, posteriormente al suo rilascio,
-risulta che le condizioni di quest’ultimo non erano adempiute.
-Art. 12
-
-Ritiro
-
-1 L’autorità di vigilanza ritira l’autorizzazione se le condizioni del suo rilascio non
-
-sono più soddisfatte.
-2 Sono in particolare considerati motivi di ritiro:
-
-a.
-
-la violazione grave o ripetuta, nonostante una diffida, dei doveri professionali;
-
-b.
-
-la violazione grave o ripetuta, nonostante una diffida, della legge o della presente ordinanza;
-
-c.
-
-il mancato rispetto di oneri o condizioni vincolati all’autorizzazione.
-
-3 Il ritiro può colpire l’intera autorizzazione o una parte di essa.
-
+termine ragionevole, gli accreditamenti rilasciati o rinnovati nonché eventuali sospensioni o ritiri.
+Art. 11 e 1212
 Art. 13
 
 Estinzione
@@ -238,35 +269,50 @@ Rapporto sull’operato
 al più tardi entro il 1° maggio dell’anno successivo, il rapporto di cui all’articolo 11
 della legge.
 2 Al più tardi entro il 1° luglio dell’anno in questione, l’autorità di vigilanza trasmette i dati in forma anonima all’Ufficio federale di statistica, perché li valuti e li pubblichi. I dati non devono permettere di identificare i centri di medicina della riproduzione.
+
+9
+10
+11
+12
+
+4
+
+Abrogato dal n. I dell’O del 21 giu. 2017, con effetto dal 1° set. 2017 (RU 2017 3651).
+Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017
+(RU 2017 3651).
+RS 946.512
+Abrogati dal n. I dell’O del 21 giu. 2017, con effetto dal 1° set. 2017 (RU 2017 3651).
+
+Medicina della procreazione. O
+
+810.112.2
+
 3 Al fine di garantire l’uniformità della registrazione dei dati, l’Ufficio federale di
 statistica mette a disposizione delle autorità di vigilanza un modulo. Quest’ultimo
 può essere utilizzato anche per il rapporto annuo secondo il capoverso 1.
 
+Art. 14a13
+
+Valutazione
+
+Su richiesta, l’autorità di vigilanza trasmette all’Ufficio federale della sanità pubblica i dati necessari alla valutazione di cui all’articolo 14a capoverso 2 lettera c della
+legge, nonché i dati di contatto dei titolari di un’autorizzazione di cui all’articolo 8
+capoverso 1 della legge.
+
 Capitolo 2: Dati genetici
 Sezione 1: Registro dei donatori di sperma
-Art. 154
+Art. 1514
 
 Autorità competente
 
 1 L’Ufficio federale dello stato civile (Ufficio) tiene un registro (registro dei donatori
 
 di sperma) nel quale conserva i dati di cui all’articolo 24 della legge.
-4
-
-4
-
-Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6097).
-
-Medicina della procreazione. O
-
-810.112.2
-
 2 In un regolamento per il trattamento, l’Ufficio disciplina l’istituzione e la tenuta
 
 del registro dei donatori di sperma, definendo in particolare la struttura, le procedure
 e le persone autorizzate ad accedere al registro.
-Art. 15a5
+Art. 15a15
 
 Tenuta elettronica
 
@@ -288,12 +334,29 @@ c.
 
 la programmazione e il formato dei dati sono documentati.
 
-Art. 15b6
+Art. 15b16
 
 Struttura del registro dei donatori di sperma
 
 1 Il registro contiene un elenco dei donatori di sperma.
 2 A ogni dossier di dono di sperma sono allegate le informazioni seguenti:
+
+13
+14
+15
+16
+
+Introdotto dal n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6097).
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+
+5
+
+810.112.2
+
+Medicina e dignità umana
 
 a.
 
@@ -309,7 +372,7 @@ c.
 se del caso, gli altri dati da conservare su richiesta del donatore di sperma
 (art. 17).
 
-Art. 167
+Art. 1617
 
 Trasmissione di dati all’Ufficio
 
@@ -324,30 +387,12 @@ stabilita dal capoverso 1.
 
 a.
 
-5
-6
-7
-
 in merito al donatore:
 1. cognome e nome, data e luogo di nascita, domicilio, luogo d’origine o
 nazionalità, professione e formazione,
 2. data del dono di sperma,
-Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6097).
-
-5
-
-810.112.2
-
-Medicina e dignità umana
-
-3.
-4.
-
-risultati degli esami medici,
-informazioni relative all’aspetto fisico: corporatura, altezza, colore dei
+3. risultati degli esami medici,
+4. informazioni relative all’aspetto fisico: corporatura, altezza, colore dei
 capelli, colore degli occhi, colore della pelle, segni particolari;
 
 b.
@@ -368,7 +413,7 @@ d.
 in merito al medico che ha conservato o ha procurato lo sperma, se non si
 tratta del medico curante: nome e indirizzo.
 
-Art. 16a8
+Art. 16a18
 
 Trasmissione per via cartacea
 
@@ -378,46 +423,41 @@ stampatello e firmato.
 2 Se il modulo è illeggibile, incompleto, non è firmato oppure presenta altre irregola-
 
 rità, l’Ufficio può rispedirlo al medico con l’avviso che, in caso di mancato rimedio
+
+17
+18
+
+6
+
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6097).
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+
+Medicina della procreazione. O
+
+810.112.2
+
 alle irregolarità constatate, viola l’obbligo di trasmissione dei dati previsto dall’articolo 25 della legge.
 3 I dati di cui all’articolo 24 della legge e all’articolo 17 della presente ordinanza
 
 vanno trasmessi all’Ufficio mediante lettera raccomandata o per il tramite di un
 corriere privato.
-Art. 16b9
+Art. 16b19
 
 Trasmissione per via elettronica
 
 1 L’Ufficio può chiedere ai medici che intendono trasmettere i dati per via elettro-
 
 nica di registrarsi su una piattaforma riconosciuta per la trasmissione sicura ai sensi
-dell’articolo 2 dell’ordinanza del 18 giugno 201010 sulla comunicazione per via
+dell’articolo 2 dell’ordinanza del 18 giugno 201020 sulla comunicazione per via
 elettronica nell’ambito di procedimenti civili e penali nonché di procedure d’esecuzione e fallimento.
 2 I medici utilizzano il modulo messo a disposizione dall’Ufficio sul suo sito Internet, sulla piattaforma per la trasmissione sicura oppure per invio postale.
 3 Il modulo deve essere munito di una firma elettronica qualificata ai sensi dell’arti-
 
-colo 2 lettera e della legge del 18 marzo 201611 sulla firma elettronica.12
+colo 2 lettera e della legge del 18 marzo 201621 sulla firma elettronica.22
 4 La firma elettronica qualificata non è richiesta se l’identificazione del mittente e
 
 l’integrità della trasmissione sono adeguatamente garantite per altri mezzi.
-8
-9
-10
-11
-12
-
-6
-
-Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-RS 272.1
-RS 943.03
-Nuovo testo giusta il n. II 8 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in
-vigore dal 1° gen. 2017 (RU 2016 4667).
-
-Medicina della procreazione. O
-
-810.112.2
-
 5 I risultati degli esami medici sono trasmessi all’Ufficio in formato PDF/A.
 6 I medici inviano all’Ufficio, per lettera raccomandata o per il tramite di un corriere
 privato, i documenti che non sono stati trasmessi per via elettronica.
@@ -445,7 +485,23 @@ Aggiornamento dei dati
 
 Su richiesta della coppia interessata, si aggiornano i dati figuranti nel registro dei
 donatori di sperma. La coppia fornisce le indicazioni relative.
-Art. 1913
+19
+20
+21
+22
+
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+RS 272.1
+RS 943.03
+Nuovo testo giusta il n. II 8 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in
+vigore dal 1° gen. 2017 (RU 2016 4667).
+
+7
+
+810.112.2
+Art. 1923
+
+Medicina e dignità umana
 
 Sicurezza nella conservazione dei dati
 
@@ -455,7 +511,7 @@ di cui all’articolo 15b capoverso 2 siano conservati in modo sicuro secondo i 
 2 Provvede in particolare a proteggere i dati dal fuoco, dall’acqua, dal furto e dal
 
 trattamento abusivo.
-Art. 19a14
+Art. 19a24
 
 Supporti elettronici
 
@@ -466,26 +522,11 @@ Dopo la digitalizzazione, il supporto cartaceo è distrutto.
 
 accordo scritto, s’impegna a digitalizzare tutti i dati e a garantirne la confidenzialità
 e la sicurezza. Si applica per analogia l’articolo 10a della legge federale del
-19 giugno 199215 sulla protezione dei dati.
+19 giugno 199225 sulla protezione dei dati.
 3 Su richiesta, l’Ufficio conferma che i documenti digitalizzati corrispondono agli
 
 originali cartacei.
-
-13
-14
-15
-
-Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6097).
-Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-RS 235.1
-
-7
-
-810.112.2
-Art. 2016
-
-Medicina e dignità umana
+Art. 2026
 
 Archiviazione e distruzione dei dati
 
@@ -511,7 +552,26 @@ ticolo 27 capoverso 1 o 2 della legge.
 
 può invitarlo a designare un rappresentante. Se non lo fa entro il termine assegnato,
 l’Ufficio ne designa uno.
+
+23
+24
+25
+26
+
+8
+
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6097).
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+RS 235.1
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6097).
+
+Medicina della procreazione. O
+
 Art. 22
+
+810.112.2
 
 Informazione del donatore di sperma
 
@@ -538,19 +598,7 @@ in psicologia sociale.
 2 In via eccezionale, l’informazione può essere fornita secondo altre modalità, in
 
 particolare nel caso in cui il figlio, per motivi di salute, sia impossibilitato a presentarsi presso l’Ufficio.
-
-16
-
-8
-
-Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6097).
-
-Medicina della procreazione. O
-
 Art. 24
-
-810.112.2
 
 Reiezione della domanda
 
@@ -574,36 +622,11 @@ Art. 26
 Emolumenti
 
 Gli emolumenti e i disborsi della procedura di rilascio delle informazioni sono retti
-dall’ordinanza del 27 ottobre 199917 sugli emolumenti in materia di stato civile.
+dall’ordinanza del 27 ottobre 199927 sugli emolumenti in materia di stato civile.
 
-Capitolo 3: Disposizioni finali
-Art. 27
-
-Modifica del diritto vigente
-
-…18
-Art. 28
-
-Disposizione transitoria
-
-1 Chi già esercita l’attività di cui all’articolo 8 capoverso 1 della legge deve inoltrare
-
-la domanda d’autorizzazione entro il 31 marzo 2001 e può proseguire l’attività fino
-al momento della decisione da parte dell’autorità di vigilanza.
-2 Entro il 1° luglio 2001, il richiedente deve ottenere il titolo di perfezionamento di
-
-cui all’articolo 2 capoverso 1 della presente ordinanza.
-Art. 29
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2001.
-
-17
-18
+27
 
 RS 172.042.110
-Le mod. possono essere consultate alla RU 2000 3068.
 
 9
 
@@ -611,10 +634,76 @@ Le mod. possono essere consultate alla RU 2000 3068.
 
 Medicina e dignità umana
 
-Allegato19
+Capitolo 3: Disposizioni finali
+Art. 27
 
-19
+Modifica del diritto vigente
+
+…28
+Art. 2829
+
+Disposizioni transitorie della modifica del 21 giugno 2017
+
+1 I titolari di un’autorizzazione di cui all’articolo 8 capoverso 1 lettera a della legge,
+
+i quali al momento dell’entrata in vigore della modifica del 21 giugno 2017 applicavano già metodi di procreazione e intendono continuare a esercitare tale attività,
+devono presentare all’autorità di vigilanza, entro tre anni, una richiesta in tal senso
+in cui dimostrano che i requisiti di cui all’articolo 4 capoverso 1 sono soddisfatti.
+Possono continuare a esercitare la loro attività fino a quando la decisione
+dell’autorità competente non sarà cresciuta in giudicato.
+2 I titolari di un’autorizzazione di cui all’articolo 8 capoverso 1 lettera a della legge,
+i quali al momento dell’entrata in vigore della modifica del 21 giugno 2017 applicavano già metodi di procreazione implicanti esami del patrimonio genetico di gameti
+e intendono continuare a esercitare tale attività, devono presentare all’autorità di
+vigilanza, entro tre anni, una richiesta in tal senso in cui dimostrano che i requisiti di
+cui all’articolo 9 capoverso 3 della legge e agli articoli 4 capoverso 1 e 6 capoverso 2 sono soddisfatti. Possono continuare a esercitare la loro attività fino a quando la
+decisione dell’autorità competente non sarà cresciuta in giudicato.
+
+Art. 29
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2001.
+
+28
+29
 
 10
 
-Abrogato dal n. II dell’O del 31 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 6097).
+Le mod. possono essere consultate alla RU 2000 3068.
+Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017
+(RU 2017 3651).
+
+Medicina della procreazione. O
+
+810.112.2
+Allegato 130
+
+30
+
+Originario all. Abrogato dal n. II dell’O del 31 ott. 2012, con effetto dal 1° gen. 2013
+(RU 2012 6097).
+
+11
+
+810.112.2
+
+Medicina e dignità umana
+
+Allegato 231
+(art. 4 cpv. 1 lett. c)
+
+Sistema di gestione della qualità
+Norma europea ISO/IEC 17025:2005 (Requisiti generali per la competenza dei
+laboratori di prova e di taratura) o ISO 15189:2012 (Laboratori medici – Requisiti
+riguardanti la qualità e la competenza)32
+
+31
+32
+
+12
+
+Introdotto dal n. II dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
+Le norme ISO sono consultabili presso l’Ufficio federale della sanità pubblica,
+Schwarzenburgstrasse 157, 3003 Berna, o possono essere ottenute presso il Centro
+d’informazione svizzera sulle regole tecniche (switec), Bürglistrasse 29, 8400 Winterthur,
+www.snv.ch.
