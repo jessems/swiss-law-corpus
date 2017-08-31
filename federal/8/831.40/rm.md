@@ -4,8 +4,8 @@ sr: "831.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)"
 lang: "rm"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20170101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20170101-rm-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20170901/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20170901-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Lescha federala
 davart la prevenziun professiunala per vegls,
 survivents ed invaliditad
 (LPP)
-dals 25 da zercladur 1982 (versiun dal 1. da schaner 2017)
+dals 25 da zercladur 1982 (versiun dal 1. da settember 2017)
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin l’artitgel 34quater da la Constituziun federala1
@@ -53,7 +53,7 @@ AS 1983 797
 [BS 1 3; AS 1973 429]. A las disp. numnadas correspundan oz ils art. 111–113 e 196
 cifras 10 ed 11 da la Cst. dals 18 d’avr. 1999 (SR 101).
 2
-Versiun tenor la cifra I da la LF dals 23 da zercl. 2000, en vigur dapi il 1. da schan. 2001
+Versiun tenor la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001
 (AS 2000 2689; BBl 2000 255).
 3
 BBl 1976 I 149
@@ -183,7 +183,7 @@ cember 194614 davart l’assicuranza per vegls e survivents (LAVS). Il Cussegl f
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 SR 831.42
-Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns da
+Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da
 prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012
 (AS 2011 3385; BBl 2008 8411).
 Summa tenor l’art. 5 da l’O dals 18 d’avr. 1984 davart la prevenziun professiunala per
@@ -268,9 +268,9 @@ Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), 
 SR 220
 Versiun tenor la cifra 2 da l’agiunta da la LF dals 3 d’oct. 2003, en vigur dapi il
 1. da fan. 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-Versiun tenor l’art. 117a da la LF dals 25 da zercl. 1982 davart l’assicuranza cunter
+Versiun tenor l’art. 117a da la LF dals 25 da zer. 1982 davart l’assicuranza cunter
 la dischoccupaziun, en vigur dapi il 1. da fan. 1997 (AS 1982 2184; BBl 1980 III 489).
-Versiun tenor la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi
+Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi
 il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
@@ -325,7 +325,7 @@ da s’affiliar entaifer 2 mais ad ina instituziun da prevenziun registrada.31
 31
 
 Versiun tenor la cifra 3 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra circulaziun, en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
-Versiun da la frasa tenor l’art. 117a da la LF dals 25 da zercl. 1982 davart l’assicuranza
+Versiun da la frasa tenor l’art. 117a da la LF dals 25 da zer. 1982 davart l’assicuranza
 cunter la dischoccupaziun, en vigur dapi il 1. da fan. 1997 (AS 1982 2184;
 BBl 1980 III 489).
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
@@ -480,19 +480,19 @@ dals 18 d’avr. 1984 davart la prevenziun professiunala per vegls, survivents e
 en la versiun da la midada dals 18 d’avust 2004; AS 2004 4279 4653).
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
-Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
-Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 SR 831.42
-Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 Vesair er las disposiziuns transitoricas da la midada dals 17 da dec. 2010 a la fin da quest
 text.
-Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 
@@ -577,7 +577,7 @@ da la midada dals 3 d’oct. 2003 a la fin da quest decret.
 Dapi il 1. da schan. 2005 per dunnas: onn da vegliadetgna 55–64 (art. 62a al. 2 lit. b
 da l’O dals 18 d’avr. 1984 davart la prevenziun professiunala per vegls, survivents ed invaliditad en la versiun da la midada dals 18 d’avust 2004; AS 2004 4279 4653).
 SR 210
-Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
@@ -649,7 +649,7 @@ mort u che sto procurar per il mantegniment d’in u da plirs uffants cuminaivel
 
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
-Integrà tras la cifra 29 da l’agiunta da la Lescha da partenadi dals 18 da zercl. 2004, en
+Integrà tras la cifra 29 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en
 vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
@@ -723,10 +723,10 @@ Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), 
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637). Vesair er las disposiziuns transitoricas
 da la midada dals 3 d’oct. 2003 a la fin da quest decret.
 SR 210
-Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
-Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
@@ -879,11 +879,11 @@ Dapi il 1. da schan. 2005: vegliadetgna da renta 64 per dunnas (art. 62a al. 2 l
 dals 18 d’avr. 1984 davart la prevenziun professiunala per vegls, survivents ed invaliditad
 en la versiun da la midada dals 18 d’avust 2004; AS 2004 4279 4653).
 SR 210
-Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 SR 210
-Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 
@@ -945,7 +945,7 @@ Versiun tenor la cifra 6 da l’agiunta da la LF dals 18 da mars 2011 (6. revisi
 emprim pachet da mesiras), en vigur dapi il 1. da schan. 2012 (AS 2011 5659; BBl 2010
 1817). Vesair er la disposiziun finala da la midada dals 18 da mars 2011 a la fin da quest
 text.
-Versiun tenor la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi
+Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi
 il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
@@ -1067,13 +1067,13 @@ questas retratgas anticipadas respectivamain questas impegnaziuns. Il Cussegl fe
 88
 89
 
-Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 SR 210
 SR 272
 SR 831.42
-Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 
@@ -1158,7 +1158,7 @@ b.
 
 suenter l’entrada d’in auter cas da prevenziun;
 
-Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 
@@ -1231,8 +1231,8 @@ consequenzas per lur prestaziuns da prevenziun, davart la pussaivladad da
 far in’assicuranza supplementara per las ristgas mort u invaliditad e davart
 las consequenzas fiscalas.
 
-Integrà tras la cifra I da la LF dals 18 da zercl. 2004, en vigur dapi il 1. da schan. 2005
-(AS 2004 4635; BBl 2003 6399).
+Integrà tras la cifra I da la LF dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2005 (AS
+2004 4635; BBl 2003 6399).
 Oriundamain: art. 30f.
 
 17
@@ -1290,7 +1290,7 @@ mo, sch’il patrun dat ses consentiment.
 
 18
 
-Abolì tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Abolì tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 Integrà tras la cifra I da la LF dals 11 da dec. 2009 (mesiras per facilitar a lavurants pli
 vegls da sa participar al martgà da lavur), en vigur dapi il 1. da schan. 2011 (AS 2010
@@ -1357,7 +1357,7 @@ Integrà tras la cifra 10 da l’agiunta da la LF dals 6 d’oct. 2000 davart la
 dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 99
-Versiun tenor la cifra 2 da l’agiunta da la LF dals 25 da settember 2015 (assicuranza
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 25 da sett. 2015 (assicuranza
 d’accidents e prevenziun d’accidents), en vigur dapi il 1. da schan. 2017 (AS 2016 4375;
 BBl 2008 5395, 2014 7911).
 100 SR 830.1
@@ -1419,12 +1419,12 @@ questa surannaziun.
 
 102
 
-Integrà tras la cifra 2 da l’agiunta da la LF dals 25 da settember 2015 (assicuranza
-d’accidents e prevenziun d’accidents), en vigur dapi il 1. da schan. 2017 (AS 2016 4375;
-BBl 2008 5395, 2014 7911).
-103 Integrà tras la cifra 2 da l’agiunta da la LF dals 25 da settember 2015 (assicuranza
-d’accidents e prevenziun d’accidents), en vigur dapi il 1. da schan. 2017 (AS 2016 4375;
-BBl 2008 5395, 2014 7911).
+Integrà tras la cifra 2 da l’agiunta da la LF dals 25 da sett. 2015 (assicuranza d’accidents e
+prevenziun d’accidents), en vigur dapi il 1. da schan. 2017 (AS 2016 4375; BBl 2008
+5395, 2014 7911).
+103 Integrà tras la cifra 2 da l’agiunta da la LF dals 25 da sett. 2015 (assicuranza d’accidents e
+prevenziun d’accidents), en vigur dapi il 1. da schan. 2017 (AS 2016 4375; BBl 2008
+5395, 2014 7911).
 104 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 105 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
@@ -1494,13 +1494,13 @@ las persunas che han il dretg sin prestaziuns stoppian observar in tschert termi
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637). Vesair er las disposiziuns transitoricas
 da la midada dals 3 d’oct. 2003 a la fin da quest decret.
-Integrà tras la cifra I da la LF dals 18 da zercl. 2004, en vigur dapi il 1. da schan. 2005
-(AS 2004 4635; BBl 2003 6399).
+Integrà tras la cifra I da la LF dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2005 (AS
+2004 4635; BBl 2003 6399).
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 L’art. 13a era previs en la 11. revisiun da la AVS dals 3 d’oct. 2003, ch’è vegnida
 refusada en la votaziun dal pievel dals 16 da matg 2004 (vesair BBl 2004 3943).
-Abolì tras la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Abolì tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 
@@ -1564,7 +1564,7 @@ autras pretensiuns suenter 10 onns. Ils artitgels 129–142 dal Dretg d’obliga
 
 22
 
-Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 Versiun da la segunda frasa tenor la cifra I da la LF dals 17 da dec. 1993 davart la promoziun da la proprietad d’abitaziuns cun meds da la prevenziun professiunala, en vigur dapi
@@ -1757,20 +1757,20 @@ lur incumbensas legalas.125
 124
 125
 
-Versiun tenor l’art. 117a da la LF dals 25 da zercl. 1982 davart l’assicuranza cunter
+Versiun tenor l’art. 117a da la LF dals 25 da zer. 1982 davart l’assicuranza cunter
 la dischoccupaziun, en vigur dapi il 1. da fan. 1997 (AS 1982 2184; BBl 1980 III 489).
-Versiun tenor la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi
+Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi
 il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-Versiun tenor la cifra 9 da l’agiunta da la LF dals 23 da zercl. 2006 (nov numer da
-l’AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
-Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns da
+Versiun tenor la cifra 9 da l’agiunta da la LF dals 23 da zer. 2006 (nov numer da l’AVS),
+en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
+Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da
 prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2014
 (AS 2011 3385; BBl 2008 8411).
 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 SR 831.10
-Integrà tras la cifra 9 da l’agiunta da la LF dals 23 da zercl. 2006 (nov numer da l’AVS),
-en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
+Integrà tras la cifra 9 da l’agiunta da la LF dals 23 da zer. 2006 (nov numer da l’AVS), en
+vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
 
 25
 
@@ -1833,7 +1833,7 @@ Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), 
 12–14, 16 (cun excepziun da l’art. 66 al. 4), 17, 19–23 e 26 en vigur dapi il 1. d’avr. 2004,
 al. 1 e 2 cifras 3–6, 10, 11, 15, 16 (art. 66 al. 4) e 18 en vigur dapi il 1. da schan. 2005, al.
 2 cifra 1, 24 e 25 en vigur dapi il 1. da schan. 2006 (AS 2004 1677; BBl 2000 2637).
-Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns da
+Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da
 prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012
 (AS 2011 3385; BBl 2008 8411).
 Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (mesiras per facilitar a lavurants pli
@@ -1841,14 +1841,14 @@ vegls da sa participar al martgà da lavur), en vigur dapi il 1. da schan. 2011
 (AS 2010 4427; BBl 2007 5669).
 La cifra 2 è obsoleta, cunquai che la 11. revisiun da la AVS dals 3 d’oct. 2003 (BBl 2004
 3943) ha fatg naufragi.
-Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 Oriundamain cifra 3a. Integrà tras la cifra 6 da l’agiunta da la LF dals 18 da mars 2011
 (6. revisiun da la AI, emprim pachet da mesiras; AS 2011 5659; BBl 2010 1817).
-Versiun tenor la cifra I da la LF dals 18 da zercl. 2004, en vigur dapi il 1. da schan. 2005
+Versiun tenor la cifra I da la LF dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2005
 (AS 2004 4635; BBl 2003 6399).
-Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 
@@ -1891,20 +1891,20 @@ d’assicuranza (art. 68 al. 3 e 4);
 140
 141
 
-Integrà tras la cifra 9 da l’agiunta da la LF dals 23 da zercl. 2006 (nov numer da l’AVS),
-en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
-Versiun tenor la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi
+Integrà tras la cifra 9 da l’agiunta da la LF dals 23 da zer. 2006 (nov numer da l’AVS), en
+vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
+Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi
 il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-Versiun tenor la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi
+Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi
 il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-Versiun tenor la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi
+Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi
 il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 Versiun tenor la cifra I da la LF dals 20 da dec. 2006 (midada da l’instituziun da prevenziun), en vigur dapi il 1. da matg 2007 (AS 2007 1803; BBl 2005 5941 5953).
-Versiun tenor la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi
+Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi
 il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-Abolì tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Abolì tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns da
+Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da
 prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012
 (AS 2011 3385; BBl 2008 8411).
 
@@ -1984,11 +1984,11 @@ d.
 
 la procedura en cas da paritad da las vuschs.
 
-Integrà tras la cifra 9 da l’agiunta da la LF dals 23 da zercl. 2006 (nov numer da l’AVS),
-en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
-143 Integrà tras la cifra 9 da l’agiunta da la LF dals 23 da zercl. 2006 (nov numer da l’AVS),
-en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
-144 Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns da
+Integrà tras la cifra 9 da l’agiunta da la LF dals 23 da zer. 2006 (nov numer da l’AVS), en
+vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
+143 Integrà tras la cifra 9 da l’agiunta da la LF dals 23 da zer. 2006 (nov numer da l’AVS), en
+vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
+144 Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da
 prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2015
 (AS 2011 3385, 2013 2253; BBl 2008 8411).
 145 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
@@ -2063,13 +2063,13 @@ determinar il circul da persunas assicuradas e garantir l’infurmaziun;
 
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. d’avr. 2004 (AS 2004 1677; BBl 2000 2637).
-147 Abolì tras la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns
+147 Abolì tras la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns
 da prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2015
 (AS 2011 3385, 2013 2253; BBl 2008 8411).
 148 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP; AS 2004 1677;
-BBl 2000 2637). Abolì tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala),
+BBl 2000 2637). Abolì tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala),
 en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-149 Integrà tras la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns da
+149 Integrà tras la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da
 prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012, cun
 excepziun da l’al. 6, en vigur dapi il 1. da schan. 2015 (AS 2011 3385, 2013 2253;
 BBl 2008 8411).
@@ -2143,7 +2143,7 @@ lur relaziuns persunalas e professiunalas.
 30
 
 SR 220
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. d’avust 2011 (AS 2011 3393; BBl 2007 5669).
 
 Prevenziun professiunala per vegls, survivents ed invaliditad. LF
@@ -2201,16 +2201,16 @@ expert per la prevenziun professiunala.
 156
 157
 
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. d’avust 2011 (AS 2011 3393; BBl 2007 5669).
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
-Versiun tenor la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi
+Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi
 il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 SR 220
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 
 31
@@ -2276,10 +2276,10 @@ mauns da l’organ suprem da l’instituziun da prevenziun.
 
 158
 
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 159 SR 221.302
-160 Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+160 Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. d’avust 2011 (AS 2011 3393; BBl 2007 5669).
 
 32
@@ -2355,15 +2355,15 @@ a.
 
 l’admissibladad da fatschentas che persunas, ch’èn incumbensadas cun
 l’administraziun da la facultad, pon manar sin agen quint;
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 Rectifitgà da la CdR da l’Ass. fed. (art. 58 al. 1 LParl; SR 171.10).
-Abolì tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Abolì tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP; AS 2004 1677;
-BBl 2000 2637). Versiun tenor la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il 1. d’avust 2011 (AS 2011 3393; BBl 2007 5669).
+BBl 2000 2637). Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il 1. d’avust 2011 (AS 2011 3393; BBl 2007 5669).
 
 33
 
@@ -2447,7 +2447,7 @@ Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), 
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 168 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
-169 Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns da
+169 Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da
 prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012 (AS 2011
 3385; BBl 2008 8411).
 
@@ -2641,10 +2641,10 @@ plirs investiders.
 appartegnan ad ina gruppa d’investiziun excorporads a favur da lur investiders. Il
 175
 
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 176 SR 210
-177 Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+177 Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 
@@ -2799,7 +2799,7 @@ sco er 4 alinea 2 LFLP e che na pon betg vegnir adossads al chaschunader;
 180
 
 SR 172.021
-Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. da schan. 1997
+Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. da schan. 1997
 (AS 1996 3067; BBl 1996 I 564 580). Vesair er las disposiziuns transitoricas da questa
 midada a la fin dal text.
 181 Versiun tenor la cifra II 1 da la LF dals 18 da dec. 1998, en vigur dapi il 1. da matg 1999
@@ -2856,12 +2856,12 @@ Integrà tras la cifra II 1 da la LF dals 18 da dec. 1998, en vigur dapi il 1. d
 Integrà tras la cifra I 7 da la LF dals 8 d’oct. 1999 davart la Cunvegna tranter la Confederaziun svizra e la Communitad europeica cun ses stadis commembers davart la libra
 circulaziun da persunas (AS 2002 701; BBl 1999 6128). Versiun tenor la cifra I 6 da la
 LF dals 14 da dec. 2001 concernent las disposiziuns davart la libra circulaziun da persunas en la Cunvegna per midar la Convenziun davart la fundaziun da la AECL, en vigur
-dapi il 1. da zercl. 2002 (AS 2002 685; BBl 2001 4963).
+dapi il 1. da zer. 2002 (AS 2002 685; BBl 2001 4963).
 Oz: Uniun europeica.
 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 SR 831.10
-Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns da
+Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da
 prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012 (AS 2011
 3385; BBl 2008 8411).
 
@@ -2917,12 +2917,12 @@ s’assicureschan facultativamain entaifer 1 onn suenter che la lescha è entrad
 
 190
 
-Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. da schan. 1997
-(AS 1996 3067; BBl 1996 I 564 580).
-191 Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns da
+Integrà tras la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. da schan. 1997 (AS
+1996 3067; BBl 1996 I 564 580).
+191 Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da
 prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012 (AS 2011
 3385; BBl 2008 8411).
-192 Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. da schan. 1997
+192 Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. da schan. 1997
 (AS 1996 3067; BBl 1996 I 564 580).
 193 SR 831.42
 
@@ -2994,16 +2994,16 @@ da la prevenziun professiunala suenter in divorzi.
 
 42
 
-Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. da fan. 1998
-(AS 1996 3067, 1998 1573; BBl 1996 I 564 580).
+Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. da fan. 1998 (AS
+1996 3067, 1998 1573; BBl 1996 I 564 580).
 Integrà tras la cifra II 1 da la LF dals 18 da dec. 1998, en vigur dapi il 1. da matg 1999
 (AS 1999 1384; BBl 1998 5569).
 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
-Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
-Integrà tras l’art. 117a da la LF dals 25 da zercl. 1982 davart l’assicuranza cunter
+Integrà tras l’art. 117a da la LF dals 25 da zer. 1982 davart l’assicuranza cunter
 la dischoccupaziun, en vigur dapi il 1. da fan. 1997 (AS 1982 2184; BBl 1980 III 489).
 
 Prevenziun professiunala per vegls, survivents ed invaliditad. LF
@@ -3052,7 +3052,7 @@ dretg da prestaziuns per survivents suenter la mort da la persuna autorisada.
 204
 205
 
-Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 SR 281.1
@@ -3062,7 +3062,7 @@ SR 831.42
 Integrà tras la cifra 3 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra circulaziun,
 en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
 Integrà tras la cifra I da la LF dals 20 da dec. 2006 (midada da l’instituziun da prevenziun), en vigur dapi il 1. da matg 2007 (AS 2007 1803; BBl 2005 5941 5953).
-Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 
@@ -3126,21 +3126,21 @@ d.
 
 prender mesiras per eliminar mancanzas;
 
-Oriundamain: terz titel. Versiun tenor la cifra I da la LF dals 19 da mars 2010 (Refurma
+Oriundamain: terz titel. Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma
 structurala), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-Versiun tenor la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi
+Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi
 il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns da
+Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da
 prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012 (AS 2011
 3385; BBl 2008 8411).
-Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns da
+Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da
 prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012 (AS 2011
 3385; BBl 2008 8411).
-Versiun tenor la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi
+Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi
 il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-Versiun tenor la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi
+Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi
 il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. d’avr. 2004 (AS 2004 1677; BBl 2000 2637).
@@ -3223,12 +3223,12 @@ che ha chaschunà la mesira. Ils custs per la relaschada tenor l’alinea 2 lite
 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. d’avr. 2004 (AS 2004 1677; BBl 2000 2637).
 SR 210
-Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zercl. 2015 (Cumpensaziun
+Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
 da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
 Integrà tras la cifra 10 da l’agiunta da la Lescha da fusiun dals 3 d’oct. 2003, en vigur
 dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 
 45
@@ -3292,18 +3292,18 @@ b.
 ella controllescha ils rapports annuals da las autoritads da surveglianza; ella
 po far inspecziuns tar las autoritads da surveglianza;
 
-Abolì tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Abolì tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP; AS 2004 1677;
-BBl 2000 2637). Abolì tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala),
+BBl 2000 2637). Abolì tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala),
 en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-Versiun tenor la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur
+Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur
 dapi il 1. da schan. 2012, cun excepziun da l’al. 1 en vigur dapi il 1. d’avust 2011
 (AS 2011 3393; BBl 2007 5669).
 SR 170.32
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 
 Prevenziun professiunala per vegls, survivents ed invaliditad. LF
@@ -3381,9 +3381,9 @@ procedura per calcular il cas singul, sco er la tariffa da las taxas.
 
 225
 
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-226 Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+226 Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 
 47
@@ -3444,19 +3444,19 @@ e tar il rendaquint.
 
 48
 
-Integrà tras la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns da
+Integrà tras la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da
 prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012 (AS 2011
 3385; BBl 2008 8411).
-Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns da
+Versiun tenor la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da
 prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012 (AS 2011
 3385; BBl 2008 8411).
-Integrà tras la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns da
+Integrà tras la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da
 prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012 (AS 2011
 3385; BBl 2008 8411).
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. d’avr. 2004 (AS 2004 1677; BBl 2000 2637).
 SR 831.42
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. d’avr. 2004 (AS 2004 1677; BBl 2000 2637).
@@ -3536,8 +3536,8 @@ la dimensiun e davart ils motivs da la sutgaranzia sco er davart las mesiras pre
 
 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
-235 Integrà tras la cifra I da la LF dals 18 da zercl. 2004, en vigur dapi il 1. da schan. 2005
-(AS 2004 4635; BBl 2003 6399).
+235 Integrà tras la cifra I da la LF dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2005 (AS
+2004 4635; BBl 2003 6399).
 
 49
 
@@ -3598,10 +3598,10 @@ patrun cun renunzia a l’utilisaziun (RCP cun renunzia a l’utilisaziun)" ed e
 
 236
 
-Integrà tras la cifra I da la LF dals 18 da zercl. 2004, en vigur dapi il 1. da schan. 2005
-(AS 2004 4635; BBl 2003 6399).
-237 Integrà tras la cifra I da la LF dals 18 da zercl. 2004, en vigur dapi il 1. da schan. 2005
-(AS 2004 4635; BBl 2003 6399).
+Integrà tras la cifra I da la LF dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2005 (AS
+2004 4635; BBl 2003 6399).
+237 Integrà tras la cifra I da la LF dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2005 (AS
+2004 4635; BBl 2003 6399).
 
 50
 
@@ -3786,7 +3786,7 @@ l’artitgel 72c pon – cun l’approvaziun da l’autoritad da surveglianza �
 
 248
 
-Abolì tras la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns
+Abolì tras la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns
 da prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012
 (AS 2011 3385; BBl 2008 8411).
 Abolì tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
@@ -3795,9 +3795,9 @@ Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), 
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 SR 831.42
 Integrà tras la cifra 3 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra circulaziun
-(AS 1994 2386; BBl 1992 III 533). Versiun tenor la cifra I da la LF dals
-21 da zercl. 1996, en vigur dapi il 1. da schan. 1997 (AS 1996 3067; BBl 1996 I 564 580).
-Integrà tras la cifra I da la LF dals 17 da dec. 2010 (Finanziaziun da las instituziuns da
+(AS 1994 2386; BBl 1992 III 533). Versiun tenor la cifra I da la LF dals 21 da zer. 1996,
+en vigur dapi il 1. da schan. 1997 (AS 1996 3067; BBl 1996 I 564 580).
+Integrà tras la cifra I da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da
 prevenziun da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012 (AS 2011
 3385; BBl 2008 8411).
 
@@ -3992,13 +3992,12 @@ Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), 
 SR 831.42
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
-Abolì tras la cifra 109 da l’agiunta da la LF dals 17 da zercl. 2005 davart il Tribunal
-administrativ federal, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+Abolì tras la cifra 109 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal administrativ federal, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
 Versiun tenor la cifra I 14 da l’O da l’Assamblea federala dals 20 da dec. 2006 davart
 l’adattaziun da decrets a las disposiziuns da la Lescha federala davart il Tribunal federal e
 da la Lescha federala davart il Tribunal administrativ federal (AS 2006 5599; BBl 2006
 7759).
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 
 Prevenziun professiunala per vegls, survivents ed invaliditad. LF
@@ -4041,8 +4040,6 @@ avantatg,
 tgi che violescha sco possessur u commember d’in post da controlla u sco expert
 renconuschì per la prevenziun professiunala gravantamain las obligaziuns tenor
 l’artitgel 53,
-tgi che fa sin agen quint affars inadmissibels, cuntrafa cunter l’obligaziun da transparenza cun far indicaziuns nunvairas u betg cumplettas u cun agir en autra moda
-gravantamain cunter ils interess da l’instituziun da prevenziun,262
 
 257
 258
@@ -4051,7 +4048,7 @@ gravantamain cunter ils interess da l’instituziun da prevenziun,262
 260
 261
 
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 Dapi il 1. da schan. 2007 ston ils chastis smanatschads ed ils termins da surannaziun
 vegnir interpretads resp. quintads applitgond l’art. 333 al. 2–6 dal Cudesch penal (SR
@@ -4068,6 +4065,8 @@ Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), 
 
 Prevenziun per vegls, survivents ed invaliditad
 
+tgi che fa sin agen quint affars inadmissibels, cuntrafa cunter l’obligaziun da transparenza cun far indicaziuns nunvairas u betg cumplettas u cun agir en autra moda
+gravantamain cunter ils interess da l’instituziun da prevenziun,262
 tgi che na preschenta betg avertamain u tegna per sai avantatgs da facultad u retrocessiuns che stattan en connex cun l’administraziun da facultads da prevenziun,
 premess che quels na sajan betg quantifitgads explicitamain en il contract d’administraziun da la facultad sco indemnisaziun,263
 vegn chastià cun praschun fin a 6 mais u cun ina multa fin a 30 000 francs, nun ch’i
@@ -4100,38 +4099,35 @@ persunas effectivamain directivas u sin ils liquidaturs.
 stigaziun da las persunas chastiablas tenor ils alineas 1–3 pretendess mesiras d’inquisiziun che fissan sproporziunadas en vista al chasti scadì, poi vegnir desistì da
 persequitar questas persunas, ed empè dad ellas po la persuna giuridica, la societad
 collectiva u commanditara u la firma singula vegnir sentenziada da pajar la multa.266
-Art. 78267
-
-Persecuziun e giudicament
-
-La persecuziun ed il giudicament èn chaussa dals chantuns.
 
 262
 263
 264
 265
 266
-267
 
 58
 
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-Integrà tras la cifra I da la LF dals 19 da mars 2010 (Refurma structurala), en vigur dapi il
+Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il
 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 SR 311.0
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
-Versiun tenor la cifra II 29 da l’agiunta 1 dal Cudesch da procedura penala dals
-5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
 
 Prevenziun professiunala per vegls, survivents ed invaliditad. LF
 
-Art. 79
+Art. 78267
 
 831.40
+
+Persecuziun e giudicament
+
+La persecuziun ed il giudicament èn chaussa dals chantuns.
+Art. 79
 
 Cuntravenziuns administrativas
 
@@ -4165,12 +4161,8 @@ za da las prestaziuns reglamentaricas.
 
 ina instituziun da prevenziun il mument ch’ellas han fatg valair la pussaivladad da
 l’acquist.
-3 Sch’i èn vegnids fatgs acquists, na dastgan las prestaziuns che resultan betg vegnir
 
-retratgas da la prevenziun en furma da chapital entaifer ils 3 onns sequents. Sch’i èn
-vegnidas fatgas retratgas anticipadas per la promoziun da la proprietad d’abitaziuns,
-dastgan acquists facultativs vegnir fatgs pir, cur che las retratgas anticipadas èn pajadas enavos.
-
+267
 268
 269
 270
@@ -4179,9 +4171,11 @@ dastgan acquists facultativs vegnir fatgs pir, cur che las retratgas anticipadas
 
 273
 
+Versiun tenor la cifra II 29 da l’agiunta 1 dal Cudesch da procedura penala dals
+5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
 Versiun tenor la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
-Versiun tenor la cifra 109 da l’agiunta da la LF dals 17 da zercl. 2005 davart il Tribunal
+Versiun tenor la cifra 109 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal
 administrativ federal, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
 Versiun tenor la cifra I 10 da la LF dals 19 da mars 1999 davart il program da stabilisaziun 1998, en vigur dapi il 1. da schan. 2001 (AS 1999 2374; BBl 1999 4).
 Versiun tenor la cifra I 10 da la LF dals 19 da mars 1999 davart il program da stabilisaziun 1998, en vigur dapi il 1. da schan. 2001 (AS 1999 2374; BBl 1999 4).
@@ -4198,6 +4192,11 @@ Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), 
 
 Prevenziun per vegls, survivents ed invaliditad
 
+3 Sch’i èn vegnids fatgs acquists, na dastgan las prestaziuns che resultan betg vegnir
+
+retratgas da la prevenziun en furma da chapital entaifer ils 3 onns sequents. Sch’i èn
+vegnidas fatgas retratgas anticipadas per la promoziun da la proprietad d’abitaziuns,
+dastgan acquists facultativs vegnir fatgs pir, cur che las retratgas anticipadas èn pajadas enavos.
 4 Ils reacquists en cas da divorzi u da schliaziun giudiziala d’in partenadi registrà
 
 tenor l’artitgel 22c LFLP274 èn exceptads da la limitaziun.275
@@ -4240,24 +4239,17 @@ Deducziun da las contribuziuns
 1 Las contribuziuns dals patruns a l’instituziun da prevenziun ed ils apports a las
 
 reservas da las contribuziuns dal patrun, inclusiv tals tenor l’artitgel 65e, valan tar
-las taglias directas da la Confederaziun, dals chantuns e da las vischnancas sco custs
-da fatschenta.278
-2 Las contribuziuns ch’ils lavurants e las persunas cun activitad da gudogn indepen-
-
-denta pajan tenor lescha u tenor disposiziuns reglamentaricas ad instituziuns da pre-
 
 274
 275
 
 SR 831.42
-Integrà tras l’art. 37 cifra 3 da la Lescha da partenadi dals 18 da zercl. 2004, en vigur dapi
-il 1. da schan. 2007 (AS 2005 5269; BBl 2003 3789).
+Integrà tras l’art. 37 cifra 3 da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il
+1. da schan. 2007 (AS 2005 5269; BBl 2003 3789).
 276 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
 1. da schan. 2006 (AS 2004 1677; BBl 2000 2637).
 277 Integrà tras la cifra I 10 da la LF dals 19 da mars 1999 davart il program da stabilisaziun
 1998, en vigur dapi il 1. da schan. 2001 (AS 1999 2374; BBl 1999 4).
-278 Versiun tenor la cifra I da la LF dals 18 da zercl. 2004, en vigur dapi il 1. da schan. 2005
-(AS 2004 4635; BBl 2003 6399).
 
 60
 
@@ -4265,7 +4257,11 @@ Prevenziun professiunala per vegls, survivents ed invaliditad. LF
 
 831.40
 
-venziun, èn deduciblas tar las taglias directas da la Confederaziun, dals chantuns e
+las taglias directas da la Confederaziun, dals chantuns e da las vischnancas sco custs
+da fatschenta.278
+2 Las contribuziuns ch’ils lavurants e las persunas cun activitad da gudogn indepen-
+
+denta pajan tenor lescha u tenor disposiziuns reglamentaricas ad instituziuns da prevenziun, èn deduciblas tar las taglias directas da la Confederaziun, dals chantuns e
 da las vischnancas.
 3 Per il lavurant assicurà ston las contribuziuns che vegnan deducidas dal salari,
 
@@ -4307,18 +4303,13 @@ prevenziun èn suttamess a la taglia sco prestaziun da chapital da la prevenziun
 vegnan puspè pajads en, po il pajataglia pretender da survegnir enavos las taglias
 ch’el ha pajà sin l’import ch’el ha obtegnì tar la retratga anticipada u tar la realisaziun dal pegn. Tals rembursaments na dastgan betg vegnir deducids per eruir las
 entradas suttamessas a la taglia.
-3 Il dretg da survegnir enavos las taglias pajadas extingua 3 onns suenter ch’ils da-
 
-ners obtegnids da la retratga anticipada u da la realisaziun dal pegn èn puspè vegnids
-pajads en ad ina instituziun da la prevenziun professiunala.
-4 Tut las acziuns tenor ils alineas 1–3 ston vegnir communitgadas da l’instituziun da
+278
 
-prevenziun correspundenta a l’Administraziun federala da taglia senza intimaziun da
-sia vart.
-279
-
-Integrà tras la cifra I da la LF dals 18 da zercl. 2004, en vigur dapi il 1. da schan. 2005
+Versiun tenor la cifra I da la LF dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2005
 (AS 2004 4635; BBl 2003 6399).
+279 Integrà tras la cifra I da la LF dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2005 (AS
+2004 4635; BBl 2003 6399).
 280 Integrà tras la cifra I da la LF dals 17 da dec. 1993 davart la promoziun da la proprietad
 d’abitaziuns cun meds da la prevenziun professiunala, en vigur dapi il 1. da schan. 1995
 (AS 1994 2372; BBl 1992 VI 237).
@@ -4329,6 +4320,14 @@ d’abitaziuns cun meds da la prevenziun professiunala, en vigur dapi il 1. da s
 
 Prevenziun per vegls, survivents ed invaliditad
 
+3 Il dretg da survegnir enavos las taglias pajadas extingua 3 onns suenter ch’ils da-
+
+ners obtegnids da la retratga anticipada u da la realisaziun dal pegn èn puspè vegnids
+pajads en ad ina instituziun da la prevenziun professiunala.
+4 Tut las acziuns tenor ils alineas 1–3 ston vegnir communitgadas da l’instituziun da
+
+prevenziun correspundenta a l’Administraziun federala da taglia senza intimaziun da
+sia vart.
 5 Las disposiziuns da quest artitgel valan per las taglias directas da la Confederaziun,
 
 dals chantuns e da las vischnancas.
@@ -4365,6 +4364,10 @@ da questa lescha èn autorisads d’elavurar u da laschar elavurar las datas da 
 inclusiv las datas spezialmain sensiblas ed ils profils da la persunalitad, ch’els dovran
 per ademplir las incumbensas confidadas ad els tenor questa lescha, numnadamain
 per:283
+
+281
+282
+
 a.
 
 calcular ed incassar las contribuziuns d’assicuranza;
@@ -4382,30 +4385,24 @@ d.
 
 exequir la surveglianza davart la realisaziun da questa lescha;
 
-e.
-
-far statisticas;
-
-f.284 attribuir il numer d’assicuranza da la AVS u verifitgar tal.
-
-281
-282
-
 Oriundamain: segund titel.
-Integrà tras la cifra I da la LF dals 23 da zercl. 2000, en vigur dapi il 1. da schan. 2001
-(AS 2000 2689; BBl 2000 255).
-283 Versiun tenor la cifra 9 da l’agiunta da la LF dals 23 da zercl. 2006 (nov numer da
-l’AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
-284 Integrà tras la cifra 9 da l’agiunta da la LF dals 23 da zercl. 2006 (nov numer da l’AVS),
+Integrà tras la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001 (AS
+2000 2689; BBl 2000 255).
+283 Versiun tenor la cifra 9 da l’agiunta da la LF dals 23 da zer. 2006 (nov numer da l’AVS),
 en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
 
 62
 
 Prevenziun professiunala per vegls, survivents ed invaliditad. LF
 
-Art. 85b285
+e.
 
 831.40
+
+far statisticas;
+
+f.284 attribuir il numer d’assicuranza da la AVS u verifitgar tal.
+Art. 85b285
 
 Invista da las actas
 
@@ -4463,6 +4460,23 @@ b.
 dretgiras civilas, sch’ellas èn necessarias per giuditgar ina dispita da dretg da
 famiglia u d’ierta;
 
+284
+
+Integrà tras la cifra 9 da l’agiunta da la LF dals 23 da zer. 2006 (nov numer da l’AVS), en
+vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
+285 Integrà tras la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001 (AS
+2000 2689; BBl 2000 255).
+286 Versiun tenor la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001
+(AS 2000 2689; BBl 2000 255).
+287 Integrà tras la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001 (AS
+2000 2689; BBl 2000 255).
+
+63
+
+831.40
+
+Prevenziun per vegls, survivents ed invaliditad
+
 c.
 
 dretgiras penalas ed autoritads d’inquisiziun penala, sch’ellas èn necessarias
@@ -4473,22 +4487,7 @@ d.
 uffizis da scussiun, tenor ils artitgels 91, 163 e 222 da la Lescha federala
 dals 11 d’avrigl 1889288 davart scussiun e concurs;
 
-285
-
-Integrà tras la cifra I da la LF dals 23 da zercl. 2000, en vigur dapi il 1. da schan. 2001
-(AS 2000 2689; BBl 2000 255).
-286 Versiun tenor la cifra I da la LF dals 23 da zercl. 2000, en vigur dapi il 1. da schan. 2001
-(AS 2000 2689; BBl 2000 255).
-287 Integrà tras la cifra I da la LF dals 23 da zercl. 2000, en vigur dapi il 1. da schan. 2001
-(AS 2000 2689; BBl 2000 255).
-288 SR 281.1
-
-63
-
-831.40
 e.
-
-Prevenziun per vegls, survivents ed invaliditad
 
 autoritads da taglia, sch’ellas sa refereschan al pajament da prestaziuns da la
 prevenziun professiunala e sch’ellas èn necessarias per applitgar las leschas
@@ -4496,9 +4495,7 @@ da taglia;
 
 f.289 las autoritads per la protecziun d’uffants e da creschids tenor l’artitgel 448
 alinea 4 CCS290;
-g.291 al Servetsch d’infurmaziun da la Confederaziun (SIC) u als organs da segirezza dals chantuns per mauns dal SIC, sche las premissas da l’artitgel 13a
-da la Lescha federala dals 21 da mars 1997292 davart mesiras per mantegnair
-la segirezza interna (LMSI) èn ademplidas.
+g.291 …
 2 Sche nagins interess privats predominants n’impedeschan quai, dastgan vegnir
 
 communitgadas datas:
@@ -4511,49 +4508,50 @@ b.
 
 ad organs d’ina autra assicuranza sociala, sch’ina obligaziun da render enconuschentas questas datas resulta tras ina lescha federala;
 
-bbis.293 ad organs d’ina autra assicuranza sociala per attribuir u per verifitgar il
+bbis.292 ad organs d’ina autra assicuranza sociala per attribuir u per verifitgar il
 numer d’assicuranza da la AVS;
 c.
 
 a las autoritads cumpetentas per la taglia a la funtauna, tenor ils artitgels 88 e
-100 da la Lescha federala dals 14 da december 1990294 davart la taglia federala directa sco er tenor las disposiziuns chantunalas respectivas;
+100 da la Lescha federala dals 14 da december 1990293 davart la taglia federala directa sco er tenor las disposiziuns chantunalas respectivas;
 
 d.
 
-als organs da la statistica federala, tenor la Lescha da statistica dals 9 d’october 1992295;
+als organs da la statistica federala, tenor la Lescha da statistica dals 9 d’october 1992294;
 
 e.
 
 a las autoritads d’inquisiziun penala, sche la denunzia u l’impediment d’in
 crim pretenda quai;
 
-f.296 a l’uffizi da la AI per la registraziun tempriva tenor l’artitgel 3b LAI297 u en
+f.295 a l’uffizi da la AI per la registraziun tempriva tenor l’artitgel 3b LAI296 u en
 il rom da la collavuraziun interinstituziunala tenor l’artitgel 68bis LAI ed a las
 instituziuns d’assicuranza privatas tenor l’artitgel 68bis alinea 1 litera b LAI;
-g.298 al SIC u als organs da segirezza dals chantuns per mauns dal SIC, sche las
-premissas da l’artitgel 13a LMSI èn ademplidas.
+288
 289
 
 290
 291
+
 292
 293
 294
 295
 296
-297
 
 64
 
+SR 281.1
 Integrà tras la cifra 27 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids,
 dretg da persunas e dretg d’uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl
 2006 7001).
 SR 210
-Integrà tras la cifra 10 da l’agiunta da la LF dals 23 da dec. 2011, en vigur dapi ils
-16 da fan. 2012 (AS 2012 3745; BBl 2007 5037, 2010 7841).
-SR 120
-Integrà tras la cifra 9 da l’agiunta da la LF dals 23 da zercl. 2006 (nov numer da l’AVS),
-en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
+Integrà tras la cifra 10 da l’agiunta da la LF dals 23 da dec. 2011 (AS 2012 3745;
+BBl 2007 5037, 2010 7841). Abolì tras la cifra II 16 da l’agiunta da la LF dals
+25 da sett. 2015 davart il servetsch d’infurmaziun, cun effect dapi il 1. da sett. 2017
+(AS 2017 4095; BBl 2014 2105).
+Integrà tras la cifra 9 da l’agiunta da la LF dals 23 da zer. 2006 (nov numer da l’AVS), en
+vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
 SR 642.11
 SR 431.01
 Integrà tras la cifra 5 da l’agiunta da la LF dals 6 d’oct. 2006 (5. revisiun da la AI;
@@ -4564,6 +4562,9 @@ Prevenziun professiunala per vegls, survivents ed invaliditad. LF
 
 831.40
 
+g.297 al Servetsch d’infurmaziun da la Confederaziun (SIC) u als organs da segirezza dals chantuns per mauns dal SIC, sch’igl è avant maun ina smanatscha
+concreta per la segirezza interna u externa tenor l’artitgel 19 alinea 2 da la
+Lescha federala dals 25 da settember 2015298 davart il servetsch d’infurmaziun.
 3 Las datas dastgan er vegnir communitgadas a l’autoritad da taglia responsabla en il
 
 rom da la procedura d’annunzia tenor l’artitgel 19 da la Lescha federala dals 13 d’october 1965299 davart la taglia anticipada.
@@ -4611,7 +4612,24 @@ b.
 
 l’organisaziun e la finanziaziun;
 
+297
+
+Integrà tras la cifra 10 da l’agiunta da la LF dals 23 da dec. 2011 (AS 2012 3745;
+BBl 2007 5037, 2010 7841). Versiun tenor la cifra II 16 da l’agiunta da la LF dals
+25 da sett. 2015 davart il servetsch d’infurmaziun, en vigur dapi il 1. da sett. 2017
+(AS 2017 4095; BBl 2014 2105).
+298 CS 121
+299 SR 642.21
+300 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), al. 2
+en vigur dapi il 1. d’avr. 2004, las ulteriuras disposiziuns dapi il 1. da schan. 2005
+(AS 2004 1677; BBl 2000 2637).
+
+65
+
+831.40
 c.
+
+Prevenziun per vegls, survivents ed invaliditad
 
 ils commembers da l’organ paritetic tenor l’artitgel 51.
 
@@ -4622,22 +4640,7 @@ infurmaziuns davart il retgav da chapital, davart l’andament da las ristgas te
 d’assicuranza, davart ils custs d’administraziun, davart la calculaziun dal chapital da
 garanzia, davart la constituziun da reservas sco er davart il grad da cuvrida.
 3 Instituziuns collectivas e cuminaivlas ston orientar l’organ paritetic sin dumonda
-davart contribuziuns che ston anc vegnir pajadas dal patrun. L’instituziun da preven298
-
-Integrà tras la cifra 10 da l’agiunta da la LF dals 23 da dec. 2011, en vigur dapi ils
-16 da fan. 2012 (AS 2012 3745; BBl 2007 5037, 2010 7841).
-299 SR 642.21
-300 Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), al. 2
-en vigur dapi il 1. d’avr. 2004, las ulteriuras disposiziuns dapi il 1. da schan. 2005
-(AS 2004 1677; BBl 2000 2637).
-
-65
-
-831.40
-
-Prevenziun per vegls, survivents ed invaliditad
-
-ziun sto orientar da sai anora l’organ paritetic, sche contribuziuns reglamentaricas
+davart contribuziuns che ston anc vegnir pajadas dal patrun. L’instituziun da prevenziun sto orientar da sai anora l’organ paritetic, sche contribuziuns reglamentaricas
 n’èn betg anc vegnidas transferidas entaifer 3 mais suenter il termin da pajament
 fixà.
 4 L’artitgel 75 è applitgabel.
@@ -4672,6 +4675,19 @@ prender regress sin terzas persunas responsablas.
 Art. 88302
 Art. 89303
 
+301
+
+Versiun tenor la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001
+(AS 2000 2689; BBl 2000 255).
+302 Abolì tras la cifra II 41 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
+dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+303 Abolì tras la cifra 10 da l’agiunta da la LF dals 9 d’oct. 1992 davart la statistica federala,
+en vigur dapi il 1. d’avust 1993 (AS 1993 2080; BBl 1992 I 373).
+
+66
+
+Prevenziun professiunala per vegls, survivents ed invaliditad. LF
+
 7. part304
 
 Relaziun cun il dretg europeic
@@ -4680,38 +4696,13 @@ Art. 89a305
 
 Champ d’applicaziun
 
+831.40
+
 1Per las persunas, per las qualas valan u valevan las prescripziuns giuridicas da la
 
 segirezza sociala da la Svizra ubain d’in u da plirs stadis commembers da l’Uniun
 europeica e ch’èn burgaisas da la Svizra u d’in stadi commember da l’Uniun europeica, per fugitivs u per persunas senza naziunalitad cun domicil en Svizra u en in
-stadi commember da l’Uniun europeica sco er per lur confamigliars e per ils survi301
-302
-303
-304
-
-305
-
-66
-
-Versiun tenor la cifra I da la LF dals 23 da zercl. 2000, en vigur dapi il 1. da schan. 2001
-(AS 2000 2689; BBl 2000 255).
-Abolì tras la cifra II 41 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
-dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-Abolì tras la cifra 10 da l’agiunta da la LF dals 9 d’oct. 1992 davart la statistica federala,
-en vigur dapi il 1. d’avust 1993 (AS 1993 2080; BBl 1992 I 373).
-Integrà tras la cifra I 7 da la LF dals 8 d’oct. 1999 davart la Cunvegna tranter la Confederaziun svizra e la Communitad europeica cun ses stadis commembers davart la libra
-circulaziun da persunas (AS 2002 701; BBl 1999 6128). Versiun tenor la cifra I da la LF
-dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004
-1677; BBl 2000 2637).
-Versiun tenor la cifra 4 da l’agiunta dal COF dals 17 da zercl. 2016 (extensiun da la
-Cunvegna davart la libra circulaziun sin la Republica da la Croazia), en vigur dapi il
-1. da schan. 2017 (AS 2016 5233; BBl 2016 2223).
-
-Prevenziun professiunala per vegls, survivents ed invaliditad. LF
-
-831.40
-
-vents da questas persunas pon vegnir applitgads – areguard las prestaziuns en il
+stadi commember da l’Uniun europeica sco er per lur confamigliars e per ils survivents da questas persunas pon vegnir applitgads – areguard las prestaziuns en il
 champ d’applicaziun da questa lescha – ils suandants decrets en la versiun ch’è
 lianta per la Svizra da l’agiunta II, secziun A da la Cunvegna dals 21 da zercladur
 1999306 tranter la Confederaziun svizra d’ina vart e l’Uniun europeica e ses stadis
@@ -4739,6 +4730,46 @@ rezza sociala da la Svizra, da l’Islanda, dal Liechtenstein u da la Norvegia e
 burgaisas da la Svizra, da l’Islanda, dal Liechtenstein u da la Norvegia u vivan sco
 fugitivs u sco persunas senza naziunalitad en Svizra u en il territori da l’Islanda, dal
 Liechtenstein u da la Norvegia, sco er per lur confamigliars e per ils survivents da
+304
+
+305
+
+306
+307
+308
+309
+
+310
+
+Integrà tras la cifra I 7 da la LF dals 8 d’oct. 1999 davart la Cunvegna tranter la Confederaziun svizra e la Communitad europeica cun ses stadis commembers davart la libra
+circulaziun da persunas (AS 2002 701; BBl 1999 6128). Versiun tenor la cifra I da la LF
+dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 (AS 2004
+1677; BBl 2000 2637).
+Versiun tenor la cifra 4 da l’agiunta dal COF dals 17 da zer. 2016 (extensiun da la Cunvegna davart la libra circulaziun sin la Republica da la Croazia), en vigur dapi il
+1. da schan. 2017 (AS 2016 5233; BBl 2016 2223).
+SR 0.142.112.681
+Ordinaziun (CE) nr. 883/2004 dal Parlament europeic e dal Cussegl dals 29 d’avr. 2004
+davart la coordinaziun dals sistems da la segirezza sociala (SR 0.831.109.268.1).
+Ordinaziun (CE) nr. 987/2009 dal Parlament europeic e dal Cussegl dals 16 da sett. 2009
+concernent la fixaziun da las modalitads per realisar l’O (CE) nr. 883/2004 davart la
+coordinaziun dals sistems da la segirezza sociala (SR 0.831.109.268.11).
+Ordinaziun (CEE) nr. 1408/71 dal Cussegl dals 14 da zer. 1971 concernent l’applicaziun
+dals sistems da la segirezza sociala sin ils lavurants, sin las persunas cun activitad da gudogn independenta sco er sin lur famiglias che immigreschan ed emigreschan entaifer la
+Communitad; mintgamai en la versiun valaivla da la Cunvegna davart la libra circulaziun
+da persunas (AS 2004 121, 2008 4219 4273, 2009 4831) resp. da la cunvegna revedida da
+la AECL.
+Ordinaziun (CEE) nr. 574/72 dal Cussegl dals 21 da mars 1972 davart l’execuziun da l’O
+(CEE) nr. 1408/71 concernent l’applicaziun dals sistems da la segirezza sociala sin ils lavurants, sin las persunas cun activitad da gudogn independenta sco er sin lur famiglias che
+immigreschan ed emigreschan entaifer la Communitad; mintgamai en la versiun valaivla
+da la Cunvegna davart la libra circulaziun da persunas (AS 2005 3909, 2008 4273, 2009
+621 4845) resp. da la cunvegna revedida da la AECL.
+
+67
+
+831.40
+
+Prevenziun per vegls, survivents ed invaliditad
+
 questas persunas pon vegnir applitgads – areguard las prestaziuns en il champ d’applicaziun da questa lescha – ils suandants decrets en la versiun ch’è lianta per la
 Svizra da l’appendix 2 tar l’agiunta K da la Convenziun dals 4 da schaner 1960311
 per la fundaziun da l’Associaziun europeica da commerzi liber (Convenziun da la
@@ -4762,37 +4793,6 @@ Ordinaziun (CEE) nr. 574/72.
 3 Il Cussegl federal adatta mintgamai ils renviaments als acts giuridics da l’Uniun
 
 europeica menziunads en ils alineas 1 e 2, sch’ina adattaziun da l’agiunta II da la
-
-306
-307
-308
-309
-
-310
-
-311
-
-SR 0.142.112.681
-Ordinaziun (CE) nr. 883/2004 dal Parlament europeic e dal Cussegl dals 29 d’avr. 2004
-davart la coordinaziun dals sistems da la segirezza sociala (SR 0.831.109.268.1).
-Ordinaziun (CE) nr. 987/2009 dal Parlament europeic e dal Cussegl dals 16 da settember
-2009 concernent la fixaziun da las modalitads per realisar l’O (CE) nr. 883/2004 davart la
-coordinaziun dals sistems da la segirezza sociala (SR 0.831.109.268.11).
-Ordinaziun (CEE) nr. 1408/71 dal Cussegl dals 14 da zercl. 1971 concernent l’applicaziun dals sistems da la segirezza sociala sin ils lavurants, sin las persunas cun activitad
-da gudogn independenta sco er sin lur famiglias che immigreschan ed emigreschan entaifer la Communitad; mintgamai en la versiun valaivla da la Cunvegna davart la libra circulaziun da persunas (AS 2004 121, 2008 4219 4273, 2009 4831) resp. da la cunvegna revedida da la AECL.
-Ordinaziun (CEE) nr. 574/72 dal Cussegl dals 21 da mars 1972 davart l’execuziun da l’O
-(CEE) nr. 1408/71 concernent l’applicaziun dals sistems da la segirezza sociala sin ils lavurants, sin las persunas cun activitad da gudogn independenta sco er sin lur famiglias che
-immigreschan ed emigreschan entaifer la Communitad; mintgamai en la versiun valaivla
-da la Cunvegna davart la libra circulaziun da persunas (AS 2005 3909, 2008 4273, 2009
-621 4845) resp. da la cunvegna revedida da la AECL.
-SR 0.632.31
-
-67
-
-831.40
-
-Prevenziun per vegls, survivents ed invaliditad
-
 Cunvegna davart la libra circulaziun e da l’appendix 2 tar l’agiunta K da la Convenziun da la AECL è vegnida concludida.
 4 Las noziuns «stadis commembers da l’Uniun europeica», «stadis commembers da
 
@@ -4816,6 +4816,15 @@ Art. 89c
 Scumond da clausulas da domicil
 
 Il dretg sin prestaziuns en daners ch’exista tenor questa lescha na dastga:
+
+311
+312
+313
+314
+315
+
+68
+
 a.
 
 sche la Cunvegna davart la libra circulaziun314 na prevesa betg insatge auter,
@@ -4824,23 +4833,9 @@ betg vegnir reducì, midà, suspendì, retratg u sequestrà, perquai che la pers
 b.
 
 sche la Convenziun da la AECL revedida315 na prevesa betg insatge auter,
-betg vegnir reducì, midà, suspendì, retratg u sequestrà, perquai che la persuna, che ha il dretg sin questas prestaziuns, viva en il territori da l’Islanda,
-dal Liechtenstein u da la Norvegia.
+betg vegnir reducì, midà, suspendì, retratg u sequestrà, perquai che la per-
 
-Art. 89d
-
-Calculaziun da las prestaziuns
-
-Las prestaziuns cumpigliadas dal champ d’applicaziun da questa lescha vegnan
-calculadas exclusivamain sin basa da las disposiziuns da tala.
-
-312
-313
-314
-315
-
-68
-
+SR 0.632.31
 SR 0.142.112.681
 SR 0.632.31
 SR 0.142.112.681
@@ -4848,10 +4843,19 @@ SR 0.632.31
 
 Prevenziun professiunala per vegls, survivents ed invaliditad. LF
 
+831.40
+
+suna, che ha il dretg sin questas prestaziuns, viva en il territori da l’Islanda,
+dal Liechtenstein u da la Norvegia.
+Art. 89d
+
+Calculaziun da las prestaziuns
+
+Las prestaziuns cumpigliadas dal champ d’applicaziun da questa lescha vegnan
+calculadas exclusivamain sin basa da las disposiziuns da tala.
+
 8. part316
 1. titel
-
-831.40
 
 Disposiziuns finalas
 Midada da leschas federalas
@@ -4894,32 +4898,26 @@ dunnas
 42-51
 52-62
 
+316
+317
+
 7
 10
 11
 13
 
-Art. 96318
-Art. 96a319
-
-316
-317
-
 Oriundamain: settavla part.
 Abolì tras la cifra II 41 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
 dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-318 Abolì tras la cifra II 41 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
-dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-319 Integrà tras la cifra I 10 da la LF dals 19 da mars 1999 davart il program da stabilisaziun
-1998 (AS 1999 2374; BBl 1999 4). Abolì tras la cifra II 41 da la LF dals 20 da mars 2008
-davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008
-3437; BBl 2007 6121).
 
 69
 
 831.40
 
 Prevenziun per vegls, survivents ed invaliditad
+
+Art. 96318
+Art. 96a319
 
 3. titel
 
@@ -4958,8 +4956,34 @@ messas en vigur entaifer 3 onns suenter l’entrada en vigur da questa lescha.
 
 d’instituziuns da prevenziun u da furmas da prevenziun en il senn dals artitgels 80
 ed 82 che:
+318
+319
 
 320
+321
+
+322
+
+70
+
+Abolì tras la cifra II 41 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
+dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+Integrà tras la cifra I 10 da la LF dals 19 da mars 1999 davart il program da stabilisaziun
+1998 (AS 1999 2374; BBl 1999 4). Abolì tras la cifra II 41 da la LF dals 20 da mars 2008
+davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008
+3437; BBl 2007 6121).
+Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
+1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
+Abolì la frasa tras la cifra II 41 da la LF dals 20 da mars 2008 davart la rectificaziun
+formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007
+6121).
+Versiun tenor la cifra II 411 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets
+chantunals tras la Confederaziun, en vigur dapi il 1. da favr. 1991 (AS 1991 362; BBl
+1988 II 1333).
+
+Prevenziun professiunala per vegls, survivents ed invaliditad. LF
+
+831.40
 
 a.
 
@@ -4971,26 +4995,21 @@ cumenzan a currer u ston vegnir pajadas entaifer 15 onns dapi l’entrada en
 vigur da l’artitgel 83 e sa basan sin ina relaziun da prevenziun ch’exista gia
 tar l’entrada en vigur.
 
-Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il
-1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
-321 Abolì la frasa tras la cifra II 41 da la LF dals 20 da mars 2008 davart la rectificaziun
-formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007
-6121).
-322 Versiun tenor la cifra II 411 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets
-chantunals tras la Confederaziun, en vigur dapi il 1. da favr. 1991 (AS 1991 362; BBl
-1988 II 1333).
-
-70
-
-Prevenziun professiunala per vegls, survivents ed invaliditad. LF
-
-831.40
-
 Data da l’entrada en vigur:323 1. da schaner 1985
 Art. 54, 55, 61, 63, 64 e 97: 1. da fanadur 1983
 Art. 48 e 93: 1. da schaner 1984
 Art. 60: 1. da fanadur 1984
 Art. 81 al. 2 e 3, 82 ed 83: 1. da schaner 1987
+
+323
+
+Art. 1 da l’O dals 29 da zer. 1983 (AS 1983 827)
+
+71
+
+831.40
+
+Prevenziun per vegls, survivents ed invaliditad
 
 Disposiziuns transitoricas da la midada dals 21 da zercladur 1996324
 Disposiziuns transitoricas da la midada dals 3 d’october 2003
@@ -5020,6 +5039,8 @@ interval da temp reducescha el la tariffa da conversiun minimala fin a
 um, po er la tariffa da conversiun minimala per onn esser differenta.
 3 Il Cussegl federal regla per las rentas d’invaliditad:
 
+324
+
 a.
 
 la calculaziun da las bunificaziuns da vegliadetgna e dal salari coordinà per
@@ -5029,19 +5050,15 @@ b.
 
 la tariffa da conversiun minimala applitgabla.
 
-323
-324
-
-Art. 1 da l’O dals 29 da zercl. 1983 (AS 1983 827)
 AS 1996 3067. Abolì tras la cifra II 41 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl
 2007 6121).
 325 AS 2004 1677; BBl 2000 2637
 
-71
+72
+
+Prevenziun professiunala per vegls, survivents ed invaliditad. LF
 
 831.40
-
-Prevenziun per vegls, survivents ed invaliditad
 
 c. Bunificaziuns da vegliadetgna
 Per calcular las bunificaziuns da vegliadetgna vala la tariffa da 18 pertschient per las
@@ -5098,11 +5115,11 @@ da l’O dals 18 d’avr. 1984 davart la prevenziun professiunala per vegls, sur
 328 AS 1983 797
 329 SR 831.20
 
-72
-
-Prevenziun professiunala per vegls, survivents ed invaliditad. LF
+73
 
 831.40
+
+Prevenziun per vegls, survivents ed invaliditad
 
 la 4. revisiun da la LAI entra en vigur – en rentas da trais quarts, e quai en quella
 dimensiun, sco ch’ellas daventan rentas da trais quarts er en l’assicuranza d’invaliditad.
@@ -5147,6 +5164,8 @@ artitgels 828–926 dal Dretg d’obligaziuns335.
 334
 335
 
+74
+
 AS 2010 4427; BBl 2007 5669
 Nova versiun, emprima missiva BBl 2006 1957
 BBl 2009 19
@@ -5154,11 +5173,9 @@ AS 2011 3393; BBl 2007 5669
 AS 2011 3385; BBl 2008 8411
 SR 220
 
-73
+Prevenziun professiunala per vegls, survivents ed invaliditad. LF
 
 831.40
-
-Prevenziun per vegls, survivents ed invaliditad
 
 c. Grad da cuvrida insuffizient
 1 Las instituziuns da prevenziun da corporaziuns da dretg public che sutpassan il
@@ -5190,15 +5207,16 @@ reducida.
 337
 338
 
-74
-
 AS 2011 5659; BBl 2010 1817
 SR 831.20
 SR 831.42
 
-Prevenziun professiunala per vegls, survivents ed invaliditad. LF
+75
 
 831.40
+
+Prevenziun per vegls, survivents ed invaliditad
+
 Agiunta
 
 Midada da decrets federals
@@ -5206,12 +5224,6 @@ Midada da decrets federals
 
 339
 
-Las midadas pon vegnir consultadas en la AS 1983 797.
-
-75
-
-831.40
-
 76
 
-Prevenziun per vegls, survivents ed invaliditad
+Las midadas pon vegnir consultadas en la AS 1983 797.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (LPP)"
 short: "LPP"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20170101-it-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20170901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ i superstiti e l’invalidità
 831.40
 
 (LPP)
-del 25 giugno 1982 (Stato 1° gennaio 2017)
+del 25 giugno 1982 (Stato 1° settembre 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti l’articolo 34quater della Costituzione federale1 e l’articolo 11 delle disposizioni
@@ -161,8 +161,8 @@ franchi12 sottostanno all’assicurazione obbligatoria per i rischi morte e inva
 1° gennaio dopo che hanno compiuto il 24° anno di età.13
 2 È tenuto conto del salario determinante giusta la legge federale del 20 dicembre
 
-194614 sull’assicurazione per la vecchiaia e per i superstiti. Il Consiglio federale può
-consentire deroghe.
+194614 sull’assicurazione per la vecchiaia e per i superstiti (LAVS). Il Consiglio
+federale può consentire deroghe.
 
 9
 10
@@ -2731,10 +2731,11 @@ f.189 funge da Ufficio centrale del 2° pilastro per il coordinamento, la trasmi
 LFLP;
 g.190 assume, per l’applicazione dell’articolo 89a, il compito di organismo di collegamento con gli Stati membri della Comunità europea191 o dell’Associazione europea di libero scambio. Il Consiglio federale emana le disposizioni d’esecuzione;
 h.192 indennizza la cassa di compensazione dell’AVS per le spese che le derivano dal
-suo operato secondo l’articolo 11 e che non essere riversate su chi le ha causate.
+suo operato secondo l’articolo 11 e che non possono essere riversate su chi le ha
+causate.
 2 Le garanzie di cui al capoverso 1 lettera c comprendono al massimo le prestazioni
 
-calcolate sulla base di un salario determinante secondo la legge federale del 20 dicembre 1946193 sull’assicurazione per la vecchiaia e per i superstiti, pari a una volta
+calcolate sulla base di un salario determinante secondo la LAVS193, pari a una volta
 e mezza l’importo limite superiore giusta l’articolo 8 capoverso 1 della presente
 legge.194
 3 Se più datori di lavoro che non hanno fra loro strette relazioni economiche o finan-
@@ -2927,7 +2928,7 @@ alle sentenze esecutive di cui all’articolo 80 della legge federale dell’11 
 
 correnza.
 4 L’istituto collettore istituisce agenzie regionali.
-5 L’istituto collettore gestisce conti di libero passaggio giusta l’articolo 4 capoverso 2 della LFLP208. Tiene una contabilità separata per quanto concerne detta attività.209
+5 L’istituto collettore gestisce conti di libero passaggio giusta l’articolo 4 capoverso 2 LFLP208. Tiene una contabilità separata per quanto concerne detta attività.209
 6 L’istituto collettore non è tenuto a riprendere obblighi relativi a rendite in corso.210
 
 Art. 60a211
@@ -3309,10 +3310,9 @@ modalità di scritturazione.240
 4 Il Consiglio federale stabilisce il patrimonio iniziale di cui devono disporre e le
 
 garanzie che devono offrire le fondazioni collettive e comuni nuovamente costituite
-soggette alla legge del 17 dicembre 1993241 sul libero passaggio, indipendentemente
-dalla loro forma giuridica o amministrativa. Questa disposizione non si applica agli
-istituti di previdenza di associazioni e agli istituti di previdenza che assicurano più
-datori di lavoro in strette relazioni economiche o finanziarie.242
+soggette alla LFLP241, indipendentemente dalla loro forma giuridica o amministrativa. Questa disposizione non si applica agli istituti di previdenza di associazioni e
+agli istituti di previdenza che assicurano più datori di lavoro in strette relazioni
+economiche o finanziarie.242
 Art. 65a243
 
 Trasparenza
@@ -4064,7 +4064,7 @@ Introdotto dal n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazion
 (1a revisione della LPP), in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2431).
 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen.
 2006 (RU 2004 1677; FF 2000 2431).
-RS 831.42
+RS 831.42. Ora: art. 22d LFLP.
 Nuovo testo giusta il n. 29 dell’all. alla L del 18 giu. 2004 sull’unione domestica
 registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen.
@@ -4322,8 +4322,7 @@ e.
 alle autorità fiscali, qualora riguardino il versamento di prestazioni della previdenza professionale e siano necessari per l’applicazione delle leggi in materia fiscale;
 
 f.300 alle autorità di protezione dei minori e degli adulti, conformemente all’articolo 448 capoverso 4 del Codice civile301;
-g.302 al Servizio delle attività informative della Confederazione (SIC) o agli
-organi di sicurezza dei Cantoni, a destinazione del SIC, qualora i presupposti
+g.302 ...
 
 297
 298
@@ -4342,8 +4341,9 @@ Introdotto dal n. 27 dell’all. alla LF del 19 dic. 2008 (Protezione degli adul
 delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
 FF 2006 6391).
 RS 210
-Introdotto dal n. 10 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
-(RU 2012 3745; FF 2007 4613, 2010 6923).
+Introdotta dal n. 10 dell’all. alla LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010
+6923). Abrogata dal n. II 16 dell’all. alla LF del 25 set. 2015 sulle attività informative,
+con effetto dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
 
 63
 
@@ -4351,8 +4351,6 @@ Introdotto dal n. 10 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug.
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-di cui all’articolo 13a della legge federale del 21 marzo 1997303 sulle misure
-per la salvaguardia della sicurezza interna (LMSI) siano adempiuti.
 2 Purché nessun interesse privato preponderante vi si opponga, i dati possono essere
 
 comunicati:
@@ -4366,27 +4364,27 @@ b.
 agli organi di altre assicurazioni sociali, qualora l’obbligo di comunicazione
 sia sancito da una legge federale;
 
-bbis.304 agli organi di un’altra assicurazione sociale per assegnare o verificare il
+bbis.303 agli organi di un’altra assicurazione sociale per assegnare o verificare il
 numero d’assicurato dell’AVS;
 c.
 
-alle autorità competenti per l’imposta alla fonte, conformemente agli articoli 88 e 100 della legge federale del 14 dicembre 1990305 sull’imposta federale diretta, nonché alle rispettive disposizioni cantonali;
+alle autorità competenti per l’imposta alla fonte, conformemente agli articoli 88 e 100 della legge federale del 14 dicembre 1990304 sull’imposta federale diretta, nonché alle rispettive disposizioni cantonali;
 
 d.
 
 agli organi della statistica federale, conformemente alla legge federale del
-9 ottobre 1992306 sulla statistica federale;
+9 ottobre 1992305 sulla statistica federale;
 
 e.
 
 alle autorità istruttorie penali, qualora ne necessitino per denunciare o impedire un crimine;
 
-f.307 all’ufficio AI competente per il rilevamento tempestivo conformemente
-all’articolo 3b LAI308 o nell’ambito della collaborazione interistituzionale
+f.306 all’ufficio AI competente per il rilevamento tempestivo conformemente
+all’articolo 3b LAI307 o nell’ambito della collaborazione interistituzionale
 secondo l’articolo 68bis LAI e agli istituti d’assicurazione privati secondo
 l’articolo 68bis capoverso 1 lettera b LAI;
-g.309 al SIC o agli organi di sicurezza dei Cantoni, a destinazione del SIC, qualora
-i presupposti di cui all’articolo 13a LMSI siano adempiuti.
+g.308 al Servizio delle attività informative della Confederazione (SIC) o agli organi di sicurezza dei Cantoni a destinazione del SIC, qualora sussista una
+minaccia concreta per la sicurezza interna o esterna secondo l’articolo 19 capoverso 2 della legge federale del 25 settembre 2015309 sulle attività informative.
 3 I dati possono altresì essere comunicati alle competenti autorità fiscali nell’ambito
 
 della procedura di notifica di cui all’articolo 19 della legge federale del 13 ottobre
@@ -4396,22 +4394,18 @@ della procedura di notifica di cui all’articolo 19 della legge federale del 13
 sono essere pubblicati. L’anonimato degli assicurati è garantito.
 5 Negli altri casi i dati possono essere comunicati a terzi alle condizioni seguenti:
 
-a.
-
 303
 304
 305
 306
 307
 308
+
 309
 310
 
 64
 
-per i dati non personali: se la comunicazione è giustificata da un interesse
-preponderante;
-RS 120
 Introdotta dal n. 9 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
 dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
 RS 642.11
@@ -4419,15 +4413,21 @@ RS 431.01
 Introdotta dal n. 5 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 RS 831.20
-Introdotto dal n. 10 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
-(RU 2012 3745; FF 2007 4613, 2010 6923).
+Introdotto dal n. 10 dell’all. alla LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010
+6923). Nuovo testo giusta il n. II 16 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+RS 121
 RS 642.21
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità. LF
 
-b.
-
 831.40
+
+a.
+
+per i dati non personali: se la comunicazione è giustificata da un interesse
+preponderante;
+
+b.
 
 per i dati personali: se, nel caso specifico, la persona interessata ha dato il
 suo consenso scritto o, qualora non sia possibile ottenerlo, le circostanze
@@ -4477,11 +4477,6 @@ Assistenza amministrativa
 
 Le autorità amministrative e giudiziarie della Confederazione, dei Cantoni, dei
 distretti, dei circoli e dei Comuni, nonché gli organi delle altre assicurazioni sociali
-forniscono nel singolo caso gratuitamente agli organi incaricati dell’esecuzione della
-presente legge, su richiesta scritta e motivata, i dati necessari per:
-a.
-
-controllare l’assoggettamento dei datori di lavoro;
 
 311
 
@@ -4499,6 +4494,12 @@ Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore
 831.40
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
+forniscono nel singolo caso gratuitamente agli organi incaricati dell’esecuzione della
+presente legge, su richiesta scritta e motivata, i dati necessari per:
+a.
+
+controllare l’assoggettamento dei datori di lavoro;
 
 b.
 
@@ -4532,6 +4533,7 @@ di queste persone, in merito alle prestazioni che rientrano nel campo d’applic
 della presente legge, si applicano i seguenti atti normativi nella versione vincolante
 per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999319 tra la
 Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
+a.
 
 315
 316
@@ -4541,17 +4543,10 @@ Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati me
 
 319
 320
-321
 
 66
 
-a.
-
 regolamento (CE) n. 883/2004320;
-
-b.
-
-regolamento (CE) n. 987/2009321;
 
 Abrogato dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale
 del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
@@ -4568,11 +4563,12 @@ dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 201
 RS 0.142.112.681
 Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile
 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
-Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre
-2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo
-al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità. LF
+
+b.
+
+regolamento (CE) n. 987/2009321;
 
 c.
 
@@ -4623,13 +4619,13 @@ Parità di trattamento
 1 Le persone alle quali si applica l’articolo 89a capoverso 1, residenti in Svizzera o
 
 nel territorio di uno Stato membro della CE, hanno i medesimi diritti e doveri dei
-cittadini svizzeri secondo la presente legge, sempreché l’Accordo sulla libera circolazione325 non disponga altrimenti.
-2 Le persone alle quali si applica l’articolo 89a capoverso 2, residenti in Svizzera o
-nel territorio dell’Islanda, del Liechtenstein o della Norvegia, hanno i medesimi
 
-322
+321
 
-Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
+Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre
+2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo
+al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
+322 Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
 familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
 sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della
 Convenzione AELS riveduta.
@@ -4638,7 +4634,6 @@ di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
 si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
 circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
 324 RS 0.632.31
-325 RS 0.142.112.681
 
 67
 
@@ -4646,8 +4641,12 @@ circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Conv
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
+cittadini svizzeri secondo la presente legge, sempreché l’Accordo sulla libera circolazione325 non disponga altrimenti.
+2 Le persone alle quali si applica l’articolo 89a capoverso 2, residenti in Svizzera o
+nel territorio dell’Islanda, del Liechtenstein o della Norvegia, hanno i medesimi
 diritti e doveri dei cittadini svizzeri secondo la presente legge, sempreché l’Accordo
 AELS emendato326 non disponga altrimenti.
+
 Art. 89c
 
 Divieto di clausole di residenza
@@ -4684,6 +4683,7 @@ Garanzia dei diritti acquisiti
 La presente legge non tocca i diritti acquisiti dagli assicurati prima della sua entrata
 in vigore.
 
+325
 326
 327
 328
@@ -4691,6 +4691,7 @@ in vigore.
 
 68
 
+RS 0.142.112.681
 RS 0.632.31
 RS 0.142.112.681
 RS 0.632.31
@@ -4843,6 +4844,7 @@ conformemente all’articolo 36.
 
 orfani versate alla morte di un assicurato che al momento dell’entrata in vigore della
 presente modifica beneficiava già di una rendita di vecchiaia o d’invalidità.
+
 b. Disposizioni transitorie per l’aliquota minima di conversione
 1 Il Consiglio federale fissa l’aliquota minima di conversione per gli assicurati delle
 
@@ -4883,6 +4885,7 @@ Entro cinque anni dall’entrata in vigore della presente modifica, il fondo di 
 colma, per gli istituti di previdenza di cui all’articolo 1 capoverso 2 LFLP340, la
 lacuna di copertura che risulti dall’applicazione della presente modifica e che non
 possa essere colmata in altro modo a causa delle struttura finanziaria particolare dell’istituto di previdenza.
+
 e. Coordinamento con l’11a revisione dell’AVS
 Per quanto concerne l’aumento dell’età ordinaria di pensionamento delle donne
 (art. 13), l’aliquota di conversione (art. 14 e lett. b delle presenti disposizioni transitorie) e gli accrediti di vecchiaia (art. 16), il Consiglio federale procede agli adeguamenti resi necessari dall’entrata in vigore dell’11a revisione dell’AVS in data
@@ -4901,6 +4904,7 @@ Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 posteriore al 1° gennaio 2003 e nel caso in cui il diritto della donna a prestazioni di
 vecchiaia con il compimento dei 65 anni non divenga effettivo nel 2009.
+
 f. Rendite d’invalidità
 1 Le rendite d’invalidità in corso prima dell’entrata in vigore della presente modifica
 
@@ -4961,11 +4965,13 @@ Disposizioni transitorie della modifica del 17 dicembre 2010
 pubblico)347
 a. Determinazione dei gradi di copertura iniziali
 Entro due anni dall’entrata in vigore della presente modifica, l’organo supremo dell’istituto di previdenza determina i gradi di copertura iniziali ai sensi dell’articolo 72a capoverso 1 lettera b.
+
 b. 348 Forma giuridica degli istituti di previdenza
 Gli istituti di previdenza registrati che al momento dell’entrata in vigore della presente modifica rivestono la forma della società cooperativa possono proseguire la
 loro attività sotto questa forma fino al loro scioglimento o alla loro trasformazione in
 una fondazione. A questi istituti si applicano a titolo sussidiario le disposizioni sulla
 società cooperativa di cui agli articoli 828–926 del Codice delle obbligazioni349.
+
 c. Grado di copertura insufficiente
 1 Gli istituti di previdenza degli enti di diritto pubblico che non raggiungono il grado
 
@@ -4987,7 +4993,8 @@ estingue, in deroga all’articolo 26 capoverso 3 della presente legge, nel mome
 cui l’assicurato non percepisce più alcuna rendita dell’AI o tale rendita è ridotta.
 Questa disposizione si applica a tutti i rapporti di previdenza ai sensi dell’articolo 1
 capoverso 2 LFLP352. Al momento della riduzione o della soppressione della rendita
-
+d’invalidità l’assicurato ha diritto a una prestazione d’uscita secondo l’articolo 2
+capoverso 1ter LFLP.
 347
 348
 349
@@ -5008,14 +5015,6 @@ RS 831.42
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-d’invalidità l’assicurato ha diritto a una prestazione d’uscita secondo l’articolo 2
-capoverso 1ter LFLP.
-
-74
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità. LF
-
-831.40
 Allegato
 
 Modifica di leggi federali
@@ -5023,12 +5022,6 @@ Modifica di leggi federali
 
 353
 
+74
+
 Le mod. possono essere consultate alla RU 1983 797.
-
-75
-
-831.40
-
-76
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
