@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "212.11"
 title: "Verordnung über das Zivilstandswesen"
 lang: "de"
-version: "2017-07-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/212.11/versions/1191/show_as_json"
+version: "2017-09-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/212.11/versions/1194/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2280"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Zivilstandswesen
 
-vom 20.05.2003 (Stand 01.07.2017)
+vom 20.05.2003 (Stand 01.09.2017)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -77,13 +77,21 @@ verordnet:
 
 ###### Art. 8a \* Beurkundungen betreffend den Personenstand
 
-<sup>1</sup> Ausländische Entscheidungen und Urkunden sowie Einbürgerungen, Bürgerrechtsentlassungen und -feststellungen werden vom zuständigen Zivilstandsamt beurkundet[^8] \*
+<sup>1</sup> Für die Aufgaben nach Art. 2 Abs. 2 ZStV sind die ordentlichen Zivilstandsämter zuständig[^8]. \*
 
-<sup>2</sup> Urteile der kantonalen Gerichte werden vom zuständigen Zivilstandsamt am Sitz des Gerichtes beurkundet[^9].
+<sup>2</sup> Ausländische Entscheidungen und Urkunden über den Zivilstand auf Grund von Verfügungen der Aufsichtsbehörde werden wie folgt beurkundet[^9]: \*
 
-<sup>3</sup> Namensänderungen, Adoptionen, die Anordung einer Vormundschaft und ihre Aufhebung sowie die testamentarische Anerkennung eines Kindes[^10] werden vom zuständigen Zivilstandsamt des Wohnsitzes der betroffenen Person beurkundet. \*
+- a) \* in den Fällen von Art. 23 Abs. 1 und Abs. 2 lit. a ZStV vom Zivilstandsamt am Heimatort der betroffenen Person;
+- b) \* in den Fällen von Art. 23 Abs. 2 lit. b ZStV vom Zivilsandsamt am Ort des Wohnsitzes der betroffenen Person oder des Ortes, in dem anschliessend eine weitere Amtshandlung vorzunehmen ist;
+- c) \* in den Fällen von Art. 23 Abs. 2 lit. c ZStV vom Zivilstandsamt am Geburtsort der betroffenen Person.
 
-<sup>4</sup> Die Gerichte und Verwaltungsbehörden richten ihre Mitteilungen über die Entscheide an das für die Beurkundung zuständige Zivilstandsamt gemäss den Absätzen 1 bis 3. \*
+<sup>3</sup> Verwaltungsverfügungen des Bundes sowie Einbürgerungen, Bürgerrechtsentlassungen und -feststellungen werden vom Zivilstandsamt am Heimatort der betroffenen Person beurkundet[^10]. \*
+
+<sup>4</sup> Urteile der kantonalen Gerichte werden vom Zivilstandsamt am Sitz des Gerichtes beurkundet. Urteile des Bundesgerichtes werden vom Zivilstandsamt am Sitz der ersten Instanz beurkundet[^11]. \*
+
+<sup>5</sup> Namensänderungen, Adoptionen sowie die testamentarische Anerkennung eines Kindes[^12] werden vom Zivilstandsamt am Sitz der entscheidenden Verwaltungsbehörde beurkundet. \*
+
+<sup>6</sup> Die Gerichte und Verwaltungsbehörden richten ihre Mitteilungen über die Entscheide an das für die Beurkundung zuständige Zivilstandsamt. \*
 
 ###### Art. 9 \* …
 
@@ -91,7 +99,7 @@ verordnet:
 
 <sup>1</sup> Wer beim Tod einer unbekannten Person zugegen war oder die Leiche einer solchen findet, hat die Kantonspolizei ohne Verzug zu benachrichtigen.
 
-<sup>2</sup> Die Kantonspolizei erstattet dem am Todesort zuständigen Zivilstandsamt schriftlich die Anzeige[^11].
+<sup>2</sup> Die Kantonspolizei erstattet dem am Todesort zuständigen Zivilstandsamt schriftlich die Anzeige[^13].
 
 ###### Art. 10 Anzeige eines Todesfalls bei der Wohngemeinde
 
@@ -99,19 +107,19 @@ verordnet:
 
 <sup>2</sup> Mit der Erstattung der Anzeige sind die ärztliche Todesbescheinigung sowie die für die Beurkundung des Todes erforderlichen Dokumente zu übergeben.
 
-<sup>3</sup> Die Dienststelle der Wohnsitzgemeinde, welche die Anzeige entgegennimmt, hat den Todesfall unverzüglich dem zuständigen Zivilstandsamt schriftlich mitzuteilen[^12]. Die Dokumente gemäss Abs. 2 sind beizulegen.
+<sup>3</sup> Die Dienststelle der Wohnsitzgemeinde, welche die Anzeige entgegennimmt, hat den Todesfall unverzüglich dem zuständigen Zivilstandsamt schriftlich mitzuteilen[^14]. Die Dokumente gemäss Abs. 2 sind beizulegen.
 
 ###### Art. 11 Bestattungswesen
 
 <sup>1</sup> Die Zivilstandsämter haben jede Anzeige eines Todesfalls oder Leichenfundes zuhanden der für die Bestattung oder die Ausstellung eines Leichenpasses zuständigen Behörde zu bescheinigen.
 
-<sup>2</sup> Das Departement Gesundheit und Soziales erteilt die Bewilligung zur Bestattung oder zur Ausstellung eines Leichenpasses, wenn die Anzeige des Todes oder des Leichenfundes an das Zivilstandsamt noch nicht erfolgt ist[^13].
+<sup>2</sup> Das Departement Gesundheit und Soziales erteilt die Bewilligung zur Bestattung oder zur Ausstellung eines Leichenpasses, wenn die Anzeige des Todes oder des Leichenfundes an das Zivilstandsamt noch nicht erfolgt ist[^15].
 
-<sup>3</sup> Die Zuständigkeit zur Ausstellung von Leichenpässen richtet sich nach der Verordnung zur Bundesgesetzgebung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige[^14].
+<sup>3</sup> Die Zuständigkeit zur Ausstellung von Leichenpässen richtet sich nach der Verordnung zur Bundesgesetzgebung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige[^16].
 
 ###### Art. 12 Findelkind
 
-<sup>1</sup> Wer ein Kind unbekannter Abstammung findet, hat sofort das Gemeindepräsidium des Auffindungsortes zu benachrichtigen[^15]. Es veranlasst umgehend die polizeilichen Ermittlungen und orientiert das Departement Inneres und Sicherheit.
+<sup>1</sup> Wer ein Kind unbekannter Abstammung findet, hat sofort das Gemeindepräsidium des Auffindungsortes zu benachrichtigen[^17]. Es veranlasst umgehend die polizeilichen Ermittlungen und orientiert das Departement Inneres und Sicherheit.
 
 <sup>2</sup> Fehlen Anhaltspunkte über die Abstammung des Kindes, so überweist das Departement Inneres und Sicherheit die Akten an die Kindes- und Erwachsenenschutzbehörde, welche dem Kind einen Familien- und Vornamen gibt, eine Vormundschaft anordnet und dem Zivilstandsamt schriftliche Anzeige erstattet. \*
 
@@ -131,11 +139,11 @@ verordnet:
 
 ###### Art. 15 Übergangsbestimmung
 
-<sup>1</sup> Die Verzeichnisse über die von auswärts eingegangenen Geburts-, Todes- und Ehescheine (B-Register) gemäss Art. 12 der Verordnung vom 7. Dezember 1987 über das Zivilstandswesen[^16] werden noch bis zum 31. Dezember 2004 geführt.
+<sup>1</sup> Die Verzeichnisse über die von auswärts eingegangenen Geburts-, Todes- und Ehescheine (B-Register) gemäss Art. 12 der Verordnung vom 7. Dezember 1987 über das Zivilstandswesen[^18] werden noch bis zum 31. Dezember 2004 geführt.
 
 ###### Art. 16 Aufhebung bisherigen Rechts; Inkrafttreten
 
-<sup>1</sup> Die Verordnung über das Zivilstandswesen[^17] wird aufgehoben.
+<sup>1</sup> Die Verordnung über das Zivilstandswesen[^19] wird aufgehoben.
 
 <sup>2</sup> Diese Verordnung tritt am 1. Juli 2003 in Kraft. Sie bedarf der Genehmigung des Bundes.
 
@@ -183,6 +191,15 @@ Lf. Nr. / Abl. 836
 | 26.01.2016 | 01.02.2016 | Art. 2a | aufgehoben | 1301 / 2016, S. 132 |
 | 26.01.2016 | 01.02.2016 | Art. 8a Abs. 1 | geändert | 1301 / 2016, S. 132 |
 | 26.01.2016 | 01.02.2016 | Art. 8a Abs. 4 | geändert | 1301 / 2016, S. 132 |
+| 06.06.2017 | 01.09.2017 | Art. 8a Abs. 1 | geändert | 1336 / 2017, S. 698 |
+| 06.06.2017 | 01.09.2017 | Art. 8a Abs. 2 | geändert | 1336 / 2017, S. 698 |
+| 06.06.2017 | 01.09.2017 | Art. 8a Abs. 2, a) | eingefügt | 1336 / 2017, S. 698 |
+| 06.06.2017 | 01.09.2017 | Art. 8a Abs. 2, b) | eingefügt | 1336 / 2017, S. 698 |
+| 06.06.2017 | 01.09.2017 | Art. 8a Abs. 2, c) | eingefügt | 1336 / 2017, S. 698 |
+| 06.06.2017 | 01.09.2017 | Art. 8a Abs. 3 | geändert | 1336 / 2017, S. 698 |
+| 06.06.2017 | 01.09.2017 | Art. 8a Abs. 4 | geändert | 1336 / 2017, S. 698 |
+| 06.06.2017 | 01.09.2017 | Art. 8a Abs. 5 | eingefügt | 1336 / 2017, S. 698 |
+| 06.06.2017 | 01.09.2017 | Art. 8a Abs. 6 | eingefügt | 1336 / 2017, S. 698 |
 | 04.07.2017 | 01.07.2017 | Art. 7b | aufgehoben | 1342 / 2017, S. 852 |
 
 # Änderungstabelle - Nach Artikel
@@ -218,8 +235,17 @@ Lf. Nr. / Abl. 836
 | Art. 8 Abs. 1 | 21.11.2006 | 01.01.2007 | geändert | 968 / 2006, S. 1044 |
 | Art. 8a | 30.11.2004 | 01.01.2005 | eingefügt | 892 / 2004, S. 1064 |
 | Art. 8a Abs. 1 | 26.01.2016 | 01.02.2016 | geändert | 1301 / 2016, S. 132 |
+| Art. 8a Abs. 1 | 06.06.2017 | 01.09.2017 | geändert | 1336 / 2017, S. 698 |
+| Art. 8a Abs. 2 | 06.06.2017 | 01.09.2017 | geändert | 1336 / 2017, S. 698 |
+| Art. 8a Abs. 2, a) | 06.06.2017 | 01.09.2017 | eingefügt | 1336 / 2017, S. 698 |
+| Art. 8a Abs. 2, b) | 06.06.2017 | 01.09.2017 | eingefügt | 1336 / 2017, S. 698 |
+| Art. 8a Abs. 2, c) | 06.06.2017 | 01.09.2017 | eingefügt | 1336 / 2017, S. 698 |
 | Art. 8a Abs. 3 | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
+| Art. 8a Abs. 3 | 06.06.2017 | 01.09.2017 | geändert | 1336 / 2017, S. 698 |
 | Art. 8a Abs. 4 | 26.01.2016 | 01.02.2016 | geändert | 1301 / 2016, S. 132 |
+| Art. 8a Abs. 4 | 06.06.2017 | 01.09.2017 | geändert | 1336 / 2017, S. 698 |
+| Art. 8a Abs. 5 | 06.06.2017 | 01.09.2017 | eingefügt | 1336 / 2017, S. 698 |
+| Art. 8a Abs. 6 | 06.06.2017 | 01.09.2017 | eingefügt | 1336 / 2017, S. 698 |
 | Art. 9 | 30.11.2004 | 01.01.2005 | aufgehoben | 892 / 2004, S. 1064 |
 | Art. 9a | 30.11.2004 | 01.01.2005 | eingefügt | 892 / 2004, S. 1064 |
 | Art. 10 Abs. 1 | 30.11.2004 | 01.01.2005 | geändert | 892 / 2004, S. 1064 |
@@ -236,13 +262,15 @@ Lf. Nr. / Abl. 836
 [^5]: Art. 45 Abs. 1 ZGB
 [^6]: Art. 45a ZGB und Art. 77 ZStV
 [^7]: Art. 15a Abs. 2 und Art. 16 Abs. 6 ZStV
-[^8]: Art. 22 Abs. 4 und Art. 23 Abs. 4 ZStV
-[^9]: Art. 22 Abs. 4 ZStV
-[^10]: Art. 260 Abs. 3 ZGB
-[^11]: Art. 34 ZStV
-[^12]: Art. 78 Abs. 1 und Art. 79 Abs. 2 ZStV
-[^13]: Art. 86 Abs. 2 ZStV
-[^14]: bGS 123.1 (vgl. heute Ausweisverordnung; bGS 123.1)
-[^15]: Art. 2 Ziff. 1 EG zum ZGB
-[^16]: lf. Nr. 259
-[^17]: bGS 212.11 (lf. Nr. 259)
+[^8]: Art. 2 Abs. 3 ZStV
+[^9]: Art. 23 Abs. 4 ZStV
+[^10]: Art. 22 Abs. 4 ZStV
+[^11]: Art. 22 Abs. 4 ZStV
+[^12]: Art. 260 Abs. 3 ZGB
+[^13]: Art. 34 ZStV
+[^14]: Art. 78 Abs. 1 und Art. 79 Abs. 2 ZStV
+[^15]: Art. 86 Abs. 2 ZStV
+[^16]: bGS 123.1 (vgl. heute Ausweisverordnung; bGS 123.1)
+[^17]: Art. 2 Ziff. 1 EG zum ZGB
+[^18]: lf. Nr. 259
+[^19]: bGS 212.11 (lf. Nr. 259)
