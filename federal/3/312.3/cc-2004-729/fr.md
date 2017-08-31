@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Ordonnance du 10 novembre 2004 réglant la communication des décisions pénales prises par les autorités cantonales"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20160701-fr-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20170901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ prises par les autorités cantonales1
 
 312.3
 
-du 10 novembre 2004 (Etat le 1er juillet 2016)
+du 10 novembre 2004 (Etat le 1er septembre 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 445 du code de procédure pénale (CPP)2,3
@@ -306,9 +306,11 @@ Vue d’ensemble des dispositions du droit fédéral énonçant
 l’obligation de communiquer les décisions
 1.
 
-Loi fédérale du 16 décembre 1983 sur l’acquisition d’immeubles par des
-personnes à l’étranger, art. 35 (RS 211.412.41);
+Loi fédérale du 25 septembre 2015 sur le renseignement, art. 74, al. 7
+(RS 121);
 
+1a. Loi fédérale du 16 décembre 1983 sur l’acquisition d’immeubles par des
+personnes à l’étranger, art. 35 (RS 211.412.41);
 2.
 
 Loi du 25 juin 1954 sur les brevets, art. 85, al. 2 (RS 232.14);
@@ -356,9 +358,6 @@ protection civile, art. 70, al. 222 (RS 520.1);
 suisse, art. 15, al. 3 (RS 747.30);
 13. Loi du 3 octobre 1951 sur les stupéfiants, art. 28, al. 223 (RS 812.121);
 14. Loi fédérale du 6 octobre 1995 sur le service civil, art. 78a, al. 1 (RS 824.0);
-15. à 18 …
-19. Loi du 29 avril 1998 sur l’agriculture, art. 166, al. 4 (RS 910.1);
-
 21
 
 22
@@ -368,7 +367,9 @@ suisse, art. 15, al. 3 (RS 747.30);
 
 Mise à jour selon le ch. II 4 de l’annexe à l’O du 22 août 2007 sur la surveillance de la
 révision (RO 2007 3989), le ch. 4 de l’annexe à l’O du 19 oct. 2011 (RO 2011 4759), le
-ch. I de l’O du 2 sept. 2015 (RO 2015 3159) et le ch. III 1 de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+ch. I de l’O du 2 sept. 2015 (RO 2015 3159), le ch. III 1 de l’O du 3 juin 2016
+(RO 2016 1897) et le ch. II 3 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement,
+en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
 Cet al. est abrogé.
 Actuellement: l’art 28 al. 3.
 
@@ -376,6 +377,8 @@ Communication des décisions pénales prises par les autorités cantonales. O
 
 312.3
 
+15. à 18 …
+19. Loi du 29 avril 1998 sur l’agriculture, art. 166, al. 4 (RS 910.1);
 20. Loi du 20 juin 1986 sur la chasse, art. 22, al. 1 (RS 922.0);
 21. Loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels, art. 52,
 al. 1 (RS 935.51);
