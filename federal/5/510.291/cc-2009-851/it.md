@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/851"
 title: "Ordinanza del 4 dicembre 2009 sul Servizio informazioni dell'esercito (O-SIEs)"
 short: "O-SIEs"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/851/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-851-20100101-it-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/851/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-851-20170901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Servizio informazioni dell’esercito
 510.291
 
 (O-SIEs)
-del 4 dicembre 2009 (Stato 1° gennaio 2010)
+del 4 dicembre 2009 (Stato 1° settembre 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 99 della legge militare del 3 febbraio 19951 (LM),
@@ -78,7 +78,7 @@ RS 510.10
 
 510.291
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 c.
 
@@ -104,12 +104,13 @@ Collaborazione con servizi della Confederazione e dei Cantoni
 Il SIEs può mettere i suoi prodotti a disposizione dei servizi interessati della Confederazione e dei Cantoni.
 Art. 5
 
-Collaborazione con il Servizio delle attività informative
-della Confederazione
+Collaborazione con il Servizio delle attività informative della
+Confederazione
 
-1 Il SIEs collabora strettamente con il Servizio delle attività informative della Confederazione (SIC) in particolare negli ambiti tematici comuni secondo gli articoli 1
-della legge federale del 3 ottobre 20082 sul servizio informazioni civile e 99 capoverso 1 LM. Il SIEs e il SIC curano uno scambio regolare di informazioni e si
-sostengono reciprocamente nell’adempimento dei loro compiti.
+1 Il SIEs collabora strettamente con il Servizio delle attività informative della Confe-
+
+derazione (SIC) in particolare negli ambiti tematici comuni secondo la legge federale del 25 settembre 20152 sulle attività informative e l’articolo 99 capoverso 1 LM.3
+Il SIEs e il SIC curano uno scambio regolare di informazioni e si sostengono reciprocamente nell’adempimento dei loro compiti.
 2 SIEs e SIC gestiscono un centro di situazione comune per la rappresentazione e la
 
 valutazione della situazione rilevante in materia di sicurezza. Il SIC assume la direzione organizzativa del centro di situazione. Di principio, il SIEs e il SIC lavorano in
@@ -125,12 +126,15 @@ rete informativa integrata; questa è diretta dal SIC.
 6 In servizio attivo, le competenze del SIEs sono disciplinate dal Consiglio federale.
 
 2
+3
 
 2
 
 RS 121
+Nuovo testo giusta il n. II 10 dell’all. 4 all’O del 16 ago. 2017 sulle attività informative, in
+vigore dal 1° set. 2017 (RU 2017 4151).
 
-Servizio informazioni dell'esercito
+Servizio informazioni dell'esercito. O
 
 Art. 6
 
@@ -141,9 +145,9 @@ Collaborazione con servizi esteri
 1 L’avvio di contatti regolari con servizi informazioni esteri necessita del consenso
 
 del Consiglio federale.
-2 Tutti i contatti con servizi informazioni esteri sono coordinati dal SIC. Al riguardo,
+2 Per il coordinamento dei contatti con servizi informazioni esteri, il SIEs definisce
 
-esso definisce una politica comune in materia di servizi partner e realizza una pianificazione dei contatti.
+con il SIC una politica comune in materia di servizi partner e allestisce una pianificazione dei contatti.4
 3 I contatti con i servizi partner sono di principio gestiti congiuntamente dal SIC e
 
 dal SIEs. Il direttore del SIC può autorizzare eccezioni, in particolare per contatti del
@@ -183,16 +187,22 @@ profili della personalità
 
 Il SIEs può trattare i dati personali necessari in vista di un impiego dell’esercito,
 compresi i dati personali degni di particolare protezione e i profili della personalità:
-a.
 
-per proteggere i militari, i propri collaboratori, la propria infrastruttura e le
-proprie fonti da attività che minacciano la sicurezza o dalle attività dei servizi segreti;
+4
+
+Nuovo testo giusta il n. 4 dell’all. all’O del 16 ago. 2017 concernente la vigilanza sulle
+attività informative, in vigore dal 1° set. 2017 (RU 2017 4231).
 
 3
 
 510.291
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
+
+a.
+
+per proteggere i militari, i propri collaboratori, la propria infrastruttura e le
+proprie fonti da attività che minacciano la sicurezza o dalle attività dei servizi segreti;
 
 b.
 
@@ -212,7 +222,7 @@ Deroga alla pubblicazione delle collezioni di dati
 
 collezioni di dati allestite nel quadro della ricerca di informazioni giusta
 l’articolo 99 capoverso 2 LM non sono elencate nel registro delle collezioni di dati
-ai sensi dell’articolo 11a della legge federale del 19 giugno 19923 sulla protezione
+ai sensi dell’articolo 11a della legge federale del 19 giugno 19925 sulla protezione
 dei dati qualora ciò dovesse pregiudicare la ricerca di informazioni.
 
 2 Il SIEs informa in maniera generale l’Incaricato federale della protezione dei dati e
@@ -246,6 +256,10 @@ Art. 11
 caso a una ponderazione tra gli interessi delle fonti da proteggere e quelli dell’organo che richiede le informazioni.
 2 Sono fonti informative in particolare:
 
+5
+
+4
+
 a.
 
 le persone che comunicano al SIEs informazioni rilevanti in materia di protezione dello Stato o informazioni sensibili di altro genere;
@@ -254,23 +268,19 @@ b.
 
 gli organi di sicurezza svizzeri ed esteri con i quali il SIEs collabora; e
 
+RS 235.1
+
+Servizio informazioni dell'esercito. O
+
 c.
+
+510.291
 
 l’esplorazione radio.
 
 3 In occasione della ponderazione di cui al capoverso 1 devono essere osservati i
 
 principi seguenti:
-3
-
-4
-
-RS 235.1
-
-Servizio informazioni dell'esercito
-
-510.291
-
 a.
 
 l’identità delle persone la cui integrità fisica o psichica, oppure quella dei
@@ -302,67 +312,10 @@ Art. 12
 Principi
 
 1 Il SIEs assicura esso stesso un controllo della legalità del proprio operato.
-2 Il
+2 La vigilanza sul SIEs in virtù dell’articolo 99 capoverso 5 LM incombe all’Auto-
 
-controllo amministrativo incombe alla Vigilanza sulle attività informative
-secondo l’articolo 32 dell’ordinanza del del 4 dicembre 20094 sul Servizio delle
-attività informative della Confederazione.
-Art. 13
-
-Vigilanza sulle attività informative
-
-1 La Vigilanza sulle attività informative è un organo di controllo interno del DDPS.
-2 Verifica le attività del SIEs per quanto riguarda la legalità, l’opportunità e l’effi-
-
-cacia. In tale contesto, considera le priorità determinate dal fabbisogno di informazioni delle autorità politiche.
-Art. 14
-
-Diritto di accesso e diritto di consultazione degli atti della Vigilanza
-sulle attività informative
-
-1 I collaboratori del SIEs sono tenuti a dare informazioni complete e veritiere alla
-
-Vigilanza sulle attività informative e a concedere la consultazione degli atti e dei
-sistemi d’informazione. In tale ambito sono svincolati dal segreto d’ufficio.
-
-4
-
-RS 121.1
-
-5
-
-510.291
-
-Organizzazione e amministrazione
-
-2 Nel quadro del suo obbligo di controllo, la Vigilanza sulle attività informative può
-
-chiedere informazioni e consultare atti presso altri servizi della Confederazione, per
-quanto tali informazioni presentino un nesso con la collaborazione tra detti servizi e
-il SIEs.
-3 Ai
-
-collaboratori della Confederazione non può derivare alcun pregiudizio da
-quanto abbiano veridicamente dichiarato alla Vigilanza sulle attività informative.
-Art. 15
-
-Piano dei controlli e rapporti
-
-1 La Vigilanza sulle attività informative realizza ogni anno un piano dei controlli.
-
-Quest’ultimo necessita dell’approvazione del capo del DDPS.
-2 La Vigilanza sulle attività informative armonizza il piano dei controlli con il con-
-
-trollo parlamentare.
-3 Il capo del DDPS può autorizzare eccezionalmente controlli al di fuori del piano
-
-dei controlli.
-4 La Vigilanza sulle attività informative presenta annualmente al capo del DDPS un
-
-rapporto sui controlli eseguiti.
-5 Il capo del DDPS informa annualmente il Consiglio federale e la vigilanza parla-
-
-mentare.
+rità di vigilanza indipendente sulle attività informative.6
+Art. 13 a 157
 
 Sezione 8: Archiviazione
 Art. 16
@@ -372,19 +325,25 @@ Obbligo di archiviazione
 1 Il SIEs offre all’Archivio federale, per l’archiviazione, i dati non più necessari o
 
 destinati alla distruzione.
-2 Non offre per l’archiviazione i dati e i documenti classificati provenienti da rela-
 
-zioni dirette con servizi di sicurezza esteri e quelli provenienti dalla ricerca di informazioni operativa. D’intesa con l’Archivio federale, li conserva internamente e li
-distrugge dopo 45 anni.
+6
+7
+
+Nuovo testo giusta il n. 4 dell’all. all’O del 16 ago. 2017 concernente la vigilanza sulle
+attività informative, in vigore dal 1° set. 2017 (RU 2017 4231).
+Abrogati dal n. 4 dell’all. all’O del 16 ago. 2017 concernente la vigilanza sulle attività
+informative, con effetto dal 1° set. 2017 (RU 2017 4231).
+
+5
+
+510.291
+
+Organizzazione e amministrazione militare
+
+2 ...8
 3 Distrugge i dati considerati senza valore archivistico dall’Archivio federale. Sono
 
 fatte salve altre disposizioni legali in materia di distruzione di dati.
-
-6
-
-Servizio informazioni dell'esercito
-
-510.291
 
 Sezione 9: Disposizioni finali
 Art. 17
@@ -411,10 +370,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-7
-
-510.291
-
 8
 
-Organizzazione e amministrazione
+6
+
+Abrogato dal n. 4 dell’all. all’O del 16 ago. 2017 concernente la vigilanza sulle attività
+informative, con effetto dal 1° set. 2017 (RU 2017 4231).
