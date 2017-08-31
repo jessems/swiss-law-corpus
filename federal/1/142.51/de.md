@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/301"
 title: "Bundesgesetz vom 20. Juni 2003 über das Informationssystem für den Ausländer- und den Asylbereich (BGIAA)"
 short: "BGIAA"
 lang: "de"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20161001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-301-20161001-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-301-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ausländer- und den Asylbereich
 142.51
 
 (BGIAA)
-vom 20. Juni 2003 (Stand am 1. Oktober 2016)
+vom 20. Juni 2003 (Stand am 1. September 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 121 Absatz 1 der Bundesverfassung1,
@@ -423,6 +423,17 @@ werden.
 3 Folgende Behörden oder Stellen können zur Erfüllung ihrer gesetzlichen Aufgaben
 
 auf die biometrischen Daten des Informationssystems zugreifen:
+a.
+
+das SEM;
+
+b.
+
+die Ausweise ausstellenden Behörden.
+
+4 Die Behörden übermitteln der mit der Ausfertigung der Ausweise betrauten Stelle
+
+die zur Erfüllung ihres Auftrags erforderlichen Daten.
 
 43
 
@@ -433,14 +444,6 @@ auf die biometrischen Daten des Informationssystems zugreifen:
 47
 
 6
-
-a.
-
-das SEM;
-
-b.
-
-die Ausweise ausstellenden Behörden.
 
 Fassung gemäss Ziff. I der V vom 12. April 2006 über die Anpassung des BGIAA infolge
 der Zusammenlegung der Bundesämter IMES und BFF, in Kraft seit 29. Mai 2006
@@ -458,9 +461,6 @@ Informationssystem für den Ausländer- und den Asylbereich. BG
 
 142.51
 
-4 Die Behörden übermitteln der mit der Ausfertigung der Ausweise betrauten Stelle
-
-die zur Erfüllung ihres Auftrags erforderlichen Daten.
 5 Das SEM darf die biometrischen Daten im Rahmen der Amtshilfe zur Identifikati-
 
 on von Opfern von Unfällen, von Naturkatastrophen und von Gewalttaten sowie von
@@ -487,9 +487,7 @@ a.51 den kantonalen und kommunalen Ausländerbehörden, den kantonalen und
 kommunalen Polizeibehörden, den kantonalen Sozialhilfe-, Arbeitsmarktund Bürgerrechtsbehörden für ihre Aufgaben im Ausländerbereich sowie
 den kantonalen und kommunalen Polizeibehörden zur Personenidentifikation;
 b.52 …
-c.
-
-48
+c.53 den Bundesbehörden im Bereich des Polizeiwesens ausschliesslich zur Personenidentifikation in den Bereichen des polizeilichen Nachrichtenaustausches, der sicherheits- und gerichtspolizeilichen Ermittlungen, bei Auslieferungsverfahren, bei Rechts- und Amtshilfe, bei der stellvertretenden Straf48
 
 49
 
@@ -499,7 +497,7 @@ c.
 
 52
 
-den Bundesbehörden im Bereich der inneren Sicherheit und des Polizeiwesens:
+53
 
 Fassung gemäss Ziff. I der V vom 12. April 2006 über die Anpassung des BGIAA infolge
 der Zusammenlegung der Bundesämter IMES und BFF, in Kraft seit 29. Mai 2006
@@ -517,6 +515,8 @@ Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Anpassung von Besti
 Aufgehoben durch Ziff. I der V vom 12. April 2006 über die Anpassung des BGIAA
 infolge der Zusammenlegung der Bundesämter IMES und BFF, mit Wirkung seit
 29. Mai 2006 (AS 2006 1941).
+Fassung gemäss Anhang Ziff. II 2 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in
+Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
 
 7
 
@@ -524,19 +524,10 @@ infolge der Zusammenlegung der Bundesämter IMES und BFF, mit Wirkung seit
 
 Migration
 
-1.
-
-2.
-
-ausschliesslich zur Personenidentifikation in den Bereichen des polizeilichen Nachrichtenaustausches, der sicherheits- und gerichtspolizeilichen Ermittlungen, bei Auslieferungsverfahren, bei Rechts- und Amtshilfe, bei der stellvertretenden Strafverfolgung und Strafvollstreckung,
-bei der Bekämpfung der Geldwäscherei, des Drogenhandels und des
-organisierten Verbrechens, bei der Kontrolle von Ausweisschriften, bei
-Nachforschungen nach vermissten Personen sowie bei der Kontrolle der
-RIPOL-Eingaben nach der RIPOL-Verordnung vom 19. Juni 199553,
-zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren und
-äusseren Sicherheit der Schweiz nach dem Bundesgesetz vom 21. März
-199754 über Massnahmen zur Wahrung der inneren Sicherheit;
-
+verfolgung und Strafvollstreckung, bei der Bekämpfung der Geldwäscherei,
+des Drogenhandels und des organisierten Verbrechens, bei der Kontrolle von
+Ausweisschriften, bei Nachforschungen nach vermissten Personen sowie bei
+der Kontrolle der Eingaben im automatisierten Fahndungssystem nach Artikel 15 des Bundesgesetzes vom 13. Juni 200854 über die polizeilichen Informationssysteme (BPI);
 d.
 
 den Beschwerdeinstanzen des Bundes für die Instruktion der bei ihnen eingegangenen Beschwerden;
@@ -570,58 +561,65 @@ Quellensteuer;
 j.55 den Zivilstandsämtern und ihren Aufsichtsbehörden: zur Personenidentifikation im Zusammenhang mit Zivilstandsereignissen, für die Vorbereitung
 einer Eheschliessung oder Eintragung der Partnerschaft sowie zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97a Absatz 1 des Zivilgesetzbuches56 und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom
 18. Juni 200457;
-
-53
+k.58 der Zeugenschutzstelle des Bundes gemäss dem Bundesgesetz vom
+23. Dezember 201159 über den ausserprozessualen Zeugenschutz zur Erfüllung ihrer Aufgaben;
+l.60 dem Nachrichtendienst des Bundes ausschliesslich zur Personenidentifikation für das frühzeitige Erkennen und Verhindern von Bedrohungen für die
 54
 55
 56
 57
+58
+59
+60
 
 8
 
-[AS 1995 3641, 1996 2685 Anhang 3 Ziff. 3, 2000 2951, 2004 4813 Anhang Ziff. 8,
-2006 937. AS 2008 5013 Art. 24]. Siehe heute die V vom 15. Okt. 2008 (SR 361.0).
-SR 120
+SR 361
 Eingefügt durch Ziff. II 1 des BG vom 12. Juni 2009 (Unterbindung von Ehen bei rechtswidrigem Aufenthalt), in Kraft seit 1. Jan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
 SR 210
 SR 211.231
+Eingefügt durch Anhang Ziff. 2 des BG vom 23. Dez. 2011 über den ausserprozessualen
+Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6715; BBl 2011 1).
+SR 312.2
+Eingefügt durch Anhang Ziff. 2 des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme) (AS 2015 3023;
+BBl 2013 2561). Fassung gemäss Anhang Ziff. II 2 des Nachrichtendienstgesetzes vom
+25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
 
 Informationssystem für den Ausländer- und den Asylbereich. BG
 
 142.51
 
-k.58 der Zeugenschutzstelle des Bundes gemäss dem Bundesgesetz vom
-23. Dezember 201159 über den ausserprozessualen Zeugenschutz zur Erfüllung ihrer Aufgaben;
-l.60 den Visumbehörden zur Prüfung der Visumgesuche.
+innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a des
+Nachrichtendienstgesetzes vom 25. September 201561 (NDG) sowie zur Erfüllung seiner Aufgaben bei Überprüfungen im Zusammenhang mit der Gefährdung der inneren oder äusseren Sicherheit nach Artikel 14 Buchstabe d
+BüG62, nach dem AuG63 und dem AsylG64.
 2 Das SEM kann die von ihm oder in seinem Auftrag im Informationssystem bear-
 
 beiteten Daten des Asylbereichs folgenden Behörden durch ein Abrufverfahren
-zugänglich machen:61
-a.62 den kantonalen und kommunalen Ausländerbehörden, den kantonalen und
+zugänglich machen:65
+a.66 den kantonalen und kommunalen Ausländerbehörden, den kantonalen und
 kommunalen Polizeibehörden, den kantonalen Sozialhilfe- und Arbeitsmarktbehörden für ihre Aufgaben im Asylbereich sowie den kantonalen und
 kommunalen Polizeibehörden zur Personenidentifikation;
-b.63 …
-
-58
-59
-60
+b.67 …
+c.68 den Bundesbehörden im Bereich des Polizeiwesens:
+1. ausschliesslich zur Personenidentifikation in den Bereichen des polizeilichen Nachrichtenaustausches, der sicherheits- und gerichtspolizeilichen Ermittlungen, bei Auslieferungsverfahren, bei Rechts- und
+Amtshilfe, bei der stellvertretenden Strafverfolgung und Strafvollstreckung, bei der Bekämpfung der Geldwäscherei, des Drogenhandels und
+des organisierten Verbrechens, bei der Kontrolle von Ausweisschriften,
+bei Nachforschungen nach vermissten Personen, bei der Kontrolle der
+Eingaben im automatisierten Fahndungssystem nach Artikel 15 BPI
+sowie der Begutachtung der Asylunwürdigkeit nach Artikel 53 AsylG,
+2. zur Erfüllung ihrer Aufgaben nach Artikel 99 AsylG;
 
 61
-
 62
-
 63
+64
+65
 
-c.
+66
 
-den Bundesbehörden im Bereich der inneren Sicherheit und des Polizeiwesens:
-1. ausschliesslich zur Personenidentifikation in den Bereichen des polizeilichen Nachrichtenaustausches, der sicherheits- und gerichtspolizeilichen Ermittlungen, bei Auslieferungsverfahren, bei Rechts- und Amtshilfe, bei der stellvertretenden Strafverfolgung und Strafvollstreckung,
-bei der Bekämpfung der Geldwäscherei, des Drogenhandels und des
-organisierten Verbrechens, bei der Kontrolle von Ausweisschriften, bei
-Nachforschungen nach vermissten Personen, bei der Kontrolle der
-RIPOL-Eingaben nach der RIPOL-Verordnung vom 19. Juni 1995 sowie
-der Begutachtung der Asylunwürdigkeit nach Artikel 53 des AsylG,
-2. zur Erfüllung ihrer Aufgaben nach Artikel 99 des AsylG;
+67
+
+68
 
 d.
 
@@ -637,11 +635,15 @@ f.
 
 der Eidgenössischen Finanzkontrolle zur Wahrung der Finanzaufsicht;
 
-Eingefügt durch Anhang Ziff. 2 des BG vom 23. Dez. 2011 über den ausserprozessualen
-Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6715; BBl 2011 1).
-SR 312.2
-Eingefügt durch Anhang Ziff. 2 des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit
-1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
+g.
+
+der zentralen Ausgleichsstelle zur Abklärung von Leistungsgesuchen sowie
+zur Zuteilung und Überprüfung der AHV-Versichertennummer;
+
+SR 121
+SR 141.0
+SR 142.20
+SR 142.31
 Fassung gemäss Ziff. I der V vom 12. April 2006 über die Anpassung des BGIAA infolge
 der Zusammenlegung der Bundesämter IMES und BFF, in Kraft seit 29. Mai 2006
 (AS 2006 1941).
@@ -650,37 +652,38 @@ Fassung gemäss Ziff. I 2 des BG vom 18. Juni 2010 über die Anpassung von Besti
 Aufgehoben durch Ziff. I der V vom 12. April 2006 über die Anpassung des BGIAA
 infolge der Zusammenlegung der Bundesämter IMES und BFF, mit Wirkung seit
 29. Mai 2006 (AS 2006 1941).
+Fassung gemäss Anhang Ziff. II 2 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in
+Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
 
 9
 
 142.51
+h.
 
 Migration
-
-g.
-
-der zentralen Ausgleichsstelle zur Abklärung von Leistungsgesuchen sowie
-zur Zuteilung und Überprüfung der AHV-Versichertennummer;
-
-h.
 
 den kantonalen Steuerbehörden für ihre Aufgaben bei der Erhebung der
 Quellensteuer;
 
-i.64 den Zivilstandsämtern und ihren Aufsichtsbehörden: zur Personenidentifikation im Zusammenhang mit Zivilstandsereignissen, für die Vorbereitung
+i.69 den Zivilstandsämtern und ihren Aufsichtsbehörden: zur Personenidentifikation im Zusammenhang mit Zivilstandsereignissen, für die Vorbereitung
 einer Eheschliessung oder Eintragung der Partnerschaft sowie zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97a Absatz 1 des Zivilgesetzbuches und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom
 18. Juni 2004;
-j.65 der Zeugenschutzstelle des Bundes gemäss dem Bundesgesetz vom
+j.70 der Zeugenschutzstelle des Bundes gemäss dem Bundesgesetz vom
 23. Dezember 2011 über den ausserprozessualen Zeugenschutz zur Erfüllung ihrer Aufgaben;
-k.66 den Visumbehörden zur Überprüfung, ob eine Visumgesuchstellerin oder ein
-Visumgesuchsteller ein Asylverfahren durchläuft oder durchlaufen hat.
+k.71 den Visumbehörden zur Überprüfung, ob eine Visumgesuchstellerin oder ein
+Visumgesuchsteller ein Asylverfahren durchläuft oder durchlaufen hat;
+l.72 dem Nachrichtendienst des Bundes ausschliesslich zur Personenidentifikation für das frühzeitige Erkennen und Verhindern von Bedrohungen für die
+innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a NDG
+sowie zur Erfüllung seiner Aufgaben bei Überprüfungen im Zusammenhang
+mit der Gefährdung der inneren oder äusseren Sicherheit nach Artikel 14
+Buchstabe d BüG, nach dem AuG und dem AsylG.
 Art. 10
 
 Gewährung des Zugriffes
 
 1 Der Entscheid über die Gewährung des Zugriffs zum Informationssystem an die in
 
-Artikel 9 aufgeführten Behörden obliegt dem SEM.67
+Artikel 9 aufgeführten Behörden obliegt dem SEM.73
 2 Die
 
 Mitarbeitenden der zugriffsberechtigten Behörden erhalten auf Antrag hin
@@ -693,21 +696,17 @@ Gewährung des Zugriffs an beauftragte Dritte
 1 Beauftragen das SEM oder die nach Artikel 7 Absatz 1 am Informationssystem
 
 beteiligten Behörden einen Dritten auf Grund einer gesetzlichen Ermächtigung mit
-der Erfüllung von Aufgaben nach dem AuG68, dem AsylG69 oder dem BüG70, so
-kann das nach Artikel 3 Absatz 2 oder 3 zuständige Bundesamt diesem Dritten durch
-ein Abrufverfahren den Zugriff auf diejenigen im Informationssystem bearbeiteten
-Personendaten gewähren, welche dieser zur Erfüllung seiner gesetzlichen Aufgaben
-benötigt.71
-64
-65
-66
-
-67
-
-68
+der Erfüllung von Aufgaben nach dem AuG74, dem AsylG75 oder dem BüG76, so
 69
 70
 71
+
+72
+73
+
+74
+75
+76
 
 10
 
@@ -716,22 +715,26 @@ Eingefügt durch Anhang Ziff. 2 des BG vom 23. Dez. 2011 über den ausserprozess
 Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6715; BBl 2011 1).
 Eingefügt durch Anhang Ziff. 2 des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit
 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
+Eingefügt durch Anhang Ziff. II 2 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in
+Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
 Fassung gemäss Ziff. I der V vom 12. April 2006 über die Anpassung des BGIAA infolge
 der Zusammenlegung der Bundesämter IMES und BFF, in Kraft seit 29. Mai 2006
 (AS 2006 1941).
 SR 142.20
 SR 142.31
 SR 141.0
-Fassung gemäss Anhang Ziff. II 2 des BG vom 16. Dez. 2005 über Ausländerinnen und
-Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
 
 Informationssystem für den Ausländer- und den Asylbereich. BG
 
 142.51
 
+kann das nach Artikel 3 Absatz 2 oder 3 zuständige Bundesamt diesem Dritten durch
+ein Abrufverfahren den Zugriff auf diejenigen im Informationssystem bearbeiteten
+Personendaten gewähren, welche dieser zur Erfüllung seiner gesetzlichen Aufgaben
+benötigt.77
 2 Das SEM kontrolliert, ob die beauftragten Dritten die anwendbaren Vorschriften
 
-über den Datenschutz und die Informatiksicherheit einhalten.72
+über den Datenschutz und die Informatiksicherheit einhalten.78
 3 Der Bundesrat regelt die Einzelheiten.
 
 4. Abschnitt: Bekanntgabe von Daten
@@ -742,9 +745,9 @@ Rückübernahme durch Kantone
 1 Das Eidgenössische Justiz- und Polizeidepartement kann die zuständigen kantona-
 
 len Behörden zum Zwecke der Rationalisierung ermächtigen, Daten von Personen,
-für die sie nach dem AuG73, dem AsylG74 oder dem BüG75 zuständig sind, in ihre
-eigenen Informationssysteme zu übernehmen.76
-2 Das Gesuch ist beim SEM einzureichen.77
+für die sie nach dem AuG79, dem AsylG80 oder dem BüG81 zuständig sind, in ihre
+eigenen Informationssysteme zu übernehmen.82
+2 Das Gesuch ist beim SEM einzureichen.83
 
 Art. 13
 
@@ -753,7 +756,21 @@ Bekanntgabe von elektronischen Datensätzen oder Listen
 1 Das SEM kann die von ihm oder in seinem Auftrag im Informationssystem bear-
 
 beiteten Personendaten aus dem Ausländerbereich folgenden Behörden oder Organisationen zur Erfüllung ihrer gesetzlichen Aufgaben in Form von elektronischen
-Datensätzen oder Listen bekanntgeben:78
+Datensätzen oder Listen bekanntgeben:84
+
+77
+78
+
+79
+80
+81
+82
+83
+
+84
+
+85
+
 a.
 
 den Behörden nach Artikel 9 Absatz 1;
@@ -761,28 +778,14 @@ den Behörden nach Artikel 9 Absatz 1;
 b.
 
 der für die Führung der Statistik gemäss dem Bundesstatistikgesetz vom
-9. Oktober 199279 zuständigen Bundesbehörde;
+9. Oktober 199285 zuständigen Bundesbehörde;
 
 c.
 
 den beauftragten Dritten nach Artikel 11.
 
-2 Das SEM kann die von ihm oder in seinem Auftrag im Informationssystem bear-
-
-beiteten Personendaten aus dem Asylbereich folgenden Behörden oder Organisationen zur Erfüllung ihrer gesetzlichen Aufgaben in Form von elektronischen Datensätzen oder Listen bekanntgeben:80
-72
-
-73
-74
-75
-76
-77
-
-78
-
-79
-80
-
+Fassung gemäss Anhang Ziff. II 2 des BG vom 16. Dez. 2005 über Ausländerinnen und
+Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
 Fassung gemäss Ziff. I der V vom 12. April 2006 über die Anpassung des BGIAA infolge
 der Zusammenlegung der Bundesämter IMES und BFF, in Kraft seit 29. Mai 2006
 (AS 2006 1941).
@@ -798,9 +801,6 @@ Fassung gemäss Ziff. I der V vom 12. April 2006 über die Anpassung des BGIAA i
 der Zusammenlegung der Bundesämter IMES und BFF, in Kraft seit 29. Mai 2006
 (AS 2006 1941).
 SR 431.01
-Fassung gemäss Ziff. I der V vom 12. April 2006 über die Anpassung des BGIAA infolge
-der Zusammenlegung der Bundesämter IMES und BFF, in Kraft seit 29. Mai 2006
-(AS 2006 1941).
 
 11
 
@@ -808,6 +808,9 @@ der Zusammenlegung der Bundesämter IMES und BFF, in Kraft seit 29. Mai 2006
 
 Migration
 
+2 Das SEM kann die von ihm oder in seinem Auftrag im Informationssystem bear-
+
+beiteten Personendaten aus dem Asylbereich folgenden Behörden oder Organisationen zur Erfüllung ihrer gesetzlichen Aufgaben in Form von elektronischen Datensätzen oder Listen bekanntgeben:86
 a.
 
 den Behörden nach Artikel 9 Absatz 2;
@@ -824,7 +827,7 @@ den beauftragten Dritten nach Artikel 11;
 d.
 
 der Schweizerischen Flüchtlingshilfe zur Koordination der den zugelassenen
-Hilfswerken nach dem AsylG81 übertragenen Aufgaben;
+Hilfswerken nach dem AsylG87 übertragenen Aufgaben;
 
 e.
 
@@ -837,42 +840,39 @@ der Schweizerischen Ausgleichskasse und den kantonalen Ausgleichskassen
 für ihre Aufgaben im Bereich der Finanzierung der AHV-Mindestbeiträge
 für nicht erwerbstätige Asylsuchende.
 
-Art. 1482
+Art. 1488
 
 Bekanntgabe im Einzelfall
 
 Das SEM kann auf schriftliches und begründetes Gesuch hin im Einzelfall weiteren
 Behörden diejenigen Personendaten aus dem Informationssystem bekanntgeben, die
 diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
-Art. 1583
+Art. 1589
 
 Bekanntgabe ins Ausland
 
-Die Bekanntgabe von Daten ins Ausland richtet sich nach Artikel 6 DSG84, den
-Artikeln 105–107, 111a–111d und 111i AuG85 sowie den Artikeln 97, 98, 102abis 86,
-102b und 102c87 AsylG88.
+Die Bekanntgabe von Daten ins Ausland richtet sich nach Artikel 6 DSG90, den
+Artikeln 105–107, 111a–111d und 111i AuG91 sowie den Artikeln 97, 98, 102abis 92,
+102b und 102c93 AsylG94.
 
-5. Abschnitt: Vollzugsbestimmungen
-Art. 16
-
-Aufsichtspflicht des kantonalen Kontrollorgans
-
-Das kantonale Kontrollorgan (Art. 37 Abs. 2 DSG89) überwacht in seinem Zuständigkeitsbereich die Einhaltung des Datenschutzes.
-
-81
-82
-
-83
-
-84
-85
 86
+
 87
 88
+
 89
+
+90
+91
+92
+93
+94
 
 12
 
+Fassung gemäss Ziff. I der V vom 12. April 2006 über die Anpassung des BGIAA infolge
+der Zusammenlegung der Bundesämter IMES und BFF, in Kraft seit 29. Mai 2006
+(AS 2006 1941).
 SR 142.31
 Fassung gemäss Ziff. I der V vom 12. April 2006 über die Anpassung des BGIAA infolge
 der Zusammenlegung der Bundesämter IMES und BFF, in Kraft seit 29. Mai 2006
@@ -886,13 +886,18 @@ Siehe SR 362 Art. 3 Ziff. 2 und Ziff. V der Änd. vom 16. Dez. 2005 des AsylG
 (AS 2006 4745)
 Siehe SR 362 Art. 3 Ziff. 2
 SR 142.31
-SR 235.1
 
 Informationssystem für den Ausländer- und den Asylbereich. BG
 
-Art. 17
-
 142.51
+
+5. Abschnitt: Vollzugsbestimmungen
+Art. 16
+
+Aufsichtspflicht des kantonalen Kontrollorgans
+
+Das kantonale Kontrollorgan (Art. 37 Abs. 2 DSG95) überwacht in seinem Zuständigkeitsbereich die Einhaltung des Datenschutzes.
+Art. 17
 
 Ausführungsbestimmungen
 
@@ -920,13 +925,13 @@ Art. 18
 
 Änderung bisherigen Rechts
 
-…90
-Art. 18a91
+…96
+Art. 18a97
 
 Übergangsbestimmungen zur Änderung vom 11. Dezember 2009
 
 Bis zu ihrer Aufhebung zum Zeitpunkt der Einführung des neuen nationalen Visumsystems lauten die Artikel 4 Absatz 1 Buchstabe c und 8a wie folgt:
-…92
+…98
 Art. 19
 
 Referendum und Inkrafttreten
@@ -934,14 +939,15 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 29. Mai 200693
+Datum des Inkrafttretens: 29. Mai 200699
+95
+96
+97
 
-90
-91
+98
+99
 
-92
-93
-
+SR 235.1
 Die Änderungen können unter AS 2006 1931 konsultiert werden.
 Eingefügt durch Art. 2 Ziff. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die
 Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung und des Beschlusses über das Visa-Informationssystem (VIS), in
@@ -955,47 +961,47 @@ BRB vom 12. April 2006
 
 Migration
 
-Anhang94
+Anhang100
 (Art. 3 Abs. 2 Bst. c)
 
 1. Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
-94
+100
 
-95
-96
-97
-98
-99
+101
+102
+103
+104
+105
 
 14
 
 a.
 
-Abkommen vom 26. Oktober 200495 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+Abkommen vom 26. Oktober 2004101 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
 und Entwicklung des Schengen-Besitzstands (SAA);
 
 b.
 
-Abkommen vom 26. Oktober 200496 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 2004102 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-Übereinkommen vom 17. Dezember 200497 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004103 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 d.
 
-Abkommen vom 28. April 200598 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+Abkommen vom 28. April 2005104 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
 und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
 
 e.
 
-Protokoll vom 28. Februar 200899 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+Protokoll vom 28. Februar 2008105 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der
 Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
@@ -1015,32 +1021,32 @@ Informationssystem für den Ausländer- und den Asylbereich. BG
 2. Dublin-Assoziierungsabkommen
 Die Dublin-Assoziierungsabkommen umfassen:
 
-100
-101
-102
-103
+106
+107
+108
+109
 
 a.
 
-Abkommen vom 26. Oktober 2004100 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Abkommen vom 26. Oktober 2004106 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
 Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
 einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
 
 b.
 
-Übereinkommen vom 17. Dezember 2004101 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004107 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 c.
 
-Protokoll vom 28. Februar 2008102 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
+Protokoll vom 28. Februar 2008108 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
 
 d.
 
-Protokoll vom 28. Februar 2008103 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Protokoll vom 28. Februar 2008109 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
 Schweiz gestellten Asylantrags.
 
