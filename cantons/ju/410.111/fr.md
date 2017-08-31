@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/47173/fr"
+version: "2017-09-01"
+source: "https://www.lexfind.ch/tolv/47176/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -1392,59 +1392,59 @@ dispositions sur l'ouverture et la fermeture de classes s'appliquent.
 
 217 à 219.
 Art. 9642)
-b) Ecole
-enfantine et
-primaire
+b) Ecole primaire
 
-Art. 9741) 1 Le nombre de classes du cercle d'école enfantine et primaire est
-déterminé selon le tableau suivant :
+Art. 9741)65) 1 Le nombre de classes du cercle d'école primaire est déterminé
+selon le tableau suivant :
 
 24
 
 410.111
+
 Effectif probable des élèves du cercle
 
-56 à
-75 à
-96 à
-115 à
-138 à
-161 à
-190 à
-209 à
-228 à
+Nombre de classes du cercle
 
-Nombre de classes
-du cercle
-
-74
-95
-114
-137
-160
-189
-210
-231
-252
+56 à 74
 
 4
+
+75 à 95
+
 5
+
+96 à 114
+
 6
+
+115 à 137
+
 7
+
+138 à 160
+
 8
+
+161 à 189
+
 9
+
+190 à 210
+
 10
+
+211 à 231
+
 11
+
+232 à 252
+
 12
 
 2 Dès douze classes, le nombre de classes au tableau ci-dessus progresse
 
-d'une unité par tranche de dix-neuf à vingt et un élèves.
-3 Lorsque l’effectif probable d’une classe est inférieur à 14, le Département
-
-peut déroger au nombre de classes fixé selon les alinéas précédents. Cas
-échéant, les dispositions sur l’ouverture et la fermeture de classes
-s’appliquent.58)
+d'une unité par tranche entamée ou entière de dix-neuf élèves, conformément
+à l'annexe.
 c) Ecole
 secondaire
 
@@ -1457,18 +1457,28 @@ du degré considéré
 Nombre de modules du cercle
 pour le degré considéré
 
-Jusqu'à 51
-52 à 102
-103 à 153
-154 à 204
-205 à 255
-Plus de 255
+jusqu'à 51
 
 1
+
+52 à 102
+
 2
+
+103 à 153
+
 3
+
+154 à 204
+
 4
+
+205 à 255
+
 5
+
+plus de 255
+
 6
 
 2 En principe, l'effectif d'un module de deux classes comprend au maximum
@@ -2738,9 +2748,7 @@ Art. 202 1 L'enseignant collabore avec ses collègues et les autorités scolaire
 locales pour l'organisation et l'animation des activités parascolaires telles que
 camps de sport, voyages d'étude, courses scolaires, semaines hors cadre,
 activités culturelles et sociales.
-2 Toute activité parascolaire fait l'objet d'une approbation
-
-de la commission
+2 Toute activité parascolaire fait l'objet d'une approbation de la commission
 
 d'école et d'une information aux parents.
 3 L'enseignant qui conduit une activité scolaire hors de l'école en informe le
@@ -3921,12 +3929,226 @@ effets jusqu'au 31 juillet 2019.
 
 410.111
 
+Annexe66)
+Détermination du nombre de classes d'un cercle scolaire
+primaire
+A partir de treize classes, le nombre de classes d’un cercle scolaire primaire
+est déterminé selon le tableau suivant :
+Effectif probable des élèves
+du cercle
+
+Nombre de classes
+du cercle
+
+253 à 271
+
+13
+
+272 à 290
+
+14
+
+291 à 309
+
+15
+
+310 à 328
+
+16
+
+329 à 347
+
+17
+
+348 à 366
+
+18
+
+367 à 385
+
+19
+
+386 à 404
+
+20
+
+405 à 423
+
+21
+
+424 à 442
+
+22
+
+443 à 461
+
+23
+
+462 à 480
+
+24
+
+481 à 499
+
+25
+
+500 à 518
+
+26
+
+519 à 537
+
+27
+
+538 à 556
+
+28
+
+557 à 575
+
+29
+
+576 à 594
+
+30
+
+595 à 613
+
+31
+
+614 à 632
+
+32
+
+633 à 651
+
+33
+
+652 à 670
+
+34
+
+671 à 689
+
+35
+
+71
+
+410.111
+
+690 à 708
+
+36
+
+709 à 727
+
+37
+
+728 à 746
+
+38
+
+747 à 765
+
+39
+
+766 à 784
+
+40
+
+785 à 803
+
+41
+
+804 à 822
+
+42
+
+823 à 841
+
+43
+
+842 à 860
+
+44
+
+861 à 879
+
+45
+
+880 à 898
+
+46
+
+899 à 917
+
+47
+
+918 à 936
+
+48
+
+937 à 955
+
+49
+
+956 à 974
+
+50
+
+975 à 993
+
+51
+
+994 à 1012
+
+52
+
+1013 à 1031
+
+53
+
+1032 à 1050
+
+54
+
+1051 à 1069
+
+55
+
+1070 à 1088
+
+56
+
+1089 à 1107
+
+57
+
+1108 à 1126
+
+58
+
+1127 à 1145
+
+59
+
+1146 à 1164
+
+60
+
+Remarque : Dès 60 classes, le nombre de classes du tableau figurant cidessus progresse d’une unité par tranche entamée ou entière de
+dix-neuf élèves.
+
+72
+
+410.111
+
 1)
 
 RSJU 410.11
 RSJU 412.11
 3) Introduit par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er août 1999
-4) Nouvelle teneur selon le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er
+4) Nouvelle teneur selon le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1er
 août 1999
 5) Nouvelle teneur selon le ch. I de l'ordonnance du 12 avril 1994, en vigueur depuis le 1 er
 mai 1994
@@ -3978,7 +4200,7 @@ cadres pour les transports scolaires, en vigueur depuis le 1er janvier 2007 (RSJ
 1er août 2009
 2)
 
-71
+73
 
 410.111
 
@@ -4016,8 +4238,8 @@ protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RS
 57) Abrogé par l'article 15 de l'ordonnance du 2 décembre 2014 sur les traitements du
 personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
 58) Introduit par le ch. l de l'ordonnance du 3 février 2015, en vigueur depuis le 1 er mars 2015
-59) Nouvelle teneur selon le ch. I de l'ordonnance du 3 février 2015, en vigueur depuis le 1er
-mars 2015
+59) Nouvelle teneur selon le ch. I de l'ordonnance du 3 février 2015, en vigueur depuis le
+1er mars 2015
 60) Nouvelle teneur selon l'article 16 de l'ordonnance du 24 juin 2015 sur la direction des
 écoles obligatoires, en vigueur depuis le 1er août 2015 (RSJU 410.252.2)
 61) Abrogé(s) par l'article 16 de l'ordonnance du 24 juin 2015 sur la direction des écoles
@@ -4028,5 +4250,9 @@ versées aux employés de l'Etat pour inconvénients particuliers, en vigueur de
 63) Nouvelle teneur selon le ch. I de l'ordonnance du 21 juin 2016, en vigueur depuis le
 1er août 2016
 64) Introduit par le ch. I de l'ordonnance du 21 juin 2016, en vigueur depuis le 1er août 2016
+65) Nouvelle teneur selon le ch. I de l'ordonnance du 30 mai 2017, en vigueur depuis le
+1er septembre 2017
+66) Introduite par le ch. I de l'ordonnance du 30 mai 2017, en vigueur depuis le 1er septembre
+2017
 
-72
+74
