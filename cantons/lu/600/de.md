@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600"
 title: "Gesetz über die Steuerung der Finanzen und Leistungen"
 lang: "de"
-version: "2013-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/600/versions/2541/show_as_json"
+version: "2017-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/600/versions/3122/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Steuerung der Finanzen und Leistungen
 
 (FLG)
 
-vom 13.09.2010 (Stand 01.08.2013)
+vom 13.09.2010 (Stand 01.09.2017)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>2</sup> Das Controlling des Regierungsrates erstreckt sich insbesondere auf
 
-- a. die Leistungen,
+- a. \* die Leistungen, einschliesslich gewerblicher Leistungen der Verwaltung und Aufträgen an Dritte,
 - b. die Finanzen,
 - c. \* die Beteiligungen des Kantons an Organisationen des öffentlichen und des privaten Rechts gemäss § 46 des Organisationsgesetzes vom 13. März 1995[^2],
 - d. die Staatsbeiträge,
@@ -622,6 +622,7 @@ K 2010 2598 | G 2010 252
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 13.09.2010 | 01.01.2011 | Erstfassung | K 2010 2598 \| G 2010 252 |
+| § 4 Abs. 2, a. | 15.05.2017 | 01.09.2017 | geändert | G 2017-085 |
 | § 4 Abs. 2, c. | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
 | Titel 2.7 | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
 | § 20a | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
@@ -656,6 +657,7 @@ K 2010 2598 | G 2010 252
 | 10.09.2012 | 01.01.2013 | § 20i | eingefügt | G 2012 247 |
 | 10.09.2012 | 01.01.2013 | § 20j | eingefügt | G 2012 247 |
 | 10.12.2012 | 01.08.2013 | § 42 Abs. 1, f. | eingefügt | G 2013 133 |
+| 15.05.2017 | 01.09.2017 | § 4 Abs. 2, a. | geändert | G 2017-085 |
 
 [^1]: KR 2010 1265
 [^2]: SRL Nr. 20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
