@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676"
 title: "Loi fédérale du 20 mars 1981 sur l'assurance-accidents (LAA)"
 short: "LAA"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20170101-fr-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20170901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-accidents
 832.20
 
 (LAA)
-du 20 mars 1981 (Etat le 1er janvier 2017)
+du 20 mars 1981 (Etat le 1er septembre 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 110, al. 1, let. a, et 117, al. 1, de la Constitution1,2
@@ -3248,10 +3248,10 @@ h.
 aux autorités d’instruction pénale, lorsqu’il s’agit de dénoncer ou de prévenir
 un crime;
 
-hbis.215 au SRC ou aux organes de sûreté cantonaux à l’intention du SRC, lorsque
-les conditions visées à l’art. 13a de la loi fédérale du 21 mars 1997 instituant
-des mesures visant au maintien de la sûreté intérieure (LMSI)216 sont
-remplies;
+hbis.215 au Service de renseignement de la Confédération (SRC) ou aux organes de
+sûreté des cantons à son intention, lorsqu’il existe une menace concrète pour
+la sûreté intérieure ou extérieure au sens de l’art. 19, al. 2, de la loi fédérale
+du 25 septembre 2015 sur le renseignement216;
 i.
 
 208
@@ -3263,6 +3263,7 @@ i.
 213
 214
 215
+
 216
 
 dans des cas d’espèce et sur demande écrite et motivée:
@@ -3270,8 +3271,6 @@ dans des cas d’espèce et sur demande écrite et motivée:
 sont nécessaires pour fixer ou modifier des prestations, en exiger la restitution ou prévenir des versements indus;
 2. aux tribunaux civils, lorsqu’elles leur sont nécessaires pour régler un
 litige relevant du droit de la famille ou des successions;
-3. aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles
-leur sont nécessaires pour établir les faits en cas de crime ou de délit;
 
 RS 642.11
 RS 661
@@ -3284,9 +3283,11 @@ RO 2004 4763 annexe ch. I, 2005 2293]. Voir actuellement la L du 15 déc. 2000 s
 produits chimiques (RS 813.1).
 RS 814.01
 RS 814.501
-Introduite par le ch. 12 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4473 2010 7147).
-RS 120
+Introduite par le ch. 12 de l’annexe à la LF du 23 déc. 2011 (RO 2012 3745;
+FF 2007 4473 2010 7147). Nouvelle teneur selon le ch. II 18 de l’annexe à la LF du
+25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095;
+FF 2014 2029).
+RS 121
 
 47
 
@@ -3294,20 +3295,21 @@ RS 120
 
 Assurance en cas de maladie et d’accidents
 
-4.
+3.
 
-aux offices des poursuites, conformément aux art. 91, 163 et 222 de la
+aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles
+leur sont nécessaires pour établir les faits en cas de crime ou de délit;
+4. aux offices des poursuites, conformément aux art. 91, 163 et 222 de la
 loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite;
 5.217 aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448,
-al. 4, CC218;
-219
-6. au SRC ou aux organes de sûreté cantonaux à l’intention du SRC lorsque les conditions visées à l’art. 13a de la LMSI sont remplies. 220
+al. 4, CC218.
+6.219 …
 1bis Les données nécessaires à la lutte contre le travail au noir peuvent être communiquées conformément aux art. 11 et 12 de la loi du 17 juin 2005 sur le travail au
-noir221.222
+noir220.221
 2 En dérogation à l’art. 33 LPGA, des données peuvent également être communi-
 
 quées à l’autorité fiscale compétente dans le cadre de la procédure de déclaration
-prévue à l’art. 19 de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé223.
+prévue à l’art. 19 de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé222.
 3 En dérogation à l’art. 33 LPGA, des données personnelles se rapportant à un acci-
 
 dent ou à une maladie professionnelle peuvent exceptionnellement être communiquées à des tiers lorsqu’il s’agit d’écarter un danger pour la vie ou la santé. Les intérêts privés prépondérants doivent être sauvegardés.
@@ -3330,10 +3332,10 @@ gation à l’art. 33 LPGA:
 
 218
 219
+
 220
 221
 222
-223
 
 48
 
@@ -3345,16 +3347,15 @@ justifie;
 b.
 
 s’agissant de données personnelles, lorsque la personne concernée y a, en
-l’espèce, consenti par écrit ou, s’il n’est pas possible d’obtenir son consentement, lorsque les circonstances permettent de présumer qu’il en va de
-l’intérêt de l’assuré.
+l’espèce, consenti par écrit ou, s’il n’est pas possible d’obtenir son consen-
 
 Introduit par le ch. 29 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit
 des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725;
 FF 2006 6635).
 RS 210
-Introduit par le ch. 12 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4473 2010 7147).
-RS 281.1
+Introduit par le ch. 12 de l’annexe à la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4473
+2010 7147). Abrogé par le ch. II 18 de l’annexe à la LF du 25 sept. 2015 sur le
+renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
 RS 822.41
 Introduit par le ch. 7 de l’annexe à la L du 17 juin 2005 sur le travail au noir, en vigueur
 depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
@@ -3364,6 +3365,8 @@ Assurance-accidents. LF
 
 832.20
 
+tement, lorsque les circonstances permettent de présumer qu’il en va de
+l’intérêt de l’assuré.
 7 Seules les données nécessaires au but recherché peuvent être communiquées.
 8 Le Conseil fédéral règle les modalités de la communication et l’information de la
 
@@ -3376,7 +3379,7 @@ particulièrement importants.
 aux spécialistes de la sécurité au travail des faits ayant trait à l’entreprise ou à des
 personnes, son identité doit également être tenue secrète à l’égard de l’employeur.
 
-Art. 98224
+Art. 98223
 
 Assistance administrative dans des cas particuliers
 
@@ -3386,29 +3389,28 @@ nécessaires pour veiller à la prévention des accidents et des maladies profes
 
 Chapitre 2
 
-Exécution forcée et responsabilité225
+Exécution forcée et responsabilité224
 
-Art. 99226
+Art. 99225
 
 Exécution forcée des décomptes de primes
 
 Les décomptes de primes fondés sur des décisions entrées en force sont exécutoires
-conformément à l’art. 54 LPGA227.
-Art. 100228
+conformément à l’art. 54 LPGA226.
+Art. 100227
 
 Responsabilité découlant de dommages
 
-Les demandes en réparation au sens de l’art. 78 LPGA229 doivent être déposées
+Les demandes en réparation au sens de l’art. 78 LPGA228 doivent être déposées
 auprès de l’assureur, qui statue par décision.
-Art. 101230
-
+Art. 101229
+223
 224
 225
 226
 227
 228
 229
-230
 
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3453; FF 2002 763).
@@ -3429,20 +3431,20 @@ Abrogé par le ch. I de l’O de l’Ass. féd. du 21 juin 2002, avec effet au 1
 
 Assurance en cas de maladie et d’accidents
 
-Art. 102231
-Art. 102a232
+Art. 102230
+Art. 102a231
 
 Chapitre 3
 
-Relations avec d’autres assurances sociales233
+Relations avec d’autres assurances sociales232
 
-Art. 103234
+Art. 103233
 
 Assurance militaire
 
 1 Lorsqu’un assuré a droit à la fois aux prestations de l’assurance militaire et à celles
 
-de l’assurance-accidents, chaque assurance verse une fraction des rentes, des indemnités pour atteinte à l’intégrité et des allocations pour impotent ainsi que, en dérogation à l’art. 65, let. a, LPGA235, des indemnités pour frais funéraires correspondant à
+de l’assurance-accidents, chaque assurance verse une fraction des rentes, des indemnités pour atteinte à l’intégrité et des allocations pour impotent ainsi que, en dérogation à l’art. 65, let. a, LPGA234, des indemnités pour frais funéraires correspondant à
 la part du dommage total lui incombant. Pour les autres prestations, seul intervient
 l’assureur tenu directement à prestations selon la législation applicable.
 2 Le Conseil fédéral peut prévoir des dérogations et édicter des dispositions particu-
@@ -3450,22 +3452,22 @@ l’assureur tenu directement à prestations selon la législation applicable.
 lières sur l’obligation d’allouer des prestations en cas de rechutes, de lésions
 d’organes pairs et de pneumoconioses. Il peut régler la coordination des indemnités
 journalières des deux assurances.
-Art. 104236
+Art. 104235
 
 Autres assurances sociales
 
 Le Conseil fédéral peut régler la coordination des indemnités journalières de
 l’assurance-accidents avec celles des autres assurances sociales.
 
+230
+
 231
 
 232
-
 233
-234
 
+234
 235
-236
 
 50
 
@@ -3491,46 +3493,46 @@ Titre 9
 Chapitre 1
 
 Voies de droit et dispositions pénales
-Dispositions spéciales relatives aux voies de droit237
+Dispositions spéciales relatives aux voies de droit236
 
-Art. 105238
+Art. 105237
 
 Opposition à des décomptes de primes
 
 832.20
 
 Les décomptes de primes fondés sur des décisions peuvent également être attaqués
-par voie d’opposition (art. 52 LPGA239).
-Art. 105a240
+par voie d’opposition (art. 52 LPGA238).
+Art. 105a239
 
 Exclusion de l’opposition
 
 S’il y a péril en la demeure, l’institution qui rend la décision peut ordonner des
 mesures destinées à prévenir les accidents ou les maladies professionnels sans
-qu’elles soient attaquables par voie d’opposition (art. 52 LPGA241). Le recours prévu
+qu’elles soient attaquables par voie d’opposition (art. 52 LPGA240). Le recours prévu
 à l’art. 109 est réservé.
-Art. 106242
-Art. 107 et 108243
-Art. 109244
+Art. 106241
+Art. 107 et 108242
+Art. 109243
 
 Recours au Tribunal administratif fédéral
 
-En dérogation à l’art. 58, al. 1, LPGA245, le Tribunal administratif fédéral statue sur
+En dérogation à l’art. 58, al. 1, LPGA244, le Tribunal administratif fédéral statue sur
 les recours contre les décisions prises sur opposition concernant:
+
+236
 
 237
 
 238
-
 239
-240
 
+240
 241
 242
-243
 
+243
 244
-245
 
 a.
 
@@ -3570,8 +3572,8 @@ RS 830.1
 
 Assurance en cas de maladie et d’accidents
 
-Art. 110246
-Art. 111247
+Art. 110245
+Art. 111246
 
 Effet suspensif
 
@@ -3585,7 +3587,7 @@ Chapitre 2
 
 Dispositions pénales
 
-Art. 112248
+Art. 112247
 1 Est puni d’une peine pécuniaire de 180 jours-amende au plus, à moins qu’une
 
 infraction plus grave selon une autre loi n’ait été commise, quiconque, intentionnellement:
@@ -3618,16 +3620,16 @@ travailleur, aux prescriptions sur la prévention des accidents et des maladies 
 
 a.
 
-246
+245
 
 fournit, en violation de son obligation de renseigner, des renseignements
 inexacts ou refuse de fournir des renseignements;
 
 Abrogé par le ch. 111 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-247 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877,
+246 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877,
 2014 7691).
-248 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877,
+247 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877,
 2014 7691).
 
 52
@@ -3648,14 +3650,14 @@ accidents et des maladies professionnels sans mettre en danger d’autres person
 4 Si, dans les cas visés à l’al. 3, l’auteur agit par négligence, il est puni d’une amende
 
 de 5000 francs au plus.
-Art. 113249
-Art. 114 et 115250
+Art. 113248
+Art. 114 et 115249
 
-Titre 10251
+Titre 10250
 
 Relation avec le droit européen
 
-Art. 115a252
+Art. 115a251
 1 Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité
 
 sociale de la Suisse ou d’un ou de plusieurs Etats de l’Union européenne et qui sont
@@ -3664,27 +3666,27 @@ l’Union européenne, ainsi que pour les membres de la famille et les survivant
 ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de
 l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse,
 d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la
-libre circulation des personnes253 (accord sur la libre circulation des personnes) sont
+libre circulation des personnes252 (accord sur la libre circulation des personnes) sont
 applicables aux prestations comprises dans le champ d’application de la présente loi:
 
+248
 249
+
 250
 
 251
 
 252
-
 253
 254
-255
 
 a.
 
-le règlement (CE) no 883/2004254;
+le règlement (CE) no 883/2004253;
 
 b.
 
-le règlement (CE) no 987/2009255;
+le règlement (CE) no 987/2009254;
 
 Abrogé par le ch. I de la LF du 25 sept. 2015 (Assurance-accidents et prévention des
 accidents), avec effet au 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
@@ -3709,11 +3711,11 @@ Assurance en cas de maladie et d’accidents
 
 c.
 
-le règlement (CEE) no 1408/71256;
+le règlement (CEE) no 1408/71255;
 
 d.
 
-le règlement (CEE) no 574/72257.
+le règlement (CEE) no 574/72256.
 
 2 Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité
 
@@ -3721,7 +3723,7 @@ sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui 
 ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de
 la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui
 lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier
-1960 instituant l’Association européenne de libre-échange258 (convention AELE)
+1960 instituant l’Association européenne de libre-échange257 (convention AELE)
 sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 a.
 
@@ -3749,25 +3751,25 @@ est adoptée.
 Communauté européenne», «Etats de l’Union européenne» et «Etats de la Communauté européenne» figurant dans la présente loi désignent les Etats auxquels
 s’applique l’accord sur la libre circulation des personnes.
 
-256
+255
 
 Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
 régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
 membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
 version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121,
 2008 4219 4273, 2009 4831) et la Conv. AELE révisée.
-257 Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
+256 Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
 d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité
 sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur
 selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273,
 2009 621 4845) et la Conv. AELE révisée.
-258 RS 0.632.31
+257 RS 0.632.31
 
 54
 
 Assurance-accidents. LF
 
-Titre 11259
+Titre 11258
 Chapitre 1
 
 Dispositions finales
@@ -3783,18 +3785,18 @@ Abrogations
 
 a.
 
-le deuxième et le troisième titres de la loi fédérale du 13 juin 1911 sur l’assurance en cas de maladie et d’accidents260;
+le deuxième et le troisième titres de la loi fédérale du 13 juin 1911 sur l’assurance en cas de maladie et d’accidents259;
 
 b.
 
 la loi fédérale du 18 juin 1915 complétant la loi fédérale du 13 juin 1911 sur
-l’assurance en cas de maladie et d’accidents261;
+l’assurance en cas de maladie et d’accidents260;
 
 c.
 
 la loi fédérale du 20 décembre 1962 relative au paiement d’allocations de
 renchérissement aux rentiers de la Caisse nationale suisse d’assurance en cas
-d’accidents et du service du travail, militaire ou civil262.
+d’accidents et du service du travail, militaire ou civil261.
 
 2 Sont aussi abrogées les dispositions cantonales sur l’assurance-accidents obliga-
 
@@ -3836,15 +3838,15 @@ c.
 
 les rentes d’invalidité, les indemnités pour atteinte à l’intégrité, les allocations pour impotent, les rentes de survivants ainsi que les frais de transport
 
+258
 259
-260
 
 Anciennement Titre 10.
 [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1481 ch. II art. 6 ch. 2 disp. fin. et
 trans. tit. X, 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1
 2184 art. 114, 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511]
-261 [RS 8 320; RS 3 521 in fine, disp. fin. mod. 20 déc. 1968 al. 1 ch. 2]
-262 [RO 1963 268]
+260 [RS 8 320; RS 3 521 in fine, disp. fin. mod. 20 déc. 1968 al. 1 ch. 2]
+261 [RO 1963 268]
 
 55
 
@@ -3875,17 +3877,17 @@ aux frais de la Confédération.
 3 Lorsque l’assuré décédé était tenu, par décision judiciaire ou par convention, de
 
 verser des contributions d’entretien à un enfant illégitime au sens du code civil dans
-sa teneur du 10 décembre 1907263, cet enfant est assimilé à un enfant de l’assuré
+sa teneur du 10 décembre 1907262, cet enfant est assimilé à un enfant de l’assuré
 pour l’allocation d’une rente d’orphelin.
 4 Les prestations d’assurance allouées pour les accidents non professionnels qui sont
 
-survenus avant l’entrée en vigueur de la modification du 9 octobre 1998264 sont
+survenus avant l’entrée en vigueur de la modification du 9 octobre 1998263 sont
 régies par l’ancien droit. Les prestations en espèces seront toutefois servies selon le
 nouveau droit si la prétention naît après l’entrée en vigueur de la modification du
-9 octobre 1998.265
+9 octobre 1998.264
 5 Si la prétention naît avant l’entrée en vigueur de la modification du 15 décembre
 
-2000, la rente d’invalidité est allouée d’après l’ancien droit.266
+2000, la rente d’invalidité est allouée d’après l’ancien droit.265
 Art. 119
 
 Contrats d’assurance
@@ -3898,15 +3900,15 @@ Art. 120
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
+262
 263
 264
-265
 
 [RS 2 3]
 RO 1999 1321
 Introduit par le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er janv. 1999
 (RO 1999 1321; FF 1997 III 572 581).
-266 Introduit par le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 1er juil. 2001
+265 Introduit par le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 1er juil. 2001
 (RO 2001 1491; FF 2000 1253 1263).
 
 56
@@ -3916,7 +3918,7 @@ Assurance-accidents. LF
 832.20
 
 Dispositions transitoires relatives à la modification du
-25 septembre 2015267
+25 septembre 2015266
 1 Pour les accidents qui sont survenus avant l’entrée en vigueur de la modification
 
 du 25 septembre 2015 et pour les maladies professionnelles qui se sont déclarées
@@ -3946,7 +3948,7 @@ l’entrée en vigueur de la présente modification doivent au moins tenir à di
 à titre de provisions distinctes pour le financement des allocations de renchérissement conformément à l’art. 90a et de l’adaptation des allocations pour impotent
 conformément à l’art. 90d, le montant qu’ils avaient provisionné à cet effet au
 moment de leur sortie du fonds destiné à garantir les rentes futures.
-Date de l’entrée en vigueur: 1er janvier 1984268
+Date de l’entrée en vigueur: 1er janvier 1984267
 Art. 57, al. 3: 1er octobre 1982
 Art. 60: 1er octobre 1982
 Art. 63, al. 2: 1er octobre 1982
@@ -3956,8 +3958,8 @@ Art. 72, al. 1 et 3: 1er octobre 1982
 Art. 75: 1er octobre 1982
 Art. 79, al. 1: 1er octobre 1982
 Art. 80: 1er octobre 1982
+266
 267
-268
 
 RO 2016 4375; FF 2008 4877, 2014 7691
 Art. 1 de l’O du 20 sept. 1982 (RO 1982 1724).
@@ -3980,9 +3982,9 @@ Assurance-accidents. LF
 Annexe
 
 Modifications du droit fédéral
-…269
+…268
 
-269
+268
 
 Les mod. peuvent être consultées au RO 1982 1676.
 
