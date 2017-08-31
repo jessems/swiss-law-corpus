@@ -1,269 +1,179 @@
 ---
 jurisdiction: "BL"
 number: "140.41"
-title: "Verordnung über die Zusammensetzung der regierungsrätlichen Kommissionen"
+title: "Verordnung über die regierungsrätlichen Kommissionen"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/17717/de"
+version: "2017-09-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.41/versions/1911/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4101"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 140.41
 
-Verordnung
-über die Zusammensetzung der regierungsrätlichen
-Kommissionen
-Vom 24. März 2015 (Stand 1. Mai 2015)
+Verordnung<br>über die regierungsrätlichen Kommissionen
+
+(Kommissionsverordnung, KoV)
+
+Vom 22.08.2017 (Stand 01.09.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841) und § 21 Absatz 2 des Einführungsgesetzes vom 27. November
-19972) zum Gleichstellungsgesetz,
+
+gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und § 21 Absatz 3 des Einführungsgesetzes vom 27. November 1997[^2] zum Gleichstellungsgesetz,
+
 beschliesst:
 
-1 Allgemeines
-§ 1
-Zweck
-1
-Diese Verordnung bezweckt, durch kompetente und ausgewogene Zusammensetzung der regierungsrätlichen Kommissionen die effiziente Kommissionsarbeit zu fördern.
-§ 2
-Geltungsbereich
-1
-Als Kommissionen im Sinne dieser Verordnung gelten Gremien,
-a.
-die eine dauerhafte Funktion wahrnehmen,
-b.
-deren Mitglieder gesamthaft oder teilweise vom Regierungsrat gewählt
-werden und
-c.
-die gesamthaft oder teilweise aus verwaltungsexternen Mitgliedern bestehen.
-2
-Wählt der Regierungsrat die Mitglieder einer Kommission nur teilweise oder
-ist er an Wahlvorschläge Dritter gebunden, so finden die Regeln dieser Verordnung nur auf die in seiner Wahlbefugnis liegenden Kommissionsmitglieder Anwendung. Im Übrigen setzt sich der Regierungsrat dafür ein, dass die Zusammensetzung des gesamten Gremiums den Erfordernissen dieser Verordnung
-entspricht.
-3
-Auf Kommissionen mit ausschliesslich verwaltungsinternen Mitgliedern kommen die §§ 5 bis 7 analog zur Anwendung, soweit diese umsetzbar sind.
-1) SGS 100, GS 29.276
-2) SGS 108, GS 33.0091
+# 1 Allgemeines
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 1 Zweck
 
-GS 2015.018
+<sup>1</sup> Diese Verordnung bezweckt die Förderung der effizienten Kommissionsarbeit, insbesondere durch die kompetente und ausgewogene Zusammensetzung der regierungsrätlichen Kommissionen, die Verhinderung von Interessenkonflikten der Kommissionsmitglieder und die periodische Überprüfung der Zweckmässigkeit der Kommissionen.
 
-2
+###### § 2 Aufgabe der Kommissionen
 
-140.41
+<sup>1</sup> Die regierungsrätlichen Kommissionen beraten und unterstützen den Regierungsrat und die kantonale Verwaltung.
 
-4
+<sup>2</sup> Sie treffen Entscheide, soweit sie durch ein Gesetz dazu ermächtigt werden.
 
-Nicht unter diese Verordnung fallen Aufsichtsgremien, die Organ einer Beteiligung gemäss der Richtlinie vom 2. Dezember 20141) zu den Beteiligungen (Public Corporate Governance) sind.
-5
-Die Regeln dieser Verordnung gelten als Mindestvorschriften.
-§ 3
-Vergütung
-1
-Für die Vergütung der Kommissionsmitglieder gilt die Verordnung vom
-23. März 20102) über die Vergütungen für die Inhaberinnen und Inhaber von
-Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen.
+<sup>3</sup> Kommissionen können insbesondere eingesetzt werden, wenn die Aufgabenerfüllung:
 
-2 Vorgaben zur Zusammensetzung
-§ 4
-Öffentliche Ausschreibung
-1
-Vakante Kommissionssitze werden öffentlich ausgeschrieben.
-2
-Die Ausschreibung ist so zu formulieren, dass Frauen und Männer gleichermassen angesprochen werden.
-3
-Kommissionssitze, die an eine Mitarbeitendenfunktion geknüpft sind, sind von
-der Pflicht zur Ausschreibung ausgenommen.
-§ 5
-Anforderungsprofil
-1
-Für jede Kommission besteht ein Anforderungsprofil, das die erforderlichen
-Kompetenzen und Erfahrungen seiner Mitglieder enthält.
-2
-Die Formulierung des Anforderungsprofils ist auf Kompetenzen und Erfahrungen zu beschränken, die für die Ausübung der Position zwingend erforderlich
-sind.
-§ 6
-Strukturelle Vorgaben
-1
-Unter der Bedingung, dass die Vorgaben des Anforderungsprofils erfüllt sind,
-soll jedes Geschlecht zu mindestens 30% in jeder Kommission vertreten sein.
-2
-Des Weiteren sind bei der Zusammensetzung der Kommissionen verschiedene Altersgruppen zu berücksichtigen.
-§ 7
-Amtsperiode und Amtszeitbeschränkung
-1
-Die Amtszeit der Kommissionsmitglieder ist beschränkt auf 3 Amtsperioden
-von je 4 Jahren.
-2
-In begründeten Einzelfällen besteht die Möglichkeit der Verlängerung auf maximal 4 Amtsperioden.
-1) SGS 314.51, GS 2014.111
-2) SGS 158.12, GS 37.0044
+- a. besonderes Fachwissen erfordert,
+- b. den Einbezug der Gemeinden oder weiterer interessierter Kreise verlangt oder
+- c. durch nicht weisungsgebundene Personen erfolgen soll.
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 3 Geltungsbereich
 
-GS 2015.018
+<sup>1</sup> Als Kommissionen im Sinne dieser Verordnung gelten Gremien:
 
-3
+- a. die eine dauerhafte Funktion wahrnehmen,
+- b. deren Mitglieder gesamthaft oder teilweise vom Regierungsrat gewählt werden und
+- c. die gesamthaft oder teilweise aus verwaltungsexternen Mitgliedern bestehen.
 
-140.41
+<sup>2</sup> Wählt der Regierungsrat die Mitglieder einer Kommission nur teilweise oder ist er an Wahlvorschläge Dritter gebunden, so setzt er sich dafür ein, dass die Zusammensetzung des gesamten Gremiums den Erfordernissen dieser Verordnung entspricht.
 
-3
+<sup>3</sup> Als Dritte im Sinne dieser Verordnung gelten die Gemeinden sowie weitere Körperschaften, Verbände und Organisationen ausserhalb der kantonalen Verwaltung.
 
-Die Amtsperiode beginnt in der Regel am 1. April.
-Kommissionssitze, die an eine Mitarbeitendenfunktion geknüpft sind, sind von
-der Amtszeitbeschränkung ausgenommen.
-4
+###### § 4 Vergütung
 
-§ 8
-Sachliche Begründung bei Abweichungen
-1
-Wird bei der Wahl von Kommissionsmitgliedern vom jeweils geltenden Anforderungsprofil oder den weiteren Vorgaben abgewichen, enthält der betreffende
-Regierungsratsbeschluss eine sachliche Begründung.
+<sup>1</sup> Für die Vergütung der Kommissionsmitglieder gilt die Verordnung vom 23. März 2010[^3] über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen.
 
-3 Kontrolle und Publikation
-§ 9
-Kontrolle
-1
-Die Direktionen und die Landeskanzlei kontrollieren in ihrem Zuständigkeitsbereich die Einhaltung der Vorgaben an die Kommissionen.
-2
-Sie führen Kommissionslisten mit Angaben zu Name, Alter, Geschlecht und
-Amtszeitdauer des Mitglieds sowie Datum der letzten Ausschreibung der Position.
-3
-Die Direktionen stellen die per 31. Oktober aktualisierten Kommissionslisten
-jährlich bis Ende November der Landeskanzlei zu.
-§ 10
-Auswertung
-1
-Die Landeskanzlei erstellt jährlich bis Ende Januar eine Auswertung der Kommissionslisten hinsichtlich Vertretung der Geschlechter, Altersstruktur und
-Amtszeitdauer in den einzelnen Kommissionen.
-2
-Die Auswertung erfolgt zuhanden der jeweiligen Direktion, des Generalsekretariats der Finanz- und Kirchendirektion sowie der Gleichstellung für Frauen
-und Männer Kanton Basel-Landschaft (Gleichstellung BL).
-§ 11
-Massnahmenplan
-1
-Zeigt die Auswertung der Landeskanzlei 2 Jahre nach Beginn einer Amtsperiode, dass die Geschlechter in einer Kommission nicht je zu mindestens 30%
-vertreten sind, reicht die zuständige Direktion bzw. die Landeskanzlei bis Ende
-Mai dieses Jahres bei Gleichstellung BL einen Massnahmenplan ein.
-2
-Die Direktionen und die Landeskanzlei verwenden bei der Erstellung des
-Massnahmenplans das von Gleichstellung BL zur Verfügung gestellte Formular.
-3
-Der Massnahmenplan zeigt auf, wie bei einer Ersatzwahl oder im Rahmen
-der nächsten Gesamterneuerungswahl das weniger stark vertretene Geschlecht gefördert werden kann.
-4
-Gleichstellung BL steht für Beratungen zur Verfügung.
-* Änderungstabellen am Schluss des Erlasses
+###### § 5 Veröffentlichung im Behördenverzeichnis
 
-GS 2015.018
+<sup>1</sup> Die Landeskanzlei veröffentlicht im Behördenverzeichnis den Kommissionsnamen sowie die Vornamen und Namen der Kommissionsmitglieder.
 
-4
+# 2 Generelle Pflichten
 
-140.41
+###### § 6 Offenlegung von Interessenbindungen
 
-§ 12
-Veröffentlichung im Behördenverzeichnis
-1
-Die Landeskanzlei veröffentlicht im Behördenverzeichnis pro Direktion bzw.
-Behörde folgende Angaben:
-a.
-Name der Kommission,
-b.
-Vornamen und Namen der Kommissionsmitglieder,
-c.
-Geschlecht der Kommissionsmitglieder,
-d.
-Alter der Kommissionsmitglieder,
-e.
-Amtszeitdauer der Kommissionsmitglieder sowie
-f.
-Datum der letzten Ausschreibung des Kommissionssitzes.
-§ 13
-Externe Berichterstattung
-1
-Im Jahresbericht wird die Zusammensetzung der regierungsrätlichen Kommissionen basierend auf der Auswertung der Landeskanzlei veröffentlicht.
-2
-Gleichstellung BL verfasst periodisch einen Monitoring-Bericht über die regierungsrätlichen Kommissionen mit Kommentaren und Empfehlungen.
-3
-Der Monitoring-Bericht wird dem Regierungsrat zur Kenntnisnahme unterbreitet und anschliessend veröffentlicht.
+<sup>1</sup> Im Hinblick auf seine Wahl unterrichtet ein Kommissionsmitglied die Wahlbehörde und die Kommission schriftlich über:
 
-4 Schlussbestimmungen
-§ 14
-Übergangsbestimmungen
-1
-Die Regeln zur Amtsperiode und Amtszeitbeschränkung gemäss § 7 gelten
-für Amtsperioden beginnend ab 1. Januar 2016.
-2
-Die Pflicht zum Erstellen eines Massnahmenplans gemäss § 11 kommt erstmals 2016 zur Anwendung.
-3
-Das Behördenverzeichnis ist erstmals per 1. Januar 2016 im Sinne von § 12
-zu aktualisieren.
-4
-Alle weiteren Bestimmungen gelten ab Inkrafttreten der Verordnung.
+- a. seine berufliche Tätigkeit sowie den Arbeitgeber oder die Arbeitgeberin;
+- b. die Mitgliedschaft in den Leitungs- oder Aufsichtsgremien wirtschaftlicher Unternehmen, Körperschaften, Anstalten und Stiftungen des privaten und öffentlichen Rechts;
+- c. die Mitgliedschaft in den leitenden Gremien wirtschaftlicher, beruflicher und politischer Organisationen;
+- d. die Ausübung politischer Ämter in Bund, Kanton und Gemeinden.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Änderungen sind der Kommission laufend bekannt zu geben.
 
-GS 2015.018
+<sup>3</sup> Die Angaben gemäss Absatz 1 werden nicht publiziert.
 
-140.41
+<sup>4</sup> Bei Mitarbeitenden, bei denen die Kommissionstätigkeit zur Funktion gehört, richtet sich die Pflicht zur Offenlegung von Interessenbindungen nach dem Personalgesetz[^4].
 
-5
+###### § 7 Ausstand
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+<sup>1</sup> Kommissionsmitglieder treten bei der Kommissionsarbeit in den Ausstand:
 
-Inkraft seit
+- a. wenn sie in der Sache ein persönliches Interesse haben;
+- b. wenn sie aus andern Gründen in der Sache befangen sein könnten, insbesondere wegen Verwandtschaft oder Lebensgemeinschaft.
 
-Element
+<sup>2</sup> Die Ausstandspflicht gilt für Vorbereitung, Beratung und Beschlussfassung (§ 58 Absatz 2 der Verfassung des Kantons Basel-Landschaft[^5]).
 
-Wirkung
+###### § 8 Pflicht zur Verschwiegenheit
 
-Publiziert mit
+<sup>1</sup> Kommissionsmitglieder sind zur Verschwiegenheit über Angelegenheiten verpflichtet, von denen sie im Rahmen der Kommissionstätigkeit Kenntnis erlangen, soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse besteht.
 
-24.03.2015
+<sup>2</sup> Diese Verpflichtung bleibt nach Beendigung der Kommissionsmitgliedschaft bestehen.
 
-01.05.2015
+# 3 Vorgaben zur Zusammensetzung
 
-Erlass
+###### § 9 Öffentliche Ausschreibung
 
-Erstfassung
+<sup>1</sup> Vakante Kommissionssitze werden öffentlich ausgeschrieben; bei Gesamterneuerungswahlen gelten alle Sitze einer Kommission als vakant.
 
-GS 2015.018
+<sup>2</sup> Die Ausschreibung ist so zu formulieren, dass Frauen und Männer gleichermassen angesprochen werden.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Nicht auszuschreiben sind:
 
-GS 2015.018
+- a. Kommissionssitze, die an eine Mitarbeitendenfunktion geknüpft sind, und
+- b. Kommissionssitze, bei deren Besetzung der Regierungsrat an einen Wahlvorschlag Dritter gebunden ist.
 
-140.41
+###### § 10 Anforderungsprofil
 
-6
+<sup>1</sup> Für jede Kommission besteht ein Anforderungsprofil, das die erforderlichen Kompetenzen und Erfahrungen seiner Mitglieder enthält.
 
-Änderungstabelle - Nach Artikel
-Element
+###### § 11 Strukturelle Vorgaben
 
-Beschluss
+<sup>1</sup> Unter der Bedingung, dass die Vorgaben des Anforderungsprofils erfüllt sind, sollen Frauen und Männer mindestens zu je 30% in jeder Kommission vertreten sein.
 
-Inkraft seit
+<sup>2</sup> Im Weiteren sind bei der Zusammensetzung der Kommissionen verschiedene Altersgruppen zu berücksichtigen.
 
-Wirkung
+###### § 12 Amtsperiode und Amtszeitbeschränkung
 
-Publiziert mit
+<sup>1</sup> Die Amtszeit der Kommissionsmitglieder ist beschränkt auf 4 volle Amtsperioden von je 4 Jahren.
 
-Erlass
+<sup>2</sup> Die Amtsperiode beginnt in der Regel am 1. April.
 
-24.03.2015
+<sup>3</sup> Von der Amtszeitbeschränkung ausgenommen sind:
 
-01.05.2015
+- a. Mitarbeitende, bei denen die Kommissionstätigkeit zur Funktion gehört, und
+- b. Kommissionsmitglieder, bei deren Wahl der Regierungsrat an einen Vorschlag Dritter gebunden ist.
 
-Erstfassung
+###### § 13 Sachliche Begründung bei Abweichungen
 
-GS 2015.018
+<sup>1</sup> Wird bei der Wahl von Kommissionsmitgliedern vom jeweils geltenden Anforderungsprofil oder den weiteren Vorgaben abgewichen, enthält der betreffende Regierungsratsbeschluss eine sachliche Begründung.
 
-* Änderungstabellen am Schluss des Erlasses
+# 4 Überprüfung der Zusammensetzung und Zweckmässigkeit
 
-GS 2015.018
+###### § 14 Auswertung
+
+<sup>1</sup> Die Direktionen und die Landeskanzlei führen Kommissionslisten mit Angaben zu Name, Jahrgang, Geschlecht und Datum der 1. Wahl des Mitglieds.
+
+<sup>2</sup> Die Landeskanzlei erstellt eine Auswertung der Zusammensetzung der Kommissionen anhand der Kommissionslisten:
+
+- a. alle 4 Jahre im Hinblick auf die Gesamterneuerungswahlen sowie
+- b. nach erfolgter Gesamterneuerung.
+
+<sup>3</sup> Die Direktionen und die Landeskanzlei treffen die erforderlichen Massnahmen, um die Einhaltung der Vorgaben zu gewährleisten.
+
+<sup>4</sup> Gleichstellung BL steht für Beratungen zur Verfügung.
+
+###### § 15 Berichterstattung
+
+<sup>1</sup> Gleichstellung BL verfasst periodisch einen Monitoring-Bericht über die regierungsrätlichen Kommissionen mit Kommentaren und Empfehlungen.
+
+<sup>2</sup> Gleichstellung BL ist im Verteiler aller Regierungsratsbeschlüsse betreffend Wahlen in regierungsrätliche Kommissionen aufzuführen.
+
+<sup>3</sup> Der Monitoring-Bericht wird dem Regierungsrat zur Kenntnisnahme unterbreitet und anschliessend veröffentlicht.
+
+###### § 16 Überprüfung der Zweckmässigkeit
+
+<sup>1</sup> Die Direktionen und die Landeskanzlei überprüfen die Kommissionen im Hinblick auf die Gesamterneuerungswahlen alle 4 Jahre auf ihre Notwendigkeit, ihre Aufgaben und ihre Zusammensetzung hin.
+
+GS 2017.039
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 22.08.2017 | 01.09.2017 | Erlass | Erstfassung | GS 2017.039 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 22.08.2017 | 01.09.2017 | Erstfassung | GS 2017.039 |
+
+[^1]: GS 29.276, SGS 100
+[^2]: GS 33.0091, SGS 108
+[^3]: GS 37.0044, SGS 158.12
+[^4]: GS 32.1008, SGS 150
+[^5]: GS 29.276, SGS 100
