@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2017-07-21"
-source: "https://www.lexfind.ch/tolv/123416/it"
+version: "2017-09-01"
+source: "https://www.lexfind.ch/tolv/123420/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -4450,6 +4450,26 @@ Atto
 
 No.
 
+L
+
+2.5.1.1
+
+L
+
+2.5.1.1
+
+L
+
+2.5.1.1
+
+L
+
+2.5.1.1
+
+L
+
+L
+
 Art.
 
 Oggetto
@@ -4462,35 +4482,17 @@ Delega a
 
 Reclamo
 
-L
-
-2.5.1.1
-
-acquisto, manutenzione, sostituzione attrezzature
-tecniche del Museo cantonale di storia naturale
-
 Museo fino a fr. 10'000.–
-Divisione fino a fr. 30'000.–
+Divisione fino a fr. 50'000.–
 Dipartimento fino a fr. 100'000.–
 
 NO
-
-L
-
-2.5.1.1
-
-aggiudicazione di mandati di prestazione per
-progettazione
 
 CdS
 
 DC fino a fr. 50’000.–
 
 NO
-
-L
-
-2.5.1.1
 
 acquisto, manutenzione, sostituzione attrezzature
 tecniche della Sezione per la protezione dell’aria,
@@ -4503,10 +4505,6 @@ NO
 Divisione ambiente fino a fr. 30’000.–
 Dipartimento fino a fr. 50’000.–
 
-L
-
-2.5.1.1
-
 26
 
 inizio immediato dei lavori per singole opere a carattere
@@ -4517,8 +4515,6 @@ CdS
 DA/DC
 
 NO
-
-L
 
 2.5.1.1
 
@@ -4533,8 +4529,6 @@ Servizi generali fino a fr. 100’000.–
 
 NO
 
-L
-
 2.6.1.1
 
 19
@@ -4548,17 +4542,49 @@ Sezione esercizio e manutenzione
 
 NO
 
-Competenza
-originaria
-DT
+Oggetto
 
 Delega a
 
 Reclamo
 
-Servizi generali
+Ugeo
 
 NO
+
+Delega a
+
+Reclamo
+
+Ufficio domande di costruzione
+
+NO
+
+acquisto, manutenzione, sostituzione attrezzature
+tecniche del Museo cantonale di storia naturale e
+aggiudicazione di mandati di prestazione per ricerca e
+attività didattica
+aggiudicazione di mandati di prestazione per
+progettazione
+
+VOLUME 4
+Atto
+
+No.
+
+Art.
+
+L
+
+4.1.4.0
+
+18a
+
+Competenza
+originaria
+domande di autorizzazione per spostamenti, rimozioni o CdS
+sostituzioni dei punti di misurazione concernenti
+proprietà dello Stato
 
 VOLUME 7
 Atto
@@ -4576,7 +4602,43 @@ L
 7 cpv. 1
 
 decisioni ed opposizioni di competenza cantonale sulle
-licenze edilizie
+domande di costruzione in zona edificabile
+
+Competenza
+originaria
+DT
+
+L
+
+7.1.2.1
+
+7 cpv. 1
+
+decisioni ed opposizioni di competenza cantonale sulle
+domande di costruzione in zona edificabile che
+comprendono una ponderazione degli interessi
+decisioni ed opposizioni di competenza cantonale sulle
+domande di costruzione fuori zona edificabile
+notifica proroga per la presentazione dell’avviso
+cantonale
+
+DT
+
+Servizi generali
+
+NO
+
+L
+
+7.1.2.1
+
+7 cpv. 1
+
+DT
+
+Servizi generali
+
+NO
 
 L
 
@@ -4584,53 +4646,50 @@ L
 
 7 cpv. 3
 
-notifica proroga per la presentazione dell’avviso
-cantonale
-
 DT
 
 Ufficio delle domande di costruzione NO
 
 L
-
-7.1.2.1
-
-25 cpv. 4
-
-deroga alle distanze dalle strade cantonali
-
-DT
-
-Servizi generali
-
-NO
-
 L
 
 7.1.2.1
+7.1.2.1
 
+11 cpv. 2
 34 cpv. 1
 
+decisione sulla procedura da osservare
 condizione per materiali di scavo
 
 DT
+DT
 
+Ufficio domande di costruzione
 Servizi generali
 
 NO
+NO
 
+L
 L
 
 7.1.2.1
+7.1.2.1
 
+34 cpv. 1
 42
 
+condizione per materiali di scavo
 sospensione dei lavori
 
 DT
+DT
 
+Ufficio domande di costruzione
 Servizi generali
 
+NO
 NO
 
 R
@@ -4763,23 +4822,17 @@ Ufficio dei corsi d’acqua
 NO
 
 L
-L
 
 7.2.1.2
-7.3.1.1
 
-4, 26,
-39, 43
+4 cpv. 1
 
-accordi bonali, RT ed espropriativi per fondi e diritti
-strade cantonali
+incarichi al geometra revisore per atti e procedure relativi CdS
+alla misurazione ufficiale
 
-CdS
-
-SAI fino a fr. 50’000.–
+Ugeo fino a fr. 30’000.–;
+SAI fino a fr. 50’000.–;
 SG fino a fr. 100’000.–
-
-NO
 
 L
 
@@ -4793,8 +4846,6 @@ realizzazione di piste ciclabili e per interventi da parte
 dei Comuni
 
 CdS
-
-DC e/o DSTM fino a fr. 100'000.–
 
 L
 
@@ -4823,27 +4874,33 @@ L
 
 chiusura strade per lavori
 
-DT
-
-Area dell’esercizio e della
-manutenzione
-DC
-Area dell’esercizio e della
-manutenzione
-
-NO
-
-DC
-
-NO
-
-NO
-
 L
 
 7.2.1.2
 
 49
+
+L
+
+7.2.1.4
+
+L
+
+DC e/o DSTM fino a fr. 100'000.–
+
+Area dell’esercizio e della
+manutenzione
+DC
+Area dell’esercizio e della
+manutenzione
+
+NO
+
+DT
+
+DC
+
+NO
 
 autorizzazione per scavi e costruzioni
 
@@ -4853,25 +4910,6 @@ Area dell’esercizio e della
 manutenzione
 
 NO
-
-L
-
-7.2.1.2
-
-49 ss. e 54
-
-ordine di rimozione, esecuzione sostitutiva e
-contravvenzioni di pertinenza strade cantonali
-
-DT
-
-SAI
-
-NO
-
-L
-
-7.2.1.4
 
 8 cpv. 1,
 9 cpv. 1
@@ -4884,8 +4922,6 @@ DT
 Sezione della mobilità
 
 NO
-
-L
 
 7.2.1.4
 
@@ -4943,15 +4979,37 @@ L
 
 7.3.1.1
 
-8, 20 ss., 39, procedure di espropriazione e relative rappresentanze
+8, 20 ss., 39, acquisizione di beni immobiliari in via espropriativa e
 50, 51 ss.
-processuali dello Stato
+bonale e spese accessorie
 
 CdS
 
-SAI
+L
 
-NO
+7.3.1.1
+
+L
+
+7.3.2.1
+
+8, 20 ss., 39, incarichi al geometra revisore per atti e procedure relativi CdS
+50, 51 ss.
+alla misurazione ufficiale nell’ambito di procedure
+espropriative e bonali
+22
+accordi per acquisizione fondi nell’ambito del
+CdS
+raggruppamento terreni
+
+UA fino a fr. 30’000.–;
+SAI fino a fr. 50’000.–;
+SG fino a fr. 100’000.–
+Ugeo fino a fr. 30’000.–;
+SAI fino a fr. 50’000.–;
+SG fino a fr. 100’000.–
+SAI fino a fr. 50’000.–
+Servizi generali fino a fr. 100’000.–
 
 L
 
@@ -4959,13 +5017,16 @@ L
 
 22
 
-accordi per acquisizione fondi nell’ambito del
+acquisizione beni immobiliari nell’ambito del
 raggruppamento terreni
 
 CdS
 
-SAI fino a fr. 50’000.–
-Servizi generali fino a fr. 100’000.–
+UA fino a fr. 30’000.–;
+SAI fino a fr. 50’000.–;
+SG fino a fr. 100’000.–
+
+NO
 
 NO
 
@@ -5022,15 +5083,22 @@ L
 
 29
 
+multe per infrazioni alla legge sulle funi metalliche sino a CdS
+fr. 500.– (1000.– per la recidiva)
+
 Sezione forestale
 
 NO
 
+Delega a
+
+Reclamo
+
+DA/DC fino a fr. 50’000.–
+
+NO
+
 VOLUME 8
-
-multe per infrazioni alla legge sulle funi metalliche sino a CdS
-fr. 500.– (1000.– per la recidiva)
-
 Atto
 
 No.
@@ -5039,25 +5107,17 @@ Art.
 
 Oggetto
 
-Delega a
-
-Reclamo
-
-anticipo per spese di progettazione
-
-Competenza
-originaria
-CdS
-
 L
 
 8.4.1.1
 
 30, 31
 
-DA/DC fino a fr. 50’000.–
+anticipo per spese di progettazione
 
-NO
+Competenza
+originaria
+CdS
 
 L
 
@@ -5702,11 +5762,6 @@ autorizzazione alla cessione di terreni bonificati
 
 CdS
 
-SAI fino a fr. 50’000.–
-SG fino a fr. 100’000.–
-
-NO
-
 O
 
 9.3.1.4
@@ -5718,6 +5773,9 @@ Bolle di Magadino
 
 DT
 
+UD fino a fr. 30’000.–;
+SAI fino a fr. 50’000.–;
+SG fino a fr. 100’000.–
 Ufficio della natura e del paesaggio
 
 SI
@@ -5777,22 +5835,6 @@ perseguimento delle contravvenzioni
 DT
 
 SST
-
-NO
-
-L
-
-9.3.2.1
-
-32
-
-espropriazione di beni immobili protetti e relative
-rappresentanze processuali
-
-CdS
-
-SAI fino a fr. 50’000.–
-SG fino a fr. 100’000.–
 
 NO
 
@@ -5868,5 +5910,6 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 285; BU 2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
 BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU
-2016, 19; BU 2016, 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227.
-L’allegato è aggiornato al 21 luglio 2017.
+2016, 19; BU 2016, 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227, BU
+2017, 313.
+L’allegato è aggiornato al 1 settembre 2017.
