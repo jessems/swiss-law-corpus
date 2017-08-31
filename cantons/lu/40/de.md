@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "40"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2015-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/40/versions/2904/show_as_json"
+version: "2017-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/40/versions/3121/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10164"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verwaltungsrechtspflege
 
 (VRG)
 
-vom 03.07.1972 (Stand 01.09.2015)
+vom 03.07.1972 (Stand 01.09.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -1433,6 +1433,7 @@ beschliesst:
 - a. \* das Departement, dessen Aufgabenbereich die Sache zugeordnet ist, bei Aufsichtsbeschwerden gegen die Gemeindebehörden, unter Vorbehalt von Unterabsatz b;
 - b. \* die Kollegialbehörden bei Aufsichtsbeschwerden gegen ihre Mitglieder;
 - c. die entscheidende Behörde bei Aufsichtsbeschwerden gegen ihre instruierende Instanz;
+- c<sup>bis</sup>. \* die Dienststellenleiter der kantonalen Verwaltung bei Aufsichtsbeschwerden gegen unterstellte Angestellte,
 - d. in den übrigen Fällen die vorgesetzte Behörde.
 
 <sup>2</sup> Vorbehalten bleiben Vorschriften, die eine andere Behörde als Beschwerdeinstanz bezeichnen. \*
@@ -1809,6 +1810,7 @@ G XVIII 193
 | § 180 Abs. 1 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
 | § 183 Abs. 1, a. | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
 | § 183 Abs. 1, b. | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
+| § 183 Abs. 1, c<sup>bis</sup>. | 15.05.2017 | 01.09.2017 | eingefügt | G 2017-085 |
 | § 183 Abs. 2 | 20.11.2000 | 01.01.2002 | eingefügt | G 2001 1 |
 | § 186 Abs. 4 | 16.06.2008 | 01.01.2009 | eingefügt | G 2008 333 |
 | § 187 Abs. 1 | 16.03.2015 | 01.09.2015 | geändert | G 2015 197 |
@@ -1956,6 +1958,7 @@ G XVIII 193
 | 16.03.2015 | 01.09.2015 | § 197 Abs. 1 | geändert | G 2015 197 |
 | 16.03.2015 | 01.09.2015 | § 198 Abs. 3 | geändert | G 2015 197 |
 | 16.03.2015 | 01.09.2015 | § 201 Abs. 1 | geändert | G 2015 197 |
+| 15.05.2017 | 01.09.2017 | § 183 Abs. 1, c<sup>bis</sup>. | eingefügt | G 2017-085 |
 
 [^1]: GR 1972 179
 [^2]: Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
