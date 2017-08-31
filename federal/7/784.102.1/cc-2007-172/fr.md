@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/172"
 title: "Ordonnance du 9 mars 2007 sur la gestion des fréquences et les concessions de radiocommunication (OGC)"
 short: "OGC"
 lang: "fr"
-version: "2016-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20160613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20160613-fr-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20170901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de radiocommunication
 784.102.1
 
 (OGC)
-du 9 mars 2007 (Etat le 13 juin 2016)
+du 9 mars 2007 (Etat le 1er septembre 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 13a, al. 3, 22, al. 3, 24, al. 1bis et 2, 26, al. 2, 32a, 34, al. 1ter, 59, al. 3,
@@ -971,8 +971,8 @@ Disponible auprès de l’éditeur Binnenschiffahrts-Verlag G.m.b.H., Dammstrass
 D-47119 Duisburg 13.
 Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4171).
-Disponible auprès de l’Office fédéral de l’aviation civile, Maulbeerstrasse 9, 3003 Berne
-Disponible auprès de l’Office fédéral de l’aviation civile, Maulbeerstrasse 9, 3003 Berne
+Disponible auprès de l’Office fédéral de l’aviation civile, 3003 Berne
+Disponible auprès de l’Office fédéral de l’aviation civile, 3003 Berne
 
 Gestion des fréquences et concessions de radiocommunication. O
 
@@ -1166,13 +1166,17 @@ tèmes de localisation et de surveillance n’est autorisée que si le requéran
 prouver que l’exploitation de l’installation ne portera pas atteinte de manière excessive à d’autres intérêts publics ou aux intérêts de tiers.
 2 Les installations de télécommunication perturbatrices fixes ne peuvent être exploi-
 
-tées que dans les établissements d’exécution des peines et dans les prisons. En
-dehors de ces établissements, les installations de télécommunication ne doivent pas
-perturber les télécommunications.
-3 Les installations de télécommunication perturbatrices mobiles peuvent être exploi-
+tées que dans les établissements d’exécution des peines, dans les prisons et dans les
+locaux que le Service de renseignement de la Confédération (SRC) utilise. En dehors
+de ces lieux, les installations de télécommunication ne doivent pas perturber les
+télécommunications.50
+3 Les
 
-tées uniquement dans le but d’écarter un grave danger immédiat pour la vie ou
-l’intégrité corporelle.
+installations de télécommunication perturbatrices mobiles ne peuvent être
+exploitées que par la police, les autorités d’exécution des peines et le SRC, et uniquement dans le but d’écarter un grave danger immédiat pour la vie ou l’intégrité
+corporelle. Elles peuvent aussi être exploitées avec une faible puissance pour neutraliser des systèmes de localisation et de surveillance pour une durée limitée après
+avoir averti l’OFCOM.51
+
 4 L’exploitation de systèmes de localisation et de systèmes de surveillance ne répon-
 
 dant pas aux prescriptions n’est autorisée que lorsqu’aucune installation répondant
@@ -1190,18 +1194,24 @@ télécommunication perturbatrices fixes
 1 L’OFCOM n’octroie une autorisation temporaire pour l’exploitation à titre d’essai
 
 d’installations de télécommunication perturbatrices fixes que s’il peut être admis que
+50
+51
+
+Nouvelle teneur selon le ch. II 13 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+Nouvelle teneur selon le ch. II 13 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+
+17
+
+784.102.1
+
+Télécommunications
+
 les conditions fixées à l’art. 51, al. 1, seront remplies. Cela vaut également pour les
 installations dont les paramètres radio ont été modifiés.
 2 Il ne délivre l’autorisation d’exploitation définitive que lorsque le respect des
 
 conditions fixées à l’art. 51, al. 1, est prouvé.
-
-17
-
-784.102.1
 Art. 53
-
-Télécommunications
 
 Essais d’utilisation d’installations de télécommunication
 perturbatrices fixes
@@ -1266,15 +1276,17 @@ le certificat de capacité pour radioamateur.
 
 2 L’OFCOM édicte les prescriptions administratives.
 
+18
+
+Gestion des fréquences et concessions de radiocommunication. O
+
 Art. 57
+
+784.102.1
 
 Reconnaissance de certificats de capacité étrangers
 
 L’OFCOM peut reconnaître des certificats de capacité étrangers.
-
-18
-
-Gestion des fréquences et concessions de radiocommunication. O
 
 Chapitre 7
 
@@ -1283,8 +1295,6 @@ Dispositions finales
 Art. 58
 
 Exécution
-
-784.102.1
 
 1 L’OFCOM est chargé de l’exécution de la présente ordonnance et il édicte les
 
@@ -1308,7 +1318,7 @@ Art. 60
 Abrogation du droit en vigueur
 
 L’ordonnance du 6 octobre 1997 sur la gestion des fréquences et les concessions de
-radiocommunication50 est abrogée.
+radiocommunication52 est abrogée.
 Art. 61
 
 Concessions octroyées sous le régime de l’ancien droit
@@ -1330,20 +1340,20 @@ Plan national d’attribution des fréquences
 
 l’OFCOM soumet au Conseil fédéral le plan d’attribution des fréquences pour
 approbation.
-Art. 63
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er avril 2007.
-
-50
+52
 
 [RO 1997 2868, 1999 376, 2000 1088, 2001 2725, 2002 2121, 2003 4773, 2005 685]
 
 19
 
 784.102.1
-
-20
+Art. 63
 
 Télécommunications
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er avril 2007.
+
+20
