@@ -5,932 +5,580 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée (LPMA)"
 short: "LPMA"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-554-20130101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20170901/fr/xml/fedlex-data-admin-ch-eli-cc-2000-554-20170901-fr-xml-1.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur la procréation médicalement assistée
-
 810.11
+
+Loi fédérale<br>sur la procréation médicalement assistée***[^1]**
 
 (LPMA)
-du 18 décembre 1998 (Etat le 1er janvier 2013)
+
+du 18 décembre 1998 (Etat le 1<sup>er</sup> septembre 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 24novies, al. 1 et 2, 64 et 64bis de la constitution1,
-vu le message du Conseil fédéral du 26 juin 19962,
+
+vu les art. 119, al. 2, et 122, al. 1, de la Constitution[^2],[^3] <br>vu le message du Conseil fédéral du 26 juin 1996[^4],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet et but
 
-Art. 1
+<sup>1</sup> La présente loi fixe les conditions de la pratique de la procréation médicalement assistée des êtres humains.
 
-Objet et but
+<sup>2</sup> Elle assure la protection de la dignité humaine, de la personnalité et de la famille; elle interdit l’application abusive de la biotechnologie et du génie génétique.
 
-1 La présente loi fixe les conditions de la pratique de la procréation médicalement
+<sup>3</sup> Elle prévoit l’institution d’une Commission nationale d’éthique.
 
-assistée des êtres humains.
-2 Elle assure la protection de la dignité humaine, de la personnalité et de la famille;
-
-elle interdit l’application abusive de la biotechnologie et du génie génétique.
-3 Elle prévoit l’institution d’une Commission nationale d’éthique.
-
-Art. 2
-
-Définitions
+###### Art. 2 Définitions
 
 Dans la présente loi, on entend par:
-a.
 
-procréation médicalement assistée: les méthodes permettant d’induire une
-grossesse en dehors de l’union naturelle de l’homme et de la femme, en particulier l’insémination, la fécondation in vitro avec transfert d’embryons et le
-transfert de gamètes;
+- a. *procréation médicalement assistée:* les méthodes permettant d’induire une grossesse en dehors de l’union naturelle de l’homme et de la femme, en particulier l’insémination, la fécondation in vitro avec transfert d’embryons et le transfert de gamètes;
+- b. *insémination:* l’introduction, à l’aide d’instruments, de spermatozoïdes dans les voies génitales de la femme;
+- c. *fécondation in vitro:*la fusion d’un ovule et d’un spermatozoïde en dehors du corps de la femme;
+- d. *transfert de gamètes:*l’introduction, à l’aide d’instruments, de spermatozoïdes et d’ovules dans la matrice ou les trompes de la femme;
+- e. *gamètes:*les spermatozoïdes et les ovules;
+- f. *cellules germinatives:*les gamètes (y compris les cellules germinales primitives), ovules imprégnés et cellules embryonnaires dont l’information génétique est transmise aux descendants;
+- g. *imprégnation:*la pénétration d’un spermatozoïde dans le plasma d’un ovule, notamment à la suite d’une insémination, d’un transfert de gamètes ou d’une fécondation in vitro;
+- h. *ovule imprégné:*l’ovule pénétré par un spermatozoïde avant la fusion des noyaux;
+- i. *embryon:*le fruit de la fusion des noyaux jusqu’à la fin de l’organogenèse;
+- j. *fœtus:*le fruit de la conception après l’organogenèse et jusqu’à la naissance;
+- k. *mère de substitution:*une femme qui accepte de porter un enfant conçu au moyen d’une méthode de procréation médicalement assistée et de le remettre définitivement à des tiers après l’accouchement;
+- l. *clonage:*la création artificielle d’êtres génétiquement identiques;
+- m. *formation de chimères:*la réunion de cellules totipotentes provenant de deux ou plusieurs embryons génétiquement différents. Sont des cellules totipotentes les cellules embryonnaires encore aptes à former les tissus les plus divers;
+- n. *formation d’hybrides:*l’introduction d’un spermatozoïde non humain dans un ovule humain ou d’un spermatozoïde humain dans un ovule non humain.
 
-b.
+# Chapitre 2 Procréation médicalement assistée
 
-insémination: l’introduction, à l’aide d’instruments, de spermatozoïdes dans
-les voies génitales de la femme;
+## Section 1 Principes
 
-c.
+###### Art. 3 Bien de l’enfant
 
-fécondation in vitro: la fusion d’un ovule et d’un spermatozoïde en dehors
-du corps de la femme;
+<sup>1</sup> La procréation médicalement assistée est subordonnée au bien de l’enfant.
 
-d.
+<sup>2</sup>
 
-transfert de gamètes: l’introduction, à l’aide d’instruments, de spermatozoïdes et d’ovules dans la matrice ou les trompes de la femme;
+Elle est réservée aux couples:
 
-e.
+- a. à l’égard desquels un rapport de filiation peut être établi (au sens des art. 252 à 263 du code civil, CC[^5]), et
+- b.[^6] qui, en considération de leur âge et de leur situation personnelle, paraissent être à même d’élever l’enfant jusqu’à sa majorité.
 
-gamètes: les spermatozoïdes et les ovules;
+<sup>3</sup> Seul un couple marié peut recourir à un don de sperme.
 
-f.
+<sup>4</sup> Il est interdit d’utiliser les gamètes d’une personne après sa mort. Font exception les spermatozoïdes provenant de donneurs de sperme.[^7]
 
-cellules germinatives: les gamètes (y compris les cellules germinales primitives), ovules imprégnés et cellules embryonnaires dont l’information
-génétique est transmise aux descendants;
+<sup>5</sup> Il est interdit d’utiliser les ovules imprégnés et les embryons *in vitro* après la mort d’un des membres du couple concerné.[^8]
 
-RO 2000 3055
-1
-[RS 1 3; RO 1992 1579]. Aux dispositions mentionnées correspondent actuellement les
-art. 119, 122 et 123 de la Constitution du 18 avril 1999 (RS 101).
-2
-FF 1996 III 197
-
-1
-
-810.11
-
-Médecine et dignité humaine
-
-g.
-
-imprégnation: la pénétration d’un spermatozoïde dans le plasma d’un ovule,
-notamment à la suite d’une insémination, d’un transfert de gamètes ou d’une
-fécondation in vitro;
-
-h.
-
-ovule imprégné: l’ovule pénétré par un spermatozoïde avant la fusion des
-noyaux;
-
-i.
-
-embryon: le fruit de la fusion des noyaux jusqu’à la fin de l’organogenèse;
-
-j.
-
-fœtus: le fruit de la conception après l’organogenèse et jusqu’à la naissance;
-
-k.
-
-mère de substitution: une femme qui accepte de porter un enfant conçu au
-moyen d’une méthode de procréation médicalement assistée et de le remettre
-définitivement à des tiers après l’accouchement;
-
-l.
-
-clonage: la création artificielle d’êtres génétiquement identiques;
-
-m. formation de chimères: la réunion de cellules totipotentes provenant de deux
-ou plusieurs embryons génétiquement différents. Sont des cellules totipotentes les cellules embryonnaires encore aptes à former les tissus les plus
-divers;
-n.
-
-formation d’hybrides: l’introduction d’un spermatozoïde non humain dans
-un ovule humain ou d’un spermatozoïde humain dans un ovule non humain.
-
-Chapitre 2
-Section 1
-
-Procréation médicalement assistée
-Principes
-
-Art. 3
-
-Bien de l’enfant
-
-1 La procréation médicalement assistée est subordonnée au bien de l’enfant.
-2 Elle est réservée aux couples:
-
-a.
-
-à l’égard desquels un rapport de filiation peut être établi (au sens des art. 252
-à 263 du code civil, CC3), et
-
-b.4 qui, en considération de leur âge et de leur situation personnelle, paraissent
-être à même d’élever l’enfant jusqu’à sa majorité.
-3 Seul un couple marié peut recourir à un don de sperme.
-4 Il est interdit d’utiliser les gamètes ou les ovules imprégnés d’une personne après
-
-sa mort.
-Art. 4
-
-Pratiques interdites
+###### Art. 4 Pratiques interdites
 
 Le don d’ovules et d’embryons ainsi que la maternité de substitution sont interdits.
 
-3
-4
+###### Art. 5[^9] Conditions d’application de la procréation médicalement assistée
 
-2
+La procréation médicalement assistée ne peut être appliquée que si elle satisfait à l’une des exigences suivantes:
 
-RS 210
-La mod. selon le ch. 20 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit
-des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013, ne concerne que
-le texte allemand (RO 2011 725; FF 2006 6635).
+- a. elle permet de remédier à la stérilité d’un couple et les autres traitements ont échoué ou sont vains;
+- b. le risque de transmission d’une maladie grave aux descendants ne peut être écarté d’une autre manière.
 
-Procréatiom médicalement assistée – LF
+###### Art. 5a[^10] Analyse du patrimoine génétique de gamètes ou d’embryons in vitro et sélection des gamètes ou des embryons
 
-Art. 5
+<sup>1</sup> L’analyse du patrimoine génétique de gamètes et leur sélection dans le but d’influer sur le sexe ou sur d’autres caractéristiques de l’enfant ne sont autorisées que pour détecter des caractéristiques chromosomiques susceptibles d’entraver la capacité de se développer du futur embryon ou si le risque de transmission d’une prédisposition à une maladie grave ne peut être écarté d’une autre manière. L’art. 22, al. 4, est réservé.
 
-810.11
+<sup>2</sup>
 
-Indications
+L’analyse du patrimoine génétique d’embryons *in vitro* et leur sélection en fonction du sexe ou d’autres caractéristiques ne sont autorisées que si les conditions suivantes sont réunies:
 
-1 La procréation médicalement assistée n’est autorisée que:
+- a. le risque de nidation dans l’utérus d’un embryon présentant une prédisposition héréditaire à une maladie grave ne peut être écarté d’une autre manière;
+- b. il est probable que cette maladie grave se déclare avant l’âge de 50 ans;
+- c. il n’existe aucune thérapie efficace et appropriée pour lutter contre cette maladie grave;
+- d. le couple fait valoir par écrit auprès du médecin qu’il ne peut raisonnablement encourir le risque visé à la let. a.
 
-a.
+<sup>3</sup> L’analyse du patrimoine génétique d’embryons *in vitro* et leur sélection en fonction du sexe ou d’autres caractéristiques sont également autorisées pour détecter des caractéristiques chromosomiques susceptibles d’entraver la capacité de se développer de l’embryon.
 
-si elle permet de remédier à la stérilité d’un couple et que les autres traitements ont échoué ou sont vains, ou
+###### Art. 5b[^11] Consentement du couple
 
-b.
+<sup>1</sup> Une méthode de procréation médicalement assistée ne peut être appliquée que si le couple concerné a donné son consentement écrit après avoir été suffisamment informé et conseillé. Après trois cycles de traitement sans résultat, le couple doit renouveler son consentement; il doit disposer au préalable d’un temps de réflexion suffisant.
 
-si le risque de transmission d’une maladie grave et incurable aux descendants ne peut être écarté d’une autre manière.
+<sup>2</sup> La réactivation des embryons conservés et des ovules imprégnés est subordonnée au consentement écrit du couple.
 
-2 Lors de la sélection des gamètes, il est interdit d’influer sur le sexe ou sur d’autres
+<sup>3</sup> Lorsqu’une méthode de procréation médicalement assistée présente un risque élevé de grossesse multiple, le traitement ne doit être entrepris que si le couple accepte la naissance de tous les enfants.
 
-caractéristiques de l’enfant, excepté lorsque le risque de transmission d’une maladie
-grave et incurable aux descendants ne peut être écarté d’une autre manière. L’art. 22,
-al. 3, est réservé.
-3 Le prélèvement d’une ou plusieurs cellules sur un embryon in vitro et leur analyse
+###### Art. 6 Information et conseil
 
-sont interdits.
-Art. 6
+<sup>1</sup>
 
-Information et conseil
+Avant l’application d’une méthode de procréation médicalement assistée, le médecin doit suffisamment informer le couple sur:[^12]
 
-1 Avant l’application d’une méthode de procréation médicalement assistée, le méde-
+- a. les causes de la stérilité;
+- b. la pratique médicale employée, ses chances de réussite et ses risques;
+- c. le risque d’une grossesse multiple;
+- d. les implications psychiques et physiques;
+- e. les aspects juridiques et financiers.
 
-cin doit informer le couple de manière circonstanciée sur:
-a.
+<sup>2</sup> Il abordera également de manière appropriée les autres possibilités de réaliser le désir d’enfant ou d’opter pour un projet de vie différent.
 
-les causes de la stérilité;
+<sup>3</sup> Un temps de réflexion de quatre semaines en principe doit s’écouler entre l’entretien avec le couple et le traitement. Le médecin doit signaler la possibilité d’être conseillé par une autre personne.
 
-b.
+<sup>4</sup> Une assistance psychologique doit être offerte avant, pendant et après le traitement.
 
-la pratique médicale employée, ses chances de réussite et ses risques;
+###### Art. 6a[^13] Obligations supplémentaires d’informer et de conseiller
 
-c.
+<sup>1</sup>
 
-le risque d’une grossesse multiple;
+Avant l’application d’une méthode de procréation médicalement assistée comprenant une analyse du patrimoine génétique de gamètes ou d’embryons *in vitro* ou une sélection de spermatozoïdes provenant de dons et visant à prévenir la transmission d’une maladie grave, le médecin veille à ce que, outre l’information et le conseil visés à l’art. 6, un conseil génétique non directif soit fourni au couple concerné par une personne qualifiée. Le couple doit être suffisamment informé sur:
 
-d.
+- a. la fréquence et la gravité de la maladie en cause, la probabilité qu’elle se manifeste et les symptômes qu’elle peut présenter;
+- b. les mesures prophylactiques ou thérapeutiques permettant de lutter contre cette maladie;
+- c. les projets de vie pouvant être envisagés avec un enfant atteint par cette maladie;
+- d. la valeur probante et le risque d’erreur de l’analyse du patrimoine génétique;
+- e. les risques que la méthode de procréation médicalement assistée peut présenter pour les descendants;
+- f. les associations de parents d’enfants handicapés, les groupes d’entraide ainsi que les services d’information et de conseil visés à l’art. 17 de la loi fédérale du 8 octobre 2004 sur l’analyse génétique humaine (LAGH)[^14].
 
-les implications psychiques et physiques;
+<sup>2</sup> Le conseil porte uniquement sur la situation individuelle et familiale du couple concerné et ne prend pas en considération l’intérêt général de la société.
 
-e.
+<sup>3</sup> A la suite d’un nouvel entretien, le médecin sélectionne un ou plusieurs embryons qui seront transférés dans l’utérus.
 
-les aspects juridiques et financiers.
+<sup>4</sup> Le médecin est tenu de consigner les entretiens qu’il a eus avec le couple.
 
-2 Il abordera également de manière appropriée les autres possibilités de réaliser le
+###### Art. 6b[^15] Protection et communication des données génétiques
 
-désir d’enfant ou d’opter pour un projet de vie différent.
-3 Un temps de réflexion de quatre semaines en principe doit s’écouler entre l’entre-
+La protection et la communication des données génétiques sont régies par les art. 7 et 19 LAGH[^16].
 
-tien avec le couple et le traitement. Le médecin doit signaler la possibilité d’être
-conseillé par une autre personne.
-4 Une assistance psychologique doit être offerte avant, pendant et après le traitement.
+###### Art. 7[^17]
 
-Art. 7
+## Section 2 Autorisation
 
-Consentement du couple
+###### Art. 8[^18] Principes
 
-1 L’application d’une méthode de procréation médicalement assistée est subordon-
+<sup>1</sup>
 
-née au consentement écrit du couple concerné. Après trois cycles de traitement sans
-résultat, le couple doit renouveler son consentement et observer un nouveau temps
-de réflexion.
-2 La décongélation des ovules imprégnés est subordonnée au consentement écrit du
+Doit être en possession d’une autorisation cantonale toute personne qui:
 
-couple concerné.
-3 Lorsqu’une méthode de procréation médicalement assistée présente un risque élevé
+- a. pratique la procréation médicalement assistée;
+- b. conserve des gamètes, des ovules imprégnés ou des embryons *in vitro* ou pratique la cession de sperme provenant de dons sans mettre elle-même en œuvre les méthodes de procréation médicalement assistée.
 
-de grossesse multiple, le traitement ne doit être entrepris que si le couple accepte la
-naissance de tous les enfants.
+<sup>2</sup> Les laboratoires qui effectuent des analyses du patrimoine génétique dans le cadre de la procréation médicalement assistée en vertu de l’art. 5*a* doivent être titulaires de l’autorisation visée à l’art. 8, al. 1, LAGH[^19].
 
-3
+<sup>3</sup> L’insémination au moyen du sperme du partenaire n’est pas soumise à autorisation.
 
-810.11
+###### Art. 9 Application des méthodes de procréation médicalement assistée
 
-Médecine et dignité humaine
+<sup>1</sup> L’autorisation visée à l’art. 8, al. 1, let. a, n’est délivrée qu’à des médecins.[^20]
 
-Section 2
+<sup>2</sup>
 
-Autorisation
+Les médecins doivent à cet effet:[^21]
 
-Art. 8
+- a. posséder la formation et l’expérience nécessaires pour appliquer les méthodes de procréation médicalement assistée;
+- b. garantir que leur activité sera exercée avec sérieux et conformément à la loi;
+- c. garantir qu’eux-mêmes et leurs collaborateurs conseilleront et accompagneront leurs patients sur les plans de la médecine, de la biologie de la procréation et de la psychologie sociale;
+- d. disposer de l’équipement de laboratoire nécessaire;
+- e.[^22] garantir que les gamètes, les ovules imprégnés et les embryons *in vitro* seront conservés conformément à l’état des connaissances scientifiques et techniques.
 
-Principe
+<sup>3</sup>
 
-1 Doit être en possession d’une autorisation cantonale toute personne:
+Si le patrimoine génétique de gamètes ou d’embryons *in vitro* est analysé dans le cadre d’une méthode de procréation médicalement assistée, ils doivent en outre:
 
-a.
+- a. prouver qu’ils disposent de connaissances suffisantes en génétique médicale, et
+- b. garantir que la procédure et la collaboration avec les laboratoires concernés sont conformes à l’état des connaissances scientifiques et techniques.[^23]
 
-qui pratique la procréation médicalement assistée;
+###### Art. 10 Conservation et cession des gamètes, des ovules imprégnés ou des embryons in vitro[^24]
 
-b.
+<sup>1</sup> L’autorisation visée à l’art. 8, al. 1, let. b, n’est délivrée qu’à des médecins.[^25]
 
-qui conserve des gamètes ou des ovules imprégnés ou qui pratique la cession
-de sperme provenant de dons sans mettre elle-même en œuvre les méthodes
-de procréation médicalement assistée.
+<sup>2</sup>
 
-2 L’insémination au moyen du sperme du partenaire n’est pas soumise à autorisation.
+Les médecins doivent garantir:[^26]
 
-Art. 9
+- a. que leur activité sera exercée avec sérieux et conformément à la loi;
+- b. qu’eux-mêmes et leurs collaborateurs choisiront avec soin les donneurs de sperme;
+- c.[^27] que les gamètes, les ovules imprégnés et les embryons *in vitro* seront conservés conformément à l’état des connaissances scientifiques et techniques.
 
-Application des méthodes de procréation médicalement assistée
+###### Art. 11 Rapport d’activité
 
-1 Seuls des médecins peuvent être autorisés à pratiquer la procréation médicalement
+<sup>1</sup> Tout titulaire de l’autorisation visée à l’art. 8, al. 1, doit présenter un rapport d’activité annuel à l’autorité cantonale qui la lui a délivrée.[^28]
 
-assistée.
-2 Ils doivent à cet effet:
+<sup>2</sup>
 
-a.
+Le rapport doit mentionner:
 
-posséder la formation et l’expérience nécessaires pour appliquer les méthodes de procréation médicalement assistée;
+- a. le nombre et le type de traitements;
+- b. le type d’indications;
+- c. les utilisations du sperme provenant de dons;
+- d. le nombre de grossesses obtenues et leur issue;
+- e.[^29] la conservation et l’utilisation des gamètes, des ovules imprégnés et des embryons *in vitro*;
+- f. le nombre d’embryons en surnombre.
 
-b.
+<sup>3</sup> La déclaration ne doit contenir aucune indication susceptible de permettre d’identifier les personnes.[^30]
 
-garantir que leur activité sera exercée avec sérieux et conformément à la loi;
+<sup>4</sup> L’autorité cantonale qui délivre l’autorisation transmet les données à l’Office fédéral de la statistique afin qu’elles soient évaluées et publiées.[^31]
 
-c.
+###### Art. 12[^32] Surveillance
 
-garantir qu’eux-mêmes et leurs collaborateurs conseilleront et accompagneront leurs patients sur les plans de la médecine, de la biologie de la procréation et de la psychologie sociale;
+<sup>1</sup>
 
-d.
+L’autorité qui délivre l’autorisation contrôle que:
 
-disposer de l’équipement de laboratoire nécessaire;
+- a. les conditions d’octroi de l’autorisation sont remplies;
+- b. les obligations et, le cas échéant, les charges attachées sont respectées.
 
-e.
+<sup>2</sup> L’autorité qui délivre l’autorisation effectue des inspections et peut pénétrer à cet effet dans les immeubles, les entreprises et les locaux. Si l’autorité qui délivre l’autorisation lui en fait la demande, le titulaire de l’autorisation est tenu de lui fournir gratuitement les renseignements et documents dont elle a besoin et de lui accorder tout autre type de soutien.
 
-garantir que les gamètes et les ovules imprégnés seront conservés conformément à l’état des connaissances scientifiques et techniques.
+<sup>3</sup> Elle peut prendre toutes les mesures nécessaires à l’exécution de la présente loi. Elle peut notamment, en cas d’infraction grave à la présente loi, interdire l’utilisation de locaux ou d’installations, fermer des entreprises et suspendre ou révoquer des autorisations.
 
-3 Une consultation génétique prenant en compte tous les aspects du cas doit être
+<sup>4</sup> Le Conseil fédéral peut déléguer des tâches d’exécution, notamment des tâches de contrôle, à des organisations et à des personnes régies par le droit public ou par le droit privé. Il pourvoit à la rémunération des tâches déléguées.
 
-offerte aux couples qui recourent à la procréation médicalement assistée dans le but
-d’empêcher la transmission d’une maladie grave et incurable.
-Art. 10
+###### Art. 13[^33]
 
-Conservation et cession des gamètes et des ovules imprégnés
+###### Art. 14 Dispositions d’exécution
 
-1 Seuls des médecins peuvent être autorisés à conserver des gamètes et des ovules
+Le Conseil fédéral édicte les dispositions d’exécution concernant l’octroi et le retrait de l’autorisation, le rapport d’activité et la surveillance.
 
-imprégnés ou à pratiquer la cession de sperme provenant de dons.
-2 Ils doivent à cet effet garantir:
+## Section 2a[^34] Évaluation
 
-4
+###### Art. 14a
 
-a.
+<sup>1</sup> L’OFSP veille à ce que les effets des dispositions de la présente loi qui concernent l’analyse du patrimoine génétique d’embryons *in vitro* et leur sélection soient évalués.
 
-que leur activité sera exercée avec sérieux et conformément à la loi;
+<sup>2</sup>
 
-b.
+L’évaluation porte notamment sur:
 
-qu’eux-mêmes et leurs collaborateurs choisiront avec soin les donneurs de
-sperme;
+- a. la conformité entre, d’une part, les indications pour une méthode de procréation médicalement assistée comprenant une analyse du patrimoine génétique d’embryons et visant à prévenir la transmission de la prédisposition à une maladie grave, déclarées en vertu de l’art. 11, al. 2, let. b, et, d’autre part, les conditions d’autorisation fixées à l’art. 5*a*, al. 2;
+- b. le nombre de couples, le nombre de cas d’application de l’analyse du patrimoine génétique d’embryons *in vitro* ainsi que les résultats obtenus;
+- c. les processus d’exécution et de surveillance;
+- d. les implications pour la société.
 
-c.
+<sup>3</sup> Les titulaires de l’autorisation visée à l’art. 8, al. 1, sont tenus de fournir à l’OFSP et aux personnes chargées de l’évaluation, à leur demande et sous une forme anonymisée, les données nécessaires à l’évaluation.
 
-que les gamètes et les ovules imprégnés seront conservés conformément à
-l’état des connaissances scientifiques et techniques.
+<sup>4</sup> Lorsque l’évaluation est terminée, le Département fédéral de l’intérieur présente un rapport au Conseil fédéral et lui soumet des propositions sur la suite à lui donner.
 
-Procréatiom médicalement assistée – LF
+## Section 3 Utilisation du patrimoine germinal
 
-Art. 11
+###### Art. 15 Conservation des gamètes
 
-810.11
+<sup>1</sup> Les gamètes d’une personne ne peuvent être conservés qu’avec son consentement écrit et pendant cinq ans au plus. Si la personne concernée en fait la demande, la durée de conservation est prolongée de cinq ans au plus.[^35]
 
-Rapport d’activité
+<sup>2</sup> Un délai plus long peut être convenu avec les personnes qui donnent leurs gamètes à conserver pour assurer leur propre descendance avant un traitement médical ou l’exercice d’une activité qui peut les rendre stériles ou endommager leur patrimoine héréditaire.
 
-1 Toute personne titulaire d’une autorisation doit présenter un rapport annuel d’acti-
+<sup>3</sup> Toute personne peut révoquer, par écrit et en tout temps, son consentement à la conservation et à l’utilisation de ses gamètes.
 
-vité à l’autorité qui la lui a délivrée.
-2 Le rapport doit mentionner:
+<sup>4</sup> En cas de révocation du consentement ou d’expiration du délai de conservation, les gamètes doivent être immédiatement détruits.
 
-a.
+###### Art. 16 Conservation des ovules imprégnés et des embryons in vitro[^36]
 
-le nombre et le type de traitements;
+<sup>1</sup>
 
-b.
+Les ovules imprégnés et les embryons *in vitro* ne peuvent être conservés qu’aux conditions suivantes:[^37]
 
-le type d’indications;
+- a. le couple concerné a donné son consentement par écrit;
+- b. le seul but poursuivi est la procréation.
 
-c.
+<sup>2</sup> La durée de conservation est limitée à cinq ans. Si le couple concerné en fait la demande, la durée de conservation est prolongée de cinq ans au plus.[^38]
 
-les utilisations du sperme provenant de dons;
+<sup>3</sup> Chacun des membres du couple peut révoquer par écrit son consentement en tout temps.
 
-d.
+<sup>4</sup> En cas de révocation du consentement ou d’expiration du délai de conservation, les ovules imprégnés et les embryons *in vitro* doivent être immédiatement détruits. Les dispositions de la loi du 19 décembre 2003 relative à la recherche sur les cellules souches[^39] sont réservées.[^40]
 
-le nombre de grossesses obtenues et leur issue;
+<sup>5</sup> …[^41]
 
-e.
+###### Art. 17 Développement des embryons
 
-la conservation et l’utilisation des gamètes et des ovules imprégnés;
+<sup>1</sup> Durant un cycle de traitement, ne peut être développé hors du corps de la femme jusqu’au stade d’embryon que le nombre d’ovules humains nécessaire à la procréation médicalement assistée ou à l’analyse du patrimoine génétique des embryons; ce nombre ne peut toutefois être supérieur à douze.[^42]
 
-f.
+<sup>2</sup> L’embryon ne peut être développé hors du corps de la femme que jusqu’au stade indispensable à la réussite de la nidation dans l’utérus.
 
-le nombre d’embryons en surnombre.
+<sup>3</sup> …[^43]
 
-3 Les données contenues dans le rapport doivent être anonymes.
-4 L’autorité qui délivre l’autorisation transmet les données à l’Office fédéral de la
-statistique, qui les exploite et les publie.
+## Section 4 Don de sperme
 
-Art. 12
+###### Art. 18 Consentement du donneur et information
 
-Surveillance
+<sup>1</sup> Le sperme provenant d’un don peut être utilisé uniquement pour la procréation médicalement assistée et aux fins auxquelles le donneur a consenti par écrit.
 
-1 L’autorité qui délivre l’autorisation veille à ce que le titulaire respecte les condi-
+<sup>2</sup> Le donneur doit, avant le don, être informé par écrit sur la situation juridique, en particulier sur le droit de l’enfant de prendre connaissance du dossier du donneur (art. 27).
 
-tions d’octroi de cette dernière et, le cas échéant, les charges dont elle est assortie.
-2 Elle effectue des contrôles non annoncés.
-3 Si elle constate une violation grave de la présente loi, elle retire l’autorisation.
+###### Art. 19 Choix des donneurs
 
-Art. 135
-Art. 14
+<sup>1</sup> Les donneurs doivent être choisis avec soin selon des critères médicaux, à l’exclusion de tout autre critère; en particulier, tout risque pour la santé de la femme qui reçoit le sperme doit être écarté autant que possible.
 
-Dispositions d’exécution
+<sup>2</sup> Un homme ne peut donner son sperme qu’à un seul centre; il doit en être expressément informé avant le don.
 
-Le Conseil fédéral édicte les dispositions d’exécution concernant l’octroi et le retrait
-de l’autorisation, le rapport d’activité et la surveillance.
+###### Art. 20 Cession de sperme
 
-Section 3
+<sup>1</sup> Le sperme provenant d’un don ne peut être cédé qu’à un médecin titulaire d’une autorisation de pratiquer la procréation médicalement assistée; les données citées à l’art. 24, al. 2, doivent être transmises simultanément.
 
-Utilisation du patrimoine germinal
+<sup>2</sup> La personne à laquelle a été cédé le sperme provenant d’un don veille à l’application de l’art. 22, al. 2.
 
-Art. 15
-
-Conservation des gamètes
-
-1 Les gamètes d’une personne ne peuvent être conservés qu’avec son consentement
-
-écrit et pendant cinq ans au maximum.
-2 Un délai plus long peut être convenu avec les personnes qui donnent leurs gamètes
-
-à conserver pour assurer leur propre descendance avant un traitement médical ou
-l’exercice d’une activité qui peut les rendre stériles ou endommager leur patrimoine
-héréditaire.
-5
-
-Abrogé par le ch. 87 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-
-5
-
-810.11
-
-Médecine et dignité humaine
-
-3 Toute personne peut révoquer, par écrit et en tout temps, son consentement à la
-
-conservation et à l’utilisation de ses gamètes.
-4 En cas de révocation du consentement ou d’expiration du délai de conservation, les
-
-gamètes doivent être immédiatement détruits.
-Art. 16
-
-Conservation des ovules imprégnés
-
-1 Les ovules imprégnés ne peuvent être conservés qu’aux conditions suivantes:
-
-a.
-
-le couple concerné a donné son consentement par écrit;
-
-b.
-
-le seul but poursuivi est la procréation.
-
-2 La durée de conservation est limitée à cinq ans.
-3 Chacun des membres du couple peut révoquer par écrit son consentement en tout
-
-temps.
-4 En cas de révocation du consentement ou d’expiration du délai de conservation, les
-
-ovules imprégnés doivent être immédiatement détruits.
-5 Le Conseil fédéral interdit la conservation d’ovules imprégnés si l’état des connais-
-
-sances scientifiques et techniques permet de conserver efficacement des ovules non
-imprégnés.
-Art. 17
-
-Développement des embryons
-
-1 Ne peuvent être développés hors du corps de la femme jusqu’au stade d’embryon
-
-que le nombre d’ovules imprégnés nécessaire pour induire une grossesse durant un
-cycle de la femme; ce nombre ne peut être supérieur à trois.
-2 L’embryon ne peut être développé hors du corps de la femme que jusqu’au stade
-
-indispensable à la réussite de la nidation dans l’utérus.
-3 La conservation d’embryons est interdite.
-
-Section 4
-
-Don de sperme
-
-Art. 18
-
-Consentement du donneur et information
-
-1 Le sperme provenant d’un don peut être utilisé uniquement pour la procréation
-
-médicalement assistée et aux fins auxquelles le donneur a consenti par écrit.
-2 Le donneur doit, avant le don, être informé par écrit sur la situation juridique, en
-
-particulier sur le droit de l’enfant de prendre connaissance du dossier du donneur
-(art. 27).
-Art. 19
-1 Les
-
-Choix des donneurs
-
-donneurs doivent être choisis avec soin selon des critères médicaux, à
-l’exclusion de tout autre critère; en particulier, tout risque pour la santé de la femme
-qui reçoit le sperme doit être écarté autant que possible.
-
-6
-
-Procréatiom médicalement assistée – LF
-
-810.11
-
-2 Un homme ne peut donner son sperme qu’à un seul centre; il doit en être expres-
-
-sément informé avant le don.
-Art. 20
-
-Cession de sperme
-
-1 Le sperme provenant d’un don ne peut être cédé qu’à un médecin titulaire d’une
-
-autorisation de pratiquer la procréation médicalement assistée; les données citées à
-l’art. 24, al. 2, doivent être transmises simultanément.
-2 La
-
-personne à laquelle a été cédé le sperme provenant d’un don veille à
-l’application de l’art. 22, al. 2.
-Art. 21
-
-Gratuité
+###### Art. 21 Gratuité
 
 Le don de sperme ne peut donner lieu à rémunération.
-Art. 22
 
-Utilisation de sperme provenant de dons
+###### Art. 22 Utilisation de sperme provenant de dons
 
-1 Il est interdit, durant le même cycle, d’utiliser du sperme provenant de plusieurs
+<sup>1</sup> Il est interdit, durant le même cycle, d’utiliser du sperme provenant de plusieurs donneurs.
 
-donneurs.
-2 Le sperme d’un même donneur ne peut être utilisé que pour la procréation de huit
+<sup>2</sup> Le sperme d’un même donneur ne peut être utilisé que pour la procréation de huit enfants au plus.
 
-enfants au plus.
-3 Aucun lien de parenté au sens de l’art. 95 CC6 ne doit exister entre les personnes
+<sup>3</sup> Aucun lien de parenté au sens de l’art. 95 CC[^44] ne doit exister entre les personnes dont proviennent les gamètes.
 
-dont proviennent les gamètes.
-4 Seuls le groupe sanguin et la ressemblance physique du donneur avec l’homme à
+<sup>4</sup> Seuls le groupe sanguin et la ressemblance physique du donneur avec l’homme à l’égard duquel un lien de filiation sera établi sont déterminants lors de la sélection des spermatozoïdes.
 
-l’égard duquel un lien de filiation sera établi sont déterminants lors de la sélection
-des spermatozoïdes.
-Art. 23
+###### Art. 23 Lien de filiation
 
-Lien de filiation
+<sup>1</sup> L’enfant conçu au moyen d’un don de sperme, conformément aux dispositions de la présente loi, ne peut pas contester le lien de filiation à l’égard du mari de sa mère. L’action en désaveu du mari est régie par les dispositions du CC[^45].
 
-1 L’enfant conçu au moyen d’un don de sperme, conformément aux dispositions de
+<sup>2</sup> Lorsqu’un enfant a été conçu au moyen d’un don de sperme, l’action en paternité contre le donneur (art. 261 ss CC) est exclue; elle est toutefois admise si le donneur a sciemment fait don de son sperme à une personne qui n’est pas titulaire d’une autorisation de pratiquer la procréation médicalement assistée ou de conserver le sperme provenant de dons et d’en pratiquer la cession.
 
-la présente loi, ne peut pas contester le lien de filiation à l’égard du mari de sa mère.
-L’action en désaveu du mari est régie par les dispositions du CC7.
-2 Lorsqu’un enfant a été conçu au moyen d’un don de sperme, l’action en paternité
+###### Art. 24 Consignation des données
 
-contre le donneur (art. 261 ss CC) est exclue; elle est toutefois admise si le donneur
-a sciemment fait don de son sperme à une personne qui n’est pas titulaire d’une
-autorisation de pratiquer la procréation médicalement assistée ou de conserver le
-sperme provenant de dons et d’en pratiquer la cession.
-Art. 24
+<sup>1</sup> La personne qui conserve ou utilise du sperme provenant de dons doit consigner ceux-ci de manière sûre.
 
-Consignation des données
+<sup>2</sup>
 
-1 La personne qui conserve ou utilise du sperme provenant de dons doit consigner
+Les données à consigner relativement aux donneurs sont en particulier les suivantes:
 
-ceux-ci de manière sûre.
+- a. nom et prénom, date et lieu de naissance, domicile, lieu d’origine ou nationalité, profession et formation;
+- b. date du don de sperme;
+- c. résultats des examens médicaux;
+- d. renseignements sur l’aspect physique.
 
-6
-7
+<sup>3</sup>
 
-RS 210
-RS 210
+En ce qui concerne la femme bénéficiaire du don de sperme et son mari, les données à consigner sont les suivantes:
 
-7
+- a. nom et prénom, date et lieu de naissance, domicile, lieu d’origine ou nationalité;
+- b. date de l’utilisation du sperme.
 
-810.11
+###### Art. 25 Transmission des données
 
-Médecine et dignité humaine
+<sup>1</sup> Le médecin traitant doit, immédiatement après la naissance de l’enfant, transmettre à l’Office fédéral de l’état civil (office) les données prévues à l’art. 24.
 
-2 Les données à consigner relativement aux donneurs sont en particulier les suivan-
+<sup>2</sup> S’il n’a pas connaissance de la naissance, il doit transmettre les données immédiatement après la date présumée de celle-ci, à moins qu’il ne soit établi que le traitement a échoué.
 
-tes:
-a.
+<sup>3</sup> Le Conseil fédéral édicte les dispositions nécessaires relatives à la protection des données.
 
-nom et prénom, date et lieu de naissance, domicile, lieu d’origine ou nationalité, profession et formation;
-
-b.
-
-date du don de sperme;
-
-c.
-
-résultats des examens médicaux;
-
-d.
-
-renseignements sur l’aspect physique.
-
-3 En ce qui concerne la femme bénéficiaire du don de sperme et son mari, les don-
-
-nées à consigner sont les suivantes:
-a.
-
-nom et prénom, date et lieu de naissance, domicile, lieu d’origine ou nationalité;
-
-b.
-
-date de l’utilisation du sperme.
-
-Art. 25
-
-Transmission des données
-
-1 Le médecin traitant doit, immédiatement après la naissance de l’enfant, transmettre
-
-à l’Office fédéral de l’état civil (office) les données prévues à l’art. 24.
-2 S’il n’a pas connaissance de la naissance, il doit transmettre les données immédia-
-
-tement après la date présumée de celle-ci, à moins qu’il ne soit établi que le traitement a échoué.
-3 Le Conseil fédéral édicte les dispositions nécessaires relatives à la protection des
-
-données.
-Art. 26
-
-Conservation des données
+###### Art. 26 Conservation des données
 
 L’office conserve les données pendant 80 ans.
-Art. 27
 
-Information
+###### Art. 27 Information
 
-1 L’enfant âgé de 18 ans révolus peut obtenir de l’office les données concernant
+<sup>1</sup> L’enfant âgé de 18 ans révolus peut obtenir de l’office les données concernant l’identité du donneur et son aspect physique (art. 24, al. 2, let. a et d).
 
-l’identité du donneur et son aspect physique (art. 24, al. 2, let. a et d).
-2 Lorsqu’il peut faire valoir un intérêt légitime, l’enfant, quel que soit son âge, a le
+<sup>2</sup> Lorsqu’il peut faire valoir un intérêt légitime, l’enfant, quel que soit son âge, a le droit d’obtenir toutes les données relatives au donneur (art. 24, al. 2).
 
-droit d’obtenir toutes les données relatives au donneur (art. 24, al. 2).
-3 Avant que l’office ne communique à l’enfant les données relatives à l’identité du
+<sup>3</sup> Avant que l’office ne communique à l’enfant les données relatives à l’identité du donneur, il en informe ce dernier, dans la mesure du possible. Si le donneur refuse de rencontrer l’enfant, celui-ci doit en être avisé et doit être informé des droits de la personnalité du donneur et des droits de la famille de celui-ci. Si l’enfant maintient la demande déposée en vertu de l’al. 1, les données lui seront communiquées.
 
-donneur, il en informe ce dernier, dans la mesure du possible. Si le donneur refuse
-de rencontrer l’enfant, celui-ci doit en être avisé et doit être informé des droits de la
-personnalité du donneur et des droits de la famille de celui-ci. Si l’enfant maintient
-la demande déposée en vertu de l’al. 1, les données lui seront communiquées.
+<sup>4</sup> Le Conseil fédéral peut confier le traitement des demandes à une commission fédérale.
 
-8
+<sup>5</sup> …[^46]
 
-Procréatiom médicalement assistée – LF
+# Chapitre 3 Commission nationale d’éthique
 
-810.11
+###### Art. 28
 
-4 Le Conseil fédéral peut confier le traitement des demandes à une commission fédé-
+<sup>1</sup> Le Conseil fédéral institue une Commission nationale d’éthique (commission).
 
-rale.
-5 ...8
+<sup>2</sup> La commission suit l’évolution dans les domaines des techniques de procréation et du génie génétique en médecine humaine et donne des avis consultatifs d’ordre éthique sur les questions sociales, scientifiques et juridiques qui en résultent.
 
-Chapitre 3
+<sup>3</sup>
 
-Commission nationale d’éthique
+Elle doit en particulier:
 
-Art. 28
-1 Le Conseil fédéral institue une Commission nationale d’éthique (commission).
-2 La commission suit l’évolution dans les domaines des techniques de procréation et
+- a. élaborer des directives en complément de la présente loi;
+- b. signaler les lacunes de la législation;
+- c. conseiller, sur demande, l’Assemblée fédérale, le Conseil fédéral et les cantons;
+- d. informer le public sur les observations importantes et favoriser la discussion sur les questions d’ordre éthique au sein de la société.
 
-du génie génétique en médecine humaine et donne des avis consultatifs d’ordre éthique sur les questions sociales, scientifiques et juridiques qui en résultent.
-3 Elle doit en particulier:
+<sup>4</sup> Le Conseil fédéral détermine les autres tâches de la commission dans les domaines de la médecine humaine. Il édicte les dispositions d’exécution.
 
-a.
+# Chapitre 4 Dispositions pénales
 
-élaborer des directives en complément de la présente loi;
+###### Art. 29[^47] Production abusive d’embryons
 
-b.
+<sup>1</sup> Quiconque, à la suite d’une imprégnation, produit un embryon dans un autre but que celui d’induire ou de permettre d’induire une grossesse est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-signaler les lacunes de la législation;
+<sup>2</sup> Est puni de la même peine quiconque conserve un ovule imprégné ou un embryon *in vitro* dans un autre but que celui d’induire ou de permettre d’induire une grossesse.
 
-c.
+###### Art. 30 Développement d’un embryon hors du corps de la femme
 
-conseiller, sur demande, l’Assemblée fédérale, le Conseil fédéral et les cantons;
+<sup>1</sup> Quiconque développe un embryon hors du corps de la femme au-delà du stade correspondant à celui de la nidation physiologique est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^48]
 
-d.
+<sup>2</sup> Est puni de la même peine quiconque transfère un embryon humain à un animal.[^49]
 
-informer le public sur les observations importantes et favoriser la discussion
-sur les questions d’ordre éthique au sein de la société.
+###### Art. 31 Maternité de substitution
 
-4 Le Conseil fédéral détermine les autres tâches de la commission dans les domaines
+<sup>1</sup> Quiconque applique une méthode de procréation médicalement assistée à une mère de substitution est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^50]
 
-de la médecine humaine. Il édicte les dispositions d’exécution.
+<sup>2</sup> Est puni de la même peine quiconque sert d’intermédiaire à une maternité de substitution.[^51]
 
-Chapitre 4
+###### Art. 32[^52] Utilisation abusive du patrimoine germinal
 
-Dispositions pénales9
+<sup>1</sup> Quiconque procède à une imprégnation ou à un développement jusqu’au stade d’embryon en utilisant du matériel germinal provenant d’un embryon ou d’un fœtus est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-Art. 29
+<sup>2</sup> Quiconque aliène ou acquiert à titre onéreux du matériel germinal humain et des produits résultant d’embryons ou de fœtus est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-Production abusive d’embryons
+<sup>3</sup> Si l’auteur agit par métier, la peine est une peine privative de liberté de trois ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
 
-1 Quiconque, à la suite d’une imprégnation, produit un embryon dans un autre but
+###### Art. 33[^53] Analyse du patrimoine génétique et sélection de gamètes ou d’embryons in vitro
 
-que celui d’induire ou de permettre d’induire une grossesse sera puni de l’emprisonnement.
-2 Sera puni de la même peine quiconque conserve un ovule imprégné dans un autre
+Quiconque procède, lors de l’application d’une méthode de procréation médicalement assistée, à l’analyse du patrimoine génétique de gamètes ou d’embryons *in vitro* et à leur sélection en fonction du sexe ou d’autres caractéristiques dans un but autre que celui de remédier à la stérilité ou d’écarter le risque de transmission de la prédisposition à une maladie grave aux descendants, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-but que celui d’induire ou de permettre d’induire une grossesse.
+###### Art. 34[^54] Défaut de consentement ou d’autorisation
 
-8
-9
+<sup>1</sup> Quiconque applique une méthode de procréation médicalement assistée sans avoir obtenu le consentement de la personne dont proviennent les gamètes ou du couple concerné est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-Abrogé par le ch. 87 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
+<sup>2</sup> Est puni de la même peine quiconque, sans disposer de l’autorisation requise ou en ayant obtenu cette autorisation par de fausses déclarations, pratique la procréation médicalement assistée, conserve des gamètes, des ovules imprégnés ou des embryons *in vitro* ou en pratique la cession, ou prescrit une analyse du patrimoine génétique d’embryons *in vitro*.
 
-9
+###### Art. 35 Intervention dans le patrimoine germinal
 
-810.11
-Art. 30
+<sup>1</sup> Quiconque modifie le patrimoine héréditaire des cellules germinatives ou des cellules embryonnaires humaines est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^55]
 
-Médecine et dignité humaine
+<sup>2</sup> Est puni de la même peine quiconque utilise, pour une imprégnation, des gamètes ayant subi une modification artificielle de leur patrimoine héréditaire ou utilise, pour le développer jusqu’au stade d’embryon, un ovule imprégné ayant subi une telle modification.[^56]
 
-Développement d’un embryon hors du corps de la femme
+<sup>3</sup> L’al. 1 n’est pas applicable lorsque la modification du patrimoine héréditaire est un effet inévitable de la chimiothérapie, de la radiothérapie ou de tout autre traitement médical auquel la personne concernée s’est soumise.
 
-1 Quiconque développe un embryon hors du corps de la femme au-delà du stade cor-
+###### Art. 36 Clonage, formation de chimères et d’hybrides
 
-respondant à celui de la nidation physiologique sera puni de l’emprisonnement.
-2 Sera puni de la même peine quiconque transfère un embryon humain à un animal.
+<sup>1</sup> Quiconque crée un clone, une chimère ou un hybride est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^57]
 
-Art. 31
+<sup>2</sup> Est puni de la même peine quiconque transfère un embryon de chimère ou d’hybride à une femme ou à un animal.[^58]
 
-Maternité de substitution
+###### Art. 37 Contraventions
 
-1 Quiconque applique une méthode de procréation médicalement assistée à une mère
+Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:[^59]
 
-de substitution sera puni de l’emprisonnement ou de l’amende.
-2 Sera puni de la même peine quiconque sert d’intermédiaire à une maternité de
+- a. applique une méthode de procréation médicalement assistée, en violation de l’art. 3, al. 2, let. a, et al. 3;
+- b.[^60] utilise les gamètes d’une personne après sa mort, à l’exception de spermatozoïdes provenant d’un donneur de sperme décédé;
+- b<sup>bis</sup>.[^61] utilise les ovules imprégnés ou les embryons *in vitro* provenant d’un couple dont un des membres est décédé;
+- c. utilise des ovules provenant de dons, développe un embryon conçu à la fois au moyen d’un ovule et de spermatozoïdes provenant d’un don ou transfère à une femme un embryon provenant d’un don;
+- d. applique une méthode de procréation médicalement assistée sans indication prévue par la loi;
+- e.[^62] …
+- f. conserve du matériel germinal en violation des art. 15, 16 et 42;
+- g. développe des embryons en violation de l’art. 17, al. 1;
+- h. donne son sperme à plusieurs personnes autorisées à le conserver conformément à l’art. 8, al. 1;
+- i. utilise du sperme provenant d’un don en violation de l’art. 22, al. 1 à 3;
+- j. consigne de manière inexacte ou incomplète les données mentionnées à l’art. 24.
 
-substitution.
-Art. 32
-
-Utilisation abusive du patrimoine germinal
-
-1 Quiconque procède à une imprégnation ou à un développement jusqu’au stade
-
-d’embryon en utilisant du matériel germinal provenant d’un embryon ou d’un fœtus
-sera puni de l’emprisonnement.
-2 Quiconque aliène ou acquiert à titre onéreux du matériel germinal humain et des
-
-produits résultant d’embryons ou de fœtus sera puni de l’emprisonnement ou de
-l’amende.
-3 La peine sera l’emprisonnement et l’amende jusqu’à 100 000 francs si l’auteur a
-
-agi par métier.
-Art. 33
-
-Sélection de gamètes
-
-Quiconque, lors de l’application d’une méthode de procréation médicalement assistée, sélectionne les gamètes en fonction du sexe ou sur la base d’une analyse génétique, dans un but autre que celui d’écarter le risque de transmission d’une maladie
-grave et incurable aux descendants, sera puni de l’emprisonnement ou de l’amende.
-Art. 34
-
-Défaut de consentement ou d’autorisation
-
-1 Quiconque applique une méthode de procréation médicalement assistée sans avoir
-
-obtenu le consentement du couple et, le cas échéant, du donneur sera puni de
-l’emprisonnement ou de l’amende.
-2 Sera
-
-puni de la même peine quiconque pratique la procréation médicalement
-assistée, conserve des gamètes ou des ovules imprégnés ou en pratique la cession
-alors qu’il n’est pas au bénéfice de l’autorisation requise ou qu’il l’a obtenue par de
-fausses déclarations.
-Art. 35
-
-Intervention dans le patrimoine germinal
-
-1 Quiconque modifie le patrimoine héréditaire des cellules germinatives ou des cel-
-
-lules embryonnaires humaines sera puni de l’emprisonnement.
-
-10
-
-Procréatiom médicalement assistée – LF
-
-810.11
-
-2 Sera puni de la même peine quiconque utilise, pour une imprégnation, des gamètes
-
-ayant subi une modification artificielle de leur patrimoine héréditaire ou utilise, pour
-le développer jusqu’au stade d’embryon, un ovule imprégné ayant subi une telle
-modification.
-3 L’al. 1 n’est pas applicable lorsque la modification du patrimoine héréditaire est un
-
-effet inévitable de la chimiothérapie, de la radiothérapie ou de tout autre traitement
-médical auquel la personne concernée s’est soumise.
-Art. 36
-
-Clonage, formation de chimères et d’hybrides
-
-1 Quiconque crée un clone, une chimère ou un hybride sera puni de l’emprisonne-
-
-ment.
-2 Sera
-
-puni de la même peine quiconque transfère un embryon de chimère ou
-d’hybride à une femme ou à un animal.
-Art. 37
-
-Contraventions
-
-Sera puni de l’emprisonnement ou d’une amende de 100 000 francs au plus quiconque, intentionnellement:
-a.
-
-applique une méthode de procréation médicalement assistée, en violation de
-l’art. 3, al. 2, let. a, et al. 3;
-
-b.
-
-utilise les gamètes ou les ovules imprégnés d’une personne après son décès;
-
-c.
-
-utilise des ovules provenant de dons, développe un embryon conçu à la fois
-au moyen d’un ovule et de spermatozoïdes provenant d’un don ou transfère
-à une femme un embryon provenant d’un don;
-
-d.
-
-applique une méthode de procréation médicalement assistée sans indication
-prévue par la loi;
-
-e.
-
-prélève et analyse une cellule en violation de l’art. 5, al. 3;
-
-f.
-
-conserve du matériel germinal en violation des art. 15, 16 et 42;
-
-g.
-
-développe des embryons en violation de l’art. 17, al. 1;
-
-h.
-
-donne son sperme à plusieurs personnes autorisées à le conserver conformément à l’art. 8, al. 1;
-
-i.
-
-utilise du sperme provenant d’un don en violation de l’art. 22, al. 1 à 3;
-
-j.
-
-consigne de manière inexacte ou incomplète les données mentionnées à
-l’art. 24.
-
-Art. 38
-
-Autorités compétentes
+###### Art. 38 Autorités compétentes
 
 La poursuite et le jugement des infractions à la présente loi sont du ressort des cantons.
 
-11
+# Chapitre 5 Dispositions finales
 
-810.11
+## Section 1 Modification du droit en vigueur
 
-Chapitre 5
-Section 1
+###### Art. 39
 
-Médecine et dignité humaine
+…[^63]
 
-Dispositions finales
-Modification du droit en vigueur
+## Section 2 Dispositions transitoires
 
-Art. 39
-Le code civil10 est modifié comme suit:
-Art. 256, al. 3
-...
+###### Art. 40 Autorisation
 
-Section 2
+<sup>1</sup> Quiconque doit obtenir une autorisation en vertu de l’art. 8, al. 1, doit présenter sa demande accompagnée des documents nécessaires dans un délai de trois mois à compter de la date de l’entrée en vigueur de la présente loi.
 
-Dispositions transitoires
+<sup>2</sup> A défaut, il doit suspendre son activité.
 
-Art. 40
+###### Art. 41 Droit à l’information
 
-Autorisation
+<sup>1</sup> Les art. 18 et 24 à 27 sont applicables également lorsque le sperme a été donné avant l’entrée en vigueur de la présente loi, mais n’est utilisé qu’après cette date.
 
-1 Quiconque doit obtenir une autorisation en vertu de l’art. 8, al. 1, doit présenter sa
+<sup>2</sup> Dans les autres cas, l’art. 27 est applicable par analogie et il appartient au médecin qui a appliqué une méthode de procréation médicalement assistée utilisant des gamètes provenant d’un don de fournir les renseignements nécessaires.
 
-demande accompagnée des documents nécessaires dans un délai de trois mois à
-compter de la date de l’entrée en vigueur de la présente loi.
-2 A défaut, il doit suspendre son activité.
+###### Art. 42 Conservation d’embryons
 
-Art. 41
+<sup>1</sup> Toute personne qui, lors de l’entrée en vigueur de la présente loi, conserve des embryons doit le signaler à l’autorité qui délivre l’autorisation dans un délai de trois mois. L’art. 11 est applicable.
 
-Droit à l’information
+<sup>2</sup> …[^64]
 
-1 Les art. 18 et 24 à 27 sont applicables également lorsque le sperme a été donné
+###### Art. 43 Lien de filiation
 
-avant l’entrée en vigueur de la présente loi, mais n’est utilisé qu’après cette date.
-2 Dans les autres cas, l’art. 27 est applicable par analogie et il appartient au médecin
+L’art. 23 s’applique également aux enfants conçus avant l’entrée en vigueur de la présente loi au moyen d’une méthode de procréation médicalement assistée utilisant le sperme d’un donneur.
 
-qui a appliqué une méthode de procréation médicalement assistée utilisant des
-gamètes provenant d’un don de fournir les renseignements nécessaires.
-Art. 42
+###### Art. 43a[^65] Disposition transitoire relative à la modification du 12 décembre 2014
 
-Conservation d’embryons
+Le rapport d’évaluation et les propositions visées à l’art. 14*a*, al. 4, sont présentés au Conseil fédéral pour la première fois dans les cinq ans qui suivent l’entrée en vigueur de la modification du 12 décembre 2014.
 
-1 Toute personne qui, lors de l’entrée en vigueur de la présente loi, conserve des
+## Section 3 Référendum et entrée en vigueur
 
-embryons doit le signaler à l’autorité qui délivre l’autorisation dans un délai de trois
-mois. L’art. 11 est applicable.
-2 ...11
+###### Art. 44
 
-Art. 43
+<sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-Lien de filiation
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-L’art. 23 s’applique également aux enfants conçus avant l’entrée en vigueur de la
-présente loi au moyen d’une méthode de procréation médicalement assistée utilisant
-le sperme d’un donneur.
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2001[^66]
 
-10
-11
-
-12
-
-RS 210. La modification mentionnée ci-dessous est insérée dans ledit code.
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur jusqu’au 31 déc. 2008
-(RO 2003 3681; FF 2003 1163).
-
-Procréatiom médicalement assistée – LF
-
-Section 3
-
-810.11
-
-Référendum et entrée en vigueur
-
-Art. 44
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er janvier 200112
-
-12
-
-ACF du 4 déc. 2000 (RO 2000 3067)
-
-13
-
-810.11
-
-14
-
-Médecine et dignité humaine
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes. Note de pied de page introduite par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^2]: RS 101
+[^3]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^4]: FF 1996 III 197
+[^5]: RS 210
+[^6]: La mod. selon l’annexe ch. 20 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013, ne concerne que le texte allemand (RO 2011 725; FF 2006 6635).
+[^7]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^8]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^9]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^10]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^11]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^12]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^13]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^14]: RS 810.12
+[^15]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^16]: RS 810.12
+[^17]: Abrogé par le ch. I de la LF du 12 déc. 2014, avec effet au 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^18]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^19]: RS 810.12
+[^20]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^21]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^22]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^23]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^24]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^25]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^26]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^27]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^28]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^29]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^30]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^31]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^32]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^33]: Abrogé par l’annexe ch. 87 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^34]: Introduite par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^35]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^36]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^37]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^38]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^39]: RS 810.31
+[^40]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^41]: Abrogé par le ch. I de la LF du 12 déc. 2014, avec effet au 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^42]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^43]: Abrogé par le ch. I de la LF du 12 déc. 2014, avec effet au 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^44]: RS 210
+[^45]: RS 210
+[^46]: Abrogé par l’annexe ch. 87 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^47]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^48]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^49]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^50]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^51]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^52]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^53]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^54]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^55]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^56]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^57]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^58]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^59]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^60]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^61]: Introduite par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^62]: Abrogée par le ch. I de la LF du 12 déc. 2014, avec effet au 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^63]: La mod. peut être consultée au RO 2000 3055.
+[^64]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur jusqu’au 31 déc. 2008 (RO 2003 3681; FF 2003 1065).
+[^65]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^66]: ACF du 4 déc. 2000 (RO 2000 3067)
