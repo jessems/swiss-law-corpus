@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Code de procédure pénale suisse du 5 octobre 2007 (Code de procédure pénale, CPP)"
 short: "CPP"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20170101-fr-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20170901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Code de procédure pénale suisse
 312.0
 
 (Code de procédure pénale, CPP)
-du 5 octobre 2007 (Etat le 1er janvier 2017)
+du 5 octobre 2007 (Etat le 1er septembre 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 123, al. 1, de la Constitution1,
@@ -6823,10 +6823,7 @@ l’autorisation de conditions, ou encore demander que le dossier soit complét�
 d’autres éclaircissements soient apportés.
 4 L’autorisation doit indiquer expressément si:
 
-a.
-
-des actes peuvent être établis ou modifiés dans le but de constituer une identité d’emprunt ou de conserver cette identité;
-
+a.114 des titres peuvent être établis ou modifiés dans le but de constituer une identité d’emprunt ou d’assurer cette identité;
 b.
 
 l’anonymat de l’agent infiltré peut être garanti;
@@ -6843,7 +6840,6 @@ requête.
 6 Le ministère public met fin sans délai à la mission si l’autorisation n’est pas accor-
 
 dée ou si aucune autorisation n’a été demandée. Tous les documents et enregistrements établis pendant l’investigation doivent être immédiatement détruits. Les
-
 112
 
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les
@@ -6852,6 +6848,7 @@ recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5
 113 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les
 recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167
 5183).
+114 Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
 
 92
 
@@ -6934,7 +6931,7 @@ Interventions lors de la poursuite de délits en matière de stupéfiants
 
 L’agent infiltré qui agit dans le cadre d’une investigation secrète dûment autorisée
 n’est pas punissable en vertu des art. 19 et 20 à 22 de la loi du 3 octobre 1951 sur les
-stupéfiants114.
+stupéfiants115.
 Art. 295
 
 Montants nécessaires à la conclusion d’un marché fictif
@@ -6993,7 +6990,7 @@ mission au tribunal des mesures de contrainte.
 d’autres personnes impliquées dans l’investigation ne soient exposés inutilement à
 des dangers.
 
-114
+115
 
 94
 
@@ -7026,7 +7023,7 @@ cela est indispensable à la protection d’intérêts publics ou privés prépo
 recours conformément aux art. 393 à 397. Le délai de recours commence à courir
 dès la réception de la communication.
 
-Section 5a115 Recherches secrètes
+Section 5a116 Recherches secrètes
 Art. 298a
 
 Définition
@@ -7061,7 +7058,7 @@ jusqu’alors n’ont pas abouti ou l’investigation, à défaut de recherches 
 
 soumise à l’autorisation du ministère public.
 
-115
+116
 
 Introduite par le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches
 secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
@@ -7222,9 +7219,9 @@ aux mêmes exigences de forme.
 
 Procédure pénale
 
-Art. 305116
+Art. 305117
 
-Information de la victime et annonce des cas117
+Information de la victime et annonce des cas118
 
 1 Lors de la première audition, la police ou le ministère public informent de manière
 détaillée la victime sur ses droits et devoirs dans le cadre de la procédure pénale.
@@ -7244,7 +7241,7 @@ c.
 le délai pour introduire une demande d’indemnisation et de réparation
 morale;
 
-d.118 le droit prévu à l’art. 92a CP de demander à être informée sur les décisions
+d.119 le droit prévu à l’art. 92a CP de demander à être informée sur les décisions
 et les faits se rapportant à l’exécution d’une peine ou d’une mesure par la
 personne condamnée.
 3 La police ou le ministère public communiquent les nom et adresse de la victime à
@@ -7283,13 +7280,13 @@ appréhender et arrêter les suspects ou les rechercher si nécessaire.
 son activité les dispositions applicables à l’instruction, aux moyens de preuves et
 aux mesures de contrainte.
 
-116
+117
 
 Nouvelle teneur selon le ch. II 7 de l’annexe à la LF du 19 mars 2010 sur l’organisation
 des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-117 Nouvelle teneur selon le ch. I 3 de la LF du 26 sept. 2014 sur le droit de la victime à être
+118 Nouvelle teneur selon le ch. I 3 de la LF du 26 sept. 2014 sur le droit de la victime à être
 informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863 885).
-118 Introduite par le ch. I 3 de la LF du 26 sept. 2014 sur le droit de la victime à être informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863 885).
+119 Introduite par le ch. I 3 de la LF du 26 sept. 2014 sur le droit de la victime à être informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863 885).
 
 98
 
@@ -7506,14 +7503,14 @@ Art. 316
 vies sur plainte, le ministère public peut citer le plaignant et le prévenu à une
 audience dans le but d’aboutir à un arrangement à l’amiable. Si le plaignant fait
 défaut, la plainte est considérée comme retirée.
-2 Si une exemption de peine au titre de réparation selon l’art. 53 CP119 entre en ligne
+2 Si une exemption de peine au titre de réparation selon l’art. 53 CP120 entre en ligne
 
 de compte, le ministère public cite le lésé et le prévenu à une audience dans le but
 d’aboutir à une réparation.
 3 Si la conciliation aboutit, mention doit en être faite au procès-verbal signé des
 participants. Le ministère public classe alors la procédure.
 
-119
+120
 
 RS 311.0
 
@@ -8238,7 +8235,7 @@ la partie plaignante;
 
 c.
 
-les tiers visés par une mesure de confiscation au sens des art. 69 à 73 CP120;
+les tiers visés par une mesure de confiscation au sens des art. 69 à 73 CP121;
 
 d.
 
@@ -8280,7 +8277,7 @@ l’appréciation juridique qu’en fait le ministère public.
 2 Il prend en compte les preuves administrées durant la procédure préliminaire et
 lors des débats.
 
-120
+121
 
 RS 311.0
 
@@ -8335,7 +8332,7 @@ une peine privative de liberté de six mois au plus.
 
 2 Chacune de ces peines peut être ordonnée conjointement à une mesure au sens des
 
-art. 66 et 67e à 73 CP121.122
+art. 66 et 67e à 73 CP122.123
 3 Les peines prévues à l’al. 1, let. b à d, peuvent être ordonnées conjointement si la
 
 totalité de la peine prononcée n’excède pas une peine privative de liberté de six
@@ -8362,8 +8359,8 @@ d.
 
 les infractions commises;
 
-121
 122
+123
 
 112
 
@@ -8833,7 +8830,7 @@ Conditions et compétence
 
 312.0
 
-1 Si un cautionnement préventif prévu à l’art. 66 CP123 ne peut être ordonné dans le
+1 Si un cautionnement préventif prévu à l’art. 66 CP124 ne peut être ordonné dans le
 
 cadre de la procédure pénale engagée contre le prévenu, une procédure indépendante
 est engagée.
@@ -8851,7 +8848,7 @@ Procédure
 1 Le ministère public interroge les personnes concernées, puis transmet le dossier au
 
 tribunal des mesures de contrainte. Celui-ci ordonne les mesures prévues à l’art. 66
-CP124. La personne concernée peut recourir devant l’autorité de recours contre la
+CP125. La personne concernée peut recourir devant l’autorité de recours contre la
 décision ordonnant la mise en détention.
 2 La personne menacée dispose des mêmes droits que la partie plaignante. Elle peut
 
@@ -8877,12 +8874,12 @@ Conditions et procédure
 
 1 Si le prévenu est irresponsable et que la punissabilité au sens de l’art. 19, al. 4, ou
 
-263 CP125 n’entre pas en ligne de compte, le ministère public demande par écrit au
+263 CP126 n’entre pas en ligne de compte, le ministère public demande par écrit au
 tribunal de première instance de prononcer une mesure au sens des art. 59 à 61, 63,
 
-123
 124
 125
+126
 
 RS 311.0
 RS 311.0
@@ -8894,7 +8891,7 @@ RS 311.0
 
 Procédure pénale
 
-64, 67, 67b ou 67e CP, sans prononcer le classement de la procédure pour irresponsabilité du prévenu.126
+64, 67, 67b ou 67e CP, sans prononcer le classement de la procédure pour irresponsabilité du prévenu.127
 2 Pour tenir compte de l’état de santé du prévenu ou pour protéger sa personnalité, le
 
 tribunal de première instance peut:
@@ -8950,7 +8947,7 @@ une procédure indépendante sont séquestrés.
 2 Si les conditions de la confiscation sont remplies, le ministère public rend une
 
 ordonnance de confiscation; il donne à la personne concernée l’occasion de s’exprimer.
-126
+127
 
 120
 
@@ -9036,7 +9033,7 @@ tion d’une décision a qualité pour recourir contre celle-ci.
 la mesure prononcée.
 3 Si le prévenu, le condamné ou la partie plaignante décèdent, leurs proches au sens
 
-de l’art. 110, al. 1, CP127 peuvent, dans l’ordre de succession, interjeter recours ou
+de l’art. 110, al. 1, CP128 peuvent, dans l’ordre de succession, interjeter recours ou
 poursuivre la procédure à condition que leurs intérêts juridiquement protégés aient
 été lésés.
 Art. 383
@@ -9092,7 +9089,7 @@ supplémentaire, le mémoire ne satisfait toujours pas à ces exigences, l’aut
 recours n’entre pas en matière.
 3 La désignation inexacte d’une voie de recours est sans effet sur sa validité.
 
-127
+128
 
 122
 
@@ -9597,7 +9594,7 @@ si seuls des frais, des indemnités ou la réparation du tort moral sont attaqu�
 
 e.
 
-si seules des mesures au sens des art. 66 à 73 CP128 sont attaquées.
+si seules des mesures au sens des art. 66 à 73 CP129 sont attaquées.
 
 2 Avec l’accord des parties, la direction de la procédure peut en outre ordonner la
 
@@ -9660,7 +9657,7 @@ Annulation et renvoi
 
 impossible de remédier en procédure d’appel, la juridiction d’appel annule le jugement attaqué et renvoie la cause au tribunal de première instance pour qu’il soit
 procédé à de nouveaux débats et pour qu’un nouveau jugement soit rendu.
-128
+129
 
 RS 311.0
 
@@ -9709,7 +9706,7 @@ comme preuve; si la procédure pénale ne peut être exécutée, la preuve peut
 
 2 La révision pour violation de la Convention du 4 novembre 1950 de sauvegarde
 
-des droits de l’homme et des libertés fondamentales (CEDH)129 peut être demandée
+des droits de l’homme et des libertés fondamentales (CEDH)130 peut être demandée
 aux conditions suivantes:
 a.
 
@@ -9739,7 +9736,7 @@ Forme et délai
 diction d’appel. Les motifs de révision doivent être exposés et justifiés dans la
 demande.
 
-129
+130
 
 130
 
@@ -9947,7 +9944,7 @@ Principes
 1 Les frais de procédure sont mis à la charge de la Confédération ou du canton qui a
 
 conduit la procédure; les dispositions contraires du présent code sont réservées.
-2 et 3 … 130
+2 et 3 … 131
 
 Art. 424
 
@@ -9966,7 +9963,7 @@ Sursis et remise
 L’autorité pénale peut accorder un sursis pour le paiement des frais de procédure.
 Elle peut réduire ou remettre les frais compte tenu de la situation de la personne
 astreinte à les payer.
-130
+131
 
 Abrogés par le ch. II 7 de l’annexe à la LF du 19 mars 2010 sur l’organisation des autorités pénales, avec effet au 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
 
@@ -10322,7 +10319,7 @@ Exécution des peines et des mesures
 
 Confédération et les cantons désignent les autorités compétentes pour
 l’exécution des peines et des mesures et règlent la procédure; les réglementations
-spéciales prévues par le présent code et par le CP131 sont réservées.
+spéciales prévues par le présent code et par le CP132 sont réservées.
 
 2 L’autorité d’exécution édicte un ordre d’exécution de peine.
 3 Les décisions entrées en force fixant des peines et des mesures privatives de liberté
@@ -10340,7 +10337,7 @@ c.
 
 le but de la mesure ne peut pas être atteint d’une autre manière.
 
-131
+132
 
 138
 
@@ -10397,7 +10394,7 @@ autres prestations financières
 
 des autres prestations financières découlant d’une procédure pénale est régi par les
 dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
-faillite132.
+faillite133.
 2 Les créances portant sur les frais de procédure se prescrivent par dix ans à compter
 
 du jour où la décision sur les frais est entrée en force. L’intérêt moratoire se monte
@@ -10409,7 +10406,7 @@ des prestations financières.
 
 procédure avec les indemnités accordées à la partie débitrice dans la même procédure pénale et avec des valeurs séquestrées.
 
-132
+133
 
 RS 281.1
 
@@ -10424,7 +10421,7 @@ Exécution des décisions portant sur des prétentions civiles
 
 Dans la mesure où le jugement porte sur des conclusions civiles, il est exécuté
 conformément au droit de procédure civile applicable au lieu de l’exécution et à la
-loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite133.
+loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite134.
 Art. 444
 
 Publications officielles
@@ -10477,7 +10474,7 @@ Droit applicable
 poursuivent selon le nouveau droit, à moins que les dispositions qui suivent en
 disposent autrement.
 
-133
+134
 
 140
 
@@ -10595,7 +10592,7 @@ Code de procédure pénale
 
 312.0
 
-Section 5134
+Section 5135
 Disposition transitoire de la modification du 28 septembre 2012
 Art. 456a
 Les auditions accomplies dans le cadre des procédures en cours après l’entrée en
@@ -10609,13 +10606,13 @@ Art. 457
 1 Le présent code est sujet au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 2011135
+Date de l’entrée en vigueur: 1er janvier 2011136
 
-134
+135
 
 Introduite par le ch. I 2 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des
 procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
-135 ACF du 31 mars 2010
+136 ACF du 31 mars 2010
 
 143
 
@@ -10631,17 +10628,17 @@ I
 Sont abrogées:
 1.
 
-la loi fédérale du 15 juin 1934 sur la procédure pénale fédérale136;
+la loi fédérale du 15 juin 1934 sur la procédure pénale fédérale137;
 
 2.
 
-la loi fédérale du 20 juin 2003 sur l’investigation secrète137.
+la loi fédérale du 20 juin 2003 sur l’investigation secrète138.
 
 II
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
-…138
+…139
 
-136
+137
 
 [RS 3 295; RO 1971 777 ch. III 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979
 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 app. ch. 7,
@@ -10649,8 +10646,8 @@ Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205
 anexe ch. 10, 2007 6087, 2008 1607 annexe ch. 1 4989 annexe 1 ch. 6 5463 annexe ch. 3,
 2009 6605 annexe ch. II 3]
-137 [RO 2004 1409, 2006 2197 annexe ch. 29 5437 art. 2 ch. 2, 2007 5437 annexe ch. II 6]
-138 Les mod. peuvent être consultées au RO 2010 1881.
+138 [RO 2004 1409, 2006 2197 annexe ch. 29 5437 art. 2 ch. 2, 2007 5437 annexe ch. II 6]
+139 Les mod. peuvent être consultées au RO 2010 1881.
 
 144
 
@@ -10663,8 +10660,8 @@ Annexe 2
 Dispositions de coordination
 1. Coordination de l’art. 305, al. 2, let. b, CPP avec la nouvelle LAVI
 Quel que soit l’ordre dans lequel le code de procédure pénale du 5 octobre 2007
-(CPP) et la loi du 23 mars 2007 sur l’aide aux victimes (nouvelle LAVI)139 entrent
-en vigueur140, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en
+(CPP) et la loi du 23 mars 2007 sur l’aide aux victimes (nouvelle LAVI)140 entrent
+en vigueur141, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en
 vigueur simultanée, l’art. 305, al. 2, let. b, CPP est modifié comme suit:
 …
 
@@ -10673,7 +10670,7 @@ Quel que soit l’ordre dans lequel le CPP et la nouvelle LAVI entrent en vigueu
 l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée,
 le ch. 9 de l’annexe 1 du CPP devient caduc et la nouvelle LAVI est modifiée conformément au ch. 10 de l’annexe 1 du CPP.
 
-3. Coordination de la procédure pénale militaire du 23 mars 1979141
+3. Coordination de la procédure pénale militaire du 23 mars 1979142
 (annexe 1, ch. 12, CPP) avec la nouvelle LAVI
 Quel que soit l’ordre dans lequel le CPP et la nouvelle LAVI entrent en vigueur, à
 l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée,
@@ -10681,9 +10678,9 @@ les art. 84a, 104, al. 3, et 118, al. 2 du ch. 12 de l’annexe 1 du CPP ont la 
 suivante:
 …
 
-139
 140
 141
+142
 
 RS 312.5
 La nouvelle LAVI est entrée en vigueur le 1er janv. 2009.
