@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Règlement du 17 avril 2008 du Tribunal administratif fédéral (RTAF)"
 short: "RTAF"
 lang: "fr"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20170701-fr-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20170901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du Tribunal administratif fédéral
 173.320.1
 
 (RTAF)
-du 17 avril 2008 (Etat le 1er juillet 2017)
+du 17 avril 2008 (Etat le 1er septembre 2017)
 
 Le Tribunal administratif fédéral,
 vu l’art. 16, al. 1, let. a, de la loi du 17 juin 2005 sur le Tribunal administratif fédéral
@@ -186,8 +186,8 @@ membres participants à la séance approuve la proposition. A défaut, l’affai
 renvoyée à la Commission administrative.
 Art. 7
 
-Election dans les commissions prévues par la loi fédérale
-sur l’expropriation
+Election dans les commissions prévues par la loi fédérale sur
+l’expropriation
 
 1 Ne peuvent être élues à la présidence d’une commission d’estimation au sens de
 
@@ -717,22 +717,22 @@ Compétences
 
 1 La première cour traite les affaires concernant principalement les infrastructures,
 
-l’environnement, les redevances et le personnel. Elle exerce la surveillance de l’activité des commissions d’estimation et de leurs présidents.
+l’environnement, les redevances et le personnel, ainsi que les procédures selon la loi
+fédérale du 25 septembre 2015 sur le renseignement14. Elle exerce la surveillance de
+l’activité des commissions d’estimation et de leurs présidents.15
 2 La
 
 deuxième cour traite les affaires concernant principalement l’économie, la
 concurrence et la formation.
 
 3 La troisième cour traite les affaires concernant principalement les assurances
-sociales et la santé.14
-4 Les quatrième et cinquième cours traitent les affaires relevant principalement de
-
-l’asile.15
+sociales et la santé.16
 
 12
 13
 14
 15
+16
 
 10
 
@@ -740,8 +740,9 @@ Nouvelle teneur selon le ch. I de la D du TAF du 18 mars 2014, en vigueur depuis
 1er avr. 2014 (RO 2014 695).
 Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1373).
-Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1373).
+RS 121
+Nouvelle teneur selon le ch. I du R du TAF du 21 mars 2017, en vigueur depuis le
+1er sept. 2017 (RO 2017 3805).
 Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1373).
 
@@ -749,10 +750,13 @@ Tribunal administratif fédéral. R
 
 173.320.1
 
+4 Les quatrième et cinquième cours traitent les affaires relevant principalement de
+
+l’asile.17
 5 La sixième cour traite les affaires concernant principalement le droit des étrangers
 
-et le droit de cité.16
-6 La répartition des affaires est détaillée dans l’annexe.17
+et le droit de cité.18
+6 La répartition des affaires est détaillée dans l’annexe.19
 
 Art. 24
 
@@ -796,19 +800,12 @@ en outre désigner un remplaçant à leur président.
 s’applique aussi aux présidents de chambre. Lorsque l’un d’eux est nommé président
 de cour, la durée de sa précédente fonction n’est pas prise en compte.
 5 Les présidents de chambre sont compétents pour:
-
-16
 17
+18
+19
 
-a.
-
-attribuer les affaires aux juges conformément à l’art. 31, al. 2;
-
-b.
-
-désigner le collège de juges appelé à statuer sur une affaire conformément à
-l’art. 32, al. 1;
-
+Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1373).
 Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1373).
 Introduit par le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016
@@ -819,6 +816,15 @@ Introduit par le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er 
 173.320.1
 
 Autorités judiciaires fédérales
+
+a.
+
+attribuer les affaires aux juges conformément à l’art. 31, al. 2;
+
+b.
+
+désigner le collège de juges appelé à statuer sur une affaire conformément à
+l’art. 32, al. 1;
 
 c.
 
@@ -887,17 +893,17 @@ Tâches
 1 Les greffiers sont compétents pour les tâches que leur confère l’art. 26, al. 1 et 2,
 
 LTAF.
-2 Ils sont également compétents pour:
-
-a.
-
 12
-
-la tenue du procès-verbal lors des débats et des audiences;
 
 Tribunal administratif fédéral. R
 
 173.320.1
+
+2 Ils sont également compétents pour:
+
+a.
+
+la tenue du procès-verbal lors des débats et des audiences;
 
 b.
 
@@ -959,17 +965,17 @@ pas simultanément président de la cour, il lui soumet cette requête, après a
 entendu le juge instructeur et avec son préavis, afin que le président de cour se
 prononce conformément à l’art. 21, al. 2, LTAF.
 
-3 Le collège de cinq juges est composé:
-
-a.
-
-des trois juges du collège ordinaire ;
-
 13
 
 173.320.1
 
 Autorités judiciaires fédérales
+
+3 Le collège de cinq juges est composé:
+
+a.
+
+des trois juges du collège ordinaire ;
 
 b.
 
@@ -1026,20 +1032,20 @@ tribunal désigné par le juge qui a statué.
 
 prévu par l’art. 29, al. 3. En cas d’empêchement, la décision incidente est signée par
 un membre du tribunal désigné par le juge instructeur.
-Art. 36
-
-Tenue vestimentaire
-
-Lors des audiences publiques du tribunal, les juges, les greffiers et les représentants
-des parties portent une tenue sombre et correcte.
 
 14
 
 Tribunal administratif fédéral. R
 
-Art. 37
+Art. 36
 
 173.320.1
+
+Tenue vestimentaire
+
+Lors des audiences publiques du tribunal, les juges, les greffiers et les représentants
+des parties portent une tenue sombre et correcte.
+Art. 37
 
 Enregistrements audio et vidéo
 
@@ -1059,15 +1065,15 @@ Art. 38
 
 Abrogation et modification du droit en vigueur
 
-1 Le règlement du 11 décembre 2006 du Tribunal administratif fédéral18 est abrogé.
-2 …19
+1 Le règlement du 11 décembre 2006 du Tribunal administratif fédéral20 est abrogé.
+2 …21
 
 Art. 39
 
 Disposition transitoire concernant l’art. 19
 
 L’affectation des juges aux cours par la Commission judiciaire en vertu de l’art. 173,
-ch. 5, de la loi du 13 décembre 2002 sur le Parlement20 (disposition transitoire
+ch. 5, de la loi du 13 décembre 2002 sur le Parlement22 (disposition transitoire
 concernant l’art. 40a) est valable jusqu’au 31 décembre 2008. Sont réservés les
 transferts au sens de l’art. 19, al. 3.
 Art. 40
@@ -1083,18 +1089,13 @@ Disposition transitoire concernant les art. 32 et 35
 1 Le nouveau droit est applicable aux affaires pendantes.
 2 La composition des collèges de juges désignés selon l’art. 25, al. 1 à 3, du règle-
 
-ment du 11 décembre 2006 du Tribunal administratif fédéral21 avant l’entrée en
+ment du 11 décembre 2006 du Tribunal administratif fédéral23 avant l’entrée en
 vigueur du présent règlement n’est pas modifiée.
-Art. 42
 
-Entrée en vigueur
-
-Le présent règlement entre en vigueur le 1er juin 2008.
-
-18
-19
 20
 21
+22
+23
 
 [RO 2006 5287]
 La mod. peut être consultée au RO 2008 2189.
@@ -1104,10 +1105,20 @@ RS 171.10
 15
 
 173.320.1
+Art. 42
 
 Autorités judiciaires fédérales
 
-Annexe22
+Entrée en vigueur
+
+Le présent règlement entre en vigueur le 1er juin 2008.
+
+16
+
+Tribunal administratif fédéral. R
+
+173.320.1
+Annexe24
 (art. 23, al. 6)
 
 Répartition des affaires
@@ -1118,9 +1129,7 @@ Première cour
 Sont attribuées à la première cour les affaires concernant les domaines juridiques
 suivants:
 
-22
-
-16
+24
 
 –
 
@@ -1135,6 +1144,10 @@ Confédération);
 –
 
 protection des données;
+
+–
+
+procédures selon la loi fédérale sur le renseignement;
 
 –
 
@@ -1212,6 +1225,13 @@ routes nationales;
 
 circulation et transports;
 
+Nouvelle teneur selon le ch. II de la D du TAF du 15 nov. 2015 (RO 2016 1373). Mise à
+jour selon le ch. II du R du TAF du 21 mars 2017, en vigueur depuis le 1er sept. 2017
+(RO 2017 3805).
+
+17
+
+173.320.1
 –
 
 protection de l’environnement et des eaux;
@@ -1219,12 +1239,8 @@ protection de l’environnement et des eaux;
 –
 
 poste et télécommunications;
-Nouvelle teneur selon le ch. II de la D du TAF du 15 nov. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1373).
 
-Tribunal administratif fédéral. R
-
-173.320.1
+Autorités judiciaires fédérales
 
 –
 
@@ -1255,6 +1271,9 @@ Deuxième cour
 1 Sont attribuées à la deuxième cour les affaires concernant les domaines juridiques
 
 suivants:
+
+18
+
 –
 
 marchés publics;
@@ -1340,6 +1359,10 @@ agriculture, régions de montagne;
 
 épizooties;
 
+Tribunal administratif fédéral. R
+
+173.320.1
+
 –
 
 produits de construction;
@@ -1347,12 +1370,6 @@ produits de construction;
 –
 
 encouragement du tourisme et des investissements;
-
-17
-
-173.320.1
-
-Autorités judiciaires fédérales
 
 –
 
@@ -1447,7 +1464,13 @@ protection des monuments;
 assistance administrative ou entraide judiciaire, pour les affaires relevant de
 la compétence de la troisième cour.
 
+19
+
+173.320.1
+
 4
+
+Autorités judiciaires fédérales
 
 Quatrième et cinquième cours
 
@@ -1458,13 +1481,7 @@ domaine de l’asile, pour autant que la sixième cour ne soit pas compétente.
 
 –
 
-18
-
 de levée d’une admission provisoire prononcée dans le cadre d’une procédure d’asile;
-
-Tribunal administratif fédéral. R
-
-173.320.1
 
 –
 
@@ -1494,6 +1511,12 @@ soit pas compétente.
 2 La sixième cour connaît en outre des affaires relatives aux domaines juridiques
 
 suivants:
+
+25
+26
+
+20
+
 –
 
 reconnaissance de l’apatridie;
@@ -1530,7 +1553,7 @@ l’étranger;
 –
 
 aide sociale conformément à la loi fédérale du 26 septembre 2014 sur les
-Suisses de l’étranger23;
+Suisses de l’étranger25;
 
 –
 
@@ -1541,7 +1564,13 @@ l’aéroport (droit des étrangers);
 
 interdiction de se rendre dans un pays donné conformément à la loi fédérale
 du 21 mars 1997 instituant des mesures visant au maintien de la sûreté
-intérieure24;
+intérieure26;
+RS 195.1
+RS 120
+
+Tribunal administratif fédéral. R
+
+173.320.1
 
 –
 
@@ -1558,16 +1587,10 @@ la compétence de la sixième cour.
 
 3 D’autres affaires relatives au droit d’asile peuvent être attribuées à la sixième cour.
 
-23
-24
-
-RS 195.1
-RS 120
-
-19
+21
 
 173.320.1
 
-20
+22
 
 Autorités judiciaires fédérales
