@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "20"
 title: "Gesetz über die Organisation von Regierung und Verwaltung"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/56259/de"
+version: "2017-09-01"
+source: "https://www.lexfind.ch/tolv/56261/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10588"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz
 über die Organisation von Regierung und
 Verwaltung
 (Organisationsgesetz, OG)
-vom 13. März 1995 (Stand 1. Juni 2015)
+vom 13. März 1995 (Stand 1. September 2017)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 1994 1, *
@@ -201,7 +201,8 @@ Die Staatskanzlei ist die allgemeine Stabsstelle des Regierungsrates.
 
 2
 
-Sie unterstützt den Regierungsrat namentlich bei der Leitung und Begleitung der Verwaltung und bei der Koordination der Aufgabenerfüllung durch die Departemente.
+Sie unterstützt den Regierungsrat namentlich bei der Führung der Verwaltung und bei
+der Koordination der Aufgabenerfüllung durch die Departemente. *
 3
 
 Sie informiert die Öffentlichkeit nach den Weisungen des Regierungsrates.
@@ -325,18 +326,63 @@ im Rahmen des gesetzlichen Auftrags weitere Dienstleistungen zu erbringen.
 
 § 21
 
-Grundsätze des Verwaltungshandelns
-Das Handeln der Verwaltung muss
-a.
-rechtmässig sein,
-b. * auf die Erfüllung der gesetzlichen Ziele und der Leistungsaufträge ausgerichtet
-sein,
-c.
-auf möglichst wirtschaftliche, zeitgerechte, initiative und umweltverträgliche
-Leistungserbringung ausgerichtet sein,
-d.
-den Bedürfnissen der Bevölkerung genügen.
+Grundsätze der Aufgabenerfüllung *
+Die Verwaltung handelt rechtmässig und richtet ihr Handeln auf die Erfüllung der gesetzlichen Ziele und der Leistungsaufträge aus. Sie verwendet die öffentlichen Mittel
+wirtschaftlich und wirksam. *
+a. * …
+b. * …
+c. * …
+d. * …
+2
+Sie wahrt in ihrer Tätigkeit das öffentliche Interesse und trägt den Auswirkungen auf
+Gesellschaft, Wirtschaft und Umwelt Rechnung. Sie wägt die wesentlichen Interessen ab
+und berücksichtigt schutzwürdige private Interessen. *
 1
+
+3
+
+Sie erbringt ihre Leistungen in hoher Qualität und stellt Begründung und Nachvollziehbarkeit ihres Handelns sicher. *
+4
+
+Sie informiert die Öffentlichkeit sachlich und rechtzeitig über ihre Ziele, ihre Tätigkeit
+und ihre Organisation sowie über Angelegenheiten von allgemeinem Interesse. *
+5
+
+Sie ermöglicht der Öffentlichkeit die Mitwirkung bei wichtigen Rechtsetzungsvorhaben und Vorhaben von allgemeiner Tragweite mittels Vernehmlassungsverfahren. Der
+Regierungsrat regelt das Nähere durch Verordnung. *
+
+§ 21a *
+
+Grundsätze der Verwaltungsführung
+Der Regierungsrat und seine Mitglieder führen die Verwaltung, indem sie
+a.
+die bedeutenden Entwicklungen und Risiken beurteilen und die politischen
+Schwerpunkte setzen,
+b.
+im Rahmen der Rechtsordnung die wesentlichen Ziele und Mittel der Verwaltung
+festlegen und Prioritäten setzen,
+1
+
+Nr. 20
+c.
+
+7
+
+für eine zweckmässige Delegation von Aufgaben, Kompetenzen und Verantwortlichkeiten sorgen,
+d.
+die regelmässige Überprüfung der Leistungsaufträge und der Leistungserbringung
+der Verwaltung sicherstellen.
+2
+Sie regeln Geschäftsprozesse und Organisation, passen sie veränderten Verhältnissen
+an und setzen geeignete Führungsinstrumente ein.
+3
+
+Sie stellen ein systematisches, insbesondere auf die festgelegten Ziele und die Risiken
+der Verwaltungstätigkeit ausgerichtetes Controlling sicher.
+4
+
+Das Weitere regeln das Gesetz über die Steuerung der Finanzen und Leistungen
+(FLG) vom 13. September 20105 und das Personalgesetz vom 26. Juni 20016.
 
 2.2 Verwaltungsorganisation
 § 22
@@ -363,13 +409,9 @@ c.
 Finanzdepartement,
 d.
 Gesundheits- und Sozialdepartement,
-1
-
-Nr. 20
 e.
-
-7
 Justiz- und Sicherheitsdepartement.
+1
 
 § 24
 
@@ -383,22 +425,51 @@ weist der Regierungsrat den einzelnen Departementen und der Staatskanzlei die Au
 Die Zuweisung hat so zu erfolgen, dass die Sachzusammenhänge soweit möglich gewahrt bleiben, die Arbeitsabläufe erleichtert und die Aufgaben möglichst gleichmässig
 auf die Departemente verteilt werden.
 
-§ 25
+5
+6
 
-Aufsicht
-Die unmittelbare Aufsicht über die Verwaltungsorgane ist Sache des vorgesetzten Organs.
+SRL Nr. 600
+SRL Nr. 51
+
+8
+
+Nr. 20
+
+§ 24a *
 1
+
+Unterschriftsberechtigung
+Der Regierungsrat regelt die Unterschriftsberechtigung durch Verordnung.
 
 2
 
-Der Regierungsrat übt die Oberaufsicht über die gesamte Verwaltung aus.
+Kollektivunterschrift ist erforderlich für Ausgabenbewilligungen und für Verträge. Der
+Regierungsrat kann Ausnahmen vorsehen.
+3
+
+Einzeln unterschriftsberechtigt sind die Departementsvorsteher und -vorsteherinnen sowie der Staatsschreiber oder die Staatsschreiberin.
+
+§ 25
+1
+
+Aufsicht
+Die unmittelbare Aufsicht ist Sache des vorgesetzten Organs. *
+
+2
+
+Der Regierungsrat übt die mittelbare Aufsicht über die gesamte Verwaltung aus. Er
+kann von seinen Mitgliedern jederzeit Auskünfte verlangen und Abklärungen und weitere Massnahmen veranlassen, um die Funktionsfähigkeit der Verwaltung sicherzustellen. *
+3
+
+Der Departementsvorsteher oder die Departementsvorsteherin verfügt im Rahmen der
+Rechtsordnung über umfassende Weisungs- und Kontrollrechte gegenüber den Dienststellen des eigenen Departements. *
 
 2.3 Departemente
 § 26
 
 Departementszuteilung
-Der Regierungsrat teilt jedem seiner Mitglieder die Leitung eines Departements zu und
-bezeichnet ein anderes Mitglied als Stellvertreter oder Stellvertreterin.
+Der Regierungsrat teilt jedem seiner Mitglieder die Führung eines Departements zu
+und bezeichnet ein anderes Mitglied als Stellvertreter oder Stellvertreterin. *
 1
 
 2
@@ -416,48 +487,45 @@ Gleichzeitig mit der Gliederung sind die Aufgaben und Kompetenzen festzulegen.
 § 28
 
 Departementsvorsteher, Departementsvorsteherin
-Der Departementsvorsteher oder die Departementsvorsteherin leitet das Departement
-nach den Grundsätzen gemäss § 21 des Gesetzes und im Rahmen der vom Regierungsrat
-vorgegebenen Ziele. Er oder sie informiert den Regierungsrat über alle wichtigen Vorgänge im Departement.
+Der Departementsvorsteher oder die Departementsvorsteherin führt das Departement
+im Rahmen der vom Regierungsrat vorgegebenen Ziele und nach den Grundsätzen der
+§§ 21 und 21a. *
 1
 
 2
 
-Der Departementsvorsteher oder die Departementsvorsteherin ist insbesondere für folgende Bereiche verantwortlich:
-a.
-die Kontrolle und Begleitung der Verwaltungseinheiten des Departements,
-b.
-die Vorbereitung der Regierungsgeschäfte,
-
-8
+Er oder sie ist insbesondere verantwortlich für *
+a. * die zweckmässige Organisation des Departements,
+b. * die unmittelbare Aufsicht über die Verwaltungseinheiten des Departements,
+c. * die Vorbereitung der Regierungsgeschäfte,
 
 Nr. 20
 
-c.
+9
 
-den Vollzug der Regierungsratsbeschlüsse, entweder selber oder durch die Verwaltungseinheiten des Departements, soweit in der Rechtsordnung nichts anderes bestimmt ist,
-d.
-eine zweckmässige Organisation des Departements.
+d. *
+
+den Vollzug der Regierungsratsbeschlüsse, soweit in der Rechtsordnung nichts
+anderes bestimmt ist.
 3
-Entscheide und Kreisschreiben des Departements werden vom Departementsvorsteher
-oder der Departementsvorsteherin unterzeichnet. Die Unterschriftsberechtigung kann an
-den Departementssekretär oder die Departementssekretärin oder weitere Mitarbeiter und
-Mitarbeiterinnen delegiert werden. Für bestimmte Sachgebiete kann Kollektivunterschrift eingeräumt werden.
+Er oder sie informiert den Regierungsrat rechtzeitig über *
+a. * Ereignisse und Entwicklungen im Aufgabenbereich des Departements, die für den
+Kanton bedeutsam sein können,
+b. * Verhandlungen über wichtige Verträge und Verhandlungen in interkantonalen Gremien im Aufgabenbereich des Departements,
+c. * wichtige Vorgänge im Departement, insbesondere wenn sie Auswirkungen auf die
+gesamte Verwaltung haben können.
 
 § 29 *
 
 Departementssekretär, Departementssekretärin
-Der Departementssekretär oder die Departementssekretärin ist Stabschef oder Stabschefin des Departements und in dieser Hinsicht vor allem zuständig für
+Der Departementssekretär oder die Departementssekretärin ist Stabschef oder Stabschefin des Departements und sorgt in dieser Hinsicht vor allem für *
 a.
 die Planung und Koordination der Verwaltungstätigkeit,
-b.
-die Durchsetzung der vom Departementsvorsteher oder der Departementsvorsteherin getroffenen Anordnungen,
-c.
-die Führung des Personals und die Vorbereitung personeller Entscheidungen,
-d.
-die Sicherstellung des Controllings im Departement,
-e.
-den Informationsdienst des Departements.
+b. * die Unterstützung des Departementsvorstehers oder der Departementsvorsteherin
+in der Führung,
+c. * die Durchsetzung der vom Departementsvorsteher oder von der Departementsvorsteherin getroffenen Anordnungen,
+d. * …
+e. * die Organisation der Informationstätigkeit des Departements.
 1
 
 § 30
@@ -476,8 +544,8 @@ Arbeitsverhältnis zum Staat. Sie dürfen lediglich Stabsfunktionen übernehmen.
 § 31
 
 Departementssekretariat
-Das Departementssekretariat ist die allgemeine Stabsstelle des Departements und steht
-unter der Leitung des Departementssekretärs oder der Departementssekretärin.
+Das Departementssekretariat ist die allgemeine Stabsstelle des Departements und wird
+vom Departementssekretär oder von der Departementssekretärin geführt. *
 1
 
 2
@@ -493,14 +561,13 @@ Departementale Projektorganisationen
 Der Departementsvorsteher oder die Departementsvorsteherin kann für die Vorbereitung departementaler Aufgaben Arbeitsgruppen, Koordinationsstellen oder Projektleitungen einsetzen.
 1
 
-2
-
-Im Einsetzungsbeschluss werden insbesondere die Kompetenzen der Projektorganisationen festgelegt.
+10
 
 Nr. 20
 
-9
+2
 
+Im Einsetzungsbeschluss werden insbesondere die Kompetenzen der Projektorganisationen festgelegt.
 3
 
 Es können Sachverständige in Projektorganisationen berufen werden, die der Verwaltung nicht angehören.
@@ -510,6 +577,7 @@ Es können Sachverständige in Projektorganisationen berufen werden, die der Ver
 
 Stellung und Funktion
 Die Dienststellen sind die Strukturelemente der Departemente. Sie besorgen die Verwaltungsgeschäfte in ihrem Zuständigkeitsbereich selbständig und im eigenen Namen.
+Vorbehalten bleiben besondere Weisungen. *
 1
 
 2
@@ -532,27 +600,43 @@ Die Erfüllung der Hauptaufgaben darf dadurch nicht eingeschränkt werden.
 § 34
 
 Gliederung
-Die Dienststellenleiter und -leiterinnen können ihre Dienststellen in Abteilungen gliedern. *
+Die Dienststellenleiter und -leiterinnen gliedern ihre Dienststellen mit Genehmigung
+des Departementsvorstehers oder der Departementsvorsteherin in Abteilungen. *
 1
 
 2
 
-Gleichzeitig mit der Gliederung sind die Aufgaben und Kompetenzen festzulegen.
-
+Mit der Gliederung sind die Aufgaben und Kompetenzen der Abteilungen festzulegen. *
 3
 
-Abteilungen sind unselbständig und besorgen die Verwaltungsgeschäfte in ihrem
-Zuständigkeitsbereich im Namen der Dienststelle.
+Abteilungen sind unselbständig und besorgen die Verwaltungsgeschäfte in ihrem Zuständigkeitsbereich im Namen der Dienststelle.
+4
+
+Die Abteilungen können weiter unterteilt werden. *
 
 § 35 *
 
 Dienststellenleiter, Dienststellenleiterinnen
-Die Dienststellenleiter und -leiterinnen sind gegenüber ihren Vorgesetzten für die Erfüllung der ihren Dienststellen erteilten Leistungsaufträge verantwortlich.
+Die Dienststellenleiter und -leiterinnen führen die Dienststellen nach den Grundsätzen
+der §§ 21 und 21a und im Rahmen der vom Departementsvorsteher oder von der Departementsvorsteherin vorgegebenen Ziele. *
 1
 
-10
-
 Nr. 20
+
+11
+
+2
+
+Sie sind gegenüber dem Departementsvorsteher oder der Departementsvorsteherin für
+die Erfüllung der Leistungsaufträge verantwortlich, die ihren Dienststellen erteilt worden sind. *
+3
+
+Sie ernennen in Absprache mit dem Departementsvorsteher oder der Departementsvorsteherin einen Stellvertreter oder eine Stellvertreterin und die Abteilungsleiter und -leiterinnen. Vorbehalten bleiben besondere Regelungen. *
+4
+
+Der Departementsvorsteher oder die Departementsvorsteherin ist rechtzeitig über alle
+wichtigen Vorgänge im Aufgabenbereich der Dienststelle zu informieren; § 28 Absatz 3
+gilt sinngemäss. *
 
 2.5 Zusammenarbeit in der Verwaltung
 § 36
@@ -592,6 +676,10 @@ Es können Sachverständige in Projektorganisationen berufen werden, die der Ver
 
 …
 
+12
+
+Nr. 20
+
 § 40 *
 
 …
@@ -605,16 +693,11 @@ Es können Sachverständige in Projektorganisationen berufen werden, die der Ver
 1
 
 Der Regierungsrat ist befugt, zur Weiterentwicklung der Methoden der Verwaltungsführung versuchsweise neue Formen einzuführen.
-
-Nr. 20
-
-11
-
 2
 
 Soweit von geltenden Gesetzesbestimmungen abgewichen werden soll, hat der
 Kantonsrat die versuchsweise Einführung neuer Formen der Verwaltungsführung mit
-Kantonsratsbeschluss5 zu genehmigen.
+Kantonsratsbeschluss7 zu genehmigen.
 
 3…*
 § 42 *
@@ -640,7 +723,17 @@ sowie den Bedarf nach politischer Steuerung zu berücksichtigen.
 
 2
 
+7
+
 Der Regierungsrat überprüft die Übertragung kantonaler Aufgaben periodisch.
+
+Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in
+den §§ 41, 46, 52, 57 und 62 die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss»
+ersetzt.
+
+Nr. 20
+
+13
 
 § 46 *
 
@@ -652,20 +745,7 @@ Aufgaben überträgt, mittels Finanz- und Sacheinlagen und mittels Einsitz im st
 2
 
 Nicht zu den Beteiligungen nach Absatz 1 gehören Anlagen des Finanzvermögens nach
-§ 58 Absatz 2c der Kantonsverfassung6.
-
-5
-
-6
-
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in
-den §§ 41, 46, 52, 57 und 62 die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss»
-ersetzt.
-SRL Nr. 1
-
-12
-
-Nr. 20
+§ 58 Absatz 2c der Kantonsverfassung8.
 
 5 Rechtlich selbständige Organisationen *
 5.1 Allgemeines *
@@ -689,8 +769,7 @@ dem Bedarf an politischer Steuerung,
 e.
 finanzpolitischen Gesichtspunkten.
 3
-Beabsichtigt der Regierungsrat, neue rechtlich selbständige Organisationen zu schaffen, unterbreitet er dem Kantonsrat in der Regel einen besonderen Planungsbericht
-gemäss § 77 Absatz 1c des Kantonsratsgesetzes vom 28. Juni 19767.
+Beabsichtigt der Regierungsrat, neue rechtlich selbständige Organisationen zu schaffen, unterbreitet er dem Kantonsrat in der Regel einen besonderen Planungsbericht gemäss § 77 Absatz 1c des Kantonsratsgesetzes vom 28. Juni 19769.
 
 § 48 *
 
@@ -703,7 +782,20 @@ kann im strategischen Leitungsorgan von rechtlich selbständigen Organisationen 
 
 Im strategischen Leitungsorgan von Organisationen des privaten Rechts können sie nur
 Einsitz nehmen, wenn es Organisationen in der Form der Stiftung, des Vereins, der Genossenschaft oder der gemischtwirtschaftlichen Aktiengesellschaft nach Artikel 762 des
-Obligationenrechts8 sind.
+Obligationenrechts10 sind.
+
+8
+9
+10
+
+SRL Nr. 1
+SRL Nr. 30
+SR 220
+
+14
+
+Nr. 20
+
 3
 
 Die Einsitznahme kann an Angestellte des Kantons oder ausnahmsweise an beauftragte
@@ -721,22 +813,12 @@ der Revisionsstelle von rechtlich selbständigen Organisationen des öffentliche
 Rechts, an denen der Kanton beteiligt ist.
 1
 
-7
-8
-
-SRL Nr. 30
-SR 220
-
-Nr. 20
-
-13
-
 § 50 *
 
 Steuerung
 Der Regierungsrat sorgt für eine zweckmässige Steuerung der rechtlich selbständigen
 Organisationen, an denen der Kanton beteiligt ist. Das Nähere regelt das Gesetz über die
-Steuerung der Finanzen und Leistungen vom 13. September 20109.
+Steuerung der Finanzen und Leistungen vom 13. September 201011. *
 1
 
 5.2 Öffentlich-rechtliche Anstalten *
@@ -771,7 +853,16 @@ a.
 Oberleitung der Anstalt im Rahmen der gesetzlichen Vorgaben und der Eignerstrategie des Regierungsrates,
 b.
 Wahl des operativen Leitungsorgans und dessen Überwachung,
+11
+
+SRL Nr. 600. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 20
+
+15
+
 c.
+
 Abschluss von Leistungsvereinbarungen nach § 20i des Gesetzes über die Steuerung der Finanzen und Leistungen,
 d.
 Verabschiedung des Geschäftsberichtes zuhanden des Regierungsrates,
@@ -780,14 +871,6 @@ alle weiteren Aufgaben, die ihm durch Rechtssätze oder Vereinbarungen übertrag
 3
 Der Regierungsrat konsultiert das strategische Leitungsorgan vor wichtigen Entscheidungen und gibt ihm Gelegenheit zur Stellungnahme, namentlich bei der Festlegung der
 Eignerstrategie und bei Wahlgeschäften.
-
-9
-
-SRL Nr. 600. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-14
-
-Nr. 20
 
 § 53 *
 
@@ -821,10 +904,8 @@ Soweit keine besonderen Vorschriften bestehen, können sich Anstalten im Rahmen 
 § 56 *
 
 Rechnungslegung und internes Kontrollsystem
-Die Rechnungslegung und das interne Kontrollsystem der Anstalten richten sich
-sinngemäss nach den §§ 20 und 31 ff. des Gesetzes über die Steuerung der Finanzen und
-Leistungen, soweit der Regierungsrat in begründeten Fällen nicht Abweichungen
-zulässt.
+Die Rechnungslegung und das interne Kontrollsystem der Anstalten richten sich sinngemäss nach den §§ 20 und 31 ff. des Gesetzes über die Steuerung der Finanzen und
+Leistungen, soweit der Regierungsrat in begründeten Fällen nicht Abweichungen zulässt.
 1
 
 § 57 *
@@ -841,6 +922,10 @@ Der Regierungsrat teilt durch Verordnung jede Anstalt einem Departement zu.
 
 …
 
+16
+
+Nr. 20
+
 § 60 *
 
 …
@@ -856,10 +941,6 @@ Der Regierungsrat teilt durch Verordnung jede Anstalt einem Departement zu.
 § 63 *
 
 …
-
-Nr. 20
-
-15
 
 § 64 *
 
@@ -885,8 +966,8 @@ Nr. 20
 § 69 *
 
 Organisationsverordnung
-Der Regierungsrat regelt die Einzelheiten der Organisation, der Führung, der Beteiligung am Abschluss und der Kontrolle der kantonalen Verwaltung in einer Verordnung
-(Organisationsverordnung).
+Der Regierungsrat regelt die Einzelheiten der Organisation, der Führung und der
+Kontrolle der Verwaltung sowie die Information der Öffentlichkeit und das Vernehmlassungsverfahren durch Verordnung. *
 1
 
 § 70 *
@@ -894,7 +975,10 @@ Der Regierungsrat regelt die Einzelheiten der Organisation, der Führung, der Be
 Neue Departementsbezeichnungen
 Die neuen Departementsbezeichnungen nach diesem Gesetz ersetzen die bisherigen
 Departementsbezeichnungen in den geltenden Erlassen grundsätzlich wie folgt: Bau-,
-Umwelt- und Wirtschaftsdepartement statt Bau- und Verkehrsdepartement oder Wirtschaftsdepartement, Bildungs- und Kulturdepartement statt Bildungsdepartement, Justizund Sicherheitsdepartement statt Justiz-, Gemeinde- und Kulturdepartement oder Sicherheitsdepartement.
+Umwelt- und Wirtschaftsdepartement statt Bau- und Verkehrsdepartement oder
+Wirtschaftsdepartement, Bildungs- und Kulturdepartement statt Bildungsdepartement,
+Justiz- und Sicherheitsdepartement statt Justiz-, Gemeinde- und Kulturdepartement oder
+Sicherheitsdepartement.
 1
 
 2
@@ -904,20 +988,21 @@ a.
 in den Kulturgüterschutz- und Kulturförderungserlassen, ausgenommen die Erlasse über das Archivwesen, sowie in den Erlassen über das Jugendförderungswesen
 die Bezeichnung Justiz-, Gemeinde- und Kulturdepartement durch Bildungs- und
 Kulturdepartement,
-b.
-in den Erlassen über das Vermessungswesen die Bezeichnung Justiz-, Gemeindeund Kulturdepartement durch Bau-, Umwelt- und Wirtschaftsdepartement,
-c.
-in den Erlassen über die Niederlassung und den Aufenthalt sowie die Zwangsmassnahmen im Ausländerrecht, über das Handelsregisterwesen und das Gastgewerbewesen die Bezeichnung Wirtschaftsdepartement durch Justiz- und Sicherheitsdepartement.
-
-16
 
 Nr. 20
+b.
+
+17
+in den Erlassen über das Vermessungswesen die Bezeichnung Justiz-, Gemeindeund Kulturdepartement durch Bau-, Umwelt- und Wirtschaftsdepartement,
+in den Erlassen über die Niederlassung und den Aufenthalt sowie die Zwangsmassnahmen im Ausländerrecht, über das Handelsregisterwesen und das Gastgewerbewesen die Bezeichnung Wirtschaftsdepartement durch Justiz- und Sicherheitsdepartement.
+
+c.
 
 § 71
 
 Gesetzesänderungen
 
-Das Grossratsgesetz10, das Behördengesetz11, das Personalgesetz12, das Gemeindegesetz13, das Gesetz über die Gerichtsorganisation 14, das Gesetz über die Strafprozessordnung15 und das Finanzhaushaltgesetz16 werden gemäss Anhang17 geändert.
+Das Grossratsgesetz12, das Behördengesetz13, das Personalgesetz14, das Gemeindegesetz15, das Gesetz über die Gerichtsorganisation 16, das Gesetz über die Strafprozessordnung17 und das Finanzhaushaltgesetz18 werden gemäss Anhang19 geändert.
 1
 
 § 72
@@ -925,48 +1010,41 @@ Das Grossratsgesetz10, das Behördengesetz11, das Personalgesetz12, das Gemeinde
 
 Aufhebung eines Erlasses
 
-Das Organisations-Gesetz des Kantons Luzern vom 8. März 189918 wird aufgehoben.
+Das Organisations-Gesetz des Kantons Luzern vom 8. März 189920 wird aufgehoben.
 
-§ 73
+§ 73 *
 
-Wahlen der Strafverfolgungsbehörden
-Die Strafverfolgungsbehörden werden erstmals auf Beginn der Amtsdauer 1997 bis
-2000 nach den Bestimmungen dieses Gesetzes gewählt.
-1
+…
 
 § 73a *
 
-Übergangsbestimmung der Änderung vom 16. März 2015
-Der bei Inkrafttreten der Änderung vom 16. März 2015 amtierende Regierungspräsident oder die amtierende Regierungspräsidentin und der amtierende Vizepräsident oder
-die amtierende Vizepräsidentin können in Abweichung von § 7a Absatz 2 für die ganze
-Amtsdauer wiedergewählt werden.
-1
+…
 
 § 74
 
 Inkrafttreten
 Das Gesetz tritt nach Annahme der Verfassungsänderungen im Zusammenhang mit der
-Neuorganisation des Regierungsrates und der kantonalen Verwaltung 19, frühestens jedoch am 1. Juli 1995, in Kraft. Es unterliegt dem fakultativen Referendum 20.
+Neuorganisation des Regierungsrates und der kantonalen Verwaltung 21, frühestens jedoch am 1. Juli 1995, in Kraft. Es unterliegt dem fakultativen Referendum 22.
 1
 
 2
 
-10
-11
 12
 13
 14
 15
 16
 17
-
 18
 19
 
 20
 21
 
-Der Regierungsrat bestimmt das Inkrafttreten 21.
+22
+23
+
+Der Regierungsrat bestimmt das Inkrafttreten 23.
 SRL Nr. 30
 SRL Nr. 50
 SRL Nr. 51
@@ -975,19 +1053,20 @@ SRL Nr. 260
 SRL Nr. 305
 SRL Nr. 600
 Die Gesetzesänderungen, die der Grosse Rat am 13. März 1995 zusammen mit dem Gesetz über die
-Organisation von Regierung und Verwaltung (Organisationsgesetz) beschlossen hat, bilden gemäss §
-71 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 18. März
-1995 im Luzerner Kantonsblatt (S. 757–765) und in der Gesetzessammlung des Kantons Luzern
-1995 (G 1995 281–289) veröffentlicht wurde. Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Gesetzesänderungen verzichtet.
+Organisation von Regierung und Verwaltung (Organisationsgesetz) beschlossen hat, bilden gemäss
+§ 71 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am
+18. März 1995 im Luzerner Kantonsblatt (S. 757–765) und in der Gesetzessammlung des Kantons
+Luzern 1995 (G 1995 281–289) veröffentlicht wurde. Bei der vorliegenden Ausgabe wird auf die
+Wiedergabe dieses Anhangs mit den Gesetzesänderungen verzichtet.
 G VIII 71 (SRL Nr. 20)
 Die Verfassungsänderungen wurden in der Volksabstimmung vom 25. Juni 1995 angenommen
 (K 1995 1913).
 Die Referendumsfrist lief am 19. Mai 1995 unbenützt ab (K 1995 1565).
 Der Regierungsrat setzte das Gesetz über die Organisation von Regierung und Verwaltung (Organi-
 
-Nr. 20
+18
 
-17
+Nr. 20
 
 Änderungstabelle - nach Paragraf
 Element
@@ -997,16 +1076,298 @@ Ingress
 § 4 Abs. 2
 § 5 Abs. 1
 § 7a
+§ 13 Abs. 2
 § 15 Abs. 2
+§ 21
+§ 21 Abs. 1
+§ 21 Abs. 1, a.
 § 21 Abs. 1, b.
+§ 21 Abs. 1, b.
+§ 21 Abs. 1, c.
+§ 21 Abs. 1, d.
+§ 21 Abs. 2
+§ 21 Abs. 3
+§ 21 Abs. 4
+§ 21 Abs. 5
+§ 21a
 § 22 Abs. 2
 § 23
+§ 24a
+§ 25 Abs. 1
+§ 25 Abs. 2
+§ 25 Abs. 3
+§ 26 Abs. 1
+§ 28 Abs. 1
+§ 28 Abs. 2
+§ 28 Abs. 2, a.
+§ 28 Abs. 2, b.
+§ 28 Abs. 2, c.
+§ 28 Abs. 2, d.
+§ 28 Abs. 3
+§ 28 Abs. 3, a.
+§ 28 Abs. 3, b.
+§ 28 Abs. 3, c.
 § 29
+§ 29 Abs. 1
+§ 29 Abs. 1, b.
+§ 29 Abs. 1, c.
+§ 29 Abs. 1, d.
+§ 29 Abs. 1, e.
 § 30 Abs. 2
+§ 31 Abs. 1
+§ 33 Abs. 1
 § 33a
 § 34 Abs. 1
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 34 Abs. 4
 § 35
+§ 35 Abs. 1
+§ 35 Abs. 2
+§ 35 Abs. 3
+§ 35 Abs. 4
 Titel 2.6
+
+Beschlussdatum
+13.03.1995
+28.04.2008
+17.02.2003
+17.02.2003
+17.02.2003
+16.03.2015
+15.05.2017
+28.04.2008
+15.05.2017
+15.05.2017
+15.05.2017
+26.03.2001
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+10.09.2012
+17.02.2003
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+26.03.2001
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+26.06.2001
+15.05.2017
+15.05.2017
+26.03.2001
+26.03.2001
+15.05.2017
+15.05.2017
+15.05.2017
+26.03.2001
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+13.09.2010
+
+Inkrafttreten
+01.07.1995
+01.08.2008
+01.07.2003
+01.07.2003
+01.07.2003
+01.06.2015
+01.09.2017
+01.08.2008
+01.09.2017
+01.09.2017
+01.09.2017
+01.01.2002
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.01.2013
+01.07.2003
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.01.2002
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.01.2003
+01.09.2017
+01.09.2017
+01.01.2002
+01.01.2002
+01.09.2017
+01.09.2017
+01.09.2017
+01.01.2002
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.01.2011
+
+sationsgesetz) auf den 1. Juli 1995 in Kraft (K 1995 1895).
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+
+Fundstelle G
+K 1995 739 | G 1995 263
+G 2008 256
+G 2003 89
+G 2003 89
+G 2003 89
+G 2015 159
+G 2017-085
+G 2008 252
+G 2017-085
+G 2017-085
+G 2017-085
+G 2001 125
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2012 247
+G 2003 89
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2001 125
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2002 305
+G 2017-085
+G 2017-085
+G 2001 125
+G 2001 125
+G 2017-085
+G 2017-085
+G 2017-085
+G 2001 125
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2010 252
+
+Nr. 20
+Element
 § 39
 § 40
 § 40a
@@ -1023,6 +1384,7 @@ Titel 5.1
 § 48
 § 49
 § 50
+§ 50 Abs. 1
 Titel 5.2
 § 51
 § 52
@@ -1043,140 +1405,102 @@ Titel 5.2
 § 67
 § 68
 § 69
+§ 69 Abs. 1
 § 70
+§ 73
+§ 73a
 § 73a
 
+19
 Beschlussdatum
-13.03.1995
-28.04.2008
+13.09.2010
+13.09.2010
+13.09.2010
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+10.09.2012
+10.09.2012
+10.09.2012
+10.09.2012
+10.09.2012
+10.09.2012
+10.09.2012
+10.09.2012
+10.09.2012
+15.05.2017
+10.09.2012
+10.09.2012
+10.09.2012
+10.09.2012
+10.09.2012
+10.09.2012
+10.09.2012
+10.09.2012
+10.05.2010
+10.05.2010
+10.05.2010
+10.05.2010
+10.05.2010
+10.05.2010
+10.05.2010
+10.05.2010
+10.05.2010
+10.05.2010
+10.05.2010
+26.03.2001
+15.05.2017
 17.02.2003
-17.02.2003
-17.02.2003
+15.05.2017
 16.03.2015
-28.04.2008
-26.03.2001
-10.09.2012
-17.02.2003
-26.03.2001
-26.06.2001
-26.03.2001
-26.03.2001
-26.03.2001
-13.09.2010
-13.09.2010
-13.09.2010
-13.09.2010
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-10.09.2012
-10.09.2012
-10.09.2012
-10.09.2012
-10.09.2012
-10.09.2012
-10.09.2012
-10.09.2012
-10.09.2012
-10.09.2012
-10.09.2012
-10.09.2012
-10.09.2012
-10.09.2012
-10.09.2012
-10.09.2012
-10.09.2012
-10.05.2010
-10.05.2010
-10.05.2010
-10.05.2010
-10.05.2010
-10.05.2010
-10.05.2010
-10.05.2010
-10.05.2010
-10.05.2010
-10.05.2010
-26.03.2001
-17.02.2003
-16.03.2015
+15.05.2017
 
 Inkrafttreten
-01.07.1995
-01.08.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.07.2014
+01.07.2014
+01.07.2014
+01.07.2014
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.09.2017
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2002
+01.09.2017
 01.07.2003
-01.07.2003
-01.07.2003
+01.09.2017
 01.06.2015
-01.08.2008
-01.01.2002
-01.01.2013
-01.07.2003
-01.01.2002
-01.01.2003
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2002
-01.07.2003
-01.06.2015
-
-sationsgesetz) auf den 1. Juli 1995 in Kraft (K 1995 1895).
+01.09.2017
 
 Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1193,6 +1517,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1214,65 +1539,56 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+aufgehoben
 eingefügt
+aufgehoben
 
 Fundstelle G
-K 1995 739 | G 1995 263
-G 2008 256
+G 2010 252
+G 2010 252
+G 2010 252
+G 2014 41
+G 2014 41
+G 2014 41
+G 2014 41
+G 2012 247
+G 2012 247
+G 2012 247
+G 2012 247
+G 2012 247
+G 2012 247
+G 2012 247
+G 2012 247
+G 2012 247
+G 2017-085
+G 2012 247
+G 2012 247
+G 2012 247
+G 2012 247
+G 2012 247
+G 2012 247
+G 2012 247
+G 2012 247
+G 2010 129
+G 2010 129
+G 2010 129
+G 2010 129
+G 2010 129
+G 2010 129
+G 2010 129
+G 2010 129
+G 2010 129
+G 2010 129
+G 2010 129
+G 2001 125
+G 2017-085
 G 2003 89
-G 2003 89
-G 2003 89
+G 2017-085
 G 2015 159
-G 2008 252
-G 2001 125
-G 2012 247
-G 2003 89
-G 2001 125
-G 2002 305
-G 2001 125
-G 2001 125
-G 2001 125
-G 2010 252
-G 2010 252
-G 2010 252
-G 2010 252
-G 2014 41
-G 2014 41
-G 2014 41
-G 2014 41
-G 2012 247
-G 2012 247
-G 2012 247
-G 2012 247
-G 2012 247
-G 2012 247
-G 2012 247
-G 2012 247
-G 2012 247
-G 2012 247
-G 2012 247
-G 2012 247
-G 2012 247
-G 2012 247
-G 2012 247
-G 2012 247
-G 2012 247
-G 2010 129
-G 2010 129
-G 2010 129
-G 2010 129
-G 2010 129
-G 2010 129
-G 2010 129
-G 2010 129
-G 2010 129
-G 2010 129
-G 2010 129
-G 2001 125
-G 2003 89
-G 2015 159
+G 2017-085
 
-18
+20
 
 Nr. 20
 
@@ -1332,6 +1648,12 @@ Beschlussdatum
 17.06.2013
 16.03.2015
 16.03.2015
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
 
 Inkrafttreten
 01.07.1995
@@ -1388,6 +1710,12 @@ Inkrafttreten
 01.07.2014
 01.06.2015
 01.06.2015
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
 
 Element
 Erlass
@@ -1444,6 +1772,12 @@ Titel 3
 § 44
 § 7a
 § 73a
+§ 13 Abs. 2
+§ 21
+§ 21 Abs. 1
+§ 21 Abs. 1, a.
+§ 21 Abs. 1, b.
+§ 21 Abs. 1, c.
 
 Änderung
 Erstfassung
@@ -1500,6 +1834,12 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 Fundstelle G
 K 1995 739 | G 1995 263
@@ -1556,3 +1896,216 @@ G 2014 41
 G 2014 41
 G 2015 159
 G 2015 159
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+
+Nr. 20
+Beschlussdatum
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+
+21
+Inkrafttreten
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+
+Element
+§ 21 Abs. 1, d.
+§ 21 Abs. 2
+§ 21 Abs. 3
+§ 21 Abs. 4
+§ 21 Abs. 5
+§ 21a
+§ 24a
+§ 25 Abs. 1
+§ 25 Abs. 2
+§ 25 Abs. 3
+§ 26 Abs. 1
+§ 28 Abs. 1
+§ 28 Abs. 2
+§ 28 Abs. 2, a.
+§ 28 Abs. 2, b.
+§ 28 Abs. 2, c.
+§ 28 Abs. 2, d.
+§ 28 Abs. 3
+§ 28 Abs. 3, a.
+§ 28 Abs. 3, b.
+§ 28 Abs. 3, c.
+§ 29 Abs. 1
+§ 29 Abs. 1, b.
+§ 29 Abs. 1, c.
+§ 29 Abs. 1, d.
+§ 29 Abs. 1, e.
+§ 31 Abs. 1
+§ 33 Abs. 1
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 34 Abs. 4
+§ 35 Abs. 1
+§ 35 Abs. 2
+§ 35 Abs. 3
+§ 35 Abs. 4
+§ 50 Abs. 1
+§ 69 Abs. 1
+§ 73
+§ 73a
+
+Änderung
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+
+Fundstelle G
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
+G 2017-085
