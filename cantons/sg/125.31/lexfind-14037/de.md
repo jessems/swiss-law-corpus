@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "125.31"
 title: "Vollzugsverordnung zum Gesetz über die Urnenabstimmungen"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/125.31/versions/1746/show_as_json"
+version: "2017-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/125.31/versions/2269/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14037"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zum Gesetz über die Urnenabstimmungen
 
-vom 17.08.1971 (Stand 01.10.2014)
+vom 17.08.1971 (Stand 01.09.2017)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -295,9 +295,9 @@ als Verordnung:[^4]
 
 ###### Art. 30<sup>septies</sup>\* b) Überwachung
 
-<sup>1</sup> Das kantonale Wahlbüro überwacht den Ablauf und die Entschlüsselung der elektronisch abgegebenen Stimmen.
+<sup>1</sup> Das Stimmbüro für Stimmabgaben der Auslandschweizer überwacht den Ablauf und die Entschlüsselung der elektronisch abgegebenen Stimmen.\*
 
-<sup>2</sup> Es leitet das Verfahren der Plausibilisierung[^10] der elektronischen Ergebnisse.
+<sup>2</sup> Es leitet das Verfahren der Plausibilisierung der elektronischen Ergebnisse.\*
 
 # (4.) IV. Schlussbestimmungen
 
@@ -309,7 +309,7 @@ als Verordnung:[^4]
 
 ###### Art. 32 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die erleichterte Stimmabgabe vom 19. Dezember 1966[^11] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die erleichterte Stimmabgabe vom 19. Dezember 1966[^10] wird aufgehoben.
 
 ###### Art. 33 Vollzugsbeginn
 
@@ -395,6 +395,8 @@ nGS 7, 737
 | Art. 30<sup>quinquies</sup> | eingefügt | 44–98 | 30.06.2009 | 01.01.2010 |
 | Art. 30<sup>sexies</sup> | eingefügt | 44–98 | 30.06.2009 | 01.01.2010 |
 | Art. 30<sup>septies</sup> | eingefügt | 44–98 | 30.06.2009 | 01.01.2010 |
+| Art. 30<sup>septies</sup>, Abs. 1 | geändert | 2017-045 | 15.08.2017 | 01.09.2017 |
+| Art. 30<sup>septies</sup>, Abs. 2 | geändert | 2017-045 | 15.08.2017 | 01.09.2017 |
 | Art. 31 | aufgehoben | 14–10 | 06.02.1979 | *keine Angabe* |
 | Art. 31<sup>bis</sup> | geändert | 41–64 | 29.08.2006 | *keine Angabe* |
 | Art. 31<sup>bis</sup>, Abs. 1 | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
@@ -480,6 +482,8 @@ nGS 7, 737
 | 29.04.2014 | 01.10.2014 | Art. 30<sup>quater</sup>, Abs. 2 | geändert | 2014-045 |
 | 29.04.2014 | 01.10.2014 | Art. 31<sup>bis</sup>, Abs. 1 | geändert | 2014-045 |
 | 09.09.2014 | 09.09.2014 | Art. 11<sup>bis</sup>, Abs. 1<sup>bis</sup> | eingefügt | 2014-058 |
+| 15.08.2017 | 01.09.2017 | Art. 30<sup>septies</sup>, Abs. 1 | geändert | 2017-045 |
+| 15.08.2017 | 01.09.2017 | Art. 30<sup>septies</sup>, Abs. 2 | geändert | 2017-045 |
 
 [^1]: sGS 125.3.
 [^2]: SR 161.1.
@@ -490,5 +494,4 @@ nGS 7, 737
 [^7]: Art. 1 Abs. 2 Bst. c des Gesetzes über die Amtsdauer, sGS 117.1.
 [^8]: Art. 8a des BG über die politischen Rechte vom 17. Dezember 1976, SR 161.1; Art. 27a ff. der eidg V über die politischen Rechte vom 24. Mai 1978, SR 161.11.
 [^9]: Art. 27b und 27c der eidg V über die politischen Rechte vom 24. Mai 1978, SR 161.11.
-[^10]: Art. 27n<sup>bis</sup> der eidg V über die politischen Rechte vom 24. Mai 1978, SR 161.11.
-[^11]: nGS 4, 475.
+[^10]: nGS 4, 475.
