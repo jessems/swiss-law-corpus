@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/827_857_845"
 title: "Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità (LAI)"
 short: "LAI"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20170101-it-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20170901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ su l’assicurazione per l’invalidità
 831.20
 
 (LAI)1
-del 19 giugno 1959 (Stato 1° gennaio 2017)
+del 19 giugno 1959 (Stato 1° settembre 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 112 capoverso 1 e 112b capoverso 1 della Costituzione federale2;3
@@ -228,7 +228,7 @@ di indennità giornaliera in caso di malattia o un’assicurazione pensioni;
 
 g.
 
-l’assicuratore infortuni secondo l’articolo 58 della legge federale del 20 marzo 198126 sull’assicurazione contro gli infortuni;
+l’assicuratore infortuni secondo l’articolo 58 della legge federale del 20 marzo 198126 sull’assicurazione contro gli infortuni (LAINF);
 
 h
 
@@ -978,10 +978,9 @@ Art. 14bis 97
 Rimborso delle spese per cure ospedaliere98
 
 Le spese per cure ospedaliere ai sensi dell’articolo 14 capoversi 1 e 2, effettuate in
-un ospedale autorizzato secondo l’articolo 39 della legge federale del 18 marzo
-199499 sull’assicurazione malattie, sono assunte per l’80 per cento dall’assicurazione
-e per il 20 per cento dal Cantone di domicilio dell’assicurato. Il Cantone di domicilio
-versa la sua parte direttamente all’ospedale.
+un ospedale autorizzato secondo l’articolo 39 LAMal 99, sono assunte per l’80 per
+cento dall’assicurazione e per il 20 per cento dal Cantone di domicilio
+dell’assicurato. Il Cantone di domicilio versa la sua parte direttamente all’ospedale.
 
 IIbis.100 I provvedimenti di reinserimento per preparare all’integrazione
 professionale
@@ -1000,13 +999,16 @@ b.
 
 provvedimenti d’occupazione.
 
-3 I provvedimenti di reinserimento possono essere assegnati più volte, ma non devono superare la durata complessiva di un anno. In casi eccezionali questa durata può
+3 I provvedimenti di reinserimento possono essere assegnati più volte, ma non devo-
+
+no superare la durata complessiva di un anno. In casi eccezionali questa durata può
 essere prolungata di un anno al massimo.
 4 L’ufficio AI segue gli assicurati durante i provvedimenti di reinserimento e ne
 
 verifica il successo.
+5 I provvedimenti da attuare nell’azienda sono presi e realizzati in stretta collabora-
 
-95
+zione con il datore di lavoro. Se l’assicurato rimane occupato nell’azienda, l’assi95
 
 Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968
 (RU 1968 29; FF 1967 I 513).
@@ -1030,9 +1032,7 @@ Assicurazione per l’invalidità. LF
 
 831.20
 
-5 I provvedimenti da attuare nell’azienda sono presi e realizzati in stretta collabora-
-
-zione con il datore di lavoro. Se l’assicurato rimane occupato nell’azienda, l’assicurazione può versare un contributo al datore di lavoro. Il Consiglio federale ne
+curazione può versare un contributo al datore di lavoro. Il Consiglio federale ne
 stabilisce l’importo e la durata e ne precisa le condizioni.
 
 III. I provvedimenti professionali
@@ -1073,6 +1073,9 @@ Riformazione professionale
 1 L’assicurato ha diritto alla formazione in una nuova attività lucrativa se la sua
 
 invalidità esige una riconversione professionale e grazie ad essa la capacità al guadagno può essere presumibilmente conservata o migliorata.105
+2 La nuova formazione nella professione esercitata anteriormente è parificata alla
+
+formazione in una nuova attività lucrativa.
 102
 
 Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
@@ -1090,9 +1093,6 @@ FF 1967 I 513).
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-2 La nuova formazione nella professione esercitata anteriormente è parificata alla
-
-formazione in una nuova attività lucrativa.
 Art. 18106
 
 Servizio di collocamento
@@ -1173,6 +1173,16 @@ i.
 
 altri obblighi: cauzione (art. 330 CO), attestato (art. 330a CO), obbligo di
 informare (art. 330b CO);
+
+j.
+
+diritti sulle invenzioni e sui design (art. 332 CO);
+
+k.
+
+conseguenze della fine del rapporto di lavoro: esigibilità dei crediti (art. 339
+cpv. 1 CO), restituzione (art. 339a CO).
+
 Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 RS 830.1
@@ -1186,15 +1196,6 @@ RS 220
 Assicurazione per l’invalidità. LF
 
 831.20
-
-j.
-
-diritti sulle invenzioni e sui design (art. 332 CO);
-
-k.
-
-conseguenze della fine del rapporto di lavoro: esigibilità dei crediti (art. 339
-cpv. 1 CO), restituzione (art. 339a CO).
 
 4 Il Consiglio federale disciplina le condizioni per un’eventuale conclusione antici-
 
@@ -1543,8 +1544,7 @@ Importo massimo e minimo dell’indennità giornaliera
 
 1 L’importo massimo dell’indennità giornaliera corrisponde all’importo massimo del
 
-guadagno giornaliero assicurato secondo la legge federale del 20 marzo 1981144
-sull’assicurazione contro gli infortuni.
+guadagno giornaliero assicurato secondo la LAINF144.
 2 L’indennità
 
 giornaliera è ridotta se supera il reddito lavorativo determinante,
@@ -3197,9 +3197,8 @@ alle autorità preposte all’esecuzione della legge federale del 12 giugno
 1959311 sulla tassa d’esenzione dall’obbligo militare, secondo l’articolo 24
 di detta legge;
 
-c.312 al Servizio delle attività informative della Confederazione (SIC) o agli organi di sicurezza dei Cantoni, a destinazione del SIC, qualora i presupposti di
-cui all’articolo 13a della legge federale del 21 marzo 1997313 sulle misure
-per la salvaguardia della sicurezza interna siano adempiuti.
+c.312 al Servizio delle attività informative della Confederazione (SIC) o agli organi di sicurezza dei Cantoni a destinazione del SIC, qualora sussista una
+minaccia concreta per la sicurezza interna o esterna secondo l’articolo 19 capoverso 2 della legge federale del 25 settembre 2015313 sulle attività informative.
 2 Per il resto è applicabile per analogia l’articolo 50a LAVS314, incluse le deroghe
 alla LPGA.
 
@@ -3226,6 +3225,7 @@ nonché la sicurezza dei dati.
 310
 311
 312
+
 313
 314
 315
@@ -3236,9 +3236,9 @@ Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1�
 (RU 2002 3453; FF 2002 715).
 RS 830.1
 RS 661
-Introdotta dal n. 9 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
-(RU 2012 3745; FF 2007 4613, 2010 6923).
-RS 120
+Introdotta dal n. 9 dell’all. alla LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010
+6923). Nuovo testo giusta il n. II 15 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+RS 121
 RS 831.10
 Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2685;
 FF 2000 205).
@@ -3380,7 +3380,9 @@ le informazioni e la documentazione servano per:
 3 L’obbligo del segreto per gli uffici AI decade, alle condizioni di cui al capoverso 2
 
 lettere b e c, anche nei confronti delle istituzioni e degli organi d’esecuzione cantonali menzionati nel capoverso 1 lettere b–f, purché una base legale formale li svincoli da questo obbligo ed essi accordino la reciprocità agli uffici AI.
-4 In deroga all’articolo 32 LPGA e all’articolo 50a capoverso 1 LAVS325, lo scambio di dati secondo i capoversi 2 e 3 può avvenire anche oralmente secondo i casi.
+4 In deroga all’articolo 32 LPGA e all’articolo 50a capoverso 1 LAVS325, lo scam-
+
+bio di dati secondo i capoversi 2 e 3 può avvenire anche oralmente secondo i casi.
 
 321
 
@@ -3914,24 +3916,34 @@ Convenzione AELS.
 membri della Comunità europea», «Stati dell’Unione europea» e «Stati della Comunità europea» designano gli Stati cui si applica l’Accordo sulla libera circolazione
 delle persone.
 
+Parte quinta:381 Disposizioni finali e transitorie
+Art. 81382
+Art. 82383
+
 379
+
+380
+381
+382
+383
 
 Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi
 di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che
 si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
 circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
-380 RS 0.632.31
+RS 0.632.31
+Originaria parte quarta.
+Abrogato dal n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+Abrogato dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 
 55
 
 831.20
+Art. 83
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Parte quinta:381 Disposizioni finali e transitorie
-Art. 81382
-Art. 82383
-Art. 83
 
 Modifica di altre leggi federali
 
@@ -3963,31 +3975,20 @@ all’Ufficio federale.388
 Data dell’entrata in vigore:389 1° gennaio 1960
 Art. 27 cpv. 1 e 2, 53 a 59, 60 cpv. 2, 62, 64, 66,67 cpv. 1, 81, 84: 15 ottobre 1959
 
-381
-382
-383
 384
 385
 386
-387
-388
-389
 
-56
-
-Originaria parte quarta.
-Abrogato dal n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-Abrogato dal n. II 40 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 Abrogato dal n. 14 dell’all. della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 III 1).
 Abrogato dal n. I della LF del 9 ott. 1986 (RU 1987 447; FF 1985 I 17).
 Abrogato dal n. II 410 della LF del 15 dic. 1989 concernente l’approvazione di atti
 legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
-Abrogati dal n. I della LF del 9 ott. 1986 (RU 1987 447; FF 1985 I 17).
-Per. introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
+387 Abrogati dal n. I della LF del 9 ott. 1986 (RU 1987 447; FF 1985 I 17).
+388 Per. introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-DCF del 28 set. 1959
+389 DCF del 28 set. 1959
+
+56
 
 Assicurazione per l’invalidità. LF
 
