@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
 title: "Legge federale del 13 giugno 2008 sui sistemi d'informazione di polizia della Confederazione (LSIP)"
 short: "LSIP"
 lang: "it"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-698-20161001-it-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-698-20170901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Confederazione
 361
 
 (LSIP)
-del 13 giugno 2008 (Stato 1° ottobre 2016)
+del 13 giugno 2008 (Stato 1° settembre 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 57 capoverso 2 e 173 capoverso 2 della Costituzione federale1;
@@ -817,8 +817,9 @@ j.
 
 le altre autorità civili cantonali designate mediante ordinanza dal Consiglio
 federale, per l’adempimento dei compiti secondo il capoverso 1 lettere b, c,
-e, f, g ed i.
+e, f, g ed i;
 
+k.40 il SIC, per l’adempimento dei compiti secondo il capoverso 1 lettera j.
 4 Nell’adempimento dei loro compiti, le autorità seguenti possono consultare i dati
 
 del sistema informatizzato mediante procedura di richiamo:
@@ -857,11 +858,12 @@ se uno straniero è iscritto nel sistema d’informazione;
 
 h.
 
-le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 200140
+le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 200141
 sui documenti d’identità, per accertare se esistono eventuali motivi per rifiutare il rilascio di documenti d’identità;
 
-i.41 il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli
-conformemente alla LMSI;
+i.42 il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli
+secondo la legge federale del 25 settembre 201543 sulle attività informative
+(LAIn);
 j.
 
 le altre autorità giudiziarie e amministrative designate mediante ordinanza
@@ -879,39 +881,52 @@ Parte nazionale del Sistema d’informazione Schengen
 1 Fedpol gestisce la parte nazionale del Sistema d’informazione Schengen (N-SIS),
 
 avvalendosi della collaborazione di altre autorità federali e cantonali. Il N-SIS è un
+40
+41
+42
+43
+
+12
+
+Introdotta dal n. II 7 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore
+dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+RS 143.1
+Nuovo testo giusta il n. II 7 dell’all. alla LF del 25 set. 2015 sulle attività informative, in
+vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+RS 121
+
+Sistemi d’informazione di polizia della Confederazione. LF
+
+361
+
 sistema informatizzato di elaborazione dei dati per memorizzare segnalazioni internazionali.
 2 Il N-SIS serve a sostenere gli uffici federali e cantonali nell’adempimento dei
 
 compiti seguenti:
-40
-41
-
-12
-
-RS 143.1
-Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
-prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-
-Sistemi d’informazione di polizia della Confederazione. LF
-
 a.
-
-361
 
 arrestare una persona o, se ciò non è possibile, individuarne il luogo di dimora per un’inchiesta penale, eseguire una pena oppure una misura o procedere
 all’estradizione;
 
-b.42 ordinare e controllare i divieti d’entrata nei confronti di persone che non
+b.44 ordinare e controllare i divieti d’entrata nei confronti di persone che non
 sono cittadini di uno Stato vincolato da un accordo di associazione alla
-normativa di Schengen43;
+normativa di Schengen45;
 c.
 
 individuare il luogo di dimora di persone scomparse;
 
-d.44 trattenere e prendere in custodia una persona per garantirne l’incolumità, per
+d.46 trattenere e prendere in custodia una persona per garantirne l’incolumità, per
 applicarle una misura di protezione dei minori o degli adulti, per ricoverarla
 a scopo di assistenza o per prevenire minacce;
+
+44
+
+45
+
+46
+
+47
+
 e.
 
 individuare il domicilio o il luogo di dimora di testimoni nonché di persone
@@ -932,23 +947,9 @@ h.
 
 verificare se i veicoli loro presentati possono essere immatricolati;
 
-i.45
+i.47
 
-confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il N-SIS, conformemente all’articolo 104a capoverso 4 LStr46.
-
-3 Il sistema contiene dati segnaletici relativi alle persone, ai veicoli e agli altri
-
-oggetti ricercati.
-
-42
-
-43
-
-44
-
-45
-
-46
+confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il N-SIS, conformemente all’articolo 104a capoverso 4 LStr48.
 
 Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di
 diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in
@@ -971,7 +972,6 @@ diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (
 Introdotta dal n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e
 di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal
 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-RS 142.20
 
 13
 
@@ -979,6 +979,9 @@ RS 142.20
 
 Coordinamento e prestazioni di servizio della polizia
 
+3 Il sistema contiene dati segnaletici relativi alle persone, ai veicoli e agli altri
+
+oggetti ricercati.
 4 I seguenti uffici possono comunicare segnalazioni da inserire nel N-SIS per svol-
 
 gere i compiti di cui al capoverso 2:
@@ -1002,7 +1005,7 @@ e.
 
 le autorità preposte all’esecuzione delle pene;
 
-f.47 le autorità della giustizia militare e il SIC;
+f.49 le autorità della giustizia militare e il SIC;
 g.
 
 la SEM;
@@ -1023,14 +1026,14 @@ incaricate di svolgere i compiti di cui al capoverso 2 lettere c e d.
 5 I seguenti uffici possono accedere, per mezzo di una procedura di richiamo, ai dati
 che figurano nel N-SIS per svolgere i compiti di cui al capoverso 2:
 
-a.48 fedpol, il SIC, il Ministero pubblico della Confederazione, l’Ufficio federale
+a.50 fedpol, il SIC, il Ministero pubblico della Confederazione, l’Ufficio federale
 di giustizia, le autorità di polizia e di perseguimento penale dei Cantoni nonché le autorità doganali e di confine;
 b.
 
 la SEM, le rappresentanze diplomatiche svizzere all’estero nonché le autorità cantonali e comunali competenti nel settore della migrazione, nella misura
 in cui necessitano di tali dati per controllare le segnalazioni di cui al capoverso 2 lettera b;
 
-bbis.49 la SEM, in relazione all’adempimento dei compiti di cui al capoverso 2 lettera i;
+bbis.51 la SEM, in relazione all’adempimento dei compiti di cui al capoverso 2 lettera i;
 c.
 
 gli uffici cantonali della circolazione stradale.
@@ -1038,18 +1041,17 @@ gli uffici cantonali della circolazione stradale.
 6 I dati del N-SIS possono essere richiamati tramite un’interfaccia in comune utiliz-
 
 zando altri sistemi d’informazione di polizia, nella misura in cui gli utenti dispongano delle autorizzazioni del caso.
-7 Per quanto necessario, i dati contenuti nel sistema di ricerca informatizzato di
-
-polizia e nel sistema d’informazione centrale sulla migrazione di cui all’articolo 1
-
-47
 
 48
-
 49
+
+50
+
+51
 
 14
 
+RS 142.20
 Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
 legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
 prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
@@ -1064,7 +1066,10 @@ Sistemi d’informazione di polizia della Confederazione. LF
 
 361
 
-della legge federale del 20 giugno 200350 sul sistema d’informazione per il settore
+7 Per quanto necessario, i dati contenuti nel sistema di ricerca informatizzato di
+
+polizia e nel sistema d’informazione centrale sulla migrazione di cui all’articolo 1
+della legge federale del 20 giugno 200352 sul sistema d’informazione per il settore
 degli stranieri e dell’asilo possono essere trasferiti nel N-SIS per via informatizzata.
 8 Basandosi sugli accordi di associazione alla normativa di Schengen, il Consiglio
 
@@ -1108,7 +1113,7 @@ dati.
 
 9 Per quanto attiene ai diritti di cui al capoverso 8 lettere e ed f, sono fatti salvi
 
-l’articolo 18 LMSI51 e l’articolo 8 della presente legge.
+l’articolo 8 della presente legge e gli articoli 63–66 LAIn53.54
 Art. 17
 
 Registro nazionale di polizia
@@ -1136,19 +1141,22 @@ nel N-SIS (art. 16).
 2 Il registro serve a migliorare la ricerca di informazioni sulle persone e ad agevolare
 
 le procedure di assistenza giudiziaria e amministrativa.
-3 Il registro contiene le seguenti informazioni:
-
-50
-51
+52
+53
+54
 
 RS 142.51
-RS 120
+RS 121
+Nuovo testo giusta il n. II 7 dell’all. alla LF del 25 set. 2015 sulle attività informative, in
+vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
 
 15
 
 361
 
 Coordinamento e prestazioni di servizio della polizia
+
+3 Il registro contiene le seguenti informazioni:
 
 a.
 
@@ -1207,7 +1215,7 @@ polizia;
 h.
 
 l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli
-dalla legge federale del 20 marzo 198152 sull’assistenza internazionale in
+dalla legge federale del 20 marzo 198155 sull’assistenza internazionale in
 materia penale;
 
 i.
@@ -1225,7 +1233,7 @@ le autorità della giustizia militare;
 l.
 
 l’autorità incaricata di effettuare i controlli di sicurezza conformemente
-all’articolo 21 capoverso 1 LMSI53.
+all’articolo 21 capoverso 1 LMSI56.
 
 5 Il Consiglio federale può limitare l’accesso al registro da parte degli utenti menzionati nel capoverso 4. La limitazione può concernere sia la quantità dei dati di cui
 al capoverso 3, sia i sistemi di cui al capoverso 1.
@@ -1234,10 +1242,8 @@ al capoverso 3, sia i sistemi di cui al capoverso 1.
 riunire i dati relativi a una medesima persona.
 7 Una persona è catalogata nel registro soltanto fintantoché figura in uno o più
 
-sistemi d’informazione di cui al capoverso 1. L’iscrizione che la concerne è cancellata automaticamente quando essa non figura più nei sistemi d’informazione di cui al
-capoverso 1.
-52
-53
+sistemi d’informazione di cui al capoverso 1. L’iscrizione che la concerne è cancel55
+56
 
 16
 
@@ -1248,6 +1254,8 @@ Sistemi d’informazione di polizia della Confederazione. LF
 
 361
 
+lata automaticamente quando essa non figura più nei sistemi d’informazione di cui al
+capoverso 1.
 8 Le autorità cantonali decidono autonomamente se collegare il proprio sistema al
 
 registro nazionale di polizia (cpv. 1 lett. a) e quali dati registrare in quest’ultimo. In
@@ -1293,7 +1301,7 @@ scomparse.
 6 L’accesso a questo sistema mediante procedura di richiamo informatizzata è riser-
 
 vato al personale di fedpol e all’Ufficio federale di giustizia, per l’adempimento dei
-compiti conferitigli dalla legge federale del 20 marzo 198154 sull’assistenza internazionale in materia penale.
+compiti conferitigli dalla legge federale del 20 marzo 198157 sull’assistenza internazionale in materia penale.
 
 Sezione 4: Disposizioni finali
 Art. 19
@@ -1301,16 +1309,7 @@ Art. 19
 Disposizioni esecutive
 
 Per ogni sistema d’informazione di polizia il Consiglio federale disciplina:
-
-54
-
-a.
-
-la responsabilità per il trattamento dei dati;
-
-b.
-
-il catalogo dei dati trattati;
+57
 
 RS 351.1
 
@@ -1319,6 +1318,14 @@ RS 351.1
 361
 
 Coordinamento e prestazioni di servizio della polizia
+
+a.
+
+la responsabilità per il trattamento dei dati;
+
+b.
+
+il catalogo dei dati trattati;
 
 c.
 
@@ -1359,9 +1366,9 @@ Entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 5 dicembre 200855
+Data dell’entrata in vigore: 5 dicembre 200858
 
-55
+58
 
 18
 
@@ -1374,10 +1381,9 @@ Allegato 1
 (art. 20)
 
 Modifica del diritto vigente
-Le leggi federali qui appresso sono modificate come segue:
-…56
+…59
 
-56
+59
 
 Le mod. possono essere consultate alla RU 2008 4989.
 
@@ -1389,9 +1395,9 @@ Coordinamento e prestazioni di servizio della polizia
 
 Allegato 2
 (art. 21)
-...57
+...60
 
-57
+60
 
 20
 
