@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/352"
 title: "Bundesgesetz vom 17. Juni 2005 über das Bundesverwaltungsgericht (Verwaltungsgerichtsgesetz, VGG)"
 short: "VGG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20170101-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 173.32
 
 (Verwaltungsgerichtsgesetz, VGG)
-vom 17. Juni 2005 (Stand am 1. Januar 2017)
+vom 17. Juni 2005 (Stand am 1. September 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 191a der Bundesverfassung1,
@@ -32,8 +32,7 @@ Grundsatz
 1 Das Bundesverwaltungsgericht ist das allgemeine Verwaltungsgericht des Bundes.
 2 Es
 
-entscheidet als Vorinstanz des Bundesgerichts, soweit das Gesetz die
-Beschwerde an das Bundesgericht nicht ausschliesst.
+entscheidet als Vorinstanz des Bundesgerichts, soweit das Gesetz die Beschwerde an das Bundesgericht nicht ausschliesst.
 
 3 Es umfasst 50–70 Richterstellen.
 4 Die Bundesversammlung bestimmt die Anzahl Richterstellen in einer Verordnung.
@@ -477,7 +476,19 @@ das Nichteintreten auf offensichtlich unzulässige Rechtsmittel.
 
 2 Vorbehalten
 
-bleiben die besonderen Zuständigkeiten des Einzelrichters beziehungsweise der Einzelrichterin nach Artikel 111 Absatz 2 Buchstabe c des Asylgesetzes vom 26. Juni 19988 und nach den Bundesgesetzen über die Sozialversicherung.
+bleiben die besonderen Zuständigkeiten des Einzelrichters beziehungsweise der Einzelrichterin nach:
+a.
+
+Artikel 111 Absatz 2 Buchstabe c des Asylgesetzes vom 26. Juni 19988;
+
+b.
+
+den Artikeln 29, 31 und 41 des Nachrichtendienstgesetzes vom 25. September 20159 (NDG);
+
+c.
+
+den Bundesgesetzen über die Sozialversicherung.10
+
 Art. 24
 
 Geschäftsverteilung
@@ -500,7 +511,22 @@ für angezeigt hält.
 Sitzung oder am Zirkulationsverfahren mindestens zwei Drittel der Richter und
 Richterinnen jeder betroffenen Abteilung teilnehmen. Der Beschluss wird ohne
 Parteiverhandlung gefasst und ist für die Antrag stellende Abteilung bei der Beurteilung des Streitfalles verbindlich.
+
+8
+9
+10
+
+SR 142.31
+SR 121
+Fassung gemäss Anhang Ziff. II 3 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in
+Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+
+7
+
+173.32
 Art. 26
+
+Eidgenössische richterliche Behörden
 
 Gerichtsschreiber und Gerichtsschreiberinnen
 
@@ -511,16 +537,8 @@ Fälle und bei der Entscheidfindung mit. Sie haben beratende Stimme.
 
 rate und redigieren die Entscheide des Bundesverwaltungsgerichts.
 3 Sie erfüllen weitere Aufgaben, die ihnen das Reglement überträgt.
-8
 
-SR 142.31
-
-7
-
-173.32
 Art. 27
-
-Eidgenössische richterliche Behörden
 
 Verwaltung
 
@@ -528,7 +546,7 @@ Verwaltung
 2 Es richtet seine Dienste ein und stellt das nötige Personal an.
 3 Es führt eine eigene Rechnung.
 
-Art. 27a9
+Art. 27a11
 
 Infrastruktur
 
@@ -543,36 +561,22 @@ gen im Bereich der Logistik selbständig.
 3 Für
 
 die Einzelheiten der Zusammenarbeit zwischen dem Bundesverwaltungsgericht und dem Eidgenössischen Finanzdepartement gilt die Vereinbarung zwischen dem Bundesgericht und dem Bundesrat gemäss Artikel 25a Absatz 3 des
-Bundesgerichtsgesetzes vom 17. Juni 200510 sinngemäss; vorbehalten bleibt der
+Bundesgerichtsgesetzes vom 17. Juni 200512 sinngemäss; vorbehalten bleibt der
 Abschluss einer anders lautenden Vereinbarung zwischen dem Bundesverwaltungsgericht und dem Bundesrat.
-Art. 27b11
+Art. 27b13
 
 Datenschutz bei der Benutzung der elektronischen Infrastruktur
 
 1 Für die Benutzung der elektronischen Infrastruktur des Bundesverwaltungsgerichts
 
-finden im Rahmen seiner Verwaltungstätigkeit die Artikel 57i–57q des Regierungsund Verwaltungsorganisationsgesetzes vom 21. März 199712 sinngemäss Anwendung.
+finden im Rahmen seiner Verwaltungstätigkeit die Artikel 57i–57q des Regierungsund Verwaltungsorganisationsgesetzes vom 21. März 199714 sinngemäss Anwendung.
 2 Das Bundesverwaltungsgericht erlässt die Ausführungsbestimmungen.
 
-Art. 28
-
-Generalsekretariat
-
-Der Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung einschliesslich der wissenschaftlichen Dienste vor. Er oder sie führt das Sekretariat des
-Gesamtgerichts, der Präsidentenkonferenz und der Verwaltungskommission.
-Art. 29
-
-Information
-
-1 Das
-
-Bundesverwaltungsgericht informiert die Öffentlichkeit über seine Rechtsprechung.
-
-9
-
-10
 11
+
 12
+13
+14
 
 8
 
@@ -585,7 +589,21 @@ SR 172.010
 
 Verwaltungsgerichtsgesetz
 
+Art. 28
+
 173.32
+
+Generalsekretariat
+
+Der Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung einschliesslich der wissenschaftlichen Dienste vor. Er oder sie führt das Sekretariat des
+Gesamtgerichts, der Präsidentenkonferenz und der Verwaltungskommission.
+Art. 29
+
+Information
+
+1 Das
+
+Bundesverwaltungsgericht informiert die Öffentlichkeit über seine Rechtsprechung.
 
 2 Die Veröffentlichung der Entscheide hat grundsätzlich in anonymisierter Form zu
 
@@ -600,33 +618,46 @@ Art. 30
 
 Öffentlichkeitsprinzip
 
-1 Das Öffentlichkeitsgesetz vom 17. Dezember 200413 gilt sinngemäss für das Bun-
+1 Das Öffentlichkeitsgesetz vom 17. Dezember 200415 gilt sinngemäss für das Bun-
 
 desverwaltungsgericht, soweit dieses administrative Aufgaben oder Aufgaben im
-Zusammenhang mit der Aufsicht über die eidgenössischen Schätzungskommissionen nach dem Bundesgesetz vom 20. Juni 193014 über die Enteignung erfüllt.
+Zusammenhang mit der Aufsicht über die eidgenössischen Schätzungskommissionen nach dem Bundesgesetz vom 20. Juni 193016 über die Enteignung erfüllt.
 2 Das Bundesverwaltungsgericht kann vorsehen, dass kein Schlichtungsverfahren
 
 durchgeführt wird; in diesem Fall erlässt es die Stellungnahme zu einem Gesuch um
 Zugang zu amtlichen Dokumenten in Form einer beschwerdefähigen Verfügung.
 
 2. Kapitel: Zuständigkeiten
-1. Abschnitt: Beschwerde15
+1. Abschnitt: Beschwerde17
 Art. 31
 
 Grundsatz
 
 Das Bundesverwaltungsgericht beurteilt Beschwerden gegen Verfügungen nach
-Artikel 5 des Bundesgesetzes vom 20. Dezember 196816 über das Verwaltungsverfahren (VwVG).
+Artikel 5 des Bundesgesetzes vom 20. Dezember 196818 über das Verwaltungsverfahren (VwVG).
+
+15
+16
+17
+18
+
+SR 152.3
+SR 711
+Fassung gemäss Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Febr. 2008 (AS 2008 5207; BBl 2006 2829).
+SR 172.021
+
+9
+
+173.32
+
+Eidgenössische richterliche Behörden
+
 Art. 32
 
 Ausnahmen
 
 1 Die Beschwerde ist unzulässig gegen:
-
-13
-14
-15
-16
 
 a.
 
@@ -642,19 +673,7 @@ c.
 Verfügungen über leistungsabhängige Lohnanteile des Bundespersonals,
 soweit sie nicht die Gleichstellung der Geschlechter betreffen;
 
-SR 152.3
-SR 711
-Fassung gemäss Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Febr. 2008 (AS 2008 5207; BBl 2006 2829).
-SR 172.021
-
-9
-
-173.32
-
-Eidgenössische richterliche Behörden
-
-d.17 …
+d.19 …
 e.
 
 Verfügungen auf dem Gebiet der Kernenergie betreffend:
@@ -663,7 +682,7 @@ Verfügungen auf dem Gebiet der Kernenergie betreffend:
 3. den Verschluss von geologischen Tiefenlagern,
 4. den Entsorgungsnachweis;
 
-f.18 Verfügungen über die Erteilung oder Ausdehnung von Infrastrukturkonzessionen für Eisenbahnen;
+f.20 Verfügungen über die Erteilung oder Ausdehnung von Infrastrukturkonzessionen für Eisenbahnen;
 g.
 
 Verfügungen der unabhängigen Beschwerdeinstanz für Radio und Fernsehen;
@@ -672,9 +691,15 @@ h.
 
 Verfügungen über die Erteilung von Konzessionen für Spielbanken;
 
-i.19 Verfügungen über die Erteilung, Änderung oder Erneuerung der Konzession
+i.21 Verfügungen über die Erteilung, Änderung oder Erneuerung der Konzession
 für die Schweizerische Radio- und Fernsehgesellschaft (SRG).
 2 Die Beschwerde ist auch unzulässig gegen:
+
+19
+20
+21
+
+10
 
 a.
 
@@ -687,7 +712,18 @@ b.
 Verfügungen, die nach einem anderen Bundesgesetz durch Beschwerde an
 eine kantonale Behörde anfechtbar sind.
 
+Aufgehoben durch Anhang Ziff. 1 des Hochschulförderungs- und -koordinationsgesetzes
+vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+Fassung gemäss Ziff. I 3 des BG vom 16. März 2012 über den zweiten Schritt der
+Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911)
+Eingefügt durch Anhang Ziff. 2 des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016
+(AS 2016 2131; BBl 2013 4975).
+
+Verwaltungsgerichtsgesetz
+
 Art. 33
+
+173.32
 
 Vorinstanzen
 
@@ -697,96 +733,55 @@ a.
 des Bundesrates und der Organe der Bundesversammlung auf dem Gebiet
 des Arbeitsverhältnisses des Bundespersonals einschliesslich der Verweigerung der Ermächtigung zur Strafverfolgung;
 
-b.20 des Bundesrates betreffend:
+b.22 des Bundesrates betreffend:
 1. die Amtsenthebung eines Mitgliedes des Bankrats, des Direktoriums
-oder eines Stellvertreters oder einer Stellvertreterin nach dem Nationalbankgesetz vom 3. Oktober 200321,
+oder eines Stellvertreters oder einer Stellvertreterin nach dem Nationalbankgesetz vom 3. Oktober 200323,
 2. die Abberufung eines Verwaltungsratsmitgliedes der Eidgenössischen
-Finanzmarktaufsicht oder die Genehmigung der Auflösung des Arbeits-
-
-17
-18
-19
-20
-21
-
-10
-
-Aufgehoben durch Anhang Ziff. 1 des Hochschulförderungs- und -koordinationsgesetzes
-vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-Fassung gemäss Ziff. I 3 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911)
-Eingefügt durch Anhang Ziff. 2 des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016
-(AS 2016 2131; BBl 2013 4975).
-Fassung gemäss Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Febr. 2008 (AS 2008 5207; BBl 2006 2829).
-SR 951.11
-
-Verwaltungsgerichtsgesetz
-
-173.32
-
-verhältnisses der Direktorin oder des Direktors durch den Verwaltungsrat nach dem Finanzmarktaufsichtsgesetz vom 22. Juni 200722,
-3.23 die Sperrung von Vermögenswerten gestützt auf das Bundesgesetz vom
-1. Oktober 201024 über die Rückerstattung unrechtmässig erworbener
-Vermögenswerte politisch exponierter Personen,
-4.25 das Verbot einer Tätigkeit nach dem Bundesgesetz vom 21. März
-199726 über Massnahmen zur Wahrung der inneren Sicherheit,
-27
-5. die Abberufung eines Mitglieds des Institutsrats des Eidgenössischen
-Instituts für Metrologie nach dem Bundesgesetz vom 17. Juni 201128
+Finanzmarktaufsicht oder die Genehmigung der Auflösung des Arbeitsverhältnisses der Direktorin oder des Direktors durch den Verwaltungsrat nach dem Finanzmarktaufsichtsgesetz vom 22. Juni 200724,
+25
+3. die Sperrung von Vermögenswerten gestützt auf das Bundesgesetz vom
+18. Dezember 201526 über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen,
+4.27 das Verbot von Tätigkeiten nach dem NDG28,
+4bis.29 das Verbot von Organisationen nach dem NDG,
+5.30 die Abberufung eines Mitglieds des Institutsrats des Eidgenössischen
+Instituts für Metrologie nach dem Bundesgesetz vom 17. Juni 201131
 über das Eidgenössische Institut für Metrologie;
-6.29 die Abberufung eines Verwaltungsratsmitglieds der Eidgenössischen
+6.32 die Abberufung eines Verwaltungsratsmitglieds der Eidgenössischen
 Revisionsaufsichtsbehörde oder die Genehmigung der Auflösung des
-Arbeitsverhältnisses der Direktorin oder des Direktors durch den Verwaltungsrat nach dem Revisionsaufsichtsgesetz vom 16. Dezember
-200530;
-c.
-
-des Bundesstrafgerichts auf dem Gebiet des Arbeitsverhältnisses seiner
-Richter und Richterinnen und seines Personals;
-
-cbis.31 des Bundespatentgerichts auf dem Gebiet des Arbeitsverhältnisses seiner
-Richter und Richterinnen und seines Personals;
-cter.32 der Aufsichtsbehörde über die Bundesanwaltschaft auf dem Gebiet des Arbeitsverhältnisses der von der Vereinigten Bundesversammlung gewählten
-Mitglieder der Bundesanwaltschaft;
-cquater.33 des Bundesanwaltes oder der Bundesanwältin auf dem Gebiet des Arbeitsverhältnisses der von ihm oder ihr gewählten Staatsanwälte und Staatsanwältinnen sowie des Personals der Bundesanwaltschaft;
-
-22
+Arbeitsverhältnisses der Direktorin oder des Direktors durch den Ver22
 23
-
 24
 25
+
 26
 27
+
 28
 29
-
 30
 31
 32
 
-33
-
+Fassung gemäss Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Febr. 2008 (AS 2008 5207; BBl 2006 2829).
+SR 951.11
 SR 956.1
-Eingefügt durch Anhang Ziff. 1 des BG vom 1. Okt. 2010 über die Rückerstattung
-unrechtmässig erworbener Vermögenswerte politisch exponierter Personen, in Kraft seit
-1. Febr. 2011 (AS 2011 275; BBl 2010 3309).
+Eingefügt durch Anhang Ziff. 1 des BG vom 1. Okt. 2010 über die Rückerstattung unrechtmässig erworbener Vermögenswerte politisch exponierter Personen (AS 2011 275;
+BBl 2010 3309). Fassung gemäss Art. 31 Abs. 2 Ziff. 1 des BG vom 18. Dez. 2015 über
+die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen, in Kraft seit 1. Juli 2016 (AS 2016 1803;
+BBl 2014 5265).
 SR 196.1
-Eingefügt durch Anhang Ziff. 2 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-SR 120
+Eingefügt durch Anhang Ziff. 2 des BG vom 23. Dez. 2011 (AS 2012 3745;
+BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 3 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+SR 121
+Eingefügt durch Anhang Ziff. II 3 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in
+Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
 Eingefügt durch Art. 26 Ziff. 2 des BG vom 17. Juni 2011 über das Eidgenössische
 Institut für Metrologie, in Kraft seit 1. Jan. 2013 (AS 2011 6515; BBl 2010 8013).
 SR 941.27
 Eingefügt durch Anhang Ziff. 2 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
 Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073;
 BBl 2013 6857).
-SR 221.302
-Eingefügt durch Anhang Ziff. 3 des BG vom 20. März 2009 über das Bundespatentgericht, in Kraft seit 1. Jan. 2012 (AS 2010 513, 2011 2241; BBl 2008 455).
-Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom
-19. März 2010 (AS 2010 3267; BBl 2008 8125). Fassung gemäss Ziff. I des BG vom
-19. Juni 2015, in Kraft seit 1. Nov. 2015 (AS 2015 3847; BBl 2015 2211 2235).
-Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom
-19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 
 11
 
@@ -794,7 +789,19 @@ Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom
 
 Eidgenössische richterliche Behörden
 
-cquinquies.34 der Aufsichtsbehörde über die Bundesanwaltschaft auf dem Gebiet des
+waltungsrat nach dem Revisionsaufsichtsgesetz vom 16. Dezember
+200533;
+c.
+
+des Bundesstrafgerichts auf dem Gebiet des Arbeitsverhältnisses seiner
+Richter und Richterinnen und seines Personals;
+
+cbis.34 des Bundespatentgerichts auf dem Gebiet des Arbeitsverhältnisses seiner
+Richter und Richterinnen und seines Personals;
+cter.35 der Aufsichtsbehörde über die Bundesanwaltschaft auf dem Gebiet des Arbeitsverhältnisses der von der Vereinigten Bundesversammlung gewählten
+Mitglieder der Bundesanwaltschaft;
+cquater.36 des Bundesanwaltes oder der Bundesanwältin auf dem Gebiet des Arbeitsverhältnisses der von ihm oder ihr gewählten Staatsanwälte und Staatsanwältinnen sowie des Personals der Bundesanwaltschaft;
+cquinquies.37 der Aufsichtsbehörde über die Bundesanwaltschaft auf dem Gebiet des
 Arbeitsverhältnisses ihres Sekretariats;
 d.
 
@@ -824,49 +831,55 @@ i.
 kantonaler Instanzen, soweit ein Bundesgesetz gegen ihre Verfügungen die
 Beschwerde an das Bundesverwaltungsgericht vorsieht.
 
-Art. 3435
+Art. 3438
 
-2. Abschnitt: Klage36
+33
+34
+35
+
+36
+37
+38
+
+12
+
+SR 221.302
+Eingefügt durch Anhang Ziff. 3 des BG vom 20. März 2009 über das Bundespatentgericht, in Kraft seit 1. Jan. 2012 (AS 2010 513, 2011 2241; BBl 2008 455).
+Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom
+19. März 2010 (AS 2010 3267; BBl 2008 8125). Fassung gemäss Ziff. I des BG vom
+19. Juni 2015, in Kraft seit 1. Nov. 2015 (AS 2015 3847; BBl 2015 2211 2235).
+Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+Aufgehoben durch Ziff. II des BG vom 21. Dez. 2007 (Spitalfinanzierung), mit Wirkung
+seit 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
+
+Verwaltungsgerichtsgesetz
+
+173.32
+
+2. Abschnitt: Klage39
 Art. 35
 
 Grundsatz
 
 Das Bundesverwaltungsgericht beurteilt auf Klage als erste Instanz:
-
-34
-35
-36
-37
-
-12
-
 a.
 
 Streitigkeiten aus öffentlich-rechtlichen Verträgen des Bundes, seiner Anstalten und Betriebe und der Organisationen im Sinne von Artikel 33 Buchstabe h;
 
 b.
 
-Streitigkeiten über Empfehlungen des Datenschutzbeauftragten im Privatrechtsbereich (Art. 29 Abs. 4 des BG vom 19. Juni 199237 über den Datenschutz);
+Streitigkeiten über Empfehlungen des Datenschutzbeauftragten im Privatrechtsbereich (Art. 29 Abs. 4 des BG vom 19. Juni 199240 über den Datenschutz);
 
 c.
 
 Streitigkeiten zwischen Bund und Nationalbank betreffend die Vereinbarungen über Bankdienstleistungen und die Vereinbarung über die Gewinnausschüttung;
 
-Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom
-19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-Aufgehoben durch Ziff. II des BG vom 21. Dez. 2007 (Spitalfinanzierung), mit Wirkung
-seit 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
-Fassung gemäss Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-SR 235.1
-
-Verwaltungsgerichtsgesetz
-
-173.32
-
-d.38 Ersuchen um Einziehung von Vermögenswerten nach dem Bundesgesetz
-vom 1. Oktober 201039 über die Rückerstattung unrechtmässig erworbener
-Vermögenswerte politisch exponierter Personen.
+d.41 Ersuchen um Einziehung von Vermögenswerten nach dem Bundesgesetz
+vom 18. Dezember 201542 über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter
+Personen.
 Art. 36
 
 Ausnahme
@@ -874,7 +887,7 @@ Ausnahme
 Die Klage ist unzulässig, wenn ein anderes Bundesgesetz die Erledigung des Streites
 einer in Artikel 33 erwähnten Behörde überträgt.
 
-3. Abschnitt:40
+3. Abschnitt:43
 Meinungsverschiedenheiten in der innerstaatlichen Amts- und
 Rechtshilfe
 Art. 36a
@@ -882,6 +895,34 @@ Art. 36a
 
 bei Meinungsverschiedenheiten in der Amts- und Rechtshilfe zwischen Bundesbehörden und zwischen Behörden des Bundes und der Kantone.
 2 Dritte können sich nicht am Verfahren beteiligen.
+39
+40
+41
+
+42
+43
+
+Fassung gemäss Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+SR 235.1
+Eingefügt durch Anhang Ziff. 1 des BG vom 1. Okt. 2010 über die Rückerstattung unrechtmässig erworbener Vermögenswerte politisch exponierter Personen (AS 2011 275;
+BBl 2010 3309). Fassung gemäss Art. 31 Abs. 2 Ziff. 1 des BG vom 18. Dez. 2015 über
+die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen, in Kraft seit 1. Juli 2016 (AS 2016 1803;
+BBl 2014 5265).
+SR 196.1
+Eingefügt durch Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+
+13
+
+173.32
+
+Eidgenössische richterliche Behörden
+
+4. Abschnitt:44
+Genehmigung von Beschaffungsmassnahmen des Nachrichtendienstes
+Art. 36b
+Das Bundesverwaltungsgericht entscheidet über die Genehmigung von Beschaffungsmassnahmen nach dem NDG45.
 
 3. Kapitel: Verfahren
 1. Abschnitt: Allgemeine Bestimmungen
@@ -889,13 +930,13 @@ Art. 37
 
 Grundsatz
 
-Das Verfahren vor dem Bundesverwaltungsgericht richtet sich nach dem VwVG41,
+Das Verfahren vor dem Bundesverwaltungsgericht richtet sich nach dem VwVG46,
 soweit dieses Gesetz nichts anderes bestimmt.
 Art. 38
 
 Ausstand
 
-Die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 200542 über den Ausstand gelten im Verfahren vor dem Bundesverwaltungsgericht sinngemäss.
+Die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 200547 über den Ausstand gelten im Verfahren vor dem Bundesverwaltungsgericht sinngemäss.
 Art. 39
 
 Instruktionsrichter oder Instruktionsrichterin
@@ -905,28 +946,6 @@ Instruktionsrichter oder Instruktionsrichterin
 Präsident oder die Präsidentin der Abteilung leitet als Instruktionsrichter
 beziehungsweise Instruktionsrichterin das Verfahren bis zum Entscheid; er oder sie
 kann einen anderen Richter oder eine andere Richterin mit dieser Aufgabe betrauen.
-
-38
-
-39
-40
-41
-42
-
-Eingefügt durch Anhang Ziff. 1 des BG vom 1. Okt. 2010 über die Rückerstattung
-unrechtmässig erworbener Vermögenswerte politisch exponierter Personen, in Kraft seit
-1. Febr. 2011 (AS 2011 275; BBl 2010 3309).
-SR 196.1
-Eingefügt durch Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-SR 172.021
-SR 173.110
-
-13
-
-173.32
-
-Eidgenössische richterliche Behörden
 
 2 Er oder sie zieht zu Zeugeneinvernahmen, Augenschein und Parteiverhör einen
 
@@ -942,15 +961,33 @@ Parteiverhandlung
 
 zivilrechtliche Ansprüche oder strafrechtliche Anklagen im Sinne von
 Artikel 6 Absatz 1 der Europäischen Menschenrechtskonvention vom 4. November
-195043 zu beurteilen sind, ordnet der Instruktionsrichter beziehungsweise die
-Instruktionsrichterin eine öffentliche Parteiverhandlung an, wenn:
+195048 zu beurteilen sind, ordnet der Instruktionsrichter beziehungsweise die Instruktionsrichterin eine öffentliche Parteiverhandlung an, wenn:
 a.
+
+44
+45
+46
+47
+48
+
+14
 
 eine Partei es verlangt; oder
 
+Eingefügt durch Anhang Ziff. II 3 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in
+Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+SR 121
+SR 172.021
+SR 173.110
+SR 0.101
+
+Verwaltungsgerichtsgesetz
+
 b.
 
-gewichtige öffentliche Interessen es rechtfertigen.44
+173.32
+
+gewichtige öffentliche Interessen es rechtfertigen.49
 
 2 Auf Anordnung des Abteilungspräsidenten beziehungsweise der Abteilungspräsi-
 
@@ -992,18 +1029,6 @@ Art. 43
 Mangelhafte Vollstreckung
 
 Wegen mangelhafter Vollstreckung von Entscheiden des Bundesverwaltungsgerichts, die nicht zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld
-43
-44
-
-14
-
-SR 0.101
-In der französischen Fassung weist dieser Abs. keine Bst. auf.
-
-Verwaltungsgerichtsgesetz
-
-173.32
-
 verpflichten, kann beim Bundesrat Beschwerde erhoben werden. Der Bundesrat trifft
 die erforderlichen Massnahmen.
 
@@ -1012,11 +1037,24 @@ Art. 44
 1 Entscheidet das Bundesverwaltungsgericht als erste Instanz, so richtet sich das
 
 Verfahren nach den Artikeln 3–73 und 79–85 des Bundesgesetzes vom 4. Dezember
-194745 über den Bundeszivilprozess.
+194750 über den Bundeszivilprozess.
 2 Das Bundesverwaltungsgericht stellt den Sachverhalt von Amtes wegen fest.
+
+49
+50
+
+In der französischen Fassung weist dieser Abs. keine Bst. auf.
+SR 273
+
+15
+
+173.32
+
+Eidgenössische richterliche Behörden
+
 3 Die Gerichtsgebühren und die Parteientschädigung richten sich nach den Arti-
 
-keln 63–65 VwVG46.47
+keln 63–65 VwVG51.52
 
 4. Kapitel: Revision, Erläuterung und Berichtigung
 1. Abschnitt: Revision
@@ -1024,7 +1062,7 @@ Art. 45
 
 Grundsatz
 
-Für die Revision von Entscheiden des Bundesverwaltungsgerichts gelten die Artikel 121–128 des Bundesgerichtsgesetzes vom 17. Juni 200548 sinngemäss.
+Für die Revision von Entscheiden des Bundesverwaltungsgerichts gelten die Artikel 121–128 des Bundesgerichtsgesetzes vom 17. Juni 200553 sinngemäss.
 Art. 46
 
 Verhältnis zur Beschwerde
@@ -1034,34 +1072,13 @@ Art. 47
 
 Revisionsgesuch
 
-Auf Inhalt, Form, Verbesserung und Ergänzung des Revisionsgesuchs findet Artikel 67 Absatz 3 VwVG49 Anwendung.
-
-45
-46
-47
-
-48
-49
-
-SR 273
-SR 172.021
-Eingefügt durch Anhang Ziff. 1 des BG vom 1. Okt. 2010 über die Rückerstattung
-unrechtmässig erworbener Vermögenswerte politisch exponierter Personen, in Kraft seit
-1. Febr. 2011 (AS 2011 275; BBl 2010 3309).
-SR 173.110
-SR 172.021
-
-15
-
-173.32
-
-Eidgenössische richterliche Behörden
+Auf Inhalt, Form, Verbesserung und Ergänzung des Revisionsgesuchs findet Artikel 67 Absatz 3 VwVG54 Anwendung.
 
 2. Abschnitt: Erläuterung und Berichtigung
 Art. 48
 1 Für die Erläuterung und die Berichtigung von Entscheiden des Bundesverwal-
 
-tungsgerichts gilt Artikel 129 des Bundesgerichtsgesetzes vom 17. Juni 200550
+tungsgerichts gilt Artikel 129 des Bundesgerichtsgesetzes vom 17. Juni 200555
 sinngemäss.
 2 Erläutert oder berichtigt das Bundesverwaltungsgericht seinen Entscheid, so be-
 
@@ -1073,57 +1090,53 @@ Art. 49
 Änderung bisherigen Rechts
 
 1 Die Änderung bisherigen Rechts wird im Anhang geregelt.
+
+51
+52
+
+53
+54
+55
+
+16
+
+SR 172.021
+Eingefügt durch Anhang Ziff. 1 des BG vom 1. Okt. 2010 über die Rückerstattung unrechtmässig erworbener Vermögenswerte politisch exponierter Personen, in Kraft seit
+1. Febr. 2011 (AS 2011 275; BBl 2010 3309).
+SR 173.110
+SR 172.021
+SR 173.110
+
+Verwaltungsgerichtsgesetz
+
+173.32
+
 2 Die Bundesversammlung kann diesem Gesetz widersprechende, aber formell nicht
 
 geänderte Bestimmungen in Bundesgesetzen durch eine Verordnung anpassen.
 Art. 50
 
-Koordination mit dem Zollgesetz vom 18. März 200551
+Koordination mit dem Zollgesetz vom 18. März 200556
 (neues Zollgesetz)
 
-…52
+…57
 Art. 51
 
-Koordination mit dem Bundesbeschluss vom 17. Dezember 200453
+Koordination mit dem Bundesbeschluss vom 17. Dezember 200458
 über die Genehmigung und die Umsetzung der bilateralen
 Abkommen zwischen der Schweiz und der EU über
 die Assoziierung an Schengen und Dublin, Artikel 3 Ziffer 7
-(Art. 182 Abs. 2 des BG vom 14. Dez. 199054 über die direkte
+(Art. 182 Abs. 2 des BG vom 14. Dez. 199059 über die direkte
 Bundessteuer, DBG)
 
-…55
+…60
 Art. 52
 
 Koordination mit dem Versicherungsaufsichtsgesetz vom
-17. Dezember 200456 (neues VAG)
+17. Dezember 200461 (neues VAG)
 
-…57
-
-50
-51
-52
-53
-54
-55
-56
-57
-
-16
-
-SR 173.110
-SR 631.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-Die Änderungen können unter AS 2006 2197 konsultiert werden.
-SR 362
-SR 642.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-Die Änderungen können unter AS 2006 2197 konsultiert werden.
-SR 961.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-Die Änderungen können unter AS 2006 2197 konsultiert werden.
-
-Verwaltungsgerichtsgesetz
-
+…62
 Art. 53
-
-173.32
 
 Übergangsbestimmungen
 
@@ -1142,10 +1155,24 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200758
+Datum des Inkrafttretens: 1. Januar 200763
 
+56
+57
 58
+59
+60
+61
+62
+63
 
+SR 631.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+Die Änderungen können unter AS 2006 2197 konsultiert werden.
+SR 362
+SR 642.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2006 2197 konsultiert werden.
+SR 961.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2006 2197 konsultiert werden.
 Art. 1 Bst. b der V vom 1. März 2006 (AS 2006 1069).
 
 17
@@ -1157,4 +1184,12 @@ Eidgenössische richterliche Behörden
 Anhang
 (Art. 49 Abs. 1)
 
+Änderung bisherigen Rechts
+Die nachstehenden Erlasse werden wie folgt geändert:
+…64
+
+64
+
 18
+
+Die Änd. können unter AS 2006 2197 konsultiert werden.
