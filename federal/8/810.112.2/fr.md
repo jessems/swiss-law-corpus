@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Ordonnance du 4 décembre 2000 sur la procréation médicalement assistée (OPMA)"
 short: "OPMA"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20170101-fr-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20170901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la procréation médicalement assistée
 810.112.2
 
 (OPMA)
-du 4 décembre 2000 (Etat le 1er janvier 2017)
+du 4 décembre 2000 (Etat le 1er septembre 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 14 et 25, al. 3, de la loi fédérale du 18 décembre 1998 sur la procréation
@@ -29,76 +29,144 @@ Section 1
 Autorisation
 Objet
 
-Art. 1
-Doit être en possession d’une autorisation selon l’art. 8, al. 1, de la loi, toute personne qui, à titre indépendant ou en tant que responsable d’une équipe:
+Art. 12
+Doit être en possession de l’autorisation visée à l’art. 8, al. 1, de la loi, toute personne qui, en tant que titulaire d’une autorisation cantonale d’exercer une activité
+sous sa propre responsabilité professionnelle ou en tant que responsable d’une
+équipe:
 a.
 
 pratique la procréation médicalement assistée;
 
 b.
 
-conserve des gamètes ou des ovules imprégnés ou pratique la cession de
-sperme provenant de dons, sans mettre elle-même en oeuvre les méthodes de
-procréation médicalement assistée.
+conserve des gamètes, des ovules imprégnés ou des embryons in vitro ou
+pratique la cession de sperme provenant de dons, sans mettre elle-même en
+œuvre les méthodes de procréation médicalement assistée.
 
 Section 2
 
 Conditions de l’autorisation
 
-Art. 2
+Art. 23
 
 Qualifications requises pour pratiquer la procréation médicalement
 assistée
 
-1 Toute personne qui entend pratiquer la procréation médicalement assistée doit être
+1 Toute personne qui entend pratiquer la procréation médicalement assistée doit:
 
-titulaire du titre postgrade fédéral en gynécologie et obstétrique avec une formation
-approfondie en endocrinologie gynécologique et en médecine de la procréation ou
-être titulaire d’un titre postgrade étranger équivalent et reconnu. Elle doit au surplus
-avoir l’autorisation cantonale d’exercer la profession à titre indépendant.
-2 Si elle entend pratiquer uniquement l’insémination avec du sperme provenant de
+a.
 
-dons, il suffit qu’elle soit titulaire du titre postgrade fédéral en gynécologie et obstétrique ou d’un titre postgrade étranger équivalent et reconnu, ainsi que de
-l’autorisation cantonale d’exercer la profession à titre indépendant.
-3 Les titres FMH correspondants sont équivalents au titre postgrade fédéral selon les
+être titulaire du titre postgrade fédéral en gynécologie et obstétrique avec
+une formation approfondie en endocrinologie gynécologique et en médecine
+de la procréation ou être titulaire d’un titre postgrade étranger équivalent et
+reconnu, et
 
-al. 1 et 2 jusqu’à l’entrée en vigueur de la modification de la loi fédérale du
 RO 2000 3068
 1
 RS 810.11
+2
+Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017
+(RO 2017 3651).
+3
+Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017
+(RO 2017 3651).
 
 1
 
 810.112.2
+b.
 
 Médecine et dignité humaine
 
-19 décembre 1877 concernant l’exercice des professions de médecin, de pharmacien
-et de vétérinaire dans la Confédération suisse2.
-Art. 3
+avoir l’autorisation cantonale d’exercer une activité sous sa propre responsabilité professionnelle.
 
-Qualifications requises pour conserver et pratiquer la cession du
-patrimoine germinal
+2 Toute personne qui pratique uniquement l’insémination avec du sperme provenant
 
-1 Toute personne qui entend conserver des gamètes ou des ovules imprégnés ou pra-
+de dons doit:
+a.
 
-tiquer la cession de sperme provenant de dons, sans mettre elle-même en œuvre les
-méthodes de procréation médicalement assistée, doit être titulaire d’un titre postgrade fédéral en médecine ou d’un titre étranger reconnu. Elle doit au surplus avoir
-l’autorisation cantonale d’exercer la profession à titre indépendant.
-2 Jusqu’à l’entrée en vigueur de la modification de la loi du 19 décembre 1877 con-
+être titulaire du titre postgrade fédéral en gynécologie et obstétrique ou d’un
+titre postgrade étranger équivalent et reconnu, et
 
-cernant l’exercice des professions de médecin, de pharmacien et de vétérinaire dans
-la Confédération suisse3, le diplôme fédéral de médecin ou une qualification universitaire équivalente est suffisant pour exercer la profession selon l’al. 1.
-Art. 4
+b.
 
-Laboratoire
+disposer de l’autorisation cantonale d’exercer une activité sous sa propre
+responsabilité professionnelle.
 
-1 Le laboratoire doit être dirigé par un médecin ou une personne ayant une formation
+Art. 34
 
-universitaire adéquate en médecine vétérinaire ou en médecine dentaire, en pharmacie, chimie, physique, biochimie, biologie ou microbiologie.
-2 Le Département fédéral de l’intérieur peut déterminer les exigences quant à la for-
+Qualifications requises pour conserver et pratiquer la cession
+du patrimoine germinal
 
-mation postgrade de la personne qui dirige le laboratoire.
+Toute personne qui conserve des gamètes, des ovules imprégnés ou des embryons in
+vitro ou pratique la cession de sperme provenant de dons, sans mettre elle-même en
+œuvre les méthodes de procréation médicalement assistée, doit:
+a.
+
+être titulaire d’un titre postgrade fédéral en médecine ou d’un titre étranger
+reconnu, et
+
+b.
+
+disposer de l’autorisation cantonale d’exercer une activité sous sa propre
+responsabilité professionnelle.
+
+Art. 45
+
+Laboratoire de procréation médicalement assistée
+
+1 Toute personne qui pratique la procréation médicalement assistée doit disposer
+
+d’un laboratoire de procréation médicalement assistée qui remplit les conditions
+suivantes:
+
+4
+5
+6
+7
+
+2
+
+a.
+
+il est dirigé par une personne:
+1. qui a achevé une formation universitaire au sens de la loi du 23 juin
+2006 sur les professions médicales6 ou un master en biologie ou en
+chimie délivré par une haute école universitaire accréditée au sens de la
+loi du 30 septembre 2011 sur l’encouragement et la coordination des
+hautes écoles7, ou par une haute école universitaire étrangère reconnue
+ou accréditée,
+2. qui dispose d’une formation postgrade spécialisée jugée adéquate par
+l’autorité de surveillance, et
+3. qui, grâce à une formation continue adéquate, est informée de l’état
+actuel des connaissances et de la technique;
+
+b.
+
+le personnel dispose des compétences et des qualifications techniques
+nécessaires;
+
+Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017
+(RO 2017 3651).
+Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017
+(RO 2017 3651).
+RS 811.11
+RS 414.20
+
+Procréation médicalement assistée. O
+
+c.
+
+810.112.2
+
+le laboratoire applique un système de gestion de la qualité adapté aux
+méthodes proposées et conforme aux normes mentionnées à l’annexe 2.
+
+2 Le Département fédéral de l’intérieur peut mettre à jour l’annexe 2 en fonction des
+
+développements internationaux ou techniques. Pour les mises à jour qui peuvent
+constituer des entraves techniques au commerce, il agit en concertation avec le
+Département fédéral de l’économie, de la formation et de la recherche.
 Art. 5
 
 Utilisation de sperme provenant de dons
@@ -130,31 +198,21 @@ l’art. 24 de la loi et de l’art. 17 de la présente ordonnance.
 
 3 Toute modification doit être annoncée à l’autorité de surveillance.
 
-2
-
-3
-
-2
-
-[RS 4 303; RO 2000 1891 ch. III 1, 2002 701 ch. I 3, 2006 2197 annexe ch. 88. RO 2007
-4031 art. 61]. Voir actuellement la L du 23 juin 2006 sur les professions médicales
-(RS 811.11).
-[RS 4 303; RO 2000 1891 ch. III 1, 2002 701 ch. I 3, 2006 2197 annexe ch. 88. RO 2007
-4031 art. 61]. Voir actuellement la L du 23 juin 2006 sur les professions médicales
-(RS 811.11).
-
-Procréation médicalement assistée. O
-
-Art. 6
-
-810.112.2
+Art. 68
 
 Conseils et accompagnement
 
-La demande d’autorisation de pratiquer la procréation médicalement assistée doit
-comprendre une conception des conseils et de l’accompagnement sur le plan de la
-psychologie sociale selon l’art. 9, al. 2, let. c, de la loi ainsi que de la consultation
-génétique selon l’art. 9, al. 3, de la loi.
+1 La demande d’autorisation de pratiquer la procréation médicalement assistée doit
+
+comprendre un concept relatif aux conseils et à l’accompagnement sur le plan de la
+psychologie sociale selon l’art. 9, al. 2, let. c, de la loi.
+2 Elle
+
+doit également comprendre un concept relatif au conseil génétique selon
+l’art. 6a de la loi pour l’application d’une méthode de procréation médicalement
+assistée comportant une analyse du patrimoine génétique de gamètes ou d’embryons
+in vitro ou une sélection de spermatozoïdes provenant de dons et visant à prévenir la
+transmission d’une maladie grave.
 Art. 7
 
 Informations sur les collaborateurs scientifiques
@@ -165,6 +223,17 @@ rateurs scientifiques.
 2 Les changements de personnel doivent être annoncés. L’autorité de surveillance
 
 peut prévoir des exceptions lors de l’octroi de l’autorisation.
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017
+(RO 2017 3651).
+
+3
+
+810.112.2
+
+Médecine et dignité humaine
 
 Section 3
 
@@ -189,67 +258,52 @@ Autorisation
 
 certaines méthodes.
 2 Elle peut être limitée dans le temps et assortie de conditions et de charges.
-3 L’autorisation est valable jusqu’à ce que le titulaire ait atteint l’âge de 70 ans si sa
-durée n’est pas limitée par l’autorité de surveillance et si le droit cantonal relatif à
-l’exercice de la profession à titre indépendant ne prévoit pas une limite d’âge antérieure. Elle est prolongée, sur demande, pour une durée limitée si les conditions de
-l’octroi sont toujours réalisées.
+3 …9
 
-Art. 10
+Art. 1010
 
 Surveillance
 
-1 L’autorité de surveillance charge un expert d’effectuer un contrôle à l’improviste
+1 L’autorité de surveillance charge un expert d’effectuer un contrôle dans l’année qui
 
-dans l’année qui suit l’octroi de l’autorisation. Par la suite, un contrôle non annoncé
-est effectué aussi souvent que nécessaire, mais au moins tous les deux ans.
+suit l’octroi de l’autorisation. Par la suite, un contrôle est effectué aussi souvent que
+nécessaire, mais au moins tous les trois ans.
 2 L’autorité de surveillance peut faire appel à un expert indépendant.
-3 Les personnes chargées d’effectuer le contrôle doivent avoir accès à tout moment
+3 Lorsque le laboratoire dispose d’une accréditation au sens de l’ordonnance du
 
-aux locaux et aux installations servant à l’exercice de l’activité.
+17 juin 1996 sur l’accréditation et la désignation11, l’autorité de surveillance peut
+renoncer totalement ou partiellement à la vérification du système de gestion de la
+qualité.
+4 Le Service d’accréditation suisse annonce à l’autorité de surveillance, dans un
+délai raisonnable, les accréditations octroyées ou renouvelées ainsi que d’éventuels
+suspensions ou retraits.
 
-3
-
-810.112.2
-Art. 11
-
-Médecine et dignité humaine
-
-Révocation
-
-L’autorité de surveillance révoque l’autorisation s’il apparaît après sa délivrance que
-les conditions de son octroi n’étaient pas remplies.
-Art. 12
-
-Retrait
-
-1 L’autorité de surveillance retire l’autorisation lorsque les conditions de son octroi
-
-ne sont plus remplies.
-2 Elle la retire également lorsque le titulaire, notamment:
-
-a.
-
-a violé gravement ou, malgré un avertissement, de manière répétée ses
-devoirs professionnels;
-
-b.
-
-a violé gravement ou, malgré un avertissement, de manière répétée la loi ou
-la présente ordonnance;
-
-c.
-
-n’a pas respecté les charges ou les conditions dont l’autorisation est assortie.
-
-3 L’autorisation peut être retirée entièrement ou en partie.
-
+Art. 11 et 1212
 Art. 13
 
 Expiration
 
 L’autorisation expire lorsque le titulaire cesse d’exercer l’activité autorisée. Il doit
 l’annoncer à l’autorité de surveillance.
+
+9
+10
+11
+12
+
+4
+
+Abrogé par le ch. I de l’O du 21 juin 2017, avec effet au 1er sept. 2017 (RO 2017 3651).
+Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017
+(RO 2017 3651).
+RS 946.512
+Abrogés par le ch. I de l’O du 21 juin 2017, avec effet au 1er sept. 2017 (RO 2017 3651).
+
+Procréation médicalement assistée. O
+
 Art. 14
+
+810.112.2
 
 Rapport d’activité
 
@@ -266,6 +320,14 @@ les centres de la médecine de la reproduction.
 
 met un formulaire à la disposition des autorités de surveillance. Ce formulaire peut
 également être utilisé pour établir le rapport d’activités selon l’al. 1.
+Art. 14a13
+
+Évaluation
+
+Sur demande de l’Office fédéral de la santé publique, l’autorité de surveillance
+transmet les données nécessaires à l’évaluation au sens de l’art. 14a, al. 2, let. c, de
+la loi, ainsi que les coordonnées des titulaires de l’autorisation visée à l’art. 8, al. 1,
+de la loi.
 
 Chapitre 2
 Section 1
@@ -273,28 +335,17 @@ Section 1
 Données relatives à l’ascendance
 Registre des donneurs de sperme
 
-Art. 154
+Art. 1514
 
 Autorité compétente
 
 1 L’Office fédéral de l’état civil (office) tient un registre contenant les données
 
 visées à l’art. 24 de la loi (registre des donneurs de sperme).
-4
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-
-Procréation médicalement assistée. O
-
-810.112.2
-
 2 L’office édicte un règlement sur l’institution et la tenue du registre, en particulier
 
 sur la structure et les processus ainsi que sur les autorisations d’accès.
-Art. 15a5
+Art. 15a15
 
 Tenue informatisée
 
@@ -305,7 +356,24 @@ Tenue informatisée
 données doit remplir les exigences suivantes:
 a.
 
+13
+14
+15
+
 l’existence et la qualité des données saisies sont garanties à long terme;
+
+Introduit par le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017
+(RO 2017 3651).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+
+5
+
+810.112.2
+
+Médecine et dignité humaine
 
 b.
 
@@ -316,7 +384,7 @@ c.
 
 le programme et le format des données sont documentés.
 
-Art. 15b6
+Art. 15b16
 
 Structure du registre des donneurs de sperme
 
@@ -337,7 +405,7 @@ c.
 le cas échéant, les autres données consignées sur demande du donneur de
 sperme (art. 17).
 
-Art. 167
+Art. 1617
 
 Transmission des données à l’office
 
@@ -350,34 +418,19 @@ l’office.
 transmission visée à l’al. 1.
 3 Le formulaire de consignation contient les données suivantes:
 
-a.
+16
+17
 
-5
 6
-7
+
+a.
 
 concernant le donneur:
 1. nom et prénom, date et lieu de naissance, domicile, lieu d’origine ou
 nationalité, profession et formation,
 2. date du don de sperme,
-Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-
-5
-
-810.112.2
-
-Médecine et dignité humaine
-
-3.
-4.
-
-résultats des examens médicaux,
-renseignements sur l’aspect physique: corpulence, taille, couleur des
+3. résultats des examens médicaux,
+4. renseignements sur l’aspect physique: corpulence, taille, couleur des
 cheveux, couleur des yeux, couleur de la peau, signes particuliers;
 
 b.
@@ -393,12 +446,21 @@ concernant l’enfant, si le médecin en a connaissance: nom et prénom, date et
 lieu de naissance, sexe, domicile; s’il n’a pas connaissance de la naissance:
 la date présumée de celle-ci;
 
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+
+Procréation médicalement assistée. O
+
 d.
+
+810.112.2
 
 le cas échéant concernant le médecin qui a conservé ou qui a cédé le sperme,
 s’il ne s’agit pas du médecin traitant: nom et adresse.
 
-Art. 16a8
+Art. 16a18
 
 Transmission sur papier
 
@@ -414,42 +476,20 @@ conformément à l’art. 25 de la loi.
 
 présente ordonnance doit être faite par lettre recommandée ou par un service de
 courrier privé.
-Art. 16b9
+Art. 16b19
 
 Transmission sous forme électronique
 
 1 L’office peut exiger des médecins qui désirent transmettre leurs données par voie
 
 électronique qu’ils s’enregistrent sur une plateforme de messagerie sécurisée reconnue au sens de l’art. 2 de l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière
-de poursuite pour dettes et de faillite10.
+de poursuite pour dettes et de faillite20.
 2 Les médecins utilisent le formulaire électronique mis à leur disposition par l’office
 
 sur son site internet, sur la plateforme de messagerie sécurisée ou par envoi postal.
 3 Le formulaire doit être muni d’une signature électronique qualifiée au sens de
 
-l’art. 2, let. e, de la loi du 18 mars 2016 sur la signature électronique11.12
-
-8
-9
-10
-11
-12
-
-6
-
-Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-RS 272.1
-RS 943.03
-Nouvelle teneur selon le ch. II 8 de l’annexe à l’O du 23 nov. 2016 sur la signature
-électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
-
-Procréation médicalement assistée. O
-
-810.112.2
-
+l’art. 2, let. e, de la loi du 18 mars 2016 sur la signature électronique21.22
 4 Une signature électronique qualifiée n’est pas requise lorsque l’identification de
 
 l’expéditeur et l’intégrité de la communication sont assurées de manière adéquate
@@ -465,6 +505,27 @@ cryptés au moyen de la clé publique de celui-ci.
 
 voir des courriers électroniques de l’office. L’acceptation peut être révoquée en tout
 temps.
+18
+19
+20
+21
+22
+
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+RS 272.1
+RS 943.03
+Nouvelle teneur selon le ch. II 8 de l’annexe à l’O du 23 nov. 2016 sur la signature
+électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+
+7
+
+810.112.2
+
+Médecine et dignité humaine
+
 9 Les principes relatifs à la constatation et à la réparation des irrégularités présentées
 
 par les formulaires transmis sur papier (art. 16a, al. 2) sont applicables par analogie.
@@ -480,7 +541,7 @@ Mise à jour des données
 
 Le couple concerné peut demander une mise à jour des données consignées dans le
 registre des donneurs de sperme. Il transmet les indications nécessaires.
-Art. 1913
+Art. 1923
 
 Sécurité des données
 
@@ -492,7 +553,7 @@ données.
 2 Il protège les données en particulier contre les risques d’incendie, d’inondation, de
 
 vol et de traitement non autorisé.
-Art. 19a14
+Art. 19a24
 
 Supports électroniques
 
@@ -502,27 +563,12 @@ les opérations de numérisation, le support papier est détruit.
 2 L’office peut confier ces opérations à une entreprise externe, qui s’engage à numé-
 
 riser l’intégralité des données et à garantir leur confidentialité et leur sécurité dans le
-
-13
-14
-
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-
-7
-
-810.112.2
-
-Médecine et dignité humaine
-
 cadre d’une convention écrite. L’art. 10a de la loi fédérale du 19 juin 1992 sur la
-protection des données15 est applicable par analogie.
+protection des données25 est applicable par analogie.
 3 L’office certifie sur demande que les documents numérisés sont conformes aux
 
 originaux figurant sur un support papier.
-Art. 2016
+Art. 2026
 
 Archivage et destruction des données
 
@@ -534,6 +580,23 @@ registre des donneurs de sperme et les données visées à l’art. 15b, al. 2, 
 données que les Archives fédérales jugent sans valeur archivistique sont
 détruites.
 
+23
+24
+25
+26
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+RS 235.1
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+
+Procréation médicalement assistée. O
+
 Section 2
 
 Procédure en cas de demande d’information
@@ -541,6 +604,8 @@ Procédure en cas de demande d’information
 Art. 21
 
 Demande d’information
+
+810.112.2
 
 1 L’enfant qui veut obtenir des informations sur le donneur de sperme doit faire sa
 
@@ -566,21 +631,7 @@ gnements utiles sont tenues de prêter assistance à l’office s’il le demand
 3 L’office informe le donneur que son identité va être communiquée à l’enfant. Il lui
 
 impartit un délai raisonnable pour dire s’il accepte d’avoir des contacts avec ce dernier.
-
-15
-16
-
-8
-
-RS 235.1
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-
-Procréation médicalement assistée. O
-
 Art. 23
-
-810.112.2
 
 Information de l’enfant sur l’identité du donneur
 
@@ -611,6 +662,12 @@ Protection des données
 
 garantir que tout contact avec le donneur de sperme ou l’enfant ait lieu dans une
 totale discrétion.
+9
+
+810.112.2
+
+Médecine et dignité humaine
+
 2 Ils doivent s’assurer à chaque fois de l’identité du donneur de sperme.
 
 Art. 26
@@ -619,7 +676,7 @@ Emoluments
 
 Les émoluments et les débours perçus pour la communication des informations sont
 réglés par l’ordonnance du 27 octobre 1999 sur les émoluments en matière d’état
-civil17.
+civil27.
 
 Chapitre 3
 
@@ -629,51 +686,74 @@ Art. 27
 
 Modification du droit en vigueur
 
-…18
-Art. 28
+…28
+Art. 2829
 
-Dispositions transitoires
+Dispositions transitoires concernant la modification du 21 juin 2017
 
-1 La personne qui exerce déjà l’une des activités prévues par l’art. 8, al. 1, de la loi
+1 Les titulaires de l’autorisation visée à l’art. 8, al. 1, let. a, de la loi qui pratiquent
 
-doit demander une autorisation au plus tard le 31 mars 2001; elle peut continuer
-d’exercer son activité jusqu’à ce que l’autorité de surveillance ait pris sa décision.
-2 Le médecin doit obtenir le titre postgrade visé à l’art. 2, al. 1, de la présente ordon-
+déjà la procréation médicalement assistée au moment de l’entrée en vigueur de la
+modification du 21 juin 2017 et qui entendent continuer à le faire doivent, dans un
+délai de trois ans, soumettre une demande à l’autorité de surveillance et prouver que
+les conditions prévues à l’art. 4, al. 1, sont remplies. Ils peuvent poursuivre leur
+activité jusqu’à ce que l’autorité de surveillance rende la décision ayant force de loi.
+2 Les titulaires de l’autorisation visée à l’art. 8, al. 1, let. a, de la loi qui, au moment
 
-nance avant le 1er juillet 2001.
-
-17
-18
-
-RS 172.042.110
-Les mod. peuvent être consultées au RO 2000 3068.
-
-9
-
-810.112.2
+de l’entrée en vigueur de la modification du 21 juin 2017, pratiquent déjà la procréation médicalement assistée avec des analyses du patrimoine héréditaire de gamètes
+et qui entendent continuer à le faire doivent, dans un délai de trois ans, soumettre
+une demande à l’autorité de surveillance et prouver que les conditions prévues à
+l’art. 9, al. 3, de la loi, ainsi qu’aux art. 4, al. 1, et 6, al. 2, sont remplies. Ils peuvent
+poursuivre leur activité jusqu’à ce que l’autorité de surveillance rende la décision
+ayant force de loi.
 Art. 29
-
-Médecine et dignité humaine
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
+27
+28
+29
+
 10
+
+RS 172.042.110
+Les mod. peuvent être consultées au RO 2000 3068.
+Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017
+(RO 2017 3651).
 
 Procréation médicalement assistée. O
 
 810.112.2
-Annexe19
+Annexe 130
 
-19
+30
 
-Abrogée par le ch. II de l’O du 31 oct. 2012, avec effet au 1er janv. 2013 (RO 2012 6097).
+Anciennement annexe. Abrogée par le ch. II de l’O du 31 oct. 2012, avec effet au
+1er janv. 2013 (RO 2012 6097).
 
 11
 
 810.112.2
 
+Médecine et dignité humaine
+
+Annexe 231
+(art. 4, al. 1, let. c)
+
+Système de gestion de la qualité
+Norme européenne ISO/IEC 17025:2005 (Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais) ou ISO 15189:2012 (Laboratoires
+de biologie médicale – Exigences concernant la qualité et la compétence)32.
+
+31
+32
+
 12
 
-Médecine et dignité humaine
+Introduite par le ch. II de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017
+(RO 2017 3651).
+Ces normes peuvent être consultées auprès de l’Office fédéral de la santé publique,
+Schwarzenburgstrasse 157, 3003 Berne, ou être commandées auprès du Centre suisse
+d’information sur les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour,
+www.snv.ch.
