@@ -4,8 +4,8 @@ sr: "810.112.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Fortpflanzungsmedizinverordnung vom 4. Dezember 2000 (FMedV)"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20170101-en-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20170901/en/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20170901-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ provided for information purposes only and has no legal force.
 
 Reproductive Medicine Ordinance
 (RMO)
-of 4 December 2000 (Status as of 1 January 2017)
+of 4 December 2000 (Status as of 1 September 2017)
 
 The Swiss Federal Council,
 based on Articles 14 and 25 paragraph 3 of the Reproductive Medicine Act of
@@ -28,38 +28,38 @@ Section 1
 Licensing
 Subject Matter
 
-Art. 1
+Art. 12
 A licence as specified in Article 8 paragraph 1 of the Act is required by any person
-who, independently or as a team leader:
+who, as holder of a cantonal professional practising licence, independently or as a
+team leader:
 a.
 
 uses assisted reproductive techniques;
 
 b.
 
-receives reproductive cells or impregnated ova for preservation or arranges
-the supply of donated sperm cells without personally using assisted reproductive techniques.
+receives reproductive cells, impregnated ova or embryos in vitro for preservation or arranges the supply of donated sperm cells without personally using assisted reproductive techniques.
 
 Section 2
 
 Licence Requirements
 
-Art. 2
+Art. 23
 
 Evidence of qualifications for the use of assisted
 reproductive techniques
 
-1 Any person who uses assisted reproductive techniques requires the Swiss obstetrics
-
-and gynaecology specialist title with the gynaecological endocrinology and reproductive medicine specialty or an equivalent recognised foreign specialist title. The
-cantonal licence to practise independently is also required.
-2 If the activity to be carried out by the applicant is confined to insemination with
-
-sperm cells from a third party, the Swiss obstetrics and gynaecology specialist title
+1 Any person who uses assisted reproductive techniques requires:
 
 AS 2000 3068
 1
 SR 810.11
+2
+Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017
+(AS 2017 3651).
+3
+Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017
+(AS 2017 3651).
 
 1
 
@@ -67,37 +67,95 @@ SR 810.11
 
 Medicine and Human Dignity
 
-or an equivalent recognised foreign specialist title, in addition to the cantonal licence
-to practise independently, is sufficient.
-3 Until the commencement of the revised Federal Act of 19 December 18772 on the
+a.
 
-Free Movement of Medical Personnel in the Swiss Confederation, the relevant
-specialist titles of the Swiss Medical Association apply instead of the Swiss specialist titles specified in paragraphs 1 and 2.
-Art. 3
+the Swiss obstetrics and gynaecology specialist title with the gynaecological endocrinology and reproductive medicine specialty or an equivalent
+recognised foreign specialist title; and
+
+b.
+
+the cantonal licence to practise as an independent professional.
+
+2 Any person who limits the activity to insemination with sperm cells from a third
+
+party requires:
+a.
+
+the Swiss obstetrics and gynaecology specialist title or an equivalent recognised foreign specialist title; and
+
+b.
+
+the cantonal licence to practise as an independent professional.
+
+Art. 34
 
 Evidence of qualifications to preserve and supply
 reproductive material
 
-1 Any person who receives reproductive cells or impregnated ova for preservation or
+Any person who receives reproductive cells, impregnated ova or embryos in vitro
+for preservation or arranges the supply of donated sperm cells without personally
+using assisted reproductive techniques requires:
+a.
 
-arranges the supply of donated sperm cells without personally using assisted reproductive techniques requires a Swiss or a recognised foreign medical specialist title.
-The cantonal licence to practise independently is also required.
-2 Until the commencement of the revised Federal Act of 19 December 18773 on the
+a Swiss or a recognised foreign medical specialist title; and
 
-Free Movement of Medical Personnel in the Swiss Confederation, the Swiss federal
-degree in medicine or an equivalent university qualification is sufficient for the
-professional practice specified in paragraph 1.
-Art. 4
+b.
 
-Laboratory
+the cantonal licence to practise as an independent professional.
 
-1 The laboratory must be managed by a physician or a director with an appropriate
+Art. 45
 
-university education in veterinary medicine, dentistry, pharmacy, chemistry, physics,
-biochemistry, biology or microbiology.
-2 The Federal Department of Home Affairs may specify the content of the postgrad-
+Reproductive medicine laboratory
 
-uate training of which the director has to provide evidence.
+1 Any person who uses reproductive techniques requires a reproductive medicine
+
+laboratory that meets the following requirements:
+
+4
+5
+6
+7
+
+2
+
+a.
+
+It is managed by a person who:
+1. has completed a university course of studies in accordance with the
+Medical Professions Act of 23 June 20066 or a masters in the field of
+biology or chemistry from a tier-one university accredited under the
+Higher Education Act of 30 September 20117 or a state-recognised or
+accredited foreign tier-one university;
+2. has received postgraduate training that the supervisory authority regards
+as suitable; and
+3. is familiar with the current state of the art as a result of receiving suitable continuing professional training.
+
+b.
+
+The staff have the required professional skills and qualifications.
+
+c.
+
+The laboratory operates a quality management system that is commensurate
+with the procedures offered and which is based on the standards specified in
+Annex 2.
+
+Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017
+(AS 2017 3651).
+Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017
+(AS 2017 3651).
+SR 811.11
+SR 414.20
+
+Reproductive Medicine Ordinance
+
+810.112.2
+
+2 The Federal Department of Home Affairs may update Annex 2 in line with interna-
+
+tional or technical developments. In consultation with the Federal Department of
+Economic Affairs, Education and Research, it shall make updates that may have the
+effect of being technical barriers to trade.
 Art. 5
 
 Use of donated sperm cells
@@ -116,12 +174,6 @@ how health risks for the recipient are to be avoided.
 
 2 Any person wishing to supply donated sperm cells must indicate:
 
-2
-
-3
-
-2
-
 a.
 
 what charge will be made to defray expenses;
@@ -130,27 +182,21 @@ b.
 
 how it will be ensured that data is duly recorded in accordance with Article 24 of the Act and Article 17 of this Ordinance.
 
-[BS 4 291; AS 2000 189 No III 1, 2002 701 No I 3, 2006 2197 Annex No 88.
-AS 2007 4031 Art. 61]. See now: the Federal Act of 23 June 2006 on Medical Professions
-(SR 811.11).
-[BS 4 291; AS 2000 189 No III 1, 2002 701 No I 3, 2006 2197 Annex No 88.
-AS 2007 4031 Art. 61]. See now: the Federal Act of 23 June 2006 on Medical Professions
-(SR 811.11)
-
-Reproductive Medicine Ordinance
-
-810.112.2
-
 3 Any changes are to be notified to the supervisory authority.
 
-Art. 6
+Art. 68
 
 Counselling and care
 
-Together with the application for a licence to use assisted reproductive techniques,
+1 Together with the application for a licence to use assisted reproductive techniques,
+
 plans must submitted for the provision of social psychological counselling and
-support, as specified in Article 9 paragraph 2 letter c of the Act, and for genetic
-counselling, as specified in Article 9 paragraph 3 of the Act.
+support, as specified in Article 9 paragraph 2 letter c of the Act.
+2 Where it is planned to use reproductive techniques with an analysis of the genetic
+material of reproductive cells or embryos in vitro or with the selection of donor
+sperm cells to prevent the transmission of a serious illness, a proposal with regard to
+genetic counselling in accordance with Article 6a of the Act must be submitted.
+
 Art. 7
 
 Information on scientific staff
@@ -161,6 +207,17 @@ the application for a licence.
 2 Any changes are to be notified. The supervisory authority may provide for excep-
 
 tions in the licence.
+
+8
+
+Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017
+(AS 2017 3651).
+
+3
+
+810.112.2
+
+Medicine and Human Dignity
 
 Section 3
 
@@ -184,64 +241,55 @@ Licensing
 
 techniques.
 2 The licence may be granted for a limited term and subject to conditions.
-3 Provided that the licensing authority does not limit the term of the licence and
+3 …9
 
-cantonal legislation does not set a lower age limit for independent practice, the
-licence shall be valid until the applicant reaches the age of 70. If the requirements
-for the granting of a licence are still met, the licence will be renewed on request for a
-limited term.
-Art. 10
+Art. 1010
 
 Supervision
 
-1 Within a year of the granting of a licence, the supervisory authority shall arrange
+1 Within a year of granting a licence, the supervisory authority shall arrange for an
 
-for an unannounced inspection to be carried out by an expert. Thereafter, unannounced inspections shall be carried out as often as necessary, but at least once
-every two years.
+inspection to be carried out by an expert. Thereafter, an inspection shall be carried
+out as often as necessary, but at least once every three years.
 2 The supervisory authority may consult an independent expert.
 3 Persons charged with carrying out an inspection shall be granted access at all times
 
 to the premises and facilities used to perform the activities concerned.
-3
+3 If the laboratory is accredited under the Accreditation and Designation Ordinance
 
-810.112.2
-Art. 11
+of 17 June 199611, the supervisory authority may dispense with all or part of the
+review of the quality management system.
+4 The Swiss Accreditation Service shall notify the supervisory authority within an
 
-Medicine and Human Dignity
-
-Revocation
-
-The licensing authority shall revoke the licence if it turns out that the requirements
-for the granting thereof have not in fact been met.
-Art. 12
-
-Withdrawal
-
-1 The licensing authority shall withdraw the licence if the requirements for the
-
-granting thereof are no longer met.
-2 In particular, the following shall constitute grounds for withdrawal:
-
-a.
-
-serious or, despite a warning, repeated breach of professional duties;
-
-b.
-
-serious or, despite a warning, repeated contraventions of the Act or this Ordinance;
-
-c.
-
-failure to comply with conditions stipulated in connection with the licence.
-
-3 The licence may be wholly or partly withdrawn.
-
+appropriate period of accreditations that have been granted or renewed as well as of
+any that have been suspended or revoked.
+Art. 11 and 1212
 Art. 13
 
 Expiry
 
 The licence shall expire when the licensed activities are discontinued. Discontinuation of activities is to be notified to the supervisory authority.
+
+9
+10
+11
+12
+
+4
+
+Repealed by No I of the O of 21 June 2017, with effect from 1 Sept. 2017
+(AS 2017 3651).
+Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017
+(AS 2017 3651).
+SR 946.512
+Repealed by No I of the O of 21 June 2017, with effect from 1 Sept. 2017
+(AS 2017 3651).
+
+Reproductive Medicine Ordinance
+
 Art. 14
+
+810.112.2
 
 Reporting
 
@@ -256,22 +304,24 @@ tical Office by no later than 1 July of the year in question for evaluation and 
 
 for standardised data collection. This may also be used for the annual report on
 activities referred to in paragraph 1.
+Art. 14a13
 
-4
+Evaluation
 
-Reproductive Medicine Ordinance
+The supervisory authority shall on request send the Federal Office of Public Health
+the data required for the evaluation in accordance with Article 14a paragraph 2 letter
+c of the Act together with the contact details for licence holders in accordance with
+Article 8 paragraph 1 of the Act.
 
 Chapter 2
 Section 1
 
 Data on Biological Origins
-Donor Data Register4
+Donor Data Register14
 
-Art. 155
+Art. 1515
 
 Competent authority
-
-810.112.2
 
 1 The Federal Civil Status Office (Federal Office) shall keep a register for storing the
 
@@ -280,7 +330,7 @@ sperm donor data specified in Article 24 of the Act (donor data register).
 
 and management of the donor data register, and defining in particular the structure,
 procedures and access rights.
-Art. 15a6
+Art. 15a16
 
 Online management
 
@@ -289,6 +339,26 @@ Online management
 3 The electronic system for the management of the register and for storing the data
 
 must meet the following requirements:
+13
+14
+15
+16
+
+Inserted by No I of the O of 21 June 2017, in force since 1 Sept. 2017
+(AS 2017 3651).
+Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
+(AS 2012 6097).
+Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
+(AS 2012 6097).
+Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
+(AS 2012 6097).
+
+5
+
+810.112.2
+
+Medicine and Human Dignity
+
 a.
 
 the long-term existence and quality of the data are guaranteed.
@@ -302,7 +372,7 @@ c.
 
 the programming and the file format for the data are documented.
 
-Art. 15b7
+Art. 15b17
 
 Structure of the donor data register
 
@@ -322,40 +392,22 @@ c.
 
 other donor data stored at the request of the sperm donor (Art. 17).
 
-Art. 168
+Art. 1618
 
 Transmission of the data to the Federal Office
 
 1 The data are transmitted by the attending doctor to the Federal Office in accord-
 
 ance with Articles 24 and 25 of the Act at the same time as the report of the sperm
-4
-5
-6
-7
-8
-
-Amended by No I of the Ordinance of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-Amended by No I of the Ordinance of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-Inserted by No I of the Ordinance of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-Inserted by No I of the Ordinance of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-Amended by No I of the Ordinance of 31 Oct. 2012, in force since 1 Jan. 2012
-(AS 2012 6097).
-
-5
-
-810.112.2
-
-Medicine and Human Dignity
-
 donor data; the form may be transmitted on paper (Art. 16a) or electronically (Art.
 16b); the Federal Office issues the form.
 2 The other data may be transmitted at a time later than that specified in paragraph 1.
 3 The registration form for sperm donor data contains the following data:
+
+17
+18
+
+6
 
 a.
 
@@ -380,12 +432,21 @@ relating to the child, if known by the attending doctor: name and first name,
 date of birth and place of birth, sex, place of residence; if details of the birth
 are not known: the probable date of birth;
 
+Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
+(AS 2012 6097).
+Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2012
+(AS 2012 6097).
+
+Reproductive Medicine Ordinance
+
 d.
+
+810.112.2
 
 relating to the doctor who stored or arranged the sperm donation, where this
 doctor is not the attending doctor: name and address.
 
-Art. 16a9
+Art. 16a19
 
 Transmission in paper form
 
@@ -400,37 +461,21 @@ defects are not rectified.
 3 Data may be transmitted in accordance with Article 24 of the Act and Article 17 of
 
 this Ordinance by registered post or by private courier.
-Art. 16b10
+Art. 16b20
 
 Transmission in electronic form
 
 1 The Federal Office may request doctors who wish to transmit the data electronical-
 
 ly that they register with a recognised platform for the secure service in accordance
-with Article 2 the Ordinance of 18 June 201011 on Electronic Service in Civil and
+with Article 2 the Ordinance of 18 June 201021 on Electronic Service in Civil and
 Criminal Proceedings and Debt Enforcement and Bankruptcy Procedures.
-9
-10
-11
-
-6
-
-Inserted by No I of the Ordinance of 31 Oct. 2012, in force since 1 Jan. 2012
-(AS 2012 6097).
-Inserted by No I of the Ordinance of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-SR 272.1
-
-Reproductive Medicine Ordinance
-
-810.112.2
-
 2 The doctors shall use the electronic form provided by the Federal Office on its
 
 website, on the secure service platform or by post.
 3 The form must bear a qualified electronic signature in accordance with Article 2 of
 
-the Federal Act of 18 March 201612 on Electronic Signatures.13
+the Federal Act of 18 March 201622 on Electronic Signatures.23
 4 A certified electronic signature is not required if identification of the sender and
 
 the integrity of the transmission is guaranteed in some other suitable way.
@@ -449,19 +494,39 @@ al Office serving documents electronically. Consent may be revoked at any time.
 9 The principles relating to the detection and rectification of defects in forms trans-
 
 mitted on paper (Art. 16a para. 2) apply mutatis mutandis.
+19
+20
+21
+22
+23
+
+Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2012
+(AS 2012 6097).
+Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
+(AS 2012 6097).
+SR 272.1
+SR 943.03
+Amended by Annex No II 8 of the O of 23 Nov. 2016 on Electronic Signatures, in force
+since 1 Jan. 2017 (AS 2016 4667).
+
+7
+
+810.112.2
 Art. 17
+
+Medicine and Human Dignity
 
 Storage of additional donor data
 
 At the request of the sperm donor, additional donor data, in particular photographs
 of the donor, shall be stored as well as the data specified in Article 24 of the Act.
-Art. 1814
+Art. 1824
 
 Updating of stored data
 
 At the request of the treated couple, the data held in the donor data register shall be
 updated. The couple shall provide the information required for this purpose.
-Art. 1915
+Art. 1925
 
 Security of stored data
 
@@ -472,26 +537,7 @@ the principles of data protection legislation.
 2 In particular, it shall ensure protection against fire, water, theft and unauthorised
 
 processing of the data.
-
-12
-13
-14
-15
-
-SR 943.03
-Amended by Annex No II 8 of the Ordinance of 23 Nov. 2016 on Electronic Signatures,
-in force since 1 Jan. 2017 (AS 2016 4667).
-Amended by No I of the Ordinance of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-Amended by No I of the Ordinance of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-
-7
-
-810.112.2
-Art. 19a16
-
-Medicine and Human Dignity
+Art. 19a26
 
 Electronic data carriers
 
@@ -502,13 +548,13 @@ form. Following digitalisation, the paper copies shall be destroyed.
 
 takes in terms of a written agreement to record all the data electronically, treat it as
 confidential and guarantee its security. Article 10a of the Federal Act of 19 June
-199217 on Data Protection applies mutatis mutandis.
+199227 on Data Protection applies mutatis mutandis.
 3 The Federal Office shall confirm on request that the digitalised documents corre-
 
 spond to their originals in paper form
-Art. 2018
+Art. 2028
 
-Archiving und destruction of the data
+Archiving and destruction of the data
 
 1 On expiry of the retention period of 80 years (Art. 26 of the Act), the data in the
 
@@ -518,6 +564,26 @@ Federal Archives for archiving.
 
 destroyed.
 
+24
+25
+26
+27
+28
+
+8
+
+Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
+(AS 2012 6097).
+Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
+(AS 2012 6097).
+Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
+(AS 2012 6097).
+SR 235.1
+Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2012
+(AS 2012 6097).
+
+Reproductive Medicine Ordinance
+
 Section 2
 
 Procedure for Disclosure of Information
@@ -525,6 +591,8 @@ Procedure for Disclosure of Information
 Art. 21
 
 Request for information
+
+810.112.2
 
 1 The child must submit to the Federal Office a written request for information in
 
@@ -548,23 +616,6 @@ shall as far as possible avoid indicating the purpose of the inquiry.
 2 Federal, cantonal and communal authorities that can provide the relevant infor-
 
 mation are obliged to assist the Federal Office at its request.
-
-16
-17
-18
-
-8
-
-Inserted by No I of the Ordinance of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-SR 235.1
-Amended by No I of the Ordinance of 31 Oct. 2012, in force since 1 Jan. 2012
-(AS 2012 6097).
-
-Reproductive Medicine Ordinance
-
-810.112.2
-
 3 The Federal Office shall inform the sperm donor of the fact that his personal data
 
 are to be disclosed to the child. It shall grant him an appropriate period to express his
@@ -588,11 +639,22 @@ Rejection of a request
 1 If the donor data register does not contain any data relating to the child or if the
 
 requirements specified in Article 27 paragraph 1 or 2 of the Act are not fulfilled, the
-Federal Office shall immediately notify the child accordingly.19
+Federal Office shall immediately notify the child accordingly.29
 2 The Federal Office shall inform the child of his or her right to request a decision
 
 against which an appeal may be filed.
+
+29
+
+Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
+(AS 2012 6097).
+
+9
+
+810.112.2
 Art. 25
+
+Medicine and Human Dignity
 
 Data protection
 
@@ -606,7 +668,7 @@ Art. 26
 
 Charges
 
-The charges and expenses in the disclosure procedure shall be based on the Ordinance of 27 October 199920 on Civil Status Fees.
+The charges and expenses in the disclosure procedure shall be based on the Ordinance of 27 October 199930 on Civil Status Fees.
 
 Chapter 3
 
@@ -616,55 +678,72 @@ Art. 27
 
 Amendment of existing legislation
 
-…21
+…31
+Art. 2832
 
-19
-20
-21
+Transitional provisions to the Amendment of 21 June 2017
 
-Amended by No I of the Ordinance of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-SR 172.042.110
-The amendments may be consulted under AS 2000 3068.
+1 Licence holders under Article 8 paragraph 1 letter a of the Act who are already
 
-9
+using reproductive techniques when the Amendment of 21 June 2017 comes into
+force and who wish to continue with such activities must submit an application to
+the supervisory authority within three years containing proof that they meet the
+requirements under Article 4 paragraph 1 hereof. They may continue their activities
+until the decision of the supervisory authority takes full effect.
+2 Licence holders under Article 8 paragraph 1 letter a of the Act who are already
 
-810.112.2
-Art. 28
-
-Medicine and Human Dignity
-
-Transitional provisions
-
-1 Any person already carrying out activities specified in Article 8 paragraph 1 of the
-
-Act must submit an application for a licence by 31 March 2001 and may continue to
-practise until a decision is issued by the supervisory authority.
-2 The applicant must provide evidence of the specialist title specified in Article 2
-
-paragraph 1 of this Ordinance by 1 July 2001.
+using reproductive techniques with analyses of genetic material from reproductive
+cells when the Amendment of 21 June 2017 comes into force and who wish to
+continue with such activities must submit an application to the supervisory authority
+within three years containing proof that they meet the requirements under Article 9
+paragraph 3 of the Act and Articles 4 paragraph 1 and 6 paragraph 2 hereof. They
+may continue their activities until the decision of the supervisory authority takes full
+effect.
 Art. 29
 
 Commencement
 
 This Ordinance comes into force on 1 January 2001.
 
+30
+31
+32
+
 10
+
+SR 172.042.110
+The amendments may be consulted under AS 2000 3068.
+Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017
+(AS 2017 3651).
 
 Reproductive Medicine Ordinance
 
 810.112.2
-Annex22
+Annex 133
 
-22
+33
 
-Repealed by No II of the Ordinance of 31 Oct. 2012, with effect from 1 Jan. 2013
-(AS 2012 6097).
+Originally: Annex. Repealed by No II of the O of 31 Oct. 2012, with effect from
+1 Jan. 2013 (AS 2012 6097).
 
 11
 
 810.112.2
 
+Medicine and Human Dignity
+
+Annex 234
+(Art. 4 para. 1 let. c)
+
+Quality management system
+European Standard ISO/IEC 17025:2005 (General Requirements for the Competence of Testing and Calibration Laboratories) or ISO 15189:2012 (Medical Laboratories – Requirements for Quality and Competence)35.
+
+34
+35
+
 12
 
-Medicine and Human Dignity
+Inserted by No II of the O of 21 June 2017, in force since 1 Sept. 2017
+(AS 2017 3651).
+The standards may be inspected at the Federal Office of Public Health, Schwarzenburgstrasse 157, 3003 Bern, or obtained from the Swiss Information Centre for Technical
+Rules (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
