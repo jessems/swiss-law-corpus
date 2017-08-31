@@ -4,8 +4,8 @@ sr: "312.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO)"
 lang: "rm"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20170101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20170101-rm-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20170901/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20170901-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -2588,7 +2588,7 @@ Noziun e premissas
 
 1 Sco accusadra privata vala la persuna donnegiada che declera explicitamain ch’ella
 
-sa participeschia a la procedura penala sco accusadra penala u privata.
+sa participeschia a la procedura penala sco accusadra penala u civila.
 2 Il plant penal ha il medem status giuridic sco questa decleranza.
 
 36

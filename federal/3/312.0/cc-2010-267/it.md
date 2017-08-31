@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura penale, CPP)"
 short: "CPP"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20170101-it-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20170901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Codice di diritto processuale penale svizzero
 312.0
 
 (Codice di procedura penale, CPP)
-del 5 ottobre 2007 (Stato 1° gennaio 2017)
+del 5 ottobre 2007 (Stato 1° settembre 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 123 capoverso 1 della Costituzione federale1;
@@ -2826,7 +2826,7 @@ del tribunale di primo grado;
 b.
 
 al Tribunale penale federale, contro la decisione della giurisdizione di
-relamo o del tribunale d’appello cantonale.
+reclamo o del tribunale d’appello cantonale.
 
 4 Non appena le sue condizioni economiche glielo permettano, l’imputato condan-
 
@@ -6401,10 +6401,7 @@ que giorni dal momento in cui è stata disposta l’inchiesta mascherata. Può a
 l’approvazione a titolo provvisorio o vincolarla a oneri come pure esigere un complemento degli atti o ulteriori chiarimenti.
 4 L’approvazione menziona espressamente se è consentito:
 
-a.
-
-allestire o alterare documenti per costituire o conservare un’identità fittizia;
-
+a.113 allestire o alterare documenti per costituire o conservare un’identità fittizia;
 b.
 
 garantire l’anonimato;
@@ -6417,12 +6414,12 @@ impiegare persone prive di formazione professionale in materia di polizia.
 
 in volta per un periodo di sei mesi al massimo. Se è necessaria una proroga, il pubblico ministero presenta una domanda motivata prima della scadenza della durata
 autorizzata.
-6 Se l’approvazione viene negata o non è stata chiesta, il pubblico ministero pone
 
-fine senza indugio all’intervento. Tutte le registrazioni devono essere immediata112
+112
 
 Nuovo testo giusta il n. I della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine
 in incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
+113 Concerne soltanto il testo francese (RU 2017 4095).
 
 89
 
@@ -6430,7 +6427,9 @@ in incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
 
 Procedura penale
 
-mente distrutte. Le informazioni ottenute mediante l’inchiesta mascherata non possono essere utilizzate.
+6 Se l’approvazione viene negata o non è stata chiesta, il pubblico ministero pone
+
+fine senza indugio all’intervento. Tutte le registrazioni devono essere immediatamente distrutte. Le informazioni ottenute mediante l’inchiesta mascherata non possono essere utilizzate.
 Art. 290
 
 Istruzioni prima dell’intervento
@@ -6503,7 +6502,7 @@ Intervento in occasione del perseguimento di reati contro la legge
 sugli stupefacenti
 
 L’agente infiltrato che agisce nell’ambito di un’inchiesta mascherata approvata non
-è punibile secondo gli articoli 19 e 20–22 della legge del 3 ottobre 1951113 sugli stupefacenti.
+è punibile secondo gli articoli 19 e 20–22 della legge del 3 ottobre 1951114 sugli stupefacenti.
 Art. 295
 
 Importi necessari alla conclusione di una transazione fittizia
@@ -6562,7 +6561,7 @@ Comunicazione
 1 Al più tardi alla chiusura della procedura preliminare il pubblico ministero comu-
 
 nica all’imputato che nei suoi confronti è stata svolta un’inchiesta mascherata.
-113
+114
 
 RS 812.121
 
@@ -6588,7 +6587,7 @@ b.
 interporre reclamo conformemente agli articoli 393–397. Il termine di reclamo
 decorre dalla ricezione della comunicazione.
 
-Sezione 5a:114 Indagine in incognito
+Sezione 5a:115 Indagine in incognito
 Art. 298a
 
 Definizione
@@ -6632,7 +6631,7 @@ piego di persone secondo l’articolo 287 capoverso 1 lettera b è escluso.
 
 contatto si applicano per analogia gli articoli 291–294.
 
-114
+115
 
 92
 
@@ -6770,18 +6769,18 @@ penale delle contravvenzioni, per scritto oppure oralmente a verbale.
 2 Anche la rinuncia alla querela e il suo ritiro richiedono la forma scritta o la forma
 
 orale a verbale.
-Art. 305115
+Art. 305116
 
-Informazione della vittima e annuncio dei casi116
+Informazione della vittima e annuncio dei casi117
 
 1 Durante il primo interrogatorio la polizia e il pubblico ministero informano com-
 
 piutamente la vittima in merito ai suoi diritti e obblighi nel procedimento penale.
 2 Nella stessa occasione la polizia e il pubblico ministero informano inoltre la vit-
 
-tima in merito a:117
+tima in merito a:118
 
-115
+116
 
 a.
 
@@ -6793,9 +6792,9 @@ la possibilità di chiedere diverse prestazioni dell’aiuto alle vittime;
 
 Nuovo testo giusta il n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
 autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-116 Nuovo testo giusta il n. I 3 della LF del 26 set. 2014 sul diritto d’informazione delle
-vittime di reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
 117 Nuovo testo giusta il n. I 3 della LF del 26 set. 2014 sul diritto d’informazione delle
+vittime di reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
+118 Nuovo testo giusta il n. I 3 della LF del 26 set. 2014 sul diritto d’informazione delle
 vittime di reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
 
 94
@@ -6809,7 +6808,7 @@ c.
 il termine per la presentazione di una domanda d’indennizzo e di riparazione
 morale;
 
-d.118 il diritto di cui all’articolo 92a CP di chiedere di essere informata sulle decisioni e i fatti relativi all’esecuzione di una pena o di una misura a carico del
+d.119 il diritto di cui all’articolo 92a CP di chiedere di essere informata sulle decisioni e i fatti relativi all’esecuzione di una pena o di una misura a carico del
 condannato.
 3 La polizia e il pubblico ministero trasmettono a un consultorio il nome e l’indirizzo
 
@@ -6862,7 +6861,7 @@ atti nonché agli oggetti e ai valori patrimoniali messi al sicuro.
 4 La polizia può prescindere dalla stesura di un rapporto se:
 
 a.
-118
+119
 
 non vi è manifestamente alcun motivo che il pubblico ministero intraprenda
 altri passi procedurali; e
@@ -7044,7 +7043,7 @@ stero può convocare il querelante e l’imputato a un’udienza di conciliazion
 mancata comparizione del querelante vale quale ritiro della querela.
 2 Se entra in considerazione un’impunità a seguito di riparazione secondo l’arti-
 
-colo 53 CP119, il pubblico ministero convoca il danneggiato e l’imputato a
+colo 53 CP120, il pubblico ministero convoca il danneggiato e l’imputato a
 un’udienza allo scopo di ottenere la riparazione.
 3 L’avvenuta conciliazione è messa a verbale e l’accordo è firmato dagli interessati.
 
@@ -7071,7 +7070,7 @@ d’accusa o notifica per scritto alle parti con domicilio noto l’imminente ch
 dell’istruzione, comunicando loro se intende promuovere l’accusa o abbandonare il
 procedimento. Nel contempo, impartisce alle parti un termine per presentare istanze
 probatorie.
-119
+120
 
 98
 
@@ -7731,7 +7730,7 @@ accusatore privato;
 c.
 
 terzi colpiti dalla confisca di oggetti pericolosi o valori patrimoniali (art. 69–
-73 CP120);
+73 CP121);
 
 d.
 
@@ -7754,7 +7753,7 @@ Deliberazione della sentenza
 1 Chiuso il contraddittorio, il giudice delibera in camera di consiglio.
 2 Il cancelliere partecipa alla deliberazione con voto consultivo.
 
-120
+121
 
 RS 311.0
 
@@ -7831,7 +7830,7 @@ Codice di procedura penale
 
 2 Ciascuna delle pene di cui al capoverso 1 può essere cumulata con una misura di
 
-cui agli articoli 66 e 67e–73 CP121.122
+cui agli articoli 66 e 67e–73 CP122.123
 3 Le pene di cui al capoverso 1 lettere b–d possono essere cumulate sempre che non
 
 risulti una pena detentiva complessiva superiore a sei mesi. Il cumulo con la multa è
@@ -7914,8 +7913,8 @@ il pubblico ministero superiore o generale della Confederazione e del Cantone ne
 
 2 Ad eccezione di quella dell’imputato, l’opposizione va motivata.
 
-121
 122
+123
 
 RS 311.0
 Nuovo testo giusta il n. 5 dell’all. alla LF del 20 mar. 2015 (Attuazione dell’art. 121
@@ -8306,7 +8305,7 @@ Art. 372
 
 Presupposti e competenza
 
-1 Se la prestazione di una cauzione preventiva secondo l’articolo 66 CP123 non può
+1 Se la prestazione di una cauzione preventiva secondo l’articolo 66 CP124 non può
 
 essere ordinata nell’ambito del procedimento penale contro l’imputato, è avviata una
 procedura indipendente.
@@ -8323,14 +8322,14 @@ Procedura
 1 Il pubblico ministero interroga le persone coinvolte e trasmette in seguito gli atti al
 
 giudice dei provvedimenti coercitivi. Questi ordina le misure di cui all’articolo 66
-CP124. Se è disposta la carcerazione l’interessato può interporre reclamo presso la
+CP125. Se è disposta la carcerazione l’interessato può interporre reclamo presso la
 giurisdizione di reclamo.
 2 Il minacciato dispone degli stessi diritti dell’accusatore privato. In casi motivati,
 
 può essere obbligato a prestare una cauzione per le spese procedurali e le indennità.
 
-123
 124
+125
 
 RS 311.0
 RS 311.0
@@ -8357,10 +8356,10 @@ Presupposti e procedura
 
 1 Se lʼimputato non è penalmente imputabile e se lʼapplicazione degli articoli 19
 
-capoverso 4 o 263 CP125 non entra in considerazione, il pubblico ministero propone
+capoverso 4 o 263 CP126 non entra in considerazione, il pubblico ministero propone
 per scritto al tribunale di primo grado una misura di cui agli articoli 59–61, 63, 64,
 67, 67b o 67e CP, senza prima abbandonare il procedimento per incapacità penale
-dellʼimputato.126
+dellʼimputato.127
 2 In considerazione dello stato di salute dell’imputato o ai fini della protezione della
 
 sua personalità, il tribunale di primo grado può:
@@ -8394,8 +8393,8 @@ tenza.
 stato di incapacità penale, il giudice respinge la proposta del pubblico ministero.
 Quando questa decisione passa in giudicato, la procedura preliminare contro l’imputato riprende.
 
-125
 126
+127
 
 116
 
@@ -8498,7 +8497,7 @@ privato non può impugnare una decisione riguardo alla sanzione
 inflitta.
 3 Alla morte dell’imputato, del condannato o dell’accusatore privato, i congiunti giu-
 
-sta l’articolo 110 capoverso 1 CP127 sono legittimati, nell’ordine di successibilità, a
+sta l’articolo 110 capoverso 1 CP128 sono legittimati, nell’ordine di successibilità, a
 interporre ricorso o a continuare la procedura di ricorso già avviata dal defunto, purché siano lesi nei loro interessi giuridicamente protetti.
 Art. 383
 
@@ -8544,7 +8543,7 @@ b.
 
 i motivi a sostegno di una diversa decisione;
 
-127
+128
 
 118
 
@@ -9040,7 +9039,7 @@ riparazione del torto morale;
 
 e.
 
-sono impugnate soltanto misure ai sensi degli articoli 66–73 CP128.
+sono impugnate soltanto misure ai sensi degli articoli 66–73 CP129.
 
 2 Con il consenso delle parti, chi dirige il procedimento può inoltre ordinare una pro-
 
@@ -9100,7 +9099,7 @@ Annullamento e rinvio
 
 sanati in sede di appello, il tribunale d’appello annulla la sentenza impugnata e rinvia la causa al tribunale di primo grado perché svolga un nuovo dibattimento e pronunci una nuova sentenza.
 
-128
+129
 
 RS 311.0
 
@@ -9144,7 +9143,7 @@ sull’esito del procedimento di cui si chiede la revisione; a tal fine non è
 necessario che l’imputato sia stato condannato; se il procedimento penale
 non può aver luogo, la prova può essere addotta in altro modo.
 
-2 La revisione per violazione della Convenzione europea del 4 novembre 1950129 per la
+2 La revisione per violazione della Convenzione europea del 4 novembre 1950130 per la
 salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) può essere
 chiesta se:
 
@@ -9177,7 +9176,7 @@ pello. L’istanza deve indicare e comprovare i motivi di revisione invocati.
 2 Le istanze di cui all’articolo 410 capoversi 1 lettera b e 2 vanno presentate entro
 
 90 giorni da quando l’interessato è venuto a conoscenza della decisione in questione.
-129
+130
 
 126
 
@@ -9378,7 +9377,7 @@ Principi
 
 condotto il procedimento; sono fatte salve disposizioni derogatorie del presente
 Codice.
-2 e 3 …130
+2 e 3 …131
 
 Art. 424
 
@@ -9391,7 +9390,7 @@ fissano gli emolumenti.
 
 disborsi.
 
-130
+131
 
 Abrogati dal n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
 penali, con effetto dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
@@ -9729,7 +9728,7 @@ Esecuzione delle pene e delle misure
 1 La Confederazione e i Cantoni designano le autorità competenti per l’esecuzione
 
 delle pene e delle misure e stabiliscono la relativa procedura; sono fatte salve le
-norme speciali previste nel presente Codice e nel CP131.
+norme speciali previste nel presente Codice e nel CP132.
 2 L’autorità d’esecuzione emette un ordine d’esecuzione.
 3 Le pene detentive e misure privative della libertà pronunciate con decisione passata
 
@@ -9746,7 +9745,7 @@ c.
 
 se lo scopo della misura non può essere conseguito altrimenti.
 
-131
+132
 
 134
 
@@ -9801,7 +9800,7 @@ prestazioni finanziarie
 1 Le spese procedurali, le pene pecuniarie, le multe e le altre prestazioni finanziarie
 
 da fornire nell’ambito del procedimento penale sono riscosse conformemente alle
-disposizioni della legge federale dell’11 aprile 1889132 sull’esecuzione e sul fallimento.
+disposizioni della legge federale dell’11 aprile 1889133 sull’esecuzione e sul fallimento.
 2 Le pretese per spese procedurali si prescrivono in dieci anni a decorrere dal giudi-
 
 cato della decisione sulle spese. L’interesse moratorio è del 5 per cento.
@@ -9812,7 +9811,7 @@ delle prestazioni finanziarie.
 
 pretese d’indennizzo della parte tenuta al pagamento relative al medesimo procedimento penale, nonché con valori patrimoniali sequestrati.
 
-132
+133
 
 RS 281.1
 
@@ -9826,7 +9825,7 @@ Procedura penale
 Esecuzione delle sentenze penali quanto agli aspetti civili
 
 Nella misura in cui concernono pretese civili, le sentenze sono eseguite conformemente alla procedura civile vigente nel luogo dell’esecuzione e alla legge federale
-dell’11 aprile 1889133 sull’esecuzione e sul fallimento.
+dell’11 aprile 1889134 sull’esecuzione e sul fallimento.
 Art. 444
 
 Pubblicazioni ufficiali
@@ -9867,7 +9866,7 @@ Diritto applicabile
 
 sono continuati secondo il nuovo diritto, in quanto le disposizioni seguenti non prevedano altrimenti.
 
-133
+134
 
 136
 
@@ -9971,14 +9970,14 @@ privata secondo il diritto cantonale anteriore pendenti dinanzi a un giudice di 
 grado al momento dell’entrata in vigore del presente Codice sono continuati secondo
 il diritto anteriore dal medesimo giudice.
 
-Sezione 5:134
+Sezione 5:135
 Disposizione transitoria della modifica del 28 settembre 2012
 Art. 456a
 Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 28 settembre 2012 del presente Codice gli interrogatori svolti dall’entrata in vigore
 della stessa sono retti dal nuovo diritto.
 
-134
+135
 
 138
 
@@ -9994,9 +9993,9 @@ Art. 457
 1 Il presente Codice sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2011135
+Data dell’entrata in vigore: 1° gennaio 2011136
 
-135
+136
 
 DCF del 31 mar. 2010
 
@@ -10014,25 +10013,25 @@ I
 Sono abrogate:
 1.
 
-la legge federale del 15 giugno 1934136 sulla procedura penale;
+la legge federale del 15 giugno 1934137 sulla procedura penale;
 
 2.
 
-la legge federale del 20 giugno 2003137 sull’inchiesta mascherata.
+la legge federale del 20 giugno 2003138 sull’inchiesta mascherata.
 
 II
 Le leggi federali qui appresso sono modificate come segue:
-…138
+…139
 
-136
+137
 
 [CS 3 286; RU 1971 777n. III 4, 1974 1857 all. n. 2, 1978 688 art. 88 n. 4, 1979 1170,
 1992 288 all. n. 15 2465 all. n. 2, 1993 1993, 1997 2465 all. n. 7, 2000 505 n. I 3 2719 n.
 II 3 2725n. II, 2001 118 n. I 3 3071 n. II 1 3096 all. n. 2 3308, 2003 2133 all. n. 9, 2004
 1633 n. I 4, 2005 5685 all. n. 19, 2006 1205 all. n. 10, 2007 6087, 2008 1607 all. n. 1
 4989 all. 1 n. 6 5463 all. n. 3, 2009 6605 all. n. II 3]
-137 [RU 2004 1409, 2006 2197 all. n. 29 5437 art. 2 n. 2, 2007 5437 all. n. II 6]
-138 Le mod. possono essere consultate alla RU 2010 1881.
+138 [RU 2004 1409, 2006 2197 all. n. 29 5437 art. 2 n. 2, 2007 5437 all. n. II 6]
+139 Le mod. possono essere consultate alla RU 2010 1881.
 
 140
 
@@ -10045,9 +10044,9 @@ Allegato 2
 
 Disposizioni di coordinamento con altri nuovi atti normativi
 1. Coordinamento dell’art. 305 cpv. 2 lett. b del Codice di procedura
-penale con la nuova legge concernente l’aiuto alle vittime di reati139
+penale con la nuova legge concernente l’aiuto alle vittime di reati140
 Indipendentemente dal fatto che entri prima in vigore la legge federale del 23 marzo
-2007140 concernente l’aiuto alle vittime di reati (nuova LAV) o il Codice di procedura penale del 5 ottobre 2007 (CPP), alla seconda di queste entrate in vigore o in
+2007141 concernente l’aiuto alle vittime di reati (nuova LAV) o il Codice di procedura penale del 5 ottobre 2007 (CPP), alla seconda di queste entrate in vigore o in
 caso di entrata in vigore simultanea delle due leggi, l’articolo 305 capoverso 2
 lettera b del presente Codice avrà il seguente tenore:
 …
@@ -10063,13 +10062,13 @@ CPP) con la nuova LAV
 Indipendentemente dal fatto che entri prima in vigore la nuova LAV o il CPP, alla
 seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle
 due leggi, gli articoli 84a, 104 capoverso 3 e 118 capoverso 2 della procedura
-penale militare del 23 marzo 1979141 nel tenore del numero 12 dell’allegato 1 CPP
+penale militare del 23 marzo 1979142 nel tenore del numero 12 dell’allegato 1 CPP
 risulteranno modificate come segue:
 …
 
-139
 140
 141
+142
 
 La nuova LAV è entrata in vigore il 1° gen. 2009.
 RS 312.5
