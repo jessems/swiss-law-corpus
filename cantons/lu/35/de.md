@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "35"
 title: "Geschäftsordnung des Regierungsrates"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/54528/de"
+version: "2017-09-01"
+source: "https://www.lexfind.ch/tolv/184659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10243"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 35
 Geschäftsordnung
 des Regierungsrates
 (GORR)
-vom 26. August 2014 (Stand 1. Oktober 2014)
+vom 26. August 2014 (Stand 1. September 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 12 des Organisationsgesetzes vom 13. März 19951,
@@ -85,12 +85,28 @@ seines Departementes, der Staatsschreiber oder die Staatsschreiberin diejenigen 
 Aufgabenbereich der Staatskanzlei.
 1
 
+§ 4a *
+
+Offenlegung der Interessenbindungen
+Jedes Mitglied des Regierungsrates und der Staatsschreiber oder die Staatsschreiberin
+legt zu Beginn der Amtsdauer und bei Veränderungen die Interessenbindungen, die das
+Amt betreffen könnten, offen. Die Interessenbindungen werden im Internet veröffentlicht.
+1
+
+2
+
+Bevor sie sich an Sitzungen zu einem Geschäft äussern, das ihre Interessen oder die Interessen Dritter, zu denen sie eine wesentliche persönliche, wirtschaftliche oder rechtliche Beziehung haben, unmittelbar berührt, legen sie ihre Interessenbindung offen.
+
 § 5
 
 Stellvertretung, Ausstandsfolgen
 Ist ein Mitglied des Regierungsrates oder der Staatsschreiber oder die Staatsschreiberin
 verhindert oder im Ausstand, handelt der Stellvertreter oder die Stellvertreterin.
 1
+
+Nr. 35
+
+3
 
 2
 
@@ -103,17 +119,9 @@ Der Ausstand ist im Protokoll zu vermerken.
 § 6
 
 Überweisung von Eingaben
-Alle Eingaben an den Regierungsrat sowie Vernehmlassungen des Bundes werden von
-der Staatskanzlei dem zuständigen Departement oder der Staatskanzlei zur Antragstellung an den Regierungsrat oder zur direkten Erledigung überwiesen.
+Alle Eingaben an den Regierungsrat werden von der Staatskanzlei dem zuständigen
+Departement oder der Staatskanzlei zur Antragstellung an den Regierungsrat oder zur direkten Erledigung überwiesen. *
 1
-
-2
-
-SRL Nr. 40
-
-Nr. 35
-
-3
 
 2
 
@@ -131,8 +139,7 @@ Der Standesweibel oder die Standesweibelin erfüllt für den Regierungsrat den W
 2
 
 Die Staatskanzlei legt die Einsätze des Standesweibels oder der Standesweibelin nach
-Rücksprache mit den Mitgliedern des Regierungsrates unter Berücksichtigung der
-Einsätze für den Kantonsratspräsidenten oder die Kantonsratspräsidentin fest.
+Rücksprache mit den Mitgliedern des Regierungsrates unter Berücksichtigung der Einsätze für den Kantonsratspräsidenten oder die Kantonsratspräsidentin fest.
 
 3 Vorbereitung der Sitzungen
 § 8
@@ -146,6 +153,18 @@ Die Geschäfte, welche die Departemente und die Staatskanzlei dem Regierungsrat 
 Die Beschlussentwürfe gelten als Anträge des Departementes oder der Staatskanzlei an
 den Regierungsrat zur Geschäftserledigung. Sie sind in der Form abzufassen, in der sie
 vom Regierungsrat beschlossen werden sollen.
+3
+
+Über Ergebnisse von Mitberichtsverfahren ist der Regierungsrat bei der Antragstellung
+in Kenntnis zu setzen. *
+
+2
+
+SRL Nr. 40
+
+4
+
+Nr. 35
 
 § 9
 
@@ -167,15 +186,8 @@ Personalgeschäfte und Beschwerdeentscheide.
 c.
 Die Gruppe C umfasst die Geschäfte mit möglichem Diskussionsbedarf. Dies sind
 insbesondere alle Geschäfte zuhanden des Kantonsrates, wie Botschaften und
-Stellungnahmen zu Vorstössen, sowie Verordnungen, Vollmachtschreiben und
-Vernehmlassungen.
-
-4
-
-Nr. 35
-
+Stellungnahmen zu Vorstössen, sowie Verordnungen, Vollmachtschreiben und Vernehmlassungen.
 d.
-
 Die Gruppe D umfasst die Geschäfte, die gestützt auf die Beratungsunterlagen
 ohne Diskussion erledigt werden können.
 3
@@ -210,6 +222,10 @@ zuständige Departementsvorsteher oder die zuständige Departementsvorsteherin b
 Besondere Beilagen zu Geschäften, wie Pläne oder Modelle, können vom zuständigen
 Departement oder der Staatskanzlei im Regierungsratssaal aufgelegt werden.
 
+Nr. 35
+
+5
+
 § 11
 
 Bereinigungen vor der Sitzung
@@ -222,13 +238,11 @@ möglich vor der Sitzung schriftlich dem antragstellenden Departement. Die Einsi
 § 12
 
 Reihenfolge der Geschäfte
-Zu Beginn der Sitzung des Regierungsrates findet ein Informations- und Meinungsaustausch über nicht traktandierte Themen statt. Weiter wird über Ordnungsanträge entschieden (Ergänzung der Traktandenliste, Verschiebung traktandierter Geschäfte, Beizug
-von Sachverständigen usw.).
+Zu Beginn der Sitzung des Regierungsrates findet ein Informations- und Meinungsaustausch über nicht traktandierte Themen statt. Die Mitglieder und der Staatsschreiber oder
+die Staatsschreiberin orientieren insbesondere über bedeutende Geschäfte und wichtige
+Vorgänge in ihren Organisationseinheiten, in den Organisationen mit kantonaler Beteiligung und in interkantonalen Gremien sowie über wichtige Veranstaltungen und Medienauftritte. Weiter wird über Ordnungsanträge entschieden (Ergänzung der Traktandenliste,
+Verschiebung traktandierter Geschäfte, Beizug von Sachverständigen usw.). *
 1
-
-Nr. 35
-
-5
 
 2
 
@@ -248,17 +262,19 @@ Geschäfte der Gruppen B bis D gelten als gemäss Antrag beschlossen, sofern kei
 
 Bei der Beratung von Geschäften erhält zuerst das zuständige Regierungsratsmitglied
 oder der Staatsschreiber oder die Staatsschreiberin das Wort. Danach ist die Diskussion
-frei. Wird kein Einspruch gegen einen Antrag erhoben, gilt er ohne Abstimmung als angenommen.
+frei. Wird kein Einspruch gegen einen Antrag erhoben, gilt er ohne Abstimmung als
+angenommen.
 
 § 14
 
 Verschiebung eines Geschäfts
-Verlangt ein Mitglied des Regierungsrates die Verschiebung eines Geschäfts, wird
-darüber an der nächsten Sitzung Beschluss gefasst. Ein solches Begehren können auch
-Mitglieder stellen, die nicht an der Sitzung teilnehmen. Der Staatsschreiber oder die
-Staatsschreiberin und der Rechtskonsulent oder die Rechtskonsulentin können die Verschiebung eines Geschäfts beantragen. Nach zweimaliger Verschiebung hat der Regierungsrat das Geschäft entweder zu behandeln oder über das weitere Vorgehen Beschluss
-zu fassen.
+Verlangt ein Mitglied des Regierungsrates die Verschiebung eines Geschäfts, wird darüber an der nächsten Sitzung Beschluss gefasst. Ein solches Begehren können auch Mitglieder stellen, die nicht an der Sitzung teilnehmen. Der Staatsschreiber oder die Staatsschreiberin und der Rechtskonsulent oder die Rechtskonsulentin können die Verschiebung eines Geschäfts beantragen. Nach zweimaliger Verschiebung hat der Regierungsrat
+das Geschäft entweder zu behandeln oder über das weitere Vorgehen Beschluss zu fassen.
 1
+
+6
+
+Nr. 35
 
 § 15
 1
@@ -294,10 +310,6 @@ Staatsschreibers oder der Staatsschreiberin Zirkulationsbeschlüsse gefasst werd
 Die Beschlussentwürfe sind, wenn möglich, allen Mitgliedern des Regierungsrates zur
 Unterschrift vorzulegen. Die zugehörigen Beratungsunterlagen sind beizufügen.
 
-6
-
-Nr. 35
-
 5 Protokoll
 § 18
 
@@ -325,6 +337,10 @@ Die Mitglieder des Regierungsrates, der Staatsschreiber oder die Staatsschreiber
 Rechtskonsulent oder die Rechtskonsulentin und der Protokollführer oder die Protokollführerin haben Einsicht in die Protokollnotizen und die vertraulichen Protokolle. Weitere
 Personen erhalten diese im Rahmen der Berechtigungen gemäss § 10 Absatz 3.
 
+Nr. 35
+
+7
+
 6 Ausfertigung, Zustellung und Veröffentlichung der
 Beschlüsse
 § 20
@@ -346,15 +362,10 @@ seiner oder ihrer Stelle der Protokollführer oder die Protokollführerin.
 Beschlüsse in der Form von Briefen (z.B. Vollmachtschreiben) und Wahlurkunden sind
 den Adressatinnen und Adressaten im Original zuzustellen.
 
-Nr. 35
-
-7
-
 § 21
 
 Veröffentlichung von Beschlüssen
-Die Beschlüsse des Regierungsrates, deren Publikation durch die Rechtsordnung vorgeschrieben ist oder die von allgemeinem Interesse sind, sind der Staatskanzlei vom
-zuständigen Departement zur Veröffentlichung im Luzerner Kantonsblatt oder in der Gesetzessammlung des Kantons Luzern zuzustellen.
+Die Beschlüsse des Regierungsrates, deren Publikation durch die Rechtsordnung vorgeschrieben ist oder die von allgemeinem Interesse sind, sind der Staatskanzlei vom zuständigen Departement zur Veröffentlichung im Luzerner Kantonsblatt oder in der Gesetzessammlung des Kantons Luzern zuzustellen.
 1
 
 2
@@ -373,8 +384,11 @@ Kantonsrates Richtlinien über die Gesetzestechnik auf.
 
 2
 
-Er erlässt Richtlinien über die Information der Öffentlichkeit durch den Regierungsrat
-und die kantonale Verwaltung.
+…*
+
+8
+
+Nr. 35
 
 § 23
 
@@ -388,7 +402,7 @@ Einzelheiten zur Überweisung von Eingaben, zur Darstellung von Entwürfen zu Be
 
 Aufhebung eines Erlasses
 
-Die Geschäftsordnung des Regierungsrates vom 5. September 1995 3 wird aufgehoben.
+Die Geschäftsordnung des Regierungsrates vom 5. September 19953 wird aufgehoben.
 
 § 25
 1
@@ -400,42 +414,92 @@ Die Geschäftsordnung tritt am 1. Oktober 2014 in Kraft. Sie ist zu veröffentli
 
 G 1995 360 (SRL Nr. 35)
 
-8
-
-Nr. 35
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-26.08.2014
-
-Inkrafttreten
-01.10.2014
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2014 333
-
 Nr. 35
 
 9
 
-Änderungstabelle - nach Beschlussdatum
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+§ 4a
+§ 6 Abs. 1
+§ 8 Abs. 3
+§ 12 Abs. 1
+§ 22 Abs. 2
+
 Beschlussdatum
 26.08.2014
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+07.07.2017
 
 Inkrafttreten
 01.10.2014
-
-Element
-Erlass
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
 
 Fundstelle G
 G 2014 333
+G 2017-086
+G 2017-088
+G 2017-086
+G 2017-086
+G 2017-087
+
+10
+
+Nr. 35
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+26.08.2014
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+07.07.2017
+
+Inkrafttreten
+01.10.2014
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
+
+Element
+Erlass
+§ 4a
+§ 6 Abs. 1
+§ 8 Abs. 3
+§ 12 Abs. 1
+§ 22 Abs. 2
+
+Änderung
+Erstfassung
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+
+Fundstelle G
+G 2014 333
+G 2017-086
+G 2017-088
+G 2017-086
+G 2017-086
+G 2017-087
