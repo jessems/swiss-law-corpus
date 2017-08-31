@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)"
 short: "KVG"
 lang: "de"
-version: "2017-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20170415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20170415-de-pdf-a-1.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 832.10
 
 (KVG)
-vom 18. März 1994 (Stand am 15. April 2017)
+vom 18. März 1994 (Stand am 1. September 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34bis der Bundesverfassung1,2
@@ -3089,10 +3089,8 @@ den Strafuntersuchungsbehörden, wenn die Anzeige oder die Abwendung
 eines Verbrechens die Datenbekanntgabe erfordert;
 
 gbis.206 dem Nachrichtendienst des Bundes (NDB) oder den Sicherheitsorganen
-der Kantone zuhanden des NDB, wenn die Voraussetzungen von Artikel 13a
-des Bundesgesetzes vom 21. März 1997207 über Massnahmen zur Wahrung
-der inneren Sicherheit (BWIS) erfüllt sind;
-h.
+der Kantone zuhanden des NDB, wenn eine konkrete Bedrohung der inneren
+oder äusseren Sicherheit nach Artikel 19 Absatz 2 des Nachrichtendienstgesetzes vom 25. September 2015207 gegeben ist;
 198
 199
 200
@@ -3102,11 +3100,10 @@ h.
 204
 205
 206
+
 207
 
 48
-
-im Einzelfall und auf schriftlich begründetes Gesuch hin:
 
 SR 832.12
 SR 830.1
@@ -3119,17 +3116,18 @@ SR 642.11
 SR 431.01
 Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
-Eingefügt durch Anhang Ziff. 11 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-SR 120
+Eingefügt durch Anhang Ziff. 11 des BG vom 23. Dez. 2011 (AS 2012 3745;
+BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 17 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+SR 121
 
 Krankenversicherung. BG
 
+h.
+
 832.10
 
-1.
-
-Sozialhilfebehörden, wenn die Daten für die Festsetzung, Änderung oder Rückforderung von Leistungen beziehungsweise für die Verhinderung ungerechtfertigter Bezüge erforderlich sind,
+im Einzelfall und auf schriftlich begründetes Gesuch hin:
+1. Sozialhilfebehörden, wenn die Daten für die Festsetzung, Änderung oder Rückforderung von Leistungen beziehungsweise für die Verhinderung ungerechtfertigter Bezüge erforderlich sind,
 2. Zivilgerichten, wenn die Daten für die Beurteilung eines familien- oder
 erbrechtlichen Streitfalles erforderlich sind,
 3. Strafgerichten und Strafuntersuchungsbehörden, wenn die Daten für die
@@ -3137,8 +3135,8 @@ Abklärung eines Verbrechens oder eines Vergehens erforderlich sind,
 4. Betreibungsämtern, nach den Artikeln 91, 163 und 222 des Bundesgesetzes vom 11. April 1889208 über Schuldbetreibung und Konkurs,
 5.209 den Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 ZGB210,
 211
-6. dem NDB oder den Sicherheitsorganen der Kantone zuhanden des
-NDB, wenn die Voraussetzungen von Artikel 13a BWIS erfüllt sind.212
+6. …212
+
 2 …213
 3 Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses
 
@@ -3152,30 +3150,27 @@ fällige Prämien oder Kostenbeteiligungen nach erfolgloser Mahnung nicht bezahl
 5 In den übrigen Fällen dürfen Daten in Abweichung von Artikel 33 ATSG an Dritte
 
 wie folgt bekannt gegeben werden:216
+a.
 
 208
 209
 210
 211
+
 212
 213
 214
 215
 216
 
-a.
-
 nicht personenbezogene Daten, sofern die Bekanntgabe einem überwiegenden Interesse entspricht;
-
-b.
-
-Personendaten, sofern die betroffene Person im Einzelfall schriftlich eingewilligt hat oder, wenn das Einholen der Einwilligung nicht möglich ist, diese
 
 SR 281.1
 Eingefügt durch Anhang Ziff. 28 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 SR 210
-Eingefügt durch Anhang Ziff. 11 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
+Eingefügt durch Anhang Ziff. 11 des BG vom 23. Dez. 2011 (AS 2012 3745;
+BBl 2007 5037, 2010 7841). Aufgehoben durch Anhang Ziff. II 17 des Nachrichtendienstgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Sept. 2017 (AS 2017 4095;
+BBl 2014 2105).
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3453; BBl 2002 803).
 Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002, mit Wirkung seit 1. Jan.
@@ -3190,11 +3185,14 @@ Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan.
 49
 
 832.10
+b.
 
 Kranken- und Unfallversicherung
 
+Personendaten, sofern die betroffene Person im Einzelfall schriftlich eingewilligt hat oder, wenn das Einholen der Einwilligung nicht möglich ist, diese
 nach den Umständen als im Interesse der versicherten Person vorausgesetzt
 werden darf.
+
 6 Es dürfen nur die Daten bekannt gegeben werden, welche für den in Frage stehen-
 
 den Zweck erforderlich sind.
