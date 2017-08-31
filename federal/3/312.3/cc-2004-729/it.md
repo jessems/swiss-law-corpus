@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Ordinanza del 10 novembre 2004 concernente la comunicazione di decisioni penali cantonali"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20160701-it-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20170901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ penali cantonali1
 
 312.3
 
-del 10 novembre 2004 (Stato 1° luglio 2016)
+del 10 novembre 2004 (Stato 1° settembre 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 445 del Codice di diritto processuale penale svizzero2 (CPP),3
@@ -295,8 +295,10 @@ Compendio delle norme federali che prevedono esse stesse
 l’obbligo di comunicazione
 1.
 
-Legge federale del 16 dicembre 1983 sull’acquisto di fondi da parte di persone all’estero, articolo 35 (RS 211.412.41);
+Legge federale del 25 settembre 2015 sulle attività informative, articolo 74
+capoverso 7 (RS 121);
 
+1a. Legge federale del 16 dicembre 1983 sull’acquisto di fondi da parte di persone all’estero, articolo 35 (RS 211.412.41);
 2.
 
 Legge del 25 giugno 1954 sui brevetti, articolo 85 capoverso 2 (RS 232.14);
@@ -343,9 +345,6 @@ capoverso 3 (RS 531);
 12. Legge federale del 23 settembre 1953 sulla navigazione marittima sotto bandiera svizzera, articolo 15 capoverso 3 (RS 747.30);
 13. Legge federale del 3 ottobre 1951 sugli stupefacenti, articolo 28 capoverso 224
 (RS 812.121);
-14. Legge del 6 ottobre 1995 sul servizio civile, articolo 78a capoverso 1
-(RS 824.0);
-15 a 18. ...
 22
 
 23
@@ -355,7 +354,8 @@ capoverso 3 (RS 531);
 
 Aggiornato dal n. II 4 dell’all. all’O del 22 ago. 2007 sui revisori (RU 2007 3989), dal
 n. 4 dell’all. all’O del 19 ott. 2011 (RU 2011 4759), dal n. I dell’O del 2 set. 2015 (RU 2015
-3159) e dal n. III 1 dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1897).
+3159), dal n. III 1 dell’O del 3 giu. 2016 (RU 2016 1897) e dal n. II 3 dell’all. 4 all’O del
+del 16 ago. 2017sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
 Questo cpv. è abrogato.
 Vedi ora l’art. 28 cpv. 3.
 
@@ -363,6 +363,9 @@ Comunicazione di decisioni penali cantonali. O
 
 312.3
 
+14. Legge del 6 ottobre 1995 sul servizio civile, articolo 78a capoverso 1
+(RS 824.0);
+15 a 18. ...
 19. Legge del 29 aprile 1998 sull’agricoltura, articolo 166 capoverso 4
 (RS 910.1);
 20. Legge del 20 giugno 1986 sulla caccia, articolo 22 capoverso 1 (RS 922.0);

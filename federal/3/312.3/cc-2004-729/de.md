@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Verordnung vom 10. November 2004 über die Mitteilung kantonaler Strafentscheide"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20160701-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 312.3
 
-vom 10. November 2004 (Stand am 1. Juli 2016)
+vom 10. November 2004 (Stand am 1. September 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 445 der Strafprozessordnung2 (StPO),3
@@ -285,9 +285,11 @@ Anhang23
 welche die Mitteilungspflicht selbst begründen
 1.
 
-Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken
-durch Personen im Ausland, Artikel 35 (SR 211.412.41);
+Nachrichtendienstgesetz vom 25. September 2015, Artikel 74 Absatz 7
+(SR 121)
 
+1a. Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken
+durch Personen im Ausland, Artikel 35 (SR 211.412.41);
 2.
 
 Patentgesetz vom 25. Juni 1954, Artikel 85 Absatz 2 (SR 232.14);
@@ -331,8 +333,6 @@ Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002, Artikel 70 Absatz 224 
 (SR 747.30);
 13. Betäubungsmittelgesetz vom 3. Oktober 1951, Artikel 28 Absatz 2
 (SR 812.121)25;
-14. Zivildienstgesetz vom 6. Oktober 1995, Artikel 78a Absatz 1 (SR 824.0);
-15.–18. …
 23
 
 24
@@ -342,8 +342,9 @@ Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002, Artikel 70 Absatz 224 
 
 Bereinigt gemäss Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
 (AS 2007 3989), Anhang Ziff. 4 der V vom 19. Okt. 2011 (AS 2011 4759), Ziff. I der V
-vom 2. Sept. 2015 (AS 2015 3159) und Ziff. III 1 der V vom 3. Juni 2016, in Kraft seit
-1. Juli 2016 (AS 2016 1897).
+vom 2. Sept. 2015 (AS 2015 3159), Ziff. III 1 der V vom 3. Juni 2016 (AS 2016 1897)
+und Anhang 4 Ziff. II 3 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft
+seit 1. Sept. 2017 (AS 2017 4151).
 Dieser Abs. ist heute aufgehoben.
 Heute: Art. 28 Abs. 3.
 
@@ -351,6 +352,8 @@ Mitteilung kantonaler Strafentscheide. V
 
 312.3
 
+14. Zivildienstgesetz vom 6. Oktober 1995, Artikel 78a Absatz 1 (SR 824.0);
+15.–18. …
 19. Landwirtschaftsgesetz vom 29. April 1998, Artikel 166 Absatz 4 (SR 910.1);
 20. Jagdgesetz vom 20. Juni 1986, Artikel 22 Absatz 1 (SR 922.0);
 21. Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten, Artikel 52 Absatz 1 (SR 935.51);
