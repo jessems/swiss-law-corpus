@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Regolamento del 17 aprile 2008 del Tribunale amministrativo federale (RTAF)"
 short: "RTAF"
 lang: "it"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20170701-it-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20170901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del Tribunale amministrativo federale
 173.320.1
 
 (RTAF)
-del 17 aprile 2008 (Stato 1° luglio 2017)
+del 17 aprile 2008 (Stato 1° settembre 2017)
 
 Il Tribunale amministrativo federale,
 visto l’articolo 16 capoverso 1 lettera a della legge del 17 giugno 20051
@@ -695,17 +695,16 @@ Competenze
 
 1 La prima corte giudica le cause che riguardano principalmente le infrastrutture,
 
-l’ambiente, i tributi e il personale. Esercita la vigilanza sull’attività delle Commissioni di stima e dei loro presidenti.
+l’ambiente, i tributi e il personale, come pure i procedimenti secondo la legge federale del 25 settembre 201514 sulle attività informative. Esercita la vigilanza
+sull’attività delle Commissioni di stima e dei loro presidenti.15
 2 La seconda corte giudica le cause che riguardano principalmente l’economia, la
 
 concorrenza e la formazione.
-3 La terza corte giudica le cause che riguardano principalmente le assicurazioni
-
-sociali e la sanità.14
 
 12
 13
 14
+15
 
 10
 
@@ -713,20 +712,24 @@ Nuovo testo giusta il n. I della D del TAF del 18 mar. 2014, in vigore dal 1° a
 (RU 2014 695).
 Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2016 1373).
-Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1373).
+RS 121
+Nuovo testo giusta il n. I della D del TAF del 21 mar. 2017, in vigore dal 1° set. 2017
+(RU 2017 3805).
 
 Tribunale amministrativo federale. R
 
 173.320.1
 
+3 La terza corte giudica le cause che riguardano principalmente le assicurazioni
+
+sociali e la sanità.16
 4 La quarta e la quinta corte giudicano le cause che riguardano principalmente il
 
-diritto d’asilo.15
+diritto d’asilo.17
 5 La sesta corte giudica le cause che riguardano principalmente il diritto degli strani-
 
-eri e la cittadinanza.16
-6 La ripartizione delle cause è regolata dettagliatamente nell’allegato.17
+eri e la cittadinanza.18
+6 La ripartizione delle cause è regolata dettagliatamente nell’allegato.19
 
 Art. 24
 
@@ -762,15 +765,14 @@ zione necessita dell’approvazione della Commissione amministrativa.
 
 della camera è scelto dai giudici della corte giusta l’articolo 20 LTAF; la sua nomina
 deve essere approvata dalla Commissione amministrativa. Le camere possono inoltre designare un sostituto del presidente della camera.
-4 La limitazione della durata della carica di un presidente di corte (art. 20 cpv. 3
 
-LTAF) vale anche per i presidenti di camera. Allorquando uno di quest’ultimi è
-nominato presidente di corte, non è tenuto conto della durata della sua precedente
-carica di presidente di camera.
-15
 16
 17
+18
+19
 
+Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1373).
 Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2016 1373).
 Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
@@ -784,6 +786,11 @@ Introdotto dal n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 201
 
 Autorità giudiziarie federali
 
+4 La limitazione della durata della carica di un presidente di corte (art. 20 cpv. 3
+
+LTAF) vale anche per i presidenti di camera. Allorquando uno di quest’ultimi è
+nominato presidente di corte, non è tenuto conto della durata della sua precedente
+carica di presidente di camera.
 5 I presidenti di camera sono competenti per:
 
 a.
@@ -1013,16 +1020,16 @@ Art. 38
 
 Diritto previgente: abrogazione e modifica
 
-1 Il regolamento del Tribunale amministrativo federale dell’11 dicembre 200618 è
+1 Il regolamento del Tribunale amministrativo federale dell’11 dicembre 200620 è
 
 abrogato.
-2 …19
+2 …21
 
 Art. 39
 
 Disposizione transitoria dell’articolo 19
 
-L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 200220 sul Parlamento (disposizione transitoria dell’art. 40a) è vincolante fino al 31 dicembre 2008.
+L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 200222 sul Parlamento (disposizione transitoria dell’art. 40a) è vincolante fino al 31 dicembre 2008.
 Sono fatti salvi trasferimenti per motivi rilevanti secondo l’articolo 19 capoverso 3.
 Art. 40
 
@@ -1033,9 +1040,9 @@ l’attribuzione delle cause che il Tribunale amministrativo federale riprende d
 commissioni federali di ricorso o d’arbitrato o dai servizi dei ricorsi dei dipartimenti
 federali conformemente all’articolo 53 capoverso 2 LTAF.
 
-18
-19
 20
+21
+22
 
 [RU 2006 5287]
 La mod. può essere consultata alla RU 2008 2189.
@@ -1053,7 +1060,7 @@ Disposizioni transitorie degli articoli 32 e 35
 1 Ai procedimenti pendenti si applica il nuovo diritto.
 2 I collegi giudicanti costituiti secondo l’articolo 25 capoversi 1–3 del regolamento
 
-dell’11 dicembre 200621 del Tribunale amministrativo federale prima dell’entrata in
+dell’11 dicembre 200623 del Tribunale amministrativo federale prima dell’entrata in
 vigore del presente regolamento rimangono intatti.
 Art. 42
 
@@ -1061,7 +1068,7 @@ Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° giugno 2008.
 
-21
+23
 
 16
 
@@ -1071,7 +1078,7 @@ Il presente regolamento entra in vigore il 1° giugno 2008.
 
 Tribunale amministrativo federale. R
 
-Allegato22
+Allegato24
 (art. 23 cpv. 6)
 
 Ripartizione delle cause
@@ -1081,7 +1088,7 @@ Prima corte
 
 La prima corte giudica le cause in materia di:
 
-22
+24
 
 –
 
@@ -1094,6 +1101,10 @@ personale federale (inclusi i controlli di sicurezza delle persone e l’autoriz
 –
 
 protezione dei dati;
+
+–
+
+procedimenti secondo la legge federale sulle attività informative;
 
 –
 
@@ -1179,18 +1190,18 @@ protezione dell’ambiente e delle acque;
 
 poste e telecomunicazioni;
 
-–
-
-radio e televisione;
-
-Nuovo testo giusta il n. II della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1373).
+Nuovo testo giusta il n. II della D del TAF del 17 nov. 2015 (RU 2016 1373). Aggiornato
+dal n. II della D del TAF del 21 mar. 2017, in vigore dal 1° set. 2017 (RU 2017 3805).
 
 17
 
 173.320.1
 
 Autorità giudiziarie federali
+
+–
+
+radio e televisione;
 
 –
 
@@ -1215,9 +1226,9 @@ Seconda corte
 
 1 La seconda corte giudica le cause in materia di:
 
-18
-
 –
+
+18
 
 acquisti pubblici;
 
@@ -1314,11 +1325,13 @@ turismo e aiuto agli investimenti;
 
 lotterie, giochi d’azzardo e case da gioco, sempre che non si tratti di tributi;
 
+Tribunale amministrativo federale. R
+
+173.320.1
+
 –
 
 accreditamento e designazione di laboratori di prova e di organismi di valutazione della conformità, di registrazione e d’omologazione;
-
-Tribunale amministrativo federale. R
 
 –
 
@@ -1343,8 +1356,6 @@ Banca nazionale svizzera;
 –
 
 vigilanza sugli istituti di credito e sulle borse;
-
-173.320.1
 
 –
 
@@ -1418,17 +1429,18 @@ ria d’asilo, in quanto non sia competente la sesta corte.
 
 la revoca di un’ammissione provvisoria pronunciata nell’ambito della procedura d’asilo;
 
+19
+
+173.320.1
+
+Autorità giudiziarie federali
+
 –
 
 il diniego provvisorio d’entrata in Svizzera e l’assegnazione di un luogo di
 soggiorno all’aeroporto (diritto d’asilo);
 
-19
-
-173.320.1
 –
-
-Autorità giudiziarie federali
 
 l’assistenza amministrativa o giudiziaria (in quanto di competenza della
 quarta e quinta corte).
@@ -1481,7 +1493,7 @@ all’estero;
 
 –
 
-aiuto sociale giusta la legge federale del 26 settembre 201423 concernente
+aiuto sociale giusta la legge federale del 26 settembre 201425 concernente
 persone e istituzioni svizzere all’estero;
 
 –
@@ -1491,7 +1503,7 @@ soggiorno all’aeroporto (diritto degli stranieri);
 
 –
 
-divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 199724
+divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 199726
 sulle misure per la salvaguardia della sicurezza interna;
 
 –
@@ -1511,8 +1523,8 @@ corte).
 
 d’asilo.
 
-23
-24
+25
+26
 
 20
 
