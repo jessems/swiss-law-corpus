@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.100.01"
 title: "Règlement sur l'autorisation d'exploitation et la surveillance des institutions"
 lang: "fr"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/57510/fr"
+version: "2017-09-01"
+source: "https://www.lexfind.ch/tolv/57511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10883"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ institutions (RASI)1)
 
 Etat au
 er
-1 octobre 2015
+1 septembre 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19942);
@@ -141,7 +141,6 @@ francs par cas.
 
 Dans le cas où une institution est exploitée en raison individuelle,
 l'autorisation est attribuée nommément à son directeur ou à sa directrice.
-
 7)
 
 8)
@@ -153,7 +152,9 @@ er
 Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013 et A du
 er
 16 septembre 2015 (FO 2015 N° 37) avec effet au 1 octobre 2015
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10) et A du 25 septembre 2017 (FO 2017 N°
+er
+39) avec effet au 1 septembre 2017
 
 800.100.01
 3
@@ -162,6 +163,13 @@ L'institution s'engage à fournir les données requises à l'élaboration des
 statistiques fédérales et cantonales ainsi que toutes autres données
 nécessaires à la politique de santé publique. Les dispositions de la loi fédérale
 sur la protection des données demeurent réservées.
+4
+
+Le département peut, dans des cas particuliers et moyennant des mesures
+complémentaires spécifiques, autoriser des institutions relevant de l’article 3,
+lettre c du présent règlement qui ne rempliraient pas toutes les conditions
+d’octroi, dans la mesure où la sécurité des patients et les conditions de travail
+restent garanties.
 Directives, normes Art. 6 1Les directives des associations professionnelles et les normes de
 de qualité
 qualité reconnues selon les catégories d'institutions sont applicables.
@@ -218,6 +226,7 @@ préavis du service.
 3
 
 800.100.01
+
 CHAPITRE 3
 Modalités de l'autorisation
 Etendue
@@ -446,9 +455,6 @@ de la fondation au sens des articles 80 et suivants du code civil9).
 
 Organisation
 
-Art. 27 Les centres régionaux de santé regroupent au sein d'équipes
-pluridisciplinaires le personnel nécessaire disposant de qualifications
-conformes à leur mission.
 9)
 
 6
@@ -456,6 +462,10 @@ conformes à leur mission.
 RS 210
 
 800.100.01
+Art. 27 Les centres régionaux de santé regroupent au sein d'équipes
+pluridisciplinaires le personnel nécessaire disposant de qualifications
+conformes à leur mission.
+
 CHAPITRE 2
 Etablissements spécialisés
 Section 1: Définitions
@@ -516,14 +526,6 @@ justifier un traitement hospitalier.
 Sur dérogation de l'autorité compétente, ils peuvent accueillir des personnes
 plus jeunes dont l'état de santé, physique ou psychique, exige des aides ou
 des soins sans justifier un traitement hospitalier.
-3
-
-Ils peuvent être reconnus en qualité de prestataires de soins et accueillir plus
-de quatre résident-e-s dépendant-e-s (degrés 1 à 12 de la "Méthode
-planification informatisée des soins infirmiers requis" (PLAISIR)).
-4
-
-Leur infrastructure et leurs équipements sont adaptés à leur mission.
 
 10)
 
@@ -547,6 +549,15 @@ er
 7
 
 800.100.01
+3
+
+Ils peuvent être reconnus en qualité de prestataires de soins et accueillir plus
+de quatre résident-e-s dépendant-e-s (degrés 1 à 12 de la "Méthode
+planification informatisée des soins infirmiers requis" (PLAISIR)).
+4
+
+Leur infrastructure et leurs équipements sont adaptés à leur mission.
+
 Art. 3314)
 Méthode PLAISIR
 
@@ -602,12 +613,6 @@ de changement de personne responsable de l’institution, le département peut,
 à titre provisoire pour une durée de 5 ans au plus, non renouvelable,
 reconnaître comme nouveau responsable une personne qui est admise à la
 formation de direction d’institutions éducatives, sociales et médico-sociales.
-2
-
-En cas de non-obtention du diplôme ou du certificat postgrade HES de
-direction d’institutions éducatives, sociales et médico-sociales, l’autorisation
-provisoire devient caduque.
-
 14)
 
 er
@@ -624,6 +629,12 @@ Teneur selon A du 27 septembre 2006 (FO 2006 N° 74)
 8
 
 800.100.01
+2
+
+En cas de non-obtention du diplôme ou du certificat postgrade HES de
+direction d’institutions éducatives, sociales et médico-sociales, l’autorisation
+provisoire devient caduque.
+
 Personnel
 
 Art. 3818)
@@ -681,14 +692,7 @@ garantissant son confort, sa sécurité et un accès possible en fauteuil
 roulant;
 c) un WC au moins pour quatre personnes hébergées (dont un adapté aux
 personnes handicapées au moins sur chaque étage).
-Infrastructure et
-Art. 4020) 1L'infrastructure et l'aménagement des locaux doivent comprendre:
-aménagement des
-locaux
-a) un lavabo par chambre;
 
-b) un vidoir par unité de soins ou par étage;
-c) un bureau par unité de soins pouvant également tenir lieu de pharmacie;
 18)
 
 Teneur selon A du 27 septembre 2006 (FO 2006 N° 74) et A du 19 décembre 2012 (FO 2012
@@ -697,13 +701,18 @@ N° 51) avec effet au 1 janvier 2013
 19)
 er
 Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
-20)
-er
-Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
 
 9
 
 800.100.01
+Infrastructure et
+Art. 4020) 1L'infrastructure et l'aménagement des locaux doivent comprendre:
+aménagement des
+locaux
+a) un lavabo par chambre;
+
+b) un vidoir par unité de soins ou par étage;
+c) un bureau par unité de soins pouvant également tenir lieu de pharmacie;
 d) un ascenseur accessible aux fauteuils roulants et aux brancards de
 dimensions minimales de 1,10 x 2,10 m. L'ascenseur doit être pourvu de
 portes automatiques internes et externes;
@@ -747,6 +756,15 @@ d) les prestations socio-hôtelières;
 e) le concept et les programmes de l'animation;
 f) l'effectif, la qualification et les compétences de la direction et du personnel.
 
+20)
+
+10
+
+er
+
+Modifié par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+
+800.100.01
 CHAPITRE 3
 Hôpitaux, cliniques, centres de soins et de réadaptation
 Section 1: Définitions
@@ -760,14 +778,11 @@ de réadaptation de nature médicale; ils se répartissent dans les catégories
 suivantes:
 a) soins physiques aigus;
 b) soins psychiatriques;
-
-10
-
-800.100.01
 c) transition dans le domaine des soins physiques (centres de soins et de
 réadaptation - CSR);
 d) transition dans le domaine des soins psychiatriques;
 e) soins palliatifs.
+
 Service de garde
 ou de piquet
 
@@ -812,10 +827,12 @@ département.
 Autres personnes
 responsables
 
+11
+
+800.100.01
 Art. 47 L'institution désigne les personnes qualifiées pour la responsabilité de
 la pharmacie, du laboratoire, de la stérilisation, des services d'entretien ou de
 tout autre service technique ou hôtelier.
-
 Personnel
 
 Art. 48 La dotation minimale de l'institution en professionnels de la santé doit
@@ -832,9 +849,6 @@ verticales ainsi que les locaux techniques.
 Dans les combles ou sous-pentes, la surface n'est comptée qu'à partir d'une
 hauteur de 1,50 m; les vides d'escaliers ou vides entre étages ne sont déduits
 que s'ils sont importants.
-11
-
-800.100.01
 3
 
 Ne sont pas comprises dans la surface brute:
@@ -887,6 +901,9 @@ exigences
 
 a) d’architecture, notamment en termes de dimension, de choix des matériaux,
 d’aération et de contrôle de l'asepsie;
+12
+
+800.100.01
 b) d’équipements et de matériels;
 c) d’instruments;
 d) de modalités d'utilisation.
@@ -898,7 +915,6 @@ doivent pas être inférieures aux normes suivantes:
 –
 –
 –
-2
 
 chambre à 1 lit ...............................................................
 chambre à 2 lits .............................................................
@@ -910,12 +926,11 @@ chambre à 4 lits .............................................................
 26 m2
 33 m2
 
+2
+
 Chaque chambre doit disposer d’un lavabo et, par lit, d’une table de nuit et
 d’une armoire. Son agencement doit permettre de respecter l’intimité des
 personnes hospitalisées.
-12
-
-800.100.01
 3
 
 Dans les hôpitaux et les cliniques pour soins physiques ainsi que les CSR,
@@ -957,6 +972,9 @@ transformation ou de rénovation touchant l'un des points fixés à ces articles
 pour autant que ceux-ci n'induisent pas des frais disproportionnés par rapport
 aux améliorations attendues.
 
+13
+
+800.100.01
 CHAPITRE 3A21)
 Maisons de naissance
 Section 1 : Définition22)
@@ -977,28 +995,6 @@ présent règlement doit être assumée par une personne au bénéfice d’un de
 titres suivants:
 – diplôme sanctionnant des formations aux professions sociales ou de la
 santé (niveau tertiaire);
-
-21)
-
-er
-
-Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
-er
-Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
-23)
-er
-Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
-24)
-er
-Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
-25)
-er
-Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
-22)
-
-13
-
-800.100.01
 – diplôme en gestion (niveau tertiaire);
 – titre universitaire ou HES en sciences humaines ou autre titre jugé
 équivalent.
@@ -1036,6 +1032,40 @@ Art. 57f29) 1La maison de naissance n'accepte que des femmes qui
 présentent une grossesse physiologique, qui ont fait l'objet d'une surveillance
 adéquate durant leur grossesse, selon les recommandations de la Société
 suisse de gynécologie et d'obstétrique et de la Société suisse des sagesfemmes, et qui se sont fait connaître auprès d'elle avant l'accouchement.
+
+21)
+
+er
+
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+23)
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+24)
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+25)
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+26)
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+27)
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+28)
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+29)
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+22)
+
+14
+
+800.100.01
 2
 
 La sage-femme qui assure le suivi de la parturiente vérifie que, selon toute
@@ -1066,34 +1096,6 @@ l'hôpital
 
 Art. 57i32) 1La maison de naissance passe un accord réglant les transferts
 éventuels de parturientes avec un hôpital situé à proximité, disposant d'un
-
-26)
-
-er
-
-Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
-er
-Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
-28)
-er
-Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
-29)
-er
-Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
-30)
-er
-Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
-31)
-er
-Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
-32)
-er
-Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
-27)
-
-14
-
-800.100.01
 service d'obstétrique et de pédiatrie et figurant sur la liste hospitalière du
 canton de Neuchâtel pour ces prestations.
 2
@@ -1129,6 +1131,22 @@ f) immunologie;
 g) microbiologie;
 h) parasitologie;
 i) radiologie.
+
+30)
+
+er
+
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+32)
+er
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 février 2013
+31)
+
+15
+
+800.100.01
 Laboratoires
 d’analyses
 médicales
@@ -1157,10 +1175,6 @@ prestations au sens de l'article 58, alinéa 2, lettre a, du présent règlement
 
 Les instituts de radiologie sont des institutions qui fournissent des prestations
 au sens de l'article 58, alinéa 2, lettre h, du présent règlement.
-
-15
-
-800.100.01
 Laboratoires de
 cabinets
 médicaux, de
@@ -1206,12 +1220,15 @@ d’hôpitaux.
 Laboratoires
 privés
 
+16
+
 Art. 63 Les laboratoires privés sont dirigés par un-e chef-fe de laboratoire
 titulaire d’un diplôme en médecine ou en pharmacie ou d’une formation
 universitaire en sciences naturelles reconnue par le département. Cette
 personne dispose en outre d'un titre FAMH ou d'une formation jugée
 équivalente dans le domaine des analyses médicales.
 
+800.100.01
 Section 3: Conditions particulières de l'autorisation pour les autres
 institutions parahospitalières
 Institut d'anatomie
@@ -1236,13 +1253,6 @@ Art. 66 Sous réserve des dispositions particulières prévues par la loi de
 santé, la procédure et les voies de droit sont régies par loi sur la procédure et
 la juridiction administratives (LPJA), du 27 juin 197933).
 
-33)
-
-16
-
-RSN 152.130
-
-800.100.01
 Dispositions
 pénales, mesures
 administratives et
@@ -1285,10 +1295,27 @@ Abrogation
 Art. 69 Sont abrogés dès l'entrée en vigueur du présent règlement:
 a) le règlement provisoire sur les hôpitaux, cliniques et établissements
 spécialisés dans le canton de Neuchâtel, du 3 juillet 199637);
+
+33)
+
+RSN 152.130
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+35)
+er
+Modifié par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+36)
+er
+Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+37)
+FO 1996 N° 51
+34)
+
+17
+
+800.100.01
 b) l'arrêté concernant la surveillance des structures d'hébergement et d'accueil
 de personnes adultes, âgées, handicapées ou dépendantes, du 10 janvier
 200038).
-
 Entrée en vigueur
 et publication
 
@@ -1303,18 +1330,8 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-34)
-
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-er
-Modifié par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
-36)
-er
-Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
-37)
-FO 1996 N° 51
 38)
-FO 2000 N° 4
-35)
 
-17
+18
+
+FO 2000 N° 4
