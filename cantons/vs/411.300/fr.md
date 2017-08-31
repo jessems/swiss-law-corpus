@@ -1,306 +1,431 @@
 ---
 jurisdiction: "VS"
 number: "411.300"
-title: "Ausführungsreglement zum Gesetz über die Hilfs - und Sonderschulen"
+title: "Verordnung zum Gesetz über die Sonderschulung"
 lang: "fr"
-version: "2008-11-07"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.300/versions/1729/show_as_json"
+version: "2017-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.300/versions/2331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18816"
 format: "lexwork"
 ---
 
 411.300
 
-Règlement<br>d'exécution de la loi sur l'enseignement spécialisé
+Ordonnance<br>concernant la loi sur l'enseignement spécialisé
 
-du 25.02.1987 (état 07.11.2008)
+(OLES)
+
+du 27.09.2017 (état 01.09.2017)
 
 Le Conseil d'Etat du canton du Valais
 
-vu la loi sur l'enseignement spécialisé du 25 juin 1986;
+vu l'accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée du 25 octobre 2007;
 
-sur la proposition du Département de l'instruction publique,
+vu la loi d'adhésion à l’accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée du 8 octobre 2008;
 
-arrête:
+vu la convention intercantonale relative aux institutions sociales du 13 décembre 2002 (CIIS);
 
-# 1 L'Office de l'enseignement spécialisé
+vu la loi d'adhésion à la convention intercantonale relative aux institutions sociales du 10 février 2005 (CIIS);
 
-###### Art. 1 Tâches et compétences
+vu l’article 20 de la loi fédérale sur l’élimination des inégalités frappant les personnes handicapées du 13 décembre 2002 (Loi sur l’égalité pour les handicapés, LHand);
 
-<sup>1</sup> L'Office de l'enseignement spécialisé (ci-après: l'office) assure l'organisation des mesures prévues aux chapitres 3 à 6 de la loi sur l'enseignement spécialisé du 25 juin 1986.
+vu la loi fédérale sur les institutions destinées à favoriser l’intégration des personnes invalides du 6 octobre 2006 (LIPPI);
 
-<sup>2</sup> A cet effet, il oeuvre en collaboration avec les services de l'enseignement obligatoire et le service de la formation professionnelle, les commissions scolaires, ainsi que les services, offices, institutions et organes extra-scolaires concernés.
+vu l’article 13 de la Constitution cantonale;
 
-<sup>3</sup> L'office coordonne les activités de ces divers organes avec lesquels il étudie et planifie les mesures à prendre.
+vu la loi sur l’enseignement spécialisé du 12 mai 2016 (LES);
 
-<sup>4</sup> Il en contrôle l'application.
+vu la loi sur l’instruction publique du 4 juillet 1962;
 
-###### Art. 2 Conseillers pédagogiques de l'enseignement spécialisé
+vu la loi sur l’enseignement primaire du 15 novembre 2013 (LEP);
 
-<sup>1</sup> La fonction est définie dans un cahier des charges approuvé par le Conseil d'Etat.
+vu la loi sur le cycle d’orientation du 10 septembre 2009;
 
-# 2 Le personnel enseignant spécialisé
+vu la loi d’application de la loi fédérale sur la formation professionnelle du 13 juin 2008;
 
-###### Art. 3 \* …
+vu la loi sur le personnel de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel du 14 septembre 2011 (LPSO);
 
-###### Art. 4 Formation continue
+vu la loi sur le traitement du personnel de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel du 14 septembre 2011 (LTSO);
 
-<sup>1</sup> En vue du perfectionnement professionnel, l'enseignant spécialisé doit approfondir, renouveler ses connaissances et acquérir de nouvelles techniques.
+vu la loi sur la contribution des communes au traitement du personnel de la scolarité obligatoire et aux charges d’exploitation des institutions spécialisées du 14 septembre 2011;
 
-<sup>2</sup> … \*
+vu la loi sur l’intégration des personnes handicapées du 31 janvier 1991;vu la loi en faveur de la jeunesse du 11 mai 2000 (LJe);
 
-# 3 Mesures scolaires et éducatives
+vu l’ordonnance relative à l’évaluation du travail des élèves à l’école obligatoire du 17 juin 2015;
 
-###### Art. 5 Principe - Composition
+vu le plan stratégique en faveur des personnes en situation de handicap de février 2010;
 
-<sup>1</sup> Les mesures scolaires et éducatives sont introduites selon les besoins et indépendamment des effectifs de la classe.
+vu le concept cantonal sur la pédagogie spécialisée du 10 décembre 2014;
 
-<sup>2</sup> Elles comprennent:
+sur la proposition du Département de l’économie et de la formation,
 
-- a) les appuis pédagogiques intégrés;
-- b) les classes à effectif réduit;
-- c) les classes d'observation et d'adaptation de l'école primaire;
-- d) les classes d'observation et d'adaptation du cycle d'orientation;
-- e) les classes de préapprentissage;
-- f) les institutions spécialisées (chap. 4).
+ordonne:[^1]
 
-###### Art. 6 Procédure du choix des mesures scolaires et éducatives
+# 1 Dispositions générales
 
-<sup>1</sup> Sur la base des préavis du conseiller pédagogique de l'enseignement spécialisé, de l'inspecteur et des enseignants concernés, la commission scolaire propose aux parents, qui décident en dernier ressort, le choix des mesures scolaires et éducatives à l'intention du jeune en difficulté.
+###### Art. 1 Objet
 
-<sup>2</sup> Lorsque la situation l'exige, il est fait appel à une commission spécialisée.
+<sup>1</sup> La présente ordonnance a pour but de compléter et préciser les dispositions de la LES ainsi que les procédures et organisation en lien avec les mesures d'enseignement spécialisé, à l'exception des compétences dévolues aux communes.
 
-###### Art. 7 Orientation scolaire et professionnelle
+<sup>2</sup> Demeure réservée la compétence du Département en charge de la formation (ci-après: le Département) par l'Office de l’enseignement spécialisé (ci-après: l'office) pour les dispositions qui ne sont pas prévues dans la présente ordonnance.
 
-<sup>1</sup> En vue de favoriser l'orientation scolaire et professionnelle des élèves en difficulté du cycle d'orientation, des informations particulières, des visites d'entreprises ainsi que des stages d'information et d'adaptation professionnelles sont organisés durant la période scolaire.
+###### Art. 2 Champ d’application
 
-<sup>2</sup> Mis sur pied dès la première année du cycle d'orientation, les stages d'une durée d'une semaine peuvent varier de 1 à 3, selon les cas, pour la période du cycle d'orientation.
+<sup>1</sup> La présente ordonnance s’applique au personnel concerné par le domaine de l’enseignement spécialisé et aux différents partenaires reconnus.
 
-## 3.1 L'appui pédagogique intégré
+# 2 L'Office de l'enseignement spécialisé
 
-###### Art. 8 Cas concernés
+###### Art. 3 Tâches et compétences
 
-<sup>1</sup> L'appui pédagogique intégré, d'une durée permanente ou limitée, est destiné aux élèves en difficulté, pour lesquels une pédagogie spéciale doit être appliquée dans le cadre de la scolarité ordinaire.
+<sup>1</sup> L’office décide, coordonne et assure l’organisation des mesures prévues dans la LES.
 
-###### Art. 9 Objectifs
+<sup>2</sup> A cet effet, l’office œuvre en collaboration avec les autorités scolaires locales et les services, offices, institutions, associations et organes concernés.
 
-<sup>1</sup> L'appui pédagogique intégré permet de maintenir les élèves dans les classes ordinaires. Il contribue à développer une pédagogie permettant au titulaire de la classe ordinaire de répondre aux besoins de tous les élèves.
+<sup>3</sup> L’office participe à la coordination intercantonale en matière de pédagogie spécialisée.
 
-###### Art. 10 Application
+<sup>4</sup> L’office participe à la Commission stratégique cantonale d’enseignement spécialisé placée sous la responsabilité du Chef de département.
 
-<sup>1</sup> L'appui se fait individuellement ou par groupes, en fonction des besoins.
+<sup>5</sup> L’office coordonne les activités des partenaires concernés avec lesquels il étudie et planifie les mesures à prendre.
 
-<sup>2</sup> Il se déroule pendant les heures de cours.
+<sup>6</sup> L’office décide les mesures à prendre et en contrôle l’application, en collaboration avec les inspecteurs et les conseillers pédagogiques.
 
-###### Art. 11 Effectif
+<sup>7</sup> Demeurent réservées les compétences communales.
 
-<sup>1</sup> Le nombre de classes par enseignant d'appui dépend:
+###### Art. 4 Cahier des charges des conseillers pédagogiques
 
-- a) du nombre d'élèves en difficulté;
-- b) de la durée de la prise en charge.
+<sup>1</sup> Le cahier des charges des conseillers pédagogiques est défini par l’office.
 
-<sup>2</sup> L'enseignant d'appui, en accord avec les autorités scolaires communales et cantonales, propose, selon l'importance des besoins, le nombre d'élèves dont il va s'occuper.
+# 3 Le personnel enseignant
 
-###### Art. 12 Observation
+###### Art. 5 Qualification et traitement du personnel enseignant
 
-<sup>1</sup> L'observation des élèves s'effectue tout au long de l'année scolaire et plus particulièrement au début.
+<sup>1</sup> Le personnel enseignant assurant les mesures ordinaires et renforcées d’enseignement spécialisé doit être au bénéfice du titre d’enseignant spécialisé tel que défini à l’article 5 de la loi sur l’enseignement spécialisé.
 
-<sup>2</sup> A cet effet, un certain temps doit être aménagé au début et à la fin d'une période de prise en charge.
+<sup>2</sup> Le personnel enseignant assurant les mesures d’aide au degré primaire (études dirigées, soutien pédagogique pour élèves allophones) doit être au bénéfice d’un titre d’enseignement du degré primaire, tel que défini à l’article 15 de la loi sur le personnel de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel du 14 décembre 2011.
 
-###### Art. 13 Evaluation
+<sup>3</sup> Le personnel enseignant assurant les mesures d’aide au cycle d’orientation (études dirigées, soutien hors classe, soutien pédagogique pour élèves allophones) doit être au bénéfice d’un titre d’enseignement du degré secondaire I, tel que défini à l’article 16 de la loi sur le personnel de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel du 14 décembre 2011.
 
-<sup>1</sup> Après la première phase d'observation des élèves, le titulaire et l'enseignant d'appui, en collaboration avec les parents, établissent un itinéraire pédagogique pour chacun des élèves concernés par l'appui.
+<sup>4</sup> Le traitement du personnel enseignant assurant les mesures d’aide et d’enseignement spécialisé est régi par les dispositions de la loi sur le traitement du personnel de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel du 14 septembre 2011.
 
-<sup>2</sup> Dans le courant de l'année scolaire, des évaluations intermédiaires s'effectuent selon les besoins.
+###### Art. 6 Formation continue du personnel enseignant dispensant les mesures d’aide et d’enseignement spécialisé
 
-<sup>3</sup> A la fin de chaque trimestre un bilan global permet de prendre les décisions relatives à la poursuite ou à l'arrêt de l'appui pour tel ou tel élève.
+<sup>1</sup> En vue de son perfectionnement professionnel, l’enseignant dispensant des mesures d’aide ou d’enseignement spécialisé doit régulièrement approfondir et renouveler ses connaissances, se tenir au courant des plans d’étude en vigueur, de l’actualité des approches, des méthodes et des moyens d’enseignement, conformément à son cahier des charges.
 
-###### Art. 14 Local
+# 4 Mesures scolaires et éducatives
 
-<sup>1</sup> L'appui se déroule, soit à l'intérieur de la classe ordinaire, soit dans un local comportant un matériel adéquat.
+###### Art. 7 Procédure du choix des mesures d’aide et d’enseignement spécialisé ordinaires et renforcées
 
-<sup>2</sup> Le maître d'appui doit pouvoir disposer d'un local fixe et indépendant, à l'intérieur du bâtiment scolaire.
+<sup>1</sup> L’organisation et la mise en œuvre des mesures d’aide au degré primaire et secondaire I sont placées sous la responsabilité de la direction d’école qui les propose aux détenteurs de l’autorité parentale sur signalement du titulaire et/ou du conseil de classe. Après présentation de ces mesures, les détenteurs de l’autorité parentale donnent leur accord à celles-ci.
 
-###### Art. 15 Personnel enseignant
+<sup>2</sup> Les mesures d’enseignement spécialisé ordinaires du degré primaire sont proposées par la direction d’école aux détenteurs de l’autorité parentale. Après présentation de ces mesures, ces derniers donnent leur accord à celles-ci.
 
-<sup>1</sup> Le titulaire de classe, le maître d'appui et l'organe spécialisé sont tenus de collaborer pour garantir la réussite du mode de prise en charge décrit dans les articles précédents.
+<sup>3</sup> Les élèves concernés ainsi que la procédure d’accès aux mesures ordinaires d’enseignement spécialisé au degré secondaire I sont définis par les articles 45, 47 et 49 de la loi sur le cycle d’orientation du 10 septembre 2009 (ci-après: loi sur le CO).
 
-## 3.2 Les classes à effectif réduit
+<sup>4</sup> Les mesures renforcées d’enseignement spécialisé font l’objet d’une procédure d’évaluation coordonnée par les conseillers pédagogiques et d’une décision individuelle de l’office. En fonction de la situation, le conseiller pédagogique peut faire appel à différentes personnes intervenant auprès de l’enfant (enseignants, pédagogues de l’office éducatif itinérant, pédago-thérapeutes, médecins spécialisés, représentants du service social handicap, autres partenaires prestataires, etc.).
 
-###### Art. 16 Composition
+<sup>5</sup> Les détenteurs de l’autorité parentale sont associés à la procédure. Ils ne peuvent choisir que parmi les propositions émanant de l’office au terme de la procédure d’évaluation. Ils n’ont pas le libre choix des mesures scolaires.
 
-<sup>1</sup> Les classes à effectif réduit sont composées de dix à douze élèves dont un tiers environ des élèves ont des besoins spéciaux.
+<sup>6</sup> Lorsque la procédure aboutit à la mise en place de mesures renforcées, les prestataires désignés sont chargés d’informer les détenteurs de l’autorité parentale de la possibilité d’un accompagnement par un service social en charge du handicap, pour les questions en lien avec la vie personnelle de leur enfant ou de leur famille.
 
-<sup>2</sup> Le conseiller pédagogique de l'enseignement spécialisé et l'inspecteur scolaire, les enseignants consultés, veillent à la bonne composition des classes.
+<sup>7</sup> Un arrêté du Conseil d’Etat fixe la liste des organes spécialisés reconnus pour le suivi et l’évaluation diagnostique par le département en lien avec les demandes de mise en place de mesures particulières.
 
-## 3.3 Les classes d'observation et d'adaptation du niveau primaire
+###### Art. 8 Commission de conciliation
 
-###### Art. 17 Les classes d'observation, effectif, durée
+<sup>1</sup> Pour les mesures renforcées, en cas de litige, il est fait appel à une commission de conciliation qui se réunit lorsqu’une situation le nécessite.
 
-<sup>1</sup> Les classes d'observation sont composées, en principe, de huit à dix élèves.
+<sup>2</sup> Une directive du département en règle la composition, les attributions et le fonctionnement.
 
-<sup>2</sup> La durée de placement est, en principe, de deux ans; pendant ce temps, selon l'évolution de l'élève, des intégrations partielles peuvent être tentées. Ce délai passé, l'élève réintègre, totalement ou partiellement, la classe ordinaire ou est admis en classe d'adaptation.
+###### Art. 9 Transition vers la formation professionnelle d’élèves au bénéfice de mesures d’aide et d’enseignement spécialisé ordinaires
 
-###### Art. 18 Les classes d'adaptation - Effectif - Durée
+<sup>1</sup> Les articles 52 à 56 de la loi sur le CO relatifs à la mission d’orientation sont applicables aux élèves relevant des mesures d’aide et d’enseignement spécialisé ordinaire.
 
-<sup>1</sup> Les classes d'adaptation régies par les directives de l'Office fédéral des assurances sociales sont composées de quatre à huit élèves.
+<sup>2</sup> En vue de favoriser l’orientation scolaire et professionnelle des élèves en difficulté au cycle d’orientation, des informations particulières, des visites d’entreprises ainsi que des stages peuvent être organisés durant la période scolaire.
 
-<sup>2</sup> La durée de placement est, en principe, supérieure à deux ans, voire le temps de la scolarité obligatoire. Des intégrations partielles doivent être tentées.
+###### Art. 10 Transition vers la formation professionnelle ou les structures pour adultes des élèves en mesures renforcées
 
-## 3.4 Les classes d'observation et d'adaptation du cycle d'orientation
+<sup>1</sup> Pour les élèves en mesures renforcées d’enseignement spécialisé, le lien avec le plan stratégique valaisan pour adultes en situation de handicap est assuré.
 
-###### Art. 19 Organisation
+<sup>2</sup> En vue de faciliter l’insertion professionnelle ou le passage dans les structures spécialisées pour adultes, l’office établit des conventions de collaboration avec les services chargés de l’évaluation.
 
-<sup>1</sup> Destinées à accueillir, d'une part, les élèves qui en primaire n'ont pas pu réintégrer totalement le circuit ordinaire d'enseignement, et d'autre part les élèves qui ne remplissent pas les conditions d'accès à la section générale du cycle d'orientation, ces classes se divisent en deux catégories:
+<sup>3</sup> Avec l’accord des représentants légaux, ils assurent la coordination de l’évaluation en vue de l’entrée en formation initiale soutenue par l’Assurance invalidité ou dans une structure pour adultes en situation de handicap.
 
-- a) les classes d'observation;
-- b) les classes d'adaptation.
+## 4.1 Mesures d'aide
 
-###### Art. 20 Les classes d'observation - Effectif - Durée
+###### Art. 11 Etudes dirigées au degré primaire
 
-<sup>1</sup> Les classes d'observation du cycle d'orientation accueillent les élèves pouvant réintégrer - du moins partiellement - la section générale du cycle d'orientation. Elles sont composées de six à douze élèves, selon qu'elles comprennent un ou deux degrés.
+<sup>1</sup> Les études dirigées du degré primaire sont définies par l’article 21 de l’ordonnance concernant la loi sur l’enseignement primaire du 11 février 2015.
 
-<sup>2</sup> La durée du placement est en principe de deux ans.
+###### Art. 12 Etudes dirigées et soutien hors classe au cycle d’orientation
 
-###### Art. 21 Les classes d'adaptation - Effectif
+<sup>1</sup> Les études dirigées et le soutien hors classe au cycle d’orientation sont définis par les articles 39 et 40 de la loi sur le CO et par les directives du département en la matière.
 
-<sup>1</sup> Les classes d'adaptation du cycle d'orientation accueillent généralement les élèves qui, en primaire, étaient en classes d'adaptation. Régies par les directives de l'Office fédéral des assurances sociales, elles sont composées de quatre à huit élèves. La durée de placement se termine en principe à la fin de la scolarité obligatoire.
+###### Art. 13 Soutien pédagogique pour élèves allophones à l’école obligatoire
 
-## 3.5 Les classes de préapprentissage
+<sup>1</sup> Un soutien pédagogique est organisé, selon les besoins, à l’intention des élèves de langue étrangère.
 
-###### Art. 22 Rattachement
+<sup>2</sup> Ces élèves sont en principe scolarisés dans une classe de leur commune de domicile correspondant à leur âge, sous réserve d’une décision différente de l’office.
 
-<sup>1</sup> Les classes de préapprentissage sont rattachées au service de l'enseignement secondaire.
+<sup>3</sup> Sur la base d’un signalement spécifique du directeur, le conseiller pédagogique de l’enseignement spécialisé et l’inspecteur scolaire statuent sur les autres cas particuliers.
 
-###### Art. 23 Collaboration
+###### Art. 14 Organisation du soutien pédagogique pour élèves allophones à l’école obligatoire
 
-<sup>1</sup> Elles relèvent de l'enseignement spécialisé en ce qui concerne le fonctionnement et la pédagogie appliquée.
+<sup>1</sup> Ce soutien est dispensé par un enseignant généraliste ou de branche.
 
-<sup>2</sup> L'Office de l'enseignement spécialisé et le service de l'enseignement secondaire collaborent à l'organisation de ces classes.
+<sup>2</sup> Il se déroule durant le temps de classe, en groupe restreint d’élèves. La classe ou un local est mis à disposition par l’autorité scolaire locale.
 
-###### Art. 24 Effectif
+<sup>3</sup> Il est mis en place dès le début de l’année scolaire ou en cours d’année scolaire, dès l’arrivée de nouveaux élèves, une fois l’organisation arrêtée.
 
-<sup>1</sup> Les classes de préapprentissage sont composées de huit à dix élèves.
+<sup>4</sup> La durée du suivi des cours de soutien est en principe de deux ans. Une prolongation peut être accordée par l’inspecteur scolaire, en collaboration avec le conseiller pédagogique.
 
-###### Art. 25 Durée
+<sup>5</sup> Des évaluations périodiques - en principe au cours et à la fin de chaque semestre - s’effectuent avec la collaboration de l’enseignant titulaire et sont transmises aux représentants légaux.
+
+<sup>6</sup> L’évaluation des élèves est définie à l’article 31 de l’ordonnance relative à l’évaluation du travail des élèves à l’école obligatoire du 17 juin 2015 (ci-après: ordonnance sur l’évaluation).
+
+###### Art. 15 Soutien pour les élèves allophones du degré secondaire II
+
+<sup>1</sup> Les élèves allophones hors scolarité obligatoire âgés de 15 à 20 ans peuvent être scolarisés dans des classes d’accueil post obligatoires.
+
+<sup>2</sup> Le Service cantonal de la formation professionnelle est responsable de l’organisation et de la gestion de ces classes. Il en définit les modalités d’application.
+
+<sup>3</sup> Selon leurs capacités et sous réserve des dispositions légales ou règlementaires spécifiques, les élèves allophones de la scolarité post obligatoire peuvent être orientés dans des voies de formation du secondaire II général ou professionnel.
+
+<sup>4</sup> Suivant leurs compétences langagières, des mesures particulières peuvent être prises par les Directions en collaboration avec l’inspecteur et l’office.
+
+###### Art. 16 Enseignement à domicile ou en établissement hospitalier
+
+<sup>1</sup> Les élèves dont l’état de santé ne permet pas la fréquentation de l’école, pour des raisons médicales avérées, peuvent être scolarisés à domicile ou en établissement hospitalier.
+
+<sup>2</sup> Le département fixe les modalités de scolarisation à domicile par voie de directive.
+
+<sup>3</sup> L’enseignement en établissement hospitalier est réglé par convention entre le département et le réseau santé Valais.
+
+###### Art. 17 Organisation de l’enseignement à domicile ou en milieu hospitalier
+
+<sup>1</sup> Cette forme d’enseignement peut être introduite dès la première semaine d’absence de l’école pour une durée prévisible minimale de quinze jours.
+
+<sup>2</sup> La fréquence hebdomadaire et la durée des cours seront adaptées aux conditions et aux besoins de l’élève.
+
+<sup>3</sup> Le service de l’enseignement (ci-après: le service) alloue à l’établissement scolaire des périodes d’enseignement à domicile ou en milieu hospitalier, sur demande des représentants légaux et sur préavis de la direction d’école. Le certificat médical est joint à la demande.
+
+###### Art. 18 Conditions de passation particulières des épreuves - Compensation des désavantages à l’école obligatoire
+
+<sup>1</sup> Les élèves de l’école obligatoire présentant des besoins particuliers reconnus peuvent bénéficier de conditions particulières de passation des examens, telles que prévues dans l’ordonnance relative à l’évaluation du travail des élèves à l’école obligatoire du 17 juin 2015.
+
+###### Art. 19 Conditions de passation particulières des épreuves - Compensation des désavantages au secondaire II
+
+<sup>1</sup> Les élèves du degré secondaire II présentant des besoins particuliers reconnus par l’office et possédant les capacités d’atteindre les exigences de leur voie de formation peuvent bénéficier de conditions particulières de passation des examens. Les exigences du plan d’étude et les critères d’évaluation sont cependant les mêmes que pour les autres élèves.
+
+<sup>2</sup> Un contrat pédagogique, signé par la direction d’école et les représentants légaux, définit les modalités d’application des mesures particulières. Celui-ci est transmis aux professeurs concernés.
+
+<sup>3</sup> La demande, accompagnée d’un certificat émanant d’un organe spécialisé reconnu, est déposée par les représentants légaux auprès de la direction de l’établissement.
+
+<sup>4</sup> La décision de dispense d’évaluation et de notes dans une branche est de la compétence du service concerné, par l’inspecteur scolaire.
+
+## 4.2 Mesures ordinaires d’enseignement spécialisé
+
+### 4.2.1 Appui pédagogique intégré du cycle 1 et 2
+
+###### Art. 20 Généralités
+
+<sup>1</sup> L’appui pédagogique intégré est destiné aux élèves en difficulté, pour lesquels une pédagogie spécialisée doit être appliquée dans le cadre de la scolarité ordinaire.
+
+<sup>2</sup> Un cadre pédagogique et organisationnel défini par le service concerné précise les modalités de sa mise en application.
+
+###### Art. 21 Objectifs
+
+<sup>1</sup> L’appui pédagogique intégré permet de maintenir les élèves dans les classes ordinaires. Il contribue à développer une pédagogie permettant au titulaire de la classe de répondre aux besoins de tous les élèves.
+
+###### Art. 22 Mise en œuvre
+
+<sup>1</sup> L’appui se réalise prioritairement en classe, individuellement ou par groupes, en fonction des besoins.
+
+###### Art. 23 Octroi de périodes d’appui pédagogique intégré
+
+<sup>1</sup> Sur la base d’une évaluation qualitative et quantitative, conduite par le conseiller pédagogique et l’inspecteur scolaire, le département peut attribuer une dotation annuelle de périodes d’appui pédagogique intégré, par établissement ou région scolaire.
+
+<sup>2</sup> Sur la base du signalement de l’enseignant titulaire et d’une analyse de l’enseignant d’appui, la direction d’école décide quels élèves bénéficient de l’appui pédagogique intégré selon une procédure interne.
+
+###### Art. 24 Projet pédagogique et évaluation individuelle
+
+<sup>1</sup> Après la première phase d’observation des élèves, le titulaire et l’enseignant d’appui, en collaboration avec les représentants légaux, établissent un projet pédagogique individualisé, limité dans le temps, pour chacun des élèves concernés.
+
+<sup>2</sup> Au terme de chaque période de projet pédagogique, des évaluations intermédiaires ou finales sont effectuées.
+
+<sup>3</sup> Un bilan global permet de soumettre à décision de la direction d’école et des représentants légaux, la poursuite ou l’arrêt de l’appui pédagogique pour les élèves concernés.
+
+###### Art. 25 Coordination entre professionnels
+
+<sup>1</sup> La mise en place d’un suivi en appui pédagogique intégré est soumise à une coordination préalable avec les autres mesures d’aide et de pédagogie spécialisée déjà introduites ou proposées.
+
+<sup>2</sup> Une fois la mesure d’appui décidée, le titulaire de classe, l’enseignant d’appui et les autres instances spécialisées sont tenus de collaborer et de coordonner leur activité pour garantir la réussite du projet pédagogique.
+
+### 4.2.2 Appui pédagogique intégré au cycle 3 (CO)
+
+###### Art. 26 Bénéficiaires et organisation
+
+<sup>1</sup> Les élèves concernés ainsi que l’organisation des appuis pédagogiques intégrés au cycle d’orientation sont définis aux articles 45 et 48 de la loi sur le CO.
+
+###### Art. 27 Local d’appui pédagogique (cycles 1-2-3)
+
+<sup>1</sup> L’appui se déroule, soit dans la classe ordinaire, soit dans un local comportant un matériel adéquat.
+
+<sup>2</sup> Dans la mesure du possible, l’enseignant d’appui doit pouvoir disposer d’un local fixe et indépendant, à l’intérieur du bâtiment scolaire.
+
+### 4.2.3 Classes d’observation du CO
+
+###### Art. 28 Organisation
+
+<sup>1</sup> En application de l’article 44 de la loi sur le CO, les classes d’observation du cycle d’orientation sont destinées aux élèves ayant des besoins particuliers reconnus.
+
+###### Art. 29 Effectif
+
+<sup>1</sup> Les classes d’observation du cycle d’orientation sont composées, en principe, de six à douze élèves.
+
+<sup>2</sup> Chaque fois que cela est possible, l’intégration des élèves de classes d’observation dans les branches à niveaux ou/et dans les classes hétérogènes est favorisée.
+
+### 4.2.4 Classes de préapprentissage
+
+###### Art. 30 Rattachement
+
+<sup>1</sup> Les classes de préapprentissage sont rattachées au service par l’office et sont organisées dans un cycle d’orientation par régions scolaires.
+
+<sup>2</sup> L’ordonnance concernant les structures suprarégionales du cycle d’orientation du 12 janvier 2011 définit les modalités administratives et financières.
+
+###### Art. 31 Collaboration
+
+<sup>1</sup> Les classes de préapprentissage relèvent de l’enseignement spécialisé en ce qui concerne leur fonctionnement et la pédagogie appliquée.
+
+###### Art. 32 Effectif
+
+<sup>1</sup> Les classes de préapprentissage sont composées, en principe, de huit à douze élèves.
+
+###### Art. 33 Durée
 
 <sup>1</sup> La formation en classe de préapprentissage dure une année.
 
-<sup>2</sup> Dans certaines situations particulières, le Département peut déroger à cette norme.
+<sup>2</sup> Pour des situations particulières, le département peut déroger à cette norme.
 
-# 4 Les institutions scolaires spécialisées
+## 4.3 Mesures renforcées d’enseignement spécialisé
 
-###### Art. 26 Principe
+### 4.3.1 Appui pédagogique renforcé du cycle 1-2-3
 
-<sup>1</sup> L'Etat peut passer convention avec les établissements privés ou publics; en cas de besoin l'Etat doit créer les établissements nécessaires (art. 31 de la loi sur l'instruction publique du 4 juillet 1962).
+###### Art. 34 Généralités
 
-# 5 L'organisation des mesures particulières
+<sup>1</sup> L’appui pédagogique renforcé est destiné aux élèves présentant un retard de développement, en situation de handicap ou d’autres troubles spécifiques importants, intégrés en classe ordinaire.
 
-###### Art. 27 Définition
+<sup>2</sup> Un cadre pédagogique et organisationnel du service précise les modalités de la mise en application.
 
-<sup>1</sup> Les mesures particulières, destinées à favoriser le développement et l'intégration scolaire et socio-professionnelle des jeunes, comprennent notamment:
+### 4.3.2 Classes spécialisées
 
-- a) \* …
-- b) le soutien pédagogique durant la scolarité obligatoire;
-- c) le soutien pédagogique dans le cadre de la formation post-scolaire;
-- d) l'enseignement à domicile ou en établissement hospitalier.
+###### Art. 35 Les classes d’adaptation du cycle 1-2
 
-<sup>2</sup> Les interventions psychothérapeutiques et pédago-thérapeutiques, (notamment la logopédie et la psychomotricité), sont régies par les dispositions émises par les services spécialisés en la matière.
+<sup>1</sup> Les classes d’adaptation du niveau primaire sont composées, en principe, de quatre à huit élèves au bénéfice de mesures renforcées d’enseignement spécialisé.
 
-<sup>3</sup> Ces interventions se pratiquent, en principe, pendant les heures de classe.
+<sup>2</sup> Des intégrations partielles peuvent être organisées.
 
-###### Art. 28 Procédure du choix des mesures particulières
+### 4.3.3 Classes d’adaptation du cycle 3 (CO)
 
-<sup>1</sup> … \*
+###### Art. 36 Organisation
 
-<sup>2</sup> Avant l'application de ces mesures, un examen approfondi par une commission spécialisée permettra de déterminer si des mesures psychothérapeutiques ou pédago-thérapeutiques (logopédie, psychomotricité) sont nécessaires.
+<sup>1</sup> En application de l’article 44 de la loi sur le CO, les classes d’adaptation du cycle d’orientation sont destinées aux élèves ayant des besoins particuliers reconnus.
 
-<sup>3</sup> Pour le soutien pédagogique durant la scolarité obligatoire, et l'enseignement à domicile ou en établissement hospitalier, la commission scolaire, sur préavis de l'office de l'enseignement spécialisé par le conseiller pédagogique de l'enseignement spécialisé, de l'inspecteur et des enseignants concernés, propose aux parents la mesure.
+###### Art. 37 Effectif des classes d’adaptation
 
-<sup>4</sup> Pour le soutien pédagogique dans le cadre de la formation post-scolaire, la commune de domicile, sur préavis de la direction de l'école professionnelle et du maître d'apprentissage, propose aux parents la mesure de soutien.
+<sup>1</sup> Les classes d’adaptation du cycle d’orientation regroupent des élèves au bénéfice d’une décision de mesures renforcées d’enseignement spécialisé.
 
-## 5.1 … \*
+<sup>2</sup> Elles sont composées, en principe, de quatre à huit élèves. La durée de placement en scolarité obligatoire peut se prolonger jusqu’à l’âge de 20 ans.
 
-###### Art. 29 \* …
+### 4.3.4 Les écoles spécialisées
 
-## 5.2 Le soutien pédagogique durant la scolarité obligatoire
+###### Art. 38 Principe
 
-###### Art. 30 Cas concernés
+<sup>1</sup> Les écoles spécialisées regroupent des élèves au bénéfice de mesures renforcées d’enseignement spécialisé.
 
-<sup>1</sup> Un soutien pédagogique est organisé, selon les besoins, à l'intention des élèves de langue étrangère et des élèves dont le milieu familial est dans l'impossibilité d'aider à surmonter le handicap scolaire d'un élève.
+<sup>2</sup> L’effectif des classes des écoles spécialisées varie, en principe, de quatre à dix élèves, en fonction des capacités et des limitations des élèves.
 
-###### Art. 31 Application
+<sup>3</sup> Le département peut établir des conventions avec des établissements privés ou publics. En cas de besoin, le Conseil d’Etat peut créer les établissements nécessaires.
 
-<sup>1</sup> L'application de cette mesure peut se faire en petits groupes (trois à cinq élèves) ou individuellement, en dehors des heures de classe, à domicile ou dans un local mis à disposition par l'autorité scolaire communale.
+###### Art. 39 Participation financière des détenteurs de l’autorité parentale
 
-<sup>2</sup> Pour les élèves de langue étrangère, ce soutien peut se faire durant les heures de classe dans des locaux prévus à cet effet.
+<sup>1</sup> Un arrêté du Conseil d’Etat fixe les montants à charge des parents en cas de prise en charge en structure de jour ou à caractère résidentiel.
 
-<sup>3</sup> Des évaluations périodiques - en principe chaque trimestre - s'effectuent avec la collaboration de l'enseignant titulaire et des parents.
+###### Art. 40 Réévaluation des mesures renforcées
 
-## 5.3 Le soutien pédagogique dans le cadre de la formation post-scolaire
+<sup>1</sup> Pour chaque élève au bénéfice de mesures renforcées d’enseignement spécialisé, la situation est réévaluée par l’office, en principe tous les deux ans.
 
-###### Art. 32 Cas concernés
+<sup>2</sup> En cas de doute, une évaluation par un organe spécialisé reconnu peut être demandée en tout temps.
 
-<sup>1</sup> En complément aux mesures prévues par les dispositions légales en la matière, un soutien pédagogique est organisé, selon les besoins, à l'intention de certains jeunes et notamment pour ceux qui ont déjà bénéficié des mesures particulières ou scolaires et qui, après l'école obligatoire, rencontrent des difficultés dans la poursuite de leur formation.
+# 5 Guichet unique et coordination des mesures particulières
 
-###### Art. 33 Application
+###### Art. 41 Guichet unique - Dépôt des demandes
 
-<sup>1</sup> Cette mesure s'applique individuellement ou par petits groupes (deux ou trois élèves), à domicile ou dans un local mis à disposition par l'autorité scolaire communale.
+<sup>1</sup> Lorsqu’un enfant a commencé l’école ou qu’il se situe dans la phase de préparation de l’entrée en scolarisation, les demandes relatives à une éventuelle prise en charge en mesure d’aide ou d’enseignement spécialisé sont déposées auprès de la direction d’école de l’établissement concerné selon le principe du guichet unique conformément au concept cantonal sur la pédagogie spécialisée du 10 décembre 2014.
 
-<sup>2</sup> Des évaluations intermédiaires, durant l'année, se font par le maître de soutien en collaboration avec la direction de l'école professionnelle, les parents et le maître d'apprentissage.
+###### Art. 42 Traitement des demandes d’aide et d’enseignement spécialisé
 
-<sup>3</sup> Au terme d'une année, une évaluation est effectuée par le maître de soutien, le représentant de l'école professionnelle et le jeune, avec la collaboration des parents et du maître d'apprentissage.
+<sup>1</sup> Sur la base des demandes déposées, la direction d’école est compétente pour l’ensemble des élèves de son établissement, en particulier:
 
-## 5.4 L'enseignement à domicile ou en établissement hospitalier
+- a) elle organise la procédure interne pour décider, au niveau primaire, quels élèves peuvent bénéficier d’appui pédagogique intégré ou des mesures d’aides, en application de l’article 17 de la loi sur l’école primaire;
+- b) elle décide quels élèves peuvent bénéficier des mesures d’aide, dans le cadre des périodes octroyées annuellement par le service;
+- c) elle s’assure de l’application des articles 45 et 46 de la loi sur le CO, définissant les élèves concernés par les mesures d’enseignement spécialisé au cycle d’orientation;
+- d) elle soumet au conseiller pédagogique de l’office les demandes de mesures renforcées d’enseignement spécialisé pour analyse et traitement. Une procédure d’évaluation standardisée (PES), telle que définie par l’Accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée du 25 octobre 2007, est mise en place.
 
-###### Art. 34 Population
+###### Art. 43 Coordination des mesures d’aide et d’enseignement spécialisé avec les autres mesures de pédagogie spécialisée
 
-<sup>1</sup> L'enseignement à domicile ou en établissement hospitalier est destiné aux élèves dont l'état ne permet pas les déplacements, mais qui seraient en mesure de bénéficier d'un enseignement.
+<sup>1</sup> La direction d’école met en place et préside des séances pluridisciplinaires pour assurer la coordination des mesures d’aide et d’enseignement spécialisé ordinaire avec les autres mesures de pédagogie spécialisée, en particulier:
 
-###### Art. 35 Organisation
+- a) les demandes de mesures pédago-thérapeutiques;
+- b) les autres mesures et demandes d’analyse;
+- c) les situations complexes d’élèves, notamment celles demandant la mise en place de plusieurs mesures de pédagogie spécialisée.
 
-<sup>1</sup> L'application de cet enseignement peut être introduite dès la première semaine d'absence et pour une durée minimale de quinze jours.
+<sup>2</sup> La séance pluridisciplinaire d’analyse réunit en règle générale un représentant des enseignants spécialisés de la région scolaire ainsi que le ou les référents du centre pour le développement et la thérapie de l’enfant et de l’adolescent (ci-après: le CDTEA) pour la région scolaire.
 
-<sup>2</sup> La fréquence hebdomadaire et la durée des cours seront adaptées aux conditions et aux besoins du patient.
+<sup>3</sup> Selon les besoins, la direction d’école peut inviter d’autres membres du corps enseignant ou des personnes externes.
 
-<sup>3</sup> Sur la demande des parents ou de la commission scolaire, le Département de l'instruction publique décide des modalités d'application de cette mesure.
+<sup>4</sup> La fréquence des séances est décidée par la direction d’école, en fonction du nombre, de l’urgence et de la gravité des situations signalées.
 
-# 6 Dispositions finales
+###### Art. 44 Mesures pédago-thérapeutiques et mesures médicales
 
-###### Art. 36 Droit de recours
+<sup>1</sup> Les interventions pédago-thérapeutiques, notamment la logopédie et la psychomotricité, le conseil et le soutien psychologique, sont régies par les dispositions légales spécifiques, en particulier la loi en faveur de la jeunesse du 11 mai 2000.
 
-<sup>1</sup> Les voies de recours sont traitées dans la loi.
+<sup>2</sup> Le CDTEA est le partenaire privilégié de l’école pour tout besoin pédagogique particulier à caractère thérapeutique des élèves de la région scolaire. Toutefois, certaines écoles spécialisées disposent également de ressources pédago-thérapeutiques.
 
-###### Art. 37 Disposition particulière
+<sup>3</sup> En respect du principe de proximité, les interventions du CDTEA se dispensent, en principe, le plus près possible du lieu de scolarisation des élèves, en règle générale dans un local d’un établissement de la région scolaire mis à disposition par l’autorité locale.
 
-<sup>1</sup> Les dispositions non prévues dans ce règlement relèvent de la compétence du Département.
+<sup>4</sup> Avec l’accord écrit des détenteurs de l’autorité parentale, l’école collabore avec les médecins et les spécialistes en charge du suivi de l’enfant ou du jeune.
 
-###### Art. 38 Entrée en vigueur
+# 6 Voies de droit
 
-<sup>1</sup> Le présent règlement entre en vigueur dès sa parution dans le Bulletin officiel.
+###### Art. 45 Droit de recours
 
-RCV RO/AGS 1987 f 231 | d 243
+<sup>1</sup> Les décisions de la direction d’école peuvent faire l’objet d’un recours auprès de l’inspecteur scolaire.
+
+<sup>2</sup> Les décisions de l’office et du département peuvent faire l’objet d’un recours auprès du Conseil d’Etat.
+
+<sup>3</sup> La procédure de recours est régie par la loi sur la procédure et la juridiction administratives du 6 octobre 1976 (LPJA).
+
+# T1 Disposition transitoire
+
+###### Art. T1-1
+
+<sup>1</sup> La présente ordonnance s’applique dès son entrée en vigueur aux mesures visées à ses articles 7 à 40.
+
+<sup>2</sup> Pour les mesures mises en place antérieurement, l’ancien droit demeure valable pour une durée maximale de 3 mois.
+
+<sup>3</sup> La décision du Conseil d’Etat du 16 juin 1993 demeure applicable jusqu’à l’adoption de l’arrêté selon l’art. 39 de la présente ordonnance.
+
+RCV BO/Abl. 40/2017
 
 # Tableau des modifications par date de décision
 
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
-| 25.02.1987 | 20.03.1987 | Acte législatif | première version | RO/AGS 1987 f 231 \| d 243 |
-| 08.07.1992 | 01.09.1992 | Art. 4 al. 2 | abrogé | RO/AGS 1992 f 423 \| d 442 |
-| 09.05.2001 | 01.06.2001 | Art. 27 al. 1, a) | abrogé | RO/AGS 2001 f 123 \| d 128 |
-| 09.05.2001 | 01.06.2001 | Art. 28 al. 1 | abrogé | RO/AGS 2001 f 123 \| d 128 |
-| 09.05.2001 | 01.06.2001 | Titre 5.1 | abrogé | RO/AGS 2001 f 123 \| d 128 |
-| 09.05.2001 | 01.06.2001 | Art. 29 | abrogé | RO/AGS 2001 f 123 \| d 128 |
-| 22.10.2008 | 07.11.2008 | Art. 3 | abrogé | BO/Abl. 45/2008 |
+| 27.09.2017 | 01.09.2017 | Acte législatif | première version | BO/Abl. 40/2017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
-| Acte législatif | 25.02.1987 | 20.03.1987 | première version | RO/AGS 1987 f 231 \| d 243 |
-| Art. 3 | 22.10.2008 | 07.11.2008 | abrogé | BO/Abl. 45/2008 |
-| Art. 4 al. 2 | 08.07.1992 | 01.09.1992 | abrogé | RO/AGS 1992 f 423 \| d 442 |
-| Art. 27 al. 1, a) | 09.05.2001 | 01.06.2001 | abrogé | RO/AGS 2001 f 123 \| d 128 |
-| Art. 28 al. 1 | 09.05.2001 | 01.06.2001 | abrogé | RO/AGS 2001 f 123 \| d 128 |
-| Titre 5.1 | 09.05.2001 | 01.06.2001 | abrogé | RO/AGS 2001 f 123 \| d 128 |
-| Art. 29 | 09.05.2001 | 01.06.2001 | abrogé | RO/AGS 2001 f 123 \| d 128 |
+| Acte législatif | 27.09.2017 | 01.09.2017 | première version | BO/Abl. 40/2017 |
+
+[^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction, vise indifféremment l’homme ou la femme.
