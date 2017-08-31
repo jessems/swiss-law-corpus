@@ -5,5166 +5,2162 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/823"
 title: "Loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée et du DDPS (LSIA)"
 short: "LSIA"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-823-20170101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20170901/fr/xml/fedlex-data-admin-ch-eli-cc-2009-823-20170901-fr-xml-1.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur les systèmes d’information de l’armée
-
 510.91
+
+Loi fédérale<br>sur les systèmes d’information de l’armée**<sup>[^1]∗</sup>**
 
 (LSIA)
-du 3 octobre 2008 (Etat le 1er janvier 2017)
+
+du 3 octobre 2008 (Etat le 1<sup>er</sup> septembre 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 40, al. 2, et 60, al. 1, de la Constitution1,
-vu le message du Conseil fédéral du 7 mars 20082,
+
+vu les art. 40, al. 2, et 60, al. 1, de la Constitution[^2],<br>vu le message du Conseil fédéral du 7 mars 2008[^3],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet et champ d’application
 
-Art. 1
+<sup>1</sup>
 
-Objet et champ d’application
+La présente loi règle le traitement des données sensibles et des profils de la personnalité (données) dans les systèmes d’information et lors de l’engagement de moyens de surveillance de l’armée et de l’administration militaire par:
 
-1 La présente loi règle le traitement des données sensibles et des profils de la per-
+- a. les autorités fédérales et cantonales;
+- b. les commandants et les organes de commandement de l’armée (commandements militaires);
+- c. les autres militaires;
+- d. les tiers accomplissant des tâches liées au domaine militaire.
 
-sonnalité (données) dans les systèmes d’information et lors de l’engagement de
-moyens de surveillance de l’armée et de l’administration militaire par:
-a.
+<sup>2</sup> Elle ne s’applique pas au service de renseignements.
 
-les autorités fédérales et cantonales;
+<sup>3</sup> Dans la mesure où la présente loi ne contient pas de dispositions spécifiques, la loi fédérale du 19 juin 1992 sur la protection des données[^4] est applicable.
 
-b.
+###### Art. 2 Principes du traitement des données
 
-les commandants et les organes de commandement de l’armée (commandements militaires);
+<sup>1</sup>
 
-c.
+Les services et personnes visés à l’art. 1, al. 1, peuvent, pour accomplir leurs tâches légales ou contractuelles:
 
-les autres militaires;
+- a. traiter des données, et en particulier les rendre accessibles en ligne, dans la mesure où la présente loi ou une autre loi fédérale le prévoit expressément;
+- b. utiliser le numéro d’assuré de l’assurance vieillesse et survivants (numéro d’assuré AVS) prévu dans la loi fédérale du 20 décembre 1946 sur l’assurance vieillesse et survivants[^5];
+- c. communiquer sous forme électronique les données, pour autant qu’un niveau de protection adéquat contre tout traitement non autorisé soit assuré.
 
-d.
+<sup>2</sup> Les services et personnes auprès desquels les données peuvent être collectées sont tenus de les communiquer gratuitement.
 
-les tiers accomplissant des tâches liées au domaine militaire.
+<sup>3</sup> Les données peuvent être traitées sous forme non électronique pour atteindre les mêmes buts.
 
-2 Elle ne s’applique pas au service de renseignements.
-3 Dans la mesure où la présente loi ne contient pas de dispositions spécifiques, la loi
-fédérale du 19 juin 1992 sur la protection des données3 est applicable.
+<sup>4</sup> Lorsque la déclaration des données est volontaire, le service ou la personne qui les demande l’indique expressément.
 
-Art. 2
+<sup>5</sup> Les images qui montrent des personnes en service militaire clairement identifiables ne peuvent être publiées qu’avec leur consentement écrit.
 
-Principes du traitement des données
+###### Art. 2a[^6] Traitement des données biométriques
 
-1 Les services et personnes visés à l’art. 1, al. 1, peuvent, pour accomplir leurs tâches
+<sup>1</sup>
 
-légales ou contractuelles:
-a.
+Les organes responsables en vertu de la présente loi peuvent traiter, à des fins de contrôle, les données biométriques des personnes autorisées à accéder:
 
-traiter des données, et en particulier les rendre accessibles en ligne, dans la
-mesure où la présente loi ou une autre loi fédérale le prévoit expressément;
+- a. aux installations dignes de protection;
+- b. aux systèmes d’information traitant des données sensibles ou des informations classifiées SECRET ou CONFIDENTIEL;
+- c. à l’infrastructure électronique mobile ou stationnaire traitant des données sensibles ou des informations classifiées SECRET ou CONFIDENTIEL.
 
-b.
+<sup>2</sup> Le Conseil fédéral détermine, pour chaque système d’information, les données biométriques dont le traitement est autorisé.
 
-utiliser le numéro d’assuré de l’assurance vieillesse et survivants (numéro
-d’assuré AVS) prévu dans la loi fédérale du 20 décembre 1946 sur l’assurance vieillesse et survivants4;
+<sup>3</sup> Les données biométriques enregistrées sont détruites un an après la fin de la validité de l’autorisation d’accès.
 
-RO 2009 6617
-
-Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
-1
-RS 101
-2
-FF 2008 2841
-3
-RS 235.1
-4
-RS 831.10
+<sup>4</sup> Les données enregistrées lors de la reconnaissance biométrique sont détruites un an après leur enregistrement.
 
-1
+###### Art. 3 Exploitation des systèmes d’information
 
-510.91
-c.
+Les systèmes d’information sont exploités en tant qu’applications autonomes ou sur la plateforme bureautique de la Base d’aide au commandement de l’armée.
 
-Organisation et administration militaires
+###### Art. 4 Mise en réseau de systèmes d’information
 
-communiquer sous forme électronique les données, pour autant qu’un niveau
-de protection adéquat contre tout traitement non autorisé soit assuré.
+<sup>1</sup> Les systèmes d’information sont exploités en réseau par les Groupements Défense et armasuisse, conformément aux chap. 2 à 6.
 
-2 Les services et personnes auprès desquels les données peuvent être collectées sont
+<sup>2</sup>
 
-tenus de les communiquer gratuitement.
-3 Les données peuvent être traitées sous forme non électronique pour atteindre les
+Ils sont mis en réseau de manière que les services et personnes compétents puissent:
 
-mêmes buts.
-4 Lorsque la déclaration des données est volontaire, le service ou la personne qui les
+- a. vérifier, en une seule opération de recherche, si les personnes dont ils ont besoin des données pour accomplir leurs tâches légales ou contractuelles figurent dans les systèmes d’information auxquels ils ont accès;
+- b. transférer d’un système à un autre les données dont l’enregistrement est autorisé dans plusieurs systèmes d’information.
 
-demande l’indique expressément.
-5 Les images qui montrent des personnes en service militaire clairement identifiables
+###### Art. 5 Modification des systèmes d’information
 
-ne peuvent être publiées qu’avec leur consentement écrit.
-Art. 2a5
+Le Conseil fédéral peut regrouper, remplacer ou supprimer des systèmes d’information, pour autant que ces modifications n’élargissent ni l’ampleur ni le but du traitement des données, en particulier les droits d’accès.
 
-Traitement des données biométriques
+###### Art. 6 Traitement des données dans le cadre de la coopération internationale
 
-1 Les organes responsables en vertu de la présente loi peuvent traiter, à des fins de
+<sup>1</sup> Les autorités compétentes et les commandements militaires peuvent traiter des données dans le cadre de la coopération avec les autorités et les commandements militaires d’autres pays, ainsi qu’avec les organisations internationales, si une loi ou un traité international sujet au référendum le prévoit.
 
-contrôle, les données biométriques des personnes autorisées à accéder:
-a.
+<sup>2</sup> Les autorités et les commandements militaires d’autres pays, ainsi que les organisations internationales, ne sont en droit de consulter en ligne les données que si une loi ou un traité international sujet au référendum le prévoit.
 
-aux installations dignes de protection;
+###### Art. 7 Traitement des données aux fins de contrôle interne et de travaux sur les systèmes d’information
 
-b.
+<sup>1</sup> Les services de contrôle internes à l’armée ou à l’administration, ainsi que les services et personnes[^7] internes à l’armée ou à l’administration chargés de vérifier l’application des dispositions sur la protection des données, peuvent traiter des données pour accomplir leurs tâches de contrôle.
 
-aux systèmes d’information traitant des données sensibles ou des informations classifiées SECRET ou CONFIDENTIEL;
+<sup>2</sup> Les personnes chargées de la maintenance, de la gestion et de la programmation ne peuvent traiter des données que si elles sont absolument nécessaires à l’accomplissement de leurs tâches et que la sécurité des données est garantie. Il ne doit en résulter aucune modification des données.
 
-c.
+###### Art. 8 Conservation, effacement, archivage et destruction des données
 
-à l’infrastructure électronique mobile ou stationnaire traitant des données
-sensibles ou des informations classifiées SECRET ou CONFIDENTIEL.
+<sup>1</sup> Les données sont conservées tant qu’elles sont nécessaires.
 
-2 Le Conseil fédéral détermine, pour chaque système d’information, les données
+<sup>2</sup> Les données qui ne sont plus nécessaires sont effacées; les données interdépendantes enregistrées dans un système d’information sont effacées en bloc dès que la durée de conservation de toutes les données concernées est échue.
 
-biométriques dont le traitement est autorisé.
-3 Les données biométriques enregistrées sont détruites un an après la fin de la vali-
+<sup>3</sup> Les données visées à l’al. 2 sont proposées aux Archives fédérales avec les documents qui s’y rattachent. Les données et les documents que les Archives fédérales jugent sans valeur archivistique sont détruits.
 
-dité de l’autorisation d’accès.
-4 Les données enregistrées lors de la reconnaissance biométrique sont détruites un an
+###### Art. 9 Obligation de rendre les données anonymes
 
-après leur enregistrement.
-Art. 3
+<sup>1</sup> Les données nécessaires à des fins de statistique, de recherche, d’analyse des engagements ou de garantie de qualité sont rendues anonymes.
 
-Exploitation des systèmes d’information
+<sup>2</sup> Les tests relatifs au développement ou à la migration du système ne peuvent être effectués qu’au moyen de données anonymes ou fictives.
 
-Les systèmes d’information sont exploités en tant qu’applications autonomes ou sur
-la plateforme bureautique de la Base d’aide au commandement de l’armée.
-Art. 4
-
-Mise en réseau de systèmes d’information
-
-1 Les systèmes d’information sont exploités en réseau par les Groupements Défense
-
-et armasuisse, conformément aux chap. 2 à 6.
-2 Ils sont mis en réseau de manière que les services et personnes compétents puissent:
-
-a.
-
-5
-
-2
-
-vérifier, en une seule opération de recherche, si les personnes dont ils ont
-besoin des données pour accomplir leurs tâches légales ou contractuelles
-figurent dans les systèmes d’information auxquels ils ont accès;
-Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-
-Systèmes d’information de l’armée. LF
-
-b.
-
-Art. 5
-
-510.91
-
-transférer d’un système à un autre les données dont l’enregistrement est
-autorisé dans plusieurs systèmes d’information.
-Modification des systèmes d’information
-
-Le Conseil fédéral peut regrouper, remplacer ou supprimer des systèmes d’information, pour autant que ces modifications n’élargissent ni l’ampleur ni le but du
-traitement des données, en particulier les droits d’accès.
-Art. 6
-
-Traitement des données dans le cadre de la coopération
-internationale
-
-1 Les autorités compétentes et les commandements militaires peuvent traiter des
-
-données dans le cadre de la coopération avec les autorités et les commandements
-militaires d’autres pays, ainsi qu’avec les organisations internationales, si une loi ou
-un traité international sujet au référendum le prévoit.
-2 Les autorités et les commandements militaires d’autres pays, ainsi que les organi-
-
-sations internationales, ne sont en droit de consulter en ligne les données que si une
-loi ou un traité international sujet au référendum le prévoit.
-Art. 7
-
-Traitement des données aux fins de contrôle interne et de travaux sur
-les systèmes d’information
-
-1 Les services de contrôle internes à l’armée ou à l’administration, ainsi que les
-
-services et personnes6 internes à l’armée ou à l’administration chargés de vérifier
-l’application des dispositions sur la protection des données, peuvent traiter des
-données pour accomplir leurs tâches de contrôle.
-2 Les personnes chargées de la maintenance, de la gestion et de la programmation ne
-
-peuvent traiter des données que si elles sont absolument nécessaires à l’accomplissement de leurs tâches et que la sécurité des données est garantie. Il ne doit en résulter aucune modification des données.
-Art. 8
-
-Conservation, effacement, archivage et destruction des données
-
-1 Les données sont conservées tant qu’elles sont nécessaires.
-2 Les données qui ne sont plus nécessaires sont effacées; les données interdépen-
-
-dantes enregistrées dans un système d’information sont effacées en bloc dès que la
-durée de conservation de toutes les données concernées est échue.
-3 Les données visées à l’al. 2 sont proposées aux Archives fédérales avec les docu-
-
-ments qui s’y rattachent. Les données et les documents que les Archives fédérales
-jugent sans valeur archivistique sont détruits.
-
-6
-
-Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans
-tout le texte.
-
-3
-
-510.91
-
-Organisation et administration militaires
-
-Art. 9
-
-Obligation de rendre les données anonymes
-
-1 Les données nécessaires à des fins de statistique, de recherche, d’analyse des
-
-engagements ou de garantie de qualité sont rendues anonymes.
-2 Les tests relatifs au développement ou à la migration du système ne peuvent être
-
-effectués qu’au moyen de données anonymes ou fictives.
-Art. 10
-
-Données dont le traitement est interdit
+###### Art. 10 Données dont le traitement est interdit
 
 Il est interdit de traiter les données sur:
-a.
 
-les opinions ou les activités religieuses, à l’exception de la confession;
+- a. les opinions ou les activités religieuses, à l’exception de la confession;
+- b. les opinions ou les activités philosophiques, politiques ou syndicales;
+- c. l’appartenance à une race.
 
-b.
+###### Art. 11 Données dont le traitement est restreint
 
-les opinions ou les activités philosophiques, politiques ou syndicales;
+<sup>1</sup> Les données sur la sphère intime ne peuvent être communiquées ou rendues accessibles en ligne que sous la forme de chiffres. Elles sont conservées cinq ans au plus.
 
-c.
+<sup>2</sup>
 
-l’appartenance à une race.
+Les profils de la personnalité ne peuvent être conservés au-delà de:
 
-Art. 11
+- a. la libération de l’obligation de servir dans l’armée[^8];
+- b. un délai de cinq ans à compter de la fin de l’engagement auprès du Groupement Défense.
 
-Données dont le traitement est restreint
+# Chapitre 2 Systèmes d’information sur le personnel
 
-1 Les données sur la sphère intime ne peuvent être communiquées ou rendues acces-
+## Section 1 Système d’information sur le personnel de l’armée et de la protection civile[^9]
 
-sibles en ligne que sous la forme de chiffres. Elles sont conservées cinq ans au plus.
-2 Les profils de la personnalité ne peuvent être conservés au-delà de:
+###### Art. 12[^10] Organe responsable
 
-a.
+Le Groupement Défense exploite le Système d’information sur le personnel de l’armée et de la protection civile (SIPA).
 
-la libération de l’obligation de servir dans l’armée7;
-
-b.
-
-un délai de cinq ans à compter de la fin de l’engagement auprès du Groupement Défense.
-
-Chapitre 2 Systèmes d’information sur le personnel
-Section 1
-Système d’information sur le personnel de l’armée et
-de la protection civile8
-Art. 129
-
-Organe responsable
-
-Le Groupement Défense exploite le Système d’information sur le personnel de
-l’armée et de la protection civile (SIPA).
-Art. 1310
-
-But
+###### Art. 13[^11] But
 
 Le SIPA sert à l’accomplissement des tâches suivantes:
-7
 
-8
-9
-10
+- a. recenser les conscrits avant le recrutement;
+- b. recruter les conscrits et le personnel pour la promotion de la paix;
+- c. admettre les Suissesses ainsi que les Suisses et Suissesses de l’étranger au service militaire;
+- d. procéder à l’affectation et à l’attribution à l’armée ou à la protection civile;
+- e. vérifier l’accomplissement de l’obligation de servir dans l’armée ou dans la protection civile;
+- f. empêcher le recours abusif au régime des allocations pour perte de gain à l’armée ou à la protection civile;
+- g. vérifier l’engagement volontaire dans l’armée ou dans la protection civile;
+- h. planifier, gérer et contrôler les effectifs de l’armée et de la protection civile;
+- i. convoquer la troupe, déplacer les services d’instruction et octroyer les dispenses ou les mises en congé du service d’appui ou du service actif à l’armée;
+- j. convoquer la troupe, déplacer les services d’instruction et octroyer les dispenses ou les mises en congé du service de protection civile;
+- k. gérer le service des militaires et des personnes astreintes à la protection civile décédés ou disparus;
+- l. empêcher une utilisation abusive de l’arme personnelle;
+- m. sélectionner les cadres, contrôler la procédure régissant les qualifications et les mutations et contrôler les promotions et les nominations à l’armée et à la protection civile.
+
+###### Art. 14[^12] Données
+
+<sup>1</sup>
+
+Le SIPA contient les données ci-après sur les conscrits, les personnes astreintes au service militaire, le personnel pour la promotion de la paix et les civils qui sont pris en charge par la troupe ou qui participent à un engagement de l’armée de durée déterminée:
 
-4
+- a. les décisions portant sur l’aptitude au service militaire ou au service de protection civile, le profil de prestations et l’affectation;
+- b. les données sur le potentiel à exercer une fonction de cadre et sur l’appréciation en vue d’une fonction de cadre ainsi que les données sur l’état de service;
+- c. les données sur l’aptitude à exercer certaines fonctions ou des fonctions spéciales aux exigences supérieures si l’aptitude ne ressort pas du profil de prestations;
+- d. les données sur le statut militaire et sur l’admission au service civil;
+- e. les données sur les notifications de service et les prestations;
+- f. les données de contrôle relatives aux recherches sur le lieu de séjour;
+- g. les données résultant du contrôle de sécurité relatif aux personnes, avec la décision y relative;
+- h. les données sur les infractions ainsi que les décisions et mesures pénales;
+- i. les données sur les procédures et décisions de recours;
+- j. les données fournies volontairement par la personne concernée;
+- k. les données destinées au service responsable des militaires décédés ou disparus;
+- l. les données sur la remise et la reprise des armes personnelles et des armes en prêt ainsi que les décisions relatives à leur reprise préventive et à leur retrait;
+- m. les données sur les procédures pénales menées contre des militaires ou des conscrits et les annonces visées à l’art. 113, al. 7 et 8, de la loi du 3 février 1995 sur l’armée (LAAM)[^13] si des signes ou des indices sérieux laissent présumer que la personne concernée pourrait utiliser son arme personnelle de manière dangereuse, pour elle-même ou pour un tiers.
 
-Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. aux art.
-mentionnés dans ce RO.
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+<sup>2</sup>
 
-Systèmes d’information de l’armée. LF
+Le SIPA contient les données ci-après sur les personnes astreintes au service civil:
 
-510.91
+- a. les décisions sur l’admission et l’annulation de l’admission au service civil;
+- b. les données fournies volontairement par la personne concernée.
 
-a.
+<sup>3</sup>
 
-recenser les conscrits avant le recrutement;
+Il contient les données ci-après sur les personnes astreintes au service de protection civile:
 
-b.
+- a. les décisions portant sur l’aptitude au service de protection civile, le profil de prestations et l’affectation;
+- b. les données sur le potentiel pour devenir cadre et sur l’appréciation en vue d’une fonction de cadre ainsi que les données sur l’état de service;
+- c. les données sur l’aptitude à exercer certaines fonctions ou des fonctions spéciales aux exigences supérieures si l’aptitude ne ressort pas du profil de prestations;
+- d. les données sur l’affectation à une fonction de base, l’incorporation, la fonction et le grade;
+- e. les données sur l’équipement personnel;
+- f. les données sur les notifications de service et les prestations;
+- g. les données résultant du contrôle de sécurité relatif aux personnes, avec la décision y relative;
+- h. les données sur les infractions ainsi que les décisions et mesures pénales;
+- i. les données sur les procédures et décisions de recours;
+- j. les données fournies volontairement par la personne concernée;
+- k. les données destinées au service des personnes astreintes au service de protection civile décédées ou disparues;
+- l. les données de contrôle relatives aux recherches sur le lieu de séjour.
 
-recruter les conscrits et le personnel pour la promotion de la paix;
+###### Art. 15 Collecte des données
 
-c.
+<sup>1</sup>
 
-admettre les Suissesses ainsi que les Suisses et Suissesses de l’étranger au
-service militaire;
+Le Groupement Défense, les commandants d’arrondissement ainsi que les services fédéraux et cantonaux chargés de la protection civile collectent les données destinées à être versées au SIPA auprès des services et personnes suivants:[^14]
 
-d.
+- a. la personne concernée ou ses représentants légaux;
+- b.[^15] les autorités responsables des registres des habitants en vertu de la loi du 23 juin 2006 sur l’harmonisation de registres[^16];
+- c. les commandements militaires;
+- d. les services fédéraux et cantonaux compétents;
+- e. les autorités pénales civiles ou militaires et les autorités chargées du contentieux administratif;
+- f. les supérieurs militaires et, avec le consentement de la personne concernée, les supérieurs civils;
+- g. les personnes de référence désignées par la personne concernée.
 
-procéder à l’affectation et à l’attribution à l’armée ou à la protection civile;
+<sup>2</sup>
 
-e.
+Le SIPA peut être mis en réseau avec les systèmes d’information fédéraux et cantonaux suivants de manière que les services et personnes compétents puissent transférer d’un système à un autre les données dont l’enregistrement est autorisé dans les deux systèmes:
 
-vérifier l’accomplissement de l’obligation de servir dans l’armée ou dans la
-protection civile;
+- a. les systèmes de gestion des cours (art. 72, al. 1<sup>bis</sup>, de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^17]);
+- b. les systèmes d’information cantonaux utilisés pour les contrôles, la comptabilité et l’alarme dans le cadre de la protection civile;
+- c. les systèmes d’information des communes et des administrations militaires cantonales.[^18]
 
-f.
+<sup>3</sup> Le SIPA peut également être mis en réseau avec le registre central des prestations en cours (art. 71, al. 4, let. b, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^19]) de manière que les services et personnes compétents puissent transférer du SIPA à ce registre des données dont l’enregistrement est autorisé dans le registre.[^20]
 
-empêcher le recours abusif au régime des allocations pour perte de gain à
-l’armée ou à la protection civile;
+###### Art. 16 Communication des données
 
-g.
+<sup>1</sup>
 
-vérifier l’engagement volontaire dans l’armée ou dans la protection civile;
+Le Groupement Défense donne accès en ligne aux données du SIPA aux services suivants:[^21]
 
-h.
+- a. les autorités militaires;
+- b. les commandements militaires;
+- b<sup>bis</sup>.[^22] les services chargés du recrutement;
+- c. les services fédéraux et cantonaux chargés de la perception de la taxe d’exemption de l’obligation de servir;
+- d. la justice militaire;
+- e. l’Office fédéral du service civil (CIVI)[^23];
+- f.[^24] les services fédéraux et les services cantonaux chargés de la protection civile;
+- g.[^25] les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes;
+- h.[^26] la Centrale de compensation, pour empêcher les abus en matière de régime des allocations pour perte de gain;
+- i.[^27] le Service de renseignement de la Confédération, en vue d’identifier les personnes qui, sur la base de renseignements sur les menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1, let*.*a, de la loi fédérale du 25 septembre 2015 sur le renseignement[^28] pourraient également représenter une menace pour la sécurité de l’armée;
+- j.[^29] l’assurance militaire, lorsque ces données sont nécessaires au traitement des cas d’assurance.
 
-planifier, gérer et contrôler les effectifs de l’armée et de la protection civile;
+<sup>1bis</sup> La Centrale de compensation peut communiquer les données visées à l’al. 1, let. h, aux caisses de compensation de l’AVS compétentes.[^30]
 
-i.
+<sup>2</sup>
 
-convoquer la troupe, déplacer les services d’instruction et octroyer les dispenses ou les mises en congé du service d’appui ou du service actif à
-l’armée;
+Le Groupement Défense ainsi que les services fédéraux et cantonaux chargés de la protection civile communiquent les données du SIPA relevant de leur domaine aux services et personnes suivants:[^31]
 
-j.
+- a.
+  les autorités d’instruction ou de poursuite pénales, dans les cas suivants:
+  - 1. ces données sont nécessaires à l’instruction et la gravité ou le caractère du délit en justifient la communication,
+  - 2.[^32] une infraction soumise à la juridiction civile a été commise durant le service militaire ou le service de protection civile;
+- b.[^33] …
+- c. l’Administration fédérale des douanes, lorsque ces données sont nécessaires à l’engagement de militaires dans des missions de soutien;
+- d. des tiers, lorsque ces données sont nécessaires à l’accomplissement de leurs tâches légales ou contractuelles.
 
-convoquer la troupe, déplacer les services d’instruction et octroyer les dispenses ou les mises en congé du service de protection civile;
+<sup>3</sup>
 
-k.
+Le Groupement Défense communique les données ci-après du SIPA aux services et personnes suivants:[^34]
 
-gérer le service des militaires et des personnes astreintes à la protection
-civile décédés ou disparus;
+- a. les associations militaires et les sociétés de tir: l’adresse, le grade et l’incorporation des personnes astreintes au service militaire, pour le recrutement de membres ou la souscription d’abonnements, ainsi que pour les activités hors du service;
+- b. les médias: le nom, le grade et l’incorporation en cas de promotion ou de nomination;
+- c.[^35] le service fédéral chargé du casier judiciaire: l’identité des personnes visées par la communication prévue à l’art. 367, al. 2<sup>quater</sup>, du code pénal[^36];
+- d. le service compétent chargé du marquage des uniformes et du matériel personnel: le nom et le prénom, ainsi que, pour le matériel personnel, le numéro d’assuré AVS;
+- e.[^37] l’Office central des armes et les autorités cantonales compétentes: la décision attestant l’existence de motifs qui s’opposent à la remise d’une arme personnelle ou justifient sa reprise préventive ou son retrait.
 
-l.
+<sup>3bis</sup> La communication des données visées à l’al. 3, let. e, à la banque de données visée à l’art. 32*a*, al. 1, let. d, de la loi du 20 juin 1997 sur les armes (LArm)[^38] est effectuée par le Système d’information pour la gestion intégrée des ressources (PSN).[^39]
 
-empêcher une utilisation abusive de l’arme personnelle;
+<sup>4</sup> Les militaires peuvent faire interdire en tout temps la communication des données visées à l’al. 3, let. a et b, en déposant une déclaration écrite auprès du Groupement Défense.[^40]
 
-m. sélectionner les cadres, contrôler la procédure régissant les qualifications et
-les mutations et contrôler les promotions et les nominations à l’armée et à la
-protection civile.
-Art. 1411
+###### Art. 17 Conservation des données
 
-Données
+<sup>1</sup>
 
-1 Le SIPA contient les données ci-après sur les conscrits, les personnes astreintes au
+Les données du SIPA relatives à des infractions, des décisions ou des mesures pénales peuvent être conservées si elles ont fondé:
 
-service militaire, le personnel pour la promotion de la paix et les civils qui sont pris
-en charge par la troupe ou qui participent à un engagement de l’armée de durée
-déterminée:
+- a.[^41] une décision de non-recrutement, d’exclusion ou de dégradation au sens de la LAAM[^42];
+- b. une décision relative à l’aptitude à la promotion ou à la nomination au sens de la LAAM;
+- c. le refus de délivrer la déclaration de sécurité lors d’un contrôle de sécurité relatif aux personnes ou la délivrance d’une déclaration assortie d’une réserve;
+- d. une décision attestant l’existence de motifs qui empêchent la remise de l’arme personnelle;
+- e.[^43] une décision d’exclusion de la protection civile prise en vertu de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^44].
 
-11
+<sup>2</sup> Les données relatives aux tirs obligatoires hors du service sont conservées cinq ans à compter de leur enregistrement.
 
-a.
+<sup>3</sup> Les données relatives à la libération de la nationalité suisse ou au décès sont conservées jusqu’à l’année au cours de laquelle la personne concernée aurait été libérée de l’obligation de servir dans l’armée ou dans la protection civile pour raison d’âge.
 
-les décisions portant sur l’aptitude au service militaire ou au service de protection civile, le profil de prestations et l’affectation;
+<sup>4</sup> Les données fournies volontairement sont détruites à la demande de la personne concernée.
 
-b.
+<sup>4bis</sup> Les données relatives à la reprise préventive et au retrait de l’arme personnelle ou de l’arme en prêt et aux circonstances qui ont conduit à cette décision sont conservées 20 ans à compter de la libération des obligations militaires.[^45]
 
-les données sur le potentiel à exercer une fonction de cadre et sur
-l’appréciation en vue d’une fonction de cadre ainsi que les données sur l’état
-de service;
+<sup>5</sup> Les autres données du SIPA sont conservées durant cinq ans à compter de la libération de l’obligation de servir dans l’armée ou dans la protection civile.[^46]
 
-c.
+## Section 2 Système d’information sur le recrutement
 
-les données sur l’aptitude à exercer certaines fonctions ou des fonctions spéciales aux exigences supérieures si l’aptitude ne ressort pas du profil de prestations;
+###### Art. 18 Organe responsable
 
-d.
+Le Groupement Défense[^47] exploite le Système d’information sur le recrutement (SIR).
 
-les données sur le statut militaire et sur l’admission au service civil;
+###### Art. 19 But
 
-Nouvelle teneur selon le ch. II de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+Le SIR sert au recrutement des conscrits et du personnel pour la promotion de la paix.
 
-5
+###### Art. 20 Données
 
-510.91
+<sup>1</sup>
 
-Organisation et administration militaires
+Le SIR contient les données ci-après sur les conscrits et le personnel pour la promotion de la paix:
 
-e.
+- a. les décisions portant sur l’aptitude au service militaire ou au service de protection civile, le profil de prestations et l’affectation;
+- b. les données fournies volontairement par la personne concernée.
 
-les données sur les notifications de service et les prestations;
+<sup>2</sup>
 
-f.
+Il contient les données recueillies lors des examens, tests et questionnaires du recrutement et fondant les décisions visées à l’al. 1, let. a. Ces données concernent:
 
-les données de contrôle relatives aux recherches sur le lieu de séjour;
+- a. l’état de santé: anamnèse, électrocardiogramme, fonction pulmonaire, ouïe et vue, test d’intelligence, test de compréhension d’un texte écrit, questionnaire en vue du dépistage de troubles psychiques, analyses de laboratoire et radiographies volontaires;
+- b. l’aptitude physique: condition physique, à savoir endurance, force, rapidité et coordination;
+- c. l’intelligence et la personnalité: intelligence générale, capacité à résoudre des problèmes, capacité de concentration et attention, souplesse, rigueur, assurance et sens de l’initiative;
+- d. le psychisme: courage, assurance, résistance au stress, stabilité émotionnelle et sociabilité;
+- e. les compétences sociales: adaptabilité et comportement au sein de la société, de la communauté et du groupe;
+- f. l’aptitude à exercer certaines fonctions: examens spécifiques permettant de révéler des aptitudes qui ne ressortent pas du profil de prestations général visé aux let. a à e;
+- g. le potentiel de cadre: aptitude à exercer la fonction de sous-officier, de sous-officier supérieur ou d’officier;
+- h. l’intérêt de la personne concernée à accomplir son obligation de servir dans l’armée;
+- i. le risque d’utiliser abusivement l’arme personnelle.
 
-g.
+###### Art. 21 Collecte des données
 
-les données résultant du contrôle de sécurité relatif aux personnes, avec la
-décision y relative;
+Le Groupement Défense collecte les données destinées à être versées au SIR auprès des services et personnes suivants:
 
-h.
+- a. la personne concernée ou ses représentants légaux;
+- b. le contrôle des habitants;
+- c. les commandements d’arrondissement des cantons;
+- d. les services et personnes chargés du recrutement;
+- e. les personnes de référence désignées par la personne concernée.
 
-les données sur les infractions ainsi que les décisions et mesures pénales;
+###### Art. 22 Communication des données
 
-i.
+<sup>1</sup> Le Groupement Défense donne accès en ligne aux données du SIR aux services et aux médecins chargés du recrutement.
 
-les données sur les procédures et décisions de recours;
+<sup>2</sup>
 
-j.
+Il communique les décisions relatives à l’aptitude au service militaire ou au service de protection civile aux services suivants:
 
-les données fournies volontairement par la personne concernée;
+- a. les services fédéraux et cantonaux chargés de la perception de la taxe d’exemption de l’obligation de servir;
+- b. les autorités et commandements militaires chargés des contrôles militaires et de l’instruction, pour les personnes qui ont été déclarées aptes au service militaire;
+- c. les autorités de la protection civile des cantons de domicile chargées des contrôles et de l’instruction, pour les personnes qui ont été déclarées aptes au service de protection civile;
+- d. le CIVI, pour les personnes ayant déposé une demande d’admission au service civil.
 
-k.
+<sup>3</sup>
 
-les données destinées au service responsable des militaires décédés ou disparus;
+Il communique le profil de prestations et l’affectation aux services suivants:
 
-l.
+- a. les autorités et commandements militaires chargés des contrôles militaires et de l’instruction, pour les personnes qui ont été déclarées aptes au service militaire;
+- b les autorités de la protection civile des cantons de domicile chargées des contrôles et de l’instruction, pour les personnes qui ont été déclarées aptes au service de protection civile.
 
-les données sur la remise et la reprise des armes personnelles et des armes en
-prêt ainsi que les décisions relatives à leur reprise préventive et à leur retrait;
+<sup>4</sup> Les résultats des tests visés à l’art. 20, al. 2, let. d et e, ne peuvent être communiqués que sous forme de chiffres. La communication des autres données relatives au Service sanitaire est régie par l’art. 28.
 
-m. les données sur les procédures pénales menées contre des militaires ou des
-conscrits et les annonces visées à l’art. 113, al. 7 et 8, de la loi du 3 février
-1995 sur l’armée (LAAM)12 si des signes ou des indices sérieux laissent présumer que la personne concernée pourrait utiliser son arme personnelle de
-manière dangereuse, pour elle-même ou pour un tiers.
-2 Le SIPA contient les données ci-après sur les personnes astreintes au service civil:
-
-a.
-
-les décisions sur l’admission et l’annulation de l’admission au service civil;
-
-b.
-
-les données fournies volontairement par la personne concernée.
-
-3 Il contient les données ci-après sur les personnes astreintes au service de protection
-
-civile:
-
-12
-
-6
-
-a.
-
-les décisions portant sur l’aptitude au service de protection civile, le profil de
-prestations et l’affectation;
-
-b.
-
-les données sur le potentiel pour devenir cadre et sur l’appréciation en vue
-d’une fonction de cadre ainsi que les données sur l’état de service;
-
-c.
-
-les données sur l’aptitude à exercer certaines fonctions ou des fonctions
-spéciales aux exigences supérieures si l’aptitude ne ressort pas du profil de
-prestations;
-
-d.
-
-les données sur l’affectation à une fonction de base, l’incorporation, la fonction et le grade;
-
-e.
-
-les données sur l’équipement personnel;
-
-f.
-
-les données sur les notifications de service et les prestations;
-
-g.
-
-les données résultant du contrôle de sécurité relatif aux personnes, avec la
-décision y relative;
-
-h.
-
-les données sur les infractions ainsi que les décisions et mesures pénales;
-
-i.
-
-les données sur les procédures et décisions de recours;
-
-j.
-
-les données fournies volontairement par la personne concernée;
-RS 510.10
-
-Systèmes d’information de l’armée. LF
-
-510.91
-
-k.
-
-les données destinées au service des personnes astreintes au service de protection civile décédées ou disparues;
-
-l.
-
-les données de contrôle relatives aux recherches sur le lieu de séjour.
-
-Art. 15
-
-Collecte des données
-
-1 Le Groupement Défense, les commandants d’arrondissement ainsi que les services
-
-fédéraux et cantonaux chargés de la protection civile collectent les données destinées
-à être versées au SIPA auprès des services et personnes suivants:13
-a.
-
-la personne concernée ou ses représentants légaux;
-
-b.14 les autorités responsables des registres des habitants en vertu de la loi du
-23 juin 2006 sur l’harmonisation de registres15;
-c.
-
-les commandements militaires;
-
-d.
-
-les services fédéraux et cantonaux compétents;
-
-e.
-
-les autorités pénales civiles ou militaires et les autorités chargées du contentieux administratif;
-
-f.
-
-les supérieurs militaires et, avec le consentement de la personne concernée,
-les supérieurs civils;
-
-g.
-
-les personnes de référence désignées par la personne concernée.
-
-2 Le SIPA peut être mis en réseau avec les systèmes d’information fédéraux et
-
-cantonaux suivants de manière que les services et personnes compétents puissent
-transférer d’un système à un autre les données dont l’enregistrement est autorisé
-dans les deux systèmes:
-a.
-
-les systèmes de gestion des cours (art. 72, al. 1bis, de la loi fédérale du
-4 octobre 2002 sur la protection de la population et sur la protection civile16);
-
-b.
-
-les systèmes d’information cantonaux utilisés pour les contrôles, la comptabilité et l’alarme dans le cadre de la protection civile;
-
-c.
-
-les systèmes d’information des communes et des administrations militaires
-cantonales.17
-
-3 Le SIPA peut également être mis en réseau avec le registre central des prestations
-
-en cours (art. 71, al. 4, let. b, de la loi fédérale du 20 décembre 1946 sur l’assurancevieillesse et survivants18) de manière que les services et personnes compétents
-
-13
-14
-15
-16
-17
-18
-
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-RS 431.02
-RS 520.1
-Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-RS 831.10
-
-7
-
-510.91
-
-Organisation et administration militaires
-
-puissent transférer du SIPA à ce registre des données dont l’enregistrement est
-autorisé dans le registre.19
-Art. 16
-
-Communication des données
-
-1 Le Groupement Défense donne accès en ligne aux données du SIPA aux services
-
-suivants:20
-a.
-
-les autorités militaires;
-
-b.
-
-les commandements militaires;
-
-bbis.21 les services chargés du recrutement;
-c.
-
-les services fédéraux et cantonaux chargés de la perception de la taxe
-d’exemption de l’obligation de servir;
-
-d.
-
-la justice militaire;
-
-e.
-
-l’organe d’exécution du service civil;
-
-f.22 les services fédéraux et les services cantonaux chargés de la protection
-civile;
-g.23 les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes;
-h.24 la Centrale de compensation, pour empêcher les abus en matière de régime
-des allocations pour perte de gain;
-i.25 26 l’assurance militaire, lorsque ces données sont nécessaires au traitement
-des cas d’assurance.
-1bis La Centrale de compensation peut communiquer les données visées à l’al. 1,
-let. h, aux caisses de compensation de l’AVS compétentes.27
-
-19
-20
-21
-22
-23
-24
-25
-26
-27
-
-8
-
-Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Introduite par le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-Introduite par le ch. II 1 de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015
-(RO 2015 187; FF 2013 1875).
-Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-A l’entrée en vigueur de la L du 25 sept. 2015 sur le renseignement (FF 2015 6597;
-annexe, ch. II, ch. 9), l’art. 16, al. 1, let. i, LSIA devient art. 16, al. 1, let. j.
-Introduit par le ch. II 1 de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015
-(RO 2015 187; FF 2013 1875).
-
-Systèmes d’information de l’armée. LF
-
-510.91
-
-2 Le Groupement Défense ainsi que les services fédéraux et cantonaux chargés de la
-
-protection civile communiquent les données du SIPA relevant de leur domaine aux
-services et personnes suivants:28
-a.
-
-les autorités d’instruction ou de poursuite pénales, dans les cas suivants:
-1. ces données sont nécessaires à l’instruction et la gravité ou le caractère
-du délit en justifient la communication,
-2.29 une infraction soumise à la juridiction civile a été commise durant le
-service militaire ou le service de protection civile;
-
-b.30 …
-c.
-
-l’Administration fédérale des douanes, lorsque ces données sont nécessaires
-à l’engagement de militaires dans des missions de soutien;
-
-d.
-
-des tiers, lorsque ces données sont nécessaires à l’accomplissement de leurs
-tâches légales ou contractuelles.
-
-3 Le Groupement Défense communique les données ci-après du SIPA aux services et
-
-personnes suivants:31
-a.
-
-les associations militaires et les sociétés de tir: l’adresse, le grade et l’incorporation des personnes astreintes au service militaire, pour le recrutement de
-membres ou la souscription d’abonnements, ainsi que pour les activités hors
-du service;
-
-b.
-
-les médias: le nom, le grade et l’incorporation en cas de promotion ou de
-nomination;
-
-c.32 le service fédéral chargé du casier judiciaire: l’identité des personnes visées
-par la communication prévue à l’art. 367, al. 2quater, du code pénal33;
-d.
-
-le service compétent chargé du marquage des uniformes et du matériel personnel: le nom et le prénom, ainsi que, pour le matériel personnel, le numéro
-d’assuré AVS;
-
-e.34 l’Office central des armes et les autorités cantonales compétentes: la décision attestant l’existence de motifs qui s’opposent à la remise d’une arme
-personnelle ou justifient sa reprise préventive ou son retrait.
-
-28
-29
-30
-31
-32
-33
-34
-
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Abrogée par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-RS 311.0
-Introduite par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange
-d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016
-(RO 2016 1831; FF 2014 289).
-
-9
-
-510.91
-
-Organisation et administration militaires
-
-3bis La communication des données visées à l’al. 3, let. e, à la banque de données
-visée à l’art. 32a, al. 1, let. d, de la loi du 20 juin 1997 sur les armes (LArm)35 est
-effectuée par le Système d’information pour la gestion intégrée des ressources
-(PSN).36
-4 Les militaires peuvent faire interdire en tout temps la communication des données
-
-visées à l’al. 3, let. a et b, en déposant une déclaration écrite auprès du Groupement
-Défense.37
-Art. 17
-
-Conservation des données
-
-1 Les données du SIPA relatives à des infractions, des décisions ou des mesures
-
-pénales peuvent être conservées si elles ont fondé:
-a.38 une décision de non-recrutement, d’exclusion ou de dégradation au sens de
-la LAAM39;
-b.
-
-une décision relative à l’aptitude à la promotion ou à la nomination au sens
-de la LAAM;
-
-c.
-
-le refus de délivrer la déclaration de sécurité lors d’un contrôle de sécurité
-relatif aux personnes ou la délivrance d’une déclaration assortie d’une
-réserve;
-
-d.
-
-une décision attestant l’existence de motifs qui empêchent la remise de
-l’arme personnelle;
-
-e.40 une décision d’exclusion de la protection civile prise en vertu de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection
-civile41.
-2 Les données relatives aux tirs obligatoires hors du service sont conservées cinq ans
-
-à compter de leur enregistrement.
-3 Les données relatives à la libération de la nationalité suisse ou au décès sont con-
-
-servées jusqu’à l’année au cours de laquelle la personne concernée aurait été libérée
-de l’obligation de servir dans l’armée ou dans la protection civile pour raison d’âge.
-
-35
-36
-
-37
-38
-39
-40
-41
-
-10
-
-RS 514.54
-Introduit par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange
-d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016
-(RO 2016 1831; FF 2014 289).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-RS 510.10
-Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-RS 520.1
-
-Systèmes d’information de l’armée. LF
-
-510.91
-
-4bis Les données relatives à la reprise préventive et au retrait de l’arme personnelle
-ou de l’arme en prêt et aux circonstances qui ont conduit à cette décision sont conservées 20 ans à compter de la libération des obligations militaires.42
-5 Les autres données du SIPA sont conservées durant cinq ans à compter de la libé-
-
-ration de l’obligation de servir dans l’armée ou dans la protection civile.43
-
-Section 2
-
-Système d’information sur le recrutement
-
-Art. 18
-
-Organe responsable
-
-Le Groupement Défense44 exploite le Système d’information sur le recrutement
-(SIR).
-Art. 19
-
-But
-
-Le SIR sert au recrutement des conscrits et du personnel pour la promotion de la
-paix.
-Art. 20
-
-Données
-
-1 Le SIR contient les données ci-après sur les conscrits et le personnel pour la pro-
-
-motion de la paix:
-a.
-
-les décisions portant sur l’aptitude au service militaire ou au service de protection civile, le profil de prestations et l’affectation;
-
-b.
-
-les données fournies volontairement par la personne concernée.
-
-2 Il contient les données recueillies lors des examens, tests et questionnaires du
-
-recrutement et fondant les décisions visées à l’al. 1, let. a. Ces données concernent:
-
-42
-
-43
-44
-
-a.
-
-l’état de santé: anamnèse, électrocardiogramme, fonction pulmonaire, ouïe et
-vue, test d’intelligence, test de compréhension d’un texte écrit, questionnaire
-en vue du dépistage de troubles psychiques, analyses de laboratoire et radiographies volontaires;
-
-b.
-
-l’aptitude physique: condition physique, à savoir endurance, force, rapidité
-et coordination;
-
-c.
-
-l’intelligence et la personnalité: intelligence générale, capacité à résoudre
-des problèmes, capacité de concentration et attention, souplesse, rigueur, assurance et sens de l’initiative;
-Introduit par le ch. II de la LF du 23 déc. 2011 (RO 2012 4551 6775; FF 2011 4217).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. aux art.
-mentionnés dans ce RO.
-
-11
-
-510.91
-
-Organisation et administration militaires
-
-d.
-
-le psychisme: courage, assurance, résistance au stress, stabilité émotionnelle
-et sociabilité;
-
-e.
-
-les compétences sociales: adaptabilité et comportement au sein de la société,
-de la communauté et du groupe;
-
-f.
-
-l’aptitude à exercer certaines fonctions: examens spécifiques permettant de
-révéler des aptitudes qui ne ressortent pas du profil de prestations général
-visé aux let. a à e;
-
-g.
-
-le potentiel de cadre: aptitude à exercer la fonction de sous-officier, de sousofficier supérieur ou d’officier;
-
-h.
-
-l’intérêt de la personne concernée à accomplir son obligation de servir dans
-l’armée;
-
-i.
-
-le risque d’utiliser abusivement l’arme personnelle.
-
-Art. 21
-
-Collecte des données
-
-Le Groupement Défense collecte les données destinées à être versées au SIR auprès
-des services et personnes suivants:
-a.
-
-la personne concernée ou ses représentants légaux;
-
-b.
-
-le contrôle des habitants;
-
-c.
-
-les commandements d’arrondissement des cantons;
-
-d.
-
-les services et personnes chargés du recrutement;
-
-e.
-
-les personnes de référence désignées par la personne concernée.
-
-Art. 22
-
-Communication des données
-
-1 Le Groupement Défense donne accès en ligne aux données du SIR aux services et
-
-aux médecins chargés du recrutement.
-2 Il communique les décisions relatives à l’aptitude au service militaire ou au service
-
-de protection civile aux services suivants:
-a.
-
-les services fédéraux et cantonaux chargés de la perception de la taxe
-d’exemption de l’obligation de servir;
-
-b.
-
-les autorités et commandements militaires chargés des contrôles militaires et
-de l’instruction, pour les personnes qui ont été déclarées aptes au service
-militaire;
-
-c.
-
-les autorités de la protection civile des cantons de domicile chargées des
-contrôles et de l’instruction, pour les personnes qui ont été déclarées aptes au
-service de protection civile;
-
-d.
-
-l’organe d’exécution du service civil, pour les personnes ayant déposé une
-demande d’admission au service civil.
-
-3 Il communique le profil de prestations et l’affectation aux services suivants:
-
-12
-
-Systèmes d’information de l’armée. LF
-
-510.91
-
-a.
-
-les autorités et commandements militaires chargés des contrôles militaires et
-de l’instruction, pour les personnes qui ont été déclarées aptes au service
-militaire;
-
-b
-
-les autorités de la protection civile des cantons de domicile chargées des
-contrôles et de l’instruction, pour les personnes qui ont été déclarées aptes au
-service de protection civile.
-
-4 Les résultats des tests visés à l’art. 20, al. 2, let. d et e, ne peuvent être communi-
-
-qués que sous forme de chiffres. La communication des autres données relatives au
-Service sanitaire est régie par l’art. 28.
-Art. 23
-
-Conservation des données
+###### Art. 23 Conservation des données
 
 Les données du SIR sont conservées une semaine à compter de la fin du recrutement.
 
-Section 3
+## Section 3 Système d’information médicale de l’armée
 
-Système d’information médicale de l’armée
+###### Art. 24 Organe responsable
 
-Art. 24
+Le service responsable du service sanitaire de l’armée exploite le Système d’information médicale de l’armée (MEDISA[^48]).
 
-Organe responsable
+###### Art. 25 But
 
-Le service responsable du service sanitaire de l’armée exploite le Système d’information médicale de l’armée (MEDISA45).
-Art. 25
+Le MEDISA sert à l’accomplissement des tâches suivantes:[^49]
 
-But
+- a. traiter les données fondant l’appréciation de l’aptitude au service et de l’aptitude à faire du service des conscrits et des personnes astreintes au service militaire ou au service de protection civile, ainsi que des civils participant à un engagement de l’armée de durée déterminée;
+- b. assurer la prise en charge médicale des militaires durant leur service et des civils participant à un engagement de l’armée de durée déterminée;
+- c. mener des études scientifiques dans le domaine du service sanitaire;
+- d. traiter les données fondant l’appréciation de l’aptitude au travail des personnes astreintes au service civil.
 
-Le MEDISA sert à l’accomplissement des tâches suivantes:46
-a.
+###### Art. 26 Données
 
-traiter les données fondant l’appréciation de l’aptitude au service et de
-l’aptitude à faire du service des conscrits et des personnes astreintes au service militaire ou au service de protection civile, ainsi que des civils participant à un engagement de l’armée de durée déterminée;
+<sup>1</sup>
 
-b.
+Le MEDISA contient les données sanitaires nécessaires à:
 
-assurer la prise en charge médicale des militaires durant leur service et des
-civils participant à un engagement de l’armée de durée déterminée;
+- a. l’appréciation médicale et psychologique de l’aptitude au service et de l’aptitude à faire du service ainsi que le traitement médical des conscrits et des personnes astreintes au service militaire;
+- b. l’appréciation médicale et psychologique de l’aptitude au service des personnes astreintes au service de protection civile;
+- c. l’appréciation médicale et psychologique de l’aptitude au travail des personnes astreintes au service civil.
 
-c.
+<sup>2</sup>
 
-mener des études scientifiques dans le domaine du service sanitaire;
+Les données sanitaires sont:
 
-d.
+- a. les réponses au questionnaire médical de la journée d’information;
+- b. les données sur l’état de santé et les caractéristiques psychiques;
+- b<sup>bis</sup>.[^50] les données issues des résultats du contrôle de sécurité et de renseignements sur des motifs empêchant la remise de l’arme personnelle au sens de l’art. 113 LAAM[^51], qui sont nécessaires à l’appréciation de l’aptitude au service militaire et de l’aptitude à faire du service militaire;
+- c. les expertises et certificats médicaux;
+- d. les certificats et avis de spécialistes non-médecins;
+- e. d’autres données concernant l’état de santé, physique et psychique, de la personne qui doit être examinée ou traitée.
 
-traiter les données fondant l’appréciation de l’aptitude au travail des personnes astreintes au service civil.
+<sup>3</sup>
 
-Art. 26
+Le MEDISA contient les données ci-après des conscrits et des personnes astreintes au service militaire ou au service de protection civile, ainsi que des civils pris en charge par la troupe ou qui participent à un engagement de l’armée de durée déterminée:
 
-Données
+- a. les décisions concernant l’aptitude au service militaire ou au service de protection civile, le profil de prestations et l’affectation;
+- b. l’incorporation, le grade, la fonction et l’instruction dans l’armée et dans la protection civile;
+- c. les données fournies volontairement par la personne concernée;
+- d. la correspondance échangée avec la personne qui doit être examinée, ainsi qu’avec les services et médecins concernés.
 
-1 Le MEDISA contient les données sanitaires nécessaires à:
+###### Art. 27 Collecte des données
 
-45
+Le service responsable du service sanitaire de l’armée collecte les données destinées à être versées au MEDISA auprès des services et personnes suivants:
 
-46
+- a. la personne concernée ou ses représentants légaux;
+- b. les services fédéraux et cantonaux compétents;
+- c. les commandements militaires;
+- d. les médecins traitants ou experts;
+- e. les personnes de référence désignées par la personne concernée.
 
-Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans
-tout le texte.
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+###### Art. 28 Communication des données
 
-13
+<sup>1</sup>
 
-510.91
+Le service responsable du service sanitaire de l’armée donne accès en ligne aux données du MEDISA aux services et personnes suivantes:[^52]
 
-Organisation et administration militaires
+- a. le médecin en chef de l’armée;
+- b. les médecins responsables de l’examen de l’aptitude au service et de l’aptitude à faire du service ainsi que des traitements médicaux, de même que leur personnel auxiliaire;
+- c. les collaborateurs du Service psycho-pédagogique (SPP) responsables de la prise en charge psychologique des militaires;
+- d. les médecins chargés des examens de l’Institut de médecine aéronautique et leur personnel auxiliaire;
+- e.[^53] l’assurance militaire, lorsque ces données sont nécessaires au traitement des cas d’assurance.
 
-a.
+<sup>2</sup>
 
-l’appréciation médicale et psychologique de l’aptitude au service et de
-l’aptitude à faire du service ainsi que le traitement médical des conscrits et
-des personnes astreintes au service militaire;
+Il communique les données sanitaires aux services et personnes suivants:
 
-b.
+- a. les médecins traitants ou experts civils, pour autant que la personne concernée y ait consenti par écrit;
+- b. les tribunaux civils et militaires et les autorités de recours agissant dans le cadre de procédures judiciaires ou administratives, pour autant que la procédure prévoie que les médecins ont l’obligation de donner des renseignements;
+- c. les autorités fédérales et cantonales chargées de la perception de la taxe d’exemption, lorsque ces données sont nécessaires à l’exonération de la taxe prévue à l’art. 4, al. 1, let. b, de la loi fédérale du 12 juin 1959 sur la taxe d’exemption de l’obligation de servir[^54];
+- d.[^55] …
+- e. les médecins mandatés par le CIVI, lorsque ces données sont nécessaires aux examens et mesures prévus à l’art. 33 de la loi fédérale du 6 octobre 1995 sur le service civil[^56];
+- f.[^57] l’Office central des armes et les autorités cantonales compétentes: les raisons médicales empêchant la remise d’une arme personnelle ou justifiant sa reprise, sa reprise préventive ou son retrait.
 
-l’appréciation médicale et psychologique de l’aptitude au service des personnes astreintes au service de protection civile;
+<sup>2bis</sup> La communication des données visées à l’al. 2, let. f, à la banque de données visée à l’art. 32*a*, al. 1, let. d, LArm[^58] est effectuée par le PSN.[^59]
 
-c.
+<sup>3</sup>
 
-l’appréciation médicale et psychologique de l’aptitude au travail des personnes astreintes au service civil.
+Le service responsable du service sanitaire de l’armée communique aux services et autorités ci-après les décisions concernant l’aptitude au service militaire ou au service de protection civile:[^60]
 
-2 Les données sanitaires sont:
+- a. les services fédéraux et cantonaux chargés de la perception de la taxe d’exemption de l’obligation de servir;
+- b. les autorités et commandements militaires chargés des contrôles militaires et de l’instruction;
+- c. les autorités de la protection civile du canton de domicile chargées des contrôles et de l’instruction, pour les personnes déclarées aptes au service de protection civile.
 
-a.
+<sup>4</sup>
 
-les réponses au questionnaire médical de la journée d’information;
+Il communique au CIVI:
 
-b.
+- a. les décisions concernant l’aptitude au service militaire ou au service de protection civile des personnes ayant déposé une demande d’admission au service civil;
+- b. les décisions concernant l’aptitude au travail des personnes astreintes au service civil.
 
-les données sur l’état de santé et les caractéristiques psychiques;
+###### Art. 29 Conservation des données
 
-bbis.47 les données issues des résultats du contrôle de sécurité et de renseignements sur des motifs empêchant la remise de l’arme personnelle au sens de
-l’art. 113 LAAM48, qui sont nécessaires à l’appréciation de l’aptitude au
-service militaire et de l’aptitude à faire du service militaire;
-c.
+<sup>1</sup> Les données du MEDISA sont conservées durant 40 ans à compter de la libération de l’obligation de servir dans l’armée, mais au plus tard jusqu’à ce que la personne concernée atteigne l’âge de 80 ans.[^61]
 
-les expertises et certificats médicaux;
+<sup>2</sup> Les données sur les civils qui sont pris en charge par la troupe ou qui participent à un engagement de l’armée de durée déterminée sont conservées durant 40 ans à compter de la fin de la prise en charge ou de l’engagement, mais au plus tard jusqu’à ce que la personne concernée atteigne l’âge de 80 ans.[^62]
 
-d.
+<sup>3</sup> Si les al. 1 et 2 s’appliquent à une même personne, les données sanitaires sont conservées jusqu’à l’échéance des deux délais.
 
-les certificats et avis de spécialistes non-médecins;
+## Section 4 Systèmes d’information sur les patients
 
-e.
+###### Art. 30 Organes responsables
 
-d’autres données concernant l’état de santé, physique et psychique, de la
-personne qui doit être examinée ou traitée.
+Les services des places d’armes responsables du service sanitaire de l’armée ainsi que les hôpitaux militaires exploitent chacun de manière décentralisée un système d’information sur leurs patients (Système d’information sur les patients, SIPAT).
 
-3 Le MEDISA contient les données ci-après des conscrits et des personnes astreintes
+###### Art. 31 But
 
-au service militaire ou au service de protection civile, ainsi que des civils pris en
-charge par la troupe ou qui participent à un engagement de l’armée de durée déterminée:
-a.
+Les SIPAT contribuent à l’exploitation des données collectées lors de traitements administrés par le service sanitaire de l’armée dans les écoles de l’armée et les hôpitaux militaires concernant:
 
-les décisions concernant l’aptitude au service militaire ou au service de protection civile, le profil de prestations et l’affectation;
+- a. les patients;
+- b. le type de traitement;
+- c. la durée et la fréquence du traitement.
 
-b.
-
-l’incorporation, le grade, la fonction et l’instruction dans l’armée et dans la
-protection civile;
-
-c.
-
-les données fournies volontairement par la personne concernée;
-
-d.
-
-la correspondance échangée avec la personne qui doit être examinée, ainsi
-qu’avec les services et médecins concernés.
-
-Art. 27
-
-Collecte des données
-
-Le service responsable du service sanitaire de l’armée collecte les données destinées
-à être versées au MEDISA auprès des services et personnes suivants:
-
-47
-
-48
-
-14
-
-a.
-
-la personne concernée ou ses représentants légaux;
-
-b.
-
-les services fédéraux et cantonaux compétents;
-
-Introduite par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange
-d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016
-(RO 2016 1831; FF 2014 289).
-RS 510.10
-
-Systèmes d’information de l’armée. LF
-
-c.
-
-les commandements militaires;
-
-d.
-
-les médecins traitants ou experts;
-
-e.
-
-les personnes de référence désignées par la personne concernée.
-
-Art. 28
-
-510.91
-
-Communication des données
-
-1 Le service responsable du service sanitaire de l’armée donne accès en ligne aux
-
-données du MEDISA aux services et personnes suivantes:49
-a.
-
-le médecin en chef de l’armée;
-
-b.
-
-les médecins responsables de l’examen de l’aptitude au service et de l’aptitude à faire du service ainsi que des traitements médicaux, de même que leur
-personnel auxiliaire;
-
-c.
-
-les collaborateurs du Service psycho-pédagogique (SPP) responsables de la
-prise en charge psychologique des militaires;
-
-d.
-
-les médecins chargés des examens de l’Institut de médecine aéronautique et
-leur personnel auxiliaire;
-
-e.50 l’assurance militaire, lorsque ces données sont nécessaires au traitement des
-cas d’assurance.
-2 Il communique les données sanitaires aux services et personnes suivants:
-
-a.
-
-les médecins traitants ou experts civils, pour autant que la personne concernée y ait consenti par écrit;
-
-b.
-
-les tribunaux civils et militaires et les autorités de recours agissant dans le
-cadre de procédures judiciaires ou administratives, pour autant que la procédure prévoie que les médecins ont l’obligation de donner des renseignements;
-
-c.
-
-les autorités fédérales et cantonales chargées de la perception de la taxe
-d’exemption, lorsque ces données sont nécessaires à l’exonération de la taxe
-prévue à l’art. 4, al. 1, let. b, de la loi fédérale du 12 juin 1959 sur la taxe
-d’exemption de l’obligation de servir51;
-
-d.52 …
-e.
-
-49
-50
-51
-52
-53
-
-les médecins mandatés par l’organe d’exécution du service civil, lorsque ces
-données sont nécessaires aux examens et mesures prévus à l’art. 33 de la loi
-fédérale du 6 octobre 1995 sur le service civil53;
-
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-RS 661
-Abrogée par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-RS 824.0
-
-15
-
-510.91
-
-Organisation et administration militaires
-
-f.54 l’Office central des armes et les autorités cantonales compétentes: les raisons
-médicales empêchant la remise d’une arme personnelle ou justifiant sa reprise, sa reprise préventive ou son retrait.
-2bis La communication des données visées à l’al. 2, let. f, à la banque de données
-visée à l’art. 32a, al. 1, let. d, LArm55 est effectuée par le PSN.56
-3 Le service responsable du service sanitaire de l’armée communique aux services et
-
-autorités ci-après les décisions concernant l’aptitude au service militaire ou au
-service de protection civile:57
-a.
-
-les services fédéraux et cantonaux chargés de la perception de la taxe
-d’exemption de l’obligation de servir;
-
-b.
-
-les autorités et commandements militaires chargés des contrôles militaires et
-de l’instruction;
-
-c.
-
-les autorités de la protection civile du canton de domicile chargées des contrôles et de l’instruction, pour les personnes déclarées aptes au service de
-protection civile.
-
-4 Il communique à l’organe d’exécution du service civil:
-
-a.
-
-les décisions concernant l’aptitude au service militaire ou au service de protection civile des personnes ayant déposé une demande d’admission au service civil;
-
-b.
-
-les décisions concernant l’aptitude au travail des personnes astreintes au service civil.
-
-Art. 29
-
-Conservation des données
-
-1 Les données du MEDISA sont conservées durant 40 ans à compter de la libération
-
-de l’obligation de servir dans l’armée, mais au plus tard jusqu’à ce que la personne
-concernée atteigne l’âge de 80 ans.58
-2 Les données sur les civils qui sont pris en charge par la troupe ou qui participent à
-
-un engagement de l’armée de durée déterminée sont conservées durant 40 ans à
-compter de la fin de la prise en charge ou de l’engagement, mais au plus tard jusqu’à
-ce que la personne concernée atteigne l’âge de 80 ans.59
-54
-
-55
-56
-
-57
-
-58
-59
-
-16
-
-Introduite par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange
-d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016
-(RO 2016 1831; FF 2014 289).
-RS 514.54
-Introduit par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange
-d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016
-(RO 2016 1831; FF 2014 289).
-Nouvelle teneur selon le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de
-l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le
-1er juil. 2016 (RO 2016 1831; FF 2014 289).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-
-Systèmes d’information de l’armée. LF
-
-510.91
-
-3 Si les al. 1 et 2 s’appliquent à une même personne, les données sanitaires sont
-conservées jusqu’à l’échéance des deux délais.
-
-Section 4
-
-Systèmes d’information sur les patients
-
-Art. 30
-
-Organes responsables
-
-Les services des places d’armes responsables du service sanitaire de l’armée ainsi
-que les hôpitaux militaires exploitent chacun de manière décentralisée un système
-d’information sur leurs patients (Système d’information sur les patients, SIPAT).
-Art. 31
-
-But
-
-Les SIPAT contribuent à l’exploitation des données collectées lors de traitements
-administrés par le service sanitaire de l’armée dans les écoles de l’armée et les
-hôpitaux militaires concernant:
-a.
-
-les patients;
-
-b.
-
-le type de traitement;
-
-c.
-
-la durée et la fréquence du traitement.
-
-Art. 32
-
-Données
+###### Art. 32 Données
 
 Les SIPAT contiennent les données suivantes:
-a.
 
-le type de visite;
+- a. le type de visite;
+- b. le diagnostic;
+- c. la décision sur le lieu du traitement;
+- d. les dates d’entrée et de sortie;
+- e. les dispenses accordées;
+- f. les examens pratiqués.
 
-b.
+###### Art. 33 Collecte des données
 
-le diagnostic;
+Les services responsables des SIPAT collectent les données auprès des personnes suivantes:
 
-c.
+- a. la personne concernée;
+- b. les médecins traitants et leur personnel auxiliaire.
 
-la décision sur le lieu du traitement;
+###### Art. 34 Communication des données
 
-d.
+<sup>1</sup> Les données des SIPAT sont accessibles en ligne aux médecins traitants et à leur personnel auxiliaire.
 
-les dates d’entrée et de sortie;
+<sup>2</sup> Elles peuvent être communiquées sous forme anonyme au Service médico-militaire de l’armée, à l’assurance militaire et au Secrétariat pour la prévention des accidents militaires à des fins de statistique et de garantie de la qualité.
 
-e.
+###### Art. 35 Conservation des données
 
-les dispenses accordées;
+Les données des SIPAT sont conservées deux ans à compter de l’accomplissement de l’école concernée ou à compter de la sortie de l’hôpital militaire.
 
-f.
+## Section 5 Banque de données cliniques du Service psycho-pédagogique
 
-les examens pratiqués.
-
-Art. 33
-
-Collecte des données
-
-Les services responsables des SIPAT collectent les données auprès des personnes
-suivantes:
-a.
-
-la personne concernée;
-
-b.
-
-les médecins traitants et leur personnel auxiliaire.
-
-Art. 34
-
-Communication des données
-
-1 Les données des SIPAT sont accessibles en ligne aux médecins traitants et à leur
-
-personnel auxiliaire.
-
-17
-
-510.91
-
-Organisation et administration militaires
-
-2 Elles peuvent être communiquées sous forme anonyme au Service médico-militaire
-
-de l’armée, à l’assurance militaire et au Secrétariat pour la prévention des accidents
-militaires à des fins de statistique et de garantie de la qualité.
-Art. 35
-
-Conservation des données
-
-Les données des SIPAT sont conservées deux ans à compter de l’accomplissement
-de l’école concernée ou à compter de la sortie de l’hôpital militaire.
-
-Section 5
-Banque de données cliniques du Service psycho-pédagogique
-Art. 36
-
-Organe responsable
+###### Art. 36 Organe responsable
 
 Le SPP de l'armée exploite une banque de données cliniques.
-Art. 37
 
-But
+###### Art. 37 But
 
-La banque de données SPP sert à l’accomplissement des tâches suivantes:60
-a.
+La banque de données SPP sert à l’accomplissement des tâches suivantes:[^63]
 
-gérer les cas de prise en charge psychologique des militaires durant leur service;
+- a. gérer les cas de prise en charge psychologique des militaires durant leur service;
+- b. apprécier l’aptitude des militaires à faire du service;
+- c. mener des recherches dans le domaine psycho-pédagogique militaire.
 
-b.
+###### Art. 38 Données
 
-apprécier l’aptitude des militaires à faire du service;
+<sup>1</sup>
 
-c.
+La banque de données SPP contient les données suivantes:
 
-mener des recherches dans le domaine psycho-pédagogique militaire.
+- a. l’incorporation, le grade, la fonction et l’instruction dans l’armée;
+- b. les données psychologiques;
+- c. les données sanitaires de nature psychologique ou psychiatrique nécessaires à l’accomplissement des tâches visées à l’art. 37;
+- d. la correspondance échangée avec les personnes prises en charge, ainsi qu’avec les services concernés;
+- e. les données fournies volontairement par la personne concernée.
 
-Art. 38
+<sup>2</sup>
 
-Données
+Les données psychologiques visées à l’al. 1, let. c, sont:
 
-1 La banque de données SPP contient les données suivantes:
+- a. l’état psychique du militaire;
+- b. l’anamnèse biographique relative aux caractéristiques psychiques;
+- c. les résultats des tests psychologiques;
+- d. les certificats de spécialistes en psychologie civils.
 
-a.
+###### Art. 39 Collecte des données
 
-l’incorporation, le grade, la fonction et l’instruction dans l’armée;
+Le SPP collecte les données destinées à être versées à la banque de données SPP auprès des services et personnes suivants:
 
-b.
+- a. les militaires concernés;
+- b. les supérieurs militaires;
+- c. le Service médico-militaire;
+- d. des tiers, pour autant que le militaire y ait consenti.
 
-les données psychologiques;
+###### Art. 40 Communication des données
 
-c.
+<sup>1</sup>
 
-les données sanitaires de nature psychologique ou psychiatrique nécessaires
-à l’accomplissement des tâches visées à l’art. 37;
+Le SPP donne accès en ligne aux données de la banque SPP aux services et personnes suivants:
 
-d.
+- a. les collaborateurs du SPP responsables de la prise en charge psychologique des militaires;
+- b. les services et médecins chargés du recrutement;
+- c. les services responsables du Service médico-militaire de l’armée.
 
-la correspondance échangée avec les personnes prises en charge, ainsi
-qu’avec les services concernés;
+<sup>2</sup> Le SPP transmet le résultat de l’appréciation de l’aptitude à faire du service aux autorités militaires et aux commandements militaires chargés des contrôles et de l’instruction.
 
-e.
+###### Art. 41 Conservation des données
 
-les données fournies volontairement par la personne concernée.
+Les données de la banque SPP sont conservées cinq ans à compter de la fin de la prise en charge.
 
-2 Les données psychologiques visées à l’al. 1, let. c, sont:
+## Section 6 Système d’information de médecine aéronautique
 
-60
+###### Art. 42 Organe responsable
 
-18
+L’Institut de médecine aéronautique (IMA) exploite le Système d’information de médecine aéronautique (MEDIS FA[^64]).
 
-a.
+###### Art. 43 But
 
-l’état psychique du militaire;
+MEDIS FA sert à l’accomplissement des tâches suivantes:[^65]
 
-b.
+- a. déterminer l’aptitude des candidats à l’instruction aéronautique préparatoire et des candidats à un poste au sein du personnel navigant de l’armée;
+- b. contrôler périodiquement sur le plan médical l’aptitude au vol des candidats et du personnel navigant de l’armée;
+- c. assurer la prise en charge médicale et psychologique du personnel navigant de l’armée;
+- d. déterminer et contrôler périodiquement sur le plan médical l’aptitude au vol des pilotes civils effectuant des vols avec des avions militaires;
+- e. déterminer sur le plan médical l’aptitude au vol des militaires et des civils effectuant des vols en tant que passagers d’avions militaires équipés d’un siège éjectable;
+- f. déterminer l’aptitude des candidats à un poste au sein du personnel militaire des Forces aériennes ou de groupes de spécialistes;
+- g. contrôler l’état de santé des officiers généraux des Forces aériennes et des membres des groupes de spécialistes;
+- h. déterminer l’aptitude des militaires à la formation d’état-major général;
+- i. déterminer l’aptitude de civils à un engagement dans l’armée ou à des activités dans l’aviation civile.
 
-l’anamnèse biographique relative aux caractéristiques psychiques;
-
-c.
-
-les résultats des tests psychologiques;
-
-d.
-
-les certificats de spécialistes en psychologie civils.
-
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-
-Systèmes d’information de l’armée. LF
-
-Art. 39
-
-510.91
-
-Collecte des données
-
-Le SPP collecte les données destinées à être versées à la banque de données SPP
-auprès des services et personnes suivants:
-a.
-
-les militaires concernés;
-
-b.
-
-les supérieurs militaires;
-
-c.
-
-le Service médico-militaire;
-
-d.
-
-des tiers, pour autant que le militaire y ait consenti.
-
-Art. 40
-
-Communication des données
-
-1 Le SPP donne accès en ligne aux données de la banque SPP aux services et per-
-
-sonnes suivants:
-a.
-
-les collaborateurs du SPP responsables de la prise en charge psychologique
-des militaires;
-
-b.
-
-les services et médecins chargés du recrutement;
-
-c.
-
-les services responsables du Service médico-militaire de l’armée.
-
-2 Le SPP transmet le résultat de l’appréciation de l’aptitude à faire du service aux
-
-autorités militaires et aux commandements militaires chargés des contrôles et de
-l’instruction.
-Art. 41
-
-Conservation des données
-
-Les données de la banque SPP sont conservées cinq ans à compter de la fin de la
-prise en charge.
-
-Section 6
-
-Système d’information de médecine aéronautique
-
-Art. 42
-
-Organe responsable
-
-L’Institut de médecine aéronautique (IMA) exploite le Système d’information de
-médecine aéronautique (MEDIS FA61).
-Art. 43
-
-But
-
-MEDIS FA sert à l’accomplissement des tâches suivantes:62
-a.
-
-61
-
-62
-
-déterminer l’aptitude des candidats à l’instruction aéronautique préparatoire
-et des candidats à un poste au sein du personnel navigant de l’armée;
-
-Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans
-tout le texte.
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-
-19
-
-510.91
-
-Organisation et administration militaires
-
-b.
-
-contrôler périodiquement sur le plan médical l’aptitude au vol des candidats
-et du personnel navigant de l’armée;
-
-c.
-
-assurer la prise en charge médicale et psychologique du personnel navigant
-de l’armée;
-
-d.
-
-déterminer et contrôler périodiquement sur le plan médical l’aptitude au vol
-des pilotes civils effectuant des vols avec des avions militaires;
-
-e.
-
-déterminer sur le plan médical l’aptitude au vol des militaires et des civils
-effectuant des vols en tant que passagers d’avions militaires équipés d’un
-siège éjectable;
-
-f.
-
-déterminer l’aptitude des candidats à un poste au sein du personnel militaire
-des Forces aériennes ou de groupes de spécialistes;
-
-g.
-
-contrôler l’état de santé des officiers généraux des Forces aériennes et des
-membres des groupes de spécialistes;
-
-h.
-
-déterminer l’aptitude des militaires à la formation d’état-major général;
-
-i.
-
-déterminer l’aptitude de civils à un engagement dans l’armée ou à des activités dans l’aviation civile.
-
-Art. 44
-
-Données
+###### Art. 44 Données
 
 Le MEDIS FA contient les données suivantes:
-a.
 
-l’incorporation, le grade, la fonction et l’instruction dans l’armée;
+- a. l’incorporation, le grade, la fonction et l’instruction dans l’armée;
+- b.
+  les données relevant du service sanitaire de l’armée nécessaires à l’accomplissement des tâches visées à l’art. 43, notamment:
+  - 1. les réponses aux questionnaires médicaux remis lors de la journée d’information,
+  - 2. les données médicales ou psychologiques sur l’état de santé,
+  - 3. les résultats des examens médico-techniques et des tests médico-psychologiques,
+  - 4. les autres données relatives à l’état de santé physique ou psychique de la personne qui doit être examinée ou traitée;
+- c. les données fournies volontairement par la personne concernée.
 
-b.
-
-les données relevant du service sanitaire de l’armée nécessaires à l’accomplissement des tâches visées à l’art. 43, notamment:
-1. les réponses aux questionnaires médicaux remis lors de la journée
-d’information,
-2. les données médicales ou psychologiques sur l’état de santé,
-3. les résultats des examens médico-techniques et des tests médicopsychologiques,
-4. les autres données relatives à l’état de santé physique ou psychique de la
-personne qui doit être examinée ou traitée;
-
-c.
-
-les données fournies volontairement par la personne concernée.
-
-Art. 45
-
-Collecte des données
+###### Art. 45 Collecte des données
 
 L’IMA collecte les données destinées à être versées au MEDIS FA auprès des services et personnes suivants:
 
-20
+- a. la personne concernée ou ses représentants légaux;
+- b. les services fédéraux et cantonaux compétents;
+- c. les médecins traitants ou experts;
+- d. les personnes de référence désignées par la personne concernée.
 
-a.
+###### Art. 46 Communication des données
 
-la personne concernée ou ses représentants légaux;
+<sup>1</sup>
 
-b.
+L’IMA donne accès en ligne aux données du MEDIS FA aux personnes ci-après, lorsque ces données sont nécessaires à l’accomplissement de leurs tâches légales:
 
-les services fédéraux et cantonaux compétents;
+- a. le médecin en chef de l’armée;
+- b. les médecins responsables de l’appréciation de l’aptitude au service et de l’aptitude à faire du service;
+- c. les médecins responsables du traitement de la personne concernée;
+- d. le personnel auxiliaire des personnes visées aux let. a à c.[^66]
 
-c.
+<sup>2</sup> L’IMA autorise les médecins traitants ou experts ainsi que les médecins de l’assurance militaire à consulter les données du MEDIS FA en présence de médecins ou de psychologues de l’institut.
 
-les médecins traitants ou experts;
+###### Art. 47 Conservation des données
 
-d.
+<sup>1</sup> L’IMA conserve les données médicales et les données psychologiques dans des archives distinctes de celles des autres données.
 
-les personnes de référence désignées par la personne concernée.
+<sup>2</sup> Les données des personnes en service de vol ou astreintes au service militaire sont conservées durant 40 ans à compter de la libération du service concerné, mais au plus tard jusqu’à ce que la personne concernée atteigne l’âge de 80 ans. Les données des autres personnes sont conservées durant cinq ans.[^67]
 
-Systèmes d’information de l’armée. LF
+## Section 7 Système d’information sur l’évaluation du détachement de reconnaissance de l’armée
 
-Art. 46
+###### Art. 48 Organe responsable
 
-510.91
+Le Groupement Défense[^68] exploite le Système d’information sur l’évaluation du détachement de reconnaissance de l’armée (EDRA).
 
-Communication des données
-
-1 L’IMA donne accès en ligne aux données du MEDIS FA aux personnes ci-après,
-
-lorsque ces données sont nécessaires à l’accomplissement de leurs tâches légales:
-a.
-
-le médecin en chef de l’armée;
-
-b.
-
-les médecins responsables de l’appréciation de l’aptitude au service et de
-l’aptitude à faire du service;
-
-c.
-
-les médecins responsables du traitement de la personne concernée;
-
-d.
-
-le personnel auxiliaire des personnes visées aux let. a à c.63
-
-2 L’IMA
-
-autorise les médecins traitants ou experts ainsi que les médecins de
-l’assurance militaire à consulter les données du MEDIS FA en présence de médecins
-ou de psychologues de l’institut.
-Art. 47
-
-Conservation des données
-
-1 L’IMA conserve les données médicales et les données psychologiques dans des
-
-archives distinctes de celles des autres données.
-2 Les données des personnes en service de vol ou astreintes au service militaire sont
-
-conservées durant 40 ans à compter de la libération du service concerné, mais au
-plus tard jusqu’à ce que la personne concernée atteigne l’âge de 80 ans. Les données
-des autres personnes sont conservées durant cinq ans.64
-
-Section 7
-Système d’information sur l’évaluation du détachement
-de reconnaissance de l’armée
-Art. 48
-
-Organe responsable
-
-Le Groupement Défense65 exploite le Système d’information sur l’évaluation du
-détachement de reconnaissance de l’armée (EDRA).
-Art. 4966
-
-But
+###### Art. 49[^69] But
 
 L’EDRA sert à l’accomplissement des tâches suivantes:
-a.
 
-63
-64
-65
+- a. évaluer, sur les plans psychologique, psychiatrique et médical, les candidats au détachement de reconnaissance de l’armée;
+- b. évaluer l’aptitude à l’engagement des militaires du détachement de reconnaissance de l’armée;
+- c. évaluer l’aptitude à l’engagement des personnes du commandement des forces spéciales qui doivent appuyer les engagements.
 
-66
+###### Art. 50[^70] Données
 
-évaluer, sur les plans psychologique, psychiatrique et médical, les candidats
-au détachement de reconnaissance de l’armée;
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. aux art.
-mentionnés dans ce RO.
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+L’EDRA contient les données nécessaires à l’évaluation et à l’appréciation de l’aptitude à l’engagement qui ont été recueillies au moyen d’examens, de tests et de questionnaires en vue de l’appréciation, sous l’angle biostatistique, de l’endurance et du risque de défaillance au cours d’un engagement.
 
-21
+###### Art. 51 Collecte des données
 
-510.91
+Le Groupement Défense collecte les données destinées à être versées à l’EDRA auprès des personnes suivantes:
 
-Organisation et administration militaires
+- a. la personne concernée;
+- b. des tiers, pour autant que la personne concernée y ait consenti.
 
-b.
+###### Art. 52[^71] Communication des données
 
-évaluer l’aptitude à l’engagement des militaires du détachement de reconnaissance de l’armée;
+<sup>1</sup> Le Groupement Défense donne accès en ligne aux données de l’EDRA aux psychologues chargés de l’évaluation et au médecin des opérations spéciales.
 
-c.
+<sup>2</sup> Le rapport d’évaluation est versé au MEDIS FA pour traitement au terme de l’évaluation.
 
-évaluer l’aptitude à l’engagement des personnes du commandement des
-forces spéciales qui doivent appuyer les engagements.
+###### Art. 53 Conservation des données
 
-Art. 5067
+<sup>1</sup> Les données des candidats refusés sont conservées jusqu’à l’entrée en force de la décision.
 
-Données
+<sup>2</sup> Les données des militaires du détachement de reconnaissance de l’armée et des personnes du commandement des forces spéciales qui appuient les engagements sont conservées jusqu’à ce qu’ils quittent le détachement de reconnaissance de l’armée ou le commandement des forces spéciales.[^72]
 
-L’EDRA contient les données nécessaires à l’évaluation et à l’appréciation de
-l’aptitude à l’engagement qui ont été recueillies au moyen d’examens, de tests et de
-questionnaires en vue de l’appréciation, sous l’angle biostatistique, de l’endurance et
-du risque de défaillance au cours d’un engagement.
-Art. 51
+## Section 8 Système d’information pour le domaine social
 
-Collecte des données
+###### Art. 54 Organe responsable
 
-Le Groupement Défense collecte les données destinées à être versées à l’EDRA
-auprès des personnes suivantes:
-a.
+Le Service social de l’armée exploite le Système d’information pour le domaine social (SISOC).
 
-la personne concernée;
+###### Art. 55 But
 
-b.
+Le SISOC contribue à la gestion administrative des activités de conseil et de prise en charge sociale des militaires, des patients militaires et des survivants de militaires décédés.
 
-des tiers, pour autant que la personne concernée y ait consenti.
-
-Art. 5268
-
-Communication des données
-
-1 Le Groupement Défense donne accès en ligne aux données de l’EDRA aux psy-
-
-chologues chargés de l’évaluation et au médecin des opérations spéciales.
-2 Le
-
-rapport d’évaluation est versé au MEDIS FA pour traitement au terme de
-l’évaluation.
-Art. 53
-
-Conservation des données
-
-1 Les données des candidats refusés sont conservées jusqu’à l’entrée en force de la
-
-décision.
-2 Les données des militaires du détachement de reconnaissance de l’armée et des
-
-personnes du commandement des forces spéciales qui appuient les engagements sont
-conservées jusqu’à ce qu’ils quittent le détachement de reconnaissance de l’armée
-ou le commandement des forces spéciales.69
-
-67
-68
-69
-
-22
-
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-
-Systèmes d’information de l’armée. LF
-
-Section 8
-
-Système d’information pour le domaine social
-
-Art. 54
-
-Organe responsable
-
-510.91
-
-Le Service social de l’armée exploite le Système d’information pour le domaine
-social (SISOC).
-Art. 55
-
-But
-
-Le SISOC contribue à la gestion administrative des activités de conseil et de prise en
-charge sociale des militaires, des patients militaires et des survivants de militaires
-décédés.
-Art. 56
-
-Données
+###### Art. 56 Données
 
 Le SISOC contient des données relatives au soutien financier apporté.
-Art. 57
 
-Collecte des données
+###### Art. 57 Collecte des données
 
-Le Service social de l’armée collecte les données destinées à être versées au SISOC
-auprès des services et personnes suivants:
-a.
+Le Service social de l’armée collecte les données destinées à être versées au SISOC auprès des services et personnes suivants:
 
-la personne concernée ou ses représentants légaux;
+- a. la personne concernée ou ses représentants légaux;
+- b. les commandements militaires;
+- c. les services fédéraux et cantonaux compétents;
+- d. les personnes de référence désignées par la personne concernée.
 
-b.
+###### Art. 58 Communication des données
 
-les commandements militaires;
+Le Service social de l’armée donne accès en ligne aux données du SISOC à ses collaborateurs.
 
-c.
+###### Art. 59 Conservation des données
 
-les services fédéraux et cantonaux compétents;
+Les données du SISOC sont conservées cinq ans à compter du dernier conseil ou de la dernière prise en charge sociale.
 
-d.
+## Section 9 Système d’information sur le personnel du Groupement Défense
 
-les personnes de référence désignées par la personne concernée.
+###### Art. 60 Organe responsable
 
-Art. 58
+Le Groupement Défense exploite le Système d’information sur le personnel du Groupement Défense (SIP DEF).
 
-Communication des données
+###### Art. 61 But
 
-Le Service social de l’armée donne accès en ligne aux données du SISOC à ses
-collaborateurs.
-Art. 59
+Le SIP DEF sert à l’accomplissement des tâches suivantes:[^73]
 
-Conservation des données
+- a. recruter et gérer le personnel ainsi que planifier son engagement;
+- b. assurer le développement des cadres et du personnel;
+- c. contrôler le personnel.
 
-Les données du SISOC sont conservées cinq ans à compter du dernier conseil ou de
-la dernière prise en charge sociale.
-
-Section 9
-Système d’information sur le personnel du Groupement Défense
-Art. 60
-
-Organe responsable
-
-Le Groupement Défense exploite le Système d’information sur le personnel du
-Groupement Défense (SIP DEF).
-
-23
-
-510.91
-Art. 61
-
-Organisation et administration militaires
-
-But
-
-Le SIP DEF sert à l’accomplissement des tâches suivantes:70
-a.
-
-recruter et gérer le personnel ainsi que planifier son engagement;
-
-b.
-
-assurer le développement des cadres et du personnel;
-
-c.
-
-contrôler le personnel.
-
-Art. 62
-
-Données
+###### Art. 62 Données
 
 Le SIP DEF contient:
-a.
 
-les données sur les rapports de travail, le lieu de travail, la catégorie de personnel et l’évaluation de la fonction;
+- a. les données sur les rapports de travail, le lieu de travail, la catégorie de personnel et l’évaluation de la fonction;
+- b. les données sur l’incorporation, le grade, la fonction, l’instruction, la qualification et l’équipement dans l’armée et dans la protection civile;
+- c. les données sur l’engagement dans l’armée et dans la protection civile;
+- d. les données sur le statut militaire et sur l’admission au service civil;
+- e. les données sur la carrière professionnelle;
+- f.[^74] les données sur la formation professionnelle, la formation professionnelle continue et les évaluations;
+- g. les données sur les connaissances linguistiques;
+- g<sup>bis</sup>.[^75] les données sur les projets d’activité professionnelle, de formation et de formation continue;
+- h. les données sur la planification des prestations, y compris les engagements, les formations et les absences pour cause de vacances;
+- i. les données destinées au calcul des salaires;
+- j. les données fournies volontairement par la personne concernée.
 
-b.
+###### Art. 63 Collecte des données
 
-les données sur l’incorporation, le grade, la fonction, l’instruction, la qualification et l’équipement dans l’armée et dans la protection civile;
+<sup>1</sup>
 
-c.
+Le Groupement Défense collecte les données destinées à être versées au SIP DEF auprès des services et personnes suivants:
 
-les données sur l’engagement dans l’armée et dans la protection civile;
+- a. la personne concernée ou ses représentants légaux;
+- b. les commandements militaires;
+- c. les services fédéraux et cantonaux compétents;
+- d. les supérieurs militaires ou civils;
+- e. les personnes de référence désignées par la personne concernée.
 
-d.
+<sup>2</sup> Les données visées à l’art. 62 qui sont contenues dans le Système d’information sur le personnel de la Confédération (BV PLUS) peuvent être consultées en ligne par l’intermédiaire du SIP DEF.
 
-les données sur le statut militaire et sur l’admission au service civil;
+###### Art. 64 Communication des données
 
-e.
+<sup>1</sup>
 
-les données sur la carrière professionnelle;
+Le Groupement Défense donne accès en ligne aux données du SIP DEF aux services et personnes suivants:
 
-f.71 les données sur la formation professionnelle, la formation professionnelle
-continue et les évaluations;
-g.
+- a. les services responsables du personnel du Groupement Défense;
+- b. les personnes chargées de la gestion de l’engagement et de la carrière du personnel militaire;
+- c. les supérieurs civils de la personne concernée chargés des tâches visées à l’art. 61.
 
-les données sur les connaissances linguistiques;
+<sup>2</sup> Le Groupement Défense communique les données du SIP DEF à ses services et personnes habilités à prononcer des décisions dans le cadre des tâches visées à l’art. 61.
 
-gbis.72 les données sur les projets d’activité professionnelle, de formation et de
-formation continue;
-h.
+###### Art. 65 Conservation des données
 
-les données sur la planification des prestations, y compris les engagements,
-les formations et les absences pour cause de vacances;
+<sup>1</sup> Les données du SIP DEF sont conservées cinq ans au plus à compter de la fin des rapports de travail avec le Groupement Défense.
 
-i.
+<sup>2</sup> Les données des candidats qui n’ont pas été engagés sont effacées après six mois au plus.
 
-les données destinées au calcul des salaires;
+## Section 10 Système d’information sur le personnel à l’étranger
 
-j.
-
-les données fournies volontairement par la personne concernée.
-
-Art. 63
-
-Collecte des données
-
-1 Le Groupement Défense collecte les données destinées à être versées au SIP DEF
-
-auprès des services et personnes suivants:
-
-70
-71
-72
-
-24
-
-a.
-
-la personne concernée ou ses représentants légaux;
-
-b.
-
-les commandements militaires;
-
-c.
-
-les services fédéraux et cantonaux compétents;
-
-d.
-
-les supérieurs militaires ou civils;
-
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. 22 de l’annexe à la LF du 20 juin 2014 sur la formation
-continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
-Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-
-Systèmes d’information de l’armée. LF
-
-e.
-
-510.91
-
-les personnes de référence désignées par la personne concernée.
-
-2 Les données visées à l’art. 62 qui sont contenues dans le Système d’information
-
-sur le personnel de la Confédération (BV PLUS) peuvent être consultées en ligne par
-l’intermédiaire du SIP DEF.
-Art. 64
-
-Communication des données
-
-1 Le Groupement Défense donne accès en ligne aux données du SIP DEF aux ser-
-
-vices et personnes suivants:
-a.
-
-les services responsables du personnel du Groupement Défense;
-
-b.
-
-les personnes chargées de la gestion de l’engagement et de la carrière du
-personnel militaire;
-
-c.
-
-les supérieurs civils de la personne concernée chargés des tâches visées à
-l’art. 61.
-
-2 Le Groupement Défense communique les données du SIP DEF à ses services et
-
-personnes habilités à prononcer des décisions dans le cadre des tâches visées à
-l’art. 61.
-Art. 65
-
-Conservation des données
-
-1 Les données du SIP DEF sont conservées cinq ans au plus à compter de la fin des
-
-rapports de travail avec le Groupement Défense.
-2 Les données des candidats qui n’ont pas été engagés sont effacées après six mois
-
-au plus.
-
-Section 10
-
-Système d’information sur le personnel à l’étranger
-
-Art. 66
-
-Organe responsable
+###### Art. 66 Organe responsable
 
 Le Groupement Défense exploite le Système d’information pour la gestion du personnel de promotion de la paix à l’étranger (PERETR).
-Art. 67
 
-But
+###### Art. 67 But
 
-Le PERETR sert au recrutement, à l’engagement et à l’administration du personnel
-de promotion de la paix.
-Art. 68
+Le PERETR sert au recrutement, à l’engagement et à l’administration du personnel de promotion de la paix.
 
-Données
+###### Art. 68 Données
 
 Le PERETR contient les données suivantes:
-a.
 
-les résultats du recrutement pour le service de promotion de la paix;
+- a. les résultats du recrutement pour le service de promotion de la paix;
+- b. l’incorporation, le grade, la fonction, l’instruction et la qualification dans l’armée et dans la protection civile;
+- c. les données sur l’engagement dans l’armée et dans la protection civile;
+- d.
+  les données sanitaires:
+  - 1. les données médicales et psychologiques,
+  - 2. les résultats des examens médico-techniques et des tests médico-psychologiques,
+  - 3. les autres données concernant l’état de santé physique ou psychique de la personne qui doit être examinée ou traitée;
+- e. le numéro du passeport;
+- f. les données sur la carrière professionnelle et la carrière militaire;
+- g. les données relatives aux rapports de travail, notamment le contrat de travail, le descriptif du poste et les décisions reposant sur une évaluation;
+- h. les qualifications acquises auprès d’organisations partenaires;
+- i. les données relatives à l’exécution et au résultat du contrôle de sécurité relatif aux personnes;
+- j. les données visées aux art. 27 et 28 de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^76];
+- k. les données fournies volontairement par la personne concernée;
+- l. les données destinées au service des militaires décédés ou disparus;
+- m. la confession.
 
-b.
+###### Art. 69 Collecte des données
 
-l’incorporation, le grade, la fonction, l’instruction et la qualification dans
-l’armée et dans la protection civile;
+Le Groupement Défense collecte les données destinées à être versées au PERETR auprès des services et personnes suivants:
 
-c.
+- a. la personne concernée ou ses représentants légaux;
+- b. les commandements militaires;
+- c. les services fédéraux et cantonaux compétents;
+- d. les médecins traitants ou experts;
+- e. les supérieurs militaires de la personne concernée et, si celle-ci y a consenti, ses supérieurs civils;
+- f. les personnes de référence désignées par la personne concernée;
+- g. les organisations partenaires auprès desquelles la personne concernée a été engagée.
 
-les données sur l’engagement dans l’armée et dans la protection civile;
-25
+###### Art. 70 Communication des données
 
-510.91
+<sup>1</sup> Le Groupement Défense donne accès en ligne aux données du PERETR aux services et personnes du Groupement Défense chargés du recrutement, de l’instruction et de l’engagement de personnel pour la promotion de la paix.
 
-Organisation et administration militaires
+<sup>2</sup>
 
-d.
+Il les communique aux services et personnes suivants:
 
-les données sanitaires:
-1. les données médicales et psychologiques,
-2. les résultats des examens médico-techniques et des tests médicopsychologiques,
-3. les autres données concernant l’état de santé physique ou psychique de
-la personne qui doit être examinée ou traitée;
+- a.
+  les autorités d’instruction et de poursuite pénales, dans les cas suivants:
+  - 1. ces données sont nécessaires à l’instruction et la gravité ou le caractère du délit en justifient la communication,
+  - 2. une infraction soumise à la juridiction civile a été commise durant le service militaire;
+- b. l’assurance militaire, lorsque ces données sont nécessaires au traitement des cas d’assurance;
+- c. des tiers, lorsque ces données sont nécessaires à l’accomplissement de leurs tâches légales ou contractuelles.
 
-e.
+###### Art. 71 Conservation des données
 
-le numéro du passeport;
+Les données du PERETR sont conservées cinq ans au plus à compter du dernier engagement ou, si aucun engagement n’a eu lieu, à compter du recrutement pour le service de promotion de la paix.
 
-f.
+# Chapitre 3 Systèmes d’information et de conduite
 
-les données sur la carrière professionnelle et la carrière militaire;
+## Section 1 Système d’information et de conduite pour le service sanitaire coordonné
 
-g.
+###### Art. 72 Organe responsable
 
-les données relatives aux rapports de travail, notamment le contrat de travail,
-le descriptif du poste et les décisions reposant sur une évaluation;
+Le service de l’armée responsable du service sanitaire coordonné (SSC) exploite le Système d’information et de conduite pour le service sanitaire coordonné (SIC SSC).
 
-h.
+###### Art. 73 But
 
-les qualifications acquises auprès d’organisations partenaires;
+Le SIC SSC sert au mandataire du Conseil fédéral pour le SSC, ainsi qu’aux services civils et militaires chargés de planifier, de préparer et de prendre les mesures sanitaires nécessaires (partenaires du SSC) à accomplir les tâches ci-après afin de maîtriser les événements sanitaires:
 
-i.
+- a. assurer la meilleure prise en charge possible des patients dans toutes les situations;
+- b. appuyer les forces d’engagement et les organes de conduite civils ou militaires;
+- c. obtenir une vue d’ensemble des ressources disponibles dans le domaine de la santé;
+- d. apprécier la situation;
+- e. améliorer la communication et donner l’alarme;
+- f. acheminer les patients et gérer les personnes;
+- g. attribuer le personnel médical;
+- h. assurer l’information avec les partenaires du SSC.
 
-les données relatives à l’exécution et au résultat du contrôle de sécurité relatif aux personnes;
+###### Art. 74 Données
 
-j.
+<sup>1</sup> Le SIC SSC contient les données nécessaires à la planification, à la préparation et à l’engagement du SSC.
 
-les données visées aux art. 27 et 28 de la loi du 24 mars 2000 sur le personnel de la Confédération73;
+<sup>2</sup>
 
-k.
+Il contient les données ci-après sur les personnes participant au SSC:
 
-les données fournies volontairement par la personne concernée;
+- a. leurs capacités, leurs tâches et leurs disponibilités;
+- b. les données sur leur engagement.
 
-l.
+<sup>3</sup>
 
-les données destinées au service des militaires décédés ou disparus;
+Il contient les données ci-après sur le personnel médical:
 
-m. la confession.
-Art. 69
+- a. les données sur la fonction et l’instruction civiles ou militaires;
+- b. les données sur l’engagement dans l’armée et dans la protection civile;
+- c. le statut militaire et les décisions sur l’admission au service civil;
+- d. les données visées à l’art. 51 de la loi du 23 juin 2006 sur les professions médicales[^77] qui sont indispensables pour assurer l’exploitation médicale et technique des installations sanitaires et vétérinaires, des services de sauvetage et des centres de transfusion sanguine de la santé publique;
+- e. les données fournies volontairement par la personne concernée.
 
-Collecte des données
+<sup>4</sup>
 
-Le Groupement Défense collecte les données destinées à être versées au PERETR
-auprès des services et personnes suivants:
-a.
+Il contient les données ci-après sur les patients:
 
-la personne concernée ou ses représentants légaux;
+- a. le statut personnel (disparu, indemne, blessé, décédé);
+- b. les données sanitaires;
+- c. les données de la carte électronique de patient ainsi que du système d’acheminement des patients;
+- d. le procès-verbal de transport;
+- e. le signalement;
+- f. le journal des modifications.
 
-b.
+###### Art. 75 Collecte des données
 
-les commandements militaires;
+Le mandataire du Conseil fédéral pour le SSC ainsi que les partenaires du SSC collectent les données destinées à être versées au SIC SSC auprès des services et personnes suivants:
 
-c.
+- a. le patient concerné ou ses accompagnants;
+- b. les organisations traitantes ou leur personnel;
+- c. les services fédéraux et cantonaux compétents;
+- d. le Groupement Défense et les commandements militaires;
+- e. la personne concernée ou ses représentants légaux;
+- f. le registre des professions médicales universitaires;
+- g. les associations et fédérations des autres professions médicales.
 
-les services fédéraux et cantonaux compétents;
+###### Art. 76 Communication des données
 
-d.
+Les données du SIC SSC sont accessibles en ligne aux services et personnes ci-après appartenant au SSC:
 
-les médecins traitants ou experts;
+- a. les forces de conduite et d’engagement à tous les échelons;
+- b. les services administratifs fédéraux et cantonaux;
+- c. les organes de conduite;
+- d. les centrales d’appels d’urgence;
+- e. les services de sauvetage;
+- f. les hôpitaux;
+- g. les services de prise en charge d’urgence;
+- h. la police;
+- i. l’armée;
+- j. des organisations tierces.
 
-e.
+###### Art. 77 Conservation des données
 
-les supérieurs militaires de la personne concernée et, si celle-ci y a consenti,
-ses supérieurs civils;
+<sup>1</sup> Les données collectées dans le cadre d’un événement relevant du service sanitaire sont conservées dans le SIC SSC jusqu’à la fin de l’événement.
 
-f.
+<sup>2</sup> Les autres données sont conservées jusqu’à ce que la personne concernée quitte le SSC.
 
-les personnes de référence désignées par la personne concernée;
+## Section 2 …
 
-g.
+###### Art. 78 à 83[^78]
 
-les organisations partenaires auprès desquelles la personne concernée a été
-engagée.
+## Section 3 Système d’information pour l’administration des prestations[^79]
 
-Art. 70
+###### Art. 84 Organe responsable
 
-Communication des données
+Le Groupement Défense exploite le Système d’information pour l’administration des prestations (MIL Office[^80]) et le met à la disposition des commandements militaires.
 
-1 Le Groupement Défense donne accès en ligne aux données du PERETR aux ser-
+###### Art. 85 But
 
-vices et personnes du Groupement Défense chargés du recrutement, de l’instruction
-et de l’engagement de personnel pour la promotion de la paix.
+Le MIL Office sert à l’administration et à l’exploitation des écoles et des cours, notamment à l’accomplissement des tâches suivantes:[^81]
 
-73
+- a. actualiser et compléter les données extraites du SIPA;
+- b. gérer les jours de service;
+- c. tenir la comptabilité de la troupe;
+- d.[^82] enregistrer les qualifications et les propositions;
+- e. remplir automatiquement les formulaires;
+- f.[^83] conduire et gérer les unités;
+- g.[^84] gérer les absences et les services commandés;
+- h.[^85] tenir le registre des sanctions disciplinaires visé à l’art. 205 du code pénal militaire du 13 juin 1927[^86].
 
-26
+###### Art. 86 Données
 
-RS 172.220.1
+Le MIL Office contient les données suivantes:[^87]
 
-Systèmes d’information de l’armée. LF
+- a. l’incorporation, le grade, la fonction et l’instruction;
+- b.[^88] les données sur les qualifications et les propositions;
+- c. la comptabilisation des soldes et des frais;
+- d. les documents sanitaires relatifs à une limitation de l’aptitude à faire du service;
+- e. les données fournies volontairement par la personne concernée;
+- f.[^89] les données sur les procédures relevant du droit pénal disciplinaire;
+- g.[^90] les données sur les absences et les services commandés.
 
-510.91
+###### Art. 87 Collecte des données
 
-2 Il les communique aux services et personnes suivants:
+Les commandements militaires collectent les données destinées à être versées au MIL Office auprès des services et personnes suivantes:
 
-a.
+- a. la personne concernée;
+- b. les supérieurs militaires de la personne concernée;
+- c. le SIPA.
 
-les autorités d’instruction et de poursuite pénales, dans les cas suivants:
-1. ces données sont nécessaires à l’instruction et la gravité ou le caractère
-du délit en justifient la communication,
-2. une infraction soumise à la juridiction civile a été commise durant le
-service militaire;
+###### Art. 88 Communication des données
 
-b.
+Les commandements militaires communiquent les données du MIL Office aux services et personnes responsables des tâches suivantes:
 
-l’assurance militaire, lorsque ces données sont nécessaires au traitement des
-cas d’assurance;
+- a. la planification des carrières;
+- b. l’engagement;
+- c. l’exécution des contrôles militaires.
 
-c.
+###### Art. 89[^91] Conservation des données
 
-des tiers, lorsque ces données sont nécessaires à l’accomplissement de leurs
-tâches légales ou contractuelles.
+Les données du MIL Office sont conservées durant cinq ans; pour les données des procédures relevant du droit pénal disciplinaire, le délai court à partir de la fin de la procédure.
 
-Art. 71
+## Section 4 Système d’information pour la gestion des compétences[^92]
 
-Conservation des données
+###### Art. 90[^93] Organe responsable
 
-Les données du PERETR sont conservées cinq ans au plus à compter du dernier
-engagement ou, si aucun engagement n’a eu lieu, à compter du recrutement pour le
-service de promotion de la paix.
+Le Secrétariat général du Département fédéral de la défense, de la protection de la population et des sports (DDPS) exploite le Système d’information pour la gestion des compétences (SIGC) et le met à la disposition des responsables du personnel.
 
-Chapitre 3 Systèmes d’information et de conduite
-Section 1
-Système d’information et de conduite pour le service
-sanitaire coordonné
-Art. 72
+###### Art. 91 But
 
-Organe responsable
+Le SIGC sert à l’accomplissement des tâches suivantes:[^94]
 
-Le service de l’armée responsable du service sanitaire coordonné (SSC) exploite le
-Système d’information et de conduite pour le service sanitaire coordonné (SIC
-SSC).
-Art. 73
+- a.[^95] gérer le développement du personnel du DDPS, en particulier la planification et le développement des cadres;
+- b. administrer les postes-clé;
+- c. rechercher et administrer les candidats aux postes-clé.
 
-But
+###### Art. 92 Données
 
-Le SIC SSC sert au mandataire du Conseil fédéral pour le SSC, ainsi qu’aux services
-civils et militaires chargés de planifier, de préparer et de prendre les mesures sanitaires nécessaires (partenaires du SSC) à accomplir les tâches ci-après afin de maîtriser les événements sanitaires:
-a.
+Le SIGC contient les données suivantes:[^96]
 
-assurer la meilleure prise en charge possible des patients dans toutes les
-situations;
+- a. le sexe, la confession et l’état civil;
+- b. la formation scolaire et universitaire;
+- c. les fonctions professionnelles actuelles et passées et les activités extra-professionnelles;
+- d. les connaissances linguistiques;
+- e. l’incorporation, le grade, la fonction, l’instruction et la carrière dans l’armée;
+- f.[^97] les profils des collaborateurs avec mention de leurs compétences personnelles, sociales, techniques et méthodologiques et de leurs compétences de conduite;
+- g. les données relatives à la relève et à sa planification.
 
-b.
+###### Art. 93 Collecte des données
 
-appuyer les forces d’engagement et les organes de conduite civils ou militaires;
+Le Secrétariat général et les responsables du personnel du DDPS collectent les données destinées à être versées au SIGC[^98] auprès des personnes suivantes:
 
-c.
+- a. la personne concernée;
+- b. les supérieurs civils ou militaires de la personne concernée.
 
-obtenir une vue d’ensemble des ressources disponibles dans le domaine de la
-santé;
+###### Art. 94[^99] Communication des données
 
-d.
+Le Secrétariat général du DDPS donne accès en ligne aux données du SIGC aux personnes du DDPS chargées de la planification et du développement des cadres et de la gestion des compétences ainsi qu’aux responsables hiérarchiques et collaborateurs concernés.
 
-apprécier la situation;
+###### Art. 95 Conservation des données
 
-e.
+Les données du SIGC sont conservées jusqu’à la fin des rapports de travail de la personne concernée.
 
-améliorer la communication et donner l’alarme;
+## Section 5 …
 
-27
+###### Art. 96 à 101[^100]
 
-510.91
+## Section 6 Système d’information et de conduite des Forces terrestres
 
-Organisation et administration militaires
+###### Art. 102[^101] Organe responsable
 
-f.
+Le Groupement Défense exploite le Système d’information et de conduite des Forces terrestres (SIC FT).
 
-acheminer les patients et gérer les personnes;
+###### Art. 103 But
 
-g.
+Le SIC FT est à la disposition du Groupement défense et de son commandement militaire pour l’exécution des tâches suivantes:
 
-attribuer le personnel médical;
+- a. planifier et conduire l’action des états-majors et des formations des Forces terrestres;
+- b. conduire les opérations en réseau;
+- c. mettre en réseau les moyens d’exploration, de conduite et d’engagement des Forces terrestres.
 
-h.
-
-assurer l’information avec les partenaires du SSC.
-
-Art. 74
-
-Données
-
-1 Le SIC SSC contient les données nécessaires à la planification, à la préparation et à
-
-l’engagement du SSC.
-2 Il contient les données ci-après sur les personnes participant au SSC:
-
-a.
-
-leurs capacités, leurs tâches et leurs disponibilités;
-
-b.
-
-les données sur leur engagement.
-
-3 Il contient les données ci-après sur le personnel médical:
-
-a.
-
-les données sur la fonction et l’instruction civiles ou militaires;
-
-b.
-
-les données sur l’engagement dans l’armée et dans la protection civile;
-
-c.
-
-le statut militaire et les décisions sur l’admission au service civil;
-
-d.
-
-les données visées à l’art. 51 de la loi du 23 juin 2006 sur les professions
-médicales74 qui sont indispensables pour assurer l’exploitation médicale et
-technique des installations sanitaires et vétérinaires, des services de sauvetage et des centres de transfusion sanguine de la santé publique;
-
-e.
-
-les données fournies volontairement par la personne concernée.
-
-4 Il contient les données ci-après sur les patients:
-
-a.
-
-le statut personnel (disparu, indemne, blessé, décédé);
-
-b.
-
-les données sanitaires;
-
-c.
-
-les données de la carte électronique de patient ainsi que du système
-d’acheminement des patients;
-
-d.
-
-le procès-verbal de transport;
-
-e.
-
-le signalement;
-
-f.
-
-le journal des modifications.
-
-Art. 75
-
-Collecte des données
-
-Le mandataire du Conseil fédéral pour le SSC ainsi que les partenaires du SSC
-collectent les données destinées à être versées au SIC SSC auprès des services et
-personnes suivants:
-
-74
-
-28
-
-a.
-
-le patient concerné ou ses accompagnants;
-
-b.
-
-les organisations traitantes ou leur personnel;
-
-c.
-
-les services fédéraux et cantonaux compétents;
-RS 811.11
-
-Systèmes d’information de l’armée. LF
-
-d.
-
-le Groupement Défense et les commandements militaires;
-
-e.
-
-la personne concernée ou ses représentants légaux;
-
-f.
-
-le registre des professions médicales universitaires;
-
-g.
-
-les associations et fédérations des autres professions médicales.
-
-Art. 76
-
-510.91
-
-Communication des données
-
-Les données du SIC SSC sont accessibles en ligne aux services et personnes ci-après
-appartenant au SSC:
-a.
-
-les forces de conduite et d’engagement à tous les échelons;
-
-b.
-
-les services administratifs fédéraux et cantonaux;
-
-c.
-
-les organes de conduite;
-
-d.
-
-les centrales d’appels d’urgence;
-
-e.
-
-les services de sauvetage;
-
-f.
-
-les hôpitaux;
-
-g.
-
-les services de prise en charge d’urgence;
-
-h.
-
-la police;
-
-i.
-
-l’armée;
-
-j.
-
-des organisations tierces.
-
-Art. 77
-
-Conservation des données
-
-1 Les données collectées dans le cadre d’un événement relevant du service sanitaire
-
-sont conservées dans le SIC SSC jusqu’à la fin de l’événement.
-2 Les autres données sont conservées jusqu’à ce que la personne concernée quitte le
-
-SSC.
-
-Section 2
-
-…
-
-Art. 78 à 8375
-
-75
-
-Abrogés par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-
-29
-
-510.91
-
-Organisation et administration militaires
-
-Section 3
-Système d’information pour l’administration des prestations76
-Art. 84
-
-Organe responsable
-
-Le Groupement Défense exploite le Système d’information pour l’administration des
-prestations (MIL Office77) et le met à la disposition des commandements militaires.
-Art. 85
-
-But
-
-Le MIL Office sert à l’administration et à l’exploitation des écoles et des cours,
-notamment à l’accomplissement des tâches suivantes:78
-a.
-
-actualiser et compléter les données extraites du SIPA;
-
-b.
-
-gérer les jours de service;
-
-c.
-
-tenir la comptabilité de la troupe;
-
-d.79 enregistrer les qualifications et les propositions;
-e.
-
-remplir automatiquement les formulaires;
-
-f.80 conduire et gérer les unités;
-g.81 gérer les absences et les services commandés;
-h.82 tenir le registre des sanctions disciplinaires visé à l’art. 205 du code pénal
-militaire du 13 juin 192783.
-Art. 86
-
-Données
-
-Le MIL Office contient les données suivantes:84
-a.
-
-l’incorporation, le grade, la fonction et l’instruction;
-
-b.85 les données sur les qualifications et les propositions;
-76
-
-77
-
-78
-79
-80
-81
-82
-83
-84
-
-30
-
-Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans
-tout le texte.
-Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans
-tout le texte.
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-RS 321.0
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-
-Systèmes d’information de l’armée. LF
-
-510.91
-
-c.
-
-la comptabilisation des soldes et des frais;
-
-d.
-
-les documents sanitaires relatifs à une limitation de l’aptitude à faire du service;
-
-e.
-
-les données fournies volontairement par la personne concernée;
-
-f.86
-
-les données sur les procédures relevant du droit pénal disciplinaire;
-
-g.87 les données sur les absences et les services commandés.
-Art. 87
-
-Collecte des données
-
-Les commandements militaires collectent les données destinées à être versées au
-MIL Office auprès des services et personnes suivantes:
-a.
-
-la personne concernée;
-
-b.
-
-les supérieurs militaires de la personne concernée;
-
-c.
-
-le SIPA.
-
-Art. 88
-
-Communication des données
-
-Les commandements militaires communiquent les données du MIL Office aux
-services et personnes responsables des tâches suivantes:
-a.
-
-la planification des carrières;
-
-b.
-
-l’engagement;
-
-c.
-
-l’exécution des contrôles militaires.
-
-Art. 8988
-
-Conservation des données
-
-Les données du MIL Office sont conservées durant cinq ans; pour les données des
-procédures relevant du droit pénal disciplinaire, le délai court à partir de la fin de la
-procédure.
-
-85
-86
-87
-88
-
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-
-31
-
-510.91
-
-Organisation et administration militaires
-
-Section 4
-
-Système d’information pour la gestion des compétences89
-
-Art. 9090
-
-Organe responsable
-
-Le Secrétariat général du Département fédéral de la défense, de la protection de la
-population et des sports (DDPS) exploite le Système d’information pour la gestion
-des compétences (SIGC) et le met à la disposition des responsables du personnel.
-Art. 91
-
-But
-
-Le SIGC sert à l’accomplissement des tâches suivantes:91
-a.92 gérer le développement du personnel du DDPS, en particulier la planification et le développement des cadres;
-b.
-
-administrer les postes-clé;
-
-c.
-
-rechercher et administrer les candidats aux postes-clé.
-
-Art. 92
-
-Données
-
-Le SIGC contient les données suivantes:93
-
-89
-90
-91
-92
-93
-94
-
-32
-
-a.
-
-le sexe, la confession et l’état civil;
-
-b.
-
-la formation scolaire et universitaire;
-
-c.
-
-les fonctions professionnelles actuelles et passées et les activités extra-professionnelles;
-
-d.
-
-les connaissances linguistiques;
-
-e.
-
-l’incorporation, le grade, la fonction, l’instruction et la carrière dans l’armée;
-
-f.94
-
-les profils des collaborateurs avec mention de leurs compétences personnelles, sociales, techniques et méthodologiques et de leurs compétences de
-conduite;
-
-g.
-
-les données relatives à la relève et à sa planification.
-
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-
-Systèmes d’information de l’armée. LF
-
-Art. 93
-
-510.91
-
-Collecte des données
-
-Le Secrétariat général et les responsables du personnel du DDPS collectent les
-données destinées à être versées au SIGC95 auprès des personnes suivantes:
-a.
-
-la personne concernée;
-
-b.
-
-les supérieurs civils ou militaires de la personne concernée.
-
-Art. 9496
-
-Communication des données
-
-Le Secrétariat général du DDPS donne accès en ligne aux données du SIGC aux
-personnes du DDPS chargées de la planification et du développement des cadres et
-de la gestion des compétences ainsi qu’aux responsables hiérarchiques et collaborateurs concernés.
-Art. 95
-
-Conservation des données
-
-Les données du SIGC sont conservées jusqu’à la fin des rapports de travail de la
-personne concernée.
-
-Section 5
-
-…
-
-Art. 96 à 10197
-
-Section 6
-Système d’information et de conduite des Forces terrestres
-Art. 10298
-
-Organe responsable
-
-Le Groupement Défense exploite le Système d’information et de conduite des
-Forces terrestres (SIC FT).
-Art. 103
-
-But
-
-Le SIC FT est à la disposition du Groupement défense et de son commandement
-militaire pour l’exécution des tâches suivantes:
-
-95
-
-96
-97
-98
-
-Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans
-tout le texte.
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Abrogés par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-
-33
-
-510.91
-
-Organisation et administration militaires
-
-a.
-
-planifier et conduire l’action des états-majors et des formations des Forces
-terrestres;
-
-b.
-
-conduire les opérations en réseau;
-
-c.
-
-mettre en réseau les moyens d’exploration, de conduite et d’engagement des
-Forces terrestres.
-
-Art. 104
-
-Données
+###### Art. 104 Données
 
 Le SIC FT contient les données ci-après sur les militaires:
-a.
 
-le sexe et la confession;
+- a. le sexe et la confession;
+- b. l’incorporation, le grade, la fonction et l’instruction;
+- c. les données sanitaires pertinentes pour l’engagement;
+- d. les données du Système d’information et de conduite des soldats (art. 114);
+- e. les données fournies volontairement par la personne concernée.
 
-b.
+###### Art. 105 Collecte des données
 
-l’incorporation, le grade, la fonction et l’instruction;
+Les services et personnes compétents collectent les données destinées à être versées au SIC FT auprès des services et personnes suivants:
 
-c.
+- a. le militaire concerné;
+- b. les supérieurs militaires des militaires concernés;
+- c. les autres systèmes d’information de l’armée.
 
-les données sanitaires pertinentes pour l’engagement;
+###### Art. 106 Communication des données
 
-d.
+Le Groupement Défense donne accès en ligne aux données du SIC FT aux services et personnes suivants:
 
-les données du Système d’information et de conduite des soldats (art. 114);
+- a. les supérieurs militaires des militaires concernés;
+- b. les commandements militaires.
 
-e.
-
-les données fournies volontairement par la personne concernée.
-
-Art. 105
-
-Collecte des données
-
-Les services et personnes compétents collectent les données destinées à être versées
-au SIC FT auprès des services et personnes suivants:
-a.
-
-le militaire concerné;
-
-b.
-
-les supérieurs militaires des militaires concernés;
-
-c.
-
-les autres systèmes d’information de l’armée.
-
-Art. 106
-
-Communication des données
-
-Le Groupement Défense donne accès en ligne aux données du SIC FT aux services
-et personnes suivants:
-a.
-
-les supérieurs militaires des militaires concernés;
-
-b.
-
-les commandements militaires.
-
-Art. 107
-
-Conservation des données
+###### Art. 107 Conservation des données
 
 Les données du SIC FT sont conservées cinq ans.
 
-34
+## Section 7 Système d’information et de conduite des Forces aériennes
 
-Systèmes d’information de l’armée. LF
+###### Art. 108[^102] Organe responsable
 
-510.91
+Le Groupement Défense exploite le Système d’information et de conduite des Forces aériennes (SIC FA).
 
-Section 7
-Système d’information et de conduite des Forces aériennes
-Art. 10899
-
-Organe responsable
-
-Le Groupement Défense exploite le Système d’information et de conduite des
-Forces aériennes (SIC FA).
-Art. 109
-
-But
+###### Art. 109 But
 
 Le SIC FA sert aux Forces aériennes et à leurs commandements militaires à:
-a.
 
-planifier et conduire l’action des états-majors et des formations des Forces
-aériennes;
+- a. planifier et conduire l’action des états-majors et des formations des Forces aériennes;
+- b. conduire les opérations en réseau;
+- c. mettre en réseau les moyens d’exploration, de conduite et d’engagement des Forces aériennes.
 
-b.
-
-conduire les opérations en réseau;
-
-c.
-
-mettre en réseau les moyens d’exploration, de conduite et d’engagement des
-Forces aériennes.
-
-Art. 110
-
-Données
+###### Art. 110 Données
 
 Le SIC FA contient les données ci-après sur les militaires:
-a.
 
-le sexe et la confession;
+- a. le sexe et la confession;
+- b. l’incorporation, le grade, la fonction et l’instruction;
+- c. les données sanitaires pertinentes pour l’engagement;
+- d. le numéro du passeport;
+- e. les données fournies volontairement par la personne concernée.
 
-b.
-
-l’incorporation, le grade, la fonction et l’instruction;
-
-c.
-
-les données sanitaires pertinentes pour l’engagement;
-
-d.
-
-le numéro du passeport;
-
-e.
-
-les données fournies volontairement par la personne concernée.
-
-Art. 111
-
-Collecte des données
+###### Art. 111 Collecte des données
 
 Les services et personnes responsables collectent les données destinées à être versées au SIC FA auprès des militaires concernés.
-Art. 112100
 
-Communication des données
+###### Art. 112[^103] Communication des données
 
-Le Groupement Défense donne accès en ligne aux données du SIC FA aux services
-et personnes chargés de la conduite des Forces aériennes.
-Art. 113
+Le Groupement Défense donne accès en ligne aux données du SIC FA aux services et personnes chargés de la conduite des Forces aériennes.
 
-Conservation des données
+###### Art. 113 Conservation des données
 
 Les données du SIC FA sont conservées cinq ans.
 
-99
+## Section 8 Système d’information et de conduite des soldats
 
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-100 Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-
-35
-
-510.91
-
-Organisation et administration militaires
-
-Section 8
-
-Système d’information et de conduite des soldats
-
-Art. 114
-
-Organe responsable
+###### Art. 114 Organe responsable
 
 Le Groupement Défense exploite le Système d’information et de conduite des soldats (SICS).
-Art. 115
 
-But
+###### Art. 115 But
 
-Le SICS sert aux commandements militaires à améliorer, dans les domaines ciaprès, les prestations des militaires engagés:
-a.
+Le SICS sert aux commandements militaires à améliorer, dans les domaines ci-après, les prestations des militaires engagés:
 
-la conduite;
+- a. la conduite;
+- b. la confiance en soi;
+- c. la mobilité;
+- d. la capacité de survie;
+- e. l’endurance.
 
-b.
-
-la confiance en soi;
-
-c.
-
-la mobilité;
-
-d.
-
-la capacité de survie;
-
-e.
-
-l’endurance.
-
-Art. 116
-
-Données
+###### Art. 116 Données
 
 Le SICS contient les données ci-après sur les militaires:
-a.
 
-la condition physique;
+- a. la condition physique;
+- b. le profil de prestations;
+- c. les données d’engagement tactiques.
 
-b.
+###### Art. 117 Collecte des données
 
-le profil de prestations;
+Les services et personnes compétents collectent les données destinées à être versées au SICS auprès des services et personnes suivants:
 
-c.
+- a. la personne concernée, au moyen de capteurs;
+- b. le SIPA et le SIC FT, en consultant leurs données en ligne.
 
-les données d’engagement tactiques.
+###### Art. 118 Communication des données
 
-Art. 117
+<sup>1</sup>
 
-Collecte des données
+Le Groupement Défense donne accès en ligne aux données du SICS aux services et personnes suivants:
 
-Les services et personnes compétents collectent les données destinées à être versées
-au SICS auprès des services et personnes suivants:
-a.
+- a. supérieurs militaires de la personne concernée;
+- b. commandements militaires.
 
-la personne concernée, au moyen de capteurs;
+<sup>2</sup> Les données du SICS sont transférées dans le SIC FT.
 
-b.
-
-le SIPA et le SIC FT, en consultant leurs données en ligne.
-
-Art. 118
-
-Communication des données
-
-1 Le Groupement Défense donne accès en ligne aux données du SICS aux services et
-
-personnes suivants:
-a.
-
-supérieurs militaires de la personne concernée;
-
-b.
-
-commandements militaires.
-
-2 Les données du SICS sont transférées dans le SIC FT.
-
-Art. 119
-
-Conservation des données
+###### Art. 119 Conservation des données
 
 Les données du SICS sont effacées une fois l’engagement terminé.
 
-36
+# Chapitre 4 Systèmes d’information pour l’instruction
 
-Systèmes d’information de l’armée. LF
+## Section 1 Systèmes d’information pour les simulateurs
 
-Chapitre 4
-Section 1
+###### Art. 120 Organe responsable
 
-Systèmes d’information pour l’instruction
-Systèmes d’information pour les simulateurs
+Le Groupement Défense exploite des systèmes d’information pour les simulateurs (SISIM) et les met à la disposition de ses commandements.
 
-Art. 120
+###### Art. 121 But
 
-Organe responsable
+Les SISIM contribuent à gérer l’instruction et la qualification des militaires et des civils qui participent à un engagement de l’armée de durée déterminée.
 
-510.91
-
-Le Groupement Défense exploite des systèmes d’information pour les simulateurs
-(SISIM) et les met à la disposition de ses commandements.
-Art. 121
-
-But
-
-Les SISIM contribuent à gérer l’instruction et la qualification des militaires et des
-civils qui participent à un engagement de l’armée de durée déterminée.
-Art. 122
-
-Données
+###### Art. 122 Données
 
 Les SISIM contiennent les données suivantes:
-a.
 
-l’incorporation, le grade, la fonction, l’instruction, la qualification et l’équipement dans l’armée;
+- a. l’incorporation, le grade, la fonction, l’instruction, la qualification et l’équipement dans l’armée;
+- b. l’instruction accomplie sur les simulateurs.
 
-b.
+###### Art. 123 Collecte des données
 
-l’instruction accomplie sur les simulateurs.
+Les services et personnes compétents collectent les données destinées à être versées aux SISIM auprès des services et personnes suivants:
 
-Art. 123
+- a. la personne concernée;
+- b. les commandements militaires;
+- c. les supérieurs militaires de la personne concernée.
 
-Collecte des données
+###### Art. 124 Communication des données
 
-Les services et personnes compétents collectent les données destinées à être versées
-aux SISIM auprès des services et personnes suivants:
-a.
+<sup>1</sup>
 
-la personne concernée;
+Les services et personnes compétents donnent accès en ligne aux données des SISIM aux services et personnes chargés des tâches suivantes:
 
-b.
+- a. l’exploitation des simulateurs;
+- b. l’instruction et la qualification.
 
-les commandements militaires;
+<sup>2</sup>
 
-c.
+Ils communiquent les données aux services et personnes suivants:
 
-les supérieurs militaires de la personne concernée.
+- a. la troupe, sous la forme de classements, pour autant qu’elles soient indispensables à l’établissement du classement;
+- b. les services et personnes chargés de l’acquisition et de la remise de distinctions.
 
-Art. 124
+###### Art. 125 Conservation des données
 
-Communication des données
+<sup>1</sup> Les données des SISIM sont conservées jusqu’à la fin du service d’instruction.
 
-1 Les services et personnes compétents donnent accès en ligne aux données des
+<sup>2</sup> Si des militaires s’exercent de manière régulière sur les mêmes simulateurs, les données de leurs entraînements peuvent être conservées cinq ans.
 
-SISIM aux services et personnes chargés des tâches suivantes:
-a.
+## Section 2 Système d’information pour la gestion de l’instruction[^104]
 
-l’exploitation des simulateurs;
+###### Art. 126[^105] Organe responsable
 
-b.
+Le Groupement Défense exploite le Système d’information pour la gestion de l’instruction (LMS DDPS) et le met à la disposition de l’armée et des unités administratives du DDPS.
 
-l’instruction et la qualification.
+###### Art. 127 But
 
-2 Ils communiquent les données aux services et personnes suivants:
+Le LMS DDPS sert à l’accomplissement des tâches suivantes dans l’instruction et la formation continue:[^106]
 
-a.
+- a. saisir les objectifs de l’instruction;
+- b. planifier et réaliser l’instruction;
+- c. gérer les processus de l’instruction;
+- d. contrôler l’instruction;
+- e. analyser les résultats de l’instruction;
+- f.[^107] assurer le transfert de connaissances;
+- g.[^108] assurer la gestion des compétences.
 
-la troupe, sous la forme de classements, pour autant qu’elles soient indispensables à l’établissement du classement;
+###### Art. 128 Données
 
-b.
+Le LMS DDPS contient les données suivantes:[^109]
 
-les services et personnes chargés de l’acquisition et de la remise de distinctions.
+- a. l’incorporation, le grade, la fonction et les prestations dans l’armée;
+- b.[^110] l’identité et les fonctions des employés du DDPS;
+- c. les résultats de l’instruction;
+- d. la liste des prestations;
+- e.[^111] les données sur les capacités des employés du DDPS et des militaires.
 
-Art. 125
+###### Art. 129 Collecte des données
 
-Conservation des données
+L’armée et les unités administratives du DDPS collectent les données destinées à être versées au LMS DDPS auprès des services et personnes suivants:[^112]
 
-1 Les données des SISIM sont conservées jusqu’à la fin du service d’instruction.
-2 Si des militaires s’exercent de manière régulière sur les mêmes simulateurs, les
-données de leurs entraînements peuvent être conservées cinq ans.
+- a. la personne concernée;
+- b.[^113] les unités administratives compétentes du DDPS;
+- c. les commandements militaires;
+- d.[^114] les supérieurs militaires et civils de la personne concernée.
 
-37
+###### Art. 130 Communication des données
 
-510.91
+<sup>1</sup>
 
-Organisation et administration militaires
+L’armée et les unités administratives du DDPS donnent accès en ligne aux données du LMS DDPS aux services et personnes suivants:[^115]
 
-Section 2
+- a. les supérieurs de la personne concernée responsables de l’instruction;
+- b. les services chargés du contrôle de l’instruction;
+- c.[^116] la personne concernée.
 
-Système d’information pour la gestion de l’instruction101
+<sup>2</sup>
 
-Art. 126102
+Elles communiquent les données aux services et personnes suivants:
 
-Organe responsable
+- a. la troupe, sous la forme de classements, pour autant qu’elles soient indispensables à l’établissement du classement;
+- b. les services et personnes chargés de l’acquisition et de la remise de distinctions.
 
-Le Groupement Défense exploite le Système d’information pour la gestion de
-l’instruction (LMS DDPS) et le met à la disposition de l’armée et des unités administratives du DDPS.
-Art. 127
-
-But
-
-Le LMS DDPS sert à l’accomplissement des tâches suivantes dans l’instruction et la
-formation continue:103
-a.
-
-saisir les objectifs de l’instruction;
-
-b.
-
-planifier et réaliser l’instruction;
-
-c.
-
-gérer les processus de l’instruction;
-
-d.
-
-contrôler l’instruction;
-
-e.
-
-analyser les résultats de l’instruction;
-
-f.104 assurer le transfert de connaissances;
-g.105 assurer la gestion des compétences.
-Art. 128
-
-Données
-
-Le LMS DDPS contient les données suivantes:106
-a.
-
-l’incorporation, le grade, la fonction et les prestations dans l’armée;
-
-b.107 l’identité et les fonctions des employés du DDPS;
-c.
-
-les résultats de l’instruction;
-
-d.
-
-la liste des prestations;
-
-e.108 les données sur les capacités des employés du DDPS et des militaires.
-
-101
-102
-103
-104
-105
-106
-107
-108
-
-38
-
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-
-Systèmes d’information de l’armée. LF
-
-Art. 129
-
-510.91
-
-Collecte des données
-
-L’armée et les unités administratives du DDPS collectent les données destinées à
-être versées au LMS DDPS auprès des services et personnes suivants:109
-a.
-
-la personne concernée;
-
-b.110 les unités administratives compétentes du DDPS;
-c.
-
-les commandements militaires;
-
-d.111 les supérieurs militaires et civils de la personne concernée.
-Art. 130
-
-Communication des données
-
-1 L’armée et les unités administratives du DDPS donnent accès en ligne aux données
-
-du LMS DDPS aux services et personnes suivants:112
-a.
-
-les supérieurs de la personne concernée responsables de l’instruction;
-
-b.
-
-les services chargés du contrôle de l’instruction;
-
-c.113 la personne concernée.
-2 Elles communiquent les données aux services et personnes suivants:
-
-a.
-
-la troupe, sous la forme de classements, pour autant qu’elles soient indispensables à l’établissement du classement;
-
-b.
-
-les services et personnes chargés de l’acquisition et de la remise de distinctions.
-
-Art. 131114
-
-Conservation des données
+###### Art. 131[^117] Conservation des données
 
 Les données du LMS DDPS sont conservées:
 
-109
-110
-111
-112
-113
-114
+- a. jusqu’à la libération de l’obligation de servir dans l’armée, pour les militaires;
+- b. jusqu’à la fin des rapports de travail, pour les employés du DDPS.
 
-a.
+## Section 3 Système d’information de la Pharmacie de l’armée sur la formation
 
-jusqu’à la libération de l’obligation de servir dans l’armée, pour les militaires;
+###### Art. 132 Organe responsable
 
-b.
+Le Groupement Défense[^118] exploite le Système d’information de la Pharmacie de l’armée sur la formation (SI PharmA) et le met à la disposition de la Pharmacie de l’armée.
 
-jusqu’à la fin des rapports de travail, pour les employés du DDPS.
+###### Art. 133[^119] But
 
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+Le SI PharmA sert à planifier, réaliser et documenter la formation et la formation continue des collaborateurs de la Pharmacie de l’armée.
 
-39
-
-510.91
-
-Organisation et administration militaires
-
-Section 3
-Système d’information de la Pharmacie de l’armée sur la formation
-Art. 132
-
-Organe responsable
-
-Le Groupement Défense115 exploite le Système d’information de la Pharmacie de
-l’armée sur la formation (SI PharmA) et le met à la disposition de la Pharmacie de
-l’armée.
-Art. 133116
-
-But
-
-Le SI PharmA sert à planifier, réaliser et documenter la formation et la formation
-continue des collaborateurs de la Pharmacie de l’armée.
-Art. 134
-
-Données
+###### Art. 134 Données
 
 Le SI PharmA contient les données suivantes:
-a.
 
-le numéro d’assuré AVS;
+- a. le numéro d’assuré AVS;
+- b. la profession, la fonction et le domaine d’engagement;
+- c.[^120] la formation et la formation continue.
 
-b.
+###### Art. 135 Collecte des données
 
-la profession, la fonction et le domaine d’engagement;
+Le Groupement Défense collecte les données destinées à être versées au SI PharmA auprès des services et personnes suivants:
 
-c.117 la formation et la formation continue.
-Art. 135
+- a. la personne concernée;
+- b. les services compétents du Groupement Défense;
+- c. le SIPA.
 
-Collecte des données
+###### Art. 136 Communication des données
 
-Le Groupement Défense collecte les données destinées à être versées au SI PharmA
-auprès des services et personnes suivants:
-a.
+<sup>1</sup> Le Groupement Défense donne accès en ligne aux données du SI PharmA aux services et personnes chargés des tâches visées à l’art. 133.
 
-la personne concernée;
+<sup>2</sup> Les personnes enregistrées dans le SI PharmA reçoivent une copie imprimée de leurs données à titre de certificat de formation personnel.
 
-b.
+###### Art. 137 Conservation des données
 
-les services compétents du Groupement Défense;
+Les données du SI PharmA sont conservées dix ans à compter de la fin des rapports de travail.
 
-c.
+## Section 4 Système d’information sur les autorisations de conduire militaires
 
-le SIPA.
+###### Art. 138 Organe responsable
 
-Art. 136
+Le Groupement Défense exploite le Système d’information sur les autorisations de conduire militaires (SIAC).
 
-Communication des données
-
-1 Le Groupement Défense donne accès en ligne aux données du SI PharmA aux
-
-services et personnes chargés des tâches visées à l’art. 133.
-2 Les personnes enregistrées dans le SI PharmA reçoivent une copie imprimée de
-
-leurs données à titre de certificat de formation personnel.
-
-115
-
-Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans
-tout le texte.
-116 Nouvelle teneur selon le ch. 22 de l’annexe à la LF du 20 juin 2014 sur la formation
-continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
-117 Nouvelle teneur selon le ch. 22 de l’annexe à la LF du 20 juin 2014 sur la formation
-continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
-
-40
-
-Systèmes d’information de l’armée. LF
-
-Art. 137
-
-510.91
-
-Conservation des données
-
-Les données du SI PharmA sont conservées dix ans à compter de la fin des rapports
-de travail.
-
-Section 4
-Système d’information sur les autorisations de conduire militaires
-Art. 138
-
-Organe responsable
-
-Le Groupement Défense exploite le Système d’information sur les autorisations de
-conduire militaires (SIAC).
-Art. 139
-
-But
+###### Art. 139 But
 
 Le SIAC poursuit les buts suivants:
-a.
 
-établir et administrer les autorisations de conduire militaires;
+- a. établir et administrer les autorisations de conduire militaires;
+- b. intégrer ces autorisations dans le permis de conduire civil;
+- c. exécuter les mesures administratives en matière de circulation routière;
+- d. convoquer les conducteurs à des examens de contrôle auprès d’un médecin-conseil;
+- e. contrôler l’instruction des élèves conducteurs, des moniteurs de conduite et des experts militaires de la circulation;
+- f. gérer les certificats de formation des conducteurs conformément à l’Accord européen du 30 septembre 1957 relatif au transport international de marchandises dangereuses par route[^121];
+- g. établir des évaluations et des statistiques.
 
-b.
+###### Art. 140 Données
 
-intégrer ces autorisations dans le permis de conduire civil;
+Le SIAC contient les données ci-après sur les élèves conducteurs et les personnes autorisées à conduire ainsi que sur les moniteurs de conduite de l’armée et les experts militaires de la circulation:
 
-c.
+- a. le numéro d’assuré AVS;
+- b. l’instruction suivie et les autorisations de conduire militaires délivrées;
+- c. les mesures administratives et les résultats des examens de contrôle.
 
-exécuter les mesures administratives en matière de circulation routière;
+###### Art. 141 Collecte des données
 
-d.
+Le Groupement Défense collecte les données destinées à être versées au SIAC auprès des services et personnes suivants:
 
-convoquer les conducteurs à des examens de contrôle auprès d’un médecinconseil;
+- a. le SIPA;
+- b. le registre des autorisations de conduire (RAC) et le registre des mesures administratives (MESADM) de l’Office fédéral des routes;
+- c. les services et les personnes chargés des tâches visées à l’art. 139.
 
-e.
+###### Art. 142 Communication des données
 
-contrôler l’instruction des élèves conducteurs, des moniteurs de conduite et
-des experts militaires de la circulation;
+<sup>1</sup>
 
-f.
+Le Groupement Défense communique les données du SIAC aux services et personnes suivants:
 
-gérer les certificats de formation des conducteurs conformément à l’Accord
-européen du 30 septembre 1957 relatif au transport international de marchandises dangereuses par route118;
+- a. les services et personnes chargés des tâches visées à l’art. 139;
+- b. le SIPA, le RAC et le MESADM.
 
-g.
+<sup>2</sup> Les données peuvent être communiquées ou consultées en ligne.
 
-établir des évaluations et des statistiques.
+###### Art. 143 Conservation des données
 
-Art. 140
+Les données du SIAC sont conservées jusqu’à la libération de l’obligation de servir dans l’armée de la personne concernée.
 
-Données
+## Section 5[^122] Système d’information pour l’instruction et le perfectionnement aéronautiques
 
-Le SIAC contient les données ci-après sur les élèves conducteurs et les personnes
-autorisées à conduire ainsi que sur les moniteurs de conduite de l’armée et les experts militaires de la circulation:
-a.
+###### Art. 143a Organe responsable
 
-le numéro d’assuré AVS;
+Le Groupement Défense exploite le Système d’information pour l’instruction et le perfectionnement aéronautiques (SPHAIR-Expert).
 
-b.
-
-l’instruction suivie et les autorisations de conduire militaires délivrées;
-
-c.
-
-les mesures administratives et les résultats des examens de contrôle.
-
-Art. 141
-
-Collecte des données
-
-Le Groupement Défense collecte les données destinées à être versées au SIAC
-auprès des services et personnes suivants:
-118
-
-RS 0.741.621
-
-41
-
-510.91
-
-Organisation et administration militaires
-
-a.
-
-le SIPA;
-
-b.
-
-le registre des autorisations de conduire (RAC) et le registre des mesures
-administratives (MESADM) de l’Office fédéral des routes;
-
-c.
-
-les services et les personnes chargés des tâches visées à l’art. 139.
-
-Art. 142
-
-Communication des données
-
-1 Le Groupement Défense communique les données du SIAC aux services et per-
-
-sonnes suivants:
-a.
-
-les services et personnes chargés des tâches visées à l’art. 139;
-
-b.
-
-le SIPA, le RAC et le MESADM.
-
-2 Les données peuvent être communiquées ou consultées en ligne.
-
-Art. 143
-
-Conservation des données
-
-Les données du SIAC sont conservées jusqu’à la libération de l’obligation de servir
-dans l’armée de la personne concernée.
-
-Section 5119
-Système d’information pour l’instruction et le
-perfectionnement aéronautiques
-Art. 143a
-
-Organe responsable
-
-Le Groupement Défense exploite le Système d’information pour l’instruction et le
-perfectionnement aéronautiques (SPHAIR-Expert).
-Art. 143b
-
-But
+###### Art. 143b But
 
 Le SPHAIR-Expert sert au Groupement Défense pour accomplir les tâches suivantes:
 
-119
+- a. saisir les données des personnes intéressées par une formation de pilote militaire, de pilote professionnel, de moniteur de vol ou d’éclaireur parachutiste;
+- b. saisir les données relatives aux écoles de vol ou de saut et les données du personnel d’encadrement en vue de la réalisation de cours d’instruction et de perfectionnement aéronautiques;
+- c. planifier et réaliser les cours préparatoires et les cours destinés à évaluer les candidats à l’une des formations visées à la let. a;
+- d. saisir et analyser les résultats des tests;
+- e. procéder à la qualification et à la sélection des candidats.
 
-42
+###### Art. 143c Données
 
-a.
+Le SPHAIR-Expert contient les données suivantes des personnes intéressées, du personnel et des candidats visés à l’art. 143*b*:
 
-saisir les données des personnes intéressées par une formation de pilote militaire, de pilote professionnel, de moniteur de vol ou d’éclaireur parachutiste;
+- a. l’identité et l’adresse;
+- b. l’état civil;
+- c. le numéro d’assuré AVS;
+- d. la date et le lieu de naissance;
+- e. la carrière et les données sur l’expérience en matière de vol et de saut en parachute;
+- f. les connaissances linguistiques;
+- g. l’incorporation, le grade, la fonction et l’instruction dans l’armée;
+- h. les résultats des tests et leur analyse;
+- i. le statut et les décisions relatifs à la sélection;
+- j. les résultats du questionnaire du service sanitaire destiné aux pilotes et aux éclaireurs parachutistes;
+- k. la taille des habits.
 
-b.
-
-saisir les données relatives aux écoles de vol ou de saut et les données du
-personnel d’encadrement en vue de la réalisation de cours d’instruction et de
-perfectionnement aéronautiques;
-
-c.
-
-planifier et réaliser les cours préparatoires et les cours destinés à évaluer les
-candidats à l’une des formations visées à la let. a;
-
-d.
-
-saisir et analyser les résultats des tests;
-
-e.
-
-procéder à la qualification et à la sélection des candidats.
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-
-Systèmes d’information de l’armée. LF
-
-Art. 143c
-
-510.91
-
-Données
-
-Le SPHAIR-Expert contient les données suivantes des personnes intéressées, du
-personnel et des candidats visés à l’art. 143b:
-a.
-
-l’identité et l’adresse;
-
-b.
-
-l’état civil;
-
-c.
-
-le numéro d’assuré AVS;
-
-d.
-
-la date et le lieu de naissance;
-
-e.
-
-la carrière et les données sur l’expérience en matière de vol et de saut en
-parachute;
-
-f.
-
-les connaissances linguistiques;
-
-g.
-
-l’incorporation, le grade, la fonction et l’instruction dans l’armée;
-
-h.
-
-les résultats des tests et leur analyse;
-
-i.
-
-le statut et les décisions relatifs à la sélection;
-
-j.
-
-les résultats du questionnaire du service sanitaire destiné aux pilotes et aux
-éclaireurs parachutistes;
-
-k.
-
-la taille des habits.
-
-Art. 143d
-
-Collecte des données
+###### Art. 143d Collecte des données
 
 Le Groupement Défense ou les tiers qu’il a mandatés collectent les données destinées à être versées au SPHAIR-Expert auprès des services et personnes suivants:
-a.
 
-la personne concernée;
+- a. la personne concernée;
+- b. les commandements militaires responsables de la sélection;
+- c. les écoles de vol ou de saut chargées de réaliser les tests;
+- d. l’IMA.
 
-b.
+###### Art. 143e Communication des données
 
-les commandements militaires responsables de la sélection;
+<sup>1</sup>
 
-c.
+Le Groupement Défense donne accès en ligne aux données du SPHAIR-Expert aux services et personnes suivants:
 
-les écoles de vol ou de saut chargées de réaliser les tests;
+- a. les services militaires du Groupement Défense responsables de la réalisation des tests;
+- b. les services responsables de la sélection et l’IMA;
+- c. les personnes concernées pour la saisie de leurs données et la consultation des résultats des tests et des résultats finaux;
+- d. les services chargés des tâches administratives.
 
-d.
+<sup>2</sup> Il communique l’identité, l’adresse, la date de naissance, les numéros de téléphone et l’adresse électronique de la personne concernée aux écoles civiles de vol ou de saut qu’il a chargées de réaliser les tests.
 
-l’IMA.
+<sup>3</sup> Il communique au surplus aux compagnies aériennes et aux écoles civiles de vol la recommandation finale enregistrée dans le SPHAIR-Expert et l’adresse électronique de la personne concernée, si celle-ci y a consenti.
 
-Art. 143e
+###### Art. 143f Conservation des données
 
-Communication des données
+Les données du SPHAIR-Expert sont conservées durant dix ans au plus à compter de la fin du dernier cours d’instruction et de perfectionnement aéronautiques de la personne concernée.
 
-1 Le Groupement Défense donne accès en ligne aux données du SPHAIR-Expert aux
+# Chapitre 5 Systèmes d’information sur la sécurité
 
-services et personnes suivants:
-a.
+## Section 1 Système d’information sur le contrôle de sécurité relatif aux personnes
 
-les services militaires du Groupement Défense responsables de la réalisation
-des tests;
+###### Art. 144[^123] Organe responsable
 
-b.
+Le service spécialisé chargé des contrôles de sécurité relatifs aux personnes au DDPS (Service spécialisé CSP DDPS) exploite le Système d’information sur le contrôle de sécurité relatif aux personnes (SICSP).
 
-les services responsables de la sélection et l’IMA;
-
-c.
-
-les personnes concernées pour la saisie de leurs données et la consultation
-des résultats des tests et des résultats finaux;
-
-d.
-
-les services chargés des tâches administratives.
-
-2 Il communique l’identité, l’adresse, la date de naissance, les numéros de téléphone
-
-et l’adresse électronique de la personne concernée aux écoles civiles de vol ou de
-saut qu’il a chargées de réaliser les tests.
-43
-
-510.91
-
-Organisation et administration militaires
-
-3 Il communique au surplus aux compagnies aériennes et aux écoles civiles de vol la
-
-recommandation finale enregistrée dans le SPHAIR-Expert et l’adresse électronique
-de la personne concernée, si celle-ci y a consenti.
-Art. 143f
-
-Conservation des données
-
-Les données du SPHAIR-Expert sont conservées durant dix ans au plus à compter de
-la fin du dernier cours d’instruction et de perfectionnement aéronautiques de la
-personne concernée.
-
-Chapitre 5 Systèmes d’information sur la sécurité
-Section 1
-Système d’information sur le contrôle de sécurité relatif aux personnes
-Art. 144120
-
-Organe responsable
-
-Le service spécialisé chargé des contrôles de sécurité relatifs aux personnes au
-DDPS (Service spécialisé CSP DDPS) exploite le Système d’information sur le
-contrôle de sécurité relatif aux personnes (SICSP).
-Art. 145
-
-But
+###### Art. 145 But
 
 Le SICSP contribue à l’exécution des contrôles de sécurité relatifs aux personnes.
-Art. 146
 
-Données
+###### Art. 146 Données
 
 Le SICSP contient les données suivantes:
-a.
 
-les données collectées en vue des contrôles;
+- a. les données collectées en vue des contrôles;
+- b. une analyse des risques;
+- c. les décisions sur les contrôles de sécurité.
 
-b.
+###### Art. 147 Collecte des données
 
-une analyse des risques;
+<sup>1</sup>
 
-c.
+Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes collectent les données destinées à être versées au SICSP auprès des services et personnes suivants:[^124]
 
-les décisions sur les contrôles de sécurité.
+- a. la personne concernée ou ses représentants légaux;
+- b. les commandements militaires;
+- c. les services fédéraux, cantonaux et communaux compétents;
+- d. les autorités civiles et militaires pénales et les autorités chargées du contentieux administratif;
+- e. les autorités de sûreté étrangères;
+- f. les supérieurs militaires de la personne concernée et, si celle-ci y a consenti, ses supérieurs civils;
+- g. les personnes de référence désignées par la personne concernée.
 
-Art. 147
+<sup>2</sup>
 
-Collecte des données
+Elles ont accès en ligne aux registres et banques de données ci-après, dans les limites prévues par les dispositions correspondantes:[^125]
 
-1 Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes
+- a. l’index national de police;
+- b. le casier judiciaire;
+- c. le système de traitement des données relatives à la protection de l’Etat, sous réserve de l’art. 20, al. 2, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^126].
 
-collectent les données destinées à être versées au SICSP auprès des services et
-personnes suivants:121
+<sup>3</sup> Elles peuvent demander aux organes de sûreté fédéraux ou aux autorités cantonales concernées de leur communiquer des données auxquelles elles n’ont pas accès. Ceux-ci peuvent les autoriser à accéder en ligne à leurs registres et banques de données.[^127]
 
-120
+###### Art. 148 Communication des données
 
-a.
+<sup>1</sup>
 
-la personne concernée ou ses représentants légaux;
+Le CSP DDPS donne accès en ligne aux données du SICSP aux autorités et services suivants:[^128]
 
-b.
+- a.[^129] les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes;
+- b. le service responsable de la sécurité industrielle du DDPS;
+- c.
+  les services responsables de l’exécution des contrôles de sécurité relatifs aux personnes:
+  - 1. à la Confédération et dans les cantons,
+  - 2. auprès des exploitants de centrales nucléaires,
+  - 3. auprès de tiers;
+- d. les services fédéraux responsables des tâches relatives à la sécurité.
 
-les commandements militaires;
+<sup>2</sup>
 
-c.
+Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes communiquent le résultat des contrôles de sécurité aux services et personnes suivants:[^130]
 
-les services fédéraux, cantonaux et communaux compétents;
+- a. la personne concernée;
+- b. le service qui a requis le contrôle;
+- c. l’employeur de la personne concernée;
+- d. en cas de recours: les tiers qui ont qualité pour recourir.
 
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-121 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+<sup>3</sup>
 
-44
+Aux fins d’une utilisation ultérieure dans des systèmes de sécurité, le CSP DDPS peut communiquer par voie électronique les données ci-après aux services fédéraux devant recourir aux données du contrôle de sécurité pour leurs activités, pour autant que la communication de ces données ne soit pas contraire aux intérêts de la personne concernée:[^131]
 
-Systèmes d’information de l’armée. LF
+- a. l’identité;
+- b. le niveau de contrôle;
+- c. le résultat et la date du contrôle.
 
-d.
+###### Art. 149 Conservation des données
 
-510.91
+<sup>1</sup>
 
-les autorités civiles et militaires pénales et les autorités chargées du contentieux administratif;
+Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes détruisent immédiatement:[^132]
 
-e.
+- a. les données qui reposent sur des suppositions ou de simples soupçons;
+- b. les données qui ne correspondent pas au but visé;
+- c. les données dont le traitement n’est pas autorisé pour d’autres raisons;
+- d. les données erronées.
 
-les autorités de sûreté étrangères;
+<sup>2</sup> Elles conservent les données dix ans au plus ou aussi longtemps que la personne concernée occupe le poste, exerce la fonction ou exécute le mandat.[^133]
 
-f.
+## Section 2 Système d’information sur le contrôle de sécurité industrielle
 
-les supérieurs militaires de la personne concernée et, si celle-ci y a consenti,
-ses supérieurs civils;
+###### Art. 150[^134] Organe responsable
 
-g.
+Le service du DDPS chargé de l’exécution de la procédure visant à la sauvegarde du secret exploite le Système d’information sur le contrôle de la sécurité industrielle (SICSI).
 
-les personnes de référence désignées par la personne concernée.
+###### Art. 151 But
 
-2 Elles ont accès en ligne aux registres et banques de données ci-après, dans les
+Le SICSI contribue à l’exécution de la procédure visant la sauvegarde du secret ainsi que des contrôles de sécurité relatifs aux personnes qui en découlent.
 
-limites prévues par les dispositions correspondantes:122
-a.
-
-l’index national de police;
-
-b.
-
-le casier judiciaire;
-
-c.
-
-le système de traitement des données relatives à la protection de l’Etat, sous
-réserve de l’art. 20, al. 2, de la loi fédérale du 21 mars 1997 instituant des
-mesures visant au maintien de la sûreté intérieure123.
-
-3 Elles peuvent demander aux organes de sûreté fédéraux ou aux autorités cantonales
-
-concernées de leur communiquer des données auxquelles elles n’ont pas accès.
-Ceux-ci peuvent les autoriser à accéder en ligne à leurs registres et banques de
-données.124
-Art. 148
-
-Communication des données
-
-1 Le CSP DDPS donne accès en ligne aux données du SICSP aux autorités et ser-
-
-vices suivants:125
-a.126 les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes;
-
-122
-123
-124
-125
-126
-
-b.
-
-le service responsable de la sécurité industrielle du DDPS;
-
-c.
-
-les services responsables de l’exécution des contrôles de sécurité relatifs aux
-personnes:
-1. à la Confédération et dans les cantons,
-2. auprès des exploitants de centrales nucléaires,
-3. auprès de tiers;
-
-d.
-
-les services fédéraux responsables des tâches relatives à la sécurité.
-
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-RS 120
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-
-45
-
-510.91
-
-Organisation et administration militaires
-
-2 Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes
-
-communiquent le résultat des contrôles de sécurité aux services et personnes suivants:127
-a.
-
-la personne concernée;
-
-b.
-
-le service qui a requis le contrôle;
-
-c.
-
-l’employeur de la personne concernée;
-
-d.
-
-en cas de recours: les tiers qui ont qualité pour recourir.
-
-3 Aux fins d’une utilisation ultérieure dans des systèmes de sécurité, le CSP DDPS
-
-peut communiquer par voie électronique les données ci-après aux services fédéraux
-devant recourir aux données du contrôle de sécurité pour leurs activités, pour autant
-que la communication de ces données ne soit pas contraire aux intérêts de la personne concernée:128
-a.
-
-l’identité;
-
-b.
-
-le niveau de contrôle;
-
-c.
-
-le résultat et la date du contrôle.
-
-Art. 149
-
-Conservation des données
-
-1 Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes
-
-détruisent immédiatement:129
-a.
-
-les données qui reposent sur des suppositions ou de simples soupçons;
-
-b.
-
-les données qui ne correspondent pas au but visé;
-
-c.
-
-les données dont le traitement n’est pas autorisé pour d’autres raisons;
-
-d.
-
-les données erronées.
-
-2 Elles conservent les données dix ans au plus ou aussi longtemps que la personne
-
-concernée occupe le poste, exerce la fonction ou exécute le mandat.130
-
-127
-
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-128 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-129 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-130 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-
-46
-
-Systèmes d’information de l’armée. LF
-
-510.91
-
-Section 2
-Système d’information sur le contrôle de sécurité industrielle
-Art. 150131
-
-Organe responsable
-
-Le service du DDPS chargé de l’exécution de la procédure visant à la sauvegarde du
-secret exploite le Système d’information sur le contrôle de la sécurité industrielle
-(SICSI).
-Art. 151
-
-But
-
-Le SICSI contribue à l’exécution de la procédure visant la sauvegarde du secret ainsi
-que des contrôles de sécurité relatifs aux personnes qui en découlent.
-Art. 152
-
-Données
+###### Art. 152 Données
 
 Le SICSI contient les données suivantes:
-a.
 
-une analyse des risques;
+- a. une analyse des risques;
+- b. les décisions relatives aux contrôles de sécurité.
 
-b.
+###### Art. 153 Collecte des données
 
-les décisions relatives aux contrôles de sécurité.
+Le service spécialisé CSI collecte dans le SICSP, par une interface, les données destinées à être versées au SICSI.
 
-Art. 153
+###### Art. 154 Communication des données
 
-Collecte des données
+La décision relative au contrôle et le niveau de sécurité peuvent être communiqués à la personne chargée de la sauvegarde du secret par l’employeur de la personne concernée.
 
-Le service spécialisé CSI collecte dans le SICSP, par une interface, les données
-destinées à être versées au SICSI.
-Art. 154
-
-Communication des données
-
-La décision relative au contrôle et le niveau de sécurité peuvent être communiqués à
-la personne chargée de la sauvegarde du secret par l’employeur de la personne
-concernée.
-Art. 155
-
-Conservation des données
+###### Art. 155 Conservation des données
 
 Les données du SICSI sont conservées dix ans.
 
-Section 3
+## Section 3 Système d’information sur les demandes de visite
 
-Système d’information sur les demandes de visite
+###### Art. 156[^135] Organe responsable
 
-Art. 156132
+Le service du DDPS responsable du traitement des demandes de visite exploite le Système d’information sur les demandes de visite (SIDV).
 
-Organe responsable
+###### Art. 157 But
 
-Le service du DDPS responsable du traitement des demandes de visite exploite le
-Système d’information sur les demandes de visite (SIDV).
-131
+Le SIDV contribue à traiter les demandes de visite à l’étranger impliquant l’accès à des informations classifiées.
 
-Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008 (Subordination de la Protection des
-informations et des objets au Secrétariat général du DDPS, en vigueur depuis le
-1er janv. 2010 (RO 2009 6615).
-132 Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008 (Subordination de la Protection des
-informations et des objets au Secrétariat général du DDPS, en vigueur depuis le
-1er janv. 2010 (RO 2009 6615).
-
-47
-
-510.91
-
-Organisation et administration militaires
-
-Art. 157
-
-But
-
-Le SIDV contribue à traiter les demandes de visite à l’étranger impliquant l’accès à
-des informations classifiées.
-Art. 158
-
-Données
+###### Art. 158 Données
 
 Le SIDV contient les données suivantes:
-a.
 
-une analyse des risques;
+- a. une analyse des risques;
+- b. les décisions relatives aux contrôles de sécurité.
 
-b.
+###### Art. 159 Collecte des données
 
-les décisions relatives aux contrôles de sécurité.
+Le service spécialisé DV collecte les données destinées au SIDV auprès des services et personnes suivants:
 
-Art. 159
+- a. la personne concernée;
+- b. les entreprises concernées;
+- c. les services fédéraux compétents.
 
-Collecte des données
-
-Le service spécialisé DV collecte les données destinées au SIDV auprès des services
-et personnes suivants:
-a.
-
-la personne concernée;
-
-b.
-
-les entreprises concernées;
-
-c.
-
-les services fédéraux compétents.
-
-Art. 160
-
-Communication des données
+###### Art. 160 Communication des données
 
 Les décisions relatives aux contrôles et le niveau de sécurité peuvent être communiqués aux autorités de sûreté du pays hôte chargées de traiter les demandes.
-Art. 161
 
-Conservation des données
+###### Art. 161 Conservation des données
 
 Les données du SIDV sont conservées dix ans.
 
-Section 4
+## Section 4 Système d’information sur le contrôle d’accès
 
-Système d’information sur le contrôle d’accès
+###### Art. 162 Organe responsable
 
-Art. 162
+Le Groupement Défense exploite le Système d’information sur le contrôle d’accès (SICA).
 
-Organe responsable
+###### Art. 163 But
 
-Le Groupement Défense exploite le Système d’information sur le contrôle d’accès
-(SICA).
-Art. 163
+Le SICA sert à l’accomplissement des tâches ci-après, à proximité et à l’intérieur des installations et bâtiments fédéraux, notamment militaires, dignes de protection:[^136]
 
-But
+- a. l’identification biométrique et l’isolement des personnes;
+- b. l’autorisation ou le refus d’accès;
+- c. le contrôle du flux de matériel;
+- d. l’enregistrement de tous les mouvements;
+- e. l’administration des données relatives aux personnes et aux installations nécessaires au contrôle d’accès.
 
-Le SICA sert à l’accomplissement des tâches ci-après, à proximité et à l’intérieur
-des installations et bâtiments fédéraux, notamment militaires, dignes de protection:133
-
-133
-
-48
-
-a.
-
-l’identification biométrique et l’isolement des personnes;
-
-b.
-
-l’autorisation ou le refus d’accès;
-
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-
-Systèmes d’information de l’armée. LF
-
-510.91
-
-c.
-
-le contrôle du flux de matériel;
-
-d.
-
-l’enregistrement de tous les mouvements;
-
-e.
-
-l’administration des données relatives aux personnes et aux installations
-nécessaires au contrôle d’accès.
-
-Art. 164
-
-Données
+###### Art. 164 Données
 
 Le SICA contient les données suivantes:
-a.
 
-les données relatives à l’autorisation d’accès et au contrôle d’accès;
+- a. les données relatives à l’autorisation d’accès et au contrôle d’accès;
+- b. les données biométriques.
 
-b.
+###### Art. 165 Collecte des données
 
-les données biométriques.
+Le Groupement Défense collecte les données destinées à être versées au SICA auprès des services et personnes suivants:
 
-Art. 165
+- a. la personne concernée;
+- b. les commandements militaires;
+- c. les services fédéraux compétents.
 
-Collecte des données
+###### Art. 166 Communication des données
 
-Le Groupement Défense collecte les données destinées à être versées au SICA
-auprès des services et personnes suivants:
-a.
+Les données du SICA ne peuvent être communiquées qu’à la justice militaire moyennant la décision écrite d’un juge d’instruction.
 
-la personne concernée;
-
-b.
-
-les commandements militaires;
-
-c.
-
-les services fédéraux compétents.
-
-Art. 166
-
-Communication des données
-
-Les données du SICA ne peuvent être communiquées qu’à la justice militaire
-moyennant la décision écrite d’un juge d’instruction.
-Art. 167
-
-Conservation des données
+###### Art. 167 Conservation des données
 
 Les données du SICA sont conservées dix ans à compter de leur dernière utilisation.
 
-Section 5134 Système de journal et de rapport de la Sécurité militaire
-Art. 167a
+## Section 5[^137] Système de journal et de rapport de la Sécurité militaire
 
-Organe responsable
+###### Art. 167a Organe responsable
 
-Le Groupement Défense exploite le Système de journal et de rapport de la Sécurité
-militaire (JORASYS).
-Art. 167b
+Le Groupement Défense exploite le Système de journal et de rapport de la Sécurité militaire (JORASYS).
 
-But
+###### Art. 167b But
 
-Le JORASYS sert à l’accomplissement des tâches visées à l’art. 100, al. 1,
-LAAM135, notamment:
-a.
+Le JORASYS sert à l’accomplissement des tâches visées à l’art. 100, al. 1, LAAM[^138], notamment:
 
-tenir le journal des centrales d’engagement du commandement de la police
-militaire;
+- a. tenir le journal des centrales d’engagement du commandement de la police militaire;
+- b. établir les rapports sur les tâches de police judiciaire et de police de sûreté des formations professionnelles du commandement de la police militaire;
+- c. apprécier la situation militaire sur le plan de la sécurité;
+- d. assurer l’autoprotection de l’armée.
 
-134
+###### Art. 167c Données
 
-Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-135 RS 510.10
+<sup>1</sup>
 
-49
+Le JORASYS contient les données ci-après sur les personnes soumises au droit pénal militaire:
 
-510.91
-b.
+- a. l’identité;
+- b. l’état civil, les lieux de naissance et d’origine et la profession;
+- c. la nationalité, le statut de séjour et les données attestant l’identité;
+- d. l’incorporation, le grade, la fonction et les services accomplis dans l’armée;
+- e. le type et le numéro des armes militaires et la mention de leur reprise préventive ou de leur retrait;
+- f. le retrait ou la saisie du permis de conduire et les analyses et résultats de l’éthylotest et de la prise de sang;
+- g. les revenus et la situation financière;
+- h. la liste des objets saisis.
 
-Organisation et administration militaires
+<sup>2</sup>
 
-établir les rapports sur les tâches de police judiciaire et de police de sûreté
-des formations professionnelles du commandement de la police militaire;
+Il peut aussi contenir les données suivantes relatives à des tiers qui ont été collectées à la suite d’incidents en rapport avec l’armée ou avec des militaires:
 
-c.
+- a. l’identité;
+- b. l’état civil, les lieux de naissance et d’origine et la profession;
+- c. la nationalité, le statut de séjour et les données attestant l’identité;
+- d. l’identité du représentant légal ou de l’employeur.
 
-apprécier la situation militaire sur le plan de la sécurité;
+<sup>3</sup> Il peut aussi contenir des données relatives à des incidents en rapport avec l’armée ou avec des militaires lorsque leur auteur est inconnu.
 
-d.
+###### Art. 167d Collecte des données
 
-assurer l’autoprotection de l’armée.
+<sup>1</sup>
 
-Art. 167c
+Le commandement de la police militaire collecte les données destinées à être versées au JORASYS auprès des services et personnes suivants:
 
-Données
+- a. la personne concernée;
+- b. les commandements militaires;
+- c. les unités administratives compétentes de la Confédération, des cantons et des communes;
+- d. les autorités pénales civiles ou militaires, les autorités d’exécution des peines et les autorités chargées du contentieux administratif.
 
-1 Le JORASYS contient les données ci-après sur les personnes soumises au droit
+<sup>2</sup>
 
-pénal militaire:
-a.
+Il a accès en ligne:
 
-l’identité;
+- a. à l’index national de police;
+- b. au SIAC;
+- c. au Système d’information pour la gestion intégrée des ressources (PSN).
 
-b.
+###### Art. 167e Communication des données
 
-l’état civil, les lieux de naissance et d’origine et la profession;
+<sup>1</sup>
 
-c.
+Le commandement de la police militaire donne accès en ligne aux données du JORASYS aux personnes suivantes:
 
-la nationalité, le statut de séjour et les données attestant l’identité;
+- a. le personnel des centrales d’engagement du commandement de la police militaire;
+- b. le personnel du commandement de la police militaire, pour l’accomplissement des tâches visées à l’art. 100 LAAM[^139];
+- c. les personnes chargées d’évaluer la situation militaire sur le plan de la sécurité et d’assurer l’autoprotection de l’armée, pour l’accomplissement des tâches visées à l’art. 100 LAAM.
 
-d.
+<sup>2</sup>
 
-l’incorporation, le grade, la fonction et les services accomplis dans l’armée;
+Il communique des extraits des données du JORASYS, sous forme écrite, aux services et personnes suivants:
 
-e.
+- a. la justice militaire;
+- b. les commandants de troupe compétents, pour leur domaine;
+- c. l’organe responsable de la sécurité des informations et des objets.
 
-le type et le numéro des armes militaires et la mention de leur reprise préventive ou de leur retrait;
+###### Art. 167f Conservation des données
 
-f.
+<sup>1</sup> Les données du JORASYS sont conservées durant dix ans à compter de la libération de l’obligation de servir dans l’armée.
 
-le retrait ou la saisie du permis de conduire et les analyses et résultats de
-l’éthylotest et de la prise de sang;
+<sup>2</sup> Les données relatives à des tiers sont effacées dix ans après la fin de la procédure relative à l’incident.
 
-g.
+# Chapitre 6 Autres systèmes d’information
 
-les revenus et la situation financière;
+## Section 1 Système d’information du service des sinistres du DDPS
 
-h.
+###### Art. 168 Organe responsable
 
-la liste des objets saisis.
+Le Secrétariat général du DDPS exploite le Système d’information du service des sinistres du DDPS (SI SIN).
 
-2 Il peut aussi contenir les données suivantes relatives à des tiers qui ont été collec-
-
-tées à la suite d’incidents en rapport avec l’armée ou avec des militaires:
-a.
-
-l’identité;
-
-b.
-
-l’état civil, les lieux de naissance et d’origine et la profession;
-
-c.
-
-la nationalité, le statut de séjour et les données attestant l’identité;
-
-d.
-
-l’identité du représentant légal ou de l’employeur.
-
-3 Il peut aussi contenir des données relatives à des incidents en rapport avec l’armée
-
-ou avec des militaires lorsque leur auteur est inconnu.
-Art. 167d
-
-Collecte des données
-
-1 Le commandement de la police militaire collecte les données destinées à être
-
-versées au JORASYS auprès des services et personnes suivants:
-a.
-
-la personne concernée;
-
-b.
-
-les commandements militaires;
-
-c.
-
-les unités administratives compétentes de la Confédération, des cantons et
-des communes;
-
-d.
-
-les autorités pénales civiles ou militaires, les autorités d’exécution des peines
-et les autorités chargées du contentieux administratif.
-
-2 Il a accès en ligne:
-
-50
-
-Systèmes d’information de l’armée. LF
-
-510.91
-
-a.
-
-à l’index national de police;
-
-b.
-
-au SIAC;
-
-c.
-
-au Système d’information pour la gestion intégrée des ressources (PSN).
-
-Art. 167e
-
-Communication des données
-
-1 Le commandement de la police militaire donne accès en ligne aux données du
-
-JORASYS aux personnes suivantes:
-a.
-
-le personnel des centrales d’engagement du commandement de la police
-militaire;
-
-b.
-
-le personnel du commandement de la police militaire, pour l’accomplissement des tâches visées à l’art. 100 LAAM136;
-
-c.
-
-les personnes chargées d’évaluer la situation militaire sur le plan de la sécurité et d’assurer l’autoprotection de l’armée, pour l’accomplissement des
-tâches visées à l’art. 100 LAAM.
-
-2 Il communique des extraits des données du JORASYS, sous forme écrite, aux
-
-services et personnes suivants:
-a.
-
-la justice militaire;
-
-b.
-
-les commandants de troupe compétents, pour leur domaine;
-
-c.
-
-l’organe responsable de la sécurité des informations et des objets.
-
-Art. 167f
-
-Conservation des données
-
-1 Les données du JORASYS sont conservées durant dix ans à compter de la libéra-
-
-tion de l’obligation de servir dans l’armée.
-2 Les données relatives à des tiers sont effacées dix ans après la fin de la procédure
-
-relative à l’incident.
-
-Chapitre 6
-Section 1
-
-Autres systèmes d’information
-Système d’information du service des sinistres du DDPS
-
-Art. 168
-
-Organe responsable
-
-Le Secrétariat général du DDPS exploite le Système d’information du service des
-sinistres du DDPS (SI SIN).
-Art. 169
-
-But
+###### Art. 169 But
 
 Le SI SIN poursuit les buts suivants:
 
-136
+- a. régler les actions en dommages et intérêts conformément aux art. 134 à 139 LAAM[^140];
+- b. régler les sinistres impliquant des véhicules de la Confédération;
+- c. statuer sur les recours et les participations aux frais demandés au personnel de la Confédération en cas de sinistre impliquant des véhicules de la Confédération.
 
-RS 510.10
-
-51
-
-510.91
-
-Organisation et administration militaires
-
-a.
-
-régler les actions en dommages et intérêts conformément aux art. 134 à 139
-LAAM137;
-
-b.
-
-régler les sinistres impliquant des véhicules de la Confédération;
-
-c.
-
-statuer sur les recours et les participations aux frais demandés au personnel
-de la Confédération en cas de sinistre impliquant des véhicules de la Confédération.
-
-Art. 170
-
-Données
+###### Art. 170 Données
 
 Le SI SIN contient les données suivantes:
-a.
 
-les données sanitaires relatives aux lésés et aux auteurs du dommage;
+- a. les données sanitaires relatives aux lésés et aux auteurs du dommage;
+- b. la description des cas;
+- c. les données nécessaires au calcul du dommage;
+- d. les résultats des investigations des experts.
 
-b.
+###### Art. 171 Collecte des données
 
-la description des cas;
+Le Secrétariat général du DDPS collecte les données destinées à être versées au SI SIN auprès des services et personnes suivantes:
 
-c.
+- a. la personne concernée ou ses représentants légaux;
+- b. les commandements militaires;
+- c. les services fédéraux et cantonaux compétents;
+- d. les médecins traitants ou experts;
+- e. les autorités pénales civiles ou militaires et les autorités chargées du contentieux administratif;
+- f. les supérieurs militaires de la personne concernée et, si celle-ci y a consenti, ses supérieurs civils;
+- g. les experts;
+- h. les personnes de référence désignées par la personne concernée.
 
-les données nécessaires au calcul du dommage;
+###### Art. 172 Communication des données
 
-d.
+<sup>1</sup> Le Secrétariat général du DDPS donne accès en ligne aux données du SI SIN au personnel chargé des tâches visées à l’art. 169.
 
-les résultats des investigations des experts.
+<sup>2</sup> Il communique les données nécessaires pour régler les sinistres et les actions en responsabilité civile aux tiers qu’il a mandatés.
 
-Art. 171
+###### Art. 173 Conservation des données
 
-Collecte des données
+Les données du SI SIN sont conservées dix ans à compter de la décision qui clôt la procédure.
 
-Le Secrétariat général du DDPS collecte les données destinées à être versées au SI
-SIN auprès des services et personnes suivantes:
-a.
+## Section 2 Système d’information stratégique de la logistique
 
-la personne concernée ou ses représentants légaux;
-
-b.
-
-les commandements militaires;
-
-c.
-
-les services fédéraux et cantonaux compétents;
-
-d.
-
-les médecins traitants ou experts;
-
-e.
-
-les autorités pénales civiles ou militaires et les autorités chargées du contentieux administratif;
-
-f.
-
-les supérieurs militaires de la personne concernée et, si celle-ci y a consenti,
-ses supérieurs civils;
-
-g.
-
-les experts;
-
-h.
-
-les personnes de référence désignées par la personne concernée.
-
-Art. 172
-
-Communication des données
-
-1 Le Secrétariat général du DDPS donne accès en ligne aux données du SI SIN au
-
-personnel chargé des tâches visées à l’art. 169.
-2 Il communique les données nécessaires pour régler les sinistres et les actions en
-
-responsabilité civile aux tiers qu’il a mandatés.
-
-137
-
-52
-
-RS 510.10
-
-Systèmes d’information de l’armée. LF
-
-Art. 173
-
-510.91
-
-Conservation des données
-
-Les données du SI SIN sont conservées dix ans à compter de la décision qui clôt la
-procédure.
-
-Section 2
-
-Système d’information stratégique de la logistique
-
-Art. 174
-
-Organe responsable
+###### Art. 174 Organe responsable
 
 Le Groupement Défense exploite le Système d’information stratégique de la logistique (SISLOG).
-Art. 175
 
-But
+###### Art. 175 But
 
-Le SISLOG sert à l’accomplissement des tâches suivantes:138
-a.
+Le SISLOG sert à l’accomplissement des tâches suivantes:[^141]
 
-établir les données logistiques pour toutes les tâches de la logistique de
-l’armée;
+- a. établir les données logistiques pour toutes les tâches de la logistique de l’armée;
+- b. établir une base de données pour les besoins en informations logistiques des autres services autorisés;
+- c. échanger des données entre les systèmes d’information de l’armée.
 
-b.
-
-établir une base de données pour les besoins en informations logistiques des
-autres services autorisés;
-
-c.
-
-échanger des données entre les systèmes d’information de l’armée.
-
-Art. 176
-
-Données
+###### Art. 176 Données
 
 Le SISLOG contient les données suivantes:
-a.
 
-l’incorporation, le grade, la fonction, l’instruction, la qualification et
-l’équipement dans l’armée et dans la protection civile;
+- a. l’incorporation, le grade, la fonction, l’instruction, la qualification et l’équipement dans l’armée et dans la protection civile;
+- b. les données sur l’engagement dans l’armée et dans la protection civile;
+- c. les autres données nécessaires à l’échange de données visé à l’art. 175, let. c.
 
-b.
+###### Art. 177 Collecte des données
 
-les données sur l’engagement dans l’armée et dans la protection civile;
+Le Groupement Défense collecte les données destinées à être versées au SISLOG auprès des services et personnes suivants:
 
-c.
+- a. les commandements militaires;
+- b. les services fédéraux et cantonaux compétents;
+- c. les autres systèmes d’information de l’armée.
 
-les autres données nécessaires à l’échange de données visé à l’art. 175, let. c.
-
-Art. 177
-
-Collecte des données
-
-Le Groupement Défense collecte les données destinées à être versées au SISLOG
-auprès des services et personnes suivants:
-a.
-
-les commandements militaires;
-
-b.
-
-les services fédéraux et cantonaux compétents;
-
-c.
-
-les autres systèmes d’information de l’armée.
-
-Art. 178
-
-Communication des données
+###### Art. 178 Communication des données
 
 Le Groupement Défensep donne accès en ligne aux données du SISLOG aux services et personnes suivants:
-138
 
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+- a. les commandements militaires;
+- b. les services fédéraux et cantonaux compétents;
+- c. les services et personnes chargés de l’échange de données visé à l’art. 175, let. c.
 
-53
-
-510.91
-
-Organisation et administration militaires
-
-a.
-
-les commandements militaires;
-
-b.
-
-les services fédéraux et cantonaux compétents;
-
-c.
-
-les services et personnes chargés de l’échange de données visé à l’art. 175,
-let. c.
-
-Art. 179
-
-Conservation des données
+###### Art. 179 Conservation des données
 
 Les données du SISLOG sont conservées cinq ans au plus.
 
-Section 3139
-Système d’information pour la gestion intégrée des ressources
-Art. 179a
+## Section 3[^142] Système d’information pour la gestion intégrée des ressources
 
-Organe responsable
+###### Art. 179a Organe responsable
 
-Le Groupement Défense exploite le Système d’information pour la gestion intégrée
-des ressources (PSN).
-Art. 179b
+Le Groupement Défense exploite le Système d’information pour la gestion intégrée des ressources (PSN).
 
-But
+###### Art. 179b But
 
-Le PSN sert à la conduite de la logistique, du personnel et des finances de l’armée et
-des unités administratives du Groupement Défense; il sert plus particulièrement à
-l’accomplissement des tâches suivantes:
-a.
+Le PSN sert à la conduite de la logistique, du personnel et des finances de l’armée et des unités administratives du Groupement Défense; il sert plus particulièrement à l’accomplissement des tâches suivantes:
 
-garantir la disponibilité matérielle jusqu’au moment de la restitution de
-l’équipement personnel des militaires et du matériel de corps de la troupe;
+- a. garantir la disponibilité matérielle jusqu’au moment de la restitution de l’équipement personnel des militaires et du matériel de corps de la troupe;
+- b. contrôler la remise de matériel de l’armée à des tiers et sa reprise;
+- c. contrôler la remise, la reprise, le dépôt, la reprise préventive et le retrait de l’arme personnelle ou de l’arme en prêt, mais aussi sa cession en propriété;
+- d.[^143] échanger des données avec la banque de données visée à l’art. 32*a*, al. 1, let. d, LArm[^144];
+- e. administrer, exploiter et classer les données personnelles et les décomptes du personnel civil et du personnel militaire.
 
-b.
+###### Art. 179c Données
 
-contrôler la remise de matériel de l’armée à des tiers et sa reprise;
+<sup>1</sup>
 
-c.
+Le PSN contient les données ci-après sur les militaires:
 
-contrôler la remise, la reprise, le dépôt, la reprise préventive et le retrait de
-l’arme personnelle ou de l’arme en prêt, mais aussi sa cession en propriété;
+- a. l’identité et les données de contrôle, avec l’incorporation, le grade, la fonction, l’instruction militaire, l’engagement et l’équipement ainsi que le statut selon la LAAM[^145];
+- b. la correspondance et le contrôle des affaires;
+- c. les données sur le service militaire accompli;
+- d. les données du service sanitaire nécessaires à l’équipement;
+- e. les données fournies volontairement par les personnes concernées.
 
-d.140 échanger des données avec la banque de données visée à l’art. 32a, al. 1,
-let. d, de la loi du 20 juin 1997 sur les armes (LArm)141;
-e.
+<sup>2</sup>
 
-administrer, exploiter et classer les données personnelles et les décomptes du
-personnel civil et du personnel militaire.
+Il contient les données ci-après sur les conscrits et les militaires ainsi que sur les personnes détenant une arme personnelle ou une arme en prêt:
 
-Art. 179c
+- a. l’identité;
+- b. les données sur la remise, la reprise, le dépôt, la reprise préventive et le retrait de l’arme personnelle ou de l’arme en prêt;
+- c. les données fournies volontairement par les personnes concernées;
+- d. les données sur la cession en propriété de l’arme personnelle ou sur les motifs éventuels empêchant une telle cession;
+- e. les notifications de l’Office central des armes sur les conscrits et les militaires à qui le droit d’acquérir, de posséder et de porter une arme a été refusé ou retiré en vertu de la LArm[^146].
 
-Données
+<sup>3</sup> Il contient les données de contrôle relatives à la remise et à la reprise de matériel de l’armée à des tiers ainsi que l’identité de ces derniers.
 
-1 Le PSN contient les données ci-après sur les militaires:
+<sup>4</sup> Il contient les données sur les candidats qui figurent dans le dossier de candidature visé à l’art. 27*b* LPers[^147] et les données sur les employés qui figurent dans le dossier du personnel visé à l’art. 27*c* LPers.
 
-a.
+###### Art. 179d Collecte des données
 
-139
+Les unités administratives du Groupement Défense collectent les données destinées à être versées au PSN auprès des services et personnes suivants:
 
-l’identité et les données de contrôle, avec l’incorporation, le grade, la fonction, l’instruction militaire, l’engagement et l’équipement ainsi que le statut
-selon la LAAM142;
+- a. les militaires concernés ou leurs représentants légaux;
+- b. les tiers;
+- c. les candidats;
+- d. les employés et leurs supérieurs hiérarchiques directs;
+- e.[^148] les unités administratives compétentes de la Confédération et des cantons, à partir des systèmes d’information de l’armée, du Système d’information concernant le personnel de l’administration fédérale (BV PLUS) et du fichier visé à l’art. 32*a*, al. 1, let. c, LArm[^149].
 
-Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-140 Nouvelle teneur selon le ch. II de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-141 RS 514.54
-142 RS 510.10
+###### Art. 179e Communication des données
 
-54
+<sup>1</sup>
 
-Systèmes d’information de l’armée. LF
+Les unités administratives du Groupement Défense donnent accès en ligne aux données du PSN aux services et personnes suivants:
 
-b.
+- a. les personnes chargées, pour la Confédération et les cantons, de l’équipement des militaires et des tiers;
+- b. les unités administratives du Groupement Défense qui sont responsables des données relatives à l’arme personnelle et à l’arme en prêt;
+- c. les employés du Groupement Défense, pour la consultation des données les concernant et pour leur traitement;
+- d. les services spécialisés du personnel, pour le traitement des données concernant les candidats et les employés de leur propre domaine;
+- e. les unités administratives compétentes de la Confédération et des cantons, à partir des systèmes d’information de l’armée, du Système d’information concernant le personnel de l’administration fédérale (BV PLUS) et de la banque de données visée à l’art. 32*a*, al. 1, let. c, LArm[^150].
+- f. en cas de transfert de personnel au sein du Groupement Défense, aux nouveaux services spécialisés du personnel et aux nouveaux supérieurs hiérarchiques aux fins visées aux let. d et e.
 
-la correspondance et le contrôle des affaires;
+<sup>2</sup>
 
-c.
+Elles communiquent les données du PSN aux services et personnes ci-après pour l’accomplissement de leurs tâches légales ou contractuelles:
 
-les données sur le service militaire accompli;
+- a. les commandements et autorités militaires;
+- b. les autorités pénales et les autorités d’exécution des peines compétentes qui en font la demande: l’identité et le numéro d’assuré AVS des détenteurs d’armes personnelles ou d’armes en prêt;
+- c.
+  l’Office central des armes, dans la procédure automatisée:
+  - 1. l’identité et le numéro d’assuré AVS des militaires à qui l’arme personnelle a été cédée en propriété ainsi que le type et le numéro de l’arme,
+  - 2.[^151] les données du PSN concernant les décisions et les informations sur des motifs empêchant la remise de l’arme personnelle ainsi que sur sa reprise préventive ou son retrait, en vue de leur traitement dans la banque de données visée à l’art. 32*a*, al. 1, let. d, LArm[^152].
+- d. le personnel de l’entreprise RUAG habilité à traiter les affaires d’équipement;
+- e. les unités administratives de la Confédération, par une interface avec le système BV PLUS;
+- f. les tiers, lorsque les données concernées sont nécessaires à l’accomplissement de leurs tâches légales ou contractuelles.
 
-d.
+###### Art. 179f Conservation des données
 
-les données du service sanitaire nécessaires à l’équipement;
+<sup>1</sup> Les données du PSN sont conservées durant cinq ans à compter de la libération de l’obligation de servir dans l’armée.
 
-e.
+<sup>2</sup> Les données relatives à des tiers sont conservées durant cinq ans au plus à compter de la reprise du matériel de l’armée. Les données sur les armes en prêt sont conservées durant 20 ans à compter de la restitution des armes.
 
-les données fournies volontairement par les personnes concernées.
+<sup>3</sup> Les données concernant la remise, le dépôt, la reprise, la reprise préventive ou le retrait de l’arme personnelle ou de l’arme en prêt sont conservées durant 20 ans à compter de la libération de l’obligation de servir dans l’armée ou de la cession de l’arme personnelle en propriété.
 
-510.91
+<sup>4</sup> Les données relatives aux employés qui sont contenues dans le dossier personnel sont conservées durant dix ans au plus à compter de la fin des rapports de travail qui les liaient au Groupement Défense. Les résultats des tests de personnalité et des évaluations du potentiel sont conservés durant cinq ans au plus. Les évaluations des prestations et les décisions fondées sur une appréciation sont conservées durant cinq ans, mais au plus tard jusqu’à la fin de la procédure si un litige est en cours.
 
-2 Il contient les données ci-après sur les conscrits et les militaires ainsi que sur les
+## Section 4[^153] Système d’information de l’administration des fédérations et des sociétés de tir
 
-personnes détenant une arme personnelle ou une arme en prêt:
-a.
+###### Art. 179g Organe responsable
 
-l’identité;
+Le Groupement Défense exploite le Système d’information de l’administration des fédérations et des sociétés de tir (AFS).
 
-b.
+###### Art. 179h But
 
-les données sur la remise, la reprise, le dépôt, la reprise préventive et le
-retrait de l’arme personnelle ou de l’arme en prêt;
+L’AFS sert à l’administration et à l’exploitation des affaires relatives au tir hors du service dans les domaines suivants:
 
-c.
+- a. la planification, la réalisation et le contrôle des exercices fédéraux ainsi que des exercices de tir et des cours de tir;
+- b. le contrôle de l’accomplissement du tir obligatoire;
+- c. la commande des armes pour les cours de jeunes tireurs;
+- d. l’imputation des prestations de la Confédération versées aux sociétés de tir reconnues ainsi que des prestations liées aux cours pour retardataires;
+- e. la commande des munitions pour les sociétés de tir reconnues et les fêtes de tir;
+- f. l’imputation des frais des commissaires dans le cadre du tir hors du service;
+- g. la gestion des installations de tir.
 
-les données fournies volontairement par les personnes concernées;
+###### Art. 179i Données
 
-d.
+L’AFS contient les données ci-après sur les militaires astreints au tir, les commissaires du tir hors du service, les sociétés de tir reconnues, leurs membres et les tireurs pour assurer le contrôle des tirs obligatoires et des autres tirs au profit de la défense nationale:
 
-les données sur la cession en propriété de l’arme personnelle ou sur les
-motifs éventuels empêchant une telle cession;
+- a. l’identité;
+- b. le numéro d’assuré AVS;
+- c. les données de contrôle militaire, avec l’incorporation, le grade et la fonction;
+- d. les numéros des armes;
+- e. les restrictions en matière de remise de l’arme personnelle ou de l’arme en prêt;
+- f. les données administratives nécessaires à la réalisation des cours et au versement des indemnités;
+- g. les données fournies volontairement par les personnes concernées.
 
-e.
+###### Art. 179j Collecte des données
 
-les notifications de l’Office central des armes sur les conscrits et les militaires à qui le droit d’acquérir, de posséder et de porter une arme a été refusé
-ou retiré en vertu de la LArm143.
+Le Groupement Défense collecte les données destinées à être versées à l’AFS auprès des services et personnes suivants:
 
-3 Il contient les données de contrôle relatives à la remise et à la reprise de matériel
+- a. les sociétés de tir reconnues;
+- b. les commissaires du tir hors du service;
+- c. les autorités militaires.
 
-de l’armée à des tiers ainsi que l’identité de ces derniers.
-4 Il contient les données sur les candidats qui figurent dans le dossier de candidature
+###### Art. 179k Communication des données
 
-visé à l’art. 27b de la loi du 24 mars 2000 sur le personnel de la Confédération144 et
-les données sur les employés qui figurent dans le dossier du personnel visé à
-l’art. 27c de la loi sur le personnel de la Confédération.
-Art. 179d
+<sup>1</sup>
 
-Collecte des données
+Le Groupement Défense donne accès en ligne aux données de l’AFS aux services et personnes suivants pour l’accomplissement de leurs tâches:
 
-Les unités administratives du Groupement Défense collectent les données destinées
-à être versées au PSN auprès des services et personnes suivants:
-a.
+- a. les fédérations et sociétés de tir reconnues;
+- b. les commissaires du tir hors du service;
+- c. les personnes détenant une arme en prêt;
+- d. les autorités militaires.
 
-les militaires concernés ou leurs représentants légaux;
+<sup>2</sup> Il communique à l’assurance-vieillesse et survivants, aux administrations fiscales et au service chargé des opérations de paiement les données de l’AFS qui sont nécessaires au décompte et à l’imputation visés à l’art. 179*h*.
 
-b.
+###### Art. 179l Conservation des données
 
-les tiers;
+<sup>1</sup> Les données de l’AFS sont conservées durant cinq ans à compter de la dernière inscription sur la personne concernée.
 
-c.
+<sup>2</sup>
 
-les candidats;
+Elles sont conservées durant deux ans au plus à compter des événements suivants:
 
-d.
+- a. libération de l’obligation de servir dans l’armée des militaires astreints au tir;
+- b. arrêt de l’activité de commissaire du tir hors du service;
+- c. restitution de l’arme en prêt;
+- d. décès.
 
-les employés et leurs supérieurs hiérarchiques directs;
+# Chapitre 7 Moyens de surveillance
 
-e.145 les unités administratives compétentes de la Confédération et des cantons, à
-partir des systèmes d’information de l’armée, du Système d’information
-concernant le personnel de l’administration fédérale (BV PLUS) et du
-fichier visé à l’art. 32a, al. 1, let. c, LArm146.
+###### Art. 180 Organe responsable
 
-143
-144
-145
+L’armée et l’administration militaire exploitent des appareils et des installations de surveillance mobiles ou fixes, avec ou sans pilote et avec appui au sol ou appui aérien (moyens de surveillance).
 
-RS 514.54
-RS 172.220.1
-Nouvelle teneur selon le ch. II de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-146 RS 514.54
+###### Art. 181 But
 
-55
+<sup>1</sup>
 
-510.91
+Les moyens de surveillance contribuent à l’exécution des tâches suivantes:
 
-Organisation et administration militaires
+- a. garantir la sécurité des militaires ainsi que des installations et du matériel de l’armée, dans le domaine de la troupe et des objets militaires;
+- b. exécuter la mission assignée dans le cadre d’engagements en service de promotion de la paix, en service d’appui et en service actif, dans les limites des décisions des autorités compétentes;
+- c. assurer l’instruction des personnes chargées d’exécuter les tâches visées aux let. a et b.
 
-Art. 179e
+<sup>2</sup>
 
-Communication des données
+L’armée peut mettre à la disposition des autorités civiles qui en font la demande des moyens de surveillance avec appui aérien, ainsi que le personnel nécessaire dans les cas suivants:
 
-1 Les unités administratives du Groupement Défense donnent accès en ligne aux
+- a.
+  pour des engagements de police et de surveillance de la frontière urgents et de durée limitée:
+  - 1. en vue d’empêcher ou de combattre des actes de violence graves,
+  - 2. en vue d’écarter ou de limiter les dangers à la frontière, notamment d’empêcher et de combattre l’immigration illégale, la contrebande et la criminalité transfrontière;
+- b. pour des opérations de recherche et de sauvetage en cas de catastrophe naturelle;
+- c. pour des engagements de durée limitée en vue de surveiller le trafic et les manifestations potentiellement violentes.
 
-données du PSN aux services et personnes suivants:
-a.
+<sup>3</sup> Les engagements visés à l’al. 2 qui ont une portée politique particulière requièrent l’approbation préalable du DDPS.
 
-les personnes chargées, pour la Confédération et les cantons, de l’équipement des militaires et des tiers;
+<sup>4</sup> Le DDPS informe chaque année les Commissions de la politique de sécurité des deux conseils des engagements visés à l’al. 2.
 
-b.
+###### Art. 182 Données
 
-les unités administratives du Groupement Défense qui sont responsables des
-données relatives à l’arme personnelle et à l’arme en prêt;
+Toutes les données nécessaires pour accomplir les tâches visées à l’art. 181 peuvent être collectées.
 
-c.
+###### Art. 183 Collecte des données
 
-les employés du Groupement Défense, pour la consultation des données les
-concernant et pour leur traitement;
+<sup>1</sup> Les moyens de surveillance doivent être engagés de manière ostensible, pour autant que cette transparence ne compromette pas l’accomplissement des tâches.
 
-d.
+<sup>2</sup> L’engagement de moyens de surveillance au profit d’autorités civiles est soumis aux bases légales applicables à ces autorités.
 
-les services spécialisés du personnel, pour le traitement des données concernant les candidats et les employés de leur propre domaine;
+###### Art. 184 Communication des données
 
-e.
+<sup>1</sup> Seules les personnes qui sont directement chargées d’accomplir la mission concernée ont accès en ligne aux données collectées par des moyens de surveillance.
 
-les unités administratives compétentes de la Confédération et des cantons, à
-partir des systèmes d’information de l’armée, du Système d’information
-concernant le personnel de l’administration fédérale (BV PLUS) et de la
-banque de données visée à l’art. 32a, al. 1, let. c, LArm147.
+<sup>2</sup> Les données traitées ne peuvent être communiquées qu’aux services et personnes qui y sont dûment autorisés dans le cadre de leur mission. Les destinataires ne peuvent transmettre les données que si leur mission le prévoit.
 
-f.
+<sup>3</sup> Il est interdit de communiquer les données qui ne sont pas nécessaires à l’accomplissement de la mission. Si ces données peuvent avoir de l’importance pour la poursuite pénale, elles peuvent être communiquées à l’Office fédéral de la police; ce dernier les transmet aux autorités de poursuite pénale compétentes.
 
-en cas de transfert de personnel au sein du Groupement Défense, aux nouveaux services spécialisés du personnel et aux nouveaux supérieurs hiérarchiques aux fins visées aux let. d et e.
-
-2 Elles communiquent les données du PSN aux services et personnes ci-après pour
-
-l’accomplissement de leurs tâches légales ou contractuelles:
-
-147
-148
-
-a.
-
-les commandements et autorités militaires;
-
-b.
-
-les autorités pénales et les autorités d’exécution des peines compétentes qui
-en font la demande: l’identité et le numéro d’assuré AVS des détenteurs
-d’armes personnelles ou d’armes en prêt;
-
-c.
-
-l’Office central des armes, dans la procédure automatisée:
-1. l’identité et le numéro d’assuré AVS des militaires à qui l’arme personnelle a été cédée en propriété ainsi que le type et le numéro de l’arme,
-2.148 les données du PSN concernant les décisions et les informations sur des
-motifs empêchant la remise de l’arme personnelle ainsi que sur sa reprise préventive ou son retrait, en vue de leur traitement dans la banque
-de données visée à l’art. 32a, al. 1, let. d, LArm149.
-
-d.
-
-le personnel de l’entreprise RUAG habilité à traiter les affaires d’équipement;
-
-e.
-
-les unités administratives de la Confédération, par une interface avec le système BV PLUS;
-
-f.
-
-les tiers, lorsque les données concernées sont nécessaires à l’accomplissement de leurs tâches légales ou contractuelles.
-
-RS 514.54
-Nouvelle teneur selon le ch. II de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-149 RS 514.54
-
-56
-
-Systèmes d’information de l’armée. LF
-
-Art. 179f
-
-510.91
-
-Conservation des données
-
-1 Les données du PSN sont conservées durant cinq ans à compter de la libération de
-
-l’obligation de servir dans l’armée.
-2 Les données relatives à des tiers sont conservées durant cinq ans au plus à compter
-
-de la reprise du matériel de l’armée. Les données sur les armes en prêt sont conservées durant 20 ans à compter de la restitution des armes.
-3 Les données concernant la remise, le dépôt, la reprise, la reprise préventive ou le
-retrait de l’arme personnelle ou de l’arme en prêt sont conservées durant 20 ans à
-compter de la libération de l’obligation de servir dans l’armée ou de la cession de
-l’arme personnelle en propriété.
-4 Les données relatives aux employés qui sont contenues dans le dossier personnel
-
-sont conservées durant dix ans au plus à compter de la fin des rapports de travail qui
-les liaient au Groupement Défense. Les résultats des tests de personnalité et des
-évaluations du potentiel sont conservés durant cinq ans au plus. Les évaluations des
-prestations et les décisions fondées sur une appréciation sont conservées durant cinq
-ans, mais au plus tard jusqu’à la fin de la procédure si un litige est en cours.
-
-Section 4150
-Système d’information de l’administration des fédérations et
-des sociétés de tir
-Art. 179g
-
-Organe responsable
-
-Le Groupement Défense exploite le Système d’information de l’administration des
-fédérations et des sociétés de tir (AFS).
-Art. 179h
-
-But
-
-L’AFS sert à l’administration et à l’exploitation des affaires relatives au tir hors du
-service dans les domaines suivants:
-
-150
-
-a.
-
-la planification, la réalisation et le contrôle des exercices fédéraux ainsi que
-des exercices de tir et des cours de tir;
-
-b.
-
-le contrôle de l’accomplissement du tir obligatoire;
-
-c.
-
-la commande des armes pour les cours de jeunes tireurs;
-
-d.
-
-l’imputation des prestations de la Confédération versées aux sociétés de tir
-reconnues ainsi que des prestations liées aux cours pour retardataires;
-
-e.
-
-la commande des munitions pour les sociétés de tir reconnues et les fêtes de
-tir;
-
-f.
-
-l’imputation des frais des commissaires dans le cadre du tir hors du service;
-
-Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4307; FF 2014 6693).
-
-57
-
-510.91
-g.
-
-Organisation et administration militaires
-
-la gestion des installations de tir.
-
-Art. 179i
-
-Données
-
-L’AFS contient les données ci-après sur les militaires astreints au tir, les commissaires du tir hors du service, les sociétés de tir reconnues, leurs membres et les
-tireurs pour assurer le contrôle des tirs obligatoires et des autres tirs au profit de la
-défense nationale:
-a.
-
-l’identité;
-
-b.
-
-le numéro d’assuré AVS;
-
-c.
-
-les données de contrôle militaire, avec l’incorporation, le grade et la fonction;
-
-d.
-
-les numéros des armes;
-
-e.
-
-les restrictions en matière de remise de l’arme personnelle ou de l’arme en
-prêt;
-
-f.
-
-les données administratives nécessaires à la réalisation des cours et au versement des indemnités;
-
-g.
-
-les données fournies volontairement par les personnes concernées.
-
-Art. 179j
-
-Collecte des données
-
-Le Groupement Défense collecte les données destinées à être versées à l’AFS auprès
-des services et personnes suivants:
-a.
-
-les sociétés de tir reconnues;
-
-b.
-
-les commissaires du tir hors du service;
-
-c.
-
-les autorités militaires.
-
-Art. 179k
-
-Communication des données
-
-1 Le Groupement Défense donne accès en ligne aux données de l’AFS aux services
-
-et personnes suivants pour l’accomplissement de leurs tâches:
-a.
-
-les fédérations et sociétés de tir reconnues;
-
-b.
-
-les commissaires du tir hors du service;
-
-c.
-
-les personnes détenant une arme en prêt;
-
-d.
-
-les autorités militaires.
-
-2 Il communique à l’assurance-vieillesse et survivants, aux administrations fiscales
-et au service chargé des opérations de paiement les données de l’AFS qui sont
-nécessaires au décompte et à l’imputation visés à l’art. 179h.
-
-58
-
-Systèmes d’information de l’armée. LF
-
-Art. 179l
-
-510.91
-
-Conservation des données
-
-1 Les données de l’AFS sont conservées durant cinq ans à compter de la dernière
-
-inscription sur la personne concernée.
-2 Elles sont conservées durant deux ans au plus à compter des événements suivants:
-
-a.
-
-libération de l’obligation de servir dans l’armée des militaires astreints au tir;
-
-b.
-
-arrêt de l’activité de commissaire du tir hors du service;
-
-c.
-
-restitution de l’arme en prêt;
-
-d.
-
-décès.
-
-Chapitre 7
-
-Moyens de surveillance
-
-Art. 180
-
-Organe responsable
-
-L’armée et l’administration militaire exploitent des appareils et des installations de
-surveillance mobiles ou fixes, avec ou sans pilote et avec appui au sol ou appui
-aérien (moyens de surveillance).
-Art. 181
-
-But
-
-1 Les moyens de surveillance contribuent à l’exécution des tâches suivantes:
-
-a.
-
-garantir la sécurité des militaires ainsi que des installations et du matériel de
-l’armée, dans le domaine de la troupe et des objets militaires;
-
-b.
-
-exécuter la mission assignée dans le cadre d’engagements en service de
-promotion de la paix, en service d’appui et en service actif, dans les limites
-des décisions des autorités compétentes;
-
-c.
-
-assurer l’instruction des personnes chargées d’exécuter les tâches visées aux
-let. a et b.
-
-2 L’armée peut mettre à la disposition des autorités civiles qui en font la demande
-des moyens de surveillance avec appui aérien, ainsi que le personnel nécessaire dans
-les cas suivants:
-
-a.
-
-pour des engagements de police et de surveillance de la frontière urgents et
-de durée limitée:
-1. en vue d’empêcher ou de combattre des actes de violence graves,
-2. en vue d’écarter ou de limiter les dangers à la frontière, notamment
-d’empêcher et de combattre l’immigration illégale, la contrebande et la
-criminalité transfrontière;
-
-b.
-
-pour des opérations de recherche et de sauvetage en cas de catastrophe naturelle;
-
-c.
-
-pour des engagements de durée limitée en vue de surveiller le trafic et les
-manifestations potentiellement violentes.
-
-59
-
-510.91
-
-Organisation et administration militaires
-
-3 Les engagements visés à l’al. 2 qui ont une portée politique particulière requièrent
-
-l’approbation préalable du DDPS.
-4 Le DDPS informe chaque année les Commissions de la politique de sécurité des
-
-deux conseils des engagements visés à l’al. 2.
-Art. 182
-
-Données
-
-Toutes les données nécessaires pour accomplir les tâches visées à l’art. 181 peuvent
-être collectées.
-Art. 183
-
-Collecte des données
-
-1 Les
-
-moyens de surveillance doivent être engagés de manière ostensible, pour
-autant que cette transparence ne compromette pas l’accomplissement des tâches.
-
-2 L’engagement de moyens de surveillance au profit d’autorités civiles est soumis
-aux bases légales applicables à ces autorités.
-
-Art. 184
-
-Communication des données
-
-1 Seules les personnes qui sont directement chargées d’accomplir la mission concer-
-
-née ont accès en ligne aux données collectées par des moyens de surveillance.
-2 Les données traitées ne peuvent être communiquées qu’aux services et personnes
-
-qui y sont dûment autorisés dans le cadre de leur mission. Les destinataires ne peuvent transmettre les données que si leur mission le prévoit.
-3 Il
-
-est interdit de communiquer les données qui ne sont pas nécessaires à
-l’accomplissement de la mission. Si ces données peuvent avoir de l’importance pour
-la poursuite pénale, elles peuvent être communiquées à l’Office fédéral de la police;
-ce dernier les transmet aux autorités de poursuite pénale compétentes.
-Art. 185
-
-Destruction des données
+###### Art. 185 Destruction des données
 
 Les données traitées doivent être détruites:
-a.
 
-dès qu’elles ne sont plus nécessaires à l’accomplissement des tâches;
+- a. dès qu’elles ne sont plus nécessaires à l’accomplissement des tâches;
+- b. au cas où le droit fédéral prévoit une obligation d’archivage: lorsqu’elles sont remises aux Archives fédérales.
 
-b.
+# Chapitre 8 Dispositions finales
 
-au cas où le droit fédéral prévoit une obligation d’archivage: lorsqu’elles
-sont remises aux Archives fédérales.
+###### Art. 186 Dispositions d’exécution
 
-Chapitre 8
+<sup>1</sup>
 
-Dispositions finales
+Le Conseil fédéral arrête, pour chaque système d’information, les dispositions réglant:
 
-Art. 186
+- a. les responsabilités pour le traitement des données;
+- b. les données traitées non sensibles;
+- c. les modalités de la collecte, de la conservation, de la communication, notamment en ligne, de l’archivage et de la destruction des données;
+- d. la coopération avec les cantons;
+- e. les mesures organisationnelles et techniques nécessaires à la protection et à la sécurité des données.
 
-Dispositions d’exécution
+<sup>2</sup>
 
-1 Le Conseil fédéral arrête, pour chaque système d’information, les dispositions
+Il fixe les modalités:
 
-réglant:
+- a. de mise en réseau des systèmes d’information;
+- b. de l’engagement des moyens de surveillance, notamment les moyens de surveillance autorisés et les cas relevant de la collecte secrète de données.
 
-60
-
-a.
-
-les responsabilités pour le traitement des données;
-
-b.
-
-les données traitées non sensibles;
-
-Systèmes d’information de l’armée. LF
-
-510.91
-
-c.
-
-les modalités de la collecte, de la conservation, de la communication,
-notamment en ligne, de l’archivage et de la destruction des données;
-
-d.
-
-la coopération avec les cantons;
-
-e.
-
-les mesures organisationnelles et techniques nécessaires à la protection et à
-la sécurité des données.
-
-2 Il fixe les modalités:
-
-a.
-
-de mise en réseau des systèmes d’information;
-
-b.
-
-de l’engagement des moyens de surveillance, notamment les moyens de surveillance autorisés et les cas relevant de la collecte secrète de données.
-
-Art. 187
-
-Modification du droit en vigueur
+###### Art. 187 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
-Art. 188
 
-Entrée en vigueur
+###### Art. 188 Entrée en vigueur
 
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+<sup>1</sup> La présente loi est sujette au référendum.
 
-Date de l’entrée en vigueur: 1er janvier 2010151
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-151
-
-ACF du 16 déc. 2009
-
-61
-
-510.91
-
-Organisation et administration militaires
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2010[^154]
 
 Annexe
+
 (art. 187)
 
-Modification du droit en vigueur
-…152
+# Modification du droit en vigueur
 
-152
+…[^155]
 
-62
-
-Les mod. peuvent être consultées au RO 2009 6617.
+[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: FF 2008 2841
+[^4]: RS 235.1
+[^5]: RS 831.10
+[^6]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^7]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. aux art. mentionnés dans ce RO.
+[^9]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^10]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^11]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^12]: Nouvelle teneur selon le ch. II de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^13]: RS 510.10
+[^14]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^15]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^16]: RS 431.02
+[^17]: RS 520.1
+[^18]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^19]: RS 831.10
+[^20]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^21]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^22]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^23]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
+[^24]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^25]: Introduite par le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^26]: Introduite par le ch. II 1 de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015 (RO 2015 187; FF 2013 1875).
+[^27]: Nouvelle teneur selon le ch. II 9 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^28]: RS 121
+[^29]: Anciennement let. i. Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^30]: Introduit par le ch. II 1 de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015 (RO 2015 187; FF 2013 1875).
+[^31]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^32]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^33]: Abrogée par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^34]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^35]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^36]: RS 311.0
+[^37]: Introduite par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
+[^38]: RS 514.54
+[^39]: Introduit par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
+[^40]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^41]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^42]: RS 510.10
+[^43]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^44]: RS 520.1
+[^45]: Introduit par le ch. II de la LF du 23 déc. 2011 (RO 2012 4551 6775; FF 2011 4217). Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^46]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^47]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. aux art. mentionnés dans ce RO.
+[^48]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
+[^49]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^50]: Introduite par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
+[^51]: RS 510.10
+[^52]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^53]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^54]: RS 661
+[^55]: Abrogée par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^56]: RS 824.0
+[^57]: Introduite par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
+[^58]: RS 514.54
+[^59]: Introduit par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
+[^60]: Nouvelle teneur selon le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
+[^61]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^62]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^63]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^64]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
+[^65]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^66]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^67]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^68]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. aux art. mentionnés dans ce RO.
+[^69]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^70]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^71]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^72]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^73]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^74]: Nouvelle teneur selon le ch. 22 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
+[^75]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^76]: RS 172.220.1
+[^77]: RS 811.11
+[^78]: Abrogés par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^79]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
+[^80]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
+[^81]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^82]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^83]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^84]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^85]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^86]: RS 321.0
+[^87]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^88]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^89]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^90]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^91]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^92]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^93]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^94]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^95]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^96]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^97]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^98]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
+[^99]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^100]: Abrogés par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^101]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^102]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^103]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^104]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^105]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^106]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^107]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^108]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^109]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^110]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^111]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^112]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^113]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^114]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^115]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^116]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^117]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^118]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
+[^119]: Nouvelle teneur selon le ch. 22 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
+[^120]: Nouvelle teneur selon le ch. 22 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
+[^121]: RS 0.741.621
+[^122]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^123]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^124]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^125]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^126]: RS 120
+[^127]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^128]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^129]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^130]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^131]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^132]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^133]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^134]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008 (Subordination de la Protection des informations et des objets au Secrétariat général du DDPS, en vigueur depuis le 1er janv. 2010 (RO 2009 6615).
+[^135]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008 (Subordination de la Protection des informations et des objets au Secrétariat général du DDPS, en vigueur depuis le 1er janv. 2010 (RO 2009 6615).
+[^136]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^137]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^138]: RS 510.10
+[^139]: RS 510.10
+[^140]: RS 510.10
+[^141]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^142]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^143]: Nouvelle teneur selon le ch. II de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^144]: RS 514.54
+[^145]: RS 510.10
+[^146]: RS 514.54
+[^147]: RS 172.220.1
+[^148]: Nouvelle teneur selon le ch. II de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^149]: RS 514.54
+[^150]: RS 514.54
+[^151]: Nouvelle teneur selon le ch. II de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^152]: RS 514.54
+[^153]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^154]: ACF du 16 déc. 2009
+[^155]: Les mod. peuvent être consultées au RO 2009 6617.
