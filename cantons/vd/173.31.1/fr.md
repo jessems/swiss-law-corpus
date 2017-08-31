@@ -3,17 +3,17 @@ jurisdiction: "VD"
 number: "173.31.1"
 title: "RÈGLEMENT organique du Tribunal cantonal"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/100444/fr"
+version: "2017-09-01"
+source: "https://www.lexfind.ch/tolv/100458/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19576"
 format: "pdf"
 ---
 
-Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2016 (en vigueur)
+Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.09.2017 (en vigueur)
 
 RÈGLEMENT
 organique du Tribunal cantonal
-(ROTC )
+(ROTC)
 
 173.31.1
 
@@ -98,13 +98,14 @@ La Cour administrative est composée du président et du vice-président du Trib
 2
 En cas d'empêchement, un membre de la Cour administrative est remplacé par le suppléant ou, à son défaut, par un autre
 juge, dans l'ordre d'élection.
-Art. 6
-Attributions juridictionnelles 2, 5, 8
+Art. 6 2, 5, 8
 1
+
 La Cour administrative statue :
 a. sur les récusations (art. 50, al. 2 CPCA, 4a, al. 2 LVCPP B, 8a, al. 3, 5 et 7 CDPJ C, 22 LVLP D, 9 ss LPA-VD E) ;
 b. sur la récusation du président de la Chambre des avocats ou de la Chambre du stage (art. 17 LPAv F) ;
-c. sur la récusation du président de la Chambre des agents d'affaires brevetés (art. 56 LPAg G).
+c. sur la récusation du président de la Chambre des agents d'affaires brevetés (art. 56 LPAg G) ;
+d. sur l'interdiction de la représentation professionnelle à une personne pour de justes motifs (art. 44 LVLP).
 
 SECTION III
 
@@ -184,17 +185,18 @@ Les membres de chaque cour ou section nomment leurs président et vice-présiden
 Pour être nommé, un président doit avoir auparavant fonctionné comme membre de la cour ou de la section.
 3
 Les charges de président et de vice-président prennent fin en principe après deux ans.
-4
-Après avoir terminé sa présidence, le juge qui l'a assumée reprend place dans la cour ou la section.
 2
 
 Tribunal cantonal
 
 173.31.1
 
-5
+4
 
+Après avoir terminé sa présidence, le juge qui l'a assumée reprend place dans la cour ou la section.
 …
+
+5
 
 Art. 14
 
@@ -220,10 +222,10 @@ c) Anciens membres de la Cour administrative
 
 Le juge qui n'est plus membre de la Cour administrative peut, à son choix, reprendre place dans les cours ou sections
 auxquelles il était affecté précédemment ou demander à changer aux conditions de l'article 14.
-d) Préséance 5
-
 Art. 16
 1
+
+d) Préséance 5
 
 Le rang des juges cantonaux selon l'article 60 LOJV Adétermine :
 a. l'ordre dans lequel ils sont énumérés dans le tableau général de composition des cours et sections (art. 9) et dans la
@@ -235,7 +237,7 @@ Cour d'appel pénale 5
 1
 La Cour d'appel pénale exerce les attributions prévues à l'article 79 LOJV A.
 Art. 18
-Chambre des recours civile 5
+Chambre des recours civile 5, 9
 1
 La Chambre des recours civile prononce sur les recours formés en application de l'article 319 CPCA, ceux énumérés à
 l'article 73 LOJV B, ainsi qu'en matière d'arbitrage (art. 110, al. 3 CDPJ C).
@@ -245,8 +247,8 @@ l'article 73 LOJV B, ainsi qu'en matière d'arbitrage (art. 110, al. 3 CDPJ C).
 Elle exerce les compétences du Tribunal cantonal comme autorité de surveillance et de recours en matière de :
 a. registre du commerce (art. 85 LOJV, 7 de la loi sur le registre du commerce) ;
 b. registre pour l'engagement du bétail (art. 85 LOJV, 6 du règlement du 29 septembre 1961 concernant l'engagement
-du bétail et la tenue des registres) ;
-c. mesures de contrainte en matière de droit des étrangers (art. 19 LVLEtr).
+du bétail et la tenue des registresD) ;
+c. ...
 Art. 19 5
 
 …
@@ -255,9 +257,7 @@ Art. 20 3, 5
 
 …
 
-Art. 21
-
-5
+Art. 21 5
 
 …
 
@@ -295,16 +295,21 @@ l'ordonnance du 19 décembre 1910 concernant l'inscription des pactes de réserv
 R. organique du Tribunal cantonal
 
 Art. 26
-Chambre des recours pénale 5, 7
+Chambre des recours pénale 5, 7, 9
 1
-La Chambre des recours pénale a les attributions que désigne l'article 80 LOJV ; elle statue en outre sur les recours contre
-les décisions rendues par l'Office d'exécution des peines et contre les décisions rendues sur recours par le Service
-pénitentiaire, ainsi que sur tout recours au Tribunal cantonal en matière pénale qui ne relève pas de la compétence d'une
-autre section.
+La Chambre des recours pénale a les attributions que désigne l'article 80 LOJVA ; elle statue en outre sur les recours
+contre les décisions rendues par l'Office d'exécution des peines, contre les décisions rendues sur recours par le Service
+pénitentiaire, contre les décisions rendues par le Tribunal des mesures de contrainte en vertu de la loi d'application dans le
+Canton de Vaud de la législation fédérale sur les étrangers (art. 25 al. 3 et 30 LVLEtrB) ainsi que sur tout recours au
+Tribunal cantonal en matière pénale qui ne relève pas de la compétence d'une autre section.
 2
-
 Elle statue également sur les demandes de distraction de for en matière pénale (art. 38, al. 2 CPP A).
-
+Art. 26bis Président de la Chambre des recours pénale9
+1
+Le président de la Chambre des recours pénale exerce la haute surveillance sur les conditions de la détention et sur
+l'existence des raisons qui la justifient (art. 19 LVLEtrA).
+2
+Il est également l'autorité de réclamation au sens des articles 27 et 34 LVLEtr.
 Art. 27
 Cour de droit administratif et public 2
 1
@@ -328,12 +333,14 @@ La deuxième Cour de droit administratif et public connaît des recours dans les
 – estimation fiscale des immeubles (EF) ;
 – marchés publics (MP).
 Art. 30
-Troisième Cour de droit administratif et public
+Troisième Cour de droit administratif et public9
 1
 La troisième Cour de droit administratif et public connaît des recours dans les domaines suivants :
-– mesures administratives prises en application du titre deuxième de la LCR (CR) ;
+– mesures administratives prises en application du titre deuxième de la LCR (CR)A ;
 – action sociale (PS) ;
-– séjour et établissement des étrangers (PE) ;
+– séjour et établissement des étrangers, y compris les assignations à résidence et les interdictions de périmètre
+(art. 13 et 14 LVLEtrB) ainsi que la mise en oeuvre des expulsions judiciaires et les décisions sur leur report
+(art. 3 al. 1 ch. 3ter LVLEtr) (PE) ;
 – bourses d'études et d'apprentissage (BO) ;
 – décisions incidentes du juge instructeur (RE).
 2
@@ -365,8 +372,15 @@ a. nécessité de connaissances techniques spécifiques ;
 b. degré de complexité des questions juridiques à résoudre.
 3
 Les juges appelés à statuer en sus du juge instructeur sont désignés à tour de rôle.
+
+173.31.1
+
+Tribunal cantonal
+
 4
+
 Les assesseurs ayant la même spécialité sont désignés à tour de rôle, sous réserve de leur disponibilité.
+
 Art. 34
 Coordination
 1
@@ -375,13 +389,7 @@ concernée, ou entre tous les juges de la Cour de droit administratif et public 
 2
 Le président de la section concernée informe les greffiers de la convocation d'une délibération de coordination, à laquelle
 participe le greffier qui a élaboré le projet.
-
-173.31.1
-
-Tribunal cantonal
-
 3
-
 La solution adoptée, à la majorité des juges, lie les sections. En cas d'égalité des voix, la jurisprudence en vigueur est
 maintenue.
 Art. 35
@@ -446,12 +454,13 @@ COMMISSIONS D'EXAMENS
 Art. 41
 1
 
-Le président de la Cour civile préside les commissions d'examens d'avocat.
-Le président de la Cour des poursuites et faillites préside les commissions d'examens d'agents d'affaires brevetés et des
-préposés des offices de poursuites et faillites.
-3
-Ils peuvent se faire remplacer par un autre juge cantonal de la même section.
+Le Tribunal cantonal désigne parmi ses membres le président des commissions d'examens d'avocat, ainsi que son
+suppléant.
 2
+Le président de la Cour des poursuites et faillites préside les commissions d'examens d'agents d'affaires brevetés et des
+préposés des offices de poursuites et faillites. Il peut se faire remplacer par un autre juge cantonal de la même section.
+3
+…
 
 SECTION VI
 
@@ -472,6 +481,11 @@ greffe.
 2
 En accord avec le président, il assure le recrutement, la formation et la gestion des emplois des greffiers et des autres
 collaborateurs du greffe.
+
+173.31.1
+
+R. organique du Tribunal cantonal
+
 Art. 44
 1
 2
@@ -486,10 +500,6 @@ Le premier greffier affecte les greffiers aux cours et sections du Tribunal cant
 Au besoin, il peut, avec l'assentiment du président de la section intéressée, faire appel à des greffiers ad hoc dans la
 mesure des disponibilités budgétaires.
 2
-
-173.31.1
-
-R. organique du Tribunal cantonal
 
 Art. 46
 1
@@ -526,11 +536,8 @@ Art. 50
 1
 
 Toute réclamation contre une autorité, un magistrat ou un collaborateur judiciaire est transmise à la Cour administrative.
-
 SECTION II
-
 AUDIENCES ET DÉLIBÉRATIONS
-
 Art. 51
 1
 2
@@ -575,6 +582,10 @@ Art. 58
 
 La Cour administrative joint, le cas échéant, son préavis aux dossiers des affaires qu'elle soumet à la Cour plénière.
 
+173.31.1
+
+Tribunal cantonal
+
 Art. 59
 1
 
@@ -585,10 +596,6 @@ Art. 60
 1
 
 Le président établit l'ordre du jour des séances de la Cour plénière et le communique aux membres.
-
-173.31.1
-
-Tribunal cantonal
 
 Art. 61
 1
@@ -645,15 +652,15 @@ Art. 69 5
 
 …
 
-Art. 70 5
-
-…
-
 5
 
 …
 
-Art. 71
+Art. 71 5
+
+…
+
+Art. 70
 
 Art. 72
 Chambre des curatelles 6
@@ -672,7 +679,7 @@ Art. 74 5
 
 …
 
-5
+Art. 75 5
 
 …
 
@@ -680,13 +687,15 @@ Art. 76 5
 
 …
 
-Art. 75
-
 Art. 77
 Cour de droit administratif et public et Cour des assurances sociales 2
 1
 La Cour de droit administratif et public et la Cour des assurances sociales siègent en audience publique si le juge
 instructeur a fixé des débats (art. 97 LPA-VD A). Elles délibèrent à huis clos.
+
+173.31.1
+
+R. organique du Tribunal cantonal
 
 SECTION V
 
@@ -705,16 +714,11 @@ partiellement, que ce soit sur la solution retenue ou sur la motivation, peut r�
 jugement ou à l'arrêt.
 2
 
-173.31.1
-
-R. organique du Tribunal cantonal
-
-Art. 79
+Art. 79 9
 1
 
-Sous réserve des prescriptions applicables à certains arrêts du Tribunal d'accusation, les jugements ou arrêts rendus en
-audience publique ou à huis clos sont communiqués d'office aux parties, dans toute leur teneur. Les articles 117a et 117b
-LOJV Asont réservés.
+Sauf cas particulier, les jugements ou arrêts rendus en audience publique ou à huis clos sont communiqués d'office aux
+parties, dans toute leur teneur.
 2
 En outre, le dispositif des arrêts rendus en audience publique est notifié ou communiqué aussitôt par écrit aux intéressés.
 Art. 80
@@ -724,12 +728,13 @@ Les procès-verbaux et jugements ou arrêts sont classés en onglets ou registre
 
 Chapitre III
 Art. 81 2
+Art. 81a
 
 Disposition transitoire
 
 …
+5
 
-Art. 81a 5
 1
 
 La Cour de cassation pénale et le Tribunal d'accusation, tels que régis par les articles 17 et 26 ROTC dans leur teneur en
@@ -752,13 +757,13 @@ Le présent règlement entre en vigueur le 1er janvier 2008.
 Il abroge le règlement organique du Tribunal cantonal du 7 juillet 1992.
 
 en vigueur
-Etat au 01.01.2016
+Etat au 01.09.2017
 
 Tableau des modifications ( ROTC )
 
 173.31.1
 
-Règlement organique du Tribunal cantonal (ROTC )
+Règlement organique du Tribunal cantonal (ROTC)
 
 173.31.1-01
 
@@ -1156,11 +1161,11 @@ Alinéa(s)
 
 En vigueur le
 
-modif. en
-bloc le 08.12.2015
-
 Etat
 Modification
+
+modif. en
+bloc le 08.12.2015
 
 (RA/FAO 15.12.2015)
 
@@ -1229,6 +1234,8 @@ Alinéa(s)
 18
 26
 
+En vigueur le
+
 Etat
 Modification
 
@@ -1251,9 +1258,6 @@ Introduction
 historique
 
 26bis
-
-En vigueur le
-
 30
 
 1
@@ -1270,15 +1274,57 @@ Modification
 
 historique
 
+173.31.1-10
+Art.
+
+173.31.1-11
+
+modif. en
+bloc le 29.08.2017
+Alinéa(s)
+
+(RA/FAO 12.09.2017)
+
+En vigueur le
+
+modif. en
+bloc le 07.11.2017
+
+(RA/FAO 15.12.2017)
+
+ev le 01.01.2018
+
+(RA/FAO 12.09.2017)
+
+Etat
+
+ev le 01.01.2018
+
+(RA/FAO 15.12.2017)
+
+Actes liés
+Art.
+6
+
+Alinéa(s)
+1d
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
+
 173.31.1
 
-Tableau des commentaires (ROTC )
+Tableau des commentaires (ROTC)
 
 en vigueur
 
 lien vers acte en vigueur
 
-Règlement organique du Tribunal cantonal (ROTC )
+Règlement organique du Tribunal cantonal (ROTC)
 du 13.11.2007
 
 Préambule
