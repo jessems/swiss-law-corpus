@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Ordonnance du 25 novembre 2015 sur les installations de télécommunication (OIT)"
 short: "OIT"
 lang: "fr"
-version: "2016-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20160613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-24-20160613-fr-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-24-20170901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations de télécommunication
 784.101.2
 
 (OIT)
-du 25 novembre 2015 (Etat le 13 juin 2016)
+du 25 novembre 2015 (Etat le 1er septembre 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 21a, al. 2, 31, al. 1, 32, 32a, 33, al. 2, 34, al. 1ter, 59, al. 3, 62 et 64, al. 2,
@@ -976,15 +976,16 @@ Installations de télécommunication. O
 personnes qui bénéficient d’une autorisation au sens de l’al. 1 et une liste des installations homologuées selon l’art. 26, al. 1.
 4 Les installations de radiocommunication visées à l’art. 26, al. 1, ne peuvent être
 
-offertes et mises à disposition sur le marché que pour les autorités de police, de
-poursuite pénale ou d’exécution des peines.
+offertes ou mises à disposition sur le marché que pour les autorités de police, de
+poursuite pénale, d’exécution des peines ou pour le Service de renseignement de la
+Confédération.14
 Art. 28
 
 Restrictions d’exploitation
 
 Les installations de radiocommunication visées à l’art. 26, al. 1, ne peuvent être
 exploitées que par les autorités visées à l’art. 27, al. 4, et aux conditions fixées aux
-art. 49 à 55 OGC14.
+art. 49 à 55 OGC15.
 
 Section 2
 
@@ -1000,8 +1001,8 @@ mise à disposition sur le marché ni mise en service.
 
 lation de radiocommunication ne satisfaisant pas aux conditions requises pour sa
 mise à disposition sur le marché doit obtenir la concession nécessaire (art. 38
-OGC15).
-3 Les art. 22 OMBT16 et 22 OCEM17 sont réservés.
+OGC16).
+3 Les art. 22 OMBT17 et 22 OCEM18 sont réservés.
 
 Chapitre 5
 Mise à disposition sur le marché et démonstration d’installations
@@ -1012,17 +1013,17 @@ Mise à disposition sur le marché
 
 1 Les installations de télécommunication filaires ne peuvent être mises à disposition
 
-sur le marché que si elles satisfont aux dispositions applicables de l’OMBT18 et de
-l’OCEM19 en ce qui concerne les conditions de la mise à disposition sur le marché.
-2 Ne sont pas soumises à l’al. 1 mais ne peuvent être mises en service et exploitées
-
-que si elles ne mettent pas en danger les personnes et les biens et si elles ne pertur14
+sur le marché que si elles satisfont aux dispositions applicables de l’OMBT19 et de
+l’OCEM20 en ce qui concerne les conditions de la mise à disposition sur le marché.
+14
 15
 16
 17
 18
 19
+20
 
+Nouvelle teneur selon le ch. II 12 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
 RS 784.102.1
 RS 784.102.1
 RS 734.26
@@ -1036,7 +1037,9 @@ RS 734.5
 
 Télécommunications
 
-bent pas les télécommunications et la radiodiffusion, les installations terminales de
+2 Ne sont pas soumises à l’al. 1 mais ne peuvent être mises en service et exploitées
+
+que si elles ne mettent pas en danger les personnes et les biens et si elles ne perturbent pas les télécommunications et la radiodiffusion, les installations terminales de
 télécommunication filaires:
 a.
 
@@ -1045,7 +1048,7 @@ mises en service et exploitées uniquement à des fins d’essai technique, pend
 b.
 
 mises en service et exploitées exclusivement par les bénéficiaires institutionnels de privilèges, d’immunités et de facilités visés à l’art. 2, al. 1, let. a,
-b, d à f, i, k et l, de la loi du 22 juin 2007 sur l’Etat hôte20, à l’intérieur de
+b, d à f, i, k et l, de la loi du 22 juin 2007 sur l’Etat hôte21, à l’intérieur de
 leurs bâtiments ou sur un terrain contigu.
 
 Art. 31
@@ -1057,7 +1060,7 @@ Démonstration
 installation terminale de télécommunication filaire ne satisfaisant pas aux conditions
 requises pour sa mise à disposition sur le marché, en la raccordant à un réseau d’un
 fournisseur de services de télécommunication, doit obtenir l’accord de ce dernier.
-2 Les art. 22 OMBT21 et 22 OCEM22 sont réservés.
+2 Les art. 22 OMBT22 et 22 OCEM23 sont réservés.
 
 Chapitre 6
 Mise en service, mise en place et exploitation d’installations
@@ -1071,7 +1074,7 @@ Mise en service et exploitation
 mises en service doivent être conformes à la présente ordonnance.
 2 Les installations de télécommunication filaires mises en service doivent être con-
 
-formes aux dispositions applicables de l’OCEM23 en ce qui concerne les conditions
+formes aux dispositions applicables de l’OCEM24 en ce qui concerne les conditions
 de mise en service.
 3 Les installations de télécommunication doivent être dûment installées et entrete-
 
@@ -1086,10 +1089,10 @@ cation, il doit respecter les bonnes pratiques d’ingénierie.
 
 essentielles et les exigences d’utilisation du spectre des fréquences.
 
-20
 21
 22
 23
+24
 
 16
 
@@ -1172,7 +1175,7 @@ Principes
 sur le marché, mises en service, mises en place ou exploitées sont conformes aux
 dispositions de la présente ordonnance et à ses propres prescriptions (art. 33, al. 1,
 LTC). Le contrôle des aspects touchant la protection de la santé et la sécurité (art. 7,
-al. 1, let. a) incombe à l’autorité d’exécution de l’OMBT24.
+al. 1, let. a) incombe à l’autorité d’exécution de l’OMBT25.
 2 Il procède à cet effet à des contrôles par sondage. Il effectue aussi un contrôle
 
 lorsqu’il a des raisons de supposer qu’une installation de télécommunication n'est
@@ -1188,7 +1191,7 @@ de télécommunication.
 télécommunication qu’elle soupçonne, sur la base d’une liste de contrôle fournie par
 l’OFCOM, de ne pas être conformes aux dispositions de la présente ordonnance, elle
 en prélève un échantillon qu’elle transmet sans délai à l’OFCOM.
-5 L’ordonnance du 2 mai 1990 sur la protection des ouvrages25 demeure réservée
+5 L’ordonnance du 2 mai 1990 sur la protection des ouvrages26 demeure réservée
 
 pour les installations de télécommunication militaires.
 Art. 37
@@ -1221,8 +1224,8 @@ Essais par un laboratoire
 
 un laboratoire au sens de l’art. 17:
 
-24
 25
+26
 
 18
 
@@ -1330,13 +1333,13 @@ Art. 42
 
 Abrogation d’un autre acte
 
-L’ordonnance du 14 juin 2002 sur les installations de télécommunication26 est
+L’ordonnance du 14 juin 2002 sur les installations de télécommunication27 est
 abrogée.
 Art. 43
 
 Modification d’autres actes
 
-1 et 2 …27
+1 et 2 …28
 
 Art. 44
 
@@ -1353,16 +1356,16 @@ d’évaluation.
 
 radiocommunication qui ne sont pas conformes à la présente ordonnance, mais:
 
-26
 27
 28
+29
 
 20
 
 a.
 
 qui sont conformes à l’ordonnance du 14 juin 2002 sur les installations de
-télécommunication28; ou
+télécommunication29; ou
 
 b.
 
@@ -1385,20 +1388,20 @@ Art. 45
 
 784.101.2
 
-qui étaient conformes et à l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension29 et à l’ordonnance du 18 novembre
-2009 sur la compatibilité électromagnétique30, ou
-qui sont conformes et à l’ordonnance du 25 novembre 2015 sur les matériels électriques à basse tension31 et à l’ordonnance du 25 novembre
-2015 sur la compatibilité électromagnétique32.
+qui étaient conformes et à l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension30 et à l’ordonnance du 18 novembre
+2009 sur la compatibilité électromagnétique31, ou
+qui sont conformes et à l’ordonnance du 25 novembre 2015 sur les matériels électriques à basse tension32 et à l’ordonnance du 25 novembre
+2015 sur la compatibilité électromagnétique33.
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 13 juin 2016, sous réserve de l’al. 2.
 2 L’art. 11 entre en vigueur le 12 juin 2018.
 
-29
-
 30
+
 31
 32
+33
 
 [RO 1997 1016, 2000 734 art. 19 ch. 2 762 ch. I 3, 2007 4477 ch. IV 23, 2009 6243
 annexe 3 ch. II 4, 2010 2583 annexe 4 ch. II 1 2749 ch. I 1, 2013 3509 annexe ch. 2.
@@ -1451,7 +1454,7 @@ Marque de conformité étrangère
 2.1
 
 Est admise la marque de conformité définie à l’annexe II du règlement (CE)
-no 765/200833. L’illustration a un caractère informatif.
+no 765/200834. L’illustration a un caractère informatif.
 
 2.2
 
@@ -1463,7 +1466,7 @@ généraux définis à l’art. 30 du règlement (CE) no 765/2008.
 Les dimensions minimales de la marque de conformité peuvent être réduites
 en raison de la petite taille de l’installation de radiocommunication pour autant que la marque de conformité reste visible et lisible.
 
-33
+34
 
 Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant
 les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, version du
@@ -1843,7 +1846,7 @@ L’organisme d’évaluation de la conformité évalue le système de qualité 
 de déterminer s’il satisfait aux exigences visées au ch. 3.2.
 Il présume la conformité à ces exigences pour les éléments du système de
 qualité qui sont conformes aux spécifications correspondantes de la norme
-applicable désignée par le SECO (annexe 2 OAccD34).
+applicable désignée par le SECO (annexe 2 OAccD35).
 L’équipe d’inspecteurs doit posséder une expérience des systèmes de gestion
 de la qualité, connaître les exigences applicables de la présente ordonnance
 et comporter au moins un membre ayant une expérience d’évaluateur dans le
@@ -1854,7 +1857,7 @@ La décision est notifiée au fabricant ou à son mandataire.
 La notification comprend les conclusions de l’inspection et la décision
 d’évaluation motivée.
 
-34
+35
 
 RS 946.512
 
@@ -2042,9 +2045,9 @@ Installations de télécommunication. O
 2 La déclaration de conformité pour une installation de radiocommunication portant
 
 la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le
-modèle visé à l’annexe VI de la directive 2014/53/UE35.
+modèle visé à l’annexe VI de la directive 2014/53/UE36.
 
-35
+36
 
 Directive 2014/53/UE du Parlement européen et du Conseil du 26 février 2014 relative à
 l’harmonisation des législations des Etats membres concernant la mise à disposition sur le
@@ -2078,9 +2081,9 @@ internet suivante: [adresse exacte]
 2 La déclaration de conformité simplifiée pour une installation de radiocommunica-
 
 tion portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être
-établie selon le modèle visé à l’annexe VII de la directive 2014/53/UE36.
+établie selon le modèle visé à l’annexe VII de la directive 2014/53/UE37.
 
-36
+37
 
 34
 

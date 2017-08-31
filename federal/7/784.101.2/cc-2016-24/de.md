@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Verordnung vom 25. November 2015 über Fernmeldeanlagen (FAV)"
 short: "FAV"
 lang: "de"
-version: "2016-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20160613/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-24-20160613-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-24-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 784.101.2
 
 (FAV)
-vom 25. November 2015 (Stand am 13. Juni 2016)
+vom 25. November 2015 (Stand am 1. September 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21a Absatz 2, 31 Absatz 1, 32, 32a, 33 Absatz 2,
@@ -453,8 +453,7 @@ Technische Unterlagen
 
 1 Die Herstellerin erstellt die technischen Unterlagen vor dem Inverkehrbringen der
 
-Funkanlage und hält sie auf dem aktuellen Stand. Die technischen Unterlagen
-müssen:
+Funkanlage und hält sie auf dem aktuellen Stand. Die technischen Unterlagen müssen:
 a.
 
 eine Bewertung der Konformität der Funkanlage mit den grundlegenden Anforderungen dieser Verordnung ermöglichen;
@@ -501,9 +500,7 @@ d.
 
 eine Aufstellung, welche technischen Normen nach Artikel 31 Absatz 2
 Buchstabe a FMG vollständig oder in Teilen angewendet worden sind, und,
-wenn diese Normen nach Artikel 31 Absatz 2 Buchstabe a FMG nicht
-angewendet wurden, die angenommenen Lösungen, um die grundlegenden
-Anforderungen dieser Verordnung zu erfüllen, einschliesslich einer Aufstellung, welche anderen einschlägigen technischen Spezifikationen angewendet
+wenn diese Normen nach Artikel 31 Absatz 2 Buchstabe a FMG nicht angewendet wurden, die angenommenen Lösungen, um die grundlegenden Anforderungen dieser Verordnung zu erfüllen, einschliesslich einer Aufstellung, welche anderen einschlägigen technischen Spezifikationen angewendet
 wurden; wurden die Normen nach Artikel 31 Absatz 2 Buchstabe a FMG
 nur in Teilen angewendet, so ist in den technischen Unterlagen anzugeben,
 welche Teile angewendet wurden;
@@ -857,8 +854,7 @@ werden;
 j.
 
 Sendeanlagen zum Messen oder Testen, die von im Fernmeldebereich spezialisierten Personen erstellt und betrieben werden, sei es zum Aufdecken und
-Diagnostizieren von Problemen anlässlich der Inbetriebnahme, des Erstellens oder des Betreibens von Fernmeldeanlagen oder sei es zum Erstellen
-ihrer Charakteristika und Überprüfen ihrer Funktionstüchtigkeit;
+Diagnostizieren von Problemen anlässlich der Inbetriebnahme, des Erstellens oder des Betreibens von Fernmeldeanlagen oder sei es zum Erstellen ihrer Charakteristika und Überprüfen ihrer Funktionstüchtigkeit;
 
 k.
 
@@ -928,40 +924,43 @@ das BAKOM die Bewilligung entschädigungslos entziehen.
 
 eine Bewilligung nach Absatz 1 innehaben, und eine Liste der zugelassenen Anlagen
 nach Artikel 26 Absatz 1 zur Verfügung.
-4 Die Funkanlagen nach Artikel 26 Absatz 1 dürfen nur den Polizei- und Strafver-
+4 Die Funkanlagen nach Artikel 26 Absatz 1 dürfen nur den Polizei-, Strafver-
 
-folgungs- oder Strafvollzugsbehörden angeboten oder für diese auf dem Markt
-bereitgestellt werden.
+folgungs- oder Strafvollzugsbehörden oder dem Nachrichtendienst des Bundes
+angeboten oder für diese oder diesen auf dem Markt bereitgestellt werden.14
 Art. 28
 
 Betriebsbeschränkung
 
 Funkanlagen nach Artikel 26 Absatz 1 dürfen nur von den Behörden nach Artikel 27
-Absatz 4 und nach den Bedingungen von Artikel 49–55 FKV14 betrieben werden.
+Absatz 4 und nach den Bedingungen von Artikel 49–55 FKV15 betrieben werden.
 
 2. Abschnitt: Messe und Vorführung
 Art. 29
 1 Wer eine Funkanlage ausstellt, die den Voraussetzungen für ihre Bereitstellung auf
 
 dem Markt nicht entspricht, muss deutlich darauf hinweisen, dass die betreffende
-Anlage die Vorschriften nicht erfüllt und nicht auf dem Markt bereitgestellt oder in
-Betrieb genommen werden darf.
+
+14
+15
 
 14
 
-14
-
+Fassung gemäss Anhang 4 Ziff. II 12 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 SR 784.102.1
 
 Fernmeldeanlagen. V
 
 784.101.2
 
+Anlage die Vorschriften nicht erfüllt und nicht auf dem Markt bereitgestellt oder in
+Betrieb genommen werden darf.
 2 Wer eine Funkanlage, die den Voraussetzungen für ihre Bereitstellung auf dem
 
 Markt nicht entspricht, zu Vorführungszwecken erstellen und betreiben will, muss
-die erforderliche Konzession erlangen (Art. 38 FKV15).
-3 Die Artikel 22 NEV16 und 22 VEMV17 sind vorbehalten.
+die erforderliche Konzession erlangen (Art. 38 FKV16).
+3 Die Artikel 22 NEV17 und 22 VEMV18 sind vorbehalten.
 
 5. Kapitel:
 Bereitstellung auf dem Markt und Vorführung von neuen
@@ -973,7 +972,7 @@ Bereitstellung auf dem Markt
 1 Leitungsgebundene
 
 Fernmeldeanlagen dürfen nur auf dem Markt bereitgestellt
-werden, wenn sie bezüglich Bereitstellung auf dem Markt den anwendbaren Bestimmungen der NEV18 und der VEMV19 entsprechen.
+werden, wenn sie bezüglich Bereitstellung auf dem Markt den anwendbaren Bestimmungen der NEV19 und der VEMV20 entsprechen.
 
 2 Die folgenden leitungsgebundenen Fernmeldeendeinrichtungen sind von Absatz 1
 
@@ -986,7 +985,7 @@ Anlagen, die ausschliesslich zu technischen Versuchszwecken während maximal 18 
 b.
 
 Anlagen, die ausschliesslich von institutionellen Begünstigten, die Vorrechte, Immunitäten und Erleichterungen nach Artikel 2 Absatz 1 Buchstaben a,
-b, d–f, i, k und l des Gaststaatgesetzes vom 22. Juni 200720 geniessen, innerhalb ihrer Gebäude oder Gebäudeteile oder auf unmittelbar daran angrenzendem Gelände in Betrieb genommen und betrieben werden.
+b, d–f, i, k und l des Gaststaatgesetzes vom 22. Juni 200721 geniessen, innerhalb ihrer Gebäude oder Gebäudeteile oder auf unmittelbar daran angrenzendem Gelände in Betrieb genommen und betrieben werden.
 
 Art. 31
 
@@ -997,9 +996,8 @@ Vorführung
 für ihre Bereitstellung auf dem Markt nicht entspricht, zu Vorführungszwecken
 durch Anschluss an ein Netz einer Fernmeldedienstanbieterin in Betrieb nehmen und
 betreiben will, muss die Einwilligung dieser Anbieterin erlangen.
-2 Die Artikel 22 NEV21 und 22 VEMV22 sind vorbehalten.
+2 Die Artikel 22 NEV22 und 22 VEMV23 sind vorbehalten.
 
-15
 16
 17
 18
@@ -1007,6 +1005,7 @@ betreiben will, muss die Einwilligung dieser Anbieterin erlangen.
 20
 21
 22
+23
 
 SR 784.102.1
 SR 734.26
@@ -1034,7 +1033,7 @@ Inbetriebnahme und Betreiben
 men werden, müssen dieser Verordnung entsprechen.
 2 In Betrieb genommene leitungsgebundene Fernmeldeanlagen müssen den anwend-
 
-baren Bestimmungen der VEMV23 bezüglich den Bedingungen der Inbetriebnahme
+baren Bestimmungen der VEMV24 bezüglich den Bedingungen der Inbetriebnahme
 entsprechen.
 3 Fernmeldeanlagen müssen ordnungsgemäss installiert und gewartet sowie bestim-
 
@@ -1075,7 +1074,7 @@ Bereitstellung auf dem Markt von gebrauchten Fernmeldeanlagen
 
 wenn sie die zum Zeitpunkt ihres Inverkehrbringens gültigen Anforderungen erfüllt
 
-23
+24
 
 16
 
@@ -1111,7 +1110,7 @@ Grundsätze
 nommenen, erstellten oder betriebenen Fernmeldeanlagen den Bestimmungen dieser
 Verordnung und seinen eigenen Vorschriften (Art. 33 Abs. 1 FMG) entsprechen.
 Die Kontrolle der Aspekte betreffend den Schutz der Gesundheit und Sicherheit
-(Art. 7 Abs. 1 Bst. a) obliegt der Vollzugsbehörde der NEV24.
+(Art. 7 Abs. 1 Bst. a) obliegt der Vollzugsbehörde der NEV25.
 2 Es führt zu diesem Zweck Stichproben durch. Es führt auch eine Kontrolle durch,
 
 wenn es Grund zur Annahme hat, dass eine Fernmeldeanlage nicht den Bestimmungen dieser Verordnung und den Vorschriften des BAKOM entspricht. Es ist zudem
@@ -1126,10 +1125,10 @@ erteilt.
 denen sie aufgrund einer vom BAKOM erstellten Kontrollliste den Verdacht hat,
 dass sie den Bestimmungen dieser Verordnung nicht entsprechen, erhebt sie ein
 Muster und übermittelt es unverzüglich dem BAKOM.
-5 Die Anlageschutzverordnung vom 2. Mai 199025 bleibt für die militärischen Fernmeldeanlagen vorbehalten.
+5 Die Anlageschutzverordnung vom 2. Mai 199026 bleibt für die militärischen Fernmeldeanlagen vorbehalten.
 
-24
 25
+26
 
 SR 734.26
 SR 510.518.1
@@ -1258,15 +1257,15 @@ Art. 42
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 14. Juni 200226 über Fernmeldeanlagen wird aufgehoben.
+Die Verordnung vom 14. Juni 200227 über Fernmeldeanlagen wird aufgehoben.
 Art. 43
 
 Änderung weiterer Rechtsakte
 
-1 und 2 …27
+1 und 2 …28
 
-26
 27
+28
 
 [AS 2002 2086, 2003 4771, 2005 677, 2007 995 7085 Ziff. II, 2008 1903, 2009 5837
 6243 Anhang 3 Ziff. II 7, 2012 6561, 2014 4169, 2016 119 Art. 30 Abs. 2 Bst. e]
@@ -1292,18 +1291,18 @@ auf dem Markt bereitgestellt werden.
 entsprechen, weiterhin in Verkehr gebracht werden, wenn sie:
 a.
 
-der Verordnung vom 14. Juni 200228 über Fernmeldeanlagen entsprechen;
+der Verordnung vom 14. Juni 200229 über Fernmeldeanlagen entsprechen;
 oder
 
 b.
 
 von einer Konformitätsbewertung gemäss Artikel 16 Buchstabe gbis–hbis der
 Verordnung vom 14. Juni 2002 über Fernmeldeanlagen ausgenommen waren und:
-1. konform zu der Verordnung vom 9. April 199729 über elektrische Niederspannungserzeugnisse und der Verordnung vom 18. November
-200930 über die elektromagnetische Verträglichkeit waren, oder
-2. konform zu der Verordnung vom 25. November 201531 über elektrische
+1. konform zu der Verordnung vom 9. April 199730 über elektrische Niederspannungserzeugnisse und der Verordnung vom 18. November
+200931 über die elektromagnetische Verträglichkeit waren, oder
+2. konform zu der Verordnung vom 25. November 201532 über elektrische
 Niederspannungserzeugnisse und der Verordnung vom 25. November
-201532 über die elektromagnetische Verträglichkeit sind.
+201533 über die elektromagnetische Verträglichkeit sind.
 
 Art. 45
 
@@ -1312,12 +1311,12 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 13. Juni 2016 in Kraft.
 2 Artikel 11 tritt am 12. Juni 2018 in Kraft.
 
-28
 29
-
 30
+
 31
 32
+33
 
 20
 
@@ -1371,7 +1370,7 @@ Ausländisches Konformitätskennzeichen
 
 2.1
 
-Zugelassen ist das Konformitätskennzeichen, das in Anhang II der Verordnung (EG) Nr. 765/200833 festgelegt ist. Die Illustration dient Informationszwecken.
+Zugelassen ist das Konformitätskennzeichen, das in Anhang II der Verordnung (EG) Nr. 765/200834 festgelegt ist. Die Illustration dient Informationszwecken.
 
 2.2
 
@@ -1384,11 +1383,10 @@ werden, respektiert werden.
 Die Mindestgrössen des Konformitätskennzeichens können aufgrund der
 geringen Grösse der Funkanlage reduziert werden, sofern es sichtbar und leserlich bleibt.
 
-33
+34
 
 Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom
-9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im
-Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung
+9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung
 (EWG) Nr. 339/93 des Rates, Fassung gemäss ABl. L 218, vom 13.08.2008, S. 30
 
 21
@@ -1756,7 +1754,7 @@ g. Mittel, mit denen die Erreichung der geforderten Entwurfs- und Produktqualit�
 Die Konformitätsbewertungsstelle bewertet das Qualitätssicherungssystem,
 um festzustellen, ob es die in Ziffer 3.2 genannten Anforderungen erfüllt.
 Bei den Bestandteilen des Qualitätssicherungssystems, die die entsprechenden Spezifikationen der durch das SECO bezeichneten einschlägigen Norm
-(Anhang 2 AkkBV34) erfüllen, geht sie von einer Konformität mit diesen
+(Anhang 2 AkkBV35) erfüllen, geht sie von einer Konformität mit diesen
 Anforderungen aus.
 Zusätzlich zur Erfahrung mit Qualitätsmanagementsystemen verfügt mindestens ein Mitglied des Auditteams über Erfahrung mit der Bewertung auf
 dem entsprechenden Gebiet im Bereich Funkanlagen und der betreffenden
@@ -1769,7 +1767,7 @@ zu erkennen und die erforderlichen Prüfungen durchzuführen, damit die
 Konformität der Funkanlage mit diesen Anforderungen gewährleistet ist.
 Die Herstellerin oder ihre bevollmächtigte Person wird von der Entscheidung in Kenntnis gesetzt.
 
-34
+35
 
 28
 
@@ -1939,8 +1937,8 @@ Unterzeichnet für und im Namen von:
 2 Die Konformitätserklärung für eine Funkanlage, die das ausländische Konformi-
 
 tätskennzeichen gemäss Anhang 1 Ziffer 2 trägt, muss nach der Vorlage gemäss
-Anhang VI der Richtlinie 2014/53/EU35 ausgestellt werden.
-35
+Anhang VI der Richtlinie 2014/53/EU36 ausgestellt werden.
+36
 
 Siehe Fussnote zu Anhang 5 Abs. 2.
 
@@ -1968,12 +1966,11 @@ Der vollständige Text der Konformitätserklärung ist unter der folgenden Inter
 2 Die vereinfachte Konformitätserklärung für eine Funkanlage, die das ausländische
 
 Konformitätskennzeichen gemäss Anhang 1 Ziffer 2 trägt, muss nach der Vorlage
-gemäss Anhang VII der Richtlinie 2014/53/EU36 ausgestellt werden.
+gemäss Anhang VII der Richtlinie 2014/53/EU37 ausgestellt werden.
 
-36
+37
 
 32
 
 Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014
-über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG,
-Fassung gemäss ABl. L 153, vom 22. Mai 2014, S. 62
+über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG, Fassung gemäss ABl. L 153, vom 22. Mai 2014, S. 62
