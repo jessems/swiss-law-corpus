@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/851"
 title: "Ordonnance du 4 décembre 2009 concernant le Service de renseignement de l'armée (OSRA)"
 short: "OSRA"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/851/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-851-20100101-fr-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/851/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-851-20170901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant le Service de renseignement de l’armée
 510.291
 
 (OSRA)
-du 4 décembre 2009 (Etat le 1er janvier 2010)
+du 4 décembre 2009 (Etat le 1er septembre 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 99 de la loi fédérale du 3 février 1995 sur l’armée et l’administration
@@ -82,7 +82,7 @@ RS 510.10
 
 510.291
 
-Organisation et administration
+Organisation et administration militaires
 
 b.
 
@@ -124,10 +124,9 @@ Collaboration avec le Service de renseignement de la Confédération
 
 1 Le SRA collabore étroitement avec le Service de renseignement de la Confédéra-
 
-tion (SRC), notamment dans les domaines thématiques communs mentionnés aux
-art. 1 de la loi fédérale du 3 octobre 2008 sur le renseignement civil2 et 99, al. 1,
-LAAM. Le SRA et le SRC échangent régulièrement des informations et s’assistent
-mutuellement dans l’accomplissement de leurs tâches.
+tion (SRC), notamment dans les domaines thématiques communs au sens de la loi
+fédérale du 25 septembre 2015 sur le renseignement2 et de l’art. 99, al. 1, LAAM.3
+Le SRA et le SRC échangent régulièrement des informations et s’assistent mutuellement dans l’accomplissement de leurs tâches.
 2 Le SRA et le SRC exploitent un centre commun de présentation et d’évaluation de
 
 la situation déterminante en matière de sécurité. Le SRC est chargé de la conduite
@@ -143,28 +142,31 @@ disposition du SRC en temps utile.
 5 Lors de services d’appui en Suisse, le SRA fait partie du renseignement intégré
 
 conduit par le SRC.
-6 En cas de service actif, le Conseil fédéral règle les compétences du SRA.
 2
+3
 
 2
 
 RS 121
+Nouvelle teneur selon le ch. II 10 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
 
-Service de renseignement de l’armée
-
-Art. 6
+Service de renseignement de l’armée. O
 
 510.291
+
+6 En cas de service actif, le Conseil fédéral règle les compétences du SRA.
+
+Art. 6
 
 Collaboration avec les services étrangers
 
 1 L’entretien de contacts réguliers avec les services de renseignement étrangers est
 
 soumis à l’approbation du Conseil fédéral.
-2 Le SRC coordonne tous les contacts avec les services de renseignement étrangers.
+2 Afin de coordonner les contacts avec les services de renseignement étrangers, le
 
-A cet effet, il définit une politique commune vis-à-vis des services partenaires et
-établit la planification des contacts.
+SRA définit avec le SRC une politique commune vis-à-vis des services partenaires
+et établit une planification des contacts.4
 3 Les contacts entre services partenaires sont en principe conduits en commun par le
 
 SRC et le SRA. Le directeur du SRC peut approuver des exceptions, notamment
@@ -172,11 +174,13 @@ pour les contacts entre le SRA et les services de renseignement ainsi que les se
 étrangers, dont l’organisation est exclusivement militaire.
 4 Dans le cadre des engagements de promotion de la paix et des services d’appui à
 
-l’étranger, les organes du renseignement de la troupe coopèrent avec leurs partenaires internationaux sur place sur la base de directives techniques émises par le SRA.
-5 Le SRC assure en principe les liaisons de communication requises avec les servi-
+l’étranger, les organes du renseignement de la troupe coopèrent avec leurs partenaires internationaux sur place sur la base de directives techniques émises par le
+SRA.
+5 Le SRC assure en principe les liaisons de communication requises avec les ser-
 
-ces de renseignement étrangers. Le directeur du SRC peut approuver des exceptions,
-notamment pour le raccordement du SRA à des systèmes d’information et de communication militaires multinationaux ou sur requête présentée par un service partenaire à l’étranger.
+vices de renseignement étrangers. Le directeur du SRC peut approuver des exceptions, notamment pour le raccordement du SRA à des systèmes d’information et de
+communication militaires multinationaux ou sur requête présentée par un service
+partenaire à l’étranger.
 6 Le SRA peut échanger des informations si la loi ou un traité le permet.
 
 Section 4
@@ -185,6 +189,9 @@ Acquisition d’informations
 
 Art. 7
 L’acquisition et l’obtention d’informations importantes pour l’armée s'effectuent:
+
+4
+
 a.
 
 par les organes et avec les moyens du renseignement de l’armée;
@@ -197,9 +204,18 @@ c.
 
 par le recours à des sources accessibles au public.
 
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 16 août 2017 sur la surveillance des
+activités de renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4231).
+
+3
+
+510.291
+
+Organisation et administration militaires
+
 Section 5
-Traitement et communication d’informations et de données
-personnelles
+Traitement et communication d’informations et
+de données personnelles
 Art. 8
 
 Traitement des données sensibles et des profils de la personnalité
@@ -211,12 +227,6 @@ a.
 protéger les militaires, les collaborateurs, les infrastructures et les sources de
 l’armée contre des activités constituant une menace pour la sécurité ou
 contre des activités de services secrets;
-
-3
-
-510.291
-
-Organisation et administration
 
 b.
 
@@ -235,7 +245,7 @@ Exception à la publication des fichiers
 1 Les fichiers constitués dans le cadre d’une acquisition de renseignements confor-
 
 mément à l’art. 99, al. 2, LAAM, ne sont pas inscrits dans le registre des fichiers
-visé à l’art. 11a de la loi fédérale du 19 juin 1992 sur la protection des données3, si
+visé à l’art. 11a de la loi fédérale du 19 juin 1992 sur la protection des données5, si
 l’acquisition de renseignements est mise en péril de ce fait.
 2 Le SRA donne au Préposé fédéral à la protection des données et à la transparence
 
@@ -261,20 +271,26 @@ légale du service destinataire.
 3 Les données personnelles devront être détruites à la fin de l’engagement en service
 d’appui.
 
+5
+
+4
+
+RS 235.1
+
+Service de renseignement de l’armée. O
+
 Section 6
+
+510.291
 
 Protection des sources
 
 Art. 11
-1 Le SRA protège ses sources d’information en matière de renseignement. Il procè-
+1 Le SRA protège ses sources d’information en matière de renseignement. Il pro-
 
-de, au cas par cas, à une pesée entre les intérêts des sources à protéger et ceux du
+cède, au cas par cas, à une pesée entre les intérêts des sources à protéger et ceux du
 service demandeur d’informations.
 2 Sont notamment des sources d’information en matière de renseignement:
-
-3
-
-4
 
 a.
 
@@ -288,12 +304,6 @@ les organes de sûreté suisses et étrangers avec qui le SRA collabore, et
 c.
 
 l’exploration radio.
-
-RS 235.1
-
-Service de renseignement de l’armée
-
-510.291
 
 3 Lors de la pesée des intérêts effectuée au cas par cas conformément à l’al.1, il y a
 
@@ -329,69 +339,21 @@ Art. 12
 Principes
 
 1 Le SRA garantit la légalité de ses actions en les soumettant à un autocontrôle.
-2 La Surveillance des services de renseignement procède au contrôle administratif
+2 L’autorité de surveillance indépendante des activités de renseignement assure le
 
-selon l’art. 32 de l’ordonnance du 4 décembre 2009 concernant le Service de renseignement de la Confédération4.
-Art. 13
+contrôle du SRA en vertu de l’art. 99, al. 5, LAAM.6
+6
 
-Surveillance des services de renseignement
-
-1 La Surveillance des services de renseignement est une instance de contrôle interne
-
-du DDPS.
-2 Elle vérifie la légalité, l’opportunité et l’efficacité des activités du SRA. A cet
-
-effet, elle tient compte des priorités imposées par le besoin en renseignements des
-instances politiques.
-
-4
-
-RS 121.1
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 16 août 2017 sur la surveillance des
+activités de renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4231).
 
 5
 
 510.291
-Art. 14
 
-Organisation et administration
+Organisation et administration militaires
 
-Droit à l’information et droit de consulter les dossiers
-pour la Surveillance des services de renseignement
-
-1 Les
-
-collaborateurs du SRA ont l’obligation de renseigner la Surveillance des
-services de renseignement intégralement et de manière conforme à la vérité ainsi que
-de lui permettre de consulter les dossiers et les systèmes d’information. Ils sont
-déliés dans cette mesure du secret de fonction.
-
-2 Pour exécuter son obligation de contrôle, la Surveillance des services de rensei-
-
-gnement peut exiger des informations et consulter des dossiers d’autres services
-fédéraux, pour autant que ces informations aient un rapport avec la collaboration
-entre ces services et le SRA.
-3 Les collaborateurs de la Confédération ne doivent subir aucun préjudice découlant
-
-de leurs déclarations conformes à la vérité faites à la Surveillance des services de
-renseignement.
-Art. 15
-
-Plan de contrôle et rapport
-
-1 La Surveillance des services de renseignement établit chaque année un plan de
-
-contrôle. Ce plan est soumis à l'approbation du chef du DDPS.
-2 La Surveillance des services de renseignement harmonisera le plan de contrôle
-
-avec la surveillance parlementaire.
-3 Le chef du DDPS peut autoriser à titre exceptionnel des contrôles qui ne figurent
-
-pas sur le plan.
-4 La Surveillance des services de renseignement remet chaque année au chef du
-DDPS un rapport concernant les contrôles effectués.
-5 Le chef du DDPS informe chaque année le Conseil fédéral et la surveillance par-
-
-lementaire.
+Art. 13 à 157
 
 Section 8
 
@@ -401,17 +363,10 @@ Art. 16
 1 Le SRA propose aux Archives fédérales aux fins d’archivage les données devenues
 
 inutiles ou destinées à être détruites.
-2 Il ne propose pas aux fins d’archivage les données et documents classifiés émanant
-
-de relations directes avec des services de sécurité étrangers et ceux issus de l’acquisition opérative. D’entente avec les Archives fédérales, il conserve ces données et
-documents à l’interne et les détruit après 45 ans.
+2 …8
 3 Il détruit les données que les Archives fédérales jugent sans valeur archivistique.
 
 Les autres dispositions légales en matière de destruction de données sont réservées.
-
-6
-
-Service de renseignement de l’armée
 
 Section 9
 
@@ -420,8 +375,6 @@ Dispositions finales
 Art. 17
 
 Exécution
-
-510.291
 
 Le chef de l’armée édicte les directives nécessaires pour la conduite du SRA. Il
 veille notamment à:
@@ -445,9 +398,11 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
 7
-
-510.291
-
 8
 
-Organisation et administration
+6
+
+Abrogés par le ch. 4 de l’annexe à l’O du 16 août 2017 sur la surveillance des activités de
+renseignement, avec effet au 1er sept. 2017 (RO 2017 4231).
+Abrogé par le ch. 4 de l’annexe à l’O du 16 août 2017 sur la surveillance des activités de
+renseignement, avec effet au 1er sept. 2017 (RO 2017 4231).
