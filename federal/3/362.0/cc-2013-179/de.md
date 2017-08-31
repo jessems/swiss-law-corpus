@@ -4,8 +4,8 @@ sr: "362.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/179"
 title: "Verordnung vom 8. März 2013 über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung)"
 lang: "de"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-179-20170301-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-179-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Informationssystems (N-SIS) und das SIRENE-Büro
 362.0
 
 (N-SIS-Verordnung)
-vom 8. März 2013 (Stand am 1. März 2017)
+vom 8. März 2013 (Stand am 1. September 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 355e des Strafgesetzbuches1 und
@@ -354,22 +354,22 @@ Polizeikoordination und Dienstleistungen
 
 2.
 
+g.
+
 für den systematischen Abgleich von Daten des API-Systems mit Daten
 des SIS zur Verbesserung der Grenzkontrollen und zur wirksamen Bekämpfung der rechtswidrigen Einreisen in den Schengen-Raum und der
 rechtswidrigen Durchreisen durch die internationalen Transitzonen der
 Flughäfen;
 
-g.
-
 die schweizerischen Vertretungen im Ausland: zur Prüfung eines Visumsgesuchs;
 
-h.
-
-die für den Vollzug des Bundesgesetzes vom 21. März 199718 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) zuständigen Einheiten
-des Nachrichtendienstes des Bundes: zur Feststellung des Aufenthaltsortes
-von Personen und des Standortes von Fahrzeugen nach Massgabe ihrer Aufgaben im Rahmen des BWIS;
-
-i.19 die kantonalen Migrationsbehörden: für die Prüfung eines Visumsgesuchs,
+h.18 die für den Vollzug des Nachrichtendienstgesetzes vom 25. September
+201519 (NDG) zuständigen Einheiten des Nachrichtendienstes des Bundes:
+zur Feststellung des Aufenthaltsorts von Personen und des Standorts von
+Fahrzeugen sowie zur verdeckten Registrierung oder zur gezielten Kontrolle
+von Personen und Fahrzeugen nach Massgabe ihrer Aufgaben im Rahmen
+des NDG;
+i.20 die kantonalen Migrationsbehörden: für die Prüfung eines Visumsgesuchs,
 die Erteilung eines Aufenthaltstitels sowie zur Überprüfung von Einreiseund Aufenthaltsverweigerungen gegenüber Drittstaatsangehörigen im SIS;
 j.
 
@@ -386,7 +386,7 @@ Organisation
 
 1 Fedpol
 
-führt das schweizerische SIRENE-Büro. Es kann organisatorisch-technische Weisungen erlassen, welche die Aufgaben des SIRENE-Büros konkretisieren.20
+führt das schweizerische SIRENE-Büro. Es kann organisatorisch-technische Weisungen erlassen, welche die Aufgaben des SIRENE-Büros konkretisieren.21
 
 2 Das SIRENE-Büro ist Anlauf- und Verbindungsstelle für:
 
@@ -400,27 +400,29 @@ die SIRENE-Büros und weitere für die SIS-Zusammenarbeit zuständige Behörden 
 
 3 Es stellt einen 24-Stunden-Bereitschaftsdienst sicher.
 
-Art. 9
-
-Aufgaben
-
-Das SIRENE-Büro ist mit folgenden Aufgaben betraut:
-
 18
 19
 20
+21
 
 6
 
-SR 120
+Fassung gemäss Anhang 4 Ziff. II 8 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+SR 121
 Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Sept. 2016
 (AS 2016 2945).
 
 N-SIS-Verordnung
 
+Art. 9
+
 362.0
 
+Aufgaben
+
+Das SIRENE-Büro ist mit folgenden Aufgaben betraut:
 a.
 
 Es ist zuständig für die Konsultationsverfahren der Schweizer Behörden sowie diejenigen der anderen Schengen-Staaten im Rahmen einer Ausschreibung.
@@ -486,6 +488,12 @@ n.
 Es führt das Verfahren für Fälle des Missbrauchs der Identität einer Person
 durch und ergänzt ausgehende Ausschreibungen nach Artikel 42.
 
+7
+
+362.0
+
+Polizeikoordination und Dienstleistungen
+
 5. Kapitel: N-SIS
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 10
@@ -494,13 +502,7 @@ Voraussetzung für die Datenfreigabe
 
 Eine Ausschreibung kann nur freigegeben werden, wenn der Datensatz bereits im
 ZEMIS oder im RIPOL erfasst ist.
-
-7
-
-362.0
 Art. 11
-
-Polizeikoordination und Dienstleistungen
 
 Daten
 
@@ -531,12 +533,15 @@ e.
 
 die zu ergreifende Massnahme;
 
-f.21 Fingerabdrücke und Personenbilder, sofern vorhanden.
+f.22
+
+Fingerabdrücke und Personenbilder, sofern vorhanden.
+
 3 Bei Ausschreibungen von Drittstaatsangehörigen zur Einreise- und Aufenthalts-
 
 verweigerung sind zusätzlich die zugrunde liegende Verfügung oder das zugrunde
 liegende Urteil zu erfassen sowie eine Bezugnahme auf die Entscheidung, die der
-Ausschreibung zugrunde liegt.22
+Ausschreibung zugrunde liegt.23
 Art. 12
 
 Personenausschreibungen über andere Fahndungskanäle
@@ -555,7 +560,19 @@ Person oder einer Person oder Sache zwecks verdeckter Registrierung oder gezielt
 Kontrolle, wenn die Ausschreibung nicht vereinbar ist mit:
 a.
 
+22
+23
+
+8
+
 dem schweizerischen Recht;
+
+Eingefügt durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+
+N-SIS-Verordnung
+
+362.0
 
 b.
 
@@ -571,18 +588,6 @@ zum Zweck der Auslieferung, wenn nach den anwendbaren völkerrechtlichen Verträ
 3 Die Kennzeichnung hat zur Folge, dass die in der Ausschreibung verlangte Mass-
 
 nahme in der Schweiz nicht vollzogen wird.
-21
-22
-
-8
-
-Eingefügt durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-
-N-SIS-Verordnung
-
-362.0
-
 4 Verlangt
 
 der ausschreibende Schengen-Staat in besonders dringenden und
@@ -614,10 +619,10 @@ Austausch von Zusatzinformationen
 
 1 Das SIRENE-Büro tauscht im Einklang mit den Bestimmungen des SIRENE-
 
-Handbuchs23 in den folgenden Fällen mit anderen SIRENE-Büros und den zuständigen Schweizer Behörden Zusatzinformationen aus, die im Zusammenhang mit der
+Handbuchs24 in den folgenden Fällen mit anderen SIRENE-Büros und den zuständigen Schweizer Behörden Zusatzinformationen aus, die im Zusammenhang mit der
 Ausschreibung erforderlich sind:
 
-23
+24
 
 a.
 
@@ -636,6 +641,14 @@ können;
 d.
 
 bei Fragen der Qualität der Daten;
+
+Siehe Fussnote zu Art. 8 Abs. 1.
+
+9
+
+362.0
+
+Polizeikoordination und Dienstleistungen
 
 e.
 
@@ -658,15 +671,8 @@ i.
 im Rahmen von Konsultationsverfahren vor Erteilung eines Aufenthaltstitels
 für zur Einreise- und Aufenthaltsverweigerung ausgeschriebene Drittstaatsangehörige oder zur Prüfung, ob ausreichend Gründe für die Einziehung des
 Aufenthaltstitels vorliegen, wenn Drittstaatsangehörige über einen gültigen
-Siehe Fussnote zu Art. 8 Abs. 1.
-
-9
-
-362.0
-
-Polizeikoordination und Dienstleistungen
-
 Aufenthaltstitel eines EU-Staates verfügen, aber zur Einreise- und Aufenthaltsverweigerung ausgeschrieben sind.
+
 2 Der
 
 Austausch von Zusatzinformationen erfolgt ausschliesslich im Einzelfall.
@@ -679,8 +685,8 @@ Personenausschreibungen
 
 1 Die Behörden erfassen die Personenausschreibung im RIPOL oder im ZEMIS und
 
-übermitteln dem SIRENE-Büro alle relevanten Zusatzinformationen.24
-2 …25
+übermitteln dem SIRENE-Büro alle relevanten Zusatzinformationen.25
+2 …26
 3 In
 
 dringenden Fällen richten sich die Behörden nach Absatz 1 direkt an das
@@ -702,40 +708,32 @@ RIPOL Sachfahndung und ungeklärte Straftaten die Daten frei, und die Ausschreib
 3 Sachausschreibungen werden durch das RIPOL automatisch im SIS ausgeschrie-
 
 ben, wenn sie über eines der folgenden Informationssysteme erfasst wurden:
+a.
 
-24
 25
 26
-27
-28
 
 10
 
-a.
-
 über das automatisierte Fahrzeug- und Fahrzeughalterregister (MOFIS) nach
-Artikel 104a des Strassenverkehrsgesetzes vom 19. Dezember 195826;
+Artikel 104a des Strassenverkehrsgesetzes vom 19. Dezember 195827;
+Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+Aufgehoben durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, mit Wirkung seit 1. März 2017 (AS 2017 563).
+
+N-SIS-Verordnung
+
+362.0
 
 b.
 
 über das Informationssystem Ausweisschriften (ISA) nach Artikel 11 des
-Ausweisgesetzes vom 22. Juni 200127;
+Ausweisgesetzes vom 22. Juni 200128;
 
 c.
 
-über das Informationssystem für Reisepapiere (ISR) nach Artikel 111 AuG28.
-
-Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-Aufgehoben durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, mit Wirkung seit 1. März 2017 (AS 2017 563).
-SR 741.01
-SR 143.1
-SR 142.20
-
-N-SIS-Verordnung
+über das Informationssystem für Reisepapiere (ISR) nach Artikel 111 AuG29.
 
 Art. 18
-
-362.0
 
 Verfahren bei einem Treffer in der Schweiz
 
@@ -765,10 +763,10 @@ mit den zu treffenden Massnahmen.
 Auslieferung ausgeschriebene Person angehalten wird.
 4 Es informiert unverzüglich den Rechtsdienst fedpol, wenn eine Person angehalten
 
-wird, die nach Artikel 67 Absatz 4 oder 68 Absatz 3 AuG29 zur Einreise- und Aufenthaltsverweigerung ausgeschrieben ist.30
+wird, die nach Artikel 67 Absatz 4 oder 68 Absatz 3 AuG30 zur Einreise- und Aufenthaltsverweigerung ausgeschrieben ist.31
 5 Es informiert unverzüglich die zuständige Vollzugsbehörde, wenn eine Person
 
-angehalten wird, die zur Landesverweisung ausgeschrieben ist.31
+angehalten wird, die zur Landesverweisung ausgeschrieben ist.32
 Art. 19
 
 Verfahren bei einem Treffer im Ausland
@@ -786,10 +784,16 @@ in dem der Treffer erfolgt ist.
 einer Ausschreibung zur Einreise- und Aufenthaltsverweigerung kann die
 Kontaktnahme nach Absatz 1 unterbleiben, wenn die in einer Ausschreibung vorgesehene Massnahme ergriffen wurde.
 
+27
+28
 29
 30
 31
+32
 
+SR 741.01
+SR 143.1
+SR 142.20
 SR 142.20
 Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 Eingefügt durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
@@ -804,7 +808,7 @@ Polizeikoordination und Dienstleistungen
 1. Abschnitt:
 Ausschreibungen von Drittstaatsangehörigen
 zur Einreise- und Aufenthaltsverweigerung
-Art. 2032
+Art. 2033
 
 Voraussetzung
 
@@ -817,18 +821,18 @@ Ausschreibungsverfahren
 
 1 Das SEM erfasst die Ausschreibungen von Drittstaatsangehörigen zur Einreise-
 
-und Aufenthaltsverweigerung im ZEMIS.33
+und Aufenthaltsverweigerung im ZEMIS.34
 1bis Die für den Vollzug der Landesverweisung zuständigen Behörden stellen die
 
-Ausschreibung der betroffenen Person im RIPOL sicher.34
+Ausschreibung der betroffenen Person im RIPOL sicher.35
 2 Für die vom Rechtsdienst fedpol nach den Artikeln 67 Absatz 4 und 68 Absatz 3
 
-AuG35 verfügten Einreiseverbote richtet sich das Ausschreibungsverfahren nach
+AuG36 verfügten Einreiseverbote richtet sich das Ausschreibungsverfahren nach
 Artikel 16 Absatz 1.
 3 Das SEM, der Rechtsdienst fedpol und die für den Vollzug der Landesverweisung
 
 zuständigen Behörden stellen sicher, dass das SIRENE-Büro zum Zweck des Austauschs von Zusatzinformationen die erforderlichen Informationen zu ihren Entscheiden unverzüglich, spätestens aber zwölf Stunden nach Eingang der Anfrage,
-erhält.36
+erhält.37
 Art. 22
 
 Massnahmen
@@ -836,18 +840,18 @@ Massnahmen
 1 Im Trefferfall an der Grenze wird die Einreise verweigert, sofern nicht das Verfah-
 
 ren nach Absatz 3 zur Anwendung gelangt.
-2 Im Trefferfall im Inland bestimmen die für den Vollzug des AuG37 oder der Lan-
+2 Im Trefferfall im Inland bestimmen die für den Vollzug des AuG38 oder der Lan-
 
 desverweisung zuständigen Behörden die zu ergreifende Massnahme im Einzelfall
 nach den anwendbaren Rechtsgrundlagen, sofern nicht das Verfahren nach Absatz 3
-zur Anwendung gelangt.38
-32
+zur Anwendung gelangt.39
 33
 34
 35
 36
 37
 38
+39
 
 12
 
@@ -865,12 +869,12 @@ N-SIS-Verordnung
 
 3 Sind Drittstaatsangehörige ausgeschrieben, die in Anwendung des Abkommens
 
-vom 21. Juni 199939 zwischen der Schweizerischen Eidgenossenschaft einerseits
+vom 21. Juni 199940 zwischen der Schweizerischen Eidgenossenschaft einerseits
 und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die
-Freizügigkeit oder des Übereinkommens vom 4. Januar 196040 zur Errichtung der
+Freizügigkeit oder des Übereinkommens vom 4. Januar 196041 zur Errichtung der
 Europäischen Freihandelsassoziation Freizügigkeit geniessen, so konsultiert das
 SIRENE-Büro den ausschreibenden Schengen-Staat, um den schweizerischen Behörden unverzüglich die Gründe, die zu einer Ausschreibung geführt haben, mitzuteilen.
-Art. 22a41
+Art. 22a42
 
 Aufgaben der für den Vollzug der Ausschreibungen zuständigen
 Behörden
@@ -916,9 +920,9 @@ Die Ausschreibung von Personen zur Festnahme zum Zweck der Auslieferung kann
 nur erfolgen:
 a.
 
-39
 40
 41
+42
 
 auf Anordnung des BJ; und
 
@@ -1172,7 +1176,7 @@ Straftaten oder zu erheblichen Gefahren nach Absatz 2 bestehen.
 
 5 Als schwere Straftaten im Sinne der Absätze 2 und 4 gelten die Straftaten nach
 
-Artikel 286 Absatz 2 der Strafprozessordnung42.
+Artikel 286 Absatz 2 der Strafprozessordnung43.
 Art. 34
 
 Massnahmen
@@ -1214,7 +1218,7 @@ strierungen oder gezielte Kontrollen vornehmen kann.
 tionen im Sinne einer verdeckten Registrierung zu übermitteln, sofern die Behörde
 verdeckte Registrierungen vornehmen darf.
 
-42
+43
 
 SR 312.0
 
@@ -1321,7 +1325,7 @@ zur Verhütung einer schweren Straftat.
 
 3 Als schwere Straftaten im Sinne von Absatz 2 Buchstabe c gelten die Straftaten
 
-nach Artikel 286 Absatz 2 der Strafprozessordnung43.
+nach Artikel 286 Absatz 2 der Strafprozessordnung44.
 Art. 39
 
 Qualität der Daten
@@ -1337,7 +1341,7 @@ wurden, so ist dies dem SIRENE-Büro unverzüglich mitzuteilen; die diesbezügli
 oder eine unrechtmässige Bearbeitung erfolgte, so informiert das SIRENE-Büro
 unverzüglich die für die Ausschreibung zuständige Behörde. Diese nimmt die erforderlichen Anpassungen im ZEMIS oder im RIPOL vor. Bei einer eingehenden
 Ausschreibung leitet das SIRENE-Büro dem ausschreibenden Schengen-Staat die
-Information innerhalb von zehn Tagen weiter.44
+Information innerhalb von zehn Tagen weiter.45
 Art. 40
 
 Unterscheidung von Personen mit ähnlichen Merkmalen
@@ -1354,8 +1358,8 @@ Person tatsächlich um die bereits ausgeschriebene handelt, so wendet das SIRENE
 nen handelt, so müssen der neuen Ausschreibung die erforderlichen Informationen
 zur Verhinderung einer falschen Identifizierung hinzugefügt werden.
 
-43
 44
+45
 
 SR 312.0
 Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
@@ -1376,7 +1380,7 @@ Ausschreibung sein.
 2 Wird bei der Ausschreibung einer Person oder Sache festgestellt, dass diese bereits
 
 Gegenstand einer ausgehenden Ausschreibung ist, so ermittelt das SIRENE-Büro
-den Vorrang der Ausschreibungen anhand des SIRENE-Handbuchs45 und nach
+den Vorrang der Ausschreibungen anhand des SIRENE-Handbuchs46 und nach
 Rücksprache mit den ausschreibenden Behörden.
 3 Wird bei der Ausschreibung einer Person festgestellt, dass diese bereits Gegen-
 
@@ -1414,7 +1418,7 @@ wurde.
 
 den Personendaten erfasst und bearbeitet werden:
 
-45
+46
 
 20
 
@@ -1479,7 +1483,7 @@ einem Jahr automatisch gelöscht.
 
 hörden und, für Ausschreibungen von Drittstaatsangehörigen zur Einreise- und
 Aufenthaltsverweigerung, das SEM werden mit einem Vorlauf von vier Monaten
-automatisch auf die im System programmierte Löschung hingewiesen.46
+automatisch auf die im System programmierte Löschung hingewiesen.47
 4 Das SIRENE-Büro prüft in Absprache mit der im RIPOL ausschreibenden Behör-
 
 de die Erforderlichkeit einer Verlängerung, bevor die Ausschreibung automatisch
@@ -1507,7 +1511,7 @@ werden spätestens nach zehn Jahren automatisch gelöscht.
 lich ist. Voraussetzung dafür ist eine individuelle Bewertung; diese ist zu protokollieren.
 5 Im Fall einer Verlängerung gelten die Absätze 1–3 entsprechend.
 
-46
+47
 
 Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 
@@ -1556,7 +1560,7 @@ Datenaustausch mit Europol und Eurojust
 den Artikeln 23, 32 und 34 in das SIS eingegebenen Daten. Die Bearbeitung der
 durch die Abfrage im SIS eingeholten Informationen unterliegt der Zustimmung der
 ausschreibenden Behörde. Die Bearbeitung muss nach Massgabe des Abkommens
-vom 24. September 200447 zwischen der Schweizerischen Eidgenossenschaft und
+vom 24. September 200448 zwischen der Schweizerischen Eidgenossenschaft und
 dem Europäischen Polizeiamt erfolgen. Europol kann die Schweiz um weitere
 Informationen ersuchen, sofern die Ausschreibung von der Schweiz ausgeht.
 2 Die
@@ -1579,7 +1583,7 @@ Archivierung
 
 Löschung bestimmten Daten und die dazugehörigen Unterlagen zur Archivierung
 an:
-47
+48
 
 22
 
@@ -1629,7 +1633,7 @@ Ausschreibungen, deren Erfassungsdauer verlängert worden ist.
 SIRENE-Büro die für die Erstellung der Statistiken benötigten Daten.
 3 Im
 
-Rahmen der Meldepflichten nach den Schengen-Assoziierungsabkommen48
+Rahmen der Meldepflichten nach den Schengen-Assoziierungsabkommen49
 können die Statistiken den Organen der EU bekannt gegeben werden.
 
 2. Abschnitt: Rechte der Betroffenen
@@ -1660,7 +1664,7 @@ seit Eingang ihres Gesuchs zu informieren. Kann die Auskunft nicht innert dieser
 Frist erfolgen, so ist die Person darüber in Kenntnis zu setzen. Die Auskunft hat
 jedoch spätestens 60 Tage nach Stellung des Auskunftsgesuchs zu erfolgen.
 
-48
+49
 
 Diese Abk. sind in Anhang 1 aufgeführt.
 
@@ -1677,12 +1681,12 @@ informieren.
 Art. 51
 
 Recht auf Information bei der Auferlegung einer Einreise- und
-Aufenthaltsverweigerung49
+Aufenthaltsverweigerung50
 
 1 Drittstaatsangehörige,
 
 die Gegenstand einer Ausschreibung zur Einreise- und
-Aufenthaltsverweigerung sind, erhalten von Amtes wegen die in Artikel 8 des Bundesgesetzes vom 19. Juni 199250 über den Datenschutz (DSG) genannten Informationen.
+Aufenthaltsverweigerung sind, erhalten von Amtes wegen die in Artikel 8 des Bundesgesetzes vom 19. Juni 199251 über den Datenschutz (DSG) genannten Informationen.
 2 Die Auskunftserteilung nach Absatz 1 kann unterbleiben, wenn:
 
 a.
@@ -1705,7 +1709,7 @@ Art. 52
 Schadenersatz
 
 Die Haftung für Schäden im Zusammenhang mit dem Betrieb des SIS richtet sich
-nach den Artikeln 19a–19c des Verantwortlichkeitsgesetzes vom 14. März 195851.
+nach den Artikeln 19a–19c des Verantwortlichkeitsgesetzes vom 14. März 195852.
 
 3. Abschnitt:
 Datensicherheit, Datenschutzberatung und Aufsicht über
@@ -1716,21 +1720,21 @@ Datensicherheit
 
 1 Die Datensicherheit richtet sich nach:
 
-49
 50
 51
 52
 53
+54
 
 24
 
 a.
 
-der Verordnung vom 14. Juni 199352 zum Bundesgesetz über den Datenschutz;
+der Verordnung vom 14. Juni 199353 zum Bundesgesetz über den Datenschutz;
 
 b.
 
-der Bundesinformatikverordnung vom 9. Dezember 201153;
+der Bundesinformatikverordnung vom 9. Dezember 201154;
 
 c.
 
@@ -1807,9 +1811,9 @@ Art. 57
 
 Aufhebung bisherigen Rechts
 
-Die N-SIS-Verordnung vom 7. Mai 200854 wird aufgehoben.
+Die N-SIS-Verordnung vom 7. Mai 200855 wird aufgehoben.
 
-54
+55
 
 [AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18]
 
@@ -1846,28 +1850,28 @@ e.
 
 f.
 
-55
 56
 57
 58
 59
 60
+61
 
-Abkommen vom 26. Oktober 200455 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+Abkommen vom 26. Oktober 200456 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
 und Entwicklung des Schengen-Besitzstands (SAA);
-Abkommen vom 26. Oktober 200456 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 200457 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-Vereinbarung vom 22. September 201157 zwischen der Europäischen Union
+Vereinbarung vom 22. September 201158 zwischen der Europäischen Union
 sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich
 Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung
 dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-Übereinkommen vom 17. Dezember 200458 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 200459 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-Abkommen vom 28. April 200559 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+Abkommen vom 28. April 200560 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
 und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-Protokoll vom 28. Februar 200860 zwischen der Europäischen Union, der
+Protokoll vom 28. Februar 200861 zwischen der Europäischen Union, der
 Europäischen Gemeinschaft, der Schweizerischen Eidgenossenschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen
 Gemeinschaft und über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des SchengenBesitzstands.
@@ -1957,7 +1961,7 @@ B
 
 N-SIS-Verordnung
 
-Anhang 361
+Anhang 362
 (Art. 7 Abs. 2 und 11 Abs. 1)
 
 1
@@ -1992,7 +1996,7 @@ BJ II
 SEM I
 SEM II
 
-61
+62
 
 29
 
@@ -2935,7 +2939,7 @@ Kategorie
 Marke
 Modell
 Kaliber
-RFID-set-ID62
+RFID-set-ID63
 RFID-tag-Nummer
 
 2.2.3 Ausweis
@@ -2949,7 +2953,7 @@ Namen
 Vornamen
 Geburtsdatum
 Geschlecht
-62
+63
 
 34
 
