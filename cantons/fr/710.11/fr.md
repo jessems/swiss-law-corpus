@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "fr"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/28104/fr"
+version: "2017-09-01"
+source: "https://www.lexfind.ch/tolv/28109/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 1er décembre 2009
 
 d’exécution de la loi sur l’aménagement du territoire et les
 constructions (ReLATeC)
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 2 décembre 2008 sur l’aménagement du territoire et les
 constructions (LATeC) ;
@@ -31,11 +30,17 @@ Dispositions générales
 CHAPITRE PREMIER
 Coordination des procédures (art. 7 et 35 LATeC)
 Art. 1
+
 Principes
-1 Lorsqu’un projet de planification ou de construction nécessite des
+
+Lorsqu’un projet de planification ou de construction nécessite des
 décisions émanant de plusieurs autorités, l’autorité compétente pour rendre
 la décision principale est chargée de la coordination des procédures.
+
+1
+
 2 L’autorité chargée de la coordination :
+
 a) prend les dispositions nécessaires pour conduire les procédures ;
 b) veille à recueillir toutes les informations nécessaires à l’examen de la
 conformité légale du projet ;
@@ -57,7 +62,6 @@ permis. Les motifs de la décision principale doivent rendre compte des
 éventuels avis divergents des services et organes consultés.
 4 Les autres décisions rendues dans le cours de la procédure sont notifiées
 simultanément à la décision principale.
-
 Art. 2
 Tâches de coordination des services
 1 Le Service des constructions et de l’aménagement (ci-après : le SeCA)
@@ -84,8 +88,6 @@ Art. 3
 
 Mise à l’enquête et en consultation
 
-1
-
 Les autorités de planification veillent à ce que tous les éléments du
 dossier se rapportant à un projet soient mis en même temps à l’enquête
 publique et/ou en consultation.
@@ -94,19 +96,17 @@ mise à l’enquête publique d’un plan, d’un règlement ou d’une demande 
 défrichement, l’octroi d’une dérogation à une mesure de protection de la
 nature et du paysage ou la mise en consultation d’un rapport d’impact sur
 l’environnement, la durée d’enquête publique est de trente jours.
+1
+
 2
 
 Aménagement du territoire et constructions – R
 
-Art. 4
-
 710.11
 
+Art. 4
 Coordination intercommunale (art. 35 al. 3 LATeC)
-
-1
-
-Lorsqu’un projet de planification s’étend sur le territoire de plusieurs
+1 Lorsqu’un projet de planification s’étend sur le territoire de plusieurs
 communes, celles-ci veillent à la concordance matérielle et à une
 notification simultanée des décisions.
 2 Si les communes n’arrivent pas à assurer une concordance matérielle de
@@ -118,8 +118,11 @@ et les décisions communales.
 CHAPITRE 2
 Qualification (art. 8 LATeC)
 Art. 5
+
 Aménagement du territoire
+
 1 Sont qualifiées pour déposer des dossiers de plan directeur régional et de
+
 plan d’aménagement local les personnes inscrites dans le registre des
 aménagistes A ou B du REG (Fondation des registres suisses des
 professionnels de l’ingénierie, de l’architecture et de l’environnement).
@@ -166,7 +169,9 @@ Aménagement cantonal (art. 12ss LATeC)
 SECTION 1
 Plan directeur cantonal (art. 13ss LATeC)
 Art. 8
+
 Etudes de base (art. 16 LATeC)
+
 Les études de base concernent notamment :
 a) l’urbanisation ;
 b) le développement économique ;
@@ -181,13 +186,9 @@ j) la nature et le paysage ;
 k) les dangers naturels ;
 l) l’environnement.
 Art. 9
-
 Elaboration
-
 1 La Direction élabore le plan directeur cantonal à l’attention du Conseil
-
 d’Etat.
-
 4
 
 Aménagement du territoire et constructions – R
@@ -197,12 +198,10 @@ Aménagement du territoire et constructions – R
 2 Elle veille à mettre en place une structure propre à assurer la participation
 
 adéquate de tous les intéressé-e-s à l’élaboration du plan.
+
 Art. 10
-
 Mise en consultation et examen préalable
-
 1 Après avoir pris connaissance du projet de plan directeur cantonal, le
-
 Conseil d’Etat décide de sa mise en consultation publique.
 2 Le projet de plan directeur cantonal est déposé pour consultation publique
 auprès du SeCA, des préfectures et des communes pendant un délai de deux
@@ -232,11 +231,8 @@ transmet, sur la base d’un projet de rapport de consultation, sa prise de
 position à la commune, en lui donnant la possibilité d’être entendue par le
 Conseil d’Etat.
 Art. 13
-
 Fin de la procédure de consultation
-
 1 A la fin de la procédure de consultation, la Direction établit le rapport de
-
 consultation dans lequel elle se détermine également sur les observations et
 les propositions formulées. Ce rapport est versé au dossier à l’intention du
 Conseil d’Etat.
@@ -249,14 +245,11 @@ d’Etat.
 
 Aménagement du territoire et constructions – R
 
-Art. 14
-
 710.11
 
+Art. 14
 Modifications
-
 1 Le plan directeur cantonal fait l’objet des adaptations nécessaires lorsque
-
 de nouvelles circonstances l’exigent.
 2 La procédure prévue pour l’établissement du plan directeur cantonal est
 applicable lors d’une modification majeure du plan.
@@ -268,8 +261,11 @@ adoption.
 SECTION 2
 Plans d’affectation cantonaux (art. 20ss LATeC)
 Art. 15
+
 Procédure (art. 21 LATeC)
+
 1 Le plan d’affectation cantonal est élaboré par le SeCA à l’attention de la
+
 Direction. Le SeCA s’assure la collaboration des services concernés.
 2 Durant l’enquête publique, le dossier est déposé à la Direction, aux
 préfectures et aux communes concernées.
@@ -287,7 +283,9 @@ Direction au minimum tous les quinze ans. Elle établit à cet effet un rapport
 CHAPITRE 4
 Aménagement régional (art. 23ss LATeC)
 Art. 17
+
 Etudes régionales
+
 Les régions peuvent élaborer des études régionales dans des domaines
 spécifiques qui ont des conséquences sur l’aménagement du territoire.
 
@@ -295,15 +293,11 @@ spécifiques qui ont des conséquences sur l’aménagement du territoire.
 
 Aménagement du territoire et constructions – R
 
-Art. 18
-
 710.11
 
+Art. 18
 Programme des études
-
-1 Le programme des études sert à définir
-
-le cadre des travaux du plan
+1 Le programme des études sert à définir le cadre des travaux du plan
 directeur régional. Il analyse l’état actuel du territoire régional, détermine
 les aspects à étudier et décrit les modalités pratiques du déroulement de
 l’étude (étapes, coûts, information et participation de la population).
@@ -330,7 +324,9 @@ Aménagement local (art. 35ss LATeC)
 SECTION 1
 Plan d’aménagement local (art. 38ss LATeC)
 Art. 20
+
 Plan de base cadastrale
+
 Les plans de base cadastrale nécessaires à l’établissement des plans
 d’aménagement local et des plans d’aménagement de détail sont établis et
 mis à jour par des géomètres brevetés.
@@ -347,24 +343,20 @@ population, ont été prises en considération de façon adéquate.
 
 Aménagement du territoire et constructions – R
 
-Art. 22
-
 710.11
 
+Art. 22
 Aperçu de l’état de l’équipement
-
 1 L’aperçu de l’état de l’équipement indique les zones déjà construites et
-
 l’état de l’équipement des zones non construites. Il tient compte du
 programme d’équipement.
 2 Il indique les parties de la zone à bâtir propres à la construction, compte
 tenu de l’aménagement et de l’équipement effectués, et celles qui pourront
 l’être dans les cinq ans et au-delà.
 3 L’aperçu doit être mis à jour au minimum tous les cinq ans.
+
 Art. 23
-
 Réseau des transports (art. 41 al. 2 LATeC)
-
 Le réseau des transports comprend le réseau des transports individuels
 motorisés, celui des transports publics et celui de la mobilité douce (au
 minimum cycles et piétons), y compris les places d’arrêt et de
@@ -410,7 +402,9 @@ Art. 26
 
 Réglementation communale (art. 60 LATeC)
 a) En général
+
 1 Les prescriptions de la réglementation communale fixent notamment :
+
 a) le caractère et les buts de chaque zone ;
 b) les objectifs que doivent atteindre les plans d’aménagement de détail
 rendus obligatoires par le plan d’affectation des zones ;
@@ -425,6 +419,7 @@ h) les prescriptions de caractère architectural ;
 i) le dimensionnement et la gestion du stationnement.
 2 Les exigences découlant de la législation spéciale sont réservées.
 3 La réglementation ne peut pas prévoir une superficie minimale pour les
+
 parcelles.
 Art. 27
 
@@ -465,11 +460,7 @@ procédure de permis, les conflits résultant de l’application de la législat
 spéciale compte tenu des circonstances locales. Les services intéressés sont
 préalablement consultés. L’article 66 al. 2 et 3 LATeC est réservé.
 Art. 29
-
 Contenu et vérification des dossiers
-
-1
-
 La Direction établit des directives qui fixent le contenu minimal des
 dossiers de plans d’aménagement local, de plans d’aménagement de détail
 et de modification de ces plans.
@@ -477,6 +468,8 @@ et de modification de ces plans.
 détail déposé ne répond pas aux exigences fixées dans ces directives, le
 SeCA le renvoie directement à la commune afin qu’elle apporte les
 corrections et les compléments requis.
+1
+
 SECTION 2
 Procédure applicable aux plans et aux règlements (art. 77ss LATeC)
 Art. 30
@@ -508,12 +501,8 @@ celui-ci entend les intervenants.
 sur le résultat de la consultation. Cette détermination est versée au dossier à
 l’intention de la Direction.
 Art. 32
-
 Traitement des oppositions (art. 83 LATeC)
-
-1
-
-Lorsque les conditions de l’article 83 al. 3 LATeC sont remplies, le
+1 Lorsque les conditions de l’article 83 al. 3 LATeC sont remplies, le
 conseil communal fixe aux opposants et opposantes un délai de quinze
 jours pour désigner une ou plusieurs personnes pour les représenter.
 2 Après la clôture de l’enquête publique, les opposants et opposantes sont
@@ -548,14 +537,11 @@ domaines du droit visés depuis vingt ans au moins par ses statuts.
 
 Aménagement du territoire et constructions – R
 
-Art. 34
-
 710.11
 
+Art. 34
 Droit d’être entendu (art. 86 al. 2 LATeC)
-
 1 Dans le cas de l’article 86 al. 2 LATeC, la Direction publie dans la Feuille
-
 officielle et par avis à la commune les mesures qu’elle entend ne pas
 approuver et les nouvelles mesures qu’elle compte prendre dans sa décision
 d’approbation, en impartissant un délai de trente jours à la commune et aux
@@ -619,16 +605,16 @@ terrains situés dans le périmètre provisoire sont convoqués en assemblée
 par le conseil communal par lettre recommandée et avis publié dans la
 Feuille officielle.
 Art. 39
-
 Constitution du syndicat (art. 107 al. 3 LATeC)
-
 1 L’assemblée est présidée par un membre du conseil communal ou par le
-
 préfet s’il s’agit d’un remaniement touchant plusieurs communes.
 2 Le vote par correspondance est admis.
 3 La règle de l’article 107 al. 3, 3e phr., LATeC n’est pas applicable aux
+
 propriétaires qui n’ont pas pu être atteints par la lettre de convocation.
+
 4 La copropriété et la propriété commune sont considérées chacune comme
+
 propriété unique.
 5 Dès que le remaniement est décidé, toutes les mesures de nature à
 modifier la valeur des biens-fonds ou leur destination, ou celles qui peuvent
@@ -643,6 +629,7 @@ les réviseur-e-s des comptes.
 2 L’assemblée générale est composée de tous les propriétaires des fonds à
 remanier ou de leurs représentants ou représentantes.
 3 Elle prend des décisions à la majorité des membres présents.
+
 13
 
 Aménagement du territoire et constructions – R
@@ -661,11 +648,8 @@ frais d’administration et d’exécution.
 6 Le conseil communal est représenté au comité par un ou une délégué-e,
 avec voix consultative.
 Art. 41
-
 b) Commission de classification
-
 1 La commission de classification se compose de trois membres et d’une ou
-
 plusieurs personnes assurant la suppléance, sans relation d’intérêts avec les
 propriétaires.
 2 Cette nomination est soumise à la ratification de la commune et de la
@@ -685,12 +669,8 @@ l’article 109 LATeC et entend les opposants et opposantes avant de statuer.
 6 Si le syndicat réalise les équipements, les statuts peuvent charger la
 commission de la répartition de ces frais entre les intéressé-e-s.
 Art. 42
-
 c) Spécialistes
-
-1
-
-Les spécialistes désignés par l’assemblée générale sont un ou une
+1 Les spécialistes désignés par l’assemblée générale sont un ou une
 géomètre breveté-e et, au besoin, un ou une ingénieur-e et un ou une
 architecte urbaniste.
 2 Les spécialistes ne peuvent faire partie de la commission de classification
@@ -705,6 +685,7 @@ Aménagement du territoire et constructions – R
 3 Les propriétaires et les personnes ayant des relations d’intérêts avec les
 
 propriétaires ne peuvent pas être désignés comme spécialistes.
+
 Art. 43
 
 d) Direction et surveillance de l’entreprise
@@ -714,6 +695,7 @@ d) Direction et surveillance de l’entreprise
 commission de classification, sous réserve des compétences de l’assemblée
 générale et sous la surveillance de la commune.
 2 La Direction exerce la haute surveillance de l’entreprise.
+
 Art. 44
 
 Approbation des statuts (art. 107 al. 4 LATeC)
@@ -744,7 +726,9 @@ Principes de répartition (art. 108 al. 2 LATeC)
 1 Les surfaces qui sont attribuées à plusieurs propriétaires leur sont aussi
 
 comptées proportionnellement.
+
 2 Si certaines parcelles sont trop petites pour une utilisation conforme au
+
 plan, leurs propriétaires sont indemnisés selon les règles de l’expropriation,
 et le terrain est réparti entre les autres propriétaires, à moins qu’une
 répartition en propriété commune, ou copropriété, avec ou sans propriété
@@ -769,17 +753,13 @@ Compensation en espèces, indemnisation
 1 Si le remaniement n’a pas permis la compensation réelle, les attributions
 
 en plus ou en moins sont compensées en espèces.
-
 2 Si la collectivité publique reçoit pour ses constructions et installations
-
 publiques plus de terrain que ce qui pourrait lui être attribué selon son
 apport, elle doit indemniser pour ce supplément selon les règles de
 l’expropriation.
 Art. 48
 
 Frais
-
-1
 
 Les statuts ou le règlement du remaniement peuvent prescrire le
 versement d’acomptes dont le montant est fixé par l’assemblée générale ou,
@@ -789,6 +769,8 @@ fonds situés à l’extérieur du périmètre, qui retirent un avantage du
 remaniement ou de l’équipement réalisé par le syndicat.
 3 Le comité est l’organe compétent pour demander l’inscription d’une
 hypothèque légale au sens de l’article 108 al. 3 LATeC.
+1
+
 Art. 49
 Envoi en possession
 1 Le comité du syndicat peut décider, sur le préavis de la commission de
@@ -799,31 +781,32 @@ Art. 50
 
 Approbation et entrée en vigueur du nouvel état
 (art. 109 al. 3 LATeC)
+
 1 L’approbation est portée à la connaissance des intéressé-e-s par le comité.
 2 Le cadastre transitoire approuvé est déposé au Registre foncier avec la
+
 réquisition d’inscription du nouvel état.
-3 Le conservateur ou la conservatrice du Registre foncier procède au
+Le conservateur ou la conservatrice du Registre foncier procède au
 transfert, sur les nouvelles parcelles, des droits de gage grevant les
 anciennes, conformément à l’article 802 du code civil suisse.
+3
+
 Art. 51
-
 Remaniement imposé (art. 110 LATeC)
-
 1 L’organisation du remaniement imposé est fixée par règlement approuvé
-
 par le Conseil d’Etat.
-
 16
 
 Aménagement du territoire et constructions – R
 
 710.11
 
-2
-
 Le conseil communal nomme la commission de classification et les
 spécialistes prévus aux articles 41 et 42.
+2
+
 3 Ces nominations sont soumises à la ratification de la Direction.
+
 TITRE III
 Constructions
 CHAPITRE 7
@@ -840,6 +823,7 @@ du présent règlement en matière de construction.
 2 Pour le surplus, il est renvoyé aux normes techniques d’organismes
 spécialisés tels que :
 a) la Société suisse des ingénieurs et des architectes (SIA) ;
+
 b) l’Association suisse de normalisation (SNV) ;
 c) l’Association suisse des professionnels de la protection des eaux
 (VSA) ;
@@ -866,7 +850,9 @@ Aménagement du territoire et constructions – R
 SECTION 2
 Ordre des constructions et types d’habitation (art. 124 LATeC)
 Art. 54
+
 Ordre contigu (art. 124 al. 2 LATeC)
+
 L’ordre contigu est illustré par les schémas suivants, sur lesquels sont
 indiquées les diverses prescriptions qui peuvent être fixées dans la
 réglementation relative au plan d’affectation des zones ou à un plan
@@ -891,8 +877,6 @@ Art. 56
 
 b) Habitations individuelles groupées
 
-1
-
 Sont considérées comme habitations individuelles groupées des
 constructions juxtaposées telles que maisons en rangées ou en bande
 continue, ou partiellement superposées telles que maisons en terrasses,
@@ -902,6 +886,8 @@ espace extérieur privatif ; le cas échéant, ces unités peuvent comprendre un
 petit logement complémentaire situé à un autre niveau.
 2 Les habitations individuelles groupées sont soumises aux règles de l’ordre
 non contigu.
+1
+
 Art. 57
 
 c) Habitations collectives
@@ -916,17 +902,22 @@ Art. 58
 
 Modification du terrain
 
-1
-
 D’une façon générale, seules des modifications mineures de la
 topographie du terrain naturel sont admises. Le projet doit être adapté à la
 topographie du terrain. Le terrain aménagé doit être en harmonie avec les
 parcelles voisines.
+1
+
 2 La réglementation communale peut prévoir des prescriptions particulières.
+
 Art. 59
+
 Talus
+
 1 Les talus ne peuvent pas dépasser une ligne correspondant à un rapport de
+
 2 : 3 (2 = hauteur, 3 = longueur) et tirée depuis la bordure de la propriété à
+
 19
 
 Aménagement du territoire et constructions – R
@@ -945,19 +936,25 @@ du talus.
 
 Aménagement du territoire et constructions – R
 
+Art. 60
+
 710.11
 
-Art. 60
 Murs
+
 1 La hauteur des murs de soutènement ou de clôture ne peut pas dépasser
+
 1,20 m dans l’alignement des bornes. Si un mur dépasse cette valeur, il doit
 être reculé d’autant. La hauteur du mur se calcule à partir du niveau du
 terrain naturel en limite de propriété.
 2 Les dispositions de la loi sur les routes relatives aux fonds voisins sont
 réservées.
 Art. 61
+
 Accès des véhicules
+
 1 L’accès aux routes publiques ou privées ne doit pas constituer une gêne
+
 ou un danger pour la circulation. Les rampes d’accès doivent être
 conformes aux normes SNV et VSS.
 2 L’accès aux bâtiments pour les services de secours, notamment les
@@ -971,15 +968,11 @@ ouverte au public pour que le véhicule puisse stationner en dehors de celleci l
 
 Aménagement du territoire et constructions – R
 
-Art. 62
-
 710.11
 
+Art. 62
 Stationnement des véhicules
-
-1
-
-Toute construction doit disposer de places de stationnement dont le
+1 Toute construction doit disposer de places de stationnement dont le
 nombre et l’attribution aux usagers et usagères sont fixés par la
 réglementation communale conformément à l’article 27.
 2 Les places de stationnement liées à des projets soumis à l’article 63 al. 2
@@ -1003,6 +996,7 @@ de détail.
 ensoleillement suffisant.
 3 Le conseil communal peut exiger la création de places de jeux ou de
 détente communes dans les quartiers d’habitations individuelles.
+
 Art. 64
 Matériaux et teintes
 Les matériaux ainsi que les teintes des façades et des toitures doivent être
@@ -1029,7 +1023,9 @@ Aménagement du territoire et constructions – R
 SECTION 4
 Conception énergétique, sécurité et salubrité (art. 126 et 128 LATeC)
 Art. 66
+
 Conception énergétique
+
 La conception énergétique d’un bâtiment doit être conforme aux
 dispositions figurant dans le règlement sur l’énergie.
 Art. 67
@@ -1039,23 +1035,25 @@ Escaliers, garde-corps
 1 Les escaliers doivent être conçus conformément aux normes techniques
 
 applicables.
+
 2 Des ouvertures donnant sur le vide telles que portes-fenêtres, balcons,
+
 escaliers, terrasses doivent être pourvues d’un garde-corps, conformément
 aux normes techniques applicables.
 Art. 68
-
 Locaux habitables
-
 1 Est considéré comme habitable tout local pouvant être utilisé durablement
-
 pour l’habitation ou le travail.
 2 Tout local habitable doit présenter des conditions de salubrité suffisantes.
+
 3 Des locaux ne peuvent être utilisés pour l’habitation qu’aux conditions
+
 suivantes :
 a) les locaux doivent être éclairés naturellement et bénéficier d’une
 orientation convenant à leur affectation ; la hauteur des allèges de
 fenêtres ne doit pas dépasser 1,20 m et la vue doit être dégagée
 horizontalement sur une distance de 4 mètres au minimum ;
+
 b) les conditions des articles 69 et suivants sont applicables.
 4 Les locaux destinés au travail sont soumis aux prescriptions de la
 législation spéciale en matière de protection des travailleurs et travailleuses.
@@ -1079,6 +1077,7 @@ Aménagement du territoire et constructions – R
 5 Il peut être fait exception aux règles fixées par les alinéas 2 à 4 dans les
 
 cas suivants :
+
 a) habitations individuelles ;
 b) transformations de bâtiments lorsque les contraintes de l’état existant le
 justifient ;
@@ -1086,8 +1085,6 @@ c) certains types d’habitations temporaires.
 Art. 70
 
 Vides d’étage
-
-1
 
 Les vides d’étage, au sens du chiffre 5.4 de l’annexe de l’accord
 intercantonal harmonisant la terminologie dans le domaine des
@@ -1099,11 +1096,11 @@ aux prescriptions des alinéas 1 et 2 peuvent être admises, à condition que
 l’éclairage et l’aération soient suffisants. Il en est de même pour les
 transformations de bâtiments lorsque les contraintes de l’état existant le
 justifient et pour certains types d’habitations temporaires.
+1
+
 Art. 71
 
 Ensoleillement, éclairage et aération
-
-1
 
 Dans les habitations, les pièces de séjour et les chambres doivent
 bénéficier d’un ensoleillement suffisant.
@@ -1114,8 +1111,12 @@ minimum de 1 m2.
 des exceptions aux alinéas 1 et 2 peuvent être admises.
 4 Tout local doit être aéré soit naturellement par une ou plusieurs portes ou
 fenêtres, soit par un système de ventilation mécanique.
+1
+
 Art. 72
+
 Cuisines et locaux sanitaires
+
 1 Tout logement doit être pourvu d’une cuisine et de locaux sanitaires.
 2 Pour les habitations collectives définies à l’article 57, les cuisines et les
 locaux sanitaires doivent être dimensionnés et équipés conformément aux
@@ -1127,12 +1128,10 @@ l’aménagement de la cuisine et l’équipement sanitaire.
 
 Aménagement du territoire et constructions – R
 
-Art. 73
-
 710.11
 
+Art. 73
 Locaux communs
-
 Les immeubles d’habitation collective définis à l’article 57 doivent être
 pourvus de locaux communs tels que buanderies, séchoirs, caves, locaux de
 rangement (pour vélos, poussettes...), en relation avec l’importance de ces
@@ -1147,7 +1146,9 @@ SECTION 6
 Eléments de bâtiment, niveaux, mesures d’utilisation du sol et distances
 (art. 119 al. 2, 130 et 132ss LATeC)
 Art. 75
+
 Construction partiellement souterraine (ch. 2.5 annexe AIHC)
+
 Est considérée comme partiellement souterraine la construction qui ne
 dépasse pas la hauteur de 1 mètre au-dessus du terrain de référence ou du
 terrain excavé.
@@ -1172,12 +1173,10 @@ combles ne dépasse pas 1,50 m.
 
 Aménagement du territoire et constructions – R
 
-Art. 79
-
 710.11
 
+Art. 79
 Attique (ch. 6.4 annexe AIHC)
-
 Est considéré comme un attique le niveau dont une façade au moins est en
 retrait d’une distance de 2,50 m par rapport au niveau inférieur.
 Art. 80
@@ -1335,7 +1334,7 @@ routes et les ponts qui ne sont pas régis par la loi sur les routes ;
 g) l’exploitation de gravières, de décharges et de carrières ainsi que toutes
 les installations liées à ces exploitations ;
 bis
-g ) l’extraction de matériaux du domaine public des eaux soumise à notice
+g ) l’extraction de materiaux du domaine public des eaux soumise à notice
 d’impact (art. 58 RCEaux) ;
 h) les aménagements et installations destinés aux sports ou aux loisirs tels
 que places de sport, patinoires, ports, piscines publiques et plages,
@@ -1352,8 +1351,11 @@ l) les stations émettrices soumises à l’ORNI ;
 m) les serres et les tunnels d’exploitation agricole, maraîchère ou horticole
 à caractère permanent.
 Art. 85
+
 b) Selon la procédure simplifiée
+
 1 Sont soumis à l’obligation d’un permis de construire selon la procédure
+
 simplifiée :
 a) les murs de soutènement d’une hauteur maximale de 1,20 m par rapport
 au terrain naturel et les murs de clôture ;
@@ -1362,14 +1364,20 @@ toitures qui modifient sensiblement l’aspect de l’ouvrage ;
 c) les changements d’affectation de locaux et les modifications
 d’installations qui ne nécessitent pas de travaux ni ne sont susceptibles
 de porter atteinte à l’environnement ou aux eaux ;
-d) les changements de système de chauffage, y compris les travaux
-nécessaires à l’aménagement de la nouvelle installation ;
+bis
+c )les changements d’affectation en résidences secondaires de logements
+utilisés comme résidences principales ainsi que les modifications
 30
 
 Aménagement du territoire et constructions – R
 
 710.11
 
+prévues par la législation fédérale sur les résidences secondaires (art. 13
+LRS), dans la mesure où cela ne nécessite pas de travaux ni n’est
+susceptible de porter atteinte à l’environnement ou aux eaux ;
+d) les changements de système de chauffage, y compris les travaux
+nécessaires à l’aménagement de la nouvelle installation ;
 e) les installations sanitaires ;
 f) les installations solaires, dans la mesure où elles ne sont pas dispensées
 de permis en vertu du droit fédéral ; sont notamment soumises à
@@ -1391,9 +1399,7 @@ privées.
 2 En cas de doute, le conseil communal prend préalablement l’avis du
 préfet.
 Art. 86
-
 c) Législation spéciale
-
 Sont réservées les dispositions spéciales prévues par la législation fédérale
 et celles qui concernent notamment :
 a) les réclames (loi du 6 novembre 1986 sur les réclames) ;
@@ -1404,19 +1410,20 @@ carburants liquides ou gazeux non soumis à concession fédérale (arrêté
 du 5 juin 1979) ;
 d) les téléphériques servant au transport de personnes sans concession
 fédérale et les téléskis (arrêté du 9 décembre 1980) ;
+
+31
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 e) les ascenseurs, les monte-charge et les escaliers mécaniques (règlement
 du 28 décembre 1965 sur la police du feu et la protection contre les
 éléments naturels) ;
 f) les travaux d’améliorations foncières (loi du 2 mars 1999 sur les forêts
 et la protection contre les catastrophes naturelles et son règlement
 d’exécution ; loi du 30 mai 1990 sur les améliorations foncières).
-31
-
-Aménagement du territoire et constructions – R
-
 Art. 87
-
-710.11
 
 Dispense de permis (art. 135 al. 3 LATeC)
 
@@ -1444,18 +1451,11 @@ bâtiment protégé.
 doivent être annoncées à la commune trente jours avant le début des
 travaux. Les plans et documents qui doivent être joints à l’annonce sont
 définis dans les directives édictées par la Direction (art. 89 al. 2).
-SECTION 2
-Procédure de permis de construire (art. 137, 140, 144 et 147 à 149 LATeC)
-Art. 88
-Demande préalable (art. 137 LATeC)
-1 La demande préalable est déposée auprès de la commune au moyen de
-l’application pour la gestion de la procédure de permis de construire. Le
-conseil communal préavise la demande et transmet le dossier au SeCA.
-2 Toutes les pièces du dossier doivent être numérisées et remises au moyen
-de l’application pour la gestion de la procédure de permis de construire.
-3 La demande doit également être déposée sous forme papier. Des
-directives édictées par la Direction précisent le nombre de dossiers sur
-papier.
+4 Les changements d’utilisation au sens de la législation fédérale sur les
+résidences secondaires (art. 7 ORSec) doivent être annoncés au préfet, par
+écrit, dans un délai de trente jours dès l’emménagement. Le préfet avise
+d’office le Registre foncier des changements d’utilisation afin que celui-ci
+procède à l’adaptation nécessaire des mentions.
 
 32
 
@@ -1463,9 +1463,22 @@ Aménagement du territoire et constructions – R
 
 710.11
 
-4
+SECTION 2
+Procédure de permis de construire (art. 137, 140, 144 et 147 à 149 LATeC)
+Art. 88
 
-Le SeCA requiert les préavis des services et organes intéressés. Il
+Demande préalable (art. 137 LATeC)
+
+1 La demande préalable est déposée auprès de la commune au moyen de
+
+l’application pour la gestion de la procédure de permis de construire. Le
+conseil communal préavise la demande et transmet le dossier au SeCA.
+2 Toutes les pièces du dossier doivent être numérisées et remises au moyen
+de l’application pour la gestion de la procédure de permis de construire.
+3 La demande doit également être déposée sous forme papier. Des
+directives édictées par la Direction précisent le nombre de dossiers sur
+papier.
+4 Le SeCA requiert les préavis des services et organes intéressés. Il
 communique ces préavis, ainsi que le sien, au requérant ou à la requérante,
 à la commune et au préfet.
 5 La demande préalable est obligatoire pour les cas mentionnés à l’article
@@ -1479,6 +1492,7 @@ l’application pour la gestion de la procédure de permis de construire.
 de l’application pour la gestion de la procédure de permis de construire.
 3 La demande doit également être déposée sous forme papier.
 4 La demande doit contenir toutes les indications et tous les documents
+
 nécessaires à son examen, conformément aux directives édictées par la
 Direction. Ces directives précisent également le nombre et le contenu des
 dossiers sur papier.
@@ -1489,16 +1503,22 @@ Saisie des documents
 1 En principe, la demande, les plans et les annexes sont numérisés par le
 
 requérant ou la requérante, ou par la personne mandatée à cet effet.
+
 2 La commune, ou subsidiairement le SeCA, effectue la saisie complète ou
+
 partielle de la demande, des plans et des annexes si le requérant ou la
 requérante, ou la personne mandatée, ne dispose pas des moyens ou des
 connaissances techniques nécessaires.
+
+33
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Art. 90
-
 Examen de la demande de permis
-
 1 La commune procède à l’examen de la conformité formelle et matérielle
-
 de la demande ; au besoin, elle requiert les compléments nécessaires.
 2 Si elle constate des vices d’ordre formel, elle renvoie la demande au
 requérant ou à la requérante pour correction. Elle n’entre pas en matière
@@ -1510,20 +1530,11 @@ biais d’une dérogation qui n’a pas été requise, la commune en avise par
 écrit le requérant ou la requérante ou son ou sa mandataire. La procédure
 est poursuivie lorsque, dans les trente jours dès notification de l’avis, le
 requérant ou la requérante ou son ou sa mandataire informe l’autorité
-
-33
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 communale du maintien de sa demande. Sinon, la demande est considérée
 comme retirée.
 Art. 91
 
 Pose des gabarits
-
-1
 
 La pose des gabarits indiquant les profils de la construction est
 obligatoire. Elle doit se faire au plus tard le jour de la publication dans la
@@ -1534,12 +1545,11 @@ construire, à moins que l’autorité compétente ne l’autorise.
 dispenser le requérant ou la requérante de l’obligation de poser les gabarits.
 4 La commune peut exiger la pose de gabarits pour la mise à l’enquête d’un
 plan d’aménagement de détail.
+1
+
 Art. 92
-
 Publication
-
 1 Dès l'acceptation du dossier complet, la commune fait diligence pour faire
-
 procéder à la publication dans la Feuille officielle. Elle peut en outre
 publier l’avis par tout autre moyen de communication dont elle dispose.
 2 L’avis de mise à l’enquête ou, en cas de procédure simplifiée, la lettre
@@ -1551,12 +1561,15 @@ ainsi que l’objet et la nature des travaux.
 3 L’éventuelle demande de dérogation et l’éventuel rapport d’impact sur
 l’environnement doivent être mentionnés dans l’avis de mise à l’enquête
 ou, en cas de procédure simplifiée, dans la lettre recommandée.
+34
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Art. 93
-
 Opposition (art. 140 al. 3 LATeC)
-
 1 Si une opposition est déposée, la commune en informe le requérant ou la
-
 requérante en lui transmettant une copie de l’opposition.
 2 En cas d’opposition, la commune ou le préfet peut inviter les parties à une
 séance de conciliation.
@@ -1567,15 +1580,7 @@ a) dans la procédure ordinaire
 1 La commune préavise les demandes de permis et se détermine sur les
 éventuelles oppositions. Sauf circonstances particulières, elle transmet le
 dossier au SeCA dans un délai de vingt jours dès la clôture de l’enquête.
-
-34
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 2 Le SeCA consulte les services et organes intéressés qui formulent leur
-
 préavis dans un délai de trente jours dès réception du dossier. Si la
 complexité particulière ou la non-conformité du projet le justifie, une
 prolongation de quinze jours peut être accordée sur requête.
@@ -1585,9 +1590,9 @@ censé avoir renoncé à émettre un préavis.
 obtenues. Il transmet le dossier, avec son préavis de synthèse, au préfet
 pour décision.
 5 Pour le surplus, l’article 90 al. 1 et 2 est applicable par analogie.
+
 Art. 95
 b) dans la procédure simplifiée
-1
 Pour les objets relevant de la procédure simplifiée, le conseil communal
 recueille dans les plus brefs délais les préavis des services et organes
 nécessaires, notamment pour les objets ou sites protégés ou recensés, pour
@@ -1598,6 +1603,8 @@ rives ou faisant l’objet d’une mesure de protection. Il s’assure que les
 2 Les règles spéciales relatives aux boisements hors forêt sont réservées
 (art. 18 al. 1 let. b du règlement du 27 mai 2014 sur la protection de la
 nature et du paysage).
+1
+
 Art. 96
 
 Décisions
@@ -1607,35 +1614,33 @@ Décisions
 la demande, en réservant au ou à la juge les cas d’indemnisation de tiers et
 les contestations qui relèvent du droit civil. Elle statue dans une décision
 séparée sur les oppositions non liquidées.
-2 Dans la procédure ordinaire, la décision sur la demande de permis doit
-être rendue, en règle générale, dans un délai de soixante jours dès réception
-du dossier au SeCA, pour autant que :
-a) le projet n’a pas fait l’objet d’opposition et correspond en tous points
-aux lois et règlements ;
-b) le dossier est complet et ne présente pas une complexité particulière.
-3 La suspension d’une demande de permis est réservée.
-Art. 97
-Modification du projet
-1 Lorsqu’un projet est modifié pendant la procédure ou après la décision de
-l’autorité compétente, il est procédé à une nouvelle enquête selon les
-formes prévues à l’article 140 LATeC et à l’article 92.
+
 35
 
 Aménagement du territoire et constructions – R
 
 710.11
 
-2
+2 Dans la procédure ordinaire, la décision sur la demande de permis doit
 
-Lorsqu’il s’agit de modifications secondaires apportées durant la
+être rendue, en règle générale, dans un délai de soixante jours dès réception
+du dossier au SeCA, pour autant que :
+a) le projet n’a pas fait l’objet d’opposition et correspond en tous points
+aux lois et règlements ;
+b) le dossier est complet et ne présente pas une complexité particulière.
+
+3 La suspension d’une demande de permis est réservée.
+
+Art. 97
+Modification du projet
+1 Lorsqu’un projet est modifié pendant la procédure ou après la décision de
+l’autorité compétente, il est procédé à une nouvelle enquête selon les
+formes prévues à l’article 140 LATeC et à l’article 92.
+2 Lorsqu’il s’agit de modifications secondaires apportées durant la
 procédure, celle-ci peut suivre son cours sans nouvelle mise à l’enquête,
 dans la mesure où ces modifications ne touchent pas le droit des tiers.
 Art. 98
-
 Communication
-
-1
-
 Le permis avec le dossier est communiqué au requérant ou à la
 requérante, à l’auteur-e des plans et, dans la procédure ordinaire, à la
 commune.
@@ -1645,11 +1650,11 @@ sis hors de la zone à bâtir, au SeCA.
 3 D’ordinaire, l’autorité adresse ses communications par transmission
 électronique. Les règles concernant la notification des décisions sont
 réservées.
+1
+
 Art. 99
 
 Début anticipé des travaux (art. 144 LATeC)
-
-1
 
 Sur demande motivée du requérant ou de la requérante, l’autorité
 compétente au sens de l’article 139 LATeC peut exceptionnellement
@@ -1657,12 +1662,21 @@ autoriser le début anticipé des travaux, aux conditions suivantes :
 a) le requérant ou la requérante démontre qu’il ou elle subirait un
 préjudice excessif si les travaux ne pouvaient débuter de façon
 anticipée ;
+
+1
+
 b) l’enquête publique ou restreinte est terminée ;
 c) aucune opposition n’a été déposée en relation avec les travaux faisant
 l’objet de la demande ;
 d) dans le cadre de la procédure ordinaire, le dossier a été transmis au
 SeCA qui est préalablement entendu, de même que la commune.
-2 Au besoin, l’autorité compétente consulte directement les services
+36
+
+Aménagement du territoire et constructions – R
+
+710.11
+
+Au besoin, l’autorité compétente consulte directement les services
 intéressés.
 3 Dans le cas où le projet est soumis à des décisions qui doivent être
 rendues préalablement par d’autres autorités, l’autorité compétente au sens
@@ -1670,6 +1684,8 @@ de l’article 139 LATeC doit obtenir l’accord de celles-ci.
 4 L’autorisation de début anticipé des travaux est délivrée aux risques et
 périls du requérant ou de la requérante, sans préjuger l’issue de la demande
 de permis. Les droits des tiers sont réservés.
+2
+
 Art. 100
 
 Notion de début des travaux (art. 145 LATeC)
@@ -1677,13 +1693,6 @@ Notion de début des travaux (art. 145 LATeC)
 1 Les travaux sont réputés avoir débuté lorsqu'il y a commencement concret
 
 et sérieux de travaux d’une certaine ampleur démontrant que le ou la
-
-36
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 propriétaire a engagé des frais importants pour leur début et leur poursuite,
 tels que notamment d’importants travaux de terrassement, d’exécution de
 fondations, de démolition d’un bâtiment en vue d’une nouvelle
@@ -1711,6 +1720,13 @@ requérant ou la requérante qui a déjà déposé ses plans à l’enquête doi
 modifier en conséquence. Une nouvelle mise à l’enquête n’est pas
 nécessaire si la modification ne consiste qu’à éliminer le point qui faisait
 l’objet de la demande de dérogation.
+
+37
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Art. 103 c) Indemnisation
 1 La demande d’indemnité doit être formulée par écrit et contenir des
 conclusions. Elle doit être déposée ou adressée au secrétariat communal
@@ -1721,15 +1737,7 @@ de permis de construire.
 compétente impartit simultanément aux voisins et voisines qui demandent
 une indemnité un délai de trente jours pour ouvrir action en indemnisation
 devant le ou la juge de l’expropriation.
-
-37
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 4 Le droit à l’indemnisation s’éteint si la demande d’indemnité n’a pas été
-
 déposée dans le délai fixé à l’article 101 al. 1 ou si l’action en
 indemnisation n’a pas été ouverte dans le délai fixé à l’alinéa 3.
 Art. 104
@@ -1738,6 +1746,7 @@ d) Renonciation
 
 1 Le ou la propriétaire peut renoncer en tout temps à la dérogation accordée.
 2 Si l’action en indemnisation a déjà été ouverte, elle devient caduque, et
+
 les frais sont mis à la charge du renonçant ou de la renonçante.
 3 Si l’action en indemnisation a fait l’objet d’un jugement, l’indemnité n’est
 due que si la construction qui l’a justifiée est réalisée. Dans le cas contraire,
@@ -1746,7 +1755,6 @@ demander au ou à la juge de statuer à nouveau sur les frais en la forme
 sommaire.
 4 Si un recours contre la décision octroyant le permis de construire est
 admis, les alinéas 2 et 3 sont applicables par analogie.
-
 CHAPITRE 9
 Exploitation des matériaux (art. 154ss LATeC)
 Art. 105
@@ -1765,8 +1773,16 @@ remblayage, la Direction délivre l’autorisation d’exploitation portant sur
 une ou plusieurs étapes, pour une durée de cinq ans.
 2 Le contenu du dossier pour le renouvellement de l’autorisation
 d’exploitation est fixé dans des directives établies par la Direction.
+38
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 3 La Direction consulte au besoin les services intéressés et la commune
+
 avant de statuer sur la demande de renouvellement.
+
 Art. 107
 
 Conditions pour le transfert du permis et de l’autorisation
@@ -1777,15 +1793,7 @@ demande de renouvellement de l’autorisation d’exploitation.
 2 Les Directions compétentes en vertu de l’article 158 al. 1 et 2 LATeC
 exigent du nouvel exploitant ou de la nouvelle exploitante les garanties
 financières suffisantes.
-38
-
-Aménagement du territoire et constructions – R
-
-710.11
-
-3
-
-En coordination avec le préfet, la Direction consulte les services
+3 En coordination avec le préfet, la Direction consulte les services
 intéressés et la commune.
 Art. 108
 
@@ -1811,10 +1819,21 @@ provenance.
 2 Ce règlement est joint au dossier de la demande de permis.
 3 En cas de modification du règlement, celui-ci doit être transmis à la
 Direction pour validation.
+
+39
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 CHAPITRE 10
 Police des constructions (art. 165 et 166 LATeC)
-Art. 110 Exécution des travaux
+Art. 110
+
+Exécution des travaux
+
 1 Les travaux ne peuvent débuter avant que le permis qui les autorise n’ait
+
 été obtenu. Les articles 144 et 150 al. 3 LATeC sont réservés.
 2 Le maître d’ouvrage ou le ou la responsable de la conduite des travaux est
 tenu-e d’aviser par écrit le conseil communal ou son service technique
@@ -1822,14 +1841,9 @@ compétent de l’état de l’avancement des travaux pour leur permettre
 d’effectuer les contrôles suivants :
 a) le banquetage (implantation et niveaux) ;
 b) la pose des canalisations extérieures ;
-39
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 c) le gros œuvre ;
 d) la fin des travaux ;
+
 e) les aménagements extérieurs.
 3 Les contrôles effectués par les autorités ne libèrent d’aucune manière le
 maître de l’ouvrage ou ses mandataires de leur responsabilité.
@@ -1852,7 +1866,14 @@ Rétablissement des bornes et des points fixes
 remise du certificat de conformité, la commune doit exiger du ou de la
 propriétaire une déclaration attestant que le ou la géomètre chargé-e du
 contrôle du banquetage effectuera ces travaux.
+
 2 A l’achèvement des travaux, le ou la géomètre en informe la commune.
+
+40
+
+Aménagement du territoire et constructions – R
+
+710.11
 
 Art. 112 Communication du certificat de conformité (art. 166 LATeC)
 1 Le certificat de conformité doit être remis à la commune, au SeCA, à la
@@ -1867,18 +1888,9 @@ Les personnes qui ne sont pas encore inscrites dans un registre A ou B du
 REG et qui sont habilitées à déposer des dossiers d’aménagement ou des
 demandes de permis en vertu de la loi du 9 mai 1983 sur l’aménagement du
 territoire et les constructions disposent d’un délai de deux ans pour
-40
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 s’inscrire au REG afin que leur qualification puisse être reconnue
 conformément aux articles 5 et 6.
-Art. 114
-
-Modifications du droit en vigueur
-
+Art. 114 Modifications du droit en vigueur
 Les règlements, arrêtés et ordonnances suivants sont modifiés selon les
 dispositions figurant dans l’annexe, qui fait partie intégrante du présent
 règlement :
@@ -1898,12 +1910,15 @@ protection contre les accidents majeurs (RSF 810.14) ;
 l’environnement et les procédures décisives (OEIEP) (RSF 810.15) ;
 8. règlement du 20 janvier 1998 sur la gestion des déchets (RGD) (RSF
 810.21) ;
+41
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 9. règlement du 11 décembre 2001 sur les forêts et la protection contre les
 catastrophes naturelles (RFCN) (RSF 921.11).
-Art. 115
-
-Abrogation
-
+Art. 115 Abrogation
 Le règlement du 18 décembre 1984 d’exécution de la loi du 9 mai 1983 sur
 l’aménagement du territoire et les constructions (RSF 710.11) est abrogé.
 Art. 116
@@ -1915,7 +1930,8 @@ Le présent règlement entre en vigueur le 1er janvier 2010.
 Approbation
 L’article 44 al. 3 de ce règlement a été approuvé par le Département fédéral
 de justice et police le 3.2.2010.
-41
+
+42
 
 Aménagement du territoire et constructions – R
 
@@ -1926,4 +1942,4 @@ Modifications de règlements, d’arrêtés et d’ordonnances
 Les actes mentionnés à l’article 114 sont modifiés comme il suit :
 …
 
-42
+43
