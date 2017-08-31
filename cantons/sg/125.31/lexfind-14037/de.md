@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "125.31"
 title: "Vollzugsverordnung zum Gesetz über die Urnenabstimmungen"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/70905/de"
+version: "2017-09-01"
+source: "https://www.lexfind.ch/tolv/70906/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14037"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Vollzugsverordnung
 zum Gesetz über die Urnenabstimmungen
-vom 17. August 1971 (Stand 1. Oktober 2014)
+vom 17. August 1971 (Stand 1. September 2017)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -581,12 +581,28 @@ Die Regierung beschliesst über die Durchführung von Versuchen mit elektronisch
 Sie legt das Verfahren nach Massgabe der Bestimmungen der Bundesgesetzgebung8 fest und holt beim Bundesrat die Genehmigung9 ein.
 2
 
+Art. 30septies* b) Überwachung
+Das Stimmbüro für Stimmabgaben der Auslandschweizer überwacht den Ablauf
+und die Entschlüsselung der elektronisch abgegebenen Stimmen.*
+1
+
+2
+
+Es leitet das Verfahren der Plausibilisierung der elektronischen Ergebnisse.*
+
+IV. Schlussbestimmungen
+Art. 31*
+
 6
 7
 8
 9
 
 10
+
+(4.)
+
+…
 
 SR 161.51.
 Art. 1 Abs. 2 Bst. c des Gesetzes über die Amtsdauer, sGS 117.1.
@@ -595,25 +611,9 @@ eidg V über die politischen Rechte vom 24. Mai 1978, SR 161.11.
 Art. 27b und 27c der eidg V über die politischen Rechte vom 24. Mai 1978, SR 161.11.
 
 125.31
-Art. 30septies* b) Überwachung
-Das kantonale Wahlbüro überwacht den Ablauf und die Entschlüsselung der
-elektronisch abgegebenen Stimmen.
-1
-
-2
-
-Es leitet das Verfahren der Plausibilisierung 10 der elektronischen Ergebnisse.
-
-IV. Schlussbestimmungen
-Art. 31*
-
-…
-
 Art. 31bis*
 
 Protokoll (Art. 4 Abs. 1 VPR und Art. 40 Abs. 1 UAG)
-
-(4.)
 
 Für eidgenössische und für kantonale Volksabstimmungen sind die von der
 Staatskanzlei zur Verfügung gestellte Software und die damit hergestellten Protokollformulare zu verwenden.*
@@ -623,7 +623,7 @@ Art. 32
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung über die erleichterte Stimmabgabe vom 19. Dezember 196611
+Die Verordnung über die erleichterte Stimmabgabe vom 19. Dezember 196610
 wird aufgehoben.
 1
 
@@ -636,9 +636,7 @@ Bundesrat zur Genehmigung zu unterbreiten.
 1
 
 10
-11
 
-Art. 27nbis der eidg V über die politischen Rechte vom 24. Mai 1978, SR 161.11.
 nGS 4, 475.
 
 11
@@ -890,6 +888,8 @@ Art. 30quater, Abs. 3
 Art. 30quinquies
 Art. 30sexies
 Art. 30septies
+Art. 30septies, Abs. 1
+Art. 30septies, Abs. 2
 Art. 31
 Art. 31bis
 Art. 31bis, Abs. 1
@@ -930,6 +930,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1002,6 +1004,8 @@ keine Angabe
 44–98
 44–98
 44–98
+2017-045
+2017-045
 14–10
 41–64
 2014-045
@@ -1028,6 +1032,8 @@ keine Angabe
 30.06.2009
 30.06.2009
 30.06.2009
+15.08.2017
+15.08.2017
 06.02.1979
 29.08.2006
 29.04.2014
@@ -1054,6 +1060,8 @@ keine Angabe
 01.01.2010
 01.01.2010
 01.01.2010
+01.09.2017
+01.09.2017
 keine Angabe
 keine Angabe
 01.10.2014
@@ -1315,6 +1323,8 @@ Erlassdatum
 29.04.2014
 29.04.2014
 09.09.2014
+15.08.2017
+15.08.2017
 
 Vollzugsbeginn
 keine Angabe
@@ -1355,6 +1365,8 @@ keine Angabe
 01.10.2014
 01.10.2014
 09.09.2014
+01.09.2017
+01.09.2017
 
 Bestimmung
 Art. 21
@@ -1395,6 +1407,8 @@ Art. 30quater, Abs. 1
 Art. 30quater, Abs. 2
 Art. 31bis, Abs. 1
 Art. 11bis, Abs. 1bis
+Art. 30septies, Abs. 1
+Art. 30septies, Abs. 2
 
 Änderungstyp
 geändert
@@ -1435,6 +1449,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 
 nGS-Fundstelle
 38–67
@@ -1475,5 +1491,7 @@ nGS-Fundstelle
 2014-045
 2014-045
 2014-058
+2017-045
+2017-045
 
 15
