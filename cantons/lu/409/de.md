@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "409"
 title: "Verordnung über die Sonderschulung"
 lang: "de"
-version: "2016-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/409/versions/2866/show_as_json"
+version: "2017-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/409/versions/3139/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32107"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Sonderschulung
 
-vom 11.12.2007 (Stand 01.08.2016)
+vom 11.12.2007 (Stand 01.09.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -108,21 +108,15 @@ beschliesst:
 
 ###### § 14a \* Präventive Massnahmen
 
-<sup>1</sup> Zur Vermeidung oder Aufschiebung einer Sonderschulung kann die Dienststelle Volksschulbildung präventive Massnahmen, wie zusätzliche Lektionen, Klassenhilfen oder Klassenassistenzen in Regelklassen, bewilligen.
+<sup>1</sup> Zur Vermeidung oder Aufschiebung einer Sonderschulung kann die Dienststelle Volksschulbildung präventive Massnahmen, wie zusätzliche Lektionen oder Klassenassistenzen in Regelklassen, bewilligen. \*
 
 ###### § 15 Heilpädagogische Früherziehung
 
 <sup>1</sup> Heilpädagogische Früherziehung dient der Frühförderung von Kindern mit einer bestehenden oder drohenden Behinderung von Geburt bis zum Eintritt in den Kindergarten beziehungsweise die Basisstufe. Zur Förderung und Unterstützung sinnesbehinderter Kinder bestehen spezialisierte Angebote. \*
 
-<sup>2</sup> Die Dienststelle Volksschulbildung ist zuständig für die heilpädagogische Früherziehung. Sie bearbeitet die auf kantonaler Ebene anfallenden Aufgaben. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Die heilpädagogischen Früherzieherinnen und -erzieher
-
-- a. klären Behinderungen und Entwicklungsverzögerungen von Kindern ab und führen heilpädagogische Frühförderung durch,
-- b. beraten Erziehungsberechtigte, schulische Bezugspersonen und andere Fachpersonen,
-- c. leisten Präventionsarbeit,
-- d. betreiben Öffentlichkeitsarbeit mit dem Ziel, eine bedarfsgerechte und chancengleiche heilpädagogische Förderung zu ermöglichen,
-- e. arbeiten mit den Schuldiensten der Gemeinden, mit den Kinderärztinnen und ‑ärzten, den Lehrpersonen und weiteren Fachpersonen zusammen.
+<sup>3</sup> … \*
 
 # 3 Die Luzerner Sonderschulen
 
@@ -134,7 +128,7 @@ beschliesst:
 
 ###### § 17 Sonderschule für Lernende mit einer Verhaltensbehinderung
 
-<sup>1</sup> Für verhaltensbehinderte Lernende bestehen Sonderschulen in der Stiftung Schule und Wohnen Mariazell, Sursee, in der Stiftung Schul- und Wohnzentrum Schachen und in der Stiftung für sozialtherapeutische Arbeit Villa Erica, Nebikon.
+<sup>1</sup> Für verhaltensbehinderte Lernende bestehen Sonderschulen in der Stiftung Schule und Wohnen Mariazell, Sursee, in der Stiftung Schul- und Wohnzentrum, Malters, und in der Stiftung Villa Erica, Nebikon. \*
 
 <sup>2</sup> Weitere Sonderschulen für psychisch- und verhaltensbehinderte Lernende können bei Bedarf anerkannt werden.
 
@@ -148,7 +142,11 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-<sup>4</sup> Körperbehinderte Lernende werden in der Sonderschule der Stiftung Rodtegg für Körperbehinderte in Luzern geschult.
+<sup>4</sup> Körperbehinderte Lernende werden in der Sonderschule der «Rodtegg Stiftung für Menschen mit körperlicher Behinderung», Luzern, geschult. \*
+
+###### § 18a \* Fachstelle für Früherziehung und Sinnesbehinderungen
+
+<sup>1</sup> Die Fachstelle für Früherziehung und Sinnesbehinderungen bietet heilpädagogische Früherziehung und Beratung von Lernenden mit Sinnesbehinderungen an.
 
 # 4 Abklärung
 
@@ -219,11 +217,15 @@ beschliesst:
   -  Basisstufe / Primarschule
   -  Sekundarschule
 
-<sup>2</sup> In den Lektionen gemäss Absatz 1 sind die Pensen der Fachlehrpersonen für zusätzliche unterrichtsbezogene, pädagogische und pädagogisch-therapeutische Massnahmen, die Pensen der Klassenassistenzen, der Praktikantinnen und Praktikanten sowie die Betreuung während des Mittagessens durch Lehrpersonen inbegriffen. Für die Lernenden, die während des Mittagessens nicht durch Lehrpersonen betreut werden, werden pro Lernende und Lernenden 5 Prozent der maximal zur Verfügung stehenden Lektionen abgezogen.
+<sup>2</sup> In den Lektionen gemäss Absatz 1 sind die Pensen der Fachlehrpersonen für zusätzliche unterrichtsbezogene, pädagogische und pädagogisch-therapeutische Massnahmen sowie die Pensen der Klassenassistenzen und der Praktikantinnen und Praktikanten inbegriffen. \*
 
 <sup>3</sup> Die Klassenlehrpersonen und die Fachlehrpersonen werden zu 100 Prozent, die Klassenassistenzen zu 50 Prozent und die Praktikantinnen und Praktikanten zu 25 Prozent gerechnet. \*
 
+<sup>3<sup>bis</sup></sup> Die Pensen der Tagesstrukturen werden separat berechnet. \*
+
 <sup>4</sup> Die zuständige Schulleitung kann für die einzelnen Klassen die Pensen unter der Bedingung reduzieren oder erhöhen, dass die Lehrpensen innerhalb der Institution im Durchschnitt eingehalten werden.
+
+<sup>4<sup>bis</sup></sup> Beim nachobligatorischen Überbrückungsangebot werden 10 Prozent der zur Verfügung stehenden Lektionen abgezogen. \*
 
 <sup>5</sup> Die Dienststelle Volksschulbildung kann für betreuungsintensive Lernende im Einzelfall zusätzliche Pensen bewilligen. \*
 
@@ -327,13 +329,19 @@ G 2007 506
 | § 12 | 12.04.2011 | 01.08.2011 | geändert | G 2011 135 |
 | § 14 Abs. 2 | 02.09.2014 | 01.08.2015 | aufgehoben | G 2014 345 |
 | § 14a | 01.02.2011 | 01.03.2011 | eingefügt | G 2011 72 |
+| § 14a Abs. 1 | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
 | § 15 Abs. 1 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
 | § 15 Abs. 2 | 07.09.2012 | 01.01.2013 | geändert | G 2012 231 |
+| § 15 Abs. 2 | 22.08.2017 | 01.09.2017 | aufgehoben | G 2017-091 |
+| § 15 Abs. 3 | 22.08.2017 | 01.09.2017 | aufgehoben | G 2017-091 |
 | § 16 Abs. 1 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
 | § 16 Abs. 1 | 04.12.2012 | 01.08.2016 | geändert | G 2012 384 |
+| § 17 Abs. 1 | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
 | § 18 Abs. 1 | 07.09.2012 | 01.11.2012 | aufgehoben | G 2012 231 |
 | § 18 Abs. 2 | 02.09.2014 | 01.08.2015 | geändert | G 2014 345 |
 | § 18 Abs. 3 | 02.09.2014 | 01.08.2015 | aufgehoben | G 2014 345 |
+| § 18 Abs. 4 | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 18a | 22.08.2017 | 01.09.2017 | eingefügt | G 2017-091 |
 | § 19 Abs. 1 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
 | § 20 Abs. 1 | 01.02.2011 | 01.03.2011 | geändert | G 2011 72 |
 | § 20 Abs. 3 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
@@ -341,7 +349,26 @@ G 2007 506
 | § 21 Abs. 1 | 01.02.2011 | 01.03.2011 | geändert | G 2011 72 |
 | § 22 Abs. 1, e. | 02.09.2014 | 01.08.2015 | aufgehoben | G 2014 345 |
 | § 23 Abs. 1 | 02.09.2014 | 01.08.2015 | geändert | G 2014 345 |
+| § 23 Abs. 1, a., 1. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, a., 2. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, a., 3. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, b., 1. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, b., 2. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, b., 3. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, c., 1. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, c., 2. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, c., 3. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, d., 1. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, d., 2. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, d., 3. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, e., 1. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, e., 2. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, f., 1. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, f., 2. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 2 | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
 | § 23 Abs. 3 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
+| § 23 Abs. 3<sup>bis</sup> | 22.08.2017 | 01.09.2017 | eingefügt | G 2017-091 |
+| § 23 Abs. 4<sup>bis</sup> | 22.08.2017 | 01.09.2017 | eingefügt | G 2017-091 |
 | § 23 Abs. 5 | 01.02.2011 | 01.03.2011 | eingefügt | G 2011 72 |
 | Titel 6 | 24.05.2011 | 01.08.2011 | geändert | G 2011 166 |
 | § 24 | 24.05.2011 | 01.08.2011 | geändert | G 2011 166 |
@@ -401,6 +428,31 @@ G 2007 506
 | 20.01.2015 | 01.08.2015 | § 25 Abs. 1 | geändert | G 2015 46 |
 | 24.05.2016 | 01.08.2016 | § 30 | Titel geändert | G 2016 83 |
 | 24.05.2016 | 01.08.2016 | § 30 Abs. 1 | geändert | G 2016 83 |
+| 22.08.2017 | 01.09.2017 | § 14a Abs. 1 | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 15 Abs. 2 | aufgehoben | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 15 Abs. 3 | aufgehoben | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 17 Abs. 1 | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 18 Abs. 4 | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 18a | eingefügt | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, a., 1. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, a., 2. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, a., 3. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, b., 1. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, b., 2. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, b., 3. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, c., 1. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, c., 2. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, c., 3. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, d., 1. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, d., 2. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, d., 3. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, e., 1. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, e., 2. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, f., 1. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, f., 2. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 2 | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 3<sup>bis</sup> | eingefügt | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 4<sup>bis</sup> | eingefügt | G 2017-091 |
 
 [^1]: SRL Nr. 400a
 [^2]: SRL Nr. 896
