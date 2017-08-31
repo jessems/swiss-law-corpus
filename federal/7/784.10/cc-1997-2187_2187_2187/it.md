@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187"
 title: "Legge del 30 aprile 1997 sulle telecomunicazioni (LTC)"
 short: "LTC"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20100701-it-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20170901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle telecomunicazioni
 784.10
 
 (LTC)
-del 30 aprile 1997 (Stato 1° luglio 2010)
+del 30 aprile 1997 (Stato 1° settembre 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 36 della Costituzione federale1;2
@@ -133,9 +133,9 @@ Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 200
 Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921;
 FF 2003 6883).
 
-784.10
+Telecomunicazioni. L
 
-Legge
+784.10
 
 eter.11 canalizzazioni di cavi: condotte sotterranee in cui sono inserite le linee per
 la trasmissione di informazioni mediante telecomunicazione, inclusi i pozzi
@@ -222,8 +222,8 @@ offrire un adeguato numero di posti di tirocinio.
 Art. 7 a 1018
 Art. 1119
 
-Concessione dell’accesso da parte dei fornitori
-che detengono una posizione dominante sul mercato
+Concessione dell’accesso da parte dei fornitori che detengono una
+posizione dominante sul mercato
 
 1 I fornitori di servizi di telecomunicazione che detengono una posizione dominante
 sul mercato devono concedere agli altri fornitori, a condizioni trasparenti e non
@@ -279,11 +279,11 @@ FF 2003 6883).
 Nuovo testo giusta l’art. 106 n. 2 della LF del 24 mar. 2006 sulla radiotelevisione,
 in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
 
-784.10
-
-Legge
+Telecomunicazioni. L
 
 Art. 11a20
+
+784.10
 
 Controversie relative all’accesso
 
@@ -407,11 +407,11 @@ FF 2003 6883).
 Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921;
 FF 2003 6883).
 
-784.10
-
-Legge
+Telecomunicazioni. L
 
 Art. 1327
+
+784.10
 
 Informazione da parte dell’Ufficio federale
 
@@ -534,11 +534,11 @@ Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 200
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921; FF 2003 6883).
 
-784.10
-
-Legge
+Telecomunicazioni. L
 
 Art. 15
+
+784.10
 
 Condizioni per il rilascio della concessione
 
@@ -575,8 +575,7 @@ c.37 un numero sufficiente di telefoni pubblici a pagamento;
 d.38 l’accesso agli elenchi svizzeri degli abbonati al servizio pubblico di telefonia
 vocale; il Consiglio federale può prevedere che il concessionario del servizio
 universale tenga un elenco di tutti i clienti di prestazioni del servizio universale (elenco universale);
-e.
-
+e. 39 ... 40
 32
 33
 34
@@ -585,8 +584,7 @@ e.
 37
 38
 39
-
-...39
+40
 
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921; FF 2003 6883).
@@ -604,6 +602,8 @@ Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 200
 (RU 2007 921; FF 2003 6883).
 Abrogata dal n. 5 dell’all. alla L del 13 dic. 2002 sui disabili, con effetto dal
 1° gen. 2004 (RU 2003 4487; FF 2001 1477).
+Questo elenco non è più aggiornato. Vedi ora: il cpv. 3 nonché l’art. 15 dell’O del 9 mar.
+2007 sui servizi di telecomunicazione (RS 784.101.1).
 
 9
 
@@ -626,12 +626,12 @@ mettere a disposizione degli audiolesi un servizio di trasmissione e di commutaz
 
 c.
 
-mettere a disposizione degli ipovedenti un servizio d’informazione e di trasmissione.40
+mettere a disposizione degli ipovedenti un servizio d’informazione e di trasmissione.41
 
 2 Il Consiglio federale disciplina i dettagli. Può prevedere speciali disposizioni per i
 
 collegamenti fuori delle località. Può delegare queste mansioni al Dipartimento
-federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni41 (Dipartimento).
+federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni42 (Dipartimento).
 3 Il Consiglio federale adegua periodicamente le prestazioni del servizio universale
 
 alle esigenze sociali ed economiche e allo stato della tecnica.
@@ -647,8 +647,8 @@ un determinato livello di qualità. Il Consiglio federale stabilisce i criteri q
 dalle distanze. Esso fissa periodicamente, per le prestazioni rilevanti del servizio
 universale, il limite massimo dei prezzi. Questo limite è uniformato per tutta la zona
 ed è fissato in base all’evoluzione del mercato.
-Art. 1842
-Art. 1943
+Art. 1843
+Art. 1944
 
 Indennità finanziaria
 
@@ -662,10 +662,10 @@ all’Ufficio federale tutte le informazioni necessarie ai fini della valutazion
 controllo dei costi, in particolare le informazioni finanziarie e contabili.
 3 Il Consiglio federale disciplina i dettagli.
 
-40
 41
 42
 43
+44
 
 10
 
@@ -677,30 +677,30 @@ FF 2003 6883).
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921; FF 2003 6883).
 
+Telecomunicazioni. L
+
+Art. 19a45
+
 784.10
-
-Legge
-
-Art. 19a44
 
 Trasferimento e modifica della concessione
 
 Al trasferimento e alla modifica della concessione per il servizio universale si applicano gli articoli 24d e 24e.
-Art. 19b45
+Art. 19b46
 
 Pubblicazione da parte dell’Ufficio federale
 
 Per quanto non vi si oppongano interessi pubblici o privati preponderanti, l’Ufficio
 federale pubblica il nome e l’indirizzo del concessionario, l’oggetto della concessione, nonché i diritti e gli obblighi derivanti dalla concessione.
 
-Sezione 3: Obblighi derivanti dalla fornitura di servizi specifici46
-Art. 2047
+Sezione 3: Obblighi derivanti dalla fornitura di servizi specifici47
+Art. 2048
 
 Accesso ai servizi d’emergenza
 
 I fornitori di prestazioni del servizio universale devono organizzare l’accesso ai servizi d’emergenza in modo tale che sia possibile identificare l’ubicazione di chi
 chiama.
-Art. 2148
+Art. 2149
 
 Messa a disposizione degli elenchi
 
@@ -714,7 +714,7 @@ anche se non hanno pubblicato gli elenchi.
 
 non discriminatorie e a prezzi stabiliti in funzione dei costi. Alla composizione delle
 controversie si applicano gli articoli 11a e 11b.
-Art. 21a49
+Art. 21a50
 
 Interoperabilità
 
@@ -724,12 +724,12 @@ comunicazione fra tutti gli utenti di queste prestazioni (interoperabilità).
 2 Il Consiglio federale può estendere quest’obbligo ad altri servizi di telecomunica-
 
 zione accessibili al pubblico che rispondono a un bisogno diffuso. Può prescrivere
-44
 45
 46
 47
 48
 49
+50
 
 Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921;
 FF 2003 6883).
@@ -756,7 +756,7 @@ interfacce per garantire un accesso alle prestazioni conforme alle norme interna
 anche se non detengono una posizione dominante sul mercato. Alle convenzioni e
 alle decisioni relative all’interconnessione si applicano gli articoli 11 capoverso 4,
 11a capoversi 1 e 3 e 11b. Il Consiglio federale può imporre altri obblighi ai fornitori tenuti a garantire l’interoperabilità.
-Art. 21b50
+Art. 21b51
 
 Linee affittate
 
@@ -788,8 +788,8 @@ a.
 
 disporre delle necessarie capacità tecniche;
 
-b.51 offrire garanzia di rispettare il diritto applicabile, segnatamente la presente
-legge, la LRTV52 e le relative disposizioni d’esecuzione nonché la concessione.
+b.52 offrire garanzia di rispettare il diritto applicabile, segnatamente la presente
+legge, la LRTV53 e le relative disposizioni d’esecuzione nonché la concessione.
 2 In quanto non vi si oppongano obblighi internazionali, l’autorità concedente può
 
 rifiutarsi di rilasciare una concessione a imprese organizzate secondo la legislazione
@@ -798,9 +798,9 @@ di un altro Paese se non è garantita la reciprocità.
 
 nazionale di attribuzione delle frequenze, le frequenze disponibili sono sufficienti.
 
-50
 51
 52
+53
 
 12
 
@@ -810,9 +810,9 @@ Nuovo testo giusta il n. II 2 dell’all. alla LF del 24 mar. 2006 sulla radiote
 in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
 RS 784.40
 
-784.10
+Telecomunicazioni. L
 
-Legge
+784.10
 
 4 Il rilascio di una concessione di radiocomunicazione non deve né sopprimere né
 
@@ -829,14 +829,14 @@ gara se l’utilizzazione delle frequenze richiesta serve alla fornitura di serv
 potenziali interessati.
 1bis Il Consiglio federale disciplina i principi per il rilascio delle concessioni di
 
-radiocomunicazione destinate in tutto o in parte alla diffusione di programmi radiotelevisivi.53
+radiocomunicazione destinate in tutto o in parte alla diffusione di programmi radiotelevisivi.54
 2 Il Consiglio federale disciplina la procedura. La procedura è conforme ai principi
 
-di obiettività, non discriminazione e trasparenza e salvaguarda il carattere confidenziale di tutte le informazioni fornite dai richiedenti.54
+di obiettività, non discriminazione e trasparenza e salvaguarda il carattere confidenziale di tutte le informazioni fornite dai richiedenti.55
 3 Per la procedura di prima istanza concernente la pubblica gara e per la procedura di
 
 ricorso, in particolare per valutare le richieste e per tutelare segreti d’affari, il Consiglio federale può derogare alle seguenti disposizioni della legge federale del
-20 dicembre 196855 sulla procedura amministrativa (PA) concernenti:
+20 dicembre 196856 sulla procedura amministrativa (PA) concernenti:
 a.
 
 l’accertamento dei fatti (art. 12);
@@ -855,24 +855,24 @@ il diritto di essere sentiti (art. 30 e 31);
 
 e.
 
-la notifica e la motivazione delle decisioni (art. 34 e 35).56
+la notifica e la motivazione delle decisioni (art. 34 e 35).57
 
 4 Le decisioni ordinatorie e le altre decisioni incidentali pronunciate in un procedi-
 
-mento concernente la pubblica gara non sono impugnabili a titolo indipendente.57
-Art. 24a58
+mento concernente la pubblica gara non sono impugnabili a titolo indipendente.58
+Art. 24a59
 
 Autorità concedente
 
 1 L’autorità concedente è la Commissione.
 2 Essa può delegare singoli compiti all’Ufficio federale.
 
-53
 54
 55
 56
 57
 58
+59
 
 Introdotto dal n. II 2 dell’all. alla LF del 24 mar. 2006 sulla radiotelevisione, in vigore
 dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
@@ -889,19 +889,19 @@ FF 2003 6883).
 13
 
 784.10
-Art. 24b59
+Art. 24b60
 
 Telecomunicazioni
 
 Prescrizioni particolari per la concessione
 
 Se per una determinata fattispecie soggetta all’obbligo della concessione non esistono prescrizioni, l’autorità concedente le fissa di caso in caso.
-Art. 24c60
+Art. 24c61
 
 Durata della concessione
 
 La concessione è rilasciata per un periodo determinato. L’autorità concedente stabilisce la durata in funzione del genere e dell’importanza della concessione.
-Art. 24d61
+Art. 24d62
 
 Trasferimento della concessione
 
@@ -911,7 +911,7 @@ tanto con il consenso dell’autorità concedente. Lo stesso vale anche per il t
 2 Vi è trasferimento economico della concessione quando un’impresa acquisisce il
 
 controllo sul concessionario secondo le disposizioni della legislazione sui cartelli.
-Art. 24e62
+Art. 24e63
 
 Modifica e revoca della concessione
 
@@ -921,7 +921,7 @@ fatto o di diritto sono mutate e se la modifica o la revoca è necessaria per sa
 2 Il concessionario è indennizzato in modo adeguato se i diritti trasferiti sono revoca-
 
 ti o ridotti in modo sostanziale.
-Art. 24f63
+Art. 24f64
 
 Informazione da parte dell’Ufficio federale
 
@@ -939,11 +939,11 @@ Gestione delle frequenze
 1 L’Ufficio federale gestisce nel rispetto degli accordi internazionali lo spettro delle
 
 frequenze nonché i diritti d’utilizzazione e le posizioni orbitali dei satelliti assegnati
-59
 60
 61
 62
 63
+64
 
 14
 
@@ -958,14 +958,14 @@ FF 2003 6883).
 Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921;
 FF 2003 6883).
 
-784.10
+Telecomunicazioni. L
 
-Legge
+784.10
 
 alla Svizzera. Adotta le misure atte a garantire un’utilizzazione efficiente ed esente
 da interferenza nonché ad assicurare un accesso equo a questi beni sulla base del
 piano nazionale d’attribuzione delle frequenze.
-2 Il Consiglio federale approva il piano nazionale d’attribuzione delle frequenze.64
+2 Il Consiglio federale approva il piano nazionale d’attribuzione delle frequenze.65
 
 Art. 26
 
@@ -986,7 +986,7 @@ interferenze e le fonti di interferenze.
 5 In caso di sospetto fondato di reato secondo la presente legge, le registrazioni che
 
 possono fungere da prova sono trasmesse all’autorità competente. Ogni altra registrazione deve essere immediatamente distrutta.
-Art. 2765
+Art. 2766
 
 Elaborazione dei dati e assistenza amministrativa
 
@@ -1009,8 +1009,8 @@ di determinati elementi di indirizzo. Il Consiglio federale disciplina i dettagl
 2bis Il Consiglio federale può prescrivere una procedura alternativa obbligatoria per
 la composizione delle controversie che oppongono i titolari di elementi d’indirizzo e
 terzi. Esso disciplina la procedura, i suoi effetti e le sue conseguenze sulla procedura
-64
 65
+66
 
 Nuovo testo giusta il n. II 2 dell’all. alla LF del 24 mar. 2006 sulla radiotelevisione,
 in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
@@ -1024,7 +1024,7 @@ Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 200
 Telecomunicazioni
 
 civile, in particolare in materia di sospensione della prescrizione e di onere della
-prova. Sono salve le azioni civili dei titolari di elementi d’indirizzo e di terzi.66
+prova. Sono salve le azioni civili dei titolari di elementi d’indirizzo e di terzi.67
 3 La Commissione approva i piani nazionali di numerazione.
 4 I fornitori di servizi di telecomunicazione assicurano che i numeri possono essere
 
@@ -1045,7 +1045,7 @@ gestione dei parametri di comunicazione da parte delle autorità non dà alcun d
 un indennizzo.
 
 Capitolo 5: Impianti di telecomunicazione
-Art. 3167
+Art. 3168
 
 Offerta, immissione in commercio e messa in servizio
 
@@ -1053,7 +1053,7 @@ Offerta, immissione in commercio e messa in servizio
 
 ne in commercio e sulla messa in servizio d’impianti di telecomunicazione, in particolare per quanto riguarda le esigenze basilari di tecnica delle telecomunicazioni,
 nonché la valutazione della conformità, il certificato e la dichiarazione di conformità, il contrassegno, la registrazione e l’obbligo di certificazione (art. 3 della LF del
-6 ott. 199568 sugli ostacoli tecnici al commercio).
+6 ott. 199569 sugli ostacoli tecnici al commercio).
 2 Se il Consiglio federale ha stabilito esigenze fondamentali di tecnica delle tele-
 
 comunicazioni secondo il capoverso 1, l’Ufficio federale, di regola, le concretizza:
@@ -1069,11 +1069,11 @@ dichiarando vincolanti norme tecniche o altre regole.
 3 Nell’ambito dell’attuazione del capoverso 2, l’Ufficio federale tiene conto delle
 
 norme internazionali; le deroghe richiedono l’approvazione della Segreteria di Stato
-dell’economia69.
-66
+dell’economia70.
 67
 68
 69
+70
 
 16
 
@@ -1083,11 +1083,11 @@ Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 200
 (RU 2007 921; FF 2003 6883).
 RS 946.51
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+
+Telecomunicazioni. L
 
 784.10
-
-Legge
 
 4 Se il Consiglio federale non ha stabilito esigenze fondamentali di tecnica delle
 
@@ -1105,8 +1105,8 @@ Installazione ed esercizio
 
 Un impianto di telecomunicazione può essere installato ed esercitato solamente se, al
 momento della sua prima immissione in commercio, messa in servizio o installazione, corrispondeva alle prescrizioni vigenti e tale è stato mantenuto. Il Consiglio
-federale può prevedere eccezioni.70
-Art. 32a71
+federale può prevedere eccezioni.71
+Art. 32a72
 
 Impianti di telecomunicazione destinati a garantire la
 sicurezza pubblica
@@ -1129,8 +1129,8 @@ impianti durante il normale orario di lavoro.
 federale adotta le misure necessarie. Può in particolare limitare o proibire l’installazione e l’esercizio nonché l’offerta e l’immissione in commercio, ordinare il ripristino di uno stato conforme alle prescrizioni o il ritiro oppure sequestrare l’impianto
 senza indennizzo.
 
-70
 71
+72
 
 Per. introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921; FF 2003 6883).
@@ -1140,9 +1140,10 @@ FF 2003 6883).
 17
 
 784.10
-Art. 34
 
 Telecomunicazioni
+
+Art. 34
 
 Interferenze
 
@@ -1154,16 +1155,27 @@ alle disposizioni relative all’offerta, all’immissione in commercio, alla me
 
 di impianti di radiocomunicazione che interferiscono o possono interferire con le
 utilizzazioni dello spettro delle frequenze che necessitano di una protezione particolare. Questa disposizione è applicabile anche se gli impianti sono conformi alle
-disposizioni relative all’offerta e all’immissione in commercio.72
-1ter Il Consiglio federale stabilisce le condizioni in cui la polizia e le autorità incari-
+disposizioni relative all’offerta e all’immissione in commercio.73
+1ter Il Consiglio federale stabilisce le condizioni alle quali le seguenti autorità pos-
 
-cate dell’esecuzione delle pene possono, nell’interesse della sicurezza pubblica,
-installare, mettere in servizio o esercitare un impianto di telecomunicazione che
-provoca interferenze. Se interferenze lecite ledono eccessivamente altri interessi
-pubblici o interessi di terzi è applicabile il capoverso 1.73
+sono installare, mettere in servizio o esercitare un impianto di telecomunicazione che
+provoca interferenze, per gli scopi qui indicati:
+a.
+
+la polizia e le autorità incaricate dell’esecuzione delle pene, per garantire la
+sicurezza pubblica;
+
+b.
+
+il Servizio delle attività informative della Confederazione, per garantire la
+protezione e la sicurezza dei suoi collaboratori, delle sue informazioni e
+delle sue installazioni.74
+
+1quater Se interferenze lecite ledono eccessivamente altri interessi pubblici o interessi
+di terzi è applicabile il capoverso 1.75
 2 L’Ufficio federale ha accesso a tutti gli impianti di telecomunicazione per determinare la fonte delle interferenze con il traffico delle telecomunicazioni e con la radiodiffusione.
 
-Art. 34a74
+Art. 34a76
 
 Elaborazione dei dati e assistenza amministrativa
 
@@ -1171,52 +1183,53 @@ Gli articoli 13a e 13b sull’elaborazione dei dati e sull’assistenza amminist
 applicabili agli articoli 31–34.
 Art. 35
 
-Utilizzazione di aree d’uso comune75
+Utilizzazione di aree d’uso comune77
 
 1 Il proprietario di un’area d’uso comune (quali strade, sentieri, piazze pubbliche,
 
 fiumi, laghi e rive) è tenuto ad autorizzare i fornitori di servizi di telecomunicazione
-a utilizzare tale area per la costruzione e l’esercizio di linee e di telefoni pubblici, per
-quanto tali installazioni non pregiudichino l’uso comune.76
-2 I fornitori di servizi di telecomunicazione prendono in considerazione la destina-
-
-zione e l’utilizzazione del fondo interessato e sopportano le spese per il ripristino
-
-72
-
 73
+
 74
+
 75
 76
+77
 
 18
 
 Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo
-giusta il n. 2 dell'all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617;
+giusta il n. 2 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617;
 FF 2008 6385).
-Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921;
-FF 2003 6883).
+Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo
+giusta il n. II 13 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore dal
+1° set. 2017 (RU 2017 4095; FF 2014 1885).
+Introdotto dal n. II 13 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore
+dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
 Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921;
 FF 2003 6883).
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921; FF 2003 6883).
-Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
-(RU 2007 921; FF 2003 6883).
+
+Telecomunicazioni. L
 
 784.10
 
-Legge
+a utilizzare tale area per la costruzione e l’esercizio di linee e di telefoni pubblici, per
+quanto tali installazioni non pregiudichino l’uso comune.78
+2 I fornitori di servizi di telecomunicazione prendono in considerazione la destina-
 
-dello stato originario.77 Sono tenuti a spostare le loro linee se il proprietario del
+zione e l’utilizzazione del fondo interessato e sopportano le spese per il ripristino
+dello stato originario.79 Sono tenuti a spostare le loro linee se il proprietario del
 fondo intende utilizzarlo in un modo incompatibile con la presenza delle stesse.
 3 Il Consiglio federale disciplina i dettagli, in particolare l’obbligo di coordinazione
 
-dei fornitori, nonché le condizioni per lo spostamento delle linee e dei telefoni pubblici.78
+dei fornitori, nonché le condizioni per lo spostamento delle linee e dei telefoni pubblici.80
 4 L’autorizzazione va concessa con procedura semplice e rapida. Oltre alle tasse a
 
 copertura delle spese, non è possibile chiedere un indennizzo per l’utilizzazione di
-un’area d’uso comune, a meno che tale uso ne sia pregiudicato.79
-Art. 35a80
+un’area d’uso comune, a meno che tale uso ne sia pregiudicato.81
+Art. 35a82
 
 Altri collegamenti
 
@@ -1246,18 +1259,17 @@ Diritto d’espropriazione e diritto di coutenza
 1 Qualora l’allestimento di un impianto di telecomunicazione sia di pubblico inte-
 
 resse, il Dipartimento conferisce il diritto d’espropriazione. La procedura si svolge
-conformemente alla legge federale del 20 giugno 193081 sull’espropriazione.
-2 Per ragioni di pubblico interesse, segnatamente per tener conto degli imperativi
+conformemente alla legge federale del 20 giugno 193083 sull’espropriazione.
 
-della pianificazione del territorio, della protezione del paesaggio, del patrimonio storico e artistico, dell’ambiente, della natura e degli animali o di difficoltà tecniche,
-l’Ufficio federale può, su richiesta, obbligare i fornitori di servizi di telecomunicazione a consentire a terzi, dietro adeguata retribuzione, la coutenza dei loro impianti
-
-77
 78
 79
 80
 81
+82
+83
 
+Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
+(RU 2007 921; FF 2003 6883).
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921; FF 2003 6883).
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
@@ -1274,12 +1286,16 @@ RS 711
 
 Telecomunicazioni
 
+2 Per ragioni di pubblico interesse, segnatamente per tener conto degli imperativi
+
+della pianificazione del territorio, della protezione del paesaggio, del patrimonio storico e artistico, dell’ambiente, della natura e degli animali o di difficoltà tecniche,
+l’Ufficio federale può, su richiesta, obbligare i fornitori di servizi di telecomunicazione a consentire a terzi, dietro adeguata retribuzione, la coutenza dei loro impianti
 di telecomunicazione e di altri impianti, come canalizzazioni di cavi e stazioni
-emittenti, a condizione che gli impianti dispongano di capacità sufficienti.82
+emittenti, a condizione che gli impianti dispongano di capacità sufficienti.84
 3 Alle stesse condizioni, l’Ufficio federale può obbligare i fornitori di servizi di
 
-telecomunicazione a installare e a utilizzare congiuntamente impianti di telecomunicazione e altri impianti, come canalizzazioni di cavi e stazioni emittenti.83
-Art. 3784
+telecomunicazione a installare e a utilizzare congiuntamente impianti di telecomunicazione e altri impianti, come canalizzazioni di cavi e stazioni emittenti.85
+Art. 3786
 
 Proprietà di linee
 
@@ -1294,7 +1310,7 @@ di un fornitore di servizi di telecomunicazione è responsabile del danno se cau
 intenzionalmente o per negligenza grave.
 
 Capitolo 6: Tasse
-Art. 3885
+Art. 3887
 
 Tassa destinata a finanziare il servizio universale
 
@@ -1313,10 +1329,10 @@ a un importo determinato.
 
 zione e il controllo dei costi menzionati nel capoverso 1.
 
-82
-83
 84
 85
+86
+87
 
 20
 
@@ -1329,18 +1345,18 @@ Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 200
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921; FF 2003 6883).
 
+Telecomunicazioni. L
+
+Art. 3988
+
 784.10
-
-Legge
-
-Art. 3986
 
 Tasse della concessione di radiocomunicazione
 
 1 L’autorità concedente riscuote una tassa per le concessioni di radiocomunicazione.
 
 Non è riscossa nessuna tassa per le concessioni di radiocomunicazione destinate alla
-diffusione di programmi radiotelevisivi secondo le disposizioni della LRTV87.
+diffusione di programmi radiotelevisivi secondo le disposizioni della LRTV89.
 2 L’importo della tassa per le concessioni di radiocomunicazione si calcola secondo:
 
 a.
@@ -1388,7 +1404,7 @@ d.
 gli enti privati, purché salvaguardino interessi pubblici su mandato della
 Confederazione, di un Cantone o di un Comune.
 
-Art. 4088
+Art. 4090
 
 Tasse amministrative
 
@@ -1397,9 +1413,9 @@ Tasse amministrative
 decisioni e prestazioni, in particolare per:
 a.
 
-86
-87
 88
+89
+90
 
 la registrazione dei fornitori di servizi di telecomunicazione e la vigilanza
 sugli stessi;
@@ -1459,7 +1475,7 @@ Determinazione e riscossione delle tasse
 
 1 Il Consiglio federale disciplina la riscossione delle tasse; fissa le modalità di finan-
 
-ziamento del servizio universale e le tasse per le concessioni di radiocomunicazione.89
+ziamento del servizio universale e le tasse per le concessioni di radiocomunicazione.91
 2 Il Dipartimento fissa le tasse amministrative. La determinazione delle tasse di
 
 importanza secondaria può essere delegata all’Ufficio federale.
@@ -1470,18 +1486,18 @@ Garanzia
 L’autorità competente per la riscossione delle tasse può esigere un’adeguata garanzia
 dalla persona assoggettata.
 
-89
+91
 
 22
 
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921; FF 2003 6883).
 
+Telecomunicazioni. L
+
 784.10
 
-Legge
-
-Capitolo 7: Segreto delle telecomunicazioni e protezione dei dati90
+Capitolo 7: Segreto delle telecomunicazioni e protezione dei dati92
 Art. 43
 
 Obbligo del segreto
@@ -1490,7 +1506,7 @@ Le persone che sono o erano incaricate di svolgere compiti di servizio nell’am
 delle telecomunicazioni non possono fornire a terzi indicazioni sul traffico delle
 telecomunicazioni di utenti e non devono offrire a nessuno l’occasione di fornire
 indicazioni di questo genere.
-Art. 4491
+Art. 4493
 Art. 45
 
 Informazioni
@@ -1503,17 +1519,17 @@ indirizzo, sull’ora della comunicazione e sulla retribuzione dovuta.
 
 abusivamente o di pubblicità di massa effettuata in modo sleale può richiedere al
 fornitore del servizio di telecomunicazione di fornirgli informazioni sul nome e
-l’indirizzo degli utenti mediante il cui collegamento sono state stabilite le comunicazioni.92
-Art. 45a93
+l’indirizzo degli utenti mediante il cui collegamento sono state stabilite le comunicazioni.94
+Art. 45a95
 
 Pubblicità di massa effettuata in modo sleale
 
 1 I fornitori di servizi di telecomunicazione lottano contro la pubblicità di massa
 
-effettuata in modo sleale (art. 3 lett. o della LF del 19 dic. 198694 contro la concorrenza sleale).
+effettuata in modo sleale (art. 3 lett. o della LF del 19 dic. 198696 contro la concorrenza sleale).
 2 Il Consiglio federale può determinare le misure di lotta appropriate e necessarie.
 
-Art. 45b95
+Art. 45b97
 
 Dati relativi all’ubicazione
 
@@ -1521,12 +1537,12 @@ I fornitori di servizi di telecomunicazione possono elaborare dati relativi all�
 possono farlo anche per servizi d’altro genere se i clienti hanno dato previamente il
 loro consenso oppure se i dati sono previamente resi anonimi.
 
-90
-91
 92
 93
 94
 95
+96
+97
 
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921; FF 2003 6883).
@@ -1546,7 +1562,7 @@ FF 2003 6883).
 
 Telecomunicazioni
 
-Art. 45c96
+Art. 45c98
 
 Dati memorizzati su apparecchi di terzi
 
@@ -1582,8 +1598,8 @@ di comunicazione dell’esercito, della protezione civile, della polizia, dei se
 protezione e di salvataggio nonché degli stati maggiori di comando civili. Il Consiglio federale disciplina l’indennizzo per tali compiti tenendo in debito conto gli interessi del fornitore di servizi.
 2 Se una situazione straordinaria lo richiede, il Consiglio federale può obbligare il
 
-personale necessario a prestare servizio. Per quanto riguarda gli impianti di telecomunicazione sono fatte salve le disposizioni dell’ordinanza del 3 aprile 196897 concernente la requisizione.
-3 Sono fatte salve le disposizioni sulla facoltà del generale di disporre secondo l’articolo 91 della legge militare del 3 febbraio 199598.
+personale necessario a prestare servizio. Per quanto riguarda gli impianti di telecomunicazione sono fatte salve le disposizioni dell’ordinanza del 3 aprile 196899 concernente la requisizione.
+3 Sono fatte salve le disposizioni sulla facoltà del generale di disporre secondo l’articolo 91 della legge militare del 3 febbraio 1995100.
 
 Art. 48
 
@@ -1593,26 +1609,25 @@ Limitazione del traffico delle telecomunicazioni
 
 traffico delle telecomunicazioni qualora una situazione straordinaria o altri importanti interessi nazionali lo esigano. Disciplina l’indennizzo per tali compiti tenendo
 in debito conto gli interessi delle persone incaricate.
-96
-97
 98
-
-24
 
 Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921;
 FF 2003 6883).
+99
 [RU 1968 521, 1971 1065, 1977 1629, 1978 352 1860 all. n. 2, 1982 262 660 1272,
 1990 3 art. 10. RU 1997 183 art. 58 lett. a]. Vedi ora l’O del 9 dic. 1996 (RS 519.7).
-RS 510.10
+100 RS 510.10
+
+24
+
+Telecomunicazioni. L
 
 784.10
-
-Legge
 
 2 Le misure di cui al capoverso 1 non danno diritto né al risarcimento dei danni né al
 
 rimborso di tasse.
-Art. 48a99
+Art. 48a101
 
 Sicurezza e disponibilità
 
@@ -1625,7 +1640,7 @@ Contraffazione o dissimulazione di informazioni
 
 1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
 
-que, incaricato di compiti di servizio nell’ambito delle telecomunicazioni:100
+que, incaricato di compiti di servizio nell’ambito delle telecomunicazioni:102
 a.
 
 contraffà o dissimula informazioni;
@@ -1637,28 +1652,27 @@ dà occasione ad altri di contraffare o dissimulare informazioni.
 2 Chiunque, per dolo, induce una persona incaricata di compiti di servizio nell’am-
 
 bito delle telecomunicazioni a contraffare o a dissimulare informazioni, è punito con
-una pena detentiva sino a tre anni o con una pena pecuniaria.101
+una pena detentiva sino a tre anni o con una pena pecuniaria.103
 Art. 50
 
 Utilizzazione non autorizzata di informazioni
 
 Chiunque riceve, mediante un impianto di telecomunicazione, informazioni non
 pubbliche che non gli sono destinate e le utilizza abusivamente o le comunica a terzi,
-è punito con una pena detentiva sino a un anno o con una pena pecuniaria.102
+è punito con una pena detentiva sino a un anno o con una pena pecuniaria.104
 Art. 51
 
-Interferenze con il traffico delle telecomunicazioni e
-la radiodiffusione
+Interferenze con il traffico delle telecomunicazioni e la radiodiffusione
 
 Chiunque installa o esercita impianti di telecomunicazione nell’intento di interferire
 nel traffico delle telecomunicazioni o nella radiodiffusione, è punito con una pena
-detentiva sino a un anno o con una pena pecuniaria.103
+detentiva sino a un anno o con una pena pecuniaria.105
 
-99
-100
 101
 102
 103
+104
+105
 
 Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921 939; FF 2003 6883).
@@ -1680,14 +1694,14 @@ Telecomunicazioni
 
 Contravvenzioni
 
-1 È punito con una multa sino a 100 000 franchi chiunque:104
+1 È punito con una multa sino a 100 000 franchi chiunque:106
 
-a.105 viola l’obbligo di notifica di cui all’articolo 4;
+a.107 viola l’obbligo di notifica di cui all’articolo 4;
 b.
 
 utilizza lo spettro delle frequenze senza la necessaria concessione o violandone le disposizioni;
 
-c.106 mette in servizio elementi d’indirizzo che non gli sono stati attribuiti;
+c.108 mette in servizio elementi d’indirizzo che non gli sono stati attribuiti;
 d.
 
 offre, immette in commercio o mette in servizio impianti di telecomunicazione non conformi alle prescrizioni;
@@ -1715,7 +1729,7 @@ Art. 54
 
 Altre disposizioni penali
 
-Sono applicabili gli articoli 14–18 della legge federale del 22 marzo 1974107 sul
+Sono applicabili gli articoli 14–18 della legge federale del 22 marzo 1974109 sul
 diritto penale amministrativo.
 Art. 55
 
@@ -1723,17 +1737,17 @@ Competenza
 
 1 Le infrazioni di cui agli articoli 52–54 sono perseguite e giudicate dal Dipartimento
 
-secondo le prescrizioni della legge federale del 22 marzo 1974108 sul diritto penale
+secondo le prescrizioni della legge federale del 22 marzo 1974110 sul diritto penale
 amministrativo.
 2 Il Dipartimento può delegare all’Ufficio federale il perseguimento e il giudizio
 
 delle infrazioni come pure l’esecuzione della decisione.
 
-104
-105
 106
 107
 108
+109
+110
 
 26
 
@@ -1746,9 +1760,9 @@ Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 200
 RS 313.0
 RS 313.0
 
-784.10
+Telecomunicazioni. L
 
-Legge
+784.10
 
 Capitolo 10: Commissione delle comunicazioni
 Art. 56
@@ -1780,7 +1794,7 @@ sente legge e le sue disposizioni d’esecuzione. Informa il pubblico sulle prop
 sione può interpellare l’Ufficio federale e impartirgli istruzioni.
 
 Capitolo 11: Vigilanza e rimedi giuridici
-Art. 58109
+Art. 58111
 
 Vigilanza
 
@@ -1791,7 +1805,7 @@ delegare singoli compiti di vigilanza a organizzazioni di diritto privato e coll
 con esse.
 2 Se accerta una violazione del diritto, l’Ufficio federale può:
 
-109
+111
 
 a.
 
@@ -1835,11 +1849,11 @@ Obbligo d’informazione
 
 1 Le persone sottostanti alla presente legge devono fornire all’autorità competente le
 
-informazioni necessarie alla sua esecuzione.110
+informazioni necessarie alla sua esecuzione.112
 2 I fornitori di servizi di telecomunicazione che soggiacciono all’obbligo di notifica
 
 secondo l’articolo 4 sono tenuti a presentare regolarmente all’Ufficio federale i dati
-necessari all’allestimento di una statistica ufficiale sulle telecomunicazioni.111
+necessari all’allestimento di una statistica ufficiale sulle telecomunicazioni.113
 2bis I dati raccolti o comunicati a scopi statistici possono essere utilizzati per altri
 scopi unicamente se:
 
@@ -1857,12 +1871,12 @@ essi servono per valutare la legislazione sulle telecomunicazioni; o
 
 d.
 
-essi servono quale base per l’adozione delle necessarie decisioni regolatrici.112
+essi servono quale base per l’adozione delle necessarie decisioni regolatrici.114
 
-2ter L’Ufficio federale può pubblicare le quote di mercato.113
+2ter L’Ufficio federale può pubblicare le quote di mercato.115
 3 Il Consiglio federale disciplina i dettagli.
 
-Art. 60114
+Art. 60116
 
 Sanzioni amministrative
 
@@ -1874,11 +1888,11 @@ della cifra d’affari media realizzata in Svizzera nel corso degli ultimi tre e
 
 di competenza della Commissione secondo l’articolo 58 capoverso 4.
 
-110
-111
 112
 113
 114
+115
+116
 
 28
 
@@ -1893,13 +1907,13 @@ FF 2003 6883).
 Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007
 (RU 2007 921; FF 2003 6883).
 
-784.10
+Telecomunicazioni. L
 
-Legge
+784.10
 
 3 Per valutare l’importo della sanzione, l’autorità competente tiene conto in particolare della gravità della violazione e delle condizioni finanziarie dell’impresa.
 
-Art. 61115
+Art. 61117
 
 Capitolo 12: Disposizioni finali
 Sezione 1: Esecuzione; diritto previgente: abrogazione
@@ -1913,7 +1927,7 @@ le competenze della Commissione.
 2 Il Consiglio federale può delegare all’Ufficio federale l’adozione delle necessarie
 
 prescrizioni amministrative e tecniche.
-Art. 63116
+Art. 63118
 Art. 64
 
 Accordi internazionali
@@ -1928,15 +1942,15 @@ Art. 65
 
 Diritto previgente: abrogazione
 
-La legge sulle telecomunicazioni del 21 giugno 1991117 è abrogata.
+La legge sulle telecomunicazioni del 21 giugno 1991119 è abrogata.
 
-115
+117
 
 Abrogato dal n. 86 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-116 Abrogato dal n. 86 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+118 Abrogato dal n. 86 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-117 [RU 1992 581, 1993 901 all. n. 18]
+119 [RU 1992 581, 1993 901 all. n. 18]
 
 29
 
@@ -1945,8 +1959,8 @@ con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Telecomunicazioni
 
 Sezione 2: Disposizioni transitorie
-Art. 66 a 68118
-Art. 68a119
+Art. 66 a 68120
+Art. 68a121
 
 Disposizioni transitorie relative alla modifica del 24 marzo 2006
 
@@ -1959,22 +1973,22 @@ ultime.
 2 La concessione per il servizio universale rilasciata secondo il vecchio diritto è retta
 
 da questo sino alla scadenza.
-Art. 69120
+Art. 69122
 
 Sezione 3: Referendum ed entrata in vigore
 Art. 70
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
-3 ... 121
+3 ... 123
 
-Data dell’entrata in vigore 1° gennaio 1998:122
+Data dell’entrata in vigore 1° gennaio 1998:124
 Art. 56, 57, 64, 67, 68: 20 ottobre 1997
 
-118
-119
 120
 121
 122
+123
+124
 
 30
 
@@ -1988,15 +2002,16 @@ Abrogato dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento fo
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 DCF del 6 ott. 1997
 
-Legge
+Telecomunicazioni. L
 
 784.10
 Allegato
 
 Modifica del diritto vigente
-... 123
 
-123
+... 125
+
+125
 
 Le modifiche possono essere consultate alla RU 1997 2187.
 

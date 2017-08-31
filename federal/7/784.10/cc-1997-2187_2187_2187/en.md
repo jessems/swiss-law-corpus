@@ -4,8 +4,8 @@ sr: "784.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187"
 title: "Fernmeldegesetz vom 30. April 1997 (FMG)"
 lang: "en"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20100701/en/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20100701-en-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20170901/en/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20170901-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,14 @@ provided for information purposes only and has no legal force.
 
 Telecommunications Act
 (TCA)
-of 30 April 1997 (status as of 1 July 2010)
+of 30 April 1997 (Status as of 1 September 2017)
 
 The Federal Assembly of the Swiss Confederation,
 based on Article 36 of the Constitution1,2
 and having regard to the Federal Council Dispatch of 10 June 19963,
 decrees:
 
-Chapter 1:
+Chapter 1
 
 General Provisions
 
@@ -55,16 +55,16 @@ and from abuse associated with value-added services.
 
 AS 1997 2187
 1
-[BS 1 3]. Art. 92 of the FC of 18 April 1999 corresponds today to the cited provision
-(SR 101).
+[BS 1 3]. Art. 92 of the Constitution of 18 Apr. 1999 corresponds today to the cited
+provision (SR 101).
 2
-Amended in accordance with Annex No. 5 of the Federal Act of 6 Oct. 2000 on the
-Surveillance of Post and Telecommunications, in force since 1 Jan. 2002 (SR 780.1).
+Amended by Annex No 5 of the FA of 6 Oct. 2000 on the Surveillance of Post and
+Telecommunications, in force since 1 Jan. 2002 (AS 2001 3096; BBl 1998 4241).
 3
 BBl 1996 III 1405
 4
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007
+(AS 2007 921; BBl 2003 7951).
 
 1
 
@@ -121,17 +121,17 @@ point-to-point connections;
 
 2
 
-Amended in accordance with Annex No. II 2 of the Federal Act of 24 March 2006 on
-Radio and Television, in force since 1 April 2007 (SR 784.40).
+Amended by Annex No II 2 of the FA of 24 March 2006 on Radio and Television, in
+force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
 SR 784.40
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
 
 Telecommunications Act
 
@@ -155,8 +155,8 @@ identified;
 h.12 radio and television programme service means sequence of programmes as
 defined in Article 2 RTVA13.
 
-Chapter 2:
-Section 1:
+Chapter 2
+Section 1
 
 Telecommunications Services
 Common Provisions
@@ -189,15 +189,15 @@ reciprocal rights are granted.
 14
 15
 
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Inserted by Annex No. II 2 of the Federal Act of 24 March 2006 on Radio and Television,
-in force since 1 April 2007 (SR 784.40).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by Annex No II 2 of the FA of 24 March 2006 on Radio and Television, in force
+since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
 SR 784.40
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
 
 3
 
@@ -278,13 +278,13 @@ and television programme services.
 
 4
 
-Amended in accordance with Art. 106 para. 2 of the Federal Act of 24 March 2006 on
-Radio and Television, in force since 1 April 2007 (SR 784.40).
+Amended by Art. 106 para. 2 of the FA of 24 March 2006 on Radio and Television, in
+force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
 SR 784.40
-Repealed by No. I of the Federal Act of 24 March 2006, with effect from 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with Art. 106 para. 2 of the Federal Act of 24 March 2006 on
-Radio and Television, in force since 1 April 2007 (SR 784.40).
+Repealed by No I of the FA of 24 March 2006, with effect from 1 Apr. 2007
+(AS 2007 921; BBl 2003 7951).
+Amended by Art. 106 para. 2 of the FA of 24 March 2006 on Radio and Television, in
+force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
 
 Telecommunications Act
 
@@ -346,14 +346,14 @@ services.
 22
 23
 
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
 
 5
 
@@ -417,14 +417,14 @@ interest.
 
 6
 
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
 
 Telecommunications Act
 
@@ -487,10 +487,10 @@ Office shall decide in agreement with the Federal Office of Justice.
 28
 29
 
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
 
 7
 
@@ -502,7 +502,7 @@ Telecommunications
 such data as may be important for the enforcement of telecommunications legislation, including sensitive personal data and personality profiles. The data shall be
 made accessible individually, in lists or on electronic media.
 
-Section 2:
+Section 2
 
 Universal Service Licence30
 
@@ -555,14 +555,14 @@ d.33 undertake to comply with employment legislation and to guarantee the workin
 
 8
 
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
 
 Telecommunications Act
 
@@ -594,7 +594,7 @@ access to the Swiss directories of subscribers to the public telephone service;
 the Federal Council may require a universal service licensee to maintain a
 directory of all customers of services of the universal service (general directory);
 
-e.38 …
+e.38 …39
 1bis Services of the universal service must be ensured in such a way that persons with
 disabilities are offered comparable terms and conditions with respect to quality,
 quantity and prices as those without disabilities. In this respect the universal service
@@ -611,7 +611,7 @@ a relay service is provided for the hearing impaired;
 
 c.
 
-a directory enquiry and operator service is provided for the visually impaired.39
+a directory enquiry and operator service is provided for the visually impaired.40
 
 2 The Federal Council shall fix the detailed rules for implementation. It may lay
 
@@ -621,26 +621,28 @@ Energy and Communications (the Department).
 3 The Federal Council shall periodically adapt the content of the universal service in
 
 accordance with the state of the art and social and economic requirements.
-
 34
 35
 36
 37
 38
 39
+40
 
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Repealed by Annex No. 5 of the Act on Equality for Disabled Persons of 13 Dec. 2002,
-with effect from 1 Jan. 2004 (SR 151.3).
-Inserted by Annex No. 5 of the Act on Equality for Disabled Persons of 13 Dec. 2002,
-in force since 1 Jan. 2004 (SR 151.3).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Repealed by Annex No 5 of the Act on Equality for Disabled Persons of 13 Dec. 2002,
+with effect from 1 Jan. 2004 (AS 2003 4487; BBl 2001 1715).
+The list is no longer up-to-date. See now: para. 3 and Art. 15 of the O of 9 March 2007 on
+Telecommunications Services (SR 784.101.1).
+Inserted by Annex No 5 of the Act on Equality for Disabled Persons of 13 Dec. 2002, in
+force since 1 Jan. 2004 (AS 2003 4487; BBl 2001 1715).
 
 9
 
@@ -659,8 +661,8 @@ try. The Federal Council shall decide the quality criteria.
 distance. It shall periodically fix upper limits for the prices of the services of the
 universal service. These upper limits shall apply uniformly over the whole area and
 shall be determined by the development of the market.
-Art. 1840
-Art. 1941
+Art. 1841
+Art. 1942
 
 Financial compensation
 
@@ -674,13 +676,13 @@ required for cost evaluation and cost control, in particular the accounting and 
 information, to the Office each year.
 3 The Federal Council regulates the details.
 
-Art. 19a42
+Art. 19a43
 
 Transfer and amendment of the licence
 
 The transfer and amendment of the universal service licence are subject to Articles
 24d and 24e.
-Art. 19b43
+Art. 19b44
 
 Publication by the Office
 
@@ -688,35 +690,35 @@ Unless there is some overriding public or private interest not to do so, the Off
 shall publish the name and address of the licensee, the subject of the licence and the
 rights and obligations deriving from the licence.
 
-40
 41
 42
 43
+44
 
 10
 
-Repealed by No. I of the Federal Act of 24 March 2006, with effect from 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
+Repealed by No I of the FA of 24 March 2006, with effect from 1 Apr. 2007
+(AS 2007 921; BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
 
 Telecommunications Act
 
 784.10
 
-Section 3:
-Obligations deriving from the Provision of Specific Services44
-Art. 2045
+Section 3
+Obligations deriving from the Provision of Specific Services45
+Art. 2046
 
 Access to emergency calls
 
 Providers of services of the universal service must implement access to emergency
 call services so that callers can be located.
-Art. 2146
+Art. 2147
 
 Provision of directory data
 
@@ -732,7 +734,7 @@ themselves published the said directories.
 
 parent and non-discriminatory manner at cost-oriented prices. Articles 11a and 11b
 apply for the resolution of disputes.
-Art. 21a47
+Art. 21a48
 
 Interoperability
 
@@ -752,19 +754,19 @@ and 11b apply to agreements and decisions regarding interconnection. The Federal
 Council may impose further obligations on providers who are obliged to provide
 interoperability.
 
-44
 45
 46
 47
+48
 
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
 
 11
 
@@ -772,14 +774,14 @@ Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 20
 
 Telecommunications
 
-Art. 21b48
+Art. 21b49
 
 Leased lines
 
 The Commission may oblige providers of telecommunications services to offer
 leased lines in certain areas in accordance with international standards at costoriented prices. It shall publish its decisions.
 
-Chapter 3:
+Chapter 3
 
 Radiocommunications
 
@@ -806,10 +808,10 @@ a.
 
 have the necessary technical capacities;
 
-b.49
+b.50
 
 undertake to comply with the applicable legislation, in particular this Act,
-the RTVA50, their implementing provisions, and the licence conditions.
+the RTVA51, their implementing provisions, and the licence conditions.
 
 2 Subject to any international obligations to the contrary, the licensing authority may
 
@@ -832,16 +834,16 @@ Granting of the licence
 invitation to tender if it is intended to provide telecommunications services using the
 requested frequencies and there are not enough frequencies available to meet all
 applicants’ present and future needs.
-48
 49
 50
+51
 
 12
 
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with Annex No. II 2 of the Federal Act of 24 March 2006 on
-Radio and Television, in force since 1 April 2007 (SR 784.40).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by Annex No II 2 of the FA of 24 March 2006 on Radio and Television, in
+force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
 SR 784.40
 
 Telecommunications Act
@@ -850,16 +852,16 @@ Telecommunications Act
 
 1bis The Federal Council shall define the principles governing the granting of radio-
 
-communications licences which are entirely or partially intended for the broadcasting of radio and television programme services.51
+communications licences which are entirely or partially intended for the broadcasting of radio and television programme services.52
 2 The Federal Council shall regulate the procedure. It shall be conducted in accord-
 
 ance with the principles of objectivity, non-discrimination and transparency and
-guarantee the confidential character of all information provided by applicants.52
+guarantee the confidential character of all information provided by applicants.53
 3 For the first-instance procedure concerning the public invitation to tender and for
 
 the appeals procedure, in particular with regard to evaluation of the entries and in
 order to guarantee commercial secrecy, the Federal Council may deviate from the
-following provisions of the Federal Act of 20 December 196853 on Administrative
+following provisions of the Federal Act of 20 December 196854 on Administrative
 Procedure (APA):
 a.
 
@@ -879,51 +881,51 @@ right to a hearing (Art. 30 and 31 APA);
 
 e.
 
-opening and justification of decisions (Art. 34 and 35 APA).54
+opening and justification of decisions (Art. 34 and 35 APA).55
 
 4 In the procedure concerning the public invitation to tender, interim decisions are
 
-not in themselves contestable by means of appeal.55
-Art. 24a56
+not in themselves contestable by means of appeal.56
+Art. 24a57
 
 Licensing authority
 
 1 The Commission is the licensing authority.
 2 It may transfer individual tasks to the Office.
 
-Art. 24b57
+Art. 24b58
 
 Special licensing regulations
 
 If no licensing regulations exist for specific circumstances requiring a licence, the
 licensing authority shall define these on a case-by-case basis.
 
-51
 52
 53
 54
 55
 56
 57
+58
 
-Inserted by Annex No. II 2 of the Federal Act of 24 March 2006 on Radio and Television,
-in force since 1 April 2007 (SR 784.40).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
+Inserted by Annex No II 2 of the FA of 24 March 2006 on Radio and Television, in force
+since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
 SR 172.021
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
 
 13
 
 784.10
-Art. 24c58
+Art. 24c59
 
 Telecommunications
 
@@ -931,7 +933,7 @@ Term of the licence
 
 The licence is granted for a specific period of time. The licensing authority shall
 determine the term according to the type and importance of the licence.
-Art. 24d59
+Art. 24d60
 
 Transfer of the licence
 
@@ -942,7 +944,7 @@ licence.
 2 An economic transfer of the licence occurs when a company has obtained control
 
 of the licensee in accordance with the law on cartels.
-Art. 24e60
+Art. 24e61
 
 Amendment and revocation of the licence
 
@@ -952,7 +954,7 @@ or legal conditions if the amendment or revocation is necessary to guarantee imp
 2 The licensee shall be appropriately compensated if the transferred rights are re-
 
 voked or substantially reduced.
-Art. 24f61
+Art. 24f62
 
 Provision of information by the Office
 
@@ -975,21 +977,21 @@ agreements. It shall take appropriate measures to ensure that these resources ar
 efficiently and without interference and to provide equitable access to them on the
 basis of the national frequency allocation plan.
 
-58
 59
 60
 61
+62
 
 14
 
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
 
 Telecommunications Act
 
@@ -997,7 +999,7 @@ Telecommunications Act
 
 2 The national frequency allocation plan is subject to the approval of the Federal
 
-Council.62
+Council.63
 Art. 26
 
 Technical monitoring
@@ -1017,14 +1019,14 @@ other measures have proved ineffective or entail unreasonable expenditure.
 
 under this Act, any recordings that may constitute evidence shall be passed to the
 competent authority. Any other recording must be destroyed immediately.
-Art. 2763
+Art. 2764
 
 Processing of data and administrative assistance
 
 Articles 13a and 13b concerning processing of data and administrative assistance
 shall apply.
 
-Chapter 4:
+Chapter 4
 
 Addressing Resources
 
@@ -1045,13 +1047,13 @@ procedure between the holders of addressing resources and third parties. It shal
 regulate the procedure, its consequences and its effects on the procedure under civil
 law, particularly the suspension of the period of limitation and the onus of proof.
 
-62
 63
+64
 
-Amended in accordance with Annex No. II 2 of the Federal Act of 24 March 2006 on
-Radio and Television, in force since 1 April 2007 (SR 784.40).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
+Amended by Annex No II 2 of the FA of 24 March 2006 on Radio and Television, in
+force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
 
 15
 
@@ -1060,7 +1062,7 @@ Amended in accordance with No. I of the Federal Act of 24 March 2006, in force s
 Telecommunications
 
 The right of holders of addressing resources and third parties to bring civil actions is
-reserved.64
+reserved.65
 3 The Commission shall approve national numbering plans.
 4 Providers
 
@@ -1082,11 +1084,11 @@ Compensation
 The partial or complete modification by the authorities of numbering plans or regulations for the management of communication parameters shall not constitute
 grounds for any claim for compensation.
 
-Chapter 5:
+Chapter 5
 
 Telecommunications Installations
 
-Art. 3165
+Art. 3166
 
 Offering, placing on the market and putting into service
 
@@ -1094,7 +1096,7 @@ Offering, placing on the market and putting into service
 
 the market and putting into service of telecommunications installations, in particular
 in respect of basic technical requirements with regard to telecommunications, evaluation of conformity, certification of conformity, declaration of conformity, markings, registration and the obligation to provide proof (Art. 3 of the Federal Act of 6
-October 199566 on Technical Barriers to Trade).
+October 199567 on Technical Barriers to Trade).
 2 If the Federal Council has laid down basic technical requirements with regard to
 
 telecommunications among the regulations within the meaning of paragraph 1, the
@@ -1102,7 +1104,7 @@ Office shall generally, in order to concretise them:
 a.
 
 designate technical standards, compliance with which shall be deemed to
-constitute fulfilment of the basic requirements, or
+constitute fulfilment of the basic requirements; or
 
 b.
 
@@ -1112,16 +1114,16 @@ declare technical standards or other rules binding.
 
 ards into account; any derogations shall require the consent of the State Secretariat
 for Economic Affairs.
-64
 65
 66
+67
 
 16
 
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
 SR 946.51
 
 Telecommunications Act
@@ -1147,8 +1149,8 @@ Installation and operation
 A telecommunications installation may only be installed and operated if it complied
 with the regulations in force when it was first placed on the market, installed or put
 into service and if it has been kept in that state. The Federal Council may define
-exceptions.67
-Art. 32a68
+exceptions.68
+Art. 32a69
 
 Telecommunications installations to guarantee public safety
 
@@ -1172,20 +1174,21 @@ shall take the necessary measures. It may, in particular, restrict or prohibit t
 to be restored to a state that complies with the regulations or returned, or confiscate
 it without compensation.
 
-67
 68
+69
 
-Second clause inserted by virtue of No. I of the Federal Act of 24 March 2006, in force
-since 1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
+Second clause inserted by virtue of No I of the FA of 24 March 2006, in force since
+1 Apr. 2007 (AS 2007 921; BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
 
 17
 
 784.10
-Art. 34
 
 Telecommunications
+
+Art. 34
 
 Interference
 
@@ -1198,17 +1201,26 @@ applicable to it.
 1bis If telecommunications installations disrupt or may disrupt the use of frequency
 spectrums that require increased protection, the Office may restrict or forbid the
 offering and placing on the market of such installations, even if they comply with
-the regulations concerning offering and placing on the market.69
-1ter The Federal Council shall regulate the conditions under which the police and the
+the regulations concerning offering and placing on the market.70
+1ter The Federal Council shall regulate the conditions under which the following
 
-law enforcement authorities may in the interest of public safety install, put into
-service or operate a telecommunications installation which causes interference. If
-lawful interference disproportionately disrupts other public or third-party interests,
-paragraph 1 shall apply.70
+authorities may for the following purposes install, put into service or operate a
+telecommunications installation which causes interference:
+a.
+
+the police and the law enforcement authorities, in order to guarantee public
+safety and security;
+
+b.
+
+the Federal Intelligence Service, in order to guarantee the protection and security of its employees, information and installations.71
+
+1quater If lawful interference disproportionately disrupts other public or third-party
+interests, paragraph 1 applies.72
 2 In order to determine the source of the interference to telecommunications or
 broadcasting, the Office shall have access to all telecommunications installations.
 
-Art. 34a71
+Art. 34a73
 
 Processing of data and administrative assistance
 
@@ -1221,46 +1233,48 @@ Use of land
 1 Owners of land in public use (such as roads, footpaths, squares, waterways, lakes
 
 and banks and shorelines) are required to allow providers of telecommunications
-services to use that land to install and operate lines and public pay telephones, provided those installations do not interfere with the public use of the land.72
-2 Providers of telecommunications services shall take account of the purpose and the
-
-use to which the property in question is put and shall bear the cost of restoring it to
-its original state.73 They shall be required to move their lines if the owner of the
-property wishes to use it for a purpose that is incompatible with their presence.
-
-69
+services to use that land to install and operate lines and public pay telephones, provided those installations do not interfere with the public use of the land.74
 
 70
+
 71
+
 72
 73
+74
 
 18
 
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951). Amended in accordance with Annex No. 2 of the
-Federal Act of 12 June 2009, in force since 1 July 2010 (AS 2010 2617; BBl 2008 7275)
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Amended
+by Annex No 2 of the FA of 12 June 2009, in force since 1 July 2010 (AS 2010 2617;
+BBl 2008 7275)
+Inserted by No I of the FA of 24 March 2006 (AS 2007 921; BBl 2003 7951). Amended
+by Annex No II 13 of the Intelligence Service Act of 25 Sept. 2015, in force since
+1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+Inserted by Annex No II 13 des Intelligence Service Act of 25 Sept. 2015, in force since
+1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
 
 Telecommunications Act
 
 784.10
 
+2 Providers of telecommunications services shall take account of the purpose and the
+
+use to which the property in question is put and shall bear the cost of restoring it to
+its original state.75 They shall be required to move their lines if the owner of the
+property wishes to use it for a purpose that is incompatible with their presence.
 3 The Federal Council shall regulate the details, in particular the providers’ duty of
 
 co-ordination and the conditions governing the relocation of lines and public pay
-telephones.74
+telephones.76
 4 The authorisation procedure shall be simple and rapid. No compensation other than
 
 an administrative charge to cover costs may be levied for the use of the land, provided that it does not interfere with its public use.
-Art. 35a75
+Art. 35a77
 
 Other connections
 
@@ -1290,32 +1304,24 @@ Right of expropriation and joint use
 1 If the establishment of a telecommunications installation is in the public interest,
 
 the Department may grant the right to expropriate. The procedure shall be conducted
-in accordance with the Federal Act of 20 June 193076 on Expropriation.
+in accordance with the Federal Act of 20 June 193078 on Expropriation.
 2 The Office may on application, for reasons of public interest, in particular to take
 
 account of technical problems or the planning needs or protection of the countryside,
 national heritage, the environment, nature or animals, require providers of telecommunications services to accord to a third party, in return for appropriate compensation, the right to make joint use of its telecommunications installations and other
-installations, such as cable ducts and transmitter locations, if they have sufficient
-capacity.77
-3 Under the same conditions, the Office may require providers of telecommunica-
 
-tions services to co-install and co-use telecommunications installations and other
-installations, such as cable ducts and transmitter locations.78
-74
 75
 76
 77
 78
 
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Inserted by Annex No. II 2 of the Federal Act of 24 March 2006 on Radio and Television,
-in force since 1 April 2007 (SR 784.40).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by Annex No II 2 of the FA of 24 March 2006 on Radio and Television, in force
+since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
 SR 711
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
 
 19
 
@@ -1323,7 +1329,13 @@ Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 20
 
 Telecommunications
 
-Art. 3779
+installations, such as cable ducts and transmitter locations, if they have sufficient
+capacity.79
+3 Under the same conditions, the Office may require providers of telecommunica-
+
+tions services to co-install and co-use telecommunications installations and other
+installations, such as cable ducts and transmitter locations.80
+Art. 3781
 
 Ownership of lines
 
@@ -1336,11 +1348,11 @@ services who have installed them or acquired them from third parties.
 munications service provider’s line or cable duct on his property shall be liable for
 the damage.
 
-Chapter 6:
+Chapter 6
 
 Fees
 
-Art. 3880
+Art. 3882
 
 Fee for financing the universal service
 
@@ -1358,23 +1370,40 @@ from the telecommunications services provided is below a defined amount.
 4 It shall regulate the detailed rules for provision of the information which is re-
 
 quired for the apportionment and monitoring of the costs listed in paragraph 1.
-Art. 3981
+Art. 3983
 
 Licence fees for radiocommunications
 
 1 The licensing authority shall charge a fee for radiocommunications licences. No
 
 fee shall be charged for radiocommunications licences intended for the broadcasting
-of radio or television programme services in accordance with the provisions of the
-RTVA82.
-2 The amount of the fees shall be calculated on the basis of:
 
 79
 80
 81
 82
+83
 
 20
+
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by Annex No II 2 of the FA of 24 March 2006 on Radio and Television, in
+force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
+
+Telecommunications Act
+
+784.10
+
+of radio or television programme services in accordance with the provisions of the
+RTVA84.
+2 The amount of the fees shall be calculated on the basis of:
 
 a.
 
@@ -1392,18 +1421,6 @@ the territorial scope; and
 d.
 
 the temporal scope.
-
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with Annex No. II 2 of the Federal Act of 24 March 2006 on
-Radio and Television, in force since 1 April 2007 (SR 784.40).
-SR 784.40
-
-Telecommunications Act
-
-784.10
 
 3 If a frequency may be used to broadcast simultaneously radio or television pro-
 
@@ -1435,13 +1452,17 @@ d.
 private bodies, provided they perform duties of public interest on behalf of
 the Confederation, cantons or communes.
 
-Art. 4083
+Art. 4085
 
 Administrative charges
 
 1 The competent authority shall make an administrative charge for its decisions and
 
 services to cover its expenses, in particular in connection with:
+
+84
+85
+
 a.
 
 the registration and surveillance of providers of telecommunications services;
@@ -1454,6 +1475,16 @@ leased lines and the joint use of installations;
 c.
 
 the resolution of disputes between customers and providers of telecommunications services or value-added services;
+
+SR 784.40
+Amended by Art. 106 para. 2 of the FA of 24 March 2006 on Radio and Television, in
+force since 1 Apr. 2007 (AS 2007 737; BBl 2003 1569).
+
+21
+
+784.10
+
+Telecommunications
 
 d.
 
@@ -1476,18 +1507,6 @@ the registration and surveillance of telecommunications installations.
 2 If an activity as defined in paragraph 1 concerns telecommunications services or
 
 radiocommunications licences which are used in whole or in part for the broadcasting of radio or television programme services, the authority may take account of the
-
-83
-
-Amended in accordance with Art. 106 para. 2 of the Federal Act of 24 March 2006 on
-Radio and Television, in force since 1 April 2007 (SR 784.40).
-
-21
-
-784.10
-
-Telecommunications
-
 limited financial resources of the broadcaster who holds the right of access and who
 is directly or indirectly affected by the charge.
 3 If responsibility for any of the activities listed in paragraph 1 has been delegated to
@@ -1499,12 +1518,12 @@ Office for approval, in particular if no competition exists for these services.
 specific market implies abuse.
 Art. 41
 
-Fixing and collection of fees84
+Fixing and collection of fees86
 
 1 The Federal Council shall regulate the detailed arrangements for the collection of
 
 fees and the financing of the universal service and fix the amount of the fees for
-radiocommunications licences.85
+radiocommunications licences.87
 2 The Department shall fix the amount of the administrative charges. The task of
 
 fixing the amount of fees of limited scope may be delegated to the Office.
@@ -1515,14 +1534,31 @@ Guarantees
 The authority responsible for collecting the fees may require the person responsible
 for paying them to provide appropriate guarantees.
 
-Chapter 7:
-Telecommunications Confidentiality and Data Protection86
+Chapter 7
+Telecommunications Confidentiality and Data Protection88
 Art. 43
 
 Obligation of confidentiality
 
 No person who is or has been responsible for providing a telecommunications service may disclose to a third party information relating to subscribers’ communications or give anyone else an opportunity to do so.
-Art. 4487
+86
+87
+88
+
+22
+
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+
+Telecommunications Act
+
+784.10
+
+Art. 4489
 Art. 45
 
 Disclosure of information to subscribers
@@ -1531,42 +1567,21 @@ Disclosure of information to subscribers
 
 him of the data on which invoices are based, in particular the addressing resources,
 the times when calls were made and the payment due.
-
-84
-85
-86
-87
-
-22
-
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Repealed by No. II 31 of the Federal Act of 20 March 2008, with effect from
-1 August 2008 (AS 2008 3437 3452; BBl 2007 6121).
-
-Telecommunications Act
-
-784.10
-
 2 Anyone requiring this data to trace nuisance calls or unfair mass advertising may
 
 require the provider of telecommunications services to inform him of the name and
-address of the subscribers whose lines were used to make the calls in question.88
-Art. 45a89
+address of the subscribers whose lines were used to make the calls in question.90
+Art. 45a91
 
 Unfair mass advertising
 
 1 Providers of telecommunications services shall combat unfair mass advertising
 
-(Art. 3 let. o of the Federal Act of 19 December 198690 on Unfair Competition).
+(Art. 3 let. o of the Federal Act of 19 December 198692 on Unfair Competition).
 2 The Federal Council may define measures that are appropriate and necessary to
 
 combat unfair mass advertising.
-Art. 45b91
+Art. 45b93
 
 Location data
 
@@ -1574,11 +1589,20 @@ Providers of telecommunications services may process data concerning locations o
 customers only for the telecommunications services and charging purposes; they
 may only process it for other services if they have first obtained the consent of
 customers, or in anonymised form.
-Art. 45c92
+Art. 45c94
 
 Data on external equipment
 
 Processing of data on external equipment by means of transmission using telecommunications techniques is permitted only:
+
+89
+
+90
+91
+92
+93
+94
+
 a.
 
 for telecommunications services and charging purposes; or
@@ -1588,7 +1612,25 @@ b.
 if users are informed about the processing and its purpose and are informed
 that they may refuse to allow processing.
 
+Repealed by No II 31 of the FA of 20 March 2008 on the Formal Revision of Federal
+Legislation, with effect from 1 Aug. 2008, with effect from 1 Aug. 2008 (AS 2008 3437;
+BBl 2007 6121).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+SR 241
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+
+23
+
+784.10
 Art. 46
+
+Telecommunications
 
 Protection of privacy
 
@@ -1598,29 +1640,7 @@ security of telecommunications services with regard to interception and interfer
 by unauthorised persons. In so doing, it shall take account of the need to protect the
 privacy of telecommunications users and of overriding public interests.
 
-88
-89
-90
-91
-92
-
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-SR 241
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-
-23
-
-784.10
-
-Telecommunications
-
-Chapter 8:
+Chapter 8
 
 Vital National Interests
 
@@ -1639,7 +1659,7 @@ nary circumstances require it. In the case of telecommunications installations, 
 provisions on requisition are reserved.
 3 The provisions on the General’s powers, under Article 91 of the Federal Act of
 
-3 February 199593 on the Armed Forces and Military Administration, are reserved.
+3 February 199595 on the Armed Forces and Military Administration, are reserved.
 Art. 48
 
 Restriction of telecommunications
@@ -1654,14 +1674,25 @@ having due regard to the interests of the persons required to perform them.
 2 The measures described in paragraph 1 shall not constitute grounds for any claim
 
 for damages or reimbursement of fees.
-Art. 48a94
+Art. 48a96
 
 Security and availability
 
 The Federal Council may issue technical and administrative regulations for the
 security and availability of telecommunications infrastructures and services.
 
-Chapter 9:
+95
+96
+
+24
+
+SR 510.10
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+
+Telecommunications Act
+
+Chapter 9
 
 Criminal Provisions
 
@@ -1669,17 +1700,12 @@ Art. 49
 
 Falsification or suppression of information
 
+784.10
+
 1 Anyone exercising an activity in connection with a telecommunications service
 
-shall be liable to a custodial sentence of up to three years or to a monetary penalty95
+shall be liable to a custodial sentence of up to three years or to a monetary penalty97
 if he:
-
-93
-94
-95
-
-24
-
 a.
 
 falsifies or suppresses information;
@@ -1688,49 +1714,62 @@ b.
 
 gives any third party the opportunity to do so.
 
-SR 510.10
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with Art. 333 of the Criminal Code (SR 311.0) in the version
-contained in the Federal Act of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459).
-
-Telecommunications Act
-
-784.10
-
 2 Anyone who deceives a person exercising an activity in connection with a tele-
 
 communications service into falsifying or suppressing information shall be liable to
-a custodial sentence of up to three years or to a monetary penalty.96
+a custodial sentence of up to three years or to a monetary penalty.98
 Art. 50
 
 Misuse of information
 
 Anyone who by means of a telecommunications installation receives private information that is not intended for him and who uses it or communicates it to third
 parties without permission shall be liable to a custodial sentence of up to one year or
-to a monetary penalty.97
+to a monetary penalty.99
 Art. 51
 
 Interference in telecommunications or broadcasting
 
 Anyone who establishes or operates a telecommunications installation with the
 intention of interfering in telecommunications or broadcasting shall be liable a
-custodial sentence of up to one year or to a monetary penalty.98
+custodial sentence of up to one year or to a monetary penalty.100
 Art. 52
 
 Contraventions
 
 1 Anyone who:
 
-a.99 violates the notification requirement in accordance with Article 4;
+a.101 violates the notification requirement in accordance with Article 4;
 b.
 
 uses the frequency spectrum without a licence or contrary to the licence conditions;
 
-c.100 puts addressing resources not assigned to him into service;
+c.102 puts addressing resources not assigned to him into service;
 d.
 
 offers, places on the market or puts into service telecommunications installations that do not comply with the regulations in force;
+
+97
+
+Amended by Art. 333 of the Criminal Code in the version contained in the Federal Act of
+13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+98
+Amended by Art. 333 of the Criminal Code in the version contained in the Federal Act of
+13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+99
+Amended by Art. 333 of the Criminal Code in the version contained in the Federal Act of
+13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+100 Amended by Art. 333 of the Criminal Code in the version contained in the Federal Act of
+13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+101 Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+102 Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+
+25
+
+784.10
+
+Telecommunications
 
 e.
 
@@ -1741,35 +1780,11 @@ f.
 
 hands over telecommunications installations to unauthorised persons
 
-shall be liable to detention or a fine not exceeding CHF 100,000.101
+shall be liable to detention or a fine not exceeding CHF 100,000.103
 2 If the offence is committed through negligence, the fine shall not exceed CHF
 
 50,000.
-
-96
-
-Amended in accordance with Art. 333 of the Criminal Code (SR 311.0) in the version
-contained in the Federal Act of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459).
-97
-Amended in accordance with Art. 333 of the Criminal Code (SR 311.0) in the version
-contained in the Federal Act of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459).
-98
-Amended in accordance with Art. 333 of the Criminal Code (SR 311.0) in the version
-contained in the Federal Act of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459).
-99
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-100 Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-101 Amended in accordance with Art. 333 of the Criminal Code (SR 311.0) in the version
-contained in the Federal Act of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459).
-
-25
-
-784.10
 Art. 53
-
-Telecommunications
 
 Failure to comply with regulations
 
@@ -1781,7 +1796,7 @@ Art. 54
 
 Other criminal provisions
 
-Articles 14 to 18 of the Federal Act of 22 March 1974102 on Administrative Criminal
+Articles 14 to 18 of the Federal Act of 22 March 1974104 on Administrative Criminal
 Law apply.
 Art. 55
 
@@ -1790,12 +1805,12 @@ Jurisdiction
 1 Offences within the meaning of Articles 52 to 54 shall be prosecuted and adjudi-
 
 cated by the Department in accordance with the provisions of the Federal Act of
-22 March 1974103 on Administrative Criminal Law.
+22 March 1974105 on Administrative Criminal Law.
 2 The Department may delegate to the Office the tasks of prosecution and adjudica-
 
 tion of offences, as well as the enforcement of decisions.
 
-Chapter 10: Communications Commission
+Chapter 10 Communications Commission
 Art. 56
 
 Communications Commission
@@ -1811,6 +1826,19 @@ administrative authorities. It shall have its own secretariat.
 3 The Commission shall adopt rules relating to its organisation and management,
 
 which must be approved by the Federal Council.
+103
+
+Amended by Art. 333 of the Criminal Code in the version contained in the Federal Act of
+13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+104 SR 313.0
+105 SR 313.0
+
+26
+
+Telecommunications Act
+
+784.10
+
 4 The Commission shall be funded by administrative charges. The Federal Council
 
 shall regulate the details.
@@ -1825,20 +1853,9 @@ public of its activities and produce a report each year for the Federal Council.
 2 For the purpose of implementing telecommunications legislation, the Commission
 
 may seek the assistance of the Office and give it instructions.
-102
-103
 
-26
-
-SR 313.0
-SR 313.0
-
-Telecommunications Act
-
-784.10
-
-Chapter 11: Surveillance and Legal Remedies
-Art. 58104
+Chapter 11 Surveillance and Legal Remedies
+Art. 58106
 
 Surveillance
 
@@ -1882,11 +1899,22 @@ Obligation to disclose information
 
 1 The persons subject to this Act shall be obliged to provide the competent authority
 
-with the information required to implement this Act.105
+with the information required to implement this Act.107
+106
+
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+
+27
+
+784.10
+
+Telecommunications
+
 2 Providers of telecommunications services subject to notification requirements in
 
 accordance with Article 4 must provide the Office regularly with the necessary
-information to produce official telecommunications statistics.106
+information to produce official telecommunications statistics.108
 2bis Data collected or submitted for statistical purposes may be used for other purposes only if:
 
 a.
@@ -1897,33 +1925,18 @@ b.
 
 the person concerned consents in writing;
 
-104
-
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-105 Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-106 Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-
-27
-
-784.10
-
-Telecommunications
-
 c.
 
 this serves the evaluation of telecommunications legislation; or
 
 d.
 
-this serves as a basis for necessary regulatory decisions.107
+this serves as a basis for necessary regulatory decisions.109
 
-2ter The Office may publish market shares.108
+2ter The Office may publish market shares.110
 3 The Federal Council shall regulate the details.
 
-Art. 60109
+Art. 60111
 
 Administrative penalties
 
@@ -1938,10 +1951,37 @@ Article 58 paragraph 4.
 3 When assessing the penalty, the competent authority shall take account in particu-
 
 lar of the gravity of the infringement and the enterprise’s financial situation.
-Art. 61110
+Art. 61112
 
-Chapter 12: Final Provisions
-Section 1: Implementation and Repeal of existing Legislation
+107
+108
+109
+110
+111
+112
+
+28
+
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Amended by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
+Repealed by Annex No 86 of the Administrative Court Act of 17 June 2005, with effect
+from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+
+Telecommunications Act
+
+784.10
+
+Chapter 12 Final Provisions
+Section 1
+Implementation and Repeal of existing Legislation
 Art. 62
 
 Implementation
@@ -1952,7 +1992,7 @@ sion is reserved.
 2 The Federal Council may delegate to the Office the duty of adopting the necessary
 
 administrative and technical regulations.
-Art. 63111
+Art. 63113
 Art. 64
 
 International agreements
@@ -1960,29 +2000,6 @@ International agreements
 1 The Federal Council shall have authority to conclude international agreements on
 
 matters falling within the ambit of this Act.
-107
-108
-109
-110
-111
-
-28
-
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-Amended in accordance with No. I of the Federal Act of 24 March 2006, in force since
-1 April 2007 (AS 2007 921 939; BBl 2003 7951).
-Repealed by Annex No. 86 of the Administrative Court Act of 17 June 2005, with effect
-from 1 Jan. 2007 (SR 173.32).
-Repealed by Annex No. 86 of the Administrative Court Act of 17 June 2005, with effect
-from 1 Jan. 2007 (SR 173.32).
-
-Telecommunications Act
-
-784.10
-
 2 It may delegate that authority to the Office in the case of international agreements
 
 relating to technical or administrative matters.
@@ -1990,14 +2007,14 @@ Art. 65
 
 Repeal of existing legislation
 
-The Federal Telecommunications Act of 21 June 1991112 is repealed.
+The Federal Telecommunications Act of 21 June 1991114 is repealed.
 
-Section 2:
+Section 2
 
 Transitional Provisions
 
-Art. 66-68113
-Art. 68a114
+Art. 66-68115
+Art. 68a116
 
 Transitional provisions concerning the Amendment of 24 March
 2006
@@ -2011,32 +2028,16 @@ acquire the terms and conditions associated therewith.
 2 The existing conditions for the universal service licence under the old law shall
 
 apply until the expiry of its term.
-Art. 69115
-
-Section 3:
-
-Referendum and Commencement
-
-Art. 70
-1 This Act is subject to an optional referendum.
-2 The Federal Council shall determine the commencement date.
-3 …116
-
-Commencement date:117
-Art. 56, 57, 64, 67, 68 on 20 October 1997
-all other provisions on 1 January 1998
-112
 113
 
-[AS 1992 581, 1993 901 Annex No. 18]
-Repealed by No. II 31 of the Federal Act of 20 March 2008, with effect from
-1 August 2008 (AS 2008 3437 3452; BBl 2007 6121).
-114 Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 April 2007
-(AS 2007 921 939; BBl 2003 7951).
-115 Repealed by No. II 31 of the Federal Act of 20 March 2008, with effect from
-1 August 2008 (AS 2008 3437 3452; BBl 2007 6121).
-116 Repealed by No. II 31 of the Federal Act of 20 March 2008, with effect from
-1 August 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Repealed by Annex No 86 of the Administrative Court Act of 17 June 2005, with effect
+from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+114 [AS 1992 581, 1993 901 Annex No 18]
+115 Repealed by No II 31 of the FA of 20 March 2008 on the Formal Revision of Federal
+Legislation, with effect from 1 Aug. 2008, with effect from 1 Aug. 2008 (AS 2008 3437;
+BBl 2007 6121).
+116 Inserted by No I of the FA of 24 March 2006, in force since 1 Apr. 2007 (AS 2007 921;
+BBl 2003 7951).
 
 29
 
@@ -2044,15 +2045,47 @@ Repealed by No. II 31 of the Federal Act of 20 March 2008, with effect from
 
 Telecommunications
 
-Annex
+Art. 69117
 
-Amendment of existing Legislation
-…118
+Section 3
+
+Referendum and Commencement
+
+Art. 70
+1 This Act is subject to an optional referendum.
+2 The Federal Council shall determine the commencement date.
+3 …118
+
+Commencement date:119
+Art. 56, 57, 64, 67, 68 on 20 October 1997
+all other provisions on 1 January 1998
 
 117
-118
+
+Repealed by No II 31 of the FA of 20 March 2008, with effect from 1 Aug. 2008
+(AS 2008 3437; BBl 2007 6121).
+118 Repealed by No II 31 of the FA of 20 March 2008 on the Formal Revision of Federal
+Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+119 FCD of 6 Oct. 1997 (AS 1997 2205).
 
 30
 
-FCD of 6 Oct. 1997 (AS 1997 2205).
+Telecommunications Act
+
+784.10
+Annex
+
+Amendment of existing Legislation
+…120
+
+120
+
 The amendments may be consulted under AS 1997 2187.
+
+31
+
+784.10
+
+32
+
+Telecommunications
