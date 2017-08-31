@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20170701-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. Juli 2017)
+vom 25. November 1998 (Stand am 1. September 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47, 57c Absatz 2 und 57g Absatz 1 des Regierungsund Verwaltungsorganisationsgesetzes vom 21. März 19971 (RVOG)
@@ -2318,8 +2318,9 @@ Institut für Metrologie (AS 2012 6887) und Ziff. I 2 Abs. 1 der V vom 15. Juni 
 (Neugliederung der Departemente) (AS 2012 3631), Berichtigung vom 28. Dez. 2012
 (AS 2012 7499), Berichtigung vom 15. Jan. 2013 (AS 2013 199), Ziff. II der V vom
 8. Mai 2013 (AS 2013 1447), vom 28. Nov. 2014 (AS 2014 4451) vom 28. Jan. 2015
-(AS 2015 423) und Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4043).
+(AS 2015 423), Ziff. I der V vom 7. Okt. 2015 (AS 2015 4043) und Anhang Ziff. 2 der V
+vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, in
+Kraft seit 1. Sept. 2017 (AS 2017 4231).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
@@ -2647,7 +2648,13 @@ Uffizi federal da sport (UFSPO)
 2.
 
 Verwaltungseinheiten der dezentralen Bundesverwaltung:
-Keine
+2.1 Organisatorisch verselbstständigte Verwaltungseinheiten
+ohne Rechtspersönlichkeit:
+2.1.1 Unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten
+Autorité de surveillance indépendante des activités de
+renseignement
+Autorità de vigilanza indipendente sulle attività informative
+Autoridad da surveglianza independenta davart las activitads d'informaziun
 
 V. Eidgenössisches Finanzdepartement (EFD)
 Département fédéral des finances (DFF)
@@ -2665,6 +2672,13 @@ Secrétariat d’Etat aux questions financières internationales (SFI)
 Segreteria di Stato per le questioni finanziarie internazionali (SFI)
 Secretariat da stadi per dumondas finanzialas internaziunalas
 (SFI)
+
+41
+
+172.010.1
+
+Bundesrat und Bundesverwaltung
+
 1.3 Eidgenössische Finanzverwaltung (EFV)
 Administration fédérale des finances (AFF)
 Amministrazione federale delle finanze (AFF)
@@ -2677,12 +2691,6 @@ Uffizi federal da persunal (UFPER)
 Administration fédérale des contributions (AFC)
 Amministrazione federale delle contribuzioni (AFC)
 Administraziun federala da taglia (AFT)
-41
-
-172.010.1
-
-Bundesrat und Bundesverwaltung
-
 1.6 Eidgenössische Zollverwaltung (EZV)
 Administration fédérale des douanes (AFD)
 Amministrazione federale delle dogane (AFD)
@@ -2710,6 +2718,13 @@ ohne Rechtspersönlichkeit:
 Contrôle fédéral des finances (CDF)
 Controllo federale delle finanze (CDF)
 Controlla federala da finanzas (CDF)
+
+42
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 2.2 Rechtlich verselbstständigte Körperschaften, Anstalten und
 Stiftungen:
 2.2.1 Eidgenössische Alkoholverwaltung (EAV)
@@ -2727,13 +2742,6 @@ finanzas (FINMA)
 Caisse fédérale de pensions PUBLICA
 Cassa pensioni della Confederazione PUBLICA
 Cassa federala da pensiun PUBLICA
-
-42
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
 2.3 Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:
 Keine
 
@@ -2759,6 +2767,13 @@ Surveglianza dals pretschs (SPR)
 Secrétariat d’Etat à l’économie (SECO)
 Segreteria di Stato dell’economia (SECO)
 Secretariat da stadi per l’economia (SECO)
+
+43
+
+172.010.1
+
+Bundesrat und Bundesverwaltung
+
 1.4 Staatssekretariat für Bildung, Forschung und Innovation (SBFI)
 Secrétariat d’Etat à la formation, à la recherche et à l’innovation
 (SEFRI)
@@ -2777,13 +2792,6 @@ Office fédéral pour l’approvisionnement économique du pays
 Ufficio federale per l’approvvigionamento economico del Paese
 (UFAE)
 Uffizi federal per il provediment economic dal pajais (UFPE)
-
-43
-
-172.010.1
-
-Bundesrat und Bundesverwaltung
-
 1.8 Bundesamt für Wohnungswesen (BWO)
 Office fédéral du logement (OFL)
 Ufficio federale delle abitazioni (UFAB)
@@ -2808,6 +2816,13 @@ Svizra Turissem (ST)
 Société suisse de crédit hôtelier (SCH)
 Società svizzera di credito alberghiero (SCA)
 Societad svizra da credit d’hotel (SCH)
+
+44
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 2.2.3 Schweizerische Exportrisikoversicherung (SERV)
 Assurance suisse contre les risques à l’exportation
 (ASRE)
@@ -2823,13 +2838,6 @@ Institut federal da scola auta per la furmaziun professiunala (IFFP)
 Ecole polytechnique fédérale de Zürich (EPFZ)
 Politecnico federale di Zurigo (PFZ)
 Scola politecnica federala Turitg (SPFT)
-
-44
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
 2.2.6 Eidgenössische Technische Hochschule Lausanne (ETHL)
 Ecole polytechnique fédérale de Lausanne (EPFL)
 Politecnico federale di Losanna (PFL)
@@ -2853,6 +2861,13 @@ Laboratorio federale di prova dei materiali e di ricerca
 (EMPA)
 Institut federal da controlla da material e da perscrutaziun
 (EMPA)
+
+45
+
+172.010.1
+
+Bundesrat und Bundesverwaltung
+
 2.2.10 Eidgenössische Anstalt für Wasserversorgung,
 Abwasserreinigung und Gewässerschutz (EAWAG)
 Institut fédéral pour l’aménagement, l’épuration et la
@@ -2870,12 +2885,6 @@ Swiss Investment Fund for Emerging Markets
 (SIFEM SA)
 Swiss Investment Fund for Emerging Markets
 (SIFEM SA)
-
-45
-
-172.010.1
-
-Bundesrat und Bundesverwaltung
 
 VII. Eidgenössisches Departement für Umwelt, Verkehr, Energie
 und Kommunikation (UVEK)
@@ -2900,6 +2909,13 @@ Uffizi federal da traffic (UFT)
 Office fédéral de l’aviation civile (OFAC)
 Ufficio federale dell’aviazione civile (UFAC)
 Uffizi federal d’aviatica civila (UFAC)
+
+46
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 1.4 Bundesamt für Energie (BFE)
 Office fédéral de l’énergie (OFEN)
 Ufficio federale dell’energia (UFE)
@@ -2920,14 +2936,7 @@ Uffizi federal d’ambient (UFAM)
 Office fédéral du développement territorial (ARE)
 Ufficio federale dello sviluppo territoriale (ARE)
 Uffizi federal da svilup dal territori (ARE)
-
-46
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
 2.
-
-172.010.1
 
 Verwaltungseinheiten der dezentralen Bundesverwaltung:
 2.1 Organisatorisch verselbstständigte Verwaltungseinheiten
@@ -3066,14 +3075,13 @@ und -Geometer
 UVEK
 VBS
 
-1.3 Einstufung G1, Taggeld 300 Franken
-
 49
 
 172.010.1
 
 Bundesrat und Bundesverwaltung
 
+1.3 Einstufung G1, Taggeld 300 Franken
 Zuständiges
 Departement
 

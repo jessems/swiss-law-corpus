@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20170701-fr-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20170901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 1er juillet 2017)
+du 25 novembre 1998 (Etat le 1er septembre 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43, 47, 57c, al. 2, et 57g, al. 1, de la loi du 21 mars 1997
@@ -2385,9 +2385,6 @@ Incumbensà federal per la protecziun da datas e per la transparenza (IFPDT)
 2.2 Corporations, établissements et fondations devenus juridiquement
 autonomes:
 Aucun
-2.3 Sociétés anonymes dans lesquelles la Confédération détient une
-participation majoritaire:
-Aucune
 
 96
 
@@ -2402,13 +2399,18 @@ dans l’administration fédérale (RO 2011 6093), le ch. 2 de l’annexe à l�
 sur l’Institut fédéral de métrologie (RO 2012 6887), le ch. I 2 al. 1 de l’O du 15 juin 2012
 (Réorganisation des départements) (RO 2012 3631), les errata du 28 déc. 2012
 (RO 2012 7499), du 15 janv. 2013 (RO 2013 199), le ch. II des O du 8 mai 2013
-(RO 2013 1447), du 28 nov. 2014 (RO 2014 4451), du 28 janv. 2015 (RO 2015 423) et le
-ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4053).
+(RO 2013 1447), du 28 nov. 2014 (RO 2014 4451), du 28 janv. 2015 (RO 2015 423), le
+ch. I de l’O du 7 oct. 2015 (RO 2015 4053) et le ch. 2 de l’annexe à l’O du 16 août 2017
+sur la surveillance des activités de renseignement, en vigueur depuis le 1er sept. 2017
+(RO 2017 4231).
 
 Organisation du gouvernement et de l’administration. O
 
 172.010.1
 
+2.3 Sociétés anonymes dans lesquelles la Confédération détient une
+participation majoritaire:
+Aucune
 B. Departemente
 Départements
 Dipartimenti
@@ -2450,18 +2452,18 @@ Direcziun dals affars europeics (DAE)
 Direction des ressources (DR)
 Direzione delle risorse (DR)
 Direcziun da resursas (DR)
-1.8 Konsularische Direktion (KD)
-Direction consulaire (DC)
-Direzione consolare (DC)
-Direcziun consulara (DC)
 
 35
 
 172.010.1
 
-2.
-
 Conseil fédéral et administration fédérale
+
+1.8 Konsularische Direktion (KD)
+Direction consulaire (DC)
+Direzione consolare (DC)
+Direcziun consulara (DC)
+2.
 
 Unités de l’administration fédérale décentralisée:
 Aucune
@@ -2502,10 +2504,6 @@ Uffizi federal da sanadad publica (UFSP)
 Office fédéral de la statistique (OFS)
 Ufficio federale di statistica (UST)
 Uffizi federal da statistica (UST)
-1.8 Bundesamt für Sozialversicherungen (BSV)
-Office fédéral des assurances sociales (OFAS)
-Ufficio federale delle assicurazioni sociali (UFAS)
-Uffizi federal d’assicuranzas socialas (UFAS)
 
 36
 
@@ -2513,6 +2511,10 @@ Organisation du gouvernement et de l’administration. O
 
 172.010.1
 
+1.8 Bundesamt für Sozialversicherungen (BSV)
+Office fédéral des assurances sociales (OFAS)
+Ufficio federale delle assicurazioni sociali (UFAS)
+Uffizi federal d’assicuranzas socialas (UFAS)
 1.9 Bundesamt für Lebensmittelsicherheit und Veterinärwesen
 (BLV)
 Office fédéral de la sécurité alimentaire et des affaires
@@ -2544,6 +2546,12 @@ Swissmedic, Institut svizzer per products terapeutics
 une participation majoritaire:
 Aucune
 
+37
+
+172.010.1
+
+Conseil fédéral et administration fédérale
+
 III. Eidgenössisches Justiz- und Polizeidepartement (EJPD)
 Département fédéral de justice et police (DFJP)
 Dipartimento federale di giustizia e polizia (DFGP)
@@ -2555,13 +2563,6 @@ Unités de l’administration fédérale centrale:
 Secrétariat général (SG-DFJP)
 Segreteria generale (SG-DFGP)
 Secretariat general (SG-DFGP)
-
-37
-
-172.010.1
-
-Conseil fédéral et administration fédérale
-
 1.2 Bundesamt für Justiz (BJ)
 Office fédéral de la justice (OFJ)
 Ufficio federale di giustizia (UFG)
@@ -2574,6 +2575,7 @@ Uffizi federal da polizia (fedpol)
 Secrétariat d’Etat aux migrations (SEM)
 Segreteria di Stato della migrazione (SEM)
 Secretariat da stadi per migraziun (SEM)
+
 2.
 
 Unités de l’administration fédérale décentralisée:
@@ -2590,6 +2592,13 @@ Servetsch da surveglianza dal traffic da posta e da telecommunicaziun (STPT)
 Commission de prévention de la torture
 Commissione per la prevenzione della tortura
 Cumissiun per la prevenziun cunter la tortura
+
+38
+
+Organisation du gouvernement et de l’administration. O
+
+172.010.1
+
 2.2 Corporations, établissements et fondations devenus
 juridiquement autonomes:
 2.2.1 Schweizerisches Institut für Rechtsvergleichung (SIR)
@@ -2600,13 +2609,6 @@ Institut svizzer da dretg cumparativ (ISDC)
 Institut Fédéral de la Propriété Intellectuelle (IPI)
 Istituto Federale della Proprietà Intellettuale (IPI)
 Institut Federal da Proprietad Intellectuala (IPI)
-
-38
-
-Organisation du gouvernement et de l’administration. O
-
-172.010.1
-
 2.2.3 Eidgenössische Revisionsaufsichtsbehörde (RAB)
 Autorité fédérale de surveillance en matière de révision
 (ASR)
@@ -2640,6 +2642,12 @@ Secretariat general (SG-DDPS)
 Service de renseignement de la Confédération (SRC)
 Servizio delle attività informative della Confederazione (SIC)
 Servetsch d’infurmaziun da la Confederaziun (SIC)
+39
+
+172.010.1
+
+Conseil fédéral et administration fédérale
+
 1.3 Oberauditorat (OA)
 Office de l’auditeur en chef (OAC)
 Ufficio dell’uditore in capo (UUC)
@@ -2648,13 +2656,6 @@ Auditorat superiur (AS)
 Groupement Défense
 Aggruppamento Difesa
 Gruppa da defensiun
-
-39
-
-172.010.1
-
-Conseil fédéral et administration fédérale
-
 1.4.1 Armeestab (A Stab)
 Etat-major de l’armée (EM A)
 Stato maggiore dell’esercito (SM Es)
@@ -2687,6 +2688,13 @@ Basa d’agid al commando (BAC)
 Office fédéral de l’armement (armasuisse)
 Ufficio federale dell’armamento (armasuisse)
 Uffizi federal da l’armament (armasuisse)
+
+40
+
+Organisation du gouvernement et de l’administration. O
+
+172.010.1
+
 1.5a Bundesamt für Landestopografie (swisstopo)
 Office fédéral de topographie (swisstopo)
 Ufficio federale di topografia (swisstopo)
@@ -2695,13 +2703,6 @@ Uffizi federal da topografia (swisstopo)
 Office fédéral de la protection de la population (OFPP)
 Ufficio federale della protezione della popolazione (UFPP)
 Uffizi federal da protecziun da la populaziun (UFPP)
-
-40
-
-Organisation du gouvernement et de l’administration. O
-
-172.010.1
-
 1.7 Bundesamt für Sport (BASPO)
 Office fédéral du sport (OFSPO)
 Ufficio federale dello sport (UFSPO)
@@ -2709,7 +2710,16 @@ Uffizi federal da sport (UFSPO)
 2.
 
 Unités de l’administration fédérale décentralisée:
-Aucune
+2.1 Unités administratives sans personnalité juridique devenues
+autonomes sur le plan organisationnel:
+2.1.1 Unabhängige Aufsichtsbehörde über die
+nachrichtendienstlichen Tätigkeiten
+Autorité de surveillance indépendante des activités
+de renseignement
+Autorità di vigilanza indipendente sulle attività
+informative
+Autoritad da surveglianza independenta davart las
+activitads d'infurmaziun
 
 V. Eidgenössisches Finanzdepartement (EFD)
 Département fédéral des finances (DFF)
@@ -2727,6 +2737,13 @@ Secrétariat d’Etat aux questions financières internationales (SFI)
 Segreteria di Stato per le questioni finanziarie internazionali (SFI)
 Secretariat da stadi per dumondas finanzialas internaziunalas
 (SFI)
+
+41
+
+172.010.1
+
+Conseil fédéral et administration fédérale
+
 1.3 Eidgenössische Finanzverwaltung (EFV)
 Administration fédérale des finances (AFF)
 Amministrazione federale delle finanze (AFF)
@@ -2743,13 +2760,6 @@ Administraziun federala da taglia (AFT)
 Administration fédérale des douanes (AFD)
 Amministrazione federale delle dogane (AFD)
 Administraziun federala da duana (AFD)
-
-41
-
-172.010.1
-
-Conseil fédéral et administration fédérale
-
 1.7 Bundesamt für Informatik und Telekommunikation (BIT)
 Office fédéral de l’informatique et de la télécommunication
 (OFIT)
@@ -2773,6 +2783,13 @@ autonomes sur le plan organisationnel:
 Contrôle fédéral des finances (CDF)
 Controllo federale delle finanze (CDF)
 Controlla federala da finanzas (CDF)
+
+42
+
+Organisation du gouvernement et de l’administration. O
+
+172.010.1
+
 2.2 Corporations, établissements et fondations devenus
 juridiquement autonomes:
 2.2.1 Eidgenössische Alkoholverwaltung (EAV)
@@ -2794,18 +2811,11 @@ Cassa federala da pensiun PUBLICA
 une participation majoritaire:
 Aucune
 
-42
-
-Organisation du gouvernement et de l’administration. O
-
 VI.
-
-172.010.1
 
 Eidgenössisches Departement für Wirtschaft, Bildung und
 Forschung (WBF)
-Département fédéral de l’économie, de la formation et de la
-recherche (DEFR)
+Département fédéral de l’économie, de la formation et de la recherche (DEFR)
 Dipartimento federale dell’economia, della formazione e della
 ricerca (DEFR)
 Departament federal d’economia, furmaziun e retschertga (DEFR)
@@ -2822,6 +2832,12 @@ Surveglianza dals pretschs (SPR)
 Secrétariat d’Etat à l’économie (SECO)
 Segreteria di Stato dell’economia (SECO)
 Secretariat da stadi per l’economia (SECO)
+43
+
+172.010.1
+
+Conseil fédéral et administration fédérale
+
 1.4 Staatssekretariat für Bildung, Forschung und Innovation (SBFI)
 Secrétariat d’Etat à la formation, à la recherche et à l’innovation
 (SEFRI)
@@ -2844,13 +2860,6 @@ Uffizi federal per il provediment economic dal pajais (UFPE)
 Office fédéral du logement (OFL)
 Ufficio federale delle abitazioni (UFAB)
 Uffizi federal d’abitaziuns (UFAB)
-
-43
-
-172.010.1
-
-Conseil fédéral et administration fédérale
-
 2. Unités de l’administration fédérale décentralisée:
 2.1 Unités administratives sans personnalité juridique devenues
 autonomes sur le plan organisationnel:
@@ -2871,6 +2880,13 @@ Svizra Turissem (ST)
 Société suisse de crédit hôtelier (SCH)
 Società svizzera di credito alberghiero (SCA)
 Societad svizra da credit d’hotel (SCH)
+
+44
+
+Organisation du gouvernement et de l’administration. O
+
+172.010.1
+
 2.2.3 Schweizerische Exportrisikoversicherung (SERV)
 Assurance suisse contre les risques à l’exportation
 (ASRE)
@@ -2890,13 +2906,6 @@ Scola politecnica federala Turitg (SPFT)
 Ecole polytechnique fédérale de Lausanne (EPFL)
 Politecnico federale di Losanna (PFL)
 Scola politecnica federala Losanna (SPFL)
-
-44
-
-Organisation du gouvernement et de l’administration. O
-
-172.010.1
-
 2.2.7 Paul-Scherrer-Institut (PSI)
 Institut Paul Scherrer (PSI)
 Istituto Paul Scherrer (PSI)
@@ -2917,6 +2926,13 @@ Laboratorio federale di prova dei materiali e di ricerca
 (EMPA)
 Institut federal da controlla da material e da perscrutaziun
 (EMPA)
+
+45
+
+172.010.1
+
+Conseil fédéral et administration fédérale
+
 2.2.10Eidgenössische Anstalt für Wasserversorgung,
 Abwasserreinigung und Gewässerschutz (EAWAG)
 Institut fédéral pour l’aménagement, l’épuration et la
@@ -2935,12 +2951,6 @@ Swiss Investment Fund for Emerging Markets
 (SIFEM SA)
 Swiss Investment Fund for Emerging Markets
 (SIFEM SA)
-
-45
-
-172.010.1
-
-Conseil fédéral et administration fédérale
 
 VII. Eidgenössisches Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK)
@@ -2965,6 +2975,13 @@ Uffizi federal da traffic (UFT)
 Office fédéral de l’aviation civile (OFAC)
 Ufficio federale dell’aviazione civile (UFAC)
 Uffizi federal d’aviatica civila (UFAC)
+
+46
+
+Organisation du gouvernement et de l’administration. O
+
+172.010.1
+
 1.4 Bundesamt für Energie (BFE)
 Office fédéral de l’énergie (OFEN)
 Ufficio federale dell’energia (UFE)
@@ -2985,14 +3002,7 @@ Uffizi federal d’ambient (UFAM)
 Office fédéral du développement territorial (ARE)
 Ufficio federale dello sviluppo territoriale (ARE)
 Uffizi federal da svilup dal territori (ARE)
-
-46
-
-Organisation du gouvernement et de l’administration. O
-
 2.
-
-172.010.1
 
 Unités de l’administration fédérale décentralisée:
 2.1 Unités administratives sans personnalité juridique devenues
