@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Bundesgesetz vom 25. Juni 1982 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG)"
 short: "AVIG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20170101-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die Insolvenzentschädigung
 837.0
 
 (Arbeitslosenversicherungsgesetz, AVIG)
-vom 25. Juni 1982 (Stand am 1. Januar 2017)
+vom 25. Juni 1982 (Stand am 1. September 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 34ter Absatz 1 Buchstaben a und e und 34novies
@@ -1583,7 +1583,7 @@ a.
 
 wenn er durch betriebsorganisatorische Massnahmen wie Reinigungs-, Reparatur- oder Unterhaltsarbeiten sowie andere übliche und wiederkehrende
 Betriebsunterbrechungen oder durch Umstände verursacht wird, die zum
-normalen Betriebsrisiko des Arbeitgebers gehören:
+normalen Betriebsrisiko des Arbeitgebers gehören;
 
 b.
 
@@ -3705,7 +3705,7 @@ Versicherter wichtig sind.
 
 Artikeln 32 und 33 ATSG308 im Einzelfall Zugriff auf Akten sowie Daten aus dem
 Informationssystem nach Artikel 35a Absatz 1 des Arbeitsvermittlungsgesetzes vom
-6. Oktober 1989309 gewährt werden, sofern:
+6. Oktober 1989309 (AVG) gewährt werden, sofern:
 a.
 
 die betroffene Person Leistungen von einer dieser Stellen bezieht und der
@@ -4427,21 +4427,22 @@ i.
 
 Sicherstellung eines ausreichenden Angebots an arbeitsmarktlichen Massnahmen.
 
-2bis Soweit es für den Vollzug dieses Gesetzes und des Arbeitsvermittlungsgesetzes
-vom 6. Oktober 1989369 (AVG) notwendig ist, dürfen Personendaten, einschliesslich
-besonders schützenswerter Daten und Persönlichkeitsprofile, zwischen den Informationssystemen der Arbeitslosenversicherung (Art. 83 Abs. 1 Bst. i) und den Informationssystemen der öffentlichen Arbeitsvermittlung (Art. 35 AVG) ausgetauscht
-werden.370
+2bis Soweit es für den Vollzug dieses Gesetzes und des AVG369 notwendig ist, dürfen
+Personendaten, einschliesslich besonders schützenswerter Daten und Persönlichkeitsprofile, zwischen den Informationssystemen der Arbeitslosenversicherung
+(Art. 83 Abs. 1 Bst. i) und den Informationssystemen der öffentlichen Arbeitsvermittlung (Art. 35 AVG) ausgetauscht werden.370
 2ter Die Organe der Sozialhilfe dürfen mittels Abrufverfahren auf die von der Aus-
 
 gleichsstelle betriebenen Informationssysteme (Art. 83 Abs. 1 Bst. i) zurückgreifen.
 Der Bundesrat schränkt den Zugriff und die Verwendung der Informationen ein,
-
+welche der Dossierverwaltung und der beruflichen Wiedereingliederung von Arbeitslosen und sozialhilfeabhängigen Ausgesteuerten dienen.371
 368
 
 Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2772; BBl 2000 255).
 369 SR 823.11
 370 Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
+(AS 2011 1167; BBl 2008 7733).
+371 Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
 (AS 2011 1167; BBl 2008 7733).
 
 64
@@ -4450,7 +4451,6 @@ Arbeitslosenversicherungsgesetz
 
 837.0
 
-welche der Dossierverwaltung und der beruflichen Wiedereingliederung von Arbeitslosen und sozialhilfeabhängigen Ausgesteuerten dienen.371
 3 Der Bundesrat regelt die Verantwortung für den Datenschutz, die zu erfassenden
 
 Daten und deren Aufbewahrungsfristen, den Zugriff auf die Daten, die Organisation
@@ -4480,8 +4480,8 @@ Artikel 32 Absatz 2 ATSG eine Pflicht zur Bekanntgabe aus einem Bundesgesetz erg
 bbis.377Organen einer anderen Sozialversicherung für die Zuweisung oder Verifizierung der Versichertennummer der AHV;
 bter.378 den Ausländerbehörden, nach Artikel 97 Absatz 3 des Ausländergesetzes
 vom 16. Dezember 2005379;
+c.
 
-371
 372
 
 373
@@ -4492,9 +4492,11 @@ vom 16. Dezember 2005379;
 377
 378
 379
+380
 
-Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
-(AS 2011 1167; BBl 2008 7733).
+den für die Quellensteuer zuständigen Behörden, nach den Artikeln 88 und
+100 des Bundesgesetzes vom 14. Dezember 1990380 über die direkte Bundessteuer sowie den entsprechenden kantonalen Bestimmungen;
+
 Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2772; BBl 2000 255). Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002, mit Wirkung seit 1. Jan. 2003
 (AS 2002 3453; BBl 2002 803).
 Aufgehoben durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
@@ -4508,17 +4510,13 @@ Eingefügt durch Anhang Ziff. 14 des BG vom 23. Juni 2006 (Neue AHV-Versicherten
 Eingefügt durch Anhang Ziff. 3 des BG vom 14. Dez. 2012, in Kraft seit 1. Jan. 2014
 (AS 2013 4375; BBl 2010 4455, 2011 7325).
 SR 142.20
+SR 642.11
 
 65
 
 837.0
 
 Arbeitslosenversicherung
-
-c.
-
-den für die Quellensteuer zuständigen Behörden, nach den Artikeln 88 und
-100 des Bundesgesetzes vom 14. Dezember 1990380 über die direkte Bundessteuer sowie den entsprechenden kantonalen Bestimmungen;
 
 d.
 
@@ -4530,15 +4528,14 @@ e.
 den Strafuntersuchungsbehörden, wenn die Anzeige oder die Abwendung
 eines Verbrechens die Datenbekanntgabe erfordert;
 
-ebis.382 dem Nachrichtendienst des Bundes (NDB) oder den Sicherheitsorganen
-der Kantone zuhanden des NDB, wenn die Voraussetzungen von Artikel 13a
-des Bundesgesetzes vom 21. März 1997383 über Massnahmen zur Wahrung
-der inneren Sicherheit (BWIS) erfüllt sind;
+ebis.382 dem Nachrichtendienst das Bundes (NDB) oder den Sicherheitsorganen
+der Kantone zuhanden des NDB, wenn eine konkrete Bedrohung der inneren
+oder äusseren Sicherheit nach Artikel 19 Absatz 2 des Nachrichtendienstgesetzes vom 25. September 2015383 gegeben ist;
 f.
 
-380
 381
 382
+
 383
 384
 385
@@ -4559,15 +4556,15 @@ Abklärung eines Verbrechens oder eines Vergehens erforderlich sind,
 5. Steuerbehörden, wenn die Daten für die Anwendung der Steuergesetze
 erforderlich sind,
 6.385 den Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 ZGB386;
-7.387 den Ausländerbehörden, wenn die Daten für den Vollzug des Bundesgesetzes vom 16. Dezember 2005388 über die Ausländerinnen und Ausländer sowie zum Vollzug des Abkommens vom 21. Juni 1999389 zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die
+387
+7. den Ausländerbehörden, wenn die Daten für den Vollzug des Bundesgesetzes vom 16. Dezember 2005388 über die Ausländerinnen und Ausländer sowie zum Vollzug des Abkommens vom 21. Juni 1999389 zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die
 Freizügigkeit samt Anhängen und Protokollen sowie der dazugehörigen
 schweizerischen Ausführungsgesetzgebung notwendig sind,
 
-SR 642.11
 SR 431.01
-Eingefügt durch Anhang Ziff. 14 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-SR 120
+Eingefügt durch Anhang Ziff. 14 des BG vom 23. Dez. 2011 (AS 2012 3745;
+BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 20 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+SR 121
 SR 281.1
 Eingefügt durch Anhang Ziff. 32 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 SR 210
@@ -4580,8 +4577,7 @@ Arbeitslosenversicherungsgesetz
 
 837.0
 
-8.390 dem NDB oder den Sicherheitsorganen der Kantone zuhanden des
-NDB, wenn die Voraussetzungen von Artikel 13a BWIS erfüllt sind.391
+8.390 …391
 2 Die
 
 zur Bekämpfung der Schwarzarbeit erforderlichen Daten dürfen von den
@@ -4620,6 +4616,7 @@ rat kann die Erhebung einer Gebühr vorsehen, wenn besonders aufwendige Arbeiten
 erforderlich sind.
 
 390
+
 391
 392
 393
@@ -4628,8 +4625,9 @@ erforderlich sind.
 396
 397
 
-Eingefügt durch Anhang Ziff. 14 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
+Eingefügt durch Anhang Ziff. 14 des BG vom 23. Dez. 2011 (AS 2012 3745;
+BBl 2007 5037, 2010 7841). Aufgehoben durch Anhang Ziff. II 20 des Nachrichtendienstgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Sept. 2017 (AS 2017 4095;
+BBl 2014 2105).
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3453; BBl 2002 803).
 SR 822.41
@@ -4831,8 +4829,8 @@ Fassung Absatz gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April
 (AS 2011 1167; BBl 2008 7733).
 SR 313.0
 Aufgehoben durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II
-185 910, 1994 V 921,
+des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921,
 1999 4523).
 
 Arbeitslosenversicherungsgesetz
@@ -4874,7 +4872,7 @@ b.
 bezeichnen die zuständigen Amtsstellen und Beschwerdeinstanzen;
 
 c.423 richten regionale Arbeitsvermittlungszentren nach Artikel 85b ein;
-d.424 setzen tripartite Kommissionen nach Artikel 85c425 ein;
+
 418
 
 419
@@ -4883,7 +4881,6 @@ d.424 setzen tripartite Kommissionen nach Artikel 85c425 ein;
 421
 422
 423
-424
 
 Fassung gemäss Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
@@ -4898,8 +4895,6 @@ Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kanton
 Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
 Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 (AS 1996 273; BBl 1994 I 340).
-Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
-(AS 1996 273; BBl 1994 I 340).
 
 71
 
@@ -4907,6 +4902,7 @@ Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 
 Arbeitslosenversicherung
 
+d.424 setzen tripartite Kommissionen nach Artikel 85c425 ein;
 e.426 erlassen die Verfahrensvorschriften;
 f.427 sorgen für eine wirksame Zusammenarbeit der für die Versicherung und für
 die Arbeitsvermittlung zuständigen Stellen;
@@ -4928,13 +4924,8 @@ Art. 117
 Obligationenrecht
 
 …434
-Art. 117a435
 
-Bundesgesetz über die berufliche Alters-, Hinterlassenen- und
-Invalidenvorsorge
-
-…436
-
+424
 425
 426
 427
@@ -4945,11 +4936,11 @@ Invalidenvorsorge
 432
 433
 434
-435
-436
 
 72
 
+Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
+(AS 1996 273; BBl 1994 I 340).
 Heute: nach Art. 85d.
 Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 (AS 1996 273; BBl 1994 I 340).
@@ -4966,14 +4957,17 @@ Die Änderung kann unter AS 1982 2184 konsultiert werden.
 Aufgehoben durch Ziff. II 46 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 Die Änderung kann unter AS 1982 2184 konsultiert werden.
-Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Juli 1997
-(AS 1996 273, 1997 60 Ziff. II 1 806; BBl 1994 I 340).
-Die Änderung kann
-unter AS 1996 273 konsultiert werden.
 
 Arbeitslosenversicherungsgesetz
 
+Art. 117a435
+
 837.0
+
+Bundesgesetz über die berufliche Alters-, Hinterlassenen- und
+Invalidenvorsorge
+
+…436
 
 2. Abschnitt: Aufhebung bisherigen Rechts
 Art. 118
@@ -5005,7 +4999,8 @@ Anerkannte Kassen444
 
 Von den beim Inkrafttreten dieses Gesetzes bereits bestehenden Kassen gelten ohne
 neues Anerkennungsverfahren weiterhin als anerkannt:
-
+435
+436
 437
 438
 439
@@ -5015,14 +5010,10 @@ neues Anerkennungsverfahren weiterhin als anerkannt:
 443
 444
 
-a.
-
-die öffentlichen Kassen, deren Träger ein Kanton ist und deren Tätigkeitsbereich sich auf den ganzen Kanton erstreckt;
-
-b.
-
-die Verbandskassen mit Ausnahme der Betriebskassen.
-
+Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Juli 1997
+(AS 1996 273, 1997 60 Ziff. II 1 806; BBl 1994 I 340).
+Die Änderung kann
+unter AS 1996 273 konsultiert werden.
 [AS 1977 208, 1982 166 1894]
 [AS 1951 1163, 1959 537, 1965 321 Art. 61, 1967 25, 1968 90, 1973 1535, 1975 1078
 Ziff. I, II, VI, 1977 208 Art. 38 Abs. 1 Bst. a, 1982 1209]
@@ -5042,6 +5033,14 @@ in Kraft seit 1. Jan. 2006 (AS 2005 5427; BBl 2005 759).
 837.0
 
 Arbeitslosenversicherung
+
+a.
+
+die öffentlichen Kassen, deren Träger ein Kanton ist und deren Tätigkeitsbereich sich auf den ganzen Kanton erstreckt;
+
+b.
+
+die Verbandskassen mit Ausnahme der Betriebskassen.
 
 Art. 120a445
 
@@ -5077,8 +5076,6 @@ Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Freizügigkeitsabk
 
 450
 
-451
-
 74
 
 a.
@@ -5088,10 +5085,6 @@ Verordnung (EG) Nr. 883/2004449;
 b.
 
 Verordnung (EG) Nr. 987/2009450;
-
-c.
-
-Verordnung (EWG) Nr. 1408/71451;
 
 Eingefügt durch Ziff. I 5 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
 in Kraft seit 1. Jan. 2006 (AS 2005 5427; BBl 2005 759).
@@ -5106,17 +5099,18 @@ Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom
 Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom
 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit,
 (SR 0.831.109.268.11).
-Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen
-Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw.
-des revidierten EFTA-Übereinkommens.
 
 Arbeitslosenversicherungsgesetz
 
+c.
+
+Verordnung (EWG) Nr. 1408/71451;
+
 d.
 
-837.0
-
 Verordnung (EWG) Nr. 574/72452.
+
+837.0
 
 2 In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der
 
@@ -5151,9 +5145,12 @@ Europäischen Gemeinschaft», «Staaten der Europäischen Union» und «Staaten 
 Europäischen Gemeinschaft» im vorliegenden Gesetz bezeichnen die Staaten, für die
 das Freizügigkeitsabkommen gilt.
 
-452
+451
 
-Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
+Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen
+Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw.
+des revidierten EFTA-Übereinkommens.
+452 Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
 Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
 Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTAÜbereinkommens.
 453 SR 0.632.31

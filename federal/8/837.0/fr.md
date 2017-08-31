@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Loi fédérale du 25 juin 1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Loi sur l'assurance-chômage, LACI)"
 short: "LACI"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20170101-fr-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20170901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.0
 
 (Loi sur l’assurance-chômage, LACI)
-du 25 juin 1982 (Etat le 1er janvier 2017)
+du 25 juin 1982 (Etat le 1er septembre 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 34ter, al. 1, let. a et e, et 34novies de la constitution1,2
@@ -4679,10 +4679,10 @@ e.
 aux autorités d’instruction pénale, lorsqu’il s’agit de dénoncer ou de prévenir
 un crime;
 
-ebis.390au Service de renseignement de la Confédération (SRC) ou aux organes de
-sûreté cantonaux à l’intention du SRC, lorsque les conditions visées à
-l’art. 13a de la loi fédérale du 21 mars 1997 instituant des mesures visant au
-maintien de la sûreté intérieure (LMSI)391 sont remplies;
+ebis.390au Service de renseignement de la Confédération ou aux organes de sûreté
+des cantons à son intention, lorsqu’il existe une menace concrète pour la
+sûreté intérieure ou extérieure au sens de l’art. 19, al. 2, de la loi fédérale du
+25 septembre 2015 sur le renseignement391;
 f.
 
 383
@@ -4693,6 +4693,7 @@ f.
 388
 389
 390
+
 391
 
 66
@@ -4701,7 +4702,6 @@ dans des cas d’espèce et sur demande écrite et motivée:
 1. aux autorités compétentes en matière d’aide sociale, lorsqu’elles leur
 sont nécessaires pour fixer ou modifier des prestations, en exiger la restitution ou prévenir des versements indus,
 2. aux tribunaux civils, lorsqu’elles leur sont nécessaires pour régler un litige relevant du droit de la famille ou des successions,
-
 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2772; FF 2000 219).
 RS 830.1
@@ -4712,9 +4712,11 @@ Introduite par le ch. 3 de l’annexe à la LF du 14 déc. 2012, en vigueur depu
 RS 142.20
 RS 642.11
 RS 431.01
-Introduite par le ch. 14 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-RS 120
+Introduite par le ch. 14 de l’annexe à la LF du 23 déc. 2011 (RO 2012 3745;
+FF 2007 4773, 2010 7147). Nouvelle teneur selon le ch. II 20 de l’annexe à la LF du
+25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095;
+FF 2014 2029).
+RS 121
 
 L sur l’assurance-chômage
 
@@ -4735,8 +4737,8 @@ al. 4, CC394,
 sur les étrangers396 et l’accord du 21 juin 1999 entre la Confédération
 suisse, d’une part, et la Communauté européenne et ses Etats membres,
 d’autre part, sur la libre circulation des personnes397, y compris les
-annexes, les protocoles et les dispositions d’exécution suisses,
-8.398 au SRC ou aux organes de sûreté cantonaux à l’intention du SRC lorsque les conditions visées à l’art. 13a de la LMSI sont remplies.399
+annexes, les protocoles et les dispositions d’exécution suisses;
+8.398 …399
 2 Les données nécessaires à la lutte contre le travail au noir peuvent être communiquées conformément aux art. 11 et 12 de la loi du 17 juin 2005 sur le travail au
 noir400.401
 2bis Les caisses de chômage publiques et privées peuvent communiquer aux organes
@@ -4758,6 +4760,7 @@ gation à l’art. 33 LPGA:405
 396
 397
 398
+
 399
 400
 401
@@ -4774,8 +4777,8 @@ Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2
 (RO 2011 1167; FF 2008 7029).
 RS 142.20
 RS 0.142.112.681
-Introduit par le ch. 14 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+Introduit par le ch. 14 de l’annexe à la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4773,
+2010 7147). Abrogé par le ch. II 20 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3453; FF 2002 763).
 RS 822.41
@@ -4842,8 +4845,8 @@ Art. 99409
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3453; FF 2002 763).
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 25 sept. 2015 (Assurance-accidents
-et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008
-5365, 2014 7691).
+et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375;
+FF 2008 5365, 2014 7691).
 Introduit par le ch. 8 de l’annexe à la LF du 19 juin 1992 sur l’assurance militaire, en
 vigueur depuis le 1er janv. 1994 (RO 1993 3043; FF 1990 III 189).
 RS 833.1
