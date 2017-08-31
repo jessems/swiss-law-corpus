@@ -4,8 +4,8 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Verordnung des BBL vom 10. September 2014 über die Bezeichnung von europäischen Durchführungsrechtsakten und delegierten Rechtsakten betreffend Bauprodukte"
 lang: "de"
-version: "2016-05-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20160524/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20160524-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Verordnung des BBL
 über die Bezeichnung von europäischen
 Durchführungsrechtsakten und delegierten Rechtsakten
 betreffend Bauprodukte
-vom 10. September 2014 (Stand am 24. Mai 2016)
+vom 10. September 2014 (Stand am 1. September 2017)
 
 Das Bundesamt für Bauten und Logistik (BBL),
-nach Anhörung des Staatssekretariats für Wirtschaft (SECO)
+nach Anhörung des Staatssekretariats für Wirtschaft
 und der Eidgenössischen Kommission für Bauprodukte,
 gestützt auf die Artikel 2 Absatz 1, 3, 4 Absatz 2, 9 Absatz 4
 und 20 Absätze 2 und 3 der Bauprodukteverordnung vom 27. August 20141
@@ -93,65 +93,64 @@ Kategorie
 
 Erlass der Europäischen Union
 
-Festlegung von Leistungsklassen Delegierte Verordnung (EU) 2016/364 der Kommission vom
+Festlegung von Leistungsklassen
 in Bezug auf die wesentlichen
-1. Juli 2015 über die Klassifizierung des Brandverhaltens
 Merkmale eines Bauproduktes
-von Bauprodukten im Einklang mit der Verordnung (EU)
-Nr. 305/2011 des Europäischen Parlaments und Rates;
 (Art. 3 Bst. a BauPV)
-ABl L 68 vom 15.3.2016, S. 4
-Einordnung von Bauprodukten
-ohne Prüfung in bestimmte
-Leistungsstufen oder -klassen
-(Art. 3 Bst. b BauPV)
 
-Delegierte Verordnung (EU) Nr. 1293/2014 der Kommission
-vom 17. Juli 2014 über die Bedingungen für die ohne Prüfung erfolgende Klassifizierung von Putzträgern und Putzprofilen aus Metall für Innenputze, für die die harmonisierte
-Norm EN 13658-1 gilt, von Putzträgern und Putzprofilen aus
-Metall für Aussenputze, für die die harmonisierte Norm EN
-13658-2 gilt, und von Hilfs- und Zusatzprofilen aus Metall,
-für die die harmonisierte Norm EN 14353 gilt, in Bezug auf
-ihr Brandverhalten; ABl. L 349 vom 5.12.2014, S. 29
+Delegierte Verordnung (EU) 2017/959 der Kommission
+vom 24. Februar 2017 über die Klassifizierung der Leistung
+hinsichtlich der horizontalen Setzung und der KurzzeitWasseraufnahme von an der Verwendungsstelle hergestellten und in den Anwendungsbereich der Norm EN 15101-1
+fallenden Wärmedämmstoffprodukten aus Zellulosefüllstoff
+(LCFI) gemäss der Verordnung (EU) Nr. 305/2011 des
+Europäischen Parlaments und des Rates; ABl L 145 vom
+8.6.2017, S. 1.
 
-Einordnung von Bauprodukten
-ohne Prüfung in bestimmte
-Leistungsstufen oder -klassen
-(Art. 3 Bst. b BauPV)
+Festlegung von Leistungsklassen
+in Bezug auf die wesentlichen
+Merkmale eines Bauproduktes
+(Art. 3 Bst. a BauPV)
 
-Delegierte Verordnung (EU) Nr. 1292/2014 der Kommission
-vom 17. Juli 2014 über die Bedingungen für die ohne Prüfung erfolgende Klassifizierung bestimmter unter die Norm
-EN 14342 fallender unbeschichteter Holzfussböden im
-Hinblick auf deren Brandverhalten; ABl. L 349 vom
-5.12.2014, S. 27
+Delegierte Verordnung (EU) 2016/364 der Kommission
+vom 1. Juli 2015 über die Klassifizierung des Brandverhaltens von Bauprodukten im Einklang mit der Verordnung
+(EU) Nr. 305/2011 des Europäischen Parlaments und Rates;
+ABl L 68 vom 15.3.2016, S. 4.
 
 Einordnung von Bauprodukten
-ohne Prüfung in bestimmte
-Leistungsstufen oder -klassen
+ohne Prüfung in bestimmte Leistungsstufen oder -klassen
 (Art. 3 Bst. b BauPV)
 
-Delegierte Verordnung (EU) Nr. 1291/2014 der Kommission
-vom 16. Juli 2014 über die Bedingungen für eine ohne
+Delegierte Verordnung (EU) Nr. 1293/2014 der Kommission vom 17. Juli 2014 über die Bedingungen für die ohne
+Prüfung erfolgende Klassifizierung von Putzträgern und
+Putzprofilen aus Metall für Innenputze, für die die harmonisierte Norm EN 13658-1 gilt, von Putzträgern und Putzprofilen aus Metall für Aussenputze, für die die harmonisierte
+Norm EN 13658-2 gilt, und von Hilfs- und Zusatzprofilen
+aus Metall, für die die harmonisierte Norm EN 14353 gilt,
+in Bezug auf ihr Brandverhalten; ABl. L 349 vom
+5.12.2014, S. 29.
+
+Einordnung von Bauprodukten
+ohne Prüfung in bestimmte Leistungsstufen oder -klassen
+(Art. 3 Bst. b BauPV)
+
+Delegierte Verordnung (EU) Nr. 1292/2014 der Kommission vom 17. Juli 2014 über die Bedingungen für die ohne
+Prüfung erfolgende Klassifizierung bestimmter unter die
+Norm EN 14342 fallender unbeschichteter Holzfussböden
+im Hinblick auf deren Brandverhalten; ABl. L 349 vom
+5.12.2014, S. 27.
+
+Einordnung von Bauprodukten
+ohne Prüfung in bestimmte Leistungsstufen oder -klassen
+(Art. 3 Bst. b BauPV)
+
+Delegierte Verordnung (EU) Nr. 1291/2014 der Kommission vom 16. Juli 2014 über die Bedingungen für eine ohne
 weitere Prüfungen vorgenommene Einstufung von Holzwerkstoffen gemäss der Norm EN 13986 sowie von Innenund Aussenbekleidungen aus Massivholz gemäss der Norm
 EN 14915 im Hinblick auf ihr Brandschutzvermögen, wenn
-sie für Wand- und Deckenbekleidungen verwendet werden;
-ABl. L 349 vom 5.12.2014, S. 25
 
-Festlegung der für Bauprodukte Delegierter Beschluss (EU) 2015/1959 der Kommission vom
-bzw. Familien von Bauproduk- 1. Juli 2015 über die anwendbaren Systeme zur Bewertung
-ten oder für ein bestimmtes
-und Überprüfung der Leistungsbeständigkeit von Produkten
-wesentliches Merkmal anzuwen- für die Abwasserentsorgung und -behandlung im Einklang
-denden Systeme zur Bewertung mit der Verordnung (EU) Nr. 305/2011 des Europäischen
-und Überprüfung der Leistungs- Parlaments und des Rates; ABl L 284 vom 30.10.2015,
-beständigkeit
-S. 184
-(Art. 4 Abs. 2 BauPV)
 9
 10
 
-Ursprünglich: Anhang. Fassung gemäss Ziff. I der V des BBL vom 4. Mai 2016, in Kraft
-seit 24. Mai 2016 (AS 2016 1413).
+Ursprünglich: Anhang. Fassung gemäss Ziff. I der V des BBL vom 9. Aug. 2017, in Kraft
+seit 1. Sept. 2017 (AS 2017 4045).
 SR 933.0
 
 3
@@ -164,32 +163,58 @@ Baugewerbe
 
 Erlass der Europäischen Union
 
-Festlegung der für Bauprodukte Delegierter Beschluss (EU) 2015/1958 der Kommission vom
-bzw. Familien von Bauproduk- 1. Juli 2015 über die anwendbaren Systeme zur Bewertung
-ten oder für ein bestimmtes
-und Überprüfung der Leistungsbeständigkeit von Geosynthewesentliches Merkmal anzuwen- tics und verwandten Produkten im Einklang mit der Verorddenden Systeme zur Bewertung nung (EU) Nr. 305/2011 des Europäischen Parlaments und
-und Überprüfung der Leistungs- des Rates; ABl L 284 vom 30.10.2015, S. 181
-beständigkeit
+sie für Wand- und Deckenbekleidungen verwendet werden;
+ABl. L 349 vom 5.12.2014, S. 25.
+Festlegung der für Bauprodukte
+bzw. Familien von Bauprodukten oder für ein bestimmtes wesentliches Merkmal anzuwendenden Systeme zur Bewertung und
+Überprüfung der Leistungsbeständigkeit
 (Art. 4 Abs. 2 BauPV)
-Festlegung der für Bauprodukte Delegierter Beschluss (EU) 2015/1936 der Kommission vom
-bzw. Familien von Bauproduk- 8. Juli 2015 über die anwendbaren Systeme zur Bewertung
-ten oder für ein bestimmtes
-und Überprüfung der Leistungsbeständigkeit von Belüfwesentliches Merkmal anzuwen- tungskanälen und -rohren zur Belüftung im Einklang mit der
-denden Systeme zur Bewertung Verordnung (EU) Nr. 305/2011 des Europäischen Parlaund Überprüfung der Leistungs- ments und des Rates; ABl. L 282 vom 28.10.2015, S. 34
-beständigkeit
+
+Delegierter Beschluss (EU) 2015/1959 der Kommission
+vom 1. Juli 2015 über die anwendbaren Systeme zur Bewertung und Überprüfung der Leistungsbeständigkeit von
+Produkten für die Abwasserentsorgung und -behandlung im
+Einklang mit der Verordnung (EU) Nr. 305/2011 des
+Europäischen Parlaments und des Rates; ABl L 284 vom
+30.10.2015, S. 184.
+
+Festlegung der für Bauprodukte
+bzw. Familien von Bauprodukten oder für ein bestimmtes wesentliches Merkmal anzuwendenden Systeme zur Bewertung und
+Überprüfung der Leistungsbeständigkeit
 (Art. 4 Abs. 2 BauPV)
-Bedingungen für die ZurverDelegierte Verordnung (EU) Nr. 157/2014 der Kommission
-fügungstellung einer Leistungs- vom 30. Oktober 2013 über die Bedingungen für die Zurvererklärung von Bauprodukten auf fügungstellung einer Leistungserklärung
-einer Webseite
-von Bauprodukten auf einer Website, ABl. L 52 vom
+
+Delegierter Beschluss (EU) 2015/1958 der Kommission
+vom 1. Juli 2015 über die anwendbaren Systeme zur Bewertung und Überprüfung der Leistungsbeständigkeit von
+Geosynthetics und verwandten Produkten im Einklang mit
+der Verordnung (EU) Nr. 305/2011 des Europäischen
+Parlaments und des Rates; ABl L 284 vom 30.10.2015,
+S. 181.
+
+Festlegung der für Bauprodukte
+bzw. Familien von Bauprodukten oder für ein bestimmtes wesentliches Merkmal anzuwendenden Systeme zur Bewertung und
+Überprüfung der Leistungsbeständigkeit
+(Art. 4 Abs. 2 BauPV)
+
+Delegierter Beschluss (EU) 2015/1936 der Kommission
+vom 8. Juli 2015 über die anwendbaren Systeme zur Bewertung und Überprüfung der Leistungsbeständigkeit von
+Belüftungskanälen und -rohren zur Belüftung im Einklang
+mit der Verordnung (EU) Nr. 305/2011 des Europäischen
+Parlaments und des Rates; ABl. L 282 vom 28.10.2015,
+S. 34.
+
+Bedingungen für die Zurverfügungstellung einer Leistungserklärung von Bauprodukten
+auf einer Webseite
 (Art. 9 Abs. 4 Bst. a BauPV)
-21.2.2014, S. 1
+
+Delegierte Verordnung (EU) Nr. 157/2014 der Kommission
+vom 30. Oktober 2013 über die Bedingungen für die
+Zurverfügungstellung einer Leistungserklärung
+von Bauprodukten auf einer Website, ABl. L 52 vom
+21.2.2014, S. 1.
+
 Festlegung des Formates von
-Europäischen Technischen
-Bewertungen
+Durchführungsverordnung (EU) Nr. 1062/2013 der KomEuropäischen Technischen Bewer- mission vom 30. Oktober 2013 über das Format der Europäischen Technischen Bewertung für Bauprodukte,
+tungen
+ABl. L 289 vom 31.10.2013, S. 42.
 (Art. 20 Abs. 2 BauPV)
 
 4
-
-Durchführungsverordnung (EU) Nr. 1062/2013 der Kommission vom 30. Oktober 2013 über das Format der Europäischen Technischen Bewertung für Bauprodukte, ABl. L 289
-vom 31.10.2013, S. 42
