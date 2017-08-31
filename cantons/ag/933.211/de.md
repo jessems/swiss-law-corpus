@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.211"
 title: "Verordnung zum Jagdgesetz des Kantons Aargau"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.211/versions/2065/show_as_json"
+version: "2017-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.211/versions/2449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1446"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Jagdgesetz des Kantons Aargau
 
 (Jagdverordnung des Kantons Aargau, AJSV)
 
-Vom 23.09.2009 (Stand 01.01.2015)
+Vom 23.09.2009 (Stand 01.09.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -41,7 +41,7 @@ beschliesst:
 
 <sup>1</sup> Die Mindestgrösse für ein Jagdrevier beträgt 200 Hektaren.
 
-<sup>2</sup> Änderungen der Reviergrenzen können auf Beginn einer neuen Pachtperiode vorgenommen werden. Anträge der Jagdgesellschaften und der betroffenen Gemeinden auf Änderungen der Reviergrenzen sind der Fachstelle spätestens ein Jahr vor Beginn der neuen Pachtperiode mit Begründung einzureichen.
+<sup>2</sup> Änderungen der Reviergrenzen können auf Beginn einer neuen Pachtperiode vorgenommen werden. Anträge der Jagdgesellschaften und der betroffenen Gemeinden auf Änderungen der Reviergrenzen sind der Fachstelle spätestens zwei Jahre vor Beginn der neuen Pachtperiode mit Begründung einzureichen. \*
 
 <sup>3</sup> Bei wesentlichen und dauerhaften Veränderungen können Reviergrenzen auch während der Pachtperiode angepasst werden.
 
@@ -121,9 +121,9 @@ beschliesst:
 
 <sup>1</sup> Die Jagdpässe werden von der Fachstelle abgegeben.
 
-<sup>2</sup> Kandidierende für die Jagdprüfung mit bestandener praktischer Prüfung können maximal sechs Tagesjagdpässe oder einen Mehrtagesjagdpass beziehen.
+<sup>2</sup> Kandidierende für die Jagdprüfung mit bestandener praktischer Prüfung können maximal sechs Tagesjagdpässe oder einen Mehrtagesjagdpass pro Kalenderjahr beziehen. \*
 
-<sup>3</sup> Jagdgäste ohne anerkannten Jagdfähigkeitsausweis, die sich über ausreichende jagdliche Erfahrung ausweisen, können maximal drei Tagesjagdpässe beziehen.
+<sup>3</sup> Jagdgäste ohne anerkannten Jagdfähigkeitsausweis, die sich über ausreichende jagdliche Erfahrung ausweisen, können maximal drei Tagesjagdpässe pro Kalenderjahr beziehen. \*
 
 <sup>4</sup> Jagdgäste mit gültigen Jagdpässen angrenzender Kantone haben keinen zusätzlichen aargauischen Jagdpass zu beziehen, wenn der Nachweis der Schiessfertigkeit gemäss § 12 erbracht ist.
 
@@ -141,11 +141,11 @@ beschliesst:
 
 ###### § 12 Nachweis Schiessfertigkeit (§ 8 AJSG)
 
-<sup>1</sup> Der Nachweis der Schiessfertigkeit ist alle vier Jahre zu erbringen.
+<sup>1</sup> Der Nachweis der Schiessfertigkeit ist jedes Jahr zu erbringen. Er ist gültig bis Ende des folgenden Kalenderjahrs. \*
 
-<sup>2</sup> Die Fachstelle legt in Zusammenarbeit mit dem Aargauischen Jagdschutzverein die Anforderungen an den Nachweis fest.
+<sup>2</sup> Es gelten die Anforderungen des eidgenössischen Treffsicherheitsnachweises. \*
 
-<sup>3</sup> Die Organisation des Übungsschiessens und die Ausstellung des Nachweises kann dem Aargauischen Jagdschutzverein übertragen werden.
+<sup>3</sup> … \*
 
 <sup>4</sup> Gleichwertige Nachweise anderer Kantone, eines deutschen oder österreichischen Bundeslands sowie des Fürstentums Liechtenstein werden anerkannt.
 
@@ -169,7 +169,7 @@ beschliesst:
 
 ###### § 15 Jagdmethoden (§ 14 AJSG)
 
-<sup>1</sup> Bewegungsjagden (Treib- und Drückjagden) sind vom 1. Oktober bis 31. Dezember, für die Jagd auf Wildschweine bis 31. Januar erlaubt. Sie sind effizient und in der Anzahl zurückhaltend durchzuführen.
+<sup>1</sup> Bewegungsjagden (Treib- und Drückjagden) sind vom 1. Oktober bis 31. Dezember, für die Jagd auf Wildschweine bis 31. Januar erlaubt. Sie sind effizient und in der Anzahl zurückhaltend durchzuführen. Kleinräumige Drückjagden auf Wildschweine sind in landwirtschaftlichen Kulturen zur Verhütung von Wildschäden ganzjährig erlaubt. \*
 
 <sup>2</sup> Die Beizjagd (Falknerei) dürfen Personen ausüben, die eine Schweizerische Falknerprüfung abgelegt haben, im Kanton Aargau jagdberechtigt sind und für das betretene Jagdrevier eine Jagdkarte besitzen. Das freie Fliegenlassen von Greifvögeln gilt als Beizjagd.
 
@@ -177,13 +177,13 @@ beschliesst:
 
 ###### § 16 Jagdwaffen, Munition und Hilfsmittel (§ 14 AJSG)
 
-<sup>1</sup> Jagdwaffen und Munition müssen auf die geeignete Distanz tödlich wirken. Die Maximaldistanz für Schrotschüsse beträgt 30 m. Für Jagdkugelpatronen gelten folgende Anforderungen:
+<sup>1</sup> Jagdwaffen und Munition müssen auf die geeignete Distanz tödlich wirken. Die Maximaldistanz für Schrotschüsse beträgt 30 m und für Flintenlaufgeschosse 50 m. Für Jagdkugelpatronen gelten eine Maximaldistanz von 200 m sowie folgende weitere Anforderungen: \*
 
 - a) \* für Hirsch und Wildschwein mindestens 2000 Joule Auftreffenergie auf 200 m,
 - b) für Gämse mindestens 1500 Joule Auftreffenergie auf 150 m,
 - c) für Reh mindestens 1000 Joule Auftreffenergie auf 100 m.
 
-<sup>2</sup> Das Rehwild darf nur in den Monaten November und Dezember mit Schrot beschossen werden.
+<sup>2</sup> Das Rehwild darf nur in den Monaten Oktober bis Dezember mit Schrot beschossen werden. \*
 
 <sup>3</sup> Wildschweine dürfen mit Kugel oder Flintenlaufgeschoss, Frischlinge auch mit Schrot beschossen werden.
 
@@ -201,7 +201,7 @@ beschliesst:
 
 <sup>2</sup> Als Stöberhunde sind ausser Deutschen Wachtelhunden, Spaniels, Laufhunden/Bracken nur Jagdhunde mit einer Risthöhe bis 42 cm zugelassen. Diese Einschränkung gilt nicht für die Wasserjagd.
 
-<sup>3</sup> Die Verwendung von spur- und fährtenlauten Stöberhunden ist in der Zeit vom 1. Oktober bis 31. Dezember erlaubt. Für die Wasserjagd können Jagdhunde vom 1. September bis 31. Januar eingesetzt werden.
+<sup>3</sup> Die Verwendung von spur- und fährtenlauten Stöberhunden ist vom 1. Oktober bis 31. Dezember erlaubt. Für die Wasserjagd können Jagdhunde vom 1. September bis Ende Februar eingesetzt werden. \*
 
 <sup>4</sup> Die Baujagd ist nur mit einem am Kunstbau eingeübten Bodenhund zulässig.
 
@@ -217,7 +217,7 @@ beschliesst:
 
 ###### § 19 Einschränkungen der Jagd (§ 16 AJSG)
 
-<sup>1</sup> In Wohn- und Ökonomiegebäuden und deren nächster Umgebung, in Friedhöfen, Baumschulen, Park- und Gartenanlagen sowie in eingezäunten Anlagen des Wein-, Obst-, Gemüse- und Beerenbaus ist die Jagd ohne Bewilligung der Grundeigentümerinnen und Grundeigentümer beziehungsweise der für die Bewirtschaftung des Grundeigentums zuständigen Personen verboten.
+<sup>1</sup> In Wohn- und Ökonomiegebäuden und deren nächster Umgebung (50 m), in Friedhöfen, Baumschulen, Park- und Gartenanlagen sowie in eingezäunten Anlagen des Wein-, Obst-, Gemüse- und Beerenbaus ist die Jagd ohne Bewilligung der Grundeigentümerinnen und Grundeigentümer beziehungsweise der für die Bewirtschaftung des Grundeigentums zuständigen Personen verboten. \*
 
 # 3. Arten- und Lebensraumschutz
 
@@ -228,13 +228,15 @@ beschliesst:
 - a) der Baummarder (Edelmarder),
 - b) die Waldschnepfe.
 
-<sup>2</sup> Weibliche Wildschweine (Bachen) sind vom 1. April bis 30. September geschützt, solange die sie begleitenden Frischlinge gestreift sind. Leitbachen sind zu schonen.
+<sup>2</sup> Weibliche Wildschweine (Bachen) sind vom 1. April bis 30. September geschützt, solange sie laktierend sind. Leitbachen sind zu schonen. \*
 
-###### § 21 Leinenpflicht für Hunde (§ 19 AJSG)
+###### § 21 Schutz vor Störungen (§ 19 AJSG) \*
 
 <sup>1</sup> Hunde sind im Wald und am Waldrand vom 1. April bis 31. Juli an der Leine zu führen. In der übrigen Zeit können Hunde auf Waldstrassen unter direkter Aufsicht ohne Leine geführt werden.
 
 <sup>2</sup> Für Jagd- und Polizeihunde beim Einsatz und bei der Ausbildung gelten diese Einschränkungen nicht.
+
+<sup>3</sup> Anlässe zur Prüfungsvorbereitung sowie Prüfungen von Katastrophen- und Sanitätshunden dürfen im Wald und am Waldrand vom 1. August bis 31. März durchgeführt werden. Sie sind mit der Fachstelle und der örtlichen Jagdgesellschaft vorgängig abzusprechen. \*
 
 ###### § 22 Streunende Hunde und Katzen (§ 19 AJSG)
 
@@ -255,9 +257,9 @@ beschliesst:
 <sup>2</sup> [^5]Selbsthilfemassnahmen dürfen gegen folgende Wildtiere ergriffen werden:
 
 - a) Dachs, Fuchs, Steinmarder, Marderhund und Waschbär (Haarraubwild),
-- b) Rabenkrähe, Elster, Eichelhäher, Ringeltaube, Türkentaube, verwilderte Haustaube, Haussperling, Star und Amsel (Vögel).
+- b) \* Rabenkrähe, Saatkrähe, Elster, Eichelhäher, Ringeltaube, Türkentaube, verwilderte Haustaube, Star und Amsel (Vögel).
 
-<sup>3</sup> [^6]In Wohn- und Ökonomiegebäuden und deren nächster Umgebung, nicht aber im Wald, sind Selbsthilfemassnahmen gegen Haarraubwild und Vögel zulässig.
+<sup>3</sup> [^6]In Wohn- und Ökonomiegebäuden und deren nächster Umgebung (50 m), nicht aber im Wald, sind Selbsthilfemassnahmen gegen Haarraubwild und Vögel zulässig. \*
 
 <sup>4</sup> [^7]In Friedhöfen, Baumschulen, Park- und Gartenanlagen, Anlagen des Wein-, Obst-, Gemüse- und Beerenbaus sowie Getreide- und Saatfeldern, nicht aber im Wald, sind Selbsthilfemassnahmen gegen Vögel zulässig.
 
@@ -305,7 +307,7 @@ beschliesst:
 
 ###### § 30 Fehlabschüsse (§ 36 AJSG)
 
-<sup>1</sup> Ein Fehlabschuss gemäss § 36 Abs. 4 AJSG liegt nur vor, wenn im Rahmen der Wildschweinbejagung vom 1. April bis 30. September versehentlich ein von gestreiften Frischlingen begleitetes Muttertier erlegt wird.
+<sup>1</sup> Ein Fehlabschuss gemäss § 36 Abs. 4 AJSG liegt nur vor, wenn im Rahmen der Wildschweinbejagung vom 1. April bis 30. September versehentlich eine laktierende Bache erlegt wird. \*
 
 <sup>2</sup> Die betreffende Jägerin oder der betreffende Jäger meldet Fehlabschüsse der Fachstelle innert zwei Arbeitstagen schriftlich. Die betreffende Jagdgesellschaft bestätigt mit ihrem Visum, dass sie von der Meldung Kenntnis genommen hat.
 
@@ -345,15 +347,49 @@ Dr. Grünenfelder
 | 23.09.2009 | 01.01.2011 | § 16 Abs. 1, lit. a) | geändert | 2009 S. 337 |
 | 23.09.2009 | 01.01.2011 | § 24 Abs. 5 | geändert | 2009 S. 337 |
 | 17.12.2014 | 01.01.2015 | § 25 Abs. 1 | geändert | 2014/6-22 |
+| 14.06.2017 | 01.09.2017 | § 2 Abs. 2 | geändert | 2017/6-02 |
+| 14.06.2017 | 01.09.2017 | § 10 Abs. 2 | geändert | 2017/6-02 |
+| 14.06.2017 | 01.09.2017 | § 10 Abs. 3 | geändert | 2017/6-02 |
+| 14.06.2017 | 01.09.2017 | § 12 Abs. 1 | geändert | 2017/6-02 |
+| 14.06.2017 | 01.09.2017 | § 12 Abs. 2 | geändert | 2017/6-02 |
+| 14.06.2017 | 01.09.2017 | § 12 Abs. 3 | aufgehoben | 2017/6-02 |
+| 14.06.2017 | 01.09.2017 | § 15 Abs. 1 | geändert | 2017/6-02 |
+| 14.06.2017 | 01.09.2017 | § 16 Abs. 1 | geändert | 2017/6-02 |
+| 14.06.2017 | 01.09.2017 | § 16 Abs. 2 | geändert | 2017/6-02 |
+| 14.06.2017 | 01.09.2017 | § 17 Abs. 3 | geändert | 2017/6-02 |
+| 14.06.2017 | 01.09.2017 | § 19 Abs. 1 | geändert | 2017/6-02 |
+| 14.06.2017 | 01.09.2017 | § 20 Abs. 2 | geändert | 2017/6-02 |
+| 14.06.2017 | 01.09.2017 | § 21 | Titel geändert | 2017/6-02 |
+| 14.06.2017 | 01.09.2017 | § 21 Abs. 3 | eingefügt | 2017/6-02 |
+| 14.06.2017 | 01.09.2017 | § 24 Abs. 2, lit. b) | geändert | 2017/6-02 |
+| 14.06.2017 | 01.09.2017 | § 24 Abs. 3 | geändert | 2017/6-02 |
+| 14.06.2017 | 01.09.2017 | § 30 Abs. 1 | geändert | 2017/6-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.09.2009 | 01.01.2010 | Erstfassung | 2009 S. 322 |
+| § 2 Abs. 2 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 10 Abs. 2 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 10 Abs. 3 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 12 Abs. 1 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 12 Abs. 2 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 12 Abs. 3 | 14.06.2017 | 01.09.2017 | aufgehoben | 2017/6-02 |
+| § 15 Abs. 1 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 16 Abs. 1 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
 | § 16 Abs. 1, lit. a) | 23.09.2009 | 01.01.2011 | geändert | 2009 S. 337 |
+| § 16 Abs. 2 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 17 Abs. 3 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 19 Abs. 1 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 20 Abs. 2 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 21 | 14.06.2017 | 01.09.2017 | Titel geändert | 2017/6-02 |
+| § 21 Abs. 3 | 14.06.2017 | 01.09.2017 | eingefügt | 2017/6-02 |
+| § 24 Abs. 2, lit. b) | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 24 Abs. 3 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
 | § 24 Abs. 5 | 23.09.2009 | 01.01.2011 | geändert | 2009 S. 337 |
 | § 25 Abs. 1 | 17.12.2014 | 01.01.2015 | geändert | 2014/6-22 |
+| § 30 Abs. 1 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
 
 [^1]: SAR 933.200
 [^2]: Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
