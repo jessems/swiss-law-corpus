@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "521.13"
 title: "Verordnung über die Gebühren der Kantonspolizei"
 lang: "de"
-version: "2016-10-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/521.13/versions/962/show_as_json"
+version: "2017-09-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/521.13/versions/1188/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2091"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren der Kantonspolizei
 
 (Gebührentarif der Kantonspolizei)
 
-vom 10.12.2002 (Stand 01.10.2016)
+vom 10.12.2002 (Stand 01.09.2017)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -327,8 +327,8 @@ verordnet:
 - b) \* Für Suchaktionen werden in der Regel keine Kosten verrechnet, es sei denn, der Suchaktion liege ein vorwerfbares Verhalten zu Grunde (z.B. Irreführung der Rechtspflege). In diesem Fall kann der verursachenden Person in Anwendung der obigen Ansätze ein dem Verschulden angemessener Teil der entstandenen Kosten in Rechnung gestellt werden.
 - c) \* Zustellung von Betreibungsurkunden:
   -  Einfache Zustellung, je Zustellung
-  -  Zustellung mit Zuführung für jede eingesetzte Person, je Stunde
-  -  Für jedes eingesetzte Fahrzeug, je km
+  -  Zustellung mit Zuführung
+  -  …
 
 # (3.) III. Schlussbestimmung
 
@@ -486,6 +486,9 @@ Lf. Nr. / Abl. 821
 | 20.09.2016 | 01.10.2016 | Art. 17 Abs. 2, a), 3.1 | eingefügt | 1315 / 2016, S. 1242 |
 | 20.09.2016 | 01.10.2016 | Art. 17 Abs. 2, a), 3.2 | eingefügt | 1315 / 2016, S. 1242 |
 | 20.09.2016 | 01.10.2016 | Art. 17 Abs. 2, c) | eingefügt | 1315 / 2016, S. 1242 |
+| 27.06.2017 | 01.09.2017 | Art. 17 Abs. 2, c), 1. | geändert | 1340 / 2017, S. 811 |
+| 27.06.2017 | 01.09.2017 | Art. 17 Abs. 2, c), 2. | geändert | 1340 / 2017, S. 811 |
+| 27.06.2017 | 01.09.2017 | Art. 17 Abs. 2, c), 3. | aufgehoben | 1340 / 2017, S. 811 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -635,6 +638,9 @@ Lf. Nr. / Abl. 821
 | Art. 17 Abs. 2, a), 3.2 | 20.09.2016 | 01.10.2016 | eingefügt | 1315 / 2016, S. 1242 |
 | Art. 17 Abs. 2, b) | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
 | Art. 17 Abs. 2, c) | 20.09.2016 | 01.10.2016 | eingefügt | 1315 / 2016, S. 1242 |
+| Art. 17 Abs. 2, c), 1. | 27.06.2017 | 01.09.2017 | geändert | 1340 / 2017, S. 811 |
+| Art. 17 Abs. 2, c), 2. | 27.06.2017 | 01.09.2017 | geändert | 1340 / 2017, S. 811 |
+| Art. 17 Abs. 2, c), 3. | 27.06.2017 | 01.09.2017 | aufgehoben | 1340 / 2017, S. 811 |
 
 [^1]: bGS 521.1
 [^2]: Art. 23 Ziff. 1 des Konkordats über die Rechtshilfe und die Interkantonale Zusammenarbeit in Strafsachen (SR 351.71)
