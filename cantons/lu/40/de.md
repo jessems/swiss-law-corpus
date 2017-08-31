@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "40"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/54093/de"
+version: "2017-09-01"
+source: "https://www.lexfind.ch/tolv/54095/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10164"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 40
 Gesetz
 über die Verwaltungsrechtspflege
 (VRG)
-vom 3. Juli 1972 (Stand 1. September 2015)
+vom 3. Juli 1972 (Stand 1. September 2017)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971 1, *
@@ -101,7 +101,8 @@ Korporationsräte) und die andern Instanzen der Gemeindeverwaltungen;
 c.
 die Verwaltungs- und Rechtspflegeinstanzen der vermögensfähigen Verwaltungseinheiten des Kantons und der Gemeinden;
 d.
-die Instanzen privatrechtlicher Organisationen, soweit sie in Erfüllung öffentlich-rechtlicher Aufgaben Entscheide zu treffen haben, die sich unmittelbar bei einer kantonalen Behörde anfechten lassen;
+die Instanzen privatrechtlicher Organisationen, soweit sie in Erfüllung öffentlichrechtlicher Aufgaben Entscheide zu treffen haben, die sich unmittelbar bei einer
+kantonalen Behörde anfechten lassen;
 e. * das Kantonsgericht;
 f.
 die Schätzungskommission gemäss Enteignungsgesetz 3 und die andern verwaltungsgerichtlichen Instanzen des Kantons und der Gemeinden.
@@ -2375,7 +2376,7 @@ Nr. 40
 § 162
 
 1. Klagefälle
-Das Kantonsgericht beurteilt unter Vorbehalt von § 163 als Klageinstanz öffentlich-rechtliche Streitsachen: *
+Das Kantonsgericht beurteilt unter Vorbehalt von § 163 als Klageinstanz öffentlichrechtliche Streitsachen: *
 a.
 aus öffentlich-rechtlichen Verträgen;
 b.
@@ -2656,6 +2657,7 @@ a. * das Departement, dessen Aufgabenbereich die Sache zugeordnet ist, bei Aufsi
 b. * die Kollegialbehörden bei Aufsichtsbeschwerden gegen ihre Mitglieder;
 c.
 die entscheidende Behörde bei Aufsichtsbeschwerden gegen ihre instruierende Instanz;
+cbis. * die Dienststellenleiter der kantonalen Verwaltung bei Aufsichtsbeschwerden gegen unterstellte Angestellte,
 d.
 in den übrigen Fällen die vorgesetzte Behörde.
 2
@@ -2693,13 +2695,14 @@ und klärt den Sachverhalt ab.
 
 Die Beschwerdeinstanz trifft die erforderlichen Massnahmen. Sie kann angefochtene
 Amtshandlungen ändern oder aufheben.
-4
-
-Wird mutwillig eine unzulässige oder offensichtlich unbegründete Aufsichtsbeschwerde erhoben, können der beschwerdeführenden Person die Kosten des Verfahrens auferlegt werden. *
 
 Nr. 40
 
 43
+
+4
+
+Wird mutwillig eine unzulässige oder offensichtlich unbegründete Aufsichtsbeschwerde erhoben, können der beschwerdeführenden Person die Kosten des Verfahrens auferlegt werden. *
 
 § 187
 
@@ -2755,15 +2758,15 @@ Der Prüfungsantrag kann innert 30 Tagen seit Veröffentlichung des Erlasses ges
 werden.
 1
 
+44
+
+Nr. 40
+
 § 191
 
 4. Verfahren
 Die Vorschriften über das Rechtsmittelverfahren (§§ 132–141) sind sinngemäss anwendbar.
 1
-
-44
-
-Nr. 40
 
 § 192
 
@@ -3546,6 +3549,7 @@ Titel 3.6
 § 180 Abs. 1
 § 183 Abs. 1, a.
 § 183 Abs. 1, b.
+§ 183 Abs. 1, cbis.
 § 183 Abs. 2
 § 186 Abs. 4
 § 187 Abs. 1
@@ -3609,6 +3613,7 @@ Beschlussdatum
 16.06.2008
 17.06.2013
 17.06.2013
+15.05.2017
 20.11.2000
 16.06.2008
 16.03.2015
@@ -3671,6 +3676,7 @@ Inkrafttreten
 01.01.2009
 01.07.2014
 01.07.2014
+01.09.2017
 01.01.2002
 01.01.2009
 01.09.2015
@@ -3735,6 +3741,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
 geändert
 aufgehoben
 eingefügt
@@ -3795,6 +3802,7 @@ G 2008 333
 G 2008 333
 G 2014 41
 G 2014 41
+G 2017-085
 G 2001 1
 G 2008 333
 G 2015 197
@@ -4195,6 +4203,7 @@ Beschlussdatum
 16.03.2015
 16.03.2015
 16.03.2015
+15.05.2017
 
 55
 Inkrafttreten
@@ -4258,6 +4267,7 @@ Inkrafttreten
 01.09.2015
 01.09.2015
 01.09.2015
+01.09.2017
 
 Element
 § 128 Abs. 4
@@ -4320,6 +4330,7 @@ Titel 3.6
 § 197 Abs. 1
 § 198 Abs. 3
 § 201 Abs. 1
+§ 183 Abs. 1, cbis.
 
 Änderung
 eingefügt
@@ -4382,6 +4393,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 Fundstelle G
 G 2008 333
@@ -4444,3 +4456,4 @@ G 2015 197
 G 2015 197
 G 2015 197
 G 2015 197
+G 2017-085
