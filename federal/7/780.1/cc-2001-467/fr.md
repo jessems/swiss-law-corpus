@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/467"
 title: "Loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)"
 short: "LSCPT"
 lang: "fr"
-version: "2012-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/467/20120716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-467-20120716-fr-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/467/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-467-20170901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et télécommunication
 780.1
 
 (LSCPT)
-du 6 octobre 2000 (Etat le 16 juillet 2012)
+du 6 octobre 2000 (Etat le 1er septembre 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 92 et 123 de la Constitution1,
@@ -44,24 +44,20 @@ b.
 lors de l’exécution d’une demande d’entraide conforme à la loi du 20 mars
 1981 sur l’entraide pénale internationale3;
 
-c.4 dans le cadre de la recherche et du sauvetage de personnes disparues.
+c.4 dans le cadre de la recherche et du sauvetage de personnes disparues;
+d.5 en vertu de l’art. 26, al. 1, let. a, de la loi fédérale du 25 septembre 2015 sur
+le renseignement (LRens)6.
 2 Elle s’applique à tous les organismes étatiques, aux organismes soumis à conces-
 
 sion ou à l’obligation d’annoncer qui fournissent des services postaux ou de télécommunication ainsi qu’aux fournisseurs d’accès à Internet.
 3 Les renseignements sur les services de paiement soumis à la loi du 30 avril 1997
 
-sur la poste5 sont régis par les dispositions fédérales et cantonales sur l’obligation de
+sur la poste7 sont régis par les dispositions fédérales et cantonales sur l’obligation de
 témoigner et sur l’obligation de renseigner les autorités.
 4 Les exploitants de réseaux de télécommunication internes et de centraux domesti-
 
 ques sont tenus de tolérer une surveillance.
-Art. 2
 
-Organisation
-
-1 La Confédération exploite un service chargé de la surveillance de la correspon-
-
-dance par poste et télécommunication (service).
 RO 2001 3096
 1
 RS 101
@@ -71,8 +67,13 @@ FF 1998 3689
 RS 351.1
 4
 Introduite par le ch. 3 de l’annexe à la LF du 24 mars 2006, en vigueur depuis le
-1er avril 2007 (RO 2007 921; FF 2003 7245).
+1er avr. 2007 (RO 2007 921; FF 2003 7245).
 5
+Introduite par le ch. II 12 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, en
+vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+6
+RS 121
+7
 RS 783.0
 
 1
@@ -81,6 +82,13 @@ RS 783.0
 
 Mesures de surveillance
 
+Art. 2
+
+Organisation
+
+1 La Confédération exploite un service chargé de la surveillance de la correspon-
+
+dance par poste et télécommunication (service).
 2 Le service exécute ses tâches de manière autonome. Il n’est pas assujetti à des ins-
 
 tructions et il n’est subordonné au département compétent que sur le plan administratif.
@@ -90,9 +98,9 @@ autorités de surveillance compétentes en matière de services postaux et de t�
 
 Section 2
 
-Surveillance en dehors d’une procédure pénale6
+Surveillance en dehors d’une procédure pénale8
 
-Art. 37
+Art. 39
 1 En dehors d’une procédure pénale, une surveillance de la correspondance limitée à
 
 l’identification des usagers et aux données relatives au trafic en vue de retrouver une
@@ -109,20 +117,20 @@ des indices sérieux donnent lieu de penser que sa santé ou sa vie sont graveme
 
 3 La procédure est régie par analogie par les art. 274 à 279 du code de procédure
 
-pénale du 5 octobre 20078.
+pénale du 5 octobre 200710.
 4 Les cantons désignent l’autorité qui ordonne la surveillance, celle qui autorise la
 
 surveillance et l’autorité de recours. La surveillance doit être autorisée par une
 autorité judiciaire.
-Art. 3a9
-Art. 4 à 1010
+Art. 3a11
+Art. 4 à 1012
 
-6
-7
 8
 9
-
 10
+11
+
+12
 
 2
 
@@ -137,7 +145,7 @@ Abrogé par le ch. II 26 de l’annexe 1 au CPP du 5 oct. 2007, avec effet au 1e
 Abrogés par le ch. II 26 de l’annexe 1 au CPP du 5 oct. 2007, avec effet au 1er janv. 2011
 (RO 2010 1881; FF 2006 1057).
 
-Postes et télécommunications. LF
+Surveillance de la correspondance par poste et télécommunication. LF
 
 Section 3
 
@@ -152,12 +160,14 @@ Tâches du service
 1 En cas de surveillance de la correspondance par poste, le service remplit les tâches
 
 suivantes:
-a.11 il vérifie que la surveillance concerne une infraction pouvant faire l’objet
+a.13 il vérifie que la surveillance concerne une infraction pouvant faire l’objet
 d’une telle mesure en vertu du droit applicable et qu’elle a été ordonnée par
-l’autorité compétente; si l’ordre de surveillance est clairement erroné ou
-qu’il n’est pas motivé, le service prend contact avec l’autorité qui a autorisé
-la surveillance avant que le fournisseur de services postaux ne transmette des
-envois ou des informations à l’autorité qui a ordonné la surveillance;
+l’autorité compétente ou il vérifie que les autorités visées aux art. 29 et 31
+LRens14 ont donné leur autorisation et leur aval; si l’ordre de surveillance est
+clairement erroné ou s’il n’est pas motivé, le service prend contact avec
+l’autorité qui a autorisé la surveillance avant que le fournisseur de services
+postaux ne transmette des envois ou des informations à l’autorité qui a
+ordonné la surveillance;
 b.
 
 il donne aux fournisseurs de services postaux des directives sur la mise en
@@ -201,25 +211,28 @@ Obligations des fournisseurs de services postaux
 par poste sont tenus de fournir à l’autorité qui a ordonné la surveillance les envois
 postaux et les autres données relatives au trafic et à la facturation. A la demande de
 l’autorité qui a ordonné la surveillance, ils lui fournissent des renseignements complémentaires sur la correspondance par poste des personnes concernées.
-2 Ils
 
-sont tenus de conserver durant au moins six mois les données permettant
-l’identification des usagers ainsi que les données relatives au trafic et à la facturation.
+13
 
-3 A l’égard des tiers, la surveillance et toutes les informations qui s’y rapportent sont
-soumises au secret postal et au secret des télécommunications (art. 321ter CP12).
-11
-12
+14
 
-Nouvelle teneur selon le ch. II 26 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-RS 311.0
+Nouvelle teneur selon le ch. II 12 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029). Rectifiée par la
+CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+RS 121
 
 3
 
 780.1
 
 Mesures de surveillance
+
+2 Ils
+
+sont tenus de conserver durant au moins six mois les données permettant
+l’identification des usagers ainsi que les données relatives au trafic et à la facturation.
+
+3 A l’égard des tiers, la surveillance et toutes les informations qui s’y rapportent sont
+soumises au secret postal et au secret des télécommunications (art. 321ter CP15).
 
 Section 4
 Surveillance de la correspondance par télécommunication
@@ -230,12 +243,13 @@ Tâches du service
 1 En cas de surveillance de la correspondance par télécommunication, le service
 
 remplit les tâches suivantes:
-a.13 il vérifie que la surveillance concerne une infraction pouvant faire l’objet
+a.16 il vérifie que la surveillance concerne une infraction pouvant faire l’objet
 d’une telle mesure en vertu du droit applicable et qu’elle a été ordonnée par
-l’autorité compétente; si l’ordre de surveillance est clairement erroné ou
-qu’il n’est pas motivé, le service prend contact avec l’autorité qui a autorisé
-la surveillance avant de transmettre des informations à l’autorité qui a
-ordonné la surveillance;
+l’autorité compétente ou il vérifie que les autorités visées aux art. 29 et 31
+LRens17 ont donné leur autorisation et leur aval; si l’ordre de surveillance est
+clairement erroné ou s’il n’est pas motivé, le service prend contact avec
+l’autorité qui a autorisé la surveillance avant de transmette des informations
+à l’autorité qui a ordonné la surveillance;
 b.
 
 il ordonne aux fournisseurs de services de télécommunication de prendre les
@@ -257,13 +271,32 @@ e.
 il reçoit des fournisseurs de services de télécommunication les données permettant l’identification des usagers ainsi que les données relatives au trafic
 et à la facturation et il les transmet à l’autorité qui a ordonné la surveillance;
 
-f.14 il met en œuvre les mesures visant à protéger le secret professionnel qui ont
+f.18 il met en œuvre les mesures visant à protéger le secret professionnel qui ont
 été ordonnées par l’autorité qui a autorisé la surveillance.
 g.
+
+15
+16
+
+17
+18
+
+4
 
 il vérifie que la surveillance ne s’étend pas au-delà de la durée autorisée et y
 met fin à l’expiration du délai si aucune demande de prolongation n’a été
 déposée;
+
+RS 311.0
+Nouvelle teneur selon le ch. II 12 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029). Rectifiée par la
+CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+RS 121
+Nouvelle teneur selon le ch. II 26 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
+le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+
+Surveillance de la correspondance par poste et télécommunication. LF
+
+780.1
 
 h.
 
@@ -284,11 +317,6 @@ il suit l’évolution technique dans le domaine des télécommunications.
 
 2 Sur demande, le service peut également être chargé des tâches suivantes:
 
-13
-14
-
-4
-
 a.
 
 enregistrer les communications surveillées par branchement direct;
@@ -296,15 +324,6 @@ enregistrer les communications surveillées par branchement direct;
 b.
 
 transcrire l’enregistrement des communications;
-
-Nouvelle teneur selon le ch. II 26 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-Nouvelle teneur selon le ch. II 26 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-
-Postes et télécommunications. LF
-
-780.1
 
 c.
 
@@ -335,7 +354,7 @@ le nom, l’adresse et, si celle-ci est connue, la profession de l’usager;
 b.
 
 les ressources d’adressage définies à l’art. 3, let. f, de la loi du 30 avril 1997
-sur les télécommunications15;
+sur les télécommunications19;
 
 c.
 
@@ -360,9 +379,24 @@ c.
 aux autorités fédérales et cantonales compétentes, pour régler des affaires
 relevant du droit pénal administratif.
 
-2bis Le service fournit au Service de renseignement de la Confédération les informations sur les données visées à l’al. 1 qui sont nécessaires pour l’exécution de la loi
-fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûtreté
-intérieure16.17
+2bis Le service fournit au Service de renseignement de la Confédération les renseignements visés à l’al. 1 qui sont nécessaires à l’exécution de la LRens20.21
+
+19
+20
+21
+
+RS 784.10
+RS 121
+Introduit par le ch. 7 de l’annexe à la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4773,
+2010 7147). Nouvelle teneur selon le ch. II 12 de l’annexe à la LF du 25 sept. 2015 sur le
+renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+
+5
+
+780.1
+
+Mesures de surveillance
+
 3 Le Conseil fédéral règle la forme des demandes et leur conservation. Il peut auto-
 
 riser l’accès des répertoires existants et non accessibles au public aux autorités mentionnées à l’al. 2.
@@ -370,22 +404,7 @@ riser l’accès des répertoires existants et non accessibles au public aux aut
 
 tenu de fournir à l’autorité compétente toute indication permettant d’identifier
 l’auteur.
-
-15
-16
-17
-
-RS 784.10
-RS 120
-Introduit par le ch. 7 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juillet 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-
-5
-
-780.1
 Art. 15
-
-Mesures de surveillance
 
 Obligations des fournisseurs de services de télécommunication
 
@@ -414,20 +433,16 @@ et, si possible en temps réel, les communications de la personne surveillée. I
 peuvent également rendre ces données accessibles au service par une consultation en
 ligne.
 5bis Les fournisseurs de services doivent être en mesure de fournir durant au moins
-deux ans après l’ouverture d’une relation commerciale dans le domaine de la téléphonie mobile avec leurs clients n’ayant pas souscrit d’abonnement les renseignements relatifs à cette relation prévus à l’art. 14.18
+deux ans après l’ouverture d’une relation commerciale dans le domaine de la téléphonie mobile avec leurs clients n’ayant pas souscrit d’abonnement les renseignements relatifs à cette relation prévus à l’art. 14.22
 6 Le Conseil fédéral fixe les modalités d’application. Si nécessaire, il peut prévoir
 
 que la communication des données soit exécutée gratuitement et à n’importe quel
 moment.
 7 A l’égard des tiers, la surveillance et toutes les informations qui s’y rapportent sont
-soumises au secret postal et au secret des télécommunications (art. 321ter CP19).
-8 Les propriétaires de réseaux de télécommunication internes et de centraux domes-
+soumises au secret postal et au secret des télécommunications (art. 321ter CP23).
 
-tiques sont tenus d’en garantir l’accès aux personnes mandatées par le service et de
-leur fournir les renseignements nécessaires.
-
-18
-19
+22
+23
 
 6
 
@@ -435,11 +450,16 @@ Introduit par le ch. I 2 de la LF du 21 mars 2003 (Financement du terrorisme), e
 depuis le 1er août 2004 (RO 2003 3043, 2004 3693; FF 2002 5014).
 RS 311.0
 
-Postes et télécommunications. LF
-
-Section 5
+Surveillance de la correspondance par poste et télécommunication. LF
 
 780.1
+
+8 Les propriétaires de réseaux de télécommunication internes et de centraux domes-
+
+tiques sont tenus d’en garantir l’accès aux personnes mandatées par le service et de
+leur fournir les renseignements nécessaires.
+
+Section 5
 
 Emoluments et indemnités
 
@@ -473,9 +493,9 @@ Une prolongation ne peut être ordonnée que si les conditions prévues par la p
 loi sont remplies.
 2 Les cantons désignent les autorités compétentes visées à l’art. 6, let. d, au plus tard
 
-une année après l’entrée en vigueur de la modification du 24 mars 200620. Tant que
+une année après l’entrée en vigueur de la modification du 24 mars 200624. Tant que
 ces autorités n’ont pas été désignées, la surveillance peut être ordonnée par une
-autorité au sens de l’art. 6, let. a, ch. 4.21
+autorité au sens de l’art. 6, let. a, ch. 4.25
 Art. 19
 
 Référendum et entrée en vigueur
@@ -483,15 +503,15 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200222
+Date de l’entrée en vigueur: 1er janvier 200226
 
-20
-21
-22
+24
+25
+26
 
-RO 2007 942. Cette mod. entre en vigueur le 1er avril 2007.
+RO 2007 942. Cette mod. entre en vigueur le 1er avr. 2007.
 Introduit par le ch. 3 de l’annexe à la LF du 24 mars 2006, en vigueur depuis le
-1er avril 2007 (RO 2007 921; FF 2003 7245).
+1er avr. 2007 (RO 2007 921; FF 2003 7245).
 ACF du 31 oct. 2001
 
 7
@@ -503,9 +523,9 @@ Mesures de surveillance
 Annexe
 
 Modification du droit en vigueur
-…23
+…27
 
-23
+27
 
 8
 
