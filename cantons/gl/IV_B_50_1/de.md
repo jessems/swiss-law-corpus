@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/50/1"
 title: "Verordnung über das Freiwillige Schulische Zusatzangebot (Brückenangebot)"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/50/1/versions/1028/show_as_json"
+version: "2017-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/50/1/versions/1956/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6859"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/50/1
 
 Verordnung über das Freiwillige Schulische Zusatzangebot (Brückenangebot)
 
-Vom 13.01.2010 (Stand 01.08.2011)
+Vom 13.01.2010 (Stand 01.09.2017)
 
 Der Landrat,
 
@@ -27,33 +27,11 @@ verordnet:
 
 <sup>1</sup> Diese Verordnung regelt das Freiwillige Schulische Zusatzangebot gemäss Artikel 26 des Bildungsgesetzes sowie Artikel 3 des Einführungsgesetzes zum Berufsbildungsgesetz. Sie regelt zudem das schulische Angebot des Kantons für fremdsprachige Jugendliche im Rahmen der Volksschule sowie die Voraussetzungen einer allfälligen Führung von Bildungsgängen der Volksschule durch den Kanton im Auftrag der Gemeinden.
 
-###### Art. 2 Angebot
+###### Art. 2 \* …
 
-<sup>1</sup> Der Kanton führt das Freiwillige Schulische Zusatzangebot als Brückenangebot im Anschluss an die obligatorische Schulzeit sowie das Integrationsprogramm für fremdsprachige Jugendliche in- und ausserhalb der Schulpflicht.
+# 2. … \*
 
-<sup>2</sup> Ist mangels Nachfrage der Betrieb eines Mindestangebotes mit verhältnismässigem Aufwand nicht mehr möglich, stellt der Regierungsrat für die Interessierten den Zugang zu einem öffentlichen oder privaten Angebot sicher.
-
-# 2. Bildungsgänge
-
-###### Art. 3 12. Schuljahr
-
-<sup>1</sup> Das Angebot dauert ein Jahr und richtet sich an Jugendliche, die sich praktisch und theoretisch auf eine Berufsausbildung vorbereiten wollen.
-
-<sup>2</sup> Es dient der gezielten Förderung der Persönlichkeitsentwicklung und der überfachlichen Kompetenzen, insbesondere der Unterstützung bei der Berufswahl und der Schaffung von günstigen Voraussetzungen für den weiteren beruflichen Werdegang sowie der Vertiefung und Weiterführung der Lerninhalte der Sekundarstufe I.
-
-<sup>3</sup> Lernende können auch nach Austritt noch betreut werden, soweit dies nötig erscheint und die Schule dafür über ausreichende Kapazitäten verfügt.
-
-###### Art. 4 Integrationsprogramm
-
-<sup>1</sup> Das Integrationsprogramm vermittelt neben allgemeinen Lerninhalten vor allem Deutschkenntnisse und führt in die hiesigen kulturellen Gegebenheiten ein.
-
-<sup>2</sup> Es dient der Förderung des Integrationsprozesses, der Auseinandersetzung mit der eigenen Lebenssituation und der Erleichterung des Eintritts ins Erwerbs- und Berufsleben.
-
-<sup>3</sup> Lernende besuchen das Angebot in der Regel ein Jahr lang, längstens aber bis ein Übertritt in einen ordentlichen Bildungsgang möglich ist.
-
-###### Art. 5 Weitere Bildungsgänge
-
-<sup>1</sup> Der Regierungsrat kann mit einer oder mehreren Gemeinden die Übernahme von weiteren Angeboten im Sinne von Artikel 18 Absatz 2 des Bildungsgesetzes vereinbaren, wenn diese für die vollen Kosten aufkommen.
+###### Art. 3–5 \* …
 
 # 3. Lernende
 
@@ -167,12 +145,22 @@ SBE XI/5 299
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 13.01.2010 | 01.08.2011 | Erlass | Erstfassung | SBE XI/5 299 |
+| 28.06.2017 | 01.09.2017 | Art. 2 | aufgehoben | SBE 2017 19 |
+| 28.06.2017 | 01.09.2017 | Titel 2. | aufgehoben | SBE 2017 19 |
+| 28.06.2017 | 01.09.2017 | Art. 3 | aufgehoben | SBE 2017 19 |
+| 28.06.2017 | 01.09.2017 | Art. 4 | aufgehoben | SBE 2017 19 |
+| 28.06.2017 | 01.09.2017 | Art. 5 | aufgehoben | SBE 2017 19 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.01.2010 | 01.08.2011 | Erstfassung | SBE XI/5 299 |
+| Art. 2 | 28.06.2017 | 01.09.2017 | aufgehoben | SBE 2017 19 |
+| Titel 2. | 28.06.2017 | 01.09.2017 | aufgehoben | SBE 2017 19 |
+| Art. 3 | 28.06.2017 | 01.09.2017 | aufgehoben | SBE 2017 19 |
+| Art. 4 | 28.06.2017 | 01.09.2017 | aufgehoben | SBE 2017 19 |
+| Art. 5 | 28.06.2017 | 01.09.2017 | aufgehoben | SBE 2017 19 |
 
 [^1]: GS IV B/1/3
 [^2]: GS IV B/51/1
