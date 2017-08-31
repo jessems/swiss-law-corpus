@@ -4,21 +4,19 @@ sr: "741.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)"
 lang: "rm"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20161001/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20161001-rm-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20170901/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20170901-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
 741.01
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la
-Confederaziun, numnadamain en la correspundenza cun persunas da lingua
-rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant
-nagina validitad legala.
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
+La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
 Lescha
 davart il traffic sin via
 (LTV)1
-dals 19 da december 1958 (versiun dal 1. d’october 2016)
+dals 19 da december 1958 (versiun dal 1. da settember 2017)
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin ils artitgels 82 alineas 1 e 2, 110 alinea 1 litera a, 122 alinea 1 e 123
@@ -54,7 +52,7 @@ Titel tenor la cifra I da la LF dals 6 d’oct. 1989, en vigur dapi il 1. da fav
 2
 SR 101
 3
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 4
 BBl 1955 II 1
@@ -62,7 +60,7 @@ BBl 1955 II 1
 Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
 (AS 2011 4925; BBl 2010 4137 4149).
 6
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 
 1
@@ -124,20 +122,20 @@ autoritads chantunalas.14
 2
 
 SR 930.11
-Integrà tras l’art. 20 al. 2 cifra 2 da la LF dals 12 da zercl. 2009 davart la segirezza da
+Integrà tras l’art. 20 al. 2 cifra 2 da la LF dals 12 da zer. 2009 davart la segirezza da
 products (AS 2010 2573; BBl 2008 7407). Versiun tenor la cifra I da la LF dals
-15 da zercl. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6291; BBl 2010 8447).
+15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6291; BBl 2010 8447).
 Abolì tras la cifra I da la LF dals 22 da mars 1991, en vigur dapi ils 15 da mars 1992
 (AS 1992 534; BBl 1988 II 1333).
 Versiun tenor l’art. 6 cifra 2 da la LF dals 8 d’oct. 1999 davart il transferiment dal traffic,
 en vigur dapi il 1. da schan. 2001 (AS 2000 2864; BBl 1999 6128).
 Versiun tenor l’art. 63 da la LF dals 8 da mars 1960 davart las vias naziunalas, en vigur
-dapi ils 21 da zercl. 1960 (AS 1960 525; BBl 1959 II 105).
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+dapi ils 21 da zer. 1960 (AS 1960 525; BBl 1959 II 105).
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 Integrà tras la cifra I da la LF dals 14 da dec. 2001 (AS 2002 2767; BBl 1999 4462).
-Versiun tenor la cifra 73 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+Versiun tenor la cifra 73 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur
+dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
 Versiun tenor la cifra I da la LF dals 6 d’oct. 1989, en vigur dapi il 1. da favr. 1991
 (AS 1991 71; BBl 1986 III 209).
 
@@ -197,15 +195,15 @@ cunzunt en quartiers d’abitar. Las vischnancas han il dretg da far recurs, sch
 
 Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da favr. 2005
 (AS 2002 2767, 2004 5053 art. 1 al. 1; BBl 1999 4462).
-Abolì la frasa tras la cifra 73 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
+Abolì la frasa tras la cifra 73 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en
 vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
-Versiun tenor la cifra 4 da l’agiunta tar la LF dals 13da dec. 2002 davart l’egualitad da
+Versiun tenor la cifra 4 da l’agiunta da la LF dals 13da dec. 2002 davart l’egualitad da
 persunas cun impediments, en vigur dapi il 1. da schan. 2004 (AS 2003 4487;
 BBl 2001 1715).
-Versiun da la frasa tenor la cifra 73 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il
+Versiun da la frasa tenor la cifra 73 da l’agiunta da la LF dals 17 da zer. 2005 davart il
 TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
 Integrà la frasa tras la cifra I da la LF dals 6 d’oct. 1989 (AS 1991 71; BBl 1986 III 209).
-Abolì tras la cifra 73 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en vigur
+Abolì tras la cifra 73 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur
 dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
 Versiun tenor la cifra I da la LF dals 23 da mars 1984, en vigur dapi il 1. d’avust 1984
 (AS 1984 808; BBl 1982 II 871, 1983 I 801).
@@ -332,12 +330,12 @@ diever militar dals vehichels.
 23
 24
 
-Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447), cun excepziun dals al. 1, 3 e 4 en vigur dapi il
 1.da fan. 2013.
-Rectificaziun da la CdR da l’AF dals 27 da matg 2014, publitgà ils 11 da zercl. 2014
+Rectificaziun da la CdR da l’AF dals 27 da matg 2014, publitgà ils 11 da zer. 2014
 (AS 2014 1387). Concerna mo il text franzos.
-Integrà la segunda frasa tras la cifra 4 da l’agiunta tar la LF dals 13da dec. 2002 davart
+Integrà la segunda frasa tras la cifra 4 da l’agiunta da la LF dals 13da dec. 2002 davart
 l’egualitad da persunas cun impediments, en vigur dapi il 1. da schan. 2004
 (AS 2003 4487; BBl 2001 1715).
 
@@ -402,10 +400,10 @@ Versiun tenor la cifra I 1 da la LF dals 8 d’oct. 1999 davart la Convenziun tr
 Confederaziun svizra e la Communitad europeica davart il traffic da rauba e da persunas
 sin via e cun la viafier, en vigur dapi il 1. da schan. 2001 (AS 2000 2877; BBl 1999 6128).
 Versiun tenor l’art. 7 da la LF dals 13da dec. 2013 davart il corridor da 4 meters, en vigur
-dapi il 1. da zercl. 2014 (AS 2014 1111; BBl 2013 3823).
-Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+dapi il 1. da zer. 2014 (AS 2014 1111; BBl 2013 3823).
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
-Versiun da la segunda frasa tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il
+Versiun da la segunda frasa tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il
 1. da schan. 2013 (AS 2012 6291; BBl 2010 8447).
 Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. d’avr. 2003
 (AS 2002 2767; BBl 1999 4462).
@@ -570,7 +568,7 @@ manischunz d’in vehichel a motor las prescripziuns e da prender resguard dals 
 
 Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da favr. 2005
 (AS 2002 2767, 2004 5053 art. 1 al. 1; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 
 741.01
@@ -647,15 +645,15 @@ manischunzs da vehichels a motor.42 El po spezialmain prescriver
 41
 42
 
-Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
 (AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 Versiun tenor la cifra I da la LF dals 6 d’oct. 1989, en vigur dapi il 1. da favr. 1991
 (AS 1991 71; BBl 1986 III 209).
@@ -723,15 +721,15 @@ vegn concedì in nov permiss da manischar a prova.
 
 10
 
-Versiun da la segunda frasa tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il
+Versiun da la segunda frasa tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il
 1. da schan. 2013 (AS 2012 6291; BBl 2010 8447).
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1.da dec. 2005
 (AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 
 741.01
@@ -811,12 +809,12 @@ en cas d’ina annunzia d’in post chantunal da la AI tenor
 l’artitgel 66c da la Lescha federala dals 19 da zercladur 195951
 davart l’assicuranza d’invaliditad;
 
-Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013, al.
-1 lit. a en vigur dapi il 1.da fan. 2014 (AS 2012 6291, 2013 4669; BBl 2010 8447,
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013, al. 1
+lit. a en vigur dapi il 1.da fan. 2014 (AS 2012 6291, 2013 4669; BBl 2010 8447,
 2012 5959).
 SR 831.20
 
@@ -883,7 +881,7 @@ sin via, tar las qualas la procedura tenor la Lescha federala dals 24 da
 
 12
 
-Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 
 741.01
@@ -956,7 +954,7 @@ per la segirezza d’autras persunas, ed al qual po vegnir adossada mo ina pitsc
 SR 741.03
 Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
 (AS 2002 2767, 2004 2849; BBl 1999 4462).
-Versiun da la segunda frasa tenor la cifra 4 da l’agiunta tar la LF dals 18 da mars 2016, en
+Versiun da la segunda frasa tenor la cifra 4 da l’agiunta da la LF dals 18 da mars 2016, en
 vigur dapi il 1. d’avust 2016 (AS 2016 2429; BBl 2015 2883).
 Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
 (AS 2002 2767, 2004 2849; BBl 1999 4462).
@@ -1039,15 +1037,15 @@ a.
 
 per almain 1 mais;
 
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. d’oct. 2016
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
 (AS 2012 6291, 2015 2583; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2014
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
 (AS 2012 6291, 2013 4669; BBl 2010 8447).
 Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
 (AS 2002 2767, 2004 2849; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. d’oct. 2016
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
 (AS 2012 6291, 2015 2583; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2014
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
 (AS 2012 6291, 2013 4669; BBl 2010 8447).
 
 741.01
@@ -1128,7 +1126,7 @@ maina in vehichel a motor malgrà che ses permiss da manischar è vegnì retratg
 Vesair er las disposiziuns finalas da la midada dals 14 da dec. 2001 a la fin da quest text.
 Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
 (AS 2002 2767, 2004 2849; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. d’oct. 2016
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
 (AS 2012 6291, 2015 2583; BBl 2010 8447).
 
 15
@@ -1190,7 +1188,7 @@ a.
 
 sch’igl è vegnì decretà in scumond da manischar a l’exteriur; e
 
-Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 Vesair er las disposiziuns finalas da la midada dals 14 da dec. 2001 a la fin da quest text.
 Integrà tras la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da sett. 2008
@@ -1270,7 +1268,7 @@ durada minimala da la privaziun na dastga betg vegnir sutpassada.
 
 Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
 (AS 2002 2767, 2004 2849; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
 (AS 2002 2767, 2004 2849; BBl 1999 4462).
@@ -1332,13 +1330,13 @@ persuna ch’è almain 16 onns veglia.78
 
 18
 
-Integrà la segunda frasa tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il
+Integrà la segunda frasa tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il
 1. da schan. 2013 (AS 2012 6291; BBl 2010 8447).
 Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
 (AS 2011 4925; BBl 2010 4137 4149).
 Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
 (AS 2011 4925; BBl 2010 4137 4149).
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 
 741.01
@@ -1397,13 +1395,13 @@ desister dal barat dal permiss da manischar en cas d’ina midada da
 domicil e prevair permiss federals per vehichels da militar e per lur
 manischunzs.83
 
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
 (AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
 Versiun tenor la cifra I da la LF dals 19da dec. 1997, en vigur dapi ils 15 da matg 1998
 (AS 1998 1438; BBl 1997 IV 1223).
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. d’avr. 2003, cun
 excepziun da la segunda part da la terza frasa en vigur dapi il 1. da favr. 2005
@@ -1479,8 +1477,8 @@ lur chars annexs sco er lur manischunzs per part u dal tuttafatg da las
 disposiziuns da quest titel e relaschar – sche necessari – prescripziuns
 cumplementaras per els:
 
-Versiun tenor la cifra 73 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+Versiun tenor la cifra 73 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur
+dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 741.01
 
@@ -1639,18 +1637,18 @@ fermar.92
 
 22
 
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1.da fan. 2016
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1.da fan. 2016
 (AS 2012 6291, 2015 2581, 2016 2307; BBl 2010 8447). Per la versiun originala da
 l’art. 25 al. 3, lit. e anc en vigur vesair la fin dal text.
-Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1.da fan. 2016
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1.da fan. 2016
 (AS 2012 6291, 2015 2581, 2016 2307; BBl 2010 8447).
 Integrà tras la cifra I da la LF dals 6 d’oct. 1989 (AS 1991 71; BBl 1986 III 209). Abolì
 tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1.da dec. 2005 (AS 2002 2767,
 2004 5053 art. 1 al. 2; BBl 1999 4462).
 Abolì tras la cifra I 23 da la LF dals 9 d’oct. 1992 davart la reducziun d’agids finanzials e
 d’indemnisaziuns, en vigur dapi il 1. da schan. 1993 (AS 1993 325; BBl 1992 III 394).
-Versiun tenor la cifra 14 da l’agiunta tar la Lescha da duana dals 18 da mars 2005,
-en vigur dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
+Versiun tenor la cifra 14 da l’agiunta da la Lescha da duana dals 18 da mars 2005, en vigur
+dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
 
 Traffic sin via. L
 
@@ -1713,7 +1711,8 @@ privlusa regla el:
 
 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
 (AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
-Versiun tenor la cifra II 2 da l’agiunta tar la LF dals 25 da settember 2015 davart il transport da rauba, en vigur dapi il 1.da fan. 2016 (AS 2016 1845; BBl 2014 3827).
+Versiun tenor la cifra II 2 da l’agiunta da la LF dals 25 da sett. 2015 davart il transport da
+rauba, en vigur dapi il 1.da fan. 2016 (AS 2016 1845; BBl 2014 3827).
 
 23
 
@@ -1782,8 +1781,8 @@ ni en autra moda. Ils passagiers n’al dastgan betg impedir u disturbar.
 
 95
 
-Integrà tras la cifra II 2 da l’agiunta tar la LF dals 25 da settember 2015 davart il transport
-da rauba, en vigur dapi il 1.da fan. 2016 (AS 2016 1845; BBl 2014 3827).
+Integrà tras la cifra II 2 da l’agiunta da la LF dals 25 da sett. 2015 davart il transport da
+rauba, en vigur dapi il 1.da fan. 2016 (AS 2016 1845; BBl 2014 3827).
 96
 Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
 (AS 2002 2767, 2004 2849; BBl 1999 4462).
@@ -1792,9 +1791,9 @@ SR 745.1
 98
 SR 744.10
 99
-Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2014
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
 (AS 2012 6291, 2013 4669; BBl 2010 8447).
-100 Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2014
+100 Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
 (AS 2012 6291, 2013 4669; BBl 2010 8447).
 
 24
@@ -1864,9 +1863,9 @@ Abolì tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1.da dec.
 (AS 2002 2767; BBl 1999 4462).
 Abolì tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. da schan. 1977
 (AS 1975 1257, 1976 2810 cifra II al. 2; BBl 1973 II 1173).
-Versiun tenor la cifra I da la LF dals 23 da zercl. 1961, en vigur dapi il 1. da schan. 1963
+Versiun tenor la cifra I da la LF dals 23 da zer. 1961, en vigur dapi il 1. da schan. 1963
 (AS 1962 1362 1364 art. 99 al. 2; BBl 1961 I 405).
-Versiun tenor la cifra I da la LF dals 23 da zercl. 1961, en vigur dapi il 1. da schan. 1963
+Versiun tenor la cifra I da la LF dals 23 da zer. 1961, en vigur dapi il 1. da schan. 1963
 (AS 1962 1362 1364 art. 99 al. 2; BBl 1961 I 405).
 
 25
@@ -2056,11 +2055,11 @@ dal traffic
 velos u che n’èn evidentamain betg previsas per quest intent, sco vias e
 sendas da viandar, na dastgan betg vegnir duvradas da tals vehichels.
 
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2014
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
 (AS 2012 6291, 2013 4669; BBl 2010 8447).
-108 Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2014
+108 Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
 (AS 2012 6291, 2013 4669; BBl 2010 8447).
-109 Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2014
+109 Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
 (AS 2012 6291, 2013 4669; BBl 2010 8447).
 
 28
@@ -2192,7 +2191,7 @@ d’animals observar tenor il senn las reglas dal traffic da vehichels
 
 30
 
-Versiun tenor la cifra I da la LF dals 23 da zercl. 1961, en vigur dapi il 1. da schan. 1963
+Versiun tenor la cifra I da la LF dals 23 da zer. 1961, en vigur dapi il 1. da schan. 1963
 (AS 1962 1362 1364 art. 99 al. 2; BBl 1961 I 405).
 
 741.01
@@ -2325,7 +2324,7 @@ davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da la
 incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il
 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
 114 SR 740.1
-115 Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+115 Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 
 32
@@ -2392,16 +2391,16 @@ constatar l’inabilitad da manischar restan resalvads.
 
 Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
 (AS 2002 2767, 2004 2849; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. d’oct. 2016
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
 (AS 2012 6291, 2015 2583; BBl 2010 8447).
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. d’oct. 2016
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
 (AS 2012 6291, 2015 2583; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. d’oct. 2016
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
 (AS 2012 6291, 2015 2583; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. d’oct. 2016
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
 (AS 2012 6291, 2015 2583; BBl 2010 8447).
-Abolì tras la cifra II 21 da l’agiunta 1 tar il Cudesch da procedura penala dals
-5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+Abolì tras la cifra II 21 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007,
+en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
 
 33
 
@@ -2463,11 +2462,11 @@ vegnan betg suttamess a pretensiuns pli grondas che quellas che las
 leschas prevesan per activitads cumparegliablas. El procura ch’i vegnia
 controllà en moda efficazia che questas disposiziuns vegnian observadas.
 
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. d’oct. 2016
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
 (AS 2012 6291, 2015 2583; BBl 2010 8447).
 123 Integrà tras la cifra II 12 da la LF dals 20 da mars 2009 davart la refurma da la viafier 2
 (AS 2009 5597; BBl 2005 2415, 2007 2681). Versiun tenor la cifra I da la LF dals
-15 da zercl. 2012, en vigur dapi il 1. d’oct. 2016 (AS 2012 6291, 2015 2583;
+15 da zer. 2012, en vigur dapi il 1. d’oct. 2016 (AS 2012 6291, 2015 2583;
 BBl 2010 8447).
 124 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
 (AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
@@ -2606,21 +2605,21 @@ Confederaziun
 
 naziunalas. Ella po delegar questas incumbensas dal tuttafatg u per
 
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 Integrà tras la cifra I da la LF dals 21 da mars 1980, en vigur dapi il 1.da fan. 1981
 (AS 1981 505; BBl 1979 I 229).
 oriundamain art. 57bis; Integrà tras la cifra I da la LF dals 16 da mars 1967, en vigur dapi il
-1. da settember 1967 (AS 1967 1114; BBl 1966 II 332).
+1. da sett. 1967 (AS 1967 1114; BBl 1966 II 332).
 Versiun tenor la cifra II 18 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la
 gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed
 ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
 Integrà tras la cifra I da la LF dals 6 d’oct. 1989 (AS 1991 71; BBl 1986 III 209). Abolì
-tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2003
 (AS 2002 2767; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 Versiun tenor la cifra II 18 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la
 gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed
@@ -2900,12 +2899,12 @@ chasada cuminaivla;
 Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
 (AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
 SR 220
-Versiun tenor la cifra I da la LF dals 23 da zercl. 1995, en vigur dapi il 1. da schan. 1996
+Versiun tenor la cifra I da la LF dals 23 da zer. 1995, en vigur dapi il 1. da schan. 1996
 (AS 1995 5462; BBl 1995 I 49).
-Versiun tenor la cifra I da la LF dals 23 da zercl. 1995, en vigur dapi il 1. da schan. 1996
+Versiun tenor la cifra I da la LF dals 23 da zer. 1995, en vigur dapi il 1. da schan. 1996
 (AS 1995 5462; BBl 1995 I 49). Vesair er las disposiziuns finalas da questa midada a la
 fin da questa lescha.
-Versiun tenor la cifra 26 da l’agiunta tar la Lescha da partenadi dals 18 da zercl. 2004, en
+Versiun tenor la cifra 26 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en
 vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
 
 741.01
@@ -2972,8 +2971,8 @@ pretensiuns. Il derschader appellà sto decider davart la repartiziun da la
 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. da schan. 1976
 (AS 1975 1257 1857 cifra III; BBl 1973 II 1173).
 150 SR 221.229.1
-151 Integrà la segunda e la terza frasa tras la cifra I da la LF dals 15 da zercl. 2012, en vigur
-dapi il 1. da schan. 2015 (AS 2012 6291, 2013 4669; BBl 2010 8447).
+151 Integrà la segunda e la terza frasa tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi
+il 1. da schan. 2015 (AS 2012 6291, 2013 4669; BBl 2010 8447).
 
 41
 
@@ -3111,7 +3110,7 @@ tenor il Dretg d’obligaziuns157.
 
 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
 (AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
-155 Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2014
+155 Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
 (AS 2012 6291, 2013 4669; BBl 2010 8447).
 156 Versiun tenor la cifra I da la LF dals 6 d’oct. 1989, en vigur dapi il 1. da favr. 1991
 (AS 1991 71; BBl 1986 III 209).
@@ -3391,7 +3390,7 @@ il gener da la ristga assicurada per cuvrir ils custs tenor ils artitgels 74,
 
 Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
 (AS 2011 4925; BBl 2010 4137 4149).
-170 Integrà tras la cifra I da la LF dals 20 da zercl. 1980, en vigur dapi il 1. da schan. 1981
+170 Integrà tras la cifra I da la LF dals 20 da zer. 1980, en vigur dapi il 1. da schan. 1981
 (AS 1980 1509; BBl 1980 I 477). Vesair er l’art. 108 qua sutvart.
 
 47
@@ -3467,15 +3466,15 @@ ch’adempleschan incumbensas sumegliantas per facilitar il
 
 Versiun tenor la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
 (AS 2003 222; BBl 2002 4397).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 22 da zercl. 2007 davart la surveglianza dals martgads da finanzas, en vigur dapi il 1. da schan. 2009 (AS 2008 5207;
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 22 da zer. 2007 davart la surveglianza
+dals martgads da finanzas, en vigur dapi il 1. da schan. 2009 (AS 2008 5207;
 BBl 2006 2829).
-Versiun tenor la cifra I da la LF dals 23 da zercl. 1995, en vigur dapi il 1. da schan. 1996
+Versiun tenor la cifra I da la LF dals 23 da zer. 1995, en vigur dapi il 1. da schan. 1996
 (AS 1995 5462; BBl 1995 I 49).
 Integrà tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
 (AS 2003 222; BBl 2002 4397).
-Expressiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il
-1. da schan. 2013 (AS 2012 6291; BBl 2010 8447). Questa adattaziun è vegnida fatga en
-tut il text.
+Expressiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447). Questa adattaziun è vegnida fatga en tut il text.
 
 741.01
 
@@ -3530,7 +3529,7 @@ Versiun da la segunda frasa tenor la cifra I da la LF dals 6 d’oct. 1989, en v
 1. da favr. 1991 (AS 1991 71; BBl 1986 III 209).
 Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
 (AS 2011 4925; BBl 2010 4137 4149).
-Abolì tras la cifra 7 da l’agiunta tar la LF dals 20 da mars 1981 davart l’assicuranza d’accidents, en vigur dapi il 1. da schan. 1984 (AS 1982 1676; BBl 1976 III 141).
+Abolì tras la cifra 7 da l’agiunta da la LF dals 20 da mars 1981 davart l’assicuranza d’accidents, en vigur dapi il 1. da schan. 1984 (AS 1982 1676; BBl 1976 III 141).
 Abolì tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
 (AS 2003 222; BBl 2002 4397).
 
@@ -3741,13 +3740,14 @@ zercladur 1992190 davart l’assicuranza militara.
 
 Integrà tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
 (AS 2003 222; BBl 2002 4397).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 22 da zercl. 2007 davart la surveglianza dals martgads da finanzas, en vigur dapi il 1. da schan. 2009 (AS 2008 5207;
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 22 da zer. 2007 davart la surveglianza
+dals martgads da finanzas, en vigur dapi il 1. da schan. 2009 (AS 2008 5207;
 BBl 2006 2829).
-Versiun tenor la cifra 4 da l’agiunta tar la LF dals 6 d’oct. 2000 davart la part generala dal
+Versiun tenor la cifra 4 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal
 dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 SR 832.20
-Versiun tenor la cifra 4 da l’agiunta tar la LF dals 19 da zercl. 1992 davart l’assicuranza
+Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 1992 davart l’assicuranza
 militara, en vigur dapi il 1. da schan. 1994 (AS 1993 3043; BBl 1990 III 201).
 SR 833.1
 
@@ -3802,18 +3802,18 @@ Art. 86197
 196
 197
 
-Versiun tenor la cifra I da la LF dals 18 da zercl. 1993, en vigur dapi il 1. d’avr. 1994
+Versiun tenor la cifra I da la LF dals 18 da zer. 1993, en vigur dapi il 1. d’avr. 1994
 (AS 1993 3330, 1994 815; BBl 1993 I 805).
 Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
 (AS 2011 4925; BBl 2010 4137 4149).
 Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
 (AS 2011 4925; BBl 2010 4137 4149).
 SR 220
-Abolì tras la cifra 17 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en
+Abolì tras la cifra 17 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en
 chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-Abolì tras la cifra I lit. d da l’agiunta tar la LF dals 18da dec. 1987 davart il dretg
+Abolì tras la cifra I lit. d da l’agiunta da la LF dals 18da dec. 1987 davart il dretg
 internaziunal privat, en vigur dapi il 1. da schan. 1989 (AS 1988 1776; BBl 1983 I 263).
-Abolì tras la cifra II 21 da l’agiunta 1 tar il Cudesch da procedura civila dals
+Abolì tras la cifra II 21 da l’agiunta 1 dal Cudesch da procedura civila dals
 19da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 
 53
@@ -3871,11 +3871,11 @@ Art. 89a–89h
 
 198
 
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
-199 Versiun tenor la cifra 73 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
-200 Integrà tras la cifra I da la LF dals 15 da zercl. 2012, secziun 2 en vigur dapi il
+199 Versiun tenor la cifra 73 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur
+dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+200 Integrà tras la cifra I da la LF dals 15 da zer. 2012, secziun 2 en vigur dapi il
 1. da schan. 2013, secziun 3 en vigur dapi il 1. da schan. 2014 (AS 2012 6291, 2013 4669;
 BBl 2010 8447). La secziun 1 n’è betg anc en vigur.
 
@@ -4312,10 +4312,10 @@ e fixar l’utilisaziun dal retgav, main ils custs da reutilisaziun e da
 procedura.
 203
 
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 204 SR 311.0
-205 Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+205 Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 
 59
@@ -4393,15 +4393,15 @@ in accident da traffic ed è fugì.
 
 206
 
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2014
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
 (AS 2012 6291, 2013 4669; BBl 2010 8447).
 207 La disp. davart la concentraziun d’alcohol en il flad è applitgabla a partir da l’entrada en
-vigur da l’art. 55 al. 3, 3bis, 6 e 6bis tenor la cifra I da la LF dals 15 da zercl. 2012 e da l’O
-da l’AF dals 15 da zercl. 2012 davart las limitas d’alcohol en il traffic sin via.
+vigur da l’art. 55 al. 3, 3bis, 6 e 6bis tenor la cifra I da la LF dals 15 da zer. 2012 e da l’O
+da l’AF dals 15 da zer. 2012 davart las limitas d’alcohol en il traffic sin via.
 208 Integrà tras la cifra I da la LF dals 14 da dec. 2001 (AS 2002 2767; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
-209 Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+209 Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 
 60
@@ -4470,9 +4470,9 @@ Manischar senza
 autorisaziun
 210
 
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
-211 Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+211 Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 212 SR 311.0
 213 Versiun tenor la cifra I da la LF dal 17da dec. 2010, en vigur dapi il 1. da schan. 2012
@@ -4572,7 +4572,7 @@ b.
 fa senza permissiun viadis che dovran ina permissiun tenor
 questa lescha;
 
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 
 741.01
@@ -4727,9 +4727,9 @@ cuntravenziuns
 accessorics da tals ch’èn suttamess a l’examinaziun dal tip e che na
 correspundan betg al model approvà, vegn chastià cun ina multa.
 
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
-219 Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+219 Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 220 SR 311.0
 
@@ -4784,8 +4784,8 @@ Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’
 (AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
 Abolì tras la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
 (AS 2011 4925; BBl 2010 4137 4149).
-Versiun tenor la cifra 14 da l’agiunta tar la Lescha da duana dals 18 da mars 2005,
-en vigur dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
+Versiun tenor la cifra 14 da l’agiunta da la Lescha da duana dals 18 da mars 2005, en vigur
+dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
 Integrà tras la cifra I da la LF dals 6 d’oct. 1989, en vigur dapi il 1. da favr. 1991
 (AS 1991 71; BBl 1986 III 209).
 
@@ -4838,7 +4838,7 @@ Versiun da la segunda frasa tenor la cifra I da la LF dal 14 da dec. 2001, en vi
 1. da schan. 2005 (AS 2002 2767, 2004 2849; BBl 1999 4462).
 227 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
 (AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
-228 Versiun tenor la cifra 4 da l’agiunta tar la LF dals 18 da mars 2016, en vigur dapi il
+228 Versiun tenor la cifra 4 da l’agiunta da la LF dals 18 da mars 2016, en vigur dapi il
 1. d’avust 2016 (AS 2016 2429; BBl 2015 2883).
 
 66
@@ -4920,9 +4920,9 @@ far la statistica da vehichels;
 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
 (AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
 SR 311.0
-Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 18 da zercl. 1999, en vigur dapi il 1. d’oct. 2003
+Integrà tras la cifra I da la LF dals 18 da zer. 1999, en vigur dapi il 1. d’oct. 2003
 (AS 2000 2795, 2003 3368; BBl 1997 IV 1293).
 SR 641.51
 
@@ -5077,7 +5077,7 @@ Integrà tras la cifra II da la LF dals 18 da mars 2011, en vigur dapi il 1. da 
 (AS 2012 351; BBl 2010 973).
 241 Versiun tenor la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. d’oct. 2003
 (AS 2003 222 3368; BBl 2002 4397).
-242 Integrà tras la cifra I da la LF dals 18 da zercl. 1999, en vigur dapi il 1. da schan. 2001
+242 Integrà tras la cifra I da la LF dals 18 da zer. 1999, en vigur dapi il 1. da schan. 2001
 (AS 2000 2795; BBl 1997 IV 1293).
 243 Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1.da dec. 2005
 (AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
@@ -5277,8 +5277,9 @@ Traffic sin via
 b.
 
 las autoritads da persecuziun penala e las autoritads giudizialas
-da tut las datas en il rom da proceduras per giuditgar cuntravenziuns dal traffic sin via.
+da tut las datas en il rom da proceduras per giuditgar cuntravenziuns dal traffic sin via;
 
+c.250 il SIC per constatar las autorisaziuns da manischar da persunas.
 6 Il Cussegl federal fixescha ils detagls, en spezial:
 
 a.
@@ -5319,7 +5320,7 @@ la segirezza da las datas.
 
 tenstein, che adempleschan incumbensas tenor ils alineas 4 e 5, la
 participaziun da manar e da duvrar il register.
-Art. 104d250
+Art. 104d251
 Register da tips
 da vehichels
 
@@ -5354,13 +5355,22 @@ infurmaziun da la publicitad davart las datas da tips da vehichels.
 
 3 Il register cuntegna:
 
+a.
+
 250
+
+ils tips da vehichels ch’èn permess en Svizra;
+
+Integrà tras la cifra II 11 da l’agiunta da la LF dals 25 da sett. 2015 davart il servetsch
+d’infurmaziun, en vigur dapi il 1. da sett. 2017 (AS 2017 4095; BBl 2014 2105).
+251 Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da favr. 2005
+(AS 2002 2767, 2004 5053 art. 1 al. 1; BBl 1999 4462).
 
 72
 
-a.
+741.01
 
-ils tips da vehichels ch’èn permess en Svizra;
+Traffic sin via. L
 
 b.
 
@@ -5372,13 +5382,6 @@ c.
 ils titulars da la permissiun dals tips ed en cas d’in domicil a
 l’exteriur lur represchentanza en Svizra.
 
-Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da favr. 2005
-(AS 2002 2767, 2004 5053 art. 1 al. 1; BBl 1999 4462).
-
-741.01
-
-Traffic sin via. L
-
 4 Ils suandants posts pon prender invista dal register sin basa d’ina ina
 procedura d’invista:
 
@@ -5388,7 +5391,7 @@ las autoritads federalas e chantunalas ch’èn cumpetentas per
 l’admissiun da vehichels sco er ils posts ch’èn designads per
 realisar las controllas uffizialas da vehichels;
 
-b.251 ils organs da polizia e da duana sco er il servetsch d’infurmaziun da la Confederaziun.
+b.252 ils organs da polizia e da duana sco er il servetsch d’infurmaziun da la Confederaziun.
 5 Il Cussegl federal fixescha ils detagls, en spezial:
 
 a.
@@ -5448,19 +5451,12 @@ betg admessas.
 auter chantun, pon vegnir suttamess a la taglia en il nov chantun da
 staziunament a partir da quel di, al qual els vegnan u avessan stuì
 vegnir munids cun il document dal vehichel e cun ils numers d’immatriculaziun dal nov chantun da staziunament. L’anteriur chantun da
-staziunament sto restituir las taglias ch’eran vegnidas incassadas per
-ina perioda posteriura a quest termin.252
-3 …253
 
-251
+252
 
 Versiun tenor la cifra I 7 da l’Ordinaziun dals 12da dec. 2008 davart l’adattaziun da
 disposiziuns legalas pervia dal transferiment da las unitads d’infurmaziun dal Servetsch
 d’analisa e prevenziun al DDPS, en vigur dapi il 1. da schan. 2009 (AS 2008 6261).
-252 Versiun tenor la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-253 Abolì tras la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 4925; BBl 2010 4137 4149).
 
 73
 
@@ -5468,6 +5464,9 @@ d’analisa e prevenziun al DDPS, en vigur dapi il 1. da schan. 2009 (AS 2008 62
 
 Traffic sin via
 
+staziunament sto restituir las taglias ch’eran vegnidas incassadas per
+ina perioda posteriura a quest termin.253
+3 …254
 4 Ils chantuns pon suttametter a la taglia ils vehichels a motor da la
 
 Confederaziun per lur diever ordaifer il servetsch. Ils velos da la
@@ -5491,7 +5490,7 @@ da la lescha
 
 exequir questa lescha e designescha las autoritads federalas ch’èn
 cumpetentas per la realisar. El po autorisar l’UVIAS da reglar
-detagls.254
+detagls.255
 2 Dal
 
 rest realiseschan ils chantuns questa lescha. Els prendan las
@@ -5504,7 +5503,7 @@ taras davart il traffic sin via, exceptà per vehichels a motor e per velos
 sco er per vehichels da viafier.
 4 Il Cussegl federal po laschar examinar dumondas davart la realisa-
 
-ziun da questa lescha d’experts u da cumissiuns spezialisadas. …255
+ziun da questa lescha d’experts u da cumissiuns spezialisadas. …256
 5 Sch’i cumparan novas appariziuns tecnicas en il traffic sin via sco er
 
 sch’igl è da realisar cunvegnas bilateralas, po il Cussegl federal prender las mesiras provisoricas ch’èn necessarias fin a l’entrada en vigur
@@ -5514,19 +5513,16 @@ da la reglamentaziun legala.
 po il Cussegl federal reglar la cumpetenza da las autoritads en moda
 divergenta e prevair las ulteriuras excepziuns da questa lescha, las
 qualas resultan da las usanzas da dretg internaziunal.
-7 …256
-8 Il Cussegl federal po scumandar, contingentar, suttametter a l’obli-
+253
 
-gaziun da dumandar ina permissiun ubain suttametter ad autras restricziuns ils viadis da vehichels esters, sch’in stadi da l’exteriur
-ordinescha talas mesiras envers vehichels svizzers e lur manischunzs u
-254
-
-Versiun da la segunda frasa tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il
-1. d’avr. 2003 (AS 2002 2767; BBl 1999 4462).
-255 Abolì la segunda e la terza frasa tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi
-il 1. d’avr. 2003 (AS 2002 2767; BBl 1999 4462).
-256 Abolì tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
+254 Abolì tras la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
+(AS 2011 4925; BBl 2010 4137 4149).
+255 Versiun da la segunda frasa tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il
+1. d’avr. 2003 (AS 2002 2767; BBl 1999 4462).
+256 Abolì la segunda e la terza frasa tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi
+il 1. d’avr. 2003 (AS 2002 2767; BBl 1999 4462).
 
 74
 
@@ -5534,14 +5530,19 @@ il 1. d’avr. 2003 (AS 2002 2767; BBl 1999 4462).
 
 Traffic sin via. L
 
+7 …257
+8 Il Cussegl federal po scumandar, contingentar, suttametter a l’obli-
+
+gaziun da dumandar ina permissiun ubain suttametter ad autras restricziuns ils viadis da vehichels esters, sch’in stadi da l’exteriur
+ordinescha talas mesiras envers vehichels svizzers e lur manischunzs u
 applitgescha prescripziuns da traffic pli rigurusas che per ses agens
-vehichels e lur manischunzs.257
-9 … 258
+vehichels e lur manischunzs.258
+9 … 259
 10 Il Cussegl federal po suttametter l’execuziun da tschertas lavurs vi
 da vehichels ad in’obligaziun da dumandar ina permissiun, uschenavant che la segirezza dal traffic u la protecziun da l’ambient pretendan
-quai. El fixescha las premissas per la permissiun e regla la surveglianza.259
+quai. El fixescha las premissas per la permissiun e regla la surveglianza.260
 
-Art. 106a260
+Art. 106a261
 Contracts
 internaziunals
 
@@ -5569,31 +5570,25 @@ dals examens che stattan en connex cun quai. Il Departament federal
 per ambient, traffic, energia e communicaziun po surpigliar midadas
 da las regulaziuns tecnicas da tals contracts, sch’il dretg svizzer na sto
 betg vegnir adattà. El po er surpigliar midadas da las annexas a la
-Convenziun europeica dals 30 da settember 1957261 davart il transport
-internaziunal da martganzia privlusa sin via.
-3 Il Cussegl federal po far contracts cun stadis esters davart il barat
-
-vicendaivel da datas dals possessurs dal vehichel, d’autorisaziuns da
-manischar e da vehichels a motor sco er davart l’execuziun da chastis
-pecuniars u da multas en cas da cuntravenziuns cunter las prescripziuns concernent il traffic sin via. Ils contracts pon prevair che chastis
 
 257
 258
-
 259
+
 260
 261
 
+Abolì tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
 Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
 (AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
 Integrà tras la cifra I da la LF dals 6 d’oct. 1989 (AS 1991 71; BBl 1986 III 209). Abolì
-tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 18 da zercl. 1993, en vigur dapi il 1. d’avr. 1994
+Integrà tras la cifra I da la LF dals 18 da zer. 1993, en vigur dapi il 1. d’avr. 1994
 (AS 1993 3330, 1994 815; BBl 1993 I 805).
-Integrà tras la cifra I da la LF dals 15 da zercl. 2012, en vigur dapi il 1. da schan. 2013
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
-SR 0.741.621
 
 75
 
@@ -5601,6 +5596,13 @@ SR 0.741.621
 
 Traffic sin via
 
+Convenziun europeica dals 30 da settember 1957262 davart il transport
+internaziunal da martganzia privlusa sin via.
+3 Il Cussegl federal po far contracts cun stadis esters davart il barat
+
+vicendaivel da datas dals possessurs dal vehichel, d’autorisaziuns da
+manischar e da vehichels a motor sco er davart l’execuziun da chastis
+pecuniars u da multas en cas da cuntravenziuns cunter las prescripziuns concernent il traffic sin via. Ils contracts pon prevair che chastis
 pecuniars u multas che n’èn betg executabels vegnian transfurmads en
 chastis da detenziun.
 4 Il Cussegl federal po concluder contracts cun il Principadi da Liech-
@@ -5617,24 +5619,22 @@ finalas
 main per l’adattaziun a questa lescha dals contracts existents d’assicuranza da responsabladad.
 3 Tut las disposiziuns ch’èn cuntrarias a questa lescha èn abolidas,
 
-particularmain la Lescha federala dals 15 da mars 1932262 davart la
+particularmain la Lescha federala dals 15 da mars 1932263 davart la
 circulaziun da vehichels a motor e da velos.
-Art. 108263
+Art. 108264
 Disposiziun
 transitorica da la
 revisiun da l’onn
 1980
 
-Ils novs artitgels 76264 e 76a valan a partir da lur entrada en vigur er
+Ils novs artitgels 76265 e 76a valan a partir da lur entrada en vigur er
 per ils donns ch’èn capitads avant e che n’èn anc betg liquidads. Il
 Cussegl federal regla ils detagls.
 Data da l’entrada en vigur:
-Art. 10 al. 3, 104–107: 1. d’october 1959265
-Art. 58–75, 77–89, 96, 97, 99 cifra 4: 1. da schaner 1960266
-Art. 8, 9, 93, 100, 101, 103: 1. da november 1960267
-Art. 10 al. 1, 2, 4, art. 95, 99 cifra 3: 1. da december 1960268
-Tut las ulteriuras disposiziuns senza art. 12: 1. da schaner 1963269
-Art. 12: 1. da mars 1967270
+Art. 10 al. 3, 104–107: 1. d’october 1959266
+Art. 58–75, 77–89, 96, 97, 99 cifra 4: 1. da schaner 1960267
+Art. 8, 9, 93, 100, 101, 103: 1. da november 1960268
+Art. 10 al. 1, 2, 4, art. 95, 99 cifra 3: 1. da december 1960269
 
 262
 263
@@ -5644,36 +5644,38 @@ Art. 12: 1. da mars 1967270
 267
 268
 269
-270
 
 76
 
+SR 0.741.621
 [CRLF 7 595 614; AS 1948 531, 1949 II 1491 art. 4, 1960 1157 art. 28 al. 1 cifra 1, 1308
 art. 4 al. 6, 1962 1364 art. 99 al. 3]
-Integrà tras la cifra I da la LF dals 20 da zercl. 1980, en vigur dapi il 1. da schan. 1981
+Integrà tras la cifra I da la LF dals 20 da zer. 1980, en vigur dapi il 1. da schan. 1981
 (AS 1980 1509; BBl 1980 I 477).
 Quest art. ha ussa ina nova versiun.
 Cifra 4 dal COCF dals 25 d’avust 1959 (AS 1959 715).
-Art. 61 al. 1 da l’Ordinaziun dals 20 da november 1959 (SR 741.31). Vesair dentant ils
-art. 71 al. 1 e 73 al. 1 da questa ordinaziun.
+Art. 61 al. 1 da l’Ordinaziun dals 20 da nov. 1959 (SR 741.31). Vesair dentant ils art. 71
+al. 1 e 73 al. 1 da questa ordinaziun.
 Art. 29 al. 1 lit. a ed art. 30 dal COCF dals 21 d’oct. 1960 (AS 1960 1157).
-Art. 4 al. 1 dal COCF dals 8 da november 1960 (AS 1960 1308).
-Art. 99 al. 2 da l’Ordinaziun dals 13 da november 1962 (SR 741.11).
-Art. 14 al. 1 dal COCF dals 22 da november 1966 (AS 1966 1493).
+Art. 4 al. 1 dal COCF dals 8 da nov. 1960 (AS 1960 1308).
 
 Traffic sin via. L
 
 741.01
 
-Disposiziuns finalas da la midada dals 23 da zercladur 1995271
+Tut las ulteriuras disposiziuns senza art. 12: 1. da schaner 1963270
+Art. 12: 1. da mars 1967271
+
+Disposiziuns finalas da la midada dals 23 da zercladur 1995272
 1 L’artitgel midà 63 alinea 3 litera a è applitgabel per tut ils cas da donn che capitan a
+
 partir da l’entrada en vigur da questa midada. Disposiziuns divergentas dal contract
 d’assicuranza n’han nagin effect.
 2 Ils contracts d’assicuranza ston vegnir adattads fin la fin da l’onn d’assicuranza a
 
 l’artitgel 63 alinea 3 litera a midà.
 
-Disposiziuns finalas da la midada dals 14 da december 2001272
+Disposiziuns finalas da la midada dals 14 da december 2001273
 1 Tenor las prescripziuns da questa midada vegni giuditgà – suenter sia entrada en
 
 vigur – tgi che commetta ina cuntravenziun leva, mesauna u greva cunter las prescripziuns concernent il traffic sin via.
@@ -5684,22 +5686,26 @@ tenor il dretg vertent.
 
 per retratgas dal permiss da manischar tenor l’artitgel 16 alinea 3 litera e vertent.
 
-Versiun originala da l’art. 25 al. 3 lit. e273
+Versiun originala da l’art. 25 al. 3 lit. e274
 3 Il Cussegl federal fixescha las prescripziuns suenter avair tadlà ils chantuns davart:
 
 e.
 
+270
 271
 272
 273
+274
 
 l’instrucziun da traffic per manischunzs d’in vehichel a motor e ciclists che
 surpassan repetidamain las reglas da traffic.
 
+Art. 99 al. 2 da l’Ordinaziun dals 13 da nov. 1962 (SR 741.11).
+Art. 14 al. 1 dal COCF dals 22 da nov. 1966 (AS 1966 1493).
 AS 1995 5462; BBl 1995 I 49.
 AS 2002 2767, 2004 2849 5053; BBl 1999 4462.
 Vala fin tar l’entrada en vigur da l’artitgel 16e da la cifra I da la midada dals
-15 da zercl. 2012 (AS 2016 2307).
+15 da zer. 2012 (AS 2016 2307).
 
 77
 
