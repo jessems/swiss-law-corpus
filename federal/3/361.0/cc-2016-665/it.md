@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordinanza del 26 ottobre 2016 sul sistema di ricerca informatizzato di polizia (Ordinanza RIPOL)"
 lang: "it"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20170301-it-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20170901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul sistema di ricerca informatizzato di polizia
 361.0
 
 (Ordinanza RIPOL)
-del 26 ottobre 2016 (Stato 1° marzo 2017)
+del 26 ottobre 2016 (Stato 1° settembre 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 e 19 delle legge federale del 13 giugno 20081 sui sistemi
@@ -346,11 +346,11 @@ le autorità di rilascio secondo la legge del 22 giugno 20017 sui documenti
 d’identità: in relazione a segnalazioni di persone e di documenti d’identità
 per verificare eventuali motivi di rifiuto;
 
-j.
+j.8
 
-il SIC: in relazione a segnalazioni di persone e di reati non chiariti per la
-ricerca del luogo di dimora di persone e per la ricerca di veicoli conformemente alla legge federale del 21 marzo 1997 sulle misure per la salvaguardia
-della sicurezza interna;
+il SIC: in relazione a segnalazioni di persone e di reati non chiariti per la ricerca del luogo di dimora di persone e per la ricerca di veicoli nonché per
+procedere alla sorveglianza discreta o al controllo mirato di persone e veicoli
+al fine di prevenire minacce alla sicurezza pubblica: secondo la legge federale del 25 settembre 20159 sulle attività informative;
 
 k.
 
@@ -383,10 +383,7 @@ q.
 Swissmedic, Divisione Diritto penale: in relazione a segnalazioni di persone
 e di documenti d’identità;
 
-r.8
-
-le autorità competenti per l’esecuzione dell’espulsione giudiziaria: in relazione a segnalazioni di persone.
-
+r.10 le autorità competenti per l’esecuzione dell’espulsione giudiziaria: in relazione a segnalazioni di persone.
 2 In caso di riscontro positivo, occorre trasmettere all’autorità che ha effettuato la
 
 consultazione tutte le informazioni correlate alla persona o al reato non chiarito.
@@ -401,13 +398,17 @@ contenuto del RIPOL e l’estensione dei diritti d’accesso sono disciplinati
 nell’allegato 1.
 
 3 Fedpol emana un regolamento sul trattamento dei dati.
-
 6
 7
 8
+9
+10
 
 RS 120
 RS 143.1
+Nuovo testo giusta il n. II 7 dell’all. 4 all’O del 16 ago. 2017 sulle attività informative, in
+vigore dal 1° set. 2017 (RU 2017 4151).
+RS 121
 Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
 vigore dal 1° mar. 2017 (RU 2017 563).
 
@@ -598,12 +599,12 @@ loro compiti legali.
 
 all’Ufficio europeo di polizia (Europol) nell’ambito della cooperazione per la lotta
 contro la criminalità internazionale nei settori della criminalità di cui all’articolo 3
-dell’accordo del 24 settembre 20049 tra la Confederazione svizzera e l’Ufficio
+dell’accordo del 24 settembre 200411 tra la Confederazione svizzera e l’Ufficio
 europeo di polizia.
 5 La comunicazione dei dati deve essere corredata da un’indicazione dalla quale
 
 risulti che l’informazione ha carattere interno ai sensi dell’ordinanza del 4 luglio
-200710 sulla protezione delle informazioni e non può essere trasmessa ad altri interessati.
+200712 sulla protezione delle informazioni e non può essere trasmessa ad altri interessati.
 Art. 10
 
 RIPOL-Offline
@@ -625,8 +626,8 @@ Interfacce tra RIPOL e altri sistemi d’informazione
 
 1 Tramite RIPOL è possibile consultare i dati dei sistemi d’informazione seguenti:
 
-9
-10
+11
+12
 
 a.
 
@@ -731,7 +732,7 @@ Diritti degli interessati
 
 1 I diritti degli interessati, segnatamente il diritto di accesso, rettifica e cancellazione,
 
-sono retti dalle disposizioni della legge federale del 19 giugno 199211 sulla protezione dei dati.
+sono retti dalle disposizioni della legge federale del 19 giugno 199213 sulla protezione dei dati.
 2 La persona interessata che volesse far valere i propri diritti deve comprovare la sua
 
 identità e presentare una domanda scritta a fedpol o a un’autorità di polizia del
@@ -743,7 +744,7 @@ l’autorità estera.
 fatto iscrivere i dati nel sistema e notificano la decisione con atto impugnabile. Esse
 informano fedpol della loro decisione.
 
-11
+13
 
 8
 
@@ -762,9 +763,9 @@ Sicurezza informatica
 solari e ai servizi esteri Interpol avviene in forma cifrata.
 2 La sicurezza dei dati è disciplinata dalle disposizioni dell’ordinanza del 14 giugno
 
-199312 relativa alla legge federale sulla protezione dei dati, dell’ordinanza del
-9 dicembre 201113 sull’informatica e la telecomunicazione nell’Amministrazione
-federale nonché dalle istruzioni del Consiglio federale del 1° luglio 201514 sulla
+199314 relativa alla legge federale sulla protezione dei dati, dell’ordinanza del
+9 dicembre 201115 sull’informatica e la telecomunicazione nell’Amministrazione
+federale nonché dalle istruzioni del Consiglio federale del 1° luglio 201516 sulla
 sicurezza TIC nell’Amministrazione federale.
 3 Le autorità partecipanti adottano, nei rispettivi settori, le misure adeguate d’ordine
 
@@ -791,9 +792,9 @@ Durata di conservazione dei dati
 appena una segnalazione di persona diventa priva di oggetto.
 2 Le disposizioni seguenti si applicano alle segnalazioni di persone:
 
-12
-13
 14
+15
+16
 
 a.
 
@@ -908,7 +909,7 @@ La presente ordinanza entra in vigore il 1° dicembre 2016.
 
 Coordinamento e prestazioni di servizio della polizia
 
-Allegato 115
+Allegato 117
 (art. 7)
 
 Autorizzazione per il trattamento o la visualizzazione dei dati registrati nel RIPOL
@@ -936,7 +937,7 @@ SIC
 ACSP
 OESC
 
-15
+17
 
 12
 
@@ -8209,12 +8210,12 @@ Allegato 2
 
 Abrogazione e modifica di altri atti normativi
 I
-L’ordinanza RIPOL del 15 ottobre 200816 è abrogata.
+L’ordinanza RIPOL del 15 ottobre 200818 è abrogata.
 II
-...17
+...19
 
-16
-17
+18
+19
 
 26
 
