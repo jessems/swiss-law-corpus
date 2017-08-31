@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)"
 short: "BVG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20170101-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz
 831.40
 
 (BVG)
-vom 25. Juni 1982 (Stand am 1. Januar 2017)
+vom 25. Juni 1982 (Stand am 1. September 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 34quater der Bundesverfassung1 und auf Artikel 11
-der Übergangsbestimmungen der Bundesverfassung,2
+gestützt auf Artikel 34quater der Bundesverfassung und auf Artikel 11
+der Übergangsbestimmungen der Bundesverfassung1,2
 nach Einsicht in eine Botschaft des Bundesrates vom 19. Dezember 19753,
 beschliesst:
 
@@ -47,10 +47,10 @@ Mindestalter für den vorzeitigen Altersrücktritt festlegen.
 
 AS 1983 797
 1
-[BS 1 3; AS 1973 429]. Den genannten Bestimmungen entsprechen heute Art. 111–113
-und 196 Ziffern 10 und 11 der BV vom 18. April 1999 (SR 101).
+[BS 1 3; AS 1973 429]. Den genannten Bestimmungen entsprechen heute die Art. 111–
+113 sowie 196 Ziff. 10 und 11 der BV vom 18. April 1999 (SR 101).
 2
-Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit dem 1. Jan. 2001
+Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2689; BBl 2000 255).
 3
 BBl 1976 I 149
@@ -161,7 +161,7 @@ Franken12 beziehen, unterstehen ab 1. Januar nach Vollendung des 17. Altersjahre
 für die Risiken Tod und Invalidität, ab 1. Januar nach Vollendung des 24. Altersjahres auch für das Alter der obligatorischen Versicherung.13
 2 Dieser Lohn entspricht dem massgebenden Lohn nach dem Bundesgesetz vom
 
-20. Dez. 194614 über die Alters- und Hinterlassenenversicherung (AHVG). Der
+20. Dezember 194614 über die Alters- und Hinterlassenenversicherung (AHVG). Der
 Bundesrat kann Abweichungen zulassen.
 
 9
@@ -910,7 +910,7 @@ Fassung gemäss Ziff. II 3 des BG vom 9. Okt. 1986 (2. IV-Revision), in Kraft se
 1. Jan. 1988 (AS 1987 447; BBl 1985 I 17).
 Fassung gemäss Anhang Ziff. 6 des BG vom 18. März 2011 (6. IV-Revision, erstes
 Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
-Siehe auch die UeBest. der Änd. vom 18. März 2011 am Ende dieses Textes.
+Siehe auch die UeB der Änd. vom 18. März 2011 am Ende dieses Textes.
 Fassung gemäss Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
@@ -1270,7 +1270,7 @@ Höhe der Leistung in besonderen Fällen
 1 Der
 
 Bundesrat regelt die Berechnung der Leistungen in besonderen Fällen,
-namentlich
+namentlich:
 a.96 wenn das nach Artikel 24 Absatz 4 massgebende Versicherungsjahr nicht
 vollständig ist oder der Versicherte während dieser Zeit nicht voll erwerbsfähig war;
 b.
@@ -1862,7 +1862,7 @@ Alters-, Hinterlassenen- und Invalidenvorsorge
 
 Reglementarische Bestimmungen
 
-1 Die Vorsorgeeinrichtungen erlassen Bestimmungen über
+1 Die Vorsorgeeinrichtungen erlassen Bestimmungen über:
 
 a.
 
@@ -2750,8 +2750,8 @@ ihrer Tätigkeit nach Artikel 11 entstehen und nicht auf den Verursacher
 überwälzt werden können.
 2 Die Sicherstellung nach Absatz 1 Buchstabe c umfasst höchstens die Leistungen,
 
-die sich aufgrund eines massgebenden Lohnes nach dem Bundesgesetz vom
-20. Dezember 1946188 über die Alters- und Hinterlassenenversicherung in der anderthalbfachen Höhe des oberen Grenzbetrages nach Artikel 8 Absatz 1 dieses Gesetzes ergeben.
+die sich aufgrund eines massgebenden Lohnes nach dem AHVG188 in der anderthalbfachen Höhe des oberen Grenzbetrages nach Artikel 8 Absatz 1 dieses Gesetzes
+ergeben.
 3 Sind einer Vorsorgeeinrichtung mehrere wirtschaftlich oder finanziell nicht eng
 
 miteinander verbundene Arbeitgeber oder mehrere Verbände angeschlossen, so ist
@@ -2827,7 +2827,7 @@ Zuschüsse bei ungünstiger Altersstruktur
 
 1 Eine Vorsorgeeinrichtung erhält Zuschüsse aufgrund ungünstiger Altersstruktur
 
-(Art. 56 Abs. 1 Bst. a) soweit die Summe der Altersgutschriften 14 Prozent der
+(Art. 56 Abs. 1 Bst. a), soweit die Summe der Altersgutschriften 14 Prozent der
 Summe der entsprechenden koordinierten Löhne übersteigt. Die Zuschüsse werden
 jährlich auf der Grundlage des vorangegangenen Kalenderjahres berechnet.
 2 Der Bundesrat kann diesen Ansatz ändern, wenn der Durchschnittssatz der Alters-
@@ -3324,8 +3324,8 @@ Artikel 65c sowie die Artikel 72a–72g.229
 
 erlässt Bestimmungen über die Verwaltungskosten und die Art und Weise, wie sie
 ausgewiesen werden müssen.230
-4 Der Bundesrat legt ein Anfangsvermögen und Garantieleistungen fest für Neugründungen von Sammel- und Gemeinschaftsstiftungen, welche dem Freizügigkeitsgesetz vom 17. Dezember 1993231 unterstellt sind, unabhängig von ihrer Rechtsoder Verwaltungsform. Nicht unter diese Bestimmung fallen Verbandseinrichtungen
-sowie Vorsorgeeinrichtungen mit mehreren wirtschaftlich oder finanziell eng miteinander verbundenen Arbeitgebern.232
+4 Der Bundesrat legt ein Anfangsvermögen und Garantieleistungen fest für Neugründungen von Sammel- und Gemeinschaftsstiftungen, welche dem FZG231 unterstellt sind, unabhängig von ihrer Rechts- oder Verwaltungsform. Nicht unter diese
+Bestimmung fallen Verbandseinrichtungen sowie Vorsorgeeinrichtungen mit mehreren wirtschaftlich oder finanziell eng miteinander verbundenen Arbeitgebern.232
 
 Art. 65a233
 
@@ -3339,6 +3339,7 @@ Transparenz zu beachten.
 
 2 Mit der Transparenz soll sichergestellt werden, dass:
 
+a.
 227
 
 228
@@ -3352,6 +3353,7 @@ Transparenz zu beachten.
 
 48
 
+die tatsächliche finanzielle Lage der Vorsorgeeinrichtung ersichtlich wird;
 Eingefügt durch Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385;
 BBl 2008 8411).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385;
@@ -3369,10 +3371,6 @@ Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft sei
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge. BG
 
 831.40
-
-a.
-
-die tatsächliche finanzielle Lage der Vorsorgeeinrichtung ersichtlich wird;
 
 b.
 
@@ -3839,10 +3837,6 @@ c.
 
 Verantwortlichkeitsansprüche nach Artikel 52;
 
-d.
-
-den Rückgriff nach Artikel 56a Absatz 1.253
-
 251
 
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
@@ -3852,8 +3846,11 @@ Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 55
 
 831.40
+d.
 
 Alters-, Hinterlassenen- und Invalidenvorsorge
+
+den Rückgriff nach Artikel 56a Absatz 1.253
 
 2 Die Kantone sehen ein einfaches, rasches und in der Regel kostenloses Verfahren
 
@@ -3893,7 +3890,6 @@ oder die Auskunft verweigert,
 wer sich einer von der zuständigen Behörde angeordneten Kontrolle widersetzt oder
 diese auf eine andere Weise verunmöglicht,
 wer die erforderlichen Formulare nicht oder nicht wahrheitsgetreu ausfüllt,
-
 253
 254
 255
@@ -4087,7 +4083,7 @@ Eingefügt durch Ziff. I 10 des BG vom 19. März 1999 über das Stabilisierungsp
 BBl 2000 2637).
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2006 (AS 2004 1677; BBl 2000 2637).
-SR 831.42
+SR 831.42. Heute: Art. 22d FZG.
 Eingefügt durch Art. 37 Ziff. 3 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
 seit 1. Jan. 2007 (AS 2005 5269; BBl 2003 3789).
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
@@ -4215,7 +4211,7 @@ BBl 1992 VI 237).
 
 Alters-, Hinterlassenen- und Invalidenvorsorge
 
-Dritter Titel: Besondere Bestimmungen281
+Dritter Titel:281 Besondere Bestimmungen
 Art. 85
 
 Eidgenössische Kommission für die berufliche Vorsorge
@@ -4362,10 +4358,7 @@ SR 210
 
 Alters-, Hinterlassenen- und Invalidenvorsorge
 
-g.291 den Nachrichtendienst des Bundes (NDB) oder die Sicherheitsorgane der
-Kantone zuhanden des NDB, wenn die Voraussetzungen von Artikel 13a des
-Bundesgesetzes vom 21. März 1997292 über Massnahmen zur Wahrung der
-inneren Sicherheit (BWIS) erfüllt sind.
+g.291 …
 2 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Daten bekannt
 
 gegeben werden an:
@@ -4378,54 +4371,58 @@ b.
 
 Organe einer anderen Sozialversicherung, wenn sich eine Pflicht zur Bekanntgabe aus einem Bundesgesetz ergibt;
 
-bbis.293 Organe einer anderen Sozialversicherung für die Zuweisung oder Verifizierung der Versichertennummer der AHV;
+bbis.292 Organe einer anderen Sozialversicherung für die Zuweisung oder Verifizierung der Versichertennummer der AHV;
 c.
 
 die für die Quellensteuer zuständigen Behörden, nach den Artikeln 88 und
-100 des Bundesgesetzes vom 14. Dezember 1990294 über die direkte Bundessteuer sowie den entsprechenden kantonalen Bestimmungen;
+100 des Bundesgesetzes vom 14. Dezember 1990293 über die direkte Bundessteuer sowie den entsprechenden kantonalen Bestimmungen;
 
 d.
 
 Organe der Bundesstatistik, nach dem Bundesstatistikgesetz vom 9. Oktober
-1992295;
+1992294;
 
 e.
 
 Strafuntersuchungsbehörden, wenn es die Anzeige oder die Abwendung
 eines Verbrechens erfordert;
 
-f.296 die IV-Stelle zur Früherfassung nach Artikel 3b IVG297 oder im Rahmen der
+f.295 die IV-Stelle zur Früherfassung nach Artikel 3b IVG296 oder im Rahmen der
 interinstitutionellen Zusammenarbeit nach Artikel 68bis IVG und an die privaten Versicherungseinrichtungen nach Artikel 68bis Absatz 1 Buchstabe b
 IVG;
-g.298 den NDB oder die Sicherheitsorgane der Kantone zuhanden des NDB, wenn
-die Voraussetzungen von Artikel 13a BWIS erfüllt sind.
+g.297 den Nachrichtendienst des Bundes (NDB) oder die Sicherheitsorgane der
+Kantone zuhanden des NDB, wenn eine konkrete Bedrohung der inneren
+oder äusseren Sicherheit nach Artikel 19 Absatz 2 des Nachrichtendienstgesetzes vom 25. September 2015298 gegeben ist.
 3 Daten dürfen auch der zuständigen Steuerbehörde im Rahmen des Meldeverfah-
 
 rens nach Artikel 19 des Bundesgesetzes vom 13. Oktober 1965299 über die Verrechnungssteuer bekannt gegeben werden.
 
 291
+
 292
 293
 294
 295
 296
 297
+
 298
 299
 
 64
 
-Eingefügt durch Anhang Ziff. 10 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-SR 120
+Eingefügt durch Anhang Ziff. 10 des BG vom 23. Dez. 2011 (AS 2012 3745;
+BBl 2007 5037, 2010 7841). Aufgehoben durch Anhang Ziff. II 16 des Nachrichtendienstgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Sept. 2017 (AS 2017 4095;
+BBl 2014 2105).
 Eingefügt durch Anhang Ziff. 9 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
 SR 642.11
 SR 431.01
 Eingefügt durch Anhang Ziff. 5 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
 SR 831.20
-Eingefügt durch Anhang Ziff. 10 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
+Eingefügt durch Anhang Ziff. 10 des BG vom 23. Dez. 2011 (AS 2012 3745;
+BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 16 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+SR 121
 SR 642.21
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge. BG

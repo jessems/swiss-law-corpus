@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)"
 short: "LPP"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20170101-fr-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20170901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ survivants et invalidité
 831.40
 
 (LPP)
-du 25 juin 1982 (Etat le 1er janvier 2017)
+du 25 juin 1982 (Etat le 1er septembre 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34quater de la constitution et l’art. 11 des dispositions transitoires
@@ -3413,11 +3413,9 @@ d’exploitation. Le Conseil fédéral édicte des dispositions relatives aux fr
 4 Le Conseil fédéral détermine un capital de prévoyance initial et des prestations de
 
 garantie pour la création d’institutions de prévoyance collectives ou communes qui
-sont soumises à la loi du 17 décembre 1993 sur le libre passage231, quelle que soit
-leur forme juridique ou administrative. Les institutions de prévoyance destinées à
-plusieurs employeurs unis par des liens étroits de nature économique ou financière et
-les institutions d’associations professionnelles ne sont pas concernées par la présente
-disposition.232
+sont soumises à la LFLP231, quelle que soit leur forme juridique ou administrative.
+Les institutions de prévoyance destinées à plusieurs employeurs unis par des liens
+étroits de nature économique ou financière et les institutions d’associations professionnelles ne sont pas concernées par la présente disposition.232
 Art. 65a233
 
 Transparence
@@ -3459,7 +3457,7 @@ Art. 65b234
 Dispositions d’exécution du Conseil fédéral
 
 Le Conseil fédéral édicte des dispositions minimales concernant:
-
+a.
 230
 231
 232
@@ -3468,6 +3466,7 @@ Le Conseil fédéral édicte des dispositions minimales concernant:
 
 48
 
+la constitution de réserves pour couvrir les risques actuariels;
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er avr. 2004 (RO 2004 1677; FF 2000 2495).
 RS 831.42
@@ -3479,10 +3478,6 @@ Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur d
 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
 
 Prévoyance professionnelle vieillesse, survivants et invalidité. LF
-
-a.
-
-la constitution de réserves pour couvrir les risques actuariels;
 
 b.
 
@@ -3544,6 +3539,7 @@ le prélèvement auprès des bénéficiaires de rente d’une contribution desti
 elle ne peut être prélevée que sur la partie de la rente en cours qui, durant les
 dix années précédant l’introduction de cette mesure, a résulté d’augmentations qui n’étaient pas prescrites par des dispositions légales ou réglementaires; elle ne peut pas être prélevée sur les prestations d’assurance en cas de
 vieillesse, de décès et d’invalidité de la prévoyance obligatoire; elle ne peut
+être prélevée sur les prestations allant au-delà de la prévoyance obligatoire
 
 235
 
@@ -3558,7 +3554,6 @@ Introduit par le ch. I de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-être prélevée sur les prestations allant au-delà de la prévoyance obligatoire
 que si le règlement le prévoit; le montant des rentes établi lors de la naissance du droit à la rente est toujours garanti.
 4 Si les mesures prévues à l’al. 3 se révèlent insuffisantes, l’institution de prévoyance
 
@@ -4212,7 +4207,7 @@ qui sont prévues à l’art. 65e sont considérées comme des charges d’explo
 274
 275
 
-RS 831.42
+RS 831.42. Actuellement «art. 22d LFLP».
 Nouvelle teneur selon l’art. 37 ch. 3 de la loi du 18 juin 2004 sur le partenariat, en vigueur
 depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 276 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
@@ -4459,10 +4454,7 @@ des lois fiscales.
 
 f.289 aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448, al. 4,
 CC290;
-g.291 au SRC ou aux organes de sûreté cantonaux à l’intention du SRC lorsque les
-conditions visées à l’art. 13a de la loi fédérale du 21 mars 1997 instituant
-des mesures visant au maintien de la sûreté intérieure (LMSI)292 sont
-remplies.
+g.291 …
 2 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données
 
 peuvent être communiquées:
@@ -4476,46 +4468,50 @@ b.
 
 aux organes d’une autre assurance sociale, lorsque l’obligation de les communiquer résulte d’une loi fédérale;
 
-bbis.293 aux organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro d’assuré AVS;
-
-288
-289
-
-290
-291
-292
-293
-294
-295
-
+bbis.292 aux organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro d’assuré AVS;
 c.
 
 aux autorités compétentes en matière d’impôt à la source, conformément aux
 art. 88 et 100 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral
-direct294 et aux dispositions cantonales correspondantes;
+direct293 et aux dispositions cantonales correspondantes;
 
 d.
 
 aux organes de la statistique fédérale, conformément à la loi du 9 octobre
-1992 sur la statistique fédérale295;
+1992 sur la statistique fédérale294;
 
 e.
 
 aux autorités d’instruction pénale lorsqu’il s’agit de dénoncer ou de prévenir
 un crime;
 
+f.295 à l’office AI en vue de la détection précoce au sens de l’art. 3b LAI296 ou
+dans le cadre de la collaboration interinstitutionnelle au sens de l’art. 68bis
+288
+289
+
+290
+291
+
+292
+293
+294
+295
+
 RS 281.1
 Introduite par le ch. 27 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit
 des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725;
 FF 2006 6635).
 RS 210
-Introduite par le ch. 10 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-RS 120
+Introduite par le ch. 10 de l’annexe à la LF du 23 déc. 2011 (RO 2012 3745;
+FF 2007 4773, 2010 7147). Abrogée par le ch. II 16 de l’annexe à la LF du 25 sept. 2015
+sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
 Introduite par le ch. 9 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
 AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
 RS 642.11
 RS 431.01
+Introduit par le ch. 5 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
+depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 
 63
 
@@ -4523,12 +4519,12 @@ RS 431.01
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-f.296 à l’office AI en vue de la détection précoce au sens de l’art. 3b LAI297 ou
-dans le cadre de la collaboration interinstitutionnelle au sens de l’art. 68bis
 LAI et aux institutions d’assurance privées visées à l’art. 68bis, al. 1, let. b,
 LAI;
-g.298 au SRC ou aux organes de sûreté cantonaux à l’intention du SRC, lorsque les
-conditions visées à l’art. 13a de la LMSI sont remplies.
+g.297 au Service de renseignement de la Confédération (SRC) ou aux organes de
+sûreté des cantons à son intention, lorsqu’il existe une menace concrète pour
+la sûreté intérieure ou extérieure au sens de l’art. 19, al. 2, de la loi fédérale
+du 25 septembre 2015 sur le renseignement298.
 3 Des données peuvent également être communiquées à l’autorité fiscale compétente
 
 dans le cadre de la procédure de déclaration prévue à l’art. 19 de la loi fédérale du
@@ -4569,11 +4565,6 @@ quate sur:
 
 296
 297
-298
-299
-300
-
-64
 
 a.
 
@@ -4588,14 +4579,17 @@ c.
 
 les membres de l’organe paritaire selon l’art. 51.
 
-Introduit par le ch. 5 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
-depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 RS 831.20
-Introduite par le ch. 10 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-RS 642.21
-Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
+Introduite par le ch. 10 de l’annexe à la LF du 23 déc. 2011 (RO 2012 3745;
+FF 2007 4773, 2010 7147). Nouvelle teneur selon le ch. II 16 de l’annexe à la LF du
+25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095;
+FF 2014 2029).
+298 RS 121
+299 RS 642.21
+300 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
 1er janv. 2005 et depuis le 1er avr. 2004 pour l’al. 2 (RO 2004 1677; FF 2000 2495).
+
+64
 
 Prévoyance professionnelle vieillesse, survivants et invalidité. LF
 
