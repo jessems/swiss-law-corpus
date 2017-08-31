@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordinanza del 14 giugno 2004 sulla formazione che porta al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla formazione al PFL)"
 lang: "it"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20160901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20160901-it-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20170901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ presso il Politecnico federale di Losanna
 414.132.3
 
 (Ordinanza sulla formazione al PFL)
-del 14 giugno 2004 (Stato 1° settembre 2016)
+del 14 giugno 2004 (Stato 1° settembre 2017)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 visto l’articolo 3 capoverso 1 lettera b dell’ordinanza del 13 novembre 20031
@@ -55,11 +55,11 @@ il master.
 
 2 I titoli sono muniti del sigillo del PFL e recano il nome del titolare. Sono firmati dal
 
-presidente del PFL, dal vicepresidente per gli affari accademici del PFL e dal direttore
-di sezione. Sono accompagnati dal «diploma supplement» nel quale sono specificati il
+presidente del PFL, dal vicepresidente per l’educazione del PFL e dal direttore di
+sezione. Sono accompagnati dal «diploma supplement» nel quale sono specificati il
 livello, il contesto, il contenuto e lo statuto degli studi portati a termine con successo.
 Nei titoli è indicato il campo di studio e, per il master, la designazione professionale
-del titolare come pure un eventuale indirizzo particolare.
+del titolare come pure un eventuale indirizzo particolare.4
 
 RU 2004 4335
 1
@@ -69,6 +69,9 @@ RS 414.110.422.3
 3
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 12 giu. 2006, in vigore dal
 23 ott. 2006 (RU 2006 3307).
+4
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 22 mag. 2017, in vigore dal
+1° set. 2017 (RU 2017 3975).
 
 1
 
@@ -76,7 +79,7 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 12 giu. 2006, in
 
 Scuola universitaria
 
-3 …4
+3 …5
 4 I titolari di un diploma del PFL (art. 15 cpv. 1) sono autorizzati a qualificarsi come
 titolari di un master del PFL (allegato I).
 5 I titoli e le designazioni corrispondenti dei diversi campi di studio sono elencati
@@ -98,20 +101,20 @@ sistema europeo di accumulazione e trasferimento dei crediti (European Credit
 Transfer System, ECTS). Il numero di crediti ECTS per le singole materie è definito
 in funzione del carico di lavoro richiesto per conseguire l’obiettivo formativo.
 2 I crediti ECTS sono acquisiti in modo cumulativo secondo le condizioni definite
-nell’ordinanza del 30 giugno 20155 sulla verifica degli studi al PFL. Nei regolamenti
+nell’ordinanza del 30 giugno 20156 sulla verifica degli studi al PFL. Nei regolamenti
 di applicazione di verifica degli studi di cui all’articolo 5 della suddetta ordinanza è
-specificato il numero di crediti ECTS previsto per i singoli campi di studio.6
+specificato il numero di crediti ECTS previsto per i singoli campi di studio.7
 3 I piani di studio di cui all’articolo 5 dell’ordinanza 30 giugno 2015 sulla verifica
 
 degli studi al PFL sono concepiti in modo da consentire l’acquisizione di 60 crediti
-ECTS per anno accademico.7
-Art. 58
+ECTS per anno accademico.8
+Art. 59
 
 Crediti ECTS richiesti
 
 1 Conseguono il bachelor gli studenti che hanno acquisito 180 crediti ECTS in
 
-conformità all’ordinanza del 30 giugno 20159 sulla verifica degli studi al PFL e ai
+conformità all’ordinanza del 30 giugno 201510 sulla verifica degli studi al PFL e ai
 regolamenti di applicazione di cui all’articolo 5 della suddetta ordinanza.
 2 Conseguono il master gli studenti che, oltre al bachelor, hanno acquisito 60 crediti
 
@@ -119,12 +122,12 @@ ECTS, nelle sezioni in cui sono richiesti secondo l’allegato I, 90 crediti ECT
 portato a termine con successo il progetto di master equivalente a 30 crediti ECTS, in
 conformità all’ordinanza sulla verifica degli studi al PFL e ai regolamenti di applicazione.
 
-4
 5
 6
 7
 8
 9
+10
 
 2
 
@@ -158,13 +161,13 @@ b.
 
 il ciclo bachelor.
 
-2 …10
+2 …11
 
 Art. 7
 
 Ciclo propedeutico
 
-1 Il ciclo propedeutico si articola su due semestri.11
+1 Il ciclo propedeutico si articola su due semestri.12
 2 Gli obiettivi perseguiti con il ciclo propedeutico sono la verifica delle conoscenze di
 base, l’acquisizione delle competenze necessarie per proseguire la formazione in
 scienze naturali e un’introduzione alle scienze umane e sociali.
@@ -182,18 +185,18 @@ Ciclo bachelor
 fiche generali e specifiche relative al settore di studio e a un settore delle scienze
 umane e sociali.
 3 Deve essere superato al più tardi quattro anni dopo il superamento del ciclo propedeutico o, in caso di ammissione a un semestre superiore, entro un periodo che
-corrisponde al doppio del numero di semestri da svolgere.12
+corrisponde al doppio del numero di semestri da svolgere.13
 4 Il ciclo bachelor è considerato superato con l’acquisizione di 120 crediti ECTS. Il
 
 superamento del ciclo bachelor è la condizione per passare al ciclo master. È fatto
-salvo l’articolo 29 capoverso 1 dell’ordinanza del 30 giugno 201513 sulla verifica
-degli studi al PFL.14
+salvo l’articolo 29 capoverso 1 dell’ordinanza del 30 giugno 201514 sulla verifica
+degli studi al PFL.15
 
-10
 11
 12
 13
 14
+15
 
 Abrogato dal n. I dell’O della Direzione del PFL del 30 giu. 2015, con effetto dal
 1° set. 2016 (RU 2015 2539).
@@ -226,7 +229,7 @@ b.
 
 il progetto di master.
 
-2 …15
+2 …16
 
 Art. 10
 
@@ -240,7 +243,7 @@ durata massima di due anni; per il ciclo master di 90 crediti ECTS è prevista u
 durata normale di un anno e mezzo e una durata massima di tre anni.
 3 Il ciclo master è considerato superato con l’acquisizione di 60 o 90 crediti ECTS.
 
-Art. 1116
+Art. 1117
 
 Progetto di master
 
@@ -250,7 +253,7 @@ ECTS.
 2 Il progetto di master deve essere portato a termine entro un anno dal superamento del
 
 ciclo di master o dall’ammissione con riserva (art. 29 cpv. 3 dell’ordinanza del 30
-giugno 201517 sulla verifica degli studi al PFL).
+giugno 201518 sulla verifica degli studi al PFL).
 3 Per avviare il progetto di master è necessario dapprima portare a termine con
 
 successo il ciclo master. È fatto salvo l’articolo 29 capoverso 3 dell’ordinanza del
@@ -258,9 +261,9 @@ successo il ciclo master. È fatto salvo l’articolo 29 capoverso 3 dell’ordi
 articolo, il superamento del ciclo master è condizione essenziale per concludere con
 successo il progetto di master.
 
-15
 16
 17
+18
 
 4
 
@@ -275,7 +278,7 @@ O sulla formazione al PFL
 414.132.3
 
 Sezione 4: Durata della formazione
-Art. 1218
+Art. 1219
 
 Condizioni legate alla durata
 
@@ -301,7 +304,7 @@ nel settore pubblico o nell’industria. Le verifiche delle prestazioni superate
 successo presso un’altra scuola universitaria sono prese in considerazione se il
 programma di studio è stato precedentemente concordato con il responsabile del
 campo di studio del PFL.
-2 Si applicano le direttive della scuola.19
+2 Si applicano le direttive della scuola.20
 
 Art. 14
 
@@ -322,8 +325,8 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 18 ottobre 2004.
 2 L’allegato II entra in vigore il 1° gennaio 2005.
 
-18
 19
+20
 
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal
 1° set. 2016 (RU 2015 2539).
@@ -336,7 +339,7 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in
 
 Scuola universitaria
 
-Allegato I20
+Allegato I21
 (art. 3 cpv. 5)
 
 Titoli e designazioni professionali
@@ -346,6 +349,15 @@ Sezione/Campo
 
 Designazione professionale del titolare
 del master
+
+Bachelor of Science BSc
+Master of Science MSc
+
+Architettura
+Architecture
+
+Architetto
+(arch. dipl. PF)
 
 Bachelor of Science BSc
 Master of Science MSc
@@ -367,95 +379,11 @@ Environmental Sciences and
 Engineering
 
 Bachelor of Science BSc
-Master of Science MSc
-
-Ingegneria meccanica
-Mechanical Engineering
-
-Ingegnere meccanico
-(ing. mecc. dipl. PF)
-
-Bachelor of Science BSc
-Master of Science MSc
-
-Microtecnica
-Microengineering
-
-Ingegnere in microtecnica
-(ing. microtecn. dipl. PF)
-
-Bachelor of Science BSc Ingegneria elettrica e
-Master** of Science MSc elettronica
-Electrical and Electronic
-Engineering
-
-Ingegnere elettronico
-(ing. el. dipl. PF)
-
-Bachelor of Science BSc
-Master of Science MSc
-
-Sistemi di comunicazione
-Communication Systems
-
-Ingegnere in sistemi di
-comunicazione
-(ing. sist. com. dipl. PF)
-
-Bachelor of Science BSc
-
-Fisica
-Physics
-
-Master of Science MSc
-
-Fisica
-Physics
-
-Fisico (fis. dipl. PF)
-
-Master of Science MSc
-
-Ingegneria fisica
-Applied Physics
-
-Ingegnere fisico
-(ing. fis. dipl. PF)
-
-Master of Science MSc
-PF Losanna – PF
-Zurigo***
-
-Ingegneria nucleare
-Nuclear Engineering
-
-Ingegnere nucleare
-(ing. nucl. dipl. PF)
-
-Bachelor of Science BSc
 
 Chimica e ingegneria
 chimica
 Chemistry and Chemical
 Engineering
-
-20
-
-6
-
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 20 lug. 2016, in vigore dal
-1° set. 2016 (RU 2016 2873).
-
-414.132.3
-
-O sulla formazione al PFL
-
-Bachelor e master
-
-Sezione/Campo
-
-Designazione professionale del titolare
-del master
 
 Master of Science MSc
 
@@ -464,15 +392,12 @@ biologica
 Molecular and Biological
 Chemistry
 
-Chimico
-(chim. dipl. PF)
-
 Master of Science MSc
 
-Ingegnere chimico
 Ingegneria chimica e
-(ing. chim. dipl. PF)
+Ingegnere chimico
 biotecnologie
+(ing. chim. dipl. PF)
 Chemical Engineering and
 Biotechnology
 
@@ -498,8 +423,8 @@ Ingegnere matematico
 (ing. mat. dipl. PF)
 
 Master of Science MSc
-PF Losanna – HEP
-Vaud ****
+PF Losanna –
+HEP Vaud **
 
 Matematica per
 Matematico per
@@ -514,18 +439,102 @@ computazionali
 Computational Science
 and Engineering
 
+21
+
+6
+
+Chimico
+(chim. dipl. PF)
+
 Ingegnere in scienze
 computazionali
 (ing. sc. comput. dipl. PF)
 
+Nuovo testo giusta il n. II dell’O della Direzione del PFL del 22 mag. 2017, in vigore dal
+1° set. 2017 (RU 2017 3975).
+
+414.132.3
+
+O sulla formazione al PFL
+
+Bachelor e master
+
+Sezione/Campo
+
+Designazione professionale del titolare
+del master
+
 Bachelor of Science BSc
-Master* of Science MSc
 
-Informatica
-Computer Science
+Fisica
+Physics
 
-Ingegnere informatico
-(ing. inf. dipl. PF)
+Master of Science MSc
+
+Fisica
+Physics
+
+Fisico (fis. dipl. PF)
+
+Master of Science MSc
+
+Ingegneria fisica
+Applied Physics
+
+Ingegnere fisico
+(ing. fis. dipl. PF)
+
+Master of Science MSc
+PF Losanna –
+PF Zurigo***
+
+Ingegneria nucleare
+Nuclear Engineering
+
+Ingegnere nucleare
+(ing. nucl. dipl. PF)
+
+Bachelor of Science BSc
+Master**** of Science
+MSc
+
+Ingegneria elettrica e
+elettronica
+Electrical and Electronic
+Engineering
+
+Ingegnere elettronico
+(ing. el. dipl. PF)
+
+Master of Science MSc
+
+Gestione dell’energia e
+sostenibilità
+Energy management and
+Sustainability
+
+Ingegnere in gestione
+dell’energia e sostenibilità
+(ing. ener. gest. sost. dipl.
+PF)
+
+Bachelor of Science BSc
+Master of Science MSc
+
+Ingegneria meccanica
+Mechanical Engineering
+
+Ingegnere meccanico
+(ing. mecc. dipl. PF)
+
+Bachelor of Science BSc
+Master of Science MSc
+
+Microtecnica
+Microengineering
+
+Ingegnere in microtecnica
+(ing. microtecn. dipl. PF)
 
 Bachelor of Science BSc
 Master of Science MSc
@@ -540,13 +549,33 @@ materiali
 (ing. sc. mat. dipl. PF)
 
 Bachelor of Science BSc
+
+Informatica
+
+Ingegnere informatico
+
+Master* of Science MSc
+
+Computer Science
+
+(ing. inf. dipl. PF)
+
+Bachelor of Science BSc
 Master of Science MSc
 
-Architettura
-Architecture
+Sistemi di comunicazione
+Communication Systems
 
-Architetto
-(arch. dipl. PF)
+Ingegnere in sistemi di
+comunicazione
+(ing. sist. com. dipl. PF)
+
+Master of Science MSc
+
+Data Science
+
+Ingegnere in data science
+(ing. data sc. dipl. PF)
 
 Bachelor of Science BSc
 Master of Science MSc
@@ -569,14 +598,6 @@ Bioengineering
 Ingegnere in bioingegneria
 (ing. bioing. dipl. PF)
 
-Master of Science MSc
-
-Ingegneria finanziaria
-Financial Engineering
-
-Ingegnere finanziario
-(ing. fin. dipl. PF)
-
 7
 
 414.132.3
@@ -592,6 +613,14 @@ del master
 
 Master of Science MSc
 
+Ingegneria finanziaria
+Financial Engineering
+
+Ingegnere finanziario
+(ing. fin. dipl. PF)
+
+Master of Science MSc
+
 Gestione, tecnologia e
 imprenditoria
 Management, Technology
@@ -604,34 +633,22 @@ PF)
 
 Master of Science MSc
 
-Gestione dell’energia e
-sostenibilità
-Energy management and
-Sustainability
-
-Ingegnere in gestione
-dell’energia e sostenibilità
-(ing. ener. gest. sost. dipl.
-PF)
-
-Master of Science MSc
-
 Informatica umanistica
 Digital Humanities
 
 Ingegnere in informatica
-umanistica
-(ing. inf. uman. dipl. PF)
+umanistica (ing. inf. uman.
+dipl. PF)
 
 *
 
 per il master sono richiesti 90 crediti ECTS (per il ciclo master 60 crediti), per gli altri 120
 crediti
-** master che offre anche un percorso di formazione specialistica in micro e nanotecnologie
+** master conferito in comune con la Haute école pédagogique du canton de Vaud
+*** master conferito in comune con il PF di Zurigo
+**** master che offre anche un percorso di formazione specialistica in micro e nanotecnologie
 per sistemi integrati che si conclude con un Master of Science in ingegneria elettrica e
 elettronica conferito in comune con altre due istituzioni universitarie
-*** master conferito in comune con il PF di Zurigo
-**** master conferito in comune con la Haute école pédagogique du Canton de Vaud
 
 8
 
@@ -642,10 +659,10 @@ Allegato II
 (art. 14)
 
 Modifica del diritto vigente
-Le ordinanze qui appresso sono modificate come segue:
-…21
+Le seguenti ordinanze sono modificate come segue:
+…22
 
-21
+22
 
 Le mod. possono essere consultate alla RU 2004 4335.
 
