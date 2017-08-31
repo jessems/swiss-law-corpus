@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordonnance du 14 juin 2004 sur la formation menant au bachelor et au master de l'École polytechnique fédérale de Lausanne (Ordonnance sur la formation à l'EPFL)"
 lang: "fr"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20160901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20160901-fr-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20170901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Ecole polytechnique fédérale de Lausanne
 414.132.3
 
 (Ordonnance sur la formation à l’EPFL)
-du 14 juin 2004 (Etat le 1er septembre 2016)
+du 14 juin 2004 (Etat le 1er septembre 2017)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne (EPFL),
 vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ
@@ -60,9 +60,9 @@ le master.
 
 2 Les titres sont munis du sceau de l’EPFL et mentionnent le nom du titulaire. Ils
 
-sont signés par le président de l’EPFL, par le vice-président pour les affaires académiques à l’EPFL et par le directeur de section. Ils sont accompagnés du «diploma
-supplement» décrivant le niveau, le contexte, le contenu et le statut des études
-accomplies avec succès. Les titres mentionnent le domaine d’études et, pour le
+sont signés par le président de l’EPFL, par le vice-président pour l’éducation à
+l’EPFL et par le directeur de section. Ils sont accompagnés du «diploma supplement» décrivant le niveau, le contexte, le contenu et le statut des études accomplies
+
 RO 2004 4335
 1
 RS 414.110.37
@@ -78,8 +78,8 @@ vigueur depuis le 23 oct. 2006 (RO 2006 3307).
 
 Haute école
 
-master, la désignation professionnelle du titulaire, ainsi qu’une éventuelle orientation particulière.
-3 …4
+avec succès. Les titres mentionnent le domaine d’études et, pour le master, la désignation professionnelle du titulaire, ainsi qu’une éventuelle orientation particulière.4
+3 …5
 4 Tout titulaire du diplôme de l’EPFL (art. 15, al. 1) est autorisé à se présenter
 
 comme titulaire du master de l’EPFL (annexe I).
@@ -102,33 +102,33 @@ Crédits d’études ECTS
 ment au système européen de transfert et d’accumulation de crédits d’études (European Credit Transfer and Accumulation System, ci-après ECTS). Le nombre de crédits défini pour une matière est fonction du volume de travail à fournir pour atteindre l’objectif de formation.
 2 Les crédits ECTS sont acquis de façon cumulative selon les conditions définies par
 
-l’ordonnance du 30 juin 2015 sur le contrôle des études à l’EPFL5. Les règlements
+l’ordonnance du 30 juin 2015 sur le contrôle des études à l’EPFL6. Les règlements
 d’application du contrôle des études visés à l’art. 5 de ladite ordonnance définissent
-le nombre de crédits attribué à chaque domaine d’études.6
+le nombre de crédits attribué à chaque domaine d’études.7
 3 Les plans d’études visés à l’art. 5 de l’ordonnance sur le contrôle des études à
 
 l’EPFL sont conçus de façon à permettre l’acquisition de 60 crédits ECTS par année
-académique.7
-Art. 58
+académique.8
+Art. 59
 
 Nombre de crédits ECTS requis
 
 1 A réussi le bachelor l’étudiant qui a acquis 180 crédits ECTS conformément à
 
-l’ordonnance du 30 juin 2015 sur le contrôle des études à l’EPFL9 et aux règlements
-d’application visés à l’art. 5 de ladite ordonnance.
-2 A réussi le master l’étudiant qui a acquis, en sus du bachelor, 60 crédits ECTS,
+l’ordonnance du 30 juin 2015 sur le contrôle des études à l’EPFL10 et aux règlements d’application visés à l’art. 5 de ladite ordonnance.
 
-respectivement 90 crédits ECTS pour les sections qui les requièrent conformément à
 4
 5
 6
 7
 8
 9
+10
 
 2
 
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 22 mai 2017, en
+vigueur depuis le 1er sept. 2017 (RO 2017 3975).
 Abrogé par le ch. I de l’O de la Direction de l’EPFL du 30 juin 2015, avec effet au
 1er sept. 2016 (RO 2015 2539).
 RS 414.132.2
@@ -144,6 +144,9 @@ O sur la formation à l’EPFL
 
 414.132.3
 
+2 A réussi le master l’étudiant qui a acquis, en sus du bachelor, 60 crédits ECTS,
+
+respectivement 90 crédits ECTS pour les sections qui les requièrent conformément à
 l’annexe I, et réussi le projet de master représentant 30 crédits, conformément à
 l’ordonnance sur le contrôle des études à l’EPFL et aux règlements d’application.
 
@@ -165,13 +168,13 @@ b.
 
 le cycle bachelor.
 
-2 …10
+2 …11
 
 Art. 7
 
 Cycle propédeutique
 
-1 Le cycle propédeutique s’étend sur deux semestres.11
+1 Le cycle propédeutique s’étend sur deux semestres.12
 2 Il a pour objectif la vérification des connaissances de base, l’acquisition des com-
 
 pétences nécessaires pour la suite de la formation en sciences naturelles et une initiation dans les sciences humaines et sociales.
@@ -190,26 +193,19 @@ domaine d’études et à un secteur des sciences humaines et sociales.
 3 Il doit être réussi au plus tard quatre ans après la réussite du cycle propédeutique
 
 ou, en cas d’admission à un semestre supérieur, dans un délai qui correspond au
-double du nombre de semestres à accomplir.12
+double du nombre de semestres à accomplir.13
 4 Le cycle bachelor est réputé réussi par l’acquisition de 120 crédits ECTS. La
 
 réussite du cycle bachelor est la condition pour entrer au cycle master. L’art. 29,
-al. 1, de l’ordonnance du 30 juin 2015 sur le contrôle des études à l’EPFL13 est
-réservé.14
 
-10
 11
 12
 13
-14
 
 Abrogé par le ch. I de l’O de la Direction de l’EPFL du 30 juin 2015, avec effet au
 1er sept. 2016 (RO 2015 2539).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 30 juin 2015, en
 vigueur depuis le 1er sept. 2016 (RO 2015 2539).
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 30 juin 2015, en
-vigueur depuis le 1er sept. 2016 (RO 2015 2539).
-RS 414.132.2
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 30 juin 2015, en
 vigueur depuis le 1er sept. 2016 (RO 2015 2539).
 
@@ -218,6 +214,9 @@ vigueur depuis le 1er sept. 2016 (RO 2015 2539).
 414.132.3
 
 Haute école
+
+al. 1, de l’ordonnance du 30 juin 2015 sur le contrôle des études à l’EPFL14 est
+réservé.15
 
 Section 3
 
@@ -237,7 +236,7 @@ b.
 
 le projet de master.
 
-2 …15
+2 …16
 
 Art. 10
 
@@ -252,7 +251,7 @@ der deux ans; celle du cycle de 90 crédits ECTS est d’une année et demie, ma
 peut excéder trois ans.
 3 Le cycle master est réputé réussi par l’acquisition de 60 ou 90 crédits ECTS.
 
-Art. 1116
+Art. 1117
 
 Projet de master
 
@@ -264,22 +263,12 @@ projet de master s’étend sur un semestre et sa réussite permet d’acquérir
 2 Le projet de master doit être réussi dans le délai d’un an après la réussite du cycle
 
 master ou, le cas échéant, après l’admission conditionnelle (art. 29, al. 3, de
-l’ordonnance du 30 juin 2015 sur le contrôle des études à l’EPFL17).
+l’ordonnance du 30 juin 2015 sur le contrôle des études à l’EPFL18).
 3 La réussite du cycle master est la condition pour entamer le projet de master.
 L’art. 29, al. 3, de l’ordonnance du 30 juin 2015 sur le contrôle des études à l’EPFL
 est réservé; s’il s’applique, la réussite du projet de master implique la réussite préalable du cycle master.
 
-Section 4
-
-Durées de formation
-
-Art. 1218
-
-Conditions liées aux durées
-
-1 Les crédits requis doivent être acquis dans les durées fixées pour chaque cycle de
-
-formation par la présente ordonnance.
+14
 15
 16
 17
@@ -287,18 +276,30 @@ formation par la présente ordonnance.
 
 4
 
+RS 414.132.2
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 30 juin 2015, en
+vigueur depuis le 1er sept. 2016 (RO 2015 2539).
 Abrogé par le ch. I de l’O de la Direction de l’EPFL du 30 juin 2015, avec effet au
 1er sept. 2016 (RO 2015 2539).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 30 juin 2015, en
 vigueur depuis le 1er sept. 2016 (RO 2015 2539).
 RS 414.132.2
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 30 juin 2015, en
-vigueur depuis le 1er sept. 2016 (RO 2015 2539).
 
 O sur la formation à l’EPFL
 
+Section 4
+
+Durées de formation
+
+Art. 1219
+
+Conditions liées aux durées
+
 414.132.3
 
+1 Les crédits requis doivent être acquis dans les durées fixées pour chaque cycle de
+
+formation par la présente ordonnance.
 2 En dérogation à l’al. 1, l’école peut prolonger la durée maximale d’un cycle de
 
 formation ou accorder une interruption entre deux cycles à un étudiant qui fait valoir
@@ -321,7 +322,7 @@ un an dans une autre haute école, ou à faire le projet de master dans une autr
 Les contrôles des acquis passés avec succès dans une autre haute école sont pris en
 compte pour autant que le programme d’études ait été préalablement fixé avec le
 responsable du domaine d’études de l’EPFL.
-2 Les directives de l’école s’appliquent.19
+2 Les directives de l’école s’appliquent.20
 
 Art. 14
 
@@ -345,7 +346,10 @@ l’al. 2.
 2 L’annexe II entre en vigueur le 1er janvier 2005.
 
 19
+20
 
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 30 juin 2015, en
+vigueur depuis le 1er sept. 2016 (RO 2015 2539).
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 30 juin 2015, en
 vigueur depuis le 1er sept. 2016 (RO 2015 2539).
 
@@ -355,7 +359,7 @@ vigueur depuis le 1er sept. 2016 (RO 2015 2539).
 
 Haute école
 
-Annexe I20
+Annexe I21
 (art. 3, al. 5)
 
 Titres et désignations professionnelles
@@ -369,6 +373,15 @@ accompagnant le master
 Bachelor of Science BSc
 Master of Science MSc
 
+Architecture
+Architecture
+
+Architecte
+(arch. dipl. EPF)
+
+Bachelor of Science BSc
+Master of Science MSc
+
 Génie civil
 Civil Engineering
 
@@ -378,80 +391,13 @@ Ingénieur civil
 Bachelor of Science BSc
 Master of Science MSc
 
-Sciences et ingénierie de
-l’environnement
+Sciences et ingénierie
+de l’environnement
 Environmental Sciences
 and Engineering
 
 Ingénieur en environnement
 (ing. env. dipl. EPF)
-
-Bachelor of Science BSc
-Master of Science MSc
-
-Génie mécanique
-Mechanical Engineering
-
-Ingénieur mécanicien
-(ing. méc. dipl. EPF)
-
-Bachelor of Science BSc
-Master of Science MSc
-
-Microtechnique
-Microengineering
-
-Ingénieur en microtechnique
-(ing. microtechn. dipl. EPF)
-
-Bachelor of Science BSc Génie électrique et
-Master** of Science MSc électronique
-Electrical and Electronic
-Engineering
-
-Ingénieur électricien
-(ing. él. dipl. EPF)
-
-Bachelor of Science BSc
-Master of Science MSc
-
-Systèmes de
-communication
-Communication Systems
-
-Ingénieur en systèmes de
-communication
-(ing. sys. com. dipl. EPF)
-
-Bachelor of Science BSc
-
-Physique
-Physics
-
-Master of Science MSc
-
-Physique
-Physics
-
-Physicien (phys. dipl. EPF)
-
-Master of Science MSc
-
-Ingénierie physique
-Applied Physics
-
-Ingénieur physicien
-(ing. phys. dipl. EPF)
-
-Master of Science MSc
-EPF Lausanne – ETH
-Zürich***
-
-Génie nucléaire
-Nuclear Engineering
-
-Ingénieur en génie nucléaire
-(ing. nucl. dipl. EPF)
 
 Bachelor of Science BSc
 
@@ -466,33 +412,12 @@ biologique
 Molecular and Biological
 Chemistry
 
-20
-
-6
-
-Chimiste
-(chim. dipl. EPF)
-
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 juil. 2016, en
-vigueur depuis le 1er sept. 2016 (RO 2016 2873).
-
-414.132.3
-
-O sur la formation à l’EPFL
-
-Bachelor et master
-
-Sections / Domaines
-
-Désignation professionnelle
-accompagnant le master
-
 Master of Science MSc
 
-Génie chimique et
 Ingénieur chimiste
-biotechnologie
+Génie chimique et
 (ing. chim. dipl. EPF)
+biotechnologie
 Chemical Engineering and
 Biotechnology
 
@@ -518,11 +443,11 @@ Ingénieur mathématicien
 (ing. math. dipl. EPF)
 
 Master of Science MSc
-EPF Lausanne – HEP
-Vaud ****
+EPF Lausanne –
+HEP Vaud**
 
-Mathématiques pour
 Mathématicien pour
+Mathématiques pour
 l’enseignement
 l’enseignement
 Mathematics for education (math. ens. dipl. EPF-HEP)
@@ -534,18 +459,102 @@ computationnelles
 Computational Science
 and Engineering
 
+21
+
+6
+
+Chimiste
+(chim. dipl. EPF)
+
 Ingénieur en sciences
 computationnelles
 (ing. sc. comput. dipl. EPF)
 
+Nouvelle teneur selon le ch. II de l’O de la Direction de l’EPFL du 22 mai 2017, en
+vigueur depuis le 1er sept. 2017 (RO 2017 3975).
+
+414.132.3
+
+O sur la formation à l’EPFL
+
+Bachelor et master
+
+Sections / Domaines
+
+Désignation professionnelle
+accompagnant le master
+
 Bachelor of Science BSc
-Master* of Science MSc
 
-Informatique
-Computer Science
+Physique
+Physics
 
-Ingénieur informaticien
-(ing. info. dipl. EPF)
+Master of Science MSc
+
+Physique
+Physics
+
+Physicien (phys. dipl. EPF)
+
+Master of Science MSc
+
+Ingénierie physique
+Applied Physics
+
+Ingénieur physicien
+(ing. phys. dipl. EPF)
+
+Master of Science MSc
+EPF Lausanne –
+ETH Zürich***
+
+Génie nucléaire
+Nuclear Engineering
+
+Ingénieur en génie nucléaire
+(ing. nucl. dipl. EPF)
+
+Bachelor of Science BSc
+Master**** of Science
+MSc
+
+Génie électrique et
+électronique
+Electrical and Electronic
+Engineering
+
+Ingénieur électricien
+(ing. él. dipl. EPF)
+
+Master of Science MSc
+
+Gestion de l’énergie et
+durabilité
+Energy management and
+Sustainability
+
+Ingénieur en gestion de
+l’énergie et durabilité
+(ing. ener. manag. sust. dipl.
+EPF)
+
+Bachelor of Science BSc
+Master of Science MSc
+
+Génie mécanique
+Mechanical Engineering
+
+Ingénieur mécanicien
+(ing. méc. dipl. EPF)
+
+Bachelor of Science BSc
+Master of Science MSc
+
+Microtechnique
+Microengineering
+
+Ingénieur en microtechnique
+(ing. microtechn. dipl. EPF)
 
 Bachelor of Science BSc
 Master of Science MSc
@@ -560,13 +569,31 @@ matériaux
 (ing. sc. mat. dipl. EPF)
 
 Bachelor of Science BSc
+Master* of Science MSc
+
+Informatique
+Computer Science
+
+Ingénieur informaticien
+(ing. info. dipl. EPF)
+
+Bachelor of Science BSc
 Master of Science MSc
 
-Architecture
-Architecture
+Systèmes de
+communication
+Communication Systems
 
-Architecte
-(arch. dipl. EPF)
+Ingénieur en systèmes de
+communication
+(ing. sys. com. dipl. EPF)
+
+Master of Science MSc
+
+Data Science
+
+Ingénieur en Data Science
+(ing. data sc. dipl. EPF)
 
 Bachelor of Science BSc
 Master of Science MSc
@@ -588,6 +615,19 @@ Bioengineering
 
 Ingénieur en bioingénierie
 (ing. bioing. dipl. EPF)
+
+7
+
+414.132.3
+
+Haute école
+
+Bachelor et master
+
+Sections / Domaines
+
+Désignation professionnelle
+accompagnant le master
 
 Master of Science MSc
 
@@ -611,31 +651,6 @@ entrepreneuriat
 (ing. manag. techn. entrepr.
 dipl. EPF)
 
-7
-
-414.132.3
-
-Haute école
-
-Bachelor et master
-
-Sections / Domaines
-
-Désignation professionnelle
-accompagnant le master
-
-Master of Science MSc
-
-Gestion de l’énergie et
-durabilité
-Energy management and
-Sustainability
-
-Ingénieur en gestion de
-l’énergie et durabilité
-(ing. ener. manag. sust. dipl.
-EPF)
-
 Master of Science MSc
 
 Humanités digitales
@@ -646,13 +661,11 @@ digitales
 (ing. hum. digit. dipl. EPF)
 
 *
-**
-
 masters à 90 crédits ECTS (cycle master à 60 crédits), les autres étant à 120 crédits
-master offrant également une voie de formation spécialisée en Micro- and Nanotechnologies in Integrated Systems, aboutissant à un master of science en Génie électrique et
-électronique décerné en commun avec deux autres institutions universitaires
+** master décerné en commun avec la Haute école pédagogique du canton de Vaud
 *** master décerné en commun avec l’EPFZ
-**** master décerné en commun avec la Haute école pédagogique du canton de Vaud
+**** master offrant également une voie de formation spécialisée en Micro- and Nanotechnologies in Integrated Systems, aboutissant à un master of science en Génie électrique et
+électronique décerné en commun avec deux autres institutions universitaires
 
 8
 
@@ -664,9 +677,9 @@ Annexe II
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…21
+…22
 
-21
+22
 
 Les mod. peuvent être consultées au RO 2004 4335.
 
