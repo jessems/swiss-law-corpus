@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Organisationsverordnung vom 7. März 2003 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (OV-VBS)"
 short: "OV-VBS"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20160701-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verteidigung, Bevölkerungsschutz und Sport
 172.214.1
 
 (OV-VBS)
-vom 7. März 2003 (Stand am 1. Juli 2016)
+vom 7. März 2003 (Stand am 1. September 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absätze 2 und 3 sowie 47 Absatz 2 des Regierungs- und
@@ -236,21 +236,13 @@ die Koordinationsstelle für den Informationsschutz im Bund;
 
 c.
 
-die Fachstelle für Personensicherheitsprüfungen im VBS.
+die Fachstelle für Personensicherheitsprüfungen im VBS;
 
-Art. 6a19
+d.19 die unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten.
+Art. 6a20
 
 2. Abschnitt: …
-Art. 720
-
-3. Abschnitt:21 Ziviler Nachrichtendienst
-Art. 822
-
-Nachrichtendienst des Bundes
-
-1 Der Nachrichtendienst des Bundes (NDB) erfüllt die Aufgaben nach Artikel 1 des
-
-Bundesgesetzes vom 3. Oktober 200823 über die Zuständigkeiten im Bereich des
+Art. 721
 
 15
 16
@@ -259,8 +251,6 @@ Bundesgesetzes vom 3. Oktober 200823 über die Zuständigkeiten im Bereich des
 19
 20
 21
-22
-23
 
 4
 
@@ -269,21 +259,26 @@ Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1785).
 SR 814.01
 SR 513.61
 Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1785).
+Eingefügt durch Anhang Ziff. 3 der V vom 16. Aug. 2017 über die Aufsicht über die
+nachrichtendienstlichen Tätigkeiten, in Kraft seit 1. Sept. 2017 (AS 2017 4231).
 Eingefügt durch Ziff. I der V vom 12. Dez. 2008 (AS 2008 6405). Aufgehoben durch
 Ziff. I der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5965).
 Aufgehoben durch Ziff. I der V vom 24. Juni 2009, mit Wirkung seit 1. Juli 2009
 (AS 2009 3131).
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6401).
-Fassung gemäss Anhang 4 Ziff. II 10 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-SR 121
 
 Organisationsverordnung für das VBS
 
 172.214.1
 
-zivilen Nachrichtendienstes und nach der Verordnung vom 4. Dezember 200924 über
+3. Abschnitt:22 Ziviler Nachrichtendienst
+Art. 823
+
+Nachrichtendienst des Bundes
+
+1 Der Nachrichtendienst des Bundes (NDB) erfüllt die Aufgaben nach Artikel 1 des
+
+Bundesgesetzes vom 3. Oktober 200824 über die Zuständigkeiten im Bereich des
+zivilen Nachrichtendienstes und nach der Verordnung vom 4. Dezember 200925 über
 den Nachrichtendienst des Bundes.
 2 Der NDB stellt entsprechend den gesetzlichen Bestimmungen und den Vorgaben
 
@@ -338,26 +333,38 @@ nationalen und internationalen Ereignissen, für die Darstellung des nachrichten
 5 Er ist als Bundesamt dem Departementschef oder der Departementschefin unter-
 
 stellt.
-Art. 8a25
+22
+23
+24
+25
+
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6401).
+Fassung gemäss Anhang 4 Ziff. II 10 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+SR 121
+[AS 2009 6937, 2010 3865, 2012 3767 5527 Art. 15 Ziff. 2 6731 Anhang Ziff. 1,
+2013 3041 Ziff. I 2, 2014 3231 Art. 46, 2016 2577 Anhang Ziff. II 1, 2017 707.
+AS 2017 4151 Anhang 4 Ziff. I 2]. Siehe heute: die V vom 4. Dez. 2009 über den
+Nachrichtendienst des Bundes (SR 121.1).
+
+5
+
+172.214.1
+
+Bundesrat und Bundesverwaltung
+
+Art. 8a26
 
 4. Abschnitt: Oberauditorat
 Art. 9
 1 Das Oberauditorat verfolgt folgende Ziele:
 
 a.
-24
-25
 
 Es sorgt dafür, dass die Militärjustiz ihre gesetzlichen Aufgaben erfüllt.
-SR 121.1
-Aufgehoben durch Anhang 4 Ziff. II 10 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, mit Wirkung seit 1. Jan. 2010 (AS 2009 6937).
 
-5
-
-172.214.1
 b.
-
-Bundesrat und Bundesverwaltung
 
 Es schafft die Rahmenbedingungen für eine qualitativ hoch stehende Rechtsprechung der Militärgerichte.
 
@@ -401,6 +408,10 @@ Sie stellt die Weiterentwicklung der Armee im Hinblick auf zukünftige Anforderu
 
 3 Zur Verfolgung dieser Ziele nimmt sie folgende Funktionen wahr:
 
+26
+
+6
+
 a.
 
 Sie beurteilt die armeerelevante Lage.
@@ -408,6 +419,12 @@ Sie beurteilt die armeerelevante Lage.
 b.
 
 Sie stellt eine lagegerechte Grundbereitschaft der Armee sicher.
+
+Aufgehoben durch Anhang 4 Ziff. II 10 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, mit Wirkung seit 1. Jan. 2010 (AS 2009 6937).
+
+Organisationsverordnung für das VBS
+
+172.214.1
 
 c.
 
@@ -430,24 +447,11 @@ Art. 11
 Unterstellte Verwaltungseinheiten und ihre Funktionen
 
 Der Gruppe Verteidigung sind mit folgenden Funktionen unterstellt:
-a.26 Armeestab:
-26
-
-6
-
-Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Juli 2009
-(AS 2009 3131).
-
-Organisationsverordnung für das VBS
-
-172.214.1
-
-1.
-
-Er unterstützt den Chef der Armee in der Führung der Gruppe Verteidigung.
+a.27 Armeestab:
+1. Er unterstützt den Chef der Armee in der Führung der Gruppe Verteidigung.
 2. Er erarbeitet die strategische und militärische Gesamtplanung, die Militärdoktrin sowie die Grundlagen für die Entwicklung der Gruppe Verteidigung und der Armee.
-3.27 …
-b.28 …
+3.28 …
+b.29 …
 c.
 
 Führungsstab der Armee:
@@ -478,32 +482,32 @@ g.
 Logistikbasis der Armee:
 Sie erfüllt Querschnittsaufgaben des Heeres und der Luftwaffe und unterstützt diese in der Ausbildung und im Einsatz.
 
-h.29 Führungsunterstützungsbasis:
-Sie erbringt in den Bereichen Informations- und Kommunikationstechnologie (IKT), Führungsinfrastruktur, Führungsmethoden, elektronische Kriegführung, Kryptologie und Botschaftsfunk Leistungen für die gesamtheitliche
-Führungsunterstützung der Armee und die technische Unterstützung des nationalen Krisenmanagements sowie im IKT-Bereich Grundleistungen zu
-Gunsten der Verwaltung im VBS.
-Art. 11a30
-
+h.30 Führungsunterstützungsbasis:
 27
 28
 29
 30
 
+Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Juli 2009
+(AS 2009 3131).
 Eingefügt durch Ziff. I der V vom 3. Dez. 2010 (AS 2010 5965). Aufgehoben durch
 Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1785).
 Aufgehoben durch Ziff. I der V vom 24. Juni 2009, mit Wirkung seit 1. Juli 2009
 (AS 2009 3131).
 Eingefügt durch Ziff. I der V vom 10. Dez. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 5257).
-Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257). Aufgehoben durch
-Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1785).
 
 7
 
 172.214.1
-Art. 11b31
 
 Bundesrat und Bundesverwaltung
+
+Sie erbringt in den Bereichen Informations- und Kommunikationstechnologie (IKT), Führungsinfrastruktur, Führungsmethoden, elektronische Kriegführung, Kryptologie und Botschaftsfunk Leistungen für die gesamtheitliche
+Führungsunterstützung der Armee und die technische Unterstützung des nationalen Krisenmanagements sowie im IKT-Bereich Grundleistungen zu
+Gunsten der Verwaltung im VBS.
+Art. 11a31
+Art. 11b32
 
 Oberfeldarzt
 
@@ -525,7 +529,7 @@ tuts.
 
 Stabsoffiziere sowie weiterer Personen, soweit eine solche Beurteilung vorgeschrieben oder vorgesehen ist.
 
-6. Abschnitt:32 Bundesamt für Rüstung
+6. Abschnitt:33 Bundesamt für Rüstung
 Art. 12
 
 Ziel und Aufgaben
@@ -538,18 +542,30 @@ Armee, des VBS und Dritter mit Produkten und Dienstleistungen in den Bereichen
 Waffensysteme, Informatiksysteme und Material sicher.
 2 Zur Verfolgung dieses Ziels erfüllt die armasuisse als zentrale Beschaffungsstelle
 
-gemäss der Verordnung vom 24. Oktober 201233 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung (Org-VöB) folgende Aufgaben:
+gemäss der Verordnung vom 24. Oktober 201234 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung (Org-VöB) folgende Aufgaben:
+a.
 
 31
 32
 33
+34
 
 8
 
-a.
-
 Sie unterstützt die Armee und das VBS bei der Planung von Systemen und
 Material.
+
+Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257). Aufgehoben durch
+Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1785).
+Eingefügt durch Anhang 2 Ziff. 1 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 423).
+SR 172.056.15
+
+Organisationsverordnung für das VBS
+
+172.214.1
 
 b.
 
@@ -570,17 +586,8 @@ e.
 
 Sie liquidiert aus dem militärischen Inventar ausscheidende Systeme und
 Materialien.
-Eingefügt durch Anhang 2 Ziff. 1 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6493).
-Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
-(AS 2015 423).
-SR 172.056.15
-
-Organisationsverordnung für das VBS
 
 Art. 12a
-
-172.214.1
 
 Unterstellte Einheiten und deren Aufgaben
 
@@ -601,11 +608,11 @@ Sie testet und beurteilt die Einsatz-, Funktions- und Wirkungsfähigkeit sowie d
 
 3 Die armasuisse Immobilien nimmt für das Immobilienportfolio des VBS die Rolle
 
-des Bau- und Liegenschaftsorgans gemäss der Verordnung vom 5. Dezember 200834
+des Bau- und Liegenschaftsorgans gemäss der Verordnung vom 5. Dezember 200835
 über das Immobilienmanagement und die Logistik des Bundes wahr.
 
-6a. Abschnitt: Bundesamt für Landestopografie35
-Art. 1336
+6a. Abschnitt: Bundesamt für Landestopografie36
+Art. 1337
 1 Das Bundesamt für Landestopografie (swisstopo) ist entsprechend den politischen
 
 Vorgaben das nationale Kompetenzzentrum der Schweizerischen Eidgenossenschaft
@@ -613,12 +620,24 @@ für die Beschreibung, Darstellung und Archivierung von raumbezogenen Geodaten
 (Geoinformation).
 2 Zur Verfolgung der Ziele gemäss dem Geoinformationsgesetz vom 5. Oktober
 
-200737 (GeoIG) nimmt das swisstopo insbesondere folgende Aufgaben wahr:
-
-34
+200738 (GeoIG) nimmt das swisstopo insbesondere folgende Aufgaben wahr:
 35
 36
 37
+38
+
+SR 172.010.21
+Eingefügt durch Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 423).
+Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 423).
+SR 510.62
+
+9
+
+172.214.1
+
+Bundesrat und Bundesverwaltung
 
 a.
 
@@ -642,18 +661,6 @@ e.
 
 Es ist Leistungserbringer innerhalb der Bundesverwaltung in den Bereichen
 Geoinformatik und Geoinformation.
-SR 172.010.21
-Eingefügt durch Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
-(AS 2015 423).
-Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
-(AS 2015 423).
-SR 510.62
-
-9
-
-172.214.1
-
-Bundesrat und Bundesverwaltung
 
 f.
 
@@ -688,6 +695,9 @@ bei.
 2 Zur Verfolgung dieser Ziele nimmt das Bundesamt für Bevölkerungsschutz fol-
 
 gende Funktionen wahr:
+
+10
+
 a.
 
 Es erkennt Bedrohungen und Gefahren für die Bevölkerung, ihrer Lebensgrundlagen und die Kulturgüter, entwickelt Strategien und Technologien zu
@@ -701,6 +711,10 @@ chemischen Stoffen oder Organismen oder bei Überflutungen und bildet mit
 der Nationalen Alarmzentrale den Kern einer zentralen Einsatzorganisation
 auf Stufe des Bundes.
 
+Organisationsverordnung für das VBS
+
+172.214.1
+
 c.
 
 Es erarbeitet die Grundlagen für die Organisation und Verwaltung des Zivilschutzes, für die Ausbildung im Zivilschutz sowie für das Material und die
@@ -712,26 +726,20 @@ Es überwacht den Vollzug der Bundesvorschriften über den Zivilschutz
 durch die Kantone und unterstützt sie bei der Ausbildung und beim Einsatz
 der Organisationen des Bevölkerungsschutzes.
 
-e.38 Es ermöglicht die Verbreitung von Informationen in ausserordentlichen Lagen, indem es beim Ausfall der zivilen ordentlichen Mittel die nötigen technischen Infrastrukturen zur Verfügung stellt.
-38
-
-10
-
-Fassung gemäss Ziff. I der V vom 10. Dez. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5257).
-
-Organisationsverordnung für das VBS
-
-172.214.1
+e.39 Es ermöglicht die Verbreitung von Informationen in ausserordentlichen Lagen, indem es beim Ausfall der zivilen ordentlichen Mittel die nötigen technischen Infrastrukturen zur Verfügung stellt.
 
 8. Abschnitt: Bundesamt für Sport
-Art. 1539
+Art. 1540
 1 Das Bundesamt für Sport ist das nationale Kompetenzzentrum des Bundes für die
 
 Belange des Sports. Es fördert entsprechend den politischen Vorgaben die nachhaltige Entwicklung von Sport und Bewegung als Element der körperlichen Leistungsfähigkeit, der Gesundheit, der Bildung, der sozialen Integration und des gesellschaftlichen Zusammenhalts.
 2 Zur Verfolgung dieser Ziele nimmt das Bundesamt für Sport insbesondere folgen-
 
 de Aufgaben wahr:
+
+39
+40
+
 a.
 
 Es entwickelt Ziele und Strategien der Sport- und Bewegungsförderung und
@@ -758,6 +766,17 @@ f.
 
 Es unterstützt die Planung und den Bau von Sportanlagen von nationaler
 Bedeutung.
+
+Fassung gemäss Ziff. I der V vom 10. Dez. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5257).
+Fassung gemäss Art. 82 Ziff. 2 der Sportförderungsverordnung vom 23. Mai 2012, in
+Kraft seit 1. Okt. 2012 (AS 2012 3967).
+
+11
+
+172.214.1
+
+Bundesrat und Bundesverwaltung
 
 g.
 
@@ -788,19 +807,8 @@ Es führt eine Dokumentationsstelle auf dem Gebiet des Sports.
 m. Es erbringt gewerbliche Leistungen in seinem Tätigkeitsbereich.
 n.
 
-39
-
 Es stimmt seine Massnahmen auf diejenigen von Kantonen, Gemeinden und
 Sportorganisationen ab und arbeitet mit diesen zusammen.
-
-Fassung gemäss Art. 82 Ziff. 2 der Sportförderungsverordnung vom 23. Mai 2012, in
-Kraft seit 1. Okt. 2012 (AS 2012 3967).
-
-11
-
-172.214.1
-
-Bundesrat und Bundesverwaltung
 
 3. Kapitel: Schlussbestimmungen
 Art. 16
@@ -812,7 +820,7 @@ Art. 17
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Organisationsverordnung vom 13. Dezember 199940 für das Eidgenössische
+1 Die Organisationsverordnung vom 13. Dezember 199941 für das Eidgenössische
 
 Departement für Verteidigung, Bevölkerungsschutz und Sport wird aufgehoben.
 2 Die Änderung bisherigen Rechts findet sich im Anhang.
@@ -823,7 +831,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-40
+41
 
 12
 
@@ -836,9 +844,9 @@ Anhang
 (Art. 17 Abs. 2)
 
 Änderung bisherigen Rechts
-…41
+…42
 
-41
+42
 
 Die Änderung kann unter AS 2003 1808 konsultiert werden.
 
