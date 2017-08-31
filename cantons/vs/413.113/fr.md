@@ -1,19 +1,19 @@
 ---
 jurisdiction: "VS"
 number: "413.113"
-title: "Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen"
+title: "Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen"
 lang: "fr"
-version: "2016-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/413.113/versions/1747/show_as_json"
+version: "2017-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.113/versions/2333/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19645"
 format: "lexwork"
 ---
 
 413.113
 
-Règlement<br>relatif à l'examen complémentaire permettant aux titulaires d'un certificat fédéral de maturité professionnelle d'être admis aux hautes écoles universitaires
+Règlement<br>relatif à l'examen complémentaire permettant aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse d'être admis aux hautes écoles universitaires \*
 
-du 24.02.2016 (état 01.02.2016)
+du 24.02.2016 (état 01.09.2017)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -35,23 +35,23 @@ arrête:[^1]
 
 ###### Art. 1 Champ d'application
 
-<sup>1</sup> Le présent règlement définit les conditions d'admission et de réussite dans l'année de passerelle Dubs offerte dans le canton du Valais, passerelle de la maturité professionnelle aux hautes écoles universitaires.
+<sup>1</sup> Le présent règlement définit les conditions d'admission et de réussite dans l'année de passerelle Dubs offerte dans le canton du Valais, passerelle d'un certificat fédéral de la maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse spécialisée aux hautes écoles universitaires. \*
 
 <sup>2</sup> Il fixe les modalités de l'organisation et du déroulement de l'année scolaire.
 
 ###### Art. 2 Définition
 
-<sup>1</sup> L'année de passerelle Dubs offre la possibilité aux détenteurs d'une maturité professionnelle de suivre, l'espace d'une année, un cours préparatoire à l'examen complémentaire.
+<sup>1</sup> L'année de passerelle Dubs offre la possibilité aux détenteurs d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse de suivre, l'espace d'une année, un cours préparatoire à l'examen complémentaire. \*
 
 <sup>2</sup> La passerelle Dubs est une filière de l'enseignement secondaire du deuxième degré général.
 
 ###### Art. 3 Objectif de l'examen complémentaire
 
-<sup>1</sup> Le certificat fédéral de maturité professionnelle et le certificat d'examen complémentaire valent ensemble comme certificat équivalent à une maturité gymnasiale suisse ou reconnue par la Confédération.
+<sup>1</sup> Le certificat fédéral de maturité professionnelle ou le certificat de maturité spécialisée reconnu au niveau suisse et le certificat d'examen complémentaire valent ensemble comme certificat équivalent à une maturité gymnasiale suisse ou reconnue par la Confédération. \*
 
 ###### Art. 4 Etablissements reconnus
 
-<sup>1</sup> Conformément à l'article 3 alinéa 3 de l'ordonnance fédérale relative à l'examen complémentaire permettant aux titulaires d'un certificat fédéral de maturité professionnelle d'être admis aux hautes écoles universitaires du 2 février 2011, la Commission suisse de maturité (ci-après: CSM) peut, à la demande d'un canton, autoriser une école délivrant des certificats de maturité gymnasiale reconnus par la Confédération à organiser elle-même l'examen complémentaire, pour autant que cette école propose un cours préparatoire d'une année.
+<sup>1</sup> Conformément à l'article 3 alinéa 3 de l'ordonnance fédérale relative à l'examen complémentaire permettant aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse d'être admis aux hautes écoles universitaires du 2 février 2011, la Commission suisse de maturité (ci-après: CSM) peut, à la demande d'un canton, autoriser une école délivrant des certificats de maturité gymnasiale reconnus par la Confédération à organiser elle-même l'examen complémentaire, pour autant que cette école propose un cours préparatoire d'une année. \*
 
 <sup>2</sup> L'Etat du Valais reconnaît le certificat de l'examen complémentaire relevant:
 
@@ -64,15 +64,15 @@ arrête:[^1]
 
 ###### Art. 5 Admission
 
-<sup>1</sup> Sont admis dans la formation du cours préparatoire les candidats titulaires d'un certificat fédéral de maturité professionnelle.
+<sup>1</sup> Sont admis dans la formation du cours préparatoire les candidats titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse. \*
 
-<sup>2</sup> Les candidats qui n'ont pas encore obtenu leur certificat de maturité professionnelle à l'échéance du délai d'inscription sont admissibles sous réserve de l'obtention du titre requis.
+<sup>2</sup> Les candidats qui n'ont pas encore obtenu leur certificat de maturité professionnelle ou spécialisée à l'échéance du délai d'inscription sont admissibles sous réserve de l'obtention du titre requis. \*
 
 <sup>3</sup> Les admissions sont validées sur dossier jusqu'à concurrence des places disponibles.
 
-<sup>4</sup> Le nombre de places est limité à 25 étudiants par classe et chaque établissement reconnu peut ouvrir une classe par année scolaire.
+<sup>4</sup> Le nombre de places est en principe limité à 25 étudiants par classe. \*
 
-<sup>5</sup> Le Département de la formation et de la sécurité (ci-après: le département) peut fixer, si nécessaire, des conditions d'admission supplémentaires.
+<sup>5</sup> Le Département en charge de la formation (ci-après: le département) peut fixer, si nécessaire, des conditions d'admission supplémentaires. \*
 
 <sup>6</sup> Les candidats qui ont échoué deux fois (échec définitif) aux examens passerelle de la CSM ne sont plus admissibles.
 
@@ -86,29 +86,29 @@ arrête:[^1]
 
 <sup>1</sup> La langue dans laquelle l'école donne officiellement ses cours est considérée comme Langue I.
 
-<sup>2</sup> L'allemand, respectivement le français, est obligatoirement la Langue II enseignée.
+<sup>2</sup> … \*
 
 ###### Art. 8 Disciplines enseignées
 
 <sup>1</sup> Les disciplines suivantes sont enseignées:
 
 - a) langue I (français, respectivement allemand);
-- b) langue II (allemand, respectivement français);
+- b) \* langue II (allemand ou anglais, respectivement français ou anglais);
 - c) mathématiques;
 - d) domaine des sciences expérimentales (biologie, chimie, physique);
 - e) domaine des sciences humaines (géographie, histoire).
 
 ###### Art. 9 Programme d'études et procédures
 
-<sup>1</sup> Le canton du Valais adopte les objectifs, le programme d'études et les critères d'évaluation définis par la CSM ainsi que les conditions de réussite prévues par l'article 11 de l'ordonnance fédérale relative à l'examen complémentaire permettant aux titulaires d'un certificat fédéral de maturité professionnelle d'être admis aux hautes écoles universitaires du 2 février 2011.
+<sup>1</sup> Le canton du Valais adopte les objectifs, le programme d'études et les critères d'évaluation définis par la CSM ainsi que les conditions de réussite prévues par l'article 11 de l'ordonnance fédérale relative à l'examen complémentaire permettant aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse d'être admis aux hautes écoles universitaires du 2 février 2011. \*
 
-###### Art. 10 Réussite de l'année scolaire
+###### Art. 10 Notes obtenues durant l'année \*
 
-<sup>1</sup> La réussite de l'année scolaire est soumise à des évaluations intermédiaires obligatoires qui ont lieu pendant l'année à des dates fixes communiquées aux candidats.
+<sup>1</sup> Des évaluations intermédiaires obligatoires ont lieu pendant l'année à des dates fixes communiquées aux candidats. Elles n'ont qu'une valeur indicative. \*
 
-<sup>2</sup> L'année scolaire est réussie lorsque le candidat obtient sur l'année un total de 20 points au minimum entre les cinq disciplines mentionnées à l'article 17 du présent règlement et faisant l'objet d'un examen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Les notes des épreuves intermédiaires sont attribuées et calculées selon les articles 19, 20 et 22 du présent règlement.
+<sup>3</sup> … \*
 
 <sup>4</sup> Les notes obtenues durant l'année scolaire ne sont pas prises en compte dans le calcul des résultats obtenus aux examens finaux de certification.
 
@@ -120,11 +120,11 @@ arrête:[^1]
 
 <sup>1</sup> Seuls peuvent demander leur admission à la session du certificat d'examen complémentaire les candidats qui remplissent les conditions cumulatives suivantes:
 
-- a) avoir réussi l'année scolaire du cours préparatoire;
+- a) \* …
 - b) avoir suivi tous les cours prévus au programme de l'année, et
 - c) le nombre de leurs absences, quel qu'en soit la cause, ne dépasse pas le 20 pour cent des cours donnés. Chaque absence doit être justifiée et motivée.
 
-<sup>2</sup> Le département peut autoriser exceptionnellement l'admission de candidats ne remplissant pas les conditions prévues à l'alinéa 1 lettres a et c du présent règlement.
+<sup>2</sup> Le département peut autoriser exceptionnellement l'admission de candidats ne remplissant pas les conditions prévues à l'alinéa 1 lettre c du présent règlement. \*
 
 <sup>3</sup> Il incombe à la direction de l'école d'informer les candidats des dispositions relatives à la certification par écrit.
 
@@ -168,7 +168,7 @@ arrête:[^1]
 <sup>1</sup> Les examens finaux portent sur les disciplines suivantes:
 
 - a) langue I (français, respectivement allemand);
-- b) langue II (allemand, respectivement français);
+- b) \* langue II (allemand ou anglais, respectivement français ou anglais);
 - c) mathématiques;
 - d) domaine des sciences expérimentales (biologie, chimie et physique);
 - e) domaine des sciences humaines (géographie et histoire).
@@ -196,9 +196,9 @@ arrête:[^1]
 
 <sup>1</sup> Le total des points est la somme des notes obtenues dans les cinq disciplines qui ont toutes le même poids.
 
-<sup>2</sup> Dans les branches soumises à deux épreuves, la note finale est la moyenne des notes attribuées à chaque épreuve.
+<sup>2</sup> Dans les branches soumises à deux épreuves (écrit et oral), la note finale est la moyenne des notes attribuées à chaque épreuve. \*
 
-<sup>3</sup> Les notes moyennes sont calculées au centième avant d'être arrondies au dixième supérieur ou inférieur, suivant le système conventionnel généralement admis (p.ex. 5.29 = 5.3; 4.25 = 4.3; 3.54 = 3.5).
+<sup>3</sup> Les notes moyennes sont calculées au centième avant d'être arrondies au demi-point supérieur ou inférieur, suivant le système conventionnel généralement admis (p.ex. 5.24 = 5.0; 4.25 = 4.5). \*
 
 <sup>4</sup> Pour les domaines des sciences expérimentales et des sciences humaines, les résultats des différentes parties déterminent à parts égales la note du domaine.
 
@@ -241,9 +241,9 @@ arrête:[^1]
 
 ###### Art. 25 Répétition de l'examen en cas d'échec
 
-<sup>1</sup> En cas d'échec, le candidat peut se présenter pour la dernière fois à une session ordinaire après avoir suivi à nouveau tous les cours de l'année de passerelle.
+<sup>1</sup> En cas d'échec, le candidat peut se présenter une seconde et dernière fois à une session ordinaire mais il ne peut pas suivre à nouveau les cours de l'année de passerelle. \*
 
-<sup>2</sup> Il est dispensé de suivre les cours et de répéter l'examen dans les branches où il a obtenu au moins la note finale de 5. Dans ce cas, les notes sont acquises et entrent dans le calcul des points de la seconde et dernière session.
+<sup>2</sup> Les branches d'examen pour lesquelles il a obtenu au moins la note finale de 5 sont considérées comme acquises et entrent dans le calcul des points de la seconde et dernière session. \*
 
 <sup>3</sup> Le candidat qui se représente doit à nouveau payer la finance d'inscription en entier.
 
@@ -253,9 +253,9 @@ arrête:[^1]
 
 - a) l'inscription "Confédération suisse";
 - b) la dénomination de l'école et du canton où l'école a son siège;
-- c) la mention "Certificat d'examen complémentaire établi conformément à l'ordonnance du Conseil fédéral permettant aux titulaires d'un certificat fédéral de maturité professionnelle d'être admis aux hautes écoles universitaires du 2 février 2011 et au règlement de la CDIP sur l'examen complémentaire permettant aux titulaires d'un certificat fédéral de maturité professionnelle d'être admis aux hautes écoles universitaires du 17 mars 2011";
+- c) \* la mention "Certificat d'examen complémentaire établi conformément à l'ordonnance du Conseil fédéral permettant aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse d'être admis aux hautes écoles universitaires du 2 février 2011 et au règlement de la CDIP sur l'examen complémentaire permettant aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu à l'échelle suisse d'être admis aux hautes écoles universitaires du 17 mars 2011";
 - d) le nom, prénom, lieu d'origine (pour les étrangers: nationalité et lieu de naissance) et date de naissance du titulaire;
-- e) le type de certificat de maturité professionnelle et sa date de délivrance;
+- e) \* le type de certificat de maturité professionnelle ou spécialisée et sa date de délivrance;
 - f) l'année scolaire pendant laquelle le titulaire a fréquenté l'établissement qui délivre le certificat;
 - g) les notes obtenues dans les disciplines et branches évaluées;
 - h) la mention indiquant que le certificat d'examen est reconnu à l'échelon national;
@@ -300,11 +300,63 @@ RCV BO/Abl. 11/2016
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 24.02.2016 | 01.02.2016 | Acte législatif | première version | BO/Abl. 11/2016 |
+| 26.04.2017 | 01.09.2017 | Titre de l'acte législatif | modifié | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 1 al. 1 | modifié | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 2 al. 1 | modifié | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 3 al. 1 | modifié | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 4 al. 1 | modifié | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 5 al. 1 | modifié | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 5 al. 2 | modifié | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 5 al. 4 | modifié | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 7 al. 2 | abrogé | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 8 al. 1, b) | modifié | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 9 al. 1 | modifié | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 17 al. 1, b) | modifié | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 20 al. 2 | modifié | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 26 al. 1, c) | modifié | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 26 al. 1, e) | modifié | BO/Abl. 18/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 1 al. 1 | modifié | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 5 al. 5 | modifié | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 10 | titre modifié | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 10 al. 1 | modifié | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 10 al. 2 | abrogé | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 10 al. 3 | abrogé | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 11 al. 1, a) | abrogé | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 11 al. 2 | modifié | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 20 al. 3 | modifié | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 25 al. 1 | modifié | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 25 al. 2 | modifié | BO/Abl. 44/2017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 24.02.2016 | 01.02.2016 | première version | BO/Abl. 11/2016 |
+| Titre de l'acte législatif | 26.04.2017 | 01.09.2017 | modifié | BO/Abl. 18/2017 |
+| Art. 1 al. 1 | 26.04.2017 | 01.09.2017 | modifié | BO/Abl. 18/2017 |
+| Art. 1 al. 1 | 25.10.2017 | 01.08.2017 | modifié | BO/Abl. 44/2017 |
+| Art. 2 al. 1 | 26.04.2017 | 01.09.2017 | modifié | BO/Abl. 18/2017 |
+| Art. 3 al. 1 | 26.04.2017 | 01.09.2017 | modifié | BO/Abl. 18/2017 |
+| Art. 4 al. 1 | 26.04.2017 | 01.09.2017 | modifié | BO/Abl. 18/2017 |
+| Art. 5 al. 1 | 26.04.2017 | 01.09.2017 | modifié | BO/Abl. 18/2017 |
+| Art. 5 al. 2 | 26.04.2017 | 01.09.2017 | modifié | BO/Abl. 18/2017 |
+| Art. 5 al. 4 | 26.04.2017 | 01.09.2017 | modifié | BO/Abl. 18/2017 |
+| Art. 5 al. 5 | 25.10.2017 | 01.08.2017 | modifié | BO/Abl. 44/2017 |
+| Art. 7 al. 2 | 26.04.2017 | 01.09.2017 | abrogé | BO/Abl. 18/2017 |
+| Art. 8 al. 1, b) | 26.04.2017 | 01.09.2017 | modifié | BO/Abl. 18/2017 |
+| Art. 9 al. 1 | 26.04.2017 | 01.09.2017 | modifié | BO/Abl. 18/2017 |
+| Art. 10 | 25.10.2017 | 01.08.2017 | titre modifié | BO/Abl. 44/2017 |
+| Art. 10 al. 1 | 25.10.2017 | 01.08.2017 | modifié | BO/Abl. 44/2017 |
+| Art. 10 al. 2 | 25.10.2017 | 01.08.2017 | abrogé | BO/Abl. 44/2017 |
+| Art. 10 al. 3 | 25.10.2017 | 01.08.2017 | abrogé | BO/Abl. 44/2017 |
+| Art. 11 al. 1, a) | 25.10.2017 | 01.08.2017 | abrogé | BO/Abl. 44/2017 |
+| Art. 11 al. 2 | 25.10.2017 | 01.08.2017 | modifié | BO/Abl. 44/2017 |
+| Art. 17 al. 1, b) | 26.04.2017 | 01.09.2017 | modifié | BO/Abl. 18/2017 |
+| Art. 20 al. 2 | 26.04.2017 | 01.09.2017 | modifié | BO/Abl. 18/2017 |
+| Art. 20 al. 3 | 25.10.2017 | 01.08.2017 | modifié | BO/Abl. 44/2017 |
+| Art. 25 al. 1 | 25.10.2017 | 01.08.2017 | modifié | BO/Abl. 44/2017 |
+| Art. 25 al. 2 | 25.10.2017 | 01.08.2017 | modifié | BO/Abl. 44/2017 |
+| Art. 26 al. 1, c) | 26.04.2017 | 01.09.2017 | modifié | BO/Abl. 18/2017 |
+| Art. 26 al. 1, e) | 26.04.2017 | 01.09.2017 | modifié | BO/Abl. 18/2017 |
 
 [^1]: Dans le présent règlement, toute désignation de personnes, de statut ou de fonction s'entend indifféremment au féminin et au masculin.

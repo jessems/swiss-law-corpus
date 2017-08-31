@@ -1,19 +1,19 @@
 ---
 jurisdiction: "VS"
 number: "413.113"
-title: "Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen"
+title: "Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen"
 lang: "de"
-version: "2016-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/413.113/versions/1747/show_as_json"
+version: "2017-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.113/versions/2333/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19645"
 format: "lexwork"
 ---
 
 413.113
 
-Reglement<br>über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen
+Reglement<br>über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen \*
 
-vom 24.02.2016 (Stand 01.02.2016)
+vom 24.02.2016 (Stand 01.09.2017)
 
 Der Staatsrat des Kantons Wallis
 
@@ -35,23 +35,23 @@ beschliesst:[^1]
 
 ###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Dieses Reglement legt die Zulassungsbedingungen und Bestehensnormen für das Passerelle-Jahr Dubs fest, das im Kanton Wallis angeboten wird und Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses als Passerelle zu den universitären Hochschulen dient.
+<sup>1</sup> Dieses Reglement legt die Zulassungsbedingungen und Bestehensnormen für das Passerelle-Jahr Dubs fest, das im Kanton Wallis angeboten wird und Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses als Passerelle zu den universitären Hochschulen dient. \*
 
 <sup>2</sup> Es enthält die Bestimmungen zur Durchführung und den Ablauf des Schuljahres.
 
 ###### Art. 2 Definition
 
-<sup>1</sup> Das Passerelle-Jahr Dubs bietet Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses die Möglichkeit, einen einjährigen Kurs zur Vorbereitung auf die Ergänzungsprüfung zu besuchen.
+<sup>1</sup> Das Passerelle-Jahr Dubs bietet Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses die Möglichkeit, einen einjährigen Kurs zur Vorbereitung auf die Ergänzungsprüfung zu besuchen. \*
 
 <sup>2</sup> Die Passerelle Dubs ist eine Studienrichtung der Mittelschule.
 
 ###### Art. 3 Zweck der Ergänzungsprüfung
 
-<sup>1</sup> Das Zeugnis zur bestandenen Ergänzungsprüfung gilt zusammen mit dem eidgenössischen Berufsmaturitätszeugnis als gleichwertiger Abschluss einer schweizerischen oder schweizerisch anerkannten kantonalen gymnasialen Matura.
+<sup>1</sup> Das Zeugnis zur bestandenen Ergänzungsprüfung gilt zusammen mit dem eidgenössischen Berufsmaturitätszeugnis oder mit dem gesamtschweizerisch anerkannten Fachmaturitätszeugnis als einer schweizerischen oder schweizerisch anerkannten kantonalen gymnasialen Matura gleichwertiger Abschluss. \*
 
 ###### Art. 4 Anerkannte Schulen
 
-<sup>1</sup> Wie in Artikel 3 Absatz 3 der Verordnung über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 2. Februar 2011 festgelegt, kann die Schweizerische Maturitätskommission (nachfolgend: SMK) auf Antrag eines Kantons eine Schule mit eidgenössisch anerkannter gymnasialer Maturität ermächtigen, die Ergänzungsprüfung selber abzunehmen. Voraussetzung ist, dass die Schule einen einjährigen Kurs führt, der auf die Prüfung vorbereitet.
+<sup>1</sup> Wie in Artikel 3 Absatz 3 der Verordnung über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen vom 2. Februar 2011 festgelegt, kann die Schweizerische Maturitätskommission (nachfolgend: SMK) auf Antrag eines Kantons eine Schule mit eidgenössisch anerkannter gymnasialer Maturität ermächtigen, die Ergänzungsprüfung selber abzunehmen. Voraussetzung ist, dass die Schule einen einjährigen Kurs führt, der auf die Prüfung vorbereitet. \*
 
 <sup>2</sup> Der Staat Wallis erkennt das Zeugnis zur bestandenen Ergänzungsprüfung folgender Schulen an:
 
@@ -64,15 +64,15 @@ beschliesst:[^1]
 
 ###### Art. 5 Zulassung
 
-<sup>1</sup> Zum Vorbereitungskurs zugelassen sind Kandidatinnen und Kandidaten, die ein eidgenössisches Berufsmaturitätszeugnis erworben haben.
+<sup>1</sup> Zum Vorbereitungskurs zugelassen sind Kandidatinnen und Kandidaten, die ein eidgenössisches Berufsmaturitätszeugnis oder ein gesamtschweizerisch anerkanntes Fachmaturitätszeugnis erworben haben. \*
 
-<sup>2</sup> Kandidatinnen und Kandidaten, die bei Ablauf der Anmeldefrist noch kein Berufsmaturitätszeugnis vorweisen können, werden unter Vorbehalt des nachträglichen Nachweises des erforderlichen Ausweises zugelassen.
+<sup>2</sup> Kandidatinnen und Kandidaten, die bei Ablauf der Anmeldefrist noch kein Berufsmaturitätszeugnis oder Fachmaturitätszeugnis vorweisen können, werden unter Vorbehalt des nachträglichen Nachweises des erforderlichen Ausweises zugelassen. \*
 
 <sup>3</sup> Die Zulassungen werden bis zur Ausschöpfung der verfügbaren Plätze "sur Dossier" validiert.
 
-<sup>4</sup> Die Anzahl Plätze ist auf 25 pro Klasse beschränkt. Jede anerkannte Schule kann pro Schuljahr eine Klasse eröffnen.
+<sup>4</sup> Die Anzahl Plätze ist im Prinzip auf 25 pro Klasse beschränkt. \*
 
-<sup>5</sup> Das Departement für Bildung und Sicherheit (nachfolgend: das Departement) kann, falls notwendig, zusätzliche Zulassungsbedingungen festlegen.
+<sup>5</sup> Das für Bildung zuständige Departement (nachfolgend: das Departement genannt) kann, falls notwendig, zusätzliche Zulassungsbedingungen festlegen. \*
 
 <sup>6</sup> Kandidatinnen und Kandidaten, die die Ergänzungsprüfung der SMK zweimal nicht bestanden haben (endgültiges Nichtbestehen), werden nicht zugelassen.
 
@@ -86,29 +86,29 @@ beschliesst:[^1]
 
 <sup>1</sup> Die Sprache, in der an der Schule offiziell unterrichtet wird, gilt als Sprache I.
 
-<sup>2</sup> Französisch bzw. Deutsch ist zwingend die zweite Unterrichtssprache (Sprache II).
+<sup>2</sup> … \*
 
 ###### Art. 8 Unterrichtsfächer
 
 <sup>1</sup> Es werden folgende Fächer unterrichtet:
 
 - a) Sprache I (Deutsch, bzw. Französisch);
-- b) Sprache II (Französisch, bzw. Deutsch);
+- b) \* Sprache II (Französisch oder Englisch, bzw. Deutsch oder Englisch);
 - c) Mathematik;
 - d) Naturwissenschaften (Biologie, Chemie und Physik);
 - e) Geistes- und Sozialwissenschaften (Geschichte und Geografie).
 
 ###### Art. 9 Bildungsinhalte und Verfahren
 
-<sup>1</sup> Der Kanton Wallis übernimmt die von der SMK festgelegten Bildungsziele und -inhalte, Prüfungsverfahren und Beurteilungskriterien sowie die Bestehensnormen gemäss Artikel 11 der Verordnung über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 2. Februar 2011.
+<sup>1</sup> Der Kanton Wallis übernimmt die von der SMK festgelegten Bildungsziele und -inhalte, Prüfungsverfahren und Beurteilungskriterien sowie die Bestehensnormen gemäss Artikel 11 der Verordnung über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen vom 2. Februar 2011. \*
 
-###### Art. 10 Bestehen des Schuljahres
+###### Art. 10 Während des Jahres erzielte Noten \*
 
-<sup>1</sup> Das Bestehen des Schuljahres ist an obligatorische Zwischenbeurteilungen geknüpft, die während des Jahres zu bestimmten, den Kandidatinnen und Kandidaten angekündigten Daten stattfinden.
+<sup>1</sup> Während des Jahres finden an bestimmten, den Kandidatinnen und Kandidaten angekündigten Daten obligatorische Zwischenbeurteilungen statt. Die Ergebnisse dieser Beurteilungen dienen lediglich als Anhaltspunkt. \*
 
-<sup>2</sup> Das Jahr gilt als bestanden, wenn die Kandidatin/der Kandidat während des Jahres in den unter Artikel 17 erwähnten Fächern, für die eine Prüfung abgelegt wird, ein Total von mindestens 20 Punkten erreicht.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Noten der Zwischenprüfungen werden gemäss Artikel 19, 20 und 22 des vorliegenden Reglements vergeben und berechnet.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die während des Schuljahrs erzielten Noten fliessen in die Berechnung der Abschlussnoten der Ergänzungsprüfung nicht mit ein.
 
@@ -120,11 +120,11 @@ beschliesst:[^1]
 
 <sup>1</sup> Die Zulassung zur Prüfungssession können nur Kandidatinnen und Kandidaten beantragen, die folgende Bedingungen kumulativ erfüllen:
 
-- a) der einjährige Vorbereitungskurs wurde bestanden;
+- a) \* …
 - b) sämtliche im Studienprogramm vorgesehenen Kurse wurden besucht; und
 - c) das Total der Absenzen beträgt unabhängig vom Grund nicht mehr als 20 Prozent aller erteilten Kurse. Jede Absenz muss begründet und berechtigt sein.
 
-<sup>2</sup> Das Departement kann ausnahmsweise die Zulassung von Kandidatinnen und Kandidaten bewilligen, die die unter Absatz 1 Buchstabe a und c des vorliegenden Reglements vorgesehenen Bedingungen nicht erfüllen.
+<sup>2</sup> Das Departement kann ausnahmsweise die Zulassung von Kandidatinnen und Kandidaten bewilligen, die die unter Absatz 1 Buchstabe c des vorliegenden Reglements vorgesehenen Bedingungen nicht erfüllen. \*
 
 <sup>3</sup> Es obliegt der Schuldirektion, die Kandidatinnen und Kandidaten schriftlich über die geltenden Bestimmungen zu informieren.
 
@@ -168,7 +168,7 @@ beschliesst:[^1]
 <sup>1</sup> Die Ergänzungsprüfungen werden in folgenden Fächern abgelegt:
 
 - a) Sprache I (Deutsch, bzw. Französisch);
-- b) Sprache II (Französisch, bzw. Deutsch);
+- b) \* Sprache II (Französisch oder Englisch, bzw. Deutsch oder Englisch);
 - c) Mathematik;
 - d) Naturwissenschaften (Biologie, Chemie und Physik);
 - e) Geistes- und Sozialwissenschaften (Geschichte und Geografie).
@@ -196,9 +196,9 @@ beschliesst:[^1]
 
 <sup>1</sup> Die Punktzahl ist die Summe der Noten in den fünf Fächern, die alle gleich gewichtet werden.
 
-<sup>2</sup> In den Fächern mit schriftlichen und mündlichen Prüfungen ist die Schlussnote das arithmetische Mittel beider Prüfungen.
+<sup>2</sup> In den Fächern mit schriftlichen und mündlichen Prüfungen ist die Schlussnote das arithmetische Mittel beider Prüfungen. \*
 
-<sup>3</sup> Die Notendurchschnitte werden auf den Hundertstel berechnet und nach dem üblichen System auf Zehntel auf- oder abgerundet (z.B. 5.29 = 5.3; 4.25 = 4.3; 3.54 = 3.5).
+<sup>3</sup> Die Notendurchschnitte werden auf den Hundertstel berechnet und nach dem üblichen System auf eine halbe Note auf- oder abgerundet (z.B. 5.24 = 5.0; 4.25 = 4.5). \*
 
 <sup>4</sup> Für die Bereiche Naturwissenschaften und Geistes- und Sozialwissenschaften bestimmen die Ergebnisse der einzelnen Teilprüfungen zu gleichen Teilen die Endnote.
 
@@ -241,9 +241,9 @@ beschliesst:[^1]
 
 ###### Art. 25 Wiederholung der Prüfung
 
-<sup>1</sup> Besteht eine Kandidatin/ein Kandidat die Prüfung nicht, kann sie/er ein letztes Mal zur ordentlichen Session zugelassen werden, wenn sie/er alle Kurse des Passerelle-Jahres erneut besucht hat.
+<sup>1</sup> Besteht ein Kandidat oder eine Kandidatin die Prüfung nicht, ist er oder sie ein zweites und letztes Mal zur ordentlichen Session zugelassen, darf aber die Kurse des Passerelle-Jahres nicht noch mal besuchen. \*
 
-<sup>2</sup> In den Fächern, in denen sie/er mindestens eine Prüfungsnote von 5.0 erzielt hat, wird sie/er vom Kursbesuch und der Prüfung dispensiert. In diesem Fall werden die Noten übernommen und fliessen in die Berechnung der Punkte der zweiten und letzten Session mit ein.
+<sup>2</sup> Die Fächer, in denen eine Abschlussnote von mindestens 5.0 erzielt wurde, gelten als abgeschlossen und fliessen unverändert in die Berechnung der Punkte der zweiten und letzten Session mit ein. \*
 
 <sup>3</sup> Die Kandidatin/der Kandidat, die/der die Prüfung wiederholt, muss erneut die volle Einschreibegebühr bezahlen.
 
@@ -253,9 +253,9 @@ beschliesst:[^1]
 
 - a) die Aufschrift "Schweizerische Eidgenossenschaft" sowie die Kantonsbezeichnung;
 - b) Angaben zur Schule und dem Standort-Kanton;
-- c) der Vermerk "Zeugnis zur Ergänzungsprüfung Passerelle, ausgestellt nach Verordnung über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 2. Februar 2011 und Reglement der EDK über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 17. März 2011";
+- c) \* der Vermerk "Zeugnis zur Ergänzungsprüfung Passerelle, ausgestellt nach Verordnung über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen vom 2. Februar 2011 und Reglement der EDK über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen vom 17. März 2011";
 - d) Angaben zur Kandidatin/zum Kandidaten: Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) sowie Geburtsdatum;
-- e) Angaben zum Typus des Berufsmaturazeugnisses und Ausstellungsdatum;
+- e) \* Angaben zum Typus des Berufsmaturazeugnisses oder des Fachmaturitätszeugnisses und Ausstellungsdatum;
 - f) die Angaben des Schuljahres, in dem die Inhaberin oder der Inhaber die Schule besucht hat;
 - g) die in den Fächern und Teilbereichen erzielten Noten;
 - h) der Hinweis, wonach das Zeugnis schweizweit anerkannt ist;
@@ -300,11 +300,63 @@ CSW BO/Abl. 11/2016
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 24.02.2016 | 01.02.2016 | Erlass | Erstfassung | BO/Abl. 11/2016 |
+| 26.04.2017 | 01.09.2017 | Erlasstitel | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 1 Abs. 1 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 2 Abs. 1 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 3 Abs. 1 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 4 Abs. 1 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 5 Abs. 1 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 5 Abs. 2 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 5 Abs. 4 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 7 Abs. 2 | aufgehoben | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 8 Abs. 1, b) | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 9 Abs. 1 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 17 Abs. 1, b) | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 20 Abs. 2 | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 26 Abs. 1, c) | geändert | BO/Abl. 18/2017 |
+| 26.04.2017 | 01.09.2017 | Art. 26 Abs. 1, e) | geändert | BO/Abl. 18/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 1 Abs. 1 | geändert | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 5 Abs. 5 | geändert | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 10 | Titel geändert | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 10 Abs. 1 | geändert | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 10 Abs. 2 | aufgehoben | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 10 Abs. 3 | aufgehoben | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 11 Abs. 1, a) | aufgehoben | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 11 Abs. 2 | geändert | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 20 Abs. 3 | geändert | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 25 Abs. 1 | geändert | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.08.2017 | Art. 25 Abs. 2 | geändert | BO/Abl. 44/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 24.02.2016 | 01.02.2016 | Erstfassung | BO/Abl. 11/2016 |
+| Erlasstitel | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 1 Abs. 1 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 1 Abs. 1 | 25.10.2017 | 01.08.2017 | geändert | BO/Abl. 44/2017 |
+| Art. 2 Abs. 1 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 3 Abs. 1 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 4 Abs. 1 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 5 Abs. 1 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 5 Abs. 2 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 5 Abs. 4 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 5 Abs. 5 | 25.10.2017 | 01.08.2017 | geändert | BO/Abl. 44/2017 |
+| Art. 7 Abs. 2 | 26.04.2017 | 01.09.2017 | aufgehoben | BO/Abl. 18/2017 |
+| Art. 8 Abs. 1, b) | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 9 Abs. 1 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 10 | 25.10.2017 | 01.08.2017 | Titel geändert | BO/Abl. 44/2017 |
+| Art. 10 Abs. 1 | 25.10.2017 | 01.08.2017 | geändert | BO/Abl. 44/2017 |
+| Art. 10 Abs. 2 | 25.10.2017 | 01.08.2017 | aufgehoben | BO/Abl. 44/2017 |
+| Art. 10 Abs. 3 | 25.10.2017 | 01.08.2017 | aufgehoben | BO/Abl. 44/2017 |
+| Art. 11 Abs. 1, a) | 25.10.2017 | 01.08.2017 | aufgehoben | BO/Abl. 44/2017 |
+| Art. 11 Abs. 2 | 25.10.2017 | 01.08.2017 | geändert | BO/Abl. 44/2017 |
+| Art. 17 Abs. 1, b) | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 20 Abs. 2 | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 20 Abs. 3 | 25.10.2017 | 01.08.2017 | geändert | BO/Abl. 44/2017 |
+| Art. 25 Abs. 1 | 25.10.2017 | 01.08.2017 | geändert | BO/Abl. 44/2017 |
+| Art. 25 Abs. 2 | 25.10.2017 | 01.08.2017 | geändert | BO/Abl. 44/2017 |
+| Art. 26 Abs. 1, c) | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
+| Art. 26 Abs. 1, e) | 26.04.2017 | 01.09.2017 | geändert | BO/Abl. 18/2017 |
 
 [^1]: Im vorliegenden Reglement gilt die Bezeichnung der Person oder Funktion ausnahmslos für Mann und Frau.
