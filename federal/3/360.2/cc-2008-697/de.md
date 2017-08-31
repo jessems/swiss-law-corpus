@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Verordnung vom 15. Oktober 2008 über das Nationale Ermittlungssystem (NES-Verordnung)"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-697-20160101-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-697-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,15 +13,16 @@ format: "pdf"
 Verordnung
 über das Informationssystem der Bundeskriminalpolizei
 (JANUS-Verordnung)
-vom 15. Oktober 2008 (Stand am 1. Januar 2016)
+vom 15. Oktober 2008 (Stand am 1. September 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 13 Absatz 1 und 15 des Bundesgesetzes vom
-7. Oktober 19941 über kriminalpolizeiliche Zentralstellen des Bundes (ZentG),
-der Artikel 19 des Bundesgesetzes vom 13. Juni 20082 über die polizeilichen
+7. Oktober 19941 über die kriminalpolizeilichen Zentralstellen des Bundes und
+gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten
+(ZentG),
+Artikel 19 des Bundesgesetzes vom 13. Juni 20082 über die polizeilichen
 Informationssysteme des Bundes (BPI)
-und Artikel 15 Absatz 3 des Bundesgesetzes vom 21. März 19973 über Massnahmen
-zur Wahrung der inneren Sicherheit (BWIS);
+und Artikel 6 des Nachrichtendienstgesetzes vom 25. September 20153 (NDG),4
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -68,32 +69,29 @@ c.
 System zur Unterstützung der Ermittlungen der Kantone im Bereich ihrer
 Strafverfolgungskompetenzen nach Artikel 13 BPI;
 
-d.
-
-Geschäfts- und Aktenverwaltungssystem von fedpol nach Artikel 18 BPI.
-
-e.4
-
-System internationale und interkantonale Polizeikooperation nach Artikel 12
-BPI.
-
 AS 2008 4971
 1
 SR 360
 2
 SR 361
 3
-SR 120
+SR 121
 4
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
-(AS 2015 269).
+Fassung gemäss Anhang 4 Ziff. II 6 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 
 1
 
 360.2
-Art. 2
+d.
 
 Polizeikoordination und Dienstleistungen
+
+Geschäfts- und Aktenverwaltungssystem von fedpol nach Artikel 18 BPI.
+
+e.5 System internationale und interkantonale Polizeikooperation nach Artikel 12
+BPI.
+Art. 2
 
 Zweck des JANUS und seiner Subsysteme
 
@@ -122,13 +120,11 @@ d.
 
 die Zusammenarbeit der Bundeskriminalpolizei mit Behörden ausländischer
 Staaten beim Kampf gegen die internationale Kriminalität.
-
 3 Das System zur Unterstützung der Ermittlungen der Kantone im Bereich ihrer
-
 Strafverfolgungskompetenzen unterstützt die kantonalen Strafverfolgungsbehörden
 und die kriminalpolizeilichen Dienste der Kantone bei Vorermittlungen und gerichtspolizeilichen Ermittlungen, die die Bundesstrafgerichtsbarkeit nicht beschlagen
-und ausserhalb des Anwendungsbereiches des Bundesgesetzes vom 15. Juni 19345
-über die Bundesstrafrechtspflege (BStP), ZentG und BWIS liegen.
+und ausserhalb des Anwendungsbereiches der Strafprozessordnung6, des ZentG und
+des Bundesgesetzes vom 21. März 19977 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) und des NDG liegen.8
 4 Das Geschäfts- und Aktenverwaltungssystem von fedpol unterstützt die Verwal-
 
 tung der Dokumente und Dossiers, die von fedpol bearbeitet werden.
@@ -142,51 +138,50 @@ kriminalpolizei (BKP) in ihrer Funktion als Zentralstelle nach Artikel 2 ZentG
 erforderlich sind:
 
 5
-
 6
 7
+8
 
 2
 
-a.
-
-zur Verhinderung und Bekämpfung des illegalen Drogenhandels nach Artikel 29 des Betäubungsmittelgesetzes vom 3. Oktober 19516 sowie der Artikel 9 und 10 des ZentG;
-
-b.
-
-zur Erkennung und Bekämpfung des organisierten Verbrechens nach den
-Artikeln 7 und 8 des ZentG sowie Artikel 337 Absatz 1 des Strafgesetzbuches (StGB)7;
-
-[BS 3 303; AS 1971 777 Ziff. III 4, 1974 1857 Anhang Ziff. 2, 1978 688 Art. 88 Ziff. 4,
-1979 1170, 1992 288 Anhang Ziff. 15 2465 Anhang Ziff. 2, 1993 1993, 1997 2465 Anhang Ziff. 7, 2000 505 Ziff. I 3 2719 Ziff. II 3 2725 Ziff. II, 2001 118 Ziff. I 3 3071 Ziff.
-II 1 3096 Anhang Ziff. 2 3308, 2003 2133 Anhang Ziff. 9, 2004 1633 Ziff. I 4, 2005 5685
-Anhang Ziff. 19, 2006 1205 Anhang Ziff. 10, 2007 6087, 2008 1607 Anhang Ziff. 1 4989
-Anhang 1 Ziff. 6 5463 Anhang Ziff. 3, 2009 6605 Anhang Ziff. II 3. AS 2010 1881 Anhang 1 Ziff. I 1]. Siehe heute: die Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
-SR 812.121
-SR 311.0
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 269).
+SR 312.0
+SR 120
+Fassung gemäss Anhang 4 Ziff. II 6 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 
 JANUS-Verordnung
 
 360.2
 
+a.
+
+zur Verhinderung und Bekämpfung des illegalen Drogenhandels nach Artikel 29 des Betäubungsmittelgesetzes vom 3. Oktober 19519 sowie der Artikel 9 und 10 des ZentG;
+
+b.
+
+zur Erkennung und Bekämpfung des organisierten Verbrechens nach den
+Artikeln 7 und 8 des ZentG sowie Artikel 337 Absatz 1 des Strafgesetzbuches (StGB)10;
+
 c.
 
 zur Bekämpfung der Falschmünzerei nach dem Internationalen Abkommen
-vom 20. April 19298 zur Bekämpfung der Falschmünzerei;
+vom 20. April 192911 zur Bekämpfung der Falschmünzerei;
 
 d.
 
-zur Bekämpfung des Menschenhandels nach dem Internationalen Übereinkommen vom 18. Mai 19049 zur Gewährleistung eines wirksamen Schutzes
+zur Bekämpfung des Menschenhandels nach dem Internationalen Übereinkommen vom 18. Mai 190412 zur Gewährleistung eines wirksamen Schutzes
 gegen das unter dem Namen «Mädchenhandel» bekannte verbrecherische
-Treiben, dem Internationalen Übereinkommen vom 4. Mai 191010 zur Bekämpfung des Mädchenhandels, dem Internationalen Übereinkommen vom
-30. September 192111 zur Unterdrückung des Frauen- und Kinderhandels
-und dem Internationalen Abkommen vom 11. Oktober 193312 über die Unterdrückung des Handels mit volljährigen Frauen;
+Treiben, dem Internationalen Übereinkommen vom 4. Mai 191013 zur Bekämpfung des Mädchenhandels, dem Internationalen Übereinkommen vom
+30. September 192114 zur Unterdrückung des Frauen- und Kinderhandels
+und dem Internationalen Abkommen vom 11. Oktober 193315 über die Unterdrückung des Handels mit volljährigen Frauen;
 
 e.
 
 zur Bekämpfung der Verbreitung unzüchtiger Veröffentlichungen nach dem
-Internationalen Übereinkommen vom 4. Mai 191013 zur Bekämpfung der
-Verbreitung unzüchtiger Veröffentlichungen und dem Internationalen Übereinkommen vom 12. September 192314 zur Bekämpfung der Verbreitung
+Internationalen Übereinkommen vom 4. Mai 191016 zur Bekämpfung der
+Verbreitung unzüchtiger Veröffentlichungen und dem Internationalen Übereinkommen vom 12. September 192317 zur Bekämpfung der Verbreitung
 und des Vertriebes von unzüchtigen Veröffentlichungen;
 
 f.
@@ -213,13 +208,6 @@ gemäss den Absätzen 1 und 5 getrennt bearbeitet.
 3 Im JANUS werden auch Daten bearbeitet, die vom Europäischen Polizeiamt (Eu-
 
 ropol) übermittelt werden. Die Bearbeitung dieser Daten richtet sich nach dem
-Abkommen vom 24. September 200415 zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt.
-4 Im JANUS werden Daten bearbeitet, die im Rahmen der Zusammenarbeit mit
-
-anderen Schengen-Staaten übermittelt wurden. Die Erfassung und Bearbeitung
-dieser Daten richtet sich nach der N-SIS-Verordnung vom 7. Mai 200816.
-
-8
 9
 10
 11
@@ -228,7 +216,10 @@ dieser Daten richtet sich nach der N-SIS-Verordnung vom 7. Mai 200816.
 14
 15
 16
+17
 
+SR 812.121
+SR 311.0
 SR 0.311.51
 SR 0.311.31
 SR 0.311.32
@@ -236,8 +227,6 @@ SR 0.311.33
 SR 0.311.34
 SR 0.311.41
 SR 0.311.42
-SR 0.362.2
-SR 362.0
 
 3
 
@@ -245,12 +234,16 @@ SR 362.0
 
 Polizeikoordination und Dienstleistungen
 
+Abkommen vom 24. September 200418 zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt.
+4 Im JANUS werden Daten bearbeitet, die im Rahmen der Zusammenarbeit mit
+
+anderen Schengen-Staaten übermittelt wurden. Die Erfassung und Bearbeitung
+dieser Daten richtet sich nach der N-SIS-Verordnung vom 7. Mai 200819.
 5 Die kantonalen Strafverfolgungsbehörden und die kriminalpolizeilichen Dienste
 
 der Kantone können in den Unterkategorien «Journal» und «Personen und Vorgänge» des JANUS Daten zur Bekämpfung der strafbaren Handlungen bearbeiten, für
-welche keine Bundesstrafgerichtsbarkeit gegeben ist und die nicht in den Anwendungsbereich des BStP17, ZentG und BWIS fallen. Diese Daten werden von den
-Daten gemäss den Absätzen 1–4 getrennt bearbeitet. Die Bearbeitung dieser Daten
-richtet sich nach den kantonalen Vorschriften.
+welche keine Bundesstrafgerichtsbarkeit gegeben ist und die nicht in den Anwendungsbereich der Strafprozessordnung20, des ZentG, des BWIS21 und des NDG
+fallen. Diese Daten werden von den Daten gemäss den Absätzen 1–4 getrennt bearbeitet. Die Bearbeitung dieser Daten richtet sich nach den kantonalen Vorschriften.22
 Art. 4
 
 Verantwortliche Behörde
@@ -274,7 +267,11 @@ Struktur des JANUS
 
 Das JANUS setzt sich aus folgenden Unterkategorien zusammen:
 
-17
+18
+19
+20
+21
+22
 
 4
 
@@ -288,6 +285,17 @@ b.
 «Journal» (JO); darin werden Informationen aus Vorermittlungen, aus gerichtspolizeilichen Ermittlungsverfahren oder aus allgemein zugänglichen
 Quellen fallbezogen registriert (insbesondere Überwachungen des Fernmeldeverkehrs, Observationsjournale, Ermittlungsjournale);
 
+SR 0.362.2
+SR 362.0
+SR 312.0
+SR 120
+Fassung gemäss Anhang 4 Ziff. II 6 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+
+JANUS-Verordnung
+
+360.2
+
 c.
 
 «Polizeirapportsystem» (PR); darin werden zur Aufgabenerfüllung notwendige Berichte und Anzeigen verfasst und verwaltet;
@@ -295,16 +303,6 @@ c.
 d.
 
 «Geschäfts- und Aktenverwaltung» (GA); darin werden Informationen registriert, die für die Geschäftskontrolle notwendig sind;
-
-[BS 3 303; AS 1971 777 Ziff. III 4, 1974 1857 Anhang Ziff. 2, 1978 688 Art. 88 Ziff. 4,
-1979 1170, 1992 288 Anhang Ziff. 15 2465 Anhang Ziff. 2, 1993 1993, 1997 2465 Anhang Ziff. 7, 2000 505 Ziff. I 3 2719 Ziff. II 3 2725 Ziff. II, 2001 118 Ziff. I 3 3071 Ziff.
-II 1 3096 Anhang Ziff. 2 3308, 2003 2133 Anhang Ziff. 9, 2004 1633 Ziff. I 4, 2005 5685
-Anhang Ziff. 19, 2006 1205 Anhang Ziff. 10, 2007 6087, 2008 1607 Anhang Ziff. 1 4989
-Anhang 1 Ziff. 6 5463 Anhang Ziff. 3, 2009 6605 Anhang Ziff. II 3. AS 2010 1881 Anhang 1 Ziff. I 1]. Siehe heute: die Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
-
-JANUS-Verordnung
-
-360.2
 
 e.
 
@@ -370,19 +368,19 @@ hörigen Details bilden zusammen einen Datenblock.
 
 den Unterkategorien «Personen und Vorgänge» und «Journal» werden die
 Daten, welche im Rahmen einer Vorermittlung, eines gerichtspolizeilichen Ermittlungsverfahrens nach Eröffnung durch die Untersuchungsbehörde oder aus allgemein zugänglichen Quellen erhoben worden sind, in drei entsprechend gekennzeichnete Kategorien unterteilt.
+5
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
 Art. 7
 
 Unterkategorie «Geschäfts- und Aktenverwaltung» (GA)
 
 1 Die Unterkategorie «Geschäfts- und Aktenverwaltung» dient der Unterstützung der
 
-Verwaltung der Unterlagen und Dossiers von fedpol die sich auf Geschäfte bezie5
-
-360.2
-
-Polizeikoordination und Dienstleistungen
-
-hen, die natürliche und juristische Personen oder Objekte betreffen. Es kann alle
+Verwaltung der Unterlagen und Dossiers von fedpol die sich auf Geschäfte beziehen, die natürliche und juristische Personen oder Objekte betreffen. Es kann alle
 Mitteilungen beinhalten, insbesondere solche, die per Telefon, elektronischer Post
 und Briefpost an fedpol gerichtet sind oder von ihr ausgehen.
 2 Es erlaubt den Zugriff auf:
@@ -421,7 +419,7 @@ darin verwickelt oder daran beteiligt zu sein oder daraus Nutzen zu ziehen. Date
 a.
 
 Organisationen, gegen die hinreichende Verdachtsgründe vorliegen, dass es
-sich um kriminelle Vereinigungen nach Artikel 260ter StGB18 handelt;
+sich um kriminelle Vereinigungen nach Artikel 260ter StGB23 handelt;
 
 b.
 
@@ -442,12 +440,8 @@ Nutzen zu ziehen.
 
 len Behörden fallen, werden im JANUS Daten über Personen bearbeitet, die verdächtigt werden, entsprechende deliktische Aktivitäten auszuüben, darin verwickelt
 oder daran beteiligt zu sein oder daraus Nutzen zu ziehen.
-5 Daten von Drittpersonen, über welche keine Stämme angelegt worden sind, dürfen
 
-im JANUS nur bearbeitet werden, soweit sich dies zur Erreichung der in Artikel 2
-genannten Zwecke als nötig erweist.
-
-18
+23
 
 6
 
@@ -457,6 +451,10 @@ JANUS-Verordnung
 
 360.2
 
+5 Daten von Drittpersonen, über welche keine Stämme angelegt worden sind, dürfen
+
+im JANUS nur bearbeitet werden, soweit sich dies zur Erreichung der in Artikel 2
+genannten Zwecke als nötig erweist.
 6 Daten aus allgemein zugänglichen Quellen dürfen in den Unterkategorien «Perso-
 
 nen und Vorgänge» und «Journal» bearbeitet werden, sofern sie mit einem nach den
@@ -487,10 +485,7 @@ c.
 von gerichtspolizeilichen Ermittlungsverfahren von Strafverfolgungs- und
 Polizeibehörden des Bundes;
 
-d.
-
-von den Sicherheitsorganen des Bundes nach BWIS;
-
+d.24 von den Sicherheitsorganen des Bundes nach dem BWIS25 und dem NDG;
 e.
 
 von Meldungen, die nach den Artikeln 2 Buchstaben b–d, 4, 8 Absatz 1 und
@@ -521,6 +516,19 @@ einer elektronischen Post.
 
 2 Fedpol stellt das Intranet JANUS nachfolgendem Benützerkreis zur Verfügung:
 
+24
+25
+
+Fassung gemäss Anhang 4 Ziff. II 6 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+SR 120
+
+7
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
 a.
 
 den mit gerichtspolizeilichen Aufgaben betrauten Diensten des Bundes und
@@ -535,12 +543,6 @@ c.
 Grenzwacht und Zollorganen und den kantonalen Strafverfolgungsbehörden,
 die im Rahmen ihrer Zuständigkeit an der Bekämpfung der interkantonalen
 und internationalen Kriminalität beteiligt sind.
-
-7
-
-360.2
-
-Polizeikoordination und Dienstleistungen
 
 3 Die im Intranet JANUS vorhandenen Administrativdaten und die elektronische
 
@@ -560,29 +562,41 @@ Zugriff im Allgemeinen
 1 Folgende Stellen haben, soweit es zur Erfüllung ihrer gesetzlichen Aufträge not-
 
 wendig ist, durch ein Abrufverfahren Zugriff (Online-Zugriff) auf das JANUS:
-a.19 die Bundeskriminalpolizei, die Abteilung Einsatzzentrale und die Abteilung
+a.26 die Bundeskriminalpolizei, die Abteilung Einsatzzentrale und die Abteilung
 Operative Polizeikooperation bei der Hauptabteilung Internationale Polizeikooperation sowie die Sektion Polizeisysteme der Hauptabteilung Dienste;
 b.
 
 die Bundesanwaltschaft;
 
-c.20 die kriminalpolizeilichen Dienste der Kantone, die im Rahmen ihrer Zuständigkeit mit der Bundeskriminalpolizei und der Abteilung Analyse des Bundesamtes sowie der Abteilung Analyse des Nachrichtendienstes des Bundes
+c.27 die kriminalpolizeilichen Dienste der Kantone, die im Rahmen ihrer Zuständigkeit mit der Bundeskriminalpolizei und der Abteilung Analyse des Bundesamtes sowie der Abteilung Analyse des Nachrichtendienstes des Bundes
 (NDB) zusammenarbeiten (Art. 10 Abs. 4 Bst. c und 11 Abs. 5 Bst. c BPI);
-d.21 die Abteilung Analyse des Bundesamtes sowie der Bereich Auswertung des
-NDB zur Erstellung von Analysen im Rahmen seiner Tätigkeit nach dem
-BWIS;
-e.22 der NDB zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren
+d.28 die Abteilung Analyse des Bundesamtes sowie der NDB zur Erstellung von
+Analysen im Rahmen seiner Tätigkeit nach dem NDG;
+e.29 der NDB zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren
 und äusseren Sicherheit der Schweiz nach den Artikeln 67 Absatz 2 und 68
-des Bundesgesetzes vom 16. Dezember 200523 über die Ausländerinnen und
+des Bundesgesetzes vom 16. Dezember 200530 über die Ausländerinnen und
 Ausländer (AuG);
-
-19
-20
-21
-22
-23
+26
+27
+28
+29
+30
 
 8
+
+Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+Fassung gemäss Anhang 4 Ziff. II 6 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+SR 142.20
+
+JANUS-Verordnung
+
+360.2
 
 f.
 
@@ -594,22 +608,11 @@ g.
 
 der Kontrolldienst;
 
-Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-SR 142.20
+h.31
 
-JANUS-Verordnung
-
-360.2
-
-h.24 die Datenschutzberaterin oder der Datenschutzberater des Bundesamtes und
+die Datenschutzberaterin oder der Datenschutzberater des Bundesamtes und
 des NDB;
+
 i.
 
 die Projektleiterin oder der Projektleiter und die Systemadministratoren;
@@ -617,7 +620,7 @@ die Projektleiterin oder der Projektleiter und die Systemadministratoren;
 j.
 
 der Direktionsbereich Internationale Rechtshilfe des Bundesamtes für Justiz
-ausschliesslich im Zusammenhang mit Verfahren der internationalen Rechtshilfe nach dem Rechtshilfegesetz vom 20. März 198125.26
+ausschliesslich im Zusammenhang mit Verfahren der internationalen Rechtshilfe nach dem Rechtshilfegesetz vom 20. März 198132.33
 
 2 Den Stellen bei fedpol, die keine Strafverfolgungsaufgaben wahrnehmen, aber für
 
@@ -652,13 +655,11 @@ berechtigt sind.
 
 Rahmen eines kantonalen Ermittlungsverfahrens haben nur die kantonalen
 kriminalpolizeilichen Dienste und Strafverfolgungsbehörden, die dieses Verfahren
-selbst führen, Online-Zugriff auf die Unterkategorie «Journal». Die im Bearbeitungsreglement bezeichneten Spezialistinnen und Spezialisten der Bundeskriminalpolizei können ebenfalls auf diese Daten zugreifen. In besonders gelagerten Fällen
-können ihnen die für das Ermittlungsverfahren zuständigen kantonalen Behörden
-den Online-Zugriff absprechen.
+selbst führen, Online-Zugriff auf die Unterkategorie «Journal». Die im Bearbeitungsreglement bezeichneten Spezialistinnen und Spezialisten der Bundeskriminal-
 
-24
-25
-26
+31
+32
+33
 
 Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
 des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
@@ -672,6 +673,9 @@ Fassung gemäss Anhang Ziff. 15 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2
 
 Polizeikoordination und Dienstleistungen
 
+polizei können ebenfalls auf diese Daten zugreifen. In besonders gelagerten Fällen
+können ihnen die für das Ermittlungsverfahren zuständigen kantonalen Behörden
+den Online-Zugriff absprechen.
 3 Ist
 
 ein weiterer Kanton durch das Ermittlungsverfahren betroffen, können die
@@ -692,7 +696,7 @@ Inhalts und bereits vorhandener Daten.
 2 Ausser den Daten nach Artikel 3 Absatz 5 werden bis zu ihrer Überprüfung durch
 
 den Kontrolldienst die Daten in der Unterkategorie «Personen und Vorgänge»
-provisorisch erfasst.27
+provisorisch erfasst.34
 Art. 14
 
 Aktualität und Integrität der Daten
@@ -721,11 +725,7 @@ nachdem er deren Richtigkeit, deren Zuordnung zur richtigen Deliktskategorie und
 deren korrekte Qualifizierung bezüglich Zuverlässigkeit und Stand der Ermittlung
 überprüft hat. Er berücksichtigt dabei insbesondere die Herkunft und den Inhalt der
 Informationen sowie alle übrigen, im System vorhandenen Daten.
-3 Mangelhafte Einträge werden vom Kontrolldienst korrigiert oder gelöscht. Wesent-
-
-liche Korrekturen und Löschungen teilt er der erfassenden Stelle vorgängig mit.
-
-27
+34
 
 10
 
@@ -736,6 +736,9 @@ JANUS-Verordnung
 
 360.2
 
+3 Mangelhafte Einträge werden vom Kontrolldienst korrigiert oder gelöscht. Wesent-
+
+liche Korrekturen und Löschungen teilt er der erfassenden Stelle vorgängig mit.
 4 Der Kontrolldienst darf Einsicht in die kantonalen Dossiers verlangen, um die
 
 Einträge auf ihre Vereinbarkeit mit der vorliegenden Verordnung sowie mit den
@@ -791,10 +794,6 @@ Weitergabe von Daten an auskunftspflichtige Behörden
 1 Die Bundeskriminalpolizei kann, soweit dies zur Erlangung der von ihr benötigten
 
 Auskünfte und zur Begründung ihrer Amtshilfeersuchen nötig ist, im JANUS gespeicherte Personendaten an die folgenden, nach Artikel 4 ZentG zur Zusammenarbeit verpflichteten Behörden weitergeben:
-a.
-
-den Strafverfolgungsbehörden; insbesondere den Staatsanwaltschaften, Untersuchungsrichtern, Rechtshilfebehörden und den Organen der gerichtlichen
-Polizei des Bundes und der Kantone;
 
 11
 
@@ -802,11 +801,13 @@ Polizei des Bundes und der Kantone;
 
 Polizeikoordination und Dienstleistungen
 
-b.
+a.
 
-den Polizeistellen; insbesondere den Organen der Sicherheits- und Verwaltungspolizei des Bundes und der Kantone sowie den mit dem Vollzug des
-BWIS betrauten Behörden des Bundes;
+den Strafverfolgungsbehörden; insbesondere den Staatsanwaltschaften, Untersuchungsrichtern, Rechtshilfebehörden und den Organen der gerichtlichen
+Polizei des Bundes und der Kantone;
 
+b.35 den Polizeistellen; insbesondere den Organen der Sicherheits- und Verwaltungspolizei des Bundes und der Kantone sowie den mit dem Vollzug des
+BWIS36 betrauten Behörden des Bundes;
 c.
 
 den Grenzwacht- und Zollorganen;
@@ -851,9 +852,25 @@ den Behörden nach Absatz 1 Buchstabe d für die Wahrnehmung ausländerrechtlich
 3 Die Voraussetzungen der Auskunftserteilung von Behörden nach Absatz 2 ergeben
 
 sich sinngemäss aus Artikel 4 Absätze 2–4 der Verordnung vom 30. November
-200128 über die Wahrnehmung der kriminalpolizeilichen Aufgaben im Bundesamt
+200137 über die Wahrnehmung der kriminalpolizeilichen Aufgaben im Bundesamt
 für Polizei.
+
+35
+36
+37
+
+12
+
+Fassung gemäss Anhang 4 Ziff. II 6 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+SR 120
+SR 360.1
+
+JANUS-Verordnung
+
 Art. 19
+
+360.2
 
 Weitergabe von Daten an weitere Empfänger
 
@@ -862,20 +879,10 @@ Weitergabe von Daten an weitere Empfänger
 Auskünfte und zur Begründung ihrer Amtshilfeersuchen nötig ist, im JANUS gespeicherte Personendaten folgenden weiteren Empfängern bekannt geben:
 a.
 
-28
-
-12
-
 den Behörden anderer Länder, welche Strafverfolgungs- und Polizeifunktionen wahrnehmen, sofern die Voraussetzungen nach Artikel 13 Absatz 2
 ZentG erfüllt sind;
 
-SR 360.1
-
-JANUS-Verordnung
-
 b.
-
-360.2
 
 den Internationalen Gerichten sowie den Internationalen Organisationen,
 welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen (namentlich
@@ -892,11 +899,11 @@ der Eidgenössischen Finanzverwaltung;
 
 e.
 
-der Eidgenössischen Finanzmarktaufsicht29;
+der Eidgenössischen Finanzmarktaufsicht38;
 
 f.
 
-der Eidgenössischen Finanzmarktaufsicht30;
+der Eidgenössischen Finanzmarktaufsicht39;
 
 g.
 
@@ -906,10 +913,7 @@ h.
 
 dem Staatssekretariat für Wirtschaft;
 
-i.
-
-Bundesbehörden, die mit Personensicherheitsüberprüfungen und Schutzmassnahmen im Sinne von Artikel 2 Absatz 4 Buchstaben c und d des BWIS betraut sind;
-
+i.40 Bundesbehörden, die mit Personensicherheitsüberprüfungen und Schutzmassnahmen im Sinne von Artikel 2 Absatz 4 Buchstaben c und d BWIS41 betraut sind;
 j.
 
 dem Bundesamt für Zivilluftfahrt;
@@ -929,9 +933,28 @@ m. den Aufsichtsbehörden des Bundes und der Kantone.
 
 daten folgenden Behörden auf Anfrage bekannt geben, soweit die Daten zur Erfüllung der gesetzlichen Aufgabe der anfragenden Behörde erforderlich sind:
 
-29
+38
 
-30
+39
+
+40
+41
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen. Vormals: Eidgenössische Bankenkommission.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen. Vormals: Kontrollstelle Kontrollstelle für die Bekämpfung der Geldwäscherei.
+Fassung gemäss Anhang 4 Ziff. II 6 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+SR 120
+
+13
+
+360.2
+
+Polizeikoordination und Dienstleistungen
 
 a.
 
@@ -953,23 +976,10 @@ d.
 der Eidgenössischen Finanzverwaltung für deren verwaltungsstrafrechtliche
 Verfahren;
 
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen. Vormals: Eidgenössische Bankenkommission.
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen. Vormals: Kontrollstelle Kontrollstelle für die Bekämpfung der Geldwäscherei.
-
-13
-
-360.2
-
-Polizeikoordination und Dienstleistungen
-
-e.31 der Eidgenössischen Finanzmarktaufsicht zur Unterstützung von deren Aufsichtstätigkeit im Rahmen der Finanzmarktgesetze gemäss Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 200732, soweit es sich
+e.42 der Eidgenössischen Finanzmarktaufsicht zur Unterstützung von deren Aufsichtstätigkeit im Rahmen der Finanzmarktgesetze gemäss Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 200743, soweit es sich
 um gesicherte Informationen handelt, die für ein Verfahren benötigt werden
 oder ein solches in Gang setzen können;
-f.33 …
+f.44 …
 g.
 
 der Eidgenössischen Spielbankenkommission zur Unterstützung derer Aufsichtstätigkeit im Rahmen der Glücksspielgesetzgebung;
@@ -996,6 +1006,22 @@ Bundeskriminalpolizei verweigert eine Weitergabe von Daten aus dem
 JANUS, wenn überwiegende öffentliche oder private Interessen entgegenstehen.
 Nicht zur Weitergabe geeignete Daten müssen sowohl von den Benützern der Bundeskriminalpolizei als auch in den Kantonen im System entsprechend gekennzeichnet werden.
 
+42
+43
+44
+
+14
+
+Fassung gemäss Anhang 1 Ziff. 5 der Finanzmarktinfrastrukturverordnung vom
+25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+SR 956.1
+Aufgehoben durch Anhang 1 Ziff. 5 der Finanzmarktinfrastrukturverordnung vom
+25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
+
+JANUS-Verordnung
+
+360.2
+
 3 Die beteiligten kriminalpolizeilichen Dienste der Kantone können an die anderen
 
 Strafverfolgungs- und Polizeibehörden ihres Kantons zur Unterstützung deren
@@ -1011,23 +1037,7 @@ verlangen.
 5 Die Weitergabe sowie Empfänger, Gegenstand und Grund des Auskunftsersuchens
 
 sind im JANUS zu registrieren.
-31
-32
-33
-
-14
-
-Fassung gemäss Anhang 1 Ziff. 5 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-SR 956.1
-Aufgehoben durch Anhang 1 Ziff. 5 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-
-JANUS-Verordnung
-
 Art. 21
-
-360.2
 
 Bearbeitung von Daten in externen Analysesystemen
 
@@ -1064,26 +1074,6 @@ nen und Vorgänge» oder «Journal» (Art. 6) setzt eine neue Frist von vier Jah
 Läuft diese neue Frist erst nach Ablauf der Gesamtaufbewahrungsdauer ab, wird
 letztere entsprechend verlängert.
 3 Die Löschung nach den Artikeln 15 und 16 bleibt vorbehalten.
-4 Die in den Unterkategorien gespeicherten Daten, die einen Bezug aufweisen zur
-
-Zusammenarbeit mit Europol, werden entsprechend Artikel 9 Ziffer 8 des Abkommen vom 24. September 200434 zwischen der Schweiz und dem Europäischen
-Polizeiamt gelöscht.
-5 Die in den Unterkategorien gespeicherten Daten, die als Zusatzinformation im
-
-Rahmen der Zusammenarbeit mit anderen Schengen-Staaten übermittelt wurden,
-werden gemäss Artikel 45 der N-SIS Verordnung vom 7. Mai 200835 gelöscht.
-6 Daten der Unterkategorien «Geschäfts- und Aktenverwaltung» und «Polizeirap-
-
-portsystem», die nicht mit anderen Subsystemen oder Unterkategorien verknüpft
-sind, werden drei Jahre nach deren Erfassung gelöscht.
-7 Daten der Unterkategorien nach Artikel 5 Bst. i und j, die nicht mit anderen Sub-
-
-systemen oder Unterkategorien verknüpft sind, werden zehn Jahre nach deren Erfassung gelöscht.
-34
-35
-
-SR 0.362.2
-SR 362.0
 
 15
 
@@ -1091,6 +1081,21 @@ SR 362.0
 
 Polizeikoordination und Dienstleistungen
 
+4 Die in den Unterkategorien gespeicherten Daten, die einen Bezug aufweisen zur
+
+Zusammenarbeit mit Europol, werden entsprechend Artikel 9 Ziffer 8 des Abkommen vom 24. September 200445 zwischen der Schweiz und dem Europäischen
+Polizeiamt gelöscht.
+5 Die in den Unterkategorien gespeicherten Daten, die als Zusatzinformation im
+
+Rahmen der Zusammenarbeit mit anderen Schengen-Staaten übermittelt wurden,
+werden gemäss Artikel 45 der N-SIS Verordnung vom 7. Mai 200846 gelöscht.
+6 Daten der Unterkategorien «Geschäfts- und Aktenverwaltung» und «Polizeirap-
+
+portsystem», die nicht mit anderen Subsystemen oder Unterkategorien verknüpft
+sind, werden drei Jahre nach deren Erfassung gelöscht.
+7 Daten der Unterkategorien nach Artikel 5 Bst. i und j, die nicht mit anderen Sub-
+
+systemen oder Unterkategorien verknüpft sind, werden zehn Jahre nach deren Erfassung gelöscht.
 Art. 23
 
 Mitteilung der Löschung von Daten
@@ -1104,8 +1109,8 @@ Archivierung
 
 1 Die Ablieferung von Daten aus dem Informationssystem an das Bundesarchiv
 
-richtet sich gemäss Artikel 21 des Bundesgesetzes vom 19. Juni 199236 über den
-Datenschutz nach dem Archivierungsgesetz vom 26. Juni 199837.
+richtet sich gemäss Artikel 21 des Bundesgesetzes vom 19. Juni 199247 über den
+Datenschutz nach dem Archivierungsgesetz vom 26. Juni 199848.
 2 Die Bundeskriminalpolizei bietet spätestens bei der Löschung eines ganzen Daten-
 
 blocks die dazugehörigen Daten und Unterlagen dem Bundesarchiv an.
@@ -1123,12 +1128,28 @@ Auskunftsrecht von betroffenen Personen
 Gesuche um Auskunft betreffend JANUS richten sich:
 a.
 
+45
+46
+47
+48
+
+16
+
 nach Artikel 8 BPI bei erfassten Daten nach Artikel 3 Absatz 1;
+
+SR 0.362.2
+SR 362.0
+SR 235.1
+SR 152.1
+
+JANUS-Verordnung
+
+360.2
 
 b.
 
 nach Artikel 8 BPI bei erfassten Daten nach Artikel 3 Absatz 3. Die nach
-Artikel 7 Absatz 5 des Abkommens vom 24. September 200438 zwischen der
+Artikel 7 Absatz 5 des Abkommens vom 24. September 200449 zwischen der
 Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt verlangte Konsultation der übermittelnden Partei wird im Rahmen der Prüfung
 nach Artikel 8 Absatz 1 Buchstabe a BPI durchgeführt;
 
@@ -1140,34 +1161,14 @@ d.
 
 nach kantonalem Recht bei erfassten Daten nach Artikel 3 Absatz 5.
 
-Art. 2639
+Art. 2650
 
 Datensicherheit
 
 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
-199340 zum Bundesgesetz über den Datenschutz, die Bundesinformatikverordnung
-
-36
-37
-38
-39
-40
-
-16
-
-SR 235.1
-SR 152.1
-SR 0.362.2
-Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
-(AS 2015 269).
-SR 235.11
-
-JANUS-Verordnung
-
-360.2
-
-vom 9. Dezember 201141 sowie die Weisungen des des Bundesrates vom 14. August
-201342 über die IKT-Sicherheit in der Bundesverwaltung.
+199351 zum Bundesgesetz über den Datenschutz, die Bundesinformatikverordnung
+vom 9. Dezember 201152 sowie die Weisungen des des Bundesrates vom 14. August
+201353 über die IKT-Sicherheit in der Bundesverwaltung.
 Art. 27
 
 Protokollierung
@@ -1205,7 +1206,26 @@ Technische Anforderungen
 ten des Bundes entsprechen.
 2 Fedpol regelt die Einzelheiten im Bearbeitungsreglement.
 
-5a. Abschnitt:43 Auswertungsplattformen
+49
+50
+51
+52
+53
+
+SR 0.362.2
+Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 269).
+SR 235.11
+SR 172.010.58
+BBl 2013 6713
+
+17
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
+5a. Abschnitt:54 Auswertungsplattformen
 Art. 29a
 
 Dateneinspeisung
@@ -1223,22 +1243,7 @@ Zweck der Auswertungsplattformen
 
 1 Die Grobauswertungsplattform dient der Aufbereitung, Auswertung und Aufbe-
 
-wahrung von Daten für das System zur Unterstützung gerichtspolizeilicher Ermitt41
-42
-43
-
-SR 172.010.58
-BBl 2013 6713
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
-(AS 2015 269).
-
-17
-
-360.2
-
-Polizeikoordination und Dienstleistungen
-
-lungen des Bundes nach Artikel 10 BPI sowie der Aufbereitung und Auswertung
+wahrung von Daten für das System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes nach Artikel 10 BPI sowie der Aufbereitung und Auswertung
 von Informationen für das System Bundesdelikte nach Artikel 11 BPI.
 2 Die
 
@@ -1268,24 +1273,29 @@ bearbeiteten Daten mit allen Systemen des polizeilichen InformationssystemVerbun
 2 Die auf den Plattformen nach Artikel 10 BPI bearbeiteten Daten dürfen erst wei-
 
 tergegeben werden, wenn ein Auftrag der Verfahrensleitung vorliegt.
+
+54
+
+18
+
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 269).
+
+JANUS-Verordnung
+
 Art. 29g
+
+360.2
 
 Online-Zugriffsrechte
 
 Folgende Stellen haben, soweit es zur Erfüllung ihrer gesetzlichen Aufträge notwendig ist, einen Online-Zugriff auf die von ihnen oder in ihrem Auftrag bearbeiteten
 Daten der Grob- und der Feinauswertungsplattform:
-
-44
-45
-46
-
-18
-
 a.
 
 die zuständigen Stellen von fedpol zur Erfüllung ihrer Aufgaben nach dem
-ZentG vom 7. Oktober 1994, nach der Strafprozessordnung (StPO)44, nach
-dem Rechtshilfegesetz vom 20. März 198145 und nach der Organisationsverordnung vom 17. November 199946 für das Eidgenössische Justiz- und
+ZentG vom 7. Oktober 1994, nach der Strafprozessordnung (StPO)55, nach
+dem Rechtshilfegesetz vom 20. März 198156 und nach der Organisationsverordnung vom 17. November 199957 für das Eidgenössische Justiz- und
 Polizeidepartement;
 
 b.
@@ -1296,14 +1306,6 @@ Eidgenössische Justiz- und Polizeidepartement;
 c.
 
 die zuständigen Stellen der Bundesanwaltschaft zur Erfüllung ihrer Aufgaben nach der Strafprozessordnung;
-
-SR 312.0
-SR 351.1
-SR 172.213.1
-
-JANUS-Verordnung
-
-360.2
 
 d.
 
@@ -1335,6 +1337,11 @@ stellten Originaldaten.
 
 oder spontan im Einzelfall an kantonale Behörden und an Behörden des Bundes
 weitergegeben werden, sofern:
+
+55
+56
+57
+
 a.
 
 diese die Daten zur Erfüllung ihrer gesetzlich vorgeschriebenen Aufgaben
@@ -1344,6 +1351,16 @@ b.
 
 die je nach Verfahrensstand verfahrensleitende Behörde der Weitergabe der
 Daten zugestimmt hat.
+
+SR 312.0
+SR 351.1
+SR 172.213.1
+
+19
+
+360.2
+
+Polizeikoordination und Dienstleistungen
 
 Art. 29i
 
@@ -1370,7 +1387,7 @@ mit Eingang des rechtskräftigen Urteils;
 
 b.
 
-mit Einstellung des Verfahrens, soweit diese nicht in Anwendung von Artikel 319 Absatz 1 Buchstabe a oder c StPO47 erfolgte;
+mit Einstellung des Verfahrens, soweit diese nicht in Anwendung von Artikel 319 Absatz 1 Buchstabe a oder c StPO58 erfolgte;
 
 c.
 
@@ -1379,16 +1396,6 @@ mit Ablauf der Verfolgungsverjährung.
 3 Wurden die Daten zu den Akten eines internationalen Rechtshilfeverfahrens ge-
 
 nommen, so werden die Daten auf den Auswertungsplattformen ohne Gegenbericht
-47
-
-SR 312.0
-
-19
-
-360.2
-
-Polizeikoordination und Dienstleistungen
-
 der Vollzugs- oder der Aufsichtsbehörde fünf Jahre nach Eintritt der Rechtskraft
 einer Schlussverfügung automatisch gelöscht. Die Aufsichts- oder die Vollzugsbehörde kann nach Rücksprache mit dem um Rechtshilfe ersuchenden Staat die Löschfrist verlängern, längstens jedoch bis zur Verfolgungsverjährung.
 Art. 29k
@@ -1399,7 +1406,7 @@ Die Verfahrensleitung oder die Aufsichts- oder die Vollzugsbehörde erteilt auf
 Ersuchen Auskunft über Daten, die auf den Auswertungsplattformen für das System
 zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes gemäss Artikel 10
 BPI bearbeitet und aufbewahrt werden. Die Einschränkungen richten sich nach der
-StPO48.
+StPO59.
 Art. 29l
 
 Auskunftsrecht
@@ -1408,16 +1415,31 @@ Auskunftsrecht
 
 formen für das System Bundesdelikte gemäss Artikel 11 BPI aufbereitet werden.
 Die Einschränkungen richten sich nach Artikel 9 des Bundesgesetzes vom 19. Juni
-199249 über den Datenschutz (DSG).
+199260 über den Datenschutz (DSG).
 2 Ein Recht auf Einsicht vor Ort in die Daten der Auswertungsplattformen wird aus
 
 Gründen der Informationssicherheit nicht gewährt.
+
+58
+59
+60
+
+20
+
+SR 312.0
+SR 312.0
+SR 235.1
+
+JANUS-Verordnung
+
 Art. 29m
+
+360.2
 
 Archivierung der Daten
 
 Die auf den Auswertungsplattformen nach Artikel 10 BPI bearbeiteten Daten werden, wenn sie nicht mehr benötigt werden oder bevor sie gelöscht werden müssen,
-dem Bundesarchiv gemäss Archivierungsgesetz vom 26. Juni 199850 zur Übernahme
+dem Bundesarchiv gemäss Archivierungsgesetz vom 26. Juni 199861 zur Übernahme
 angeboten.
 Art. 29n
 
@@ -1425,34 +1447,14 @@ Datensicherheit
 
 1 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
 
-199351 zum Bundesgesetz über den Datenschutz, die Bundesinformatikverordnung
-vom 9. Dezember 201152 sowie die Weisungen des Bundesrates vom 14. August
-201353 über die IKT-Sicherheit in der Bundesverwaltung.
+199362 zum Bundesgesetz über den Datenschutz, die Bundesinformatikverordnung
+vom 9. Dezember 201163 sowie die Weisungen des Bundesrates vom 14. August
+201364 über die IKT-Sicherheit in der Bundesverwaltung.
 2 Fedpol trifft die weiteren erforderlichen Massnahmen, um den Zugriff unbefugter
 
 Personen auf die Daten zu verhindern.
 
-48
-49
-50
-51
-52
-53
-
-20
-
-SR 312.0
-SR 235.1
-SR 152.1
-SR 235.11
-SR 172.010.58
-BBl 2013 6713
-
-JANUS-Verordnung
-
-360.2
-
-5b. Abschnitt:54 Datenabgleichwerkzeug Terrorismus
+5b. Abschnitt:65 Datenabgleichwerkzeug Terrorismus
 Art. 29o
 
 Verantwortliche Behörde
@@ -1465,6 +1467,17 @@ Zweck des Datenabgleichwerkzeugs Terrorismus
 
 Das Datenabgleichwerkzeug Terrorismus dient dem Abgleich von Daten, für welche
 die folgenden beiden Voraussetzungen gelten:
+
+61
+62
+63
+64
+65
+66
+67
+68
+69
+
 a.
 
 Es sind Daten über Personen, von denen bekannt ist oder die in Verdacht
@@ -1473,9 +1486,26 @@ stehen, an strafbaren Aktivitäten im Zusammenhang mit Terrorismus beteiligt zu 
 b.
 
 Die Daten werden an fedpol weitergegeben werden auf der Grundlage von
-Artikel 351 des Strafgesetzbuchs55, des Staatsvertrag vom 25. Mai 197356
-zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in Strafsachen, dem Bundesgesetz vom 3. Oktober 197557 zum Staatsvertrag mit den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in Strafsachen sowie Artikel
-75a des Rechtshilfegesetzes vom 20. März 198158.
+Artikel 351 des Strafgesetzbuchs66, des Staatsvertrag vom 25. Mai 197367
+zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in Strafsachen, dem Bundesgesetz vom 3. Oktober 197568 zum Staatsvertrag mit den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in Strafsachen sowie Artikel
+75a des Rechtshilfegesetzes vom 20. März 198169.
+
+SR 152.1
+SR 235.11
+SR 172.010.58
+BBl 2013 6713
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
+(AS 2015 269).
+SR 311.0
+SR 0.351.933.6
+SR 351.93
+SR 351.1
+
+21
+
+360.2
+
+Polizeikoordination und Dienstleistungen
 
 Art. 29q
 
@@ -1489,15 +1519,8 @@ Verwendung und Zugriff im Einzelfall
 1 Das Datenabgleichwerkzeug Terrorismus wird von den zuständigen Stellen von
 
 fedpol verwendet, die für die Führung des Nationalen Zentralbüros Interpol zur
-Erfüllung der Aufgaben nach der Verordnung vom 21. Juni 201359 über das Nationale Zentralbüro Interpol Bern zuständig sind.
+Erfüllung der Aufgaben nach der Verordnung vom 21. Juni 201370 über das Nationale Zentralbüro Interpol Bern zuständig sind.
 2 Zugriff nehmen können zudem:
-
-54
-55
-56
-57
-58
-59
 
 a.
 
@@ -1508,20 +1531,6 @@ b.
 
 die mit technischen Aufgaben betrauten Stellen der Bundesverwaltung zur
 Erfüllung ihrer Aufgaben.
-
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015
-(AS 2015 269).
-SR 311.0
-SR 0.351.933.6
-SR 351.93
-SR 351.1
-SR 366.1
-
-21
-
-360.2
-
-Polizeikoordination und Dienstleistungen
 
 Art. 29s
 
@@ -1535,7 +1544,7 @@ fedpol in Erfüllung seiner Aufgaben als Nationales Zentralbüro Interpol an aus
 spontan oder auf Anfrage an folgende inländischen Behörden weitergegeben:
 a.
 
-an die Bundesanwaltschaft zur Erfüllung ihrer Aufgaben nach der StPO60;
+an die Bundesanwaltschaft zur Erfüllung ihrer Aufgaben nach der StPO71;
 
 b.
 
@@ -1557,14 +1566,27 @@ Datenaktualisierung
 
 Die auf dem Datenabgleichwerkzeug Terrorismus abgelegten Daten werden bei
 jeder Aktualisierung überschrieben.
+
+70
+71
+
+22
+
+SR 366.1
+SR 312.0
+
+JANUS-Verordnung
+
 Art. 29v
+
+360.2
 
 Auskunftsrecht
 
 1 Fedpol erteilt auf Ersuchen Auskunft über Daten, die auf dem Datenabgleichwerk-
 
 zeug Terrorismus abgeglichen werden. Die Einschränkungen richten sich nach
-Artikel 9 DSG61.
+Artikel 9 DSG72.
 2 Ein Recht auf Einsicht vor Ort auf die Daten des Datenabgleichwerkzeugs Ter-
 
 rorimus wird aus Gründen der Informationssicherheit nicht gewährt.
@@ -1574,45 +1596,35 @@ Datensicherheit
 
 1 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
 
-199362 zum Bundesgesetz über den Datenschutz, die Bundesinformatikverordnung
-vom 9. Dezember 201163 sowie die Weisungen des Bundesrates vom 14. August
-201364 über die IKT-Sicherheit in der Bundesverwaltung.
+199373 zum Bundesgesetz über den Datenschutz, die Bundesinformatikverordnung
+vom 9. Dezember 201174 sowie die Weisungen des Bundesrates vom 14. August
+201375 über die IKT-Sicherheit in der Bundesverwaltung.
 2 Fedpol trifft die weiteren erforderlichen Massnahmen, um den Zugriff unbefugter
 
 Personen auf die Daten zu verhindern.
-
-60
-61
-62
-63
-64
-
-22
-
-SR 312.0
-SR 235.1
-SR 235.11
-SR 172.010.58
-BBl 2013 671
-
-JANUS-Verordnung
-
-360.2
 
 6. Abschnitt: Schlussbestimmungen
 Art. 30
 
 Aufhebung bisherigen Rechts
 
-Die JANUS-Verordnung vom 30. November 200165 wird aufgehoben.
+Die JANUS-Verordnung vom 30. November 200176 wird aufgehoben.
 Art. 31
 
 Inkrafttreten
 
 Diese Verordnung tritt am 5. Dezember 2008 in Kraft.
 
-65
+72
+73
+74
+75
+76
 
+SR 235.1
+SR 235.11
+SR 172.010.58
+BBl 2013 671
 [AS 2002 96, 2006 941, 2007 6707]
 
 23
@@ -1621,9 +1633,9 @@ Diese Verordnung tritt am 5. Dezember 2008 in Kraft.
 
 Polizeikoordination und Dienstleistungen
 
-Anhang 166
+Anhang 177
 
-66
+77
 
 24
 
@@ -1633,13 +1645,13 @@ Dieser Anhang wird in der AS nicht veröffentlicht. Separatdrucke sind beim BBL,
 
 JANUS-Verordnung
 
-Anhang 267
+Anhang 278
 (Art. 11 Abs. 6)
 
 1. Zugriffsmatrix JANUS
 1.1 System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes (Art. 10 und 18 BPI)
 
-67
+78
 
 25
 
@@ -1890,7 +1902,8 @@ D
 –
 –
 
-Fassung gemäss Ziff. II der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015 (AS 2015 269).
+Fassung gemäss Ziff. II der V vom 17. Dez. 2014 (AS 2015 269). Bereinigt gemäss Anhang 4 Ziff. II 6 der Nachrichtendienstverordnung vom 16. Aug. 2017,
+in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 
 360.2
 
@@ -2535,6 +2548,7 @@ ER
 
 G
 G
+G
 –
 –
 G
@@ -2542,6 +2556,7 @@ P
 
 G
 –
+G
 –
 –
 –
@@ -2553,14 +2568,17 @@ G
 –
 –
 –
-
-–
-–
-–
-–
-–
 –
 
+–
+–
+–
+–
+–
+–
+–
+
+–
 –
 –
 –
@@ -2570,6 +2588,7 @@ G
 
 G
 –
+G
 –
 –
 –
@@ -2581,14 +2600,17 @@ G
 –
 –
 –
-
-–
-–
-–
-–
-–
 –
 
+–
+–
+–
+–
+–
+–
+–
+
+–
 –
 –
 A*
@@ -2602,7 +2624,9 @@ A
 A
 A
 A
+A
 
+G
 G
 G
 G
@@ -2610,6 +2634,7 @@ G
 –
 G
 
+–
 –
 –
 –
@@ -2618,16 +2643,16 @@ G
 –
 
 Legende:
-= Abfrage
 G (Get)
+= Abfrage
 A (Add)
 = Abfragen
 Erfassen
 Mutieren
-A* (Add)
 = Abfragen
 Erfassen
 Mutieren*
+A* (Add)
 = Abfragen
 Erfassen
 Mutieren
@@ -2638,8 +2663,8 @@ D* (Delete)
 Erfassen
 Mutieren*
 Löschen*
-P (Polizeiindex)
 = Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+P (Polizeiindex)
 * = nur Daten gleiche Organisationseinheit
 
 28
@@ -2662,6 +2687,7 @@ Auswertung PV
 NDB
 Auswertung / Analyse
 Ausländerdienst
+Beschaffung
 Datenerfassung / Triage
 C + MA NDB
 DatenschutzberaterIn NDB
@@ -2749,7 +2775,6 @@ Appl.- u. Prozessverantw. Kdo GWK
 Zentralstelle Zollfahndung, OZD
 Sektion Zollfahndung, Zollkreisdirektion
 WebredaktorIn GWK
-MitarbeiterIn
 
 PV
 
@@ -2946,19 +2971,7 @@ P
 P
 P
 –
-–
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
 –
 –
 –
@@ -2976,19 +2989,7 @@ P
 –
 –
 –
-–
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
 –
 –
 –
@@ -3006,6 +3007,14 @@ P
 –
 –
 –
+
+–
+–
+–
+–
+–
+–
+–
 –
 
 –
@@ -3016,6 +3025,14 @@ P
 –
 –
 –
+
+–
+–
+–
+–
+–
+–
+–
 –
 
 –
@@ -3026,9 +3043,7 @@ P
 –
 –
 –
-–
 
-A
 A
 A
 A
@@ -3046,9 +3061,7 @@ G
 G
 G
 D*
-G
 
-–
 –
 –
 –
@@ -3060,6 +3073,14 @@ G
 
 360.2
 
+Polizeikoordination und Dienstleistungen
+
+Ereignisprotokolle
+Tagesjournale
+
+Geschäftskontrolle
+Aktenverwaltung
+
 Mail
 
 Polizeiliche
@@ -3070,11 +3091,7 @@ und -techniken
 
 Blüte
 
-Geschäftskontrolle
-Aktenverwaltung
-
-Ereignisprotokolle
-Tagesjournale
+Polizeirapportierung
 
 Intranet
 
@@ -3088,10 +3105,29 @@ Auswertung JO
 
 ER
 
-Detail
-Journal
+–
 
-PR
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A
+
+G
+
+–
 
 D**
 
@@ -3176,10 +3212,10 @@ D**
 Legende:
 G (Get)
 = Abfrage
-A (Add)
 = Abfragen
 Erfassen
 Mutieren
+A (Add)
 = Abfragen
 Erfassen
 Mutieren*
@@ -3189,17 +3225,22 @@ D (Delete)
 Erfassen
 Mutieren
 Löschen
-D* (Delete)
 = Abfragen
 Erfassen
 Mutieren*
 Löschen*
-= Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+D* (Delete)
 P (Polizeiindex)
+= Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
 * = nur Daten gleiche Organisationseinheit
 ** = nur Daten für welche die jeweilige Verfahrensleitung die Verantwortung inne hat
 
 30
+
+PR
+
+Detail
+Journal
 
 AN
 
@@ -3211,6 +3252,7 @@ JO
 Auswertung PV
 (intern)
 
+MitarbeiterIn
 Bundesanwaltschaft
 Abteilung Staatsschutz und Spezialtatbestände / organisierte
 Kriminalität
@@ -3226,10 +3268,6 @@ Personalien
 und Vorgänge
 
 Stelle
-
-Polizeirapportierung
-
-Polizeikoordination und Dienstleistungen
 
 D**
 D**
@@ -3280,28 +3318,28 @@ D
 D
 
 Legende:
-= Abfrage
 G (Get)
+= Abfrage
 A (Add)
 = Abfragen
 Erfassen
 Mutieren
-A* (Add)
 = Abfragen
 Erfassen
 Mutieren*
+A* (Add)
+D (Delete)
 = Abfragen
 Erfassen
 Mutieren
 Löschen
-D (Delete)
 D* (Delete)
 = Abfragen
 Erfassen
 Mutieren*
 Löschen*
-P (Polizeiindex)
 = Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+P (Polizeiindex)
 * = nur Daten gleiche Organisationseinheit
 
 31
@@ -4230,6 +4268,7 @@ ER
 
 G
 G
+G
 –
 –
 G
@@ -4237,6 +4276,7 @@ P
 
 G
 –
+G
 –
 –
 –
@@ -4248,14 +4288,17 @@ G
 –
 –
 –
-
-–
-–
-–
-–
-–
 –
 
+–
+–
+–
+–
+–
+–
+–
+
+–
 –
 –
 –
@@ -4265,6 +4308,7 @@ G
 
 G
 –
+G
 –
 –
 –
@@ -4276,14 +4320,17 @@ G
 –
 –
 –
-
-–
-–
-–
-–
-–
 –
 
+–
+–
+–
+–
+–
+–
+–
+
+–
 –
 –
 A*
@@ -4297,7 +4344,9 @@ A
 A
 A
 A
+A
 
+G
 G
 G
 G
@@ -4305,6 +4354,7 @@ G
 –
 G
 
+–
 –
 –
 –
@@ -4315,10 +4365,10 @@ G
 Legende:
 G (Get)
 = Abfrage
-A (Add)
 = Abfragen
 Erfassen
 Mutieren
+A (Add)
 = Abfragen
 Erfassen
 Mutieren*
@@ -4328,13 +4378,13 @@ D (Delete)
 Erfassen
 Mutieren
 Löschen
-D* (Delete)
 = Abfragen
 Erfassen
 Mutieren*
 Löschen*
-= Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+D* (Delete)
 P (Polizeiindex)
+= Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
 * = nur Daten gleiche Organisationseinheit
 
 35
@@ -4357,6 +4407,7 @@ Auswertung PV
 NDB
 Auswertung / Analyse
 Ausländerdienst
+Beschaffung
 Datenerfassung / Triage
 C + MA NDB
 DatenschutzberaterIn NDB
@@ -4444,7 +4495,6 @@ Planung und Einsatz, Reg Kdo GWK
 Verbindungsbüro/CCPD, GWK
 Appl.- u. Prozessverantw. Kdo GWK
 Zentralstelle Zollfahndung, OZD
-Sektion Zollfahndung, Zollkreisdirektion
 
 PV
 
@@ -4651,17 +4701,7 @@ P
 P
 P
 P
-P
 
-–
-–
-–
-–
-–
-–
-–
-
-–
 –
 –
 –
@@ -4675,17 +4715,7 @@ P
 –
 –
 –
-–
 
-–
-–
-–
-–
-–
-–
-–
-
-–
 –
 –
 –
@@ -4699,6 +4729,12 @@ P
 –
 –
 –
+
+–
+–
+–
+–
+–
 –
 
 –
@@ -4707,9 +4743,14 @@ P
 –
 –
 –
-–
 
 –
+–
+–
+–
+–
+–
+
 –
 –
 –
@@ -4723,7 +4764,6 @@ A
 A
 A
 A
-A
 
 G
 G
@@ -4731,9 +4771,7 @@ G
 G
 G
 G
-G
 
-–
 –
 –
 –
@@ -4775,63 +4813,75 @@ Auswertung JO
 
 ER
 
+P
 –
 –
 
 –
 –
-
-–
 –
 
 –
-–
-
 –
 –
 
 –
 –
-
-–
 –
 
 –
 –
+–
 
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
 –
 –
 
 A
 A
+A
 
+G
 D*
 G
 
 –
 –
+–
 
 Legende:
-G (Get)
 = Abfrage
+G (Get)
+A (Add)
 = Abfragen
 Erfassen
 Mutieren
-A (Add)
 A* (Add)
 = Abfragen
 Erfassen
 Mutieren*
-D (Delete)
 = Abfragen
 Erfassen
 Mutieren
 Löschen
+D (Delete)
+D* (Delete)
 = Abfragen
 Erfassen
 Mutieren*
 Löschen*
-D* (Delete)
 P (Polizeiindex)
 = Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
 * = nur Daten gleiche Organisationseinheit
@@ -4853,6 +4903,7 @@ JO
 Auswertung PV
 (intern)
 
+Sektion Zollfahndung, Zollkreisdirektion
 WebredaktorIn GWK
 MitarbeiterIn
 
@@ -4907,26 +4958,26 @@ D
 Legende:
 G (Get)
 = Abfrage
+A (Add)
 = Abfragen
 Erfassen
 Mutieren
-A (Add)
-A* (Add)
 = Abfragen
 Erfassen
 Mutieren*
+A* (Add)
 D (Delete)
 = Abfragen
 Erfassen
 Mutieren
 Löschen
+D* (Delete)
 = Abfragen
 Erfassen
 Mutieren*
 Löschen*
-D* (Delete)
-P (Polizeiindex)
 = Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+P (Polizeiindex)
 * = nur Daten gleiche Organisationseinheit
 
 38
@@ -5574,6 +5625,7 @@ Informationen
 
 P
 P
+P
 –
 –
 P
@@ -5585,21 +5637,9 @@ P
 –
 –
 –
-
-–
-–
-–
-–
-–
 –
 
 –
-–
-–
-–
-–
-–
-
 –
 –
 –
@@ -5613,6 +5653,23 @@ P
 –
 –
 –
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
 
 A
 A
@@ -5620,7 +5677,9 @@ A
 A
 A
 A
+A
 
+G
 G
 G
 G
@@ -5629,16 +5688,16 @@ G
 G
 
 Legende:
-= Abfrage
 G (Get)
+= Abfrage
 A (Add)
 = Abfragen
 Erfassen
 Mutieren
-A* (Add)
 = Abfragen
 Erfassen
 Mutieren*
+A* (Add)
 = Abfragen
 Erfassen
 Mutieren
@@ -5649,8 +5708,8 @@ D* (Delete)
 Erfassen
 Mutieren*
 Löschen*
-P (Polizeiindex)
 = Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+P (Polizeiindex)
 * = nur Daten gleiche Organisationseinheit
 
 42
@@ -5673,6 +5732,7 @@ Auswertung PV
 NDB
 Auswertung / Analyse
 Ausländerdienst
+Beschaffung
 Datenerfassung / Triage
 C + MA NDB
 DatenschutzberaterIn NDB
@@ -5741,7 +5801,6 @@ Verbindungsbüro/CCPD, GWK
 Appl.- u. Prozessverantw. Kdo GWK
 Zentralstelle Zollfahndung, OZD
 Sektion Zollfahndung, Zollkreisdirektion
-WebredaktorIn GWK
 
 PV
 
@@ -5877,18 +5936,7 @@ P
 P
 P
 P
-–
 
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
 –
 –
 –
@@ -5904,6 +5952,13 @@ P
 –
 –
 –
+
+–
+–
+–
+–
+–
+–
 –
 
 –
@@ -5913,9 +5968,7 @@ P
 –
 –
 –
-–
 
-–
 –
 –
 –
@@ -5931,7 +5984,6 @@ A
 A
 A
 A
-A
 
 G
 G
@@ -5940,7 +5992,6 @@ G
 G
 G
 G
-D*
 
 360.2
 
@@ -5963,44 +6014,52 @@ Informationen
 Intranet
 
 –
-
 –
 
 –
-
 –
 
 –
+–
 
+–
+–
+
+–
+–
+
+–
 –
 
 A
+A
 
+D*
 G
 
 Legende:
-= Abfrage
 G (Get)
+= Abfrage
 A (Add)
 = Abfragen
 Erfassen
 Mutieren
-A* (Add)
 = Abfragen
 Erfassen
 Mutieren*
+A* (Add)
+D (Delete)
 = Abfragen
 Erfassen
 Mutieren
 Löschen
-D (Delete)
 D* (Delete)
 = Abfragen
 Erfassen
 Mutieren*
 Löschen*
-P (Polizeiindex)
 = Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+P (Polizeiindex)
 * = nur Daten gleiche Organisationseinheit
 
 44
@@ -6015,6 +6074,7 @@ JO
 Auswertung PV
 (intern)
 
+WebredaktorIn GWK
 MitarbeiterIn
 
 PV
@@ -6078,26 +6138,26 @@ D
 D
 
 Legende:
-= Abfrage
 G (Get)
-A (Add)
+= Abfrage
 = Abfragen
 Erfassen
 Mutieren
+A (Add)
 A* (Add)
 = Abfragen
 Erfassen
 Mutieren*
+D (Delete)
 = Abfragen
 Erfassen
 Mutieren
 Löschen
-D (Delete)
-D* (Delete)
 = Abfragen
 Erfassen
 Mutieren*
 Löschen*
+D* (Delete)
 P (Polizeiindex)
 = Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
 * = nur Daten gleiche Organisationseinheit
