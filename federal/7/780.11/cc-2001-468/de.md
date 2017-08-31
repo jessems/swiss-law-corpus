@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/468"
 title: "Verordnung vom 31. Oktober 2001 über die Überwachung des Post- und Fernmeldeverkehrs (VÜPF)"
 short: "VÜPF"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20170101-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Post- und Fernmeldeverkehrs
 780.11
 
 (VÜPF)
-vom 31. Oktober 2001 (Stand am 1. Januar 2017)
+vom 31. Oktober 2001 (Stand am 1. September 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 17 des Bundesgesetzes vom 6. Oktober 20001 betreffend die
@@ -132,15 +132,24 @@ Art. 6
 
 Mitteilung des Entscheids der Genehmigungsbehörde
 
-Die Genehmigungsbehörde teilt dem Dienst ihren Entscheid mit den allfälligen
+1 Die Genehmigungsbehörde teilt dem Dienst ihren Entscheid mit den allfälligen
+
 zusätzlichen Vorkehren zum Schutz der Persönlichkeit umgehend schriftlich mit.
+2 Der Nachrichtendienst des Bundes (NDB) teilt dem Dienst den Genehmigungs-
+
+und den Freigabeentscheid im Rahmen von Artikel 27 Absatz 3 des Nachrichtendienstgesetzes vom 25. September 20155 (NDG) selber mit.6
 
 4
+5
+6
 
 2
 
 Fassung gemäss Ziff. I der V vom 22. Aug. 2007, in Kraft seit 1. Sept. 2007
 (AS 2007 4029).
+SR 121
+Eingefügt durch Anhang 4 Ziff. II 11 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 
 Überwachung des Post- und Fernmeldeverkehrs. V
 
@@ -172,7 +181,7 @@ Verarbeitungszentrum
 
 1 Der Dienst errichtet und betreibt ein Verarbeitungszentrum für die Daten aus der
 
-Überwachung des Fernmeldeverkehrs.5
+Überwachung des Fernmeldeverkehrs.7
 2 Das Verarbeitungszentrum muss rund um die Uhr einsatzfähig sein, um:
 
 a.
@@ -181,35 +190,34 @@ die durch die Anbieterinnen von Fernmeldediensten gelieferten Daten aus
 der Überwachung des Fernmeldeverkehrs entgegenzunehmen und in einem
 Informationssystem aufzuzeichnen;
 
-b.
-
-die Daten für die betroffene Strafverfolgungsbehörde bereitzustellen.
-
+b.8 die Daten für die betroffene Behörde bereitzustellen.
 3 Der Dienst macht die Daten der Überwachung der Behörde zugänglich, die als
 
 Empfängerin der Überwachungsdaten vorgesehen ist.
 4 Der Dienst kann dieser Behörde die Daten auch in einer anderen Form übermitteln.
 
-Art. 96
+Art. 99
 
 Datenschutz und Datensicherheit
 
 1 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
 
-19937 zum Bundesgesetz über den Datenschutz und die Bestimmungen zur IKTSicherheit in der Bundesinformatikverordnung vom 26. September 20038.
+199310 zum Bundesgesetz über den Datenschutz und die Bestimmungen zur IKTSicherheit in der Bundesinformatikverordnung vom 26. September 200311.
 2 Die Anbieterinnen von Post- oder Fernmeldediensten folgen den Anweisungen des
 
 Dienstes für die Datensicherheit bezüglich der Übertragung der Überwachungsdaten.
 Sie sind für die Datensicherheit bis zum Übergabepunkt der Daten an den Dienst
 verantwortlich.
-
-5
-6
 7
 8
+9
+10
+11
 
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
+Fassung gemäss Anhang 4 Ziff. II 11 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 SR 235.11
@@ -232,7 +240,7 @@ Einstellung der Überwachung.
 2 Er vernichtet die Daten aus der Geschäftskontrolle ein Jahr nach Einstellung der
 
 Überwachung.
-3 Der Artikel 962 des Obligationenrechts9 und die Gesetzgebung über die Archivie-
+3 Der Artikel 962 des Obligationenrechts12 und die Gesetzgebung über die Archivie-
 
 rung bleiben vorbehalten.
 
@@ -246,22 +254,24 @@ a.
 
 den Namen der anordnenden Behörde;
 
-b.
-
-den Namen der Strafverfolgungsbehörde, die als Empfängerin der Überwachungsdaten vorgesehen ist;
-
+b.13 den Namen der Behörde, die als Empfängerin der Überwachungsdaten vorgesehen ist;
 c.
 
 soweit diese Daten bekannt sind: die Namen, Adressen und Berufe der tatverdächtigen Personen und der allenfalls zu überwachenden weiteren Personen;
 
-d.10 im Fall von Personen, die einem Berufsgeheimnis nach Artikel 271 Absatz 1
-der Strafprozessordnung11 (StPO) unterstehen: einen Vermerk über diese
+d.14 im Fall von Personen, die einem Berufsgeheimnis nach Artikel 271 Absatz 1
+der Strafprozessordnung15 (StPO) unterstehen: einen Vermerk über diese
 Besonderheit;
-e.
-
-die Straftat, die mit der Überwachung aufgeklärt werden soll;
-
+e.16 den Grund der Überwachung, insbesondere die Straftat, die mit der Überwachung aufgeklärt werden soll;
 f.
+
+12
+13
+14
+15
+16
+
+4
 
 den Namen der Postdienst-Anbieterin und, wenn möglich, den Namen der
 mitwirkenden Poststellen;
@@ -279,29 +289,27 @@ i.
 
 den Beginn und die Dauer der Überwachung.
 
+SR 220
+Fassung gemäss Anhang 4 Ziff. II 11 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+SR 312.0
+Fassung gemäss Anhang 4 Ziff. II 11 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+
+Überwachung des Post- und Fernmeldeverkehrs. V
+
 Art. 12
+
+780.11
 
 Überwachungstypen
 
 Folgende Überwachungstypen können angeordnet werden:
 a.
 
-9
-10
-11
-
-4
-
 das Abfangen der Postsendungen (Echtzeit-Überwachung);
-
-SR 220
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-SR 312.0
-
-Überwachung des Post- und Fernmeldeverkehrs. V
-
-780.11
 
 b.
 
@@ -353,10 +361,6 @@ Pflichten der Anbieterinnen von Postdiensten
 1 Jede Anbieterin von Postdiensten muss in der Lage sein, jene Überwachungstypen
 
 nach Artikel 12 auszuführen, die durch sie angebotene Dienste betreffen.
-2 Jede Anbieterin von Postdiensten muss in der Lage sein, die Überwachungsanord-
-
-nungen auch ausserhalb der Dienstzeit entgegenzunehmen und sie so rasch wie
-möglich auszuführen. Sie meldet dem Dienst den Namen der Kontaktpersonen.
 
 5
 
@@ -364,7 +368,12 @@ möglich auszuführen. Sie meldet dem Dienst den Namen der Kontaktpersonen.
 
 Überwachung
 
-4. Abschnitt: Überwachung der Telefondienste12
+2 Jede Anbieterin von Postdiensten muss in der Lage sein, die Überwachungsanord-
+
+nungen auch ausserhalb der Dienstzeit entgegenzunehmen und sie so rasch wie
+möglich auszuführen. Sie meldet dem Dienst den Namen der Kontaktpersonen.
+
+4. Abschnitt: Überwachung der Telefondienste17
 Art. 15
 
 Überwachungsanordnung
@@ -376,20 +385,27 @@ a.
 
 den Namen der anordnenden Behörde;
 
-b.
+b.18
 
-den Namen der Strafverfolgungsbehörde, die als Empfängerin der Überwachungsdaten vorgesehen ist;
+den Namen der Behörde, die als Empfängerin der Überwachungsdaten vorgesehen ist;
 
 c.
 
 soweit diese Daten bekannt sind: die Namen, Adressen und Berufe der tatverdächtigen Personen und der allenfalls zu überwachenden weiteren Personen;
 
-d.13 im Fall von Personen, die einem Berufsgeheimnis nach Artikel 271 Absatz 1
-der Strafprozessordnung14 (StPO) unterstehen: einen Vermerk über diese
+d.19 im Fall von Personen, die einem Berufsgeheimnis nach Artikel 271 Absatz 1
+der Strafprozessordnung20 (StPO) unterstehen: einen Vermerk über diese
 Besonderheit;
-e.
+e.21 den Grund der Überwachung, insbesondere die Straftat, die mit der Überwachung aufgeklärt werden soll;
 
-die Straftat, die mit der Überwachung aufgeklärt werden soll;
+17
+18
+19
+20
+21
+22
+
+6
 
 f.
 
@@ -407,7 +423,7 @@ i.
 
 wenn nötig, die Anträge:
 1. auf die Bewilligung einer Direktschaltung,
-2.15 auf die allgemeine Genehmigung für die Überwachung von mehreren
+2.22 auf die allgemeine Genehmigung für die Überwachung von mehreren
 Anschlüssen ohne Genehmigung im Einzelfall (Art. 272 Abs. 2 und 3
 StPO), und
 3. auf die zusätzlichen Vorkehren zum Schutz der Persönlichkeit;
@@ -416,7 +432,23 @@ j.
 
 den Beginn und die Dauer der Überwachung;
 
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Anhang 4 Ziff. II 11 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+SR 312.0
+Fassung gemäss Anhang 4 Ziff. II 11 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+
+Überwachung des Post- und Fernmeldeverkehrs. V
+
 k.
+
+780.11
 
 die vom Dienst gewünschten Zusatzaufgaben gemäss Artikel 13 Absatz 2
 BÜPF.
@@ -426,33 +458,13 @@ BÜPF.
 die Durchführung gewisser Überwachungstypen es erfordert, kann das
 Departement vorsehen, dass die dem Dienst eingereichte Überwachungsanordnung
 weitere technische Angaben enthalten soll.
-
-12
-13
-14
-15
-
-6
-
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-SR 312.0
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-
-Überwachung des Post- und Fernmeldeverkehrs. V
-
-Art. 1616
-
-780.11
+Art. 1623
 
 Überwachungstypen (Echtzeit und rückwirkend)
 
 Folgende Überwachungstypen können angeordnet werden:
 
-16
+23
 
 a.
 
@@ -488,15 +500,7 @@ und eingehenden Kommunikationsvorgänge, sofern diese der Fernmeldedienstanbiete
 2. die Kommunikationsparameter des Endgerätes der Mobiltelefonie und
 die Parameter zur Teilnehmeridentifikation (wie die IMSI-Nummer und
 die IMEI-Nummer),
-3. bei Mobiltelefonie: den Zell-Identifikator (Cell ID), den Standort und
-die Hauptstrahlungsrichtung der Antenne, mit der das Endgerät der
-überwachten Person zum Zeitpunkt der Kommunikation verbunden ist,
-4. das Datum, die Zeit und die Dauer der Verbindung;
 
-e.
-
-der Antennensuchlauf: rückwirkende Eruierung aller an einem bestimmten
-Standort angefallenen mobilen Kommunikationsvorgänge während eines bestimmten Zeitraumes, sofern es zum Aufbau einer Kommunikation gekommen ist.
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 
@@ -506,7 +510,19 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 
 Überwachung
 
-Art. 16a17
+3.
+4.
+e.
+
+bei Mobiltelefonie: den Zell-Identifikator (Cell ID), den Standort und
+die Hauptstrahlungsrichtung der Antenne, mit der das Endgerät der
+überwachten Person zum Zeitpunkt der Kommunikation verbunden ist,
+das Datum, die Zeit und die Dauer der Verbindung;
+
+der Antennensuchlauf: rückwirkende Eruierung aller an einem bestimmten
+Standort angefallenen mobilen Kommunikationsvorgänge während eines bestimmten Zeitraumes, sofern es zum Aufbau einer Kommunikation gekommen ist.
+
+Art. 16a24
 
 Suche und Rettung vermisster Personen
 
@@ -524,7 +540,7 @@ Endgerätes der vermissten Person und die Lieferung aller zur Standortbestimmung
 2. Standort,
 3. Hauptstrahlungsrichtung und Frequenzband der Antenne der Mobiltelefonie.
 
-Art. 16b18
+Art. 16b25
 
 Überwachungsmassnahmen mit Auslandsbezug
 
@@ -543,21 +559,9 @@ Durchführung der Überwachung
 1 Der Dienst bestimmt im Einzelfall, wenn nötig nach Absprache mit der anordnen-
 
 den Behörde, die technischen und organisatorischen Massnahmen für die Durchführung der Überwachung.
-2 Wenn der Dienst feststellt, dass die angeordnete Überwachung den Anschluss von
 
-Trägerinnen und Trägern von Berufsgeheimnissen betrifft, ohne dass Vorkehren
-nach Artikel 271 Absatz 1 der Strafprozessordnung19 (StPO) angeordnet worden
-sind, so zeichnet der Dienst den Fernmeldeverkehr auf und benachrichtigt die Genehmigungsbehörde.20
-3 Jede Anbieterin von Fernmeldediensten meldet dem Dienst die Ausführung der
-
-angeordneten Massnahmen.
-4 Sie leitet dem Dienst auf Verlangen die Daten zu. Der Dienst regelt in seinen
-
-Richtlinien nach Anhörung der Anbieterinnen die Spezifikationen dieser Zuleitung
-17
-18
-19
-20
+24
+25
 
 8
 
@@ -565,37 +569,77 @@ Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
-SR 312.0
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
 
 Überwachung des Post- und Fernmeldeverkehrs. V
 
 780.11
 
-unter Berücksichtigung der Standards des Europäischen Institutes für Telekommunikationsnormen (ETSI).21
+2 Wenn der Dienst feststellt, dass die angeordnete Überwachung den Anschluss von
+
+Trägerinnen und Trägern von Berufsgeheimnissen betrifft, ohne dass Vorkehren
+nach Artikel 271 Absatz 1 StPO26 oder nach Artikel 70b Absatz 1 des Militärstrafprozesses vom 23. März 197927 (MStP) beziehungsweise, im Falle von Überwachungen nach Artikel 26 Absatz 1 Buchstabe a NDG28, ohne dass Vorkehren nach
+Artikel 58 Absatz 3 NDG in Verbindung mit Artikel 23 der Nachrichtendienstverordnung vom 16. August 201729 (NDV) angeordnet worden sind, so zeichnet der
+Dienst den Fernmeldeverkehr auf und benachrichtigt die Genehmigungsbehörde.30
+3 Jede Anbieterin von Fernmeldediensten meldet dem Dienst die Ausführung der
+
+angeordneten Massnahmen.
+4 Sie leitet dem Dienst auf Verlangen die Daten zu. Der Dienst regelt in seinen
+
+Richtlinien nach Anhörung der Anbieterinnen die Spezifikationen dieser Zuleitung
+unter Berücksichtigung der Standards des Europäischen Institutes für Telekommunikationsnormen (ETSI).31
 5 Bei Überwachungsmassnahmen, die nicht explizit in dieser Verordnung aufgeführt
 
 sind, stellt sie dem Dienst jene bereits vorhandenen Schnittstellen zur Verfügung,
 von denen aus der Fernmeldeverkehr der überwachten Person in Echtzeit und permanent zum Verarbeitungszentrum übertragen werden kann. Der Dienst regelt die
-Überwachungsmodalitäten im Einzelfall.22
+Überwachungsmodalitäten im Einzelfall.32
 6 Ist infolge technischer oder anderer Pannen eine Anbieterin von Fernmeldediensten
 
 vorübergehend nicht in der Lage, ihre Pflichten bei aktiven Überwachungen oder
 zum Vollzug neuer Überwachungsanordnungen wahrzunehmen, so muss sie dies
-dem Dienst unverzüglich mitteilen. Die Verkehrsdaten, die nicht dem Dienst übertragen werden konnten, sind nachzuliefern.23
+dem Dienst unverzüglich mitteilen. Die Verkehrsdaten, die nicht dem Dienst übertragen werden konnten, sind nachzuliefern.33
 7 Die Überwachung ist so durchzuführen, dass weder die überwachte Person noch
 
 andere Teilnehmerinnen und Teilnehmer davon Kenntnis erhalten. Sie ist so zu
-planen, dass eine unbefugte oder unsachgemässe Verwendung der erfassten Informationen verhindert wird.24
+planen, dass eine unbefugte oder unsachgemässe Verwendung der erfassten Informationen verhindert wird.34
+
+26
+27
+28
+29
+30
+31
+32
+33
+34
+
+SR 312.0
+SR 322.1
+SR 121
+SR 121.1
+Fassung gemäss Anhang 4 Ziff. II 11 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+
+9
+
+780.11
 Art. 18
+
+Überwachung
 
 Pflichten der Anbieterinnen von Fernmeldediensten
 
 1 Jede
 
 Anbieterin von Fernmeldediensten muss in der Lage sein, die Überwachungstypen nach diesem Abschnitt, die durch sie angebotene Dienste betreffen,
-auszuführen oder durch Dritte ausführen zu lassen.25
+auszuführen oder durch Dritte ausführen zu lassen.35
 
 2 Die Überwachung des Fernmeldeverkehrs ist von der Aufnahme des Kunden-
 
@@ -604,7 +648,7 @@ betriebes eines Fernmeldedienstes an sicherzustellen.
 
 wachungsanordnungen auch ausserhalb der Dienstzeit entgegennehmen und so rasch
 wie möglich ausführen kann. Sie meldet dem Dienst schriftlich die Kontaktangaben
-der verantwortlichen Personen.26
+der verantwortlichen Personen.36
 4 Sie muss eine durch den Dienst im Verhältnis der Zahl ihrer Teilnehmerinnen und
 
 Teilnehmer festgelegte Anzahl Anschlüsse gleichzeitig überwachen können.
@@ -612,32 +656,8 @@ Teilnehmer festgelegte Anzahl Anschlüsse gleichzeitig überwachen können.
 
 bestimmten Zeitraumes die Überwachung des gesamten über ihre eigene Infrastruktur geführten Fernmeldeverkehrs ermöglicht wird:
 a.
-21
-22
-23
-24
-25
-26
 
 wenn er über den überwachten Anschluss abgewickelt wird;
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-
-9
-
-780.11
-
-Überwachung
 
 b.
 
@@ -656,12 +676,32 @@ verarbeitet wird.
 
 Überprüfung der Überwachungsbereitschaft haben die Anbieterinnen von
 Fernmeldediensten dem Dienst die Benutzung ihrer Fernmeldedienste unentgeltlich
-zu gewähren.27
+zu gewähren.37
 
 8 Wenn nötig unterstützen die Anbieterinnen von Fernmeldediensten den Dienst, um
 
 sicherzustellen, dass die übermittelten Überwachungsdaten tatsächlich mit dem
-Fernmeldeverkehr der überwachten Personen übereinstimmen.28
+Fernmeldeverkehr der überwachten Personen übereinstimmen.38
+
+35
+36
+37
+38
+
+10
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+
+Überwachung des Post- und Fernmeldeverkehrs. V
+
+780.11
 
 5. Abschnitt:
 Auskünfte über Fernmeldeanschlüsse mit Ausnahme von Internet
@@ -699,25 +739,11 @@ der Frist beantworten, die das Departement für die betreffende Dringlichkeitsst
 festlegt.
 4 Die Anbieterinnen von Fernmeldediensten müssen die Informationen nach Ab-
 
-satz 1 laufend nachführen. Nach Ausschalten eines Anschlusses müssen die diesbe27
-28
-
-10
-
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-
-Überwachung des Post- und Fernmeldeverkehrs. V
-
-780.11
-
-züglichen Daten noch während sechs Monaten zur Auskunftserteilung zur Verfügung stehen.
+satz 1 laufend nachführen. Nach Ausschalten eines Anschlusses müssen die diesbezüglichen Daten noch während sechs Monaten zur Auskunftserteilung zur Verfügung stehen.
 5 Die Anbieterinnen von Fernmeldediensten übernehmen die Kosten der Infrastruk-
 
 tur, die sie für die Behandlung der Auskunftsgesuche brauchen; der Dienst übernimmt die Installations- und Betriebskosten für das Vermittlungssystem.
-Art. 19a29
+Art. 19a39
 
 Erfassung von Personendaten beim Verkauf
 von Prepaid-SIM-Karten
@@ -725,13 +751,24 @@ von Prepaid-SIM-Karten
 Die Anbieterinnen von Fernmeldediensten müssen sicherstellen, dass beim Verkauf
 von Prepaid-SIM-Karten die Personalien der Kundinnen und Kunden (Name, Vorname, Adresse, Geburtsdatum) anhand eines gültigen Reisepasses, einer Identitätskarte oder eines anderen für den Grenzübertritt in die Schweiz zulässigen Reisedokumentes erfasst werden. Ausserdem sind die Art des Ausweises und die
 Ausweisnummer zu erfassen.
+
+39
+
+Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3383).
+
+11
+
+780.11
 Art. 20
+
+Überwachung
 
 Benützung des Vermittlungssystems
 
-1 Jede in Artikel 14 Absatz 2 BÜPF erwähnte Behörde bezeichnet die Personen, die
+1 Jede in Artikel 14 Absätze 2 und 2bis BÜPF erwähnte Behörde bezeichnet die
 
-für die Benutzung des Vermittlungssystems vorgesehen sind.
+Personen, die für die Benutzung des Vermittlungssystems vorgesehen sind.40
 2 Der Dienst erteilt die Zugriffsbewilligungen an diese Personen, wenn eine genü-
 
 gende Benutzungsfrequenz zu erwarten ist:
@@ -763,28 +800,15 @@ Art. 22
 
 Auskunftserteilung durch den Dienst
 
-1 Die in Artikel 14 Absatz 2 BÜPF erwähnten Behörden können vom Dienst Aus-
+1 Die in Artikel 14 Absätze 2 und 2bis BÜPF erwähnten Behörden können vom
 
-kunft über die Fernmeldeanschlüsse verlangen. Sie reichen ihre Auskunftsbegehren
-per Post, per Telefax oder mit einem anderen durch das Departement zugelassenen
-sicheren Übertragungsmittel ein.
-
-29
-
-Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
-(AS 2004 3383).
-
-11
-
-780.11
-
-Überwachung
-
+Dienst Auskunft über die Fernmeldeanschlüsse verlangen. Sie reichen ihre Auskunftsbegehren per Post, per Telefax oder mit einem anderen durch das Departement
+zugelassenen sicheren Übertragungsmittel ein.41
 2 Der Dienst bewahrt die Auskunftsgesuche und die erteilten Antworten während
 
 eines Jahres auf. Er vernichtet diese Daten nach Ablauf der Aufbewahrungsfrist.
 
-6. Abschnitt: Überwachung des Internets30
+6. Abschnitt: Überwachung des Internets42
 Art. 23
 
 Überwachungsanordnung
@@ -792,43 +816,42 @@ Art. 23
 Die beim Dienst eingereichte Überwachungsanordnung muss die folgenden Angaben enthalten:
 a.
 
+40
+41
+42
+
+12
+
 den Namen der anordnenden Behörde;
 
-b.
+Fassung gemäss Anhang 4 Ziff. II 11 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+Fassung gemäss Anhang 4 Ziff. II 11 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
 
-den Namen der Strafverfolgungsbehörde, die als Empfängerin der Überwachungsdaten vorgesehen ist;
+Überwachung des Post- und Fernmeldeverkehrs. V
 
+780.11
+
+b.43 den Namen der Behörde, die als Empfängerin der Überwachungsdaten vorgesehen ist;
 c.
 
 soweit diese Daten bekannt sind: die Namen, Adressen und Berufe der tatverdächtigen Personen und der allenfalls zu überwachenden weiteren Personen;
 
-d.31 im Fall von Personen, die einem Berufsgeheimnis nach Artikel 271 Absatz 1
-der Strafprozessordnung32 (StPO) unterstehen: einen Vermerk über diese
+d.44 im Fall von Personen, die einem Berufsgeheimnis nach Artikel 271 Absatz 1
+der Strafprozessordnung45 (StPO) unterstehen: einen Vermerk über diese
 Besonderheit;
-e
-
-die Straftat, die mit der Überwachung aufgeklärt werden soll;
-
-f.33
-
-den Namen der Internetzugangsanbieterin, wenn sie bekannt ist;
-
-g.34 die angeordneten Überwachungstypen, einschliesslich:
+e.46 den Grund der Überwachung, insbesondere die Straftat, die mit der Überwachung aufgeklärt werden soll;
+f.47 den Namen der Internetzugangsanbieterin, wenn sie bekannt ist;
+g.48 die angeordneten Überwachungstypen, einschliesslich:
 1. der bekannten Adressierungselemente (z.B. E-Mail-, elektronische
 Postfach-, Rechner- und IP-Adresse, Benutzername, MAC-Adresse,
 E.164-Nummer, IMSI-Nummer, IMEI-Nummer ),
 2. der bekannten Anmeldungsdaten (Log-in),
 3. der Bewilligung einer Direktschaltung,
 4. der Anträge auf zusätzliche Vorkehren zum Schutz nicht beteiligter Benützerinnen und Benützer;
-
-30
-31
-32
-33
-34
-
-12
-
 h.
 
 den Beginn und das Ende der Überwachung;
@@ -838,25 +861,19 @@ i.
 die vom Dienst gewünschten Zusatzaufgaben gemäss Artikel 13 Absatz 2
 BÜPF.
 
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-SR 312.0
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-
-Überwachung des Post- und Fernmeldeverkehrs. V
-
-Art. 2435
-
-780.11
+Art. 2449
 
 Überwachbare Internetzugänge und Anwendungen
 
 1 Folgende Internetzugänge können überwacht werden:
+
+43
+44
+45
+46
+47
+48
+49
 
 a.
 
@@ -874,6 +891,26 @@ LTE);
 d.
 
 kabelloser Zugang (z.B. Wi-Fi, Wimax, WLL);
+
+Fassung gemäss Anhang 4 Ziff. II 11 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+SR 312.0
+Fassung gemäss Anhang 4 Ziff. II 11 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+
+13
+
+780.11
+
+Überwachung
 
 e.
 
@@ -895,14 +932,15 @@ b.
 auf digitalen Medien basierende Fernmeldedienste (z.B. VoIP, Audio- und
 Videoübertragungen).
 
-Art. 24a36
+Art. 24a50
 
 Überwachungstypen (Echtzeit)
 
 Als Echtzeitüberwachung können folgende Überwachungstypen angeordnet werden:
 
-35
-36
+50
+
+14
 
 a.
 
@@ -922,21 +960,7 @@ Teilnehmeridentifikation (z.B. MAC-Adresse, IMEI-Nummer, IMSINummer),
 6. bei Zugang über ein Mobilfunknetz: die Bestimmung und die periodische Übertragung des Zell-Identifikators (Cell ID), des Standortes und
 der Hauptstrahlungsrichtung der Antenne, mit der das Endgerät der
 überwachten Person momentan verbunden ist,
-
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-
-13
-
-780.11
-
-Überwachung
-
-7.
-
-die technischen Änderungen, die während der Verbindung stattfinden,
+7. die technischen Änderungen, die während der Verbindung stattfinden,
 und, falls bekannt, ihre Ursachen;
 
 c.
@@ -950,22 +974,28 @@ die Bereitstellung und die simultane oder periodische Übermittlung folgender An
 2. die verfügbaren Adressierungselemente, insbesondere diejenigen des
 Ursprungs und des Ziels der Kommunikation,
 3. die verwendeten Anmeldungsdaten (Log-in),
-4. bei der Überwachung von E-Mail-Verkehr: die Umschlaginformationen
+
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+
+Überwachung des Post- und Fernmeldeverkehrs. V
+
+4.
+5.
+6.
+
+Art. 24b51
+
+780.11
+
+bei der Überwachung von E-Mail-Verkehr: die Umschlaginformationen
 gemäss dem benutzten Protokoll,
-5. die anderen verfügbaren Kommunikationsparameter,
-6. die technischen Änderungen während der Kommunikation und ihre Ursachen, falls bekannt.
-
-Art. 24b37
-
+die anderen verfügbaren Kommunikationsparameter,
+die technischen Änderungen während der Kommunikation und ihre Ursachen, falls bekannt.
 Überwachungstypen (rückwirkend)
 
 Als rückwirkende Überwachung können folgende Überwachungstypen angeordnet
 werden:
-
-37
-
-14
-
 a.
 
 die Übermittlung der folgenden Angaben über den überwachten Zugang:
@@ -989,28 +1019,33 @@ Meldungen durch einen asynchronen elektronischen Postdienst:
 1. das Datum und die Uhrzeit des Versands oder des Empfangs von Mitteilungen bei der Internetzugangsanbieterin,
 2. bei der Überwachung von E-Mail-Verkehr: die Umschlaginformationen
 gemäss benutztem Protokoll,
-
-Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-
-Überwachung des Post- und Fernmeldeverkehrs. V
-
-3.
-4.
-Art. 24c38
-
-780.11
-
-die IP-Adressen der sendenden und empfangenden Fernmeldeanlagen
+3. die IP-Adressen der sendenden und empfangenden Fernmeldeanlagen
 der asynchronen elektronischen Postdienste,
-die anderen verfügbaren Adressierungselemente.
+4. die anderen verfügbaren Adressierungselemente.
+
+Art. 24c52
+
 Überwachungsmassnahmen mit Auslandsbezug
 
 Ziel der Überwachungsmassnahmen nach Artikel 24a Buchstaben a und b und 24b
 Buchstabe a können auch Anschlüsse nach Artikel 24 Absatz 1 Buchstaben c und d
 sein, die ein ausländisches Adressierungselement haben, welches sich im Netzwerk
 einer schweizerischen Fernmeldedienstanbieterin befindet.
-Art. 2539
+51
+52
+
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+
+15
+
+780.11
+
+Überwachung
+
+Art. 2553
 
 Durchführung der Überwachung
 
@@ -1029,8 +1064,9 @@ die zulässigen Datenformate, wenn nötig nach Anhörung der Internetzugangsanbi
 2 Wenn der Dienst feststellt, dass die angeordnete Überwachung Trägerinnen und
 
 Träger von Berufsgeheimnissen betrifft, ohne dass Vorkehren nach Artikel 271
-Absatz 1 der Strafprozessordnung40 (StPO) angeordnet worden sind, zeichnet der
-Dienst die Daten auf und benachrichtigt die Genehmigungsbehörde.
+Absatz 1 StPO54 oder nach Artikel 70b Absatz 1 MStP55 beziehungsweise, im Falle
+von Überwachungen nach Artikel 26 Absatz 1 Buchstabe a NDG56, ohne dass Vorkehren nach Artikel 58 Absatz 3 NDG in Verbindung mit Artikel 23 NDV57 angeordnet worden sind, so zeichnet der Dienst die Daten auf und benachrichtigt die
+Genehmigungsbehörde.58
 3 Die Internetzugangsanbieterinnen melden dem Dienst die Ausführung der ange-
 
 ordneten Massnahmen.
@@ -1049,27 +1085,34 @@ bergehend nicht in der Lage, ihre Pflichten bei Echtzeit-Überwachungen oder zum
 Vollzug neuer Überwachungsanordnungen wahrzunehmen, muss sie es dem Dienst
 unverzüglich mitteilen. Die Verkehrsdaten, die nicht dem Dienst übertragen werden
 konnten, sind nachzuliefern.
-38
-39
-40
-
-Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-SR 312.0
-
-15
-
-780.11
-
-Überwachung
-
 7 Die Überwachung ist so durchzuführen, dass weder die überwachte Person noch
 
 andere Teilnehmerinnen und Teilnehmer davon Kenntnis erhalten. Sie ist so zu
 planen, dass eine unbefugte oder unsachgemässe Verwendung der erfassten Informationen verhindert wird.
-Art. 2641
+
+53
+54
+55
+56
+57
+58
+
+16
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+SR 312.0
+SR 322.1
+SR 121
+SR 121.1
+Fassung gemäss Anhang 4 Ziff. II 11 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+
+Überwachung des Post- und Fernmeldeverkehrs. V
+
+Art. 2659
+
+780.11
 
 Pflichten der Internetzugangsanbieterinnen
 
@@ -1108,9 +1151,8 @@ Auskünfte über Internet-Teilnehmerinnen und -Teilnehmer
 zuständige Internetzugangsanbieterin übermittelt dem Dienst auf Anfrage
 folgende Angaben:
 
-41
-
-16
+59
+60
 
 a.
 
@@ -1124,20 +1166,23 @@ b.
 bei EDV-Systemen: sofern verfügbar, zusätzlich die Domainnamen und weitere Adressierungselemente unter denen diese der Internetzugangsanbieterin
 bekannt sind;
 
+c.
+
+bei elektronischen Postdiensten, sofern sie von den Internetzugangsanbieterin zur Nutzung durch Kunden eingerichtet sind: soweit bekannt, den Namen, die Adresse und den Beruf der Teilnehmerin oder des Teilnehmers.60
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 
-Überwachung des Post- und Fernmeldeverkehrs. V
-
-c.
+17
 
 780.11
 
-bei elektronischen Postdiensten, sofern sie von den Internetzugangsanbieterin zur Nutzung durch Kunden eingerichtet sind: soweit bekannt, den Namen, die Adresse und den Beruf der Teilnehmerin oder des Teilnehmers.42
+Überwachung
 
 2 Der Dienst sucht über die öffentlich zugänglichen Datenbanken die zuständige
 
-Internetzugangsanbieterin für Auskunftsgesuche und Überwachungen der InternetZugänge.43
+Internetzugangsanbieterin für Auskunftsgesuche und Überwachungen der InternetZugänge.61
 3 Er
 
 bewahrt die Auskunftsgesuche und die erteilten Antworten während eines
@@ -1171,36 +1216,37 @@ Art. 30
 
 Gebühren und Entschädigungen
 
-1 und 2 …44
+1 und 2 …62
 3 Die anordnende Behörde kann vom Dienst verlangen, dass er ihr die zu erwarten-
 
 den Kosten für eine bestimmte Überwachung mitteilt.
-
-42
-43
-44
-
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5955).
-Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs, mit Wirkung seit
-1. Mai 2004 (AS 2004 2021).
-
-17
-
-780.11
-
-Überwachung
-
-Art. 3145
+Art. 3163
 
 Rechnungsstellung
 
 Die Rechnungsstellung für Dienstleistungen des Dienstes sowie der Post- und Fernmeldedienstanbieterinnen richtet sich nach Artikel 5 der Verordnung vom 7. April
-200446 über die Gebühren und Entschädigungen für die Überwachung des Post- und
+
+61
+62
+
+63
+
+18
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs, mit Wirkung seit
+1. Mai 2004 (AS 2004 2021).
+Fassung gemäss Ziff. II der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4337).
+
+Überwachung des Post- und Fernmeldeverkehrs. V
+
+780.11
+
+200464 über die Gebühren und Entschädigungen für die Überwachung des Post- und
 Fernmeldeverkehrs.
-Art. 3247
+Art. 3265
 
 Rechtsschutz
 
@@ -1223,26 +1269,24 @@ b.
 
 die Fristen für die Beantwortung der Auskunftsgesuche nach Artikel 19 Absatz 3 in Funktion der verschiedenen Dringlichkeitsstufen;
 
-c.
-
-die Anforderungen an die Auskunftsgesuche nach den Artikeln 22 und 27;
-
+c.66 die durch die Behörden nach Artikel 14 Absätze 2 und 2bis BÜPF zu verwendenden Formulare, um vom Dienst die Auskünfte nach den Artikeln 22
+und 27 einzuholen;
 d.
 
 wenn nötig, die technischen ergänzenden Angaben, die in Artikel 15 Absatz 2 erwähnt sind;
 
-e.48 …
-1bis Der Dienst regelt durch Richtlinien die technischen und administrativen Einzelheiten der einzelnen Überwachungstypen.49
+e.67 …
+1bis Der Dienst regelt durch Richtlinien die technischen und administrativen Einzel-
+
+heiten der einzelnen Überwachungstypen.68
 2 Er legt Form und Inhalt folgender Formulare fest:
 
-45
-46
-47
+64
+65
 
-48
-49
-
-18
+66
+67
+68
 
 a.
 
@@ -1254,21 +1298,22 @@ b.
 die durch den Dienst zu verwendenden Formulare, um die Anbieterinnen
 von Post- oder Fernmeldediensten mit der Durchführung der Überwachungsanordnung zu beauftragen;
 
-Fassung gemäss Ziff. II der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4337).
 SR 780.115.1
 Fassung gemäss Ziff. II 77 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705).
+Fassung gemäss Anhang 4 Ziff. II 11 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 Aufgehoben durch Ziff. I der V vom 12. März 2004, mit Wirkung seit 1. April 2004
 (AS 2004 1431).
 Eingefügt durch Ziff. I der V vom 12. März 2004, in Kraft seit 1. April 2004
 (AS 2004 1431).
 
-Überwachung des Post- und Fernmeldeverkehrs. V
-
-c.
+19
 
 780.11
+c.
+
+Überwachung
 
 die durch die Behörden nach Artikel 14 Absatz 2 BÜPF zu verwendenden
 Formulare, um vom Dienst die Auskünfte nach den Artikeln 22 und 27 einzuholen.
@@ -1280,13 +1325,13 @@ Art. 34
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Dezember 199750 über den Dienst für die Überwachung des
+Die Verordnung vom 1. Dezember 199769 über den Dienst für die Überwachung des
 Post- und Fernmeldeverkehrs wird aufgehoben.
 Art. 35
 
 Änderung bisherigen Rechts
 
-…51
+…70
 Art. 36
 
 Übergangsbestimmungen
@@ -1314,30 +1359,30 @@ von Anbieterinnen, die diese Daten schon zwischen dem 1. April 2003 und dem
 Mehrkosten werden nicht auf die anordnenden Behörden überwälzt. Es kann mit
 einer Anbieterin einen späteren Beginn der Datenübertragung vereinbaren. Dieser
 richtet sich nach den technischen Möglichkeiten der Anbieterin und kann spätestens
-auf den Zeitpunkt der Aufhebung der regionalen Dienststellen festgelegt werden.52
+auf den Zeitpunkt der Aufhebung der regionalen Dienststellen festgelegt werden.71
 
-50
-51
-52
+69
+70
+71
+
+20
 
 [AS 1997 3022]
 Die Änderung kann unter AS 2001 3111 konsultiert werden.
 Fassung gemäss Ziff. I der V vom 12. März 2004, in Kraft seit 1. April 2004
 (AS 2004 1431).
 
-19
+Überwachung des Post- und Fernmeldeverkehrs. V
 
 780.11
-
-Überwachung
 
 5 Die Internet-Anbieterinnen übertragen vom 1. April 2003 an die Daten aus jeder
 
 Überwachung dem Dienst. Vorher müssen sie die Auskünfte nach Artikel 14 BÜPF
 erteilen und vorhandene Verkehrsdaten des E-Mail-Verkehrs übermitteln.
-6 …53
+6 …72
 
-Art. 36a54
+Art. 36a73
 
 Übergangsbestimmung zur Änderung vom 23. Juni 2004
 
@@ -1345,7 +1390,7 @@ Anbieterinnen von Fernmeldediensten müssen von ihren Kundinnen und Kunden,
 deren Prepaid-SIM-Karte nach dem 1. November 2002 in Betrieb genommen worden ist, bis zum 31. Oktober 2004 die Daten nach Artikel 19a erfassen. Nach Ablauf
 dieser Frist sind die Nummern der nicht registrierten Kundinnen und Kunden ausser
 Betrieb zu nehmen.
-Art. 36b55
+Art. 36b74
 
 Übergangsbestimmung zur Änderung vom 23. November 2011
 
@@ -1359,12 +1404,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-53
+72
 
-54
-55
-
-20
+73
+74
 
 Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs, mit Wirkung seit
 1. Mai 2004 (AS 2004 2021).
@@ -1373,10 +1416,13 @@ Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
 Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 
-Überwachung des Post- und Fernmeldeverkehrs. V
+21
 
 780.11
-Anhang56
+
+Überwachung
+
+Anhang75
 (Art. 2)
 
 Begriffe und Abkürzungen
@@ -1417,7 +1463,7 @@ Kommunikation und die Rechnungsstellung zu belegen;
 8.
 
 Adressierungselemente: Kommunikationsparameter sowie Nummerierungselemente, wie Kennzahlen, Rufnummern und Kurznummern (Art. 3 Bst. f
-des Fernmeldegesetzes vom 30. April 199757; FMG);
+des Fernmeldegesetzes vom 30. April 199776; FMG);
 
 9.
 
@@ -1426,19 +1472,19 @@ Computerprozessen, Maschinen, Geräten oder Fernmeldeanlagen, die an einem fernm
 Bst. g FMG);
 
 10. E.164-Nummer: Adressierungselement des Nummerierungsplans E.164 (vgl.
-das 2. Kapitel der Verordnung vom 6. Oktober 199758 über die Adressierungselemente im Fernmeldebereich);
-56
-57
+das 2. Kapitel der Verordnung vom 6. Oktober 199777 über die Adressierungselemente im Fernmeldebereich);
+75
+76
+
+22
 
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 SR 784.10
 
-21
+Überwachung des Post- und Fernmeldeverkehrs. V
 
 780.11
-
-Überwachung
 
 11. IMEI-Nummer (IMEI: International Mobile Equipment Identity): internationale Nummer zur Identifizierung von Mobiltelefonie-Geräten;
 12. IMSI-Nummer (IMSI: International Mobile Subscribers Identity): internationale Nummer, die zur Identifikation der Teilnehmerin oder des Teilnehmers
@@ -1465,15 +1511,15 @@ Mobilfunk-Generation;
 Mobilfunk-Generation;
 27. LTE (Long Term Evolution): Standard der vierten Mobilfunk-Generation;
 
-58
-
-22
+77
 
 SR 784.104
 
-Überwachung des Post- und Fernmeldeverkehrs. V
+23
 
 780.11
+
+Überwachung
 
 28. OSI-Referenzmodell (Open Systems Interconnection): Modell nach ISONorm 7498, welches zur Beschreibung offener Kommunikationsarchitekturen in Computernetzen dient;
 29. OSI-Schicht 2: (engl. Data Link Layer) nach dem OSI-Referenzmodell;
@@ -1497,10 +1543,4 @@ der Organisation verfasst werden, sicherstellt;
 der Vereinten Nationen, die sich dem Wachstum und der nachhaltigen Entwicklung von Telekommunikations- und Informationstechnologie widmet;
 42. ITU-T: Bereich der ITU, der Empfehlungen im Bereich der Telekommunikationsstandardisierung herausgibt.
 
-23
-
-780.11
-
 24
-
-Überwachung
