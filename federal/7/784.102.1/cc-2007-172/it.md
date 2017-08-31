@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/172"
 title: "Ordinanza del 9 marzo 2007 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OGC)"
 short: "OGC"
 lang: "it"
-version: "2016-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20160613/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20160613-it-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20170901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di radiocomunicazione
 784.102.1
 
 (OGC)
-del 9 marzo 2007 (Stato 13 giugno 2016)
+del 9 marzo 2007 (Stato 1° settembre 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 13a capoverso 3, 22 capoverso 3, 24 capoversi 1bis e 2,
@@ -947,8 +947,8 @@ Ottenibile presso l’edizione Binnenschiffahrts-Verlag G.m.b.H., Dammstrasse 15
 D-47119 Duisburg 13 (Ruhrort).
 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 4171).
-Ottenibile presso l’Ufficio federale dell’aviazione civile, Maulbeerstrasse 9, 3003 Berna.
-Ottenibile presso l’Ufficio federale dell’aviazione civile, Maulbeerstrasse 9, 3003 Berna.
+Ottenibile presso l’Ufficio federale dell’aviazione civile, 3003 Berna.
+Ottenibile presso l’Ufficio federale dell’aviazione civile, 3003 Berna.
 RS 0.747.363.33
 RS 0.784.403.1
 
@@ -1127,13 +1127,14 @@ l’esercizio dell’impianto non lede eccessivamente altri interessi pubblici o
 di terzi.
 2 Gli impianti di telecomunicazione fissi che provocano interferenze possono essere
 
-esercitati solo nei penitenziari e nelle carceri. Non devono interferire con il traffico
-delle telecomunicazioni all’esterno di tali installazioni.
-3 Gli
-
-impianti di telecomunicazione mobili che provocano interferenze possono
-essere esercitati solo se, grazie ad essi, è possibile evitare un pericolo grave e incombente per l’integrità fisica o la vita.
-
+esercitati solo nei penitenziari e nelle carceri nonché nei locali utilizzati dal Servizio
+delle attività informative della Confederazione (SIC). Non devono interferire con il
+traffico delle telecomunicazioni all’esterno di tali ubicazioni.50
+3 Gli impianti di telecomunicazione mobili che provocano interferenze possono essere esercitati soltanto dalle autorità di polizia, dalle autorità preposte all’esecuzione
+delle pene e dal SIC e unicamente se, grazie ad essi, è possibile evitare un pericolo
+grave e incombente per l’integrità fisica o la vita. Previa informazione dell’UFCOM,
+essi possono inoltre essere esercitati, per una durata limitata e a bassa potenza, per
+neutralizzare sistemi di localizzazione e di sorveglianza.51
 4 L’esercizio di sistemi di localizzazione e di sorveglianza non conformi alle prescri-
 
 zioni è autorizzato solo se sul mercato non sono disponibili impianti conformi alle
@@ -1155,7 +1156,21 @@ anche per gli impianti che hanno subito modifiche dei parametri radio.
 2 L’autorizzazione d’esercizio definitiva è rilasciata solo se è dimostrato il rispetto
 
 delle condizioni di cui all’articolo 51 capoverso 1.
+
+50
+51
+
+Nuovo testo giusta il n. II 13 dell’all. 4 all’O del 16 ago. 2015 sulle attività informative, in
+vigore dal 1° set. 2017 (RU 2017 4151).
+Nuovo testo giusta il n. II 13 dell’all. 4 all’O del 16 ago. 2015 sulle attività informative, in
+vigore dal 1° set. 2017 (RU 2017 4151).
+
+17
+
+784.102.1
 Art. 53
+
+Telecomunicazioni
 
 Esercizio di prova di impianti fissi che provocano interferenze
 
@@ -1164,13 +1179,7 @@ Esercizio di prova di impianti fissi che provocano interferenze
 
 zioni in merito alla modalità di esecuzione, al decorso, ai risultati e all’inizio e al
 termine delle prove.
-
-17
-
-784.102.1
 Art 54
-
-Telecomunicazioni
 
 Eliminazione delle interferenze su impianti di telecomunicazione
 fissi che provocano interferenze e sistemi di localizzazione e di
@@ -1223,6 +1232,12 @@ Riconoscimento dei certificati di capacità esteri
 
 L’UFCOM può riconoscere i certificati di capacità esteri.
 
+18
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O
+
+784.102.1
+
 Capitolo 7: Disposizioni finali
 Art. 58
 
@@ -1237,14 +1252,7 @@ disposizioni d’esecuzione tecniche ed amministrative.
 
 amministrative che rientrano nel campo d’applicazione della presente ordinanza.
 Collabora con le autorità delle telecomunicazioni estere.
-
-18
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O
-
 Art. 59
-
-784.102.1
 
 Collaborazione con altri organi
 
@@ -1258,7 +1266,7 @@ Art. 60
 
 Diritto previgente: abrogazione
 
-È abrogata l’ordinanza del 6 ottobre 199750 sulla gestione delle frequenze e sulle
+È abrogata l’ordinanza del 6 ottobre 199752 sulla gestione delle frequenze e sulle
 concessioni di radiocomunicazione.
 Art. 61
 
@@ -1286,7 +1294,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2007.
 
-50
+52
 
 [RU 1997 2868, 1999 376, 2000 1088, 2001 2725, 2002 2121, 2003 4773, 2005 685]
 

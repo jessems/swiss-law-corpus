@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/172"
 title: "Verordnung vom 9. März 2007 über Frequenzmanagement und Funkkonzessionen (FKV)"
 short: "FKV"
 lang: "de"
-version: "2016-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20160613/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20160613-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Frequenzmanagement und Funkkonzessionen
 (FKV)
-vom 9. März 2007 (Stand am 13. Juni 2016)
+vom 9. März 2007 (Stand am 1. September 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 13a Absatz 3, 22 Absatz 3, 24 Absätze 1bis und 2,
@@ -86,6 +86,7 @@ Frequenzzuweisungsplan
 
 Frequenzbereiche zur Nutzung zu einem oder mehreren Zwecken (Services) oder
 durch ein oder mehrere Systeme unter genau festgelegten Bedingungen.
+
 2 Das Bundesamt für Kommunikation (BAKOM) erstellt den nationalen Frequenz-
 
 zuweisungsplan und unterbreitet diesen dem Bundesrat zur Genehmigung.
@@ -116,6 +117,7 @@ Frequenzzuteilung
 
 zur Nutzung mit einer Funkanlage unter bestimmten Bedingungen.
 2 Das BAKOM teilt den Nutzerinnen und Nutzern die einzelnen Frequenzen auf der
+
 Basis des Frequenzzuweisungsplans und der Frequenzverteilungspläne zu; ausgenommen sind die Frequenzen in den zur militärischen Nutzung bestimmten Bändern.7
 3 In
 
@@ -956,8 +958,8 @@ auf Binnenseen bezogen werden.
 Bei der Binnenschiffahrts-Verlag GmbH, Dammstrasse 15–17, D-47119 Duisburg erhältlich.
 Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4171).
-Beim Bundesamt für Zivilluftfahrt, Maulbeerstrasse 9, 3003 Bern erhältlich.
-Beim Bundesamt für Zivilluftfahrt, Maulbeerstrasse 9, 3003 Bern erhältlich.
+Beim Bundesamt für Zivilluftfahrt, 3003 Bern erhältlich.
+Beim Bundesamt für Zivilluftfahrt, 3003 Bern erhältlich.
 SR 0.747.363.33
 SR 0.784.403.1
 SR 0.784.403.1
@@ -1084,29 +1086,34 @@ durch den Betrieb keine anderen öffentlichen Interessen oder Interessen Dritter
 
 2 Fest installierte störende Fernmeldeanlagen dürfen nur in Vollzugsanstalten und
 
-Gefängnissen betrieben werden. Sie dürfen ausserhalb dieser Institutionen keine
-Störungen des Fernmeldeverkehrs verursachen.
-3 Mobile störende Fernmeldeanlagen dürfen nur betrieben werden, wenn dadurch
+Gefängnissen sowie in vom Nachrichtendienst des Bundes (NDB) genutzten Räumlichkeiten betrieben werden. Sie dürfen ausserhalb dieser Orte keine Störungen des
+Fernmeldeverkehrs verursachen.50
+3 Mobile störende Fernmeldeanlagen dürfen nur von den Polizei- und Strafvollzugs-
 
-eine unmittelbare und schwere Gefahr für Leib oder Leben abgewendet werden
-kann.
-4 Der
-
-Betrieb von nicht den Vorschriften entsprechenden Ortungs- und Überwachungssystemen wird nur bewilligt, wenn auf dem Markt keine den Vorschriften
-entsprechenden Anlagen erhältlich sind, die den gleichen Zweck erfüllen.
-
+behörden und dem NDB betrieben werden und nur, wenn dadurch eine unmittelbare
+und schwere Gefahr für Leib oder Leben abgewendet werden kann. Nach vorgängiger Benachrichtigung des BAKOM dürfen sie zudem zeitlich befristet mit geringer
 48
 49
+50
 
 16
 
 SR 784.101.2
 Fassung gemäss Art. 43 Abs. 2 der V vom 25. Nov. 2015 über Fernmeldeanlagen, in
 Kraft seit 13. Juni 2016 (AS 2016 179).
+Fassung gemäss Anhang 4 Ziff. II 13 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 
 Frequenzmanagement und Funkkonzessionen. V
 
 784.102.1
+
+Leistung zur Neutralisierung von Ortungs- und Überwachungssystemen betrieben
+werden.51
+4 Der
+
+Betrieb von nicht den Vorschriften entsprechenden Ortungs- und Überwachungssystemen wird nur bewilligt, wenn auf dem Markt keine den Vorschriften
+entsprechenden Anlagen erhältlich sind, die den gleichen Zweck erfüllen.
 
 2. Abschnitt: Fest installierte störende Anlagen
 Art. 52
@@ -1149,6 +1156,17 @@ Art. 55
 Das Gesuch für Änderungen mit funktechnischen Auswirkungen muss die Angaben
 nach Artikel 50 Absatz 1 enthalten. Das BAKOM erteilt je nach Ausmass der Änderung eine befristete oder definitive Bewilligung.
 
+51
+
+Fassung gemäss Anhang 4 Ziff. II 13 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+
+17
+
+784.102.1
+
+Fernmeldeverkehr
+
 6. Kapitel: Prüfungen für Funkerinnen und Funker
 Art. 56
 
@@ -1168,11 +1186,6 @@ Allgemeines Betriebszeugnis für die Sportschifffahrt (Long Range Certificate);
 c.
 
 UKW-Sprechfunkausweis für den Binnenschifffahrtsfunk;
-17
-
-784.102.1
-
-Fernmeldeverkehr
 
 d.
 
@@ -1217,8 +1230,19 @@ Art. 60
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 6. Oktober 199750 über Frequenzmanagement und Funkkonzessionen wird aufgehoben.
+Die Verordnung vom 6. Oktober 199752 über Frequenzmanagement und Funkkonzessionen wird aufgehoben.
+
+52
+
+18
+
+[AS 1997 2868, 1999 376, 2000 1088, 2001 2725, 2002 2121, 2003 4773, 2005 685]
+
+Frequenzmanagement und Funkkonzessionen. V
+
 Art. 61
+
+784.102.1
 
 Konzessionen nach bisherigem Recht
 
@@ -1229,18 +1253,7 @@ ohne Erbringen von Fernmeldediensten, welche nach bisherigem Recht erteilt worde
 
 107 Absätze 1, 3 und 4 RTVG verbunden sind, bleiben gleich lang bestehen wie
 diese Konzessionen.
-
-50
-
-18
-
-[AS 1997 2868, 1999 376, 2000 1088, 2001 2725, 2002 2121, 2003 4773, 2005 685]
-
-Frequenzmanagement und Funkkonzessionen. V
-
 Art. 62
-
-784.102.1
 
 Nationaler Frequenzzuweisungsplan
 
