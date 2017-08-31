@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/51/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/1/versions/713/show_as_json"
+version: "2017-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/1/versions/1953/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7274"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Berufsbildung
 
 (EG BBG)
 
-Vom 06.05.2007 (Stand 01.01.2011)
+Vom 06.05.2007 (Stand 01.09.2017)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -28,6 +28,10 @@ Vom 06.05.2007 (Stand 01.01.2011)
 <sup>1</sup> Im Kanton werden die gewerblich-industrielle Berufsfachschule, die Pflegeschule und die kaufmännische Berufsfachschule geführt.
 
 <sup>2</sup> Der Betrieb dieser Schulen kann an eine selbstständige Trägerschaft übertragen werden.
+
+<sup>3</sup> In Ergänzung der Schulen gemäss Absatz 1 kann mit weiteren Anbietern das Führen zusätzlicher Bildungsgänge vereinbart werden. \*
+
+<sup>4</sup> Die Übertragung des Schulbetriebs an eine selbstständige Trägerschaft nach Absatz 2 und das Führen von zusätzlichen Bildungsgängen nach Absatz 3 erfolgt durch Leistungsauftrag. \*
 
 ###### Art. 3 Brückenangebot
 
@@ -51,19 +55,43 @@ Vom 06.05.2007 (Stand 01.01.2011)
 
 <sup>2</sup> Er bezeichnet namentlich die kantonale Behörde im Sinne des Bundesgesetzes.
 
-###### Art. 7 Finanzierung
+###### Art. 7 Kosten der beruflichen Grundbildung \*
 
-<sup>1</sup> Der Kanton trägt die Kosten des schulischen Teils der beruflichen Grundbildung, der Abschlussprüfungen und des höheren Berufsbildungsangebotes der Pflegeschule.
+<sup>1</sup> Der Kanton trägt die Kosten der unentgeltlichen beruflichen Grundbildung. \*
 
-<sup>2</sup> Er beteiligt sich an den weiteren Kosten für die obligatorische Grundbildung, insbesondere für überbetriebliche Kurse und die Ausbildung von Berufsbildnerinnen und -bildnern.
+<sup>2</sup> Soweit das Bundesrecht keine Unentgeltlichkeit vorsieht, übernimmt der Kanton einen Anteil an den Kosten der beruflichen Grundbildung, insbesondere für die überbetrieblichen Kurse und die Ausbildung von Berufsbildnerinnen und Berufsbildner. \*
 
-<sup>3</sup> Er richtet für die berufsorientierte Weiterbildung Beiträge aus. Die Einzelheiten regelt der Regierungsrat in den Ausführungsbestimmungen.
+<sup>2a</sup> In Fällen ohne Lehrvertrag kann der Kanton zusätzliche Kosten übernehmen. \*
 
-<sup>4</sup> Er leistet Beiträge an die Reisekosten der Lehrlinge mit Lehr- und Wohnort im Kanton Glarus für den Besuch des Pflichtunterrichts an Berufsfach schulen, von lehrbegleitenden Berufsmaturitätsschulen und von interkantonalen Fachkursen. Der Regierungsrat legt einen Selbstbehalt fest.
+<sup>3</sup> … \*
+
+<sup>3a</sup> Der Regierungsrat regelt die Details. \*
+
+<sup>4</sup> … \*
+
+###### Art. 7a \* Kosten der höheren Berufsbildung
+
+<sup>1</sup> Der Kanton kann Dritten Beiträge ausrichten, wenn sie im Kanton Bildungsgänge anbieten, die nicht bereits von kantonalen Schulen angeboten werden.
+
+<sup>2</sup> Die Höhe der Beiträge richtet sich nach Artikel 17 des Stipendiengesetzes[^1].
+
+<sup>3</sup> Falls besondere Interessen des Kantons es erfordern, kann er höhere Beiträge ausrichten.
+
+###### Art. 7b \* Weiterbildung und Reisekosten
+
+<sup>1</sup> Der Kanton leistet Beiträge:
+
+- a. für die berufsorientierte Weiterbildung;
+- b. an die Reisekosten von Lernenden mit Lehr- und Wohnort im Kanton Glarus für den Besuch:
+  -  des Pflichtunterrichts an Berufsfachschulen;
+  -  von lehrbegleitenden Berufsmaturitätsschulen;
+  -  von interkantonalen Fachkursen.
+
+<sup>2</sup> Der Regierungsrat legt die Höhe der Beiträge und allfällige Selbstbehalte fest.
 
 ###### Art. 8 Rechtsschutz
 
-<sup>1</sup> Der Rechtsschutz richtet sich unter Vorbehalt der nachfolgenden Ausnahme nach dem Bildungsgesetz[^1].
+<sup>1</sup> Der Rechtsschutz richtet sich unter Vorbehalt der nachfolgenden Ausnahme nach dem Bildungsgesetz[^2].
 
 <sup>2</sup> Entscheide von Prüfungs- und Promotionsgremien unterliegen unmittelbar der Beschwerde an das zuständige Departement. Im Übrigen regelt der Regierungsrat den internen Rechtsweg in kantonalen Schulen.
 
@@ -83,12 +111,35 @@ SBE X/5 261
 |---|---|---|---|---|
 | 06.05.2007 | 01.01.2008 | Erlass | Erstfassung | SBE X/5 261 |
 | 02.05.2010 | 01.01.2011 | Art. 8 Abs. 3 | geändert | SBE XI/6 421 |
+| 07.05.2017 | 01.09.2017 | Art. 2 Abs. 3 | eingefügt | SBE 2017 18 |
+| 07.05.2017 | 01.09.2017 | Art. 2 Abs. 4 | eingefügt | SBE 2017 18 |
+| 07.05.2017 | 01.09.2017 | Art. 7 | Sachüberschrift geänd. | SBE 2017 18 |
+| 07.05.2017 | 01.09.2017 | Art. 7 Abs. 1 | geändert | SBE 2017 18 |
+| 07.05.2017 | 01.09.2017 | Art. 7 Abs. 2 | geändert | SBE 2017 18 |
+| 07.05.2017 | 01.09.2017 | Art. 7 Abs. 2a | eingefügt | SBE 2017 18 |
+| 07.05.2017 | 01.09.2017 | Art. 7 Abs. 3 | aufgehoben | SBE 2017 18 |
+| 07.05.2017 | 01.09.2017 | Art. 7 Abs. 3a | eingefügt | SBE 2017 18 |
+| 07.05.2017 | 01.09.2017 | Art. 7 Abs. 4 | aufgehoben | SBE 2017 18 |
+| 07.05.2017 | 01.09.2017 | Art. 7a | eingefügt | SBE 2017 18 |
+| 07.05.2017 | 01.09.2017 | Art. 7b | eingefügt | SBE 2017 18 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.05.2007 | 01.01.2008 | Erstfassung | SBE X/5 261 |
+| Art. 2 Abs. 3 | 07.05.2017 | 01.09.2017 | eingefügt | SBE 2017 18 |
+| Art. 2 Abs. 4 | 07.05.2017 | 01.09.2017 | eingefügt | SBE 2017 18 |
+| Art. 7 | 07.05.2017 | 01.09.2017 | Sachüberschrift geänd. | SBE 2017 18 |
+| Art. 7 Abs. 1 | 07.05.2017 | 01.09.2017 | geändert | SBE 2017 18 |
+| Art. 7 Abs. 2 | 07.05.2017 | 01.09.2017 | geändert | SBE 2017 18 |
+| Art. 7 Abs. 2a | 07.05.2017 | 01.09.2017 | eingefügt | SBE 2017 18 |
+| Art. 7 Abs. 3 | 07.05.2017 | 01.09.2017 | aufgehoben | SBE 2017 18 |
+| Art. 7 Abs. 3a | 07.05.2017 | 01.09.2017 | eingefügt | SBE 2017 18 |
+| Art. 7 Abs. 4 | 07.05.2017 | 01.09.2017 | aufgehoben | SBE 2017 18 |
+| Art. 7a | 07.05.2017 | 01.09.2017 | eingefügt | SBE 2017 18 |
+| Art. 7b | 07.05.2017 | 01.09.2017 | eingefügt | SBE 2017 18 |
 | Art. 8 Abs. 3 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 421 |
 
-[^1]: GS IV B/1/3
+[^1]: GS IV E/1/1
+[^2]: GS IV B/1/3
