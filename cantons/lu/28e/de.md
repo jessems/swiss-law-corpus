@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "28e"
 title: "Verordnung über die kantonalen Bevölkerungsbefragungen"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/62162/de"
+version: "2017-09-01"
+source: "https://www.lexfind.ch/tolv/62165/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 28e
 Verordnung
 über die kantonalen Bevölkerungsbefragungen
-vom 5. März 2013 (Stand 1. April 2013)
+vom 5. März 2013 (Stand 1. September 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 13 Absatz 1 und 17 des Statistikgesetzes vom 13. Februar 2006 1,
@@ -111,8 +111,8 @@ nächste Mal im Jahr 2015.
 
 2
 
-Die themenspezifischen Befragungen finden alle vier Jahre im zweiten Halbjahr statt,
-erstmals im Jahr 2013.
+Die themenspezifischen Befragungen finden im Bedarfsfall statt. Der Regierungsrat
+bestimmt den jeweiligen Erhebungszeitpunkt. *
 
 § 6
 
@@ -152,18 +152,23 @@ Nr. 28e
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 5 Abs. 2
 
 Beschlussdatum
 05.03.2013
+04.07.2017
 
 Inkrafttreten
 01.04.2013
+01.09.2017
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 2013 54
+G 2017-080
 
 Nr. 28e
 
@@ -172,15 +177,20 @@ Nr. 28e
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 05.03.2013
+04.07.2017
 
 Inkrafttreten
 01.04.2013
+01.09.2017
 
 Element
 Erlass
+§ 5 Abs. 2
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 2013 54
+G 2017-080
