@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Ordinanza del 25 novembre 2015 sugli impianti di telecomunicazione (OIT)"
 short: "OIT"
 lang: "it"
-version: "2016-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20160613/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-24-20160613-it-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-24-20170901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti di telecomunicazione
 784.101.2
 
 (OIT)
-del 25 novembre 2015 (Stato 13 giugno 2016)
+del 25 novembre 2015 (Stato 1° settembre 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21a capoverso 2, 31 capoverso 1, 32, 32a, 33 capoverso 2,
@@ -211,7 +211,7 @@ zionale.
 
 Queste prescrizioni possono essere consultate o ottenute dietro pagamento presso
 l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne o
-al seguente indirizzo Internet: www.ufcom.ch
+al seguente indirizzo Internet: www.ufcom.ch.
 
 3
 
@@ -283,7 +283,7 @@ Le norme possono essere consultate o ottenute dietro pagamento presso l’Associ
 svizzera di normalizzazione (snv), Bürglistrasse 29, 8400 Winterthur, www.snv.ch, o
 presso l’ASUT, Klösterlistutz 8, 3013 Berna.
 Questo elenco può essere consultato o ottenuto dietro pagamento presso l’Ufficio federale
-delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne o al seguente indirizzo Internet: www.ufcom.ch
+delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne o al seguente indirizzo Internet: www.ufcom.ch.
 RS 734.26
 
 Impianti di telecomunicazione. O
@@ -941,26 +941,28 @@ caso di mancato rispetto delle condizioni e degli oneri relativi all’autorizza
 persone titolari di un’autorizzazione ai sensi del capoverso 1 e un elenco degli
 impianti omologati ai sensi dell’articolo 26 capoverso 1.
 4 Gli impianti di radiocomunicazione di cui all’articolo 26 capoverso 1 possono
-essere offerti e messi a disposizione sul mercato soltanto per le autorità di polizia, di
-perseguimento penale o di esecuzione delle pene.
+essere offerti o messi a disposizione sul mercato soltanto per le autorità di polizia, le
+autorità di perseguimento penale, le autorità preposte all’esecuzione delle pene o per
+il Servizio delle attività informative della Confederazione.14
+
+14
+
+14
+
+Nuovo testo giusta il n. II 12 dell’all. 4 all’O del 16 ago. 2015 sulle attività informative, in
+vigore dal 1° set. 2017 (RU 2017 4151).
+
+Impianti di telecomunicazione. O
 
 Art. 28
+
+784.101.2
 
 Restrizioni d’esercizio
 
 Gli impianti di telecomunicazione di cui all’articolo 26 capoverso 1 possono essere
 esercitati soltanto dalle autorità di cui all’articolo 27 capoverso 4 alle condizioni
-fissate negli articoli 49–55 OGC14.
-
-14
-
-14
-
-RS 784.102.1
-
-Impianti di telecomunicazione. O
-
-784.101.2
+fissate negli articoli 49–55 OGC15.
 
 Sezione 2: Fiere e dimostrazioni
 Art. 29
@@ -968,8 +970,8 @@ Art. 29
 
 zioni richieste per la sua messa a disposizione sul mercato deve indicare chiaramente
 che questo non è conforme alle prescrizioni e che non può essere messo a disposizione sul mercato o messo in servizio.
-2 Chiunque intende installare ed esercitare per dimostrazione un impianto di radiocomunicazione che non soddisfa le condizioni richieste per la sua messa a disposizione sul mercato deve ottenere la necessaria concessione (art. 38 OGC15).
-3 Sono fatti salvi gli articoli 22 OPBT16 e 22 OCEM17.
+2 Chiunque intende installare ed esercitare per dimostrazione un impianto di radiocomunicazione che non soddisfa le condizioni richieste per la sua messa a disposizione sul mercato deve ottenere la necessaria concessione (art. 38 OGC16).
+3 Sono fatti salvi gli articoli 22 OPBT17 e 22 OCEM18.
 
 Capitolo 5:
 Messa a disposizione sul mercato e dimostrazione di nuovi impianti di
@@ -980,13 +982,21 @@ Messa a disposizione sul mercato
 
 1 Gli impianti di telecomunicazione collegati per filo possono essere messi a dispo-
 
-sizione sul mercato soltanto se soddisfano le disposizioni applicabili dell’OPBT18 e
-dell’OCEM19 per quanto concerne le condizioni della messa a disposizione sul
+sizione sul mercato soltanto se soddisfano le disposizioni applicabili dell’OPBT19 e
+dell’OCEM20 per quanto concerne le condizioni della messa a disposizione sul
 mercato.
 2 Non sottostanno al capoverso 1 ma possono essere messi in servizio ed esercitati
 
 soltanto se non mettono in pericolo le persone e i beni e non interferiscono con il
 traffico delle telecomunicazioni o la radiodiffusione, gli impianti terminali di telecomunicazione collegati per filo:
+
+15
+16
+17
+18
+19
+20
+
 a.
 
 messi in servizio ed esercitati esclusivamente per scopi di sperimentazione
@@ -996,30 +1006,13 @@ b.
 
 messi in servizio ed esercitati esclusivamente dai beneficiari istituzionali di
 privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 1 lettere a,
-b, d–f, i, k e l della legge del 22 giugno 200720 sullo Stato ospite, all’interno
-dei propri edifici o in un’area contigua.
 
-Art. 31
-
-Dimostrazione
-
-1 Chiunque intende mettere in servizio ed esercitare per dimostrazione un impianto
-
-terminale di telecomunicazione che non soddisfa le condizioni richieste per la messa
-
-15
-16
-17
-18
-19
-20
-
+RS 784.102.1
 RS 784.102.1
 RS 734.26
 RS 734.5
 RS 734.26
 RS 734.5
-RS 192.12
 
 15
 
@@ -1027,8 +1020,17 @@ RS 192.12
 
 Telecomunicazioni
 
+b, d–f, i, k e l della legge del 22 giugno 200721 sullo Stato ospite, all’interno
+dei propri edifici o in un’area contigua.
+Art. 31
+
+Dimostrazione
+
+1 Chiunque intende mettere in servizio ed esercitare per dimostrazione un impianto
+
+terminale di telecomunicazione che non soddisfa le condizioni richieste per la messa
 a disposizione sul mercato, allacciandolo alle rete di un fornitore di servizi di telecomunicazione, deve ottenere il consenso di quest’ultimo.
-2 Sono fatti salvi gli articoli 22 OMBT21 e 22 OCEM22.
+2 Sono fatti salvi gli articoli 22 OMBT22 e 22 OCEM23.
 
 Capitolo 6:
 Messa in servizio, installazione ed esercizio di impianti di
@@ -1042,7 +1044,7 @@ Messa in servizio ed esercizio
 in servizio devono essere conformi alla presente ordinanza.
 2 Gli impianti di telecomunicazione collegati per filo messi in servizio devono essere
 
-conformi alle disposizioni applicabili dell’OCEM23 per quanto concerne le condizioni di messa in servizio.
+conformi alle disposizioni applicabili dell’OCEM24 per quanto concerne le condizioni di messa in servizio.
 3 Gli impianti di telecomunicazione devono essere correttamente installati, sottoposti
 a manutenzione ed esercitati conformemente agli scopi previsti.
 4 Un impianto di telecomunicazione deve essere messo in servizio ed esercitato
@@ -1056,27 +1058,23 @@ rispettare le regole tecniche riconosciute.
 mante ai requisiti essenziali e a quelli in materia di utilizzo dello spettro delle frequenze.
 Art. 33
 
-Impianti di telecomunicazione collegati per filo basati
-sulla tecnologia CPL
+Impianti di telecomunicazione collegati per filo basati sulla
+tecnologia CPL
 
 1 Allo scopo di evitare interferenze, l’UFCOM può emanare prescrizioni tecniche e
 
 amministrative concernenti la messa in servizio, l’installazione e l’esercizio di
 impianti di telecomunicazione collegati per filo che utilizzano la rete elettrica,
 compresi gli impianti interni, per trasmettere dati (corrente portante in linea, CPL).
-2 La messa in servizio di impianti CPL per la trasmissione di dati nell’ambito dei
-servizi di telecomunicazione e delle reti private che si estendono a diversi edifici non
-contigui deve essere previamente notificata all’UFCOM.
-3 L’UFCOM può sottoporre a previa autorizzazione l’esercizio di impianti CPL in
-
-determinati casi problematici quali l’utilizzazione di linee aeree.
 
 21
 22
 23
+24
 
 16
 
+RS 192.12
 RS 734.26
 RS 734.5
 RS 734.5
@@ -1084,6 +1082,13 @@ RS 734.5
 Impianti di telecomunicazione. O
 
 784.101.2
+
+2 La messa in servizio di impianti CPL per la trasmissione di dati nell’ambito dei
+servizi di telecomunicazione e delle reti private che si estendono a diversi edifici non
+contigui deve essere previamente notificata all’UFCOM.
+3 L’UFCOM può sottoporre a previa autorizzazione l’esercizio di impianti CPL in
+
+determinati casi problematici quali l’utilizzazione di linee aeree.
 
 Capitolo 7:
 Messa a disposizione sul mercato, installazione ed esercizio di impianti
@@ -1121,19 +1126,11 @@ Principi
 1 L’UFCOM verifica che gli impianti di telecomunicazione messi a disposizione sul
 
 mercato, messi in servizio, installati ed esercitati siano conformi alla presente ordinanza e alle proprie prescrizioni (art. 33 cpv. 1 LTC). Il controllo degli aspetti relativi alla protezione della salute e alla sicurezza (art. 7 cpv. 1 lett. a) incombe
-all’autorità d’esecuzione dell’OPBT24.
+all’autorità d’esecuzione dell’OPBT25.
 2 A tale fine l’UFCOM procede a controlli a campione. Effettua un controllo qualora
 
 vi sia motivo di supporre che un impianto di telecomunicazione non è conforme alle
-disposizioni della presente ordinanza e alle prescrizioni dell’UFCOM. È inoltre
-autorizzato a controllare impianti di radiocomunicazione nell’ambito dell’esame di
-una domanda di concessione.
-3 L’UFCOM può esigere che l’Amministrazione federale delle dogane (AFD) gli
-
-fornisca, per un periodo determinato, informazioni sull’importazione di impianti di
-telecomunicazione.
-
-24
+25
 
 RS 734.26
 
@@ -1143,6 +1140,13 @@ RS 734.26
 
 Telecomunicazioni
 
+disposizioni della presente ordinanza e alle prescrizioni dell’UFCOM. È inoltre
+autorizzato a controllare impianti di radiocomunicazione nell’ambito dell’esame di
+una domanda di concessione.
+3 L’UFCOM può esigere che l’Amministrazione federale delle dogane (AFD) gli
+
+fornisca, per un periodo determinato, informazioni sull’importazione di impianti di
+telecomunicazione.
 4 Se, nel quadro delle sue attività ordinarie, l’AFD scopre impianti di telecomunica-
 
 zione per i quali sospetta, in base a una lista di controllo fornita dall’UFCOM, la non
@@ -1150,7 +1154,7 @@ conformità alla presente ordinanza, ne preleva un campione e lo trasmette senza
 indugio all’UFCOM.
 5 Per quanto attiene agli impianti di telecomunicazione militari, rimane salva l’or-
 
-dinanza del 2 maggio 199025 concernente la protezione delle opere militari.
+dinanza del 2 maggio 199026 concernente la protezione delle opere militari.
 Art. 37
 
 Competenze
@@ -1191,14 +1195,8 @@ stima dei costi.
 
 disposizione sul mercato dell’impianto di telecomunicazione qualora dalle prove
 risulti che quest’ultimo non soddisfa i requisiti richiesti.
-4 L’UFCOM può incaricare un laboratorio qualora esso stesso non possa effettuare
 
-le prove. In questo caso, alla persona responsabile della messa a disposizione sul
-mercato di un impianto che non rispetta i requisiti richiesti saranno imputati gli
-stessi costi come se l’UFCOM stesso avesse effettuato le prove. I capoversi 2 e 3
-non si applicano.
-
-25
+26
 
 18
 
@@ -1206,9 +1204,15 @@ RS 510.518.1
 
 Impianti di telecomunicazione. O
 
-Art. 39
-
 784.101.2
+
+4 L’UFCOM può incaricare un laboratorio qualora esso stesso non possa effettuare
+
+le prove. In questo caso, alla persona responsabile della messa a disposizione sul
+mercato di un impianto che non rispetta i requisiti richiesti saranno imputati gli
+stessi costi come se l’UFCOM stesso avesse effettuato le prove. I capoversi 2 e 3
+non si applicano.
+Art. 39
 
 Misure
 
@@ -1262,6 +1266,12 @@ che interferiscono con il traffico delle telecomunicazioni o la radiodiffusione 
 adottare le misure previste dall’articolo 34 LTC.
 2 Per il resto, gli articoli 36–39 si applicano per analogia.
 
+19
+
+784.101.2
+
+Telecomunicazioni
+
 Capitolo 9: Disposizioni finali
 Art. 41
 
@@ -1271,22 +1281,16 @@ Esecuzione
 2 È autorizzato a stipulare accordi internazionali su questioni tecniche e amministra-
 
 tive attinenti alla presente ordinanza.
-
-19
-
-784.101.2
 Art. 42
-
-Telecomunicazioni
 
 Abrogazione di un altro atto
 
-L’ordinanza del 14 giugno 200226 sugli impianti di telecomunicazione è abrogata.
+L’ordinanza del 14 giugno 200227 sugli impianti di telecomunicazione è abrogata.
 Art. 43
 
 Modifica di altri atti
 
-1 e 2 …27
+1 e 2 …28
 
 Art. 44
 
@@ -1303,28 +1307,7 @@ procedura di valutazione.
 2 Possono ancora essere immessi in commercio fino al 12 giugno 2017 gli impianti
 
 di radiocomunicazione non conformi alla presente ordinanza ma:
-a.
 
-conformi all’ordinanza del 14 giugno 200228 sugli impianti di telecomunicazione; o
-
-b.
-
-che erano esentati da una valutazione della conformità e dall’apposizione
-del contrassegno ai sensi dell’articolo 16 lett. gbis–hbis dell’ordinanza del
-14 giugno 2002 sugli impianti di telecomunicazione e che:
-1. erano conformi all’ordinanza del 9 aprile 199729 sui prodotti elettrici a
-bassa tensione e all’ordinanza del 18 novembre 200930 sulla compatibilità elettromagnetica, o
-2. sono conformi all’ordinanza del 25 novembre 201531 sui prodotti elettrici a bassa tensione e all’ordinanza del 25 novembre 201532 sulla
-compatibilità elettromagnetica.
-
-Art. 45
-
-Entrata in vigore
-
-1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 13 giugno 2016.
-2 L’articolo 11 entra in vigore il 12 giugno 2018.
-
-26
 27
 28
 29
@@ -1333,6 +1316,20 @@ Entrata in vigore
 32
 
 20
+
+a.
+
+conformi all’ordinanza del 14 giugno 200229 sugli impianti di telecomunicazione; o
+
+b.
+
+che erano esentati da una valutazione della conformità e dall’apposizione
+del contrassegno ai sensi dell’articolo 16 lett. gbis–hbis dell’ordinanza del
+14 giugno 2002 sugli impianti di telecomunicazione e che:
+1. erano conformi all’ordinanza del 9 aprile 199730 sui prodotti elettrici a
+bassa tensione e all’ordinanza del 18 novembre 200931 sulla compatibilità elettromagnetica, o
+2. sono conformi all’ordinanza del 25 novembre 201532 sui prodotti elettrici a bassa tensione e all’ordinanza del 25 novembre 201533 sulla
+compatibilità elettromagnetica.
 
 [RU 2002 2086, 2003 4771, 2005 677, 2007 995 7085 n. II, 2008 1903, 2009 5837 6243
 all. 3 n. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 cpv. 2 lett. e]
@@ -1343,11 +1340,27 @@ all. 3 n. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 cpv. 2 lett. e]
 II 4, 2010 2583 all. 4 n. II 1 2749 n. I 1, 2013 3509 all. n. 2. RU 2016 105 art. 29]
 [RU 2009 6243, 2014 4159. RU 2016 119 art. 30 cpv. 1]
 RS 734.26
-RS 734.5
+
+Impianti di telecomunicazione. O
+
+Art. 45
 
 784.101.2
 
-Impianti di telecomunicazione. O
+Entrata in vigore
+
+1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 13 giugno 2016.
+2 L’articolo 11 entra in vigore il 12 giugno 2018.
+
+33
+
+RS 734.5
+
+21
+
+784.101.2
+
+Telecomunicazioni
 
 Allegato 1
 (art. 18 cpv. 1)
@@ -1387,7 +1400,7 @@ Marchio di conformità estero
 2.1
 
 È ammesso il marchio di conformità definito nell’allegato II del regolamento
-(CE) n. 765/200833. L’illustrazione ha carattere informativo.
+(CE) n. 765/200834. L’illustrazione ha carattere informativo.
 
 2.2
 
@@ -1400,19 +1413,18 @@ Le dimensioni minime del marchio di conformità possono essere ridotte nel
 caso di impianti di radiocomunicazione di piccole dimensioni, purché il
 marchio di conformità resti visibile e leggibile.
 
-33
+34
 
 Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio
 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto
 riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93
 del Consiglio, versione della GU L 218, del 13.08.2008, pag. 30.
 
-21
+22
+
+Impianti di telecomunicazione. O
 
 784.101.2
-
-Telecomunicazioni
-
 Allegato 2
 (art. 13)
 
@@ -1472,11 +1484,12 @@ La progettazione e la produzione di impianti di radiocomunicazione nonché
 la redazione della documentazione tecnica non possono essere delegate al
 mandatario.
 
-22
-
-Impianti di telecomunicazione. O
+23
 
 784.101.2
+
+Telecomunicazioni
+
 Allegato 3
 (art. 13)
 
@@ -1531,11 +1544,11 @@ L’organismo di valutazione della conformità redige una relazione di valutazio
 risultati. Senza pregiudicare i propri obblighi di cui al numero 8, l’organismo
 di valutazione della conformità rende pubblico l’intero contenuto della relazione, o parte di esso, solo con l’accordo del fabbricante.
 
-23
+24
+
+Impianti di telecomunicazione. O
 
 784.101.2
-
-Telecomunicazioni
 
 6
 
@@ -1598,12 +1611,11 @@ e, su richiesta, dei certificati e/o dei supplementi che ha rilasciato.
 
 Ogni organismo di valutazione della conformità informa l’UFCOM dei
 certificati di esame del tipo e/o dei supplementi che ha rilasciato se le norme
-
-24
-
-Impianti di telecomunicazione. O
+25
 
 784.101.2
+
+Telecomunicazioni
 
 tecniche designate dall’UFCOM (art. 31 cpv. 2 lett. a LTC) non sono state
 applicate o lo sono state soltanto in parte. L’UFCOM e gli altri organismi di
@@ -1666,11 +1678,12 @@ tipo e alle prescrizioni della presente ordinanza ad esso applicabili.
 
 Il fabbricante compila una dichiarazione scritta di conformità secondo
 l’allegato 5 per ogni modello di impianto di radiocomunicazione.
-25
+
+26
+
+Impianti di telecomunicazione. O
 
 784.101.2
-
-Telecomunicazioni
 
 4
 
@@ -1688,11 +1701,12 @@ La progettazione e la produzione di impianti di radiocomunicazione nonché
 la redazione della documentazione tecnica non possono essere delegate al
 mandatario.
 
-26
-
-Impianti di telecomunicazione. O
+27
 
 784.101.2
+
+Telecomunicazioni
+
 Allegato 4
 (art. 13)
 
@@ -1745,13 +1759,23 @@ manuali e rapporti riguardanti la qualità.
 Detta documentazione comporta in particolare un’adeguata descrizione:
 a. degli obiettivi di qualità, dell’organigramma dell’impresa, delle responsabilità e delle competenze del personale quadro in materia di qualità
 della progettazione e dei prodotti;
-27
 
-784.101.2
+28
 
-Telecomunicazioni
+Impianti di telecomunicazione. O
 
 b.
+
+c.
+
+d.
+e.
+f.
+g.
+
+3.3
+
+784.101.2
 
 delle specificazioni del progetto tecnico, comprese le norme tecniche
 che saranno applicate e se le norme tecniche pertinenti designate
@@ -1770,20 +1794,11 @@ dei mezzi di controllo che permettano di verificare che gli obiettivi in
 materia di qualità di progettazione e del prodotto siano soddisfatti e che
 il sistema di qualità funzioni correttamente.
 
-c.
-
-d.
-e.
-f.
-g.
-
-3.3
-
 L’organismo di valutazione della conformità valuta il sistema di qualità per
 determinare se soddisfa i requisiti di cui al numero 3.2.
 Esso presume la conformità a tali requisiti per gli elementi dei sistemi di
 qualità che sono conformi alle relative specificazioni della norma applicabile
-designata dalla SECO (allegato 2 OAccD34).
+designata dalla SECO (allegato 2 OAccD35).
 Il gruppo d’ispettori deve avere esperienza dei sistemi di gestione della
 qualità, conoscere i requisiti applicabili della presente ordinanza e contare
 almeno un membro con esperienza nella valutazione del settore e nella tecnologia degli impianti di radiocomunicazione oggetto della valutazione.
@@ -1796,20 +1811,19 @@ La notifica contiene le conclusioni dell’ispezione e la decisione di valutazio
 
 3.4
 
-34
-
-28
+35
 
 Il fabbricante si impegna a soddisfare gli obblighi derivanti dal sistema di
 qualità approvato e a fare in modo che esso rimanga adeguato ed efficace.
 
 RS 946.512
 
-Impianti di telecomunicazione. O
-
-3.5
+29
 
 784.101.2
+3.5
+
+Telecomunicazioni
 
 Il fabbricante informa l’organismo di valutazione della conformità che ha
 approvato il sistema di qualità di qualsiasi progetto di modifica del sistema.
@@ -1871,24 +1885,23 @@ Il fabbricante redige una dichiarazione di conformità scritta secondo l’alleg
 Il fabbricante tiene a disposizione dell’UFCOM per dieci anni a decorrere
 dalla data in cui l’impianto di radiocomunicazione è stato immesso in commercio:
 
-29
+30
 
-784.101.2
-
-Telecomunicazioni
+Impianti di telecomunicazione. O
 
 a.
 b.
+c.
+d.
+7
+
+784.101.2
 
 la documentazione tecnica di cui al numero 3.1;
 la documentazione riguardante il sistema di qualità di cui al numero 3.1;
 le modifiche approvate di cui al numero 3.5;
 le decisioni e i rapporti dell’organismo di valutazione della conformità
 di cui ai numeri 3.5, 4.3 e 4.4.
-
-c.
-d.
-7
 
 Ogni organismo di valutazione della conformità informa l’UFCOM delle
 approvazioni di sistemi di qualità che ha rilasciato o ritirato e gli trasmette,
@@ -1913,11 +1926,12 @@ La progettazione e la produzione di impianti di radiocomunicazione nonché
 la redazione della documentazione tecnica non possono essere delegate al
 mandatario.
 
-30
-
-Impianti di telecomunicazione. O
+31
 
 784.101.2
+
+Telecomunicazioni
+
 Allegato 5
 (art. 15)
 
@@ -1927,6 +1941,9 @@ Modello di dichiarazione di conformità
 marchio svizzero di conformità secondo l’allegato 1 numero 1 deve essere redatta in
 base al modello seguente:
 Titolo: Dichiarazione di conformità
+
+32
+
 1.
 
 Impianto di radiocomunicazione (numero di prodotto, tipo, lotto o serie):
@@ -1975,28 +1992,27 @@ Firmato a nome e per conto di:
 (luogo e data del rilascio):
 (nome, funzione) (firma):
 
-31
+Impianti di telecomunicazione. O
 
 784.101.2
-
-Telecomunicazioni
 
 2 La dichiarazione di conformità per un impianto di radiocomunicazione recante il
 
 marchio di conformità estero secondo l’allegato 1 numero 2 deve essere redatta in
-base al modello di cui all’allegato VI della direttiva 2014/53/UE35.
+base al modello di cui all’allegato VI della direttiva 2014/53/UE36.
 
-35
-
-32
+36
 
 Direttiva 2014/53/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014,
 concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica e che abroga la direttiva 1999/5/CE, GU L 153 del 22.05.2014,
 pag. 62.
 
-Impianti di telecomunicazione. O
+33
 
 784.101.2
+
+Telecomunicazioni
+
 Allegato 6
 (art. 15)
 
@@ -2017,16 +2033,10 @@ Internet seguente: [indirizzo esatto]
 2 La dichiarazione di conformità abbreviata per un impianto di radiocomunicazione
 
 recante il marchio di conformità estero conformemente all’allegato 1 numero 2 deve
-essere redatta in base al modello di cui all’allegato VII della direttiva 2014/53/UE36.
+essere redatta in base al modello di cui all’allegato VII della direttiva 2014/53/UE37.
 
-36
-
-Cfr. nota a piè di pagina relativa all’all. 5 cpv. 2.
-
-33
-
-784.101.2
+37
 
 34
 
-Telecomunicazioni
+Cfr. nota a piè di pagina relativa all’all. 5 cpv. 2.
