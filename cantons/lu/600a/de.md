@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/62358/de"
+version: "2017-09-01"
+source: "https://www.lexfind.ch/tolv/62361/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11784"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Steuerung der Finanzen und
 Leistungen
 (FLV)
-vom 17. Dezember 2010 (Stand 1. Januar 2017)
+vom 17. Dezember 2010 (Stand 1. September 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9 Absatz 1, 20f Absatz 2, 20h Absatz 3, 20i Absatz 5, 23 Absatz 2, 33
@@ -385,6 +385,9 @@ Leistungsgruppen mit Globalbudget, Leistungen, Kosten, Zielen, Projekten und
 Indikatoren,
 d.
 weitere Vorgaben.
+2
+Die Organisationseinheiten erstatten dem zuständigen Departement beziehungsweise
+dem Gericht oder der Staatskanzlei mindestens einmal jährlich Bericht über die Umsetzung des betrieblichen Leistungsauftrages. *
 
 2.5.3 Interne Verrechnungen
 § 21
@@ -408,6 +411,10 @@ Arbeitsabläufe und Dienstleistungen. Es gewährleistet die Sicherung und Weiter
 
 Der Regierungsrat beschliesst auf Antrag des Finanzdepartementes die minimalen Anforderungen an das Qualitätsmanagement.
 
+8
+
+Nr. 600a
+
 § 23
 
 Zertifizierungen oder Assessments
@@ -418,13 +425,9 @@ a.
 b.
 eine Zertifizierung oder ein externes Assessment im entsprechenden Sachgebiet
 üblich ist oder
-1
-
-8
 c.
-
-Nr. 600a
 die Organisationseinheit in Konkurrenz zu anderen überprüften Anbietern steht.
+1
 
 2.5.5 Risiko- und Versicherungspolitik
 § 24
@@ -470,13 +473,13 @@ Zuständig für den Abschluss der Versicherungsverträge für die Organisationse
 im Finanzhaushalt des Kantons Luzern ist die Dienststelle Finanzen.
 1
 
-3
-
-Kantonale Anstalten und Körperschaften sowie juristische Personen mit Mehrheitsbeteiligung des Kantons Luzern können auf Gesuch hin in den kantonalen Rahmenverträgen mitversichert werden; Gesuche sind an die Dienststelle Finanzen zu richten.
-
 Nr. 600a
 
 9
+
+3
+
+Kantonale Anstalten und Körperschaften sowie juristische Personen mit Mehrheitsbeteiligung des Kantons Luzern können auf Gesuch hin in den kantonalen Rahmenverträgen mitversichert werden; Gesuche sind an die Dienststelle Finanzen zu richten.
 
 2.5.6 Internes Kontrollsystem
 § 27
@@ -525,16 +528,19 @@ Intensität der Steuerung
 Die Ausgestaltung der Steuerungsinstrumente gemäss den §§ 27c–e ist wie folgt abgestuft:
 a.
 bei Organisationen von grosser Bedeutung oder mit hohem Risiko detailliert,
-b.
-bei Organisationen von mittlerer Bedeutung oder mit mittlerem Risiko standardisiert,
-c.
-bei Organisationen von geringer Bedeutung und mit tiefem Risiko punktuell nach
-Bedarf.
 1
 
 10
 
 Nr. 600a
+
+b.
+
+bei Organisationen von mittlerer Bedeutung oder mit mittlerem Risiko standardisiert,
+bei Organisationen von geringer Bedeutung und mit tiefem Risiko punktuell nach
+Bedarf.
+
+c.
 
 § 27c *
 
@@ -592,15 +598,17 @@ d.
 Unabhängigkeit,
 e.
 Sozialkompetenz und Integrität,
-f.
-Diversität der Mitglieder zur Begünstigung eines kritischen Gedankenaustausches
-im Interesse einer nachhaltig erfolgreichen Unternehmensführung.
-3
-Interessenkonflikte sind möglichst zu vermeiden. Sie sind vor einer Wahl offenzulegen.
 
 Nr. 600a
 
 11
+
+f.
+
+Diversität der Mitglieder zur Begünstigung eines kritischen Gedankenaustausches
+im Interesse einer nachhaltig erfolgreichen Unternehmensführung.
+3
+Interessenkonflikte sind möglichst zu vermeiden. Sie sind vor einer Wahl offenzulegen.
 
 § 27g *
 
@@ -647,15 +655,16 @@ eine einzige Ausgabenbewilligung einzuholen.
 2
 
 Freibestimmbare und gebundene Ausgaben für das gleiche Vorhaben werden in der Regel getrennt bewilligt.
+
+12
+
+Nr. 600a
+
 3
 
 Ist dasselbe Organ für freibestimmbare und gebundene Ausgaben zuständig, werden
 die Ausgaben im gleichen Beschluss bewilligt. Sind verschiedene Organe zuständig, beschliesst das Organ mit der niedrigsten Ausgabenkompetenz die Ausgabe in seinem Zuständigkeitsbereich unter dem Vorbehalt der Zustimmung der übrigen Organe und stellt
 diesen gleichzeitig Antrag auf Bewilligung der Ausgaben.
-
-12
-
-Nr. 600a
 
 § 30
 
@@ -704,18 +713,20 @@ b.
 gebundene Ausgaben unter 3 000 000 Franken,
 c.
 gebundene Ausgaben ab 3 000 000 Franken, sofern sie gestützt auf eine der in Anhang 2 aufgeführten Bestimmungen bewilligt werden.
+1
+
+Nr. 600a
+
+13
+
 2
+
 Die Dienststellen beschliessen über
 a. * freibestimmbare Ausgaben bis 150 000 Franken,
 b.
 gebundene Ausgaben bis 1 000 000 Franken.
 3
 Die Dienststelle Immobilien und die Dienststelle Verkehr und Infrastruktur können zusätzlich über freibestimmbare Ausgaben bis 500 000 Franken beschliessen.
-1
-
-Nr. 600a
-
-13
 
 § 33
 
@@ -737,13 +748,13 @@ Kantonsgericht in ihrem Aufgabenbereich. *
 § 34
 
 Form der Ausgabenbewilligung
-Die Ausgaben der Departemente und der Staatskanzlei werden durch Verfügung der zuständigen Stelle bewilligt.
+Die Ausgaben der Departemente, der Staatskanzlei und der Dienststellen werden
+schriftlich durch die zuständige Stelle bewilligt. *
 1
 
 2
 
-In folgenden Fällen gilt die Unterzeichnung des Rechnungsbelegs durch die berechtigte
-Person als Ausgabenbewilligung:
+In folgenden Fällen gilt die eigenhändige Unterzeichnung oder die elektronische Freigabe des Rechnungsbelegs durch die berechtigten Personen als Ausgabenbewilligung: *
 a.
 Ausgaben bis zum Betrag von 10 000 Franken,
 b.
@@ -769,7 +780,12 @@ Verwendung von Krediten
 
 2
 
-Die Zuständigkeit für den Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen richtet sich nach den Ausgabenkompetenzen für gebundene Ausgaben.
+Die Zuständigkeit für den Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen, insbesondere für die Vergabe von Aufträgen an Dritte, richtet sich nach den
+Ausgabenkompetenzen für gebundene Ausgaben. *
+
+14
+
+Nr. 600a
 
 3.3 Sonder- und Zusatzkredit
 § 36
@@ -779,10 +795,6 @@ Für die Zeitspanne zwischen dem Zeitpunkt der Berechnung der Kreditsumme (Preis
 Basis des Landesindexes der Konsumentenpreise, bei Bauvorhaben auf der Basis des
 Schweizerischen Baupreisindexes des Bundesamtes für Statistik berechnet.
 1
-
-14
-
-Nr. 600a
 
 2
 
@@ -821,6 +833,10 @@ Vorräte und angefangene Arbeiten
 Vorräte sind zu Herstellkosten oder Anschaffungskosten zu bewerten. Wenn der Verkehrswert tiefer liegt, ist dieser einzusetzen.
 1
 
+Nr. 600a
+
+15
+
 2
 
 Angefangene Arbeiten sind zu Herstellkosten oder nach Leistungsfortschritt zu bewerten.
@@ -832,18 +848,12 @@ Die Verbuchung der Verkehrswertanpassung von Anlagen im Finanzvermögen erfolgt
 a.
 erfolgsneutral über die Neubewertungsreserve für den Teil der Wertänderung, der
 über dem Anschaffungswert liegt,
-1
-
-Nr. 600a
-
-15
-
 b.
-
 über die Erfolgsrechnung für den Teil der Wertänderung, der unter dem Anschaffungswert liegt.
 2
 Immobilien werden mindestens alle vier Jahre neu bewertet. Gleichartige Immobilien
 sind gleichzeitig neu zu bewerten.
+1
 
 § 41
 
@@ -887,6 +897,10 @@ Werden mit Aktivdarlehen öffentliche Aufgaben erfüllt und erzielt der Empfäng
 die Empfängerin dabei Zinsersparnisse, wird der Zinsausfall als Transferaufwand verbucht.
 1
 
+16
+
+Nr. 600a
+
 § 45
 
 Investitionsbeiträge
@@ -903,10 +917,6 @@ Ist eine Zweckentfremdung des Investitionsgutes ausgeschlossen, wird der Beitrag
 3
 
 Investitionsbeiträge von Dritten werden passiviert.
-
-16
-
-Nr. 600a
 
 4
 
@@ -954,6 +964,10 @@ Finanzdepartementes.
 
 Das Finanzdepartement erlässt Weisungen zur Nutzungsdauer je Anlagekategorie.
 
+Nr. 600a
+
+17
+
 § 49
 
 Rückstellungen
@@ -972,11 +986,6 @@ das Finanzdepartement.
 
 Rückstellungen dürfen nur für das Vorhaben verwendet werden, für das sie gebildet
 wurden.
-
-Nr. 600a
-
-17
-
 4
 
 Rückstellungen sind aufzulösen, wenn sie die Passivierungskriterien gemäss § 45 Absatz 2 des Gesetzes nicht mehr erfüllen.
@@ -1008,6 +1017,10 @@ der Mittel bedürfen grundsätzlich einer gesetzlichen Grundlage. Treuhänderisc
 Die Bestandesveränderungen von Fonds im Fremdkapital werden brutto über die Erfolgsrechnung verbucht. Die Bestandesveränderungen von Fonds im Eigenkapital sind
 Teil des Jahresergebnisses und werden anschliessend den Fondskonti zugeordnet.
 
+18
+
+Nr. 600a
+
 4.2.2 Erfolgsrechnung
 § 52
 
@@ -1027,13 +1040,7 @@ Rechnung gestellten Steuern,
 b. * den in den Jahren n+1 bis n+4 zu erwartenden Nach- und Rückträgen für die Steuerperiode n,
 bbis. * allfälligen Korrekturen der in den Jahresrechnungen n–3 bis n–1 vorgenommenen
 Schätzungen der erwarteten Nach- und Rückträge,
-
-18
-
-Nr. 600a
-
 c.
-
 der Differenz zwischen den in der Jahresrechnung n–4 berücksichtigten Nachund Rückträgen für die Steuerperiode n–4 und den tatsächlichen Nach- und Rückträgen für die Steuerperiode n–4 in den Jahren n–3 bis n,
 d.
 den tatsächlichen Nach- und Rückträgen für Steuerperioden vor dem Jahr n–4.
@@ -1058,6 +1065,10 @@ Das Finanzdepartement entscheidet, ob die Voraussetzungen für eine Verbuchung i
 ausserordentlichen Ergebnis gegeben sind, und nimmt gegebenenfalls die Verbuchung
 als ausserordentlichen Aufwand oder Ertrag vor.
 
+Nr. 600a
+
+19
+
 4.2.3 Geldflussrechnung
 § 54
 1
@@ -1074,10 +1085,6 @@ Beim Geldfluss aus Investitionstätigkeit werden im Finanzvermögen und im Verwa
 
 Mit dem Geldfluss aus Finanzierungstätigkeit wird die Bildung und Rückzahlung von
 kurz- und langfristigen Finanzverbindlichkeiten ohne die passivierten Investitionsbeiträge aufgezeigt.
-
-Nr. 600a
-
-19
 
 4.2.4 Anhang der Jahresrechnung
 § 55
@@ -1116,14 +1123,21 @@ Inhalt des Anhangs
 Der Anhang zur konsolidierten Rechnung enthält mindestens
 a.
 die Bezeichnung des für die Rechnungslegung angewandten Regelwerkes und begründete Abweichungen,
+1
+
+20
+
+Nr. 600a
+
 b.
+
 eine Zusammenfassung der Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze,
-c.
 ein Faktenblatt je konsolidierte Einheit, mit Ausnahme der in der Jahresrechnung
 enthaltenen Einheiten,
-d.
 die Anzahl Vollzeitstellen sowie die Zahl der Auszubildenden in einem Lehrverhältnis und der Praktikantinnen und Praktikanten.
-1
+
+c.
+d.
 
 § 57
 
@@ -1140,16 +1154,12 @@ Die zu konsolidierende Einheit liefert die Daten dem fachlich zuständigen Depar
 Die Anteile an der Luzerner Kantonalbank im Verwaltungsvermögen werden nach der
 Equity-Methode konsolidiert.
 
-20
-
 5 Schlussbestimmungen
 § 58
 1
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
-
-Nr. 600a
 
 Nr. 600a
 
@@ -1163,6 +1173,7 @@ Ingress
 §8
 § 10 Abs. 2
 § 14 Abs. 5
+§ 20 Abs. 2
 § 24 Abs. 1, b.
 § 25 Abs. 1
 Titel 2.6
@@ -1177,6 +1188,9 @@ Titel 2.6
 § 31 Abs. 1
 § 32 Abs. 2, a.
 § 33 Abs. 2
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 35 Abs. 2
 § 48 Abs. 1
 § 52 Abs. 2, b.
 § 52 Abs. 2, bbis.
@@ -1192,6 +1206,7 @@ Beschlussdatum
 30.08.2011
 30.04.2013
 06.12.2012
+04.07.2017
 06.12.2012
 30.04.2013
 06.12.2012
@@ -1206,6 +1221,9 @@ Beschlussdatum
 30.04.2013
 27.09.2016
 30.04.2013
+04.07.2017
+04.07.2017
+04.07.2017
 30.04.2013
 15.12.2015
 15.12.2015
@@ -1221,6 +1239,7 @@ Inkrafttreten
 01.09.2011
 01.06.2013
 01.01.2013
+01.09.2017
 01.01.2013
 01.06.2013
 01.01.2013
@@ -1235,6 +1254,9 @@ Inkrafttreten
 01.06.2013
 01.01.2017
 01.06.2013
+01.09.2017
+01.09.2017
+01.09.2017
 01.06.2013
 31.12.2015
 31.12.2015
@@ -1250,6 +1272,7 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1261,6 +1284,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1279,6 +1305,7 @@ G 2013 266
 G 2011 235
 G 2013 187
 G 2012 389
+G 2017-086
 G 2012 389
 G 2013 187
 G 2012 389
@@ -1293,6 +1320,9 @@ G 2012 389
 G 2013 187
 G 2016-46
 G 2013 187
+G 2017-086
+G 2017-086
+G 2017-086
 G 2013 187
 G 2015 369
 G 2015 369
@@ -1334,6 +1364,10 @@ Beschlussdatum
 15.12.2015
 15.12.2015
 27.09.2016
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
 
 Inkrafttreten
 01.01.2011
@@ -1363,6 +1397,10 @@ Inkrafttreten
 31.12.2015
 31.12.2015
 01.01.2017
+01.09.2017
+01.09.2017
+01.09.2017
+01.09.2017
 
 Element
 Erlass
@@ -1392,6 +1430,10 @@ Anhang 2
 § 52 Abs. 2, bbis.
 § 52 Abs. 3
 § 32 Abs. 2, a.
+§ 20 Abs. 2
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 35 Abs. 2
 
 Änderung
 Erstfassung
@@ -1420,6 +1462,10 @@ Inhalt geändert
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
 geändert
 
 Fundstelle G
@@ -1450,6 +1496,10 @@ G 2015 369
 G 2015 369
 G 2015 369
 G 2016-46
+G 2017-086
+G 2017-086
+G 2017-086
+G 2017-086
 
 Nr. 600a-A1
 
