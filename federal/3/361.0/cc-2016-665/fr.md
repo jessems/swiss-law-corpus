@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordonnance du 26 octobre 2016 sur le système de recherches informatisées de police (Ordonnance RIPOL)"
 lang: "fr"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20170301-fr-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20170901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le système de recherches informatisées de police
 361.0
 
 (Ordonnance RIPOL)
-du 26 octobre 2016 (Etat le 1er mars 2017)
+du 26 octobre 2016 (Etat le 1er septembre 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 15 et 19 de la loi fédérale du 13 juin 2008 sur les systèmes d’information
@@ -364,12 +364,14 @@ i.
 les autorités d’établissement selon la loi du 22 juin 2001 sur les documents
 d’identité8, en ce qui concerne les signalements de personnes et de documents d’identité afin de déterminer d’éventuels motifs de refus;
 
-j.
+j.9
 
 le SRC, en ce qui concerne les signalements de personnes et d’infractions
 non élucidées pour la recherche du lieu de séjour de personnes et la
-recherche de véhicules, en vertu de la loi fédérale du 21 mars 1997 instituant
-des mesures visant au maintien de la sûreté intérieure;
+recherche de véhicules, ainsi qu’à des fins de surveillance discrète ou de
+contrôle ciblé de personnes et de véhicules pour éviter les menaces envers la
+sécurité publique, en vertu de la loi fédérale du 25 septembre 2015 sur le
+renseignement10;
 
 k.
 
@@ -400,21 +402,19 @@ q.
 
 Swissmedic, Division pénale, en ce qui concerne les signalements de personnes et de documents d’identité;
 
-r.9
-
-les autorités chargées de l’exécution des expulsions pénales: en ce qui concerne les signalements de personnes.
-
-2 Si l’autorité procédant à une interrogation obtient un résultat positif, elle obtient
-
-toutes les informations qui sont en rapport avec la personne ou les infractions non
-élucidées.
+r.11 les autorités chargées de l’exécution des expulsions pénales: en ce qui concerne les signalements de personnes.
 
 7
 8
 9
+10
+11
 
 RS 120
 RS 143.1
+Nouvelle teneur selon le ch. II 7 de l’annexe 4 à l’O du 16 août 2017 sur le service de
+renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+RS 121
 Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
 pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 
@@ -424,6 +424,10 @@ pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 
 Coordination et prestation de service de la police
 
+2 Si l’autorité procédant à une interrogation obtient un résultat positif, elle obtient
+
+toutes les informations qui sont en rapport avec la personne ou les infractions non
+élucidées.
 Art. 7
 
 Structure et accès aux données
@@ -618,11 +622,11 @@ celles-ci en ont besoin pour accomplir leurs tâches légales.
 
 rant dans le RIPOL à l’Office européen de police (Europol) dans le cadre de la
 coopération en matière de lutte contre la criminalité internationale dans les domaines
-de la criminalité visés à l’art. 3 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police10.
+de la criminalité visés à l’art. 3 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police12.
 5 La communication de données doit être assortie d’une remarque précisant que les
 
 renseignements doivent être traités de manière interne conformément à l’ordonnance
-du 4 juillet 2007 concernant la protection des informations de la Confédération11 et
+du 4 juillet 2007 concernant la protection des informations de la Confédération13 et
 qu’ils ne peuvent être transmis à d’autres intéressés.
 Art. 10
 
@@ -638,8 +642,8 @@ forme électronique ou papier.
 un extrait de la catégorie de véhicules à contrôler avec les plaques d’immatriculation
 dont le signalement figure dans le RIPOL.
 
-10
-11
+12
+13
 
 RS 0.362.2
 RS 510.411
@@ -762,7 +766,7 @@ Droits des personnes concernées
 1 Les droits des personnes concernées, notamment le droit à la consultation, à la
 
 rectification et à la suppression de données, sont régis par les dispositions de la loi
-fédérale du 19 juin 1992 sur la protection des données12.
+fédérale du 19 juin 1992 sur la protection des données14.
 2 Pour faire valoir ses droits, la personne concernée doit justifier de son identité et
 
 présenter une demande écrite à fedpol ou à une autorité cantonale de police. Si la
@@ -782,10 +786,10 @@ tâches consulaires ainsi qu’aux bureaux nationaux d’Interpol se fait sous f
 chiffrée.
 2 La sécurité des données est garantie par l’ordonnance du 14 juin 1993 relative à la
 
-loi fédérale sur la protection des données13, l’ordonnance du 9 décembre 2011 sur
-l’informatique et la télécommunication dans l’administration fédérale14 et par les
+loi fédérale sur la protection des données15, l’ordonnance du 9 décembre 2011 sur
+l’informatique et la télécommunication dans l’administration fédérale16 et par les
 Directives du Conseil fédéral du 1er juillet 2015 concernant la sécurité informatique
-dans l’administration fédérale15.
+dans l’administration fédérale17.
 3 Les autorités concernées adoptent, dans leur domaine, les mesures organisation-
 
 nelles et techniques qui s’imposent conformément aux dispositions légales sur la
@@ -805,10 +809,10 @@ permanence l’objet d’un procès-verbal. Celui-ci doit être conservé pendan
 
 d’un procès-verbal et sont conservées durant une année.
 
-12
-13
 14
 15
+16
+17
 
 RS 235.1
 RS 235.11
@@ -946,7 +950,7 @@ La présente ordonnance entre en vigueur le 1er décembre 2016.
 
 Coordination et prestation de service de la police
 
-Annexe 116
+Annexe 118
 (art. 7)
 
 Autorisation de traiter ou visualiser les données enregistrées dans le RIPOL
@@ -987,7 +991,7 @@ SRC
 SCSP
 OESC
 
-16
+18
 
 12
 
@@ -7768,12 +7772,12 @@ Annexe 2
 
 Abrogation et modification d’autres actes
 I
-L’ordonnance RIPOL du 15 octobre 200817 est abrogée.
+L’ordonnance RIPOL du 15 octobre 200819 est abrogée.
 II
-… 18
+… 20
 
-17
-18
+19
+20
 
 26
 

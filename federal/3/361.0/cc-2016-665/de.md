@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Verordnung vom 26. Oktober 2016 über das automatisierte Polizeifahndungssystem (RIPOL-Verordnung)"
 lang: "de"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20170301-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 361.0
 
 (RIPOL-Verordnung)
-vom 26. Oktober 2016 (Stand am 1. März 2017)
+vom 26. Oktober 2016 (Stand am 1. September 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 und 19 des Bundesgesetzes vom 13. Juni 20081
@@ -69,8 +69,7 @@ Verantwortliche Behörde
 antwortung für RIPOL. Es übernimmt dabei folgende Aufgaben:
 a.
 
-Es ist verantwortlich für die rechtmässige Nutzung und Bearbeitung der
-Datenbank und gewährt die Informatiksicherheit.
+Es ist verantwortlich für die rechtmässige Nutzung und Bearbeitung der Datenbank und gewährt die Informatiksicherheit.
 
 b.
 
@@ -97,18 +96,16 @@ Polizeikoordination und Dienstleistungen
 
 e.
 
-Es überwacht die Einhaltung dieser Verordnung und die gestützt darauf
-erlassenen Weisungen.
+Es überwacht die Einhaltung dieser Verordnung und die gestützt darauf erlassenen Weisungen.
 
 f.
 
 Es erlässt ein Bearbeitungsreglement nach Artikel 21 der Verordnung vom
 14. Juni 19932 zum Bundesgesetz über den Datenschutz.
 
-2 Die
+2 Die beteiligten Behörden tragen in ihrem Bereich die Verantwortung für die Da-
 
-beteiligten Behörden tragen in ihrem Bereich die Verantwortung für die
-Datenverarbeitung im RIPOL. Sie sind insbesondere verantwortlich dafür, dass die
+tenverarbeitung im RIPOL. Sie sind insbesondere verantwortlich dafür, dass die
 Daten, die sie melden oder eingeben, richtig sind.
 Art. 3
 
@@ -216,9 +213,7 @@ Absatz 1 Buchstaben a und g BPI;
 h.
 
 die Zentralbehörde zur Behandlung internationaler Kindesentführungen nach
-dem Übereinkommen vom 25. Oktober 19803 über die zivilrechtlichen
-Aspekte internationaler Kindesentführung im Bundesamt für Justiz, zur
-Erfüllung der Aufgaben nach Artikel 15 Absatz 1 Buchstaben a, c und i BPI;
+dem Übereinkommen vom 25. Oktober 19803 über die zivilrechtlichen Aspekte internationaler Kindesentführung im Bundesamt für Justiz, zur Erfüllung der Aufgaben nach Artikel 15 Absatz 1 Buchstaben a, c und i BPI;
 
 i.
 
@@ -246,6 +241,8 @@ gesetzlichen Aufgaben auch direkt in das RIPOL eingeben:
 3
 4
 
+3
+
 a.
 
 fedpol zur Bekämpfung des organisierten Verbrechens, für Fernhaltemassnahmen gegenüber Ausländern, welche die innere oder äussere Sicherheit
@@ -262,8 +259,6 @@ die Strassenverkehrsämter für Kennzeichen;
 
 SR 0.211.230.02
 Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-
-3
 
 361.0
 
@@ -345,12 +340,13 @@ i.
 die ausstellenden Behörden gemäss dem Ausweisgesetz vom 22. Juni 20017:
 nach Ausschreibungen von Personen und Ausweisen zur Abklärung allfälliger Verweigerungsgründe;
 
-j.
+j.8
 
 der NDB nach Ausschreibungen von Personen sowie ungeklärten Straftaten
-zur Feststellung des Aufenthaltsortes von Personen und des Standortes von
-Fahrzeugen: nach dem Bundesgesetz vom 21. März 1997 über Massnahmen
-zur Wahrung der inneren Sicherheit;
+zur Feststellung des Aufenthaltsorts von Personen und des Standorts von
+Fahrzeugen sowie zur verdeckten Registrierung oder zur gezielten Kontrolle
+von Personen und Fahrzeugen zur Abwehr von Bedrohungen für die öffentliche Sicherheit: nach dem Nachrichtendienstgesetz vom 25. September
+20159;
 
 k.
 
@@ -371,9 +367,7 @@ Personen und Ausweisen zur Beurteilung der Uneinbringlichkeit von Forderungen un
 
 o.
 
-die Militärische Sicherheit (Mil Sich) bei Erfüllung kriminalpolizeilicher
-Tätigkeiten und Strassenverkehrskontrollen: nach Ausschreibungen von
-ungeklärten Straftaten;
+die Militärische Sicherheit (Mil Sich) bei Erfüllung kriminalpolizeilicher Tätigkeiten und Strassenverkehrskontrollen: nach Ausschreibungen von ungeklärten Straftaten;
 
 p.
 
@@ -384,11 +378,8 @@ q.
 Swissmedic, Abteilung Strafrecht: nach Ausschreibungen von Personen und
 Ausweisen;
 
-r.8
-
-die für den Vollzug von Landesverweisungen zuständigen Behörden: nach
+r.10 die für den Vollzug von Landesverweisungen zuständigen Behörden: nach
 Ausschreibungen von Personen.
-
 2 Führt die Anfrage zu einem Treffer, so sind der abfragenden Behörde alle Informa-
 
 tionen, die mit der Person oder mit der ungeklärten Straftat zusammenhängen, zu
@@ -401,14 +392,27 @@ Struktur, Datenzugriffe und Reglement
 2 Der Inhalt von RIPOL und der Umfang der Zugriffe werden in Anhang 1 geregelt.
 3 Fedpol erlässt ein Bearbeitungsreglement.
 
+7
+8
+9
+10
+
+5
+
+SR 143.1
+Fassung gemäss Anhang 4 Ziff. II 7 der Nachrichtendienstverordnung vom
+16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+SR 121
+Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+
+361.0
 Art. 8
+
+Polizeikoordination und Dienstleistungen
 
 Warnungen und Hinweise
 
 1 Die nachfolgenden Warnungen gelten für alle Ausschreibungen:
-
-7
-8
 
 a.
 
@@ -417,15 +421,6 @@ T für Terrorist;
 b.
 
 W für bewaffnet;
-
-SR 143.1
-Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-
-5
-
-361.0
-
-Polizeikoordination und Dienstleistungen
 
 c.
 
@@ -518,8 +513,9 @@ schen Personenfahndungsregisters.
 
 BPI oder internationaler Verpflichtungen den folgenden Behörden bekanntgegeben
 werden:
-
 6
+
+RIPOL-Verordnung
 
 a.
 
@@ -529,6 +525,8 @@ b.
 
 der Grenzwacht sowie Zollorganen mit Zugriff auf Personendaten;
 
+361.0
+
 c.
 
 schweizerischen Vertretungen im Ausland mit konsularischen Aufgaben;
@@ -537,11 +535,7 @@ d.
 
 Behörden, die ausländerrechtliche Aufgaben wahrnehmen;
 
-RIPOL-Verordnung
-
 e.
-
-361.0
 
 ausländischen Interpol-Stellen.
 
@@ -552,13 +546,12 @@ Artikel 6 bekanntgeben, soweit diese sie zur Erfüllung ihrer gesetzlichen Aufga
 benötigen.
 4 Fedpol kann auf Anfrage Daten aus dem RIPOL schriftlich oder mündlich dem
 
-Europäischen Polizeiamt (Europol) im Rahmen der Zusammenarbeit bei der
-Bekämpfung der internationalen Kriminalität in den Kriminalitätsbereichen nach
-Artikel 3 des Abkommens vom 24. September 20049 zwischen der Schweizerischen
+Europäischen Polizeiamt (Europol) im Rahmen der Zusammenarbeit bei der Bekämpfung der internationalen Kriminalität in den Kriminalitätsbereichen nach
+Artikel 3 des Abkommens vom 24. September 200411 zwischen der Schweizerischen
 Eidgenossenschaft und dem Europäischen Polizeiamt bekanntgeben.
 5 Die Bekanntgabe von Daten ist mit einem Hinweis zu versehen, wonach die Aus-
 
-kunft intern gemäss der Informationsschutzverordnung vom 4. Juli 200710 zu behandeln ist und nicht an weitere Interessierte weitergegeben werden darf.
+kunft intern gemäss der Informationsschutzverordnung vom 4. Juli 200712 zu behandeln ist und nicht an weitere Interessierte weitergegeben werden darf.
 Art. 10
 
 RIPOL-Offline
@@ -578,6 +571,12 @@ Schnittstellen zwischen RIPOL und anderen Informationssystemen
 
 dem RIPOL können Daten der folgenden Informationssysteme abgefragt
 werden:
+
+11
+12
+
+7
+
 a.
 
 Zentrales Migrationsinformationssystem (ZEMIS);
@@ -606,6 +605,13 @@ g.
 
 Informationssystem für Reisepapiere (ISR);
 
+SR 0.362.2
+SR 510.411
+
+361.0
+
+Polizeikoordination und Dienstleistungen
+
 h.
 
 elektronisches Informationssystem HOOGAN (HOOGAN);
@@ -618,19 +624,6 @@ informatisiertes Zivilstandsregister (Infostar).
 
 RIPOL kann zusätzlich mit folgenden Informationssystemen elektronisch
 Daten austauschen:
-
-9
-10
-
-SR 0.362.2
-SR 510.411
-
-7
-
-361.0
-
-Polizeikoordination und Dienstleistungen
-
 a.
 
 ZEMIS;
@@ -687,7 +680,7 @@ Rechte der Betroffenen
 
 Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und
 Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom
-19. Juni 199211 über den Datenschutz.
+19. Juni 199213 über den Datenschutz.
 
 2 Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch bei fedpol oder einer Polizeibehörde
 des Kantons einzureichen. Umfasst das Gesuch auch Auskünfte über Ausschreibungen auf der Grundlage eines ausländischen Ersuchens, hat das Gesuch eine Zustimmung zur Rücksprache mit der ausländischen Behörde zu enthalten.
@@ -696,15 +689,8 @@ des Kantons einzureichen. Umfasst das Gesuch auch Auskünfte über Ausschreibung
 Behörde, welche die Daten eingetragen hat oder hat eintragen lassen, und eröffnen
 ihren Entscheid mit einer beschwerdefähigen Verfügung. Sie informieren fedpol
 über ihren Entscheid.
-Art. 14
 
-Informatiksicherheit
-
-1 Die Datenübermittlung an die schweizerischen Vertretungen mit konsularischen
-
-Aufgaben und ausländischen Interpol-Stellen erfolgt chiffriert.
-
-11
+13
 
 8
 
@@ -712,12 +698,19 @@ SR 235.1
 
 RIPOL-Verordnung
 
+Art. 14
+
 361.0
 
+Informatiksicherheit
+
+1 Die Datenübermittlung an die schweizerischen Vertretungen mit konsularischen
+
+Aufgaben und ausländischen Interpol-Stellen erfolgt chiffriert.
 2 Die Datensicherheit richtet sich nach den Bestimmungen der Verordnung vom
 
-14. Juni 199312 zum Bundesgesetz über den Datenschutz, der Verordnung vom
-9. Dezember 201113 über die Informatik und Telekommunikation in der Bundesverwaltung sowie nach den Weisungen des Bundesrates vom 1. Juli 201514 über die
+14. Juni 199314 zum Bundesgesetz über den Datenschutz, der Verordnung vom
+9. Dezember 201115 über die Informatik und Telekommunikation in der Bundesverwaltung sowie nach den Weisungen des Bundesrates vom 1. Juli 201516 über die
 IKT-Sicherheit in der Bundesverwaltung.
 3 Die beteiligten Behörden treffen in ihren Bereichen die gemäss den datenschutz-
 
@@ -765,45 +758,38 @@ aufbewahrt, jedoch höchstens bis zum 100. Altersjahr.
 d.
 
 Die Daten von Kindern, bei denen ein erhöhtes Risiko gegeben ist, dass sie
-entführt werden könnten oder von Personen, die eine solche Entführung
-begehen könnten, werden höchstens ein Jahr nach Eingabe aufbewahrt.
+entführt werden könnten oder von Personen, die eine solche Entführung begehen könnten, werden höchstens ein Jahr nach Eingabe aufbewahrt.
 
 3 Für ungeklärte Straftaten gelten folgende Bestimmungen:
 
-a.
-
-12
-13
 14
+15
+16
 
-Ausschreibungen werden revoziert wenn:
-1. die Täterschaft ermittelt werden konnte und keine Sache und/oder kein
-Fahrzeug mehr gesucht wird,
+9
 
 SR 235.11
 SR 172.010.58
 BBl 2015 5795
 
-9
-
 361.0
 
 Polizeikoordination und Dienstleistungen
 
-2.
-3.
-4.
-5.
-6.
-b.
+a.
 
-die Sache oder das Fahrzeug aufgefunden ist und nach keiner Täterschaft mehr gefahndet wird,
-die Täterschaft ermittelt und die gesuchte Sache und/oder das Fahrzeug
+Ausschreibungen werden revoziert wenn:
+1. die Täterschaft ermittelt werden konnte und keine Sache und/oder kein
+Fahrzeug mehr gesucht wird,
+2. die Sache oder das Fahrzeug aufgefunden ist und nach keiner Täterschaft mehr gefahndet wird,
+3. die Täterschaft ermittelt und die gesuchte Sache und/oder das Fahrzeug
 aufgefunden wurde,
-die Straftat verjährt ist,
-die Täterschaft ermittelt worden ist und nach keiner Sache und/oder
+4. die Straftat verjährt ist,
+5. die Täterschaft ermittelt worden ist und nach keiner Sache und/oder
 keinem Fahrzeug mehr gefahndet wird,
-die Ausschreibung irrtümlich erfasst wurde;
+6. die Ausschreibung irrtümlich erfasst wurde;
+
+b.
 
 Ist eine unter Buchstabe a Ziffer 1 bis 5 aufgeführte Voraussetzung eingetreten, so bleiben die Daten noch zwei Jahre abrufbar und werden dann automatisch im RIPOL gelöscht; ist die unter Buchstabe a Ziffer 6 aufgeführte
 Voraussetzung eingetreten, so bleiben die Daten noch einen Monat abrufbar
@@ -845,15 +831,14 @@ Finanzielle und technische Anforderungen
 1 Die beteiligten Kantone und die anderen am RIPOL angeschlossenen Behörden
 
 übernehmen die Anschaffungs- und Betriebskosten ihrer Geräte. Der Bund finanziert die Erschliessung und den Betrieb der Datenleitungen zu einem zentralen
-Anschlusspunkt (Hauptverteiler) am Kantonshauptort. Die Kantone übernehmen die
-Installations- und Betriebskosten für die Feinverteilung innerhalb der Kantone.
-
 10
 
 RIPOL-Verordnung
 
 361.0
 
+Anschlusspunkt (Hauptverteiler) am Kantonshauptort. Die Kantone übernehmen die
+Installations- und Betriebskosten für die Feinverteilung innerhalb der Kantone.
 2 Die für den bundesexternen Gebrauch vorgesehenen Datenstationen müssen den
 
 technischen Vorschriften für Computeranlagen des Bundes entsprechen. Das EJPD
@@ -875,7 +860,7 @@ Diese Verordnung tritt am 1. Dezember 2016 in Kraft.
 
 Polizeikoordination und Dienstleistungen
 
-Anhang 115
+Anhang 117
 (Art. 7)
 
 Berechtigung zur Bearbeitung oder Ansicht von im RIPOL gespeicherten Daten
@@ -914,7 +899,7 @@ Vollzugsstelle des Bundes für den Zivildienst
 PPSP
 VBZ
 
-15
+17
 
 12
 
@@ -1084,8 +1069,7 @@ A
 
 A
 
-Name Vater, Vorname Vater, Name Mutter,
-Vorname Mutter:
+Name Vater, Vorname Vater, Name Mutter, Vorname Mutter:
 
 M A
 
@@ -1456,9 +1440,9 @@ A
 
 A
 
-A
-
 13
+
+A
 
 361.0
 
@@ -1836,8 +1820,7 @@ A
 
 A
 
-Name Vater, Vorname Vater, Name Mutter,
-Vorname Mutter:
+Name Vater, Vorname Vater, Name Mutter, Vorname Mutter:
 
 M A
 
@@ -3030,8 +3013,7 @@ A
 
 A
 
-Auftragsbehörde, Telefon, PC-Nr., Referenz,
-Aktenzeichen:
+Auftragsbehörde, Telefon, PC-Nr., Referenz, Aktenzeichen:
 
 M A
 
@@ -3185,8 +3167,7 @@ A
 
 A
 
-International (SIS, IP), Datum internationale
-Ausschreibung:
+International (SIS, IP), Datum internationale Ausschreibung:
 
 M A
 
@@ -3590,6 +3571,9 @@ M M M M
 M
 
 Mitteilung
+
+17
+
 A
 
 A
@@ -3601,8 +3585,6 @@ M M M M M M M M M
 A
 
 A
-
-17
 
 361.0
 
@@ -5560,8 +5542,7 @@ A
 
 A
 
-Erfassung (Erfasser, Eingabedatum und -zeit),
-Dateiname Standard und Beschreibung zur Foto:
+Erfassung (Erfasser, Eingabedatum und -zeit), Dateiname Standard und Beschreibung zur Foto:
 
 M A
 
@@ -6347,8 +6328,7 @@ A
 
 A
 
-Erfassung (Erfasser, Eingabedatum und -zeit),
-Dateiname, Standard und Beschreibung zur Foto:
+Erfassung (Erfasser, Eingabedatum und -zeit), Dateiname, Standard und Beschreibung zur Foto:
 
 M A
 
@@ -6897,8 +6877,7 @@ A
 
 A
 
-Erfassung (Erfasser, Eingabedatum und -zeit),
-Dateiname, Standard und Beschreibung zur Foto:
+Erfassung (Erfasser, Eingabedatum und -zeit), Dateiname, Standard und Beschreibung zur Foto:
 
 M A
 
@@ -7666,12 +7645,12 @@ Anhang 2
 
 Aufhebung und Änderung anderer Erlasse
 I
-Die RIPOL-Verordnung vom 15. Oktober 200816 wird aufgehoben.
+Die RIPOL-Verordnung vom 15. Oktober 200818 wird aufgehoben.
 II
-…17
+…19
 
-16
-17
+18
+19
 
 [AS 2008 5013, 2009 6937 Anhang 4 Ziff. II 15, 2011 1031 Anhang 3 Ziff. 4, 2014 3789
 Ziff. I 4]
