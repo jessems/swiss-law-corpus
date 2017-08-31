@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 162.100"
 title: "Ordnung betreffend die Anstellungsverhältnisse bei der Bürgergemeinde der Stadt Basel"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20162.100/versions/4129/show_as_json"
+version: "2017-09-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20162.100/versions/4212/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5113"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordnung betreffend die Anstellungsverhältnisse bei der Bürgergemeinde der Stad
 
 (Anstellungsordnung)
 
-Vom 28. April 1998 (Stand 1. Januar 2009)
+Vom 28. April 1998 (Stand 1. September 2017)
 
 Der Bürgergemeinderat der Stadt Basel erlässt,
 
@@ -85,8 +85,10 @@ gestützt auf § 9 Abs. 1 Ziff. 6 des Gemeindegesetzes vom 17. Oktober 1984[^1] 
 
 - a) Veränderung der Organisationsstruktur, des betrieblichen Bedarfs oder des Stellenbildes ohne Möglichkeit der Unterbreitung eines anderen zumutbaren Angebotes
 - b) Langfristige Verhinderung an der Aufgabenerfüllung
-- c) Wiederholt ungenügende Leistungen, Verursachung schwerwiegender Störungen der Zusammenarbeit, Gefährdung oder Schädigung des Betriebes oder Dritter
-- d) Schwere oder fortgesetzte Pflichtverletzung.
+- c) \* Wiederholt ungenügende Leistungen
+- d) \* Gefährdung oder Schädigung des Betriebes oder Dritter
+- e) \* Zerrüttung der Zusammenarbeit
+- f) \* Schwere oder fortgesetzte Pflichtverletzung
 
 <sup>2</sup> … \*
 
@@ -102,7 +104,7 @@ gestützt auf § 9 Abs. 1 Ziff. 6 des Gemeindegesetzes vom 17. Oktober 1984[^1] 
 
 ###### § 11 Härtefälle
 
-<sup>1</sup> Liegt der stichhaltige Grund einer Kündigung nicht in einem Umstand, den die entlassene Person zu vertreten hat, können zur Vermeidung oder Linderung eines Härtefalles die gleichen Leistungen zugesprochen werden wie im Falle einer Kündigung ohne stichhaltigen Grund.
+<sup>1</sup> Liegt der stichhaltige Grund einer Kündigung in einem Umstand, den die entlassene Person nicht zu vertreten hat, können zur Vermeidung oder Linderung eines Härtefalls Leistungen bis zur Höhe von höchstens einem halben Jahreslohn zugesprochen werden. \*
 
 ###### § 12 \* Fristlose Kündigung
 
@@ -158,17 +160,19 @@ gestützt auf § 9 Abs. 1 Ziff. 6 des Gemeindegesetzes vom 17. Oktober 1984[^1] 
 
 ###### § 21 Lohnfortzahlung bei Krankheit und Unfall
 
-<sup>1</sup> Bei Arbeitsunfähigkeit infolge Krankheit oder Unfall besteht während 90 Tagen Anspruch auf 100 Prozent des Nettolohns. \*
+<sup>1</sup> Bei Arbeitsverhinderung infolge Krankheit oder Unfall besteht während 90 Tagen Anspruch auf Lohnfortzahlung des vertraglich vereinbarten Lohns. \*
 
-<sup>2</sup> Ab dem 91. Tag wird ein Taggeld in der Höhe von 80 Prozent des Bruttolohnes ausgerichtet. Im Krankheitsfall wird das Taggeld bis und mit 720stem Krankheitstag ausgerichtet. \*
+<sup>2</sup> Ab dem 91. Tag wird die Lohnfortzahlung ersetzt durch Taggeldleistungen aus der obligatorischen Unfallversicherung oder der Krankentaggeldversicherung in der Höhe von 80% des vertraglich vereinbarten Lohns. \*
 
-<sup>3</sup> Beruht die Arbeitsunfähigkeit auf einem Nichtberufsunfall, der infolge eines niedrigen Beschäftigungsgrades nicht unter das Versicherungsobligatorium gemäss Bundesgesetz fällt, besteht kein Anspruch auf ein Taggeld im Anschluss an die Lohnfortzahlung.
+<sup>3</sup> Im Krankheitsfall wird das Taggeld bis und mit 730stem Krankheitstag ausgerichtet. Der Anspruch auf Taggeldleistungen richtet sich im Übrigen nach den jeweils geltenden Versicherungsbedingungen. \*
 
-###### § 22 \* Alters- und Hinterlassenenvorsorge sowie andere Versicherungen
+<sup>4</sup> Beruht die Arbeitsunfähigkeit auf einem Nichtberufsunfall, der infolge eines niedrigen Beschäftigungsgrades nicht unter das Versicherungsobligatorium gemäss Bundesgesetz fällt, besteht kein Anspruch auf eine Taggeldleistung im Anschluss an die Lohnfortzahlung. \*
 
-<sup>1</sup> Die Bürgergemeinde sorgt für die ausreichende Versicherung ihrer Mitarbeiterinnen und Mitarbeiter gegen den Erwerbsausfall infolge von Krankheit, Alter, Tod und Invalidität sowie gegen die Folgen von Berufs- und Nichtberufsunfällen.
+###### § 22 Versicherungsschutz und Prämienfinanzierung \*
 
-<sup>2</sup> Die Mitarbeiterinnen und Mitarbeiter sind an den Prämien für diese Versicherungen bis maximal 50% beteiligt.
+<sup>1</sup> Die Bürgergemeinde sorgt für die ausreichende Versicherung ihrer Mitarbeiterinnen und Mitarbeiter gegen den Erwerbsausfall infolge von Krankheit, Alter, Tod und Invalidität sowie gegen die Folgen von Berufs- und Nichtberufsunfällen. \*
+
+<sup>2</sup> Die Mitarbeiterinnen und Mitarbeiter sind an den Prämien für diese Versicherungen bis maximal 50% beteiligt. \*
 
 ###### § 23 \* Nebenbeschäftigungen
 
@@ -247,12 +251,21 @@ KB 06.05.1998
 | 16.09.2008 | 01.01.2009 | § 17 | Titel geändert | - |
 | 16.09.2008 | 01.01.2009 | § 17 Abs. 2 | eingefügt | - |
 | 16.09.2008 | 01.01.2009 | § 18 | Titel geändert | - |
-| 16.09.2008 | 01.01.2009 | § 21 Abs. 1 | geändert | - |
-| 16.09.2008 | 01.01.2009 | § 21 Abs. 2 | geändert | - |
-| 16.09.2008 | 01.01.2009 | § 22 | totalrevidiert | - |
+| 16.09.2008 | 01.01.2009 | § 22 Abs. 1 | geändert | - |
+| 16.09.2008 | 01.01.2009 | § 22 Abs. 2 | geändert | - |
 | 16.09.2008 | 01.01.2009 | § 23 | totalrevidiert | - |
 | 16.09.2008 | 01.01.2009 | § 24 Abs. 1 | geändert | - |
 | 16.09.2008 | 01.01.2009 | § 27 | totalrevidiert | - |
+| 28.03.2017 | 01.09.2017 | § 9 Abs. 1, lit. c) | geändert | KB 24.05.2017 |
+| 28.03.2017 | 01.09.2017 | § 9 Abs. 1, lit. d) | geändert | KB 24.05.2017 |
+| 28.03.2017 | 01.09.2017 | § 9 Abs. 1, lit. e) | eingefügt | KB 24.05.2017 |
+| 28.03.2017 | 01.09.2017 | § 9 Abs. 1, lit. f) | eingefügt | KB 24.05.2017 |
+| 28.03.2017 | 01.09.2017 | § 11 Abs. 1 | geändert | KB 24.05.2017 |
+| 28.03.2017 | 01.09.2017 | § 21 Abs. 1 | geändert | KB 24.05.2017 |
+| 28.03.2017 | 01.09.2017 | § 21 Abs. 2 | geändert | KB 24.05.2017 |
+| 28.03.2017 | 01.09.2017 | § 21 Abs. 3 | geändert | KB 24.05.2017 |
+| 28.03.2017 | 01.09.2017 | § 21 Abs. 4 | eingefügt | KB 24.05.2017 |
+| 28.03.2017 | 01.09.2017 | § 22 | Titel geändert | KB 24.05.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -271,10 +284,15 @@ KB 06.05.1998
 | § 8 Abs. 3 | 16.09.2008 | 01.01.2009 | geändert | - |
 | § 9 | 16.09.2008 | 01.01.2009 | Titel geändert | - |
 | § 9 Abs. 1 | 16.09.2008 | 01.01.2009 | geändert | - |
+| § 9 Abs. 1, lit. c) | 28.03.2017 | 01.09.2017 | geändert | KB 24.05.2017 |
+| § 9 Abs. 1, lit. d) | 28.03.2017 | 01.09.2017 | geändert | KB 24.05.2017 |
+| § 9 Abs. 1, lit. e) | 28.03.2017 | 01.09.2017 | eingefügt | KB 24.05.2017 |
+| § 9 Abs. 1, lit. f) | 28.03.2017 | 01.09.2017 | eingefügt | KB 24.05.2017 |
 | § 9 Abs. 2 | 16.09.2008 | 01.01.2009 | aufgehoben | - |
 | § 9 Abs. 3 | 16.09.2008 | 01.01.2009 | geändert | - |
 | § 10 | 16.09.2008 | 01.01.2009 | Titel geändert | - |
 | § 10 Abs. 1 | 16.09.2008 | 01.01.2009 | geändert | - |
+| § 11 Abs. 1 | 28.03.2017 | 01.09.2017 | geändert | KB 24.05.2017 |
 | § 12 | 16.09.2008 | 01.01.2009 | totalrevidiert | - |
 | § 12. a | 16.09.2008 | 01.01.2009 | eingefügt | - |
 | § 13 | 16.09.2008 | 01.01.2009 | totalrevidiert | - |
@@ -285,9 +303,13 @@ KB 06.05.1998
 | § 17 Abs. 1 | 14.06.2005 | 01.07.2005 | geändert | - |
 | § 17 Abs. 2 | 16.09.2008 | 01.01.2009 | eingefügt | - |
 | § 18 | 16.09.2008 | 01.01.2009 | Titel geändert | - |
-| § 21 Abs. 1 | 16.09.2008 | 01.01.2009 | geändert | - |
-| § 21 Abs. 2 | 16.09.2008 | 01.01.2009 | geändert | - |
-| § 22 | 16.09.2008 | 01.01.2009 | totalrevidiert | - |
+| § 21 Abs. 1 | 28.03.2017 | 01.09.2017 | geändert | KB 24.05.2017 |
+| § 21 Abs. 2 | 28.03.2017 | 01.09.2017 | geändert | KB 24.05.2017 |
+| § 21 Abs. 3 | 28.03.2017 | 01.09.2017 | geändert | KB 24.05.2017 |
+| § 21 Abs. 4 | 28.03.2017 | 01.09.2017 | eingefügt | KB 24.05.2017 |
+| § 22 | 28.03.2017 | 01.09.2017 | Titel geändert | KB 24.05.2017 |
+| § 22 Abs. 1 | 16.09.2008 | 01.01.2009 | geändert | - |
+| § 22 Abs. 2 | 16.09.2008 | 01.01.2009 | geändert | - |
 | § 23 | 16.09.2008 | 01.01.2009 | totalrevidiert | - |
 | § 24 Abs. 1 | 16.09.2008 | 01.01.2009 | geändert | - |
 | § 27 | 16.09.2008 | 01.01.2009 | totalrevidiert | - |
