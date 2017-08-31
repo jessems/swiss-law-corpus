@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/827_857_845"
 title: "Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG)"
 short: "IVG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20170101-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 831.20
 
 (IVG)1
-vom 19. Juni 1959 (Stand am 1. Januar 2017)
+vom 19. Juni 1959 (Stand am 1. September 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 112 Absatz 1 und 112b Absatz 1 der Bundesverfassung2,3
@@ -216,7 +216,7 @@ Rentenversicherung anbieten;
 g.
 
 der Unfallversicherer nach Artikel 58 des Bundesgesetzes vom 20. März
-198125 über die Unfallversicherung;
+198125 über die Unfallversicherung (UVG);
 
 h.
 
@@ -973,10 +973,9 @@ Art. 14bis 94
 
 Kostenvergütung für stationäre Behandlungen95
 
-Die Kostenvergütung für stationäre Behandlungen im Sinne von Artikel 14 Absätze 1 und 2, die in einem nach Artikel 39 des Bundesgesetzes vom 18. März 199496
-über die Krankenversicherung zugelassenen Spital erbracht werden, wird zu
-80 Prozent durch die Versicherung und zu 20 Prozent durch den Wohnkanton des
-Versicherten geleistet. Der Wohnkanton entrichtet seinen Anteil direkt dem Spital.
+Die Kostenvergütung für stationäre Behandlungen im Sinne von Artikel 14 Absätze 1 und 2, die in einem nach Artikel 39 KVG96 zugelassenen Spital erbracht werden, wird zu 80 Prozent durch die Versicherung und zu 20 Prozent durch den
+Wohnkanton des Versicherten geleistet. Der Wohnkanton entrichtet seinen Anteil
+direkt dem Spital.
 
 IIbis.97 Die Integrationsmassnahmen zur Vorbereitung
 auf die berufliche Eingliederung
@@ -1548,7 +1547,7 @@ Höhe des Taggeldes
 
 1 Der Höchstbetrag des Taggeldes entspricht dem Höchstbetrag des versicherten
 
-Tagesverdienstes nach dem Bundesgesetz vom 20. März 1981142 über die Unfallversicherung.
+Tagesverdienstes nach dem UVG142.
 2 Das Taggeld wird gekürzt, soweit es das massgebende Erwerbseinkommen ein-
 
 schliesslich der gesetzlichen Kinder- und Ausbildungszulagen übersteigt.143
@@ -3186,9 +3185,8 @@ den mit der Durchführung des Bundesgesetzes vom 12. Juni 1959301 über
 den Wehrpflichtersatz betrauten Behörden, nach Artikel 24 des genannten Gesetzes;
 
 c.302 dem Nachrichtendienst des Bundes (NDB) oder den Sicherheitsorganen der
-Kantone zuhanden des NDB, wenn die Voraussetzungen von Artikel 13a des
-Bundesgesetzes vom 21. März 1997303 über Massnahmen zur Wahrung der
-inneren Sicherheit erfüllt sind.
+Kantone zuhanden des NDB, wenn eine konkrete Bedrohung der inneren
+oder äusseren Sicherheit nach Artikel 19 Absatz 2 des Nachrichtendienstgesetzes vom 25. September 2015303 gegeben ist.
 2 Im Übrigen ist Artikel 50a AHVG304 mit seinen Abweichungen vom ATSG sinngemäss anwendbar.
 
 Art. 66b305
@@ -3220,6 +3218,7 @@ lagen im Einzelfall zu.
 
 301
 302
+
 303
 304
 305
@@ -3231,9 +3230,9 @@ lagen im Einzelfall zu.
 46
 
 SR 661
-Eingefügt durch Anhang Ziff. 9 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-SR 120
+Eingefügt durch Anhang Ziff. 9 des BG vom 23. Dez. 2011 (AS 2012 3745;
+BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 15 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+SR 121
 SR 831.10
 Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2685; BBl 1999 4983).
