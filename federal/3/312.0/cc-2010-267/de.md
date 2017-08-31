@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO)"
 short: "StPO"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20170101-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Schweizerische Strafprozessordnung
 312.0
 
 (Strafprozessordnung, StPO)
-vom 5. Oktober 2007 (Stand am 1. Januar 2017)
+vom 5. Oktober 2007 (Stand am 1. September 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 123 Absatz 1 der Bundesverfassung1,
@@ -6587,10 +6587,7 @@ oder mit Auflagen erteilen oder eine Ergänzung der Akten oder weitere Abklärun
 verlangen.
 4 Die Genehmigung äussert sich ausdrücklich darüber, ob es erlaubt ist:
 
-a.
-
-Urkunden zum Aufbau oder zur Aufrechterhaltung einer Legende herzustellen oder zu verändern;
-
+a.114 Urkunden zum Aufbau oder zur Aufrechterhaltung einer Legende herzustellen oder zu verändern;
 b.
 
 die Anonymität zuzusichern;
@@ -6626,8 +6623,11 @@ Einsatzes der direkten Weisungsbefugnis der Führungsperson. Während des Einsat
 
 a.
 
+114
+
 Sie instruiert die verdeckte Ermittlerin oder den verdeckten Ermittler detailliert und fortlaufend über Auftrag und Befugnisse sowie über den Umgang
 mit der Legende.
+Die Änd. betrifft nur den französischen Text (AS 2017 4095).
 
 93
 
@@ -6683,7 +6683,7 @@ Einsatz bei der Verfolgung von Delikten
 gegen das Betäubungsmittelgesetz
 
 Verdeckte Ermittlerinnen und Ermittler sind nicht nach den Artikeln 19 sowie 20–22
-des Betäubungsmittelgesetzes vom 3. Oktober 1951114 strafbar, soweit sie im Rahmen einer genehmigten verdeckten Ermittlung handeln.
+des Betäubungsmittelgesetzes vom 3. Oktober 1951115 strafbar, soweit sie im Rahmen einer genehmigten verdeckten Ermittlung handeln.
 Art. 295
 
 Vorzeigegeld
@@ -6693,7 +6693,7 @@ Vorzeigegeld
 Scheingeschäfte und die Dokumentation der wirtschaftlichen Leistungsfähigkeit
 benötigten Geldbeträge in der erforderlichen Menge und Art zur Verfügung stellen.
 
-114
+115
 
 94
 
@@ -6774,7 +6774,7 @@ laufen.
 
 Strafprozessrecht
 
-5a. Abschnitt:115 Verdeckte Fahndung
+5a. Abschnitt:116 Verdeckte Fahndung
 Art. 298a
 
 Begriff
@@ -6822,7 +6822,7 @@ Beendigung und Mitteilung
 
 unverzüglich, wenn:
 
-115
+116
 
 96
 
@@ -6948,14 +6948,14 @@ Form des Strafantrags
 strafbehörde schriftlich einzureichen oder mündlich zu Protokoll zu geben.
 2 Verzicht und Rückzug des Strafantrags bedürfen der gleichen Form.
 
-Art. 305116
+Art. 305117
 
-Information des Opfers und Meldung117
+Information des Opfers und Meldung118
 
 1 Die Polizei und die Staatsanwaltschaft informieren das Opfer bei der jeweils ersten
 
 Einvernahme umfassend über seine Rechte und Pflichten im Strafverfahren.
-2 Sie informieren bei gleicher Gelegenheit zudem über:118
+2 Sie informieren bei gleicher Gelegenheit zudem über:119
 
 a.
 
@@ -6969,19 +6969,19 @@ c.
 
 die Frist für die Einreichung von Gesuchen um Entschädigung und Genugtuung;
 
-d.119 das Recht nach Artikel 92a StGB, zu verlangen, über Entscheide und Tatsachen zum Straf- und Massnahmenvollzug der verurteilten Person informiert zu werden.
+d.120 das Recht nach Artikel 92a StGB, zu verlangen, über Entscheide und Tatsachen zum Straf- und Massnahmenvollzug der verurteilten Person informiert zu werden.
 3 Sie melden Name und Adresse des Opfers einer Beratungsstelle, sofern dieses
 
 damit einverstanden ist.
-116
+117
 
 Fassung gemäss Anhang Ziff. II 7 des Strafbehördenorganisationsgesetzes vom
 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-117 Fassung gemäss Ziff. I 3 des BG vom 26. Sept. 2014 über das Informationsrecht des
-Opfers, in Kraft seit 1. Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
 118 Fassung gemäss Ziff. I 3 des BG vom 26. Sept. 2014 über das Informationsrecht des
 Opfers, in Kraft seit 1. Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
-119 Eingefügt durch Ziff. I 3 des BG vom 26. Sept. 2014 über das Informationsrecht des
+119 Fassung gemäss Ziff. I 3 des BG vom 26. Sept. 2014 über das Informationsrecht des
+Opfers, in Kraft seit 1. Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
+120 Eingefügt durch Ziff. I 3 des BG vom 26. Sept. 2014 über das Informationsrecht des
 Opfers, in Kraft seit 1. Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
 
 98
@@ -7226,7 +7226,7 @@ Art. 316
 
 schaft die antragstellende und die beschuldigte Person zu einer Verhandlung vorladen mit dem Ziel, einen Vergleich zu erzielen. Bleibt die antragstellende Person aus,
 so gilt der Strafantrag als zurückgezogen.
-2 Kommt eine Strafbefreiung wegen Wiedergutmachung nach Artikel 53 StGB120 in
+2 Kommt eine Strafbefreiung wegen Wiedergutmachung nach Artikel 53 StGB121 in
 
 Frage, so lädt die Staatsanwaltschaft die geschädigte und die beschuldigte Person zu
 einer Verhandlung ein mit dem Ziel, eine Wiedergutmachung zu erzielen.
@@ -7247,7 +7247,7 @@ Schlusseinvernahme
 In umfangreichen und komplizierten Vorverfahren befragt die Staatsanwaltschaft die
 beschuldigte Person vor Abschluss der Untersuchung nochmals in einer Schlusseinvernahme und fordert sie auf, zu den Ergebnissen Stellung zu nehmen.
 
-120
+121
 
 102
 
@@ -7921,7 +7921,7 @@ Privatklägerschaft;
 
 c.
 
-Dritte, die von einer beantragten Einziehung (Art. 69–73 StGB121) betroffen
+Dritte, die von einer beantragten Einziehung (Art. 69–73 StGB122) betroffen
 sind;
 
 d.
@@ -7938,7 +7938,7 @@ Abschluss der Parteiverhandlungen
 
 letzte Wort.
 2 Anschliessend erklärt die Verfahrensleitung die Parteiverhandlungen für geschlossen.
-121
+122
 
 SR 311.0
 
@@ -8020,7 +8020,7 @@ Strafprozessordnung
 312.0
 
 2 Jede dieser Strafen kann mit einer Massnahme nach den Artikeln 66 und 67e–73
-StGB122 verbunden werden.123
+StGB123 verbunden werden.124
 3 Strafen
 
 nach Absatz 1 Buchstaben b–d können miteinander verbunden werden,
@@ -8092,8 +8092,8 @@ Einsprache
 
 lich Einsprache erheben:
 
-122
 123
+124
 
 a.
 
@@ -8514,11 +8514,11 @@ Voraussetzungen und Zuständigkeit
 
 1 Kann
 
-eine Friedensbürgschaft nach Artikel 66 StGB124 nicht im Rahmen des
+eine Friedensbürgschaft nach Artikel 66 StGB125 nicht im Rahmen des
 Strafverfahrens gegen die beschuldigte Person angeordnet werden, so findet ein
 selbstständiges Verfahren statt.
 
-124
+125
 
 SR 311.0
 
@@ -8541,7 +8541,7 @@ Verfahren
 1 Die Staatsanwaltschaft befragt die beteiligten Personen und übermittelt anschlies-
 
 send die Akten dem Zwangsmassnahmengericht. Dieses ordnet die in Artikel 66
-StGB125 genannten Massnahmen an. Gegen die Anordnung von Haft kann die betroffene Person bei der Beschwerdeinstanz Beschwerde führen.
+StGB126 genannten Massnahmen an. Gegen die Anordnung von Haft kann die betroffene Person bei der Beschwerdeinstanz Beschwerde führen.
 2 Die bedrohte Person hat die gleichen Rechte wie die Privatklägerschaft. Sie kann
 
 in begründeten Fällen verpflichtet werden, für die Kosten des Verfahrens und für
@@ -8562,8 +8562,8 @@ Voraussetzungen und Verfahren
 
 1 Ist eine beschuldigte Person schuldunfähig und kommt eine Anwendung der Arti-
 
-kel 19 Absatz 4 oder 263 StGB126 nicht in Betracht, so beantragt die Staatsanwaltschaft dem erstinstanzlichen Gericht schriftlich eine Massnahme nach den Artikeln
-59–61, 63, 64, 67, 67b oder 67e StGB, ohne vorher das Verfahren wegen Schuldunfähigkeit einzustellen.127
+kel 19 Absatz 4 oder 263 StGB127 nicht in Betracht, so beantragt die Staatsanwaltschaft dem erstinstanzlichen Gericht schriftlich eine Massnahme nach den Artikeln
+59–61, 63, 64, 67, 67b oder 67e StGB, ohne vorher das Verfahren wegen Schuldunfähigkeit einzustellen.128
 2 Das erstinstanzliche Gericht kann mit Rücksicht auf den Gesundheitszustand oder
 
 zum Schutz der Persönlichkeit der beschuldigten Person:
@@ -8575,9 +8575,9 @@ b.
 
 die Öffentlichkeit von den Verhandlungen ausschliessen.
 
-125
 126
 127
+128
 
 120
 
@@ -8707,11 +8707,11 @@ Sanktion nicht anfechten.
 
 3 Nach dem Tode der beschuldigten oder verurteilten Person oder der Privatkläger-
 
-schaft können die Angehörigen im Sinne von Artikel 110 Absatz 1 StGB128 in der
+schaft können die Angehörigen im Sinne von Artikel 110 Absatz 1 StGB129 in der
 Reihenfolge der Erbberechtigung ein Rechtsmittel ergreifen oder das Rechtsmittelverfahren weiterführen, soweit sie in ihren rechtlich geschützten Interessen betroffen
 sind.
 
-128
+129
 
 122
 
@@ -9254,7 +9254,7 @@ die Kosten-, Entschädigungs- und Genugtuungsfolgen angefochten sind;
 
 e.
 
-Massnahmen im Sinne der Artikel 66–73 StGB129 angefochten sind.
+Massnahmen im Sinne der Artikel 66–73 StGB130 angefochten sind.
 
 2 Mit dem Einverständnis der Parteien kann die Verfahrensleitung das schriftliche
 
@@ -9281,7 +9281,7 @@ Säumnis der Parteien
 sie erklärt hat:
 a.
 
-129
+130
 
 der mündlichen Berufungsverhandlung unentschuldigt fernbleibt und sich
 auch nicht vertreten lässt;
@@ -9366,7 +9366,7 @@ sich in einem anderen Strafverfahren erweist, dass durch eine strafbare
 Handlung auf das Ergebnis des Verfahrens eingewirkt worden ist; eine Verurteilung ist nicht erforderlich; ist das Strafverfahren nicht durchführbar, so
 kann der Beweis auf andere Weise erbracht werden.
 
-2 Die Revision wegen Verletzung der Konvention vom 4. November 1950130 zum
+2 Die Revision wegen Verletzung der Konvention vom 4. November 1950131 zum
 
 Schutze der Menschenrechte und Grundfreiheiten (EMRK) kann verlangt werden,
 wenn:
@@ -9422,7 +9422,7 @@ lungnahme ein.
 
 lichen Massnahmen, soweit sie nicht nach Artikel 388 der Verfahrensleitung obliegen.
 
-130
+131
 
 SR 0.101
 
@@ -9605,7 +9605,7 @@ Grundsätze
 Verfahrenskosten werden vom Bund oder dem Kanton getragen, der das
 Verfahren geführt hat; abweichende Bestimmungen dieses Gesetzes bleiben vorbehalten.
 
-2 und 3 …131
+2 und 3 …132
 
 Art. 424
 
@@ -9650,7 +9650,7 @@ b.
 
 für Übersetzungen anfielen, die durch die Fremdsprachigkeit der beschuldigten Person nötig wurden.
 
-131
+132
 
 134
 
@@ -9969,7 +9969,7 @@ Vollzug von Strafen und Massnahmen
 1 Bund und Kantone bestimmen die für den Vollzug von Strafen und Massnahmen
 
 zuständigen Behörden sowie das entsprechende Verfahren; besondere Regelungen in
-diesem Gesetz und im StGB132 bleiben vorbehalten.
+diesem Gesetz und im StGB133 bleiben vorbehalten.
 2 Die Vollzugsbehörde erlässt einen Vollzugsbefehl.
 3 Rechtskräftige Freiheitsstrafen und freiheitsentziehende Massnahmen sind sofort
 
@@ -10017,7 +10017,7 @@ Vollstreckungsverjährung
 1 Verjährte Strafen dürfen nicht vollstreckt werden.
 2 Die Vollzugsbehörde prüft von Amtes wegen, ob die Strafe verjährt ist.
 
-132
+133
 
 SR 311.0
 
@@ -10041,7 +10041,7 @@ und weitere finanzielle Leistungen
 
 1 Verfahrenskosten, Geldstrafen, Bussen und weitere im Zusammenhang mit einem
 
-Strafverfahren zu erbringende finanzielle Leistungen werden nach den Bestimmungen des SchKG133 eingetrieben.
+Strafverfahren zu erbringende finanzielle Leistungen werden nach den Bestimmungen des SchKG134 eingetrieben.
 2 Forderungen aus Verfahrenskosten verjähren in 10 Jahren seit Eintritt der Rechts-
 
 kraft des Kostenentscheides. Der Verzugszins beträgt 5 Prozent.
@@ -10059,7 +10059,7 @@ Art. 443
 Vollstreckung der Strafurteile im Zivilpunkt
 
 Soweit das Urteil Zivilansprüche betrifft, wird es nach Massgabe des am Ort der
-Vollstreckung geltenden Zivilprozessrechts und des SchKG134 vollstreckt.
+Vollstreckung geltenden Zivilprozessrechts und des SchKG135 vollstreckt.
 Art. 444
 
 Amtliche Bekanntmachungen
@@ -10073,8 +10073,8 @@ Art. 445
 Der Bundesrat und, soweit sie dafür zuständig sind, die Kantone erlassen die zum
 Vollzug dieses Gesetzes notwendigen Ausführungsbestimmungen.
 
-133
 134
+135
 
 140
 
@@ -10217,7 +10217,7 @@ dieses Gesetzes bei einem erstinstanzlichen Gericht hängig sind, werden bis zum
 Abschluss des erstinstanzlichen Verfahrens nach bisherigem Recht, vom bisher
 zuständigen Gericht, fortgeführt.
 
-5. Abschnitt:135
+5. Abschnitt:136
 Übergangsbestimmung zur Änderung vom 28. September 2012
 Art. 456a
 In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses
@@ -10228,13 +10228,13 @@ Art. 457
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2011136
+Datum des Inkrafttretens: 1. Januar 2011137
 
-135
+136
 
 Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in
 Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
-136 BRB vom 31. März 2010
+137 BRB vom 31. März 2010
 
 143
 
@@ -10250,26 +10250,26 @@ I
 Die nachstehenden Bundesgesetze werden aufgehoben:
 1.
 
-Bundesgesetz vom 15. Juni 1934137 über die Bundesstrafrechtspflege;
+Bundesgesetz vom 15. Juni 1934138 über die Bundesstrafrechtspflege;
 
 2.
 
-Bundesgesetz vom 20. Juni 2003138 über die verdeckte Ermittlung.
+Bundesgesetz vom 20. Juni 2003139 über die verdeckte Ermittlung.
 
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…139
+…140
 
-137
+138
 
 [BS 3 303; AS 1971 777 Ziff. III 4, 1974 1857 Anhang Ziff. 2, 1978 688 Art. 88 Ziff. 4,
 1979 1170, 1992 288 Anhang Ziff. 15 2465 Anhang Ziff. 2, 1993 1993, 1997 2465 Anhang Ziff. 7, 2000 505 Ziff. I 3 2719 Ziff. II 3 2725 Ziff. II, 2001 118 Ziff. I 3 3071
 Ziff. II 1 3096 Anhang Ziff. 2 3308, 2003 2133 Anhang Ziff. 9, 2004 1633 Ziff. I 4,
 2005 5685 Anhang Ziff. 19, 2006 1205 Anhang Ziff. 10, 2007 6087, 2008 1607 Anhang
 Ziff. 1 4989 Anhang 1 Ziff. 6 5463 Anhang Ziff. 3, 2009 6605 Anhang Ziff. II 3]
-138 [AS 2004 1409, 2006 2197 Anhang Ziff. 29, 2007 5437 Anhang Ziff. II 6, 2006 5437
+139 [AS 2004 1409, 2006 2197 Anhang Ziff. 29, 2007 5437 Anhang Ziff. II 6, 2006 5437
 Art. 2 Ziff. 2. AS 2010 1881 Anhang 1 Ziff. I 2]
-139 Die Änderungen können unter AS 2010 1881 konsultiert werden.
+140 Die Änderungen können unter AS 2010 1881 konsultiert werden.
 
 144
 
@@ -10282,8 +10282,8 @@ Anhang 2
 
 Koordinationsbestimmungen
 1. Koordination von Artikel 305 Absatz 2 Buchstabe b
-Strafprozessordnung mit dem neuen Opferhilfegesetz140
-Unabhängig davon, ob das neue Opferhilfegesetz vom 23. März 2007141 (neues
+Strafprozessordnung mit dem neuen Opferhilfegesetz141
+Unabhängig davon, ob das neue Opferhilfegesetz vom 23. März 2007142 (neues
 OHG) oder die Strafprozessordnung vom 5. Oktober 2007 (StPO) zuerst in Kraft
 tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Artikel 305 Absatz 2 Buchstabe b StPO wie folgt geändert:
 …
@@ -10293,16 +10293,16 @@ Unabhängig davon, ob das neue OHG oder die StPO zuerst in Kraft tritt, wird mit
 Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Ziffer 9 des Anhangs 1 der StPO gegenstandslos und das neue OHG wird
 gemäss Ziffer 10 des Anhangs 1 der StPO geändert.
 
-3. Koordination des Militärstrafprozesses vom 23. März 1979142
+3. Koordination des Militärstrafprozesses vom 23. März 1979143
 (Anhang 1 Ziffer 12) mit dem neuen OHG
 Unabhängig davon, ob das neue OHG oder die StPO zuerst in Kraft tritt, werden
 mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem
 Inkrafttreten die Artikel 84a, 104 Absatz 3 und 118 Absatz 2 von Ziffer 12 des Anhangs 1 der StPO wie folgt geändert:
 …
 
-140
 141
 142
+143
 
 Das neue OHG trat am 1. Jan. 2009 in Kraft.
 SR 312.5
