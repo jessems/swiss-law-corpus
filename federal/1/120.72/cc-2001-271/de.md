@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/271"
 title: "Verordnung vom 27. Juni 2001 über das Sicherheitswesen in Bundesverantwortung (VSB)"
 short: "VSB"
 lang: "de"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/271/20140801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-271-20140801-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/271/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-271-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 120.72
 
 (VSB)
-vom 27. Juni 2001 (Stand am 1. August 2014)
+vom 27. Juni 2001 (Stand am 1. September 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 23 Absatz 1, 29 und 30 des Bundesgesetzes vom
@@ -41,18 +41,26 @@ Gebäude ausüben, in denen Bundesbehörden untergebracht sind.
 
 lichen kantonalen und kommunalen Instanzen, ausländischen Schutzorganisationen
 und privaten Sicherheitsfirmen. Er arbeitet zusammen mit Personen in den Verwaltungen, in der Armee und bei Privaten.
-Art. 3
+4 Er kann zur Überwachung von Gebäuden des Bundes private Schutzdienste ein-
 
-Einsatz privater Schutzdienste
+setzen, sofern das eigene Personal dafür nicht ausreicht.2
+Art. 33
 
-1 Die
+Ausübung des Hausrechts
 
-in Artikel 23 Absatz 2 BWIS genannten Bundesstellen können für ihre
-Schutzaufgaben private Schutzdienste beiziehen.
+1 Das Hausrecht wird in Gebäuden, in welchen Bundesbehörden untergebracht sind,
 
+von den Vorsteherinnen und Vorstehern der untergebrachten Departemente, Gruppen,
+Ämter oder anderen Bundesbehörden ausgeübt.
 AS 2001 1741
 1
 SR 120
+2
+Eingefügt durch Anhang 4 Ziff. II 2 der Nachrichtendienstverordnung vom 16. Aug. 2017,
+in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+3
+Fassung gemäss Anhang 4 Ziff. II 2 der Nachrichtendienstverordnung vom 16. Aug. 2017,
+in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 
 1
 
@@ -60,18 +68,8 @@ SR 120
 
 Sicherheit der Eidgenossenschaft
 
-2 Der Dienst kann private Schutzdienste einsetzen:
-
-a.
-
-für die Überwachung von Gebäuden des Bundes, wenn das eigene Personal
-verstärkt werden muss;
-
-b.
-
-für Anlässe des Bundes, gegebenenfalls zur Verstärkung der Polizei.
-
-3 …2
+2 Diese treffen in Absprache mit dem Dienst die geeigneten Schutzmassnahmen.
+3 Sie können für ihre Schutzaufgaben private Schutzdienste beiziehen.
 
 Art. 4
 
@@ -122,23 +120,14 @@ Verwaltungseinheit durchzusetzen. Für die Durchführung der Sicherheitsmassnahm
 
 massnahmen zum Schutz von Personen und Gebäuden anordnen.
 
-2
-
-2
-
-Aufgehoben durch Art. 17 der V vom 31. Okt. 2007 über den Einsatz privater
-Sicherheitsfirmen, mit Wirkung seit 1. Dez. 2007 (AS 2007 5225).
-
-Sicherheitswesen in Bundesverantwortung. V
-
-120.72
-
 3. Abschnitt: Aufgaben
 Art. 6
 
 Personenschutz im Inland
 
 1 Der Dienst sorgt für den Schutz folgender Personen:
+
+2
 
 a.
 
@@ -161,49 +150,73 @@ e.
 
 besonders gefährdete Bedienstete des Bundes;
 
-f.
+Sicherheitswesen in Bundesverantwortung. V
 
-Personen mit diplomatischem oder konsularischem Status sowie andere
-völkerrechtlich geschützte Personen.3
+120.72
+
+Personen mit diplomatischem oder konsularischem Status sowie andere völkerrechtlich geschützte Personen.4
+
+f.
 
 1bis Der Schutz der Personen nach Absatz 1 ist wie folgt gewährleistet:
 
 a.
 
-für Personen nach den Buchstaben a sowie c–f: vom Antritt der Funktion bis
-zur Beendigung der Funktion, falls eine Gefährdung im Zusammenhang mit
-der Ausübung der Funktion besteht;
+für Personen nach den Buchstaben a und c–e: vom Antritt bis zur Beendigung
+der Funktion, falls eine Gefährdung im Zusammenhang mit der Ausübung der
+Funktion besteht;
 
 b.
 
-für Personen nach Buchstabe b: von der Wahl bis ein Jahr nach dem Ausscheiden aus dem Amt.4
+für Personen nach Buchstabe b: von der Wahl bis ein Jahr nach dem Ausscheiden aus dem Amt;
 
-1ter Das Eidgenössische Justiz- und Polizeidepartement (EJPD) kann in Absprache mit
+c.
 
-der zuständigen Organisationseinheit und dem Eidgenössischen Finanzdepartement
-(EFD) im Einzelfall eine Verlängerung der Schutzmassnahmen anordnen, wenn nach
-Ablauf der Schutzdauer nach Absatz 1bis aufgrund der ehemaligen Funktion weiterhin
-eine Gefährdung besteht.5
+für Personen nach Buchstabe f: gemäss den völkerrechtlichen Verpflichtungen, den internationalen Gepflogenheiten und dem Gaststaatgesetz vom
+22. Juni 20075.6
+
+1ter Das Eidgenössische Justiz- und Polizeidepartement (EJPD) kann in begründeten
+
+Fällen in Absprache mit der zuständigen Organisationseinheit und dem Bundesamt
+für Bauten und Logistik (BBL) eine Verlängerung der Schutzmassnahmen anordnen,
+wenn nach Ablauf der Schutzdauer nach Absatz 1bis aufgrund der ehemaligen Funktion weiterhin eine Gefährdung besteht.7
 2 Der Dienst beurteilt die Gefährdung und bereitet Sicherheitsmassnahmen vor. Er
 
 ordnet die Massnahmen an und führt sie durch, soweit er in Gebäuden des Bundes
 eigenes Personal eingesetzt hat. Wenn das eigene Personal nicht genügend Schutz
 bieten kann, beauftragt er das zuständige Polizeikommando oder private Schutzdienste und koordiniert die Schutzmassnahmen, wenn mehrere Stellen beauftragt
-werden müssen.6
+werden müssen.8
 3 Ausserhalb der bundeseigenen Gebäude arbeitet er mit den zuständigen Polizei-
 
 kommandos zusammen oder beauftragt private Schutzdienste. Wenn mehrere Stellen
 beauftragt werden müssen, koordiniert der Dienst die Schutzmassnahmen und achtet
 darauf, dass die Ausführung dieser Massnahmen seinem Auftrag entspricht.
+4 Sind zum Schutz der Personen nach Absatz 1 Buchstaben b–f bauliche und tech-
 
-3
+nische Sicherheitsmassnahmen erforderlich, so berät der Dienst die gefährdeten
+Personen. Der Bund kann die damit verbundenen Kosten ganz oder teilweise übernehmen.9
+5 Private müssen die Kosten für Schutzmassnahmen im Rahmen von Anlässen, an die
+
+sie gefährdete Personen einladen, selber tragen; vorbehalten bleibt Artikel 4 Absatz 1
+
 4
 5
 6
 
+7
+
+8
+9
+
 Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2291).
-Eingefügt durch Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2291).
-Eingefügt durch Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2291).
+SR 192.12
+Eingefügt durch Ziff. I der V vom 2. Juli 2014 (AS 2014 2291). Fassung gemäss Anhang 4
+Ziff. II 2 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017
+(AS 2017 4151).
+Eingefügt durch Ziff. I der V vom 2. Juli 2014 (AS 2014 2291). Fassung gemäss Anhang 4
+Ziff. II 2 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017
+(AS 2017 4151).
+Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2291).
 Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2291).
 
 3
@@ -212,14 +225,7 @@ Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Aug. 2014 (AS 2
 
 Sicherheit der Eidgenossenschaft
 
-4 Sind zum Schutz der Personen nach Absatz 1 Buchstaben b–f bauliche und tech-
-
-nische Sicherheitsmassnahmen erforderlich, so berät der Dienst die gefährdeten
-Personen. Der Bund kann die damit verbundenen Kosten ganz oder teilweise übernehmen.7
-5 Private müssen die Kosten für Schutzmassnahmen im Rahmen von Anlässen, an die
-
-sie gefährdete Personen einladen, selber tragen; vorbehalten bleibt Artikel 4 Absatz 1
-der Verordnung vom 1. Dezember 19998 über die finanziellen Leistungen an die
+der Verordnung vom 1. Dezember 199910 über die finanziellen Leistungen an die
 Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung).
 Art. 7
 
@@ -230,11 +236,12 @@ Personenschutz im Ausland
 ben a–e auch im Ausland, sofern er dies als notwendig erachtet. Er kann dazu bundeseigenes oder kantonales Personal einsetzen. Die Organisation des Schutzes von
 besonders gefährdeten, im Ausland weilenden Bediensteten des Eidgenössischen
 Departements für auswärtige Angelegenheiten (EDA) und des VBS obliegt dem
-entsprechenden Departement.9
-1bis Das EJPD kann in Absprache mit der zuständigen Organisationseinheit und dem
-EFD im Einzelfall eine Verlängerung der Schutzmassnahmen anordnen, wenn nach
-Ablauf der Schutzdauer nach Artikel 6 Absatz 1bis aufgrund der ehemaligen Funktion
-weiterhin eine Gefährdung besteht.10
+entsprechenden Departement.11
+1bis Das EJPD kann in begründeten Fällen für Personen nach Artikel 6 Absatz 1
+Buchstaben a–e in Absprache mit der zuständigen Organisationseinheit und dem BBL
+eine Verlängerung der Schutzmassnahmen anordnen, wenn nach Ablauf der
+Schutzdauer nach Artikel 6 Absatz 1bis Buchstaben a und b aufgrund der ehemaligen
+Funktion weiterhin eine Gefährdung besteht.12
 2 Das von den Kantonen für den Personenschutz im Ausland zur Verfügung gestellte
 
 Personal bleibt dienstrechtlich während des Einsatzes für den Bund dem eigenen
@@ -242,7 +249,7 @@ Kanton unterstellt. Operativ unterstehen die Polizeibeamten während des Einsatz
 der Weisungsbefugnis des Bundes.
 3 Die Entschädigung der Kantone durch den Bund richtet sich nach Artikel 3 der
 
-BWIS-Abgeltungsverordnung 11 . Wird die Schwelle von Artikel 3 Absatz 1 der
+BWIS-Abgeltungsverordnung 13 . Wird die Schwelle von Artikel 3 Absatz 1 der
 BWIS-Abgeltungsverordnung nicht erreicht, vergütet der Bund den Kantonen die
 Gehaltskosten einschliesslich der Arbeitgeberbeiträge und der Prämien der obligatorischen Berufsunfallversicherung für die Dauer des Einsatzes. Der Bund übernimmt
 ebenfalls die während des Einsatzes entstehenden ordentlichen Auslagen und Aufwendungen.
@@ -253,33 +260,35 @@ mit Personenschutz im Ausland
 
 1 Für Schäden, welche das Personal der Kantone in Ausübung der Tätigkeiten für den
 
-Bund Dritten zufügt, haftet der Bund nach dem Bundesgesetz vom 14. März 195812
-über die Verantwortlichkeit des Bundes sowie seiner Behördenmitglieder und
-Beamten (Verantwortlichkeitsgesetz).
-7
-8
-9
+Bund Dritten zufügt, haftet der Bund nach dem Bundesgesetz vom 14. März 195814
+über die Verantwortlichkeit des Bundes sowie seiner Behördenmitglieder und Beamten (Verantwortlichkeitsgesetz).
+2 Personenrisiken, die in unmittelbarem Zusammenhang mit der dienstlichen Tätig-
+
+keit im Ausland stehen, werden von den Kantonen versichert. Der Bund vergütet den
+Kantonen im gegenseitigen Einvernehmen die Kosten einer Versicherung für darüber
 10
 11
 12
 
+13
+14
+
 4
 
+[AS 2000 61, 2001 1369, 2006 5249, 2008 6305 Anhang Ziff. 5, 2009 6937 Anhang 4 Ziff.
+II 3. AS 2017 4151 Anhang 4 Ziff. I 1]
 Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2291).
-SR 120.6
-Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2291).
-Eingefügt durch Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2291).
-SR 120.6
+Eingefügt durch Ziff. I der V vom 2. Juli 2014 (AS 2014 2291). Fassung gemäss Anhang 4
+Ziff. II 2 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017
+(AS 2017 4151).
+[AS 2000 61, 2001 1369, 2006 5249, 2008 6305 Anhang Ziff. 5, 2009 6937 Anhang 4 Ziff.
+II 3. AS 2017 4151 Anhang 4 Ziff. I 1]
 SR 170.32
 
 Sicherheitswesen in Bundesverantwortung. V
 
 120.72
 
-2 Personenrisiken, die in unmittelbarem Zusammenhang mit der dienstlichen Tätig-
-
-keit im Ausland stehen, werden von den Kantonen versichert. Der Bund vergütet den
-Kantonen im gegenseitigen Einvernehmen die Kosten einer Versicherung für darüber
 hinausgehende besondere Risiken. Die Wahlbehörde wird ermächtigt, allfällige
 Zusatzversicherungen für das Bundespersonal abzuschliessen.
 Art. 9
@@ -336,6 +345,8 @@ Betreten der Gebäude auf Verlangen vorzuweisen. Der Dienst erlässt die erforde
 2 Der Dienst kann Verwaltungseinheiten von der Ausweispflicht befreien, wenn eine
 
 Personalidentifikation nicht erforderlich ist. Ausserdem kann er den Ämtern eine
+anderweitige Nutzung des Ausweises gestatten, insbesondere für die Erfassung der
+Arbeitszeit.
 
 5
 
@@ -343,8 +354,6 @@ Personalidentifikation nicht erforderlich ist. Ausserdem kann er den Ämtern ein
 
 Sicherheit der Eidgenossenschaft
 
-anderweitige Nutzung des Ausweises gestatten, insbesondere für die Erfassung der
-Arbeitszeit.
 3 Die für die Ausstellung des Personalausweises erforderlichen Daten werden von den
 
 Personaldiensten der betroffenen Verwaltungseinheiten geliefert. Alle Daten auf dem
@@ -367,64 +376,144 @@ den Eigenschutz aus.
 
 gaben betraut sind, kann der Dienst mit den Bundesstellen und kantonalen Stellen ein
 Ausbildungskonzept erarbeiten.
+Art. 12a15
 
-4. Abschnitt: Informationsbearbeitung
-Art. 13
+Abgeltung für Schutzaufgaben
 
-Bearbeitung von Daten
+1 Der Bund leistet nach Artikel 28 Absatz 2 BWIS eine Abgeltung, wenn ein Kanton
 
-1 Der Dienst kann zur Erfüllung seiner Aufgaben folgende personenbezogene Daten
+im Auftrag des Dienstes regelmässig wiederkehrende oder dauernde Schutzaufgaben
+erfüllt, die mehr als 5 Prozent der jährlichen Lohnkosten des betroffenen Polizeikorps
+oder mehr als 1 Million Franken betragen.
+2 Die Modalitäten der Abgeltung für dauernde Schutzaufgaben werden unter Be-
 
-bearbeiten:
-a.
+rücksichtigung der besonderen Verhältnisse und allfälliger wirtschaftlicher und
+immaterieller Vorteile vertraglich geregelt, wobei der Anteil des Bundes an den für
+ihn getätigten Aufwendungen in der Regel 80 Prozent der Gesamtkosten nicht
+übersteigt.
+3 Eine Anpassung des Bundesbeitrags erfolgt alle drei Jahre aufgrund der durch-
 
-Daten aus öffentlich zugänglichen Quellen über sicherheitsrelevante Ereignisse;
+schnittlichen Aufwendungen der letzten drei Jahre.
+Art. 12b16
 
-b.
+Abgeltung bei ausserordentlichen Ereignissen
 
-Daten aus öffentlich zugänglichen Quellen über gefährdete Personen;
+1 Der Bund leistet bei ausserordentlichen Ereignissen auf Antrag des Kantons und im
 
-c.
+Rahmen der bewilligten Kredite eine Abgeltung, insbesondere für spezielle und
+umfangreiche Überwachungs-, Bewachungs- und Personenschutzaufträge.
+2 Für die Bemessung der Abgeltung gelten namentlich folgende Kriterien:
 
-Daten, welche von den zu schützenden Personen, deren Familien, deren
-Mitarbeiterinnen oder Mitarbeitern, von diplomatischen Vertretungen und
-internationalen Organisationen oder Sicherheitsdiensten übermittelt werden;
-
-d.
-
-Daten der verschiedenen Sicherheitsorgane, welche zur Ausarbeitung von
-Gefährdungsbeurteilungen erforderlich sind.
-
-2 Der Dienst führt eine ereignisbezogene Dokumentation sowie eine Datensammlung
-
-über gefährdete Personen, soweit es zur Erfüllung seiner Schutzaufgaben nötig ist.
-Daten aus öffentlich zugänglichen Quellen werden gelöscht, sobald sie zur Erfüllung
-der Schutzaufgaben nicht mehr benötigt werden. Daten über gefährdete Personen
-werden zwei Jahre nach Erlöschen des Schutzbedarfs vernichtet. Die Verwendung der
-Datensammlung im Einzelnen regelt das EJPD.13
-
-13
+15
+16
 
 6
 
-Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2291).
+a.
+
+besondere Verhältnisse wie Grösse des Polizeikorps;
+
+b.
+
+Aufwand des Einsatzkantons;
+
+Eingefügt durch Anhang 4 Ziff. II 2 der Nachrichtendienstverordnung vom 16. Aug. 2017,
+in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+Eingefügt durch Anhang 4 Ziff. II 2 der Nachrichtendienstverordnung vom 16. Aug. 2017,
+in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 
 Sicherheitswesen in Bundesverantwortung. V
 
 120.72
 
-3 Der Dienst kann an Behörden, die Personenschutz- und Gebäudeschutzaufgaben
+c.
 
-erfüllen, sowie an private Schutzdienste personenbezogene Daten übermitteln, soweit
-dies zur Erfüllung ihrer Aufgaben erforderlich ist.
+allfällige wirtschaftliche und immaterielle Vorteile, die dem Kanton durch
+das Ereignis entstehen;
+
+d.
+
+Vergütungsansätze nach den Richtlinien für die interkantonale polizeiliche
+Hilfeleistung unter Teilnahme des Bundes.
+
+3 Die Abgeltung wird pauschal bestimmt oder es wird festgelegt, welche massge-
+
+benden Kosten zu welchem Satz abgegolten werden. Die Entschädigung von anderen
+involvierten Kantonen ist Sache des ersuchenden Kantons.
+4 Werden bestimmte Kosten abgegolten, so schickt der Kanton fedpol nach Erfüllung
+
+des Auftrags die notwendigen Angaben. Können sich fedpol und der Kanton über die
+Höhe der Abgeltung nicht einigen, so entscheidet das EJPD nach Anhören der
+kantonalen Polizeidirektion.
+Art. 12c17
+
+Interkantonale Polizeieinsätze zugunsten des Bundes
+
+1 Bei interkantonalen Polizeieinsätzen zugunsten des Bundes werden die Kantone, die
+
+Polizeikräfte zur Verfügung stellen, mit einer Tagespauschale von 600 Franken pro
+eingesetzte Person entschädigt. Der angebrochene Tag wird voll vergütet. Spesen
+werden separat entschädigt.
+2 Pikett leistende Einsatzkräfte werden mit einer Tagespauschale von 200 Franken pro
+
+Person und angebrochenen Tag entschädigt.
+
+4. Abschnitt: Informationsbearbeitung
+Art. 1318
+
+Datenbearbeitung
+
+1 Der Dienst beschafft die Daten über sicherheitsrelevante Ereignisse und damit in
+
+Verbindung stehende Personen, die er nach den Artikeln 23a und 23b BWIS bearbeitet:
+a.
+
+aus öffentlich zugänglichen Quellen;
+
+b.
+
+bei den zu schützenden Personen, deren Familien sowie deren Mitarbeiterinnen und Mitarbeitern;
+
+c.
+
+bei diplomatischen und konsularischen Vertretungen sowie internationalen
+Organisationen;
+
+d.
+
+bei nationalen und internationalen Sicherheitsorganen.
+
+2 Er kann ausnahmsweise Daten an Behörden und Stellen weitergeben, die nicht in
+
+Artikel 23c BWIS genannt sind, sofern die Daten zur Erfüllung einer in einem Gesetz
+im formellen Sinn festgelegten Aufgabe unentbehrlich sind.
+
+17
+18
+
+Eingefügt durch Anhang 4 Ziff. II 2 der Nachrichtendienstverordnung vom 16. Aug. 2017,
+in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+Fassung gemäss Anhang 4 Ziff. II 2 der Nachrichtendienstverordnung vom 16. Aug. 2017,
+in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+
+7
+
+120.72
+
+Sicherheit der Eidgenossenschaft
+
+3 Er ist verantwortlich für die Einhaltung der technischen und organisatorischen
+
+Sicherheitsmassnahmen des Informations- und Dokumentationssystems. Er erstellt
+ein Bearbeitungsreglement.
 Art. 14
 
 Geheimhaltungsvereinbarung
 
 Natürliche und juristische Personen, die als Geheimnisträger oder im Rahmen einer
 Auftragserteilung mit Informationen im Sinne von Artikel 2 Absatz 1 der Verordnung
-vom 10. Dezember 199014 über die Klassifizierung und Behandlung von Informationen im zivilen Verwaltungsbereich in Berührung kommen, können zur Unterzeichnung einer Geheimhaltungsvereinbarung verpflichtet werden.
-Art. 1515
+vom 10. Dezember 199019 über die Klassifizierung und Behandlung von Informationen im zivilen Verwaltungsbereich in Berührung kommen, können zur Unterzeichnung einer Geheimhaltungsvereinbarung verpflichtet werden.
+Art. 1520
 
 Videoüberwachung und -aufzeichnung
 
@@ -434,57 +523,57 @@ und Bildaufzeichnungsgeräte einsetzen, um Gefahren zu erkennen für Personen un
 ihre Sachen, für Gebäude des Bundes sowie für ausländische Vertretungen und
 internationale Organisationen, sofern Letztere mit der Aufzeichnung von Daten
 einverstanden sind.
-2 Der
+2 Er kann auf Verlangen einer Person, die das Hausrecht nach Artikel 3 Absatz 1
 
-Dienst kann auf Veranlassung der Inhaber des Hausrechts bundeseigener
-Gebäude (Art. 23 Abs. 2 BWIS) innerhalb dieser Gebäude Bildaufnahme- und
-Bildaufzeichnungsgeräte einsetzen, soweit dies zum Schutz der Gebäude und ihrer
-Benützer erforderlich ist.
+ausübt, im oder am betreffenden Gebäude Bildaufnahme- und Bildaufzeichnungsgeräte zum Schutz der Gebäude sowie ihrer Nutzerinnen und Nutzer einsetzen.21
+3 Bildsignale,
 
-3 Sofern
+die personenbezogene Daten enthalten, sind durch angemessene
+technische und organisatorische Massnahmen gegen unbefugtes Bearbeiten zu
+schützen. Die Gewährleistung der Datensicherheit richtet sich nach der Daten- und
+Informationsschutzgesetzgebung des Bundes.22
 
-aufgezeichnete Bildsignale personenbezogene Daten enthalten, sind sie
-durch angemessene technische und organisatorische Massnahmen gegen unbefugtes
-Bearbeiten zu schützen. Für die Gewährleistung der Datensicherheit gelten Artikel 20
-der Verordnung vom 14. Juni 199316 zum Bundesgesetz über den Datenschutz- und
-die Verordnung vom 26. September 200317 über die Informatik und Telekommunikation in der Bundesverwaltung.
 4 Aufgezeichnete Bildsignale sind auf Antrag von Strafverfolgungs-, Zivil- oder
 
 Verwaltungsbehörden sicherzustellen. Wenn sie personenbezogene Daten enthalten,
 dürfen sie nur gestützt auf eine richterliche Verfügung im Rahmen von straf-, zivilund verwaltungsrechtlichen Verfahren herausgegeben werden.
-5 Aufgezeichnete Bildsignale, die personenbezogene Daten enthalten, müssen beim
+5 Bildsignale, die personenbezogene Daten enthalten, muss der Dienst spätestens
 
-Dienst spätestens 14 Tage nach ihrer Aufzeichnung auch dann vernichtet werden,
-wenn sie sichergestellt wurden.
+30 Tage nach der Aufzeichnung vernichten, auch wenn sie sichergestellt wurden.23
 6 Eine Weisung des Dienstes regelt die Einzelheiten, namentlich wie aufgezeichnete
 
 Bildsignale aufzubewahren und vor Missbrauch zu schützen sind.
-14
-15
-16
-17
+
+19
+20
+21
+22
+23
+
+8
 
 [AS 1991 44, 1999 2424 Art. 27 Ziff. 1. AS 2007 3401 Art. 22 Abs. 1 Bst. a]. Siehe heute:
 die Informationsschutzverordnung vom 4. Juli 2007 (SR 510.411).
 Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4295).
-SR 235.11
-[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491.
-AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom
-9. Dez. 2011 (SR 172.010.58).
+Fassung gemäss Anhang 4 Ziff. II 2 der Nachrichtendienstverordnung vom 16. Aug. 2017,
+in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+Fassung gemäss Anhang 4 Ziff. II 2 der Nachrichtendienstverordnung vom 16. Aug. 2017,
+in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+Fassung gemäss Anhang 4 Ziff. II 2 der Nachrichtendienstverordnung vom 16. Aug. 2017,
+in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 
-7
+Sicherheitswesen in Bundesverantwortung. V
 
-120.72
 Art. 16
 
-Sicherheit der Eidgenossenschaft
+120.72
 
 Archivierung
 
 1 Nicht mehr benötigte Daten werden dem Bundesarchiv gemäss Bundesgesetz vom
 
-26. Juni 199818 über die Archivierung ungeachtet anderer Löschungsvorschriften zur
+26. Juni 199824 über die Archivierung ungeachtet anderer Löschungsvorschriften zur
 Archivierung angeboten.
 2 Die vom Bundesarchiv als nicht archivwürdig bezeichneten Unterlagen werden
 
@@ -494,8 +583,14 @@ vernichtet.
 Art. 17
 Diese Verordnung tritt am 1. August 2001 in Kraft.
 
-18
-
-8
+24
 
 SR 152.1
+
+9
+
+120.72
+
+10
+
+Sicherheit der Eidgenossenschaft
