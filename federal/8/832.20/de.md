@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676"
 title: "Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG)"
 short: "UVG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20170101-de-pdf-a.pdf"
+version: "2017-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20170901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 832.20
 
 (UVG)
-vom 20. März 1981 (Stand am 1. Januar 2017)
+vom 20. März 1981 (Stand am 1. September 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 110 Absatz 1 Buchstabe a und 117 Absatz 1
@@ -3016,9 +3016,8 @@ den Strafuntersuchungsbehörden, wenn die Anzeige oder die Abwendung
 eines Verbrechens die Datenbekanntgabe erfordert;
 
 hbis.214 dem Nachrichtendienst des Bundes (NDB) oder den Sicherheitsorganen
-der Kantone zuhanden des NDB, wenn die Voraussetzungen von Artikel 13a
-des Bundesgesetzes vom 21. März 1997215 über Massnahmen zur Wahrung
-der inneren Sicherheit (BWIS) erfüllt sind;
+der Kantone zuhanden des NDB, wenn eine konkrete Bedrohung der inneren
+oder äusseren Sicherheit nach Artikel 19 Absatz 2 des Nachrichtendienstgesetzes vom 25. September 2015215 gegeben ist;
 i.
 
 im Einzelfall und auf schriftlich begründetes Gesuch hin:
@@ -3030,8 +3029,7 @@ Abklärung eines Verbrechens oder eines Vergehens erforderlich sind,
 4. Betreibungsämtern, nach den Artikeln 91, 163 und 222 des Bundesgesetzes vom 11. April 1889216 über Schuldbetreibung und Konkurs,
 217
 5. den Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 ZGB218,
-6.219 dem NDB oder den Sicherheitsorganen der Kantone zuhanden des
-NDB, wenn die Voraussetzungen von Artikel 13a BWIS erfüllt sind.
+6.219 …
 
 1bis Die zur Bekämpfung der Schwarzarbeit erforderlichen Daten dürfen nach den
 Artikeln 11 und 12 des Bundesgesetzes vom 17. Juni 2005220 gegen die Schwarzarbeit bekannt gegeben werden.221
@@ -3039,30 +3037,30 @@ Artikeln 11 und 12 des Bundesgesetzes vom 17. Juni 2005220 gegen die Schwarzarbe
 
 behörde im Rahmen des Meldeverfahrens nach Artikel 19 des Bundesgesetzes vom
 13. Oktober 1965222 über die Verrechnungssteuer bekannt gegeben werden.
-3 Personendaten, die sich auf einen Unfall oder auf eine Berufskrankheit beziehen,
-
-dürfen in Abweichung von Artikel 33 ATSG ausnahmsweise Dritten bekannt gege-
 
 214
+
 215
 216
 217
 218
 219
+
 220
 221
 222
 
 46
 
-Eingefügt durch Anhang Ziff. 12 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-SR 120
+Eingefügt durch Anhang Ziff. 12 des BG vom 23. Dez. 2011 (AS 2012 3745;
+BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 18 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+SR 121
 SR 281.1
 Eingefügt durch Anhang Ziff. 29 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 SR 210
-Eingefügt durch Anhang Ziff. 12 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
+Eingefügt durch Anhang Ziff. 12 des BG vom 23. Dez. 2011 (AS 2012 3745;
+BBl 2007 5037, 2010 7841). Aufgehoben durch Anhang Ziff. II 18 des Nachrichtendienstgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Sept. 2017 (AS 2017 4095;
+BBl 2014 2105).
 SR 822.41
 Eingefügt durch Anhang Ziff. 7 des BG vom 17. Juni 2005 gegen die Schwarzarbeit,
 in Kraft seit 1. Jan. 2008 (AS 2007 359; BBl 2002 3605).
@@ -3072,7 +3070,9 @@ Unfallversicherung. BG
 
 832.20
 
-ben werden, wenn es die Abwendung einer Gefahr für Leben oder Gesundheit
+3 Personendaten, die sich auf einen Unfall oder auf eine Berufskrankheit beziehen,
+
+dürfen in Abweichung von Artikel 33 ATSG ausnahmsweise Dritten bekannt gegeben werden, wenn es die Abwendung einer Gefahr für Leben oder Gesundheit
 erfordert. Überwiegende Privatinteressen müssen gewahrt bleiben.
 4 Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses
 
@@ -3120,8 +3120,6 @@ Besondere Amts- und Verwaltungshilfe
 
 Die Verwaltungs- und Rechtspflegebehörden des Bundes, der Kantone, Bezirke,
 Kreise und der Gemeinden sowie die Organe der anderen Sozialversicherungen
-geben den mit der Durchführung dieses Gesetzes betrauten Organen auf schriftliche
-
 223
 
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
@@ -3133,6 +3131,7 @@ Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan.
 
 Kranken- und Unfallversicherung
 
+geben den mit der Durchführung dieses Gesetzes betrauten Organen auf schriftliche
 und begründete Anfrage im Einzelfall kostenlos diejenigen Daten bekannt, die
 erforderlich sind für die Verhütung von Unfällen und Berufskrankheiten.
 
