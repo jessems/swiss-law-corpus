@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600"
 title: "Gesetz über die Steuerung der Finanzen und Leistungen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/52085/de"
+version: "2017-09-01"
+source: "https://www.lexfind.ch/tolv/52086/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9820"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 600
 Gesetz
 über die Steuerung der Finanzen und Leistungen
 (FLG)
-vom 13. September 2010 (Stand 1. August 2013)
+vom 13. September 2010 (Stand 1. September 2017)
 
 Der Kantonsrat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 2010 1,
@@ -79,8 +79,7 @@ Dieses umfasst die Zielsetzung, die Massnahmenplanung, die Umsetzung der Massnah
 2
 
 Das Controlling des Regierungsrates erstreckt sich insbesondere auf
-a.
-die Leistungen,
+a. * die Leistungen, einschliesslich gewerblicher Leistungen der Verwaltung und Aufträgen an Dritte,
 b.
 die Finanzen,
 c. * die Beteiligungen des Kantons an Organisationen des öffentlichen und des privaten Rechts gemäss § 46 des Organisationsgesetzes vom 13. März 1995 2,
@@ -1123,6 +1122,7 @@ Nr. 600
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 4 Abs. 2, a.
 § 4 Abs. 2, c.
 Titel 2.7
 § 20a
@@ -1140,6 +1140,7 @@ Titel 2.8
 
 Beschlussdatum
 13.09.2010
+15.05.2017
 10.09.2012
 10.09.2012
 10.09.2012
@@ -1157,6 +1158,7 @@ Beschlussdatum
 
 Inkrafttreten
 01.01.2011
+01.09.2017
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1175,6 +1177,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1191,6 +1194,7 @@ eingefügt
 
 Fundstelle G
 K 2010 2598 | G 2010 252
+G 2017-085
 G 2012 247
 G 2012 247
 G 2012 247
@@ -1227,6 +1231,7 @@ Beschlussdatum
 10.09.2012
 10.09.2012
 10.12.2012
+15.05.2017
 
 Inkrafttreten
 01.01.2011
@@ -1244,6 +1249,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.08.2013
+01.09.2017
 
 Element
 Erlass
@@ -1261,6 +1267,7 @@ Titel 2.8
 § 20i
 § 20j
 § 42 Abs. 1, f.
+§ 4 Abs. 2, a.
 
 Änderung
 Erstfassung
@@ -1278,6 +1285,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 Fundstelle G
 K 2010 2598 | G 2010 252
@@ -1295,3 +1303,4 @@ G 2012 247
 G 2012 247
 G 2012 247
 G 2013 133
+G 2017-085
