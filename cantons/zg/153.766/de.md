@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.766"
 title: "Delegationsverordnung der Gesundheitsdirektion"
 lang: "de"
-version: "2017-04-08"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.766/versions/1620/show_as_json"
+version: "2017-09-02"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.766/versions/1645/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21573"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Delegationsverordnung der Gesundheitsdirektion
 
 (DelV GD)
 
-Vom 19. Dezember 2014 (Stand 8. April 2017)
+Vom 19. Dezember 2014 (Stand 2. September 2017)
 
 Die Gesundheitsdirektion des Kantons Zug,
 
@@ -59,7 +59,8 @@ verordnet:
 - g) die Erteilung und der Entzug von Praktikantenbewilligungen (§ 13 Abs. 3 GesV);
 - h) der Erlass von Weisungen über Impfungen und ausserordentliche Untersuchungen durch Schulärztinnen und Schulärzte (§ 13 Abs. 1 Bst. e Verordnung zum Schulgesetz vom 7. Juli 1992[^8]);
 - i) \* der Erlass von Anordnungen betreffend die Lagerung von Verbandmaterial für den Kriegsfall sowie die Erteilung der Bewilligung zur Herausgabe des Materials in Katastrophenfällen (§ 2 Abs. 1 und § 4 Abs. 1 Vollziehungsverordnung zum Kantonsratsbeschluss betreffend Versorgung der Zivilbevölkerung mit Verbandmaterial für den Kriegsfall vom 27. Januar 1965[^9]);
-- j) \* die Erteilung und die Verweigerung von Zulassungen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung [VEZL] vom 3. Juli 2013[^10]; Verordnung über die Zulassung von Ärztinnen und Ärzten zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung [Zulassungsverordnung] vom 7. März 2017[^11]). Ausgenommen ist die Erteilung von Ausnahmezulassungen (§ 3 Zulassungsverordnung).
+- j) \* die Erteilung und die Verweigerung von Zulassungen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung [VEZL] vom 3. Juli 2013[^10]; Verordnung über die Zulassung von Ärztinnen und Ärzten zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung [Zulassungsverordnung] vom 7. März 2017[^11]). Ausgenommen ist die Erteilung von Ausnahmezulassungen (§ 3 Zulassungsverordnung);
+- k) \* die Erteilung und Verweigerung von Bewilligungen für die Impftätigkeit von Apothekerinnen und Apotheker (§ 15 Abs. 2 GesV).
 
 <sup>2</sup> Ausgenommen sind die Bewilligungen im Bereich des Veterinärwesens und die Betriebsbewilligungen an Institutionen, die nach dem Bundesgesetz über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000[^12] eine kantonale Bewilligung benötigen (§ 26 Abs. 2 Bst. g GesG).
 
@@ -101,6 +102,8 @@ GS 2014/075
 | 31.03.2017 | 08.04.2017 | Ziff. 2 Abs. 1, c) | eingefügt | GS 2017/021 |
 | 31.03.2017 | 08.04.2017 | Ziff. 3 Abs. 1, i) | geändert | GS 2017/021 |
 | 31.03.2017 | 08.04.2017 | Ziff. 3 Abs. 1, j) | eingefügt | GS 2017/021 |
+| 28.08.2017 | 02.09.2017 | Ziff. 3 Abs. 1, j) | geändert | GS 2017/033 |
+| 28.08.2017 | 02.09.2017 | Ziff. 3 Abs. 1, k) | eingefügt | GS 2017/033 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -111,6 +114,8 @@ GS 2014/075
 | Ziff. 2 Abs. 1, c) | 31.03.2017 | 08.04.2017 | eingefügt | GS 2017/021 |
 | Ziff. 3 Abs. 1, i) | 31.03.2017 | 08.04.2017 | geändert | GS 2017/021 |
 | Ziff. 3 Abs. 1, j) | 31.03.2017 | 08.04.2017 | eingefügt | GS 2017/021 |
+| Ziff. 3 Abs. 1, j) | 28.08.2017 | 02.09.2017 | geändert | GS 2017/033 |
+| Ziff. 3 Abs. 1, k) | 28.08.2017 | 02.09.2017 | eingefügt | GS 2017/033 |
 
 [^1]: BGS 153.1
 [^2]: BGS 153.3
