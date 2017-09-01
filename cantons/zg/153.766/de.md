@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.766"
 title: "Delegationsverordnung der Gesundheitsdirektion"
 lang: "de"
-version: "2017-04-08"
-source: "https://www.lexfind.ch/tolv/119018/de"
+version: "2017-09-02"
+source: "https://www.lexfind.ch/tolv/119024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21573"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Delegationsverordnung der Gesundheitsdirektion
 (DelV GD)
-Vom 19. Dezember 2014 (Stand 8. April 2017)
+Vom 19. Dezember 2014 (Stand 2. September 2017)
 
 Die Gesundheitsdirektion des Kantons Zug,
 gestützt auf § 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwal­
@@ -134,20 +134,16 @@ Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
 tinnen und Ärzten zur Tätigkeit zulasten der obligatorischen Kranken­
 pflegeversicherung [Zulassungsverordnung] vom 7. März 20174)).
 Ausgenommen ist die Erteilung von Ausnahmezulassungen (§ 3 Zu­
-lassungsverordnung).
+lassungsverordnung);
+k) * die Erteilung und Verweigerung von Bewilligungen für die Impftätig­
+keit von Apothekerinnen und Apotheker (§ 15 Abs. 2 GesV).
 2
 Ausgenommen sind die Bewilligungen im Bereich des Veterinärwesens
 und die Betriebsbewilligungen an Institutionen, die nach dem Bundesgesetz
 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom
 15. Dezember 20005) eine kantonale Bewilligung benötigen (§ 26 Abs. 2
 Bst. g GesG).
-Ziff. 4
-Kantonstierärztin oder Kantonstierarzt
-1
-Folgende Befugnisse sind im Bereich des Veterinärwesens an die
-Kantonstierärztin oder den Kantonstierarzt delegiert:
-a) die Erteilung von Berufsausübungsbewilligungen (§ 6 Abs. 1 GesG);
-b) die Erteilung von Betriebsbewilligungen (§ 26 Abs. 1 GesG);
+
 1)
 2)
 3)
@@ -163,9 +159,14 @@ SR 812.21
 3
 
 153.766
-c)
-
-die Erteilung und der Entzug von Stellvertreterbewilligungen
+Ziff. 4
+Kantonstierärztin oder Kantonstierarzt
+1
+Folgende Befugnisse sind im Bereich des Veterinärwesens an die
+Kantonstierärztin oder den Kantonstierarzt delegiert:
+a) die Erteilung von Berufsausübungsbewilligungen (§ 6 Abs. 1 GesG);
+b) die Erteilung von Betriebsbewilligungen (§ 26 Abs. 1 GesG);
+c) die Erteilung und der Entzug von Stellvertreterbewilligungen
 (§ 7 Abs. 1 und § 21 Abs. 2 GesV);
 d) die Erteilung und der Entzug von Assistenzbewilligungen
 (§ 11 Abs. 1 GesV);
@@ -201,7 +202,6 @@ Stellvertretung
 1
 Im Verhinderungsfall übt die jeweilige Stellvertreterin oder der jeweilige
 Stellvertreter die delegierten Befugnisse aus.
-
 1)
 2)
 
@@ -233,6 +233,14 @@ Inkrafttreten
 
 08.04.2017
 
+28.08.2017
+
+02.09.2017
+
+28.08.2017
+
+02.09.2017
+
 Element
 Erlass
 Ziff. 2 Abs.
@@ -243,6 +251,10 @@ Ziff. 3 Abs.
 1, i)
 Ziff. 3 Abs.
 1, j)
+Ziff. 3 Abs.
+1, j)
+Ziff. 3 Abs.
+1, k)
 
 Änderung
 Erstfassung
@@ -263,6 +275,14 @@ GS 2017/021
 eingefügt
 
 GS 2017/021
+
+geändert
+
+GS 2017/033
+
+eingefügt
+
+GS 2017/033
 
 5
 
@@ -275,6 +295,8 @@ Ziff. 2 Abs. 1, b)
 Ziff. 2 Abs. 1, c)
 Ziff. 3 Abs. 1, i)
 Ziff. 3 Abs. 1, j)
+Ziff. 3 Abs. 1, j)
+Ziff. 3 Abs. 1, k)
 
 6
 
@@ -284,6 +306,8 @@ Beschluss
 31.03.2017
 31.03.2017
 31.03.2017
+28.08.2017
+28.08.2017
 
 Inkrafttreten
 01.01.2015
@@ -291,9 +315,13 @@ Inkrafttreten
 08.04.2017
 08.04.2017
 08.04.2017
+02.09.2017
+02.09.2017
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -305,3 +333,5 @@ GS 2017/021
 GS 2017/021
 GS 2017/021
 GS 2017/021
+GS 2017/033
+GS 2017/033
