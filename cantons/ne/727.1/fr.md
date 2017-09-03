@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "727.1"
 title: "Arrêté concernant les concessions sur les grèves des lacs et cours d'eau faisant partie du domaine de l'Etat"
 lang: "fr"
-version: "2009-12-16"
-source: "https://www.lexfind.ch/tolv/60969/fr"
+version: "2017-09-04"
+source: "https://www.lexfind.ch/tolv/60970/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11537"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les concessions sur les grèves des lacs
 et cours d'eau faisant partie du domaine de l'Etat
 
 Etat au
-16 décembre 2009
+4 septembre 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les eaux, du 24 mars 19531);
@@ -30,18 +30,17 @@ arrête:
 
 Principe
 
-Article premier3) 1Le Département de la gestion du territoire (ci-après: le
-département) peut concéder à des particuliers ou à des corporations de droit
-public, aux conditions prévues par le présent arrêté, le droit d'occuper une ou
-plusieurs parcelles sur les grèves des lacs et cours d'eau faisant partie du
-domaine de l'Etat.
+Article premier3) 1Le Département du développement territorial et de
+l’environnement (ci-après: le département) peut concéder à des particuliers ou
+à des corporations de droit public, aux conditions prévues par le présent
+arrêté, le droit d'occuper une ou plusieurs parcelles sur les grèves des lacs et
+cours d'eau faisant partie du domaine de l'Etat.
 2
 
 Le service de la faune, des forêts et de la nature (ci-après: le service) est
 habilité à renouveler les concessions existantes, pour autant que les conditions
 d'occupation du domaine public ne subissent aucune modification par rapport à
 l'acte de concession initial.
-
 3
 
 Les conditions d'installation et d'exploitation des ports, de débarcadères et
@@ -59,19 +58,18 @@ précisés dans l'acte de concession.
 
 Durée
 
-Art. 4 1L'acte de concession est accordé, à bien plaire et à titre personnel,
+Art. 45) 1L'acte de concession est accordé, à bien plaire et à titre personnel,
 pour une durée de cinq ans; il est renouvelable de cinq ans en cinq ans.
 2
 
+L’acte de concession peut être accordé pour une durée plus longue pour les
+occupations en lien avec l’accueil du public ou nécessitant des
+investissements importants.
+3
+
 Lors du renouvellement, le département a la faculté de modifier l'acte de
 concession au vu des circonstances.
-Taxe d'octroi, de
-transfert et de
-modification
 
-Art. 55) 1Tout acte portant octroi ou transfert d'une concession donne lieu à la
-perception d'une taxe unique égale au montant de la redevance annuelle
-perçue en application des articles 6 et 7.
 o
 
 FO 2002 N 87
@@ -80,13 +78,23 @@ RSN 731.101
 2)
 RSN 727.0
 3)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 4 septembre 2017 (FO 2017
+N° 36) avec effet immédiat
 4)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+5)
+Teneur selon A du 4 septembre 2017 (FO 2017 N° 36) avec effet immédiat
 
 1
 
 727.1
+Taxe d'octroi, de
+transfert et de
+modification
+
+Art. 56) 1Tout acte portant octroi ou transfert d'une concession donne lieu à la
+perception d'une taxe unique égale au montant de la redevance annuelle
+perçue en application des articles 6 et 7.
 2
 
 En cas de modification d'un acte de concession, sans transfert, la taxe est
@@ -95,7 +103,7 @@ Redevance
 annuelle:
 a) En général
 
-Art. 66) 1La redevance annuelle à payer par le concessionnaire est fixée
+Art. 67) 1La redevance annuelle à payer par le concessionnaire est fixée
 comme suit :
 a)
 
@@ -163,9 +171,19 @@ h)
 
 Fr. 110.—
 
-pour support de planche à voile.
+pour support de planche à voile;
+
+i)
+
+Fr. 300.—
+
+par bouée d’amarrage.
 
 2
+
+Pour les concessions d'une durée supérieure à 5 ans, ces tarifs peuvent être
+augmentés de 10 à 20% par tranche de 5 ans supplémentaires octroyée.
+3
 
 Pour les places d'amarrage, la redevance annuelle est fixée comme suit:
 
@@ -188,20 +206,17 @@ bateau, coffre de pêcheur, escalier d'accès à un bateau,
 treuil de commande, vivier, ou tout autre objet du même
 genre.
 
-3
+4
 
 La redevance annuelle perçue pour les concessions octroyées aux
 corporations de droit public, dans un but d'utilité publique, est fixée entre 60 et
 100 francs.
-
 b) Constructions
 antérieures à
 1930 (grands
 ports)
 
-c) Mode de calcul
-
-Art. 77) La redevance annuelle, à payer par les titulaires d'une concession
+Art. 78) La redevance annuelle, à payer par les titulaires d'une concession
 délivrée pour une construction érigée avant le 1er janvier 1930, est fixée
 comme suit:
 a)
@@ -221,6 +236,21 @@ Fr.
 par mètre carré de surface occupée sans modification de
 la nature du terrain.
 
+6)
+7)
+
+8)
+
+2
+
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50)
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) et A du 4 septembre 2017 (FO 2017
+N° 36) avec effet immédiat
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50)
+
+727.1
+c) Mode de calcul
+
 Art. 8 1Les redevances annuelles calculées conformément aux articles 6 et 7
 sont arrondies au franc supérieur.
 2
@@ -231,17 +261,6 @@ Elles ne peuvent pas être inférieures à 60 francs.
 
 Les fractions de mètre carré ou linéaire comptent pour une unité.
 
-5)
-6)
-7)
-
-2
-
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50)
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50)
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50)
-
-727.1
 d) Exonération
 
 Art. 9 L'installation d'une simple planche mobile en bois, destinée à faciliter
@@ -250,7 +269,7 @@ môle, d'une digue ou d'un ponton, au sens du présent arrêté.
 
 e) Emprise illicite
 
-Art. 108) Toute emprise constituée sans droit sur le domaine de l'Etat, en
+Art. 109) Toute emprise constituée sans droit sur le domaine de l'Etat, en
 dehors de la surface concédée, donne lieu à la perception d'une redevance
 supplémentaire de 10 francs par mètre carré et par année, sans préjudice du
 droit, pour le service, d'exiger la suppression de l'emprise illicite ou, pour le
@@ -265,8 +284,8 @@ fixée de cas en cas.
 
 Interdictions
 
-Art. 129) 1Le concessionnaire ne peut, sans l'autorisation du service, procéder
-à une modification quelconque des lieux.
+Art. 1210) 1Le concessionnaire ne peut, sans l'autorisation du service,
+procéder à une modification quelconque des lieux.
 2
 
 Il ne doit en aucun cas entraver la circulation du public sur les grèves.
@@ -274,7 +293,7 @@ Il ne doit en aucun cas entraver la circulation du public sur les grèves.
 Remise en état
 des lieux
 
-Art. 1310) A la fin de la concession et sauf accord contraire du service, les
+Art. 1311) A la fin de la concession et sauf accord contraire du service, les
 lieux doivent être rétablis dans leur état primitif, aux frais du concessionnaire.
 
 Disposition
@@ -290,8 +309,8 @@ La taxe prévue à l'article 5 ne sera pas perçue à cette occasion.
 
 Exécution
 
-Art. 1511) 1Le Département de la gestion du territoire est chargé de
-l'application du présent arrêté.
+Art. 1512) 1Le Département du développement territorial et de l’environnement
+est chargé de l'application du présent arrêté.
 2
 
 Le service est l'organe d'exécution du département.
@@ -299,7 +318,7 @@ Le service est l'organe d'exécution du département.
 Abrogation
 
 Art. 16 L'arrêté concernant les concessions sur les grèves des lacs et cours
-d'eau faisant partie du domaine de l'Etat, du 22 décembre 199312), est abrogé.
+d'eau faisant partie du domaine de l'Etat, du 22 décembre 199313), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -310,21 +329,25 @@ Art. 17
 
 Le présent arrêté entre en vigueur immédiatement.
 
+9)
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+11)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+12)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 4 septembre 2017 (FO 2017
+N° 36) avec effet immédiat
+13)
+FO 1993 N° 101
+10)
+
+3
+
+727.1
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-8)
-
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-10)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-11)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-12)
-FO 1993 N° 101
-9)
-
-3
+4
