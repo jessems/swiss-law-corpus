@@ -3,580 +3,347 @@ jurisdiction: "AI"
 number: "550.000"
 title: "Polizeigesetz"
 lang: "de"
-version: "2015-04-26"
-source: "https://www.lexfind.ch/tolv/1702/de"
+version: "2017-09-05"
+source: "https://ai.clex.ch/api/de/texts_of_law/550.000/versions/1043/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/669"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gesetzessammlung Appenzell I. Rh. – April 2015
-1
 
 550.000
 
 Polizeigesetz
+
 (PolG)
-vom 29. April 20011
+
+vom 29.04.2001 (Stand 05.09.2017)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
-gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+
+gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
+# I. Allgemeine Bestimmungen
 
-Art. 13
-1
+###### Art. 1 \* Geltungsbereich
 
-Dieses Gesetz regelt Aufgaben und Befugnisse der Kantonspolizei.
+<sup>1</sup> Dieses Gesetz regelt Aufgaben und Befugnisse der Kantonspolizei.
 
-Geltungsbereich
+<sup>2</sup> Die Kantonspolizei steht unter der Aufsicht und Leitung des Justiz-, Polizei- und Militärdepartementes (nachfolgend Departement genannt).
 
-2
+<sup>3</sup> Die Standeskommission kann zur Erfüllung von Polizeiaufgaben mit anderen Kantonen oder Organisationen Verträge abschliessen.
 
-Die Kantonspolizei steht unter der Aufsicht und Leitung des Justiz-, Polizei- und
-Militärdepartementes (nachfolgend Departement genannt).
-3
+###### Art. 2 Eingriffe in Freiheit und Eigentum a) Zulässigkeit
 
-Die Standeskommission kann zur Erfüllung von Polizeiaufgaben mit anderen Kantonen oder Organisationen Verträge abschliessen.
-Art. 2
-Ohne besondere gesetzliche Grundlage darf in Freiheit und Eigentum nur eingegriffen werden, wenn eine schwere und unmittelbare Gefährdung oder Störung der
-öffentlichen Sicherheit und Ordnung nicht anders abgewehrt werden kann.
+<sup>1</sup> Ohne besondere gesetzliche Grundlage darf in Freiheit und Eigentum nur eingegriffen werden, wenn eine schwere und unmittelbare Gefährdung oder Störung der öffentlichen Sicherheit und Ordnung nicht anders abgewehrt werden kann.
 
-Eingriffe in Freiheit und Eigentum
-a) Zulässigkeit
+###### Art. 3 b) Verhältnismässigkeit
 
-Art. 3
-1
+<sup>1</sup> Eingriffe in Freiheit und Eigentum müssen zur Wahrung oder Herstellung des gesetzmässigen Zustandes geeignet sein.
 
-Eingriffe in Freiheit und Eigentum müssen zur Wahrung oder Herstellung des gesetzmässigen Zustandes geeignet sein.
-2
+<sup>2</sup> Sie dürfen nicht über das hinausgehen, was zur Erreichung des verfolgten Zweckes erforderlich ist.
 
-Sie dürfen nicht über das hinausgehen, was zur Erreichung des verfolgten Zweckes erforderlich ist.
-3
+<sup>3</sup> Sie dürfen nicht zu einem Nachteil führen, der in einem Missverhältnis zum verfolgten Zweck steht.
 
-Sie dürfen nicht zu einem Nachteil führen, der in einem Missverhältnis zum verfolgten Zweck steht.
+###### Art. 4 Polizeilicher Auftrag
 
-1 Mit Revisionen vom 25. April 2004, 30. April 2006, 27. April 2008, 26. April 2009, 28. April 2013 und
-26. April 2015.
-2 Ingress abgeändert durch LdsgB vom 30. April 2006.
-3 Ergänzt (Abs. 2) durch LdsgB vom 30. April 2006.
+<sup>1</sup> Die Kantonspolizei trifft auf dem ganzen Kantonsgebiet die notwendigen Massnahmen zur Wahrung der öffentlichen Sicherheit und Ordnung, zur Abwehr konkreter Gefahren und zur Beseitigung eingetretener Störungen, soweit keine andere Zuständigkeit gegeben ist.
 
-b) Verhältnismässigkeit
+<sup>2</sup> Sie nimmt die Aufgaben der Sicherheits-, Kriminal- und Verkehrspolizei wahr, erfüllt andere ihr durch die Gesetzgebung übertragene Aufgaben und leistet der Bevölkerung Hilfe in Not.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+# II. Umgang mit polizeilichen Daten und Informationen
 
-550.000
+###### Art. 5 Datensammlungen
 
-2
+<sup>1</sup> Die Kantonspolizei führt die zur recht- und zweckmässigen Erfüllung ihrer Aufgaben notwendigen Datensammlungen und betreibt dazu entsprechende Datenverarbeitungssysteme.
 
-Art. 4
-Polizeilicher
-Auftrag
+###### Art. 6 \* Auskunft und Einsicht
 
-1
+<sup>1</sup> Auskunft über und Einsicht in Datensammlungen der Kantonspolizei richten sich nach dem Datenschutzgesetz vom 30. April 2000 (DSchG).
 
-Die Kantonspolizei trifft auf dem ganzen Kantonsgebiet die notwendigen Massnahmen zur Wahrung der öffentlichen Sicherheit und Ordnung, zur Abwehr konkreter Gefahren und zur Beseitigung eingetretener Störungen, soweit keine andere
-Zuständigkeit gegeben ist.
-2
+<sup>2</sup> Das Recht auf Auskunft und Einsicht darf nur verweigert, eingeschränkt oder aufgeschoben werden, soweit wichtige öffentliche oder schutzwürdige private Interessen entgegenstehen.
 
-Sie nimmt die Aufgaben der Sicherheits-, Kriminal- und Verkehrspolizei wahr, erfüllt andere ihr durch die Gesetzgebung übertragene Aufgaben und leistet der Bevölkerung Hilfe in Not.
-II. Umgang mit polizeilichen Daten und Informationen
+<sup>3</sup> Ein wichtiges öffentliches Interesse liegt insbesondere vor, wenn die Erfüllung der polizeilichen Aufgaben durch die Auskunftserteilung oder Einsichtsgewährung an die betroffene Person im konkreten Fall vereitelt würde.
 
-Art. 5
-Datensammlungen
+###### Art. 7 Weitergabe an Dritte
 
-Die Kantonspolizei führt die zur recht- und zweckmässigen Erfüllung ihrer Aufgaben
-notwendigen Datensammlungen und betreibt dazu entsprechende Datenverarbeitungssysteme.
-Art. 61
+<sup>1</sup> Die Kantonspolizei kann Personendaten an Amts- und Polizeistellen des Bundes, der Kantone, Bezirke und Gemeinden bekanntgeben, soweit:
 
-Auskunft und
-Einsicht
+- a) dies der Erfüllung polizeilicher Aufgaben dient;
+- b) dies der Abwehr einer Gefahr für die öffentliche Sicherheit und Ordnung durch den Empfänger[^1] dient;
+- c) der Empfänger seinen Anspruch auf eine gesetzliche Grundlage stützen kann.
 
-1
+<sup>2</sup> An Private werden Daten nur ausnahmsweise und in wichtigen Fällen weitergegeben, insbesondere wenn die Weitergabe der Abwehr konkreter Gefahren oder der Beseitigung von Störungen dient.
 
-Auskunft über und Einsicht in Datensammlungen der Kantonspolizei richten sich
-nach dem Datenschutzgesetz vom 30. April 2000 (DSchG).
-2
+###### Art. 8 Polizeilicher Informationsbericht
 
-Das Recht auf Auskunft und Einsicht darf nur verweigert, eingeschränkt oder aufgeschoben werden, soweit wichtige öffentliche oder schutzwürdige private Interessen entgegenstehen.
-3
+<sup>1</sup> Die Kantonspolizei erstellt personenbezogene Informationsberichte für Verwaltungszwecke, wenn die anfordernden zivilen oder militärischen Stellen
 
-Ein wichtiges öffentliches Interesse liegt insbesondere vor, wenn die Erfüllung der
-polizeilichen Aufgaben durch die Auskunftserteilung oder Einsichtsgewährung an
-die betroffene Person im konkreten Fall vereitelt würde.
-Art. 7
-Weitergabe an
-Dritte
+- a) zur Erfüllung ihrer gesetzlichen Aufgabe bestimmte Informationen über eine Person benötigen;
+- b) den Zweck des Informationsberichtes, die gesetzliche Grundlage und die Art der verlangten Information angeben.
 
-1
+<sup>2</sup> Informationsberichte müssen sachlich sein. Sie enthalten Wahrnehmungen, Feststellungen und Tatsachen, hingegen keine Wertungen und Meinungsäusserungen.
 
-Die Kantonspolizei kann Personendaten an Amts- und Polizeistellen des Bundes,
-der Kantone, Bezirke und Gemeinden bekanntgeben, soweit:
-a) dies der Erfüllung polizeilicher Aufgaben dient;
-b) dies der Abwehr einer Gefahr für die öffentliche Sicherheit und Ordnung durch
-den Empfänger* dient;
-c) der Empfänger seinen Anspruch auf eine gesetzliche Grundlage stützen kann.
-2
+<sup>3</sup> Polizeiliche Informationsberichte umfassen grundsätzlich nur amtliche Informationen. Befragungen von Drittpersonen dürfen nur im ausdrücklichen Auftrag der ersuchenden Behörde vorgenommen werden.
 
-An Private werden Daten nur ausnahmsweise und in wichtigen Fällen weitergegeben, insbesondere wenn die Weitergabe der Abwehr konkreter Gefahren oder der
-Beseitigung von Störungen dient.
-1 Ergänzt (Abs. 1) durch LdsgB vom 30. April 2006.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+###### Art. 8a \* Computergestützte interkantonale Zusammenarbeit
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
-3
+<sup>1</sup> Die Kantonspolizei vollzieht die Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Vereinbarung).
 
-550.000
+<sup>2</sup> Über die Löschungsfristen in Fällen erheblicher Wiederholungsgefahr im Sinne von Art. 13 Abs. 1 lit. b ViCLAS-Vereinbarung entscheidet das Zwangsmassnahmengericht.
 
-Art. 8
-1
+<sup>3</sup> Die Standeskommission bestimmt die Behörden, die für die Meldung der löschungspflichtigen Daten und des Friststillstands während des Vollzugs einer Freiheitsstrafe oder einer Massnahme zuständig sind (Art. 13 Abs. 3 ViCLAS-Vereinbarung).
 
-Die Kantonspolizei erstellt personenbezogene Informationsberichte für Verwaltungszwecke, wenn die anfordernden zivilen oder militärischen Stellen
-a) zur Erfüllung ihrer gesetzlichen Aufgabe bestimmte Informationen über eine
-Person benötigen;
-b) den Zweck des Informationsberichtes, die gesetzliche Grundlage und die Art
-der verlangten Information angeben.
+###### Art. 9 Information der Bevölkerung
 
-Polizeilicher
-Informationsbericht
+<sup>1</sup> Das Departement kann unter Vorbehalt der Bestimmungen des Einführungsgesetzes zur Schweizerischen Strafprozessordnung die Bevölkerung über die Tätigkeit der Kantonspolizei informieren. \*
 
-2
+<sup>2</sup> Die Information unterbleibt, wenn überwiegende, schützenswerte öffentliche oder private Interessen entgegenstehen.
 
-Informationsberichte müssen sachlich sein. Sie enthalten Wahrnehmungen, Feststellungen und Tatsachen, hingegen keine Wertungen und Meinungsäusserungen.
-3
+# III. Polizeiliche Massnahmen
 
-Polizeiliche Informationsberichte umfassen grundsätzlich nur amtliche Informationen. Befragungen von Drittpersonen dürfen nur im ausdrücklichen Auftrag der ersuchenden Behörde vorgenommen werden.
-Art. 8a1
-1
+###### Art. 10 Anhaltung und Identitätsfeststellung
 
-Die Kantonspolizei vollzieht die Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Vereinbarung).
-2
+<sup>1</sup> Im Zuge einer Fahndung oder zur Abwendung einer Gefahr kann die Kantonspolizei eine Person anhalten, ihre Identität feststellen und abklären, ob nach ihr oder nach Fahrzeugen oder anderen Sachen, die sich in ihrem Gewahrsam befinden, gefahndet wird.
 
-Über die Löschungsfristen in Fällen erheblicher Wiederholungsgefahr im Sinne von
-Art. 13 Abs. 1 lit. b ViCLAS-Vereinbarung entscheidet das Zwangsmassnahmengericht.
+<sup>2</sup> Die angehaltene Person muss auf Verlangen ihre Personalien angeben, mitgeführte Ausweise vorlegen und Sachen in ihrem Gewahrsam vorzeigen. Fahrzeuge und Behältnisse sind zu öffnen und können von der Kantonspolizei durchsucht werden.
 
-Computergestützte interkantonale Zusammenarbeit
+<sup>3</sup> Die angehaltene Person kann zu einem Polizeiposten gebracht werden, wenn:
 
-3
+- a) ihre Identität an Ort und Stelle nicht sicher oder nur mit erheblichen Schwierigkeiten festgestellt werden kann und weitere Abklärungen nötig sind;
+- b) Zweifel an der Richtigkeit ihrer Angaben, an der Echtheit ihrer Ausweispapiere oder am rechtmässigen Besitz von Fahrzeugen oder anderen Sachen bestehen und sich die weiteren notwendigen Abklärungen an Ort und Stelle nicht oder nur mit erheblichen Schwierigkeiten durchführen lassen.
 
-Die Standeskommission bestimmt die Behörden, die für die Meldung der löschungspflichtigen Daten und des Friststillstands während des Vollzugs einer Freiheitsstrafe oder einer Massnahme zuständig sind (Art. 13 Abs. 3 ViCLASVereinbarung).
-Art. 92
-1
+<sup>4</sup> Die angehaltene Person muss unverzüglich über den Grund der Mitnahme auf den Polizeiposten informiert und auf ihre Rechte hingewiesen werden.
 
-Das Departement kann unter Vorbehalt der Bestimmungen des Einführungsgesetzes zur Schweizerischen Strafprozessordnung die Bevölkerung über die Tätigkeit
-der Kantonspolizei informieren.
-2
+###### Art. 10a \* Häusliche Gewalt
 
-Die Information unterbleibt, wenn überwiegende, schützenswerte öffentliche oder
-private Interessen entgegenstehen.
+<sup>1</sup> Die Kantonspolizei kann jemanden, der eine andere im gleichen Haushalt lebende Person oder eine Person, mit der ein Haushalt geteilt worden ist, ernsthaft und unmittelbar gefährdet, aus deren Wohnung oder Haus wegweisen und die Rückkehr bis zu 10 Tage verbieten.
 
-1 Eingefügt durch LdsgB vom 28. April 2013.
-2 Abgeändert (Abs. 1) durch EG StPO vom 26. April 2009 (Inkrafttreten: 1. Januar 2011).
+<sup>2</sup> Die Wegweisung kann verbunden werden mit der Abnahme von Wohnungs- und Hausschlüsseln sowie mit dem Verbot des Betretens eines bestimmten Rayons um das Haus, des Annäherns an die gefährdete Person oder der Kontaktaufnahme mit dieser.
 
-Information der
-Bevölkerung
+###### Art. 10b \* Verfügung
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+<sup>1</sup> Die Anordnung an die wegen häuslicher Gewalt weggewiesene Person erfolgt mittels schriftlicher Verfügung, unter Angabe der Anfechtungsmöglichkeit und der rechtlichen Möglichkeit zur Verlängerung oder Änderung der Anordnung. Es kann ein vom Departement genehmigtes Formular verwendet werden.
 
-550.000
+<sup>2</sup> Die weggewiesene Person kann weggeführt werden, insbesondere für das Ausstellen und Aushändigen der Verfügung.
 
-4
+<sup>3</sup> Die Verfügung ist sofort vollstreckbar. Der Anfechtung kommt keine aufschiebende Wirkung zu.
 
-III. Polizeiliche Massnahmen
+<sup>4</sup> Die gefährdete Person oder deren Vertreter und die Kindes- und Erwachsenenschutzbehörde erhalten eine Kopie der Verfügung.
 
-Art. 10
-Anhaltung und
-Identitätsfeststellung
+###### Art. 10c \* Überprüfung
 
-1
+<sup>1</sup> Die wegen häuslicher Gewalt weggewiesene Person kann die Verfügung während ihrer Geltungsdauer schriftlich beim Zwangsmassnahmengericht anfechten.
 
-Im Zuge einer Fahndung oder zur Abwendung einer Gefahr kann die Kantonspolizei eine Person anhalten, ihre Identität feststellen und abklären, ob nach ihr oder
-nach Fahrzeugen oder anderen Sachen, die sich in ihrem Gewahrsam befinden,
-gefahndet wird.
-2
+<sup>2</sup> Das Zwangsmassnahmengericht prüft die Sache und eröffnet den Entscheid innert fünf Tagen nach Eingang mit einer summarischen Begründung. Der Entscheid ist endgültig.
 
-Die angehaltene Person muss auf Verlangen ihre Personalien angeben, mitgeführte Ausweise vorlegen und Sachen in ihrem Gewahrsam vorzeigen. Fahrzeuge
-und Behältnisse sind zu öffnen und können von der Kantonspolizei durchsucht werden.
-3
+<sup>3</sup> Verlangt die gefährdete Person bis spätestens drei Tage vor Ablauf der Wegweisungsverfügung beim Einzelrichter in Zivilsachen die Verlängerung der angeordneten Massnahme, verlängert sich deren Geltung bis zum Entscheid des Einzelrichters, längstens aber um 10 Tage.
 
-Die angehaltene Person kann zu einem Polizeiposten gebracht werden, wenn:
-a) ihre Identität an Ort und Stelle nicht sicher oder nur mit erheblichen Schwierigkeiten festgestellt werden kann und weitere Abklärungen nötig sind;
-b) Zweifel an der Richtigkeit ihrer Angaben, an der Echtheit ihrer Ausweispapiere
-oder am rechtmässigen Besitz von Fahrzeugen oder anderen Sachen bestehen
-und sich die weiteren notwendigen Abklärungen an Ort und Stelle nicht oder
-nur mit erheblichen Schwierigkeiten durchführen lassen.
-4
+<sup>4</sup> Der Einzelrichter informiert die Kantonspolizei unverzüglich über den Eingang des Gesuchs. Die Polizei teilt den Betroffenen den Eingang umgehend mit.
 
-Die angehaltene Person muss unverzüglich über den Grund der Mitnahme auf den
-Polizeiposten informiert und auf ihre Rechte hingewiesen werden.
-Art. 10a1
-Häusliche Gewalt
+###### Art. 11 Gewahrsam
 
-1
+<sup>1</sup> Eine Person kann für längstens 24 Stunden in Gewahrsam genommen werden, wenn:
 
-Die Kantonspolizei kann jemanden, der eine andere im gleichen Haushalt lebende
-Person oder eine Person, mit der ein Haushalt geteilt worden ist, ernsthaft und unmittelbar gefährdet, aus deren Wohnung oder Haus wegweisen und die Rückkehr
-bis zu 10 Tage verbieten.
-2
+- a) sie wegen Trunkenheit oder Drogeneinwirkung sich selbst oder Dritte gefährdet oder öffentliches Ärgernis erregt;
+- b) sie in renitenter Weise die öffentliche Ordnung stört, namentlich durch Lärm an Sonn- und Feiertagen oder zur Nachtzeit.
 
-Die Wegweisung kann verbunden werden mit der Abnahme von Wohnungs- und
-Hausschlüsseln sowie mit dem Verbot des Betretens eines bestimmten Rayons um
-das Haus, des Annäherns an die gefährdete Person oder der Kontaktaufnahme mit
-dieser.
-Art. 10b2
-Verfügung
+<sup>2</sup> Der Gewahrsam ist unverzüglich dem Polizeikommandanten oder dessen Stellvertreter sowie in der Regel einem Angehörigen oder einer Vertrauensperson mitzuteilen.
 
-1
+<sup>3</sup> Der in Gewahrsam genommenen Person werden die Gründe mitgeteilt, sobald sie ansprechbar ist. Ihre Stellungnahme wird protokolliert.
 
-Die Anordnung an die wegen häuslicher Gewalt weggewiesene Person erfolgt mittels schriftlicher Verfügung, unter Angabe der Anfechtungsmöglichkeit und der
-rechtlichen Möglichkeit zur Verlängerung oder Änderung der Anordnung. Es kann
-ein vom Departement genehmigtes Formular verwendet werden.
-1 Eingefügt durch LdsgB vom 26. April 2015.
-2 Eingefügt durch LdsgB vom 26. April 2015.
+###### Art. 12 Durchsuchung von Personen
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
-5
+<sup>1</sup> Die Kantonspolizei kann Personen durchsuchen, die:
 
-550.000
+- a) einer strafbaren Handlung dringend verdächtigt sind, wenn wahrscheinlich ist, dass dadurch Spuren oder der Beschlagnahme unterliegende Gegenstände und Vermögenswerte gefunden werden können;
+- b) verdächtigt sind, widerrechtlich Waffen auf sich zu tragen;
+- c) bewusstlos oder sonst hilflos sind, wenn dies zur Feststellung der Personalien erforderlich ist;
+- d) vorläufig festgenommen, verhaftet oder in polizeilichen Gewahrsam genommen worden sind.
 
-2
+<sup>2</sup> Die Durchsuchung ist so schonend als möglich durchzuführen. Mit Ausnahme der Durchsuchung auf Waffen dürfen Personen nur von Angehörigen des gleichen Geschlechts durchsucht werden.
 
-Die weggewiesene Person kann weggeführt werden, insbesondere für das Ausstellen und Aushändigen der Verfügung.
-3
+###### Art. 13 \* Beachtung der Intimsphäre, Kinder und Jugendliche
 
-Die Verfügung ist sofort vollstreckbar. Der Anfechtung kommt keine aufschiebende
-Wirkung zu.
-4
+<sup>1</sup> Polizeiliche Befragungen betroffener Personen, die den Intimbereich betreffen, sind in der Regel von Angehörigen des gleichen Geschlechts durchzuführen. Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über die Hilfe an Opfer von Straftaten vom 4. Oktober 1991 (Opferhilfegesetz, OHG).
 
-Die gefährdete Person oder deren Vertreter und die Kindes- und Erwachsenenschutzbehörde erhalten eine Kopie der Verfügung.
-Art. 10c1
-1
+<sup>2</sup> Befragungen von Kindern und Jugendlichen sind nach Möglichkeit von besonders geschulten Polizeibeamten durchzuführen. In der Regel hat ein gesetzlicher Vertreter der Amtshandlung beizuwohnen.
 
-Die wegen häuslicher Gewalt weggewiesene Person kann die Verfügung während
-ihrer Geltungsdauer schriftlich beim Zwangsmassnahmengericht anfechten.
+###### Art. 14 Fesselung
 
-Überprüfung
+<sup>1</sup> Eine Person, die nach diesem Gesetz oder anderen Rechtsvorschriften festgehalten wird, darf mit Fesseln gesichert werden, wenn der Verdacht besteht, dass sie:
 
-2
+- a) Menschen angreifen, Widerstand leisten und / oder Sachen beschädigen wird;
+- b) fliehen wird oder befreit werden soll;
+- c) sich töten oder verletzen wird.
 
-Das Zwangsmassnahmengericht prüft die Sache und eröffnet den Entscheid innert
-fünf Tagen nach Eingang mit einer summarischen Begründung. Der Entscheid ist
-endgültig.
-3
+###### Art. 14a \* Zwangsmassnahmen beim Vollzug von Ausweisungsverfügungen
 
-Verlangt die gefährdete Person bis spätestens drei Tage vor Ablauf der Wegweisungsverfügung beim Einzelrichter in Zivilsachen die Verlängerung der angeordneten Massnahme, verlängert sich deren Geltung bis zum Entscheid des Einzelrichters, längstens aber um 10 Tage.
-4
+<sup>1</sup> Die Kantonspolizei kann im Rahmen des Vollzuges von Ausweisungsverfügungen im Sinne des Bundesgesetzes über den Aufenthalt und die Niederlassung der Ausländer vom 26. März 1931 (ANAG) sowie der Asylgesetzgebung Zwangsmassnahmen, insbesondere Fesselung und Medikation, anwenden.
 
-Der Einzelrichter informiert die Kantonspolizei unverzüglich über den Eingang des
-Gesuchs. Die Polizei teilt den Betroffenen den Eingang umgehend mit.
-Art. 11
-1
+###### Art. 15 Erkennungsdienstliche Unterlagen, Begriff
 
-Eine Person kann für längstens 24 Stunden in Gewahrsam genommen werden,
-wenn:
-a) sie wegen Trunkenheit oder Drogeneinwirkung sich selbst oder Dritte gefährdet
-oder öffentliches Ärgernis erregt;
-b) sie in renitenter Weise die öffentliche Ordnung stört, namentlich durch Lärm an
-Sonn- und Feiertagen oder zur Nachtzeit.
+<sup>1</sup> Erkennungsdienstliche Unterlagen sind fotografische Aufnahmen, daktyloskopische Erfassung, DNA-Analysen und weitere Unterlagen, die geeignet sind, einen sachlichen Beweis über Zusammenhänge von Personen und Sachverhalten zu erbringen.
 
-Gewahrsam
+###### Art. 16 Voraussetzungen
 
-2
+<sup>1</sup> Die Kantonspolizei kann erkennungsdienstliche Unterlagen beschaffen über:
 
-Der Gewahrsam ist unverzüglich dem Polizeikommandanten oder dessen Stellvertreter sowie in der Regel einem Angehörigen oder einer Vertrauensperson mitzuteilen.
-3
+- a) Personen, die zu einer unbedingten Freiheitsstrafe verurteilt wurden;
+- b) Personen, die wegen eines Vergehens oder Verbrechens festgenommen oder verhaftet wurden;
+- c) Personen, deren Identität auf andere Weise nicht feststellbar ist, insbesondere wenn sie unrichtiger Angaben verdächtigt werden;
+- d) Personen, gegen die eine Landesverweisung ausgesprochen worden ist oder gegen die Fernhaltemassnahmen erlassen werden sollen;
+- e) Leichen, deren Identität nicht feststeht.
 
-Der in Gewahrsam genommenen Person werden die Gründe mitgeteilt, sobald sie
-ansprechbar ist. Ihre Stellungnahme wird protokolliert.
-Art. 12
-1
+<sup>2</sup> Sie ist für die Anordnung der Überwachung des Fernmeldeverkehrs im Rahmen der Suche und Rettung vermisster Personen gemäss der Bundesgesetzgebung zuständig. \*
 
-Die Kantonspolizei kann Personen durchsuchen, die:
-a) einer strafbaren Handlung dringend verdächtigt sind, wenn wahrscheinlich ist,
-dass dadurch Spuren oder der Beschlagnahme unterliegende Gegenstände
-und Vermögenswerte gefunden werden können;
-1 Eingefügt durch LdsgB vom 26. April 2015.
+###### Art. 17 \* Ausnahmen
 
-Durchsuchung
-von Personen
+<sup>1</sup> Ohne besondere Anordnung der Untersuchungsbehörde ist die Beschaffung erkennungsdienstlicher Unterlagen unzulässig über:
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+- a) Personen, die ausschliesslich wegen Widerhandlungen gegen das Strassenverkehrsgesetz vom 19. Dezember 1958 verurteilt wurden;
+- b) \* Kinder und Jugendliche im Sinne des Bundesgesetzes über das Jugendstrafrecht vom 20. Juni 2003 (JStG).
 
-550.000
+###### Art. 18 Vernichtung erkennungsdienstlicher Unterlagen
 
-b)
-c)
-d)
+<sup>1</sup> Unterlagen des Erkennungsdienstes werden vernichtet:
 
-6
+- a) von Amtes wegen, wenn sich nachträglich herausstellt, dass sie zu Unrecht beschafft worden sind;
+- b) \* auf Antrag des Betroffenen, wenn keine zureichenden Gründe für die weitere Aufbewahrung bestehen. Über Begehren entscheidet das Departement.
 
-verdächtigt sind, widerrechtlich Waffen auf sich zu tragen;
-bewusstlos oder sonst hilflos sind, wenn dies zur Feststellung der Personalien
-erforderlich ist;
-vorläufig festgenommen, verhaftet oder in polizeilichen Gewahrsam genommen
-worden sind.
+###### Art. 19 Schusswaffengebrauch
 
-2
+<sup>1</sup> Die Kantonspolizei hat, wenn andere verfügbare Mittel nicht ausreichen, in einer den Umständen angemessenen Weise, von der Schusswaffe Gebrauch zu machen:
 
-Die Durchsuchung ist so schonend als möglich durchzuführen. Mit Ausnahme der
-Durchsuchung auf Waffen dürfen Personen nur von Angehörigen des gleichen Geschlechts durchsucht werden.
-Art. 131
-Beachtung der
-Intimsphäre,
-Kinder und Jugendliche
+- 1. wenn die Polizei oder Drittpersonen mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen werden;
+- 2. wenn dienstliche Aufgaben nicht anders als durch Waffengebrauch auszuführen sind, insbesondere:
+  -  wenn Personen, welche ein schweres Verbrechen oder ein schweres Vergehen begangen haben, mit denen sie andere Menschen an Leib und Leben verletzt, gefährdet oder bedroht haben, oder einer solchen Tat dringend verdächtigt sind, sich der Festnahme oder einem bereits angeordneten Freiheitsentzug durch Flucht zu entziehen versuchen;
+  -  wenn sie aufgrund erhaltener Informationen oder eigener Feststellung annehmen muss, dass Personen für andere eine unmittelbar drohende Gefahr an Leib und Leben darstellen und sich der Festnahme oder einem bereits angeordneten Freiheitsentzug durch Flucht zu entziehen versuchen;
+  -  zur Befreiung von Geiseln;
+  -  zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an Einrichtungen, die der Allgemeinheit dienen oder die für die Allgemeinheit wegen ihrer Verletzlichkeit eine besondere Gefahr bilden.
 
-1
+<sup>2</sup> Dem Schusswaffengebrauch hat ein deutlicher Warnruf vorauszugehen, sofern der Zweck und die Umstände es zulassen.
 
-Polizeiliche Befragungen betroffener Personen, die den Intimbereich betreffen,
-sind in der Regel von Angehörigen des gleichen Geschlechts durchzuführen. Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über die Hilfe an Opfer
-von Straftaten vom 4. Oktober 1991 (Opferhilfegesetz, OHG).
-2
+<sup>3</sup> Ein Warnschuss darf nur abgegeben werden, sofern die Umstände die Wirkung eines Warnrufes vereiteln.
 
-Befragungen von Kindern und Jugendlichen sind nach Möglichkeit von besonders
-geschulten Polizeibeamten durchzuführen. In der Regel hat ein gesetzlicher Vertreter der Amtshandlung beizuwohnen.
-Art. 14
-Fesselung
+###### Art. 20 Hilfeleistung
 
-Eine Person, die nach diesem Gesetz oder anderen Rechtsvorschriften festgehalten wird, darf mit Fesseln gesichert werden, wenn der Verdacht besteht, dass sie:
-a) Menschen angreifen, Widerstand leisten und/oder Sachen beschädigen wird;
-b) fliehen wird oder befreit werden soll;
-c) sich töten oder verletzen wird.
-Art. 14a2
+<sup>1</sup> Wird unmittelbarer Zwang angewendet, ist Verletzten, soweit es nötig ist und die Umstände es zulassen, unverzüglich Beistand zu leisten und ärztliche Hilfe zu verschaffen.
 
-Zwangsmassnahmen beim
-Vollzug von
-Ausweisungsverfügungen
+# IV. Organisation und Dienstrecht
 
-Die Kantonspolizei kann im Rahmen des Vollzuges von Ausweisungsverfügungen
-im Sinne des Bundesgesetzes über den Aufenthalt und die Niederlassung der Ausländer vom 26. März 1931 (ANAG) sowie der Asylgesetzgebung Zwangsmassnahmen, insbesondere Fesselung und Medikation, anwenden.
-Art. 15
+###### Art. 21 Organisation und Dienstrecht
 
-Erkennungsdienstliche Unterlagen, Begriff
+<sup>1</sup> Polizeibeamte legitimieren sich vor jeder Amtshandlung. Die Uniform gilt in der Regel als Ausweis.
 
-Erkennungsdienstliche Unterlagen sind fotografische Aufnahmen, daktyloskopische
-Erfassung, DNA-Analysen und weitere Unterlagen, die geeignet sind, einen sachlichen Beweis über Zusammenhänge von Personen und Sachverhalten zu erbringen.
+<sup>2</sup> Die Angehörigen der Kantonspolizei können zur Wohnsitznahme im Kanton oder in dessen Umgebung verpflichtet werden, wenn sie Polizei-, Bereitschafts-, Pikett- oder Rettungsdienst zu leisten haben, der eine dauernde Anwesenheit im Kanton oder in dessen unmittelbarer Nähe erfordert.
 
-1 Ergänzt (Abs. 1) durch LdsgB vom 30. April 2006.
-2 Eingefügt durch LdsgB vom 25. April 2004. Ergänzt durch LdsgB vom 30. April 2006.
+# V. Weitere Bestimmungen
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
-7
+###### Art. 22 Übertragung von polizeilichen Aufgaben an Dritte
 
-550.000
+<sup>1</sup> Das Departement kann bestimmte Aufgaben im Bereich der Verkehrsregelung durch Vertrag Dritten übertragen. \*
 
-Art. 161
-Die Kantonspolizei kann erkennungsdienstliche Unterlagen beschaffen über:
-a) Personen, die zu einer unbedingten Freiheitsstrafe verurteilt wurden;
-b) Personen, die wegen eines Vergehens oder Verbrechens festgenommen oder
-verhaftet wurden;
-c) Personen, deren Identität auf andere Weise nicht feststellbar ist, insbesondere
-wenn sie unrichtiger Angaben verdächtigt werden;
-d) Personen, gegen die eine Landesverweisung ausgesprochen worden ist oder
-gegen die Fernhaltemassnahmen erlassen werden sollen;
-e) Leichen, deren Identität nicht feststeht.
+<sup>2</sup> Die mit der Aufgabenübertragung verbundenen Rechte und Pflichten werden im Vertrag festgelegt.
 
-Voraussetzungen
+<sup>3</sup> Diese müssen Gewähr für die einwandfreie Erfüllung der übertragenen Aufgaben bieten.
 
-2
+<sup>4</sup> Art. 25 dieses Gesetzes gilt sinngemäss. \*
 
-Sie ist für die Anordnung der Überwachung des Fernmeldeverkehrs im Rahmen
-der Suche und Rettung vermisster Personen gemäss der Bundesgesetzgebung
-zuständig.
-Art. 172
-Ohne besondere Anordnung der Untersuchungsbehörde ist die Beschaffung erkennungsdienstlicher Unterlagen unzulässig über:
-a) Personen, die ausschliesslich wegen Widerhandlungen gegen das Strassenverkehrsgesetz vom 19. Dezember 1958 verurteilt wurden;
-b) Kinder und Jugendliche im Sinne des Bundesgesetzes über das Jugendstrafrecht vom 20. Juni 2003 (JStG).
+###### Art. 23 Private Sicherheitsdienste
 
-Ausnahmen
+<sup>1</sup> Die Standeskommission kann die Tätigkeiten von Sicherheitsdiensten oder in diesem Bereich gewerbsmässig tätigen Privatpersonen einer Bewilligungspflicht unterstellen und für diese spezielle Regelungen erlassen.
 
-Art. 183
-Unterlagen des Erkennungsdienstes werden vernichtet:
-a) von Amtes wegen, wenn sich nachträglich herausstellt, dass sie zu Unrecht
-beschafft worden sind;
-b) auf Antrag des Betroffenen, wenn keine zureichenden Gründe für die weitere
-Aufbewahrung bestehen. Über Begehren entscheidet das Departement.
+###### Art. 24 Schadenersatz bei Hilfeleistung Dritter
 
-Vernichtung erkennungsdienstlicher Unterlagen
+<sup>1</sup> Der Kanton ersetzt Personen, die den Polizeiorganen bei der Erfüllung ihrer Aufgaben Hilfe geleistet haben, den Schaden, den sie bei der Hilfeleistung erlitten haben.
 
-Art. 19
-1
+<sup>2</sup> Der Kanton nimmt auf Dritte, die für den Schaden haften, Rückgriff.
 
-Die Kantonspolizei hat, wenn andere verfügbare Mittel nicht ausreichen, in einer
-den Umständen angemessenen Weise, von der Schusswaffe Gebrauch zu machen:
-1. wenn die Polizei oder Drittpersonen mit einem gefährlichen Angriff unmittelbar
-bedroht oder gefährlich angegriffen werden;
-2. wenn dienstliche Aufgaben nicht anders als durch Waffengebrauch auszuführen sind, insbesondere:
-1 Eingefügt (Abs. 2) durch LdsgB vom 27. April 2008.
-2 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten von lit. b: 1. Januar 2007).
-3 Abgeändert (lit. b) durch LdsgB vom 30. April 2006.
+<sup>3</sup> Keinen Schadenersatz erhalten jene Personen, die den Weisungen der Polizeiorgane zuwider gehandelt haben.
 
-Schusswaffengebrauch
+###### Art. 25 Kostenersatz, Gebühren
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+<sup>1</sup> Die Einsätze der Kantonspolizei sind grundsätzlich unentgeltlich.
 
-550.000
+<sup>2</sup> Kostenersatz für Einsätze der Kantonspolizei wird verlangt, wenn dieses oder ein anderes Gesetz es ausdrücklich vorsehen.
 
-a)
+<sup>3</sup> Kostenersatz wird insbesondere verlangt:
 
-b)
+- a) vom Veranstalter von Anlässen, die einen Polizeieinsatz erforderlich machen. Bei Veranstaltungen, die ganz oder teilweise einem ideellen Zweck dienen, werden keine oder reduzierte Kosten erhoben;
+- b) vom Verursacher, wenn er vorsätzlich oder grobfahrlässig verursacht worden ist oder wenn er in überwiegend privatem Interesse erfolgt ist.
 
-c)
-d)
+<sup>4</sup> Die Kantonspolizei legt den Kostenersatz fest, soweit nicht im Strafverfahren über die Kosten entschieden wird.
 
-8
+<sup>5</sup> Die Kantonspolizei kann für weitere Dienstleistungen kostendeckende Gebühren bis zum Höchstbetrag von Fr. 5'000.-- erheben.
 
-wenn Personen, welche ein schweres Verbrechen oder ein schweres Vergehen begangen haben, mit denen sie andere Menschen an Leib und Leben verletzt, gefährdet oder bedroht haben, oder einer solchen Tat dringend verdächtigt sind, sich der Festnahme oder einem bereits angeordneten Freiheitsentzug durch Flucht zu entziehen versuchen;
-wenn sie aufgrund erhaltener Informationen oder eigener Feststellung annehmen muss, dass Personen für andere eine unmittelbar drohende Gefahr an Leib und Leben darstellen und sich der Festnahme oder einem bereits angeordneten Freiheitsentzug durch Flucht zu entziehen versuchen;
-zur Befreiung von Geiseln;
-zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder
-schweren Vergehens an Einrichtungen, die der Allgemeinheit dienen oder
-die für die Allgemeinheit wegen ihrer Verletzlichkeit eine besondere Gefahr
-bilden.
+# VI. Schlussbestimmungen
 
-2
+###### Art. 26 Ausführungsbestimmungen
 
-Dem Schusswaffengebrauch hat ein deutlicher Warnruf vorauszugehen, sofern der
-Zweck und die Umstände es zulassen.
-3
+<sup>1</sup> Der Grosse Rat erlässt zu diesem Gesetz die notwendigen Ausführungsbestimmungen.
 
-Ein Warnschuss darf nur abgegeben werden, sofern die Umstände die Wirkung
-eines Warnrufes vereiteln.
-Art. 20
-Hilfeleistung
+###### Art. 26a \* …
 
-Wird unmittelbarer Zwang angewendet, ist Verletzten, soweit es nötig ist und die
-Umstände es zulassen, unverzüglich Beistand zu leisten und ärztliche Hilfe zu verschaffen.
-IV. Organisation und Dienstrecht
+###### Art. 27 Inkrafttreten
 
-Art. 21
-Organisation und
-Dienstrecht
+<sup>1</sup> Der Grosse Rat bestimmt das Inkrafttreten dieses Gesetzes[^2].
 
-1
+###### Art. 28 \* …
 
-Polizeibeamte legitimieren sich vor jeder Amtshandlung. Die Uniform gilt in der
-Regel als Ausweis.
-2
+cGS -
 
-Die Angehörigen der Kantonspolizei können zur Wohnsitznahme im Kanton oder in
-dessen Umgebung verpflichtet werden, wenn sie Polizei-, Bereitschafts-, Pikettoder Rettungsdienst zu leisten haben, der eine dauernde Anwesenheit im Kanton
-oder in dessen unmittelbarer Nähe erfordert.
+# Änderungstabelle – Nach Beschluss
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
-9
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 29.04.2001 | 01.10.2001 | Erlass | Erstfassung | - |
+| 25.04.2004 | 25.04.2004 | Art. 14a | eingefügt | - |
+| 30.04.2006 | 30.04.2006 | Ingress | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 1 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 6 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 13 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 14a | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 17 | geändert | - |
+| 30.04.2006 | 01.01.2007 | Art. 17 Abs. 1, b) | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 18 Abs. 1, b) | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 22 Abs. 1 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 22 Abs. 4 | eingefügt | - |
+| 30.04.2006 | 30.04.2006 | Art. 28 | aufgehoben | - |
+| 27.04.2008 | 27.04.2008 | Art. 16 Abs. 2 | eingefügt | - |
+| 26.04.2009 | 01.01.2011 | Art. 9 Abs. 1 | geändert | - |
+| 28.04.2013 | 28.04.2013 | Art. 8a | eingefügt | - |
+| 26.04.2015 | 26.04.2015 | Art. 10a | eingefügt | - |
+| 26.04.2015 | 26.04.2015 | Art. 10b | eingefügt | - |
+| 26.04.2015 | 26.04.2015 | Art. 10c | eingefügt | - |
+| 26.04.2015 | 26.04.2015 | Art. 26a | eingefügt | - |
+| 05.09.2017 | 05.09.2017 | Art. 26a | aufgehoben | - |
 
-550.000
+# Änderungstabelle – Nach Artikel
 
-V. Weitere Bestimmungen
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 29.04.2001 | 01.10.2001 | Erstfassung | - |
+| Ingress | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 1 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 6 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 8a | 28.04.2013 | 28.04.2013 | eingefügt | - |
+| Art. 9 Abs. 1 | 26.04.2009 | 01.01.2011 | geändert | - |
+| Art. 10a | 26.04.2015 | 26.04.2015 | eingefügt | - |
+| Art. 10b | 26.04.2015 | 26.04.2015 | eingefügt | - |
+| Art. 10c | 26.04.2015 | 26.04.2015 | eingefügt | - |
+| Art. 13 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 14a | 25.04.2004 | 25.04.2004 | eingefügt | - |
+| Art. 14a | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 16 Abs. 2 | 27.04.2008 | 27.04.2008 | eingefügt | - |
+| Art. 17 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 17 Abs. 1, b) | 30.04.2006 | 01.01.2007 | geändert | - |
+| Art. 18 Abs. 1, b) | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 22 Abs. 1 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 22 Abs. 4 | 30.04.2006 | 30.04.2006 | eingefügt | - |
+| Art. 26a | 26.04.2015 | 26.04.2015 | eingefügt | - |
+| Art. 26a | 05.09.2017 | 05.09.2017 | aufgehoben | - |
+| Art. 28 | 30.04.2006 | 30.04.2006 | aufgehoben | - |
 
-Art. 221
-1
-
-Das Departement kann bestimmte Aufgaben im Bereich der Verkehrsregelung
-durch Vertrag Dritten übertragen.
-2
-
-Die mit der Aufgabenübertragung verbundenen Rechte und Pflichten werden im
-Vertrag festgelegt.
-
-Übertragung von
-polizeilichen
-Aufgaben an
-Dritte
-
-3
-
-Diese müssen Gewähr für die einwandfreie Erfüllung der übertragenen Aufgaben
-bieten.
-4
-
-Art. 25 dieses Gesetzes gilt sinngemäss.
-Art. 23
-
-Die Standeskommission kann die Tätigkeiten von Sicherheitsdiensten oder in diesem Bereich gewerbsmässig tätigen Privatpersonen einer Bewilligungspflicht unterstellen und für diese spezielle Regelungen erlassen.
-
-Private Sicherheitsdienste
-
-Art. 24
-1
-
-Der Kanton ersetzt Personen, die den Polizeiorganen bei der Erfüllung ihrer Aufgaben Hilfe geleistet haben, den Schaden, den sie bei der Hilfeleistung erlitten haben.
-
-Schadenersatz
-bei Hilfeleistung
-Dritter
-
-2
-
-Der Kanton nimmt auf Dritte, die für den Schaden haften, Rückgriff.
-
-3
-
-Keinen Schadenersatz erhalten jene Personen, die den Weisungen der Polizeiorgane zuwider gehandelt haben.
-Art. 25
-1
-
-Die Einsätze der Kantonspolizei sind grundsätzlich unentgeltlich.
-
-2
-
-Kostenersatz für Einsätze der Kantonspolizei wird verlangt, wenn dieses oder ein
-anderes Gesetz es ausdrücklich vorsehen.
-3
-
-Kostenersatz wird insbesondere verlangt:
-a) vom Veranstalter von Anlässen, die einen Polizeieinsatz erforderlich machen.
-Bei Veranstaltungen, die ganz oder teilweise einem ideellen Zweck dienen,
-werden keine oder reduzierte Kosten erhoben;
-b) vom Verursacher, wenn er vorsätzlich oder grobfahrlässig verursacht worden
-ist oder wenn er in überwiegend privatem Interesse erfolgt ist.
-4
-
-Die Kantonspolizei legt den Kostenersatz fest, soweit nicht im Strafverfahren über
-die Kosten entschieden wird.
-1 Abgeändert (Abs. 1) und ergänzt (Abs. 4) durch LdsgB vom 30. April 2006.
-
-Kostenersatz,
-Gebühren
-
-Gesetzessammlung Appenzell I. Rh. – April 2015
-
-550.000
-
-10
-
-5
-
-Die Kantonspolizei kann für weitere Dienstleistungen kostendeckende Gebühren
-bis zum Höchstbetrag von Fr. 5'000.— erheben.
-VI. Schlussbestimmungen
-
-Art. 26
-Ausführungsbestimmungen
-
-Der Grosse Rat erlässt zu diesem Gesetz die notwendigen Ausführungsbestimmungen.
-Art. 26a1
-
-Änderung bestehenden Rechts
-und Übergang
-
-1
-
-Art. 21 des Übertretungsstrafgesetzes (UeStG) vom 30. April 2006 wird aufgehoben.
-2
-
-Hängige Verfahren wegen häuslicher Gewalt werden nach bisherigem Recht erledigt.
-3
-
-Die Standeskommission hebt Art. 26a nach erfolgtem Vollzug auf.
-Art. 27
-
-Inkrafttreten
-
-Der Grosse Rat bestimmt das Inkrafttreten dieses Gesetzes.
-Art. 282
-
-Vom Grossen Rat am 1. Oktober 2001 in Kraft gesetzt.
-
-1 Eingefügt durch LdsgB vom 26. April 2015.
-2 Aufgehoben durch LdsgB vom 30. April 2006.
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^2]: Vom Grossen Rat am 1. Oktober 2001 in Kraft gesetzt.
