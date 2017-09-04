@@ -4,12 +4,12 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protokoll von Nagoya vom 29. Oktober 2010 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt (mit Anhang)"
 lang: "de"
-version: "2017-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20170123/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20170123-de-pdf-a.pdf"
+version: "2017-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20170905/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20170905-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.451.432
 
@@ -18,14 +18,14 @@ Protokoll von Nagoya
 und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden
 Vorteile zum Übereinkommen über die biologische Vielfalt
 Abgeschlossen in Nagoya am 29. Oktober 2010
-Von der Bundesversammlung genehmigt am 21. März 20142
+Von der Bundesversammlung genehmigt am 21. März 20141
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Juli 2014
 In Kraft getreten für die Schweiz am 12. Oktober 2014
 
-(Stand am 23. Januar 2017)
+(Stand am 5. September 2017)
 
 Die Vertragsparteien dieses Protokolls,
-als Vertragsparteien des Übereinkommens über die biologische Vielfalt3, im Folgenden als «Übereinkommen» bezeichnet;
+als Vertragsparteien des Übereinkommens über die biologische Vielfalt2, im Folgenden als «Übereinkommen» bezeichnet;
 eingedenk der Tatsache, dass die ausgewogene und gerechte Aufteilung der sich aus
 der Nutzung der genetischen Ressourcen ergebenden Vorteile eines der drei wesentlichen Ziele des Übereinkommens ist, und in der Erkenntnis, dass dieses Protokoll
 die Erreichung dieses Zieles im Rahmen des Übereinkommens verfolgt;
@@ -46,12 +46,11 @@ Erhaltung und nachhaltigen Nutzung der biologischen Vielfalt, zur Beseitigung de
 Armut und zu ökologischer Nachhaltigkeit und somit auch zur Erreichung der Millenniums-Entwicklungsziele leisten können;
 in Anerkennung des Zusammenhangs zwischen dem Zugang zu genetischen Ressourcen und der ausgewogenen und gerechten Aufteilung der sich aus der Nutzung
 dieser Ressourcen ergebenden Vorteile;
+
 AS 2014 3141; BBl 2013 3009
 1
-Übersetzung des französischen Originaltexts.
-2
 AS 2014 2629
-3
+2
 SR 0.451.43
 
 1
@@ -79,16 +78,16 @@ Minderung des Klimawandels sowie die Anpassung an ihn;
 in Anerkennung des besonderen Charakters der biologischen Vielfalt in der Landwirtschaft, ihrer typischen Merkmale und Probleme, die spezielle Lösungen erfordern;
 in Anerkennung der gegenseitigen Abhängigkeit aller Staaten voneinander in Bezug
 auf genetische Ressourcen für Ernährung und Landwirtschaft sowie ihres besonderen Charakters und ihrer Bedeutung für die Erreichung der weltweiten Ernährungssicherheit und für eine nachhaltige Entwicklung der Landwirtschaft im Zusammenhang mit der Armutsbekämpfung und dem Klimawandel und in Anerkennung der
-grundlegenden Rolle des Internationalen Vertrags über pflanzengenetische Ressourcen für Ernährung und Landwirtschaft4 und der Kommission für genetische Ressourcen für Ernährung und Landwirtschaft der FAO in dieser Hinsicht;
-eingedenk der Internationalen Gesundheitsvorschriften (2005)5 der Weltgesundheitsorganisation und der Tatsache, wie wichtig es ist, den Zugang zu menschlichen
+grundlegenden Rolle des Internationalen Vertrags über pflanzengenetische Ressourcen für Ernährung und Landwirtschaft3 und der Kommission für genetische Ressourcen für Ernährung und Landwirtschaft der FAO in dieser Hinsicht;
+eingedenk der Internationalen Gesundheitsvorschriften (2005)4 der Weltgesundheitsorganisation und der Tatsache, wie wichtig es ist, den Zugang zu menschlichen
 Krankheitserregern für Gesundheitsvorsorge- und Gesundheitsschutzmassnahmen zu
 gewährleisten;
 in Anerkennung der laufenden Arbeiten in anderen internationalen Gremien, die in
 Zusammenhang mit dem Zugang und der Aufteilung der Vorteile stehen;
 unter Hinweis auf das durch den im Einklang mit dem Übereinkommen entwickelten
 Internationalen Vertrag über pflanzengenetische Ressourcen für Ernährung und
+3
 4
-5
 
 2
 
@@ -1304,7 +1303,7 @@ der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
-Geltungsbereich am 23. Januar 20176
+Geltungsbereich am 5. September 20175
 Vertragsstaaten
 
 Ratifikation
@@ -1314,6 +1313,7 @@ Inkrafttreten
 
 Ägypten
 Albanien
+Angola
 Antigua und Barbuda
 Argentinien*
 Äthiopien
@@ -1332,6 +1332,7 @@ Dänemark b
 Deutschland
 Dominikanische Republik
 Dschibuti
+Ecuador
 Europäische Union*
 Fidschi
 Finnland
@@ -1345,17 +1346,17 @@ Guyana
 Honduras
 Indien
 Indonesien
+Japan
 Jordanien
 Kambodscha
 Kamerun
-Kasachstan
-Katar
-Kenia
 
 28. Oktober
 2013
 29. Januar
 2013 B
+6. Februar
+2017 B
 12. Dezember 2016
 9. Dezember 2016
 16. November 2012 B
@@ -1386,6 +1387,7 @@ Kenia
 13. November 2014
 1. Oktober
 2015
+20. September 2017
 16. Mai
 2014
 24. Oktober
@@ -1409,22 +1411,20 @@ Kenia
 9. Oktober
 2012
 24. September 2013
+22. Mai
+2017
 10. Januar
 2012
 19. Januar
 2015
 30. November 2016 B
-17. Juni
-2015 B
-25. Januar
-2017 B
-7. April
-2014
 
 12. Oktober
 2014
 12. Oktober
 2014
+7. Mai
+2017
 12. März
 2017
 9. März
@@ -1457,6 +1457,7 @@ Kenia
 11. Februar
 2015
 30. Dezember 2015
+19. Dezember 2017
 12. Oktober
 2014
 12. Oktober
@@ -1481,21 +1482,18 @@ Kenia
 2014
 12. Oktober
 2014
+20. August
+2017
 12. Oktober
 2014
 19. April
 2015
 28. Februar
 2017
-15. September 2015
-25. April
-2017
-12. Oktober
-2014
 
-6
+5
 
-AS 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859 und 2017 505.
+AS 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1512,12 +1510,17 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kasachstan
+Katar
+Kenia
 Kirgisistan
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
+Korea (Süd-)
 Kroatien
 Kuba
+Kuwait
 Laos
 Lesotho
 Liberia
@@ -1544,6 +1547,7 @@ Pakistan
 Panama
 Peru
 Philippinen
+Portugal
 Ruanda
 Sambia
 Samoa
@@ -1551,13 +1555,13 @@ São Tomé und Príncipe
 Schweden
 Schweiz
 Senegal
-Seychellen
-Sierra Leone
-Slowakei
-Spanien
-Sudan
-Syrien
 
+17. Juni
+2015 B
+25. Januar
+2017 B
+7. April
+2014
 15. Juni
 2015 B
 28. Mai
@@ -1566,8 +1570,12 @@ Syrien
 2015
 4. Februar
 2015
+19. Mai
+2017
 2. September 2015 B
 17. September 2015 B
+1. Juni
+2017 B
 26. September 2012 B
 12. November 2014 B
 17. August
@@ -1601,6 +1609,11 @@ Syrien
 19. August
 2016
 
+15. September 2015
+25. April
+2017
+12. Oktober
+2014
 13. September 2015
 12. Oktober
 2014
@@ -1608,8 +1621,12 @@ Syrien
 2015
 5. Mai
 2015
+17. August
+2017
 1. Dezember 2015
 16. Dezember 2015
+30. August
+2017
 12. Oktober
 2014
 10. Februar
@@ -1653,6 +1670,8 @@ Syrien
 8. Juli
 2014
 29. September 2015 B
+11. April
+2017
 20. März
 2012
 20. Mai
@@ -1666,16 +1685,6 @@ Syrien
 2014
 3. März
 2016
-20. April
-2012
-1. November 2016 B
-29. Dezember 2015 B
-3. Juni
-2014
-7. Juli
-2014
-5. April
-2013 B
 
 17. November 2016
 12. Oktober
@@ -1689,6 +1698,8 @@ Syrien
 12. Oktober
 2014
 28. Dezember 2015
+10. Juli
+2017
 12. Oktober
 2014
 18. August
@@ -1702,18 +1713,6 @@ Syrien
 2014
 1. Juni
 2016
-12. Oktober
-2014
-30. Januar
-2017
-28. März
-2016
-12. Oktober
-2014
-12. Oktober
-2014
-12. Oktober
-2014
 
 26
 
@@ -1729,6 +1728,13 @@ Beitritt (B)
 
 Inkrafttreten
 
+Seychellen
+Sierra Leone
+Simbabwe
+Slowakei
+Spanien
+Sudan
+Syrien
 Südafrika
 Swasiland
 Tadschikistan
@@ -1742,6 +1748,17 @@ Vereinigte Arabische Emirate
 Vereinigtes Königreich
 Vietnam
 
+20. April
+2012
+1. November 2016 B
+1. September 2017 B
+29. Dezember 2015 B
+3. Juni
+2014
+7. Juli
+2014
+5. April
+2013 B
 10. Januar
 2013
 21. September 2016 B
@@ -1764,6 +1781,19 @@ Vietnam
 23. April
 2014 B
 
+12. Oktober
+2014
+30. Januar
+2017
+30. November 2017
+28. März
+2016
+12. Oktober
+2014
+12. Oktober
+2014
+12. Oktober
+2014
 12. Oktober
 2014
 20. Dezember 2016

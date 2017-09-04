@@ -4,12 +4,12 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocollo di Nagoya del 29 ottobre 2010 sull'accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2017-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20170123/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20170123-it-pdf-a.pdf"
+version: "2017-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20170905/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20170905-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.451.432
 
@@ -18,14 +18,14 @@ sull’accesso alle risorse genetiche e la giusta ed equa
 condivisione dei benefici derivanti dalla loro utilizzazione
 relativo alla Convenzione sulla diversità biologica
 Concluso a Nagoya il 29 ottobre 2010
-Approvato dall’Assemblea federale il 21 marzo 20142
+Approvato dall’Assemblea federale il 21 marzo 20141
 Ratificato con strumenti depositati dalla Svizzera l’11 luglio 2014
 Entrato in vigore per la Svizzera il 12 ottobre 2014
 
-(Stato 23 gennaio 2017)
+(Stato 5 settembre 2017)
 
 Le Parti del presente Protocollo,
-essendo Parti della Convenzione sulla diversità biologica3, qui di seguito denominata «la Convenzione»;
+essendo Parti della Convenzione sulla diversità biologica2, qui di seguito denominata «la Convenzione»;
 ricordando che la giusta ed equa condivisione dei benefici derivanti dall’utilizzazione delle risorse genetiche costituisce uno dei tre principali obiettivi della
 Convenzione, e riconoscendo che il presente Protocollo persegue la realizzazione di
 questo obiettivo nell’ambito della Convenzione;
@@ -49,12 +49,11 @@ equa condivisione dei benefici derivanti dall’utilizzazione di tali risorse;
 riconoscendo l’importanza di fornire certezza legale in relazione all’accesso alle
 risorse genetiche e alla giusta ed equa condivisione dei benefici derivanti dalla loro
 utilizzazione;
+
 RU 2014 3141; FF 2013 2531
 1
-Dal testo originale francese.
-2
 RU 2014 2629
-3
+2
 RS 0.451.43
 
 1
@@ -83,9 +82,9 @@ riconoscendo l’interdipendenza di tutti i Paesi in relazione alle risorse gene
 l’alimentazione e l’agricoltura, come pure la loro particolare natura e importanza ai
 fini del raggiungimento della sicurezza alimentare su scala mondiale e per lo sviluppo sostenibile dell’agricoltura nel contesto della lotta alla povertà e dei cambiamenti
 climatici, e riconoscendo il ruolo fondamentale svolto a questo riguardo dal Trattato
-internazionale sulle risorse fitogenetiche per l’alimentazione e l’agricoltura4 e dalla
+internazionale sulle risorse fitogenetiche per l’alimentazione e l’agricoltura3 e dalla
 Commissione delle risorse genetiche per l’alimentazione e l’agricoltura della FAO;
-tenendo in considerazione il Regolamento sanitario internazionale (2005)5 emanato
+tenendo in considerazione il Regolamento sanitario internazionale (2005)4 emanato
 dall’Organizzazione mondiale della sanità e consapevoli dell’importanza di garantire
 l’accesso agli agenti patogeni umani ai fini della preparazione e della risposta alle
 emergenze sanitarie;
@@ -95,8 +94,8 @@ richiamando il Sistema multilaterale di accesso e di condivisione dei benefici s
 riconoscendo che gli strumenti internazionali in relazione all’accesso e alla condivisione dei benefici dovrebbero sostenersi reciprocamente allo scopo di raggiungere
 gli obiettivi della Convenzione;
 
+3
 4
-5
 
 2
 
@@ -1269,12 +1268,13 @@ la proprietà congiunta dei relativi diritti di proprietà intellettuale.
 
 Protezione della natura, del paesaggio e degli animali
 
-Campo d’applicazione il 23 gennaio 20176
+Campo d’applicazione il 5 settembre 20175
 Stati partecipanti
 
 Ratificazione
 Adesione (A)
 
+Angola
 Albania
 Antigua e Barbuda
 Argentina*
@@ -1294,11 +1294,13 @@ Cina a
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
+Corea del Sud
 Costa d’Avorio
 Croazia
 Cuba
 Danimarca b
 Dominicana, Repubblica
+Ecuador
 Egitto
 Emirati Arabi Uniti
 Etiopia
@@ -1309,12 +1311,10 @@ Francia*
 Gabon
 Gambia
 Germania
+Giappone
 Gibuti
-Giordania
-Guatemala
-Guinea
-Guinea-Bissau
 
+6 febbraio
 29 gennaio
 12 dicembre
 9 dicembre
@@ -1334,11 +1334,13 @@ Guinea-Bissau
 28 maggio
 14 maggio
 4 febbraio
+19 maggio
 24 settembre
 2 settembre
 17 settembre
 1° maggio
 13 novembre
+20 settembre
 28 ottobre
 12 settembre
 16 novembre
@@ -1349,18 +1351,16 @@ Guinea-Bissau
 11 novembre
 3 luglio
 21 aprile
+22 maggio
 1° ottobre
-10 gennaio
-18 giugno
-7 ottobre
-24 settembre
 
-6
+5
 
 24
 
 Entrata in vigore
 
+2017 A
 2013 A
 2016
 2016
@@ -1380,11 +1380,13 @@ Entrata in vigore
 2013 A
 2015
 2015
+2017
 2013
 2015 A
 2015 A
 2014
 2014
+2017
 2013
 2014 A
 2012 A
@@ -1395,12 +1397,10 @@ Entrata in vigore
 2011
 2014 A
 2016
+2017
 2015
-2012
-2014
-2014
-2013
 
+7 maggio
 12 ottobre
 12 marzo
 9 marzo
@@ -1420,11 +1420,13 @@ Entrata in vigore
 12 ottobre
 12 agosto
 5 maggio
+17 agosto
 12 ottobre
 1° dicembre
 16 dicembre
 12 ottobre
 11 febbraio
+19 dicembre
 12 ottobre
 11 dicembre
 12 ottobre
@@ -1435,16 +1437,14 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 20 luglio
+20 agosto
 30 dicembre
-12 ottobre
-12 ottobre
-5 gennaio
-12 ottobre
 
-RU 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859 e 2017 505.
+RU 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
+2017
 2014
 2017
 2017
@@ -1464,11 +1464,13 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2015
 2015
+2017
 2014
 2015
 2015
 2014
 2015
+2017
 2014
 2014
 2014
@@ -1479,20 +1481,25 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2014
 2016
+2017
 2015
-2014
-2014
-2015
-2014
 
 Accesso alle risorse genetiche e giusta ed equa condivisione
 dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
+
+0.451.432
 
 Stati partecipanti
 
 Ratificazione
 Adesione (A)
 
+Entrata in vigore
+
+Giordania
+Guatemala
+Guinea
+Guinea-Bissau
 Guyana
 Honduras
 India
@@ -1500,6 +1507,7 @@ Indonesia
 Kazakistan
 Kenya
 Kirghizistan
+Kuwait
 Laos
 Lesotho
 Liberia
@@ -1525,19 +1533,18 @@ Sant’Eustachio e Saba)
 Pakistan
 Panama
 Perù
+Portogallo
 Qatar
 Regno Unito
 Ruanda
 Samoa
 São Tomé e Príncipe
 Seicelle
-Senegal
-Sierra Leone
-Siria
-Slovacchia
-Spagna
-Sudafrica
 
+10 gennaio
+18 giugno
+7 ottobre
+24 settembre
 22 aprile
 12 agosto
 9 ottobre
@@ -1545,6 +1552,7 @@ Sudafrica
 17 giugno
 7 aprile
 15 giugno
+1° giugno
 26 settembre
 12 novembre
 17 agosto
@@ -1566,10 +1574,10 @@ Sudafrica
 1° ottobre
 19 agosto
 
-0.451.432
-
-Entrata in vigore
-
+2012
+2014
+2014
+2013
 2014 A
 2013
 2012
@@ -1577,6 +1585,7 @@ Entrata in vigore
 2015 A
 2014
 2015 A
+2017 A
 2012 A
 2014 A
 2015 A
@@ -1600,11 +1609,16 @@ Entrata in vigore
 
 12 ottobre
 12 ottobre
+5 gennaio
+12 ottobre
+12 ottobre
+12 ottobre
 12 ottobre
 12 ottobre
 15 settembre
 12 ottobre
 13 settembre
+30 agosto
 12 ottobre
 10 febbraio
 15 novembre
@@ -1628,11 +1642,16 @@ Entrata in vigore
 
 2014
 2014
+2015
+2014
+2014
+2014
 2014
 2014
 2015
 2014
 2015
+2017
 2014
 2015
 2015
@@ -1655,66 +1674,51 @@ Entrata in vigore
 2016
 
 19 agosto
-2016
-23 novembre 2015 A
-12 dicembre 2012
+23 novembre
+12 dicembre
 8 luglio
-2014
+11 aprile
 25 gennaio
-2017 A
 22 febbraio
-2016
 20 marzo
-2012
 20 maggio
-2014 A
 10 gennaio
-2017 A
 20 aprile
-2012
-3 marzo
+
 2016
-1° novembre 2016 A
-5 aprile
-2013 A
-29 dicembre 2015 A
-3 giugno
+2015 A
+2012
 2014
-10 gennaio
-2013
+2017
+2017 A
+2016
+2012
+2014 A
+2017 A
+2012
 
 17 novembre
 21 febbraio
 12 ottobre
 12 ottobre
+10 luglio
 25 aprile
 22 maggio
 12 ottobre
 12 ottobre
 10 aprile
 12 ottobre
-1° giugno
-30 gennaio
-12 ottobre
-28 marzo
-12 ottobre
-12 ottobre
 
 2016
 2016
 2014
 2014
 2017
+2017
 2016
 2014
 2014
 2017
-2014
-2016
-2017
-2014
-2016
-2014
 2014
 25
 
@@ -1727,6 +1731,14 @@ Stati partecipanti
 Ratificazione
 Adesione (A)
 
+Entrata in vigore
+
+Senegal
+Sierra Leone
+Siria
+Slovacchia
+Spagna
+Sudafrica
 Sudan
 Svezia
 Svizzera
@@ -1740,37 +1752,49 @@ Uruguay
 Vanuatu
 Vietnam
 Zambia
+Zimbabwe
 
-7 luglio
-8 settembre
-11 luglio
-21 settembre
-12 settembre
-10 febbraio
-25 giugno
-29 aprile
-16 maggio
-14 luglio
-1° luglio
-23 aprile
-20 maggio
-
-Entrata in vigore
-
-2014
+3 marzo
 2016
+1° novembre 2016 A
+5 aprile
+2013 A
+29 dicembre 2015 A
+3 giugno
 2014
-2016 A
+10 gennaio
 2013
+7 luglio
+2014
+8 settembre 2016
+11 luglio
+2014
+21 settembre 2016 A
+12 settembre 2013
+10 febbraio
 2016
+25 giugno
 2014 A
+29 aprile
 2014
+16 maggio
 2014
+14 luglio
 2014
+1° luglio
 2014
+23 aprile
 2014 A
+20 maggio
 2016 A
+1° settembre 2017 A
 
+1° giugno
+30 gennaio
+12 ottobre
+28 marzo
+12 ottobre
+12 ottobre
 12 ottobre
 7 dicembre
 12 ottobre
@@ -1784,7 +1808,14 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 18 agosto
+30 novembre
 
+2016
+2017
+2014
+2016
+2014
+2014
 2014
 2016
 2014
@@ -1798,6 +1829,7 @@ Entrata in vigore
 2014
 2014
 2016
+2017
 
 * Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
