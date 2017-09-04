@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocole de Nagoya du 29 octobre 2010 sur l'accès aux ressources génétiques et le partage juste et équitable des avantages découlant de leur utilisation relatif à la Convention sur la diversité biologique (avec annexe)"
 lang: "fr"
-version: "2017-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20170123/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20170123-fr-pdf-a.pdf"
+version: "2017-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20170905/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20170905-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 21 mars 20141
 Instrument de ratification déposé par la Suisse le 11 juillet 2014
 Entré en vigueur pour la Suisse le 12 octobre 2014
 
-(Etat le 23 janvier 2017)
+(Etat le 5 septembre 2017)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention sur la diversité biologique2, ci-après dénommée «la
@@ -1264,7 +1264,7 @@ découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
-Champ d’application le 23 janvier 20175
+Champ d’application le 5 septembre 20175
 Etats parties
 
 Ratification
@@ -1273,6 +1273,7 @@ Adhésion (A)
 Allemagne
 Afrique du Sud
 Albanie
+Angola
 Antigua-et-Barbuda
 Argentine*
 Belgique*
@@ -1290,6 +1291,7 @@ Chine a
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
+Corée (Sud)
 Côte d’Ivoire
 Croatie
 Cuba
@@ -1297,6 +1299,7 @@ Danemark b
 Djibouti
 Egypte
 Emirats arabes unis
+Equateur
 Espagne
 Ethiopie
 Fidji
@@ -1305,13 +1308,11 @@ France*
 Gabon
 Gambie
 Guatemala
-Guinée
-Guinée-Bissau
-Guyana
 
 21 avril
 10 janvier
 29 janvier
+6 février
 12 décembre
 9 décembre
 9 août
@@ -1329,6 +1330,7 @@ Guyana
 28 mai
 14 mai
 4 février
+19 mai
 24 septembre
 2 septembre
 17 septembre
@@ -1336,6 +1338,7 @@ Guyana
 1er octobre
 28 octobre
 12 septembre
+20 septembre
 3 juin
 16 novembre
 24 octobre
@@ -1344,9 +1347,6 @@ Guyana
 11 novembre
 3 juillet
 18 juin
-7 octobre
-24 septembre
-22 avril
 
 5
 
@@ -1355,6 +1355,7 @@ Entrée en vigueur
 2016
 2013
 2013 A
+2017 A
 2016
 2016
 2016
@@ -1372,6 +1373,7 @@ Entrée en vigueur
 2013 A
 2015
 2015
+2017
 2013
 2015 A
 2015 A
@@ -1379,6 +1381,7 @@ Entrée en vigueur
 2015
 2013
 2014 A
+2017
 2014
 2012 A
 2012 A
@@ -1387,13 +1390,11 @@ Entrée en vigueur
 2011
 2014 A
 2014
-2014
-2013
-2014 A
 
 20 juillet
 12 octobre
 12 octobre
+7 mai
 12 mars
 9 mars
 7 novembre
@@ -1411,6 +1412,7 @@ Entrée en vigueur
 12 octobre
 12 août
 5 mai
+17 août
 12 octobre
 1er décembre
 16 décembre
@@ -1418,6 +1420,7 @@ Entrée en vigueur
 30 décembre
 12 octobre
 11 décembre
+19 décembre
 12 octobre
 12 octobre
 12 octobre
@@ -1426,15 +1429,13 @@ Entrée en vigueur
 12 octobre
 12 octobre
 12 octobre
-5 janvier
-12 octobre
-12 octobre
 
 2016
 2014
 2014
 2017
 2017
+2017
 2016
 2014
 2014
@@ -1449,6 +1450,7 @@ Entrée en vigueur
 2014
 2015
 2015
+2017
 2014
 2015
 2015
@@ -1456,19 +1458,17 @@ Entrée en vigueur
 2015
 2014
 2014
+2017
 2014
 2014
 2014
 2016
 2016
 2014
-2014
-2014
-2015
 2014
 2014
 
-RO 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505.
+RO 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1483,15 +1483,20 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Guinée
+Guinée-Bissau
+Guyana
 Honduras
 Hongrie
 Iles Marshall
 Inde
 Indonésie
+Japon
 Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
+Koweït
 Laos
 Lesotho
 Libéria
@@ -1518,26 +1523,26 @@ Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Pérou
 Philippines
+Portugal
 Qatar
 République dominicaine
 République tchèque
 Royaume-Uni
-Rwanda
-Sao Tomé-et-Principe
-Samoa
-Sénégal
-Seychelles
-Sierra Leone
 
+7 octobre
+24 septembre
+22 avril
 12 août
 29 avril
 10 octobre
 9 octobre
 24 septembre
+22 mai
 10 janvier
 17 juin
 7 avril
 15 juin
+1er juin
 26 septembre
 12 novembre
 17 août
@@ -1561,15 +1566,20 @@ Sierra Leone
 12 décembre
 19 août
 
+2014
+2013
+2014 A
 2013
 2014
 2014 A
 2012
 2013
+2017
 2012
 2015 A
 2014
 2015 A
+2017 A
 2012 A
 2014 A
 2015 A
@@ -1593,15 +1603,20 @@ Sierra Leone
 2012
 2016
 
+5 janvier
+12 octobre
+12 octobre
 12 octobre
 12 octobre
 8 janvier
 12 octobre
 12 octobre
+20 août
 12 octobre
 15 septembre
 12 octobre
 13 septembre
+30 août
 12 octobre
 10 février
 15 novembre
@@ -1625,15 +1640,20 @@ Sierra Leone
 12 octobre
 17 novembre
 
+2015
+2014
+2014
 2014
 2014
 2015
 2014
 2014
+2017
 2014
 2015
 2014
 2015
+2017
 2014
 2015
 2015
@@ -1660,58 +1680,38 @@ Sierra Leone
 19 août
 8 juillet
 29 septembre
+11 avril
 25 janvier
 13 novembre
 6 mai
 22 février
-20 mars
-10 janvier
-20 mai
-3 mars
-20 avril
-1er novembre
 
 2016
 2014
 2015 A
+2017
 2017 A
 2014
 2016
 2016
-2012
-2017 A
-2014 A
-2016
-2012
-2016 A
 
 17 novembre
 12 octobre
 28 décembre
+10 juillet
 25 avril
 11 février
 4 août
 22 mai
-12 octobre
-10 avril
-12 octobre
-1er juin
-12 octobre
-30 janvier
 
 2016
 2014
 2015
 2017
+2017
 2015
 2016
 2016
-2014
-2017
-2014
-2016
-2014
-2017
 
 24
 
@@ -1725,6 +1725,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Rwanda
+Sao Tomé-et-Principe
+Samoa
+Sénégal
+Seychelles
+Sierra Leone
 Soudan
 Slovaquie
 Suède
@@ -1738,7 +1744,14 @@ Uruguay
 Vanuatu
 Vietnam
 Zambie
+Zimbabwe
 
+20 mars
+10 janvier
+20 mai
+3 mars
+20 avril
+1er novembre
 7 juillet
 29 décembre
 8 septembre
@@ -1752,11 +1765,18 @@ Zambie
 1er juillet
 23 avril
 20 mai
+1er septembre
 
 0.451.432
 
 Entrée en vigueur
 
+2012
+2017 A
+2014 A
+2016
+2012
+2016 A
 2014
 2015 A
 2016
@@ -1770,7 +1790,14 @@ Entrée en vigueur
 2014
 2014 A
 2016 A
+2017 A
 
+12 octobre
+10 avril
+12 octobre
+1er juin
+12 octobre
+30 janvier
 12 octobre
 28 mars
 7 décembre
@@ -1784,8 +1811,15 @@ Entrée en vigueur
 12 octobre
 12 octobre
 18 août
+30 novembre
 
 2014
+2017
+2014
+2016
+2014
+2017
+2014
 2016
 2016
 2014
@@ -1798,6 +1832,7 @@ Entrée en vigueur
 2014
 2014
 2016
+2017
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
