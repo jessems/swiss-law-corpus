@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordinanza dell'USAV del 21 novembre 2016 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2017-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170823/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170823-it-pdf-a.pdf"
+version: "2017-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170907/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170907-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria da taluni Stati membri dell’Unione
 europea
-del 21 novembre 2016 (Stato 23 agosto 2017)
+del 21 novembre 2016 (Stato 7 settembre 2017)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -242,8 +242,8 @@ Allegato15
 Stati membri e aree colpiti
 1
 
-Stati membri dell’UE in cui sono istituite zone di protezione e
-zone di sorveglianza
+Stati membri dell’UE in cui sono istituite zone di protezione
+e zone di sorveglianza
 
 Italia
 
@@ -253,7 +253,8 @@ Zone di protezione e zone di sorveglianza negli Stati membri
 dell’UE colpiti
 
 Le zone di protezione e le zone di sorveglianza negli Stati membri dell’UE di cui al
-numero 1 secondo gli articoli 2‒4 sono istituite nella decisione di esecuzione seguente:
+numero 1 secondo gli articoli 2‒4 sono istituite nella decisione di esecuzione
+seguente:
 Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
@@ -265,12 +266,12 @@ Decisione di esecuzione (UE) 2017/247 della Commissione, del
 9 febbraio 2017, relativa a misure di protezione contro i focolai di
 influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 36
 dell’11.2.2017, pag. 62; modificata da ultimo dalla decisione di
-esecuzione (UE) 2017/1484, GU L 214 del 18.8.2017, pag. 28.
+esecuzione (UE) 2017/1519, GU L 228 del 2.9.2017, pag. 1.
 
 15
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 21 ago. 2017, in vigore dal
-23 ago. 2017 (RU 2017 4089).
+Nuovo testo giusta il n. I dell’O dell’USAV del 5 set. 2017, in vigore dal
+7 set. 2017 (RU 2017 4815).
 
 5
 
