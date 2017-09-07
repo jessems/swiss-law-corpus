@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordinanza delll'USAV del 21 ottobre 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2017-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20170823/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20170823-it-pdf-a.pdf"
+version: "2017-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20170908/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20170908-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dellʼUSAV
 che istituisce provvedimenti per prevenire lʼintroduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 21 ottobre 2014 (Stato 23 agosto 2017)
+del 21 ottobre 2014 (Stato 8 settembre 2017)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto lʼarticolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -175,7 +175,7 @@ Cfr. nota a piè di pagina relativa allʼart. 2 cpv. 2.
 Produzione agricola
 
 Allegato11
-(art. 2 cpv. 1 e 2, così come art. 3, 4, 5 cpv. 1, 6 cpv. 1 e 7)
+(art. 2 cpv. 1 e 2, 3, 4, 5 cpv. 1, 6 cpv. 1 e 7)
 
 Stati membri e zone interessate
 Gli Stati membri dell’Unione europea e le zone con un rischio elevato d’introduzione della peste suina africana sono stabiliti nella seguente decisione di esecuzione:
@@ -190,8 +190,8 @@ Decisione di esecuzione 2014/709/UE della Commissione, del
 9 ottobre 2014, recante misure di protezione contro la peste suina
 africana in taluni Stati membri e che abroga la decisione di esecuzione
 2014/178/UE della Commissione, GU L 295 dell’11.10.2014, pag. 63;
-modificata da ultimo dalla decisione di esecuzione (UE) 2017/1481,
-GU L 211 del 17.8.2017, pag. 46.
+modificata da ultimo dalla decisione di esecuzione (UE) 2017/1521,
+GU L 229 del 5.9.2017, pag. 1.
 
 1
 
@@ -221,8 +221,8 @@ Polonia
 
 4
 
-Nuovo testo giusta il n. I dellʼO dellʼUSAV del 21 ago. 2017, in vigore dal 23 ago. 2017
-(RU 2017 4091).
+Nuovo testo giusta il n. I dellʼO dellʼUSAV del 6 set. 2017, in vigore dall’8 set. 2017
+(RU 2017 4817).
 
 Provvedimenti per prevenire lʼintroduzione della peste suina africana
 da taluni Stati membri dell’UE. O dellʼUSAV
@@ -232,8 +232,8 @@ da taluni Stati membri dell’UE. O dellʼUSAV
 916.443.107
 
 Rischio riconducibile alle aziende suinicole infette dal virus della
-peste suina africana e alla popolazione di suini selvatici infetta da
-tale virus: zone con situazione epidemiologica instabile
+peste suina africana e alla popolazione di suini selvatici infetta
+da tale virus: zone con situazione epidemiologica instabile
 
 Le zone interessate sono elencate nella parte III dell’allegato della suddetta decisione di esecuzione e concernono i seguenti Stati membri dell’Unione europea:
 Estonia
@@ -244,8 +244,8 @@ Polonia
 4
 
 Rischio riconducibile alle aziende suinicole infette dal virus della
-peste suina africana e alla popolazione di suini selvatici infetta da
-tale virus: zone dove la malattia è endemica
+peste suina africana e alla popolazione di suini selvatici infetta
+da tale virus: zone dove la malattia è endemica
 
 Le zone interessate di questa categoria sono elencate nella parte IV dell’allegato
 della suddetta decisione di esecuzione e concernono il seguente Stato membro
