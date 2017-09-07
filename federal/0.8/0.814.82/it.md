@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convenzione di Minamata del 10 ottobre 2013 sul mercurio"
 lang: "it"
-version: "2017-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20170816/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20170816-it-pdf-a.pdf"
+version: "2017-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20170908/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20170908-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 dicembre 20151
 Strumento di ratifica depositato dalla Svizzera il 25 maggio 2017
 Entrata in vigore per la Svizzera il 16 agosto 2017
 
-(Stato 16 agosto 2017)
+(Stato 8 settembre 2017)
 
 Le parti della presente convenzione,
 riconoscendo che il mercurio è una sostanza chimica che suscita preoccupazioni a
@@ -2287,7 +2287,7 @@ delle proprie spese e fornisce alle parti un rendiconto conclusivo.
 
 Mercurio. Conv. di Minamata
 
-Campo d’applicazione il 10 luglio 20176
+Campo d’applicazione dell’8 settembre 20176
 Stati partecipanti
 
 Ratifica
@@ -2295,10 +2295,12 @@ Adesione (A)
 
 Afghanistan
 Antigua e Barbuda
+Argentina*
 Austria*
 Benin
 Bolivia
 Botswana
+Brasile
 Bulgaria
 Burkina Faso
 Canada*
@@ -2308,6 +2310,7 @@ Cina
 Hong Kong
 Macao
 Costa Rica
+Croazia
 Danimarca a
 Ecuador
 El Salvador
@@ -2317,29 +2320,27 @@ Finlandia
 Francia
 Gabon
 Gambia
+Germania*
 Ghana
+Giamaica*
 Giappone
 Gibuti
 Giordania
 Guinea
 Guyana
 Honduras
+Indonesia
 Iran*
-Kuwait
-Lesotho
-Lettonia
-Liechtenstein
-Madagascar
-Mali
-Malta
-Mauritania
+Kiribati
 
 2 maggio
 23 settembre
+25 settembre
 12 giugno
 7 novembre
 26 gennaio
 3 giugno
+8 agosto
 18 maggio
 10 aprile
 7 aprile
@@ -2349,6 +2350,7 @@ Mauritania
 31 agosto
 31 agosto
 19 gennaio
+25 settembre
 18 maggio
 29 luglio
 20 giugno
@@ -2358,22 +2360,18 @@ Mauritania
 15 giugno
 24 settembre
 7 novembre
+15 settembre
 23 marzo
+19 luglio
 2 febbraio
 23 settembre
 12 novembre
 21 ottobre
 24 settembre
 22 marzo
+22 settembre
 16 giugno
-3 dicembre
-12 novembre
-20 giugno
-1° febbraio
-13 maggio
-27 maggio
-18 maggio
-18 agosto
+28 luglio
 
 6
 
@@ -2382,6 +2380,7 @@ Entrata in vigore
 2017 A
 2016 A
 2017
+2017
 2016
 2016
 2016 A
@@ -2389,10 +2388,12 @@ Entrata in vigore
 2017
 2017
 2017
+2017
 2015
 2016
 2016
 2016
+2017
 2017
 2017
 2016
@@ -2404,6 +2405,8 @@ Entrata in vigore
 2014
 2016
 2017
+2017
+2017
 2016
 2014
 2015
@@ -2411,21 +2414,17 @@ Entrata in vigore
 2014
 2017
 2017
-2015
-2014 A
 2017
 2017 A
-2015
-2016
-2017
-2015
 
 16 agosto
 16 agosto
+24 dicembre
 10 settembre
 16 agosto
 16 agosto
 16 agosto
+6 novembre
 16 agosto
 16 agosto
 16 agosto
@@ -2435,6 +2434,7 @@ Entrata in vigore
 16 agosto
 16 agosto
 16 agosto
+24 dicembre
 16 agosto
 16 agosto
 18 settembre
@@ -2444,22 +2444,18 @@ Entrata in vigore
 13 settembre
 16 agosto
 16 agosto
+14 dicembre
+16 agosto
+17 ottobre
 16 agosto
 16 agosto
 16 agosto
 16 agosto
 16 agosto
 16 agosto
-16 agosto
+21 dicembre
 14 settembre
-16 agosto
-16 agosto
-18 settembre
-16 agosto
-16 agosto
-16 agosto
-16 agosto
-16 agosto
+26 ottobre
 
 2017
 2017
@@ -2500,9 +2496,9 @@ Entrata in vigore
 2017
 2017
 2017
-2017
 
-Una versione del campo di applicazione aggiornata è pubblicata sul sito Internet del
+RU 2017 3917 5133.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 43
@@ -2518,10 +2514,22 @@ Adesione (A)
 
 Entrata in vigore
 
+Kuwait
+Laos
+Lesotho
+Lettonia
+Liechtenstein
+Lussemburgo
+Madagascar
+Mali
+Malta
+Mauritania
+Maurizio*
 Messico
 Moldova*
 Monaco
 Mongolia
+Namibia*
 Nicaragua
 Niger
 Norvegia*
@@ -2536,6 +2544,8 @@ Samoa
 Seicelle*
 Senegal
 Sierra Leone
+Singapore
+Siria
 Slovacchia
 Slovenia
 Sri Lanka
@@ -2549,13 +2559,29 @@ Ungheria
 Unione europea*
 Uruguay
 Vietnam
-Zambia
 
+3 dicembre 2015
+21 settembre 2017 A
+12 novembre 2014 A
+20 giugno
+2017
+1° febbraio 2017 A
+21 settembre 2017
+13 maggio
+2015
+27 maggio
+2016
+18 maggio
+2017
+18 agosto
+2015
+21 settembre 2017
 29 settembre 2015
 20 giugno
 2017
 24 settembre 2014
 28 settembre 2015
+6 settembre 2017 A
 29 ottobre
 2014
 9 giugno
@@ -2581,6 +2607,9 @@ Zambia
 3 marzo
 2016
 1° novembre 2016
+22 settembre 2017
+26 luglio
+2017
 31 maggio
 2017
 23 giugno
@@ -2604,13 +2633,23 @@ Zambia
 24 settembre 2014
 23 giugno
 2017
-11 marzo
-2016
 
+16 agosto
+20 dicembre
+16 agosto
+18 settembre
+16 agosto
+20 dicembre
+16 agosto
+16 agosto
+16 agosto
+16 agosto
+20 dicembre
 16 agosto
 18 settembre
 16 agosto
 16 agosto
+5 dicembre
 16 agosto
 7 settembre
 16 agosto
@@ -2625,6 +2664,8 @@ Zambia
 16 agosto
 16 agosto
 16 agosto
+21 dicembre
+24 ottobre
 29 agosto
 21 settembre
 17 settembre
@@ -2638,47 +2679,87 @@ Zambia
 16 agosto
 16 agosto
 21 settembre
+
+44
+
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+
+0.814.82
+
+Mercurio. Conv. di Minamata
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Zambia
+
+11 marzo
+
+Entrata in vigore
+
+2016
+
 16 agosto
 
 2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
 
 * Riserve e dichiarazioni
-Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione delle riserve e
-dichiarazioni della Svizzera. I testi francesi e inglesi si possono consultare sul Sito Internet
-dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ od ottenere alla Direzione
-del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
+consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/
+od ottenere alla Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 a La convenzione non s’applica alla Groenlandia e alle Isole Feroe.
 b Per il Regno in Europa.
 
-44
+45
+
+0.814.82
+
+46
+
+Protezione dell'equilibrio ecologico
