@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convention de Minamata du 10 octobre 2013 sur le mercure"
 lang: "fr"
-version: "2017-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20170816/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20170816-fr-pdf-a.pdf"
+version: "2017-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20170908/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20170908-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 18 décembre 20151
 Instrument de ratification déposé par la Suisse le 25 mai 2017
 Entrée en vigueur pour la Suisse le 16 août 2017
 
-(Etat le 16 août 2017)
+(Etat le 8 septembre 2017)
 
 Les Parties à la présente Convention,
 reconnaissant que le mercure est une substance chimique préoccupante à l’échelle
@@ -2377,17 +2377,20 @@ relevé de tous ses frais et en fournit un état final aux parties.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 10 juillet 20176
+Champ d’application le 8 septembre 20176
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Afghanistan
+Allemagne*
 Antigua-et-Barbuda
+Argentine*
 Autriche*
 Bolivie
 Botswana
+Brésil
 Bulgarie
 Burkina Faso
 Bénin
@@ -2396,6 +2399,7 @@ Chine
 Hong Kong
 Macao
 Costa Rica
+Croatie
 Danemark a
 Djibouti
 El Salvador
@@ -2412,23 +2416,21 @@ Guinée
 Guyana
 Honduras
 Hongrie
+Indonésie
 Iran*
+Jamaïque*
 Japon
 Jordanie
-Koweït
-Lesotho
-Lettonie
-Liechtenstein
-Madagascar
-Mali
-Malte
-Mauritanie
+Kiribati
 
 2 mai
+15 septembre
 23 septembre
+25 septembre
 12 juin
 26 janvier
 3 juin
+8 août
 18 mai
 10 avril
 7 novembre
@@ -2437,6 +2439,7 @@ Mauritanie
 31 août
 31 août
 19 janvier
+25 septembre
 18 mai
 23 septembre
 20 juin
@@ -2453,17 +2456,12 @@ Mauritanie
 24 septembre
 22 mars
 18 mai
+22 septembre
 16 juin
+19 juillet
 2 février
 12 novembre
-3 décembre
-12 novembre
-20 juin
-1er février
-13 mai
-27 mai
-18 mai
-18 août
+28 juillet
 
 6
 
@@ -2472,17 +2470,21 @@ Mauritanie
 Entrée en vigueur
 
 2017 A
+2017
 2016 A
 2017
+2017
 2016
 2016 A
 2017
 2017
+2017
 2016
 2017
 2016
 2016
 2016
+2017
 2017
 2017
 2014
@@ -2501,22 +2503,20 @@ Entrée en vigueur
 2017
 2017
 2017
+2017
+2017
 2016
 2015
-2015
-2014 A
-2017
 2017 A
-2015
-2016
-2017
-2015
 
 16 août
+14 décembre
 16 août
+24 décembre
 10 septembre
 16 août
 16 août
+6 novembre
 16 août
 16 août
 16 août
@@ -2525,6 +2525,7 @@ Entrée en vigueur
 16 août
 16 août
 16 août
+24 décembre
 16 août
 16 août
 18 septembre
@@ -2541,17 +2542,12 @@ Entrée en vigueur
 16 août
 16 août
 16 août
+21 décembre
 14 septembre
+17 octobre
 16 août
 16 août
-16 août
-16 août
-18 septembre
-16 août
-16 août
-16 août
-16 août
-16 août
+26 octobre
 
 2017
 2017
@@ -2592,8 +2588,8 @@ Entrée en vigueur
 2017
 2017
 2017
-2017
 
+RO 2017 3917 5133.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -2606,10 +2602,22 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Koweït
+Laos
+Lesotho
+Lettonie
+Liechtenstein
+Luxembourg
+Madagascar
+Mali
+Malte
+Maurice*
+Mauritanie
 Mexique
 Moldova*
 Monaco
 Mongolie
+Namibie*
 Nicaragua
 Niger
 Norvège*
@@ -2622,27 +2630,40 @@ Rwanda
 République tchèque*
 Saint-Kitts-et-Nevis
 Samoa
+Sénégal
 Seychelles*
 Sierra Leone
+Singapour
 Slovaquie
 Slovénie
 Sri Lanka
 Suisse
 Suède
 Swaziland
-Sénégal
+Syrie
 Tchad
 Thaïlande*
 Togo
 Union européenne*
 Uruguay
 Vietnam
-Zambie
 
+3 décembre
+21 septembre
+12 novembre
+20 juin
+1er février
+21 septembre
+13 mai
+27 mai
+18 mai
+21 septembre
+18 août
 29 septembre
 20 juin
 24 septembre
 28 septembre
+6 septembre
 29 octobre
 9 juin
 12 mai
@@ -2655,29 +2676,42 @@ Zambie
 19 juin
 24 mai
 24 septembre
+3 mars
 13 janvier
 1er novembre
+22 septembre
 31 mai
 23 juin
 19 juin
 25 mai
 18 mai
 21 septembre
-3 mars
+26 juillet
 24 septembre
 22 juin
 3 février
 18 mai
 24 septembre
 23 juin
-11 mars
 
 Entrée en vigueur
 
 2015
+2017 A
+2014 A
+2017
+2017 A
+2017
+2015
+2016
+2017
+2017
+2015
+2015
 2017
 2014
 2015
+2017 A
 2014
 2017
 2017
@@ -2690,27 +2724,40 @@ Entrée en vigueur
 2017
 2017 A
 2015
+2016
 2015
 2016
+2017
 2017
 2017
 2017
 2016
 2017
 2016 A
-2016
+2017
 2015
 2017 A
 2017
 2017
 2014
 2017
-2016
 
+16 août
+20 décembre
+16 août
+18 septembre
+16 août
+20 décembre
+16 août
+16 août
+16 août
+20 décembre
+16 août
 16 août
 18 septembre
 16 août
 16 août
+5 décembre
 16 août
 7 septembre
 16 août
@@ -2725,20 +2772,21 @@ Entrée en vigueur
 16 août
 16 août
 16 août
+16 août
+21 décembre
 29 août
 21 septembre
 17 septembre
 16 août
 16 août
 16 août
-16 août
+24 octobre
 16 août
 20 septembre
 16 août
 16 août
 16 août
 21 septembre
-16 août
 
 2017
 2017
@@ -2772,19 +2820,47 @@ Entrée en vigueur
 2017
 2017
 2017
-
-* Réserves et déclarations
-Les réserves et déclarations ne sont pas publiées au RO, à l’exception des réserves et
-déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à
-l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-a La Convention ne s’applique pas au Groenland et aux Îles Féroé.
-b Pour le Royaume en Europe.
-
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
 45
 
 0.814.82
 
-46
-
 Protection de l’équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Zambie
+
+11 mars
+
+Entrée en vigueur
+
+2016
+
+16 août
+
+2017
+
+* Réserves et déclarations
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a La Convention ne s’applique pas au Groenland et aux Îles Féroé.
+b Pour le Royaume en Europe.
+
+46

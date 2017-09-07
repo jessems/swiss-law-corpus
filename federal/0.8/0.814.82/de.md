@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Übereinkommen von Minamata vom 10. Oktober 2013 über Quecksilber"
 lang: "de"
-version: "2017-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20170816/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20170816-de-pdf-a.pdf"
+version: "2017-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20170908/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20170908-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 20151
 Schweizerische Ratifikationsurkunde hinterlegt am 25. Mai 2017
 In Kraft getreten für die Schweiz am 16. August 2017
 
-(Stand am 16. August 2017)
+(Stand am 8. September 2017)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass Quecksilber aufgrund seines weiträumigen Transports in der
@@ -48,7 +48,6 @@ Sorge um indigene Gemeinschaften in Bezug auf die Auswirkungen von Quecksilber,
 in Erkenntnis der aus der Minamata-Krankheit gezogenen wichtigen Lehren, insbesondere der schwerwiegenden Auswirkungen der Verschmutzung durch Quecksilber
 auf Gesundheit und Umwelt, sowie der Notwendigkeit, eine sachgerechte BehandAS 2017 3917; BBl 2015 287
 1
-
 Art. 1 Abs. 1 des BB vom 18. Dez. 2015 (AS 2017 3915).
 
 1
@@ -2295,7 +2294,7 @@ alle ihre Kosten Buch und legt den Parteien eine Schlussabrechnung vor.
 
 Quecksilber. Übereink. von Minamata
 
-Geltungsbereich am 10. Juli 20178
+Geltungsbereich am 8. September 20178
 Vertragsstaaten
 
 Ratifikation
@@ -2305,15 +2304,18 @@ Inkrafttreten
 
 Afghanistan
 Antigua und Barbuda
+Argentinien*
 Benin
 Bolivien
 Botsuana
+Brasilien
 Bulgarien
 Burkina Faso
 China
 Hongkong
 Macau
 Costa Rica
+Deutschland*
 Dschibuti
 Dänemark a
 Ecuador
@@ -2328,30 +2330,29 @@ Ghana
 Guinea
 Guyana
 Honduras
+Indonesien
 Iran*
+Jamaika*
 Japan
 Jordanien
 Kanada*
+Kiribati
+Kroatien
 Kuwait
+Laos
 Lesotho
-Lettland
-Liechtenstein
-Madagaskar
-Mali
-Malta
-Mauretanien
-Mexiko
-Moldau*
-Monaco
 
 2. Mai
 2017 B
 23. September 2016 B
+25. September 2017
 7. November 2016
 26. Januar
 2016
 3. Juni
 2016 B
+8. August
+2017
 18. Mai
 2017
 10. April
@@ -2364,6 +2365,7 @@ Monaco
 2016
 19. Januar
 2017
+15. September 2017
 23. September 2014
 18. Mai
 2017
@@ -2388,36 +2390,35 @@ Monaco
 24. September 2014
 22. März
 2017
+22. September 2017
 16. Juni
+2017
+19. Juli
 2017
 2. Februar
 2016
 12. November 2015
 7. April
 2017
-3. Dezember 2015
-12. November 2014 B
-20. Juni
-2017
-1. Februar
+28. Juli
 2017 B
-13. Mai
-2015
-27. Mai
-2016
-18. Mai
-2017
-18. August
-2015
-29. September 2015
-20. Juni
-2017
-24. September 2014
+25. September 2017
+3. Dezember 2015
+21. September 2017 B
+12. November 2014 B
 
 16. August
 2017
 16. August
 2017
+24. Dezember 2017
+16. August
+2017
+16. August
+2017
+16. August
+2017
+6. November 2017
 16. August
 2017
 16. August
@@ -2430,12 +2431,7 @@ Monaco
 2017
 16. August
 2017
-16. August
-2017
-16. August
-2017
-16. August
-2017
+14. Dezember 2017
 16. August
 2017
 16. August
@@ -2461,8 +2457,9 @@ Monaco
 2017
 16. August
 2017
+21. Dezember 2017
 14. September 2017
-16. August
+17. Oktober
 2017
 16. August
 2017
@@ -2470,29 +2467,19 @@ Monaco
 2017
 16. August
 2017
+26. Oktober
+2017
+24. Dezember 2017
 16. August
 2017
-18. September 2017
-16. August
-2017
-16. August
-2017
-16. August
-2017
-16. August
-2017
-16. August
-2017
-16. August
-2017
-18. September 2017
+20. Dezember 2017
 16. August
 2017
 
 8
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2017 3917 5133. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
+Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 47
 
@@ -2507,7 +2494,19 @@ Beitritt (B)
 
 Inkrafttreten
 
+Lettland
+Liechtenstein
+Luxemburg
+Madagaskar
+Mali
+Malta
+Mauretanien
+Mauritius*
+Mexiko
+Moldau*
+Monaco
 Mongolei
+Namibia*
 Nicaragua
 Niederlande* b
 Niger
@@ -2525,11 +2524,13 @@ Schweiz
 Senegal
 Seychellen*
 Sierra Leone
+Singapur
 Slowakei
 Slowenien
 Sri Lanka
 St. Kitts und Nevis
 Swasiland
+Syrien
 Thailand*
 Togo
 Tschad
@@ -2538,9 +2539,27 @@ Ungarn
 Uruguay
 Vereinigte Arabische Emirate
 Vereinigte Staaten*
-Vietnam
 
+20. Juni
+2017
+1. Februar
+2017 B
+21. September 2017
+13. Mai
+2015
+27. Mai
+2016
+18. Mai
+2017
+18. August
+2015
+21. September 2017
+29. September 2015
+20. Juni
+2017
+24. September 2014
 28. September 2015
+6. September 2017 B
 29. Oktober
 2014
 18. Mai
@@ -2572,6 +2591,7 @@ Vietnam
 13. Januar
 2015
 1. November 2016
+22. September 2017
 31. Mai
 2017
 23. Juni
@@ -2581,6 +2601,8 @@ Vietnam
 24. Mai
 2017 B
 21. September 2016 B
+26. Juli
+2017
 22. Juni
 2017 B
 3. Februar
@@ -2594,11 +2616,28 @@ Vietnam
 27. April
 2015
 6. November 2013
-23. Juni
-2017
 
+18. September 2017
 16. August
 2017
+20. Dezember 2017
+16. August
+2017
+16. August
+2017
+16. August
+2017
+16. August
+2017
+20. Dezember 2017
+16. August
+2017
+18. September 2017
+16. August
+2017
+16. August
+2017
+5. Dezember 2017
 16. August
 2017
 16. August
@@ -2629,6 +2668,7 @@ Vietnam
 2017
 16. August
 2017
+21. Dezember 2017
 29. August
 2017
 21. September 2017
@@ -2636,6 +2676,8 @@ Vietnam
 22. August
 2017
 16. August
+2017
+24. Oktober
 2017
 20. September 2017
 16. August
@@ -2651,14 +2693,39 @@ Vietnam
 2017
 16. August
 2017
+
+48
+
+0.814.82
+
+Quecksilber. Übereink. von Minamata
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Vietnam
+
+23. Juni
+
+Inkrafttreten
+
+2017
+
 21. September 2017
 
 * Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme der
-Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können
-auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 a Das Übereinkommen gilt nicht für Grönland und die Färöer.
 b Für das Königreich in Europa.
 
-48
+49
+
+0.814.82
+
+50
+
+Schutz des ökologischen Gleichgewichts
