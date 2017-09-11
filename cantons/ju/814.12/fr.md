@@ -3,204 +3,139 @@ jurisdiction: "JU"
 number: "814.12"
 title: "Ordonnance sur la protection des sols"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/50765/fr"
+version: "2017-09-12"
+source: "https://www.lexfind.ch/tolv/50767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9596"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-814.12
+Ordonnance sur la protection des sols
 
-Ordonnance
-sur la protection des sols
 du 11 décembre 2007
 
 Le Gouvernement de la République et Canton du Jura,
-vu les articles 7, alinéa 4bis, 33 à 35 et 43 de la loi fédérale du 7 octobre 1983
-sur la protection de l'environnement (LPE)1),
-vu les articles 20, alinéa 2, et 27, alinéa 1, de la loi fédérale du 4 octobre 1991
-sur les forêts (LFo)2),
-vu l'ordonnance fédérale du 1er juillet 1998 sur les atteintes portées aux sols
-(OSol)3),
-vu l'article 28, lettre d, de l'ordonnance fédérale du 3 novembre 1992 sur les
-forêts (OFo)4),
-vu l'article 9 et l'annexe, chiffre 5.2, de l'ordonnance fédérale du 7 décembre
-1998 sur les paiements directs versés dans l'agriculture (Ordonnance sur les
-paiements directs, OPD)5),
-vu l'article 32 du décret du 20 juin 2001 sur le développement rural 6),
-vu la fiche 4.04 "Protection des sols" du plan directeur cantonal du
-20 novembre 2005,
+
+vu les articles 7, alinéa 4bis, 33 à 35 et 43 de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (LPE)[^1],
+
+vu les articles 20, alinéa 2, et 27, alinéa 1, de la loi fédérale du 4 octobre 1991 sur les forêts (LFo)[^2],
+
+vu l'ordonnance fédérale du 1er juillet 1998 sur les atteintes portées aux sols (OSol)[^3],
+
+vu l'article 28, lettre d, de l'ordonnance fédérale du 3 novembre 1992 sur les forêts (OFo)[^4],
+
+vu l'article 9 et l'annexe, chiffre 5.2, de l'ordonnance fédérale du 7 décembre 1998 sur les paiements directs versés dans l'agriculture (Ordonnance sur les paiements directs, OPD)[^5],
+
+vu l'article 32 du décret du 20 juin 2001 sur le développement rural[^6],
+
+vu la fiche 4.04 "Protection des sols" du plan directeur cantonal du 20 novembre 2005,
+
 arrête :
 
-SECTION 1 : Dispositions générales
-But
+# SECTION 1 : Dispositions générales
 
-Article premier
-La présente ordonnance fixe l'organisation et les
-compétences des services de l'administration dans le domaine de la
-protection des sols contre les atteintes.
+###### Article premier But
 
-Terminologie
+La présente ordonnance fixe l'organisation et les compétences des services de l'administration dans le domaine de la protection des sols contre les atteintes.
 
-Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
-personnes s'appliquent indifféremment aux femmes et aux hommes.
+###### Art. 2 Terminologie
 
-Définitions
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Art. 3 1 On entend par sols agricoles les sols inclus dans la surface agricole
-utile (SAU) au sens de l'article 14 de l'ordonnance fédérale du 7 décembre
-1998 sur la terminologie agricole (OTerm)7).
-1
+###### Art. 3 Définitions
 
-814.12
+<sup>1</sup> On entend par sols agricoles les sols inclus dans la surface agricole utile (SAU) au sens de l'article 14 de l'ordonnance fédérale du 7 décembre 1998 sur la terminologie agricole (OTerm)[^7].
 
-2 On entend par sols forestiers tous les sols occupés par la forêt au sens de la
+<sup>2</sup> On entend par sols forestiers tous les sols occupés par la forêt au sens de la législation forestière.
 
-législation forestière.
-Coordination
+###### Art. 4 Coordination
 
-Art. 4 1 L'Office de l'environnement coordonne les tâches relatives à la
-protection des sols qui incombent aux services cantonaux.
-2 Les services s'adressent à l'Office de l'environnement chaque fois qu'ils le
+<sup>1</sup> L'Office de l'environnement coordonne les tâches relatives à la protection des sols qui incombent aux services cantonaux.
 
-jugent nécessaire.
-SECTION 2 : Atteintes chimiques et biologiques
-Surveillance des
-sols
+<sup>2</sup> Les services s'adressent à l'Office de l'environnement chaque fois qu'ils le jugent nécessaire.
 
-Art. 5 L'Office de l'environnement pourvoit à la surveillance des sols là où il
-est établi ou là où l'on peut craindre que des atteintes portées aux sols ne
-menacent leur fertilité. Au besoin, il ordonne les enquêtes nécessaires.
+# SECTION 2 : Atteintes chimiques et biologiques
 
-Mesures
+###### Art. 5 Surveillance des sols
 
-Art. 6 Lorsque des atteintes sont constatées, l'Office de l'environnement
-ordonne les mesures prescrites par l'ordonnance fédérale sur les atteintes
-portées au sol3).
-SECTION 3 : Atteintes physiques
+L'Office de l'environnement pourvoit à la surveillance des sols là où il est établi ou là où l'on peut craindre que des atteintes portées aux sols ne menacent leur fertilité. Au besoin, il ordonne les enquêtes nécessaires.
 
-Responsabilité
+###### Art. 6 Mesures
 
-Art. 7 Il appartient à l'exploitant du sol ou au propriétaire de terrains de
-prendre toutes les mesures nécessaires pour assurer la protection des sols.
+Lorsque des atteintes sont constatées, l'Office de l'environnement ordonne les mesures prescrites par l'ordonnance fédérale sur les atteintes portées au sol[^3].
 
-Erosion dans le
-bassin versant
+# SECTION 3 : Atteintes physiques
 
-Art. 8 1 L'Office de l'environnement détermine les bassins versants dans
-lesquels une érosion des sols touchant des surfaces importantes est
-constatée ou possible. Sont en particulier concernés les secteurs soumis à
-inondation temporaire et les secteurs à ruissellement de surface concentré
-(thalweg).
-2 Il coordonne la cartographie des zones soumises à l'érosion avec celle des
+###### Art. 7 Responsabilité
 
-dangers naturels et le plan sectoriel des eaux.
-3 Il ordonne les mesures nécessaires et coordonne leur mise en œuvre avec
+Il appartient à l'exploitant du sol ou au propriétaire de terrains de prendre toutes les mesures nécessaires pour assurer la protection des sols.
 
-les services concernés.
+###### Art. 8 Erosion dans le bassin versant
 
-2
+<sup>1</sup> L'Office de l'environnement détermine les bassins versants dans lesquels une érosion des sols touchant des surfaces importantes est constatée ou possible. Sont en particulier concernés les secteurs soumis à inondation temporaire et les secteurs à ruissellement de surface concentré (thalweg).
 
-814.12
+<sup>2</sup> Il coordonne la cartographie des zones soumises à l'érosion avec celle des dangers naturels et le plan sectoriel des eaux.
 
-Sols agricoles
+<sup>3</sup> Il ordonne les mesures nécessaires et coordonne leur mise en œuvre avec les services concernés.
 
-Art. 9 1 Le Service de l'économie rurale veille à la prévention de l'érosion et
-de la compaction des sols agricoles ainsi qu'au respect de pratiques
-culturales appropriées en vue de la protection des sols dans le cadre des
-prestations écologiques requises, conformément à l'ordonnance sur les
-paiements directs5). Il ordonne les mesures nécessaires.
-2 Il tient à jour un cadastre des sols agricoles soumis à l'érosion fondé sur les
+###### Art. 9 Sols agricoles
 
-constats d'érosion communiqués par les préposés à l'agriculture.
-3 Il pourvoit à la formation et à l'information des exploitants relativement à la
+<sup>1</sup> Le Service de l'économie rurale veille à la prévention de l'érosion et de la compaction des sols agricoles ainsi qu'au respect de pratiques culturales appropriées en vue de la protection des sols dans le cadre des prestations écologiques requises, conformément à l'ordonnance sur les paiements directs[^5]. Il ordonne les mesures nécessaires.
 
-protection des sols contre l'érosion et la compaction.
-4 L'Office de l'environnement vérifie que les mesures de protection des sols
+<sup>2</sup> Il tient à jour un cadastre des sols agricoles soumis à l'érosion fondé sur les constats d'érosion communiqués par les organismes de contrôle désignés pour cette tâche.[^8]
 
-contre l’érosion ont été intégrées dans les projets d’améliorations foncières.
-5 Le Département de l'Economie fixe les modalités d'application par voie de
+<sup>3</sup> Il pourvoit à la formation et à l'information des exploitants relativement à la protection des sols contre l'érosion et la compaction.
 
-directive.
-Sols forestiers
+<sup>4</sup> L'Office de l'environnement vérifie que les mesures de protection des sols contre l’érosion ont été intégrées dans les projets d’améliorations foncières.
 
-Art. 10 1 L'Office de l'environnement veille à la prévention de l'érosion et de
-la compaction des sols forestiers, notamment par l'adoption de pratiques
-culturales adaptées.
-2
+<sup>5</sup> Le Département de l'Economie fixe les modalités d'application par voie de directive.
 
-Il pourvoit à la formation et à l'information des propriétaires et des
-entreprises actives en forêt relativement à la protection des sols contre
-l'érosion et la compaction.
-3 Le Département de l'Environnement et de l'Equipement fixe les modalités
+###### Art. 10 Sols forestiers
 
-d'application par voie de directive .
-Autres sols
+<sup>1</sup> L'Office de l'environnement veille à la prévention de l'érosion et de la compaction des sols forestiers, notamment par l'adoption de pratiques culturales adaptées.
 
-Art. 11 L'Office de l'environnement veille à l'application de l'ordonnance
-fédérale sur les atteintes portées au sol3) pour les autres sols.
+<sup>2</sup> Il pourvoit à la formation et à l'information des propriétaires et des entreprises actives en forêt relativement à la protection des sols contre l'érosion et la compaction.
 
-Manipulation de
-matériaux
-terreux
+<sup>3</sup> Le Département de l'Environnement et de l'Equipement fixe les modalités d'application par voie de directive .
 
-Art. 12 1 L'Office de l'environnement contrôle le respect des exigences
-relatives à la manipulation de matériaux terreux.
-2 Il peut imposer au maître d'ouvrage un suivi pédologique par un spécialiste
+###### Art. 11 Autres sols
 
-au bénéfice d'une formation reconnue.
-3 Le Département de l'Environnement et de l'Equipement fixe les modalités
+L'Office de l'environnement veille à l'application de l'ordonnance fédérale sur les atteintes portées au sol[^3] pour les autres sols.
 
-d'application par voie de directive .
+###### Art. 12 Manipulation de matériaux terreux
 
-3
+<sup>1</sup> L'Office de l'environnement contrôle le respect des exigences relatives à la manipulation de matériaux terreux.
 
-814.12
+<sup>2</sup> Il peut imposer au maître d'ouvrage un suivi pédologique par un spécialiste au bénéfice d'une formation reconnue.
 
-Délégation
+<sup>3</sup> Le Département de l'Environnement et de l'Equipement fixe les modalités d'application par voie de directive .
 
-Art. 13 Le Gouvernement peut déléguer à des organismes publics ou privés
-spécialisés l'exécution de certaines tâches mentionnées aux articles 8 et 10.
-SECTION 4 : Dispositions finales
+###### Art. 13 Délégation
 
-Modification du
-droit en vigueur
+Le Gouvernement peut déléguer à des organismes publics ou privés spécialisés l'exécution de certaines tâches mentionnées aux articles 8 et 10.
 
-Art. 14 L'ordonnance du 1er juin 2004 concernant la nomination, les tâches et
-l'indemnisation des préposés à l'agriculture et de leurs suppléants8) est
-modifiée comme il suit :
-Article 8, alinéa 3bis
-…9)
+# SECTION 4 : Dispositions finales
 
-Entrée en
-vigueur
+###### Art. 14 Modification du droit en vigueur
 
-Art. 15 La présente ordonnance entre en vigueur le 1er janvier 2008.
+L'ordonnance du 1er juin 2004 concernant la nomination, les tâches et l'indemnisation des préposés à l'agriculture et de leurs suppléants[^9] est modifiée comme il suit :
+
+Article 8, alinéa 3bis …[^10]
+
+###### Art. 15 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2008.
+
 Delémont, le 11 décembre 2007
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Laurent Schaffter
-Le chancelier : Sigismond Jacquod
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Laurent Schaffter Le chancelier : Sigismond Jacquod
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-
-RS 814.01
-RS 921.0
-RS 814.12
-RS 921.01
-RS 910.13
-RSJU 910.11
-RS 910.91
-RSJU 910.111
-Texte inséré dans ladite ordonnance
-
-4
+[^1]: RS 814.01
+[^2]: RS 921.0
+[^3]: RS 814.12
+[^4]: RS 921.01
+[^5]: RS 910.13
+[^6]: RSJU 910.11
+[^7]: RS 910.91
+[^8]: Nouvelle teneur selon le ch. I de l'ordonnance du 12 septembre 2017
+[^9]: RSJU 910.111
+[^10]: Texte inséré dans ladite ordonnance
