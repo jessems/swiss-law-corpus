@@ -4,8 +4,8 @@ sr: "956.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/597"
 title: "Ordinanza dell'Autorità federale di vigilanza dell' 8 settembre 2011 sui mercati finanziari relativa al trattamento dei dati (Ordinanza FINMA sui dati)"
 lang: "it"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/597/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-597-20111001-it-pdf-a.pdf"
+version: "2017-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/597/20170915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-597-20170915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,31 +14,71 @@ Ordinanza
 dell’Autorità federale di vigilanza sui mercati finanziari
 relativa al trattamento dei dati
 (Ordinanza FINMA sui dati)
-dell’8 settembre 2011 (Stato 1° ottobre 2011)
+dell’8 settembre 2011 (Stato 15 settembre 2017)
 
 Il Consiglio di amministrazione dell’Autorità federale di vigilanza sui mercati
 finanziari (FINMA),
 visto l’articolo 23 capoverso 1 della legge del 22 giugno 20071 sulla vigilanza dei
 mercati finanziari (LFINMA),
 ordina:
-Art. 1
 
-Oggetto
+Sezione 1: Oggetto2
+Art. 13
+La presente ordinanza disciplina:
+a.
+
+la gestione di una collezione di dati necessari per valutare la garanzia di
+un’attività irreprensibile (collezione di dati concernenti la garanzia di irreprensibilità);
+
+b.
+
+il trattamento dei dati da parte di terzi nel quadro della vigilanza ai sensi
+della LFINMA e delle leggi sui mercati finanziari secondo l’articolo 1 capoverso 1 LFINMA.
+
+Sezione 2: Collezione di dati concernenti la garanzia di irreprensibilità4
+Art. 1a5
+
+Gestione della collezione di dati concernenti la garanzia
+di irreprensibilità
 
 1 La FINMA raccoglie in una collezione i dati relativi alle persone per le quali la
 
 garanzia di un’attività irreprensibile ai sensi delle leggi sui mercati finanziari e della
-LFINMA è incerta o non è data.
-2 Lo scopo della collezione di dati è assicurare che solo le persone in grado di fornire
+LFINMA non è data o per le quali la verifica dell’irreprensibilità deve essere assicu-
 
-la garanzia di irreprensibilità necessaria:
+RU 2011 4363
+1
+RS 956.1
+2
+Introdotto dal n. I dell’O della FINMA del 16 ago. 2017, in vigore dal 15 set. 2017
+(RU 2017 4809).
+3
+Nuovo testo giusta il n. I dell’O della FINMA del 16 ago. 2017, in vigore dal
+15 set. 2017 (RU 2017 4809).
+4
+Introdotto dal n. I dell’O della FINMA del 16 ago. 2017, in vigore dal 15 set. 2017
+(RU 2017 4809).
+5
+Introdotto dal n. I dell’O della FINMA del 16 ago. 2017, in vigore dal 15 set. 2017
+(RU 2017 4809).
+
+1
+
+956.124
+
+Vigilanza dei mercati finanziari
+
+rata nel caso in cui, in futuro, venga assunta la posizione di garante dell’irreprensibilità.
+2 Lo scopo della collezione di dati è assicurare che soltanto le persone in grado di
+
+fornire la garanzia di irreprensibilità necessaria:
 a.
 
 siano incaricate dell’amministrazione o della direzione degli assoggettati; o
 
 b.
 
-detengano partecipazioni determinanti presso gli assoggettati.
+detengano partecipazioni qualificate presso gli assoggettati.
 
 Art. 2
 
@@ -66,91 +106,74 @@ alla distruzione di questi ultimi. Tiene un elenco dei collaboratori che hanno d
 di accesso e consultazione.
 3 Il servizio informatico della FINMA garantisce la gestione tecnica.
 
-RU 2011 4363
-1
-RS 956.1
+Art. 36
 
-1
+Contenuto
 
-956.124
-Art. 3
+1 La collezione di dati contiene i dati necessari per la verifica della garanzia di
 
-Vigilanza dei mercati finanziari
+un’attività irreprensibile.
+2 La collezione di dati contiene i seguenti dati:
 
-Contenuto della collezione di dati
+6
 
-La collezione contiene i seguenti dati:
+2
+
 a.
 
-cognome e nome;
+caratteristiche identificative: cognome, nome, data di nascita, sesso, luogo
+d’origine, nazionalità, indirizzo, lingua materna;
 
 b.
 
-data di nascita;
+formazione e attività professionale: formazione, formazione continua, qualifiche e attività professionali, luogo di lavoro e datore di lavoro;
 
 c.
 
-sesso;
+situazione patrimoniale e assicurazioni;
 
 d.
 
-luogo d’origine;
+estratti del registro di commercio, del registro esecuzioni e fallimenti e del
+casellario giudiziale;
 
 e.
 
-nazionalità dei cittadini stranieri;
+accuse e denunce penali di autorità;
 
 f.
 
-indirizzo;
+sentenze, decisioni e documenti ufficiali;
 
 g.
 
-lingua materna;
+rapporti e decisioni di organismi di autodisciplina o di organizzazioni professionali;
 
 h.
 
-formazione;
+provvedimenti di diritto del lavoro, provvedimenti amministrativi e provvedimenti di diritto penale;
+
+Nuovo testo giusta il n. I dell’O della FINMA del 16 ago. 2017, in vigore dal
+15 set. 2017 (RU 2017 4809).
+
+Ordinanza FINMA sui dati
 
 i.
 
-professione;
+rapporti di società di audit e rapporti di incaricati dalla FINMA;
 
 j.
 
-luogo di lavoro;
-
-k.
-
-qualifiche;
-
-l.
-
-situazione patrimoniale;
-
-m. assicurazioni;
-n.
-
-estratti del registro di commercio e del registro esecuzioni e fallimenti;
-
-o.
-
-sentenze penali, civili e amministrative;
-
-p.
-
-provvedimenti di diritto del lavoro e provvedimenti amministrativi;
-
-q.
-
-rapporti di società di audit e persone incaricate della FINMA.
+rapporti concernenti verifiche e inchieste interne di assoggettati.
 
 Art. 4
+
+956.124
 
 Sicurezza dei dati
 
 1 I dati raccolti in forma cartacea devono essere conservati sotto chiave.
-2 La sicurezza dei dati è retta per il rimanente dall’ordinanza del 14 giugno 19932
+2 La sicurezza dei dati è retta per il rimanente dall’ordinanza del 14 giugno 19937
 
 relativa alla legge federale sulla protezione dei dati.
 3 Il servizio responsabile della compliance e il servizio informatico della FINMA
@@ -164,17 +187,6 @@ Raccolta dei dati
 1 La FINMA raccoglie i dati nel quadro della sua attività di vigilanza conformemen-
 
 te alle leggi sui mercati finanziari e alla LFINMA.
-
-2
-
-2
-
-RS 235.11
-
-Ordinanza FINMA sui dati
-
-956.124
-
 2 La FINMA raccoglie dati presso:
 
 a.
@@ -205,11 +217,42 @@ g.
 
 le società di audit e le persone incaricate della FINMA;
 
-h.
+h.8
 
-i terzi che comunicano dati alla FINMA di propria iniziativa.
+...
 
+3 Nella collezione la FINMA può raccogliere anche dati comunicati da terzi che
+
+soddisfano le condizioni secondo l’articolo 3.9
+Art. 5a10
+
+Informazione della persona interessata
+
+Le persone interessate vengono informate una volta avvenuta la registrazione nella
+collezione di dati. È fatto salvo l’articolo 18b della legge federale del 19 giugno
+199211 sulla protezione dei dati.
+
+7
+8
+9
+10
+11
+
+RS 235.11
+Abrogata dal n. I dell’O della FINMA del 16 ago. 2017, con effetto dal 15 set. 2017
+(RU 2017 4809).
+Introdotto dal n. I dell’O della FINMA del 16 ago. 2017, in vigore dal 15 set. 2017
+(RU 2017 4809).
+Introdotto dal n. I dell’O della FINMA del 16 ago. 2017, in vigore dal 15 set. 2017
+(RU 2017 4809).
+RS 235.1
+
+3
+
+956.124
 Art. 6
+
+Vigilanza dei mercati finanziari
 
 Diritto d’informazione
 
@@ -251,15 +294,57 @@ ritiene privi di valore archivistico vengono distrutti.
 per cui è necessaria la garanzia di irreprensibilità e dalla relativa verifica della
 FINMA risulta una valutazione positiva, la registrazione di tale persona viene cancellata prima della scadenza dei termini di cui al capoverso 1.
 
-3
+Sezione 3:12 Trattamento dei dati da parte di terzi
+Art. 9a
+Nell’ambito della vigilanza ai sensi della LFINMA e delle leggi sui mercati finanziari, alle seguenti persone la FINMA può fornire l’accesso, trasmettere e affidare il
+trattamento dei dati che non sono pubblicamente accessibili, compresi dati personali
+degni di particolare protezione e profili della personalità:
+a.
+
+12
+
+4
+
+incaricati della FINMA, se:
+1. il trattamento dei dati è necessario per l’adempimento del mandato, e
+
+Introdotta dal n. I dell’O della FINMA del 16 ago. 2017, in vigore dal 15 set. 2017
+(RU 2017 4809).
+
+Ordinanza FINMA sui dati
+
+2.
+b.
 
 956.124
+
+vengono adottati adeguati provvedimenti organizzativi e tecnici per
+impedire un’ulteriore diffusione dei dati;
+
+fornitori di prestazioni esterne, se:
+1. il trattamento dei dati è necessario per la fornitura della prestazione, e
+2. vengono adottati adeguati provvedimenti contrattuali, organizzativi e
+tecnici per impedire un’ulteriore diffusione dei dati.
+
+Sezione 4: Disposizione finale13
 Art. 10
 
-Vigilanza dei mercati finanziari
-
-Entrata in vigore
+...14
 
 La presente ordinanza entra in vigore il 1° ottobre 2011.
 
-4
+13
+14
+
+Introdotto dal n. I dell’O della FINMA del 16 ago. 2017, in vigore dal 15 set. 2017
+(RU 2017 4809).
+Abrogata dal n. I dell’O della FINMA del 16 ago. 2017, con effetto dal 15 set. 2017
+(RU 2017 4809).
+
+5
+
+956.124
+
+6
+
+Vigilanza dei mercati finanziari

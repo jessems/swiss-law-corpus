@@ -4,8 +4,8 @@ sr: "956.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/597"
 title: "Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 8 septembre 2011 sur le traitement des données (Ordonnance de la FINMA sur les données)"
 lang: "fr"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/597/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-597-20111001-fr-pdf-a.pdf"
+version: "2017-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/597/20170915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-597-20170915-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,30 +16,76 @@ financiers sur le traitement des données
 956.124
 
 (Ordonnance de la FINMA sur les données)
-du 8 septembre 2011 (Etat le 1er octobre 2011)
+du 8 septembre 2011 (Etat le 15 septembre 2017)
 
 Le conseil d’administration de l’Autorité fédérale de surveillance des marchés
 financiers (FINMA),
 vu l’art. 23, al. 1, de la loi du 22 juin 2007 sur la surveillance des marchés financiers
 (LFINMA)1,
 arrête:
-Art. 1
 
-Objet
+Section 1
 
-1 La FINMA saisit dans un fichier les données des personnes ne présentant pas
+Objet2
 
-toutes garanties d’une activité irréprochable d’après les lois sur les marchés financiers et la LFINMA ainsi que de celles dont une telle garantie doit être contrôlée.
-2 Le but du fichier est d’assurer que seules des personnes offrant toutes garanties
+Art. 13
+La présente ordonnance règle:
+a.
+
+la tenue d’un fichier des données nécessaires à l’examen de la garantie d’une
+activité irréprochable (fichier de données sur les garanties d’une activité
+irréprochable);
+
+b.
+
+le traitement des données par des tiers dans le cadre de la surveillance
+exercée conformément à la LFINMA et aux lois sur les marchés financiers
+visées à l’art. 1, al. 1, LFINMA.
+
+Section 2
+Fichier de données sur les garanties d’une activité irréprochable4
+Art. 1a5
+
+Tenue du fichier de données sur les garanties d’une activité
+irréprochable
+
+1 La FINMA saisit dans un fichier les données des personnes qui ne présentent pas
+
+toutes garanties d’une activité irréprochable d’après les lois sur les marchés financiers et la LFINMA ou dont une telle garantie doit être examinée si elles sont appeRO 2011 4363
+1
+RS 956.1
+2
+Introduit par le ch. I de l’O de la FINMA du 16 août 2017, en vigueur depuis le
+15 sept. 2017 (RO 2017 4809).
+3
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 16 août 2017, en vigueur depuis le
+15 sept. 2017 (RO 2017 4809).
+4
+Introduit par le ch. I de l’O de la FINMA du 16 août 2017, en vigueur depuis le
+15 sept. 2017 (RO 2017 4809).
+5
+Introduit par le ch. I de l’O de la FINMA du 16 août 2017, en vigueur depuis le
+15 sept. 2017 (RO 2017 4809).
+
+1
+
+956.124
+
+Surveillance des marchés financiers
+
+lées à occuper une position pour laquelle elles doivent présenter toutes garanties
+d’une activité irréprochable.
+2 Le but du fichier est d’assurer que seules des personnes présentant toutes garanties
 
 d’une activité irréprochable:
 a.
 
-assument la gestion ou la direction d’un assujetti; ou
+administrent ou gèrent un assujetti, ou
 
 b.
 
-fassent partie des investisseurs importants d’un assujetti.
+fassent partie des investisseurs détenant une participation qualifiée dans un
+assujetti.
 
 Art. 2
 
@@ -65,85 +111,68 @@ catégories.
 veille à ce que la traçabilité des données soit assurée à partir de la collecte des données jusqu’à leur destruction ou à leur archivage. Elle tient une liste des collaborateurs disposant de droits d’accès et de lecture.
 3 L’unité de la FINMA chargée de l’informatique assure l’exploitation technique.
 
-RO 2011 4363
-1
-RS 956.1
+Contenu
 
-1
+Art. 36
 
-956.124
-Art. 3
+1 Le fichier contient les données nécessaires à l’examen des garanties d’une activité
 
-Surveillance des marchés financiers
+irréprochable.
+2 Le fichier contient les données suivantes:
 
-Contenu du fichier
+6
 
-Le fichier contient les données suivantes:
+2
+
 a.
 
-nom, prénom;
+caractéristiques d’identification: nom, prénom, date de naissance, sexe, lieu
+d’origine, nationalité, adresse, langue maternelle;
 
 b.
 
-date de naissance;
+formation et activité professionnelle: formation, formation continue, qualifications et activités professionnelles, lieu de travail et employeur;
 
 c.
 
-sexe;
+situation patrimoniale et assurances;
 
 d.
 
-lieu d’origine;
+extraits du registre du commerce, du registre des poursuites, du registre des
+faillites et du casier judiciaire;
 
 e.
 
-nationalité des ressortissants étrangers;
+accusations et dénonciations pénales d’autorités;
 
 f.
 
-adresse;
+jugements, décisions et documents officiels;
 
 g.
 
-langue maternelle;
+rapports et décisions d’organismes d’autorégulation ou d’organisations professionnelles;
+
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 16 août 2017, en vigueur depuis le
+15 sept. 2017 (RO 2017 4809).
+
+O de la FINMA sur les données
 
 h.
 
-formation;
+956.124
+
+mesures pénales, mesures administratives et mesures relevant du droit du
+travail;
 
 i.
 
-profession;
+rapports d’audit et rapports des personnes mandatées par la FINMA;
 
 j.
 
-lieu de travail;
-
-k.
-
-qualifications;
-
-l.
-
-situation patrimoniale;
-
-m. assurances;
-n.
-
-extraits du registre du commerce, du registre des poursuites et du registre des
-faillites;
-
-o.
-
-jugements pénal, civil ou administratif;
-
-p.
-
-mesures administratives, mesures relevant du droit du travail;
-
-q.
-
-rapports d’audit, rapports des chargés d’enquête de la FINMA.
+rapports sur des audits et enquêtes internes d’assujettis.
 
 Art. 4
 
@@ -152,7 +181,7 @@ Sécurité des données
 1 Les données sur support papier doivent être conservées sous clef.
 2 La sécurité des données est régie par l’ordonnance relative à la loi fédérale du
 
-14 juin 1993 sur la protection des données2.
+14 juin 1993 sur la protection des données7.
 3 Les unités de la FINMA chargées de la compliance et de l’informatique prennent
 
 les mesures techniques et organisationnelles propres à garantir la sécurité des données dans leur domaine d’activité.
@@ -163,17 +192,6 @@ Collecte des données
 1 La collecte des données s’opère dans le cadre de la surveillance de la FINMA,
 
 conformément aux lois sur les marchés financiers et à la LFINMA.
-
-2
-
-2
-
-RS 253.11
-
-Ordonnance de la FINMA sur les données
-
-956.124
-
 2 La FINMA collecte des données auprès:
 
 a.
@@ -200,14 +218,37 @@ f.
 
 de parties à la procédure;
 
-g.
+g.8 de sociétés d’audit et de personnes mandatées par la FINMA.
+h.9 …
+3 Elle peut aussi intégrer au fichier des données que des tiers ont portées à sa con-
 
-de sociétés d’audit et de chargés d’enquête de la FINMA;
+naissance et qui remplissent les conditions mentionnées à l’art. 3.10
 
-h.
+7
+8
+9
+10
 
-de tiers fournissant des données spontanément.
+RS 253.11
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 16 août 2017, en vigueur depuis le
+15 sept. 2017 (RO 2017 4809).
+Abrogée par le ch. I de l’O de la FINMA du 16 août 2017, avec effet au 15 sept. 2017
+(RO 2017 4809).
+Introduit par le ch. I de l’O de la FINMA du 16 août 2017, en vigueur depuis le
+15 sept. 2017 (RO 2017 4809).
 
+3
+
+956.124
+Art. 5a11
+
+Surveillance des marchés financiers
+
+Information de la personne concernée
+
+Les personnes concernées sont informées une fois les données saisies dans le fichier.
+L’art. 18b de la loi fédérale du 19 juin 1992 sur la protection des données12 est
+réservé.
 Art. 6
 
 Droit d’accès
@@ -249,24 +290,75 @@ les Archives fédérales désignent comme n’ayant pas de valeur archivistique 
 détruites.
 3 Les données sont effacées avant l’écoulement des délais selon l’al. 1 si la personne
 
-qu’elles concernent souhaite assumer une fonction pour laquelle elle doit présenter
+qu’elles concernent souhaite occuper une position pour laquelle elle doit présenter
 toutes garanties d’une activité irréprochable et si l’examen de la FINMA se termine
-sur une évaluation positive.
+sur une évaluation positive.13
 
-3
+11
+12
+13
+
+4
+
+Introduit par le ch. I de l’O de la FINMA du 16 août 2017, en vigueur depuis le
+15 sept. 2017 (RO 2017 4809).
+RS 235.1
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 16 août 2017, en vigueur depuis le
+15 sept. 2017 (RO 2017 4809).
+
+O de la FINMA sur les données
+
+Section 314
 
 956.124
+
+Traitement de données par des tiers
+
+Art. 9a
+Dans le cadre de la surveillance exercée conformément à la LFINMA et aux lois sur
+les marchés financiers, la FINMA peut rendre accessibles et transmettre des données
+qui ne sont pas accessibles au public, y compris des données sensibles et des profils
+de la personnalité, aux personnes suivantes, et les faire traiter par ces dernières:
+a.
+
+personnes mandatées par la FINMA:
+1. si le traitement des données est nécessaire à l’accomplissement de leur
+mandat, et
+2. si des mesures organisationnelles et techniques appropriées sont prises
+afin que les données ne soient pas accessibles à des tiers;
+
+b.
+
+prestataires externes:
+1. si le traitement des données est nécessaire à la fourniture de leurs prestations, et
+2. si des mesures contractuelles, organisationnelles et techniques appropriées sont prises afin que les données ne soient pas accessibles à des
+tiers.
+
+Section 4
+
+Disposition finale15
+
 Art. 10
 
-Surveillance des marchés financiers
-
-Entrée en vigueur
+…16
 
 La présente ordonnance entre en vigueur le 1er octobre 2011.
 
-8 septembre 2011
+14
+15
+16
 
-Autorité fédérale de surveillance des marchés financiers:
-La présidente, Anne Héritier Lachat
+Introduite par le ch. I de l’O de la FINMA du 16 août 2017, en vigueur depuis le
+15 sept. 2017 (RO 2017 4809).
+Introduit par le ch. I de l’O de la FINMA du 16 août 2017, en vigueur depuis le
+15 sept. 2017 (RO 2017 4809).
+Abrogé par le ch. I de l’O de la FINMA du 16 août 2017, avec effet au 15 sept. 2017
+(RO 2017 4809).
 
-4
+5
+
+956.124
+
+6
+
+Surveillance des marchés financiers
