@@ -4,8 +4,8 @@ sr: "956.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/597"
 title: "Verordnung der Eidgenössischen Finanzmarktaufsicht vom 8. September 2011 über die Datenbearbeitung (Datenverordnung-FINMA)"
 lang: "de"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/597/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-597-20111001-de-pdf-a.pdf"
+version: "2017-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/597/20170915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-597-20170915-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,23 +16,61 @@ der Eidgenössischen Finanzmarktaufsicht
 956.124
 
 (Datenverordnung-FINMA)
-vom 8. September 2011 (Stand am 1. Oktober 2011)
+vom 8. September 2011 (Stand am 15. September 2017)
 
 Der Verwaltungsrat der Eidgenössischen Finanzmarktaufsicht (FINMA),
 gestützt auf Artikel 23 Absatz 1 des Finanzmarktaufsichtsgesetzes
 vom 22. Juni 20071 (FINMAG),
 verordnet:
-Art. 1
 
-Gegenstand
+1. Abschnitt: Gegenstand2
+Art. 13
+Diese Verordnung regelt:
+a.
+
+die Führung einer Sammlung von Daten, die für die Beurteilung der Gewähr
+für eine einwandfreie Geschäftstätigkeit erforderlich sind (Datensammlung
+Gewähr);
+
+b.
+
+die Bearbeitung der Daten durch Dritte im Rahmen der Aufsicht nach dem
+FINMAG und den Finanzmarktgesetzen nach Artikel 1 Absatz 1 FINMAG.
+
+2. Abschnitt: Datensammlung Gewähr4
+Art. 1a5
+
+Führung der Datensammlung Gewähr
 
 1 Die FINMA nimmt Daten von Personen, deren Gewähr für eine einwandfreie
 
-Geschäftstätigkeit nach den Finanzmarktgesetzen und dem FINMAG zweifelhaft
-oder nicht gegeben ist, in eine Datensammlung auf.
+Geschäftstätigkeit nach den Finanzmarktgesetzen und dem FINMAG nicht gegeben
+ist oder deren Gewährsprüfung für den Fall einer künftigen Gewährsposition sicherzustellen ist, in eine Datensammlung auf.
 2 Sie führt die Datensammlung zur Sicherstellung, dass nur Personen, die Gewähr
 
 für eine einwandfreie Geschäftstätigkeit bieten:
+AS 2011 4363
+1
+SR 956.1
+2
+Eingefügt durch Ziff. I der V der FINMA vom 16. Aug. 2017, in Kraft seit
+15. Sept. 2017 (AS 2017 4809).
+3
+Fassung gemäss Ziff. I der V der FINMA vom 16. Aug. 2017, in Kraft seit 15. Sept. 2017
+(AS 2017 4809).
+4
+Eingefügt durch Ziff. I der V der FINMA vom 16. Aug. 2017, in Kraft seit
+15. Sept. 2017 (AS 2017 4809).
+5
+Eingefügt durch Ziff. I der V der FINMA vom 16. Aug. 2017, in Kraft seit 15. Sept. 2017
+(AS 2017 4809).
+
+1
+
+956.124
+
+Finanzmarktaufsicht
+
 a.
 
 mit der Verwaltung oder Geschäftsführung von Beaufsichtigten betraut werden; oder
@@ -68,93 +106,74 @@ Zugriffs- und Einsichtsrechten.
 3 Die für die Informatik zuständige Stelle der FINMA stellt den technischen Betrieb
 sicher.
 
-AS 2011 4363
-1
-SR 956.1
+Art. 36
 
-1
+Inhalt
 
-956.124
-Art. 3
+1 Die Datensammlung enthält Daten, die zur Beurteilung der Gewähr für eine ein-
 
-Finanzmarktaufsicht
+wandfreie Geschäftstätigkeit erforderlich sind.
+2 Die Datensammlung enthält folgende Daten:
 
-Inhalt der Datensammlung
+6
 
-Die Datensammlung enthält folgende Daten:
+2
+
 a.
 
-Name, Vorname;
+Identifikationsmerkmale: Name, Vorname, Geburtsdatum, Geschlecht, Heimatort, Nationalität, Adresse, Muttersprache;
 
 b.
 
-Geburtsdatum;
+Ausbildung und berufliche Tätigkeit: Aus- und Weiterbildung, berufliche
+Qualifikationen und Tätigkeiten, Arbeitsort und Arbeitgeber;
 
 c.
 
-Geschlecht;
+Vermögensverhältnisse und Versicherungen;
 
 d.
 
-Heimatort;
+Auszüge aus dem Handelsregister, dem Betreibungsregister, dem Konkursregister und dem Strafregister;
 
 e.
 
-Nationalität bei ausländischen Staatsangehörigen;
+Strafanklagen und Strafanzeigen von Behörden;
 
 f.
 
-Adresse;
+Urteile, Verfügungen und amtliche Dokumente;
 
 g.
 
-Muttersprache;
+Berichte und Entscheide von Selbstregulierungsorganisationen oder Standesorganisationen;
 
 h.
 
-Ausbildung;
+arbeitsrechtliche, administrative und strafrechtliche Massnahmen;
 
 i.
 
-Beruf;
+Berichte von Prüfgesellschaften und Beauftragten der FINMA;
 
 j.
 
-Arbeitsort;
+Berichte über interne Prüfungen und Untersuchungen von Beaufsichtigten.
+Fassung gemäss Ziff. I der V der FINMA vom 16. Aug. 2017, in Kraft seit 15. Sept. 2017
+(AS 2017 4809).
 
-k.
-
-Qualifikationen;
-
-l.
-
-Vermögensverhältnisse;
-
-m. Versicherungen;
-n.
-
-Auszüge aus dem Handels-, dem Betreibungs- und dem Konkursregister;
-
-o.
-
-Urteile von Straf-, Zivil- und Verwaltungsgerichten;
-
-p.
-
-arbeitsrechtliche und administrative Massnahmen;
-
-q.
-
-Berichte von Prüfgesellschaften und Beauftragten der FINMA.
+Datenverordnung-FINMA
 
 Art. 4
+
+956.124
 
 Datensicherheit
 
 1 Die in Papierform gesammelten Daten sind unter Verschluss zu halten.
 2 Im Übrigen richtet sich die Datensicherheit nach der Verordnung vom 14. Juni
 
-19932 zum Bundesgesetz über den Datenschutz.
+19937 zum Bundesgesetz über den Datenschutz.
 3 Die für die Compliance und für die Informatik zuständigen Stellen der FINMA
 
 treffen in ihrem Bereich die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Daten.
@@ -165,17 +184,6 @@ Datenbeschaffung
 1 Die FINMA beschafft die Daten im Rahmen ihrer Aufsichtstätigkeit nach den
 
 Finanzmarktgesetzen und dem FINMAG.
-
-2
-
-2
-
-SR 235.11
-
-Datenverordnung-FINMA
-
-956.124
-
 2 Die FINMA beschafft Daten bei:
 
 a.
@@ -206,17 +214,43 @@ g.
 
 Prüfgesellschaften und Beauftragten der FINMA;
 
-h.
+h.8 …
+3 Sie kann auch Daten in die Sammlung aufnehmen, die ihr Dritte zur Kenntnis
 
-Dritten, die der FINMA Daten von sich aus zur Kenntnis bringen.
+bringen und die die Voraussetzungen nach Artikel 3 erfüllen.9
+Art. 5a10
 
+Information der betroffenen Person
+
+Die betroffenen Personen werden nach Eintrag in die Sammlung informiert. Artikel 18b des Bundesgesetzes vom 19. Juni 199211 über den Datenschutz bleibt vorbehalten.
 Art. 6
 
 Auskunftsrecht
 
 Betroffene Personen können bei der FINMA Auskunft über Daten verlangen, welche
 die Datensammlung über sie enthält.
+
+7
+8
+9
+10
+11
+
+SR 235.11
+Aufgehoben durch Ziff. I der V der FINMA vom 16. Aug. 2017, mit Wirkung seit
+15. Sept. 2017 (AS 2017 4809).
+Eingefügt durch Ziff. I der V der FINMA vom 16. Aug. 2017, in Kraft seit 15. Sept. 2017
+(AS 2017 4809).
+Eingefügt durch Ziff. I der V der FINMA vom 16. Aug. 2017, in Kraft seit 15. Sept. 2017
+(AS 2017 4809).
+SR 235.1
+
+3
+
+956.124
 Art. 7
+
+Finanzmarktaufsicht
 
 Datenberichtigung
 
@@ -251,16 +285,59 @@ archivwürdig beurteilte Daten werden vernichtet.
 
 nehmen und ergibt die Gewährsprüfung der FINMA eine positive Beurteilung, so
 wird der Eintrag dieser Person vor Ablauf der Fristen nach Absatz 1 gelöscht.
-Art. 10
 
-Inkrafttreten
+3. Abschnitt:12 Datenbearbeitung durch Dritte
+Art. 9a
+Die FINMA kann im Rahmen der Aufsicht nach dem FINMAG und den Finanzmarktgesetzen Daten, einschliesslich besonders schützenswerter Personendaten und
+Persönlichkeitsprofile, die nicht öffentlich zugänglich sind, folgenden Personen
+zugänglich machen, übermitteln und durch diese bearbeiten lassen:
 
-Diese Verordnung tritt am 1. Oktober 2011 in Kraft.
+12
 
-3
+4
+
+a.
+
+Beauftragten der FINMA, wenn:
+1. die Datenbearbeitung zur Auftragserfüllung erforderlich ist, und
+2. angemessene organisatorische und technische Vorkehrungen getroffen
+werden, um eine weitere Verbreitung der Daten zu verhindern;
+
+b.
+
+externen Leistungserbringern, wenn:
+1. die Datenbearbeitung zur Leistungserbringung erforderlich ist, und
+
+Eingefügt durch Ziff. I der V der FINMA vom 16. Aug. 2017, in Kraft seit 15. Sept. 2017
+(AS 2017 4809).
+
+Datenverordnung-FINMA
+
+2.
 
 956.124
 
-4
+angemessene vertragliche, organisatorische und technische Vorkehrungen getroffen werden, um eine weitere Verbreitung der Daten zu verhindern.
+
+4. Abschnitt: Schlussbestimmung13
+Art. 10
+
+…14
+
+Diese Verordnung tritt am 1. Oktober 2011 in Kraft.
+
+13
+14
+
+Eingefügt durch Ziff. I der V der FINMA vom 16. Aug. 2017, in Kraft seit
+15. Sept. 2017 (AS 2017 4809).
+Aufgehoben durch Ziff. I der V der FINMA vom 16. Aug. 2017, mit Wirkung seit
+15. Sept. 2017 (AS 2017 4809).
+
+5
+
+956.124
+
+6
 
 Finanzmarktaufsicht
