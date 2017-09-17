@@ -4,12 +4,12 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protocollo del 26 giugno 1999 di emendamento della Convenzione internazionale del 18 maggio 1973 per la semplificazione e l'armonizzazione dei regimi doganali (appendici)"
 lang: "it"
-version: "2016-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20160719/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20160719-it-pdf-a.pdf"
+version: "2017-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20170918/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20170918-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.631.21
 
@@ -22,10 +22,10 @@ Approvato dal Consiglio federale il 7 giugno 2004
 Ratificato con strumenti depositati dalla Svizzera il 26 giugno 2004
 Entrato in vigore per la Svizzera il 3 febbraio 2006
 
-(Stato 19 luglio 2016)
+(Stato 18 settembre 2017)
 
 Le Parti contraenti della Convenzione internazionale per la semplificazione e
-l’armonizzazione dei regimi doganali (firmata a Kyoto il 18 maggio 19732 ed
+l’armonizzazione dei regimi doganali (firmata a Kyoto il 18 maggio 19731 ed
 entrata in vigore il 25 settembre 1974),
 in appresso «la Convenzione»,
 elaborata sotto gli auspici del Consiglio di cooperazione doganale, in appresso «il
@@ -67,8 +67,6 @@ dei regimi e delle pratiche doganali, il che rappresenta un obiettivo essenziale
 
 RU 2007 2431
 1
-Dal testo originale francese.
-2
 RS 0.631.20
 
 1
@@ -83,7 +81,7 @@ Art. 1
 Il preambolo e gli articoli della Convenzione sono modificati secondo il testo contenuto nell’appendice I del presente protocollo.
 Art. 2
 Gli allegati della Convenzione sono sostituiti dall’allegato generale contenuto
-nell’appendice II e dagli allegati specifici3 contenuti nell’appendice III del presente
+nell’appendice II e dagli allegati specifici2 contenuti nell’appendice III del presente
 protocollo.
 Art. 3
 1. Ogni Parte contraente della Convenzione può esprimere il suo consenso a essere
@@ -106,7 +104,7 @@ presente protocollo, accettare uno o più allegati specifici o capitoli degli al
 specifici contenuti nell’appendice III e notifica al segretario generale del Consiglio
 tale accettazione nonché le pratiche raccomandate per le quali formula riserve.
 
-3
+2
 
 2
 
@@ -130,7 +128,7 @@ Art. 8
 Il presente protocollo è aperto alla firma delle Parti contraenti della Convenzione
 presso la sede del Consiglio a Bruxelles, a decorrere dal 26 giugno 1999.
 Art. 9
-Conformemente all’articolo 102 della Carta delle Nazioni Unite4, il presente protocollo e le sue appendici saranno registrati presso il segretariato delle Nazioni Unite
+Conformemente all’articolo 102 della Carta delle Nazioni Unite3, il presente protocollo e le sue appendici saranno registrati presso il segretariato delle Nazioni Unite
 su richiesta del segretario generale del Consiglio.
 In fede di che i sottoscritti, a ciò debitamente abilitati, hanno firmato il presente
 protocollo.
@@ -138,7 +136,7 @@ Fatto a Bruxelles, il ventisei giugno millenovecentonovantanove, nelle lingue in
 depositato presso il segretario generale del Consiglio che ne trasmetterà copie certificate conformi a tutti i soggetti di cui all’articolo 8, paragrafo 1 figurante nell’appendice I del presente protocollo.
 (Seguono le firme)
 
-4
+3
 
 RS 0.120
 
@@ -246,7 +244,7 @@ facilitazioni;
 Ordinamento generale delle dogane
 
 (ij) per «Consiglio»: l’organizzazione istituita dalla Convenzione che crea un
-Consiglio di cooperazione doganale5, conclusa a Bruxelles il 15 dicembre
+Consiglio di cooperazione doganale4, conclusa a Bruxelles il 15 dicembre
 1950;
 (k) per «unione doganale o economica»: una unione costituita da Stati e composta di Stati, dotata della facoltà di adottare propri regolamenti vincolanti per
 tali Stati riguardo alle questioni disciplinate dalla presente Convenzione,
@@ -275,7 +273,7 @@ comprendono:
 (b) norme, alcune delle quali, nell’allegato generale, sono norme transitorie.
 3. Ciascun allegato specifico contiene anche pratiche raccomandate.
 
-5
+4
 
 6
 
@@ -635,7 +633,7 @@ Ordinamento generale delle dogane
 
 Registrazione e testi autentici
 Art. 20
-Conformemente all’articolo 102 della Carta delle Nazioni Unite6, la presente Convenzione sarà registrata presso il segretariato delle Nazioni Unite su richiesta del
+Conformemente all’articolo 102 della Carta delle Nazioni Unite5, la presente Convenzione sarà registrata presso il segretariato delle Nazioni Unite su richiesta del
 segretario generale del Consiglio.
 In fede di che, i sottoscritti, a ciò debitamente abilitati, hanno firmato la presente
 Convenzione.
@@ -644,7 +642,7 @@ francese, i due testi facenti ugualmente fede, in un unico esemplare che sarà d
 conformi a tutti i soggetti di cui all’articolo 8, paragrafo 1 della presente Convenzione.
 (Seguono le firme)
 
-6
+5
 
 16
 
@@ -733,7 +731,7 @@ nazionali e degli accordi internazionali.
 Capitolo 2
 Definizioni
 Ai fini degli allegati della presente Convenzione si intende:
-E1./F237
+E1./F236
 
 per «ricorso»: l’atto con cui una persona che si ritenga lesa da una decisione o omissione della dogana che la riguardi direttamente si rivolge ad
 un’autorità competente;
@@ -765,7 +763,7 @@ E6./F10.
 per «dogana»: il servizio statale competente per l’applicazione della
 normativa doganale e la riscossione dei dazi e tasse nonché per
 
-7
+6
 
 18
 
@@ -1542,7 +1540,7 @@ propone essa stessa ricorso avverso la decisione.
 Semplificazione e armonizzazione dei regimi doganali.
 Prot. di emendamento
 
-Appendice III8
+Appendice III7
 
 Allegati specifici
 Indice
@@ -1553,11 +1551,13 @@ Arrivo delle merci nel territorio doganale
 Capitolo 1
 
 Formalità doganali precedenti alla presentazione della
-dichiarazione delle merci
+razione delle merci
 
 Capitolo 2
 
 Deposito temporaneo delle merci
+
+dichia-
 
 Allegato B
 
@@ -1655,7 +1655,7 @@ Capitolo 3
 
 Controllo delle prove documentarie dell’origine
 
-8
+7
 
 In vigore per la Svizzera dall’8 dic. 2008 (RU 2009 1195).
 
@@ -3148,8 +3148,7 @@ Ordinamento generale delle dogane
 
 Appendice
 
-Condizioni minime alle quali devono adempiere i
-sigilli doganali
+Condizioni minime alle quali devono adempiere i sigilli doganali
 A. I sigilli doganali devono adempiere alle condizioni minime seguenti:
 1.
 
@@ -3164,8 +3163,6 @@ e) essere tali da rendere impossibile l’utilizzo dello stesso sigillo per più
 una volta, salvo il caso in cui i sigilli siano destinati a più usi (ad es. i
 sigilli elettronici);
 f) essere tali da rendere difficile, per quanto possibile, la copia o la contraffazione.
-
-64
 
 2.
 
@@ -3192,20 +3189,27 @@ evidente;
 c) il materiale utilizzato deve essere scelto in conformità del sistema di
 suggellamento impiegato.
 
-Semplificazione e armonizzazione dei regimi doganali.
-Prot. di emendamento
-
 4.
-
-0.631.21
 
 Marchi d’identificazione
 Sul sigillo devono figurare marchi:
-a) che indichino che si tratta di un sigillo doganale, utilizzando la parola
+
+64
+
+Semplificazione e armonizzazione dei regimi doganali.
+Prot. di emendamento
+
+a)
+b)
+c)
+
+0.631.21
+
+che indichino che si tratta di un sigillo doganale, utilizzando la parola
 «dogana», preferibilmente in una delle lingue ufficiali del Consiglio (il
 francese o l’inglese);
-b) che indichino il Paese che ha apposto il sigillo, preferibilmente mediante i segni distintivi impiegati per designare il Paese in cui è stato immatricolato l’autoveicolo nella circolazione internazionale;
-c) che permettano di determinare l’ufficio doganale ad opera del quale o
+che indichino il Paese che ha apposto il sigillo, preferibilmente mediante i segni distintivi impiegati per designare il Paese in cui è stato immatricolato l’autoveicolo nella circolazione internazionale;
+che permettano di determinare l’ufficio doganale ad opera del quale o
 sotto la cui autorità è stato apposto il sigillo, ad esempio mediante lettere o cifre convenzionali.
 
 B. I sigilli posti dagli speditori autorizzati e da altre persone autorizzate ai fini del
@@ -3671,7 +3675,7 @@ a) Sospensione totale dei dazi e delle tasse all’importazione
 
 Pratica raccomandata
 
-L’ammissione temporanea in sospensione totale dei dazi e delle tasse all’importazione deve essere accordata alle merci riprese nei seguenti allegati della Convenzione del 26 giugno 19909 relativa all’importazione temporanea (Convenzione di
+L’ammissione temporanea in sospensione totale dei dazi e delle tasse all’importazione deve essere accordata alle merci riprese nei seguenti allegati della Convenzione del 26 giugno 19908 relativa all’importazione temporanea (Convenzione di
 Istanbul):
 1)
 
@@ -3719,7 +3723,7 @@ Le merci non contemplate dalla pratica raccomandata 22 e le merci di cui alla pr
 di una sospensione totale, devono beneficiare dell’ammissione temporanea almeno
 in sospensione parziale dei dazi e tasse all’importazione.
 
-9
+8
 
 74
 
@@ -5236,8 +5240,7 @@ Ordinamento generale delle dogane
 
 Appendice III
 
-Regole da osservare per la compilazione
-del certificato d’origine
+Regole da osservare per la compilazione del certificato d’origine
 Le regole da osservare per la compilazione del certificato d’origine e dell’eventuale
 domanda vengono lasciate, tenuto conto delle note precedenti, alla discrezione delle
 autorità nazionali. Tuttavia, sarebbe forse necessario assicurare l’osservanza, tra
@@ -5271,7 +5274,7 @@ Semplificazione e armonizzazione dei regimi doganali.
 Prot. di emendamento
 
 Campo d’applicazione della Convenzione di Kyoto riveduta,
-il 19 luglio 201610
+il 18 settembre 20179
 Stati partecipanti
 
 Ratifica
@@ -5279,6 +5282,7 @@ Adesione (A)
 Firma senza riserva
 di ratifica (Fi)
 
+Angola
 Albania
 Algeria
 Arabia Saudita
@@ -5291,6 +5295,7 @@ Bahrein
 Bangladesh
 Belarus
 Belgio
+Benin
 Bhutan
 Botswana
 Bulgaria
@@ -5313,10 +5318,8 @@ Estonia
 Figi
 Filippine*
 Finlandia
-Francia
-Gabon
-Germania
 
+23 febbraio
 4 giugno
 26 giugno
 4 maggio
@@ -5329,6 +5332,7 @@ Germania
 27 settembre
 10 gennaio
 30 aprile
+5 gennaio
 15 settembre
 26 giugno
 17 marzo
@@ -5351,14 +5355,12 @@ Germania
 26 gennaio
 25 giugno
 30 aprile
-22 luglio
-15 novembre
-30 aprile
 
-10
+9
 
 Entrata in vigore
 
+2017 A
 2013 A
 1999 Fi
 2011 A
@@ -5371,6 +5373,7 @@ Entrata in vigore
 2012 A
 2011 A
 2004 Fi
+2017 A
 2014 A
 2006 A
 2004 A
@@ -5393,10 +5396,8 @@ Entrata in vigore
 2010 A
 2010 A
 2004 Fi
-2004 A
-2012 A
-2004 Fi
 
+23 maggio
 4 settembre
 3 febbraio
 4 agosto
@@ -5409,6 +5410,7 @@ Entrata in vigore
 27 dicembre
 10 aprile
 3 febbraio
+5 aprile
 15 dicembre
 26 settembre
 3 febbraio
@@ -5431,10 +5433,8 @@ Entrata in vigore
 26 aprile
 25 settembre
 3 febbraio
-3 febbraio
-15 febbraio
-3 febbraio
 
+2017
 2013
 2006
 2011
@@ -5447,6 +5447,7 @@ Entrata in vigore
 2012
 2011
 2006
+2017
 2014
 2006
 2006
@@ -5469,11 +5470,8 @@ Entrata in vigore
 2010
 2010
 2006
-2006
-2013
-2006
 
-RU 2007 2431, 2011 3551, 2012 411, 2014 93, 2016 2765.
+RU 2007 2431, 2011 3551, 2012 411, 2014 93, 2016 2765, 2017 5075.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -5490,6 +5488,9 @@ Adesione (A)
 Firma senza riserva
 di ratifica (Fi)
 
+Francia
+Gabon
+Germania
 Giappone
 Giordania
 Grecia
@@ -5501,6 +5502,8 @@ Islanda
 Italia
 Kazakistan
 Kenya
+Kuwait
+Laos
 Lesotho
 Lettonia
 Lituania
@@ -5517,6 +5520,7 @@ Mongolia
 Montenegro
 Mozambico
 Namibia
+Nepal
 Niger
 Nigeria
 Norvegia
@@ -5527,25 +5531,23 @@ Pakistan
 Papua Nuova Guinea
 Polonia
 Portogallo
-Qatar
-Regno Unito
-Romania
-Ruanda
-Russia
-Senegal
-Serbia
 
+22 luglio
+15 novembre
+30 aprile
 26 giugno
 8 dicembre
 30 aprile
 3 novembre
 22 agosto
-20 luglio
+23 febbraio
 30 aprile
 8 ottobre
 30 aprile
 19 giugno
 25 giugno
+14 aprile
+16 luglio
 15 giugno
 20 settembre
 27 aprile
@@ -5562,6 +5564,7 @@ Serbia
 23 giugno
 11 luglio
 3 febbraio
+3 febbraio
 13 febbraio
 28 giugno
 9 gennaio
@@ -5572,29 +5575,27 @@ Serbia
 31 gennaio
 9 luglio
 15 aprile
-13 luglio
-30 aprile
-22 febbraio
-21 novembre
-4 aprile
-21 marzo
-18 settembre
 
 102
 
 Entrata in vigore
 
+2004 A
+2012 A
+2004 Fi
 2001 Fi
 2006 A
 2004 Fi
 2005 A
 2014 A
-2011 A
+2016 A
 2004 Fi
 2015 A
 2004 Fi
 2009 A
 2010 A
+2017 A
+2016 A
 2000 Fi
 2001
 2004 A
@@ -5611,6 +5612,7 @@ Entrata in vigore
 2008 A
 2012 A
 2006 A
+2017 A
 2015 A
 2012 A
 2007 A
@@ -5621,25 +5623,23 @@ Entrata in vigore
 2014 A
 2004
 2005 A
-2009 A
-2004 Fi
-2011 A
-2011 A
-2011 A
-2006 A
-2007 A
 
+3 febbraio
+15 febbraio
+3 febbraio
 3 febbraio
 8 marzo
 3 febbraio
 3 febbraio
 22 novembre
-20 ottobre
+23 maggio
 3 febbraio
 8 gennaio
 3 febbraio
 19 settembre
 25 settembre
+14 luglio
+16 ottobre
 3 febbraio
 3 febbraio
 3 febbraio
@@ -5656,6 +5656,7 @@ Entrata in vigore
 23 settembre
 11 ottobre
 3 febbraio
+3 maggio
 13 maggio
 28 settembre
 9 aprile
@@ -5666,25 +5667,23 @@ Entrata in vigore
 30 aprile
 3 febbraio
 3 febbraio
-13 ottobre
-3 febbraio
-22 maggio
-21 febbraio
-4 luglio
-21 giugno
-18 dicembre
 
+2006
+2013
+2006
 2006
 2007
 2006
 2006
 2014
-2011
+2016
 2006
 2016
 2006
 2009
 2010
+2017
+2016
 2006
 2006
 2006
@@ -5701,6 +5700,7 @@ Entrata in vigore
 2008
 2012
 2006
+2017
 2015
 2012
 2007
@@ -5711,13 +5711,6 @@ Entrata in vigore
 2014
 2006
 2006
-2009
-2006
-2011
-2012
-2011
-2006
-2007
 
 0.631.21
 
@@ -5731,6 +5724,15 @@ Adesione (A)
 Firma senza riserva
 di ratifica (Fi)
 
+Qatar
+Regno Unito
+Romania
+Ruanda
+Russia
+Samoa
+São Tomé e Príncipe
+Senegal
+Serbia
 Sierra Leone
 Slovacchia
 Slovenia
@@ -5754,6 +5756,15 @@ Yemen
 Zambia
 Zimbabwe
 
+13 luglio
+30 aprile
+22 febbraio
+21 novembre
+4 aprile
+27 ottobre
+8 maggio
+21 marzo
+18 settembre
 12 giugno
 19 settembre
 27 aprile
@@ -5779,6 +5790,15 @@ Zimbabwe
 
 Entrata in vigore
 
+2009 A
+2004 Fi
+2011 A
+2011 A
+2011 A
+2016 A
+2017 A
+2006 A
+2007 A
 2015 A
 2002
 2004 A
@@ -5802,6 +5822,15 @@ Entrata in vigore
 2006
 2003
 
+13 ottobre
+3 febbraio
+22 maggio
+21 febbraio
+4 luglio
+27 gennaio
+8 agosto
+21 giugno
+18 dicembre
 12 settembre
 3 febbraio
 3 febbraio
@@ -5825,6 +5854,15 @@ Entrata in vigore
 1° ottobre
 3 febbraio
 
+2009
+2006
+2011
+2012
+2011
+2017
+2017
+2006
+2007
 2015
 2006
 2006
@@ -5850,8 +5888,9 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell'Organizzazione
+mondiale delle dogane: www.wcoomd.org oppure ottenuto presso la Direzione del diritto
+internazionale pubblico, Sezione Trattati internazionali, 3003 Berna.
 
 103
 
