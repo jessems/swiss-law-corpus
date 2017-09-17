@@ -4,8 +4,8 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protocole d'amendement du 26 juin 1999 à la Convention internationale du 18 mai 1973 pour la simplification et l'harmonisation des régimes douaniers (avec appendices)"
 lang: "fr"
-version: "2016-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20160719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20160719-fr-pdf-a.pdf"
+version: "2017-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20170918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20170918-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,19 +14,18 @@ Texte original
 0.631.21
 
 Protocole d’amendement
-à la Convention internationale du 18 mai 1973
-pour la simplification et l’harmonisation
-des régimes douaniers
+à la Convention internationale du 18 mai 1973 pour la
+simplification et l’harmonisation des régimes douaniers
 Conclu à Bruxelles le 26 juin 1999
 Approuvé par le Conseil fédéral le 7 juin 2004
 Instrument de ratification déposé par la Suisse le 26 juin 2004
 Entré en vigueur pour la Suisse le 3 février 2006
 
-(Etat le 19 juillet 2016)
+(Etat le 18 septembre 2017)
 
-Les Parties contractantes à la Convention internationale pour la simplification et
-l’harmonisation des régimes douaniers (faite à Kyoto le 18 mai 1973 et entrée en
-vigueur le 25 septembre 1974)1,
+Les Parties contractantes à la Convention internationale pour la simplification
+et l’harmonisation des régimes douaniers
+(faite à Kyoto le 18 mai 1973 et entrée en vigueur le 25 septembre 1974)1,
 ci-après dénommée «la Convention»,
 établie sous les auspices du Conseil de coopération douanière,
 ci-après dénommé «le Conseil»,
@@ -60,6 +59,11 @@ cette harmonisation ont un caractère contraignant à l’égard des Parties con
 doit permettre à la douane de se doter de procédures efficaces appuyées par
 des méthodes de contrôle adéquates et efficaces; et
 
+–
+
+permettra de parvenir à un degré élevé de simplification et d’harmonisation
+des régimes douaniers et des pratiques douanières, ce qui est un objectif essentiel du Conseil, et d’apporter ainsi une contribution majeure à la facilitation du commerce international,
+
 RO 2007 2431
 1
 RS 0.631.20
@@ -70,10 +74,6 @@ RS 0.631.20
 
 Régime général douanier
 
-–
-
-permettra de parvenir à un degré élevé de simplification et d’harmonisation
-des régimes douaniers et des pratiques douanières, ce qui est un objectif essentiel du Conseil, et d’apporter ainsi une contribution majeure à la facilitation du commerce international,
 sont convenues de ce qui suit:
 
 Art. 1
@@ -111,6 +111,9 @@ présent Protocole. Le Protocole entre en vigueur à l’égard de cette Partie 
 déposé un instrument de ratification ou d’adhésion.
 Art. 4
 Une Partie contractante à la Convention peut, au moment où elle exprime son consentement à être liée par le présent Protocole, accepter une ou plusieurs des Annexes
+spécifiques ou des Chapitres de celles-ci figurant à l’appendice III et elle informe le
+Secrétaire général du Conseil de cette acceptation ainsi que des pratiques recommandées à l’égard desquelles elle a émis des réserves.
+
 2
 
 2
@@ -121,8 +124,6 @@ Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
 0.631.21
 
-spécifiques ou des Chapitres de celles-ci figurant à l’appendice III et elle informe le
-Secrétaire général du Conseil de cette acceptation ainsi que des pratiques recommandées à l’égard desquelles elle a émis des réserves.
 Art. 5
 Après l’entrée en vigueur du présent Protocole, le Secrétaire général du Conseil
 n’accepte aucun instrument de ratification ou d’adhésion à la Convention.
@@ -5599,8 +5600,8 @@ en plus de l’original, une ou plusieurs copies.
 
 Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
-Champ d’application de la Convention de Kyoto révisée,
-le 19 juillet 20169
+Champ d’application de la Convention de Kyoto révisée, le 18
+septembre 20179
 Etats parties
 
 Ratification
@@ -5615,6 +5616,7 @@ Afrique du Sud
 Albanie
 Algérie
 Allemagne
+Angola
 Arabie Saoudite
 Argentine
 Arménie
@@ -5625,6 +5627,7 @@ Bahreïn
 Bélarus
 Bangladesh
 Belgique
+Bénin
 Botswana
 Bhoutan
 Bulgarie
@@ -5645,13 +5648,12 @@ Espagne
 Estonie
 Etats-Unis
 Fidji
-Finlande
-France
 
 18 mai
 4 juin
 26 juin
 30 avril
+23 février
 4 mai
 19 juin
 19 juillet
@@ -5662,6 +5664,7 @@ France
 10 janvier
 27 septembre
 30 avril
+5 janvier
 26 juin
 15 septembre
 17 mars
@@ -5682,13 +5685,12 @@ France
 28 juillet
 6 décembre
 26 janvier
-30 avril
-22 juillet
 
 3 février
 4 septembre
 3 février
 3 février
+23 mai
 4 août
 19 septembre
 19 octobre
@@ -5699,6 +5701,7 @@ France
 10 avril
 27 décembre
 3 février
+5 avril
 26 septembre
 15 décembre
 3 février
@@ -5719,8 +5722,6 @@ France
 28 octobre
 3 février
 26 avril
-3 février
-3 février
 
 9
 
@@ -5728,6 +5729,7 @@ France
 2013 A
 1999 Si
 2004 Si
+2017 A
 2011 A
 2015 A
 2013 A
@@ -5738,6 +5740,7 @@ France
 2011 A
 2012 A
 2004 Si
+2017 A
 2006 A
 2014 A
 2004 A
@@ -5758,13 +5761,12 @@ France
 2006 A
 2005 A
 2010 A
-2004 Si
-2004 A
 
 2006
 2013
 2006
 2006
+2017
 2011
 2015
 2013
@@ -5775,6 +5777,7 @@ France
 2011
 2012
 2006
+2017
 2006
 2014
 2006
@@ -5795,10 +5798,8 @@ France
 2006
 2006
 2010
-2006
-2006
 
-RO 2007 2431, 2011 3551, 2012 411, 2014 93, 2016 2765.
+RO 2007 2431, 2011 3551, 2012 411, 2014 93, 2016 2765 5075.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -5818,6 +5819,8 @@ réserve de ratification
 
 Entrée en vigueur
 
+Finlande
+France
 Gabon
 Grèce
 Hongrie
@@ -5831,6 +5834,8 @@ Japon
 Jordanie
 Kazakhstan
 Kenya
+Koweït
+Laos
 Lesotho
 Lettonie
 Lituanie
@@ -5847,6 +5852,7 @@ Mongolie
 Monténégro
 Mozambique
 Namibie
+Népal
 Niger
 Nigéria
 Norvège
@@ -5856,18 +5862,15 @@ Ouganda
 Pakistan
 Papouasie-Nouvelle-Guinée
 Pays-Bas
-Philippines*
-Pologne
-Portugal
-Qatar
-République dominicaine
 
+30 avril
+22 juillet
 15 novembre
 30 avril
 29 avril
 3 novembre
 22 août
-20 juillet
+23 février
 30 avril
 8 octobre
 30 avril
@@ -5875,6 +5878,8 @@ République dominicaine
 8 décembre
 19 juin
 25 juin
+14 avril
+16 juillet
 15 juin
 20 septembre
 27 avril
@@ -5891,6 +5896,7 @@ République dominicaine
 23 juin
 11 juillet
 3 février
+3 février
 13 février
 28 juin
 9 janvier
@@ -5900,18 +5906,15 @@ République dominicaine
 1er octobre
 31 janvier
 30 avril
-25 juin
-9 juillet
-15 avril
-13 juillet
-28 juin
 
+3 février
+3 février
 15 février
 3 février
 3 février
 3 février
 22 novembre
-20 octobre
+23 mai
 3 février
 8 janvier
 3 février
@@ -5919,6 +5922,8 @@ République dominicaine
 8 mars
 19 septembre
 25 septembre
+14 juillet
+16 octobre
 3 février
 3 février
 3 février
@@ -5935,6 +5940,7 @@ République dominicaine
 23 septembre
 11 octobre
 3 février
+3 mai
 13 mai
 28 septembre
 9 avril
@@ -5944,20 +5950,17 @@ République dominicaine
 3 février
 30 avril
 3 février
-25 septembre
-3 février
-3 février
-13 octobre
-28 septembre
 
 102
 
+2004 Si
+2004 A
 2012 A
 2004 Si
 2004 A
 2005 A
 2014 A
-2011 A
+2016 A
 2004 Si
 2015 A
 2004 Si
@@ -5965,6 +5968,8 @@ République dominicaine
 2006 A
 2009 A
 2010 A
+2017 A
+2016 A
 2000 Si
 2001
 2004 A
@@ -5981,6 +5986,7 @@ République dominicaine
 2008 A
 2012 A
 2006 A
+2017 A
 2015 A
 2012 A
 2007 A
@@ -5990,18 +5996,15 @@ République dominicaine
 2004
 2014 A
 2004 Si
-2010 A
-2004
-2005 A
-2009 A
-2012 A
 
+2006
+2006
 2013
 2006
 2006
 2006
 2014
-2011
+2016
 2006
 2016
 2006
@@ -6009,6 +6012,8 @@ République dominicaine
 2007
 2009
 2010
+2017
+2016
 2006
 2006
 2006
@@ -6025,6 +6030,7 @@ République dominicaine
 2008
 2012
 2006
+2017
 2015
 2012
 2007
@@ -6034,11 +6040,6 @@ République dominicaine
 2006
 2014
 2006
-2010
-2006
-2006
-2009
-2012
 
 Simplification et harmonisation des régimes douaniers. Prot. d’am.
 
@@ -6054,11 +6055,18 @@ réserve de ratification
 
 Entrée en vigueur
 
+Philippines*
+Pologne
+Portugal
+Qatar
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
 Russie
 Rwanda
+Samoa
+Sao Tomé-et-Principe
 Sénégal
 Serbie
 Sierra Leone
@@ -6079,11 +6087,18 @@ Yémen
 Zambie
 Zimbabwe
 
+25 juin
+9 juillet
+15 avril
+13 juillet
+28 juin
 17 septembre
 22 février
 30 avril
 4 avril
 21 novembre
+27 octobre
+8 mai
 21 mars
 18 septembre
 12 juin
@@ -6104,11 +6119,18 @@ Zimbabwe
 1er juillet
 10 février
 
+25 septembre
+3 février
+3 février
+13 octobre
+28 septembre
 3 février
 22 mai
 3 février
 4 juillet
 21 février
+27 janvier
+8 août
 21 juin
 18 décembre
 12 septembre
@@ -6129,11 +6151,18 @@ Zimbabwe
 1er octobre
 3 février
 
+2010 A
+2004
+2005 A
+2009 A
+2012 A
 2001
 2011 A
 2004 Si
 2011 A
 2011 A
+2016 A
+2017 A
 2006 A
 2007 A
 2015 A
@@ -6154,11 +6183,18 @@ Zimbabwe
 2006
 2003
 
+2010
+2006
+2006
+2009
+2012
 2006
 2011
 2006
 2011
 2012
+2017
+2017
 2006
 2007
 2015
@@ -6181,8 +6217,9 @@ Zimbabwe
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-peuvent être obtenus à la Direction du droit international public (DDIP), Section des traités
-internationaux, 3003 Berne.
+peuvent être consultés sur le site Internet de l’Organisation mondiale des douanes
+www.wcoomd.org ou obtenus à la Direction du droit international public (DDIP), Section
+des traités internationaux, 3003 Berne.
 
 103
 

@@ -4,12 +4,12 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protokoll vom 26. Juni 1999 zur Änderung des internationalen Übereinkommens vom 18. Mai 1973 zur Vereinfachung und Harmonisierung der Zollverfahren (mit Anhängen)"
 lang: "de"
-version: "2016-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20160719/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20160719-de-pdf-a.pdf"
+version: "2017-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20170918/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20170918-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.631.21
 
@@ -22,10 +22,10 @@ Vom Bundesrat genehmigt am 7. Juni 2004
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2004
 In Kraft getreten für die Schweiz am 3. Februar 2006
 
-(Stand am 19. Juli 2016)
+(Stand am 18. September 2017)
 
 Die Vertragsparteien des Internationalen Übereinkommens zur Vereinfachung und
-Harmonisierung der Zollverfahren (geschehen am 18. Mai 19732 in Kyoto und in
+Harmonisierung der Zollverfahren (geschehen am 18. Mai 19731 in Kyoto und in
 Kraft getreten am 25. September 1974),
 im Folgenden «das Übereinkommen» genannt,
 das unter der Schirmherrschaft des Rates für die Zusammenarbeit auf dem Gebiete
@@ -62,11 +62,15 @@ verbindlich sind;
 
 dem Zoll leistungsfähige Verfahren mit angemessenen und wirksamen Kontrollmethoden an die Hand geben muss; und
 
+–
+
+eine weit gehende Vereinfachung und Harmonisierung der Zollverfahren
+und -praktiken ermöglichen wird, die ein wesentliches Ziel des Rates sind,
+und damit erheblich zur Erleichterung des internationalen Handels beitragen
+wird –
+sind wie folgt übereingekommen:
 AS 2007 2431
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden
-Ausgabe dieser Sammlung.
-2
 SR 0.631.20
 
 1
@@ -75,20 +79,12 @@ SR 0.631.20
 
 Zollordnung im Allgemeinen
 
-–
-
-eine weit gehende Vereinfachung und Harmonisierung der Zollverfahren
-und -praktiken ermöglichen wird, die ein wesentliches Ziel des Rates sind,
-und damit erheblich zur Erleichterung des internationalen Handels beitragen
-wird –
-sind wie folgt übereingekommen:
-
 Art. 1
 Die Präambel und die Artikel des Übereinkommens werden gemäss dem in Anhang I
 enthaltenen Wortlaut geändert.
 Art. 2
 Die Anlagen des Übereinkommens werden durch die Allgemeine Anlage in Anhang
-II und die Besonderen Anlagen3 in Anhang III ersetzt.
+II und die Besonderen Anlagen2 in Anhang III ersetzt.
 Art. 3
 (1) Jede Vertragspartei des Übereinkommens kann ihre Zustimmung, durch dieses
 Protokoll einschliesslich der Anhänge I und II gebunden zu sein, bekunden durch:
@@ -118,7 +114,12 @@ Beitrittsurkunde hinterlegt hat.
 Art. 4
 Jede Vertragspartei des Übereinkommens kann bei der Bekundung ihrer Zustimmung, durch dieses Protokoll gebunden zu sein, Besondere Anlagen oder Kapitel aus
 Besonderen Anlagen in Anhang III annehmen und dem Generalsekretär des Rates
-3
+notifizieren, welche Besonderen Anlagen oder Kapitel sie annimmt und zu welchen
+Empfohlenen Praktiken sie einen Vorbehalt macht.
+Art. 5
+Nach Inkrafttreten dieses Protokolls nimmt der Generalsekretär des Rates keine
+Urkunde über die Ratifikation des Übereinkommens oder den Beitritt zum Übereinkommen mehr an.
+2
 
 2
 
@@ -129,11 +130,6 @@ Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
-notifizieren, welche Besonderen Anlagen oder Kapitel sie annimmt und zu welchen
-Empfohlenen Praktiken sie einen Vorbehalt macht.
-Art. 5
-Nach Inkrafttreten dieses Protokolls nimmt der Generalsekretär des Rates keine
-Urkunde über die Ratifikation des Übereinkommens oder den Beitritt zum Übereinkommen mehr an.
 Art. 6
 In den Beziehungen zwischen den Vertragsparteien ersetzt dieses Protokoll mit seinen
 Anhängen das Übereinkommen.
@@ -143,7 +139,7 @@ Artikel 19 des Anhangs I dieses Protokolls genannten Aufgaben.
 Art. 8
 Dieses Protokoll liegt ab dem 26. Juni 1999 in Brüssel am Sitz des Rates zur Unterzeichnung durch die Vertragsparteien des Übereinkommens auf.
 Art. 9
-Nach Artikel 102 der Charta der Vereinten Nationen4 werden dieses Protokoll und
+Nach Artikel 102 der Charta der Vereinten Nationen3 werden dieses Protokoll und
 seine Anhänge auf Antrag des Generalsekretärs des Rates beim Sekretariat der
 Vereinten Nationen registriert.
 Zu Urkund dessen haben die hierzu gehörig Bevollmächtigten dieses Protokoll
@@ -152,7 +148,7 @@ Geschehen zu Brüssel am sechsundzwanzigsten Juni neunzehnhundertneunundneunzig 
 Protokolls bezeichneten Staaten beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-4
+3
 
 SR 0.120
 
@@ -214,15 +210,15 @@ die Zusammenarbeit mit anderen nationalen Behörden, anderen Zollverwaltungen un
 
 die Anwendung der einschlägigen internationalen Normen,
 
-–
-
-die Bereitstellung leicht zugänglicher Verfahren der Überprüfung durch
-Verwaltungsbehörden und Gerichte zugunsten der Betroffenen;
-
 Änderung des int. Übereink. zur
 Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
+–
+
 0.631.21
+
+die Bereitstellung leicht zugänglicher Verfahren der Überprüfung durch
+Verwaltungsbehörden und Gerichte zugunsten der Betroffenen;
 
 in der Überzeugung, dass eine internationale Übereinkunft über die vorgenannten
 Ziele und Grundsätze, zu deren Anwendung die Vertragsparteien sich verpflichten,
@@ -288,7 +284,7 @@ des Rates;
 
 Zollordnung im Allgemeinen
 
-(ij) «Rat» die Organisation, die durch das am 15. Dezember 19505 in Brüssel
+(ij) «Rat» die Organisation, die durch das am 15. Dezember 19504 in Brüssel
 geschlossene Abkommen über die Gründung des Rates für die Zusammenarbeit auf dem Gebiete des Zollwesens eingerichtet worden ist;
 (k) «Zoll- oder Wirtschaftsunion» eine von Staaten gegründete und aus diesen
 Staaten bestehende Union, die in den unter das Übereinkommen fallenden
@@ -325,7 +321,8 @@ Normen, wobei die Allgemeine Anlage auch Übergangsnormen enthält.
 (3) Jede Besondere Anlage enthält auch Empfohlene Praktiken.
 (4) Zu jeder Anlage gibt es Leitlinien, die für die Vertragsparteien nicht verbindlich
 sind.
-5
+
+4
 
 6
 
@@ -523,6 +520,9 @@ mehrere Kapitel daraus annimmt, ist an alle darin enthaltenen Empfohlenen Prakti
 gebunden, sofern sie nicht bei der Annahme oder zu einem späteren Zeitpunkt dem
 Verwahrer die Empfohlene(n) Praktik(en), zu der (denen) sie Vorbehalte macht, und
 die Unterschiede zwischen der (den) betreffenden Empfohlenen Praktik(en) und den
+einschlägigen innerstaatlichen Rechtsvorschriften notifiziert. Jede Vertragspartei, die
+Vorbehalte gemacht hat, kann sie jederzeit ganz oder teilweise durch Notifikation an
+
 10
 
 Änderung des int. Übereink. zur
@@ -530,8 +530,6 @@ Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
-einschlägigen innerstaatlichen Rechtsvorschriften notifiziert. Jede Vertragspartei, die
-Vorbehalte gemacht hat, kann sie jederzeit ganz oder teilweise durch Notifikation an
 den Verwahrer widerrufen, indem sie den Tag angibt, an dem dieser Widerruf wirksam wird.
 (3) Jede Vertragspartei, die durch eine Besondere Anlage oder ein oder mehrere ihrer
 Kapitel gebunden ist, prüft, inwieweit sie etwaige nach Absatz 2 gemachte Vorbehalte zu den Empfohlenen Praktiken widerrufen kann, und notifiziert dem Generalsekretär des Rates nach Ablauf jedes Dreijahreszeitraums ab Inkrafttreten des Übereinkommens für diese Vertragspartei die Ergebnisse dieser Prüfung, wobei sie
@@ -600,7 +598,6 @@ a)
 
 eine Vertragspartei bzw. im Falle einer Besonderen Anlage oder eines Kapitels daraus eine durch die betreffende Besondere Anlage oder das betreffende
 Kapitel gebundene Vertragspartei hat Einspruch erhoben;
-oder
 
 b)
 
@@ -608,11 +605,14 @@ eine Vertragspartei teilt dem Generalsekretär des Rates mit, dass sie die
 empfohlene Änderung zwar anzunehmen beabsichtigt, die für die Annahme
 erforderlichen Voraussetzungen jedoch noch nicht erfüllt sind.
 
+oder
+
 (4) Solange eine Vertragspartei dem Generalsekretär des Rates im Anschluss an eine
 Mitteilung nach Absatz 3 Buchstabe b nicht die Annahme der empfohlenen Änderung
 notifiziert hat, kann sie noch binnen 18 Monaten nach Ablauf der in Absatz 3 vorgesehenen Frist von sechs Monaten gegen die empfohlene Änderung Einspruch
 erheben.
-
+(5) Wird gegen die empfohlene Änderung nach Absatz 3 Buchstabe a oder Absatz 4
+Einspruch erhoben, so gilt sie als nicht angenommen und bleibt ohne Wirkung.
 12
 
 Änderung des int. Übereink. zur
@@ -620,8 +620,6 @@ Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
-(5) Wird gegen die empfohlene Änderung nach Absatz 3 Buchstabe a oder Absatz 4
-Einspruch erhoben, so gilt sie als nicht angenommen und bleibt ohne Wirkung.
 (6) Hat eine Vertragspartei eine Mitteilung nach Absatz 3 Buchstabe b gemacht, so
 gilt die Änderung als an dem früheren der beiden folgenden Zeitpunkte angenommen:
 a)
@@ -652,17 +650,18 @@ neue Empfohlene Praktik tritt sechs Monate nach dem Tag in Kraft, an dem sie vom
 Generalsekretär des Rates notifiziert wurde. Macht eine Vertragspartei, die durch eine
 so geänderte Besondere Anlage oder ein Kapitel daraus gebunden ist, keinen Vorbehalt nach Artikel 12, so gelten die Änderungen als von ihr angenommen.
 
+Dauer des Beitritts
+Art. 17
+(1) Dieses Übereinkommen wird auf unbegrenzte Zeit geschlossen. Jede Vertragspartei kann jedoch das Übereinkommen nach dem Tag, an dem es nach Artikel 18 in
+Kraft getreten ist, jederzeit kündigen.
+(2) Die Kündigung ist durch Hinterlegung einer Urkunde beim Verwahrer zu notifizieren.
+
 13
 
 0.631.21
 
 Zollordnung im Allgemeinen
 
-Dauer des Beitritts
-Art. 17
-(1) Dieses Übereinkommen wird auf unbegrenzte Zeit geschlossen. Jede Vertragspartei kann jedoch das Übereinkommen nach dem Tag, an dem es nach Artikel 18 in
-Kraft getreten ist, jederzeit kündigen.
-(2) Die Kündigung ist durch Hinterlegung einer Urkunde beim Verwahrer zu notifizieren.
 (3) Die Kündigung wird sechs Monate nach Eingang der Kündigungsurkunde beim
 Verwahrer wirksam.
 (4) Die Absätze 2 und 3 gelten auch für die Besonderen Anlagen oder Kapitel daraus,
@@ -691,18 +690,14 @@ Keine Besondere Anlage und kein Kapitel daraus kann jedoch für eine Vertragspar
 in Kraft treten, bevor das Übereinkommen für diese Vertragspartei in Kraft getreten
 ist.
 
-14
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
 Verwahrer des Übereinkommens
 Art. 19
 (1) Dieses Übereinkommen, alle Unterschriften mit oder ohne Vorbehalt der Ratifikation und alle Ratifikations- oder Beitrittsurkunden werden beim Generalsekretär
 des Rates hinterlegt.
 (2) Der Verwahrer:
+
+14
+
 a)
 
 nimmt die Urschriften dieses Übereinkommens entgegen und verwahrt sie;
@@ -712,6 +707,11 @@ b)
 erstellt beglaubigte Abschriften der Urschriften dieses Übereinkommens und
 übermittelt sie den Vertragsparteien und den Mitgliedern des Rates, die nicht
 Vertragspartei sind, und dem Generalsekretär der Vereinten Nationen;
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+0.631.21
 
 c)
 
@@ -740,30 +740,31 @@ Anlage und jeder Besonderen Anlage oder ihrer Kapitel nach Artikel 18,
 (3) Kommt es zwischen einer Vertragspartei und dem Verwahrer zu Meinungsverschiedenheiten in Bezug auf die Ausübung seiner Aufgaben, so befasst der Verwahrer
 oder die betreffende Vertragspartei die anderen Vertragsparteien und die Unterzeichner oder, je nach Fall, den Verwaltungsausschuss oder den Rat mit der Angelegenheit.
 
+Registrierung und Urschriften
+Art. 20
+Nach Artikel 102 der Charta der Vereinten Nationen5 wird dieses Übereinkommen
+auf Antrag des Generalsekretärs des Rates beim Sekretariat der Vereinten Nationen
+registriert.
+Zu Urkund dessen haben die hierzu gehörig Bevollmächtigten dieses Übereinkommen
+unterzeichnet.
+
+5
+
+SR 0.120
+
 15
 
 0.631.21
 
 Zollordnung im Allgemeinen
 
-Registrierung und Urschriften
-Art. 20
-Nach Artikel 102 der Charta der Vereinten Nationen6 wird dieses Übereinkommen
-auf Antrag des Generalsekretärs des Rates beim Sekretariat der Vereinten Nationen
-registriert.
-Zu Urkund dessen haben die hierzu gehörig Bevollmächtigten dieses Übereinkommen
-unterzeichnet.
 Geschehen zu Kyoto am achtzehnten Mai neunzehnhundertdreiundsiebzig in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich
 ist, in einer Urschrift, die beim Generalsekretär des Rates hinterlegt wird; dieser
 übermittelt allen in Artikel 8 Absatz 1 bezeichneten Rechtssubjekten beglaubigte
 Abschriften.
 (Es folgen die Unterschriften)
 
-6
-
 16
-
-SR 0.120
 
 0.631.21
 
@@ -773,7 +774,6 @@ Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 Anhang II
 
 Allgemeine Anlage
-
 Inhaltsverzeichnis
 Kapitel 1
 
@@ -859,7 +859,7 @@ Rechts und der einschlägigen internationalen Übereinkünfte zu fördern.
 Kapitel 2
 Begriffsbestimmungen
 Für die Zwecke der Anlagen dieses Übereinkommens bezeichnet der Begriff:
-E1./F23.7 «Rechtsbehelf» die Handlung, mit der eine Person, die unmittelbar durch
+E1./F23.6 «Rechtsbehelf» die Handlung, mit der eine Person, die unmittelbar durch
 eine Entscheidung oder Unterlassung des Zolls betroffen ist und sich als
 dadurch geschädigt betrachtet, bei einer zuständigen Behörde Abhilfe
 sucht;
@@ -886,7 +886,12 @@ E5./F9.
 sind, damit Waren ausgeführt oder in den zollrechtlich freien Verkehr
 oder in ein anderes Zollverfahren übergeführt werden können;
 
-7
+E6./F10.
+
+«Zoll» die Verwaltungsbehörden, die für die Anwendung des Zollrechts
+und die Erhebung der Zölle und Steuern zuständig und ausserdem mit der
+
+6
 
 18
 
@@ -898,13 +903,8 @@ Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
-E6./F10.
-
-«Zoll» die Verwaltungsbehörden, die für die Anwendung des Zollrechts
-und die Erhebung der Zölle und Steuern zuständig und ausserdem mit der
 Anwendung sonstiger Rechts- und Verwaltungsvorschriften über die
 Einfuhr, Ausfuhr, Beförderung oder Lagerung von Waren betraut sind;
-
 E7./F3.
 
 «Zollkontrollen» die Massnahmen, mit denen der Zoll die Einhaltung des
@@ -959,6 +959,8 @@ E19./F8.
 
 «Zollanmeldung» die Erklärung in der vom Zoll vorgeschriebenen Form,
 in der die Zollbeteiligten das für die Waren anzuwendende Zollverfahren
+sowie die Einzelheiten angeben, die der Zoll für die Durchführung dieses
+Zollverfahrens verlangt;
 
 19
 
@@ -966,8 +968,6 @@ in der die Zollbeteiligten das für die Waren anzuwendende Zollverfahren
 
 Zollordnung im Allgemeinen
 
-sowie die Einzelheiten angeben, die der Zoll für die Durchführung dieses
-Zollverfahrens verlangt;
 E20./F14. «Einfuhrzölle und -steuern» die Zölle und anderen Abgaben, Steuern,
 Gebühren und sonstigen Belastungen, die anlässlich oder im Zusammenhang mit der Einfuhr von Waren erhoben werden, ohne die Gebühren
 und Belastungen, die dem Betrag nach ungefähr auf die Kosten der erbrachten Dienstleistungen beschränkt sind oder vom Zoll im Namen einer
@@ -1004,7 +1004,9 @@ Zuständige Zollstellen
 Der Zoll bestimmt die Zollstellen, bei denen Waren gestellt und abgefertigt werden
 können. Bei der Festlegung der Zuständigkeit, des Standorts und der Öffnungszeiten
 dieser Zollstellen werden insbesondere auch die Bedürfnisse der Wirtschaft berücksichtigt.
-
+3.2. Norm
+Auf Antrag des Anmelders erfüllt der Zoll, sofern er die Gründe des Antrags für
+stichhaltig erachtet, vorbehaltlich ausreichender Ressourcen seine Aufgaben für die
 20
 
 Änderung des int. Übereink. zur
@@ -1012,9 +1014,6 @@ Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
-3.2. Norm
-Auf Antrag des Anmelders erfüllt der Zoll, sofern er die Gründe des Antrags für
-stichhaltig erachtet, vorbehaltlich ausreichender Ressourcen seine Aufgaben für die
 Zwecke der betreffenden Zollverfahren und -praktiken auch ausserhalb des Amtsplatzes bzw. ausserhalb der Öffnungszeiten der Zollstelle. Etwaige Gebühren sind auf
 die Kosten der erbrachten Dienstleistungen zu beschränken.
 3.3. Norm
@@ -1255,15 +1254,15 @@ Der Zoll verhängt Sanktionen, sofern sie seines Erachtens notwendig sind, um ei
 Wiederholung solcher Fehler zu verhindern; die Sanktionen dürfen indessen nicht
 schwerer sein als zur Erreichung dieses Ziels erforderlich.
 
-Überlassung der Waren
-3.40. Norm
-Die angemeldeten Waren werden überlassen, sobald der Zoll die Beschau abgeschlossen oder hierauf verzichtet hat, vorausgesetzt:
 25
 
 0.631.21
 
 Zollordnung im Allgemeinen
 
+Überlassung der Waren
+3.40. Norm
+Die angemeldeten Waren werden überlassen, sobald der Zoll die Beschau abgeschlossen oder hierauf verzichtet hat, vorausgesetzt:
 –
 
 es wurde keine Zuwiderhandlung festgestellt;
@@ -1304,26 +1303,25 @@ Aufgabe oder Zerstörung der Waren
 Wurden Waren dem Beteiligten noch nicht zur Überführung in den zollrechtlich
 freien Verkehr oder in ein anderes Zollverfahren überlassen und ist keine Zuwiderhandlung festgestellt worden, so wird von der Erhebung der Zölle und Steuern
 abgesehen bzw. es entsteht ein Anspruch des Beteiligten auf ihre Erstattung, wenn:
+–
 
 26
 
-–
-
 diese Waren auf Wunsch des Beteiligten zugunsten der Staatskasse aufgegeben und je nach Entscheidung des Zolls unter zollamtlicher Überwachung
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+0.631.21
+
 zerstört oder wertlos gemacht werden, wobei etwaige Kosten vom Beteiligten
 zu tragen sind;
-
 –
 
 diese Waren durch Unfall oder höhere Gewalt zerstört worden oder untergegangen sind und die Zerstörung oder der Untergang dem Zoll nach seinem
 Ermessen ordnungsgemäss nachgewiesen wird;
 
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
 –
-
-0.631.21
 
 im Falle von Schwund, der mit der Beschaffenheit der Waren zusammenhängt, wenn dieser dem Zoll nach seinem Ermessen ordnungsgemäss nachgewiesen wird.
 
@@ -1353,18 +1351,19 @@ die Einzelheiten der Ermittlung dieser Faktoren werden im innerstaatlichen Recht
 bestimmt.
 4.4. Norm
 Die Zoll- und Steuersätze werden amtlich bekannt gemacht.
-4.5. Norm
-Der massgebliche Zeitpunkt für die Ermittlung der jeweils anwendbaren Zoll- und
-Steuersätze wird im innerstaatlichen Recht bestimmt.
-4.6. Norm
-Die zulässigen Zahlungsweisen für die Entrichtung der Zölle und Steuern werden im
-innerstaatlichen Recht bestimmt.
+
 27
 
 0.631.21
 
 Zollordnung im Allgemeinen
 
+4.5. Norm
+Der massgebliche Zeitpunkt für die Ermittlung der jeweils anwendbaren Zoll- und
+Steuersätze wird im innerstaatlichen Recht bestimmt.
+4.6. Norm
+Die zulässigen Zahlungsweisen für die Entrichtung der Zölle und Steuern werden im
+innerstaatlichen Recht bestimmt.
 4.7. Norm
 Die für die Entrichtung der Zölle und Steuern zuständige(n) Person(en) wird/werden
 im innerstaatlichen Recht bestimmt.
@@ -1393,7 +1392,6 @@ Zölle und Steuern die Erhebung oder Nacherhebung eines geringeren als des geset
 berichtigt er die Fehler und erhebt den Fehlbetrag. Liegt dieser jedoch unter dem im
 einzelstaatlichen Recht festgelegten Mindestbetrag, so wird von seiner Erhebung oder
 Nacherhebung abgesehen.
-
 28
 
 Änderung des int. Übereink. zur
@@ -1440,6 +1438,7 @@ Handel wertlos gemacht werden. Dabei dürfen dem Staat keine Kosten entstehen.
 4.20. Übergangsnorm
 Gestattet der Zoll, dass zu einem abgabenpflichtigen Zollverfahren angemeldete
 Waren in ein anderes Zollverfahren übergeführt werden, so werden die gegebenenfalls zu viel erhobenen Zölle und Steuern erstattet.
+
 29
 
 0.631.21
@@ -1678,6 +1677,7 @@ auszuarbeiten.
 Richtet sich der Rechtsbehelf an den Zoll, so verlangt dieser nicht von Amts wegen
 eine gleichzeitige Übermittlung aller Nachweise und Belege, sondern setzt dafür eine
 den Umständen entsprechende, angemessene Frist.
+
 35
 
 0.631.21
@@ -1705,10 +1705,9 @@ Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
-Anhang III8
+Anhang III7
 
 Besondere Anlagen
-
 Inhaltsverzeichnis
 Anlage A
 Kapitel 1
@@ -1782,7 +1781,7 @@ Ursprungsregeln
 Ursprungsnachweise
 Prüfung der Ursprungsnachweise
 
-8
+7
 
 In Kraft getreten für die Schweiz am 8. Dez. 2008 (AS 2009 1195).
 
@@ -1795,7 +1794,6 @@ Zollordnung im Allgemeinen
 Besondere Anlage A
 
 Ankunft der Waren im Zollgebiet
-
 Kapitel 1
 Zollförmlichkeiten vor Abgabe der Zollanmeldung
 Begriffsbestimmungen
@@ -1837,6 +1835,10 @@ wenn der Zoll dies zu Kontrollzwecken für notwendig erachtet, direkt zur Zollst
 oder an jeden anderen vom Zoll bezeichneten Ort zu verbringen sind. Diese Orte und
 Strassen werden insbesondere mit Rücksicht auf die Bedürfnisse der Wirtschaft
 festgelegt.
+Diese Norm gilt nicht für Waren, die mit Schiffen oder Flugzeugen befördert werden
+und das Zollgebiet berühren, aber in keinem Hafen anlegen und auf keinem Flughafen
+im Zollgebiet eine Zwischenlandung machen.
+
 38
 
 Änderung des int. Übereink. zur
@@ -1844,9 +1846,6 @@ Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
-Diese Norm gilt nicht für Waren, die mit Schiffen oder Flugzeugen befördert werden
-und das Zollgebiet berühren, aber in keinem Hafen anlegen und auf keinem Flughafen
-im Zollgebiet eine Zwischenlandung machen.
 b) Pflichten des Transporteurs
 1.4
 
@@ -1892,19 +1891,19 @@ Norm
 Verlangt der Zoll für das Gestellen der Waren beim Zoll ein Begleitdokument, so
 akzeptiert er, dass dieses nur diejenigen Angaben enthält, die zur Identifikation der
 Waren und des Beförderungsmittels erforderlich sind.
-
-39
-
-0.631.21
 1.9
-
-Zollordnung im Allgemeinen
 
 Empfohlene Praktik
 
 Der Zoll sollte nur diejenigen Angaben verlangen, die schon in den üblichen Unterlagen des Transporteurs enthalten sind, und sich diesbezüglich an die Bestimmungen
 der einschlägigen internationalen Verkehrsabkommen halten.
+
+39
+
+0.631.21
 1.10
+
+Zollordnung im Allgemeinen
 
 Empfohlene Praktik
 
@@ -1954,14 +1953,6 @@ Empfohlene Praktik
 Das Abladen sollte auf Ersuchen der betroffenen Person und, sofern der Zoll die
 Gründe für stichhaltig erachtet, auch ausserhalb der dafür zugelassenen Standorte
 gestattet sein.
-
-40
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
 b) Beginn des Abladens
 1.17
 
@@ -1969,7 +1960,15 @@ Norm
 
 Mit dem Abladen darf nach der Ankunft des Beförderungsmittels am Abladeort so
 früh wie möglich begonnen werden.
+
+40
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
 1.18
+
+0.631.21
 
 Empfohlene Praktik
 
@@ -2010,12 +2009,6 @@ F2./E2. «vorübergehende Verwahrung von Waren»: die vorübergehende Lagerung
 von Waren unter Zollüberwachung in abgeschlossenen oder nicht abgeschlossenen, vom Zoll bezeichneten Räumen und Standorten (nachstehend als
 vorübergehende Verwahrungen bezeichnet), bis die Zollanmeldung abgegeben ist.
 
-41
-
-0.631.21
-
-Zollordnung im Allgemeinen
-
 Grundsätze
 2.1
 
@@ -2029,7 +2022,13 @@ Norm
 
 Der Zoll erlaubt die vorübergehende Verwahrung von Waren, wenn er diese als für
 die Bedürfnisse des Handels notwendig erachtet.
+
+41
+
+0.631.21
 2.3
+
+Zollordnung im Allgemeinen
 
 Empfohlene Praktik
 
@@ -2062,13 +2061,6 @@ Der Zoll bestimmt, welche Anforderungen an die Erstellung, Einrichtung und Verwa
 die Vorschriften über das Lagern der Waren, das Führen der Bestandesaufzeichnungen und der Buchhaltung sowie die Bedingungen fest, unter denen die Zollprüfung
 erfolgt.
 
-42
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
 Bewilligte Verfahren
 2.7
 
@@ -2092,7 +2084,15 @@ Norm
 Sieht das innerstaatliche Recht eine Befristung der vorübergehenden Verwahrung
 vor, so muss diese Frist so bemessen sein, dass der Importeur genügend Zeit hat, die
 für die Überführung der Waren in ein anderes Zollverfahren erforderlichen Formalitäten zu erledigen.
+
+42
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
 2.10
+
+0.631.21
 
 Empfohlene Praktik
 
@@ -2121,6 +2121,7 @@ Norm
 
 Das innerstaatliche Recht bestimmt das Verfahren, das anwendbar ist, wenn die
 Waren nicht innerhalb der vorgeschriebenen Frist aus der vorübergehenden Verwahrung abtransportiert werden.
+
 43
 
 0.631.21
@@ -2130,7 +2131,6 @@ Zollordnung im Allgemeinen
 Besondere Anlage B
 
 Einfuhr
-
 Kapitel 1
 Veranlagung zum zollrechtlich freien Verkehr
 Begriffsbestimmungen
@@ -2164,6 +2164,10 @@ Im Sinne dieses Kapitels bedeuten:
 F1./E4. «Waren des zollrechtlich freien Verkehrs»: Waren, über die ohne zollamtliche Beschränkung verfügt werden darf;
 F2./E3. «unter dem Vorbehalt der Wiedereinfuhr ausgeführte Waren»: Waren, deren
 Wiedereinfuhr nach Angaben des Anmelders beabsichtigt ist und für die vom
+Zoll Nämlichkeitsmassnahmen getroffen werden können, um die Wiedereinfuhr in unverändertem Zustand zu erleichtern;
+F3./E1. «Veranlagung zum zollrechtlich freien Verkehr»: das Zollverfahren, mit dem
+die eingeführten Waren nach der Entrichtung allfälliger Einfuhrzölle und
+
 44
 
 Änderung des int. Übereink. zur
@@ -2171,9 +2175,6 @@ Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
 
-Zoll Nämlichkeitsmassnahmen getroffen werden können, um die Wiedereinfuhr in unverändertem Zustand zu erleichtern;
-F3./E1. «Veranlagung zum zollrechtlich freien Verkehr»: das Zollverfahren, mit dem
-die eingeführten Waren nach der Entrichtung allfälliger Einfuhrzölle und
 -steuern und nach der Erledigung aller erforderlichen Zollförmlichkeiten in
 den zollrechtlich freien Verkehr übergeführt werden dürfen;
 F4./E5. «Wiedereinfuhr in unverändertem Zustand»: das Zollverfahren, mit dem Waren
@@ -2213,13 +2214,7 @@ Norm
 Die Wiedereinfuhr in unverändertem Zustand wird nicht deshalb verweigert, weil die
 Waren während ihres Aufenthalts im Ausland benutzt oder beschädigt wurden oder
 verdorben sind.
-
-45
-
-0.631.21
 2.5
-
-Zollordnung im Allgemeinen
 
 Norm
 
@@ -2228,7 +2223,13 @@ Waren während ihres Aufenthalts im Ausland Behandlungen unterzogen wurden, die
 zu ihrer Erhaltung oder zu ihrem Unterhalt erforderlich waren, sofern durch diese
 Behandlungen nicht der Wert erhöht wurde, den die Waren im Zeitpunkt ihrer
 Ausfuhr hatten.
+
+45
+
+0.631.21
 2.6
+
+Zollordnung im Allgemeinen
 
 Norm
 
@@ -2271,13 +2272,6 @@ den Zollbehörden hinreichend nachgewiesen wird, dass sich die Umschliessungen,
 Behälter, Paletten und gewerblichen Beförderungsmittel im Zeitpunkt der Ausfuhr im
 zollrechtlich freien Verkehr befanden.
 
-46
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
 Unter Vorbehalt der Wiedereinfuhr ausgeführte Waren
 2.11
 
@@ -2293,7 +2287,15 @@ Norm
 Der Zoll legt die Voraussetzungen fest, die erfüllt sein müssen, damit die Identifikation der Waren, die unter dem Vorbehalt der Wiedereinfuhr ausgeführt werden,
 sichergestellt ist. Der Zoll berücksichtigt zu diesem Zweck insbesondere die Art der
 Waren und die betroffenen Interessen.
+
+46
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
 2.13
+
+0.631.21
 
 Empfohlene Praktik
 
@@ -2326,12 +2328,6 @@ für einen bestimmten Zweck eingeführt werden;
 F2./E1. «Veranlagung zum zollrechtlich freien Verkehr»: das Zollverfahren, mit dem
 die eingeführten Waren im Zollgebiet nach der Entrichtung allfälliger Einfuhrzölle und -steuern und nach der Erledigung aller erforderlichen Zollformalitäten in den zollrechtlich freien Verkehr übergeführt werden dürfen.
 
-47
-
-0.631.21
-
-Zollordnung im Allgemeinen
-
 Grundsatz
 3.1
 
@@ -2347,7 +2343,13 @@ Norm
 
 Das innerstaatliche Recht führt die Fälle auf, in denen die abgabenfreie Einfuhr
 gewährt wird.
+
+47
+
+0.631.21
 3.3
+
+Zollordnung im Allgemeinen
 
 Norm
 
@@ -2383,19 +2385,15 @@ Unter den genannten Voraussetzungen und vorbehaltlich der Einhaltung aller ander
 einschlägigen Bestimmungen des innerstaatlichen Rechts sollte für die nachstehend
 aufgezählten Waren die abgabenfreie Einfuhr ohne wirtschaftliche Verbote und
 Beschränkungen gewährt werden:
-a)
 
 48
+
+a)
 
 therapeutische Substanzen menschlichen Ursprungs und Reagenzien zur
 Blutgruppen- und Gewebstypisierungsbestimmung, die für Organisationen
 oder Laboratorien bestimmt sind, welche von den zuständigen Behörden
 zugelassen sind;
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
 
 b)
 
@@ -2414,6 +2412,11 @@ d)
 von einer Person, die im Zeitpunkt des Ablebens einer verstorbenen Person
 ihren Hauptwohnsitz im Einfuhrland hat, durch Erbgang erworbene Vermögensgegenstände, sofern es sich um persönliche Gebrauchsgegenstände der
 verstorbenen Person handelt;
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+0.631.21
 
 e)
 
@@ -2461,7 +2464,6 @@ Zollordnung im Allgemeinen
 Besondere Anlage C
 
 Ausfuhr
-
 Kapitel 1
 Definitive Ausfuhr
 Begriffsbestimmung
@@ -2506,7 +2508,6 @@ Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 Besondere Anlage D
 
 Zolllager und Freizonen
-
 Kapitel 1
 Zolllager
 Begriffsbestimmung
@@ -2544,12 +2545,6 @@ Der Zoll setzt die Anforderungen an die Erstellung, Planung und Verwaltung der
 Zolllager sowie die Massnahmen für deren Zollüberwachung fest.
 Die Massnahmen für die Lagerung der Waren in Zolllagern, für die Bestandesaufzeichnungen und für die Buchhaltung müssen vom Zoll bewilligt werden.
 
-51
-
-0.631.21
-
-Zollordnung im Allgemeinen
-
 Zulassung der Waren
 1.5
 
@@ -2557,6 +2552,13 @@ Empfohlene Praktik
 
 In öffentlichen Zolllagern sollten eingeführte Waren aller Art zugelassen werden, die
 einfuhrabgabenpflichtig sind oder anderen Einschränkungen oder Verboten unterliegen als denen, die:
+
+51
+
+0.631.21
+
+Zollordnung im Allgemeinen
+
 –
 
 die öffentliche Moral, Ordnung, Sicherheit, Hygiene oder Gesundheit betreffen oder auf pflanzenschutzrechtlichen oder tierärztlichen Erwägungen
@@ -2605,16 +2607,12 @@ Norm
 
 Jeder Person, die das Verfügungsrecht über die eingelagerten Waren hat, ist aus
 Gründen, die der Zoll für stichhaltig erachtet, zu gestatten:
-a)
 
 52
 
+a)
+
 die eingelagerten Waren zu besichtigen;
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
 
 b)
 
@@ -2629,6 +2627,12 @@ d)
 
 die eingelagerten Waren jeder anderen normalen Behandlung zu unterziehen,
 die der Verbesserung ihrer Aufmachung oder Handelsgüte oder ihrer Vorbereitung für den Transport dient, wie dem Teilen oder Zusammenstellen von
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+0.631.21
+
 Paketstücken, dem Zusammenstellen und Einordnen (Tarifierung) von Waren
 sowie dem Umpacken.
 
@@ -2671,11 +2675,6 @@ Norm
 
 Das innerstaatliche Recht setzt das Verfahren fest, das anwendbar ist, wenn die Waren
 nicht innerhalb der vorgeschriebenen Frist ausgelagert werden.
-53
-
-0.631.21
-
-Zollordnung im Allgemeinen
 
 Schliessung eines Zolllagers
 1.16
@@ -2685,6 +2684,12 @@ Norm
 Im Falle der Schliessung eines Zolllagers müssen die betroffenen Personen über eine
 ausreichende Frist verfügen, um ihre Waren in ein anderes Zolllager verlegen oder sie
 in ein anderes Zollverfahren überführen zu können, sofern die im Einzelfall erforderlichen Bedingungen und Formalitäten erfüllt sind.
+
+53
+
+0.631.21
+
+Zollordnung im Allgemeinen
 
 Kapitel 2
 Freizonen
@@ -2722,13 +2727,6 @@ Norm
 
 Der Zoll ist berechtigt, die in einer Freizone befindlichen Waren jederzeit zu kontrollieren.
 
-54
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
 Zulassung der Waren
 2.5
 
@@ -2744,6 +2742,9 @@ Empfohlene Praktik
 Die Zulassung von aus dem Ausland kommenden Waren in einer Freizone darf nicht
 deshalb verweigert werden, weil die einzuführenden Waren anderen Verboten oder
 Einschränkungen unterliegen als denen, die:
+
+54
+
 –
 
 die öffentliche Moral, Ordnung, Sicherheit, Hygiene oder Gesundheit betreffen oder auf pflanzenschutzrechtlichen oder tierärztlichen Erwägungen
@@ -2753,6 +2754,11 @@ beruhen; oder
 
 sich auf den Schutz von Patenten, Marken und Urheber- und Nutzungsrechten
 beziehen;
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+0.631.21
 
 und zwar ohne Rücksicht auf Menge, Ursprungs-, Herkunfts- oder Bestimmungsland.
 Gefährliche Waren oder solche, welche die anderen Waren verändern könnten oder
@@ -2787,12 +2793,6 @@ Empfohlene Praktik
 Der Zoll sollte für die Zulassung von Waren in eine Freizone keine Sicherstellung
 verlangen.
 
-55
-
-0.631.21
-
-Zollordnung im Allgemeinen
-
 Zulässige Behandlungen
 2.11
 
@@ -2811,6 +2811,12 @@ Wenn die zuständigen Behörden akzeptieren, dass in einer Freizone Veredelungen
 oder Verarbeitungen vorgenommen werden, bestimmen sie ausdrücklich die Behandlungen, denen die Waren unterzogen werden dürfen; sie tun dies entweder in
 allgemeiner oder in detaillierter Form bzw. in einer kombinierten Form, und zwar
 entweder in einem Reglement, das für die ganze Freizone gilt, oder in der Bewilligung, die sie dem Unternehmen, das die Behandlungen vornimmt, ausstellen.
+
+55
+
+0.631.21
+
+Zollordnung im Allgemeinen
 
 Waren, die in der Freizone verbraucht werden
 2.13
@@ -2843,16 +2849,7 @@ Entfernen der Waren
 Norm
 
 Die in einer Freizone zugelassenen oder hergestellten Waren müssen ganz oder
-teilweise entfernt und in eine andere Freizone verlegt oder in ein anderes Zollver-
-
-56
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
-fahren übergeführt werden können, sofern die im Einzelfall verlangten Bedingungen
+teilweise entfernt und in eine andere Freizone verlegt oder in ein anderes Zollverfahren übergeführt werden können, sofern die im Einzelfall verlangten Bedingungen
 und Formalitäten erfüllt sind.
 2.17
 
@@ -2882,6 +2879,13 @@ Norm
 
 Das innerstaatliche Recht bestimmt die Einzelheiten der Festlegung der Einfuhrzölle
 und -steuern bzw. der internen Zölle und Steuern, die im Einzelfall für die zum
+56
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+0.631.21
+
 zollrechtlich freien Verkehr veranlagten Waren gelten, nachdem diese in einer
 Freizone verschiedenen Behandlungen oder Veredelungen unterzogen worden sind.
 
@@ -2903,7 +2907,6 @@ Zollordnung im Allgemeinen
 Besondere Anlage E
 
 Transit
-
 Kapitel 1
 Zolltransit
 Begriffsbestimmungen
@@ -2950,6 +2953,7 @@ Grundsatz
 Norm
 
 Der Zolltransit richtet sich nach den Bestimmungen dieses Kapitels und nach denjenigen der Allgemeinen Anlage, sofern diese anwendbar sind.
+
 58
 
 Änderung des int. Übereink. zur
@@ -3022,14 +3026,13 @@ b) Verschluss und Identifizierung der Sendungen
 
 Norm
 
+Die Abgangszollstelle ergreift alle erforderlichen Massnahmen, damit die Bestimmungszollstelle die Sendung identifizieren und gegebenenfalls unerlaubte Veränderungen nachweisen kann.
 59
 
 0.631.21
+1.9
 
 Zollordnung im Allgemeinen
-
-Die Abgangszollstelle ergreift alle erforderlichen Massnahmen, damit die Bestimmungszollstelle die Sendung identifizieren und gegebenenfalls unerlaubte Veränderungen nachweisen kann.
-1.9
 
 Empfohlene Praktik
 
@@ -3109,14 +3112,14 @@ dem Transitpapier beigelegt wird;
 durch die Festlegung einer bestimmten Route und durch die Festsetzung von
 Fristen, die genau eingehalten werden müssen; oder
 
+–
+
+durch die zollamtlich begleitete Beförderung.
+
 Änderung des int. Übereink. zur
 Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
-–
-
 0.631.21
-
-durch die zollamtlich begleitete Beförderung.
 
 Der Entscheid, die Beförderungseinheit von der Verschlusspflicht zu entheben,
 obliegt jedoch ausschliesslich dem Zoll.
@@ -3180,12 +3183,6 @@ Empfohlene Praktik
 Die Zollstellen, welche die Zollverschlüsse überprüfen oder die Waren untersuchen,
 sollten das Ergebnis ihrer Überprüfung auf dem Transitpapier festhalten.
 
-61
-
-0.631.21
-
-Zollordnung im Allgemeinen
-
 Formalitäten während der Beförderung
 1.19
 
@@ -3193,7 +3190,13 @@ Norm
 
 Eine Änderung der Bestimmungszollstelle wird auch ohne Mitteilung akzeptiert, es
 sei denn, der Zoll schreibt vor, dass eine vorgängige Absprache erforderlich ist.
+
+61
+
+0.631.21
 1.20
+
+Zollordnung im Allgemeinen
 
 Norm
 
@@ -3239,13 +3242,6 @@ Das Missachten einer vorgeschriebenen Route oder einer festgesetzten Frist sollt
 nicht zur Erhebung allfälliger geschuldeter Zölle und Steuern führen, sofern alle
 anderen Bedingungen nach dem Ermessen des Zolls hinreichend erfüllt worden sind.
 
-62
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
 Internationale Zolltransitübereinkommen
 1.26
 
@@ -3254,11 +3250,12 @@ Empfohlene Praktik
 Die Vertragsparteien sollten in Betracht ziehen, den internationalen Zolltransitübereinkommen beizutreten. Die Vertragsparteien, die diesen internationalen Übereinkommen nicht beitreten können, sollten den in diesem Kapitel enthaltenen Normen
 und empfohlenen Praktiken im Rahmen von bilateralen oder multilateralen Abkommen, die sie zur Schaffung eines internationalen Zolltransitverfahrens abschliessen, Rechnung tragen.
 
-63
+62
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
-
-Zollordnung im Allgemeinen
 
 Anhang
 
@@ -3278,8 +3275,6 @@ e) so beschaffen sein, dass es unmöglich ist, denselben Verschluss mehrmals zu 
 mehrmaligen Gebrauch bestimmt sind (zum Beispiel gewisse elektronische Verschlüsse);
 f) so beschaffen sein, dass die Kopie oder Fälschung möglichst erschwert
 wird.
-
-64
 
 2.
 
@@ -3307,12 +3302,12 @@ unmöglich ist, einen plombierten Verschluss ganz oder teilweise zu
 sichtbar zu beschädigen;
 c) die Wahl des Materials richtet sich nach dem angewandten Verschlusssystem.
 
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-4.
+63
 
 0.631.21
+4.
+
+Zollordnung im Allgemeinen
 
 Kennzeichen:
 Der Verschluss muss Kennzeichen aufweisen:
@@ -3332,16 +3327,16 @@ angebrachten Verschlüsse vergleichbar ist; die Identifikation der Person, welch
 die Verschlüsse angebracht hat, muss anhand von Nummern auf dem Transitpapier
 möglich sein.
 
-65
+64
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 0.631.21
-
-Zollordnung im Allgemeinen
 
 Besondere Anlage F
 
 Veredelung
-
 Kapitel 2
 Passive Veredelung
 Begriffsbestimmungen
@@ -3381,14 +3376,6 @@ Norm
 
 Das innerstaatliche Recht führt die Fälle auf, in denen es für die passive Veredelung
 einer vorgängigen Bewilligung bedarf, und bezeichnet die für die Erteilung der
-
-66
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
 Bewilligung zuständigen Behörden. Die Anzahl solcher Fälle ist auf ein Minimum zu
 beschränken.
 2.5
@@ -3397,7 +3384,12 @@ Empfohlene Praktik
 
 Personen, die das Verfahren der passiven Veredelung häufig in Anspruch nehmen,
 sollten auf Ersuchen eine allgemeine Bewilligung erhalten.
+65
+
+0.631.21
 2.6
+
+Zollordnung im Allgemeinen
 
 Empfohlene Praktik
 
@@ -3440,13 +3432,7 @@ Norm
 
 Die Veredelungserzeugnisse müssen in einer oder in mehreren Sendungen eingeführt
 werden können.
-
-67
-
-0.631.21
 2.12
-
-Zollordnung im Allgemeinen
 
 Norm
 
@@ -3461,6 +3447,14 @@ Norm
 
 Mit Ausnahme der Fälle, in denen das innerstaatliche Recht die Wiedereinfuhr der zur
 passiven Veredelung vorübergehend ausgeführten Waren verlangt, muss das Verfahren der passiven Veredelung mit der Zollanmeldung zur endgültigen Ausfuhr
+
+66
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+0.631.21
+
 abgeschlossen werden können, sofern die dafür geltenden Bedingungen und Formalitäten erfüllt sind.
 
 Zölle und Steuern auf den Veredelungserzeugnissen
@@ -3499,13 +3493,6 @@ Die Befreiung von Einfuhrzöllen und -steuern sollte gewährt werden, wenn die
 Veredelungserzeugnisse vor ihrer Veranlagung zum zollrechtlich freien Verkehr
 einer Drittperson übertragen worden sind.
 
-68
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
 Kapitel 3
 Drawback
 Begriffsbestimmungen
@@ -3518,6 +3505,11 @@ F3./E2. «Drawback-Verfahren»: Zollverfahren, bei dem bei der Warenausfuhr die
 Einfuhrzölle und -steuern, die für die Waren und die darin enthaltenen oder
 für die Herstellung verbrauchten Stoffe bereits entrichtet wurden, (ganz oder
 teilweise) erstattet werden.
+67
+
+0.631.21
+
+Zollordnung im Allgemeinen
 
 Grundsatz
 3.1
@@ -3553,12 +3545,6 @@ der Wareneinfuhr für die Veranlagung zum zollrechtlich freien Verkehr nicht gem
 Ebenso müssen die Waren nicht zwingend ausgeführt werden, wenn eine solche
 Erklärung bei der Einfuhr abgegeben wurde.
 
-69
-
-0.631.21
-
-Zollordnung im Allgemeinen
-
 Dauer des Verbleibs der Waren im Zollgebiet
 3.5
 
@@ -3585,7 +3571,15 @@ Empfohlene Praktik
 
 Das innerstaatliche Recht sollte für das Drawback die Zahlung auf elektronischem
 Weg vorsehen.
+
+68
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
 3.9
+
+0.631.21
 
 Empfohlene Praktik
 
@@ -3599,17 +3593,15 @@ Empfohlene Praktik
 Für Waren, die innerhalb eines bestimmten Zeitraums ausgeführt werden, sollte die
 Drawback-Zahlung auf Antrag periodisch erfolgen.
 
-70
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+69
 
 0.631.21
+
+Zollordnung im Allgemeinen
 
 Besondere Anlage G
 
 Vorübergehende Verwendung
-
 Kapitel 1
 Vorübergehende Verwendung
 Begriffsbestimmung
@@ -3654,17 +3646,19 @@ Ausland eingeführt werden, sondern auch für Waren, die in ein anderes Zollverf
 Empfohlene Praktik
 
 Die Waren sollten ohne Rücksicht auf das Ursprungs-, Herkunfts- oder Bestimmungsland zur vorübergehenden Verwendung zugelassen werden.
-71
-
-0.631.21
 1.6
-
-Zollordnung im Allgemeinen
 
 Norm
 
 Die Waren dürfen während ihres Verbleibs im Zollgebiet den für ihre Erhaltung
 erforderlichen Behandlungen unterzogen werden.
+
+70
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+0.631.21
 
 Formalitäten, die vor der Zulassung zur vorübergehenden Verwendung
 zu erfüllen sind
@@ -3711,13 +3705,6 @@ Empfohlene Praktik
 Zur Feststellung der Identität der Waren, die zur vorübergehenden Verwendung
 zugelassen sind, sollte der Zoll nur dann eigene Massnahmen zur Identitätsfeststellung ergreifen, wenn die Handelsmassnahmen nicht genügen.
 
-72
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
 Frist für die Wiederausfuhr
 1.13
 
@@ -3730,7 +3717,13 @@ Empfohlene Praktik
 
 Auf Ersuchen der betroffenen Person und aus Gründen, die der Zoll für stichhaltig
 erachtet, sollte er die ursprünglich festgesetzte Frist verlängern.
+
+71
+
+0.631.21
 1.15
+
+Zollordnung im Allgemeinen
 
 Empfohlene Praktik
 
@@ -3779,12 +3772,6 @@ geltenden Bedingungen und Formalitäten erfüllt sind.
 Empfohlene Praktik
 
 Sind die geltenden Verbote und Einschränkungen für die vorübergehende Verwendung während der Gültigkeitsdauer des Zollpapiers aufgehoben, so sollte der Zoll
-73
-
-0.631.21
-
-Zollordnung im Allgemeinen
-
 einem Antrag auf Beendigung durch Veranlagung zum zollrechtlich freien Verkehr
 stattgeben.
 1.21
@@ -3799,9 +3786,16 @@ Fälle der vorübergehenden Verwendung
 a) Vollständige Befreiung von Einfuhrzöllen und -steuern
 1.22
 
+72
+
 Empfohlene Praktik
 
-Für die in den nachstehenden Anlagen des Übereinkommens vom 26. Juni 19909 über
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+0.631.21
+
+Für die in den nachstehenden Anlagen des Übereinkommens vom 26. Juni 19908 über
 die vorübergehende Verwendung (Übereinkommen von Istanbul) aufgeführten
 Waren sollte die vorübergehende Verwendung unter vollständiger Befreiung von
 Einfuhrzöllen und -steuern gewährt werden:
@@ -3854,21 +3848,19 @@ Waren, die in der empfohlenen Praktik 22 nicht genannt werden, und Waren der
 empfohlenen Praktik 22, die nicht alle Voraussetzungen für eine vollständige Befreiung erfüllen, sollten mindestens unter teilweiser Befreiung von den Einfuhrzöllen
 und -steuern zur vorübergehenden Verwendung zugelassen werden.
 
-9
-
-74
+8
 
 SR 0.631.24
 
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+73
 
 0.631.21
+
+Zollordnung im Allgemeinen
 
 Besondere Anlage J
 
 Besondere Verfahren
-
 Kapitel 1
 Reisende
 Begriffsbestimmungen
@@ -3903,12 +3895,6 @@ dieses Hoheitsgebiet verlässt, sowie
 
 jede Person, die das Hoheitsgebiet eines Staates, in dem sie ihren gewöhnlichen Wohnsitz hat, verlässt («ausreisender Inlandsbewohner») oder ins Hoheitsgebiet ihres Landes zurückkehrt («zurückkehrender Inlandsbewohner»).
 
-75
-
-0.631.21
-
-Zollordnung im Allgemeinen
-
 Grundsätze
 1.1
 
@@ -3916,7 +3902,15 @@ Norm
 
 Die Zollerleichterungen für Reisende richten sich nach den Bestimmungen dieses
 Kapitels und nach denjenigen der Allgemeinen Anlage, sofern diese anwendbar sind.
+
+74
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
 1.2
+
+0.631.21
 
 Norm
 
@@ -3970,21 +3964,18 @@ Der Zoll sollte in Zusammenarbeit mit anderen Dienststellen und den Unternehmen
 die vorgängig eingeholten, wenn möglich international standardisierten Angaben über
 Reisende verwenden, damit die Zollkontrolle der Reisenden und die Veranlagung der
 von ihnen mitgeführten Waren erleichtert werden.
-
-76
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
 1.9
-
-0.631.21
 
 Empfohlene Praktik
 
 Den Reisenden sollte gestattet werden, die mitgeführten Waren mündlich anzumelden. Der Zoll kann jedoch eine schriftliche oder elektronische Zollanmeldung für die
 von den Reisenden mitgeführten Waren verlangen, wenn es sich um gewerbliche Einoder Ausfuhren handelt oder wenn der Wert oder die Menge der Waren die Höchstgrenzen nach innerstaatlichem Recht überschreitet.
+75
+
+0.631.21
 1.10
+
+Zollordnung im Allgemeinen
 
 Norm
 
@@ -4038,12 +4029,6 @@ Empfohlene Praktik
 
 Wenn immer möglich sollten Kredit- oder Bankkarten als Zahlungsmittel für Zolldienstleistungen und für die Bezahlung von Zöllen und Steuern akzeptiert werden.
 
-77
-
-0.631.21
-
-Zollordnung im Allgemeinen
-
 Einreise
 1.16
 
@@ -4051,6 +4036,9 @@ Empfohlene Praktik
 
 Reisende sollten mindestens folgende Mengen an Tabakwaren, Wein, Spirituosen und
 Parfüm frei von Einfuhrzöllen und -steuern einführen können:
+
+76
+
 a)
 
 200 Zigaretten oder 50 Zigarren oder 250 g Rauchtabak oder eine Auswahl
@@ -4063,6 +4051,11 @@ b)
 c)
 
 ¼ Liter Toilettenwasser und 50 g Parfüm.
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+0.631.21
 
 Die Gewährung der für Tabakwaren und alkoholische Getränke vorgesehenen Erleichterungen kann auf Personen ab einem bestimmten Mindestalter beschränkt
 werden; Personen, die häufig die Grenze überschreiten oder sich weniger als
@@ -4106,14 +4099,6 @@ Norm
 Neben der Kleidung, den Toilettenartikeln und anderen offensichtlich persönlichen
 Gegenständen gelten als persönliche Gebrauchsgegenstände von Auslandsbewohnern
 insbesondere:
-
-78
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
 –
 
 persönlicher Schmuck;
@@ -4140,6 +4125,11 @@ tragbare Musikinstrumente;
 
 tragbare Tonwiedergabegeräte, einschliesslich Tonbandgeräte, CD-Player
 und Diktiergeräte mit Kassetten und Discs;
+77
+
+0.631.21
+
+Zollordnung im Allgemeinen
 
 –
 
@@ -4206,13 +4196,7 @@ Norm
 
 Der Treibstoff, der sich im Treibstoffbehälter eines Beförderungsmittels zum privaten
 Gebrauch normalerweise befindet, ist von Einfuhrzöllen und -steuern befreit.
-
-79
-
-0.631.21
 1.25
-
-Zollordnung im Allgemeinen
 
 Norm
 
@@ -4227,7 +4211,15 @@ Empfohlene Praktik
 Der Zoll sollte für die vorübergehende Verwendung von Beförderungsmitteln zum
 privaten Gebrauch von den Auslandsbewohnern weder ein Zollpapier noch eine
 Sicherheit verlangen.
+
+78
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
 1.27
+
+0.631.21
 
 Empfohlene Praktik
 
@@ -4270,14 +4262,6 @@ Norm
 
 Der Zoll verlangt von den Auslandsbewohnern nicht, dass sie ihre Beförderungsmittel
 zum privaten Gebrauch oder ihre persönlichen Gebrauchsgegenstände, die durch
-
-80
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
 Unfall oder höhere Gewalt schwer beschädigt oder zerstört worden sind, wieder
 ausführen.
 
@@ -4294,7 +4278,12 @@ Norm
 
 Reisende dürfen Waren zu gewerblichen Zwecken ausführen, sofern sie die notwendigen Formalitäten erfüllen und die gegebenenfalls fälligen Ausfuhrzölle und -steuern
 entrichten.
+79
+
+0.631.21
 1.35
+
+Zollordnung im Allgemeinen
 
 Norm
 
@@ -4331,11 +4320,6 @@ Empfohlene Praktik
 
 Informationen über Zollerleichterungen für Reisende sollten in der oder den Amtssprachen des betreffenden Landes und in jeder anderen zweckdienlichen Sprache
 verfügbar sein.
-81
-
-0.631.21
-
-Zollordnung im Allgemeinen
 
 Kapitel 2
 Postverkehr
@@ -4348,6 +4332,13 @@ der geltenden Akte des Weltpostvereins;
 F3./E2. «Zollförmlichkeiten für Postsendungen»: alle Vorgänge, die von der betroffenen Partei und vom Zoll im Bereich des Postverkehrs auszuführen sind;
 F4./E5. «Weltpostverein»: die 1874 durch den Vertrag von Bern unter dem Namen
 «Allgemeiner Postverein» gegründete zwischenstaatliche Organisation, die
+80
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+0.631.21
+
 seit 1878 die Bezeichnung «Weltpostverein (UPU)» trägt und seit 1948 eine
 Sonderorganisation der Vereinten Nationen ist;
 F5./E4. «Postdienste»: öffentliche oder private Organisationen, die vom Staat bevollmächtigt sind, internationale Dienstleistungen gemäss der geltenden Akte
@@ -4380,15 +4371,7 @@ Norm
 
 Die Ausfuhr von Waren in Postsendungen ist zulässig, ohne Rücksicht darauf, ob sich
 die Waren im zollrechtlich freien Verkehr oder in einem Zollverfahren befinden.
-
-82
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
 2.5
-
-0.631.21
 
 Norm
 
@@ -4419,14 +4402,16 @@ sie enthalten Waren, die Ausfuhrverboten oder -beschränkungen oder Ausfuhrzöll
 
 sie enthalten Waren, deren Wert die im innerstaatlichen Recht festgelegten
 Beträge übersteigt; oder
+81
 
+0.631.21
 –
+2.8
+
+Zollordnung im Allgemeinen
 
 sie sind für eine auswahl- oder stichprobenweise Zollkontrolle ausgewählt
 worden.
-
-2.8
-
 Empfohlene Praktik
 
 Der Zoll sollte in der Regel keine Gestellung der folgenden eingeführten Postsendungen verlangen:
@@ -4469,11 +4454,6 @@ Einfuhrwaren, die in ein anderes Zollverfahren als in den zollrechtlich freien
 Verkehr übergeführt werden sollen.
 
 In diesen Fällen wird eine besondere Zollanmeldung verlangt.
-83
-
-0.631.21
-
-Zollordnung im Allgemeinen
 
 Transit-Postsendungen
 2.10
@@ -4495,6 +4475,14 @@ Hilfsgütersendungen
 Begriffsbestimmung
 Im Sinne dieses Kapitels bedeuten:
 F1./E1. «Hilfsgütersendungen»
+
+82
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+0.631.21
+
 –
 
 Waren einschliesslich Fahrzeuge oder andere Beförderungsmittel, Lebensmittel, Arzneimittel, Kleider, Decken, Zelte, Häuser in Fertigbauweise, Material für die Klärung oder Speicherung von Wasser oder andere dringend
@@ -4525,13 +4513,6 @@ Geltungsbereich
 Norm
 
 Hilfsgütersendungen werden vom Zoll wie folgt behandelt:
-84
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
 –
 
 Abgabe einer vereinfachten, provisorisch oder unvollständig ausgefüllten
@@ -4566,7 +4547,13 @@ Empfohlene Praktik
 Bei Hilfsgütersendungen sollte darauf verzichtet werden, sie mit Ausfuhrverboten
 oder -beschränkungen wirtschaftlichen Charakters zu belegen; ebenso sollte auf die
 Erhebung der normalerweise fälligen Ausfuhrzölle und -steuern verzichtet werden.
+
+83
+
+0.631.21
 5.6
+
+Zollordnung im Allgemeinen
 
 Empfohlene Praktik
 
@@ -4574,16 +4561,16 @@ Hilfsgüter, die eine Spende an eine anerkannte Organisation darstellen und von 
 Organisation oder unter deren Schirmherrschaft kostenlos abgegeben oder verteilt
 werden, sollten zoll- und steuerfrei eingeführt werden können und nicht mit Einfuhrverboten und -beschränkungen wirtschaftlichen Charakters belegt werden.
 
-85
+84
 
 0.631.21
 
-Zollordnung im Allgemeinen
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
 Besondere Anlage K
 
 Ursprung
-
 Kapitel 1
 Ursprungsregeln
 Begriffsbestimmungen
@@ -4618,9 +4605,6 @@ Norm
 Waren, die in einem Land vollständig gewonnen oder hergestellt worden sind, haben
 Ursprung in diesem Land. Als in einem Land vollständig gewonnen oder hergestellt
 gelten ausschliesslich:
-
-86
-
 a)
 
 mineralische Erzeugnisse, die aus dem Boden des Landes, seinen Hoheitsgewässern oder seinem Meeresgrund gewonnen worden sind;
@@ -4633,11 +4617,6 @@ c)
 
 lebende Tiere, die in dem Land geboren und aufgezogen worden sind;
 
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
 d)
 
 Erzeugnisse, die von in dem Land lebenden Tieren gewonnen worden sind;
@@ -4645,6 +4624,12 @@ Erzeugnisse, die von in dem Land lebenden Tieren gewonnen worden sind;
 e)
 
 Jagdbeute und Fischfänge, die in dem Land erzielt worden sind;
+
+85
+
+0.631.21
+
+Zollordnung im Allgemeinen
 
 f)
 
@@ -4708,22 +4693,26 @@ Empfohlene Praktik
 Nicht als wesentliche Be- oder Verarbeitungsvorgänge sollten Arbeitsvorgänge
 gelten, die nicht oder nur wenig zu den wesentlichen Merkmalen oder Eigenschaften
 der Waren beitragen, insbesondere solche, die ausschliesslich aus einem oder mehreren der folgenden Vorgänge bestehen:
+
+86
+
 a)
 
 Behandlungen, die zur Erhaltung der Waren während ihres Transports oder
 ihrer Lagerung erforderlich sind;
-87
 
-0.631.21
 b)
-
-Zollordnung im Allgemeinen
 
 Behandlungen, die der Verbesserung der Aufmachung oder Handelsgüte der
 Waren oder ihrer Vorbereitung für den Transport dienen, wie das Teilen oder
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+0.631.21
+
 Zusammenstellen von Packstücken, das Zusammenstellen und Einordnen von
 Waren sowie das Umpacken;
-
 c)
 
 einfache Zusammensetzungsarbeiten;
@@ -4772,19 +4761,18 @@ Norm
 Für die Bestimmung des Ursprungs von Waren werden Energie und Brennstoffe,
 Anlagen und Ausrüstung, Maschinen und Werkzeuge, die bei ihrer Be- oder Verarbeitung verwendet werden, nicht berücksichtigt.
 
-88
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
 Regel der direkten Beförderung
 1.12
 
 Empfohlene Praktik
 
 Liegen Bestimmungen vor, die eine direkte Beförderung der Waren ab dem Ursprungsland vorschreiben, so sollten insbesondere aus geografischen Gründen (zum
+87
+
+0.631.21
+
+Zollordnung im Allgemeinen
+
 Beispiel bei Ländern ohne Meeresküste) sowie bei Waren, die in Drittländern unter
 Zollüberwachung verbleiben (zum Beispiel Waren, die auf Ausstellungen oder
 Messen ausgestellt oder in Zolllager verbracht werden), Abweichungen zugelassen
@@ -4818,11 +4806,6 @@ F4./E3. «Ursprungserklärung»: eine geeignete Erklärung über den Ursprung de
 Waren, die bei der Ausfuhr vom Hersteller, Produzenten, Lieferanten, Exporteur oder von einer anderen zuständigen Person auf der Warenrechnung
 oder auf einem anderen die Waren betreffenden Dokument abgegeben wird;
 F5./E4. «Ursprungsnachweis»: ein Ursprungszeugnis, eine beglaubigte Ursprungserklärung oder eine Ursprungserklärung.
-89
-
-0.631.21
-
-Zollordnung im Allgemeinen
 
 Grundsatz
 2.1
@@ -4832,6 +4815,13 @@ Norm
 Die Voraussetzungen, unter denen Nachweise des Ursprungs von Waren verlangt,
 ausgestellt oder erteilt werden, richten sich nach den Bestimmungen dieses Kapitels
 und nach den Bestimmungen der Allgemeinen Anlage, sofern diese anwendbar sind.
+
+88
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+0.631.21
 
 Fälle, in denen ein Ursprungsnachweis erforderlich ist
 2.2
@@ -4882,15 +4872,7 @@ Die Vorschriften für die Fälle, in denen ein Ursprungsnachweis erforderlich is
 sollten, wenn sie einseitig festgelegt worden sind, mindestens alle drei Jahre überprüft
 werden, um festzustellen, ob sie den veränderten Bedingungen in Wirtschaft und
 Handel, die sie erforderlich machten, noch entsprechen.
-
-90
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
 2.5
-
-0.631.21
 
 Empfohlene Praktik
 
@@ -4900,6 +4882,12 @@ haben.
 
 Anwendung und Form der verschiedenen Ursprungsnachweise
 a) Ursprungszeugnis
+
+89
+
+0.631.21
+
+Zollordnung im Allgemeinen
 
 Form und Inhalt
 2.6
@@ -4936,13 +4924,7 @@ Norm
 
 Die Vertragsparteien, die dieses Kapitel annehmen, teilen in der Notifikation ihrer
 Annahme oder später mit, welche Behörden oder Stellen zur Ausstellung von Ursprungszeugnissen befugt sind.
-
-91
-
-0.631.21
 2.10
-
-Zollordnung im Allgemeinen
 
 Empfohlene Praktik
 
@@ -4962,6 +4944,13 @@ b) Andere Nachweise als das Ursprungszeugnis
 Empfohlene Praktik
 
 Wird ein Ursprungsnachweis verlangt, so sollte in den folgenden Fällen eine Ursprungserklärung akzeptiert werden:
+90
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+0.631.21
+
 a)
 
 bei Waren, die in Kleinsendungen an Privatpersonen versandt oder im Gepäck
@@ -4992,13 +4981,6 @@ Im Sinne dieses Kapitels bedeuten:
 F1./E1. «Ursprungszeugnis»: ein bestimmtes Formular, das es ermöglicht, die Identität der Waren festzustellen, und auf dem die zur Ausstellung befugte Behörde oder Stelle ausdrücklich bescheinigt, dass die in dem Zeugnis aufgeführten Waren Ursprung in einem bestimmten Land haben. Das Zeugnis kann
 auch eine Erklärung des Herstellers, Produzenten, Lieferanten, Exporteurs
 oder einer anderen zuständigen Person enthalten;
-92
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
 F2./E2. «beglaubigte Ursprungserklärung»: eine Ursprungserklärung, die von einer
 dazu befugten Behörde oder Stelle beglaubigt ist;
 F3./E3. «Ursprungserklärung»: eine geeignete Erklärung über den Ursprung der
@@ -5013,6 +4995,12 @@ Norm
 
 Die Voraussetzungen für die Gewährung von Amtshilfe bei der Kontrolle der Ursprungsnachweise richten sich nach den Bestimmungen dieses Kapitels und nach
 denjenigen der Allgemeinen Anlage, sofern diese anwendbar sind.
+
+91
+
+0.631.21
+
+Zollordnung im Allgemeinen
 
 Gegenseitigkeit
 3.2
@@ -5051,13 +5039,7 @@ Norm
 Kontrollgesuche im Sinne von Stichproben nach der oben genannten empfohlenen
 Praktik 3 Buchstabe c sind als solche zu formulieren und beschränken sich auf das
 erforderliche Minimum für die Gewährleistung einer angemessenen Kontrolle.
-
-93
-
-0.631.21
 3.5
-
-Zollordnung im Allgemeinen
 
 Norm
 
@@ -5086,7 +5068,15 @@ Norm
 Erhält die zuständige Behörde von einer Vertragspartei, die dieses Kapitel angenommen hat, ein Ersuchen um Kontrolle, so leistet sie dem Begehren Folge, indem sie
 die angeforderte Kontrolle selber vornimmt oder die Abklärungen entweder anderen
 Verwaltungsbehörden oder befugten Stellen überträgt.
+
+92
+
+Änderung des int. Übereink. zur
+Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
 3.7
+
+0.631.21
 
 Norm
 
@@ -5117,13 +5107,6 @@ Das Kontrollersuchen ist kein Hinderungsgrund für eine Freigabe der Waren, sofe
 diese nicht mit Einfuhrverboten oder -beschränkungen belegt sind und kein Verdacht
 auf Fälschung besteht.
 
-94
-
-Änderung des int. Übereink. zur
-Vereinfachung und Harmonisierung der Zollverfahren. Prot.
-
-0.631.21
-
 Verschiedene Bestimmungen
 3.11
 
@@ -5148,7 +5131,7 @@ Entgegennahme von Kontrollersuchen berechtigt sind, und geben die Adresse dem
 Generalsekretär des Rates bekannt. Der Generalsekretär des Rates leitet die entsprechenden Informationen an die anderen Vertragsparteien weiter, die dieses Kapitel
 angenommen haben.
 
-95
+93
 
 0.631.21
 
@@ -5186,7 +5169,7 @@ Zeichen und Nummern:
 Anzahl und Art der Packstücke:
 Warenbezeichnung
 
-96
+94
 
 6. Gross weight
 Poids brut
@@ -5235,7 +5218,7 @@ Rechtsgültige Unterschrift
 ……………………………………………
 ……………………………………………
 
-97
+95
 
 0.631.21
 
@@ -5276,7 +5259,8 @@ ersetzt werden, unter Umständen gefolgt vom Namen des Bestimmungslandes.
 Feld Nr. 4: Dieses Feld kann insbesondere von der ausstellenden Behörde mit
 allfälligen zusätzlichen Informationen über das Beförderungsmittel, den
 Transportweg usw. ergänzt werden.
-98
+
+96
 
 Änderung des int. Übereink. zur
 Vereinfachung und Harmonisierung der Zollverfahren. Prot.
@@ -5303,7 +5287,7 @@ usw.). Der genaue Wortlaut des Textes liegt im Ermessen der ausstellenden Behör
 Beispiel. Unter Umständen kann dieses Feld auch eine unterzeichnete
 Erklärung des Exporteurs (oder des Lieferanten oder Herstellers) enthalten.
 
-99
+97
 
 0.631.21
 
@@ -5316,6 +5300,9 @@ einzuhalten sind
 Die Regeln für die Ausstellung des Ursprungszeugnisses und des allfälligen Antrags
 liegen, unter Berücksichtigung der vorgängigen Hinweise, im Ermessen der innerstaatlichen Behörden. Es könnte vielleicht dennoch notwendig sein, unter anderem
 die folgenden Bestimmungen vorzusehen:
+
+98
+
 1.
 
 Das Formular kann auf jede Art und Weise ausgefüllt werden, vorausgesetzt,
@@ -5338,15 +5325,13 @@ Ergänzung verunmöglicht wird.
 Falls es das Exportgeschäft verlangt, können neben dem Original eine oder
 mehrere Kopien erstellt werden.
 
-100
-
 0.631.21
 
 Änderung des int. Übereink. zur
 Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
-Geltungsbereich des revidierten Übereinkommens von Kyoto,
-am 19. Juli 201610
+Geltungsbereich des revidierten Übereinkommens von Kyoto, am
+18. September 20179
 Vertragsstaaten
 
 Ratifikation
@@ -5359,6 +5344,7 @@ Inkrafttreten
 Ägypten
 Albanien
 Algerien
+Angola
 Argentinien
 Armenien
 Aserbaidschan
@@ -5367,6 +5353,7 @@ Bahrain
 Bangladesch
 Belarus
 Belgien
+Benin
 Bhutan
 Botsuana
 Bulgarien
@@ -5389,8 +5376,6 @@ Irland
 Island
 Italien
 Japan
-Jemen
-Jordanien
 
 8. Januar
 2008 B
@@ -5398,6 +5383,8 @@ Jordanien
 2013 B
 26. Juni
 1999 U
+23. Februar
+2017 B
 19. Juni
 2015 B
 19. Juli
@@ -5413,6 +5400,8 @@ Jordanien
 2011 B
 30. April
 2004 U
+5. Januar
+2017 B
 15. September 2014 B
 26. Juni
 2006 B
@@ -5444,8 +5433,8 @@ Jordanien
 3. November 2005 B
 22. August
 2014 B
-20. Juli
-2011 B
+23. Februar
+2016 B
 30. April
 2004 U
 8. Oktober
@@ -5454,15 +5443,14 @@ Jordanien
 2004 U
 26. Juni
 2001 U
-27. Juni
-2013 B
-8. Dezember 2006 B
 
 8. April
 2008
 4. September 2013
 3. Februar
 2006
+23. Mai
+2017
 19. September 2015
 19. Oktober
 2013
@@ -5477,6 +5465,8 @@ Jordanien
 2011
 3. Februar
 2006
+5. April
+2017
 15. Dezember 2014
 26. September 2006
 3. Februar
@@ -5506,8 +5496,8 @@ Jordanien
 3. Februar
 2006
 22. November 2014
-20. Oktober
-2011
+23. Mai
+2016
 3. Februar
 2006
 8. Januar
@@ -5516,17 +5506,14 @@ Jordanien
 2006
 3. Februar
 2006
-27. September 2013
-8. März
-2007
 
-10
+9
 
-AS 2007 2431, 2011 3551, 2012 411, 2014 93 und 2016 2765.
+AS 2007 2431, 2011 3551, 2012 411, 2014 93, 2016 2765, 2017 5075.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
 (www.eda.admin.ch/vertraege).
 
-101
+99
 
 0.631.21
 
@@ -5541,6 +5528,8 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Jemen
+Jordanien
 Kambodscha
 Kamerun
 Kanada
@@ -5551,6 +5540,8 @@ Kenia
 Korea (Süd-)
 Kroatien
 Kuba
+Kuwait
+Laos
 Lesotho
 Lettland
 Litauen
@@ -5567,6 +5558,7 @@ Mongolei
 Montenegro
 Mosambik
 Namibia
+Nepal
 Neuseeland
 Niederlande
 Niger
@@ -5579,12 +5571,10 @@ Papua-Neuguinea
 Philippinen*
 Polen
 Portugal
-Ruanda
-Rumänien
-Russland
-Sambia
-Saudi-Arabien
 
+27. Juni
+2013 B
+8. Dezember 2006 B
 28. Juni
 2014 B
 18. November 2014 B
@@ -5602,6 +5592,10 @@ Saudi-Arabien
 2. November 2005 B
 26. Juni
 2009 B
+14. April
+2017 B
+16. Juli
+2016 B
 15. Juni
 2000 U
 20. September 2001
@@ -5631,6 +5625,8 @@ Saudi-Arabien
 2012 B
 3. Februar
 2006 B
+3. Februar
+2017 B
 7. Juli
 2000 B
 30. April
@@ -5655,16 +5651,10 @@ Saudi-Arabien
 2004
 15. April
 2005 B
-21. November 2011 B
-22. Februar
-2011 B
-4. April
-2011 B
-1. Juli
-2006
-4. Mai
-2011 B
 
+27. September 2013
+8. März
+2007
 28. September 2014
 18. Februar
 2015
@@ -5680,6 +5670,10 @@ Saudi-Arabien
 3. Februar
 2006
 26. September 2009
+14. Juli
+2017
+16. Oktober
+2016
 3. Februar
 2006
 3. Februar
@@ -5707,6 +5701,8 @@ Saudi-Arabien
 2012
 3. Februar
 2006
+3. Mai
+2017
 3. Februar
 2006
 3. Februar
@@ -5729,18 +5725,8 @@ Saudi-Arabien
 2006
 3. Februar
 2006
-21. Februar
-2012
-22. Mai
-2011
-4. Juli
-2011
-1. Oktober
-2006
-4. August
-2011
 
-102
+100
 
 0.631.21
 
@@ -5756,6 +5742,13 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Ruanda
+Rumänien
+Russland
+Sambia
+Samoa
+São Tomé und Príncipe
+Saudi-Arabien
 Schweden
 Schweiz
 Senegal
@@ -5782,6 +5775,19 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
+21. November 2011 B
+22. Februar
+2011 B
+4. April
+2011 B
+1. Juli
+2006
+27. Oktober
+2016 B
+8. Mai
+2017 B
+4. Mai
+2011 B
 30. April
 2004 U
 26. Juni
@@ -5829,6 +5835,20 @@ Zypern
 25. Oktober
 2004
 
+21. Februar
+2012
+22. Mai
+2011
+4. Juli
+2011
+1. Oktober
+2006
+27. Januar
+2017
+8. August
+2017
+4. August
+2011
 3. Februar
 2006
 3. Februar
@@ -5875,13 +5895,13 @@ Zypern
 
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003
-Bern, bezogen werden.
+und englischen Texte können auf der Internetseite der Weltzollorganisation:
+www.wcoomd.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
-103
+101
 
 0.631.21
 
-104
+102
 
 Zollordnung im Allgemeinen
