@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.310.1"
 title: "Règlement d'études et d'examens de la Faculté des lettres et sciences humaines"
 lang: "fr"
-version: "2016-09-20"
-source: "https://www.lexfind.ch/tolv/60861/fr"
+version: "2017-09-19"
+source: "https://www.lexfind.ch/tolv/60863/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11516"
 format: "pdf"
 ---
@@ -19,11 +19,11 @@ d'études et d'examens de la Faculté des lettres et
 sciences humaines
 
 Etat au
-20 septembre 2016
+19 septembre 2017
 
 Le Conseil de faculté,
-vu les articles 36, alinéa 2, et 70, alinéa 2 de la loi sur l'Université (LU), du 5
-novembre 20021);
+vu les articles 32, alinéa 2 et 71, alinéa 2 de la loi sur l’Université (LUNE), du 2
+novembre 20161);
 sur la proposition du décanat de la Faculté des lettres et sciences humaines,
 arrête:
 
@@ -31,7 +31,7 @@ TITRE I
 Dispositions générales
 Objet
 
-Article premier 1Le présent règlement fixe les conditions et la procédure
+Article premier2) 1Le présent règlement fixe les conditions et la procédure
 d'obtention du Bachelor of Arts en lettres et sciences humaines (Bachelor of
 Arts, ci-après: Bachelor), du Master of Arts en lettres et sciences humaines et
 du Master of Arts en sciences sociales (Master of Arts, ci-après: Master),
@@ -39,10 +39,9 @@ délivrés par l'Université de Neuchâtel (ci-après: l'Université), sur propo
 la Faculté des lettres et sciences humaines (ci-après: la Faculté).
 2
 
-La Faculté peut proposer, avec une ou plusieurs facultés suisses ou
-étrangères, des cursus d'études conduisant à la délivrance de titres communs
-ou en collaboration. Les conventions sont ratifiées conformément à l’article 17,
-alinéas 1, 5 et 6 LU.
+La Faculté peut proposer au rectorat des cursus d'études conduisant à la
+délivrance de titres communs ou en collaboration avec une ou plusieurs
+facultés suisses ou étrangères, conformément à l’article 71, alinéa 4 LUNE.
 3
 
 La Faculté peut également proposer des cursus de Master professionnalisant
@@ -70,12 +69,14 @@ Par "plan d’études", il faut entendre l’énoncé de la structure et du cont
 d’un programme d’études; y sont définies les prestations générales requises et
 les conditions d’obtention des crédits ECTS (European Credit Transfer
 System).
-
 o
 
 FO 2015 N 38
 1)
-RSN 416.10
+Teneur selon A du 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017; RSN
+416.100
+2)
+Teneur selon A du 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
 
 1
 
@@ -225,7 +226,7 @@ chronologique. Pour un cours avancé, l’enseignant ou l’enseignante peut
 exiger un certain nombre de prérequis.
 Types de piliers
 
-Art. 102) 1Le pilier principal comporte 70 crédits. Il peut être renforcé à
+Art. 103) 1Le pilier principal comporte 70 crédits. Il peut être renforcé à
 hauteur de 20 crédits. Il s’agit alors d’un pilier principal renforcé. Le plan
 d’études du pilier principal, renforcé ou non, est prévu sur six semestres.
 2
@@ -234,7 +235,7 @@ Le pilier secondaire comporte 40 crédits. Les enseignements du pilier
 secondaire sont en principe suivis dès le troisième semestre. Le plan d’études
 du pilier secondaire est prévu sur quatre semestres.
 
-2)
+3)
 
 Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
 
@@ -251,9 +252,9 @@ Abrogé.
 
 Latin
 
-Art. 11 1Un module de 10 crédits obligatoires d’initiation au latin est prévu
-dans le plan d’études de première année de certains piliers. Dans les cas
-prévus par les plans d’études, le grec peut se substituer au latin.
+Art. 114) 1Dix crédits obligatoires d’initiation au latin sont prévus dans le plan
+d’études de première année de certains piliers. Dans les cas prévus par les
+plans d’études, le grec peut se substituer au latin.
 2
 
 Si les deux piliers principaux (respectivement les deux piliers principaux et le
@@ -262,7 +263,7 @@ crédits dans chacun des piliers principaux, sous réserve de l’alinéa 3.
 3
 
 Si l’un des piliers principaux choisis est "Civilisations et langues de l’Antiquité
-et du Moyen Âge", les 10 crédits du module de latin sont validés dans ce pilier.
+et du Moyen Âge", les 10 crédits de latin sont validés dans ce pilier.
 4
 
 Un étudiant ou une étudiante au bénéfice d'un titre avec latin au début de ses
@@ -308,7 +309,7 @@ discipline "logopédie".
 Organisation du
 cursus
 
-3)
+5)
 
 1
 
@@ -317,10 +318,12 @@ Le Master comprend dans tous les cas un pilier principal de 60
 crédits, dont un mémoire de Master de 30 crédits. Le reste des crédits est
 réparti comme suit:
 1. Pour le Master à 90 crédits, un bloc à choix parmi:
-3)
+4)
+5)
 
 4
 
+Teneur selon A du 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
 Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
 
 416.310.1
@@ -373,10 +376,10 @@ règlements spéciaux ratifiés par le rectorat.
 Mémoire de
 Master
 
-Art. 17 1Avant la fin de ses études de Master, l’étudiant ou l’étudiante
+Art. 176) 1Avant la fin de ses études de Master, l’étudiant ou l’étudiante
 présente un mémoire sur un sujet de son choix, dans le cadre du pilier
-principal. Le sujet doit préalablement être agréé par un enseignant ou une
-enseignante, titulaire du doctorat, qui fonctionnera comme directeur ou
+principal. Le sujet doit préalablement être agréé par une personne, titulaire du
+doctorat, intervenant dans le cursus, qui fonctionnera comme directeur ou
 directrice de mémoire.
 2
 
@@ -395,6 +398,9 @@ La note est attribuée à l’issue de la soutenance et tient compte de la
 prestation écrite et orale de l’étudiant ou l’étudiante. Toute note inférieure à 4
 constitue un échec et implique une nouvelle rédaction et une nouvelle
 soutenance du mémoire conformément à la procédure du présent article.
+6)
+
+Teneur selon A du 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
 
 5
 
@@ -463,7 +469,7 @@ Descriptif de cours Art. 21
 416.310.1
 Modules
 
-Art. 224) 1Les plans d’études peuvent comporter des modules, dont la taille ne
+Art. 227) 1Les plans d’études peuvent comporter des modules, dont la taille ne
 peut excéder 20 crédits.
 2
 
@@ -494,7 +500,7 @@ Inscription aux enseignements et retrait des enseignements
 Inscription aux
 enseignements
 
-Art. 245) 1L’inscription aux enseignements est obligatoire. Seule l’inscription
+Art. 248) 1L’inscription aux enseignements est obligatoire. Seule l’inscription
 effectuée sur l’outil de gestion IS-Academia fait foi. Elle doit être effectuée au
 plus tard durant la quatrième semaine suivant le début de l’enseignement
 concerné. Les plans d’études peuvent prévoir des exceptions, notamment pour
@@ -510,7 +516,7 @@ qui les dispense.
 Retrait d’un
 l’enseignement
 
-Art. 256) 1Le retrait d’un enseignement est possible moyennant un avis écrit
+Art. 259) 1Le retrait d’un enseignement est possible moyennant un avis écrit
 qui doit parvenir au secrétariat de la Faculté au plus tard 21 jours avant la fin
 des cours.
 2
@@ -527,11 +533,11 @@ crédits
 Modes
 d’évaluation
 
-Art. 267) 1Chaque enseignement fait l’objet d’une évaluation dont la forme est
+Art. 2610) 1Chaque enseignement fait l’objet d’une évaluation dont la forme est
 précisée dans les plans d’études et dans le descriptif des cours. Il peut s’agir:
-4)
-5)
-6)
+7)
+8)
+9)
 
 Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
 Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
@@ -570,7 +576,7 @@ Art. 27 Aucune évaluation ne peut être répétée plus d'une fois.
 
 Notes
 
-Art. 288) 1L’échelle de notation va de 1 (la plus mauvaise) à 6 (la meilleure).
+Art. 2811) 1L’échelle de notation va de 1 (la plus mauvaise) à 6 (la meilleure).
 Seule la fraction 0.5 est admise. Une note inférieure à 4 représente une
 prestation insuffisante.
 2
@@ -587,8 +593,8 @@ celle-ci.
 Session
 d’examens
 
-Art. 309) 1Les sessions ordinaires d’examens ont lieu trois fois par année. Les
-trois sessions sont organisées par la Faculté.
+Art. 3012) 1Les sessions ordinaires d’examens ont lieu trois fois par année.
+Les trois sessions sont organisées par la Faculté.
 En début d’année universitaire, le décanat annonce les dates de sessions
 d’examens et les délais à respecter pour demander le report d’un examen de
 session au sens de l’article 34, alinéa 2.
@@ -621,15 +627,15 @@ L'examen est évalué par un jury de deux membres au moins, dont la ou les
 personne(s) titulaire(s) de l'enseignement ou des enseignements concerné(s).
 Un membre du jury au moins doit être titulaire d’un doctorat.
 
-7)
-8)
-9)
+10)
+
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+12)
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+11)
 
 8
-
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
 
 416.310.1
 4
@@ -639,12 +645,8 @@ d’enseignement concerné, l’autre membre du jury est désigné par le décan
 sur proposition et avec l’accord de la personne titulaire de l’enseignement.
 Examens écrits
 
-Art. 32
-
-1
-
-Les examens écrits durent 1, 2 ou 4 heures.
-
+Art. 3213) 1Les examens écrits durent au moins 1 heure, mais n’excèdent pas
+4 heures.
 2
 
 L’examen a lieu en français, dans la langue de l’enseignement ou dans une
@@ -661,7 +663,7 @@ Un membre du jury au moins doit être titulaire d’un doctorat.
 Evaluations
 internes
 
-Art. 3310) 1Les évaluations internes sont organisées dans le cadre d’un
+Art. 3314) 1Les évaluations internes sont organisées dans le cadre d’un
 enseignement. Les modalités d’évaluation (dates, délais, etc.) sont clairement
 inscrites dans les descriptifs des cours.
 2
@@ -677,7 +679,7 @@ CHAPITRE 4
 Modalités concernant les examens et les évaluations internes
 Principes
 
-Art. 3411) 1Tout étudiant ou toute étudiante inscrit-e à un enseignement est
+Art. 3415) 1Tout étudiant ou toute étudiante inscrit-e à un enseignement est
 obligatoirement inscrit-e à l’évaluation correspondante suivant immédiatement
 la fin de cet enseignement, sous réserve de l’alinéa 2.
 2
@@ -698,35 +700,40 @@ Répétition d’un
 examen de
 session
 
-Art. 3512) 1La répétition d’un examen de session peut être différée pour autant
-que celui-ci soit passé dans l’une des trois sessions qui suit l’enseignement.
+Art. 3516) 1La répétition d’un examen de session peut être différée pour autant
+que celui-ci soit passé au plus tard dans la troisième session suivant
+l’enseignement.
 2
 
 L’étudiant ou l’étudiante doit veiller à s’inscrire à la répétition d’un examen de
 session.
+13)
+
+Teneur selon A du 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+15)
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+16)
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016 et A du
+11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
+14)
+
+9
+
+416.310.1
 Obligation liée à
 une évaluation
 interne
 
 Art. 36 Toute personne inscrite à un enseignement dont l’évaluation est
 prévue sous forme d’une évaluation interne a l’obligation de la passer
-10)
-
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-12)
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-11)
-
-9
-
-416.310.1
 conformément aux dispositions décrites dans le descriptif des cours,
 notamment dans les délais indiqués par celui-ci, sous peine d’échec.
+
 Répétition d’une
 évaluation interne
 
-Art. 3713) La répétition d’une évaluation interne se fait d’entente avec
+Art. 3717) La répétition d’une évaluation interne se fait d’entente avec
 l’enseignant ou l’enseignante concerné-e dans les délais prévus à l’article 33,
 alinéa 2, selon les modalités définies dans le descriptif des cours.
 
@@ -744,7 +751,9 @@ Les notes des examens qui auraient été passés avant la survenance du juste
 motif sont maintenues.
 1
 Absence pour
-Art. 39 Toute absence à une évaluation interne doit être justifiée sans délai
+Art.
+39
+Toute absence à une évaluation interne doit être justifiée sans délai
 justes motifs à une
 évaluation interne au décanat, sous peine d’échec. Seuls des justes motifs tels que par ex.
 
@@ -760,7 +769,7 @@ CHAPITRE 5
 Fraude
 Fraude
 
-Art. 4014) 1Toute fraude à un examen entraîne l’échec à tous les examens
+Art. 4018) 1Toute fraude à un examen entraîne l’échec à tous les examens
 inscrits à la session concernée, y compris ceux déjà présentés et quel que soit
 leur résultat.
 2
@@ -781,46 +790,45 @@ l’évaluation d’un
 enseignement
 isolé
 
-Art. 4115) 1L’évaluation d’un enseignement isolé est réussie lorsque sa note
+Art. 4119) 1L’évaluation d’un enseignement isolé est réussie lorsque sa note
 est égale ou supérieure à 4 ou que l’appréciation attribuée est "réussi". Elle est
 alors considérée comme acquise et ne peut être répétée.
-2
 
-Une note inférieure à 4 à l’évaluation d’un enseignement isolé constitue un
-échec. Dans ce cas, elle doit être répétée conformément à l’article 35, s’il s’agit
-d’un examen de session ou à l’article 37, s’il s’agit d’une évaluation interne.
-
-13)
+17)
 
 Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
 Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-15)
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-14)
+19)
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016 et A du
+11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
+18)
 
 10
 
 416.310.1
+2
+
+Une note inférieure à 4 ou la mention "échec" à l’évaluation d’un
+enseignement isolé ne peut pas être compensée et constitue un échec. Dans
+ce cas, elle doit être répétée conformément à l’article 35, s’il s’agit d’un
+examen de session ou à l’article 37, s’il s’agit d’une évaluation interne.
 3
 
-Toute évaluation dont la note est inférieure à 3 ou dont l’appréciation est
-"échec" ne peut être compensée et doit être répétée. Elle entraîne l’échec au
-module dont elle fait partie, indépendamment de la moyenne de celui-ci.
+Abrogé.
+
 Réussite de
 l’évaluation d’un
 enseignement au
 sein d’un module
 
-Art. 4216) 1L’évaluation d’un enseignement au sein d’un module est réussie
+Art. 4220) 1L’évaluation d’un enseignement au sein d’un module est réussie
 lorsque sa note est égale ou supérieure à 4. Elle est alors considérée comme
 acquise et ne peut être répétée.
 2
 
-Une note inférieure à 4 à l’évaluation d’un enseignement au sein d’un module
-doit être répétée, conformément à l’article 35, s’il s’agit d’un examen de
-session ou à l’article 37, s’il s’agit d’une évaluation interne. La meilleure des
-deux notes ainsi obtenue devient définitive et est prise en compte pour le
-calcul de la moyenne du module.
+Toute évaluation au sein d'un module ayant obtenu une note inférieure à 4 ou
+la mention "échec" doit être répétée, conformément à l’article 35, s’il s’agit d’un
+examen de session ou à l’article 37, s’il s’agit d’une évaluation interne.
 3
 
 En dérogation à l’alinéa précédent, si le module peut être réussi au sens de
@@ -830,7 +838,8 @@ nécessairement être répétée.
 
 Un module est réussi si la moyenne des notes définitives qui le composent,
 pondérée par le nombre de crédits attribués aux enseignements, est de 4 au
-moins et si aucune note définitive n’est inférieure à 3.
+moins et si aucune évaluation n'a obtenu une note inférieure à 3 ou la mention
+"échec".
 5
 
 La moyenne d'un module est calculée au centième et n’est pas arrondie. Les
@@ -839,14 +848,14 @@ notées.
 Obtention de la
 mention "échec"
 
-Art. 4317) Obtient la mention "échec", l’étudiant ou l’étudiante qui:
+Art. 4321) Obtient la mention "échec", l’étudiant ou l’étudiante qui:
 a) ne se présente pas, sans justes motifs, à une évaluation à laquelle il ou elle
 est inscrit-e;
 b) ne réussit pas une évaluation non notée;
 c) se rend coupable de fraude ou de plagiat.
 
-Section 2: Obtention du titre18)
-Art. 4419)
+Section 2: Obtention du titre22)
+Art. 4423)
 Obtention du titre
 
 Art. 45 1Le Bachelor est décerné à toute personne remplissant les conditions
@@ -860,21 +869,23 @@ c) avoir obtenu une moyenne générale de 4 au moins.
 Le Master est décerné à toute personne remplissant les conditions suivantes:
 
 a) être immatriculée en Master;
-b) avoir acquis au moins 90 crédits (respectivement 120 crédits), dans le
-respect des dispositions du présent règlement;
-16)
 
+20)
+
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016 et A du
+11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
+21)
 Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+22)
 Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-18)
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-19)
+23)
 Abrogé par A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-17)
 
 11
 
 416.310.1
+b) avoir acquis au moins 90 crédits (respectivement 120 crédits), dans le
+respect des dispositions du présent règlement;
 c) avoir obtenu une moyenne générale de 4 au moins.
 3
 
@@ -914,9 +925,10 @@ Section 3: Elimination et procédure d’évaluation spéciale
 Elimination d’un
 pilier
 
-Art. 4720) 1Est éliminée d'un pilier toute personne qui échoue deux fois à un
+Art. 4724) 1Est éliminée d'un pilier toute personne qui échoue deux fois à un
 enseignement isolé obligatoire ou qui ne satisfait pas aux conditions de
-réussite d’un module au sens de l’article 42.
+réussite d’un module au sens de l’article 42, sous réserve des conditions de
+réussite différentes prévues dans des enseignements suivis hors faculté.
 2
 
 L'étudiant ou l’étudiante éliminé-e d'un pilier peut en changer conformément à
@@ -946,6 +958,15 @@ Art. 49 1A la fin de chaque session d’examens, le décanat organise une
 consultation afin d’apprécier, sur la base de l’ensemble des notes, les cas
 limites pour les personnes qui se trouvent en situation éliminatoire au sens de
 l’article 48.
+
+24)
+
+12
+
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016 et A du
+11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
+
+416.310.1
 2
 
 Le décanat convoque au besoin les membres du corps professoral concernés
@@ -954,13 +975,6 @@ qui doivent se tenir à disposition.
 
 Après consultation du jury de l’examen, le décanat peut corriger le résultat en
 faveur de l’étudiant ou de l’étudiante.
-20)
-
-12
-
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-
-416.310.1
 4
 
 Les membres du corps professoral n'ont aucune compétence pour modifier de
@@ -970,7 +984,7 @@ Section 4: Communication des résultats, remise du titre et mention
 Communication
 des résultats
 
-Art. 5021) 1La notification des résultats se fait par voie électronique à la fin de
+Art. 5025) 1La notification des résultats se fait par voie électronique à la fin de
 chaque session et vaut décision.
 2
 
@@ -978,7 +992,7 @@ Les décisions d’élimination de pilier ou de cursus sont communiquées par
 courrier postal recommandé, accompagné du relevé de notes.
 Remise du titre
 
-Art. 5122) 1Le titre correspondant est conféré à toute personne remplissant
+Art. 5126) 1Le titre correspondant est conféré à toute personne remplissant
 toutes les conditions de réussite conformément à l'article 45.
 2Le
 
@@ -992,7 +1006,7 @@ jusqu'à la remise du titre et du Supplément au diplôme.
 Supplément au
 diplôme
 
-Art. 5223) Un Supplément au diplôme, contenant un descriptif du cursus
+Art. 5227) Un Supplément au diplôme, contenant un descriptif du cursus
 d’études suivi avec succès par l’étudiant ou l’étudiante est délivré en même
 temps que le titre. Pour le Master, il indique également la ou les orientation(s)
 ou spécialisation(s) choisie(s) pour chaque pilier ainsi que le titre du mémoire
@@ -1021,21 +1035,21 @@ La demande d'équivalences doit être faite au moment de l'inscription dans le
 cursus d'études. Elle doit contenir les éléments suivants:
 a) un descriptif des prestations d'études effectuées dans l'établissement
 d'origine pour lesquelles une équivalence est demandée;
-b) les crédits obtenus et, s'il y a lieu, la note obtenue;
-c) l'indication de l'échelle des notes et de la limite de suffisance dans
-l'établissement d'origine;
 
-21)
+25)
 
 Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
 Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-23)
+27)
 Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-22)
+26)
 
 13
 
 416.310.1
+b) les crédits obtenus et, s'il y a lieu, la note obtenue;
+c) l'indication de l'échelle des notes et de la limite de suffisance dans
+l'établissement d'origine;
 d) l’indication des prestations d'études correspondant, dans la Faculté, à celles
 pour lesquelles l'étudiant ou l’étudiante souhaite faire valoir une
 équivalence;
@@ -1048,11 +1062,11 @@ Les équivalences accordées sont validées en crédits et, pour autant qu’ell
 le soient dans la faculté d’origine, notées. Le cas échéant, pour les résultats
 formulés dans un système de notation différent de celui défini dans le présent
 règlement, le décanat a pouvoir de décision.
-4Les
-
 personnes au bénéfice d’un titre délivré par l’Institut de langue et
 civilisation françaises de l’Université de Neuchâtel peuvent, sur demande,
 obtenir les équivalences suivantes dans le cadre du Bachelor:
+4Les
+
 a) 90 crédits, à faire valoir comme pilier principal renforcé, au sens de l’article
 10, alinéa 1 pour les titulaires du Diplôme pour l’enseignement du français
 langue étrangère;
@@ -1079,37 +1093,36 @@ considérées comme réussies.
 
 TITRE V
 Dispositions finales et transitoires
-Procédure et voies Art. 56 1Les mesures prises en application du présent règlement font l’objet
+Procédure et voies Art. 5628) 1Les mesures prises en application du présent règlement font l’objet
 de droit
 
 d’une décision du décanat.
 2
 
 Au surplus, sont applicables les règles de procédure de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197924).
+et la juridiction administratives (LPJA), du 27 juin 197929).
 3
 
-Les décisions prises en application du présent règlement peuvent faire l’objet
-d’un recours au rectorat, conformément à l’article 80 de la loi sur l’Université,
-du 5 novembre 2002.
+Les décisions prises en application du présent règlement sont considérées
+comme des décisions de faculté au sens des articles 98 et 99 de la LUNE.
 Dispositions
 finales
 
 Art. 57 1Le présent règlement entre en vigueur au début de l’année
 académique 2016-2017, soit le 20 septembre 2016.
-2
-
-Il abroge et remplace le règlement d’études et d’examens de la Faculté des
-lettres et sciences humaines, du 24 février 201025).
-24)
-25)
+28)
+29)
 
 14
 
+Teneur selon A du 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
 RSN 152.130
-FO 2010 N° 31
 
 416.310.1
+2
+
+Il abroge et remplace le règlement d’études et d’examens de la Faculté des
+lettres et sciences humaines, du 24 février 201030).
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -1117,7 +1130,7 @@ neuchâteloise.
 Dispositions
 transitoires
 
-Art. 5826) 1Les étudiants et étudiantes qui auront validé 120 crédits ECTS dans
+Art. 5831) 1Les étudiants et étudiantes qui auront validé 120 crédits ECTS dans
 le cadre de leur cursus de Bachelor ou 60 respectivement 90 crédits ECTS
 dans le cadre de leur cursus de Master à 90 respectivement 120 crédits ECTS
 au début de l’année académique 2016-2017, pourront, sur demande écrite
@@ -1154,7 +1167,7 @@ sociales, selon les termes de l’article 15.
 
 Ratifié par le rectorat le 29 juin 2015
 
-Disposition transitoire liée à la modification du 10 mai 201627)
+Disposition transitoire liée à la modification du 10 mai 201632)
 Les articles 41 et 42 du présent arrêté ne sont pas applicables aux étudiants et
 étudiantes qui ont été autorisés à rester au bénéfice de trois tentatives au sens
 de l’article 58. Les conditions de réussite des articles 36, 38 et 43, alinéa 1 du
@@ -1163,11 +1176,12 @@ de répétition de l’évaluation d’un enseignement au sein d’un module, ce
 étudiants ne pourront pas choisir la meilleure des notes obtenues. S’ils
 répètent une note comprise entre 3 et 4, seule la nouvelle note obtenue est
 prise en considération, la précédente étant considérée comme un échec.
+30)
 
-26)
-27)
-
+FO 2010 N° 31
 Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+32)
 FO 2016 N° 25
+31)
 
 15
