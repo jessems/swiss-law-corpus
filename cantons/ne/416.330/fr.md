@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.330"
 title: "Règlement d'études et d'examens de la faculté de droit"
 lang: "fr"
-version: "2015-09-14"
-source: "https://www.lexfind.ch/tolv/53760/fr"
+version: "2017-09-19"
+source: "https://www.lexfind.ch/tolv/53761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10108"
 format: "pdf"
 ---
@@ -18,13 +18,12 @@ Règlement
 d'études et d'examens de la faculté de droit
 
 Etat au
-14 septembre 2015
+19 septembre 2017
 
 Le Conseil de faculté,
-vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l’Université (LU), du 5
-novembre 20021);
-vu l’arrêté I du rectorat concernant les mesures transitoires dues à
-l’introduction du système de Bologne, du 16 juin 20032),
+vu les articles 32, alinéa 2, et 71, alinéa 2, de la loi sur l’Université (LUNE), du
+2 novembre 20161);
+…2),
 arrête:3)
 
 CHAPITRE PREMIER
@@ -44,10 +43,9 @@ Il détermine en outre les dispositions communes à ces différents grades et
 titres (chapitre 5) et règle la procédure et les voies de recours (chapitre 6).
 3
 
-La faculté peut, dans le cadre de l'article 17, alinéa 5, de la loi sur l'Université,
-du 5 novembre 2002, convenir avec une ou d'autres facultés (suisses ou
-étrangères) de plans d'études aboutissant à la délivrance de titres communs
-ou coordonnés.
+La Faculté peut proposer au rectorat des cursus d'études conduisant à la
+délivrance de titres communs ou en collaboration avec une ou plusieurs
+facultés suisses ou étrangères, conformément à l’article 71, alinéa 4 LUNE.
 4
 
 Dans le cadre du master, la faculté peut prévoir des orientations particulières,
@@ -61,25 +59,27 @@ l'article premier, alinéa 1.
 
 Il s'applique à toutes les personnes qui sont candidates à l'obtention d'un tel
 grade ou titre et qui sont admises à l'Université de Neuchâtel conformément à
-l'article 65 de la loi sur l'Université, du 5 novembre 2002. Il s'applique
-également aux auditeurs, dans la mesure où ces personnes demandent à
-valider des crédits ECTS par un des modes d'évaluation prévus à l'article 28.
+l'article 65 LUNE. Il s'applique également aux auditeurs, dans la mesure où
+ces personnes demandent à valider des crédits ECTS par un des modes
+d'évaluation prévus à l'article 28.
 FO 2004 N° 64
 1)
-RSN 416.10
+RSN 416.10 Teneur selon A du 6 août 2017 (FO 2017 N° 38) avec effet au 19 septembre
+2017
 2)
-RSN 416.182
+Abrogé par A du 6 août 2017 (FO 2017 N° 38) avec effet au 19 septembre 2017
 3)
 La forme masculine désigne aussi bien les personnes de sexe féminin que de sexe
 masculin.
 4)
-Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012, A du 21
-mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013 et A du 5 mars 2015 (FO 2015
-N° 37) avec effet au 14 septembre 2015
+Teneur selon A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013, A du 5
+mars 2015 (FO 2015 N° 37) avec effet au 14 septembre 2015 et A du 6 août 2017 (FO 2017
+N° 38) avec effet au 19 septembre 2017
 5)
 er
 er
-Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006
+Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006 et A du 6
+août 2017 (FO 2017 N° 38) avec effet au 19 septembre 2017
 
 1
 
@@ -207,6 +207,10 @@ Les 180 crédits ECTS du Bachelor of Law doivent être obtenus dans un
 délai maximum de dix semestres, à compter du début des études dans le
 cursus, sous peine d’élimination. Sur requête motivée et pour de justes motifs,
 le décanat peut prolonger ce délai.
+1ter
+
+La durée maximale des études fixées à l’alinéa 1bis comprend les séjours
+de mobilité.
 2
 
 Lorsqu’il existe de justes motifs, le décanat peut autoriser des études à temps
@@ -239,8 +243,6 @@ a) être immatriculé à l'Université de Neuchâtel et inscrit à la faculté d
 pour le Bachelor of Law;
 b) avoir passé au moins trois semestres à la faculté de droit de l’Université de
 Neuchâtel;
-c) avoir acquis les crédits ECTS prévus par le plan d’études.
-
 9)
 
 Teneur selon A du 19 juin 2008 (FO 2008 N° 49), A du 22 mars 2012 (FO 2012 N° 36) avec
@@ -249,8 +251,9 @@ septembre 2015
 10)
 Teneur selon du A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
 11)
-Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
-21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
+Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012, A du 21
+mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013 et A du 6 août 2017 (FO 2017
+N° 38) avec effet au 19 septembre 2017
 12)
 Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 13)
@@ -260,14 +263,15 @@ Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 
 3
 
 416.330
+c) avoir acquis les crédits ECTS prévus par le plan d’études.
 Modalités et
 conditions de
 réussite des
 examens
 
 Art. 1014) 1L'examen "Introduction au droit" doit être passé à la fin du premier
-semestre. En cas d'échec, il doit être présenté à nouveau à la session
-d’examens immédiatement suivante.
+semestre. En cas d'échec ou d’absence justifiée, il doit être présenté à
+nouveau à la session d’examens immédiatement suivante.
 2
 
 L’étudiant ne peut s’inscrire aux examens des enseignements du 3e semestre
@@ -279,7 +283,7 @@ parcours de l'étudiant, accorder une dérogation.
 
 Pour tous les autres examens prévus par le plan d’études, l’étudiant choisit
 librement les sessions d’examens auxquelles il entend se présenter, ainsi que
-leur composition. L’étudiant qui a subi un échec à un examen doit toutefois
+leur composition. En cas d’échec ou d’absence justifiée, l’étudiant doit toutefois
 impérativement représenter cet examen à la prochaine session à laquelle il
 inscrit des examens.
 4
@@ -308,9 +312,12 @@ du Bachelor of Law.
 Le plan d'études et le décanat précisent les modalités de ces dissertations.
 
 Calcul de la
-Art. 1216) 1La moyenne générale est une moyenne pondérée en fonction du
-moyenne générale nombre de crédits ECTS attribués aux dissertations et à chacun des
+Art. 1216)
+moyenne générale
 
+1La moyenne générale est une moyenne pondérée en fonction du
+
+nombre de crédits ECTS attribués aux dissertations et à chacun des
 enseignements requis pour l’obtention du Bachelor of Law.
 2Les
 
@@ -318,23 +325,15 @@ crédits ECTS supplémentaires acquis, non requis pour l'obtention du
 Bachelor of Law, ne comptent pas pour le calcul de la moyenne générale.
 Art. 1317)
 
-CHAPITRE 318)
-Master of Law
-Durée des études
-et nombre de
-crédits ECTS
-
-Art. 1419) 1Le Master of Law comporte 90 crédits ECTS et se déroule en
-principe sur trois semestres, selon un plan d'études établi par la faculté.
-
 14)
 
 er
 
 er
 
-Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006 et A du 21
-mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
+Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006, A du 21
+mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013 et A du 6 août 2017 (FO 2017
+N° 38) avec effet au 19 septembre 2017
 15)
 Teneur selon A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013 et A du
 5 mars 2015 (FO 2015 N° 37) avec effet au 14 septembre 2015
@@ -343,21 +342,28 @@ Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 
 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
 17)
 Abrogé par A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-18)
-Teneur selon A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
-19)
-Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
-21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
 
 4
 
 416.330
+CHAPITRE 318)
+Master of Law
+Durée des études
+et nombre de
+crédits ECTS
+
+Art. 1419) 1Le Master of Law comporte 90 crédits ECTS et se déroule en
+principe sur trois semestres, selon un plan d'études établi par la faculté.
 1bis
 
 Les 90 crédits ECTS du Master of Law doivent être obtenus dans un délai
 maximum de six semestres, à compter du début des études dans le cursus,
 sous peine d’élimination. Sur requête motivée et pour de justes motifs, le
 décanat peut prolonger ce délai.
+1ter
+
+La durée maximale des études fixées à l’alinéa 1bis comprend les séjours
+de mobilité.
 2
 
 Lorsqu’il existe de justes motifs, le décanat peut autoriser des études à temps
@@ -395,6 +401,22 @@ Neuchâtel;
 d) avoir présenté un mémoire de Master jugé suffisant (art. 19);
 e) avoir acquis les crédits ECTS prévus par le plan d’études.
 
+18)
+
+Teneur selon A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
+Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012, A du 21
+mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013 et A du 6 août 2017 (FO 2017
+N° 38) avec effet au 19 septembre 2017
+20)
+Teneur selon A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
+21)
+Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
+21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
+19)
+
+5
+
+416.330
 Modalités et
 conditions de
 réussite des
@@ -417,20 +439,6 @@ nombre de modules du séminaire thématique requis dans le plan d’études.
 
 les thèmes et le programme des modules offerts chaque semestre, ainsi que la
 ou les orientations dans laquelle ou lesquelles s’inscrit chaque module.
-20)
-
-Teneur selon A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
-Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
-21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
-22)
-Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-23)
-Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-21)
-
-5
-
-416.330
 3Les
 
 modules font l’objet d’une appréciation « échec » ou « réussi ». Les
@@ -474,6 +482,25 @@ l’étudiant doit s’inscrire.
 Le mémoire de master et la soutenance sont évalués conjointement. Une
 note supérieure ou égale à 4 donne droit aux crédits ECTS prévus dans le plan
 d’études.
+
+22)
+
+Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+24)
+Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012, A du 21
+mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013 et A du 5 mars 2015 (FO 2015
+N° 37) avec effet au 14 septembre 2015
+25)
+Le mémoire rédigé dans la partie "neuchâteloise" du Master commun bilingue institué par la
+Convention pour une collaboration en matière de mobilité et pour la création d'un Master
+commun bilingue avec la faculté de droit de l'Université de Lucerne doit cependant être
+rédigé en français.
+23)
+
+6
+
+416.330
 Stages pratiques
 
 Art. 2026) 1Un stage pratique d’au moins quatre semaines à plein temps,
@@ -494,25 +521,7 @@ sur la base d’un rapport écrit de l'étudiant contresigné par le maître de 
 Calcul de la
 Art. 2127) 1La moyenne générale est une moyenne pondérée en fonction du
 moyenne générale nombre de crédits ECTS attribués au mémoire de master et à chacun des
-24)
 
-Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012, A du 21
-mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013 et A du 5 mars 2015 (FO 2015
-N° 37) avec effet au 14 septembre 2015
-25)
-Le mémoire rédigé dans la partie "neuchâteloise" du Master commun bilingue institué par la
-Convention pour une collaboration en matière de mobilité et pour la création d'un Master
-commun bilingue avec la faculté de droit de l'Université de Lucerne doit cependant être
-rédigé en français.
-26)
-er
-er
-Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006 et A du 22
-mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-
-6
-
-416.330
 enseignements du Master of Law. Entrent dans le calcul de la moyenne
 générale les crédits ECTS requis pour l’obtention du Master of Law.
 2Les
@@ -541,6 +550,33 @@ d’une personne qui ne remplit pas les conditions relatives à la moyenne
 générale et/ou à la note du mémoire de Master prévues à l’alinéa précédent, si
 la formation complémentaire ou l’expérience professionnelle de la personne
 paraît appropriée pour mener à bien le doctorat prévu.
+
+26)
+
+er
+
+er
+
+Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006 et A du 22
+mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+27)
+Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
+21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
+28)
+Abrogé par A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+29)
+Teneur selon A du 5 mars 2015 (FO 2015 N° 37) avec effet au 14 septembre 2015
+30)
+er
+er
+Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006, A du 22
+mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012, A du 21 mars 2013 (FO 2013
+N° 43) avec effet au 17 septembre 2013 et A du 5 mars 2015 (FO 2015 N° 37) avec effet au
+14 septembre 2015
+
+7
+
+416.330
 Approbation du
 projet de thèse et
 désignation du
@@ -556,45 +592,15 @@ de thèse.
 La thèse de doctorat peut être dirigée par, ou co-dirigée avec, un membre du
 corps professoral d’une autre faculté de l’Université de Neuchâtel ou d’une
 autre université.
-Directeur de la
-thèse et jury
+Jury de thèse
 
-Art. 2532) 1Le jury de thèse est composé du directeur de thèse et de deux
-autres membres du corps professoral, dont l'un au moins est choisi en dehors
-de la faculté.
+Art. 2532) 1Le jury de thèse est composé du directeur de thèse, d’au moins un
+autre membre du corps professoral et d’au moins un expert externe reconnu
+dans le domaine de la thèse, professeur d’une autre université ou titulaire d’un
+doctorat. En principe le jury de thèse compte trois membres.
 2Le jury de thèse est désigné par le Conseil des professeurs. Il est présidé en
 
 principe par le doyen ou un membre du décanat.
-27)
-
-Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
-21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
-28)
-Abrogé par A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-29)
-Teneur selon A du 5 mars 2015 (FO 2015 N° 37) avec effet au 14 septembre 2015
-30)
-er
-er
-Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006, A du 22
-mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012, A du 21 mars 2013 (FO 2013
-N° 43) avec effet au 17 septembre 2013 et A du 5 mars 2015 (FO 2015 N° 37) avec effet au
-14 septembre 2015
-31)
-er
-er
-Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006, A du 22
-mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du 5 mars 2015 (FO 2015
-N° 37) avec effet au 14 septembre 2015
-32)
-er
-er
-Abrogé par A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006 et introduit par
-A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-
-7
-
-416.330
 Langue de la
 thèse
 
@@ -632,6 +638,28 @@ nouveau.
 
 le dépôt de la thèse selon les modalités en vigueur.
 
+31)
+
+er
+
+er
+
+Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006, A du 22
+mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du 5 mars 2015 (FO 2015
+N° 37) avec effet au 14 septembre 2015
+32)
+er
+er
+Abrogé par A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006 et introduit par
+A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et modifié par A du 6
+août 2017 (FO 2017 N° 38) avec effet au 19 septembre 2017
+33)
+Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
+5 mars 2015 (FO 2015 N° 37) avec effet au 14 septembre 2015
+
+8
+
+416.330
 CHAPITRE 5
 Dispositions communes
 Section 1: Modes d'évaluation, acquisition et comptabilisation des
@@ -663,18 +691,6 @@ pour cette prestation.
 
 Les crédits ECTS acquis sont comptabilisés dans le titre dont les prestations
 d'études correspondantes relèvent.
-33)
-
-Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
-5 mars 2015 (FO 2015 N° 37) avec effet au 14 septembre 2015
-34)
-Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-35)
-Teneur selon A du 5 mars 2015 (FO 2015 N° 37) avec effet au 14 septembre 2015
-
-8
-
-416.330
 3
 
 Au moment de s’inscrire dans un cursus d’études, l’étudiant peut toutefois
@@ -707,13 +723,35 @@ notes et les crédits ECTS obtenus.
 
 Le décanat décide des équivalences conformément aux conventions de
 mobilité existantes.
-Equivalences dans Art. 3137) 1Le décanat décide des équivalences à accorder pour des
-les autres cas
-prestations d'études déjà effectuées auprès d'une institution d'enseignement
 
+34)
+
+Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 5 mars 2015 (FO 2015 N° 37) avec effet au 14 septembre 2015
+36)
+Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+35)
+
+9
+
+416.330
+Equivalences dans Art. 3137)
+les autres cas
+
+1Le
+
+décanat décide des équivalences à accorder pour des
+prestations d'études déjà effectuées auprès d'une institution d'enseignement
 supérieur suisse ou étrangère. Toutefois, les équivalences accordées ne
 peuvent dépasser 90 crédits ECTS pour le Bachelor of Law et 30 crédits ECTS
 pour le Master of Law.
+1bis
+
+La durée maximale des études prévue à l’article 7, alinéa 1bis et à l’article
+14, alinéa 1bis est réduite en fonction des crédits ECTS octroyés. Une
+équivalence de 30 à 59 ECTS équivaut à une réduction de 1 semestre. Une
+équivalence de 60 à 89 ECTS équivaut à une réduction de 2 semestres. Une
+équivalence de 90 ECTS équivaut à une réduction de 3 semestres.
 2
 
 La demande d’équivalence doit être faite au moment de l'inscription dans le
@@ -736,18 +774,6 @@ Le décanat peut organiser des sessions extraordinaires.
 En début d'année universitaire, le décanat annonce les dates des sessions
 ordinaires et extraordinaires d'examens, ainsi que les délais d’inscription et de
 désistement.
-
-36)
-37)
-
-Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012, A du 21
-mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013 et A du 5 mars 2015 (FO 2015
-N° 37) avec effet au 14 septembre 2015
-
-9
-
-416.330
 Inscription aux
 enseignements
 
@@ -777,6 +803,18 @@ dans le délai. La demande de restitution de délai, écrite et motivée, doit �
 adressée au décanat, avec pièces à l'appui, dans les dix jours qui suivent la
 cessation de l'empêchement, mais au plus tard quatorze jours avant le début
 de la session d'examens en cause.
+
+37)
+
+Teneur selon A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013, A du 5
+mars 2015 (FO 2015 N° 37) avec effet au 14 septembre 2015 et A du 6 août 2017 (FO 2017
+N° 38) avec effet au 19 septembre 2017
+38)
+Teneur selon A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
+
+10
+
+416.330
 Retrait de
 l’inscription
 
@@ -808,10 +846,13 @@ caduque.
 Si, en revanche, le retrait n'est pas admis, l'inscription est valable et la
 personne concernée doit se présenter aux examens. A défaut, elle est réputée
 avoir échoué.
-Retrait en cours de Art. 3740) 1Lorsque la personne candidate se retire après avoir déjà passé un
+Retrait en cours de Art. 3740)
 session
-ou plusieurs examens, les notes obtenues pour chaque examen passé sont
 
+1
+
+Lorsque la personne candidate se retire après avoir déjà passé un
+ou plusieurs examens, les notes obtenues pour chaque examen passé sont
 maintenues, que le retrait soit admis ou non.
 2Lorsque
 
@@ -820,18 +861,6 @@ présente pas, sans motif impérieux (par exemple maladie, accident, décès d'u
 proche), à un ou plusieurs examens, elle est réputée avoir échoué aux
 examens auxquels elle ne s'est pas présentée. Cela ne l'empêche pas de se
 présenter aux examens ultérieurs de la session.
-
-38)
-
-Teneur selon A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
-Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-40)
-Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-39)
-
-10
-
-416.330
 3
 
 Lorsque l'absence ou le retrait est admis, l'inscription est réputée caduque
@@ -860,6 +889,17 @@ En cas de fraude à un mode alternatif d’évaluation, l’étudiant est réput
 Demeurent réservées les autres sanctions prévues par le règlement général
 de l'Université (RGU), du 10 septembre 199741).
 
+39)
+
+Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+41)
+RSN 416.101
+40)
+
+11
+
+416.330
 Section 3: Déroulement des examens, évaluation et communication des
 résultats
 Examens oraux
@@ -906,21 +946,6 @@ L’examen est évalué par un jury de deux membres au moins, dont la
 personne titulaire de l’enseignement concerné; en cas d'empêchement de
 cette dernière, le décanat désigne un remplaçant et peut faire appel à un
 membre du corps professoral d'une autre université.
-
-41)
-
-RSN 416.101
-Teneur selon A du 24 mars 2011 (FO 2011 N° 26) avec effet au 20 septembre 2011, A du 22
-mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du 5 mars 2015 (FO 2015
-N° 37) avec effet au 14 septembre 2015
-43)
-Teneur selon A du 24 mars 2011 (FO 2011 N° 26) avec effet au 20 septembre 2011 et A du
-22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-42)
-
-11
-
-416.330
 Notes
 
 Art. 4144) 1Chaque examen ou mode alternatif d’évaluation est en principe
@@ -950,6 +975,24 @@ qui doivent se tenir à disposition.
 3Après consultation du jury de l'examen concerné, le décanat peut corriger le
 
 résultat en faveur de l’étudiant.
+
+42)
+
+Teneur selon A du 24 mars 2011 (FO 2011 N° 26) avec effet au 20 septembre 2011, A du 22
+mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du 5 mars 2015 (FO 2015
+N° 37) avec effet au 14 septembre 2015
+43)
+Teneur selon A du 24 mars 2011 (FO 2011 N° 26) avec effet au 20 septembre 2011 et A du
+22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+44)
+Teneur selon A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
+45)
+Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
+21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
+
+12
+
+416.330
 4Les membres du corps professoral n’ont aucune compétence pour modifier de
 
 leur propre chef les notes décernées.
@@ -985,27 +1028,6 @@ diplôme
 Art. 4548) 1Une fois que la personne candidate a rempli toutes les conditions
 de réussite du titre de Bachelor of Law, de Master of Law ou du Doctorat en
 droit, elle reçoit le titre correspondant.
-
-44)
-
-Teneur selon A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
-Teneur selon A du 22 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
-21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
-46)
-Nouvelle teneur selon A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
-47)
-er
-er
-Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006, A du 22
-mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du 21 mars 2013 (FO
-2013 N° 43) avec effet au 17 septembre 2013
-48)
-Teneur selon A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
-45)
-
-12
-
-416.330
 2
 
 En plus du titre de Bachelor of Law ou de Master of Law, l'étudiant reçoit un
@@ -1033,10 +1055,29 @@ Au surplus, sont applicables les règles de procédure de la loi sur la procédu
 et la juridiction administratives (LPJA), du 27 juin 197949).
 Voies de recours
 
-Art. 47 Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours au rectorat, conformément à l'article 80 de la loi sur
-l'Université, du 5 novembre 2002.
+Art. 4750) Les décisions prises en application du présent règlement sont
+considérées comme des décisions de faculté au sens des articles 98 et 99 de
+la LUNE.
 
+46)
+
+Nouvelle teneur selon A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
+er
+er
+Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006, A du 22
+mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du 21 mars 2013 (FO
+2013 N° 43) avec effet au 17 septembre 2013
+48)
+Teneur selon A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
+49)
+RSN 152.130
+50)
+Teneur selon A du 6 août 2017 (FO 2017 N° 38) avec effet au 19 septembre 2017
+47)
+
+13
+
+416.330
 CHAPITRE 7
 Dispositions finales et transitoires
 Entrée en vigueur
@@ -1048,7 +1089,7 @@ faite de l'article 49 qui entre en vigueur le 1er juin 2004.
 2
 
 Il remplace le règlement des examens de la faculté de droit et des sciences
-économiques, du 1er juillet 199950).
+économiques, du 1er juillet 199951).
 3
 
 Le règlement des examens, du 1er juillet 1999, reste applicable aux étudiants
@@ -1058,61 +1099,7 @@ la faculté de droit dès le 15 juillet 2007. Les étudiants concernés seront d
 cette date directement soumis au présent règlement, sous réserve d'une
 dérogation pour des motifs impérieux accordée par la commission prévue à
 l'article 49, alinéa 6.
-Dispositions
-transitoires
-
-Art. 4951) 1"N" représente l'année académique de l'entrée en vigueur du
-présent règlement, soit l'année universitaire 2004/2005.
-2
-
-Conformément à l'article 2 de l'arrêté I du rectorat, du 16 juin 200352),
-concernant les mesures transitoires dues à l'introduction du système de
-Bologne (arrêté I), les étudiants ayant commencé leurs études à N-1 sont
-automatiquement soumis au présent règlement dès son entrée en vigueur,
-quel que soit l'état de leurs acquis, qui seront intégralement comptabilisés
-selon le nouveau plan d'études.
-3
-
-Conformément à l'article 4, alinéa 1, de l'arrêté I, les étudiants ayant
-commencé leurs études avant N-1 seront, en principe, automatiquement
-soumis au présent règlement dès son entrée en vigueur, quel que soit l'état de
-leurs acquis, qui seront intégralement comptabilisés pour l'obtention du
-Bachelor of Law ou du Master of Law. Ces étudiants pourront toutefois
-49)
-
-RSN 152.130
-FO 1999 N° 85
-51)
-Teneur selon A du 21 mars 2013 (FO 2013 N° 43) avec effet au 17 septembre 2013
-52)
-RSN 416.182
-50)
-
-13
-
-416.330
-demander au décanat de terminer leurs études selon l'ancien système et
-obtenir les anciens titres, à moins que les modifications structurelles
-intervenues entre-temps ne le permettent plus.
-4
-
-Les étudiants ayant manifesté le choix de rester sous l'ancien régime et qui
-terminent leur licence durant les années académiques N-1 à N+2 peuvent, sur
-demande écrite au décanat, s'inscrire à un programme ad hoc de 30 crédits
-ECTS au moins, en vue d'obtenir un Master of Law. Le décanat et l'étudiant
-concerné prévoient un contrat pédagogique.
-5
-
-Les étudiants ayant choisi, conformément à l'alinéa 3, de rester sous l'ancien
-régime doivent, dans le cadre du séminaire thématique, obtenir une attestation
-pour cinq modules différents.
-6
-
-Une commission désignée par le Conseil de faculté et formée de trois
-membres statue sur les cas qui soulèvent des difficultés particulières de
-transition entre l'ancien et le nouveau régime. Cette commission peut rendre
-des décisions, susceptibles de recours au rectorat selon l'article 80 de la loi sur
-l'Université, du 5 novembre 2002.
+Art. 4952)
 Dispositions
 transitoires de la
 modification du
@@ -1155,21 +1142,22 @@ deux tentatives à chaque examen de Master en droit) et 19 alinéa 3bis et 4
 (soutenance du mémoire de Master) s’appliquent dès leur entrée en vigueur
 aux étudiants ayant commencé leur cursus de Bachelor en droit ou de Master
 en droit durant l’année académique 2012/2013. Pour les étudiants ayant
-commencé leur cursus de Bachelor en droit ou de Master en droit avant
+51)
 
+FO 1999 N° 85
+Abrogé par A du 6 août 2017 (FO 2017 N° 38) avec effet au 19 septembre 2017
 53)
+er
+er
+Introduit par A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006
 54)
+FO 2012 N° 38
+52)
 
 14
 
-er
-
-er
-
-Introduit par A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006
-FO 2012 N° 38
-
 416.330
+commencé leur cursus de Bachelor en droit ou de Master en droit avant
 l’année académique 2012/2013, ces nouvelles règles ne s’appliquent qu’à
 partir de l’année académique 2014/2015.
 3Le décanat règle les cas particuliers.
