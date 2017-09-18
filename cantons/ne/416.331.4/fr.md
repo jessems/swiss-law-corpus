@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.331.4"
 title: "Règlement d’études et d’examens des Maîtrises universitaires en Faculté des sciences économiques"
 lang: "fr"
-version: "2015-09-14"
-source: "https://www.lexfind.ch/tolv/63759/fr"
+version: "2017-09-19"
+source: "https://www.lexfind.ch/tolv/63760/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12172"
 format: "pdf"
 ---
@@ -19,11 +19,11 @@ d’études et d’examens des Masters of Science en
 sciences économiques1)
 
 Etat au
-14 septembre 2015
+19 septembre 2017
 
 Le Conseil de faculté de la faculté des sciences économiques,
-vu les articles 36, alinéa 2, lettre c, et 70, alinéa 2, de la loi sur l'Université
-(LU), du 5 novembre 20022),
+vu les articles 32, alinéa 2 et 70, alinéa 2, de la loi sur l'Université (LUNE), du 2
+novembre 20162),
 arrête:
 
 CHAPITRE PREMIER
@@ -38,9 +38,12 @@ a) Master of Science en développement international des affaires (Master of
 Science in International Business Development, MScIBD);
 b) Master of Science en finance (Master of Science in Finance, MScF);
 c) abrogée;
-d) Master of Science en sciences économiques, orientation politique
-économique (Master of Science in Economics, Major in Economic Policy,
-MScECON);
+d) Master of Science en économie appliquée, sans ou avec orientation:
+finances publiques et réglementation / politiques énergétique et
+environnementale / politiques commerciale et migratoire (Master of Science
+in Applied Economics, Major in: Public Finance and Regulation / Energy and
+Environnemental Policies / Trade and Migration Policies) ci-après dénommé
+MScAPEC;
 e) abrogée.
 
 Objet
@@ -57,7 +60,6 @@ dans ce master; un comité de programme, formé par les professeurs de
 l’Université de Neuchâtel enseignant dans ce master, attribue cette
 responsabilité et prend toutes les mesures utiles pour la définition du
 programme d’études.
-
 1)
 
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33) et A du 29 mai 2013 (FO 2013 N° 35) avec
@@ -65,11 +67,12 @@ effet au 17 septembre 2013
 o
 FO 2008 N 42
 2)
-RSN 416.10
+RSN 416.100. Teneur selon A du 27 mars 2017 (FO 2017 N° 28) avec effet au 19 septembre
+2017
 3)
-Teneur selon A du 28 avril 2009 (FO 2009 N° 33), A du 29 mai 2013 (FO 2013 N° 35) avec
-effet au 17 septembre 2013 et A du 26 mars 2015 (FO 2015 N° 46) avec effet au 14
-septembre 2015
+Teneur selon A du 29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013, A du 26
+mars 2015 (FO 2015 N° 46) avec effet au 14 septembre 2015 et A du 27 mars 2017 (FO
+2017 N° 28) avec effet au 19 septembre 2017
 4)
 Teneur selon A du 29 avril 2010 (FO 2010 N° 24) avec effet au 21 septembre 2010
 
@@ -87,8 +90,9 @@ master.
 L’admission au MScIBD est ouverte aux titulaires d’un Bachelor of Science en
 sciences économiques, délivré par une université suisse, ou d’un autre titre
 universitaire jugé équivalent.
-2bisL’admission au MScF et MScECON est ouverte aux titulaires d’un Bachelor
+2bis
 
+L’admission au MScF et MscAPEC est ouverte aux titulaires d’un Bachelor
 of Science en sciences économiques délivré par une université suisse, d’un
 autre titre universitaire jugé équivalent, ou d’un bachelor dans un autre
 domaine pour autant que le candidat puisse attester d’une formation
@@ -142,10 +146,8 @@ Durée des études
 et nombre de
 crédits ECTS
 
-1
-
-Art. 67) Le programme d’études comporte 90 crédits ECTS pour le MScIBD
-ainsi que le MScECON et 120 crédits ECTS pour le MScF, répartis entre des
+Art. 67) 1Le programme d’études comporte 90 crédits ECTS pour le MScIBD
+ainsi que le MScAPEC et 120 crédits ECTS pour le MScF, répartis entre des
 cours, séminaires, stages et mémoire. Les enseignements sont donnés en
 français ou en anglais. Chaque évaluation réussie selon le présent règlement
 5)
@@ -156,22 +158,22 @@ français ou en anglais. Chaque évaluation réussie selon le présent règlemen
 
 2
 
-Teneur selon A du 29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013, A du 25
-mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014 et A du 26 mars 2015 (FO
-2015 N° 46) avec effet au 14 septembre 2015
+Teneur selon A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014, A du 26
+mars 2015 (FO 2015 N° 46) avec effet au 14 septembre 2015 et A du 27 mars 2017 (FO
+2017 N° 28) avec effet au 19 septembre 2017
 Teneur selon A du 29 avril 2010 (FO 2010 N° 24) avec effet au 21 septembre 2010 et A du
 29 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-Teneur selon A du 29 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012, A du 29
-mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013 et A du 26 mars 2015 (FO 2015
-N° 46) avec effet au 14 septembre 2015
+Teneur selon A du 29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013, A du 26
+mars 2015 (FO 2015 N° 46) avec effet au 14 septembre 2015 et A du 27 mars 2017 (FO
+2017 N° 28) avec effet au 19 septembre 2017
 
 416.331.4
 donne droit au nombre de crédits ECTS prévus par le plan d’études
 correspondant à chaque master.
-2
+2La
 
-La durée des études du MScECON et du MScIBD est en principe de
-3 semestres mais ne peut en aucun cas dépasser 6 semestres, y compris la
+durée des études du MScAPEC et du MScIBD est en principe de 3
+semestres mais ne peut en aucun cas dépasser 6 semestres, y compris la
 validation du mémoire, à compter du début des études dans le cursus, sous
 peine d’élimination. La durée des études du MScF est en principe de 4
 semestres mais ne peut en aucun cas dépasser 6 semestres, y compris la
@@ -292,11 +294,11 @@ Art. 1211) 1Conformément à l’article 11, alinéa 3, la première inscription
 aux évaluations pour les enseignements suivis dans une autre
 faculté ou université est régie par les dispositions propres à la faculté ou à
 l’université qui les dispense.
-3Pour
-
 la deuxième inscription et les suivantes, l’étudiant doit s’inscrire luimême soit à l’évaluation de la session de rattrapage suivante, soit à
 l’évaluation correspondant au semestre durant lequel le cours est à nouveau
 dispensé.
+3Pour
+
 4La non-présentation à un examen obligatoire au sens des alinéas 1 et 3 ci-
 
 dessus entraîne un échec simple sous réserve des articles 13 et 15.
@@ -641,14 +643,14 @@ Teneur selon A du 29 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 
 23)
 Teneur selon A du 29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013
 24)
-Teneur selon A du 29 avril 2010 (FO 2010 N° 24) avec effet au 21 septembre 2010, A du 29
-mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013 et A du 26 mars 2015 (FO 2015
-N° 46) avec effet au 14 septembre 2015
+Teneur selon A du 29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013, A du 26
+mars 2015 (FO 2015 N° 46) avec effet au 14 septembre 2015 et A du 27 mars 2017 (FO
+2017 N° 28) avec effet au 19 septembre 2017
 
 8
 
 416.331.4
-c) qui n’a pas obtenu les 90 crédits ECTS du MScIBD ou du MScECON dans
+c) qui n’a pas obtenu les 90 crédits ECTS du MScIBD ou du MScAPEC dans
 le délai d’études maximum visé à l’article 6, alinéa 2;
 d) qui n’a pas obtenu les 120 crédits ECTS du MScF dans le délai d’études
 maximum visé à l’article 6, alinéa 2;
@@ -680,41 +682,42 @@ administratives (LPJA), du 27 juin 197925), sont applicables.
 
 Voies de recours
 
-Art. 28 Les décisions prises en application du présent règlement peuvent
-faire l’objet d’un recours auprès du rectorat conformément à l’article 80 de la loi
-sur l’Université, du 5 novembre 2002.
+Art. 2826) Les décisions prises en application du présent règlement sont
+considérées comme des décisions de faculté au sens des articles 98 et 99 de
+la LUNE.
 
 Abrogation
 
 Art. 29 Sont abrogés:
 a) le règlement d'études et d'examens de la Maîtrise universitaire en gestion,
-orientation développement International des affaires, du 7 juin 200526);
+orientation développement International des affaires, du 7 juin 200527);
 b) le règlement d'études et d'examens de la Maîtrise universitaire en
 psychologie du travail et des organisations (Master of Science in
 Psychology, major Work and organizational Psychology), du 25 janvier
-200627);
+200628);
 c) le règlement d'études et d'examens de la Maîtrise universitaire en sciences
 économiques, orientation économie publique (Master of Science in
 Economics, major in Public Economics) de l'Université de Neuchâtel, du 19
-juin 200728);
+juin 200729);
 d) le règlement d'études et d'examens de la Maîtrise universitaire en
-statistique (Master of Science in Statistics), du 19 juin 200729).
+statistique (Master of Science in Statistics), du 19 juin 200730).
 
 Disposition
 transitoire
 
-Art. 29bis30) Les dispositions relatives au MScF ne s’appliquent pas aux
+Art. 29bis31) Les dispositions relatives au MScF ne s’appliquent pas aux
 étudiants qui commencent le programme à la rentrée 2013-2014.
-
 25)
 
 RSN 152.130
-FO 2006 N° 8
+Teneur A du 27 mars 2017 (FO 2017 N° 28) avec effet au 19 septembre 2017
 27)
-FO 2006 N° 80
+FO 2006 N° 8
 28)
-FO 2007 N° 61
+FO 2006 N° 80
 29)
+FO 2007 N° 61
+30)
 FO 2007 N° 79
 26)
 
@@ -736,23 +739,32 @@ de la législation neuchâteloise.
 
 Règlement ratifié par le rectorat le 7 juillet 2008.
 
-Disposition transitoire à la modification du 29 mars 201231)
+Disposition transitoire à la modification du 29 mars 201232)
 L’article 24, alinéa 2 ne s’applique qu’aux étudiants qui débutent leur cursus à
 la rentrée universitaire 2012-2013.
 
-Disposition transitoire à la modification du 26 mars 201532)
+Disposition transitoire à la modification du 26 mars 201533)
 Ce règlement s’applique aux étudiants du MScPSYTo et du MScSTAT qui ont
 souhaité rester inscrits à la Faculté des sciences économiques et y obtenir le
 titre de Master of Science en statistique ou de Master of Science en
 psychologie, orientation psychologie du travail et des organisations.
 
-30)
+Disposition transitoire à la modification du 27 mars 201734)
+Les étudiants inscrits au MScECON peuvent choisir le titre qu'ils souhaitent
+obtenir, à savoir le Master of Science en sciences économiques, orientation
+politique économique ou le titre du MScAPEC (sans orientation). Ils doivent
+annoncer leur choix jusqu'au moment du dépôt de la demande d'agrément de
+mémoire.
+
+31)
 
 Introduit par A du 29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013 et A du 25
 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
-31)
-FO 2012 N° 36
 32)
+FO 2012 N° 36
+33)
 FO 2015 N° 46
+34)
+FO 2017 N° 28
 
 10
