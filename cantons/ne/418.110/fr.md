@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "418.110"
 title: "Règlement d’application de la loi sur les aides à la formation et du décret sur le fonds pour l'encouragement des études et de la formation professionnelle"
 lang: "fr"
-version: "2017-07-10"
-source: "https://www.lexfind.ch/tolv/58235/fr"
+version: "2017-09-20"
+source: "https://www.lexfind.ch/tolv/58237/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11016"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ décret sur le fonds pour l'encouragement des études et de
 la formation professionnelle (RLAF)
 
 Etat au
-10 juillet 2017
+20 septembre 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur les aides à la formation (LAF), du 19 février 20131);
@@ -42,7 +42,7 @@ l'encouragement des études et de la formation professionnelle, du 3 février
 
 Autorités
 
-Art. 2 1Le département compétent (ci-après: le département) au sens de la
+Art. 24) 1Le département compétent (ci-après: le département) au sens de la
 LAF est celui dont dépend l’Office cantonal des bourses d’études (ci-après:
 l’Office).
 2
@@ -53,12 +53,33 @@ formation.
 
 Il collabore avec les autres cantons et peut solliciter leur assistance dans
 l'examen des aides à la formation (art. 2, al. 2 LAF).
+4
+
+Le service de l'emploi est le service chargé d'effectuer des contrôles portant
+sur les conditions d'octroi des aides à la formation, sur la conformité de
+l'utilisation de celles-ci ou sur les conditions d'un remboursement des aides
+fournies (art. 31a LAF).
 Personnes en
 formation
 
 Art. 3 Sont des personnes en formation au sens du présent règlement celles
 qui suivent ou entendent suivre une formation reconnue au sens de la LAF.
 
+o
+
+FO 2013 N 27
+1)
+418.10
+2)
+418.11
+3)
+831.4
+4)
+Teneur selon A du 20 septembre 2017 (FO 2017 N° 38) avec effet immédiat
+
+1
+
+418.110
 Compétence
 d'autres cantons
 
@@ -69,21 +90,8 @@ Ayants droit et
 domicile
 déterminant
 
-Art. 54) 1Dans la durée prévue à l’article 7, lettre c LAF, il n’est pas tenu
+Art. 55) 1Dans la durée prévue à l’article 7, lettre c LAF, il n’est pas tenu
 compte des séjours autorisés aux seules fins d’étude.
-o
-
-FO 2013 N 27
-1)
-418.10
-2)
-418.11
-3)
-831.4
-
-1
-
-418.110
 2
 
 Les ressortissantes et ressortissants des États membres de l’UE/AELE en
@@ -101,7 +109,7 @@ Droit aux aides
 Durée du droit à
 une aide
 
-Art. 65) 1La durée maximale de formation donnant droit aux aides est fixée
+Art. 66) 1La durée maximale de formation donnant droit aux aides est fixée
 conformément à l’article 9 LAF, qu’une aide ait été octroyée ou non. En
 l’absence de durée fixée réglementairement, il est tenu compte de celle
 résultant d’un suivi régulier et sans échec.
@@ -146,6 +154,16 @@ l’exercice d’un autre métier.
 L'Office peut octroyer une aide pour le suivi d'une deuxième formation aux
 conditions cumulatives suivantes:
 – la première formation n'est pas de niveau tertiaire;
+
+5)
+6)
+
+2
+
+Teneur selon A du 3 juillet 2017 (FO 2017 n° 27) avec effet au 10 juillet 2017
+Teneur selon A du 3 juillet 2017 (FO 2017 n° 27) avec effet au 10 juillet 2017
+
+418.110
 – elle paraît insuffisante à assurer l'indépendance financière de l'intéressé;
 – la nouvelle formation
 indépendance;
@@ -158,19 +176,9 @@ toute
 
 vraisemblance,
 
-– le parcours de la personne en formation le justifie.
-
-4)
-5)
-
-2
-
-Teneur selon A du 3 juillet 2017 (FO 2017 n° 27) avec effet au 10 juillet 2017
-Teneur selon A du 3 juillet 2017 (FO 2017 n° 27) avec effet au 10 juillet 2017
-
 cette
 
-418.110
+– le parcours de la personne en formation le justifie.
 3
 
 Il peut aussi octroyer une aide lorsque la 2ème formation consiste en l'obtention
@@ -236,25 +244,24 @@ de formation se suivant dans le cursus de formation.
 Reconnaissance
 des formations
 
-Art. 136) 1Le Département décide de l'octroi ou du retrait de la
+Art. 137) 1Le Département décide de l'octroi ou du retrait de la
 reconnaissance de formations au sens des alinéas 2 et 3 de l'article 14 LAF. Il
 tient une liste de ces formations.
 2
 
 Il tient compte de l'avis des autorités d'examen et du service chargé des
 formations post-obligatoires.
-3
-
-La personne désireuse de suivre une formation doit fournir, sur réquisition de
-l’Office, toutes les indications utiles à statuer sur la reconnaissance.
-
-6)
+7)
 
 Teneur selon A du 3 juillet 2017 (FO 2017 n° 27) avec effet au 10 juillet 2017
 
 3
 
 418.110
+3
+
+La personne désireuse de suivre une formation doit fournir, sur réquisition de
+l’Office, toutes les indications utiles à statuer sur la reconnaissance.
 4
 
 Est en principe exclu le versement d’aides pour les formations relevant du
@@ -281,7 +288,7 @@ Bourses: octroi et calcul
 Section 2: 1: Principes généraux
 Principe
 
-Art. 157) 1Dans les limites des montants fixés par la LAF, la bourse
+Art. 158) 1Dans les limites des montants fixés par la LAF, la bourse
 correspond au découvert entre les dépenses déterminantes et le total des
 revenus imputables, tels qu'ils résultent du budget de la personne en
 formation.
@@ -293,12 +300,12 @@ Mode de calcul:
 UER parentale ou
 UER propre
 
-Art. 168) 1Les valeurs à prendre en compte sont déterminées par les
+Art. 169) 1Les valeurs à prendre en compte sont déterminées par les
 dispositions qui suivent et la prise en considération:
 - de l'unité économique de référence (ci-après: UER) parentale lorsque la
 personne en formation en fait partie (art. 21 et 24 du règlement d'exécution
 de la loi sur l'harmonisation et la coordination des prestations sociales
-(RELHaCoPS), du 18 décembre 20139)) ou,
+(RELHaCoPS), du 18 décembre 201310)) ou,
 - de l'UER propre de la personne en formation (art. 24, a contrario, du
 RELHaCoPS).
 2
@@ -320,32 +327,32 @@ a) Etablissement
 de l’UER et du
 RDU
 
-Art. 1810) 1L'Office se base sur la composition de l'UER, sur les éléments
+Art. 1811) 1L'Office se base sur la composition de l'UER, sur les éléments
 composant le revenu déterminant unifié (ci-après: RDU) ainsi que sur la
 fortune, établis conformément au RELHaCoPS, tels que les guichets sociaux
 régionaux (ci-après: GSR) les auront déterminés.
-2
 
-L'Office détermine l'UER et le RDU lorsque les guichets sociaux ne sont pas
-compétents pour le faire.
-
-7)
+8)
 
 er
 
 Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 juillet 2014
 er
 Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-9)
-RSN 831.40
 10)
+RSN 831.40
+11)
 er
 Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-8)
+9)
 
 4
 
 418.110
+2
+
+L'Office détermine l'UER et le RDU lorsque les guichets sociaux ne sont pas
+compétents pour le faire.
 b) Autres revenus
 
 Art. 19 1Les prestations selon la loi fédérale sur les prestations
@@ -361,7 +368,7 @@ c) Pluralité de
 personnes en
 formation
 
-Art. 2011) 1Lorsque plusieurs personnes sont en formation au sein de l'unité
+Art. 2012) 1Lorsque plusieurs personnes sont en formation au sein de l'unité
 considérée, l'Office peut user d'une clé de répartition proportionnelle, basée
 sur le coût usuel des diverses formations, pour calculer la prestation exigible à
 reporter au budget de chaque personne en formation.
@@ -380,7 +387,7 @@ revenus de la
 personne en
 formation
 
-Art. 2112) 1Les gains accessoires réalisés par les personnes en formation
+Art. 2113) 1Les gains accessoires réalisés par les personnes en formation
 pour l'année en cours sont déduits du RDU dans lequel ils ont été
 comptabilisés.
 2
@@ -395,7 +402,7 @@ RDU, pour être pris en compte dans leurs budgets respectifs, conformément
 aux dispositions en la matière.
 e) Fortune
 
-Art. 2213) 1Une part variable de la fortune, selon les dispositions des sections
+Art. 2214) 1Une part variable de la fortune, selon les dispositions des sections
 2 et 3 ci-dessous, est ajoutée au revenu déterminant.
 2
 
@@ -405,7 +412,7 @@ Dépenses
 déterminantes:
 a) Principe
 
-Art. 2314) 1Les dépenses déterminantes sont composées du forfait pour frais
+Art. 2315) 1Les dépenses déterminantes sont composées du forfait pour frais
 d’entretien, des frais de logement, des primes LAMal, des impôts ainsi que, le
 cas échéant, de frais particuliers.
 2
@@ -416,34 +423,33 @@ b) Frais d’entretien Art. 24
 
 Les montants retenus au titre des frais d'entretien sont arrêtés par le
 Conseil d'Etat.
-
-c) Frais de
-logement
-
-Art. 25 1Les frais de logement, loyer ou intérêts hypothécaires, sont pris en
-compte jusqu'à concurrence du montant correspondant à un loyer convenable,
-11)
+12)
 
 er
 
 Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 juillet 2014 et A du 3 juillet
 2017 avec effet au 10 juillet 2017
-12)
-er
-Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 juillet 2014
 13)
 er
+Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 juillet 2014
+14)
+er
 Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 juillet 2014 et A du 3 juillet
 2017 avec effet au 10 juillet 2017
-14)
+15)
 er
 Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 juillet 2014
 
 5
 
 418.110
+c) Frais de
+logement
+
+Art. 25 1Les frais de logement, loyer ou intérêts hypothécaires, sont pris en
+compte jusqu'à concurrence du montant correspondant à un loyer convenable,
 selon l'arrêté du Conseil d’Etat fixant les normes pour le calcul de l'aide
-matérielle, du 4 novembre 199815).
+matérielle, du 4 novembre 199816).
 2
 
 Les frais de logement sont pris en compte charges comprises. Celles-ci
@@ -479,12 +485,12 @@ n'aient pas été considérés d'une autre façon.
 Section 2: Prise en compte des UER
 Sous-section 2.1: Personne en formation relevant de l'UER parentale
 dont la personne en formation fait partie (art. 21 et 24 du
-RELHaCoPS)16)
+RELHaCoPS)17)
 Revenus
 déterminants:
 a) Fortune
 
-Art. 2917) 1La fortune est prise en considération pour le montant dépassant la
+Art. 2918) 1La fortune est prise en considération pour le montant dépassant la
 somme de 10.000 francs par personne faisant partie de l’UER.
 2
 
@@ -498,34 +504,35 @@ considération.
 b) Familles
 Art. 30 1Lorsque l'UER n'inclut qu'un seul adulte, enfants majeurs
 monoparentales compris, le revenu déterminant n'est pris en compte qu’à hauteur de 90%.
+2
 
 non
 
-2
-
 Cette réduction ne s'applique pas à l’éventuelle part de la fortune prise en
 compte.
+
+16)
+
+RSN 831.02
+er
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+18)
+Teneur selon A du 3 juillet 2017 (FO 2017 n° 27) avec effet au 10 juillet 2017
+17)
+
+6
+
+418.110
 Dépenses
 déterminantes:
 Logement
 nécessaire
 
-Art. 3118) Les frais d'entretien de la personne en formation qui dispose d'un
+Art. 3119) Les frais d'entretien de la personne en formation qui dispose d'un
 logement nécessaire (art. 40) hors du domicile parental sont pris en compte
 dans son propre budget.
-15)
 
-RSN 831.02
-er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-17)
-Teneur selon A du 3 juillet 2017 (FO 2017 n° 27) avec effet au 10 juillet 2017
-16)
-
-6
-
-418.110
-Prestation exigible: Art. 3219)
+Prestation exigible: Art. 3220)
 
 1
 
@@ -564,7 +571,7 @@ personne en formation.
 Un surplus de dépenses est pris en compte dans son entier.
 
 Section 3: Budget de la personne en formation
-Revenus, rentes et Art. 3520) 1Les revenus éventuels de la personne en formation sont pris en
+Revenus, rentes et Art. 3521) 1Les revenus éventuels de la personne en formation sont pris en
 pensions de la
 compte uniquement dans son budget propre.
 personne en
@@ -592,35 +599,32 @@ franchise dont le montant est arrêté par le Conseil d'Etat.
 b) gains
 accessoires
 
-Art. 3721) 1D’éventuels gains accessoires servent en priorité à financer un
+Art. 3722) 1D’éventuels gains accessoires servent en priorité à financer un
 éventuel déficit non couvert par la bourse, selon le budget admis.
-2
-
-Les quatre cinquièmes du solde sont comptabilisés comme revenu de la
-personne en formation, lors de l'octroi de l’aide annuelle suivante, après
-déduction d'une franchise dont le montant est arrêté par le Conseil d'Etat.
-18)
+19)
 
 er
 
 Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 juillet 2014
 Teneur selon A du 3 juillet 2017 (FO 2017 n° 27) avec effet au 10 juillet 2017
-20)
+21)
 er
 Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 juillet 2014 et A du 3 juillet
 2017 (FO 2017 n° 27) avec effet au 10 juillet 2017
-21)
-er
-Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 juillet 2014
-19)
+20)
 
 7
 
 418.110
+2
+
+Les quatre cinquièmes du solde sont comptabilisés comme revenu de la
+personne en formation, lors de l'octroi de l’aide annuelle suivante, après
+déduction d'une franchise dont le montant est arrêté par le Conseil d'Etat.
 c) Part sur la
 fortune
 
-Art. 3822) Après déduction de 10.000 francs, la fortune nette de la personne
+Art. 3823) Après déduction de 10.000 francs, la fortune nette de la personne
 en formation est divisée par le nombre d'années nécessaires à l'achèvement
 de la formation. Le montant ainsi déterminé est ajouté à ses revenus.
 
@@ -638,7 +642,7 @@ Dépenses:
 a) Logement
 nécessaire
 
-Art. 4023) 1Les frais engendrés par l'entretien et le logement à proximité du
+Art. 4024) 1Les frais engendrés par l'entretien et le logement à proximité du
 lieu de formation sont pris en compte lorsque la personne en formation ne peut
 raisonnablement pas rentrer quotidiennement au domicile.
 2
@@ -659,7 +663,7 @@ retenus au titre des dépenses dans son budget.
 c) Repas
 extérieurs
 
-Art. 4224) Lorsque la personne en formation ne peut pas rentrer au domicile,
+Art. 4225) Lorsque la personne en formation ne peut pas rentrer au domicile,
 une participation aux frais de repas de midi est prise en compte par jour de
 formation. Son montant est arrêté par le Conseil d'Etat.
 2
@@ -685,12 +689,8 @@ e) Forfait pour
 frais de
 formation
 
-Art. 4425) 1L’Office établit une liste de forfaits pris en considération selon le
+Art. 4426) 1L’Office établit une liste de forfaits pris en considération selon le
 type et le degré de la formation. Ces forfaits englobent les taxes, les frais de
-matériel et d’ouvrages, hors frais d'équipement informatique, matériel ou
-logiciel, et outillages. Ils peuvent aussi inclure des frais résultant de stages ou
-autres activités obligatoires à l'accomplissement d'une formation particulière.
-
 22)
 
 er
@@ -704,11 +704,17 @@ Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 juillet 2014
 25)
 er
 Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 juillet 2014
+26)
+er
+Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 juillet 2014
 23)
 
 8
 
 418.110
+matériel et d’ouvrages, hors frais d'équipement informatique, matériel ou
+logiciel, et outillages. Ils peuvent aussi inclure des frais résultant de stages ou
+autres activités obligatoires à l'accomplissement d'une formation particulière.
 2
 
 Le Conseil d'Etat arrête le montant maximum pris en compte pour
@@ -778,11 +784,11 @@ Le montant du prêt est fixé annuellement sur la base d'un budget.
 
 Le prêt ne peut dépasser 10.000 francs par année de formation et 40.000
 francs pour l'ensemble d'une formation.
-Exclusion
-
 9
 
 418.110
+Exclusion
+
 Art. 50 1L’Office détermine, sur la base de la situation personnelle de la
 personne en formation, la potentialité de remboursement du prêt à l'issue de
 celle-ci.
@@ -834,7 +840,7 @@ particulières
 
 Art. 53 Les subsides de recherche, au sens du décret sur le fonds pour
 l'encouragement des études et de la formation professionnelle, du 3 février
-199326), sont calculés en fonction de normes établies par le Conseil d'Etat.
+199327), sont calculés en fonction de normes établies par le Conseil d'Etat.
 
 CHAPITRE 6
 Procédure
@@ -853,8 +859,7 @@ Les demandes sont déposées dans les formes prévues à l'article 26
 Les personnes domiciliées dans le Canton de Neuchâtel déposent leur
 demande de prestations sociales auprès du GSR compétent. A défaut, les
 demandes sont déposées auprès de l'Office.
-
-26)
+27)
 
 10
 
@@ -867,7 +872,7 @@ Une demande de prêt consécutive à un refus de bourse est déposée à
 l'Office.
 Délai
 
-Art. 5527) 1Pour les formations annuelles débutant entre août et octobre, la
+Art. 5528) 1Pour les formations annuelles débutant entre août et octobre, la
 demande doit être présentée jusqu'au 31 décembre suivant. Les demandes
 déposées après cette date mais avant le 30 avril peuvent faire l'objet d'un
 octroi de l'aide pour le second semestre uniquement.
@@ -890,7 +895,7 @@ Décision
 
 Art. 57 L'aide est octroyée, refusée ou son remboursement est exigé par
 décision conformément à la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197928).
+(LPJA), du 27 juin 197929).
 
 Versement de
 l’aide
@@ -921,7 +926,7 @@ acquises prorata temporis des mois de formation suivis.
 Modifications
 ultérieures
 
-Art. 6029) 1La décision d'octroi réserve la modification de l'aide en cas de
+Art. 6030) 1La décision d'octroi réserve la modification de l'aide en cas de
 changement dans la composition de l'UER ou de changements importants des
 éléments de calcul du RDU ou de l'aide.
 2
@@ -930,16 +935,16 @@ Les changements survenus après dépôt de la demande sont pris en compte
 pour la révision des aides versées pour un second semestre de formation.
 Ceux survenus durant le second semestre sont sans effet.
 
-27)
+28)
 
 er
 
 Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 juillet 2014
 RSN 152.130
-29)
+30)
 er
 Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet au 1 juillet 2014
-28)
+29)
 
 11
 
@@ -957,7 +962,7 @@ d'éventuelles aides à la formation accordées à d'autres membres de l'UER.
 Restitution et
 remise
 
-Art. 60a30) 1L’Office décide de l’obligation de restituer et de son étendue et
+Art. 60a31) 1L’Office décide de l’obligation de restituer et de son étendue et
 informe l’intéressé de la possibilité de solliciter une remise, aux conditions de
 l’article 34 LAF.
 2
@@ -986,7 +991,7 @@ b) de la suppression de la reconnaissance de la formation suivie.
 b) Mise en place
 des GSR
 
-Art. 6231)
+Art. 6232)
 
 Abrogation et
 modification
@@ -1004,8 +1009,8 @@ Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
 Le département est chargé de son exécution.
 
-30)
 31)
+32)
 
 12
 
@@ -1018,12 +1023,12 @@ Annexe:
 I) Sont abrogés:
 - Le règlement d'exécution de la loi sur les bourses d'études et de formation
 et du décret sur le fonds pour l'encouragement des études et de la
-formation professionnelle, du 22 août 200132) (RSN 418.110)
+formation professionnelle, du 22 août 200133) (RSN 418.110)
 - L'arrêté concernant l'adoption des barèmes A, B, C et D, destinés au calcul
 des bourses d'études, d'apprentissage, de perfectionnement et de
-reconversion professionnels, du 17 juin 200233) (RSN 418.110.1)
+reconversion professionnels, du 17 juin 200234) (RSN 418.110.1)
 - Le règlement d'application relatif aux modalités d'octroi des bourses de
-reconversion professionnelle, du 5 octobre 199534) (RSN 418.110.0)
+reconversion professionnelle, du 5 octobre 199535) (RSN 418.110.0)
 II) Sont modifiés comme suit:
 - Règlement d'examens concernant les brevets spéciaux pour l'enseignement
 des activités manuelles sur bois, cartonnage, vannerie, métal (AMB)et des
@@ -1034,12 +1039,12 @@ Article 17, alinéa 1
 1969" sont remplacés par "loi sur les aides à la formation, du 19 février
 2013".
 
-32)
+33)
 
 FO 2001 N° 63
 FO 2002 N° 45
-34)
+35)
 FO 1995 N° 78
-33)
+34)
 
 13
