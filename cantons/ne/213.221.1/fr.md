@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "213.221.1"
 title: "Arrêté concernant le recouvrement et l'avance des contributions d'entretien"
 lang: "fr"
-version: "2014-02-17"
-source: "https://www.lexfind.ch/tolv/62511/fr"
+version: "2017-09-20"
+source: "https://www.lexfind.ch/tolv/62513/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11815"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le recouvrement et l'avance
 des contributions d'entretien (ARACE)
 
 Etat au
-17 février 2014
+20 septembre 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le recouvrement et l'avance des contributions d'entretien (LRACE),
@@ -58,16 +58,19 @@ procuration.
 Il accorde des avances aux conditions fixées par la loi et le présent arrêté et il
 entreprend toute démarche utile, civile, pénale ou administrative, pour
 recouvrer les créances de l'Etat qui en résultent.
+Service chargé
+des contrôles
+
+Art. 2a2) Le service de l'emploi est le service chargé d'effectuer des contrôles
+portant sur les conditions d'octroi des avances, sur la conformité de l’utilisation
+de celles-ci ou sur les conditions d'un remboursement des avances fournies
+(art. 7a LRACE).
+
 Demandes
 d'avances
 
-Art. 32) Dans l'examen des demandes d'avances, l'office se base sur l'unité
+Art. 33) Dans l'examen des demandes d'avances, l'office se base sur l'unité
 économique de référence (UER), le revenu déterminant unifié (RDU) ainsi que
-la fortune, établis conformément à la loi sur l'harmonisation et la coordination
-des prestations sociales (LHaCoPS), du 23 février 20053).
-2
-
-Abrogé.
 
 o
 
@@ -75,18 +78,24 @@ FO 1998 N 43
 1)
 RSN 213.221
 2)
+Introduit pas A du 20 septembre 2017 (FO 2017 N° 38) avec effet immédiat
+3)
 er
 Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-3)
-RSN 831.4
 
 1
 
 213.221.1
+la fortune, établis conformément à la loi sur l'harmonisation et la coordination
+des prestations sociales (LHaCoPS), du 23 février 20054).
+2
+
+Abrogé.
+
 Obligation de
 renseigner
 
-Art. 44)
+Art. 45)
 
 1
 
@@ -103,10 +112,10 @@ importants ou dissimule des pièces utiles.
 Début du droit aux
 avances
 
-Art. 55) Les avances sont en principe accordées pour les contributions
+Art. 56) Les avances sont en principe accordées pour les contributions
 d'entretien dues dès le mois au cours duquel la demande est déposée.
 
-Limites de revenus Art. 66) 1Le montant des avances correspond à la somme fixée par la décision
+Limites de revenus Art. 67) 1Le montant des avances correspond à la somme fixée par la décision
 et montant des
 judiciaire, mais au maximum à 450 francs par mois et par contribution, lorsque:
 avances
@@ -146,24 +155,19 @@ Abrogé.
 
 Limites de fortune
 
-Art. 77) Des avances ne sont accordées que lorsque:
-a) la fortune ne dépasse pas 55.000 francs, si l'UER du requérant n'inclut
-qu'un seul adulte (enfants majeurs non compris. Ce montant est doublé
-lorsque la fortune est représentée en tout ou partie par des biens
-immobiliers habités par le requérant ou des biens commerciaux exploités
-par lui et constituant une source de ses revenus;
-b) la fortune ne dépasse pas 88.000 francs, si l'UER du requérant inclut deux
-adultes (enfants majeurs non compris). Ce montant est doublé lorsque la
+Art. 78) Des avances ne sont accordées que lorsque:
+
 4)
 5)
 6)
-
 7)
+
+8)
 
 2
 
+RSN 831.4
 er
-
 Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
 Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97), A du 8 décembre 2008 (FO 2008 N°
@@ -174,6 +178,13 @@ er
 56) et A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
 
 213.221.1
+a) la fortune ne dépasse pas 55.000 francs, si l'UER du requérant n'inclut
+qu'un seul adulte (enfants majeurs non compris. Ce montant est doublé
+lorsque la fortune est représentée en tout ou partie par des biens
+immobiliers habités par le requérant ou des biens commerciaux exploités
+par lui et constituant une source de ses revenus;
+b) la fortune ne dépasse pas 88.000 francs, si l'UER du requérant inclut deux
+adultes (enfants majeurs non compris). Ce montant est doublé lorsque la
 fortune est représentée en tout ou partie par des biens immobiliers habités
 par les deux adultes de l'UER ou des biens commerciaux exploités par l'un
 ou l'autre et constituant une source de revenus.
@@ -182,7 +193,7 @@ renouvellement et
 suppression des
 avances
 
-Art. 88) 1Les avances sont en principe accordées une première fois pour une
+Art. 89) 1Les avances sont en principe accordées une première fois pour une
 période de douze mois.
 2
 
@@ -209,7 +220,7 @@ les enfants bénéficiaires résident effectivement en Suisse.
 
 Restitution
 
-Art. 109)
+Art. 1010)
 
 1
 
@@ -235,7 +246,7 @@ réciprocité, à l'encontre d'un débiteur domicilié dans le canton.
 Dispositions
 transitoires
 
-Art. 1310) 1Les avances en cours lors de l'entrée en vigueur du présent arrêté
+Art. 1311) 1Les avances en cours lors de l'entrée en vigueur du présent arrêté
 sont soumises au nouveau droit.
 2
 
@@ -245,39 +256,40 @@ vigueur jusqu'à leur échéance.
 
 L'octroi d'avances en application du nouveau droit n'est examiné que sur
 demande expresse.
+
+9)
+
+Teneur selon A du 8 mars 1999 (FO 1999 N° 20) et A temporaire du 17 février 2014 (FO
+2014 N° 8) avec effet immédiat.
+10)
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+11)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+
+3
+
+213.221.1
 Abrogation
 
 Art. 14 L'arrêté concernant le recouvrement et l'avance des contributions
-d'entretien, du 11 décembre 199611), est abrogé.
+d'entretien, du 11 décembre 199612), est abrogé.
 
 Exécution,
 publication, entrée
 en vigueur
 
-Art. 1512) Le Département de l'économie et de l'action sociale est chargé de
+Art. 1513) Le Département de l'économie et de l'action sociale est chargé de
 l'exécution du présent arrêté, qui entre en vigueur le 1er juillet 1998, sera publié
 dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-8)
-
-Teneur selon A du 8 mars 1999 (FO 1999 N° 20) et A temporaire du 17 février 2014 (FO
-2014 N° 8) avec effet immédiat.
-9)
-Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
-10)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-11)
-o
-FO 1996 N 95
-
-3
-
-213.221.1
-
 12)
+13)
 
 4
 
+o
+
+FO 1996 N 95
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
