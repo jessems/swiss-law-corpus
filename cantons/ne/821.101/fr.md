@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.101"
 title: "Règlement d'application de la loi d'introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/54794/fr"
+version: "2017-09-20"
+source: "https://www.lexfind.ch/tolv/54796/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10311"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'application de la loi d'introduction de la loi fédérale sur
 l'assurance-maladie (RALILAMal)
 
 Etat au
-er
-1 mars 2017
+20 septembre 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -54,14 +53,14 @@ d’exécution du département.
 veille à ce que les assureurs, les employeurs, les assurés, les services
 administratifs cantonaux et communaux se conforment aux dispositions
 légales fédérales et cantonales. Il édicte à cet effet les directives nécessaires.
+3L'office
+
 peut procéder à toutes investigations utiles aux fins d’établir la
 soumission à l’obligation d’assurance ou la justification de la classification. Les
 services de l’administration cantonale, les services communaux, les
 employeurs, les assureurs et les assurés sont tenus de fournir à l'office tous
 les renseignements utiles à l’exécution de ses tâches ou propres à justifier une
 révision de la classification.
-3L'office
-
 4L'office
 
 évalue chaque année les incidences financières des normes de
@@ -83,13 +82,20 @@ RSN 831.4
 821.101
 régimes sociaux et rédige tous rapports utiles et donne son préavis à l’intention
 du-de la- chef(fe) du département.
+Service chargé
+des contrôles
+
+Art. 2a5) Le service de l'emploi est le service chargé d'effectuer des contrôles
+portant sur les conditions d'octroi des subsides ou sur les conditions d'un
+remboursement des subsides fournis (art. 28a LILAMal).
+
 Service des
 migrations
 a) en matière
 d'affiliation
 
 Art. 3 1Pour les personnes soumises à la loi fédérale sur l'asile, du 26 juin
-19985), le service des migrations (ci-après: SMIG) est compétent pour
+19986), le service des migrations (ci-après: SMIG) est compétent pour
 l’affiliation des personnes titulaires des permis N, F ou S et les bénéficiaires de
 l’aide d’urgence.
 
@@ -148,19 +154,21 @@ Art. 8 1En cas de violation grave des dispositions légales, réglementaires ou
 conventionnelles, le Conseil d’Etat peut, après avertissement, exclure
 l’assureur fautif de la convention pour la fin de l’année en cours ou, si
 nécessaire, avec effet immédiat.
+5)
+6)
+
+2
+
+Introduit pas A du 20 septembre 2017 (FO 2017 N° 38) avec effet immédiat
+RS 142.31
+
+821.101
 2L’assureur
 
 exclu est soumis aux règles applicables aux assureurs non
 conventionnés. L'office informe tous les assurés concernés des conséquences
 de l’exclusion.
 
-5)
-
-2
-
-RS 142.31
-
-821.101
 CHAPITRE 2
 Affiliation
 Contrôle
@@ -228,6 +236,9 @@ négligé ou refusé de fournir à l'office les documents permettant d’éviter
 l’affiliation d’office.
 3L'assureur d'office est également autorisé à percevoir des frais.
 
+3
+
+821.101
 Obligations des Art. 14 1Les employeurs sont tenus d’assurer les travailleurs étrangers dont
 employeurs
 l’activité dépendante relève d’une autorisation de séjour de moins de trois
@@ -239,10 +250,6 @@ de séjour de
 moins de trois 2L’employeur est tenu de prélever le montant des primes sur le salaire de
 mois
 l’assuré et de le verser à l’assureur.
-
-3
-
-821.101
 3En cas de négligence, l’employeur est responsable des conséquences d’un
 
 défaut d’affiliation et du paiement des primes.
@@ -319,6 +326,10 @@ la suspension par l'office.
 2Si la personne disparue n’a pas réintégré son domicile dans le canton durant
 
 cette période, elle est radiée de l’effectif de son assureur.
+
+4
+
+821.101
 3L’assuré
 
 est réintégré dans ses droits et obligations dès le jour où il
@@ -329,13 +340,10 @@ l'obligation
 d'assurance
 a) principe
 
-4
-
 Art. 19 Les personnes assurées à l'étranger peuvent être dispensées, en
 application des articles 2 et 6 OAMal, de l'obligation d'assurance suisse,
 lorsqu'elles bénéficient d'une couverture étrangère équivalente.
 
-821.101
 b) conditions
 
 Art. 20 1La demande de dispense est adressée à l'office, accompagnée d’une
@@ -389,6 +397,9 @@ actes de défaut de biens délivrés contre leurs assurés en vue du
 remboursement de leurs créances.
 3L'office fixe les modalités et le contenu des communications.
 
+5
+
+821.101
 Fichier cantonal
 des affiliations et
 des classifications
@@ -397,17 +408,14 @@ Art. 26
 
 1L'office tient le fichier cantonal des affiliations et des classifications.
 
-l’égard des assureurs et des personnes soumises à l’obligation
-d’assurance, les données du fichier de l'office font foi.
 2A
 
+l’égard des assureurs et des personnes soumises à l’obligation
+d’assurance, les données du fichier de l'office font foi.
 3L'office communique aux assureurs toutes les mutations utiles à l’exécution
 
 de leurs tâches.
 
-5
-
-821.101
 CHAPITRE 3
 Réduction des primes; subsides
 Section 1: Classification des assurés
@@ -441,7 +449,8 @@ début et à la fin de l’aide sociale matérielle. Le département peut prévo
 exceptions.
 b) personnes
 Art. 29 1Les personnes bénéficiaires de prestations complémentaires à
-bénéficiaires de l'AVS/AI sont classifiées d'office dans la classification des bénéficiaires dont la
+bénéficiaires de
+l'AVS/AI sont classifiées d'office dans la classification des bénéficiaires dont la
 prestations
 complémentaire prime est subventionnée intégralement jusqu'à concurrence du montant fixé
 chaque année par le Département fédéral de l'intérieur.
@@ -466,33 +475,28 @@ c) bénéficiaires
 d'aides
 individuelles
 
-Art. 29a6) Ont droit au subside de leur prime jusqu'à concurrence du montant
+Art. 29a7) Ont droit au subside de leur prime jusqu'à concurrence du montant
 fixé chaque année par le Département fédéral de l'intérieur les personnes qui:
 - vivent en permanence pour une longue période dans un EMS autorisé au
-sens de la loi de santé (LS), du 6 février 19957), et
-- disposent d’un revenu déterminant supérieur aux dépenses reconnues
-selon la loi fédérale sur les prestations complémentaires (LPC)8) mais sont
-au bénéfice d'une aide individuelle annuelle, au sens de l'article 23 de la loi
-sur le financement des établissements médicaux-sociaux (LFinEMS), du 28
-
-6)
+sens de la loi de santé (LS), du 6 février 19958), et
 7)
-8)
 
 6
 
 Introduit par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1er mars 2017
-RSN 800.1
-RS 831.30
 
 821.101
-septembre 20109), qui est supérieure à la prime moyenne cantonale pour le
+- disposent d’un revenu déterminant supérieur aux dépenses reconnues
+selon la loi fédérale sur les prestations complémentaires (LPC)9) mais sont
+au bénéfice d'une aide individuelle annuelle, au sens de l'article 23 de la loi
+sur le financement des établissements médicaux-sociaux (LFinEMS), du 28
+septembre 201010), qui est supérieure à la prime moyenne cantonale pour le
 groupe d'âge considéré de l'année en question.
 d) personnes de
 condition
 indépendante
 
-Art. 3010) 1Les assurés de condition indépendante au sens du recensement
+Art. 3011) 1Les assurés de condition indépendante au sens du recensement
 fiscal perçoivent un subside chaque année sur demande conformément à
 l'article 17, alinéa 1, 2e phrase, LILAMal.
 2L'office
@@ -549,6 +553,20 @@ courante dans le délai ordinaire imparti par le service compétent pour la
 taxation sans avoir obtenu de ce service un délai supplémentaire, il est
 classifié d'office dans le groupe des personnes non bénéficiaires avec effet au
 1er avril de l'année courante. L'assuré est reclassifié à sa demande selon la
+
+8)
+
+RSN 800.1
+RS 831.30
+10)
+832.30
+11)
+Teneur selon A du 20 février 2017 (FO 2017 N° 8) avec effet au 1er mars 2017
+9)
+
+7
+
+821.101
 procédure prévue pour la classification intermédiaire au sens de l'article 18
 LILAMal.
 4Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale de l'année
@@ -556,15 +574,6 @@ LILAMal.
 courante dans le délai supplémentaire accordé par le service compétent pour
 la taxation, il est classifié d'office dans le groupe des personnes non
 bénéficiaires avec effet au 1er avril de l'année courante. L'assuré est
-9)
-10)
-
-832.30
-Teneur selon A du 20 février 2017 (FO 2017 N° 8) avec effet au 1er mars 2017
-
-7
-
-821.101
 reclassifié, à sa demande selon la procédure prévue pour la classification
 intermédiaire au sens de l'article 18 LILAMal.
 c) absence de
@@ -635,6 +644,10 @@ dès 26 ans
 du GSR. L'office peut procéder à une classification d'office lorsqu'il constate
 
 que les conditions sont réunies.
+
+8
+
+821.101
 3L'office
 
 apprécie la situation en tenant compte de l’ensemble des
@@ -645,9 +658,6 @@ ses parents.
 principe, le droit au subside arrêté par le Conseil d'Etat est accordé
 lorsque le revenu déterminant de l'unité économique de référence, comparé
 aux normes de classification augmentées d'une unité supplémentaire
-8
-
-821.101
 (supplément pour enfant à charge) se situe dans l'une des classifications de
 bénéficiaires.
 5Lorsque l'unité économique de référence comprend des enfants mineurs, le
@@ -708,6 +718,9 @@ c) les revenus de l’assuré se modifient durablement, notamment par suite de
 la perte d’un emploi ou d’un changement d’orientation professionnelle, pour
 autant que la modification entraîne une diminution de revenus d’au moins
 20%.
+9
+
+821.101
 2Une
 
 période de chômage partiel ne donne pas droit à une classification
@@ -716,10 +729,6 @@ intermédiaire.
 
 En principe, la fortune est prise en compte en son état au 31 décembre de
 l’année écoulée.
-
-9
-
-821.101
 Classification
 provisoire
 
@@ -783,6 +792,9 @@ Art. 48
 2L'étendue de l'obligation de restituer est fixée par une décision.
 3L'office indique la possibilité d'une remise dans la décision de restitution.
 
+10
+
+821.101
 Remise
 
 Art. 49 1La restitution entière ou partielle des subsides alloués indûment ne
@@ -791,10 +803,6 @@ bonne foi lorsqu'il les a perçus.
 2Est déterminant, pour apprécier s'il y a une situation difficile, le moment où la
 
 décision de restitution est exécutoire.
-
-10
-
-821.101
 3La demande de remise doit être adressée par écrit auprès de l'office. Elle doit
 
 être motivée, accompagnée des pièces nécessaires et déposée au plus tard
@@ -811,7 +819,7 @@ Art. 50 1Il y a situation difficile lorsque les dépenses reconnues selon l'alin
 a) comme montant destiné à la couverture des besoins vitaux: les montants
 maximaux indiqués à l'article 3b, alinéa 1, lettre a, de la loi fédérale sur les
 prestations complémentaires à l'assurance-vieillesse, survivants et invalidité
-(LPC), du 15 mars 196511);
+(LPC), du 15 mars 196512);
 b) comme loyer et accessoires: le montant réel, mais au plus, le montant
 maximal au sens de l'article 5, alinéa 1, lettre b, LPC;
 c) comme montant pour l'assurance obligatoire des soins: les primes réelles,
@@ -852,6 +860,14 @@ la transmet aux assureurs pour vérification.
 3Après contrôle, l'office établit un décompte définitif par assureur et décide du
 
 règlement des soldes.
+
+12)
+
+RS 831.30
+
+11
+
+821.101
 Versement des
 subsides aux
 assureurs
@@ -862,14 +878,6 @@ acomptes sur la base de prévisions budgétaires.
 2Il peut adapter les acomptes sur la base du contrôle mensuel des estimations
 
 budgétaires.
-
-11)
-
-RS 831.30
-
-11
-
-821.101
 Répercussion des
 subsides sur les
 primes de
@@ -957,19 +965,19 @@ modifiées
 Art. 60 Sont modifiés dès l’entrée en vigueur du présent règlement:
 a) la directive relative à l'assurance-maladie des requérants d'asile, des
 personnes admises à titre provisoire et des personnes à protéger, du 23
-décembre 200512)
+décembre 200513)
 Préambule
 Vu le règlement d'application de la loi fédérale sur l'assurance-maladie
 (RALILAMal), du 18 décembre 2013
 b) l'Arrêté d'application de l'ordonnance fédérale relative au relèvement des
-limites de revenu introduit dans la LAMal, du 10 septembre 199613)
+limites de revenu introduit dans la LAMal, du 10 septembre 199614)
 Article 2 alinéa 2
 Sous réserve de l'article 29 RALILAMal
 
 Abrogation
 
 Art. 61 Le Règlement d'application de la loi d'introduction de la loi fédérale
-sur l'assurance-maladie (RALILAMal), du 31 janvier 199614), est abrogé.
+sur l'assurance-maladie (RALILAMal), du 31 janvier 199615), est abrogé.
 
 Entrée en vigueur
 
@@ -982,12 +990,12 @@ Art. 62
 sera publié dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
 
-12)
+13)
 
 RSN 132.092
 RSN 821.106
-14)
+15)
 FO 1996 N° 10
-13)
+14)
 
 13
