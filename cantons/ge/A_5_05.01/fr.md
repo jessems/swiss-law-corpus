@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2017-02-15"
-source: "https://www.lexfind.ch/tolv/172983/fr"
+version: "2017-09-20"
+source: "https://www.lexfind.ch/tolv/172984/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -84,13 +84,25 @@ autorités.(20)
 a) ceux désignés lors du premier tour; (23)
 b) ceux désignés par l'ensemble des mandataires des listes du premier tour en cas de regroupement de celles-ci. (20)
 6 Le remplaçant du mandataire n'intervient qu'en cas d'indisponibilité du mandataire. (23)
-Art. 4A (11) Dépôt des comptes
+Art. 4A (26) Listes de candidats
+Ordre des dépôts (art. 24, al. 3, de la loi)
+
+1 Les listes de candidats aux élections sont pourvues d’un numéro d’ordre selon la date de leur dépôt.
+2 Un numéro d'ordre précédemment attribué à une liste déposée est perdu dans les cas suivants :
+a) ajout de candidats, hors remplacement;
+b) retrait de candidats si bien que la liste ne compte plus le nombre minimum de candidats;
+c) retrait de tous les candidats.
+Dépôt au second tour
+
+3 En cas de second tour, le dépôt des listes peut avoir lieu au plus tôt le lundi suivant le dernier jour du scrutin du premier tour.
+Art. 4B (26) Dépôt des comptes
 Compétences (art. 29A, al. 1, 3, 5 et 7, de la loi)
 
 1 Les partis politiques, associations ou groupements soumis à l’obligation de déposer leurs comptes conformément à l’article 29A, alinéas 1 et 5, de la loi déposent les documents
 requis par la loi et le présent règlement auprès du service.
 2 Le service transmet les documents reçus à la direction du support et des opérations de vote de la chancellerie d’Etat (ci-après : la direction). La direction procède aux contrôles requis
 par la loi.
+
 Procédure
 
 3 A l’issue du contrôle et lorsque ce dernier a un impact financier, la direction en informe, par voie de décision sujette à recours, le parti, l’association ou le groupement concerné.
@@ -101,10 +113,9 @@ Consultation (art. 29A, al. 8, de la loi)
 5 La consultation des comptes et des listes de donateurs a lieu dans les locaux du service.
 Attestation de conformité (art. 29A, al. 10, de la loi)
 
-6 Le contrôle des comptes doit donner une assurance raisonnable que les comptes sont conformes aux articles 4C, alinéas 1 et 2, respectivement 4D, alinéa 1. La chancellerie d’Etat
-établit un modèle d’attestation de conformité.
-
-Art. 4B (11) Fiduciaires reconnues (art. 29A, al. 9, de la loi)
+6 Le contrôle des comptes doit donner une assurance raisonnable que les comptes sont conformes aux articles 4D et 4E. La chancellerie d’Etat établit un modèle d’attestation de
+conformité.(26)
+Art. 4C (26) Fiduciaires reconnues (art. 29A, al. 9, de la loi)
 1 Est considéré comme fiduciaire reconnue par l’autorité compétente au sens de l’article 29A, alinéa 9, de la loi tout organe de contrôle :
 a) dont le réviseur effectuant le contrôle est un réviseur agréé au sens de l’article 5 de la loi fédérale sur l’agrément et la surveillance des réviseurs, du 16 décembre 2005, par
 l’autorité fédérale de surveillance en matière de révision;
@@ -122,28 +133,21 @@ e) l’acceptation de cadeaux de valeur ou d’avantages particuliers.
 Attestation d’indépendance
 
 4 L’organe de contrôle atteste par écrit qu’il respecte la condition de l’indépendance.
-Art. 4C (11) Modèle de comptes des partis politiques (art. 29A, al. 3, de la loi)
-1 Les partis politiques, groupements et associations au sens de l’article 29A, alinéa 1, de la loi établissent leurs comptes selon les principes et méthodes comptables figurant à l’article
-662a du code des obligations. Ils tiennent notamment compte des principes suivants :
-a) l’intégralité des comptes annuels;
-b) la clarté et le caractère essentiel des informations;
-c) la prudence;
-d) le principe de continuation de l’exploitation;
-e) la continuité dans la présentation et l’évaluation;
-f) l’interdiction de compensation entre actifs et passifs ainsi qu’entre charges et produits.
-2 L’article 669, alinéas 2 et 3, du code des obligations n’est pas applicable.
-3 Les documents remis par les partis politiques, groupements et associations au service comprennent au minimum :
+Art. 4D (26) Modèle de comptes des partis politiques (art. 29A, al. 3, de la loi)
+1 Les partis politiques, groupements et associations au sens de l’article 29A, alinéa 1, de la loi établissent leurs comptes selon les principes et méthodes comptables figurant aux
+articles 957 et suivants du code des obligations.
+2 Les documents remis par les partis politiques, groupements et associations au service comprennent au minimum :
 a) un bilan;
 b) un compte de fonctionnement;
 c) une liste exhaustive des donateurs.
-4 Le bilan comprend au minimum les rubriques figurant dans l’annexe 1. Le compte de fonctionnement comprend au minimum les rubriques figurant dans l’annexe 2. Les frais politiques
+3 Le bilan comprend au minimum les rubriques figurant dans l’annexe 1. Le compte de fonctionnement comprend au minimum les rubriques figurant dans l’annexe 2. Les frais politiques
 comprennent toutes les charges directement imputables à une activité politique.
-5 Lorsque les dépenses annuelles des partis politiques, groupements et associations atteignent le seuil de matérialité prévu à l'article 29A, alinéa 1, de la loi, les documents remis par
+4 Lorsque les dépenses annuelles des partis politiques, groupements et associations atteignent le seuil de matérialité prévu à l'article 29A, alinéa 1, de la loi, les documents remis par
 ces derniers comprennent également :
-a) une confirmation officielle que l’organe de contrôle est agréé par l’autorité fédérale de surveillance, au sens de l’article 4B, alinéa 1, lettre a, du présent règlement;
-b) l’attestation d’indépendance de l’organe de contrôle, au sens de l’article 4B, alinéa 4, du présent règlement;
-c) l’attestation de conformité, établie par l’organe de contrôle. (23)
-Art. 4D (11) Modèle de comptes des groupements et associations (art. 29A, al. 7, de la loi)
+a) une confirmation officielle que l’organe de contrôle est agréé par l’autorité fédérale de surveillance, au sens de l’article 4C, alinéa 1, lettre a, du présent règlement;
+b) l’attestation d’indépendance de l’organe de contrôle, au sens de l’article 4C, alinéa 4, du présent règlement;
+c) l’attestation de conformité, établie par l’organe de contrôle.
+Art. 4E(26) Modèle de comptes des groupements et associations (art. 29A, al. 7, de la loi)
 1 Les groupements au sens de l’article 29A, alinéa 5, de la loi tiennent une comptabilité de caisse.
 2 Les documents remis par les groupements au service comprennent au minimum :
 a) un compte de fonctionnement;
@@ -152,9 +156,9 @@ b) une liste exhaustive des donateurs.
 activité politique.
 4 Lorsque les dépenses totales d'un groupement pour toutes les opérations électorales se tenant à une même date atteignent le seuil de matérialité prévu à l'article 29A, alinéa 5, de la
 loi, les documents remis par ce dernier comprennent également :
-a) une confirmation officielle que l’organe de contrôle est agréé par l’autorité fédérale de surveillance, au sens de l’article 4B, alinéa 1, lettre a, du présent règlement;
-b) l’attestation d’indépendance de l’organe de contrôle, au sens de l’article 4B, alinéa 4, du présent règlement;
-c) l’attestation de conformité, établie par l’organe de contrôle. (23)
+a) une confirmation officielle que l’organe de contrôle est agréé par l’autorité fédérale de surveillance, au sens de l’article 4C, alinéa 1, lettre a, du présent règlement;
+b) l’attestation d’indépendance de l’organe de contrôle, au sens de l’article 4C, alinéa 4, du présent règlement;
+c) l’attestation de conformité, établie par l’organe de contrôle. (26)
 
 Chapitre IV Locaux de vote, date des opérations électorales et heures de scrutin
 Art. 5 Locaux de vote
@@ -187,25 +191,17 @@ Art. 8D (6) Interdiction de propagande et informations supplémentaires
 2 L’exécutif peut faire parvenir aux électeurs des informations supplémentaires et notamment des avis rectificatifs en cas de changement significatif des circonstances de droit ou de fait
 durant la campagne ou lorsque la liberté de vote risque d’être faussée par une information erronée ou tendancieuse provenant de tiers.
 3 Pour les votations communales, les communes peuvent organiser des débats contradictoires ou y participer.
+
 Art. 8E(6) Autres interventions
 Lorsqu’une votation cantonale concerne spécifiquement une ou plusieurs communes dans l’exercice de leur puissance publique, l’exécutif peut faire parvenir aux électeurs de la
 commune une recommandation de vote, accompagnée d’une brève explication.
 
 Chapitre V Publication et affichage
-Art. 9 Publication
-Le service fait publier dans la Feuille d’avis officielle : (9)
-Prises de position
-
-a) les prises de position régulièrement déposées sur les sujets soumis à votation. Ces derniers sont publiés dans l’ordre suivant :
-1° fédéraux,
-2° cantonaux, dans l’ordre fixé par le Conseil d’Etat,
-3° communaux, dans l’ordre fixé par l'autorité exécutive communale;
-Liste des candidats
-
-b) les listes des candidats régulièrement déposées avec leur numéro d'ordre, les noms, prénoms et communes de domicile des candidats au plus tard 8 jours avant le dernier jour
-du scrutin.(8)
+Art. 9 (26) Publication
+Le service fait publier dans la Feuille d’avis officielle les listes des candidats régulièrement déposées avec leur numéro d'ordre, les noms, prénoms et communes de domicile des
+candidats au plus tard 8 jours avant le dernier jour du scrutin.
 Art. 10 Affichage récapitulatif (13)
-Le service fait afficher sur la voie publique, dans les locaux de vote et dans les isoloirs : (9)
+Le service fait afficher dans les isoloirs des locaux de vote : (26)
 Prises de position
 
 a) les prises de position régulièrement déposées, dans l’ordre suivant :
@@ -279,9 +275,9 @@ Art. 15 Personnel des locaux de vote
 Contrôle
 
 2 Pendant les heures de scrutin et de dépouillement, le service effectue une permanence électorale et peut en tout temps effectuer des contrôles du bon déroulement des opérations.
-
 Art. 16(14) Transmission du matériel électoral
 1 Au plus tard le vendredi précédant le scrutin, le matériel électoral est livré aux communes.
+
 2 En accord avec le service, cette tâche peut être prise en charge par les autorités communales ou un prestataire privé.
 3 En dérogation à l’alinéa 1, les employés de la Ville de Genève cherchent le matériel destiné à leur commune auprès du service.
 Art. 17 Urnes rouges et jaunes
@@ -365,9 +361,9 @@ Si plusieurs bulletins ont été introduits dans une enveloppe de vote, un seul 
 Art. 25B(23) Destruction du matériel de vote incomplet
 Toutes les enveloppes sans bulletin et tous les bulletins non introduits dans l’enveloppe, trouvés dans l’urne rouge et jaune lors du dépouillement, sont immédiatement détruits par la
 présidence du local de vote.
-
 Art. 26 Procès-verbal
 1 Un procès-verbal du résultat de l’opération électorale doit être dressé en double exemplaire et signé par le président et le vice-président du local de vote. Un exemplaire est transmis
+
 au service et l’autre reste en main du président du local de vote jusqu’à la validation de l’opération électorale.
 Votations
 
@@ -465,33 +461,18 @@ Art. 32(12) Montants
 la loi, est fixée comme suit :
 
 a) élection du Grand Conseil
-b) élections des magistrats du pouvoir judiciaire
 
 10 000 F
+
+b) élections des magistrats du pouvoir judiciaire
+
 1 000 F
 
-c) élections des juges prud’hommes des groupes employeurs et salariés :
-1° jusqu’à 500 électeurs
+c) élections des conseillers municipaux de la Ville de Genève
 
-150 F
+2 000 F(26)
 
-2° de 501 à 1 000 électeurs
-
-200 F
-
-3° de 1 001 à 5 000 électeurs
-
-300 F
-
-4° plus de 5 000 électeurs
-
-600 F
-
-d) élections des conseillers municipaux de la Ville de Genève
-
-2 000 F
-
-e) élections des conseillers municipaux dans les autres communes :
+d) élections des conseillers municipaux dans les autres communes :
 1° communes jusqu’à 500 électeurs
 
 100 F
@@ -506,7 +487,7 @@ e) élections des conseillers municipaux dans les autres communes :
 
 4° communes de plus de 5 000 électeurs
 
-400 F (23)
+400 F (26)
 
 Paiement
 
@@ -568,7 +549,7 @@ ANNEXE 3 (24)
 
 Modèle de compte de fonctionnement pour les groupements
 
-ANNEXE 4(24)
+ANNEXE 4(26)
 Liste des communes ayant délégué le contrôle des signatures au service des votations et élections
 Aire-la-Ville
 
@@ -594,54 +575,67 @@ Bellevue
 
 Meyrin
 
-Carouge
+Bernex
 
 Onex
 
-Céligny
+Carouge
 
 Perly-Certoux
 
-Chêne-Bougeries Plan-les-Ouates
+Cartigny
 
-Chêne-Bourg
+Plan-les-Ouates
+
+Céligny
 
 Pregny-Chambésy
 
-Choulex
+Chêne-Bougeries
 
 Presinge
 
-Collex-Bossy
+Chêne-Bourg
 
 Puplinge
 
-Collonge-Bellerive Satigny
-Cologny
+Choulex
+
+Russin
+
+Collex-Bossy
+
+Satigny
+
+Collonge-Bellerive
 
 Soral
 
-Confignon
+Cologny
 
 Thônex
 
-Corsier
+Confignon
 
 Troinex
 
-Dardagny
+Corsier
 
 Vandœuvres
 
-Ville de Genève
+Dardagny
 
 Vernier
 
-Genthod
+Ville de Genève
 
 Versoix
 
-Grand-Saconnex Veyrier
+Genthod
+
+Veyrier
+
+Grand-Saconnex
 
 ANNEXE 5(25)
 Nombre de signatures pour une initiative populaire ou un référendum (art. 3C)
@@ -833,23 +827,23 @@ Corsier
 
 284
 
-Choulex
-
-Pourcentage
-
-Nombre de signatures
-
 Dardagny
 
 1 218
-
-Genève
 
 20%
 
 243
 
+Choulex
+
+Genève
+
+Pourcentage
+
 121 685 5%, mais au minimum 3 000 et au maximum 4 000
+
+Nombre de signatures
 
 4 000
 
@@ -1591,9 +1585,11 @@ R d’application de la loi sur l’exercice des droits politiques
 
 10.02.2016
 08.02.2017
+13.09.2017
 
 17.02.2016
 15.02.2017
+20.09.2017
 
 Modifications :
 1. n.t. : 8
@@ -1633,6 +1629,9 @@ n.t. : 4/5a, 11, 19, 20/3, 21/2, 24/2, 25 (note), 25/1, 25/3, 25/4, 25A, 26B (no
 a. : 4C/3d, 4C/3e, 4C/3f, 4D/2c, 4D/2d, 4D/2e, 18, 28
 24. n.t. : annexe 3, annexe 4, annexe 5
 25. n.t. : annexe 5
+26. n. : (d. : 4A-4D >> 4B-4E) 4A;
+n.t. : 4B/6, 4D, 4E/4, 9, 10 phr. 1, annexe 4;
+a. : 32/1c (d. : 32/1d-e >> 32/1c-d)
 
 ANNEXE 1 : MODELE DE BILAN POUR LES PARTIS POLITIQUES
 
