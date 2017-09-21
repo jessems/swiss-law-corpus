@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/123420/it"
+version: "2017-09-22"
+source: "https://www.lexfind.ch/tolv/123423/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -3708,14 +3708,6 @@ Art.
 
 Oggetto
 
-Competenza
-originaria
-CdS
-
-Delega a
-
-Reclamo
-
 L
 
 2.1.1.2
@@ -3725,26 +3717,43 @@ L
 rinvio sedute ordinarie Assemblea comunale e
 contestazioni sulla data
 
-Sezione enti locali
+L
 
-NO
+2.1.1.2
 
 L
 
 2.1.1.2
 
-49 cpv. 4, 5
+L
 
-rinvio sedute ordinarie Consiglio comunale e
-contestazioni sulla data
-
+Competenza
+originaria
 CdS
+
+Delega a
+
+Reclamo
 
 Sezione enti locali
 
 NO
 
-L
+27 cpv. 3, 4 eEmissione tassazioni Patriziati, fissazione termine inoltro DI
+5
+dichiarazioni, invio diffide e esecuzione tassazioni
+d’ufficio
+49 cpv. 4, 5 rinvio sedute ordinarie Consiglio comunale e
+CdS
+contestazioni sulla data
+
+Sezione degli enti locali
+
+SI
+
+Sezione enti locali
+
+NO
 
 2.1.1.2
 
@@ -3900,6 +3909,12 @@ L
 5 cpv. 2 e 3
 6 cpv. 2
 
+L
+
+2.1.2.3
+
+L
+
 ripresa del contributo di livellamento e riduzione del
 moltiplicatore politico
 
@@ -3908,10 +3923,6 @@ CdS
 DI
 
 NO
-
-L
-
-2.1.2.3
 
 14 cpv. 3 e 4 determinazione aiuti agli investimenti dei Comuni sia per
 l’aiuto in capitale sia per l’aiuto complessivo sugli oneri;
@@ -3922,8 +3933,6 @@ CdS
 DI
 
 NO
-
-L
 
 2.1.2.3
 
@@ -4220,12 +4229,6 @@ Sezione della popolazione
 
 NO
 
-CdS
-
-Divisione della giustizia
-
-NO
-
 VOLUME 4
 Atto
 
@@ -4253,6 +4256,12 @@ L
 
 determinazione dell’ordine di introduzione dei registri
 fondiari definitivi
+
+CdS
+
+Divisione della giustizia
+
+NO
 
 L
 
@@ -4450,26 +4459,6 @@ Atto
 
 No.
 
-L
-
-2.5.1.1
-
-L
-
-2.5.1.1
-
-L
-
-2.5.1.1
-
-L
-
-2.5.1.1
-
-L
-
-L
-
 Art.
 
 Oggetto
@@ -4482,17 +4471,37 @@ Delega a
 
 Reclamo
 
+L
+
+2.5.1.1
+
+acquisto, manutenzione, sostituzione attrezzature
+tecniche del Museo cantonale di storia naturale e
+aggiudicazione di mandati di prestazione per ricerca e
+attività didattica
+
 Museo fino a fr. 10'000.–
 Divisione fino a fr. 50'000.–
 Dipartimento fino a fr. 100'000.–
 
 NO
 
+L
+
+2.5.1.1
+
+aggiudicazione di mandati di prestazione per
+progettazione
+
 CdS
 
 DC fino a fr. 50’000.–
 
 NO
+
+L
+
+2.5.1.1
 
 acquisto, manutenzione, sostituzione attrezzature
 tecniche della Sezione per la protezione dell’aria,
@@ -4505,6 +4514,10 @@ NO
 Divisione ambiente fino a fr. 30’000.–
 Dipartimento fino a fr. 50’000.–
 
+L
+
+2.5.1.1
+
 26
 
 inizio immediato dei lavori per singole opere a carattere
@@ -4515,6 +4528,8 @@ CdS
 DA/DC
 
 NO
+
+L
 
 2.5.1.1
 
@@ -4528,6 +4543,8 @@ SAI fino a fr. 50’000.–
 Servizi generali fino a fr. 100’000.–
 
 NO
+
+L
 
 2.6.1.1
 
@@ -4559,13 +4576,6 @@ Reclamo
 Ufficio domande di costruzione
 
 NO
-
-acquisto, manutenzione, sostituzione attrezzature
-tecniche del Museo cantonale di storia naturale e
-aggiudicazione di mandati di prestazione per ricerca e
-attività didattica
-aggiudicazione di mandati di prestazione per
-progettazione
 
 VOLUME 4
 Atto
@@ -4617,10 +4627,6 @@ L
 decisioni ed opposizioni di competenza cantonale sulle
 domande di costruzione in zona edificabile che
 comprendono una ponderazione degli interessi
-decisioni ed opposizioni di competenza cantonale sulle
-domande di costruzione fuori zona edificabile
-notifica proroga per la presentazione dell’avviso
-cantonale
 
 DT
 
@@ -4634,6 +4640,9 @@ L
 
 7 cpv. 1
 
+decisioni ed opposizioni di competenza cantonale sulle
+domande di costruzione fuori zona edificabile
+
 DT
 
 Servizi generali
@@ -4646,50 +4655,53 @@ L
 
 7 cpv. 3
 
+notifica proroga per la presentazione dell’avviso
+cantonale
+
 DT
 
 Ufficio delle domande di costruzione NO
 
 L
-L
 
-7.1.2.1
 7.1.2.1
 
 11 cpv. 2
-34 cpv. 1
 
 decisione sulla procedura da osservare
-condizione per materiali di scavo
 
-DT
 DT
 
 Ufficio domande di costruzione
-Servizi generali
 
-NO
 NO
 
 L
-L
 
-7.1.2.1
 7.1.2.1
 
 34 cpv. 1
-42
 
 condizione per materiali di scavo
+
+DT
+
+Ufficio domande di costruzione
+
+NO
+
+L
+
+7.1.2.1
+
+42
+
 sospensione dei lavori
 
 DT
-DT
 
-Ufficio domande di costruzione
 Servizi generali
 
-NO
 NO
 
 R
@@ -4845,7 +4857,7 @@ pedonali, per l’esecuzione di impianti semaforici, per la
 realizzazione di piste ciclabili e per interventi da parte
 dei Comuni
 
-CdS
+DC e/o DSTM fino a fr. 100'000.–
 
 L
 
@@ -4855,6 +4867,12 @@ L
 
 autorizzazione al deposito e all’abbandono del materiale; DT
 per altri casi speciali
+
+Area dell’esercizio e della
+manutenzione
+DC
+
+NO
 
 L
 
@@ -4866,6 +4884,11 @@ chiusura strade periodo invernale
 
 CdS
 
+Area dell’esercizio e della
+manutenzione
+
+NO
+
 L
 
 7.2.1.2
@@ -4874,33 +4897,17 @@ L
 
 chiusura strade per lavori
 
-L
-
-7.2.1.2
-
-49
-
-L
-
-7.2.1.4
-
-L
-
-DC e/o DSTM fino a fr. 100'000.–
-
-Area dell’esercizio e della
-manutenzione
-DC
-Area dell’esercizio e della
-manutenzione
-
-NO
-
 DT
 
 DC
 
 NO
+
+L
+
+7.2.1.2
+
+49
 
 autorizzazione per scavi e costruzioni
 
@@ -4910,6 +4917,10 @@ Area dell’esercizio e della
 manutenzione
 
 NO
+
+L
+
+7.2.1.4
 
 8 cpv. 1,
 9 cpv. 1
@@ -4922,6 +4933,8 @@ DT
 Sezione della mobilità
 
 NO
+
+L
 
 7.2.1.4
 
@@ -4985,29 +4998,36 @@ bonale e spese accessorie
 
 CdS
 
+UA fino a fr. 30’000.–;
+SAI fino a fr. 50’000.–;
+SG fino a fr. 100’000.–
+
+CdS
+
 L
 
 7.3.1.1
-
-L
-
-7.3.2.1
 
 8, 20 ss., 39, incarichi al geometra revisore per atti e procedure relativi CdS
 50, 51 ss.
 alla misurazione ufficiale nell’ambito di procedure
 espropriative e bonali
-22
-accordi per acquisizione fondi nell’ambito del
-CdS
-raggruppamento terreni
 
-UA fino a fr. 30’000.–;
-SAI fino a fr. 50’000.–;
-SG fino a fr. 100’000.–
 Ugeo fino a fr. 30’000.–;
 SAI fino a fr. 50’000.–;
 SG fino a fr. 100’000.–
+
+L
+
+7.3.2.1
+
+22
+
+accordi per acquisizione fondi nell’ambito del
+raggruppamento terreni
+
+CdS
+
 SAI fino a fr. 50’000.–
 Servizi generali fino a fr. 100’000.–
 
@@ -5025,10 +5045,6 @@ CdS
 UA fino a fr. 30’000.–;
 SAI fino a fr. 50’000.–;
 SG fino a fr. 100’000.–
-
-NO
-
-NO
 
 L
 
@@ -5095,6 +5111,8 @@ Delega a
 Reclamo
 
 DA/DC fino a fr. 50’000.–
+
+NO
 
 NO
 
@@ -5184,17 +5202,23 @@ L
 
 estensione provvisoria dei periodi di caccia
 
-CdS
-
-DA
-
-NO
-
 L
 
 8.5.1.1
 
 34 cpv. 4
+
+L
+
+8.5.1.1
+
+L
+
+CdS
+
+DA
+
+NO
 
 rilascio del permesso per l’uso di trappole a trabocchetto DT
 nelle immediate adiacenze di stabili per la cattura
@@ -5203,10 +5227,6 @@ d’animali selvatici non protetti
 Ufficio caccia e pesca
 
 NO
-
-L
-
-8.5.1.1
 
 36 cpv. 1
 
@@ -5217,8 +5237,6 @@ CdS
 Ufficio caccia e pesca
 
 NO
-
-L
 
 8.5.1.1
 
@@ -5762,6 +5780,10 @@ autorizzazione alla cessione di terreni bonificati
 
 CdS
 
+UD fino a fr. 30’000.–;
+SAI fino a fr. 50’000.–;
+SG fino a fr. 100’000.–
+
 O
 
 9.3.1.4
@@ -5773,9 +5795,6 @@ Bolle di Magadino
 
 DT
 
-UD fino a fr. 30’000.–;
-SAI fino a fr. 50’000.–;
-SG fino a fr. 100’000.–
 Ufficio della natura e del paesaggio
 
 SI
@@ -5911,5 +5930,5 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
 BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU
 2016, 19; BU 2016, 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227, BU
-2017, 313.
-L’allegato è aggiornato al 1 settembre 2017.
+2017, 313; BU 2017, 337.
+L’allegato è aggiornato al 22 settembre 2017.
