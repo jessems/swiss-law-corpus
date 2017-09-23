@@ -4,8 +4,8 @@ sr: "101"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 lang: "rm"
-version: "2017-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20170212/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20170212-rm-pdf-a.pdf"
+version: "2017-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20170924/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20170924-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
