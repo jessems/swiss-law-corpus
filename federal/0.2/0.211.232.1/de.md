@@ -4,23 +4,23 @@ sr: "0.211.232.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/381"
 title: "Übereinkommen vom 13. Januar 2000 über den internationalen Schutz von Erwachsenen"
 lang: "de"
-version: "2014-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20140507/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-381-20140507-de-pdf-a.pdf"
+version: "2017-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20170925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-381-20170925-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.211.232.1
 
 Übereinkommen
 über den internationalen Schutz von Erwachsenen
 Abgeschlossen in Den Haag am 13. Januar 2000
-Von der Bundesversammlung genehmigt am 21. Dezember 20072
+Von der Bundesversammlung genehmigt am 21. Dezember 20071
 Ratifikationsurkunde von der Schweiz hinterlegt am 27. März 2009
 In Kraft getreten für die Schweiz am 1. Juli 2009
 
-(Stand am 7. Mai 2014)
+(Stand am 25. September 2017)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der Erwägung, dass es erforderlich ist, bei internationalen Sachverhalten den
@@ -50,10 +50,12 @@ b)
 
 das von diesen Behörden bei der Ausübung ihrer Zuständigkeit anzuwendende Recht zu bestimmen;
 
+c)
+
+das auf die Vertretung des Erwachsenen anzuwendende Recht zu bestimmen;
+
 AS 2009 3107; BBl 2007 2585
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 Art. 1 Abs. 1 Bst. b des BB vom 21. Dez. 2007 (AS 2009 3077).
 
 1
@@ -61,10 +63,6 @@ Art. 1 Abs. 1 Bst. b des BB vom 21. Dez. 2007 (AS 2009 3077).
 0.211.232.1
 
 Personen-, Familien-, Erb- und Sachenrecht
-
-c)
-
-das auf die Vertretung des Erwachsenen anzuwendende Recht zu bestimmen;
 
 d)
 
@@ -94,7 +92,7 @@ die Unterstellung des Erwachsenen unter den Schutz eines Gerichts oder einer Ver
 
 c)
 
-die Vormundschaft, die Beistandschaft3 und entsprechende Einrichtungen;
+die Vormundschaft, die Beistandschaft2 und entsprechende Einrichtungen;
 
 d)
 
@@ -118,7 +116,7 @@ des Vermögens des Erwachsenen.
 Art. 4
 (1) Dieses Übereinkommen ist nicht anzuwenden:
 
-3
+2
 
 2
 
@@ -131,12 +129,6 @@ b)
 auf das Eingehen, die Ungültigerklärung und die Auflösung einer Ehe oder
 einer ähnlichen Beziehung sowie die Trennung;
 
-Deutschland (DE), Österreich (AT): Pflegschaft
-
-Internationaler Schutz von Erwachsenen. Übereink.
-
-0.211.232.1
-
 c)
 
 auf den Güterstand einer Ehe oder vergleichbare Regelungen für ähnliche
@@ -145,6 +137,12 @@ Beziehungen;
 d)
 
 auf Trusts und Erbschaften,
+
+Deutschland (DE), Österreich (AT): Pflegschaft
+
+Internationaler Schutz von Erwachsenen. Übereink.
+
+0.211.232.1
 
 e)
 
@@ -189,17 +187,16 @@ Massnahmen zum Schutz der Person oder des Vermögens des Erwachsenen zu
 treffen, wenn sie der Auffassung sind, dass sie besser in der Lage sind, das Wohl des
 Erwachsenen zu beurteilen, und nachdem sie die nach Artikel 5 oder Artikel 6
 Absatz 2 zuständigen Behörden verständigt haben; dies gilt nicht für Erwachsene,
-
-3
+die Flüchtlinge sind oder die infolge von Unruhen in dem Staat, dem sie angehören,
+in einen anderen Staat gelangt sind.
+(2) Diese Zuständigkeit darf nicht ausgeübt werden, wenn die nach Artikel 5, Artikel 6 Absatz 2 oder Artikel 8 zuständigen Behörden die Behörden des Staates, dem
+der Erwachsene angehört, unterrichtet haben, dass sie die durch die Umstände gebo3
 
 0.211.232.1
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-die Flüchtlinge sind oder die infolge von Unruhen in dem Staat, dem sie angehören,
-in einen anderen Staat gelangt sind.
-(2) Diese Zuständigkeit darf nicht ausgeübt werden, wenn die nach Artikel 5, Artikel 6 Absatz 2 oder Artikel 8 zuständigen Behörden die Behörden des Staates, dem
-der Erwachsene angehört, unterrichtet haben, dass sie die durch die Umstände gebotenen Massnahmen getroffen oder entschieden haben, dass keine Massnahmen zu
+tenen Massnahmen getroffen oder entschieden haben, dass keine Massnahmen zu
 treffen sind, oder ein Verfahren bei ihnen anhängig ist.
 (3) Die Massnahmen nach Absatz 1 treten ausser Kraft, sobald die nach Artikel 5,
 Artikel 6 Absatz 2 oder Artikel 8 zuständigen Behörden die durch die Umstände
@@ -248,16 +245,15 @@ die Zuständigkeit.
 Art. 9
 Die Behörden eines Vertragsstaats, in dem sich Vermögen des Erwachsenen befindet, sind zuständig, Massnahmen zum Schutz dieses Vermögens zu treffen, soweit
 sie mit den Massnahmen vereinbar sind, die von den nach den Artikeln 5–8 zuständigen Behörden bereits getroffen wurden.
-
+Art. 10
+(1) In allen dringenden Fällen sind die Behörden jedes Vertragsstaats, in dessen
+Hoheitsgebiet sich der Erwachsene oder ihm gehörendes Vermögen befindet, zuständig, die erforderlichen Schutzmassnahmen zu treffen.
 4
 
 Internationaler Schutz von Erwachsenen. Übereink.
 
 0.211.232.1
 
-Art. 10
-(1) In allen dringenden Fällen sind die Behörden jedes Vertragsstaats, in dessen
-Hoheitsgebiet sich der Erwachsene oder ihm gehörendes Vermögen befindet, zuständig, die erforderlichen Schutzmassnahmen zu treffen.
 (2) Massnahmen nach Absatz 1, die in Bezug auf einen Erwachsenen mit gewöhnlichem Aufenthalt in einem Vertragsstaat getroffen wurden, treten ausser Kraft,
 sobald die nach den Artikeln 5–9 zuständigen Behörden die durch die Umstände
 gebotenen Massnahmen getroffen haben.
@@ -288,6 +284,8 @@ Anzuwendendes Recht
 Art. 13
 (1) Bei der Ausübung ihrer Zuständigkeit nach Kapitel II wenden die Behörden der
 Vertragsstaaten ihr eigenes Recht an.
+(2) Soweit es der Schutz der Person oder des Vermögens des Erwachsenen erfordert, können sie jedoch ausnahmsweise das Recht eines anderen Staates anwenden
+oder berücksichtigen, zu dem der Sachverhalt eine enge Verbindung hat.
 
 5
 
@@ -295,8 +293,6 @@ Vertragsstaaten ihr eigenes Recht an.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-(2) Soweit es der Schutz der Person oder des Vermögens des Erwachsenen erfordert, können sie jedoch ausnahmsweise das Recht eines anderen Staates anwenden
-oder berücksichtigen, zu dem der Sachverhalt eine enge Verbindung hat.
 Art. 14
 Wird eine in einem Vertragsstaat getroffene Massnahme in einem anderen Vertragsstaat durchgeführt, so bestimmt das Recht dieses anderen Staates die Bedingungen,
 unter denen sie durchgeführt wird.
@@ -336,14 +332,15 @@ werden, weil die andere Person nach dem in diesem Kapitel bestimmten Recht nicht
 als Vertreter des Erwachsenen zu handeln befugt war, es sei denn, der Dritte wusste
 oder hätte wissen müssen, dass sich diese Vertretungsmacht nach diesem Recht
 bestimmte.
+(2) Absatz 1 ist nur anzuwenden, wenn das Rechtsgeschäft unter Anwesenden im
+Hoheitsgebiet desselben Staates geschlossen wurde.
+
 6
 
 Internationaler Schutz von Erwachsenen. Übereink.
 
 0.211.232.1
 
-(2) Absatz 1 ist nur anzuwenden, wenn das Rechtsgeschäft unter Anwesenden im
-Hoheitsgebiet desselben Staates geschlossen wurde.
 Art. 18
 Dieses Kapitel ist anzuwenden, selbst wenn das darin bestimmte Recht das eines
 Nichtvertragsstaats ist.
@@ -371,19 +368,14 @@ oder in Übereinstimmung mit Kapitel II zuständig war;
 b)
 
 wenn die Massnahme, ausser in dringenden Fällen, im Rahmen eines Gerichts- oder Verwaltungsverfahrens getroffen wurde, ohne dass dem Erwachsenen die Möglichkeit eingeräumt worden war, gehört zu werden, und
-dadurch gegen wesentliche Verfahrensgrundsätze des ersuchten Staates verstossen wurde;
+dadurch gegen wesentliche Verfahrensgrundsätze des ersuchten Staates
+verstossen wurde;
 
 c)
 
 wenn die Anerkennung der öffentlichen Ordnung (ordre public) des ersuchten Staates offensichtlich widerspricht oder ihr eine Bestimmung des Rechts
 dieses Staates entgegensteht, die unabhängig vom sonst massgebenden
 Recht zwingend ist;
-
-7
-
-0.211.232.1
-
-Personen-, Familien-, Erb- und Sachenrecht
 
 d)
 
@@ -393,6 +385,11 @@ den Artikeln 5–9 zuständig gewesen wäre, getroffenen Massnahme unvereinbar i
 e)
 
 wenn das Verfahren nach Artikel 33 nicht eingehalten wurde.
+7
+
+0.211.232.1
+
+Personen-, Familien-, Erb- und Sachenrecht
 
 Art. 23
 Unbeschadet des Artikels 22 Absatz 1 kann jede betroffene Person bei den zuständigen Behörden eines Vertragsstaats beantragen, dass über die Anerkennung oder
@@ -419,17 +416,17 @@ dort vollstreckt, als seien sie von den Behörden dieses anderen Staates getroff
 worden. Die Vollstreckung richtet sich nach dem Recht des ersuchten Staates unter
 Beachtung der darin vorgesehenen Grenzen.
 
+Kapitel V
+Zusammenarbeit
+Art. 28
+(1) Jeder Vertragsstaat bestimmt eine Zentrale Behörde, welche die ihr durch dieses
+Übereinkommen übertragenen Aufgaben wahrnimmt.
 8
 
 Internationaler Schutz von Erwachsenen. Übereink.
 
 0.211.232.1
 
-Kapitel V
-Zusammenarbeit
-Art. 28
-(1) Jeder Vertragsstaat bestimmt eine Zentrale Behörde, welche die ihr durch dieses
-Übereinkommen übertragenen Aufgaben wahrnimmt.
 (2) Einem Bundesstaat, einem Staat mit mehreren Rechtssystemen oder einem
 Staat, der aus autonomen Gebietseinheiten besteht, steht es frei, mehrere Zentrale
 Behörden zu bestimmen und deren räumliche und persönliche Zuständigkeit festzulegen. Macht ein Staat von dieser Möglichkeit Gebrauch, so bestimmt er die
@@ -462,6 +459,11 @@ andere Stellen die Anwendung eines Vermittlungs- oder Schlichtungsverfahrens
 oder den Einsatz ähnlicher Mittel zur Erzielung gütlicher Einigungen zum Schutz
 der Person oder des Vermögens des Erwachsenen bei Sachverhalten anregen, auf die
 dieses Übereinkommen anzuwenden ist.
+Art. 32
+(1) Wird eine Schutzmassnahme erwogen, so können die nach diesem Übereinkommen zuständigen Behörden, sofern die Lage des Erwachsenen dies erfordert,
+jede Behörde eines anderen Vertragsstaats, die über sachdienliche Informationen für
+den Schutz des Erwachsenen verfügt, ersuchen, sie ihnen mitzuteilen.
+(2) Jeder Vertragsstaat kann erklären, dass Ersuchen nach Absatz 1 seinen Behörden nur über seine Zentrale Behörde zu übermitteln sind.
 
 9
 
@@ -469,11 +471,6 @@ dieses Übereinkommen anzuwenden ist.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Art. 32
-(1) Wird eine Schutzmassnahme erwogen, so können die nach diesem Übereinkommen zuständigen Behörden, sofern die Lage des Erwachsenen dies erfordert,
-jede Behörde eines anderen Vertragsstaats, die über sachdienliche Informationen für
-den Schutz des Erwachsenen verfügt, ersuchen, sie ihnen mitzuteilen.
-(2) Jeder Vertragsstaat kann erklären, dass Ersuchen nach Absatz 1 seinen Behörden nur über seine Zentrale Behörde zu übermitteln sind.
 (3) Die zuständigen Behörden eines Vertragsstaats können die Behörden eines
 anderen Vertragsstaats ersuchen, ihnen bei der Durchführung der nach diesem
 Übereinkommen getroffenen Schutzmassnahmen Hilfe zu leisten.
@@ -500,6 +497,10 @@ Art. 36
 Kosten zu verlangen, tragen die Zentralen Behörden und die anderen staatlichen
 Behörden der Vertragsstaaten die Kosten, die ihnen durch die Anwendung. dieses
 Kapitels entstehen.
+(2) Jeder Vertragsstaat kann mit einem oder mehreren anderen Vertragsstaaten
+Vereinbarungen über die Kostenaufteilung treffen.
+Art. 37
+Jeder Vertragsstaat kann mit einem oder mehreren anderen Vertragsstaaten Vereinbarungen treffen, um die Anwendung dieses Kapitels in ihren gegenseitigen Bezie-
 
 10
 
@@ -507,11 +508,8 @@ Internationaler Schutz von Erwachsenen. Übereink.
 
 0.211.232.1
 
-(2) Jeder Vertragsstaat kann mit einem oder mehreren anderen Vertragsstaaten
-Vereinbarungen über die Kostenaufteilung treffen.
-Art. 37
-Jeder Vertragsstaat kann mit einem oder mehreren anderen Vertragsstaaten Vereinbarungen treffen, um die Anwendung dieses Kapitels in ihren gegenseitigen Beziehungen zu erleichtern. Die Staaten, die solche Vereinbarungen getroffen haben,
-übermitteln dem Depositar4 dieses Übereinkommens eine Abschrift.
+hungen zu erleichtern. Die Staaten, die solche Vereinbarungen getroffen haben,
+übermitteln dem Depositar3 dieses Übereinkommens eine Abschrift.
 
 Kapitel VI
 Allgemeine Bestimmungen
@@ -532,10 +530,13 @@ Behörden, denen Informationen übermittelt werden, stellen nach dem Recht ihres
 Staates deren vertrauliche Behandlung sicher.
 Art. 41
 Die nach diesem Übereinkommen übermittelten oder ausgestellten Schriftstücke
-sind von jeder Beglaubigung5 oder entsprechenden Förmlichkeit befreit.
-
+sind von jeder Beglaubigung4 oder entsprechenden Förmlichkeit befreit.
+Art. 42
+Jeder Vertragsstaat kann die Behörden bestimmen, an die Ersuchen nach den Artikeln 8 und 33 zu richten sind.
+Art. 43
+(1) Die nach den Artikeln 28 und 42 bestimmten Behörden werden dem Ständigen
+Büro der Haager Konferenz für Internationales Privatrecht spätestens bei der Hinter3
 4
-5
 
 DE: Verwahrer (so auch in den Artikeln 43, 53–56, 58 und 59)
 DE: Legalisation
@@ -546,11 +547,7 @@ DE: Legalisation
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Art. 42
-Jeder Vertragsstaat kann die Behörden bestimmen, an die Ersuchen nach den Artikeln 8 und 33 zu richten sind.
-Art. 43
-(1) Die nach den Artikeln 28 und 42 bestimmten Behörden werden dem Ständigen
-Büro der Haager Konferenz für Internationales Privatrecht spätestens bei der Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde mitgeteilt. Jede Änderung wird dem Ständigen Büro ebenfalls mitgeteilt.
+legung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde mitgeteilt. Jede Änderung wird dem Ständigen Büro ebenfalls mitgeteilt.
 (2) Die Erklärung nach Artikel 32 Absatz 2 wird gegenüber dem Depositar dieses
 Übereinkommens abgegeben.
 Art. 44
@@ -594,10 +591,6 @@ Verweisung:
 gewählt hat, ohne eine bestimmte Gebietseinheit innerhalb des Staates
 anzugeben;
 
-Internationaler Schutz von Erwachsenen. Übereink.
-
-0.211.232.1
-
 f)
 
 auf das Recht eines Staates, mit dem der Sachverhalt eine enge Verbindung
@@ -609,6 +602,10 @@ auf das Recht, das Verfahren oder die Behörde des Staates, in dem eine
 Massnahme getroffen wurde, als Verweisung auf das Recht, das Verfahren
 oder die Behörde der Gebietseinheit zu verstehen, in der diese Massnahme
 getroffen wurde;
+
+Internationaler Schutz von Erwachsenen. Übereink.
+
+0.211.232.1
 
 h)
 
@@ -649,12 +646,6 @@ b)
 
 Fehlen solche Regeln, so ist das Rechtssystem oder die Gesamtheit von Regeln anzuwenden, mit denen der Erwachsene die engste Verbindung hat.
 
-13
-
-0.211.232.1
-
-Personen-, Familien-, Erb- und Sachenrecht
-
 Art. 48
 Im Verhältnis zwischen den Vertragsstaaten ersetzt dieses Übereinkommen das
 Abkommen vom 17. Juli 1905 über die Entmündigung und gleichartige Fürsorgemassregeln.
@@ -663,6 +654,12 @@ Art. 49
 Vertragsstaaten als Vertragsparteien angehören und die Bestimmungen über die in
 diesem Übereinkommen geregelten Angelegenheiten enthalten, sofern die durch
 eine solche Übereinkunft gebundenen Staaten keine gegenteilige Erklärung abgeben.
+13
+
+0.211.232.1
+
+Personen-, Familien-, Erb- und Sachenrecht
+
 (2) Dieses Übereinkommen lässt die Möglichkeit unberührt, dass ein oder mehrere
 Vertragsstaaten Vereinbarungen treffen, die in Bezug auf Erwachsene mit gewöhnlichem Aufenthalt in einem der Staaten, die Vertragsparteien solcher Vereinbarungen sind, Bestimmungen über in diesem Übereinkommen geregelte Angelegenheiten
 enthalten.
@@ -682,13 +679,6 @@ Art. 51
 (1) Mitteilungen an die Zentrale Behörde oder eine andere Behörde eines Vertragsstaats werden in der Originalsprache zugesandt; sie müssen von einer Übersetzung
 in die Amtssprache oder eine der Amtssprachen des anderen Staates oder, wenn eine
 solche Übersetzung nur schwer erhältlich ist, von einer Übersetzung ins Französische oder Englische begleitet sein.
-
-14
-
-Internationaler Schutz von Erwachsenen. Übereink.
-
-0.211.232.1
-
 (2) Ein Vertragsstaat kann jedoch einen Vorbehalt nach Artikel 56 anbringen und
 darin gegen die Verwendung des Französischen oder Englischen, jedoch nicht beider
 Sprachen, Einspruch erheben.
@@ -696,6 +686,12 @@ Art. 52
 Der Generalsekretär der Haager Konferenz für Internationales Privatrecht beruft in
 regelmässigen Abständen eine Spezialkommission zur Prüfung der praktischen
 Durchführung dieses Übereinkommens ein.
+
+14
+
+Internationaler Schutz von Erwachsenen. Übereink.
+
+0.211.232.1
 
 Kapitel VII
 Schlussbestimmungen
@@ -720,13 +716,6 @@ Art. 55
 diesem Übereinkommen behandelten Angelegenheiten unterschiedliche Rechtssysteme gelten, kann bei der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt erklären, dass das Übereinkommen auf alle seine
 Gebietseinheiten oder nur auf eine oder mehrere davon erstreckt wird; er kann diese
 Erklärung durch Abgabe einer neuen Erklärung jederzeit ändern.
-
-15
-
-0.211.232.1
-
-Personen-, Familien-, Erb- und Sachenrecht
-
 (2) Jede derartige Erklärung wird dem Depositar unter ausdrücklicher Bezeichnung
 der Gebietseinheiten notifiziert, auf die dieses Übereinkommen angewendet wird.
 (3) Gibt ein Staat keine Erklärung nach diesem Artikel ab, so ist dieses Übereinkommen auf sein gesamtes Hoheitsgebiet anzuwenden.
@@ -736,6 +725,13 @@ Artikel 51 Absatz 2 vorgesehenen Vorbehalt anbringen. Weitere Vorbehalte sind
 nicht zulässig.
 (2) Jeder Staat kann den von ihm angebrachten Vorbehalt jederzeit zurücknehmen.
 Die Rücknahme wird dem Depositar notifiziert.
+
+15
+
+0.211.232.1
+
+Personen-, Familien-, Erb- und Sachenrecht
+
 (3) Die Wirkung des Vorbehalts endet am ersten Tag des dritten Kalendermonats
 nach der in Absatz 2 genannten Notifikation.
 Art. 57
@@ -765,15 +761,11 @@ gerichtete schriftliche Notifikation kündigen. Die Kündigung kann sich auf bes
 wird.
 (2) Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von zwölf Monaten nach Eingang der Ratifikation beim Depositar folgt. Ist
 in der Notifikation für das Wirksamwerden der Kündigung ein längerer Zeitabschnitt angegeben, so wird die Kündigung nach Ablauf des entsprechenden Zeitabschnitts wirksam.
+Art. 59
+Der Depositar notifiziert den Mitgliedstaaten der Haager Konferenz für Internationales Privatrecht sowie den Staaten, die nach Artikel 54 beigetreten sind:
 
 16
 
-Internationaler Schutz von Erwachsenen. Übereink.
-
-0.211.232.1
-
-Art. 59
-Der Depositar notifiziert den Mitgliedstaaten der Haager Konferenz für Internationales Privatrecht sowie den Staaten, die nach Artikel 54 beigetreten sind:
 a)
 
 jede Unterzeichnung, Ratifikation, Annahme und Genehmigung nach Artikel 53;
@@ -798,7 +790,11 @@ f)
 
 jeden Vorbehalt nach Artikel 51 Absatz 2 sowie jede Rücknahme eines Vorbehalts nach Artikel 56 Absatz 2;
 
+Internationaler Schutz von Erwachsenen. Übereink.
+
 g)
+
+0.211.232.1
 
 jede Kündigung nach Artikel 58.
 
@@ -816,31 +812,32 @@ wird.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Zentrale Behörden der Schweiz6
+Zentrale Behörden der Schweiz5
 Zentrale Behörde des Bundes
 Bundesamt für Justiz
 Fachbereich Internationales Privatrecht
 Bundesrain 20
 3003 Bern
-Telefon: 031 323 88 64
-Telefax: 031 322 78 64
+Telefon: +41 58 463 88 64
+Telefax: +41 58 462 78 64
 Email: kindesschutz@bj.admin.ch
 
 Zentrale Behörden der Kantone
-www.ejpd.admin.ch/content/dam/data/gesellschaft/internationaler_
-erwachsenenschutz/adressliste-zentralbehoerde-d.pdf
+www.bj.admin.ch/ > Gesellschaft > Internationaler Erwachsenenschutz > Kontakt >
+Ansprechpartner für Fragen und Auskünfte im internationalen Erwachsenenschutz
+sind die kantonalen Zentralbehörden
 
-6
+5
 
 18
 
-AS 2012 1555
+AS 2017 5237
 
 0.211.232.1
 
 Internationaler Schutz von Erwachsenen. Übereink.
 
-Geltungsbereich am 7. Mai 20147
+Geltungsbereich am 25. September 20176
 Vertragsstaaten
 
 Ratifikation
@@ -852,6 +849,7 @@ Deutschland*
 Estland*
 Finnland
 Frankreich*
+Monaco
 Österreich*
 Schweiz
 Tschechische Republik*
@@ -862,6 +860,8 @@ Vereinigtes Königreich*
 13. Dezember 2010 B
 19. November 2010
 18. September 2008
+4. März
+2016
 9. Oktober
 2013
 27. März
@@ -877,6 +877,8 @@ Vereinigtes Königreich*
 2011
 1. Januar
 2009
+1. Juli
+2016
 1. Februar
 2014
 1. Juli
@@ -886,17 +888,16 @@ Vereinigtes Königreich*
 1. Januar
 2009
 
-*
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Haager Konferenz:
-http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+und englischen Texte können auf der Internetseite der Haager Konferenz:
+www.hcch.net/fr/instruments/conventions eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
-7
+6
 
-AS 2009 3107, 2012 1555 und 2014 1157. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2009 3107, 2012 1555, 2014 1157 und 2017 5237.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 19
 
