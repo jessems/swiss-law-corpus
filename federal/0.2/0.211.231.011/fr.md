@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/380"
 title: "Convention du 19 octobre 1996 concernant la compétence, la loi applicable, la reconnaissance, l'exécution et la coopération en matière de responsabilité parentale et de mesures de protection des enfants (Convention HCCH Protection des enfants de 1996, CLaH 96)"
 short: "CLaH 96"
 lang: "fr"
-version: "2015-10-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20151021/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20151021-fr-pdf-a.pdf"
+version: "2017-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20170925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20170925-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,15 @@ Texte original
 
 Convention
 concernant la compétence, la loi applicable, la reconnaissance,
-l’exécution et la coopération en matière de responsabilité parentale
-et de mesures de protection des enfants
+l’exécution et la coopération en matière de responsabilité parentale et
+de mesures de protection des enfants
 (CLaH96)
 Conclue à La Haye le 19 octobre 1996
 Approuvée par l’Assemblée fédérale le 21 décembre 20071
 Instrument de ratification déposé par la Suisse le 27 mars 2009
 Entrée en vigueur pour la Suisse le 1er juillet 2009
 
-(Etat le 21 octobre 2015)
+(Etat le 25 septembre 2017)
 
 Les Etats signataires de la présente Convention,
 considérant qu’il convient de renforcer la protection des enfants dans les situations à
@@ -321,6 +321,8 @@ procédure a pris fin pour un autre motif.
 Art. 11
 1. Dans tous les cas d’urgence, les autorités de chaque Etat contractant sur le territoire duquel se trouve l’enfant ou des biens lui appartenant sont compétentes pour
 prendre les mesures de protection nécessaires.
+2. Les mesures prises en application du paragraphe précédent à l’égard d’un enfant
+ayant sa résidence habituelle dans un Etat contractant cessent d’avoir effet dès que
 
 5
 
@@ -328,8 +330,6 @@ prendre les mesures de protection nécessaires.
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-2. Les mesures prises en application du paragraphe précédent à l’égard d’un enfant
-ayant sa résidence habituelle dans un Etat contractant cessent d’avoir effet dès que
 les autorités compétentes en vertu des art. 5 à 10 ont pris les mesures exigées par la
 situation.
 3. Les mesures prises en application du par. 1 à l’égard d’un enfant ayant sa résidence habituelle dans un Etat non contractant cessent d’avoir effet dans chaque Etat
@@ -399,15 +399,14 @@ est régi par la loi de l’Etat de la nouvelle résidence habituelle.
 Art. 18
 La responsabilité parentale prévue à l’art. 16 pourra être retirée ou ses conditions
 d’exercice modifiées par des mesures prises en application de la Convention.
-
+Art. 19
+1. La validité d’un acte passé entre un tiers et une autre personne qui aurait la qualité de représentant légal selon la loi de l’Etat où l’acte a été passé ne peut être
 7
 
 0.211.231.011
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Art. 19
-1. La validité d’un acte passé entre un tiers et une autre personne qui aurait la qualité de représentant légal selon la loi de l’Etat où l’acte a été passé ne peut être
 contestée, ni la responsabilité du tiers engagée, pour le seul motif que l’autre personne n’avait pas la qualité de représentant légal en vertu de la loi désignée par les
 dispositions du présent chapitre, sauf si le tiers savait ou devait savoir que la responsabilité parentale était régie par cette loi.
 2. Le paragraphe précédent ne s’applique que dans le cas où l’acte a été passé entre
@@ -444,17 +443,17 @@ judiciaire ou administrative, sans qu’ait été donnée à l’enfant la possi
 d’être entendu, en violation des principes fondamentaux de procédure de
 l’Etat requis;
 
-Compétence, loi applicable, reconnaissance, exécution et coopération
-en matière de responsabilité parentale et de mesures de protection
-des enfants. Conv.
-
-0.211.231.011
-
 c.
 
 à la demande de toute personne prétendant que cette mesure porte atteinte à
 sa responsabilité parentale, si cette mesure a été prise, hors le cas d’urgence,
 sans qu’ait été donnée à cette personne la possibilité d’être entendue;
+
+Compétence, loi applicable, reconnaissance, exécution et coopération
+en matière de responsabilité parentale et de mesures de protection
+des enfants. Conv.
+
+0.211.231.011
 
 d.
 
@@ -491,16 +490,14 @@ Sous réserve de ce qui est nécessaire pour l’application des articles qui pr
 l’autorité de l’Etat requis ne procédera à aucune revision au fond de la mesure prise.
 Art. 28
 Les mesures prises dans un Etat contractant, qui sont déclarées exécutoires ou enregistrées aux fins d’exécution dans un autre Etat contractant, y sont mises à exécution
-comme si elles avaient été prises par les autorités de cet autre Etat. La mise à exécu-
+comme si elles avaient été prises par les autorités de cet autre Etat. La mise à exécution des mesures se fait conformément à la loi de l’Etat requis dans les limites qui y
+sont prévues, compte tenu de l’intérêt supérieur de l’enfant.
 
 9
 
 0.211.231.011
 
 Droit des personnes, de la famille et des successions. Droits réels
-
-tion des mesures se fait conformément à la loi de l’Etat requis dans les limites qui y
-sont prévues, compte tenu de l’intérêt supérieur de l’enfant.
 
 Chapitre V Coopération
 Art. 29
@@ -540,21 +537,20 @@ Art. 32
 Sur demande motivée de l’Autorité centrale ou d’une autre autorité compétente d’un
 Etat contractant avec lequel l’enfant a un lien étroit, l’Autorité centrale de l’Etat
 contractant dans lequel l’enfant a sa résidence habituelle et dans lequel il est présent
+peut, soit directement, soit avec le concours d’autorités publiques ou d’autres organismes:
+a.
 
 10
+
+fournir un rapport sur la situation de l’enfant;
 
 Compétence, loi applicable, reconnaissance, exécution et coopération
 en matière de responsabilité parentale et de mesures de protection
 des enfants. Conv.
 
-0.211.231.011
-
-peut, soit directement, soit avec le concours d’autorités publiques ou d’autres organismes:
-a.
-
-fournir un rapport sur la situation de l’enfant;
-
 b.
+
+0.211.231.011
 
 demander à l’autorité compétente de son Etat d’examiner l’opportunité de
 prendre des mesures tendant à la protection de la personne ou des biens de
@@ -587,14 +583,15 @@ obtenir ou conserver un droit de visite, recueillir des renseignements ou des pr
 et se prononcer sur l’aptitude de ce parent à exercer le droit de visite et sur les conditions dans lesquelles il pourrait l’exercer. L’autorité compétente en vertu des art. 5 à
 10 pour statuer sur le droit de visite devra, avant de se prononcer, prendre en considération ces renseignements, preuves ou conclusions.
 3. Une autorité compétente en vertu des art. 5 à 10 pour statuer sur le droit de visite
-peut suspendre la procédure jusqu’au terme de la procédure prévue au par. 2, no11
+peut suspendre la procédure jusqu’au terme de la procédure prévue au par. 2, notamment lorsqu’elle est saisie d’une demande tendant à modifier ou supprimer le
+droit de visite conféré par les autorités de l’Etat de l’ancienne résidence habituelle.
+
+11
 
 0.211.231.011
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-tamment lorsqu’elle est saisie d’une demande tendant à modifier ou supprimer le
-droit de visite conféré par les autorités de l’Etat de l’ancienne résidence habituelle.
 4. Cet article n’empêche pas une autorité compétente en vertu des art. 5 à 10 de
 prendre des mesures provisoires jusqu’au terme de la procédure prévue au par. 2.
 Art. 36
@@ -621,14 +618,6 @@ des accords en vue de favoriser dans leurs rapports réciproques l’application
 présent chapitre. Les Etats qui ont conclu de tels accords en transmettront une copie
 au dépositaire de la Convention.
 
-12
-
-Compétence, loi applicable, reconnaissance, exécution et coopération
-en matière de responsabilité parentale et de mesures de protection
-des enfants. Conv.
-
-0.211.231.011
-
 Chapitre VI Dispositions générales
 Art. 40
 1. Les autorités de l’Etat contractant de la résidence habituelle de l’enfant ou de
@@ -638,6 +627,14 @@ qualité et les pouvoirs qui lui sont conférés.
 2. La qualité et les pouvoirs indiqués par le certificat sont tenus pour établis, sauf
 preuve contraire.
 3. Chaque Etat contractant désigne les autorités habilitées à établir le certificat.
+12
+
+Compétence, loi applicable, reconnaissance, exécution et coopération
+en matière de responsabilité parentale et de mesures de protection
+des enfants. Conv.
+
+0.211.231.011
+
 Art. 41
 Les données personnelles rassemblées ou transmises conformément à la Convention
 ne peuvent être utilisées à d’autres fins que celles pour lesquelles elles ont été rassemblées ou transmises.
@@ -653,13 +650,6 @@ Art. 45
 1. Les désignations mentionnées aux art. 29 et 44 sont communiquées au Bureau
 Permanent de la Conférence de La Haye de droit international privé.
 2. La déclaration mentionnée à l’art. 34, par. 2, est faite au dépositaire de la Convention.
-
-13
-
-0.211.231.011
-
-Droit des personnes, de la famille et des successions. Droits réels
-
 Art. 46
 Un Etat contractant dans lequel des systèmes de droit ou des ensembles de règles
 différents s’appliquent en matière de protection de l’enfant et de ses biens n’est pas
@@ -681,6 +671,11 @@ l’enfant dans une unité territoriale;
 3.
 
 toute référence à la situation des biens de l’enfant dans cet Etat vise la situation des biens de l’enfant dans une unité territoriale;
+13
+
+0.211.231.011
+
+Droit des personnes, de la famille et des successions. Droits réels
 
 4.
 
@@ -717,15 +712,6 @@ loi, la procédure ou l’autorité de l’unité territoriale dans laquelle la 
 Art. 48
 Pour identifier la loi applicable en vertu du chap. III, lorsqu’un Etat comprend deux
 ou plusieurs unités territoriales dont chacune a son propre système de droit ou un
-
-14
-
-Compétence, loi applicable, reconnaissance, exécution et coopération
-en matière de responsabilité parentale et de mesures de protection
-des enfants. Conv.
-
-0.211.231.011
-
 ensemble de règles ayant trait aux questions régies par la présente Convention, les
 règles suivantes s’appliquent:
 a.
@@ -743,6 +729,9 @@ Pour identifier la loi applicable en vertu du chap. III, lorsqu’un Etat compre
 ou plusieurs systèmes de droit ou ensembles de règles applicables à des catégories
 différentes de personnes pour les questions régies par la présente Convention, les
 règles suivantes s’appliquent:
+
+14
+
 a.
 
 en présence de règles en vigueur dans cet Etat identifiant laquelle de ces lois
@@ -752,6 +741,12 @@ b.
 
 en l’absence de telles règles, la loi du système ou de l’ensemble de règles
 avec lequel l’enfant présente le lien le plus étroit s’applique.
+
+Compétence, loi applicable, reconnaissance, exécution et coopération
+en matière de responsabilité parentale et de mesures de protection
+des enfants. Conv.
+
+0.211.231.011
 
 Art. 50
 La présente Convention n’affecte pas la Convention du 25 octobre 1980 sur les
@@ -769,19 +764,6 @@ Art. 52
 contractants sont Parties et qui contiennent des dispositions sur les matières réglées
 par la présente Convention, à moins qu’une déclaration contraire ne soit faite par les
 Etats liés par de tels instruments.
-
-4
-5
-
-RS 0.211.230.02
-[RS 11 748; RO 1977 766]
-
-15
-
-0.211.231.011
-
-Droit des personnes, de la famille et des successions. Droits réels
-
 2. La Convention n’affecte pas la possibilité pour un ou plusieurs Etats contractants
 de conclure des accords qui contiennent, en ce qui concerne les enfants habituellement résidents dans l’un des Etats Parties à de tels accords, des dispositions sur les
 matières réglées par la présente Convention.
@@ -797,6 +779,19 @@ vigueur de la Convention pour cet Etat.
 2. La Convention s’applique à la reconnaissance et à l’exécution des mesures prises
 après son entrée en vigueur dans les rapports entre l’Etat où les mesures ont été
 prises et l’Etat requis.
+
+4
+5
+
+RS 0.211.230.02
+[RS 11 748; RO 1977 766]
+
+15
+
+0.211.231.011
+
+Droit des personnes, de la famille et des successions. Droits réels
+
 Art. 54
 1. Toute communication à l’Autorité centrale ou à toute autre autorité d’un Etat
 contractant est adressée dans la langue originale et accompagnée d’une traduction
@@ -822,14 +817,6 @@ Art. 56
 Le Secrétaire général de la Conférence de La Haye de droit international privé
 convoque périodiquement une Commission spéciale afin d’examiner le fonctionnement pratique de la Convention.
 
-16
-
-Compétence, loi applicable, reconnaissance, exécution et coopération
-en matière de responsabilité parentale et de mesures de protection
-des enfants. Conv.
-
-0.211.231.011
-
 Chapitre VII Clauses finales
 Art. 57
 1. La Convention est ouverte à la signature des Etats qui étaient Membres de la
@@ -845,6 +832,15 @@ vertu de l’art. 61, par. 1.
 contractants qui n’auront pas élevé d’objection à son encontre dans les six mois
 après la réception de la notification prévue à l’art. 63, let. b. Une telle objection
 pourra également être élevée par tout Etat au moment d’une ratification, acceptation
+
+16
+
+Compétence, loi applicable, reconnaissance, exécution et coopération
+en matière de responsabilité parentale et de mesures de protection
+des enfants. Conv.
+
+0.211.231.011
+
 ou approbation de la Convention, ultérieure à l’adhésion. Ces objections seront
 notifiées au dépositaire.
 Art. 59
@@ -864,13 +860,6 @@ faite en vertu de l’art. 59, faire soit l’une, soit les deux réserves prév
 par. 2, et 55. Aucune autre réserve ne sera admise.
 2. Tout Etat pourra, à tout moment, retirer une réserve qu’il aura faite. Ce retrait
 sera notifié au dépositaire.
-
-17
-
-0.211.231.011
-
-Droit des personnes, de la famille et des successions. Droits réels
-
 3. L’effet de la réserve cessera le premier jour du troisième mois du calendrier après
 la notification mentionnée au paragraphe précédent.
 Art. 61
@@ -893,6 +882,11 @@ l’art. 58, par. 3;
 c.
 
 pour les unités territoriales auxquelles la Convention a été étendue conformément à l’art. 59, le premier jour du mois suivant l’expiration d’une période de trois mois après la notification visée dans cet article.
+17
+
+0.211.231.011
+
+Droit des personnes, de la famille et des successions. Droits réels
 
 Art. 62
 1. Tout Etat Partie à la Convention pourra dénoncer celle-ci par une notification
@@ -906,9 +900,6 @@ question.
 Art. 63
 Le dépositaire notifiera aux Etats membres de la Conférence de La Haye de droit
 international privé, ainsi qu’aux Etats qui auront adhéré conformément aux dispositions de l’art. 58:
-
-18
-
 a.
 
 les signatures, ratifications, acceptations et approbations visées à l’art. 57;
@@ -929,12 +920,6 @@ e.
 
 les accords mentionnés à l’art. 39;
 
-Compétence, loi applicable, reconnaissance, exécution et coopération
-en matière de responsabilité parentale et de mesures de protection
-des enfants. Conv.
-
-0.211.231.011
-
 f.
 
 les réserves visées aux art. 54, par. 2, et 55 et le retrait des réserves prévu à
@@ -951,15 +936,30 @@ par la voie diplomatique, à chacun des Etats membres de la Conférence de La Ha
 de droit international privé lors de la Dix-huitième session.
 (Suivent les signatures)
 
-Autorité centrale
-Suisse
+18
+
+Compétence, loi applicable, reconnaissance, exécution et coopération
+en matière de responsabilité parentale et de mesures de protection
+des enfants. Conv.
+
+0.211.231.011
+
+Autorités centrales suisses
+Autorité centrale fédérale
 Office fédéral de la Justice
 Unité Droit international privé
 Bundesrain 20
-CH-3003 Berne
-Téléphone: 0041 31 323 8864
-Fax: 0041 31 322 7864
-e-mail: kindesschutz@bj.admin.ch
+3003 Bern
+Téléphone: +41 58 463 88 64
+Téléfax: +41 58 462 78 64
+Courriel: kindesschutz@bj.admin.ch
+
+Autorités centrales cantonales6
+www.bj.admin.ch > Société > Protection internationale des enfants > Infos complémentaires > Documents > Liste d’adresses des Autorités centrales en Suisse
+
+6
+
+RO 2017 5235
 
 19
 
@@ -967,7 +967,9 @@ e-mail: kindesschutz@bj.admin.ch
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Champ d’application le 21 octobre 20156
+Champ d’application le 25 septembre 20177
+Entrée en vigueur
+
 Etats parties
 
 Ratification
@@ -982,7 +984,9 @@ Belgique*
 Bulgarie*
 Chypre*
 Croatie*
-Danemark* a
+Cuba*
+Danemark*
+Groenland
 Equateur
 Espagne*
 Estonie*
@@ -1001,6 +1005,7 @@ Malte*
 Maroc
 Monaco
 Monténégro
+Norvège*
 Pays-Bas*
 Curaçao
 Partie caraïbe (Bonaire,
@@ -1009,10 +1014,6 @@ Pologne*
 Portugal*
 République dominicaine
 République tchèque*
-Roumanie*
-Royaume-Uni*
-Gibraltar
-Russie*
 
 18 mai
 17 septembre
@@ -1023,14 +1024,16 @@ Russie*
 8 mars
 21 juillet
 4 septembre
+2 février
 30 juin
+22 avril
 5 novembre
 6 septembre
 6 août
 19 novembre
 15 octobre
 1er avril
-7 novembre
+7 février
 13 janvier
 30 septembre
 30 septembre
@@ -1042,6 +1045,7 @@ Russie*
 22 août
 14 mai
 14 février
+30 mars
 31 janvier
 31 janvier
 
@@ -1054,7 +1058,9 @@ Russie*
 2006 A
 2010
 2009
+2017 A
 2011
+2016
 2002 A
 2010
 2002 A
@@ -1073,6 +1079,7 @@ Russie*
 2002
 1997
 2012 A
+2016
 2011
 2011
 
@@ -1085,7 +1092,9 @@ Russie*
 1er février
 1er novembre
 1er janvier
+1er décembre
 1er octobre
+1er juillet
 1er septembre
 1er janvier
 1er juin
@@ -1104,6 +1113,7 @@ Russie*
 1er décembre
 1er janvier
 1er janvier
+1er juillet
 1er mai
 1er mai
 
@@ -1116,7 +1126,9 @@ Russie*
 2007
 2010
 2010
+2017
 2011
+2016
 2003
 2011
 2003
@@ -1135,6 +1147,7 @@ Russie*
 2002
 2002
 2013
+2016
 2011
 2011
 
@@ -1143,49 +1156,32 @@ Russie*
 14 avril
 14 décembre
 13 mars
-8 septembre
-27 juillet
-27 juillet
-20 août
 
 2011
 2010
 2011
 2009 A
 2000
-2010
-2012
-2012
-2012 A
 
 1er mai
 1er novembre
 1er août
 1er octobre
 1er janvier
-1er janvier
-1er novembre
-1er novembre
-1er juin
 
 2011
 2010
 2011
 2010
 2002
-2011
-2012
-2012
-2013
 
-6
+7
 
 20
 
-Entrée en vigueur
-
-RO 2009 3104, 2011 2965, 2014 543, 2015 4285. Une version du champ d’application
-mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+RO 2009 3085, 2011 2965, 2014 543, 2015 4285, 2017 5235. Une version du champ
+d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.211.231.011
 
@@ -1198,50 +1194,79 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Roumanie*
+Royaume-Uni*
+Gibraltar
+Russie*
+Serbie*
 Slovaquie*
 Slovénie*
 Suède*
 Suisse*
+Turquie*
 Ukraine*
 Uruguay
 
+8 septembre
+27 juillet
+27 juillet
+20 août
+15 janvier
 21 septembre
 11 octobre
 26 septembre
 27 mars
+7 octobre
 3 avril
 17 novembre
 
 Entrée en vigueur
 
+2010
+2012
+2012
+2012 A
+2016 A
 2001
 2004
 2012
 2009
+2016
 2007 A
 2009
 
+1er janvier
+1er novembre
+1er novembre
+1er juin
+1er novembre
 1er janvier
 1er février
 1er janvier
 1er juillet
 1er février
+1er février
 1er mars
 
+2011
+2012
+2012
+2013
+2016
 2002
 2005
 2013
 2009
+2017
 2008
 2010
 
 * Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-de la Conférence de La Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-a L’adhésion de l’Albanie, de l’Arménie, de l’Equateur, de la République dominicaine, de
-l’Ukraine et de la Géorgie n’est pas acceptée par le Danemark.
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+de la Conférence de La Haye: www.hcch.net/fr/instruments/conventions/ou obtenus à
+la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 
 Réserves et déclarations
 Suisse
