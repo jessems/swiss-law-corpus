@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/380"
 title: "Übereinkommen vom 19. Oktober 1996 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung, Vollstreckung und Zusammenarbeit auf dem Gebiet der elterlichen Verantwortung und der Massnahmen zum Schutz von Kindern (Haager Kindesschutzübereinkommen, HKsÜ)"
 short: "HKsÜ"
 lang: "de"
-version: "2015-10-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20151021/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20151021-de-pdf-a.pdf"
+version: "2017-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20170925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20170925-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 21. Dezember 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 27. März 2009
 In Kraft getreten für die Schweiz am 1. Juli 2009
 
-(Stand am 21. Oktober 2015)
+(Stand am 25. September 2017)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der Erwägung, dass der Schutz von Kindern im internationalen Bereich verbessert
@@ -43,8 +43,7 @@ haben die folgenden Bestimmungen vereinbart:
 AS 2009 3085; BBl 2007 2595
 1
 Gemeinsame deutsche Übersetzung nach dem Ergebnis der Übersetzungskonferenz in
-Bern vom 10. bis 14. Februar 1997. Der französische Originaltext findet sich unter der
-gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Bern vom 10. bis 14. Februar 1997.
 2
 Art. 1 Abs. 1 Bst. a des BB vom 21. Dez. 2007 (AS 2009 3077).
 3
@@ -977,15 +976,23 @@ Haager Kindesschutzübereinkommen
 
 0.211.231.011
 
-Zentrale Behörde
-Schweiz
+Zentrale Behörden der Schweiz19
+Zentrale Behörde des Bundes
 Bundesamt für Justiz
 Fachbereich Internationales Privatrecht
 Bundesrain 20
 3003 Bern
-Telefon: 0041 31 323 88 64
-Fax.: 0041 31 322 78 64
-E-Mail: kindesschutz@bj.admin.ch
+Telefon: +41 58 463 88 64
+Telefax: +41 58 462 78 64
+Email: kindesschutz@bj.admin.ch
+
+Zentrale Behörden der Kantone
+www.bj.admin.ch/ > Gesellschaft > Internationaler Kindesschutz > Weitere Infos >
+Dokumente > Adressliste der Zentralen Behörden in der Schweiz
+
+19
+
+AS 2017 5235
 
 21
 
@@ -993,7 +1000,7 @@ E-Mail: kindesschutz@bj.admin.ch
 
 Personen-, Familien, Erb- und Sachenrecht
 
-Geltungsbereich am 21. Oktober 201519
+Geltungsbereich am 25. September 201720
 Vertragsstaaten
 
 Ratifikation
@@ -1006,7 +1013,8 @@ Armenien*
 Australien
 Belgien*
 Bulgarien*
-Dänemark* a
+Dänemark*
+Grönland
 Deutschland*
 Dominikanische Republik
 Ecuador
@@ -1018,6 +1026,7 @@ Griechenland*
 Irland*
 Italien*
 Kroatien*
+Kuba*
 Lesotho
 Lettland*
 Litauen*
@@ -1030,6 +1039,7 @@ Niederlande*
 Curaçao
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
+Norwegen*
 Österreich*
 Polen*
 Portugal*
@@ -1037,9 +1047,6 @@ Rumänien*
 Russland*
 Schweiz*
 Schweden*
-Slowakei*
-Slowenien*
-Spanien*
 
 18. Mai
 2006 B
@@ -1053,6 +1060,8 @@ Spanien*
 2006 B
 30. Juni
 2011
+22. April
+2016
 17. September 2010
 14. Dezember 2009 B
 5. November 2002 B
@@ -1063,10 +1072,13 @@ Spanien*
 2010
 1. April
 2014 B
-7. November 2012
+7. Februar
+2012
 30. September 2010
 30. September 2015
 4. September 2009
+2. Februar
+2017 B
 18. Juni
 2012 B
 12. Dezember 2002
@@ -1098,6 +1110,8 @@ Spanien*
 2007
 1. Oktober
 2011
+1. Juli
+2016
 1. Januar
 2011
 1. Oktober
@@ -1119,6 +1133,7 @@ Spanien*
 2016
 1. Januar
 2010
+1. Dezember 2017
 1. Juni
 2013
 1. April
@@ -1139,6 +1154,8 @@ Spanien*
 
 31. Januar
 2011
+30. März
+2016
 22. Dezember 2010
 27. Juli
 2010
@@ -1150,13 +1167,11 @@ Spanien*
 27. März
 2009
 26. September 2012
-21. September 2001
-11. Oktober
-2004
-6. September 2010
 
 1. Mai
 2011
+1. Juli
+2016
 1. April
 2011
 1. November 2010
@@ -1170,20 +1185,14 @@ Spanien*
 2009
 1. Januar
 2013
-1. Januar
-2002
-1. Februar
-2005
-1. Januar
-2011
 
-19
+20
 
 22
 
-AS 2009 3085, 2011 2965, 2014 543 und 2015 4285.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2009 3085, 2011 2965, 2014 543, 2015 4285 und 2017 5235.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 0.211.231.011
 
@@ -1196,7 +1205,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Serbien*
+Slowakei*
+Slowenien*
+Spanien*
 Tschechische Republik*
+Türkei*
 Ukraine*
 Ungarn*
 Uruguay
@@ -1204,8 +1218,16 @@ Vereinigtes Königreich*
 Gibraltar
 Zypern*
 
+15. Januar
+2016 B
+21. September 2001
+11. Oktober
+2004
+6. September 2010
 13. März
 2000
+7. Oktober
+2016
 3. April
 2007 B
 13. Januar
@@ -1218,8 +1240,17 @@ Zypern*
 21. Juli
 2010
 
+1. November 2016
 1. Januar
 2002
+1. Februar
+2005
+1. Januar
+2011
+1. Januar
+2002
+1. Februar
+2017
 1. Februar
 2008
 1. Mai
@@ -1232,10 +1263,9 @@ Zypern*
 
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a Der Beitritt Albaniens, Armeniens, Ecuadors, der Dominikanischen Republik, der Ukraine
-und Georgiens wurde durch Dänemark nicht angenommen.
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+der Haager Konferenz www.hcch.net/fr/instruments/conventions/ eingesehen oder bei
+der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
 Schweiz
