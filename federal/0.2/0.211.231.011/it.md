@@ -4,12 +4,12 @@ sr: "0.211.231.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/380"
 title: "Convenzione del 19 ottobre 1996 concernente la competenza, la legge applicabile, il riconoscimento, l'esecuzione e la cooperazione in materia di responsabilità genitoriale e di misure di protezione dei minori (Convenzione dell'Aia sulla protezione dei minori)"
 lang: "it"
-version: "2015-10-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20151021/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20151021-it-pdf-a.pdf"
+version: "2017-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20170925/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20170925-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.211.231.011
 
@@ -19,11 +19,11 @@ l’esecuzione e la cooperazione in materia di responsabilità genitoriale
 e di misure di protezione dei minori
 (Convenzione dell’Aia sulla protezione dei minori)
 Conclusa all’Aia il 19 ottobre 1996
-Approvata dall’Assemblea federale il 21 dicembre 20072
+Approvata dall’Assemblea federale il 21 dicembre 20071
 Ratificata dalla Svizzera con strumento depositato il 27 marzo 2009
 Entrata in vigore per la Svizzera il 1° luglio 2009
 
-(Stato 21 ottobre 2015)
+(Stato 25 settembre 2017)
 
 Gli Stati firmatari della presente Convenzione,
 considerando che è opportuno rafforzare la protezione dei minori nelle situazioni a
@@ -34,8 +34,8 @@ minori;
 ricordando l’importanza della cooperazione internazionale per la protezione dei
 minori;
 confermando che il superiore interesse del minore è di rilevanza fondamentale;
-constatando la necessità di rivedere la Convenzione del 5 ottobre 19613 sulla competenza delle autorità e la legge applicabile in materia di protezione dei minorenni;
-desiderando stabilire disposizioni comuni a tal fine, tenendo conto della Convenzione delle Nazioni Unite del 20 novembre 19894 sui diritti del fanciullo,
+constatando la necessità di rivedere la Convenzione del 5 ottobre 19612 sulla competenza delle autorità e la legge applicabile in materia di protezione dei minorenni;
+desiderando stabilire disposizioni comuni a tal fine, tenendo conto della Convenzione delle Nazioni Unite del 20 novembre 19893 sui diritti del fanciullo,
 hanno convenuto quanto segue:
 
 Capitolo I:
@@ -49,12 +49,10 @@ alla protezione della persona o dei beni del minore;
 
 RU 2009 3085; FF 2007 2369
 1
-Dal testo originale francese.
-2
 Art. 1 cpv. 1 lett. a del DF del 21 dic. 2007 (RU 2009 3077).
-3
+2
 RS 0.211.231.01
-4
+3
 RS 0.107
 
 1
@@ -350,17 +348,17 @@ sulle misure imposte dalla situazione.
 abbia la sua residenza abituale in uno Stato non contraente cesseranno di avere
 effetto nello Stato contraente in cui sono state adottate non appena vi saranno riconosciute le misure imposte dalla situazione, adottate dalle autorità di un altro Stato.
 Art. 13
-1. Le autorità di uno Stato contraente che siano competenti ai sensi degli
-articoli 5–10 ad adottare misure di protezione della persona o dei beni del minore
-non potranno esercitare tale competenza qualora, all’atto dell’introduzione della
-procedura, misure analoghe siano state chieste alle autorità di un altro Stato
-contraente allora competenti ai sensi degli articoli 5–10 e siano ancora in corso di
-esame.
+1. Le autorità di uno Stato contraente che siano competenti ai sensi degli articoli 5–
+10 ad adottare misure di protezione della persona o dei beni del minore non potranno
+esercitare tale competenza qualora, all’atto dell’introduzione della procedura, misure
+analoghe siano state chieste alle autorità di un altro Stato contraente allora
+competenti ai sensi degli articoli 5–10 e siano ancora in corso di esame.
 2. La disposizione del paragrafo 1 non si applica qualora le autorità alle quali sia
 stata inizialmente presentata la richiesta di misure abbiano rinunciato alla loro competenza.
 Art. 14
 Le misure adottate in applicazione degli articoli 5–10 resteranno in vigore nei limiti
 loro propri, anche quando un mutamento delle circostanze dovesse far scomparire
+
 6
 
 Conv. dell’Aia sulla protezione dei minori
@@ -755,7 +753,7 @@ b.
 in mancanza di tali norme, si applica la legge dell’ordinamento o della normativa con cui il minore presenti il legame più stretto.
 
 Art. 50
-La presente Convenzione non interferisce con la Convenzione del 25 ottobre 19805
+La presente Convenzione non interferisce con la Convenzione del 25 ottobre 19804
 sugli aspetti civili della sottrazione internazionale di minori, nelle relazioni fra le
 Parti di entrambe le Convenzioni. Niente impedisce tuttavia che siano invocate
 disposizioni della presente Convenzione per ottenere la consegna di un minore che
@@ -763,7 +761,7 @@ sia stato trasferito o trattenuto illecitamente, o per organizzare il diritto di
 Art. 51
 Nei rapporti fra gli Stati contraenti, la presente Convenzione sostituisce la Convenzione del 5 ottobre 1961 sulla competenza delle autorità e la legge applicabile in
 materia di protezione dei minorenni e la Convenzione per regolare la tutela dei
-minorenni, firmata all’Aia il 12 giugno 19026, fermo restando il riconoscimento
+minorenni, firmata all’Aia il 12 giugno 19025, fermo restando il riconoscimento
 delle misure adottate secondo la citata Convenzione del 5 ottobre 1961.
 Art. 52
 1. La Convenzione non deroga agli strumenti internazionali dei quali siano Parti gli
@@ -780,8 +778,8 @@ Convenzione, nell’ambito dei rapporti di questi Stati con gli altri Stati cont
 4. I paragrafi 1–3 si applicano anche alle leggi uniformi che poggiano sull’esistenza
 fra gli Stati interessati di vincoli speciali, segnatamente di tipo regionale.
 
+4
 5
-6
 
 RS 0.211.230.02
 [CS 11 762. RU 1977 766]
@@ -942,23 +940,41 @@ ugualmente fede, in una sola copia, che sarà depositata negli archivi del Gover
 Regno dei Paesi Bassi e di cui una copia autenticata sarà consegnata, per via diplomatica, a ciascuno degli Stati membri della Conferenza dell’Aia di diritto internazionale privato in occasione della Diciottesima sessione.
 (Seguono le firme)
 
-Autorità centrale
-Svizzera
-Ufficio federale di giustizia
-Settore Diritto internazionale privato
-Bundesrain 20
-CH-3003 Berna
-Telefono: 0041 31 323 8864
-Fax: 0041 31 322 7864
-e-mail: kindesschutz@bj.admin.ch
-
 19
 
 0.211.231.011
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
-Campo d’applicazione il 21 ottobre 20157
+Autorità centrali della Svizzera6
+Autorità centrale federale
+Ufficio federale di giustizia
+Settore Diritto internazionale privato
+Bundesrain 20
+3003 Berna
+Telefono: +41 58 463 88 64
+Fax: +41 58 462 78 64
+Email: kindesschutz@bj.admin.ch
+
+Autorità centrali cantonali
+
+www.bj.admin.ch > Società > Protezione internazionale dei minori > Info
+complementari > Documenti > Lista di indirizzi delle Autorità centrali della
+Svizzera
+
+6
+
+20
+
+RU 2017 5235
+
+0.211.231.011
+
+Conv. dell’Aia sulla protezione dei minori
+
+Campo d’applicazione il 25 settembre 20177
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -973,7 +989,9 @@ Bulgaria*
 Ceca, Repubblica*
 Cipro*
 Croazia*
-Danimarca* a
+Cuba*
+Danimarca*
+Groenlandia
 Dominicana, Repubblica
 Ecuador
 Estonia*
@@ -992,6 +1010,7 @@ Malta*
 Marocco
 Monaco
 Montenegro
+Norvegia*
 Paesi Bassi*
 Curaçao
 Parte caraibica (Bonaire,
@@ -1000,9 +1019,6 @@ Polonia*
 Portogallo*
 Regno Unito*
 Gibilterra
-Romania*
-Russia*
-Slovacchia*
 
 18 maggio
 1° marzo
@@ -1013,7 +1029,9 @@ Slovacchia*
 13 marzo
 21 luglio
 4 settembre
+2 febbraio
 30 giugno
+22 aprile
 14 dicembre
 5 novembre
 6 agosto
@@ -1021,7 +1039,7 @@ Slovacchia*
 15 ottobre
 1° aprile
 17 settembre
-7 novembre
+7 febbraio
 30 settembre
 30 settembre
 18 giugno
@@ -1032,6 +1050,7 @@ Slovacchia*
 22 agosto
 14 maggio
 14 febbraio
+30 marzo
 31 gennaio
 31 gennaio
 
@@ -1044,7 +1063,9 @@ Slovacchia*
 2000
 2010
 2009
+2017 A
 2011
+2016
 2009 A
 2002 A
 2002 A
@@ -1063,6 +1084,7 @@ Slovacchia*
 2002
 1997
 2012 A
+2016
 2011
 2011
 
@@ -1075,7 +1097,9 @@ Slovacchia*
 1° gennaio
 1° novembre
 1° gennaio
+1° dicembre
 1° ottobre
+1° luglio
 1° ottobre
 1° settembre
 1° giugno
@@ -1094,6 +1118,7 @@ Slovacchia*
 1° dicembre
 1° gennaio
 1° gennaio
+1° luglio
 1° maggio
 1° maggio
 
@@ -1106,7 +1131,9 @@ Slovacchia*
 2002
 2010
 2010
+2017
 2011
+2016
 2010
 2003
 2003
@@ -1125,6 +1152,7 @@ Slovacchia*
 2002
 2002
 2013
+2016
 2011
 2011
 
@@ -1133,94 +1161,105 @@ Slovacchia*
 14 aprile
 27 luglio
 27 luglio
-8 settembre
-20 agosto
-21 settembre
 
 2011
 2010
 2011
 2012
 2012
-2010
-2012 A
-2001
 
 1° maggio
 1° novembre
 1° agosto
 1° novembre
 1° novembre
-1° gennaio
-1° giugno
-1° gennaio
 
 2011
 2010
 2011
 2012
 2012
-2011
-2013
-2002
 
 7
 
-20
+RU 2009 3085, 2011 2965, 2014 543, 2015 4285 e 2017 5235.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
-Entrata in vigore
-
-RU 2009 3085, 2011 2965, 2014 543 e 2015 4285.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+21
 
 0.211.231.011
 
-Conv. dell’Aia sulla protezione dei minori
+Diritto delle persone, di famiglia e successorio. Diritti reali
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Romania*
+Russia*
+Serbia*
+Slovacchia*
 Slovenia*
 Spagna*
 Svezia*
 Svizzera*
+Turchia*
 Ucraina*
 Ungheria*
 Uruguay
 
+8 settembre
+20 agosto
+15 gennaio
+21 settembre
 11 ottobre
 6 settembre
 26 settembre
 27 marzo
+7 ottobre
 3 aprile
 13 gennaio
 17 novembre
 
 Entrata in vigore
 
+2010
+2012 A
+2016 A
+2001
 2004
 2010
 2012
 2009
+2016
 2007 A
 2006
 2009
 
+1° gennaio
+1° giugno
+1° novembre
+1° gennaio
 1° febbraio
 1° gennaio
 1° gennaio
 1° luglio
 1° febbraio
+1° febbraio
 1° maggio
 1° marzo
 
+2011
+2013
+2016
+2002
 2005
 2011
 2013
 2009
+2017
 2008
 2006
 2010
@@ -1228,10 +1267,8 @@ Entrata in vigore
 * Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
-dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a La Danimarca non ha accettato l’adesione dell’Albania, dell’Armenia, dell’Ecuador, della
-Repubblica Dominicana, dell’Ucraina e della Georgia.
+dell’Aja www.hcch.net/fr/instruments/conventions oppure ottenuto presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
 Svizzera
@@ -1240,10 +1277,4 @@ la Svizzera si riserva il diritto di non riconoscere una responsabilità genitor
 misura che sia incompatibile con una misura adottata dalle sue autorità riguardo ai
 beni di un minore che si trovino sul suo territorio.
 
-21
-
-0.211.231.011
-
 22
-
-Diritto delle persone, di famiglia e successorio. Diritti reali
