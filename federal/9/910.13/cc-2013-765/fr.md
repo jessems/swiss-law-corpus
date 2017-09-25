@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Ordonnance du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (Ordonnance sur les paiements directs, OPD)"
 short: "OPD"
 lang: "fr"
-version: "2017-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20170207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-765-20170207-fr-pdf-a.pdf"
+version: "2017-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20170926/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-765-20170926-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les paiements directs versés dans l’agriculture
 910.13
 
 (Ordonnance sur les paiements directs, OPD)
-du 23 octobre 2013 (Etat le 17 janvier 2017)
+du 23 octobre 2013 (Etat le 26 septembre 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 70, al. 3, 70a, al. 3 à 5, 70b, al. 3, 71, al. 2, 72, al. 2, 73, al. 2, 75, al. 2,
@@ -7369,7 +7369,9 @@ c. vignobles en terrasses, présentant une déclivité de plus de 30 % 5000 fr.
 140
 
 Mise à jour selon le ch. II al. 1 de l’O du 29 oct. 2014 (RO 2014 3909), le ch. II des O du
-20 mai 2015 (RO 2015 1743), du 28 oct. 2015 (RO 2015 4497) et du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3291).
+20 mai 2015 (RO 2015 1743), du 28 oct. 2015 (RO 2015 4497), du 16 sept. 2016
+(RO 2016 3291) et le ch. I de l’O du 15 fév. 2017, en vigueur depuis le 1er janv. 2017
+(RO 2017 691).
 
 103
 
@@ -7420,13 +7422,13 @@ Contribution de base
 
 2.1.1
 
-La contribution de base s’élève à 860 francs par hectare et par an.
+La contribution de base s’élève à 900 francs par hectare et par an.
 
 2.1.2
 
 Pour les surfaces herbagères permanentes exploitées en tant que surfaces de
 promotion de la biodiversité au sens de l’art. 55, al. 1, let. a, b, c, d ou g, la
-contribution de base s’élève à 430 francs par hectare et par an.
+contribution de base s’élève à 450 francs par hectare et par an.
 
 2.1.3
 
@@ -7935,15 +7937,12 @@ en raison du manque d’informations.
 Le canton ou l’organe de contrôle peut facturer à l’exploitant les frais supplémentaires occasionnés par l’envoi ultérieur de documents et liés aux
 ch. 2.1.3 et 2.1.4.
 
-1.6
-
-Dans des situations spéciales justifiées, et si la somme de toutes les réductions est supérieure à 20 % de l’ensemble des paiements directs de l’année
-
 141
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 29 oct. 2014 (RO 2014 3909). Mise à jour
 selon le ch. II des O du 28 oct. 2015 (RO 2015 4497), du 16 sept. 2016, en vigueur depuis
-le 1er janv. 2017 (RO 2016 3291) et l’erratum du 17 janv. 2017 (RO 2017 133).
+le 1er janv. 2017 (RO 2016 3291) et les erratum des 17 janv. 2017 (RO 2017 133) et
+26 sept. 2017 (RO 2017 5061).
 
 110
 
@@ -7951,8 +7950,12 @@ le 1er janv. 2017 (RO 2016 3291) et l’erratum du 17 janv. 2017 (RO 2017 133).
 
 O sur les paiements directs
 
+1.6
+
+Dans des situations spéciales justifiées, et si la somme de toutes les réductions est supérieure à 20 % de l’ensemble des paiements directs de l’année
 concernée, le canton peut augmenter ou diminuer les réductions de 25 % au
 maximum. Il notifie ces décisions à l’OFAG.
+
 1.7
 
 Si les infractions ont lieu de manière intentionnelle ou répétée, les cantons
@@ -8031,14 +8034,6 @@ récidive
 
 200 fr.
 400 fr.
-
-b. Dépôt hors délais, le contrôle
-ne peut pas être effectué
-correctement (art. 98 à 100)
-
-100 % des contributions
-concernées
-
 100 % des contributions
 concernées
 
@@ -8052,6 +8047,13 @@ Manquement concernant le point de
 contrôle
 
 Réduction ou mesure
+
+b. Dépôt hors délais, le contrôle
+ne peut pas être effectué
+correctement (art. 98 à 100)
+
+100 % des contributions
+concernées
 
 c. Demande incomplète ou
 lacunaire (art. 98 à 100)
@@ -9303,7 +9305,7 @@ de plus de 5 ans (art. 57 et 58, annexe 4, ch. 12.1)
 c. Q II: Pas ou peu de structures favorisant la
 bio-diversité selon les instructions, moins de
 10 arbres sur au min. 20 ares, moins de 30 arbres/ha
-et distance inférieure à 30 m entre les arbres, pas de
+et distance supérieure à 30 m entre les arbres, pas de
 taille selon les règles de l’art, moins d’un tiers des
 couronnes d’arbre sont supérieures à 3 m, les surfaces
 corrélées, localement combinées, sont éloignées de
@@ -11756,19 +11758,18 @@ j. Utilisation incorrecte des filets synthétiques
 
 10 %
 
+153
+
+910.13
+
 3.8
+
+Promotion de l’agriculture en général
 
 Contributions à la biodiversité pour les surfaces herbagères et les
 surfaces à litière riches en espèces dans la région d’estivage
 
 3.8.1
-
-153
-
-910.13
-
-Promotion de l’agriculture en général
-
 Manquement concernant le point de contrôle
 
 Réduction

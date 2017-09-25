@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)"
 short: "DZV"
 lang: "de"
-version: "2017-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20170207/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-765-20170207-de-pdf-a.pdf"
+version: "2017-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20170926/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-765-20170926-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.13
 
 (Direktzahlungsverordnung, DZV)
-vom 23. Oktober 2013 (Stand am 7. Februar 2017)
+vom 23. Oktober 2013 (Stand am 26. September 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 70 Absatz 3, 70a Absätze 3–5, 70b Absatz 3, 71 Absatz 2,
@@ -3799,6 +3799,7 @@ anerkannten Stelle getestet werden.
 6.1.2
 
 Für den Pflanzenschutz eingesetzte zapfwellenangetriebene oder selbstfahrende Geräte mit einem Behälter von mehr als 400 Liter Inhalt müssen mit
+einem Spülwassertank ausgerüstet sein. Die Reinigung der Geräte erfolgt mit
 
 121
 
@@ -3811,7 +3812,8 @@ Landschaft > Ressourcenschutz (Boden, Wasser, Luft) > Wie-viel-Erde-geht-verlore
 
 Förderung der Landwirtschaft im Allgemeinen
 
-einem Spülwassertank ausgerüstet sein. Die Spülung von Pumpe, Filter, Leitungen und Düsen muss auf dem Feld erfolgen.
+einer automatischen Spritzeninnenreinigung. Die Spülung von Pumpe, Filter,
+Leitungen und Düsen muss auf dem Feld erfolgen.
 
 6.2
 
@@ -6890,18 +6892,19 @@ Neigung
 
 3000 Fr.
 
-c. für Rebflächen in Terrassenlagen mit mehr als 30 Prozent
-Neigung
-
-5000 Fr.
-
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 29. Okt. 2014 (AS 2014 3909) Ziff. II der V
-vom 20. Mai 2015 (AS 2015 1743), vom 28. Okt. 2015 (AS 2015 4497) und vom
-16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3291).
+vom 20. Mai 2015 (AS 2015 1743), vom 28. Okt. 2015 (AS 2015 4497), vom
+16. Sept. 2016 (AS 2016 3291) und Ziff. I der V vom 15. Febr. 2017, in Kraft seit
+1. Jan. 2017 (AS 2017 691).
 
 910.13
 
 Direktzahlungsverordnung
+
+c. für Rebflächen in Terrassenlagen mit mehr als 30 Prozent
+Neigung
+
+5000 Fr.
 
 1.5
 
@@ -6922,35 +6925,34 @@ berechnet und beträgt pro Jahr für:
 400 Fr.
 a. Schafe, mit Ausnahme von Milchschafen, bei ständiger
 Behirtung oder Umtriebsweide mit Herdenschutzmassnahmen pro NST
+320 Fr.
 b. Schafe, mit Ausnahme von Milchschafen, bei Umtriebsweide
+pro NST
+120 Fr.
 c. Schafe, mit Ausnahme von Milchschafen, bei übrigen Weide
+pro NST
+400 Fr.
 d. gemolkene Kühe, Milchschafe und Milchziegen mit
+pro RGVE
 einer Sömmerungsdauer von 56–100 Tagen
+400 Fr.
 e. andere raufutterverzehrende Nutztiere
+pro NST
 
 2
 2.1
-
-320 Fr.
-pro NST
-120 Fr.
-pro NST
-400 Fr.
-pro RGVE
-400 Fr.
-pro NST
 
 Versorgungssicherheitsbeiträge
 Basisbeitrag
 
 2.1.1
 
-Der Basisbeitrag beträgt 860 Franken pro Hektare und Jahr.
+Der Basisbeitrag beträgt 900 Franken pro Hektare und Jahr.
 
 2.1.2
 
 Für die Dauergrünflächen, die als Biodiversitätsförderflächen nach Artikel 55 Absatz 1 Buchstabe a, b, c, d oder g bewirtschaftet werden, beträgt
-der Basisbeitrag 430 Franken pro Hektare und Jahr.
+der Basisbeitrag 450 Franken pro Hektare und Jahr.
 
 2.1.3
 
@@ -6978,7 +6980,6 @@ bis 60 ha
 
 Bei Betriebsgemeinschaften werden die Grenzen für die Abstufung nach
 Ziffer 2.1.3 multipliziert mit der Anzahl der beteiligten Betriebe.
-
 103
 
 910.13
@@ -7040,6 +7041,10 @@ Fr./ha und Jahr Fr./ha und Jahr
 
 1.
 
+2.
+
+3.
+
 Extensiv genutzte Wiesen
 a. Talzone
 b. Hügelzone
@@ -7082,6 +7087,8 @@ b. Bergzone III und IV
 1200
 1000
 
+4.
+
 Extensive Weiden und Waldweiden
 
 450
@@ -7096,18 +7103,6 @@ Hecken, Feld- und Ufergehölze
 
 2300
 
-6.
-
-Buntbrache
-
-3800
-
-2.
-
-3.
-
-4.
-
 104
 
 910.13
@@ -7121,6 +7116,12 @@ I
 II
 
 Fr./ha und Jahr Fr./ha und Jahr
+
+6.
+
+Buntbrache
+
+3800
 
 7.
 
@@ -7138,11 +7139,12 @@ Ackerschonstreifen
 
 Saum auf Ackerfläche
 
-3300
-
 10. Rebflächen mit natürlicher Artenvielfalt
 
+3300
 –
+
+1100
 
 11. Uferwiese entlang von Fliessgewässern
 
@@ -7163,7 +7165,6 @@ im Sömmerungsgebiet
 
 3.1.2
 
-1100
 150, max.
 aber 300
 je NST
@@ -7227,7 +7228,6 @@ Landschaftsqualitätsbeitrag
 4.1
 
 Pro Projekt und Jahr übernimmt der Bund höchstens 90 Prozent der folgenden Beträge:
-
 105
 
 910.13
@@ -7477,8 +7477,8 @@ stellen.
 
 Fassung gemäss Ziff. II Abs. 2 der V vom 29. Okt. 2014 (AS 2014 3909). Bereinigt
 gemäss Ziff. II der V vom 28. Okt. 2015 (AS 2015 4497), vom 16. Sept. 2016, in Kraft
-seit 1. Jan. 2017 (AS 2016 3291). Die Berichtigung vom 17. Jan. 2017 betrifft nur den
-französischen Text (AS 2017 133).
+seit 1. Jan. 2017 (AS 2016 3291). Die Berichtigungen vom 17. Jan. und 26. Sept. 2017
+betreffen nur den französischen Text (AS 2017 133 5061).
 
 109
 
