@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Ordinanza del 23 ottobre 2013 concernente i pagamenti diretti all'agricoltura (Ordinanza sui pagamenti diretti, OPD)"
 short: "OPD"
 lang: "it"
-version: "2017-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20170207/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-765-20170207-it-pdf-a.pdf"
+version: "2017-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20170926/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-765-20170926-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente i pagamenti diretti all’agricoltura
 910.13
 
 (Ordinanza sui pagamenti diretti, OPD)
-del 23 ottobre 2013 (Stato 7 febbraio 2017)
+del 23 ottobre 2013 (Stato 26 settembre 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 70 capoverso 3, 70a capoversi 3–5, 70b capoverso 3,
@@ -4784,11 +4784,15 @@ specie e devono essere regolarmente presenti. Le strutture favorevoli alla
 biodiversità devono essere regolarmente presenti.
 
 5
-Terreni da strame
 5.1
+
+Terreni da strame
 Livello qualitativo I
-5.1.1 I terreni da strame non possono essere falciati prima del 1°
-settembre.
+
+5.1.1
+
+I terreni da strame non possono essere falciati prima del 1° settembre.
+
 5.2
 
 Livello qualitativo II
@@ -4818,6 +4822,7 @@ di superficie inerbita o da strame devono essere falciate almeno una volta
 ogni tre anni e possono essere adibite a pascolo in base ai termini di cui al
 numero 1.1.3. Se fiancheggiano un pascolo possono essere adibite a pascolo
 dopo i termini di cui al numero 1.1.1.
+
 69
 
 910.13
@@ -7011,8 +7016,9 @@ declività superiore al 30 per cento
 
 102
 
-Aggiornato dal n. II cpv. 1 dell’O del 29 ott. 2014 (RU 2014 3909), e dai n. II delle O del
-20 mag. 2015 (RU 2015 1743), del 28 ott. 2015 (RU 2015 4497) e del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3291).
+Aggiornato dal n. II cpv. 1 dell’O del 29 ott. 2014 (RU 2014 3909), dai n. II delle O del
+20 mag. 2015 (RU 2015 1743), del 28 ott. 2015 (RU 2015 4497), del 16 set. 2016 (RU
+2016 3291) e dal n. I dell’O del 15 feb. 2017, in vigore dal 1° gen. 2017 (RU 2017 691).
 
 910.13
 
@@ -7059,13 +7065,13 @@ Contributo di base
 
 2.1.1
 
-Il contributo di base ammonta a 860 franchi per ettaro e anno.
+Il contributo di base ammonta a 900 franchi per ettaro e anno.
 
 2.1.2
 
 Per le superfici permanentemente inerbite gestite come superfici per la
-promozione della biodiversità di cui all’articolo 55 capoverso 1 lettera a, b,
-c, d o g il contributo di base ammonta a 430 franchi per ettaro e anno.
+promozione della biodiversità di cui all’articolo 55 capoverso 1 lettere a, b,
+c, d o g il contributo di base ammonta a 450 franchi per ettaro e anno.
 
 2.1.3
 
@@ -7294,23 +7300,20 @@ anno
 fr./ albero e
 anno
 
-1.
-
-Alberi da frutto ad alto fusto nei campi
-Noci
-
 13.50
 13.50
 
 31.50
 16.50
 
+1.
+
+Alberi da frutto ad alto fusto nei campi
+Noci
+
 2.
 
-Alberi indigeni isolati adatti al luogo e viali
-alberati
-
-–
+Alberi indigeni isolati adatti al luogo e viali alberati–
 
 –
 
@@ -7568,9 +7571,9 @@ Cantone può aumentare o diminuire le riduzioni al massimo del 25 per cento. Ess
 138
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 29 ott. 2014 (RU 2014 3909). Aggiornato dai
-n. II delle O del 28 ott. 2015 (RU 2015 4497), del 16 set. 2016 (RU 2016 3291) e del 16
-set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3291). La correzione del 17 gen. 2017
-concerne soltanto il testo francese (RU 2017 133).
+n. II delle O del 28 ott. 2015 (RU 2015 4497), del 16 set. 2016 (RU 2016 3291) e del
+16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3291). Le correzioni dei 17 gen. 2017 e
+26 set. 2017 concernono soltanto il testo francese (RU 2017 133 5061).
 
 109
 
@@ -10496,16 +10499,17 @@ contributi prescelto (art. 79 cpv. 2)
 
 120 % dei contributi
 
-e. Interventi sul suolo se viene seminata una coltura
-
-120 % dei contributi
-
 142
 
 910.13
 
 O sui pagamenti diretti
 
+Lacuna per il punto di controllo
+
+Riduzione
+
+e. Interventi sul suolo se viene seminata una coltura
 intercalare:
 Dal raccolto della coltura principale precedente alla semina
 della coltura intercalare gli interventi non corrispondono alla
@@ -10515,6 +10519,9 @@ coltura principale che dà diritto ai contributi gli interventi
 non corrispondono alla definizione del procedimento di
 semina della coltura principale che dà diritto ai contributi
 prescelto (art. 79 cpv. 2)
+
+120 % dei contributi
+
 f. Aziende che non si sono notificate per il contributo supplementare per la rinuncia a erbicidi: uso dell’aratro dal raccolto
 della coltura principale precedente al raccolto della coltura
 principale che dà diritto ai contributi (art. 80 cpv. 2).
@@ -10571,6 +10578,13 @@ impiegato per l’irrorazione della pagina inferiore della l’acquisto di nuovi
 per l’equipaggiamento e ulteriori
 foglia (art. 82 cpv. 3, all. 7 n. 6.3.2)
 500 fr.
+
+143
+
+910.13
+
+Promovimento dell’agricoltura in generale
+
 b. Tipo di apparecchio dichiarato nella fattura non
 presente nell’azienda (art. 82 cpv. 3, all. 7 n. 6.3.2)
 
@@ -10578,12 +10592,6 @@ Restituzione del contributo per
 l’acquisto di nuovi apparecchi o
 per l’equipaggiamento e ulteriori
 1000 fr.
-
-143
-
-910.13
-
-Promovimento dell’agricoltura in generale
 
 2.10.5 Contributo per l’impiego del ciclo dell’acqua di risciacquo per la pulizia
 delle irroratrici
@@ -10627,12 +10635,13 @@ le aziende con pascoli comunitari
 Aspetti generali
 I contributi d’estivazione sono ridotti secondo i numeri 3.2–3.6. I contributi
 d’estivazione per ovini, eccetto pecore lattifere, permanentemente sorvegliati
-o estivati su pascoli da rotazione sono ridotti secondo il numero 3.7. Tutti i
-contributi nella regione d’estivazione sono ridotti secondo il numero 3.10.
 
 910.13
 
 O sui pagamenti diretti
+
+o estivati su pascoli da rotazione sono ridotti secondo il numero 3.7. Tutti i
+contributi nella regione d’estivazione sono ridotti secondo il numero 3.10.
 
 3.2
 
@@ -10719,6 +10728,12 @@ cento, almeno di 200 franchi, al massimo di 1000 franchi.
 
 Il rifiuto dei controlli implica l’esclusione dai contributi.
 
+145
+
+910.13
+
+Promovimento dell’agricoltura in generale
+
 3.4
 
 Inoltro della domanda
@@ -10733,13 +10748,8 @@ notifica comporta una riduzione dei contributi del 10 per cento, almeno di
 
 Non sono versati contributi se non è più possibile effettuare un controllo
 accurato.
-145
-
-910.13
 
 3.5
-
-Promovimento dell’agricoltura in generale
 
 Documenti e registrazioni
 
@@ -10798,6 +10808,12 @@ La riduzione dei contributi d’estivazione per le seguenti prime lacune ammonta
 franchi. L’importo massimo di 3000 franchi per punto di controllo si applica
 in caso di recidiva.
 
+146
+
+910.13
+
+O sui pagamenti diretti
+
 Lacuna per il punto di controllo
 
 Riduzione
@@ -10823,16 +10839,6 @@ d. Assenza di misure per far fronte all’avanzamento del bosco e all’abbandon
 e. Utilizzo delle superfici sulle quali non è ammesso il pascolo (art. 29 cpv. 2)
 
 10 %
-
-146
-
-910.13
-
-O sui pagamenti diretti
-
-Lacuna per il punto di controllo
-
-Riduzione
 
 f. Gestione delle superfici che rientrano nella protezione della natura non confor- 10 %
 me alle prescrizioni (art. 29 cpv. 3)
@@ -10907,9 +10913,15 @@ considerazione.
 3.7.3
 
 La riduzione dei contributi d’estivazione per le seguenti prime lacune ammonta per ogni punto di controllo almeno a 200 franchi e al massimo a 3000
+
+147
+
+910.13
+
+Promovimento dell’agricoltura in generale
+
 franchi. L’importo massimo di 3000 franchi per punto di controllo si applica
 in caso di recidiva.
-
 3.7.4
 
 Inadempimento parziale delle esigenze relative alla sorveglianza permanente
@@ -10927,16 +10939,6 @@ b. Gregge non condotto quotidianamente ai luoghi di pascolo scelti dal pastore
 (all. 2 n. 4.1.1)
 
 15 %
-
-147
-
-910.13
-
-Promovimento dell’agricoltura in generale
-
-Lacuna per il punto di controllo
-
-Riduzione
 
 c. Pascolo non suddiviso in settori (all. 2 n. 4.1.2)
 
@@ -11018,6 +11020,16 @@ e. Stesso parco adibito al pascolo per più di due settimane (all. 2 n. 4.2.4)
 
 10 %
 
+148
+
+910.13
+
+O sui pagamenti diretti
+
+Lacuna per il punto di controllo
+
+Riduzione
+
 f. Stesso parco riutilizzato come pascolo entro quattro settimane
 (all. 2 n. 4.2.4)
 
@@ -11037,16 +11049,6 @@ i. Inizio del pascolo a meno di 20 giorni dallo scioglimento delle nevi
 (all. 2 n. 4.2.7)
 
 10 %
-
-148
-
-910.13
-
-O sui pagamenti diretti
-
-Lacuna per il punto di controllo
-
-Riduzione
 
 j. Reti in materiale sintetico non impiegate correttamente (all. 2 n. 4.2.8)
 
@@ -11108,7 +11110,13 @@ Contributo per la qualità del paesaggio
 Le disposizioni di cui al numero 2.5 si applicano anche per le aziende d’estivazione
 e le aziende con pascoli comunitari.
 
+149
+
+910.13
+
 3.10
+
+Promovimento dell’agricoltura in generale
 
 Prescrizioni rilevanti per l’agricoltura secondo la legislazione
 sulla protezione delle acque, sulla protezione dell’ambiente e
@@ -11118,12 +11126,6 @@ protezione degli animali
 3.10.1 Si applicano per analogia i numeri 2.11.1 e 2.11.2.
 3.10.2 La riduzione ammonta a 200 franchi alla prima infrazione. A partire dalla
 prima recidiva ammonta al 25 per cento del totale dei contributi nella regione d’estivazione, tuttavia al massimo a 2500 franchi.
-149
-
-910.13
-
-Promovimento dell’agricoltura in generale
-
 3.10.3 Per le infrazioni particolarmente gravi, il Cantone può adeguatamente aumentare la riduzione.
 3.10.4 Il Cantone può rinunciare alla riduzione alla prima infrazione alle prescrizioni in materia di protezione degli animali sotto il profilo dei requisiti edili
 se il servizio veterinario cantonale ha fissato un termine per colmare la lacuna.
