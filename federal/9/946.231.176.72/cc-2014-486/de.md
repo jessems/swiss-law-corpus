@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Verordnung vom 27. August 2014 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2017-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20170815/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20170815-de-pdf-a.pdf"
+version: "2017-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20170926/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20170926-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen zur Vermeidung der Umgehung
 internationaler Sanktionen im Zusammenhang
 mit der Situation in der Ukraine
-vom 27. August 2014 (Stand am 15. August 2017)
+vom 27. August 2014 (Stand am 26. September 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1
@@ -299,8 +299,8 @@ Union begeben wurden, muss dem SECO nicht gemeldet werden.
 gehandelten Finanzinstrumenten, den Zweck, den Umfang und den Wert der Transaktionen sowie gegebenenfalls die Mitglieder des Syndikats enthalten.18
 Art. 719
 
-Verbot von Finanzierungen, Beteiligungen und Dienstleistungen
-auf der Krim und in Sewastopol
+Verbot von Finanzierungen, Beteiligungen und Dienstleistungen auf
+der Krim und in Sewastopol
 
 1 Die Gewährung von Darlehen und Krediten an Unternehmen und Organisationen
 
@@ -571,9 +571,7 @@ Andere unedle Metalle; Cermets; Waren aus diesen Stoffen
 Auswechselbare Werkzeuge zur Verwendung in mechanischen oder
 nicht mechanischen Handwerkzeugen oder in Werkzeugmaschinen
 (z. B. zum Tiefziehen, Gesenkschmieden, Stanzen, Lochen, Herstellen von Innen- oder Aussengewinden, Bohren, Reiben, Räumen,
-Fräsen, Drehen, Schrauben), einschliesslich Zieheisen oder
-Pressmatrizen zum Ziehen oder Strangpressen von Metallen, Erd-,
-Gesteins- oder Tiefbohrwerkzeuge:
+Fräsen, Drehen, Schrauben), einschliesslich Zieheisen oder Pressmatrizen zum Ziehen oder Strangpressen von Metallen, Erd-, Gesteins- oder Tiefbohrwerkzeuge:
 Erd-, Gesteins- oder Tiefbohrwerkzeuge mit arbeitendem Teil aus
 Cermets
 Erd-, Gesteins- oder Tiefbohrwerkzeuge, andere, einschliesslich
@@ -592,8 +590,7 @@ Gaserzeuger (Gasgeneratoren) für Generator- oder Wassergas, auch
 mit ihren Gasreinigern; Acetylenentwickler und ähnliche Erzeuger
 von Gas auf feuchtem Wege, auch mit ihren Gasreinigern
 Dampfturbinen
-Hubkolben- oder Kreiskolbenmotoren mit Funkenzündung
-(Verbrennungsmotoren)
+Hubkolben- oder Kreiskolbenmotoren mit Funkenzündung (Verbrennungsmotoren)
 Kolbenmotoren mit Kompressionszündung (Diesel- oder Halbdieselmotoren)
 Teile, erkennbar als ausschliesslich oder hauptsächlich für Motoren
 der Nr. 8407 oder 8408 bestimmt
@@ -641,9 +638,9 @@ Brenner für Feuerungen, die mit flüssigen Brennstoffen, pulverisierten festen 
 Feuerungen, einschliesslich ihrer Beschicker, mechanischen Roste,
 mechanischen Vorrichtungen zum Entfernen der Asche und ähnlichen Vorrichtungen
 Industrie- oder Laboratoriumsöfen, einschliesslich Verbrennungsöfen, nicht elektrisch
-Kühlschränke, Gefrierschränke und andere Einrichtungen, Maschinen, Apparate und Geräte zur Kälteerzeugung, mit elektrischer
-oder anderer Ausrüstung; Wärmepumpen, andere als Klimageräte
-der Nr. 8415
+Kühlschränke, Gefrierschränke und andere Einrichtungen, Maschinen, Apparate und Geräte zur Kälteerzeugung, mit elektrischer oder
+anderer Ausrüstung; Wärmepumpen, andere als Klimageräte der Nr.
+8415
 Kalander und Walzwerke, andere als für Metalle oder Glas, und
 Walzen für diese Maschinen
 Zentrifugen, einschliesslich Trockenschleudern; Apparate zum
@@ -878,8 +875,8 @@ Werkstück- und Werkzeughalter, selbstöffnende Gewindeschneidköpfe, Teilköpfe
 Art
 Von Hand zu führende, pneumatisch, hydraulisch oder mit eingebautem Motor (elektrisch oder nichtelektrisch) betriebene Werkzeuget
 Maschinen und Apparate zum Löten oder Schweissen, auch wenn sie
-zum Brennschneiden verwendbar sind, ausgenommen solche der
-Nr. 8515; Maschinen und Apparate zum autogenen Oberflächenhärten
+zum Brennschneiden verwendbar sind, ausgenommen solche der Nr.
+8515; Maschinen und Apparate zum autogenen Oberflächenhärten
 Schreibmaschinen, andere als Drucker der Nr. 8443; Textverarbeitungsmaschinen
 Rechenmaschinen und Taschengeräte mit Rechenfunktion, zum
 Aufzeichnen, Wiedergeben und Anzeigen von Informationen;
@@ -906,7 +903,6 @@ Warenverkaufsautomaten (z. B. Briefmarken-, Zigaretten-, Lebensmittel-, Getränk
 
 8467
 8468
-
 8469
 8470
 
@@ -1276,16 +1272,19 @@ Aussenhandel
 Anhang 330
 (Art. 8)
 
-Natürliche Personen, Unternehmen und Organisationen,
-gegen die sich die Finanzmassnahmen richten
+Natürliche Personen, Unternehmen und Organisationen, gegen
+die sich die Finanzmassnahmen richten
 
 30
 
 22
 
 Der Anhang wird in der AS nicht veröffentlicht (AS 2014 4059 4701, 2015 809 1015
-3821, 2016 995 3435 3881, 2017 1681 4037). Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen >
-Sanktionen/Embargos eingesehen werden.
+3821, 2016 995 3435 3881, 2017 1681 4037 5065). Der Text kann beim SECO, Ressort
+Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit >
+Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos >
+Sanktionsmassnahmen eingesehen werden.
 
 Massnahmen zur Vermeidung der Umgehung internationaler
 Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
