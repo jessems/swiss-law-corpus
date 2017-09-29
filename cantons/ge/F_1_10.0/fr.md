@@ -1,62 +1,65 @@
 ---
 jurisdiction: "GE"
 number: "F 1 10.0"
-title: "Loi concernant le concordat réglant la coopération en matière de police en Suisse romande"
+title: "Loi autorisant le Conseil d'Etat à adhérer au concordat du 3 avril 2014 réglant la coopération en matière de police en Suisse romande"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/170175/fr"
+version: "2017-09-30"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_f1_10p0.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30917"
-format: "pdf"
+format: "portal-html"
 ---
 
-Loi concernant le concordat réglant la
-coopération en matière de police en Suisse
-romande
-(L-CCPSR)
+**Refonte**
 
-F 1 10.0
+Loi autorisant le Conseil d'Etat à adhérer au concordat du 3 avril 2014 réglant la coopération en matière de police en Suisse romande<br>(L-CCPSR)
 
-Tableau historique
-du 25 juin 1993
-(Entrée en vigueur : 12 août 1993)
+du 23 septembre 2016
+
+(Entrée en vigueur : 30 septembre 2017)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l’article 93 de la constitution de la République et canton de Genève, du 14 octobre 2012; (1)
-vu l’article 3 de la loi sur la police, du 26 octobre 1957,
+
+vu les articles 48 et 48a de la Constitution fédérale, du 18 avril 1999;
+
+vu l’article 93 de la constitution de la République et canton de Genève, du 14 octobre 2012;
+
+vu le concordat du 3 avril 2014 réglant la coopération en matière de police en Suisse romande,
+
 décrète ce qui suit :
-Art. 1 Adhésion
-Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, au concordat réglant la coopération en matière de police en Suisse romande, approuvé par le
-Conseil fédéral, le 13 mars 1989.
-Art. 2 Adhésion de cantons non signataires
-Le consentement du canton de Genève à l’adhésion de cantons non signataires selon l’article 1, alinéa 2, du concordat est soumis à l’approbation du Grand Conseil.
-Art. 3 Pouvoir d’appréciation du Conseil d’Etat
-1 Le Conseil d’Etat refuse l’aide concordataire s’il estime que les conditions de son octroi ne sont pas remplies.
-2 Tel est notamment le cas si le Conseil d’Etat considère que le canton requérant n’a pas à faire face à une situation de troubles intérieurs graves ou de risques d’émeutes graves (art.
-2, lettre c, du concordat) ou s’il estime que la police du canton requérant peut, par ses propres moyens, maîtriser la situation à laquelle elle est confrontée (art. 3 du concordat).
-Art. 4 Exécution
+
+###### Art. 1 Adhésion
+
+Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, au concordat du 3 avril 2014 réglant la coopération en matière de police en Suisse romande (ci-après : concordat), dont le texte est annexé à la présente loi.
+
+###### Art. 2 Adhésion de cantons non signataires
+
+Le consentement de la République et canton de Genève à l’adhésion de cantons non signataires selon l’article 1, alinéa 2, du concordat est soumis à l’approbation du Grand Conseil.
+
+###### Art. 3 Pouvoir d’appréciation du Conseil d’Etat
+
+<sup>1</sup> Le Conseil d’Etat refuse l’aide concordataire s’il estime que les conditions de son octroi ne sont pas remplies.
+
+<sup>2</sup> Tel est notamment le cas si le Conseil d’Etat estime que la police du canton requérant peut, par ses propres moyens, maîtriser la situation à laquelle elle est confrontée (art. 4 du concordat) ou s’il considère que le canton requérant n’a pas à faire face à une situation de troubles intérieurs graves ou de risques d’émeutes graves (art. 5, lettre c, du concordat).
+
+###### Art. 4 Exécution
+
 Le Conseil d’Etat édicte, par voie réglementaire, toutes dispositions complémentaires nécessaires.
-Art. 5 Compétence
-Le département auquel ressortissent la justice et la police est chargé des relations avec les cantons concordataires.
 
-RSG
+###### Art. 5 Compétence
 
-Intitulé
+Le département auquel ressortit la police est chargé des relations avec les cantons concordataires.
 
-F 1 10.0
+###### Art. 6 Clause abrogatoire
 
-L concernant le concordat réglant la coopération en matière de police en Suisse romande
+La loi concernant le concordat réglant la coopération en matière de police en Suisse romande, du 25 juin 1993, est abrogée.
 
-Date d'adoption
+###### Art. 7 Entrée en vigueur
 
-Entrée en vigueur
+Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
-25.06.1993
+# Tableau des modifications
 
-12.08.1993
-
-23.01.2015
-
-21.03.2015
-
-Modification :
-1. n.t. : 1°cons.
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| F 1 10.0 L autorisant le Conseil d'Etat à adhérer au concordat du 3 avril 2014 réglant la coopération en matière de police en Suisse romande | 23.09.2016 | 30.09.2017 |
+| Modification : néant |  |  |
