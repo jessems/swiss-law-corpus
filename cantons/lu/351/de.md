@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/54459/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/54463/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 351
 Verordnung
 über die Luzerner Polizei *
 (PolV)
-vom 6. April 2004 (Stand 1. Mai 2017)
+vom 6. April 2004 (Stand 1. Oktober 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über
@@ -91,11 +91,31 @@ nicht anderen Behörden zugewiesen sind. Sie führt insbesondere die ViCLAS-Auss
 
 …*
 
+6
+
+Die Luzerner Polizei ist die kantonale Vollzugsbehörde im Sinn von Artikel 9 des Bundesgesetzes über den Nachrichtendienst (NDG) vom 25. September 2015 10. *
+
 § 3
 
 Information
 Der Regierungsrat kann Weisungen über die Informationsbefugnisse der Luzerner Polizei erlassen.
 1
+
+6
+7
+8
+9
+10
+
+SR 120
+SRL Nr. 353
+SRL Nr. 40
+SRL Nr. 354
+SR 121
+
+Nr. 351
+
+3
 
 2 Dienstrechtliche Vorschriften
 § 4
@@ -105,26 +125,10 @@ In das Korps der Luzerner Polizei kann aufgenommen werden, wer
 a.
 das Schweizer Bürgerrecht besitzt und
 b. * in der Regel die Interkantonale Polizeischule Hitzkirch mit Erfolg absolviert hat.
-1
-
-6
-7
-8
-9
-
-SR 120
-SRL Nr. 353
-SRL Nr. 40
-SRL Nr. 354
-
-Nr. 351
-
-3
-
 2
-
 Wer keine polizeiliche Ausbildung absolviert hat, ist nicht befugt, polizeiliche
 Vollzugsmassnahmen anzuordnen oder auszuführen.
+1
 
 § 5*
 
@@ -156,7 +160,7 @@ leihweise ab.
 
 Besoldung
 Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung für das
-Staatspersonal vom 24. September 200210.
+Staatspersonal vom 24. September 200211.
 1
 
 3 Organisation
@@ -170,20 +174,21 @@ Kriminalpolizei,
 c. * Sicherheits- und Verkehrspolizei,
 d. * Technik und Logistik,
 e. * Stab,
-f. * Human Resources Management.
-2
-Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. Der Leiter oder die
-Leiterin der Abteilung Operationen ist gleichzeitig stellvertretender Kommandant oder
-stellvertretende Kommandantin. *
 1
 
-10
+11
 
 SRL Nr. 73a
 
 4
 
 Nr. 351
+
+f. * Human Resources Management.
+2
+Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. Der Leiter oder die
+Leiterin der Abteilung Operationen ist gleichzeitig stellvertretender Kommandant oder
+stellvertretende Kommandantin. *
 
 § 8a *
 
@@ -239,7 +244,15 @@ Triengen: Triengen, Büron, Schlierbach
 5.
 Dagmersellen: Dagmersellen, Altishofen
 6. * Reiden: Reiden, Wikon
+1
+
+Nr. 351
 g.
+
+h.
+
+5
+
 Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1.
 Willisau: Willisau, Gettnau, Hergiswil, Menznau
@@ -248,14 +261,6 @@ Pfaffnau: Pfaffnau, Roggliswil
 3. * Schötz: Schötz, Alberswil, Ebersecken, Egolzwil, Ettiswil, Nebikon, Wauwil
 4.
 Zell: Zell, Altbüron, Fischbach, Grossdietwil, Luthern, Ufhusen
-1
-
-Nr. 351
-
-h.
-
-5
-
 5.
 Ruswil: Ruswil, Buttisholz, Grosswangen
 6. * Wolhusen: Wolhusen, Werthenstein
@@ -319,6 +324,10 @@ Dienstgrade zuständig.
 Zuordnung der Dienstgrade
 Den einzelnen Funktionen werden in der Regel folgende Grade zugeordnet:
 
+6
+
+Nr. 351
+
 Funktionen
 
 Dienstgrade
@@ -329,21 +338,10 @@ Leitung Dienst- oder Fachgruppe:
 Anwärter, Polizist, Gefreiter, Korporal
 Korporal, Wachtmeister, Wachtmeister
 mbV
+Spezialisierter Polizeidienst:
 Korporal, Wachtmeister, Wachtmeister
 mbV
-
-Spezialisierter Polizeidienst:
-
-6
-
-Nr. 351
-
-Funktionen
-
-Dienstgrade
-
 Leitung Teilbereich Polizei:
-
 Wachtmeister mbV, Feldweibel, Feldweibel mbV, Adjutant, Leutnant
 Leitung spezialisierter Fachbereich:
 Oberleutnant, Hauptmann, Major, Oberstleutnant
@@ -373,7 +371,7 @@ neuen Funktion angepasst werden.
 
 Einvernahme von Zeuginnen und Zeugen
 Das Polizeikommando bezeichnet die Polizeiangehörigen, die berechtigt sind, im Auftrag der Staatsanwaltschaft Zeuginnen und Zeugen einzuvernehmen (Art. 142 Abs. 2
-Schweizerische Strafprozessordnung vom 5. Oktober 200711; StPO).
+Schweizerische Strafprozessordnung vom 5. Oktober 200712; StPO).
 1
 
 § 13a *
@@ -383,7 +381,7 @@ Soll eine Person wegen einer Übertretung länger als 3 Stunden vorläufig festg
 Abs. 5 StPO).
 1
 
-11
+12
 
 SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -408,17 +406,17 @@ unaufgefordert innert zehn Tagen zu melden.
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 199812,
+Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 199813,
 b.
 Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über
-die Kantonspolizei vom 16. Dezember 200313.
+die Kantonspolizei vom 16. Dezember 200314.
 1
 
 § 16
 1
 
-12
 13
+14
 
 Inkrafttreten
 Die Verordnung tritt am 1. Mai 2004 in Kraft. Sie ist zu veröffentlichen.
@@ -443,6 +441,7 @@ Ingress
 § 2 Abs. 4
 § 2 Abs. 5
 § 2 Abs. 5
+§ 2 Abs. 6
 § 4 Abs. 1, b.
 §5
 §8
@@ -483,6 +482,7 @@ Beschlussdatum
 21.01.2011
 10.11.2009
 22.03.2016
+19.09.2017
 20.11.2007
 20.11.2007
 07.04.2014
@@ -523,6 +523,7 @@ Inkrafttreten
 01.02.2011
 01.01.2010
 01.06.2016
+01.10.2017
 01.01.2008
 01.01.2008
 01.09.2014
@@ -563,6 +564,7 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
 geändert
 geändert
 geändert
@@ -603,6 +605,7 @@ G 2013 34
 G 2011 47
 G 2009 369
 G 2016 69
+G 2017-094
 G 2007 378
 G 2007 378
 G 2014 194
@@ -675,6 +678,7 @@ Beschlussdatum
 22.03.2016
 22.03.2016
 14.03.2017
+19.09.2017
 
 Inkrafttreten
 01.05.2004
@@ -715,6 +719,7 @@ Inkrafttreten
 01.06.2016
 01.06.2016
 01.05.2017
+01.10.2017
 
 Element
 Erlass
@@ -755,6 +760,7 @@ Ingress
 § 9 Abs. 1, e., 1.
 § 9 Abs. 1, e., 2.
 § 8 Abs. 1, f.
+§ 2 Abs. 6
 
 Änderung
 Erstfassung
@@ -794,6 +800,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 
 Fundstelle G
@@ -835,3 +842,4 @@ G 2016 69
 G 2016 69
 G 2016 69
 G 2017-050
+G 2017-094
