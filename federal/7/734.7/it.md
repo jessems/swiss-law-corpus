@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Legge del 23 marzo 2007 sull'approvvigionamento elettrico (LAEl)"
 short: "LAEl"
 lang: "it"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20150601-it-pdf-a.pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20171001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20171001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’approvvigionamento elettrico
 734.7
 
 (LAEl)
-del 23 marzo 2007 (Stato 1° giugno 2015)
+del 23 marzo 2007 (Stato 1° ottobre 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 89, 91 capoverso 1, 96 e 97 capoverso 1 della Costituzione federale1;
@@ -211,8 +211,8 @@ Impianti elettrici
 
 Art. 6
 
-Obbligo di fornitura e impostazione tariffale per i consumatori
-fissi finali
+Obbligo di fornitura e impostazione tariffale per i consumatori fissi
+finali
 
 1 I gestori delle reti di distribuzione prendono i provvedimenti necessari affinché, nel
 
@@ -587,7 +587,8 @@ bile, la società nazionale di rete può attribuire la capacità disponibile sec
 procedura.
 2 Nell’ambito dell’attribuzione di capacità nella rete di trasporto transfrontaliera
 
-sono prioritarie le forniture basate su contratti internazionali di acquisto e di fornitura conclusi prima del 31 ottobre 2002 e quelle secondo l’articolo 13 capoverso 3.
+sono prioritarie le forniture basate su contratti internazionali di acquisto e di fornitura conclusi prima del 31 ottobre 2002. Le forniture provenienti da centrali idroelettriche di frontiera sono parimenti prioritarie, per quanto il trasporto transfrontaliero
+sia necessario al fine di assicurare le rispettive parti di sovranità.14
 3 L’utilizzazione della capacità attribuita può essere limitata soltanto se la sicurezza
 della rete di trasporto è minacciata e la società nazionale di rete non può adottare
 altri provvedimenti ragionevolmente esigibili e economicamente accettabili per
@@ -598,6 +599,9 @@ procedure orientate al mercato.
 5 Le entrate risultanti dalle procedure di attribuzione orientate al mercato vanno
 
 impiegate per coprire:
+
+14
+
 a.
 
 i costi delle forniture transfrontaliere di energia elettrica che non sono addebitati direttamente a chi li ha causati, in particolare i costi legati alla garanzia
@@ -611,16 +615,19 @@ c.
 
 i costi computabili della rete di trasporto secondo l’articolo 15.
 
-6 Per le capacità nella rete di trasporto transfrontaliera messe in esercizio dopo il
-
-1° gennaio 2005 il Consiglio federale può prevedere eccezioni all’accesso alla rete
-(art. 13) e nel calcolo dei costi di rete computabili (art. 15)
+Nuovo testo giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° ott. 2017
+(RU 2017 4999; FF 2016 7427 7449).
 
 9
 
 734.7
 
 Impianti elettrici
+
+6 Per le capacità nella rete di trasporto transfrontaliera messe in esercizio dopo il
+
+1° gennaio 2005 il Consiglio federale può prevedere eccezioni all’accesso alla rete
+(art. 13) e nel calcolo dei costi di rete computabili (art. 15)
 
 Sezione 3: Rete di trasporto svizzera
 Art. 18
@@ -661,6 +668,9 @@ Statuti della società nazionale di rete
 2 A tal fine, il Consiglio federale verifica in particolare se gli statuti o la loro modi-
 
 fica garantiscono:
+
+10
+
 a.
 
 la sicurezza dell’approvvigionamento della Svizzera o delle singole regioni
@@ -674,19 +684,17 @@ c.
 
 la gestione non discriminatoria della rete.
 
+Approvvigionamento elettrico. L
+
 Art. 20
+
+734.7
 
 Compiti della società nazionale di rete
 
 1 La società di rete provvede costantemente all’esercizio non discriminatorio, affida-
 
-bile e performante della rete di trasporto quale base essenziale per l’approvvigio10
-
-Approvvigionamento elettrico. L
-
-734.7
-
-namento sicuro della Svizzera. Essa determina le capacità di trasporto transfrontaliere assicurando il coordinamento con i gestori di rete dei Paesi limitrofi.
+bile e performante della rete di trasporto quale base essenziale per l’approvvigionamento sicuro della Svizzera. Essa determina le capacità di trasporto transfrontaliere assicurando il coordinamento con i gestori di rete dei Paesi limitrofi.
 2 In particolare, la società di rete:
 
 a.
@@ -722,7 +730,7 @@ prioritariamente quale energia di regolazione elettricità generata da energia r
 4 Per adempiere i propri compiti, nel singolo caso la società di rete può chiedere
 
 l’espropriazione alla ElCom. Le disposizioni procedurali della legge federale del
-20 giugno 193014 sull’espropriazione non sono applicabili.
+20 giugno 193015 sull’espropriazione non sono applicabili.
 
 Capitolo 4: Commissione dell’energia elettrica
 Art. 21
@@ -740,11 +748,7 @@ intrattenere rapporti di prestazione di servizi con tali persone giuridiche.
 federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni per quanto
 riguarda le sue decisioni. È indipendente dalle autorità amministrative. Dispone di
 una propria segreteria.
-3 La ElCom può far capo all’Ufficio federale dell’energia (Ufficio federale) nell’ese-
-
-cuzione della presente legge e impartirgli istruzioni.
-
-14
+15
 
 RS 711
 
@@ -754,6 +758,9 @@ RS 711
 
 Impianti elettrici
 
+3 La ElCom può far capo all’Ufficio federale dell’energia (Ufficio federale) nell’ese-
+
+cuzione della presente legge e impartirgli istruzioni.
 4 La ElCom emana un regolamento sulla propria organizzazione e gestione, il quale
 
 deve essere approvato dal Consiglio federale.
@@ -815,7 +822,7 @@ Approvvigionamento elettrico. L
 
 Capitolo 5: Convenzioni internazionali
 Art. 24
-Fatto salvo l’articolo 7a capoverso 2 della legge del 21 marzo 199715 sull’organizzazione del Governo e dell’Amministrazione, il Consiglio federale può concludere
+Fatto salvo l’articolo 7a capoverso 2 della legge del 21 marzo 199716 sull’organizzazione del Governo e dell’Amministrazione, il Consiglio federale può concludere
 convenzioni internazionali che rientrano nel campo d’applicazione della presente
 legge.
 
@@ -860,7 +867,7 @@ federale può riscuotere una tassa di vigilanza adeguata presso la società di r
 quest’ultima può computarla nel corrispettivo per l’utilizzazione transfrontaliera
 della rete di trasporto.
 
-15
+16
 
 RS 172.010
 
@@ -912,7 +919,7 @@ presente articolo.
 2 In caso di infrazione colposa, la pena è della multa fino a 20 000 franchi.
 3 L’Ufficio federale persegue e giudica le infrazioni secondo la legge federale del
 
-22 marzo 197416 sul diritto penale amministrativo.
+22 marzo 197417 sul diritto penale amministrativo.
 
 Capitolo 8: Disposizioni finali
 Art. 30
@@ -932,7 +939,7 @@ Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
 
-16
+17
 
 14
 
@@ -944,8 +951,8 @@ Art. 32
 
 734.7
 
-Disposizione transitoria concernente le entrate risultanti
-dalle procedure di attribuzione orientate al mercato
+Disposizione transitoria concernente le entrate risultanti dalle
+procedure di attribuzione orientate al mercato
 
 Durante due anni a decorrere dall’entrata in vigore della presente legge, le entrate
 risultanti dalle procedure di attribuzione orientate al mercato secondo l’articolo 17
@@ -976,30 +983,32 @@ trasporto a livello nazionale. In compenso vengono loro attribuite azioni della 
 le imprese d’approvvigionamento elettrico non adempiono il loro obbligo
 secondo il capoverso 4, la ElCom emana, su richiesta della società nazionale di rete
 o d’ufficio, le decisioni necessarie. Le disposizioni procedurali della legge federale
-del 20 giugno 193017 sull’espropriazione non sono applicabili.
+del 20 giugno 193018 sull’espropriazione non sono applicabili.
 
 6 Le ristrutturazioni necessarie secondo i capoversi 1 e 4 sono esenti da qualsiasi
 
 imposta diretta e indiretta federale, cantonale e comunale.
-Art. 33a18
+Art. 33a19
 
 Disposizione transitoria della modifica del 12 dicembre 2014
 
 L’imputazione dei costi per l’energia di compensazione effettuata secondo il diritto
 anteriore mantiene la sua validità.
-Art. 34
+Art. 33b20
 
-Referendum ed entrata in vigore
+Disposizione transitoria della modifica del 17 marzo 2017
 
-1 La presente legge sottostà a referendum facoltativo.
-2 Fatto salvo il capoverso 3, il Consiglio federale ne determina l’entrata in vigore.
+1 Le domande volte a ottenere una priorità nella rete di trasporto transfrontaliera per
 
-17
-18
+forniture di cui all’articolo 13 capoverso 3 presentate secondo il previgente artico18
+19
+20
 
 RS 711
 Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309;
 FF 2014 3395 3405).
+Introdotto dal n. I della LF del 17 mar. 2017, in vigore dal 1° ott. 2017 (RU 2017 7427
+4999; FF 2016 7449).
 
 15
 
@@ -1007,22 +1016,39 @@ FF 2014 3395 3405).
 
 Impianti elettrici
 
+lo 17 capoverso 221 e pendenti al momento dell’entrata in vigore della modifica del
+17 marzo 2017 sono valutate secondo il diritto anteriore.
+2 I ricorsi contro le decisioni relative alle domande di cui al capoverso 1 sono pari-
+
+menti valutati secondo il diritto anteriore.
+3 Le priorità nella rete di trasporto transfrontaliera per forniture di cui all’articolo 13
+
+capoverso 3 che sono state concesse o saranno ancora concesse secondo il previgente articolo 17 capoverso 2 sono valide per dodici mesi al massimo dall’entrata in
+vigore della modifica del 17 marzo 2017.
+Art. 34
+
+Referendum ed entrata in vigore
+
+1 La presente legge sottostà a referendum facoltativo.
+2 Fatto salvo il capoverso 3, il Consiglio federale ne determina l’entrata in vigore.
 3 Gli articoli 7 e 13 capoverso 3 lettera b saranno messi in vigore cinque anni dopo
 
 l’entrata in vigore della presente legge mediante un decreto federale sottostante a
 referendum facoltativo. Nello stesso decreto verranno abrogati gli articoli 6, 13
 capoverso 3 lettera a e 29 capoverso 1 lettera a.
-Data dell’entrata in vigore:19 1° gennaio 2008
+Data dell’entrata in vigore:22 1° gennaio 2008
 Art. 21 e 22: 15 luglio 2007
 N. 2 dell’all. (art. 8 cpv. 1, frase introduttiva e 3): 1° aprile 2008
 N. 2 dell’all. (art. 7a cpv. 2 e 3): 1° maggio 2008
 Art. 13 cpv. 1 e 2; n. 2 dell’all. (rimanenti disposizioni): 1° gennaio 2009
 Art. 7 e 13 cpv. 3 lett. b: ulteriormente
 
-19
+21
+22
 
 16
 
+RU 2007 3425
 DCF del 27 giu 2007, O del 28 nov. 2007 (RU 2007 6827, 2008 45) e del 14 mar. 2008
 (RU 2008 775).
 
@@ -1034,9 +1060,9 @@ Allegato
 
 Modifica del diritto vigente
 Le leggi qui appresso sono modificate come segue:
-…20
+…23
 
-20
+23
 
 Le mod. possono essere consultate alla RU 2007 3425.
 

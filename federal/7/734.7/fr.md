@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Loi du 23 mars 2007 sur l'approvisionnement en électricité (LApEl)"
 short: "LApEl"
 lang: "fr"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20150601-fr-pdf-a.pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20171001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20171001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’approvisionnement en électricité
 734.7
 
 (LApEl)
-du 23 mars 2007 (Etat le 1er juin 2015)
+du 23 mars 2007 (Etat le 1er octobre 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 89, 91, al. 1, 96 et 97, al. 1, de la Constitution1,
@@ -616,8 +616,8 @@ approprié et désigner les valeurs patrimoniales nécessaires à l’exploitati
 
 Art. 17
 
-Accès au réseau en cas de congestion au niveau du réseau
-de transport transfrontalier
+Accès au réseau en cas de congestion au niveau du réseau de
+transport transfrontalier
 
 1 Si la demande de transport transfrontalier dépasse les disponibilités du réseau, la
 
@@ -626,8 +626,8 @@ des procédures axées sur les règles du marché, telles que la mise aux enchè
 L’ElCom peut régler la procédure.
 2 Lors de l’attribution de capacités au niveau du réseau de transport transfrontalier,
 
-les livraisons reposant sur des contrats d’achat et de fourniture internationaux conclus avant le 31 octobre 2002 ainsi que les livraisons au sens de l’art. 13, al. 3, ont la
-priorité.
+les livraisons reposant sur des contrats d’achat et de fourniture internationaux conclus avant le 31 octobre 2002 ont la priorité. Les livraisons provenant de centrales
+hydroélectriques transfrontalières ont également la priorité, pour autant que le transport transfrontalier soit nécessaire pour assurer les parts de souveraineté respectives.12
 3 L’utilisation d’une capacité attribuée ne peut être restreinte que si la sécurité du
 
 réseau de transport est compromise et que la société nationale du réseau de transport
@@ -636,6 +636,18 @@ supportable pour équilibrer la charge du réseau.
 4 Une capacité attribuée qui n’est pas utilisée doit être réattribuée selon une procé-
 
 dure axée sur les règles du marché.
+
+12
+
+Nouvelle teneur selon le ch. I de la LF du 17 mars 2017, en vigueur depuis le
+1er oct. 2017 (RO 2017 4999; FF 2016 8081 8103).
+
+9
+
+734.7
+
+Installations électriques
+
 5 Les recettes provenant de procédures d’attribution axées sur les règles du marché
 
 doivent servir à:
@@ -644,12 +656,6 @@ a.
 couvrir les coûts de la fourniture transfrontalière d’électricité ne pouvant pas
 être directement imputés à un consommateur spécifique, notamment les
 coûts de maintien de la disponibilité de la capacité attribuée;
-
-9
-
-734.7
-
-Installations électriques
 
 b.
 
@@ -704,20 +710,20 @@ régions.
 9 La représentation des différentes régions de production et de consommation doit
 
 être assurée au sein des organes.
+
+10
+
+Approvisionnement en électricité. L
+
 Art. 19
+
+734.7
 
 Statuts de la société nationale du réseau de transport
 
 1 Les statuts de la société nationale du réseau de transport et leurs modifications sont
 
 soumis à l’approbation du Conseil fédéral.
-
-10
-
-Approvisionnement en électricité. L
-
-734.7
-
 2 Le Conseil fédéral vérifie notamment que les statuts et leurs modifications garan-
 
 tissent:
@@ -775,9 +781,9 @@ hydraulique, pour couvrir le besoin d’énergie de réglage.
 4 Lorsque l’accomplissement de ses tâches l’exige, la société nationale peut proposer
 
 à l’ElCom d’exproprier un propriétaire. Les règles de procédure de la loi fédérale du
-20 juin 1930 sur l’expropriation12 ne sont pas applicables.
+20 juin 1930 sur l’expropriation13 ne sont pas applicables.
 
-12
+13
 
 RS 711
 
@@ -880,7 +886,7 @@ Chapitre 5
 Conventions internationales
 
 Art. 24
-Sous réserve de l’art. 7a, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration13, le Conseil fédéral peut conclure des conventions
+Sous réserve de l’art. 7a, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration14, le Conseil fédéral peut conclure des conventions
 internationales entrant dans le champ d’application de la présente loi.
 
 Chapitre 6
@@ -915,9 +921,8 @@ Protection des données
 
 données personnelles, y compris les données sensibles concernant des poursuites ou
 des sanctions pénales (art. 29).
-2 Ils peuvent conserver ces données sous forme électronique.
 
-13
+14
 
 RS 172.010
 
@@ -926,6 +931,8 @@ RS 172.010
 734.7
 
 Installations électriques
+
+2 Ils peuvent conserver ces données sous forme électronique.
 
 Art. 28
 
@@ -984,7 +991,15 @@ l’auteur de l’infraction agit par négligence, l’amende peut atteindre
 
 3 L’office poursuit et juge les infractions conformément à la loi fédérale du 22 mars
 
-1974 sur le droit pénal administratif14.
+1974 sur le droit pénal administratif15.
+
+15
+
+14
+
+RS 313.0
+
+Approvisionnement en électricité. L
 
 Chapitre 8
 
@@ -994,19 +1009,10 @@ Art. 30
 
 Exécution
 
-1 Les cantons exécutent les art. 5, al. 1 à 4, et 14, al. 4, 1re phrase.
-2 Le Conseil fédéral édicte les dispositions d’exécution.
-
-14
-
-14
-
-RS 313.0
-
-Approvisionnement en électricité. L
-
 734.7
 
+1 Les cantons exécutent les art. 5, al. 1 à 4, et 14, al. 4, 1re phrase.
+2 Le Conseil fédéral édicte les dispositions d’exécution.
 3 Le Conseil fédéral peut charger l’office d’édicter des prescriptions techniques ou
 
 administratives.
@@ -1052,28 +1058,41 @@ nationale.
 
 les entreprises d’approvisionnement en électricité ne s’acquittent pas de
 l’obligation qui leur est faite à l’al. 4, l’ElCom rend les décisions nécessaires
-d’office ou sur proposition de la société nationale. Les règles de procédure de la loi
-fédérale du 20 juin 1930 sur l’expropriation15 ne sont pas applicables.
-
-6 Les restructurations requises en vertu des al. 1 et 4 ne sont assujetties à aucun
-
-impôt fédéral, cantonal ou communal direct ou indirect.
-
-15
-
-RS 711
 
 15
 
 734.7
-Art. 33a16
 
 Installations électriques
+
+d’office ou sur proposition de la société nationale. Les règles de procédure de la loi
+fédérale du 20 juin 1930 sur l’expropriation16 ne sont pas applicables.
+6 Les restructurations requises en vertu des al. 1 et 4 ne sont assujetties à aucun
+
+impôt fédéral, cantonal ou communal direct ou indirect.
+Art. 33a17
 
 Disposition transitoire de la modification du 12 décembre 2014
 
 L’imputation des coûts pour l’énergie d’ajustement, appliquée sur la base du droit en
 vigueur, reste valable.
+Art. 33b18
+
+Disposition transitoire relative à la modification du 17 mars 2017
+
+1 Les demandes de priorité dans le réseau de transport transfrontalier pour des livrai-
+
+sons au sens de l’art. 13, al. 3, effectuées conformément à l’ancien art. 17, al. 219, et
+qui sont pendantes lors de l’entrée en vigueur de la modification du 17 mars 2017,
+sont traitées selon l’ancien droit.
+2 Les recours contre les décisions relatives aux demandes visées à l’al. 1 sont égale-
+
+ment traitées selon l’ancien droit.
+3 Les priorités au niveau du réseau de transport transfrontalier pour des livraisons au
+
+sens de l’art. 13, al. 3, qui ont été accordées ou qui seront encore accordées sur la
+base de l’ancien art. 17, al. 2, sont valables douze mois au plus après l’entrée en
+vigueur de la modification du 17 mars 2017.
 Art. 34
 
 Référendum et entrée en vigueur
@@ -1084,7 +1103,7 @@ Référendum et entrée en vigueur
 abroge les art. 6, 13, al. 3, let. a, et 29, al. 1, let. a, cinq ans après l’entrée en vigueur
 de la présente loi.
 
-Date de l’entrée en vigueur17: 1er janv. 2008
+Date de l’entrée en vigueur20: 1er janv. 2008
 Art. 21 et 22: 15 juillet 2007
 Ch. 2 de l’annexe (art. 8, al. 1, phrase introductive et 3 de la modification de la loi sur
 l’énergie): 1er avril 2008
@@ -1094,11 +1113,18 @@ Les art. 13 al. 1, 2, et le ch. 2 de l’annexe (dispositions restantes): 1er ja
 
 16
 17
+18
+19
+20
 
 16
 
+RS 711
 Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juin 2015
 (RO 2015 1309; FF 2014 3833 3843).
+Introduit par le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er oct. 2017
+(RO 2017 4999; FF 2016 8081 8103).
+RO 2007 3425
 ACF du 27 juin 2007, O du 28 nov. 2007 (RO 2007 6827, 2008 45) et O du 14 mars 2008
 (RO 2008 775)
 
@@ -1110,9 +1136,9 @@ Annexe
 
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
-…18
+…21
 
-18
+21
 
 Les mod. peuvent être consultées au RO 2007 3425.
 
