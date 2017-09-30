@@ -1,205 +1,239 @@
 ---
 jurisdiction: "BS"
 number: "BaB 172.300"
-title: "Reglement zur Aufsicht über die Christoph Merian Stiftung"
+title: "Reglement für die Christoph Merian Stiftung"
 lang: "de"
-version: "2015-02-08"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20172.300/versions/3293/show_as_json"
+version: "2017-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20172.300/versions/4241/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5053"
 format: "lexwork"
 ---
 
 BaB 172.300
 
-Reglement zur Aufsicht über die Christoph Merian Stiftung
+Reglement für die Christoph Merian Stiftung
 
-Vom 24. Mai 2005 (Stand 8. Februar 2015)
+Vom 27. Juni 2017 (Stand 1. Oktober 2017)
 
-Der Bürgerrat der Stadt Basel
+Der Bürgerrat der Stadt Basel,
 
-erlässt in Ausführung von § 14 Abs. 2 Ziff. 9 und 11 und § 26 der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22. Oktober 1985[^1] in Wahrnehmung seiner Aufsichtspflicht über die Christoph Merian Stiftung folgendes Reglement:
+gestützt auf § 14 Abs. 2 Ziff. 9 und 11 und § 26 der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22. Oktober 1985[^1],
 
-# I. Geltungsbereich und Bestand
+beschliesst:
 
-###### § 1
+# A. Allgemeines
 
-<sup>1</sup> Dieses Reglement gilt für die Organe der Christoph Merian Stiftung.
+###### § 1 Geltungs- und Regelungsbereich
 
-<sup>2</sup> Die Christoph Merian Stiftung ist eine selbständige öffentlichrechtliche Stiftung; Grundlagen bilden das Testament des Christoph Merian und die Rechtsordnung der Bürgergemeinde der Stadt Basel.
+<sup>1</sup> Dieses Reglement gilt für die selbständige öffentlich-rechtliche Christoph Merian Stiftung.
 
-<sup>3</sup> Die Christoph Merian Stiftung steht unter der Aufsicht der Bürgergemeinde.
+<sup>2</sup> Dieses Reglement beinhaltet
 
-# II. Aufgaben
+- a) stiftungsaufsichtsrechtliche Bestimmungen;
+- b) Organisations- und Zuständigkeitsbestimmungen;
+- c) Regelungen für die Mittelverwendung des Ertragsanteils.
 
-###### § 2
+###### § 2 Aufgaben der Christoph Merian Stiftung
 
-<sup>1</sup> Die Aufgaben der Christoph Merian Stiftung ergeben sich aus den testamentarischen Vorgaben, subsidiär aus den Verträgen zwischen der Bürgergemeinde der Stadt Basel und der Einwohnergemeinde Basel sowie den Produktegruppen und Produkten gemäss §§ 2b und 2k der Gemeindeordnung.
+<sup>1</sup> Die Aufgaben der Christoph Merian Stiftung ergeben sich
 
-# III. Organisation und Zuständigkeiten
+- a) aus dem Stiftungszweck (Testament von Christoph Merian vom 26. März 1857);
+- b) subsidiär aus dem Ausscheidungsvertrag.
 
-###### § 3 Bürgerrat
+<sup>2</sup> Für den Ertragsanteil der Bürgergemeinde gelten für die Stiftung die vom Bürgergemeinderat genehmigten Produktegruppen mit Globalkrediten als Leistungsaufträge gemäss Gemeindeordnung der Bürgergemeinde.
 
-<sup>1</sup> Der Bürgerrat
+# B. Stiftungsaufsichtsrechtliche Bestimmungen
 
-- 1. genehmigt das von der Kommission der Christoph Merian Stiftung (Stiftungskommission) erlassene Reglement;
-- 2. genehmigt das von der Stiftungskommission erlassene Reglement über die Anlage des Vermögens;
-- 3. nimmt die von der Stiftungskommission genehmigten Bestimmungen über die Organisation und die Zuständigkeiten der Direktion zur Kenntnis und prüft, ob die Vorgaben des übergeordneten Rechts eingehalten werden;
-- 4. genehmigt Investitionen und Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken im Verwaltungsvermögen von CHF 1'500'000 bis CHF 3'000'000;
-- 5. beschliesst Investitionen und Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken im Verwaltungsvermögen ab CHF 3'000'000.
-- 6. \* …
+###### § 3 Aufsicht und Aufsichtsorgan
 
-###### § 4 Schnittstelle zur Bürgergemeinde
+<sup>1</sup> Die Stiftung steht unter der Aufsicht der Bürgergemeinde.
 
-<sup>1</sup> Die Christoph Merian Stiftung wird als Departement geführt.
+<sup>2</sup> Aufsichtsorgan ist der Bürgerrat.
 
-<sup>2</sup> Die Präsidentin oder der Präsident der Stiftungskommission ist Vorsteherin oder Vorsteher des Departements und vertritt im Bürgerrat die Geschäfte der Christoph Merian Stiftung.
+###### § 4 Aufgaben des Aufsichtsorgans
 
-###### § 5 Stiftungskommission
+<sup>1</sup> Das Aufsichtsorgan überprüft, dass
 
-<sup>1</sup> Die Stiftungskommission steht der Direktion der Christoph Merian Stiftung vor.
+- a) die Erträge des Stiftungsvermögen dem Stiftungszweck gemäss verwendet werden;
+- b) die Verwaltung des Stiftungsvermögens gemäss den Vorgaben von § 8 dieses Reglements erfolgt;
+- c) der Stiftungszweck adäquat umgesetzt wird;
+- d) sich die Stiftungsorgane an geltendes Recht, das Testament und an allfällige Reglemente halten;
+- e) die Stiftungsorganisation genügend ist und funktioniert.
 
-<sup>2</sup> Die Stiftungskommission
+<sup>2</sup> Das Aufsichtsorgan prüft die von der Stiftungskommission erlassenen Reglemente oder Reglementsänderungen auf ihre Übereinstimmung mit geltendem Recht und Testament.
 
-- 1. nimmt die in der Bürgergemeindeordnung erwähnten Zuständigkeiten wahr;
-- 2. bereitet die Geschäfte zuhanden des Bürgerrats und des Bürgergemeinderats vor;
-- 3. erlässt das Reglement der Christoph Merian Stiftung, unter Vorbehalt der Genehmigung durch den Bürgerrat;
-- 4. erlässt das Reglement über die Anlage des Vermögens, unter Vorbehalt der Genehmigung durch den Bürgerrat;
-- 5. genehmigt die Bestimmungen der Direktion über die Organisation und die Zuständigkeiten;
-- 6. beschliesst Investitionen und Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken im Verwaltungsvermögen ab CHF 100'000 bis zu CHF 1'500'000 abschliessend und bis zu CHF 3'000'000 unter Vorbehalt der Genehmigung durch den Bürgerrat.
+<sup>3</sup> Es genehmigt das von der Stiftungskommission erlassene Organisationsreglement und Vermögensanlagereglement.
 
-###### § 6 Direktion
+###### § 5 Pflichten des Aufsichtsorgans
 
-<sup>1</sup> Die Christoph Merian Stiftung wird von einer Direktorin oder von einem Direktor geführt.
+<sup>1</sup> Die Pflichten des Aufsichtsorgans beinhalten:
 
-<sup>2</sup> Die Direktorin oder der Direktor
+- a) die jährliche Kontrolle der Rechenschaftsablage (Jahresbericht, von der Stiftungskommission genehmigte Jahresrechnung und Anhang sowie Revisionsstellenbericht);
+- b) die Genehmigung der Mittelentnahmen aus dem Landerwerbs- und Baufonds.
 
-- 1. vollzieht die Beschlüsse der Organe der Bürgergemeinde und der Stiftungskommission;
-- 2. stellt sicher, dass die ihnen zustehenden Aufgaben im Rahmen der Vorgaben erfüllt werden;
-- 3. setzt die erforderlichen Führungsinstrumente ein und erfasst alle zur betrieblichen Steuerung notwendigen Daten;
-- 4. bereitet die Daten auf und stellt die für die politische Steuerung wesentlichen Erkenntnisse zuhanden der übergeordneten Organe zusammen;
-- 5. bestimmt im Rahmen der Vorgaben die Organisation und die Zuständigkeiten unter Vorbehalt der Genehmigung durch die Stiftungskommission;
-- 6. beschliesst Investitionen und Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken im Verwaltungsvermögen bis zu CHF 100'000;
-- 7. nimmt alle Zuständigkeiten wahr, die nicht ausdrücklich einem anderen Organ zustehen.
+###### § 6 Massnahmen des Aufsichtsorgans
 
-# IV. Controlling
+<sup>1</sup> Das Aufsichtsorgan kann insbesondere:
 
-###### § 7 Grundsatz
+- a) Mahnungen, Verwarnungen, Weisungen im Sinne von Auflagen verfügen;
+- b) Entscheide der Stiftungsorgane aufheben oder ändern;
+- c) Mitglieder der Stiftungskommission abberufen;
+- d) eine Revisionsstelle i. S. einer Ersatzvornahme ernennen.
 
-<sup>1</sup> Das Controlling stellt die Erfassung aller wesentlicher Daten über Wirkung, Leistung, Aufwendungen und Erträge sicher und gibt Auskunft über Abweichungen zwischen Zielen und Vorgaben und deren Erreichung und Umsetzung.
+<sup>2</sup> Es kann von der Stiftungskommission oder anderen Organen die Herausgabe sachdienlicher Unterlagen verlangen und Einsicht in alle Geschäftsführungsunterlagen nehmen.
 
-<sup>2</sup> Im Rahmen des Berichtswesens legt die Christoph Merian Stiftung über die Aufgabenerfüllung, über die Aufwendungen und Erträge und die Art der Finanzierung Rechenschaft ab.
+###### § 7 Rechtsmittel gegen Entscheide des Aufsichtsorgans
 
-###### § 8 Vorgaben
+<sup>1</sup> Ein Entscheid des Aufsichtsorgans ergeht in Form einer Verfügung und kann mit den Rechtsmitteln des Verwaltungsrechts angefochten werden.
+
+###### § 8 Verwaltung des Stiftungsvermögens
+
+<sup>1</sup> Soweit das Testament des Christoph Merian keine besonderen Anlagenvorschriften enthält, sind bei der Anlage des Stiftungsvermögen folgende Grundsätze zu beachten:
+
+- a) Substanzerhaltung: Das Vermögen muss erhalten bleiben. Es darf nicht durch spekulative Transaktionen gefährdet werden, es muss aber nicht mündelsicher angelegt werden;
+- b) Sicherheit: Im Vordergrund steht die langfristige Sicherheit der Anlage;
+- c) Risikoverteilung: Verlangt wird eine ausgeglichene Risikoverteilung;
+- d) Liquidität: Es muss jederzeit ausreichend Liquidität vorhanden sein;
+- e) Ertrag: Es soll ein angemessener Ertrag erzielt werden.
+
+<sup>2</sup> Ein Vermögensanlagereglement der Stiftung hat diese Grundsätze zu beachten.
+
+<sup>3</sup> Das Stiftungsvermögen ist nach anerkannten kaufmännischen Grundsätzen zu verwalten.
+
+# C. Organisation und Zuständigkeiten der Stiftung
+
+###### § 9 Organe
+
+<sup>1</sup> Die Stiftung hat folgende Organe:
+
+- a) die Stiftungskommission als oberstes Organ;
+- b) die Direktion zur Leitung der operativen Geschäfte der Stiftung.
+
+###### § 10 Stiftungskommission und -präsidium
+
+<sup>1</sup> Die Stiftungskommission
+
+- a) leitet die Geschäfte der Stiftung;
+- b) verwaltet das Stiftungsvermögen;
+- c) erlässt die Stiftungsreglemente;
+- d) unterbreitet dem Bürgerrat das Organisationsreglement und Vermögensanlagereglement zur Genehmigung;
+- e) steht der Direktion vor;
+- f) wählt die Mitglieder der Geschäftsleitung;
+- g) unterbreitet dem Bürgerrat die Wahl oder Entlassung der Direktorin oder des Direktors zur Genehmigung;
+- h) genehmigt die Bestimmungen der Direktion über die Organisation und die Zuständigkeiten;
+- i) nimmt die in der Gemeindeordnung der Bürgergemeinde genannten Zuständigkeiten wahr;
+- j) bereitet die Geschäfte zuhanden des Bürgerrats und des Bürgergemeinderats vor;
+- k) unterbreitet dem Bürgerrat die Mittelentnahmen aus dem Landerwerbs- und Baufonds zur Genehmigung;
+- l) bringt dem Bürgerrat die von ihr aus den Mitteln der Ertragsverwendung beschlossenen Projekte zur Kenntnis.
+
+<sup>2</sup> Das Präsidium vertritt die Geschäfte der Stiftung im Bürgerrat.
+
+###### § 11 Direktion
+
+<sup>1</sup> Die Direktorin oder der Direktor
+
+- a) vollzieht die Beschlüsse des Aufsichtsorgans;
+- b) vollzieht die Beschlüsse der Stiftungskommission;
+- c) stellt sicher, dass der Stiftungszweck im Rahmen der Vorgaben erfüllt wird;
+- d) bestimmt im Rahmen der Vorgaben der Stiftungskommission die Organisation und die Zuständigkeiten;
+- e) setzt die erforderlichen Führungsinstrumente ein und erfasst alle zur betrieblichen Steuerung notwendigen Daten;
+- f) bereitet die Daten auf und stellt die für die Steuerung wesentlichen Erkenntnisse zuhanden des Aufsichtsorgans zusammen;
+- g) nimmt alle Zuständigkeiten wahr, die nicht ausdrücklich einem anderen Organ zustehen.
+
+###### § 12 Grundsätze der Geschäftsführung
+
+<sup>1</sup> Die Stiftung stellt mit ihrer internen Organisation sicher, dass
+
+- a) die ihr zur Verfügung stehenden Mittel sorgfältig bewirtschaftet und verwendet werden;
+- b) die Vorgaben der übergeordneten Organe und die Anwendung des geltenden Rechts beachtet werden.
+
+###### § 13 Controlling und Berichtswesen
+
+<sup>1</sup> Für ihre Zweckerfüllung stellt die Stiftung die Erfassung aller wesentlichen Daten über Wirkung, Leistung, Aufwendungen und Erträge sicher.
+
+<sup>2</sup> Im Rahmen des Berichtswesens legt die Stiftung über die Aufgabenerfüllung, über die Aufwendungen und Erträge Rechenschaft ab.
+
+###### § 14 Regelungsgegenstände
+
+<sup>1</sup> Die Stiftung regelt namentlich, wie
+
+- a) im Rahmen der genehmigten Mittel Verpflichtungen eingegangen werden;
+- b) Vermögensanlagen vorgenommen werden;
+- c) Fremdmittel beschafft werden;
+- d) Belege visiert und zur Zahlung angewiesen werden;
+- e) Belege kontrolliert werden (Form, Inhalt, rechnerische Richtigkeit);
+- f) Kredite überwacht werden;
+- g) die interne und externe Zeichnungsberechtigung organisiert ist.
+
+###### § 15 Revision
+
+<sup>1</sup> Die Stiftungskommission bestimmt die Revisionsstelle und legt das Revisionsmandat fest.
+
+# D. Regelungen für die Mittelverwendung des Ertragsanteils, dessen Verwendung der Genehmigung der Bürgergemeinde bedarf
+
+###### § 16 Produktegruppen und Globalkredite
+
+<sup>1</sup> Die Stiftung hat die Mittel des Ertragsanteils der Bürgergemeinde nach Massgabe der vom Bürgergemeinderat bzw. dem Bürgerrat genehmigten Produktegruppen bzw. Produkten einzusetzen.
+
+<sup>2</sup> Die Stiftung bringt dem Bürgerrat die aus der Mittelverwendung beschlossenen Projekte zur Kenntnis.
+
+<sup>3</sup> Die Stiftung bereitet die zu genehmigenden Leistungsaufträge für die Produktegruppen mit Globalkrediten bzw. für die Produkte mit Produktekrediten zuhanden der Organe der Bürgergemeinde rechtzeitig vor.
+
+<sup>4</sup> Diese Unterlagen sind versehen mit allen erforderlichen Daten bis spätestens 3 Monate vor Inkrafttreten der neuen Leistungsaufträge dem Bürgerrat zu unterbreiten.
+
+<sup>5</sup> Im Übrigen gelten die Bestimmungen der Gemeindeordnung der Bürgergemeinde.
+
+###### § 17 Controlling für Produktegruppen und Produkte
 
 <sup>1</sup> Das Controlling
 
-- 1. stellt die erforderlichen internen Führungsdaten rechtzeitig zur Verfügung;
-- 2. erfasst die Wirkungs-, Leistungs- und Finanzdaten auf Produkte und Produktegruppenstufe;
-- 3. vergleicht die Ist- mit den Sollwerten;
-- 4. gibt Auskunft über die Stellenprozente und das Lohnvolumen.
+- a) stellt die Erfassung aller wesentlichen Daten über Wirkung, Leistung, Aufwendungen und Erträge auf Produktegruppen- und Produktestufe sicher;
+- b) gibt Auskunft über Abweichungen zwischen Zielen und Vorgaben und deren Erreichung und Umsetzung;
+- c) stellt die erforderlichen internen Führungsdaten rechtzeitig zur Verfügung;
+- d) vergleicht die Ist- mit den Sollwerten.
 
-<sup>2</sup> Die internen Führungsdaten sind auch Grundlage der Produkte und Produktegruppen. Sie werden entsprechend verdichtet.
+###### § 18 Berichterstattung für Produktegruppen und Produkte
 
-###### § 9 Leistungsvereinbarungen und Leistungsaufträge
+<sup>1</sup> Die Stiftung berichtet mit ihrem jährlichen Bericht und den Controllingberichten über den Mitteleinsatz gegenüber den zuständigen Organen der Bürgergemeinde über ihre Produktegruppen und Produkte.
 
-<sup>1</sup> Die Christoph Merian Stiftung bereitet die Leistungsaufträge und die Leistungsvereinbarungen nach §§ 2d und 2k der Gemeindeordnung zuhanden der Stiftungskommission und der Organe der Bürgergemeinde rechtzeitig vor.
+<sup>2</sup> Der jährliche Bericht weist auf Produktegruppenstufe und die Controllingberichte auf Produktestufe aus, wie die Ziele erreicht, die Vorgaben erfüllt und welche Mittel dazu eingesetzt wurden. Abweichungen werden ausgewiesen und begründet.
 
-<sup>2</sup> Diese Unterlagen sind versehen mit allen erforderlichen Daten bis spätestens 6 Monate vor Inkrafttreten der neuen Leistungsvereinbarungen beziehungsweise Leistungsaufträge dem Bürgerrat zu unterbreiten.
+<sup>3</sup> Gegenüber dem Bürgerrat erfolgt die Berichterstattung auf Produktestufe unterjährig. Der Bürgerrat legt die Periodizität fest.
 
-<sup>3</sup> Der Detaillierungsgrad der Daten richtet sich nach den Leistungsvereinbarungen.
+<sup>4</sup> Gegenüber dem Bürgergemeinderat erfolgt die Berichterstattung auf Produktegruppenstufe mit dem jährlichen Bericht.
 
-###### § 10 Jahresbericht
+<sup>5</sup> Der Bürgerrat leitet den jährlichen Bericht an die Aufsichtskommission zur Prüfung und Antragstellung zuhanden des Bürgergemeinderats weiter.
 
-<sup>1</sup> Die Christoph Merian Stiftung bereitet zuhanden der Stiftungskommission und der Organe der Bürgergemeinde den Jahresbericht vor.
+<sup>6</sup> Der Bürgerrat kann weitergehende Daten und Informationen verlangen. Vorbehalten bleiben die Bestimmungen über den Datenschutz.
 
-<sup>2</sup> Der Jahresbericht weist aus, wie die Ziele erreicht, die Vorgaben erfüllt und welche Mittel dazu eingesetzt wurden. Abweichungen werden ausgewiesen und begründet.
+###### § 19 Revision der Produktegruppenrechnungen
 
-<sup>3</sup> Der Detaillierungsgrad der Daten richtet sich nach den Leistungsvereinbarungen. Diese werden für die Leistungsaufträge verdichtet.
+<sup>1</sup> Die Revision prüft, ob die Summe der finanziellen Ergebnisse der Produktegruppen mit dem Ergebnis der Erfolgsrechnung übereinstimmt.
 
-<sup>4</sup> Der Bürgerrat leitet diese Unterlagen an die Aufsichtskommission zur Prüfung und Antragstellung zuhanden des Bürgergemeinderats weiter.
+<sup>2</sup> Sie berichtet gemäss Revisionsmandat der Stiftungskommission und dem Bürgerrat schriftlich über das Ergebnis ihrer Prüfung.
 
-<sup>5</sup> Der Bürgerrat kann weitergehende Daten und Informationen verlangen. Vorbehalten bleiben die Bestimmungen über den Datenschutz.
+<sup>3</sup> Der Bürgerrat leitet den Revisionsbericht zur Jahresrechnung an die Aufsichtskommission zur Kenntnisnahme weiter.
 
-###### § 11 Korrekturmassnahmen
+###### § 20 Korrekturmassnahmen
 
-<sup>1</sup> Stellen die Christoph Merian Stiftung oder Organe der Bürgergemeinde gegenüber den Leistungsvereinbarungen oder Leistungsaufträgen Abweichungen fest, beschliessen sie in ihrem Zuständigkeitsbereich liegende Korrekturmassnahmen oder beantragen diese dem dafür zuständigen Organ.
+<sup>1</sup> Stellen die Stiftung oder Organe der Bürgergemeinde gegenüber den Leistungsaufträgen Abweichungen fest, beschliessen sie in ihrem Zuständigkeitsbereich liegende Korrekturmassnahmen oder beantragen diese dem dafür zuständigen Organ.
 
-###### § 12 Vorkommnisse von grosser Bedeutung
+*Schlussbestimmung*
 
-<sup>1</sup> Wer Vorkommnisse von grosser politischer oder finanzieller Bedeutung, von öffentlichem Interesse oder von grosser Tragweite für bestimmte Personen wahrnimmt, orientiert unverzüglich die vorgesetzte Stelle.
+Dieses Reglement ist zu publizieren; es tritt am 1. Oktober 2017 in Kraft. Auf den gleichen Zeitpunkt wird das Reglement zur Aufsicht über die Christoph Merian Stiftung vom 24. Mai 2005 aufgehoben.
 
-# V. Grundsätze der Geschäftsführung \*
-
-###### § 13 Grundsatz
-
-<sup>1</sup> Die Christoph Merian Stiftung stellt mit ihrer internen Organisation sicher, dass
-
-- 1. die ihr zur Verfügung stehenden Mittel sorgfältig bewirtschaftet und sparsam verwendet werden;
-- 2. die Vorgaben der übergeordneten Organe und die Anwendung des geltenden Rechts beachtet werden;
-- 3. rechtswidriges Verhalten, namentlich strafbare Handlungen vermieden werden können.
-
-###### § 14 \* Regelungsgegenstände
-
-<sup>1</sup> Die Christoph Merian Stiftung regelt namentlich, wie
-
-- 1. im Rahmen der bewilligten Mittel Verpflichtungen eingegangen werden können;
-- 2. finanzielle Transaktionen (Bar, Bank- und Postkonten) vorgenommen werden;
-- 3. Anlagen im Finanzvermögen vorgenommen werden;
-- 4. Fremdmittel beschafft werden können;
-- 5. Belege visiert und zur Zahlung angewiesen werden;
-- 6. Belege kontrolliert werden (Form, Inhalt, rechnerische Richtigkeit);
-- 7. Kredite überwacht werden;
-- 8. gegen innen und gegen aussen Schriftstücke unterschrieben werden;
-- 9. die Vollständigkeit der Einnahmen sichergestellt wird.
-
-###### § 15 Vieraugenprinzip/Doppelunterschrift
-
-<sup>1</sup> Die Christoph Merian Stiftung stellt sicher, dass Rechnungen nur bezahlt werden, wenn sie von mindestens zwei Personen visiert beziehungsweise zur Zahlung angewiesen wurden.
-
-<sup>2</sup> Grundsätzlich werden Schriftstücke gegen aussen und wichtige Dokumente gegen innen, wie etwa Arbeitsbestätigungen und Arbeitszeugnisse, immer mit Doppelunterschrift versehen. Ausnahmen sind ausdrücklich zu regeln.
-
-# VI. Revision
-
-###### § 16 \*
-
-<sup>1</sup> Die Stiftungskommission bestimmt die Revisionsstelle für die Christoph Merian Stiftung und legt das Revisionsmandat fest.
-
-<sup>2</sup> Die Revisionsstelle
-
-- 1. muss befähigt sein, ihre Aufgabe wahrzunehmen. Die Befähigung richtet sich nach Art. 1 der eidgenössischen Verordnung über die fachlichen Anforderungen an besonders befähigte Revisoren[^2];
-- 2. prüft, ob die Buchführung und die Jahresrechnung (Erfolgsrechnung, Bilanz und Anhang) mit den gesetzlichen Vorschriften der Bürgergemeinde über die Rechnungslegung sowie mit den anerkannten kaufmännischen Grundsätzen im Einklang stehen;
-- 3. prüft, ob die Summe der finanziellen Ergebnisse der Produktegruppen mit dem Ergebnis der Erfolgsrechnung übereinstimmt;
-- 4. berichtet gemäss Revisionsmandat der Stiftungskommission bzw. dem Bürgerrat schriftlich über das Ergebnis ihrer Prüfung. Der Bürgerrat leitet die Bestätigungsberichte zur Jahresrechnung umgehend an die Aufsichtskommission zur Kenntnisnahme weiter.
-
-# VII. Publikation/Wirksamkeit
-
-###### § 17
-
-<sup>1</sup> Dieses Reglement ist zu publizieren und wird auf den 1. Januar 2006 wirksam.
-
-<sup>2</sup> Das Reglement der Kommission der Christoph Merian Stiftung vom 23. Mai 2000 wird mit Wirksamkeit dieses Reglements aufgehoben.
-
-KB 24.12.2005
+KB 23.09.2017
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 24.05.2005 | 01.01.2006 | Erlass | Erstfassung | KB 24.12.2005 |
-| 23.01.2007 | 11.03.2007 | Titel V. | geändert | - |
-| 23.01.2007 | 11.03.2007 | § 14 | totalrevidiert | - |
-| 23.01.2007 | 11.03.2007 | § 16 | totalrevidiert | - |
-| 27.01.2015 | 08.02.2015 | § 3 Abs. 1, lit. 6. | aufgehoben | KB 07.02.2015 |
+| 27.06.2017 | 01.10.2017 | Erlass | Erstfassung | KB 23.09.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 24.05.2005 | 01.01.2006 | Erstfassung | KB 24.12.2005 |
-| § 3 Abs. 1, lit. 6. | 27.01.2015 | 08.02.2015 | aufgehoben | KB 07.02.2015 |
-| Titel V. | 23.01.2007 | 11.03.2007 | geändert | - |
-| § 14 | 23.01.2007 | 11.03.2007 | totalrevidiert | - |
-| § 16 | 23.01.2007 | 11.03.2007 | totalrevidiert | - |
+| Erlass | 27.06.2017 | 01.10.2017 | Erstfassung | KB 23.09.2017 |
 
 [^1]: BaB 111.100.
-[^2]: SR 221.302.
