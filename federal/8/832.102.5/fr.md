@@ -4,8 +4,8 @@ sr: "832.102.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/337"
 title: "Ordonnance du 20 juin 2014 sur la fixation et l'adaptation de structures tarifaires dans l'assurance-maladie"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/337/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-337-20170101-fr-pdf-a.pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/337/20171001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-337-20171001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -139,5 +139,6 @@ Structure tarifaire pour les prestations de physiothérapie10
 Introduite par le ch. II al. 1 de l’O du 23 nov. 2016, en vigueur du 1er oct. 2016 au
 31 déc. 2017 (RO 2016 4635).
 La structure tarifaire pour les prestations de physiothérapie n’est pas publiée au RO.
-Elle peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Thèmes >
-Assurance-maladie > Tarifs et prix > Physiothérapie.
+Elle peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Thèmes > Assurances
+> Assurance-maladie > Prestations et Tarifs > Prestations non médicales >
+Physiothérapie.
