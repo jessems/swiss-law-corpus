@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/81178/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/81180/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Einführungsgesetz zur Schweizerischen
 Strafprozessordnung und zur
 Schweizerischen
 Jugendstrafprozessordnung (EG StPO)
-Vom 10. März 2010 (Stand 1. Juli 2016)
+Vom 10. März 2010 (Stand 1. Oktober 2017)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 445 der Schweizerischen Strafprozessordnung (StPO)
@@ -79,9 +79,11 @@ andere Personen, denen in der besonderen Gesetzgebung hinsichtlich bestimmter Am
 c)
 die Staatsanwaltschaft und die Jugendanwaltschaft im Rahmen ihrer
 gesetzlichen Befugnisse;
-d)
+d)*
 die Friedensrichter und Friedensrichterinnen und im Rahmen ihrer
-gesetzlichen Befugnisse die kantonalen und kommunalen Verwaltungsbehörden und anderen Behörden.
+gesetzlichen Befugnisse die kantonalen und kommunalen Verwaltungsbehörden und anderen Behörden;
+e)*
+die Vollzugsorgane der Lebensmittelkontrolle.
 
 1.3. Nationale und internationale Rechtshilfe
 § 4
@@ -173,6 +175,11 @@ und das Interesse an der Information gegenüber den Persönlichkeitsrechten der 
 Bei Informationen, die gestützt auf die Absätze 1 bis und 1ter erfolgen,
 informieren die Strafbehörden die Betroffenen in der Regel gleichzeitig
 mit der Information an die andere Behörde.*
+1quinquies
+Die Strafbehörden informieren die zuständige Kontrollbehörde
+über Urteile betreffend Widerhandlungen gegen das Bundesgesetz über
+Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) vom
+20. Juni 20141) oder die dazugehörigen Ausführungserlasse.*
 2
 Vorbehalten bleiben Mitteilungsrechte und -pflichten gemäss anderen Erlassen.
 § 9bis*
@@ -181,7 +188,7 @@ Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht
 1
 Die Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht
 richtet sich nach Artikel 74 der Schweizerischen Strafprozessordnung
-(Strafprozessordnung, StPO) vom 5. Oktober 2007 1).
+(Strafprozessordnung, StPO) vom 5. Oktober 2007 2).
 § 9ter*
 
 Orientierung der Öffentlichkeit über Verfahren nach kantonalem
@@ -200,21 +207,22 @@ kantonalen Recht anerkannte Feiertage: Neujahr, der 2. Januar, Karfreitag,
 der Ostermontag, Auffahrt, der Pfingstmontag, der 1. Mai, Fronleichnam,
 Mariä Himmelfahrt, Allerheiligen, der 25. und der 26. Dezember.
 § 11
-Datenbearbeitung gemäss ViCLAS-Konkordat2)
+Datenbearbeitung gemäss ViCLAS-Konkordat3)
 1
 Über Anträge der Zentralstelle ViCLAS gemäss Artikel 13 Absatz 1 Buchstabe b des ViCLAS-Konkordats entscheidet diejenige Strafbehörde, welche
 in der Strafsache als letzte Instanz entschieden hat.
 
 1.5. Beweise
 § 12*
-
 1)
 2)
+3)
 
 4
 
 …
 
+SR 817.0.
 SR 312.0.
 BGS 511.515.
 
@@ -364,8 +372,7 @@ Bundesgericht befugt.*
 § 25
 Gebührentarif, Kosten (Art. 424 StPO)
 1
-Die Erhebung der Verfahrenskosten richtet sich nach dem Gebührentarif1), soweit die Schweizerische Strafprozessordnung keine Regelung
-enthält.
+Die Erhebung der Verfahrenskosten richtet sich nach dem Gebührentarif1), soweit die Schweizerische Strafprozessordnung keine Regelung enthält.
 
 1)
 
@@ -447,8 +454,7 @@ Jugendanwalt oder die Jugendanwältin in denjenigen Fällen, welche zu ei nem St
 § 34
 Nachträgliche Entscheide
 1
-Der Jugendanwalt oder die Jugendanwältin ist zuständig für die
-nachträglichen richterlichen Entscheide und die Vollzugsentscheide.
+Der Jugendanwalt oder die Jugendanwältin ist zuständig für die nachträglichen richterlichen Entscheide und die Vollzugsentscheide.
 2
 In folgenden Fällen ist das Jugendgericht zuständig:
 a)
@@ -608,6 +614,9 @@ Beschluss
 12.11.2014
 12.11.2014
 16.12.2015
+17.05.2017
+17.05.2017
+17.05.2017
 
 12
 
@@ -631,6 +640,9 @@ Inkrafttreten
 01.03.2015
 01.03.2015
 01.07.2016
+01.10.2017
+01.10.2017
+01.10.2017
 
 Element
 § 9 Abs. 1bis
@@ -652,6 +664,9 @@ Element
 § 24 Abs. 4
 § 35bis
 § 12
+§ 3 Abs. 1, d)
+§ 3 Abs. 1, e)
+§ 9 Abs. 1quinquies
 
 Änderung
 eingefügt
@@ -673,6 +688,9 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
+geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 2011, 28
@@ -694,14 +712,57 @@ GS 2014, 63
 GS 2014, 63
 GS 2014, 63
 GS 2015, 60
+GS 2017, 26
+GS 2017, 26
+GS 2017, 26
 
 321.3
 * Änderungstabelle - Nach Artikel
 Element
+§ 3 Abs. 1, d)
+§ 3 Abs. 1, e)
 § 6bis
 § 9 Abs. 1bis
 § 9 Abs. 1ter
 § 9 Abs. 1quater
+§ 9 Abs. 1quin-
+
+Beschluss
+17.05.2017
+17.05.2017
+12.11.2014
+09.11.2011
+09.11.2011
+09.11.2011
+17.05.2017
+
+Inkrafttreten
+01.10.2017
+01.10.2017
+01.03.2015
+01.03.2012
+01.03.2012
+01.03.2012
+01.10.2017
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2017, 26
+GS 2017, 26
+GS 2014, 63
+GS 2011, 28
+GS 2011, 28
+GS 2011, 28
+GS 2017, 26
+
 § 9bis
 § 9ter
 § 10bis
@@ -718,11 +779,6 @@ Element
 § 31 Abs. 2
 § 35bis
 
-Beschluss
-12.11.2014
-09.11.2011
-09.11.2011
-09.11.2011
 11.03.2012
 11.03.2012
 12.11.2014
@@ -739,11 +795,6 @@ Beschluss
 25.01.2012
 12.11.2014
 
-Inkrafttreten
-01.03.2015
-01.03.2012
-01.03.2012
-01.03.2012
 01.07.2012
 01.07.2012
 01.03.2015
@@ -760,11 +811,6 @@ Inkrafttreten
 01.01.2013
 01.03.2015
 
-Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -781,11 +827,6 @@ geändert
 geändert
 eingefügt
 
-GS Fundstelle
-GS 2014, 63
-GS 2011, 28
-GS 2011, 28
-GS 2011, 28
 GS 2012, 16
 GS 2012, 16
 GS 2014, 63
@@ -801,5 +842,7 @@ GS 2014, 63
 GS 2013, 49
 GS 2012, 8
 GS 2014, 63
+
+quies
 
 13
