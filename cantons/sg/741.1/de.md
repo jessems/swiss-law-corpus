@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "741.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/741.1/versions/1770/show_as_json"
+version: "2017-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/741.1/versions/2279/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14389"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz
 
 (EnG)
 
-vom 26.05.2000 (Stand 01.01.2015)
+vom 26.05.2000 (Stand 01.10.2017)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -45,7 +45,7 @@ als Gesetz:[^2]
 
 ###### Art. 2 Planung
 
-<sup>1</sup> Die Planung der Energieversorgung richtet sich nach dem Baugesetz.
+<sup>1</sup> Die Planung der Energieversorgung richtet sich nach dem Planungs- und Baugesetz vom 5. Juli 2016[^3].\*
 
 ###### Art. 2a\* Energiekonzept a) Kanton
 
@@ -220,7 +220,7 @@ als Gesetz:[^2]
 
 ###### Art. 16a\* b) Finanzhilfen für energetische Gebäudesanierung
 
-<sup>1</sup> Beiträge im Rahmen der Finanzhilfen des Bundes für die energetische Gebäudesanierung nach Art. 10 Abs. 1<sup>bis</sup> Bst. a des Bundesgesetzes über die Reduktion der CO2-Emissionen vom 8. Oktober 1999[^3] werden nach Massgabe der zwischen Bund und Kanton festgelegten Programmvereinbarung ausgerichtet.
+<sup>1</sup> Beiträge im Rahmen der Finanzhilfen des Bundes für die energetische Gebäudesanierung nach Art. 10 Abs. 1<sup>bis</sup> Bst. a des Bundesgesetzes über die Reduktion der CO2-Emissionen vom 8. Oktober 1999[^4] werden nach Massgabe der zwischen Bund und Kanton festgelegten Programmvereinbarung ausgerichtet.
 
 ###### Art. 17\* b) zuständige Stelle des Kantons
 
@@ -246,15 +246,15 @@ als Gesetz:[^2]
 
 ###### Art. 21 Anschluss an Energieanlagen
 
-<sup>1</sup> Die politische Gemeinde kann in Überbauungs- und Gestaltungsplänen für umgrenzte Gebiete den Anschluss von Bauten und Anlagen an Energieanlagen vorschreiben, wenn diese einer rationellen und umweltschonenden Energieproduktion gerecht werden.
+<sup>1</sup> Die politische Gemeinde kann in Sondernutzungsplänen für umgrenzte Gebiete den Anschluss von Bauten und Anlagen an Energieanlagen vorschreiben, wenn diese einer rationellen und umweltschonenden Energieproduktion gerecht werden.\*
 
 <sup>2</sup> Sie kann für bestehende Bauten und Anlagen den Anschluss vorschreiben, wenn erhebliche Umbauten, insbesondere von Heizungsanlagen, vorgenommen werden.
 
-<sup>3</sup> Sie ordnet Voraussetzungen und Kostenverteilung des Anschlusses durch Reglement oder im Überbauungs- oder Gestaltungsplan, soweit die Beteiligten sich nicht durch privatrechtliche Vereinbarung einigen. Diese bedarf der Genehmigung des Rates.
+<sup>3</sup> Sie ordnet Voraussetzungen und Kostenverteilung des Anschlusses durch Reglement oder im Sondernutzungsplan, soweit die Beteiligten sich nicht durch privatrechtliche Vereinbarung einigen. Diese bedarf der Genehmigung des Rates.\*
 
 ###### Art. 22 Gemeinsame Energieanlagen
 
-<sup>1</sup> Die politische Gemeinde kann bei der Neuüberbauung umgrenzter Gebiete im Überbauungs- oder Gestaltungsplan die Errichtung gemeinsamer Energieanlagen vorschreiben, wenn diese einer rationellen und umweltschonenden Energieproduktion gerecht werden.
+<sup>1</sup> Die politische Gemeinde kann bei der Neuüberbauung umgrenzter Gebiete im Sondernutzungsplan die Errichtung gemeinsamer Energieanlagen vorschreiben, wenn diese einer rationellen und umweltschonenden Energieproduktion gerecht werden.\*
 
 ###### Art. 22a\* Energetische Verwertung biogener Abfälle
 
@@ -335,7 +335,7 @@ als Gesetz:[^2]
 
 ###### Art. 31 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Energiegesetz vom 9. November 1989[^4] wird aufgehoben.
+<sup>1</sup> Das Energiegesetz vom 9. November 1989[^5] wird aufgehoben.
 
 ###### Art. 32 Vollzugsbeginn
 
@@ -350,6 +350,7 @@ nGS 36–56
 | Erlass | Grunderlass | 36–56 | 26.05.2000 | 01.07.2001 |
 | Art. 1 | geändert | 44–117 | 28.07.2009 | *keine Angabe* |
 | Art. 1a | eingefügt | 44–117 | 28.07.2009 | *keine Angabe* |
+| Art. 2, Abs. 1 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
 | Art. 2a | eingefügt | 44–117 | 28.07.2009 | *keine Angabe* |
 | Art. 2b | eingefügt | 44–117 | 28.07.2009 | *keine Angabe* |
 | Art. 2c | eingefügt | 44–117 | 28.07.2009 | *keine Angabe* |
@@ -373,6 +374,9 @@ nGS 36–56
 | Art. 17 | geändert | 47–144 | 24.04.2012 | 01.11.2012 |
 | Art. 19 | geändert | 43–34 | 20.11.2007 | *keine Angabe* |
 | Art. 20 | geändert | 43–34 | 20.11.2007 | *keine Angabe* |
+| Art. 21, Abs. 1 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 21, Abs. 3 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 22, Abs. 1 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
 | Art. 22a | eingefügt | 44–117 | 28.07.2009 | *keine Angabe* |
 | Art. 23 | aufgehoben | 39–122 | 29.06.2004 | *keine Angabe* |
 | Art. 23a | eingefügt | 44–117 | 28.07.2009 | *keine Angabe* |
@@ -426,8 +430,13 @@ nGS 36–56
 | 18.05.2014 | 01.01.2015 | Art. 16, Abs. 2, 4. | geändert | 2014-073 |
 | 18.05.2014 | 01.01.2015 | Art. 16, Abs. 2<sup>bis</sup> | eingefügt | 2014-073 |
 | 18.05.2014 | 01.01.2015 | Art. 16, Abs. 2<sup>ter</sup> | eingefügt | 2014-073 |
+| 05.07.2016 | 01.10.2017 | Art. 2, Abs. 1 | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 21, Abs. 1 | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 21, Abs. 3 | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 22, Abs. 1 | geändert | 2017-049 |
 
 [^1]: ABl 1999, 2537 ff.
 [^2]: Abgekürzt EnG. nGS 36–56. Vom Grossen Rat erlassen am 11. April 2000; nach unbenützter Referendumsfrist rechtsgültig geworden am 26. Mai 2000; Art. 14 bis 17 in Vollzug ab 1. Januar 2001, übrige Bestimmungen in Vollzug ab 1. Juli 2001.
-[^3]: SR 641.71.
-[^4]: nGS 25–60 (sGS 741.1).
+[^3]: sGS 731.1.
+[^4]: SR 641.71.
+[^5]: nGS 25–60 (sGS 741.1).
