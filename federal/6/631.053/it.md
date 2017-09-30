@@ -4,8 +4,8 @@ sr: "631.053"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/257"
 title: "Ordinanza del 4 aprile 2007 sull’impiego di telecamere, videoregistratori e altri apparecchi di sorveglianza da parte dell’Ufficio federale della dogana e della sicurezza dei confini"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-257-20070501-it-pdf-a.pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20171001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-257-20171001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,12 @@ Ordinanza
 sull’impiego di telecamere, videoregistratori e altri
 apparecchi di sorveglianza da parte dell’Amministrazione
 federale delle dogane
-del 4 aprile 2007 (Stato 1° maggio 2007)
+del 4 aprile 2007 (Stato 1° ottobre 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 108 capoverso 2 della legge del 18 marzo 20051 sulle dogane (LD),
 ordina:
+
 Art. 1
 
 Oggetto
@@ -58,13 +59,6 @@ Tipo d’impiego
 2 Gli apparecchi possono altresì essere installati a bordo di veicoli stradali, natanti,
 
 aeromobili o ricognitori telecomandati.
-Art. 4
-
-Campo d’applicazione
-
-1 Gli apparecchi ai sensi dell’articolo 2 capoverso 1 lettere a–c possono essere
-
-impiegati:
 
 RU 2007 1711
 1
@@ -73,9 +67,15 @@ RS 631.0
 1
 
 631.053
+Art. 4
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
+Campo d’applicazione
+
+1 Gli apparecchi ai sensi dell’articolo 2 capoverso 1 lettere a–c possono essere
+
+impiegati:
 a.
 
 per poter accertare tempestivamente i passaggi illegali del confine da parte
@@ -138,20 +138,25 @@ Conservazione delle registrazioni
 
 1 Le registrazioni possono essere conservate per un mese. Allo scadere di questo
 
-termine occorre cancellarle.
+termine occorre distruggerle.2
+
+2
+
+2
+
+Nuovo testo giusta l’art. 16 dell’O del 23 ago. 2017 sul trattamento dei dati nell’AFD, in
+vigore dal 1° ott. 2017 (RU 2017 4891).
+
+Impiego di telecamere, videoregistratori e altri apparecchi di sorveglianza
+da parte dell’Amministrazione federale delle dogane. O
+
+631.053
+
 2 Qualora occorra chiarire se avviare un procedimento penale amministrativo per
 
 infrazione doganale o se le registrazioni debbano essere messe a disposizione, le
 registrazioni possono essere conservate oltre il termine di cui al capoverso 1.
-
-2
-
-Impiego di telecamere, videoregistratori e altri apparecchi di sorveglianza
-da parte dell’Amministrazione federale delle dogane
-
 Art. 8
-
-631.053
 
 Messa a disposizione delle registrazioni
 
@@ -183,7 +188,7 @@ sorveglianza di locali in cui si trovano valori: alle competenti autorità feder
 e.
 
 sorveglianza di locali in cui si trovano persone scortate al posto o fermate:
-alle autorità giudiziarie e amministrative federali o cantonali per la valutazione delle pretese giusta la legge del 14 marzo 19582 sulla responsabilità e
+alle autorità giudiziarie e amministrative federali o cantonali per la valutazione delle pretese giusta la legge del 14 marzo 19583 sulla responsabilità e
 onde prevenire procedure sanzionatorie contro il personale dell’Amministrazione federale delle dogane.
 
 2 L’Amministrazione federale delle dogane può comunicare o mettere a disposizione
@@ -213,24 +218,35 @@ i comandi delle regioni guardie di confine.
 2 La Direzione generale delle dogane decide in merito alla messa a disposizione alle
 
 autorità estere (art. 113 LD).
-
-2
+3
 
 RS 170.32
 
 3
 
 631.053
-Art. 10
+Art. 9a4
 
-Ordinamento generale
+Ordinamento generale delle dogane
+
+Impiego di apparecchi fissi da parte delle autorità di polizia
+
+1 Gli apparecchi fissi ai sensi dell’articolo 2 capoverso 1 lettera a possono essere
+
+impiegati dalle competenti autorità di polizia nel territorio del proprio Cantone.
+2 Il trattamento dei dati è retto dalla rispettiva legislazione cantonale sulla protezione
+
+dei dati. La conservazione e la distruzione dei dati sono rette dall’articolo 7.
+Art. 10
 
 Diritti delle persone interessate
 
-1 I diritti delle persone interessate dalle registrazioni, segnatamente il diritto d’ac-
+1I
 
-cesso e di cancellazione, sono retti dalla legge federale del 19 giugno 19923 sulla
-protezione dei dati e sulle relative disposizioni d’esecuzione.
+diritti delle persone interessate dalle registrazioni, segnatamente il diritto
+d’accesso e di distruzione, sono retti dalla legge federale del 19 giugno 19925 sulla
+protezione dei dati e sulle relative disposizioni d’esecuzione.6
+
 2 Le corrispondenti domande vanno presentate alla Direzione generale delle dogane.
 
 Art. 11
@@ -243,17 +259,23 @@ Art. 12
 
 Diritto vigente: abrogazione
 
-L’ordinanza del 26 ottobre 19944 sulla sorveglianza del confine mediante videoapparecchi è abrogata.
+L’ordinanza del 26 ottobre 19947 sulla sorveglianza del confine mediante videoapparecchi è abrogata.
 Art. 13
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2007.
 
-3
 4
+5
+6
+7
 
 4
 
+Introdotto dall’art. 16 dell’O del 23 ago. 2017 sul trattamento dei dati nell’AFD, in vigore
+dal 1° ott. 2017 (RU 2017 4891).
 RS 235.1
+Nuovo testo giusta l’art. 16 dell’O del 23 ago. 2017 sul trattamento dei dati nell’AFD, in
+vigore dal 1° ott. 2017 (RU 2017 4891).
 [RU 1994 2471, 2005 1101]
