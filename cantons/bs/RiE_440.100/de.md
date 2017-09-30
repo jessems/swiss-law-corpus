@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 440.100"
 title: "Reglement für die Gemeindebibliothek Riehen"
 lang: "de"
-version: "1999-03-04"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20440.100/versions/3065/show_as_json"
+version: "2017-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20440.100/versions/4246/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4919"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 440.100
 
 Reglement für die Gemeindebibliothek Riehen
 
-Vom 16. Februar 1999 (Stand 4. März 1999)
+Vom 16. Februar 1999 (Stand 1. Oktober 2017)
 
 Der Gemeinderat Riehen,
 
@@ -23,7 +23,7 @@ erlässt nachstehendes Reglement:
 
 ###### § 1 Zweck und Auftrag
 
-<sup>1</sup> Die Gemeindebibliothek Riehen ermöglicht der lokalen Bevölkerung den Zugang zu Büchern und weiteren Medien zur Information, Bildung, Kulturpflege, Freizeitgestaltung und Unterhaltung. Die Gemeindebibliothek gehört zur kulturellen Grundversorgung der Bevölkerung und trägt zur Wahrung des Bildungsstandards bei.
+<sup>1</sup> Die Gemeindebibliothek Riehen ermöglicht der lokalen Bevölkerung den Zugang zu Büchern und weiteren Medien zur Information, Bildung, Kulturpflege, Freizeitgestaltung und Unterhaltung. Die Gemeindebibliothek gehört zur kulturellen Grundversorgung der Bevölkerung und trägt zur Wahrung des Bildungsstandards und zur Leseförderung bei. \*
 
 <sup>2</sup> Die Gemeindebibliothek ist politisch und konfessionell neutral.
 
@@ -47,17 +47,19 @@ erlässt nachstehendes Reglement:
 
 <sup>5</sup> Nachfolgende Mitglieder der Kommission werden vom Gemeinderat gewählt. Bei Neu- und Ersatzwahlen hat die Kommission ein Vorschlagsrecht. Mindestens ein Kommissionsmitglied muss eine bibliothekarische Fachausbildung besitzen.
 
-###### § 4
+###### § 4 Aufgaben Bibliothekskommission \*
 
 <sup>1</sup> Die Bibliothekskommission hat folgende Aufgaben:
 
-– Sie berät den Gemeinderat in allen Belangen der Gemeindebibliothek und kann ihm Anträge stellen;
+– sie berät den Gemeinderat in allen Belangen der Gemeindebibliothek und kann ihm Anträge stellen;
 
 – sie begleitet und berät die Bibliothek in betrieblicher Hinsicht;
 
 – sie unterbreitet dem Ressort Kultur und Freizeit einen Vorschlag für die Wahl der Bibliotheksleitung;
 
-– sie verabschiedet zuhanden des Gemeinderates den jährlichen Budgetentwurf und genehmigt den Jahresbericht und die Jahresrechnung.
+– sie verabschiedet zuhanden des Gemeinderates den jährlichen Budgetentwurf und genehmigt den Jahresbericht und die Jahresrechnung;
+
+– sie genehmigt die Nutzungs- und Gebührenordnung der Gemeindebibliothek Riehen. \*
 
 ###### § 5 Personal
 
@@ -71,13 +73,15 @@ erlässt nachstehendes Reglement:
 
 <sup>2</sup> Systematik, Präsentation und Katalogisierung richten sich nach der aktuellen «Arbeitstechnik für Schul- und Gemeindebibliotheken» der Schweizerischen Arbeitsgemeinschaft der allgemeinen öffentlichen Bibliotheken SAB.
 
-###### § 7 Benutzung
+###### § 7 Nutzung \*
 
-<sup>1</sup> Alle natürlichen und juristischen Personen sind zur Benutzung der Gemeindebibliothek berechtigt, sofern sie sich an die Benutzungsordnung halten.
+<sup>1</sup> Alle natürlichen und juristischen Personen sind zur Nutzung der Gemeindebibliothek im Rahmen der Nutzungs- und Gebührenordnung berechtigt. \*
 
-<sup>2</sup> Die Benutzungsordnung regelt den Verkehr zwischen Benutzern und Bibliothek.
+<sup>2</sup> Diese regelt die Nutzung und die Gebühren der Gemeindebibliothek. Sie wird von der zuständigen Verwaltungsabteilung erlassen. \*
 
-<sup>3</sup> Die Benutzungsordnung wird von der Bibliothekskommission erlassen.
+<sup>3</sup> Wer schwerwiegend oder wiederholt gegen die Nutzungs- und Gebührenordnung verstösst, kann ganz oder teilweise, befristet oder unbefristet von der Bibliotheksleiterin oder vom Bibliotheksleiter ausgeschlossen werden. \*
+
+<sup>4</sup> Alle aus dem Benutzungsverhältnis entstandenen Verpflichtungen bleiben auch nach dem Ausschluss bestehen. \*
 
 ###### § 8 Finanzen
 
@@ -85,11 +89,13 @@ erlässt nachstehendes Reglement:
 
 – den jährlichen Beiträgen der Gemeinde Riehen;
 
-– den Gebühren;
+– den Gebühren und Jahresbeiträgen;
 
-– allfälligen ausserordentlichen Beiträgen von Institutionen und Privatpersonen.
+– allfälligen ausserordentlichen Beiträgen von Institutionen und Privatpersonen. \*
 
 <sup>2</sup> Aus den Einnahmen sind die laufenden Betriebskosten zu decken.
+
+<sup>3</sup> Die Höhe der Gebühren und Jahresbeiträge berücksichtigt die Zielsetzungen gemäss § 1 Abs. 1. \*
 
 ###### § 9
 
@@ -104,12 +110,32 @@ KB 03.03.1999
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 16.02.1999 | 04.03.1999 | Erlass | Erstfassung | KB 03.03.1999 |
+| 19.09.2017 | 01.10.2017 | § 1 Abs. 1 | geändert | KB 27.09.2017 |
+| 19.09.2017 | 01.10.2017 | § 4 | Titel geändert | KB 27.09.2017 |
+| 19.09.2017 | 01.10.2017 | § 4 Abs. 1 | geändert | KB 27.09.2017 |
+| 19.09.2017 | 01.10.2017 | § 7 | Titel geändert | KB 27.09.2017 |
+| 19.09.2017 | 01.10.2017 | § 7 Abs. 1 | geändert | KB 27.09.2017 |
+| 19.09.2017 | 01.10.2017 | § 7 Abs. 2 | geändert | KB 27.09.2017 |
+| 19.09.2017 | 01.10.2017 | § 7 Abs. 3 | geändert | KB 27.09.2017 |
+| 19.09.2017 | 01.10.2017 | § 7 Abs. 4 | eingefügt | KB 27.09.2017 |
+| 19.09.2017 | 01.10.2017 | § 8 Abs. 1 | geändert | KB 27.09.2017 |
+| 19.09.2017 | 01.10.2017 | § 8 Abs. 3 | eingefügt | KB 27.09.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.02.1999 | 04.03.1999 | Erstfassung | KB 03.03.1999 |
+| § 1 Abs. 1 | 19.09.2017 | 01.10.2017 | geändert | KB 27.09.2017 |
+| § 4 | 19.09.2017 | 01.10.2017 | Titel geändert | KB 27.09.2017 |
+| § 4 Abs. 1 | 19.09.2017 | 01.10.2017 | geändert | KB 27.09.2017 |
+| § 7 | 19.09.2017 | 01.10.2017 | Titel geändert | KB 27.09.2017 |
+| § 7 Abs. 1 | 19.09.2017 | 01.10.2017 | geändert | KB 27.09.2017 |
+| § 7 Abs. 2 | 19.09.2017 | 01.10.2017 | geändert | KB 27.09.2017 |
+| § 7 Abs. 3 | 19.09.2017 | 01.10.2017 | geändert | KB 27.09.2017 |
+| § 7 Abs. 4 | 19.09.2017 | 01.10.2017 | eingefügt | KB 27.09.2017 |
+| § 8 Abs. 1 | 19.09.2017 | 01.10.2017 | geändert | KB 27.09.2017 |
+| § 8 Abs. 3 | 19.09.2017 | 01.10.2017 | eingefügt | KB 27.09.2017 |
 
 [^1]: SG 170.100.
 [^2]: Wirksam seit 4. 3. 1999.
