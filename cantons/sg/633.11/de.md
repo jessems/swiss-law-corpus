@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "633.11"
 title: "Vollzugsverordnung zum Meliorationsgesetz"
 lang: "de"
-version: "2002-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/633.11/versions/65/show_as_json"
+version: "2017-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/633.11/versions/2287/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15123"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zum Meliorationsgesetz
 
-vom 06.09.1977 (Stand 17.09.2002)
+vom 06.09.1977 (Stand 01.10.2017)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -294,7 +294,7 @@ als Verordnung:[^2]
 
 ###### Art. 44<sup>bis</sup>\* Projekt 1. Öffentliche Auflage
 
-<sup>1</sup> Die öffentliche Auflage richtet sich nach den Vorschriften des Strassengesetzes[^33], des Wasserbaugesetzes[^34] oder des Baugesetzes.[^35]
+<sup>1</sup> Die öffentliche Auflage richtet sich nach den Vorschriften des Strassengesetzes[^33], des Wasserbaugesetzes[^34] oder des Planungs- und Baugesetzes[^35].\*
 
 ###### Art. 44<sup>ter</sup>\* 2. Abtretung privater Rechte
 
@@ -400,6 +400,7 @@ nGS 12-71
 | Art. 42 | geändert | 35–61 | 07.11.2000 | *keine Angabe* |
 | Art. 44 | geändert | 35–24 | 26.04.2000 | *keine Angabe* |
 | Art. 44<sup>bis</sup> | eingefügt | 25–56 | 10.07.1990 | *keine Angabe* |
+| Art. 44<sup>bis</sup>, Abs. 1 | geändert | 2017-050 | 27.06.2017 | 01.10.2017 |
 | Art. 44<sup>ter</sup> | eingefügt | 25–56 | 10.07.1990 | *keine Angabe* |
 | Art. 44<sup>quater</sup> | eingefügt | 25–56 | 10.07.1990 | *keine Angabe* |
 | Art. 44<sup>quinquies</sup> | eingefügt | 25–56 | 10.07.1990 | *keine Angabe* |
@@ -471,6 +472,7 @@ nGS 12-71
 | 17.09.2002 | *keine Angabe* | Art. 58 | aufgehoben | 37–92 |
 | 17.09.2002 | *keine Angabe* | Art. 58<sup>bis</sup> | aufgehoben | 37–92 |
 | 17.09.2002 | *keine Angabe* | Art. 58<sup>ter</sup> | aufgehoben | 37–92 |
+| 27.06.2017 | 01.10.2017 | Art. 44<sup>bis</sup>, Abs. 1 | geändert | 2017-050 |
 
 [^1]: sGS 633.1.
 [^2]: nGS 12–71; nGS 25–57. In Vollzug ab 1. Januar 1978.
@@ -505,8 +507,8 @@ nGS 12-71
 [^31]: sGS 633.1.
 [^32]: BG über die Landwirtschaft vom 29. April 1998, SR 910.1; eidgV über die Strukturverbesserungen in der Landwirtschaft vom 7. Dezember 1998, SR 913.1.
 [^33]: Art. 39 ff. StrG, sGS 732.1.
-[^34]: Art. 37WBG, sGS 734.11.
-[^35]: Art. 78 ff. BauG, sGS 731.1.
+[^34]: Art. 37 WBG, sGS 734.1.
+[^35]: sGS 731.1.
 [^36]: Art. 27, 32 ff. und 47 in Verbindung mit Art. 50MelG, sGS 633.1.
 [^37]: Art. 77 ff. StrG, sGS 732.1.
 [^38]: Änderungen bisherigen Rechts werden nicht aufgeführt.
