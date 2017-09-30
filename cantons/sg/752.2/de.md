@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "752.2"
 title: "Vollzugsgesetz zur eidgenössischen Gewässerschutzgesetzgebung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/752.2/versions/1440/show_as_json"
+version: "2017-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/752.2/versions/2280/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14583"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsgesetz zur eidgenössischen Gewässerschutzgesetzgebung
 
 (GSchVG)
 
-vom 11.04.1996 (Stand 19.04.2011)
+vom 11.04.1996 (Stand 01.10.2017)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -394,7 +394,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die zuständige Stelle des Kantons ordnet zusätzliche Massnahmen am Gewässer an, wenn die Anforderungen an die Wasserqualität nicht erfüllt sind.
 
-# (3.) III. Sicherung angemessener Restwassermengen und Verhinderung anderer nachteiliger Einwirkungen auf Gewässer
+# (3.) III. Sicherung angemessener Restwassermengen\*
 
 ###### Art. 39\* Wasserentnahmen[^58]
 
@@ -416,7 +416,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Das zuständige Departement erlässt nach Anhören des Gemeinderates die Schutz- und Nutzungspläne, die Schutzverfügungen sowie die Verfügungen über Leistungspflichten und schliesst Leistungsvereinbarungen ab.
 
-<sup>2</sup> Auf das Verfahren zum Erlass, zur Änderung und zur Aufhebung der Schutz- und Nutzungspläne werden Art. 29, 29<sup>bis</sup> und 32 des Baugesetzes vom 6. Juni 1972[^61] sachgemäss angewendet.
+<sup>2</sup> Auf das Verfahren zum Erlass, zur Änderung und zur Aufhebung der Schutz- und Nutzungspläne werden Art. 40 f. des Planungs- und Baugesetzes vom 5. Juli 2016[^61] sachgemäss angewendet.\*
 
 ###### Art. 39<sup>quater</sup>\* c) Wirkung
 
@@ -428,22 +428,52 @@ als Gesetz:[^3]
 
 <sup>1</sup> Schutz- und Nutzungspläne, Schutzverfügungen, Verfügungen über Leistungspflichten und Leistungsvereinbarungen können mit Rekurs bei der Regierung angefochten werden.
 
-###### Art. 40\* Sanierungsvorbericht
+###### Art. 40\* Sanierungen a) Sanierungsvorbericht und Sanierungsvorschläge\*
 
-<sup>1</sup> Der zur Wasserentnahme Berechtigte erstellt nach den Weisungen der zuständigen Stelle des Kantons einen Vorbericht über die Sanierung seiner Anlage.
+<sup>1</sup> Der zur Wasserentnahme Berechtigte erstellt nach den Weisungen der zuständigen Stelle des Kantons einen Vorbericht über die Sanierung des durch den Betrieb seiner Anlage beeinträchtigten Fliessgewässers.\*
 
-###### Art. 41\* Ausnahmebewilligungen bei Fliessgewässern[^63]
+<sup>2</sup> Im Rahmen des Vorberichts kann der zur Wasserentnahme Berechtigte der zuständigen Stelle des Kantons Vorschläge zur Sanierung des beeinträchtigten Fliessgewässers unterbreiten.\*
+
+###### Art. 40<sup>bis</sup>\* b) Verfahren
+
+<sup>1</sup> Die zuständige Stelle des Kantons erstellt aufgrund des Sanierungsbedarfs, des Vorberichts und der Sanierungsvorschläge des zur Wasserentnahme Berechtigten einen Sanierungsbericht und einen Verfügungsentwurf über die zu treffenden Sanierungsmassnahmen und die Sanierungsfristen.
+
+<sup>2</sup> Der Sanierungspflichtige und in der Folge die beschwerdeberechtigten Gemeinden und Organisationen werden zu den vorgesehenen Sanierungsmassnahmen und -fristen angehört.
+
+## (3<sup>bis</sup>.) IIIbis. Verhinderung und Behebung anderer nachteiliger Einwirkungen auf Gewässer\*
+
+###### Art. 40<sup>ter</sup>\* Gewässerraum[^63]
+
+<sup>1</sup> Die politische Gemeinde kontrolliert die Einhaltung der Vorschriften über die extensive Gestaltung und Bewirtschaftung in den nach Art. 90 des Planungs- und Baugesetzes vom 5. Juli 2016[^64] verbindlich festgelegten Gewässerräumen[^65].
+
+###### Art. 40<sup>quater</sup>\* Schwall und Sunk[^66]
+
+<sup>1</sup> Die zuständige Stelle des Kantons vollzieht die Vorschriften über Schwall und Sunk.
+
+<sup>2</sup> Vorgehen und Verfahren bei der Sanierung von durch Schwall und Sunk beeinträchtigten Fliessgewässern richten sich sachgemäss nach Art. 40 und 40<sup>bis</sup> dieses Gesetzes.
+
+###### Art. 40<sup>quinquies</sup>\* Geschiebehaushalt[^67]
+
+<sup>1</sup> Die zuständige Stelle des Kantons vollzieht die Vorschriften über den Geschiebehaushalt.
+
+<sup>2</sup> Vorgehen und Verfahren bei der Sanierung der durch anlagebedingt veränderten Geschiebehaushalt beeinträchtigten Fliessgewässer richten sich sachgemäss nach Art. 40 und 40<sup>bis</sup> dieses Gesetzes.
+
+###### Art. 40<sup>sexies</sup>\* Koordination der Verfahren
+
+<sup>1</sup> Die Verfahren über die Sanierungen beeinträchtigter Fliessgewässer nach Art. 40 ff. dieses Gesetzes sowie über die Anordnung und Durchsetzung von Massnahmen zugunsten der Fischerei bei bestehenden Anlagen[^68] werden nach Möglichkeit koordiniert[^69].
+
+###### Art. 41\* Ausnahmebewilligungen bei Fliessgewässern[^70]
 
 <sup>1</sup> Die zuständige Stelle des Kantons erteilt Ausnahmebewilligungen für:
 
 - a) Verbauung und Korrektion von Fliessgewässern in überbauten Gebieten;
 - b) Überdecken und Eindolen von Fliessgewässern.
 
-###### Art. 42\* Schüttungen[^64]
+###### Art. 42\* Schüttungen[^71]
 
 <sup>1</sup> Die zuständige Stelle des Kantons bewilligt Schüttungen in Seen.
 
-###### Art. 43\* Stauräume und Stauanlagen[^65]
+###### Art. 43\* Stauräume und Stauanlagen[^72]
 
 <sup>1</sup> Die zuständige Stelle des Kantons:
 
@@ -453,15 +483,15 @@ als Gesetz:[^3]
 
 <sup>2</sup> Die politische Gemeinde erlässt die Anordnungen für das periodische Einsammeln von Treibgut.
 
-###### Art. 44\* Erhaltung von Grundwasservorkommen[^66]
+###### Art. 44\* Erhaltung von Grundwasservorkommen[^73]
 
 <sup>1</sup> Die zuständige Stelle des Kantons vollzieht die Vorschriften über die Erhaltung von Grundwasservorkommen.
 
-###### Art. 45\* Ausbeutung von Kies, Sand und anderem Material[^67]
+###### Art. 45\* Ausbeutung von Kies, Sand und anderem Material[^74]
 
 <sup>1</sup> Die zuständige Stelle des Kantons vollzieht die Vorschriften über die Ausbeutung von Kies, Sand und anderem Material.
 
-<sup>2</sup> Vorbehalten bleibt die Zuständigkeit für den Materialbezug aus den Binnenkanälen und dem alten Rheinlauf nach der Gesetzgebung über die Gewässernutzung.[^68]
+<sup>2</sup> Vorbehalten bleibt die Zuständigkeit für den Materialbezug aus den Binnenkanälen und dem alten Rheinlauf nach der Gesetzgebung über die Gewässernutzung.[^75]
 
 ###### Art. 46 Markierversuche
 
@@ -471,7 +501,7 @@ als Gesetz:[^3]
 
 ## (4.1.) 1. Vollzug
 
-###### Art. 47 Gewässerschutzfachstelle[^69]
+###### Art. 47 Gewässerschutzfachstelle[^76]
 
 <sup>1</sup> Die Regierung bezeichnet die kantonale Gewässerschutzfachstelle.
 
@@ -483,15 +513,15 @@ als Gesetz:[^3]
 
 <sup>2</sup> Die zuständigen Stellen des Kantons können der politischen Gemeinde in besonderen Fällen beim Erlass von Verfügungen Kontrollaufgaben übertragen, wenn der Aufwand zumutbar ist.
 
-###### Art. 49\* Gewässerschutzpolizei[^70]
+###### Art. 49\* Gewässerschutzpolizei[^77]
 
 <sup>1</sup> Die Gewässerschutzpolizei ist Aufgabe der politischen Gemeinde.
 
 <sup>2</sup> Die Regierung bestimmt durch Verordnung, inwieweit Stellen des Kantons diese Aufgabe erfüllen.
 
-###### Art. 50\* Schadenwehr[^71]
+###### Art. 50\* Schadenwehr[^78]
 
-<sup>1</sup> Für die Schadenwehr wird die Feuerschutzgesetzgebung[^72] sachgemäss angewendet.
+<sup>1</sup> Für die Schadenwehr wird die Feuerschutzgesetzgebung[^79] sachgemäss angewendet.
 
 <sup>2</sup> Die Regierung bezeichnet die für die Aufgaben des Kantons bei der Schadenwehr zuständige Stelle.
 
@@ -501,13 +531,13 @@ als Gesetz:[^3]
 
 ###### Art. 52\* …
 
-###### Art. 53\* Düngerberatung[^73]
+###### Art. 53\* Düngerberatung[^80]
 
 <sup>1</sup> Die Regierung bezeichnet die für die Düngerberatung zuständige Stelle des Kantons.
 
 <sup>2</sup> Diese überwacht und koordiniert auch Verwertung und Entsorgung von Klärschlamm.
 
-###### Art. 54\* Beizug Dritter[^74]
+###### Art. 54\* Beizug Dritter[^81]
 
 <sup>1</sup> Kanton und politische Gemeinde können für die Erfüllung ihrer Aufgaben öffentlich-rechtliche Körperschaften und Anstalten sowie Private beiziehen oder ihnen einzelne Aufgaben übertragen.
 
@@ -521,7 +551,7 @@ als Gesetz:[^3]
 
 ## (4.2.) 2. Grundlagenbeschaffung
 
-###### Art. 56\* Aufgaben[^75]
+###### Art. 56\* Aufgaben[^82]
 
 <sup>1</sup> Die zuständigen Stellen des Kantons:
 
@@ -530,7 +560,7 @@ als Gesetz:[^3]
 
 ## (4.3.) 3. Information
 
-###### Art. 56<sup>bis</sup>\* Aufgaben[^76]
+###### Art. 56<sup>bis</sup>\* Aufgaben[^83]
 
 <sup>1</sup> Die zuständige Stelle des Kantons informiert über den Zustand der Gewässer, den Gewässerschutz und die getroffenen Massnahmen.
 
@@ -540,14 +570,14 @@ als Gesetz:[^3]
 
 <sup>1</sup> Mit Busse wird bestraft, wer:
 
-- a) in besonders gefährdeten Bereichen bewilligungspflichtige Tätigkeiten ohne Bewilligung vornimmt;[^77]
+- a) in besonders gefährdeten Bereichen bewilligungspflichtige Tätigkeiten ohne Bewilligung vornimmt;[^84]
 - b) ohne Bewilligung nach Art. 28<sup>bis</sup> dieses Gesetzes Bohrungen und erhebliche Grabungen vornimmt;
-- c) Anlagen mit wassergefährdenden Flüssigkeiten erstellt, ändert, kontrolliert, befüllt, wartet, entleert oder ausser Betrieb setzt, ohne über die hierfür erforderlichen Qualifikationen[^78] zu verfügen;
+- c) Anlagen mit wassergefährdenden Flüssigkeiten erstellt, ändert, kontrolliert, befüllt, wartet, entleert oder ausser Betrieb setzt, ohne über die hierfür erforderlichen Qualifikationen[^85] zu verfügen;
 - d) als Fachperson, die Anlagen mit wassergefährdenden Flüssigkeiten erstellt, ändert, kontrolliert, befüllt, wartet, entleert und ausser Betrieb setzt, die vorgeschriebenen Auskünfte über Art und Umfang seiner Tätigkeit auf diesem Gebiet und Nachweise der dafür erforderlichen Qualifikationen an die zuständige Stelle des Kantons unterlässt.
 
 ###### Art. 56<sup>quater</sup>\* Herausgabe amtlicher Akten
 
-<sup>1</sup> Im Rahmen von Strafuntersuchungsverfahren wegen möglicher Verstösse gegen die eidgenössische oder kantonale Gewässerschutzgesetzgebung entscheidet die zuständige Stelle des Kantons über die Herausgabe amtlicher Akten an die Behörden der Strafrechtspflege.[^79]
+<sup>1</sup> Im Rahmen von Strafuntersuchungsverfahren wegen möglicher Verstösse gegen die eidgenössische oder kantonale Gewässerschutzgesetzgebung entscheidet die zuständige Stelle des Kantons über die Herausgabe amtlicher Akten an die Behörden der Strafrechtspflege.[^86]
 
 # (4<sup>ter</sup>.) IV<sup>ter</sup>. Kantonsbeiträge\*
 
@@ -563,15 +593,15 @@ als Gesetz:[^3]
 - b) eine Anlage oder Einrichtung ihrem Zweck entfremdet wird;
 - c) beitragsberechtigte Massnahmen zum Schutz der Gewässer nicht vollständig umgesetzt worden sind.
 
-<sup>2</sup> Die Verjährung richtet sich sachgemäss nach dem eidgenössischen Gewässerschutzgesetz.[^80]
+<sup>2</sup> Die Verjährung richtet sich sachgemäss nach dem eidgenössischen Gewässerschutzgesetz.[^87]
 
 # (5.) V. Schlussbestimmungen
 
-###### Art. 57 [^81]
+###### Art. 57 [^88]
 
-###### Art. 58 [^82]
+###### Art. 58 [^89]
 
-###### Art. 59 [^83]
+###### Art. 59 [^90]
 
 ###### Art. 60 Übergangsbestimmungen a) Schutzzonenreglement
 
@@ -585,9 +615,9 @@ als Gesetz:[^3]
 
 ###### Art. 62 Vollzugsbeginn
 
-<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.[^84]
+<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.[^91]
 
-**Übergangsbestimmung des Nachtragsgesetzes vom 4. April 2002**[^85]
+**Übergangsbestimmung des Nachtragsgesetzes vom 4. April 2002**[^92]
 
 III.
 
@@ -648,12 +678,23 @@ nGS 32–22
 | Art. 37<sup>quater</sup> | aufgehoben | 45–96 | 20.04.2010 | *keine Angabe* |
 | Art. 37<sup>quinquies</sup> | aufgehoben | 45–96 | 20.04.2010 | *keine Angabe* |
 | Art. 38 | geändert | 45–96 | 20.04.2010 | *keine Angabe* |
+| Gliederungstitel 3. | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
 | Art. 39 | geändert | 45–96 | 20.04.2010 | *keine Angabe* |
 | Art. 39<sup>bis</sup> | eingefügt | 37–96 | 04.04.2002 | 01.01.2003 |
 | Art. 39<sup>ter</sup> | eingefügt | 37–96 | 04.04.2002 | 01.01.2003 |
+| Art. 39<sup>ter</sup>, Abs. 2 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
 | Art. 39<sup>quater</sup> | eingefügt | 37–96 | 04.04.2002 | 01.01.2003 |
 | Art. 39<sup>quinquies</sup> | eingefügt | 37–96 | 04.04.2002 | 01.01.2003 |
 | Art. 40 | geändert | 45–96 | 20.04.2010 | *keine Angabe* |
+| Art. 40 | Artikeltitel geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 40, Abs. 1 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 40, Abs. 2 | eingefügt | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 40<sup>bis</sup> | eingefügt | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Gliederungstitel 3<sup>bis</sup>. | eingefügt | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 40<sup>ter</sup> | eingefügt | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 40<sup>quater</sup> | eingefügt | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 40<sup>quinquies</sup> | eingefügt | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 40<sup>sexies</sup> | eingefügt | 2017-049 | 05.07.2016 | 01.10.2017 |
 | Art. 41 | geändert | 45–96 | 20.04.2010 | *keine Angabe* |
 | Art. 42 | geändert | 45–96 | 20.04.2010 | *keine Angabe* |
 | Art. 43 | geändert | 45–96 | 20.04.2010 | *keine Angabe* |
@@ -748,6 +789,17 @@ nGS 32–22
 | 19.04.2011 | *keine Angabe* | Art. 4 | aufgehoben | 47–21 |
 | 19.04.2011 | *keine Angabe* | Art. 36 | aufgehoben | 47–21 |
 | 19.04.2011 | *keine Angabe* | Art. 52 | aufgehoben | 47–21 |
+| 05.07.2016 | 01.10.2017 | Gliederungstitel 3. | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 39<sup>ter</sup>, Abs. 2 | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 40 | Artikeltitel geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 40, Abs. 1 | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 40, Abs. 2 | eingefügt | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 40<sup>bis</sup> | eingefügt | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Gliederungstitel 3<sup>bis</sup>. | eingefügt | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 40<sup>ter</sup> | eingefügt | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 40<sup>quater</sup> | eingefügt | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 40<sup>quinquies</sup> | eingefügt | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 40<sup>sexies</sup> | eingefügt | 2017-049 |
 
 [^1]: ABl 1995, 525.
 [^2]: SR 814.2.
@@ -811,26 +863,33 @@ nGS 32–22
 [^60]: SR 814.20.
 [^61]: sGS 731.1.
 [^62]: sGS 751.1.
-[^63]: Art. 37 f. des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
-[^64]: Art. 39 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
-[^65]: Art. 40 f. und 79 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
-[^66]: Art. 43 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
-[^67]: Art. 44 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
-[^68]: sGS 751.
-[^69]: Art. 49 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24.Januar 1991, SR 814.20.
-[^70]: Art. 49 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
-[^71]: Art. 49 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
-[^72]: sGS 87.
-[^73]: Art. 51 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR 814.20.
-[^74]: Art. 49 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
-[^75]: Art. 58 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
-[^76]: Art. 50 Abs. 1 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR 814.20, und Art. 49 Abs. 2 der eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR 814.201.
-[^77]: Art. 28 dieses Gesetzes.
-[^78]: Art. 22 Abs. 3 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR 814.20, und Art. 16<sup>bis</sup> GSchVV, sGS 752.21.
-[^79]: Art. 68 Abs. 1 zweiter Satz des Strafprozessgesetzes, sGS 962.1.
-[^80]: Art. 66 Abs. 2 GSchG, SR 814.20.
-[^81]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^82]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^83]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^84]: 1. März 1997.
-[^85]: nGS 37–96.
+[^63]: Art. 36a GSchG; Art. 41a ff. GSchV.
+[^64]: sGS 731.1.
+[^65]: Art. 36a Abs. 3 GSchG; Art. 41c GSchV.
+[^66]: Art. 39a und Art. 83a f. GSchG; Art. 41e ff. GSchV.
+[^67]: Art. 43a und Art. 83a f. GSchG; Art. 42a ff. GSchV.
+[^68]: Art. 10 BGF.
+[^69]: Art. 83b Abs. 1 GSchG; Art. 7<sup>bis</sup> BGF.
+[^70]: Art. 37 f. des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
+[^71]: Art. 39 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
+[^72]: Art. 40 f. und 79 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
+[^73]: Art. 43 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
+[^74]: Art. 44 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
+[^75]: sGS 751.
+[^76]: Art. 49 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24.Januar 1991, SR 814.20.
+[^77]: Art. 49 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
+[^78]: Art. 49 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
+[^79]: sGS 87.
+[^80]: Art. 51 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR 814.20.
+[^81]: Art. 49 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
+[^82]: Art. 58 des BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR 814.20.
+[^83]: Art. 50 Abs. 1 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR 814.20, und Art. 49 Abs. 2 der eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR 814.201.
+[^84]: Art. 28 dieses Gesetzes.
+[^85]: Art. 22 Abs. 3 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR 814.20, und Art. 16<sup>bis</sup> GSchVV, sGS 752.21.
+[^86]: Art. 68 Abs. 1 zweiter Satz des Strafprozessgesetzes, sGS 962.1.
+[^87]: Art. 66 Abs. 2 GSchG, SR 814.20.
+[^88]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^89]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^90]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^91]: 1. März 1997.
+[^92]: nGS 37–96.
