@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG)"
 lang: "de"
-version: "2016-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20160301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20160301-de-pdf-a.pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20171001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20171001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ zum Bundespersonalgesetz
 172.220.11
 
 (Rahmenverordnung BPG)
-vom 20. Dezember 2000 (Stand am 1. März 2016)
+vom 20. Dezember 2000 (Stand am 1. Oktober 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 32e Absatz 3 und 37 des Bundespersonalgesetzes vom
@@ -331,13 +331,9 @@ a.
 die Assistentinnen und Assistenten sowie die Oberassistentinnen und Oberassistenten der ETH und für weitere Angestellte der ETH mit gleichartiger
 Funktion;
 
+abis.28 die Assistentinnen und Assistenten der Militärakademie (MILAK) an der
+ETH Zürich; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden;
 b.
-
-die Angestellten in Lehr- und Forschungsprojekten sowie für Personen in
-Projekten, die mit Drittmitteln finanziert werden;
-
-bbis.28 die Angestellten in Projekten, die mit zeitlich befristeten Mitteln finanziert
-werden;
 
 22
 23
@@ -346,6 +342,9 @@ werden;
 26
 27
 28
+
+die Angestellten in Lehr- und Forschungsprojekten sowie für Personen in
+Projekten, die mit Drittmitteln finanziert werden;
 
 Fassung gemäss Anhang Ziff. 1 der Postorganisationsverordnung vom 24. Okt. 2012, in
 Kraft seit 1. Dez. 2012 (AS 2012 6089).
@@ -357,7 +356,9 @@ Fassung gemäss Ziff. II der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
 (AS 2016 575).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
-Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+Eingefügt durch Art. 15 Abs. 2 der V vom 6. Sept. 2017 über die Militärakademie an der
+ETH Zürich und über die Ausbildung der Berufsoffiziere, in Kraft seit 1. Okt. 2017
+(AS 2017 4877).
 
 5
 
@@ -365,14 +366,16 @@ Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2
 
 Bundesrat und Bundesverwaltung
 
-c.29 die Angehörigen des Armee-Aufklärungsdetachements; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden;
-d.30 die Zeitmilitärs; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden;
-e.31 die Zeitmilitärs in der Funktion Spitzensportler oder Spitzensportlerin; das
+bbis.29 die Angestellten in Projekten, die mit zeitlich befristeten Mitteln finanziert
+werden;
+c.30 die Angehörigen des Armee-Aufklärungsdetachements; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden;
+d.31 die Zeitmilitärs; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden;
+e.32 die Zeitmilitärs in der Funktion Spitzensportler oder Spitzensportlerin; das
 befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren
 verlängert werden;
-f.32 das Personal, das für die Friedensförderung, die Stärkung der Menschenrechte, die humanitäre Hilfe und die Ausbildung von ausländischen Truppen
+f.33 das Personal, das für die Friedensförderung, die Stärkung der Menschenrechte, die humanitäre Hilfe und die Ausbildung von ausländischen Truppen
 im Ausland eingesetzt wird; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden;
-g.33 das im Ausland eingesetzte Personal des Eidgenössischen Departements für
+g.34 das im Ausland eingesetzte Personal des Eidgenössischen Departements für
 auswärtige Angelegenheiten (EDA); das befristete Arbeitsverhältnis kann
 bis zu einer Maximaldauer von fünf Jahren verlängert werden.
 2 Die Arbeitgeber führen über die Arbeitsverhältnisse nach Absatz 1 eine Liste. Sie
@@ -398,12 +401,12 @@ b.
 
 um höchstens 50 Prozent für die Angestellten während ihrer im Bundesdienst absolvierten Ausbildung.
 
-Art. 834
+Art. 835
 
 Ferien
 (Art. 17a BPG)
 
-Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obligationenrechts35.
+Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obligationenrechts36.
 
 29
 30
@@ -412,9 +415,11 @@ Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obliga
 33
 34
 35
+36
 
 6
 
+Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 Eingefügt durch Ziff. I der V vom 18. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 2819).
 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
@@ -426,12 +431,12 @@ SR 220
 
 Rahmenverordnung BPG
 
-Art. 936
+Art. 937
 
 172.220.11
 
-Elternurlaub37
-(Art. 17a Abs. 4 BPG)38
+Elternurlaub38
+(Art. 17a Abs. 4 BPG)39
 
 1 Bei der Geburt eines Kindes erhält die Arbeitnehmerin einen bezahlten oder teil-
 
@@ -447,22 +452,22 @@ mindestens 4 Monaten bei mehr als einem Dienstjahr.
 
 2 Vorbehalten bleiben die Bestimmungen des Erwerbsersatzgesetzes vom 25. Sep-
 
-tember 195239 oder kantonaler Gesetze.
+tember 195240 oder kantonaler Gesetze.
 3 Bei der Geburt eines Kindes wird dem Vater ein bezahlter Urlaub von mindestens
 
-fünf Arbeitstagen gewährt.40
+fünf Arbeitstagen gewährt.41
 4 Bei Arbeitsaussetzung wegen Aufnahme von Kleinkindern zur Pflege und Erzie-
 
 hung zwecks späterer Adoption wird ein bezahlter Urlaub von mindestens fünf
-Arbeitstagen gewährt.41
-Art. 1042
+Arbeitstagen gewährt.42
+Art. 1043
 
 Familienzulagen und ergänzende Leistungen
 
 1 Der
 
 Arbeitgeber richtet der angestellten Person die Familienzulage nach dem
-Familienzulagengesetz vom 24. März 200643 (FamZG) aus.
+Familienzulagengesetz vom 24. März 200644 (FamZG) aus.
 
 2 Ist die Familienzulage tiefer als der massgebende Betrag nach Absatz 3, so richtet
 
@@ -488,15 +493,15 @@ c.
 
 lienzulage.
 
-36
-
 37
+
 38
 39
 40
 41
 42
 43
+44
 
 Fassung gemäss Ziff. I 1 der V vom 10. Juni 2005 über die Einführung der
 Mutterschaftsentschädigung im Bundespersonalrecht, in Kraft seit 1. Juli 2005

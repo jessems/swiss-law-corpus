@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordinanza quadro del 20 dicembre 2000 relativa alla legge sul personale federale (Ordinanza quadro LPers)"
 lang: "it"
-version: "2016-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20160301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20160301-it-pdf-a.pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20171001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20171001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ relativa alla legge sul personale federale
 172.220.11
 
 (Ordinanza quadro LPers)
-del 20 dicembre 2000 (Stato 1° marzo 2016)
+del 20 dicembre 2000 (Stato 1° ottobre 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 32e capoverso 3 e 37 della legge del 24 marzo 20001 sul personale
@@ -213,7 +213,7 @@ b.
 dei cambiamenti pianificati e dei cambiamenti effettivamente subentrati nel
 campo del personale.
 
-3 Il Dipartimento federale delle finanze (DFF) può domandare altri dati significativi di
+3 Il Dipartimento federale delle finanze può domandare altri dati significativi di
 
 politica del personale.
 
@@ -230,7 +230,7 @@ Consiglio federale e Amministrazione federale
 4 Fanno rapporto:
 
 a.15 le Ferrovie federali svizzere (FFS) al Dipartimento federale dell’ambiente, dei
-trasporti, dell’energia e delle comunicazioni (DATEC);
+trasporti, dell’energia e delle comunicazioni;
 b.
 
 il Consiglio dei PF al Dipartimento federale dell’economia, della formazione e
@@ -347,24 +347,25 @@ a.
 agli assistenti e agli assistenti in capo dei PF né ad altri impiegati dei PF che
 esercitano una funzione simile;
 
+abis.28 agli assistenti dell’Accademia militare (ACMIL) presso il PFZ; il rapporto
+di lavoro di durata determinata può essere prorogato fino ad un massimo di
+cinque anni;
 b.
 
 agli impiegati che lavorano in progetti d’insegnamento e di ricerca né a
 persone che collaborano a progetti finanziati da terzi;
 
-bbis.28 agli impiegati che lavorano in progetti il cui finanziamento è limitato nel
+bbis.29 agli impiegati che lavorano in progetti il cui finanziamento è limitato nel
 tempo;
-c.29 ai militari del distaccamento d’esplorazione dell’esercito; il rapporto di lavoro
+c.30 ai militari del distaccamento d’esplorazione dell’esercito; il rapporto di lavoro
 di durata determinata può essere prorogato fino ad un massimo di dieci anni;
-d.30 ai militari a contratto temporaneo; il rapporto di lavoro di durata determinata
-può essere prorogato fino ad un massimo di cinque anni;
-
 23
 24
 25
 26
 27
 28
+
 29
 30
 
@@ -377,9 +378,11 @@ Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 20
 (RU 2013 1511).
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1511).
+Introdotta dall’art. 15 cpv. 2 dell’O del 6 set. 2017 concernente l’Accademia militare
+presso il Politecnico federale di Zurigo e la formazione degli ufficiali di professione, in
+vigore dal 1° ott. 2017 (RU 2017 4877).
 Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 Introdotta dal n. I dell’O del 18 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 2819).
-Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 
 5
 
@@ -387,15 +390,17 @@ Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 
 
 Consiglio federale e Amministrazione federale
 
-e.31 ai militari a contratto temporaneo nella funzione di sportivi di punta; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo
+d.31 ai militari a contratto temporaneo; il rapporto di lavoro di durata determinata
+può essere prorogato fino ad un massimo di cinque anni;
+e.32 ai militari a contratto temporaneo nella funzione di sportivi di punta; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo
 di dieci anni;
-f.32 al personale impiegato per la promozione civile della pace, il rafforzamento
+f.33 al personale impiegato per la promozione civile della pace, il rafforzamento
 dei diritti dell’uomo, l’aiuto umanitario e l’istruzione di truppe straniere
 all’estero; il rapporto di lavoro di durata determinata può essere prorogato
 fino ad un massimo di dieci anni;
-g.33 al personale del Dipartimento federale degli affari esteri (DFAE) impiegato
-all’estero; il rapporto di lavoro di durata determinata può essere prorogato
-fino ad un massimo di cinque anni.
+g.34 al personale del Dipartimento federale degli affari esteri impiegato all’estero;
+il rapporto di lavoro di durata determinata può essere prorogato fino ad un
+massimo di cinque anni.
 2 I datori di lavoro tengono un elenco dei rapporti di lavoro secondo il capoverso 1.
 
 Essi rendono conto di detti rapporti di lavoro secondo l’articolo 4.
@@ -417,36 +422,33 @@ b.
 del 50 per cento al massimo per gli impiegati che seguono la loro formazione
 presso la Confederazione.
 
-Art. 834
+Art. 835
 
 Vacanze
 (art. 17a LPers)
 
-La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del CO35.
-Art. 936
+La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del CO36.
+Art. 937
 
-Congedo parentale37
+Congedo parentale38
 (art. 17a cpv. 4 LPers)
 
 1 Alla nascita del figlio, l’impiegata beneficia di un congedo pagato o parzialmente
 
 pagato di:
-a.
-
 31
 32
 33
 34
 35
 36
-
 37
+
+38
 
 6
 
-almeno 98 giorni se il giorno del parto non ha ancora terminato il suo primo
-anno di servizio;
-
+Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
@@ -463,27 +465,32 @@ Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 20
 
 O quadro LPers
 
+a.
+
+almeno 98 giorni se il giorno del parto non ha ancora terminato il suo primo
+anno di servizio;
+
 b.
 
 almeno quattro mesi se ha al suo attivo più di un anno di servizio.
 
-2 Sono fatte salve le disposizioni della legge federale del 25 settembre 195238 sulle
+2 Sono fatte salve le disposizioni della legge federale del 25 settembre 195239 sulle
 
 indennità di perdita di guadagno o delle leggi cantonali.
 3 Alla nascita del figlio, al padre è accordato un congedo pagato di almeno cinque
 
-giorni lavorativi.39
+giorni lavorativi.40
 4 In caso di interruzione del lavoro dovuta ad accoglimento di bambini in tenera età
 
 per curarli ed educarli in vista di un’adozione futura è accordato un congedo pagato di
-almeno cinque giorni lavorativi.40
-Art. 1041
+almeno cinque giorni lavorativi.41
+Art. 1042
 
 Assegni familiari e prestazioni integrative
 
 1 Il datore di lavoro versa all’impiegato l’assegno familiare previsto dalla legge del
 
-24 marzo 200642 sugli assegni familiari (LAFam).
+24 marzo 200643 sugli assegni familiari (LAFam).
 2 Se l’assegno familiare è inferiore agli importi di cui al capoverso 3, il datore di
 
 lavoro versa all’impiegato prestazioni integrative conformemente alle disposizioni
@@ -515,11 +522,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
-38
 39
 40
 41
 42
+43
 
 RS 834.1
 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
