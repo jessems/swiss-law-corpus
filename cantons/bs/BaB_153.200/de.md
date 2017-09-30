@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 153.200"
 title: "Reglement für die Institutionen und die Zentralen Dienste"
 lang: "de"
-version: "2014-06-13"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20153.200/versions/2962/show_as_json"
+version: "2017-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20153.200/versions/4242/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5118"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 153.200
 
 Reglement für die Institutionen und die Zentralen Dienste
 
-Vom 24. Mai 2005 (Stand 13. Juni 2014)
+Vom 24. Mai 2005 (Stand 1. Oktober 2017)
 
 Der Bürgerrat der Stadt Basel
 
@@ -23,13 +23,13 @@ erlässt in Ausführung von § 14 Abs. 2 Ziff. 8a und 9, § 21b Abs. 2 und § 21
 
 ###### § 1
 
-<sup>1</sup> Dieses Reglement gilt für alle Institutionen gemäss Abs. 2 und für die Zentralen Dienste.
+<sup>1</sup> Dieses Reglement gilt für das Bürgerspital, das Bürgerliche Waisenhaus und die Zentralen Dienste. \*
 
-<sup>2</sup> Es bestehen die folgenden Institutionen der Bürgergemeinde der Stadt Basel in Form einer selbständigen Stiftung des öffentlichen Rechts:
+<sup>2</sup> Das Bürgerspital und das Bürgerliche Waisenhaus sind öffentlich-rechtliche Anstalten. Sie sind im Rahmen der gesetzlichen Vorschriften selbständig sowie partei- und prozessfähig. \*
 
-- 1. das Bürgerspital Basel;
+- 1. \* …
 - 2. \* …
-- 3. das Bürgerliche Waisenhaus.
+- 3. \* …
 
 <sup>3</sup> Die Zentralen Dienste bilden die Geschäftsstelle von Bürgergemeinderat und Bürgerrat. \*
 
@@ -43,11 +43,11 @@ erlässt in Ausführung von § 14 Abs. 2 Ziff. 8a und 9, § 21b Abs. 2 und § 21
 
 # III. Investitionen
 
-###### § 3 \*
+###### § 3
 
-<sup>1</sup> Investitionen sind wertvermehrende Ausgaben, die Vermögenswerte des Verwaltungsvermögens mit mehrjähriger Nutzungsdauer schaffen.
+<sup>1</sup> Investitionen sind wertvermehrende Ausgaben, die Vermögenswerte mit mehrjähriger Nutzungsdauer schaffen. \*
 
-<sup>2</sup> Investitionen, die im Einzelfall kleiner sind als CHF 250'000, müssen nicht aktiviert werden und dürfen der Erfolgsrechnung belastet werden.
+<sup>2</sup> … \*
 
 # IV. Organisation und Zuständigkeiten
 
@@ -56,10 +56,10 @@ erlässt in Ausführung von § 14 Abs. 2 Ziff. 8a und 9, § 21b Abs. 2 und § 21
 <sup>1</sup> Der Bürgerrat
 
 - 1. nimmt die von den Direktionen erlassenen und von den Leitungsausschüssen genehmigten Bestimmungen über die Organisation und die Zuständigkeiten zur Kenntnis und prüft, ob die Vorgaben des übergeordneten Rechts eingehalten werden;
-- 2. \* beschliesst Investitionen im Verwaltungsvermögen ab CHF 250'000 bis zu CHF 1 Million;
-- 3. \* beschliesst im Verwaltungsvermögen Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken ab CHF 500'000 bis zu CHF 1'500'000, mit Zustimmung der Aufsichtskommission bis zu CHF 3'000'000;
-- 3a. \* der Bürgerrat beschliesst Anlagen im Finanzvermögen in Immobilien und Mobilien sowie Rechtsgeschäfte über beschränkte dingliche Rechte an Grundstücken ab CHF 500'000;
-- 4. bestimmt auf Antrag der Institutionen und der Zentralen Dienste die Revisionsstelle und legt auf deren Antrag das Revisionsmandat fest;
+- 2. \* beschliesst Investitionen im Verwaltungsvermögen ab CHF 1 Mio. bis zu CHF 1,5 Mio. im Einzellfall;
+- 3. \* beschliesst im Verwaltungsvermögen den Kauf und den Verkauf von Liegenschaften sowie die Errichtung von Baurechten ab CHF 1 Mio. bis zu CHF 2 Mio. im Einzelfall. Diese Kompetenz erhöht sich mit Zustimmung der Aufsichtskommission auf den doppelten Betrag;
+- 3a. \* beschliesst im Finanzvermögen Investitionen sowie Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken über CHF 1 Mio. im Einzelfall;
+- 4. \* bestimmt auf Antrag der Institutionen und der Zentralen Dienste die Revisionsstelle;
 - 5. nimmt die Zuständigkeiten gemäss Personalrecht der Bürgergemeinde wahr;
 - 6. entscheidet Personalrekurse in zweiter Instanz;
 - 7. setzt die Gebühren im Einbürgerungsverfahren fest;
@@ -88,13 +88,14 @@ erlässt in Ausführung von § 14 Abs. 2 Ziff. 8a und 9, § 21b Abs. 2 und § 21
 
 - 1. bereiten die Geschäfte zuhanden des Bürgerrats und des Bürgergemeinderats vor;
 - 2. genehmigen die Bestimmungen der Direktionen über die Organisation und die Zuständigkeiten der Institutionen beziehungsweise der Zentralen Dienste;
-- 3. \* beschliessen im Verwaltungsvermögen Investitionen ab CHF 100'000 bis zu CHF 250'000;
-- 3a. \* beschliessen im Verwaltungsvermögen Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken ab CHF 100'000 bis zu CHF 500'000;
-- 4. \* die Leitungsausschüsse beschliessen Anlagen im Finanzvermögen in Immobilien und Mobilien sowie Rechtsgeschäfte über beschränkte dingliche Rechte an Grundstücken ab CHF 100'000 bis zu CHF 500'000;
-- 5. setzen die Taxen für die Inanspruchnahme von Leistungen der Institutionen und der Zentralen Dienste fest;
-- 6. genehmigen Veränderungen des Soll-Stellenplans;
-- 7. legen die Zuständigkeit zum Entscheid über Personalrekurse in erster Instanz fest;
-- 8. \* entscheiden im Rahmen der Bestimmungen des Stifters über die der Institution bzw. den Zentralen Diensten gewidmeten unselbständigen Stiftungen und Fonds.
+- 3. \* beschliessen im Verwaltungsvermögen Investitionen ab CHF 200'000 bis CHF 1 Mio. im Einzelfall;
+- 3a. \* beschliessen im Verwaltungsvermögen den Kauf und den Verkauf von Liegenschaften sowie die Errichtung von Baurechten ab CHF 200'000 bis CHF 1 Mio. im Einzelfall;
+- 4. \* beschliessen im Finanzvermögen Investitionen sowie Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken ab CHF 200'000 bis CHF 1 Mio. im Einzelfall;
+- 5. \* …
+- 6. \* …
+- 7. \* entscheiden erstinstanzlich über Personalrekurse;
+- 8. \* entscheiden im Rahmen der Bestimmungen des Stifters über die der Institution bzw. den Zentralen Diensten gewidmeten unselbständigen Stiftungen und Fonds;
+- 9. \* legen das Revisionsmandat fest.
 
 ###### § 7 Direktionen
 
@@ -108,11 +109,11 @@ erlässt in Ausführung von § 14 Abs. 2 Ziff. 8a und 9, § 21b Abs. 2 und § 21
 - 4. bereiten die Daten auf und stellen die für die politische Steuerung wesentlichen Erkenntnisse zuhanden der übergeordneten Organe zusammen;
 - 5. bestimmen im Rahmen der Vorgaben die Organisation und die Zuständigkeiten ihrer Institution beziehungsweise der Zentralen Dienste unter Vorbehalt der Genehmigung durch die Leitungsausschüsse;
 - 6. legen fest, wer Verfügungen erlassen kann;
-- 7. \* beschliessen im Verwaltungsvermögen Investitionen sowie Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken bis zu CHF 100'000, vorbehalten bleibt eine vom Leitungsausschuss übertragene weitergehende Delegation von ihm zustehenden Kompetenzen;
-- 7a. \* die Direktionen beschliessen Anlagen im Finanzvermögen in Immobilien und Mobilien sowie Rechtsgeschäfte über beschränkte dingliche Rechte an Grundstücken bis zu CHF 100'000, vorbehalten bleibt eine vom Leitungsausschuss übertragene weitergehende Delegation von ihm zustehenden Kompetenzen;
-- 7b. \* beschliessen Anlagen in Geld und Wertpapieren unter Einhaltung der Anlagevorschriften abschliessend;
-- 8. schaffen im Rahmen der bewilligten Mittel und unter Vorbehalt der Genehmigung von Änderungen des Soll-Stellenplans durch die Leistungsausschüsse Stellen und heben Stellen auf;
-- 9. nehmen alle Zuständigkeiten wahr, die nicht ausdrücklich einem anderen Organ zustehen;
+- 7. \* beschliessen im Verwaltungsvermögen Investitionen, den Kauf und den Verkauf von Liegenschaften sowie die Errichtung von Baurechten bis CHF 200'000 im Einzelfall;
+- 7a. \* beschliessen im Finanzvermögen Investitionen sowie Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken bis CHF 200'000 im Einzelfall;
+- 7b. \* beschliessen Anlagen in Geld und Wertpapieren unter Einhaltung der für sie geltenden Anlagevorschriften abschliessend;
+- 8. \* schaffen im Rahmen der bewilligten Mittel Stellen und heben Stellen auf;
+- 9. \* beschliessen im Übrigen alle Rechtsgeschäfte, die nicht in die Zuständigkeit eines anderen Organs fallen;
 - 10. \* entscheiden im Einzelfall im Rahmen der Bestimmungen des Stifters über die der Institution bzw. den Zentralen Diensten gewidmeten unselbständigen Stiftungen und Fonds bis zu dem vom Leitungsausschuss übertragenen Kompetenzbetrag.
 
 ###### § 8 \* …
@@ -123,42 +124,46 @@ erlässt in Ausführung von § 14 Abs. 2 Ziff. 8a und 9, § 21b Abs. 2 und § 21
 
 <sup>1</sup> Das Controlling stellt die Erfassung aller wesentlicher Daten über Wirkung, Leistung, Aufwendungen und Erträge sicher und gibt Auskunft über Abweichungen zwischen Zielen und Vorgaben und deren Erreichung und Umsetzung.
 
-<sup>2</sup> Im Rahmen des Berichtswesens legen die Institutionen und die Zentralen Dienste über die Aufgabenerfüllung, über die Aufwendungen und Erträge und die Art der Finanzierung Rechenschaft ab.
+<sup>2</sup> Im Rahmen des Berichtswesens legen die Institutionen und die Zentralen Dienste über die Aufgabenerfüllung sowie über die Aufwendungen und Erträge Rechenschaft ab. \*
+
+<sup>3</sup> Gegenüber dem Bürgerrat erfolgt die Berichterstattung auf Produktestufe halbjährlich. \*
+
+<sup>4</sup> Gegenüber dem Bürgergemeinderat erfolgt die Berichterstattung an die Sach- bzw. Aufsichtskommission auf Produktegruppenstufe halbjährlich. \*
+
+<sup>5</sup> Stellen die Institutionen, die Zentralen Dienste oder Organe der Bürgergemeinde gegenüber den Leistungsaufträgen Abweichungen fest, beschliessen sie in ihrem Zuständigkeitsbereich liegende Korrekturmassnahmen oder beantragen diese dem dafür zuständigen Organ. \*
 
 ###### § 10 Vorgaben
 
 <sup>1</sup> Das Controlling der Institutionen und der Zentralen Dienste
 
-- 1. stellt die erforderlichen internen Führungsdaten rechtzeitig zur Verfügung;
+- 1. \* …
 - 2. erfasst die Wirkungs-, Leistungs- und Finanzdaten auf Produkte- und Produktegruppenstufe;
 - 3. vergleicht die Ist- mit den Sollwerten;
-- 4. \* gibt Auskunft über den Stellenplan, über neu geschaffene oder aufgehobene Stellen und deren Zuordnung zu den Lohnbereichen.
+- 4. \* gibt Auskunft über die Stellen und deren Zuordnung zu den Lohnbereichen.
 
-<sup>2</sup> Die internen Führungsdaten sind auch Grundlage der Produkte und Produktegruppen. Sie werden entsprechend verdichtet.
+<sup>2</sup> … \*
 
-###### § 11 Leistungsvereinbarungen und Leistungsaufträge
+###### § 11 Leistungsaufträge \*
 
-<sup>1</sup> Die Institutionen und die Zentralen Dienste bereiten die Leistungsvereinbarungen und die Leistungsaufträge zuhanden der Leistungsausschüsse und Organe der Bürgergemeinde rechtzeitig vor.
+<sup>1</sup> Die Institutionen und die Zentralen Dienste bereiten die Leistungsaufträge zuhanden der zuständigen Organe der Bürgergemeinde rechtzeitig vor. \*
 
-<sup>2</sup> Diese Unterlagen sind versehen mit allen erforderlichen Daten bis spätestens 6 Monate vor Inkrafttreten der neuen Leistungsvereinbarungen beziehungsweise Leistungsaufträge dem Bürgerrat zu unterbreiten.
+<sup>2</sup> Diese Unterlagen sind versehen mit allen erforderlichen Daten bis spätestens 3 Monate vor Inkrafttreten der neuen Leistungsaufträge dem Bürgerrat zu unterbreiten. \*
 
-<sup>3</sup> Der Detaillierungsgrad der Daten richtet sich nach den Leistungsvereinbarungen.
+<sup>3</sup> … \*
 
 ###### § 12 Jahresbericht
 
-<sup>1</sup> Die Institutionen und die Zentralen Dienste bereiten zuhanden der Leitungsausschüsse und Organe der Bürgergemeinde den Jahresbericht vor.
+<sup>1</sup> Die Institutionen und die Zentralen Dienste bereiten zuhanden der zuständigen Organe der Bürgergemeinde den Jahresbericht vor. \*
 
 <sup>2</sup> Der Jahresbericht weist aus, wie die Ziele erreicht, die Vorgaben erfüllt und welche Mittel dazu eingesetzt wurden. Abweichungen werden ausgewiesen und begründet.
 
-<sup>3</sup> Der Detaillierungsgrad der Daten richtet sich nach den Leistungsvereinbarungen. Diese werden für die Leistungsaufträge verdichtet.
+<sup>3</sup> … \*
 
 <sup>4</sup> Der Bürgerrat leitet diese Unterlagen an die Aufsichtskommission oder an die zuständige Sachkommission zur Prüfung und Antragstellung zuhanden des Bürgergemeinderats weiter.
 
 <sup>5</sup> Der Bürgerrat kann weitergehende Daten und Informationen verlangen. Vorbehalten bleiben die Bestimmungen über den Datenschutz.
 
-###### § 13 Korrekturmassnahmen
-
-<sup>1</sup> Stellen die Institutionen, die Zentralen Dienste oder Organe der Bürgergemeinde gegenüber den Leistungsvereinbarungen oder Leistungsaufträgen Abweichungen fest, beschliessen sie in ihrem Zuständigkeitsbereich liegende Korrekturmassnahmen oder beantragen diese dem dafür zuständigen Organ.
+###### § 13 \* …
 
 ###### § 14 Vorkommnisse von grosser Bedeutung
 
@@ -178,7 +183,7 @@ erlässt in Ausführung von § 14 Abs. 2 Ziff. 8a und 9, § 21b Abs. 2 und § 21
 
 <sup>1</sup> Die Institutionen und die Zentralen Dienste regeln namentlich, wie
 
-- 1. im Rahmen der bewilligten Mittel Verpflichtungen eingegangen werden können;
+- 1. \* im Rahmen der bewilligten Leistungsaufträge Verpflichtungen eingegangen werden können;
 - 2. finanzielle Transaktionen (Bar, Bank- und Postkonten) vorgenommen werden;
 - 3. Anlagen im Finanzvermögen vorgenommen werden;
 - 4. Fremdmittel beschafft werden können;
@@ -244,17 +249,13 @@ KB 24.12.2005
 |---|---|---|---|---|
 | 24.05.2005 | 01.01.2006 | Erlass | Erstfassung | KB 24.12.2005 |
 | 13.02.2007 | 11.03.2007 | § 1 Abs. 3 | geändert | - |
-| 13.02.2007 | 11.03.2007 | § 3 | totalrevidiert | - |
-| 13.02.2007 | 11.03.2007 | § 4 Abs. 1, lit. 2. | geändert | - |
-| 13.02.2007 | 11.03.2007 | § 4 Abs. 1, lit. 3. | geändert | - |
+| 13.02.2007 | 11.03.2007 | § 4 Abs. 1, lit. 3a. | eingefügt | - |
 | 13.02.2007 | 11.03.2007 | § 4 Abs. 1, lit. 8. | eingefügt | - |
-| 13.02.2007 | 11.03.2007 | § 6 Abs. 3, lit. 3. | geändert | - |
 | 13.02.2007 | 11.03.2007 | § 6 Abs. 3, lit. 3a. | eingefügt | - |
 | 13.02.2007 | 11.03.2007 | § 6 Abs. 3, lit. 8. | eingefügt | - |
-| 13.02.2007 | 11.03.2007 | § 7 Abs. 2, lit. 7. | geändert | - |
+| 13.02.2007 | 11.03.2007 | § 7 Abs. 2, lit. 7a. | eingefügt | - |
 | 13.02.2007 | 11.03.2007 | § 7 Abs. 2, lit. 7b. | eingefügt | - |
 | 13.02.2007 | 11.03.2007 | § 7 Abs. 2, lit. 10. | eingefügt | - |
-| 13.02.2007 | 11.03.2007 | § 10 Abs. 1, lit. 4. | geändert | - |
 | 13.02.2007 | 11.03.2007 | Titel VI. | geändert | - |
 | 13.02.2007 | 11.03.2007 | § 16 | totalrevidiert | - |
 | 13.02.2007 | 11.03.2007 | § 17 Abs. 2 | geändert | - |
@@ -262,38 +263,102 @@ KB 24.12.2005
 | 13.02.2007 | 11.03.2007 | § 19 Abs. 2 | geändert | - |
 | 13.05.2014 | 13.06.2014 | § 1 Abs. 2, lit. 2. | aufgehoben | - |
 | 13.05.2014 | 13.06.2014 | § 1 Abs. 4 | aufgehoben | - |
-| 13.05.2014 | 13.06.2014 | § 4 Abs. 1, lit. 3a. | geändert | - |
 | 13.05.2014 | 13.06.2014 | § 5 Abs. 1, lit. 2. | aufgehoben | - |
-| 13.05.2014 | 13.06.2014 | § 6 Abs. 3, lit. 4. | geändert | - |
-| 13.05.2014 | 13.06.2014 | § 7 Abs. 2, lit. 7a. | geändert | - |
 | 13.05.2014 | 13.06.2014 | § 8 | aufgehoben | - |
+| 27.06.2017 | 01.10.2017 | § 1 Abs. 1 | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 1 Abs. 2 | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 1 Abs. 2, lit. 1. | aufgehoben | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 1 Abs. 2, lit. 3. | aufgehoben | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 3 Abs. 1 | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 3 Abs. 2 | aufgehoben | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 4 Abs. 1, lit. 2. | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 4 Abs. 1, lit. 3. | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 4 Abs. 1, lit. 3a. | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 4 Abs. 1, lit. 4. | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 6 Abs. 3, lit. 3. | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 6 Abs. 3, lit. 3a. | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 6 Abs. 3, lit. 4. | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 6 Abs. 3, lit. 5. | aufgehoben | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 6 Abs. 3, lit. 6. | aufgehoben | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 6 Abs. 3, lit. 7. | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 6 Abs. 3, lit. 9. | eingefügt | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 7 Abs. 2, lit. 7. | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 7 Abs. 2, lit. 7a. | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 7 Abs. 2, lit. 7b. | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 7 Abs. 2, lit. 8. | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 7 Abs. 2, lit. 9. | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 9 Abs. 2 | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 9 Abs. 3 | eingefügt | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 9 Abs. 4 | eingefügt | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 9 Abs. 5 | eingefügt | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 10 Abs. 1, lit. 1. | aufgehoben | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 10 Abs. 1, lit. 4. | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 10 Abs. 2 | aufgehoben | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 11 | Titel geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 11 Abs. 1 | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 11 Abs. 2 | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 11 Abs. 3 | aufgehoben | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 12 Abs. 1 | geändert | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 12 Abs. 3 | aufgehoben | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 13 | aufgehoben | KB 23.09.2017 |
+| 27.06.2017 | 01.10.2017 | § 16 Abs. 1, lit. 1. | geändert | KB 23.09.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.05.2005 | 01.01.2006 | Erstfassung | KB 24.12.2005 |
+| § 1 Abs. 1 | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
+| § 1 Abs. 2 | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
+| § 1 Abs. 2, lit. 1. | 27.06.2017 | 01.10.2017 | aufgehoben | KB 23.09.2017 |
 | § 1 Abs. 2, lit. 2. | 13.05.2014 | 13.06.2014 | aufgehoben | - |
+| § 1 Abs. 2, lit. 3. | 27.06.2017 | 01.10.2017 | aufgehoben | KB 23.09.2017 |
 | § 1 Abs. 3 | 13.02.2007 | 11.03.2007 | geändert | - |
 | § 1 Abs. 4 | 13.05.2014 | 13.06.2014 | aufgehoben | - |
-| § 3 | 13.02.2007 | 11.03.2007 | totalrevidiert | - |
-| § 4 Abs. 1, lit. 2. | 13.02.2007 | 11.03.2007 | geändert | - |
-| § 4 Abs. 1, lit. 3. | 13.02.2007 | 11.03.2007 | geändert | - |
-| § 4 Abs. 1, lit. 3a. | 13.05.2014 | 13.06.2014 | geändert | - |
+| § 3 Abs. 1 | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
+| § 3 Abs. 2 | 27.06.2017 | 01.10.2017 | aufgehoben | KB 23.09.2017 |
+| § 4 Abs. 1, lit. 2. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
+| § 4 Abs. 1, lit. 3. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
+| § 4 Abs. 1, lit. 3a. | 13.02.2007 | 11.03.2007 | eingefügt | - |
+| § 4 Abs. 1, lit. 3a. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
+| § 4 Abs. 1, lit. 4. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
 | § 4 Abs. 1, lit. 8. | 13.02.2007 | 11.03.2007 | eingefügt | - |
 | § 5 Abs. 1, lit. 2. | 13.05.2014 | 13.06.2014 | aufgehoben | - |
-| § 6 Abs. 3, lit. 3. | 13.02.2007 | 11.03.2007 | geändert | - |
+| § 6 Abs. 3, lit. 3. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
 | § 6 Abs. 3, lit. 3a. | 13.02.2007 | 11.03.2007 | eingefügt | - |
-| § 6 Abs. 3, lit. 4. | 13.05.2014 | 13.06.2014 | geändert | - |
+| § 6 Abs. 3, lit. 3a. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
+| § 6 Abs. 3, lit. 4. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
+| § 6 Abs. 3, lit. 5. | 27.06.2017 | 01.10.2017 | aufgehoben | KB 23.09.2017 |
+| § 6 Abs. 3, lit. 6. | 27.06.2017 | 01.10.2017 | aufgehoben | KB 23.09.2017 |
+| § 6 Abs. 3, lit. 7. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
 | § 6 Abs. 3, lit. 8. | 13.02.2007 | 11.03.2007 | eingefügt | - |
-| § 7 Abs. 2, lit. 7. | 13.02.2007 | 11.03.2007 | geändert | - |
-| § 7 Abs. 2, lit. 7a. | 13.05.2014 | 13.06.2014 | geändert | - |
+| § 6 Abs. 3, lit. 9. | 27.06.2017 | 01.10.2017 | eingefügt | KB 23.09.2017 |
+| § 7 Abs. 2, lit. 7. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
+| § 7 Abs. 2, lit. 7a. | 13.02.2007 | 11.03.2007 | eingefügt | - |
+| § 7 Abs. 2, lit. 7a. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
 | § 7 Abs. 2, lit. 7b. | 13.02.2007 | 11.03.2007 | eingefügt | - |
+| § 7 Abs. 2, lit. 7b. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
+| § 7 Abs. 2, lit. 8. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
+| § 7 Abs. 2, lit. 9. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
 | § 7 Abs. 2, lit. 10. | 13.02.2007 | 11.03.2007 | eingefügt | - |
 | § 8 | 13.05.2014 | 13.06.2014 | aufgehoben | - |
-| § 10 Abs. 1, lit. 4. | 13.02.2007 | 11.03.2007 | geändert | - |
+| § 9 Abs. 2 | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
+| § 9 Abs. 3 | 27.06.2017 | 01.10.2017 | eingefügt | KB 23.09.2017 |
+| § 9 Abs. 4 | 27.06.2017 | 01.10.2017 | eingefügt | KB 23.09.2017 |
+| § 9 Abs. 5 | 27.06.2017 | 01.10.2017 | eingefügt | KB 23.09.2017 |
+| § 10 Abs. 1, lit. 1. | 27.06.2017 | 01.10.2017 | aufgehoben | KB 23.09.2017 |
+| § 10 Abs. 1, lit. 4. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
+| § 10 Abs. 2 | 27.06.2017 | 01.10.2017 | aufgehoben | KB 23.09.2017 |
+| § 11 | 27.06.2017 | 01.10.2017 | Titel geändert | KB 23.09.2017 |
+| § 11 Abs. 1 | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
+| § 11 Abs. 2 | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
+| § 11 Abs. 3 | 27.06.2017 | 01.10.2017 | aufgehoben | KB 23.09.2017 |
+| § 12 Abs. 1 | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
+| § 12 Abs. 3 | 27.06.2017 | 01.10.2017 | aufgehoben | KB 23.09.2017 |
+| § 13 | 27.06.2017 | 01.10.2017 | aufgehoben | KB 23.09.2017 |
 | Titel VI. | 13.02.2007 | 11.03.2007 | geändert | - |
 | § 16 | 13.02.2007 | 11.03.2007 | totalrevidiert | - |
+| § 16 Abs. 1, lit. 1. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
 | § 17 Abs. 2 | 13.02.2007 | 11.03.2007 | geändert | - |
 | § 17 Abs. 3 | 13.02.2007 | 11.03.2007 | geändert | - |
 | § 19 Abs. 2 | 13.02.2007 | 11.03.2007 | geändert | - |
