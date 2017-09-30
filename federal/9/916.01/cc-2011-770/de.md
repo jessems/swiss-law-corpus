@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20170901-de-pdf-a.pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20171001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20171001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. September 2017)
+vom 26. Oktober 2011 (Stand am 1. Oktober 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -7800,8 +7800,8 @@ Anhang 244
 
 Zollansätze der Marktordnungen Saatgetreide, Futtermittel,
 Ölsaaten, Zollansätze von Waren, bei deren Verarbeitung
-Futtermittel anfallen, sowie Zollansätze von Grobgetreide
-zur menschlichen Ernährung
+Futtermittel anfallen, sowie Zollansätze von Grobgetreide zur
+menschlichen Ernährung
 Tarifnummer Zollansatz
 je 100 kg
 brutto
@@ -8017,7 +8017,7 @@ brutto
 3.00
 42.00
 0.00
-9.00
+12.00 *
 18.00
 18.00
 0.20
@@ -8033,7 +8033,7 @@ brutto
 21.00
 18.00
 24.30
-8.00
+9.00 *
 
 4.70
 9.00
@@ -8058,7 +8058,7 @@ brutto
 18.00
 0.00
 43.00
-0.90
+1.20 *
 0.00
 0.00
 18.00
@@ -8067,17 +8067,17 @@ brutto
 18.00
 18.00
 13.00
-23.20
+24.30 *
 17.00
 21.00
 17.00
 20.00
 20.00
 21.00
-26.25
+28.35 *
 
 0.00
-9.00
+12.00 *
 8.00
 9.00
 0.90
@@ -8098,7 +8098,7 @@ brutto
 6.50
 13.00
 18.00
-2.25
+3.00 *
 18.00
 18.00
 18.00
@@ -8108,9 +8108,9 @@ brutto
 13.00
 18.00
 0.40
-15.00
+18.00 *
 1.70
-16.00
+19.00 *
 20.00
 19.00
 21.00
@@ -8118,7 +8118,7 @@ brutto
 21.00
 
 3.70
-9.00
+12.00 *
 8.00
 0.90
 9.00
@@ -8151,15 +8151,15 @@ brutto
 20.00
 29.00
 24.00
-24.50
+26.00 *
 0.00
 20.00
 22.00
 17.00
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 21. Aug. 2017, in Kraft seit 1. Sept. 2017
-(AS 2017 4247).
+Fassung gemäss Ziff. I der V des BLW vom 18. Sept. 2017, in Kraft seit 1. Okt. 2017
+(AS 2017 5055).
 
 916.01
 
@@ -8505,7 +8505,7 @@ brutto
 0.65
 2.70
 9.70
-4.00
+3.00 *
 0.00
 0.00
 0.00
@@ -8577,7 +8577,7 @@ brutto
 2.70
 10.70
 1.70
-0.00
+2.00 *
 3.70
 0.10
 0.10
@@ -8745,7 +8745,7 @@ brutto
 15.00
 0.00
 0.00
-5.00 *
+5.00
 11.70
 8.70
 0.00
@@ -8762,11 +8762,11 @@ brutto
 8.70
 15.00
 0.00
-4.00
+8.00 *
 0.00
-5.00 *
+5.00
 0.00
-6.00 *
+6.00
 161.45
 11.70
 0.00
@@ -8786,7 +8786,7 @@ brutto
 0.00
 2.70
 0.00
-7.90 *
+8.60 *
 17.70
 
 0.00
@@ -8803,8 +8803,8 @@ brutto
 0.00
 2.00
 0.00
-7.90 *
-7.90 *
+8.60 *
+8.60 *
 0.00
 
 [1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
