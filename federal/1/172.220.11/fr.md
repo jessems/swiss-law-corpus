@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordonnance-cadre du 20 décembre 2000 relative à la loi sur le personnel de la Confédération (Ordonnance-cadre LPers)"
 lang: "fr"
-version: "2016-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20160301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20160301-fr-pdf-a.pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20171001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20171001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,11 +13,11 @@ format: "pdf"
 Ordonnance-cadre
 relative à la loi sur le personnel de la Confédération
 (Ordonnance-cadre LPers)
-du 20 décembre 2000 (Etat le 1er mars 2016)
+du 20 décembre 2000 (Etat le 1er octobre 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 32e, al. 3, et 37 de la loi du 24 mars 2000 sur le personnel de la
-Confédération (LPers)1,2
+vu les art. 32e, al. 3, et 37 de la loi du 24 mars 2000 sur le personnel
+de la Confédération (LPers)1,2
 arrête:
 
 Art. 1
@@ -339,15 +339,6 @@ Contrats de durée déterminée
 
 a.
 
-les assistants et les maîtres-assistants des EPF ni pour les autres employés
-des EPF exerçant des fonctions similaires;
-
-b.
-
-les employés engagés dans des projets d’enseignement ou de recherche et les
-personnes travaillant à des projets financés par des tiers;
-
-bbis.28 les employés engagés dans des projets dont le financement est de durée limitée;
 21
 22
 23
@@ -355,6 +346,9 @@ bbis.28 les employés engagés dans des projets dont le financement est de duré
 25
 26
 27
+
+les assistants et les maîtres-assistants des EPF ni pour les autres employés
+des EPF exerçant des fonctions similaires;
 
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 24 oct. 2012 relative à la loi sur
 l’organisation de la Poste, en vigueur depuis le 1er déc. 2012 (RO 2012 6089).
@@ -377,17 +371,26 @@ Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1e
 
 Conseil fédéral et administration fédérale
 
-c.29 les membres du détachement d’exploration de l’armée: le contrat de durée
+abis.28 les assistants de l’Académie militaire (ACAMIL) à l’EPF de Zurich; le
+contrat de durée déterminée peut être prolongé pour une durée maximale de
+cinq ans;
+b.
+
+les employés engagés dans des projets d’enseignement ou de recherche et les
+personnes travaillant à des projets financés par des tiers;
+
+bbis.29 les employés engagés dans des projets dont le financement est de durée limitée;
+c.30 les membres du détachement d’exploration de l’armée: le contrat de durée
 déterminée peut être prolongé pour une durée maximale de dix ans;
-d.30 les militaires contractuels; le contrat de durée déterminée peut être prolongé
+d.31 les militaires contractuels; le contrat de durée déterminée peut être prolongé
 pour une durée maximale de cinq ans;
-e.31 les militaires contractuels dans la fonction de sportif d’élite; le contrat de
+e.32 les militaires contractuels dans la fonction de sportif d’élite; le contrat de
 durée déterminée peut être prolongé pour une durée maximale de dix ans;
-f.32 le personnel affecté à la promotion de la paix, au renforcement des droits de
+f.33 le personnel affecté à la promotion de la paix, au renforcement des droits de
 l’homme, à l’aide humanitaire et à la formation de troupes étrangères à
 l’étranger; le contrat de durée déterminée peut être prolongé pour une durée
 maximale de dix ans;
-g.33 le personnel affecté à l’étranger du Département fédéral des affaires étrangères (DFAE); le contrat de durée déterminée peut être prolongé pour une
+g.34 le personnel affecté à l’étranger du Département fédéral des affaires étrangères (DFAE); le contrat de durée déterminée peut être prolongé pour une
 durée maximale de cinq ans.
 2 Les employeurs établissent une liste des contrats de travail relevant de l’al. 1. Ils
 rendent compte de ces contrats conformément à l’art. 4.
@@ -403,31 +406,21 @@ formation professionnelle s’élève à 38 000 francs par an au minimum.
 2 Les employeurs peuvent réduire ce montant:
 
 a.
-
-de 20 % au maximum pour les employés de moins de 18 ans;
-
-b.
-
-de 50 % au maximum pour les employés qui sont formés par la Confédération, pendant la durée de cette formation.
-
-Art. 834
-
-Vacances
-(art. 17a LPers)
-
-La durée de vacances minimale est régie par les art. 329 ss du code des obligations35.
-
 28
+
 29
 30
 31
 32
 33
 34
-35
 
 6
 
+de 20 % au maximum pour les employés de moins de 18 ans;
+Introduite par l’art. 15 al. 2 de l’O du 6 sept. 2017 concernant l’Académie militaire à
+l’EPF de Zurich et l’instruction des officiers de carrière, en vigueur depuis le 1er oct. 2017
+(RO 2017 4877).
 Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1511).
 Introduite par le ch. I de l’O du 18 juin 2010, en vigueur depuis le 1er août 2010
@@ -440,17 +433,24 @@ Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil.
 (RO 2013 1511).
 Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1511).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1511).
-RS 220
 
 172.220.11
 
 O-cadre LPers
 
-Art. 936
+b.
 
-Congé parental37
+de 50 % au maximum pour les employés qui sont formés par la Confédération, pendant la durée de cette formation.
+
+Art. 835
+
+Vacances
+(art. 17a LPers)
+
+La durée de vacances minimale est régie par les art. 329 ss du code des obligations36.
+Art. 937
+
+Congé parental38
 (art. 17a, al. 4 LPers)
 
 1 A la naissance de son enfant, l’employée bénéficie d’un congé payé ou partielle-
@@ -467,53 +467,38 @@ quatre mois au minimum si elle justifie de plus d’une année de service.
 
 2 Les dispositions de la loi fédérale du 25 septembre 1952 sur les allocations pour
 
-perte de gain38 ou des lois cantonales sont réservées.
+perte de gain39 ou des lois cantonales sont réservées.
 3 A la naissance d’un enfant, un congé payé de cinq jours de travail au minimum est
-
-accordé au père.39
+accordé au père.40
 4 S’il est absent parce qu’il accueille de jeunes enfants dont il assure l’entretien et
 
 l’éducation en vue d’une adoption ultérieure, l’employé bénéficie d’un congé payé
-de cinq jours de travail au minimum.40
-Art. 1041
+de cinq jours de travail au minimum.41
+Art. 1042
 
 Allocations familiales et allocations complémentaires
 (art. 31, al. 1, LPers)
 
 1 L’employeur octroie à l’employé l’allocation familiale prévue par la loi du 24 mars
 
-2006 sur les allocations familiales (LAFam)42.
+2006 sur les allocations familiales (LAFam)43.
 2 Si l’allocation familiale est inférieure au montant correspondant indiqué à l’al. 3,
 
 l’employeur verse à l’employé des allocations complémentaires conformément aux
-dispositions d’exécution de la Lpers. La LAFam est applicable par analogie aux
-allocations complémentaires.
-3 L’allocation familiale et les allocations complémentaires correspondent ensemble à
-
-un montant annuel minimal de:
-
+35
 36
-
 37
+
 38
 39
 40
 41
 42
+43
 
-a.
-
-3800 francs pour le premier enfant donnant droit aux allocations;
-
-b.
-
-2400 francs pour tout enfant supplémentaire donnant droit aux allocations;
-
-c.
-
-3000 francs pour tout enfant supplémentaire donnant droit aux allocations
-qui a atteint l’âge de 16 ans et qui suit une formation.
-
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1511).
+RS 220
 Nouvelle teneur selon le ch. I 1 de l’O du 10 juin 2005 portant introduction de l’allocation
 de maternité dans la législation sur le personnel de la Confédération, en vigueur depuis le
 1er juil. 2005 (RO 2005 2479).
@@ -533,6 +518,24 @@ RS 836.2
 172.220.11
 
 Conseil fédéral et administration fédérale
+
+dispositions d’exécution de la Lpers. La LAFam est applicable par analogie aux
+allocations complémentaires.
+3 L’allocation familiale et les allocations complémentaires correspondent ensemble à
+
+un montant annuel minimal de:
+a.
+
+3800 francs pour le premier enfant donnant droit aux allocations;
+
+b.
+
+2400 francs pour tout enfant supplémentaire donnant droit aux allocations;
+
+c.
+
+3000 francs pour tout enfant supplémentaire donnant droit aux allocations
+qui a atteint l’âge de 16 ans et qui suit une formation.
 
 4 Le droit aux allocations complémentaires s’éteint en même temps que le droit à
 
