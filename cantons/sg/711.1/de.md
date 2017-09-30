@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "711.1"
 title: "Einführungsverordnung zum eidgenössischen Strassenverkehrsgesetz"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/711.1/versions/1939/show_as_json"
+version: "2017-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/711.1/versions/2303/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14232"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsverordnung<br>zum eidgenössischen Strassenverkehrsgesetz\*
 
-vom 20.11.1979 (Stand 01.06.2015)
+vom 20.11.1979 (Stand 01.10.2017)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -256,7 +256,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Das Polizeikommando führt die Aufsicht über die Signalisation durch Gemeinden und Private.
 
-###### Art. 32\* Reklamen a)Bewilligung
+###### Art. 32\* Reklamen a) Bewilligung
 
 <sup>1</sup> Das Polizeikommando bewilligt Strassenreklamen im Bereich von National- und Kantonsstrassen, die Gemeindebehörden der Stadt St.Gallen im Bereich von Kantonsstrassen zweiter Klasse in der Stadt St.Gallen. Bei den übrigen Strassen und Wegen ist die politische Gemeinde zuständig.
 
@@ -266,7 +266,7 @@ als Verordnung:[^2]
 - b) Reklamen in Schaufenstern und zugelassenen Schaukästen;
 - c) unbeleuchtete Firmenanschriften bis zu einer Fläche von 0,5 m², wenn sie an Gebäuden angebracht sind und entlang der Fassade verlaufen.
 
-<sup>3</sup> Vorbehalten bleiben das Verunstaltungsverbot und die Bewilligungspflicht gemäss Baugesetz.
+<sup>3</sup> Vorbehalten bleiben das Verunstaltungsverbot und die Bewilligungspflicht gemäss Planungs- und Baugesetz[^28].\*
 
 ###### Art. 33 b) Verbot
 
@@ -274,30 +274,30 @@ als Verordnung:[^2]
 
 # (5.) V. Schluss- und Übergangsbestimmungen
 
-###### Art. 34 [^28]
+###### Art. 34 [^29]
 
-###### Art. 35 [^29]
+###### Art. 35 [^30]
 
 ###### Art. 36 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) die Vollzugsverordnung zur eidgenössischen Chauffeurverordnung vom 3. Juli 1973,[^30]
-- b) die Verordnung über den Motorfahrzeug- und Fahrradverkehr vom 24. November 1953,[^31]
-- c) der Regierungsratsbeschluss über den Vollzug des Bundesgesetzes über den Strassenverkehr vom 12. Juli 1966,[^32]
-- d) der Regierungsratsbeschluss über Verkehrsmassnahmen auf dem Gebiete der politischen Gemeinde St.Gallen vom 31. Mai 1966,[^33]
-- e) der Regierungsratsbeschluss über Verkehrsmassnahmen auf dem Gebiete der politischen Gemeinde Rorschach vom 13. August 1968,[^34]
-- f) die Verordnung über die Strassensignalisation vom 10. Juli 1943.[^35]
+- a) die Vollzugsverordnung zur eidgenössischen Chauffeurverordnung vom 3. Juli 1973,[^31]
+- b) die Verordnung über den Motorfahrzeug- und Fahrradverkehr vom 24. November 1953,[^32]
+- c) der Regierungsratsbeschluss über den Vollzug des Bundesgesetzes über den Strassenverkehr vom 12. Juli 1966,[^33]
+- d) der Regierungsratsbeschluss über Verkehrsmassnahmen auf dem Gebiete der politischen Gemeinde St.Gallen vom 31. Mai 1966,[^34]
+- e) der Regierungsratsbeschluss über Verkehrsmassnahmen auf dem Gebiete der politischen Gemeinde Rorschach vom 13. August 1968,[^35]
+- f) die Verordnung über die Strassensignalisation vom 10. Juli 1943.[^36]
 
 ###### Art. 37 Übergangsbestimmungen a) Allgemeines
 
 <sup>1</sup> Das kantonale Strasseninspektorat ist bis 31. Dezember 1981 weiterhin zuständig für die Bewilligung von Strassenreklamen im Bereich von Staats- und Nationalstrassen.
 
-<sup>2</sup> Für die Gebührenerhebung gilt Nr. 29.37[^36] des Gebührentarifs für die Staats- und Gemeindeverwaltung[^37] sachgemäss.
+<sup>2</sup> Für die Gebührenerhebung gilt Nr. 29.37[^37] des Gebührentarifs für die Staats- und Gemeindeverwaltung[^38] sachgemäss.
 
 <sup>3</sup> Strassenreklamen für Raucherwaren und alkoholische Getränke auf staatseigenen Grundstücken sind bis spätestens 31. Dezember 1980 zu entfernen. Das kantonale Strasseninspektorat erlässt nötigenfalls entsprechende Verfügungen. Vorbehalten bleiben privatrechtliche Verträge. Sie sind auf den nächstmöglichen Zeitpunkt dieser Verordnung anzupassen.
 
-<sup>4</sup> Solange der Gemeindestrassenplan nach dem Strassengesetz[^38] noch nicht erlassen ist, verfügt das Polizeikommando Verkehrsanordnungen an Nebenstrassen.\*
+<sup>4</sup> Solange der Gemeindestrassenplan nach dem Strassengesetz[^39] noch nicht erlassen ist, verfügt das Polizeikommando Verkehrsanordnungen an Nebenstrassen.\*
 
 ###### Art. 37<sup>bis</sup>\* b) bestehende Verkehrsanordnungen
 
@@ -348,6 +348,7 @@ nGS 14–93
 | Art. 26 | geändert | 47–140 | 11.09.2012 | 01.01.2013 |
 | Art. 28, Abs. 1 | geändert | 22–62 | 30.06.1987 | *keine Angabe* |
 | Art. 32 | geändert | 47–140 | 11.09.2012 | 01.01.2013 |
+| Art. 32, Abs. 3 | geändert | 2017-050 | 27.06.2017 | 01.10.2017 |
 | Art. 37, Abs. 4 | eingefügt | 23–82 | 22.11.1988 | *keine Angabe* |
 | Art. 37<sup>bis</sup> | eingefügt | 23–82 | 22.11.1988 | *keine Angabe* |
 
@@ -389,6 +390,7 @@ nGS 14–93
 | 11.09.2012 | 01.01.2013 | Art. 32 | geändert | 47–140 |
 | 11.08.2015 | 01.06.2015 | Art. 9 | aufgehoben | 2015-070 |
 | 11.08.2015 | 01.06.2015 | Art. 10 | Artikeltitel geändert | 2015-070 |
+| 27.06.2017 | 01.10.2017 | Art. 32, Abs. 3 | geändert | 2017-050 |
 
 [^1]: SR 741.01.
 [^2]: nGS 14–93; nGS 22–63; nGS 28–78. In Vollzug ab 1. Januar 1980.
@@ -413,18 +415,19 @@ nGS 14–93
 [^21]: Vgl. Art. 101 der eidg Signalisationsverordnung vom 5. September 1979, SR 741.21.
 [^22]: Vgl. Art. 104 Abs. 3, Art. 110 Abs. 2 und Art. 111 Abs. 2 der eidg Signalisationsverordnung vom 5. September 1979, SR 741.21.
 [^23]: Art. 6 und 8 BG über die Nationalstrassen vom 8. März 1960, SR 725.11.
-[^24]: Vgl. Art. 104 Abs. 5 und Art. 113 Abs. 3 107 der eidg Signalisationsverordnung vom 5. September 1979, SR 741.21.
+[^24]: Vgl. Art. 104 Abs. 5 und Art. 113 Abs. 3 der eidg Signalisationsverordnung vom 5. September 1979, SR 741.21.
 [^25]: Vgl. Art. 699 und 926 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210; Art. 5 und 173<sup>bis</sup> EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1; Art. 48 EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11; Art. 10 UeStG, sGS 921.1.
 [^26]: Vgl. Art. 51 ff. StrG, sGS 732.1.
-[^27]: Art. 104 Abs. 2 und Art. 105 107 der eidg Signalisationsverordnung vom 5. September 1979, SR 741.21.
-[^28]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^27]: Art. 104 Abs. 2 und Art. 105 der eidg Signalisationsverordnung vom 5. September 1979, SR 741.21.
+[^28]: sGS 731.1.
 [^29]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^30]: nGS 9, 127.
-[^31]: bGS 3, 233; nGS 6, 280.
-[^32]: nGS 4, 157; nGS 10–119.
-[^33]: nGS 4, 110; nGS 10–117.
-[^34]: nGS 5, 441.
-[^35]: bGS 3, 444.
-[^36]: Nunmehr Nr. 27.51.
-[^37]: nGS 4, 157; nGS 10–119.
-[^38]: sGS 732.1.
+[^30]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^31]: nGS 9, 127.
+[^32]: bGS 3, 233; nGS 6, 280.
+[^33]: nGS 4, 157; nGS 10–119.
+[^34]: nGS 4, 110; nGS 10–117.
+[^35]: nGS 5, 441.
+[^36]: bGS 3, 444.
+[^37]: Nunmehr Nr. 27.51.
+[^38]: nGS 4, 157; nGS 10–119.
+[^39]: sGS 732.1.
