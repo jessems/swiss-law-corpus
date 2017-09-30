@@ -4,8 +4,8 @@ sr: "832.102.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/337"
 title: "Verordnung vom 20. Juni 2014 über die Festlegung und die Anpassung von Tarifstrukturen in der Krankenversicherung"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/337/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-337-20170101-de-pdf-a.pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/337/20171001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-337-20171001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -131,5 +131,5 @@ Tarifstruktur für physiotherapeutische Leistungen10
 Eingefügt durch Ziff. II Abs. 1 der V vom 23. Nov. 2016, in Kraft vom 1. Okt. 2016 bis
 zum 31. Dez. 2017 (AS 2016 4635).
 In der AS nicht veröffentlicht. Die Tarifstruktur für physiotherapeutische Leistungen ist
-abrufbar unter: www.bag.admin.ch > Themen > Krankenversicherung > Tarife und
-Preise > Physiotherapie.
+abrufbar unter: www.bag.admin.ch > Themen > Versicherungen > Krankenversicherung
+> Leistungen und Tarife > Nicht-ärztliche Leistungen > Physiotherapie.
