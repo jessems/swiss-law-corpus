@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "734.1"
 title: "Wasserbaugesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/734.1/versions/1456/show_as_json"
+version: "2017-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/734.1/versions/2278/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16921"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wasserbaugesetz
 
 (WBG)
 
-vom 17.05.2009 (Stand 01.01.2010)
+vom 17.05.2009 (Stand 01.10.2017)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -197,7 +197,7 @@ als Gesetz:[^7]
 
 ###### Art. 17 b) Gemeindegewässer und übrige Gewässer
 
-<sup>1</sup> Die Projektierung wasserbaulicher Massnahmen an Gemeindegewässern und an den übrigen Gewässern ist Aufgabe der politischen Gemeinde.
+<sup>1</sup> Die Projektierung von wasserbaulichen Massnahmen und Revitalisierungsmassnahmen[^14] an Gemeindegewässern und an den übrigen Gewässern ist Aufgabe der politischen Gemeinde.\*
 
 <sup>2</sup> Betroffene Nachbargemeinden und betroffene öffentlich-rechtliche Unternehmen werden bei der Projektierung angehört.
 
@@ -233,6 +233,10 @@ als Gesetz:[^7]
 
 <sup>2</sup> Es ersetzt das Baubewilligungsverfahren.
 
+###### Art. 21a\* Sondernutzungsplan
+
+<sup>1</sup> Politische Gemeinde und Kanton können anstelle des Planverfahrens nach diesem Erlass einen Sondernutzungsplan nach den Bestimmungen des Planungs- und Baugesetzes vom 5. Juli 2016[^15] erlassen. Das Sondernutzungsplanverfahren kann eingeleitet werden, wenn verschiedene Planungszwecke bestehen.
+
 ###### Art. 22 Zuständigkeit
 
 <sup>1</sup> Auflage- und Anzeigeverfahren werden durchgeführt:
@@ -246,7 +250,7 @@ als Gesetz:[^7]
 
 - a) aktualisierte Gefahrengrundlagen;
 - b) den technischen Bericht;
-- c) Situationsplan, Längs- ,Quer- und Gestaltungsprofile;
+- c) Situationsplan, Längs-, Quer- und Gestaltungsprofile;
 - d) Landbedarfslinien über die dauernde und vorübergehende Beanspruchung von Boden;
 - e) Notentlastungsräume mit allfälligen Objektschutzmassnahmen;
 - f) allfällige Baulinien;
@@ -278,7 +282,7 @@ als Gesetz:[^7]
 
 <sup>1</sup> Wird kein Kostenverlegungsverfahren durchgeführt, kann bei kleinen und unbedeutenden Projekten auf die öffentliche Auflage und auf die Absteckung im Gelände verzichtet werden.
 
-<sup>2</sup> Die Betroffenen und die beschwerdeberechtigten Organisationen[^14] werden, soweit diese dem Vorhaben nicht schriftlich zugestimmt haben, mit eingeschriebenem Brief unter Eröffnung einer Einsprachefrist von dreissig Tagen in Kenntnis gesetzt.[^15]
+<sup>2</sup> Die Betroffenen und die beschwerdeberechtigten Organisationen[^16] werden, soweit diese dem Vorhaben nicht schriftlich zugestimmt haben, mit eingeschriebenem Brief unter Eröffnung einer Einsprachefrist von dreissig Tagen in Kenntnis gesetzt.[^17]
 
 <sup>3</sup> Das vereinfachte Verfahren wird insbesondere durchgeführt bei:
 
@@ -299,7 +303,7 @@ als Gesetz:[^7]
 
 ###### Art. 29 b) Ergänzende Vorschriften
 
-<sup>1</sup> Der Rechtsschutz richtet sich im Übrigen nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965.[^16]
+<sup>1</sup> Der Rechtsschutz richtet sich im Übrigen nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965.[^18]
 
 ###### Art. 30 Projektänderungen
 
@@ -313,7 +317,7 @@ als Gesetz:[^7]
 
 ###### Art. 32 Genehmigung a) Allgemeines
 
-<sup>1</sup> Wasserbauliche Massnahmen an einem Gewässer bedürfen der Genehmigung des zuständigen Departementes.[^17]
+<sup>1</sup> Wasserbauliche Massnahmen an einem Gewässer bedürfen der Genehmigung des zuständigen Departementes.[^19]
 
 <sup>2</sup> Die Genehmigung kann mit Bedingungen und Auflagen verbunden werden.
 
@@ -329,11 +333,11 @@ als Gesetz:[^7]
 
 <sup>1</sup> Private Rechte werden enteignet,wenn sie nicht anderweitig erworben werden können.
 
-<sup>2</sup> Das Enteignungsgesetz vom 31. März 1984[^18] wird angewendet, soweit dieser Erlass nichts anderes bestimmt.
+<sup>2</sup> Das Enteignungsgesetz vom 31. März 1984[^20] wird angewendet, soweit dieser Erlass nichts anderes bestimmt.
 
 ###### Art. 35 b) Schätzungsverfahren
 
-<sup>1</sup> Können sich die Beteiligten über die Entschädigung oder andere Begehren des Enteignungsverfahrens nicht einigen, können sie bei der Präsidentin oder beim Präsidenten der Schätzungskommission für Enteignungen[^19] die Durchführung des Schätzungsverfahrens[^20] verlangen.
+<sup>1</sup> Können sich die Beteiligten über die Entschädigung oder andere Begehren des Enteignungsverfahrens nicht einigen, können sie bei der Präsidentin oder beim Präsidenten der Schätzungskommission für Enteignungen[^21] die Durchführung des Schätzungsverfahrens[^22] verlangen.
 
 <sup>2</sup> Die Präsidentin oder der Präsident eröffnet den Beteiligten eine Frist zur Einreichung der Begehren.
 
@@ -374,7 +378,7 @@ als Gesetz:[^7]
 
 <sup>2</sup> Die Höhe der Gemeindebeiträge richtet sich nach dem öffentlichen Interesse; sie beträgt für Bau und Unterhalt wenigstens 25 Prozent der Kosten, die nach Abzug der Beiträge von Bund, Kanton und Dritten nach Art. 42 des Erlasses verbleiben.
 
-<sup>3</sup> Die Eigentümerinnen und Eigentümer der betroffenen Grundstücke, Bauten und Anlagen leisten an die Kosten von Bau und Unterhalt der Gemeindegewässer Beiträge. Die Höhe der Beiträge richtet sich nach dem Interesse des Grundeigentums am Schutz vor Hochwasser und Erosion sowie den Nutzungsmöglichkeiten[^21]. Für Renaturierungsmassnahmen werden keine Beiträge erhoben.
+<sup>3</sup> Die Eigentümerinnen und Eigentümer der betroffenen Grundstücke, Bauten und Anlagen leisten an die Kosten von Bau und Unterhalt der Gemeindegewässer Beiträge. Die Höhe der Beiträge richtet sich nach dem Interesse des Grundeigentums am Schutz vor Hochwasser und Erosion sowie den Nutzungsmöglichkeiten[^23]. Für Renaturierungsmassnahmen werden keine Beiträge erhoben.
 
 ###### Art. 41 Übrige Gewässer
 
@@ -394,7 +398,7 @@ als Gesetz:[^7]
 
 ###### Art. 43 Durchführung
 
-<sup>1</sup> Die Bau- und Unterhaltskosten werden durch Errichtung eines Perimeters[^22] aufgeteilt, wenn die Kostentragung nicht durch Vereinbarung geregelt wird.
+<sup>1</sup> Die Bau- und Unterhaltskosten werden durch Errichtung eines Perimeters[^24] aufgeteilt, wenn die Kostentragung nicht durch Vereinbarung geregelt wird.
 
 <sup>2</sup> Das Kostenverlegungsverfahren wird für die nachträgliche Errichtung oder Änderung eines Unterhaltsperimeters sachgemäss durchgeführt, wenn insbesondere:
 
@@ -402,7 +406,7 @@ als Gesetz:[^7]
 - b) Grundstücke, Bauten und Anlagen Dritter einen Mehrwert durch den zusätzlichen oder erneuerten Hochwasserschutz nachträglich erfahren;
 - c) der zweckmässige Unterhalt es erfordert.
 
-<sup>3</sup> Bau- und Unterhaltspflicht der Eigentümerinnen und Eigentümer der betroffenen Grundstücke, Bauten und Anlagen werden als öffentlich-rechtliche Grundlast im Grundbuch angemerkt.[^23]
+<sup>3</sup> Bau- und Unterhaltspflicht der Eigentümerinnen und Eigentümer der betroffenen Grundstücke, Bauten und Anlagen werden als öffentlich-rechtliche Grundlast im Grundbuch angemerkt.[^25]
 
 <sup>4</sup> Wird ein Grundstück geteilt, wird die Perimeterlast nach den Grundsätzen des Perimeters durch Verfügung der Aufsichtsbehörde auf die von der Teilung betroffenen Grundstücke verlegt.
 
@@ -448,9 +452,9 @@ als Gesetz:[^7]
 
 ###### Art. 49 Gesetzliches Grundpfandrecht
 
-<sup>1</sup> Für Beiträge besteht ein gesetzliches Grundpfandrecht, das allen eingetragenen Grundpfandrechten im Rang vorgeht.[^24]
+<sup>1</sup> Für Beiträge besteht ein gesetzliches Grundpfandrecht, das allen eingetragenen Grundpfandrechten im Rang vorgeht.[^26]
 
-<sup>2</sup> Die politische Gemeinde kann das gesetzliche Grundpfandrecht zur Anmerkung im Grundbuch[^25] anmelden. Sie ist dazu verpflichtet, wenn Beiträge gestundet werden.
+<sup>2</sup> Die politische Gemeinde kann das gesetzliche Grundpfandrecht zur Anmerkung im Grundbuch[^27] anmelden. Sie ist dazu verpflichtet, wenn Beiträge gestundet werden.
 
 ###### Art. 50 Nachträgliche Baubeiträge a) Grundsatz
 
@@ -466,13 +470,13 @@ als Gesetz:[^7]
 
 ###### Art. 52 Gegenstand
 
-<sup>1</sup> Der Kanton leistet an die anrechenbaren Kosten für Ausbauprojekte an Gemeindegewässern sowie für Renaturierungsmassnahmen an übrigen Gewässern Beiträge im Rahmen der gewährten Kredite und der zur Verfügung stehenden Bundesbeiträge.
+<sup>1</sup> Der Kanton leistet an die anrechenbaren Kosten für Ausbauprojekte und Revitalisierungsmassnahmen an Gemeindegewässern und an den übrigen Gewässern Beiträge im Rahmen der gewährten Kredite und der zur Verfügung stehenden Bundesbeiträge.\*
 
 <sup>2</sup> Bei Elementarereignissen kann die Regierung ausserordentliche Beiträge gewähren.
 
 ###### Art. 53 Voraussetzungen
 
-<sup>1</sup> An die anrechenbaren Kosten leistet der Kanton Beiträge, wenn das zuständige Departement[^26]
+<sup>1</sup> An die anrechenbaren Kosten leistet der Kanton Beiträge, wenn das zuständige Departement[^28]
 
 - a) vor Beginn der Projektierungsarbeiten die Beitragsberechtigung des Projekts anerkannt hat;
 - b) den Kantonsbeitrag vor der Durchführung des Planverfahrens in Kenntnis des Projekts und der vorgesehenen Baukostenanteile der übrigen Beteiligten in Aussicht gestellt hat.
@@ -490,9 +494,11 @@ als Gesetz:[^7]
 
 ###### Art. 55 Verwendung
 
-<sup>1</sup> Die globalen Bundesbeiträge werden zur Aufstockung der Kantonsbeiträge für jene Projekte verwendet, die im Wasserbauprogramm vorgesehen sind und deren Kosten weniger als 1 Mio. Franken betragen.
+<sup>1</sup> Die globalen Bundesbeiträge an den Ausbau der Gewässer werden zur Aufstockung der Kantonsbeiträge für jene Projekte verwendet, die im Wasserbauprogramm vorgesehen sind und deren Kosten weniger als 1 Mio. Franken betragen.\*
 
-<sup>2</sup> Projektbezogene Bundesbeiträge für den Ausbau von Gewässern werden den Kostenträgerinnen und Kostenträgern der beitragsberechtigten Vorhaben ausbezahlt.
+<sup>1<sup>bis</sup></sup> Die globalen Bundesbeiträge an die Planung und Ausführung von Massnahmen zur Revitalisierung von Gewässern[^29] werden anteilsmässig zur Aufstockung der Kantonsbeiträge für Revitalisierungsmassnahmen der politischen Gemeinden verwendet, die in der kantonalen Revitalisierungsplanung enthalten sind.\*
+
+<sup>2</sup> Projektbezogene Bundesbeiträge für den Ausbau von Gewässern oder die Ausführung von Massnahmen zur Revitalisierung von Gewässern[^30] werden den Kostenträgerinnen und Kostenträgern der beitragsberechtigten Vorhaben ausbezahlt.\*
 
 ###### Art. 56 Abfluss, Gerinne und Ufer
 
@@ -506,14 +512,14 @@ als Gesetz:[^7]
 
 <sup>1</sup> Die Schadenwehr ist Aufgabe der politischen Gemeinde.
 
-<sup>2</sup> Die Gesetzgebung über den Feuerschutz[^27] und den Bevölkerungsschutz[^28] wird für die Schadenwehr sachgemäss angewendet, soweit die Regierung nicht durch Verordnung besondere Vorschriften erlässt.
+<sup>2</sup> Die Gesetzgebung über den Feuerschutz[^31] und den Bevölkerungsschutz[^32] wird für die Schadenwehr sachgemäss angewendet, soweit die Regierung nicht durch Verordnung besondere Vorschriften erlässt.
 
 ###### Art. 59 Notentlastungsräume
 
 <sup>1</sup> Ist ein Notentlastungsraum ausgeschieden, besteht
 
-- a) der uneingeschränkte Versicherungsschutz nach den Bestimmungen des Gesetzes über die Gebäudeversicherung[^29], wenn die möglichen und zumutbaren Massnahmen getroffen worden sind;
-- b) ein Anspruch auf Entschädigung nach dem Gesetz über die Kantonshilfskasse für nichtversicherbare Schäden bei Elementarereignissen.[^30]
+- a) der uneingeschränkte Versicherungsschutz nach den Bestimmungen des Gesetzes über die Gebäudeversicherung[^33], wenn die möglichen und zumutbaren Massnahmen getroffen worden sind;
+- b) ein Anspruch auf Entschädigung nach dem Gesetz über die Kantonshilfskasse für nichtversicherbare Schäden bei Elementarereignissen.[^34]
 
 ###### Art. 60 Behebung des rechtswidrigen Zustands
 
@@ -537,23 +543,23 @@ als Gesetz:[^7]
 
 <sup>1</sup> Strafurteile, die sich auf die kantonale Wasserbaugesetzgebung stützen, werden der zuständigen Stelle des Kantons mitgeteilt.
 
-###### Art. 63 [^31]
+###### Art. 63 [^35]
 
-###### Art. 64 [^32]
+###### Art. 64 [^36]
 
-###### Art. 65 [^33]
+###### Art. 65 [^37]
 
-###### Art. 66 [^34]
+###### Art. 66 [^38]
 
-###### Art. 67 [^35]
+###### Art. 67 [^39]
 
-###### Art. 68 [^36]
+###### Art. 68 [^40]
 
-###### Art. 69 [^37]
+###### Art. 69 [^41]
 
 ###### Art. 70 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Wasserbaugesetz vom 23. März 1969[^38] wird aufgehoben.
+<sup>1</sup> Das Wasserbaugesetz vom 23. März 1969[^42] wird aufgehoben.
 
 ###### Art. 71 Übergangsbestimmung
 
@@ -567,7 +573,7 @@ als Gesetz:[^7]
 
 ###### Art. 73 Referendum
 
-<sup>1</sup> Dieser Erlass untersteht dem obligatorischen Finanzreferendum.[^39]
+<sup>1</sup> Dieser Erlass untersteht dem obligatorischen Finanzreferendum.[^43]
 
 nGS 44–116
 
@@ -576,12 +582,24 @@ nGS 44–116
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 44–116 | 17.05.2009 | 01.01.2010 |
+| Art. 17, Abs. 1 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 21a | eingefügt | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 52, Abs. 1 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 55, Abs. 1 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 55, Abs. 1<sup>bis</sup> | eingefügt | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 55, Abs. 2 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 17.05.2009 | 01.01.2010 | Erlass | Grunderlass | 44–116 |
+| 05.07.2016 | 01.10.2017 | Art. 17, Abs. 1 | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 21a | eingefügt | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 52, Abs. 1 | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 55, Abs. 1 | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 55, Abs. 1<sup>bis</sup> | eingefügt | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 55, Abs. 2 | geändert | 2017-049 |
 
 [^1]: ABl 2008, 2175 ff.
 [^2]: sGS 111.1.
@@ -596,29 +614,33 @@ nGS 44–116
 [^11]: Art. 8 des BG über die Fischerei vom 21. Juni 1991, SR 923.0.
 [^12]: Vgl. Art. 5 Abs. 2 und Art. 44 Abs. 2 BauG, sGS 731.1.
 [^13]: Art. 19 des BG über den Wald vom 4. Oktober 1991, SR 921.0.
-[^14]: Art. 12 des BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.0.
-[^15]: Art. 12a Abs. 2 des BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.0.
-[^16]: sGS 951.1.
-[^17]: Baudepartement; Art. 25 Bst. c GeschR, sGS 141.3.
-[^18]: sGS 735.1.
-[^19]: Art. 2 ff. EntG, sGS 735.1.
-[^20]: Art. 34 EntG, sGS 735.1.
-[^21]: Vgl. Art. 10 ff. BauG, sGS 731.1.
-[^22]: Vgl. Art. 1 ff. GGU, sGS 153.1.
-[^23]: Vom Eidg Justiz- und Polizeidepartement genehmigt am 4. September 2009; siehe Art. 962 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^24]: Art. 836 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+[^14]: Art. 38a GSchG, Art. 41d GSchV.
+[^15]: sGS 731.1.
+[^16]: Art. 12 des BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.0.
+[^17]: Art. 12a Abs. 2 des BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.0.
+[^18]: sGS 951.1.
+[^19]: Baudepartement; Art. 25 Bst. c GeschR, sGS 141.3.
+[^20]: sGS 735.1.
+[^21]: Art. 2 ff. EntG, sGS 735.1.
+[^22]: Art. 34 EntG, sGS 735.1.
+[^23]: Vgl. Art. 10 ff. BauG, sGS 731.1.
+[^24]: Vgl. Art. 1 ff. GGU, sGS 153.1.
 [^25]: Vom Eidg Justiz- und Polizeidepartement genehmigt am 4. September 2009; siehe Art. 962 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^26]: Baudepartement; Art. 25 Bst. c GeschR, sGS 141.3.
-[^27]: sGS 871.1.
-[^28]: sGS 421.1.
-[^29]: sGS 873.1.
-[^30]: sGS 383.1.
-[^31]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^32]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^33]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^34]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^26]: Art. 836 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+[^27]: Vom Eidg Justiz- und Polizeidepartement genehmigt am 4. September 2009; siehe Art. 962 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^28]: Baudepartement; Art. 25 Bst. c GeschR, sGS 141.3.
+[^29]: Art. 62b Abs. 1 und 3 GSchG, Art. 54b GSchV.
+[^30]: Art. 62b Abs. 2 GSchG, Art. 54b GSchV.
+[^31]: sGS 871.1.
+[^32]: sGS 421.1.
+[^33]: sGS 873.1.
+[^34]: sGS 383.1.
 [^35]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^36]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^37]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^38]: nGS 18–58 (sGS 734.11).
-[^39]: Art. 6 RIG, sGS 125.1.
+[^38]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^39]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^40]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^41]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^42]: nGS 18–58 (sGS 734.11).
+[^43]: Art. 6 RIG, sGS 125.1.
