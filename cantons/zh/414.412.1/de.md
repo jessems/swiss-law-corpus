@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.412.1"
 title: "Weisung zum Aufnahme- und Immatrikulationsverfahren an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2017-05-01"
-source: "https://zh.odat.ch/cc/414.412.1-097.html"
+version: "2017-10-01"
+source: "https://zh.odat.ch/cc/414.412.1-098.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22085"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -116,7 +116,9 @@ Diese Weisung regelt das Aufnahme- und Immatrikulationsverfahren für die Regels
 
 <sup>1</sup> Die Prüfung ist bestanden, wenn das ungerundete Mittel der Noten der Prüfungsfächer mindestens 4 und die Summe der Notenabweichungen von 4 nach unten nicht mehr als einen Punkt beträgt.
 
-<sup>2</sup> Die Aufnahmekommission erwahrt die Prüfungsnoten und entscheidet über das Bestehen der Aufnahmeprüfung.
+<sup>2</sup> Zudem muss die Note für das Bestehen der Aufnahmeprüfung für die Studiengänge Kindergarten-Unterstufe und Primarstufe in den Fächern Deutsch und Fremdsprache mindestens 4 betragen.[^4]
+
+<sup>3</sup> Die Aufnahmekommission erwahrt die Prüfungsnoten und entscheidet über das Bestehen der Aufnahmeprüfung.
 
 ###### § 11 Nichterscheinen und Prüfungsabbruch
 
@@ -216,9 +218,9 @@ Werden unerlaubte Mittel verwendet, gilt das gesamte Auswahlverfahren als nicht 
 
 Die Zulassung zum Studium für Quereinsteigende ist während zwei Jahren nach dem Zulassungsentscheid der Aufnahmekommission möglich. Die Frist kann durch die Ressortleitung Aufnahmeverfahren aus wichtigen Gründen erstreckt werden.
 
-# D. Zulassung zum konsekutiven Masterstudiengang Sekundarstufe I[^4]
+# D. Zulassung zum konsekutiven Masterstudiengang Sekundarstufe I[^5]
 
-###### § 22a[^4] Zulassung für Primarlehrpersonen
+###### § 22a[^5] Zulassung für Primarlehrpersonen
 
 <sup>1</sup> Zum konsekutiven Masterstudiengang Sekundarstufe I für Primarlehrpersonen zugelassen sind:
 
@@ -227,7 +229,7 @@ Die Zulassung zum Studium für Quereinsteigende ist während zwei Jahren nach de
 
 <sup>2</sup> Inhaberinnen und Inhaber eines altrechtlichen Lehrdiploms müssen zudem über eine mindestens dreijährige Unterrichtspraxis auf der Sekundarstufe I und/oder der Primarstufe bei einem Beschäftigungsgrad von mindestens 50 Stellenprozenten verfügen.
 
-###### § 22b[^4] Zulassung mit Fachbachelor
+###### § 22b[^5] Zulassung mit Fachbachelor
 
 <sup>1</sup> Zum konsekutiven Masterstudiengang Sekundarstufe I für Personen mit Fachbachelor zugelassen sind Inhaberinnen und Inhaber eines Bachelorabschlusses auf Hochschulstufe in mindestens einem Unterrichtsfach der Sekundarstufe I.
 
@@ -239,11 +241,11 @@ Die Zulassung zum Studium für Quereinsteigende ist während zwei Jahren nach de
 
 <sup>5</sup> Die Aufnahmekommission entscheidet, für welche Fächer die Zulassung gilt. Enthält der Hochschulabschluss nur ein Fach oder deckt er nur Teile eines Faches ab, legt sie den Umfang von Auflagen im fachlich-fachwissenschaftlichen Bereich fest, die während des Studiums an der PHZH zu erfüllen sind.
 
-# E.[^5] Immatrikulationsverfahren
+# E.[^6] Immatrikulationsverfahren
 
 ###### § 23 An- und Abmeldung
 
-<sup>1</sup> Das Immatrikulationsverfahren wird mit der schriftlichen Anmeldung eröffnet. Das Prorektorat Ausbildung legt die Termine sowie weitere Einzelheiten fest und veröffentlicht diese auf der Homepage. Abmeldungen sind schriftlich an die Kanzlei zu richten.[^5]
+<sup>1</sup> Das Immatrikulationsverfahren wird mit der schriftlichen Anmeldung eröffnet. Das Prorektorat Ausbildung legt die Termine sowie weitere Einzelheiten fest und veröffentlicht diese auf der Homepage. Abmeldungen sind schriftlich an die Kanzlei zu richten.[^6]
 
 <sup>2</sup> Eine verspätete Anmeldung kann nur unter Nachweis wichtiger Gründe erfolgen. Im Falle von Krankheit und Unfall ist ein ärztliches Zeugnis einzureichen.
 
@@ -273,7 +275,7 @@ Die Zulassung zum Studium für Quereinsteigende ist während zwei Jahren nach de
 
 <sup>5</sup> Für Unterlagen, die nicht in deutscher, französischer, italienischer oder englischer Sprache abgefasst sind, ist eine amtlich beglaubigte Übersetzung in einer der genannten Sprachen beizulegen.
 
-<sup>6</sup> Originale und beglaubigte Dokumente werden nach Verarbeitung der Anmeldung zurückgegeben.[^4]
+<sup>6</sup> Originale und beglaubigte Dokumente werden nach Verarbeitung der Anmeldung zurückgegeben.[^5]
 
 ###### § 25 Immatrikulation
 
@@ -315,5 +317,6 @@ Die Zulassung zum Studium für Quereinsteigende ist während zwei Jahren nach de
 [^1]: OS 71, 24; Begründung siehe ABl 2015-12-24.
 [^2]: Inkrafttreten: 1. März 2016.
 [^3]: LS 414.101.
-[^4]: Eingefügt durch B vom 22. Februar 2017 (OS 72, 178; ABl 2017-03-03). In Kraft seit 1. Mai 2017.
-[^5]: Fassung gemäss B vom 22. Februar 2017 (OS 72, 178; ABl 2017-03-03). In Kraft seit 1. Mai 2017.
+[^4]: Eingefügt durch B vom 22. Februar 2017 (OS 72, 178; ABl 2017-03-03). In Kraft seit 1. Oktober 2017.
+[^5]: Eingefügt durch B vom 22. Februar 2017 (OS 72, 178; ABl 2017-03-03). In Kraft seit 1. Mai 2017.
+[^6]: Fassung gemäss B vom 22. Februar 2017 (OS 72, 178; ABl 2017-03-03). In Kraft seit 1. Mai 2017.
