@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "821.5"
 title: "Gebührentarif für die Kantons- und Gemeindeverwaltung"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/81104/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/81107/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16405"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gebührentarif
 für die Kantons- und Gemeindeverwaltung 1
-vom 2. Mai 2000 (Stand 1. April 2016)
+vom 2. Mai 2000 (Stand 1. Oktober 2017)
 Die Regierung des Kantons St.Gallen
 erlässt
 in Anwendung von Art. 100 des Gesetzes über die Verwaltungsrechtspflege vom
@@ -127,7 +127,7 @@ Fr.
 4	(Fortsetzung …) Raumnutzung im Regierungsgebäude vom 7. Januar 2014, nGS 2014-025 (sGS
 141.81); Abschnitt II Ziff. 3 des VIII. Nachtrags zum GeschR vom 29. April 2014, nGS 2014-045
 (sGS 141.3); XI. Nachtrag vom 17. Juni 2014, nGS 2014-056; Abschnitt II Ziff. 2 der Jagdverordnung
-vom 19. Mai 2015, nGS 2015-064 (sGS 853.11).
+vom 19. Mai 2015, nGS 2015-064 (sGS 853.11); XII. Nachtrag vom 27. Juni 2017, nGS 2017-051.
 5	Die Gebühren verstehen sich ohne Mehrwertsteuer. Sofern eine Gebührenposition der Mehrwert­
 steuer unterliegt, wird die Gebühr um den Steuerbetrag erhöht.
 6
@@ -305,15 +305,7 @@ Fr.
 150.— bis 2300.—
 125.— bis 5000.—
 
-Baugesetz vom 6. Juni 1972 23
-
-20.14
-
-Anordnung einer Schutzmassnahme
-(Art. 101 Abs. 2)  . . . . . . . . . . . . . . . . . . . . . . .
-
-150.— bis 3000.—
-
+	…23
 Konkordat
 über die nicht eidgenössisch konzessionierten
 Luftseilbahnen und Skilifte
@@ -343,7 +335,7 @@ Behandlung eines Begnadigungsgesuches
 300.— bis 3000.—
 
 sGS 951.1.
-sGS 731.1.
+Titel und Nr. 20.14 aufgehoben durch XII. Nachtrag.
 sGS 712.1.
 sGS 962.1.
 Aufgehoben durch StPV.
@@ -1191,33 +1183,33 @@ F. Baudepartement
 
 Fr.
 
-Baugesetz vom 6. Juni 1972 108
+Planungs- und Baugesetz vom 5. Juli 2016 108, 109
 
-26.01	Genehmigung von Baureglement, Zonen-,
-Überbauungs- und Gestaltungsplänen sowie
-von Schutzordnungen (Art. 31)  . . . . . . . . . .
-26.02	
-Genehmigung von Baubewilligungen für
-Hochhäuser in Industriezonen (Art. 69 Abs. 3)
-26.03	Genehmigung von Ausnahmebewilligungen
-(Art. 77 Abs. 2)  . . . . . . . . . . . . . . . . . . . . . . . .
-26.04	Anhörung bei zonenkonformen Bauvorhaben
-ausserhalb der Bauzonen (Art. 87bis Abs. 1)
-26.05	Zustimmung zu einer Baubewilligung oder
+26.01110	Genehmigung von Rahmennutzungsplänen,
+Sondernutzungsplänen und Schutzverordnungen (Art. 38)  . . . . . . . . . . . . . . . . . . . . . .
+	…111
+26.03112	Genehmigung von Ausnahmebewilligungen
+(Art. 108 Abs. 4)  . . . . . . . . . . . . . . . . . . . . . . .
+	…113
+26.05114	Zustimmung zu einer Baubewilligung oder
 Verweigerung der Zustimmung ausserhalb
-der Bauzonen (Art. 87bis Abs. 2) . . . . . . . . . .
-26.06	
+der Bauzonen (Art. 112)  . . . . . . . . . . . . . . . .
 Vorbescheid im Bauermittlungsverfahren
-(Art. 91)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+26.06115	
+(Art. 145)  . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+26.07116	Teilentscheid (Art. 144) 7���������������������������������
+Verfahrenskoordination (Art. 133) 1��������������
+26.08117
 
 75.— bis 7200.—
-75.— bis 4400.—
 75.— bis 2900.—
-100.— bis 1000.—
+
 100.— bis 2000.—
 75.— bis 1500.—
+75.— bis 2000.—
+100.— bis 5000.—
 
-Strassengesetz vom 12. Juni 1988 109
+Strassengesetz vom 12. Juni 1988 118
 
 26.06.01	
 Genehmigung des Gemeindestrassenplans
@@ -1233,14 +1225,17 @@ Wasser auf Strassen (Art. 63)  . . . . . . . . . . . .
 26.06.04	Durchführung des Kostenverlegungsverfahrens (Art. 71)  . . . . . . . . . . . . . . . . . . . . . . . . .
 26.06.05.01	
 Verfügung über Strassenabstände, Sichtzonen, Zutrittsverbotslinien und Immissionsverbotslinien (Art. 102) . . . . . . . . . . . . . . . . .
-26.06.05.02	
-Genehmigung von kommunalen Bauvorschriften (Art. 102) . . . . . . . . . . . . . . . . . . . . .
-26.06.05.03	
-Erlass von Baulinien an Kantonsstrassen
-(Art. 102bis)  . . . . . . . . . . . . . . . . . . . . . . . . . .
-26.06.06	Ausnahmen von Strassenabstandsvorschriften (Art. 108)  . . . . . . . . . . . . . . . . . . . . . . . . .
 108 sGS 731.1.
-109 sGS 732.1.
+109 Geändert durch XII. Nachtrag.
+110 Geändert durch XII. Nachtrag.
+111 Nr. 26.02 aufgehoben durch XII. Nachtrag.
+112 Geändert durch XII. Nachtrag.
+113 Nr. 26.04 aufgehoben durch XII. Nachtrag.
+114 Geändert durch XII. Nachtrag.
+115 Geändert durch XII. Nachtrag.
+116 Eingefügt durch XII. Nachtrag.
+117 Eingefügt durch XII. Nachtrag.
+118 sGS 732.1.
 
 18
 
@@ -1250,25 +1245,33 @@ Erlass von Baulinien an Kantonsstrassen
 200.— bis 4000.—
 170.— bis 6900.—
 200.— bis 4000.—
-200.— bis 4000.—
-200.— bis 4000.—
-200.— bis 6000.—
 
 821.5
 Nr.
 
+Fr.
+
+26.06.05.02	
+Genehmigung von kommunalen Bauvorschriften (Art. 102) . . . . . . . . . . . . . . . . . . . . .
+26.06.05.03	
+Erlass von Baulinien an Kantonsstrassen
+(Art. 102bis)  . . . . . . . . . . . . . . . . . . . . . . . . . .
+26.06.06	Ausnahmen von Strassenabstandsvorschriften (Art. 108)  . . . . . . . . . . . . . . . . . . . . . . . . .
+
+200.— bis 4000.—
+200.— bis 4000.—
+200.— bis 6000.—
+
 Gesetz über die Gewässernutzung
-vom 5. Dezember 1960 110
+vom 5. Dezember 1960 119
 Vollzugsverordnung
 zum Gesetz über die Gewässernutzung
-vom 17. Oktober 1961 111
+vom 17. Oktober 1961 120
 
 26.10	Zustimmung zur Übertragung einer Bewilligung (Art. 5 Abs. 2)  . . . . . . . . . . . . . . . . . . . .
 26.11	Bewilligung zur Änderung der Nutzungsart
 oder zum Umbau oder zur Erweiterung
 der Nutzungsanlagen (Art. 6)  . . . . . . . . . . . .
-
-Fr.
 
 230.— bis
 
@@ -1276,7 +1279,7 @@ Fr.
 
 230.— bis 3500.—
 
-Wasserbaugesetz vom 23. März 1969 112
+Wasserbaugesetz vom 23. März 1969 121
 
 26.15	Bewilligung zur Erstellung, Änderung oder
 Beseitigung von Bauwerken sowie andere
@@ -1290,30 +1293,29 @@ Bewilligung zur Eindeckung eines öffentlichen Gewässers (Art. 51 Abs. 1)  . . 
 130.— bis 2500.—
 
 Bundesgesetz über den Schutz der Gewässer
-vom 24. Januar 1991 113, 114
+vom 24. Januar 1991 122, 123
 
-26.18115	
+26.18124	
 Verfügung von Sanierungsmassnahmen bei
 Wasserkraftanlagen (Art. 39 a und 43 a)  . . . . .
 
 500.— bis 20000.—
 
-…116
-
-110 sGS 751.1.
-111 sGS 751.11.
-112 sGS 734.11.
-113 SR 814.20.
-114 Eingefügt durch XI. Nachtrag.
-115 Eingefügt durch XI. Nachtrag.
-116	Titel und Nr. 26.20 aufgehoben durch V zum EG zur eidg Umweltschutzgesetzgebung.
+…125
+119 sGS 751.1.
+120 sGS 751.11.
+121 sGS 734.11.
+122 SR 814.20.
+123 Eingefügt durch XI. Nachtrag.
+124 Eingefügt durch XI. Nachtrag.
+125	Titel und Nr. 26.20 aufgehoben durch V zum EG zur eidg Umweltschutzgesetzgebung.
 
 19
 
 821.5
 Nr.
 
-Vollzugsgesetz zur eidgenössischen Gewässerschutzgesetzgebung vom 11. April 1996 117, 118
+Vollzugsgesetz zur eidgenössischen Gewässerschutzgesetzgebung vom 11. April 1996 126, 127
 
 26.20.01	Einleitungs- und Versickerungsbewilligung
 (Art. 3, 3bis und 3ter)  . . . . . . . . . . . . . . . . . .
@@ -1328,7 +1330,7 @@ gemeinsame öffentliche Abwasseranlagen
 26.20.05	
 Entscheid über die Kostenanteile bei gemeinsamen Anlagen (Art. 8 Abs. 3)  . . . . . . .
 26.20.06 	Verfügung über die Mitbenützung von Abwasseranlagen (Art. 9 Abs. 2 und 4)  . . . . . . .
-26.20.06.01119	Überwachung von Abwasseranlagen (Art. 10)1
+26.20.06.01128	Überwachung von Abwasseranlagen (Art. 10)1
 26.20.07	Verfügung betreffend Lagerung und Untersuchung von Klärschlamm (Art. 12 Abs. 1) . . .
 26.20.08	Verfügung bei zu hohem Schadstoffgehalt
 im Klärschlamm (Art. 12 Abs. 2)  . . . . . . . . .
@@ -1344,9 +1346,9 @@ Kontrolle von Anlagen (Art. 25) . . . . . . . . . .
 26.20.15	Bewilligung in besonders gefährdeten Bereichen (Art. 28) . . . . . . . . . . . . . . . . . . . . . . . . .
 26.20.15.01	
 Bewilligung von Bohrungen und erheblichen Grabungen (Art. 28bis)  . . . . . . . . . . .
-117 sGS 752.2.
-118	Fassung gemäss X. Nachtrag.
-119	Eingefügt durch XI. Nachtrag.
+126 sGS 752.2.
+127	Fassung gemäss X. Nachtrag.
+128	Eingefügt durch XI. Nachtrag.
 
 20
 
@@ -1397,9 +1399,9 @@ von Anlagen mit wassergefährdenden Flüssigkeiten (Art. 35 Abs. 1 Bst. a)  . . 
 der für die Gewässerschutzbereiche A u und
 A o zulässigen Höchstmengen (Art. 35 Abs. 1
 Bst. b)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  300.— bis 5000.—
-26.20.23120
+26.20.23129
 …
-26.20.24121 	Verfügung von Massnahmen bezüglich Anlagen mit wassergefährdenden Flüssigkeiten
+26.20.24130 	Verfügung von Massnahmen bezüglich Anlagen mit wassergefährdenden Flüssigkeiten
 (Art. 35ter)  . . . . . . . . . . . . . . . . . . . . . . . . . . .  100.— bis 1000.—
 26.20.25	
 Verfügung zusätzlicher Massnahmen am
@@ -1417,8 +1419,8 @@ Umsetzung einer Schutz- und Nutzungsplanung (Art. 39bis ff.) . . . . . . . . . .
 26.20.27	Verfügung von Sanierungsmassnahmen nach
 Art. 80 ff. des eidgenössischen Gewässerschutzgesetzes  . . . . . . . . . . . . . . . . . . . . . . . .  100.— bis 15000.—
 
-120 Aufgehoben durch II. Nachtrag zur GSchVV.
-121 Geändert durch II. Nachtrag zur GSchVV.
+129 Aufgehoben durch II. Nachtrag zur GSchVV.
+130 Geändert durch II. Nachtrag zur GSchVV.
 
 21
 
@@ -1448,11 +1450,11 @@ und anderem Material (Art. 45 Abs. 1) . . . . .
 500.— bis 5000.—
 500.— bis 25000.—
 
-…122
+…131
 Verordnung
 zum Vollzugsgesetz zur eidgenössischen
 Gewässerschutzgesetzgebung
-vom 21. Januar 1997 123
+vom 21. Januar 1997 132
 
 26.21.18
 
@@ -1462,9 +1464,9 @@ Verfügung vorsorglicher Massnahmen (Art. 6)
 
 Verordnung
 über den Materialbezug aus öffentlichen
-Gewässern vom 12. Dezember 1960 124
+Gewässern vom 12. Dezember 1960 133
 Bundesgesetz über die Nationalstrassen
-vom 8. März 1960 125
+vom 8. März 1960 134
 
 26.25	
 Bewilligung von baulichen Massnahmen
@@ -1476,10 +1478,10 @@ innerhalb der Baulinien (Art. 24) . . . . . . . . .
 200.— bis 6000.—
 250.— bis 6000.—
 
-122	Titel und Nr. 26.21.13 aufgehoben durch V zum EG zur eidg Umweltschutzgesetzgebung.
-123 sGS 752.21.
-124 sGS 751.13.
-125 SR 725.11.
+131	Titel und Nr. 26.21.13 aufgehoben durch V zum EG zur eidg Umweltschutzgesetzgebung.
+132 sGS 752.21.
+133 sGS 751.13.
+134 SR 725.11.
 
 22
 
@@ -1487,14 +1489,14 @@ innerhalb der Baulinien (Art. 24) . . . . . . . . .
 Nr.
 
 Bundesgesetz über den Umweltschutz
-vom 7. Oktober 1983 126, 127
+vom 7. Oktober 1983 135, 136
 
-26.27 128	Einsichtgabe oder Auskunft über Umweltinformationen (Art. 10 g)  . . . . . . . . . . . . . . .
+26.27 137	Einsichtgabe oder Auskunft über Umweltinformationen (Art. 10 g)  . . . . . . . . . . . . . . .
 Verfügung über die Kostenverteilung
-26.27.01129	
+26.27.01138	
 (Art. 32 d)  . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-26.27.02130	Verfügung über Sicherstellung der Kostendeckung (Art. 32 dbis) . . . . . . . . . . . . . . . . . . .
-131
+26.27.02139	Verfügung über Sicherstellung der Kostendeckung (Art. 32 dbis) . . . . . . . . . . . . . . . . . . .
+140
 26.27.03 	Bewilligung für Veräusserung oder Teilung
 (Art. 32 dbis) . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -1505,22 +1507,22 @@ Fr.
 100.— bis  6 000.—
 100.— bis 20 000.—
 
-Einführungsgesetz zur eidgenössischen Umweltschutzgesetzgebung vom 19. April 2011 132, 133
+Einführungsgesetz zur eidgenössischen Umweltschutzgesetzgebung vom 19. April 2011 141, 142
 
-26.30134	
+26.30143	
 Emissions- und Immissionsmessungen sowie
 Emissions- und Immissionskontrollen (Art. 24)	
 nach Aufwand
 
-26.31135	Überprüfung und Beurteilung von Gesuchsunterlagen für die Errichtung und Änderung
+26.31144	Überprüfung und Beurteilung von Gesuchsunterlagen für die Errichtung und Änderung
 von Anlagen mit nicht ionisierender Strahlung (Art. 36)  . . . . . . . . . . . . . . . . . . . . . . . . .
-26.32 136	Anhörung bei Vorschriften auf dem Gebiet
+26.32 145	Anhörung bei Vorschriften auf dem Gebiet
 des Umweltschutzes (Art. 6) . . . . . . . . . . . . .
 Verfügung über Luftreinhaltemassnahmen
-26.33 137	
+26.33 146	
 (Art. 24 und 27) . . . . . . . . . . . . . . . . . . . . . . .
 Verfügung über Lärmschutzmassnahmen
-26.34 138	
+26.34 147	
 (Art. 29 und 31)  . . . . . . . . . . . . . . . . . . . . . . .
 
 (SIA-Zeittafel zuzüglich
@@ -1531,22 +1533,22 @@ Spesen)
 100.— bis 20 000.—
 100.— bis 10 000.—
 
-…139
+…148
 
-126 SR 814.01.
-127 Eingefügt durch XI. Nachtrag.
-128 Eingefügt durch XI. Nachtrag.
-129 Eingefügt durch XI. Nachtrag.
-130 Eingefügt durch XI. Nachtrag.
-131 Eingefügt durch XI. Nachtrag.
-132 sGS 672.1.
-133 Fassung gemäss X. Nachtrag.
-134	Eingefügt durch V zum EG zur eidg Umweltschutzgesetzgebung.
-135 Eingefügt durch X. Nachtrag.
+135 SR 814.01.
 136 Eingefügt durch XI. Nachtrag.
 137 Eingefügt durch XI. Nachtrag.
 138 Eingefügt durch XI. Nachtrag.
-139	Nr. 26.35 und 26.36 aufgehoben durch V zum EG zur eidg Umweltschutzgesetzgebung.
+139 Eingefügt durch XI. Nachtrag.
+140 Eingefügt durch XI. Nachtrag.
+141 sGS 672.1.
+142 Fassung gemäss X. Nachtrag.
+143	Eingefügt durch V zum EG zur eidg Umweltschutzgesetzgebung.
+144 Eingefügt durch X. Nachtrag.
+145 Eingefügt durch XI. Nachtrag.
+146 Eingefügt durch XI. Nachtrag.
+147 Eingefügt durch XI. Nachtrag.
+148	Nr. 26.35 und 26.36 aufgehoben durch V zum EG zur eidg Umweltschutzgesetzgebung.
 
 23
 
@@ -1555,18 +1557,18 @@ Nr.
 
 Fr.
 
-26.37 140	Verfügung über Massnahmen zum Schutz
+26.37 149	Verfügung über Massnahmen zum Schutz
 vor Erschütterungen (Art. 34)  . . . . . . . . . . .  100.— bis  6 000.—
 Abfallrechtliche Betriebsbewilligung (Art. 48)3 300.— bis 20 000.—
-26.38 141
+26.38 150
 Bodenschutzmassnahmen (Art. 52) 1�������������� 100.— bis  6 000.—
-26.39 142
-…143
-…144
+26.39 151
+…152
+…153
 Verordnung über den Verkehr mit Abfällen
-vom 22. Juni 2005 145, 146
+vom 22. Juni 2005 154, 155
 
-26.60 147	
+26.60 156	
 Bewilligung für die Entgegennahme von
 Abfällen (Art. 1 in Verbindung mit Art. 8 der
 eidgenössischen Verordnung über den Verkehr mit Abfällen)  . . . . . . . . . . . . . . . . . . . . .
@@ -1574,11 +1576,11 @@ eidgenössischen Verordnung über den Verkehr mit Abfällen)  . . . . . . . . . 
 170.— bis 3500.—
 
 Technische Verordnung über Abfälle
-vom 10. Dezember 1990 148
+vom 10. Dezember 1990 157
 
-26.62.01149
-26.62.02150
-26.62.03151
+26.62.01158
+26.62.02159
+26.62.03160
 
 Errichtungsbewilligung (Art. 25) 1������������������
 Betriebsbewilligung (Art. 27) 5������������������������
@@ -1590,7 +1592,7 @@ Betriebsbewilligung (Art. 27) 5�����������������
 300.– bis 40000.—
 
 Verordnung über den Schutz vor Störfällen
-vom 27. Februar 1991 152
+vom 27. Februar 1991 161
 
 26.63.01	Unterstellung unter die Störfallverordnung
 (Art. 1)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -1609,19 +1611,19 @@ Zusätzliche Sicherheitsmassnahmen (Art. 8)
 100.— bis 20000.—
 100.— bis 30000.—
 
-140 Eingefügt durch XI. Nachtrag.
-141 Eingefügt durch XI. Nachtrag.
-142 Eingefügt durch XI. Nachtrag.
-143	Titel und Nrn. 26.41 bis 26.43 aufgehoben durch V zum EG zur eidg Umweltschutzgesetzgebung.
-144 Titel und Nrn. 26.51 bis 26.57 aufgehoben durch V zum EG zur eidg Chemikaliengesetzgebung.
-145 SR 814.610.
-146 Eingefügt durch V zum EG zur eidg Chemikaliengesetzgebung.
-147 Eingefügt durch V zum EG zur eidg Chemikaliengesetzgebung.
-148 SR 814.600.
-149	Geändert durch V zum EG zur eidg Umweltschutzgesetzgebung.
-150	Geändert durch V zum EG zur eidg Umweltschutzgesetzgebung.
-151	Geändert durch V zum EG zur eidg Umweltschutzgesetzgebung.
-152 SR 814.012.
+149 Eingefügt durch XI. Nachtrag.
+150 Eingefügt durch XI. Nachtrag.
+151 Eingefügt durch XI. Nachtrag.
+152	Titel und Nrn. 26.41 bis 26.43 aufgehoben durch V zum EG zur eidg Umweltschutzgesetzgebung.
+153 Titel und Nrn. 26.51 bis 26.57 aufgehoben durch V zum EG zur eidg Chemikaliengesetzgebung.
+154 SR 814.610.
+155 Eingefügt durch V zum EG zur eidg Chemikaliengesetzgebung.
+156 Eingefügt durch V zum EG zur eidg Chemikaliengesetzgebung.
+157 SR 814.600.
+158	Geändert durch V zum EG zur eidg Umweltschutzgesetzgebung.
+159	Geändert durch V zum EG zur eidg Umweltschutzgesetzgebung.
+160	Geändert durch V zum EG zur eidg Umweltschutzgesetzgebung.
+161 SR 814.012.
 
 24
 
@@ -1630,7 +1632,7 @@ Nr.
 
 Verordnung
 zum eidgenössischen Rohrleitungsgesetz
-vom 21. September 1993 153
+vom 21. September 1993 162
 
 26.64.01
 Bewilligung für den Bau (Art. 1 Abs. 1)  . . . .
@@ -1647,22 +1649,22 @@ Fr.
 
 Verordnung
 über die Umweltverträglichkeitsprüfung
-vom 19. Oktober 1988 154
+vom 19. Oktober 1988 163
 
 26.65	Stellungnahmen der Umweltschutzfachstelle
 (Art. 13)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 500.— bis 30000.—
 
-Eisenbahngesetz vom 20. Dezember 1957 155, 156
+Eisenbahngesetz vom 20. Dezember 1957 164, 165
 
-26.66157
+26.66166
 
 S tellungnahme im Plangenehmigungsverfahren (Art. 18 d Abs. 1 und Art. 18 i Abs. 3) . . . .  1000.— bis 7000.—
 Bundesgesetz über Seilbahnen zur
-Personenbeförderung vom 23. Juni 2006 158, 159
+Personenbeförderung vom 23. Juni 2006 167, 168
 
-26.67160	
+26.67169	
 Stellungnahme im Plangenehmigungsverfahren (Art. 12 Abs. 1 und Art. 15 Abs. 6) . . . . . .
 
 500.— bis 3500.—
@@ -1670,24 +1672,24 @@ Stellungnahme im Plangenehmigungsverfahren (Art. 12 Abs. 1 und Art. 15 Abs. 6) .
 Bundesgesetz über Rohrleitungsanlagen zur
 Beförderung flüssiger oder gasförmiger
 Brenn- oder Treibstoffe (Rohrleitungsgesetz)
-vom 4. Oktober 1963161, 162
+vom 4. Oktober 1963170, 171
 
-26.68163	
+26.68172	
 Stellungnahme im Plangenehmigungsverfahren (Art. 21 b Abs. 1 und Art. 24 Abs. 3) . . . . .
 
 500.— bis 3500.—
 
-153 sGS 716.1.
-154 SR 814.011.
-155 SR 742.101.
-156 Eingefügt durch X. Nachtrag.
-157 Eingefügt durch X. Nachtrag.
-158 SR 743.01.
-159 Eingefügt durch X. Nachtrag.
-160 Eingefügt durch X. Nachtrag.
-161 SR 746.1.
-162 Eingefügt durch X. Nachtrag.
-163 Eingefügt durch X. Nachtrag.
+162 sGS 716.1.
+163 SR 814.011.
+164 SR 742.101.
+165 Eingefügt durch X. Nachtrag.
+166 Eingefügt durch X. Nachtrag.
+167 SR 743.01.
+168 Eingefügt durch X. Nachtrag.
+169 Eingefügt durch X. Nachtrag.
+170 SR 746.1.
+171 Eingefügt durch X. Nachtrag.
+172 Eingefügt durch X. Nachtrag.
 
 25
 
@@ -1696,9 +1698,9 @@ Nr.
 
 Bundesgesetz betreffend die elektrischen
 Schwach- und Starkstromanlagen
-(Elektrizitätsgesetz) vom 24. Juni 1902 164, 165
+(Elektrizitätsgesetz) vom 24. Juni 1902 173, 174
 
-26.69166
+26.69175
 
 S tellungnahme im Plangenehmigungsverfahren (Art. 16 d Abs. 1 und Art. 17 Abs. 3) . . . . .
 
@@ -1707,24 +1709,24 @@ Fr.
 500.— bis 3500.—
 
 Bundesgesetz über die Luftfahrt
-(Luftfahrtgesetz) vom 21. Dezember 1948 167, 168
+(Luftfahrtgesetz) vom 21. Dezember 1948 176, 177
 
-26.70169	
+26.70178	
 Stellungnahme im Plangenehmigungsverfahren (Art. 37 d Abs. 1 und Art. 37 i Abs. 3)  . . .
 
 800.— bis 8000.—
 
 Konkordat über die nicht eidgenössisch
 konzessionierten Luftseilbahnen und Skilifte
-vom 15. Oktober 1951 170
+vom 15. Oktober 1951 179
 Reglement
 über Bau und Betrieb der nicht eidgenössisch
 konzessionierten Seilbahnen und Skilifte
-vom 18. Oktober 1954 171
+vom 18. Oktober 1954 180
 Regierungsbeschluss
 über die Übertragung von Befugnissen
 der Regierung auf die Departemente
-vom 15. November 1966 172
+vom 15. November 1966 181
 
 26.71	
 Bau- und Betriebsbewilligung für Kleinskilifte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -1732,15 +1734,15 @@ Bau- und Betriebsbewilligung für Kleinskilifte . . . . . . . . . . . . . . . . 
 Verlängerung der Betriebsbewilligung für
 Kleinskilifte  . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-164 SR 734.0.
-165 Eingefügt durch X. Nachtrag.
-166 Eingefügt durch X. Nachtrag.
-167 SR 748.0.
-168 Eingefügt durch X. Nachtrag.
-169 Eingefügt durch X. Nachtrag.
-170 sGS 712.1.
-171 sGS 712.11.
-172 sGS 141.31.
+173 SR 734.0.
+174 Eingefügt durch X. Nachtrag.
+175 Eingefügt durch X. Nachtrag.
+176 SR 748.0.
+177 Eingefügt durch X. Nachtrag.
+178 Eingefügt durch X. Nachtrag.
+179 sGS 712.1.
+180 sGS 712.11.
+181 sGS 141.31.
 
 26
 
@@ -1752,15 +1754,15 @@ Nr.
 
 Bundesgesetz über die Nutzbarmachung
 der Wasserkräfte (Wasserrechtsgesetz)
-vom 22. Dezember 1916 173, 174
+vom 22. Dezember 1916 182, 183
 
 Fr.
 
-26.73175	
+26.73184	
 Stellungnahme im Verfahren für die Erteilung von Bundeskonzessionen (Art. 62 c Abs. 1
 und Art. 62 h Abs. 3)  . . . . . . . . . . . . . . . . . . . .  1200.— bis 7500.—
 Gesetz über die Gewässernutzung
-vom 5. Dezember 1960 176
+vom 5. Dezember 1960 185
 
 26.80	
 Verfügung für die wirtschaftliche Nutzung
@@ -1774,16 +1776,8 @@ Rückzug des Gesuches (Art. 34)  . . . . . . . . . .
 150.— bis 5000.—
 250.— bis 60000.—
 
-Gesetz über die Verfahrenskoordination
-in Bausachen vom 18. Juni 1998 177
-
-26.83
-
-Verfahrenskoordination (Art. 5)  . . . . . . . . .
-
-100.— bis 5000.—
-
-Altlasten-Verordnung vom 26. August 1998 178
+	…186
+Altlasten-Verordnung vom 26. August 1998 187
 
 26.84
 
@@ -1791,7 +1785,7 @@ Verfügungen nach Altlasten-Verordnung . . .
 
 100.— bis 20000.—
 
-Freisetzungsverordnung vom 25. August 1999 179
+Freisetzungsverordnung vom 25. August 1999 188
 
 26.90
 
@@ -1809,13 +1803,13 @@ Anhörung der kantonalen Fachstelle (Art. 20)
 100.— bis 5000.—
 100.— bis 10000.—
 
-173 SR 721.80.
-174 Eingefügt durch X. Nachtrag.
-175 Eingefügt durch X. Nachtrag.
-176 sGS 751.1.
-177 sGS 731.2.
-178 SR 814.680.
-179 SR 814.911.
+182 SR 721.80.
+183 Eingefügt durch X. Nachtrag.
+184 Eingefügt durch X. Nachtrag.
+185 sGS 751.1.
+186 Titel und Nr. 26.83 aufgehoben durch XII. Nachtrag.
+187 SR 814.680.
+188 SR 814.911.
 
 27
 
@@ -1823,7 +1817,7 @@ Anhörung der kantonalen Fachstelle (Art. 20)
 Nr.
 
 Einschliessungsverordnung
-vom 25. August 1999 180
+vom 25. August 1999 189
 
 26.95	Stellungnahme der kantonalen Fachstelle im
 Meldeverfahren (Art. 17) . . . . . . . . . . . . . . . .
@@ -1841,9 +1835,9 @@ Fr.
 100.— bis 10000.—
 100.— bis 10000.—
 
-G. Sicherheits- und Justizdepartement181
+G. Sicherheits- und Justizdepartement190
 Schweizerisches Obligationenrecht
-vom 30. März 1911 182
+vom 30. März 1911 191
 
 27.15	Bewilligung an öffentliche Lagerhalter zur
 Ausgabe von Warenpapieren (Art. 482)  . . . .
@@ -1856,7 +1850,7 @@ an Personen aus dem Ausland (Art. 406 c) . .
 
 Einführungsverordnung
 zum Bundesgesetz über den Strassenverkehr
-vom 20. November 1979 183
+vom 20. November 1979 192
 
 27.44	Bewilligung von Rennen mit Motorfahrzeugen (Art. 15 Abs. 1)  . . . . . . . . . . . . . . . . . . . .
 
@@ -1885,11 +1879,11 @@ Bewilligung von Betriebswegweisern (Art. 25)
 600.—
 600.—
 
-180 SR 814.912.
-181 Geändert durch VI. Nachtrag zum GeschR.
-182	BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationen­
+189 SR 814.912.
+190 Geändert durch VI. Nachtrag zum GeschR.
+191	BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationen­
 recht) vom 30. März 1911, SR 220.
-183 sGS 711.1.
+192 sGS 711.1.
 
 28
 
@@ -1912,9 +1906,9 @@ Bewilligung von Strassenreklamen (Art. 32)
 100.— bis 3000.—
 
 Privatdetektivverordnung
-vom 18. November 1980 184
+vom 18. November 1980 193
 
-27.52185	Erteilung oder Entzug der Bewilligung zur
+27.52194	Erteilung oder Entzug der Bewilligung zur
 Ausübung der Tätigkeit eines Privatdetektivs
 (Art. 2 und 11)  . . . . . . . . . . . . . . . . . . . . . . . .
 27.53
@@ -1925,7 +1919,7 @@ Abgabe des Privatdetektivausweises (Art. 7)
 
 Vollzugsverordnung zu den
 eidgenössischen Vorschriften über die Luftfahrt
-vom 22. März 1951 186
+vom 22. März 1951 195
 
 Polizeikommando / Strassenverkehrsund Schifffahrtsamt
 27.54	Entscheid über Einwendungen gegen Flugveranstaltungen und Aussenlandungen . . . .
@@ -1934,7 +1928,7 @@ Polizeikommando / Strassenverkehrsund Schifffahrtsamt
 
 600.—
 
-Polizeigesetz vom 10. April 1980 187
+Polizeigesetz vom 10. April 1980 196
 
 Kantonspolizei
 27.60	Ordnungsdienst bei privaten Veranstaltungen: je Polizeibeamter und halber Tag  . . . . .
@@ -1959,10 +1953,10 @@ je Polizeibeamter und halber Tag  . . . . . . . . .
 150.—
 250.—
 
-184 sGS 451.13.
-185 Fassung gemäss IX. Nachtrag.
-186 sGS 715.1.
-187 sGS 451.1.
+193 sGS 451.13.
+194 Fassung gemäss IX. Nachtrag.
+195 sGS 715.1.
+196 sGS 451.1.
 
 29
 
@@ -1978,7 +1972,7 @@ Anschlüsse von Gefahrenmeldeanlagen
 (Bankalarm, Brandmeldeanlagen):
 27.64.01	
 Grundgebühr (Aufschaltgebühr für Neuanschluss) . . . . . . . . . . . . . . . . . . . . . . . . . . . .  300.— bis 500.—
-27.64.02188
+27.64.02197
 Jahresgebühr je Anschluss 3���������������������������� 300.— bis 800.—
 27.64.03	Rückerstattung Jahresgebühr je Brandmeldeanlage an Feuerwehren  . . . . . . . . . . . . . . . . .  200.—
 27.64.04
@@ -2021,7 +2015,7 @@ Fahndung und Meldung des Fundortes . . . .
 10.— bis
 30.—
 27.66.02	Abschleppen, Überführen und Unterbringen nach tatsächlichen Kosten
-27.66.03 189 	Einstellung nach Ablauf der Abholfrist, je
+27.66.03 198 	Einstellung nach Ablauf der Abholfrist, je
 Monat . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  120.—
 27.67
 Polizeiliche Intervention:
@@ -2037,8 +2031,8 @@ Polizeilicher Gewahrsam: je Tag  . . . . . . . . .  110.—
 der Polizeiverordnung
 27.69.01–03	Bewilligung und Widerruf der Ausübung von
 Bewachungs-, Ordnungs- und Sicherheitsaufgaben
-188 Fassung gemäss IX. Nachtrag.
-189 Fassung gemäss VII. Nachtrag.
+197 Fassung gemäss IX. Nachtrag.
+198 Fassung gemäss VII. Nachtrag.
 
 30
 
@@ -2072,30 +2066,30 @@ Erneuerung der Bewilligung . . . . . . . . . . . . .
 
 400.—
 
-…190
-Zivilprozessgesetz vom 20. Dezember 1990 191
+…199
+Zivilprozessgesetz vom 20. Dezember 1990 200
 
 27.73	Entscheid über die Herausgabe von Akten
 oder die Erteilung von Auskünften  . . . . . . .
 Einführungsgesetz zur Schweizerischen
 Straf- und Jugendstrafprozessordnung
-vom 3. August 2010 192
+vom 3. August 2010 201
 
-27.74 193 	Entscheid über die Herausgabe von Akten
+27.74 202 	Entscheid über die Herausgabe von Akten
 oder die Erteilung von Auskünften (Art. 37)
 27.75	
 Entscheid über Entschädigungsbegehren
 (Art. 273)  . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Überweisungsverfügung (Art. 50 ff. 1��������������
-27.76 194
-27.77 195	Rekursentscheid (Art. 284 Abs. 2 und Art. 341)
+27.76 203
+27.77 204	Rekursentscheid (Art. 284 Abs. 2 und Art. 341)
 Anordnung einer Sicherungsmassnahme
-27.78 196	
+27.78 205	
 (Art. 59 Bst. a), Entscheid über Strafaufschub
 (Art. 59 Bst. e und f), Strafunterbruch oder
 Vollzugsöffnungen (Art. 59 Bst. g)  . . . . . . . .
 Bewilligung und Abbruch des tageweisen
-27.79 197	
+27.79 206	
 Vollzugs und der Halbgefangenschaft sowie
 Abbruch der gemeinnützigen Arbeit (Art. 59
 Bst. b, Art. 58 Bst. b)  . . . . . . . . . . . . . . . . . . . .
@@ -2110,32 +2104,32 @@ Bst. b, Art. 58 Bst. b)  . . . . . . . . . . . . . . . . . . . .
 
 500.—
 
-190 Titel und Nr. 27.71 aufgehoben durch VII. Nachtrag.
-191 sGS 961.2.
-192 sGS 962.1.
-193 Geändert durch StPV, sGS 962.11.
-194 Geändert durch StPV, sGS 962.11.
-195 Geändert durch StPV, sGS 962.11.
-196 Geändert durch StPV, sGS 962.11.
-197 Geändert durch StPV, sGS 962.11.
+199 Titel und Nr. 27.71 aufgehoben durch VII. Nachtrag.
+200 sGS 961.2.
+201 sGS 962.1.
+202 Geändert durch StPV, sGS 962.11.
+203 Geändert durch StPV, sGS 962.11.
+204 Geändert durch StPV, sGS 962.11.
+205 Geändert durch StPV, sGS 962.11.
+206 Geändert durch StPV, sGS 962.11.
 
 31
 
 821.5
 Nr.
 
-Kantonspolizei 198
+Kantonspolizei 207
 
 Fr.
 
-27.79.00 199	Die Kosten für die polizeilichen Ermittlungen werden grundsätzlich als Pauschale berechnet. In besonders aufwendigen Fällen
+27.79.00 208	Die Kosten für die polizeilichen Ermittlungen werden grundsätzlich als Pauschale berechnet. In besonders aufwendigen Fällen
 werden neben einer Grundgebühr zusätzliche Gebühren erhoben. Bei besonders kleinem Aufwand kann auf die Erhebung von
 Gebühren verzichtet werden.
 Fallpauschale oder Grundgebühr8������������������
 80.— bis 500.—
-27.79.01 200
+27.79.01 209
 Zusätzliche Gebühren
-27.79.02 201
+27.79.02 210
 27.79.02.01
 Skizze, Plan oder Bild durch Fachdienst  . . .  100.— bis 1100.—
 27.79.02.02
@@ -2149,12 +2143,12 @@ Technische Fahrzeugüberprüfung  . . . . . . . .  100.— bis 400.—
 27.79.02.06
 Komplexe Recherchen in Datensystemen  . .  100.— bis 400.—
 Fahrspesen
-27.79.03 202
+27.79.03 211
 27.79.03.01
 Benützung eines Motorfahrzeugs, je km  . . .
 1.—
 27.79.03.02	Benützung eines öffentlichen Verkehrsmittels  nach tatsächlichen Kosten
-27.79.04 203
+27.79.04 212
 Andere Aufwendungen
 27.79.04.01	Aufwendungen, die in diesem Tarif nicht aufgeführt sind, werden nach den tatsächlichen
 Kosten berechnet, wenn sie nach Art oder
@@ -2162,12 +2156,12 @@ Umfang aussergewöhnlich sind (z. B. Einsatz
 von Tauchern, eines Helikopters, spezieller
 Bergungsgeräte oder anderer technischer Einrichtungen).
 
-198 Eingefügt durch VII. Nachtrag.
-199 Eingefügt durch VII. Nachtrag.
-200 Eingefügt durch VII. Nachtrag.
-201 Eingefügt durch VII. Nachtrag.
-202 Eingefügt durch VII. Nachtrag.
-203 Eingefügt durch VII. Nachtrag.
+207 Eingefügt durch VII. Nachtrag.
+208 Eingefügt durch VII. Nachtrag.
+209 Eingefügt durch VII. Nachtrag.
+210 Eingefügt durch VII. Nachtrag.
+211 Eingefügt durch VII. Nachtrag.
+212 Eingefügt durch VII. Nachtrag.
 
 32
 
@@ -2181,10 +2175,10 @@ Eidgenössische Verordnung über den
 Zivilschutz vom 3. Dezember 2003 (ZSV)
 Einführungsgesetz zur Bundesgesetzgebung
 über den Zivilschutz vom 20. Juni 1996
-(EG zum BZG) 204
+(EG zum BZG) 213
 Verordnung zum Einführungsgesetz zur
 Bundesgesetzgebung über den Zivilschutz
-vom 1. Oktober 1996 (EV zum ZSG) 205
+vom 1. Oktober 1996 (EV zum ZSG) 214
 
 27.80	Prüfung und Genehmigung von Bau- und
 Erneuerungsprojekten für Anlagen der Zivilschutzorganisation sowie für öffentliche und
@@ -2220,8 +2214,8 @@ Fr.
 
 60.— bis 1150.—
 
-204 sGS 413.1.
-205 sGS 413.11.
+213 sGS 413.1.
+214 sGS 413.11.
 
 33
 
@@ -2254,10 +2248,10 @@ Bst. a BZG; Art. 17 EV zum ZSG)  . . . . . . . . .
 
 H. Amtsnotariate
 Schweizerisches Zivilgesetzbuch
-vom 10. Dezember 1907 (ZGB) 206
+vom 10. Dezember 1907 (ZGB) 215
 Einführungsgesetz
 zum Schweizerischen Zivilgesetzbuch
-vom 3. Juli 1911 / 22. Juni 1942 (EG) 207
+vom 3. Juli 1911 / 22. Juni 1942 (EG) 216
 
 30.01	
 Entgegennahme und Aufbewahrung einer
@@ -2274,8 +2268,8 @@ Grundgebühr . . . . . . . . . . . . . . . . . . . . . . . . .
 vor der Ausscheidung güterrechtlicher Ansprüche
 30.03.03	Zuschlag bei negativem Saldo oder geringem
 Aktivsaldo nach Aufwand, je Stunde  . . . . . .
-206 SR 210.
-207 sGS 911.1.
+215 SR 210.
+216 sGS 911.1.
 
 34
 
@@ -2430,10 +2424,10 @@ Aufwand, je Stunde  . . . . . . . . . . . . . . . . . . . .  150.—
 30.23	Anordnung betreffend Veröffentlichung und
 Verkauf des Versatzpfandes (Art. 910 ZGB)
 75.— bis
-30.24208	Hinterlegung eines Vorsorgeauftrags (Art. 361
+30.24217	Hinterlegung eines Vorsorgeauftrags (Art. 361
 Abs. 3 ZGB) . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-208	Eingefügt durch VESB.
+217	Eingefügt durch VESB.
 
 36
 
@@ -2454,7 +2448,7 @@ Fr.
 
 Schätzungskommission für Enteignungen
 
-Enteignungsgesetz vom 31. Mai 1984 209
+Enteignungsgesetz vom 31. Mai 1984 218
 
 31.01
 
@@ -2485,8 +2479,8 @@ die Regierung (Art. 29 Abs. 2 und Art. 33)  . .
 
 400.—
 
-Wildschadenschätzer 210
-Jagdgesetz vom 17. November 1994 211
+Wildschadenschätzer 219
+Jagdgesetz vom 17. November 1994 220
 
 31.07
 
@@ -2494,9 +2488,9 @@ Verfügung oder Entscheid  . . . . . . . . . . . . . .
 
 100.— bis 2000.—
 
-209 sGS 735.1.
-210 Fassung gemäss III. Nachtrag.
-211 sGS 853.1.
+218 sGS 735.1.
+219 Fassung gemäss III. Nachtrag.
+220 sGS 853.1.
 
 37
 
@@ -2512,18 +2506,18 @@ und Gemeinderatsschreiber
 (oder an ihrer Stelle zuständige Amtsstelle)
 
 Gesetz über das St.Galler Bürgerrecht
-vom 3. August 2010 (BRG) 212, 213
+vom 3. August 2010 (BRG) 221, 222
 
-50.00.01214	Entlassung aus dem Gemeindebürgerrecht
+50.00.01223	Entlassung aus dem Gemeindebürgerrecht
 (Art. 46 Abs. 3 BRG) . . . . . . . . . . . . . . . . . . . .
-50.00.02– 04 215	Erteilung des Gemeindebürgerrechts im Verfahren der Einbürgerung im Allgemeinen
+50.00.02– 04 224	Erteilung des Gemeindebürgerrechts im Verfahren der Einbürgerung im Allgemeinen
 (Art. 7 ff. BRG):
 50.00.02	– Schweizerinnen und Schweizer (je Gesuch)
 50.00.03	– Ausländerinnen und Ausländer (Einzelpersonen, einschliesslich unmündige Kinder)
-50.00.04 216	Ausländerinnen und Ausländer (Verheiratete
+50.00.04 225	Ausländerinnen und Ausländer (Verheiratete
 und eingetragene Partner, einschliesslich unmündige Kinder) . . . . . . . . . . . . . . . . . . . . . .
 Erteilung des Gemeindebürgerrechts im
-50.00.05 / 06 217	
+50.00.05 / 06 226	
 Verfahren der Besonderen Einbürgerung
 (Art. 36 ff. BRG):
 50.00.05	– Schweizerinnen und Schweizer (je Gesuch)
@@ -2547,28 +2541,28 @@ Verfahren der Besonderen Einbürgerung
 
 100.— bis 1400.—
 
-…218
+…227
 Einführungsgesetz zum Schweizerischen
-Zivilgesetzbuch vom 3. Juli 1911 / 22. Juni 1942219
+Zivilgesetzbuch vom 3. Juli 1911 / 22. Juni 1942228
 
 50.02	
 Amtsanzeige oder Mitteilung einer Gegenerklärung (Art. 35bis)  . . . . . . . . . . . . . . . . . .
 50.03
 Ausstellung eines Zeugnisses (Art. 35ter) . . .
-50.04 220
+50.04 229
 
 30.— bis
 7.— bis
 
-212 sGS 121.1.
-213 Geändert durch BRV.
-214 Geändert durch BRV.
-215 Geändert durch BRV.
-216 Geändert durch X. Nachtrag zur EV zum Schweizerischen Zivilgesetzbuch.
-217 Geändert durch BRV.
-218 Titel und Nr. 50.01 aufgehoben durch V. Nachtrag.
-219 sGS 911.1.
-220 Aufgehoben durch III. Nachtrag ZPV.
+221 sGS 121.1.
+222 Geändert durch BRV.
+223 Geändert durch BRV.
+224 Geändert durch BRV.
+225 Geändert durch X. Nachtrag zur EV zum Schweizerischen Zivilgesetzbuch.
+226 Geändert durch BRV.
+227 Titel und Nr. 50.01 aufgehoben durch V. Nachtrag.
+228 sGS 911.1.
+229 Aufgehoben durch III. Nachtrag ZPV.
 
 38
 
@@ -2579,10 +2573,10 @@ Ausstellung eines Zeugnisses (Art. 35ter) . . .
 Nr.
 
 Gesetz über Niederlassung und Aufenthalt
-vom 29. Januar 2013 221
+vom 29. Januar 2013 230
 
-50.08222
-50.09 223
+50.08231
+50.09 232
 
 Ausstellung eines Heimatausweises (Art. 19)1
 Verlängerung eines Heimatausweises (Art. 20)1
@@ -2592,10 +2586,10 @@ Fr.
 15.—
 10.—
 
-…224
+…233
 Vollzugsverordnung zur Gesetzgebung über
 die Lotterien und die gewerbsmässigen Wetten
-vom 17. Februar 1951 225
+vom 17. Februar 1951 234
 
 50.15–17
 
@@ -2615,7 +2609,7 @@ Fr. 40 000.–, wenigstens . . . . . . . . . . . . . . . . .  2000.—
 40.—
 
 Gastwirtschaftsgesetz
-vom 26. November 1995 226
+vom 26. November 1995 235
 
 50.20.01	Patent für einen Betrieb (Art. 7, Art. 10 Abs. 2,
 Art. 12 und Art. 13 Abs. 2)  . . . . . . . . . . . . . .
@@ -2630,13 +2624,13 @@ Wassern (Art. 23, 24 und 25) . . . . . . . . . . . . .
 50.— bis 1000.—
 20.— bis 2000.—
 
-221 sGS 453.1.
-222 Geändert durch V über die kantonale Einwohnerdatenplattform.
-223 Geändert durch V über die kantonale Einwohnerdatenplattform.
-224	Titel und Nr. 50.13 aufgehoben durch V zur Bundesgesetzgebung über die Ausweise für Schweizer
+230 sGS 453.1.
+231 Geändert durch V über die kantonale Einwohnerdatenplattform.
+232 Geändert durch V über die kantonale Einwohnerdatenplattform.
+233	Titel und Nr. 50.13 aufgehoben durch V zur Bundesgesetzgebung über die Ausweise für Schweizer
 Staatsangehörige.
-225 sGS 455.11.
-226 sGS 553.1.
+234 sGS 455.11.
+235 sGS 553.1.
 
 39
 
@@ -2644,7 +2638,7 @@ Staatsangehörige.
 Nr.
 
 Unterhaltungsgewerbegesetz
-vom 20. Juni 1985 227
+vom 20. Juni 1985 236
 
 50.22.01	Erteilung,Verweigerung und Entzug der Bewilligung (Art. 10, 15 und 16) . . . . . . . . . . . .
 besondere Verfügung von Schutzmassnahmen
@@ -2657,9 +2651,9 @@ Fr.
 15.— bis 1300.—
 
 Gesetz über Ruhetag und Ladenöffnung
-vom 29. Juni 2004 228
+vom 29. Juni 2004 237
 
-50.23 229
+50.23 238
 
 Verfügungen 3��������������������������������������������������
 
@@ -2668,7 +2662,7 @@ Verfügungen 3����������������������
 500.—
 
 Gesetz über Spielgeräte und Spiellokale
-vom 6. Juni 1982 230
+vom 6. Juni 1982 239
 
 50.24.00.01
 50.24.00.02
@@ -2685,25 +2679,21 @@ Verweigerung oder Entzug der Bewilligung
 30.— bis 130.—
 130.— bis 1300.—
 
-…231
-Baugesetz vom 6. Juni 1972 232
+…240
+Planungs- und Baugesetz vom 5. Juli 2016 241, 242
 
-50.24.01.02 233
-Bauanzeigen (Art. 82 Abs. 1) 2��������������������������
-Übermittlung einer Baueinsprache (Art. 84)2
-50.24.01.03 234
-50.24.02
-Baubewilligungen (Art. 87) . . . . . . . . . . . . . .
-50.24.03
-Abbruchbewilligung (Art. 79) . . . . . . . . . . . .
-50.24.04	Verlängerung der Geltungsdauer einer Bewilligung (Art. 88 Abs. 3) . . . . . . . . . . . . . . . .
-50.24.05	
+50.24.01.02 243
+Bauanzeigen (Art. 139 Abs. 1) 2������������������������
+50.24.01.03 244	Übermittlung einer Baueinsprache (Art. 156
+Abs. 1)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Baubewilligungen (Art. 146 und 149)1������������
+50.24.02 245
+Abbruchbewilligung (Art. 146)1����������������������
+50.24.03 246
+50.24.04 247	Verlängerung der Geltungsdauer einer Bewilligung (Art. 148)  . . . . . . . . . . . . . . . . . . . .
 Vorbescheid im Bauermittlungsverfahren
-(Art. 90 Abs. 1)  . . . . . . . . . . . . . . . . . . . . . . . .
-50.24.06
-Anordnung von Schutzmassnahmen (Art. 99)
-50.24.08	Verfügung auf Behebung des rechtswidrigen
-Zustandes (Art. 130)  . . . . . . . . . . . . . . . . . . .
+50.24.05 248	
+(Art. 145)  . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 20.—
 20.—
@@ -2711,25 +2701,40 @@ Zustandes (Art. 130)  . . . . . . . . . . . . . . . . . . .
 100.— bis 2000.—
 100.— bis 2000.—
 100.— bis 5000.—
-100.— bis 5000.—
-100.— bis 10000.—
 
-227 sGS 554.4.
-228 sGS 552.1; geändert durch V zum G über Ruhetag und Ladenöffnung.
-229 Geändert durch V zum G über Ruhetag und Ladenöffnung.
-230 sGS 554.3.
-231	Titel und Nrn. 50.24.00.06 bis 50.24.00.09 aufgehoben durch V zum EG zur eidg Umweltschutz­
+236 sGS 554.4.
+237 sGS 552.1; geändert durch V zum G über Ruhetag und Ladenöffnung.
+238 Geändert durch V zum G über Ruhetag und Ladenöffnung.
+239 sGS 554.3.
+240	Titel und Nrn. 50.24.00.06 bis 50.24.00.09 aufgehoben durch V zum EG zur eidg Umweltschutz­
 gesetzgebung.
-232 sGS 731.1.
-233 Fassung gemäss II. Nachtrag.
-234 Fassung gemäss II. Nachtrag.
+241 sGS 731.1.
+242 Geändert durch XII. Nachtrag.
+243 Geändert durch XII. Nachtrag.
+244 Geändert durch XII. Nachtrag.
+245 Geändert durch XII. Nachtrag.
+246 Geändert durch XII. Nachtrag.
+247 Geändert durch XII. Nachtrag.
+248 Geändert durch XII. Nachtrag.
 
 40
 
 821.5
 Nr.
 
-Strassengesetz vom 12. Juni 1988 235
+Fr.
+
+50.24.05.01249	Teilentscheid (Art. 144) 1���������������������������������
+50.24.06 250	Anordnung von Schutzmassnahmen (Art. 121
+ff. und Art. 128 f.) . . . . . . . . . . . . . . . . . . . . . .
+50.24.08 251	Verfügung auf Behebung des rechtswidrigen
+Zustandes (Art. 159)  . . . . . . . . . . . . . . . . . . .
+
+100.— bis 5000.—
+100.— bis 5000.—
+100.— bis 10000.—
+
+Strassengesetz vom 12. Juni 1988 252
 
 50.24.09	Verfügungen über Gemeingebrauch, gesteigerter Gemeingebrauch und Sondernutzung
 (Art. 20 bis 29)  . . . . . . . . . . . . . . . . . . . . . . . .
@@ -2741,8 +2746,6 @@ Wasser auf Strassen (Art. 63)  . . . . . . . . . . . .
 Verfügung über Strassenabstände, Sichtzonen, Zutrittsverbotslinien und Immissionsverbotslinien (Art. 102)  . . . . . . . . . . . . . . . .
 50.24.13	Ausnahmen von Strassenabstandsvorschriften (Art. 108)  . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Fr.
-
 150.— bis 10000.—
 150.— bis 1000.—
 170.— bis 6900.—
@@ -2751,7 +2754,7 @@ Fr.
 
 Einführungsverordnung
 zum Bundesgesetz über den Strassenverkehr
-vom 20. November 1979 236
+vom 20. November 1979 253
 
 50.29.02
 
@@ -2768,32 +2771,36 @@ höchstens  . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 60.— bis 5000.—
 100.—
 
-Wasserbaugesetz vom 23. März 1969 237
-
-50.32	Bewilligung zur Beschränkung oder Übertragung der Unterhaltspflicht an Gewässern
-(Art. 12)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-50.32.01	Entscheid über Streitigkeiten über die Unterhaltspflicht (Art. 13)  . . . . . . . . . . . . . . . . . . .
-
-70.— bis
-
-660.—
-
-70.— bis
-
-660.—
-
-235 sGS 732.1.
-236 sGS 711.1.
-237 sGS 734.11.
+249 Eingefügt durch XII. Nachtrag.
+250 Geändert durch XII. Nachtrag.
+251 Geändert durch XII. Nachtrag.
+252 sGS 732.1.
+253 sGS 711.1.
 
 41
 
 821.5
 Nr.
 
+Wasserbaugesetz vom 23. März 1969 254
+
+50.32	Bewilligung zur Beschränkung oder Übertragung der Unterhaltspflicht an Gewässern
+(Art. 12)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+50.32.01	Entscheid über Streitigkeiten über die Unterhaltspflicht (Art. 13)  . . . . . . . . . . . . . . . . . . .
+
+Fr.
+
+70.— bis
+
+660.—
+
+70.— bis
+
+660.—
+
 Vollzugsgesetz zur eidgenössischen
 Gewässerschutzgesetzgebung
-vom 11. April 1996 238, 239
+vom 11. April 1996 255, 256
 
 50.32.12.01	Einleitungs- und Versickerungsbewilligung
 (Art. 3bis und 3ter)  . . . . . . . . . . . . . . . . . . . .
@@ -2821,20 +2828,12 @@ Bewilligung, Abnahme, Sanierung (einschliesslich Mängelbehebung) und Stilllegun
 von Brennstofftanks im Gebäudeinnern und
 vorübergehend stationierten Tankanlagen
 (Art. 35 Abs. 2)  . . . . . . . . . . . . . . . . . . . . . . . .
-50.32.12.11.01240	Verfügung von Massnahmen bezüglich Anlagen mit wassergefährdenden Flüssigkeiten
-(Art. 35ter)  . . . . . . . . . . . . . . . . . . . . . . . . . . .
-50.32.12.12	Verfügung für das periodische Einsammeln
-von Treibgut (Art. 43 Abs. 2) . . . . . . . . . . . . .
-50.32.12.13	Verfügung der Gewässerschutzpolizei (Art. 49
-Abs. 1) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-238 sGS 752.2.
-239 Geändert durch Nachtrag zur GSchVV.
-240 Eingefügt durch II. Nachtrag zur GSchVV.
+254 sGS 734.11.
+255 sGS 752.2.
+256 Geändert durch Nachtrag zur GSchVV.
 
 42
-
-Fr.
 
 100.— bis 1000.—
 200.— bis 20000.—
@@ -2848,15 +2847,18 @@ Fr.
 20.— bis 2000.—
 
 100.— bis 2000.—
-100.— bis 1000.—
-100.— bis 1000.—
-100.— bis 20000.—
 
 821.5
 Nr.
 
 Fr.
 
+50.32.12.11.01257	Verfügung von Massnahmen bezüglich Anlagen mit wassergefährdenden Flüssigkeiten
+(Art. 35ter)  . . . . . . . . . . . . . . . . . . . . . . . . . . .
+50.32.12.12	Verfügung für das periodische Einsammeln
+von Treibgut (Art. 43 Abs. 2) . . . . . . . . . . . . .
+50.32.12.13	Verfügung der Gewässerschutzpolizei (Art. 49
+Abs. 1) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 50.32.12.14	
 Verfügung weitergehender Massnahmen
 (Art. 51)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -2864,15 +2866,18 @@ Verfügung weitergehender Massnahmen
 staatlicher Stellen übertragen werden, gelten
 die entsprechenden Nummern des Gebührentarifs auch für die politische Gemeinde.
 
+100.— bis 1000.—
+100.— bis 1000.—
+100.— bis 20000.—
 200.— bis 10000.—
 
 Eidgenössisches Schutzbautengesetz
-vom 4. Oktober 1963 (BMG) 241
+vom 4. Oktober 1963 (BMG) 258
 Eidgenössische Schutzbautenverordnung
-vom 27. November 1978 (BMV) 242
+vom 27. November 1978 (BMV) 259
 Verordnung zum Einführungsgesetz
 zur Bundesgesetzgebung über den Zivilschutz
-vom 1. Oktober 1996 (EV zum ZSG) 243
+vom 1. Oktober 1996 (EV zum ZSG) 260
 
 50.32.20	
 Anordnung der Zusammenlegung von
@@ -2907,9 +2912,10 @@ Abs. 2 BMV; Art. 39 Bst. c und d EV zum ZSG)
 
 600.—
 
-241 SR 520.2.
-242 SR 520.21.
-243 sGS 413.11.
+257 Eingefügt durch II. Nachtrag zur GSchVV.
+258 SR 520.2.
+259 SR 520.21.
+260 sGS 413.11.
 
 43
 
@@ -2917,10 +2923,10 @@ Abs. 2 BMV; Art. 39 Bst. c und d EV zum ZSG)
 Nr.
 
 Schweizerisches Zivilgesetzbuch
-vom 10. Dezember 1907 (ZGB) 244
+vom 10. Dezember 1907 (ZGB) 261
 Einführungsgesetz
 zum Schweizerischen Zivilgesetzbuch
-vom 3. Juli 1911 / 22. Juni 1942 (EG)245; 246
+vom 3. Juli 1911 / 22. Juni 1942 (EG)262; 263
 
 50.33
 …
@@ -2966,7 +2972,7 @@ Fr.
 30.—
 
 Schweizerisches Obligationenrecht
-vom 30. März 1911 247
+vom 30. März 1911 264
 
 50.55	Entgegennahme einer Vollmachturkunde
 zur Hinterlegung (Art. 36 Abs. 1)  . . . . . . . . .
@@ -2977,14 +2983,14 @@ Art. 1032)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Gebühren gemäss
 Nrn. 50.53 / 54
 
-…248
+…265
 
-244 SR 210.
-245 sGS 911.1.
-246 Fassung gemäss III. Nachtrag.
-247	BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationen­
+261 SR 210.
+262 sGS 911.1.
+263 Fassung gemäss III. Nachtrag.
+264	BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationen­
 recht) vom 30. März 1911, SR 220.
-248 Titel und Nr. 50.57 aufgehoben durch V. Nachtrag.
+265 Titel und Nr. 50.57 aufgehoben durch V. Nachtrag.
 
 44
 
@@ -2992,7 +2998,7 @@ recht) vom 30. März 1911, SR 220.
 Nr.
 
 Übertretungsstrafgesetz
-vom 13. Dezember 1984 249
+vom 13. Dezember 1984 266
 
 50.58	Verfügung über den Verkehr ausserhalb von
 Strassen (Art. 11 Abs. 3) . . . . . . . . . . . . . . . . .
@@ -3008,16 +3014,16 @@ Fr.
 660.—
 
 Verordnung über das Strahlen
-vom 27. Juni 1972 250
+vom 27. Juni 1972 267
 
 50.61	Bewilligung zum Wegnehmen oder zum Abbau von Mineralien und Kristallen (Art. 2
 und Art. 4 Abs. 2)  . . . . . . . . . . . . . . . . . . . . .
-…251
-…252
+…268
+…269
 50.64
 
-…253
-Energiegesetz vom 9. November 1989 254
+…270
+Energiegesetz vom 9. November 1989 271
 
 50.65
 
@@ -3025,79 +3031,79 @@ Verfügungen (Art. 24)  . . . . . . . . . . . . . . . . . .
 
 60.— bis 8300.—
 
-…255
+…272
 Bundesgesetz über den Umweltschutz
-vom 7. Oktober 1983 256, 257
+vom 7. Oktober 1983 273, 274
 
-50.67 258	Einsichtgabe oder Auskunft über Umweltinformationen (Art. 10 g)  . . . . . . . . . . . . . . .
+50.67 275	Einsichtgabe oder Auskunft über Umweltinformationen (Art. 10 g)  . . . . . . . . . . . . . . .
 
 100.— bis  2 000.—
 
-249 sGS 921.1.
-250 sGS 271.52.
-251	Titel und Nr. 50.62 aufgehoben durch V zum EG zur eidg Umweltschutzgesetzgebung.
-252 Titel und Nr. 50.63 aufgehoben durch V zum EG zur eidg Chemikaliengesetzgebung.
-253 Aufgehoben durch II. Nachtrag.
-254 sGS 741.1.
-255	Titel und Nr. 50.66 aufgehoben durch V zum EG zur eidg Umweltschutzgesetzgebung.
-256 SR 814.01.
-257 Eingefügt durch XI. Nachtrag.
-258 Eingefügt durch XI. Nachtrag.
+266 sGS 921.1.
+267 sGS 271.52.
+268	Titel und Nr. 50.62 aufgehoben durch V zum EG zur eidg Umweltschutzgesetzgebung.
+269 Titel und Nr. 50.63 aufgehoben durch V zum EG zur eidg Chemikaliengesetzgebung.
+270 Aufgehoben durch II. Nachtrag.
+271 sGS 741.1.
+272	Titel und Nr. 50.66 aufgehoben durch V zum EG zur eidg Umweltschutzgesetzgebung.
+273 SR 814.01.
+274 Eingefügt durch XI. Nachtrag.
+275 Eingefügt durch XI. Nachtrag.
 
 45
 
 821.5
 Nr.
 
-B. Kindes- und Erwachsenenschutzbehörde259
+B. Kindes- und Erwachsenenschutzbehörde276
 
 Fr.
 
 Schweizerisches Zivilgesetzbuch
-vom 10. Dezember 1907 (ZGB) 260
+vom 10. Dezember 1907 (ZGB) 277
 Einführungsgesetz
 zum Schweizerischen Zivilgesetzbuch
-vom 3. Juli 1911 / 22. Juni 1942 (EG) 261
+vom 3. Juli 1911 / 22. Juni 1942 (EG) 278
 
-51.01262	Abklärungsbericht an den Richter im Scheidungs- oder Trennungsverfahren . . . . . . . . .
+51.01279	Abklärungsbericht an den Richter im Scheidungs- oder Trennungsverfahren . . . . . . . . .
 Abklärungsbericht im Adoptions- und
-51.01.01263	
+51.01.01280	
 Namensänderungsverfahren (Art. 30 und
 268 a ZGB)  . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Vormerkung der Zustimmung der Eltern
-51.02.01264	
+51.02.01281	
 im Protokoll und Entscheid über das Absehen von der Zustimmung eines Elternteils
 (Art. 265 a und 265 d ZGB)  . . . . . . . . . . . . . .
-51.02.02265	Regelung des persönlichen Verkehrs (Art. 134
+51.02.02282	Regelung des persönlichen Verkehrs (Art. 134
 Abs. 4, Art. 273 ff. ZGB) . . . . . . . . . . . . . . . . .
-51.02.03266	Genehmigung von Unterhaltsverträgen und
+51.02.03283	Genehmigung von Unterhaltsverträgen und
 Vaterschaftsabklärungen (Art. 287 Abs. 1
 ZGB) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-51.02.03.05267	Zuteilung und Neuordnung der elterlichen
+51.02.03.05284	Zuteilung und Neuordnung der elterlichen
 Sorge und der gemeinsamen elterlichen
 Sorge (Art. 134 Abs. 3, Art. 298, Art. 298 a
 und Art. 315 b Abs. 2 ZGB)  . . . . . . . . . . . . . .
 …
-51.02.03.06 268
+51.02.03.06 285
 …
-51.02.04269
-51.03270	Anordnungen betreffend Schutz des Kindesvermögens (Art. 318 ff. ZGB)  . . . . . . . . . . . .
+51.02.04286
+51.03287	Anordnungen betreffend Schutz des Kindesvermögens (Art. 318 ff. ZGB)  . . . . . . . . . . . .
 …
-51.04271
+51.04288
 
-259	Geändert durch VESB.
-260 SR 210.
-261 sGS 911.1.
-262	Geändert durch VESB.
-263	Geändert durch VESB.
-264	Geändert durch VESB.
-265	Geändert durch VESB.
-266	Geändert durch VESB.
-267	Geändert durch VESB.
-268	Aufgehoben durch VESB.
-269	Aufgehoben durch VESB.
-270	Geändert durch VESB.
-271	Aufgehoben durch VESB.
+276	Geändert durch VESB.
+277 SR 210.
+278 sGS 911.1.
+279	Geändert durch VESB.
+280	Geändert durch VESB.
+281	Geändert durch VESB.
+282	Geändert durch VESB.
+283	Geändert durch VESB.
+284	Geändert durch VESB.
+285	Aufgehoben durch VESB.
+286	Aufgehoben durch VESB.
+287	Geändert durch VESB.
+288	Aufgehoben durch VESB.
 
 46
 
@@ -3118,33 +3124,33 @@ und Art. 315 b Abs. 2 ZGB)  . . . . . . . . . . . . . .
 821.5
 Nr.
 
-51.05272
+51.05289
 …
 Beschluss betreffend Anordnung einer
-51.06273	
+51.06290	
 Kindes- oder Erwachsenenschutzmassnahme
 (Art. 306 bis 312,Art. 324 f.,Art. 327 a,Art. 381,
 Art. 381, Art. 393 bis 398, Art. 426, Art. 437,
 Art. 544 Abs. 1bis ZGB, Art. 17 bis 19
-BG-HAÜ274)2����������������������������������������������������
-51.06.01275	Beschränkung der Handlungsfähigkeit oder
+BG-HAÜ291)2����������������������������������������������������
+51.06.01292	Beschränkung der Handlungsfähigkeit oder
 von vermögensbezogenen Zugriffsrechten
 (Art. 394 Abs. 2, Art. 395 Abs. 3 ZGB) . . . . . .
-51.06.02276	Ernennung eines Ersatzbeistandes (Art. 403
+51.06.02293	Ernennung eines Ersatzbeistandes (Art. 403
 ZGB) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-51.06.03277	Aufhebung von Massnahmen ohne Schlussrechnung  . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Übernahme und Übertragung einer Kin51.07278	
+51.06.03294	Aufhebung von Massnahmen ohne Schlussrechnung  . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Übernahme und Übertragung einer Kin51.07295	
 des- oder Erwachsenenschutzmassnahme
 (Art. 442 ZGB)  . . . . . . . . . . . . . . . . . . . . . . . .
-Verfahrensleitende Entscheide einschliess51.07.01279	
+Verfahrensleitende Entscheide einschliess51.07.01296	
 lich vorsorgliche Massnahmen (Art. 445
 ZGB) und Vollstreckung (Art. 450 g ZGB) . .
-51.08280	Anordnungen betreffend den Vorsorgeauftrag (Art. 363 und Art. 364, Art. 368 ZGB) . .
-51.08.01281	Anordnungen betreffend die Patientenverfügung (Art. 373 ZGB) . . . . . . . . . . . . . . . . . .
-Anordnungen betreffend das Vertretungs51.08.02282	
+51.08297	Anordnungen betreffend den Vorsorgeauftrag (Art. 363 und Art. 364, Art. 368 ZGB) . .
+51.08.01298	Anordnungen betreffend die Patientenverfügung (Art. 373 ZGB) . . . . . . . . . . . . . . . . . .
+Anordnungen betreffend das Vertretungs51.08.02299	
 recht (Art. 374 Abs. 3 und Art. 376 ZGB)  . . .
 Entscheid über bewegungseinschränkende
-51.08.03283	
+51.08.03300	
 Massnahmen (Art. 385 ZGB)  . . . . . . . . . . . .
 
 Fr.
@@ -3163,18 +3169,18 @@ Fr.
 200.— bis 4000.—
 100.— bis 2000.—
 
-272	Aufgehoben durch VESB.
-273	Geändert durch VESB.
-274 SR 211.221.31.
-275	Geändert durch VESB.
-276	Eingefügt durch VESB.
-277	Eingefügt durch VESB.
-278	Geändert durch VESB.
-279	Geändert durch VESB.
-280	Eingefügt durch VESB.
-281	Eingefügt durch VESB.
-282	Eingefügt durch VESB.
-283	Eingefügt durch VESB.
+289	Aufgehoben durch VESB.
+290	Geändert durch VESB.
+291 SR 211.221.31.
+292	Geändert durch VESB.
+293	Eingefügt durch VESB.
+294	Eingefügt durch VESB.
+295	Geändert durch VESB.
+296	Geändert durch VESB.
+297	Eingefügt durch VESB.
+298	Eingefügt durch VESB.
+299	Eingefügt durch VESB.
+300	Eingefügt durch VESB.
 
 47
 
@@ -3183,19 +3189,19 @@ Nr.
 
 Fr.
 
-51.08.04284	Zustimmung zur Sterilisation von Personen
+51.08.04301	Zustimmung zur Sterilisation von Personen
 unter umfassender Beistandschaft und
 dauernd Urteilsunfähiger (Art. 6 Abs. 2 Bst.b,
-Art. 7 Abs. 2 Bst. g und Art. 8 des Sterilisationsgesetzes285) 1������������������������������������������������������ 100.— bis 1000.—
-286
+Art. 7 Abs. 2 Bst. g und Art. 8 des Sterilisationsgesetzes302) 1������������������������������������������������������ 100.— bis 1000.—
+303
 51.09 	Aufnahme des Inventars (Art. 405 ZGB) 1������ 100.— bis 1500.—
 Anlagebewilligungen und Genehmigung
-51.10287	
+51.10304	
 von Vermögensverwaltungsverträgen (Art. 6,
-7 und 9 VBVV288)2�������������������������������������������� 200.— bis 4000.—
+7 und 9 VBVV305)2�������������������������������������������� 200.— bis 4000.—
 …
-51.11289
-51.12290	Berichts- und Rechnungskontrolle (Art. 415
+51.11306
+51.12307	Berichts- und Rechnungskontrolle (Art. 415
 und 425 ZGB:
 	Für Berichtsperiode bis zu zwei Jahren bis
 3 Promille des verwalteten Vermögens
@@ -3208,9 +3214,9 @@ verwaltete Vermögen mehr als Fr. 5000.–,
 so werden die ersten Fr. 5000.– bei der
 Gebührenfestsetzung mitberücksichtigt.
 …
-51.12.01291
+51.12.01308
 Aufsichtsrechtliche Massnahmen (Art. 415
-51.12.02292	
+51.12.02309	
 Abs. 3 und Art. 419 ZGB) . . . . . . . . . . . . . . .  		bis 1000.—
 51.13	Lohnverwaltung (auch wenn kein Vermögen
 vorhanden ist) von den Brutto-Einnahmen
@@ -3220,16 +3226,16 @@ Fr. 5000.– werden keine Gebühren erhoben.
 Betragen die jährlichen Brutto-Einnahmen
 mehr als Fr. 5000.–, so werden die ersten
 Fr. 5000.– bei der Gebührenfestsetzung mitberücksichtigt.
-284	Eingefügt durch VESB.
-285 SR 211.111.1.
-286	Geändert durch VESB.
-287	Eingefügt durch VESB.
-288	EidgV über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft
+301	Eingefügt durch VESB.
+302 SR 211.111.1.
+303	Geändert durch VESB.
+304	Eingefügt durch VESB.
+305	EidgV über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft
 vom 4. Juli 2012, SR 211.223.11.
-289	Aufgehoben durch VESB.
-290	Geändert durch VESB.
-291	Aufgehoben durch VESB.
-292	Eingefügt durch VESB.
+306	Aufgehoben durch VESB.
+307	Geändert durch VESB.
+308	Aufgehoben durch VESB.
+309	Eingefügt durch VESB.
 
 48
 
@@ -3238,21 +3244,21 @@ Nr.
 
 Fr.
 
-51.14293	Zustimmung zu Geschäften (Art. 288 Abs. 2
+51.14310	Zustimmung zu Geschäften (Art. 288 Abs. 2
 Ziff. 1, Art. 416 und 417 ZGB) . . . . . . . . . . . .  200.— bis 4000.—
-51.14.01294	Verfügung betreffend Aufhebung einer Beistandschaft (Art. 399 Abs. 2 und Art. 414
+51.14.01311	Verfügung betreffend Aufhebung einer Beistandschaft (Art. 399 Abs. 2 und Art. 414
 ZGB) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  200.— bis 1000.—
-Verwaltung des Erbvermögens eines Ver51.15295	
+Verwaltung des Erbvermögens eines Ver51.15312	
 schwundenen (Art. 548 ZGB; Art. 41
 EG-ZGB) je Jahr 5 Promille des Vermögens,
 mindestens . . . . . . . . . . . . . . . . . . . . . . . . . . .
 200.—
-51.16296	Begehren um Verschollenerklärung (Art. 550
+51.16313	Begehren um Verschollenerklärung (Art. 550
 ZGB; Art. 41 EG-ZGB) . . . . . . . . . . . . . . . . . .  200.— bis 1000.—
 
 C. Wechselnotar
 Schweizerisches Obligationenrecht
-vom 30. März 1911 297 (Art. 1034 bis 1041)
+vom 30. März 1911 314 (Art. 1034 bis 1041)
 
 52.01/ 02	Präsentation eines zum Protest angemeldeten Wechsels:
 52.01
@@ -3276,15 +3282,15 @@ Jede Präsentation bei einer Notadresse  . . . .
 35.—
 30.—
 
-D.298
+D.315
 
-293	Geändert durch VESB.
-294	Geändert durch VESB.
-295	Geändert durch VESB.
-296	Geändert durch VESB.
-297	BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationen­
+310	Geändert durch VESB.
+311	Geändert durch VESB.
+312	Geändert durch VESB.
+313	Geändert durch VESB.
+314	BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationen­
 recht) vom 30. März 1911, SR 220.
-298 Überschrift, Titel und Nrn. 53.03 / 04 aufgehoben durch II. Nachtrag zur BRV.
+315 Überschrift, Titel und Nrn. 53.03 / 04 aufgehoben durch II. Nachtrag zur BRV.
 
 49
 
@@ -3296,9 +3302,9 @@ E. Viehverschreibungsbeamter
 Fr.
 
 Schweizerisches Zivilgesetzbuch
-vom 10. Dezember 1907 (ZGB; Art. 885 Abs. 3) 299
+vom 10. Dezember 1907 (ZGB; Art. 885 Abs. 3) 316
 Verordnung betreffend die Viehverpfändung
-vom 30. Oktober 1917 (VvV) 300
+vom 30. Oktober 1917 (VvV) 317
 
 54.01
 Errichtungseintrag (Art. 9 VvV)  . . . . . . . . .
@@ -3331,7 +3337,7 @@ für jeden weiteren Kilometer  . . . . . . . . . . . .
 1.—
 —.70
 
-…301
+…318
 
 III. Beurkundungen und Beglaubigungen
 A. Öffentliche Beurkundungen
@@ -3339,22 +3345,22 @@ A. Öffentliche Beurkundungen
 (Zuständigkeit nach Art. 15 des Einführungsgeset-
 
 zes zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911 / 22. Juni 1942302)
+1911 / 22. Juni 1942319)
 
 Schweizerisches Zivilgesetzbuch
-vom 10. Dezember 1907 (ZGB) 303
+vom 10. Dezember 1907 (ZGB) 320
 
-60.01304
+60.01321
 Errichtung einer Stiftung (Art. 81 ZGB):
 	Ansätze je nach dem Stiftungskapital wie bei
 Nr. 60.13  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-299 SR 210.
-300 SR 211.423.1.
-301 Titel und Nr. 55.01 aufgehoben durch ZStV.
-302 sGS 911.11.
-303 SR 210.
-304 Fassung gemäss II. Nachtrag.
+316 SR 210.
+317 SR 211.423.1.
+318 Titel und Nr. 55.01 aufgehoben durch ZStV.
+319 sGS 911.11.
+320 SR 210.
+321 Fassung gemäss II. Nachtrag.
 
 50
 
@@ -3365,21 +3371,21 @@ Nr.
 
 Fr.
 
-60.02.01– 03305	
+60.02.01– 03322	
 Abschluss, Abänderung oder Aufhebung eines
-Ehevertrages (Art. 184 ZGB) oder eines Vermögensvertrages (Art. 25 PartG 306):
+Ehevertrages (Art. 184 ZGB) oder eines Vermögensvertrages (Art. 25 PartG 323):
 60.02.01
 mit Wechsel des Güterstandes  . . . . . . . . . . .
 60.02.02
 ohne Wechsel des Güterstandes  . . . . . . . . . .
 in Verbindung mit Erbvertrag und / oder
-60.02.03 307	
+60.02.03 324	
 Beurkundung nach Art. 49 Abs. 1 der Einführungsverordnung zum ZGB  . . . . . . . . . .
 60.03	Errichtung des Inventars über Vermögenswerte (Art. 195 a ZGB und Art. 197 alt ZGB)
 60.05	Begründung einer Gemeinderschaft (Art. 337
 ZGB) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Vorsorgeauftrag (Art. 361 Abs. 1 ZGB)1����������
-60.05.01308
+60.05.01325
 60.06	Öffentliche letztwillige Verfügung (Art. 499
 ZGB) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 60.07
@@ -3411,7 +3417,7 @@ der Nutzniessung (Art. 763 ZGB) . . . . . . . . .
 200.—
 
 Schweizerisches Obligationenrecht
-vom 30. März 1911 309
+vom 30. März 1911 326
 
 60.09
 Ersatz der Unterschrift (Art. 15) . . . . . . . . . .
@@ -3421,18 +3427,18 @@ Person (Art. 493 Abs. 2, 5 und 6), je Bürge
 1/2 Promille des Haftungsbetrages, im Rahmen von  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 60.12
 Verpfründungsvertrag (Art. 522 Abs. 1) . . . .
-60.13–18310 	Aktiengesellschaften und Gesellschaften mit
+60.13–18327 	Aktiengesellschaften und Gesellschaften mit
 beschränkter Haftung (Art. 620 ff. und 772 ff.):
 
 50.— bis 400.—
 300.— bis 1500.—
 
-305 Geändert durch X. Nachtrag zur EV zum Schweizerischen Zivilgesetzbuch.
-306 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare, SR 211.231.
-307 Fassung gemäss II. Nachtrag.
-308	Eingefügt durch VESB.
-309 SR 220.
-310 Fassung gemäss II. Nachtrag.
+322 Geändert durch X. Nachtrag zur EV zum Schweizerischen Zivilgesetzbuch.
+323 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare, SR 211.231.
+324 Fassung gemäss II. Nachtrag.
+325	Eingefügt durch VESB.
+326 SR 220.
+327 Fassung gemäss II. Nachtrag.
 
 51
 
@@ -3441,31 +3447,31 @@ Nr.
 
 Fr.
 
-60.13 311	Errichtung von Aktien-, Partizipations- oder
+60.13 328	Errichtung von Aktien-, Partizipations- oder
 Stammkapital:
 für die ersten Fr. 100 000.–  . . . . . . . . . . . . . .  350.—
 für je weitere volle Fr. 100 000.–  . . . . . . . . . .
 80.—
 höchstens  . . . . . . . . . . . . . . . . . . . . . . . . . . . .  15000.—
-60.14 312	Kapitalerhöhung, Fusion oder Kapitalherabsetzung, mindestens  . . . . . . . . . . . . . . . . . . .  350.—
+60.14 329	Kapitalerhöhung, Fusion oder Kapitalherabsetzung, mindestens  . . . . . . . . . . . . . . . . . . .  350.—
 	
 Im Übrigen wird die Gebühr gemäss
 Nr. 60.13 nach dem Betrag der Erhöhung
 oder Herabsetzung bemessen. Findet bei der
 Kapitalherabsetzung keine Rückzahlung statt,
 so wird die Gebühr um die Hälfte ermässigt.
-60.15313	Statutenänderungen, die das Kapital nicht
+60.15330	Statutenänderungen, die das Kapital nicht
 berühren  . . . . . . . . . . . . . . . . . . . . . . . . . . . .  200.— bis
-60.16 314	Stammeinlage-Übertragung 1�������������������������� 160.— bis
-60.17 315	Auflösungsbeschluss 2�������������������������������������� 200.— bis
-60.17.01316	Zuschlag zu Nrn. 60.13 bis 60.17, wenn die
+60.16 331	Stammeinlage-Übertragung 1�������������������������� 160.— bis
+60.17 332	Auflösungsbeschluss 2�������������������������������������� 200.— bis
+60.17.01333	Zuschlag zu Nrn. 60.13 bis 60.17, wenn die
 General- oder Gesellschaftsversammlung
 nicht am Sitz der Urkundsperson stattfindet,
 nach Aufwand, je Stunde  . . . . . . . . . . . . . . .  150.—
 höchstens  . . . . . . . . . . . . . . . . . . . . . . . . . . . .  1000.—
-60.18 317	Beschlüsse einer Gläubigerversammlung bei
+60.18 334	Beschlüsse einer Gläubigerversammlung bei
 Anleihensobligationen (Art. 6 der eidgenössischen Verordnung über die Gläubigergemeinschaft bei Anleihensobligationen vom
-9. Dezember 1949318) 3������������������������������������ 300.— bis
+9. Dezember 1949335) 3������������������������������������ 300.— bis
 
 2000.—
 3200.—
@@ -3475,21 +3481,21 @@ Anleihensobligationen (Art. 6 der eidgenössischen Verordnung über die Gläubig
 
 Vollzugsverordnung zur Gesetzgebung über
 die Lotterien und die gewerbsmässigen Wetten
-vom 17. Februar 1951 319
+vom 17. Februar 1951 336
 
 60.19
 
 Mitwirkung bei einer Ziehung (Art. 7)  . . . .
 
-311 Fassung gemäss II. Nachtrag.
-312 Fassung gemäss II. Nachtrag.
-313 Fassung gemäss II. Nachtrag.
-314 Fassung gemäss II. Nachtrag.
-315 Fassung gemäss II. Nachtrag.
-316 Eingefügt durch II. Nachtrag.
-317 Fassung gemäss II. Nachtrag.
-318 SR 221.552.1 (aufgehoben).
-319 sGS 455.11.
+328 Fassung gemäss II. Nachtrag.
+329 Fassung gemäss II. Nachtrag.
+330 Fassung gemäss II. Nachtrag.
+331 Fassung gemäss II. Nachtrag.
+332 Fassung gemäss II. Nachtrag.
+333 Eingefügt durch II. Nachtrag.
+334 Fassung gemäss II. Nachtrag.
+335 SR 221.552.1 (aufgehoben).
+336 sGS 455.11.
 
 52
 
@@ -3504,13 +3510,13 @@ Fr.
 
 Verordnung über die öffentliche
 Beurkundung und die Beglaubigung
-vom 2. November 2005 320, 321
-(Zuständigkeit nach Art. 35ter des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 3. Juli 1911 / 22. Juni 1942 322)
+vom 2. November 2005 337, 338
+(Zuständigkeit nach Art. 35ter des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 3. Juli 1911 / 22. Juni 1942 339)
 
-70.01323
+70.01340
 Beglaubigung einer Unterschrift (Art. 3 und 4)1
 70.03	Entgegennahme einer Legitimationsermächtigung zur Aufbewahrung (Art. 6)  . . . . . . . .
-70.04 324	Beglaubigung einer Abschrift oder Kopie, je
+70.04 341	Beglaubigung einer Abschrift oder Kopie, je
 Dokument  . . . . . . . . . . . . . . . . . . . . . . . . . . .
 wenigstens je Gebührenerhebung  . . . . . . . .
 
@@ -3524,7 +3530,7 @@ wenigstens je Gebührenerhebung  . . . . . . . .
 
 10.—
 
-Beglaubigungen durch die Staatskanzlei 325
+Beglaubigungen durch die Staatskanzlei 342
 70.05.01 / 02	Beglaubigung der Unterschrift von Gerichtsoder Verwaltungsbehörden:
 70.05.01
 ohne Apostille  . . . . . . . . . . . . . . . . . . . . . . . .
@@ -3545,18 +3551,18 @@ Bescheinigung über hängige Rechtsmittel . .
 
 II.
 1. Aufgehoben werden:
-a) der Gebührentarif für das Amt für Wirtschaft vom 15. Juni 1976 326;
-b) der Gebührentarif für die Staats- und Gemeindeverwaltung vom 4. Juli 1995 327.
+a) der Gebührentarif für das Amt für Wirtschaft vom 15. Juni 1976 343;
+b) der Gebührentarif für die Staats- und Gemeindeverwaltung vom 4. Juli 1995 344.
 2. Dieser Gebührentarif wird ab 1. Juli 2000 angewendet.
 
-320 sGS 151.51.
-321 Geändert durch Nachtrag zur V über die Raumnutzung im Regierungsgebäude.
-322 sGS 911.1.
-323 Fassung gemäss II. Nachtrag.
-324 Fassung gemäss II. Nachtrag.
-325 Geändert durch Nachtrag zur V über die Raumnutzung im Regierungsgebäude.
-326 nGS 34 –73 (sGS 511.7).
-327 nGS 33 –79 (sGS 821.5).
+337 sGS 151.51.
+338 Geändert durch Nachtrag zur V über die Raumnutzung im Regierungsgebäude.
+339 sGS 911.1.
+340 Fassung gemäss II. Nachtrag.
+341 Fassung gemäss II. Nachtrag.
+342 Geändert durch Nachtrag zur V über die Raumnutzung im Regierungsgebäude.
+343 nGS 34 –73 (sGS 511.7).
+344 nGS 33 –79 (sGS 821.5).
 
 53
 
