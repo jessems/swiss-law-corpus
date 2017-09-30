@@ -4,23 +4,22 @@ sr: "631.053"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/257"
 title: "Ordonnance du 4 avril 2007 régissant l’utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance par l’Office fédéral de la douane et de la sécurité des frontières"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-257-20070501-fr-pdf-a.pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20171001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-257-20171001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-régissant l’utilisation d’appareils de prises de vue,
-de relevé et d’autres appareils de surveillance
-par l’Administration fédérale des douanes
-
 631.053
-
-du 4 avril 2007 (Etat le 1er mai 2007)
+Ordonnance
+régissant l’utilisation d’appareils de prises de vue, de relevé
+et d’autres appareils de surveillance par l’Administration
+fédérale des douanes
+du 4 avril 2007 (Etat le 1er octobre 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 108, al. 2, de la loi du 18 mars 2005 sur les douanes (LD)1,
 arrête:
+
 Art. 1
 
 Objet
@@ -64,11 +63,6 @@ Domaine d’utilisation
 
 1 Les appareils visés à l’art. 2, al. 1, let. a à c, peuvent être utilisés:
 
-a.
-
-pour déceler à temps le franchissement illégal de la frontière par des personnes ou des risques pour la sécurité du trafic transfrontière (art. 108, al. 1,
-let. a, LD), sur le territoire douanier et dans les enclaves douanières suisses;
-
 RO 2007 1711
 1
 RS 631.0
@@ -76,9 +70,15 @@ RS 631.0
 1
 
 631.053
-b.
 
-Régime général
+Régime général douanier
+
+a.
+
+pour déceler à temps le franchissement illégal de la frontière par des personnes ou des risques pour la sécurité du trafic transfrontière (art. 108, al. 1,
+let. a, LD), sur le territoire douanier et dans les enclaves douanières suisses;
+
+b.
 
 pour des recherches de personnes, de véhicules et d’objets (art. 108, al. 1,
 let. b, LD), sur le territoire douanier et dans les enclaves douanières suisses.
@@ -145,23 +145,24 @@ Remise de relevés
 
 1 L’administration des douanes peut remettre les relevés dans des cas d’espèce:
 
-a.
-
 2
+
+Utilisation d’appareils de prises de vue, de relevé et d’autres appareils
+de surveillance par l’administration des douanes. O
+
+631.053
+
+a.
 
 en cas de franchissement illégal de la frontière par des personnes, à l’autorité
 fédérale compétente et aux autorités cantonales compétentes en matière de
 poursuite pénale;
 
-Utilisation d’appareils de prises de vue, de relevé et d’autres appareils
-de surveillance par l’administration des douanes
-
-631.053
-
 b.
 
 en cas de risques pour la sécurité du trafic transfrontière et de surveillance de
-dépôts francs sous douane, aux autorités administratives fédérales ou cantonales chargées de l’exécution des actes législatifs de la Confédération autres que douaniers et aux autorités fédérales ou cantonales compétentes en
+dépôts francs sous douane, aux autorités administratives fédérales ou cantonales chargées de l’exécution des actes législatifs de la Confédération
+autres que douaniers et aux autorités fédérales ou cantonales compétentes en
 matière de poursuite pénale;
 
 c.
@@ -204,9 +205,31 @@ c.
 
 les commandements de région gardes-frontière.
 
-2 La Direction générale des douanes se prononce sur la remise aux autorités étrangè-
+2 La Direction générale des douanes se prononce sur la remise aux autorités étran-
 
-res (art. 113 LD).
+gères (art. 113 LD).
+Art. 9a3
+
+Utilisation d’appareils fixes par les autorités policières
+
+1 Les appareils visés à l’art. 2, al. 1, let. a, qui sont installés de manière fixe peuvent
+
+être utilisés par les autorités policières compétentes sur le territoire du canton concerné.
+2
+3
+
+RS 170.32
+Introduit par l’art. 16 de l’O du 23 août 2017 sur le traitement des données dans l’AFD,
+en vigueur depuis le 1er oct. 2017 (RO 2017 4891).
+
+3
+
+631.053
+
+Régime général douanier
+
+2 Le traitement des données est régi par le droit cantonal de la protection des données. La conservation et la destruction des données sont régies par l’art. 7.
+
 Art. 10
 
 Droits des personnes concernées
@@ -214,21 +237,10 @@ Droits des personnes concernées
 1 Les droits des personnes concernées par les relevés, en particulier le droit d’accès
 
 aux données et le droit à leur destruction, sont régis par la loi fédérale du 19 juin
-1992 sur la protection des données3 et ses dispositions d’exécution.
+1992 sur la protection des données4 et ses dispositions d’exécution.
 2 Les demandes doivent être présentées à la Direction générale des douanes.
 
-2
-3
-
-RS 170.32
-RS 235.1
-
-3
-
-631.053
 Art. 11
-
-Régime général
 
 Mesures de sécurité
 
@@ -239,7 +251,7 @@ Art. 12
 Abrogation du droit en vigueur
 
 L’ordonnance du 26 octobre 1994 réglant la surveillance de la frontière verte au
-moyen d’appareils vidéo4 est abrogée.
+moyen d’appareils vidéo5 est abrogée.
 Art. 13
 
 Entrée en vigueur
@@ -247,7 +259,9 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er mai 2007.
 
 4
+5
 
 4
 
+RS 235.1
 [RO 1994 2471, 2005 1101]
