@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.21"
 title: "Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/79163/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/79165/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15932"
 format: "pdf"
 ---
@@ -15,9 +15,8 @@ Gemeinden, der öffentlich-rechtlichen
 Körperschaften und Anstalten und die
 Verantwortlichkeit der Behörden,
 Beamten und öffentlichen Angestellten
-und Arbeiter
-(Verantwortlichkeitsgesetz)
-Vom 26. Juni 1966 (Stand 1. Januar 2013)
+und Arbeiter (Verantwortlichkeitsgesetz)
+Vom 26. Juni 1966 (Stand 1. Oktober 2017)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 7 der Kantonsverfassung
@@ -48,15 +47,13 @@ Haftung des Gemeinwesens
 1
 Der Staat haftet für den Schaden, den ein Beamter in Ausübung seiner
 amtlichen Tätigkeit Dritten widerrechtlich mit oder ohne Verschulden zufügt.
+2
+Der Geschädigte kann Beamte nicht unmittelbar belangen.
 GS 83, 299
 
 1
 
 124.21
-2
-
-Der Geschädigte kann Beamte nicht unmittelbar belangen.
-
 § 3
 Ausschluss der Überprüfung
 1
@@ -86,9 +83,8 @@ Schadenersatz bei Tötung und Körperverletzung
 1
 Im Falle der Tötung eines Menschen sind die entstandenen Kosten, insbesondere diejenigen der Bestattung, zu ersetzen.
 2
-Ist der Tod nicht sofort eingetreten, so muss namentlich auch für die Kosten der versuchten Heilung und für die Nachteile der Arbeitsunfähigkeit
-Ersatz geleistet werden. Haben andere Personen durch die Tötung ihren
-Versorger verloren, so ist auch für diesen Schaden Ersatz zu leisten.
+Ist der Tod nicht sofort eingetreten, so muss namentlich auch für die
+Kosten der versuchten Heilung und für die Nachteile der Arbeitsunfähigkeit Ersatz geleistet werden. Haben andere Personen durch die Tötung ihren Versorger verloren, so ist auch für diesen Schaden Ersatz zu leisten.
 3
 Körperverletzung gibt dem Verletzten Anspruch auf Ersatz der Kosten sowie auf Entschädigung für die Nachteile gänzlicher oder teilweiser Arbeitsunfähigkeit, unter Berücksichtigung der Erschwerung des wirtschaftlichen
 Fortkommens.
@@ -99,16 +95,16 @@ vom Tag des Urteils an gerechnet, dessen Abänderung vorbehalten.
 § 9
 Leistung von Genugtuung
 1
-Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdigung der besonderen Umstände dem Verletzten oder den Angehörigen des Getöteten eine angemessene Geldsumme als Genugtuung zusprechen, sofern den Beamten ein Verschulden trifft.
+Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter
+Würdigung der besonderen Umstände dem Verletzten oder den Angehörigen des Getöteten eine angemessene Geldsumme als Genugtuung zusprechen, sofern den Beamten ein Verschulden trifft.
+2
+Wer in seinen persönlichen Verhältnissen verletzt wird, hat Anspruch auf
+Schadenersatz und, wo die besondere Schwere der Verletzung und des
+Verschuldens des Beamten es rechtfertigt, auch auf Genugtuung.
 
 2
 
 124.21
-Wer in seinen persönlichen Verhältnissen verletzt wird, hat Anspruch auf
-Schadenersatz und, wo die besondere Schwere der Verletzung und des
-Verschuldens des Beamten es rechtfertigt, auch auf Genugtuung.
-2
-
 § 10
 Haftung bei rechtmässigen polizeilichen Massnahmen
 1
@@ -150,6 +146,9 @@ Haftung gegenüber dem Staat
 1
 Die Beamten sind für den Schaden verantwortlich, den sie dem Staat
 durch vorsätzliche oder grobfahrlässige Verletzung der Dienstpflicht zufügen.
+2
+Obligationenrechtlich angestellte oder beauftragte Personen haften nach
+Privatrecht.
 
 1)
 
@@ -158,10 +157,6 @@ SR 272.
 3
 
 124.21
-Obligationenrechtlich angestellte oder beauftragte Personen haften nach
-Privatrecht.
-2
-
 § 14
 Rückgriff bei Haftung gegenüber Dritten
 1
@@ -206,14 +201,21 @@ Schwurgerichtes, des Kassationsgerichtes, des Verwaltungsgerichtes, des
 Versicherungsgerichtes und des Kantonalen Steuergerichtes steht die Geltendmachung des Anspruches dem Kantonsrat zu.*
 3
 Gegenüber Beamten der Gemeinde steht die Geltendmachung des Anspruches dem Gemeinderat, gegenüber den Mitgliedern des Gemeinderates der Gemeindeversammlung zu.
+4
+Gegenüber dem Personal der Pensionskasse Kanton Solothurn (PKSO)
+steht die Geltendmachung des Anspruches dem obersten Organ der PKSO
+zu. Die Kompetenz kann im Rahmen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni
+19823) delegiert werden.*
 
 1)
 2)
+3)
 
 4
 
 SR 272.
 Aufgehoben. Es gilt § 48 Buchstabe a GO vom 13. März 1977; BGS 125.12.
+SR 831.40.
 
 3.2. Die strafrechtliche Verantwortlichkeit
 
@@ -281,8 +283,7 @@ Verwaltungsgericht Beschwerde eingereicht werden.
 die in den §§ 70, 92 und 97 des Gemeindegesetzes bezeichneten Behörden gegenüber den diesem Gesetz unterstellten Personen. Gegen Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim
 zuständigen Departement Beschwerde eingereicht werden. Der Entscheid des Departementes kann innert 10 Tagen an das Verwaltungsgericht weitergezogen werden.
 die Wahlbehörde gegenüber den diesem Gesetz unterstellten übrigen Behörden und dem Personal der öffentlich-rechtlichen Körperschaften und Anstalten. Ist der Kantonsrat Wahlbehörde, so amtet
-der Regierungsrat als Disziplinarbehörde. Gegen Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim Verwaltungsgericht
-Beschwerde eingereicht werden.
+der Regierungsrat als Disziplinarbehörde. Gegen Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim Verwaltungsgericht Beschwerde eingereicht werden.
 
 § 25
 Disziplinarstrafen
@@ -327,6 +328,8 @@ Disziplinarstrafen dürfen erst nach vorausgegangener Untersuchung ausgesprochen
 Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
 
 124.21
+2
+
 Das Verfahren wird auf eine Anzeige hin, auf eigenes Begehren oder von
 Amtes wegen durch einen formellen Beschluss der Disziplinarbehörde eröffnet.*
 3
@@ -338,16 +341,14 @@ In der Regel wird mit der Untersuchung eine dreigliedrige Kommission
 betraut. Nach Abschluss der Untersuchung hat die Kommission der Disziplinarbehörde über das Ergebnis zu berichten und Antrag zu stellen.
 5
 Bei geringfügiger Verletzung der Dienstpflicht kann auf die Einleitung eines Verfahrens verzichtet werden.
-2
-
 § 27
 Gewährung rechtlichen Gehörs
 1
 Dem Beamten ist von der Untersuchungskommission von der gegen ihn
 erhobenen Anschuldigung Kenntnis zu geben. Er soll in ausreichendem
 Masse Gelegenheit zur Äusserung, zur Ergänzung der Untersuchung und
-zur Verteidigung erhalten. Der Beizug eines bevollmächtigten Vertreters
-ist zulässig.
+zur Verteidigung erhalten. Der Beizug eines bevollmächtigten Vertreters ist
+zulässig.
 § 28
 Grundsätze des Verfahrens
 1
@@ -387,9 +388,9 @@ teilweise dem Beschuldigten auferlegt werden. Widerrechtliche Bereicherungen ver
 Verjährung
 1
 Disziplinarvergehen verjähren innert 5 Jahren seit ihrer Begehung. Sieht
-das Strafrecht eine längere Verjährung vor, so gilt diese auch für das Disziplinarrecht.
+das Strafrecht eine längere Verjährung vor, so gilt diese auch für das Diszi plinarrecht.
 2
-Für die Dauer einer strafrechtlichen Untersuchung ruht die disziplinarrechtliche Verjährung. Im übrigen sind Artikel 71 und 72 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 1) (Beginn, Ruhen und Unterbrechung der Verjährung) sinngemäss anzuwenden.
+Für die Dauer einer strafrechtlichen Untersuchung ruht die disziplinarrechtliche Verjährung. Im übrigen sind Artikel 71 und 72 des Schweizeri schen Strafgesetzbuches vom 21. Dezember 1937 1) (Beginn, Ruhen und Unterbrechung der Verjährung) sinngemäss anzuwenden.
 
 4. Übergangs- und Schlussbestimmungen
 § 31
@@ -441,10 +442,11 @@ neue Recht anwendbar. Für Staatshaftungsverfahren, bei welchen die Klagefrist n
 Recht. Ist die Verwirkung nach dem bisherigen Recht bereits eingetreten,
 so ist sie weiterhin beachtlich.
 2
-Vorbehalten bleibt das Übergangsrecht für den Bereich der medizinischen Staatshaftung gemäss Spezialgesetzgebung.
+Vorbehalten bleibt das Übergangsrecht für den Bereich der medizinischen
+Staatshaftung gemäss Spezialgesetzgebung.
 3
-Auf Schadenersatz- und Rückgriffsklagen gegen Beamte, die nach Inkrafttreten des geänderten § 15 anhängig gemacht werden, ist das neue
-Recht anwendbar.
+Auf Schadenersatz- und Rückgriffsklagen gegen Beamte, die nach Inkrafttreten des geänderten § 15 anhängig gemacht werden, ist das neue Recht
+anwendbar.
 § 33
 Inkrafttreten
 1
@@ -531,14 +533,17 @@ Element
 29.08.2012
 29.08.2012
 29.08.2012
+09.05.2017
 
 01.01.2013
 01.01.2013
 01.01.2013
+01.10.2017
 
 § 15 Abs. 3
 § 17
 § 32bis
+§ 18 Abs. 4
 
 10
 
@@ -569,6 +574,7 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
+eingefügt
 
 GS Fundstelle
 GS 2012, 52
@@ -579,6 +585,7 @@ GS 2012, 52
 GS 2012, 52
 GS 2012, 52
 GS 2012, 52
+GS 2017, 19
 
 124.21
 * Änderungstabelle - Nach Artikel
@@ -615,6 +622,7 @@ Inkrafttreten
 § 15 Abs. 3
 § 17
 § 18 Abs. 2
+§ 18 Abs. 4
 § 22 Abs. 1
 § 24
 § 24 Abs. 1, a)
@@ -633,6 +641,7 @@ Inkrafttreten
 29.08.2012
 29.08.2012
 01.12.1985
+09.05.2017
 08.11.2000
 05.04.1981
 27.09.1982
@@ -651,6 +660,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.1986
+01.10.2017
 01.08.2001
 01.01.1982
 01.08.1993
@@ -679,6 +689,7 @@ geändert
 eingefügt
 aufgehoben
 geändert
+eingefügt
 geändert
 totalrevidiert
 geändert
@@ -702,6 +713,7 @@ GS 2012, 52
 GS 2012, 52
 GS 2012, 52
 GS 2012, 52
+GS 2017, 19
 GS 2012, 52
 
 11
