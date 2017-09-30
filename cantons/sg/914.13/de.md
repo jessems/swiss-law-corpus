@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.13"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/84898/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/185361/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17206"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über das Grundbuch
-vom 7. Januar 2014 (Stand 1. Juli 2017)
+vom 7. Januar 2014 (Stand 1. Oktober 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -53,8 +53,8 @@ f) unterzeichnet Grundbuchauszüge und Anzeigen.
 
 sGS 911.1.
 SR 211.432.1.
-Abgekürzt VGB. Im Amtsblatt veröffentlicht am 20. Januar 2014, ABl 2014, 170 ff.; in Vollzug
-ab 1. März 2014.
+Abgekürzt VGB. Im Amtsblatt veröffentlicht am 20. Januar 2014, ABl 2014, 170 ff.; in
+Vollzug ab 1. März 2014.
 
 nGS 2014–041
 
@@ -229,19 +229,24 @@ b) Enteignung
 Bei Enteignung werden dem Grundbuchamt der Entschädigungsnachweis und
 einer der folgenden Belege vorgelegt:
 a) die nach Einleitung des Enteignungsverfahrens zustande gekommene ausseramtliche Einigungsvereinbarung9;
+b) das Protokoll der amtlichen Einigung vor der Präsidentin oder dem Präsidenten der Schätzungskommission10;
 1
 
 8
 9
+10
 
 4
 
 Art. 229 Abs. 2 und 3 OR, SR 220.
 Art. 54 des BG über die Enteignung vom 20. Juni 1930, SR 711; Art. 31 EntG, sGS 735.1.
+Art. 53 des BG über die Enteignung vom 20. Juni 1930, SR 711; Art. 30 EntG, sGS 735.1.
 
 914.13
-b) das Protokoll der amtlichen Einigung vor der Präsidentin oder dem Präsidenten der Schätzungskommission 10;
-c) der Entscheid der Schätzungskommission oder das Urteil der Rechtsmittelinstanz mit Rechtskraftbescheinigung11.
+c)
+
+der Entscheid der Schätzungskommission oder das Urteil der Rechtsmittelinstanz mit Rechtskraftbescheinigung 11.
+
 Konnten Dritte eine Schätzung verlangen, wird zusätzlich die Bestätigung der
 Präsidentin oder des Präsidenten der Schätzungskommission beigebracht, dass
 keine Schätzung verlangt wurde.
@@ -251,8 +256,8 @@ Art. 15
 
 c) Grenzbereinigung
 
-Grenzbereinigungen nach Art. 118 ff. des Baugesetzes vom 6. Juni 197212 werden
-aufgrund des rechtskräftigen Entscheids auf Anmeldung der zuständigen Gemeindebehörde in das Grundbuch eingetragen.
+Grenzbereinigungen nach Art. 52 des Planungs- und Baugesetzes vom 5. Juli
+201612 werden aufgrund des rechtskräftigen Entscheids auf Anmeldung der zuständigen Gemeindebehörde in das Grundbuch eingetragen.*
 1
 
 Art. 16
@@ -285,14 +290,18 @@ Bei Änderung der Grundbuchkreisgrenze meldet das bisher zuständige Grundbucham
 Aufnahme des Grundstücks und der bisherigen Einträge an.
 1
 
-10
+Der Anmeldung werden der vollständige Grundbuchauszug und beglaubigte Kopien sämtlicher Rechtsgrundausweise der rechtswirksamen Daten beigelegt.
+2
+
+Das bisherige Hauptbuchblatt wird nach Eingang der Mitteilung des aufnehmenden Grundbuchamtes über die erfolgte Aufnahme geschlossen.
+3
+
 11
 12
 13
 14
 15
 
-Art. 53 des BG über die Enteignung vom 20. Juni 1930, SR 711; Art. 30 EntG, sGS 735.1.
 Art. 54 Abs. 2 des BG über die Enteignung vom 20. Juni 1930, SR 711; Art. 32 EntG, sGS
 735.1.
 sGS 731.1.
@@ -303,12 +312,6 @@ Art. 875 ZGB, SR 210.
 5
 
 914.13
-Der Anmeldung werden der vollständige Grundbuchauszug und beglaubigte Kopien sämtlicher Rechtsgrundausweise der rechtswirksamen Daten beigelegt.
-2
-
-Das bisherige Hauptbuchblatt wird nach Eingang der Mitteilung des aufnehmenden Grundbuchamtes über die erfolgte Aufnahme geschlossen.
-3
-
 Art. 20
 
 Anmerkungen
@@ -347,29 +350,33 @@ d) dem Perimeterunternehmen die Handänderungen im Perimeter.
 
 2
 
-6
-
 Es erlässt die weiteren, in der besonderen Gesetzgebung festgelegten Anzeigen.
 
-914.13
 Art. 23
 
 Veröffentlichung
 
 Die Veröffentlichung des Erwerbs von Eigentum an Grundstücken nennt:
-a) Veräusserin oder Veräusserer sowie Erwerberin oder Erwerber mit Name oder
-Firma, Vornamen und Wohnort oder Sitz;
+a) Veräusserin oder Veräusserer sowie Erwerberin oder Erwerber mit Name
+oder Firma, Vornamen und Wohnort oder Sitz;
 b) Grundstücknummer und Ortsbezeichnung;
 c) Gebäude;
 d) Fläche;
 e) Inhalt eines selbständigen und dauernden Rechts;
-f) Miteigentums- oder Wertquote.
 1
+
+6
+
+914.13
+f)
+
+Miteigentums- oder Wertquote.
 
 Nicht veröffentlicht wird der Erwerb von:
 a) Flächen ohne Gebäude bis 100 m² in der Bauzone und bis 500 m² ausserhalb
 der Bauzone;
-b) Miteigentumsanteilen und Gesamteigentumsbeteiligungen bis zu einem Zehntel am ganzen Grundstück;
+b) Miteigentumsanteilen und Gesamteigentumsbeteiligungen bis zu einem
+Zehntel am ganzen Grundstück;
 c) Stockwerkeinheiten für Garageboxen, Bastelräume, Kellerabteile und dergleichen sowie Wertquoten bis zu einer Erhöhung von einem Zehntel der bisherigen Quote;
 d) Erbgang und Untererbgang.
 2
@@ -386,7 +393,7 @@ Beim zuständigen Grundbuchamt werden entrichtet:
 a) die Entschädigung im Zusammenhang mit:
 1. Güterzusammenlegung;
 2. Landumlegung;
-3. Grenzbereinigung nach Baugesetz vom 6. Juni 197217 .
+3.* Grenzbereinigung nach dem Planungs- und Baugesetz vom 5. Juli 2016 17.
 b) weitere Entschädigungen, soweit die Entrichtung beim Grundbuchamt durch
 Gesetz oder Verordnung vorgesehen ist.
 1
@@ -400,15 +407,6 @@ Das Grundbuchamt nimmt die Auszahlung vor, wenn sich die Berechtigten über
 ihre Anteile verständigt haben.
 1
 
-16
-17
-
-Art. 970a ZGB, SR 210.
-sGS 731.1.
-
-7
-
-914.13
 Liegt keine Verständigung vor, stellt das Grundbuchamt vor der Auszahlung die
 beschränkten dinglichen Rechte und die vorgemerkten persönlichen Rechte, die
 Grundlage der Entschädigung sind, ihrem Rang und Wert nach fest.
@@ -418,11 +416,18 @@ Art. 26
 
 2. hinterlegte Anzahlungen
 
-Das Grundbuchamt zahlt bei ihm hinterlegte Kaufanzahlungen, Grundpfanddarlehen und Entschädigungen für die Einräumung von Dienstbarkeiten, Grundlasten
-oder vormerkbaren persönlichen Rechten oder Entschädigungen für die Ablösung
-solcher Rechte aus, wenn die hinterlegende Person in die Auszahlung einwilligt.
+Das Grundbuchamt zahlt bei ihm hinterlegte Kaufanzahlungen, Grundpfanddarlehen und Entschädigungen für die Einräumung von Dienstbarkeiten, Grundlasten oder vormerkbaren persönlichen Rechten oder Entschädigungen für die Ablösung solcher Rechte aus, wenn die hinterlegende Person in die Auszahlung einwilligt.
 1
 
+16
+17
+
+Art. 970a ZGB, SR 210.
+sGS 731.1.
+
+7
+
+914.13
 Es nimmt die Auszahlung ohne Einwilligung bei der gleichzeitigen Eintragung
 der zu begründenden und bei gleichzeitiger Löschung der aufzuhebenden dinglichen oder vorgemerkten persönlichen Rechte vor.
 2
@@ -463,9 +468,6 @@ Die politische Gemeinde macht die Anordnung des Bereinigungsverfahrens und
 deren Anmerkung durch Veröffentlichung im Amtsblatt und im amtlichen Publikationsorgan der politischen Gemeinde bekannt.
 3
 
-8
-
-914.13
 Art. 29
 
 Bereinigungsvorschlag
@@ -482,6 +484,9 @@ mit den zu löschenden dinglichen Rechten sowie den Vor- und Anmerkungen.
 Sind die Betroffenen bekannt, legt ihnen das Grundbuchamt den Bereinigungsvorschlag unter Fristansetzung zur schriftlichen Genehmigung vor.
 3
 
+8
+
+914.13
 Art. 30
 
 Bereinigung
@@ -522,13 +527,6 @@ Das Departement des Innern übt die Aufsicht über die Grundbuchführung nach
 Art. 182 EG-ZGB18 durch das Grundbuchinspektorat aus.
 1
 
-18
-
-sGS 911.1.
-
-9
-
-914.13
 Das Grundbuchinspektorat meldet dem Departement des Innern bedeutsame
 Fehler in der Grundbuchführung unverzüglich nach deren Feststellung.
 2
@@ -537,14 +535,23 @@ Das Grundbuchinspektorat kann im Rahmen der Aufsicht über die Grundbuchführung
 3
 
 V. Schlussbestimmungen
-
-(5.)
-
 1. Änderung bisherigen Rechts
 Art. 33
 
+18
 19
 
+(5.)
+(5.1.)
+
+19
+
+sGS 911.1.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+9
+
+914.13
 Art. 34
 
 20
@@ -552,8 +559,6 @@ Art. 34
 Art. 35
 
 21
-
-(5.1.)
 
 2. Aufhebung bisherigen Rechts
 Art. 36
@@ -586,21 +591,6 @@ Art. 38
 Das Hauptbuch wird spätestens ab 1. Januar 2016 mit dem System TERRIS geführt.
 1
 
-19
-20
-21
-22
-23
-
-10
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 12–38 (sGS 914.311).
-nGS 33–120 (sGS 914.12).
-
-914.13
 Das Departement des Innern kann die Frist im Einzelfall aus wichtigen Gründen
 verlängern.
 2
@@ -619,10 +609,23 @@ Hilfsregister (Art. 8 GBV)
 Das Grundbuchamt führt als Hilfsregister:
 a) das Verzeichnis der entkräfteten und kraftlos erklärten Pfandtitel;
 b) das Verzeichnis der vorübergehend eingegangenen Pfandtitel;
-c) die Kontrolle über neu errichtete Grundpfandrechte;
-d) das Servitutenprotokoll.
 1
 
+20
+21
+22
+23
+
+10
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 12–38 (sGS 914.311).
+nGS 33–120 (sGS 914.12).
+
+914.13
+c) die Kontrolle über neu errichtete Grundpfandrechte;
+d) das Servitutenprotokoll.
 Art. 41
 
 Elektronische Auszüge (Art. 32 GBV)
@@ -644,17 +647,10 @@ Art. 43
 
 Grundsatz
 
-Die Hilfsregister nach Art. 124 Abs. 1 Bst. a, b, g, l und m der Einführungsverordnung zum Schweizerischen Zivilgesetzbuch vom 14. Dezember 194524 in der Fassung vor Aufhebung durch diesen Erlass werden geordnet, unbefristet und sicher
-aufbewahrt.
+Die Hilfsregister nach Art. 124 Abs. 1 Bst. a, b, g, l und m der Einführungsverordnung zum Schweizerischen Zivilgesetzbuch vom 14. Dezember 194524 in der
+Fassung vor Aufhebung durch diesen Erlass werden geordnet, unbefristet und sicher aufbewahrt.
 1
 
-24
-
-nGS 43–78 (sGS 911.11).
-
-11
-
-914.13
 c) Formen vor Einführung des Grundbuches
 Art. 44
 
@@ -674,6 +670,17 @@ Eintragung in Protokolle
 Die Eintragung in die Handänderungs-, Pfand-, Servituten- und Vormerkungsprotokolle besteht in der Abschrift oder in einer Kopie der Urkunde.
 1
 
+24
+25
+26
+
+nGS 43–78 (sGS 911.11).
+Vgl. Art. 46 und 48 SchlT ZGB, SR 210.
+SR 211.432.1.
+
+11
+
+914.13
 Art. 46
 
 Ausserbuchliche Änderung im Grundeigentum
@@ -710,17 +717,6 @@ c) Nutzniessung an einem Grundpfandrecht;
 d) Pfändung eines Grundpfandrechts.
 1
 
-25
-26
-27
-
-12
-
-Vgl. Art. 46 und 48 SchlT ZGB, SR 210.
-SR 211.432.1.
-sGS 911.1.
-
-914.13
 Art. 50
 1
 
@@ -742,6 +738,19 @@ Aufbewahrung und Archivierung
 Das Grundbuchamt sorgt für die geordnete, unbefristete und sichere Aufbewahrung der Protokolle nach Art. 186 EG-ZGB30, des Tagebuches und der Hilfsregister.
 1
 
+27
+28
+29
+30
+
+12
+
+sGS 911.1.
+Art. 130 GBV, SR 211.432.1.
+sGS 911.1.
+sGS 911.1.
+
+914.13
 Die Protokolle werden wenigstens alle zehn Jahre verfilmt. Die Daten der provisorischen Grundbuchblätter werden jährlich auf Datenträger gesichert.
 2
 
@@ -773,32 +782,13 @@ Massnahmen
 
 Gegenüber Gemeinden, in denen die Grundbuchbereinigung in Verzug ist oder
 der geordnete Fortgang der Einführung des eidgenössischen Grundbuches 33 nicht
-gesichert erscheint, kann die Regierung34 nach Anhören des Gemeinderates:
+gesichert erscheint, kann die Regierung 34 nach Anhören des Gemeinderates:
 a) Sachverständige auf Kosten der Gemeinde zur Anleitung, Kontrolle und Unterstützung des Grundbuchamtes einsetzen;
-1
-
-28
-29
-30
-31
-32
-33
-34
-
-Art. 130 GBV, SR 211.432.1.
-sGS 911.1.
-sGS 911.1.
-Art. 942 ff. ZGB, SR 210; GBV, SR 211.432.1.
-Vgl. sGS 914.31.
-Art. 942 ff. ZGB, SR 210; GBV, SR 211.432.1.
-Art. 183 Abs. 3 EG-ZGB, sGS 911.1.
-
-13
-
-914.13
 b) die Bereinigungstätigkeit des Grundbuchamtes und deren Umfang vorschreiben;
 c) den Einsatz von Hilfskräften und die Entlastung des Grundbuchpersonals von
 Zusatzaufgaben anordnen.
+1
+
 Art. 55
 
 Zwangsweise Einführung des Grundbuches
@@ -809,6 +799,21 @@ Arbeiten durch von ihr bestimmte Sachverständige auf Kosten der Gemeinde
 durchführen lassen.
 1
 
+31
+32
+33
+34
+35
+
+Art. 942 ff. ZGB, SR 210; GBV, SR 211.432.1.
+Vgl. sGS 914.31.
+Art. 942 ff. ZGB, SR 210; GBV, SR 211.432.1.
+Art. 183 Abs. 3 EG-ZGB, sGS 911.1.
+Art. 183 Abs. 3 EG-ZGB, sGS 911.1.
+
+13
+
+914.13
 4. Vollzug
 Art. 56
 1
@@ -819,50 +824,70 @@ Vollzugsbeginn
 
 Dieser Erlass wird ab 1. März 2014 angewendet.
 
-35
-
 14
-
-Art. 183 Abs. 3 EG-ZGB, sGS 911.1.
 
 914.13
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 15, Abs. 1
 Art. 22, Abs. 1, b)
+Art. 24, Abs. 1, a), 3.
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2014–041
+2017-050
+2017-043
+2017-050
+
+Erlassdatum
+07.01.2014
+27.06.2017
+16.05.2017
+27.06.2017
+
+Vollzugsbeginn
+01.03.2014
+01.10.2017
+01.07.2017
+01.10.2017
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
 geändert
 
 nGS-Fundstelle
 2014–041
 2017-043
-
-Erlassdatum Vollzugsbeginn
-07.01.2014
-01.03.2014
-16.05.2017
-01.07.2017
+2017-050
+2017-050
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 07.01.2014
-01.03.2014
 16.05.2017
+27.06.2017
+27.06.2017
+
+Vollzugsbeginn
+01.03.2014
 01.07.2017
+01.10.2017
+01.10.2017
 
 Bestimmung
 Erlass
 Art. 22, Abs. 1, b)
-
-Änderungstyp
-Grunderlass
-geändert
-
-nGS-Fundstelle
-2014–041
-2017-043
+Art. 15, Abs. 1
+Art. 24, Abs. 1, a), 3.
 
 15
