@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/59848/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/59852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11322"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Besoldungsverordnung
 für die Lehrpersonen und die Fachpersonen der
 schulischen Dienste
 (BVOL)
-vom 17. Juni 2005 (Stand 1. August 2016)
+vom 17. Juni 2005 (Stand 1. Oktober 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1, 31 Absatz 2, 32, 35 und 81 Absatz 1 des Personalgesetzes vom
@@ -429,6 +429,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 2
+Anhang 2
 
 Beschlussdatum
 17.06.2005
@@ -464,6 +465,7 @@ Beschlussdatum
 23.02.2016
 14.04.2016
 04.12.2012
+19.09.2017
 
 Inkrafttreten
 01.08.2006
@@ -499,6 +501,7 @@ Inkrafttreten
 01.08.2016
 12.06.2016
 01.08.2015
+01.10.2017
 
 Änderung
 Erstfassung
@@ -530,6 +533,7 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -569,6 +573,7 @@ G 2015 18
 G 2016 9
 G 2016 113
 G 2012 382
+G 2017-096
 
 Nr. 75
 
@@ -609,6 +614,7 @@ Beschlussdatum
 23.02.2016
 14.04.2016
 14.04.2016
+19.09.2017
 
 Inkrafttreten
 01.08.2006
@@ -644,6 +650,7 @@ Inkrafttreten
 01.08.2016
 12.06.2016
 12.06.2016
+01.10.2017
 
 Element
 Erlass
@@ -679,6 +686,7 @@ Anhang 1
 Anhang 1
 § 12b
 Anhang 1
+Anhang 2
 
 Änderung
 Erstfassung
@@ -713,6 +721,7 @@ geändert
 eingefügt
 Inhalt geändert
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
@@ -749,6 +758,7 @@ G 2016 9
 G 2016 9
 G 2016 113
 G 2016 113
+G 2017-096
 
 Nr. 75-A1
 
@@ -887,7 +897,6 @@ und
 Lehrperson II für das Untergymnasium
 Funktionsgruppe D; Lohnklasse 22
 Aufgaben:
-
 Unterrichten und Führen von Lernenden im Klassen-, Halbklassen-, Gruppen- oder Einzelunterricht oder Unterrichten und Führen von Lernenden einer Werkschul- oder Sonderschulklasse
 – Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts
 – Beraten und Begleiten der Lernenden
@@ -934,6 +943,7 @@ und
 – Zusatzausbildung in Integrativer Förderung oder Schulischer Heilpädagogik für den
 Einsatz als Lehrperson für Integrative Förderung bzw. Zusatzausbildung in Schulischer
 Heilpädagogik für den Einsatz als Lehrperson für Integrative Sonderschulung
+
 8. Lehrperson für die Sonderschulen in der Sekundarschule
 Funktionsgruppe D; Lohnklasse 23
 Aufgaben:
@@ -959,11 +969,13 @@ Sichweiterbilden in allen Tätigkeitsbereichen
 
 Fachkompetenz:
 –
-und
-–
 
 Lehrdiplom für die Sekundarschule oder Lehrdiplom für den Fachbereich (Einsatz
 im Fachbereich)
+
+und
+–
+
 Zusatzausbildung in Schulischer Heilpädagogik
 
 9. Lehrperson für die Musikschule
@@ -1400,6 +1412,7 @@ Bildungsinstitution (Mitarbeit in Projekten innerhalb der Institution)
 
 18
 –
+
 –
 –
 
@@ -1433,7 +1446,6 @@ Fachkompetenz:
 – Lehrdiplom der entsprechenden Schulstufe
 und
 – Nachdiplomstudium Schulleitung
-
 Bei der Einreihung werden die Schulstufe, die Grösse der zu leitenden Schule, die Komplexität der Aufgaben und das Schulleitungsmodell berücksichtigt.
 Beträgt der Anteil der Schulleitungsfunktion an den Volksschulen mindestens 75 Prozent eines Vollpensums, wird die Schulleitungstätigkeit und die Lehrtätigkeit gemäss
 Einreihung als Schulleiterin oder Schulleiter besoldet.
@@ -1461,7 +1473,7 @@ Nr. 75-A2
 
 1
 Anhang 2
-(Stand 01.08.2015)
+(Stand 01.10.2017)
 
 Funktionszulagen und besondere Entschädigungen
 A. Volksschulen
@@ -1497,7 +1509,8 @@ Personal regelt die allfällige Umrechnung in Zeitgutschriften.
 
 Nr. 75-A2
 
-4. Stütz- und Freikurse Sekundarstufe II:
-Für Stütz- und Freikurse auf der Sekundarstufe II beträgt der Lohn 80 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2012. Er erhöht sich im Rahmen der
-gewährten generellen Lohnanpassungen. Die Dienststelle Personal regelt die allfällige
-Umrechnung in Zeitgutschriften.
+4. Freikurse Sekundarstufe II:
+Für Freikurse auf der Sekundarstufe II beträgt der Lohn 80 Franken pro Lektion. Dieser
+Ansatz entspricht dem Stand im Jahr 2012. Er erhöht sich im Rahmen der gewährten
+generellen Lohnanpassungen. Die Dienststelle Personal regelt die allfällige Umrechnung
+in Zeitgutschriften.
