@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "671.1"
 title: "Verordnung über den Schutz wildwachsender Pflanzen und freilebender Tiere (Naturschutzverordnung)"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/81290/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/238172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16462"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über den Schutz wildwachsender Pflanzen und freilebender Tiere
 (Naturschutzverordnung)
-vom 17. Juni 1975 (Stand 30. Oktober 2007)
+vom 17. Juni 1975 (Stand 1. Oktober 2017)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -51,9 +51,9 @@ nGS 10-63
 
 671.1
 Die eidgenössischen und die kantonalen Vorschriften über den Schutz des
-Waldes5, die Jagd6, den Vogelschutz7 und die Fischerei8 sowie über die Bekämpfung
-pflanzlicher oder tierischer Schädlinge 9 bleiben vorbehalten. Insbesondere findet
-diese Verordnung keine Anwendung auf die in der Gesetzgebung über Jagd, Vogelschutz und Fischerei genannten Tiere.
+Waldes5, die Jagd6, den Vogelschutz7 und die Fischerei8 sowie über die Bekämpfung pflanzlicher oder tierischer Schädlinge9 bleiben vorbehalten. Insbesondere
+findet diese Verordnung keine Anwendung auf die in der Gesetzgebung über Jagd,
+Vogelschutz und Fischerei genannten Tiere.
 2
 
 Art. 2
@@ -255,13 +255,11 @@ Art. 9*
 
 Ausnahmen
 
-Das Amt für Natur, Jagd und Fischerei kann ausnahmsweise für bestimmte Gebiete den Pflanzenschutz erweitern oder einschränken. 11
+Das Amt für Natur, Jagd und Fischerei kann ausnahmsweise für bestimmte Gebiete den Pflanzenschutz erweitern oder einschränken.11
 1
 
-Es kann das Sammeln und Ausgraben geschützter Pflanzen zu wissenschaftlichen,
-zu Schul- oder zu Heilzwecken für bestimmte Gebiete gestatten, sofern der Fortbestand dieser Pflanzen in der betreffenden Gegend nicht gefährdet wird, sowie die
-Beseitigung von Schilf- oder Binsenbeständen bewilligen, wenn es das öffentliche
-Interesse erfordert.
+Es kann das Sammeln und Ausgraben geschützter Pflanzen zu wissenschaftlichen, zu Schul- oder zu Heilzwecken für bestimmte Gebiete gestatten, sofern der
+Fortbestand dieser Pflanzen in der betreffenden Gegend nicht gefährdet wird, sowie die Beseitigung von Schilf- oder Binsenbeständen bewilligen, wenn es das öffentliche Interesse erfordert.
 2
 
 11
@@ -279,15 +277,15 @@ Art. 10
 Geschützte Tiere
 
 Neben den durch die Bundesgesetzgebung über den Natur- und Heimatschutz
-unter Schutz gestellten Tierarten 12 ist in gleicher Weise auch die Weinbergschnecke
-(Helix pomatia) geschützt.
+unter Schutz gestellten Tierarten12 ist in gleicher Weise auch die Weinbergschnecke (Helix pomatia) geschützt.
 1
 
 Art. 11*
 
 Ausnahmen
 
-Das Amt für Natur, Jagd und Fischerei kann das Fangen geschützter Tiere zu wissenschaftlichen und zu Lehrzwecken in einer bestimmten Gegend bewilligen,
+Das Amt für Natur, Jagd und Fischerei kann das Fangen geschützter Tiere zu
+wissenschaftlichen und zu Lehrzwecken in einer bestimmten Gegend bewilligen,
 wenn dadurch der Bestand am Fangort nicht gefährdet wird.
 1
 
@@ -364,7 +362,7 @@ Art. 16
 Schutzverordnung
 a) Inhalt
 
-Die Behörde, die ein Schutzgebiet errichtet, erlässt darüber eine Schutzverordnung im Sinn von Art. 99 des Baugesetzes.13
+Die Behörde, die ein Schutzgebiet errichtet, erlässt darüber eine Schutzverordnung im Sinn von Art. 128 Abs. 1 Bst. b des Planungs- und Baugesetzes13.*
 1
 
 Die Schutzverordnung regelt die Umgrenzung des Schutzgebietes, Art und Gegenstand des Schutzes sowie die Folgen von Widerhandlungen.
@@ -374,8 +372,8 @@ Art. 17*
 
 b) Verfahren
 
-Das Verfahren beim Erlass von Schutzverordnungen richtet sich sachgemäss nach
-Art. 29 bis 33 beziehungsweise Art. 101 Abs. 3 des Baugesetzes.14
+Das Verfahren beim Erlass von Schutzverordnungen richtet sich sachgemäss
+nach Art. 34 ff. des Planungs- und Baugesetzes14.*
 1
 
 Beeinträchtigt die Errichtung des Schutzgebietes die fischereiliche Nutzung, so
@@ -429,8 +427,7 @@ Art. 20*
 
 Amt für Natur, Jagd und Fischerei
 
-Der Vollzug obliegt, soweit diese Verordnung keine andere Behörde als zuständig
-erklärt, dem Amt für Natur, Jagd und Fischerei.
+Der Vollzug obliegt, soweit diese Verordnung keine andere Behörde als zuständig erklärt, dem Amt für Natur, Jagd und Fischerei.
 1
 
 Das Amt für Natur, Jagd und Fischerei ist zuständige kantonale Behörde im Sinn
@@ -458,11 +455,12 @@ bekannt werden.
 1
 
 Art. 23*
-1
 
 Aufsichtsorgane
 
-Die politische Gemeinde wacht darüber, dass diese Verordnung eingehalten wird.
+Die politische Gemeinde wacht darüber, dass diese Verordnung eingehalten
+wird.
+1
 
 Das Amt für Natur, Jagd und Fischerei bezeichnet freiwillige Pflanzen- oder Tierschutzaufseher und versieht sie mit den nötigen Ausweisen.
 2
@@ -499,12 +497,12 @@ e) eine Pflanzendecke ohne Bewilligung abbrennt. Vorbehalten bleibt die Unkrautb
 
 In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 
-Die Bestrafung nach Bundesrecht bei Verletzung von eidgenössischen Vorschriften und darauf gestützten Verfügungen bleibt vorbehalten.
-3
-
 9
 
 671.1
+Die Bestrafung nach Bundesrecht bei Verletzung von eidgenössischen Vorschriften und darauf gestützten Verfügungen bleibt vorbehalten.
+3
+
 Art. 26*
 
 Wiederherstellung des früheren Zustandes
@@ -528,7 +526,7 @@ Sie haben widerrechtlich angeeignete oder feilgebotene Pflanzen und Pilze bezieh
 2
 
 Der Untersuchungsbeamte bestimmt, was mit den beschlagnahmten Pflanzen,
-Pilzen und Tieren zu geschehen hat. Vorbehalten bleibt die Einziehung. 15
+Pilzen und Tieren zu geschehen hat. Vorbehalten bleibt die Einziehung.15
 3
 
 VI. Schluss- und Übergangsbestimmungen
@@ -562,9 +560,6 @@ Vollzugsbeginn
 
 Diese Verordnung wird ab 1. Oktober 1975 angewendet.
 
-Vor dem Vollzugsbeginn dieser Verordnung beim Regierungsrat anhängige Gesuche um Erklärung zum Schutzgebiet werden nach altem Recht behandelt.
-2
-
 15
 16
 17
@@ -574,6 +569,12 @@ Vor dem Vollzugsbeginn dieser Verordnung beim Regierungsrat anhängige Gesuche u
 Vgl. Art. 58 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, SR 311.0.
 nGS 2, 62.
 nGS 7, 111.
+
+671.1
+Vor dem Vollzugsbeginn dieser Verordnung beim Regierungsrat anhängige Gesuche um Erklärung zum Schutzgebiet werden nach altem Recht behandelt.
+2
+
+11
 
 671.1
 
@@ -587,7 +588,9 @@ Art. 8
 Art. 9
 Art. 11
 Art. 15
+Art. 16, Abs. 1
 Art. 17
+Art. 17, Abs. 1
 Art. 20
 Art. 22
 Art. 23
@@ -609,6 +612,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 nGS-Fundstelle
 10-63
@@ -619,7 +624,9 @@ nGS-Fundstelle
 42–101
 42–101
 36–30
+2017-050
 42–101
+2017-050
 42–101
 42–101
 42–101
@@ -635,7 +642,9 @@ Erlassdatum
 30.10.2007
 30.10.2007
 05.12.2000
+27.06.2017
 30.10.2007
+27.06.2017
 30.10.2007
 30.10.2007
 30.10.2007
@@ -651,7 +660,9 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.10.2017
 keine Angabe
+01.10.2017
 keine Angabe
 keine Angabe
 keine Angabe
@@ -673,6 +684,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 nGS-Fundstelle
 10-63
@@ -689,6 +702,8 @@ nGS-Fundstelle
 42–101
 42–101
 42–101
+2017-050
+2017-050
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -706,6 +721,10 @@ Erlassdatum
 30.10.2007
 30.10.2007
 30.10.2007
+27.06.2017
+27.06.2017
+
+12
 
 Vollzugsbeginn
 01.10.1975
@@ -722,6 +741,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.10.2017
+01.10.2017
 
 Bestimmung
 Erlass
@@ -738,8 +759,8 @@ Art. 20
 Art. 22
 Art. 23
 Art. 26
-
-11
+Art. 16, Abs. 1
+Art. 17, Abs. 1
 
 671.1
 Anhang
