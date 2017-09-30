@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.581"
 title: "Gesetz über die Pensionskasse Kanton Solothurn"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.581/versions/4333/show_as_json"
+version: "2017-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.581/versions/4631/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Pensionskasse Kanton Solothurn
 
 (PKG)
 
-Vom 28.09.2014 (Stand 01.01.2015)
+Vom 28.09.2014 (Stand 01.10.2017)
 
 Der Kantonsrat von Solothurn
 
@@ -59,6 +59,8 @@ beschliesst:
 ###### § 5 Kreis der versicherten Personen
 
 <sup>1</sup> Versichert wird, wer bei einem Arbeitgeber in einem Dienstverhältnis steht und nach dem BVG[^7] der obligatorischen Versicherung untersteht, wobei für Frauen das gleiche ordentliche Rentenalter gilt wie für Männer. Bei angeschlossenen Unternehmungen können im Anschlussvertrag eindeutig definierte Personengruppen von der Versicherung bei der Pensionskasse ausgeschlossen werden.
+
+<sup>2</sup> Arbeitnehmende, die alle übrigen Anforderungen an die Versicherungspflicht nach BVG erfüllen, werden auch dann versichert, wenn sie bei einem Arbeitgeber nebenberuflich tätig sind und im Hauptberuf bereits obligatorisch versichert oder selbständig sind. Sie können den Verzicht auf die Versicherung erklären.\*
 
 ###### § 6 Versicherungspflicht
 
@@ -185,6 +187,12 @@ beschliesst:
 
 <sup>1</sup> Die Kontrollstelle und der Experte oder die Expertin für berufliche Vorsorge erfüllen die Aufgaben nach Bundesrecht[^13] sowie nach fachlich anerkannten Grundsätzen und Richtlinien.
 
+###### § 19<sup>bis</sup>\* Dienstverhältnis Arbeitnehmende Pensionskasse
+
+<sup>1</sup> Arbeitnehmende der Pensionskasse sind öffentlich-rechtlich angestellt.
+
+<sup>2</sup> Die Entlöhnung der Arbeitnehmenden richtet sich nach den für Kantonsangestellte geltenden Grundsätzen. Namentlich sind die für das Kantonspersonal geltenden Lohnklassen, einschliesslich deren Höchstgrenzen, für die PKSO verbindlich.
+
 # 6. Verfahren und Rechtspflege
 
 ###### § 20 Verfahren
@@ -272,12 +280,16 @@ GS 2014, 47
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 28.09.2014 | 01.01.2015 | Erlass | Erstfassung | GS 2014, 47 |
+| 09.05.2017 | 01.10.2017 | § 5 Abs. 2 | eingefügt | GS 2017, 20 |
+| 09.05.2017 | 01.10.2017 | § 19<sup>bis</sup> | eingefügt | GS 2017, 19 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.09.2014 | 01.01.2015 | Erstfassung | GS 2014, 47 |
+| § 5 Abs. 2 | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 20 |
+| § 19<sup>bis</sup> | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 
 [^1]: SR 831.40.
 [^2]: SR 831.40; Art. 8 Abs. 2 BVG.
