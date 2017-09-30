@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.13"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau über die Rechtspflege der Thurgauischen Landeskirche"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.13/versions/1442/show_as_json"
+version: "2017-10-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.13/versions/1443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18436"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung der Evangelischen Synode des Kantons Thurgau über die Rechtspflege der Thurgauischen Landeskirche
 
-vom 23.06.2003 (Stand 01.06.2004)
+vom 23.06.2003 (Stand 01.10.2017)
 
 # 1. Geltungsbereich und Begriffe
 
@@ -145,6 +145,8 @@ vom 23.06.2003 (Stand 01.06.2004)
 ###### § 18 Aktuariat
 
 <sup>1</sup> Als Aktuar oder Aktuarin amtet ein Mitglied der Kommission. Er oder sie führt die Protokolle und redigiert die Entscheide.
+
+<sup>2</sup> Die Rekurs- und Beschwerdekommission kann in Fünfer-Besetzung für besondere Fälle einen ausserordentlichen Aktuar oder eine ausserordentliche Aktuarin beiziehen. \*
 
 ###### § 19 Verhandlung
 
@@ -368,6 +370,7 @@ keine Angabe
 | Erlass | 23.06.2003 | 01.06.2004 | Erstfassung | keine Angabe |
 | § 16 Abs. 1 | 15.03.2004 | 01.06.2004 | geändert | - |
 | § 16 Abs. 3 | 15.03.2004 | 01.06.2004 |  | - |
+| § 18 Abs. 2 | 26.06.2017 | 01.10.2017 | eingefügt | 33/2017 |
 | § 22 Abs. 1 | 15.03.2004 | 01.06.2004 | geändert | - |
 | § 22 Abs. 2 | 15.03.2004 | 01.06.2004 | aufgehoben | - |
 | Titel 4.3. | 15.03.2004 | 01.06.2004 | geändert | - |
