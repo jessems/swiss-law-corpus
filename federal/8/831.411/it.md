@@ -5,475 +5,244 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379"
 title: "Ordinanza del 3 ottobre 1994 sulla promozione della proprietà d'abitazioni mediante i fondi della previdenza professionale (OPPA)"
 short: "OPPA"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20170101-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20171001/it/xml/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20171001-it-xml-6.xml"
+format: "akn"
 ---
 
-Ordinanza
-sulla promozione della proprietà d’abitazioni
-mediante i fondi della previdenza professionale
-
 831.411
+
+Ordinanza<br>sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale
 
 (OPPA)
-del 3 ottobre 1994 (Stato 1° gennaio 2017)
+
+del 3 ottobre 1994 (Stato 1° ottobre 2017)
 
 Il Consiglio federale svizzero,
-visti gli articoli 30c capoverso 7, 30f e 97 capoverso 1 della legge federale del
-25 giugno 19821 sulla previdenza professionale per la vecchiaia, i superstiti e
-l’invalidità (LPP) nonché l’articolo 331d capoverso 7 del Codice delle obbligazioni
-(CO)2,
+
+visti gli articoli 30*c*capoverso 7, 30*f*e 97 capoverso 1 della legge federale del 25 giugno 1982[^1] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) nonché l’articolo 331*d*capoverso 7 del Codice delle obbligazioni (CO)[^2],
+
 ordina:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Impieghi ammessi
+###### Art. 1 Impieghi ammessi
 
-1 I fondi della previdenza professionale possono essere impiegati per:
+<sup>1</sup>
 
-a.
+I fondi della previdenza professionale possono essere impiegati per:
 
-l’acquisto e la costruzione di proprietà d’abitazioni;
+- a. l’acquisto e la costruzione di proprietà d’abitazioni;
+- b. l’acquisizione di partecipazioni a proprietà di abitazioni;
+- c. la restituzione di prestiti ipotecari.
 
-b.
+<sup>2</sup> La persona assicurata può utilizzare i fondi della previdenza professionale contemporaneamente per un solo oggetto.
 
-l’acquisizione di partecipazioni a proprietà di abitazioni;
+###### Art. 2 Proprietà di abitazioni
 
-c.
+<sup>1</sup>
 
-la restituzione di prestiti ipotecari.
+Sono ammessi quali oggetti della proprietà d’abitazioni:
 
-2 La persona assicurata può utilizzare i fondi della previdenza professionale contem-
+- a. l’appartamento;
+- b. la casa unifamiliare.
 
-poraneamente per un solo oggetto.
-Art. 2
+<sup>2</sup>
 
-Proprietà di abitazioni
+Le forme autorizzate della proprietà d’abitazioni sono:
 
-1 Sono ammessi quali oggetti della proprietà d’abitazioni:
+- a. la proprietà;
+- b. la comproprietà, segnatamente la proprietà per piani;
+- c.[^3] la proprietà comune della persona assicurata con il coniuge o con il partner registrato;
+- d. il diritto di superficie per sé stante e permanente.
 
-a.
-
-l’appartamento;
-
-b.
-
-la casa unifamiliare.
-
-2 Le forme autorizzate della proprietà d’abitazioni sono:
-
-a.
-
-la proprietà;
-
-b.
-
-la comproprietà, segnatamente la proprietà per piani;
-
-c.3 la proprietà comune della persona assicurata con il coniuge o con il partner
-registrato;
-RU 1994 2379
-RS 831.40
-RS 220
-Nuovo testo giusta il n. I1 dell’O del 29 set. 2006 concernente l’attuazione della L del
-18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
-la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-
-1
-2
-3
-
-1
-
-831.411
-d.
-Art. 3
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-il diritto di superficie per sé stante e permanente.
-Partecipazioni
+###### Art. 3 Partecipazioni
 
 Sono autorizzate quali partecipazioni:
-a.
 
-l’acquisto di quote di partecipazione ad una cooperativa di costruzione di
-abitazioni;
+- a. l’acquisto di quote di partecipazione ad una cooperativa di costruzione di abitazioni;
+- b. l’acquisto di azioni di una società anonima di locatari;
+- c. la concessione di un mutuo parziario ad un organismo di costruzione di utilità pubblica.
 
-b.
+###### Art. 4 Uso proprio
 
-l’acquisto di azioni di una società anonima di locatari;
+<sup>1</sup> È considerato uso proprio l’utilizzazione da parte dell’assicurato nel suo luogo di domicilio o di dimora abituale.
 
-c.
+<sup>2</sup> Se l’assicurato prova che la predetta utilizzazione non è temporaneamente possibile, la locazione è autorizzata in questo periodo.
 
-la concessione di un mutuo parziario ad un organismo di costruzione di utilità
-pubblica.
+# Capitolo 2: Modalità
 
-Art. 4
+## Sezione 1: Prelievo anticipato
 
-Uso proprio
+###### Art. 5 Importo minimo e limitazione
 
-1 È considerato uso proprio l’utilizzazione da parte dell’assicurato nel suo luogo di
+<sup>1</sup> L’importo minimo del prelievo anticipato ammonta a 20 000 franchi.
 
-domicilio o di dimora abituale.
-2 Se l’assicurato prova che la predetta utilizzazione non è temporaneamente possibile,
+<sup>2</sup> Tale importo minimo non riguarda l’acquisto di quote di partecipazione a cooperative di costruzione di abitazioni o di partecipazioni simili né i diritti nei confronti di istituti di libero passaggio.
 
-la locazione è autorizzata in questo periodo.
+<sup>3</sup> Un prelievo anticipato può essere richiesto ogni cinque anni.
 
-Capitolo 2: Modalità
-Sezione 1: Prelievo anticipato
-Art. 5
+<sup>4</sup>
 
-Importo minimo e limitazione
+L’assicurato che ha compiuto i 50 anni può ricevere al massimo l’importo più elevato fra gli importi seguenti:
 
-1 L’importo minimo del prelievo anticipato ammonta a 20 000 franchi.
-2 Tale importo minimo non riguarda l’acquisto di quote di partecipazione a coopera-
+- a. l’importo della prestazione di libero passaggio, iscritto all’età di 50 anni, sommato con i rimborsi effettuati dopo i 50 anni, meno l’importo dei prelievi anticipati o delle realizzazioni di pegni, impiegati dopo i 50 anni per la proprietà d’abitazioni;
+- b. la metà della differenza tra la prestazione di libero passaggio al momento del prelievo anticipato e la prestazione di libero passaggio impiegata già in tale momento per la proprietà d’abitazioni.
 
-tive di costruzione di abitazioni o di partecipazioni simili né i diritti nei confronti di
-istituti di libero passaggio.
-3 Un prelievo anticipato può essere richiesto ogni cinque anni.
-4 L’assicurato che ha compiuto i 50 anni può ricevere al massimo l’importo più ele-
+###### Art. 6 Pagamento
 
-vato fra gli importi seguenti:
+<sup>1</sup> L’istituto di previdenza versa l’importo del prelievo anticipato entro sei mesi dal momento in cui l’assicurato ha fatto valere la sua pretesa.[^4]
 
-2
+<sup>2</sup> L’istituto di previdenza versa l’importo del prelievo anticipato, dietro presentazione dei documenti corrispondenti e d’intesa con l’assicurato, direttamente al venditore, al costruttore, al mutuante o agli aventi diritto secondo l’articolo 1 capoverso 1 lettera b.
 
-a.
+<sup>3</sup> Il capoverso 2 è applicabile per analogia al pagamento a seguito della realizzazione del pegno costituito sulla prestazione di libero passaggio.
 
-l’importo della prestazione di libero passaggio, iscritto all’età di 50 anni, sommato con i rimborsi effettuati dopo i 50 anni, meno l’importo dei prelievi anticipati o delle realizzazioni di pegni, impiegati dopo i 50 anni per la proprietà
-d’abitazioni;
+<sup>4</sup> Se, per motivi di liquidità, il pagamento non è possibile o non può essere ragionevolmente preteso entro sei mesi, l’istituto di previdenza stabilisce un ordine di priorità che dev’essere reso noto all’autorità di vigilanza.
 
-b.
+<sup>5</sup> e <sup>6</sup> …[^5]
 
-la metà della differenza tra la prestazione di libero passaggio al momento del
-prelievo anticipato e la prestazione di libero passaggio impiegata già in tale
-momento per la proprietà d’abitazioni.
+###### Art. 6a[^6] Limitazione del versamento in caso di copertura insufficiente
 
-Promozione della proprietà d’abitazioni mediante i fondi
-della previdenza professionale. O
+<sup>1</sup> Sempre che il regolamento lo preveda, in caso di copertura insufficiente l’istituto di previdenza può limitare nel tempo e nell’importo il versamento del prelievo anticipato oppure rifiutarlo del tutto, se il prelievo anticipato serve al rimborso di prestiti ipotecari.
 
-Art. 6
+<sup>2</sup> La limitazione o il rifiuto del versamento sono possibili solo finché la copertura è insufficiente. L’istituto di previdenza deve informare in merito alla durata e all’entità della misura la persona assicurata il cui prelievo anticipato è stato limitato o rifiutato.
 
-831.411
+###### Art. 7 Rimborso
 
-Pagamento
+<sup>1</sup> L’importo minimo di un rimborso ammonta a 10 000 franchi.[^7]
 
-1 L’istituto di previdenza versa l’importo del prelievo anticipato entro sei mesi dal
+<sup>2</sup> Se il saldo del prelievo anticipato non ancora restituito è inferiore all’importo minimo, il rimborso dev’essere effettuato in una rata unica.
 
-momento in cui l’assicurato ha fatto valere la sua pretesa.4
-2 L’istituto di previdenza versa l’importo del prelievo anticipato, dietro presentazione
+<sup>3</sup> L’istituto di previdenza deve attestare all’assicurato il rimborso del prelievo anticipato sull’apposito modulo dell’Amministrazione federale delle contribuzioni.
 
-dei documenti corrispondenti e d’intesa con l’assicurato, direttamente al venditore, al
-costruttore, al mutuante o agli aventi diritto secondo l’articolo 1 capoverso 1 lettera b.
-63 Il capoverso 2 è applicabile per analogia al pagamento a seguito della realizzazione
-del pegno costituito sulla prestazione di libero passaggio.
-4 Se, per motivi di liquidità, il pagamento non è possibile o non può essere ragione-
+## Sezione 2: Costituzione in pegno
 
-volmente preteso entro sei mesi, l’istituto di previdenza stabilisce un ordine di priorità
-che dev’essere reso noto all’autorità di vigilanza.
-5 e 6 ...5
+###### Art. 8 Limitazione
 
-Art. 6a6
+<sup>1</sup> Per l’assicurato che non ha ancora compiuto i 50 anni, il diritto di dare in pegno un importo pari al massimo alla prestazione di libero passaggio si limita alla prestazione di libero passaggio al momento della realizzazione del pegno.
 
-Limitazione del versamento in caso di copertura insufficiente
+<sup>2</sup> Per l’assicurato che ha compiuto i 50 anni, il diritto di dare in pegno la prestazione di libero passaggio è disciplinato per analogia dall’articolo 5 capoverso 4.
 
-1 Sempre che il regolamento lo preveda, in caso di copertura insufficiente l’istituto di
+###### Art. 9 Consenso del creditore pignoratizio
 
-previdenza può limitare nel tempo e nell’importo il versamento del prelievo anticipato
-oppure rifiutarlo del tutto, se il prelievo anticipato serve al rimborso di prestiti ipotecari.
-2 La limitazione o il rifiuto del versamento sono possibili solo finché la copertura è
+<sup>1</sup>
 
-insufficiente. L’istituto di previdenza deve informare in merito alla durata e all’entità
-della misura la persona assicurata il cui prelievo anticipato è stato limitato o rifiutato.
-Art. 7
+Il consenso scritto del creditore pignoratizio è necessario, sempre che sia interessata la somma costituita in pegno, per:
 
-Rimborso
+- a. il pagamento in contanti della prestazione di libero passaggio;
+- b. il pagamento della prestazione di previdenza;
+- c.[^8] il trasferimento di una parte della prestazione di libero passaggio, a seguito di divorzio o di scioglimento giudiziale dell’unione domestica registrata, ad un istituto di previdenza dell’altro coniuge o dell’altro partner registrato (art. 22 e 22*d* della legge del 17 dicembre 1993[^9] sul libero passaggio).
 
-1 L’importo minimo di un rimborso ammonta a 20 000 franchi.
-2 Se il saldo del prelievo anticipato non ancora restituito è inferiore all’importo
+<sup>2</sup> Se il creditore pignoratizio rifiuta il suo consenso, l’istituto di previdenza deve garantire l’importo corrispondente.
 
-minimo, il rimborso dev’essere effettuato in una rata unica.
-3 L’istituto di previdenza deve attestare all’assicurato il rimborso del prelievo antici-
+<sup>3</sup> Se l’assicurato cambia istituto di previdenza, il precedente istituto deve comunicare al creditore pignoratizio a chi ed in quale misura è stata trasferita la prestazione di libero passaggio.
 
-pato sull’apposito modulo dell’Amministrazione federale delle contribuzioni.
+## Sezione 3: Prova e informazione
 
-4
-5
-6
+###### Art. 10 Prova
 
-Nuovo testo giusta il n. 2 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4643).
-Introdotti dal n. III dell’O del 21 mag. 2003 (RU 2003 1725). Abrogati dal n. 2 dell’all.
-all’O del 27 ott. 2004, con effetto dal 1° gen. 2005 (RU 2004 4643).
-Introdotto dal n. 2 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4643).
+L’assicurato che fa valere il diritto al prelievo anticipato o alla costituzione in pegno deve provare all’istituto di previdenza che le relative condizioni sono adempiute.
 
-3
-
-831.411
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Sezione 2: Costituzione in pegno
-Art. 8
-
-Limitazione
-
-1 Per l’assicurato che non ha ancora compiuto i 50 anni, il diritto di dare in pegno un
-
-importo pari al massimo alla prestazione di libero passaggio si limita alla prestazione
-di libero passaggio al momento della realizzazione del pegno.
-2 Per l’assicurato che ha compiuto i 50 anni, il diritto di dare in pegno la prestazione di
-
-libero passaggio è disciplinato per analogia dall’articolo 5 capoverso 4.
-Art. 9
-
-Consenso del creditore pignoratizio
-
-1 Il consenso scritto del creditore pignoratizio è necessario, sempre che sia interessata
-
-la somma costituita in pegno, per:
-a.
-
-il pagamento in contanti della prestazione di libero passaggio;
-
-b.
-
-il pagamento della prestazione di previdenza;
-
-c.7 il trasferimento di una parte della prestazione di libero passaggio, a seguito di
-divorzio o di scioglimento giudiziale dell’unione domestica registrata, ad un
-istituto di previdenza dell’altro coniuge o dell’altro partner registrato (art. 22 e
-22d della L del 17 dic. 19938 sul libero passaggio).
-2 Se il creditore pignoratizio rifiuta il suo consenso, l’istituto di previdenza deve
-
-garantire l’importo corrispondente.
-3 Se l’assicurato cambia istituto di previdenza, il precedente istituto deve comunicare
-
-al creditore pignoratizio a chi ed in quale misura è stata trasferita la prestazione di
-libero passaggio.
-
-Sezione 3: Prova e informazione
-Art. 10
-
-Prova
-
-L’assicurato che fa valere il diritto al prelievo anticipato o alla costituzione in pegno
-deve provare all’istituto di previdenza che le relative condizioni sono adempiute.
-Art. 11
-
-Informazione dell’assicurato
+###### Art. 11 Informazione dell’assicurato
 
 In caso di prelievo anticipato, di costituzione in pegno o su richiesta scritta dell’assicurato, l’istituto di previdenza informa l’assicurato:
-a.
 
-7
+- a. sul capitale di previdenza a sua disposizione per la proprietà di un’abitazione;
+- b. sulla riduzione della prestazione a seguito di prelievo anticipato o realizzazione di pegno;
+- c. sulla possibilità di colmare eventuali lacune nella previdenza per i casi di invalidità o morte, dovute a prelievo anticipato o realizzazione del pegno;
+- d. sull’obbligo fiscale in caso di prelievo anticipato o di realizzazione di pegno;
+- e. sul diritto alla restituzione delle imposte pagate, in caso di rimborso del prelievo anticipato o di rimborso dopo una realizzazione anticipata del pegno, nonché sul termine da osservare.
 
-8
+###### Art. 11a[^10] Prestazione di libero passaggio al momento del prelievo anticipato
 
-4
+L’istituto di previdenza determina il momento del prelievo anticipato e l’importo della prestazione di libero passaggio acquisita fino a quel momento.
 
-sul capitale di previdenza a sua disposizione per la proprietà di un’abitazione;
+###### Art. 12[^11] Obbligo di comunicazione del precedente istituto di previdenza
 
-Nuovo testo giusta il n. I1 dell’O del 29 set. 2006 concernente l’attuazione della L del
-18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
-la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-RS 831.42
+<sup>1</sup> Il precedente istituto di previdenza comunica spontaneamente al nuovo istituto in quale misura la prestazione di libero passaggio o di previdenza è gravata da pegno o sono stati effettuati prelievi anticipati.
 
-Promozione della proprietà d’abitazioni mediante i fondi
-della previdenza professionale. O
+<sup>2</sup> Comunica inoltre al nuovo istituto di previdenza il momento del prelievo anticipato e l’importo della prestazione di libero passaggio acquisita fino a quel momento.
 
-831.411
+# Capitolo 3: Disposizioni fiscali
 
-b.
+###### Art. 13 Obblighi di notifica
 
-sulla riduzione della prestazione a seguito di prelievo anticipato o realizzazione di pegno;
+<sup>1</sup> L’istituto di previdenza deve notificare all’Amministrazione federale delle contribuzioni, entro 30 giorni mediante l’apposito modulo, il prelievo anticipato o la realizzazione del pegno costituito sulla prestazione di libero passaggio come pure il rimborso all’istituto di previdenza.
 
-c.
+<sup>2</sup> L’Amministrazione federale delle contribuzioni tiene la contabilità dei prelievi anticipati e delle realizzazioni dei pegni notificati nonché della restituzione dei prelievi anticipati.
 
-sulla possibilità di colmare eventuali lacune nella previdenza per i casi di
-invalidità o morte, dovute a prelievo anticipato o realizzazione del pegno;
+<sup>3</sup> Essa conferma all’assicurato, su richiesta scritta di quest’ultimo, il saldo dei prelievi anticipati non ancora restituiti e gli indica l’autorità competente per il rimborso delle imposte pagate.
 
-d.
+###### Art. 14 Trattamento fiscale
 
-sull’obbligo fiscale in caso di prelievo anticipato o di realizzazione di pegno;
+<sup>1</sup> …[^12]
 
-e.
+<sup>2</sup> In caso di restituzione del prelievo anticipato, le imposte pagate vengono rimborsate senza interessi. Se vi sono stati diversi prelievi anticipati, in caso di restituzione di questi ultimi le imposte pagate vengono rimborsate secondo l’ordine dei prelievi anticipati. Se più Cantoni sono coinvolti si procede nello stesso modo.
 
-sul diritto alla restituzione delle imposte pagate, in caso di rimborso del prelievo anticipato o di rimborso dopo una realizzazione anticipata del pegno,
-nonché sul termine da osservare.
+<sup>3</sup>
 
-Art. 11a9
+Per la restituzione delle imposte dev’essere inoltrata una richiesta scritta all’autorità che le ha riscosse. Il richiedente deve inviare un attestato indicante:
 
-Prestazione di libero passaggio al momento del prelievo anticipato
+- a. il rimborso;
+- b. il capitale della previdenza investito nella proprietà d’abitazioni;
+- c. le imposte pagate alla Confederazione, al Cantone ed al Comune a seguito di un prelievo anticipato o della realizzazione di un pegno.
 
-L’istituto di previdenza determina il momento del prelievo anticipato e l’importo della
-prestazione di libero passaggio acquisita fino a quel momento.
-Art. 1210
+# Capitolo 4: Disposizioni particolari
 
-Obbligo di comunicazione del precedente istituto di previdenza
+###### Art. 15 Calcolo del ricavo della vendita
 
-1 Il precedente istituto di previdenza comunica spontaneamente al nuovo istituto in
+Per il calcolo del ricavo della vendita secondo l’articolo 30*d* capoverso 5 LPP non sono considerati gli impegni risultanti da mutui contratti nel corso dei due anni che precedono la vendita della proprietà d’abitazione, a condizione che l’assicurato provi che questi erano necessari per il finanziamento della sua proprietà.
 
-quale misura la prestazione di libero passaggio o di previdenza è gravata da pegno o
-sono stati effettuati prelievi anticipati.
-2 Comunica inoltre al nuovo istituto di previdenza il momento del prelievo anticipato
+###### Art. 16 Partecipazione a cooperative di costruzione d’abitazioni e simili
 
-e l’importo della prestazione di libero passaggio acquisita fino a quel momento.
+<sup>1</sup> Il regolamento della cooperativa di costruzione d’abitazioni deve prevedere che i fondi della previdenza versati dall’assicurato per l’acquisto di quote di partecipazione vengano trasferiti, in caso di uscita dalla cooperativa, ad un’altra cooperativa di costruzione d’abitazioni o ad un altro organismo di costruzione di cui l’assicurato stesso usa un’abitazione oppure ad un istituto di previdenza professionale.
 
-Capitolo 3: Disposizioni fiscali
-Art. 13
+<sup>2</sup> Il capoverso 1 si applica per analogia alle partecipazioni di cui all’articolo 3 lettere b–c.
 
-Obblighi di notifica
+<sup>3</sup> Quote e partecipazioni simili vanno depositate presso il corrispondente istituto di previdenza fino al rimborso, all’insorgere del caso di previdenza o al pagamento in contanti.
 
-1 L’istituto di previdenza deve notificare all’Amministrazione federale delle contri-
+###### Art. 17 Costi dell’assicurazione complementare
 
-buzioni, entro 30 giorni mediante l’apposito modulo, il prelievo anticipato o la realizzazione del pegno costituito sulla prestazione di libero passaggio come pure il
-rimborso all’istituto di previdenza.
-2 L’Amministrazione federale delle contribuzioni tiene la contabilità dei prelievi
-anticipati e delle realizzazioni dei pegni notificati nonché della restituzione dei
-prelievi anticipati.
-3 Essa conferma all’assicurato, su richiesta scritta di quest’ultimo, il saldo dei prelievi
+I costi dell’assicurazione complementare secondo l’articolo 30*c* capoverso 4 LPP e l’articolo 331*e*capoverso 4 CO sono a carico dell’assicurato.
 
-anticipati non ancora restituiti e gli indica l’autorità competente per il rimborso delle
-imposte pagate.
+# Capitolo 5: Disposizioni finali
 
-9
-10
+###### Art. 18[^13]
 
-Introdotto dal n. 2 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
-(RU 2016 2347).
-Nuovo testo giusta il n. 2 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
-(RU 2016 2347).
+###### Art. 19 Diritto previgente: abrogazione
 
-5
+L’ordinanza del 7 maggio 1986[^14] che promuove la proprietà di abitazioni per mezzo della previdenza professionale per la vecchiaia è abrogata.
 
-831.411
-Art. 14
+###### Art. 20 Modificazione del diritto vigente
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+…[^15]
 
-Trattamento fiscale
+###### Art. 20a[^16] Disposizione transitoria della modifica del 10 giugno 2016
 
-1 ...11
-2 In caso di restituzione del prelievo anticipato, le imposte pagate vengono rimborsate
+Se il prelievo anticipato è stato effettuato prima dell’entrata in vigore della modifica del 10 giugno 2016 e non è più possibile accertare la quota dell’avere di vecchiaia (art. 15 LPP) rispetto all’importo prelevato, l’importo rimborsato è assegnato all’avere di vecchiaia e al rimanente avere di previdenza proporzionalmente al rapporto esistente tra questi due averi immediatamente prima del rimborso.
 
-senza interessi. Se vi sono stati diversi prelievi anticipati, in caso di restituzione di
-questi ultimi le imposte pagate vengono rimborsate secondo l’ordine dei prelievi
-anticipati. Se più Cantoni sono coinvolti si procede nello stesso modo.
-3 Per la restituzione delle imposte dev’essere inoltrata una richiesta scritta all’autorità
-
-che le ha riscosse. Il richiedente deve inviare un attestato indicante:
-a.
-
-il rimborso;
-
-b.
-
-il capitale della previdenza investito nella proprietà d’abitazioni;
-
-c.
-
-le imposte pagate alla Confederazione, al Cantone ed al Comune a seguito di
-un prelievo anticipato o della realizzazione di un pegno.
-
-Capitolo 4: Disposizioni particolari
-Art. 15
-
-Calcolo del ricavo della vendita
-
-Per il calcolo del ricavo della vendita secondo l’articolo 30d capoverso 5 LPP non
-sono considerati gli impegni risultanti da mutui contratti nel corso dei due anni che
-precedono la vendita della proprietà d’abitazione, a condizione che l’assicurato provi
-che questi erano necessari per il finanziamento della sua proprietà.
-Art. 16
-
-Partecipazione a cooperative di costruzione d’abitazioni e simili
-
-1 Il regolamento della cooperativa di costruzione d’abitazioni deve prevedere che i
-
-fondi della previdenza versati dall’assicurato per l’acquisto di quote di partecipazione
-vengano trasferiti, in caso di uscita dalla cooperativa, ad un’altra cooperativa di
-costruzione d’abitazioni o ad un altro organismo di costruzione di cui l’assicurato
-stesso usa un’abitazione oppure ad un istituto di previdenza professionale.
-2 Il capoverso 1 si applica per analogia alle partecipazioni di cui all’articolo 3 lette-
-
-re b–c.
-Quote e partecipazioni simili vanno depositate presso il corrispondente istituto di
-previdenza fino al rimborso, all’insorgere del caso di previdenza o al pagamento in
-contanti.
-Art. 17
-
-Costi dell’assicurazione complementare
-
-I costi dell’assicurazione complementare secondo l’articolo 30c capoverso 4 LPP e
-l’articolo 331e capoverso 4 CO sono a carico dell’assicurato.
-
-11
-
-6
-
-Abrogato dal n. 1 dell’all. all’O del 10 giu. 2005, con effetto dal 1° gen. 2006
-(RU 2005 4279).
-
-Promozione della proprietà d’abitazioni mediante i fondi
-della previdenza professionale. O
-
-831.411
-
-Capitolo 5: Disposizioni finali
-Art. 1812
-Art. 19
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 7 maggio 198613 che promuove la proprietà di abitazioni per mezzo
-della previdenza professionale per la vecchiaia è abrogata.
-Art. 20
-
-Modificazione del diritto vigente
-
-...14
-Art. 20a15
-
-Disposizione transitoria della modifica del 10 giugno 2016
-
-Se il prelievo anticipato è stato effettuato prima dell’entrata in vigore della modifica
-del 10 giugno 2016 e non è più possibile accertare la quota dell’avere di vecchiaia
-(art. 15 LPP) rispetto all’importo prelevato, l’importo rimborsato è assegnato
-all’avere di vecchiaia e al rimanente avere di previdenza proporzionalmente al
-rapporto esistente tra questi due averi immediatamente prima del rimborso.
-Art. 21
-
-Entrata in vigore
+###### Art. 21 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-Disposizione finale della modifica del 27 ottobre 200416
-Per quel che riguarda la limitazione o il rifiuto del versamento in caso di copertura
-insufficiente, le richieste di prelievo anticipato inoltrate prima del 1° gennaio 2005
-sottostanno alle disposizioni del diritto vigente.
+# Disposizione finale della modifica del 27 ottobre 2004[^17]
 
-12
-13
-14
-15
-16
+Per quel che riguarda la limitazione o il rifiuto del versamento in caso di copertura insufficiente, le richieste di prelievo anticipato inoltrate prima del 1° gennaio 2005 sottostanno alle disposizioni del diritto vigente.
 
-Abrogato dal n. IV 47 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[RU 1986 864]
-La mod. può essere consultata alla RU 1994 2379.
-Introdotto dal n. 2 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
-(RU 2016 2347).
-RU 2004 4643 all. 2
-
-7
-
-831.411
-
-8
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+[^1]: RS 831.40
+[^2]: RS 220
+[^3]: Nuovo testo giusta il n. I1 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+[^4]: Nuovo testo giusta il n. 2 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+[^5]: Introdotti dal n. III dell’O del 21 mag. 2003 (RU 2003 1725). Abrogati dal n. 2 dell’all. all’O del 27 ott. 2004, con effetto dal 1° gen. 2005 (RU 2004 4643).
+[^6]: Introdotto dal n. 2 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+[^7]: Nuovo testo giusta il n. I dell’O del 30 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5017).
+[^8]: Nuovo testo giusta il n. I1 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+[^9]: RS 831.42
+[^10]: Introdotto dal n. 2 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^11]: Nuovo testo giusta il n. 2 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^12]: Abrogato dal n. 1 dell’all. all’O del 10 giu. 2005, con effetto dal 1° gen. 2006 (RU 2005 4279).
+[^13]: Abrogato dal n. IV 47 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^14]: [RU 1986 864]
+[^15]: La mod. può essere consultata alla RU 1994 2379.
+[^16]: Introdotto dal n. 2 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^17]: RU 2004 4643 all. 2

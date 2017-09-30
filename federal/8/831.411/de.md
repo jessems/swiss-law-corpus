@@ -5,462 +5,244 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379"
 title: "Verordnung vom 3. Oktober 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge (WEFV)"
 short: "WEFV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20170101-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20171001/de/xml/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20171001-de-xml-6.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Wohneigentumsförderung
-mit Mitteln der beruflichen Vorsorge
-
 831.411
+
+Verordnung<br>über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge
 
 (WEFV)
-vom 3. Oktober 1994 (Stand am 1. Januar 2017)
+
+vom 3. Oktober 1994 (Stand am 1. Oktober 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 30c Absatz 7, 30f und 97 Absatz 1 des Bundesgesetzes
-vom 25. Juni 19821 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)
-sowie Artikel 331d Absatz 7 des Obligationenrechts (OR)2,
+
+gestützt auf die Artikel 30*c* Absatz 7, 30*f* und 97 Absatz 1 des Bundesgesetzes vom 25. Juni 1982[^1] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)<br>sowie Artikel 331*d* Absatz 7 des Obligationenrechts (OR)[^2],
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Zulässige Verwendungszwecke
+###### Art. 1 Zulässige Verwendungszwecke
 
-1 Die Mittel der beruflichen Vorsorge dürfen verwendet werden für:
+<sup>1</sup>
 
-a.
+Die Mittel der beruflichen Vorsorge dürfen verwendet werden für:
 
-Erwerb und Erstellung von Wohneigentum;
+- a. Erwerb und Erstellung von Wohneigentum;
+- b. Beteiligungen am Wohneigentum;
+- c. Rückzahlung von Hypothekardarlehen.
 
-b.
+<sup>2</sup> Die versicherte Person darf die Mittel der beruflichen Vorsorge gleichzeitig nur für ein Objekt verwenden.
 
-Beteiligungen am Wohneigentum;
+###### Art. 2 Wohneigentum
 
-c.
+<sup>1</sup>
 
-Rückzahlung von Hypothekardarlehen.
+Zulässige Objekte des Wohneigentums sind:
 
-2 Die versicherte Person darf die Mittel der beruflichen Vorsorge gleichzeitig nur für
+- a. die Wohnung;
+- b. das Einfamilienhaus.
 
-ein Objekt verwenden.
-Art. 2
+<sup>2</sup>
 
-Wohneigentum
+Zulässige Formen des Wohneigentums sind:
 
-1 Zulässige Objekte des Wohneigentums sind:
+- a. das Eigentum;
+- b. das Miteigentum, namentlich das Stockwerkeigentum;
+- c.[^3] das Eigentum der versicherten Person mit ihrem Ehegatten oder mit der eingetragenen Partnerin oder dem eingetragenen Partner zu gesamter Hand;
+- d. das selbständige und dauernde Baurecht.
 
-a.
-
-die Wohnung;
-
-b.
-
-das Einfamilienhaus.
-
-2 Zulässige Formen des Wohneigentums sind:
-
-a.
-
-das Eigentum;
-
-b.
-
-das Miteigentum, namentlich das Stockwerkeigentum;
-
-c.3 das Eigentum der versicherten Person mit ihrem Ehegatten oder mit der eingetragenen Partnerin oder dem eingetragenen Partner zu gesamter Hand;
-AS 1994 2379
-1
-SR 831.40
-2
-SR 220
-3
-Fassung gemäss Ziff. I 1 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
-
-1
-
-831.411
-d.
-Art. 3
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-das selbständige und dauernde Baurecht.
-Beteiligungen
+###### Art. 3 Beteiligungen
 
 Zulässige Beteiligungen sind:
-a.
 
-der Erwerb von Anteilscheinen an einer Wohnbaugenossenschaft;
+- a. der Erwerb von Anteilscheinen an einer Wohnbaugenossenschaft;
+- b. der Erwerb von Aktien einer Mieter-Aktiengesellschaft;
+- c. die Gewährung von partiarischen Darlehen an einen gemeinnützigen Wohnbauträger.
 
-b.
+###### Art. 4 Eigenbedarf
 
-der Erwerb von Aktien einer Mieter-Aktiengesellschaft;
+<sup>1</sup> Als Eigenbedarf gilt die Nutzung durch die versicherte Person an ihrem Wohnsitz oder an ihrem gewöhnlichen Aufenthalt.
 
-c.
+<sup>2</sup> Wenn die versicherte Person nachweist, dass die Nutzung vorübergehend nicht möglich ist, so ist die Vermietung während dieser Zeit zulässig.
 
-die Gewährung von partiarischen Darlehen an einen gemeinnützigen Wohnbauträger.
+# 2. Kapitel: Modalitäten
 
-Art. 4
+## 1. Abschnitt: Vorbezug
 
-Eigenbedarf
+###### Art. 5 Mindestbetrag und Begrenzung
 
-1 Als Eigenbedarf gilt die Nutzung durch die versicherte Person an ihrem Wohnsitz
+<sup>1</sup> Der Mindestbetrag für den Vorbezug beträgt 20 000 Franken.
 
-oder an ihrem gewöhnlichen Aufenthalt.
-2 Wenn die versicherte Person nachweist, dass die Nutzung vorübergehend nicht
+<sup>2</sup> Dieser Mindestbetrag gilt nicht für den Erwerb von Anteilscheinen an Wohnbaugenossenschaften und von ähnlichen Beteiligungen sowie für Ansprüche gegenüber Freizügigkeitseinrichtungen.
 
-möglich ist, so ist die Vermietung während dieser Zeit zulässig.
+<sup>3</sup> Ein Vorbezug kann alle fünf Jahre geltend gemacht werden.
 
-2. Kapitel: Modalitäten
-1. Abschnitt: Vorbezug
-Art. 5
+<sup>4</sup>
 
-Mindestbetrag und Begrenzung
+Hat die versicherte Person das Alter 50 überschritten, darf sie höchstens den grösseren der beiden nachfolgenden Beträge beziehen:
 
-1 Der Mindestbetrag für den Vorbezug beträgt 20 000 Franken.
-2 Dieser Mindestbetrag gilt nicht für den Erwerb von Anteilscheinen an Wohnbau-
+- a. den im Alter 50 ausgewiesenen Betrag der Freizügigkeitsleistung, erhöht um die nach dem Alter 50 vorgenommenen Rückzahlungen und vermindert um den Betrag, der aufgrund von Vorbezügen oder Pfandverwertungen nach dem Alter 50 für das Wohneigentum eingesetzt worden ist.
+- b. die Hälfte der Differenz zwischen der Freizügigkeitsleistung im Zeitpunkt des Vorbezugs und der für das Wohneigentum in diesem Zeitpunkt bereits eingesetzten Freizügigkeitsleistung.
 
-genossenschaften und von ähnlichen Beteiligungen sowie für Ansprüche gegenüber
-Freizügigkeitseinrichtungen.
-3 Ein Vorbezug kann alle fünf Jahre geltend gemacht werden.
-4 Hat die versicherte Person das Alter 50 überschritten, darf sie höchstens den grös-
+###### Art. 6 Auszahlung
 
-seren der beiden nachfolgenden Beträge beziehen:
+<sup>1</sup> Die Vorsorgeeinrichtung zahlt den Vorbezug spätestens nach sechs Monaten aus, nachdem die versicherte Person ihren Anspruch geltend gemacht hat.[^4]
 
-2
+<sup>2</sup> Die Vorsorgeeinrichtung zahlt den Vorbezug gegen Vorweis der entsprechenden Belege und im Einverständnis der versicherten Person direkt an den Verkäufer, Ersteller, Darlehensgeber oder an die nach Artikel 1 Absatz 1 Buchstabe b Berechtigten aus.
 
-a.
+<sup>3</sup> Absatz 2 gilt sinngemäss für die Auszahlung aufgrund einer Verwertung der verpfändeten Freizügigkeitsleistung.
 
-den im Alter 50 ausgewiesenen Betrag der Freizügigkeitsleistung, erhöht um
-die nach dem Alter 50 vorgenommenen Rückzahlungen und vermindert um
-den Betrag, der aufgrund von Vorbezügen oder Pfandverwertungen nach
-dem Alter 50 für das Wohneigentum eingesetzt worden ist.
+<sup>4</sup> Ist eine Auszahlung innerhalb von sechs Monaten aus Liquiditätsgründen nicht möglich oder zumutbar, so erstellt die Vorsorgeeinrichtung eine Prioritätenordnung, die der Aufsichtsbehörde zur Kenntnis zu bringen ist.
 
-b.
+<sup>5–6</sup> …[^5]
 
-die Hälfte der Differenz zwischen der Freizügigkeitsleistung im Zeitpunkt
-des Vorbezugs und der für das Wohneigentum in diesem Zeitpunkt bereits
-eingesetzten Freizügigkeitsleistung.
+###### Art. 6a[^6] Beschränkung der Auszahlung bei Unterdeckung
 
-Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge. V
+<sup>1</sup> Sofern das Reglement dies vorsieht, kann die Vorsorgeeinrichtung bei Unterdeckung die Auszahlung des Vorbezugs zeitlich und betragsmässig einschränken oder ganz verweigern, wenn der Vorbezug der Rückzahlung von Hypothekardarlehen dient.
 
-Art. 6
+<sup>2</sup> Die Einschränkung oder Verweigerung der Auszahlung ist nur für die Dauer der Unterdeckung möglich. Die Vorsorgeeinrichtung muss die versicherte Person, welcher die Auszahlung eingeschränkt oder verweigert wird, über die Dauer und das Ausmass der Massnahme informieren.
 
-831.411
+###### Art. 7 Rückzahlung
 
-Auszahlung
+<sup>1</sup> Der Mindestbetrag für eine Rückzahlung beträgt 10 000 Franken.[^7]
 
-1 Die Vorsorgeeinrichtung zahlt den Vorbezug spätestens nach sechs Monaten aus,
+<sup>2</sup> Ist der ausstehende Vorbezug kleiner als der Mindestbetrag, so ist die Rückzahlung in einem einzigen Betrag zu leisten.
 
-nachdem die versicherte Person ihren Anspruch geltend gemacht hat.4
-2 Die Vorsorgeeinrichtung zahlt den Vorbezug gegen Vorweis der entsprechenden
+<sup>3</sup> Die Vorsorgeeinrichtung hat der versicherten Person die Rückzahlung des Vorbezugs auf dem von der Eidgenössischen Steuerverwaltung herausgegebenen Formular zu bescheinigen.
 
-Belege und im Einverständnis der versicherten Person direkt an den Verkäufer,
-Ersteller, Darlehensgeber oder an die nach Artikel 1 Absatz 1 Buchstabe b Berechtigten aus.
-3 Absatz 2 gilt sinngemäss für die Auszahlung aufgrund einer Verwertung der ver-
+## 2. Abschnitt: Verpfändung
 
-pfändeten Freizügigkeitsleistung.
-4 Ist eine Auszahlung innerhalb von sechs Monaten aus Liquiditätsgründen nicht
+###### Art. 8 Begrenzung
 
-möglich oder zumutbar, so erstellt die Vorsorgeeinrichtung eine Prioritätenordnung,
-die der Aufsichtsbehörde zur Kenntnis zu bringen ist.
-5–6 ...5
+<sup>1</sup> Der Anspruch auf Verpfändung eines Betrages maximal in der Höhe der Freizügigkeitsleistung ist für eine versicherte Person vor dem Alter 50 auf die Freizügigkeitsleistung im Zeitpunkt der Pfandverwertung begrenzt.
 
-Art. 6a6
+<sup>2</sup> Der Anspruch auf Verpfändung der Freizügigkeitsleistung einer versicherten Person, die das Alter 50 überschritten hat, richtet sich sinngemäss nach Artikel 5 Absatz 4.
 
-Beschränkung der Auszahlung bei Unterdeckung
+###### Art. 9 Zustimmung des Pfandgläubigers
 
-1 Sofern
+<sup>1</sup>
 
-das Reglement dies vorsieht, kann die Vorsorgeeinrichtung bei Unterdeckung die Auszahlung des Vorbezugs zeitlich und betragsmässig einschränken
-oder ganz verweigern, wenn der Vorbezug der Rückzahlung von Hypothekardarlehen dient.
+Die schriftliche Zustimmung des Pfandgläubigers ist, soweit die Pfandsumme betroffen ist, erforderlich für:
 
-2 Die Einschränkung oder Verweigerung der Auszahlung ist nur für die Dauer der
+- a. die Barauszahlung der Freizügigkeitsleistung;
+- b. die Auszahlung der Vorsorgeleistung;
+- c.[^8] die Übertragung eines Teils der Freizügigkeitsleistung infolge Scheidung oder gerichtlicher Auflösung einer eingetragenen Partnerschaft auf eine Vorsorgeeinrichtung des anderen Ehegatten oder der anderen eingetragenen Partnerin oder des anderen eingetragenen Partners (Art. 22 und 22*d* des Freizügigkeitsgesetzes vom 17. Dezember 1993[^9]).
 
-Unterdeckung möglich. Die Vorsorgeeinrichtung muss die versicherte Person, welcher die Auszahlung eingeschränkt oder verweigert wird, über die Dauer und das
-Ausmass der Massnahme informieren.
-Art. 7
+<sup>2</sup> Verweigert der Pfandgläubiger die Zustimmung, so hat die Vorsorgeeinrichtung den entsprechenden Betrag sicherzustellen.
 
-Rückzahlung
+<sup>3</sup> Wechselt die versicherte Person die Vorsorgeeinrichtung, so muss die bisherige Vorsorgeeinrichtung dem Pfandgläubiger mitteilen, an wen und in welchem Umfang die Freizügigkeitsleistung übertragen wird.
 
-1 Der Mindestbetrag für eine Rückzahlung beträgt 20 000 Franken.
-2 Ist der ausstehende Vorbezug kleiner als der Mindestbetrag, so ist die Rückzahlung
+## 3. Abschnitt: Nachweis und Information
 
-in einem einzigen Betrag zu leisten.
-3 Die Vorsorgeeinrichtung hat der versicherten Person die Rückzahlung des Vor-
+###### Art. 10 Nachweis
 
-bezugs auf dem von der Eidgenössischen Steuerverwaltung herausgegebenen Formular zu bescheinigen.
+Macht die versicherte Person ihren Anspruch auf Vorbezug oder Verpfändung geltend, so hat sie gegenüber der Vorsorgeeinrichtung den Nachweis zu erbringen, dass die Voraussetzungen dafür erfüllt sind.
 
-4
-5
-6
+###### Art. 11 Information der versicherten Person
 
-Fassung gemäss Anhang Ziff. 2 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4643).
-Eingefügt durch Ziff. III der V vom 21. Mai 2003 (AS 2003 1725). Aufgehoben durch
-Anhang Ziff. 2 der V vom 27. Okt. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4643).
-Eingefügt durch Anhang Ziff. 2 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4643).
+Die Vorsorgeeinrichtung informiert die versicherte Person bei einem Vorbezug, bei einer Verpfändung oder auf ihr schriftliches Gesuch hin über:
 
-3
+- a. das ihr für das Wohneigentum zur Verfügung stehende Vorsorgekapital;
+- b. die mit einem Vorbezug oder mit einer Pfandverwertung verbundene Leistungskürzung;
+- c. die Möglichkeit zur Schliessung einer durch den Vorbezug oder durch die Pfandverwertung entstehenden Lücke im Vorsorgeschutz für Invalidität oder Tod;
+- d. die Steuerpflicht bei Vorbezug oder bei Pfandverwertung;
+- e. den bei Rückzahlung des Vorbezugs oder den bei Rückzahlung nach einer vorgängig erfolgten Pfandverwertung bestehenden Anspruch auf Rückerstattung der bezahlten Steuern sowie über die zu beachtende Frist.
 
-831.411
+###### Art. 11a[^10] Freizügigkeitsleistung im Zeitpunkt des Vorbezugs
 
-Alters-, Hinterlassenen- und Invalidenversicherung
+Die Vorsorgeeinrichtung muss den Zeitpunkt des Vorbezugs und die Höhe der bis zu diesem Zeitpunkt erworbenen Freizügigkeitsleistung festhalten.
 
-2. Abschnitt: Verpfändung
-Art. 8
+###### Art. 12[^11] Mitteilungspflicht der bisherigen Vorsorgeeinrichtung
 
-Begrenzung
+<sup>1</sup> Die bisherige Vorsorgeeinrichtung muss der neuen Vorsorgeeinrichtung unaufgefordert mitteilen, in welchem Umfang die Freizügigkeits- oder die Vorsorgeleistung verpfändet ist oder Mittel vorbezogen wurden.
 
-1 Der Anspruch auf Verpfändung eines Betrages maximal in der Höhe der Frei-
+<sup>2</sup> Sie muss der neuen Vorsorgeeinrichtung zudem den Zeitpunkt des Vorbezugs und die Höhe der bis zu diesem Zeitpunkt erworbenen Freizügigkeitsleistung mitteilen.
 
-zügigkeitsleistung ist für eine versicherte Person vor dem Alter 50 auf die Freizügigkeitsleistung im Zeitpunkt der Pfandverwertung begrenzt.
-2 Der Anspruch auf Verpfändung der Freizügigkeitsleistung einer versicherten Per-
+# 3. Kapitel: Steuerliche Bestimmungen
 
-son, die das Alter 50 überschritten hat, richtet sich sinngemäss nach Artikel 5 Absatz 4.
-Art. 9
+###### Art. 13 Meldepflichten
 
-Zustimmung des Pfandgläubigers
+<sup>1</sup> Die Vorsorgeeinrichtung hat den Vorbezug oder die Pfandverwertung der Freizügigkeitsleistung sowie die Rückzahlung an die Vorsorgeeinrichtung der Eidgenössischen Steuerverwaltung innerhalb von 30 Tagen auf dem dafür vorgesehenen Formular zu melden.
 
-1 Die
+<sup>2</sup> Die Eidgenössische Steuerverwaltung führt Buch über die gemeldeten Vorbezüge und Pfandverwertungen sowie über die Rückzahlungen der Vorbezüge.
 
-schriftliche Zustimmung des Pfandgläubigers ist, soweit die Pfandsumme
-betroffen ist, erforderlich für:
-a.
+<sup>3</sup> Sie bestätigt der versicherten Person auf deren schriftliches Ersuchen hin die Höhe der ausstehenden Vorbezüge und weist sie auf die für die Rückerstattung der bezahlten Steuern zuständige Behörde hin.
 
-die Barauszahlung der Freizügigkeitsleistung;
+###### Art. 14 Steuerliche Behandlung
 
-b.
+<sup>1</sup> …[^12]
 
-die Auszahlung der Vorsorgeleistung;
+<sup>2</sup> Bei Rückzahlung des Vorbezugs wird der bezahlte Steuerbetrag ohne Zins zurückerstattet. Liegen mehrere Vorbezüge vor, so erfolgt bei deren Rückzahlung die Rückerstattung der bezahlten Steuern in der Reihenfolge der ausbezahlten Vorbezüge. Die gleiche Reihenfolge gilt, wenn mehrere Kantone betroffen sind.
 
-c.7 die Übertragung eines Teils der Freizügigkeitsleistung infolge Scheidung
-oder gerichtlicher Auflösung einer eingetragenen Partnerschaft auf eine Vorsorgeeinrichtung des anderen Ehegatten oder der anderen eingetragenen
-Partnerin oder des anderen eingetragenen Partners (Art. 22 und 22d des Freizügigkeitsgesetzes vom 17. Dezember 19938).
-2 Verweigert der Pfandgläubiger die Zustimmung, so hat die Vorsorgeeinrichtung
+<sup>3</sup>
 
-den entsprechenden Betrag sicherzustellen.
-3 Wechselt die versicherte Person die Vorsorgeeinrichtung, so muss die bisherige
+Für die Rückerstattung des Steuerbetrages ist ein schriftliches Gesuch an diejenige Behörde zu richten, die ihn erhoben hat. Der Gesuchsteller hat eine Bescheinigung einzureichen über:
 
-Vorsorgeeinrichtung dem Pfandgläubiger mitteilen, an wen und in welchem Umfang
-die Freizügigkeitsleistung übertragen wird.
+- a. die Rückzahlung;
+- b. das im Wohneigentum investierte Vorsorgekapital;
+- c. den für den Bund, den Kanton und die Gemeinde aufgrund eines Vorbezugs oder einer Pfandverwertung bezahlten Steuerbetrag.
 
-3. Abschnitt: Nachweis und Information
-Art. 10
+# 4. Kapitel: Besondere Bestimmungen
 
-Nachweis
+###### Art. 15 Berechnung des Verkaufserlöses
 
-Macht die versicherte Person ihren Anspruch auf Vorbezug oder Verpfändung geltend, so hat sie gegenüber der Vorsorgeeinrichtung den Nachweis zu erbringen, dass
-die Voraussetzungen dafür erfüllt sind.
-Art. 11
+Für die Berechnung des Verkaufserlöses nach Artikel 30*d* Absatz 5 BVG werden die innerhalb von zwei Jahren vor dem Verkauf des Wohneigentums eingegangenen Darlehensverpflichtungen nicht berücksichtigt, es sei denn, die versicherte Person weise nach, dass diese zur Finanzierung ihres Wohneigentums notwendig gewesen sind.
 
-Information der versicherten Person
+###### Art. 16 Beteiligung an Wohnbaugenossenschaften und an ähnlichen Formen
 
-Die Vorsorgeeinrichtung informiert die versicherte Person bei einem Vorbezug, bei
-einer Verpfändung oder auf ihr schriftliches Gesuch hin über:
-7
+<sup>1</sup> Das Reglement der Wohnbaugenossenschaft muss vorsehen, dass die von der versicherten Person für den Erwerb von Anteilscheinen einbezahlten Vorsorgegelder bei Austritt aus der Genossenschaft entweder einer anderen Wohnbaugenossenschaft oder einem anderen Wohnbauträger, von dem die versicherte Person eine Wohnung selbst benutzt, oder einer Einrichtung der beruflichen Vorsorge überwiesen werden.
 
-8
+<sup>2</sup> Absatz 1 gilt sinngemäss für Beteiligungen nach Artikel 3 Buchstaben b und c.
 
-4
+<sup>3</sup> Anteilscheine und ähnliche Beteiligungspapiere sind bis zur Rückzahlung oder bis zum Eintritt des Vorsorgefalles oder der Barauszahlung bei der betreffenden Vorsorgeeinrichtung zu hinterlegen.
 
-Fassung gemäss Ziff. I 1 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
-SR 831.42
+###### Art. 17 Kosten der Zusatzversicherung
 
-Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge. V
+Die Kosten der Zusatzversicherung nach Artikel 30*c* Absatz 4 BVG und Artikel 331*e*Absatz 4 OR trägt die versicherte Person.
 
-831.411
+# 5. Kapitel: Schlussbestimmungen
 
-a.
+###### Art. 18[^13]
 
-das ihr für das Wohneigentum zur Verfügung stehende Vorsorgekapital;
+###### Art. 19 Aufhebung bisherigen Rechts
 
-b.
+Die Verordnung vom 7. Mai 1986[^14] über die Wohneigentumsförderung mit den Mitteln der beruflichen Altersvorsorge wird aufgehoben.
 
-die mit einem Vorbezug oder mit einer Pfandverwertung verbundene Leistungskürzung;
+###### Art. 20 Änderung bisherigen Rechts
 
-c.
+…[^15]
 
-die Möglichkeit zur Schliessung einer durch den Vorbezug oder durch die
-Pfandverwertung entstehenden Lücke im Vorsorgeschutz für Invalidität oder
-Tod;
+###### Art. 20a[^16] Übergangsbestimmung zur Änderung vom 10. Juni 2016
 
-d.
+Wurde der Vorbezug vor Inkrafttreten der Änderung vom 10. Juni 2016 vorgenommen und lässt sich der Anteil des Altersguthabens (Art. 15 BVG) am vorbezogenen Betrag nicht mehr ermitteln, so wird der zurückbezahlte Betrag dem Altersguthaben und dem übrigen Vorsorgeguthaben in dem Verhältnis zugeordnet, das zwischen diesen beiden Guthaben unmittelbar vor der Rückzahlung bestand.
 
-die Steuerpflicht bei Vorbezug oder bei Pfandverwertung;
-
-e.
-
-den bei Rückzahlung des Vorbezugs oder den bei Rückzahlung nach einer
-vorgängig erfolgten Pfandverwertung bestehenden Anspruch auf Rückerstattung der bezahlten Steuern sowie über die zu beachtende Frist.
-
-Art. 11a9
-
-Freizügigkeitsleistung im Zeitpunkt des Vorbezugs
-
-Die Vorsorgeeinrichtung muss den Zeitpunkt des Vorbezugs und die Höhe der bis zu
-diesem Zeitpunkt erworbenen Freizügigkeitsleistung festhalten.
-Art. 1210
-
-Mitteilungspflicht der bisherigen Vorsorgeeinrichtung
-
-1 Die bisherige Vorsorgeeinrichtung muss der neuen Vorsorgeeinrichtung unaufge-
-
-fordert mitteilen, in welchem Umfang die Freizügigkeits- oder die Vorsorgeleistung
-verpfändet ist oder Mittel vorbezogen wurden.
-2 Sie muss der neuen Vorsorgeeinrichtung zudem den Zeitpunkt des Vorbezugs und
-
-die Höhe der bis zu diesem Zeitpunkt erworbenen Freizügigkeitsleistung mitteilen.
-
-3. Kapitel: Steuerliche Bestimmungen
-Art. 13
-
-Meldepflichten
-
-1 Die Vorsorgeeinrichtung hat den Vorbezug oder die Pfandverwertung der Frei-
-
-zügigkeitsleistung sowie die Rückzahlung an die Vorsorgeeinrichtung der Eidgenössischen Steuerverwaltung innerhalb von 30 Tagen auf dem dafür vorgesehenen Formular zu melden.
-2 Die Eidgenössische Steuerverwaltung führt Buch über die gemeldeten Vorbezüge
-
-und Pfandverwertungen sowie über die Rückzahlungen der Vorbezüge.
-3 Sie bestätigt der versicherten Person auf deren schriftliches Ersuchen hin die Höhe
-
-der ausstehenden Vorbezüge und weist sie auf die für die Rückerstattung der bezahlten Steuern zuständige Behörde hin.
-
-9
-10
-
-Eingefügt durch Anhang Ziff. 2 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 2347).
-Fassung gemäss Anhang Ziff. 2 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 2347).
-
-5
-
-831.411
-Art. 14
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-Steuerliche Behandlung
-
-1 ...11
-2 Bei Rückzahlung des Vorbezugs wird der bezahlte Steuerbetrag ohne Zins zurück-
-
-erstattet. Liegen mehrere Vorbezüge vor, so erfolgt bei deren Rückzahlung die
-Rückerstattung der bezahlten Steuern in der Reihenfolge der ausbezahlten Vorbezüge. Die gleiche Reihenfolge gilt, wenn mehrere Kantone betroffen sind.
-3 Für die Rückerstattung des Steuerbetrages ist ein schriftliches Gesuch an diejenige
-
-Behörde zu richten, die ihn erhoben hat. Der Gesuchsteller hat eine Bescheinigung
-einzureichen über:
-a.
-
-die Rückzahlung;
-
-b.
-
-das im Wohneigentum investierte Vorsorgekapital;
-
-c.
-
-den für den Bund, den Kanton und die Gemeinde aufgrund eines Vorbezugs
-oder einer Pfandverwertung bezahlten Steuerbetrag.
-
-4. Kapitel: Besondere Bestimmungen
-Art. 15
-
-Berechnung des Verkaufserlöses
-
-Für die Berechnung des Verkaufserlöses nach Artikel 30d Absatz 5 BVG werden die
-innerhalb von zwei Jahren vor dem Verkauf des Wohneigentums eingegangenen
-Darlehensverpflichtungen nicht berücksichtigt, es sei denn, die versicherte Person
-weise nach, dass diese zur Finanzierung ihres Wohneigentums notwendig gewesen
-sind.
-Art. 16
-
-Beteiligung an Wohnbaugenossenschaften und an ähnlichen Formen
-
-1 Das Reglement der Wohnbaugenossenschaft muss vorsehen, dass die von der ver-
-
-sicherten Person für den Erwerb von Anteilscheinen einbezahlten Vorsorgegelder
-bei Austritt aus der Genossenschaft entweder einer anderen Wohnbaugenossenschaft
-oder einem anderen Wohnbauträger, von dem die versicherte Person eine Wohnung
-selbst benutzt, oder einer Einrichtung der beruflichen Vorsorge überwiesen werden.
-2 Absatz 1 gilt sinngemäss für Beteiligungen nach Artikel 3 Buchstaben b und c.
-3 Anteilscheine und ähnliche Beteiligungspapiere sind bis zur Rückzahlung oder bis
-
-zum Eintritt des Vorsorgefalles oder der Barauszahlung bei der betreffenden Vorsorgeeinrichtung zu hinterlegen.
-Art. 17
-
-Kosten der Zusatzversicherung
-
-Die Kosten der Zusatzversicherung nach Artikel 30c Absatz 4 BVG und Artikel 331e Absatz 4 OR trägt die versicherte Person.
-
-11
-
-6
-
-Aufgehoben durch Anhang Ziff. 1 der V vom 10. Juni 2005, mit Wirkung seit
-1. Jan. 2006 (AS 2005 4279).
-
-Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge. V
-
-831.411
-
-5. Kapitel: Schlussbestimmungen
-Art. 1812
-Art. 19
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 7. Mai 198613 über die Wohneigentumsförderung mit den
-Mitteln der beruflichen Altersvorsorge wird aufgehoben.
-Art. 20
-
-Änderung bisherigen Rechts
-
-...14
-Art. 20a15
-
-Übergangsbestimmung zur Änderung vom 10. Juni 2016
-
-Wurde der Vorbezug vor Inkrafttreten der Änderung vom 10. Juni 2016 vorgenommen und lässt sich der Anteil des Altersguthabens (Art. 15 BVG) am vorbezogenen
-Betrag nicht mehr ermitteln, so wird der zurückbezahlte Betrag dem Altersguthaben
-und dem übrigen Vorsorgeguthaben in dem Verhältnis zugeordnet, das zwischen
-diesen beiden Guthaben unmittelbar vor der Rückzahlung bestand.
-Art. 21
-
-Inkrafttreten
+###### Art. 21 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-Schlussbestimmung der Änderung vom 27. Oktober 200416
-Für Gesuche um einen Vorbezug, die vor dem 1. Januar 2005 eingereicht wurden,
-gelten bezüglich der Einschränkung oder Verweigerung der Auszahlung bei Unterdeckung die Bestimmungen des bisherigen Rechts.
+# Schlussbestimmung der Änderung vom 27. Oktober 2004[^17]
 
-12
-13
-14
-15
-16
+Für Gesuche um einen Vorbezug, die vor dem 1. Januar 2005 eingereicht wurden, gelten bezüglich der Einschränkung oder Verweigerung der Auszahlung bei Unterdeckung die Bestimmungen des bisherigen Rechts.
 
-Aufgehoben durch Ziff. IV 47 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[AS 1986 864]
-Die Änderung kann unter AS 1994 2379 konsultiert werden.
-Eingefügt durch Anhang Ziff. 2 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 2347).
-AS 2004 4643 Anhang Ziff. 2
-
-7
-
-831.411
-
-8
-
-Alters-, Hinterlassenen- und Invalidenversicherung
+[^1]: SR 831.40
+[^2]: SR 220
+[^3]: Fassung gemäss Ziff. I 1 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
+[^4]: Fassung gemäss Anhang Ziff. 2 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4643).
+[^5]: Eingefügt durch Ziff. III der V vom 21. Mai 2003 (AS 2003 1725). Aufgehoben durch Anhang Ziff. 2 der V vom 27. Okt. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4643).
+[^6]: Eingefügt durch Anhang Ziff. 2 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4643).
+[^7]: Fassung gemäss Ziff. I der V vom 30. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 5017).
+[^8]: Fassung gemäss Ziff. I 1 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
+[^9]: SR 831.42
+[^10]: Eingefügt durch Anhang Ziff. 2 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017 (AS 2016 2347).
+[^11]: Fassung gemäss Anhang Ziff. 2 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017 (AS 2016 2347).
+[^12]: Aufgehoben durch Anhang Ziff. 1 der V vom 10. Juni 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 4279).
+[^13]: Aufgehoben durch Ziff. IV 47 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^14]: [AS 1986 864]
+[^15]: Die Änderung kann unter AS 1994 2379 konsultiert werden.
+[^16]: Eingefügt durch Anhang Ziff. 2 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017 (AS 2016 2347).
+[^17]: AS 2004 4643 Anhang Ziff. 2
