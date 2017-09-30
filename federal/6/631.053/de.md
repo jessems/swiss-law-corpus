@@ -4,8 +4,8 @@ sr: "631.053"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/257"
 title: "Verordnung vom 4. April 2007 über den Einsatz von Bildaufnahme-, Bildaufzeichnungs- und anderen Überwachungsgeräten durch das Bundesamt für Zoll und Grenzsicherheit"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-257-20070501-de-pdf-a.pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20171001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-257-20171001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,12 @@ Verordnung
 über den Einsatz von Bildaufnahme-,
 Bildaufzeichnungs- und anderen Überwachungsgeräten
 durch die Eidgenössische Zollverwaltung
-vom 4. April 2007 (Stand am 1. Mai 2007)
+vom 4. April 2007 (Stand am 1. Oktober 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 108 Absatz 2 des Zollgesetzes vom 18. März 20051 (ZG),
 verordnet:
+
 Art. 1
 
 Gegenstand
@@ -39,8 +40,7 @@ Wärmebildgeräte, Infrarotgeräte oder Bewegungsmelder);
 
 b.
 
-akustische Signale aufnehmen und aufzeichnen (Tonbildgeräte oder
-Geräuschmelder);
+akustische Signale aufnehmen und aufzeichnen (Tonbildgeräte oder Geräuschmelder);
 
 c.
 
@@ -74,9 +74,7 @@ Einsatzbereich
 
 a.
 
-damit unerlaubte Grenzübertritte von Personen oder Gefahren für die
-Sicherheit im grenzüberschreitenden Verkehr frühzeitig erkannt werden
-können (Art. 108 Abs. 1 Bst. a ZG): im Zollgebiet sowie in den Zollausschlussgebieten;
+damit unerlaubte Grenzübertritte von Personen oder Gefahren für die Sicherheit im grenzüberschreitenden Verkehr frühzeitig erkannt werden können (Art. 108 Abs. 1 Bst. a ZG): im Zollgebiet sowie in den Zollausschlussgebieten;
 
 b.
 
@@ -133,16 +131,20 @@ Aufbewahrung von Aufzeichnungen
 1 Die
 
 Aufzeichnungen dürfen während eines Monats aufbewahrt werden. Nach
-diesem Zeitpunkt sind sie zu löschen.
+diesem Zeitpunkt sind sie zu vernichten.2
 
 2 Soweit abzuklären ist, ob ein Verwaltungsstrafverfahren wegen Zollwiderhand-
 
 lungen eröffnet wird oder ob die Aufzeichnungen herauszugeben sind, können die
 Aufzeichnungen über die Frist nach Absatz 1 hinaus aufbewahrt werden.
+2
 
 2
 
-Einsatz von Bildaufnahme-, Bildaufzeichnungs- und anderen Überwachungsgeräten durch die Eidgenössische Zollverwaltung
+Fassung gemäss Art. 16 der Datenbearbeitungsverordnung für die EZV vom
+23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4891).
+
+Einsatz von Bildaufnahme-, Bildaufzeichnungs- und anderen Überwachungsgeräten durch die Eidgenössische Zollverwaltung. V
 
 Art. 8
 
@@ -176,7 +178,7 @@ e.
 
 bei der Überwachung von Räumen mit abgeführten oder vorläufig festgenommenen Personen: den zuständigen eidgenössischen oder kantonalen
 Gerichts- und Verwaltungsbehörden zur Beurteilung von Ansprüchen nach
-dem Verantwortlichkeitsgesetz vom 14. März 19582 sowie zur Abwehr von
+dem Verantwortlichkeitsgesetz vom 14. März 19583 sowie zur Abwehr von
 Verfahren gegen das Personal der Zollverwaltung.
 
 2 Sie kann Informationen aufgrund des Einsatzes der Geräte sowie Aufzeichnungen
@@ -208,24 +210,35 @@ die Kommandos der Grenzwachtregionen.
 
 Oberzolldirektion.
 
-2
+3
 
 SR 170.32
 
 3
 
 631.053
-Art. 10
+Art. 9a4
 
 Zollordnung im Allgemeinen
+
+Einsatz fest installierter Geräte durch die Polizeibehörden
+
+1 Fest installierte Geräte nach Artikel 2 Absatz 1 Buchstabe a dürfen durch die
+
+zuständigen Polizeibehörden im Territorium des jeweiligen Kantons eingesetzt
+werden.
+2 Die Datenbearbeitung richtet sich nach dem jeweiligen kantonalen Datenschutz-
+
+recht. Die Aufbewahrung und die Vernichtung der Daten richten sich nach Artikel 7.
+Art. 10
 
 Rechte der betroffenen Personen
 
 1 Die
 
 Rechte der von Aufzeichnungen betroffenen Personen, insbesondere das
-Auskunfts- und Löschungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni
-19923 über den Datenschutz und seinen Ausführungsbestimmungen.
+Auskunfts- und Vernichtungsrecht, richten sich nach dem Bundesgesetz vom
+19. Juni 19925 über den Datenschutz und seinen Ausführungsbestimmungen.6
 
 2 Entsprechende Gesuche sind an die Oberzolldirektion zu richten.
 
@@ -238,17 +251,23 @@ Art. 12
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Oktober 19944 über die Geländeüberwachung mit Videogeräten wird aufgehoben.
+Die Verordnung vom 26. Oktober 19947 über die Geländeüberwachung mit Videogeräten wird aufgehoben.
 Art. 13
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
-3
 4
+5
+6
+7
 
 4
 
+Eingefügt durch Art. 16 der Datenbearbeitungsverordnung für die EZV vom
+23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4891).
 SR 235.1
+Fassung gemäss Art. 16 der Datenbearbeitungsverordnung für die EZV vom
+23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4891).
 [AS 1994 2471, 2005 1101]
