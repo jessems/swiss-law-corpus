@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordinanza del DFI del 30 maggio 2011 sugli elenchi degli stupefacenti, delle sostanze psicotrope, dei precursori e dei coadiuvanti chimici (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)"
 short: "OEStup-DFI"
 lang: "it"
-version: "2016-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20161201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20161201-it-pdf-a.pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20171001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20171001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 sugli elenchi degli stupefacenti, delle sostanze psicotrope,
 dei precursori e dei coadiuvanti chimici
 (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)
-del 30 maggio 2011 (Stato 1° dicembre 2016)
+del 30 maggio 2011 (Stato 1° ottobre 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 3 capoverso 1 dell’ordinanza del 25 maggio 20111 sul controllo degli
@@ -188,6 +188,12 @@ acetildiidrocodeina
 
 a
 
+acetilfentanile, N-[1-(2-feniletil)-4-piperidil]-Nfenilacetammide
+
+7611746960522
+
+d
+
 acetilmetadolo [()-isomero]
 
 7611746002000
@@ -221,6 +227,12 @@ acido lisergico, dietilamide dell’
 vedere dietilamide dell’acido lisergico (LSD-25)
 
 7611746143000
+
+d
+
+AH-7921, 3,4-dicloro-N-[(1dimetilamino)cicloesilmetil]benzammide
+
+7611746960867
 
 d
 
@@ -303,18 +315,12 @@ anfetamina [()-isomero]
 
 a
 
-amineptina
-
-7611746250005
-
-a
-
 5
 
 4
 
-Aggiornato dal n. I dell’O del DFI del 5 set. 2014, in vigore dal 1° ott. 2014
-(RU 2014 3011).
+Aggiornato dal n. I cpv. 1 delle O del DFI del 5 set. 2014 (RU 2014 3011) e del 18 ago.
+2017, in vigore dal 1° ott. 2017 (RU 2017 5003).
 
 812.121.11
 
@@ -325,6 +331,12 @@ Designazione
 GTIN
 
 Elenco
+
+amineptina
+
+7611746250005
+
+a
 
 2-amino-1-(2,5-dimetossi-4-metil)-fenilpropano
 vedere sotto 2,5-dimetossi-4-metilanfetamina
@@ -493,12 +505,6 @@ b
 7611746990901
 
 d
-
-butobarbitale
-
-7611746239000
-
-b
 5
 
 812.121.11
@@ -510,6 +516,18 @@ Designazione
 GTIN
 
 Elenco
+
+butirfentanile, butanoil fentanile, N-fenil-N-(1-(2feniletil)-4-piperidinil)-butanammide
+
+7611746958673
+
+d
+
+butobarbitale
+
+7611746239000
+
+b
 
 butylone vedere sotto 2-metilamino-1-(3,4metilenediossifenil)butan-1-one
 
@@ -537,9 +555,9 @@ d
 
 canapa, estratto vedere sotto canapa
 
-7611746999515
-
 d
+
+7611746999515
 
 canapa, olio vedere sotto canapa
 
@@ -576,8 +594,23 @@ canapa, tintura vedere sotto canapa
 d
 
 cannabis vedere sotto canapa
+MDMB-CHMICA, metil N-{[1-(cicloesilmetil)-1Hindolo-3-il]carbonile}-3-metil-L-valinato
 
 d
+7611746958062
+
+d
+
+5F-APINACA, 5F-AKB48; N-(adamantan-1-il)-1-[(5- 7611746958055
+fluoropentil)-1H-indazolo-3-carbossammide
+
+d
+
+carfentanil
+
+7611746958161
+
+a
 
 catha edulis, foglie (foglie della pianta di kath)
 
@@ -614,6 +647,18 @@ vedere sotto o-clorofenil-piperazina
 
 d
 
+6
+
+812.121.11
+
+O del DFI sugli elenchi degli stupefacenti
+
+Designazione
+
+GTIN
+
+Elenco
+
 1-(3-clorofenil)piperazina
 vedere sotto m-clorofenil-piperazina
 
@@ -634,6 +679,12 @@ m-clorofenilpiperazina (m-CPP)
 
 d
 
+MT-45, 1-cicloesil-4-(1,2-difeniletil)piperazina
+
+7611746958130
+
+d
+
 o-clorofenilpiperazina (o-CPP)
 
 7611746991045
@@ -651,18 +702,6 @@ d
 7611746137023
 
 d
-
-6
-
-812.121.11
-
-O del DFI sugli elenchi degli stupefacenti
-
-Designazione
-
-GTIN
-
-Elenco
 
 ciclobarbitale
 
@@ -746,7 +785,6 @@ preparati contenenti codeina)
 7611746022008
 
 a
-c
 
 I preparati contenenti codeina sono esclusi parzialmente
 dalle misure di controllo quando contengono una o più
@@ -757,9 +795,27 @@ concentrazione non è superiore al 2,5 % nelle forme non
 divise. L’Istituto attribuisce a questi preparati una delle
 categorie di vendita al pubblico (vedere art. 22 dell’O
 del 17 ott. 20016 sui medicamenti).
+6
+
+c
+
+RS 812.212.21
+
+7
+
+812.121.11
+
+Sostanze terapeutiche
+
+Designazione
+
+GTIN
+
 codeina-N-ossido
 
 7611746023005
+
+Elenco
 
 a
 
@@ -792,22 +848,6 @@ CP 47,497-C8-omologhi, 3-[4-(1,1-dimetiloctil)-2idrossifenil]-cicloesanolo
 7611746990949
 
 d
-
-6
-
-RS 812.212.21
-
-7
-
-812.121.11
-
-Sostanze terapeutiche
-
-Designazione
-
-GTIN
-
-Elenco
 
 CP 47,497-C9-omologhi, 3-[4-(1,1-dimetilnonil)-2idrossifenil]-cicloesanolo
 
@@ -884,8 +924,6 @@ DET vedere sotto N,N-dietiltriptamina
 
 7611746135005
 
-d
-
 dexanfetamina [(+)-isomero]
 
 7611746119005
@@ -909,6 +947,20 @@ diampromide
 7611746029007
 
 a
+
+8
+
+d
+
+812.121.11
+
+O del DFI sugli elenchi degli stupefacenti
+
+Designazione
+
+GTIN
+
+Elenco
 
 diazepam
 
@@ -942,21 +994,11 @@ vedere sotto dietilamide dell’acido lisergico
 
 d
 
-8
-
-812.121.11
-
-O del DFI sugli elenchi degli stupefacenti
-
-Designazione
-
-GTIN
-
-Elenco
-
 dietilpropione vedere sotto amfepramone
 
 7611746167006
+
+b
 
 dietiltiambutene
 
@@ -969,8 +1011,6 @@ N,N-dietiltriptamina (DET)
 7611746135005
 
 d
-
-b
 
 difenossilato
 
@@ -1033,6 +1073,18 @@ diidromorfina
 
 a
 
+9
+
+812.121.11
+
+Sostanze terapeutiche
+
+Designazione
+
+GTIN
+
+Elenco
+
 diidromorfinone vedere sotto idromorfone
 
 7611746053002
@@ -1066,21 +1118,9 @@ d
 3-(2-dimetilaminoetil)-indol-4-olo
 vedere sotto psilocina
 
-d
-
 7611746151005
 
-9
-
-812.121.11
-
-Sostanze terapeutiche
-
-Designazione
-
-GTIN
-
-Elenco
+d
 
 3-(2-dimetilaminoetil)-indolo
 vedere sotto N,N-dimetiltriptamina
@@ -1192,11 +1232,21 @@ d
 
 d
 
+10
+
+812.121.11
+
+O del DFI sugli elenchi degli stupefacenti
+
+Designazione
+
+GTIN
+
+Elenco
+
 diossafetilbutirrato
 
 7611746037002
-
-a
 
 dipipanone
 
@@ -1222,6 +1272,8 @@ DMT vedere sotto N,N-dimetiltriptamina
 
 d
 
+a
+
 DOB vedere sotto 4-brom-2,5-dimetossianfetamina
 
 7611746137009
@@ -1240,18 +1292,6 @@ vedere sotto 2,5-dimetossi-4-metilanfetamina
 7611746133001
 
 d
-
-10
-
-812.121.11
-
-O del DFI sugli elenchi degli stupefacenti
-
-Designazione
-
-GTIN
-
-Elenco
 
 dronabinolo vedere sotto (-)-trans-delta-9tetraidrocannabinolo
 
@@ -1314,6 +1354,24 @@ N-etilanfetamina vedere sotto etilanfetamina
 
 b
 
+25B-NBOMe, 2-(4-bromo-2,5-dimetossifenil)-N-(2metossibenzil)etilammina
+
+7611746964520
+
+d
+
+25C-NBOMe, 2-(4-cloro-2,5-dimetossifenil)-N-(2metossibenzil)etilammina
+
+7611746963899
+
+d
+
+25I-NBOMe, 2-(4-iodio-2,5-dimetossifenil)-N-(2metossibenzil)etilammina
+
+7611746958468
+
+d
+
 etilanfetamina [(+)-isomero]
 
 7611746186007
@@ -1340,11 +1398,28 @@ N-etil-3,4-metilendiossianfetamina (MDE, MDEA)
 
 d
 
+etilfenidato, etil-2-fenil-2-(piperidin-2-il)acetato
+
+7611746965169
+
+d
+
 etilloflazepato
 
 7611746185000
 
 b
+11
+
+812.121.11
+
+Designazione
+
+Sostanze terapeutiche
+
+GTIN
+
+Elenco
 
 -etil-N-metil-3,4-metilendiossianfetamina (MBDB) 7611746976806
 
@@ -1374,6 +1449,12 @@ supera 2,5 % nelle forme non suddivise. L’Istituto
 attribuisce a questi preparati una delle categorie di
 vendita al pubblico (vedere art. 22 dell’O del 17 ott.
 2001 sui medicamenti).
+etilone, 1-(2H-1,3-benzodiossol-5-il)-2(etilamino)propan-1-one
+
+7611746958086
+
+d
+
 4-etiltio-2,5-dimetossifenetilamina (2C-T-2)
 
 7611746137016
@@ -1397,21 +1478,12 @@ etonitazene
 7611746044000
 
 a
-11
-
-812.121.11
-
-Sostanze terapeutiche
-
-Designazione
-
-GTIN
-
-Elenco
 
 etorfina
 
 7611746045007
+
+a
 
 etoxeridina
 
@@ -1494,11 +1566,21 @@ a
 
 fenobarbitale
 
-a
-
 7611746214007
 
 b
+
+12
+
+812.121.11
+
+O del DFI sugli elenchi degli stupefacenti
+
+Designazione
+
+GTIN
+
+Elenco
 
 fenobarbitale . (-)-propilesedrina (1:1) (barbexaclone) 7611746168010
 
@@ -1579,26 +1661,15 @@ preparati contenenti folcodina)
 a
 
 I preparati contenenti folcodina sono esclusi parzialmente dalle misure di controllo quando contengono una
-o più altre componenti (principi attivi o sostanze ausilia12
-
-c
-
-812.121.11
-
-O del DFI sugli elenchi degli stupefacenti
-
-Designazione
-
-GTIN
-
-Elenco
-
-rie) e quando la quantità di folcodina, calcolata come
+o più altre componenti (principi attivi o sostanze ausiliarie) e quando la quantità di folcodina, calcolata come
 base, non supera i 100 mg per unità di somministrazione
 o quando la concentrazione non è superiore a 2,5 %
 nelle forme non divise. L’Istituto attribuisce a questi
 preparati una delle categorie di vendita al pubblico
 (vedere art. 22 dell’O del 17 ott. 2001 sui medicamenti).
+
+c
+
 funghi allucinogeni dei generi conocybe, panaeolus, 7611746370000
 psilocybe e stropharia
 
@@ -1654,15 +1725,27 @@ a
 
 1-idrossi-3-(1,2-dimetileptil)-7,8,9,10-tetraidro-6,6,9- 7611746141006
 trimetil-6H-dibenzo[b,d]pirano
-vedere sotto dimetileptiltetraidrocannabinolo
 
 d
 
+13
+
+812.121.11
+
+Designazione
+
+Sostanze terapeutiche
+
+GTIN
+
+Elenco
+
+vedere sotto dimetileptiltetraidrocannabinolo
 1-idrossi-3-n-esil-7,8,9,10-tetraidro-6,6,9-trimetil6H-benzo[b,d]pirano vedere sotto paraesile
 
-d
-
 7611746149002
+
+d
 
 -idrossifentanile
 
@@ -1743,17 +1826,6 @@ lefetamina (SPA)
 7611746196006
 
 b
-13
-
-812.121.11
-
-Sostanze terapeutiche
-
-Designazione
-
-GTIN
-
-Elenco
 
 levanfetamina [(-)-isomero]
 
@@ -1841,6 +1913,18 @@ lorazepam
 
 b
 
+14
+
+812.121.11
+
+O del DFI sugli elenchi degli stupefacenti
+
+Designazione
+
+GTIN
+
+Elenco
+
 lormetazepam
 
 7611746200000
@@ -1907,6 +1991,12 @@ mecloqualone
 
 a
 
+4-MEC, 4-metiletcatinone, 2-etilamino-1-(4metilfenil)propan-1-one
+
+7611746958093
+
+d
+
 medazepam
 
 7611746202004
@@ -1936,18 +2026,6 @@ mescalina
 7611746144007
 
 d
-
-14
-
-812.121.11
-
-O del DFI sugli elenchi degli stupefacenti
-
-Designazione
-
-GTIN
-
-Elenco
 
 mesocarbo
 
@@ -1979,6 +2057,18 @@ metanfetamina [()-isomero]
 
 a
 
+AM-2201, [1-(5-fluoropentil)-1H-indolo-3il](naftalene-1-il)metanone
+
+7611746960690
+
+d
+
+XLR-11; [1-(5-fluoropentil)-1H-indolo-3-il](2,2,3,3tetrametilciclopropil)metanone
+
+7611746960737
+
+d
+
 metaqualone
 
 7611746127000
@@ -1997,11 +2087,28 @@ metcatinone (efedrone) [()-isomero]
 
 d
 
+para-metil-4-metilaminorex, 4,4’-DMAR
+
+7611746958116
+
+d
+
 metilone vedere sotto 3,4-metilendiossimetcatinone
 
 7611746990987
 
 d
+15
+
+812.121.11
+
+Sostanze terapeutiche
+
+Designazione
+
+GTIN
+
+Elenco
 
 2-(metilamino)-1-fenilpropan-1-one
 vedere sotto metcatinone
@@ -2023,6 +2130,11 @@ d
 
 N-metil-1-(1,3-benzodiossol-5-il)-2-butilamina vedere 7611746976806
 sotto alpha-etil-N-metil-3,4-metilendiossianfetamina
+
+d
+
+U-47700, 3,4-dicloro-N-(2-(dimetilamino)cicloesile)-N- 7611746958109
+metilbenzammide
 
 d
 
@@ -2119,25 +2231,22 @@ d
 
 d
 
-15
-
-812.121.11
-
-Sostanze terapeutiche
-
-Designazione
-
-GTIN
-
 -metiltiofentanile
 
 7611746071006
+
+a
 
 3-metiltiofentanile
 
 7611746072003
 
 a
+
+metiopropamina, MPA, N-metil-1-(tiofen-2-il)propan- 7611746965145
+2-ammina
+
+d
 
 metiprilone
 
@@ -2150,6 +2259,23 @@ metopone
 7611746073000
 
 a
+
+metossetamina, 2-(3-metossifenil)-2-(etilamino cicloe- 7611746964728
+sanone
+
+d
+
+16
+
+812.121.11
+
+O del DFI sugli elenchi degli stupefacenti
+
+Designazione
+
+GTIN
+
+Elenco
 
 p-metossianfetamina (PMA)
 
@@ -2181,6 +2307,18 @@ midazolam
 7611746207009
 
 b
+
+mitraginina
+
+7611746958154
+
+a
+
+7-idrossimitraginina
+
+7611746958147
+
+a
 
 mirofina
 
@@ -2300,22 +2438,6 @@ norcodeina
 
 a
 
-16
-
-Elenco
-
-a
-
-812.121.11
-
-O del DFI sugli elenchi degli stupefacenti
-
-Designazione
-
-GTIN
-
-Elenco
-
 nordazepam
 
 7611746210009
@@ -2327,6 +2449,17 @@ norlevorfanolo
 7611746087007
 
 a
+17
+
+812.121.11
+
+Sostanze terapeutiche
+
+Designazione
+
+GTIN
+
+Elenco
 
 normetadone
 
@@ -2384,8 +2517,8 @@ vedere sotto oppio, polvere standardizzata 10 % morfina
 
 a
 
-opii tinctura normata 1 % morfina
 7611746158905
+opii tinctura normata 1 % morfina
 vedere sotto oppio, tintura standardizzata 1 % morfina
 
 a
@@ -2451,18 +2584,6 @@ ossicodone
 
 a
 
-17
-
-812.121.11
-
-Sostanze terapeutiche
-
-Designazione
-
-GTIN
-
-Elenco
-
 ossimorfone
 
 7611746093008
@@ -2474,6 +2595,18 @@ oxazepam
 7611746211006
 
 b
+
+18
+
+812.121.11
+
+O del DFI sugli elenchi degli stupefacenti
+
+Designazione
+
+GTIN
+
+Elenco
 
 oxazolam
 
@@ -2572,6 +2705,12 @@ d
 
 d
 
+pentedrone, 2-(metilamino)-1-fenilpentan-1-one
+
+7611746958079
+
+d
+
 pentobarbitale
 
 7611746213000
@@ -2633,11 +2772,16 @@ pinazepam
 
 b
 
-18
+pipradolo
+
+7611746217008
+
+b
+19
 
 812.121.11
 
-O del DFI sugli elenchi degli stupefacenti
+Sostanze terapeutiche
 
 Designazione
 
@@ -2645,17 +2789,9 @@ GTIN
 
 Elenco
 
-pipradolo
-
-7611746217008
-
-b
-
 piraesile vedere sotto paraesile
 
 7611746149002
-
-d
 
 piritramide
 
@@ -2668,6 +2804,12 @@ pirovalerone
 7611746219002
 
 b
+
+alfa-pirrolidinovalerofenone, alfapirrolidinopentiofenone, alfa-PVP
+
+7611746958123
+
+d
 
 PMA vedere sotto p-metossianfetamina
 
@@ -2714,6 +2856,8 @@ d
 psilocina
 
 7611746151005
+
+d
 
 d
 
@@ -2828,22 +2972,21 @@ TCP vedere sotto tenociclidina
 
 d
 
-tebacone
-
-7611746113003
-
-a
-19
+20
 
 812.121.11
 
-Sostanze terapeutiche
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
 GTIN
 
 Elenco
+
+tebacone
+
+7611746113003
 
 tebaina
 
@@ -2862,6 +3005,8 @@ tenanfetamina vedere sotto 3,4metilendiossianfetamina
 7611746459002
 
 d
+
+a
 
 tenociclidina (TCP)
 
@@ -3000,11 +3145,11 @@ zolpidem
 
 b
 
-20
+21
 
 812.121.11
 
-O del DFI sugli elenchi degli stupefacenti
+Sostanze terapeutiche
 
 Allegato 27
 (art. 2 cpv. 1)
@@ -3013,6 +3158,8 @@ Elenco a
 Designazione
 
 GTIN
+
+Elenco
 
 acetildiidrocodeina
 
@@ -3038,8 +3185,8 @@ acetorfina
 
 a
 
-acido 4-idrossibutirrico
 7611746400004
+acido 4-idrossibutirrico
 l’estere gamma-butirrolattone (GBL) è escluso dalle misure
 di controllo quando è destinato all’uso industriale.
 L’impiego privato dell’estere gamma-butirrolattone (GBL)
@@ -3049,9 +3196,9 @@ a
 
 alfacetilmetadolo [(+)-isomero]
 
-7611746005001
-
 a
+
+7611746005001
 
 alfameprodina
 
@@ -3158,16 +3305,14 @@ a
 
 7
 
-Elenco
+22
 
-Aggiornato dal n. I dell’O del DFI del 5 set. 2014, in vigore dal 1° ott. 2014
-(RU 2014 3011).
-
-21
+Aggiornato dal n. I cpv. 1 delle O del DFI del 5 set. 2014 (RU 2014 3011) e del 18 ago.
+2017, in vigore dal 1° ott. 2017 (RU 2017 5003).
 
 812.121.11
 
-Sostanze terapeutiche
+O del DFI sugli elenchi degli stupefacenti
 
 Designazione
 
@@ -3178,6 +3323,12 @@ Elenco
 buprenorfina
 
 7611746017004
+
+a
+
+carfentanil
+
+7611746958161
 
 a
 
@@ -3255,9 +3406,9 @@ a
 
 dexanfetamina [(+)-isomero]
 
-a
-
 7611746119005
+
+a
 
 diampromide
 
@@ -3325,6 +3476,18 @@ dimenoxadolo
 
 a
 
+23
+
+812.121.11
+
+Sostanze terapeutiche
+
+Designazione
+
+GTIN
+
+Elenco
+
 6-dimetilamino-4,4-difenil-3-eptanone
 vedere sotto metadone
 
@@ -3337,18 +3500,6 @@ dimetiltiambutene
 7611746030003
 
 a
-
-22
-
-812.121.11
-
-O del DFI sugli elenchi degli stupefacenti
-
-Designazione
-
-GTIN
-
-Elenco
 
 diossafetilbutirrato
 
@@ -3521,6 +3672,24 @@ a
 
 a
 
+24
+
+812.121.11
+
+O del DFI sugli elenchi degli stupefacenti
+
+Designazione
+
+GTIN
+
+Elenco
+
+7-idrossimitraginina
+
+7611746958147
+
+a
+
 idrossipetidina
 
 7611746056003
@@ -3538,17 +3707,6 @@ LAAM vedere sotto levoacetilmetadolo
 7611746236009
 
 a
-23
-
-812.121.11
-
-Sostanze terapeutiche
-
-Designazione
-
-GTIN
-
-Elenco
 
 levanfetamina [(-)-isomero]
 
@@ -3702,15 +3860,33 @@ metopone
 
 a
 
+mitraginina
+
+7611746958154
+
+a
+
 mirofina
 
 7611746081005
 
 a
 
+25
+
+812.121.11
+
+Sostanze terapeutiche
+
+Designazione
+
+GTIN
+
 moramide, intermedio del
 
 7611746076001
+
+Elenco
 
 a
 
@@ -3733,21 +3909,9 @@ a
 
 morfina N-ossido
 
-a
-
-24
-
 7611746080008
 
-812.121.11
-
-O del DFI sugli elenchi degli stupefacenti
-
-Designazione
-
-GTIN
-
-Elenco
+a
 
 MPPP vedere sotto 1-metil-4-fenil-4-propionossipiperidina 7611746070009
 
@@ -3888,6 +4052,18 @@ ossimorfone
 
 a
 
+26
+
+812.121.11
+
+O del DFI sugli elenchi degli stupefacenti
+
+Designazione
+
+GTIN
+
+Elenco
+
 paglia di papavero, concentrato di
 Il concentrato di paglia di papavero è il prodotto ottenuto
 dalla lavorazione della paglia di papavero al fine di
@@ -3904,25 +4080,13 @@ a
 
 para-fluorofentanile vedere sotto p-fluorofentanile
 
-a
-
 7611746048008
 
-25
-
-812.121.11
-
-Sostanze terapeutiche
-
-Designazione
-
-GTIN
+a
 
 PCP vedere sotto fenciclidina
 
 7611746124009
-
-Elenco
 
 a
 
@@ -4066,11 +4230,11 @@ zipeprolo
 
 a
 
-26
+27
 
 812.121.11
 
-O del DFI sugli elenchi degli stupefacenti
+Sostanze terapeutiche
 
 Allegato 38
 (art. 2 cpv. 1)
@@ -4237,14 +4401,14 @@ b
 
 8
 
+28
+
 Aggiornato dal n. I dell’O del DFI del 5 set. 2014, in vigore dal 1° ott. 2014
 (RU 2014 3011).
 
-27
-
 812.121.11
 
-Sostanze terapeutiche
+O del DFI sugli elenchi degli stupefacenti
 
 GTIN
 
@@ -4447,12 +4611,11 @@ nimetazepam
 7611746208006
 
 b
-
-28
+29
 
 812.121.11
 
-O del DFI sugli elenchi degli stupefacenti
+Sostanze terapeutiche
 
 GTIN
 
@@ -4584,11 +4747,11 @@ zolpidem
 
 b
 
-29
+30
 
 812.121.11
 
-Sostanze terapeutiche
+O del DFI sugli elenchi degli stupefacenti
 
 Allegato 4
 (art. 2 cpv. 1)
@@ -4646,15 +4809,15 @@ c
 
 9
 
-30
-
 RS 812.212.21
+
+31
 
 812.121.11
 
-O del DFI sugli elenchi degli stupefacenti
-
 Designazione
+
+Sostanze terapeutiche
 
 GTIN
 
@@ -4690,11 +4853,11 @@ in tale proporzione. L’Istituto attribuisce a questi preparati una delle categ
 
 c
 
-31
+32
 
 812.121.11
 
-Sostanze terapeutiche
+O del DFI sugli elenchi degli stupefacenti
 
 Allegato 510
 (art. 2 cpv. 1)
@@ -4708,6 +4871,29 @@ acido lisergico, dietilamide dell’
 vedere sotto dietilamide dell’acido lisergico (LSD-25)
 
 7611746143000
+
+d
+
+acetilfentanile, N-[1-(2-feniletil)-4-piperidil]-Nfenilacetammide
+
+7611746960522
+
+d
+
+AH-7921, (3,4-dicloro-N-[(1dimetilamino)cicloesilmetil]benzammide
+
+7611746960867
+
+d
+
+alfa-pirrolidinovalerofenone, alfapirrolidinopentiofenone, alfa-PVP
+
+7611746958123
+
+d
+
+AM-2201, [1-(5-fluoropentil)-1H-indolo-3-il](naftalene-1- 7611746960690
+il)metanone
 
 d
 
@@ -4766,6 +4952,12 @@ d
 
 d
 
+butirfentanile, butanoil fentanile, N-fenil-N-(1-(2feniletil)-4-piperidinil)-butanammide
+
+7611746958673
+
+d
+
 butylone vedere sotto 2-metilamino-1-(3,4metilenediossifenil)butan-1-one
 
 7611746990994
@@ -4776,20 +4968,37 @@ d
 canapa
 piante di canapa o parti delle stesse che presentano una
 concentrazione media di THC totale pari almeno a 1,0 % e
+
+d
+
+10
+
+Elenco
+
+Aggiornato dal n. I cpv. 1 delle O del DFI del 5 set. 2014 (RU 2014 3011) e del 18 ago.
+2017, in vigore dal 1° ott. 2017 (RU 2017 5003).
+
+33
+
+812.121.11
+
+Designazione
+
+Sostanze terapeutiche
+
+GTIN
+
+Elenco
+
 tutti gli oggetti e i preparati fabbricati che presentano una
 concentrazione media di THC totale pari almeno a 1,0 % o
 fabbricati a partire da canapa con una concentrazione
 media di THC totale pari almeno a 1,0 %.
-
-d
-
 canapa, estratto vedere sotto canapa
-
-d
 
 7611746999515
 
-Elenco
+d
 
 canapa, olio vedere sotto canapa
 
@@ -4810,23 +5019,6 @@ THC totale pari almeno a 1,0%
 7611746999522
 
 d
-
-10
-
-32
-
-Aggiornato dal n. I dell’O del DFI del 5 set. 2014, in vigore dal 1° ott. 2014
-(RU 2014 3011).
-
-812.121.11
-
-O del DFI sugli elenchi degli stupefacenti
-
-Designazione
-
-GTIN
-
-Elenco
 
 canapa, talee
 per piante di canapa con una concentrazione media di
@@ -4941,9 +5133,21 @@ CP 47,497-C9-omologhi, 3-[4-(1,1-dimetilnonil)-2idrossifenil]-cicloesanolo
 
 d
 
+34
+
+812.121.11
+
+O del DFI sugli elenchi degli stupefacenti
+
+Designazione
+
+GTIN
+
 m-CPP vedere sotto m-chlorofenilpiperazina
 
 7611746991038
+
+Elenco
 
 d
 
@@ -4988,17 +5192,6 @@ diamorfina vedere sotto eroina
 7611746050001
 
 d
-33
-
-812.121.11
-
-Designazione
-
-Sostanze terapeutiche
-
-GTIN
-
-Elenco
 
 dideidro-9,10-N,N-dietilmetil-6-ergolin-carbossamide- 7611746143000
 8 vedere sotto dietilamide dell’acido lisergico
@@ -5094,6 +5287,18 @@ vedere sotto CP 47,497-C9-omologhi
 
 d
 
+35
+
+812.121.11
+
+Sostanze terapeutiche
+
+Designazione
+
+GTIN
+
+Elenco
+
 5-(1,1-dimetiloctil)-2-[3-idrossicicloesil]-fenolo
 vedere sotto CP 47,497-C8-omologhi
 
@@ -5137,21 +5342,9 @@ d
 
 d
 
-34
-
-812.121.11
-
-O del DFI sugli elenchi degli stupefacenti
-
-Designazione
-
-GTIN
-
 2,5-dimetossianfetamina (DMA)
 
 7611746136002
-
-Elenco
 
 d
 
@@ -5223,6 +5416,12 @@ eticiclidina (PCE)
 
 d
 
+etilfenidato, etil-2-fenil-2-(piperidin-2-il)acetato
+
+7611746965169
+
+d
+
 N-etil-1-fenil-cicloesilamina vedere sotto eticiclidina
 
 7611746140009
@@ -5247,6 +5446,12 @@ d
 
 d
 
+etilone, 1-(2H-1,3-benzodiossol-5-il)-2(etilamino)propan-1-one
+
+7611746958086
+
+d
+
 4-etiltio-2,5-dimetossifenetilamina (2C-T-2)
 
 7611746137016
@@ -5258,6 +5463,18 @@ etriptamina
 7611746227007
 
 d
+
+36
+
+812.121.11
+
+O del DFI sugli elenchi degli stupefacenti
+
+Designazione
+
+GTIN
+
+Elenco
 
 1-(1-fenilcicloesil)-pirrolidina vedere sotto roliciclidina 7611746153009
 
@@ -5306,18 +5523,6 @@ d
 benzo[b,d]pirano vedere sotto paraesile
 
 d
-
-35
-
-812.121.11
-
-Sostanze terapeutiche
-
-Designazione
-
-GTIN
-
-Elenco
 
 N-idrossi-3,4-metilendiossianfetamina
 (N-idrossi-MDA)
@@ -5416,15 +5621,33 @@ MDPV vedere sotto 3,4-metilendiossipirovalerone
 
 d
 
+4-MEC, 4-metiletcatinone, 2-etilamino-1-(4metilfenil)propan-1-one
+
+7611746958093
+
+d
+
 mephedrone vedere sotto 4-metilmetcatinone
 
 7611746991007
 
 d
 
+37
+
+812.121.11
+
+Sostanze terapeutiche
+
+Designazione
+
+GTIN
+
 mescalina
 
 7611746144007
+
+Elenco
 
 d
 
@@ -5437,6 +5660,16 @@ d
 metilone vedere sotto 3,4-metilendiossimetcatinone
 
 7611746990987
+
+d
+
+metiopropamina, MPA, N-metil-1-(tiofen-2-il)propan-2- 7611746965145
+ammina
+
+d
+
+metossetamina, 2-(3-metossifenil)-2-(etilamino cicloesa- 7611746964728
+none
 
 d
 
@@ -5486,21 +5719,9 @@ d
 
 3,4-metilendiossimetcatinone (methylone)
 
-d
-
-36
-
 7611746990987
 
-812.121.11
-
-O del DFI sugli elenchi degli stupefacenti
-
-Designazione
-
-GTIN
-
-Elenco
+d
 
 3,4-metilendiossipirovalerone (MDPV)
 
@@ -5552,9 +5773,21 @@ d
 
 d
 
+MDMB-CHMICA, metil N-{[1-(cicloesilmetil)-1Hindolo-3-il]carbonile}-3-metil-L-valinato
+
+7611746958062
+
+d
+
 MMDA vedere sotto 5-metossi-3,4metilendiossianfetamina
 
 7611746145004
+
+d
+
+MT-45, 1-cicloesil-4-(1,2-difeniletil)piperazina
+
+7611746958130
 
 d
 
@@ -5565,12 +5798,24 @@ d
 d
 
 (naftalene-1-il)(1-butil-1H-indol-3-il)metanone
-vedere sotto JWH-073
 
 7611746990901
 
 d
 
+38
+
+812.121.11
+
+O del DFI sugli elenchi degli stupefacenti
+
+Designazione
+
+GTIN
+
+Elenco
+
+vedere sotto JWH-073
 (naftalene-1-il)(1-esil-1H-indol-3-il)metanone
 vedere sotto JWH-019
 
@@ -5582,6 +5827,24 @@ d
 vedere sotto JWH-018
 
 7611746990925
+
+d
+
+25B-NBOMe, (2-(4-bromo-2,5-dimetossifenil)-N-(2metossibenzil)etilammina
+
+7611746964520
+
+d
+
+25C-NBOMe, (2-(4-cloro-2,5-dimetossifenil)-N-(2metossibenzil)etilammina
+
+7611746963899
+
+d
+
+25I-NBOMe, (2-(4-iodio-2,5-dimetossifenil)-N-(2metossibenzil)etilammina
+
+7611746958468
 
 d
 
@@ -5604,6 +5867,12 @@ paraesile (sinesile)
 
 d
 
+para-metil-4-metilaminorex, 4,4’-DMAR
+
+7611746958116
+
+d
+
 para-metossianfetamina vedere sotto pmetossianfetamina (PMA)
 
 7611746150008
@@ -5623,6 +5892,12 @@ d
 PCPY vedere sotto roliciclidina
 
 7611746153009
+
+d
+
+pentedrone, 2-(metilamino)-1-fenilpentan-1-one
+
+7611746958079
 
 d
 
@@ -5663,18 +5938,6 @@ PMA vedere sotto p-metossianfetamina
 
 d
 
-37
-
-812.121.11
-
-Sostanze terapeutiche
-
-Designazione
-
-GTIN
-
-Elenco
-
 PMMA vedere p-metossimetanfetamina
 
 7611746150015
@@ -5710,6 +5973,18 @@ salvia divinorum
 7611123456789
 
 d
+
+39
+
+812.121.11
+
+Sostanze terapeutiche
+
+Designazione
+
+GTIN
+
+Elenco
 
 salvinorina A
 
@@ -5835,7 +6110,25 @@ vedere sotto mescalina
 
 d
 
-38
+U-47700, 3,4-dicloro-N-(2-(dimetilamino)cicloesile)-Nmetilbenzammide
+
+7611746958109
+
+d
+
+5F-APINACA, 5F-AKB48; N-(adamantan-1-il)-1-[(5fluoropentil)-1H-indazolo-3-carbossammide
+
+7611746958055
+
+d
+
+XLR-11; [1-(5-fluoropentil)-1H-indolo-3-il](2,2,3,3tetrametilciclopropil)metanone
+
+7611746960737
+
+d
+
+40
 
 O del DFI sugli elenchi degli stupefacenti
 
@@ -5870,15 +6163,16 @@ quantitativi fino a 100 g.
 
 11
 
-Nuovo testo giusta il n. I dell’O del DFI del 21 nov. 2011 (RU 2011 5649).
-Aggiornato dai n. I delle O del DFI del 20 nov. 2012 (RU 2012 6803), dell’8 nov. 2013
-(RU 2013 4515), del 3 nov. 2014 (RU 2014 4381), del 2 nov. 2015 (RU 2015 5093) e del
-1° nov. 2016, in vigore dal 1° dic. 2016 (RU 2016 4197).
-RS 812.121.1
-
 12
 
-39
+Nuovo testo giusta il n. I dell’O del DFI del 21 nov. 2011 (RU 2011 5649).
+Aggiornato dai n. I delle O del DFI del 20 nov. 2012 (RU 2012 6803), dell’8 nov. 2013
+(RU 2013 4515), del 3 nov. 2014 (RU 2014 4381), del 2 nov. 2015 (RU 2015 5093), del
+1° nov. 2016 (RU 2016 4197) e dal n. I cpv. 1 dell’O del DFI del 18 ago. 2017, in vigore
+dal 1° ott. 2017 (RU 2017 5003).
+RS 812.121.1
+
+41
 
 812.121.11
 
@@ -5922,7 +6216,7 @@ e i naftilmetilindoli sono esclusi dalle verifiche di cui ai capitoli 5 e 6
 dell’ordinanza del 25 maggio 2011 sul controllo degli stupefacenti. Queste
 aziende non necessitano di un’autorizzazione di importazione o di esportazione per quantitativi fino a 100 g.
 
-40
+42
 
 O del DFI sugli elenchi degli stupefacenti
 
@@ -5969,7 +6263,7 @@ di esercizio per l’impiego di sostanze controllate dell’elenco e, i fenilace
 25 maggio 2011 sul controllo degli stupefacenti. Queste aziende non necessitano di un’autorizzazione di importazione o di esportazione per quantitativi
 fino a 100 g.
 
-41
+43
 
 812.121.11
 
@@ -6045,7 +6339,7 @@ fino a 100 g.
 4-Fluormetanfetamina
 1-(4-Fluorfenil)-N-metilpropan-2-amina
 
-42
+44
 
 O del DFI sugli elenchi degli stupefacenti
 
@@ -6065,9 +6359,7 @@ Bufedrone
 
 19
 
-4-MEC
-4-Metiletcatinone
-2-Etilamino-1-(4-metilfenil)propan-1-one
+...
 
 20
 
@@ -6095,9 +6387,7 @@ Bufedrone
 
 24
 
-Etilone
-bk-MDEA
-3,4-Netilenediossi-N-etilcatinone
+...
 
 25
 
@@ -6125,21 +6415,7 @@ alfa-PBP
 
 29
 
-α-Pirrolidinopentiofenone
-alfa-PVP
-1-Fenil-2-(1-pirrolidinil)-1-pentanone
-
-812.121.11
-
-43
-
-812.121.11
-
-Sostanze terapeutiche
-
-Numero
-
-Designazione
+...
 
 30
 
@@ -6152,6 +6428,18 @@ MDPBP
 Nafirone
 O-2482
 1-Naftalen-2-il-2-pirrolidin-1-ilpentan-1-one
+
+812.121.11
+
+45
+
+812.121.11
+
+Sostanze terapeutiche
+
+Numero
+
+Designazione
 
 32
 
@@ -6224,18 +6512,7 @@ AM-694
 
 46
 
-AM-2201
-1-[(5-Fluorpentil)-indol-3-il]-(naftalen-1-il)metanone
-
-44
-
-O del DFI sugli elenchi degli stupefacenti
-
-812.121.11
-
-Numero
-
-Designazione
+...
 
 47
 
@@ -6247,6 +6524,16 @@ RCS-8
 Metilendiossiaminoindano
 MDAI
 5,6-Metilenediossi-2-aminoindano
+
+46
+
+O del DFI sugli elenchi degli stupefacenti
+
+812.121.11
+
+Numero
+
+Designazione
 
 49
 
@@ -6292,15 +6579,11 @@ Ortofluorfenilpiperazina
 
 56
 
-Metiopropamina
-MPA
-1-(Tiofen-2-il)-2-metilaminopropan
+...
 
 57
 
-Metossetamina
-MXE
-2-(Etilamino)-2-(3-metossifenil)cicloesan-1-on
+...
 
 58
 
@@ -6313,15 +6596,6 @@ Difenil(pirrolidin-2-il)metanolo
 6,7-Metilendiossi-aminotetralina
 MDAT
 5,6,7,8-Tetraidrobenzo[f][1,3]benzodiossol-6-amina
-45
-
-812.121.11
-
-Sostanze terapeutiche
-
-Numero
-
-Designazione
 
 60
 
@@ -6331,21 +6605,26 @@ Designazione
 
 61
 
-4-Cloro-2,5-dimetossi-N-(2-metossibenzil)fenetilamina
-25C-NBOMe
-2-(4-Cloro-2,5-dimetossifenil)-N-(2-metossibenzil)etanamina
+...
 
 62
 
-4-Iod-2,5-dimetossi-N-(2-metossibenzil)fenetilamina
-25I-NBOMe
-2-(4-Iod-2,5-dimetossifenil)-N-[(2-metossibenzil)etanamina
+...
 
 63
 
 AM-1220
 [1-[(1-Metilpiperidin-2-il)metil]-1H-indol-3-il]-(naftalen-1-il)metanone
 (1-[(1-Metil-2-piperidinil)metil]-1H-indol-3-il)-1-naftilmetanone
+47
+
+812.121.11
+
+Sostanze terapeutiche
+
+Numero
+
+Designazione
 
 64
 
@@ -6402,19 +6681,9 @@ UR-144
 STS-135
 1-(5-Fluoropentil)-N-triciclo[3.3.1.13,7]dec-1-il-1H-indol-3-carbossamide
 
-46
-
-O del DFI sugli elenchi degli stupefacenti
-
-Numero
-
-Designazione
-
 75
 
-XLR-11
-(1-(5-Fluoropentil)-1H-indol-3-il)(2,2,3,3-tetrametilciclopropil)
-metanone
+...
 
 76
 
@@ -6437,6 +6706,14 @@ URB-754
 4-Acetossi-N,N-dietiltriptamina
 4-AcO-DET
 3-(2-Dietilaminoetil)-1H-indol-4-il acetato
+
+48
+
+O del DFI sugli elenchi degli stupefacenti
+
+Numero
+
+Designazione
 
 80
 
@@ -6485,16 +6762,6 @@ N-[2-(5-Metossi-1H-indol-3-il)etil]-N-metilpropan-2-amina
 5-MeO-DMT
 5-Metossi-N,N-dimetil-1H-indol-3-etanamina
 
-812.121.11
-
-47
-
-812.121.11
-
-Numero
-
-Designazione
-
 88
 
 5-Metossi-N,N-dialliltriptamina
@@ -6508,9 +6775,7 @@ N-Metil-3-fenil-3-norbornan-2-amina
 
 90
 
-Etilfenidato
-EP
-(RS)-Etil-2-fenil-2-piperidin-2-ilacetato
+...
 
 91
 
@@ -6529,6 +6794,18 @@ mFBT
 2-Fluorotropacocaina
 oFBT
 (8-Metil-8-azabiciclo[3.2.1]ottan-3-il)-2-fluorobenzoato
+
+812.121.11
+
+49
+
+812.121.11
+
+Sostanze terapeutiche
+
+Numero
+
+Designazione
 
 94
 
@@ -6570,18 +6847,6 @@ MBZP
 6-APDB
 1-(2,3-Diidro-1-benzofuran-6-il)propan-2-amina
 
-48
-
-Sostanze terapeutiche
-
-O del DFI sugli elenchi degli stupefacenti
-
-812.121.11
-
-Numero
-
-Designazione
-
 101
 
 JWH 018 adamantil carbossamide
@@ -6618,6 +6883,16 @@ PB22
 Chinolin-8-il-[1-pentil-1H-indol-3-il]-carbossilato
 Chinolin-8-il-[1-pentil-1H-indol]-3-carbossilato
 
+50
+
+O del DFI sugli elenchi degli stupefacenti
+
+812.121.11
+
+Numero
+
+Designazione
+
 107
 
 BB22
@@ -6632,15 +6907,11 @@ Chinolin-8-il-[1-(5-fluoropentil)-1H-indol]-3-carbossilato
 
 109
 
-5F-AKB48
-N-(1-Adamantil)-[1-(5-fluoropentil)-1H-indazol-3-il]-carbossamide
-N-(1-Adamantil)-[1-(5-fluoropentil)-1H-indazol]-3-carbossamide
+...
 
 110
 
-25B-NBOMe
-2-(4-Bromo-2,5-dimetossifenil)-N-(2-metossibenzil)etilamina
-4-Bromo-2,5-dimetossi-N-(2-metossibenzil)fenetilamina
+...
 
 111
 
@@ -6653,16 +6924,6 @@ N-(1-Adamantil)-[1-(5-fluoropentil)-1H-indazol]-3-carbossamide
 4-Bromanfetamina
 para-Bromanfetamina
 1-(4-Bromofenil)propil-2-amina
-
-49
-
-812.121.11
-
-Sostanze terapeutiche
-
-Numero
-
-Designazione
 
 113
 
@@ -6704,14 +6965,22 @@ N-[1-(Aminocarbonil)-2-metilpropil]-1-pentil-1H-indazolil-3-carbossamide
 
 120
 
-AH-7921
-3,4-Dicloro-N-[(1-dimetilamino)cicloesilmetil]benzamide
+...
 
 121
 
 5-MAPB
 5-(N-Metil-2-aminopropil)benzofurano
 1-(Benzofuran-5-il)-N-metilpropan-2-amina
+51
+
+812.121.11
+
+Sostanze terapeutiche
+
+Numero
+
+Designazione
 
 122
 
@@ -6740,16 +7009,6 @@ AH-7921
 
 RH-34
 3-[2-(2-Metossibenzilamino)etil]-1H-chinazolin-2,4-dione
-
-50
-
-O del DFI sugli elenchi degli stupefacenti
-
-812.121.11
-
-Numero
-
-Designazione
 
 127
 
@@ -6789,9 +7048,19 @@ privato non è escluso dalle misure di controllo.
 
 132
 
+52
+
 NM2AI
 N-Metil-2-aminoindano
 N-Metil-2-indanamina
+
+O del DFI sugli elenchi degli stupefacenti
+
+812.121.11
+
+Numero
+
+Designazione
 
 133
 
@@ -6804,16 +7073,6 @@ L’uso industriale per la ricerca e lo sviluppo è escluso dalle misure di cont
 Diclazepam
 7-Clor-5-(2-clorfenil)-1,3-diidro-1-metil-2H-1,4-benzodiazepin-2-one
 L’uso industriale per la ricerca e lo sviluppo è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo.
-
-51
-
-812.121.11
-
-Sostanze terapeutiche
-
-Numero
-
-Designazione
 
 135
 
@@ -6874,9 +7133,19 @@ N-(2-Fluorbenzil)-4-iod-2,5-dimetossifenetilamina
 145
 
 25B-NBF
+
+53
+
+812.121.11
+
+Numero
+
+Sostanze terapeutiche
+
+Designazione
+
 4-Brom-N-(2-fluorbenzil)-2,5-dimetossifenetilamina
 2-(4-Brom-2,5-dimetossifenil)-N-(2-fluorbenzil)etilamina
-
 146
 
 BOD
@@ -6888,14 +7157,6 @@ BOD
 Escalina
 4-Etossi-3,5-dimetossifenetilamina
 2-(4-Etossi-3,5-dimetossifenil)etilamina
-
-52
-
-O del DFI sugli elenchi degli stupefacenti
-
-Numero
-
-Designazione
 
 148
 
@@ -6961,8 +7222,18 @@ bk-2C-P
 159
 
 bk-2C-i
-2-Amino-1-(4-isopropil-2,5-dimetossifenil)etanone
 
+54
+
+O del DFI sugli elenchi degli stupefacenti
+
+Numero
+
+812.121.11
+
+Designazione
+
+2-Amino-1-(4-isopropil-2,5-dimetossifenil)etanone
 160
 
 Alfa-Metiltriptamina
@@ -6974,18 +7245,6 @@ AMT
 α-PPT
 alfa-pirrolidinopropiotiofenone
 2-(1-pirrolidinil)-1-(2-tienil)-1-propanone
-
-812.121.11
-
-53
-
-812.121.11
-
-Sostanze terapeutiche
-
-Numero
-
-Designazione
 
 162
 
@@ -7048,27 +7307,25 @@ N-[1-(amminocarbonil)-2,2-dimetilpropil]-1-(cicloesilmetil)-1H-indazolo-3carboss
 172
 
 MDMB-CHMINACA
-Metil-2-(1-(cicloesilmetil)-1H-indazolo-3-carbossamide)-3,3dimetilbutanoato
-
-173
-
-MDMB-CHMICA
-Metil-2- (1-(cicloesilmetil)- 1H-indolo-3-carbossamide)- 3, 3dimetilbutanoato
-
-174
-
-EG-018
-3-(1-naftoil)-1-pentilcarbazolo
-
-54
-
-O del DFI sugli elenchi degli stupefacenti
+55
 
 812.121.11
 
 Numero
 
+Sostanze terapeutiche
+
 Designazione
+
+Metil-2-(1-(cicloesilmetil)-1H-indazolo-3-carbossamide)-3,3dimetilbutanoato
+173
+
+...
+
+174
+
+EG-018
+3-(1-naftoil)-1-pentilcarbazolo
 
 175
 
@@ -7099,13 +7356,11 @@ Metil-2-naftil-2-piperidinilacetato
 
 179
 
-Acetil fentanile
-N-fenil-N-(1-(2-feniletil)-4-piperidinil)-acetamide
+...
 
 180
 
-Butanoil fentanile
-N-fenil-N-(1-(2-feniletil)-4-piperidinil)-butrirramide
+...
 
 181
 
@@ -7134,21 +7389,21 @@ MAM-2201 (N-clorpentil-derivato)
 [1-(5-cloropentil)-1H-indolo-3-il](4-metil-1-naftil)metanone
 JWH-122 (N-cloropentil-analogo)
 
+56
+
+O del DFI sugli elenchi degli stupefacenti
+
+812.121.11
+
+Numero
+
+Designazione
+
 186
 
 NM-2201
 (1-(5-fluoropentil)-1H-indolo-3-il)(naftalene-1-il)metanone
 CBL-2201
-
-55
-
-812.121.11
-
-Sostanze terapeutiche
-
-Numero
-
-Designazione
 
 187
 
@@ -7214,21 +7469,21 @@ Propilfenidato
 Propil-2-fenil-2-(piperidina-2-il)acetato
 PPH
 
+57
+
+812.121.11
+
+Sostanze terapeutiche
+
+Numero
+
+Designazione
+
 198
 
 Isopropilfenidato
 Propano-2-il-2-fenil-2-(piperidina-2-il)acetato
 IPH
-
-56
-
-O del DFI sugli elenchi degli stupefacenti
-
-812.121.11
-
-Numero
-
-Designazione
 
 199
 
@@ -7263,8 +7518,7 @@ privato non è escluso dalle misure di controllo.
 
 204
 
-U-47700
-trans-3,4-dicloro-N-(2-(dimetilamino)cicloesile)-N-metilbenzammide
+...
 
 205
 
@@ -7301,26 +7555,22 @@ Descloroketamina
 2-fenil-(2-metilamino)-cicloesanone
 DXE
 
-211
+58
 
-Fenetrazina
-3-etil-2-fenilmorfolina
-
-57
-
-812.121.11
-
-Sostanze terapeutiche
+O del DFI sugli elenchi degli stupefacenti
 
 Numero
 
 Designazione
 
+211
+
+Fenetrazina
+3-etil-2-fenilmorfolina
+
 212
 
-MT-45
-1-cicloesil-4-(1,2-difeniletil)piperazina
-IC-6
+...
 
 213
 
@@ -7340,42 +7590,9 @@ N-benzilmefedrone
 
 216
 
-4,4'-DMAR
-para-metil-4-metilaminorex
-
-58
+...
 
 812.121.11
-
-O del DFI sugli elenchi degli stupefacenti
-
-Allegato 713
-(art. 2 cpv. 3)
-
-Elenco f: Precursori
-acido N-acetilantranilico
-acido antranilico
-acido fenilacetico
-acido lisergico
-alfa-fenilacetoacetonitrile
-efedrina
-ergometrina
-ergotamina
-fenil-2-propanone
-fenilpropanolamina (dl-norefedrina)
-isosafrolo
-(3,4-metilendiossifenil)-2-propanone
-norefedrina
-olio di sassafrasso
-piperidina
-piperonale
-pseudoefedrina
-safrolo
-
-13
-
-Aggiornato dal n. I dell’O del DFI del 5 set. 2014, in vigore dal 1° ott. 2014
-(RU 2014 3011).
 
 59
 
@@ -7383,13 +7600,221 @@ Aggiornato dal n. I dell’O del DFI del 5 set. 2014, in vigore dal 1° ott. 201
 
 Sostanze terapeutiche
 
-Allegato 8
+Allegato 713
+(art. 2 cpv. 3)
+
+Elenco f: Precursori
+Numero
+
+Designazione
+
+1
+
+anidride acetica da 100 kg
+Le imprese titolari di un’autorizzazione di esercizio all’impiego di sostanze
+controllate dell’elenco f sono esentate dall’obbligo di tenere la contabilità
+per il commercio interno e dall’obbligo di autorizzazione per l’importazione.
+
+2
+
+acido N-acetilantranilico
+
+3
+
+alfa-fenilacetoacetonitrile (APAAN)
+
+4
+
+acido antranilico
+
+5
+
+efedrina
+
+6
+
+ergometrina
+
+7
+
+ergotamina
+
+8
+
+isosafrolo
+
+9
+
+potassio permanganato da 5 kg
+Le imprese titolari di un’autorizzazione di esercizio all’impiego di sostanze
+controllate dell’elenco f sono esentate dall’obbligo di tenere la contabilità
+per il commercio interno e dall’obbligo di autorizzazione per l’importazione.
+
+10
+
+acido lisergico
+
+11
+
+(3,4-metilendiossifenil)-2-propanone (MDP2P)
+
+12
+
+norefedrina
+
+13
+
+acido fenilacetico
+
+14
+
+fenilpropanolamina (dl-norefedrina)
+
+15
+
+fenil-2-propanone (P2P, BMK)
+
+16
+
+piperidina
+
+17
+
+piperonale
+
+18
+
+pseudoefedrina
+
+19
+
+safrolo
+
+20
+
+olio di sassafrasso
+
+21
+
+N-fenetil-4-piperidone (NPP)
+
+22
+
+4-aminofenil-N-fenetilpiperidina (4-ANPP)
+
+13
+
+60
+
+Nuovo testo giusta il n. I cpv. 2 dell’O del DFI del 18 ago. 2017, in vigore dal
+1° ott. 2017 (RU 2017 5003).
+
+O del DFI sugli elenchi degli stupefacenti
+
+812.121.11
+
+Numero
+
+Designazione
+
+100
+
+preparati contenenti pseudoefedrina
+Sono esclusi dalle misure di controllo i preparati che contengono uno o più
+altri componenti (principi attivi o sostanze ausiliarie) e una quantità di
+pseudoefedrina, calcolata come base, che non supera i 50 mg per unità di
+somministrazione.
+
+101
+
+preparati contenenti efedrina
+Sono esclusi dal controllo i preparati che contengono uno o più altri componenti (principi attivi o sostanze ausiliarie) e una quantità di efedrina, calcolata come base, che non supera i 15 mg per unità di somministrazione, o non è
+superiore ai 10 mg/ml nelle forme non divise.
+
+102
+
+cloroefedrina
+Sono escluse dal controllo le aziende con autorizzazione di esercizio per
+l’impiego di sostanze controllate dell’elenco f.
+
+103
+
+cloropseudoefedrina
+Sono escluse dal controllo le aziende con autorizzazione di esercizio per
+l’impiego di sostanze controllate dell’elenco f.
+
+104
+
+3-osso-2-fenilbutanammide (APAA, alfa-fenilacetoacetamide)
+Sono escluse dal controllo le aziende con autorizzazione di esercizio per
+l’impiego di sostanze controllate dell’elenco f.
+
+105
+
+acido fenil-2-idrossipropansolfonico
+Sono escluse dal controllo le aziende con autorizzazione di esercizio per
+l’impiego di sostanze controllate dell’elenco f.
+
+106
+
+estere dell’acido fenilacetico da 100 g
+Sono escluse dal controllo le aziende con autorizzazione di esercizio per
+l’impiego di sostanze controllate dell’elenco f.
+
+107
+
+acido 2-metil-3-fenilossirancarbonico e i suoi esteri da 100 g
+Sono escluse dal controllo le aziende con autorizzazione di esercizio per
+l’impiego di sostanze controllate dell’elenco f.
+
+108
+
+acido 3-metil-3-fenilossirancarbonico e i suoi esteri da 100 g
+Sono escluse dal controllo le aziende con autorizzazione di esercizio per
+l’impiego di sostanze controllate dell’elenco f.
+
+109
+
+acido 2-metil-3-[3’,4’-(metilendiossi)fenil]ossirancarbonico e i suoi esteri
+da 100 g
+Sono escluse dal controllo le aziende con autorizzazione di esercizio per
+l’impiego di sostanze controllate dell’elenco f.
+
+110
+
+acido N-alchil-N-[3’,4’-(metilendiossi)fenil]propan-2-ilcarbaminico e i
+suoi esteri da 100 g
+Sono escluse dal controllo le aziende con autorizzazione di esercizio per
+l’impiego di sostanze controllate dell’elenco f.
+
+61
+
+812.121.11
+
+Sostanze terapeutiche
+
+Numero
+
+Designazione
+
+111
+
+acido N-[3’,4’-(metilendiossi)fenil]propan-2-ilcarbaminico e i suoi esteri
+da 100 g
+Sono escluse dal controllo le aziende con autorizzazione di esercizio per
+l’impiego di sostanze controllate dell’elenco f.
+
+62
+
+812.121.11
+
+O del DFI sugli elenchi degli stupefacenti
+
+Allegato 814
 (art. 2. cpv. 4)
 
 Elenco g: Coadiuvanti chimici
-anidride acetica da 20 kg
-potassio permanganato da 5 kg
-I Paesi bersaglio14 sono tutti i Paesi del mondo
+I Paesi bersaglio15 sono tutti i Paesi del mondo
 acido cloridrico da 100 kg
 acido solforico da 100 kg
 I Paesi bersaglio sono:
@@ -7456,8 +7881,17 @@ Emirati Arabi Uniti
 Etiopia
 
 14
+15
 
-60
-
+Aggiornato dal n. I cpv. 1 dell’O del DFI del 18 ago. 2017, in vigore dal 1° ott. 2017
+(RU 2017 5003).
 Paesi designati come tali dall’Organo internazionale di controllo degli stupefacenti
 (International Narcotics Control Board) dell’ONU oppure dall’Unione europea.
+
+63
+
+812.121.11
+
+64
+
+Sostanze terapeutiche
