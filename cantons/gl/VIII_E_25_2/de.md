@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/25/2"
 title: "Verordnung über den A.-Bremicker-Fonds"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/25/2/versions/1524/show_as_json"
+version: "2017-10-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/25/2/versions/1957/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6862"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VIII E/25/2
 
 Verordnung über den A.-Bremicker-Fonds \*
 
-Vom 05.11.1991 (Stand 01.09.2014)
+Vom 05.11.1991 (Stand 01.10.2017)
 
 Der Regierungsrat,
 
@@ -27,7 +27,7 @@ verordnet:
 
 ###### Art. 2 Zweck
 
-<sup>1</sup> Der Fonds dient der Unterstützung von stationären und halbstationären Einrichtungen zur Betreuung von Personen mit körperlichen oder geistigen Behinderungen.
+<sup>1</sup> Der Fonds dient der Unterstützung von ambulanten Einrichtungen zur Betreuung von Personen mit körperlichen, geistigen oder seelischen Behinderungen. \*
 
 ###### Art. 3 Verfügbare Mittel
 
@@ -57,6 +57,7 @@ SBE V/2 83
 | 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 26 |
+| 29.08.2017 | 01.10.2017 | Art. 2 Abs. 1 | geändert | SBE 2017 20 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -66,6 +67,7 @@ SBE V/2 83
 | Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Ingress | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 1 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 400 |
+| Art. 2 Abs. 1 | 29.08.2017 | 01.10.2017 | geändert | SBE 2017 20 |
 | Art. 4 Abs. 1 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 400 |
 | Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 
