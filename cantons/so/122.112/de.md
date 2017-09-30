@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.112"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/76357/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/76358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Organisation des
 Regierungsrates und der Verwaltung
 (RVOV)
-Vom 11. April 2000 (Stand 1. März 2016)
+Vom 11. April 2000 (Stand 1. Oktober 2017)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Gesetz über die Organisation des Regierungsrates und der
@@ -52,9 +52,11 @@ Die Mitglieder des Regierungsrates informieren das Kollegium frühzeitig
 Sie vertreten die Entscheide des Kollegiums.
 § 4
 Beratung der Geschäfte
-1
 Der Regierungsrat fasst seine Beschlüsse in der Regel gestützt auf schriftliche Erwägungen und Anträge der Departemente sowie nach abgeschlossenem Mitberichtsverfahren nach § 26 Verordnung zum Gesetz über die
 wirkungsorientierte Verwaltungsführung.*
+
+1
+
 1)
 
 BGS 122.111.
@@ -64,31 +66,34 @@ GS 95, 112
 1
 
 122.112
-2
-
 Das Antragsrecht steht den Mitgliedern des Regierungsrates, für die Geschäfte der Staatskanzlei dem Staatsschreiber oder der Staatsschreiberin
 zu.
+
+2
+
 § 5*
 
 …
 
 § 6
 Beschlussfassung
-1
 Unbestrittenen Anträge gelten mit dem Ende der Sitzung als beschlossen.
 2
 Bestrittene Anträge werden zur Abstimmung gebracht.
+
+1
+
 § 7
 Protokollierung
-1
 Die Sammlung der verabschiedeten Regierungsratsbeschlüsse gilt als Beschlussprotokoll.
 2
 Der Staatsschreiber oder die Staatsschreiberin protokolliert Beschlüsse,
 Aufträge und wichtige Meinungsäusserungen, soweit keine schriftlichen
 Unterlagen vorliegen.
+1
+
 § 8
 Unterzeichnung der Beschlüsse
-1
 Schreiben des Regierungsrates werden vom Landammann oder von der
 Frau Landammann und vom Staatsschreiber oder von der Staatsschreiberin
 unterzeichnet.
@@ -98,6 +103,7 @@ den Namen des Landammanns oder der Frau Landammann sowie jenen
 des Staatsschreibers oder der Staatsschreiberin.
 3
 Alle anderen Beschlüsse werden mit der Faksimileunterschrift des Staatsschreibers oder der Staatsschreiberin versehen.
+1
 
 2. Zentralverwaltung
 § 9
@@ -134,69 +140,81 @@ Amtes.
 122.112
 
 § 14* Amtschreibereien und Amtschreiberei-Filialen
-1
 Der Kanton führt die Amtschreibereien Region Solothurn, Thal-Gäu, Olten-Gösgen und Dorneck-Thierstein.
 2
 Die Amtschreiberei Region Solothurn, Filiale Grenchen-Bettlach, und die
-Amtschreiberei Dorneck-Thierstein, Filiale Breitenbach, werden als
-selbständige Amtschreibereien geführt.*
+Amtschreiberei Dorneck-Thierstein, Filiale Breitenbach, werden als selbständige Amtschreibereien geführt.*
 3
 …*
-§ 15* Oberämter
+
 1
-Der Kanton führt die Oberämter Region Solothurn, Thal-Gäu, Olten-Gösgen und Dorneck-Thierstein.
+
+§ 15* Oberämter
+Der Kanton führt die Oberämter Region Solothurn, Thal-Gäu, OltenGösgen und Dorneck-Thierstein.
+1
+
 § 16
 Kantonales Handelsregisteramt
 1
 Das kantonale Handelsregisteramt wird vom Amtschreiber oder der Amtschreiberin der Amtei Thal-Gäu geführt.
 § 17* Konkursämter
-1
 Der Kanton führt in Oensingen das kantonale Konkursamt.
+
+1
+
 § 18* Betreibungsämter
 1
 Die Amtschreibereien sind auch Betreibungsämter.
 § 18bis* Fachaufsicht über die Amtschreibereien*
-1
 Die Fachaufsicht über die Amtschreibereien (einschliesslich die Betreibungsämter und das kantonale Handelsregisteramt) sowie über das kantonale Konkursamt richtet sich nach § 22 des Gesetzes über die Organisation
 des Regierungsrates und der Verwaltung1).
 2
 Das Amtschreiberei-Inspektorat führt zur Sicherstellung der Fachaufsicht
 nach § 22 Absatz 2 des Gesetzes über die Organisation des Regierungsrates
 und der Verwaltung2) sowie zur Sicherstellung der Fachausbildung der Notare und Notarinnen nach Bedarf Fachkonferenzen durch.*
+
+1
+
 § 18ter* …
 
-1)
-2)
-
-BGS 122.111.
-BGS 122.111.
-
-3
-
-122.112
 4. Schlussbestimmungen
 § 19
 Aufhebung von Erlassen
-1
 Mit dem Inkrafttreten dieser Verordnung treten alle damit in Widerspruch stehenden früheren Verordnungen und Beschlüsse ausser Kraft.
 2
 Insbesondere sind aufgehoben:
 a)
 Verzeichnis der Kern-Departemente und der Sachgebietszuteilung
-vom 11. Dezember 19901);
+vom 11. Dezember 19903);
+1
+
+1)
+2)
+3)
+
+BGS 122.111.
+BGS 122.111.
+GS 91, 904 (BGS 122.221).
+
+3
+
+122.112
 b)
-Reglement für die Staatskanzlei vom 19. April 1968 2);
 c)
-Verordnung über die Reorganisation des Volkswirtschaftsdepartementes3).
+
+Reglement für die Staatskanzlei vom 19. April 19681);
+Verordnung über die Reorganisation des Volkswirtschaftsdepartementes2).
+
 § 20
 Änderung von Erlassen
 1
 Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
 § 21
 Inkrafttreten
-1
 Diese Verordnung tritt am 1. August 2000 in Kraft; ausgenommen sind
 die §§ 16-18 und § 20; diese treten am 1. August 2001 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+
+1
 
 5. Schluss- und Übergangsbestimmungen der
 Teilrevision vom 20. März 2006*
@@ -204,7 +222,8 @@ Teilrevision vom 20. März 2006*
 1
 Der Sitz des Konkursamtes Olten für die Amteien Olten-Gösgen sowie
 Thal-Gäu und des Konkursamtes Dornach für die Amtei Dorneck-Thierstein
-befindet sich ab 1. Juli 2006 in Oensingen. Die beiden Konkursämter werden vom 1. Juli 2006 bis am 31. Dezember 2006 vom Chef des Konkursamtes Olten geführt und per 1. Januar 2007 in das kantonale Konkursamt integriert.
+befindet sich ab 1. Juli 2006 in Oensingen. Die beiden Konkursämter werden vom 1. Juli 2006 bis am 31. Dezember 2006 vom Chef des Konkursamtes Olten geführt und per 1. Januar 2007 in das kantonale Konkursamt
+integriert.
 2
 Das Konkursamt Solothurn wird per 1. Januar 2007 nach Oensingen verlegt und in das kantonale Konkursamt integriert.
 § 23*
@@ -214,27 +233,23 @@ am 31. Dezember 2006
 1
 Das Betreibungsamt Olten-Gösgen wird vom 1. Juli 2006 bis am 31. Dezember 2006 vom Chef des Konkursamtes Olten geführt.
 § 24* Inkrafttreten der Teilrevision vom 20. März 2006
-1
 § 22 und § 23 treten am 1. Juli 2006 in Kraft. Die übrigen Änderungen
 treten am 1. Januar 2007 in Kraft. Vorbehalten bleibt das Einspruchsrecht
 des Kantonsrates.
 
-1)
-2)
-3)
+1
 
-4
-
-GS 91, 904 (BGS 122.221).
-BGS 122.51.
-BGS 122.222.71.
-
-122.112
 Der gegen diese Verordnung erhobene Einspruch wurde vom Kantonsrat
 am 6. September 2000 abgelehnt.
 Publiziert im Amtsblatt vom 15. September 2000.
 
-5
+1)
+2)
+
+4
+
+BGS 122.51.
+BGS 122.222.71.
 
 122.112
 * Änderungstabelle - Nach Beschluss
@@ -311,9 +326,7 @@ Anhang 1
 
 01.01.2016
 
-§ 18
-
-bis
+§ 18bis
 
 18.08.2015
 18.08.2015
@@ -323,11 +336,17 @@ bis
 01.01.2016
 01.03.2016
 
-§ 18bis Abs. 2
+bis
+
+§ 18 Abs. 2
 § 18ter
 Anhang 1
 
-6
+06.06.2017
+
+01.10.2017
+
+Anhang 1
 
 Änderung
 geändert
@@ -355,6 +374,7 @@ geändert
 geändert
 aufgehoben
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2011,12
@@ -363,6 +383,9 @@ GS 2015, 31
 GS 2015, 31
 GS 2015, 31
 GS 2015, 55
+GS 2017, 30
+
+5
 
 122.112
 * Änderungstabelle - Nach Artikel
@@ -453,6 +476,14 @@ Anhang 1
 
 01.03.2016
 
+Anhang 1
+
+06.06.2017
+
+01.10.2017
+
+6
+
 Änderung
 geändert
 aufgehoben
@@ -479,6 +510,7 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2015, 31
@@ -487,8 +519,7 @@ GS 2015, 31
 GS 2011,12
 GS 2014, 7
 GS 2015, 55
-
-7
+GS 2017, 30
 
 122.112
 Anhang zur RVOV
@@ -689,6 +720,8 @@ Dienste, Sozialhilfe, Sozialprojekte und soziale Dienstleistungen)
 - Aufrechterhaltung der öffentlichen Sicherheit und Ordnung
 - Verhütung und Verfolgung von Straftaten
 - ...4)
+- Kontrollen im Bereich Lebensmittel und Gebrauchsgegenstände
+inkl. Führung eines Laboratoriums5)
 
 VOLKSWIRTSCHAFTSDEPARTEMENT (VWD)
 
@@ -705,11 +738,12 @@ VOLKSWIRTSCHAFTSDEPARTEMENT (VWD)
 - Bäuerliches Bildungszentrum Wallierhof
 - Schutz und Nutzung Wald und Staatsforstbetriebe
 - Verteidigung
-- Bevölkerungsschutz5)
+- Bevölkerungsschutz6)
 - Sozialversicherungen (AHV/IV/EL/EO/FAK/IPV)
 - Gebäudeversicherung, Feuerwehr, Brandschutz
-- Aufsicht über berufliche Vorsorge und Stiftungen6)
+- Aufsicht über berufliche Vorsorge und Stiftungen7)
 - Gemeinden (inkl. Zivilstand und Bürgerrecht, Finanzausgleich)
+- Kontrollen im Bereich Primärproduktion und Schlachtung8)
 
 1)
 2)
@@ -717,6 +751,8 @@ VOLKSWIRTSCHAFTSDEPARTEMENT (VWD)
 4)
 5)
 6)
+7)
+8)
 
 4
 
@@ -724,5 +760,7 @@ DDI Lemma 4 aufgehoben am 12. Juli 2005.
 DDI Lemma 6 aufgehoben am 12. Juli 2005.
 DDI Lemma 9 aufgehoben am 24. März 2014.
 DDI Lemma 13 aufgehoben am 12. Juli 2005.
+DDI Lemma 15 angefügt am 6. Juni 2017.
 VWD Lemma 13 Fassung vom 28. September 2010.
 VWD Lemma 16 angefügt am 21. Oktober 2003.
+VWD Lemma 18 angefügt am 6. Juni 2017.
