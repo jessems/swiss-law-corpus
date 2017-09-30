@@ -1,0 +1,102 @@
+---
+jurisdiction: "FR"
+number: "810.25"
+title: "Verordnung zur Annahme der Teilrevision der Abfallplanung (Kapitel «Deponien des Typs B»)"
+lang: "fr"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/32553/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/6668"
+format: "pdf"
+---
+
+810.25
+Ordonnance portant adoption de la modification partielle
+du plan de gestion des déchets (chapitre «Décharges de type
+B»)
+du 09.10.2017 (version entrée en vigueur le 01.10.2017)
+
+Le Conseil d'Etat du canton de Fribourg
+Vu la loi fédérale du 7 octobre 1983 sur la protection de l'environnement;
+Vu l'ordonnance fédérale du 4 décembre 2015 sur la limitation et l'élimina tion des déchets (OLED);
+Vu la loi du 13 novembre 1996 sur la gestion des déchets et son règlement
+du 20 janvier 1998;
+Vu l'arrêté du 19 avril 1994 approuvant le plan cantonal de gestion des dé chets;
+Vu la loi du 2 décembre 2008 sur l'aménagement du territoire et les
+constructions et son règlement d'exécution du 1er décembre 2009;
+Considérant:
+Le chapitre «Décharges de type B» (anciennement «Décharges contrôlées
+pour matériaux inertes – DCMI») du plan cantonal de gestion des déchets
+(PGD) a été adapté à plusieurs reprises, pour la dernière fois en 2009. Avec
+un développement marqué des régions urbaines et péri-urbaines du canton
+de Fribourg au cours de ces dernières années et avec des flux de déchets intercantonaux importants, une nouvelle adaptation du PGD s'avère nécessaire
+pour continuer à garantir l'existence de capacités de stockage suffisantes
+dans les décharges de type B.
+Sur la proposition de la Direction de l'aménagement, de l'environnement et
+des constructions,
+
+Arrête:
+Art. 1
+1
+La modification partielle du plan cantonal de gestion des déchets du chapitre «Décharges de type B» est adoptée.
+
+1
+
+810.25
+Art. 2
+1
+La Direction de l'aménagement, de l'environnement et des constructions
+est chargée de l'application de la présente ordonnance.
+Art. 3
+1
+La modification du plan cantonal de gestion des déchets et les plans sont,
+en vertu de l'article 4 al. 4 OLED, transmis à l'Office fédéral de l'environnement.
+Art. 4
+1
+Cette ordonnance entre en vigueur avec effet rétroactif au 1 er octobre 2017.
+2
+En raison de son caractère d'intérêt général, elle est publiée dans le Recueil officiel fribourgeois.
+
+2
+
+810.25
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+09.10.2017
+
+Acte
+
+Type de
+modification
+acte de base
+
+Entrée en
+vigueur
+01.10.2017
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.10.2017
+
+Source (ROF depuis 2002)
+
+2017_081
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+
+Type de
+modification
+acte de base
+
+Adoption
+09.10.2017
+
+3
+
+2017_081
