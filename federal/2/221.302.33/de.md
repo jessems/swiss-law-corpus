@@ -5,328 +5,169 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/188"
 title: "Verordnung der Eidgenössischen Revisionsaufsichtsbehörde vom 17. März 2008 über die Beaufsichtigung von Revisionsunternehmen (Aufsichtsverordnung RAB, ASV-RAB)"
 short: "ASV-RAB"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/188/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-188-20150101-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/188/20171001/de/xml/fedlex-data-admin-ch-eli-cc-2008-188-20171001-de-xml-1.xml"
+format: "akn"
 ---
 
 221.302.33
-Verordnung
-der Eidgenössischen Revisionsaufsichtsbehörde
-über die Beaufsichtigung von Revisionsunternehmen
+
+Verordnung<br>der Eidgenössischen Revisionsaufsichtsbehörde <br>über die Beaufsichtigung von Revisionsunternehmen
+
 (Aufsichtsverordnung RAB, ASV-RAB)
-vom 17. März 2008 (Stand am 1. Januar 2015)
+
+vom 17. März 2008 (Stand am 1. Oktober 2017)
 
 Die Eidgenössische Revisionsaufsichtsbehörde (RAB),
-gestützt auf die Artikel 28 Absatz 2 und 32 Absatz 2 der Revisionsaufsichtsverordnung vom 22. August 20071 (RAV),
+
+gestützt auf Artikel 16*a* des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^1] (RAG) <br>und auf Artikel 32 Absatz 2 der Revisionsaufsichtsverordnung vom 22. August 2007[^2] (RAV),[^3]
+
 verordnet:
 
-1. Abschnitt: Geltungsbereich und Gegenstand
-Art. 1
-1 Diese Verordnung gilt für:
+# 1. Abschnitt: Geltungsbereich und Gegenstand
 
-a.2 Revisionsunternehmen, die Revisionsdienstleistungen für Gesellschaften des
-öffentlichen Interesses erbringen und unter der Aufsicht der Eidgenössischen
-Revisionsaufsichtsbehörde stehen;
-b.
+###### Art. 1
 
-Revisionsunternehmen, die sich freiwillig der Aufsicht durch die Aufsichtsbehörde unterstellt haben.
+<sup>1</sup>
 
-2 Sie regelt:
+Diese Verordnung gilt für:
 
-a.
+- a.[^4] Revisionsunternehmen, die Revisionsdienstleistungen für Gesellschaften des öffentlichen Interesses erbringen und unter der Aufsicht der Eidgenössischen Revisionsaufsichtsbehörde stehen;
+- b. Revisionsunternehmen, die sich freiwillig der Aufsicht durch die Aufsichtsbehörde unterstellt haben.
 
-die Prüfungsstandards, die bei der Erbringung von Revisionsdienstleistungen
-eingehalten werden müssen;
+<sup>2</sup>
 
-b.
+Sie regelt:
 
-das Verfahren zur Überprüfung der staatlich beaufsichtigten Revisionsunternehmen durch die Aufsichtsbehörde (Inspektionen).
+- a. die Prüfungsstandards, die bei der Erbringung von Revisionsdienstleistungen eingehalten werden müssen;
+- b. das Verfahren zur Überprüfung der staatlich beaufsichtigten Revisionsunternehmen durch die Aufsichtsbehörde (Inspektionen).
 
-AS 2008 759
-1
-SR 221.302.3
-2
-Fassung gemäss Ziff. I der V der RAB vom 10. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4093).
+# 2. Abschnitt: Anzuwendende Prüfungsstandards
 
-1
+###### Art. 2 Schweizer Prüfungsstandards
 
-221.302.33
+Jahres- und Konzernrechnungen, die nach den Bestimmungen des Obligationenrechts (OR)[^5] oder nach den Fachempfehlungen zur Rechnungslegung der Stiftung für Fachempfehlungen zur Rechnungslegung (Swiss GAAP FER) erstellt wurden, müssen in Übereinstimmung mit den von der Aufsichtsbehörde anerkannten Prüfungsstandards der Schweizer Treuhandkammer (Schweizer Prüfungsstandards) geprüft werden.
 
-Ergänzungs- und Ausführungserlasse zum OR
+###### Art. 3 Ausländische Prüfungsstandards
 
-2. Abschnitt: Anzuwendende Prüfungsstandards
-Art. 2
+<sup>1</sup> Jahres- und Konzernrechnungen, die nach ausländischen Rechnungslegungsstandards erstellt wurden, müssen in Übereinstimmung mit den von der Aufsichtsbehörde anerkannten Prüfungsstandards des International Auditing and Assurance Standards Board (IAASB) geprüft werden.
 
-Schweizer Prüfungsstandards
+<sup>2</sup> Die Aufsichtsbehörde kann weitere gleichwertige Prüfungsstandards anerkennen.
 
-Jahres- und Konzernrechnungen, die nach den Bestimmungen des Obligationenrechts (OR)3 oder nach den Fachempfehlungen zur Rechnungslegung der Stiftung
-für Fachempfehlungen zur Rechnungslegung (Swiss GAAP FER) erstellt wurden,
-müssen in Übereinstimmung mit den von der Aufsichtsbehörde anerkannten Prüfungsstandards der Schweizer Treuhandkammer (Schweizer Prüfungsstandards)
-geprüft werden.
-Art. 3
+<sup>3</sup> Jahres- und Konzernrechnungen von Gesellschaften mit Sitz in der Schweiz, die nach ausländischen Rechnungslegungsstandards erstellt und nach ausländischen Prüfungsstandards geprüft wurden, müssen zusätzlich nach den Schweizer Prüfungsstandards geprüft werden.
 
-Ausländische Prüfungsstandards
+###### Art. 4 Spezialprüfungen
 
-1 Jahres- und Konzernrechnungen, die nach ausländischen Rechnungslegungsstan-
+<sup>1</sup> Alle gesetzlich vorgeschriebenen Revisionsdienstleistungen von Gesellschaften mit Sitz in der Schweiz, die nicht die Prüfung einer Jahres- oder Konzernrechnung zum Gegenstand haben (Spezialprüfungen), müssen nach den Schweizer Prüfungsstandards geprüft werden.
 
-dards erstellt wurden, müssen in Übereinstimmung mit den von der Aufsichtsbehörde anerkannten Prüfungsstandards des International Auditing and Assurance
-Standards Board (IAASB) geprüft werden.
-2 Die Aufsichtsbehörde kann weitere gleichwertige Prüfungsstandards anerkennen.
-3 Jahres- und Konzernrechnungen von Gesellschaften mit Sitz in der Schweiz, die
-nach ausländischen Rechnungslegungsstandards erstellt und nach ausländischen
-Prüfungsstandards geprüft wurden, müssen zusätzlich nach den Schweizer Prüfungsstandards geprüft werden.
+<sup>2</sup> Alle gesetzlich vorgeschriebenen Revisionsdienstleistungen von Gesellschaften mit Sitz im Ausland, die nicht die Prüfung einer Jahres- oder Konzernrechnung zum Gegenstand haben (Spezialprüfungen), müssen sinngemäss nach den ausländischen Prüfungsstandards gemäss Artikel 3 Absätze 1 und 2 geprüft werden.
 
-Art. 4
+###### Art. 5[^6] Unternehmensbezogene Massnahmen zur Qualitätssicherung
 
-Spezialprüfungen
+<sup>1</sup> Revisionsunternehmen, die bei der Prüfung von Jahres- und Konzernrechnungen die Schweizer Prüfungsstandards anwenden, müssen die Qualität ihrer Revisionsdienstleistungen nach den Vorschriften des Schweizer Qualitätssicherungsstandards 1 (QS 1) sichern.
 
-1 Alle gesetzlich vorgeschriebenen Revisionsdienstleistungen von Gesellschaften mit
+<sup>2</sup> Revisionsunternehmen, die bei der Prüfung von Jahres- und Konzernrechnungen die Prüfungsstandards des IAASB anwenden, müssen die Qualität ihrer Revisionsdienstleistungen sowohl nach QS 1 als auch nach den International Standards on Quality Control 1 (ISQC 1) sichern.
 
-Sitz in der Schweiz, die nicht die Prüfung einer Jahres- oder Konzernrechnung zum
-Gegenstand haben (Spezialprüfungen), müssen nach den Schweizer Prüfungsstandards geprüft werden.
-2 Alle gesetzlich vorgeschriebenen Revisionsdienstleistungen von Gesellschaften mit
-
-Sitz im Ausland, die nicht die Prüfung einer Jahres- oder Konzernrechnung zum
-Gegenstand haben (Spezialprüfungen), müssen sinngemäss nach den ausländischen
-Prüfungsstandards gemäss Artikel 3 Absätze 1 und 2 geprüft werden.
-Art. 54
-
-Unternehmensbezogene Massnahmen zur Qualitätssicherung
-
-1 Revisionsunternehmen, die bei der Prüfung von Jahres- und Konzernrechnungen
-
-die Schweizer Prüfungsstandards anwenden, müssen die Qualität ihrer Revisionsdienstleistungen nach den Vorschriften des Schweizer Qualitätssicherungsstandards 1 (QS 1) sichern.
-2 Revisionsunternehmen, die bei der Prüfung von Jahres- und Konzernrechnungen
-
-die Prüfungsstandards des IAASB anwenden, müssen die Qualität ihrer Revisions-
-
-3
-4
-
-2
-
-SR 220
-Fassung gemäss Ziff. I der V der RAB vom 10. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4093).
-
-Aufsichtsverordnung RAB
-
-221.302.33
-
-dienstleistungen sowohl nach QS 1 als auch nach den International Standards on
-Quality Control 1 (ISQC 1) sichern.
-Art. 6
-
-Veröffentlichung der anerkannten Prüfungsstandards
+###### Art. 6 Veröffentlichung der anerkannten Prüfungsstandards
 
 Die Aufsichtsbehörde veröffentlicht eine Liste der anerkannten Prüfungsstandards.
-Art. 6a5
 
-Prüfungsstandards für die Prüfung nach den Finanzmarktgesetzen
+###### Art. 6a[^7] Prüfungsstandards für die Prüfung nach den Finanzmarktgesetzen
 
-Bei der Erbringung von Revisionsdienstleistungen nach Artikel 2 Buchstabe a
-Ziffer 2 des Revisionsaufsichtsgesetzes vom 16. Dezember 20056 (RAG) müssen die
-Prüfgesellschaften die von der Eidgenössischen Finanzmarktaufsicht (FINMA)
-erstellten Prüfungsgrundsätze einhalten.
+Bei der Erbringung von Revisionsdienstleistungen nach Artikel 2 Buchstabe a Ziffer 2 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^8] (RAG) müssen die Prüfgesellschaften die von der Eidgenössischen Finanzmarktaufsicht (FINMA) erstellten Prüfungsgrundsätze einhalten.
 
-3. Abschnitt:
-Verfahren zur Überprüfung der staatlich beaufsichtigten
-Revisionsunternehmen (Inspektionen)
-Art. 7
+# 3. Abschnitt: Verfahren zur Überprüfung der staatlich beaufsichtigten <br>Revisionsunternehmen (Inspektionen)
 
-Gegenstand der Überprüfung
+###### Art. 7 Gegenstand der Überprüfung
 
-1 Die Aufsichtsbehörde überprüft insbesondere, ob:
+<sup>1</sup>
 
-a.
+Die Aufsichtsbehörde überprüft insbesondere, ob:
 
-die Zulassungsunterlagen und der jährliche Bericht an die Aufsichtsbehörde
-vollständig und richtig sind;
+- a. die Zulassungsunterlagen und der jährliche Bericht an die Aufsichtsbehörde vollständig und richtig sind;
+- b. das staatlich beaufsichtigte Revisionsunternehmen die Vorschriften und Standards zur Unabhängigkeit, zur internen Qualitätssicherung und zu den erbrachten Revisionsdienstleistungen einhält.
 
-b.
+<sup>2</sup> Sofern in der vorangehenden Überprüfung Massnahmen vereinbart oder Anweisungen zur Wiederherstellung des ordnungsgemässen Zustands erteilt wurden, prüft sie zudem deren Umsetzung und Einhaltung.
 
-das staatlich beaufsichtigte Revisionsunternehmen die Vorschriften und
-Standards zur Unabhängigkeit, zur internen Qualitätssicherung und zu den
-erbrachten Revisionsdienstleistungen einhält.
+###### Art. 8 Umfang der Überprüfung
 
-2 Sofern in der vorangehenden Überprüfung Massnahmen vereinbart oder Anwei-
+Die Überprüfung der Einhaltung der anwendbaren Vorschriften und Standards erfolgt grundsätzlich risikoorientiert.
 
-sungen zur Wiederherstellung des ordnungsgemässen Zustands erteilt wurden, prüft
-sie zudem deren Umsetzung und Einhaltung.
-Art. 8
+###### Art. 9 Ankündigung der Überprüfung
 
-Umfang der Überprüfung
+Die Überprüfung wird dem Revisionsunternehmen in der Regel angekündigt. Wenn der Zweck der Überprüfung es verlangt, kann auf die Ankündigung verzichtet werden.
 
-Die Überprüfung der Einhaltung der anwendbaren Vorschriften und Standards
-erfolgt grundsätzlich risikoorientiert.
-Art. 9
+###### Art. 10[^9] Anforderungen an die Prüfungsdokumentation und <br>die Dokumentation der Massnahmen zur Qualitätssicherung
 
-Ankündigung der Überprüfung
+<sup>1</sup> Die Prüfungsdokumentation muss so umfassend und detailliert sein, dass sich die Aufsichtsbehörde ein genaues Bild der durchgeführten Prüfung machen kann (Art. 730*c* OR[^10]).
 
-Die Überprüfung wird dem Revisionsunternehmen in der Regel angekündigt. Wenn
-der Zweck der Überprüfung es verlangt, kann auf die Ankündigung verzichtet werden.
+<sup>2</sup> Als Prüfungsdokumentation gelten alle Aufzeichnungen, welche die Art, den Zeitpunkt und den Umfang der durchgeführten Prüfungshandlungen sowie deren Ergebnisse und die daraus gezogenen Schlussfolgerungen dokumentieren.
 
-5
-6
+<sup>3</sup> Die Dokumentation der Massnahmen zur Qualitätssicherung im Sinne von Artikel 12 RAG[^11] muss so umfassend und detailliert sein, dass sich die Aufsichtsbehörde ein genaues Bild über die getroffenen Massnahmen und deren Umsetzung machen kann.
 
-Eingefügt durch Ziff. I der V der RAB vom 10. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4093).
-SR 221.302
+<sup>4</sup> Im Übrigen gelten die Dokumentationsvorschriften der anwendbaren Prüfungsstandards.
 
-3
-
-221.302.33
-Art. 107
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-Anforderungen an die Prüfungsdokumentation und
-die Dokumentation der Massnahmen zur Qualitätssicherung
-
-1 Die Prüfungsdokumentation muss so umfassend und detailliert sein, dass sich die
-
-Aufsichtsbehörde ein genaues Bild der durchgeführten Prüfung machen kann
-(Art. 730c OR8).
-2 Als
-
-Prüfungsdokumentation gelten alle Aufzeichnungen, welche die Art, den
-Zeitpunkt und den Umfang der durchgeführten Prüfungshandlungen sowie deren
-Ergebnisse und die daraus gezogenen Schlussfolgerungen dokumentieren.
-
-3 Die Dokumentation der Massnahmen zur Qualitätssicherung im Sinne von Arti-
-
-kel 12 RAG9 muss so umfassend und detailliert sein, dass sich die Aufsichtsbehörde
-ein genaues Bild über die getroffenen Massnahmen und deren Umsetzung machen
-kann.
-4 Im Übrigen gelten die Dokumentationsvorschriften der anwendbaren Prüfungs-
-
-standards.
-Art. 1110
-
-Überprüfung der Nachkontrollen
+###### Art. 11[^12] Überprüfung der Nachkontrollen
 
 Die Aufsichtsbehörde überprüft aufgrund der Dokumentation zu den vom Unternehmen durchgeführten Nachkontrollen insbesondere:
-a.
 
-das Verfahren der Nachkontrollen;
+- a. das Verfahren der Nachkontrollen;
+- b. die Zusammensetzung und die Qualifikation des Teams, das die Nachkontrolle durchführt;
+- c. die Kriterien für die Auswahl der kontrollierten Revisionsdienstleistungen;
+- d. die Anzahl der in einem Geschäftsjahr kontrollierten Revisionsdienstleistungen;
+- e. die Ergebnisse der Nachkontrollen.
 
-b.
+###### Art. 12 Überprüfung der Qualität der erbrachten Revisionsdienstleistungen
 
-die Zusammensetzung und die Qualifikation des Teams, das die Nachkontrolle durchführt;
+<sup>1</sup> Die Aufsichtsbehörde überprüft die Qualität der erbrachten Revisionsdienstleistungen insbesondere anhand der Prüfungsdokumentation des Revisionsunternehmens.[^13]
 
-c.
+<sup>2</sup> Sind die unternehmensinternen Nachkontrollen des Revisionsunternehmens angemessen und von der Aufsichtsbehörde überprüfbar (Art. 11), so berücksichtigt die Aufsichtsbehörde dies bei ihrer Überprüfung.
 
-die Kriterien für die Auswahl der kontrollierten Revisionsdienstleistungen;
+###### Art. 13 Überprüfungsbericht
 
-d.
+<sup>1</sup> Die Aufsichtsbehörde erstellt einen Überprüfungsbericht.
 
-die Anzahl der in einem Geschäftsjahr kontrollierten Revisionsdienstleistungen;
+<sup>2</sup> Sie gibt dem Revisionsunternehmen Gelegenheit, zum Entwurf des Überprüfungsberichts Stellung zu nehmen.
 
-e.
+<sup>3</sup> Sie setzt dazu eine angemessene Frist, in der Regel 30 Tage, an.
 
-die Ergebnisse der Nachkontrollen.
+###### Art. 14 Kenntnisnahme des Überprüfungsberichts
 
-Art. 12
+<sup>1</sup> Die Aufsichtsbehörde stellt den Bericht dem obersten Leitungs- oder Verwaltungsorgan des Revisionsunternehmens zu.
 
-Überprüfung der Qualität der erbrachten Revisionsdienstleistungen
+<sup>2</sup> Jedes Mitglied des obersten Leitungs- oder Verwaltungsorgans muss die Kenntnisnahme des Überprüfungsberichts einzeln schriftlich bestätigen.
 
-1 Die Aufsichtsbehörde überprüft die Qualität der erbrachten Revisionsdienstleistun-
+###### Art. 15 Eröffnung eines Verfahrens
 
-gen insbesondere anhand der Prüfungsdokumentation des Revisionsunternehmens.11
-2 Sind die unternehmensinternen Nachkontrollen des Revisionsunternehmens ange-
+Die Aufsichtsbehörde kann jederzeit ein Verfahren durchführen und Verfügungen erlassen, insbesondere über:
 
-messen und von der Aufsichtsbehörde überprüfbar (Art. 11), so berücksichtigt die
-Aufsichtsbehörde dies bei ihrer Überprüfung.
+- a. die Feststellung von Verstössen gegen anwendbare Vorschriften und Standards;
+- b. die Wiederherstellung des ordnungsgemässen Zustands (Art. 16 Abs. 4 RAG[^14]);
+- c. die Verhängung von Sanktionen.
 
-7
-8
-9
-10
-11
+###### Art. 16 Einhaltung von Massnahmen und Anweisungen zur<br>Wiederherstellung des ordnungsgemässen Zustands
 
-4
+<sup>1</sup> Das oberste Leitungs- oder Verwaltungsorgan des Revisionsunternehmens muss auf Anfrage der Aufsichtsbehörde jederzeit Angaben zum Stand der Umsetzung von vereinbarten Massnahmen oder Anweisungen zur Wiederherstellung des ordnungsgemässen Zustands geben.
 
-Fassung gemäss Ziff. I der V der RAB vom 10. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4093).
-SR 220
-SR 221.302
-Fassung gemäss Ziff. I der V der RAB vom 10. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4093).
-Fassung gemäss Ziff. I der V der RAB vom 10. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4093).
+<sup>2</sup> Die Aufsichtsbehörde kann zur Überprüfung der Umsetzung und der Einhaltung von vereinbarten Massnahmen oder von Anweisungen der Aufsichtsbehörde zur Wiederherstellung des ordnungsgemässen Zustands jederzeit eine Nachprüfung durchführen. Die Vorschriften des 3. Abschnitts kommen sinngemäss zur Anwendung.
 
-Aufsichtsverordnung RAB
+# 4. Abschnitt: Inkrafttreten
 
-Art. 13
+###### Art. 17
 
-221.302.33
-
-Überprüfungsbericht
-
-1 Die Aufsichtsbehörde erstellt einen Überprüfungsbericht.
-2 Sie gibt dem Revisionsunternehmen Gelegenheit, zum Entwurf des Überprüfungs-
-
-berichts Stellung zu nehmen.
-3 Sie setzt dazu eine angemessene Frist, in der Regel 30 Tage, an.
-
-Art. 14
-
-Kenntnisnahme des Überprüfungsberichts
-
-1 Die Aufsichtsbehörde stellt den Bericht dem obersten Leitungs- oder Verwaltungs-
-
-organ des Revisionsunternehmens zu.
-2 Jedes Mitglied des obersten Leitungs- oder Verwaltungsorgans muss die Kenntnis-
-
-nahme des Überprüfungsberichts einzeln schriftlich bestätigen.
-Art. 15
-
-Eröffnung eines Verfahrens
-
-Die Aufsichtsbehörde kann jederzeit ein Verfahren durchführen und Verfügungen
-erlassen, insbesondere über:
-a.
-
-die Feststellung von Verstössen gegen anwendbare Vorschriften und Standards;
-
-b.
-
-die Wiederherstellung des ordnungsgemässen Zustands (Art. 16 Abs. 4
-RAG12);
-
-c.
-
-die Verhängung von Sanktionen.
-
-Art. 16
-
-Einhaltung von Massnahmen und Anweisungen zur
-Wiederherstellung des ordnungsgemässen Zustands
-
-1 Das oberste Leitungs- oder Verwaltungsorgan des Revisionsunternehmens muss
-
-auf Anfrage der Aufsichtsbehörde jederzeit Angaben zum Stand der Umsetzung von
-vereinbarten Massnahmen oder Anweisungen zur Wiederherstellung des ordnungsgemässen Zustands geben.
-2 Die Aufsichtsbehörde kann zur Überprüfung der Umsetzung und der Einhaltung
-
-von vereinbarten Massnahmen oder von Anweisungen der Aufsichtsbehörde zur
-Wiederherstellung des ordnungsgemässen Zustands jederzeit eine Nachprüfung
-durchführen. Die Vorschriften des 3. Abschnitts kommen sinngemäss zur Anwendung.
-
-4. Abschnitt: Inkrafttreten
-Art. 17
 Diese Verordnung tritt am 1. April 2008 in Kraft.
 
-12
-
-SR 221.302
-
-5
-
-221.302.33
-
-6
-
-Ergänzungs- und Ausführungserlasse zum OR
+[^1]: SR 221.302
+[^2]: SR 221.302.3
+[^3]: Fassung gemäss Art. 4 der Bekanntmachungsverordnung RAB vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4867).
+[^4]: Fassung gemäss Ziff. I der V der RAB vom 10. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4093).
+[^5]: SR 220
+[^6]: Fassung gemäss Ziff. I der V der RAB vom 10. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4093).
+[^7]: Eingefügt durch Ziff. I der V der RAB vom 10. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4093).
+[^8]: SR 221.302
+[^9]: Fassung gemäss Ziff. I der V der RAB vom 10. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4093).
+[^10]: SR 220
+[^11]: SR 221.302
+[^12]: Fassung gemäss Ziff. I der V der RAB vom 10. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4093).
+[^13]: Fassung gemäss Ziff. I der V der RAB vom 10. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4093).
+[^14]: SR 221.302
