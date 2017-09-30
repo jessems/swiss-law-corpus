@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.21"
 title: "Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/124.21/versions/4088/show_as_json"
+version: "2017-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/124.21/versions/4628/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15932"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen
 
 (Verantwortlichkeitsgesetz)
 
-Vom 26.06.1966 (Stand 01.01.2013)
+Vom 26.06.1966 (Stand 01.10.2017)
 
 Der Kantonsrat von Solothurn
 
@@ -142,6 +142,8 @@ beschliesst:
 
 <sup>3</sup> Gegenüber Beamten der Gemeinde steht die Geltendmachung des Anspruches dem Gemeinderat, gegenüber den Mitgliedern des Gemeinderates der Gemeindeversammlung zu.
 
+<sup>4</sup> Gegenüber dem Personal der Pensionskasse Kanton Solothurn (PKSO) steht die Geltendmachung des Anspruches dem obersten Organ der PKSO zu. Die Kompetenz kann im Rahmen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^4] delegiert werden.\*
+
 ## 3.2. Die strafrechtliche Verantwortlichkeit
 
 ###### § 19 Grundsatz
@@ -182,7 +184,7 @@ beschliesst:
 
 ###### § 25 Disziplinarstrafen
 
-<sup>1</sup> Die Disziplinarstrafen sind:[^4]
+<sup>1</sup> Die Disziplinarstrafen sind:[^5]
 
 - a) Verweis;
 - b) Busse bis 3000 Franken;
@@ -239,7 +241,7 @@ beschliesst:
 
 <sup>1</sup> Disziplinarvergehen verjähren innert 5 Jahren seit ihrer Begehung. Sieht das Strafrecht eine längere Verjährung vor, so gilt diese auch für das Disziplinarrecht.
 
-<sup>2</sup> Für die Dauer einer strafrechtlichen Untersuchung ruht die disziplinarrechtliche Verjährung. Im übrigen sind Artikel 71 und 72 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^5] (Beginn, Ruhen und Unterbrechung der Verjährung) sinngemäss anzuwenden.
+<sup>2</sup> Für die Dauer einer strafrechtlichen Untersuchung ruht die disziplinarrechtliche Verjährung. Im übrigen sind Artikel 71 und 72 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^6] (Beginn, Ruhen und Unterbrechung der Verjährung) sinngemäss anzuwenden.
 
 # 4. Übergangs- und Schlussbestimmungen
 
@@ -247,9 +249,9 @@ beschliesst:
 
 <sup>1</sup> Alle mit diesem Gesetz in Widerspruch stehenden Vorschriften in Gesetzen und Verordnungen werden aufgehoben. Insbesondere treten ausser Kraft:
 
-- a) die §§ 29-39 des Gesetzes über das Staatspersonal vom 23. November 1941[^6];
-- b) die §§ 149 Absätze 2-4, 150, 151 Absätze 2-3, 154-158 des Gemeindegesetzes vom 27. März 1949[^7];
-- c) die §§ 29-32 der Vollzugsverordnung zum Gemeindegesetz vom 13. September 1949[^8].
+- a) die §§ 29-39 des Gesetzes über das Staatspersonal vom 23. November 1941[^7];
+- b) die §§ 149 Absätze 2-4, 150, 151 Absätze 2-3, 154-158 des Gemeindegesetzes vom 27. März 1949[^8];
+- c) die §§ 29-32 der Vollzugsverordnung zum Gemeindegesetz vom 13. September 1949[^9].
 
 <sup>2</sup> …\*
 
@@ -309,6 +311,7 @@ GS 83, 299
 | 29.08.2012 | 01.01.2013 | § 15 Abs. 3 | eingefügt | GS 2012, 52 |
 | 29.08.2012 | 01.01.2013 | § 17 | aufgehoben | GS 2012, 52 |
 | 29.08.2012 | 01.01.2013 | § 32<sup>bis</sup> | eingefügt | GS 2012, 52 |
+| 09.05.2017 | 01.10.2017 | § 18 Abs. 4 | eingefügt | GS 2017, 19 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -326,6 +329,7 @@ GS 83, 299
 | § 15 Abs. 3 | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 52 |
 | § 17 | 29.08.2012 | 01.01.2013 | aufgehoben | GS 2012, 52 |
 | § 18 Abs. 2 | 01.12.1985 | 01.01.1986 | geändert | - |
+| § 18 Abs. 4 | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 | § 22 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 24 | 05.04.1981 | 01.01.1982 | totalrevidiert | - |
 | § 24 Abs. 1, a) | 27.09.1982 | 01.08.1993 | geändert | - |
@@ -344,8 +348,9 @@ GS 83, 299
 [^1]: SR 272.
 [^2]: SR 272.
 [^3]: Aufgehoben. Es gilt § 48 Buchstabe a GO vom 13. März 1977; BGS 125.12.
-[^4]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^5]: SR 311.0.
-[^6]: GS 75, 337 (BGS 126.1).
-[^7]: GS 78,21 (BGS 131.1).
-[^8]: GS 78, 50.
+[^4]: SR 831.40.
+[^5]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+[^6]: SR 311.0.
+[^7]: GS 75, 337 (BGS 126.1).
+[^8]: GS 78,21 (BGS 131.1).
+[^9]: GS 78, 50.
