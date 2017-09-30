@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.113"
 title: "Verordnung über die Organisation der Verwaltungsrekurskommission"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/75553/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/185181/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15049"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Organisation der Verwaltungsrekurskommission
-vom 2. Dezember 2010 (Stand 1. Juni 2017)
+vom 2. Dezember 2010 (Stand 1. Oktober 2017)
 
 Das Verwaltungsgericht des Kantons St.Gallen
 erlässt
@@ -29,8 +29,7 @@ Art. 1
 
 Zusammensetzung
 
-Die Verwaltungsrekurskommission setzt sich zusammen aus drei hauptamtlichen
-und sechs nebenamtlichen Richterinnen oder Richtern sowie 32 bis 42 Fachrichterinnen oder Fachrichtern.*
+Die Verwaltungsrekurskommission setzt sich zusammen aus drei hauptamtlichen und sechs nebenamtlichen Richterinnen oder Richtern sowie 32 bis 42 Fachrichterinnen oder Fachrichtern.*
 1
 
 Die hauptamtlichen Richterinnen oder Richter sind Abteilungspräsidentinnen
@@ -41,29 +40,28 @@ Die Fachrichterinnen und Fachrichter werden für die Beurteilung von Streitigkei
 3
 
 Art. 2
-1
 
 Verwaltungsausschuss
 
 Die hauptamtlichen Richterinnen oder Richter bilden den Verwaltungsausschuss.
+1
 
 Der Verwaltungsausschuss:
 a) unterbreitet der Konstituierungsversammlung je einen Vorschlag für die Zuteilung des Vorsitzes an die hauptamtlichen Richterinnen oder Richter sowie
 für die Zuteilung der nebenamtlichen Richterinnen oder Richter an die Abteilungen und Kammern;
-b) bestimmt den Turnus für das Präsidium des Gesamtgerichtes und regelt die
-Stellvertretung im Vorsitz;
 2
 
 1
 2
 
 sGS 941.1.
-Im Amtsblatt veröffentlicht am 20. Dezember 2010, ABl 2010, 3958 ff.; in Vollzug ab 1. Januar
-2011.
+Im Amtsblatt veröffentlicht am 20. Dezember 2010, ABl 2010, 3958 ff.; in Vollzug ab 1. Januar 2011.
 
 nGS 46–41
 
 941.113
+b) bestimmt den Turnus für das Präsidium des Gesamtgerichtes und regelt die
+Stellvertretung im Vorsitz;
 c)* wählt die Gerichtsschreiberinnen oder Gerichtsschreiber sowie die Auditorinnen oder Auditoren und regelt deren Einsatz;
 d) wählt die Gesamtgerichtsschreiberin oder den Gesamtgerichtsschreiber;
 e) wählt das Kanzleipersonal;
@@ -102,12 +100,15 @@ II. Konstituierung
 Art. 5
 1
 
-(2.)
+2
 
 Grundsatz
 
 Die Verwaltungsrekurskommission konstituiert sich selbst.
 
+(2.)
+
+941.113
 Art. 6
 
 Konstituierungsversammlung
@@ -117,9 +118,6 @@ Die hauptamtlichen und die nebenamtlichen Richterinnen oder Richter bilden
 die Konstituierungsversammlung.
 1
 
-2
-
-941.113
 Die amtsälteste Abteilungspräsidentin oder der amtsälteste Abteilungspräsident
 leitet die Konstituierungsversammlung und lädt zu deren Sitzungen ein.*
 2
@@ -167,6 +165,10 @@ Vorbehalten bleibt die Ernennung ausserordentlicher Ersatzrichterinnen oder
 Ersatzrichter durch die Regierung.
 2
 
+3
+
+941.113
+
 III. Abteilungen und Kammern
 1. Allgemeine Bestimmungen
 Art. 11*
@@ -179,16 +181,13 @@ Gliederung
 Die Verwaltungsrekurskommission ist gegliedert in:
 a) Abteilung I, Abgaben und öffentliche Dienstpflichten;
 b)* Abteilung II, Schätzungen und Landwirtschaft;
-1
-
-3
-
-941.113
 c)* Abteilung III, Personal, Arbeitnehmerschutz, Berufsbildung, Berufszulassung,
 Behördeninformation und Klageverfahren;
 d) Abteilung IV, Verkehr;
 e) Abteilung V, Kindes- und Erwachsenenschutz;
 f) Abteilung VI, Zwangsmassnahmen im Ausländerrecht.
+1
+
 2
 
 Die Abteilungen I und II sind in Kammern gegliedert.
@@ -210,7 +209,7 @@ Art. 13
 
 Besetzung
 
-Abteilungen und Kammern sprechen Recht in der Besetzung von drei Richterinnen oder Richtern.*
+Abteilungen und Kammern sprechen Recht in der Besetzung von drei Richterin nen oder Richtern.*
 1
 
 Vorbehalten sind Einzelrichter- und Präsidialentscheide in den gesetzlich vorgesehenen Fällen.
@@ -228,11 +227,17 @@ Die Gerichtsschreiberinnen oder Gerichtsschreiber erfüllen die vom Gerichtsgese
 
 2
 
+4
+
 …*
 
+941.113
 2. Zusammensetzung und Zuständigkeit
 a) Abteilung I
 Art. 15
+
+(3.2.)
+(3.2.1.)
 
 Zusammensetzung
 
@@ -241,12 +246,6 @@ a) je einer hauptamtlichen Richterin oder einem hauptamtlichen Richter;
 b) je zwei nebenamtlichen Richterinnen oder Richtern.
 1
 
-4
-
-(3.2.)
-(3.2.1.)
-
-941.113
 Art. 16
 
 Zuständigkeit
@@ -262,8 +261,7 @@ Art. 17
 b) Zweite Kammer
 
 Die zweite Kammer entscheidet über Rekurse und Beschwerden gegen:
-a) Verfügungen und Einspracheentscheide der Veranlagungsbehörden betreffend
-die übrigen Steuern einschliesslich der entsprechenden Nachsteuern, Revisionen, Steuerstrafen und Steuerausscheidungen;
+a) Verfügungen und Einspracheentscheide der Veranlagungsbehörden betreffend die übrigen Steuern einschliesslich der entsprechenden Nachsteuern, Revisionen, Steuerstrafen und Steuerausscheidungen;
 b) Einspracheentscheide des kantonalen Steueramtes betreffend Steuerbezug sowie Ausgleichs-, Verzugs- und Rückerstattungszinsen;
 c) selbständige Verfügungen und Entscheide der obersten Verwaltungsbehörde
 einer öffentlich-rechtlichen Körperschaft oder einer selbständigen öffentlichrechtlichen Anstalt über Gebühren, Taxen, Beiträge und andere öffentlichrechtliche Geldleistungen Privater sowie über öffentlich-rechtliche Sicherheitsleistungen und Rückerstattungen Privater;
@@ -274,16 +272,16 @@ g) Verfügungen der Feuerschutzkommission betreffend die Wind- und
 Feuerwachpflicht;
 h) Verfügungen der für die Festlegung der Wasserwehrpflicht zuständigen Behörde;
 i)* Einspracheentscheide der Wehrpflichtersatzverwaltung;
-j)* Verfügungen des zuständigen Departementes über Perimeterbeiträge an das
-Rheinunternehmen;
-k) Verfügungen des Baudepartementes über die Beiträge der Gemeinden nach
-dem Linthgesetz vom 4. April 2002;
-l) Verfügungen der Eidgenössischen Spielbankenkommission über die Kursaalabgabe.
 1
 
 5
 
 941.113
+j)* Verfügungen des zuständigen Departementes über Perimeterbeiträge an das
+Rheinunternehmen;
+k) Verfügungen des Baudepartementes über die Beiträge der Gemeinden nach
+dem Linthgesetz vom 4. April 2002;
+l) Verfügungen der Eidgenössischen Spielbankenkommission über die Kursaalabgabe.
 b) Abteilung II
 Art. 18
 
@@ -313,7 +311,7 @@ Strukturverbesserungen und Betriebshilfe in der Landwirtschaft zuständigen
 Stellen;
 d)* …
 e) Einspracheentscheide des kantonalen Steueramtes betreffend besondere Verfügungen über Grundstückwerte nach Art. 178bis Abs. 1 des Steuergesetzes
-vom 9. April 1998, soweit es sich um Grundstücke nach Art. 58 des Steuerge setzes vom 9. April 1998 handelt;
+vom 9. April 1998, soweit es sich um Grundstücke nach Art. 58 des Steuergesetzes vom 9. April 1998 handelt;
 f) Entscheide des Gemeinderates betreffend Ermittlung landwirtschaftlich genutzter Flächen;
 g) Einspracheentscheide der Meliorationskommission nach Art. 47 Abs. 1 des
 Meliorationsgesetzes vom 31. März 1977;
@@ -322,6 +320,9 @@ h) Verfügungen und Entscheide der Schätzungskommission nach dem Gesetz
 i)* …
 2
 
+6
+
+941.113
 Art. 20
 
 b) Zweite Kammer
@@ -329,15 +330,12 @@ b) Zweite Kammer
 Die zweite Kammer beurteilt Streitigkeiten betreffend Schätzungen im nichtlandwirtschaftlichen Bereich.
 1
 
-6
-
-941.113
 Sie entscheidet über Rekurse gegen:
 a) Einspracheentscheide des kantonalen Steueramtes betreffend besondere Verfügungen über Grundstückwerte nach Art. 178bis Abs. 1 des Steuergesetzes
-vom 9. April 1998, soweit es sich nicht um Grundstücke nach Art. 58 des Steu ergesetzes vom 9. April 1998 handelt;
-b) Verfügungen und Entscheide der Schätzungskommission bei Landumlegung
-und Grenzbereinigung nach Art. 116 Abs. 3 Bst. b und Art. 122 Abs. 2 des
-Baugesetzes vom 6. Juni 1972.
+vom 9. April 1998, soweit es sich nicht um Grundstücke nach Art. 58 des
+Steuergesetzes vom 9. April 1998 handelt;
+b)* Verfügungen und Entscheide der Schätzungskommission bei Landumlegung
+und Grenzbereinigung nach Art. 51 Abs. 2 Bst. b und Art. 52 des Planungsund Baugesetzes vom 5. Juli 20163.
 2
 
 Art. 21
@@ -353,8 +351,8 @@ Sie entscheidet über Rekurse gegen:
 a)* Entscheide der zuständigen Gemeindebehörde oder der Schätzungskommission im Kostenverlegungsverfahren nach dem Strassengesetz vom 12. Juni
 1988;
 b)* Verfügungen und Entscheide der zuständigen Stelle der Gemeinde oder des
-Kantons oder der Schätzungskommission im Kostenverlegungsverfahren nach
-dem Wasserbaugesetz vom 17. Mai 2009.
+Kantons oder der Schätzungskommission im Kostenverlegungsverfahren
+nach dem Wasserbaugesetz vom 17. Mai 2009.
 2
 
 c) Abteilung III
@@ -374,9 +372,17 @@ Art. 23
 Zuständigkeit
 a) Erste Kammer*
 
-Die erste Kammer beurteilt Streitigkeiten betreffend Arbeitnehmerschutz, Berufsbildung, Berufsausübung und Berufszulassung.*
+Die erste Kammer beurteilt Streitigkeiten betreffend Arbeitnehmerschutz,
+Berufsbildung, Berufsausübung und Berufszulassung.*
 1
 
+3
+
+sGS 731.1.
+
+7
+
+941.113
 Sie entscheidet über Rekurse gegen:
 a) Verfügungen der zum Vollzug des eidgenössischen Arbeitsgesetzes vom 13.
 März 1964 zuständigen Stellen betreffend die Anwendbarkeit des Gesetzes, die
@@ -384,18 +390,13 @@ Arbeits- und Ruhezeit, den Sonderschutz der jugendlichen und weiblichen
 Arbeitnehmer und die Betriebsordnung;
 b) Verfügungen der zum Vollzug des eidgenössischen Heimarbeitsgesetzes vom
 20. März 1981 zuständigen Stelle;
-2
-
-7
-
-941.113
-c)
-
-Verfügungen des Amtes für Berufsbildung gegenüber Lehrbetrieben und
+c) Verfügungen des Amtes für Berufsbildung gegenüber Lehrbetrieben und
 Lehrlingen;
 cbis)* Verfügungen der Departemente betreffend Erteilung und Verweigerung von
 Bewilligungen zur Berufsausübung;
 d)* …
+2
+
 Art. 23a*
 
 b) Zweite Kammer
@@ -430,8 +431,13 @@ b) öffentlich-rechtliche Streitigkeiten in anderen Angelegenheiten, in denen we
 werden kann (Art. 71e Bst. b VRP).
 3
 
+8
+
+941.113
 d) Abteilung IV
 Art. 24
+
+(3.2.4.)
 
 Zusammensetzung
 
@@ -440,11 +446,6 @@ a) einer hauptamtlichen Richterin oder einem hauptamtlichen Richter;
 b) zwei nebenamtlichen Richterinnen oder Richtern.
 1
 
-8
-
-(3.2.4.)
-
-941.113
 Art. 25
 1
 
@@ -485,13 +486,16 @@ Zivilgesetzbuches vom 10. Dezember 1907;
 c) fürsorgerischen Unterbringungen von Kindern und Erwachsenen nach
 Art. 314 b und 426 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907;
 d) Zustimmungen zur Entnahme regenerierbarer Gewebe oder Zellen bei urteilsunfähigen oder minderjährigen Personen nach dem eidgenössischen Transplantationsgesetz vom 8. Oktober 2004;
-e) Zustimmungen zur Sterilisation unter umfassender Beistandschaft stehender
-oder dauernd urteilsunfähiger Personen nach dem eidgenössischen Sterilisationsgesetz vom 17. Dezember 2004.
 2
 
 9
 
 941.113
+e)
+
+Zustimmungen zur Sterilisation unter umfassender Beistandschaft stehender
+oder dauernd urteilsunfähiger Personen nach dem eidgenössischen Sterilisationsgesetz vom 17. Dezember 2004.
+
 f) Abteilung VI
 Art. 28
 
@@ -564,6 +568,7 @@ Art. 17, Abs. 1, j)
 Art. 19, Abs. 1
 Art. 19, Abs. 2, d)
 Art. 19, Abs. 2, i)
+Art. 20, Abs. 2, b)
 Art. 21, Abs. 2, a)
 Art. 21, Abs. 2, b)
 Art. 22, Abs. 1
@@ -603,6 +608,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -677,6 +683,7 @@ Vollzugsbeginn
 2017-028
 2017-028
 2017-028
+2017-050
 2017-028
 2017-028
 2017-028
@@ -691,6 +698,7 @@ Vollzugsbeginn
 04.04.2017
 04.04.2017
 04.04.2017
+27.06.2017
 04.04.2017
 04.04.2017
 04.04.2017
@@ -705,6 +713,7 @@ Vollzugsbeginn
 01.06.2017
 01.06.2017
 01.06.2017
+01.10.2017
 01.06.2017
 01.06.2017
 01.06.2017
@@ -867,7 +876,9 @@ Art. 23
 04.04.2017
 04.04.2017
 04.04.2017
+04.04.2017
 
+01.06.2017
 01.06.2017
 01.06.2017
 01.06.2017
@@ -877,6 +888,7 @@ Art. 23, Abs. 1
 Art. 23, Abs. 2, cbis)
 Art. 23, Abs. 2, d)
 Art. 23a
+Art. 23b
 
 12
 
@@ -915,12 +927,14 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
+eingefügt
 
 nGS-Fundstelle
 46–41
 47–150
 47–150
 47–150
+2017-028
 2017-028
 2017-028
 2017-028
@@ -958,34 +972,34 @@ Erlassdatum
 04.04.2017
 04.04.2017
 04.04.2017
-04.04.2017
+27.06.2017
 
 Vollzugsbeginn
 01.06.2017
 01.06.2017
 01.06.2017
 01.06.2017
-01.06.2017
+01.10.2017
 
 Bestimmung
-Art. 23b
 Art. 26, Abs. 1, b)
 Art. 28, Abs. 2
 Gliederungstitel 3.2.7.
 Art. 29a
+Art. 20, Abs. 2, b)
 
 Änderungstyp
-eingefügt
 geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 nGS-Fundstelle
 2017-028
 2017-028
 2017-028
 2017-028
-2017-028
+2017-050
 
 13
