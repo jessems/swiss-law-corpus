@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/4560/show_as_json"
+version: "2017-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/4626/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15058"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsgesetz
 
-Vom 24.09.1989 (Stand 01.01.2017)
+Vom 24.09.1989 (Stand 01.10.2017)
 
 Der Kantonsrat von Solothurn
 
@@ -488,11 +488,15 @@ gelten die Vorschriften des Gesetzes über die wirkungsorientierte Verwaltungsf�
 
 <sup>1</sup> Die Geschäftsprüfungskommission überwacht die Geschäftsführung der gesamten Verwaltung, einschliesslich der andern Träger öffentlicher Aufgaben nach Artikel 85 der Kantonsverfassung. Sie prüft deren Geschäftsberichte, erstattet dem Kantonsrat darüber Bericht und stellt Antrag.
 
+<sup>1<sup>bis</sup></sup> Die Pensionskasse Kanton Solothurn unterliegt nicht der Aufsicht der Geschäftsprüfungskommission.\*
+
 <sup>2</sup> Die Geschäftsprüfungskommission führt in den Dienststellen, die ihrer Oberaufsicht unterstehen, regelmässig Inspektionen durch (§ 50). sie kann dazu Ausschüsse bilden. Sie kann dem Kantonsrat über ihre Feststellungen jederzeit Bericht erstatten und Antrag stellen.
 
 ###### § 47 2. Finanzaufsicht, Finanzkommission
 
 <sup>1</sup> Die Finanzkommission überwacht den gesamten Finanzhaushalt, einschliesslich der Rechnungen der selbständigen Körperschaften, Anstalten und Stiftungen des kantonalen Rechts. Sie berät insbesondere den Voranschlag, die Nachtragskredite, die Staatsrechnung und die Finanzplanung. Über ihre Feststellungen kann sie dem Kantonsrat jederzeit Bericht erstatten und Antrag stellen.
+
+<sup>1<sup>bis</sup></sup> Die Pensionskasse Kanton Solothurn unterliegt nicht der Aufsicht der Finanzkommission.\*
 
 <sup>2</sup> Beschliesst die Ratsleitung nichts anderes, überprüft und begutachtet die Finanzkommission alle Vorlagen und Geschäfte auf ihre finanzielle Tragweite, ihre Wirtschaftlichkeit und Einordnung in die Finanzplanung und in den gesamten Finanzhaushalt. Sie stellt dem Kantonsrat Antrag.
 
@@ -701,6 +705,8 @@ GS 91, 464
 | 12.12.2012 | 07.05.2013 | § 45<sup>octies</sup> | eingefügt | GS 2012, 83 |
 | 03.09.2014 | 01.01.2015 | § 28 Abs. 3 | geändert | GS 2014, 40 |
 | 11.05.2016 | 01.01.2017 | § 40 Abs. 2 | eingefügt | GS 2016, 17 |
+| 09.05.2017 | 01.10.2017 | § 46 Abs. 1<sup>bis</sup> | eingefügt | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 47 Abs. 1<sup>bis</sup> | eingefügt | GS 2017, 19 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -766,6 +772,8 @@ GS 91, 464
 | § 45<sup>sexies</sup> | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
 | § 45<sup>septies</sup> | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
 | § 45<sup>octies</sup> | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
+| § 46 Abs. 1<sup>bis</sup> | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
+| § 47 Abs. 1<sup>bis</sup> | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 | § 47<sup>bis</sup> | 03.09.2003 | 01.01.2005 | eingefügt | - |
 | § 48 | 03.09.2003 | 01.01.2005 | totalrevidiert | - |
 | § 50 Abs. 4 | 03.09.2003 | 01.01.2005 | eingefügt | - |
