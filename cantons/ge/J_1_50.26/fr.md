@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.26"
 title: "Convention collective de travail pour les métiers techniques de la métallurgie du bâtiment dans le canton de Genève"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/170332/fr"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/170333/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30930"
 format: "pdf"
 ---
@@ -1838,7 +1838,7 @@ Entrée en vigueur et durée de la convention collective
 1. La date d’entrée en vigueur de la présente Convention collective de travail est la même que celle de l’arrêté du Conseil d’Etat genevois en étendant le champ d’application.
 2. Elle est valable jusqu'au 31 décembre 2018, à moins que les parties contractantes n'en décident la prolongation.
 Ainsi fait et signé à Genève, le 14 octobre 2014.
-AnnexeI
+Annexe I
 Apprentis
 1. Soumission à la CCT
 Les apprentis sont soumis à la présente CCT, à l’exception des dispositions suivantes :
@@ -1960,7 +1960,7 @@ Les apprentis de moins de 20 ans bénéficient de 6 semaines de vacances par ann
 Les apprentis de plus de 20 ans sont mis au bénéfice de la cinquième semaine de vacances pour autant qu’ils suivent leur premier apprentissage.
 4. Assurance 2 e pilier
 Les apprentis sont soumis au 2 e pilier dès le 1 er janvier de l’année des 18 ans uniquement pour l’assurance décès-invalidité.
-AnnexeII
+Annexe II
 Salaires minimaux
 1. Salaires minimaux
 En application de l’article 16 de la convention collective de travail les salaires minimaux sont les suivants :
@@ -2130,7 +2130,7 @@ Electriciens de montage (monteur A)
 2. Augmentation des salaires réels
 En application de l’article 16, alinéa 4, de la convention collective de travail, les salaires réels sont augmentés de 70 F par mois (pour un travail à temps complet) ou de 0,40 F de
 l’heure.
-AnnexeIII
+Annexe III
 Suppléments de salaire en cas de travail en dehors de l’horaire normal
 En application de l’article 18 de la convention collective de travail, les suppléments de salaire suivants doivent être versés en cas de travail en dehors de l’horaire normal de travail
 prévu à l’article 11 de la convention collective de travail :
@@ -2233,16 +2233,16 @@ exposition ou autre manifestation du même genre. Pour les manifestations à car
 Commission paritaire.
 Toutes les heures effectuées en dehors de l'horaire normal prévu à l'article 11 de la convention doivent être compensées par un arrêt de travail correspondant à leur durée, au cours
 de la quinzaine suivante, sous réserve des règles prévues par la législation fédérale en matière de travail.
-AnnexeIV
+Annexe IV(1)
 Primes pour l’assurance collective perte de gain en cas de maladie
-En application de l’article 29 de la présente convention collective de travail , les primes totales pour l'assurance perte de salaire en cas de maladie s'élèvent à 2,75% du salaire AVS
+En application de l’article 29 de la présente convention collective de travail, les primes totales pour l’assurance perte de salaire en cas de maladie s’élèvent à 3,36% du salaire AVS
 des travailleurs liés par la convention collective de travail, à l’exclusion du 13e salaire, des bonus et des gratifications.
-L’employeur prend à sa charge au moins 65,45% de la prime . Ainsi, une cotisation de 0,95% est retenue sur la paie de chaque travailleur; le solde de 1,8% est à la charge de
-l'employeur.
-AnnexeV
+L’employeur prend à sa charge au moins 66,67% de la prime. Ainsi, une cotisation de 1,12% est retenue sur la paie de chaque travailleur; le solde de 2,24% est à la charge de
+l’employeur.
+Annexe V (1)
 Taux de cotisations pour les frais d’exécution à la CCT
 Le taux de la contribution aux frais d’exécution de la présente convention collective de travail prévue à l’article 41 est de :
-a) 0,3% de la masse des salaires déterminants au sens de l'AVS pour l'employeur;
+a) 0,5% de la masse des salaires déterminants au sens de l'AVS pour l'employeur;
 b) 0,15% du salaire brut au sens de l’AVS pour le travailleur.
 
 RSG
@@ -2254,14 +2254,21 @@ J 1 50.26
 Convention collective de travail pour les métiers techniques de la métallurgie du bâtiment dans le canton de
 Genève
 
-a. ad 13.1, 25/d.3, 26.1 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
-fête légale et les jours fériés du 10.05.1844)
-Modification : néant
-
 Date
 d'adoption
-14.10.2014
 
 Entrée en
 vigueur
+
+14.10.2014
+
 01.05.2016
+
+26.07.2017
+
+01.10.2017
+
+a. ad 13.1, 25/d.3, 26.1 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
+fête légale et les jours fériés du 10.05.1844)
+Modifications :
+1. n.t. : annexe IV, annexe V
