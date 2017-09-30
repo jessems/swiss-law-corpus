@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)"
 short: "StromVG"
 lang: "de"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20150601-de-pdf-a.pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20171001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20171001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 734.7
 
 (Stromversorgungsgesetz, StromVG)
-vom 23. März 2007 (Stand am 1. Juni 2015)
+vom 23. März 2007 (Stand am 1. Oktober 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 89, 91 Absatz 1, 96 und 97 Absatz 1 der Bundesverfassung1,
@@ -590,9 +590,10 @@ verfügbare Kapazität, so kann die nationale Netzgesellschaft die verfügbare K
 Verfahren regeln.
 2 Bei der Zuteilung von Kapazitäten im grenzüberschreitenden Übertragungsnetz
 
-haben Lieferungen auf Grund von internationalen Bezugs- und Lieferverträgen, die
-vor dem 31. Oktober 2002 abgeschlossen worden sind, sowie Lieferungen nach
-Artikel 13 Absatz 3 Vorrang.
+haben Lieferungen aufgrund von internationalen Bezugs- und Lieferverträgen, die
+vor dem 31. Oktober 2002 abgeschlossen worden sind, Vorrang. Vorrang haben
+auch Lieferungen aus Grenzwasserkraftwerken, soweit die grenzüberschreitende
+Übertragung zur Sicherstellung der jeweiligen Hoheitsanteile nötig ist.12
 3 Die
 
 Nutzung zugeteilter Kapazität darf nur eingeschränkt werden, wenn die
@@ -632,16 +633,21 @@ Nationale Netzgesellschaft
 1 Das Übertragungsnetz auf gesamtschweizerischer Ebene wird von der nationalen
 
 Netzgesellschaft betrieben; diese hat die Rechtsform einer privatrechtlichen Aktiengesellschaft mit Sitz in der Schweiz.
-2 Die Netzgesellschaft muss Eigentümerin des von ihr betriebenen Netzes sein.
-3 Die Netzgesellschaft muss sicherstellen, dass ihr Kapital und die damit verbunde-
+12
 
-nen Stimmrechte direkt oder indirekt mehrheitlich Kantonen und Gemeinden gehören.
+Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Okt. 2017
+(AS 2017 4999; BBl 2016 8313 8333).
+
 9
 
 734.7
 
 Elektrische Anlagen
 
+2 Die Netzgesellschaft muss Eigentümerin des von ihr betriebenen Netzes sein.
+3 Die Netzgesellschaft muss sicherstellen, dass ihr Kapital und die damit verbunde-
+
+nen Stimmrechte direkt oder indirekt mehrheitlich Kantonen und Gemeinden gehören.
 4 Die Kantone, die Gemeinden und schweizerisch beherrschte Elektrizitätsversor-
 
 gungsunternehmen haben ein Vorkaufsrecht an den Aktien der Netzgesellschaft. Die
@@ -695,6 +701,10 @@ die sichere Versorgung der Schweiz. Sie legt die grenzüberschreitenden Übertra
 
 10
 
+Stromversorgungsgesetz
+
+734.7
+
 a.
 
 Sie betreibt und überwacht das gesamtschweizerische Übertragungsnetz und
@@ -704,12 +714,8 @@ Kontrolle des gesamten Übertragungsnetzes.
 b.
 
 Sie ist für das Bilanzmanagement verantwortlich und stellt die weiteren Systemdienstleistungen einschliesslich Bereitstellung von Regelenergie sicher.
-
-Stromversorgungsgesetz
-
-734.7
-
 Die zu diesem Zweck benötigten Kraftwerkskapazitäten sind nach transparenten und diskriminierungsfreien Verfahren zu beschaffen.
+
 c.
 
 Bei Gefährdung des stabilen Netzbetriebs ordnet sie die notwendigen Massnahmen an. Sie regelt die Einzelheiten mit den Kraftwerksbetreibern, den
@@ -729,7 +735,7 @@ und vertritt die Interessen der Schweiz in den entsprechenden Gremien.
 energie vorrangig Elektrizität aus erneuerbarer Energie, insbesondere aus Wasserkraft, einzusetzen.
 4 Die nationale Netzgesellschaft kann zur Erfüllung ihrer Aufgaben im Einzelfall bei
 
-der ElCom die Enteignung beantragen. Die Verfahrensbestimmungen des Bundesgesetzes vom 20. Juni 193012 über die Enteignung sind nicht anwendbar.
+der ElCom die Enteignung beantragen. Die Verfahrensbestimmungen des Bundesgesetzes vom 20. Juni 193013 über die Enteignung sind nicht anwendbar.
 
 4. Kapitel: Elektrizitätskommission
 Art. 21
@@ -752,11 +758,8 @@ Gesetzes beiziehen und ihm Weisungen erteilen.
 4 Die ElCom erlässt ein Reglement über ihre Organisation und Geschäftsführung,
 
 das der Genehmigung des Bundesrates bedarf.
-5 Die Kosten der ElCom werden durch Verwaltungsgebühren gedeckt. Der Bundes-
 
-rat regelt die Einzelheiten.
-
-12
+13
 
 SR 711
 
@@ -766,6 +769,9 @@ SR 711
 
 Elektrische Anlagen
 
+5 Die Kosten der ElCom werden durch Verwaltungsgebühren gedeckt. Der Bundes-
+
+rat regelt die Einzelheiten.
 Art. 22
 
 Aufgaben
@@ -813,20 +819,16 @@ Rechtsschutz
 Gegen Verfügungen der ElCom kann beim Bundesverwaltungsgericht Beschwerde
 geführt werden.
 
-5. Kapitel: Internationale Vereinbarungen
-Art. 24
-Der Bundesrat kann unter Vorbehalt von Artikel 7a Absatz 2 des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 199713 internationale Vereinbarungen, die in den Anwendungsbereich dieses Gesetzes fallen, abschliessen.
-
-13
-
 12
-
-SR 172.010
 
 Stromversorgungsgesetz
 
 734.7
+
+5. Kapitel: Internationale Vereinbarungen
+Art. 24
+Der Bundesrat kann unter Vorbehalt von Artikel 7a Absatz 2 des Regierungs- und
+Verwaltungsorganisationsgesetzes vom 21. März 199714 internationale Vereinbarungen, die in den Anwendungsbereich dieses Gesetzes fallen, abschliessen.
 
 6. Kapitel:
 Auskunftspflicht, Amts- und Geschäftsgeheimnis, Aufsichtsabgabe
@@ -870,6 +872,16 @@ Aufsichtsabgabe
 Zur Deckung notwendiger Kosten aus der Zusammenarbeit der ElCom und des
 Bundesamtes mit ausländischen Behörden kann der Bundesrat bei der Netzgesellschaft eine angemessene Aufsichtsabgabe erheben; diese kann von der Netzgesellschaft über das Entgelt für die grenzüberschreitende Nutzung des Übertragungsnetzes abgerechnet werden.
 
+14
+
+SR 172.010
+
+13
+
+734.7
+
+Elektrische Anlagen
+
 7. Kapitel: Strafbestimmungen
 Art. 29
 1 Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
@@ -887,12 +899,6 @@ c.
 
 die kostenrechnungsmässige Entflechtung der Netzbereiche nicht oder falsch
 vornimmt (Art. 11);
-
-13
-
-734.7
-
-Elektrische Anlagen
 
 d.
 
@@ -916,7 +922,7 @@ gerichtete Verfügung verstösst.
 2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 20 000 Franken.
 3 Das Bundesamt verfolgt und beurteilt Widerhandlungen nach dem Bundesgesetz
 
-vom 22. März 197414 über das Verwaltungsstrafrecht.
+vom 22. März 197415 über das Verwaltungsstrafrecht.
 
 8. Kapitel: Schlussbestimmungen
 Art. 30
@@ -935,7 +941,18 @@ Art. 31
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
+
+15
+
+14
+
+SR 313.0
+
+Stromversorgungsgesetz
+
 Art. 32
+
+734.7
 
 Übergangsbestimmung für Einnahmen aus marktorientierten
 Zuteilungsverfahren
@@ -956,17 +973,6 @@ Tätigkeitsbereichen entflechten.
 2 Die Eigentümer von Übertragungsnetzen stellen die Leistungsfähigkeit und Inter-
 
 operabilität ihrer Netze sicher. Kommen die Eigentümer ihren Aufgaben nicht nach,
-
-14
-
-14
-
-SR 313.0
-
-Stromversorgungsgesetz
-
-734.7
-
 so kann die nationale Netzgesellschaft bei der ElCom beantragen, dass die notwendigen Massnahmen auf Kosten der Eigentümer durchgeführt werden.
 3 Die nationale Netzgesellschaft legt die für die Erfüllung ihrer Aufgaben erforder-
 
@@ -980,19 +986,49 @@ gehende Wertverminderungen werden von der nationalen Netzgesellschaft ausgeglich
 
 die Elektrizitätsversorgungsunternehmen ihrer Verpflichtung nach
 Absatz 4 nicht nach, erlässt die ElCom auf Antrag der nationalen Netzgesellschaft
-oder von Amtes wegen die erforderlichen Verfügungen. Die Verfahrensbestimmungen des Bundesgesetzes vom 20. Juni 193015 über die Enteignung sind nicht
+oder von Amtes wegen die erforderlichen Verfügungen. Die Verfahrensbestimmungen des Bundesgesetzes vom 20. Juni 193016 über die Enteignung sind nicht
 anwendbar.
 
 6 Die nach den Absätzen 1 und 4 erforderlichen Umstrukturierungen sind von jeg-
 
 lichen direkten und indirekten Steuern des Bundes, der Kantone und Gemeinden
 befreit.
-Art. 33a16
+Art. 33a17
 
 Übergangsbestimmung zur Änderung vom 12. Dezember 2014
 
 Die Anlastung von Kosten für die Ausgleichsenergie, die gestützt auf das bisherige
 Recht erfolgt ist, behält ihre Gültigkeit.
+
+16
+17
+
+SR 711
+Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Juni 2015
+(AS 2015 1309; BBl 2014 3967 3977).
+
+15
+
+734.7
+Art. 33b18
+
+Elektrische Anlagen
+
+Übergangsbestimmung zur Änderung vom 17. März 2017
+
+1 Gesuche, mit denen gemäss bisherigem Artikel 17 Absatz 219 im grenzüberschrei-
+
+tenden Übertragungsnetz ein Vorrang für Lieferungen nach Artikel 13 Absatz 3
+beantragt wird und die beim Inkrafttreten der Änderung vom 17. März 2017 hängig
+sind, werden nach bisherigem Recht beurteilt.
+2 Beschwerden gegen Entscheide zu Gesuchen nach Absatz 1 werden ebenfalls nach
+
+bisherigem Recht beurteilt.
+3 Vorränge, die gemäss bisherigem Artikel 17 Absatz 2 im grenzüberschreitenden
+
+Übertragungsnetz für Lieferungen nach Artikel 13 Absatz 3 gewährt wurden oder
+noch gewährt werden, gelten längstens zwölf Monate ab Inkrafttreten der Änderung
+vom 17. März 2017.
 Art. 34
 
 Referendum und Inkrafttreten
@@ -1003,37 +1039,43 @@ Referendum und Inkrafttreten
 
 dieses Gesetzes durch einen dem fakultativen Referendum unterstehenden Bundesbeschluss in Kraft gesetzt. Im gleichen Bundesbeschluss werden die Artikel 6, 13
 Absatz 3 Buchstabe a und 29 Absatz 1 Buchstabe a aufgehoben.
-Datum des Inkrafttretens:17 1. Januar 2008
+Datum des Inkrafttretens:20 1. Januar 2008
 Art. 21 und 22: 15. Juli 2007
 Anhang Ziff. 2 (Art. 8 Abs. 1 Einleitungssatz und 3): 1. April 2008
 Anhang Ziff. 2 (Art. 7a Abs. 2 und 3): 1. Mai 2008
 Art. 13 Abs. 1 und 2; Anhang Ziff. 2 (restliche Bestimmungen): 1. Januar 2009
 Art. 7 und 13 Abs. 3 Bst. b: zu einem späteren Zeitpunkt
-15
-16
-17
 
-SR 711
-Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Juni 2015
-(AS 2015 1309; BBl 2014 3967 3977).
+18
+19
+20
+
+16
+
+Eingefügt durch Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Okt. 2017
+(AS 2017 4999; BBl 2016 8313 8333).
+AS 2007 3425
 BRB vom 27. Juni 2007, V vom 28. Nov. 2007 (AS 2007 6827, 2008 45) und V vom
 14. März 2008 (AS 2008 775)
 
-15
+Stromversorgungsgesetz
 
 734.7
-
-Elektrische Anlagen
-
 Anhang
 (Art. 31)
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…18
+…21
+
+21
+
+Die Änderungen können unter AS 2007 3425 konsultiert werden.
+
+17
+
+734.7
 
 18
 
-16
-
-Die Änderungen können unter AS 2007 3425 konsultiert werden.
+Elektrische Anlagen
