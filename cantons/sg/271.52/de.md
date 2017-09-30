@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "271.52"
 title: "Verordnung über das Strahlen"
 lang: "de"
-version: "2005-12-05"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/271.52/versions/1318/show_as_json"
+version: "2017-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/271.52/versions/2286/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14890"
 format: "lexwork"
 ---
@@ -13,17 +13,17 @@ format: "lexwork"
 
 Verordnung<br>über das Strahlen
 
-vom 27.06.1972 (Stand 05.12.2000)
+vom 27.06.1972 (Stand 01.10.2017)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
 erlassen
 
-gestützt auf Art. 98 ff. des Gesetzes über die Raumplanung und das öffentliche Baurecht (Baugesetz) vom 6. Juni 1972[^1] und auf Art. 124<sup>bis</sup> des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^2], Fassung gemäss Art. 136 lit. d des Baugesetzes vom 6. Juni 1972,[^3]
+gestützt auf Art. 115 ff. des Planungs- und Baugesetzes vom 5. Juli 2016[^1] und auf Art. 124<sup>bis</sup> des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^2]\*
 
-als Verordnung:[^4]
+als Verordnung:[^3]
 
-###### Art. 1\* Schutzvorschriften[^5]
+###### Art. 1\* Schutzvorschriften[^4]
 
 <sup>1</sup> Die politische Gemeinde erlässt zum Schutz der Landschaft und zur Sicherung von Naturkörpern durch Reglement einschränkende Vorschriften über das Wegnehmen und den Abbau von Mineralien und Kristallen (Strahlen) auf ihrem Gebiet.
 
@@ -35,7 +35,7 @@ als Verordnung:[^4]
 
 ###### Art. 3 b) Erfordernisse
 
-<sup>1</sup> Die Bewilligung ist auf das Wegnehmen oder den Abbau geringer Mengen zu beschränken oder ganz zu verweigern, soweit der Naturschutz[^6] es erfordert.
+<sup>1</sup> Die Bewilligung ist auf das Wegnehmen oder den Abbau geringer Mengen zu beschränken oder ganz zu verweigern, soweit der Naturschutz[^5] es erfordert.
 
 <sup>2</sup> Die Bewilligung darf überdies nur erteilt werden, wenn der Bewerber Gewähr bietet, beim Wegnehmen und beim Abbau die notwendigen Sicherheitsvorkehren zu beachten, damit Menschen, Tiere und Pflanzen nicht gefährdet werden.
 
@@ -51,7 +51,7 @@ als Verordnung:[^4]
 
 ###### Art. 6 Strafen
 
-<sup>1</sup> Widerhandlungen gegen die Bestimmungen dieser Verordnung oder der gestützt darauf erlassenen Gemeindereglemente werden gemäss Art. 72 des Einführungsgesetzes zum Strafgesetzbuch[^7] bestraft.
+<sup>1</sup> Widerhandlungen gegen die Bestimmungen dieser Verordnung oder der gestützt darauf erlassenen Gemeindereglemente werden gemäss Art. 72 des Einführungsgesetzes zum Strafgesetzbuch[^6] bestraft.
 
 <sup>2</sup> In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 
@@ -59,9 +59,9 @@ als Verordnung:[^4]
 
 <sup>1</sup> Widerrechtlich weggenommene oder abgebaute Mineralien und Kristalle sind durch die zuständige Gemeindebehörde einzuziehen.
 
-<sup>2</sup> Sie bestimmt, was mit den eingezogenen Mineralien und Kristallen zu geschehen hat.[^8]
+<sup>2</sup> Sie bestimmt, was mit den eingezogenen Mineralien und Kristallen zu geschehen hat.[^7]
 
-###### Art. 8 [^9]
+###### Art. 8 [^8]
 
 ###### Art. 9 Vollzugsbeginn
 
@@ -74,6 +74,7 @@ nGS 36–37
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 36–37 | 27.06.1972 | 01.08.1972 |
+| Ingress | geändert | 2017-050 | 27.06.2017 | 01.10.2017 |
 | Art. 1 | geändert | 36-30 | 05.12.2000 | *keine Angabe* |
 | Art. 2 | geändert | 36-30 | 05.12.2000 | *keine Angabe* |
 | Art. 7 | geändert | 36-30 | 05.12.2000 | *keine Angabe* |
@@ -86,13 +87,13 @@ nGS 36–37
 | 05.12.2000 | *keine Angabe* | Art. 1 | geändert | 36-30 |
 | 05.12.2000 | *keine Angabe* | Art. 2 | geändert | 36-30 |
 | 05.12.2000 | *keine Angabe* | Art. 7 | geändert | 36-30 |
+| 27.06.2017 | 01.10.2017 | Ingress | geändert | 2017-050 |
 
 [^1]: sGS 731.1.
 [^2]: sGS 911.1.
-[^3]: sGS 731.1.
-[^4]: nGS 8, 189; nGS 21–12. In Vollzug ab 1. August 1972.
-[^5]: Vgl. V betreffend den Schutz von Naturkörpern und Altertümern, sGS 271.51.
-[^6]: Vgl. BG über Natur- und Heimatschutz, SR 45.
-[^7]: Aufgehoben; siehe nunmehr UeStG, sGS 921.1.
-[^8]: Vgl. jedoch Art. 1 und 2 der V betreffend den Schutz von Naturkörpern und Altertümern, sGS 271.51.
-[^9]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^3]: nGS 8, 189; nGS 21–12. In Vollzug ab 1. August 1972.
+[^4]: Vgl. V betreffend den Schutz von Naturkörpern und Altertümern, sGS 271.51.
+[^5]: Vgl. BG über Natur- und Heimatschutz, SR 45.
+[^6]: Aufgehoben; siehe nunmehr UeStG, sGS 921.1.
+[^7]: Vgl. jedoch Art. 1 und 2 der V betreffend den Schutz von Naturkörpern und Altertümern, sGS 271.51.
+[^8]: Änderungen bisherigen Rechts werden nicht aufgeführt.
