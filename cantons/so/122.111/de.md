@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.111"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.111/versions/4070/show_as_json"
+version: "2017-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.111/versions/4627/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16347"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsgesetz RVOG)
 
-Vom 07.02.1999 (Stand 01.01.2013)
+Vom 07.02.1999 (Stand 01.10.2017)
 
 Der Kantonsrat von Solothurn
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat trifft grundlegende und wichtige Entscheide im Kollegium.
 
-<sup>4</sup> Er beaufsichtigt die kantonale Verwaltung und die anderen Träger öffentlicher Aufgaben; ausgenommen sind die Gerichte.\*
+<sup>4</sup> Er beaufsichtigt die kantonale Verwaltung und die anderen Träger öffentlicher Aufgaben; ausgenommen sind die Gerichte und die Pensionskasse Kanton Solothurn.\*
 
 ###### § 2 Einberufungsrecht
 
@@ -211,7 +211,9 @@ Einzelheiten regelt die Spezialgesetzgebung.
 
 <sup>4</sup> Der Regierungsrat orientiert den Kantonsrat im Rahmen des Rechenschaftsberichtes über seine Aufsichtstätigkeit und deren Ergebnisse.
 
-<sup>5</sup> Der Regierungsrat nimmt zu Handen der Genehmigungsinstanzen Stellung zu Beschlüssen der Verwaltungskommission der Kantonalen Pensionskasse Solothurn über Änderungen der Statuten. Ihm steht das Antragsrecht zu.
+<sup>4<sup>bis</sup></sup> Die Absätze 2 und 3 finden auf die Pensionskasse Kanton Solothurn keine Anwendung.\*
+
+<sup>5</sup> …\*
 
 ###### § 27 Kantonsvertretungen
 
@@ -282,6 +284,9 @@ GS 94, 756
 | 03.09.2003 | 01.01.2005 | § 27 Abs. 3<sup>bis</sup> | eingefügt | - |
 | 24.06.2004 | 01.08.2005 | § 1 Abs. 4 | geändert | - |
 | 25.01.2012 | 01.01.2013 | § 25 Abs. 1, c) | geändert | GS 2012, 8 |
+| 09.05.2017 | 01.10.2017 | § 1 Abs. 4 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 26 Abs. 4<sup>bis</sup> | eingefügt | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 26 Abs. 5 | aufgehoben | GS 2017, 19 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -289,6 +294,7 @@ GS 94, 756
 |---|---|---|---|---|
 | Erlass | 07.02.1999 | 01.08.1999 | Erstfassung | GS 94, 756 |
 | § 1 Abs. 4 | 24.06.2004 | 01.08.2005 | geändert | - |
+| § 1 Abs. 4 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
 | § 7 | 21.02.2001 | 01.01.2003 | aufgehoben | - |
 | § 12 Abs. 1 | 03.09.2003 | 01.01.2005 | geändert | - |
 | § 13 | 03.09.2003 | 01.01.2005 | aufgehoben | - |
@@ -297,6 +303,8 @@ GS 94, 756
 | § 19 Abs. 2 | 25.06.2003 | 01.01.2005 | geändert | - |
 | § 21 Abs. 2 | 25.06.2003 | 01.01.2005 | geändert | - |
 | § 25 Abs. 1, c) | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 26 Abs. 4<sup>bis</sup> | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
+| § 26 Abs. 5 | 09.05.2017 | 01.10.2017 | aufgehoben | GS 2017, 19 |
 | § 27 Abs. 3<sup>bis</sup> | 03.09.2003 | 01.01.2005 | eingefügt | - |
 
 [^1]: BGS 111.1.
