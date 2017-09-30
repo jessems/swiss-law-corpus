@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.111"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/80747/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/245962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16347"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz über die Organisation des
 Regierungsrates und der Verwaltung
 (Regierungs- und
 Verwaltungsorganisationsgesetz RVOG)
-Vom 7. Februar 1999 (Stand 1. Januar 2013)
+Vom 7. Februar 1999 (Stand 1. Oktober 2017)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 44 Absatz 2, Artikel 85 Absatz 2 und Artikel 86 Buchstabe a der Kantonsverfassung1)
@@ -30,7 +30,7 @@ Die Regierungsgeschäfte haben Vorrang vor allen anderen Funktionen eines Mitgli
 3
 Der Regierungsrat trifft grundlegende und wichtige Entscheide im Kollegium.
 4
-Er beaufsichtigt die kantonale Verwaltung und die anderen Träger öffentlicher Aufgaben; ausgenommen sind die Gerichte.*
+Er beaufsichtigt die kantonale Verwaltung und die anderen Träger öffentlicher Aufgaben; ausgenommen sind die Gerichte und die Pensionskasse Kanton Solothurn.*
 § 2
 Einberufungsrecht
 1
@@ -72,7 +72,7 @@ ist anwendbar.
 § 6
 Ausstand
 1
-Die Vorschriften des Gesetzes über das Staatspersonal 1) über den Ausstand gelten auch für die Mitglieder des Regierungsrates.
+Die Vorschriften des Gesetzes über das Staatspersonal1) über den Ausstand gelten auch für die Mitglieder des Regierungsrates.
 2
 Bei der Behandlung von Beschwerden tritt jenes Mitglied des Regierungsrates, gegen dessen Departement sich die Beschwerde richtet, in den Ausstand.
 3
@@ -113,9 +113,7 @@ BGS 126.1.
 BGS 124.11.
 
 122.111
-
 2. Staatsschreiber oder Staatsschreiberin
-
 § 11
 Funktion
 1
@@ -221,11 +219,11 @@ Amtschreiber oder die Amtschreiberin ist Betreibungs- und Konkursbeamter oder Be
 
 122.111
 Der Regierungsrat kann bestimmen, dass für einzelne Amteien besondere
-Betreibungs- und/oder Konkursbeamte oder besondere Betreibungsund/oder Konkursbeamtinnen gewählt werden.*
+Betreibungs- und/oder Konkursbeamte oder besondere Betreibungs- und/
+oder Konkursbeamtinnen gewählt werden.*
 3
-Der Regierungsrat kann durch Verordnung für die Aufgaben des Konkursbeamten oder der Konkursbeamtin einen oder mehrere Amtschreiber
-oder Amtschreiberinnen ausschliesslich zuständig erklären. Er kann diese
-Aufgabe auch einem Betreibungs- und/oder Konkursbeamten oder einer
+Der Regierungsrat kann durch Verordnung für die Aufgaben des
+Konkursbeamten oder der Konkursbeamtin einen oder mehrere Amtschreiber oder Amtschreiberinnen ausschliesslich zuständig erklären. Er kann diese Aufgabe auch einem Betreibungs- und/oder Konkursbeamten oder einer
 Betreibungs- und/oder Konkursbeamtin übertragen.
 2
 
@@ -234,8 +232,7 @@ c) Aufsicht
 1
 Die Amtschreibereien unterstehen nach Massgabe der Spezialgesetzgebung der Aufsicht des Obergerichtes.
 2
-Das Obergericht übt die fachliche Aufsicht durch den Amtschreiberei-Inspektor oder die Amtschreiberei-Inspektorin aus. Es regelt die Einzelheiten
-in einem Pflichtenheft.
+Das Obergericht übt die fachliche Aufsicht durch den AmtschreibereiInspektor oder die Amtschreiberei-Inspektorin aus. Es regelt die Einzelheiten in einem Pflichtenheft.
 § 23
 d) Amtschreiberei-Inspektorat
 1
@@ -285,8 +282,10 @@ Geschäfte Einsicht zu nehmen und Akten heraus zu verlangen. Er kann ihnen bezü
 verlangen.
 4
 Der Regierungsrat orientiert den Kantonsrat im Rahmen des Rechenschaftsberichtes über seine Aufsichtstätigkeit und deren Ergebnisse.
+4bis
+Die Absätze 2 und 3 finden auf die Pensionskasse Kanton Solothurn keine Anwendung.*
 5
-Der Regierungsrat nimmt zu Handen der Genehmigungsinstanzen Stellung zu Beschlüssen der Verwaltungskommission der Kantonalen Pensionskasse Solothurn über Änderungen der Statuten. Ihm steht das Antragsrecht zu.
+…*
 2
 
 § 27
@@ -314,10 +313,8 @@ Wahrnehmung von Aufgaben nach Absatz 3 Weisungen erteilen, insbesondere auch üb
 
 6
 
-4. Schlussbestimmungen
-
 122.111
-
+4. Schlussbestimmungen
 § 28
 Verhältnis zum bisherigen Recht
 1
@@ -338,10 +335,10 @@ Aufhebung von Erlassen
 1
 Folgende Erlasse sind aufgehoben:
 a)
-Geschäftsreglement des Regierungsrates vom 10. September 1969 1);
+Geschäftsreglement des Regierungsrates vom 10. September 19691);
 b)
 Gesetz betreffend die Einführung des Bundesgesetzes vom 11. April
-1889 über Schuldbetreibung und Konkurs vom 6. September 1891 2);
+1889 über Schuldbetreibung und Konkurs vom 6. September 18912);
 c)
 Verordnung über die Bildung von fünf Departementen in der kantonalen Zentralverwaltung vom 27. Juni 19953).
 § 31
@@ -392,6 +389,9 @@ Beschluss
 03.09.2003
 24.06.2004
 25.01.2012
+09.05.2017
+09.05.2017
+09.05.2017
 
 Inkrafttreten
 01.01.2003
@@ -404,6 +404,9 @@ Inkrafttreten
 01.01.2005
 01.08.2005
 01.01.2013
+01.10.2017
+01.10.2017
+01.10.2017
 
 Element
 §7
@@ -416,6 +419,9 @@ Element
 § 27 Abs. 3bis
 § 1 Abs. 4
 § 25 Abs. 1, c)
+§ 1 Abs. 4
+§ 26 Abs. 4bis
+§ 26 Abs. 5
 
 Änderung
 aufgehoben
@@ -428,15 +434,22 @@ aufgehoben
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 2012, 8
+GS 2017, 19
+GS 2017, 19
+GS 2017, 19
 
 9
 
 122.111
 * Änderungstabelle - Nach Artikel
 Element
+§ 1 Abs. 4
 § 1 Abs. 4
 §7
 § 12 Abs. 1
@@ -446,12 +459,15 @@ Element
 § 19 Abs. 2
 § 21 Abs. 2
 § 25 Abs. 1, c)
+§ 26 Abs. 4bis
+§ 26 Abs. 5
 § 27 Abs. 3bis
 
 10
 
 Beschluss
 24.06.2004
+09.05.2017
 21.02.2001
 03.09.2003
 03.09.2003
@@ -460,10 +476,13 @@ Beschluss
 25.06.2003
 25.06.2003
 25.01.2012
+09.05.2017
+09.05.2017
 03.09.2003
 
 Inkrafttreten
 01.08.2005
+01.10.2017
 01.01.2003
 01.01.2005
 01.01.2005
@@ -472,9 +491,12 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 01.01.2013
+01.10.2017
+01.10.2017
 01.01.2005
 
 Änderung
+geändert
 geändert
 aufgehoben
 geändert
@@ -485,7 +507,12 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
+eingefügt
 
 GS Fundstelle
+GS 2017, 19
 GS 2012, 8
+GS 2017, 19
+GS 2017, 19
 -
