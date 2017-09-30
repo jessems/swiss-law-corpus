@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211"
 title: "Gesetz über die Einführung des Zivilgesetzbuches"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/10997/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/11000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2911"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Einführung des Zivilgesetzbuches (EG ZGB)
-Vom 16. November 2006 (Stand 1. Januar 2017)
-
+Vom 16. November 2006 (Stand 1. Oktober 2017)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf Artikel 52 Schlusstitel des Schweizerischen Zivilgesetzbuches vom
 10. Dezember 19071) und des Bundesgesetzes vom 18. Juni 2004 2) über die
@@ -29,7 +28,7 @@ beschliesst:4)
 Geltungsbereich
 1
 Dieses Gesetz regelt den Vollzug des Schweizerischen Zivilgesetzbuches
-(ZGB)5) und des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (PartG)6).
+(ZGB)5) und des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (PartG) 6).
 2
 Es enthält die dem kantonalen Recht vorbehaltenen Bestimmungen.
 § 2
@@ -79,7 +78,7 @@ Sonstige Bekanntmachungen
 1
 Vorbehalten bleibt die vom ZGB vorgeschriebene Veröffentlichung im Schweizerischen Handelsamtsblatt.
 2
-Vorbehalten bleibt die Befugnis der zuständigen Behörden, weitere angemessene Bekanntmachungen zu veranlassen.
+Vorbehalten bleibt die Befugnis der zuständigen Behörden, weitere angemes sene Bekanntmachungen zu veranlassen.
 § 5
 Amtsblatt im öffentlichen Datennetz
 1
@@ -174,7 +173,7 @@ GS 36.0153
 1
 Für die Ausweisung gemäss Artikel 28b Absatz 4 des Schweizerischen Zivilgesetzbuchs1) ist die Sicherheitsdirektion zuständig.
 2
-Das Verfahren richtet sich nach dem Polizeigesetz2).
+Das Verfahren richtet sich nach dem Polizeigesetz 2).
 § 48
 Namensänderung
 1
@@ -212,7 +211,6 @@ Aufsicht über die Stiftungen des Kantons (Artikel 84 ZGB),
 b.
 Änderungen von deren Organisation (Artikel 85 ZGB) oder Zweck (Artikel
 86 ZGB),
-
 1) SR 210
 2) GS 32.778, SGS 700
 3) GS 33.0140, SGS 211.1
@@ -284,7 +282,6 @@ GS 36.0153
 
 6
 c. *
-
 d.
 
 e. *
@@ -399,9 +396,9 @@ GS 36.0153
 
 211
 
+Sie haben auf ihre Kosten die berufsmässige Führung von Mandaten im Bereich des Kindes- und Erwachsenenschutzes bereitzustellen.
 3
 
-Sie haben auf ihre Kosten die berufsmässige Führung von Mandaten im Bereich des Kindes- und Erwachsenenschutzes bereitzustellen.
 § 61 *
 Kindes- und Erwachsenenschutzkreise
 1
@@ -448,8 +445,6 @@ GS 36.0153
 
 211
 
-3
-
 Die Einwohnergemeinden können vorsehen, dass eine Mitgliedschaft im
 Spruchkörper aus einer bzw. einem delegierten Sachverständigen (Absatz 2 Buchstabe b) besteht, die bzw. der einen engen Bezug zu ihrer Gemeinde hat. Das delegierte Mitglied nimmt in denjenigen Fällen Einsitz im Spruchkörper, in denen die betroffene Person, in deren Angelegenheit zu entscheiden
 ist, ihren Wohnsitz oder ihren Aufenthalt in der delegierenden Gemeinde hat,
@@ -468,6 +463,8 @@ wahrnehmen.
 5
 Jeder Spruchkörper erlässt eine Geschäftsordnung, die unter dem Vorbehalt
 der Genehmigung durch die Aufsichtsbehörde im Sinne von § 65 Absatz 1 dieses Gesetzes steht.
+3
+
 § 64 *
 Spruchkörper, Zuständigkeit
 1
@@ -480,7 +477,7 @@ Beschwerden gegen Handlungen oder Unterlassungen der Beiständin
 bzw. des Beistands, einer Drittperson oder Stelle, der die Kindes- und Erwachsenenschutzbehörde einen Auftrag erteilt hat (Artikel 419 ZGB);
 c.
 Beschwerden gegen Handlungen oder Unterlassungen der Beiständin
-bzw. des Beistandes oder der Vormundin bzw. des Vormundes von Minderjährigen.
+bzw. des Beistandes oder der Vormundin bzw. des Vormundes von Min derjährigen.
 2
 Das Präsidium des Spruchkörpers oder das von ihr delegierte Mitglied eines
 Spruchkörpers ist zuständig für den Erlass folgender erstinstanzlicher Entscheide:
@@ -533,11 +530,8 @@ k.
 l.
 m.
 n.
-
 o.
-
 p.
-
 q.
 r.
 
@@ -551,7 +545,6 @@ Sie erlässt insbesondere allgemeine Weisungen über die Amtsführung, kann
 Inspektionen durchführen und stellt die Aus- und Weiterbildung der Mitarbeitenden der Kindes- und Erwachsenenschutzbehörden sicher.
 3
 Die aufsichtsrechtliche Änderung oder Aufhebung von Entscheiden der Kindes- und Erwachsenenschutzbehörden ist unzulässig.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0153
@@ -559,11 +552,12 @@ GS 36.0153
 211
 
 11
-4
 
 Die Kindes- und Erwachsenenschutzbehörden haben der Sicherheitsdirektion
 Personendaten sowie besondere Personendaten, die sie zur Erfüllung ihrer
 Aufsichtstätigkeit benötigt, bekannt zu geben.
+4
+
 § 66 *
 Rechtsmittelinstanz
 1
@@ -612,7 +606,8 @@ GS 36.0153
 Spruchkörper
 1
 Das Präsidium des Spruchkörpers leitet das Verfahren, beruft den Spruchköper ein und führt dessen Vorsitz. Es kann diese Aufgaben an ein Mitglied der
-Spruchkörper der eigenen Kindes- und Erwachsenenschutzbehörde oder anderer Kindes- und Erwachsenenschutzbehörden delegieren.
+Spruchkörper der eigenen Kindes- und Erwachsenenschutzbehörde oder
+anderer Kindes- und Erwachsenenschutzbehörden delegieren.
 2
 Der Spruchkörper fasst seine Entscheide in Dreierbesetzung. Vorbehalten
 bleibt § 64 Absatz 2.
@@ -664,10 +659,9 @@ GS 36.0153
 
 211
 
-3
-
 Behörden erhalten über eine Einzelperson Auskunft über diejenigen Daten
 aus dem Register, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
+3
 
 4.2.3 Mandatsführung *
 § 73 *
@@ -685,7 +679,7 @@ Rechnung und Berichterstattung
 1
 Die Mandatsträgerin bzw. der Mandatsträger hat in den von der Kindes- und
 Erwachsenenschutzbehörde angesetzten Zeitabständen, mindestens aber alle
-2 Jahre, Rechnung abzulegen und Bericht über die Lage der betroffenen Person und die Ausübung des Mandats zu erstatten.
+2 Jahre, Rechnung abzulegen und Bericht über die Lage der betroffenen Per son und die Ausübung des Mandats zu erstatten.
 2
 Die Rechnung enthält eine Übersicht über den aktuellen Bestand des Vermögens, die Veränderung des Vermögens in Bestand und Anlage sowie die Einnahmen und Ausgaben während der Rechnungsperiode. Alle Angaben sind zu
 belegen.
@@ -701,7 +695,6 @@ Schlussbericht erfolgt innert weiterer 3 Monate.
 6
 Werden die Rechnung und der Bericht nicht fristgerecht vorgelegt, kann die
 Kindes- und Erwachsenenschutzbehörde diese auf Kosten der Mandatsträgerin bzw. des Mandatsträgers durch eine Drittperson erstellen lassen. Das Glei che gilt bei mangelhafter Rechnungsablage und Berichterstattung.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0153
@@ -753,8 +746,6 @@ GS 36.0153
 
 211
 
-2
-
 Der Spruchkörper der Erwachsenenschutzbehörde hört in der Regel als
 Kollegium die betroffene Person persönlich an.
 3
@@ -763,6 +754,8 @@ Nötigenfalls ist der Bericht oder das Gutachten von Sachverständigen einzuhole
 Ist eine psychiatrische Begutachtung unerlässlich und kann diese nicht ambulant durchgeführt werden, weist die Erwachsenenschutzbehörde die betroffene
 Person zur Begutachtung in eine geeignete Einrichtung ein. Die Bestimmungen
 über das Verfahren bei fürsorgerischer Unterbringung sind sinngemäss anwendbar.
+2
+
 § 80 *
 
 Fürsorgerische Unterbringung bei Gefahr im Verzuge, Verfahren
@@ -805,7 +798,7 @@ GS 36.0153
 § 82 *
 Entlassung
 1
-Jedes Mitglied der Spruchkörper der Erwachsenenschutzbehörden ist bei fürsorgerischer Unterbringung bei Gefahr im Verzuge zuständig für die Entlassung, ansonsten ist der Spruchkörper der Erwachsenenschutzbehörde als
+Jedes Mitglied der Spruchkörper der Erwachsenenschutzbehörden ist bei fürsorgerischer Unterbringung bei Gefahr im Verzuge zuständig für die Entlas sung, ansonsten ist der Spruchkörper der Erwachsenenschutzbehörde als
 Kollegium zuständig. Vorbehalten bleibt § 63 Absatz 4 dieses Gesetzes.
 2
 Die ärztliche Leitung der Einrichtung überprüft laufend, ob die Voraussetzungen für die fürsorgerische Unterbringung noch erfüllt sind. Ist dies nicht der
@@ -893,13 +886,13 @@ GS 36.0153
 
 211
 
-3
-
 Ist keine Vereinbarung zustande gekommen und besteht eine Rückfallgefahr
 und die Annahme, dass die betroffene Person bei einem Rückfall sich selbst an
 Leib und Leben gefährdet oder das Leben oder die körperliche Integrität Dritter
 gefährdet, ordnet die Erwachsenenschutzbehörde auf Antrag der behandelnden Ärztin oder des behandelnden Arztes die notwendigen Massnahmen für
 die Nachbetreuung an.
+3
+
 § 87 *
 Ambulante Massnahmen
 1
@@ -947,10 +940,10 @@ GS 36.0153
 
 211
 
-2
-
 Liegen die Voraussetzungen für vereinbarte oder angeordnete Massnahmen
 nicht mehr vor, ist dies der Erwachsenenschutzbehörde unverzüglich zu melden.
+2
+
 § 90 *
 Nichtbefolgen von Massnahmen
 1
@@ -997,10 +990,10 @@ GS 36.0153
 211
 
 20
-3
 
 Die Rückgriffsforderung verjährt 1 Jahr nach dem Tag, an dem die Anerkennung oder die rechtskräftige Feststellung der Schadenersatzpflicht des
 Kantons erfolgt ist.
+3
 
 4.2.9 Vorsorgeauftrag *
 § 93a * Hinterlegung von Vorsorgeaufträgen
@@ -1077,7 +1070,6 @@ j.
 k.
 l.
 m.
-
 n.
 o.
 p.
@@ -1160,8 +1152,6 @@ GS 36.0153
 
 211
 
-2
-
 Bei geringfügigem Nachlass wird ein Inventarbericht erstellt.
 Ein Nebeninventar wird aufgenommen auf Antrag
 a.
@@ -1183,6 +1173,7 @@ Auskunft geben können oder die deren Vermögensstücke besitzen (z.B. Erbin
 oder Erbe; Hausgenossinnen oder Hausgenossen der verstorbenen Person;
 Personen, die Vermögensstücke der verstorbenen Person verwalten oder verwahren), sind auf Anfrage der Zivilrechtsverwaltung zur wahrheitsgemässen
 Auskunft und zur Ablieferung der Nachlassaktiven verpflichtet. *
+2
 3
 
 § 111 * Eröffnung von Ehe-, Erb- und Vermögensverträgen
@@ -1216,13 +1207,12 @@ GS 36.0153
 
 211
 
-2
-
 Fahrnisgegenstände, die leicht entwendet werden könnten, bares Geld und
 Wertpapiere sind nach ihrer Aufzeichnung im Inventar an sicherem Orte aufzubewahren. Grössere Barbeträge sind zu Gunsten der Erbmasse verzinslich anzulegen.
 3
 Fahrnisgegenstände, deren Aufbewahrung Kosten oder Schaden verursachen würde, oder die raschem Verderben oder der Entwertung ausgesetzt sein
-würden, sind öffentlich zu versteigern, sofern die Erbinnen oder Erben nicht anders verfügen.
+würden, sind öffentlich zu versteigern, sofern die Erbinnen oder Erben nicht
+anders verfügen.
 4
 Grundstücke können mit Einwilligung sämtlicher Erbinnen oder Erben sofort
 veräussert werden.
@@ -1233,6 +1223,8 @@ Gewerbebetriebes der Erbschaft zum Nachteil gereichen könnte.
 6
 Unbekannte Erbinnen und Erben sind im Amtsblatt und nötigenfalls in weiteren Publikationsorganen aufzufordern, sich zu melden (Artikel 555 ZGB). Die
 Zivilrechtsverwaltung geht Hinweisen von Drittpersonen nach und nimmt weitere Abklärungen vor. *
+2
+
 § 114
 Rechnungsruf
 1
@@ -1443,7 +1435,7 @@ Obstbäume (Äpfel, Birnen, Kirschen usw.) dürfen in offenem Land und gegenübe
 nicht näher als 2 m von der Nachbargrenze entfernt gepflanzt werden.
 4
 Überragende Äste und eindringende Wurzeln fruchttragender Bäume hat die
-Nachbarschaft, soweit sie dadurch in der Benützung ihres Landes nicht gehindert wird, zu dulden. Sie hat aber ein Recht auf die an den überragenden Ästen
+Nachbarschaft, soweit sie dadurch in der Benützung ihres Landes nicht gehin dert wird, zu dulden. Sie hat aber ein Recht auf die an den überragenden Ästen
 wachsenden Früchte (Anries).
 § 132
 Wald
@@ -1462,9 +1454,9 @@ GS 36.0153
 
 211
 
+Soweit Wald an Kulturland grenzt, ist für neue Waldanlagen auf bisher landwirtschaftlich genutztem Boden ein Abstand von 6 m von den Nachbargrundstücken, gegenüber Reben ein solcher von 10 m einzuhalten.
 2
 
-Soweit Wald an Kulturland grenzt, ist für neue Waldanlagen auf bisher landwirtschaftlich genutztem Boden ein Abstand von 6 m von den Nachbargrundstücken, gegenüber Reben ein solcher von 10 m einzuhalten.
 § 133
 Abweichende Vereinbarungen, Klage auf Beseitigung
 1
@@ -1555,7 +1547,7 @@ GS 36.0153
 Enteignung von Quellen
 1
 Für den Anspruch auf Abtretung von Quellen und dergleichen zu Wasserversorgungen oder anderen Unternehmungen des allgemeinen Wohls besteht zugunsten von Gemeinden und Kanton das Recht auf Enteignung. Das Verfahren
-richtet sich nach dem Gesetz vom 19. Juni 19501) über die Enteignung.
+richtet sich nach dem Gesetz vom 19. Juni 1950 1) über die Enteignung.
 § 142
 Duldung notwendiger Arbeiten bei Bodenverbesserungen
 1
@@ -1572,9 +1564,9 @@ Flächen ausgerichtet.
 
 Zerstückelungsverbot für Grundstücke ausserhalb der Bauzone sowie für Wald- und Rebgrundstücke
 1
-Die Aufteilung von Grundstücken ausserhalb der Bauzonen und von Waldgrundstücken in kleinere Einheiten als 25 Aren und 15 Aren für Rebgrundstücke ist untersagt (Zerstückelungsverbot).
+Die Aufteilung von Grundstücken ausserhalb der Bauzonen und von Wald grundstücken in kleinere Einheiten als 25 Aren und 15 Aren für Rebgrundstücke ist untersagt (Zerstückelungsverbot).
 2
-Die Volkswirtschafts- und Sanitätsdirektion kann Ausnahmen vom Zerstückelungsverbot bewilligen:
+Die Volkswirtschafts- und Gesundheitsdirektion kann Ausnahmen vom Zerstückelungsverbot bewilligen: *
 a.
 für Haus- und Hofplätze, Gärten, Baumgärten, Pflanzplätze und Rebgrundstücke;
 b.
@@ -1589,7 +1581,6 @@ f.
 wenn weitere wichtige Gründe vorliegen.
 3
 Verträge und einseitige Verfügungen, die dem Zerstückelungsverbot widersprechen, sind ungültig und dürfen nicht in das Grundbuch eingetragen werden.
-
 1) GS 20.169, SGS 410
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1605,7 +1596,8 @@ Verbot von neuen Parzellen ohne Anstoss an öffentlichen
 Fahrweg
 1
 Es dürfen keine neuen Parzellen entstehen, die nicht an einen öffentlichen
-Fahrweg anstossen. Bei wichtigen Gründen kann die Volkswirtschafts- und Sanitätsdirektion Ausnahmen bewilligen.
+Fahrweg anstossen. Aus wichtigen Gründen kann die Volkswirtschafts- und
+Gesundheitsdirektion Ausnahmen bewilligen. *
 2
 Der direkte Anstoss kann über ein Anmerkungsgrundstück erfolgen.
 
@@ -1662,20 +1654,18 @@ GS 36.0153
 
 g.
 
-den Wasser- und Abwasserzins, welchen eine Gemeinde von der Grundeigentümerschaft für das vergangene und für das laufende Jahr zu fordern hat;
+den Wasser- und Abwasserzins, welchen eine Gemeinde von der Grundeigentümerschaft für das vergangene und für das laufende Jahr zu for dern hat;
 die an Kanton oder Gemeinden zu bezahlenden Beiträge an Wasserleitungen und Kanalisationen;
 die an den Kanton und die Gemeinden zu bezahlenden Beiträge und Anschlussgebühren an öffentliche Erschliessungswerke gemäss § 94 des
 Gesetzes vom 19. Juni 19501) über die Enteignung;
 die Umlegungskosten und Ausgleichszahlungen gemäss § 71 und für die
 Kosten der Ersatzvornahme gemäss § 138 des Raumplanungs- und Baugesetzes vom 8. Januar 19982) (RBG);
 die Restkosten bei Bodenverbesserungen zugunsten der durchführenden
-Körperschaft sowie für die Unterhaltsbeiträge zu Gunsten der Unterhaltsgenossenschaft.
+Körperschaft sowie für die Unterhaltsbeiträge zu Gunsten der Unterhalts genossenschaft.
 
 h.
 i. *
-
 j.
-
 k.
 
 § 149
@@ -1722,7 +1712,7 @@ Pfandleihgewerbe
 1
 Die Bewilligung für den Betrieb des Pfandleihgewerbes wird von der Sicherheitsdirektion für jeweils 3 Jahre erteilt. *
 2
-Die Bewerberin oder der Bewerber muss Gewähr für eine klaglose Geschäftsführung bieten.
+Die Bewerberin oder der Bewerber muss Gewähr für eine klaglose Geschäfts führung bieten.
 3
 Die Inhaberin oder der Inhaber des Pfandleihgewerbes hat für die Einhaltung
 der ihr oder ihm obliegenden Verpflichtungen bei der Staatskasse eine Kaution
@@ -1772,7 +1762,8 @@ aufgenommen (Artikel 944 ZGB).
 Eigentumsübertragungen, Handänderungsanzeigen
 1
 Die Angaben über Eigentumsübertragungen an Grundstücken werden mit
-Ausnahme des Erwerbs durch Erbgang im kantonalen Amtsblatt oder auf andere angemessene Weise veröffentlicht. Das Nähere regelt der Regierungsrat.
+Ausnahme des Erwerbs durch Erbgang im kantonalen Amtsblatt oder auf
+andere angemessene Weise veröffentlicht. Das Nähere regelt der Regierungsrat.
 2
 Von den Eigentumsübertragungen an Grundstücken erstattet die Bezirksschreiberei Handänderungsanzeige an:
 a.
@@ -1811,7 +1802,6 @@ Der Regierungsrat erlässt einen Gebührentarif sowie einen Notariatstarif und
 regelt die Entschädigung im Sinne von Artikel 416 ZGB. *
 4
 ... *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0153
@@ -1868,11 +1858,11 @@ GS 36.0153
 
 211
 
-3
-
 Bis zum Ablauf dieser Frist können die noch nicht angemeldeten dinglichen
 Ansprüche immer noch angemeldet werden; geschieht dies nicht, so gelten sie
 nach Ablauf von 5 Jahren gemäss Artikel 44 Absatz 2 Schlusstitel ZGB gegenüber jedermann als aufgehoben.
+3
+
 § 163
 Berücksichtigung nicht angemeldeter Rechte
 1
@@ -1971,8 +1961,7 @@ GS 36.0153
 
 Kantonale Vermessungsaufsicht und Geografisches Informationssystem
 1
-Dem kantonalen Vermessungsamt obliegen folgende Aufsichts- und weitere
-Tätigkeiten:
+Dem Amt für Geoinformation obliegen folgende Aufsichts- und weitere Tätigkeiten: *
 a.
 die Aufsicht über die Ausführung und über die Nachführung der amtlichen
 Vermessung;
@@ -1997,9 +1986,7 @@ Der Regierungsrat regelt deren Rechte und Pflichten.
 § 173
 Genehmigung der amtlichen Vermessungen
 1
-Die amtlichen Vermessungen werden mit ihrer Genehmigung durch die zuständige Behörde rechtskräftig und erhalten die Eigenschaft von öffentlichen
-Urkunden. Die Genehmigung erfolgt, nachdem eine Prüfung der amtlichen Vermessung durch das kantonale Vermessungs- und Meliorationsamt und ein Auflage- oder Anzeigeverfahren zuhanden der betroffenen Grundeigentümerschaft
-vorausgegangen sind.
+Die amtlichen Vermessungen werden mit ihrer Genehmigung durch die zuständige Behörde rechtskräftig und erlangen die Beweiskraft öffentlicher Urkunden. Die Genehmigung erfolgt, nachdem eine Prüfung der amtlichen Vermessung durch das Amt für Geoinformation und ein Auflage- oder Anzeigeverfahren zuhanden der betroffenen Grundeigentümerschaft erfolgt sind. *
 § 174
 Nachführungstarif
 1
@@ -2014,6 +2001,7 @@ Geodaten.
 Sie besitzen die Datenherrschaft über ihre Geodaten.
 3
 Sie sorgen für die Einhaltung des Datenschutzes in ihrem Bereich.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0153
@@ -2044,14 +2032,24 @@ Datenschutz bei Geodatensammlungen
 Werden Personendaten bearbeitet, gelten die Vorschriften des Bundes und
 des Kantons über den Datenschutz. Die Inhaberin oder der Inhaber einer Datensammlung hat dafür Gewähr zu bieten, dass sie oder er die datenschutzrechtlichen Bestimmungen einhält.
 2
-Personendaten sind nur zu erfassen, soweit sie für die gesetzliche Aufgabenerfüllung erforderlich sind. Wenn es der Zweck der Datenbearbeitung zulässt,
+Personendaten sind nur zu erfassen, soweit sie für die gesetzliche Aufgaben erfüllung erforderlich sind. Wenn es der Zweck der Datenbearbeitung zulässt,
 sind sie so zu anonymisieren, dass die betroffenen Personen nicht bestimmbar
 sind.
 3
-Wenn das öffentliche Interesse es gebietet oder die gesetzliche Aufgabenerfüllung es verlangt, können Personendaten mit raumbezogenen Daten verknüpft werden.
+Wenn das öffentliche Interesse es gebietet oder die gesetzliche Aufgabener füllung es verlangt, können Personendaten mit raumbezogenen Daten verknüpft werden.
 4
 Ein ungeschützter Zugriff auf Personendaten oder auf Verknüpfungen von
 Geodaten mit Personendaten ist nicht zulässig. Vorbehalten bleiben anderweitige gesetzliche Regelungen.
+§ 177a * Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
+(ÖREB-Kataster)
+1
+Der Regierungsrat regelt die Organisation des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss Art. 16 des Bundesgesetzes vom
+5. Oktober 20071) über die Geoinformation (GeoIG).
+2
+Er erlässt Ausführungsbestimmungen insbesondere zu den Einzelheiten des
+Verfahrens für die Aufnahme von Daten in den Kataster, zur Beglaubigung von
+Auszügen und zum einfachen und unentgeltlichen Zugang zum Kataster.
+1) SR 510.62
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2060,6 +2058,12 @@ GS 36.0153
 41
 
 211
+
+Er legt fest, welche Geobasisdaten des kantonalen Rechts im Sinne von
+Art. 16 Abs. 3 GeoIG1) Gegenstand des Katasters sind.
+4
+Das Amt für Geoinformation ist die für den Kataster verantwortliche Stelle.
+3
 
 9 Übergangs- und Schlussbestimmungen
 
@@ -2077,7 +2081,7 @@ Busse bestraft.
 Bisherige Fähigkeitsausweise der Notarinnen und Notare
 1
 Die gemäss den §§ 18 Absatz 2, 19 und 133 des Gesetzes vom 30. Mai
-19111) betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG
+19112) betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG
 ZGB) erworbenen Fähigkeitsausweise berechtigen weiterhin zur Übernahme
 oder Ausübung eines Amtes als Notarin oder Notar.
 § 179a * Übergangsbestimmung betreffend das Amtsnotariat
@@ -2092,19 +2096,13 @@ Die Notariatskommission trifft die erforderlichen Massnahmen für den ordnungsge
 
 Bisherige Viehversicherungskassen und Zuchtgenossenschaften
 1
-Die gemäss § 29 Buchstabe a des Gesetzes vom 30. Mai 19112) betreffend
+Die gemäss § 29 Buchstabe a des Gesetzes vom 30. Mai 19113) betreffend
 die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) entstandenen Viehversicherungskassen und Zuchtgenossenschaften bleiben weiterhin
 als dem kantonalen Recht unterstehende Genossenschaften bestehen.
-§ 181
 
-Übergangsbestimmung betreffend Anstalten und Körperschaften des kantonalen Rechts
-1
-Anstalten und Körperschaften des kantonalen Rechts haben sich innert eines
-Jahres nach Inkrafttreten dieses Gesetzes ins Handelsregister eintragen zu
-lassen.
-
-1) SGS 211, GS 16.104
+1) SR 510.62
 2) SGS 211, GS 16.104
+3) SGS 211, GS 16.104
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2114,7 +2112,15 @@ GS 36.0153
 
 211
 
+§ 181
+
+Übergangsbestimmung betreffend Anstalten und Körperschaften des kantonalen Rechts
+1
+Anstalten und Körperschaften des kantonalen Rechts haben sich innert eines
+Jahres nach Inkrafttreten dieses Gesetzes ins Handelsregister eintragen zu
+lassen.
 § 182
+
 Übergangsbestimmung betreffend Vormundschaftskommission
 1
 Die für die laufende Amtsperiode als Ersatzmitglieder gewählten Personen
@@ -2129,7 +2135,7 @@ für bestehende Waldbäume an öffentlichen Plätzen in Ortschaften und in Garte
 
 Übergangsbestimmung betreffend bisherige Kreisgeometerbüros
 1
-Die gemäss § 150 des Gesetzes vom 30. Mai 19112) betreffend die Einführung des Zivilgesetzbuches (EG ZGB) bestehenden Kreisgeometerbüros sind
+Die gemäss § 150 des Gesetzes vom 30. Mai 1911 2) betreffend die Einführung des Zivilgesetzbuches (EG ZGB) bestehenden Kreisgeometerbüros sind
 für die Nachführung der ihnen verbleibenden amtlichen Vermessungen weiterhin bis spätestens 31. Dezember 2014 zuständig.
 § 184a * Einführung der Neuorganisation der Behörden im Kindes- und
 Erwachsenenschutzbereich gemäss Änderung vom ...
@@ -2141,9 +2147,6 @@ der Regierungsrat die Kreiseinteilung (§ 61 Absatz 2 zweiter Satz dieses Gesetz
 Die Vormundschaftsbehörden haben ihre Akten über die hängigen Verfahren
 sowie die von ihnen geführten Kindes- und Erwachsenenschutzmassnahmen
 bis spätestens 31. Dezember 2012 den neu zuständigen Kindes- und Erwachsenenschutzbehörden zu übergeben.
-3
-Der Regierungsrat beschliesst den Zeitpunkt der Wirksamkeit der Bereitstellung der Berufsbeistandschaft (§ 60 Absatz 3 dieses Gesetzes).
-
 1) SGS 211, GS 16.104
 2) SGS 211, GS 16.104
 3) GS 24.293, SGS 180
@@ -2155,8 +2158,9 @@ GS 36.0153
 211
 
 43
-4
 
+Der Regierungsrat beschliesst den Zeitpunkt der Wirksamkeit der Bereitstellung der Berufsbeistandschaft (§ 60 Absatz 3 dieses Gesetzes).
+4
 Die Kindes- und Erwachsenenschutzbehörden haben im Laufe des Jahres
 2012 oder, sofern die Bereitstellung der Berufsbeistandschaft nicht auf den 1.
 Januar 2013 wirksam wird, im Laufe des Jahres 2013 die Übernahme der von
@@ -2172,6 +2176,7 @@ geführten Mandate den neuen Mandatsträgerinnen und Mandatsträgern zu
 6
 Die Amtsperiode der besonderen Vormundschaftsbehörden, die am 30. Juni
 2012 enden würde, dauert bis zum 31. Dezember 2012.
+3
 
 9.2 Änderung bisherigen Rechts
 § 185
@@ -2190,8 +2195,7 @@ Das Dekret vom 12. März 19985) über das Zivilstandswesen wird wie folgt geänd
 Änderung der Zivilprozessordnung
 1
 Das Gesetz betreffend die Zivilprozessordnung (ZPO) vom 21. September
-19617) wird wie folgt geändert: ...8)
-
+19617) wird wie folgt geändert: ... 8)
 1)
 2)
 3)
@@ -2221,24 +2225,24 @@ GS 36.0153
 § 189
 Änderung des Notariatsgesetzes
 1
-Das Notariatsgesetz vom 28. September 19971) wird wie folgt geändert: ...2)
+Das Notariatsgesetz vom 28. September 19971) wird wie folgt geändert: ... 2)
 § 190
 
 Änderung des Einführungsgesetzes zum Bundesgesetz über
 Schuldbetreibung und Konkurs (EG SchKG)
 1
 Das Einführungsgesetz vom 19. September 1996 3) zum Bundesgesetz über
-Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt geändert: ...4)
+Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt geändert: ... 4)
 § 191
 Änderung der Strafprozessordnung (StPO)
 1
 Das Gesetz vom 3. Juni 19995) betreffend die Strafprozessordnung (StPO)
-wird wie folgt geändert: ...6)
+wird wie folgt geändert: ... 6)
 § 192
 Änderung des Steuergesetzes
 1
 Das Gesetz vom 7. Februar 1974 7) über die Staats- und Gemeindesteuern
-(Steuergesetz) wird wie folgt geändert: ...8)
+(Steuergesetz) wird wie folgt geändert: ... 8)
 § 193
 Änderung des Steuerdekrets
 1
@@ -3612,6 +3616,66 @@ Inhalt geändert
 
 GS 2016.040
 
+15.06.2017
+
+01.10.2017
+
+§ 144 Abs. 2
+
+geändert
+
+GS 2017.040
+
+15.06.2017
+
+01.10.2017
+
+§ 145 Abs. 1
+
+geändert
+
+GS 2017.040
+
+15.06.2017
+
+01.10.2017
+
+§ 171 Abs. 1
+
+geändert
+
+GS 2017.040
+
+15.06.2017
+
+01.10.2017
+
+§ 173 Abs. 1
+
+geändert
+
+GS 2017.040
+
+15.06.2017
+
+01.10.2017
+
+§ 177a
+
+eingefügt
+
+GS 2017.040
+
+15.06.2017
+
+01.10.2017
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.040
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0153
@@ -4675,6 +4739,26 @@ geändert
 
 GS 37.893
 
+§ 144 Abs. 2
+
+15.06.2017
+
+01.10.2017
+
+geändert
+
+GS 2017.040
+
+§ 145 Abs. 1
+
+15.06.2017
+
+01.10.2017
+
+geändert
+
+GS 2017.040
+
 § 148 Abs. 1, lit. e.
 
 14.10.2010
@@ -4835,6 +4919,53 @@ geändert
 
 GS 37.893
 
+§ 171 Abs. 1
+
+15.06.2017
+
+01.10.2017
+
+geändert
+
+GS 2017.040
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0153
+
+211
+
+53
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 173 Abs. 1
+
+15.06.2017
+
+01.10.2017
+
+geändert
+
+GS 2017.040
+
+§ 177a
+
+15.06.2017
+
+01.10.2017
+
+eingefügt
+
+GS 2017.040
+
 § 178
 
 08.03.2012
@@ -4865,23 +4996,6 @@ eingefügt
 
 GS 37.893
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0153
-
-211
-
-53
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 Anhang 1
 
 16.05.2013
@@ -4898,10 +5012,11 @@ Anhang 1
 
 01.01.2015
 
-Name und Inhalt geändert
+Name und Inhalt geän-
 
 GS 2014.045
 
+dert
 Anhang 1
 
 16.06.2016
@@ -4911,6 +5026,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2016.040
+
+Anhang 1
+
+15.06.2017
+
+01.10.2017
+
+Inhalt geändert
+
+GS 2017.040
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -4947,11 +5072,27 @@ In Kraft seit
 
 Bemerkungen
 
+15.06.2017
+
+2017.040
+
+01.10.2017
+
+LRV 2017-005 (ÖREB-Kataster)
+
+12.01.2017
+
+$$$
+
+$$$
+
+LRV 2015-434 (BEPG)
+
 16.06.2014
 
 2016.040
 
-01.01.2071
+01.01.2017
 
 LRV 2016/029
 
