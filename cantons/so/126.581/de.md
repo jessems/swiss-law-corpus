@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.581"
 title: "Gesetz über die Pensionskasse Kanton Solothurn"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/81304/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/81305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16471"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 126.581
 Gesetz über die Pensionskasse Kanton
 Solothurn (PKG)
-Vom 28. September 2014 (Stand 1. Januar 2015)
+Vom 28. September 2014 (Stand 1. Oktober 2017)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 50 Absatz 2 und Artikel 11 Absatz 1 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
@@ -95,17 +95,15 @@ Versichert wird, wer bei einem Arbeitgeber in einem Dienstverhältnis
 steht und nach dem BVG6) der obligatorischen Versicherung untersteht,
 wobei für Frauen das gleiche ordentliche Rentenalter gilt wie für Männer.
 Bei angeschlossenen Unternehmungen können im Anschlussvertrag eindeutig definierte Personengruppen von der Versicherung bei der Pensionskasse ausgeschlossen werden.
+2
+Arbeitnehmende, die alle übrigen Anforderungen an die Versicherungspflicht nach BVG erfüllen, werden auch dann versichert, wenn sie bei einem Arbeitgeber nebenberuflich tätig sind und im Hauptberuf bereits obligatorisch versichert oder selbständig sind. Sie können den Verzicht auf
+die Versicherung erklären.*
 § 6
 Versicherungspflicht
 1
 Beginn und Ende der obligatorischen Versicherung (Versicherungspflicht)
 bestimmen sich nach Bundesrecht, wobei für Frauen das gleiche ordentliche Rentenalter gilt wie für Männer7).
 
-2. Finanzierung
-§ 7
-Grundsätze der Finanzierung
-1
-Die Finanzierung der Pensionskasse erfolgt durch die Beiträge der versicherten Personen und der Arbeitgeber sowie durch die Vermögenserträge.
 1)
 2)
 3)
@@ -124,9 +122,15 @@ SR 831.40.
 SR 831.40; und Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2, SR 831.441.1).
 SR 831.40.
 
-126.581
-2
+2. Finanzierung
 
+126.581
+
+§ 7
+Grundsätze der Finanzierung
+1
+Die Finanzierung der Pensionskasse erfolgt durch die Beiträge der versicherten Personen und der Arbeitgeber sowie durch die Vermögenserträge.
+2
 Die Beiträge sollen zusammen mit den Vermögenserträgen sicherstellen,
 dass die Vorsorgeverpflichtungen voll gedeckt sind.
 § 8
@@ -170,6 +174,13 @@ entsprechend.
 4
 Die Kosten sind bei Anspruchsbeginn der Pensionskasse zu überweisen.
 
+1)
+
+SR 831.40.
+
+3
+
+126.581
 3. Leistungen
 § 10
 Versicherungsleistungen
@@ -182,13 +193,6 @@ b)
 Hinterlassenenleistungen;
 c)
 Invalidenleistungen.
-1)
-
-SR 831.40.
-
-3
-
-126.581
 § 11
 Austrittsleistungen
 1
@@ -231,6 +235,14 @@ erweisen, kann von den Rentnern im Rahmen der bundesrechtlichen Möglichkeiten e
 Erweisen sich die Massnahmen nach den Absätzen 2 bis 4 als ungenügend, kann die Pensionskasse im Rahmen der Schattenrechnung nach BVG
 den Mindestzinssatz nach BVG während der Dauer der Unterdeckung im
 Rahmen der bundesrechtlichen Möglichkeiten unterschreiten 1).
+
+1)
+
+4
+
+SR 831.40.
+
+126.581
 § 13
 Stichtag, Dauer der Sanierung
 1
@@ -241,14 +253,6 @@ Die Sanierungsmassnahmen werden jeweils für das folgende Kalenderjahr vom 1. Ja
 3
 Sobald am 30. September ein mutmasslicher Deckungsgrad von 100 Prozent erreicht wird, sind die Sanierungsmassnahmen ab dem 1. Januar des
 Folgejahres abzusetzen.
-
-1)
-
-4
-
-SR 831.40.
-
-126.581
 § 14
 Freie Mittel
 1
@@ -294,60 +298,42 @@ Den Vorsitz führen abwechselnd je für eine Amtsperiode ein Vertreter
 oder eine Vertreterin des Staates und der Arbeitnehmenden. Wenn ein
 Vertreter oder eine Vertreterin des Staates den Vorsitz führt, ist der Vizepräsident oder die Vizepräsidentin aus dem Kreis der Arbeitnehmendenvertreter zu wählen. Wenn ein Vertreter oder eine Vertreterin der Arbeitnehmenden den Vorsitz führt, ist ein Vertreter oder eine Vertreterin des
 Staates Vizepräsident oder Vizepräsidentin.
-§ 17
-Aufgaben der Verwaltungskommission
-1
-Die Verwaltungskommission ist das oberste Organ der Pensionskasse. Ihre
-Aufgaben bestimmen sich nach Bundesrecht1).
-§ 18
-Aufsicht
-1
-Die zuständige Aufsichtsbehörde übt die Aufsicht im Sinne des BVG aus 2).
-
-1)
-2)
-
-SR 831.40.
-SR 831.40.
 
 5
 
 126.581
+§ 17
+Aufgaben der Verwaltungskommission
+1
+Die Verwaltungskommission ist das oberste Organ der Pensionskasse. Ihre
+Aufgaben bestimmen sich nach Bundesrecht 1).
+§ 18
+Aufsicht
+1
+Die zuständige Aufsichtsbehörde übt die Aufsicht im Sinne des BVG aus 2).
 § 19
 Kontrollstelle und Experte oder Expertin für berufliche Vorsorge
 1
-Die Kontrollstelle und der Experte oder die Expertin für berufliche Vorsorge erfüllen die Aufgaben nach Bundesrecht 1) sowie nach fachlich anerkannten Grundsätzen und Richtlinien.
+Die Kontrollstelle und der Experte oder die Expertin für berufliche Vorsorge erfüllen die Aufgaben nach Bundesrecht 3) sowie nach fachlich anerkannten Grundsätzen und Richtlinien.
+§ 19bis* Dienstverhältnis Arbeitnehmende Pensionskasse
+1
+Arbeitnehmende der Pensionskasse sind öffentlich-rechtlich angestellt.
+2
+Die Entlöhnung der Arbeitnehmenden richtet sich nach den für Kantonsangestellte geltenden Grundsätzen. Namentlich sind die für das Kantonspersonal geltenden Lohnklassen, einschliesslich deren Höchstgrenzen, für
+die PKSO verbindlich.
 
 6. Verfahren und Rechtspflege
 § 20
 Verfahren
 1
-Das Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. November 19702) ist sinngemäss anwendbar.
+Das Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. November 19704) ist sinngemäss anwendbar.
 § 21
 Versicherungsgerichtliche Klage
 1
 Das Versicherungsgericht beurteilt Streitigkeiten zwischen der Kasse,
-Arbeitgebern und Anspruchsberechtigten aus beruflicher Vorsorge im Klageverfahren3). Vorbehalten bleibt die Zuständigkeit der Aufsichtsbehörde.
+Arbeitgebern und Anspruchsberechtigten aus beruflicher Vorsorge im Klageverfahren5). Vorbehalten bleibt die Zuständigkeit der Aufsichtsbehörde.
 2
 Bevor die versicherte Person eine Klage einreicht, soll sie der Pensionskasse das Klagebegehren und die Gründe schriftlich mitteilen. Die Pensionskasse nimmt innert 60 Tagen zum Klagebegehren Stellung.
-
-7. Übergangs- und Schlussbestimmungen
-§ 22
-Übernahme des versicherungstechnischen Fehlbetrags
-1
-Die Pensionskasse wird per Stichtag 1. Januar 2012 ausfinanziert. Der
-Kanton Solothurn und die angeschlossenen Unternehmungen übernehmen
-den Fehlbetrag gemäss Geschäftsbericht der Kantonalen Pensionskasse per
-31. Dezember 2011 von 1'092'853'979 Franken. Für den Zeitraum vom
-1. Januar 2012 bis 31. Dezember 2014 ist auf dem Fehlbetrag der Mindestzins nach Artikel 15 Absatz 2 BVG4) geschuldet. Übersteigt der Fehlbetrag,
-den die Pensionskasse in der per 31. Dezember 2014 erstellten Bilanz ohne
-Berücksichtigung der rückwirkenden Ausfinanzierung ausweist, den Fehlbetrag per 31. Dezember 2011 inklusive Mindestzins, so leistet der Kanton
-Solothurn die Differenz zum Fehlbetrag per 31. Dezember 2011 inklusive
-Mindestzins mit einer Einmalzahlung an die Pensionskasse. Für die Bilanz
-per 31. Dezember 2014 gelten die Grundsätze gemäss den nachfolgenden
-Absätzen 2 bis 4.
-2
-Für die Bewertung der Aktiven der Bilanz gelten die Rechnungslegungsgrundsätze nach Swiss GAAP FER 265).
 
 1)
 2)
@@ -358,17 +344,32 @@ Für die Bewertung der Aktiven der Bilanz gelten die Rechnungslegungsgrundsätze
 6
 
 SR 831.40.
+SR 831.40.
+SR 831.40.
 BGS 124.11.
 SR 831.40.
-SR 831.40.
-Die Fachempfehlung zur Rechnungslegung (FER) sind die Schweizer Standards
-für die Rechnungslegung in Unternehmen. Ein Abschluss nach Swiss GAAP FER 26
-umfasst die Bilanz, die Betriebsrechnung und den Anhang. In der Bilanz erfolgt
-die Bewertung zu den tatsächlichen Werten.
 
 126.581
-3
 
+7. Übergangs- und Schlussbestimmungen
+
+§ 22
+Übernahme des versicherungstechnischen Fehlbetrags
+1
+Die Pensionskasse wird per Stichtag 1. Januar 2012 ausfinanziert. Der
+Kanton Solothurn und die angeschlossenen Unternehmungen übernehmen
+den Fehlbetrag gemäss Geschäftsbericht der Kantonalen Pensionskasse per
+31. Dezember 2011 von 1'092'853'979 Franken. Für den Zeitraum vom
+1. Januar 2012 bis 31. Dezember 2014 ist auf dem Fehlbetrag der Mindestzins nach Artikel 15 Absatz 2 BVG1) geschuldet. Übersteigt der Fehlbetrag,
+den die Pensionskasse in der per 31. Dezember 2014 erstellten Bilanz ohne
+Berücksichtigung der rückwirkenden Ausfinanzierung ausweist, den Fehlbetrag per 31. Dezember 2011 inklusive Mindestzins, so leistet der Kanton
+Solothurn die Differenz zum Fehlbetrag per 31. Dezember 2011 inklusive
+Mindestzins mit einer Einmalzahlung an die Pensionskasse. Für die Bilanz
+per 31. Dezember 2014 gelten die Grundsätze gemäss den nachfolgenden
+Absätzen 2 bis 4.
+2
+Für die Bewertung der Aktiven der Bilanz gelten die Rechnungslegungsgrundsätze nach Swiss GAAP FER 262).
+3
 Für die Rückstellung des Vorsorgekapitals der aktiven versicherten Personen ist die Summe der Freizügigkeitsleistungen massgebend. Für die Rückstellungen auf dem Vorsorgekapital der Rentner und Rentnerinnen werden die Barwerte anhand der technischen Grundlagen VZ 2010, Periodentafel, zum technischen Zinssatz von 2.5 Prozent berechnet. Die Barwerte
 werden zur Berücksichtigung der Zunahme der Lebenserwartung mit 0.5
 Prozent pro Jahr ab dem 1. Januar 2012 verstärkt. Die Teuerungszulagen
@@ -393,7 +394,23 @@ Einkauf gemäss § 8 Absatz 2 Buchstabe b des Teilliquidationsreglementes
 der Kantonalen Pensionskasse Solothurn vom 19. März 2007 3) bei einer
 Auflösung des Anschlussvertrages per 31. Dezember 2014 entspricht. Dabei
 wird auf die Bilanz gemäss § 22 Absatz 2 bis 4 abgestellt.
+1)
+2)
+
+3)
+
+SR 831.40.
+Die Fachempfehlung zur Rechnungslegung (FER) sind die Schweizer Standards
+für die Rechnungslegung in Unternehmen. Ein Abschluss nach Swiss GAAP FER 26
+umfasst die Bilanz, die Betriebsrechnung und den Anhang. In der Bilanz erfolgt
+die Bewertung zu den tatsächlichen Werten.
+BGS 126.582.3.
+
+7
+
+126.581
 3
+
 Nach Abzug des Anteils des Fehlbetrages der angeschlossenen Unternehmungen ergibt sich der restliche Fehlbetrag. Dieser ist vom Kanton Solothurn zu tragen.
 § 24
 Zahlung des versicherungstechnischen Fehlbetrages
@@ -401,7 +418,7 @@ Zahlung des versicherungstechnischen Fehlbetrages
 Der Kanton Solothurn und die angeschlossenen Unternehmungen bezahlen der Pensionskasse den Betrag nach § 23 in der Zeitspanne von 2015 bis
 und mit 2054 in der Form von jährlichen, nachschüssigen Annuitäten. Der
 Fehlbetrag wird mit 3 Prozent verzinst. Der Kanton Solothurn übernimmt
-die Sicherstellung gemäss Artikel 58 BVV 2 4) für die Restschuld auf den Annuitäten der angeschlossenen Unternehmungen. Der Kanton und die angeschlossenen Unternehmungen können gemäss § 26 die Annuitäten
+die Sicherstellung gemäss Artikel 58 BVV 2 1) für die Restschuld auf den Annuitäten der angeschlossenen Unternehmungen. Der Kanton und die angeschlossenen Unternehmungen können gemäss § 26 die Annuitäten
 durch Einmalzahlungen herabsetzen.
 2
 Die Träger der Volksschulen leisten in der Zeitspanne von 2015 bis und
@@ -412,18 +429,7 @@ der Pensionskasse folgende Beiträge und Annuitäten:
 a)
 einen Beitrag von 4.5 Prozent auf den versicherten Löhnen seiner
 Versicherten gemäss § 8 Absatz 1 Buchstabe b;
-
-3)
-4)
-
-BGS 126.582.3.
-SR 831.441.1.
-
-7
-
-126.581
 b)
-
 eine variable jährlich nachschüssig zahlbare Annuität, die dem Teil
 der Annuität des Kantons gemäss Absatz 1 entspricht und die nicht
 durch die Beiträge nach Absatz 2 und Absatz 3 Buchstabe a finanziert ist.
@@ -444,6 +450,13 @@ Absatz 2 erwähnten Beitragssatz der Träger der Volksschulen von 4.5 Prozent re
 Kantons null Prozent beträgt. Falls trotz Sicherheitsmarge die reduzierten
 Beiträge nicht ausreichen, wird die Herabsetzung soweit erforderlich rückgängig gemacht und es werden die entsprechenden Beiträge in Rechnung
 gestellt.
+1)
+
+8
+
+SR 831.441.1.
+
+126.581
 § 26
 Einmalzahlungen
 1
@@ -461,12 +474,7 @@ b)
 Entwicklung Annuität Kanton;
 c)
 Entwicklung Beitrag Destinatäre und deren Verwendung.
-
-8
-
-126.581
 2
-
 Der Regierungsrat kann dem Kantonsrat zur Finanzierung der Annuität
 aus dem Anteil des Fehlbetrags, den er für die Gemeinden übernimmt,
 eine Neuregelung von Aufgabenzuweisungen und deren Finanzierung zulasten der Einwohnergemeinden beantragen. Der Fehlbetrag, den der
@@ -487,3 +495,51 @@ Publiziert im Amtsblatt vom 24. Oktober 2014.
 BGS 111.1.
 
 9
+
+126.581
+* Änderungstabelle - Nach Beschluss
+Beschluss
+09.05.2017
+09.05.2017
+
+10
+
+Inkrafttreten
+01.10.2017
+01.10.2017
+
+Element
+§ 5 Abs. 2
+§ 19bis
+
+Änderung
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2017, 20
+GS 2017, 19
+
+126.581
+* Änderungstabelle - Nach Artikel
+Element
+§ 5 Abs. 2
+§ 19bis
+
+Beschluss
+09.05.2017
+09.05.2017
+
+Inkrafttreten
+01.10.2017
+01.10.2017
+
+Änderung
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2017, 20
+GS 2017, 19
+
+11
