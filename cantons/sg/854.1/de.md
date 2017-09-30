@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "854.1"
 title: "Gesetz über die Fischerei sowie den Schutz der im Wasser lebenden Tiere und deren Lebensgrundlagen"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/854.1/versions/937/show_as_json"
+version: "2017-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/854.1/versions/2282/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15680"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Fischerei sowie den Schutz der im Wasser lebenden Tiere und deren Lebensgrundlagen (Fischereigesetz)
 
-vom 10.06.2008 (Stand 16.11.2010)
+vom 10.06.2008 (Stand 01.10.2017)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -90,11 +90,17 @@ als Gesetz:[^3]
 - 1. Berücksichtigung in Richt-, Regional- und Ortsplanung sowie in anderen Planungen;
 - 2. Bedingungen und Auflagen in Bewilligungen für Eingriffe in den Lebensraum;
 - 3. Beschränkung von Nutzungen des Lebensraums, wenn diese die Wassertiere erheblich stören oder Pflanzen erheblich schädigen;
-- 4. Schutzmassnahmen nach dem Baugesetz vom 6. Juni 1972[^6]. Soweit diese die Fischerei betreffen, bedürfen sie zur Gültigkeit der Zustimmung der für die Fischerei zuständigen Stelle des Kantons.
+- 4.\* Schutzmassnahmen nach der Planungs- und Baugesetzgebung. Soweit diese die Fischerei betreffen, bedürfen sie zur Gültigkeit der Zustimmung der für die Fischerei zuständigen Stelle des Kantons.
+
+###### Art. 7a\* Anordnung und Durchsetzung von Massnahmen bei bestehenden Anlagen[^6]
+
+<sup>1</sup> Vorgehen und Verfahren bei der Anordnung und Durchsetzung von Massnahmen bei bestehenden Anlagen richten sich sachgemäss nach den Bestimmungen des Vollzugsgesetzes zur eidgenössischen Gewässerschutzgesetzgebung vom 11. April 1996[^7] über die Sanierung der durch Wasserentnahmen beeinträchtigten Fliessgewässer[^8].
+
+<sup>2</sup> Die Verfahren über die Anordnung und Durchsetzung von Massnahmen zugunsten der Fischerei bei bestehenden Anlagen und über die Sanierungen von beeinträchtigten Fliessgewässern[^9] werden nach Möglichkeit koordiniert[^10].
 
 ###### Art. 8 Veranstaltungen
 
-<sup>1</sup> Für Veranstaltungen im oder am Wasser, die Lebensraum oder Lebensgemeinschaft beeinträchtigen können, werden die Bestimmungen der Einführungsgesetzgebung zum eidgenössischen Waldgesetz[^7] sachgemäss angewendet.
+<sup>1</sup> Für Veranstaltungen im oder am Wasser, die Lebensraum oder Lebensgemeinschaft beeinträchtigen können, werden die Bestimmungen der Einführungsgesetzgebung zum eidgenössischen Waldgesetz[^11] sachgemäss angewendet.
 
 ###### Art. 9 Störende Gegenstände
 
@@ -198,7 +204,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Pacht kann natürlichen oder juristischen Personen erteilt werden.
 
-<sup>2</sup> Für die Pacht eines grösseren, zusammenhängenden Pachtgebiets hat ein Fischereiverein[^8] Vorrang, wenn er sich durch seine Statuten zu Erhalt und Förderung des Lebensraums und der Lebensgemeinschaft verpflichtet.
+<sup>2</sup> Für die Pacht eines grösseren, zusammenhängenden Pachtgebiets hat ein Fischereiverein[^12] Vorrang, wenn er sich durch seine Statuten zu Erhalt und Förderung des Lebensraums und der Lebensgemeinschaft verpflichtet.
 
 <sup>3</sup> Bewerben sich mehrere Personen um eine Pacht, hat diejenige Vorrang, die im Kanton St.Gallen wohnt oder ihren Sitz hat, wenn sie Gewähr für korrekte Ausübung der Fischerei sowie Schutz und Pflege von Lebensraum und Lebensgemeinschaft bietet.
 
@@ -279,7 +285,7 @@ als Gesetz:[^3]
 - a) trägt einen Identitätsausweis und den Nachweis der Fischereiberechtigung auf sich;
 - b) führt eine persönliche Fangstatistik.
 
-<sup>2</sup> Die zuständige Stelle des Kantons erlässt nach Anhören der kantonalen Statistikstelle[^9] Weisungen.
+<sup>2</sup> Die zuständige Stelle des Kantons erlässt nach Anhören der kantonalen Statistikstelle[^13] Weisungen.
 
 # (5.) V. Regaleinnahmen
 
@@ -403,7 +409,7 @@ als Gesetz:[^3]
 
 ###### Art. 44 b) Mitteilung
 
-<sup>1</sup> Strafurteile, die sich auf die eidgenössische oder kantonale Fischereigesetzgebung oder das Bundesgesetz über den Schutz der Gewässer[^10] stützen, werden der zuständigen Stelle des Kantons mitgeteilt.
+<sup>1</sup> Strafurteile, die sich auf die eidgenössische oder kantonale Fischereigesetzgebung oder das Bundesgesetz über den Schutz der Gewässer[^14] stützen, werden der zuständigen Stelle des Kantons mitgeteilt.
 
 ###### Art. 45 Entschädigung für unberechtigten Fang
 
@@ -418,7 +424,7 @@ als Gesetz:[^3]
 
 ###### Art. 46 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über das Fischereiregal vom 13. Juni 1927[^11] wird aufgehoben.
+<sup>1</sup> Das Gesetz über das Fischereiregal vom 13. Juni 1927[^15] wird aufgehoben.
 
 ###### Art. 47 Übergangsbestimmungen a) bestehende Berufsfischereipatente
 
@@ -426,7 +432,7 @@ als Gesetz:[^3]
 
 ###### Art. 48 b) Fischereifonds
 
-<sup>1</sup> Der Fonds für fischereiliche Verbesserungen[^12] wird mit Vollzugsbeginn dieses Erlasses aufgelöst.
+<sup>1</sup> Der Fonds für fischereiliche Verbesserungen[^16] wird mit Vollzugsbeginn dieses Erlasses aufgelöst.
 
 <sup>2</sup> Der Fondsbestand wird zurückgestellt. Die Mittel werden für Massnahmen nach diesem Erlass verwendet.
 
@@ -441,6 +447,8 @@ nGS 44–31
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 44–31 | 10.06.2008 | 01.01.2009 |
+| Art. 7, Abs. 2, 4. | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 7a | eingefügt | 2017-049 | 05.07.2016 | 01.10.2017 |
 | Art. 30 | geändert | 47–82 | 16.11.2010 | *keine Angabe* |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -449,16 +457,22 @@ nGS 44–31
 |---|---|---|---|---|
 | 10.06.2008 | 01.01.2009 | Erlass | Grunderlass | 44–31 |
 | 16.11.2010 | *keine Angabe* | Art. 30 | geändert | 47–82 |
+| 05.07.2016 | 01.10.2017 | Art. 7, Abs. 2, 4. | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 7a | eingefügt | 2017-049 |
 
 [^1]: ABl 2007, 3197 ff.
 [^2]: SR 923.
 [^3]: Vom Kantonsrat erlassen am 16. April 2008; nach unbenützter Referendumsfrist rechtsgültig geworden am 10. Juni 2008; in Vollzug ab 1. Januar 2009.
 [^4]: nGS 14–43 (sGS 854.1).
 [^5]: SR 210; insbesondere Art. 681a.
-[^6]: sGS 731.1.
-[^7]: sGS 651.1 und 651.11.
-[^8]: Art. 60 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^9]: Art. 8 des Statistikgesetzes.
-[^10]: SR 814.20.
-[^11]: nGS 14–43 (sGS 854.1).
-[^12]: Art. 52 der Fischereiverordnung, sGS 854.11.
+[^6]: Art. 10 BGF.
+[^7]: sGS 752.2.
+[^8]: Art. 40 und Art. 40<sup>bis</sup> GSchVG, sGS 752.2.
+[^9]: Art. 80 ff. und Art. 83a f. GSchG.
+[^10]: Art. 40<sup>sexies</sup> GSchVG, sGS 752.2.
+[^11]: sGS 651.1 und 651.11.
+[^12]: Art. 60 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^13]: Art. 8 des Statistikgesetzes.
+[^14]: SR 814.20.
+[^15]: nGS 14–43 (sGS 854.1).
+[^16]: Art. 52 der Fischereiverordnung, sGS 854.11.
