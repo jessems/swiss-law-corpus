@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "711.1"
 title: "Einführungsverordnung zum eidgenössischen Strassenverkehrsgesetz"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/71921/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/238153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14232"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Einführungsverordnung
 zum eidgenössischen Strassenverkehrsgesetz*
-vom 20. November 1979 (Stand 1. Juni 2015)
+vom 20. November 1979 (Stand 1. Oktober 2017)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -29,8 +29,8 @@ Art. 1
 
 Zuständigkeit
 
-Soweit diese Verordnung nichts anderes bestimmt, übt das Strassenverkehrs- und
-Schiffahrtsamt die Befugnisse aus, die die Bundesgesetzgebung über den Strassenverkehr den Kantonen zuweist.
+Soweit diese Verordnung nichts anderes bestimmt, übt das Strassenverkehrsund Schiffahrtsamt die Befugnisse aus, die die Bundesgesetzgebung über den
+Strassenverkehr den Kantonen zuweist.
 1
 
 2
@@ -65,8 +65,8 @@ Art. 3
 
 Stellvertretung
 
-Das Polizeikommando kann ausserhalb der Arbeitszeit des Strassenverkehrs- und
-Schiffahrtsamtes in dringenden Fällen Bewilligungen für Sonntags- und Nachtfahrten4 erteilen.*
+Das Polizeikommando kann ausserhalb der Arbeitszeit des Strassenverkehrsund Schiffahrtsamtes in dringenden Fällen Bewilligungen für Sonntags- und
+Nachtfahrten4 erteilen.*
 1
 
 2
@@ -99,7 +99,8 @@ Art. 5
 
 Verkehrsunterricht6
 
-Wer wiederholt in gefährlicher Weise Verkehrsregeln verletzt hat, kann zum Verkehrsunterricht aufgeboten werden.
+Wer wiederholt in gefährlicher Weise Verkehrsregeln verletzt hat, kann zum
+Verkehrsunterricht aufgeboten werden.
 1
 
 Art. 5bis*
@@ -135,7 +136,8 @@ Art. 6*
 Nachprüfung
 a) Nachkontrolle durch die Polizei
 
-Werden bei einer Nachprüfung geringfügige Mängel festgestellt, so kann der Halter angewiesen werden, das Fahrzeug zur Nachkontrolle der Polizei vorzuführen.
+Werden bei einer Nachprüfung geringfügige Mängel festgestellt, so kann der
+Halter angewiesen werden, das Fahrzeug zur Nachkontrolle der Polizei vorzuführen.
 1
 
 Art. 6bis*
@@ -143,7 +145,8 @@ Art. 6bis*
 b) Nachprüfung durch Betriebe und Organisationen
 
 Die periodische Nachprüfung von Personenwagen, Kleinbussen, Lieferwagen,
-Motorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen, Sachentransportanhängern, Wohnanhängern sowie Sportgeräteanhängern kann Betrieben und Organisationen übertragen werden.
+Motorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen, Sachentransportanhängern, Wohnanhängern sowie Sportgeräteanhängern kann Betrieben
+und Organisationen übertragen werden.
 1
 
 2
@@ -156,7 +159,7 @@ Auskunft
 
 Name und Adresse des Halters sowie Art und Schildnummer des Fahrzeuges
 können in einem Verzeichnis veröffentlicht werden, wenn nicht der Halter schriftlich die Sperrung seiner Daten verlangt. Die Angabe eines Grundes ist für die
-Sperrung nicht erforderlich. 7
+Sperrung nicht erforderlich.7
 1
 
 Art. 8*
@@ -200,7 +203,7 @@ Der Halter kann das ihm zugeteilte Kontrollschild abtreten:
 a) wenn es ein- bis vierstellig ist:
 1. an Verwandte in direkter Linie, Geschwister, den Ehegatten, den Partner
 einer eingetragenen Partnerschaft oder den Lebenspartner in eheähnlicher Gemeinschaft;
-2. im Rahmen einer Übertragung oder Neustrukturierung des Unternehmens nach den Bestimmungen des eidgenössischen Fusionsgesetzes; 8
+2. im Rahmen einer Übertragung oder Neustrukturierung des Unternehmens nach den Bestimmungen des eidgenössischen Fusionsgesetzes;8
 b) einem beliebigen Halter, wenn es wenigstens fünfstellig ist.
 1
 
@@ -343,7 +346,7 @@ Art. 18
 
 Begriff
 
-Verkehrsanordnungen sind Massnahmen, die durch Vorschrifts- und Vortrittssignale sowie andere Signale mit Vorschriftscharakter angezeigt werden. 15
+Verkehrsanordnungen sind Massnahmen, die durch Vorschrifts- und Vortrittssignale sowie andere Signale mit Vorschriftscharakter angezeigt werden.15
 1
 
 Art. 19*
@@ -369,7 +372,8 @@ Art. 21*
 c) politische Gemeinde
 
 Die politische Gemeinde kann den Motorfahrzeug- und den Fahrradverkehr auf
-Gemeindestrassen und Wegen, die nicht dem allgemeinen Durchgangsverkehr dienen, vollständig untersagen oder zeitlich beschränken. 16
+Gemeindestrassen und Wegen, die nicht dem allgemeinen Durchgangsverkehr
+dienen, vollständig untersagen oder zeitlich beschränken.16
 1
 
 Sie kann beschränkte Fahrverbote verfügen für:
@@ -377,8 +381,8 @@ a) Gemeindestrassen dritter Klasse;
 b) Wege.
 2
 
-Sie teilt ihre Anordnungen vor Erlass dem Polizeikommando mit und bringt nach
-dessen Weisungen das zutreffende Signal an.
+Sie teilt ihre Anordnungen vor Erlass dem Polizeikommando mit und bringt
+nach dessen Weisungen das zutreffende Signal an.
 3
 
 15
@@ -410,7 +414,7 @@ Art. 23
 Gemeinde veröffentlicht. Die Gemeinde trägt die Kosten.
 1
 
-Verfügungen des Polizeikommandos werden zudem im kantonalen Amtsblatt 19
+Verfügungen des Polizeikommandos werden zudem im kantonalen Amtsblatt19
 veröffentlicht. Beginn und Ende der Rekursfrist richten sich nach der letzten Veröffentlichung.*
 2
 
@@ -435,11 +439,13 @@ Zuständigkeit
 a) Anordnung21
 
 Signale und Markierungen dürfen erst angebracht oder entfernt werden, wenn
-das Polizeikommando dies angeordnet hat. In der Stadt St.Gallen sind die Gemeindebehörden für die Anordnung zuständig.
+das Polizeikommando dies angeordnet hat. In der Stadt St.Gallen sind die
+Gemeindebehörden für die Anordnung zuständig.
 1
 
 Vorbehalten bleiben die Zuständigkeiten:
 a) der politischen Gemeinde für Verfügungen nach Art. 21 dieser Verordnung,
+b) der Bundesbehörden.22
 2
 
 17
@@ -458,7 +464,6 @@ Vgl. Art. 101 der eidg Signalisationsverordnung vom 5. September 1979, SR 741.21
 7
 
 711.1
-b) der Bundesbehörden.22
 Art. 26*
 
 b) Anbringung
@@ -467,7 +472,7 @@ Signale und Markierungen werden angebracht:
 a) auf den Kantonsstrassen vom kantonalen Strasseninspektorat;
 b) auf den Kantonsstrassen in der Stadt St.Gallen von den Gemeindebehörden,
 soweit ihnen der Unterhalt übertragen ist;
-c) auf den übrigen Strassen, ausgenommen Nationalstrassen 23, von der
+c) auf den übrigen Strassen, ausgenommen Nationalstrassen23, von der
 Gemeinde. Sie hört die Strasseneigentümer an.
 1
 
@@ -475,7 +480,7 @@ Art. 27
 
 Private Grundstücke24
 
-Wer zum Schutz seines Grundstückes ein Verbot erwirkt hat 25 oder auf seinem
+Wer zum Schutz seines Grundstückes ein Verbot erwirkt hat25 oder auf seinem
 privaten Parkplatz Dritten das Parkieren gestatten will, kann nach den Weisungen
 des Polizeikommandos das zutreffende Signal aufstellen.
 1
@@ -525,7 +530,7 @@ Der Grundeigentümer, dem ein Signal besondere Vorteile verschafft, kann verpfli
 Vgl. Art. 104 Abs. 3, Art. 110 Abs. 2 und Art. 111 Abs. 2 der eidg Signalisationsverordnung
 vom 5. September 1979, SR 741.21.
 Art. 6 und 8 BG über die Nationalstrassen vom 8. März 1960, SR 725.11.
-Vgl. Art. 104 Abs. 5 und Art. 113 Abs. 3 107 der eidg Signalisationsverordnung vom 5. September 1979, SR 741.21.
+Vgl. Art. 104 Abs. 5 und Art. 113 Abs. 3 der eidg Signalisationsverordnung vom 5. September 1979, SR 741.21.
 Vgl. Art. 699 und 926 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR
 210; Art. 5 und 173bis EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1; Art. 48 EV zum
 Schweizerischen Zivilgesetzbuch, sGS 911.11; Art. 10 UeStG, sGS 921.1.
@@ -542,7 +547,7 @@ Das Polizeikommando führt die Aufsicht über die Signalisation durch Gemeinden 
 Art. 32*
 
 Reklamen
-a)Bewilligung
+a) Bewilligung
 
 Das Polizeikommando bewilligt Strassenreklamen im Bereich von National- und
 Kantonsstrassen, die Gemeindebehörden der Stadt St.Gallen im Bereich von Kantonsstrassen zweiter Klasse in der Stadt St.Gallen. Bei den übrigen Strassen und
@@ -556,7 +561,7 @@ c) unbeleuchtete Firmenanschriften bis zu einer Fläche von 0,5 m², wenn sie an
 Gebäuden angebracht sind und entlang der Fassade verlaufen.
 2
 
-Vorbehalten bleiben das Verunstaltungsverbot und die Bewilligungspflicht gemäss Baugesetz.
+Vorbehalten bleiben das Verunstaltungsverbot und die Bewilligungspflicht gemäss Planungs- und Baugesetz28.*
 3
 
 Art. 33
@@ -570,11 +575,11 @@ alkoholische Getränke unzulässig.
 V. Schluss- und Übergangsbestimmungen
 Art. 34
 
-28
+29
 
 Art. 35
 
-29
+30
 
 Art. 36
 
@@ -583,17 +588,19 @@ Aufhebung bisherigen Rechts
 (5.)
 
 Es werden aufgehoben:
-a) die Vollzugsverordnung zur eidgenössischen Chauffeurverordnung vom 3. Juli
-1973,30
+a) die Vollzugsverordnung zur eidgenössischen Chauffeurverordnung vom
+3. Juli 1973,31
 1
 
 27
 28
 29
 30
+31
 
-Art. 104 Abs. 2 und Art. 105 107 der eidg Signalisationsverordnung vom 5. September 1979,
-SR 741.21.
+Art. 104 Abs. 2 und Art. 105 der eidg Signalisationsverordnung vom 5. September 1979, SR
+741.21.
+sGS 731.1.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 9, 127.
@@ -601,14 +608,14 @@ nGS 9, 127.
 9
 
 711.1
-b) die Verordnung über den Motorfahrzeug- und Fahrradverkehr vom 24. November 1953,31
+b) die Verordnung über den Motorfahrzeug- und Fahrradverkehr vom 24. November 1953,32
 c) der Regierungsratsbeschluss über den Vollzug des Bundesgesetzes über den
-Strassenverkehr vom 12. Juli 1966,32
+Strassenverkehr vom 12. Juli 1966,33
 d) der Regierungsratsbeschluss über Verkehrsmassnahmen auf dem Gebiete der
-politischen Gemeinde St.Gallen vom 31. Mai 1966,33
+politischen Gemeinde St.Gallen vom 31. Mai 1966,34
 e) der Regierungsratsbeschluss über Verkehrsmassnahmen auf dem Gebiete der
-politischen Gemeinde Rorschach vom 13. August 1968,34
-f) die Verordnung über die Strassensignalisation vom 10. Juli 1943.35
+politischen Gemeinde Rorschach vom 13. August 1968,35
+f) die Verordnung über die Strassensignalisation vom 10. Juli 1943.36
 Art. 37
 
 Übergangsbestimmungen
@@ -618,8 +625,8 @@ Das kantonale Strasseninspektorat ist bis 31. Dezember 1981 weiterhin zuständig
 für die Bewilligung von Strassenreklamen im Bereich von Staats- und Nationalstrassen.
 1
 
-Für die Gebührenerhebung gilt Nr. 29.3736 des Gebührentarifs für die Staats- und
-Gemeindeverwaltung37 sachgemäss.
+Für die Gebührenerhebung gilt Nr. 29.3737 des Gebührentarifs für die Staats- und
+Gemeindeverwaltung38 sachgemäss.
 2
 
 Strassenreklamen für Raucherwaren und alkoholische Getränke auf staatseigenen
@@ -628,7 +635,7 @@ Strasseninspektorat erlässt nötigenfalls entsprechende Verfügungen. Vorbehalt
 bleiben privatrechtliche Verträge. Sie sind auf den nächstmöglichen Zeitpunkt dieser Verordnung anzupassen.
 3
 
-Solange der Gemeindestrassenplan nach dem Strassengesetz 38 noch nicht erlassen
+Solange der Gemeindestrassenplan nach dem Strassengesetz39 noch nicht erlassen
 ist, verfügt das Polizeikommando Verkehrsanordnungen an Nebenstrassen.*
 4
 
@@ -642,7 +649,6 @@ a) Gemeindestrassen dritter Klasse;
 b) Wege.
 1
 
-31
 32
 33
 34
@@ -650,6 +656,7 @@ b) Wege.
 36
 37
 38
+39
 
 10
 
@@ -708,6 +715,7 @@ Art. 25
 Art. 26
 Art. 28, Abs. 1
 Art. 32
+Art. 32, Abs. 3
 Art. 37, Abs. 4
 Art. 37bis
 
@@ -737,6 +745,7 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -819,6 +828,7 @@ keine Angabe
 47–140
 22–62
 47–140
+2017-050
 23–82
 23–82
 
@@ -838,6 +848,7 @@ keine Angabe
 11.09.2012
 30.06.1987
 11.09.2012
+27.06.2017
 22.11.1988
 22.11.1988
 
@@ -857,6 +868,7 @@ keine Angabe
 01.01.2013
 keine Angabe
 01.01.2013
+01.10.2017
 keine Angabe
 keine Angabe
 
@@ -970,6 +982,12 @@ Art. 32
 Art. 9
 Art. 10
 
+27.06.2017
+
+01.10.2017
+
+Art. 32, Abs. 3
+
 Änderungstyp
 Grunderlass
 geändert
@@ -1005,6 +1023,7 @@ geändert
 geändert
 aufgehoben
 Artikeltitel geändert
+geändert
 
 nGS-Fundstelle
 14–93
@@ -1041,5 +1060,6 @@ nGS-Fundstelle
 47–140
 2015-070
 2015-070
+2017-050
 
 13
