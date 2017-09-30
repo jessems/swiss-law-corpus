@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "752.21"
 title: "Verordnung zum Vollzugsgesetz zur eidgenössischen Gewässerschutzgesetzgebung"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/78038/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/185374/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15663"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Vollzugsgesetz zur eidgenössischen
 Gewässerschutzgesetzgebung
-vom 21. Januar 1997 (Stand 1. Juli 2017)
+vom 21. Januar 1997 (Stand 1. Oktober 2017)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
-in Anwendung des Vollzugsgesetzes zur eidgenössischen Gewässerschutzgesetzgebung vom 11. April 1996 1 und des Grossratsbeschlusses über umweltgefährdende
+in Anwendung des Vollzugsgesetzes zur eidgenössischen Gewässerschutzgesetzgebung vom 11. April 19961 und des Grossratsbeschlusses über umweltgefährdende
 Stoffe und Anlagen vom 6. April 19892
 als Verordnung:3
 
@@ -81,17 +81,19 @@ e) Anlagen und Nebenanlagen für die Ausbeutung von Kies, Sand und anderem
 Material4, ausgenommen bei Oberflächengewässern;
 f) Anlagen und Nutzungen, für die eine Konzession nach dem Gesetz über den
 Bergbau vom 7. April 19195 erforderlich ist, einschliesslich aller Nebenbauten
-und -anlagen; davon ausgenommen sind damit in Verbindung stehende Kleinkläranlagen zur Reinigung des häuslichen Abwassers;
+und -anlagen; davon ausgenommen sind damit in Verbindung stehende
+Kleinkläranlagen zur Reinigung des häuslichen Abwassers;
 g) Abfallanlagen, ausgenommen bei zentralen Abwasserreinigungsanlagen;
 h) belasteten Standorten nach der Bundesgesetzgebung über den Umweltschutz 6;
 i) Terrainveränderungen und Bodenverbesserungen;
 j) Aushubmaterialexporten;
 k) Anlagen mit wassergefährdenden Flüssigkeiten, ausgenommen bei zentralen
 Abwasserreinigungsanlagen;
-l) Rohrleitungen nach der Bundesgesetzgebung über Rohrleitungsanlagen7;
+l) Rohrleitungen nach der Bundesgesetzgebung über Rohrleitungsanlagen 7;
 m) Antennenanlagen, insbesondere Mobilfunkantennen und -anlagen;
 n) Windenergieanlagen;
 o) Solaranlagen;
+p) Golfplätzen;
 1
 
 4
@@ -107,16 +109,9 @@ SR 814.
 SR 746.
 
 752.21
-p)
-q)
-r)
-s)
-
-Golfplätzen;
-Seilbahnen und Skiliften;
-Schiessanlagen;
-privaten Strassen.
-
+q) Seilbahnen und Skiliften;
+r) Schiessanlagen;
+s) privaten Strassen.
 Bei Bauten und Anlagen, die sowohl einer gewerblichen oder gewerbeähnlichen
 Nutzung als auch einer anderweitigen Nutzung dienen, vollzieht das Amt für Umwelt die Gewässerschutzgesetzgebung.
 2
@@ -134,13 +129,14 @@ Das Amt für Umwelt entscheidet in seinem Zuständigkeitsbereich über den Beizu
 
 Das Amt für Umwelt nimmt stellvertretend für das Amt für Wasser und Energie
 Stellung bei:
-a) Vorhaben, die einer Bewilligung, Konzession oder Plangenehmigung des Bundes bedürfen;
-b) Vorprüfungen und Genehmigungen von Zonenplänen sowie Überbauungsund Gestaltungsplänen im Bereich des Gewässerschutzes;
+a) Vorhaben, die einer Bewilligung, Konzession oder Plangenehmigung des
+Bundes bedürfen;
+b)* Vorprüfungen und Genehmigungen von kommunalen Rahmennutzungsund Sondernutzungsplänen im Bereich des Gewässerschutzes;
 c) Gesuchen um Vorprüfung von kommunalen Abwasserreglementen;
 d) Vorprüfungen und Genehmigungen von Vereinbarungen über Zweckverbände und Gemeindeverbände; 11
 e) Rechtsmittelverfahren im Bereich des Gewässerschutzes, einschliesslich aufsichtsrechtlicher Verfahren;
 f) der Wahrung der Parteirechte des Baudepartementes bei Widerhandlungen
-gegen Bestimmungen des Umweltschutzes12.
+gegen Bestimmungen des Umweltschutzes 12.
 5
 
 Art. 3*
@@ -149,6 +145,10 @@ b) Landwirtschaftsamt*
 
 Das Landwirtschaftsamt ist die zuständige Stelle des Kantons für die Düngerberatung.
 1
+
+2
+
+…*
 
 8
 9
@@ -165,20 +165,16 @@ Art. 38 Abs. 1 EG-StPO, sGS 962.1.
 3
 
 752.21
-2
-
-…*
-
 Art. 3bis
 
-bbis) Massnahmen der Landwirtschaft 13*
+bbis) Massnahmen der Landwirtschaft13*
 
 Das Landwirtschaftsamt vollzieht die Vorschriften über Massnahmen der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von Stoffen.
 1
 
 Das Amt für Wasser und Energie bezeichnet die Gebiete, in denen Massnahmen
 der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von
-Stoffen erforderlich sind. 14*
+Stoffen erforderlich sind.14*
 2
 
 Die zur Erfüllung der Anforderungen an die Wasserqualität der Gewässer 15 im
@@ -206,6 +202,11 @@ a) das Landwirtschaftsamt für Massnahmen der Landwirtschaft zur Verhinderung de
 b)* das Amt für Wasser und Energie in den übrigen Fällen.
 1
 
+Art. 3quinquies* bquinquies) Verfahren
+1. Anrechenbare Kosten
+Die anrechenbaren Kosten bestimmen sich nach dem Bundesrecht 21 und der Programmvereinbarung.
+1
+
 13
 14
 15
@@ -214,6 +215,7 @@ b)* das Amt für Wasser und Energie in den übrigen Fällen.
 18
 19
 20
+21
 
 4
 
@@ -226,13 +228,9 @@ Art. 59 und 60 der eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR 814.2
 Art. 62 a des BG über den Schutz der Gewässer vom 24. Januar 1991, SR 814.20.
 Art. 56quinquies GSchVG, sGS 752.2.
 Art. 62 a des BG über den Schutz der Gewässer vom 24. Januar 1991, SR 814.20.
+Art. 58 der eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR 814.201.
 
 752.21
-Art. 3quinquies* bquinquies) Verfahren
-1. Anrechenbare Kosten
-Die anrechenbaren Kosten bestimmen sich nach dem Bundesrecht 21 und der Programmvereinbarung.
-1
-
 Art. 3sexies*
 
 2. Gesuch
@@ -241,15 +239,11 @@ Wer Kantonsbeiträge beansprucht, reicht der zuständigen Stelle nach Art. 3quat
 dieses Erlasses ein schriftliches Gesuch mit den erforderlichen Unterlagen ein.
 1
 
-Art. 3septies*
-
-3. Zusicherung und Auszahlung der Beiträge
-
+Art. 3septies* 3. Zusicherung und Auszahlung der Beiträge
 Die zuständige Stelle nach Art. 3quater dieses Erlasses entscheidet über die Beitragsberechtigung und die Höhe des Beitrags auf der Grundlage der Programmvereinbarung.
 1
 
-Kantonsbeiträge werden den Gesuchstellenden mit Verfügung oder Vereinbarung
-zugesichert.
+Kantonsbeiträge werden den Gesuchstellenden mit Verfügung oder Vereinbarung zugesichert.
 2
 
 Die zuständige Stelle zahlt die Beiträge aus, wenn die verfügten oder vereinbarten
@@ -260,7 +254,8 @@ Art. 3octies*
 
 4. Schlussbericht und Abrechnung
 
-Beitragsempfängerinnen und Beitragsempfänger legen der zuständigen Stelle innert sechs Monaten nach Abschluss einer unterstützten Massnahme einen Schlussbericht und eine Abrechnung vor.
+Beitragsempfängerinnen und Beitragsempfänger legen der zuständigen Stelle innert sechs Monaten nach Abschluss einer unterstützten Massnahme einen
+Schlussbericht und eine Abrechnung vor.
 1
 
 Die zuständige Stelle kann:
@@ -277,15 +272,6 @@ Amtliche Stellen geben der zuständigen Stelle nach Art. 3quater dieses Erlasses
 Rückerstattung22 von Beiträgen bedeutsam sind, auf Verlangen Auskunft.
 1
 
-21
-22
-
-Art. 58 der eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR 814.201.
-Art. 56sexies GSchVG, sGS 752.2.
-
-5
-
-752.21
 Art. 4
 
 c) Gewässerschutzrechtliche Bewilligungen und Verfügungen bei
@@ -296,6 +282,17 @@ Verleihungen nach dem Gesetz über die Gewässernutzung vom 5. Dezember
 1960.24
 1
 
+22
+23
+24
+
+Art. 56sexies GSchVG, sGS 752.2.
+Art. 13 Abs. 1 und Art. 14 Abs. 2 GNG, sGS 751.1.
+sGS 751.1.
+
+5
+
+752.21
 Art. 4bis*
 
 d) Gewässerraum
@@ -338,18 +335,21 @@ Das Baudepartement kann Richtlinien und Weisungen erlassen, insbesondere
 a) das Versickernlassen und das Einleiten von nicht verschmutztem Abwasser;
 b) die Führung des Abwasserkatasters;
 c) die Erstellung des Finanzplans;
+d) den landwirtschaftlichen Gewässerschutz;
+e) die Behebung von Gewässerverunreinigungen und -gefährdungen;
+f) Inhalt und Form der Meldung von Errichtung, Änderung und Ausserbetriebnahme von Lageranlagen mit wassergefährdenden Flüssigkeiten und über die
+Registrierung dieser Anlagen;
+g) die von Inhabern von Gewässerschutzanlagen selbst durchzuführenden
+Kontrollen;
+h) die Überwachung der Rohwasserqualität bei im öffentlichen Interesse liegenden Grundwasserfassungen.
 1
 
-23
-24
 25
 26
 27
 
 6
 
-Art. 13 Abs. 1 und Art. 14 Abs. 2 GNG, sGS 751.1.
-sGS 751.1.
 Art. 36a Abs. 1 und 3 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR 814.20;
 Art. 41a, Art. 41b und Art. 41c der eidg Gewässerschutzverordnung vom 28. Oktober 1998,
 SR 814.201.
@@ -359,13 +359,6 @@ Art. 49 Abs. 2 und Anhang 2 Ziff. 11 Abs. 1 Bst. e der eidg Gewässerschutzveror
 28. Oktober 1998, SR 814.201.
 
 752.21
-d) den landwirtschaftlichen Gewässerschutz;
-e) die Behebung von Gewässerverunreinigungen und -gefährdungen;
-f) Inhalt und Form der Meldung von Errichtung, Änderung und Ausserbetriebnahme von Lageranlagen mit wassergefährdenden Flüssigkeiten und über die
-Registrierung dieser Anlagen;
-g) die von Inhabern von Gewässerschutzanlagen selbst durchzuführenden
-Kontrollen;
-h) die Überwachung der Rohwasserqualität bei im öffentlichen Interesse liegenden Grundwasserfassungen.
 2. Gemeinde
 Art. 8
 
@@ -392,13 +385,12 @@ Art. 9bis
 Erhebliche Abwassermenge28
 
 Die Menge des zur Versickerung zu bringenden nicht verschmutzten Abwassers
-ist erheblich, wenn sie von einem über eine Versickerungsanlage zu entwässernden
-Areal stammt, dessen bebaute und befestigte Fläche zusammen grösser als 2000
-m2 ist.
+ist erheblich, wenn sie von einem über eine Versickerungsanlage zu entwässernden Areal stammt, dessen bebaute und befestigte Fläche zusammen grösser als
+2000 m2 ist.
 1
 
-Die Menge des in ein Gewässer einzuleitenden nicht verschmutzten Abwassers ist
-erheblich, wenn sie 50 l/s erreicht oder übersteigt.
+Die Menge des in ein Gewässer einzuleitenden nicht verschmutzten Abwassers
+ist erheblich, wenn sie 50 l/s erreicht oder übersteigt.
 2
 
 Art. 9ter*
@@ -409,16 +401,6 @@ Eine Grabung ist erheblich, wenn sie mehr als 6 m tief ist oder wenn damit, auch
 nur vorübergehend, mehr als 10 000 m3 Material entnommen oder verschoben
 werden.
 1
-
-28
-29
-
-Art. 3bis Bst. d und 3ter Bst. b GSchVG, sGS 752.2.
-Art. 28bis GSchVG, sGS 752.2.
-
-7
-
-752.21
 
 II. Verfahren
 Art. 10*
@@ -438,6 +420,15 @@ Gesuche
 Für Gesuche werden die von der zuständigen Stelle zur Verfügung gestellten Formulare verwendet.
 1
 
+28
+29
+
+Art. 3bis Bst. d und 3ter Bst. b GSchVG, sGS 752.2.
+Art. 28bis GSchVG, sGS 752.2.
+
+7
+
+752.21
 Die zuständige Stelle kann im Einzelfall ergänzende Unterlagen verlangen, soweit
 dies für die sachgemässe Beurteilung des Gesuches erforderlich ist.
 2
@@ -446,8 +437,7 @@ Art. 13
 
 Geltungsdauer der Bewilligung
 
-Die Geltungsdauer der Bewilligung richtet sich nach dem Baugesetz vom 6. Juni
-1972.
+Die Geltungsdauer der Bewilligung richtet sich nach dem Planungs- und Baugesetz vom 5. Juli 201630.*
 1
 
 Art. 14*
@@ -484,61 +474,55 @@ Die Abnahme der Anlage wird in der Bewilligung geregelt.
 Das Ergebnis der Abnahme wird schriftlich festgehalten und den Betroffenen eröffnet.
 2
 
-8
-
-752.21
-
 IIbis. Lageranlagen mit wassergefährdenden Flüssigkeiten*
 Art. 16bis*
 
 (2bis.)
 
-Anforderungen an Fachpersonen30
+Anforderungen an Fachpersonen31
 
 Die Anforderungen an Personen, die Anlagen mit wassergefährdenden Flüssigkeiten erstellen, ändern, kontrollieren, befüllen, warten, entleeren und ausser
 Betrieb setzen, richten sich nach den Richtlinien und Normen des Verbandes für
 Gewässerschutz und Tanksicherheit (CITEC Suisse).
 1
 
+30
+31
+
+8
+
+sGS 731.1.
+Art. 22 Abs. 3 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR 814.20; Art. 37
+Abs. 3 GSchVG, sGS 752.2.
+
+752.21
 Die nach bisherigem Recht erworbenen Fachausweise betreffend Erstellung, Änderung, Kontrolle, Befüllung, Wartung, Entleerung und Ausserbetriebnahme von
 Anlagen mit wassergefährdenden Flüssigkeiten behalten ihre Gültigkeit. Inhaberinnen und Inhaber der Fachausweise besuchen die vom Verband für Gewässerschutz und Tanksicherheit (CITEC Suisse) vorgeschriebenen Weiterbildungskurse.
 2
 
 Art. 16ter*
 
-Anforderungen an den Stand der Technik31
+Anforderungen an den Stand der Technik32
 
 Die Anforderungen an den bei der Herstellung von Anlageteilen einzuhaltenden
-Stand der Technik richten sich nach den Richtlinien und Normen des Schweizerischen Vereins für technische Inspektionen (SVTI).
+Stand der Technik richten sich nach den Richtlinien und Normen des Schweizeri schen Vereins für technische Inspektionen (SVTI).
 1
 
-Art. 16quater* Kontrollen durch die zuständigen Stellen32
+Art. 16quater* Kontrollen durch die zuständigen Stellen33
 Die zuständigen Stellen des Kantons und der Gemeinden überprüfen in ihrem
-Zuständigkeitsbereich regelmässig anhand von Stichproben, ob die Kontrollen von
-bewilligungspflichtigen Anlagen mit wassergefährdenden Flüssigkeiten und Leckanzeigesystemen ordnungsgemäss ausgeführt und die dabei festgestellten Mängel
-behoben worden sind.
+Zuständigkeitsbereich regelmässig anhand von Stichproben, ob die Kontrollen
+von bewilligungspflichtigen Anlagen mit wassergefährdenden Flüssigkeiten und
+Leckanzeigesystemen ordnungsgemäss ausgeführt und die dabei festgestellten
+Mängel behoben worden sind.
 1
 
 Art. 16quinquies* Kennzeichnung von Lageranlagen mit wassergefährdenden Flüssigkeiten
 Die bewilligungspflichtigen und meldepflichtigen Lageranlagen mit wassergefährdenden Flüssigkeiten werden von der zuständigen Stelle gekennzeichnet.
 1
 
-30
-31
-32
-
-Art. 22 Abs. 3 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR 814.20; Art. 37
-Abs. 3 GSchVG, sGS 752.2.
-Art. 22 Abs. 3 und 4 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR 814.20;
-Art. 37 Abs. 3 GSchVG, sGS 752.2.
-Art. 35ter GSchVG, sGS 752.2.
-
-9
-
-752.21
 Art. 17*
 
-Register der Lageranlagen mit wassergefährdenden Flüssigkeiten 33
+Register der Lageranlagen mit wassergefährdenden Flüssigkeiten 34
 
 Das kantonale und die kommunalen Register der bewilligungs- und meldepflichtigen Lagerbehälter mit wassergefährdenden Flüssigkeiten enthalten insbesondere:
 a) die Anlagekennzeichnung (Tanknummer);
@@ -552,6 +536,18 @@ g) das Fassungsvermögen;
 h) die Versetzungsart (erdverlegt oder im Gebäudeinnern).
 1
 
+32
+33
+34
+
+Art. 22 Abs. 3 und 4 des BG über den Schutz der Gewässer vom 24. Januar 1991, SR 814.20;
+Art. 37 Abs. 3 GSchVG, sGS 752.2.
+Art. 35ter GSchVG, sGS 752.2.
+Art. 37bis GSchVG, sGS 752.2.
+
+9
+
+752.21
 Die zuständige Stelle der politischen Gemeinde und das Amt für Umwelt stellen
 einander die Daten zur Verfügung.*
 2
@@ -561,16 +557,16 @@ Art. 17bis*
 Verfügungen der zuständigen Stellen
 
 Kommt der Inhaber einer bewilligungspflichtigen Anlage oder eines regelmässig
-zu kontrollierenden Leckanzeigesystems34 seinen Pflichten bezüglich periodischer
+zu kontrollierenden Leckanzeigesystems 35 seinen Pflichten bezüglich periodischer
 Kontrolle oder Behebung von festgestellten Mängeln nicht innert angemessener
-Frist nach, so erlässt die für die Bewilligung der Anlage zuständige Stelle 35 die erforderlichen Verfügungen.
+Frist nach, so erlässt die für die Bewilligung der Anlage zuständige Stelle 36 die erforderlichen Verfügungen.
 1
 
 Art. 17ter*
 
 …
 
-Art. 17quater* Meldepflichten des Anlageinhabers36
+Art. 17quater* Meldepflichten des Anlageinhabers37
 Der Inhaber einer meldepflichtigen Anlage gibt der politischen Gemeinde unaufgefordert die Errichtung, Änderung oder Ausserbetriebnahme der Anlage bekannt.
 1
 
@@ -581,24 +577,10 @@ Die schriftliche Meldung erfolgt auf dem amtlichen Formular.
 Die politische Gemeinde übermittelt die Meldung nach Abs. 2 dieser Bestimmung dem Amt für Umwelt, wenn der Kanton zuständig ist.*
 3
 
-Für Meldungen von Ausserbetriebnahmen bewilligungspflichtiger Anlagen 37 werden diese Vorschriften sachgemäss angewendet.
+Für Meldungen von Ausserbetriebnahmen bewilligungspflichtiger Anlagen 38
+werden diese Vorschriften sachgemäss angewendet.
 4
 
-33
-34
-35
-36
-37
-
-10
-
-Art. 37bis GSchVG, sGS 752.2.
-Art. 32 a der eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR 814.201.
-Art. 35 GSchVG, sGS 752.2.
-Art. 35bis GSchVG, sGS 752.2.
-Art. 35bis Abs. 1 Bst. a GSchVG, sGS 752.2.
-
-752.21
 Art. 18*
 
 …
@@ -614,12 +596,26 @@ Art. 18ter*
 Art. 18quater* …
 Art. 18quinquies* …
 
+35
+36
+37
+38
+
+10
+
+Art. 32 a der eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR 814.201.
+Art. 35 GSchVG, sGS 752.2.
+Art. 35bis GSchVG, sGS 752.2.
+Art. 35bis Abs. 1 Bst. a GSchVG, sGS 752.2.
+
+752.21
+
 III. Planerischer Schutz
 Art. 19*
 
 (3.)
 
-Gewässerschutzkarten38
+Gewässerschutzkarten39
 
 Die Gewässerschutzkarten werden im Massstab 1:25 000 oder 1:10 000 dargestellt.
 1
@@ -629,7 +625,7 @@ Sie werden laufend nachgeführt und den politischen Gemeinden sowie der Öffentl
 
 Art. 19bis*
 
-Besonders gefährdete Bereiche39
+Besonders gefährdete Bereiche40
 
 Zu den besonders gefährdeten Bereichen gehören die Gewässerschutzbereiche
 Au, Ao, Zu, Zo sowie die zur Ausscheidung vorgesehenen und die rechtskräftig
@@ -653,15 +649,6 @@ Schadendienstorganisation
 Das Amt für Umwelt und das Amt für Wasser und Energie unterhalten für Schadenereignisse mit Umweltgefährdung eine gemeinsame Schadendienstorganisation.*
 1
 
-38
-39
-
-Art. 30 der eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR 814.201.
-Art. 27 Abs. 1 GSchVG, sGS 752.2.
-
-11
-
-752.21
 Die Schadendienstorganisation berät die Einsatzkräfte und die zuständigen
 Gemeindebehörden insbesondere über Massnahmen zur Minderung von mittelund langfristigen Schadenfolgen sowie über Entsorgungsmassnahmen.
 2
@@ -673,19 +660,32 @@ Art. 22*
 V. Schlussbestimmungen
 Art. 23
 
+39
 40
+41
 
-Art. 24
+(5.)
 
 41
 
-Art. 25
+Art. 30 der eidg Gewässerschutzverordnung vom 28. Oktober 1998, SR 814.201.
+Art. 27 Abs. 1 GSchVG, sGS 752.2.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+11
+
+752.21
+Art. 24
 
 42
 
-Art. 26
+Art. 25
 
 43
+
+Art. 26
+
+44
 
 Art. 27
 
@@ -695,27 +695,23 @@ Vollzugsbeginn
 
 Diese Verordnung wird ab 1. März 1997 angewendet.
 
-Übergangsbestimmung des II. Nachtrags vom 7. Dezember 201044
+Übergangsbestimmung des II. Nachtrags vom 7. Dezember 201045
 IV.
 Dieser Nachtrag wird wie folgt angewendet:
 1. Die Regierung legt den Vollzugsbeginn von Abschnitt II dieses Erlasses fest.
 2. Die übrigen Bestimmungen werden ab 1. Januar 2011 angewendet.
 
-40
-41
 42
 43
 44
+45
 
 12
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 46–31.
-
-(5.)
 
 752.21
 
@@ -728,6 +724,7 @@ Art. 1, Abs. 1
 Art. 2
 Art. 2, Abs. 1
 Art. 2bis
+Art. 2bis, Abs. 5, b)
 Art. 3
 Art. 3
 Art. 3, Abs. 2
@@ -756,7 +753,7 @@ Gliederungstitel 1.3.
 Art. 9ter
 Art. 10
 Art. 11
-Art. 14
+Art. 13, Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -766,6 +763,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 Artikeltitel geändert
 aufgehoben
@@ -804,6 +802,7 @@ nGS-Fundstelle
 42–101
 2017-043
 2017-043
+2017-050
 42–101
 2017-043
 
@@ -815,6 +814,7 @@ Erlassdatum
 30.10.2007
 16.05.2017
 16.05.2017
+27.06.2017
 30.10.2007
 16.05.2017
 
@@ -826,6 +826,7 @@ keine Angabe
 keine Angabe
 01.07.2017
 01.07.2017
+01.10.2017
 keine Angabe
 01.07.2017
 
@@ -887,7 +888,7 @@ keine Angabe
 37–97
 34–13
 37–97
-42–101
+2017-050
 
 16.05.2017
 16.05.2017
@@ -902,7 +903,7 @@ keine Angabe
 02.07.2002
 24.11.1998
 02.07.2002
-30.10.2007
+27.06.2017
 
 01.07.2017
 01.07.2017
@@ -917,12 +918,13 @@ keine Angabe
 01.01.2003
 keine Angabe
 01.01.2003
-keine Angabe
+01.10.2017
 
 13
 
 752.21
 Bestimmung
+Art. 14
 Art. 14, Abs. 1
 Art. 15
 Art. 15, Abs. 1
@@ -956,6 +958,7 @@ Anhang 1
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -983,6 +986,7 @@ geändert
 Inhalt geändert
 
 nGS-Fundstelle
+42–101
 2017-043
 42–101
 2017-043
@@ -1013,6 +1017,7 @@ nGS-Fundstelle
 2017-043
 
 Erlassdatum
+30.10.2007
 16.05.2017
 30.10.2007
 16.05.2017
@@ -1043,6 +1048,7 @@ Erlassdatum
 16.05.2017
 
 Vollzugsbeginn
+keine Angabe
 01.07.2017
 keine Angabe
 01.07.2017
@@ -1260,7 +1266,9 @@ Art. 3
 16.05.2017
 16.05.2017
 16.05.2017
+16.05.2017
 
+01.07.2017
 01.07.2017
 01.07.2017
 01.07.2017
@@ -1270,6 +1278,7 @@ Art. 3, Abs. 2
 Art. 3bis, Abs. 2
 Art. 3bis, Abs. 3
 Art. 3quater, Abs. 1, b)
+Art. 4bis
 
 Änderungstyp
 geändert
@@ -1312,6 +1321,7 @@ aufgehoben
 geändert
 geändert
 geändert
+eingefügt
 
 nGS-Fundstelle
 42–101
@@ -1354,6 +1364,7 @@ nGS-Fundstelle
 2017-043
 2017-043
 2017-043
+2017-043
 
 15
 
@@ -1372,7 +1383,8 @@ Erlassdatum
 16.05.2017
 16.05.2017
 16.05.2017
-16.05.2017
+27.06.2017
+27.06.2017
 
 16
 
@@ -1390,10 +1402,10 @@ Vollzugsbeginn
 01.07.2017
 01.07.2017
 01.07.2017
-01.07.2017
+01.10.2017
+01.10.2017
 
 Bestimmung
-Art. 4bis
 Art. 5
 Art. 5bis, Abs. 1
 Art. 6, Abs. 1
@@ -1407,9 +1419,10 @@ Art. 17, Abs. 2
 Art. 17quater, Abs. 3
 Art. 21, Abs. 1
 Anhang 1
+Art. 2bis, Abs. 5, b)
+Art. 13, Abs. 1
 
 Änderungstyp
-eingefügt
 aufgehoben
 geändert
 geändert
@@ -1423,6 +1436,8 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2017-043
@@ -1438,7 +1453,8 @@ nGS-Fundstelle
 2017-043
 2017-043
 2017-043
-2017-043
+2017-050
+2017-050
 
 752.21
 Anhang1
