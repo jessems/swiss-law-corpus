@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "672.1"
 title: "Einführungsgesetz zur eidgenössischen Umweltschutzgesetzgebung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/672.1/versions/948/show_as_json"
+version: "2017-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/672.1/versions/2275/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15698"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur eidgenössischen Umweltschutzgesetzgebung
 
 (EG-USG)
 
-vom 19.04.2011 (Stand 01.01.2012)
+vom 19.04.2011 (Stand 01.10.2017)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -145,7 +145,7 @@ als Gesetz:[^3]
 
 ###### Art. 20 Behandlungsfristen
 
-<sup>1</sup> Die Behandlungsfristen für Voruntersuchung und Pflichtenheft sowie für den Bericht über die Umweltverträglichkeit richten sich nach der Gesetzgebung über Verfahrenskoordination in Bausachen.[^7]
+<sup>1</sup> Die Behandlungsfristen für Voruntersuchung und Pflichtenheft sowie für den Bericht über die Umweltverträglichkeit richten sich nach den Bestimmungen des Planungs- und Baugesetzes vom 5. Juli 2016[^7] über die Verfahrenskoordination.\*
 
 ###### Art. 21 Zusammenarbeit der Umweltschutzfachstelle mit anderen Stellen
 
@@ -221,7 +221,7 @@ als Gesetz:[^3]
 
 ###### Art. 31 Planverfahren
 
-<sup>1</sup> Für Sanierungen und Schallschutzmassnahmen bei Strassen wird das Planverfahren nach dem Strassengesetz vom 12.Juni 1988[^9] sachgemäss durchgeführt.
+<sup>1</sup> Für Sanierungen und Schallschutzmassnahmen bei Strassen wird das Planverfahren nach dem Strassengesetz vom 12. Juni 1988[^9] oder das Sondernutzungsplanverfahren nach den Bestimmungen des Planungs- und Baugesetzes vom 5. Juli 2016[^10] sachgemäss durchgeführt.\*
 
 <sup>2</sup> Die zuständige Stelle verfügt Schallschutzmassnahmen.
 
@@ -229,28 +229,28 @@ als Gesetz:[^3]
 
 ###### Art. 32 Empfindlichkeitsstufen a) Grundsatz
 
-<sup>1</sup> Es werden zugeordnet:
+<sup>1</sup> Soweit die politische Gemeinde in ihrer Nutzungsplanung keine andere Regelung trifft, werden zugeordnet:\*
 
-| Zonenart nach Baugesetz | Empfindlichkeitsstufe |
+| Zonenart nach Planungs- und Baugesetz | Empfindlichkeitsstufe |
 |---|---|
-| Kurzonen und Grünzonen, die in Baureglement, Zonenplan oder Schutzverordnung besonders bezeichnet werden | I |
-| Wohnzonen, Kurzonen, Grünzonen sowie Zonen für öffentliche Bauten und Anlagen | II |
-| Wohn-Gewerbe-Zonen, Gewerbe-Industrie-Zonen, Kernzonen, Weilerzonen, Landwirtschaftszonen und übriges Gemeindegebiet | III |
-| Industriezonen und Intensiverholungszonen | IV |
+| Wohnzonen und Freihaltezonen, die in Baureglement, Zonenplan oder Schutzverordnung besonders bezeichnet werden\* | I |
+| Wohnzonen, Freihaltezonen und Schutzzonen, soweit sie keine anderen Zonen überlagern sowie Zonen für öffentliche Bauten und Anlagen\* | II |
+| Wohn-/Gewerbezonen, Schwerpunktzonen, Kernzonen, Weilerzonen, Landwirtschaftszonen\* | III |
+| Arbeitszonen und Intensiverholungszonen\* | IV |
 
-<sup>2</sup> Erfordert es die bestehende oder die geplante Nutzung, so kann in Baureglement, Zonenplan, Überbauungsplan, Gestaltungsplan oder Schutzverordnung eine andere Zuordnung festgelegt werden für:
+<sup>2</sup> Erfordert es die bestehende oder die geplante Nutzung, kann in Baureglement, Zonenplan, Sondernutzungsplan oder Schutzverordnung eine andere Zuordnung festgelegt werden für:\*
 
-- a) Kurzonen;
-- b) Grünzonen;
+- a)\* Freihaltezonen;
+- b)\* Schutzzonen, soweit sie keine anderen Zonen überlagern;
 - c) Zonen für öffentliche Bauten und Anlagen;
 - d) Intensiverholungszonen;
-- e) übriges Gemeindegebiet.
+- e)\* …
 
-<sup>3</sup> In Zonen für Skiabfahrts- und Skiübungsgelände gilt die Empfindlichkeitsstufe der zugrunde liegenden Zone.
+<sup>3</sup> In Schutzzonen, die andere Zonen überlagern, gelten die Empfindlichkeitsstufen der zugrunde liegenden Zone.\*
 
 ###### Art. 33 b) Zuordnung zur höheren Stufe
 
-<sup>1</sup> Teile von Zonen der Empfindlichkeitsstufe II, die mit Lärm vorbelastet sind, können in Baureglement, Zonenplan, Überbauungsplan, Gestaltungsplan oder Schutzverordnung der Empfindlichkeitsstufe III zugeordnet werden.
+<sup>1</sup> Teile von Zonen der Empfindlichkeitsstufe II, die mit Lärm vorbelastet sind, können in Baureglement, Zonenplan, Sondernutzungsplan oder Schutzverordnung der Empfindlichkeitsstufe III zugeordnet werden.\*
 
 # (5.) V. Erschütterungen
 
@@ -276,7 +276,7 @@ als Gesetz:[^3]
 
 ###### Art. 38 Instrumente der Katastrophenvorsorge
 
-<sup>1</sup> Die zuständige Stelle des Kantons wendet beim Vollzug von Art. 10 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^10], soweit nicht die eidgenössische Störfallverordnung gilt, deren Verfahrensregelung für Erhebung, Bewertung und Beurteilung sachgemäss an.
+<sup>1</sup> Die zuständige Stelle des Kantons wendet beim Vollzug von Art. 10 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^11], soweit nicht die eidgenössische Störfallverordnung gilt, deren Verfahrensregelung für Erhebung, Bewertung und Beurteilung sachgemäss an.
 
 # (8.) VIII. Umweltgefährdende Stoffe
 
@@ -316,7 +316,8 @@ als Gesetz:[^3]
 - b) die Entsorgung von Abfällen aus dem öffentlichen Strassenunterhalt bei Gemeindestrassen und bei Geh- und Radwegen entlang von Kantonsstrassen;
 - c) die Entsorgung von Abfällen aus der öffentlichen Abwasserreinigung;
 - d) der Vollzug der Vorschriften über Bauabfälle;
-- e) die Entsorgung von Abfällen, deren Inhaber nicht ermittelt werden kann oder zahlungsunfähig ist. Sie trägt dafür die Kosten. Ausgenommen sind Abfälle aus Betrieben, denen der Kanton eine abfallrechtliche Betriebsbewilligung erteilt hat.
+- e)\* die Entsorgung von Abfällen, deren Inhaber nicht ermittelt werden kann oder zahlungsunfähig ist. Sie trägt dafür die Kosten. Ausgenommen sind Abfälle aus Betrieben, denen der Kanton eine abfallrechtliche Betriebsbewilligung erteilt hat;
+- f)\* die Beseitigung ausgedienter Motorfahrzeuge, die ausserhalb bewilligter Ablagerungsplätze abgestellt sind.
 
 ###### Art. 45 b) Reglement
 
@@ -380,7 +381,7 @@ als Gesetz:[^3]
 
 ###### Art. 54 Strafbestimmungen a) Busse
 
-<sup>1</sup> Mit Busse bis zu 30 000 Franken wird bestraft, wer:
+<sup>1</sup> Mit Busse bis zu Fr. 50 000.– wird bestraft, wer:\*
 
 - a) nach diesem Erlass bewilligungspflichtige Abfallanlagen ohne Bewilligung betreibt;
 - b) angeordnete Massnahmen zur Verminderung ausserordentlich hoher Luftbelastungen missachtet.
@@ -391,31 +392,31 @@ als Gesetz:[^3]
 
 <sup>2</sup> Die Bestrafung der handelnden Organe oder Vertreter bleibt vorbehalten.
 
-###### Art. 56 [^11]
+###### Art. 56 [^12]
 
-###### Art. 57 [^12]
+###### Art. 57 [^13]
 
-###### Art. 58 [^13]
+###### Art. 58 [^14]
 
 ###### Art. 59 Aufhebung bisherigen Rechts a) Grossratsbeschluss über Luftreinhaltemassnahmen
 
-<sup>1</sup> Der Grossratsbeschluss über Luftreinhaltemassnahmen vom 8. Januar 1987[^14] wird aufgehoben.
+<sup>1</sup> Der Grossratsbeschluss über Luftreinhaltemassnahmen vom 8. Januar 1987[^15] wird aufgehoben.
 
 ###### Art. 60 b) Grossratsbeschluss über den Lärmschutz
 
-<sup>1</sup> Der Grossratsbeschluss über den Lärmschutz vom 8. November 1990[^15] wird aufgehoben.
+<sup>1</sup> Der Grossratsbeschluss über den Lärmschutz vom 8. November 1990[^16] wird aufgehoben.
 
 ###### Art. 61 c) Grossratsbeschluss über umweltgefährdende Stoffe und Anlagen
 
-<sup>1</sup> Der Grossratsbeschluss über umweltgefährdende Stoffe und Anlagen vom 6. April 1989[^16] wird aufgehoben.
+<sup>1</sup> Der Grossratsbeschluss über umweltgefährdende Stoffe und Anlagen vom 6. April 1989[^17] wird aufgehoben.
 
 ###### Art. 62 d) Grossratsbeschluss über die Umweltverträglichkeitsprüfung
 
-<sup>1</sup> Der Grossratsbeschluss über die Umweltverträglichkeitsprüfung vom 9. November 1995[^17] wird aufgehoben.
+<sup>1</sup> Der Grossratsbeschluss über die Umweltverträglichkeitsprüfung vom 9. November 1995[^18] wird aufgehoben.
 
 ###### Art. 63 e) Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz
 
-<sup>1</sup> Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz vom 2. Dezember 1973[^18] wird aufgehoben.
+<sup>1</sup> Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz vom 2. Dezember 1973[^19] wird aufgehoben.
 
 ###### Art. 64 Übergangsbestimmungen a) Erlasse von Gemeinden und Zweckverbänden
 
@@ -434,7 +435,7 @@ als Gesetz:[^3]
 
 ###### Art. 66 c) bestehende Abfallanlagen
 
-<sup>1</sup> Wer eine Abfallanlage betreibt, die vor Vollzugsbeginn dieses Erlasses nach dem Baugesetz vom 6. Juni 1972[^19] rechtskräftig bewilligt wurde, benötigt innert zwei Jahren eine Betriebsbewilligung nach Art. 48 dieses Erlasses, wenn von der Anlage eine besondere Gefahr für die Umwelt ausgehen kann und die umweltverträgliche Behandlung nach dem Stand der Technik anderweitig nicht gewährleistet ist.
+<sup>1</sup> Wer eine Abfallanlage betreibt, die vor Vollzugsbeginn dieses Erlasses nach dem Baugesetz vom 6. Juni 1972[^20] rechtskräftig bewilligt wurde, benötigt innert zwei Jahren eine Betriebsbewilligung nach Art. 48 dieses Erlasses, wenn von der Anlage eine besondere Gefahr für die Umwelt ausgehen kann und die umweltverträgliche Behandlung nach dem Stand der Technik anderweitig nicht gewährleistet ist.
 
 ###### Art. 67 Vollzugsbeginn
 
@@ -447,12 +448,44 @@ nGS 47–21
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 47–21 | 19.04.2011 | 01.01.2012 |
+| Art. 20, Abs. 1 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 31, Abs. 1 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 32, Abs. 1 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 32, Abs. 1, Tabelle, "Wohnzonen und Freihaltezonen, die in Baureglement, Zonenplan oder Schutzverordnung besonders bezeichnet werden" | umbenannt | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 32, Abs. 1, Tabelle, "Wohnzonen, Freihaltezonen und Schutzzonen, soweit sie keine anderen Zonen überlagern sowie Zonen für öffentliche Bauten und Anlagen" | umbenannt | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 32, Abs. 1, Tabelle, "Wohn-/Gewerbezonen, Schwerpunktzonen, Kernzonen, Weilerzonen, Landwirtschaftszonen" | umbenannt | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 32, Abs. 1, Tabelle, "Arbeitszonen und Intensiverholungszonen" | umbenannt | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 32, Abs. 2 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 32, Abs. 2, a) | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 32, Abs. 2, b) | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 32, Abs. 2, e) | aufgehoben | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 32, Abs. 3 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 33, Abs. 1 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 44, Abs. 1, e) | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 44, Abs. 1, f) | eingefügt | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 54, Abs. 1 | geändert | 2017-049 | 05.07.2016 | 01.10.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 19.04.2011 | 01.01.2012 | Erlass | Grunderlass | 47–21 |
+| 05.07.2016 | 01.10.2017 | Art. 20, Abs. 1 | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 31, Abs. 1 | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 32, Abs. 1 | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 32, Abs. 1, Tabelle, "Wohnzonen und Freihaltezonen, die in Baureglement, Zonenplan oder Schutzverordnung besonders bezeichnet werden" | umbenannt | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 32, Abs. 1, Tabelle, "Wohnzonen, Freihaltezonen und Schutzzonen, soweit sie keine anderen Zonen überlagern sowie Zonen für öffentliche Bauten und Anlagen" | umbenannt | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 32, Abs. 1, Tabelle, "Wohn-/Gewerbezonen, Schwerpunktzonen, Kernzonen, Weilerzonen, Landwirtschaftszonen" | umbenannt | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 32, Abs. 1, Tabelle, "Arbeitszonen und Intensiverholungszonen" | umbenannt | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 32, Abs. 2 | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 32, Abs. 2, a) | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 32, Abs. 2, b) | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 32, Abs. 2, e) | aufgehoben | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 32, Abs. 3 | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 33, Abs. 1 | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 44, Abs. 1, e) | geändert | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 44, Abs. 1, f) | eingefügt | 2017-049 |
+| 05.07.2016 | 01.10.2017 | Art. 54, Abs. 1 | geändert | 2017-049 |
 
 [^1]: ABl 2010, 2299 ff.
 [^2]: SR 814.01.
@@ -460,16 +493,17 @@ nGS 47–21
 [^4]: SR 814.01.
 [^5]: Art. 836 ZGB.
 [^6]: sGS 871.1.
-[^7]: sGS 731.2 und sGS 731.21.
+[^7]: sGS 731.1.
 [^8]: SR 0.814.06 (Espoo-Konvention).
 [^9]: sGS 732.1.
-[^10]: SR 814.01.
-[^11]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^10]: sGS 731.1.
+[^11]: SR 814.01.
 [^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^14]: nGS 22–17 (sGS 672.32).
-[^15]: nGS 25–86 (sGS 672.43).
-[^16]: nGS 43–105 (sGS 672.53).
-[^17]: nGS 31–65 (sGS 672.1).
-[^18]: nGS 32–49 (sGS 752.1).
-[^19]: sGS 731.1.
+[^14]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^15]: nGS 22–17 (sGS 672.32).
+[^16]: nGS 25–86 (sGS 672.43).
+[^17]: nGS 43–105 (sGS 672.53).
+[^18]: nGS 31–65 (sGS 672.1).
+[^19]: nGS 32–49 (sGS 752.1).
+[^20]: sGS 731.1.
