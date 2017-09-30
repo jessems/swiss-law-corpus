@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.113"
 title: "Verordnung über die Organisation der Verwaltungsrekurskommission"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.113/versions/2215/show_as_json"
+version: "2017-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.113/versions/2294/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15049"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Organisation der Verwaltungsrekurskommission
 
-vom 02.12.2010 (Stand 01.06.2017)
+vom 02.12.2010 (Stand 01.10.2017)
 
 Das Verwaltungsgericht des Kantons St.Gallen
 
@@ -211,7 +211,7 @@ als Verordnung:[^2]
 <sup>2</sup> Sie entscheidet über Rekurse gegen:
 
 - a) Einspracheentscheide des kantonalen Steueramtes betreffend besondere Verfügungen über Grundstückwerte nach Art. 178bis Abs. 1 des Steuergesetzes vom 9. April 1998, soweit es sich nicht um Grundstücke nach Art. 58 des Steuergesetzes vom 9. April 1998 handelt;
-- b) Verfügungen und Entscheide der Schätzungskommission bei Landumlegung und Grenzbereinigung nach Art. 116 Abs. 3 Bst. b und Art. 122 Abs. 2 des Baugesetzes vom 6. Juni 1972.
+- b)\* Verfügungen und Entscheide der Schätzungskommission bei Landumlegung und Grenzbereinigung nach Art. 51 Abs. 2 Bst. b und Art. 52 des Planungs- und Baugesetzes vom 5. Juli 2016[^3].
 
 ###### Art. 21 c) Dritte Kammer
 
@@ -357,6 +357,7 @@ nGS 46–41
 | Art. 19, Abs. 1 | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 19, Abs. 2, d) | aufgehoben | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 19, Abs. 2, i) | aufgehoben | 2017-028 | 04.04.2017 | 01.06.2017 |
+| Art. 20, Abs. 2, b) | geändert | 2017-050 | 27.06.2017 | 01.10.2017 |
 | Art. 21, Abs. 2, a) | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 21, Abs. 2, b) | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 22, Abs. 1 | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
@@ -418,6 +419,8 @@ nGS 46–41
 | 04.04.2017 | 01.06.2017 | Art. 28, Abs. 2 | geändert | 2017-028 |
 | 04.04.2017 | 01.06.2017 | Gliederungstitel 3.2.7. | eingefügt | 2017-028 |
 | 04.04.2017 | 01.06.2017 | Art. 29a | eingefügt | 2017-028 |
+| 27.06.2017 | 01.10.2017 | Art. 20, Abs. 2, b) | geändert | 2017-050 |
 
 [^1]: sGS 941.1.
 [^2]: Im Amtsblatt veröffentlicht am 20. Dezember 2010, ABl 2010, 3958 ff.; in Vollzug ab 1. Januar 2011.
+[^3]: sGS 731.1.
