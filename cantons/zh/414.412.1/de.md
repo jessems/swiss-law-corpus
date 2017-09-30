@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.412.1"
 title: "Weisung zum Aufnahme- und Immatrikulationsverfahren an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/122420/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/122423/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22085"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Immatrikulationsverfahren finden sinngemäss Anwendung.
 3 Von Hörerinnen und Hörern erbrachte Studienleistungen werden
 für eine ordentliche Zulassung nicht als Vorleistung angerechnet.
 
-1. 7. 17 - 97
+1. 10. 17 - 98
 
 1
 
@@ -123,8 +123,8 @@ Noten der einzelnen Teilfächer zusammen.
 Als Prüfungsnote gilt das gerundete Mittel der beiden Teilnoten.
 § 10. 1 Die Prüfung ist bestanden, wenn das ungerundete Mittel Bestehen
 der Noten der Prüfungsfächer mindestens 4 und die Summe der Notenabweichungen von 4 nach unten nicht mehr als einen Punkt beträgt.
-2 Die Aufnahmekommission erwahrt die Prüfungsnoten und entscheidet über das Bestehen der Aufnahmeprüfung.
-1. 7. 17 - 97
+
+1. 10. 17 - 98
 
 3
 
@@ -132,13 +132,17 @@ der Noten der Prüfungsfächer mindestens 4 und die Summe der Notenabweichungen 
 
 Aufnahme- und Immatrikulationsverfahren an der PHZH
 
+2 Zudem muss die Note für das Bestehen der Aufnahmeprüfung
+für die Studiengänge Kindergarten-Unterstufe und Primarstufe in den
+Fächern Deutsch und Fremdsprache mindestens 4 betragen.6
+3 Die Aufnahmekommission erwahrt die Prüfungsnoten und entscheidet über das Bestehen der Aufnahmeprüfung.
+
 Nichterscheinen
 und Prüfungsabbruch
 
 § 11. 1 Die Prüfung im entsprechenden Fach gilt als nicht bestanden, wenn die Kandidatin oder der Kandidat ohne rechtzeitige Angabe
 unverschuldeter Verhinderungsgründe einem Prüfungstermin fernbleibt,
-zu spät erscheint oder die Prüfung abbricht. Gründe, die sich auf eine
-bereits abgelegte Prüfung beziehen, können nicht geltend gemacht werden.
+zu spät erscheint oder die Prüfung abbricht. Gründe, die sich auf eine bereits abgelegte Prüfung beziehen, können nicht geltend gemacht werden.
 2 Im Falle von Krankheit oder Unfall ist ein ärztliches Zeugnis einzureichen.
 3 Die Aufnahmekommission entscheidet über die Anerkennung
 des Verhinderungsgrunds.
@@ -174,15 +178,15 @@ Studium
 für Quereinsteigende sind:
 a. vollendetes 30. Altersjahr,
 b. Bachelorabschluss auf Hochschulstufe oder gleichwertige Ausbildung oder für die Kindergartenstufe ein gültiger Zulassungsausweis zum Regelstudiengang,
-c. Berufserfahrung im Umfang von 300 Stellenprozenten in einem
-Zeitraum von maximal sieben Jahren,
-d. erfolgreich abgeschlossenes Aufnahmeverfahren für Quereinsteigende.
 4
 
 Aufnahme- und Immatrikulationsverfahren an der PHZH
 
 414.412.1
 
+c. Berufserfahrung im Umfang von 300 Stellenprozenten in einem
+Zeitraum von maximal sieben Jahren,
+d. erfolgreich abgeschlossenes Aufnahmeverfahren für Quereinsteigende.
 2 Voraussetzungen für eine Zulassung mit Nachweis einer gleichwertigen Ausbildung zu einem Bachelorabschluss auf Hochschulstufe
 gemäss Abs. 1 lit. b sind:
 a. gymnasiale Maturität, Berufsmaturität oder FMS-Abschluss,
@@ -190,7 +194,6 @@ b. abgeschlossene tertiäre Aus- und Weiterbildungen im Umfang eines
 Bachelorstudiums auf Hochschulstufe,
 c. studienrelevante tertiäre Bildungsleistungen im Umfang von
 60 ECTS-Punkten.
-
 § 16. 1 Das Aufnahmeverfahren gliedert sich wie folgt:
 Stufen des
 Aufnahmea. Anmeldung und Zulassung zum Auswahlverfahren,
@@ -217,17 +220,18 @@ Bewerberin oder der Bewerber ohne rechtzeitige Angabe unverschul- und Abbruch
 Auswahldeter Verhinderungsgründe dem Auswahlverfahren fernbleibt, zu spät des
 verfahrens
 erscheint oder das Auswahlverfahren abbricht.
-2 Im Falle von Krankheit oder Unfall ist ein ärztliches Zeugnis einzureichen.
-3 Die Aufnahmekommission entscheidet über die Anerkennung des
-Verhinderungsgrunds.
 
-1. 7. 17 - 97
+1. 10. 17 - 98
 
 5
 
 414.412.1
 
 Aufnahme- und Immatrikulationsverfahren an der PHZH
+
+2 Im Falle von Krankheit oder Unfall ist ein ärztliches Zeugnis einzureichen.
+3 Die Aufnahmekommission entscheidet über die Anerkennung des
+Verhinderungsgrunds.
 
 Unerlaubte
 Mittel
@@ -266,21 +270,20 @@ für Primarlehrpersonen zugelassen sind:
 a. Inhaberinnen und Inhaber eines im Rahmen eines dreijährigen Studiums erworbenen Bachelorabschlusses für die Primarstufe oder
 die Kindergarten-Unterstufe,
 b. Inhaberinnen und Inhaber eines von der EDK anerkannten Lehrdiploms für die Primarstufe oder die Kindergarten-Unterstufe.
-2 Inhaberinnen und Inhaber eines altrechtlichen Lehrdiploms müssen zudem über eine mindestens dreijährige Unterrichtspraxis auf der
-Sekundarstufe I und/oder der Primarstufe bei einem Beschäftigungsgrad von mindestens 50 Stellenprozenten verfügen.
 
-Zulassung mit
-Fachbachelor
-
-§ 22 b.4 1 Zum konsekutiven Masterstudiengang Sekundarstufe I
-für Personen mit Fachbachelor zugelassen sind Inhaberinnen und Inhaber eines Bachelorabschlusses auf Hochschulstufe in mindestens einem
-Unterrichtsfach der Sekundarstufe I.
 6
 
 Aufnahme- und Immatrikulationsverfahren an der PHZH
 
 414.412.1
 
+2 Inhaberinnen und Inhaber eines altrechtlichen Lehrdiploms müssen zudem über eine mindestens dreijährige Unterrichtspraxis auf der
+Sekundarstufe I und/oder der Primarstufe bei einem Beschäftigungsgrad von mindestens 50 Stellenprozenten verfügen.
+
+§ 22 b.4 1 Zum konsekutiven Masterstudiengang Sekundarstufe I Zulassung mit
+für Personen mit Fachbachelor zugelassen sind Inhaberinnen und Inha- Fachbachelor
+ber eines Bachelorabschlusses auf Hochschulstufe in mindestens einem
+Unterrichtsfach der Sekundarstufe I.
 2 Eines der beiden Fächer, die im Masterstudiengang studiert werden, muss im Hochschulabschluss als Hauptfach enthalten sein.
 3 Enthält der Hochschulabschluss zwei Unterrichtsfächer der Sekundarstufe I, müssen in diesen beiden Fächern insgesamt mindestens
 100 ECTS-Punkte ausgewiesen werden, wovon mindestens 30 ECTSPunkte pro Fach.
@@ -302,6 +305,15 @@ ist nicht gestattet.
 ber der Kanzlei neben dem Anmeldeformular folgende Unterlagen
 einzureichen:
 a. den vollständigen Nachweis des bisherigen Bildungsweges mit entsprechenden Ausweisen,
+
+1. 10. 17 - 98
+
+7
+
+414.412.1
+
+Aufnahme- und Immatrikulationsverfahren an der PHZH
+
 b. den Zulassungsausweis (im Original oder in einer amtlich beglaubigten Abschrift),
 c. ein Passfoto,
 d. den Nachweis über die Bezahlung der Anmeldegebühr,
@@ -310,14 +322,6 @@ f. ein Arztzeugnis,
 g. eine persönliche Standortbestimmung in Bezug auf berufsrelevante
 Kompetenzen und die Berufsmotivation,
 h. weitere im Einzelfall verlangte Unterlagen.
-1. 7. 17 - 97
-
-7
-
-414.412.1
-
-Aufnahme- und Immatrikulationsverfahren an der PHZH
-
 2 Bewerberinnen und Bewerber für einen Studiengang für Quereinsteigende haben zusätzlich folgende Unterlagen einzureichen:
 a. Nachweis der Berufstätigkeit gemäss § 15 Abs. 1 lit. c,
 b. im Fall einer Anmeldung mit Nachweis einer gleichwertigen Ausbildung gemäss § 15 Abs. 2 ausführliche Unterlagen zu den Ausund Weiterbildungen und den berufsrelevanten Bildungsleistungen.
@@ -330,7 +334,6 @@ oder englischer Sprache abgefasst sind, ist eine amtlich beglaubigte
 Übersetzung in einer der genannten Sprachen beizulegen.
 6 Originale und beglaubigte Dokumente werden nach Verarbeitung
 der Anmeldung zurückgegeben.4
-
 Immatrikulation
 
 § 25. 1 Die Bewerberinnen und Bewerber werden mit der Immatrikulation zum Studium zugelassen und erlangen die Berechtigung,
@@ -338,22 +341,6 @@ Leistungen in Anspruch zu nehmen. Die Immatrikulation erfolgt, wenn
 die Zulassungsvoraussetzungen erfüllt sind, der Nachweis ausreichender Deutschkenntnisse erbracht und die Semestergebühr bezahlt ist.
 2 Die Studierenden sind verpflichtet, die Immatrikulation semesterweise zu bestätigen und die Semestergebühr zu bezahlen, solange
 sie Leistungen beziehen.
-3 Die gleichzeitige Immatrikulation an mehr als einer Hochschule
-ist in der Regel nicht gestattet. Die Prorektorin oder der Prorektor
-Ausbildung kann in begründeten Fällen Ausnahmen gewähren.
-
-Nachweis der
-Immatrikulation
-
-§ 26. 1 Immatrikulierte Studierende, die Leistungen in Anspruch
-nehmen, müssen sich mittels Legitimationskarte (CampusCard) ausweisen.
-2 Wer seine Berechtigung nicht nachweisen kann, wird vom Leistungsbezug ausgeschlossen.
-
-Änderung persönlicher Daten
-
-§ 27. 1 Die Studierenden sind verpflichtet, Änderungen von Namen,
-Zivilstand, Bürgerrecht und Bürgerort der Kanzlei unter Vorlage der
-Legitimationskarte und der entsprechenden amtlichen Dokumente persönlich zu melden.
 
 8
 
@@ -361,9 +348,18 @@ Aufnahme- und Immatrikulationsverfahren an der PHZH
 
 414.412.1
 
+3 Die gleichzeitige Immatrikulation an mehr als einer Hochschule
+ist in der Regel nicht gestattet. Die Prorektorin oder der Prorektor
+Ausbildung kann in begründeten Fällen Ausnahmen gewähren.
+
+§ 26. 1 Immatrikulierte Studierende, die Leistungen in Anspruch Nachweis der
+nehmen, müssen sich mittels Legitimationskarte (CampusCard) aus- Immatrikulation
+weisen.
+2 Wer seine Berechtigung nicht nachweisen kann, wird vom Leistungsbezug ausgeschlossen.
+§ 27. 1 Die Studierenden sind verpflichtet, Änderungen von Namen, Änderung perZivilstand, Bürgerrecht und Bürgerort der Kanzlei unter Vorlage der sönlicher Daten
+Legitimationskarte und der entsprechenden amtlichen Dokumente persönlich zu melden.
 2 Adressänderungen sind innert zehn Tagen bekanntzugeben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt,
 wenn die Adressänderung nicht fristgerecht angezeigt wurde.
-
 § 28. 1 Studierenden, die aus wichtigen Gründen wie Krankheit, StudienSchwangerschaft, Militär- oder Zivildienst das Studium unterbrechen unterbruch und
 müssen, kann während maximal zwei Semestern Urlaub gewährt wer- Mobilitätsstudium
 den. Während des Studienunterbruchs bleiben die betreffenden Studierenden immatrikuliert; sie haben keine Semestergebühren zu entrichten. Über Urlaubsgesuche entscheidet die Abteilungsleitung. Gesuche
@@ -380,6 +376,15 @@ Aus- und Weiterbildungsangeboten.
 Austrittserklärung des oder der Studierenden oder einem rechtskräftigen Abweisungsentscheid:
 a. der Rektorin oder des Rektors bei schwerwiegenden oder wiederholten Verstössen gegen die Disziplinarordnung,
 b. der Prorektoratsleitung Ausbildung wegen definitiven Ausschlusses infolge ungenügender Leistungen und ungenügender Eignungsbeurteilung während des Studiums,
+
+1. 10. 17 - 98
+
+9
+
+414.412.1
+
+Aufnahme- und Immatrikulationsverfahren an der PHZH
+
 c. der Prorektorin oder des Prorektors Ausbildung wegen Nichtbezahlens der Semestergebühr trotz Mahnung,
 d. der Prorektoratsleitung Ausbildung wegen Studienverzichts trotz
 Immatrikulation.
@@ -393,8 +398,8 @@ Inkrafttreten: 1. März 2016.
 seit 1. Mai 2017.
 5 Fassung gemäss B vom 22. Februar 2017 (OS 72, 178; ABl 2017-03-03). In Kraft
 seit 1. Mai 2017.
+6 Eingefügt durch B vom 22. Februar 2017 (OS 72, 178; ABl 2017-03-03). In Kraft
+seit 1. Oktober 2017.
 2
 
-1. 7. 17 - 97
-
-9
+10
