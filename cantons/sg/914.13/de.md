@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.13"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.13/versions/2251/show_as_json"
+version: "2017-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.13/versions/2293/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17206"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Grundbuch
 
 (VGB)
 
-vom 07.01.2014 (Stand 01.07.2017)
+vom 07.01.2014 (Stand 01.10.2017)
 
 Die Regierung des Kantons St.Gallen
 
@@ -131,7 +131,7 @@ als Verordnung:[^3]
 
 ###### Art. 15 c) Grenzbereinigung
 
-<sup>1</sup> Grenzbereinigungen nach Art. 118 ff. des Baugesetzes vom 6. Juni 1972[^12] werden aufgrund des rechtskräftigen Entscheids auf Anmeldung der zuständigen Gemeindebehörde in das Grundbuch eingetragen.
+<sup>1</sup> Grenzbereinigungen nach Art. 52 des Planungs- und Baugesetzes vom 5. Juli 2016[^12] werden aufgrund des rechtskräftigen Entscheids auf Anmeldung der zuständigen Gemeindebehörde in das Grundbuch eingetragen.\*
 
 ###### Art. 16 d) Stockwerkeigentum
 
@@ -207,7 +207,7 @@ als Verordnung:[^3]
 - a) die Entschädigung im Zusammenhang mit:
   -  Güterzusammenlegung;
   -  Landumlegung;
-  -  Grenzbereinigung nach Baugesetz vom 6. Juni 1972[^17] .
+  -  Grenzbereinigung nach dem Planungs- und Baugesetz vom 5. Juli 2016[^17].
 - b) weitere Entschädigungen, soweit die Entrichtung beim Grundbuchamt durch Gesetz oder Verordnung vorgesehen ist.
 
 ###### Art. 25 b) Auszahlung 1. Voraussetzungen
@@ -414,7 +414,9 @@ nGS 2014–041
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2014–041 | 07.01.2014 | 01.03.2014 |
+| Art. 15, Abs. 1 | geändert | 2017-050 | 27.06.2017 | 01.10.2017 |
 | Art. 22, Abs. 1, b) | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
+| Art. 24, Abs. 1, a), 3. | geändert | 2017-050 | 27.06.2017 | 01.10.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -422,6 +424,8 @@ nGS 2014–041
 |---|---|---|---|---|
 | 07.01.2014 | 01.03.2014 | Erlass | Grunderlass | 2014–041 |
 | 16.05.2017 | 01.07.2017 | Art. 22, Abs. 1, b) | geändert | 2017-043 |
+| 27.06.2017 | 01.10.2017 | Art. 15, Abs. 1 | geändert | 2017-050 |
+| 27.06.2017 | 01.10.2017 | Art. 24, Abs. 1, a), 3. | geändert | 2017-050 |
 
 [^1]: sGS 911.1.
 [^2]: SR 211.432.1.
