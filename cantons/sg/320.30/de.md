@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.30"
 title: "Statut der Spitalverbunde des Kantons St.Gallen"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/82294/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/185313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16694"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Statut
 der Spitalverbunde des Kantons St.Gallen
-vom 11. Mai 2006 (Stand 1. Juni 2016)
+vom 11. Mai 2006 (Stand 1. Oktober 2017)
 
 Der Verwaltungsrat der Spitalverbunde des Kantons St.Gallen
 erlässt
@@ -29,24 +29,36 @@ Art. 1
 
 Rechtsform, Firma und Sitz
 
-Nach dem Gesetz über die Spitalverbunde vom 22. September 20023 bestehen vier
-öffentlich-rechtliche Anstalten mit eigener Rechtspersönlichkeit und mit dem
+Nach dem Gesetz über die Spitalverbunde vom 22. September 20023 bestehen
+vier öffentlich-rechtliche Anstalten mit eigener Rechtspersönlichkeit und mit dem
 Recht auf Selbstverwaltung (Spitalverbunde), nämlich:
 a) das Kantonsspital St.Gallen mit den Betriebsstätten Kantonsspital St.Gallen,
 Spital Rorschach und Spital Flawil mit Sitz in St.Gallen;
 b) die Spitalregion Rheintal Werdenberg Sarganserland mit den Betriebstätten
 Spital Altstätten, Spital Grabs und Spital Walenstadt mit Sitz in Rebstein;
-c) das Spital Linth mit der Betriebsstätte Spital Linth in Uznach mit Sitz in Uz nach;
+c) das Spital Linth mit der Betriebsstätte Spital Linth in Uznach mit Sitz in Uznach;
 d) die Spitalregion Fürstenland Toggenburg mit den Betriebsstätten Spital Wattwil und Spital Wil mit Sitz in Wil.
 1
 
 Art. 2
 1
 
+1
+2
+3
+
 Geltungsbereich des Statuts
 
 Dieses Statut regelt die Organisation der vier Spitalverbunde.
 
+sGS 320.2.
+Abgekürzt SSV. Von der Regierung genehmigt am 23. Mai 2006; in Vollzug ab 1. Januar
+2006.
+sGS 320.2.
+
+nGS 41-52
+
+320.30
 Art. 3
 
 Zweck der Spitalverbunde
@@ -54,29 +66,19 @@ Zweck der Spitalverbunde
 Die Spitalverbunde betreiben Spitäler und damit zusammenhängende Nebenbetriebe gemäss Leistungsauftrag des Kantons St.Gallen.
 1
 
-1
-2
-3
-
-sGS 320.2.
-Abgekürzt SSV. Von der Regierung genehmigt am 23. Mai 2006; in Vollzug ab 1. Januar 2006.
-sGS 320.2.
-
-nGS 41-52
-
-320.30
 Sie können im Rahmen der gesetzlichen und statutarischen Bestimmungen
 Rechtshandlungen vornehmen, die mit dem Zweck im Zusammenhang stehen
 oder im Interesse des Spitalverbundes sind. Sie können mit anderen Gesellschaften
 zusammenarbeiten oder sich an ihnen beteiligen.
 2
 
-Art. 4
+3
 
-Dotationskapital
+Sie handeln als Gruppe, wenn sie verbundübergreifende Aufgaben erfüllen.*
 
-Jeder Spitalverbund verfügt über ein vom Kantonsrat festgelegtes Dotationskapital.4
-1
+Art. 4*
+
+…
 
 Art. 4a*
 
@@ -95,10 +97,9 @@ Der regelmässige Informationsaustausch zwischen dem Gesundheitsdepartement
 und den Spitalverbunden erfolgt nach Art. 13a und 14a dieses Erlasses.
 1
 
-Das Gesundheitsdepartement kann in ausserordentlichen Situationen oder bei
-dringenden Geschäften direkt Informationen bei den Organen der Spitalverbunde
-einholen. Die direkte Einholung von Informationen wird der Verwaltungsratspräsidentin oder dem Verwaltungsratspräsidenten angezeigt.
 2
+
+…*
 
 II. Organisation der Spitalverbunde
 1. Organe und Gremien
@@ -123,19 +124,15 @@ Die Organe können zur Vorbereitung und Ausführung von Geschäften oder zur
 Überwachung und/oder die Entscheidung von Beschlüssen befristete oder ständige Ausschüsse einsetzen oder diese Aufgaben einzelnen Mitgliedern übertragen.
 1
 
-4
-
-2
-
-Art. 2 des GRB über die Schaffung von Spitalverbunden, sGS 320.20.
-
-320.30
 Der Verwaltungsrat setzt insbesondere folgende ständige Ausschüsse ein:
 a) Finanzausschuss;
-b) Personalausschuss;
-c) Immobilienausschuss.
 2
 
+2
+
+320.30
+b) Personalausschuss;
+c) Immobilienausschuss.
 Sie sorgen für eine angemessene Berichterstattung der Ausschüsse zu Handen des
 jeweiligen Organs.
 3
@@ -168,7 +165,7 @@ Art. 8
 Zusammensetzung
 
 Die Zusammensetzung des Verwaltungsrates ergibt sich aus Art. 5 des Gesetzes
-über die Spitalverbunde.5
+über die Spitalverbunde.4
 1
 
 Art. 9
@@ -181,13 +178,15 @@ Spitalverbundes übertragen sind.
 1
 
 Insbesondere obliegen ihm:
-a) die Oberleitung der Spitalverbunde und die Erteilung der nötigen Weisungen; 6
+a) die Oberleitung der Spitalverbunde und die Erteilung der nötigen Weisungen;5
+abis)* die Genehmigung des Statuts der Spitalanlagengesellschaften;
+ater)* die Verabschiedung der Gruppenstrategie;
 b) die Verabschiedung und Koordination der strategischen Ausrichtung und der
 Ziele der Spitalverbunde;
 2
 
+4
 5
-6
 
 sGS 320.2.
 Art. 8 Abs. 2 des G über die Spitalverbunde, sGS 320.2.
@@ -197,21 +196,21 @@ Art. 8 Abs. 2 des G über die Spitalverbunde, sGS 320.2.
 320.30
 c)* Sicherstellung der Umsetzung des erteilten Leistungsauftrags, der Entscheid
 über das Leistungsangebot der Spitalstandorte. Allfällige Einschränkungen
-nach Art. 4 Abs. 2 des Gesetzes über die Spitalverbunde7 bleiben vorbehalten;
+nach Art. 4 Abs. 2 des Gesetzes über die Spitalverbunde6 bleiben vorbehalten;
 d) die Gestaltung des Rechnungswesens, der internen Finanzkontrolle sowie der
-Finanzplanung;8
+Finanzplanung;7
 e)* die Genehmigung des Budgets;
 f) die Genehmigung der Unternehmenspläne, insbesondere der Finanz-, Investitions-, Personal- und Massnahmenpläne sowie des Controllingkonzepts;
 g) die Regelung der Zuständigkeit für die Vornahme von Investitionen;
 h) die Genehmigung der Jahres- und Zwischenergebnisse;
 i) der Antrag an die Regierung über die Gewinn- und Verlustverteilung und die
 Bestimmung über die Verwendung eines dem Spitalverbund verbleibenden
-Gewinns;9
-j) die Festlegung der Tarife für die Leistungen der Spitalverbunde 10 und der Abschluss von Verträgen mit Kostenträgern;
-k) die Verabschiedung der Geschäftsberichte;11
-l) das Reporting nach den Vorgaben der Regierung;12
-m) die Wahl der Vorsitzenden und der übrigen Mitglieder der Geschäftsleitungen13 und die Regelung ihrer Besoldungen und Zulagen;
-n) die Oberaufsicht über die mit der Geschäftsführung betrauten Personen; 14
+Gewinns;8
+j) die Festlegung der Tarife für die Leistungen der Spitalverbunde 9 und der Abschluss von Verträgen mit Kostenträgern;
+k) die Verabschiedung der Geschäftsberichte; 10
+l) das Reporting nach den Vorgaben der Regierung; 11
+m) die Wahl der Vorsitzenden und der übrigen Mitglieder der Geschäftsleitungen12 und die Regelung ihrer Besoldungen und Zulagen;
+n) die Oberaufsicht über die mit der Geschäftsführung betrauten Personen; 13
 o) die Wahl von Chefärztinnen und Chefärzten sowie die Regelung ihrer Besoldungen;
 p) die Regelung der Kompetenzen betreffend Anstellung der übrigen Mitarbeitenden;
 q) die Oberaufsicht über die Personalentwicklung und die Aus-, Fort- und Weiterbildung;
@@ -222,6 +221,7 @@ Rechtsmittel gegen Verfügungen einer Geschäftsleitung;
 u)* Erlass des Geschäftsreglements für den Verwaltungsrat, die Ausschüsse, das
 Koordinationsorgan und die unterstützenden und beratenden Gremien;
 
+6
 7
 8
 9
@@ -229,7 +229,6 @@ Koordinationsorgan und die unterstützenden und beratenden Gremien;
 11
 12
 13
-14
 
 4
 
@@ -243,9 +242,9 @@ Art. 8 Abs. 2 des G über die Spitalverbunde, sGS 320.2.
 Art. 8 Abs. 2 des G über die Spitalverbunde, sGS 320.2.
 
 320.30
-v)* die Regelung von Entschädigungen der Mitglieder von Organen und Gremien,
-soweit diese nicht in der Verordnung über die Höhe, Ausrichtung und Ablieferung von Vergütungen an die Mitglieder strategischer Leitungsorgane von Organisationen mit kantonaler Beteiligung vom 6. Oktober 201515 abschliessend
-festgelegt sind.
+v)* die Regelung von Entschädigungen der Mitglieder von Organen und Gremien, soweit diese nicht in der Verordnung über die Höhe, Ausrichtung und
+Ablieferung von Vergütungen an die Mitglieder strategischer Leitungsorgane
+von Organisationen mit kantonaler Beteiligung vom 6. Oktober 201514 abschliessend festgelegt sind.
 Der Verwaltungsrat regelt die Aufgaben der Geschäftsleitungen durch ein Organisationsreglement je Spitalverbund.*
 3
 
@@ -257,8 +256,8 @@ An der Verwaltungsratssitzung nehmen mit beratender Stimme teil:
 a)* die oder der Vorsitzende der Geschäftsleitung jedes Spitalverbundes, den das
 Geschäft betrifft oder bei Geschäften, die alle Spitalverbunde betreffen. Sie
 oder er kann sich nach Rücksprache mit der oder dem Vorsitzenden des Verwaltungsrates durch weitere Personen aus dem Spitalverbund begleiten lassen;
-b)* bei Bedarf oder für einzelne Geschäfte die Generalsekretärin oder der Generalsekretär des Gesundheitsdepartementes oder ihre bzw. seine Vertretung;
-c)* die Leiterin oder der Leiter der Geschäftsstelle 16, als Verwaltungsratssekretärin
+b)* …
+c)* die Leiterin oder der Leiter der Geschäftsstelle15, als Verwaltungsratssekretärin
 oder Verwaltungsratssekretär. Sie oder er führt das Protokoll.
 1
 
@@ -271,7 +270,8 @@ Art. 11
 Weisungsrechte
 
 Die Mitglieder des Verwaltungsrates haben keine persönlichen Entscheidungsbefugnisse und kein Weisungsrecht gegenüber anderen Organen oder Angestellten
-der Spitalverbunde, soweit dieses Statut oder vom Verwaltungsrat beschlossene Reglemente nichts anderes vorsehen.
+der Spitalverbunde, soweit dieses Statut oder vom Verwaltungsrat beschlossene
+Reglemente nichts anderes vorsehen.
 1
 
 Art. 12
@@ -280,12 +280,17 @@ Auskunfts- und Einsichtsrechte
 
 Jedes Mitglied kann bei den Sitzungen des Verwaltungsrates Auskunft über alle
 Angelegenheiten und Einsicht in alle Dokumente der Spitalverbunde verlangen.
-Die Vorschriften über das Berufsgeheimnis 17 bleiben vorbehalten.
+Die Vorschriften über das Berufsgeheimnis 16 bleiben vorbehalten.
 1
 
+Wünscht ein Mitglied ausserhalb einer Sitzung Auskunft über einzelne Geschäfte
+oder Einsichtnahme in Geschäftsdokumente, richtet es dieses Begehren schriftlich
+an die Vorsitzende oder den Vorsitzenden des Verwaltungsrates. Wird das Begehren abgewiesen, kann das Mitglied es dem Verwaltungsrat vorlegen. Dieser entscheidet endgültig.
+2
+
+14
 15
 16
-17
 
 sGS 145.2.
 Siehe Art. 26.
@@ -294,19 +299,13 @@ Art. 321 des Schweizerischen Strafgesetzbuches, SR 311.0.
 5
 
 320.30
-Wünscht ein Mitglied ausserhalb einer Sitzung Auskunft über einzelne Geschäfte
-oder Einsichtnahme in Geschäftsdokumente, richtet es dieses Begehren schriftlich
-an die Vorsitzende oder den Vorsitzenden des Verwaltungsrates. Wird das Begehren abgewiesen, kann das Mitglied es dem Verwaltungsrat vorlegen. Dieser entscheidet endgültig.
-2
-
 Art. 13
 
 Verwaltungsratspräsidium
 a) Aufgaben
 
-Die oder der Vorsitzende des Verwaltungsrates (Verwaltungsratspräsidentin oder
-Verwaltungsratspräsident) leitet die Verwaltungsratstätigkeit und die Sitzungen
-des Verwaltungsrates.*
+Die oder der Vorsitzende des Verwaltungsrates (Verwaltungsratspräsidentin
+oder Verwaltungsratspräsident) leitet die Verwaltungsratstätigkeit und die Sitzungen des Verwaltungsrates.*
 1
 
 Sie oder er sorgt für eine zielgerichtete Zusammenarbeit im Verwaltungsrat und
@@ -322,9 +321,8 @@ Art. 13a*
 abis) Austausch mit der Vorsteherin oder dem Vorsteher
 des Gesundheitsdepartementes
 
-Die Verwaltungsratspräsidentin oder der Verwaltungsratspräsident stellt den regelmässigen und zeitgerechten Austausch mit der Vorsteherin oder dem Vorsteher
-des Gesundheitsdepartementes über Geschäfte mit strategischer Bedeutung oder
-mit politischer Relevanz sicher.
+Die Verwaltungsratspräsidentin oder der Verwaltungsratspräsident stellt den regelmässigen und zeitgerechten Austausch mit der Vorsteherin oder dem Vorsteher des Gesundheitsdepartementes über Geschäfte mit strategischer Bedeutung
+oder mit politischer Relevanz sicher.
 1
 
 Art. 13b*
@@ -343,22 +341,22 @@ kollektiv zu zweien ist.
 2
 
 Art. 14
-1
-
-6
 
 b) Stellvertretung
 
-Der Verwaltungsrat bezeichnet eine Vizepräsidentin oder einen Vizepräsidenten.
+Der Verwaltungsrat bezeichnet eine erste Vizepräsidentin oder einen ersten Vizepräsidenten sowie eine zweite Vizepräsidentin oder einen zweiten Vizepräsidenten.*
+1
 
-320.30
-Im Fall der Verhinderung der oder des Vorsitzenden übernimmt die Vizepräsidentin oder der Vizepräsident dessen Aufgaben.
+Im Fall der Verhinderung der Verwaltungsratspräsidentin oder des Verwaltungsratspräsidenten übernimmt die erste Vizepräsidentin oder der erste Vizepräsident
+deren oder dessen Aufgaben.*
 2
 
-Ist auch die Vizepräsidentin oder der Vizepräsident verhindert, bestimmt der
-Verwaltungsrat eine befristete Stellvertretung.
+Ist auch die erste Vizepräsidentin oder der erste Vizepräsident verhindert, handelt die zweite Vizepräsidentin oder der zweite Vizepräsident.*
 3
 
+6
+
+320.30
 Art. 14a*
 
 Informationspflichten der Vertreterin oder des Vertreters
@@ -377,8 +375,8 @@ Art. 15
 Ausschüsse
 a) Finanzausschuss
 
-Der Verwaltungsrat wählt aus seiner Mitte einen ständigen Finanzausschuss mit
-höchstens drei Mitgliedern und bestimmt dessen Vorsitz.*
+Der Verwaltungsrat wählt aus seiner Mitte einen ständigen Finanzausschuss und
+bestimmt dessen Vorsitz.*
 1
 
 Der Finanzausschuss prüft und stellt Antrag an den Verwaltungsrat zu:
@@ -399,8 +397,8 @@ Art. 15a*
 
 b) Personalausschuss
 
-Der Verwaltungsrat wählt aus seiner Mitte einen ständigen Personalausschuss mit
-höchstens drei Mitgliedern und bestimmt dessen Vorsitz.
+Der Verwaltungsrat wählt aus seiner Mitte einen ständigen Personalausschuss
+und bestimmt dessen Vorsitz.*
 1
 
 2
@@ -412,25 +410,28 @@ Art. 15b*
 c) Immobilienausschuss
 
 Der Verwaltungsrat wählt aus seiner Mitte einen ständigen Immobilienausschuss
-mit höchstens drei Mitgliedern und bestimmt dessen Vorsitz.
+und bestimmt dessen Vorsitz.*
 1
 
 2
 
 Der Verwaltungsrat weist ihm die Aufgaben zu.
 
-7
-
-320.30
 Art. 15c*
 
 d) gemeinsame Bestimmungen
 
 Der Verwaltungsrat regelt im Geschäftsreglement insbesondere:
-a) die Zusammensetzung der Ausschüsse;
+a)* die Zahl der Mitglieder und die Zusammensetzung der Ausschüsse;
 b) den Beizug von Personen mit beratender Stimme und von externen Fachpersonen;
-c) die Aufgaben, Kompetenzen und Verantwortlichkeiten sowie die Entschädigungen.
 1
+
+7
+
+320.30
+c)
+
+die Aufgaben, Kompetenzen und Verantwortlichkeiten sowie die Entschädigungen.
 
 Art. 16*
 
@@ -444,14 +445,17 @@ Art. 17
 Zusammensetzung
 
 Das Koordinationsorgan setzt sich zusammen aus:
-a)* der Verwaltungsratspräsidentin oder dem Verwaltungsratspräsidenten.
-Sie
-oder er hat den Vorsitz;
-b)* der oder den Vorsitzenden der Geschäftsleitungen der vier Spitalverbunde. Sie
-oder er kann sich nach Rücksprache mit der Verwaltungsratspräsidentin oder
-dem Verwaltungsratspräsidenten durch weitere Personen aus dem Spitalverbund begleiten lassen;
+a)* der Vertretung des Spitalverbundes Kantonsspital St.Gallen, bestehend aus:
+1.* der oder dem Vorsitzenden der Geschäftsleitung;
+2.* der Stellvertreterin oder dem Stellvertreter der oder des Vorsitzenden der
+Geschäftsleitung;
+b)* der Vertretung der drei weiteren Spitalverbunde, bestehend aus den Vorsitzenden der Geschäftsleitungen;
 c)* der Leiterin oder dem Leiter der Geschäftsstelle des Verwaltungsrates, mit beratender Stimme.
 1
+
+Der Verwaltungsrat bezeichnet die Vorsitzende oder den Vorsitzenden und die
+Stellvertreterin oder den Stellvertreter.*
+1bis
 
 Die Vorsitzende oder der Vorsitzende kann bei Bedarf weitere Personen beiziehen.*
 2
@@ -460,53 +464,168 @@ Art. 17a*
 
 Zweck
 
-Das Koordinationsorgan berät Geschäfte von Relevanz für mehrere Spitalverbunde.
+Das Koordinationsorgan berät Geschäfte und fasst Beschlüsse von Relevanz für
+mehrere Spitalverbunde oder die Gruppe.*
 1
 
-Es führt und koordiniert verbundübergreifende Geschäfte, soweit diese nicht
-durch Gesetz und Statut dem Verwaltungsrat vorbehalten sind.
+Es führt und koordiniert verbundübergreifende Geschäfte für mehrere Spitalverbunde oder die Gruppe, soweit diese nicht durch Gesetz und Statut dem Verwaltungsrat vorbehalten sind. Es kann dem Verwaltungsrat Anträge stellen.*
 2
 
-Das Koordinationsorgan wirkt auf eine einheitliche Umsetzung der Vorgaben des
-Verwaltungsrates durch die Geschäftsleitungen hin.
+Das Koordinationsorgan wirkt auf eine einheitliche Umsetzung der Vorgaben
+des Verwaltungsrates durch die Geschäftsleitungen hin.
 3
 
 4
 
-Beschlüsse werden, soweit dies möglich ist, im Konsens getroffen.
+…*
 
 Art. 18*
 
-8
-
 …
 
-320.30
 Art. 18a*
 
 Aufgaben
 
-Das Koordinationsorgan stellt die Umsetzung der gemeinsamen Strategie der
-Spitalverbunde im Rahmen der Vorgaben des Verwaltungsrates sicher.
+Das Koordinationsorgan stellt die Umsetzung der Gruppenstrategie im Rahmen
+der Vorgaben des Verwaltungsrates sicher.*
 1
 
-Es ist unter Vorbehalt der Zuständigkeiten des Verwaltungsrates zuständig für die
-Führung operativer Geschäfte, die mehrere oder alle Spitalverbunde betreffen.
+8
+
+320.30
+Es ist unter Vorbehalt der Zuständigkeiten des Verwaltungsrates zuständig für
+die Führung operativer Geschäfte, die mehrere Spitalverbunde oder die Gruppe
+betreffen.*
+2
+
+Es stellt im Rahmen von Kooperationsvereinbarungen die operative Führung
+von Kooperationen sicher.*
+2bis
+
+3
+
+…*
+
+Der Verwaltungsrat weist dem Koordinationsorgan im Geschäftsreglement weitere Aufgaben zu und legt in einem Funktionendiagramm die Detailkompetenzen
+fest.*
+4
+
+Art. 18b*
+1
+
+Sitzungsordnung
+a) Einberufung
+
+Die oder der Vorsitzende beruft die Sitzungen ein.
+
+Sie oder er stellt den Mitgliedern des Koordinationsorgans und der Verwaltungsratspräsidentin oder dem Verwaltungsratspräsidenten die Traktandenliste zu.
+2
+
+Die Einberufung kann unter Angabe der zu behandelnden Traktanden verlangen:
+a) die Vertretung eines Spitalverbundes;
+b) die Verwaltungsratspräsidentin oder der Verwaltungsratspräsident.
+3
+
+Art. 18c*
+
+b) Beschlussfähigkeit
+
+Das Koordinationsorgan ist beschlussfähig, wenn alle Spitalverbunde vertreten
+sind.
+1
+
+Bei Verhinderung der oder des Vorsitzenden der Geschäftsleitung der Spitalregion Rheintal Werdenberg Sarganserland, des Spitals Linth oder der Spitalregion
+Fürstenland Toggenburg nimmt die Stellvertreterin oder der Stellvertreter an der
+Sitzung teil.
+2
+
+Bei Verhinderung der oder des Vorsitzenden und der Stellvertreterin oder des
+Stellvertreters der Geschäftsleitung des Spitalverbundes Kantonsspital St.Gallen
+nimmt eine von der Geschäftsleitung des Spitalverbundes Kantonsspital St.Gallen
+bezeichnete Stellvertretung an der Sitzung teil.
+3
+
+Art. 18d*
+
+c) Beschlussfassung
+
+Beschlüsse werden, soweit möglich, im Konsens gefasst. Im Fall einer Abstimmung kommt ein Beschluss zustande, wenn alle Spitalverbunde zustimmen.
+Stimmenthaltung ist unzulässig.
+1
+
+9
+
+320.30
+Kommt ein Beschluss infolge Ablehnung durch lediglich einen einzigen Spitalverbund nicht zustande, können die drei zustimmenden Spitalverbunde gemeinsam das Geschäft dem Verwaltungsrat zur Beschlussfassung unterbreiten.
+2
+
+Art. 18e*
+
+d) Teilnahme der Verwaltungsratspräsidentin oder des Verwaltungsratspräsidenten
+
+Die Verwaltungsratspräsidentin oder der Verwaltungsratspräsident nimmt an
+den Sitzungen des Koordinationsorgans teil:
+a) aus eigenem Entschluss;
+b) auf Beschluss des Verwaltungsrates.
+1
+
+Sie oder er kann auf Ersuchen der oder des Vorsitzenden der Geschäftsleitung eines Spitalverbundes teilnehmen.
 2
 
 3
 
-Das Koordinationsorgan kann dem Verwaltungsrat Anträge stellen.
-
-Der Verwaltungsrat weist dem Koordinationsorgan im Geschäftsreglement weitere Aufgaben zu und legt in einem Funktionendiagramm die Detailkompetenzen
-fest. Der Verwaltungsrat kann dem Koordinationsorgan namentlich die operative
-Führung von Kooperationen oder gemeinsamen Organisationseinheiten der
-Spitalverbunde übertragen.
-4
+Sie oder er nimmt mit beratender Stimme teil.
 
 Art. 19*
 
 …
+
+bbis) Kooperationsvereinbarungen*
+Art. 19a*
+
+(2.2.2bis.)
+
+Kooperationsvereinbarungen
+a) Gegenstand und Abschluss
+
+Kooperationsvereinbarungen regeln die auf die wirtschaftliche und wirksame
+Umsetzung des Leistungsauftrags nach Art. 3 Abs. 1 dieses Erlasses ausgerichtete
+Zusammenarbeit:
+a) unter den Spitalverbunden;
+b) zwischen einzelnen Spitalverbunden und Dritten;
+c) zwischen der Gruppe und Dritten.
+1
+
+Sie werden von den Geschäftsleitungen der beteiligten Spitalverbunde abgeschlossen.
+2
+
+Der Abschluss bedarf der Genehmigung:
+a) des Koordinationsorgans, wenn die Kooperationsvereinbarung grundlegende
+Bereiche des Leistungsauftrags nach Art. 3 Abs. 1 dieses Erlasses betrifft;
+b) des Verwaltungsrates auf Antrag des Koordinationsorgans, wenn die Kooperationsvereinbarung:
+1. grundlegende Bereiche des Leistungsauftrags nach Art. 3 Abs. 1 dieses Erlasses betrifft und
+2. von strategischer Bedeutung oder politischer Tragweite ist.
+3
+
+10
+
+320.30
+Art. 19b*
+
+b) Errichtung gemeinsamer Organisationseinheiten
+
+Schliessen Spitalverbunde unter sich oder mit Dritten Kooperationsvereinbarungen ab, in denen sie gemeinsame Organisationseinheiten errichten, setzen sie in
+der Vereinbarung einen Steuerungsausschuss ein.
+1
+
+Der Steuerungsausschuss ist zuständig für:
+a) die Wahl der operativen Leitung;
+b) unter Vorbehalt der Zuständigkeiten der Spitalverbunde:
+1. die Beschlussfassung über das Budget;
+2. die Genehmigung der Jahresrechnung;
+c) die Behandlung von weiteren in der Vereinbarung festgelegten Geschäften.
+2
 
 c) Geschäftsleitungen
 Art. 20
@@ -542,9 +661,6 @@ anderen Mitglied der Geschäftsleitung kollektiv zu zweien.
 Der Verwaltungsrat kann im Organisationsreglement abweichende Zeichnungsberechtigungen vorsehen.*
 2
 
-9
-
-320.30
 Art. 22
 
 Stellvertretung von Geschäftsleitungsmitgliedern
@@ -556,6 +672,9 @@ sachgemäss nach Art. 14 dieses Statuts.
 Die Geschäftsleitung bestimmt über die Stellvertretung der übrigen Geschäftsleitungsmitglieder.
 2
 
+11
+
+320.30
 d) Revisionsstelle
 Art. 23
 
@@ -564,7 +683,7 @@ Art. 23
 Kantonale Finanzkontrolle
 
 Revisionsstelle ist die kantonale Finanzkontrolle. Sie prüft das Rechnungswesen
-und die Jahresrechnung der Spitalverbunde. 18
+und die Jahresrechnung der Spitalverbunde. 17
 1
 
 Art. 24
@@ -593,7 +712,7 @@ Die oder der Vorsitzende des Verwaltungsrates wählt die weiteren Mitarbeitenden
 
 3
 
-Die Anstellung richtet sich nach dem kantonalen Personalrecht19.*
+Die Anstellung richtet sich nach dem kantonalen Personalrecht 18.*
 
 Art. 26
 
@@ -604,24 +723,25 @@ Verwaltungsrates und des Koordinationsorgans.
 1
 
 Die Geschäftsstelle:
-a) bereitet die Sitzungen des Verwaltungsrates und des Koordinationsorgans vor;
+a) bereitet die Sitzungen des Verwaltungsrates und des Koordinationsorgans
+vor;
 b) führt das Protokoll bei den Sitzungen;
+c)* sorgt zeitgerecht für die interne Kommunikation der Beschlüsse.
 2
 
-18
-19
+Der Verwaltungsrat und die oder der Vorsitzende des Verwaltungsrates können
+der Geschäftsstelle weitere Aufgaben übertragen.*
+3
 
-10
+17
+18
+
+12
 
 Art. 8 des G über die Spitalverbunde, sGS 320.2.
 Personalgesetz, sGS 143.1, und Personalverordnung, sGS 143.11.
 
 320.30
-c)* sorgt zeitgerecht für die interne Kommunikation der Beschlüsse.
-Der Verwaltungsrat und die oder der Vorsitzende des Verwaltungsrates können
-der Geschäftsstelle weitere Aufgaben übertragen.*
-3
-
 Art. 26a*
 
 Auslagerung von Aufgaben
@@ -669,10 +789,6 @@ Anlehnung an das Schweizerische Obligationenrecht (insbesondere Art. 662a ff.)
 sowie die allgemein anerkannten kaufmännischen und branchenüblichen Grundsätze geführt.
 1
 
-11
-
-320.30
-
 IV. Übrige Bestimmungen
 1. Geschäftsreglement*
 Art. 30a*
@@ -685,7 +801,10 @@ Ausführungsbestimmungen
 Der Verwaltungsrat erlässt für den Verwaltungsrat, die Ausschüsse, das Koordinationsorgan und die unterstützenden und beratenden Gremien ein Geschäftsreglement.
 1
 
-Das Geschäftsreglement enthält insbesondere Ausführungsbestimmungen über:
+13
+
+320.30
+Das Geschäftsreglement enthält unter Vorbehalt besonderer Bestimmungen dieses Erlasses insbesondere Ausführungsbestimmungen über:*
 a) die Einberufung der Sitzungen;
 b) die Sitzungsordnung;
 c) die Beschlussfassung, die Präsidialverfügungen und das Verfahren für Zirkulationsbeschlüsse;
@@ -693,7 +812,7 @@ d) die Ausstandspflichten;
 e) die Protokollierung.
 2
 
-Das Gesetz über die Verwaltungsrechtpflege vom 16. Mai 196520 wird sachgemäss
+Das Gesetz über die Verwaltungsrechtpflege vom 16. Mai 196519 wird sachgemäss
 angewendet.
 3
 
@@ -704,18 +823,20 @@ Grundsätze der Sitzungsordnung*
 Die Organe werden von ihrer oder ihrem Vorsitzenden einberufen. Jedes Mitglied kann unter Angabe von Gründen von der oder dem Vorsitzenden die Einberufung einer Sitzung verlangen.*
 1
 
-Das Organ ist beschlussfähig, wenn die absolute Mehrheit der Mitglieder anwesend ist. Jedes Mitglied ist zur Stimmabgabe verpflichtet.*
+Das Organ ist beschlussfähig, wenn die absolute Mehrheit der Mitglieder anwesend ist. Stimmenthaltung ist unzulässig.*
 2
 
-Beschlüsse werden mit der absoluten Mehrheit der abgegebenen Stimmen gefasst.
-Bei Stimmengleichheit zählt die Stimme der oder des Vorsitzenden doppelt. Das
-Geschäftsreglement kann für das Koordinationsorgan abweichende Stimmrechtsbestimmungen vorsehen.*
+Beschlüsse werden mit der absoluten Mehrheit der abgegebenen Stimmen gefasst. Bei Stimmengleichheit zählt die Stimme der oder des Vorsitzenden doppelt.*
 3
 
 Über die Verhandlungen und Beschlüsse wird Protokoll geführt. Es wird von der
 oder dem Vorsitzenden und von der Protokollführerin oder vom Protokollführer
 unterzeichnet.*
 4
+
+Vorbehalten bleiben die Bestimmungen dieses Erlasses über die Sitzungsordnung
+des Koordinationsorgans.*
+5
 
 Art. 32*
 
@@ -725,17 +846,17 @@ Art. 33*
 
 …
 
-20
-
-12
-
-sGS 951.1.
-
-320.30
 Art. 34*
 
 …
 
+19
+
+14
+
+sGS 951.1.
+
+320.30
 2. Bekanntmachungen und anwendbares Recht
 Art. 35
 
@@ -744,7 +865,7 @@ Art. 35
 Bekanntmachungen
 
 Publikationsorgan der Spitalverbunde für öffentliche Bekanntmachungen ist das
-Amtsblatt des Kantons St.Gallen und für öffentliche Beschaffungen soweit vorgeschrieben zusätzlich das SIMAP.21
+Amtsblatt des Kantons St.Gallen und für öffentliche Beschaffungen soweit vorgeschrieben zusätzlich das SIMAP.20
 1
 
 Auf den Internetseiten jedes Spitalverbundes werden wenigstens veröffentlicht:
@@ -757,11 +878,11 @@ Art. 36
 Rechtspflege und Verantwortlichkeit
 
 Auf die Organe, die unterstützenden Gremien und die Angestellten der Spitalverbunde ist das st.gallische Recht anwendbar, namentlich:
-a) das Verantwortlichkeitsgesetz22 für die Haftung;
-b) das Disziplinargesetz23 für die disziplinarische Verantwortlichkeit. Der Verwaltungsrat wählt eine ständige Disziplinarkommission von drei Mitgliedern.
+a) das Verantwortlichkeitsgesetz21 für die Haftung;
+b) das Disziplinargesetz 22 für die disziplinarische Verantwortlichkeit. Der Verwaltungsrat wählt eine ständige Disziplinarkommission von drei Mitgliedern.
 Die oder der Vorsitzende darf nicht der öffentlichen Verwaltung angehören,
 ein Mitglied darf nicht Mitglied eines Organs eines Spitalverbundes sein;
-c) das Gesetz über die Verwaltungsrechtspflege 24, namentlich die Regeln über
+c) das Gesetz über die Verwaltungsrechtspflege 23, namentlich die Regeln über
 den Ausstand.
 1
 
@@ -772,14 +893,14 @@ Art. 37
 
 Vollzugsbeginn
 
-Dieses Statut wird nach Genehmigung der Regierung 25 ab 1. Januar 2006 angewendet.
+Dieses Statut wird nach Genehmigung der Regierung 24 ab 1. Januar 2006 angewendet.
 1
 
+20
 21
 22
 23
 24
-25
 
 Art. 17 und 36 der V über das öffentliche Beschaffungswesen, sGS 841.11.
 sGS 161.1.
@@ -787,18 +908,23 @@ sGS 161.3.
 sGS 951.1.
 Art. 6 Abs. 1 des G über die Spitalverbunde, sGS 320.2.
 
-13
+15
 
 320.30
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 3, Abs. 3
+Art. 4
 Art. 4a
 Art. 4b
+Art. 4b, Abs. 2
 Art. 5a
 Art. 6
 Art. 6, Abs. 1, a)
+Art. 9, Abs. 2, abis)
+Art. 9, Abs. 2, ater)
 Art. 9, Abs. 2, c)
 Art. 9, Abs. 2, e)
 Art. 9, Abs. 2, u)
@@ -806,81 +932,85 @@ Art. 9, Abs. 2, v)
 Art. 9, Abs. 3
 Art. 10, Abs. 1, a)
 Art. 10, Abs. 1, b)
+Art. 10, Abs. 1, b)
 Art. 10, Abs. 1, c)
 Art. 13, Abs. 1
 Art. 13, Abs. 2
 Art. 13, Abs. 3
 Art. 13a
 Art. 13b
+Art. 14, Abs. 1
+Art. 14, Abs. 2
+Art. 14, Abs. 3
 Art. 14a
+Art. 15, Abs. 1
 Art. 15, Abs. 1
 Art. 15, Abs. 2, a)
 Art. 15a
+Art. 15a, Abs. 1
 Art. 15b
+Art. 15b, Abs. 1
 Art. 15c
+Art. 15c, Abs. 1, a)
 Art. 16
 Art. 17, Abs. 1, a)
-Art. 17, Abs. 1, b)
-Art. 17, Abs. 1, c)
-Art. 17, Abs. 2
-Art. 17a
-Art. 18
-Art. 18a
-Art. 19
-Art. 20
-Art. 20, Abs. 1
-Art. 20a
-Art. 21, Abs. 2
 
-14
+16
 
 Änderungstyp
 Grunderlass
 eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 aufgehoben
-geändert
-geändert
-eingefügt
 eingefügt
 eingefügt
 aufgehoben
 eingefügt
-aufgehoben
-Artikeltitel geändert
+geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
 
 nGS-Fundstelle
 41-52
+2017-061
+2017-061
 2016-078
 2016-078
+2017-061
 2016-078
 45–46
 2016-078
+2017-061
+2017-061
 2016-078
 2016-078
 2016-078
@@ -888,36 +1018,41 @@ nGS-Fundstelle
 2016-078
 2016-078
 2016-078
+2017-061
 2016-078
 2016-078
 2016-078
 2016-078
 2016-078
 2016-078
+2017-061
+2017-061
+2017-061
 2016-078
 2016-078
+2017-061
 2016-078
 2016-078
+2017-061
 2016-078
+2017-061
 2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
+2017-061
 2016-078
 2016-078
 
 Erlassdatum
 11.05.2006
+06.04.2017
+06.04.2017
 27.05.2016
 27.05.2016
+06.04.2017
 27.05.2016
 18.02.2010
 27.05.2016
+06.04.2017
+06.04.2017
 27.05.2016
 27.05.2016
 27.05.2016
@@ -925,36 +1060,41 @@ Erlassdatum
 27.05.2016
 27.05.2016
 27.05.2016
+06.04.2017
 27.05.2016
 27.05.2016
 27.05.2016
 27.05.2016
 27.05.2016
 27.05.2016
+06.04.2017
+06.04.2017
+06.04.2017
 27.05.2016
 27.05.2016
+06.04.2017
 27.05.2016
 27.05.2016
+06.04.2017
 27.05.2016
+06.04.2017
 27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
+06.04.2017
 27.05.2016
 27.05.2016
 
 Vollzugsbeginn
 01.01.2006
+01.10.2017
+01.10.2017
 01.06.2016
 01.06.2016
+01.10.2017
 01.06.2016
 keine Angabe
 01.06.2016
+01.10.2017
+01.10.2017
 01.06.2016
 01.06.2016
 01.06.2016
@@ -962,43 +1102,62 @@ keine Angabe
 01.06.2016
 01.06.2016
 01.06.2016
+01.10.2017
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
+01.10.2017
+01.10.2017
+01.10.2017
 01.06.2016
 01.06.2016
+01.10.2017
 01.06.2016
 01.06.2016
+01.10.2017
 01.06.2016
+01.10.2017
 01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-
-2016-078
-2016-078
-2016-078
-
-27.05.2016
-27.05.2016
-27.05.2016
-
-01.06.2016
+01.10.2017
 01.06.2016
 01.06.2016
 
 320.30
 Bestimmung
+Art. 17, Abs. 1, a)
+Art. 17, Abs. 1, a), 1.
+Art. 17, Abs. 1, a), 2.
+Art. 17, Abs. 1, b)
+Art. 17, Abs. 1, b)
+Art. 17, Abs. 1, c)
+Art. 17, Abs. 1bis
+Art. 17, Abs. 2
+Art. 17a
+Art. 17a, Abs. 1
+Art. 17a, Abs. 2
+Art. 17a, Abs. 4
+Art. 18
+Art. 18a
+Art. 18a, Abs. 1
+Art. 18a, Abs. 2
+Art. 18a, Abs. 2bis
+Art. 18a, Abs. 3
+Art. 18a, Abs. 4
+Art. 18b
+Art. 18c
+Art. 18d
+Art. 18e
+Art. 19
+Gliederungstitel 2.2.2bis.
+Art. 19a
+Art. 19b
+Art. 20
+Art. 20, Abs. 1
+Art. 20a
+Art. 21, Abs. 2
 Art. 25, Abs. 1
 Art. 25, Abs. 2
 Art. 25, Abs. 3
@@ -1010,17 +1169,6 @@ Art. 27
 Art. 27
 Art. 27, Abs. 1
 Art. 27, Abs. 2
-Art. 28
-Gliederungstitel 4.1.
-Art. 30a
-Art. 31
-Art. 31, Abs. 1
-Art. 31, Abs. 2
-Art. 31, Abs. 3
-Art. 31, Abs. 4
-Art. 32
-Art. 33
-Art. 34
 
 Änderungstyp
 geändert
@@ -1029,24 +1177,136 @@ eingefügt
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 geändert
 geändert
 Artikeltitel geändert
 geändert
 geändert
-aufgehoben
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
+2017-061
+2017-061
+2017-061
+2016-078
+2017-061
+2016-078
+2017-061
+2016-078
+2016-078
+2017-061
+2017-061
+2017-061
+2016-078
+2016-078
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2016-078
+2017-061
+2017-061
+2017-061
+2016-078
+
+Erlassdatum
+06.04.2017
+06.04.2017
+06.04.2017
+27.05.2016
+06.04.2017
+27.05.2016
+06.04.2017
+27.05.2016
+27.05.2016
+06.04.2017
+06.04.2017
+06.04.2017
+27.05.2016
+27.05.2016
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+27.05.2016
+06.04.2017
+06.04.2017
+06.04.2017
+27.05.2016
+
+Vollzugsbeginn
+01.10.2017
+01.10.2017
+01.10.2017
+01.06.2016
+01.10.2017
+01.06.2016
+01.10.2017
+01.06.2016
+01.06.2016
+01.10.2017
+01.10.2017
+01.10.2017
+01.06.2016
+01.06.2016
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.06.2016
+01.10.2017
+01.10.2017
+01.10.2017
+01.06.2016
+
+2016-078
+2016-078
+2016-078
 2016-078
 2016-078
 2016-078
@@ -1057,7 +1317,9 @@ nGS-Fundstelle
 45–46
 2016-078
 
-Erlassdatum
+27.05.2016
+27.05.2016
+27.05.2016
 27.05.2016
 27.05.2016
 27.05.2016
@@ -1068,7 +1330,9 @@ Erlassdatum
 18.02.2010
 27.05.2016
 
-Vollzugsbeginn
+01.06.2016
+01.06.2016
+01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
@@ -1081,80 +1345,103 @@ keine Angabe
 
 2016-078
 2016-078
-2016-078
-2016-078
-2016-078
-2016-078
 
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
 27.05.2016
 27.05.2016
 
 01.06.2016
 01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
 
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
+17
 
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
+320.30
+Bestimmung
+Art. 28
+Gliederungstitel 4.1.
+Art. 30a
+Art. 30a, Abs. 2
+Art. 31
+Art. 31, Abs. 1
+Art. 31, Abs. 2
+Art. 31, Abs. 2
+Art. 31, Abs. 3
+Art. 31, Abs. 3
+Art. 31, Abs. 4
+Art. 31, Abs. 5
+Art. 32
+Art. 33
+Art. 34
 
 Änderungstyp
-Grunderlass
-geändert
+aufgehoben
 geändert
 eingefügt
-eingefügt
-eingefügt
 geändert
+Artikeltitel geändert
 geändert
 geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
-41-52
-45–46
-45–46
 2016-078
 2016-078
 2016-078
+2017-061
+2016-078
+
+Erlassdatum
+27.05.2016
+27.05.2016
+27.05.2016
+06.04.2017
+27.05.2016
+
+Vollzugsbeginn
+01.06.2016
+01.06.2016
+01.06.2016
+01.10.2017
+01.06.2016
+
+2016-078
+2016-078
+2017-061
+2016-078
+2017-061
+2016-078
+2017-061
 2016-078
 2016-078
 2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
+
+27.05.2016
+27.05.2016
+06.04.2017
+27.05.2016
+06.04.2017
+27.05.2016
+06.04.2017
+27.05.2016
+27.05.2016
+27.05.2016
+
+01.06.2016
+01.06.2016
+01.10.2017
+01.06.2016
+01.10.2017
+01.06.2016
+01.10.2017
+01.06.2016
+01.06.2016
+01.06.2016
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1172,11 +1459,31 @@ Erlassdatum
 27.05.2016
 27.05.2016
 27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+
+18
 
 Vollzugsbeginn
 01.01.2006
 keine Angabe
 keine Angabe
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
@@ -1204,20 +1511,68 @@ Art. 9, Abs. 2, v)
 Art. 9, Abs. 3
 Art. 10, Abs. 1, a)
 Art. 10, Abs. 1, b)
+Art. 10, Abs. 1, c)
+Art. 13, Abs. 1
+Art. 13, Abs. 2
+Art. 13, Abs. 3
+Art. 13a
+Art. 13b
+Art. 14a
+Art. 15, Abs. 1
+Art. 15, Abs. 2, a)
 
-15
+Änderungstyp
+Grunderlass
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+
+nGS-Fundstelle
+41-52
+45–46
+45–46
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
 
 320.30
 Erlassdatum
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
 27.05.2016
 27.05.2016
 27.05.2016
@@ -1246,26 +1601,8 @@ Vollzugsbeginn
 01.06.2016
 01.06.2016
 01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
 
 Bestimmung
-Art. 10, Abs. 1, c)
-Art. 13, Abs. 1
-Art. 13, Abs. 2
-Art. 13, Abs. 3
-Art. 13a
-Art. 13b
-Art. 14a
-Art. 15, Abs. 1
-Art. 15, Abs. 2, a)
 Art. 15a
 Art. 15b
 Art. 15c
@@ -1338,129 +1675,83 @@ Art. 30a
 Art. 31
 
 27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
 
 01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
 
 Art. 31, Abs. 1
-
-16
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-Artikeltitel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-Artikeltitel geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-
-nGS-Fundstelle
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-
-320.30
-Erlassdatum
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-
-Vollzugsbeginn
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-
-Bestimmung
 Art. 31, Abs. 2
 Art. 31, Abs. 3
 Art. 31, Abs. 4
 Art. 32
 Art. 33
 Art. 34
+Art. 3, Abs. 3
+Art. 4
+Art. 4b, Abs. 2
+Art. 9, Abs. 2, abis)
 
 Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
 geändert
 eingefügt
 eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
 
 nGS-Fundstelle
 2016-078
@@ -1469,5 +1760,218 @@ nGS-Fundstelle
 2016-078
 2016-078
 2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2017-061
+2017-061
+2017-061
+2017-061
 
-17
+19
+
+320.30
+Erlassdatum
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+
+20
+
+Vollzugsbeginn
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+
+Bestimmung
+Art. 9, Abs. 2, ater)
+Art. 10, Abs. 1, b)
+Art. 14, Abs. 1
+Art. 14, Abs. 2
+Art. 14, Abs. 3
+Art. 15, Abs. 1
+Art. 15a, Abs. 1
+Art. 15b, Abs. 1
+Art. 15c, Abs. 1, a)
+Art. 17, Abs. 1, a)
+Art. 17, Abs. 1, a), 1.
+Art. 17, Abs. 1, a), 2.
+Art. 17, Abs. 1, b)
+Art. 17, Abs. 1bis
+Art. 17a, Abs. 1
+Art. 17a, Abs. 2
+Art. 17a, Abs. 4
+Art. 18a, Abs. 1
+Art. 18a, Abs. 2
+Art. 18a, Abs. 2bis
+Art. 18a, Abs. 3
+Art. 18a, Abs. 4
+Art. 18b
+Art. 18c
+Art. 18d
+Art. 18e
+Gliederungstitel 2.2.2bis.
+Art. 19a
+Art. 19b
+Art. 30a, Abs. 2
+Art. 31, Abs. 2
+Art. 31, Abs. 3
+Art. 31, Abs. 5
+
+Änderungstyp
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
