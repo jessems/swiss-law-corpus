@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "741.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/72697/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/185338/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14389"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 741.1
 
 Energiegesetz
-vom 26. Mai 2000 (Stand 1. Januar 2015)
+vom 26. Mai 2000 (Stand 1. Oktober 2017)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 19. Oktober 19991 Kenntnis genommen
@@ -61,14 +61,14 @@ nGS 36–56
 
 741.1
 Art. 2
-1
 
-Die Planung der Energieversorgung richtet sich nach dem Baugesetz.
+Planung
+
+Die Planung der Energieversorgung richtet sich nach dem Planungs- und Baugesetz vom 5. Juli 20163.*
+1
 
 Art. 2a*
 1
-
-Planung
 
 Energiekonzept
 a) Kanton
@@ -119,7 +119,11 @@ Kanton und politische Gemeinde können zu Planungszwecken und im Rahmen
 von Förderungsprogrammen Erhebungen über den Energieverbrauch durchführen.
 1
 
+3
+
 2
+
+sGS 731.1.
 
 741.1
 
@@ -136,9 +140,8 @@ a) Grundsatz
 Neubauten und Umbauten erfüllen die Anforderungen an eine sparsame und rationelle Energieverwendung.
 1
 
-Die Regierung regelt die Anforderungen und deren Nachweis durch Verordnung.
-Sie berücksichtigt den Stand der Technik und die Wirtschaftlichkeit. Sie kann insbesondere Energiekennzahlen vorschreiben sowie Normen, Empfehlungen und
-Richtlinien privater Vereinigungen verbindlich erklären.
+Die Regierung regelt die Anforderungen und deren Nachweis durch Verordnung. Sie berücksichtigt den Stand der Technik und die Wirtschaftlichkeit. Sie
+kann insbesondere Energiekennzahlen vorschreiben sowie Normen, Empfehlungen und Richtlinien privater Vereinigungen verbindlich erklären.
 2
 
 Kein Nachweis ist erforderlich bei Umbauten und Umnutzungen, wenn die voraussichtlichen Baukosten höchstens Fr. 200 000.– und gleichzeitig höchstens
@@ -153,8 +156,9 @@ Art. 5
 
 b) nicht erneuerbare Energien
 
-Neubauten werden so ausgerüstet, dass höchstens 80 Prozent des zulässigen Energiebedarfs für Heizung und Warmwasser mit nicht erneuerbaren Energien gedeckt
-sind.
+Neubauten werden so ausgerüstet, dass höchstens 80 Prozent des zulässigen
+Energiebedarfs für Heizung und Warmwasser mit nicht erneuerbaren Energien
+gedeckt sind.
 1
 
 2
@@ -190,15 +194,13 @@ Art. 8*
 Wärmekostenabrechnung
 a) Einrichtungen
 
-Einrichtungen für die Erfassung des individuellen Wärmeverbrauchs für Heizung
-und Warmwasser werden erstellt:
+Einrichtungen für die Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser werden erstellt:
 a) ab sieben Nutzeinheiten in neuen Einzelbauten und Gebäudegruppen mit
 zentraler Wärmeversorgung;
 b) ab neun Nutzeinheiten in bestehenden Einzelbauten bei der Gesamterneuerung des Heizungs- und Warmwassersystems.
 1
 
-Wird von wenigstens einer Baute einer bestehenden Gebäudegruppe die Gebäudehülle zu mehr als drei Vierteln erneuert, wird der Heizwärmeverbrauch für jedes
-Gebäude gesondert ermittelt und abgerechnet.
+Wird von wenigstens einer Baute einer bestehenden Gebäudegruppe die Gebäudehülle zu mehr als drei Vierteln erneuert, wird der Heizwärmeverbrauch für jedes Gebäude gesondert ermittelt und abgerechnet.
 2
 
 Die Regierung regelt die Ausnahmen von der Pflicht zur Erstellung der Einrichtungen durch Verordnung.
@@ -226,7 +228,8 @@ a) bei Mehrfamilienhäusern, wenn das Heizverteilsystem erneuert wird;
 b) bei Einfamilienhäusern, wenn die Anlage zur Wärmeerzeugung ersetzt wird.
 2
 
-Die Einrichtung erlaubt es, die Raumlufttemperatur für jede Wohneinheit auf wenigstens zwei Stufen einzustellen.
+Die Einrichtung erlaubt es, die Raumlufttemperatur für jede Wohneinheit auf
+wenigstens zwei Stufen einzustellen.
 3
 
 2. Anlagen
@@ -260,9 +263,8 @@ Art. 12
 Thermische Elektrizitätserzeugungsanlagen
 
 Die zuständige Stelle des Kantons bewilligt:
-a) mit fossilen Brennstoffen betriebene Elektrizitätserzeugungsanlagen, wenn der
-Energiebedarf nicht mittels erneuerbarer Energien sinnvoll gedeckt werden
-kann und die Wärme fachgerecht und vollständig genutzt wird;
+a) mit fossilen Brennstoffen betriebene Elektrizitätserzeugungsanlagen, wenn
+der Energiebedarf nicht mittels erneuerbarer Energien sinnvoll gedeckt werden kann und die Wärme fachgerecht und vollständig genutzt wird;
 b) mit erneuerbaren Brennstoffen betriebene Elektrizitätserzeugungsanlagen,
 wenn die Wärme fachgerecht und weitgehend genutzt wird.
 1
@@ -378,7 +380,7 @@ Art. 16a*
 b) Finanzhilfen für energetische Gebäudesanierung
 
 Beiträge im Rahmen der Finanzhilfen des Bundes für die energetische Gebäudesanierung nach Art. 10 Abs. 1bis Bst. a des Bundesgesetzes über die Reduktion der
-CO2-Emissionen vom 8. Oktober 19993 werden nach Massgabe der zwischen
+CO2-Emissionen vom 8. Oktober 19994 werden nach Massgabe der zwischen
 Bund und Kanton festgelegten Programmvereinbarung ausgerichtet.
 1
 
@@ -396,7 +398,7 @@ Art. 18
 (4.)
 
 Grossverbraucher
-a) Begrif
+a) Begriff
 
 Als Grossverbraucher gilt, wer einen jährlichen Wärmeverbrauch von mehr als
 fünf Gigawattstunden oder einen jährlichen Elektrizitätsverbrauch von mehr als
@@ -412,8 +414,9 @@ Die zuständige Stelle des Kantons kann Grossverbraucher verpflichten, ihren
 Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsoptimierung zu treffen.
 1
 
-Die Vorschrift wird nicht angewendet auf Grossverbraucher, die sich verpflichten,
-Verbrauchsziele einzuhalten, welche die Regierung für die Entwicklung des Energieverbrauchs vorgibt. In diesen Fällen kann die Regierung von der Pflicht zur Einhaltung weiterer Vorschriften nach diesem Gesetz entbinden.
+Die Vorschrift wird nicht angewendet auf Grossverbraucher, die sich verpflichten, Verbrauchsziele einzuhalten, welche die Regierung für die Entwicklung des
+Energieverbrauchs vorgibt. In diesen Fällen kann die Regierung von der Pflicht
+zur Einhaltung weiterer Vorschriften nach diesem Gesetz entbinden.
 2
 
 Art. 20*
@@ -427,7 +430,7 @@ Sie kann Vereinbarungen aufheben, wenn die Verbrauchsziele nicht eingehalten
 werden.
 2
 
-3
+4
 
 SR 641.71.
 
@@ -438,25 +441,24 @@ Art. 21
 
 Anschluss an Energieanlagen
 
-Die politische Gemeinde kann in Überbauungs- und Gestaltungsplänen für umgrenzte Gebiete den Anschluss von Bauten und Anlagen an Energieanlagen vorschreiben, wenn diese einer rationellen und umweltschonenden Energieproduktion gerecht werden.
+Die politische Gemeinde kann in Sondernutzungsplänen für umgrenzte Gebiete
+den Anschluss von Bauten und Anlagen an Energieanlagen vorschreiben, wenn
+diese einer rationellen und umweltschonenden Energieproduktion gerecht werden.*
 1
 
 Sie kann für bestehende Bauten und Anlagen den Anschluss vorschreiben, wenn
 erhebliche Umbauten, insbesondere von Heizungsanlagen, vorgenommen werden.
 2
 
-Sie ordnet Voraussetzungen und Kostenverteilung des Anschlusses durch Reglement oder im Überbauungs- oder Gestaltungsplan, soweit die Beteiligten sich
-nicht durch privatrechtliche Vereinbarung einigen. Diese bedarf der Genehmigung
-des Rates.
+Sie ordnet Voraussetzungen und Kostenverteilung des Anschlusses durch Reglement oder im Sondernutzungsplan, soweit die Beteiligten sich nicht durch privatrechtliche Vereinbarung einigen. Diese bedarf der Genehmigung des Rates.*
 3
 
 Art. 22
 
 Gemeinsame Energieanlagen
 
-Die politische Gemeinde kann bei der Neuüberbauung umgrenzter Gebiete im
-Überbauungs- oder Gestaltungsplan die Errichtung gemeinsamer Energieanlagen
-vorschreiben, wenn diese einer rationellen und umweltschonenden Energieproduktion gerecht werden.
+Die politische Gemeinde kann bei der Neuüberbauung umgrenzter Gebiete
+im Sondernutzungsplan die Errichtung gemeinsamer Energieanlagen vorschreiben, wenn diese einer rationellen und umweltschonenden Energieproduktion gerecht werden.*
 1
 
 Art. 22a*
@@ -543,7 +545,8 @@ Art. 26c*
 b) Gemeinde
 
 Der Rat der politischen Gemeinde kann dem nach Art. 26b Abs. 1 dieses Erlasses
-bezeichneten Dritten die Zuständigkeit zum Erlass von Verfügungen über die Ausrichtung von Gemeindebeiträgen im Rahmen des Förderungsprogramms der
+bezeichneten Dritten die Zuständigkeit zum Erlass von Verfügungen über die
+Ausrichtung von Gemeindebeiträgen im Rahmen des Förderungsprogramms der
 Gemeinde übertragen.
 1
 
@@ -604,7 +607,7 @@ b) gegen eine Bewilligung verstösst.
 Art. 31
 1
 
-Das Energiegesetz vom 9. November 19894 wird aufgehoben.
+Das Energiegesetz vom 9. November 19895 wird aufgehoben.
 
 Art. 32
 1
@@ -615,7 +618,7 @@ Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-4
+5
 
 10
 
@@ -628,6 +631,7 @@ Bestimmung
 Erlass
 Art. 1
 Art. 1a
+Art. 2, Abs. 1
 Art. 2a
 Art. 2b
 Art. 2c
@@ -651,6 +655,9 @@ Art. 16a
 Art. 17
 Art. 19
 Art. 20
+Art. 21, Abs. 1
+Art. 21, Abs. 3
+Art. 22, Abs. 1
 Art. 22a
 Art. 23
 Art. 23a
@@ -661,12 +668,12 @@ Art. 26b
 Art. 26c
 Art. 27
 Art. 28
-Art. 30
 
 Änderungstyp
 Grunderlass
 geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -690,6 +697,9 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -700,12 +710,12 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
-geändert
 
 nGS-Fundstelle
 36–56
 44–117
 44–117
+2017-049
 44–117
 44–117
 44–117
@@ -729,6 +739,9 @@ nGS-Fundstelle
 47–144
 43–34
 43–34
+2017-049
+2017-049
+2017-049
 44–117
 39–122
 44–117
@@ -739,12 +752,12 @@ nGS-Fundstelle
 47–144
 43–34
 44–117
-42–30
 
 Erlassdatum
 26.05.2000
 28.07.2009
 28.07.2009
+05.07.2016
 28.07.2009
 28.07.2009
 28.07.2009
@@ -768,6 +781,9 @@ Erlassdatum
 24.04.2012
 20.11.2007
 20.11.2007
+05.07.2016
+05.07.2016
+05.07.2016
 28.07.2009
 29.06.2004
 28.07.2009
@@ -778,12 +794,12 @@ Erlassdatum
 24.04.2012
 20.11.2007
 28.07.2009
-21.11.2006
 
 Vollzugsbeginn
 01.07.2001
 keine Angabe
 keine Angabe
+01.10.2017
 keine Angabe
 keine Angabe
 keine Angabe
@@ -807,6 +823,9 @@ keine Angabe
 01.11.2012
 keine Angabe
 keine Angabe
+01.10.2017
+01.10.2017
+01.10.2017
 keine Angabe
 keine Angabe
 keine Angabe
@@ -815,13 +834,25 @@ keine Angabe
 01.11.2012
 01.11.2012
 01.11.2012
-keine Angabe
 keine Angabe
 keine Angabe
 
 11
 
 741.1
+Bestimmung
+Art. 30
+
+Änderungstyp
+geändert
+
+nGS-Fundstelle
+42–30
+
+Erlassdatum Vollzugsbeginn
+21.11.2006
+keine Angabe
+
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 26.05.2000
@@ -861,6 +892,7 @@ Erlassdatum
 18.05.2014
 18.05.2014
 18.05.2014
+05.07.2016
 
 12
 
@@ -902,6 +934,7 @@ keine Angabe
 01.01.2015
 01.01.2015
 01.01.2015
+01.10.2017
 
 Bestimmung
 Erlass
@@ -941,6 +974,7 @@ Art. 16, Abs. 2
 Art. 16, Abs. 2, 4.
 Art. 16, Abs. 2bis
 Art. 16, Abs. 2ter
+Art. 2, Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -980,6 +1014,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 nGS-Fundstelle
 36–56
@@ -1019,3 +1054,32 @@ nGS-Fundstelle
 2014-073
 2014-073
 2014-073
+2017-049
+
+741.1
+Erlassdatum
+05.07.2016
+05.07.2016
+05.07.2016
+
+Vollzugsbeginn
+01.10.2017
+01.10.2017
+01.10.2017
+
+Bestimmung
+Art. 21, Abs. 1
+Art. 21, Abs. 3
+Art. 22, Abs. 1
+
+Änderungstyp
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2017-049
+2017-049
+2017-049
+
+13
