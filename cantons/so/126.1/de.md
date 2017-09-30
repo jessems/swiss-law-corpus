@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2016-06-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/4527/show_as_json"
+version: "2017-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/4629/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über das Staatspersonal
 
-Vom 27.09.1992 (Stand 01.06.2016)
+Vom 27.09.1992 (Stand 01.10.2017)
 
 Der Kantonsrat von Solothurn
 
@@ -42,6 +42,12 @@ beschliesst:
 <sup>5</sup> Auf nebenamtliche staatliche Fachgremien findet das Gesetz Anwendung, soweit dies ausdrücklich bestimmt ist.
 
 <sup>6</sup> …\*
+
+###### § 2<sup>bis</sup>\* Zuständigkeit Vollzug Pensionskasse Kanton Solothurn
+
+<sup>1</sup> Das oberste Organ der Pensionskasse Kanton Solothurn ist in Bezug auf das Dienstverhältnis zu ihrem Personal für den Vollzug des Gesetzes zuständig, wo das Gesetz dieses dazu ermächtigt.
+
+<sup>2</sup> Die Kompetenz kann von diesem im Rahmen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^4] delegiert werden.
 
 ###### § 3 Subsidiäres Recht
 
@@ -101,7 +107,7 @@ beschliesst:
 
 ###### § 13\* Infrastruktur
 
-<sup>1</sup> Der Kantonsrat bewilligt die zur ordnungsgemässen Erfüllung der staatlichen Aufgaben nötigen Ausgaben für das Personal, die Räumlichkeiten und die Einrichtungen nach den Vorschriften des Gesetzes über die wirkungsorientierte Verwaltungsführung vom 3. September 2003[^4]. Für den Bau von Verwaltungsgebäuden und die Beteiligung an solchen Bauten bleiben die Vorschriften über das Finanzreferendum vorbehalten.
+<sup>1</sup> Der Kantonsrat bewilligt die zur ordnungsgemässen Erfüllung der staatlichen Aufgaben nötigen Ausgaben für das Personal, die Räumlichkeiten und die Einrichtungen nach den Vorschriften des Gesetzes über die wirkungsorientierte Verwaltungsführung vom 3. September 2003[^5]. Für den Bau von Verwaltungsgebäuden und die Beteiligung an solchen Bauten bleiben die Vorschriften über das Finanzreferendum vorbehalten.
 
 # 2. Das öffentliche Dienstverhältnis
 
@@ -153,7 +159,7 @@ beschliesst:
 
 <sup>1</sup> Der Kantonsrat wählt ausser den in der Kantonsverfassung genannten Personen den Ratssekretär oder die Ratssekretärin.
 
-<sup>2</sup> Der Regierungsrat ist Anstellungsbehörde.
+<sup>2</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> ist Anstellungsbehörde.\*
 
 <sup>3</sup> Der Regierungsrat kann Anstellungen an die Departemente, an das Personalamt oder an die Solothurner Spitäler AG delegieren.\*
 
@@ -278,6 +284,7 @@ beschliesst:
 
 - a) der Kantonsrat gegenüber Mitgliedern des Regierungsrates oder der letztinstanzlichen kantonalen Gerichte, gegenüber dem Staatsschreiber oder der Staatsschreiberin sowie gegenüber dem Ratssekretär oder der Ratssekretärin;
 - a<sup>bis</sup>)\* die Gerichtsverwaltungskommission gegenüber den Mitgliedern der Amtsgerichte und der unterinstanzlichen kantonalen Gerichte sowie gegenüber dem Personal der Gerichte.
+- a<sup>ter</sup>)\* das zuständige Organ oder der Direktor oder die Direktorin der Pensionskasse Kanton Solothurn gegenüber dem Personal der Pensionskasse Kanton Solothurn;
 - b) der Regierungsrat gegenüber allen übrigen Staatsbediensteten; er kann diese Kompetenz an die Anstellungsbehörde delegieren.
 
 <sup>5</sup> Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz.
@@ -294,6 +301,8 @@ beschliesst:
 
 <sup>1</sup> Das Dienstverhältnis der Beamten und Beamtinnen und der Angestellten endet mit dem Erreichen der vom Regierungsrat festgesetzten Altersgrenze.
 
+<sup>2</sup> Absatz 1 findet auf die Pensionskasse Kanton Solothurn keine Anwendung.\*
+
 ###### § 32\* Disziplinarische Entlassung eines Beamten oder einer Beamtin
 
 <sup>1</sup> Für die disziplinarische Entlassung gilt das Verantwortlichkeitsgesetz.
@@ -302,7 +311,7 @@ beschliesst:
 
 <sup>1</sup> Wenn das Gericht die Auflösung des Anstellungsverhältnisses als missbräuchlich beurteilt hat und eine Weiterbeschäftigung am bisherigen Arbeitsplatz oder an einem andern möglichst gleichwertigen Arbeitsplatz nicht möglich ist, hat der oder die Angestellte Anspruch auf eine Entschädigung von mindestens sechs Monatslöhnen und höchstens einem Jahreslohn.
 
-<sup>2</sup> Der Regierungsrat kann eine Abgangsentschädigung von höchstens einem Jahreslohn zusprechen:
+<sup>2</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> kann eine Abgangsentschädigung von höchstens einem Jahreslohn zusprechen:\*
 
 - a) wenn die Zuweisung eines andern Arbeitsbereiches nach § 27 Absatz 4 Buchstabe a nicht möglich ist;
 - b) ausnahmsweise und soweit es im Interesse des Kantons liegt, wenn ein Anstellungsverhältnis im gegenseitigen Einvernehmen beendet wird.
@@ -316,7 +325,7 @@ beschliesst:
 
 Einzelheiten regelt der Regierungsrat in der Verordnung.
 
-<sup>4</sup> Wer eine Rente wegen unverschuldeter Entlassung oder Nichtwiederwahl nach den Statuten der Kantonalen Pensionskasse Solothurn vom 3. Juni 1992 beansprucht, hat keinen Anspruch auf eine Abgangsentschädigung nach den Absätzen 1 und 2.
+<sup>4</sup> …\*
 
 ## 2.3. Inhalt des Dienstverhältnisses
 
@@ -334,6 +343,8 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 
 <sup>1</sup> Der Regierungsrat bestimmt die Arbeitszeit. Bei ausserordentlicher Geschäftslast kann er vorübergehend Überzeit anordnen.
 
+<sup>2</sup> Absatz 1 findet auf die Pensionskasse Kanton Solothurn keine Anwendung.\*
+
 ###### § 37\* Wohnsitzpflicht
 
 <sup>1</sup> Beamte und Beamtinnen sind verpflichtet, im Kanton Wohnsitz zu nehmen. Aus wichtigen privaten Gründen kann der Regierungsrat Ausnahmen bewilligen.
@@ -348,7 +359,7 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 
 <sup>3</sup> Das Amtsgeheimnis gilt auch für die Mitglieder nebenamtlicher staatlicher Fachgremien.
 
-<sup>4</sup> Dem Amtsgeheimnis unterliegen Informationen nicht, die nach dem Informations- und Datenschutzgesetz[^5] öffentlich zugänglich sind.\*
+<sup>4</sup> Dem Amtsgeheimnis unterliegen Informationen nicht, die nach dem Informations- und Datenschutzgesetz[^6] öffentlich zugänglich sind.\*
 
 ###### § 39 Aussage vor Gericht
 
@@ -359,6 +370,8 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 <sup>3</sup> Das gleiche gilt für gerichtliche Aufforderungen zur Herausgabe von Verwaltungsakten.
 
 <sup>4</sup> Der Regierungsrat kann die Ermächtigung an die zuständigen Departemente und an die Solothurner Spitäler AG delegieren.\*
+
+<sup>4<sup>bis</sup></sup> Die Ermächtigung von Angestellten der Pensionskasse Kanton Solothurn obliegt dem zuständigen Organ nach § 2<sup>bis</sup>.\*
 
 <sup>5</sup> Die Spezialgesetzgebung bleibt vorbehalten.
 
@@ -399,7 +412,7 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 
 <sup>1</sup> Staatsbedienstete haben Anspruch auf eine Besoldung, die ihren Aufgaben, den damit verbundenen Anforderungen und Verantwortlichkeiten sowie ihrer Leistung entspricht.
 
-<sup>2</sup> Der Regierungsrat regelt
+<sup>2</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> regelt\*
 
 - a) die Besoldungen;
 - b) die Ausrichtung von Dienstalters-, Sozial- und Teuerungszulagen;
@@ -414,7 +427,7 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 
 ###### § 45<sup>bis</sup>\* Gesamtarbeitsvertrag
 
-<sup>1</sup> Der Regierungsrat kann mit den Personalverbänden für das Staatspersonal einen Gesamtarbeitsvertrag (GAV) abschliessen. Die Personalverbände können die Aufnahme von Verhandlungen beantragen. Die beim Abschluss des GAV geltenden minimalen Grundbesoldungen nach den kantonsrätlichen Besoldungsverordnungen dürfen im GAV nicht unterschritten werden.
+<sup>1</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> kann mit den Personalverbänden für das Staatspersonal einen Gesamtarbeitsvertrag (GAV) abschliessen. Die Personalverbände können die Aufnahme von Verhandlungen beantragen. Die beim Abschluss des GAV geltenden minimalen Grundbesoldungen nach den kantonsrätlichen Besoldungsverordnungen dürfen im GAV nicht unterschritten werden.\*
 
 <sup>2</sup> Der GAV gilt grundsätzlich für sämtliches Personal. Der Regierungsrat kann Funktionen oder Personen vom Gesamtarbeitsvertrag ausnehmen.
 
@@ -438,11 +451,11 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 
 <sup>1</sup> Die Verjährung von Forderungen aus dem Dienstverhältnis richtet sich nach den Artikeln 127 und 128 OR.
 
-###### § 46\* Alters-, Invaliden- und Hinterlassenenvorsorge
+###### § 46\* Berufliche Vorsorge\*
 
-<sup>1</sup> Der Regierungsrat ordnet die berufliche Alters-, Invaliden- und Hinterlassenenvorsorge für das Staatspersonal. Er errichtet zu diesem Zweck eine selbständige oder unselbständige öffentlich-rechtliche Anstalt; in den Statuten können beschränkte Kompetenzen zur selbständigen Regelung an Anstaltsorgane übertragen werden.
+<sup>1</sup> Der Kanton versichert die Arbeitnehmer und Arbeitnehmerinnen gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod.\*
 
-<sup>2</sup> Der Kantonsrat ordnet auf Antrag der Finanzkommission die berufliche Alters-, Invaliden- und Hinterlassenenfürsorge für die Mitglieder des Regierungsrates.\*
+<sup>2</sup> …\*
 
 ###### § 47 Anspruch auf Lohnfortzahlung\*
 
@@ -453,7 +466,7 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 
 <sup>2</sup> Während krankheits- oder unfallbedingten Absenzen besteht kein Anspruch auf die Ausrichtung von Zulagen für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten oder Sondereinsätze. Der Anspruch auf Lohnfortzahlung kann gekürzt werden, wenn der Arbeitnehmer oder die Arbeitnehmerin die Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt hat.\*
 
-<sup>3</sup> Der Regierungsrat regelt den Anspruch auf Lohnfortzahlung für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.\*
+<sup>3</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> regelt den Anspruch auf Lohnfortzahlung für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.\*
 
 <sup>4</sup> …\*
 
@@ -470,7 +483,7 @@ Der Anspruch auf Taggeld besteht:
 - a) bei krankheitsbedingter Arbeitsunfähigkeit von mindestens 25 Prozent während 12 Monaten;
 - b) bei unfallbedingter Arbeitsunfähigkeit längstens bis zum Beginn einer Rente.
 
-<sup>2</sup> Der Regierungsrat regelt den Anspruch auf Taggeldleistungen für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.
+<sup>2</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> regelt den Anspruch auf Taggeldleistungen für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.\*
 
 ###### § 47<sup>ter</sup>\* Verrechnung
 
@@ -478,7 +491,7 @@ Der Anspruch auf Taggeld besteht:
 
 ###### § 47<sup>quater</sup>\* Krankentaggeldversicherung
 
-<sup>1</sup> Der Regierungsrat kann eine Krankentaggeldversicherung abschliessen, welche im Krankheitsfall mindestens die Leistungen gemäss § 47<sup>bis</sup> erbringt.
+<sup>1</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> kann eine Krankentaggeldversicherung abschliessen, welche im Krankheitsfall mindestens die Leistungen gemäss § 47<sup>bis</sup> erbringt.\*
 
 <sup>2</sup> Die Versicherungsprämien sind je zur Hälfte durch die Arbeitgeber und die versicherten Arbeitnehmer und Arbeitnehmerinnen zu finanzieren. Der Anteil der Arbeitgeber ist im Verhältnis der Lohnsummen der versicherten Arbeitnehmer und Arbeitnehmerinnen auf den Kanton und die Einwohnergemeinden aufzuteilen.
 
@@ -513,19 +526,19 @@ Der Anspruch auf Taggeld besteht:
 
 ###### § 48 Mutterschaftsurlaub
 
-<sup>1</sup> Das weibliche Staatspersonal hat Anspruch auf einen bezahlten Mutterschaftsurlaub von 16 Wochen. Der Regierungsrat regelt die Dauer des Mutterschaftsurlaubs für das befristet angestellte Personal.\*
+<sup>1</sup> Das weibliche Staatspersonal hat Anspruch auf einen bezahlten Mutterschaftsurlaub von 16 Wochen. Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> regelt die Dauer des Mutterschaftsurlaubs für das befristet angestellte Personal.\*
 
-<sup>2</sup> Der Regierungsrat kann den Anspruch auf Mutterschaftsurlaub erweitern, wenn im privaten oder öffentlichen Dienstverhältnis ein höherer Anspruch als 16 Wochen üblich ist.
+<sup>2</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> kann den Anspruch auf Mutterschaftsurlaub erweitern, wenn im privaten oder öffentlichen Dienstverhältnis ein höherer Anspruch als 16 Wochen üblich ist.\*
 
 ###### § 49 Besoldungsnachgenuss
 
 <sup>1</sup> Beim Tode eines Beamten, einer Beamtin sowie eines oder einer Angestellten ist den Erben die Besoldung für den laufenden und den folgenden Monat auszurichten.
 
-<sup>2</sup> Der Regierungsrat kann in Härtefällen Familienangehörigen eines Verstorbenen, die von ihm finanziell abhängig waren, einen Besoldungsnachgenuss von höchstens drei weiteren Monaten gewähren.
+<sup>2</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> kann in Härtefällen Familienangehörigen eines Verstorbenen, die von ihm finanziell abhängig waren, einen Besoldungsnachgenuss von höchstens drei weiteren Monaten gewähren.\*
 
 ###### § 50\* Ferienanspruch
 
-<sup>1</sup> Der Regierungsrat regelt den Ferienanspruch des Staatspersonals.
+<sup>1</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> regelt den Ferienanspruch des Staatspersonals.\*
 
 ###### § 50<sup>bis</sup>\* Administrative Untersuchung
 
@@ -535,6 +548,8 @@ Der Anspruch auf Taggeld besteht:
 
 <sup>3</sup> Für administrative Untersuchungen gegenüber Gerichtspersonen ist die Gerichtsverwaltungskommission zuständig.\*
 
+<sup>4</sup> Für administrative Untersuchungen gegenüber dem Personal der Pensionskasse Kanton Solothurn (PKSO) ist das zuständige Organ nach § 2<sup>bis</sup> zuständig.\*
+
 ###### § 50<sup>ter</sup>\* Sozialmassnahmen
 
 <sup>1</sup> Der Regierungsrat erlässt nach Anhören der Personalverbände einen Sozialplan, wenn infolge wirtschaftlicher oder betrieblicher Massnahmen grösseren Personalbeständen gekündigt werden muss.
@@ -543,11 +558,15 @@ Der Anspruch auf Taggeld besteht:
 
 <sup>3</sup> Der Kantonsrat bewilligt die nötigen Kredite.
 
+<sup>4</sup> Die Absätze 1 bis 3 finden auf die Pensionskasse Kanton Solothurn keine Anwendung.\*
+
 ###### § 50<sup>quater</sup>\* Unterstützung der familienergänzenden Kinderbetreuung
 
 <sup>1</sup> Der Regierungsrat kann die familienergänzende Betreuung von Kindern unterstützen.
 
 <sup>2</sup> Der Kantonsrat bewilligt die dafür nötigen Mittel.
+
+<sup>3</sup> Die Absätze 1 und 2 finden auf die Pensionskasse Kanton Solothurn keine Anwendung.\*
 
 ### 2.3.3. Sozialpartnerschaft\*
 
@@ -619,8 +638,8 @@ Der Anspruch auf Taggeld besteht:
 
 <sup>2</sup> Insbesondere sind aufgehoben:
 
-- a) das Gesetz vom 23. November 1941 über das Staatspersonal[^6];
-- b) § 27 des Gesetzes über die Kantonsschule Solothurn vom 29. August 1909[^7].
+- a) das Gesetz vom 23. November 1941 über das Staatspersonal[^7];
+- b) § 27 des Gesetzes über die Kantonsschule Solothurn vom 29. August 1909[^8].
 
 ###### § 63 Inkrafttreten
 
@@ -770,6 +789,29 @@ GS 92, 594
 | 27.01.2016 | 01.06.2016 | § 47<sup>septies</sup> | eingefügt | GS 2016, 3 |
 | 27.01.2016 | 01.06.2016 | § 47<sup>octies</sup> | eingefügt | GS 2016, 3 |
 | 27.01.2016 | 01.06.2016 | § 47<sup>novies</sup> | eingefügt | GS 2016, 3 |
+| 09.05.2017 | 01.10.2017 | § 2<sup>bis</sup> | eingefügt | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 19 Abs. 2 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 28 Abs. 4, a<sup>ter</sup>) | eingefügt | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 31 Abs. 2 | eingefügt | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 33 Abs. 2 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 33 Abs. 4 | aufgehoben | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 36 Abs. 2 | eingefügt | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 39 Abs. 4<sup>bis</sup> | eingefügt | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 45 Abs. 2 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 45<sup>bis</sup> Abs. 1 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 46 | Sachüberschrift geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 46 Abs. 1 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 46 Abs. 2 | aufgehoben | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 47 Abs. 3 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 47<sup>bis</sup> Abs. 2 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 47<sup>quater</sup> Abs. 1 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 48 Abs. 1 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 48 Abs. 2 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 49 Abs. 2 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 50 Abs. 1 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 50<sup>bis</sup> Abs. 4 | eingefügt | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 50<sup>ter</sup> Abs. 4 | eingefügt | GS 2017, 19 |
+| 09.05.2017 | 01.10.2017 | § 50<sup>quater</sup> Abs. 3 | eingefügt | GS 2017, 19 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -779,6 +821,7 @@ GS 92, 594
 | § 2 Abs. 1 | 12.05.2004 | 01.01.2006 | geändert | - |
 | § 2 Abs. 3 | 12.05.2004 | 01.01.2006 | geändert | - |
 | § 2 Abs. 6 | 31.01.2007 | 25.05.2007 | aufgehoben | - |
+| § 2<sup>bis</sup> | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 | § 3 Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 7 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 7 Abs. 3 | 08.11.2000 | 01.08.2001 | eingefügt | - |
@@ -795,6 +838,7 @@ GS 92, 594
 | § 18<sup>bis</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
 | § 18<sup>bis</sup> Abs. 3 | 23.06.2004 | 01.01.2005 | aufgehoben | - |
 | § 19 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 19 Abs. 2 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
 | § 19 Abs. 3 | 31.01.2007 | 25.05.2007 | geändert | - |
 | § 19 Abs. 4 | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 20 | 08.11.2000 | 01.08.2001 | Sachüberschrift geändert | - |
@@ -817,32 +861,43 @@ GS 92, 594
 | § 27<sup>ter</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
 | § 28 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 28 Abs. 4, a<sup>bis</sup>) | 23.06.2004 | 01.08.2005 | eingefügt | - |
+| § 28 Abs. 4, a<sup>ter</sup>) | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 | § 29 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 30 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 31 | 21.02.2001 | 01.01.2005 | totalrevidiert | - |
+| § 31 Abs. 2 | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 | § 32 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 33 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 33 Abs. 2 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
+| § 33 Abs. 4 | 09.05.2017 | 01.10.2017 | aufgehoben | GS 2017, 19 |
 | § 34 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
 | § 35 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 36 | 21.02.2001 | 01.01.2004 | totalrevidiert | - |
+| § 36 Abs. 2 | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 | § 37 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 38 Abs. 4 | 21.02.2001 | 01.01.2005 | eingefügt | - |
 | § 39 Abs. 4 | 31.01.2007 | 25.05.2007 | geändert | - |
+| § 39 Abs. 4<sup>bis</sup> | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 | § 42 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 43 | 31.01.2007 | 25.05.2007 | totalrevidiert | - |
 | § 43 Abs. 1 | 18.03.2014 | 01.07.2014 | geändert | GS 2014, 12 |
 | § 44 | 31.01.2007 | 25.05.2007 | totalrevidiert | - |
 | § 45 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
+| § 45 Abs. 2 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
 | § 45 Abs. 4 | 31.01.2007 | 25.05.2007 | geändert | - |
 | § 45 Abs. 5 | 31.01.2007 | 25.05.2007 | eingefügt | - |
 | § 45 Abs. 5 | 08.12.2015 | 01.01.2016 | aufgehoben | GS 2015, 58 |
 | § 45<sup>bis</sup> | 21.02.2001 | 01.08.2001 | eingefügt | - |
+| § 45<sup>bis</sup> Abs. 1 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
 | § 45<sup>bis</sup> Abs. 3 | 23.06.2004 | 01.08.2005 | geändert | - |
 | § 45<sup>bis</sup> Abs. 4 | 19.06.2002 | 01.07.2002 | geändert | - |
 | § 45<sup>ter</sup> | 21.02.2001 | 01.01.2003 | eingefügt | - |
 | § 45<sup>quater</sup> | 21.02.2001 | 01.01.2005 | eingefügt | - |
 | § 46 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
+| § 46 | 09.05.2017 | 01.10.2017 | Sachüberschrift geändert | GS 2017, 19 |
+| § 46 Abs. 1 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
 | § 46 Abs. 2 | 31.01.2007 | 25.05.2007 | geändert | - |
+| § 46 Abs. 2 | 09.05.2017 | 01.10.2017 | aufgehoben | GS 2017, 19 |
 | § 47 | 27.01.2016 | 01.06.2016 | Sachüberschrift geändert | GS 2016, 3 |
 | § 47 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 47 Abs. 1 | 27.01.2016 | 01.06.2016 | geändert | GS 2016, 3 |
@@ -851,24 +906,34 @@ GS 92, 594
 | § 47 Abs. 3 | 23.06.2004 | 01.01.2005 | geändert | - |
 | § 47 Abs. 3 | 03.07.2013 | 01.01.2014 | geändert | GS 2013, 29 |
 | § 47 Abs. 3 | 27.01.2016 | 01.06.2016 | geändert | GS 2016, 3 |
+| § 47 Abs. 3 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
 | § 47 Abs. 4 | 23.06.2004 | 01.01.2005 | geändert | - |
 | § 47 Abs. 4 | 27.01.2016 | 01.06.2016 | aufgehoben | GS 2016, 3 |
 | § 47 Abs. 5 | 27.01.2016 | 01.06.2016 | aufgehoben | GS 2016, 3 |
 | § 47 Abs. 6 | 27.01.2016 | 01.06.2016 | aufgehoben | GS 2016, 3 |
 | § 47<sup>bis</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 47<sup>bis</sup> Abs. 2 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
 | § 47<sup>ter</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
 | § 47<sup>quater</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 47<sup>quater</sup> Abs. 1 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
 | § 47<sup>quinquies</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
 | § 47<sup>sexies</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
 | § 47<sup>septies</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
 | § 47<sup>octies</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
 | § 47<sup>novies</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
 | § 48 Abs. 1 | 23.06.2004 | 01.01.2005 | geändert | - |
+| § 48 Abs. 1 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
+| § 48 Abs. 2 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
+| § 49 Abs. 2 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
 | § 50 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
+| § 50 Abs. 1 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
 | § 50<sup>bis</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
 | § 50<sup>bis</sup> Abs. 3 | 23.06.2004 | 01.08.2005 | eingefügt | - |
+| § 50<sup>bis</sup> Abs. 4 | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 | § 50<sup>ter</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
+| § 50<sup>ter</sup> Abs. 4 | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 | § 50<sup>quater</sup> | 28.06.2006 | 01.01.2007 | eingefügt | - |
+| § 50<sup>quater</sup> Abs. 3 | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 | Titel 2.3.3. | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 51 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 51<sup>bis</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
@@ -883,7 +948,8 @@ GS 92, 594
 [^1]: BGS 125.12.
 [^2]: Gesetz über die Kantonsschule Solothurn (BGS 414.111); Gesetz über die Berufsbildung und die Erwachsenenbildung (BGS 416.111).
 [^3]: BGS 511.11.
-[^4]: BGS 115.1.
-[^5]: BGS 114.1.
-[^6]: GS 75, 337; 80, 102; 82, 138; 85, 138.
-[^7]: GS 64, 484; 77, 61.
+[^4]: SR 831.40.
+[^5]: BGS 115.1.
+[^6]: BGS 114.1.
+[^7]: GS 75, 337; 80, 102; 82, 138; 85, 138.
+[^8]: GS 64, 484; 77, 61.
