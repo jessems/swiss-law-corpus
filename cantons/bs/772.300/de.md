@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.300"
 title: "Gesetz über die Industriellen Werke Basel"
 lang: "de"
-version: "2017-02-26"
-source: "https://www.lexfind.ch/tolv/10507/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/10510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2834"
 format: "pdf"
 ---
@@ -14,14 +14,14 @@ IWB-Gesetz
 772.300
 
 Gesetz über die Industriellen Werke Basel (IWB-Gesetz)
-Vom 11. Februar 2009 (Stand 26. Februar 2017)
+Vom 11. Februar 2009 (Stand 1. Oktober 2017)
 Der Grosse Rat des Kantons Basel-Stadt,
 nach Einsichtnahme in den Ratschlag des Regierungsrates
 Nr. 08.1344.01 vom 16. September 2008 sowie in den Bericht der Umwelt-, Verkehrs- und Energiekommission und den Mitbericht der Finanzkommission Nr. 08.1344.02 vom 17. Dezember 2008,
 beschliesst:
 
 I. Allgemeines
-§ 1.
+§ 1
 Die sichere, umweltgerechte und wirtschaftliche Versorgung des
 Kantons Basel-Stadt mit leitungsgebundener Energie und mit leitungsgebundenem Trinkwasser ist für die Entwicklung des Kantons
 von zentraler Bedeutung und entspricht einer öffentlichen Aufgabe.
@@ -39,7 +39,7 @@ Aufgaben der Industriellen Werke Basel.
 
 II. Rechtsstellung und Aufgaben der IWB
 II. 1. Rechtsperson 1)
-§ 2.
+§ 2
 Die IWB sind ein Unternehmen des Kantons in der Form einer selbständigen, öffentlich-rechtlichen Anstalt mit eigener juristischer Persönlichkeit und Sitz in Basel.
 2
 Die IWB sind im Handelsregister eingetragen.
@@ -57,7 +57,7 @@ Softwarebedingte redaktionelle Einfügung von Gliederungsziffern und
 Energie- und Wasserversorgung
 
 II. 2. Zweck und Aufgaben der IWB
-§ 3.
+§ 3
 
 a) Sicherstellung der Versorgung
 
@@ -69,7 +69,7 @@ Die Versorgung umfasst Bau, Betrieb und Unterhalt von betriebseigenen Anlagen f�
 Energie und Trinkwasser. Der Begriff des leitungsgebundenen Trinkwassers umfasst in diesem Gesetz auch das Brauch- und Löschwasser.
 1
 
-§ 4.
+§ 4
 
 b) Versorgungsnetze
 
@@ -90,7 +90,7 @@ des Bundesgesetzes über die Stromversorgung vom 23. März 2007
 («StromVG»).
 1
 
-§ 5.
+§ 5
 
 c) Erfüllung von zusätzlichen öffentlichen Aufgaben
 
@@ -105,10 +105,9 @@ finanzieren. Sie berücksichtigen dabei die Erfordernisse des Umweltschutzes.
 
 IWB-Gesetz
 
-Die IWB bieten Kundenberatung zum sparsamen Umgang mit Energie und zur Nutzung erneuerbarer Energie an und erfüllen die Aufgaben gemäss §§ 6 und 7 des kantonalen Energiegesetzes vom 9. September 1998. Die Mehrkosten, welche den IWB aufgrund der Erfüllung der Aufgaben gemäss §§ 6 und 7 des kantonalen Energiegesetzes
-vom 9. September 1998 entstehen, werden im Einklang mit Art. 14
-Abs. 1 des Stromversorgungsgesetzes (StromVG) und Art. 7 Abs. 3 lit.
-k der Stromversorgungsverordnung (StromVV) zu den anrechenbaren Netzkosten gezählt.
+Die IWB bieten Kundenberatung zum sparsamen Umgang mit Energie und zur Nutzung erneuerbarer Energie an und erfüllen die Aufgaben gemäss §§ 6 und 7 des kantonalen Energiegesetzes vom 9. September 1998. Die Mehrkosten, welche den IWB aufgrund der Erfüllung der Aufgaben gemäss §§ 14 und 15 des kantonalen Energiegesetzes vom 16. November 2016 entstehen, werden im Einklang mit
+Art. 14 Abs. 1 des Stromversorgungsgesetzes (StromVG) und Art. 7
+Abs. 3 lit. k der Stromversorgungsverordnung (StromVV) zu den anrechenbaren Netzkosten gezählt. 2)
 3
 Die IWB erlassen die Vorschriften, die für die technische Ausführung der Hausinstallationen für die Versorgung mit Elektrizität, Erdgas und Trinkwasser erforderlich sind oder die zur Ergänzung des
 Bundesrechts und der Vorschriften der betreffenden Fachverbände
@@ -124,7 +123,7 @@ Um die mittelfristige Unternehmensplanung der IWB zu ermöglichen, kann der Kant
 Für den Abschluss solcher Leistungsaufträge und deren Rahmenvereinbarungen ist auf der Seite des Kantons der Regierungsrat zuständig.
 2
 
-§ 6.
+§ 6
 
 d) Gewerbliche Leistungen
 
@@ -141,12 +140,15 @@ weitere branchennahe Tätigkeiten anzubieten.
 1
 
 II. 3. Grundsätze der Versorgung
-§ 7.
+§ 7
 Die IWB richten ihre Geschäftstätigkeit auf eine sichere, umweltschonende, im Rahmen optimaler Energienutzung ausreichende und
 wirtschaftliche Versorgung aus.
-2
-Die Energieversorgung soll sich auf verschiedene Energieträger abstützen und die Nutzung und Förderung von erneuerbarer Energie berücksichtigen.
 1
+
+2)
+
+Fassung vom 16. November 2016, in Kraft seit 1. Oktober 2017 (KB
+03.12.2016)
 
 3
 
@@ -154,17 +156,19 @@ Die Energieversorgung soll sich auf verschiedene Energieträger abstützen und d
 
 Energie- und Wasserversorgung
 
+Die Energieversorgung soll sich auf verschiedene Energieträger abstützen und die Nutzung und Förderung von erneuerbarer Energie berücksichtigen.
+3
 Im Bereich der Elektrizität streben die IWB an, den Absatz vollständig aus erneuerbaren Energien zu decken. Sie stellen durch Beteiligungen und/oder langfristige Lieferverträge sicher, dass durchschnittlich über fünf Jahre mindestens 80% der von den IWB an die Endkundinnen und Endkunden veräusserten Elektrizität aus erneuerbaren Energien erzeugt wird.
 4
 Die IWB beteiligen sich nicht an Grosskraftwerken, welche für die
 Erzeugung von Elektrizität aus nicht erneuerbaren Energien (Kernkraft, Erdgas und Kohle) angelegt sind, und vermeiden, soweit im
 Rahmen ihres Versorgungsauftrags wirtschaftlich tragbar, den Einkauf
 von Elektrizität aus solchen Grosskraftwerken.
-3
+2
 
 III. Organisation der IWB
 III. 1. Organe
-§ 8.
+§ 8
 Die Organe der IWB sind
 a)
 der Verwaltungsrat;
@@ -174,21 +178,21 @@ c)
 die Revisionsstelle.
 2
 Personen, die miteinander verheiratet sind, in eingetragener Partnerschaft oder in einem gefestigten Konkubinat leben, im ersten oder
-zweiten Grad verwandt oder verschwägert sind, dürfen nicht gleichzeitig den Organen gemäss Abs. 1 angehören. 2)
+zweiten Grad verwandt oder verschwägert sind, dürfen nicht gleichzeitig den Organen gemäss Abs. 1 angehören. 3)
 1
 
 III. 2. Wahl des Verwaltungsrates
-§ 9.
+§ 9
 Der Verwaltungsrat besteht aus sieben Mitgliedern. Die Mitglieder
 werden vom Regierungsrat für eine Amtsdauer von vier Jahren
 gewählt. Wiederwahl ist möglich, insgesamt darf die Amtszeit eines
-Mitglieds 16 Jahre nicht überschreiten. Die Mitglieder des Verwaltungsrates stehen in keinem Anstellungsverhältnis mit den IWB. 3)
+Mitglieds 16 Jahre nicht überschreiten. Die Mitglieder des Verwaltungsrates stehen in keinem Anstellungsverhältnis mit den IWB. 4)
 2
 Der Regierungsrat bestimmt die Präsidentin oder den Präsidenten.
 1
 
-2)
 3)
+4)
 
 4
 
@@ -203,9 +207,9 @@ Bei der Wahl der Mitglieder des Verwaltungsrates und der Präsidentin oder des P
 des Verwaltungsrates. Der Verwaltungsrat ist ausgewogen zusammenzusetzen, sodass er in seiner Gesamtheit alle für die Führung der
 IWB wesentlichen Kompetenzen abdeckt. Die Mitglieder des Verwaltungsrates müssen für ihre Tätigkeit bei den IWB qualifiziert und in
 der Lage sein, die Aktivitäten der IWB selbständig zu beurteilen. Darüber hinaus müssen sie Verständnis für den Leistungsauftrag und die
-öffentliche Aufgabe der IWB aufweisen. 4)
+öffentliche Aufgabe der IWB aufweisen. 5)
 3bis
-Nicht wählbar in den Verwaltungsrat sind 5)
+Nicht wählbar in den Verwaltungsrat sind 6)
 a)
 Mitglieder des Grossen Rates;
 b)
@@ -218,11 +222,11 @@ Mitglieder von Strategie- und Aufsichtsorganen von öffentlich-rechtlichen Ansta
 4
 Der Regierungsrat legt die Entschädigung der Verwaltungsratsmitglieder fest.
 5
-Der Regierungsrat kann die Mitglieder des Verwaltungsrates jederzeit abberufen. 6)
+Der Regierungsrat kann die Mitglieder des Verwaltungsrates jederzeit abberufen. 7)
 3
 
 III. 3. Aufgaben des Verwaltungsrates
-§ 10.
+§ 10
 Der Verwaltungsrat ist das oberste Führungsorgan des Unternehmens IWB. Der Verwaltungsrat und seine Mitglieder tragen die oberste unternehmerische Verantwortung, insbesondere für die Erfüllung
 der Leistungsaufträge.
 2
@@ -232,7 +236,7 @@ Oberste Leitung des Unternehmens und Überwachung der
 Geschäftsleitung;
 b)
 Wahl der Mitglieder der Geschäftsleitung;
-c) 7) Erlass des Organisationsreglements und des Kaderreglements
+c) 8) Erlass des Organisationsreglements und des Kaderreglements
 unter Vorbehalt der Genehmigung durch den Regierungsrat;
 d)
 Festlegung der strategischen Unternehmensziele im Rahmen
@@ -248,16 +252,16 @@ Erlass oder Änderungen der Allgemeinen Anstellungsbedingungen sowie Genehmigung
 Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
 Eingefügt am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
 Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
-7)
+8)
 Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
-4)
 5)
 6)
+7)
 
 5
 
 772.300
-g) 8)
+g) 9)
 
 h)
 
@@ -274,7 +278,7 @@ Genehmigung der Gründung von Tochtergesellschaften sowie
 der Beteiligung an anderen Unternehmen.
 
 III. 4. Geschäftsleitung
-§ 11.
+§ 11
 Die Geschäftsleitung ist das operative Führungsorgan der IWB und
 vertritt diese gegen aussen.
 2
@@ -287,7 +291,7 @@ Organisationsreglement festgelegt.
 1
 
 III. 5. Revisionsstelle
-§ 12.
+§ 12
 Die Revisionsstelle wird vom Regierungsrat für eine Amtsdauer von
 einem Jahr gewählt. Wiederwahl ist möglich.
 2
@@ -296,11 +300,11 @@ erstattet dem Verwaltungsrat und dem Regierungsrat schriftlich über
 das Ergebnis ihrer Prüfung Bericht.
 3
 Die Finanzaufsicht wird durch die Finanzkontrolle des Kantons Basel-Stadt wahrgenommen. Der Aufsichtsbereich richtet sich nach dem
-Finanzkontrollgesetz. 9)
+Finanzkontrollgesetz. 10)
 1
 
-8)
 9)
+10)
 
 6
 
@@ -312,7 +316,7 @@ IWB-Gesetz
 772.300
 
 III. 6. Personal, Anstellungsverhältnis
-§ 13.
+§ 13
 Das Personal der IWB wird nach den Bestimmungen des Personalgesetzes und des Gesetzes betreffend Einreihung und Entlöhnung der
 Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt angestellt.
 Vorbehalten bleibt Abs. 4.
@@ -333,14 +337,14 @@ der Finanzkommission des Grossen Rates zur Kenntnis gebracht.
 1
 
 III. 7. Berufliche Vorsorge
-§ 14.
+§ 14
 Zur Gewährleistung der beruflichen Vorsorge ihres Personals schliessen sich die IWB der Pensionskasse des Basler Staatspersonals an. Die
 Bedingungen für das Personal entsprechen denjenigen, die für das
 Personal des Kantons Basel-Stadt gelten. Vorbehalten bleiben abweichende Regelungen im Kaderreglement.
 1
 
 III. 8. Verantwortlichkeiten
-§ 15.
+§ 15
 Für die Verantwortlichkeit der Mitglieder des Verwaltungsrats und
 der Geschäftsleitung sowie der Revisionsstelle der IWB gelten sinngemäss die Bestimmungen des Aktienrechts über die Verantwortlichkeit
 (Art. 752–760 OR). Das Gesetz über die Haftung des Staates und seines Personals vom 17. November 1999 findet insoweit keine Anwendung.
@@ -355,19 +359,19 @@ Streitigkeiten aus Verantwortlichkeitsansprüchen gemäss Abs. 1 werden durch di
 Energie- und Wasserversorgung
 
 III. 9. Rechnungslegung
-§ 16.
+§ 16
 Die IWB wenden einen allgemein anerkannten Rechnungslegungsstandard an, der ein den tatsächlichen Verhältnissen entsprechendes
 Bild der Vermögens-, Finanz- und Ertragslage vermittelt.
 1
 
 III. 10. Steuern
-§ 17.
+§ 17
 Die IWB sind im Kanton Basel-Stadt von allen kantonalen und kommunalen Steuern befreit.
 1
 
 IV. Finanzierung und Beteiligungen
 IV. 1. Betriebsmittel
-§ 18.
+§ 18
 Zur Erfüllung ihrer Aufgaben gewährt der Kanton Basel-Stadt den
 IWB ein Dotationskapital.
 2
@@ -378,12 +382,12 @@ Sämtliche Infrastrukturanlagen, namentlich Produktionsmittel, Verteilnetze, Lei
 1
 
 IV. 2. Gewinn
-§ 19.
+§ 19
 Die IWB richten ihre Tätigkeit darauf aus, jedes Jahr einen angemessenen Gewinn zu erwirtschaften.
 1
 
 IV. 3. Finanzierung
-§ 20.
+§ 20
 Die IWB finanzieren ihren Betrieb aus eigener Geschäftstätigkeit,
 namentlich aus der Lieferung von Energie und Trinkwasser sowie der
 Erbringung von Dienstleistungen und der Erfüllung von Leistungsaufträgen.
@@ -404,7 +408,7 @@ Die IWB können Reserven für einen angemessenen Eigenerzeugungsanteil bilden.
 3
 
 IV. 4. Kooperationen, Beteiligungen und Veräusserungen
-§ 21.
+§ 21
 Die IWB können zur Erfüllung ihrer Aufgaben mit öffentlichen oder
 privaten Unternehmen Kooperationen eingehen, Gesellschaften gründen oder sich an Gesellschaften beteiligen.
 2
@@ -421,7 +425,7 @@ des Regierungsrates. Vorbehalten ist Abs. 2 hiervor.
 
 V. Gebühren und Marktpreise
 V. 1. Grundsatz
-§ 22.
+§ 22
 Die IWB erbringen ihre Leistungen gegen Entgelt.
 Leistungen gemäss öffentlichem Auftrag werden durch Gebühren,
 gewerbliche Leistungen durch marktkonforme Preise abgegolten.
@@ -429,7 +433,7 @@ gewerbliche Leistungen durch marktkonforme Preise abgegolten.
 2
 
 V. 2. Gebühren für Leistungen gemäss öffentlichem Auftrag
-§ 23.
+§ 23
 Für folgende Leistungen, die gestützt auf einen öffentlichen Auftrag
 erbracht werden, sind Gebühren zu erheben:
 a)
@@ -459,7 +463,7 @@ Die IWB sind berechtigt, bei besonderen Verhältnissen das Entgelt
 für Leistungen unter Beachtung der in diesem Gesetz verankerten gebührenrechtlichen Grundsätze vertraglich zu regeln. Der Gebührentarif legt dafür die Rahmenbedingungen fest.
 
 V. 3. Grundsätze der Gebührentarife
-§ 24.
+§ 24
 Die Gebühren für jedes Produkt sind so zu bemessen, dass die Einnahmen die Aufwendungen inklusive eines angemessenen Gewinns
 decken und zwischen den einzelnen Kundenkategorien keine Quersubventionierung erfolgt.
 2
@@ -473,7 +477,7 @@ Energiegesetz zu erheben und auf den Rechnungen auszuweisen.
 1
 
 V. 4. Gebührenelemente
-§ 25.
+§ 25
 Die Gebühren der einzelnen Produkte bestehen aus einer Grundgebühr und einer Einheitsgebühr.
 2
 Die Grundgebühren werden aufgrund eines oder mehrerer der folgenden Kriterien festgelegt:
@@ -511,8 +515,14 @@ erhoben werden, wobei Sockeltarife, die an die Gebühr angerechnet
 werden, für alle Bezügerinnen und Bezüger zulässig sind. Die Einheitsgebühren sind bei den Elektrizitätsgebühren verbrauchsunabhängig zu gestalten.
 5
 
+11
+
+772.300
+
+Energie- und Wasserversorgung
+
 V. 5. Preise
-§ 26.
+§ 26
 Gewerbliche Leistungen erbringen die IWB gegen marktwirtschaftliche Preise. Darunter fallen namentlich Preise für Stromlieferungen an
 alle Kundensegmente, für die das StromVG keine Versorgungspflicht
 vorsieht (vgl. oben § 23), die Lieferung von Erdgas, die Dienstleistungen im Bereich Telekommunikation, Energiedienstleistungen und alle
@@ -521,7 +531,7 @@ Leistungen, die ausserhalb des Kantonsgebiets erbracht werden.
 
 VI. Verhältnis zum Kanton
 VI. 1. Leistungsauftrag und Bewilligung von Einzelinvestitionen
-§ 27.
+§ 27
 Zur Erreichung der Zwecke dieses Gesetzes schliesst der Kanton mit
 den IWB jeweils für eine Periode von vier Jahren einen Leistungsauftrag ab, in welchem die strategische Ausrichtung der IWB aufgeführt
 ist und die Gesamtinvestitionen pro Sparte dargelegt sind.
@@ -534,30 +544,31 @@ untersteht dem fakultativen Referendum.
 Investitionen betreffend den Aufbau eines Netzes für eine neue netzgebundene Technologie bedürfen einer eigenen Genehmigung durch
 den Grossen Rat. Der entsprechende Beschluss des Grossen Rates
 untersteht dem fakultativen Referendum. Die Eignerstrategie des Regierungsrates für die IWB wird dem Grossen Rat zusammen mit dem
-Leistungsauftrag zur Kenntnis gebracht. 10)
+Leistungsauftrag zur Kenntnis gebracht. 11)
 4
 Investitionen in Neu- und Ersatzbauten von Anlagen auf dem Gebiet des Kantons Basel-Stadt mit einem Volumen von über 30 Millionen Franken bedürfen einer eigenen Genehmigung durch den
 Grossen Rat. Der entsprechende Beschluss des Grossen Rates untersteht dem fakultativen Referendum.
 1
 
-10)
-
-Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
-
-11
-
-772.300
-
-Energie- und Wasserversorgung
-
 VI. 2. Aufsicht und Genehmigung von Gebührentarifen
-§ 28.
+§ 28
 Die IWB unterstehen der Aufsicht des Regierungsrates. Er nimmt
 seine Aufsichtsfunktion im Rahmen der gemäss diesem Gesetz übertragenen Zuständigkeit wahr und berichtet dem Grossen Rat alle vier
 Jahre über die Einhaltung des Leistungsauftrags gemäss § 27.
-1bis
+1
+
+11)
+
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+
+12
+
+IWB-Gesetz
+
+772.300
+
 Der Regierungsrat genehmigt das Organisationsreglement und das
-Kaderreglement der IWB. 11)
+Kaderreglement der IWB. 12)
 2
 Der Regierungsrat ist berechtigt, im Rahmen seiner Aufsichtsbefugnisse Auskünfte zu verlangen und in Unterlagen Einsicht zu nehmen.
 Er ist gegenüber Dritten und anderen Behörden zur Wahrung des Geschäftsgeheimnisses der IWB verpflichtet.
@@ -570,9 +581,9 @@ Der Verwaltungsrat informiert den Regierungsrat regelmässig, mindestens aber ei
 Massnahmen zur Risikokontrolle.
 5
 Der Regierungsrat genehmigt die Gebührentarife für Leistungen gemäss öffentlichem Auftrag gemäss § 23.
-1
+1bis
 
-§ 28bis 12)
+§ 28bis 13)
 Dem Grossen Rat obliegt die Oberaufsicht.
 Die zuständigen Oberaufsichtskommissionen haben alle für die
 Oberaufsicht notwendigen Einsichts- und Informationsrechte, sofern
@@ -581,35 +592,35 @@ diesen nicht schwerwiegende private oder öffentliche Interessen entgegenstehen.
 2
 
 VI. 3. Genehmigung der Jahresrechnung und Gewinnverwendung,
-Entlastung des Verwaltungsrats 13)
-§ 29.
+Entlastung des Verwaltungsrats 14)
+§ 29
 Der Regierungsrat genehmigt die Jahresrechnung unter Kenntnisnahme des Berichts der Revisionsstelle und entscheidet über die Ausschüttungen an den Kanton, die Zuweisung an die Reserven und den
 Gewinnvortrag auf die neue Rechnung. Die Jahresrechnung wird vom
-Regierungsrat dem Grossen Rat zur Kenntnis gebracht. 14)
+Regierungsrat dem Grossen Rat zur Kenntnis gebracht. 15)
 2
-Mit der Genehmigung der Jahresrechnung entscheidet der Regierungsrat über die Entlastung der Mitglieder des Verwaltungsrats. 15)
+Mit der Genehmigung der Jahresrechnung entscheidet der Regierungsrat über die Entlastung der Mitglieder des Verwaltungsrats. 16)
 1
 
 Eingefügt am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
 Eingefügt am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
 Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
-14)
-Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
 15)
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+16)
 Eingefügt am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
-11)
 12)
 13)
+14)
 
-12
-
-IWB-Gesetz
+13
 
 772.300
 
+Energie- und Wasserversorgung
+
 VI. 4. Konzession zur Nutzung von Allmend und
 Wasserentnahmen aus öffentlichen Gewässern
-§ 30.
+§ 30
 Die IWB erhalten die ausschliessliche Konzession, die Allmend (öffentlicher Grund und Boden) für den Bau, Betrieb und Unterhalt von
 Leitungen und Bauten der Energie- und Trinkwasserversorgung im
 ganzen Kanton zu nutzen. Für die Nahwärmeversorgung kann der Regierungsrat zusätzliche Konzessionen erteilen. Dabei ist die Nachhaltigkeit zu berücksichtigen.
@@ -632,7 +643,7 @@ Für die Wasserentnahmen aus öffentlichen Gewässern gilt das Gesetz über die 
 1
 
 VI. 5. Koordination
-§ 31.
+§ 31
 Die IWB koordinieren ihre Aktivitäten mit den betroffenen kantonalen oder kommunalen Amtsstellen, insbesondere bei baulichen
 Massnahmen.
 2
@@ -640,20 +651,20 @@ Die IWB sind in die kantonale Planung, welche die Wasser- und
 Energieversorgung betrifft, einzubeziehen.
 1
 
-13
+14
+
+IWB-Gesetz
 
 772.300
 
-Energie- und Wasserversorgung
-
 VII. Verhältnis zu Dritten
 VII. 1. Enteignungsrecht und Duldungspflichten
-§ 32.
+§ 32
 Die IWB haben die Befugnis, die zum Bau, zur Änderung oder Erweiterung ihrer Anlagen nötigen Grundstücke und dinglichen Rechte
 sowie die entgegenstehenden Nutzungsrechte auf dem Wege der Enteignung gestützt auf das kantonale Gesetz über Enteignung und Impropriation vom 26. Juni 1974 zu erwerben, soweit nicht von Bundesrechts wegen ein Enteignungsrecht besteht.
 1
 
-§ 33.
+§ 33
 Die Grundeigentümerinnen und -eigentümer haben alle Eingriffe in
 ihr Eigentum, die mit der Energie- und Trinkwasserversorgung der
 IWB notwendigerweise im Zusammenhang stehen und die im öffentlichen Interesse vorgenommen werden, gegen Ersatz des dadurch verursachten Schadens zu dulden.
@@ -664,7 +675,7 @@ für die Enteignung massgebenden Recht festgesetzt.
 
 VII. 2. Haftung der IWB gegenüber Grundeigentümerinnen und
 Grundeigentümern
-§ 34.
+§ 34
 Die IWB haften für Schäden, die Grundeigentümerinnen und -eigentümern oder Benutzerinnen und Benutzern durch den Betrieb von
 Anschlussleitungen, Anlagen und Apparaten der IWB entstehen, nach
 Massgabe des zwingenden Bundesrechts. Eine weitergehende Haftung
@@ -677,23 +688,23 @@ Die IWB können die Haftung bei der Erbringung von gewerblichen
 Leistungen vertraglich abweichend von diesen Bestimmungen regeln.
 1
 
-VII. 3 Videoüberwachung
-§ 35.
+VII. 3. Videoüberwachung
+§ 35
 Die IWB können zum Schutz ihrer Anlagen und Leitungen Bildübermittlungs- und Bildaufzeichnungsgeräte einsetzen und deren Signale aufzeichnen.
 2
 Für die Auswahl und Kennzeichnung der überwachten Orte sowie
 die Aufbewahrungsfristen gelten die anwendbaren Datenschutzbestimmungen.
 1
 
-14
-
-IWB-Gesetz
+15
 
 772.300
 
+Energie- und Wasserversorgung
+
 VIII. Haftung und Rechtspflege
 VIII. 1. Haftung
-§ 36.
+§ 36
 Für die Verbindlichkeiten der IWB haftet ausschliesslich das Vermögen der IWB.
 2
 Für privatrechtlich organisierte Tochtergesellschaften der IWB kommen ausschliesslich die obligationenrechtlichen Bestimmungen über
@@ -701,7 +712,7 @@ die Haftung zum Tragen.
 1
 
 VIII. 2. Rechtspflege
-§ 37.
+§ 37
 Die IWB erlassen in den Bereichen, in welchen sie öffentlichrechtliche Funktionen wahrnehmen und im Bereich der Gebühren gemäss
 § 23 dieses Gesetzes Verfügungen gemäss § 38 des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des
 Kantons Basel-Stadt vom 22. April 1976.
@@ -717,19 +728,19 @@ IWB können die Betroffenen gemäss den Bestimmungen des Organisationsgesetzes b
 
 IX. Übergangs- und Schlussbestimmungen
 IX. 1. Errichtung der IWB
-§ 38.
+§ 38
 Die IWB erlangen eigene Rechtspersönlichkeit mit Wirksamwerden
 dieses Gesetzes.
 1
 
-15
+16
 
 772.300
 
-Energie- und Wasserversorgung
+IWB-Gesetz
 
 IX. 2. Eigentumsverhältnisse
-§ 39.
+§ 39
 Der Kanton Basel-Stadt überträgt den IWB das gesamte bisherige
 Verwaltungs- und Finanzvermögen der Elektrizitäts-, Erdgas-, Trinkwasser-, Fernwärme- und Telekommunikationsversorgung sowie der
 Kehrichtverwertungsanlage (KVA) zu Eigentum.
@@ -741,31 +752,31 @@ besteht unbefristet.
 1
 
 IX. 3. Eröffnungsbilanz
-§ 40.
+§ 40
 Auf den Stichtag der Eröffnungsbilanz erfolgt eine Neubewertung
 der Aktiven und Passiven der IWB.
 1
 
 IX. 4. Übergang der Arbeitsverhältnisse
-§ 41.
+§ 41
 Die Überführung der Angestelltenverhältnisse des IWB-Personals
 erfolgt in Absprache mit den Personalverbänden bzw. mit einer vom
 Personal gewählten Personalvertretung.
 1
 
 IX. 5. Änderung und Aufhebung bisherigen Rechts
-§ 42.
+§ 42
 
-Änderung bisherigen Rechts 16)
+Änderung bisherigen Rechts 17)
 
 a) Energiegesetz: Das Energiegesetz (EnG) vom 9. September
-1998 17) wird wie folgt geändert:
+1998 18) wird wie folgt geändert:
 b) Gesetz über die Geschäftsordnung des Grossen Rates (GO): Das
 Gesetz über die Geschäftsordnung des Grossen Rates (GO) vom 29.
-Juni 2006 18) wird wie folgt geändert:
+Juni 2006 19) wird wie folgt geändert:
 1
 
-§ 43.
+§ 43
 
 Aufhebung bisherigen Rechts
 
@@ -774,19 +785,19 @@ Das Gesetz über die Versorgung des Kantons Basel-Stadt mit Energie und Trinkwas
 
 § 42: Diese Änderungen werden hier nicht abgedruckt.
 SG 772.100.
-18)
+19)
 SG 152.100.
-16)
 17)
+18)
 
-16
+17
 
 772.300
 
-IWB-Gesetz
+Energie- und Wasserversorgung
 
 IX. 6. Ergänzende Vorschriften
-§ 44.
+§ 44
 Der Regierungsrat erlässt die erforderlichen Übergangs- und Ausführungsbestimmungen auf dem Verordnungswege. Er ist zu allen
 Handlungen ermächtigt, die für die Überführung des Betriebs der
 IWB auf die öffentlich-rechtliche Anstalt IWB erforderlich sind und
@@ -794,10 +805,10 @@ legt insbesondere das Verhältnis zwischen Dotationskapital und dem
 an den Kanton rückzahlbaren Fremdkapital fest.
 1
 
-§ 45. 19)
+§ 45 20)
 
 Übergangsbestimmung zur Änderung betr. § 9 Abs. 1 und
-Abs. 3bis 20)
+Abs. 3bis 21)
 
 Die Neuwahl des Verwaltungsrats durch den Regierungsrat erfolgt
 auf Beginn der Amtsperiode vom 1. Januar 2018 bis 31. Dezember
@@ -806,14 +817,13 @@ auf Beginn der Amtsperiode vom 1. Januar 2018 bis 31. Dezember
 
 Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Der
 Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt
-der Wirksamkeit. 21)
+der Wirksamkeit. 22)
 
 Eingefügt am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
 Änderung vom 11. 1. 2017.
-21)
+22)
 Wirksam seit 1. 1. 2010.
-19)
-
 20)
+21)
 
-17
+18
