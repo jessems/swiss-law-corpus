@@ -4,8 +4,8 @@ sr: "832.102.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/337"
 title: "Ordinanza del 20 giugno 2014 sulla definizione e l'adeguamento delle strutture tariffali nell'assicurazione malattie"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/337/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-337-20170101-it-pdf-a.pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/337/20171001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-337-20171001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -137,4 +137,6 @@ Struttura tariffale per le prestazioni di fisioterapia10
 Introdotto dal n. II cpv. 1 dell’O del 23 nov. 2016, in vigore dal 1° ott. 2016 con effetto
 sino al 31 dic. 2017 (RU 2016 4635).
 La struttura tariffale per le prestazioni di fisioterapia non è pubblicata nella RU.
-Può essere consultata sul sito Internet: www.bag.admin.ch > Temi > Assicurazione malattie > Tariffe e prezzi > Fisioterapia.
+Può essere consultata sul sito Internet: www.bag.admin.ch > Temi > Assicurazioni >
+Assicurazione malattie > Prestazioni e tariffe > Prestazioni non dispensate da medici >
+Fisioterapia.
