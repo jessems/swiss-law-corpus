@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20170701-it-pdf-a.pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20171001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20171001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° luglio 2017)
+del 4 aprile 2007 (Stato 1° ottobre 2017)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -777,10 +777,10 @@ peso lordo
 —.10
 
 Nuovo testo giusta il n. I dell’O del DFF del 16 mar. 2016 (RU 2016 1093). Aggiornato
-dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), della DGD del 20 ott. 2016
-(RU 2016 3569), del DFF del 28 ott. 2016 (RU 2016 4031), del 28 ott. 2016 (RU 2016
-4033), della DGD dell’11 nov. 2016 (RU 2016 4035), del 24 mag. 2017 (RU 2017 3233)
-e del 21 giu. 2017, in vigore dal 1° lug. 2017 (RU 2017 3573).
+dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016 (RU 2016
+4031), del 28 ott. 2016 (RU 2016 4033), della DGD dell’11 nov. 2016 (RU 2016 4035),
+del 24 mag. 2017 (RU 2017 3233), del 21 giu. 2017 (RU 2017 3573) e del DFF dell’11
+ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 4889).
 
 11
 
@@ -2764,8 +2764,7 @@ libero scambio 2): fr. 4.80.
 
 —.10
 
-Cipolle argentate, in recipienti ecceden-per l’ulteriore lavorazione
-ti 50 kg
+Cetriolini, in recipienti eccedenti 10 kg per l’ulteriore lavorazione
 industriale
 Cetriolini, in recipienti eccedenti 50 kg per l’ulteriore lavorazione
 industriale
@@ -2782,7 +2781,7 @@ per l’ulteriore lavorazione
 Polpe
 industriale
 
-3.—
+3.––
 
 6.––
 
@@ -3182,6 +3181,12 @@ a riscaldamento elettrico)
 della voce di tariffa 6301
 o biancheria da letto della
 voce di tariffa 6302
+Tessuti di cotone, contenenti, in peso, per la fabbricazione di
+supporti per abrasivi
+almeno 85 % di cotone
+
+—.10
+
 Tessuti di cotone, contenenti, in peso, per la fabbricazione
 di supporti per abrasivi
 almeno 85 % di cotone
@@ -3197,14 +3202,6 @@ meno di 85 % di cotone
 Filati da multifilamenti di poliammidi, per la fabbricazione
 aventi un titolo di 220 a 5500 decitex di corde, cordoncini,
 nastri e cinghie
-Filati di filamenti sintetici (diversi
-per l’avvolgimento
-dai filati per cucire), di poliammidi,
-a spirale
-greggi, imbianchiti od appannati in
-bianco, non testurizzati, non ritorti, di
-16,7 decitex o meno, non condizionati
-per la vendita al minuto
 
 —.50
 
@@ -3214,9 +3211,9 @@ per la vendita al minuto
 
 5208.
 
+5208.
 5209.
 5211.
-5402.
 5402.
 
 30
@@ -3233,16 +3230,14 @@ per la vendita al minuto
 22 00
 23 00
 
+12 00
+13 00
 11 00
 12 00
 11 00
 12 00
 11 00
 19 00
-11 00
-19 00
-45 00
-51 00
 
 Tessuti honan e altri tessuti simili
 dell’Asia orientale, interamente di
@@ -3258,9 +3253,7 @@ esente
 
 —.10
 
-—.10
-
-10.—
+––.10
 
 631.012
 
@@ -3272,55 +3265,17 @@ Designazione della merce
 
 5402.
 
+Filati di filamenti sintetici (diversi
+per l’avvolgimento
+dai filati per cucire), di poliammidi,
+a spirale
+greggi, imbianchiti od appannati in
+bianco, non testurizzati, non ritorti, di
+16,7 decitex o meno, non condizionati
+per la vendita al minuto
 Filati da multifilamenti di poliesteri,
-aventi un titolo di 220 a 5500 decitex
-
-5402.
-5402.
-
-5402.
-5402.
-
-5403.
-
-5404.
-5404.
-
-5404.
-5407.
-
-5509.
-
-20 00
-31 00
-31 00
-33 00
-45 00
-
-32 00
-44 00
-49 00
-59 00
-10 00
-
-11 00
-11 00
-12 00
-19 00
-90 00
-10 00
-
-21 00
-99 10
-99 20
-
-Impiego
-
-Dazio di favore
-Fr. / 100 kg
-peso lordo
-
 per la fabbricazione
+aventi un titolo di 220 a 5500 decitex
 di corde, cordoncini,
 nastri e cinghie
 Cordura, filati testurizzati, di poliam- per la torcitura o la
@@ -3359,11 +3314,47 @@ di spazzole e pennelli,
 misti con altre fibre
 scope e spolverini
 
-—.50
+5402.
+5402.
+5402.
+
+5402.
+5402.
+
+5403.
+
+5404.
+5404.
+
+5404.
+5407.
+
+11 00
+19 00
+45 00
+51 00
+20 00
+31 00
+31 00
+33 00
+45 00
+
+32 00
+44 00
+49 00
+59 00
+10 00
+
+11 00
+11 00
+12 00
+19 00
+90 00
+10 00
 
 Lamelle di polipropilene fibrillate
 
-—.50
+Impiego
 
 per la fabbricazione
 di corde, cordoncini,
@@ -3376,13 +3367,14 @@ a riscaldamento elettrico)
 della voce di tariffa 6301
 o biancheria da letto della
 voce di tariffa 6302
-per la fabbricazione di fili
-Filati di fibre sintetiche discontinue
-e corde di gomma ricoperti di materie tessili della
-voce di tariffa 5604.1000
-o di spago, corde e funi
-della voce di tariffa 5607
 
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+10.—
+
+—.50
 55.—
 —.10
 
@@ -3394,8 +3386,7 @@ della voce di tariffa 5607
 10.—
 30.—
 
-—.10
-
+—.50
 —.10
 
 31
@@ -3408,9 +3399,11 @@ Voce di tariffa
 
 Designazione della merce
 
-5510.
+5509.
 
-Filati di fibre artificiali discontinue
+Filati di fibre sintetiche discontinue
+
+5510.
 
 5512.
 
@@ -3426,9 +3419,12 @@ Filati di fibre artificiali discontinue
 
 6210.
 6307.
-6307.
 
 32
+
+21 00
+99 10
+99 20
 
 11 00
 
@@ -3449,10 +3445,15 @@ Filati di fibre artificiali discontinue
 
 10 00
 90 99
-90 99
 
 Impiego
 
+per la fabbricazione di fili
+e corde di gomma ricoperti di materie tessili della
+voce di tariffa 5604.1000
+o di spago, corde e funi
+della voce di tariffa 5607
+Filati di fibre artificiali discontinue
 per la fabbricazione di fili
 e corde di gomma ricoperti di materie tessili della
 voce di tariffa 5604.1000
@@ -3505,15 +3506,12 @@ una sola volta
 Altri manufatti confezionati in stoffa per utilizzo negli ospedali
 non tessuta di polipropilene o polietile- e nelle cliniche
 ne, utilizzabili una sola volta
-Mascherine igieniche o mascherine
-per la previdenza in caso
-chirurgiche del tipo II o IIR (norma
-di pandemia
-europea EN14683)
 
 Dazio di favore
 Fr. / 100 kg
 peso lordo
+
+—.10
 
 —.10
 
@@ -3531,7 +3529,6 @@ peso lordo
 
 40.—
 40.—
-40.—
 
 631.012
 
@@ -3541,15 +3538,20 @@ Voce di tariffa
 
 Designazione della merce
 
-6309.
+6307.
 
+Mascherine igieniche o mascherine
+per la previdenza in caso
+chirurgiche del tipo II o IIR (norma
+di pandemia
+europea EN14683)
 Oggetti da rigattiere, di materie tessili, per la sfilacciatura o
 recanti tracce apprezzabili di uso e
 per la fabbricazione
 presentati alla rinfusa o in balle, sacchi di strofinacci
 o imballaggi simili
-Calzature
 per la fabbricazione
+Calzature
 di pattini da ghiaccio e
 pattini a rotelle
 per la fusione e per
@@ -3569,7 +3571,48 @@ Palladio
 il recupero dei metalli
 preziosi
 
-—.03
+6309.
+
+6403.
+7106.
+7108.
+7110.
+7110.
+7113.
+7113.
+7114.
+7114.
+7115.
+7115.
+7217.
+7225.
+7226.
+7601.
+7605.
+
+90 99
+00 00
+
+19 00
+92 90
+13 00
+11 00
+21 00
+29 00
+11 00
+19 00
+11 90
+19 90
+90 10
+90 20
+10 10
+19 90
+11 90
+19 90
+20 00
+21 00
+
+Impiego
 
 Minuterie e oggetti di gioielleria e loro per la fusione e per
 parti, di argento
@@ -3614,58 +3657,19 @@ zione o trafilatura
 Fili di alluminio
 per la trafilatura e ulteriore lavorazione industriale
 
-8.—
-
-6403.
-7106.
-7108.
-7110.
-7110.
-7113.
-7113.
-7114.
-7114.
-7115.
-7115.
-7217.
-7225.
-7226.
-7601.
-7605.
-
-00 00
-
-19 00
-92 90
-13 00
-11 00
-21 00
-29 00
-11 00
-19 00
-11 90
-19 90
-90 10
-90 20
-10 10
-19 90
-11 90
-19 90
-20 00
-21 00
-
-Impiego
-
 Dazio di favore
 Fr. / 100 kg
 peso lordo
+
+40.—
+—.03
 
 48.—
 8.—
 8.—
 8.—
 8.—
-
+8.—
 8.—
 8.—
 8.—
