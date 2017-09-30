@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2016-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4533/show_as_json"
+version: "2017-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4634/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerisch
 
 (EG StPO)
 
-Vom 10.03.2010 (Stand 01.07.2016)
+Vom 10.03.2010 (Stand 01.10.2017)
 
 Der Kantonsrat von Solothurn
 
@@ -50,7 +50,8 @@ beschliesst:
 - a) die Kantonspolizei, die anderen Polizeiorgane des Kantons und der Gemeinden sowie das Grenzwachtkorps, soweit sie Aufgaben nach der Schweizerischen Strafprozessordnung erfüllen;
 - b) andere Personen, denen in der besonderen Gesetzgebung hinsichtlich bestimmter Amtsverrichtungen Aufgaben nach der Schweizerischen Strafprozessordnung übertragen sind;
 - c) die Staatsanwaltschaft und die Jugendanwaltschaft im Rahmen ihrer gesetzlichen Befugnisse;
-- d) die Friedensrichter und Friedensrichterinnen und im Rahmen ihrer gesetzlichen Befugnisse die kantonalen und kommunalen Verwaltungsbehörden und anderen Behörden.
+- d)\* die Friedensrichter und Friedensrichterinnen und im Rahmen ihrer gesetzlichen Befugnisse die kantonalen und kommunalen Verwaltungsbehörden und anderen Behörden;
+- e)\* die Vollzugsorgane der Lebensmittelkontrolle.
 
 ## 1.3. Nationale und internationale Rechtshilfe
 
@@ -103,11 +104,13 @@ beschliesst:
 
 <sup>1<sup>quater</sup></sup> Bei Informationen, die gestützt auf die Absätze 1<sup>bis</sup> und 1<sup>ter</sup> erfolgen, informieren die Strafbehörden die Betroffenen in der Regel gleichzeitig mit der Information an die andere Behörde.\*
 
+<sup>1<sup>quinquies</sup></sup> Die Strafbehörden informieren die zuständige Kontrollbehörde über Urteile betreffend Widerhandlungen gegen das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) vom 20. Juni 2014[^7] oder die dazugehörigen Ausführungserlasse.\*
+
 <sup>2</sup> Vorbehalten bleiben Mitteilungsrechte und -pflichten gemäss anderen Erlassen.
 
 ###### § 9<sup>bis</sup>\* Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht
 
-<sup>1</sup> Die Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht richtet sich nach Artikel 74 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^7].
+<sup>1</sup> Die Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht richtet sich nach Artikel 74 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^8].
 
 ###### § 9<sup>ter</sup>\* Orientierung der Öffentlichkeit über Verfahren nach kantonalem Strafrecht
 
@@ -121,7 +124,7 @@ beschliesst:
 
 <sup>1</sup> Für die Fristbestimmung gemäss Artikel 90 Absatz 2 StPO gelten als vom kantonalen Recht anerkannte Feiertage: Neujahr, der 2. Januar, Karfreitag, der Ostermontag, Auffahrt, der Pfingstmontag, der 1. Mai, Fronleichnam, Mariä Himmelfahrt, Allerheiligen, der 25. und der 26. Dezember.
 
-###### § 11 Datenbearbeitung gemäss ViCLAS-Konkordat[^8]
+###### § 11 Datenbearbeitung gemäss ViCLAS-Konkordat[^9]
 
 <sup>1</sup> Über Anträge der Zentralstelle ViCLAS gemäss Artikel 13 Absatz 1 Buchstabe b des ViCLAS-Konkordats entscheidet diejenige Strafbehörde, welche in der Strafsache als letzte Instanz entschieden hat.
 
@@ -161,7 +164,7 @@ beschliesst:
 
 ###### § 17 Rechte und Pflichten der Inhaftierten (Art. 235 StPO)
 
-<sup>1</sup> Soweit der Vollzug der Untersuchungs- und Sicherheitshaft nicht in Artikel 234 und 235 StPO[^9] geregelt ist, richten sich die Rechte und Pflichten der Gefangenen nach dem Gesetz über den Justizvollzug (Justizvollzugsgesetz) vom 13. November 2013[^10].\*
+<sup>1</sup> Soweit der Vollzug der Untersuchungs- und Sicherheitshaft nicht in Artikel 234 und 235 StPO[^10] geregelt ist, richten sich die Rechte und Pflichten der Gefangenen nach dem Gesetz über den Justizvollzug (Justizvollzugsgesetz) vom 13. November 2013[^11].\*
 
 ###### § 18 Aussonderung zum Schutz von Berufsgeheimnissen (Art. 271 Abs. 1 StPO)
 
@@ -183,7 +186,7 @@ beschliesst:
 
 ###### § 21 Antragsrecht der Sozialhilfebehörden und weiterer Behörden bei Vernachlässigung von Unterhaltspflichten (Art. 217 StGB)
 
-<sup>1</sup> Bei Vernachlässigung von Unterhaltspflichten können im Sinne von Artikel 217 Absatz 2 StGB[^11] das Departement des Innern, die Vorstehenden der Oberämter, die Sozialkommissionen der Sozialregionen sowie die Kindes- und Erwachsenenschutzbehörden Strafantrag stellen.\*
+<sup>1</sup> Bei Vernachlässigung von Unterhaltspflichten können im Sinne von Artikel 217 Absatz 2 StGB[^12] das Departement des Innern, die Vorstehenden der Oberämter, die Sozialkommissionen der Sozialregionen sowie die Kindes- und Erwachsenenschutzbehörden Strafantrag stellen.\*
 
 ###### § 22 Genehmigung von Nichtanhandnahme-, Sistierungs und Einstellungsverfügungen; Rechtsmittel (Art. 310, 314 und 322 StPO)
 
@@ -211,7 +214,7 @@ beschliesst:
 
 ###### § 25 Gebührentarif, Kosten (Art. 424 StPO)
 
-<sup>1</sup> Die Erhebung der Verfahrenskosten richtet sich nach dem Gebührentarif[^12], soweit die Schweizerische Strafprozessordnung keine Regelung enthält.
+<sup>1</sup> Die Erhebung der Verfahrenskosten richtet sich nach dem Gebührentarif[^13], soweit die Schweizerische Strafprozessordnung keine Regelung enthält.
 
 ###### § 26 Entschädigung von Privatpersonen
 
@@ -223,7 +226,7 @@ beschliesst:
 
 <sup>1</sup> Für den Vollzug von Freiheitsstrafen, von gemeinnütziger Arbeit und von Massnahmen ist bei Erwachsenen das Departement des Innern zuständig.
 
-<sup>2</sup> Der Vollzug richtet sich nach dem Justizvollzugsgesetz[^13].\*
+<sup>2</sup> Der Vollzug richtet sich nach dem Justizvollzugsgesetz[^14].\*
 
 <sup>3</sup> Die zuständige Stelle des Departements trifft die in diesem Bereich notwendigen nachträglichen Anordnungen, soweit diese nicht durch das Bundesrecht oder das kantonale Recht ausdrücklich einer anderen Behörde vorbehalten werden.
 
@@ -341,12 +344,12 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a) Strafprozessordnung (StPO) vom 7. Juni 1970[^14];
-- b) Kantonsratsbeschluss vom 12. Juni 1994 betreffend den Beitritt des Kantons Solothurn zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^15].
+- a) Strafprozessordnung (StPO) vom 7. Juni 1970[^15];
+- b) Kantonsratsbeschluss vom 12. Juni 1994 betreffend den Beitritt des Kantons Solothurn zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^16].
 
 <sup>2</sup> Folgender Erlass wird aus der Gesetzessammlung entfernt:
 
-- a) Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^16].
+- a) Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^17].
 
 ###### § 43 Inkrafttreten
 
@@ -386,16 +389,22 @@ GS 105, 51
 | 12.11.2014 | 01.03.2015 | § 24 Abs. 4 | eingefügt | GS 2014, 63 |
 | 12.11.2014 | 01.03.2015 | § 35<sup>bis</sup> | eingefügt | GS 2014, 63 |
 | 16.12.2015 | 01.07.2016 | § 12 | aufgehoben | GS 2015, 60 |
+| 17.05.2017 | 01.10.2017 | § 3 Abs. 1, d) | geändert | GS 2017, 26 |
+| 17.05.2017 | 01.10.2017 | § 3 Abs. 1, e) | eingefügt | GS 2017, 26 |
+| 17.05.2017 | 01.10.2017 | § 9 Abs. 1<sup>quinquies</sup> | eingefügt | GS 2017, 26 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.03.2010 | 01.01.2011 | Erstfassung | GS 105, 51 |
+| § 3 Abs. 1, d) | 17.05.2017 | 01.10.2017 | geändert | GS 2017, 26 |
+| § 3 Abs. 1, e) | 17.05.2017 | 01.10.2017 | eingefügt | GS 2017, 26 |
 | § 6<sup>bis</sup> | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
 | § 9 Abs. 1<sup>bis</sup> | 09.11.2011 | 01.03.2012 | eingefügt | GS 2011, 28 |
 | § 9 Abs. 1<sup>ter</sup> | 09.11.2011 | 01.03.2012 | eingefügt | GS 2011, 28 |
 | § 9 Abs. 1<sup>quater</sup> | 09.11.2011 | 01.03.2012 | eingefügt | GS 2011, 28 |
+| § 9 Abs. 1<sup>quinquies</sup> | 17.05.2017 | 01.10.2017 | eingefügt | GS 2017, 26 |
 | § 9<sup>bis</sup> | 11.03.2012 | 01.07.2012 | eingefügt | GS 2012, 16 |
 | § 9<sup>ter</sup> | 11.03.2012 | 01.07.2012 | eingefügt | GS 2012, 16 |
 | § 10<sup>bis</sup> | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
@@ -418,13 +427,14 @@ GS 105, 51
 [^4]: SR 312.1.
 [^5]: BGS 125.12.
 [^6]: BGS 511.515.
-[^7]: SR 312.0.
-[^8]: BGS 511.515.
-[^9]: SR 312.0.
-[^10]: BGS 331.11.
-[^11]: SR 311.0.
-[^12]: BGS 615.11.
-[^13]: BGS 331.11.
-[^14]: GS 85, 73 (BGS 321.1).
-[^15]: GS 93, 120 (BGS 329.21).
-[^16]: GS 93, 122 (BGS 329.22).
+[^7]: SR 817.0.
+[^8]: SR 312.0.
+[^9]: BGS 511.515.
+[^10]: SR 312.0.
+[^11]: BGS 331.11.
+[^12]: SR 311.0.
+[^13]: BGS 615.11.
+[^14]: BGS 331.11.
+[^15]: GS 85, 73 (BGS 321.1).
+[^16]: GS 93, 120 (BGS 329.21).
+[^17]: GS 93, 122 (BGS 329.22).
