@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "926.711"
 title: "Tierseuchen- und Tierschutz-Verordnung"
 lang: "de"
-version: "2007-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/926.711/versions/4025/show_as_json"
+version: "2017-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/926.711/versions/4616/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15580"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Tierseuchen- und Tierschutz-Verordnung
 
 (TSSV)
 
-Vom 23.01.1996 (Stand 01.08.2007)
+Vom 23.01.1996 (Stand 01.10.2017)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -101,7 +101,8 @@ beschliesst:
 - a) Administration der Tierseuchenpolizei;
 - b) Sicherstellen eines zentralen Betriebsregisters (Klauentiere);
 - c) Führen der Tierseuchenkasse;
-- d) Abgabe der seuchenpolizeilichen Kennzeichen und Verkehrsscheine.
+- d)\* Abgabe der seuchenpolizeilichen Kennzeichen und Verkehrsscheine;
+- e)\* Veranlassen der Untersuchung der zu Kontrollzwecken erhobenen Proben in Laboratorien eigener Wahl.
 
 <sup>2</sup> Er ist für die Behandlung von Disziplinarfällen in Tierseuchensachen zuständig.
 
@@ -133,6 +134,8 @@ beschliesst:
 <sup>1</sup> Das Volkswirtschaftsdepartement teilt das Kantonsgebiet in Vollzugskreise auf. Für jeden Vollzugskreis wird ein Amtstierarzt oder eine -ärztin angestellt. Die Anstellung der Amtstierärzte und der -ärztinnen richtet sich nach der Gesetzgebung über das Staatspersonal. Sie übernehmen die Aufgaben der Kontrolltierärzte oder -ärztinnen, soweit diese Aufgaben dem Kanton obliegen.
 
 <sup>2</sup> Die Amtstierärzte oder -ärztinnen übernehmen die Aufgaben der Fleischkontrolleure oder -kontrolleurinnen, soweit ihnen diese Aufgaben zugeteilt werden.
+
+<sup>3</sup> Die Amtstierärzte und -tierärztinnen können Aufgaben, welche der Datenerhebung dienen, sowie die Schlachttier- und Fleischuntersuchungen an tierärztliche Hilfspersonen delegieren, sofern diese über die geforderte Ausbildung verfügen.\*
 
 ###### § 11 b) Kontrolltierärzte, -ärztinnen
 
@@ -297,6 +300,8 @@ beschliesst:
 
 <sup>3</sup> Träger der regionalen Anlagen sind Benützerorganisationen der betreffenden Region.
 
+<sup>4</sup> Der Regierungsrat kann bestimmen, dass Schlachtungen von kranken Tieren in den von ihm bezeichneten Schlachtanlagen (Notschlachtanlagen) durchgeführt werden (Art. 12 Abs. 3 der Verordnung über das Schlachten und die Fleischkontrolle (VSFK) vom 23. November 2005[^9]).\*
+
 ###### § 37 b) Bau
 
 <sup>1</sup> Der Neu- oder Ausbau von regionalen Schlachtanlagen erfolgt unter Mitwirkung des Veterinärdienstes.
@@ -313,7 +318,7 @@ beschliesst:
 
 ###### § 39 Entsorgung tierischer Abfälle
 
-<sup>1</sup> Alle tierischen Abfälle im Sinne der Verordnung über die Entsorgung tierischer Abfälle vom 3. Februar 1993 (VETA)[^9], welche nicht durch den Inhaber selbst entsorgt werden dürfen, sind in regionalen Tierkörpersammelstellen abzuliefern.
+<sup>1</sup> Alle tierischen Abfälle im Sinne der Verordnung über die Entsorgung tierischer Abfälle vom 3. Februar 1993 (VETA)[^10], welche nicht durch den Inhaber selbst entsorgt werden dürfen, sind in regionalen Tierkörpersammelstellen abzuliefern.
 
 <sup>2</sup> Der Regierungsrat schliesst mit Entsorgungsbetrieben eine Vereinbarung im Sinne des Bundesrechts ab. Der Inhalt der Verträge ist für die Inhaber tierischer Abfälle sowie für die Gemeinden verbindlich.
 
@@ -413,7 +418,7 @@ beschliesst:
 
 ###### § 54 Äufnung
 
-<sup>1</sup> Der jährliche Kantonsbeitrag wird unter Berücksichtigung des öffentlichen Interesses im Dienste der Volksgesundheit aufgrund der Beitragsverordnung des Kantonsrates zum kantonalen Landwirtschaftsgesetz vom 2. April 1996[^10] im Rahmen des Voranschlages festgesetzt.
+<sup>1</sup> Der jährliche Kantonsbeitrag wird unter Berücksichtigung des öffentlichen Interesses im Dienste der Volksgesundheit aufgrund der Beitragsverordnung des Kantonsrates zum kantonalen Landwirtschaftsgesetz vom 2. April 1996[^11] im Rahmen des Voranschlages festgesetzt.
 
 <sup>2</sup> Die Tierhalterbeiträge richten sich nach den Bedürfnissen der Kasse und werden vom Regierungsrat festgelegt.
 
@@ -492,7 +497,7 @@ beschliesst:
 
 ###### § 66 Tierschutzbehörde
 
-<sup>1</sup> Die Organe des Tierschutzes sind zuständig für den Vollzug des Tierschutzgesetzes vom 9. März 1978 (TSchG)[^11] und der Tierschutzverordnung vom 27. Mai 1981 (TSchV)[^12].
+<sup>1</sup> Die Organe des Tierschutzes sind zuständig für den Vollzug des Tierschutzgesetzes vom 9. März 1978 (TSchG)[^12] und der Tierschutzverordnung vom 27. Mai 1981 (TSchV)[^13].
 
 ###### § 67 Organe
 
@@ -599,7 +604,7 @@ beschliesst:
 
 ###### § 77 Ausbildung
 
-<sup>1</sup> Die Ausbildung richtet sich nach der Verordnung über den Erwerb des Fähigkeitsausweises für Tierpfleger vom 22. August 1986[^13].
+<sup>1</sup> Die Ausbildung richtet sich nach der Verordnung über den Erwerb des Fähigkeitsausweises für Tierpfleger vom 22. August 1986[^14].
 
 <sup>2</sup> Als Ausbildner kommen nur Personen in Betracht, die den Anforderungen nach Bundesrecht genügen und über mehrjährige Erfahrung im Umgang mit Tieren verfügen.
 
@@ -767,13 +772,13 @@ beschliesst:
 
 <sup>1</sup> Aufgehoben sind:
 
-- a) die Vollzugsverordnung zum eidgenössischen Tierschutzgesetz vom 5. Juni 1984[^14];
-- b) der Wittmersche Tierschutzfonds (RRB vom 24. Januar 1941)[^15];
-- c) die Verordnung über die Benützung der Hunde als Zugtiere vom 23. Januar 1923[^16];
-- d) das Verbot des Inverkehrbringens von Tierdesinfektionsmitteln mit chlorierten persistenten Kohlenwasserstoffen (RRB vom 2. Mai 1969)[^17];
-- e) die Vollzugsverordnung zum Gesetz über die Bekämpfung von Tierseuchen vom 13. Januar 1987[^18];
-- f) die Weisungen über die Bekämpfung der Rinderseuche IBR/IPV im Kanton Solothurn vom 29. November 1983[^19];
-- g) die Verordnung über die Honorare, Entschädigungen, Gebühren und Beiträge zum Gesetz über die Bekämpfung von Tierseuchen vom 3. November 1992[^20].
+- a) die Vollzugsverordnung zum eidgenössischen Tierschutzgesetz vom 5. Juni 1984[^15];
+- b) der Wittmersche Tierschutzfonds (RRB vom 24. Januar 1941)[^16];
+- c) die Verordnung über die Benützung der Hunde als Zugtiere vom 23. Januar 1923[^17];
+- d) das Verbot des Inverkehrbringens von Tierdesinfektionsmitteln mit chlorierten persistenten Kohlenwasserstoffen (RRB vom 2. Mai 1969)[^18];
+- e) die Vollzugsverordnung zum Gesetz über die Bekämpfung von Tierseuchen vom 13. Januar 1987[^19];
+- f) die Weisungen über die Bekämpfung der Rinderseuche IBR/IPV im Kanton Solothurn vom 29. November 1983[^20];
+- g) die Verordnung über die Honorare, Entschädigungen, Gebühren und Beiträge zum Gesetz über die Bekämpfung von Tierseuchen vom 3. November 1992[^21].
 
 ###### § 104 Inkrafttreten
 
@@ -837,6 +842,10 @@ GS 93, 835
 | 06.03.2007 | 01.08.2007 | § 81 Abs. 4 | eingefügt | - |
 | 06.03.2007 | 01.08.2007 | § 81<sup>bis</sup> | eingefügt | - |
 | 06.03.2007 | 01.08.2007 | § 88 | aufgehoben | - |
+| 06.06.2017 | 01.10.2017 | § 8 Abs. 1, d) | geändert | GS 2017, 30 |
+| 06.06.2017 | 01.10.2017 | § 8 Abs. 1, e) | eingefügt | GS 2017, 30 |
+| 06.06.2017 | 01.10.2017 | § 10 Abs. 3 | eingefügt | GS 2017, 30 |
+| 06.06.2017 | 01.10.2017 | § 36 Abs. 4 | eingefügt | GS 2017, 30 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -858,13 +867,17 @@ GS 93, 835
 | § 7 Abs. 1, k) | 12.07.2005 | 01.11.2005 | aufgehoben | - |
 | § 7 Abs. 1, l) | 12.07.2005 | 01.11.2005 | geändert | - |
 | § 8 | 29.06.1998 | 01.10.1998 | Sachüberschrift geändert | - |
+| § 8 Abs. 1, d) | 06.06.2017 | 01.10.2017 | geändert | GS 2017, 30 |
+| § 8 Abs. 1, e) | 06.06.2017 | 01.10.2017 | eingefügt | GS 2017, 30 |
 | § 9 Abs. 1 | 29.06.1998 | 01.10.1998 | geändert | - |
 | § 9 Abs. 3, a) | 12.07.2005 | 01.11.2005 | aufgehoben | - |
 | § 9 Abs. 3, l) | 12.07.2005 | 01.11.2005 | aufgehoben | - |
 | § 10 | 12.07.2005 | 01.11.2005 | totalrevidiert | - |
+| § 10 Abs. 3 | 06.06.2017 | 01.10.2017 | eingefügt | GS 2017, 30 |
 | § 14 | 12.07.2005 | 01.11.2005 | aufgehoben | - |
 | § 17 | 12.07.2005 | 01.11.2005 | totalrevidiert | - |
 | § 31 Abs. 2 | 12.07.2005 | 01.11.2005 | geändert | - |
+| § 36 Abs. 4 | 06.06.2017 | 01.10.2017 | eingefügt | GS 2017, 30 |
 | § 58 Abs. 1, a) | 12.07.2005 | 01.11.2005 | geändert | - |
 | § 67 Abs. 1, c) | 29.06.1998 | 01.10.1998 | geändert | - |
 | § 67 Abs. 1, d<sup>bis</sup>) | 29.06.1998 | 01.10.1998 | eingefügt | - |
@@ -891,15 +904,16 @@ GS 93, 835
 [^6]: BGS 126.1.
 [^7]: BGS 926.712.
 [^8]: SR 916.401.
-[^9]: SR 916.441.22.
-[^10]: BGS 921.13.
-[^11]: SR 455.
-[^12]: SR 455.1.
-[^13]: SR 455.12.
-[^14]: GS 89, 489 (BGS 435.148.1).
-[^15]: GS 75, 193 (BGS 435.148.3).
-[^16]: GS 69, 14 (BGS 435.148.6).
-[^17]: GS 84, 293 (BGS 926.714.2).
-[^18]: GS 90, 747 (BGS 926.712).
-[^19]: GS 89, 367 (BGS 926.712.1).
-[^20]: GS 92, 650 (BGS 926.716).
+[^9]: SR 817.190.
+[^10]: SR 916.441.22.
+[^11]: BGS 921.13.
+[^12]: SR 455.
+[^13]: SR 455.1.
+[^14]: SR 455.12.
+[^15]: GS 89, 489 (BGS 435.148.1).
+[^16]: GS 75, 193 (BGS 435.148.3).
+[^17]: GS 69, 14 (BGS 435.148.6).
+[^18]: GS 84, 293 (BGS 926.714.2).
+[^19]: GS 90, 747 (BGS 926.712).
+[^20]: GS 89, 367 (BGS 926.712.1).
+[^21]: GS 92, 650 (BGS 926.716).
