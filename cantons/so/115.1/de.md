@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.1"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2017-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/4559/show_as_json"
+version: "2017-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/4625/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die wirkungsorientierte Verwaltungsführung
 
 (WoV-G)
 
-Vom 03.09.2003 (Stand 01.01.2017)
+Vom 03.09.2003 (Stand 01.10.2017)
 
 Der Kantonsrat von Solothurn
 
@@ -647,6 +647,8 @@ Er kann diese Befugnis übertragen.
 
 <sup>2</sup> Die Finanzkontrolle übt die Finanzaufsicht auch über kantonale Anstalten und Stiftungen aus, bei denen nach Gesetz oder Statuten eine eigene Revisions- oder Kontrollstelle eingerichtet ist, soweit die Finanzkommission des Kantonsrates oder der Regierungsrat im Einzelfall einen Auftrag erteilen.
 
+<sup>2<sup>bis</sup></sup> Die Pensionskasse Kanton Solothurn ist von der Finanzaufsicht ausgenommen.\*
+
 <sup>3</sup> Die Finanzaufsicht über die Gemeinden richtet sich nach dem Gemeindegesetz[^4].
 
 <sup>4</sup> Die Finanzkontrolle koordiniert ihre Tätigkeit mit anderen Organen, die Revisionsaufgaben wahrnehmen.
@@ -885,6 +887,7 @@ GS 98, 185
 | 28.09.2014 | 01.01.2015 | § 23<sup>bis</sup> Abs. 3 | eingefügt | GS 2014, 47 |
 | 11.05.2016 | 01.01.2017 | § 25 Abs. 2, d) | geändert | GS 2016, 17 |
 | 11.05.2016 | 01.01.2017 | § 25 Abs. 2, e) | eingefügt | GS 2016, 17 |
+| 09.05.2017 | 01.10.2017 | § 62 Abs. 2<sup>bis</sup> | eingefügt | GS 2017, 19 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -934,6 +937,7 @@ GS 98, 185
 | § 59 Abs. 1, c) | 22.03.2011 | 01.01.2012 | aufgehoben | GS 2011, 10 |
 | § 59 Abs. 4, d) | 22.03.2011 | 01.01.2012 | aufgehoben | GS 2011, 10 |
 | § 59 Abs. 5 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 62 Abs. 2<sup>bis</sup> | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 121.2.
