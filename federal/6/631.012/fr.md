@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20170701-fr-pdf-a.pdf"
+version: "2017-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20171001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20171001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er juillet 2017)
+du 4 avril 2007 (Etat le 1er octobre 2017)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -804,7 +804,8 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 16 mars 2016 (RO 2016 1093). M
 jour selon le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), de la DGD du
 20 oct. 2016 (RO 2016 3569), du DFF du 28 oct. 2016 (RO 2016 4031), du 28 oct. 2016
 (RO 2016 4033), de la DGD du 11 nov. 2016 (RO 2016 4035), du 24 mai 2017
-(RO 2017 3233) et du 21 juin 2017, en vigueur depuis le 1er juil. 2017 (RO 2017 3573).
+(RO 2017 3233), du 21 juin 2017 (RO 2017 3573) et du DFF du 11 août 2017, en vigueur
+depuis le 1er oct. 2017 (RO 2017 4889).
 
 11
 
@@ -2814,8 +2815,8 @@ partenaires de libre-échange (ordonnance du 27 juin 1995 sur le libreéchange 2
 
 6.––
 
-Cornichons, en récipients
-excédant 50 kg
+Cornichons, en récipients excédant
+10 kg
 Oignons perlés, en récipients
 excédant 50 kg
 Peperoncini (capsicum annuum L.),
@@ -2824,7 +2825,7 @@ Légumes à cosse, écossés, précuits ou
 étuvés, séchés, en récipients de plus
 de 5 kg
 
-3.—
+3.––
 
 2001.
 2001.
@@ -3285,8 +3286,8 @@ du numéro du tarif 6301
 ou de linge de lit du
 numéro du tarif 6302
 Tissus de coton, contenant au moins pour la fabrication de
-supports pour abrasifs
 85 % en poids de coton
+supports pour abrasifs
 
 5107.
 
@@ -3296,11 +3297,9 @@ supports pour abrasifs
 
 5208.
 
+5208.
 5209.
 5211.
-5402.
-5402.
-
 5402.
 5402.
 
@@ -3318,6 +3317,8 @@ supports pour abrasifs
 22 00
 23 00
 
+12 00
+13 00
 11 00
 12 00
 11 00
@@ -3328,8 +3329,6 @@ supports pour abrasifs
 19 00
 45 00
 51 00
-20 00
-31 00
 
 Emploi
 
@@ -3346,6 +3345,14 @@ brut
 —.10
 
 —.10
+
+––.10
+
+Tissus de coton, contenant au moins
+85 % en poids de coton
+
+pour la fabrication de
+supports pour abrasifs
 
 —.10
 
@@ -3373,20 +3380,8 @@ que les fils à coudre), en polyamide,
 texturés, simples, de 16,7 décitex ou
 moins, non conditionnés pour la vente
 au détail
-Fils de multifilaments de polyester,
-pour la fabrication
-titrant de 220 à 5500 décitex
-de cordes, cordelettes,
-rubans et sangles
-Cordura, fils texturés de polyamide,
-pour le retordage ou
-titrant de 180 à 370 dtex
-le tissage
 
 10.—
-
-—.50
-55.—
 
 31
 
@@ -3402,8 +3397,22 @@ Emploi
 
 5402.
 
+20 00
+
+Fils de multifilaments de polyester,
+titrant de 220 à 5500 décitex
+
+31 00
+
+Cordura, fils texturés de polyamide,
+titrant de 180 à 370 dtex
 Fils de filaments synthétiques
 
+pour la fabrication
+de cordes, cordelettes,
+rubans et sangles
+pour le retordage ou
+le tissage
 pour la fabrication de fils
 et cordes de caoutchouc,
 recouverts de textiles du
@@ -3418,6 +3427,9 @@ pour le guipage
 5402.
 5402.
 
+5402.
+5402.
+
 5403.
 
 5404.
@@ -3427,8 +3439,6 @@ pour le guipage
 5407.
 
 5509.
-
-5510.
 
 32
 
@@ -3452,8 +3462,6 @@ pour le guipage
 21 00
 99 10
 99 20
-
-11 00
 
 Cordura, fils texturés de polyamide,
 titrant de 560 dtex
@@ -3483,9 +3491,9 @@ pour la fabrication de
 cordes, cordelettes, rubans
 et sangles
 Tissus obtenus à partir de fils à haute pour la confection de
-ténacité de nylon ou d’autres polyacouvertures de lits (autres
+couvertures de lits (autres
+ténacité de nylon ou d’autres polyaque les couvertures
 mides ou de polyester
-que les couvertures
 chauffantes électriques)
 du numéro du tarif 6301
 ou de linge de lit du
@@ -3498,18 +3506,13 @@ numéro du tarif
 5604.1000, ou de fils,
 ficelles et cordages du
 numéro du tarif 5607
-Fils de fibres artificielles discontinues pour la fabrication de fils
-et cordes de caoutchouc,
-recouverts de textiles du
-numéro du tarif
-5604.1000, ou de fils,
-ficelles et cordages du
-numéro du tarif 5607
 
 Taux du droit
 Fr. par 100 kg
 brut
 
+—.50
+55.—
 —.10
 
 40.—
@@ -3525,8 +3528,6 @@ brut
 
 —.10
 
-—.10
-
 631.012
 
 O sur les allégements douaniers
@@ -3535,17 +3536,24 @@ No du tarif
 
 Désignation de la marchandise
 
-5512.
+5510.
 
+Fils de fibres artificielles discontinues pour la fabrication de fils
+et cordes de caoutchouc,
+recouverts de textiles du
+numéro du tarif
+5604.1000, ou de fils,
+ficelles et cordages du
+numéro du tarif 5607
 Tissus de fibres synthétiques
 pour la fabrication de
 discontinues contenant au moins 85 % supports pour abrasifs
 en poids de fibres discontinues de
 polyester, écrus ou blanchis
-Tissus en fibres discontinues
 pour la confection de
-de polyester
+Tissus en fibres discontinues
 couvertures de lits (autres
+de polyester
 que les couvertures
 chauffantes électriques)
 du numéro du tarif 6301
@@ -3590,17 +3598,8 @@ Autres articles confectionnés
 pour utilisation dans les
 en non-tissés de polypropylène ou de hôpitaux et cliniques
 polyéthylène, à usage unique
-Masques d’hygiène ou masques
-pour la prévention
-chirurgicaux de type II ou IIR
-des pandémies
-(norme européenne EN14683)
-Articles de friperie en matières texpour l’effilochage ou la
-tiles, portant des traces appréciables
-fabrication de chiffons
-d’usage et présentés en vrac ou en
-balles, sacs ou conditionnements
-similaires
+
+5512.
 
 5513.
 
@@ -3614,8 +3613,8 @@ similaires
 
 6210.
 6307.
-6307.
-6309.
+
+11 00
 
 11 00
 
@@ -3634,14 +3633,14 @@ similaires
 
 10 00
 90 99
-90 99
-00 00
 
 Emploi
 
 Taux du droit
 Fr. par 100 kg
 brut
+
+—.10
 
 —.10
 
@@ -3657,8 +3656,6 @@ brut
 
 40.—
 40.—
-40.—
-—.03
 
 33
 
@@ -3672,9 +3669,26 @@ Désignation de la marchandise
 
 Emploi
 
-6403.
+6307.
 
+Masques d’hygiène ou masques
+chirurgicaux de type II ou IIR
+(norme européenne EN14683)
+Articles de friperie en matières textiles, portant des traces appréciables
+d’usage et présentés en vrac ou en
+balles, sacs ou conditionnements
+similaires
 Souliers
+
+pour la prévention
+des pandémies
+
+40.—
+
+pour l’effilochage ou la
+fabrication de chiffons
+
+—.03
 
 pour la fabrication
 de patins à glace ou
@@ -3703,11 +3717,17 @@ métaux précieux
 
 8.—
 
+6309.
+
+6403.
 7106.
 7108.
 7110.
 7110.
 7113.
+
+90 99
+00 00
 
 19 00
 92 90
@@ -3723,8 +3743,6 @@ métaux précieux
 7225.
 7226.
 7601.
-7605.
-8408.
 
 34
 
@@ -3760,8 +3778,6 @@ Argent, sous formes mi-ouvrées
 11 90
 19 90
 20 00
-21 00
-20 10
 
 pour la fonte et la
 récupération des
@@ -3795,16 +3811,6 @@ inférieure à 600 mm
 d’appareils
 Alliages d’aluminium sous forme brute pour matriçage, laminage
 ou étirage
-Fils en aluminium
-pour l’étirage et pour la
-mise en œuvre industrielle
-pour le montage dans des
-Moteurs à piston, à allumage par
-chariots de transport à
-compression (moteur diesel)
-moteur pour l’agriculture
-de la position du tarif
-8704
 
 Taux du droit
 Fr. par 100 kg
@@ -3824,8 +3830,6 @@ brut
 —.20
 —.20
 10.—
-—.60
-21.—
 
 631.012
 
@@ -3837,22 +3841,44 @@ Désignation de la marchandise
 
 Emploi
 
-8408.
+7605.
 
-Moteurs diesel ou semi-diesel
-des types utilisés pour la propulsion
-de véhicules du chap. 87
+Fils en aluminium
 
+pour l’étirage et pour la
+mise en œuvre industrielle
+pour le montage dans des
+chariots de transport à
+moteur pour l’agriculture
+de la position du tarif
+8704
 pour le montage dans des
 machines, appareils et
 engins mécaniques
 du chap. 84
 
+8408.
+
+8408.
+
+21 00
+20 10
+
+Moteurs à piston, à allumage par
+compression (moteur diesel)
+
 20 90
+
+Moteurs diesel ou semi-diesel
+des types utilisés pour la propulsion
+de véhicules du chap. 87
 
 Taux du droit
 Fr. par 100 kg
 brut
+
+—.60
+21.—
 
 21.—
 
