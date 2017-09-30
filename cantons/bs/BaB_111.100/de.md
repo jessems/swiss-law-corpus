@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 111.100"
 title: "Gemeindeordnung der Bürgergemeinde der Stadt Basel"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20111.100/versions/2957/show_as_json"
+version: "2017-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20111.100/versions/4529/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5028"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 111.100
 
 Gemeindeordnung der Bürgergemeinde der Stadt Basel[^1]
 
-Vom 22. Oktober 1985 (Stand 1. August 2014)
+Vom 22. Oktober 1985 (Stand 1. Oktober 2017)
 
 Der Weitere Bürgerrat der Stadt Basel erlässt
 
@@ -37,7 +37,7 @@ folgende Gemeindeordnung:
 
 - 1. Sie erteilt das Gemeindebürgerrecht.
 - 2. Sie betreut Kranke, Betagte und Behinderte.
-- 3. \* Sie besorgt die öffentliche Sozialhilfe, soweit diese ihr delegiert wird.
+- 3. \* …
 - 4. Sie betreut Kinder und Jugendliche.
 - 5. Sie verwaltet ihr Vermögen und dasjenige ihrer Institutionen.
 - 6. Sie beaufsichtigt die ihr zugeordneten Stiftungen und Korporationen.
@@ -45,21 +45,21 @@ folgende Gemeindeordnung:
 
 ## (II.) 2. Führungsinstrumente
 
-###### § 2a \* Produktegruppenrahmen
-
-<sup>1</sup> Der Produktegruppenrahmen ist das Verzeichnis sämtlicher Produktegruppen der Bürgergemeinde der Stadt Basel.
-
-<sup>2</sup> Er wird als Ordnung erlassen.
+###### § 2a \* …
 
 ###### § 2b \* Produktegruppe
 
-<sup>1</sup> Der Bürgergemeinderat legt für jede Produktegruppe übergeordnete Ziele und Steuerungsvorgaben fest.
+<sup>1</sup> Der Bürgergemeinderat beschliesst jede Produktegruppe und bestimmt deren Inhalt. Er legt für jede Produktegruppe übergeordnete Ziele und Steuerungsvorgaben fest. \*
 
 <sup>2</sup> Die Steuerungsvorgaben bestimmen in den Grundzügen Menge und Qualität der zu erbringenden Leistungen und der zu erzielenden Wir-kungen.
 
 <sup>3</sup> Der Bürgergemeinderat bestimmt den Detaillierungsgrad der Vor-gaben.
 
 <sup>4</sup> Er kann für einzelne Produktegruppen auf Steuerungsvorgaben ver-zichten, wenn er dafür über keinen oder wenig Ermessensspielraum verfügt.
+
+<sup>5</sup> Die Produktegruppen der Christoph Merian Stiftung betreffend die Verwendung des Ertragsanteils der Bürgergemeinde können vom Bürgergemeinderat wie vorgelegt beschlossen oder zurückgewiesen werden. Im Gegensatz zu den Produktegruppen der Institutionen bzw. der Zentralen Dienste ist hier eine materielle Änderung nicht möglich. \*
+
+<sup>6</sup> Für den Fall einer Zurückweisung durch den Bürgergemeinderat bleiben die bisherigen Produktegruppen solange gültig, bis neue Produktegruppen rechtskräftig beschlossen sind. \*
 
 ###### § 2c \* Globalkredite
 
@@ -119,7 +119,7 @@ folgende Gemeindeordnung:
 
 <sup>2</sup> Er kann die Produktegruppen mit dem entsprechenden Globalkredit in einzelne Produkte mit entsprechenden Produktekrediten aufteilen.
 
-<sup>3</sup> Er beauftragt die Institutionen, die Christoph Merian Stiftung und die Zentralen Dienste mittels Leistungsvereinbarung jährlich mit der Umsetzung. Er lässt den Beauftragten die für wirtschaftliches Verhalten nötigen Handlungsspielräume.
+<sup>3</sup> Er beauftragt die Institutionen, die Christoph Merian Stiftung und die Zentralen Dienste jährlich mit der Umsetzung. Er kann dafür Leistungsvereinbarungen erstellen. Er lässt den Beauftragten die für wirtschaftliches Verhalten nötigen Handlungsspielräume. \*
 
 ###### § 2l \* Controlling
 
@@ -149,13 +149,13 @@ folgende Gemeindeordnung:
 
 <sup>6</sup> Niemand kann gleichzeitig Mitglied der Aufsichtskommission und der Kommission der Christoph Merian Stiftung sein. \*
 
-<sup>7</sup> Niemand kann gleichzeitig Mitglied des Verwaltungsrates der Sozialhilfe und Mitglied der Aufsichtskommission oder der Sachkommission Sozialhilfe sein. \*
+<sup>7</sup> … \*
 
 ###### § 5 Wahl des Gemeindeparlamentes
 
 <sup>1</sup> Die Stimmberechtigten wählen den Bürgergemeinderat als Gemeindeparlament.
 
-###### § 6 Referendum und Initative
+###### § 6 Referendum und Initiative
 
 <sup>1</sup> 1Die Stimmberechtigten entscheiden über dem Referendum unterliegende Beschlüsse des Bürgergemeinderates, wenn dieser es selbst beschliesst oder wenn dies von 1'000 Stimmberechtigten innert 30 Tagen nach erfolgter Veröffentlichung beim Bürgerrat schriftlich verlangt wird.
 
@@ -202,7 +202,7 @@ folgende Gemeindeordnung:
 - 1a. \* Erlass der Ordnung betreffend die politischen Rechte;
 - 2. Erlass der eigenen Geschäftsordnung;
 - 3. Erlass der Geschäftsordnung des Bürgerrates;
-- 3a. \* Erlass der Ordnung über den Produktegruppenrahmen;
+- 3a. \* …
 - 3b. \* Beschluss der Produktegruppen mit Globalkredit und der entsprechenden Leistungsaufträge;
 - 3c. \* Beschluss der Produktsummenbudgets;
 - 3d. \* Beschluss der Produktesummenrechnungen;
@@ -220,9 +220,9 @@ folgende Gemeindeordnung:
 - 12. \* …
 - 12a. \* Zuordnung der Vermögenswerte in das Finanz- oder Verwaltungsvermögen;
 - 13. Bewilligung von Ausgaben, soweit sie die Kompetenz des Bürgerrates übersteigen;
-- 14. Beschlussfassung über die Aufnahme von Darlehen und Gemeindeanleihen;
+- 14. \* Beschlussfassung über die Aufnahme von Darlehen, soweit sie die Kompetenz des Bürgerrates übersteigen;
 - 15. Bewilligung von Grundstückgeschäften, soweit sie die Kompetenz des Bürgerrates übersteigen;
-- 16. Bewilligung der Verpfändung von Liegenschaften, soweit sie die Kompetenz des Bürgerrates übersteigen;
+- 16. \* …
 - 17. Oberaufsicht über die der Bürgergemeinde zugeordneten Stiftungen und Korporationen;
 - 18. \* Verwendung des der Bürgergemeinde zustehenden Anteils am Ertrag der Christoph Merian Stiftung im Rahmen des Beschlusses über den Leistungsauftrag.
 
@@ -232,7 +232,7 @@ folgende Gemeindeordnung:
 
 <sup>2</sup> Sie können, sofern sie dringlich sind, vom Bürgergemeinderat mit einer Mehrheit von drei Vierteln der Stimmenden dem Referendum entzogen werden.
 
-<sup>3</sup> Beschlüsse gemäss § 11 Ziff. 1, 6, 14 und 16 unterliegen vor der Veröffentlichung der Genehmigung durch den Regierungsrat.
+<sup>3</sup> Die dem Regierungsrat zur Genehmigung zu unterbreitenden Beschlüsse bestimmen sich nach dem Gemeindegesetz. \*
 
 ###### § 12a \* Einflussnahme des Bürgergemeinderats auf beschlossene Produktegruppen
 
@@ -278,7 +278,7 @@ folgende Gemeindeordnung:
 <sup>1</sup> Der Bürgergemeinderat wählt aus seiner Mitte in die
 
 - 1. Kommission Bürgerspital 7 Mitglieder;
-- 2. Kommission Sozialhilfe 5 Mitglieder;
+- 2. \* …
 - 3. Kommission Waisenhaus 5 Mitglieder.
 
 ###### § 12f \* Zuständigkeiten
@@ -325,7 +325,7 @@ folgende Gemeindeordnung:
 - 5. Verwaltung des Bürgergutes im Rahmen seiner Ausgabenbefugnisse;
 - 6. Vorbereitung und Vollzug der Beschlüsse des Bürgergemeinderates;
 - 7. \* …
-- 7a. \* Beschluss der Produkte mit den entsprechenden Produktekrediten und Abschluss der Leistungsvereinbarungen;
+- 7a. \* Beschluss der Produkte mit den entsprechenden Produktekrediten; Beschluss des Umsetzungsauftrages an die Institutionen, die Christoph Merian Stiftung und die Zentralen Dienste;
 - 7b. \* Beschluss über die Ergebnisse der Finanzbuchhaltung (Rechnungswesen);
 - 8. Behandlung der Bürgerrechtsbegehren;
 - 8a. \* Erlass der Reglemente über die Zuständigkeiten der Departemente und der Leitungsausschüsse;
@@ -339,7 +339,7 @@ folgende Gemeindeordnung:
 
 <sup>1</sup> Der Bürgerrat verwaltet das Finanz- und Verwaltungsvermögen.
 
-<sup>2</sup> Für die Zuteilung der Vermögenswerte der Bürgergemeinde zum Finanz- oder Verwaltungsvermögen sind die kantonalen Bestimmungen massgebend.
+<sup>2</sup> … \*
 
 ###### § 14b \* Finanzvermögen
 
@@ -347,10 +347,10 @@ folgende Gemeindeordnung:
 
 <sup>2</sup> Der Bürgerrat verfügt darüber abschliessend.
 
-<sup>3</sup> Der Bürgerrat informiert den Bürgergemeinderat jährlich wie folgt: \*
+<sup>3</sup> Der Bürgerrat informiert den Bürgergemeinderat mit dem Jahresbericht über die Entwicklung des Finanzvermögens, über die abgewickelten Liegenschaftsgeschäfte, die Anlagen und die übrigen Transaktionen. \*
 
-- a) im Jahresbericht über sämtliche abgewickelten Liegenschaftsgeschäfte einzeln,
-- b) mit der Rechnungsablage über sämtliche Anlagen und übrigen Transaktionen im Bereich der Finanzanlagen einzeln und über die Finanzmitteldispositionen zusammenfassend.
+- a) \* …
+- b) \* …
 
 <sup>4</sup> Der Bürgerrat verfügt abschliessend über die Verwendung des der Bürgergemeinde zustehenden Anteils am Ertrag der Christoph Merian Stiftung bis höchstens CHF 100'000 im Jahr.
 
@@ -358,11 +358,13 @@ folgende Gemeindeordnung:
 
 <sup>1</sup> Als Verwaltungsvermögen gelten Vermögenswerte, welche direkt der Erfüllung einer bestimmten Aufgabe der Bürgergemeinde dienen. \*
 
-<sup>2</sup> Der Bürgerrat beschliesst Investitionen bis CHF 1'000'000 im Einzelfall. \*
+<sup>2</sup> Der Bürgerrat beschliesst Investitionen bis CHF 1.5 Mio. im Einzelfall. \*
 
 <sup>3</sup> Über gebundene Ausgaben verfügt der Bürgerrat abschliessend. \*
 
-<sup>4</sup> Der Bürgerrat kann abschliessend bis zum Betrage von CHF 1'500'000 Liegenschaften erwerben, verkaufen und mit Baurechten belasten. Diese Kompetenzsumme erhöht sich auf den doppelten Betrag, wenn die Aufsichtskommission des Bürgergemeinderates zustimmt. Als Kompetenzsumme gilt beim Erwerb von Immobiliengesellschaften der Verkehrswert der Liegenschaft, bei Tauschgeschäften die Differenz der Verkehrswerte der zu tauschenden Liegenschaften. Für Gantkäufe in der Stadt Basel ist der Bürgerrat abschliessend zuständig. \*
+<sup>4</sup> Der Bürgerrat kann abschliessend bis zum Betrag von CHF 2 Mio. Liegenschaften erwerben, verkaufen und mit Baurechten belasten. Diese Kompetenzsumme erhöht sich auf den doppelten Betrag, wenn die Aufsichtskommission des Bürgergemeinderates zustimmt. \*
+
+<sup>5</sup> Der Bürgerrat informiert den Bürgergemeinderat mit dem Jahresbericht über die Entwicklung des Verwaltungsvermögens. \*
 
 ## (III.) 4. Einbürgerungskommission \*
 
@@ -401,7 +403,7 @@ folgende Gemeindeordnung:
 - 1. die Zentralen Dienste;
 - 2. das Bürgerspital;
 - 3. das Waisenhaus;
-- 4. die Sozialhilfe;
+- 4. \* …
 - 5. die selbständige öffentlichrechltiche Christoph Merian Stiftung.
 
 <sup>2</sup> Übernimmt die Bürgergemeinde neue Aufgaben oder ergeben sich wichtige Projekte, kann der Bürgergemeinderat weitere Departemente bilden.
@@ -416,19 +418,9 @@ folgende Gemeindeordnung:
 
 <sup>2</sup> Der Bürgerrat bestimmt die weiteren Zuständigkeiten mittels Reglement.
 
-## (III.)5A. Die Kommission der Christoph Merian Stiftung \*
+## (III.)5A. … \*
 
-###### § 21c \* Zuständigkeiten
-
-<sup>1</sup> In die Zuständigkeit der Stiftungskommission fallen die folgenden Geschäfte:
-
-- 1. Vorbereitung der Leistungsvereinbarungen zuhanden des Bürgerrats;
-- 2. Vorbereitung der Leistungsaufträge zuhanden des Bürgergemeinderats;
-- 3. Vollzug der Leistungsvereinbarungen;
-- 4. Beschluss der Rechnung und des Jahresberichts zuhanden der zuständigen Organe der Bürgergemeinde;
-- 5. Bewirtschaftung des Finanzvermögens und der ihr zugeordneten unselbständigen Stiftungen und Fonds;
-- 6. Rechtsgeschäfte über Eigentum und beschränkte dingliche Rechte an Grundstücken des Verwaltungsvermögens bis zu CHF 1'500'000 abschliessend, bis zu CHF 3'000'000, wenn der Bürgerrat zustimmt;
-- 7. Genehmigung der Bestimmungen über die Organisation der Direktion.
+###### § 21c \* …
 
 ## (III.)5B. Die Leitungsausschüsse \*
 
@@ -442,7 +434,7 @@ folgende Gemeindeordnung:
 
 <sup>4</sup> Die Zuständigkeiten des Leitungsausschusses werden bei der Christoph Merian Stiftung von deren Kommission wahrgenommen.
 
-<sup>5</sup> Für die Sozialhilfe der Stadt Basel besteht zusätzlich ein Verwaltungsrat i.S. der §§ 21h bis 21k.
+<sup>5</sup> … \*
 
 ###### § 21e \* Zuständigkeiten
 
@@ -450,7 +442,7 @@ folgende Gemeindeordnung:
 
 <sup>2</sup> Sie genehmigen die Bestimmungen über die Organisation und die Zuständigkeiten der Direktionen.
 
-<sup>3</sup> Der Leitungsausschuss Sozialhilfe nimmt diejenigen Zuständigkeiten wahr, welche nicht gemäss §§ 21j und 21k dem Verwaltungsrat übertragen sind.
+<sup>3</sup> … \*
 
 <sup>4</sup> Der Bürgerrat bestimmt die weiteren Zuständigkeiten der Leitungsausschüsse mittels Reglement.
 
@@ -468,39 +460,19 @@ folgende Gemeindeordnung:
 
 <sup>2</sup> Sie setzen die erforderlichen Führungsinstrumente ein und erfassen alle zur betrieblichen Steuerung notwendigen Daten, bereiten diese auf und stellen die für die politische Steuerung wesentlichen Erkenntnisse zuhanden der übergeordneten Organe zusammen.
 
-<sup>3</sup> Ihnen obliegen alle Zuständigkeiten, die nicht ausdrücklich einem anderen Organ zustehen. Sie können die Organisation und die Zuständigkeiten unter Vorbehalt der Genehmigung durch den Leitungsausschuss beziehungsweise durch die Kommission Christoph Merian Stiftung selber bestimmen.
+<sup>3</sup> Ihnen obliegen alle Zuständigkeiten, die nicht ausdrücklich einem anderen Organ zustehen. \*
 
-## (III.)6. Partnerschaftssystem \*
+<sup>4</sup> Sie können die Organisation und die Zuständigkeiten unter Vorbehalt der Genehmigung durch den Leitungsausschuss beziehungsweise durch die Kommission der Christoph Merian Stiftung selber bestimmen. \*
 
-###### § 21h \* Grundsatz
+## (III.)6. … \*
 
-<sup>1</sup> Die Sozialhilfe der Stadt Basel wird von einem Verwaltungsrat geleitet.
+###### § 21h \* …
 
-<sup>2</sup> Der Verwaltungsrat setzt sich aus drei Vertreterinnen oder Vertretern der Bürgergemeinde, darunter die Präsidentin oder der Präsident, und drei Vertreterinnen oder Vertretern des Kantons, darunter die Statthalterin oder der Statthalter, zusammen.
+###### § 21i \* …
 
-<sup>3</sup> … \*
+###### § 21j \* …
 
-###### § 21i \* Wahl
-
-<sup>1</sup> Der Bürgerrat bestimmt auf die Dauer seiner eigenen Amtszeit aus dem Kreis seiner Mitglieder zwei Vertreterinnen oder Vertreter, darunter die Präsidentin oder der Präsident des Verwaltungsrates, in den Verwaltungsrat der Sozialhilfe der Stadt Basel.
-
-<sup>2</sup> Eine Vertreterin oder ein Vertreter in den Verwaltungsrat der Sozialhilfe der Stadt Basel wird durch den Bürgergemeinderat auf die Dauer seiner eigenen Amtszeit aus dem Kreis seiner Mitglieder gewählt.
-
-<sup>3</sup> … \*
-
-###### § 21j \* Aufgaben und Befugnisse des Verwaltungsrates
-
-<sup>1</sup> Der Verwaltungsrat leitet nach den Bestimmungen der vom Bürgergemeinderat genehmigten Leistungsvereinbarung zwischen dem Kanton und der Bürgergemeinde die Geschäfte der Sozialhilfe der Stadt Basel. Die erlassenen Ordnungen und Reglemente der Bürgergemeinde gelten sinngemäss, soweit die Leistungsvereinbarung nichts anderes bestimmt.
-
-<sup>2</sup> … \*
-
-###### § 21k \* Ausgabenbefugnis des Verwaltungsrates
-
-<sup>1</sup> Der Verwaltungsrat verfügt über das Verwaltungsvermögen abschliessend.
-
-<sup>2</sup> Für das Finanzvermögen gelten die einschlägigen Bestimmungen der Bürgergemeinde.
-
-<sup>3</sup> Die Verwaltungsratsmitglieder der Bürgergemeinde bilden den Stiftungsrat. Sie genehmigen die Rechnung und verfügen über das der Institution gewidmete Vermögen unselbständiger Stiftungen und Fonds mit Einschluss des Ertrages im Rahmen der Bestimmungen des Stifters abschliessend.
+###### § 21k \* …
 
 ###### § 21l \* …
 
@@ -534,7 +506,7 @@ folgende Gemeindeordnung:
 
 ###### § 27 Amtsdauer
 
-<sup>1</sup> Die Amtsdauer der Kommission beträgt sechs Jahre und erlischt mit dem Ablauf der Amtsdauer des Bürgerrates.
+<sup>1</sup> Die Amtsdauer der Kommissionsmitglieder beträgt sechs Jahre. Bei grobem Fehlverhalten ist die Abberufung eines Kommissionsmitglieds durch den Bürgerrat möglich. \*
 
 ###### § 28 Aufgaben
 
@@ -706,6 +678,39 @@ KB 23.11.1985
 | 10.12.2013 | 01.08.2014 | § 18 Abs. 1 | geändert | - |
 | 10.12.2013 | 01.08.2014 | § 18 Abs. 2 | geändert | - |
 | 10.12.2013 | 01.08.2014 | § 18 Abs. 3 | eingefügt | - |
+| 28.03.2017 | 01.10.2017 | § 2 Abs. 1, lit. 3. | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 2a | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 2b Abs. 1 | geändert | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 2b Abs. 5 | eingefügt | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 2b Abs. 6 | eingefügt | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 2k Abs. 3 | geändert | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 4 Abs. 7 | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 11 Abs. 1, lit. 3a. | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 11 Abs. 1, lit. 14. | geändert | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 11 Abs. 1, lit. 16. | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 12 Abs. 3 | geändert | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 12e Abs. 1, lit. 2. | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 14 Abs. 2, lit. 7a. | geändert | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 14a Abs. 2 | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 14b Abs. 3 | geändert | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 14b Abs. 3, lit. a) | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 14b Abs. 3, lit. b) | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 15 Abs. 2 | geändert | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 15 Abs. 4 | geändert | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 15 Abs. 5 | eingefügt | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 21a Abs. 1, lit. 4. | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | Titel (III.)5A. | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 21c | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 21d Abs. 5 | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 21e Abs. 3 | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 21g Abs. 3 | geändert | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 21g Abs. 4 | eingefügt | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | Titel (III.)6. | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 21h | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 21i | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 21j | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 21k | aufgehoben | KB 19.08.2017 |
+| 28.03.2017 | 01.10.2017 | § 27 Abs. 1 | geändert | KB 19.08.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -715,8 +720,13 @@ KB 23.11.1985
 | Titel II. | 02.11.2004 | 06.09.2005 | geändert | - |
 | Titel (II.) 1. | 02.11.2004 | 06.09.2005 | geändert | - |
 | § 2 Abs. 1, lit. 3. | 03.04.2001 | 01.07.2001 | geändert | - |
+| § 2 Abs. 1, lit. 3. | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | § 2a | 02.11.2004 | 06.09.2005 | eingefügt | - |
+| § 2a | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | § 2b | 02.11.2004 | 06.09.2005 | eingefügt | - |
+| § 2b Abs. 1 | 28.03.2017 | 01.10.2017 | geändert | KB 19.08.2017 |
+| § 2b Abs. 5 | 28.03.2017 | 01.10.2017 | eingefügt | KB 19.08.2017 |
+| § 2b Abs. 6 | 28.03.2017 | 01.10.2017 | eingefügt | KB 19.08.2017 |
 | § 2c | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 2d | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 2e | 02.11.2004 | 06.09.2005 | eingefügt | - |
@@ -726,6 +736,7 @@ KB 23.11.1985
 | § 2i | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 2j | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 2k | 02.11.2004 | 06.09.2005 | eingefügt | - |
+| § 2k Abs. 3 | 28.03.2017 | 01.10.2017 | geändert | KB 19.08.2017 |
 | § 2l | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 4 Abs. 1 | 08.12.1992 | 13.02.1993 | geändert | - |
 | § 4 Abs. 2 | 06.02.2007 | 05.09.2007 | geändert | - |
@@ -733,12 +744,14 @@ KB 23.11.1985
 | § 4 Abs. 5 | 06.02.2007 | 05.09.2007 | eingefügt | - |
 | § 4 Abs. 6 | 06.02.2007 | 05.09.2007 | eingefügt | - |
 | § 4 Abs. 7 | 06.02.2007 | 05.09.2007 | eingefügt | - |
+| § 4 Abs. 7 | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | § 6 Abs. 3 | 08.12.1992 | 13.02.1993 | aufgehoben | - |
 | § 8 Abs. 2 | 08.12.1992 | 13.02.1993 | aufgehoben | - |
 | § 10 Abs. 1 | 02.11.2004 | 06.09.2005 | geändert | - |
 | § 11 Abs. 1 | 03.04.2001 | 01.07.2001 | geändert | - |
 | § 11 Abs. 1, lit. 1a. | 08.12.1992 | 13.02.1993 | eingefügt | - |
 | § 11 Abs. 1, lit. 3a. | 02.11.2004 | 06.09.2005 | eingefügt | - |
+| § 11 Abs. 1, lit. 3a. | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | § 11 Abs. 1, lit. 3b. | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 11 Abs. 1, lit. 3c. | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 11 Abs. 1, lit. 3d. | 02.11.2004 | 06.09.2005 | eingefügt | - |
@@ -748,13 +761,17 @@ KB 23.11.1985
 | § 11 Abs. 1, lit. 11b. | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 11 Abs. 1, lit. 12. | 19.06.2012 | 22.09.2012 | geändert | - |
 | § 11 Abs. 1, lit. 12a. | 17.12.1991 | 11.03.1992 | eingefügt | - |
+| § 11 Abs. 1, lit. 14. | 28.03.2017 | 01.10.2017 | geändert | KB 19.08.2017 |
+| § 11 Abs. 1, lit. 16. | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | § 11 Abs. 1, lit. 18. | 02.11.2004 | 06.09.2005 | geändert | - |
 | § 12 Abs. 1 | 02.11.2004 | 06.09.2005 | geändert | - |
+| § 12 Abs. 3 | 28.03.2017 | 01.10.2017 | geändert | KB 19.08.2017 |
 | § 12a | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 12b | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 12c | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 12d | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 12e | 02.11.2004 | 06.09.2005 | eingefügt | - |
+| § 12e Abs. 1, lit. 2. | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | § 12f | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 12g | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 13 Abs. 3 | 05.11.1991 | 01.09.1993 | geändert | - |
@@ -763,16 +780,24 @@ KB 23.11.1985
 | § 14 Abs. 2, lit. 4. | 02.11.2004 | 06.09.2005 | geändert | - |
 | § 14 Abs. 2, lit. 7. | 02.11.2004 | 06.09.2005 | aufgehoben | - |
 | § 14 Abs. 2, lit. 7a. | 02.11.2004 | 06.09.2005 | eingefügt | - |
+| § 14 Abs. 2, lit. 7a. | 28.03.2017 | 01.10.2017 | geändert | KB 19.08.2017 |
 | § 14 Abs. 2, lit. 7b. | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 14 Abs. 2, lit. 8a. | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 14a | 17.12.1991 | 11.03.1992 | eingefügt | - |
+| § 14a Abs. 2 | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | § 14b | 17.12.1991 | 11.03.1992 | eingefügt | - |
 | § 14b Abs. 3 | 02.11.2004 | 06.09.2005 | geändert | - |
+| § 14b Abs. 3 | 28.03.2017 | 01.10.2017 | geändert | KB 19.08.2017 |
+| § 14b Abs. 3, lit. a) | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
+| § 14b Abs. 3, lit. b) | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | § 15 | 17.12.1991 | 11.03.1992 | Titel geändert | - |
 | § 15 Abs. 1 | 17.12.1991 | 11.03.1992 | geändert | - |
 | § 15 Abs. 2 | 02.11.2004 | 06.09.2005 | geändert | - |
+| § 15 Abs. 2 | 28.03.2017 | 01.10.2017 | geändert | KB 19.08.2017 |
 | § 15 Abs. 3 | 17.12.1991 | 11.03.1992 | geändert | - |
 | § 15 Abs. 4 | 02.11.2004 | 06.09.2005 | geändert | - |
+| § 15 Abs. 4 | 28.03.2017 | 01.10.2017 | geändert | KB 19.08.2017 |
+| § 15 Abs. 5 | 28.03.2017 | 01.10.2017 | eingefügt | KB 19.08.2017 |
 | Titel (III.) 4. | 02.11.2004 | 06.09.2005 | geändert | - |
 | § 16 | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
 | § 17 | 02.11.2004 | 06.09.2005 | aufgehoben | - |
@@ -784,29 +809,42 @@ KB 23.11.1985
 | § 21 | 02.11.2004 | 06.09.2005 | aufgehoben | - |
 | Titel (III.) 5. | 02.11.2004 | 06.09.2005 | geändert | - |
 | § 21a | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
+| § 21a Abs. 1, lit. 4. | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | § 21b | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
 | Titel (III.)5A. | 02.11.2004 | 06.09.2005 | eingefügt | - |
+| Titel (III.)5A. | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | § 21c | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
+| § 21c | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | Titel (III.)5B. | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 21d | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
+| § 21d Abs. 5 | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | § 21e | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
+| § 21e Abs. 3 | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | Titel (III.)5C. | 02.11.2004 | 06.09.2005 | eingefügt | - |
 | § 21f | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
 | § 21g | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
+| § 21g Abs. 3 | 28.03.2017 | 01.10.2017 | geändert | KB 19.08.2017 |
+| § 21g Abs. 4 | 28.03.2017 | 01.10.2017 | eingefügt | KB 19.08.2017 |
 | Titel (III.)6. | 03.04.2001 | 01.07.2001 | eingefügt | - |
+| Titel (III.)6. | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | § 21h | 03.04.2001 | 01.07.2001 | eingefügt | - |
+| § 21h | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | § 21h Abs. 3 | 02.11.2004 | 06.09.2005 | aufgehoben | - |
 | § 21i | 03.04.2001 | 01.07.2001 | eingefügt | - |
+| § 21i | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | § 21i Abs. 3 | 02.11.2004 | 06.09.2005 | aufgehoben | - |
 | § 21j | 03.04.2001 | 01.07.2001 | eingefügt | - |
+| § 21j | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | § 21j Abs. 2 | 02.11.2004 | 06.09.2005 | aufgehoben | - |
 | § 21k | 03.04.2001 | 01.07.2001 | eingefügt | - |
+| § 21k | 28.03.2017 | 01.10.2017 | aufgehoben | KB 19.08.2017 |
 | § 21l | 02.11.2004 | 06.09.2005 | aufgehoben | - |
 | Titel IV. | 02.11.2004 | 06.09.2005 | aufgehoben | - |
 | § 22 | 02.11.2004 | 06.09.2005 | aufgehoben | - |
 | § 23 | 02.11.2004 | 06.09.2005 | aufgehoben | - |
 | § 24 | 02.11.2004 | 06.09.2005 | aufgehoben | - |
 | § 25 | 02.11.2004 | 06.09.2005 | aufgehoben | - |
+| § 27 Abs. 1 | 28.03.2017 | 01.10.2017 | geändert | KB 19.08.2017 |
 | § 28 Abs. 2 | 02.11.2004 | 06.09.2005 | aufgehoben | - |
 | § 29 | 02.11.2004 | 06.09.2005 | aufgehoben | - |
 | § 36a | 27.04.1999 | 01.01.1999 | aufgehoben | - |
