@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/80130/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/80131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16181"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Einführungsgesetz
 zum Schweizerischen Zivilgesetzbuch
-vom 3. Juli 1911 (Stand 1. Januar 2017)
+vom 3. Juli 1911 (Stand 1. Oktober 2017)
 
 Der Grosse Rat des Kantons St.Gallen,
 in Ausführung von Art. 52 der Anwendungs- und Einführungsbestimmungen des
@@ -2103,8 +2103,8 @@ Die gemäss Gesetz54 oder Gewohnheitsrecht bestehenden öffentlichen Strassen-,
 Weg-, Brücken- und Wasserbaupflichten und dergleichen gelten als öffentlichrechtliche Grundlasten.
 1
 
-Ein gesetzliches Grundpfandrecht, das ohne Eintragung im Grundbuch entsteht
-und allen eingetragenen Pfandrechten vorgeht, besteht besonders für:
+Ein gesetzliches Grundpfandrecht, das allen eingetragenen Pfandrechten vorgeht,
+besteht besonders für:*
 1. die nach dem Gesetz über die Gebäudeversicherung 55 und dem Gesetz über
 den Feuerschutz auf den versicherten Gebäuden ruhenden Verpflichtungen;
 2. die Einkaufsforderungen nach Art. 101 Abs. 2;
@@ -2133,12 +2133,12 @@ sGS 633.
 
 911.1
 4.
-5.
 
 die Forderung auf Deckung der Kosten, die nach dem Gesetz über den Feuerschutz aus der Mängelbehebung durch den Gemeinderat zulasten des Eigentümers entstehen;60
-die Grundstückgewinnsteuern, Grundsteuern und Handänderungssteuern
-nach dem Steuergesetz.61
-
+5.* die Grundstückgewinnsteuern, Grundsteuern und Handänderungssteuern
+nach dem Steuergesetz;61
+6.* Forderungen, für die im Planungs- und Baugesetz vom 5. Juli 2016 62 ein
+Pfandrecht eingeräumt wurde.
 Die Beitragspflicht an die Unterhaltskosten für die in einem Perimeter erfassten
 Grundstücke ist im Grundbuch anzumerken, jedoch ohne Bezifferung der Beiträge.
 3
@@ -2164,15 +2164,15 @@ Art. 172*
 XXVII. Gleichstellung altrechtlicher Pfandarten
 
 Pfandbriefe, Versicherungsbriefe und Kaufschuldversicherungsbriefe des alten
-kantonalen Rechts werden dem Papier-Schuldbrief des Zivilgesetzbuches 62 gleichgestellt.63
+kantonalen Rechts werden dem Papier-Schuldbrief des Zivilgesetzbuches 63 gleichgestellt.64
 1
 
 Art. 173
 
 XXVIII. Viehverpfändung (ZGB 885)
 
-Das zuständige Departement 64 kann Geldinstitute und Genossenschaften ermächtigen, sich zur Sicherung ihrer Darlehensforderungen ein Pfandrecht an Vieh
-ohne Übertragung des Besitzes bestellen zu lassen. 65
+Das zuständige Departement 65 kann Geldinstitute und Genossenschaften ermächtigen, sich zur Sicherung ihrer Darlehensforderungen ein Pfandrecht an Vieh
+ohne Übertragung des Besitzes bestellen zu lassen. 66
 1
 
 Die hiefür erforderlichen Protokolle sind durch die Betreibungsbeamten zu führen.
@@ -2186,11 +2186,13 @@ Art. 173bis* …
 63
 64
 65
+66
 
 36
 
 Art. 23 Abs. 3 und Art. 27 Abs. 3 FSG, sGS 871.1.
 sGS 811.1.
+sGS 731.1.
 Art. 842 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
 Art. 33 SchlT zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
 Sicherheits- und Justizpartement; Art. 26 lit. b GeschR, sGS 141.3.
@@ -2234,7 +2236,7 @@ a) Grundbuchkreise
 
 Jede politische Gemeinde bildet einen Grundbuchkreis.
 
-Bei einer Vereinigung von politischen Gemeinden können deren Grundbuchkreise beibehalten werden.66
+Bei einer Vereinigung von politischen Gemeinden können deren Grundbuchkreise beibehalten werden.67
 2
 
 Politische Gemeinden können durch rechtsetzende Vereinbarung einen gemeinsamen Grundbuchkreis bilden.
@@ -2253,7 +2255,7 @@ die Wahl, sofern die Gemeinderäte sich darüber nicht einigen, auf deren Vorsch
 von der Regierung getroffen.*
 2
 
-66
+67
 
 In der Stadt St.Gallen bestehen die Grundbuchkreise St.Gallen, St.Fiden und Bruggen.
 
@@ -2265,7 +2267,7 @@ Art. 179
 bb) Fähigkeitsausweis
 
 Wählbar sind nur Personen, welche im Besitze eines von der Aufsichtsbehörde
-ausgestellten Fähigkeitsausweises sind.67
+ausgestellten Fähigkeitsausweises sind.68
 1
 
 Art. 180*
@@ -2286,10 +2288,10 @@ Art. 182*
 
 c) Aufsicht (ZGB 956)
 
-Das zuständige Departement 68 übt die Aufsicht über die Grundbuchführung aus.
+Das zuständige Departement 69 übt die Aufsicht über die Grundbuchführung aus.
 
 Art. 182bis* 3bis. Öffentliches Bereinigungsverfahren (ZGB 976c)
-Das zuständige Departement 69 kann die Bereinigung in einem bestimmten Gebiet
+Das zuständige Departement 70 kann die Bereinigung in einem bestimmten Gebiet
 anordnen.
 1
 
@@ -2314,9 +2316,9 @@ a) Grundsätze der Durchführung
 Die Einführung des Grundbuches erfolgt aufgrund von amtlichen Vermessungen.*
 1
 
-67
 68
 69
+70
 
 38
 
@@ -2338,10 +2340,10 @@ Art. 184
 b) Bereinigung der dinglichen Rechte (ZGB Schlusstitel 43)
 
 Die Regierung bestimmt das Verfahren für die Bereinigung der dinglichen
-Rechte.70*
+Rechte.71*
 1
 
-Mit der Bereinigung der dinglichen Rechte kann diejenige der Wasserrechte gemäss Art. 16 des Gesetzes über Benützung von Gewässern vom 1. Januar 189471
+Mit der Bereinigung der dinglichen Rechte kann diejenige der Wasserrechte gemäss Art. 16 des Gesetzes über Benützung von Gewässern vom 1. Januar 189472
 verbunden werden. Die Regierung kann die Bestimmungen des angeführten Artikels auf dem Verordnungswege abändern oder ergänzen.*
 2
 
@@ -2350,7 +2352,7 @@ Art. 185
 c) Verordnung
 
 Die weiter erforderlichen Bestimmungen über das Grundbuchwesen, insbesondere über den zweckmässigen, sicheren und einheitlichen Einsatz der technischen
-Hilfsmittel für die Grundbuchführung 72 und über die Stellvertretung des Grundbuchverwalters, werden auf dem Verordnungswege erlassen.*
+Hilfsmittel für die Grundbuchführung 73 und über die Stellvertretung des Grundbuchverwalters, werden auf dem Verordnungswege erlassen.*
 1
 
 Art. 186
@@ -2368,9 +2370,9 @@ vorläufigen Eintragungen nach Art. 961 ZGB: der Einschreibung im Vormerkungspro
 ZGB: der Vormerkung beim letzten Eigentumseintrag im Handänderungsprotokoll.
 1
 
-70
 71
 72
+73
 
 GBBV, sGS 914.31.
 bGS 3, 523 (aufgehoben). Siehe nunmehr Art. 45 GNG, sGS 751.1.
@@ -2391,7 +2393,7 @@ Alpstosses, weder veräussert oder verpfändet noch in das Grundbuch aufgenommen
 
 Die Korporation kann auf ihrem Grundeigentum zur Beschaffung von Geldmitteln für Verbesserungen an demselben (Gebäude, Wege, Verbauungen usw.) Pfandrechte errichten, die allen eingetragenen Belastungen vorgehen. Die Pfandschuld
 ist jedoch durch Annuitäten von mindestens fünf Prozent der eingetragenen
-Pfandsumme nach Anordnung des zuständigen Departementes73 zu tilgen.74*
+Pfandsumme nach Anordnung des zuständigen Departementes74 zu tilgen.75*
 2
 
 Art. 188
@@ -2406,20 +2408,20 @@ Alpbuch einzutragen.
 1
 
 Die Regierung erlässt durch Verordnung über die Einrichtung und Führung des
-Alpbuches die weiter erforderlichen Bestimmungen. 75*
+Alpbuches die weiter erforderlichen Bestimmungen. 76*
 2
 
 Art. 189
 
 XXXI. Erlass provisorischer sachenrechtlicher Bestimmungen
 
-Bis zur Einführung des Grundbuches erlässt die Regierung alle weitern zur Anwendung der sachenrechtlichen Bestimmungen des Zivilgesetzbuches erforderlichen Vorschriften.76*
+Bis zur Einführung des Grundbuches erlässt die Regierung alle weitern zur Anwendung der sachenrechtlichen Bestimmungen des Zivilgesetzbuches erforderlichen Vorschriften.77*
 1
 
-73
 74
 75
 76
+77
 
 40
 
@@ -2453,7 +2455,7 @@ Werbung für Rechtsberatung
 Für berufsmässige Beratung in Rechtsfragen darf Werbung gemacht werden, solange diese objektiv bleibt und dem Informationsbedürfnis der Öffentlichkeit entspricht.
 1
 
-Art. 10 Abs. 2, Art. 37, 39 und 40 des Anwaltsgesetzes vom 11. November 199377
+Art. 10 Abs. 2, Art. 37, 39 und 40 des Anwaltsgesetzes vom 11. November 199378
 werden sachgemäss angewendet.
 2
 
@@ -2469,25 +2471,25 @@ C. ÜBERGANGSBESTIMMUNGEN
 Art. 190
 
 1. Fortbestand des kantonalen ehelichen Güterrechts (ZGB Schlusstitel
-9)78
+9)79
 
 Art. 191
 
-79
+80
 
 Art. 192
 
 2. Strafbehörde nach Art. 943 OR
 
 Art. 2 Abs. 3 des Gesetzes betreffend die Führung des Handelsregisters vom
-29. Dezember 189080 erhält folgenden Wortlaut: Die Aufsichtsbehörde verhängt die
+29. Dezember 189081 erhält folgenden Wortlaut: Die Aufsichtsbehörde verhängt die
 in Art. 943 OR vorgesehenen Ordnungsbussen.
 1
 
-77
 78
 79
 80
+81
 
 sGS 963.70
 Überholt durch Art. 9 des Schlusstitels zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907, SR 210, Änderung vom 5. Oktober 1984 (AS 1986, 122).
@@ -2499,14 +2501,14 @@ sGS 915.1.
 911.1
 Art. 193
 
-3. Zuständiger Richter nach Art. 496 Abs. 2 und Art. 501 Abs. 2 OR81
+3. Zuständiger Richter nach Art. 496 Abs. 2 und Art. 501 Abs. 2 OR82
 
 Art. 194
 
 4. Weitere Vollzugsvorschriften
 
 Die Regierung erlässt durch Verordnung die zur Anwendung des eidgenössischen
-Zivilrechtes weiter erforderlichen Bestimmungen, soweit nicht gesetzliche Vorschriften bestehen.82*
+Zivilrechtes weiter erforderlichen Bestimmungen, soweit nicht gesetzliche Vorschriften bestehen.83*
 1
 
 Art. 195
@@ -2514,7 +2516,7 @@ Art. 195
 5. Aufhebung bestehenden Rechts
 
 Alle dem Schweizerischen Zivilgesetzbuche oder dem gegenwärtigen Gesetze widersprechenden Bestimmungen bestehender Gesetze und Verordnungen sowie die
-auf Grund solcher erlassenen Kreisschreiben, Beschlüsse, Bekanntmachungen, örtlichen Reglemente usw. sind aufgehoben, insbesondere:83
+auf Grund solcher erlassenen Kreisschreiben, Beschlüsse, Bekanntmachungen, örtlichen Reglemente usw. sind aufgehoben, insbesondere:84
 1
 
 Art. 196*
@@ -2530,9 +2532,9 @@ Der Ersatz bestehender Pflanzen und Einfriedungen richtet sich nach neuem
 Recht.
 2
 
-81
 82
 83
+84
 
 42
 
@@ -3925,10 +3927,10 @@ Art. 162
 Art. 165
 Art. 166
 Art. 167
+Art. 167, Abs. 2
+Art. 167, Abs. 2, 5.
+Art. 167, Abs. 2, 6.
 Art. 168
-Art. 169
-Art. 170
-Art. 171
 
 Änderungstyp
 aufgehoben
@@ -3970,9 +3972,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
+geändert
+geändert
+eingefügt
 aufgehoben
 
 nGS-Fundstelle
@@ -4015,10 +4017,10 @@ nGS-Fundstelle
 26–39
 26–39
 47–58
+2017-049
+2017-049
+2017-049
 31–53
-GS 18, 156
-1, 296
-35–64
 
 Erlassdatum
 31.03.1977
@@ -4060,10 +4062,10 @@ Erlassdatum
 20.09.1990
 20.09.1990
 31.01.2012
+05.07.2016
+05.07.2016
+05.07.2016
 11.01.1996
-17.11.1944
-07.12.1959
-09.11.2000
 
 Vollzugsbeginn
 keine Angabe
@@ -4105,15 +4107,18 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.10.2017
+01.10.2017
+01.10.2017
 keine Angabe
 
 49
 
 911.1
 Bestimmung
+Art. 169
+Art. 170
+Art. 171
 Art. 172
 Art. 173bis
 Art. 175
@@ -4147,6 +4152,9 @@ Art. 194, Abs. 1
 Art. 196
 
 Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -4180,6 +4188,9 @@ geändert
 eingefügt
 
 nGS-Fundstelle
+GS 18, 156
+1, 296
+35–64
 47–58
 45–99
 31–53
@@ -4205,6 +4216,9 @@ GS 20, 713
 9, 671
 
 Erlassdatum
+17.11.1944
+07.12.1959
+09.11.2000
 31.01.2012
 15.06.2010
 11.01.1996
@@ -4230,6 +4244,9 @@ Erlassdatum
 20.06.1974
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -4285,22 +4302,16 @@ keine Angabe
 Grunderlass
 aufgehoben
 geändert
-geändert
-Artikeltitel geändert
 
 nGS-Fundstelle
 GS 17, 429
 GS 18, 156
-GS 19, 113
-GS 19, 113
 GS 19, 113
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 03.07.1911
 17.11.1944
-29.12.1947
-29.12.1947
 29.12.1947
 
 50
@@ -4309,18 +4320,23 @@ Vollzugsbeginn
 01.01.1912
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
 
 Bestimmung
 Erlass
 Art. 169
 Art. 43
+
+911.1
+Erlassdatum Vollzugsbeginn
+29.12.1947
+keine Angabe
+29.12.1947
+keine Angabe
+
+Bestimmung
 Art. 44
 Art. 45
 
-911.1
-Erlassdatum
 29.12.1947
 20.12.1954
 20.12.1954
@@ -4361,56 +4377,7 @@ Erlassdatum
 06.06.1972
 06.06.1972
 06.06.1972
-06.06.1972
-06.06.1972
-06.06.1972
 
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
 Art. 45, Abs. 2
 Art. 24, Abs. 2
 Art. 43, Abs. 1, 2.
@@ -4451,47 +4418,84 @@ Art. 152
 Art. 153
 Art. 154
 Art. 155
-Art. 156
-Art. 157
-Art. 158
+
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 
 Änderungstyp
 geändert
-aufgehoben
+Artikeltitel geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -4501,6 +4505,8 @@ aufgehoben
 aufgehoben
 
 nGS-Fundstelle
+GS 19, 113
+GS 19, 113
 GS 19, 113
 GS 20, 713
 GS 20, 713
@@ -4541,14 +4547,14 @@ GS 20, 713
 8, 134
 8, 134
 8, 134
-8, 134
-8, 134
-8, 134
 
 51
 
 911.1
 Erlassdatum
+06.06.1972
+06.06.1972
+06.06.1972
 20.06.1974
 20.06.1974
 20.06.1974
@@ -4557,8 +4563,14 @@ Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 
 Bestimmung
+Art. 156
+Art. 157
+Art. 158
 Art. 11
 Art. 14
 Art. 189bis
@@ -4599,13 +4611,7 @@ Art. 189bis
 23.08.1979
 23.08.1979
 04.12.1980
-04.12.1980
-08.01.1981
-08.01.1981
 
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -4679,13 +4685,13 @@ Art. 43, Abs. 1, 4.
 Art. 45, Abs. 1
 Art. 45, Abs. 4
 Art. 74
-Art. 180
-Art. 62
-Art. 75a
 
 52
 
 Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 Artikeltitel geändert
@@ -4725,11 +4731,11 @@ eingefügt
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-eingefügt
 
 nGS-Fundstelle
+8, 134
+8, 134
+8, 134
 9, 671
 9, 671
 9, 671
@@ -4769,12 +4775,12 @@ nGS-Fundstelle
 15–59
 15–59
 15–60
-15-60
-16–12
-16–12
 
 911.1
 Erlassdatum
+04.12.1980
+08.01.1981
+08.01.1981
 08.01.1981
 08.01.1981
 08.01.1981
@@ -4815,9 +4821,6 @@ Erlassdatum
 13.01.1994
 13.01.1994
 13.01.1994
-16.06.1994
-09.11.1995
-09.11.1995
 
 Vollzugsbeginn
 keine Angabe
@@ -4865,6 +4868,9 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 180
+Art. 62
+Art. 75a
 Art. 75c
 Art. 75d
 Art. 75e
@@ -4905,11 +4911,11 @@ Art. 89
 Art. 90
 Art. 121
 Art. 122
-Art. 63, Abs. 2
-Art. 43, Abs. 2
-Art. 44, Abs. 3
 
 Änderungstyp
+aufgehoben
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4950,11 +4956,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-geändert
-geändert
 
 nGS-Fundstelle
+15-60
+16–12
+16–12
 16–12
 16–12
 16–12
@@ -4995,22 +5001,19 @@ nGS-Fundstelle
 29–18
 29–18
 29–18
-29–68
-31–27
-31–27
 
 53
 
 911.1
 Erlassdatum
+16.06.1994
+09.11.1995
+09.11.1995
 26.11.1995
 26.11.1995
 26.11.1995
 26.11.1995
 26.11.1995
-11.01.1996
-11.01.1996
-11.01.1996
 11.01.1996
 11.01.1996
 11.01.1996
@@ -5095,6 +5098,9 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 63, Abs. 2
+Art. 43, Abs. 2
+Art. 44, Abs. 3
 Art. 118
 Art. 119
 Art. 120
@@ -5135,12 +5141,12 @@ Art. 183, Abs. 3
 Art. 184, Abs. 1
 Art. 184, Abs. 2
 Art. 185, Abs. 1
-Art. 188, Abs. 2
-Art. 189, Abs. 1
-Art. 194, Abs. 1
 
 Änderungstyp
 aufgehoben
+geändert
+geändert
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
@@ -5175,9 +5181,6 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -5185,6 +5188,9 @@ geändert
 geändert
 
 nGS-Fundstelle
+29–68
+31–27
+31–27
 31–24
 31–24
 31–24
@@ -5225,12 +5231,12 @@ nGS-Fundstelle
 31–53
 31–53
 31–53
-31–53
-31–53
-31–53
 
 911.1
 Erlassdatum
+11.01.1996
+11.01.1996
+11.01.1996
 06.11.1997
 27.09.1998
 27.09.1998
@@ -5252,9 +5258,6 @@ Erlassdatum
 01.06.2000
 09.11.2000
 07.11.2002
-01.04.2004
-01.04.2004
-01.04.2004
 01.04.2004
 01.04.2004
 01.04.2004
@@ -5321,6 +5324,9 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 188, Abs. 2
+Art. 189, Abs. 1
+Art. 194, Abs. 1
 Art. 77, Abs. 1
 Art. 49
 Art. 51
@@ -5361,31 +5367,31 @@ Art. 56
 Art. 57
 Art. 58
 Art. 82bis
-Art. 83bis
-Art. 88bis
-Art. 177
 
 Änderungstyp
 geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -5406,11 +5412,11 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-geändert
 
 nGS-Fundstelle
+31–53
+31–53
+31–53
 32–94
 33–104
 33–104
@@ -5451,14 +5457,14 @@ nGS-Fundstelle
 39–63
 39–63
 39–63
-39–63
-39–63
-39–63
 
 55
 
 911.1
 Erlassdatum
+01.04.2004
+01.04.2004
+01.04.2004
 01.04.2004
 01.04.2004
 01.04.2004
@@ -5489,9 +5495,6 @@ Erlassdatum
 31.01.2012
 31.01.2012
 31.01.2012
-24.04.2012
-24.04.2012
-24.04.2012
 24.04.2012
 24.04.2012
 24.04.2012
@@ -5536,9 +5539,9 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.01.2013
-01.01.2013
-01.01.2013
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
@@ -5551,6 +5554,9 @@ keine Angabe
 01.01.2013
 
 Bestimmung
+Art. 83bis
+Art. 88bis
+Art. 177
 Art. 189b
 Art. 189d
 Art. 189e
@@ -5591,11 +5597,11 @@ Art. 32
 Art. 41
 Art. 50
 Art. 53
-Art. 55
-Art. 56
-Art. 57
 
 Änderungstyp
+eingefügt
+eingefügt
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -5634,13 +5640,13 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 
 nGS-Fundstelle
+39–63
+39–63
+39–63
 39-63
 39-63
 39-63
@@ -5681,12 +5687,12 @@ nGS-Fundstelle
 47–149
 47–149
 47–149
-47–149
-47–149
-47–149
 
 911.1
 Erlassdatum
+24.04.2012
+24.04.2012
+24.04.2012
 24.04.2012
 24.04.2012
 24.04.2012
@@ -5740,6 +5746,9 @@ Vollzugsbeginn
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2015
 01.01.2015
 01.01.2015
@@ -5751,6 +5760,9 @@ Vollzugsbeginn
 01.01.2017
 
 Bestimmung
+Art. 55
+Art. 56
+Art. 57
 Art. 58bis
 Art. 58ter
 Art. 58quater
@@ -5791,13 +5803,7 @@ Art. 7
 28.06.2016
 28.06.2016
 28.06.2016
-28.06.2016
-28.06.2016
-28.06.2016
 
-01.01.2017
-01.01.2017
-01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -5817,11 +5823,11 @@ Art. 7, Abs. 2
 Art. 10
 Art. 15, Abs. 1, b)
 Art. 15, Abs. 1, b), 1.
-Art. 15, Abs. 1, b), 2.
-Art. 15, Abs. 1, b), 3.
-Art. 15, Abs. 1, b), 4.
 
 Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -5861,9 +5867,6 @@ eingefügt
 aufgehoben
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
 47–149
@@ -5887,6 +5890,9 @@ nGS-Fundstelle
 47–149
 47–149
 47–149
+47–149
+47–149
+47–149
 2015-017
 2015-017
 2015-017
@@ -5895,9 +5901,6 @@ nGS-Fundstelle
 2015-017
 2015-017
 2015-017
-2016-099
-2016-099
-2016-099
 2016-099
 2016-099
 2016-099
@@ -5916,6 +5919,12 @@ Erlassdatum
 28.06.2016
 28.06.2016
 28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+05.07.2016
+05.07.2016
+05.07.2016
 09.08.2016
 09.08.2016
 09.08.2016
@@ -5936,6 +5945,12 @@ Vollzugsbeginn
 01.01.2017
 01.01.2017
 01.01.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -5947,9 +5962,15 @@ Vollzugsbeginn
 01.01.2017
 
 Bestimmung
+Art. 15, Abs. 1, b), 2.
+Art. 15, Abs. 1, b), 3.
+Art. 15, Abs. 1, b), 4.
 Art. 15, Abs. 2
 Art. 35ter, Abs. 1, a)
 Art. 35ter, Abs. 2
+Art. 167, Abs. 2
+Art. 167, Abs. 2, 5.
+Art. 167, Abs. 2, 6.
 Art. 97
 Art. 97bis
 Art. 98
@@ -5987,6 +6008,12 @@ Art. 196
 58
 
 Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -6013,6 +6040,12 @@ nGS-Fundstelle
 2016-099
 2016-099
 2016-099
+2016-099
+2016-099
+2016-099
+2017-049
+2017-049
+2017-049
 2016-100
 2016-100
 2016-100
