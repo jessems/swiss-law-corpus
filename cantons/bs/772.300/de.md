@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.300"
 title: "Gesetz über die Industriellen Werke Basel"
 lang: "de"
-version: "2017-02-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.300/versions/4078/show_as_json"
+version: "2017-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.300/versions/4237/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2834"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Industriellen Werke Basel
 
 (IWB-Gesetz)
 
-Vom 11. Februar 2009 (Stand 26. Februar 2017)
+Vom 11. Februar 2009 (Stand 1. Oktober 2017)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -69,7 +69,7 @@ beschliesst:
 
 <sup>1</sup> Die IWB stellen auf der Basis eines Leistungsauftrags Leistungen in den Bereichen öffentliche Beleuchtung, öffentliche Uhren und öffentliche Brunnen sicher und können diese als Zuschlag zur Netzgebühr finanzieren. Sie berücksichtigen dabei die Erfordernisse des Umweltschutzes.
 
-<sup>2</sup> Die IWB bieten Kundenberatung zum sparsamen Umgang mit Energie und zur Nutzung erneuerbarer Energie an und erfüllen die Aufgaben gemäss §§ 6 und 7 des kantonalen Energiegesetzes vom 9. September 1998. Die Mehrkosten, welche den IWB aufgrund der Erfüllung der Aufgaben gemäss §§ 6 und 7 des kantonalen Energiegesetzes vom 9. September 1998 entstehen, werden im Einklang mit Art. 14 Abs. 1 des Stromversorgungsgesetzes (StromVG) und Art. 7 Abs. 3 lit. k der Stromversorgungsverordnung (StromVV) zu den anrechenbaren Netzkosten gezählt.
+<sup>2</sup> Die IWB bieten Kundenberatung zum sparsamen Umgang mit Energie und zur Nutzung erneuerbarer Energie an und erfüllen die Aufgaben gemäss §§ 6 und 7 des kantonalen Energiegesetzes vom 9. September 1998. Die Mehrkosten, welche den IWB aufgrund der Erfüllung der Aufgaben gemäss §§ 14 und 15 des kantonalen Energiegesetzes vom 16. November 2016 entstehen, werden im Einklang mit Art. 14 Abs. 1 des Stromversorgungsgesetzes (StromVG) und Art. 7 Abs. 3 lit. k der Stromversorgungsverordnung (StromVV) zu den anrechenbaren Netzkosten gezählt. \*
 
 <sup>3</sup> Die IWB erlassen die Vorschriften, die für die technische Ausführung der Hausinstallationen für die Versorgung mit Elektrizität, Erdgas und Trinkwasser erforderlich sind oder die zur Ergänzung des Bundesrechts und der Vorschriften der betreffenden Fachverbände notwendig sind. Sie erteilen denjenigen Unternehmungen, die über entsprechendes Personal mit eidgenössisch anerkannten Fachausweisen verfügen, eine Bewilligung für die Erstellung, die Änderung und den Unterhalt dieser Installationen und führen eine Liste der zugelassenen Unternehmungen. Sie führen die erforderlichen Kontrollen dieser Installationen durch.
 
@@ -495,6 +495,7 @@ KB 14.02.2009
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 11.02.2009 | 01.01.2010 | Erlass | Erstfassung | KB 14.02.2009 |
+| 16.11.2016 | 01.10.2017 | § 5 Abs. 2 | geändert | KB 03.12.2016 |
 | 11.01.2017 | 26.02.2017 | § 8 Abs. 2 | eingefügt | KB 14.01.2017 |
 | 11.01.2017 | 26.02.2017 | § 9 Abs. 1 | geändert | KB 14.01.2017 |
 | 11.01.2017 | 26.02.2017 | § 9 Abs. 3 | geändert | KB 14.01.2017 |
@@ -516,6 +517,7 @@ KB 14.02.2009
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.02.2009 | 01.01.2010 | Erstfassung | KB 14.02.2009 |
+| § 5 Abs. 2 | 16.11.2016 | 01.10.2017 | geändert | KB 03.12.2016 |
 | § 8 Abs. 2 | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
 | § 9 Abs. 1 | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
 | § 9 Abs. 3 | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
