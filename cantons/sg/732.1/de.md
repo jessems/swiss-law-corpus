@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/81869/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/185344/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16605"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 732.1
 
 Strassengesetz
-vom 12. Juni 1988 (Stand 1. Juni 2017)
+vom 12. Juni 1988 (Stand 1. Oktober 2017)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 28. Mai 19861 Kenntnis genommen
@@ -64,7 +64,9 @@ ABl 1986, 1585 und 1706.
 Aufgehoben, nGS 25-61 (sGS 111.1).
 SR 725.11.
 SR 704.
-Abgekürzt StrG. nGS 23–81. Vom Grossen Rat erlassen am 30. September 1987; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 12. Juni 1988; vom Bundesrat soweit erforderlich genehmigt am 5. September 1988; in Vollzug ab 1. Januar1989.
+Abgekürzt StrG. nGS 23–81. Vom Grossen Rat erlassen am 30. September 1987; in der
+Volksabstimmung angenommen worden und rechtsgültig geworden am 12. Juni 1988; vom
+Bundesrat soweit erforderlich genehmigt am 5. September 1988; in Vollzug ab 1. Januar1989.
 
 nGS 39–62
 
@@ -122,9 +124,8 @@ a) Hoheit
 
 Der Kanton hat die Hoheit über den Klosterplatz in St.Gallen.
 
-Als Klosterplatz gilt das Areal zwischen Kathedrale, Regierungsgebäude, Schutzengelkapelle und Gallusstrasse mit der Verbindung zur Marktgasse sowie zwischen
-Karlstor und Zeughausgasse mit der Verbindung zur Moosbruggstrasse und dem
-Durchgang beim Haupteingang des Regierungsgebäudes.
+Als Klosterplatz gilt das Areal zwischen Kathedrale, Regierungsgebäude, Schutzengelkapelle und Gallusstrasse mit der Verbindung zur Marktgasse sowie zwischen Karlstor und Zeughausgasse mit der Verbindung zur Moosbruggstrasse und
+dem Durchgang beim Haupteingang des Regierungsgebäudes.
 2
 
 Die Bestimmungen dieses Erlasses über die Kantonsstrassen zweiter Klasse sowie
@@ -229,7 +230,7 @@ Gemeindestrassen erster und zweiter Klasse sind in der Regel Eigentum der politi
 Art. 12*
 
 Strassenplan
-a) Begrif
+a) Begriff
 
 Kanton und politische Gemeinde führen einen Plan über die unter ihrer Hoheit
 stehenden Strassen mit Angabe der Einteilung.
@@ -292,8 +293,8 @@ Art. 16*
 
 Aufsicht
 
-Das zuständige Departement 10 hat die Aufsicht über die Kantonsstrassen. Es kann
-Aufsichtsbefugnisse seinen Dienststellen 11 oder durch Vereinbarung den politischen Gemeinden übertragen.
+Das zuständige Departement10 hat die Aufsicht über die Kantonsstrassen. Es
+kann Aufsichtsbefugnisse seinen Dienststellen 11 oder durch Vereinbarung den politischen Gemeinden übertragen.
 1
 
 2
@@ -335,6 +336,15 @@ Kommt der Verursacher dieser Pflicht trotz Aufforderung nicht nach, so wird die
 Reinigung auf seine Kosten vorgenommen.
 2
 
+Art. 20
+
+Beschränkungen des Gemeingebrauchs
+
+Der Gemeingebrauch kann beschränkt werden, wenn insbesondere folgende
+Gründe es gebieten:
+a) Strassenzustand;
+1
+
 10
 11
 
@@ -344,24 +354,27 @@ Tiefbau- und Strassenverwaltung, Art. 1 StrV, sGS 732.11.
 5
 
 732.1
-Art. 20
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+k)
+l)
 
-Beschränkungen des Gemeingebrauchs
-
-Der Gemeingebrauch kann beschränkt werden, wenn insbesondere folgende
-Gründe es gebieten:
-a) Strassenzustand;
-b) örtliche Verhältnisse;
-c) Sicherheit und Ordnung;
-d) Bedürfnisse des öffentlichen Verkehrs;
-e) Schutz von Verkehrsteilnehmern;
-f) Durchführung von Veranstaltungen;
-g) Umweltschutz;
-h) Schutz von Orts- und Quartierzentren sowie Wohngebieten;
-i) Ortsbild- und Heimatschutz;
-k) Natur- und Landschaftsschutz;
-l) Bedürfnisse von Land- und Forstwirtschaft.
-1
+örtliche Verhältnisse;
+Sicherheit und Ordnung;
+Bedürfnisse des öffentlichen Verkehrs;
+Schutz von Verkehrsteilnehmern;
+Durchführung von Veranstaltungen;
+Umweltschutz;
+Schutz von Orts- und Quartierzentren sowie Wohngebieten;
+Ortsbild- und Heimatschutz;
+Natur- und Landschaftsschutz;
+Bedürfnisse von Land- und Forstwirtschaft.
 
 Die politische Gemeinde kann das kurzfristige Abstellen von Fahrzeugen der Gebührenpflicht unterstellen.
 2
@@ -405,12 +418,12 @@ c) Bewilligungsentzug
 
 Die Bewilligung kann entschädigungslos entzogen werden, wenn:
 a) Vorschriften nicht eingehalten werden;
+b) wichtige öffentliche oder private Interessen es erfordern.
 1
 
 6
 
 732.1
-b) wichtige öffentliche oder private Interessen es erfordern.
 Art. 24
 1
 
@@ -445,7 +458,7 @@ c) Konzessionsentzug
 
 Die Konzession kann entzogen werden:
 a) aus den in der Konzession genannten Gründen;
-b) wenn die Voraussetzungen der Enteignung12 erfüllt sind.
+b) wenn die Voraussetzungen der Enteignung 12 erfüllt sind.
 1
 
 Art. 27
@@ -470,6 +483,14 @@ c) im Interesse der Verkehrssicherheit nötige Vorkehren, wie Abschrankungen,
 Signalisation und Beleuchtung, zu treffen.
 2
 
+Art. 29
+
+Nutzungsabgabe
+a) Grundsatz
+
+Für gesteigerten Gemeingebrauch und Sondernutzung kann eine Abgabe verlangt werden.
+1
+
 12
 
 Siehe Art. 5 ff. EntG, sGS 735.1.
@@ -477,15 +498,6 @@ Siehe Art. 5 ff. EntG, sGS 735.1.
 7
 
 732.1
-Art. 29
-
-Nutzungsabgabe
-a) Grundsatz
-
-Für gesteigerten Gemeingebrauch und Sondernutzung kann eine Abgabe verlangt
-werden.
-1
-
 Sie bemisst sich insbesondere nach:
 a) Nutzungsintensität;
 b) Nutzungsdauer;
@@ -509,7 +521,7 @@ Art. 31
 
 (3.1.)
 
-Begrif
+Begriff
 
 1
 
@@ -541,17 +553,19 @@ Grundsätze
 
 Beim Strassenbau sind besonders zu beachten:
 a) Schutz des Menschen und seiner natürlichen Umwelt;
-1
-
-8
-
-732.1
 b) Verkehrssicherheit;
 c) Schutz der schwächeren Verkehrsteilnehmer, insbesondere von Fussgängern,
 Radfahrern und Behinderten;
 d) Ortsbild- und Heimatschutz;
 e) Natur- und Landschaftsschutz;
-f) die anerkannten Grundsätze eines umwelt- und siedlungsgerechten Strassenbaus;
+1
+
+8
+
+732.1
+f)
+
+die anerkannten Grundsätze eines umwelt- und siedlungsgerechten Strassenbaus;
 g) sparsamer Verbrauch des Bodens.
 Art. 34*
 1
@@ -596,13 +610,6 @@ Die Regierung beschliesst über Projekte mit einer einmaligen neuen Ausgabe zula
 Betrag13 nicht erreicht.
 1
 
-13
-
-Fr. 6 000 000.– nach Art. 7bis RIG, sGS 125.1.
-
-9
-
-732.1
 Art. 38
 
 Gemeindestrassenbau
@@ -619,6 +626,13 @@ Die zuständige Gemeindebehörde kann Dritte ermächtigen, nach rechtskräftigen
 Plänen selbst zu bauen, wenn die Finanzierung sichergestellt ist.
 3
 
+13
+
+Fr. 6 000 000.– nach Art. 7bis RIG, sGS 125.1.
+
+9
+
+732.1
 2. Planverfahren
 Art. 39
 
@@ -633,14 +647,22 @@ Für Erlass und Änderung des Gemeindestrassenplans wird das Planverfahren
 sachgemäss durchgeführt.
 2
 
+Art. 39bis*
+
+Sondernutzungsplan
+
+Politische Gemeinde und Kanton können anstelle des Planverfahrens nach diesem Erlass einen Sondernutzungsplan nach den Bestimmungen des Planungs- und
+Baugesetzes vom 5. Juli 201614 erlassen. Das Sondernutzungsplanverfahren kann
+eingeleitet werden, wenn verschiedene Planungszwecke bestehen.
+1
+
 Art. 40
 
 Projekt
 
 Das Projekt enthält insbesondere:
 a) Situationsplan;
-b) Landbedarfslinien über dauernde und vorübergehende Beanspruchung des
-Bodens;
+b)* Landbedarf für dauernde und vorübergehende Beanspruchung des Bodens;
 c) allfällige Baulinien;
 d) Einteilung von Gemeindestrassen.
 1
@@ -662,15 +684,18 @@ e)* Geh- und Radwegen entlang öffentlicher Strassen;
 f)* Buchten für Haltestellen des öffentlichen Verkehrs.
 2
 
+14
+
 10
+
+sGS 731.1.
 
 732.1
 Art. 42
 
 Anzeige
 
-Wer private Rechte abtreten muss, wird mit persönlicher Anzeige von der öffentlichen Auflage und vom Enteignungsbegehren in Kenntnis gesetzt. Die persönliche
-Anzeige gilt als Einleitung des Enteignungsverfahrens.
+Wer private Rechte abtreten muss, wird mit persönlicher Anzeige von der öffentlichen Auflage und vom Enteignungsbegehren in Kenntnis gesetzt. Die persönliche Anzeige gilt als Einleitung des Enteignungsverfahrens.
 1
 
 Wer Grundeigentümerbeiträge leisten muss, wird mit persönlicher Anzeige von
@@ -696,10 +721,9 @@ Die Linienführung ist während der Auflage des Projektes im Gelände abgesteckt
 Bei kleinen und unbedeutenden Projekten, insbesondere bei Fuss- und Wanderwegen, kann auf die Absteckung verzichtet werden.
 2
 
-Wer private Rechte abtreten muss, kann innert vierzehn Tagen seit Zustellung der
-persönlichen Anzeige verlangen, dass die geplanten Veränderungen im Gelände
-angezeigt werden, soweit seine Rechte berührt werden. Die Einsprachefrist von
-dreissig Tagen wird neu eröffnet.
+Wer private Rechte abtreten muss, kann innert vierzehn Tagen seit Zustellung
+der persönlichen Anzeige verlangen, dass die geplanten Veränderungen im Gelände angezeigt werden, soweit seine Rechte berührt werden. Die Einsprachefrist
+von dreissig Tagen wird neu eröffnet.
 3
 
 Art. 45*
@@ -721,17 +745,21 @@ den Vorschriften über das Kostenverlegungsverfahren.
 bei Gemeindestrassen die zuständige Gemeindebehörde.*
 3
 
-11
-
-732.1
 Art. 46
 
 b) ergänzende Vorschriften
 
 Der Rechtsschutz richtet sich im übrigen nach den Vorschriften des Gesetzes
-über die Verwaltungsrechtspflege. 14
+über die Verwaltungsrechtspflege.15
 1
 
+15
+
+sGS 951.1.
+
+11
+
+732.1
 Art. 47
 
 Projektänderungen
@@ -739,8 +767,7 @@ Projektänderungen
 Das Planverfahren wird erneut durchgeführt, wenn das Projekt wesentlich geändert wird.
 1
 
-Ist die Projektänderung unbedeutend, so werden die Betroffenen mit persönlicher Anzeige unter Eröffnung einer Einsprachefrist von dreissig Tagen in Kenntnis
-gesetzt.
+Ist die Projektänderung unbedeutend, so werden die Betroffenen mit persönlicher Anzeige unter Eröffnung einer Einsprachefrist von dreissig Tagen in Kenntnis gesetzt.
 2
 
 3. Landerwerb und Baubeginn
@@ -754,7 +781,7 @@ a) Grundsätze
 Private Rechte werden enteignet, wenn diese sonst nicht erworben werden können.
 1
 
-Das Enteignungsgesetz 15 wird angewendet, soweit dieses Gesetz nichts anderes
+Das Enteignungsgesetz16 wird angewendet, soweit dieses Gesetz nichts anderes
 bestimmt.
 2
 
@@ -763,7 +790,7 @@ Art. 49
 b) Schätzungsverfahren
 
 Können sich die Beteiligten über die Entschädigung oder andere Begehren des
-Enteignungsverfahrens nicht einigen, so kann beim Präsidenten der Schätzungskommission für Enteignungen16 die Durchführung des Schätzungsverfahrens 17
+Enteignungsverfahrens nicht einigen, so kann beim Präsidenten der Schätzungskommission für Enteignungen 17 die Durchführung des Schätzungsverfahrens 18
 verlangt werden.
 1
 
@@ -783,32 +810,28 @@ Mit dem Strassenbau kann begonnen werden, wenn:
 a) das Projekt rechtskräftig ist;
 b) die Abtretung privater Rechte geregelt ist oder derjenige, der private Rechte
 abtreten muss, dem Baubeginn schriftlich zugestimmt hat;
+c) die Beitragspflichtigen mit persönlicher Anzeige vom Beitragsplan in Kenntnis gesetzt sind;
+d) über beantragte Kantonsbeiträge verfügt ist oder die Bewilligung zum vorzeitigen Bau vorliegt.
 1
 
-14
-15
 16
 17
+18
 
 12
 
-sGS 951.1.
 sGS 735.1.
 Siehe Art. 2 ff. EntG, sGS 735.1.
 Siehe Art. 34 EntG, sGS 735.1.
 
 732.1
-c)
-
-die Beitragspflichtigen mit persönlicher Anzeige vom Beitragsplan in Kenntnis gesetzt sind;
-d) über beantragte Kantonsbeiträge verfügt ist oder die Bewilligung zum vorzeitigen Bau vorliegt.
 
 IV. Strassenunterhalt
 Art. 51
 
 (4.)
 
-Begrif
+Begriff
 
 Als Strassenunterhalt gelten die zur Erhaltung und zum Betrieb der Strassen erforderlichen Massnahmen.
 1
@@ -829,8 +852,8 @@ Art. 52
 
 Grundsätze
 
-Der Unterhalt richtet sich nach Bedeutung und Zweckbestimmung der Strasse. Er
-kann Dritten übertragen werden.
+Der Unterhalt richtet sich nach Bedeutung und Zweckbestimmung der Strasse.
+Er kann Dritten übertragen werden.
 1
 
 2
@@ -858,16 +881,16 @@ Politische Gemeinde
 
 Die politische Gemeinde besorgt:
 a) den Unterhalt der Gemeindestrassen erster und zweiter Klasse;
+b) Reinigung und Winterdienst der Geh- und Radwege entlang den Kantonsstrassen.
 1
 
-13
-
-732.1
-b) Reinigung und Winterdienst der Geh- und Radwege entlang den Kantonsstrassen.
 Sie kann den Unterhalt von Gemeindestrassen dritter Klasse ganz oder teilweise
 selbst besorgen.
 2
 
+13
+
+732.1
 Art. 55
 
 Grundeigentümer
@@ -877,7 +900,7 @@ Die anstossenden Grundeigentümer unterhalten die Gemeindestrassen dritter
 Klasse, wenn diese nicht von der politischen Gemeinde, einer anderen öffentlichrechtlichen Körperschaft oder Dritten unterhalten werden.
 1
 
-Die Unterhaltspflicht der Grundeigentümer wird als öffentlich-rechtliche Grundlast im Grundbuch angemerkt.18
+Die Unterhaltspflicht der Grundeigentümer wird als öffentlich-rechtliche Grundlast im Grundbuch angemerkt.19
 2
 
 Art. 56
@@ -910,18 +933,10 @@ Art. 58
 Beleuchtung
 a) Grundsatz
 
-Strassen werden beleuchtet, wenn Verkehrssicherheit und örtliche Verhältnisse es
-erfordern.
+Strassen werden beleuchtet, wenn Verkehrssicherheit und örtliche Verhältnisse
+es erfordern.
 1
 
-18
-
-14
-
-Vom Bundesrat am 5. September 1988 genehmigt; siehe Art. 784 Abs. 1 und Art. 962 Abs. 1
-des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-
-732.1
 Art. 59*
 
 b) Erstellung
@@ -930,6 +945,14 @@ Der Kanton erstellt die Beleuchtung an Kantonsstrassen, die politische Gemeinde
 an Gemeindestrassen.
 1
 
+19
+
+14
+
+Vom Bundesrat am 5. September 1988 genehmigt; siehe Art. 784 Abs. 1 und Art. 962 Abs. 1
+des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+
+732.1
 Art. 60*
 
 c) Betrieb
@@ -981,9 +1004,6 @@ b) Ableitung von Wasser auf Strassen.
 Die Bewilligung wird erteilt, wenn weder die Strasse beeinträchtigt noch der Verkehr gefährdet wird.
 2
 
-15
-
-732.1
 Art. 64
 
 c) Beanspruchung des Grundeigentums
@@ -996,6 +1016,9 @@ d) Abnahme des natürlich abfliessenden Meteorwassers;
 e) Abnahme des künstlich in öffentliche Gewässer abgeleiteten Meteorwassers.
 1
 
+15
+
+732.1
 Art. 65
 
 d) Zufahrten und Zugänge
@@ -1014,13 +1037,13 @@ Entsteht durch Beanspruchung des Grundeigentums, Beschränkung oder Aufhebung vo
 1
 
 Können sich die Beteiligten über die Entschädigung nicht einigen, so kann beim
-Präsidenten der Schätzungskommission für Enteignungen 19 die Durchführung des
-Schätzungsverfahrens20 verlangt werden.
+Präsidenten der Schätzungskommission für Enteignungen 20 die Durchführung des
+Schätzungsverfahrens21 verlangt werden.
 2
 
 3
 
-Die Vorschriften über die Enteignung 21 werden sachgemäss angewendet.
+Die Vorschriften über die Enteignung22 werden sachgemäss angewendet.
 
 Art. 67
 
@@ -1029,27 +1052,16 @@ f) Einfriedungen
 Einfriedungen an Strassen bleiben in der Regel den Anstössern überlassen. Vorbehalten sind die strassenpolizeilichen Vorschriften.
 1
 
-19
-20
-21
-
-16
-
-Siehe Art. 2 ff. EntG, sGS 735.1.
-Siehe Art. 34 EntG, sGS 735.1.
-Siehe EntG, sGS 735.1.
-
-732.1
-
 VI. Kosten
 
 (6.)
 
 1. Allgemeines
-Art. 68*
-1
 
 (6.1.)
+
+Art. 68*
+1
 
 Kantonsstrassen
 a) Grundsatz
@@ -1065,9 +1077,21 @@ Die politische Gemeinde leistet dem Kanton Beiträge von 35 Prozent der Baukoste
 
 Sie trägt die Unterhaltskosten für:
 a) Reinigung und Winterdienst der Geh- und Radwege entlang den Kantonsstrassen;
-b) Betrieb der Beleuchtung an Kantonsstrassen zweiter Klasse innerhalb der Bauzonen.
 2
 
+20
+21
+22
+
+16
+
+Siehe Art. 2 ff. EntG, sGS 735.1.
+Siehe Art. 34 EntG, sGS 735.1.
+Siehe EntG, sGS 735.1.
+
+732.1
+b) Betrieb der Beleuchtung an Kantonsstrassen zweiter Klasse innerhalb der
+Bauzonen.
 Art. 70*
 
 c) Finanzierung
@@ -1098,9 +1122,6 @@ Er beschliesst mit dem Kantonsvoranschlag über die für Strassenbau und
 Strassenunterhalt zur Verfügung stehenden Mittel.
 2
 
-17
-
-732.1
 Art. 71*
 
 d) Beiträge
@@ -1125,9 +1146,12 @@ Die politische Gemeinde trägt die Kosten für Bau und Unterhalt der Gemeindestr
 Die Grundeigentümer leisten an die Baukosten folgende Beiträge:
 a) Gemeindestrassen erster Klasse bis 50 Prozent, in sachgemässer Anwendung
 von Art. 71 dieses Gesetzes bis 100 Prozent;
-b) Gemeindestrassen zweiter Klasse bis 100 Prozent.
 2
 
+17
+
+732.1
+b) Gemeindestrassen zweiter Klasse bis 100 Prozent.
 Art. 73
 
 b) dritter Klasse
@@ -1153,14 +1177,11 @@ Die politische Gemeinde leistet Beiträge an Bau und Unterhalt der Gemeindestras
 Kosten entstehen.
 1
 
-18
-
-732.1
 Art. 75*
 
 Ersatz für Fuss- und Wanderwege
 
-Ist für Fuss- und Wanderwege angemessener Ersatz zu schaffen 22, so trägt die
+Ist für Fuss- und Wanderwege angemessener Ersatz zu schaffen 23, so trägt die
 Kosten, in wessen Interesse die Aufhebung erfolgt.
 1
 
@@ -1190,6 +1211,13 @@ Durchführung
 Im Kostenverlegungsverfahren werden die Baukosten durch Errichtung eines Perimeters aufgeteilt.
 1
 
+23
+
+18
+
+Siehe Art. 7 des BG über Fuss- und Wanderwege vom 4. Oktober 1985, SR 704.
+
+732.1
 Das Kostenverlegungsverfahren wird sachgemäss durchgeführt für:
 a) Unterhaltsperimeter an Gemeindestrassen dritter Klasse;
 b) Beiträge der politischen Gemeinde an Gemeindestrassen;
@@ -1213,13 +1241,6 @@ Beiträge können von Dritten erhoben werden, soweit diesen ein Sondervorteil
 entsteht.
 2
 
-22
-
-Siehe Art. 7 des BG über Fuss- und Wanderwege vom 4. Oktober 1985, SR 704.
-
-19
-
-732.1
 Art. 79
 1
 
@@ -1256,8 +1277,11 @@ Gegen den Beitragsplan kann innert dreissig Tagen Einsprache erhoben werden.
 Über Einsprachen entscheidet die zuständige Gemeindebehörde oder die Schätzungskommission, wenn sie dazu ermächtigt ist.
 2
 
-Im übrigen richtet sich der Rechtsschutz nach den Vorschriften des Gesetzes über
-die Verwaltungsrechtspflege.23
+19
+
+732.1
+Im übrigen richtet sich der Rechtsschutz nach den Vorschriften des Gesetzes
+über die Verwaltungsrechtspflege.24
 3
 
 Art. 82
@@ -1272,22 +1296,12 @@ Die zuständige Gemeindebehörde verfügt die Beiträge und die Zahlungsfrist mi
 persönlicher Anzeige.
 2
 
-Der Rechtsschutz richtet sich nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege.24
+Der Rechtsschutz richtet sich nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege.25
 3
 
-Die Beiträge sind nach Ablauf der Zahlungsfrist zu verzinsen. Die Erhebung eines
-Rechtsmittels hemmt den Zinsenlauf nicht.
+Die Beiträge sind nach Ablauf der Zahlungsfrist zu verzinsen. Die Erhebung eines Rechtsmittels hemmt den Zinsenlauf nicht.
 4
 
-23
-24
-
-20
-
-sGS 951.1.
-sGS 951.1.
-
-732.1
 Art. 83
 
 Stundung
@@ -1301,7 +1315,7 @@ Art. 84*
 Gesetzliches Grundpfandrecht
 
 Für Beiträge besteht ein gesetzliches Grundpfandrecht, das allen eingetragenen
-Grundpfandrechten im Rang vorgeht.25
+Grundpfandrechten im Rang vorgeht.26
 1
 
 Art. 85
@@ -1330,6 +1344,17 @@ gemeinschaftlich besorgt wird.
 
 Sie fallen an die politische Gemeinde, soweit diese die Unterhaltskosten trägt.
 
+24
+25
+26
+
+20
+
+sGS 951.1.
+sGS 951.1.
+Siehe Art. 836 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+
+732.1
 3. Kantonsbeiträge*
 Art. 87*
 
@@ -1349,13 +1374,6 @@ d) die allgemeinen Auswirkungen des Strassenverkehrs innerhalb der Bauzonen.
 Die Höhe der Kantonsbeiträge liegt zwischen acht und zwölf Prozent des Gesamtertrags der Strassenverkehrssteuern.*
 2
 
-25
-
-Siehe Art. 836 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-
-21
-
-732.1
 3
 
 Der Kantonsrat beschliesst über die Höhe mit dem Strassenbauprogramm.
@@ -1400,6 +1418,9 @@ Das zuständige Departement teilt die Kantonsbeiträge zu.
 
 Die Beiträge werden jährlich ausbezahlt.
 
+21
+
+732.1
 Art. 94*
 
 Werkgebundene Kantonsbeiträge
@@ -1409,8 +1430,8 @@ Der Kanton leistet den politischen Gemeinden werkgebundene Beiträge an die
 Kosten:
 a) der nach der Bundesgesetzgebung über den Umweltschutz an Strassen oder
 ersatzweise an Gebäuden erforderlichen Umweltschutzmassnahmen;
-b) von durch den motorisierten Strassenverkehr bedingten Massnahmen zur Erhaltung, Schonung oder Wiederherstellung von Schutzgegenständen nach
-Art. 98 des Baugesetzes.26
+b)* von durch den motorisierten Strassenverkehr bedingten Massnahmen zur Erhaltung, Schonung oder Wiederherstellung von Schutzgegenständen nach
+Art. 115 des Planungs- und Baugesetzes vom 5. Juli 201627.
 1
 
 2
@@ -1425,13 +1446,6 @@ Der Kanton leistet den politischen Gemeinden werkgebundene Beiträge an die
 Baukosten von Fuss-, Wander- und Radwegen von kantonaler und regionaler Bedeutung.
 1
 
-26
-
-22
-
-sGS 731.1.
-
-732.1
 Art. 96*
 
 c) Naturereignisse
@@ -1464,6 +1478,13 @@ Werkgebundene Beiträge an die politischen Gemeinden werden aus Mitteln des
 Strassenverkehrs finanziert.
 1
 
+27
+
+22
+
+sGS 731.1.
+
+732.1
 Der Kantonsrat beschliesst über die zur Verfügung stehenden Mittel mit dem
 Kantonsvoranschlag.
 2
@@ -1491,19 +1512,13 @@ Der Bestand von Strassen und die Sicherheit ihrer Benützer dürfen nicht beeint
 Unzulässig sind insbesondere Beeinträchtigungen durch:
 a) Bauten und Anlagen;
 b) Pflanzen;
+c) Einfriedungen.
 2
-
-23
-
-732.1
-c)
-
-Einfriedungen.
 
 Art. 101
 1
 
-Begrife
+Begriffe
 
 Der Strassenabstand ist der Mindestabstand zur Strasse.
 
@@ -1525,32 +1540,31 @@ Art. 102*
 Erlass von Vorschriften
 a) im Allgemeinen
 
-Strassenabstände, Sichtzonen, Zutrittsverbotslinien und Immissionslinien werden
-festgelegt durch:
+Strassenabstände, Sichtzonen, Zutrittsverbotslinien und Immissionslinien werden festgelegt durch:
 a) Verordnung der Regierung für Kantonsstrassen;
-b) Reglement der politischen Gemeinde für Gemeindestrassen und für grössere
-Abstände von Kantonsstrassen;
-c) Reglement der politischen Gemeinde für Kantonsstrassen, wenn grössere Abstände als nach Art. 104 Bst. a dieses Gesetzes festgelegt werden und keine besonderen Vorschriften des Kantons gelten;
-d) Überbauungs-, Gestaltungs- und Strassenprojektpläne;
-e) Verfügung.
+b)* Reglement der politischen Gemeinde, das Bestimmungen über die Erhöhung
+der Abstände für Gemeindestrassen und Kantonsstrassen enthalten kann;
+c)* …
 1
 
+23
+
+732.1
+d)* Sondernutzungspläne und Strassenprojektpläne;
+e) Verfügung.
 Erfolgt die Festlegung durch Verfügung, so kann sie die zuständige Behörde als
 öffentlich-rechtliche Eigentumsbeschränkung zur Anmerkung im Grundbuch anmelden.
 2
 
 Art. 102bis* b) Baulinien
+Erlass und Rechtswirkungen der Baulinien richten sich nach dem Planungs- und
+Baugesetz vom 5. Juli 201628.*
 1
 
-Erlass und Rechtswirkungen der Baulinien richten sich nach dem Baugesetz.
-
 Die zuständige Stelle des Kantons erlässt Baulinienpläne für Kantonsstrassen. Die
-Vorschriften des Baugesetzes über den Überbauungsplan werden sachgemäss angewendet.
+Vorschriften des Planungs- und Baugesetzes vom 5. Juli 201629 über den Sondernutzungsplan werden sachgemäss angewendet.*
 2
 
-24
-
-732.1
 Für An- und Nebenbauten sowie Anlagen innerhalb der Baulinien kann die zuständige Behörde Ausnahmen bewilligen, wenn keine öffentlichen Interessen entgegenstehen. Sie kann den Bewilligungsnehmer verpflichten, An- und Nebenbauten sowie Anlagen auf Verlangen entschädigungslos zu entfernen, und meldet in
 diesem Fall die Bewilligung als öffentlich-rechtliche Eigentumsbeschränkung zur
 Anmerkung im Grundbuch an.
@@ -1560,9 +1574,8 @@ Art. 103*
 
 Planungszone
 
+Erlass und Rechtswirkungen der Planungszone richten sich nach dem Planungsund Baugesetz vom 5. Juli 201630.*
 1
-
-Erlass und Rechtswirkungen der Planungszone richten sich nach dem Baugesetz.
 
 2
 
@@ -1580,16 +1593,27 @@ Klasse;
 bbis) Wälder: 5 m an Kantons- und Gemeindestrassen;
 c) Lebhäge, Zierbäume und Sträucher: 0,60 m, über 1,80 m Höhe zusätzlich die
 Mehrhöhe;
-d) Einfriedungen von 0,45 m bis 1,20 m Höhe: 0,09 m, über 1,20 m Höhe zusätzlich die Mehrhöhe.
 1
 
+28
+29
+30
+
+24
+
+sGS 731.1.
+sGS 731.1.
+sGS 731.1.
+
+732.1
+d) Einfriedungen von 0,45 m bis 1,20 m Höhe: 0,09 m, über 1,20 m Höhe zusätzlich die Mehrhöhe.
 Art. 105*
 
 b) Bestandes- und Erweiterungsgarantie
 
 Auf Umbauten, Zweckänderungen und Erweiterungen von Bauten und Anlagen,
 die den gesetzlichen Strassenabstand nicht einhalten, werden die Bestimmungen
-des Baugesetzes über die Bestandes- und Erweiterungsgarantie sachgemäss angewendet.27
+des Planungs- und Baugesetzes vom 5. Juli 2016 31 über die Bestandesgarantie sachgemäss angewendet.*
 1
 
 Art. 106
@@ -1604,13 +1628,6 @@ a) 4,50 m über Verkehrsflächen, die für den Fahrverkehr bestimmt sind;
 b) 2,50 m über Verkehrsflächen, die nicht für den Fahrverkehr bestimmt sind.
 2
 
-27
-
-Art. 77bis BauG, sGS 731.1.
-
-25
-
-732.1
 Art. 107
 
 d) Messweise
@@ -1638,9 +1655,20 @@ c)* Bäume, die der Gestaltung des Strassenraums dienen, wenn weder Verkehrssich
 
 Die zuständige Behörde kann Ausnahmen von Strassenabstandsvorschriften bewilligen, wenn:
 a) weder Verkehrssicherheit noch Strasse beeinträchtigt werden;
-b) Schutzgegenstände nach Art. 98 des Baugesetzes 28 zu erhalten sind;
+b)* Schutzobjekte nach Art. 115 des Planungs- und Baugesetzes vom 5. Juli 2016 32
+zu erhalten sind;
 c)* reduzierte Abstände für Lärmschutzanlagen der Einhaltung der Lärmschutzgesetzgebung dienen.
 2
+
+31
+32
+
+sGS 731.1.
+sGS 731.1.
+
+25
+
+732.1
 
 VIII. Schlussbestimmungen
 Art. 109*
@@ -1661,70 +1689,44 @@ d) ohne Bewilligung Zufahrten zu Strassen erstellt oder ändert.
 
 Art. 110
 
-29
+33
 
 Art. 111
 
-30
-
-28
-29
-30
-
-26
-
-sGS 731.1.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-732.1
-Art. 112
-
-31
-
-Art. 113
-
-32
-
-Art. 114
-
-33
-
-Art. 115
-
 34
 
-Art. 116
+Art. 112
 
 35
 
-Art. 117
+Art. 113
 
 36
 
-Art. 118
+Art. 114
 
 37
 
-Art. 119
+Art. 115
 
 38
 
-Art. 120
+Art. 116
 
-Aufhebung bisherigen Rechts
+39
 
-Es werden aufgehoben:
-a) das Gesetz über das Strassenwesen vom 17. März 1930;39
-b) der Grossratsbeschluss über Interpretation der Art. 1, 6 und 7 des Strassengesetzes (Zuständigkeit zum Entscheid über die Öffentlichkeit eines Weges) vom
-25. Februar 1946;40
-c) das Gesetz über die Finanzierung der Nationalstrassen vom 6. März 1961;41
-d) das Gesetz zur baupolizeilichen Sicherung des Staatsstrassenausbaues vom
-28. März 1949.42
-1
+Art. 117
 
-31
-32
+40
+
+Art. 118
+
+41
+
+Art. 119
+
+42
+
 33
 34
 35
@@ -1736,28 +1738,39 @@ d) das Gesetz zur baupolizeilichen Sicherung des Staatsstrassenausbaues vom
 41
 42
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-sGS 732.1.
-sGS 732.11.
-sGS 732.3.
-sGS 732.5.
+26
 
-27
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
 
 732.1
+Art. 120
+
+Aufhebung bisherigen Rechts
+
+Es werden aufgehoben:
+a) das Gesetz über das Strassenwesen vom 17. März 1930;43
+b) der Grossratsbeschluss über Interpretation der Art. 1, 6 und 7 des Strassengesetzes (Zuständigkeit zum Entscheid über die Öffentlichkeit eines Weges)
+vom 25. Februar 1946;44
+c) das Gesetz über die Finanzierung der Nationalstrassen vom 6. März 1961;45
+d) das Gesetz zur baupolizeilichen Sicherung des Staatsstrassenausbaues vom
+28. März 1949.46
+1
+
 Art. 121
 
 Übergangsbestimmungen
 a) Strassenplan
 
-Der Grossratsbeschluss über den Staatsstrassenplan 43 wird mit diesem Gesetz
+Der Grossratsbeschluss über den Staatsstrassenplan 47 wird mit diesem Gesetz
 rechtsgültig.
 1
 
@@ -1769,7 +1782,7 @@ Art. 122
 
 b) vorläufiger Strassenplan
 
-Die politische Gemeinde reicht dem zuständigen Departement 44 innert sechs Monaten nach Vollzugsbeginn dieses Gesetzes einen vorläufigen Strassenplan zur Genehmigung ein. Das Planverfahren nach diesem Gesetz wird nicht durchgeführt.
+Die politische Gemeinde reicht dem zuständigen Departement 48 innert sechs Monaten nach Vollzugsbeginn dieses Gesetzes einen vorläufigen Strassenplan zur Genehmigung ein. Das Planverfahren nach diesem Gesetz wird nicht durchgeführt.
 1
 
 Der vorläufige Strassenplan dient als Grundlage für die Ausrichtung der nicht
@@ -1784,15 +1797,33 @@ Art. 123
 
 c) Anteil für nicht werkgebundene Staatsbeiträge
 
-Nachzahlungen des Bundes aus den bei Vollzugsbeginn dieses Gesetzes bestehenden Treibstoffzollreserven werden bei der Berechnung des Gemeindeanteils nach
-Art. 87 Abs. 2 dieses Gesetzes nicht berücksichtigt.
+Nachzahlungen des Bundes aus den bei Vollzugsbeginn dieses Gesetzes bestehenden Treibstoffzollreserven werden bei der Berechnung des Gemeindeanteils
+nach Art. 87 Abs. 2 dieses Gesetzes nicht berücksichtigt.
 1
 
+43
+44
+45
+46
+47
+48
+
+sGS 732.1.
+sGS 732.11.
+sGS 732.3.
+sGS 732.5.
+sGS 732.15.
+Baudepartement, Art. 25 lit. a GeschR, sGS 141.3.
+
+27
+
+732.1
 Art. 124
 
 d) Anwendung des neuen Rechts
 
-Die Strasseneinteilung nach bisherigem Recht gilt bis zur Neueinteilung. Die Vorschriften dieses Gesetzes werden sachgemäss angewendet.
+Die Strasseneinteilung nach bisherigem Recht gilt bis zur Neueinteilung. Die
+Vorschriften dieses Gesetzes werden sachgemäss angewendet.
 1
 
 Gemeindestrassen und Gemeindewege nach bisherigem Recht gelten bis zur
@@ -1811,15 +1842,6 @@ Die politische Gemeinde erstellt die Pläne für die Fuss- und Wanderwegnetze
 nach Art. 10 Abs. 1 dieses Gesetzes bis 31. Juli 1989.
 1
 
-43
-44
-
-28
-
-sGS 732.15.
-Baudepartement, Art. 25 lit. a GeschR, sGS 141.3.
-
-732.1
 Art. 126
 
 f) Strassenabstände für Pflanzen und Alleen
@@ -1849,14 +1871,14 @@ Art. 129
 
 Finanzreferendum
 
-Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative45 dem obligatorischen Finanzreferendum.
+Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative49 dem obligatorischen Finanzreferendum.
 1
 
-45
+49
+
+28
 
 sGS 125.1.
-
-29
 
 732.1
 
@@ -1875,6 +1897,8 @@ Art. 16
 Art. 34
 Art. 36
 Art. 37
+Art. 39bis
+Art. 40, Abs. 1, b)
 Art. 41, Abs. 2, e)
 Art. 41, Abs. 2, f)
 Art. 43
@@ -1900,9 +1924,6 @@ Gliederungstitel 6.3.
 Art. 87
 Art. 87, Abs. 2
 Art. 88
-Art. 89
-
-30
 
 Änderungstyp
 Grunderlass
@@ -1919,6 +1940,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -1943,7 +1966,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 
 nGS-Fundstelle
 39–62
@@ -1959,6 +1981,8 @@ nGS-Fundstelle
 43–40
 39–45
 39–45
+2017-049
+2017-049
 32–61
 32–61
 39–45
@@ -1984,7 +2008,6 @@ nGS-Fundstelle
 43–38
 2014-036
 43–38
-43–38
 
 Erlassdatum
 12.06.1988
@@ -2000,6 +2023,8 @@ Erlassdatum
 23.09.2007
 08.01.2004
 08.01.2004
+05.07.2016
+05.07.2016
 20.06.1997
 20.06.1997
 08.01.2004
@@ -2025,7 +2050,6 @@ Erlassdatum
 23.09.2007
 28.01.2014
 23.09.2007
-23.09.2007
 
 Vollzugsbeginn
 01.01.1989
@@ -2041,6 +2065,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.10.2017
+01.10.2017
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2066,25 +2092,36 @@ keine Angabe
 keine Angabe
 01.01.2013
 keine Angabe
-keine Angabe
+
+29
 
 732.1
 Bestimmung
+Art. 89
 Art. 90
 Art. 91
 Art. 92
 Art. 93
 Art. 94
+Art. 94, Abs. 1, b)
 Art. 95
 Art. 96
 Art. 97
 Art. 98
 Art. 102
+Art. 102, Abs. 1, b)
+Art. 102, Abs. 1, c)
+Art. 102, Abs. 1, d)
 Art. 102bis
+Art. 102bis, Abs. 1
+Art. 102bis, Abs. 2
 Art. 103
+Art. 103, Abs. 1
 Art. 104
 Art. 105
+Art. 105, Abs. 1
 Art. 108, Abs. 1, c)
+Art. 108, Abs. 2, b)
 Art. 108, Abs. 2, c)
 Art. 109
 Art. 121, Abs. 2
@@ -2093,14 +2130,24 @@ Art. 121, Abs. 2
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2114,17 +2161,27 @@ nGS-Fundstelle
 43–38
 43–38
 43–38
+43–38
 39–45
+2017-049
 39–45
 39–45
 43–40
 39–45
 39–45
+2017-049
+2017-049
+2017-049
+39–45
+2017-049
+2017-049
+39–45
+2017-049
 39–45
 39–45
-39–45
-39–45
+2017-049
 32–61
+2017-049
 32–61
 47–142
 32–61
@@ -2134,17 +2191,27 @@ Erlassdatum
 23.09.2007
 23.09.2007
 23.09.2007
+23.09.2007
 08.01.2004
+05.07.2016
 08.01.2004
 08.01.2004
 23.09.2007
 08.01.2004
 08.01.2004
+05.07.2016
+05.07.2016
+05.07.2016
+08.01.2004
+05.07.2016
+05.07.2016
+08.01.2004
+05.07.2016
 08.01.2004
 08.01.2004
-08.01.2004
-08.01.2004
+05.07.2016
 20.06.1997
+05.07.2016
 20.06.1997
 31.01.2012
 20.06.1997
@@ -2156,15 +2223,25 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.10.2017
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.10.2017
+01.10.2017
+01.10.2017
+keine Angabe
+01.10.2017
+01.10.2017
+keine Angabe
+01.10.2017
 keine Angabe
 keine Angabe
+01.10.2017
 keine Angabe
-keine Angabe
+01.10.2017
 keine Angabe
 01.01.2013
 keine Angabe
@@ -2175,15 +2252,6 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -2203,15 +2271,6 @@ nGS-Fundstelle
 39–45
 39–45
 39–45
-39–45
-39–45
-39–45
-39–45
-39–45
-39–45
-39–45
-39–45
-39–45
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -2226,27 +2285,11 @@ Erlassdatum
 08.01.2004
 08.01.2004
 08.01.2004
-08.01.2004
-08.01.2004
-08.01.2004
-08.01.2004
-08.01.2004
-08.01.2004
-08.01.2004
-08.01.2004
-08.01.2004
+
+30
 
 Vollzugsbeginn
 01.01.1989
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2270,17 +2313,6 @@ Art. 6
 Art. 10
 Art. 12
 Art. 13
-Art. 16
-Art. 36
-Art. 37
-Art. 43
-Art. 45
-Art. 50
-Art. 54
-Art. 59
-Art. 68
-
-31
 
 732.1
 Erlassdatum
@@ -2298,6 +2330,15 @@ Erlassdatum
 08.01.2004
 08.01.2004
 08.01.2004
+08.01.2004
+08.01.2004
+08.01.2004
+08.01.2004
+08.01.2004
+08.01.2004
+08.01.2004
+08.01.2004
+08.01.2004
 23.09.2007
 23.09.2007
 23.09.2007
@@ -2318,11 +2359,6 @@ Erlassdatum
 31.01.2012
 31.01.2012
 31.01.2012
-28.01.2014
-28.01.2014
-31.01.2017
-
-32
 
 Vollzugsbeginn
 keine Angabe
@@ -2355,15 +2391,30 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
 keine Angabe
 01.01.2013
-01.01.2013
-01.01.2013
-01.06.2017
 
 Bestimmung
+Art. 16
+Art. 36
+Art. 37
+Art. 43
+Art. 45
+Art. 50
+Art. 54
+Art. 59
+Art. 68
 Art. 70bis
 Art. 71
 Art. 75
@@ -2398,9 +2449,6 @@ Art. 6bis
 Art. 6ter
 Art. 84
 Art. 109
-Art. 70, Abs. 2, 1.
-Art. 87, Abs. 2
-Art. 45, Abs. 3
 
 Änderungstyp
 geändert
@@ -2413,6 +2461,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2435,13 +2492,19 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 
 nGS-Fundstelle
+39–45
+39–45
+39–45
+39–45
+39–45
+39–45
+39–45
+39–45
+39–45
 39–45
 39–45
 39–45
@@ -2476,6 +2539,88 @@ nGS-Fundstelle
 47–142
 47–58
 47–142
+
+31
+
+732.1
+Erlassdatum
+28.01.2014
+28.01.2014
+05.07.2016
+05.07.2016
+05.07.2016
+05.07.2016
+05.07.2016
+05.07.2016
+05.07.2016
+05.07.2016
+05.07.2016
+05.07.2016
+05.07.2016
+31.01.2017
+
+32
+
+Vollzugsbeginn
+01.01.2013
+01.01.2013
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.06.2017
+
+Bestimmung
+Art. 70, Abs. 2, 1.
+Art. 87, Abs. 2
+Art. 39bis
+Art. 40, Abs. 1, b)
+Art. 94, Abs. 1, b)
+Art. 102, Abs. 1, b)
+Art. 102, Abs. 1, c)
+Art. 102, Abs. 1, d)
+Art. 102bis, Abs. 1
+Art. 102bis, Abs. 2
+Art. 103, Abs. 1
+Art. 105, Abs. 1
+Art. 108, Abs. 2, b)
+Art. 45, Abs. 3
+
+Änderungstyp
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
 2014-036
 2014-036
+2017-049
+2017-049
+2017-049
+2017-049
+2017-049
+2017-049
+2017-049
+2017-049
+2017-049
+2017-049
+2017-049
 2017-032
