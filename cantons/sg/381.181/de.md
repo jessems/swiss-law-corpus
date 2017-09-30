@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/181110/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/181112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. Juli 2017)
+vom 20. Dezember 2011 (Stand 1. Oktober 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -102,9 +102,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -122,6 +124,7 @@ nGS-Fundstelle
 2016-066
 2017-026
 2017-048
+2017-065
 
 Erlassdatum
 20.12.2011
@@ -132,6 +135,7 @@ Erlassdatum
 05.04.2016
 10.01.2017
 20.06.2017
+12.09.2017
 
 Vollzugsbeginn
 01.01.2012
@@ -142,9 +146,11 @@ Vollzugsbeginn
 01.05.2016
 01.02.2017
 01.07.2017
+01.10.2017
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -162,6 +168,7 @@ nGS-Fundstelle
 2016-066
 2017-026
 2017-048
+2017-065
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -173,6 +180,7 @@ Erlassdatum
 05.04.2016
 10.01.2017
 20.06.2017
+12.09.2017
 
 Vollzugsbeginn
 01.01.2012
@@ -183,9 +191,11 @@ Vollzugsbeginn
 01.05.2016
 01.02.2017
 01.07.2017
+01.10.2017
 
 Bestimmung
 Erlass
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -413,7 +423,7 @@ Haus Viva, Wohnen im Alter
 Haus Sonnengarten
 3.04
 Alters- und Pflegeheim Hof Haslach
-3.055
+3.056
 Senioren- und Spitexzentrum Verahus
 3.06
 Alters- und Pflegeheim Städtli
@@ -450,7 +460,7 @@ Widnau
 100
 80
 60
-52
+48
 42
 43
 69
@@ -465,12 +475,14 @@ Widnau
 3
 4
 5
+6
 
 Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
 Eingefügt durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
 
 381.181
 Nr.
@@ -529,8 +541,6 @@ Alters- und Pflegeheim Aeschen
 Altersheim Tschächli
 6.03 6
 Pension Mürtschen
-6.04
-Alters- und Pflegeheim Haldrain
 
 1
 2
@@ -594,12 +604,10 @@ Wangs
 Amden
 Benken
 Eschenbach
-Gommiswald
 
 22
 29
 50
-26
 
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Aufgehoben durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
@@ -612,6 +620,7 @@ Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Nr.
 (nach Pflege­heim-Versorgungsgebiet)
 
+6.04
 6.05
 6.06
 6.07
@@ -627,9 +636,11 @@ Nr.
 6.17
 6.182
 6.19
+6.204
 
 Standort
 
+Alters- und Pflegeheim Haldrain
 Alters- und Pflegeheim Schönau
 Altersheim Bürgerspital Rapperswil
 RaJoVita Pflegewohnung Porthof
@@ -646,11 +657,14 @@ Altersheim Städtli
 Pflegezentrum Linthgebiet
 Wohn- und Pflegezentrum Wismetpark
 Alters- und Pflegeheim St.Josef
+Tertianum Park Ramendingen
 
+Gommiswald
 Kaltbrunn
 Rapperswil-Jona
 Rapperswil-Jona
 
+26
 44
 41
 8
@@ -667,6 +681,7 @@ Uznach
 Uznach
 Weesen
 Weesen
+Gommiswald
 
 8
 70
@@ -680,6 +695,7 @@ Weesen
 75
 43
 13
+60
 
 Alt St.Johann
 Brunnadern
@@ -690,8 +706,6 @@ Kirchberg
 Lichtensteig
 …
 Mosnang
-NesslauKrummenau
-…
 
 35
 68
@@ -704,7 +718,7 @@ NesslauKrummenau
 36
 
 7 Wahlkreis Toggenburg
-7.014
+7.015
 Im Horb, Wohnen im Alter
 7.022
 Alters- und Pflegeheim
@@ -718,13 +732,10 @@ Perlavita Rosenau
 Sonnegrund, Haus für Betagte
 7.071
 Pflegeheim Rosengarten
-7.08 5
+7.08 6
 …
 7.09 3
 Alters- und Pflegeheim Hofwis
-7.10 6
-Alterszentrum Churfirsten
-7.117
 
 1
 2
@@ -732,24 +743,17 @@ Alterszentrum Churfirsten
 4
 5
 6
-7
 
 Plätze
 
 Name der Einrichtung
 
-…
-
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
+Eingefügt durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Aufgehoben durch Nachtrag vom 22. Januar 2013, nGS 48–62.
-Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
-Aufgehoben durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
-
-66
-…
 
 381.181
 Nr.
@@ -759,25 +763,35 @@ Name der Einrichtung
 
 Standort
 
-7.12
-7.131
-7.142
-7.15
+7.10 1
 
+Alterszentrum Churfirsten
+
+7.112
+7.12
+7.133
+7.144
+7.155
+
+…
 Dorfplatz Pflege und Kur für Betagte
 …
 Alters- und Pflegeheim Risi
-Wohn- und Pflegeheim Kronenwiese
+Tertianum Krone
 
+NesslauKrummenau
+…
 Oberhelfenschwil
 …
 Wattwil
 Wattwil
 
+66
+…
 31
 …
 109
-21
+36
 
 Degersheim
 Flawil
@@ -814,8 +828,10 @@ Wil
 15
 
 Züberwangen
+Niederuzwil
 
 46
+40
 
 8 Wahlkreis Wil
 8.01
@@ -823,45 +839,54 @@ Wohn- und Pflegeheime Steinegg und
 Feldegg
 8.02
 Wohn- und Pflegeheim Flawil
-8.033
+8.036
 Seniorenzentrum Uzwil, Sonnmatt
-8.043
+8.046
 Seniorenzentrum Uzwil, Marienfried
-8.052
+8.054
 Betreuungs- und Pflegezentrum
 Wolfgang
 8.06
 Wohn- und Pflegeheim Christa
-8.072
+8.074
 Alters- und Pflegeheim Rosengarten,
 Thurvita AG
 8.08
 Dörfli Seniorenwohnsitz AG
-8.092
+8.094
 Alterszentrum Sonnenhof, Thurvita AG
-8.102
+8.104
 Pflegezentrum Fürstenau, Thurvita AG
-8.114
+8.117
 Pflegeheim Eggfeld
-8.122
+8.124
 Pflegewohnung Flurhofstrasse,
 Thurvita AG
-8.132
+8.134
 Pflegewohnung Bergholzstrasse,
 Thurvita AG
-8.145
+8.148
 Wohn- und Pflegeheim Lindenbaum
-
+8.159
+Casa Solaris
 1
 2
 3
 4
 5
+6
+7
+8
+9
 
+Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
+Aufgehoben durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Aufgehoben durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
+Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
 Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
+Eingefügt durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
 
 Plätze
