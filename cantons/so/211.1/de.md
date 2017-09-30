@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/78152/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/78158/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15678"
 format: "pdf"
 ---
@@ -12,12 +12,11 @@ format: "pdf"
 211.1
 Gesetz über die Einführung des
 Schweizerischen Zivilgesetzbuches
-Vom 4. April 1954 (Stand 1. Januar 2016)
+Vom 4. April 1954 (Stand 1. Oktober 2017)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 1), auf das Bundesgesetz vom 30. März 1911 2)
-über die Ergänzung des Schweizerischen Zivilgesetzbuches (Obligationenrecht), auf Artikel 1 der Schluss- und Übergangsbestimmungen des Bundesgesetzes vom 18. Dezember 1936 über die Revision der Titel XXIV - XXXIII
-des Obligationenrechts
+gestützt auf Artikel 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches vom 10. Dezember 19071), auf das Bundesgesetz vom 30. März 19112)
+über die Ergänzung des Schweizerischen Zivilgesetzbuches (Obligationenrecht), auf Artikel 1 der Schluss- und Übergangsbestimmungen des Bundesgesetzes vom 18. Dezember 1936 über die Revision der Titel XXIV XXXIII des Obligationenrechts
 beschliesst:
 
 1. Einleitung: Allgemeine Bestimmungen
@@ -31,10 +30,11 @@ Soweit dieses Gesetz nichts Besonderes anordnet, gilt für die vom Zivilgesetzbu
 B. Verwaltungsverfahren und Zuständigkeit
 I. Allgemeines
 1
-Das Gesetz umschreibt die Zuständigkeit des Regierungsrates, der Departemente, der Oberämter, der Amtschreibereien, der Kindes- und Erwachsenenschutzbehörden, der Gemeindepräsidien der Einwohnergemeinden und der Zivilstandsämter.*
+Das Gesetz umschreibt die Zuständigkeit des Regierungsrates, der Departemente, der Oberämter, der Amtschreibereien, der Kindes- und Erwachsenenschutzbehörden, der Gemeindepräsidien der Einwohnergemeinden
+und der Zivilstandsämter.*
 2
 Das Verfahren wird, soweit es nicht durch dieses oder das Gesetz über
-den Rechtsschutz in Verwaltungssachen vom 15. November 1970 4) festgelegt ist, auf dem Verordnungsweg geregelt.*
+den Rechtsschutz in Verwaltungssachen vom 15. November 19704) festgelegt ist, auf dem Verordnungsweg geregelt.*
 § 3
 II. In Zweifelsfällen
 1
@@ -77,7 +77,8 @@ Unter Notar im Sinne dieses Gesetzes ist zu verstehen, wer als Notar patentiert 
 ist.*
 2bis
 Der Regierungsrat regelt die Prüfung und die Patentierung sowie die
-Voraussetzungen zur Ausübung des Notariats in einer Verordnung. Der Notar amtet unabhängig, in eigenem Namen und auf eigene Verantwortung.*
+Voraussetzungen zur Ausübung des Notariats in einer Verordnung. Der
+Notar amtet unabhängig, in eigenem Namen und auf eigene Verantwortung.*
 3
 Der Zuständigkeit des Amtschreibers ist diejenige seiner als Notar patentierten Stellvertreter gleichgestellt.
 § 5
@@ -88,7 +89,7 @@ a) Bei Verträgen über Grundstücke
 Der Amtschreiber ist allein zuständig für die öffentliche Beurkundung
 von Rechtsgeschäften über Grundstücke, die ganz oder zum grössten Teil
 in seinem Amtskreis liegen. Ausgenommen hievon sind Vorverträge von
-Kaufverträgen, Eheverträge, Vermögensverträge nach Artikel 25 des Partnerschaftsgesetzes (PartG) vom 18. Juni 2004 1) sowie Sacheinlage- und
+Kaufverträgen, Eheverträge, Vermögensverträge nach Artikel 25 des Partnerschaftsgesetzes (PartG) vom 18. Juni 20041) sowie Sacheinlage- und
 Sachübernahmeverträge, die auch vom Notar beurkundet werden können.*
 2
 Handelt es sich um mehrere in verschiedenen Amtskreisen gelegene
@@ -99,14 +100,17 @@ Die Beurkundung hat am Amtssitz zu erfolgen. Ausnahmsweise kann der
 Amtschreiber Verträge über Grundstücke seines Amtskreises an einem andern Ort des Kantons beurkunden.*
 § 6*
 b) In anderen Fällen
-1
 In allen anderen Fällen ist der Amtschreiber zuständig, der zuerst darum
 angegangen wird; die Beurkundung hat an seinem Amtssitz, ausnahmsweise an einem andern Ort des Kantons zu erfolgen.
+
+1
+
 § 7
 3. Des Notars
-1
 Der Notar ist zur öffentlichen Beurkundung im ganzen Kantonsgebiet
 zuständig.
+1
+
 1)
 
 2
@@ -114,16 +118,16 @@ zuständig.
 SR 211.231.
 
 211.1
+
 § 8
 B. Ausstandsbestimmungen
 1
 Eine Urkundsperson hat sich unter Vorbehalt der bundesrechtlichen Ausstandsbestimmungen in folgenden Fällen in Ausstand zu begeben:
 a)
 in eigener Sache;
-b)* in Sachen der Ehefrau, der Verlobten, der eingetragenen Partnerin,
-der mit der Urkundsperson eine faktische Lebensgemeinschaft
-führenden Person, der Verwandten und Verschwägerten in auf- und
-absteigender Linie ohne Beschränkung sowie der Verwandten und
+b)*
+in Sachen der Ehefrau, der Verlobten, der eingetragenen Partnerin,
+der mit der Urkundsperson eine faktische Lebensgemeinschaft führenden Person, der Verwandten und Verschwägerten in auf- und absteigender Linie ohne Beschränkung sowie der Verwandten und
 Verschwägerten in der Seitenlinie bis zum dritten Grad römischer
 Berechnung;
 c)
@@ -171,9 +175,10 @@ die Betreibungs- und Konkursämter: die Ausstellung von Verlustscheinen gegen ei
 3
 
 211.1
+Der Regierungsrat und die Staatskanzlei können andere Behörden, insbesondere Notariatsaufsichtsbehörden anderer Kantone und Gerichtsbehörden, über ein aufsichtsrechtliches Verfahren informieren. Sie können Verfahrensakten von anderen Behörden beiziehen, wenn dies für die Ausübung der Aufsicht erforderlich ist.*
+
 3
 
-Der Regierungsrat und die Staatskanzlei können andere Behörden, insbesondere Notariatsaufsichtsbehörden anderer Kantone und Gerichtsbehörden, über ein aufsichtsrechtliches Verfahren informieren. Sie können Verfahrensakten von anderen Behörden beiziehen, wenn dies für die Ausübung der Aufsicht erforderlich ist.*
 1.2.2. Die Beurkundung
 § 12*
 
@@ -189,7 +194,6 @@ Wille der Parteien klar und vollständig zum Ausdruck kommt.
 3
 Die Urkundsperson kann die Urkunde durch qualifizierte Angestellte vorbereiten lassen.
 § 13* 2. Sprache
-1
 Die öffentliche Urkunde muss in einer der 3 Amtssprachen des Bundes
 verfasst sein.
 2
@@ -200,6 +204,8 @@ anzugeben, diese zu unterzeichnen und dabei zu bezeugen hat, dass die
 Übersetzung gewissenhaft erfolgt ist.
 3
 Der Übersetzer kann zugleich Zeuge sein. Für ihn gelten die Ausstandsbestimmungen des § 8.
+1
+
 § 14* 3. Beurkundungsvorgang
 1
 Die Beurkundung ist ohne wesentliche Unterbrechung durchzuführen.
@@ -214,14 +220,16 @@ Kann ein Beteiligter nicht unterzeichnen, so hat er sein Handzeichen beizusetzen
 6
 Für die Zeugen gelten die Ausstandsgründe nach § 8.
 § 14bis* 4. Stellvertretung
-1
 Die Parteien können sich, sofern die Stellvertretung gesetzlich zulässig ist,
 durch handlungsfähige Dritte vertreten lassen.
 2
 Der Vertreter hat eine schriftliche, auf Verlangen der Urkundsperson beglaubigte Vollmacht beizubringen.
+1
+
 4
 
 211.1
+
 § 15
 5. Mehrere Unterzeichnende
 1
@@ -236,9 +244,10 @@ oder seines Vertreters erforderlich. Die Mitwirkung des Gläubigers kann
 durch eine schriftliche Erklärung, deren Vorliegen in der Urkunde anzugeben ist, ersetzt werden.
 § 17
 7. Abschluss der Beurkundung
-1
 Wenn die Urkunde unterzeichnet ist, setzt die Urkundsperson nebst Ort
 und Datum ihre Unterschrift bei.
+1
+
 § 17bis* B. Andere Beurkundungsarten
 1
 Die zuständige Aufsichtsbehörde erlässt, soweit notwendig, ergänzende
@@ -284,30 +293,37 @@ Neue Zuständigkeit vom 28. September 2010.
 211.1
 § 20
 3. Durch die Amtsstelle1)
-1
 Die Protokolle der amtlichen Urkundspersonen werden von den betreffenden Amtsstellen archiviert.
+
+1
+
 § 21
 II. Einsichtnahme in die Originalurkunde
-1
-Wer ein berechtigtes Interesse glaubhaft macht, kann bei der Urkundsperson oder bei der Staatskanzlei 2) die Originalurkunde einsehen, soweit
+Wer ein berechtigtes Interesse glaubhaft macht, kann bei der Urkundsperson oder bei der Staatskanzlei2) die Originalurkunde einsehen, soweit
 sie nicht ihrer Natur und Zweckbestimmung nach geheimzuhalten ist.
 2
 Wird die Einsichtnahme verweigert, ist die Beschwerde an das Verwaltungsgericht zulässig.*
+
+1
+
 § 22
 III. Abschriften
-1
 Die Urkundsperson oder die Staatskanzlei3) kann berechtigten Interessenten Abschriften der Urkunde herausgeben.
 2
 Die Abschrift ist als solche zu bezeichnen. Sie hat Ort und Zeit ihrer Ausfertigung sowie das Datum der Errichtung der Originalurkunde zu enthalten.
 3
 § 21 ist entsprechend anzuwenden.
-§ 22bis* IV. Elektronische Ausfertigungen
+
 1
+
+§ 22bis* IV. Elektronische Ausfertigungen
 Der Regierungsrat kann durch Verordnung die Urkundspersonen ermächtigen, nach den Vorschriften des Bundesrechts elektronische Ausfertigungen der von ihnen errichteten öffentlichen Urkunden zu erstellen.
 2
 Er regelt die Einzelheiten durch Verordnung, namentlich den Kreis der
 Urkundspersonen, welche zum Anbieten elektronischer Ausfertigungen
 berechtigt oder verpflichtet sind sowie das Verfahren und die Zuständigkeiten bezüglich der Eintragung im schweizerischen Register der Urkundspersonen.
+1
+
 § 23
 D. Beurkundung von Bürgschaften
 1
@@ -321,11 +337,9 @@ I. Zur Beglaubigung von Unterschriften
 1. Privatunterschriften
 1
 Zur Beglaubigung der Unterschriften und Handzeichen von Privaten sind
-die Amtschreiber, die Betreibungs- und Konkursbeamten, die Verwaltungsbeamten der Amtschreibereien, die Notare sowie die Präsidenten 4) und die
-Gemeindeschreiber der Einwohnergemeinden zuständig.
-2
-Sofern eine Beglaubigung durch eine kantonale Amtsstelle erforderlich
-ist oder verlangt wird, ist die Staatskanzlei zuständig. Zeichnungsberechtigt sind die in § 25 litera b genannten Personen.
+die Amtschreiber, die Betreibungs- und Konkursbeamten, die Verwaltungsbeamten der Amtschreibereien, die Notare sowie die Präsidenten4)
+und die Gemeindeschreiber der Einwohnergemeinden zuständig.
+
 1)
 2)
 3)
@@ -339,14 +353,22 @@ Neue Zuständigkeit vom 28. September 2010.
 Bezeichnung im ganzen Erlass vom 29. Januar 1995; GS 93, 462.
 
 211.1
+
+Sofern eine Beglaubigung durch eine kantonale Amtsstelle erforderlich
+ist oder verlangt wird, ist die Staatskanzlei zuständig. Zeichnungsberechtigt sind die in § 25 litera b genannten Personen.
+
+2
+
 § 25* 2. Unterschriften von Beamten, Behörden und Notaren
-1
 Zur Beglaubigung der Unterschriften von Beamten und Behörden als solchen sowie der Notare sind zuständig:
 a)
 der Vorsteher des Oberamtes1) und sein Stellvertreter für die Unterschriften der Gemeindebeamten, Gemeindebehörden und Bezirksweibel;
-b)* der Staatsschreiber und die von ihm bezeichneten Bediensteten der
+b)*
+der Staatsschreiber und die von ihm bezeichneten Bediensteten der
 Staatskanzlei für die Unterschriften der Vorsteher der Oberämter,
 Notare, Zivilstandsbeamten und ihrer Stellvertreter sowie aller in litera a nicht genannten Beamten und Behörden sowie für die Beglaubigung auf Dokumenten, die für das Ausland bestimmt sind.
+1
+
 § 26
 II. Zur Beglaubigung von Abschriften und Auszügen
 1
@@ -363,7 +385,8 @@ B. Ausstand
 Die Beglaubigung ist unzulässig:
 a)
 in eigener Sache;
-b)* in Sachen der Ehefrau, der Verlobten, der eingetragenen Partnerin,
+b)*
+in Sachen der Ehefrau, der Verlobten, der eingetragenen Partnerin,
 der mit dem Beglaubigenden eine faktische Lebensgemeinschaft
 führenden Person, der Kinder und der Eltern.
 § 28
@@ -375,16 +398,14 @@ die Urkundspersonen.
 § 9 Absatz 2 ist sinngemäss anzuwenden.
 § 29
 D. Voraussetzungen der Beglaubigung
-1
 Eine Unterschrift darf nur dann beglaubigt werden, wenn sie in Gegenwart des Beglaubigenden hingesetzt worden ist, wenn der Aussteller sie
 persönlich als die seine bezeichnet oder wenn sonstwie die Echtheit ausser
 Zweifel steht.
 2
 Eine Abschrift oder einen Auszug darf nur beglaubigen, wer die Originalurkunde eingesehen und verglichen hat.
-§ 29bis* E. Elektronische Beglaubigungen
+
 1
-Der Regierungsrat kann durch Verordnung die Urkundspersonen ermächtigen, nach den Vorschriften des Bundesrechts Abschriften und Auszüge
-(Kopien) sowie Unterschriften elektronisch zu beglaubigen.
+
 1)
 
 Bezeichnung im ganzen Erlass gemäss § 116 des Gemeindegeseztes vom 16. Februar 1992.
@@ -392,11 +413,14 @@ Bezeichnung im ganzen Erlass gemäss § 116 des Gemeindegeseztes vom 16. Februar
 7
 
 211.1
+§ 29bis* E. Elektronische Beglaubigungen
+Der Regierungsrat kann durch Verordnung die Urkundspersonen ermächtigen, nach den Vorschriften des Bundesrechts Abschriften und Auszüge
+(Kopien) sowie Unterschriften elektronisch zu beglaubigen.
 2
-
 Er regelt die Einzelheiten durch Verordnung, namentlich den Kreis der
 Urkundspersonen, welche zum Anbieten elektronischer Beglaubigungen
 berechtigt oder verpflichtet sind sowie das Verfahren und die Zuständigkeiten bezüglich der Eintragung im schweizerischen Register der Urkundspersonen.
+1
 
 1.4. Die gesetzlichen Veröffentlichungen
 § 30
@@ -407,18 +431,20 @@ das Zivilgesetzbuch und durch dieses Gesetz vorgeschriebenen öffentlichen
 Bekanntmachungen, Aufforderungen und Ankündigungen im «Amtsblatt
 des Kantons Solothurn» vorzunehmen.
 2
-Die zuständige Behörde kann nach ihrem Ermessen eine wiederholte Veröffentlichung anordnen. Wo eine solche vorgeschrieben ist, muss sie in Ermangelung bestimmter Vorschriften wenigstens zweimal in angemessenen
-Zwischenräumen erfolgen.
+Die zuständige Behörde kann nach ihrem Ermessen eine wiederholte
+Veröffentlichung anordnen. Wo eine solche vorgeschrieben ist, muss sie in
+Ermangelung bestimmter Vorschriften wenigstens zweimal in angemessenen Zwischenräumen erfolgen.
 § 31
 B. Andere Organe
-1
 Die zuständige Behörde entscheidet nach freiem Ermessen, ob die Veröffentlichung ausser im Amtsblatt einmal oder wiederholt in weiteren Organen, insbesondere in Zeitungen, erfolgen soll.
+
+1
 
 1.5. Das Zivilgesetzbuch als ergänzendes Recht
 § 32
-1
 Für zivilrechtliche Verhältnisse, deren Ordnung dem kantonalen Recht
 überlassen bleibt, gilt das Zivilgesetzbuch als ergänzendes Recht.
+1
 
 1.6. Aufsicht
 § 33* Aufsicht über Rechtsanwälte.
@@ -438,17 +464,20 @@ Die Aufsicht über die Rechtsanwälte richtet sich nach der Spezialgesetzgebung.
 …
 
 § 34bis* B. Namensänderung, Art. 30 ZGB
-1
 Über Namensänderungen entscheidet das Departement.
 2
 Für Klagen auf Anfechtung einer Namensänderung ist der Amtsgerichtspräsident zuständig.
+1
+
 § 35
 C. Verschollenerklärung, Art. 35-38 ZGB*
-1
 Über Gesuche um Verschollenerklärung entscheidet der Amtsgerichtspräsident.*
 2
 Der Amtsgerichtspräsident erlässt die öffentliche Aufforderung, wenn
 nötig verbunden mit dem Erbenruf.*
+
+1
+
 2.1.2. Zweiter Abschnitt: Die Beurkundung des Personenstandes
 § 36
 
@@ -460,25 +489,27 @@ Beaufsichtigung der Zivilstandsämter werden durch Verordnung des Regierungsrate
 2
 Der Regierungsrat kann bestimmen, dass die Familienregister benachbarter Zivilstandskreise von einem einzigen Zivilstandsbeamten geführt werden; er kann auch die ganz oder teilweise zentrale Führung des Familienregisters beschliessen. Er hört die betroffenen Gemeinden vorher an.*
 § 36bis* II. Wahl
-1
 Ist in der Gemeindeordnung nichts anderes bestimmt, wird der Zivilstandsbeamte vom Gemeinderat gewählt. In Zivilstandskreisen, die aus
 mehreren Gemeinden bestehen, regeln die Kreisgemeinden das Wahlverfahren gemeinsam; wenn sie sich nicht einigen, wird das Wahlverfahren
 vom Regierungsrat geregelt; die Wahl wird von der Gemeinde des Amtssitzes organisiert.
 2
 Die Stellvertretung der Zivilstandsbeamten wird vom Regierungsrat geregelt.
 
+1
+
 9
 
 211.1
 § 36ter* III. Kantonale Zivilstandsämter
-1
 Der Regierungsrat kann durch Verordnung kantonale Zivilstandsämter
 einrichten. Er regelt die Übertragung der Geschäfte von den Zivilstandsämtern (§ 36 und § 36bis) auf die kantonalen Zivilstandsämter. Die Anstellung
 der kantonalen Zivilstandsbeamten und ihrer Stellvertreter richtet sich
 nach der Gesetzgebung über das Staatspersonal.
+
+1
+
 § 37
 B. Aufsicht, Art. 45 ZGB*
-1
 Die Aufsicht über die Zivilstandsämter wird vom zuständigen Departement ausgeübt.*
 2
 Der Regierungsrat kann ein Amt für Zivilstandswesen schaffen. Er regelt
@@ -486,15 +517,21 @@ dessen Kompetenzen in einer Verordnung.*
 3
 Gegen Verfügungen und Entscheide des Amtes für Zivilstandswesen kann
 beim zuständigen Departement Beschwerde geführt werden.*
-§ 38* C. Bereinigung, Art. 42 ZGB
+
 1
+
+§ 38* C. Bereinigung, Art. 42 ZGB
 Klagen auf Eintragung von streitigen Angaben über den Personenstand,
 auf Berichtigung oder auf Löschung einer Eintragung beurteilt der Amtsgerichtspräsident.
+
+1
+
 § 39
 D. Auffindung von Findelkindern*
-1
 Die Anzeige über die Auffindung eines Kindes unbekannter Abstammung
 ist an den Präsidenten der Einwohnergemeinde zu richten.
+1
+
 § 40*
 
 …
@@ -507,8 +544,7 @@ A. Recht der Persönlichkeit
 AIlmendgenossenschaften und ähnliche Körperschaften,
 Art. 59 Abs. 3 ZGB
 1
-AIlmendgenossenschaften, Berg- und Rechtsamegemeinden sowie ähnliche Korporationen erlangen das Recht der Persönlichkeit mit der Genehmigung ihrer Statuten durch das zuständige Departement 1). Die Eintragung
-in das Handelsregister ist nicht notwendig.
+AIlmendgenossenschaften, Berg- und Rechtsamegemeinden sowie ähnliche Korporationen erlangen das Recht der Persönlichkeit mit der Genehmigung ihrer Statuten durch das zuständige Departement1). Die Eintragung in das Handelsregister ist nicht notwendig.
 2
 Die Statuten müssen Bestimmungen enthalten über:
 a)
@@ -529,6 +565,7 @@ Zerlegung der Rechtsamen in Bruchteile.
 Fassung vom 20. Mai 1979; GS 88, 102.
 
 211.1
+
 § 42
 B. Organisation
 1
@@ -537,7 +574,8 @@ bildet das oberste Organ. Die Einberufung der Versammlung erfolgt nach
 Vorschrift der Statuten, so oft das Interesse der Korporation es erfordert
 oder wenn 1/5 der Mitglieder es verlangt.
 2
-Die Korporationsversammlung hat das Recht, die Vorstandsmitglieder jederzeit abzuberufen, wenn ein wichtiger Grund dafür vorliegt.
+Die Korporationsversammlung hat das Recht, die Vorstandsmitglieder
+jederzeit abzuberufen, wenn ein wichtiger Grund dafür vorliegt.
 § 43
 C. Verfahren
 1
@@ -556,7 +594,6 @@ Dieses Anfechtungsrecht steht zudem jedem Rechtsamebesitzer gegen
 Beschlüsse der Rechtsamegemeinde zu, durch die er sich in seinen wohlerworbenen Rechten verletzt glaubt.
 § 44
 D. Verfügung über das Korporationsgut und über die Rechtsamen
-1
 Der Korporation als solcher steht das Recht zu, über die Verwaltung und
 Benutzung sowie über die Veränderung, Verpfändung und Veräusserung
 von Korporationsgut zu beschliessen. Die Veräusserung von Korporationsgut darf bei Rechtsamegemeinden erst nach Zustimmung von mindestens
@@ -570,6 +607,8 @@ Zur Begründung neuer Rechtsamen ist ein einstimmiger Beschluss aller
 Rechtsamebesitzer erforderlich.
 4
 Die Teilung des Korporationsgutes von Rechtsamegemeinden ist ausgeschlossen.
+1
+
 § 45
 E. Grundbuchliche Behandlung der Rechtsamen
 1
@@ -579,7 +618,8 @@ Absatz 2 Ziffer 2 ZGB gleichgestellt und nach den Weisungen des Obergerichtes im
 § 46
 F. Auflösung von Rechtsamekorporationen
 1
-Zur Auflösung von Rechtsamekorporationen ist die Zustimmung von mindestens 3/4 aller Rechtsamebesitzer erforderlich.
+Zur Auflösung von Rechtsamekorporationen ist die Zustimmung von
+mindestens 3/4 aller Rechtsamebesitzer erforderlich.
 
 1)
 2)
@@ -590,13 +630,16 @@ Fassung vom 20. Mai 1979; GS 88, 102.
 11
 
 211.1
-2
-
 Das Korporationsgut wird nach Rechtsamen unter die Rechtsamebesitzer
 verteilt.
+
+2
+
 § 47* G. Ausführungsbestimmungen
-1
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+
+1
+
 2.2.2. Zweiter Abschnitt: Die Vereine
 § 48
 
@@ -645,6 +688,7 @@ Amtes wegen ist der Regierungsrat zuständig.
 …
 
 211.1
+
 3.1.1.2. Dritter Abschnitt: Vorbereitung der Eheschliessung und Trauung*
 § 56*
 
@@ -681,8 +725,9 @@ Art. 132 ZGB
 1
 Zuständig ist der Amtsgerichtspräsident im summarischen Verfahren.
 § 60ter* III. Auflösung der eingetragenen Partnerschaft, Art. 34 PartG
-1
 §§ 60 und 60bis gelten sinngemäss für den Unterhaltsbeitrag nach Auflösung der eingetragenen Partnerschaft.
+1
+
 3.1.3. Fünfter Titel: Die Wirkungen der Ehe im allgemeinen
 § 61*
 
@@ -713,12 +758,14 @@ d)
 B. Ehe- und Familienberatungsstellen,
 Art. 171 ZGB
 1
-Die Einwohnergemeinden1) sorgen dafür, dass den Eheleuten in allen Regionen des Kantons private oder öffentliche Beratungsstellen zur Verfügung stehen.
+Die Einwohnergemeinden1) sorgen dafür, dass den Eheleuten in allen
+Regionen des Kantons private oder öffentliche Beratungsstellen zur Verfügung stehen.
 2
-Die Gesamtheit der Einwohnergemeinden trägt die Kosten. Die
-Einwohnergemeinden können eine gemeinsame Organisation damit betrauen die Aufgabe und die Abrechnung durchzuführen.*
+Die Gesamtheit der Einwohnergemeinden trägt die Kosten. Die Einwohnergemeinden können eine gemeinsame Organisation damit betrauen die
+Aufgabe und die Abrechnung durchzuführen.*
 3
-Kommen die Einwohnergemeinden ihrer Aufgabe nicht oder ungenügend nach, kann der Regierungsrat zulasten der Einwohnergemeinden private oder öffentliche Beratungsstellen bestimmen. Der Kantonsrat bewilligt die dafür erforderlichen Kredite und verteilt die Kosten nach Absatz 2.*
+Kommen die Einwohnergemeinden ihrer Aufgabe nicht oder ungenügend nach, kann der Regierungsrat zulasten der Einwohnergemeinden
+private oder öffentliche Beratungsstellen bestimmen. Der Kantonsrat bewilligt die dafür erforderlichen Kredite und verteilt die Kosten nach Absatz 2.*
 § 63*
 
 …
@@ -768,6 +815,7 @@ Durchsetzung des Anspruchs auf Inventaraufnahme (Art. 195 a Abs.
 Fassung vom 7. Juni 1998.
 
 211.1
+
 § 69*
 
 C. Eheverträge, Art. 182 ff. ZGB, und Vermögensverträge, Art. 25
@@ -794,6 +842,7 @@ Klagen nach Art. 256, 258, 259, 260a, 261, 269 und 269a ZGB
 1
 Die Klage auf Feststellung oder Anfechtung des Kindesverhältnisses beurteilt der Amtsgerichtspräsident.
 3.2.1.2. Zweiter Abschnitt: Die Vaterschaft des Ehemannes
+
 § 73*
 
 Zuständigkeit für die Anfechtung
@@ -836,14 +885,17 @@ Art. 268-269 c ZGB
 Das Departement spricht eine Adoption im Sinne von Artikel 268 Absatz 1
 ZGB1) aus.*
 § 78* Verfahren
-1
-Die Untersuchung nach Artikel 268a ZGB 2) ist Aufgabe des Departements,
+Die Untersuchung nach Artikel 268a ZGB2) ist Aufgabe des Departements,
 das die Pflegekinderaufsicht führt.*
 2
 …*
-§ 79* Beschwerderecht
 1
-Gegen die Verfügungen des Departementes 3) nach § 77 kann beim Verwaltungsgericht Beschwerde erhoben werden.
+
+§ 79* Beschwerderecht
+Gegen die Verfügungen des Departementes3) nach § 77 kann beim Verwaltungsgericht Beschwerde erhoben werden.
+
+1
+
 3.2.2. Achter Titel: Die Wirkungen des Kindesverhältnisses*
 3.2.2.1. Erster Abschnitt: Die Gemeinschaft der Eltern und Kinder
 3.2.2.2. Zweiter Abschnitt: Die Unterhaltspflicht der Eltern
@@ -852,7 +904,8 @@ Gegen die Verfügungen des Departementes 3) nach § 77 kann beim Verwaltungsgeri
 Zuständigkeit und Verfahren
 Art. 279, 280 und 286 ZGB
 1
-Die Klagen auf Leistung, Abänderung oder Aufhebung des Unterhalts beurteilt der Amtsgerichtspräsident.
+Die Klagen auf Leistung, Abänderung oder Aufhebung des Unterhalts
+beurteilt der Amtsgerichtspräsident.
 § 81*
 
 …
@@ -866,7 +919,8 @@ Die Klagen auf Leistung, Abänderung oder Aufhebung des Unterhalts beurteilt der
 Vollstreckungshilfe
 Art. 290 ZGB
 1
-Das Oberamt hat bei der Vollstreckung des Unterhaltsanspruches auf Gesuch hin unentgeltlich zu helfen.
+Das Oberamt hat bei der Vollstreckung des Unterhaltsanspruches auf
+Gesuch hin unentgeltlich zu helfen.
 
 1)
 2)
@@ -879,6 +933,7 @@ SR 210.
 Bezeichnung Fassung vom 12. Juli 2005.
 
 211.1
+
 § 84*
 
 Anweisungen an die Schuldner und Sicherstellung
@@ -929,9 +984,11 @@ Das Departement bewilligt die Aufnahme von Pflegekindern.
 Der Regierungsrat erlässt die nötigen Vorschriften.
 § 93
 Zusammenarbeit in der Jugendhilfe, Art. 317 ZGB
-1
 Der Regierungsrat erlässt Vorschriften über die Zusammenarbeit in der
 Jugendhilfe.
+
+1
+
 3.2.3. Neunter Titel: Die Familiengemeinschaft
 3.2.3.1. Erster Abschnitt: Die Unterstützungspflicht
 § 94*
@@ -977,8 +1034,7 @@ psychischen Störung,
 Art. 333 Abs. 2 und 3 ZGB*
 1
 Die Anzeige, die das Familienhaupt zur Anordnung der erforderlichen
-Vorkehrungen durch die Behörden zu erstatten hat, wenn aus dem Zustand eines Hausgenossen mit einer geistigen Behinderung oder einer
-psychischen Störung Gefahr droht oder Schaden erwächst, ist an die Kindes- und Erwachsenenschutzbehörde zu richten.*
+Vorkehrungen durch die Behörden zu erstatten hat, wenn aus dem Zustand eines Hausgenossen mit einer geistigen Behinderung oder einer psychischen Störung Gefahr droht oder Schaden erwächst, ist an die Kindesund Erwachsenenschutzbehörde zu richten.*
 2
 …*
 3.2.3.3. Dritter Abschnitt: Das Familienvermögen
@@ -989,14 +1045,13 @@ I. Publikation, Art. 341 Abs. 3 ZGB
 1
 Die Eintragungen im Handelsregister über die Gemeinderschaftsvertreter
 sind im Amtsblatt zu veröffentlichen.
-
+§ 111 II. Eintritt in ein Gemeinschaftsgut, Art. 348 Abs. 2 ZGB
+1
+Über den Eintritt eines Gemeinders in die Bewirtschaftung des Gemeinschaftsgutes einer Ertragsgemeinderschaft entscheidet das Amtsgericht.
 18
 
 211.1
-§ 111 II. Eintritt in ein Gemeinschaftsgut, Art. 348 Abs. 2 ZGB
-1
-Über den Eintritt eines Gemeinders in die Bewirtschaftung des
-Gemeinschaftsgutes einer Ertragsgemeinderschaft entscheidet das Amtsgericht.
+
 § 112 B. Heimstätte, Art. 349-359 ZGB
 1
 Die Begründung von Heimstätten ist gestattet.
@@ -1015,7 +1070,8 @@ Art. 361 und 363 ZGB*
 Die öffentliche Beurkundung des Vorsorgeauftrages wird durch den Amtschreiber oder einen Notar vorgenommen.*
 a)*
 …
-b)* …
+b)*
+…
 2
 Wer einen Vorsorgeauftrag aufbewahrt, ist verpflichtet, diesen auf Verlangen der Erwachsenenschutzbehörde auszuhändigen.*
 § 114* …
@@ -1025,10 +1081,6 @@ Art. 366 ZGB
 Die Erwachsenenschutzbehörde legt die Entschädigung für die mit einem
 Vorsorgeauftrag betraute Person sinngemäss nach den Bestimmungen fest,
 die für Mandatsträger gelten.
-
-19
-
-211.1
 3.3.2 Elfter Titel: Die behördlichen Massnahmen*
 3.3.2.1 Zweiter Abschnitt: Die Beistandschaften*
 § 115
@@ -1036,15 +1088,19 @@ die für Mandatsträger gelten.
 A. Zuständigkeiten für die Führung von Massnahmen
 Art. 314, 327a, 389, 392 und 400 ZGB*
 1
-Die Sozialregionen führen die durch die Kindes- und Erwachsenenschutzbehörde festgelegten Massnahmen; die Kindes- und Erwachsenenschutzbehörden betrauen damit in der Regel den Sozialdienst
-am Wohnort der betroffenen Person.*
+Die Sozialregionen führen die durch die Kindes- und Erwachsenenschutzbehörde festgelegten Massnahmen; die Kindes- und Erwachsenenschutzbehörden betrauen damit in der Regel den Sozialdienst am Wohnort der
+betroffenen Person.*
 2
-Die Sozialregionen sorgen für eine ausreichende Anzahl geeigneter Mandatspersonen. Im Unterlassungsfall ernennt die Kindes- und Erwachsenenschutzbehörde die nötigen Fachleute auf Kosten der säumigen
-Sozialregion.*
+Die Sozialregionen sorgen für eine ausreichende Anzahl geeigneter
+Mandatspersonen. Im Unterlassungsfall ernennt die Kindes- und Erwachsenenschutzbehörde die nötigen Fachleute auf Kosten der säumigen Sozialregion.*
+19
+
+211.1
 3
 Der Sozialdienst schlägt der Kindes- und Erwachsenenschutzbehörde auf
-deren Ersuchen hin geeignete Personen vor. Nach Rücksprache mit der Kindes- und Erwachsenenschutzbehörde kann der Sozialdienst auch private
-Mandatsträger vorschlagen.*
+deren Ersuchen hin geeignete Personen vor. Nach Rücksprache mit der
+Kindes- und Erwachsenenschutzbehörde kann der Sozialdienst auch private Mandatsträger vorschlagen.*
+
 § 116* B. Mandatsführung mit Einkommens- und Vermögensverwaltung
 Art. 327c, 405 ff. und 425 ZGB
 I. Form und Inhalt*
@@ -1061,30 +1117,26 @@ Die Rechnung ist vom Mandatsträger zu unterschreiben.*
 5
 Die Rechnung ist im Doppel auszufertigen.*
 § 117* II. Aufbewahrung und Herausgabepflicht*
-1
-Die Rechnung mit sämtlichen Belegen ist vom Mandatsträger für die Dauer der Mandatsführung im Original aufzubewahren; die Kindes- und Erwachsenenschutzbehörde darf die Unterlagen jederzeit herausverlangen.*
+Die Rechnung mit sämtlichen Belegen ist vom Mandatsträger für die
+Dauer der Mandatsführung im Original aufzubewahren; die Kindes- und
+Erwachsenenschutzbehörde darf die Unterlagen jederzeit herausverlangen.*
 2
 Wird die Mandatsführung beendet, sind alle Rechnungen mit sämtlichen
 Belegen der Kindes- und Erwachsenenschutzbehörde im Original auszuhändigen.*
 3
 Die Kindes- und Erwachsenenschutzbehörde bewahrt die Unterlagen für
 die Dauer der Verjährungsfrist nach Artikel 455 ZGB1) auf.*
-§ 118* III. Verspätete oder unterlassene Rechnungsablage*
 1
+
+§ 118* III. Verspätete oder unterlassene Rechnungsablage*
 Die Kindes- und Erwachsenenschutzbehörde hat einem Mandatsträger,
 welcher die Rechnung nicht innert der vorgeschriebenen Zeit eingibt, eine
 angemessene Nachfrist zu setzen.*
-
-1)
-
-20
-
-SR 210.
-
-211.1
 2
+Bleibt die Nachfrist unbenutzt, so darf die Kindes- und Erwachsenenschutzbehörde dem säumigen Mandatsträger die Akten abnehmen und
+auf dessen Kosten die Rechnung von einer fachkundigen Drittperson ausfertigen lassen sowie weitere Vollstreckungshandlungen vornehmen.*
+1
 
-Bleibt die Nachfrist unbenutzt, so darf die Kindes- und Erwachsenenschutzbehörde dem säumigen Mandatsträger die Akten abnehmen und auf dessen Kosten die Rechnung von einer fachkundigen Drittperson ausfertigen lassen sowie weitere Vollstreckungshandlungen vornehmen.*
 3.3.1.2. …*
 § 119
 
@@ -1093,19 +1145,33 @@ Art. 314, 327c, 392 und 404 ZGB
 I. Kostentragung*
 1
 Die von der Massnahme betroffene Person hat die Kosten der Mandatsführung zu tragen, sofern sie nicht als bedürftig im Sinne der Bestimmungen über die unentgeltliche Rechtspflege gilt.*
-2
+
+1)
+
+20
+
+SR 210.
+
+211.1
+
 Der Mandatsträger hat spätestens zum Zeitpunkt der Berichterstattung
 einen Antrag mit Begründung darüber zu stellen, von wem und zu welchen Anteilen die Entschädigung und Auslagen zu tragen sind.*
+
+2
+
 § 120 II. Höhe der Entschädigung*
-1
-Die durch die Kindes- und Erwachsenenschutzbehörde festzulegende Entschädigung und der notwendige Auslagenersatz für Mandatsträger richtet
-sich nach dem kantonalen Gebührentarif1).*
+Die durch die Kindes- und Erwachsenenschutzbehörde festzulegende
+Entschädigung und der notwendige Auslagenersatz für Mandatsträger
+richtet sich nach dem kantonalen Gebührentarif1).*
 2
 …*
-§ 121 III. Entschädigung bei Aufgaben nach Art. 392 ZGB*
 1
+
+§ 121 III. Entschädigung bei Aufgaben nach Art. 392 ZGB*
 Die Erwachsenenschutzbehörde legt eine Entschädigung für die mit Aufgaben nach Artikel 392 ZGB2) betraute Person fest. Die Höhe richtet sich
 sinngemäss nach den Bestimmungen für Mandatsträger.*
+1
+
 3.3.2.2 Dritter Abschnitt: Die fürsorgerische Unterbringung*
 § 122
 
@@ -1113,14 +1179,7 @@ A. Anordnung durch die Kindes- und Erwachsenenschutzbehörde;
 Meldepflichten
 Art. 428 ZGB*
 1
-Die
-Leitung
-einer
-Institution
-hat
-der
-Kindesund
-Erwachsenenschutzbehörde unverzüglich zu melden, wenn die Voraussetzungen für eine fürsorgerische Unterbringung bei einer durch die Kindesund Erwachsenenschutzbehörde eingewiesenen Person nicht mehr vorliegen.*
+Die Leitung einer Institution hat der Kindes- und Erwachsenenschutzbehörde unverzüglich zu melden, wenn die Voraussetzungen für eine fürsorgerische Unterbringung bei einer durch die Kindes- und Erwachsenenschutzbehörde eingewiesenen Person nicht mehr vorliegen.*
 § 123
 
 B. Unterbringung durch Ärzte
@@ -1133,15 +1192,6 @@ Stunden anordnen.*
 …*
 3
 …*
-1)
-2)
-
-BGS 211.1.
-SR 210.
-
-21
-
-211.1
 § 124 II. Meldepflichten*
 1
 Durch zugelassene Ärzte angeordnete fürsorgerische Unterbringungen
@@ -1153,6 +1203,16 @@ der Kindes- und Erwachsenenschutzbehörde unverzüglich und vor Ablauf
 der ärztlich angeordneten fürsorgerischen Unterbringung anzuzeigen. Die
 Institution nennt dabei die Diagnose, den Behandlungsplan und eine Frist
 für die weitere Rückbehaltung.*
+
+1)
+2)
+
+BGS 211.1.
+SR 210.
+
+21
+
+211.1
 3.3.1.3. …*
 § 125* C. Anordnung von Behandlungen; Meldepflichten
 Art. 434 ZGB*
@@ -1165,9 +1225,8 @@ D. Die Betreuungsmassnahmen,
 Art. 437 ZGB
 I. Voraussetzungen und Inhalt*
 1
-Die Kindes- und Erwachsenenschutzbehörde darf Betreuungsmassnahmen
-anordnen bei Personen, die an einer psychischen Störung oder an geistiger
-Behinderung leiden oder verwahrlost sind.*
+Die Kindes- und Erwachsenenschutzbehörde darf Betreuungsmassnahmen anordnen bei Personen, die an einer psychischen Störung oder an
+geistiger Behinderung leiden oder verwahrlost sind.*
 2
 Betreuungsbedürftigen Personen können für ihr Verhalten Weisungen bis
 zu einer Dauer von zwei Jahren erteilt werden, namentlich*
@@ -1189,13 +1248,10 @@ Der Vollzug der Massnahme kann einer geeigneten Person oder Stelle
 Die mit dem Vollzug beauftragte Person oder Stelle hat der Kindes- und
 Erwachsenenschutzbehörde unverzüglich zu melden, wenn eine Betreuungsmassnahme nicht befolgt wird.*
 4
-Wird eine Betreuungsmassnahme nicht befolgt, prüft die Kindes- und Erwachsenenschutzbehörde die Anordnung anderer Massnahmen oder die
+Wird eine Betreuungsmassnahme nicht befolgt, prüft die Kindes- und
+Erwachsenenschutzbehörde die Anordnung anderer Massnahmen oder die
 fürsorgerische Unterbringung.*
-§ 127bis*…
-
-22
-
-211.1
+§ 127bis* …
 3.3.3 Zwölfter Titel: Organisation*
 3.3.1.4. …*
 3.3.3.1 Erster Abschnitt: Behörden und örtliche Zuständigkeit*
@@ -1208,7 +1264,12 @@ Art. 440 ZGB*
 Der Kanton führt über das Departement drei Kindes- und Erwachsenenschutzbehörden in den Sozialregionen folgender Amteien:*
 a)*
 Solothurn-Lebern, Bucheggberg-Wasseramt;
-b)* Thal-Gäu, Dorneck-Thierstein;
+22
+
+211.1
+
+b)*
+Thal-Gäu, Dorneck-Thierstein;
 c)*
 Olten-Gösgen.
 2
@@ -1233,7 +1294,7 @@ sie ständig erreichbar und entscheidfähig ist.*
 II. Aufsichtsbehörde
 Art. 441 ZGB*
 1
-Die Aufsichtsbehörde gemäss Artikel 441 Absatz 1 ZGB 1) ist das Departement.*
+Die Aufsichtsbehörde gemäss Artikel 441 Absatz 1 ZGB1) ist das Departement.*
 2
 Die Aufsichtsbehörde*
 a)
@@ -1248,59 +1309,19 @@ e)
 leitet von sich aus Massnahmen ein und erlässt die geeigneten Verfügungen;
 f)
 übt gegenüber den Präsidenten der Kindes- und Erwachsenenschutzbehörde die Vorgesetztenfunktion in personalrechtlichen Belangen aus.
-
-1)
-
-SR 210.
-
-23
-
-211.1
 3
-
 Sie ist gleichzeitig*
 a)
-zentrale Behörde gemäss Artikel 2 Absatz 1 BG-KKE1) für das Haager
+zentrale Behörde gemäss Artikel 2 Absatz 1 BG-KKE2) für das Haager
 Kinderschutzübereinkommen;
 b)
-zentrale Behörde gemäss Artikel 2 Absatz 1 BG-KKE2) für das Haager
+zentrale Behörde gemäss Artikel 2 Absatz 1 BG-KKE3) für das Haager
 Erwachsenenschutzübereinkommen;
 c)
-Vollstreckungsbehörde gemäss Artikel 12 Absatz 1 BG-KKE3) für Kindesrückführungen;
+Vollstreckungsbehörde gemäss Artikel 12 Absatz 1 BG-KKE4) für Kindesrückführungen;
 d)
-zuständige Behörde im Bereiche des Schutzes des persönlichen Verkehrs gemäss Artikel 11 ESÜ4), Artikel 21 HKÜ5) und Artikel 35 HKsÜ6).
-4
-Die Aufsichtsbehörde führt ein Verzeichnis der verbeiständeten Personen
-namentlich mit Angabe der Art der Beistandschaft und der Mandatsperson
-sowie ein Verzeichnis der Kinder mit bestimmten Kindesschutzmassnahmen.*
-5
-Die Kindes- und Erwachsenenschutzbehörden sowie die Gerichte teilen
-alle Entscheidungen im Kindes- und Erwachsenenschutz der Aufsichtsbehörde mit.*
-3.3.1.5. …*
-§ 130* III. Gerichtliche Beschwerdeinstanz
-Art. 439 und 450 ZGB*
-1
-Die gerichtliche Beschwerdeinstanz nach Artikel 439 und 450 ZGB 7) ist das
-Verwaltungsgericht.*
-2
-Das Verwaltungsgericht entscheidet auch über Beschwerden in Angelegenheiten, in denen die Kindes- und Erwachsenenschutzbehörde eine
-Kompetenz kraft kantonalen Rechts ausübt.*
-§ 130bis*…
-§ 130ter*…
-§ 130quater* …
-§ 130quinquies*
+zuständige Behörde im Bereiche des Schutzes des persönlichen Verkehrs gemäss Artikel 11 ESÜ5), Artikel 21 HKÜ6) und Artikel 35 HKsÜ7).
 
-…
-
-§ 131* B. Kostentragung und Verhältnis zu den Sozialregionen*
-1
-Die Kosten für den Betrieb der Kindes- und Erwachsenenschutzbehörde
-trägt der Kanton. Zudem trägt er die Kosten für Abklärungen, die er direkt
-durch Dritte ausführen lässt.*
-2
-Sämtliche Kosten für die von den Sozialregionen getätigten Abklärungen
-und für den Vollzug der Massnahmen des Kindes- und Erwachsenenschutzes einschliesslich der Entschädigungen für Mandatspersonen tragen die
-Einwohnergemeinden.*
 1)
 2)
 3)
@@ -1309,27 +1330,73 @@ Einwohnergemeinden.*
 6)
 7)
 
-24
-
+SR 210.
 SR 211.222.32.
 SR 211.222.32.
 SR 211.222.32.
 SR 0.211.230.01.
 SR 0.211.230.02.
 SR 0.211.231.011.
-SR 210.
+
+23
 
 211.1
-3
+Die Aufsichtsbehörde führt ein Verzeichnis der verbeiständeten Personen
+namentlich mit Angabe der Art der Beistandschaft und der Mandatsperson
+sowie ein Verzeichnis der Kinder mit bestimmten Kindesschutzmassnahmen.*
+5
+Die Kindes- und Erwachsenenschutzbehörden sowie die Gerichte teilen
+alle Entscheidungen im Kindes- und Erwachsenenschutz der Aufsichtsbehörde mit.*
 
+4
+
+3.3.1.5. …*
+§ 130* III. Gerichtliche Beschwerdeinstanz
+Art. 439 und 450 ZGB*
+1
+Die gerichtliche Beschwerdeinstanz nach Artikel 439 und 450 ZGB1) ist das
+Verwaltungsgericht.*
+2
+Das Verwaltungsgericht entscheidet auch über Beschwerden in Angelegenheiten, in denen die Kindes- und Erwachsenenschutzbehörde eine
+Kompetenz kraft kantonalen Rechts ausübt.*
+§ 130bis* …
+§ 130ter* …
+§ 130quater* …
+§ 130quinquies*
+
+…
+
+§ 131* B. Kostentragung und Verhältnis zu den Sozialregionen*
+Die Kosten für den Betrieb der Kindes- und Erwachsenenschutzbehörde
+trägt der Kanton. Zudem trägt er die Kosten für Abklärungen, die er direkt
+durch Dritte ausführen lässt.*
+2
+Sämtliche Kosten für die von den Sozialregionen getätigten Abklärungen
+und für den Vollzug der Massnahmen des Kindes- und Erwachsenenschutzes einschliesslich der Entschädigungen für Mandatspersonen tragen die
+Einwohnergemeinden.*
+3
 Soweit die Kosten für Abklärungen und den Vollzug der Massnahmen
 nicht durch die von der Massnahme betroffene Person oder durch Dritte zu
-übernehmen sind, gelten sie als Sozialhilfeleistungen nach § 151 des Sozialgesetzes1).*
+übernehmen sind, gelten sie als Sozialhilfeleistungen nach § 151 des Sozialgesetzes2).*
 4
-Es gelten die Bestimmungen des Lastenausgleichs gemäss § 55 des Sozialgesetzes2).*
+Es gelten die Bestimmungen des Lastenausgleichs gemäss § 55 des Sozialgesetzes3).*
+
+1
+
 § 131bis* …
-§ 131ter*…
+§ 131ter* …
 § 131quater* …
+1)
+2)
+3)
+
+24
+
+SR 210.
+BGS 831.1.
+BGS 831.1.
+
+211.1
 3.3.2. …*
 3.3.2.1. …*
 § 132
@@ -1341,8 +1408,7 @@ I. Ernennung und Zusammensetzung der Behörde*
 Die Kindes- und Erwachsenenschutzbehörde besteht aus mindestens drei
 Mitgliedern.*
 2
-Der Regierungsrat ernennt auf Antrag der Trägerschaften der entsprechenden Sozialregionen die Mitglieder der Kindes- und Erwachsenenschutzbehörde auf eine Amtsperiode. Er ernennt für jede
-Behörde*
+Der Regierungsrat ernennt auf Antrag der Trägerschaften der entsprechenden Sozialregionen die Mitglieder der Kindes- und Erwachsenenschutzbehörde auf eine Amtsperiode. Er ernennt für jede Behörde*
 a)
 einen Präsidenten;
 b)
@@ -1353,28 +1419,20 @@ Stellvertretung nicht ausreicht, bezeichnet die Aufsichtsbehörde den Präsident
 4
 In jeder Kindes- und Erwachsenenschutzbehörde müssen die Berufsdisziplinen Jurisprudenz und Soziale Arbeit vertreten sein.*
 5
-Weitere Berufsdisziplinen wie Medizin, insbesondere Psychiatrie und
-Psychologie, Pädagogik oder Betriebswirtschaft sollen nach Möglichkeit in
+Weitere Berufsdisziplinen wie Medizin, insbesondere Psychiatrie und Psychologie, Pädagogik oder Betriebswirtschaft sollen nach Möglichkeit in
 einer der Kindes- und Erwachsenenschutzbehörden vertreten sein.*
 § 133* II. Amt*
-1
 Der Präsident der Kindes- und Erwachsenenschutzbehörde übt sein Amt
 in der Regel hauptberuflich aus.*
 2
-Die Mitglieder der Kindes- und Erwachsenenschutzbehörde können in jeder Amtei eingesetzt werden. Davon ausgenommen sind der Präsident sowie dessen Stellvertreter, soweit dieser den Vorsitz einer ständigen Kammer führt.*
-
-1)
-2)
-
-BGS 831.1.
-BGS 831.1.
-
-25
-
-211.1
-§ 134* …
-§ 134bis*III. Präsidium
+Die Mitglieder der Kindes- und Erwachsenenschutzbehörde können in
+jeder Amtei eingesetzt werden. Davon ausgenommen sind der Präsident
+sowie dessen Stellvertreter, soweit dieser den Vorsitz einer ständigen
+Kammer führt.*
 1
+
+§ 134* …
+§ 134bis* III. Präsidium
 Der Präsident
 a)
 leitet die Kindes- und Erwachsenenschutzbehörde administrativ und
@@ -1391,14 +1449,20 @@ Organ übertragen sind.
 2
 Der Präsident kann gesamtbetriebliche Aufgaben generell oder von Fall
 zu Fall einem Stellvertreter übertragen.
+
+1
+
+25
+
+211.1
 3
 Die Präsidenten der Kindes- und Erwachsenenschutzbehörden treffen sich
 zu regelmässigen Sitzungen, um die Aufgabenerfüllung und die Rechtsprechung zu koordinieren.
 4
 Die Präsidenten der Kindes- und Erwachsenenschutzbehörden ordnen
 ihre Geschäfte gemeinsam in einem Reglement.
+
 § 135 IV. Fallführung*
-1
 Der Präsident der Kindes- und Erwachsenenschutzbehörde bestimmt für
 jedes Geschäft ein fallführendes Mitglied.*
 2
@@ -1406,6 +1470,8 @@ Dieses bearbeitet das Geschäft selbstständig bis zur Entscheidreife und
 stellt der Kindes- und Erwachsenenschutzbehörde Antrag.*
 3
 Das fallführende Mitglied kann während der Fallführung jederzeit andere Mitglieder einer Kindes- und Erwachsenenschutzbehörde beiziehen.*
+1
+
 § 136
 
 V. Beschlussfassung
@@ -1421,17 +1487,14 @@ diese auch über Geschäfte entscheiden, die in der Einzelkompetenz liegen.*
 Die Verfahren vor der Kindes- und Erwachsenenschutzbehörde sind nicht
 öffentlich.*
 § 137 2. Zirkulationsbeschlüsse*
-1
 Die Kindes- und Erwachsenenschutzbehörde kann auf dem Zirkulationsweg Beschlüsse fassen.*
 2
 Grundlage eines Zirkulationsbeschlusses ist ein schriftlich begründeter
 Antrag, dem die übrigen Mitglieder schriftlich zugestimmt haben.*
 3
 Stimmen nicht alle Mitglieder zu, wird das Geschäft in mündlicher Verhandlung entschieden.*
+1
 
-26
-
-211.1
 § 138
 
 3. Einzelkompetenz
@@ -1440,44 +1503,79 @@ a) Präsidium*
 In die Einzelzuständigkeit des Präsidiums fallen*
 a)*
 Abschreibungsverfügungen;
-b)* Nichteintretensverfügungen;
+b)*
+Nichteintretensverfügungen;
 c)*
-Genehmigung von Unterhaltsverträgen gemäss Artikel 287 ZGB 1);
-d)* Errichtung einer Beistandschaft zur Regelung der Vaterschaft und
+Genehmigung von Unterhaltsverträgen gemäss Artikel 287 ZGB1);
+d)*
+Errichtung einer Beistandschaft zur Regelung der Vaterschaft und
 des Unterhaltes nach Artikel 308 und 309 ZGB2);
 e)*
 Anordnung einer Vertretungsbeistandschaft für das ungeborene
-Kind zur Wahrung erbrechtlicher Ansprüche nach Artikel 544 ZGB 3);
+Kind zur Wahrung erbrechtlicher Ansprüche nach Artikel 544 ZGB3);
+
+1)
+2)
+3)
+
+26
+
+SR 210.
+SR 210.
+SR 210.
+
 f)*
-Überprüfung, Auslegung und Ergänzung des Vorsorgeauftrages
-nach Artikel 364 ZGB4);
-g)* Zustimmung zu Rechtshandlungen des Ehegatten im Rahmen der
-ausserordentlichen Vermögensverwaltung nach Artikel 374 ZGB 5);
-h)* Berichtsprüfung und Vollstreckungsverfügungen, soweit die angeordnete Massnahme in der Einzelzuständigkeit liegt;
+g)*
+h)*
 i)*
+
+211.1
+
+Überprüfung, Auslegung und Ergänzung des Vorsorgeauftrages
+nach Artikel 364 ZGB1);
+Zustimmung zu Rechtshandlungen des Ehegatten im Rahmen der
+ausserordentlichen Vermögensverwaltung nach Artikel 374 ZGB2);
+Berichtsprüfung und Vollstreckungsverfügungen, soweit die angeordnete Massnahme in der Einzelzuständigkeit liegt;
 Anordnung von fürsorgerischen Unterbringungen bis zu einer Gesamtdauer von höchstens sechs Wochen, soweit eine Diagnose, ein
 Behandlungsplan und eine empfohlene Frist seitens eines qualifizierten Arztes vorgelegt wurden.
+
 § 139 b) Übrige Mitglieder*
-1
 In die Einzelzuständigkeit jedes Mitgliedes der Kindes- und Erwachsenenschutzbehörde fallen*
 a)*
 Verfügungen zur Edition von Urkunden;
-b)* Gewährung von Akteneinsicht und die Einschränkung des Akteneinsichtsrechts;
+b)*
+Gewährung von Akteneinsicht und die Einschränkung des Akteneinsichtsrechts;
 c)*
 Delegation der Anhörung an eine geeignete Person gemäss § 148;
-d)* Antrag an das Gericht um Neuregelung der elterlichen Sorge gemäss
-Artikel 134 ZGB6);
+d)*
+Antrag an das Gericht um Neuregelung der elterlichen Sorge gemäss
+Artikel 134 ZGB3);
 e)*
 Antrag zur Anordnung einer Kindesvertretung gemäss Artikel 299
-der Schweizerischen Zivilprozessordnung7);
+der Schweizerischen Zivilprozessordnung4);
 f)*
 Entgegennahme der Zustimmungserklärung von Vater und Mutter
-zur Adoption nach Artikel 265a ZGB8);
-g)* Entgegennahme des Kindesvermögensinventars gemäss Artikel 318
-ZGB9);
-h)* Aufnahme eines Inventars gemäss Artikel 405 Absatz 2 ZGB 10) sowie
+zur Adoption nach Artikel 265a ZGB5);
+g)*
+Entgegennahme des Kindesvermögensinventars gemäss Artikel 318
+ZGB6);
+h)*
+Aufnahme eines Inventars gemäss Artikel 405 Absatz 2 ZGB7) sowie
 die Anordnung der Aufnahme eines öffentlichen Inventars gemäss
-Artikel 405 Absatz 3 ZGB11);
+Artikel 405 Absatz 3 ZGB8);
+i)*
+Erteilung von Auskünften gemäss Artikel 451 ZGB9) sowie Mitteilungen gemäss Artikel 452 ZGB10);
+j)*
+Antrag auf Verschollenerklärung gemäss Artikel 550 ZGB11);
+k)*
+Antrag um Anordnung eines Erbschaftsinventars gemäss Artikel 553
+ZGB12);
+l)*
+Berichtsprüfung und Vollstreckungsverfügungen, soweit die angeordnete Massnahme in der Einzelzuständigkeit liegt.
+2
+…*
+
+1
 
 1)
 2)
@@ -1490,10 +1588,8 @@ Artikel 405 Absatz 3 ZGB11);
 9)
 10)
 11)
+12)
 
-SR 210.
-SR 210.
-SR 210.
 SR 210.
 SR 210.
 SR 210.
@@ -1502,26 +1598,15 @@ SR 210.
 SR 210.
 SR 210.
 SR 210.
+SR 210.
+SR 210.
+SR 210.
+SR 210.
 
 27
 
 211.1
-Erteilung von Auskünften gemäss Artikel 451 ZGB 1) sowie Mitteilungen gemäss Artikel 452 ZGB2);
-Antrag auf Verschollenerklärung gemäss Artikel 550 ZGB 3);
-Antrag um Anordnung eines Erbschaftsinventars gemäss Artikel 553
-ZGB4);
-Berichtsprüfung und Vollstreckungsverfügungen, soweit die angeordnete Massnahme in der Einzelzuständigkeit liegt.
-
-i)*
-j)*
-k)*
-l)*
-2
-
-…*
-
 § 140 c) Dringlichkeit*
-1
 In dringlichen Fällen und, soweit ein ordentlicher Beschluss der Kindesund Erwachsenenschutzbehörde innert nützlicher Frist nicht möglich ist,
 darf jedes Mitglied die notwendigen Verfügungen alleine erlassen und
 eröffnen.*
@@ -1536,16 +1621,18 @@ der Verfügung in den Akten.*
 …*
 6
 …*
+1
+
 § 141* D. Zuständigkeit und Meldungen bei Sterilisationen*
 1
-Für die Aufgaben gemäss Artikel 6 bis 8 Sterilisationsgesetz 5) ist die Kindes- und Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person
-zuständig. Artikel 442 Absatz 1 ZGB6) gilt sinngemäss.*
+Für die Aufgaben gemäss Artikel 6 bis 8 Sterilisationsgesetz1) ist die Kindes- und Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person
+zuständig. Artikel 442 Absatz 1 ZGB2) gilt sinngemäss.*
 2
-Meldungen nach Artikel 10 Absatz 1 Sterilisationsgesetz 7) erfolgen an die
+Meldungen nach Artikel 10 Absatz 1 Sterilisationsgesetz3) erfolgen an die
 Kindes- und Erwachsenenschutzbehörde am Ort, an dem der Eingriff nach
-Artikel 2 Absatz 2 Sterilisationsgesetz8) durchgeführt worden ist.*
+Artikel 2 Absatz 2 Sterilisationsgesetz4) durchgeführt worden ist.*
 3
-Meldungen nach Artikel 10 Absatz 2 Sterilisationsgesetz 9) erfolgen an das
+Meldungen nach Artikel 10 Absatz 2 Sterilisationsgesetz5) erfolgen an das
 Departement.*
 3.3.3.2. Zweiter Abschnitt: Verfahren*
 § 142
@@ -1556,48 +1643,43 @@ Art. 443 ZGB*
 Wer eine öffentliche Aufgabe wahrnimmt und im Zusammenhang mit
 dieser Tätigkeit von einer hilfsbedürftigen Person erfährt, ist verpflichtet,
 der Kindes- und Erwachsenenschutzbehörde Meldung zu erstatten.*
+2
+…*
+§ 143* B. Abklärungen durch den Sozialdienst einer Sozialregion
+Art. 392, 446 und 448 ZGB*
+1
+In der Regel klärt der Sozialdienst einer Sozialregion einen Sachverhalt ab
+und überweist danach Akten, Bericht sowie Antrag an die Kindes- und
+Erwachsenenschutzbehörde. Der Sozialdienst erledigt zudem die Aufgaben
+nach Artikel 392 Ziffer 2 und 3 ZGB6).*
+2
+Der Sozialdienst kann in begründeten Fällen eine andere geeignete Stelle
+beauftragen, den Sachverhalt abzuklären. In diesem Fall trägt er die Kosten selbst.*
+
 1)
 2)
 3)
 4)
 5)
 6)
-7)
-8)
-9)
 
 28
 
-SR 210.
-SR 210.
-SR 210.
-SR 210.
 SR 211.111.1.
 SR 210.
 SR 211.111.1.
 SR 211.111.1.
 SR 211.111.1.
+SR 210.
 
 211.1
-2
 
-…*
-
-§ 143* B. Abklärungen durch den Sozialdienst einer Sozialregion
-Art. 392, 446 und 448 ZGB*
-1
-In der Regel klärt der Sozialdienst einer Sozialregion einen Sachverhalt ab
-und überweist danach Akten, Bericht sowie Antrag an die Kindes- und Er wachsenenschutzbehörde. Der Sozialdienst erledigt zudem die Aufgaben
-nach Artikel 392 Ziffer 2 und 3 ZGB 1).*
-2
-Der Sozialdienst kann in begründeten Fällen eine andere geeignete Stelle
-beauftragen, den Sachverhalt abzuklären. In diesem Fall trägt er die
-Kosten selbst.*
-3
 Bei Bedarf kann die Kindes- und Erwachsenenschutzbehörde zusätzliche
 Abklärungen vom Sozialdienst einer Sozialregion verlangen.*
 4
 Bleibt der Sozialdienst säumig, kann die Kindes- und Erwachsenenschutzbehörde die Abklärungen durch Dritte vornehmen lassen.*
+3
+
 § 144
 
 C. Amtshilfe und Zusammenarbeit
@@ -1620,14 +1702,6 @@ b)
 wenn sich eine Vorführung als notwendig erweist;
 c)
 wenn beim Vollzug einer Massnahme des Kindes- und Erwachsenenschutzes Widerstand zu erwarten ist.
-
-1)
-
-SR 210.
-
-29
-
-211.1
 3.3.2.2. …*
 § 145
 
@@ -1636,65 +1710,65 @@ Art. 450f und 450g ZGB
 I. Grundsatz*
 1
 Im Verfahren vor der Kindes- und Erwachsenenschutzbehörde und vor
-der gerichtlichen Instanz sind die Bestimmungen des Schweizerischen Zivilgesetzbuches1) zum Kindes- und Erwachsenenschutz und ergänzend diejenigen des Gesetzes über den Rechtsschutz in Verwaltungssachen 2) unter
+der gerichtlichen Instanz sind die Bestimmungen des Schweizerischen Zivilgesetzbuches1) zum Kindes- und Erwachsenenschutz und ergänzend diejenigen des Gesetzes über den Rechtsschutz in Verwaltungssachen2) unter
 Berücksichtigung der abweichenden Bestimmungen von § 146 anzuwenden. Enthalten diese keine Vorschrift, so ist die Schweizerische Zivilprozessordnung3) sinngemäss anzuwenden.*
 2
 Mit Ausnahme der besonderen Bestimmungen über die fürsorgerische
 Unterbringung gelten diese Verfahrensregeln auch in Angelegenheiten, in
 denen die Kindes- und Erwachsenenschutzbehörde eine Kompetenz kraft
 kantonalen Rechts ausübt.*
+
+1)
+2)
+3)
+
+SR 210.
+BGS 124.11.
+SR 272.
+
+29
+
+211.1
 3.3.2.3. …*
 § 146 II. Besondere Bestimmungen*
-1
-Abweichend vom Gesetz über den Rechtsschutz in Verwaltungssachen 4)
+Abweichend vom Gesetz über den Rechtsschutz in Verwaltungssachen1)
 gelten folgende besondere Bestimmungen:*
 a)*
-Dem Präsidium der Kindes- und Erwachsenenschutzbehörde ist es erlaubt, eine Zeugeneinvernahme vorzunehmen. Die einvernehmende
-Person darf das Protokoll selbst führen.
+Dem Präsidium der Kindes- und Erwachsenenschutzbehörde ist es
+erlaubt, eine Zeugeneinvernahme vorzunehmen. Die einvernehmende Person darf das Protokoll selbst führen.
 b)*
 Im Verfahren um Angelegenheiten aus dem Kindes- und Erwachsenenschutzrecht gelten keine Gerichtsferien.
 c)*
 Genügt die Beschwerdeschrift den Anforderungen nicht, so ist eine
-nicht erstreckbare Frist von längstens 10 Tagen zur Verbesserung anzusetzen unter Androhung des Nichteintretens im Unterlassungsfalle.
+nicht erstreckbare Frist von längstens 10 Tagen zur Verbesserung
+anzusetzen unter Androhung des Nichteintretens im Unterlassungsfalle.
 d)*
 Im Beschwerdeverfahren kann der angefochtene Entscheid auch
 zum Nachteil der beschwerdeführenden Partei jederzeit geändert
 werden.
 e)*
-Im Vollstreckungsverfahren ist Artikel 343 der Schweizerischen Zivilprozessordnung5) ergänzend anwendbar.
+Im Vollstreckungsverfahren ist Artikel 343 der Schweizerischen Zivilprozessordnung2) ergänzend anwendbar.
 2
 …*
 3
 …*
 4
 …*
+
+1
+
 § 147 III. Rechtshängigkeit und Verfahrensleitung*
 1
 Das Verfahren vor der Kindes- und Erwachsenenschutzbehörde wird hängig*
 a)*
 mit Einreichung eines Gesuchs;
-1)
-2)
-3)
-4)
-5)
-
-30
-
-SR 210.
-BGS 124.11.
-SR 272.
-BGS 124.11.
-SR 272.
-
-211.1
 b)*
-c)*
-
 mit Eingang einer Meldung, die nicht offensichtlich unbegründet ist;
+c)*
 durch Anrufung der Kindes- und Erwachsenenschutzbehörde in den
-vom schweizerischen Zivilgesetzbuch1) bestimmten Fällen;
-d)* durch Eröffnung von Amtes wegen nach entsprechender Mitteilung
+vom schweizerischen Zivilgesetzbuch3) bestimmten Fällen;
+d)*
+durch Eröffnung von Amtes wegen nach entsprechender Mitteilung
 an die betroffenen Personen oder durch das Treffen von Vorkehrungen, die Aussenwirkung haben.
 2
 Die Rechtshängigkeit des Verfahrens ist den betroffenen Personen schriftlich mitzuteilen.*
@@ -1705,65 +1779,79 @@ Mit Eintritt der Rechtshängigkeit bleibt die Zuständigkeit bis zum Abschluss d
 IV. Anhörung
 Art. 447 ZGB*
 1
-Die persönliche Anhörung der betroffenen Person gemäss Artikel 447 Absatz 1 ZGB2) erfolgt grundsätzlich durch das fallführende Mitglied der Kindes- und Erwachsenenschutzbehörde. Wo besondere Verhältnisse es rechtfertigen, kann die Anhörung an eine andere geeignete Person übertragen
-werden.*
+Die persönliche Anhörung der betroffenen Person gemäss Artikel 447
+Absatz 1 ZGB4) erfolgt grundsätzlich durch das fallführende Mitglied der
+Kindes- und Erwachsenenschutzbehörde. Wo besondere Verhältnisse es
+rechtfertigen, kann die Anhörung an eine andere geeignete Person übertragen werden.*
+1)
+2)
+3)
+4)
+
+30
+
+BGS 124.11.
+SR 272.
+SR 210.
+SR 210.
+
+211.1
+
+Soweit geboten, sind neben der betroffenen Person auch die ihr nahestehenden Personen sowie die Behörden und Stellen anzuhören, die sich
+mit ihr befasst haben.*
 2
-Soweit geboten, sind neben der betroffenen Person auch die ihr nahestehenden Personen sowie die Behörden und Stellen anzuhören, die sich mit
-ihr befasst haben.*
+
 § 149 V. Verfahrenskosten*
 1
-Das Verfahren vor der Kindes- und Erwachsenenschutzbehörde ist
-grundsätzlich kostenfrei.*
+Das Verfahren vor der Kindes- und Erwachsenenschutzbehörde ist grundsätzlich kostenfrei.*
 2
-Für bestimmte Verrichtungen und Verfügungen werden durch die Kindesund Erwachsenenschutzbehörde Gebühren erhoben, sofern die gebührenpflichtige Person nicht als bedürftig im Sinne der Bestimmungen über die
-unentgeltliche Rechtspflege gilt.*
+Für bestimmte Verrichtungen und Verfügungen werden durch die Kindes- und Erwachsenenschutzbehörde Gebühren erhoben, sofern die gebührenpflichtige Person nicht als bedürftig im Sinne der Bestimmungen
+über die unentgeltliche Rechtspflege gilt.*
 3
 Gebührenpflichtig sind die durch eine Verfügung betroffenen Personen;
 in Kinderbelangen gelten in der Regel die Eltern als betroffene Personen.*
 4
 Die Art der Geschäfte sowie die Höhe der Gebühr bestimmt sich nach
-dem kantonalen Gebührentarif3). Auslagen sind zusätzlich zu ersetzen.*
+dem kantonalen Gebührentarif1). Auslagen sind zusätzlich zu ersetzen.*
 3.3.3.3. Dritter Abschnitt: Verantwortlichkeit*
 § 150
 
 A. Haftung
 Art. 454 ZGB*
 1
-Der Kanton haftet gemäss Artikel 454 ZGB 4) für den Schaden, der einer
+Der Kanton haftet gemäss Artikel 454 ZGB2) für den Schaden, der einer
 Person im Rahmen der behördlichen Massnahmen des Kindes- und Erwachsenenschutzes durch widerrechtliches Handeln oder Unterlassen entstanden ist.*
 2
-Haftet der Kanton für eine Schadensverursachung durch Angestellte eines
-anderen Gemeinwesens, ersetzt ihm dieses die geleisteten Schadenersatzund Genugtuungszahlungen sowie die ihm auferlegten Gerichtskosten
-und Parteientschädigungen.*
-1)
-2)
-3)
-4)
-
-SR 210.
-SR 210.
-BGS 211.1.
-SR 210.
-
-31
-
-211.1
+Haftet der Kanton für eine Schadensverursachung durch Angestellte eines anderen Gemeinwesens, ersetzt ihm dieses die geleisteten Schadenersatz- und Genugtuungszahlungen sowie die ihm auferlegten Gerichtskosten und Parteientschädigungen.*
 § 151
 
 B. Rückgriffsrecht
 Art. 454 ZGB*
 1
-Der Rückgriff des Gemeinwesens auf die Person, die den Schaden verursacht hat, richtet sich nach den Bestimmungen des Verantwortlichkeitsgesetzes1). Dieses gilt sinngemäss auch für Personen, die sonst nicht in seinen
+Der Rückgriff des Gemeinwesens auf die Person, die den Schaden verursacht hat, richtet sich nach den Bestimmungen des Verantwortlichkeitsgesetzes3). Dieses gilt sinngemäss auch für Personen, die sonst nicht in seinen
 Geltungsbereich fallen.*
 2
 Gegenüber privaten Mandatsträgern, welche die Führung von Mandaten
 des Kindes- und Erwachsenenschutzrechts als professionelle sowie entgeltliche Dienstleistung anbieten, steht dem Kanton der Rückgriff zu, wenn sie
 den Schaden vorsätzlich oder fahrlässig verursacht haben.*
 3
-Für die Verjährung gelten die Fristen gemäss Artikel 455 ZGB 2).*
+Für die Verjährung gelten die Fristen gemäss Artikel 455 ZGB4).*
 § 152* …
 § 153* …
 § 154* …
+1)
+2)
+3)
+4)
+
+BGS 211.1.
+SR 210.
+BGS 124.21.
+SR 210.
+
+31
+
+211.1
 § 155* …
 § 156* …
 § 157* …
@@ -1777,15 +1865,6 @@ Für die Verjährung gelten die Fristen gemäss Artikel 455 ZGB 2).*
 4.1. Erste Abteilung: Die Erben
 4.1.1. Dreizehnter Titel: Die gesetzlichen Erben
 § 161* …
-1)
-2)
-
-32
-
-BGS 124.21.
-SR 210.
-
-211.1
 § 162
 
 Erbberechtigtes Gemeinwesen
@@ -1803,6 +1882,10 @@ Der kantonale Anteil an solchen Erbschaften wird zur Finanzierung der
 sozialen Integration und Prävention verwendet.*
 4
 …*
+
+32
+
+211.1
 4.1.2. Vierzehnter Titel: Die Verfügungen von Todes wegen
 4.1.2.1. Erster und zweiter Abschnitt: Die Verfügungsfähigkeit, die
 Verfügungsfreiheit
@@ -1813,8 +1896,9 @@ Verfügungsfreiheit
 Nacherbeneinsetzung, Sicherstellung und Erbschaftsverwaltung
 Art. 490 ZGB
 1
-Über die im Falle der Nacherbeneinsetzung vom Vorerben zu leistende Sicherheit entscheidet der Amtsgerichtspräsident, über die Anordnung einer
-Erbschaftsverwaltung die Kindes- und Erwachsenenschutzbehörde.*
+Über die im Falle der Nacherbeneinsetzung vom Vorerben zu leistende
+Sicherheit entscheidet der Amtsgerichtspräsident, über die Anordnung
+einer Erbschaftsverwaltung die Kindes- und Erwachsenenschutzbehörde.*
 2
 Für die örtliche Zuständigkeit massgebend ist Artikel 28 der Schweizerischen Zivilprozessordnung1) betreffend den Gerichtsstand im Erbrecht.*
 4.1.2.3. Vierter Abschnitt: Die Verfügungsformen
@@ -1834,13 +1918,6 @@ Eigenhändige letztwillige Verfügungen sowie Abschriften öffentlicher
 letztwilliger Verfügungen können offen oder verschlossen dem Amtschreiber des jeweiligen Wohnsitzes des Erblassers zur Aufbewahrung übergeben werden.
 2
 Der Amtschreiber führt ein Verzeichnis der ihm übergebenen letztwilligen Verfügungen.
-1)
-
-SR 272.
-
-33
-
-211.1
 § 167
 
 C. Hinterlegung der mündlichen Verfügungen
@@ -1857,7 +1934,13 @@ D. Erbverträge
 Art. 512 ZGB
 1
 Erbverträge werden vom Amtschreiber oder einem Notar verfasst.
+1)
 
+SR 272.
+
+33
+
+211.1
 4.2. Zweite Abteilung: Der Erbgang
 4.2.1. Fünfzehnter Titel: Die Eröffnung des Erbganges
 § 169
@@ -1883,14 +1966,6 @@ ist.*
 2
 Sobald die gesetzlichen Voraussetzungen vorliegen, hat die Kindes- und
 Erwachsenenschutzbehörde die Verschollenerklärung zu verlangen.*
-
-1)
-
-34
-
-SR 272.
-
-211.1
 4.2.2. Sechzehnter Titel: Die Wirkungen des Erbganges
 4.2.2.1. Erster Abschnitt: Die Sicherungsmassregeln
 § 171
@@ -1899,21 +1974,30 @@ A. Ordentliches Inventar
 I. Obligatorium der Inventarisation
 Art. 553 ZGB
 1
-Nach jedem Todesfall muss, wenn der Verstorbene Vermögen hinterlassen
-hat, ein Inventar aufgenommen werden.
+Nach jedem Todesfall muss, wenn der Verstorbene Vermögen hinterlassen hat, ein Inventar aufgenommen werden.
 2
 Der Regierungsrat sorgt für die richtige Durchführung dieser Vorschrift.
 Er erlässt über die Inventaraufnahme und über die Schätzung der beweglichen und der unbeweglichen Habschaft die erforderlichen Vollzugsbestimmungen.
+
+1)
+
+34
+
+SR 272.
+
 § 172
+
+211.1
 
 II. Vorkehren der Gemeinde
 1. Zuständigkeit
 Art. 551-553 ZGB
 1
-Zur Aufnahme des Inventars und zur Anordnung der erforderlichen Sicherungsmassnahmen ist im Rahmen der nachfolgenden Bestimmungen der
-Präsident der Einwohnergemeinde, in welcher der Erblasser seinen letzten
-Wohnsitz hatte, zuständig. Stirbt der Erblasser ausserhalb seines Wohnsitzes, ist der Gemeindepräsident des Sterbeortes zur Mitteilung an den
-Gemeindepräsidenten des Wohnortes und zu allfälligen Sicherungsmassnahmen verpflichtet.
+Zur Aufnahme des Inventars und zur Anordnung der erforderlichen Sicherungsmassnahmen ist im Rahmen der nachfolgenden Bestimmungen
+der Präsident der Einwohnergemeinde, in welcher der Erblasser seinen
+letzten Wohnsitz hatte, zuständig. Stirbt der Erblasser ausserhalb seines
+Wohnsitzes, ist der Gemeindepräsident des Sterbeortes zur Mitteilung an
+den Gemeindepräsidenten des Wohnortes und zu allfälligen Sicherungsmassnahmen verpflichtet.
 2
 Die Einwohnergemeinden können Befugnisse des Gemeindepräsidenten
 einer besonderen Amtsstelle übertragen.
@@ -1935,19 +2019,17 @@ wenn Gefahr besteht, dass Nachlassgegenstände beiseitegeschafft
 werden;
 e)
 wenn es von einem der Erben verlangt wird.
+
 § 174 b) Von der Siegelung ausgenommene Gegenstände
-1
 Gegenstände, die nicht versiegelt oder eingeschlossen werden können,
 sind vom Gemeindepräsidenten zu verzeichnen.
 2
 Gegenstände, welche die Personen, mit denen der Verstorbene Haushaltung geführt hat, zum Gebrauche notwendig haben, sind ihnen zu überlassen, jedoch vom Gemeindepräsidenten zu verzeichnen.
+1
+
 § 175 3. Verfügungen von Todes wegen
 1
-Verfügungen von Todes wegen, die sich im Nachlass des Erblassers vorfinden, hat der Gemeindepräsident unverzüglich in Verwahrung zu nehmen
-und der Amtschreiberei abzuliefern.
-35
-
-211.1
+Verfügungen von Todes wegen, die sich im Nachlass des Erblassers vorfinden, hat der Gemeindepräsident unverzüglich in Verwahrung zu nehmen und der Amtschreiberei abzuliefern.
 § 176 4. Vertretung der Erben
 1
 Sind die mutmasslichen Erben minderjährig oder unbekannt, so hat der
@@ -1960,16 +2042,22 @@ a) Frist Einladung der Erben
 Das Inventar ist innert 30 Tagen nach dem Tode des Erblassers aufzunehmen.
 2
 Die Erben sind, soweit möglich, rechtzeitig zur Inventaraufnahme einzuladen. Das Erscheinen ist ihnen freigestellt.
+
+35
+
+211.1
 § 178 b) Gegenstand der Inventaraufnahme
-1
 Der Gemeindepräsident verzeichnet die zum Nachlass gehörenden Gegenstände, soweit nicht glaubhaft dargetan wird, dass sie einem Dritten zu
 Eigentum gehören.
 2
 …*
 3
-Hatte der Erblasser an einem Gemeinschaftsvermögen teil, so ist es in vollem Umfange mit zu verzeichnen.
+Hatte der Erblasser an einem Gemeinschaftsvermögen teil, so ist es in
+vollem Umfange mit zu verzeichnen.
 4
 Gleichzeitig mit dem Inventar erstellt der Gemeindepräsident ein vorläufiges Erbenverzeichnis.
+1
+
 § 179
 
 c) Schätzung
@@ -1984,44 +2072,56 @@ Für landwirtschaftliche Heimwesen bleibt die Sondergesetzgebung vorbehalten.
 Als Sachverständige für landwirtschaftliche Grundstücke ist die Kantonale
 Schätzungsstelle beizuziehen.
 § 180 bb) Auswärts befindliche Gegenstände
-1
 Gegenstände, die sich in erheblicher Entfernung vom letzten Wohnsitz
 des Erblassers befinden, werden durch Vermittlung des Amtschreibers von
 der am Orte der gelegenen Sache zuständigen Person oder Behörde geschätzt.
-§ 180bis*d) Auskunftspflicht
+
 1
+
+§ 180bis* d) Auskunftspflicht
 Wer über die Vermögensverhältnisse des Erblassers Auskunft geben kann
 oder Vermögen von ihm besitzt oder aufbewahrt, ist verpflichtet, dem
-Gemeindepräsidenten oder dem Amtschreiber alle für die Inventaraufnahme nötigen Angaben zu machen. Dazu verpflichtet sind insbesondere die
-Erben und die Hausgenossen des Erblassers sowie Personen, die Vermögenswerte des Erblassers verwalten oder aufbewahren. Vorbehalten bleiben bundesrechtliche Bestimmungen über eine Geheimhaltungspflicht.
+Gemeindepräsidenten oder dem Amtschreiber alle für die Inventaraufnahme nötigen Angaben zu machen. Dazu verpflichtet sind insbesondere
+die Erben und die Hausgenossen des Erblassers sowie Personen, die Vermögenswerte des Erblassers verwalten oder aufbewahren. Vorbehalten
+bleiben bundesrechtliche Bestimmungen über eine Geheimhaltungspflicht.
+1
 
-36
-
-211.1
 § 181 6. Protokoll
 1
 Der Gemeindepräsident hält die Vorkehren, die er gestützt auf die
 §§ 173-180 dieses Gesetzes getroffen hat, in einem Protokoll fest.
 § 182 7. Übermittlung an den Amtschreiber
-1
 Der Gemeindepräsident übermittelt das Erbenverzeichnis, das Inventar
 mit Schätzung sowie das nach § 181 aufgenommene Protokoll unverzüglich dem Amtschreiber.
-§ 183 8. Vermögenslosigkeitsbescheinigung
+
 1
+
+§ 183 8. Vermögenslosigkeitsbescheinigung
 Hinterlässt der Erblasser kein Vermögen und verlangen auch Gläubiger,
 Bürgen oder Erben die Aufnahme eines Inventars nicht, so hat der Gemeindepräsident die Vermögenslosigkeit zu bescheinigen.*
-2
+
+1
+
+36
+
+211.1
+
 Die Bescheinigung ist von den anwesenden Erben sowie gegebenenfalls
 von der Kindes- und Erwachsenenschutzbehörde zu unterzeichnen und der
 Amtschreiberei einzureichen.*
 3
 Die Vermögenslosigkeitsbescheinigung begründet keine Ausschlagungsvermutung.*
+
+2
+
 § 184 9. Verantwortlichkeit
 1
 Der Gemeindepräsident ist den Beteiligten für die getreue Erfüllung der
-ihm in den §§ 172-183 übertragenen Aufgaben verantwortlich wie die Beamten und Angestellten des Staates.*
+ihm in den §§ 172-183 übertragenen Aufgaben verantwortlich wie die
+Beamten und Angestellten des Staates.*
 2
-Der Regierungsrat kann die in §§ 172-183 dem Gemeindepräsidenten zustehenden Aufgaben, wenn dieser sie nachlässig oder gar nicht ausführt,
+Der Regierungsrat kann die in §§ 172-183 dem Gemeindepräsidenten
+zustehenden Aufgaben, wenn dieser sie nachlässig oder gar nicht ausführt,
 dem Amtschreiber oder einem Notar übertragen. Die Kosten für die Arbeit
 des Amtschreibers oder des Notars trägt der Gemeindepräsident.
 3
@@ -2036,20 +2136,17 @@ Monats ein Verzeichnis einzureichen:
 a)
 der im Vormonat in ihrem Zivilstandskreis verstorbenen Personen;
 b)
-der auswärts verstorbenen Personen, die im Zeitpunkt ihres Todes im
-Zivilstandskreis Wohnsitz hatten.
+der auswärts verstorbenen Personen, die im Zeitpunkt ihres Todes
+im Zivilstandskreis Wohnsitz hatten.
 2
 Der Amtschreiber vergleicht dieses Verzeichnis mit den vom Gemeindepräsidenten erhaltenen Verzeichnissen und Bescheinigungen und hält diesen nötigenfalls zur Erfüllung seiner Obliegenheiten an.
 § 186 2. Einladung der Erben
-1
 Der Amtschreiber lädt die Erben und einen allfälligen Willensvollstrecker
 innert nützlicher Frist zur Inventarsverhandlung ein.
 2
-Er kann, wenn er es als notwendig erachtet, auch den Gemeindepräsiden ten zur Verhandlung einladen.
+Er kann, wenn er es als notwendig erachtet, auch den Gemeindepräsidenten zur Verhandlung einladen.
+1
 
-37
-
-211.1
 § 187
 
 3. Ausfertigung des Inventars
@@ -2060,8 +2157,8 @@ Gemeindepräsidenten aufzunehmen.
 2
 Wertpapiere, Forderungen und Schulden sind einzeln einzutragen.
 2bis
-Grundstücke, Wertpapiere und Forderungen können auch in einem Verzeichnis aufgeführt werden, das dem Inventar als Bestandteil beizuheften
-ist.*
+Grundstücke, Wertpapiere und Forderungen können auch in einem
+Verzeichnis aufgeführt werden, das dem Inventar als Bestandteil beizuheften ist.*
 3
 Die beweglichen Gegenstände sind, der Gattung nach ausgeschieden, mit
 Angabe des Wertes aufzunehmen. Sie sind nur dann einzeln aufzuführen,
@@ -2070,15 +2167,20 @@ anzugeben.
 4
 Die vom Gemeindepräsidenten nach § 182 eingelegten Akten sind dem
 Inventar beizuheften.
+
+37
+
+211.1
 § 188* …
 § 189 c) Verhandlung
-1
 An der Inventarsverhandlung gibt der Amtschreiber den Erben vom Inhalte des Inventars Kenntnis. Allfällige Einwendungen und Vorbehalte sucht
 er zu beseitigen. Wenn dies nicht möglich ist, so merkt er sie im Inventar
 an.
 2
-Das Inventar ist von den Erben zu unterzeichnen, selbst wenn über Einzelheiten keine Einigung erzielt werden konnte. Der Amtschreiber bestätigt
-die amtliche Mitwirkung.*
+Das Inventar ist von den Erben zu unterzeichnen, selbst wenn über Einzelheiten keine Einigung erzielt werden konnte. Der Amtschreiber bestätigt die amtliche Mitwirkung.*
+
+1
+
 § 190 4. Ausbleiben der Erben
 1
 Die Erben können an der Inventarsverhandlung selbst erscheinen oder
@@ -2086,49 +2188,53 @@ sich vertreten lassen. Den nicht anwesenden und nicht vertretenen Erben
 hat der Amtschreiber den Abschluss des Inventars schriftlich zur Kenntnis
 zu bringen.
 § 191* 5. Beistand für Erben
-1
-Auf Antrag des Amtschreibers prüft die Kindes- und Erwachsenenschutzbehörde, ob für unbekannt abwesende Erben und für solche, die nicht selber einen Vertreter bezeichnen können, eine Beistandschaft zu errichten ist.*
+Auf Antrag des Amtschreibers prüft die Kindes- und Erwachsenenschutzbehörde, ob für unbekannt abwesende Erben und für solche, die nicht
+selber einen Vertreter bezeichnen können, eine Beistandschaft zu errichten ist.*
 2
 …*
 3
 …*
-§ 192* 6. Streitige Schätzung
 1
-Bis zur Unterzeichnung des Inventars durch die Erben und den Amtschrei ber kann der Amtschreiber auf Antrag der Erben anstelle der Schätzung
-des Gemeindepräsidenten eine neue Schätzung anordnen.
 
-38
-
-211.1
+§ 192* 6. Streitige Schätzung
+Bis zur Unterzeichnung des Inventars durch die Erben und den Amtschreiber kann der Amtschreiber auf Antrag der Erben anstelle der Schätzung des Gemeindepräsidenten eine neue Schätzung anordnen.
 2
-
 Grundstücke sind in jedem Falle durch die Bezirksschätzungskommission
-nach dem Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe vom 24. September 1972 1), die Wertschriften und Beweglichkeiten durch einen oder mehrere vom Amtschreiber bezeichnete Experten neu zu schätzen.
+nach dem Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe vom 24. September 19721), die Wertschriften und Beweglichkeiten durch einen oder mehrere vom Amtschreiber bezeichnete Experten neu zu schätzen.
 3
 Können sich die Erben über den Wert trotz neuer Schätzung nicht einigen, sind sie durch den Amtschreiber an den Richter zu weisen.
 4
 Vorbehalten bleibt die landwirtschaftliche Sondergesetzgebung.
+1
+
 § 192bis* 7. Errichtungsgebühr
 1
 Der Kantonsrat bestimmt im Gebührentarif die Gebühr für die Errichtung
 des Inventars.2)
 § 193 8. Schätzungsgrundsätze
-1
 Der Regierungsrat erlässt die näheren Vorschriften über Art, Verfahren
 und Kosten der Schätzung nach §§ 179, 180, 188, 192 und 222.
+1
+
+1)
+2)
+
+38
+
+BGS 618.111.
+Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185. Die am 20.
+Mai 1979 eingefügten §§ 192bis und 192quater wurden durch § 260 Absatz 2 StG
+am 1. Dezember 1985 aufgehoben.
+
 § 194
+
+211.1
 
 B. Erbschaftsverwaltung
 Art. 554 ZGB
 1
-Die
-Erbschaftsverwaltung
-wird
-von
-der
-Kindesund
-Erwachsenenschutzbehörde am letzten Wohnsitz des Erblassers angeordnet.
-Sie ernennt auch den Erbschaftsverwalter.*
+Die Erbschaftsverwaltung wird von der Kindes- und Erwachsenenschutzbehörde am letzten Wohnsitz des Erblassers angeordnet. Sie ernennt auch
+den Erbschaftsverwalter.*
 2
 Der Gemeindepräsident hat der Kindes- und Erwachsenenschutzbehörde
 Antrag zu stellen. Bei Säumnis des Gemeindepräsidenten stellt der Amtschreiber Antrag.*
@@ -2158,19 +2264,7 @@ Art. 557 und 558 ZGB
 1
 Die Eröffnung der Verfügung von Todes wegen und die Mitteilung an die
 Beteiligten erfolgen durch den Amtschreiber.
-1)
-2)
-
-BGS 618.111.
-Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185. Die am 20.
-Mai 1979 eingefügten §§ 192bis und 192quater wurden durch § 260 Absatz 2 StG
-am 1. Dezember 1985 aufgehoben.
-
-39
-
-211.1
 2
-
 Die Mitteilung an Bedachte unbekannten Aufenthaltes erfolgt durch
 zweimalige summarische Veröffentlichung im Amtsblatt, nach Ermessen
 des Amtschreibers auch in weiteren Publikationsorganen.
@@ -2179,7 +2273,8 @@ des Amtschreibers auch in weiteren Publikationsorganen.
 E. Auslieferung der Erbschaft
 Art. 559 ZGB
 1
-Der Amtschreiber stellt die Bescheinigung aus, dass die eingesetzten Erben unter Vorbehalt der Ungültigkeitsklage und der Erbschaftsklage als Erben anerkannt seien.
+Der Amtschreiber stellt die Bescheinigung aus, dass die eingesetzten Erben unter Vorbehalt der Ungültigkeitsklage und der Erbschaftsklage als
+Erben anerkannt seien.
 2
 Er weist auch gegebenenfalls den Erbschaftsverwalter an, ihnen die Erbschaft auszuhändigen.
 4.2.2.2. Zweiter Abschnitt: Der Erwerb der Erbschaft
@@ -2191,9 +2286,13 @@ Art. 570 ZGB
 Erklärungen über die Ausschlagung der Erbschaft sind dem Amtschreiber
 mündlich oder schriftlich abzugeben und von ihm in das Inventar, oder,
 wenn ein solches nicht erstellt wird, in ein Protokoll einzutragen; die Eintragung ist vom Amtschreiber zu unterzeichnen. Erfolgt die Erklärung telefonisch, so ist sie vom Amtschreiber schriftlich zu bestätigen.
+39
+
+211.1
 2
 Haben sämtliche Erben über Annahme oder Ausschlagung sich erklärt, so
 kann die Teilung vor Ablauf der Ausschlagungsfrist stattfinden.
+
 § 200
 
 B. Verwirkung der Ausschlagungsbefugnis, Verurkundung
@@ -2217,16 +2316,13 @@ Die Anzeige an den überlebenden Ehegatten, dass die Nachkommen die
 Erbschaft ausgeschlagen haben, und die Anfrage an nachfolgende Erben,
 ob sie die Erbschaft annehmen, ergeht durch den Amtschreiber. Die daraufhin erhaltenen Erklärungen hat er im Inventar zu beurkunden. Erfolgt
 die Erklärung mündlich, so ist sie im Inventar einzutragen.
+
 § 203
 
 E. Fristverlängerung
 Art. 576 ZGB
 1
 Für die Fristverlängerung und Ansetzung neuer Fristen ist der Amtschreiber zuständig.
-
-40
-
-211.1
 § 204 F. Auskündung des Erwerbes der Erbschaft
 1
 Der Erwerb der Erbschaft ist durch den Amtschreiber im Amtsblatt auszukünden.
@@ -2241,7 +2337,16 @@ bundesrechtlichen1) Monatsfrist beim zuständigen Amtschreiber einzureichen.
 2
 Der Amtschreiber teilt seinen Entscheid den Erben und der Kindes- und
 Erwachsenenschutzbehörde am letzten Wohnsitz des Erblassers mit.*
+
+1)
+
+40
+
+Fassung vom 20. Mai 1979; GS 88, 102.
+
 § 206
+
+211.1
 
 B. Rechnungsruf
 Art. 582 ZGB
@@ -2253,9 +2358,11 @@ Folge angeben, welche die Unterlassung der Anmeldung nach sich zieht
 (Art. 590 und 591 ZGB).
 2
 Die Auskündung des Rechnungsrufs erfolgt zweimal im Amtsblatt, und
-zwar die erste sofort nach der Bewilligung, die zweite nach Ablauf der ers ten Hälfte der Eingabefrist.
+zwar die erste sofort nach der Bewilligung, die zweite nach Ablauf der
+ersten Hälfte der Eingabefrist.
 3
-Wenn es wahrscheinlich ist, dass der Erblasser auch Schulden und Bürgschaften ausserhalb des Kantons eingegangen ist oder Vermögen ausserhalb des Kantons besitzt, so hat die Auskündung nach Ermessen des Amtschreibers auch in ausserkantonalen Blättern zu erfolgen.
+Wenn es wahrscheinlich ist, dass der Erblasser auch Schulden und Bürgschaften ausserhalb des Kantons eingegangen ist oder Vermögen ausserhalb des Kantons besitzt, so hat die Auskündung nach Ermessen des
+Amtschreibers auch in ausserkantonalen Blättern zu erfolgen.
 § 207
 
 C. Fortsetzung eines Geschäftes
@@ -2273,17 +2380,10 @@ Art. 587 ZGB
 Über Gesuche der Erben um Verlängerung der Frist für die Erklärung über
 den Erwerb der Erbschaft entscheidet der Amtschreiber.
 § 209 E. Ergänzendes Recht
-1
 Im übrigen gelten die Bestimmungen über das ordentliche Inventar auch
 für das öffentliche Inventar.
+1
 
-1)
-
-Fassung vom 20. Mai 1979; GS 88, 102.
-
-41
-
-211.1
 § 210
 
 F. Rechnungsruf
@@ -2299,6 +2399,10 @@ Art. 594 ZGB
 1
 Für die Bewilligung und Anordnung der amtlichen Liquidation auf Verlangen der Gläubiger eines Erblassers sowie für die zur Sicherstellung der
 Gläubiger und Vermächtnisnehmer auf ihr Verlangen zu treffenden vorsorglichen Massregeln ist der Amtschreiber zuständig.
+
+41
+
+211.1
 § 212
 
 B. Verfahren
@@ -2335,20 +2439,22 @@ A. Vertretung der Erbengemeinschaft
 Art. 602 Abs. 3 ZGB
 1
 Auf Begehren eines Miterben kann der Amtschreiber für die Erbengemeinschaft bis zur Teilung einen Vertreter bestellen.
-42
-
-211.1
 2
-
 Der Amtschreiber hat die Aufgabe des Vertreters festzulegen, ihn nach
 der Erledigung der Vertretung zu entlassen und seine Entschädigung zu
 bestimmen.
 § 217* …
 4.2.3.2. Zweiter Abschnitt: Die Teilungsart
 § 218 A. Güterausscheidung
-1
 Im Inventar ist eine Güterausscheidung vorzunehmen, wenn die Teilung
 der Erbschaft es notwendig macht.
+
+1
+
+42
+
+211.1
+
 § 219* B. Amtliche Mitwirkung bei der Teilung
 Art. 609 Abs. 2 ZGB
 1
@@ -2363,8 +2469,9 @@ fest.
 Art. 635 ZGB
 1
 Der Amtschreiber hat Verträge über angefallene Erbanteile, die bei ihm
-angemeldet werden, in den betreffenden Inventaren anzumerken. Dem Erwerber, soweit er nicht selbst Erbe ist, hat der Amtschreiber den Tag einer
-allfälligen Teilung anzuzeigen.
+angemeldet werden, in den betreffenden Inventaren anzumerken. Dem
+Erwerber, soweit er nicht selbst Erbe ist, hat der Amtschreiber den Tag
+einer allfälligen Teilung anzuzeigen.
 § 221
 
 D. Ortsgebrauch
@@ -2388,6 +2495,13 @@ verständigen, so lässt ihn der Amtschreiber durch einen oder mehrere
 Sachverständige festlegen.
 2
 Vorbehalten bleibt die landwirtschaftliche Sondergesetzgebung.
+§ 223 F. Zuständigkeit
+1
+Streitigkeiten über Verschiebung der Teilung der Erbschaft wegen Unzeit
+(Art. 604 Abs. 2 ZGB), über die Bildung der Teilungslose (Art. 611 Abs. 2
+ZGB), über die Art der Versteigerung einer schwer teilbaren Erbschaftssache (Art. 612 ZGB), über die Veräusserung oder Zuweisung von zusammengehörenden Sachen und von Familienschriften (Art. 613 ZGB) entscheidet der Amtsgerichtspräsident.*
+2
+…*
 
 1)
 
@@ -2397,29 +2511,50 @@ den Ortsgebrauch, so dass die Verweisung auf die Bestimmung hinfällig geworden 
 43
 
 211.1
-§ 223 F. Zuständigkeit
-1
-Streitigkeiten über Verschiebung der Teilung der Erbschaft wegen Unzeit
-(Art. 604 Abs. 2 ZGB), über die Bildung der Teilungslose (Art. 611 Abs. 2
-ZGB), über die Art der Versteigerung einer schwer teilbaren Erbschaftssache (Art. 612 ZGB), über die Veräusserung oder Zuweisung von zusammengehörenden Sachen und von Familienschriften (Art. 613 ZGB) entscheidet
-der Amtsgerichtspräsident.*
-2
-…*
 4.2.3.3. Anhang: Die Aufsicht
 § 224 A. Erbschaftsverwalter, Erbenvertreter und andere Personen
-1
-Die Erbschaftsverwalter (Art. 554, 555, 595ff. ZGB), die Vertreter der Erbengemeinschaft (Art. 602 Abs. 3 ZGB) und andere Personen, denen besondere Aufgaben im Erbgangsverfahren übertragen sind (§ 212), stehen unter der Aufsicht des Amtschreibers.
+Die Erbschaftsverwalter (Art. 554, 555, 595ff. ZGB), die Vertreter der Erbengemeinschaft (Art. 602 Abs. 3 ZGB) und andere Personen, denen besondere Aufgaben im Erbgangsverfahren übertragen sind (§ 212), stehen
+unter der Aufsicht des Amtschreibers.
 2
-Gegen ihre Anordnungen kann in erster Instanz beim Amtschreiber, in
-zweiter Instanz beim Obergericht Beschwerde innert 10 Tagen nach Kenntnisnahme geführt werden.
+Gegen ihre Anordnungen und ihre Unterlassungen kann in erster Instanz
+beim Amtschreiber Beschwerde geführt werden. Gegen Entscheide des
+Amtschreibers kann in zweiter Instanz beim Obergericht innert 10 Tagen
+seit der Zustellung des begründeten Entscheides Beschwerde geführt werden.*
+1
+
 § 225 B. Amtschreiber
 1
 Die Tätigkeit des Amtschreibers im Erbgangsverfahren unterliegt der Aufsicht des Obergerichtes.
 2
-Gegen Anordnungen des Amtschreibers und des Willensvollstreckers (Art.
-517 und 518 ZGB) kann beim Obergericht innert 10 Tagen nach Kenntnisnahme Beschwerde geführt werden.
+Gegen Anordnungen und Unterlassungen des Amtschreibers kann beim
+Obergericht innert 10 Tagen nach Kenntnisnahme Beschwerde geführt
+werden.*
+§ 225bis* C. Willensvollstrecker
+1
+Die Tätigkeit des Willensvollstreckers im Erbgangsverfahren unterliegt
+der Aufsicht des Amtsgerichtspräsidenten.
+2
+Gegen Anordnungen und Unterlassungen des Willensvollstreckers (Art.
+517 und 518 ZGB1)) kann beim Amtsgerichtspräsidenten Beschwerde geführt werden. Das Verfahren richtet sich sinngemäss nach den Bestimmungen der Schweizerischen Zivilprozessordnung2) über das summarische Verfahren, wobei der Untersuchungsgrundsatz gilt.
+3
+Gegen Entscheide des Amtsgerichtspräsidenten kann beim Obergericht
+innert 10 Tagen seit der Zustellung des begründeten Entscheides Beschwerde geführt werden. Das Verfahren richtet sich sinngemäss nach den
+Bestimmungen der Schweizerischen Zivilprozessordnung3) über die Beschwerde.
+
+1)
+2)
+3)
+
+44
+
+SR 210.
+SR 272.
+SR 272.
 
 5. Vierter Teil: Das Sachenrecht
+
+211.1
+
 5.1. Erste Abteilung: Das Eigentum
 5.1.1. Achtzehnter Titel: Allgemeine Bestimmungen
 § 226
@@ -2430,21 +2565,14 @@ Art. 642 ZGB
 Nach bisheriger Übung gelten als Bestandteile eines Grundstückes insbesondere:
 a)
 die im Boden stehenden Mauern und Einfriedigungen;
-
-44
-
-211.1
 b)
-
-c)
-
 alles, was in oder an einem Gebäude erd-, mauer-, niet- oder nagelfest ist, wie die in den Boden oder in das Gebäude eingebauten
 Öfen und Herde, die zum Gebäude gehörenden Türen, Verschlüsse,
 Fenster, Vorfenster, Jalousien und Läden, die in die Wand eingelassenen Schränke, Spiegel und Bilder sowie die mit dem Gebäude baulich verbundenen Einrichtungen, wie Triebwerke (Wasserräder, Turbinen, Transmissionen, Dampfmaschinen und dergleichen), Abladeeinrichtungen, Pump- und Rührwerke, Aufzüge, Kessel, Ventilatoren
 und dergleichen;
+c)
 die einer Liegenschaft dienenden Leitungen für Wasser, Heizungen,
 Gas, Elektrizität und dergleichen.
-
 § 227
 
 B. Zugehör
@@ -2475,7 +2603,10 @@ das zum Betrieb der Hotels und der Wirtschaften notwendige Mobiliar mit Einschlu
 Art. 647 Abs. 2 Ziff. 1 ZGB*
 1
 Die Anordnung notwendiger Verwaltungshandlungen auf Begehren eines Miteigentümers erfolgt durch den Amtsgerichtspräsidenten.
-§ 227ter*2. Ausschluss von Miteigentümern
+45
+
+211.1
+§ 227ter* 2. Ausschluss von Miteigentümern
 Art. 649b ZGB
 1
 Über den Ausschluss von Miteigentümern aus der Gemeinschaft und die
@@ -2486,17 +2617,16 @@ damit verbundenen Anordnungen entscheidet das Amtsgericht.
 D. Enteignung
 I. Grundsätze
 1
-Die Enteignung kann verfügt werden, wenn zur Durchführung von Unternehmen der öffentlichen Wohlfahrt dingliche Rechte an Grundstücken, aus
-dem Grundeigentum hervorgehende Nachbarrechte und persönliche Rechte von Mietern und Pächtern des von der Enteignung betroffenen Grundstückes mangels gütlicher Verständigung nicht erworben werden können.
-45
-
-211.1
+Die Enteignung kann verfügt werden, wenn zur Durchführung von Unternehmen der öffentlichen Wohlfahrt dingliche Rechte an Grundstücken,
+aus dem Grundeigentum hervorgehende Nachbarrechte und persönliche
+Rechte von Mietern und Pächtern des von der Enteignung betroffenen
+Grundstückes mangels gütlicher Verständigung nicht erworben werden
+können.
 2
-
-Diese Rechte werden in der Regel dauernd entzogen. Eine vorübergehende Enteignung darf nur für Einrichtungen und Anlagen, die sich zur Durchführung eines Unternehmens als notwendig erweisen, gewährt werden
-und sich, vorbehältlich anderslautender Abreden, auf höchstens 5 Jahre erstrecken. In besonderen Fällen kann sie um weitere 5 Jahre verlängert werden.
+Diese Rechte werden in der Regel dauernd entzogen. Eine vorübergehende Enteignung darf nur für Einrichtungen und Anlagen, die sich zur
+Durchführung eines Unternehmens als notwendig erweisen, gewährt werden und sich, vorbehältlich anderslautender Abreden, auf höchstens 5 Jahre erstrecken. In besonderen Fällen kann sie um weitere 5 Jahre verlängert
+werden.
 § 229 II. Legitimation
-1
 Das Enteignungsrecht kann vom Staat und von den Gemeinden sowie von
 Zweckverbänden im Sinne des Gemeindegesetzes für öffentliche Unternehmen beansprucht werden.
 2
@@ -2505,11 +2635,14 @@ Enteignungsrecht nur beansprucht werden für Werke, die im Interesse des
 ganzen oder eines grossen Teils des Kantons liegen.
 3
 Für die Enteignung zu Wohnbauzwecken sowie zugunsten der Orts-, Regional- und Landesplanung bleibt die Spezialgesetzgebung vorbehalten.
-§ 230* III. Zuständigkeit
 1
+
+§ 230* III. Zuständigkeit
 Über das Enteignungsrecht beschliesst der Regierungsrat. Gegen den Beschluss kann beim Verwaltungsgericht Beschwerde geführt werden.
 2
 Das zuständige Departement verfügt den Enteignungsbann. Er ist zu befristen.
+1
+
 § 231
 
 IV. Entschädigung
@@ -2519,21 +2652,8 @@ Die Enteigneten haben Anspruch auf volle Entschädigung, die mangels
 Verständigung durch die Kantonale Schätzungskommission, im Rekursfall
 durch das Obergericht1) ausgemittelt wird.
 2
-Die Enteignungsentschädigung soll in der Regel in Geld bestehen. Anstelle der Geldleistung kann mit Zustimmung des Enteigneten ganz oder teil weise eine Sachleistung treten. Über die Pflicht zur Leistung von Realersatz
+Die Enteignungsentschädigung soll in der Regel in Geld bestehen. Anstelle der Geldleistung kann mit Zustimmung des Enteigneten ganz oder teilweise eine Sachleistung treten. Über die Pflicht zur Leistung von Realersatz
 und über den Anrechnungswert entscheiden die kantonalen Schätzungsorgane.
-3
-Trifft die Enteignung einen berufstätigen Landwirt oder Gewerbetreibenden, der zur Berufsausübung auf das zu enteignende Grundstück angewiesen ist, so soll nach Möglichkeit Realersatz geleistet werden.
-§ 232 2. Umfang
-1
-Die Entschädigung hat sich zu erstrecken auf:
-a)
-die aus dem Enteignungsbann dem Enteigneten erwachsenden Vermögensnachteile;
-b)
-den Verkehrswert des enteigneten Rechtes, inbegriffen den Minderwert der verbleibenden Rechte;
-c)
-irgendwelche dem Enteigneten in diesem Zusammenhang erwachsenden Nachteile.
-2
-Die besonderen Vorteile, die dem Enteigneten aus dem Unternehmen erwachsen, sind dabei anzurechnen.
 
 1)
 
@@ -2542,23 +2662,43 @@ Die besonderen Vorteile, die dem Enteigneten aus dem Unternehmen erwachsen, sind
 Heute das Verwaltungsgericht.
 
 211.1
+
+Trifft die Enteignung einen berufstätigen Landwirt oder Gewerbetreibenden, der zur Berufsausübung auf das zu enteignende Grundstück angewiesen ist, so soll nach Möglichkeit Realersatz geleistet werden.
+
 3
 
+§ 232 2. Umfang
+Die Entschädigung hat sich zu erstrecken auf:
+a)
+die aus dem Enteignungsbann dem Enteigneten erwachsenden
+Vermögensnachteile;
+b)
+den Verkehrswert des enteigneten Rechtes, inbegriffen den Minderwert der verbleibenden Rechte;
+c)
+irgendwelche dem Enteigneten in diesem Zusammenhang erwachsenden Nachteile.
+2
+Die besonderen Vorteile, die dem Enteigneten aus dem Unternehmen
+erwachsen, sind dabei anzurechnen.
+3
 Beträgt die Entschädigung für eine materielle Enteignung mehr als die
 Hälfte des Verkehrswertes, sind das entschädigungspflichtige Gemeinwesen und der Eigentümer berechtigt, die formelle Enteignung geltend zu
 machen. Das Verfahren richtet sich nach den §§ 228 ff hievor.*
-§ 232bis* 2a) Entschädigungsvertrag
 1
+
+§ 232bis* 2a) Entschädigungsvertrag
 Wo das Enteignungsrecht erteilt oder das Enteignungsverfahren eingeleitet ist, kommt ein schriftlicher Vertrag, der zwischen dem Enteigner und
 dem Enteigneten über die Entschädigung abgeschlossen wird, einem
 rechtskräftigen Schätzungsentscheid gleich.
-§ 233 3. Zahlung
 1
+
+§ 233 3. Zahlung
 Der zuständige Grundbuchverwalter richtet die Enteignungsentschädigung aus.
 2
 Mit der Zahlung gehen die enteigneten Rechte auf den Erwerber über.
-§ 233bis* 4. Verzicht auf die Enteignung
+
 1
+
+§ 233bis* 4. Verzicht auf die Enteignung
 Der Enteigner kann innert 60 Tagen seit Rechtskraft des Schätzungsentscheides durch schriftliche Mitteilung an den Enteigneten auf die Enteignung verzichten.
 2
 Nach der vorzeitigen Inbesitznahme (§ 235) oder der Anmeldung an das
@@ -2567,27 +2707,36 @@ Grundbuchamt ist der Verzicht nicht mehr möglich.
 Der Enteigner hat dem Enteigneten den aus dem Verzicht entstehenden
 Schaden zu ersetzen. Dieser Anspruch verjährt nach einem Jahr seit der
 Verzichterklärung.
-§ 234 V. Impropriation
+
 1
+
+§ 234 V. Impropriation
 Verbleiben nach Ausführung eines mit dem Enteignungsrecht ausgestatteten Werkes dem Enteigner Landabschnitte, die für sich allein nicht verwertbar sind, so können die Eigentümer der anstossenden Grundstücke
 durch Beschluss des Regierungsrates verpflichtet werden, diese Parzellen
 zu übernehmen, sofern sie dadurch nicht unangemessen belastet werden.
-§ 235* VI. Vorzeitiger Besitzesübergang
+
 1
+
+§ 235* VI. Vorzeitiger Besitzesübergang
 Nach Einleitung des Schätzungsverfahrens kann die Schätzungskommission dem Enteigner zur Vermeidung von Verzögerungen die vorzeitige Inbesitznahme bewilligen.
-2
-Sie hat vorher die Betroffenen anzuhören und die für die Bewertung erheblichen Tatsachen festzustellen.
-3
-Sie kann die Inbesitznahme von der Leistung einer von ihr festzusetzen den Sicherheit abhängig machen.
-4
-Im Verfahren vor dem Verwaltungsgericht ist dessen Präsident für die Bewilligung zuständig.
-5
-Der Enteigner hat die Entschädigung vom Zeitpunkt der Inbesitznahme
-an zu verzinsen.
+
+1
 
 47
 
 211.1
+Sie hat vorher die Betroffenen anzuhören und die für die Bewertung
+erheblichen Tatsachen festzustellen.
+3
+Sie kann die Inbesitznahme von der Leistung einer von ihr festzusetzenden Sicherheit abhängig machen.
+4
+Im Verfahren vor dem Verwaltungsgericht ist dessen Präsident für die
+Bewilligung zuständig.
+5
+Der Enteigner hat die Entschädigung vom Zeitpunkt der Inbesitznahme
+an zu verzinsen.
+2
+
 § 236 VII. Rückübertragung
 1
 Der Enteignete oder seine Erben sind berechtigt, vom Enteigner die
@@ -2616,7 +2765,7 @@ Behörde, die die Enteignung bewilligt hat1).
 1. Grundsatz
 1
 Kommt eine öffentlich-rechtliche Eigentumsbeschränkung einer Enteignung (Tatbestand der materiellen Enteignung) gleich, hat das Gemeinwesen, das sie angeordnet hat, Entschädigung zu leisten.
-§ 237bis*2. Entschädigung
+§ 237bis* 2. Entschädigung
 1
 Die Entschädigung ist nach dem Verkehrswert festzulegen, den das belastete Grundstück im Zeitpunkt des Inkrafttretens der Eigentumsbeschränkung hat.
 2
@@ -2625,7 +2774,16 @@ Die Eigentümer sind einzeln oder durch Publikation auf diesen Zeitpunkt
 hinzuweisen.
 3
 Im übrigen gelten die §§ 231-233bis sinngemäss.
+1)
+
+48
+
+Heute das Verwaltungsgericht; vgl. § 48 Absatz 1 litera d GO.
+
 § 238* …
+
+211.1
+
 § 239 X. Verordnung und Schätzungsreglement
 1
 Über das Enteignungsverfahren wird vom Kantonsrat eine Verordnung
@@ -2634,13 +2792,6 @@ erlassen.
 Im Rahmen dieser Verordnung erlässt das Obergericht ein Reglement
 über das Verfahren vor der Kantonalen Schätzungskommission und dem
 Obergericht.
-1)
-
-48
-
-Heute das Verwaltungsgericht; vgl. § 48 Absatz 1 litera d GO.
-
-211.1
 § 240
 
 E. Heimatschutz
@@ -2648,8 +2799,7 @@ I. Altertümer- und Kunstschutz
 1
 Der Regierungsrat ist berechtigt, Massnahmen zur Erhaltung und gegen
 die Veräusserung von Altertümern, Kunstgegenständen und historischen
-Urkunden zu treffen, die für den Kanton oder Teile davon von besonderem
-kulturhistorischem Werte sind.
+Urkunden zu treffen, die für den Kanton oder Teile davon von besonderem kulturhistorischem Werte sind.
 2
 Veräusserungen, die entgegen seinen Anordnungen getroffen werden,
 sind nichtig.
@@ -2680,12 +2830,18 @@ Art. 662 ZGB
 1
 Die amtliche Auskündung einer ausserordentlichen Ersitzung wird vom
 Amtsgerichtspräsidenten angeordnet.
-2
+
+49
+
+211.1
 Die Eintragung der ausserordentlichen Ersitzung im Grundbuch erfolgt,
 sofern keine Einsprache dagegen erhoben worden ist, aufgrund einer Verfügung des Amtsgerichtspräsidenten.
 3
 Über Einsprachen entscheidet der Amtsgerichtspräsident. Bei Abweisung
 ordnet er die Eintragung im Grundbuch an.
+
+2
+
 § 246
 
 C. Öffentliche Sachen
@@ -2695,18 +2851,15 @@ Die öffentlichen Sachen, wie Strassen, Plätze und Gewässer, stehen im
 Eigentum des Kantons oder der Gemeinden.
 2
 Der Gemeingebrauch an diesen öffentlichen Sachen wird gewährleistet.
-49
-
-211.1
 3
-
 Der Eigentümer bewilligt die über den Gemeingebrauch hinausgehenden
 Benutzungen der öffentlichen Sachen. Er kann die Erteilung einer Erlaubnis zum gesteigerten Gemeingebrauch oder einer Verleihung (Konzession)
 zur Sondernutzung aus Gründen des öffentlichen Wohles verweigern oder
 an Bedingungen, Auflagen und Befristungen knüpfen.
 4
 Ist der Kanton Eigentümer, so wird die Bewilligung vom zuständigen Departement, ist die Gemeinde Eigentümerin, vom Gemeinderat erteilt. Die
-Spezialgesetzgebung oder die Gemeindeordnung können eine andere Instanz als zuständig erklären.*
+Spezialgesetzgebung oder die Gemeindeordnung können eine andere
+Instanz als zuständig erklären.*
 5.1.2.2. Zweiter Abschnitt: Inhalt und Beschränkung des Grundeigentums
 § 247
 
@@ -2714,11 +2867,11 @@ A. Regale
 I. Arten
 1
 Jagd, Fischerei und Bergbau sind Regale.
+
 § 248 II. Bergbauregal
 1
 Das Bergbauregal umfasst das Recht des Staates zum Aufsuchen und zur
-Gewinnung der im Erdinnern liegenden nutzbaren Mineralien und Fossilien, zu deren Ausbeutung erfahrungsgemäss bergbautechnische Vorkehren
-erforderlich sind, ferner das Recht zur Fassung und Nutzung der mineralhaltigen Quellen.
+Gewinnung der im Erdinnern liegenden nutzbaren Mineralien und Fossilien, zu deren Ausbeutung erfahrungsgemäss bergbautechnische Vorkehren erforderlich sind, ferner das Recht zur Fassung und Nutzung der mineralhaltigen Quellen.
 2
 Dieses Regal wird durch besondere Gesetzgebung geordnet.
 § 249* …
@@ -2738,29 +2891,29 @@ die Kosten der Vermarkung tragen die Grundeigentümer;
 b)
 die Kosten für die Nachführung der amtlichen Vermessung trägt
 jene Person oder Behörde, die sie verursacht, soweit diese bestimmbar ist;
+50
+
 c)
+
+211.1
+
 die nach Abzug der Bundesbeiträge verbleibenden übrigen Kosten
 der amtlichen Vermessung trägt der Kanton.
 3
 Der Regierungsrat regelt die Vermarkung und die amtliche Vermessung,
 die Erstellung des Basisplans, die Vermarkung der Hoheitsgrenzen, die
 Nachführung der amtlichen Vermessung und die geografischen Namen in
-einer Verordnung. Er kann auch die Zuständigkeiten und Verfahren regeln.
-Er kann den Nachführungsgeometer oder die Nachführungsgeometerin als
-Vermessungsbehörde bezeichnen, welche über Einsprachen gegen die amtliche Vermessung entscheidet. Gegen solche Entscheide kann beim zuständigen Departement Beschwerde erhoben werden.*
-
-50
-
-211.1
+einer Verordnung. Er kann auch die Zuständigkeiten und Verfahren regeln. Er kann den Nachführungsgeometer oder die Nachführungsgeometerin als Vermessungsbehörde bezeichnen, welche über Einsprachen gegen
+die amtliche Vermessung entscheidet. Gegen solche Entscheide kann beim
+zuständigen Departement Beschwerde erhoben werden.*
 4
-
-Der Regierungsrat kann die Ausführung von Arbeiten der amtlichen Vermessung patentierten und im Geometerregister eingetragenen IngenieurGeometerinnen und Ingenieur-Geometern sowie qualifizierten Vermessungsfachleuten übertragen.*
+Der Regierungsrat kann die Ausführung von Arbeiten der amtlichen
+Vermessung patentierten und im Geometerregister eingetragenen Ingenieur-Geometerinnen und Ingenieur-Geometern sowie qualifizierten Vermessungsfachleuten übertragen.*
 5
 Der Nachführungsgeometer kann die Rechnung für Kosten und Kostenvorschuss für gesetzlich vorgeschriebene Arbeiten als Verfügung erlassen.
 Gegen die Verfügung kann beim zuständigen Departement Beschwerde
-erhoben werden. Rechtskräftige Verfügungen des Nachführungsgeometers
-stehen vollstreckbaren gerichtlichen Urteilen gleich; der Nachführungsgeometer kann hierfür das gesetzliche Pfandrecht nach § 283 litera a geltend
-machen.*
+erhoben werden. Rechtskräftige Verfügungen des Nachführungsgeometers stehen vollstreckbaren gerichtlichen Urteilen gleich; der Nachführungsgeometer kann hierfür das gesetzliche Pfandrecht nach § 283 litera a
+geltend machen.*
 6
 …*
 § 250bis* …
@@ -2776,14 +2929,21 @@ vorgeschriebenen Abstände von der nachbarlichen Grundstückgrenze und
 vom Strassengebiet sowie von Plätzen und Gewässern einhalten.
 § 252* …
 § 253 b) Schädliche Anlagen
-1
 Anlagen, die auf die Umgebung einen schädigenden Einfluss ausüben,
-dürfen, vorbehältlich der Bestimmungen der Baugesetzgebung, nur in einem Abstand von wenigstens 2 Metern der Anlagen von der Grenze errichtet werden. Der Eigentümer hat überdies seinem Grundstück die nötigen
-Vorkehren zur Vermeidung von Schaden zu treffen.
-§ 254 2. Vorbehalt anderer Vorschriften
+dürfen, vorbehältlich der Bestimmungen der Baugesetzgebung, nur in
+einem Abstand von wenigstens 2 Metern der Anlagen von der Grenze errichtet werden. Der Eigentümer hat überdies auf seinem Grundstück die
+nötigen Vorkehren zur Vermeidung von Schaden zu treffen.
+
 1
+
+§ 254 2. Vorbehalt anderer Vorschriften
 Vorbehalten bleiben die Bestimmungen der Bau- und Strassengesetzgebung und der Baureglemente, Bebauungspläne und Polizeivorschriften der
 Gemeinden.
+1
+
+51
+
+211.1
 § 255
 
 II. Anpflanzungen
@@ -2796,18 +2956,13 @@ Strassen eingehalten werden.
 2
 Bei Zuwiderhandlung kann innert 3 Jahren die Wegschaffung der Bäume
 verlangt werden.
-
-51
-
-211.1
 § 256
 
 2. Waldungen
 a) Neuanpflanzungen und Verjüngungen
 1
-Mangels abweichender Vereinbarung ist bei Neuanpflanzungen von Waldungen von dem offenen Lande des Nachbarn ein Abstand von wenigstens
-5 Metern und, wenn die Anpflanzungen auf der Südseite geschehen, von
-wenigstens 9 Metern zu beachten.
+Mangels abweichender Vereinbarung ist bei Neuanpflanzungen von
+Waldungen von dem offenen Lande des Nachbarn ein Abstand von wenigstens 5 Metern und, wenn die Anpflanzungen auf der Südseite geschehen, von wenigstens 9 Metern zu beachten.
 2
 Die nämlichen Bestimmungen gelten für Waldungen, die an öffentlichen
 Strassen angelegt werden.
@@ -2818,8 +2973,7 @@ von der Grenze beachtet werden.
 § 257 b) Bestehende Waldungen
 1
 Bei Strassen I. und II. Klasse können die Eigentümer angrenzender, bereits
-bestehender Waldungen durch das Bau- und Justizdepartement 1) verpflichtet werden, im Rahmen der in § 256 genannten Abstände für eine angemessene Durchlichtung zu sorgen, soweit dies im Interesse der Verkehrssicherheit oder des Strassenunterhaltes notwendig ist. Zuständig zur Anordnung ist bei Kantonsstrassen das Bau- und Justizdepartement und bei
-Gemeidestrassen der Gemeinderat.*
+bestehender Waldungen durch das Bau- und Justizdepartement1) verpflichtet werden, im Rahmen der in § 256 genannten Abstände für eine angemessene Durchlichtung zu sorgen, soweit dies im Interesse der Verkehrssicherheit oder des Strassenunterhaltes notwendig ist. Zuständig zur Anordnung ist bei Kantonsstrassen das Bau- und Justizdepartement und bei Gemeidestrassen der Gemeinderat.*
 2
 Der Strasseneigentümer hat für allfälligen Schaden eine Entschädigung
 zu entrichten, die mangels Einigung im Schätzungsverfahren festgelegt
@@ -2831,20 +2985,6 @@ Art. 691 und 693 ZGB
 1
 Über den Anspruch auf Durchleitung und Verlegung der Leitungen entscheidet der Amtsgerichtspräsident, soweit nicht das Enteignungsrecht
 massgebend ist.
-§ 259
-
-IV. Betreten des Nachbargrundstücks
-Art. 695 ZGB
-1. Zum Zwecke des Unterhalts
-1
-Der Eigentümer muss sich das Betreten oder die vorübergehende Benützung seines Bodens gefallen lassen, wenn der Nachbar dieses Recht unbedingt in Anspruch nehmen muss, um ein Gebäude zu errichten oder zu unterhalten, an der Grenze gelegene Brunnen, Dünger-, Jauche- und Abtrittgruben und ähnliche Anlagen zu reinigen oder wieder herzustellen, Grenzmauern instand zu stellen und an der Grenze stehende Grünhecken zuzuschneiden.
-2
-Der Nachbar, der von diesem Rechte Gebrauch machen will, hat den
-Eigentümer vorzeitig zu benachrichtigen.
-3
-Er haftet ihm für allen Schaden.
-4
-…*
 
 1)
 
@@ -2852,16 +2992,37 @@ Er haftet ihm für allen Schaden.
 
 Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
 
+§ 259
+
 211.1
-§ 260 2. Tret- und Radwenderecht
+
+IV. Betreten des Nachbargrundstücks
+Art. 695 ZGB
+1. Zum Zwecke des Unterhalts
 1
-Wo das Tret- oder das Radwenderecht in Geltung steht, ist der Berechtigte befugt, auf das Grundstück seines Nachbarn so weit hinauszutreten
-oder hinauszufahren, als zur Ausübung des Rechtes erforderlich ist und dadurch die Kulturen des Nachbarn nicht wesentlich Schaden leiden. Für den
-Traktorenbetrieb beschränken sich diese Rechte auf das Pflügen der Grenzfurchen. Für Schaden, der durch übermässige oder ordnungswidrige Ausübung dieses Rechtes entsteht, hat der Berechtigte Ersatz zu leisten.
+Der Eigentümer muss sich das Betreten oder die vorübergehende Benützung seines Bodens gefallen lassen, wenn der Nachbar dieses Recht unbedingt in Anspruch nehmen muss, um ein Gebäude zu errichten oder zu
+unterhalten, an der Grenze gelegene Brunnen, Dünger-, Jauche- und Abtrittgruben und ähnliche Anlagen zu reinigen oder wieder herzustellen,
+Grenzmauern instand zu stellen und an der Grenze stehende Grünhecken
+zuzuschneiden.
+2
+Der Nachbar, der von diesem Rechte Gebrauch machen will, hat den Eigentümer vorzeitig zu benachrichtigen.
+3
+Er haftet ihm für allen Schaden.
+4
+…*
+§ 260 2. Tret- und Radwenderecht
+Wo das Tret- oder das Radwenderecht in Geltung steht, ist der Berechtigte befugt, auf das Grundstück seines Nachbarn so weit hinauszutreten oder hinauszufahren, als zur Ausübung des Rechtes erforderlich ist und
+dadurch die Kulturen des Nachbarn nicht wesentlich Schaden leiden. Für
+den Traktorenbetrieb beschränken sich diese Rechte auf das Pflügen der
+Grenzfurchen. Für Schaden, der durch übermässige oder ordnungswidrige
+Ausübung dieses Rechtes entsteht, hat der Berechtigte Ersatz zu leisten.
 2
 …*
 3
 Der Kantonsrat kann das Tret- und Radwenderecht einzeln oder zusammen längs der Strassen I. und II. Klasse aufheben.
+
+1
+
 § 261
 
 V. Holzlass (Riese)
@@ -2875,7 +3036,8 @@ VI. Einfriedigungen
 Art. 697 ZGB
 1
 Wenn der Eigentümer sein Grundstück als Weide benützt, so hat er zum
-Schutze der Nachbargrundstücke die erforderlichen Einfriedigungen zu erstellen und zu unterhalten.
+Schutze der Nachbargrundstücke die erforderlichen Einfriedigungen zu
+erstellen und zu unterhalten.
 2
 Den Strassen, Wegen und Fusswegen entlang darf ein Grundstück mit
 Stacheldraht oder andern Einrichtungen nur eingefriedigt werden, wenn
@@ -2890,6 +3052,9 @@ von Einfriedigungen längs öffentlichen Strassen besondere Vorschriften
 aufstellen.
 4
 Die besonderen strassenpolizeilichen Vorschriften bleiben vorbehalten.
+53
+
+211.1
 § 263
 
 E. Betreten von Wald und Weide
@@ -2907,10 +3072,6 @@ nicht eingefriedigt sind, sowie eingefriedigte Weiden betreten.
 …*
 3
 Der vermeidbare Schaden ist zu ersetzen.
-
-53
-
-211.1
 § 265
 
 G. Öffentlich-rechtliche Beschränkungen
@@ -2921,8 +3082,10 @@ haben den nötigen Reck- oder Schifferweg unentgeltlich einzuräumen.
 § 266* II. Vermessungszeichen
 Artikel 702 ZGB
 1
-Die Nachführung und Verwaltung der Lage- und Höhenfixpunkte sind Sache des Kantons. Werden sie durch eine Nachführung der amtlichen Ver messung verursacht, sind sie Sache jener Person oder Behörde, welche die
-Nachführung veranlasst hat.
+Die Nachführung und Verwaltung der Lage- und Höhenfixpunkte sind
+Sache des Kantons. Werden sie durch eine Nachführung der amtlichen
+Vermessung verursacht, sind sie Sache jener Person oder Behörde, welche
+die Nachführung veranlasst hat.
 2
 Der Regierungsrat regelt die Nachführung und Verwaltung der Vermessungsfixpunkte in einer Verordnung.
 § 267* III. Öffentliche und private Leitungen
@@ -2949,7 +3112,12 @@ abzuverdienen.
 4
 Vorbehalten bleibt die Gesetzgebung über das Bauwesen, den Wasserbau
 und über die Forst- und Landwirtschaft.
-§ 268bis*H. Stockwerkeigentum
+
+54
+
+211.1
+
+§ 268bis* H. Stockwerkeigentum
 Richterliche Zuständigkeit bei Streitigkeiten
 Art. 712 a-t ZGB
 1
@@ -2964,10 +3132,6 @@ c)
 für die Bestellung des Verwalters nach Artikel 712q Absatz 2 ZGB;
 d)
 für die Abberufung des Verwalters nach Artikel 712 r Absatz 3 ZGB.
-
-54
-
-211.1
 5.1.3. Zwanzigster Titel: Das Fahrniseigentum
 § 269
 
@@ -2977,20 +3141,24 @@ A. Fundanzeige und Bewilligung zur Versteigerung*
 1
 Zur Entgegennahme von Fundanzeigen ist ausser der Polizei der Gemeindepräsident zuständig.
 2
-Beim Gemeindepräsidenten ist auch die Bewilligung zur Versteigerung einer gefundenen Sache nachzusuchen.
+Beim Gemeindepräsidenten ist auch die Bewilligung zur Versteigerung
+einer gefundenen Sache nachzusuchen.
 § 270 B. Amtlich aufbewahrte Fundgegenstände
 1
-Fundgegenstände, die von der Polizei oder von der Gemeinde zur Aufbewahrung entgegengenommen werden, sind nach Ablauf der in Artikel 722
-ZGB genannten fünfjährigen Frist dem Finder herauszugeben. Ist der Fundgegenstand nach Artikel 721 Absatz 2 ZGB vor Ablauf dieser Frist versteigert worden, so ist dem Finder nach 5 Jahren der Erlös herauszugeben.
+Fundgegenstände, die von der Polizei oder von der Gemeinde zur Aufbewahrung entgegengenommen werden, sind nach Ablauf der in Artikel
+722 ZGB genannten fünfjährigen Frist dem Finder herauszugeben. Ist der
+Fundgegenstand nach Artikel 721 Absatz 2 ZGB vor Ablauf dieser Frist versteigert worden, so ist dem Finder nach 5 Jahren der Erlös herauszugeben.
 2
 Ist der Finder nicht bekannt oder verzichtet er auf seine Rechte, so ist der
-Fundgegenstand nach Anordnung des Polizeikommandos oder des
-Gemeindepräsidenten zu versteigern.
+Fundgegenstand nach Anordnung des Polizeikommandos oder des Gemeindepräsidenten zu versteigern.
 3
 Der Regierungsrat regelt das bei der Verwertung amtlich aufbewahrter
 Fundgegenstände einzuhaltende Verfahren und die Verwendung des vom
 Finder nicht beanspruchten Erlöses.
 
+55
+
+211.1
 5.2. Zweite Abteilung: Die beschränkten dinglichen
 Rechte
 5.2.1. Einundzwanzigster Titel: Die Dienstbarkeiten und
@@ -3016,12 +3184,7 @@ B. Weidrechte
 Art. 740 ZGB
 1
 Weidrechte können vom Belasteten gegen Entschädigung abgelöst werden.
-
-55
-
-211.1
 2
-
 Wenn bei mehreren Weidrechten die Mehrheit der Belasteten oder die
 Eigentümer des grösseren Teiles des belasteten Landes die Ablösung verlangen, ist diese Erklärung auch für die anderen verbindlich.
 5.2.1.2. Zweiter Abschnitt: Nutzniessung und andere Dienstbarkeiten
@@ -3030,7 +3193,9 @@ Eigentümer des grösseren Teiles des belasteten Landes die Ablösung verlangen,
 A. Sicherstellung des Eigentümers durch den Nutzniesser
 Art. 760-762 ZGB
 1
-Über die Sicherstellungsansprüche des Eigentümers gegenüber dem Nutzniesser und über die Anordnung der Beistandschaft entscheidet der Amtsgerichtspräsident.
+Über die Sicherstellungsansprüche des Eigentümers gegenüber dem
+Nutzniesser und über die Anordnung der Beistandschaft entscheidet der
+Amtsgerichtspräsident.
 § 274
 
 B. Inventaraufnahme bei Nutzniessung
@@ -3046,7 +3211,13 @@ Art. 766 ZGB
 Über die Liquidation des Nutzniessungsvermögens und die Befreiung des
 Nutzniessers von der Zinspflicht entscheidet der Amtschreiber.
 § 276* …
+
+56
+
 5.2.1.3. Dritter Abschnitt: Die Grundlasten
+
+211.1
+
 § 277
 
 A. Schätzung
@@ -3059,9 +3230,9 @@ Organe der Katasterschätzung zuständig.
 B. Öffentlich-rechtliche
 Art. 784 ZGB
 1
-Die Verpflichtungen zum Unterhalt von Werken einer Bodenverbesserung
-und Güterzusammenlegung oder von Anlagen auf öffentlichem oder privatem Grund bilden öffentlich-rechtliche Grundlasten, die ohne Eintrag im
-Grundbuch bestehen.
+Die Verpflichtungen zum Unterhalt von Werken einer Bodenverbesserung und Güterzusammenlegung oder von Anlagen auf öffentlichem oder
+privatem Grund bilden öffentlich-rechtliche Grundlasten, die ohne Eintrag
+im Grundbuch bestehen.
 5.2.2. Zweiundzwanzigster Titel: Das Grundpfand
 5.2.2.1. Erster Abschnitt: Allgemeine Bestimmungen
 § 279
@@ -3072,9 +3243,6 @@ Art. 795 ZGB
 Die Vereinbarung, dass der Schuldner, der mit der Zahlung von Zinsen im
 Rückstand ist, höhere Zinsen entrichten soll, ist nichtig. Vorbehalten bleibt
 die Forderung von Verzugszinsen.
-56
-
-211.1
 § 280* B. Unverpfändbarkeit von Verwaltungsvermögen
 Art. 796 ZGB
 1
@@ -3088,8 +3256,8 @@ Art. 808 Abs. 1 und 2, 809-811 ZGB
 Vermindert der Eigentümer den Wert der Pfandsache, so kann der Amtsgerichtspräsident ihm jede weitere schädliche Einwirkung untersagen und
 den Gläubiger ermächtigen, die zweckdienlichen Vorkehren zu treffen.
 2
-Über die Sicherungsansprüche des Gläubigers bei eingetretener oder drohender Wertverminderung und bei Abtrennung kleiner Stücke entscheidet
-der Amtsgerichtspräsident.
+Über die Sicherungsansprüche des Gläubigers bei eingetretener oder
+drohender Wertverminderung und bei Abtrennung kleiner Stücke entscheidet der Amtsgerichtspräsident.
 5.2.2.2. Zweiter Abschnitt: Die Grundpfandverschreibung
 § 282
 
@@ -3098,6 +3266,10 @@ Art. 792, 833, 846 und 852 ZGB*
 1
 Die Verteilung der Pfandhaft bei Veräusserung eines Teiles des mit einem
 Grundpfand belasteten Grundstückes oder eines von mehreren verpfändeten Grundstücken desselben Eigentümers oder bei Zerstückelung des Unterpfandes wird, wenn sich die Beteiligten nicht einigen, durch den Amtschreiber vorgenommen.
+
+57
+
+211.1
 § 283* B. Gesetzliche Pfandrechte des kantonalen Rechtes
 I. Ohne Eintragung
 Art. 836 Abs. 2 ZGB
@@ -3107,32 +3279,26 @@ Nach kantonalem Recht entsteht mit Fälligkeit der zugrunde liegenden
 Forderung ohne Eintragung in das Grundbuch ein gesetzliches Pfandrecht,
 das jeder eingetragenen Belastung vorgeht:*
 a)*
-zugunsten des Staates für die Handänderungssteuer 1), die staatlichen Verurkundungs- und Grundbuchgebühren sowie für die Kosten
+zugunsten des Staates für die Handänderungssteuer1), die staatlichen Verurkundungs- und Grundbuchgebühren sowie für die Kosten
 der Grundbuchvermessung und der Katasterschätzung;
 b)
 zugunsten der Gemeinden und ihrer Wasserversorgungsunternehmen für den letzten verfallenen Jahreswasserzins;
 c)
 in den von der Spezialgesetzgebung bezeichneten Fällen.
 § 283bis* 2. Verfahren
-1
 Entstehen gesetzliche Pfandrechte im Betrag von über 1000 Franken nach
-§ 283 ohne Eintragung im Grundbuch und werden sie nicht innert vier Monaten nach der Fälligkeit der zugrunde liegenden Forderung, spätestens
-jedoch innert zwei Jahren seit der Entstehung der Forderung in das Grundbuch eingetragen, so können sie nach Ablauf der Eintragungsfrist Dritten,
-die sich in gutem Glauben auf das Grundbuch verlassen, nicht mehr entgegengehalten werden.
+§ 283 ohne Eintragung im Grundbuch und werden sie nicht innert vier
+Monaten nach der Fälligkeit der zugrunde liegenden Forderung, spätestens jedoch innert zwei Jahren seit der Entstehung der Forderung in das
+Grundbuch eingetragen, so können sie nach Ablauf der Eintragungsfrist
+Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, nicht
+mehr entgegengehalten werden.
 2
 Das Begehren um Eintragung ist von der zuständigen Behörde an das
 Grundbuchamt zu richten.
-
-1)
-
-Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185.
-
-57
-
-211.1
 3
-
 Besondere Verfahrensvorschriften der Spezialgesetzgebung bleiben vorbehalten.
+1
+
 § 284
 
 II. Mit Eintragung
@@ -3155,6 +3321,15 @@ e)*
 zugunsten der Flurgenossenschaften für die Kostenanteile von Bodenverbesserungen nach § 268;
 f)*
 in den von der Spezialgesetzgebung bezeichneten Fällen.
+
+1)
+
+58
+
+Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185.
+
+211.1
+
 § 285 2. Rang und Verfahren
 1
 Das Pfandrecht nach § 284 folgt im Range den gesetzlichen Pfandrechten
@@ -3176,10 +3351,6 @@ Der Amtsgerichtspräsident entscheidet, ob der Eigentümer für die angemeldete 
 § 288* …
 § 289* …
 § 290* …
-
-58
-
-211.1
 § 291
 
 III. Zahlungsort
@@ -3202,8 +3373,13 @@ Art. 885 ZGB
 1
 Geldinstitute und Genossenschaften, die sich mit der gewerbsmässigen
 Bestellung von Pfandrechten an Vieh ohne Übertragung des Besitzes befassen wollen, bedürfen hiezu der Bewilligung des Regierungsrates.
-2
+59
+
+211.1
 Das Verschreibungsprotokoll wird durch den Betreibungsbeamten geführt.
+
+2
+
 5.2.3.2. Dritter Abschnitt: Das Versatzpfand
 § 295
 
@@ -3219,10 +3395,6 @@ I. Öffentliche Grundstücke
 Art. 944 Abs. 1 ZGB
 1
 Die nicht im Privateigentum stehenden und die dem öffentlichen Gebrauche dienenden Grundstücke sind in das Grundbuch aufzunehmen.
-
-59
-
-211.1
 § 296
 
 II. Grundbuch je Gemeinde
@@ -3254,9 +3426,16 @@ Die Geschäftsführung der Grundbuchämter unterliegt der Aufsicht des
 Obergerichtes.
 2
 Gegen eine vom Grundbuchamt erlassene Verfügung kann innert 30 Tagen seit Zustellung Beschwerde beim Obergericht erhoben werden.*
-3
-Das Beschwerdeverfahren richtet sich unter Vorbehalt abweichender Vorschriften des Bundesrechts nach den Bestimmungen des Verwaltungsrechtspflegegesetzes vom 15. November 1970 1) über das Verfahren vor den
+
+60
+
+211.1
+
+Das Beschwerdeverfahren richtet sich unter Vorbehalt abweichender Vorschriften des Bundesrechts nach den Bestimmungen des Verwaltungsrechtspflegegesetzes vom 15. November 19701) über das Verfahren vor den
 Verwaltungsgerichtsbehörden.*
+
+3
+
 § 299
 
 D. Anmerkung öffentlich-rechtlicher Beschränkungen
@@ -3264,28 +3443,23 @@ Art. 962 ZGB*
 1
 Öffentlich-rechtliche Eigentumsbeschränkungen, die nach Gesetz oder
 Verordnung durch die zuständige Behörde des Staates oder der Gemeinde
-verfügt werden, insbesondere Bedingungen und Auflagen, die an eine Bewilligung oder an einen Beitrag des Staates oder der Gemeinde geknüpft
-werden, können auf Begehren der Behörde im Grundbuch angemerkt werden.
+verfügt werden, insbesondere Bedingungen und Auflagen, die an eine
+Bewilligung oder an einen Beitrag des Staates oder der Gemeinde geknüpft werden, können auf Begehren der Behörde im Grundbuch angemerkt werden.
 2
-Eine für ein bestimmtes Grundstück verfügte öffentlich-rechtliche
-Eigentumsbeschränkung, die dem Eigentümer eine dauerhafte Nutzungsoder Verfügungsbeschränkung oder grundstücksbezogene Pflicht auferlegt, ist im Grundbuch anzumerken.*
+Eine für ein bestimmtes Grundstück verfügte öffentlich-rechtliche Eigentumsbeschränkung, die dem Eigentümer eine dauerhafte Nutzungs- oder
+Verfügungsbeschränkung oder grundstücksbezogene Pflicht auferlegt, ist
+im Grundbuch anzumerken.*
 § 300
 
 E. Anmeldung von Amtes wegen
 Art. 963 ZGB
 1
 In den Fällen, in welchen der Amtschreiber die öffentliche Beurkundung
-vornimmt, gilt die Beurkundung, falls nicht ausdrücklich etwas anderes bestimmt ist, zugleich als Anmeldung der Eintragung.
+vornimmt, gilt die Beurkundung, falls nicht ausdrücklich etwas anderes
+bestimmt ist, zugleich als Anmeldung der Eintragung.
 2
 Werden vom Amtschreiber oder einer andern Urkundsperson Beurkundungen vorgenommen, die eine Eintragung im Grundbuch eines andern
 Grundbuchamtes erheischen, so nimmt der Amtschreiber von Amtes wegen die Eintragung beim andern Grundbuchamt vor.*
-1)
-
-60
-
-BGS 124.11
-
-211.1
 § 301
 
 F. Vorläufige Eintragung auf richterlichen Befehl
@@ -3295,13 +3469,19 @@ Für die Anordnung vorläufiger Eintragungen ist der Amtsgerichtspräsident zust
 § 302* …
 § 303 H. Amtliche Schätzung der Grundstücke
 1
-Die amtliche Schätzung der Grundstücke kann auf Anordnung des
-Kantonsrates revidiert werden.
+Die amtliche Schätzung der Grundstücke kann auf Anordnung des Kantonsrates revidiert werden.
 2
 Der Regierungsrat kann bei Änderung der Verhältnisse die Revision der
 Schätzung im einzelnen Falle von Amtes wegen oder auf Verlangen der
 Gemeinde oder des Eigentümers anordnen.
 
+1)
+
+BGS 124.11
+
+61
+
+211.1
 6. Fünfter Teil: Das Obligationenrecht
 6.1. Erste Abteilung: Allgemeine Bestimmungen
 6.1.1. Erster Abschnitt: Die Wirkung der Obligationen (Zweiter Titel
@@ -3317,7 +3497,8 @@ Für die Fristansetzung zur Sicherheitsleistung im Falle der Zahlungsunfähigkei
 II. Hinterlegung und Verkauf der geschuldeten Sache
 Art. 92 und 93 OR
 1
-Den Ort der Hinterlegung der geschuldeten Sache bei Verzug des Gläubigers und bei anderer Verhinderung der Erfüllung, namentlich bei Ungewissheit darüber, wem die Forderung zusteht, bestimmt der Amtsgerichtspräsident; diesem steht auch die Erteilung der Bewilligung zum Verkauf nach Artikel 93 OR zu.
+Den Ort der Hinterlegung der geschuldeten Sache bei Verzug des Gläubigers und bei anderer Verhinderung der Erfüllung, namentlich bei Ungewissheit darüber, wem die Forderung zusteht, bestimmt der Amtsgerichtspräsident; diesem steht auch die Erteilung der Bewilligung zum Verkauf
+nach Artikel 93 OR zu.
 2
 …*
 § 306
@@ -3328,10 +3509,6 @@ Art. 107 Abs. 1 OR
 1
 Für die Ansetzung einer Frist zur nachträglichen Erfüllung im Falle des
 Verzuges des Schuldners bei einem zweiseitigen Vertrag ist der Amtsgerichtspräsident zuständig.
-
-61
-
-211.1
 6.1.2. Zweiter Abschnitt: Die Abtretung von Forderungen und die
 Schuldübernahme (Fünfter Titel des OR)
 § 307
@@ -3341,7 +3518,13 @@ Art. 175 Abs. 3 OR
 1
 Über die Sicherheitsleistung des neuen Schuldners im Falle der Schuldübernahme entscheidet der Amtsgerichtspräsident.
 
-6.2. Zweite Abteilung: Die einzelnen Vertragsverhältnisse
+62
+
+6.2. Zweite Abteilung: Die einzelnen
+Vertragsverhältnisse
+
+211.1
+
 6.2.1. Erster Abschnitt: Kauf und Tausch (Sechster Titel des OR)
 § 308
 
@@ -3360,18 +3543,13 @@ und Verkauf
 Art. 204 OR
 1
 Bei Bemängelung der von einem andern Ort übersandten Sache ist für die
-Feststellung des Tatbestandes der Amtsgerichtspräsident, für die Mitwirkung beim Verkauf im Falle schnellen Verderbens der Friedensrichter
-zuständig.
+Feststellung des Tatbestandes der Amtsgerichtspräsident, für die Mitwirkung beim Verkauf im Falle schnellen Verderbens der Friedensrichter zuständig.
 § 310
 
 III. Zechschulden, Nichtklagbarkeit, Regel und Ausnahmen
 Art. 186 OR
 1
 Forderungen für Wirtszeche und Forderungen aus dem Kleinverkauf geistiger Getränke sind nach Ablauf von 30 Tagen nicht mehr klagbar; ausgenommen sind die Forderungen für Gastmähler und an logierende Durchreisende sowie an Pensionäre.
-
-62
-
-211.1
 § 311
 
 1)
@@ -3387,14 +3565,23 @@ von Verträgen, die ein Kaufs- oder ein Rückkaufsrecht über Grundstücke
 begründen, erfolgt ausschliesslich durch den nach § 5 zuständigen Amtschreiber. Für Vorverträge von Kaufverträgen durch Notare bleibt § 5 vorbehalten.*
 2
 …*
+
+1)
+
+Aufgehoben durch Art. 227 a-i OR.
+
+63
+
+211.1
 § 313 II. Veröffentlichung
-1
 Jeder Kauf-, Tausch- oder Schenkungsvertrag über ein Grundstück ist vom
 Amtschreiber unter Angabe des Namens des Verkäufers und des Käufers
 sowie der Bezeichnung des Grundstückes in der nächsten Nummer des
-Amtsblattes zu veröffentlichen, sofern nicht wichtige öffentliche Interessen
-eine Veröffentlichung als unerwünscht erscheinen lassen und soweit es sich
-nicht um Kaufverträge handelt, die lediglich zufolge Anlage oder Veränderung von Strassen, Wegen, Kanälen und dergleichen notwendig werden.
+Amtsblattes zu veröffentlichen, sofern nicht wichtige öffentliche Interessen eine Veröffentlichung als unerwünscht erscheinen lassen und soweit es
+sich nicht um Kaufverträge handelt, die lediglich zufolge Anlage oder Veränderung von Strassen, Wegen, Kanälen und dergleichen notwendig werden.
+
+1
+
 § 314
 
 C. Freiwillige Versteigerung
@@ -3403,41 +3590,37 @@ I. Grundstücke, Handelswaren und Vieh
 1. Bewilligung
 1
 Wer Handelswaren oder Viehware zur freiwilligen Versteigerung bringen
-will, bedarf der Bewilligung des Amtschreibers 2).
+will, bedarf der Bewilligung des Amtschreibers1).
 2
 Die Bewilligung wird erteilt, wenn der Versteigerer sein Handelsgeschäft
 oder seinen Landwirtschaftsbetrieb aufgeben will oder wenn die Versteigerung aus anderen Gründen notwendig erscheint.
 § 315 2. Steigerungsfunktionär
-1
 Die freiwillige Versteigerung von Grundstücken erfolgt durch den nach §
 5 zuständigen Amtschreiber.
 2
-Die freiwillige Versteigerung von Handelswaren oder Vieh ist vom Amtschreiber oder einem Notar vorzunehmen. Zuständig ist derjenige Amtschreiber, in dessen Bezirk sich die Gegenstände oder ihre wertvollsten Teile befinden.
-§ 316 3. Bekanntmachung
+Die freiwillige Versteigerung von Handelswaren oder Vieh ist vom Amtschreiber oder einem Notar vorzunehmen. Zuständig ist derjenige Amtschreiber, in dessen Bezirk sich die Gegenstände oder ihre wertvollsten Teile
+befinden.
 1
+
+§ 316 3. Bekanntmachung
 Der Steigerungsbeamte hat die Versteigerung wenigstens eine Woche vor
 dem Versteigerungstag öffentlich bekanntzumachen.
-§ 317 4. Versteigerungsbedingungen
+
 1
+
+§ 317 4. Versteigerungsbedingungen
 Die Versteigerungsbedingungen sind vor Beginn der Versteigerung zu
 verlesen.
 2
 Bei Grundstücken sind ihre Beschreibung sowie die im Grundbuch eingetragenen Rechte und Lasten anzugeben.
-1)
 
-Aufgehoben durch Art. 227 a-i OR.
-
-2)
-
-Fassung vom 20. Mai 1979.
-
-63
-
-211.1
-§ 318* 5. Hilfsperson
 1
+
+§ 318* 5. Hilfsperson
 Der Steigerungsbeamte kann, soweit notwendig und im Einvernehmen
 mit dem Steigerungshalter, Hilfspersonen beiziehen.
+1
+
 § 319
 
 6. Versteigerungsverfahren
@@ -3445,6 +3628,15 @@ a) Ruf
 1
 Die Gegenstände können einzeln oder gesamthaft ausgerufen werden.
 Jedoch dürfen Aufruf und Zuschlag von Liegenschaften und Beweglichkeiten nicht in einer Summe erfolgen.
+
+1)
+
+64
+
+Fassung vom 20. Mai 1979.
+
+211.1
+
 § 320 b) Zuschlag
 1
 Der Zuschlag erfolgt nach dreimaligem Aufruf des höchsten Angebots.
@@ -3452,41 +3644,40 @@ Der Zuschlag erfolgt nach dreimaligem Aufruf des höchsten Angebots.
 Vor dem Zuschlag an den Bietenden kann der Versteigerer die Versteigerung aufheben oder dem Steigerungsbeamten erklären, dass er das letzte
 Angebot annehme.
 § 321 c) Bieten durch Steigerungsbeamte
-1
 Wenn Steigerungsbeamte bei einer Versteigerung selbst bieten oder in
 ihrem Namen durch einen anderen bieten lassen, müssen sie sich in ihren
 amtlichen Verrichtungen ersetzen lassen.
 2
 Im übrigen gelten für die Steigerungsbeamten die Ausstandsgründe des §
 8.
+1
+
 § 322 7. Protokoll
 1
 Der Steigerungsbeamte hat über die Verhandlungen ein Protokoll zu
 führen.
 2
-Beim Verkauf von Liegenschaften ist es nach den Vorschriften über die öffentliche Beurkundung zu erstellen und vom Verkäufer und Erwerber zu
+Beim Verkauf von Liegenschaften ist es nach den Vorschriften über die
+öffentliche Beurkundung zu erstellen und vom Verkäufer und Erwerber zu
 unterzeichnen.
 3
 In allen Fällen hat der Steigerungsbeamte seine Unterschrift beizufügen.
 § 323 8. Bestimmungen gegen Missbräuche
 1
-Es ist verboten, auf den Ausgang einer Versteigerung durch Versprechungen, durch unentgeltliche Abgabe von Getränken und Speisen oder durch
-Zusicherung anderer Vorteile einzuwirken.
+Es ist verboten, auf den Ausgang einer Versteigerung durch Versprechungen, durch unentgeltliche Abgabe von Getränken und Speisen oder
+durch Zusicherung anderer Vorteile einzuwirken.
 2
 Zuwiderhandlungen gegen diese Vorschrift werden mit Busse bestraft.
 Strafbar sind auch Versuch und Gehilfenschaft.
 3
-Die Steigerungsverhandlungen dürfen nicht über Mitternacht ausgedehnt
-werden. Ausnahmen von der Polizeistunde sind für Versteigerungen nicht
-zu bewilligen.
+Die Steigerungsverhandlungen dürfen nicht über Mitternacht ausgedehnt werden. Ausnahmen von der Polizeistunde sind für Versteigerungen
+nicht zu bewilligen.
 § 324 II. Andere Gegenstände
-1
 Die öffentliche Versteigerung von anderen Gegenständen als Grundstücken, Handelswaren und Vieh ist unter der Aufsicht des Friedensrichters
 abzuhalten. Die Bestimmungen der §§ 314-322 sind auf sie nicht anwendbar.
 
-64
+1
 
-211.1
 § 325
 
 D. Tauschvertrag und Schenkungsvertrag, Liegenschaften
@@ -3494,6 +3685,10 @@ Art. 237 OR
 1
 Die Einführungsbestimmungen über den Kaufvertrag sind auf den
 Tausch- und Schenkungsvertrag entsprechend anwendbar.
+
+65
+
+211.1
 6.2.2. Zweiter Abschnitt: Die Schenkung, Miete und Pacht
 (Siebenter und achter Titel des OR)
 § 326
@@ -3509,9 +3704,11 @@ oder des Kantons in Frage steht, der Regierungsrat zuständig.
 § 326bis* …
 6.2.3. Dritter Abschnitt: Die Leihe (Neunter Titel des OR)
 § 327 Darlehen, Geldleihgewerbe
-1
 Der Regierungsrat ist befugt, über die gewerbsmässige Ausübung des
 Darlehensgeschäftes die erforderlichen Vorschriften zu erlassen.
+
+1
+
 6.2.4. Vierter Abschnitt: Der Arbeitsvertrag (Zehnter Titel des OR)
 § 328 A. Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
 1
@@ -3524,25 +3721,30 @@ Für den Vollzug der bundesrechtlichen Bestimmungen über die Allgemeinverbindli
 B. Normalarbeitsverträge
 Art. 359 OR
 1
-Die Schaffung von Normalarbeitsverträgen über einzelne Arten von
-Arbeitsverträgen und den Lehrvertrag erfolgt durch den Regierungsrat.
+Die Schaffung von Normalarbeitsverträgen über einzelne Arten von Arbeitsverträgen und den Lehrvertrag erfolgt durch den Regierungsrat.
+
 § 330 C. Lehrvertrag, Aufsicht über Ausführung
 1
 Die Aufsicht über die Ausführung der Bestimmungen über den Lehrvertrag wird durch den Regierungsrat oder das von ihm bezeichnete Departement ausgeübt.2)
+
 1)
+2)
+
+66
 
 Vgl. BG über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
 vom 28. September 1956 (SR 221.215.311).
-
-65
+Heute durch das Kantonale Amt für Berufsbildung und Berufsberatung; vgl. § 33
+G über die Berufsbildung vom 1. Dezember 1985 (BGS 416. 111).
 
 211.1
+
 § 331 D. Schlichtung von Streitigkeiten
 1
 Die Schlichtung von Kollektivstreitigkeiten zwischen Arbeitgebern und
 Arbeitnehmern obliegt dem Kantonalen Einigungsamt. In allen übrigen
 das Arbeitsvertragsverhältnis betreffenden Streitigkeiten haben teils die
-ordentlichen Gerichte, teils die Arbeitsgerichte 1) zu befinden.
+ordentlichen Gerichte, teils die Arbeitsgerichte1) zu befinden.
 § 332
 
 E. Arbeitsvertragsverhältnis mit Gewinnbeteiligung
@@ -3589,15 +3791,13 @@ Art. 383 Abs. 3 OR
 1
 Die Ansetzung einer Frist an den Verleger zur Herstellung einer neuen
 Auflage geschieht durch den Amtsgerichtspräsidenten.
-2)
+
 1)
 
-66
-
-Heute durch das Kantonale Amt für Berufsbildung und Berufsberatung; vgl. § 33
-G über die Berufsbildung vom 1. Dezember 1985 (BGS 416. 111).
 Bezeichnung nach dem G über die Arbeitsgerichte vom 20. Mai 1973 (BGS
 125.711).
+
+67
 
 211.1
 6.2.6bis. Sechster Abschnittbis: Der Auftrag (Dreizehnter Titel des
@@ -3615,15 +3815,15 @@ und Verkauf
 Art. 427 Abs. 1 und 3 OR
 1
 Für die Feststellung des Zustandes des zum Verkauf zugesandten, wegen
-Mangelhaftigkeit jedoch beanstandeten Kommissionsgutes ist der Amtsgerichtspräsident, für die Mitwirkung beim Verkauf der Friedensrichter
-zuständig.
+Mangelhaftigkeit jedoch beanstandeten Kommissionsgutes ist der Amtsgerichtspräsident, für die Mitwirkung beim Verkauf der Friedensrichter zuständig.
 § 339
 
 B. Versteigerung des Kommissionsgutes bei Unverkäuflichkeit
 oder Widerruf
 Art. 435 Abs. 1 OR
 1
-Die Anordnung der Versteigerung des Kommissionsgutes wegen Unverkäuflichkeit oder wegen Widerrufes des Auftrages erfolgt durch den Amtsgerichtspräsidenten.
+Die Anordnung der Versteigerung des Kommissionsgutes wegen Unverkäuflichkeit oder wegen Widerrufes des Auftrages erfolgt durch den
+Amtsgerichtspräsidenten.
 6.2.8. Achter Abschnitt: Der Frachtvertrag (Sechzehnter Titel des
 OR)
 § 340
@@ -3632,9 +3832,8 @@ A. Verkauf des Frachtgutes bei Ablieferungshindernissen, Gefahr
 des Verderbens und Minderwert
 Art. 444 Abs. 2 und Art. 445 OR
 1
-Für die Feststellung des Tatbestandes bei Gefahr des Verderbens oder wegen Minderwertes des Frachtgutes ist der Amtsgerichtspräsident zuständig.
-In geringfügigen Fällen kann er den Friedensrichter mit der Feststellung
-des Tatbestandes betrauen.
+Für die Feststellung des Tatbestandes bei Gefahr des Verderbens oder
+wegen Minderwertes des Frachtgutes ist der Amtsgerichtspräsident zuständig. In geringfügigen Fällen kann er den Friedensrichter mit der Feststellung des Tatbestandes betrauen.
 2
 Beim Verkauf des Frachtgutes im Falle von Ablieferungshindernissen und
 nach Artikel 445 OR hat der Friedensrichter mitzuwirken.
@@ -3646,7 +3845,7 @@ Art. 453 OR
 Die Anordnung der Hinterlegung des Frachtgutes in dritte Hand oder des
 Verkaufs in Streitfällen steht dem Amtsgerichtspräsidenten zu.
 
-67
+68
 
 211.1
 6.2.9. Neunter Abschnitt: Der Hinterlegungsvertrag (Neunzehnter
@@ -3668,7 +3867,8 @@ I. Zuständigkeit
 Zur öffentlichen Beurkundung der Bürgschaftserklärung, der Erhöhung
 des Haftungsbetrages, der Umwandlung einer einfachen Bürgschaft in
 eine solidarische, der Vollmacht zur Eingehung einer Bürgschaft und des
-Bürgschaftsversprechens sind der Amtschreiber, der Betreibungs- und Konkursbeamte, der Gemeindeschreiber der Einwohnergemeinde und der Notar zuständig.
+Bürgschaftsversprechens sind der Amtschreiber, der Betreibungs- und Konkursbeamte, der Gemeindeschreiber der Einwohnergemeinde und der
+Notar zuständig.
 § 344
 
 II. Beurkundungsarten
@@ -3682,7 +3882,9 @@ Die Öffentliche Beurkundung der Erhöhung des Haftungsbetrages und
 der Umwandlung einer einfachen Bürgschaft in eine solidarische erfolgt
 nach den Vorschriften über die Beurkundung der Bürgschaftserklärung.
 3
-Soweit die nachfolgenden Bestimmungen keine Regelung enthalten, gelten die allgemeinen Vorschriften dieses Gesetzes über die öffentliche Beurkundung.
+Soweit die nachfolgenden Bestimmungen keine Regelung enthalten,
+gelten die allgemeinen Vorschriften dieses Gesetzes über die öffentliche
+Beurkundung.
 § 345
 
 2. Vollmacht und Bürgschaftsversprechen
@@ -3696,23 +3898,25 @@ Die Urkundsperson beurkundet, dass der Bürge über den Inhalt der Bürgschaftse
 § 347 2. Beurkundungsakt
 1
 Die Beurkundung erfolgt auf der Bürgschaftsurkunde selbst.*
-
-68
-
-211.1
 § 348 3. Herausgabe der Urkunde
-1
 Die Urkunde wird von der Urkundsperson dem Bürgen oder der von ihm
 bezeichneten Person herausgegeben.
+
+1
+
+69
+
+211.1
 2
+
 Ein Doppel der Urkunde wird nicht erstellt.
+
 § 349
 
 4. Register der Bürgschaftserklärungen
 a) Inhalt
 1
-Die Urkundsperson trägt den wesentlichen Inhalt der Bürgschaftserklärung selbst oder durch einen Angestellten in ein besonderes Register
-ein.
+Die Urkundsperson trägt den wesentlichen Inhalt der Bürgschaftserklärung selbst oder durch einen Angestellten in ein besonderes Register ein.
 2
 Dieses Register hat zumindest folgende Angaben zu enthalten:
 a)
@@ -3755,13 +3959,14 @@ Wetten vom 8. Juni 1923
 1
 Die Bewilligung zur Veranstaltung von Lotterie- und Ausspielgeschäften
 sowie von gewerbsmässigen Wetten im Sinne des Bundesgesetzes über die
-Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923 steht dem Regierungsrat zu.
+Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923 steht dem
+Regierungsrat zu.
 2
 Der Regierungsrat ist zuständig zum Erlass von Bestimmungen im Sinne
-von Artikel 2 Absatz 2 des Bundesgesetzes über die Lotterien und die
-gewerbsmässigen Wetten vom 8. Juni 1923 (Tombola) sowie eines Verbotes
+von Artikel 2 Absatz 2 des Bundesgesetzes über die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923 (Tombola) sowie eines Verbotes
 der Errichtung und des Betriebes von Spielsalons und dergleichen.
-69
+
+70
 
 211.1
 6.2.12. Zwölfter Abschnitt: Der Leibrentenvertrag und die
@@ -3791,7 +3996,8 @@ I. Amtsgerichtspräsident
 1
 Der Amtsgerichtspräsident ist im summarischen Verfahren zuständig:*
 a)*
-zur Entziehung oder Beschränkung der Geschäftsführungs- oder Vertretungsbefugnis (Art. 565, 603, 767 Abs. 1 und 815 Abs. 2 OR);
+zur Entziehung oder Beschränkung der Geschäftsführungs- oder
+Vertretungsbefugnis (Art. 565, 603, 767 Abs. 1 und 815 Abs. 2 OR);
 b)
 zum Entscheid bei Widerspruch eines Gesellschafters gegen einen
 von den Liquidatoren beschlossenen Verkauf von Grundstücken zu
@@ -3799,8 +4005,8 @@ einem Gesamtübernahmepreis, gegen die Ablehnung eines solchen
 oder gegen die beschlossene Art der Veräusserung (Art. 585 Abs. 3
 und 619 OR);
 c)*
-zum Erlass der Verfügung über Auskunft und Einsicht an Gesellschafter, Aktionäre, Gläubiger und Genossenschafter (Art. 697 Abs. 4,
-697h Abs. 2, 802 Abs. 4 und 857 Abs. 3 OR);
+zum Erlass der Verfügung über Auskunft und Einsicht an Gesellschafter, Aktionäre, Gläubiger und Genossenschafter (Art. 697 Abs.
+4, 697h Abs. 2, 802 Abs. 4 und 857 Abs. 3 OR);
 cbis)* …
 d)*
 zur Einberufung der Generalversammlung bei der Aktiengesellschaft
@@ -3817,7 +4023,7 @@ g)*
 zur Bestimmung eines Vertreters für die Aktiengesellschaft, die Gesellschaft mit beschränkter Haftung oder die Genossenschaft im Falle der Anfechtung von Beschlüssen der Generalversammlung durch
 die Verwaltung (Art. 706 Abs. 2, 808c und 891 Abs. 1 OR);
 
-70
+71
 
 211.1
 h)*
@@ -3829,24 +4035,28 @@ l)*
 m)*
 
 zum Erlass der erforderlichen Verfügungen im Falle eines privatrechtlichen Einspruches gegen eine vollzogene oder noch nicht vollzogene Eintragung im Handelsregister (Art. 162 Abs. 5 der Handelsregisterverordnung);
-zu vorsorglichen Massnahmen bei Klage auf Auflösung einer
-Kollektivgesellschaft (Art. 574 Abs. 3 OR);
+zu vorsorglichen Massnahmen bei Klage auf Auflösung einer Kollektivgesellschaft (Art. 574 Abs. 3 OR);
 zur Bestellung und Abberufung der Liquidatoren bei den Handelsgesellschaften und bei der Genossenschaft (Art. 583 Abs. 2, 619 Abs.
 1, 740 Abs. 4, 741 Abs. 2 und 913 Abs. 1 OR);
 zur Anordnung der Wiedereintragung einer gelöschten Rechtseinheit ins Handelsregister (Art. 164 Abs. 1 der Handelsregisterverordnung);
-zum Entscheid über die Aufrechterhaltung der Eintragung einer Gesellschaft im Handelsregister (Art. 938a Abs. 2 OR und Art. 155 Abs.
-4 der Handelsregisterverordnung);
+zum Entscheid über die Aufrechterhaltung der Eintragung einer
+Gesellschaft im Handelsregister (Art. 938a Abs. 2 OR und Art. 155
+Abs. 4 der Handelsregisterverordnung);
 zur Bestimmung des wirklichen Werts von Stammanteilen
 (Art. 789 OR).
 
 § 356 II. Amtsgericht
-1
 Das Amtsgericht ist zuständig:
 a)*
 …
-b)* zur Auflösung einer Aktiengesellschaft aus wichtigen Gründen sowie zur Auflösung einer Aktiengesellschaft, Gesellschaft mit beschränkter Haftung oder Genossenschaft wegen ungenügender Mitgliederzahl, Fehlens der notwendigen Organe oder fehlender gesetzlicher oder statutarischer Voraussetzungen im Gründungszeitpunkt bei erheblicher Gefährdung oder Verletzung der Interessen
-der Gläubiger oder der Gesellschaft (Art. 643 Abs. 3, 731b, 779 Abs.
-3, 736 Ziff. 4 und 821 Abs. 3 OR).
+b)*
+zur Auflösung einer Aktiengesellschaft aus wichtigen Gründen sowie zur Auflösung einer Aktiengesellschaft, Gesellschaft mit beschränkter Haftung oder Genossenschaft wegen ungenügender
+Mitgliederzahl, Fehlens der notwendigen Organe oder fehlender
+gesetzlicher oder statutarischer Voraussetzungen im Gründungszeitpunkt bei erheblicher Gefährdung oder Verletzung der Interessen der Gläubiger oder der Gesellschaft (Art. 643 Abs. 3, 731b, 779
+Abs. 3, 736 Ziff. 4 und 821 Abs. 3 OR).
+
+1
+
 § 357* …
 
 6.4. Vierte Abteilung: Handelsregister, Geschäftsfirmen
@@ -3861,10 +4071,12 @@ Das Handelsregister wird vom Amtschreiber geführt.
 2
 Die Aufsicht über die Führung des Handelsregisters wird durch das Obergericht ausgeübt.
 
-71
+72
+
+6.5. Fünfte Abteilung: Die Wertpapiere
 
 211.1
-6.5. Fünfte Abteilung: Die Wertpapiere
+
 6.5.1. Erster Abschnitt: Namen-, Inhaber- und Ordrepapiere
 (Dreiunddreissigster Titel des OR)
 § 359
@@ -3889,6 +4101,7 @@ Die Ordnungsbussen gegenüber Lagerhaltern, die Warenpapiere ohne
 behördliche Bewilligung als Wertpapiere ausgeben, spricht der Regierungsrat aus.
 6.5.2. Zweiter Abschnitt: Anleihensobligationen
 (Vierunddreissigster Titel des OR)
+
 § 362* Dahinfallen der Vollmacht
 Art. 1162 Abs. 3 OR
 Einberufung der Gläubigerversammlung
@@ -3896,18 +4109,17 @@ Art. 1165 Abs. 3 OR
 1
 Der Amtsgerichtspräsident ist zuständig, die Vollmacht des Vertreters der
 Gläubigerversammlung als erloschen zu erklären und die Ermächtigung an
-die Anleihensgläubiger zur Einberufung der Gläubigerversammlung zu erteilen.
+die Anleihensgläubiger zur Einberufung der Gläubigerversammlung zu
+erteilen.
 
-72
+73
 
 211.1
-
 7. Sechster Teil: Einführungs-, Übergangs- und
 Schlussbestimmungen
 7.1. Erste Abteilung: Einführungs- und
 Übergangsbestimmungen
 7.1.1. Erster Abschnitt: Zum alten Gesetz
-
 § 363 A. In Kraft bleibende Bestimmungen
 1
 Die in den §§ 363–400 des Einführungsgesetzes vom 10. Dezember 1911
@@ -3925,9 +4137,10 @@ zu erfolgen hat.
 In Kraft bleibt ausserdem § 260 (Bergbauregal) des Einführungsgesetzes
 vom 10. Dezember 1911.*
 § 363bis* B. Unterstellung von Miteigentum unter Stockwerkeigentum
-1
 Das ab 1. Januar 1912 in der Ersatzform des Miteigentums eingetragene
 Stockwerkeigentum wird auf Begehren eines Miteigentümers den Vorschriften über das Stockwerkeigentum nach Artikel 712a ff. ZGB unterstellt.
+1
+
 7.1.2. Zweiter Abschnitt: Zum neuen Gesetz
 § 364 A. Öffentliche Beurkundung und Beglaubigung
 1
@@ -3941,25 +4154,30 @@ gültig, wenn sie den zur Zeit der Vornahme geltenden Vorschriften entsprechen.
 Für obrigkeitliche oder ähnliche Lehen (Mannlehen), für Fideikommisse
 und Substitutionen, die beim Inkrafttreten des ZGB bestanden, gelten auch
 fernerhin die bisherigen Bestimmungen und Übungen.
+74
 
-73
+§ 367* …
 
 211.1
-§ 367* …
+
 § 368* E. Eidgenössisches Grundbuch
-1
 Über die Anlage des Eidgenössischen Grundbuches für die neu vermessenen Gemeinden erlässt der Regierungsrat die erforderlichen Bestimmungen.
 2
 Das Obergericht kann die erforderlichen Weisungen für eine Bereinigung
 der bestehenden Grundbucheinträge nach Bundesrecht und für die Umwandlung kantonal-rechtlicher Grundpfandarten in solche des Bundesrechts erlassen.
-7.1.3. Dritter Abschnitt: Zur Revision vom 4. Dezember 1977*
-§ 368bis*A. Übergangsbestimmungen
+
 1
+
+7.1.3. Dritter Abschnitt: Zur Revision vom 4. Dezember 1977*
+§ 368bis* A. Übergangsbestimmungen
 Auf die im Zeitpunkt des Inkrafttretens des neuen Rechtes hängigen Verfahren finden die neuen Bestimmungen Anwendung.
 2
-Zuständige Behörde nach Artikel 57 Absatz 6 des Bundesgesetzes über Erwerb und Verlust des Schweizerbürgerrechts vom 29. September 1952 1) ist
-der Regierungsrat. Er entscheidet auf Antrag des Bau- und Justizdepartementes.
-§ 368ter*B. Aufhebung von Vorschriften
+Zuständige Behörde nach Artikel 57 Absatz 6 des Bundesgesetzes über
+Erwerb und Verlust des Schweizerbürgerrechts vom 29. September 19521)
+ist der Regierungsrat. Er entscheidet auf Antrag des Bau- und Justizdepartementes.
+1
+
+§ 368ter* B. Aufhebung von Vorschriften
 1
 Mit dem Inkrafttreten dieses Gesetzes sind alle damit in Widerspruch stehenden früheren Erlasse aufgehoben.
 2
@@ -3973,31 +4191,29 @@ November 19723);
 c)
 die Weisung des Obergerichtes vom 20. August 1973 über die Anwendung des summarischen Verfahrens für Begehren nach Artikel
 321, 321a und 321b des Bundesgesetzes vom 30. Juni 1972 über die
-Änderung des Schweizerischen Zivilgesetzbuches, in Kraft seit 1.
-April 1973, das Adoptionswesens betreffend.
+Änderung des Schweizerischen Zivilgesetzbuches, in Kraft seit 1. April 1973, das Adoptionswesens betreffend.
 § 368quater* C. Änderung und Ergänzung der ZPO
 1
 Die Änderungen wurden im entsprechenden Erlass nachgeführt.
 § 368quinquies*
 D. Anstände
-1
 Das Obergericht hat über allfällige Anstände bei der Anwendung des
 neuen Rechtes zu entscheiden.
+1
 
 1)
 2)
 3)
 
-74
-
 SR 141.0.
 GS 79, 186.
 GS 85, 1063.
 
+75
+
 211.1
 7.1.4. Vierter Abschnitt: Zur Revision vom 6. Dezember 1987*
 § 368sexies* Zuständigkeiten
-1
 Zur Entgegennahme der Erklärung nach Artikel 8 b des Schlusstitels zum
 ZGB ist das Bau- und Justizdepartement zuständig.
 2
@@ -4010,6 +4226,8 @@ betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthal
 4
 Zur Aufbewahrung des Güterrechtsregisters und zur Führung der Verzeichnisse nach Artikel 9e Absatz 1 und 10 b Absatz 1 des Schlusstitels zum
 ZGB ist die Amtschreiberei am Wohnsitz der Ehegatten zuständig.
+1
+
 7.1.5. Zur Revision vom 10. Mai 2000*
 § 368septies* Notare im Anstellungsverhältnis
 1
@@ -4024,30 +4242,32 @@ Zeitpunkt des Inkrafttretens dieser Revision werden nach bisherigem Recht
 finanziert.
 2
 Die wegen der Neuregelung des Finanzausgleichs zwischen Bund und
-Kantonen wegfallenden Bundesbeiträge an die Ersterhebung der amtlichen Vermessung Meltingen und an die Erneuerungen der amtlichen Vermessung Balm bei Messen, Biezwil, Lüterswil-Gächliwil und Messen werden
-vom Kanton übernommen.
+Kantonen wegfallenden Bundesbeiträge an die Ersterhebung der amtlichen Vermessung Meltingen und an die Erneuerungen der amtlichen
+Vermessung Balm bei Messen, Biezwil, Lüterswil-Gächliwil und Messen
+werden vom Kanton übernommen.
 7.1.7 Zur Revision vom 24. August 2011*
 § 368novies* Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen
+Die Rechtswirkungen der vor dem Inkrafttreten dieser Revision rechtskräftig verfügten öffentlich-rechtlichen Eigentumsbeschränkungen im Sinne von § 299 Absatz 2 bleiben auch ohne Anmerkung gegenüber jedermann bestehen.
 1
-Die Rechtswirkungen der vor dem Inkrafttreten dieser Revision
-rechtskräftig verfügten öffentlich-rechtlichen Eigentumsbeschränkungen
-im Sinne von § 299 Absatz 2 bleiben auch ohne Anmerkung gegenüber jedermann bestehen.
 
-75
+76
+
+7.2. Zweite Abteilung: Schlussbestimmungen
 
 211.1
-7.2. Zweite Abteilung: Schlussbestimmungen
+
 § 369* …
 § 370 B. Eisenbahntransportgesetz
-1
 Die Zuständigkeitsbestimmungen der §§ 340 und 341 dieses Gesetzes
 über die Feststellung des Zustandes des Frachtgutes, die Mitwirkung bei
 dessen Verkauf und die Anordnung der Hinterlegung des Gutes gelten
 auch für die Fälle der Artikel 24 (Ablieferungshindernisse) und 25 Absätze
 3 und 4 (Verlust und Beschädigung des Gutes) des Bundesgesetzes über
-den Transport auf Eisenbahnen und Dampfschiffen vom 29. März 1893 1).
+den Transport auf Eisenbahnen und Dampfschiffen vom 29. März 18931).
 2
 Mit der Feststellung des Tatbestandes nach Artikel 24 des Transportgesetzes kann der Amtsgerichtspräsident in geringfügigen Fällen den Friedensrichter betrauen.
+1
+
 § 371* C. Gebührentarif
 1
 Der Kantonsrat bestimmt im Gebührentarif die von den administrativen
@@ -4058,11 +4278,12 @@ Rechtsanwalt, Notar, Prozesspartei, Zeuge, Sachverständiger, Liquidator,
 Verfahren tätig sind. Er ordnet im Gebührentarif auch den unentgeltlichen
 Rechtsbeistand.
 § 372* D. Rechtsöffnungstitel
-1
 Die rechtskräftigen Verfügungen und Entscheide der zuständigen Behörden oder Amtsstellen über die Festsetzung der Gebühren oder von anderen auf das Zivilgesetzbuch oder dieses Gesetz gestützten Forderungen,
 insbesondere diejenigen über die Unterstützungspflicht, sind vollstreckbaren gerichtlichen Urteilen gleichgestellt (Art. 80 Abs. 2 Ziff. 2 SchKG).
-§ 373 E. Aufhebung widersprechender Erlasse
+
 1
+
+§ 373 E. Aufhebung widersprechender Erlasse
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden alle mit ihm
 in Widerspruch stehenden Erlasse aufgehoben.
 2
@@ -4078,26 +4299,30 @@ b)
 das Gesetz über den Betrieb von Geld- und Betreibungsgeschäften
 (Wuchergesetz) vom 19. Januar 1879;
 c)
-§ 21 des Gesetzes über das Bauwesen vom 10. Juni 1906 2);
+§ 21 des Gesetzes über das Bauwesen vom 10. Juni 19062);
+1
+
 1)
 2)
-
-76
 
 Aufgehoben durch BG über den Transport auf Eisenbahnen und Schiffen vom 11.
 März 1948 (SR 742.40).
 Gänzlich aufgehoben durch das Baugesetz vom 3. Dezember 1978.
+
+77
 
 211.1
 d)
 e)
 f)
 
-die Verordnung des Kantonsrates vom 1. Juni 1937 über die Einführung des Bundesgesetzes vom 18. Dezember 1936 über die Revision der Titel XXIV bis XXXIII des Obligationenrechtes;
-die Verordnung des Regierungsrates vom 30. Juni 1942 1) über die
+die Verordnung des Kantonsrates vom 1. Juni 1937 über die Einführung des Bundesgesetzes vom 18. Dezember 1936 über die Revision
+der Titel XXIV bis XXXIII des Obligationenrechtes;
+die Verordnung des Regierungsrates vom 30. Juni 19421) über die
 Einführung des revidierten Bürgschaftsrechtes mit Ausnahme der §§
 8 und 9;
-§ 3 Satz 2 des Gesetzes über den Bezug von Handänderungsgebühren beim Eigentumsübergang an Liegenschaften vom 23. Februar 1919.2)
+§ 3 Satz 2 des Gesetzes über den Bezug von Handänderungsgebühren beim Eigentumsübergang an Liegenschaften vom 23. Februar
+1919.2)
 
 § 374 F. Inkrafttreten
 1
@@ -4111,10 +4336,10 @@ Inkrafttreten am 1. Januar 1955.
 1)
 2)
 
+78
+
 GS 75, 521; die §§ 8 und 9 sind durch den Gebührentarif aufgehoben worden.
 Vollständig aufgehoben durch § 259 StG vom 1. Dezember 1985; GS 90, 185.
-
-77
 
 211.1
 * Änderungstabelle - Nach Beschluss
@@ -4168,8 +4393,6 @@ Beschluss
 03.12.1978
 20.05.1979
 20.05.1979
-
-78
 
 Inkrafttreten
 01.01.1966
@@ -4327,6 +4550,8 @@ eingefügt
 GS Fundstelle
 -
 
+79
+
 211.1
 Beschluss
 20.05.1979
@@ -4382,7 +4607,8 @@ Beschluss
 01.12.1985
 01.12.1985
 01.12.1985
-01.12.1985
+
+80
 
 Inkrafttreten
 01.01.1980
@@ -4433,7 +4659,6 @@ Inkrafttreten
 01.01.1982
 01.10.1985
 01.10.1985
-01.01.1986
 01.01.1986
 01.01.1986
 01.01.1986
@@ -4494,7 +4719,6 @@ Element
 §6
 § 12
 § 13
-§ 14
 
 Änderung
 geändert
@@ -4550,15 +4774,13 @@ geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
-totalrevidiert
 
 GS Fundstelle
 -
 
-79
-
 211.1
 Beschluss
+01.12.1985
 01.12.1985
 01.12.1985
 01.12.1985
@@ -4613,9 +4835,8 @@ Beschluss
 07.02.1999
 07.02.1999
 
-80
-
 Inkrafttreten
+01.01.1986
 01.01.1986
 01.01.1986
 01.01.1986
@@ -4671,6 +4892,7 @@ Inkrafttreten
 01.08.1999
 
 Element
+§ 14
 § 14bis
 § 17bis
 § 21 Abs. 2
@@ -4727,6 +4949,7 @@ Titel 7.1.4.
 
 Änderung
 totalrevidiert
+totalrevidiert
 eingefügt
 geändert
 aufgehoben
@@ -4782,6 +5005,8 @@ totalrevidiert
 
 GS Fundstelle
 -
+
+81
 
 211.1
 Beschluss
@@ -4888,7 +5113,6 @@ Titel 3.2.2.3.
 16.03.2004
 16.03.2004
 16.03.2004
-16.03.2004
 
 01.01.2000
 01.01.2000
@@ -4906,7 +5130,6 @@ Titel 3.2.2.3.
 01.01.2001
 01.08.2001
 01.08.2005
-01.01.2005
 01.01.2005
 01.01.2005
 01.01.2005
@@ -4950,7 +5173,8 @@ Titel 7.1.5.
 § 125
 § 127 Abs. 2
 § 127bis
-Titel 3.3.1.5.
+
+82
 
 Änderung
 Sachüberschrift
@@ -5006,15 +5230,13 @@ totalrevidiert
 totalrevidiert
 aufgehoben
 totalrevidiert
-geändert
 
 GS Fundstelle
 -
 
-81
-
 211.1
 Beschluss
+16.03.2004
 16.03.2004
 16.03.2004
 16.03.2004
@@ -5058,9 +5280,11 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 01.01.2005
+01.01.2005
 01.04.2004
 
 Element
+Titel 3.3.1.5.
 § 130
 § 130bis
 § 130ter
@@ -5179,9 +5403,8 @@ Titel 7.1.6.
 §1
 § 11 Abs. 2
 
-82
-
 Änderung
+geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -5238,6 +5461,8 @@ eingefügt
 
 GS Fundstelle
 -
+
+83
 
 211.1
 Beschluss
@@ -5349,6 +5574,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+
+84
 
 Element
 § 59 Abs. 2
@@ -5440,8 +5667,7 @@ geändert
 § 283 Abs. 1
 geändert
 § 283 Abs. 1, a) geändert
-bis
-§ 283
+§ 283bis
 eingefügt
 § 284
 Sachüberschrift
@@ -5477,8 +5703,6 @@ GS 2011, 19
 GS 2011, 19
 GS 2011, 19
 GS 2011, 19
-
-83
 
 211.1
 Beschluss
@@ -5584,14 +5808,14 @@ Inkrafttreten
 25.01.2012
 25.01.2012
 25.01.2012
+25.01.2012
 
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
-
-84
+01.01.2013
 
 Element
 § 291
@@ -5619,8 +5843,7 @@ Sachüberschrift
 geändert
 § 299 Abs. 2
 eingefügt
-bis
-§ 326
+§ 326bis
 aufgehoben
 Titel 7.1.7
 eingefügt
@@ -5696,6 +5919,8 @@ geändert
 geändert
 § 114bis
 eingefügt
+Titel 3.3.2
+eingefügt
 
 GS Fundstelle
 GS 2011, 19
@@ -5746,20 +5971,20 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 GS 2012, 8
+GS 2012, 8
+
+85
 
 211.1
 Beschluss
-25.01.2012
 25.01.2012
 25.01.2012
 
 Inkrafttreten
 01.01.2013
 01.01.2013
-01.01.2013
 
 Element
-Titel 3.3.2
 Titel 3.3.2.1
 § 115
 
@@ -5913,8 +6138,9 @@ Titel 3.3.1.3.
 § 125 Abs. 1
 § 126
 
+86
+
 Änderung
-eingefügt
 eingefügt
 Sachüberschrift
 geändert
@@ -6011,9 +6237,6 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 GS 2012, 8
-GS 2012, 8
-
-85
 
 211.1
 Beschluss
@@ -6123,10 +6346,10 @@ Inkrafttreten
 01.01.2013
 
 25.01.2012
+25.01.2012
 
 01.01.2013
-
-86
+01.01.2013
 
 Element
 § 126 Abs. 1
@@ -6196,8 +6419,7 @@ geändert
 geändert
 § 130bis
 aufgehoben
-ter
-§ 130
+§ 130ter
 aufgehoben
 § 130quater
 aufgehoben
@@ -6214,12 +6436,12 @@ geändert
 geändert
 § 131 Abs. 4
 eingefügt
-§ 131bis
+bis
+§ 131
 aufgehoben
 § 131ter
 aufgehoben
-quater
-§ 131
+§ 131quater
 aufgehoben
 Titel 3.3.2.
 aufgehoben
@@ -6230,6 +6452,8 @@ Sachüberschrift
 geändert
 § 132 Abs. 1
 geändert
+§ 132 Abs. 2
+eingefügt
 
 GS Fundstelle
 GS 2012, 8
@@ -6279,10 +6503,12 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 GS 2012, 8
+GS 2012, 8
+
+87
 
 211.1
 Beschluss
-25.01.2012
 25.01.2012
 25.01.2012
 25.01.2012
@@ -6293,10 +6519,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
 
 Element
-§ 132 Abs. 2
 § 132 Abs. 3
 § 132 Abs. 4
 § 132 Abs. 5
@@ -6446,8 +6670,9 @@ Element
 § 139 Abs. 1, l)
 § 139 Abs. 2
 
+88
+
 Änderung
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -6548,9 +6773,6 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 GS 2012, 8
-GS 2012, 8
-
-87
 
 211.1
 Beschluss
@@ -6705,7 +6927,9 @@ Titel 3.3.2.3.
 25.01.2012
 25.01.2012
 25.01.2012
+25.01.2012
 
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -6717,8 +6941,7 @@ Titel 3.3.2.3.
 § 147 Abs. 1, b)
 § 147 Abs. 1, c)
 § 147 Abs. 1, d)
-
-88
+§ 147 Abs. 2
 
 Änderung
 Sachüberschrift
@@ -6774,6 +6997,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 
 GS Fundstelle
 GS 2012, 8
@@ -6821,20 +7045,20 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 GS 2012, 8
+GS 2012, 8
+
+89
 
 211.1
 Beschluss
-25.01.2012
 25.01.2012
 25.01.2012
 
 Inkrafttreten
 01.01.2013
 01.01.2013
-01.01.2013
 
 Element
-§ 147 Abs. 2
 § 147 Abs. 3
 § 148
 
@@ -6991,8 +7215,9 @@ Titel 3.3.3.
 § 5 Abs. 1
 § 11 Abs. 1
 
+90
+
 Änderung
-eingefügt
 eingefügt
 Sachüberschrift
 geändert
@@ -7048,7 +7273,6 @@ geändert
 geändert
 
 GS Fundstelle
-GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 GS 2012, 8
@@ -7099,8 +7323,6 @@ GS 2014, 63
 GS 2015, 19
 GS 2015, 19
 
-89
-
 211.1
 Beschluss
 13.05.2015
@@ -7127,12 +7349,19 @@ Element
 § 296
 
 13.05.2015
+17.05.2017
+17.05.2017
+17.05.2017
 
 01.01.2016
+01.10.2017
+01.10.2017
+01.10.2017
 
 § 300 Abs. 2
-
-90
+§ 224 Abs. 2
+§ 225 Abs. 2
+§ 225bis
 
 Änderung
 eingefügt
@@ -7143,6 +7372,9 @@ eingefügt
 Sachüberschrift
 geändert
 geändert
+geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2015, 19
@@ -7152,6 +7384,11 @@ GS 2015, 19
 GS 2015, 19
 GS 2015, 19
 GS 2015, 19
+GS 2017, 25
+GS 2017, 25
+GS 2017, 25
+
+91
 
 211.1
 * Änderungstabelle - Nach Artikel
@@ -7294,19 +7531,18 @@ Inkrafttreten
 § 37 Abs. 2
 § 37 Abs. 3
 § 38
-§ 39
 
 15.09.1999
 15.09.1999
 15.09.1999
-07.09.1999
 07.09.1999
 
 01.03.2000
 01.03.2000
 01.03.2000
 01.01.2000
-01.01.2000
+
+92
 
 Änderung
 totalrevidiert
@@ -7357,8 +7593,6 @@ geändert
 geändert
 geändert
 totalrevidiert
-Sachüberschrift
-geändert
 
 GS Fundstelle
 GS 2012, 8
@@ -7372,10 +7606,16 @@ GS 2015, 19
 GS 2014, 63
 -
 
-91
-
 211.1
 Element
+§ 39
+
+Beschluss
+07.09.1999
+
+Inkrafttreten
+01.01.2000
+
 § 40
 § 45 Abs. 1
 § 47
@@ -7406,7 +7646,6 @@ Titel 3.1.1.2.
 Titel 3.1.1.3.
 § 59
 
-Beschluss
 07.09.1999
 24.08.2011
 06.12.1987
@@ -7437,7 +7676,6 @@ Beschluss
 07.09.1999
 28.06.2006
 
-Inkrafttreten
 01.01.2000
 01.01.2012
 01.01.1988
@@ -7526,23 +7764,20 @@ Titel 3.1.2.
 § 68 Abs. 1
 § 68 Abs. 3
 § 68 Abs. 4
-§ 69
 
 24.08.2011
 06.12.1987
 20.05.1979
-28.06.2006
 28.06.2006
 
 01.01.2012
 01.01.1988
 01.01.1980
 01.01.2007
-01.01.2007
-
-92
 
 Änderung
+Sachüberschrift
+geändert
 aufgehoben
 geändert
 totalrevidiert
@@ -7595,7 +7830,6 @@ aufgehoben
 geändert
 geändert
 eingefügt
-totalrevidiert
 
 GS Fundstelle
 GS 2011, 19
@@ -7610,8 +7844,11 @@ GS 2012, 8
 GS 2011, 19
 -
 
+93
+
 211.1
 Element
+§ 69
 § 70
 § 71
 Titel 3.2.1.
@@ -7653,6 +7890,7 @@ Titel 3.2.2.3.
 Beschluss
 28.06.2006
 28.06.2006
+28.06.2006
 04.12.1977
 10.03.2010
 29.01.1995
@@ -7690,6 +7928,7 @@ Beschluss
 07.09.1999
 
 Inkrafttreten
+01.01.2007
 01.01.2007
 01.01.2007
 01.01.1978
@@ -7742,8 +7981,6 @@ Inkrafttreten
 § 98
 § 99
 § 100
-§ 101
-§ 102
 
 25.01.2012
 07.09.1999
@@ -7753,8 +7990,6 @@ Inkrafttreten
 25.01.2012
 16.03.2004
 10.03.2010
-04.12.1977
-04.12.1977
 04.12.1977
 04.12.1977
 04.12.1977
@@ -7776,10 +8011,11 @@ Inkrafttreten
 01.01.1978
 01.01.1978
 01.01.1978
-01.01.1978
-01.01.1978
+
+94
 
 Änderung
+totalrevidiert
 aufgehoben
 aufgehoben
 geändert
@@ -7832,8 +8068,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
 
 GS Fundstelle
 GS 2012, 8
@@ -7850,10 +8084,10 @@ GS 2012, 8
 GS 2012, 8
 -
 
-93
-
 211.1
 Element
+§ 101
+§ 102
 § 103
 § 104
 § 105
@@ -7867,11 +8101,15 @@ Beschluss
 04.12.1977
 04.12.1977
 04.12.1977
+04.12.1977
+04.12.1977
 25.01.2012
 06.06.1993
 25.01.2012
 
 Inkrafttreten
+01.01.1978
+01.01.1978
 01.01.1978
 01.01.1978
 01.01.1978
@@ -8012,14 +8250,6 @@ Titel 3.3.1.2.
 01.01.2013
 01.01.2013
 
-§ 119 Abs. 1
-
-25.01.2012
-
-01.01.2013
-
-94
-
 Änderung
 aufgehoben
 aufgehoben
@@ -8027,6 +8257,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 Sachüberschrift
 geändert
 geändert
@@ -8072,7 +8304,6 @@ geändert
 geändert
 aufgehoben
 Sachüberschrift
-geändert
 geändert
 
 GS Fundstelle
@@ -8110,18 +8341,22 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 GS 2012, 8
-GS 2012, 8
+
+95
 
 211.1
 Element
+§ 119 Abs. 1
 § 119 Abs. 2
 § 120
 
 Beschluss
 25.01.2012
 25.01.2012
+25.01.2012
 
 Inkrafttreten
+01.01.2013
 01.01.2013
 01.01.2013
 
@@ -8256,11 +8491,7 @@ Titel 3.3.3.1
 § 128 Abs. 3
 § 128 Abs. 4
 § 128 Abs. 5
-§ 128 Abs. 6
-§ 128 Abs. 7
 
-25.01.2012
-25.01.2012
 25.01.2012
 25.01.2012
 25.01.2012
@@ -8278,11 +8509,12 @@ Titel 3.3.3.1
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
+
+96
 
 Änderung
 geändert
+geändert
 Sachüberschrift
 geändert
 geändert
@@ -8327,8 +8559,6 @@ eingefügt
 Sachüberschrift
 geändert
 geändert
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -8378,18 +8608,21 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 GS 2012, 8
-GS 2012, 8
-
-95
 
 211.1
 Element
+§ 128 Abs. 6
+§ 128 Abs. 7
 § 129
 
 Beschluss
 25.01.2012
+25.01.2012
+25.01.2012
 
 Inkrafttreten
+01.01.2013
+01.01.2013
 01.01.2013
 
 § 129 Abs. 1
@@ -8531,23 +8764,20 @@ Titel 3.3.2.1.
 § 133 Abs. 2
 § 134
 § 134bis
-§ 135
 
 25.01.2012
 25.01.2012
 20.05.1979
-25.01.2012
 25.01.2012
 
 01.01.2013
 01.01.2013
 01.01.1980
 01.01.2013
-01.01.2013
-
-96
 
 Änderung
+eingefügt
+eingefügt
 Sachüberschrift
 geändert
 geändert
@@ -8599,8 +8829,6 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
-Sachüberschrift
-geändert
 
 GS Fundstelle
 GS 2012, 8
@@ -8638,21 +8866,30 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 GS 2012, 8
+GS 2012, 8
+
+97
 
 211.1
 Element
+§ 135
+
+Beschluss
+25.01.2012
+
+Inkrafttreten
+01.01.2013
+
 § 135 Abs. 1
 § 135 Abs. 2
 § 135 Abs. 3
 § 136
 
-Beschluss
 25.01.2012
 25.01.2012
 25.01.2012
 25.01.2012
 
-Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
@@ -8782,15 +9019,11 @@ Inkrafttreten
 § 140 Abs. 5
 § 140 Abs. 6
 § 140 Abs. 6
-§ 141
-§ 141
 
 25.01.2012
 25.01.2012
 25.01.2012
 25.01.2012
-25.01.2012
-16.03.2004
 25.01.2012
 16.03.2004
 25.01.2012
@@ -8802,10 +9035,12 @@ Inkrafttreten
 01.01.2013
 01.01.2005
 01.01.2013
-01.01.2005
-01.01.2013
+
+98
 
 Änderung
+Sachüberschrift
+geändert
 geändert
 eingefügt
 eingefügt
@@ -8857,9 +9092,6 @@ aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
-totalrevidiert
-Sachüberschrift
-geändert
 
 GS Fundstelle
 GS 2012, 8
@@ -8909,24 +9141,31 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 
-97
-
 211.1
 Element
+§ 141
+§ 141
+
+Beschluss
+16.03.2004
+25.01.2012
+
+Inkrafttreten
+01.01.2005
+01.01.2013
+
 § 141 Abs. 1
 § 141 Abs. 2
 § 141 Abs. 3
 Titel 3.3.3.2.
 § 142
 
-Beschluss
 25.01.2012
 25.01.2012
 25.01.2012
 25.01.2012
 25.01.2012
 
-Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
@@ -9064,19 +9303,17 @@ Titel 3.3.2.3.
 
 § 148 Abs. 1
 § 148 Abs. 2
-§ 149
 
-25.01.2012
 25.01.2012
 25.01.2012
 
 01.01.2013
 01.01.2013
-01.01.2013
-
-98
 
 Änderung
+totalrevidiert
+Sachüberschrift
+geändert
 geändert
 eingefügt
 eingefügt
@@ -9128,8 +9365,6 @@ Sachüberschrift
 geändert
 geändert
 eingefügt
-Sachüberschrift
-geändert
 
 GS Fundstelle
 GS 2012, 8
@@ -9176,8 +9411,18 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 
+99
+
 211.1
 Element
+§ 149
+
+Beschluss
+25.01.2012
+
+Inkrafttreten
+01.01.2013
+
 § 149 Abs. 1
 § 149 Abs. 2
 § 149 Abs. 3
@@ -9185,7 +9430,6 @@ Element
 Titel 3.3.3.3.
 § 150
 
-Beschluss
 25.01.2012
 25.01.2012
 25.01.2012
@@ -9193,7 +9437,6 @@ Beschluss
 25.01.2012
 25.01.2012
 
-Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
@@ -9253,9 +9496,6 @@ Titel 3.3.3.
 § 184 Abs. 1
 § 187 Abs. 2bis
 § 188
-§ 189 Abs. 2
-§ 191
-§ 191 Abs. 1
 
 25.01.2012
 25.01.2012
@@ -9297,9 +9537,6 @@ Titel 3.3.3.
 26.06.1966
 20.05.1979
 20.05.1979
-01.12.1985
-20.05.1979
-25.01.2012
 
 01.01.2013
 01.01.2013
@@ -9341,11 +9578,12 @@ Titel 3.3.3.
 01.01.1967
 01.01.1980
 01.01.1980
-01.01.1986
-01.01.1980
-01.01.2013
+
+100
 
 Änderung
+Sachüberschrift
+geändert
 geändert
 eingefügt
 eingefügt
@@ -9397,9 +9635,6 @@ eingefügt
 geändert
 eingefügt
 aufgehoben
-geändert
-totalrevidiert
-geändert
 
 GS Fundstelle
 GS 2012, 8
@@ -9434,11 +9669,13 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 GS 2012, 8
-
-99
+-
 
 211.1
 Element
+§ 189 Abs. 2
+§ 191
+§ 191 Abs. 1
 § 191 Abs. 2
 § 191 Abs. 2
 § 191 Abs. 3
@@ -9454,10 +9691,16 @@ Element
 § 220
 § 223 Abs. 1
 § 223 Abs. 2
+§ 224 Abs. 2
+§ 225 Abs. 2
+§ 225bis
 § 227bis
 § 227bis
 
 Beschluss
+01.12.1985
+20.05.1979
+25.01.2012
 29.01.1995
 25.01.2012
 29.01.1995
@@ -9473,10 +9716,16 @@ Beschluss
 20.05.1979
 10.03.2010
 10.03.2010
+17.05.2017
+17.05.2017
+17.05.2017
 20.05.1979
 24.08.2011
 
 Inkrafttreten
+01.01.1986
+01.01.1980
+01.01.2013
 01.01.1996
 01.01.2013
 01.01.1996
@@ -9492,6 +9741,9 @@ Inkrafttreten
 01.01.1980
 01.01.2011
 01.01.2011
+01.10.2017
+01.10.2017
+01.10.2017
 01.01.1980
 01.01.2012
 
@@ -9565,11 +9817,6 @@ Inkrafttreten
 § 250 Abs. 6
 § 250bis
 § 250bis
-§ 252
-§ 257 Abs. 1
-§ 257 Abs. 2
-§ 259 Abs. 4
-§ 260 Abs. 2
 
 10.12.2008
 10.12.2008
@@ -9581,11 +9828,6 @@ Inkrafttreten
 03.07.2013
 10.12.2008
 03.07.2013
-03.12.1978
-05.04.1981
-20.05.1979
-10.03.2010
-03.12.1978
 
 01.07.2009
 01.07.2009
@@ -9597,16 +9839,12 @@ Inkrafttreten
 01.04.2014
 01.07.2009
 01.04.2014
-01.07.1979
-01.01.1982
-01.01.1980
-01.01.2011
-01.07.1979
-
-100
 
 Änderung
 geändert
+totalrevidiert
+geändert
+geändert
 aufgehoben
 aufgehoben
 totalrevidiert
@@ -9621,6 +9859,9 @@ totalrevidiert
 totalrevidiert
 geändert
 aufgehoben
+geändert
+geändert
+eingefügt
 eingefügt
 Sachüberschrift
 geändert
@@ -9653,11 +9894,6 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
 aufgehoben
 
 GS Fundstelle
@@ -9666,14 +9902,24 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 GS 2012, 8
+GS 2012, 8
+GS 2017, 25
+GS 2017, 25
+GS 2017, 25
 GS 2011, 19
 GS 2013, 28
 GS 2013, 28
 GS 2013, 28
--
+
+101
 
 211.1
 Element
+§ 252
+§ 257 Abs. 1
+§ 257 Abs. 2
+§ 259 Abs. 4
+§ 260 Abs. 2
 § 264 Abs. 2
 § 266
 § 267
@@ -9683,6 +9929,11 @@ Element
 § 269
 
 Beschluss
+03.12.1978
+05.04.1981
+20.05.1979
+10.03.2010
+03.12.1978
 24.09.1978
 10.12.2008
 20.05.1979
@@ -9692,6 +9943,11 @@ Beschluss
 11.05.2004
 
 Inkrafttreten
+01.07.1979
+01.01.1982
+01.01.1980
+01.01.2011
+01.07.1979
 01.04.1979
 01.07.2009
 01.01.1980
@@ -9803,7 +10059,6 @@ Titel 5.2.2.4.
 § 297 Abs. 4
 § 297 Abs. 5
 § 298
-§ 298
 
 24.08.2011
 20.05.1979
@@ -9812,7 +10067,6 @@ Titel 5.2.2.4.
 01.12.1985
 01.12.1985
 07.02.1999
-24.08.2011
 
 01.01.2012
 01.01.1980
@@ -9821,81 +10075,62 @@ Titel 5.2.2.4.
 01.01.1986
 01.01.1986
 01.08.1999
-01.01.2012
 
-§ 298 Abs. 2
-§ 298 Abs. 3
-§ 299
-
-24.08.2011
-24.08.2011
-24.08.2011
-
-01.01.2012
-01.01.2012
-01.01.2012
-
-§ 299 Abs. 2
-
-24.08.2011
-
-01.01.2012
+102
 
 Änderung
 aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 totalrevidiert
 totalrevidiert
 geändert
 aufgehoben
 eingefügt
 Sachüberschrift
-geändert
-aufgehoben
-totalrevidiert
-Sachüberschrift
-geändert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-aufgehoben
-Sachüberschrift
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-Sachüberschrift
-geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 totalrevidiert
 Sachüberschrift
 geändert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
 eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+totalrevidiert
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 Sachüberschrift
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+totalrevidiert
 
 GS Fundstelle
 GS 2011, 19
@@ -9918,16 +10153,79 @@ GS 2011, 19
 GS 2015, 19
 GS 2015, 19
 GS 2011, 19
-GS 2011, 19
-GS 2011, 19
-GS 2011, 19
-GS 2011, 19
-GS 2011, 19
-
-101
+-
 
 211.1
 Element
+§ 298
+
+Beschluss
+24.08.2011
+
+Inkrafttreten
+01.01.2012
+
+GS Fundstelle
+GS 2011, 19
+
+01.01.2012
+01.01.2016
+01.01.2011
+01.01.2011
+01.01.1980
+01.01.1980
+01.01.1980
+01.01.1980
+01.01.2012
+01.01.2000
+01.01.2000
+01.01.1980
+01.01.1980
+01.01.2007
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Änderung
+Sachüberschrift
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+totalrevidiert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+§ 298 Abs. 2
+§ 298 Abs. 3
+§ 299
+
+24.08.2011
+24.08.2011
+24.08.2011
+
+01.01.2012
+01.01.2012
+01.01.2012
+
+§ 299 Abs. 2
 § 300 Abs. 2
 § 302
 § 305 Abs. 2
@@ -9975,16 +10273,8 @@ Titel 7.1.3.
 § 368bis
 § 368ter
 § 368quater
-§ 368quinquies
-Titel 7.1.4.
-§ 368sexies
-Titel 7.1.5.
-§ 368septies
-Titel 7.1.6.
 
-102
-
-Beschluss
+24.08.2011
 13.05.2015
 10.03.2010
 10.03.2010
@@ -10002,50 +10292,6 @@ Beschluss
 10.03.2010
 10.03.2010
 10.03.2010
-
-Inkrafttreten
-01.01.2016
-01.01.2011
-01.01.2011
-01.01.1980
-01.01.1980
-01.01.1980
-01.01.1980
-01.01.2012
-01.01.2000
-01.01.2000
-01.01.1980
-01.01.1980
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-
-Änderung
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-totalrevidiert
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-GS Fundstelle
-GS 2015, 19
-GS 2011, 19
--
-
 10.03.2010
 10.03.2010
 10.03.2010
@@ -10097,12 +10343,6 @@ eingefügt
 04.12.1977
 04.12.1977
 04.12.1977
-04.12.1977
-06.12.1987
-06.12.1987
-10.05.2000
-10.05.2000
-10.12.2008
 
 01.01.2011
 01.01.2011
@@ -10123,12 +10363,6 @@ eingefügt
 01.01.1978
 01.01.1978
 01.01.1978
-01.01.1978
-01.01.1988
-01.01.1988
-01.01.2001
-01.01.2001
-01.07.2009
 
 aufgehoben
 geändert
@@ -10145,12 +10379,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -10159,8 +10387,24 @@ eingefügt
 GS 2012, 8
 -
 
+GS 2011, 19
+GS 2011, 19
+GS 2011, 19
+GS 2011, 19
+GS 2015, 19
+GS 2011, 19
+-
+
+103
+
 211.1
 Element
+§ 368quinquies
+Titel 7.1.4.
+§ 368sexies
+Titel 7.1.5.
+§ 368septies
+Titel 7.1.6.
 § 368octies
 Titel 7.1.7
 § 368novies
@@ -10168,7 +10412,15 @@ Titel 7.1.7
 § 371
 § 372
 
+104
+
 Beschluss
+04.12.1977
+06.12.1987
+06.12.1987
+10.05.2000
+10.05.2000
+10.12.2008
 10.12.2008
 24.08.2011
 24.08.2011
@@ -10177,6 +10429,12 @@ Beschluss
 10.05.2000
 
 Inkrafttreten
+01.01.1978
+01.01.1988
+01.01.1988
+01.01.2001
+01.01.2001
+01.07.2009
 01.07.2009
 01.01.2012
 01.01.2012
@@ -10188,6 +10446,12 @@ Inkrafttreten
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 totalrevidiert
 totalrevidiert
@@ -10196,5 +10460,3 @@ GS Fundstelle
 GS 2011, 19
 GS 2011, 19
 -
-
-103
