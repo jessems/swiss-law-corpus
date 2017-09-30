@@ -3,464 +3,322 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über das Informatik- und Telekommunikationsmanagement in der Kantonsverwaltung"
 lang: "de"
-version: "2015-11-03"
-source: "https://www.lexfind.ch/tolv/22782/de"
+version: "2017-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/5053/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.96.11
-Verordnung
-vom 3. November 2015
 
-über das Informatik- und Telekommunikationsmanagement
-in der Kantonsverwaltung
+Verordnung über das Informatik- und Telekommunikationsmanagement in der Kantonsverwaltung
+
+vom 03.11.2015 (Fassung in Kraft getreten am 01.10.2017)
 
 Der Staatsrat des Kantons Freiburg
+
 auf Antrag der Finanzdirektion,
 
 beschliesst:
-1. Allgemeine Bestimmungen
-Art. 1
-Zweck und Gegenstand
-1 Diese Verordnung gewährleistet einen effizienten und rationellen Einsatz
-der
-Informatikund
-Telekommunikationsmittel
-sowie
-der
-Informationssysteme in der Kantonsverwaltung.
-2 Zu diesem Zweck schafft sie die notwendigen Fachorgane, legt die
-Befugnisse der zuständigen Behörden und Organe fest und bestimmt,
-welche Verwaltungs- und Führungsinstrumente geeignet sind, um dafür zu
-sorgen,
-dass
-Hardware
-sowie
-Informationsund
-Telekommunikationstechnologien in Anbetracht der ständigen und rasanten
-Entwicklung in diesen Bereichen einwandfrei funktionieren.
-Art. 2
 
-Begriffsbestimmung
+# 1 Allgemeine Bestimmungen
 
-1 Unter Informationssystem versteht man eine organisierte Gesamtheit von
+###### Art. 1 Zweck und Gegenstand
 
-Ressourcen zur Beschaffung, Gruppierung, Klassifizierung, Bearbeitung
-und Verbreitung von Informationen.
-2 Unter Informatiksystem versteht man eine Gesamtheit von Hardware und
-Software zur Bearbeitung, Aufbewahrung und Übermittlung von
-Informationen in elektronischer Form.
-3 Unter Tätigkeitsbereich versteht man eine Gesamtheit von Akteuren, die
-ein gemeinsames Ziel verfolgen oder Informationssysteme teilen.
+<sup>1</sup> Diese Verordnung gewährleistet einen effizienten und rationellen Einsatz der Informatik- und Telekommunikationsmittel sowie der Informationssysteme in der Kantonsverwaltung.
 
-1
+<sup>2</sup> Zu diesem Zweck schafft sie die notwendigen Fachorgane, legt die Befugnisse der zuständigen Behörden und Organe fest und bestimmt, welche Verwaltungs- und Führungsinstrumente geeignet sind, um dafür zu sorgen, dass Hardware sowie Informations- und Telekommunikationstechnologien in Anbetracht der ständigen und rasanten Entwicklung in diesen Bereichen einwandfrei funktionieren.
 
-Informatikmanagement in der Kantonsverwaltung – V
+###### Art. 2 Begriffsbestimmung
 
-122.96.11
+<sup>1</sup> Unter Informationssystem versteht man eine organisierte Gesamtheit von Ressourcen zur Beschaffung, Gruppierung, Klassifizierung, Bearbeitung und Verbreitung von Informationen.
 
-2. Organisation
-Art. 3
-Staatsrat
-Der Staatsrat hat folgende Aufgaben:
-a) Er bestimmt die strategischen Ausrichtungen.
-b) Er beschliesst die Sicherheitspolitik für die Informationssysteme.
-c) Er genehmigt den Masterplan für die Informationssysteme.
-d) Er genehmigt den kantonalen Informatikmasterplan.
-e) Er beschliesst im Rahmen des Voranschlagsverfahrens den Globalkredit
-für das Informatikbudget.
-f) Er ernennt die Mitglieder der Informatikkommission des Staates (IKS).
-g) Er setzt die von der IKS vorgeschlagenen Kommissionen ein.
-Art. 4
+<sup>2</sup> Unter Informatiksystem versteht man eine Gesamtheit von Hardware und Software zur Bearbeitung, Aufbewahrung und Übermittlung von Informationen in elektronischer Form.
 
-Finanzdirektion
+<sup>3</sup> Unter Tätigkeitsbereich versteht man eine Gesamtheit von Akteuren, die ein gemeinsames Ziel verfolgen oder Informationssysteme teilen.
 
-Die Finanzdirektion nimmt die folgenden Aufgaben wahr:
-a) Sie erlässt die erforderlichen Richtlinien, die dem Geltungsbereich
-dieser Verordnung entsprechen und für die nicht das Amt für
-Informatik und Telekommunikation zuständig ist.
-b) Sie schliesst Vereinbarungen für Informatikdienstleistungen ab mit
-Dritten und mit denjenigen Einheiten der Kantonsverwaltung, die über
-die organisatorische und administrative Autonomie verfügen, ihre
-Informatikstrategie
-eigenständig
-festzulegen
-und
-ihre
-Informatikausstattung eigenständig zu verwalten.
-Art. 5
+# 2 Organisation
 
-Amt für Informatik und Telekommunikation
-a) Aufgaben
-1 Das Amt für Informatik und Telekommunikation (ITA) sorgt dafür, dass
-die Informatik- und Telekommunikationsmittel bereitstehen, die für den
-einwandfreien Arbeitsbetrieb in der Kantonsverwaltung erforderlich sind.
-2 Das ITA hat insbesondere folgende Aufgaben:
-a) Es schlägt zusammen mit den Verwaltungseinheiten zuhanden der IKS
-die strategischen Ausrichtungen und den Informatikmasterplan für
-jeden Tätigkeitsbereich vor und sorgt für deren Umsetzung.
-b) Es erbringt Informatikdienstleistungen entsprechend den definierten
-Ausrichtungen und Zielsetzungen.
-c) Es schlägt die Kriterien für die Priorisierung von Projekten und deren
-Start entsprechend den verfügbaren Mitteln vor.
-2
+###### Art. 3 Staatsrat
 
-Informatikmanagement in der Kantonsverwaltung – V
+<sup>1</sup> Der Staatsrat hat folgende Aufgaben:
 
-122.96.11
+- a) Er bestimmt die strategischen Ausrichtungen.
+- b) Er beschliesst die Sicherheitspolitik für die Informationssysteme.
+- c) Er genehmigt den Masterplan für die Informationssysteme.
+- d) Er genehmigt den kantonalen Informatikmasterplan.
+- e) Er beschliesst im Rahmen des Voranschlagsverfahrens den Globalkredit für das Informatikbudget.
+- f) Er ernennt die Mitglieder der Informatikkommission des Staates (IKS).
+- g) Er setzt die von der IKS vorgeschlagenen Kommissionen ein.
 
-d) Es führt die IT-Projektportfolios und sorgt dafür, dass das
-Informatikbudget entsprechend der Prioritätensetzung des Staatsrats auf
-die Tätigkeitsbereiche verteilt wird.
-e) Es schlägt die Sicherheitspolitik für die Informationssysteme vor und
-setzt sie um.
-f) Es erfüllt die Aufgaben, für die es nach den Bestimmungen über die
-Sicherheit der Personendaten zuständig ist.
-g) Es wirkt an der Harmonisierung der Informationssysteme zur
-Optimierung der Zusammenarbeit und für einen besseren
-Informationsaustausch mit.
-h) Es erarbeitet die technischen Richtlinien und die Weisungen zur
-Optimierung und Vereinfachung der Informationsbearbeitung.
-i) Es schlägt Informatiklösungen vor, beschafft Hardware und Software
-und verhandelt die Serviceverträge mit Blick auf die Rationalisierung,
-Standardisierung und Mutualisierung der Informationstechnologien;
-Tätigkeitsbereiche, die besondere Kenntnisse und Kompetenzen
-erfordern, bleiben vorbehalten.
-j) Es garantiert Unterhalt und Betrieb der Software und der Infrastruktur
-und gewährleistet für diese Software die Schulung und die
-Unterstützung der Nutzerinnen und Nutzer nach Massgabe des
-erforderlichen Serviceniveaus.
-k) Es setzt Massnahmen zur Kostenkontrolle und -bewältigung im Bereich
-Informatik und Telekommunikation um.
-l) Es setzt die Vereinbarungen für Informatikdienstleistungen gemäss
-Artikel 4 Bst. b um.
-m) Es führt die Aufgaben aus, die sich aus dem Geltungsbereich dieser
-Verordnung ergeben und durch die Gesetzgebung oder diese
-Verordnung nicht einem anderen Organ übertragen werden.
-3 Die Befugnisse der Universität und der zur Fachhochschule Westschweiz
-gehörenden Freiburger Hochschulen im Informatikbereich bleiben
-vorbehalten.
-Art. 6
+###### Art. 4 Finanzdirektion
 
-b) Zusammenarbeit
+<sup>1</sup> Die Finanzdirektion schliesst Vereinbarungen für Informatikdienstleistungen mit Dritten und mit denjenigen Einheiten der Kantonsverwaltung, die über die organisatorische und administrative Autonomie verfügen, ihre Informatikstrategie eigenständig festzulegen und ihre Informatikausstattung eigenständig zu verwalten, ab.
 
-1
+###### Art. 5 Amt für Informatik und Telekommunikation – Aufgaben
 
-Das ITA erfüllt seine Aufgaben in enger Zusammenarbeit mit den
-Direktionen des Staatsrats, den Verwaltungseinheiten und allen Stellen, die
-seine Dienstleistungen in Anspruch nehmen. Sie übermitteln dem ITA alle
-sachdienlichen Informationen zur Ausführung seiner Aufgaben sowie der
-Aufgaben der IKS und der Aufgaben der Fachkommissionen.
+<sup>1</sup> Das Amt für Informatik und Telekommunikation (ITA) sorgt dafür, dass die Informatik- und Telekommunikationsmittel bereitstehen, die für den einwandfreien Arbeitsbetrieb in der Kantonsverwaltung erforderlich sind.
 
-3
+<sup>2</sup> Das ITA hat insbesondere folgende Aufgaben:
 
-Informatikmanagement in der Kantonsverwaltung – V
+- a) Es schlägt zusammen mit den Verwaltungseinheiten zuhanden der IKS die strategischen Ausrichtungen und den Informatikmasterplan für jeden Tätigkeitsbereich vor und sorgt für deren Umsetzung.
+- b) Es erbringt Informatikdienstleistungen entsprechend den definierten Ausrichtungen und Zielsetzungen.
+- c) Es schlägt die Kriterien für die Priorisierung von Projekten und deren Start entsprechend den verfügbaren Mitteln vor.
+- d) Es führt die IT-Projektportfolios und sorgt dafür, dass das Informatikbudget entsprechend der Prioritätensetzung des Staatsrats auf die Tätigkeitsbereiche verteilt wird.
+- e) Es schlägt die Sicherheitspolitik für die Informationssysteme vor und setzt sie um.
+- f) Es erfüllt die Aufgaben, für die es nach den Bestimmungen über die Sicherheit der Personendaten zuständig ist.
+- g) Es wirkt an der Harmonisierung der Informationssysteme zur Optimierung der Zusammenarbeit und für einen besseren Informationsaustausch mit.
+- h) Es erarbeitet die technischen Richtlinien und die Weisungen zur Optimierung und Vereinfachung der Informationsbearbeitung.
+- i) Es schlägt Informatiklösungen vor, beschafft Hardware und Software und verhandelt die Serviceverträge mit Blick auf die Rationalisierung, Standardisierung und Mutualisierung der Informationstechnologien; Tätigkeitsbereiche, die besondere Kenntnisse und Kompetenzen erfordern, bleiben vorbehalten.
+- j) Es garantiert Unterhalt und Betrieb der Software und der Infrastruktur und gewährleistet für diese Software die Schulung und die Unterstützung der Nutzerinnen und Nutzer nach Massgabe des erforderlichen Serviceniveaus.
+- k) Es setzt Massnahmen zur Kostenkontrolle und -bewältigung im Bereich Informatik und Telekommunikation um.
+- l) Es setzt die Vereinbarungen für Informatikdienstleistungen gemäss Artikel 4 Bst. b um.
+- m) Es führt die Aufgaben aus, die sich aus dem Geltungsbereich dieser Verordnung ergeben und durch die Gesetzgebung oder diese Verordnung nicht einem anderen Organ übertragen werden.
 
-122.96.11
+<sup>3</sup> Die Befugnisse der Universität und der zur Fachhochschule Westschweiz gehörenden Freiburger Hochschulen im Informatikbereich bleiben vorbehalten.
 
-2
+###### Art. 6 Amt für Informatik und Telekommunikation – Zusammenarbeit
 
-Das ITA berät und unterstützt die Verwaltungseinheiten bei der
-Projektdefinition, -organisation und -leitung. Es wirkt bei der Anstellung
-ihres Informatikpersonals mit.
-3 Es übernimmt die Koordination innerhalb der Verwaltung und mit Bund,
-Kantonen, Gemeinden und anderen öffentlich-rechtlichen Organen oder
-Privaten in IT- und Telekommunikationsbelangen.
-Art. 7
+<sup>1</sup> Das ITA erfüllt seine Aufgaben in enger Zusammenarbeit mit den Direktionen des Staatsrats, den Verwaltungseinheiten und allen Stellen, die seine Dienstleistungen in Anspruch nehmen. Sie übermitteln dem ITA alle sachdienlichen Informationen zur Ausführung seiner Aufgaben sowie der Aufgaben der IKS und der Aufgaben der Fachkommissionen.
 
-Informatikkommission des Staates (IKS)
-a) Bildung und Zusammensetzung
-1 Die Informatikkommission des Staates (IKS) ist das Organ des Staatsrats
-in Informatikbelangen. Sie ist administrativ der Finanzdirektion
-zugewiesen.
-2 Sie wird von der Vorsteherin oder vom Vorsteher der Finanzdirektion
-präsidiert, und ihr gehören ausserdem sechs bis zehn vom Staatsrat
-ernannte Mitglieder an:
-a) vier bis sieben Mitglieder aus Einheiten, die Leistungsempfängerinnen
-des ITA sind; diese Mitglieder müssen gesamthaft repräsentativ für die
-verschiedenen Tätigkeitsbereiche der Kantonsverwaltung sein;
-b) zwei bis drei im IT-Bereich aktive Mitglieder, die aber keiner Einheit
-angehören, die Leistungsempfängerin des ITA ist; diese Mitglieder
-können verwaltungsextern ausgewählt werden.
-3 Die Direktorin oder der Direktor des ITA nimmt mit beratender Stimme
-an den Sitzungen teil.
-4 Die IKS kann externe Fachpersonen beiziehen.
-Art. 8
+<sup>2</sup> Das ITA berät und unterstützt die Verwaltungseinheiten bei der Projektdefinition, -organisation und -leitung. Es wirkt bei der Anstellung ihres Informatikpersonals mit.
 
-b) Aufgaben
+<sup>3</sup> Es übernimmt die Koordination innerhalb der Verwaltung und mit Bund, Kantonen, Gemeinden und anderen öffentlich-rechtlichen Organen oder Privaten in IT- und Telekommunikationsbelangen.
 
-Die IKS hat Entscheidungsbefugnis. Sie hat insbesondere folgende
-Aufgaben:
-a) Sie validiert die Unterlagen, die dem Staatsrat zur Genehmigung zu
-unterbreiten sind.
-b) Sie definiert, was unter dem Begriff «bedeutende Informatikprojekte»
-zu verstehen ist.
-c) Sie beschliesst bedeutende Informatikprojekte und betreut das
-Projektportfolio, insbesondere unter den Gesichtspunkten der
-Projektleitung, der Finanzen und der Einhaltung der staatsrätlichen
-Prioritäten.
-d) Sie schlichtet bei Uneinigkeit zwischen dem ITA und einer
-Verwaltungseinheit.
+###### Art. 7 Informatikkommission des Staates (IKS) – Bildung und Zusammensetzung
 
-4
+<sup>1</sup> Die Informatikkommission des Staates (IKS) ist das Organ des Staatsrats in Informatikbelangen. Sie ist administrativ der Finanzdirektion zugewiesen.
 
-Informatikmanagement in der Kantonsverwaltung – V
+<sup>2</sup> Sie wird von der Vorsteherin oder vom Vorsteher der Finanzdirektion präsidiert, und ihr gehören ausserdem sechs bis zehn vom Staatsrat ernannte Mitglieder an:
 
-122.96.11
+- a) vier bis sieben Mitglieder aus Einheiten, die Leistungsempfängerinnen des ITA sind; diese Mitglieder müssen gesamthaft repräsentativ für die verschiedenen Tätigkeitsbereiche der Kantonsverwaltung sein;
+- b) zwei bis drei im IT-Bereich aktive Mitglieder, die aber keiner Einheit angehören, die Leistungsempfängerin des ITA ist; diese Mitglieder können verwaltungsextern ausgewählt werden.
 
-e) Sie nimmt Stellung zu Verordnungen und Richtlinien, Konzepten und
-sonstigen wichtigen Informatikfragen, insbesondere solchen, über die
-der Staatsrat entscheiden muss.
-Art. 9
+<sup>3</sup> Die Direktorin oder der Direktor des ITA nimmt mit beratender Stimme an den Sitzungen teil.
 
-c) Arbeitsweise
+<sup>4</sup> Die IKS kann externe Fachpersonen beiziehen.
 
-1 Das ITA führt das Sekretariat der IKS.
-2 Für die IKS gelten zudem die Bestimmungen des Reglements über die
-Organisation und die Arbeitsweise der Kommissionen des Staates.
+###### Art. 8 Informatikkommission des Staates (IKS) – Aufgaben
 
-Art. 10
+<sup>1</sup> Die IKS hat Entscheidungsbefugnis. Sie hat insbesondere folgende Aufgaben:
 
-d) Entschädigungen
+- a) Sie validiert die Unterlagen, die dem Staatsrat zur Genehmigung zu unterbreiten sind.
+- b) Sie definiert, was unter dem Begriff «bedeutende Informatikprojekte» zu verstehen ist.
+- c) Sie beschliesst bedeutende Informatikprojekte und betreut das Projektportfolio, insbesondere unter den Gesichtspunkten der Projektleitung, der Finanzen und der Einhaltung der staatsrätlichen Prioritäten.
+- d) Sie schlichtet bei Uneinigkeit zwischen dem ITA und einer Verwaltungseinheit.
+- e) Sie nimmt Stellung zu Verordnungen und Richtlinien, Konzepten und sonstigen wichtigen Informatikfragen, insbesondere solchen, über die der Staatsrat entscheiden muss.
 
-Die Vergütungen für die Mitglieder der IKS richten sich nach den
-Bestimmungen der Verordnung über die Entschädigung der Mitglieder der
-Kommissionen des Staates.
-Art. 11
-Fachkommissionen
-1 Bei Bedarf werden Fachkommissionen eingesetzt, um die Planung,
-Steuerung und Umsetzung von Projekten in Tätigkeitsbereichen zu
-gewährleisten, die besondere Sachkenntnisse und -kompetenzen erfordern.
-2 Eine Fachkommissionen wird jeweils von demjenigen Mitglied der IKS
-präsidiert, das den betroffenen Tätigkeitsbereich vertritt.
-3 Die Fachkommissionen erhalten ihre Weisungen von der IKS, welche die
-entsprechenden Mitglieder dafür bezeichnet.
-4 Zusammensetzung, Befugnisse, Aufgaben und Funktionsweise der
-Fachkommissionen sind in den Anhängen zu dieser Verordnung geregelt.
-5 Die Vergütungen für die Fachkommissionsmitglieder richten sich nach
-den Bestimmungen der Verordnung über die Entschädigung der Mitglieder
-der Kommissionen des Staates.
-3. Verwaltungs- und Führungsinstrumente
-Art. 12
-Sicherheitspolitik für die Informationssysteme
-1 Die Sicherheitspolitik für die Informationssysteme definiert die
-allgemeine Zielsetzung und die Umsetzungsgrundsätze beim Schutz von
-Informationen, insbesondere von Personendaten, und sorgt dafür, dass
-deren Verfügbarkeit, Integrität und Vertraulichkeit jederzeit gewährleistet
-ist.
-2 Sie berücksichtigt die Sicherheitsanforderungen für den Schutz der
-Personendaten und wird der Kantonalen Behörde für Öffentlichkeit und
-Datenschutz zur Stellungnahme vorgelegt.
+###### Art. 9 Informatikkommission des Staates (IKS) – Arbeitsweise
 
-5
+<sup>1</sup> Das ITA führt das Sekretariat der IKS.
 
-Informatikmanagement in der Kantonsverwaltung – V
+<sup>2</sup> Für die IKS gelten zudem die Bestimmungen des Reglements über die Organisation und die Arbeitsweise der Kommissionen des Staates.
 
-122.96.11
+###### Art. 10 Informatikkommission des Staates (IKS) – Entschädigungen
 
-3 Sie wird regelmässig aktualisiert und den Benutzerinnen und Benutzern in
+<sup>1</sup> Die Vergütungen für die Mitglieder der IKS richten sich nach den Bestimmungen der Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates.
 
-geeigneter Form zur Kenntnis gebracht.
-Art. 13
+###### Art. 11 Fachkommissionen
 
-Masterplan für die Informationssysteme
+<sup>1</sup> Bei Bedarf werden Fachkommissionen eingesetzt, um die Planung, Steuerung und Umsetzung von Projekten in Tätigkeitsbereichen zu gewährleisten, die besondere Sachkenntnisse und -kompetenzen erfordern.
 
-1
+<sup>2</sup> Eine Fachkommissionen wird jeweils von demjenigen Mitglied der IKS präsidiert, das den betroffenen Tätigkeitsbereich vertritt.
 
-Der Masterplan für die Informationssysteme definiert für einen
-bestimmten Zeitraum die Ziele, Etappen und Projekte bei der Entwicklung
-eines Informationssystems für einen bestimmten Tätigkeitsbereich.
-2 Er entspricht den beschlossenen strategischen Ausrichtungen und wird mit
-dem Finanzplan koordiniert.
-Art. 14
-Kantonaler Informatikmasterplan
-1 Der kantonale Informatikmasterplan definiert für einen bestimmten
-Zeitraum die wichtigsten technischen Projekte für die einzelnen
-Tätigkeitsbereiche; dabei berücksichtigt er die neuen Informations- und
-Telekommunikationstechnologien.
-2 Er plant die Mittel ein, die für die Umsetzung der Projekte zur
-Entwicklung der Informationssysteme und der Projektportfolios
-erforderlich sind.
-3 Er stützt sich auf die beschlossenen strategischen Ausrichtungen und wird
-mit dem Finanzplan koordiniert.
-Art. 15
+<sup>3</sup> Die Fachkommissionen erhalten ihre Weisungen von der IKS, welche die entsprechenden Mitglieder dafür bezeichnet.
 
-Informatik-Projektportfolios
+<sup>4</sup> Zusammensetzung, Befugnisse, Aufgaben und Funktionsweise der Fachkommissionen sind in den Anhängen zu dieser Verordnung geregelt.
 
-1 Ein Projektportfolio ist ein Repositorium, das sämtliche projektbezogenen
+<sup>5</sup> Die Vergütungen für die Fachkommissionsmitglieder richten sich nach den Bestimmungen der Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates.
 
-Informationen enthält. Es liefert die nötigen Kontrollinstrumente für die
-Projektbegleitung.
-2 Es richtet sich nach dem Masterplan für die Informationssysteme und dem
-kantonalen Informatikmasterplan.
-3 Die Informatik-Portfolios werden nach Tätigkeitsbereichen geführt, damit
-die persönlichen und finanziellen Mittel optimal zugewiesen werden
-können.
-4. Schlussbestimmungen
-Art. 16
-Aufhebung bisherigen Rechts
-Der Beschluss vom 22. Dezember 1987 über die Planung und die
-Anwendung der Informatik in der Kantonsverwaltung, im Unterrichtswesen
-und in den kantonalen Anstalten (SGF 122.96.11) wird aufgehoben.
+# 3 Verwaltungs- und Führungsinstrumente
 
-6
+###### Art. 12 Sicherheitspolitik für die Informationssysteme
 
-Informatikmanagement in der Kantonsverwaltung – V
+<sup>1</sup> Die Sicherheitspolitik für die Informationssysteme definiert die allgemeine Zielsetzung und die Umsetzungsgrundsätze beim Schutz von Informationen, insbesondere von Personendaten, und sorgt dafür, dass deren Verfügbarkeit, Integrität und Vertraulichkeit jederzeit gewährleistet ist.
 
-Art. 17
+<sup>2</sup> Sie berücksichtigt die Sicherheitsanforderungen für den Schutz der Personendaten und wird der Kantonalen Behörde für Öffentlichkeit und Datenschutz zur Stellungnahme vorgelegt.
 
-122.96.11
+<sup>3</sup> Sie wird regelmässig aktualisiert und den Benutzerinnen und Benutzern in geeigneter Form zur Kenntnis gebracht.
 
-Änderung bisherigen Rechts
+###### Art. 13 Masterplan für die Informationssysteme
 
-Das Reglement vom 29. Juni 1999 über die Sicherheit der Personendaten
-(SGF 17.15) wird wie folgt geändert:
+<sup>1</sup> Der Masterplan für die Informationssysteme definiert für einen bestimmten Zeitraum die Ziele, Etappen und Projekte bei der Entwicklung eines Informationssystems für einen bestimmten Tätigkeitsbereich.
+
+<sup>2</sup> Er entspricht den beschlossenen strategischen Ausrichtungen und wird mit dem Finanzplan koordiniert.
+
+###### Art. 14 Kantonaler Informatikmasterplan
+
+<sup>1</sup> Der kantonale Informatikmasterplan definiert für einen bestimmten Zeitraum die wichtigsten technischen Projekte für die einzelnen Tätigkeitsbereiche; dabei berücksichtigt er die neuen Informations- und Telekommunikationstechnologien.
+
+<sup>2</sup> Er plant die Mittel ein, die für die Umsetzung der Projekte zur Entwicklung der Informationssysteme und der Projektportfolios erforderlich sind.
+
+<sup>3</sup> Er stützt sich auf die beschlossenen strategischen Ausrichtungen und wird mit dem Finanzplan koordiniert.
+
+###### Art. 15 Informatik-Projektportfolios
+
+<sup>1</sup> Ein Projektportfolio ist ein Repositorium, das sämtliche projektbezogenen Informationen enthält. Es liefert die nötigen Kontrollinstrumente für die Projektbegleitung.
+
+<sup>2</sup> Es richtet sich nach dem Masterplan für die Informationssysteme und dem kantonalen Informatikmasterplan.
+
+<sup>3</sup> Die Informatik-Portfolios werden nach Tätigkeitsbereichen geführt, damit die persönlichen und finanziellen Mittel optimal zugewiesen werden können.
+
+# 4 Schlussbestimmungen
+
+###### Art. 16 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Der Beschluss vom 22. Dezember 1987 über die Planung und die Anwendung der Informatik in der Kantonsverwaltung, im Unterrichtswesen und in den kantonalen Anstalten (SGF 122.96.11) wird aufgehoben.
+
+###### Art. 17 Änderung bisherigen Rechts
+
+<sup>1</sup> Das Reglement vom 29. Juni 1999 über die Sicherheit der Personendaten (SGF 17.15) wird wie folgt geändert:
+
 …
-Art. 18
 
-Inkrafttreten
+###### Art. 18 Inkrafttreten
 
-Diese Verordnung tritt sofort in Kraft.
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft.
 
-7
+# A1 ANHANG 1 – Kommission für Informatik im Unterrichtswesen
 
-Informatikmanagement in der Kantonsverwaltung – V
+###### Art. A1-1 Einsetzung und Status
 
-122.96.11
+<sup>1</sup> Es wird eine Kommission für Informatik im Unterrichtswesen (IKU) eingesetzt.
 
-ANHANG 1
-Kommission für Informatik im Unterrichtswesen
-1.1
-Einsetzung und Status
-1 Es wird eine Kommission für Informatik im Unterrichtswesen (IKU)
-eingesetzt.
-2 Diese Kommission ist das Organ der Informatikkommission des Staates
-(IKS) für Fragen der Informatik im Unterrichtswesen.
-1.2
+<sup>2</sup> Diese Kommission ist das Organ der Informatikkommission des Staates (IKS) für Fragen der Informatik im Unterrichtswesen.
 
-Zusammensetzung
+###### Art. A1-2 Zusammensetzung
 
-Der IKU gehören sieben bis zehn Mitglieder an, worunter die oder der
-Verantwortliche dieses Tätigkeitsbereichs des ITA sowie die oder der
-Verantwortliche der Fachstelle fri-tic. Die übrigen Mitglieder werden von
-der IKS ernannt.
-1.3
+<sup>1</sup> Der IKU gehören sieben bis zehn Mitglieder an, worunter die oder der Verantwortliche dieses Tätigkeitsbereichs des ITA sowie die oder der Verantwortliche der Fachstelle fri-tic. Die übrigen Mitglieder werden von der IKS ernannt.
 
-Aufgaben
-a) Allgemein
-Die IKU hat folgende Aufgaben:
-a) Sie nimmt Stellung zum Gesamtkonzept über die Informations- und
-Kommunikationstechnologien
-im
-Unterrichtswesen,
-beseitigt
-Inkompatibilitäten und nutzt alle möglichen Synergien bei seiner
-Umsetzung.
-b) Sie erarbeitet die Ausrichtungen und beantragt der IKS das Portfolio
-der pädagogischen, administrativen und technischen Projekte ihres
-Zuständigkeitsbereichs.
-c) Sie validiert die vom ITA in Zusammenarbeit mit der Fachstelle fri-tic
-aufgestellten technischen und organisatorischen Richtlinien.
-d) Sie harmonisiert die Wahl der Informatikmittel, die an den Schulen
-verwendet werden.
-e) Sie koordiniert die Budgeteingaben der kantonalen Schulen.
-f) Sie schlichtet allfällige Uneinigkeiten unter den kantonalen Schulen.
-g) Sie organisiert Arbeitsgruppen und schlägt der IKS die Bildung von
-Projektsteuerungsausschüssen vor.
-h) Sie unterstützt die Fachstelle fri-tic in ihren Koordinationsaufgaben.
-1.4
+###### Art. A1-3 Aufgaben – Allgemein
 
-b) Zuständigkeitsbereich
+<sup>1</sup> Die IKU hat folgende Aufgaben:
 
-1 Der Zuständigkeitsbereich der IKU erstreckt sich auf:
+- a) Sie nimmt Stellung zum Gesamtkonzept über die Informations- und Kommunikationstechnologien im Unterrichtswesen, beseitigt Inkompatibilitäten und nutzt alle möglichen Synergien bei seiner Umsetzung.
+- b) Sie erarbeitet die Ausrichtungen und beantragt der IKS das Portfolio der pädagogischen, administrativen und technischen Projekte ihres Zuständigkeitsbereichs.
+- c) Sie gibt zuhanden der IKS ihre Stellungnahme zu den vom ITA in Zusammenarbeit mit der Fachstelle fri-tic aufgestellten technischen und organisatorischen Richtlinien ab.
+- d) Sie harmonisiert die Wahl der Informatikmittel, die an den Schulen verwendet werden.
+- e) Sie koordiniert die Budgeteingaben der kantonalen Schulen.
+- f) Sie schlichtet allfällige Uneinigkeiten unter den kantonalen Schulen.
+- g) Sie organisiert Arbeitsgruppen und schlägt der IKS die Bildung von Projektsteuerungsausschüssen vor.
+- h) Sie unterstützt die Fachstelle fri-tic in ihren Koordinationsaufgaben.
 
-8
+###### Art. A1-4 Aufgaben – Zuständigkeitsbereich
 
-Informatikmanagement in der Kantonsverwaltung – V
+<sup>1</sup> Der Zuständigkeitsbereich der IKU erstreckt sich auf:
 
-122.96.11
+- a) die Schulen der Sekundarstufe 2, die Berufsfachschulen, das Interprofessionelle Weiterbildungszentrum, die Bildungszentren des Landwirtschaftlichen Instituts des Kantons Freiburg, die Pädagogische Hochschule, das Konservatorium sowie auf die sonstigen Schulen und Dienststellen, die vom ITA bereitgestellte Informatik- und Telekommunikationsmittel nutzen;
+- b) alle Lehrpersonen, Schülerinnen und Schüler, Studierenden sowie auf die technischen und Verwaltungsangestellten, welche die Informationssysteme der Schulen nutzen.
 
-a) die Schulen der Sekundarstufe 2, die Berufsfachschulen, das
-Interprofessionelle Weiterbildungszentrum, die Bildungszentren des
-Landwirtschaftlichen Instituts des Kantons Freiburg, die Pädagogische
-Hochschule, das Konservatorium sowie auf die sonstigen Schulen und
-Dienststellen, die vom ITA bereitgestellte Informatik- und
-Telekommunikationsmittel nutzen;
-b) alle Lehrpersonen, Schülerinnen und Schüler, Studierenden sowie auf
-die
-technischen und
-Verwaltungsangestellten,
-welche die
-Informationssysteme der Schulen nutzen.
-2 Die Informatikmittel im Zuständigkeitsbereich der Gemeinden bleiben
-vorbehalten.
-1.5
+<sup>2</sup> Die Informatikmittel im Zuständigkeitsbereich der Gemeinden bleiben vorbehalten.
 
-Funktionsweise
+###### Art. A1-5 Funktionsweise
 
-1 Die IKU verfügt über ein Büro und bezeichnet dessen Mitglieder. Das
+<sup>1</sup> Die IKU verfügt über ein Büro und bezeichnet dessen Mitglieder. Das Büro hat die Aufgabe, die Sitzungen der IKU vorzubereiten und die laufenden Geschäfte zu verfolgen. Es analysiert auch die Projekte und leitet seine Analysen gegebenenfalls mit einer Stellungnahme an die IKU weiter.
 
-Büro hat die Aufgabe, die Sitzungen der IKU vorzubereiten und die
-laufenden Geschäfte zu verfolgen. Es analysiert auch die Projekte und leitet
-seine Analysen gegebenenfalls mit einer Stellungnahme an die IKU weiter.
-2 Das Sekretariat der IKU wird von der Fachstelle fri-tic geführt.
-3 Für die IKU gelten zudem die Bestimmungen des Reglements über die
-Organisation und die Arbeitsweise der Kommissionen des Staates.
+<sup>2</sup> Das Sekretariat der IKU wird von der Fachstelle fri-tic geführt.
 
-9
+<sup>3</sup> Für die IKU gelten zudem die Bestimmungen des Reglements über die Organisation und die Arbeitsweise der Kommissionen des Staates.
 
-Informatikmanagement in der Kantonsverwaltung – V
+# A2 ANHANG 2 – E-Governmentkommission
 
-122.96.11
+###### Art. A2-1 Einsetzung und Status
 
-ANHANG 2
-E-Governmentkommission
-2.1
-Einsetzung und Status
-1 Es wird eine Fachkommission im Bereich des E-Government (EGovernmentkommission, EGovK) eingesetzt.
-2 Diese Kommission ist das Organ der Informatikkommission des Staates
-(IKS) für Fragen aus diesem Tätigkeitsbereich.
-2.2
+<sup>1</sup> Es wird eine Fachkommission im Bereich des E-Government (E-Governmentkommission, EGovK) eingesetzt.
 
-Zusammensetzung
+<sup>2</sup> Diese Kommission ist das Organ der Informatikkommission des Staates (IKS) für Fragen aus diesem Tätigkeitsbereich.
 
-1 Der EGovK gehören 7 bis 13 Mitglieder an.
-2 Sie wird von der Staatskanzlerin oder vom Staatskanzler präsidiert.
-3 Die weiteren Mitglieder werden vom Staatsrat ernannt.
+###### Art. A2-2 Zusammensetzung
 
-2.3
-Befugnisse
-Die EGovK hat beim E-Government folgende Befugnisse:
-a) Sie bereitet die Grundlagendokumente, wie die Strategie und den
-Umsetzungsplan, und das Projektportfolio vor.
-b) Sie bereitet die weiteren Entwürfe von Dokumenten (Verordnungen,
-Richtlinien, Konzepte, Stellungnahmen usw.) vor oder nimmt dazu
-Stellung.
-c) Sie fördert und unterstützt die E-Governmentinitiativen.
-d) Sie koordiniert die Umsetzung der Strategie, kontrolliert diese
-Umsetzung und schlichtet allfällige Meinungsverschiedenheiten
-zwischen den Umsetzungsorganen.
-e) Sie beaufsichtigt die Koordination der Schritte und den Erfahrungs- und
-Informationsaustausch zwischen der Kantonsverwaltung und den EGovernmentorganen des Bundes, des Kantons und der Freiburger
-Gemeinden.
-f) Sie entscheidet über die Vertretung in technischen Organen auf
-überkantonaler Ebene.
-g) Sie entscheidet über das Kommunikationskonzept und beaufsichtigt
-seine Umsetzung.
-2.4
-Arbeitsweise
-1 Die Arbeitsweise der EGovK wird im Reglement über die Organisation
-und die Arbeitsweise der Kommissionen des Staates geregelt.
-10
+<sup>1</sup> Der EGovK gehören 7 bis 13 Mitglieder an.
 
-Informatikmanagement in der Kantonsverwaltung – V
+<sup>2</sup> Sie wird von der Staatskanzlerin oder vom Staatskanzler präsidiert.
 
-122.96.11
+<sup>3</sup> Die weiteren Mitglieder werden vom Staatsrat ernannt.
 
-2 Die EGovK verfügt über ein ständiges Sekretariat, das der Staatskanzlei
+###### Art. A2-3 Befugnisse
 
-unterstellt und mit den nötigen technischen und rechtlichen Mitteln für die
-Erfüllung ihrer Aufgaben ausgestattet ist.
+<sup>1</sup> Die EGovK hat beim E-Government folgende Befugnisse:
 
-11
+- a) Sie bereitet die Grundlagendokumente, wie die Strategie und den Umsetzungsplan, und das Projektportfolio vor.
+- b) Sie bereitet die weiteren Entwürfe von Dokumenten (Verordnungen, Richtlinien, Konzepte, Stellungnahmen usw.) vor oder nimmt dazu Stellung.
+- c) Sie fördert und unterstützt die E-Governmentinitiativen.
+- d) Sie koordiniert die Umsetzung der Strategie, kontrolliert diese Umsetzung und schlichtet allfällige Meinungsverschiedenheiten zwischen den Umsetzungsorganen.
+- e) Sie beaufsichtigt die Koordination der Schritte und den Erfahrungs- und Informationsaustausch zwischen der Kantonsverwaltung und den E-Governmentorganen des Bundes, des Kantons und der Freiburger Gemeinden.
+- f) Sie entscheidet über die Vertretung in technischen Organen auf überkantonaler Ebene.
+- g) Sie entscheidet über das Kommunikationskonzept und beaufsichtigt seine Umsetzung.
+
+###### Art. A2-4 Arbeitsweise
+
+<sup>1</sup> Die Arbeitsweise der EGovK wird im Reglement über die Organisation und die Arbeitsweise der Kommissionen des Staates geregelt.
+
+<sup>2</sup> Die EGovK verfügt über ein ständiges Sekretariat, das der Staatskanzlei unterstellt und mit den nötigen technischen und rechtlichen Mitteln für die Erfüllung ihrer Aufgaben ausgestattet ist.
+
+# A3 ANHANG 3 – Informatikkommission für die Gerichtsbehörden
+
+###### Art. A3-1 Einsetzung und Status
+
+<sup>1</sup> Es wird eine auf das Gerichtswesen spezialisierte Informatikkommission eingesetzt, die Informatikkommission für die Gerichtsbehörden (IKGB).
+
+<sup>2</sup> Diese Kommission ist das Organ der Informatikkommission des Staates (IKS) für Fragen der Informatik im Gerichtswesen.
+
+###### Art. A3-2 Zusammensetzung
+
+<sup>1</sup> Der IKGB gehören folgende Mitglieder, die von der IKS ernannt werden, an:
+
+- a) eine Kantonsrichterin oder ein Kantonsrichter, die oder der das Präsidium innehat;
+- b) die Generalsekretärin oder der Generalsekretär des Kantonsgerichts, die oder der das Sekretariat führt;
+- c) eine Magistratsperson als Vertretung der Staatsanwaltschaft und des Zwangsmassnahmengerichts;
+- d) eine Magistratsperson als Vertretung der Bezirksgerichte;
+- e) eine Magistratsperson als Vertretung der Friedensgerichte;
+- f) eine Magistratsperson als Vertretung des Jugendstrafgerichts;
+- g) eine Person als Vertretung der Direktion für Sicherheit und Justiz;
+- h) eine Person als Vertretung des ITA;
+- i) eine Person als Vertretung des Justizrats.
+
+###### Art. A3-3 Aufgaben
+
+<sup>1</sup> Die IKGB hat folgende Aufgaben:
+
+- a) Sie nimmt die Bedarfsabklärung vor, bestimmt die allgemeinen Ausrichtungen des Informationssystems der Gerichtsbehörden und überwacht ihre Umsetzung.
+- b) Sie erlässt gegebenenfalls und nach Validierung durch die IKS die speziell für die Gerichtsbehörden geltenden Bestimmungen über die Informatikausstattung.
+- c) Sie unterbreitet der IKS das Projektportfolio ihres Zuständigkeitsbereichs sowie alle sonstigen Anträge.
+- d) Sie gibt zuhanden der IKS ihre Stellungnahme zu den vom ITA ausgearbeiteten Richtlinien und zu Vernehmlassungen, welche die Informatik und Telekommunikation betreffen, ab.
+- e) Sie wählt die von den Gerichtsbehörden verwendeten Softwareanwendungen aus; die Zuständigkeit der IKS bleibt vorbehalten.
+- f) Sie nimmt Stellung zu den Budgeteingaben der Gerichtsbehörden.
+- g) Sie schlichtet bei allfälligen Streitigkeiten in IT-Belangen unter den Gerichtsbehörden.
+- h) Sie organisiert Arbeitsgruppen und schlägt der IKS die Bildung von Projektsteuerungsausschüssen vor.
+
+###### Art. A3-4 Zuständigkeitsbereich
+
+<sup>1</sup> Der Zuständigkeitsbereich der IKGB erstreckt sich auf die Gerichtsbehörden gemäss Artikel 3 des Justizgesetzes vom 31. Mai 2010, mit Ausnahme der Oberämter.
+
+###### Art. A3-5 Büro
+
+<sup>1</sup> Die IKGB bezeichnet die Mitglieder ihres Büros. Das Büro hat die Aufgabe, die Sitzungen der IKGB vorzubereiten und die laufenden Geschäfte zu behandeln und nachzuverfolgen. Es analysiert auch die Anträge und die Projekte und leitet seine Analysen gegebenenfalls mit einer Stellungnahme an die IKGB weiter.
+
+<sup>2</sup> Das Büro wird von der Generalsekretärin oder vom Generalsekretär des Kantonsgerichts präsidiert.
+
+<sup>3</sup> Im Weiteren gelten die Bestimmungen des Reglements über die Organisation und die Arbeitsweise der Kommissionen des Staates.
+
+2015_111
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 03.11.2015 | Erlass | Grunderlass | 03.11.2015 | 2015_111 |
+| 22.08.2017 | Art. 4 | geändert | 01.10.2017 | 2017_072 |
+| 22.08.2017 | Art. 4 | geändert | 01.10.2017 | 2017_072 |
+| 22.08.2017 | Art. A1-3 | geändert | 01.10.2017 | 2017_072 |
+| 22.08.2017 | Abschnitt A3 | eingefügt | 01.10.2017 | 2017_072 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 03.11.2015 | 03.11.2015 | 2015_111 |
+| Art. 4 | geändert | 22.08.2017 | 01.10.2017 | 2017_072 |
+| Art. 4 | geändert | 22.08.2017 | 01.10.2017 | 2017_072 |
+| Art. A1-3 | geändert | 22.08.2017 | 01.10.2017 | 2017_072 |
+| Abschnitt A3 | eingefügt | 22.08.2017 | 01.10.2017 | 2017_072 |
