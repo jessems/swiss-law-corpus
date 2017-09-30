@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "271.1"
 title: "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/120358/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/120363/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21761"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung
 und zur Jugendstrafprozessordnung (EG ZSJ)
-vom 11.06.2009 (Stand 01.06.2013)
+vom 11.06.2009 (Stand 01.10.2017)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 3 ff. der Schweizerischen Zivilprozessordnung vom
@@ -173,8 +173,8 @@ Handelsregisterverordnung vom 17. Oktober 2007 [HRegV] 2)).
 Art. 7
 Handelsgericht
 1
-Das Handelsgericht ist als einzige kantonale Instanz zur Beurteilung der Streitigkeiten gemäss Artikel 5 Absatz 1 Buchstaben a bis d, g und h sowie Artikel 6
-Absatz 1 ZPO zuständig.
+Das Handelsgericht ist als einzige kantonale Instanz zur Beurteilung der Streitigkeiten gemäss Artikel 5 Absatz 1 Buchstaben a bis d, g bis i sowie Artikel 6
+Absatz 1 ZPO zuständig. *
 2
 
 Ebenso zuständig ist es für Streitigkeiten aus dem Recht der Handelsgesellschaften und Genossenschaften gemäss Artikel 6 Absatz 4 Buchstabe b ZPO,
@@ -591,18 +591,43 @@ Die Protokollführung erfolgt bei Gerichten und Staatsanwaltschaften unter
 Beizug einer Protokollführerin oder eines Protokollführers.
 2
 
-Bei polizeilichen Einvernahmen kann die einvernehmende Person das Protokoll selbst führen, es sei denn, die Einvernahme werde im Auftrag der Staatsanwaltschaft durchgeführt.
+Bei polizeilichen Einvernahmen kann die einvernehmende Person das Protokoll selbst führen. Bei Einvernahmen im Auftrag der Staatsanwaltschaft erfolgt
+die Protokollführung durch die einvernehmende Person nur mit Erlaubnis der
+Staatsanwaltschaft. *
 Art. 32
 Zustellung durch Veröffentlichung (Art. 88 StPO)
 1
 Die Zustellung durch Veröffentlichung erfolgt in den kantonalen Amtsblättern
 gemäss Publikationsgesetz vom 18. Januar 1993 (PuG)1).
+Art. 32a *
+
+Massnahmen zum Schutz von Personen ausserhalb eines Verfahrens (Art. 156 StPO)
+1
+Die Kantonspolizei kann Massnahmen zum Schutz von Personen ausserhalb
+eines Strafverfahrens treffen.
+2
+
+Sie kann Personen insbesondere mit einer Legende im Sinne von Artikel 288
+Absatz 1 StPO und den dafür notwendigen Urkunden ausstatten. Diese Massnahme bedarf der Genehmigung des kantonalen Zwangsmassnahmengerichts.
+3
+
+Ist die Schutzbedürftigkeit nicht mehr gegeben oder hält sich die Person nicht
+an die ihr erteilten Auflagen, hebt die Kantonspolizei die Massnahmen auf. Die
+Kantonspolizei teilt dem kantonalen Zwangsmassnahmengericht die Aufhebung einer Massnahme nach Absatz 2 mit.
 
 3.2 Rechtshängigkeit der Zivilklage
 Art. 33
 1
 Wird eine Zivilklage ganz oder teilweise auf den Zivilweg verwiesen (Art. 126
 StPO), so gilt für die Rechtshängigkeit Artikel 62 Absatz 1 ZPO.
+
+1)
+
+BSG 103.1
+
+13
+
+271.1
 
 3.3 Beweismittel
 Art. 34
@@ -617,15 +642,7 @@ zur Klärung der Einsprachegründe eine Einvernahme durchführen. Sie können
 das Protokoll selbst führen.
 Art. 35 *
 
-1)
-
-BSG 103.1
-
 …
-
-13
-
-271.1
 
 Art. 36
 Amtliche Sachverständige (Art. 183 StPO)
@@ -658,15 +675,15 @@ Staatsanwälten, den Gerichten und ihrer Verfahrensleitung.
 2
 
 Vorladungen können in ihrem Auftrag durch andere Mitarbeiterinnen und Mitarbeiter der Staatsanwaltschaft und der Gerichte ergehen.
-3
-
-Vorbehalten bleiben die gesetzlichen Zuständigkeiten der Kantonspolizei und
-der anderen Polizeiorgane des Kantons und der Gemeinden.
 
 271.1
 
 14
 
+3
+
+Vorbehalten bleiben die gesetzlichen Zuständigkeiten der Kantonspolizei und
+der anderen Polizeiorgane des Kantons und der Gemeinden.
 Art. 38
 
 Anordnung, Genehmigung und Verlängerung durch die Zwangsmassnahmengerichte
@@ -814,7 +831,7 @@ DNA-Profil-Gesetzes zu melden hat.
 4
 
 Die Behörde, die zuletzt mit der Sache befasst war, informiert die zentrale
-kantonale Stelle umgehend über das Eintreten der gesetzlichen Löschungsvoraussetzungen und holt gegebenenfalls die nach Artikel 17 des DNA-Profil-Gesetzes erforderliche richterliche Zustimmung ein.
+kantonale Stelle umgehend über das Eintreten der gesetzlichen Löschungsvoraussetzungen und holt gegebenenfalls die nach Artikel 17 des DNA-ProfilGesetzes erforderliche richterliche Zustimmung ein.
 
 1)
 2)
@@ -825,6 +842,22 @@ SR 363
 17
 
 271.1
+
+Art. 46b *
+
+Löschung von biometrischen erkennungsdienstlichen Daten des
+Bundes
+1
+Die zuständige Stelle der Justizleitung ist die zentrale kantonale Stelle, die
+der verantwortlichen Bundesbehörde das Eintreten der gesetzlichen Voraussetzungen für die Löschung von biometrischen erkennungsdienstlichen Daten
+nach den Artikeln 17 bis 21 der Verordnung des Bundesrates vom 6. Dezember
+2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten 1) zu
+melden hat.
+2
+
+Die Behörde, die zuletzt mit der Sache befasst war, informiert die zentrale
+kantonale Stelle umgehend über das Eintreten der gesetzlichen Löschungsvoraussetzungen und holt gegebenenfalls die nach Artikel 19 der Verordnung
+nach Absatz 1 erforderliche richterliche Zustimmung ein.
 
 3.5 Vorverfahren
 Art. 47
@@ -849,13 +882,22 @@ aussergewöhnlichen Todesfällen, richtet sich nach der Gesundheitsgesetzgebung.
 
 Vorbehalten bleiben Anzeigepflichten und -rechte sowie Befreiungen von der
 Anzeigepflicht für Behörden, Angestellte und Private nach der besonderen Gesetzgebung.
+
+1)
+
+SR 361.3
+
+271.1
+
+18
+
 Art. 49
 
 Antragsrecht der Behörden der Sozialhilfe und des Erwachsenenund Kindesschutzes
 1
 Die für den Vollzug der Gesetzgebungen über die Sozialhilfe und die Bevorschussung von Unterhaltsbeiträgen zuständigen Behörden sind zum Strafantrag wegen Vernachlässigung der Unterhaltspflichten im Sinne von Artikel 217
 Absatz 2 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937
-(StGB)1) befugt.
+(StGB)2) befugt.
 Art. 50
 
 Zuständige Staatsanwaltschaft
@@ -863,15 +905,6 @@ Zuständige Staatsanwaltschaft
 1
 Die Untersuchung obliegt in der Regel der örtlich zuständigen regionalen
 Staatsanwaltschaft.
-
-1)
-
-SR 311.0
-
-271.1
-
-18
-
 Art. 51
 
 2. Kantonale Staatsanwaltschaft für die Verfolgung von
@@ -907,6 +940,15 @@ Die Untersuchung von Fällen, die sich aufgrund ihrer Besonderheiten nicht für
 die Untersuchung durch die örtlich zuständige regionale Staatsanwaltschaft
 eignen und die nicht in den Zuständigkeitsbereich der Staatsanwaltschaft für
 Wirtschaftsdelikte fallen, obliegt der kantonalen Staatsanwaltschaft für besondere Aufgaben.
+
+2)
+
+SR 311.0
+
+19
+
+271.1
+
 2
 
 Diese untersucht namentlich Fälle mit einem oder mehreren der folgenden
@@ -929,11 +971,6 @@ Notwendigkeit von Ermittlungen gegen örtliche Straf- und andere Behörden.
 Die Generalstaatsanwaltschaft kann der kantonalen Staatsanwaltschaft für
 besondere Aufgaben einzelne Untersuchungen ohne Merkmale nach Absatz 2
 übertragen.
-
-19
-
-271.1
-
 Art. 53
 4. Zuständigkeitskonflikte
 1
@@ -952,19 +989,24 @@ Einstellungs-, Nichtanhandnahme- und Sistierungsverfügungen von Staatsanwältin
 der kantonalen oder der regionalen Staatsanwaltschaft.
 3
 
-Von dieser Genehmigungspflicht ausgenommen sind:
-
 a
+b
+c
 
+Von dieser Genehmigungspflicht ausgenommen sind:
 Sistierungsverfügungen gegen unbekannte Täterschaft oder Täterschaft
 mit unbekanntem Aufenthaltsort, soweit nicht schwere Straftaten in
 Betracht fallen,
-b
 Einstellungsverfügungen wegen Verjährung von Verfahren gegen unbekannte Täterschaft oder Täterschaft mit unbekanntem Aufenthaltsort, soweit nicht schwere Straftaten in Betracht fallen,
-c
 Einstellungsverfügungen wegen verjährter oder nicht ins Gewicht fallender Übertretungen bei gleichzeitiger Anklageerhebung wegen Verbrechen
 oder Vergehen,
+
+271.1
+
+20
+
 d
+
 Einstellungsverfügungen der zuständigen Staatsanwältin oder des zuständigen Staatsanwalts nach Einsprache der beschuldigten Person gegen
 den Übertretungsstrafbefehl einer Sachbearbeiterin oder eines Sachbearbeiters.
 4
@@ -981,13 +1023,7 @@ a
 Schwerpunkt im Vermögensstrafrecht (Art. 137 bis 172ter StGB), in der
 Urkundenfälschung (Art. 251 bis 257 StGB) oder in der Geldwäscherei
 (Art. 305bis und 305ter StGB),
-
-271.1
-
-20
-
 b
-
 ein Bedürfnis nach besonderen wirtschaftlichen Kenntnissen der Richterinnen und Richter und
 c
 eine grosse Zahl schriftlicher Beweismittel.
@@ -996,8 +1032,8 @@ Liegen zusätzlich die Voraussetzungen von Artikel 19 Absatz 2 StPO vor, so
 erhebt die Staatsanwaltschaft Anklage beim Einzelgericht des Wirtschaftsstrafgerichts.
 3
 
-Die Anklageerhebung beim Wirtschaftsstrafgericht oder seinem Einzelgericht
-bedarf der Zustimmung der Generalstaatsanwaltschaft.
+…*
+
 Art. 56
 2. In den übrigen Fällen
 1
@@ -1013,6 +1049,10 @@ das Einzelgericht, sofern die Voraussetzungen von Artikel 19 Absatz 2
 StPO vorliegen,
 das Kollegialgericht in der Besetzung mit vier Laienrichterinnen und Laienrichtern, sofern sie eine Freiheitsstrafe von über fünf Jahren oder Verwahrung im Sinne von Artikel 64 StGB beantragt,
 das Kollegialgericht in der Besetzung mit zwei Laienrichterinnen oder Laienrichtern in den übrigen Fällen.
+
+21
+
+271.1
 
 3.6 Erstinstanzliches Hauptverfahren
 Art. 57
@@ -1036,10 +1076,6 @@ Einzelfall die Vertretung einer anderen Staatsanwältin oder einem anderen
 Staatsanwalt übertragen, damit mehrere Staatsanwältinnen oder Staatsanwälte
 betrauen oder die Vertretung selbst übernehmen.
 
-21
-
-271.1
-
 3.7 Besondere Verfahren
 Art. 59
 
@@ -1061,18 +1097,24 @@ Wird gegen eine Bussenverfügung einer Gemeinde Einsprache erhoben, so
 verfährt die Staatsanwaltschaft sinngemäss nach Artikel 355 StPO.
 2
 
-Sie entscheidet darüber, ob sie
-
 a
 b
-c
 
+Sie entscheidet darüber, ob sie
 das Verfahren einstellt,
 einen eigenen Strafbefehl erlässt oder
+
+271.1
+
+22
+
+c
+
 Anklage beim erstinstanzlichen Gericht erhebt.
-3
 Die Staatsanwaltschaft und die Gerichte bedienen die Gemeinde mit einer
 Ausfertigung des rechtskräftigen Endentscheids.
+3
+
 Art. 61
 Nachträgliche Bestimmung von Ersatzfreiheitsstrafen
 1
@@ -1085,14 +1127,6 @@ das Einzelgericht bei Geldstrafen über 180 Tagessätzen.
 2
 Für die örtliche Zuständigkeit ist Artikel 22 Absatz 1 des Bundesgesetzes vom
 22. März 1974 über das Verwaltungsstrafrecht (VStrR) 1) sinngemäss anwendbar.
-
-1)
-
-SR 313.0
-
-271.1
-
-22
 
 3.8 Rechtsmittel
 Art. 62
@@ -1122,12 +1156,20 @@ Art. 63
 
 Einholung von Stellungnahmen der Vorinstanz im Beschwerdeverfahren (Art. 390 und 397 StPO)
 1
-Hat das Obergericht die Stellungnahme der Vorinstanz einzuholen, so richtet
-sich sein Präsidium
+Hat das Obergericht die Stellungnahme der Vorinstanz einzuholen, so wendet
+sich die Verfahrensleitung *
 a
+1)
 
 bei Beschwerden gegen Angehörige von Polizeiorganen: an deren Kommando oder Leitung,
+SR 313.0
+
+23
+
+271.1
+
 b
+
 bei Beschwerden gegen andere Personen, denen in der besonderen Gesetzgebung polizeiliche Aufgaben übertragen sind: an deren vorgesetzte
 Stelle,
 c
@@ -1138,15 +1180,10 @@ bei Beschwerden gegen Zwangsmassnahmen- und erstinstanzliche Gerichte: an deren 
 Das Kommando der Kantonspolizei und die Generalstaatsanwaltschaft können selbst oder durch andere Angehörige der Behörde Stellung nehmen.
 Art. 64
 
-Berufungsverfahren (Art. 400 StPO)
-1. Berufungen der Staatsanwaltschaft
+Berufungsverfahren (Art. 399 StPO)
+1. Berufungen der Staatsanwaltschaft *
 1
 Hat die Staatsanwaltschaft eine Berufung angemeldet, so stellt das erstinstanzliche Gericht das begründete Urteil der Generalstaatsanwaltschaft zu.
-
-23
-
-271.1
-
 2
 
 Die Generalstaatsanwaltschaft reicht die schriftliche Berufungserklärung
@@ -1170,11 +1207,15 @@ Art. 67
 
 Einholung von Stellungnahmen der Staatsanwaltschaft im Revisionsverfahren (Art. 390 und 412 StPO)
 1
-Hat das Obergericht die Stellungnahme der Staatsanwaltschaft zu einem Revisionsgesuch einzuholen, so richtet sich sein Präsidium an die Generalstaatsanwaltschaft.
+Hat das Obergericht die Stellungnahme der Staatsanwaltschaft zu einem Revisionsgesuch einzuholen, so wendet sich die Verfahrensleitung an die Generalstaatsanwaltschaft. *
 2
 
 Die Generalstaatsanwaltschaft nimmt selbst oder durch ein anderes Mitglied
 der Staatsanwaltschaft Stellung.
+
+271.1
+
+24
 
 3.9 Verfahrenskosten
 Art. 68
@@ -1192,11 +1233,6 @@ Massnahmen ist die zuständige Stelle der Polizei- und Militärdirektion verantw
 2
 
 Der Vollzug richtet sich nach dem Gesetz über den Straf- und Massnahmenvollzug.
-
-271.1
-
-24
-
 3
 
 Die zuständige Stelle der Polizei- und Militärdirektion trifft die in diesem Bereich notwendigen nachträglichen Anordnungen, soweit diese nicht durch das
@@ -1208,25 +1244,15 @@ b
 c
 d
 e
-f
-g
-h
+f*
+g*
+h*
 i
 k
 l*
 m
 n
 o
-p
-q
-r
-s
-t
-u
-v
-w
-x
-y
 
 Art. 38: Vollzug gemeinnütziger Arbeit,
 Art. 59 Abs. 3: Behandlung in einer geschlossenen Abteilung,
@@ -1237,7 +1263,7 @@ und Erteilung von Weisungen,
 Art. 62 Abs. 4: Antrag auf Verlängerung der Probezeit,
 Art. 62a Abs. 3: Antrag auf Rückversetzung,
 Art. 62a Abs. 6: Entscheid gemäss Artikel 95 Absatz 4, sofern die
-Vollzugsbehörde die Bewährungshilfe angeordnet oder die Weisung erteilt
+Vollzugsbehörde die Bewährungshilfe angeordnet oder Weisungen erteilt
 hat,
 Art. 62c Abs. 1: Aufhebung der stationären Massnahme,
 Art. 62c Abs. 4: Antrag auf Verwahrung,
@@ -1245,24 +1271,35 @@ Art. 62c Abs. 5: Mitteilung an die Kindes- und Erwachsenenschutzbehörde,
 Art. 62d: Bedingte Entlassung und Aufhebung der Massnahme,
 Art. 63 Abs. 3: Anordnung vorübergehender stationärer Behandlung,
 Art. 63 Abs. 4: Antrag auf Verlängerung der Behandlung,
-Art. 63a Abs. 1 und 2: Beschluss über Fortsetzung oder Aufhebung der
-Behandlung,
-Art. 63b Abs. 3: Entscheid über den Vollzug der Freiheitsstrafe,
-Art. 64a Abs. 2: Antrag auf Verlängerung der Probezeit,
-Art. 64a Abs. 3: Antrag auf Rückversetzung,
-Art. 64a Abs. 4: Entscheid gemäss Artikel 95 Absatz 4,
-Art. 64b Abs. 1 Bst. a: Entscheid über die bedingte Entlassung,
-Art. 64b Abs. 1 Bst. b: Antrag auf Anordnung einer stationären therapeutischen Behandlung,
-Art. 86: Bedingte Entlassung,
-Art. 87 Abs. 1 und 2: Auferlegung der Probezeit; Anordnung von Bewährungshilfe und Erteilung von Weisungen,
-Art. 87 Abs. 3: Antrag auf Verlängerung der Bewährungshilfe und auf Verlängerung oder Neuanordnung von Weisungen.
 
 25
 
 271.1
 
-4
+p
 
+Art. 63a Abs. 1 und 2: Beschluss über Fortsetzung oder Aufhebung der
+Behandlung,
+q* …
+r * Art. 64a Abs. 2: Antrag auf Verlängerung der Probezeit,
+s * Art. 64a Abs. 3: Antrag auf Rückversetzung,
+t * Art. 64a Abs. 4: Entscheid gemäss Artikel 95 Absatz 4,
+u * Art. 64b Abs. 1 Bst. a: Entscheid über die bedingte Entlassung,
+v
+Art. 64b Abs. 1 Bst. b: Antrag auf Anordnung einer stationären therapeutischen Behandlung,
+v1 * Art. 67 Abs. 6: Antrag auf Verlängerung des Tätigkeitsverbots,
+v2 * Art. 67b Abs. 3: Einsatz von technischen Geräten,
+v3 * Art. 67b Abs. 5: Antrag auf Verlängerung des Kontakt- und Rayonverbots,
+v4 * Art. 67c Abs. 7: Aufhebung oder Neuanordnung der Bewährungshilfe, sofern diese von der zuständigen Stelle der Polizei- und Militärdirektion angeordnet wurde,
+v5 * Art. 67d Abs. 1: Antrag auf Erweiterung des Verbots oder auf Anordnung
+eines zusätzlichen Verbots,
+v6 * Art. 67d Abs. 2: Antrag auf nachträgliche Anordnung des Verbots,
+w
+Art. 86: Bedingte Entlassung,
+x * Art. 87 Abs. 1 und 2: Auferlegung der Probezeit, Anordnung von Bewährungshilfe und Erteilung von Weisungen,
+y * Art. 87 Abs. 3: Antrag auf Verlängerung der Bewährungshilfe und auf Verlängerung oder Neuanordnung von Weisungen,
+z * Art. 92a Abs. 2: Entscheid über Gesuche betreffend das Informationsrecht.
+4
 Das Obergericht beurteilt als letzte kantonale Instanz Beschwerden gegen
 Verfügungen und Entscheide über den Vollzug von Massnahmen.
 5
@@ -1278,11 +1315,32 @@ Staatsanwaltschaft. *
 
 Über die Nachzahlung der Kosten für die amtliche Verteidigung sowie die unentgeltliche Rechtspflege an den Kanton infolge verbesserter wirtschaftlicher
 Verhältnisse entscheidet die zuständige Stelle der Finanzdirektion durch Verfügung. Das Verfahren und der Rechtsschutz richten sich nach dem VRPG. *
+
+271.1
+
+26
+
 Art. 71
-Berufsverbot
+Tätigkeitsverbote sowie Kontakt- und Rayonverbote *
 1
-Die Einschränkung und die Aufhebung des Berufsverbots erfolgen im Rahmen eines selbstständigen nachträglichen Entscheids des Gerichts oder der
-Staatsanwaltschaft.
+Das Gericht, welches das erstinstanzliche Urteil gefällt hat (Art. 363 StPO),
+entscheidet in Bezug auf Tätigkeitsverbote sowie Kontakt- und Rayonverbote
+über *
+a*
+b*
+c*
+
+deren Verlängerung (Art. 67 Abs. 6 und Art. 67b Abs. 5 StGB),
+deren Einschränkung oder Aufhebung (Art. 67c Abs. 4 und 5 StGB),
+deren Erweiterung oder die Anordnung eines zusätzlichen Verbots (Art.
+67d Abs. 1 StGB),
+d * deren nachträgliche Anordnung (Art. 67d Abs. 2 StGB).
+2
+Das Einzelgericht entscheidet über Tätigkeitsverbote sowie Kontakt- und Rayonverbote nach Artikel 19 Absatz 4 des Bundesgesetzes vom 20. Juni 2003
+über das Jugendstrafrecht (Jugendstrafgesetz, JStG) 1). *
+3
+
+Entscheide nach Absatz 1 und 2 erfolgen in dem für selbstständige nachträgliche Entscheide des Gerichts vorgesehenen Verfahren (Art. 364 f. StPO). *
 Art. 72
 Veröffentlichung von Entscheiden
 1
@@ -1306,32 +1364,34 @@ b
 dem Grossen Rat unbeschränkt.
 2
 Die Begnadigungsbehörden können vom Begnadigungsrecht von Amtes wegen oder auf Gesuch hin Gebrauch machen.
-
-271.1
-
-26
-
 Art. 75
 Gesuch
 1
 Die Berechtigung, ein Begnadigungsgesuch zu stellen, bestimmt sich nach
 Artikel 382 StGB.
+1)
+
+SR 311.1
+
+27
+
+271.1
+
 2
 
-Das Gesuch ist schriftlich an die zuständige Stelle der Polizei- und Militärdirektion zu richten. Diese holt soweit nötig Stellungnahmen des Gemeinderates
-am letzten Wohnsitz der verurteilten Person, des urteilenden Gerichts und der
-Leitung der Vollzugsanstalt ein.
+Das Begnadigungsgesuch ist schriftlich an die zuständige Stelle der Polizeiund Militärdirektion zu richten. Diese trifft die notwendigen Anordnungen und
+holt beim urteilenden Gericht oder bei der Staatsanwaltschaft die Verfahrensakten ein. Soweit erforderlich wirkt die Gesuchstellerin oder der Gesuchsteller
+an der Feststellung des Sachverhalts mit. *
 Art. 76
 Aufschiebende Wirkung
 1
 Das Begnadigungsgesuch hat keine aufschiebende Wirkung.
 2
 
-Steht der Vollzug einer Busse, einer Geldstrafe, einer gemeinnützigen Arbeit
-oder einer kurzen Freiheitsstrafe in Frage und handelt es sich um das erste
-Gesuch, hat die Vollstreckungsbehörde in der Regel Aufschub zu gewähren.
-Der Aufschub ist ausgeschlossen, wenn die Strafe bereits angetreten worden
-ist.
+Steht der Vollzug einer Freiheitsstrafe bis zu sechs Monaten in Frage und
+handelt es sich um das erste Begnadigungsgesuch, gewährt die zuständige
+Stelle der Polizei- und Militärdirektion auf Antrag der verurteilten Person hin in
+der Regel Aufschub. Der Aufschub ist ausgeschlossen, wenn die Freiheitsstrafe bereits angetreten worden ist. *
 Art. 77
 Umfang und Wirkung des Entscheids
 1
@@ -1366,9 +1426,9 @@ Ausschlagung der Begnadigung
 Mit Ausnahme der Umwandlung einer Strafe kann die verurteilte Person die
 gewährte Begnadigung nicht ausschlagen.
 
-27
-
 271.1
+
+28
 
 4. Jugendstrafprozess
 4.1 Jugendstrafbehörden
@@ -1416,9 +1476,9 @@ Absatz 2 JStPO gilt sinngemäss.
 
 Können sich im Verfahren gegen Jugendliche und Erwachsene die zuständigen Strafverfolgungsbehörden über den Verzicht auf die Trennung nicht einigen, entscheidet die Generalstaatsanwaltschaft.
 
-271.1
+29
 
-28
+271.1
 
 4.2 Vorverfahren
 Art. 85
@@ -1455,27 +1515,28 @@ Die Jugendanwaltschaft ist zuständig für die nachträglichen richterlichen und
 die Vollzugsentscheide.
 2
 
-a
+In folgenden Fällen ist das Jugendgericht zuständig:
+
+a*
+b
 
 1)
 2)
-3)
 
-In folgenden Fällen ist das Jugendgericht zuständig:
-die Änderung einer Schutzmassnahme gemäss Artikel 12 bis 14 des Bundesgesetzes vom 20. Juni 2003 über das Jugendstrafrecht (Jugendstrafgesetz, JStG)3) in eine Unterbringung,
+die Änderung einer Schutzmassnahme gemäss Artikel 12 bis 14 JStG in
+eine Unterbringung,
+den Widerruf eines bedingt ausgesprochenen Freiheitsentzugs von mehr
+als drei Monaten,
+
 SR 741.03
 SR 741.031
-SR 311.1
-
-29
 
 271.1
 
-b
+30
 
-den Widerruf eines bedingt ausgesprochenen Freiheitsentzugs von mehr
-als drei Monaten,
 c
+
 die Rückversetzung in den Strafvollzug nach bedingter Entlassung, wenn
 die Reststrafe mehr als drei Monate beträgt,
 d
@@ -1510,11 +1571,6 @@ bei der Geschäftsleiterin oder beim Geschäftsleiter des Jugendgerichts schrift
 
 Die Beschwerde hat keine aufschiebende Wirkung, es sei denn, sie werde
 von der Geschäftsleiterin oder vom Geschäftsleiter des Jugendgerichts ausdrücklich angeordnet. *
-
-271.1
-
-30
-
 Art. 90 *
 Sicherungshaft *
 1
@@ -1523,6 +1579,11 @@ Jugendliche vorübergehend in ein Gefängnis verlegt werden, wenn sie sich
 dem Vollzug entziehen oder beharrlich widersetzen, die Verlegung aus Sicherheitsgründen notwendig ist oder keine Einrichtung sie sofort aufnehmen kann.
 Die Verlegung ist durch die für die Einweisung in die Einrichtung zuständige Jugendanwaltschaft anzuordnen. Der oder dem Jugendlichen ist vorgängig das
 rechtliche Gehör zu gewähren.
+
+31
+
+271.1
+
 2
 
 Die Verlegung wird durch Verfügung angeordnet. Für den Vollzug kann die
@@ -1556,11 +1617,6 @@ Verhältnisse der Unterhaltspflichtigen abzuklären. Diese sind zur sachdienlich
 
 Die Jugendanwältin oder der Jugendanwalt schliesst mit den Unterhaltspflichtigen einen Unterhaltsvertrag ab. Dieser wird mit den notwendigen Unterlagen
 der Leitung der Jugendanwaltschaft zur Genehmigung vorgelegt.
-
-31
-
-271.1
-
 3
 
 Verweigern oder verzögern Unterhaltspflichtige die notwendige Mitarbeit und
@@ -1572,6 +1628,10 @@ Unterhaltsregelung durch Vertrag oder Urteil und ist nicht anfechtbar.
 Kommt eine vertragliche Einigung nicht zustande oder wird die Genehmigung
 verweigert, reicht die Jugendanwaltschaft beim zuständigen Zivilgericht eine
 Unterhaltsklage ein.
+
+271.1
+
+32
 
 5. Übergangs- und Schlussbestimmungen
 Art. 94
@@ -1604,17 +1664,12 @@ nach den Regeln der Schweizerischen Zivilprozessordnung weiterziehbar. *
 Die örtlich zuständige regionale Schlichtungsbehörde übernimmt unter Anwendung von neuem Verfahrensrecht von Amtes wegen
 a
 b
+c
 
 die Aussöhnungsversuche, die zum Zeitpunkt des Inkrafttretens dieses
 Gesetzes hängig sind,
 die Streitigkeiten, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes
 vor einem Arbeitsgericht oder einem Mietamt hängig sind,
-
-271.1
-c
-
-32
-
 die Schlichtungsverfahren im Zusammenhang mit Arbeitsverhältnissen,
 die zum Zeitpunkt des Inkrafttretens dieses Gesetzes vor der Schlichtungskommission gegen Diskriminierung im Erwerbsleben hängig sind.
 
@@ -1626,7 +1681,13 @@ a
 
 Fälle der Gerichtskreise I, II und III: durch das Regionalgericht Berner
 Jura-Seeland;
+
+33
+
+271.1
+
 b
+
 Fälle der Gerichtskreise IV, V und VI: durch das Regionalgericht Emmental-Oberaargau;
 c
 Fälle der Gerichtskreise VII, VIII und IX: durch das Regionalgericht BernMittelland;
@@ -1654,37 +1715,49 @@ Art. 97
 Folgende Erlasse werden geändert:
 1.
 2.
+3.
+4.
+5.
+6.
 
 1)
 2)
+3)
+4)
+5)
+6)
 
 Einführungsgesetz vom 16. November 1998 zum Bundesgesetz über die
 Gleichstellung von Frau und Mann (EG GlG)1)
 Gesetz vom 28. Mai 1911 betreffend die Einführung des Schweizerischen
 Zivilgesetzbuches (EG ZGB)2)
+Einführungsgesetz vom 16. März 1995 zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG)3)
+Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug
+(SMVG)4)
+Volksschulgesetz vom 19. März 1992 (VSG)5)
+Mittelschulgesetz vom 27. März 2007 (MiSG)6)
 
 BSG 152.072
 BSG 211.1
-
-33
+BSG 281.1
+BSG 341.1
+BSG 432.210
+BSG 433.12
 
 271.1
 
-3.
+34
 
-Einführungsgesetz vom 16. März 1995 zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG)3)
-4. Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug
-(SMVG)2)
-5. Volksschulgesetz vom 19. März 1992 (VSG)3)
-6. Mittelschulgesetz vom 27. März 2007 (MiSG)4)
-7. Gesetz vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und
-die Berufsberatung (BerG)5)
-8. Gesundheitsgesetz vom 2. Dezember 1984 (GesG)6)
-9. Gesetz vom 7. Februar 1978 über die Einigungsämter7)
+7.
+
+Gesetz vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und
+die Berufsberatung (BerG)7)
+8. Gesundheitsgesetz vom 2. Dezember 1984 (GesG)2)
+9. Gesetz vom 7. Februar 1978 über die Einigungsämter3)
 10. Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze
-über die Kranken-, die Unfall- und die Militärversicherung (EG KUMV) 8)
-11. Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz; SHG)9)
-12. Kantonales Landwirtschaftsgesetz vom 16. Juni 1997 (KLwG) 10)
+über die Kranken-, die Unfall- und die Militärversicherung (EG KUMV) 4)
+11. Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz; SHG)5)
+12. Kantonales Landwirtschaftsgesetz vom 16. Juni 1997 (KLwG) 6)
 Art. 98
 Gesetzestechnische Bereinigung
 1
@@ -1699,50 +1772,45 @@ Folgende Erlasse werden aufgehoben:
 1.
 2.
 3.
+4.
+5.
+6.
+7.
 
+7)
+2)
 3)
+4)
+5)
+6)
 
 Dekret vom 9. November 1971 über die Arbeitsgerichte (BSG 162.71),
 Dekret vom 17. November 1938 betreffend das Handelsgericht (BSG
 162.81),
 Dekret vom 16. März 1995 über die Mietämter (BSG 222.131.1),
-
-BSG 281.1
-BSG 341.1
-3)
-BSG 432.210
-4)
-BSG 433.12
-5)
+Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO) (BSG
+271.1),
+Gesetz vom 19. März 1905 über den Beitritt zum Konkordat betreffend
+Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten (BSG 279.1),
+Gesetz vom 5. Februar 1973 betreffend den Beitritt des Kantons Bern
+zum Konkordat vom 27. März 1969 über die Schiedsgerichtsbarkeit (BSG
+279.2),
+Grossratsbeschluss vom 14. Februar 1990 betreffend den Beitritt des
+Kantons Bern zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen (BSG 279.3).
 BSG 435.11
-6)
 BSG 811.01
-7)
 BSG 833.21
-8)
 BSG 842.11
-9)
 BSG 860.1
-10)
 BSG 910.1
-2)
+
+35
 
 271.1
 
-34
+8.
 
-4.
-
-Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO) (BSG
-271.1),
-5. Gesetz vom 19. März 1905 über den Beitritt zum Konkordat betreffend
-Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten (BSG 279.1),
-6. Gesetz vom 5. Februar 1973 betreffend den Beitritt des Kantons Bern
-zum Konkordat vom 27. März 1969 über die Schiedsgerichtsbarkeit (BSG
-279.2),
-7. Grossratsbeschluss vom 14. Februar 1990 betreffend den Beitritt des
-Kantons Bern zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen (BSG 279.3).
-8. Gesetz vom 5. Februar 1973 betreffend den Beitritt des Kantons Bern
+Gesetz vom 5. Februar 1973 betreffend den Beitritt des Kantons Bern
 zum Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche (BSG 289.1),
 9. Gesetz vom 15. März 1995 über das Strafverfahren (StrV) (BSG 321.1),
 10. Jugendrechtspflegegesetz vom 21. Januar 1993 (JRPG) (BSG 322.1),
@@ -1758,9 +1826,9 @@ Im Namen des Grossen Rates
 Die Präsidentin: Bornoz Flück
 Der Vizestaatsschreiber: Krähenbühl
 
-35
-
 271.1
+
+36
 
 RRB Nr. 1885 vom 28. Oktober 2009:
 Folgende Bestimmungen des Einführungsgesetzes zur Zivilprozessordnung,
@@ -1805,9 +1873,9 @@ EG SchKG; BSG 281.1
 EG ZGB; BSG 211.1
 EG SchKG; BSG 281.1
 
-271.1
+37
 
-36
+271.1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1846,6 +1914,18 @@ Inkrafttreten
 20.11.2012
 20.11.2012
 20.11.2012
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
 
 01.01.2012
 01.01.2013
@@ -1873,6 +1953,18 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.06.2013
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
 
 Element
 Erlass
@@ -1905,6 +1997,18 @@ Art. 89 Abs. 3
 Art. 90
 Art. 90
 Art. 94 Abs. 4
+Art. 7 Abs. 1
+Art. 31 Abs. 2
+Art. 32a
+Art. 46b
+Art. 55 Abs. 3
+Art. 63 Abs. 1
+Art. 64
+Art. 67 Abs. 1
+Art. 69 Abs. 3, f
+Art. 69 Abs. 3, g
+Art. 69 Abs. 3, h
+Art. 69 Abs. 3, q
 
 Änderung
 Erstfassung
@@ -1921,8 +2025,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 geändert
 geändert
@@ -1939,9 +2043,21 @@ geändert
 geändert
 eingefügt
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
 geändert
 Titel geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 11-117
 12-47
@@ -1969,8 +2085,152 @@ geändert
 13-23
 13-23
 13-23
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
 
-37
+271.1
+Beschluss
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+
+38
+Inkrafttreten
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+
+Element
+Art. 69 Abs. 3, r
+Art. 69 Abs. 3, s
+Art. 69 Abs. 3, t
+Art. 69 Abs. 3, u
+Art. 69 Abs. 3, v1
+Art. 69 Abs. 3, v2
+Art. 69 Abs. 3, v3
+Art. 69 Abs. 3, v4
+Art. 69 Abs. 3, v5
+Art. 69 Abs. 3, v6
+Art. 69 Abs. 3, x
+Art. 69 Abs. 3, y
+Art. 69 Abs. 3, z
+Art. 71
+Art. 71 Abs. 1
+Art. 71 Abs. 1, a
+Art. 71 Abs. 1, b
+Art. 71 Abs. 1, c
+Art. 71 Abs. 1, d
+Art. 71 Abs. 2
+Art. 71 Abs. 3
+Art. 75 Abs. 2
+Art. 76 Abs. 2
+Art. 87 Abs. 2, a
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+
+39
 
 271.1
 
@@ -1983,6 +2243,7 @@ Art. 2 Abs. 1
 Art. 3
 Art. 3
 Art. 4a
+Art. 7 Abs. 1
 Art. 7 Abs. 2
 Art. 11 Abs. 1
 Art. 11 Abs. 1, 1.,
@@ -1991,21 +2252,32 @@ Art. 12 Abs. 3, d
 Art. 13 Abs. 3
 Art. 14 Abs. 1
 Art. 14a
+Art. 31 Abs. 2
+Art. 32a
 Art. 35
 Art. 38 Abs. 2, m
 Art. 46a
+Art. 46b
 Art. 48 Abs. 1
+Art. 55 Abs. 3
+Art. 63 Abs. 1
+Art. 64
+Art. 67 Abs. 1
+Art. 69 Abs. 3, f
+Art. 69 Abs. 3, g
+Art. 69 Abs. 3, h
 Art. 69 Abs. 3, l
-Art. 70 Abs. 1
-Art. 70 Abs. 2
-Art. 82 Abs. 2
-Art. 89 Abs. 1
-Art. 89 Abs. 2
-Art. 89 Abs. 3
-Art. 90
-Art. 90
-Art. 90
-Art. 94 Abs. 4
+Art. 69 Abs. 3, q
+Art. 69 Abs. 3, r
+Art. 69 Abs. 3, s
+Art. 69 Abs. 3, t
+Art. 69 Abs. 3, u
+Art. 69 Abs. 3, v1
+Art. 69 Abs. 3, v2
+Art. 69 Abs. 3, v3
+Art. 69 Abs. 3, v4
+Art. 69 Abs. 3, v5
+Art. 69 Abs. 3, v6
 
 Beschluss
 11.06.2009
@@ -2015,6 +2287,7 @@ Beschluss
 20.11.2012
 20.11.2012
 20.11.2012
+29.11.2016
 20.11.2012
 20.11.2012
 16.06.2011
@@ -2027,6 +2300,7 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.06.2013
+01.10.2017
 01.06.2013
 01.06.2013
 01.01.2012
@@ -2036,9 +2310,10 @@ Erstfassung
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2051,6 +2326,7 @@ BAG-Fundstelle
 13-23
 13-23
 13-23
+17-038
 13-23
 13-23
 11-116
@@ -2059,14 +2335,172 @@ BAG-Fundstelle
 20.11.2012
 20.11.2012
 20.11.2012
+29.11.2016
+29.11.2016
 20.11.2012
 15.03.2010
 20.11.2012
+29.11.2016
 20.11.2012
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
 01.02.2012
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.10.2017
+01.10.2017
+01.06.2013
+01.01.2011
+01.06.2013
+01.10.2017
+01.06.2013
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.01.2013
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+13-23
+13-23
+13-23
+13-23
+17-038
+17-038
+13-23
+10-74
+13-23
+17-038
+13-23
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+12-47
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+
+271.1
+Element
+Art. 69 Abs. 3, x
+Art. 69 Abs. 3, y
+Art. 69 Abs. 3, z
+Art. 70 Abs. 1
+Art. 70 Abs. 2
+Art. 71
+Art. 71 Abs. 1
+Art. 71 Abs. 1, a
+Art. 71 Abs. 1, b
+Art. 71 Abs. 1, c
+Art. 71 Abs. 1, d
+Art. 71 Abs. 2
+Art. 71 Abs. 3
+Art. 75 Abs. 2
+Art. 76 Abs. 2
+Art. 82 Abs. 2
+Art. 87 Abs. 2, a
+Art. 89 Abs. 1
+Art. 89 Abs. 2
+Art. 89 Abs. 3
+Art. 90
+Art. 90
+Art. 90
+Art. 94 Abs. 4
+
+40
+Beschluss
+29.11.2016
+29.11.2016
+29.11.2016
 20.11.2012
 20.11.2012
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
 20.11.2012
+29.11.2016
 20.11.2012
 20.11.2012
 20.11.2012
@@ -2075,18 +2509,24 @@ BAG-Fundstelle
 20.11.2012
 20.11.2012
 
+Inkrafttreten
+01.10.2017
+01.10.2017
+01.10.2017
 01.06.2013
 01.06.2013
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
 01.06.2013
-01.06.2013
-01.06.2013
-01.01.2011
-01.06.2013
-01.06.2013
-01.01.2013
-01.06.2013
-01.06.2013
-01.06.2013
+01.10.2017
 01.06.2013
 01.06.2013
 01.06.2013
@@ -2095,38 +2535,50 @@ BAG-Fundstelle
 01.06.2013
 01.06.2013
 
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-geändert
+Änderung
 geändert
 geändert
 eingefügt
 geändert
+eingefügt
+Titel geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 Titel geändert
 geändert
+geändert
 
+BAG-Fundstelle
+17-038
+17-038
+17-038
 13-23
 13-23
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
 13-23
-13-23
-13-23
-10-74
-13-23
-13-23
-12-47
-13-23
-13-23
-13-23
+17-038
 13-23
 13-23
 13-23
