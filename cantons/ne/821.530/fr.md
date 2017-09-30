@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.530"
 title: "Règlement relatif au permis de conducteur de machines de travail (permis de machiniste)"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/63926/fr"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/63927/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12215"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ relatif au permis de conducteur de machines de travail
 
 Etat au
 er
-1 mai 2017
+1 octobre 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le permis de conducteur de machines de travail (permis de
@@ -41,7 +41,8 @@ Le service de l'emploi, par son office des relations et des conditions de travai
 
 La commission paritaire neuchâteloise de formation pour machinistes et
 grutiers (ci-après: commission paritaire de formation) effectue les tâches qui lui
-sont confiées par le présent règlement.
+sont confiées par le présent règlement. Ses membres sont désignés par les
+partenaires sociaux. Elle adopte un règlement de fonctionnement.
 Machines
 concernées
 
@@ -73,25 +74,30 @@ RSN 821.53
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
 er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013 et modifié par A du 3 mai 2017
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013, modifié par A du 3 mai 2017
 er
-(FO 2017 N° 18) avec effet au 1 mai 2017.
+(FO 2017 N° 18) avec effet au 1 mai 2017 et A du 25 septembre 2017 (FO 2017 N° 39)
+er
+avec effet au 1 octobre 2017
 
 1
 
 821.530
+Transporteurs
+
+Art. 2a3) Les transporteurs procédant aux chargements et déchargements
+des machines de chantier sont assimilés au personnel de maintenance et
+exemptés de l'obligation d'être titulaire d'un permis de machiniste.
+
 Permis
 
-Art. 3 1L'octroi du permis pour les conducteurs de machines de travail
+Art. 34) 1L'octroi du permis pour les conducteurs de machines de travail
 dépend de la réussite d'examens théoriques et/ou pratiques.
 2
 
 La commission paritaire de formation statue sur les demandes de
 reconnaissance de permis délivrés par d'autres instances, suisses ou
-étrangères, que celles mentionnées dans le Règlement d'examen pour
-machiniste (no 50142) de la Société suisse des entrepreneurs, du Syndicat
-UNIA, anciennement Syndicat Industrie & Bâtiment, et du Syndicat
-interprofessionnel SYNA.
+étrangères.
 Permis d'élève
 machiniste
 
@@ -144,13 +150,21 @@ Le permis de machiniste est délivré par la commission paritaire de formation.
 Formation
 théorique
 
-Art. 6 1La formation théorique des candidats au permis de machiniste
+Art. 65) 1La formation théorique des candidats au permis de machiniste
 comprend:
-a) un cours de formation de base de 24 périodes, suivi d'un test;
+3)
+4)
 
 2
 
+er
+
+Introduit par A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 octobre 2017
+er
+Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 octobre 2017
+
 821.530
+a) un cours de formation de base de 24 périodes, suivi d'un test;
 b) un cours de perfectionnement, d'au minimum 70 périodes pour les
 catégories M2, M3, M4 et M7, et 40 périodes pour catégories M5 et M6,
 suivi d'un examen théorique.
@@ -158,14 +172,17 @@ suivi d'un examen théorique.
 
 Le titulaire d'un permis de machiniste souhaitant obtenir un autre permis
 adresse une demande à la commission paritaire de formation qui statue.
-Formation pratique Art. 7
+3
+
+La formation est assurée par la commission paritaire de formation.
+
+Formation pratique Art. 76)
 
 1
 
-Les candidats doivent justifier du nombre minimal d'heures effectives
-de pratique des machines de travail mentionné dans le Guide au règlement
-d'examen pour machiniste (no 501402) de la Société suisse des
-entrepreneurs, du Syndicat UNIA et du Syndicat interprofessionnel SYNA.
+Les candidats doivent justifier de 300 heures de pratique sur une
+machine de chaque catégorie pour laquelle un permis d'élève machiniste a été
+délivré.
 2
 
 L'employeur est responsable de la formation pratique du travailleur au sein de
@@ -177,21 +194,27 @@ correspondant à l'option de permis pour laquelle le candidat s'est inscrit aux
 cours et examens.
 Examens
 
-Art. 8 1Les examens se déroulent conformément au Règlement d'examen
-pour machinistes (no 50142) de la Société suisse des entrepreneurs et au
-Guide au règlement d'examen pour machinistes (no 501402), du Syndicat
-UNIA et du Syndicat interprofessionnel SYNA.
+Art. 87) 1Les examens se déroulent conformément au règlement de la
+commission paritaire neuchâteloise de formation pour machinistes et grutiers.
 2
 
 Le permis d'élève machiniste et le permis de machiniste peuvent être obtenus
 même si le candidat n'est pas au bénéfice d'un permis de conduire au sens de
 la législation fédérale sur la circulation routière.
+3
+
+Les examens sont organisés par la commission paritaire de formation.
+
 Organes de
 contrôle
 
-Art. 93) 1Les inspecteurs de l'ORCT, les inspecteurs de la CNA opérant sur
-les chantiers, ainsi que les agents de la police cantonale et des polices
-communales peuvent en tout temps exiger la présentation du permis.
+Art. 98) 1Les inspecteurs de l'ORCT, les inspecteurs de la SUVA opérant sur
+les chantiers, les contrôleurs de chantiers des commissions paritaires des
+métiers de la construction ainsi que les agents de la police neuchâteloise
+peuvent en tout temps exiger la présentation du permis. Les contrôleurs de
+chantiers des commissions paritaires des métiers de la construction sont tenus
+de traiter de manière confidentielle les informations dont ils ont connaissance
+dans le cadre de l’application de la présente législation.
 2
 
 Les personnes contrôlées qui ne sont pas en règle font l'objet d'une
@@ -203,13 +226,38 @@ peuvent saisir le permis immédiatement et le remettre en dépôt à l'ORCT.
 Sanctions
 administratives
 
-Art. 104) 1L'ORCT est l'autorité compétente pour prononcer les sanctions
+Art. 109) 1L'ORCT est l'autorité compétente pour prononcer les sanctions
 administratives prévues par les articles 5 et 6 de la loi concernant le permis de
 conducteur de machines de travail, du 30 septembre 2008.
 2
 
 L'interdiction de conduire des machines de travail prononcée conformément à
 l'article 5 de la loi concernant le permis de conducteur de machines de travail,
+
+5)
+6)
+7)
+8)
+
+9)
+
+er
+
+Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 octobre 2017
+er
+Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 octobre 2017
+er
+Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 octobre 2017
+er
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017 et A du 25
+er
+septembre 2017 (FO 2017 N° 39) avec effet au 1 octobre 2017
+er
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+
+3
+
+821.530
 du 30 septembre 2008 sera également signifiée au responsable du chantier
 ainsi qu'à l'employeur.
 3
@@ -219,30 +267,22 @@ conformément à l'article 6 de la loi concernant le permis de conducteur de
 machines de travail, du 30 septembre 2008, sera prononcé après audition du
 titulaire du permis, de l'employeur, représenté par son directeur ou un cadre, et
 de la commission paritaire de formation.
+Décisions et voies
+de droit
 
-3)
-4)
-
-er
-
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
-er
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
-
-3
-
-821.530
-Voies de droit
-
-Art. 115) 1Les décisions de la commission paritaire de formation peuvent faire
-l'objet d'un recours auprès de la commission de surveillance instaurée par le
-Règlement d'examen pour machinistes (no 50142) de la Société suisse des
-entrepreneurs, du Syndicat UNIA et du Syndicat interprofessionnel SYNA.
+Art. 1110) 1Les décisions rendues par la commission paritaire de formation en
+vertu des articles 3, alinéa 2; 4, alinéa 3; 5, alinéa 2, doivent respecter les
+dispositions de la loi sur la procédure et la juridiction administratives (LPJA),
+du 27 juin 197911).
 2
+
+Elles peuvent faire l'objet d'un recours auprès du Département de l'économie
+et de l'action sociale.
+3
 
 Les décisions de l'ORCT peuvent faire l'objet d'un recours auprès du
 département dans un délai de 30 jours. La loi sur la procédure et la juridiction
-administratives, du 27 juin 19796), est applicable.
+administratives, du 27 juin 1979, est applicable.
 Disposition
 transitoire
 
@@ -281,12 +321,16 @@ Le présent règlement entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré dans le Recueil de la législation
 neuchâteloise.
 
-5)
-6)
+10)
+
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1
+er
+septembre 2017 (FO 2017 N° 39) avec effet au 1 octobre 2017
+11)
+RSN 152.130
 
 4
 
 er
 
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
-RSN 152.130
+mai 2017 et A du 25
