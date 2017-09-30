@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "741.11"
 title: "Energieverordnung"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/78533/de"
+version: "2017-10-01"
+source: "https://www.lexfind.ch/tolv/185358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15759"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 741.11
 
 Energieverordnung
-vom 27. März 2001 (Stand 1. Juli 2017)
+vom 27. März 2001 (Stand 1. Oktober 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -37,8 +37,7 @@ Art. 2*
 Anforderungen an Bauten
 a) winterlicher Wärmeschutz
 
-Neubauten und Umbauten entsprechen der Norm SIA 380/1, Thermische Energie
-im Hochbau, Ausgabe 2009, soweit diese Verordnung keine besonderen Vorschriften enthält.
+Neubauten und Umbauten entsprechen der Norm SIA 380/1, Thermische Energie im Hochbau, Ausgabe 2009, soweit diese Verordnung keine besonderen Vorschriften enthält.
 1
 
 2
@@ -56,6 +55,9 @@ b) sommerlicher Wärmeschutz
 Neubauten und Umbauten verfügen über einen Sonnenschutz, dessen Gesamtenergiedurchlassgrad dem Stand der Technik entspricht.
 1
 
+Der Sonnenschutz gekühlter Räume und von Räumen, deren Kühlung notwendig oder erwünscht ist, verfügt zudem über eine dem Stand der Technik entsprechende Steuerung und Windfestigkeit.
+2
+
 1
 2
 
@@ -65,10 +67,6 @@ Abgekürzt EnV. nGS 36–57; nGS 44–89. In Vollzug ab 1. Juli 2001.
 nGS 45–20
 
 741.11
-Der Sonnenschutz gekühlter Räume und von Räumen, deren Kühlung notwendig
-oder erwünscht ist, verfügt zudem über eine dem Stand der Technik entsprechende Steuerung und Windfestigkeit.
-2
-
 Art. 3*
 
 Klimadaten
@@ -100,7 +98,7 @@ Art. 5
 b) Standardlösungen
 
 Die Anforderung nach Art. 5 Abs. 1 des Energiegesetzes vom 26. Mai 2000 3 gilt
-als erfüllt, wenn eine der im Anhang 1 zu dieser Verordnung geregelten Standardlösungen ausgeführt und keine elektrische Widerstandsheizung eingesetzt wird.
+als erfüllt, wenn eine der im Anhang 1 zu dieser Verordnung geregelten Standard lösungen ausgeführt und keine elektrische Widerstandsheizung eingesetzt wird.
 1
 
 Art. 6
@@ -123,6 +121,13 @@ Wird ein Raum auf unter 8 °C gekühlt, darf der mittlere Wärmezufluss durch di
 umschliessenden Bauteile 5 W/m² nicht überschreiten.
 1
 
+Für die Berechnung massgebend sind die Auslegungstemperatur des gekühlten
+Raumes und die Umgebungstemperatur. Als Umgebungstemperatur gilt gegen:
+a) beheizte Räume: Auslegungstemperatur für die Beheizung;
+b) Aussenklima: 20 °C;
+c) Erdreich oder unbeheizte Räume: 10 °C.
+2
+
 3
 4
 
@@ -132,13 +137,6 @@ sGS 741.1.
 sGS 741.1.
 
 741.11
-Für die Berechnung massgebend sind die Auslegungstemperatur des gekühlten
-Raumes und die Umgebungstemperatur. Als Umgebungstemperatur gilt gegen:
-a) beheizte Räume: Auslegungstemperatur für die Beheizung;
-b) Aussenklima: 20 °C;
-c) Erdreich oder unbeheizte Räume: 10 °C.
-2
-
 Die Anforderungen nach Abs. 1 dieser Bestimmung gelten nicht für gekühlte
 Räume mit weniger als 30 m³ Nutzvolumen, deren umschliessende Bauteile einen
 mittleren U-Wert von höchstens 0,15 W/m²K einhalten.
@@ -183,27 +181,34 @@ Im Gebäude anfallende Abwärme wird genutzt, soweit dies technisch und
 betrieblich möglich sowie wirtschaftlich tragbar ist.
 1
 
-3
-
-741.11
 Art. 11
 
 Nachweis
 
-Mit dem Baugesuch wird nachgewiesen, dass die Anforderungen nach dieser Verordnung und nach Art. 5 Abs. 1 des Energiegesetzes vom 26. Mai 2000 5 erfüllt werden.
+Mit dem Baugesuch wird nachgewiesen, dass die Anforderungen nach dieser
+Verordnung und nach Art. 5 Abs. 1 des Energiegesetzes vom 26. Mai 2000 5 erfüllt
+werden.
 1
 
 Der Nachweis kann nach Erteilung der Baubewilligung erbracht werden .Mit den
 Bauarbeiten kann begonnen werden, wenn der Nachweis von der Gemeindebehörde genehmigt ist.
 2
 
+5
+
+sGS 741.1.
+
+3
+
+741.11
 Art. 12
 
 Befreiung
 a) von der Baubewilligungspflicht
 
-Ersatz, Änderung und Instandstellung energetisch wichtiger Bauteile sind von der
-Baubewilligungspflicht ausgenommen, wenn die Baukosten Fr. 25 000.– nicht erreichen.
+Ersatz, Änderung und Instandstellung energetisch wichtiger Bauteile sind von
+der Baubewilligungspflicht ausgenommen, wenn die Baukosten Fr. 25 000.– nicht
+erreichen.
 1
 
 Art. 13*
@@ -212,8 +217,7 @@ b) von der Erfüllung der Anforderungen
 
 Von den Anforderungen nach dieser Verordnung und nach Art. 5 Abs. 1 des
 Energiegesetzes vom 26. Mai 20006 sind befreit:
-a) Ersatz, Änderung und Instandstellung energetisch wichtiger Bauteile, wenn
-die Baukosten Fr. 25 000.– nicht erreichen;
+a)* …
 b) …
 c) …
 d) …
@@ -233,18 +237,9 @@ c) von der Nachweispflicht
 
 Kein Nachweis ist erforderlich:
 a) …
+b) wenn die zuständige Stelle bestätigt, dass der MINERGIE®-Standard eingehalten wird.
 1
 
-5
-6
-
-4
-
-sGS 741.1.
-sGS 741.1.
-
-741.11
-b) wenn die zuständige Stelle bestätigt, dass der MINERGIE®-Standard eingehalten wird.
 Art. 15*
 
 Wärmekostenabrechnung
@@ -257,6 +252,13 @@ ist.
 Die Kostenverteilung erfolgt gestützt auf das Abrechnungsmodell des Bundesamtes für Energie.
 2
 
+6
+
+4
+
+sGS 741.1.
+
+741.11
 Art. 16*
 
 b) Ausnahmen von der Erstellungspflicht
@@ -289,14 +291,6 @@ weder besteht, noch mit verhältnismässigem Aufwand hergestellt werden
 kann.
 1
 
-7
-
-sGS 741.1.
-
-5
-
-741.11
-
 II. Besondere Bestimmungen*
 Art. 18*
 
@@ -316,6 +310,13 @@ Energieeinsatzes zum Zeitpunkt der Zielfestlegung sowie die absehbare technische
 und wirtschaftliche Entwicklung der Verbraucher berücksichtigt.
 2
 
+7
+
+sGS 741.1.
+
+5
+
+741.11
 Art. 18a*
 
 Zumutbarkeit von Massnahmen zur Verbrauchsoptimierung
@@ -333,44 +334,19 @@ Befreiung
 Für die Dauer der Vereinbarung werden auf Grossverbraucher die auf folgende
 Bereiche bezogenen Vorschriften dieser Verordnung und des Energiegesetzes vom
 26. Mai 20008 nicht angewendet:
-a) ortsfeste elektrische Widerstandsheizungen;9
+a) ortsfeste elektrische Widerstandsheizungen; 9
 b) Wassererwärmer und Wärmespeicher; 10
 c) Wärmeverteilung und -abgabe;11
 d) Abwärmenutzung;12
 e) lüftungstechnische Anlagen und deren Wärmedämmung;13
-f) Anlagen zur Kühlung, Befeuchtung oder Entfeuchtung;14
-g) Höchstanteil an nichterneuerbaren Energien;15
+f) Anlagen zur Kühlung, Befeuchtung oder Entfeuchtung; 14
+g) Höchstanteil an nichterneuerbaren Energien; 15
 h) Wärmenutzung bei thermischen Elektrizitätserzeugungsanlagen; 16
 i) Grenzwerte für den Elektrizitätsbedarf (SIA 380/4);17
+j) Heizungen im Freien;18
+k) beheizte Freiluftbäder. 19
 1
 
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-
-6
-
-sGS 741.1.
-Art. 10 Abs. 1 Bst. c und Art. 12aEnG, sGS 741.1; Anh. 2 Ziff. 1.5 EnV, sGS 741.11.
-Anh. 2 Ziff. 1 EnV, sGS 741.11.
-Anh. 2 Ziff. 2 EnV, sGS 741.11.
-Art. 10 EnV, sGS 741.11.
-Anh. 2 Ziff. 3 EnV, sGS 741.11.
-Anh. 2 Ziff. 3 EnV, sGS 741.11.
-Art. 5 EnG, sGS 741.1; Art. 5 und Anhang 1 EnV, sGS 741.11.
-Art. 10 Abs. 1 Bst. b und Art. 12 EnG, sGS 741.1.
-Art. 8b und Anh. 3 EnV, sGS 741.11.
-
-741.11
-j) Heizungen im Freien;18
-k) beheizte Freiluftbäder.19
 Art. 20*
 1
 
@@ -386,6 +362,35 @@ Der Austritt oder Ausschluss bedarf der Zustimmung des Amtes für Wasser und
 Energie.*
 3
 
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+
+6
+
+sGS 741.1.
+Art. 10 Abs. 1 Bst. c und Art. 12aEnG, sGS 741.1; Anh. 2 Ziff. 1.5 EnV, sGS 741.11.
+Anh. 2 Ziff. 1 EnV, sGS 741.11.
+Anh. 2 Ziff. 2 EnV, sGS 741.11.
+Art. 10 EnV, sGS 741.11.
+Anh. 2 Ziff. 3 EnV, sGS 741.11.
+Anh. 2 Ziff. 3 EnV, sGS 741.11.
+Art. 5 EnG, sGS 741.1; Art. 5 und Anhang 1 EnV, sGS 741.11.
+Art. 10 Abs. 1 Bst. b und Art. 12 EnG, sGS 741.1.
+Art. 8b und Anh. 3 EnV, sGS 741.11.
+Art. 10 Abs. 1 Bst. d und Art. 12b EnG, sGS 741.1.
+Art. 10 Abs. 1 Bst. e und Art. 12c EnG, sGS 741.1.
+
+741.11
 Art. 20a*
 
 Gebäudeenergieausweis
@@ -395,12 +400,10 @@ der Konferenz Kantonaler Energiedirektoren und des eidgenössischen Energiegeset
 1
 
 III. Vollzug
-
-(3.)
-
 1. Zuständige Stelle des Staates
 Art. 21*
 
+(3.)
 (3.1.)
 
 Amt für Wasser und Energie*
@@ -426,21 +429,6 @@ Art. 25*
 
 …
 
-18
-19
-20
-21
-
-(3.2.)
-
-Art. 10 Abs. 1 Bst. d und Art. 12b EnG, sGS 741.1.
-Art. 10 Abs. 1 Bst. e und Art. 12c EnG, sGS 741.1.
-SR 730.0.
-Der Vollzug richtet sich nach der interkantonalen Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich vom 13. Januar 2005, sGS 741.115.
-
-7
-
-741.11
 Art. 26*
 
 …
@@ -453,6 +441,8 @@ Art. 28*
 
 Nachkontrolle
 
+(3.2.)
+
 Die politische Gemeinde überprüft wenigstens 10 Prozent der Nachweise und der
 Bestätigungen auf deren Rechtmässigkeit.
 1
@@ -463,7 +453,17 @@ Sie meldet Unregelmässigkeiten unverzüglich dem Amt für Wasser und Energie.*
 
 Art. 29*
 
+20
+21
+
 …
+
+SR 730.0.
+Der Vollzug richtet sich nach der interkantonalen Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich vom 13. Januar 2005, sGS 741.115.
+
+7
+
+741.11
 
 IV. Schlussbestimmungen
 Art. 30
@@ -503,6 +503,7 @@ Art. 8
 Art. 8a
 Art. 8b
 Art. 13
+Art. 13, Abs. 1, a)
 Art. 14
 Art. 15
 Art. 16
@@ -539,6 +540,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -575,6 +577,7 @@ nGS-Fundstelle
 45–19
 45–19
 45–19
+2017-050
 45–19
 45–19
 45–19
@@ -601,6 +604,7 @@ Erlassdatum
 08.12.2009
 08.12.2009
 08.12.2009
+27.06.2017
 08.12.2009
 08.12.2009
 08.12.2009
@@ -627,6 +631,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.10.2017
 keine Angabe
 keine Angabe
 keine Angabe
@@ -782,12 +787,15 @@ Art. 21
 
 16.05.2017
 16.05.2017
+27.06.2017
 
 01.07.2017
 01.07.2017
+01.10.2017
 
 Art. 21, Abs. 1
 Art. 28, Abs. 2
+Art. 13, Abs. 1, a)
 
 10
 
@@ -826,6 +834,7 @@ geändert
 Artikeltitel geändert
 geändert
 geändert
+aufgehoben
 
 nGS-Fundstelle
 45–20
@@ -862,6 +871,7 @@ nGS-Fundstelle
 2017-043
 2017-043
 2017-043
+2017-050
 
 741.11
 Anhang 1
