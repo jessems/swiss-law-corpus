@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "633.1"
 title: "Meliorationsgesetz"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/633.1/versions/64/show_as_json"
+version: "2017-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/633.1/versions/2277/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14768"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Meliorationsgesetz
 
 (MelG)
 
-vom 31.03.1977 (Stand 23.01.2007)
+vom 31.03.1977 (Stand 01.10.2017)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -108,11 +108,15 @@ als Gesetz:[^5]
 
 <sup>1</sup> Wenn im Zuge der Entflechtung Land für die bauliche Nutzung neu geordnet und erschlossen werden soll, so ordnet der Gemeinderat ergänzende Baulandumlegungen an.[^15]
 
+###### Art. 12<sup>bis</sup>\* Sondernutzungsplan
+
+<sup>1</sup> Politische Gemeinde und Kanton können anstelle oder neben einer Melioration nach diesem Erlass einen Sondernutzungsplan nach den Bestimmungen des Planungs- und Baugesetzes vom 5. Juli 2016[^16] erlassen. Das Sondernutzungsplanverfahren kann eingeleitet werden, wenn verschiedene Planungszwecke bestehen.
+
 ###### Art. 13 Beschluss der Grundeigentümer
 
-<sup>1</sup> Der Gemeinderat beruft die Grundeigentümerversammlung ein. Er veröffentlicht den Zeitpunkt der Versammlung und zeigt ihn den Eigentümern von Liegenschaften im Beizugsgebiet mit eingeschriebenem Brief an.[^16]
+<sup>1</sup> Der Gemeinderat beruft die Grundeigentümerversammlung ein. Er veröffentlicht den Zeitpunkt der Versammlung und zeigt ihn den Eigentümern von Liegenschaften im Beizugsgebiet mit eingeschriebenem Brief an.[^17]
 
-<sup>2</sup> Die Güterzusammenlegung ist beschlossen und der Gesamtkredit bewilligt, wenn die Mehrheit der beteiligten Grundeigentümer, der zugleich mehr als die Hälfte der beigezogenen Fläche gehört, zugestimmt hat. Wer an der Beschlussfassung nicht mitwirkt, gilt als zustimmend.[^17][^18]
+<sup>2</sup> Die Güterzusammenlegung ist beschlossen und der Gesamtkredit bewilligt, wenn die Mehrheit der beteiligten Grundeigentümer, der zugleich mehr als die Hälfte der beigezogenen Fläche gehört, zugestimmt hat. Wer an der Beschlussfassung nicht mitwirkt, gilt als zustimmend.[^18][^19]
 
 ###### Art. 14 Kosten der Vorbereitung
 
@@ -124,9 +128,9 @@ als Gesetz:[^5]
 
 <sup>1</sup> Der Gemeinderat kann nach Anhören der Meliorationskommission das Beizugsgebiet geringfügig ausdehnen oder einengen, wenn das öffentliche Interesse oder wichtige Interessen eines Grundeigentümers es rechtfertigen.
 
-<sup>2</sup> Er kann Bauland vorzeitig aus der Güterzusammenlegung entlassen.[^19]
+<sup>2</sup> Er kann Bauland vorzeitig aus der Güterzusammenlegung entlassen.[^20]
 
-<sup>3</sup> Die nachträgliche Änderung des Beizugsgebietes bedarf der Genehmigung der zuständigen Stelle des Staates.[^20]\*
+<sup>3</sup> Die nachträgliche Änderung des Beizugsgebietes bedarf der Genehmigung der zuständigen Stelle des Staates.[^21]\*
 
 ###### Art. 16 Beschluss des Regierungsrates
 
@@ -145,7 +149,7 @@ als Gesetz:[^5]
 
 ###### Art. 18<sup>bis</sup>\* Organisations- und Mitwirkungspflicht
 
-<sup>1</sup> Die beteiligten Grundeigentümer gründen ein gemeinschaftliches Unternehmen nach den Vorschriften des Gesetzes über gemeinschaftliche Unternehmen.[^21]
+<sup>1</sup> Die beteiligten Grundeigentümer gründen ein gemeinschaftliches Unternehmen nach den Vorschriften des Gesetzes über gemeinschaftliche Unternehmen.[^22]
 
 <sup>2</sup> Die beteiligten Grundeigentümer sind zur Mitwirkung verpflichtet und unterstehen den Vorschriften des Meliorationsgesetzes sowie den Statuten.
 
@@ -153,9 +157,9 @@ als Gesetz:[^5]
 
 ###### Art. 18<sup>ter</sup>\* Anmerkung im Grundbuch
 
-<sup>1</sup> Die politische Gemeinde lässt die Mitgliedschaft im gemeinschaftlichen Bodenverbesserungsunternehmen unmittelbar nach dem Durchführungsbeschluss im Grundbuch anmerken.[^22]
+<sup>1</sup> Die politische Gemeinde lässt die Mitgliedschaft im gemeinschaftlichen Bodenverbesserungsunternehmen unmittelbar nach dem Durchführungsbeschluss im Grundbuch anmerken.[^23]
 
-###### Art. 19\* Meliorationskommission,[^23]
+###### Art. 19\* Meliorationskommission,[^24]
 
 <sup>1</sup> Die Grundeigentümer wählen eine Meliorationskommission mit drei bis sieben Mitgliedern.
 
@@ -173,7 +177,7 @@ als Gesetz:[^5]
 
 <sup>1</sup> …\*
 
-<sup>2</sup> Der Gemeinderat ernennt je ein Mitglied der Verwaltungs- und der Geschäftsprüfungskommission, die zuständige Stelle des Staates,[^24] ein Mitglied der Meliorationskommission.\*
+<sup>2</sup> Der Gemeinderat ernennt je ein Mitglied der Verwaltungs- und der Geschäftsprüfungskommission, die zuständige Stelle des Staates,[^25] ein Mitglied der Meliorationskommission.\*
 
 <sup>3</sup> …\*
 
@@ -191,7 +195,7 @@ als Gesetz:[^5]
 - f) belastet Grundstücke ausserhalb des Beizugsgebietes,
 - g) setzt Mehr- und Minderwerte sowie Beiträge und Entschädigungen fest,
 - h) verfügt den Besitzesantritt,
-- i) regelt den Unterhalt.[^25]
+- i) regelt den Unterhalt.[^26]
 
 <sup>2</sup> Personen, die an der Güterzusammenlegung beteiligt sind, können der Meliorationskommission nicht angehören.
 
@@ -211,11 +215,11 @@ als Gesetz:[^5]
 
 <sup>2</sup> Das generelle Projekt umschreibt Bauten, Anlagen und andere Massnahmen sowie deren Auswirkungen auf Landschaft und Umwelt.
 
-<sup>3</sup> Es bedarf der Genehmigung des zuständigen Departementes[^26]. Es ist für jedermann verbindlich.
+<sup>3</sup> Es bedarf der Genehmigung des zuständigen Departementes[^27]. Es ist für jedermann verbindlich.
 
 ###### Art. 31<sup>ter</sup>\* b) Bekanntmachung
 
-<sup>1</sup> Der Gemeinderat macht den Entwurf des generellen Projektes vor der Auflage[^27] in geeigneter Form bekannt.
+<sup>1</sup> Der Gemeinderat macht den Entwurf des generellen Projektes vor der Auflage[^28] in geeigneter Form bekannt.
 
 <sup>2</sup> Angehört werden:
 
@@ -223,17 +227,17 @@ als Gesetz:[^5]
 - b) die Stellen des Staates;
 - c) die Verwaltungs- und die Meliorationskommission;
 - d) die Grundeigentümer;
-- e) Organisationen, wenn diesen Einsprache und Rechtsmittel offenstehen.[^28]
+- e) Organisationen, wenn diesen Einsprache und Rechtsmittel offenstehen.[^29]
 
 ###### Art. 32 Bewilligungspflicht
 
-<sup>1</sup> Rechtliche und tatsächliche Änderungen an Grundstücken sind vom Durchführungsbeschluss bis zum Eigentumsübergang bewilligungspflichtig.[^29]
+<sup>1</sup> Rechtliche und tatsächliche Änderungen an Grundstücken sind vom Durchführungsbeschluss bis zum Eigentumsübergang bewilligungspflichtig.[^30]
 
 <sup>2</sup> Die Bewilligung darf nur verweigert werden, wenn eine Änderung den Erfolg der Güterzusammenlegung gefährdet oder die Zusammenlegungsarbeiten wesentlich erschwert.
 
 ###### Art. 33 Alter Bestand
 
-<sup>1</sup> Die dinglichen, die vorgemerkten und die angemerkten Rechte im Beizugsgebiet sind zu ermitteln und zu beschreiben.[^30]
+<sup>1</sup> Die dinglichen, die vorgemerkten und die angemerkten Rechte im Beizugsgebiet sind zu ermitteln und zu beschreiben.[^31]
 
 ###### Art. 34 Bewertung
 
@@ -241,19 +245,19 @@ als Gesetz:[^5]
 
 <sup>2</sup> Berücksichtigt werden insbesondere Ertragsfähigkeit, Lage und Beschaffenheit des Grundstückes.
 
-<sup>3</sup> Der Regierungsrat erlässt durch Verordnung ergänzende Vorschriften über die Bewertung und das Verfahren.[^31]
+<sup>3</sup> Der Regierungsrat erlässt durch Verordnung ergänzende Vorschriften über die Bewertung und das Verfahren.[^32]
 
 ###### Art. 35 Wertabzug a) für gemeinschaftliche Bauten und Anlagen
 
-<sup>1</sup> Das für Strassen, Wege, Kanäle und andere gemeinschaftlich zu nutzende Bauten und Anlagen notwendige Land wird durch einen prozentualen Abzug vom Wert des alten Bestandes beschafft.[^32]
+<sup>1</sup> Das für Strassen, Wege, Kanäle und andere gemeinschaftlich zu nutzende Bauten und Anlagen notwendige Land wird durch einen prozentualen Abzug vom Wert des alten Bestandes beschafft.[^33]
 
 <sup>2</sup> Der Wertabzug wird nicht entschädigt.
 
 ###### Art. 36 b) im Enteignungsverfahren
 
-<sup>1</sup> Will ein Enteignungsberechtigter im Beizugsgebiet ein öffentliches Werk errichten und kann er den Landbedarf nicht als Mitglied des gemeinschaftlichen Unternehmens durch Realersatz decken, so kann ihm durch einen zusätzlichen prozentualen Abzug vom Wert des alten Bestandes Land beschafft werden. Voraussetzung für den zusätzlichen Abzug ist eine Abtretungspflicht nach Enteignungsrecht.[^33]\*
+<sup>1</sup> Will ein Enteignungsberechtigter im Beizugsgebiet ein öffentliches Werk errichten und kann er den Landbedarf nicht als Mitglied des gemeinschaftlichen Unternehmens durch Realersatz decken, so kann ihm durch einen zusätzlichen prozentualen Abzug vom Wert des alten Bestandes Land beschafft werden. Voraussetzung für den zusätzlichen Abzug ist eine Abtretungspflicht nach Enteignungsrecht.[^34]\*
 
-<sup>2</sup> Die Abtretungspflicht ist spätestens dreissig Tage nach Bekanntmachung des Entwurfes zum Neuverteilungsplan[^34] beim Regierungsrat geltend zu machen. Dieser entscheidet nach Anhören der Meliorationskommission. Der Entscheid kann mit Beschwerde an das Verwaltungsgericht weitergezogen werden.\*
+<sup>2</sup> Die Abtretungspflicht ist spätestens dreissig Tage nach Bekanntmachung des Entwurfes zum Neuverteilungsplan[^35] beim Regierungsrat geltend zu machen. Dieser entscheidet nach Anhören der Meliorationskommission. Der Entscheid kann mit Beschwerde an das Verwaltungsgericht weitergezogen werden.\*
 
 <sup>3</sup> Der Enteigner hat dem Unternehmen volle Entschädigung zu leisten.
 
@@ -275,13 +279,13 @@ als Gesetz:[^5]
 
 <sup>1</sup> Mit der Neuverteilung des Grundeigentums sind auch die beschränkten dinglichen Rechte, die vorgemerkten und die angemerkten Rechte neu zu ordnen.
 
-<sup>2</sup> Insbesondere ist zu entscheiden über:[^35]
+<sup>2</sup> Insbesondere ist zu entscheiden über:[^36]
 
 - a) den Untergang hinfällig oder überflüssig gewordener Rechte;
 - b) die Ablösung von Rechten, die den Zielen der Güterzusammenlegung entgegenstehen;
 - c) die Veränderung bestehender und die Begründung neuer Rechte.
 
-<sup>3</sup> Die Ordnung der Grundpfandverhältnisse richtet sich nach dem Bundesrecht.[^36]
+<sup>3</sup> Die Ordnung der Grundpfandverhältnisse richtet sich nach dem Bundesrecht.[^37]
 
 ###### Art. 40 Belastungen ausserhalb des Beizugsgebietes
 
@@ -289,7 +293,7 @@ als Gesetz:[^5]
 
 ###### Art. 41 Ausgleich von Mehr- und Minderwerten
 
-<sup>1</sup> Mehr- und Minderwerte sind auszugleichen[^37], insbesondere bei:
+<sup>1</sup> Mehr- und Minderwerte sind auszugleichen[^38], insbesondere bei:
 
 - a) Mehr- und Minderzuteilungen,
 - b) Zuweisung und Entzug von Bestandteilen eines Grundstückes,
@@ -301,7 +305,7 @@ als Gesetz:[^5]
 
 <sup>1</sup> Wer durch die Güterzusammenlegung Vorteile empfängt, hat an die Kosten beizutragen.
 
-<sup>2</sup> Die Beiträge der beteiligten Grundeigentümer sind insbesondere nach Wert und Fläche der Grundstücke zu bemessen.[^38]
+<sup>2</sup> Die Beiträge der beteiligten Grundeigentümer sind insbesondere nach Wert und Fläche der Grundstücke zu bemessen.[^39]
 
 <sup>3</sup> Grundeigentümer ausserhalb des Beizugsgebietes haben Beiträge zu leisten, wenn ihnen ein besonderer Vorteil aus dem Unternehmen erwächst.
 
@@ -309,23 +313,23 @@ als Gesetz:[^5]
 
 <sup>1</sup> Die Beiträge werden zu Beginn der Durchführung provisorisch festgesetzt und in angemessenen Teilzahlungen erhoben.
 
-<sup>2</sup> Der Regierungsrat erlässt durch Verordnung die näheren Vorschriften.[^39]
+<sup>2</sup> Der Regierungsrat erlässt durch Verordnung die näheren Vorschriften.[^40]
 
 ###### Art. 44 Besitzesantritt
 
-<sup>1</sup> Der Besitzesantritt kann für das ganze Beizugsgebiet oder für Teile verfügt werden, nachdem die neuen Grenzen abgesteckt sind.[^40]
+<sup>1</sup> Der Besitzesantritt kann für das ganze Beizugsgebiet oder für Teile verfügt werden, nachdem die neuen Grenzen abgesteckt sind.[^41]
 
 ###### Art. 45 Eigentumsübergang
 
-<sup>1</sup> Das Eigentum an den zum Ersatz zugewiesenen Grundstücken geht über, sobald der Neuverteilungsplan rechtskräftig wird.[^41]
+<sup>1</sup> Das Eigentum an den zum Ersatz zugewiesenen Grundstücken geht über, sobald der Neuverteilungsplan rechtskräftig wird.[^42]
 
-<sup>2</sup> Die zuständige Stelle des Staates[^42] stellt den Zeitpunkt fest und veröffentlicht ihn im kantonalen Amtsblatt.\*
+<sup>2</sup> Die zuständige Stelle des Staates[^43] stellt den Zeitpunkt fest und veröffentlicht ihn im kantonalen Amtsblatt.\*
 
 ## (2.4.) 4. Rechtsschutz
 
 ###### Art. 46 Öffentliche Auflage
 
-<sup>1</sup> Folgende Verfügungen sind während dreissig Tagen öffentlich aufzulegen:[^43]
+<sup>1</sup> Folgende Verfügungen sind während dreissig Tagen öffentlich aufzulegen:[^44]
 
 - a) Bezeichnung des Beizugsgebietes,
 - b) Aufnahme und Bewertung des alten Bestandes,
@@ -343,7 +347,7 @@ als Gesetz:[^5]
 
 <sup>3</sup> Im Einsprache- und im Rechtsmittelverfahren können nur Rügen erhoben werden, die im Rahmen des generellen Projektes nicht vorgebracht werden konnten.
 
-<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz nach dem Gesetz über die Verwaltungsrechtspflege.[^44]
+<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz nach dem Gesetz über die Verwaltungsrechtspflege.[^45]
 
 ###### Art. 48 Verbindlichkeit der Bewertung
 
@@ -379,7 +383,7 @@ als Gesetz:[^5]
 
 ###### Art. 53 Zusammenlegung zur gemeinsamen Bewirtschaftung
 
-<sup>1</sup> Für die Zusammenlegung von Wald und Flur zur gemeinsamen Bewirtschaftung können die Grundeigentümer privatrechtliche Korporationen kantonalen Rechts gemäss Art. 59 Abs. 3 des Schweizerischen Zivilgesetzbuches[^45] bilden.[^46]
+<sup>1</sup> Für die Zusammenlegung von Wald und Flur zur gemeinsamen Bewirtschaftung können die Grundeigentümer privatrechtliche Korporationen kantonalen Rechts gemäss Art. 59 Abs. 3 des Schweizerischen Zivilgesetzbuches[^46] bilden.[^47]
 
 # (4.) IV. Staatsbeiträge
 
@@ -401,19 +405,19 @@ als Gesetz:[^5]
 
 # (5.) V. Schlussbestimmungen
 
-###### Art. 62 [^47]
+###### Art. 62 [^48]
 
-###### Art. 63 [^48]
+###### Art. 63 [^49]
 
-###### Art. 64 [^49]
+###### Art. 64 [^50]
 
 ###### Art. 65 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über Beiträge an Bodenverbesserungen vom 30. Dezember 1889[^50] wird aufgehoben.
+<sup>1</sup> Das Gesetz über Beiträge an Bodenverbesserungen vom 30. Dezember 1889[^51] wird aufgehoben.
 
 ###### Art. 66 Vollzugsvorschriften
 
-<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.[^51]
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.[^52]
 
 <sup>2</sup> Er kann im Rahmen der eidgenössischen Gesetzgebung mit andern Kantonen Vereinbarungen über gemeinschaftliche Bodenverbesserungen abschliessen.
 
@@ -421,7 +425,7 @@ als Gesetz:[^5]
 
 ###### Art. 68 Vollzugsbeginn
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Vollzug tritt.[^52]
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Vollzug tritt.[^53]
 
 nGS 34–10
 
@@ -435,6 +439,7 @@ nGS 34–10
 | Art. 3 | geändert | 23–81 | 12.06.1988 | *keine Angabe* |
 | Art. 5<sup>bis</sup>, Abs. 1 | eingefügt | 31–64 | 11.04.1996 | *keine Angabe* |
 | Art. 11, Abs. 3 | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
+| Art. 12<sup>bis</sup> | eingefügt | 2017-049 | 05.07.2016 | 01.10.2017 |
 | Art. 15, Abs. 3 | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
 | Gliederungstitel 2.2. | geändert | 32–86 | 20.06.1997 | *keine Angabe* |
 | Art. 17 | aufgehoben | 32–86 | 20.06.1997 | *keine Angabe* |
@@ -542,6 +547,7 @@ nGS 34–10
 | 21.06.2002 | *keine Angabe* | Art. 60 | aufgehoben | 37–91 |
 | 21.06.2002 | *keine Angabe* | Art. 61 | aufgehoben | 37–91 |
 | 23.01.2007 | *keine Angabe* | Art. 47 | geändert | 42–55 |
+| 05.07.2016 | 01.10.2017 | Art. 12<sup>bis</sup> | eingefügt | 2017-049 |
 
 [^1]: ABl 1975, 1133.
 [^2]: nGS 25–61 (sGS 111.1).
@@ -558,40 +564,41 @@ nGS 34–10
 [^13]: Art. 8 VV zum Meliorationsgesetz, sGS 633.11.
 [^14]: Meliorations- und Vermessungsamt bzw. Kantonsforstamt; Art. 2 VV zum Meliorationsgesetz, sGS 633.11.
 [^15]: Vgl. Art. 109 ff. BauG, sGS 731.1.
-[^16]: Art. 9 VV zum Meliorationsgesetz, sGS 633.11.
-[^17]: Vgl. Art. 703 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-[^18]: Art. 10 VV zum Meliorationsgesetz, sGS 633.11.
-[^19]: Art. 11 VV zum Meliorationsgesetz, sGS 633.11.
-[^20]: Meliorations- und Vermessungsamt bzw. Kantonsforstamt; Art. 2 VV zum Meliorationsgesetz, sGS 633.11.
-[^21]: GGU, sGS 153.1.
-[^22]: Art. 703 Abs. 1 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^23]: Art. 6GGU, sGS 153.1.
-[^24]: Meliorations- und Vermessungsamt bzw. Kantonsforstamt; Art. 2 VV zum Meliorationsgesetz, sGS 633.11.
-[^25]: Art. 34 VV zum Meliorationsgesetz, sGS 633.11.
-[^26]: Volkswirtschaftsdepartement; Art. 21 lit. c GeschR, sGS 141.3.
-[^27]: Art. 46 Abs. 2 dieses G.
-[^28]: Art. 12 des BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451 sowie Art. 45 Abs. 3 VRP, sGS 951.1.
-[^29]: Art. 19 VV zum Meliorationsgesetz, sGS 633.11.
-[^30]: Art. 20 VV zum Meliorationsgesetz, sGS 633.11.
-[^31]: Art. 21 f. VV zum Meliorationsgesetz, sGS 633.11.
-[^32]: Art. 23 VV zum Meliorationsgesetz, sGS 633.11.
-[^33]: EntG, sGS 735.1.
-[^34]: Art. 38 Abs. 1 dieses G.
-[^35]: Art. 33 f. VV zum Meliorationsgesetz, sGS 633.11.
-[^36]: Art. 793 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-[^37]: Art. 35 VV zum Meliorationsgesetz, sGS 633.11.
-[^38]: Art. 36 VV zum Meliorationsgesetz, sGS 633.11.
-[^39]: Art. 37 VV zum Meliorationsgesetz, sGS 633.11
-[^40]: Art. 39 VV zum Meliorationsgesetz, sGS 633.11.
-[^41]: Art. 40 ff. VV zum Meliorationsgesetz, sGS 633.11.
-[^42]: Volkswirtschaftsdepartement; Art. 40 VV zum Meliorationsgesetz, sGS 633.11; Art. 21 lit. c GeschR, sGS 141.3.
-[^43]: Art. 38 VV zum Meliorationsgesetz, sGS 633.11.
-[^44]: sGS 951.1.
-[^45]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-[^46]: Vgl. Art. 44 f. EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-[^47]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^16]: sGS 731.1.
+[^17]: Art. 9 VV zum Meliorationsgesetz, sGS 633.11.
+[^18]: Vgl. Art. 703 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+[^19]: Art. 10 VV zum Meliorationsgesetz, sGS 633.11.
+[^20]: Art. 11 VV zum Meliorationsgesetz, sGS 633.11.
+[^21]: Meliorations- und Vermessungsamt bzw. Kantonsforstamt; Art. 2 VV zum Meliorationsgesetz, sGS 633.11.
+[^22]: GGU, sGS 153.1.
+[^23]: Art. 703 Abs. 1 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^24]: Art. 6GGU, sGS 153.1.
+[^25]: Meliorations- und Vermessungsamt bzw. Kantonsforstamt; Art. 2 VV zum Meliorationsgesetz, sGS 633.11.
+[^26]: Art. 34 VV zum Meliorationsgesetz, sGS 633.11.
+[^27]: Volkswirtschaftsdepartement; Art. 21 lit. c GeschR, sGS 141.3.
+[^28]: Art. 46 Abs. 2 dieses G.
+[^29]: Art. 12 des BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451 sowie Art. 45 Abs. 3 VRP, sGS 951.1.
+[^30]: Art. 19 VV zum Meliorationsgesetz, sGS 633.11.
+[^31]: Art. 20 VV zum Meliorationsgesetz, sGS 633.11.
+[^32]: Art. 21 f. VV zum Meliorationsgesetz, sGS 633.11.
+[^33]: Art. 23 VV zum Meliorationsgesetz, sGS 633.11.
+[^34]: EntG, sGS 735.1.
+[^35]: Art. 38 Abs. 1 dieses G.
+[^36]: Art. 33 f. VV zum Meliorationsgesetz, sGS 633.11.
+[^37]: Art. 793 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+[^38]: Art. 35 VV zum Meliorationsgesetz, sGS 633.11.
+[^39]: Art. 36 VV zum Meliorationsgesetz, sGS 633.11.
+[^40]: Art. 37 VV zum Meliorationsgesetz, sGS 633.11
+[^41]: Art. 39 VV zum Meliorationsgesetz, sGS 633.11.
+[^42]: Art. 40 ff. VV zum Meliorationsgesetz, sGS 633.11.
+[^43]: Volkswirtschaftsdepartement; Art. 40 VV zum Meliorationsgesetz, sGS 633.11; Art. 21 lit. c GeschR, sGS 141.3.
+[^44]: Art. 38 VV zum Meliorationsgesetz, sGS 633.11.
+[^45]: sGS 951.1.
+[^46]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+[^47]: Vgl. Art. 44 f. EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
 [^48]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^49]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^50]: bGS 3, 52.
-[^51]: Siehe VV zum Meliorationsgesetz, sGS 633.11.
-[^52]: Art. 63 VV zum Meliorationsgesetz, sGS 633.11.
+[^50]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^51]: bGS 3, 52.
+[^52]: Siehe VV zum Meliorationsgesetz, sGS 633.11.
+[^53]: Art. 63 VV zum Meliorationsgesetz, sGS 633.11.
