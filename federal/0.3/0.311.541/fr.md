@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocole du 15 novembre 2000 contre le trafic illicite de migrants par terre, air et mer, additionnel à la Convention des Nations Unies contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2017-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20170309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20170309-fr-pdf-a.pdf"
+version: "2017-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20171003/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20171003-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification déposé par la Suisse le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 9 mars 2017)
+(Etat le 3 octobre 2017)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -738,7 +738,7 @@ gouvernements respectifs, ont signé le présent Protocole.
 
 Répression de certains délits
 
-Champ d’application le 9 mars 20177
+Champ d’application le 3 octobre 20177
 Etats parties
 
 Ratification
@@ -757,7 +757,7 @@ Arabie Saoudite*
 Argentine
 Arménie
 Australie
-Autriche
+Autriche**
 Azerbaïdjan*
 Bahamas*
 Bahreïn*
@@ -781,9 +781,8 @@ Chypre
 Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
+Côte d’Ivoire
 Croatie
-Cuba*
-Danemark a
 
 2 février
 20 février
@@ -820,9 +819,8 @@ Danemark a
 28 octobre
 5 novembre
 7 août
+8 juin
 24 janvier
-20 juin
-8 décembre
 
 7
 
@@ -865,9 +863,8 @@ Entrée en vigueur
 2005 A
 2015
 2003
+2017 A
 2003
-2013 A
-2006
 
 4 mars
 21 mars
@@ -904,9 +901,8 @@ Entrée en vigueur
 27 novembre
 5 décembre
 28 janvier
+8 juillet
 28 janvier
-20 juillet
-7 janvier
 
 2017
 2004
@@ -943,11 +939,11 @@ Entrée en vigueur
 2005
 2015
 2004
+2017
 2004
-2013
-2007
 
-RO 2006 5913, 2008 619 4059, 2009 3867, 2011 3575, 2013 273, 2014 3195, 2017 2099.
+RO 2006 5913, 2008 619 4059, 2009 3867, 2011 3575, 2013 273, 2014 3195,
+2017 2099 5687.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -962,6 +958,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Cuba*
+Danemark a
 Djibouti
 Dominique
 Egypte
@@ -971,7 +969,8 @@ Espagne
 Estonie
 Etats-Unis*
 Ethiopie*
-Finlande
+Fidji*
+Finlande**
 France
 Gambie
 Géorgie
@@ -989,6 +988,7 @@ Indonésie*
 Iraq
 Italie
 Jamaïque
+Japon
 Kazakhstan
 Kenya
 Kirghizistan
@@ -1001,11 +1001,9 @@ Liban
 Libéria
 Libye
 Liechtenstein
-Lituanie*
-Luxembourg
-Macédoine
-Madagascar
 
+20 juin
+8 décembre
 20 avril
 17 mai
 1er mars
@@ -1015,6 +1013,7 @@ Madagascar
 12 mai
 3 novembre
 22 juin
+19 septembre
 7 septembre
 29 octobre
 5 mai
@@ -1033,6 +1032,7 @@ Madagascar
 9 février
 2 août
 29 septembre
+11 juillet
 31 juillet
 5 janvier
 2 octobre
@@ -1045,13 +1045,11 @@ Madagascar
 22 septembre
 24 septembre
 20 février
-12 mai
-24 septembre
-12 janvier
-15 septembre
 
 Entrée en vigueur
 
+2013 A
+2006
 2005 A
 2013 A
 2005 A
@@ -1061,6 +1059,7 @@ Entrée en vigueur
 2004
 2005
 2012 A
+2017 A
 2006
 2002
 2003
@@ -1079,6 +1078,7 @@ Entrée en vigueur
 2009 A
 2006
 2003
+2017
 2008 A
 2005 A
 2003
@@ -1091,11 +1091,9 @@ Entrée en vigueur
 2004 A
 2004
 2008
-2003
-2012
-2005
-2005
 
+20 juillet
+7 janvier
 20 mai
 16 juin
 31 mars
@@ -1105,6 +1103,7 @@ Entrée en vigueur
 11 juin
 3 décembre
 22 juillet
+19 octobre
 7 octobre
 28 janvier
 28 janvier
@@ -1123,6 +1122,7 @@ Entrée en vigueur
 11 mars
 1er septembre
 28 janvier
+10 août
 30 août
 4 février
 28 janvier
@@ -1135,11 +1135,9 @@ Entrée en vigueur
 22 octobre
 24 octobre
 21 mars
-28 janvier
-24 octobre
-11 février
-15 octobre
 
+2013
+2007
 2005
 2013
 2005
@@ -1149,6 +1147,7 @@ Entrée en vigueur
 2004
 2005
 2012
+2017
 2006
 2004
 2004
@@ -1167,6 +1166,7 @@ Entrée en vigueur
 2009
 2006
 2004
+2017
 2008
 2005
 2004
@@ -1179,10 +1179,6 @@ Entrée en vigueur
 2004
 2004
 2008
-2004
-2012
-2005
-2005
 
 15
 
@@ -1197,6 +1193,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Lituanie*
+Luxembourg
+Macédoine
+Madagascar
 Malawi*
 Mali
 Malte
@@ -1229,18 +1229,18 @@ Pologne
 Portugal
 République centrafricaine
 République dominicaine
-République tchèque
+République tchèque**
 Roumanie
 Royaume-Uni
 Russie
 Rwanda
 Saint-Kitts-et-Nevis
 Saint-Marin
-Saint-Vincent-et-les Grenadines
-Sao Tomé-et-Principe
-Sénégal
-Serbie
 
+12 mai
+24 septembre
+12 janvier
+15 septembre
 17 mars
 12 avril
 24 septembre
@@ -1266,6 +1266,10 @@ Serbie
 27 juillet
 18 janvier
 
+2003
+2012
+2005
+2005
 2005 A
 2002
 2003
@@ -1291,6 +1295,10 @@ Serbie
 2005
 2007
 
+28 janvier
+24 octobre
+11 février
+15 octobre
 16 avril
 28 janvier
 28 janvier
@@ -1316,6 +1324,10 @@ Serbie
 26 août
 18 janvier
 
+2004
+2012
+2005
+2005
 2005
 2004
 2004
@@ -1355,10 +1367,6 @@ Serbie
 4 octobre
 21 mai
 20 juillet
-29 octobre
-12 avril
-27 octobre
-6 septembre
 
 2010
 2002
@@ -1374,10 +1382,6 @@ Serbie
 2006
 2004 A
 2010
-2010
-2006 A
-2003
-2001
 
 10 octobre
 28 janvier
@@ -1393,10 +1397,6 @@ Serbie
 3 novembre
 20 juin
 19 août
-28 novembre
-12 mai
-28 janvier
-28 janvier
 
 2010
 2004
@@ -1412,10 +1412,6 @@ Serbie
 2006
 2004
 2010
-2010
-2006
-2004
-2004
 
 16
 
@@ -1432,6 +1428,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Saint-Vincent-et-les Grenadines
+Sao Tomé-et-Principe
+Sénégal
+Serbie
 Seychelles
 Sierra Leone
 Slovaquie
@@ -1455,6 +1455,10 @@ Venezuela*
 Zambie
 Swaziland
 
+29 octobre
+12 avril
+27 octobre
+6 septembre
 22 juin
 12 août
 21 septembre
@@ -1480,6 +1484,10 @@ Swaziland
 
 Entrée en vigueur
 
+2010
+2006 A
+2003
+2001
 2004
 2014
 2004
@@ -1503,6 +1511,10 @@ Entrée en vigueur
 2005 A
 2012
 
+28 novembre
+12 mai
+28 janvier
+28 janvier
 22 juillet
 11 septembre
 21 octobre
@@ -1526,6 +1538,10 @@ Entrée en vigueur
 24 mai
 24 octobre
 
+2010
+2006
+2004
+2004
 2004
 2014
 2004
@@ -1550,15 +1566,22 @@ Entrée en vigueur
 2012
 
 * Réserves et déclarations.
-** Objections
-(les * du champ d’application ci-dessus ne comprennent pas les notifications concernant les
-autorités désignées des Etats parties, en vertu de l’art. 8, par. 6). Les réserves, déclarations
-et objections ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en
-français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+** Objections.
+Les * du champ d’application ci-dessus ne comprennent pas les notifications concernant les
+autorités désignées des Etats parties, en vertu de l’art. 8, par. 6.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne
 a Le protocole ne s’applique pas aux îles Féroé et au Groenland.
 b Le protocole ne s’applique pas à Tokélaou.
 c Pour le Royaume en Europe.
+
+17
+
+0.311.541
+
+Répression de certains délits
 
 Déclaration
 Suisse
@@ -1568,10 +1591,5 @@ Nauenstrasse 49
 4002 Basel
 Tél. +41 61 270 91 20
 comme autorité aux fins du par. 6 de l’art. 8 du présent Protocole.
-17
-
-0.311.541
 
 18
-
-Répression de certains délits
