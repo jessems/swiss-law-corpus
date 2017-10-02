@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordonnance du 4 décembre 2015 sur la limitation et l'élimination des déchets (Ordonnance sur les déchets, OLED)"
 short: "OLED"
 lang: "fr"
-version: "2016-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20160719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20160719-fr-pdf-a.pdf"
+version: "2017-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20171003/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20171003-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la limitation et l’élimination des déchets
 814.600
 
 (Ordonnance sur les déchets, OLED)
-du 4 décembre 2015 (Etat le 19 juillet 2016)
+du 4 décembre 2015 (Etat le 3 octobre 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 29, 30a, let. c, 30b, al. 1, 30c, al. 3, 30d, let. a, 30h, al. 1, 39, al. 1, 45 et
@@ -638,10 +638,10 @@ ou une forte teneur en matières biogènes doivent être traités dans des insta
 thermiques adéquates.
 Art. 23
 
-Mâchefers de fours électriques
+Laitiers d’aciérie électrique7
 
-Les mâchefers de fours électriques ne peuvent être valorisés qu’avec l’accord de
-l’autorité cantonale:
+Les laitiers d’aciérie électrique ne peuvent être valorisés qu’avec l’accord de
+l’autorité cantonale:8
 a.
 
 si la valorisation se fait dans le cadre de travaux de construction, sous une
@@ -669,7 +669,19 @@ le broyage du clinker de ciment ou d’adjuvants dans la fabrication de ciment. 
 teneur en métaux lourds du ciment ainsi fabriqué ne doit pas dépasser les valeurs
 limites fixées dans l’annexe 4, ch. 3.2.
 
+7
+8
+
+Erratum du 3 oct. 2017 (RO 2017 5137).
+Erratum du 3 oct. 2017 (RO 2017 5137).
+
+9
+
+814.600
+
 Section 4
+
+Protection de l’équilibre écologique
 
 Stockage définitif de déchets
 
@@ -677,12 +689,6 @@ Art. 25
 1 Les déchets ne peuvent être mis en décharge que s’ils satisfont aux exigences de
 
 l’annexe 5. Les autorisations d’aménager et d’exploiter peuvent prévoir des restrictions supplémentaires.
-9
-
-814.600
-
-Protection de l’équilibre écologique
-
 2 Dans les décharges comprenant plusieurs compartiments séparés par des éléments
 
 construits, ce sont les exigences applicables aux déchets destinés au stockage définitif qui sont déterminantes pour chaque type de compartiment.
@@ -713,10 +719,10 @@ Exploitation
 
 1 Les détenteurs d’installations d’élimination des déchets doivent:
 
-a.7 exploiter leurs installations de manière que, dans la mesure du possible, il
+a.9 exploiter leurs installations de manière que, dans la mesure du possible, il
 n’en résulte aucune atteinte nuisible ou incommodante pour l’environnement;
 
-7
+9
 
 10
 
@@ -741,6 +747,12 @@ dans l’annexe 1, en précisant leur origine, ainsi que sur les résidus produi
 dans les installations et les émissions en émanant, et remettre cet inventaire à
 l’autorité chaque année;
 
+Erratum du 19 juil. 2016 (RO 2016 2629).
+
+814.600
+
+O sur les déchets
+
 f.
 
 veiller à ce qu’eux-mêmes et leur personnel disposent des connaissances
@@ -751,12 +763,6 @@ g.
 
 contrôler régulièrement les installations et en assurer la maintenance, en particulier vérifier, par des mesures des émissions, si les exigences de la législation sur la protection de l’environnement et sur la protection des eaux sont
 respectées;
-
-Erratum du 19 juil. 2016 (RO 2016 2629).
-
-814.600
-
-O sur les déchets
 
 h.
 
@@ -817,6 +823,13 @@ Exploitation
 1 Les déchets peuvent être stockés provisoirement pendant une durée maximale de
 
 cinq ans. A l’expiration du délai, l’autorité peut prolonger une fois cette durée de
+
+11
+
+814.600
+
+Protection de l’équilibre écologique
+
 cinq ans au plus, si une élimination judicieuse est prouvée avoir été impossible
 pendant la durée d’entreposage.
 2 Il est interdit de stocker provisoirement des déchets fermentescibles ou putres-
@@ -826,12 +839,6 @@ boues d’épuration. Est réservé le stockage provisoire:
 a.
 
 de déchets verts provenant des jardins;
-
-11
-
-814.600
-
-Protection de l’équilibre écologique
 
 b.
 
@@ -882,6 +889,9 @@ Aménagement
 
 Il est permis d’aménager une installation destinée au traitement thermique des
 déchets lorsque les aménagements garantissent:
+
+12
+
 a.
 
 qu’il n’est libéré aucun effluent gazeux diffus;
@@ -893,6 +903,10 @@ est inférieur à 55 °C et des déchets spéciaux infectieux, ces déchets sont
 séparés des autres et amenés le plus directement possible dans la chambre où
 a lieu le traitement thermique.
 
+814.600
+
+O sur les déchets
+
 Art. 32
 
 Exploitation
@@ -901,12 +915,6 @@ Exploitation
 
 que des déchets se prêtant au procédé thermique utilisé.
 2 Les détenteurs d’installations doivent les exploiter:
-
-12
-
-814.600
-
-O sur les déchets
 
 a.
 
@@ -975,15 +983,15 @@ des mesures adéquates.
 3 L’installation doit disposer d’une capacité de stockage, propre ou contractuelle, de
 
 trois mois au moins pour le compost et le digestat solide, et de cinq mois au moins
-pour le digestat liquide. L’autorité peut ordonner une capacité de stockage supérieure pour les installations situées en région de montagne ou dans des zones soumises à des conditions climatiques défavorables ou des conditions particulières en
-termes de production végétale.
-
-13
+pour le digestat liquide. L’autorité peut ordonner une capacité de stockage supérieure pour les installations situées en région de montagne ou dans des zones sou13
 
 814.600
-Art. 34
 
 Protection de l’équilibre écologique
+
+mises à des conditions climatiques défavorables ou des conditions particulières en
+termes de production végétale.
+Art. 34
 
 Exploitation
 
@@ -993,7 +1001,7 @@ Exploitation
 des biodéchets se prêtant au procédé concerné de par leurs caractéristiques, en
 particulier leur teneur en nutriments et en polluants, et à la valorisation comme
 engrais au sens de l’art. 5 de l’ordonnance du 10 janvier 2001 sur les engrais
-(OEng)8. Ne doivent pas nécessairement se prêter à l’utilisation comme engrais les
+(OEng)10. Ne doivent pas nécessairement se prêter à l’utilisation comme engrais les
 déchets qui sont destinés à la co-digestion dans des stations d’épuration des eaux
 usées.
 2 Les biodéchets emballés ne peuvent être décomposés ou méthanisés dans des
@@ -1008,9 +1016,9 @@ b.
 
 si les emballages sont éliminés au maximum avant ou pendant la décomposition ou la méthanisation.
 
-3 Au surplus, les dispositions de l’OEng et de l’ORRChim9 concernant le compost et
+3 Au surplus, les dispositions de l’OEng et de l’ORRChim11 concernant le compost
 
-le digestat s’appliquent.
+et le digestat s’appliquent.
 
 Section 5
 
@@ -1051,12 +1059,9 @@ Art. 36
 Site et ouvrage d’une décharge
 
 1 Le site et l’ouvrage d’une décharge doivent satisfaire aux exigences de l’annexe 2.
-2 Il est interdit d’aménager les décharges du type E sous terre. D’autres décharges
 
-peuvent être aménagées sous terre avec l’accord de l’OFEV:
-
-8
-9
+10
+11
 
 14
 
@@ -1067,6 +1072,9 @@ RS 814.81
 
 O sur les déchets
 
+2 Il est interdit d’aménager les décharges du type E sous terre. D’autres décharges
+
+peuvent être aménagées sous terre avec l’accord de l’OFEV:
 a.
 
 si les déchets sont stockés dans une cavité stable jusqu’à la fin de la phase de
@@ -1141,16 +1149,15 @@ a.
 si le besoin du volume de stockage et le site de la décharge sont inscrits dans
 le plan de gestion des déchets;
 
-b.
-
-si les exigences de l’art. 36 concernant le site et l’ouvrage de la décharge
-sont respectées.
-
 15
 
 814.600
+b.
 
 Protection de l’équilibre écologique
+
+si les exigences de l’art. 36 concernant le site et l’ouvrage de la décharge
+sont respectées.
 
 2 Elle fixe dans l’autorisation d’aménager:
 
@@ -1237,14 +1244,13 @@ percolation captées.
 2 Ils doivent également analyser au moins deux fois par an les eaux souterraines, si
 
 une surveillance est nécessaire pour protéger les eaux en raison des conditions
-hydrogéologiques. Dans le cas des décharges du type A, cette surveillance n’est
-
 16
 
 814.600
 
 O sur les déchets
 
+hydrogéologiques. Dans le cas des décharges du type A, cette surveillance n’est
 nécessaire que si elles se situent au-dessus d’eaux souterraines exploitables ou dans
 les zones attenantes nécessaires à leur protection.
 3 Si une surveillance des eaux souterraines selon l’al. 2 est nécessaire, ils doivent
@@ -1315,15 +1321,16 @@ art. 41 et 53, al. 5.
 3 Il doit assurer la surveillance de la fertilité du sol recouvrant la décharge durant les
 
 cinq ans qui suivent la fermeture de la décharge ou du compartiment.
-4 L’autorité cantonale définit, à l’occasion de la dernière autorisation d’exploiter
 
-délivrée pour une décharge ou un compartiment, la durée de la phase de gestion
 17
 
 814.600
 
 Protection de l’équilibre écologique
 
+4 L’autorité cantonale définit, à l’occasion de la dernière autorisation d’exploiter
+
+délivrée pour une décharge ou un compartiment, la durée de la phase de gestion
 après fermeture et les obligations du détenteur selon les al. 2 et 3. Elle peut exempter
 les décharges ou compartiments du type A des obligations découlant des al. 2 et 3.
 
@@ -1350,7 +1357,7 @@ Art. 45
 Géoinformation
 
 L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est
-désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation10.
+désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation12.
 Art. 46
 
 Aide à l’exécution de l’OFEV
@@ -1368,15 +1375,10 @@ Art. 47
 
 Abrogation d’un autre acte
 
-L’ordonnance du 10 décembre 1990 sur le traitement des déchets11 est abrogée.
-Art. 48
+L’ordonnance du 10 décembre 1990 sur le traitement des déchets13 est abrogée.
 
-Modification d’autres actes
-
-La modification d’autres actes est réglée dans l’annexe 6.
-
-10
-11
+12
+13
 
 18
 
@@ -1389,6 +1391,12 @@ RS 510.620
 814.600
 
 O sur les déchets
+
+Art. 48
+
+Modification d’autres actes
+
+La modification d’autres actes est réglée dans l’annexe 6.
 
 Section 3
 
@@ -1449,23 +1457,22 @@ Décharges et compartiments existants
 en service avant l’entrée en vigueur de la présente ordonnance, si les exigences
 d’octroi d’une autorisation d’exploiter selon l’art. 40 sont remplies au plus tard le
 31 décembre 2020.
-2 L’autorité cantonale évalue au plus tard d’ici au 31 décembre 2020 si des atteintes
-
-nuisibles ou incommodantes à l’environnement peuvent émaner des décharges et des
-compartiments ou si de telles atteintes sont probables dans les 50 ans qui suivent la
-
 19
 
 814.600
 
 Protection de l’équilibre écologique
 
+2 L’autorité cantonale évalue au plus tard d’ici au 31 décembre 2020 si des atteintes
+
+nuisibles ou incommodantes à l’environnement peuvent émaner des décharges et des
+compartiments ou si de telles atteintes sont probables dans les 50 ans qui suivent la
 fermeture (estimation de la mise en danger). Les détenteurs de décharges fournissent
 à l’autorité les documents nécessaires à cet effet.
 3 Il n’est pas permis de poursuivre l’exploitation des décharges et des compartiments
 
 pour lesquels l’estimation de la mise en danger révèle des atteintes nuisibles ou
-incommodantes à l’environnement ou un risque réel d’atteintes, tant que ces installations n’ont pas été assainies selon les consignes de l’Osites12.
+incommodantes à l’environnement ou un risque réel d’atteintes, tant que ces installations n’ont pas été assainies selon les consignes de l’Osites14.
 4 Il est permis de poursuivre l’exploitation des décharges et des compartiments pour
 
 lesquels l’estimation de la mise en danger révèle que des atteintes nuisibles ou
@@ -1504,8 +1511,7 @@ Entrée en vigueur
 
 Art. 55
 La présente ordonnance entre en vigueur le 1er janvier 2016.
-
-12
+14
 
 20
 
@@ -1628,12 +1634,12 @@ Description des déchets
 
 4201
 
-Matériaux d’excavation pollués qui ne contiennent pas de substances dangereuses13
+Matériaux d’excavation pollués qui ne contiennent pas de substances dangereuses15
 Matériaux bitumineux de démolition dont la teneur en HAP se situe entre 250
 et 1000 mg/kg
 Déchets de chantier non triés et pollués ne contenant pas de substances dangereuses
-Matériaux d’excavation non pollués14
-Matériaux d’excavation faiblement pollués15
+Matériaux d’excavation non pollués16
+Matériaux d’excavation faiblement pollués17
 Béton de démolition
 Matériaux de démolition non triés
 Tessons de tuiles
@@ -1713,9 +1719,9 @@ Fractions légères combustibles provenant du broyage de déchets métalliques
 
 6201
 
-13
-14
 15
+16
+17
 
 22
 
@@ -2263,7 +2269,7 @@ législation sur la protection de l’environnement et sur la protection des eau
 
 O sur les déchets
 
-Annexe 4
+Annexe 418
 (art. 24)
 
 Exigences relatives aux déchets utilisés pour la fabrication
@@ -2332,7 +2338,8 @@ Carbone organique total (COT)
 **
 ***
 ****
-*****
+
+18
 
 7 hydrocarbures chlorés volatils: dichlorométhane, trichlorométhane,
 tétrachlorométhane, cis-1,2-dichloréthylène, 1,1,1-trichloréthane, trichloréthylène
@@ -2341,10 +2348,8 @@ tétrachlorométhane, cis-1,2-dichloréthylène, 1,1,1-trichloréthane, trichlor
  HC C5 à C10: surface du chromatogramme FID entre le n-pentane et le n-décane,
 multipliée par le facteur de réponse du n-hexane, moins BTEX
 6BTEX: benzène, toluène, éthylbenzène, o-xylène, m-xylène, p-xylène
-16 HAP selon EPA: naphtalène, acénaphthylène, 1,2-dihydroacénaphtylène,
-fluorène, phénanthrène, anthracène, fluoranthène, pyrène, benzo[a]anthracène,
-chrysène, benzo[a]pyrène, benzo[b]fluoranthène, benzo[k]fluoranthène,
-dibenzo[a,h]anthracène, benzo[g,h,i]pérylène, indéno[1,2,3-c,d]pyrène
+
+Erratum du 3 oct. 2017 (RO 2017 5137).
 
 31
 
@@ -2352,10 +2357,22 @@ dibenzo[a,h]anthracène, benzo[g,h,i]pérylène, indéno[1,2,3-c,d]pyrène
 
 Protection de l’équilibre écologique
 
+Substance
+
+Valeur limite en mg/kg
+de matière sèche
+
+*****
+
+16 HAP selon EPA: naphtalène, acénaphthylène, 1,2-dihydroacénaphtylène,
+fluorène, phénanthrène, anthracène, fluoranthène, pyrène, benzo[a]anthracène,
+chrysène, benzo[a]pyrène, benzo[b]fluoranthène, benzo[k]fluoranthène,
+dibenzo[a,h]anthracène, benzo[g,h,i]pérylène, indéno[1,2,3-c,d]pyrène
+
 1.2
 
 L’autorité peut, au cas par cas, autoriser des teneurs supérieures en composés organiques, s’il est prouvé que des mesures appropriées sont prises pour
-respecter les exigences de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)16 en matière de limitation des émissions des substances
+respecter les exigences de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)19 en matière de limitation des émissions des substances
 concernées.
 
 1.3
@@ -2409,14 +2426,8 @@ foyers principaux et secondaires pour la fabrication de clinker de ciment, si
 le clinker obtenu satisfait aux exigences du ch. 1.4:
 a. les déchets constitués en majeure partie de caoutchouc et ne contenant
 pas de mercure, tels que les vieux pneus;
-b. le bois usagé et les déchets de bois; sont exceptés ceux qui ont été traités avec des produits de conservation du bois selon un procédé
-d’imprégnation sous pression, ceux qui présentent des revêtements
-constitués de composés organiques halogénés et ceux qui ont subi un
-traitement intensif avec des produits de conservation du bois tels que le
-pentachlorophénol, pour autant qu’ils ne soient pas traités dans un foyer
-à une température d’au moins 1100 °C pendant au moins 2 secondes;
 
-16
+19
 
 32
 
@@ -2426,6 +2437,8 @@ RS 814.318.142.1
 
 O sur les déchets
 
+b.
+
 c.
 d.
 
@@ -2433,6 +2446,12 @@ e.
 
 2.2
 
+le bois usagé et les déchets de bois; sont exceptés ceux qui ont été traités avec des produits de conservation du bois selon un procédé
+d’imprégnation sous pression, ceux qui présentent des revêtements
+constitués de composés organiques halogénés et ceux qui ont subi un
+traitement intensif avec des produits de conservation du bois tels que le
+pentachlorophénol, pour autant qu’ils ne soient pas traités dans un foyer
+à une température d’au moins 1100 °C pendant au moins 2 secondes;
 les déchets mono-matériaux de papier, de carton, de textiles ou de matières plastiques, si la valorisation matière n’est pas possible selon l’état
 de la technique;
 les solvants organiques et les huiles usagées; sont exceptés ceux qui ne
@@ -2486,25 +2505,23 @@ Composés organiques halogénés, exprimés en Cl
 
 b.
 c.
-2.3
 
 s’ils ne contiennent pas de déchets médicaux;
 s’ils ne contiennent pas de déchets présentant un risque pour la sécurité
 tels que des explosifs ou des matières spontanément inflammables.
 
+33
+
+814.600
+2.3
+
+Protection de l’équilibre écologique
+
 L’autorité peut, au cas par cas, autoriser des teneurs supérieures s’il est
 prouvé:
 a. que des mesures appropriées sont prises pour respecter les exigences de
 l’OPair en matière de limitation des émissions des substances concernées, et
-
-33
-
-814.600
-b.
-
-Protection de l’équilibre écologique
-
-que la teneur en métaux lourds du clinker obtenu ne dépasse pas les valeurs limites (teneurs totales) suivantes; est excepté un dépassement qui
+b. que la teneur en métaux lourds du clinker obtenu ne dépasse pas les valeurs limites (teneurs totales) suivantes; est excepté un dépassement qui
 n’est pas dû à l’activité humaine:
 Substance
 
@@ -2548,8 +2565,8 @@ d. les cendres issues du traitement thermique du bois;
 e. le granulat de laitiers de hauts-fourneaux issu de la fabrication du fer;
 f. d’autres déchets, à condition que les valeurs limites fixées à l’annexe 3,
 ch. 2, let. c, soient respectées;
-g. les mâchefers de fours électriques issus de la fabrication d’aciers non
-alliés ou faiblement alliés datant d’après 1989.
+g. les laitiers d’aciérie électrique issus de la fabrication d’aciers non alliés
+ou faiblement alliés datant d’après 1989.
 
 3.2
 
@@ -2559,6 +2576,10 @@ ajouts ou adjuvants pour la fabrication de ciment, à condition que la teneur
 en métaux lourds du ciment obtenu ne dépasse pas les valeurs limites suivantes:
 
 34
+
+814.600
+
+O sur les déchets
 
 Substance
 
@@ -2571,10 +2592,6 @@ Thallium
 2
 0,5
 2
-
-O sur les déchets
-
-814.600
 
 4
 
@@ -2599,7 +2616,7 @@ fixe, avec l’accord de l’OFEV, des valeurs au cas par cas, selon les disposi
 
 Protection de l’équilibre écologique
 
-Annexe 5
+Annexe 520
 (art. 19, al. 3, 25, al. 1, 35, al. 1, 39, al. 2 et 40, al. 3)
 
 Exigences relatives aux déchets mis en décharge
@@ -2614,7 +2631,7 @@ de l’annexe 3, ch. 1, pour autant que les fractions valorisables aient été
 retirées au préalable;
 b. les boues provenant du lavage du gravier issu du traitement des matériaux d’excavation et de percement selon la let. a;
 c. les matériaux terreux issus du décapage de la couche supérieure et de la
-couche sous-jacente du sol lorsqu’ils ne dépassent pas les valeurs indicatives selon les annexes 1 et 2 de l’OSol17;
+couche sous-jacente du sol lorsqu’ils ne dépassent pas les valeurs indicatives selon les annexes 1 et 2 de l’OSol21;
 d. le gravier retenu par les bassins de rétention de matériaux charriés.
 
 2
@@ -2629,7 +2646,8 @@ par d’autres déchets:
 a. les déchets admis dans les décharges et les compartiments du type A;
 b. le verre plat et le verre d’emballage;
 c. les déchets provenant, après cuisson, de la fabrication de produits en céramique, de tuiles, de carrelages et de grès;
-d. les mâchefers de fours électriques provenant de la fabrication postérieure à 1989 d’aciers non alliés ou faiblement alliés;
+d. les laitiers d’aciérie électrique provenant de la fabrication postérieure à
+1989 d’aciers non alliés ou faiblement alliés;
 e. les matériaux bitumeux de démolition dont la teneur en HAP ne dépasse pas 250 mg par kg;
 f. les déchets minéraux contenant des fibres d’amiante liées;
 g. les déchets de chantier autres que ceux qui sont énumérés aux let. a, e et
@@ -2643,10 +2661,13 @@ Il est permis de stocker définitivement les résidus vitrifiés dans une décha
 ou un compartiment de type B si un échange de substances avec d’autres
 déchets est exclu et que les exigences suivantes sont respectées:
 
-17
+20
+21
 
 36
 
+Erratum du 19 juil. 2016, ne concerne que le texte italien (RO 2016 2629) et du 3 oct.
+2017 (RO 2017 5137).
 RS 814.12
 
 814.600
@@ -3211,9 +3232,9 @@ Annexe 6
 
 Modification d’autres actes
 Les actes mentionnés ci-après sont modifiés comme suit.
-…18
+…22
 
-18
+22
 
 Les mod. peuvent être consultées au RO 2015 5699.
 
