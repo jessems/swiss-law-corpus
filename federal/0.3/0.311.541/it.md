@@ -4,12 +4,12 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la Criminalità organizzata transnazionale per combattere il traffico di migranti via terra, via mare e via aria"
 lang: "it"
-version: "2017-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20170309/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20170309-it-pdf-a.pdf"
+version: "2017-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20171003/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20171003-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.311.541
 
@@ -18,11 +18,11 @@ della Convenzione delle Nazioni Unite contro
 la Criminalità organizzata transnazionale per combattere
 il traffico di migranti via terra, via mare e via aria
 Concluso a New York il 15 novembre 2000
-Approvato dall’Assemblea federale il 23 giugno 20062
+Approvato dall’Assemblea federale il 23 giugno 20061
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 9 marzo 2017)
+(Stato 3 ottobre 2017)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -47,10 +47,8 @@ vite o l’incolumità dei migranti coinvolti,
 ricordando la risoluzione dell’Assemblea Generale 53/111 del 9 dicembre 1998, con
 la quale l’Assemblea ha deciso di istituire un comitato intergovernativo ad hoc a
 composizione non limitata al fine di elaborare una convenzione internazionale
-RU 2006 5899; FF 2005 5961
+generale contro la criminalità organizzata transnazionale e di esaminare l’elaboraRU 2006 5899; FF 2005 5961
 1
-Dal testo originale francese.
-2
 Art.1 cpv.1 lett. c del DF del 23 giu. 2006 (RU 2006 5859).
 
 1
@@ -59,9 +57,9 @@ Art.1 cpv.1 lett. c del DF del 23 giu. 2006 (RU 2006 5859).
 
 Repressione di taluni reati
 
-generale contro la criminalità organizzata transnazionale e di esaminare l’elaborazione, tra gli altri, di uno strumento internazionale in materia di traffico clandestino
+zione, tra gli altri, di uno strumento internazionale in materia di traffico clandestino
 e trasporto di migranti, anche via mare,
-convinti del fatto che l’integrazione della Convenzione contro la criminalità organizzata transnazionale3 con uno strumento internazionale contro il traffico di
+convinti del fatto che l’integrazione della Convenzione contro la criminalità organizzata transnazionale2 con uno strumento internazionale contro il traffico di
 migranti via mare, terra e aria, sarà utile nel prevenire e combattere tale tipo di reato,
 hanno convenuto quanto segue:
 
@@ -89,7 +87,7 @@ Terminologia
 
 Ai fini del presente Protocollo:
 
-3
+2
 
 2
 
@@ -111,6 +109,7 @@ c)
 di viaggio o di identità:
 i) che è stato contraffatto o modificato materialmente da qualunque persona diversa dalla persona o autorità legalmente autorizzata a produrre
 o rilasciare il documento di viaggio o di identità per conto dello Stato, o
+ii) che è stato rilasciato o ottenuto in modo irregolare, tramite falsa dichiarazione, corruzione o costrizione o in qualsiasi altro modo illegale, o
 
 RS 0.311.54
 
@@ -119,9 +118,6 @@ Prot. add.
 
 0.311.541
 
-ii)
-
-che è stato rilasciato o ottenuto in modo irregolare, tramite falsa dichiarazione, corruzione o costrizione o in qualsiasi altro modo illegale, o
 iii) che è utilizzato da una persona diversa dal legittimo titolare;
 d)
 
@@ -176,14 +172,13 @@ b)
 alla partecipazione, in qualità di complice, ad un reato determinato ai sensi
 del paragrafo 1 letttere a), b) comma i) o c) del presente articolo e, fatti salvi
 i concetti fondamentali del suo ordinamento giuridico, alla partecipazione, in
+qualità di complice, ad un reato determinato ai sensi del paragrafo 1 lettera b) comma ii) del presente articolo;
 3
 
 0.311.541
+c)
 
 Repressione di taluni reati
-
-qualità di complice, ad un reato determinato ai sensi del paragrafo 1 lettera b) comma ii) del presente articolo;
-c)
 
 all’organizzare o dirigere altre persone nella commissione di un reato determinato ai sensi del paragrafo 1 del presente articolo.
 
@@ -237,16 +232,16 @@ b)
 
 ispezionare la nave; e
 
-Combattimento del traffico di migranti via terra, via mare e via aria.
-Prot. add.
-
 c)
-
-0.311.541
 
 se vengono rinvenute prove che la nave è coinvolta nel traffico di migranti
 via mare, prendere le misure opportune in relazione alla nave, alle persone e
 al carico a bordo, come da autorizzazione da parte dello Stato di bandiera.
+
+Combattimento del traffico di migranti via terra, via mare e via aria.
+Prot. add.
+
+0.311.541
 
 (3) Uno Stato Parte che ha preso una delle misure ai sensi del paragrafo 2 del presente articolo informa immediatamente lo Stato di bandiera interessato dei risultati
 della misura.
@@ -292,16 +287,16 @@ d)
 assicura, in base a propri mezzi, che qualsiasi misura presa in relazione alla
 nave sia valida dal punto di vista ambientale.
 
+(2) Laddove le misure prese ai sensi dell’articolo 8 del presente Protocollo si rivelino infondate, la nave sarà risarcita di qualsiasi perdita o danno che può aver subìto,
+a condizione che non abbia commesso nessun atto che giustifichi le misure prese.
+(3) Qualsiasi misura presa, adottata o applicata conformemente al presente capitolo
+tiene debitamente conto della necessità di non ostacolare o modificare:
 5
 
 0.311.541
 
 Repressione di taluni reati
 
-(2) Laddove le misure prese ai sensi dell’articolo 8 del presente Protocollo si rivelino infondate, la nave sarà risarcita di qualsiasi perdita o danno che può aver subìto,
-a condizione che non abbia commesso nessun atto che giustifichi le misure prese.
-(3) Qualsiasi misura presa, adottata o applicata conformemente al presente capitolo
-tiene debitamente conto della necessità di non ostacolare o modificare:
 a)
 
 i diritti e gli obblighi degli Stati costieri e l’esercizio della loro giurisdizione,
@@ -326,9 +321,6 @@ particolare quelli con confini comuni o situati in corrispondenza di itinerari l
 quali avviene il traffico di migranti, si scambiano, al fine di raggiungere gli obiettivi
 del presente Protocollo e in conformità con il loro ordinamento interno giuridico e
 amministrativo, informazioni pertinenti riguardanti:
-
-6
-
 a)
 
 punti di imbarco e di destinazione, nonché itinerari, trasportatori e mezzi di
@@ -361,17 +353,19 @@ contrastare le condotte di cui all’articolo 6 del presente Protocollo; e
 
 f)
 
-le informazioni di carattere tecnologico e scientifico utili alle autorità di contrasto, in modo tale da rafforzare la reciproca capacità di prevenire e indivi-
+le informazioni di carattere tecnologico e scientifico utili alle autorità di contrasto, in modo tale da rafforzare la reciproca capacità di prevenire e individuare le condotte di cui all’articolo 6 del presente Protocollo, nonché di condurre indagini e perseguire coloro che vi sono implicati.
+
+(2) Uno Stato Parte che riceve informazioni assente ad ogni richiesta da parte dello
+Stato Parte che ha trasmesso le informazioni che pone restrizioni sul loro utilizzo.
+
+6
 
 Combattimento del traffico di migranti via terra, via mare e via aria.
 Prot. add.
 
-0.311.541
-
-duare le condotte di cui all’articolo 6 del presente Protocollo, nonché di condurre indagini e perseguire coloro che vi sono implicati.
-(2) Uno Stato Parte che riceve informazioni assente ad ogni richiesta da parte dello
-Stato Parte che ha trasmesso le informazioni che pone restrizioni sul loro utilizzo.
 Art. 11
+
+0.311.541
 
 Misure di frontiera
 
@@ -408,12 +402,7 @@ assicurare l’integrità e la sicurezza dei documenti di viaggio o di identità
 rilasciati da o per conto dello Stato Parte e per impedire che siano creati,
 rilasciati e utilizzati illegalmente.
 
-7
-
-0.311.541
 Art. 13
-
-Repressione di taluni reati
 
 Legittimità e validità dei documenti
 
@@ -421,7 +410,13 @@ Su richiesta di un altro Stato Parte, uno Stato Parte, in conformità con il pro
 diritto interno, verifica, entro un lasso di tempo ragionevole, la legittimità e la validità dei documenti di viaggio o di identità rilasciati o che si presume siano stati
 rilasciati in suo nome e sospettati di essere stati utilizzati per le condotte di cui
 all’articolo 6 del presente Protocollo.
+
+7
+
+0.311.541
 Art. 14
+
+Repressione di taluni reati
 
 Formazione e cooperazione tecnica
 
@@ -470,6 +465,11 @@ Altre misure di prevenzione
 
 (1) Ogni Stato Parte prende le misure per assicurare di fornire o rafforzare i programmi di informazione per incrementare la sensibilità dell’opinione pubblica sul
 fatto che le condotte di cui all’articolo 6 del presente Protocollo sono un’attività
+criminale sovente perpetrata da gruppi criminali organizzati per trarne un profitto e
+che pone seri rischi per i migranti interessati.
+(2) Conformemente all’articolo 31 della Convenzione, gli Stati Parte cooperano nel
+settore della pubblica informazione al fine di evitare che potenziali migranti diventino vittime di gruppi criminali organizzati.
+(3) Ogni Stato Parte promuove o rafforza, a seconda dei casi, programmi di sviluppo e la cooperazione al livello nazionale, regionale ed internazionale, prendendo in
 8
 
 Combattimento del traffico di migranti via terra, via mare e via aria.
@@ -477,11 +477,6 @@ Prot. add.
 
 0.311.541
 
-criminale sovente perpetrata da gruppi criminali organizzati per trarne un profitto e
-che pone seri rischi per i migranti interessati.
-(2) Conformemente all’articolo 31 della Convenzione, gli Stati Parte cooperano nel
-settore della pubblica informazione al fine di evitare che potenziali migranti diventino vittime di gruppi criminali organizzati.
-(3) Ogni Stato Parte promuove o rafforza, a seconda dei casi, programmi di sviluppo e la cooperazione al livello nazionale, regionale ed internazionale, prendendo in
 considerazione le realtà socio-economiche della migrazione e prestando particolare
 attenzione alle zone socialmente ed economicamente depresse, al fine di combattere
 le cause di carattere socio-economico che sono alla base del traffico di migranti,
@@ -504,7 +499,7 @@ gruppi, in quanto oggetto delle condotte di cui all’articolo 6 del presente Pr
 considerazione le particolari esigenze delle donne e dei bambini.
 (5) Nel caso di detenzione di una persona che è stata oggetto delle condotte di cui
 all’articolo 6 del presente Protocollo, ogni Stato Parte adempie ai suoi obblighi ai
-sensi della Convenzione di Vienna sui Rapporti Consolari4, laddove applicabile,
+sensi della Convenzione di Vienna sui Rapporti Consolari3, laddove applicabile,
 compreso l’obbligo di informare senza ritardo la persona interessata in relazione alle
 disposizioni riguardanti la notifica ai funzionari consolari e la comunicazione con
 essi.
@@ -516,18 +511,8 @@ Gli Stati Parte prendono in considerazione la conclusione di accordi bilaterali 
 regionali o accordi o intese operativi al fine di:
 a)
 
-4
-
 istituire le misure più adeguate ed efficaci per prevenire e combattere le
 condotte di cui all’articolo 6 del presente Protocollo; o
-
-RS 0.191.02
-
-9
-
-0.311.541
-
-Repressione di taluni reati
 
 b)
 
@@ -540,6 +525,16 @@ Ritorno dei migranti oggetto di traffico
 (1) Ogni Stato Parte acconsente a facilitare e ad accettare, senza indebito o irragionevole ritardo, il ritorno di una persona che è stata oggetto delle condotte di cui
 all’articolo 6 del presente Protocollo e che è un suo cittadino o che ha il diritto di
 residenza permanente sul suo territorio al momento del ritorno.
+3
+
+RS 0.191.02
+
+9
+
+0.311.541
+
+Repressione di taluni reati
+
 (2) Ogni Stato Parte prende in considerazione la possibilità di facilitare e accettare il
 ritorno di una persona che è stata oggetto delle condotte di cui all’articolo 6 del
 presente Protocollo e che aveva il diritto di residenza permanente sul suo territorio al
@@ -569,18 +564,24 @@ Clausola di salvaguardia
 
 (1) Nessuna disposizione del presente Protocollo pregiudica diritti, obblighi e
 responsabilità degli Stati e individui ai sensi del diritto internazionale, compreso il
+diritto internazionale umanitario e il diritto internazionale dei diritti dell’uomo e, in
+particolare, laddove applicabile, la Convenzione del 19514 e il Protocollo del 19675
+relativi allo Status di Rifugiati e il principio di non allontanamento.
+(2) Le misure di cui al presente Protocollo sono interpretate ed applicate in modo
+non discriminatorio alle persone sulla base del fatto che sono oggetto delle condotte
+4
+5
+
 10
+
+RS 0.142.30
+RS 0.142.301
 
 Combattimento del traffico di migranti via terra, via mare e via aria.
 Prot. add.
 
 0.311.541
 
-diritto internazionale umanitario e il diritto internazionale dei diritti dell’uomo e, in
-particolare, laddove applicabile, la Convenzione del 19515 e il Protocollo del 19676
-relativi allo Status di Rifugiati e il principio di non allontanamento.
-(2) Le misure di cui al presente Protocollo sono interpretate ed applicate in modo
-non discriminatorio alle persone sulla base del fatto che sono oggetto delle condotte
 di cui all’articolo 6 del presente Protocollo. L’interpretazione e l’applicazione di tali
 misure è coerente con i princìpi internazionalmente riconosciuti della non discriminazione.
 Art. 20
@@ -595,7 +596,7 @@ negoziale in un lasso di tempo ragionevole, è oggetto, su richiesta di uno di q
 Stati Parte, di arbitrato. Se, sei mesi dopo la data della richiesta di arbitrato, gli Stati
 Parte non riescono ad accordarsi sull’organizzazione dell’arbitrato, uno qualunque di
 detti Stati Parte può sottoporre la controversia alla Corte internazionale di Giustizia
-tramite richiesta, conformemente allo Statuto della Corte7.
+tramite richiesta, conformemente allo Statuto della Corte6.
 (3) Ogni Stato Parte può, al momento della firma, ratifica, accettazione o approvazione del presente Protocollo o dell’adesione ad esso, dichiarare che non si considera
 vincolato dal paragrafo 2 del presente articolo. Gli altri Stati Parte non sono vincolati dal paragrafo 2 del presente articolo nei confronti di qualsiasi Stato Parte che
 abbia espresso tale riserva.
@@ -614,12 +615,14 @@ d’integrazione economica a condizione che almeno uno Stato membro di una tale
 organizzazione abbia firmato il presente Protocollo, ai sensi del paragrafo 1 del presente articolo.
 (3) Il presente Protocollo è soggetto a ratifica, accettazione o approvazione. Gli
 strumenti di ratifica, accettazione o approvazione sono depositati presso il Segretario
-Generale delle Nazioni Unite. Una organizzazione regionale d’integrazione econo5
-6
-7
+Generale delle Nazioni Unite. Una organizzazione regionale d’integrazione economica può depositare il proprio strumento di ratifica, accettazione o approvazione se
+almeno uno dei suoi Stati membri ha fatto altrettanto. In questo strumento di ratifica,
+accettazione o approvazione, detta organizzazione dichiara la portata della propria
+competenza in relazione alle questioni disciplinate dal presente Protocollo. Detta
+organizzazione informa anche il depositario in relazione a qualsiasi modifica pertinente della portata della sua competenza.
 
-RS 0.142.30
-RS 0.142.301
+6
+
 RS 0.193.501
 
 11
@@ -628,11 +631,6 @@ RS 0.193.501
 
 Repressione di taluni reati
 
-mica può depositare il proprio strumento di ratifica, accettazione o approvazione se
-almeno uno dei suoi Stati membri ha fatto altrettanto. In questo strumento di ratifica,
-accettazione o approvazione, detta organizzazione dichiara la portata della propria
-competenza in relazione alle questioni disciplinate dal presente Protocollo. Detta
-organizzazione informa anche il depositario in relazione a qualsiasi modifica pertinente della portata della sua competenza.
 (4) Il presente Protocollo è aperto all’adesione da parte di qualsiasi Stato o organizzazione regionale d’integrazione economica di cui almeno uno Stato Membro è
 Parte del presente Protocollo. Gli strumenti di adesione vengono depositati presso il
 Segretario Generale delle Nazioni Unite. Al momento della sua adesione, una organizzazione regionale d’integrazione economica dichiara la portata della sua competenza in relazione alle questioni disciplinate dal presente Protocollo. Essa informa
@@ -666,7 +664,11 @@ loro voto.
 (2) Le organizzazioni regionali d’integrazione economica, in relazione a questioni
 di loro competenza, esercitano il proprio diritto di voto ai sensi del presente articolo
 con un numero di voti pari al numero dei loro Stati membri che sono Parte del
-
+presente Protocollo. Tali organizzazioni non esercitano il loro diritto di voto se i loro
+Stati membri esercitano il proprio e viceversa.
+(3) Un emendamento adottato ai sensi del paragrafo 1 del presente articolo è sottoposto a ratifica, accettazione o ad approvazione da parte degli Stati Parte.
+(4) Un emendamento adottato ai sensi del paragrafo 1 del presente articolo entra in
+vigore in relazione ad uno Stato Parte novanta giorni dopo la data del deposito
 12
 
 Combattimento del traffico di migranti via terra, via mare e via aria.
@@ -674,11 +676,6 @@ Prot. add.
 
 0.311.541
 
-presente Protocollo. Tali organizzazioni non esercitano il loro diritto di voto se i loro
-Stati membri esercitano il proprio e viceversa.
-(3) Un emendamento adottato ai sensi del paragrafo 1 del presente articolo è sottoposto a ratifica, accettazione o ad approvazione da parte degli Stati Parte.
-(4) Un emendamento adottato ai sensi del paragrafo 1 del presente articolo entra in
-vigore in relazione ad uno Stato Parte novanta giorni dopo la data del deposito
 presso il Segretario Generale delle Nazioni Unite dello strumento di ratifica, accettazione o approvazione di tale emendamento.
 (5) Quando un emendamento entra in vigore, è vincolante nei confronti degli Stati
 Parte che hanno espresso il proprio consenso ad essere vincolati da esso. Gli altri
@@ -710,7 +707,7 @@ rispettivi Governi, hanno sottoscritto il presente Protocollo.
 
 Repressione di taluni reati
 
-Campo d’applicazione il 9 marzo 20178
+Campo d’applicazione il 3 ottobre 20177
 Stati partecipanti
 
 Ratifica
@@ -726,7 +723,7 @@ Arabia Saudita*
 Argentina
 Armenia
 Australia
-Austria
+Austria**
 Azerbaigian*
 Bahamas*
 Bahrein*
@@ -745,16 +742,16 @@ Cambogia
 Camerun
 Canada
 Capo Verde
-Ceca, Repubblica
+Ceca, Repubblica**
 Cile
 Cipro
 Congo (Kinshasa)
 Corea del Sud
+Costa d’Avorio
 Costa Rica
 Croazia
 Cuba*
-Danimarcaa
-Dominica
+Danimarca a
 
 2 febbraio
 21 agosto
@@ -789,13 +786,13 @@ Dominica
 6 agosto
 28 ottobre
 5 novembre
+8 giugno
 7 agosto
 24 gennaio
 20 giugno
 8 dicembre
-17 maggio
 
-8
+7
 
 14
 
@@ -834,11 +831,11 @@ Entrata in vigore
 2003
 2005 A
 2015
+2017 A
 2003
 2003
 2013 A
 2006
-2013 A
 
 4 marzo
 28 gennaio
@@ -873,16 +870,11 @@ Entrata in vigore
 28 gennaio
 27 novembre
 5 dicembre
+8 luglio
 28 gennaio
 28 gennaio
 20 luglio
 7 gennaio
-16 giugno
-
-RU 2006 5899, 2008 619 4059, 2009 3867, 2011 3575, 2013 273, 2014 3195 e 2017
-2099.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
 
 2017
 2004
@@ -917,11 +909,16 @@ DFAE (www.dfae.admin.ch/trattati).
 2004
 2005
 2015
+2017
 2004
 2004
 2013
 2007
-2013
+
+RU 2006 5899, 2008 619 4059, 2009 3867, 2011 3575, 2013 273, 2014 3195 e 2017 2099
+e 2017 5687.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.311.541
 
@@ -934,20 +931,23 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Dominica
 Dominicana, Repubblica
 Ecuador*
 Egitto
 El Salvador*
 Estonia
 Etiopia*
+Figi*
 Filippine
-Finlandia
+Finlandia**
 Francia
 Gambia
 Georgia
 Germania**
 Ghana
 Giamaica
+Giappone
 Gibuti
 Grecia*
 Grenada
@@ -974,16 +974,15 @@ Libia
 Liechtenstein
 Lituania*
 Lussemburgo
-Macedonia
-Madagascar
-Malawi*
 
+17 maggio
 10 dicembre
 17 settembre
 1° marzo
 18 marzo
 12 maggio
 22 giugno
+19 settembre
 28 maggio
 7 settembre
 29 ottobre
@@ -992,6 +991,7 @@ Malawi*
 14 giugno
 21 agosto
 29 settembre
+11 luglio
 20 aprile
 11 gennaio
 21 maggio
@@ -1018,18 +1018,17 @@ Malawi*
 20 febbraio
 12 maggio
 24 settembre
-12 gennaio
-15 settembre
-17 marzo
 
 Entrata in vigore
 
+2013 A
 2007
 2002
 2005 A
 2004
 2004
 2012 A
+2017 A
 2002
 2006
 2002
@@ -1038,6 +1037,7 @@ Entrata in vigore
 2006
 2012 A
 2003
+2017
 2005 A
 2011
 2004 A
@@ -1064,16 +1064,15 @@ Entrata in vigore
 2008
 2003
 2012
-2005
-2005
-2005 A
 
+16 giugno
 9 gennaio
 28 gennaio
 31 marzo
 17 aprile
 11 giugno
 22 luglio
+19 ottobre
 28 gennaio
 7 ottobre
 28 gennaio
@@ -1082,6 +1081,7 @@ Entrata in vigore
 14 luglio
 20 settembre
 28 gennaio
+10 agosto
 20 maggio
 10 febbraio
 20 giugno
@@ -1108,16 +1108,15 @@ Entrata in vigore
 21 marzo
 28 gennaio
 24 ottobre
-11 febbraio
-15 ottobre
-16 aprile
 
+2013
 2008
 2004
 2005
 2004
 2004
 2012
+2017
 2004
 2006
 2004
@@ -1126,6 +1125,7 @@ Entrata in vigore
 2006
 2012
 2004
+2017
 2005
 2011
 2004
@@ -1152,9 +1152,6 @@ Entrata in vigore
 2008
 2004
 2012
-2005
-2005
-2005
 15
 
 0.311.541
@@ -1167,6 +1164,9 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Macedonia
+Madagascar
+Malawi*
 Mali
 Malta
 Mauritania
@@ -1184,9 +1184,9 @@ Nicaragua
 Niger
 Nigeria
 Norvegia
-Nuova Zelandab
+Nuova Zelanda b
 Oman
-Paesi Bassic
+Paesi Bassi c
 Aruba
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
@@ -1208,10 +1208,10 @@ Seicelle
 Senegal
 Serbia
 Sierra Leone
-Siria*
-Slovacchia
-Slovenia
 
+12 gennaio
+15 settembre
+17 marzo
 12 aprile
 24 settembre
 22 luglio
@@ -1234,6 +1234,9 @@ Slovenia
 27 luglio
 18 gennaio
 
+2005
+2005
+2005 A
 2002
 2003
 2005 A
@@ -1256,6 +1259,9 @@ Slovenia
 2005
 2007
 
+11 febbraio
+15 ottobre
+16 aprile
 28 gennaio
 28 gennaio
 21 agosto
@@ -1278,6 +1284,9 @@ Slovenia
 26 agosto
 18 gennaio
 
+2005
+2005
+2005
 2004
 2004
 2005
@@ -1319,9 +1328,6 @@ Slovenia
 27 ottobre
 6 settembre
 12 agosto
-8 aprile
-21 settembre
-21 maggio
 
 2010
 2004
@@ -1342,9 +1348,6 @@ Slovenia
 2003
 2001
 2014
-2009
-2004
-2004
 
 10 ottobre
 17 settembre
@@ -1365,9 +1368,6 @@ Slovenia
 28 gennaio
 28 gennaio
 11 settembre
-8 maggio
-21 ottobre
-20 giugno
 
 2010
 2004
@@ -1388,9 +1388,6 @@ Slovenia
 2004
 2004
 2014
-2009
-2004
-2004
 
 16
 
@@ -1407,6 +1404,9 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Siria*
+Slovacchia
+Slovenia
 Spagna
 Stati Uniti*
 Sudafrica*
@@ -1429,6 +1429,9 @@ Uruguay
 Venezuela*
 Zambia
 
+8 aprile
+21 settembre
+21 maggio
 1° marzo
 3 novembre
 20 febbraio
@@ -1453,6 +1456,9 @@ Zambia
 
 Entrata in vigore
 
+2009
+2004
+2004
 2002
 2005
 2004
@@ -1475,6 +1481,9 @@ Entrata in vigore
 2005
 2005 A
 
+8 maggio
+21 ottobre
+20 giugno
 28 gennaio
 3 dicembre
 21 marzo
@@ -1497,6 +1506,9 @@ Entrata in vigore
 19 maggio
 24 maggio
 
+2009
+2004
+2004
 2004
 2005
 2004
@@ -1519,22 +1531,25 @@ Entrata in vigore
 2005
 2005
 
-*
-
-Riserve e dichiarazioni.
-(le * del campo d’applicazione qui sopra non comprendono le notifiche concernenti le
-autorità designate dagli Stati Parte ai sensi dell’art. 8 cpv. 6).
+* Riserve e dichiarazioni.
 ** Obiezioni.
-Le riserve, le dichiarazioni ed obiezioni non sono pubblicate nella RU, eccetto quelle della
-Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+Le * del campo d’applicazione qui sopra non comprendono les notifiche concernenti le
+autorità designate dagli Stati Parte ai sensi dell’art. 8 cpv. 6.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e
+inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
 a Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.
 b Il Prot. non vale per Tokelau.
 c Per il Regno in Europa.
 
-Dichiarazione
+17
+
+0.311.541
+
+Repressione di taluni reati
+
+Designazione dell’autorità
 Svizzera
 La Svizzera ha designato:
 Ufficio svizzero della navigazione marittima, Basilea
@@ -1542,10 +1557,5 @@ Nauenstrasse 49
 4002 Basilea
 Tel. +41 61 270 91 20
 quale autorità ai sensi del paragrafo 6 dell’articolo 8 del presente Protocollo.
-17
-
-0.311.541
 
 18
-
-Repressione di taluni reati

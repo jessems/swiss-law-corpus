@@ -4,24 +4,24 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Zusatzprotokoll vom 15. November 2000 gegen die Schleusung von Migranten auf dem Land-, See- und Luftweg zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2017-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20170309/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20170309-de-pdf-a.pdf"
+version: "2017-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20171003/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20171003-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.311.541
 
 Zusatzprotokoll
-gegen die Schleusung2 von Migranten auf dem Land-, Seeund Luftweg zum Übereinkommen der Vereinten Nationen
+gegen die Schleusung1 von Migranten auf dem Land-, Seeund Luftweg zum Übereinkommen der Vereinten Nationen
 gegen die grenzüberschreitende organisierte Kriminalität
 Abgeschlossen in New York am 15. November 2000
-Von der Bundesversammlung genehmigt am 23. Juni 20063
+Von der Bundesversammlung genehmigt am 23. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 9. März 2017)
+(Stand am 3. Oktober 2017)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -46,12 +46,11 @@ geleisteten Arbeit keine umfassende Übereinkunft gibt, die alle Aspekte der Sch
 besorgt über die erhebliche Zunahme der Tätigkeit organisierter krimineller Gruppen bei der Schleusung von Migranten und anderer damit zusammenhängender, in
 diesem Protokoll genannter krimineller Tätigkeiten, die den betroffenen Staaten
 grossen Schaden verursachen,
+
 AS 2006 5899; BBl 2005 6693
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 Für Österreich und die Schweiz (durchgehend): Schlepperei
-3
+2
 Art. 1 Abs. 1 Bst. c des BB vom 23. Juni 2006 (AS 2006 5859)
 
 1
@@ -64,9 +63,9 @@ sowie besorgt darüber, dass die Schleusung von Migranten das Leben oder die
 Sicherheit der betroffenen Migranten gefährden kann,
 im Hinblick auf die Resolution 53/111 der Generalversammlung vom 9. Dezember
 1998, in der die Versammlung beschloss, einen allen Mitgliedstaaten offen stehenden zwischenstaatlichen Ad-hoc-Ausschuss einzusetzen mit dem Auftrag, ein umfassendes internationales Übereinkommen gegen die grenzüberschreitende organisierte Kriminalität auszuarbeiten und unter anderem die Ausarbeitung einer internationalen Übereinkunft zur Bekämpfung der Schleusung von Migranten und ihrer
-unerlaubten4 Beförderung, einschliesslich auf dem Seeweg, zu erörtern,
+unerlaubten3 Beförderung, einschliesslich auf dem Seeweg, zu erörtern,
 überzeugt, dass die Ergänzung des Übereinkommens der Vereinten Nationen gegen
-die grenzüberschreitende organisierte Kriminalität5 durch eine internationale Übereinkunft gegen die Schleusung von Migranten auf dem Land-, See- und Luftweg für
+die grenzüberschreitende organisierte Kriminalität4 durch eine internationale Übereinkunft gegen die Schleusung von Migranten auf dem Land-, See- und Luftweg für
 die Verhütung und Bekämpfung dieser Art der Kriminalität von Nutzen sein wird,
 sind wie folgt übereingekommen:
 
@@ -96,8 +95,8 @@ Begriffsbestimmungen
 Im Sinne dieses Protokolls:
 a)
 
+3
 4
-5
 
 2
 
@@ -470,7 +469,7 @@ Mittel zum Verdunkeln dieser Handlungen;
 
 d)
 
-die Verbesserung der Verfahren zur Entdeckung geschleuster6 Personen an
+die Verbesserung der Verfahren zur Entdeckung geschleuster5 Personen an
 konventionellen wie nichtkonventionellen Ein- und Ausreisepunkten und
 
 e)
@@ -496,7 +495,7 @@ potentielle Migranten Opfer organisierter krimineller Gruppen werden.
 Ebene und trägt dabei den sozioökonomischen Realitäten der Migration Rechnung
 und widmet den wirtschaftlich und sozial schwachen Gebieten besondere Aufmerksamkeit, um die tieferen sozioökonomischen Ursachen der Schleusung von Migranten, wie Armut und Unterentwicklung, zu bekämpfen.
 
-6
+5
 
 Für Österreich und die Schweiz: geschleppter
 
@@ -524,7 +523,7 @@ sind, angemessene Hilfe.
 (4) Bei der Anwendung dieses Artikels berücksichtigen die Vertragsstaaten die
 besonderen Bedürfnisse von Frauen und Kindern.
 (5) Wird eine Person, die Gegenstand der in Artikel 6 genannten Handlungen wurde, in Haft genommen, so befolgt jeder Vertragsstaat seine Verpflichtungen aus dem
-Wiener Übereinkommen über konsularische Beziehungen7, sofern anwendbar,
+Wiener Übereinkommen über konsularische Beziehungen6, sofern anwendbar,
 einschliesslich der Verpflichtung, die betroffene Person unverzüglich über die
 Bestimmungen betreffend die Benachrichtigung der Konsularbeamten und den
 Verkehr mit diesen zu unterrichten.
@@ -552,7 +551,7 @@ erleichtern und zu akzeptieren.
 (2) Jeder Vertragsstaat erwägt die Möglichkeit, die Rückführung einer Person, die
 Gegenstand der in Artikel 6 genannten Handlungen wurde und die zum Zeitpunkt
 ihrer Einreise in den Aufnahmestaat ein Recht auf ständigen Aufenthalt in seinem
-7
+6
 
 10
 
@@ -588,14 +587,14 @@ Art. 19
 
 Vorbehaltsklausel
 
-(1) Dieses Protokoll berührt nicht die anderen Rechte, Verpflichtungen und Verantwortlichkeiten von Staaten und Einzelpersonen nach dem Völkerrecht, namentlich dem humanitären Völkerrecht und dem Völkerrecht auf dem Gebiet der Menschenrechte und insbesondere, soweit anwendbar, dem Abkommen von 19518 und
-dem Protokoll von 19679 über die Rechtsstellung der Flüchtlinge und dem darin
+(1) Dieses Protokoll berührt nicht die anderen Rechte, Verpflichtungen und Verantwortlichkeiten von Staaten und Einzelpersonen nach dem Völkerrecht, namentlich dem humanitären Völkerrecht und dem Völkerrecht auf dem Gebiet der Menschenrechte und insbesondere, soweit anwendbar, dem Abkommen von 19517 und
+dem Protokoll von 19678 über die Rechtsstellung der Flüchtlinge und dem darin
 verankerten Grundsatz der Nichtzurückweisung.
 (2) Die in diesem Protokoll genannten Massnahmen sind so auszulegen und anzuwenden, dass Personen nicht auf Grund dessen, dass sie Gegenstand der in Artikel 6
 genannten Handlungen sind, diskriminiert werden. Die Auslegung und Anwendung
 
+7
 8
-9
 
 SR 0.142.30
 SR 0.142.301
@@ -618,7 +617,7 @@ oder Anwendung dieses Protokolls, die nicht innerhalb einer angemessenen Frist
 durch Verhandlungen beigelegt werden kann, wird auf Verlangen eines dieser Vertragsstaaten einem Schiedsverfahren unterworfen. Können sich die Vertragsstaaten
 binnen sechs Monaten nach dem Zeitpunkt, zu dem das Schiedsverfahren verlangt
 worden ist, über seine Ausgestaltung nicht einigen, so kann jeder dieser Vertragsstaaten die Streitigkeit dem Internationalen Gerichtshof unterbreiten, indem er einen
-seinem Statut10 entsprechenden Antrag stellt.
+seinem Statut9 entsprechenden Antrag stellt.
 (3) Jeder Vertragsstaat kann bei der Unterzeichnung, Ratifikation, Annahme oder
 Genehmigung dieses Protokolls oder dem Beitritt zu diesem erklären, dass er sich
 durch Absatz 2 nicht als gebunden betrachtet. Die anderen Vertragsstaaten sind
@@ -637,10 +636,10 @@ in New York zur Unterzeichnung auf.
 Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär der Vereinten Nationen hinterlegt. Eine Organisation der regionalen Wirtschaftsintegration kann ihre Ratifikations-, Annahme- oder Genehmigungsurkunde hinterlegen, wenn dies mindestens einer ihrer Mitgliedstaaten getan hat. In dieser
 Ratifikations-, Annahme- oder Genehmigungsurkunde erklärt die Organisation den
 Umfang ihrer Zuständigkeiten in Bezug auf die durch dieses Protokoll erfassten
-Angelegenheiten. Die Organisation teilt dem Verwahrer11 auch jede massgebliche
+Angelegenheiten. Die Organisation teilt dem Verwahrer10 auch jede massgebliche
 Änderung des Umfangs ihrer Zuständigkeiten mit.
-(4) Dieses Protokoll steht jedem Staat und jeder Organisation der regionalen Wirtschaftsintegration, von der mindestens ein Mitgliedstaat Vertragspartei dieses Pro10
-11
+(4) Dieses Protokoll steht jedem Staat und jeder Organisation der regionalen Wirtschaftsintegration, von der mindestens ein Mitgliedstaat Vertragspartei dieses Pro9
+10
 
 12
 
@@ -710,14 +709,14 @@ Art. 25
 Verwahrer und Sprachen
 
 (1) Der Generalsekretär der Vereinten Nationen wird zum Verwahrer dieses Protokolls bestimmt.
-(2) Die Urschrift12 dieses Protokolls, dessen arabischer, chinesischer, englischer,
+(2) Die Urschrift11 dieses Protokolls, dessen arabischer, chinesischer, englischer,
 französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist,
 wird beim Generalsekretär der Vereinten Nationen hinterlegt.
 Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
 befugten Bevollmächtigten dieses Protokoll unterschrieben.
 (Es folgen die Unterschriften)
 
-12
+11
 
 14
 
@@ -727,7 +726,7 @@ Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
 
 0.311.541
 
-Geltungsbereich am 9. März 201713
+Geltungsbereich am 3. Oktober 201712
 Vertragsstaaten
 
 Ratifikation
@@ -762,7 +761,8 @@ Burkina Faso
 Burundi
 Chile
 Costa Rica
-Dänemarka
+Côte d’Ivoire
+Dänemark a
 Deutschland**
 Dominica
 Dominikanische Republik
@@ -771,9 +771,8 @@ Ecuador*
 El Salvador*
 Estland
 Europäische Union*
+Fidschi*
 Finnland
-Frankreich
-Gambia
 
 2. Februar
 2017 B
@@ -820,6 +819,8 @@ Gambia
 29. November 2004
 7. August
 2003
+8. Juni
+2017 B
 8. Dezember 2006
 14. Juni
 2006
@@ -834,11 +835,8 @@ Gambia
 12. Mai
 2004
 6. September 2006
+19. September 2017 B
 7. September 2006
-29. Oktober
-2002
-5. Mai
-2003
 
 4. März
 2017
@@ -888,6 +886,8 @@ Gambia
 29. Dezember 2004
 28. Januar
 2004
+8. Juli
+2017
 7. Januar
 2007
 14. Juli
@@ -906,17 +906,16 @@ Gambia
 2004
 6. Oktober
 2006
+19. Oktober
+2017
 7. Oktober
 2006
-28. Januar
-2004
-28. Januar
-2004
 
-13
+12
 
-AS 2006 5899, 2008 619 4059, 2009 3867, 2011 3575, 2013 273, 2014 3195 und
-2017 2099. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2006 5899, 2008 619 4059, 2009 3867, 2011 3575, 2013 273, 2014 3195,
+2017 2099 und 5687. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
+Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 15
 
@@ -932,6 +931,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Frankreich
+Gambia
 Georgien
 Ghana
 Grenada
@@ -946,6 +947,7 @@ Indonesien*
 Irak
 Italien
 Jamaika
+Japan
 Kambodscha
 Kamerun
 Kanada
@@ -972,10 +974,11 @@ Madagaskar
 Malawi*
 Mali
 Malta
-Mauretanien
-Mauritius
-Mazedonien
 
+29. Oktober
+2002
+5. Mai
+2003
 5. September 2006
 21. August
 2012 B
@@ -1000,6 +1003,8 @@ Mazedonien
 2. August
 2006
 29. September 2003
+11. Juli
+2017
 12. Dezember 2005
 6. Februar
 2006
@@ -1042,12 +1047,11 @@ Mazedonien
 12. April
 2002
 24. September 2003
-22. Juli
-2005 B
-24. September 2003 B
-12. Januar
-2005
 
+28. Januar
+2004
+28. Januar
+2004
 5. Oktober
 2006
 20. September 2012
@@ -1073,6 +1077,8 @@ Mazedonien
 1. September 2006
 28. Januar
 2004
+10. August
+2017
 11. Januar
 2006
 8. März
@@ -1122,12 +1128,6 @@ Mazedonien
 2004
 28. Januar
 2004
-21. August
-2005
-28. Januar
-2004
-11. Februar
-2005
 
 16
 
@@ -1143,6 +1143,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Mauretanien
+Mauritius
+Mazedonien
 Mexiko
 Moldau*
 Monaco
@@ -1152,9 +1155,9 @@ Mosambik
 Myanmar*
 Namibia
 Nauru
-Neuseelandb
+Neuseeland b
 Nicaragua
-Niederlandec
+Niederlande c
 Aruba
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
@@ -1162,7 +1165,7 @@ Niger
 Nigeria
 Norwegen
 Oman
-Österreich
+Österreich**
 Panama
 Paraguay
 Peru
@@ -1183,10 +1186,12 @@ Serbien
 Seychellen
 Sierra Leone
 Slowakei
-Slowenien
-Spanien
-St. Kitts und Nevis
 
+22. Juli
+2005 B
+24. September 2003 B
+12. Januar
+2005
 4. März
 2003
 16. September 2005
@@ -1212,6 +1217,9 @@ St. Kitts und Nevis
 18. Januar
 2007
 
+21. August
+28. Januar
+11. Februar
 28. Januar
 16. Oktober
 28. Januar
@@ -1269,12 +1277,6 @@ St. Kitts und Nevis
 12. August
 2014
 21. September 2004
-21. Mai
-2004
-1. März
-2002
-21. Mai
-2004 B
 
 10. Oktober
 2010
@@ -1323,13 +1325,10 @@ St. Kitts und Nevis
 11. September 2014
 21. Oktober
 2004
-20. Juni
-2004
-28. Januar
-2004
-20. Juni
-2004
 
+2005
+2004
+2005
 2004
 2005
 2004
@@ -1358,6 +1357,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Slowenien
+Spanien
+St. Kitts und Nevis
 St. Vincent und die Grenadinen
 Südafrika*
 Suriname
@@ -1368,7 +1370,7 @@ Tansania
 Timor-Leste
 Togo
 Trinidad und Tobago
-Tschechische Republik
+Tschechische Republik**
 Tunesien*
 Türkei
 Turkmenistan
@@ -1381,6 +1383,12 @@ Vereinigtes Königreich
 Zentralafrikanische Republik
 Zypern
 
+21. Mai
+2004
+1. März
+2002
+21. Mai
+2004 B
 29. Oktober
 2010
 20. Februar
@@ -1419,6 +1427,12 @@ Zypern
 6. August
 2003
 
+20. Juni
+2004
+28. Januar
+2004
+20. Juni
+2004
 28. November 2010
 21. März
 2004
@@ -1463,13 +1477,18 @@ Zypern
 ** Einwendungen.
 Die von den Vertragsstaaten gemäss Artikel 8 Absatz 6 bestimmten Behörden sind im oben
 erwähnten Geltungsbereich nicht mit * aufgeführt.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
 a Das Protokoll findet keine Anwendung auf die Färöer und Grönland.
 b Das Protokoll gilt nicht für Tokelau.
 c Für das Königreich in Europa.
+
+18
+
+Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
+
+0.311.541
 
 Erklärung
 Schweiz
@@ -1479,4 +1498,11 @@ Nauenstrasse 49
 4002 Basel
 Tel. +41 61 270 91 20
 gemäss Artikel 8 Absatz 6 als Behörde bestimmt.
-18
+
+19
+
+0.311.541
+
+20
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
