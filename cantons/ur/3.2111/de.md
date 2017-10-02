@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "3.2111"
 title: "VERORDNUNG über den Finanzhaushalt des Kantons Uri"
 lang: "de"
-version: "2015-11-01"
-source: "https://www.lexfind.ch/tolv/90148/de"
+version: "2017-10-03"
+source: "https://www.lexfind.ch/tolv/90149/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18165"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 3.2111
 VERORDNUNG
 über den Finanzhaushalt des Kantons Uri (FHV)
-(vom 21. Oktober 2009 1 ; Stand am 1. November 2015)
+(vom 21. Oktober 2009 1 ; Stand am 3. Oktober 2017)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 90 Absatz 2 der Kantonsverfassung 2 ,
@@ -599,6 +599,12 @@ den Fachempfehlungen der kantonalen Finanzdirektorinnen und –direktoren
 
 3.2111
 vom 25. Januar 2008 zum Harmonisierten Rechnungsmodell für die Kantone und Gemeinden (HRM2).
+Artikel 37a 5
+
+Lockerung des Eckwerts Selbstfinanzierungsgrad
+
+Für die Ermittlung des Selbstfinanzierungsgrads nach Artikel 37 Absatz 2
+wird die Finanzierung der Investitionen für den Um- und Neubau des Kantonsspitals nicht angerechnet.
 3. Kapitel:
 
 KREDITRECHT
@@ -637,13 +643,20 @@ einzugehen.
 6 Sofern im Beschluss über den Rahmenkredit das zuständige Organ für die
 Zuweisung an einzelne Vorhaben nicht bestimmt ist, ist der Regierungsrat
 zuständig.
-7 Der Regierungsrat beschliesst in der Regel zusammen mit der Projektgenehmigung über Teilkredite (Kreditfreigabe) eines Objekt- oder Rahmenkredits.
-8 Für mehrjährige Ausgaben bis jährlich maximal 5 000 Franken ist kein
-Verpflichtungskredit erforderlich.
+___________
+5
+
+Eingefügt durch LRB vom 19. April 2017, in Kraft gesetzt auf den 3. Oktober 2018 (AB
+vom 28. April 2017).
 
 13
 
 3.2111
+7 Der Regierungsrat beschliesst in der Regel zusammen mit der Projektge-
+
+nehmigung über Teilkredite (Kreditfreigabe) eines Objekt- oder Rahmenkredits.
+8 Für mehrjährige Ausgaben bis jährlich maximal 5 000 Franken ist kein
+Verpflichtungskredit erforderlich.
 Artikel 40
 
 Bemessung
@@ -692,9 +705,15 @@ Verpflichtungskontrolle
 trollen über die eingegangenen Verpflichtungen, die Beanspruchung der
 Kredite, die erfolgten Zahlungen sowie die Aufteilung von Rahmenkrediten
 in die Einzelvorhaben.
+
+14
+
+3.2111
 2 Der Verpflichtungskredit ist alljährlich mit dem Budget und der Rechnung
+
 zu kontrollieren.
 3 Die Finanzdirektion erlässt dazu Weisungen.
+
 Artikel 46
 
 Zusatzkredit
@@ -702,9 +721,6 @@ Zusatzkredit
 1 Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der
 
 bewilligte Verpflichtungskredit um über 10 Prozent, jedoch im Minimum um
-14
-
-3.2111
 10 000 Franken überschritten wird, und ist der Regierungsrat nicht selber
 zuständig, die Mehrausgaben zu beschliessen, muss er vor dem Eingehen
 neuer Verpflichtungen einen Zusatzkredit anfordern.
@@ -743,6 +759,9 @@ Verpflichtungskrediten, für die bei der Beschlussfassung über das Budget
 die rechtskräftige Bewilligung noch aussteht, sind mit einem Sperrvermerk
 ins Budget aufzunehmen. Sie bleiben gesperrt, bis die Rechtsgrundlage in
 Kraft ist.
+15
+
+3.2111
 Artikel 50
 
 Nachtragskredit
@@ -753,9 +772,6 @@ ausreichenden Budgetkredits.
 2 Zeigt sich vor oder während der Beanspruchung des Budgetkredits, dass
 
 dieser nicht ausreicht, muss der Regierungsrat – sofern die Ausgabe nicht
-15
-
-3.2111
 in seiner Kompetenz liegt – vor dem Eingehen neuer Verpflichtungen ohne
 Verzug einen Nachtragskredit beim Landrat anfordern.
 3 Die Nachtragskreditbegehren sind dem Landrat zu unterbreiten.
@@ -792,6 +808,10 @@ der landrätlichen Finanzkommission ein.
 3 Die Finanzkommission beurteilt innert fünf Tagen insbesondere die Dringlichkeit des Vorhabens.
 4 Der Regierungsrat unterbreitet die Vorschusskredite dem Landrat mit dem
 nächsten Nachtrag zum Budget zur Kenntnisnahme.
+
+16
+
+3.2111
 Artikel 53
 
 Verfall
@@ -800,17 +820,12 @@ Verfall
 
 der Bestimmungen am Ende des Rechnungsjahres.
 mit Leistungsauftrag und Globalbudget können
-Rücklagen bilden, wenn Globalkredite wegen projektbedingter Verzögerungen nicht oder nicht vollständig beansprucht werden oder wenn bei Einhal-
-
-2 Verwaltungseinheiten
-
-16
-
-3.2111
-tung der festgelegten Leistungsziele durch die Erbringung zusätzlicher nicht
+Rücklagen bilden, wenn Globalkredite wegen projektbedingter Verzögerungen nicht oder nicht vollständig beansprucht werden oder wenn bei Einhaltung der festgelegten Leistungsziele durch die Erbringung zusätzlicher nicht
 budgetierter Erträge oder durch Unterschreitung des budgetierten Aufwandes eine Nettoverbesserung erzielt wird.
 3 Der Regierungsrat erstattet dem Landrat über die Positionen nach Absatz
 2 anlässlich der Genehmigung der Jahresrechnung Bericht.
+2 Verwaltungseinheiten
+
 Artikel 54
 
 Kreditvorlage
@@ -843,6 +858,10 @@ Liegt sie beim Regierungsrat, werden sie wie unmittelbar gebundene
 Ausgaben behandelt.
 2 Anträge aus der Mitte des Rates von über 100 000 Franken einmalig, beziehungsweise 10 000 Franken wiederkehrend, sind der landrätlichen Finanzkommission vorgängig zur Stellungnahme zu überweisen.
 3 Nachtragskredite können nur vom Regierungsrat beantragt werden.
+
+17
+
+3.2111
 Artikel 56
 
 Ausgabenkompetenz des Regierungsrats
@@ -856,9 +875,6 @@ schreiten.
 3 Der Regierungsrat hat darüber bei der Rechnungslegung Auskunft zu ge-
 
 ben.
-17
-
-3.2111
 4. Abschnitt:
 
 Spezialfinanzierungen, Fonds, Vorfinanzierungen
@@ -898,7 +914,6 @@ ausnahmsweise zulässig und in jedem Fall zu budgetieren.
 2 Ist der Zweck der Vorfinanzierungen erfüllt oder wird er nicht mehr ver-
 
 folgt, beschliesst der Regierungsrat deren Auflösung.
-
 18
 
 3.2111
@@ -1268,7 +1283,7 @@ die Revisionsberichte.
 5 Die landrätlichen Kommissionen können von der Finanzkontrolle alle für
 die Ausübung des Oberaufsichtsrechts durch den Landrat dienlichen Auskünfte und Unterlagen direkt verlangen.
 6 Die Finanzdirektion ist über den direkten Verkehr zwischen den landrätlichen Kommissionen und der Finanzkontrolle zu orientieren.
-7 Die Bestimmungen der Verordnung über den Landrat 5 bleiben vorbehalten.
+7 Die Bestimmungen der Verordnung über den Landrat 6 bleiben vorbehalten.
 Artikel 84
 
 Kontrollbereich
@@ -1295,7 +1310,7 @@ b) die Prüfung der Bücher, welche durch die Amtsstellen geführt werden;
 c) die Prüfung der Vermögenswerte und der Inventare;
 d) die Koordination der Kontrolltätigkeiten;
 ___________
-5
+6
 
 RB 2.3111
 
@@ -1343,10 +1358,10 @@ Artikel 89
 
 Änderung bisherigen Rechts
 
-6
+7
 
 ___________
-6
+7
 
 Die Änderung wurde in den entsprechenden Erlass eingefügt.
 
@@ -1357,24 +1372,24 @@ Artikel 90
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 14. Dezember 1994 über den Finanzhaushalt des Kantons Uri 7 wird aufgehoben.
+Die Verordnung vom 14. Dezember 1994 über den Finanzhaushalt des Kantons Uri 8 wird aufgehoben.
 Artikel 91
 
 Referendum und Inkrafttreten
 
 1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt 8 .
+2 Der Regierungsrat bestimmt, wann sie in Kraft tritt 9 .
 
 Im Namen des Landrats
 Der Präsident: Paul Jans
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-7
+8
 
 RB 2.4211
 Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2012 (AB vom 16. September
 2011).
-8
+9
 
 28
