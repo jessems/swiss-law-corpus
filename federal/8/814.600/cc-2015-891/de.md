@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA)"
 short: "VVEA"
 lang: "de"
-version: "2016-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20160719/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20160719-de-pdf-a.pdf"
+version: "2017-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20171003/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20171003-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Vermeidung und die Entsorgung von Abfällen
 (Abfallverordnung, VVEA)
-vom 4. Dezember 2015 (Stand am 19. Juli 2016)
+vom 4. Dezember 2015 (Stand am 3. Oktober 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 29, 30a Buchstabe c, 30b Absatz 1, 30c Absatz 3, 30d
@@ -592,10 +592,10 @@ oder einen hohen biogenen Anteil enthält, müssen in geeigneten Anlagen thermis
 behandelt werden.
 Art. 23
 
-Elektroofenschlacke
+Elektroofenschlacke11
 
 Elektroofenschlacke darf mit Zustimmung der kantonalen Behörde nur verwertet
-werden, wenn:
+werden, wenn:12
 a.
 
 die Verwertung im Rahmen von Bauarbeiten in hydraulisch oder bituminös
@@ -636,6 +636,12 @@ explosive, infektiöse und brennbare Abfälle dürfen nicht abgelagert
 
 werden.
 
+11
+12
+
+Die Berichtigung vom 3. Okt. 2017 betrifft nur den französischen Text (AS 2017 5137).
+Die Berichtigung vom 3. Okt. 2017 betrifft nur den französischen Text (AS 2017 5137).
+
 9
 
 814.600
@@ -658,7 +664,7 @@ Betrieb
 
 1 Inhaberinnen und Inhaber von Abfallanlagen müssen:
 
-a.11 die Anlagen so betreiben, dass möglichst keine schädlichen oder lästigen
+a.13 die Anlagen so betreiben, dass möglichst keine schädlichen oder lästigen
 Einwirkungen auf die Umwelt entstehen;
 b.
 
@@ -705,7 +711,7 @@ Art. 28
 1 Die Behörde kontrolliert regelmässig, ob eine Abfallanlage die Umweltvorschrif-
 
 ten einhält.
-11
+13
 
 10
 
@@ -899,7 +905,7 @@ Betrieb
 
 annehmen, dürfen nur biogene Abfälle verrottet oder vergärt werden, die sich aufgrund ihrer Eigenschaften, insbesondere ihrer Nähr- und Schadstoffgehalte, für das
 entsprechende Verfahren und für die Verwertung als Dünger im Sinne von Artikel 5
-der Dünger-Verordnung vom 10. Januar 200112 (DüV) eignen. Ausgenommen vom
+der Dünger-Verordnung vom 10. Januar 200114 (DüV) eignen. Ausgenommen vom
 Erfordernis der Eignung als Dünger sind Abfälle, die in Anlagen zur Co-Vergärung
 in Abwasserreinigungsanlagen vergärt werden.
 2 Verpackte biogene Abfälle dürfen in Kompostierungs- und Vergärungsanlagen
@@ -907,7 +913,7 @@ in Abwasserreinigungsanlagen vergärt werden.
 nach Absatz 1 ausserhalb von Abwasserreinigungsanlagen nur verrottet oder vergärt
 werden, wenn:
 
-12
+14
 
 a.
 
@@ -926,7 +932,7 @@ SR 916.171
 
 Schutz des ökologischen Gleichgewichts
 
-3 Im Übrigen gelten die Vorschriften der DüV und der ChemRRV13 betreffend
+3 Im Übrigen gelten die Vorschriften der DüV und der ChemRRV15 betreffend
 Kompost und Gärgut.
 
 5. Abschnitt: Deponien
@@ -990,7 +996,7 @@ Anlagen stammt, in denen Siedlungsabfälle oder Abfälle vergleichbarer Zusammen
 
 nach den Vorschriften der Gewässerschutzgesetzgebung zulässig ist, muss:
 
-13
+15
 
 14
 
@@ -1247,7 +1253,7 @@ Art. 45
 Geoinformation
 
 Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200814 als Fachstelle des Bundes bezeichnet ist.
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200816 als Fachstelle des Bundes bezeichnet ist.
 Art. 46
 
 Vollzugshilfe des BAFU
@@ -1262,7 +1268,7 @@ Art. 47
 
 Aufhebung eines anderen Erlasses
 
-Die Technische Verordnung vom 10. Dezember 199015 über Abfälle wird aufgehoben.
+Die Technische Verordnung vom 10. Dezember 199017 über Abfälle wird aufgehoben.
 Art. 48
 
 Änderung anderer Erlasse
@@ -1284,8 +1290,8 @@ Berichterstattung
 
 Die Pflicht zur Berichterstattung nach Artikel 6 gilt ab dem 1. Januar 2019.
 
-14
-15
+16
+17
 
 18
 
@@ -1343,7 +1349,7 @@ voraussichtlich zu schädlichen oder lästigen Einwirkungen führen können (Gef
 
 von ihnen schädliche oder lästige Einwirkungen auf die Umwelt ausgehen oder dass
 eine konkrete Gefahr solcher Einwirkungen besteht, dürfen nicht weiterbetrieben
-werden, solange sie nicht nach den Vorgaben der AltlV16 saniert sind.
+werden, solange sie nicht nach den Vorgaben der AltlV18 saniert sind.
 4 Deponien und Kompartimente, bei denen die Gefährdungsabschätzung ergibt, dass
 
 sie innerhalb von 50 Jahren nach deren Abschluss voraussichtlich zu schädlichen
@@ -1353,7 +1359,7 @@ werden.
 5 Die Inhaberin oder der Inhaber einer bestehenden Deponie oder eines bestehenden
 
 Kompartiments mit Entgasungsanlagen muss diese Anlagen bis zum Ende der
-16
+18
 
 SR 814.680
 
@@ -1513,11 +1519,11 @@ Abfallbeschreibung
 4202
 4203
 
-Verschmutztes Aushubmaterial, das keine gefährlichen Stoffe enthält17
+Verschmutztes Aushubmaterial, das keine gefährlichen Stoffe enthält19
 Ausbauasphalt mit einem Gehalt von 250 bis 1000 mg PAK pro kg
 Gemischte und verschmutzte Bauabfälle, die keine gefährlichen Stoffe enthalten
-Unverschmutztes Aushubmaterial18
-Schwach verschmutztes Aushubmaterial19
+Unverschmutztes Aushubmaterial20
+Schwach verschmutztes Aushubmaterial21
 Betonabbruch
 Mischabbruch
 Ziegelbruch
@@ -1602,9 +1608,9 @@ Andere Schlämme und Industrieabwässer
 
 6201
 
-17
-18
 19
+20
+21
 
 22
 
@@ -2097,7 +2103,7 @@ Gewässerschutzgesetzgebung.
 
 Abfallverordnung
 
-Anhang 4
+Anhang 422
 (Art. 24)
 
 Anforderungen an Abfälle für die Herstellung von Zement
@@ -2169,6 +2175,8 @@ Gesamter organischer Kohlenstoff (TOC)
 ****
 *****
 
+22
+
 7 LCKW: Dichlormethan, Trichlormethan, Tetrachlormethan, cis-1,2Dichlorethylen, 1,1,1-Trichlorethan, Trichlorethylen (Tri), Perchlorethylen (Per)
 6 Kongenere × 4.3 (IUPAC_Nr.): 28, 52, 101, 138, 153, 180
 C5- bis C10-KW: Fläche FID-Chromatogramm zwischen n-Pentan und n-Decan,
@@ -2177,7 +2185,8 @@ multipliziert mit dem Response Faktor von n-Hexan, minus BTEX
 16 EPA-PAK: Naphthalin, Acenaphthylen, 1,2-Dihydroacenaphthylen, Fluoren,
 Phenanthren, Anthracen, Fluoranthen, Pyren, Benz[a]anthracen, Chrysen,
 Benzo[a]pyren, Benzo[b]fluoranthen, Benzo[k]fluoranthen, Dibenz[a,h]anthracen,
-Benzo[g,h,i]perylen, Indeno[1,2,3-c,d]pyren
+
+Die Berichtigung vom 3. Okt. 2017 betrifft nur den französischen Text (AS 2017 5137).
 
 31
 
@@ -2185,10 +2194,12 @@ Benzo[g,h,i]perylen, Indeno[1,2,3-c,d]pyren
 
 Schutz des ökologischen Gleichgewichts
 
+Benzo[g,h,i]perylen, Indeno[1,2,3-c,d]pyren
+
 1.2
 
 Die Behörde kann im Einzelfall höhere Gehalte an organischen Stoffen
-zulassen, wenn nachgewiesen ist, dass mit geeigneten Massnahmen die Anforderungen der Luftreinhalte-Verordnung vom 16. Dezember 198520 (LRV)
+zulassen, wenn nachgewiesen ist, dass mit geeigneten Massnahmen die Anforderungen der Luftreinhalte-Verordnung vom 16. Dezember 198523 (LRV)
 an die Emissionsbegrenzung der betroffenen Stoffe eingehalten werden.
 
 1.3
@@ -2245,10 +2256,9 @@ b. Altholz und Holzabfälle, ausgenommen sind Altholz und Holzabfälle,
 die mit Holzschutzmitteln nach einem Druckverfahren imprägniert
 wurden, Beschichtungen aus halogenierten organischen Verbindungen
 aufweisen oder intensiv mit Holzschutzmitteln wie Pentachlorphenol
-behandelt wurden, sofern sie nicht in der Feuerung bei einer Mindesttemperatur von 1100 °C während mindestens 2 Sekunden behandelt
-werden;
+behandelt wurden, sofern sie nicht in der Feuerung bei einer Mindest-
 
-20
+23
 
 32
 
@@ -2265,6 +2275,8 @@ e.
 
 2.2
 
+temperatur von 1100 °C während mindestens 2 Sekunden behandelt
+werden;
 sortenreine Papier-, Karton-, Textil- oder Kunststoffabfälle, sofern eine
 stoffliche Verwertung nach dem Stand der Technik nicht möglich ist;
 organische Lösungsmittel und Altöl, ausgenommen sind organische Lösungsmittel und Altöl, welche die Grenzwerte für PCB und halogenierte
@@ -2324,8 +2336,6 @@ Die Behörde kann im Einzelfall höhere Gehalte zulassen, wenn nachgewiesen ist,
 a. mit geeigneten Massnahmen die Anforderungen der LRV an die Emissionsbegrenzung der betroffenen Stoffe eingehalten werden; und
 b. der Schwermetallgehalt des hergestellten Zementklinkers die folgenden
 Grenzwerte (Gesamtgehalte) nicht überschreitet; ausgenommen ist eine
-Überschreitung, die nicht auf menschliche Tätigkeiten zurückzuführen
-ist:
 
 33
 
@@ -2333,6 +2343,8 @@ ist:
 
 Schutz des ökologischen Gleichgewichts
 
+Überschreitung, die nicht auf menschliche Tätigkeiten zurückzuführen
+ist:
 Stoff
 
 Grenzwert in mg/kg
@@ -2424,7 +2436,7 @@ BAFU im Einzelfall nach den Vorschriften der Umwelt- und Gewässerschutzgesetzge
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 521
+Anhang 524
 (Art. 19 Abs. 3, 25 Abs. 1, 35 Abs. 1, 39 Abs. 2 und 40 Abs. 3)
 
 Anforderungen an Abfälle zur Ablagerung
@@ -2437,7 +2449,7 @@ a. Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3
 Ziffer 1 erfüllt, sofern verwertbare Anteile vorgängig entfernt wurden;
 b. Kieswaschschlamm aus der Behandlung von Aushub- und Ausbruchmaterial nach Buchstabe a;
 c. abgetragener Ober- und Unterboden, wenn er die Richtwerte nach den
-Anhängen 1 und 2 VBBo22 einhält;
+Anhängen 1 und 2 VBBo25 einhält;
 d. Geschiebe aus Geschiebesammlern.
 
 2
@@ -2468,12 +2480,13 @@ dem eine homogene Schmelze resultiert. Eine solche resultiert in der
 Regel dann, wenn die Schmelze eine Temperatur von mindestens
 1200 °C erreicht.
 
-21
-22
+24
+25
 
 36
 
 Die Berichtigung vom 19. Juli 2016 betrifft nur den italienischen Text (AS 2016 2629).
+Die Berichtigung vom 3. Okt. 2017 betrifft nur den französischen Text (AS 2017 5137).
 SR 814.12
 
 814.600
@@ -3012,9 +3025,9 @@ Anhang 6
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…23
+…26
 
-23
+26
 
 Die Änderungen können unter AS 2015 5699 konsultiert werden.
 
