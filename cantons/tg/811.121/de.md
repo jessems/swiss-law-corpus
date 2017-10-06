@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "811.121"
 title: "Verordnung des Regierungsrates über Berufe und Einrichtungen des Gesundheitswesens"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/90141/de"
+version: "2017-10-07"
+source: "https://www.lexfind.ch/tolv/237359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18164"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über Berufe und
 Einrichtungen des Gesundheitswesens
-vom 25. August 2015 (Stand 1. September 2015)
+vom 25. August 2015 (Stand 7. Oktober 2017)
 
 1. Gemeinsame Bestimmungen
 § 1
@@ -28,11 +28,11 @@ die Bewilligung für die selbständige Ausübung von nichtuniversitären Medizin
 die Betriebsbewilligung für die stationären und ambulanten Einrichtungen des
 Gesundheitswesens.
 2 Soweit diese Verordnung keine Bestimmungen enthält, richtet sich die Anwendung
-von Heilmitteln durch die zur Ausübung von Medizinalberufen berechtigten Personen nach der Verordnung des Regierungsrates betreffend Heilmittel (Heilmittelver ordnung)1).
+von Heilmitteln durch die zur Ausübung von Medizinalberufen berechtigten Personen nach der Verordnung des Regierungsrates betreffend Heilmittel (Heilmittelverordnung)1).
 § 2
 Bewilligungsvoraussetzungen
 1 Die Bewilligung zur Berufsausübung oder zum Betrieb einer Einrichtung des Gesundheitswesens erhält, wer die allgemeinen Voraussetzungen des Gesetzes über das
-Gesundheitswesen (Gesundheitsgesetz) 2) und die in dieser Verordnung und in der
+Gesundheitswesen (Gesundheitsgesetz)2) und die in dieser Verordnung und in der
 Heilmittelverordnung geregelten besonderen Voraussetzungen erfüllt.
 2 Das zuständige Departement bezeichnet die für die Bewilligung notwendigen besonderen Anforderungen und Unterlagen. Es kann Weisungen dazu erlassen.
 3 Gesuche sind schriftlich einzureichen.
@@ -44,8 +44,8 @@ Berufsausübung jeweils für höchstens fünf Jahre.
 1)
 2)
 
-812.2
-810.1
+RB 812.2
+RB 810.1
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -57,7 +57,8 @@ RRV Berufe und Einrichtungen des Gesundheitswesens
 
 Das zuständige Departement erlässt Weisungen über die Anforderungen und das
 Verfahren für die Verlängerung von Bewilligungen über das 70. Altersjahr hinaus.
-3 Bewilligungen für Einrichtungen des Gesundheitswesens gemäss §§ 24 und 25 Gesundheitsgesetz1) werden jeweils für die Dauer von höchstens zehn Jahren erteilt.
+3 Bewilligungen für Einrichtungen des Gesundheitswesens gemäss § 24 und § 25
+Gesundheitsgesetz1) werden jeweils für die Dauer von höchstens zehn Jahren erteilt.
 4 Bewilligungen können auf Gesuch erneuert werden.
 2
 
@@ -88,7 +89,7 @@ Berufsverbands voraus.
 
 2
 
-810.1
+RB 810.1
 
 RRV Berufe und Einrichtungen des Gesundheitswesens
 
@@ -98,12 +99,12 @@ RRV Berufe und Einrichtungen des Gesundheitswesens
 § 6
 Besondere Bewilligungsvoraussetzungen
 1 Die Bewilligungsvoraussetzungen und Berufspflichten der selbständig und unselbständig tätigen Medizinalpersonen richten sich nach § 10 Gesundheitsgesetz, jene
-der selbständig tätigen zusätzlich nach dem Bundesgesetz über universitären Medizinalberufe (MedBG)1).
+der selbständig tätigen zusätzlich nach dem Bundesgesetz über universitären Medizinalberufe (MedBG)2).
 § 7
 Unselbständig tätige Medizinalpersonen
 1 Mit einer Bewilligung zur unselbständigen Berufsausübung arbeiten universitäre
 Medizinalpersonen, die sich in Weiterbildung befinden oder nicht selbständig im
-Sinne von § 8 Absatz 1 Gesundheitsgesetz2) tätig sind.
+Sinne von § 8 Abs. 1 Gesundheitsgesetz tätig sind.
 
 3. Nichtuniversitäre Medizinalberufe
 3.1. Bewilligung zur Berufsausübung
@@ -136,11 +137,10 @@ Naturheilpraktiker und Naturheilpraktikerin;
 15. Psychotherapeut und Psychotherapeutin;
 16. Rettungssanitäter und Rettungsanitäterin;
 17. Zahntechniker und Zahntechnikerin.
-1)
+
 2)
 
 SR 811.11
-810.1
 
 3
 
@@ -212,6 +212,7 @@ Ergotherapeut und Ergotherapeutin: 2. Tätigkeitsbereich
 1 Die Bewilligung zur selbständigen Berufsausübung berechtigt Ergotherapeuten und
 Ergotherapeutinnen, auf ärztliche Verordnung hin körperliche und neuropsychologische Funktionsstörungen insbesondere durch Anwendung gezielt ausgewählter Tätigkeiten zu behandeln.
 § 16
+
 Ernährungsberater und Ernährungsberaterin: 1. Fachliche Anforderungen
 1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person
 1.
@@ -229,7 +230,7 @@ RRV Berufe und Einrichtungen des Gesundheitswesens
 § 17
 Ernährungsberater und Ernährungsberaterin: 2. Tätigkeitsbereich
 1 Die Bewilligung zur selbständigen Berufsausübung berechtigt Ernährungsberater
-und Ernährungsberaterinnen, auf ärztliche Verordnung hin Patienten und Patientinnen mit in Artikel 9b der Verordnung des EDI über Leistungen in der obligatorischen
+und Ernährungsberaterinnen, auf ärztliche Verordnung hin Patienten und Patientinnen mit in Art. 9b der Verordnung des EDI über Leistungen in der obligatorischen
 Krankenpflegeversicherung1) genannten Krankheiten über die ihrer Krankheit angepasste Ernährung zu beraten.
 § 18
 Hebamme: 1. Fachliche Anforderungen
@@ -238,7 +239,8 @@ Hebamme: 1. Fachliche Anforderungen
 über ein eidgenössisch anerkanntes Fachhochschuldiplom, ein vom SRK anerkanntes oder ein eidgenössisch anerkanntes ausländisches Hebammendiplom
 verfügt und
 2.
-zwei Jahre, davon ein Jahr in der Schweiz bei einer Hebamme, welche die Bewilligungsvoraussetzungen dieser Verordnung erfüllt, oder in der geburtshilflichen Abteilung eines Spitals oder in einer fachärztlichen Praxis unter der Leitung einer Hebamme praktisch tätig gewesen ist.
+zwei Jahre, davon ein Jahr in der Schweiz bei einer Hebamme, welche die Bewilligungsvoraussetzungen dieser Verordnung erfüllt, oder in der geburtshilflichen Abteilung eines Spitals oder in einer fachärztlichen Praxis unter der
+Leitung einer Hebamme praktisch tätig gewesen ist.
 § 19
 Hebamme: 2. Tätigkeitsbereich
 1 Die Bewilligung zur selbständigen Berufsausübung berechtigt Hebammen, die
@@ -275,7 +277,7 @@ und zu behandeln.
 § 22
 
 Leiter und Leiterin eines medizinischen Labors: 1. Fachliche Anforderungen
-1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person die in Artikel 54 Absatz 3 der Verordnung über die Krankenversi cherung1) vorgesehenen Voraussetzungen erfüllt.
+1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person die in Art. 54 Abs. 3 der Verordnung über die Krankenversicherung1) vorgesehenen Voraussetzungen erfüllt.
 § 23
 Leiter und Leiterin eines medizinischen Labors: 2. Tätigkeitsbereich
 1 Die Bewilligung zur selbständigen Berufsausübung berechtigt Leiter und Leiterinnen von medizinischen Laboratorien, medizinische Analysen im betreffenden Fachbereich durchzuführen. Diagnostische und therapeutische Tätigkeiten sind ihnen
@@ -286,10 +288,7 @@ Medizinischer Masseur und Medizinische Masseurin: 1. Fachliche Anforderungen
 1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person
 1.
 über einen eidgenössischen Fachausweis als medizinischer Masseur oder medizinische Masseurin oder ein entsprechendes eidgenössisch anerkanntes ausländisches Diplom verfügt und
-2.
-zwei Jahre bei einem Physiotherapeuten oder einer Physiotherapeutin mit Praxisbewilligung, in einer physikalisch-therapeutischen Spezialabteilung eines
-Spitals oder in einer fachärztlichen Praxis unter Leitung eines Physiotherapeu ten oder einer Physiotherapeutin mit Praxisbewilligung oder bei einem medi zinischen Masseur oder einer medizinischen Masseurin mit Praxisbewilligung
-praktisch tätig gewesen ist.
+2. * …
 § 25
 
 Medizinischer Masseur und Medizinische Masseurin: 2. Tätigkeitsbereich
@@ -307,11 +306,12 @@ SR 832.102
 RRV Berufe und Einrichtungen des Gesundheitswesens
 
 § 26
+
 Naturheilpraktiker und Naturheilpraktikerin: 1. Fachliche Anforderungen
 1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person über das eidgenössische Diplom als Naturheilpraktiker oder Naturheilpraktikerin verfügt.
-2 Inhaber und Inhaberinnen des von der Organisation der Arbeitswelt Alternativmedizin (OdA AM) ausgestellten Zertifikats OdA AM erhalten eine auf fünf Jahre be fristete Berufsausübungsbewilligung für eine supervidierte Tätigkeit. Die Supervision ist durch die OdA AM sicherzustellen.
-3 Während einer Übergangsfrist von fünf Jahren ab Inkrafttreten dieser Verordnung wird die Bewilligung für die Berufsausübung Personen erteilt, die sich wie
-folgt ausweisen:
+2 Inhaber und Inhaberinnen des von der Organisation der Arbeitswelt Alternativmedizin (OdA AM) ausgestellten Zertifikats OdA AM erhalten eine auf fünf Jahre befristete Berufsausübungsbewilligung für eine supervidierte Tätigkeit. Die Supervision ist durch die OdA AM sicherzustellen.
+3 Während einer Übergangsfrist von fünf Jahren ab Inkrafttreten dieser Verordnung
+wird die Bewilligung für die Berufsausübung Personen erteilt, die sich wie folgt ausweisen:
 1.
 im Fachbereich Homöopathie: über eine Registrierung beim Erfahrungsmedizinischen Register (EMR) oder die erfolgreiche Absolvierung der Prüfung
 beim Verein Schweizerische Homöopathie Prüfung (shp);
@@ -323,8 +323,7 @@ im Fachbereich Traditionelle Europäische Naturheilkunde: über eine Registrieru
 Schulprüfungs- und Anerkennungskommission der Naturärztevereinigung der
 Schweiz (SPAK).
 4.
-im Fachbereich Ayurveda: über eine Registrierung beim EMR und eine Mitgliedschaft der Kategorie I im Verband Schweizer Ayurveda-Mediziner und
--Therapeuten (VSAMT) oder im Schweizerischen Verband für Maharishi
+im Fachbereich Ayurveda: über eine Registrierung beim EMR und eine Mitgliedschaft der Kategorie I im Verband Schweizer Ayurveda-Mediziner und Therapeuten (VSAMT) oder im Schweizerischen Verband für Maharishi
 Ayurveda (SVMAV).
 4 Das Departement bezeichnet die in den einzelnen Fachbereichen für die Registrierung beim EMR erforderlichen Methoden und Methodengruppen. Das Departement
 kann weitere Qualitätslabel oder Prüfungen, welche von gesamtschweizerisch tätigen Institutionen oder Verbänden vergeben oder angeboten werden, anerkennen.
@@ -334,15 +333,17 @@ Naturheilpraktiker und Naturheilpraktikerin: 2. Tätigkeitsbereich
 und Naturheilpraktikerinnen zur Behandlung von Patienten und Patientinnen auf der
 Grundlage der Ayurveda-Medizin, der Homöopathie, der Traditionellen Chinesischen Medizin oder der Traditionellen Europäischen Naturheilkunde.
 2 Dem Naturheilpraktiker oder der Naturheilpraktikerin ist die Anwendung von komplementärmedizinischen Arzneimitteln aus seinem oder ihrem Fachbereich gestattet.
-3 Verboten sind chirurgische oder geburtshilfliche Verrichtungen, Injektionen,
-Blutentnahmen sowie die Behandlung von Geschlechtskrankheiten und anderer
-übertragbarer Krankheiten.
 
 8
 
 RRV Berufe und Einrichtungen des Gesundheitswesens
 
 811.121
+
+Verboten sind chirurgische oder geburtshilfliche Verrichtungen, Injektionen,
+Blutentnahmen sowie die Behandlung von Geschlechtskrankheiten und anderer
+übertragbarer Krankheiten.
+3
 
 § 28
 Optometrist und Optometristin: 1. Fachliche Anforderungen
@@ -369,16 +370,17 @@ Pflegefachmann und Pflegefachfrau: 1. Fachliche Anforderungen
 über ein eidgenössisch anerkanntes Diplom einer höheren Fachschule, ein
 vom SRK anerkanntes Diplom, das zur Führung des Titels «dipl. Pflegefachfrau HF/dipl. Pflegefachmann HF» berechtigt, einen Fachhochschulabschluss
 als Bachelor in Pflege oder über ein Diplom einer vom SRK anerkannten Ausbildungsstätte in Pflege oder ein eidgenössisch anerkanntes ausländisches Diplom in Pflege verfügt und
-2.
-zwei Jahre, davon ein Jahr in der Schweiz unter der fachlichen Verantwortung
-einer Pflegefachperson, welche die Bewilligungsvoraussetzungen nach dieser
-Verordnung erfüllt, praktisch tätig gewesen ist.
 
 9
 
 811.121
+2.
 
 RRV Berufe und Einrichtungen des Gesundheitswesens
+
+zwei Jahre, davon ein Jahr in der Schweiz unter der fachlichen Verantwortung
+einer Pflegefachperson, welche die Bewilligungsvoraussetzungen nach dieser
+Verordnung erfüllt, praktisch tätig gewesen ist.
 
 § 33
 Pflegefachmann und Pflegefachfrau: 2. Tätigkeitsbereich
@@ -418,7 +420,7 @@ RRV Berufe und Einrichtungen des Gesundheitswesens
 § 38
 Psychotherapeut und Psychotherapeutin: 1. Fachliche Anforderungen
 1 Die Bewilligung zur selbständigen Berufsausübung als Psychotherapeut oder
-Psychotherapeutin wird erteilt, wenn die gesuchstellende Person die in den Bestimmungen des Bundesgesetzes über die Psychologieberufe 1) genannten Voraussetzungen erfüllt.
+Psychotherapeutin wird erteilt, wenn die gesuchstellende Person die in den Bestimmungen des Bundesgesetzes über die Psychologieberufe1) genannten Voraussetzungen erfüllt.
 § 39
 Psychotherapeut und Psychotherapeutin: 2. Tätigkeitsbereich
 1 Der Psychotherapeut oder die Psychotherapeutin beurteilt und behandelt Gesundheitsstörungen, deren Ursachen ausschliesslich in der Psyche liegen und die sich
@@ -432,7 +434,8 @@ Rettungssanität verfügt und hauptberuflich als Rettungssanitäter oder Rettung
 Rettungssanitäter und Rettungssanitäterin: 2. Tätigkeitsbereich
 1 Der Rettungssanitäter oder die Rettungssanitäterin führt die präklinischen nichtärztlichen und ärztlich delegierten Rettungsmassnahmen (Erste Hilfe und Transport)
 durch.
-2 Rettungssanitäter und Rettungssanitäterinnen dürfen nur unter Aufsicht und Verantwortung eines Arztes oder einer Ärztin Notfallpatienten und Notfallpatientinnen beurteilen und die präklinischen nichtärztlichen und ärztlich delegierten Rettungsmassnahmen durchführen.
+2 Rettungssanitäter und Rettungssanitäterinnen dürfen nur unter Aufsicht und Verantwortung eines Arztes oder einer Ärztin Notfallpatienten und Notfallpatientinnen
+beurteilen und die präklinischen nichtärztlichen und ärztlich delegierten Rettungsmassnahmen durchführen.
 § 42
 Zahntechniker und Zahntechnikerin: 1. Fachliche Anforderungen
 1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person
@@ -477,22 +480,18 @@ das für eine qualifizierte Leistungserbringung notwendige Personal in ausreiche
 gegenüber der Bewilligungsbehörde eine gesamtverantwortliche Leitung sowie ein Mitglied der gesamtverantwortlichen Leitung bezeichnet, das für die
 Einhaltung der gesundheitspolizeilichen Vorschriften zuständig ist und über
 die dafür notwendige fachliche Qualifikation verfügt.
-2 Einrichtungen gemäss § 24 Absatz 1 Ziffer 1 bis 4 des Gesundheitsgesetzes 1) müssen ausserdem in der Lage sein, medizinische Komplikationen selbständig oder in
+2 Einrichtungen gemäss § 24 Abs. 1 Ziff. 1 bis Ziff. 4 des Gesundheitsgesetzes müssen ausserdem in der Lage sein, medizinische Komplikationen selbständig oder in
 einer vereinbarten Kooperation mit einem nachgelagerten Leistungserbringer zu bewältigen.
-3 Für die Alters- und Pflegeheime gelten zusätzlich die Bestimmungen des Sozialhilfegesetzes2) über die Heimbewilligung und die darauf beruhenden Weisungen, für
-die Spitexorganisationen die Weisungen des Departementes betreffend die Bewilli gung und den Betrieb von Spitexorganisationen.
-4 Unter die Bewilligungspflicht fallen Einrichtungen gemäss § 25 Absatz 1 Ziffer 1
-Gesundheitsgesetz, wenn sie von mindestens fünf Ärzten und Ärztinnen betrieben
-werden.
+3 Für die Alters- und Pflegeheime gelten zusätzlich die Bestimmungen des Sozialhilfegesetzes1) über die Heimbewilligung und die darauf beruhenden Weisungen, für
+die Spitexorganisationen die Weisungen des Departementes betreffend die Bewilligung und den Betrieb von Spitexorganisationen.
+4 Unter die Bewilligungspflicht fallen Einrichtungen gemäss § 25 Abs. 1 Ziff. 1 Gesundheitsgesetz, wenn sie von mindestens fünf Ärzten und Ärztinnen betrieben werden.
 5 Für Einrichtungen des Gesundheitswesens gelten die Bestimmungen über die Berufe des Gesundheitswesens sinngemäss.
 
 1)
-2)
 
 12
 
-810.1
-850.1
+RB 850.1
 
 RRV Berufe und Einrichtungen des Gesundheitswesens
 
@@ -502,23 +501,16 @@ RRV Berufe und Einrichtungen des Gesundheitswesens
 Krankentransport- und Rettungswesen
 1 Krankentransport- und Rettungsunternehmen wird die Betriebsbewilligung erteilt,
 wenn sie die Voraussetzungen gemäss § 44 dieser Verordnung erfüllen, über die Anerkennung des Interverbandes für Rettungswesen (IVR) verfügen, die ärztliche Leitung über eine Bewilligung zur selbständigen Berufsausübung verfügt und der Versorgungsbedarf für den Kanton ausgewiesen ist.
-2 Das zuständige Departement legt die Höchstzahl der für die Versorgung notwendi gen Rettungsdienste und Stützpunkte fest. Es richtet sich dabei nach den Anerken nungsrichtlinien des IVR.
+2 Das zuständige Departement legt die Höchstzahl der für die Versorgung notwendigen Rettungsdienste und Stützpunkte fest. Es richtet sich dabei nach den Anerkennungsrichtlinien des IVR.
 3 Ausserkantonale Rettungsdienste haben geplante Einsätze vorgängig der Bewilligungsbehörde zu melden.
 
 5. Übergangsbestimmung
 § 46
 Bisherige Bewilligungen
-1 Vor Inkrafttreten dieser Verordnung erteilte Bewilligungen gelten weiter und kön nen erneuert werden, auch wenn die fachlichen Anforderungen dieser Verordnung
+1 Vor Inkrafttreten dieser Verordnung erteilte Bewilligungen gelten weiter und können erneuert werden, auch wenn die fachlichen Anforderungen dieser Verordnung
 nicht erfüllt sind.
-2 Bestehende Einrichtungen, für die bisher keine Bewilligungspflicht bestand, können weiterhin tätig sein, wenn sie die Voraussetzungen des Gesundheitsgesetzes 1)
-und dieser Verordnung erfüllen. Sie haben innert sechs Monaten nach Inkrafttreten
-dieser Verordnung um eine Bewilligung nachzusuchen.
-
-Diese Verordnung tritt auf den 1. September 2015 in Kraft.
-
-1)
-
-810.1
+2 Bestehende Einrichtungen, für die bisher keine Bewilligungspflicht bestand, können weiterhin tätig sein, wenn sie die Voraussetzungen des Gesundheitsgesetzes und
+dieser Verordnung erfüllen. Sie haben innert sechs Monaten nach Inkrafttreten dieser Verordnung um eine Bewilligung nachzusuchen.
 
 13
 
@@ -529,17 +521,22 @@ RRV Berufe und Einrichtungen des Gesundheitswesens
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 24 Abs. 1, 2.
 
 14
 
 Beschluss
 25.08.2015
+03.10.2017
 
 Inkrafttreten
 01.09.2015
+07.10.2017
 
 Änderung
 Erstfassung
+aufgehoben
 
 Amtsblatt
 35/2015
+40/2017
