@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "811.121"
 title: "Verordnung des Regierungsrates über Berufe und Einrichtungen des Gesundheitswesens"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/811.121/versions/1182/show_as_json"
+version: "2017-10-07"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/811.121/versions/2238/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18164"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über Berufe und Einrichtungen des Gesundheitswesens
 
-vom 25.08.2015 (Stand 01.09.2015)
+vom 25.08.2015 (Stand 07.10.2017)
 
 # 1. Gemeinsame Bestimmungen
 
@@ -41,7 +41,7 @@ vom 25.08.2015 (Stand 01.09.2015)
 
 <sup>2</sup> Das zuständige Departement erlässt Weisungen über die Anforderungen und das Verfahren für die Verlängerung von Bewilligungen über das 70. Altersjahr hinaus.
 
-<sup>3</sup> Bewilligungen für Einrichtungen des Gesundheitswesens gemäss §§ 24 und 25 Gesundheitsgesetz[^3] werden jeweils für die Dauer von höchstens zehn Jahren erteilt.
+<sup>3</sup> Bewilligungen für Einrichtungen des Gesundheitswesens gemäss § 24 und § 25 Gesundheitsgesetz[^3] werden jeweils für die Dauer von höchstens zehn Jahren erteilt.
 
 <sup>4</sup> Bewilligungen können auf Gesuch erneuert werden.
 
@@ -72,7 +72,7 @@ vom 25.08.2015 (Stand 01.09.2015)
 
 ###### § 7 Unselbständig tätige Medizinalpersonen
 
-<sup>1</sup> Mit einer Bewilligung zur unselbständigen Berufsausübung arbeiten universitäre Medizinalpersonen, die sich in Weiterbildung befinden oder nicht selbständig im Sinne von § 8 Absatz 1 Gesundheitsgesetz[^5] tätig sind.
+<sup>1</sup> Mit einer Bewilligung zur unselbständigen Berufsausübung arbeiten universitäre Medizinalpersonen, die sich in Weiterbildung befinden oder nicht selbständig im Sinne von § 8 Abs. 1 Gesundheitsgesetz tätig sind.
 
 # 3. Nichtuniversitäre Medizinalberufe
 
@@ -158,7 +158,7 @@ vom 25.08.2015 (Stand 01.09.2015)
 
 ###### § 17 Ernährungsberater und Ernährungsberaterin: 2. Tätigkeitsbereich
 
-<sup>1</sup> Die Bewilligung zur selbständigen Berufsausübung berechtigt Ernährungsberater und Ernährungsberaterinnen, auf ärztliche Verordnung hin Patienten und Patientinnen mit in Artikel 9b der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung[^6] genannten Krankheiten über die ihrer Krankheit angepasste Ernährung zu beraten.
+<sup>1</sup> Die Bewilligung zur selbständigen Berufsausübung berechtigt Ernährungsberater und Ernährungsberaterinnen, auf ärztliche Verordnung hin Patienten und Patientinnen mit in Art. 9b der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung[^5] genannten Krankheiten über die ihrer Krankheit angepasste Ernährung zu beraten.
 
 ###### § 18 Hebamme: 1. Fachliche Anforderungen
 
@@ -186,7 +186,7 @@ vom 25.08.2015 (Stand 01.09.2015)
 
 ###### § 22 Leiter und Leiterin eines medizinischen Labors: 1. Fachliche Anforderungen
 
-<sup>1</sup> Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person die in Artikel 54 Absatz 3 der Verordnung über die Krankenversicherung[^7] vorgesehenen Voraussetzungen erfüllt.
+<sup>1</sup> Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person die in Art. 54 Abs. 3 der Verordnung über die Krankenversicherung[^6] vorgesehenen Voraussetzungen erfüllt.
 
 ###### § 23 Leiter und Leiterin eines medizinischen Labors: 2. Tätigkeitsbereich
 
@@ -197,7 +197,7 @@ vom 25.08.2015 (Stand 01.09.2015)
 <sup>1</sup> Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person
 
 - 1. über einen eidgenössischen Fachausweis als medizinischer Masseur oder medizinische Masseurin oder ein entsprechendes eidgenössisch anerkanntes ausländisches Diplom verfügt und
-- 2. zwei Jahre bei einem Physiotherapeuten oder einer Physiotherapeutin mit Praxisbewilligung, in einer physikalisch-therapeutischen Spezialabteilung eines Spitals oder in einer fachärztlichen Praxis unter Leitung eines Physiotherapeuten oder einer Physiotherapeutin mit Praxisbewilligung oder bei einem medizinischen Masseur oder einer medizinischen Masseurin mit Praxisbewilligung praktisch tätig gewesen ist.
+- 2. \* …
 
 ###### § 25 Medizinischer Masseur und Medizinische Masseurin: 2. Tätigkeitsbereich
 
@@ -278,7 +278,7 @@ vom 25.08.2015 (Stand 01.09.2015)
 
 ###### § 38 Psychotherapeut und Psychotherapeutin: 1. Fachliche Anforderungen
 
-<sup>1</sup> Die Bewilligung zur selbständigen Berufsausübung als Psychotherapeut oder Psychotherapeutin wird erteilt, wenn die gesuchstellende Person die in den Bestimmungen des Bundesgesetzes über die Psychologieberufe[^8] genannten Voraussetzungen erfüllt.
+<sup>1</sup> Die Bewilligung zur selbständigen Berufsausübung als Psychotherapeut oder Psychotherapeutin wird erteilt, wenn die gesuchstellende Person die in den Bestimmungen des Bundesgesetzes über die Psychologieberufe[^7] genannten Voraussetzungen erfüllt.
 
 ###### § 39 Psychotherapeut und Psychotherapeutin: 2. Tätigkeitsbereich
 
@@ -317,11 +317,11 @@ vom 25.08.2015 (Stand 01.09.2015)
 - 2. das für eine qualifizierte Leistungserbringung notwendige Personal in ausreichender Zahl nachweist und
 - 3. gegenüber der Bewilligungsbehörde eine gesamtverantwortliche Leitung sowie ein Mitglied der gesamtverantwortlichen Leitung bezeichnet, das für die Einhaltung der gesundheitspolizeilichen Vorschriften zuständig ist und über die dafür notwendige fachliche Qualifikation verfügt.
 
-<sup>2</sup> Einrichtungen gemäss § 24 Absatz 1 Ziffer 1 bis 4 des Gesundheitsgesetzes[^9] müssen ausserdem in der Lage sein, medizinische Komplikationen selbständig oder in einer vereinbarten Kooperation mit einem nachgelagerten Leistungserbringer zu bewältigen.
+<sup>2</sup> Einrichtungen gemäss § 24 Abs. 1 Ziff. 1 bis Ziff. 4 des Gesundheitsgesetzes müssen ausserdem in der Lage sein, medizinische Komplikationen selbständig oder in einer vereinbarten Kooperation mit einem nachgelagerten Leistungserbringer zu bewältigen.
 
-<sup>3</sup> Für die Alters- und Pflegeheime gelten zusätzlich die Bestimmungen des Sozialhilfegesetzes[^10] über die Heimbewilligung und die darauf beruhenden Weisungen, für die Spitexorganisationen die Weisungen des Departementes betreffend die Bewilligung und den Betrieb von Spitexorganisationen.
+<sup>3</sup> Für die Alters- und Pflegeheime gelten zusätzlich die Bestimmungen des Sozialhilfegesetzes[^8] über die Heimbewilligung und die darauf beruhenden Weisungen, für die Spitexorganisationen die Weisungen des Departementes betreffend die Bewilligung und den Betrieb von Spitexorganisationen.
 
-<sup>4</sup> Unter die Bewilligungspflicht fallen Einrichtungen gemäss § 25 Absatz 1 Ziffer 1 Gesundheitsgesetz, wenn sie von mindestens fünf Ärzten und Ärztinnen betrieben werden.
+<sup>4</sup> Unter die Bewilligungspflicht fallen Einrichtungen gemäss § 25 Abs. 1 Ziff. 1 Gesundheitsgesetz, wenn sie von mindestens fünf Ärzten und Ärztinnen betrieben werden.
 
 <sup>5</sup> Für Einrichtungen des Gesundheitswesens gelten die Bestimmungen über die Berufe des Gesundheitswesens sinngemäss.
 
@@ -339,9 +339,7 @@ vom 25.08.2015 (Stand 01.09.2015)
 
 <sup>1</sup> Vor Inkrafttreten dieser Verordnung erteilte Bewilligungen gelten weiter und können erneuert werden, auch wenn die fachlichen Anforderungen dieser Verordnung nicht erfüllt sind.
 
-<sup>2</sup> Bestehende Einrichtungen, für die bisher keine Bewilligungspflicht bestand, können weiterhin tätig sein, wenn sie die Voraussetzungen des Gesundheitsgesetzes[^11] und dieser Verordnung erfüllen. Sie haben innert sechs Monaten nach Inkrafttreten dieser Verordnung um eine Bewilligung nachzusuchen.
-
-*Diese Verordnung tritt auf den 1. September 2015 in Kraft.*
+<sup>2</sup> Bestehende Einrichtungen, für die bisher keine Bewilligungspflicht bestand, können weiterhin tätig sein, wenn sie die Voraussetzungen des Gesundheitsgesetzes und dieser Verordnung erfüllen. Sie haben innert sechs Monaten nach Inkrafttreten dieser Verordnung um eine Bewilligung nachzusuchen.
 
 35/2015
 
@@ -350,15 +348,13 @@ vom 25.08.2015 (Stand 01.09.2015)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 25.08.2015 | 01.09.2015 | Erstfassung | 35/2015 |
+| § 24 Abs. 1, 2. | 03.10.2017 | 07.10.2017 | aufgehoben | 40/2017 |
 
-[^1]: 812.2
-[^2]: 810.1
-[^3]: 810.1
+[^1]: RB 812.2
+[^2]: RB 810.1
+[^3]: RB 810.1
 [^4]: SR 811.11
-[^5]: 810.1
-[^6]: SR 832.112.31
-[^7]: SR 832.102
-[^8]: SR 935.81
-[^9]: 810.1
-[^10]: 850.1
-[^11]: 810.1
+[^5]: SR 832.112.31
+[^6]: SR 832.102
+[^7]: SR 935.81
+[^8]: RB 850.1
