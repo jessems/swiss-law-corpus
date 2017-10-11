@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Ordinanza del DATEC del 24 novembre 1994 sulle categorie speciali di aeromobili (OACS)"
 short: "OACS"
 lang: "it"
-version: "2017-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20170718/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20170718-it-pdf-a.pdf"
+version: "2017-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20171012/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20171012-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle categorie speciali di aeromobili
 748.941
 
 (OACS)1
-del 24 novembre 1994 (Stato 18 luglio 2017)
+del 24 novembre 1994 (Stato 12 ottobre 2017)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
 comunicazioni (DATEC)2,
@@ -286,17 +286,13 @@ un eliporto.
 direzione dell’aerodromo o gli organi di controllo della circolazione aerea
 possono autorizzare eccezioni alle restrizioni di cui sopra. Le autorizzazioni sono
 rilasciate:
-a.
-
-negli aerodromi con servizi della sicurezza aerea: dall’organo di controllo
-della circolazione aerea, d’intesa con la direzione dell’aerodromo;
-
+a.25 negli aerodromi con servizi di controllo del traffico aereo26: dall’organo di
+controllo del traffico aereo, d’intesa con la direzione dell’aerodromo;
 b.
-
-nei restanti aerodromi: dalla direzione dell’aerodromo.25
 
 Art. 10
 
+nei restanti aerodromi: dalla direzione dell’aerodromo.27
 Assicurazione responsabilità civile
 
 1 La responsabilità civile verso terzi a terra dev’essere garantita dall’esercente con
@@ -306,7 +302,7 @@ una copertura assicurativa di almeno un milione di franchi.
 
 un aliante da pendio biposto con un’assicurazione responsabilità civile. Per i voli
 commerciali la copertura assicurativa è di almeno 5 milioni di franchi e per i restanti
-voli di 1 milione di franchi.26
+voli di 1 milione di franchi.28
 2 Se l’esercente è domiciliato all’estero, è sufficiente, per effettuare voli in Svizzera,
 
 che egli sia coperto da un’assicurazione responsabilità civile conclusa all’estero a
@@ -314,16 +310,24 @@ suo nome, a condizione che la copertura sia dello stesso ammontare e che l’ass
 3 L’utilizzatore di un aliante da pendio deve recare seco l’attestato dell’assicurazione
 
 responsabilità civile.
-
 23
 24
 25
 26
 
+27
+28
+
 Nuovo testo giusta il n. I dell’O del DATEC del 10 ago. 2016, in vigore dal 1° gen. 2017
 (RU 2016 2999).
 Nuovo testo giusta il n. I dell’O del DATEC del 10 ago. 2016, in vigore dal 1° gen. 2017
 (RU 2016 2999).
+Nuovo testo giusta il n. III dell’O del DATEC del 13 set. 2017, in vigore dal 12 ott. 2017
+(RU 2017 5067).
+Il «servizio di controllo del traffico aereo» secondo la presente O ed il R di esecuzione
+(UE) n. 923/2012 corrisponde al «servizio del controllo della circolazione aerea» secondo
+l’art. 1 lett. a e l’all. 1 n. 1 dell’O del 18 dic. 1995 concernente il servizio della sicurezza
+aerea (RS 748.132.1).
 Nuovo testo giusta il n. I dell’O del DATEC del 10 ago. 2016, in vigore dal 1° gen. 2017
 (RU 2016 2999).
 Introdotto dal n. I dell’O del DATEC del 10 ago. 2016, in vigore dal 1° gen. 2017
@@ -336,7 +340,7 @@ Introdotto dal n. I dell’O del DATEC del 10 ago. 2016, in vigore dal 1° gen. 
 Aviazione
 
 Sezione 4: Cervi volanti, paracadute ascensionali e palloni frenati
-Art. 10a27
+Art. 10a29
 
 Disposizioni speciali per alianti da pendio a propulsione elettrica
 
@@ -345,7 +349,7 @@ Disposizioni speciali per alianti da pendio a propulsione elettrica
 alianti da pendio a propulsione elettrica devono soddisfare le esigenze di
 navigabilità del Luftfahrtbundesamt tedesco (LBA) per velivoli ultraleggeri pilotati
 mediante lo spostamento del centro di gravità che si prestano al decollo a piedi o
-trike, nella versione del 17 marzo 200528 o in una versione precedente in vigore al
+trike, nella versione del 17 marzo 200530 o in una versione precedente in vigore al
 momento dell’omologazione.
 2 Gli alianti da pendio a propulsione elettrica possono decollare o atterrare soltanto
 
@@ -355,7 +359,7 @@ su un aerodromo.
 dromo.
 Art. 11
 
-Obbligo di autorizzazione e assicurazione di responsabilità civile29
+Obbligo di autorizzazione e assicurazione di responsabilità civile31
 
 1 L’utilizzazione di cervi volanti, paracadute ascensionali e palloni frenati necessita
 
@@ -364,17 +368,17 @@ d’ammissione e di utilizzazione.
 2 La responsabilità civile verso terzi a terra dev’essere garantita dall’esercente con
 
 una copertura assicurativa di almeno un milione di franchi.
-Art. 11a30
+Art. 11a32
 
 Norme di circolazione
 
 A eccezione delle disposizioni sulle quote minime di volo, ai cervi volanti, paracadute ascensionali e palloni frenati si applicano le norme di circolazione seguenti:
 
-27
-28
-
 29
 30
+
+31
+32
 
 6
 
@@ -401,13 +405,13 @@ Categorie speciali di aeromobili. O del DATEC
 748.941
 
 Sezione 5: Paracadute
-Art. 1231
+Art. 1233
 
 Norme di circolazione
 
 I lanci con paracadute sono disciplinati dalle norme SERA.3101, 3115, 3125, 3145,
 3201 e 3205.
-Art. 12a32
+Art. 12a34
 
 Obbligo di autorizzazione
 
@@ -417,7 +421,7 @@ aerei delle classi C e D necessitano di un’autorizzazione.
 2 L’autorizzazione è rilasciata dal competente organo di controllo del traffico aereo
 
 o, in mancanza di tale organo, dal capo dell’aerodromo.
-Art. 12b33
+Art. 12b35
 
 Aree di atterraggio in caso di lanci con paracadute al di fuori degli
 aerodromi
@@ -434,7 +438,7 @@ proprietario fondiario.
 
 sulle acque pubbliche sono autorizzati soltanto d’intesa con i competenti organi di
 polizia.
-Art. 12c34
+Art. 12c36
 
 Sorveglianza dei lanci
 
@@ -451,10 +455,10 @@ Assicurazione responsabilità civile
 
 una copertura assicurativa di almeno un milione di franchi.
 
-31
-32
 33
 34
+35
+36
 
 Nuovo testo giusta l’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di
 circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
@@ -492,7 +496,7 @@ caso le condizioni d’ammissione e di utilizzazione.
 2 La responsabilità civile verso terzi a terra dev’essere garantita dall’esercente con
 
 una copertura assicurativa di almeno un milione di franchi.
-Art. 14a35
+Art. 14a37
 
 Norme di circolazione
 
@@ -510,7 +514,7 @@ a titolo complementare le disposizioni della presente ordinanza.
 
 2 Agli aeromodelli si applicano le norme di circolazione seguenti:
 
-a.36 dal regolamento di esecuzione (UE) n. 923/2012, esclusivamente le norme
+a.38 dal regolamento di esecuzione (UE) n. 923/2012, esclusivamente le norme
 SERA.3101, 3115, 3120 e 3145;
 b.
 
@@ -518,7 +522,7 @@ a titolo complementare le disposizioni della presente ordinanza.
 
 Sezione 7:
 Aeromobili senza occupanti, di peso inferiore o uguale a 30 kg
-Art. 14b37
+Art. 14b39
 
 Norme di circolazione
 
@@ -527,9 +531,9 @@ Norme di circolazione
 eccezione delle disposizioni sulle quote minime di volo, le norme di circolazione
 seguenti:
 
-35
-36
 37
+38
+39
 
 8
 
@@ -554,7 +558,7 @@ a titolo complementare le disposizioni della presente ordinanza.
 
 2 Agli aeromodelli si applicano le norme di circolazione seguenti:
 
-a.38 dal regolamento di esecuzione (UE) n. 923/2012, esclusivamente le norme
+a.40 dal regolamento di esecuzione (UE) n. 923/2012, esclusivamente le norme
 SERA.3101, 3115, 3120 e 3145;
 b.
 
@@ -573,7 +577,7 @@ b.
 
 ad una distanza inferiore a 3 km dalle piste di un aerodromo civile o militare.
 
-Art. 1639
+Art. 1641
 
 Restrizioni per palloni liberi senza occupanti
 
@@ -612,19 +616,19 @@ d.
 
 i palloni non possono essere legati l’uno all’altro.
 
-Art. 1740
+Art. 1742
 
 Restrizioni per aeromodelli
 
 1 Chi utilizza un aeromodello fino a 30 kg di peso deve mantenere costantemente un
 
-contatto visivo diretto con l’aeromobile e assicurarne la guida in qualsiasi momento.41
+contatto visivo diretto con l’aeromobile e assicurarne la guida in qualsiasi momento.43
 2 È proibito utilizzare aeromodelli il cui peso è compreso tra 0,5 e 30 kg:
 
-38
-39
 40
 41
+42
+43
 
 La correzione del 18 lug. 2017 concerne soltanto il testo francese (RU 2017 3737).
 Nuovo testo giusta il n. I dell’O del DATEC del 10 ago. 2016, in vigore dal 1° gen. 2017
@@ -643,11 +647,11 @@ Aviazione
 
 ad una distanza inferiore a 5 km dalle piste di un aerodromo civile o militare;
 
-b.42 nelle CTR attive, ad un’altezza superiore a 150 m sopra il suolo;
-c.43 ad una distanza inferiore a 100 m dagli assembramenti di persone all’aperto,
+b.44 nelle CTR attive, ad un’altezza superiore a 150 m sopra il suolo;
+c.45 ad una distanza inferiore a 100 m dagli assembramenti di persone all’aperto,
 sempre che non si tratti di manifestazioni aeronautiche pubbliche ai sensi
 dell’articolo 4.
-Art. 1844
+Art. 1846
 
 Eccezioni alle restrizioni
 
@@ -656,13 +660,13 @@ Eccezioni alle restrizioni
 a.
 
 alle restrizioni previste agli articoli 15 lettera b, 16 capoverso 2 e 17 capoverso 2 lettere a e b:
-1. in un aerodromo con servizi della sicurezza aerea: l’organo di controllo
-della circolazione aerea, d’intesa con la direzione dell’aerodromo,
+1.47 in un aerodromo con servizi di controllo del traffico aereo: l’organo di
+controllo del traffico aereo, d’intesa con la direzione dell’aerodromo,
 2. negli altri casi: la direzione dell’aerodromo;
 
 b.
 
-alle restrizioni previste agli articoli 15 lettera a, 16 capoverso 1 e 17 capoversi 1 e 2 lettera c: l’UFAC.45
+alle restrizioni previste agli articoli 15 lettera a, 16 capoverso 1 e 17 capoversi 1 e 2 lettera c: l’UFAC.48
 
 2 Tali eccezioni possono essere autorizzate solamente se gli altri utenti dello spazio
 
@@ -685,10 +689,11 @@ Assicurazione responsabilità civile
 una copertura assicurativa di almeno un milione di franchi.
 2 Tale copertura assicurativa non è necessaria per:
 
-42
-43
 44
 45
+46
+47
+48
 
 10
 
@@ -707,6 +712,8 @@ Introdotta dal n. I dell’O del DATEC del 30 giu. 2014, in vigore dal 1° ago. 
 (RU 2014 2315).
 Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
 (RU 2009 5399).
+Nuovo testo giusta il n. III dell’O del DATEC del 13 set. 2017, in vigore dal 12 ott. 2017
+(RU 2017 5067).
 Nuovo testo giusta il n. I dell’O del DATEC del 10 ago. 2016, in vigore dal 1° gen. 2017
 (RU 2016 2999).
 
@@ -726,7 +733,7 @@ gli aeromodelli il cui peso è inferiore a 0,5 kg.
 
 responsabilità civile.
 
-Sezione 7a:46 Ammissione del tipo di aeromodelli
+Sezione 7a:49 Ammissione del tipo di aeromodelli
 Art. 20a
 
 Ammissione del tipo di aeromodelli
@@ -735,10 +742,10 @@ Ammissione del tipo di aeromodelli
 2 La procedura di ammissione e le esigenze di navigabilità si basano per analogia
 
 sugli articoli 9 capoversi 1 e 2 e 10 dell’ordinanza del DATEC del 18 settembre
-199547 concernente la navigabilità degli aeromobili.
+199550 concernente la navigabilità degli aeromobili.
 
-Sezione 7b:48 Disposizione penale
-Art. 20b49
+Sezione 7b:51 Disposizione penale
+Art. 20b52
 Chi viola uno degli obblighi di cui all’articolo 10 è punito in virtù dell’articolo 91
 capoverso 1 lettera i LNA.
 
@@ -749,20 +756,20 @@ Diritto previgente: abrogazione
 
 Sono abrogate:
 
-46
-47
-48
 49
 50
 51
+52
+53
+54
 
 a.
 
-l’ordinanza del 14 marzo 198850 sugli alianti da pendio e taluni altri aeromobili;
+l’ordinanza del 14 marzo 198853 sugli alianti da pendio e taluni altri aeromobili;
 
 b.
 
-l’ordinanza del 14 marzo 198851 sulle restrizioni applicabili a taluni apparecchi volanti e proiettili.
+l’ordinanza del 14 marzo 198854 sulle restrizioni applicabili a taluni apparecchi volanti e proiettili.
 
 Introdotta dal n. I dell’O del DATEC del 10 ago. 2016, in vigore dal 1° gen. 2017
 (RU 2016 2999).
@@ -782,7 +789,7 @@ Aviazione
 
 Diritto vigente: modifica
 
-…52
+…55
 Art. 23
 
 Disposizione transitoria
@@ -795,7 +802,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-52
+55
 
 12
 
