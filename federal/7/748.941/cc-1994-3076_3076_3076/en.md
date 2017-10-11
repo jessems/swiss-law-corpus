@@ -4,8 +4,8 @@ sr: "748.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Verordnung des UVEK vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien (VLK)"
 lang: "en"
-version: "2017-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20170718/en/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20170718-en-pdf-a.pdf"
+version: "2017-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20171012/en/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20171012-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 DETEC Ordinance
 on Special Category Aircraft
 (OSCA)1
-of 24 November 1994 (Status as of 1 January 2017)
+of 24 November 1994 (Status as of 12 October 2017)
 
 The Federal Department of the Environment, Transport,
 Energy and Communications2 (DETEC),
@@ -107,23 +107,13 @@ Art. 5a12
 References to SERA
 
 The provisions of the Annex to Implementing Regulation (EU) No 923/2012 are
-referred to with the abbreviation “SERA”13 and the relevant number.
+referred to with the abbreviation «SERA»13 and the relevant number.
 
-Section 3
-
-Hang Gliders
-
-Art. 614
-
-Definition
-
-Hang gliders are:
 9
 10
 11
 12
 13
-14
 
 2
 
@@ -136,13 +126,20 @@ Term in accordance with No I of the DETEC Ordinance of 16 Oct. 2009, in force si
 Inserted by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations for
 Aircraft, in force since 15 June 2015 (AS 2015 1643).
 SERA = Standardised European Rules of the Air
-Amended by No I of the DETEC Ordinance of 24 June 2015, in force since 15 July 2015
-(AS 2015 2193).
 
 Special Category Aircraft. DETEC Ordinance
 
+Section 3
+
+Hang Gliders
+
+Art. 614
+
+Definition
+
 748.941
 
+Hang gliders are:
 a.
 
 any aircraft that may be foot-launched, in particular hang gliders and paragliders, provided that immediately after take-off they are used for gliding or
@@ -188,10 +185,22 @@ in the issuing State may apply to the office designated by FOCA to have the lice
 recognised in order that they may carry out training flights and commercial tandem
 hang glider flights in Switzerland, provided that one of the following treaties authorises them to do so:
 
+14
 15
 16
-17
-18
+
+Amended by No I of the DETEC Ordinance of 24 June 2015, in force since 15 July 2015
+(AS 2015 2193).
+Amended by No. I of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
+(AS 2016 2999).
+Inserted by No. 2 of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
+(AS 2016 2999).
+
+3
+
+748.941
+
+Aviation
 
 a.
 
@@ -203,19 +212,6 @@ b.
 
 the Convention of 4 January 196018 on the establishment of the European
 Free Trade Association (EFTA Convention), Annex K.
-
-Amended by No. I of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 2999).
-Inserted by No. 2 of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 2999).
-SR 0.142.112.681
-SR 0.632.31
-
-3
-
-748.941
-
-Aviation
 
 3 Service providers with a licence giving them the right to pursue an economic
 
@@ -251,22 +247,36 @@ ing 150 m above the ground is subject to authorisation from FOCA.
 
 and the DETEC Ordinance of 20 May 201521 on Traffic Regulations for Aircraft
 apply, with the exception of the regulations on minimum altitude.22
+
+17
+18
+19
+20
+21
+22
+
+4
+
+SR 0.142.112.681
+SR 0.632.31
+SR 935.01
+Inserted by No. 2 of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
+(AS 2016 2999).
+SR 748.121.11
+Amended by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations
+for Aircraft, in force since 15 June 2015 (AS 2015 1643).
+
+Special Category Aircraft. DETEC Ordinance
+
 Art. 9
+
+748.941
 
 Flight restrictions
 
 1 The use of hang gliders below a height of 2000 feet above the reference point of an
 
 aerodrome without a control zone (CTR) or with an inactive CTR is prohibited:23
-
-19
-20
-21
-22
-23
-
-4
-
 a.
 
 within a distance of 5 km from the runways of any civil aerodrome intended
@@ -276,30 +286,14 @@ b.
 
 within a distance of 5 km from the runways of any military aerodrome intended for use by aircraft during military flight duty times;
 
-SR 935.01
-Inserted by No. 2 of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 2999).
-SR 748.121.11
-Amended by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations
-for Aircraft, in force since 15 June 2015 (AS 2015 1643).
-Amended by No. I of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 2999).
-
-Special Category Aircraft. DETEC Ordinance
-
-748.941
-
 c.24 within a distance of 2.5 km from the reference point of a helipad.
 2 If safety is guaranteed, exceptions to these restrictions may be authorised:
 
-a.
-
-at aerodromes with air navigation services: by the air traffic control unit in
-agreement with the aerodrome manager;
-
+a.25 at aerodromes with air traffic control services26: by the air traffic control unit
+in agreement with the aerodrome manager;
 b.
 
-at other aerodromes: by the aerodrome manager.25
+at other aerodromes: by the aerodrome manager.27
 
 Art. 10
 
@@ -309,41 +303,41 @@ Third party liability insurance
 
 the hang glider proprietor in a third party liability insurance policy with guaranteed
 cover of at least one million francs.
-1bis The owner of the tandem hang glider must have liability insurance for a guaranteed amount to cover passenger liability claims; the guaranteed amount for commercial flights is at least CHF 5 million, and for other flights, CHF 1 million.26
+1bis The owner of the tandem hang glider must have liability insurance for a guaranteed amount to cover passenger liability claims; the guaranteed amount for commercial flights is at least CHF 5 million, and for other flights, CHF 1 million.28
 2 If the proprietor is resident abroad, a foreign third party liability insurance policy in
 
 his or her name with the same guaranteed cover is sufficient for flights in Switzerland, provided this policy also covers third party claims made in Switzerland.
 3 The pilot must carry the third party liability insurance certificate when flying the
 
 hang glider.
-Art. 10a27
+Art. 10a29
 
 Special provisions for hang gliders with electric motors
 
 1 Hang gliders with electric motors must meet the airworthiness requirements of the
 
 German Federal Aviation Office (LBA) for gravity controlled microlight aircraft of
-types foot-launch UL and trike in its version of 17 March 200528 or an earlier version that was applicable at the time of type certification.
-2 They may only take off from and land at aerodromes.
-3 Authorisation from the aerodrome manager is required for take-off and landing.
-
+23
 24
 25
 26
 27
 28
+29
 
 Amended by No. I of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
 (AS 2016 2999).
+Amended by No. I of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
+(AS 2016 2999).
+Amended by No III of the DETEC Ordinance of 13 Sept. 2017, in force since
+12 Oct. 2017 (AS 2017 5067).
+Footnote of relevance to German and Italian text only.
 Amended by No. I of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
 (AS 2016 2999).
 Inserted by No. 2 of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
 (AS 2016 2999).
 Inserted by No I of the DETEC Ordinance of 24 June 2015, in force since 15 July 2015
 (AS 2015 2193).
-The airworthiness regulations can be obtained for a fee from the German Federal Aviation
-Office or from the publisher acting on its behalf at www.lba.de > A–Z > Gesetze und
-Verordnungen > Nachrichten für Luftfahrer und Luftfahrthandbuch.
 
 5
 
@@ -351,13 +345,17 @@ Verordnungen > Nachrichten für Luftfahrer und Luftfahrthandbuch.
 
 Aviation
 
+types foot-launch UL and trike in its version of 17 March 200530 or an earlier version that was applicable at the time of type certification.
+2 They may only take off from and land at aerodromes.
+3 Authorisation from the aerodrome manager is required for take-off and landing.
+
 Section 4
 
 Manned kites, Paragliders and Tethered Balloons
 
 Art. 11
 
-Authorisation requirement and third party liability insurance29
+Authorisation requirement and third party liability insurance31
 
 1 Manned kites, paragliders and tethered balloons may only be flown with authorisa-
 
@@ -367,7 +365,7 @@ operating conditions on a case-by-case basis.
 
 the aircraft proprietor in a third party liability insurance policy with guaranteed
 cover of at least one million francs.
-Art. 11a30
+Art. 11a32
 
 Traffic regulations
 
@@ -386,13 +384,36 @@ Section 5
 
 Parachutes
 
-Art. 1231
+Art. 1233
 
 Traffic regulations
 
 Parachute jumps are subject to the regulations contained SERA.3101, 3115, 3125,
 3145, 3201 und 3205.
-Art. 12a32
+
+30
+
+31
+32
+33
+
+6
+
+The airworthiness regulations can be obtained for a fee from the German Federal Aviation
+Office or from the publisher acting on its behalf at www.lba.de > A–Z > Gesetze und
+Verordnungen > Nachrichten für Luftfahrer und Luftfahrthandbuch.
+Amended by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations
+for Aircraft, in force since 15 June 2015 (AS 2015 1643).
+Inserted by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations for
+Aircraft, in force since 15 June 2015 (AS 2015 1643).
+Amended by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations
+for Aircraft, in force since 15 June 2015 (AS 2015 1643).
+
+Special Category Aircraft. DETEC Ordinance
+
+Art. 12a34
+
+748.941
 
 Authorisation requirement
 
@@ -401,29 +422,8 @@ Authorisation requirement
 und D require authorisation.
 2 Authorisation is granted by the competent air traffic control unit or, if there is no
 
-such unit at the aerodrome, by the aerodrome manager.
-
-29
-30
-31
-32
-
-6
-
-Amended by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations
-for Aircraft, in force since 15 June 2015 (AS 2015 1643).
-Inserted by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations for
-Aircraft, in force since 15 June 2015 (AS 2015 1643).
-Amended by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations
-for Aircraft, in force since 15 June 2015 (AS 2015 1643).
-Inserted by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations for
-Aircraft, in force since 15 June 2015 (AS 2015 1643).
-
-Special Category Aircraft. DETEC Ordinance
-
-Art. 12b33
-
-748.941
+such unit at the aerodrome, by the aerodrome manager.35
+Art. 12b36
 
 Landing area for parachute jumps outside aerodromes
 
@@ -438,7 +438,7 @@ of the land.
 
 settlements or on public waters are only permitted with the consent of the competent
 police authorities.
-Art. 12c34
+Art. 12c37
 
 Jump supervision
 
@@ -460,6 +460,26 @@ party liability claims made by the third parties on the ground must also cover t
 of the parachute.
 3 The third party liability insurance certificate must be carried when jumping.
 
+34
+35
+36
+37
+
+Inserted by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations for
+Aircraft, in force since 15 June 2015 (AS 2015 1643).
+Amended by No III of the DETEC Ordinance of 13 Sept. 2017, in force since
+12 Oct. 2017 (AS 2017 5067).
+Inserted by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations for
+Aircraft, in force since 15 June 2015 (AS 2015 1643).
+Inserted by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations for
+Aircraft, in force since 15 June 2015 (AS 2015 1643).
+
+7
+
+748.941
+
+Aviation
+
 Section 6
 
 Unmanned Aircraft weighing over 30 kg
@@ -476,21 +496,7 @@ with authorisation from FOCA. The FOCA shall specify the requirements for author
 
 the aircraft proprietor in a third party liability insurance policy with guaranteed
 cover of at least one million francs.
-
-33
-34
-
-Inserted by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations for
-Aircraft, in force since 15 June 2015 (AS 2015 1643).
-Inserted by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations for
-Aircraft, in force since 15 June 2015 (AS 2015 1643).
-
-7
-
-748.941
-Art. 14a35
-
-Aviation
+Art. 14a38
 
 Traffic regulations
 
@@ -508,11 +514,8 @@ the regulations contained in this Ordinance, where applicable.
 
 2 The following traffic regulations apply to model aircraft:
 
-a.
-
-of those contained in Implementing Regulation (EU) No 923/2012, only
+a.39 of those contained in Implementing Regulation (EU) No 923/2012, only
 SERA.3101, 3115, 3120 und 3145;
-
 b.
 
 the regulations contained in this Ordinance, where applicable.
@@ -521,7 +524,7 @@ Section 7
 
 Unmanned aircraft weighing up to 30 kg
 
-Art. 14b36
+Art. 14b40
 
 Traffic regulations
 
@@ -539,12 +542,27 @@ the regulations contained in this Ordinance, where applicable.
 
 2 The following traffic regulations apply to model aircraft:
 
-a.
-
-of those contained in Implementing Regulation (EU) No 923/2012, only
+a.41 of those contained in Implementing Regulation (EU) No 923/2012, only
 SERA.3101, 3115, 3120 und 3145;
+38
+39
+40
+41
+
+8
+
+Inserted by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations for
+Aircraft, in force since 15 June 2015 (AS 2015 1643).
+The correction of 18 July 2017 relates to the French text only (AS 2017 3737).
+Inserted by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations for
+Aircraft, in force since 15 June 2015 (AS 2015 1643).
+The correction of 18 July 2017 relates to the French text only (AS 2017 3737).
+
+Special Category Aircraft. DETEC Ordinance
 
 b.
+
+748.941
 
 the regulations contained in this Ordinance, where applicable.
 
@@ -561,25 +579,11 @@ b.
 
 within a distance of 3 km from the runways of any civil or military aerodrome.
 
-Art. 1637
+Art. 1642
 
 Restrictions on free-flying balloons
 
 1 It is prohibited to release free-flying balloons:
-35
-36
-37
-
-8
-
-Inserted by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations for
-Aircraft, in force since 15 June 2015 (AS 2015 1643).
-Inserted by Annex 2 of the DETEC Ordinance of 20 May 2015 on Traffic Regulations for
-Aircraft, in force since 15 June 2015 (AS 2015 1643).
-Amended by No. I of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 2999).
-
-Special Category Aircraft. DETEC Ordinance
 
 a.
 
@@ -592,8 +596,6 @@ carrying a load exceeding 2 kg; or
 c.
 
 with a volume exceeding 30 m3.
-
-748.941
 
 2 The following restrictions apply within a distance of 5 km from the runways of any
 
@@ -615,24 +617,45 @@ d.
 
 The balloons may not be tied together.
 
-Art. 1738
+Art. 1743
 
 Restrictions on model aircraft
 
 1 Any person who flies a model aircraft weighing up to 30 kg must always maintain
 
-direct eye contact with the aircraft and must be able to steer it at all times.39
+direct eye contact with the aircraft and must be able to steer it at all times.44
 2 Flying model aircraft weighing between 0.5 and 30 kg is prohibited:
 
 a.
 
 within a distance of 5 km from the runways of any civil or military aerodrome;
 
-b.40 in active CTRs, if the aircraft may exceed an altitude of 150 m above the
+b.45 in active CTRs, if the aircraft may exceed an altitude of 150 m above the
 ground;
-c.41 within a radius of 100 metres from groups of people in the open, unless the
+
+42
+43
+44
+45
+
+Amended by No. I of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
+(AS 2016 2999).
+Amended by No I of the DETEC Ordinance of 16 Oct. 2009, in force since 1 Dec. 2009
+(AS 2009 5399).
+Amended by No. I of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
+(AS 2016 2999).
+Amended by No. I of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
+(AS 2016 2999).
+
+9
+
+748.941
+
+Aviation
+
+c.46 within a radius of 100 metres from groups of people in the open, unless the
 flight takes place at a public air show under Article 4.
-Art. 1842
+Art. 1847
 
 Exceptions to the restrictions
 
@@ -640,37 +663,15 @@ Exceptions to the restrictions
 
 a.
 
-38
-39
-40
-41
-42
-
 restrictions under Articles 15 letter b, 16 paragraph 2 and 17 paragraph 2:
 letters a and b;
-1. at aerodromes with air navigation services: by the air traffic control unit
-in agreement with the aerodrome manager,
+1.48 at aerodromes with air traffic control services: by the air traffic control
+unit in agreement with the aerodrome manager,
 2. at other aerodromes: by the aerodrome manager;
 
-Amended by No I of the DETEC Ordinance of 16 Oct. 2009, in force since 1 Dec. 2009
-(AS 2009 5399).
-Amended by No. I of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 2999).
-Amended by No. I of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 2999).
-Inserted by No I of the DETEC Ordinance of 30 June 2014, in force since 1 Aug. 2014
-(AS 2014 2315).
-Amended by No I of the DETEC Ordinance of 16 Oct. 2009, in force since 1 Dec. 2009
-(AS 2009 5399).
-
-9
-
-748.941
 b.
 
-Aviation
-
-restrictions under Articles 15 letter a, 16 paragraph 1 CTR: by FOCA.43
+restrictions under Articles 15 letter a, 16 paragraph 1 CTR: by FOCA.49
 
 2 Such exceptions may only be authorised if the other users of the airspace and third
 
@@ -694,6 +695,13 @@ the proprietor in a third party liability insurance policy with guaranteed cover
 least one million francs.
 2 Cover for third party liability claims is not required for:
 
+46
+47
+48
+49
+
+10
+
 a.
 
 manned kites and paragliders that weigh less than 1.0 kg and that have a
@@ -713,36 +721,32 @@ d.
 
 model aircraft that weigh less than 0.5 kg.
 
-3 The third party liability insurance certificate must be carried when the aircraft are
-
-in operation.
-
-Section 7a44 Type-Certificate for Model Aircraft
-Art. 20a
-1 Type-certificates for model aircraft may be requested from the FOCA.
-2 The licensing procedure and airworthiness requirements are governed by Articles 9
-
-paragraphs 1 and 2, and 10 of the DETEC Ordinance of 18 September 199545 on
-Airworthiness of Aircraft.
-
-43
-44
-45
-
-10
-
+Inserted by No I of the DETEC Ordinance of 30 June 2014, in force since 1 Aug. 2014
+(AS 2014 2315).
+Amended by No I of the DETEC Ordinance of 16 Oct. 2009, in force since 1 Dec. 2009
+(AS 2009 5399).
+Amended by No III of the DETEC Ordinance of 13 Sept. 2017, in force since
+12 Oct. 2017 (AS 2017 5067).
 Amended by No. I of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
 (AS 2016 2999).
-Inserted by No I of the DETEC Ordinance of 4 10 Aug. 2016, in force since 1 Jan. 2017
-(AS 2016 2999).
-SR 748.215.1
 
 Special Category Aircraft. DETEC Ordinance
 
 748.941
 
-Section 7b46 Criminal Provisions
-Art. 20b47
+3 The third party liability insurance certificate must be carried when the aircraft are
+in operation.
+
+Section 7a50 Type-Certificate for Model Aircraft
+Art. 20a
+1 Type-certificates for model aircraft may be requested from the FOCA.
+2 The licensing procedure and airworthiness requirements are governed by Articles 9
+
+paragraphs 1 and 2, and 10 of the DETEC Ordinance of 18 September 199551 on
+Airworthiness of Aircraft.
+
+Section 7b52 Criminal Provisions
+Art. 20b53
 Any person who fails to comply with an obligation under Article 10 is liable to the
 penalties set out in Article 91 paragraph 1 letter i CAA.
 
@@ -757,19 +761,43 @@ Repeal of current legislation
 The following are repealed:
 a.
 
-the Hang Glider Ordinance of 14 March 198848;
+the Hang Glider Ordinance of 14 March 198854;
 
 b.
 
-the Ordinance of 14 March 198849 on Restrictions on Certain Aircraft and
+the Ordinance of 14 March 198855 on Restrictions on Certain Aircraft and
 Projectiles.
 
 Art. 22
 
 Amendment of current legislation
 
-…50
+…56
+
+50
+51
+52
+53
+54
+55
+56
+
+Inserted by No I of the DETEC Ordinance of 10 Aug. 2016, in force since 1 Jan. 2017
+(AS 2016 2999).
+SR 748.215.1
+Originally: Section 7a. Inserted by No. I 8 of the DETEC Ordinance of 4 March 2011, in
+force since 1 April 2011 (AS 2011 1155).
+Originally: Art. 20a.
+[AS 1988 549]
+[AS 1988 554, 1992 548 No II 2]
+The amendments may be consulted under AS 1994 3076.
+
+11
+
+748.941
 Art. 23
+
+Aviation
 
 Transitional provision
 
@@ -781,23 +809,4 @@ Commencement
 
 This Ordinance comes into force on 1 January 1995.
 
-46
-47
-48
-49
-50
-
-Originally: Section 7a. Inserted by No. I 8 of the DETEC Ordinance of 4 March 2011, in
-force since 1 April 2011 (AS 2011 1155).
-Originally: Art. 20a.
-[AS 1988 549]
-[AS 1988 554, 1992 548 No II 2]
-The amendments may be consulted under AS 1994 3076.
-
-11
-
-748.941
-
 12
-
-Aviation

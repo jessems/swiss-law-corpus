@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Verordnung des UVEK vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien (VLK)"
 short: "VLK"
 lang: "de"
-version: "2017-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20170718/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20170718-de-pdf-a.pdf"
+version: "2017-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20171012/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20171012-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des UVEK
 748.941
 
 (VLK)1
-vom 24. November 1994 (Stand am 18. Juli 2017)
+vom 24. November 1994 (Stand am 12. Oktober 2017)
 
 Das Eidgenössische Departement für Umwelt, Verkehr,
 Energie und Kommunikation2 (UVEK),
@@ -171,7 +171,11 @@ Ausländischer Ausweis
 
 BAZL bezeichneten Stelle die Anerkennung des Ausweises zur Durchführung von
 gelegentlichen, nicht gewerbsmässigen Hängegleiterflügen mit oder ohne Begleitperson beantragen.
+2 Der Inhaber oder die Inhaberin eines ausländischen Ausweises, der im Ausstel-
 
+lungsstaat zur Ausübung einer wirtschaftlichen Tätigkeit berechtigt, kann bei der
+vom BAZL bezeichneten Stelle die Anerkennung des Ausweises zur Durchführung
+von Ausbildungsflügen und gewerblichen Biplace-Hängegleiterflügen in der
 14
 15
 16
@@ -189,11 +193,6 @@ Eingefügt durch Ziff. I der V des UVEK vom 10. Aug. 2016, in Kraft seit 1. Jan.
 
 Luftfahrt
 
-2 Der Inhaber oder die Inhaberin eines ausländischen Ausweises, der im Ausstel-
-
-lungsstaat zur Ausübung einer wirtschaftlichen Tätigkeit berechtigt, kann bei der
-vom BAZL bezeichneten Stelle die Anerkennung des Ausweises zur Durchführung
-von Ausbildungsflügen und gewerblichen Biplace-Hängegleiterflügen in der
 Schweiz beantragen, sofern einer der folgenden Staatsverträge sie oder ihn dazu
 berechtigt:
 a.
@@ -237,11 +236,15 @@ vorbehalten.
 5 Für das Schleppen von Hängegleitern mit Winden, Fahrzeugen oder Schiffen in
 
 eine Höhe von mehr als 150 m über Grund ist eine Bewilligung des BAZL erforderlich.
+6 Im Übrigen sind die für Segelflugzeuge geltenden Vorschriften der Verordnung
+
+(EU) Nr. 923/2012 und der Verordnung des UVEK vom 20. Mai 201521 über die
 
 17
 18
 19
 20
+21
 
 4
 
@@ -250,14 +253,12 @@ SR 0.632.31
 SR 935.01
 Eingefügt durch Ziff. I der V des UVEK vom 10. Aug. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 2999).
+SR 748.121.11
 
 Luftfahrzeuge besonderer Kategorien. V des UVEK
 
 748.941
 
-6 Im Übrigen sind die für Segelflugzeuge geltenden Vorschriften der Verordnung
-
-(EU) Nr. 923/2012 und der Verordnung des UVEK vom 20. Mai 201521 über die
 Verkehrsregeln für Luftfahrzeuge anwendbar; ausgenommen sind die Vorschriften
 über die Mindestflughöhen.22
 Art. 9
@@ -283,40 +284,38 @@ Helikopterflugplatzes.
 2 Ist die Sicherheit gewährleistet, so können Ausnahmen von diesen Einschränkun-
 
 gen bewilligt werden:
-a.
-
-bei Flugplätzen mit Flugsicherungsdiensten: von der Flugverkehrsleitstelle
-im Einvernehmen mit dem Flugplatzleiter;
-
+a.25 bei Flugplätzen mit Flugverkehrskontrolldiensten26: von der Flugverkehrskontrollstelle im Einvernehmen mit dem Flugplatzleiter;
 b.
-
-bei den übrigen Flugplätzen: vom Flugplatzleiter.25
-
 Art. 10
 
+bei den übrigen Flugplätzen: vom Flugplatzleiter.27
 Haftpflichtversicherung
 
 1 Die Haftpflichtansprüche von Dritten auf der Erde sind vom Halter oder von der
 
 Halterin durch eine Haftpflichtversicherung mit einer Garantiesumme von mindestens 1 Million Franken sicherzustellen.
 1bis Die Haftpflichtansprüche von Passagieren sind vom Halter oder von der Halterin
-eines Biplace-Hängegleiters durch eine Haftpflichtversicherung mit einer Garantiesumme sicherzustellen; für gewerbsmässige Flüge beträgt die Garantiesumme mindestens 5 Millionen Franken, für die übrigen Flüge 1 Million Franken.26
-2 Hat der Halter oder die Halterin im Ausland Wohnsitz, so genügt für Flüge in der
+eines Biplace-Hängegleiters durch eine Haftpflichtversicherung mit einer Garantiesumme sicherzustellen; für gewerbsmässige Flüge beträgt die Garantiesumme mindestens 5 Millionen Franken, für die übrigen Flüge 1 Million Franken.28
 
-Schweiz eine im Ausland auf seinen oder ihren Namen abgeschlossene Haftpflicht21
 22
 23
 24
 25
 26
 
-SR 748.121.11
+27
+28
+
 Fassung gemäss Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
 für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
 Fassung gemäss Ziff. I der V des UVEK vom 10. Aug. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 2999).
 Fassung gemäss Ziff. I der V des UVEK vom 10. Aug. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 2999).
+Fassung gemäss Ziff. III der V des UVEK vom 13. Sept. 2017, in Kraft seit 12. Okt. 2017
+(AS 2017 5067).
+Der «Flugverkehrskontrolldienst» nach dieser Verordnung und nach der Durchführungsverordnung (EU) Nr. 923/2012 entspricht dem «Flugverkehrsleitdienst» nach Artikel 1
+Buchstabe a und Anhang 1 Ziffer 1 der Verordnung vom 18. Dez. 1995 über den Flugsicherungsdienst (SR 748.132.1).
 Fassung gemäss Ziff. I der V des UVEK vom 10. Aug. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 2999).
 Eingefügt durch Ziff. I der V des UVEK vom 10. Aug. 2016, in Kraft seit 1. Jan. 2017
@@ -328,18 +327,20 @@ Eingefügt durch Ziff. I der V des UVEK vom 10. Aug. 2016, in Kraft seit 1. Jan.
 
 Luftfahrt
 
-versicherung mit gleicher Garantiesumme, sofern diese Versicherung auch in der
+2 Hat der Halter oder die Halterin im Ausland Wohnsitz, so genügt für Flüge in der
+
+Schweiz eine im Ausland auf seinen oder ihren Namen abgeschlossene Haftpflichtversicherung mit gleicher Garantiesumme, sofern diese Versicherung auch in der
 Schweiz Ansprüche von Dritten deckt.
 3 Der Haftpflichtversicherungsnachweis ist beim Betrieb des Hängegleiters mitzu-
 
 führen.
-Art. 10a27
+Art. 10a29
 
 Sonderbestimmungen für Hängegleiter mit elektrischem Antrieb
 
 1 Hängegleiter mit elektrischem Antrieb müssen den Lufttüchtigkeitsanforderungen
 
-des deutschen Luftfahrtbundesamtes (LBA) für schwerkraftgesteuerte Ultraleichtflugzeuge der Bauart Fussstart-UL und Trike in der Fassung vom 17. März 200528
+des deutschen Luftfahrtbundesamtes (LBA) für schwerkraftgesteuerte Ultraleichtflugzeuge der Bauart Fussstart-UL und Trike in der Fassung vom 17. März 200530
 oder in einer früheren, zum Zeitpunkt der Musterzulassung geltenden Fassung
 entsprechen.
 2 Sie dürfen nur auf Flugfeldern abfliegen und landen.
@@ -350,7 +351,7 @@ derlich.
 4. Abschnitt: Drachen, Drachenfallschirme und Fesselballone
 Art. 11
 
-Bewilligungspflicht und Haftpflichtversicherung29
+Bewilligungspflicht und Haftpflichtversicherung31
 
 1 Drachen, Drachenfallschirme und Fesselballone dürfen nur mit Bewilligung des
 
@@ -359,18 +360,18 @@ Betriebsbedingungen im Einzelfall fest.
 2 Die Haftpflichtansprüche von Dritten auf der Erde sind vom Halter oder von der
 
 Halterin durch eine Haftpflichtversicherung mit einer Garantiesumme von mindestens 1 Million Franken sicherzustellen.
-Art. 11a30
+Art. 11a32
 
 Verkehrsregeln
 
 Mit Ausnahme der Vorschriften über die Mindestflughöhen gelten für Drachen,
 Drachenfallschirme und Fesselballone folgende Verkehrsregeln:
 
-27
-28
-
 29
 30
+
+31
+32
 
 6
 
@@ -398,23 +399,23 @@ Luftfahrzeuge besonderer Kategorien. V des UVEK
 748.941
 
 5. Abschnitt: Fallschirme
-Art. 1231
+Art. 1233
 
 Verkehrsregeln
 
 Für Fallschirmabsprünge sind die Bestimmungen SERA.3101, 3115, 3125, 3145,
 3201 und 3205 anwendbar.
-Art. 12a32
+Art. 12a34
 
 Bewilligungspflicht
 
 1 Fallschirmabsprünge über und in der Nähe von Flugplätzen sowie in den Lufträu-
 
 men der Klassen C und D bedürfen einer Bewilligung.
-2 Die Bewilligung wird von der zuständigen Flugverkehrsleitstelle oder, wenn auf
+2 Die Bewilligung wird von der zuständigen Flugverkehrskontrollstelle oder, wenn
 
-einem Flugplatz keine solche vorhanden ist, vom Flugplatzleiter erteilt.
-Art. 12b33
+auf einem Flugplatz keine solche vorhanden ist, vom Flugplatzleiter erteilt.35
+Art. 12b36
 
 Landeplatz bei Fallschirmabsprüngen ausserhalb von Flugplätzen
 
@@ -434,7 +435,7 @@ Berechtigten einzuholen.
 
 Zonen von Ortschaften sowie auf öffentlichen Gewässern sind nur im Einvernehmen
 mit den zuständigen Polizeiorganen erlaubt.
-Art. 12c34
+Art. 12c37
 
 Absprungleitung
 
@@ -448,15 +449,18 @@ Leiters oder einer verantwortlichen Leiterin durchzuführen.
 Boden aus mittels Funk oder Signalen bestätigt hat, dass der benötigte Luftraum frei
 von Luftfahrzeugen ist.
 
-31
-32
 33
 34
+35
+36
+37
 
 Fassung gemäss Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
 für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
 Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
 für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
+Fassung gemäss Ziff. III der V des UVEK vom 13. Sept. 2017, in Kraft seit 12. Okt. 2017
+(AS 2017 5067).
 Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
 für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
 Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
@@ -491,7 +495,7 @@ dürfen nur mit Bewilligung des BAZL eingesetzt werden. Das BAZL legt die Zulass
 2 Die Haftpflichtansprüche von Dritten auf der Erde sind vom Halter oder von der
 
 Halterin durch eine Haftpflichtversicherung mit einer Garantiesumme von mindestens 1 Million Franken sicherzustellen.
-Art. 14a35
+Art. 14a38
 
 Verkehrsregeln
 
@@ -509,11 +513,11 @@ ergänzend diejenigen nach der vorliegenden Verordnung.
 
 2 Für Modellluftfahrzeuge gelten folgende Verkehrsregeln:
 
-a.36 von denjenigen der Durchführungsverordnung (EU) Nr. 923/2012 ausschliesslich SERA.3101, 3115, 3120 und 3145;
+a.39 von denjenigen der Durchführungsverordnung (EU) Nr. 923/2012 ausschliesslich SERA.3101, 3115, 3120 und 3145;
 b.
 
-35
-36
+38
+39
 
 8
 
@@ -528,7 +532,7 @@ Luftfahrzeuge besonderer Kategorien. V des UVEK
 748.941
 
 7. Abschnitt: Unbemannte Luftfahrzeuge bis 30 kg Gewicht
-Art. 14b37
+Art. 14b40
 
 Verkehrsregeln
 
@@ -546,7 +550,7 @@ ergänzend diejenigen der vorliegenden Verordnung.
 
 2 Für Modelluftfahrzeuge gelten folgende Verkehrsregeln:
 
-a.38 von denjenigen der Durchführungsverordnung (EU) Nr. 923/2012 ausschliesslich SERA.3101, 3115, 3120 und 3145;
+a.41 von denjenigen der Durchführungsverordnung (EU) Nr. 923/2012 ausschliesslich SERA.3101, 3115, 3120 und 3145;
 b.
 
 ergänzenden diejenigen nach der vorliegenden Verordnung.
@@ -566,7 +570,7 @@ b.
 in einem Abstand von weniger als 3 km von den Pisten eines zivilen oder
 militärischen Flugplatzes.
 
-Art. 1639
+Art. 1642
 
 Einschränkungen für Freiballone
 
@@ -588,9 +592,9 @@ mit mehr als 30 m3 Inhalt.
 
 rischen Flugplatzes gelten zusätzlich folgende Einschränkungen:
 
-37
-38
-39
+40
+41
+42
 
 a.
 
@@ -617,7 +621,7 @@ Fassung gemäss Ziff. I der V des UVEK vom 10. Aug. 2016, in Kraft seit 1. Jan. 
 9
 
 748.941
-Art. 1740
+Art. 1743
 
 Luftfahrt
 
@@ -625,7 +629,7 @@ Einschränkungen für Modelluftfahrzeuge
 
 1 Wer ein Modellluftfahrzeug mit einem Gewicht bis 30 kg betreibt, muss stets
 
-direkten Augenkontakt zum Luftfahrzeug halten und jederzeit die Steuerung gewährleisten können.41
+direkten Augenkontakt zum Luftfahrzeug halten und jederzeit die Steuerung gewährleisten können.44
 2 Der Betrieb von Modelluftfahrzeugen mit einem Gewicht zwischen 0,5 und 30 kg
 
 ist untersagt:
@@ -634,12 +638,12 @@ a.
 in einem Abstand von weniger als 5 km von den Pisten eines zivilen oder
 militärischen Flugplatzes;
 
-b.42 in aktiven CTR, sofern dabei eine Höhe von 150 m über Grund überstiegen
+b.45 in aktiven CTR, sofern dabei eine Höhe von 150 m über Grund überstiegen
 wird;
-c.43 im Umkreis von weniger als 100 Metern um Menschenansammlungen im
+c.46 im Umkreis von weniger als 100 Metern um Menschenansammlungen im
 Freien, es sei denn, es handle sich um öffentliche Flugveranstaltungen nach
 Artikel 4.
-Art. 1844
+Art. 1847
 
 Ausnahmen von den Einschränkungen
 
@@ -649,32 +653,26 @@ a.
 
 von den Einschränkungen nach den Artikeln 15 Buchstabe b, 16 Absatz 2
 und 17 Absatz 2 Buchstaben a und b:
-1. bei Flugplätzen mit Flugsicherungsdiensten: von der Flugverkehrsleitstelle im Einvernehmen mit dem Flugplatzleiter,
+1.48 bei Flugplätzen mit Flugverkehrskontrolldiensten: von der Flugverkehrskontrollstelle im Einvernehmen mit dem Flugplatzleiter,
 2. bei den übrigen Flugplätzen: vom Flugplatzleiter;
 
 b.
 
 von den Einschränkungen nach den Artikeln 15 Buchstabe a, 16 Absatz 1
-und 17 Absätze 1 und 2 Buchstabe c: vom BAZL.45
+und 17 Absätze 1 und 2 Buchstabe c: vom BAZL.49
 
 2 Solche Ausnahmen dürfen nur bewilligt werden, wenn die übrigen Benützerinnen
 
 und Benützer des Luftraums sowie Dritte am Boden nicht gefährdet werden.
 3 Die Bewilligung kann mit Auflagen verbunden werden.
 
-Art. 19
-
-Kantonale Vorschriften
-
-Die Kantone können für unbemannte Luftfahrzeuge mit einem Gewicht von weniger
-als 30 kg Vorschriften zur Verminderung der Umweltbelastung und der Gefährdung
-von Personen und Sachen auf der Erde erlassen (Art. 51 Abs. 3 LFG).
-40
-41
-42
 43
 44
 45
+46
+47
+48
+49
 
 10
 
@@ -688,14 +686,23 @@ Eingefügt durch Ziff. I der V des UVEK vom 30. Juni 2014, in Kraft seit 1. Aug.
 (AS 2014 2315).
 Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
 (AS 2009 5399).
+Fassung gemäss Ziff. III der V des UVEK vom 13. Sept. 2017, in Kraft seit 12. Okt. 2017
+(AS 2017 5067).
 Fassung gemäss Ziff. I der V des UVEK vom 10. Aug. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 2999).
 
 Luftfahrzeuge besonderer Kategorien. V des UVEK
 
-Art. 20
+Art. 19
 
 748.941
+
+Kantonale Vorschriften
+
+Die Kantone können für unbemannte Luftfahrzeuge mit einem Gewicht von weniger
+als 30 kg Vorschriften zur Verminderung der Umweltbelastung und der Gefährdung
+von Personen und Sachen auf der Erde erlassen (Art. 51 Abs. 3 LFG).
+Art. 20
 
 Haftpflichtversicherung
 
@@ -725,24 +732,23 @@ Modelluftfahrzeuge mit einem Gewicht von weniger als 0,5 kg.
 
 3 Der Haftpflichtversicherungsnachweis ist beim Betrieb mitzuführen.
 
-7a. Abschnitt:46 Musterzulassung von Modelluftfahrzeugen
+7a. Abschnitt:50 Musterzulassung von Modelluftfahrzeugen
 Art. 20a
 1 Für Modellluftfahrzeuge kann eine Musterzulassung beim BAZL beantragt wer-
 
 den.
 2 Das Zulassungsverfahren und die Lufttüchtigkeitsanforderungen richten sich nach
 
-den Artikeln 9 Absätze 1 und 2 sowie 10 der Verordnung des UVEK vom 18. September 199547 über die Lufttüchtigkeit von Luftfahrzeugen.
+den Artikeln 9 Absätze 1 und 2 sowie 10 der Verordnung des UVEK vom 18. September 199551 über die Lufttüchtigkeit von Luftfahrzeugen.
 
-7b. Abschnitt:48 Strafbestimmung
-Art. 20b49
+7b. Abschnitt:52 Strafbestimmung
+Art. 20b53
 Wer eine Pflicht nach Artikel 10 verletzt, wird nach Artikel 91 Absatz 1 Buchstabe i
 LFG bestraft.
-
-46
-47
-48
-49
+50
+51
+52
+53
 
 Eingefügt durch Ziff. I der V des UVEK vom 10. Aug. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 2999).
@@ -765,18 +771,18 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Hängegleiterverordnung vom 14. März 198850;
+die Hängegleiterverordnung vom 14. März 198854;
 
 b.
 
-die Verordnung vom 14. März 198851 über Einschränkungen für bestimmte
+die Verordnung vom 14. März 198855 über Einschränkungen für bestimmte
 Fluggeräte und Flugkörper.
 
 Art. 22
 
 Änderung bisherigen Rechts
 
-…52
+…56
 Art. 23
 
 Übergangsbestimmung
@@ -789,9 +795,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-50
-51
-52
+54
+55
+56
 
 12
 

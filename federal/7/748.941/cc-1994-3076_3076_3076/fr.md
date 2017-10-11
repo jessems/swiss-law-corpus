@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Ordonnance du DETEC du 24 novembre 1994 sur les aéronefs de catégories spéciales (OACS)"
 short: "OACS"
 lang: "fr"
-version: "2017-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20170718/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20170718-fr-pdf-a.pdf"
+version: "2017-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20171012/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20171012-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les aéronefs de catégories spéciales
 748.941
 
 (OACS)1
-du 24 novembre 1994 (Etat le 18 juillet 2017)
+du 24 novembre 1994 (Etat le 12 octobre 2017)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC)2,
@@ -307,17 +307,13 @@ pour hélicoptères.
 2 Des exceptions à ces restrictions peuvent être autorisées dans la mesure où elles
 
 sont admissibles du point de vue de la sécurité:
-a.
-
-par l’organe du contrôle de la circulation aérienne, en accord avec le chef
-d’aérodrome, pour les aérodromes avec services de la navigation aérienne;
-
+a.25 par l’organe du contrôle de la circulation aérienne, en accord avec le chef
+d’aérodrome, pour les aérodromes avec services du contrôle de la circulation
+aérienne;
 b.
-
-par le chef d’aérodrome pour les autres aérodromes.25
-
 Art. 10
 
+par le chef d’aérodrome pour les autres aérodromes.26
 Assurance responsabilité civile
 
 1 Afin de garantir les prétentions des tiers au sol, l’exploitant doit conclure une assu-
@@ -327,7 +323,7 @@ rance responsabilité civile d’une somme d’un million de francs au moins.
 
 biplace doit conclure une assurance responsabilité civile d’une somme de cinq
 millions de francs au moins pour les vols commerciaux et d’une somme d’un million
-de francs au moins pour les vols non commerciaux.26
+de francs au moins pour les vols non commerciaux.27
 2 Si l’exploitant est domicilié à l’étranger, il lui suffit, pour effectuer des vols en
 
 Suisse, d’être couvert par une assurance responsabilité civile conclue à l’étranger à
@@ -340,11 +336,14 @@ responsabilité civile.
 24
 25
 26
+27
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 10 août 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 2999).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 10 août 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 2999).
+Nouvelle teneur selon le ch. III de l’O du DETEC du 13 sept. 2017, en vigueur depuis le
+12 oct. 2017 (RO 2017 5067).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 10 août 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 2999).
 Introduit par le ch. I de l’O du DETEC du 10 août 2016, en vigueur depuis le
@@ -353,7 +352,7 @@ Introduit par le ch. I de l’O du DETEC du 10 août 2016, en vigueur depuis le
 5
 
 748.941
-Art. 10a27
+Art. 10a28
 
 Aviation
 
@@ -366,7 +365,7 @@ navigabilité du 17 mars 2005 établies par l’autorité aéronautique allemand
 avions ultra-légers dirigés par déplacement du centre de gravité de type ultra-léger à
 décollage au pas de course et ultra-léger pendulaire (Luftfahrtbundesamt, LBA:
 Lufttüchtigkeitsanforderungen für schwerkraftgesteuerte Ultraleichtflugzeuge der
-Bauart Fussstart-UL und Trike28) ou à une version antérieure de ces exigences en
+Bauart Fussstart-UL und Trike29) ou à une version antérieure de ces exigences en
 vigueur au moment de la certification du type.
 2 Ils ne sont autorisés à atterrir et à décoller que sur des champs d’aviation.
 3 Le décollage et l’atterrissage requièrent une autorisation du chef d’aérodrome.
@@ -377,7 +376,7 @@ Cerfs-volants, parachutes ascensionnels et ballons captifs
 
 Art. 11
 
-Autorisation et assurance responsabilité civile29
+Autorisation et assurance responsabilité civile30
 
 1 L’utilisation de cerfs-volants, de parachutes ascensionnels et de ballons captifs
 
@@ -386,18 +385,18 @@ d’admission et d’utilisation.
 2 Afin de garantir les prétentions des tiers au sol, l’exploitant doit conclure une assu-
 
 rance responsabilité civile d’une somme d’un million de francs au moins.
-Art. 11a30
+Art. 11a31
 
 Règles de l’air
 
 Les règles de l’air suivantes s’appliquent aux cerfs-volants, parachutes ascensionnels
 et ballons captifs, sauf en ce qui concerne les prescriptions sur les hauteurs minimales de vol:
 
-27
 28
-
 29
+
 30
+31
 
 6
 
@@ -426,7 +425,7 @@ Section 5
 
 Parachutes
 
-Art. 1231
+Art. 1232
 
 Règles de l’air
 
@@ -434,7 +433,7 @@ Règles de l’air
 
 Les règles SERA.3101, 3115, 3125, 3145, 3201 et 3205 sont applicables aux sauts
 en parachute.
-Art. 12a32
+Art. 12a33
 
 Obligation de solliciter une autorisation
 
@@ -446,7 +445,7 @@ espaces aériens des classes C et D requièrent une autorisation.
 2 L’autorisation est délivrée par l’organe compétent du contrôle de la circulation
 
 aérienne ou, si celui-ci fait défaut, par le chef d’aérodrome.
-Art. 12b33
+Art. 12b34
 
 Place d’atterrissage lors de sauts en parachute en dehors des
 aérodromes
@@ -463,7 +462,7 @@ ment du propriétaire foncier.
 
 densité des agglomérations ou sur les eaux publiques ne sont permis qu’avec
 l’accord des organes de police compétents.
-Art. 12c34
+Art. 12c35
 
 Surveillance des sauts
 
@@ -481,10 +480,10 @@ rance responsabilité civile d’une somme de 1 million de francs au moins.
 2 Le montant de la responsabilité civile conclue pour l’aéronef couvre aussi les pré-
 
 tentions des tiers lésés au sol lors d’un saut d’urgence en parachute.
-31
 32
 33
 34
+35
 
 Nouvelle teneur selon l’app. 2 de l’O du DETEC du 20 mai 2015 concernant les règles de
 l’air applicables aux aéronefs, en vigueur depuis le 15 juin 2015 (RO 2015 1643).
@@ -521,7 +520,7 @@ fixe dans chaque cas les conditions d’admission et d’utilisation.
 2 Afin de garantir les prétentions des tiers au sol, l’exploitant doit conclure une assu-
 
 rance responsabilité civile d’une somme d’un million de francs au moins.
-Art. 14a35
+Art. 14a36
 
 Règles de l’air
 
@@ -539,7 +538,7 @@ b.
 
 2 Les règles de l’air suivantes s’appliquent aux modèles réduits d’aéronefs:
 
-a.36 exclusivement les règles SERA.3101, 3115, 3120 et 3145 figurant dans le
+a.37 exclusivement les règles SERA.3101, 3115, 3120 et 3145 figurant dans le
 règlement d’exécution (UE) no 923/2012;
 b.
 
@@ -549,7 +548,7 @@ Section 7
 
 Aéronefs sans occupants, d’un poids allant jusqu’à 30 kg
 
-Art. 14b37
+Art. 14b38
 
 Règles de l’air
 
@@ -558,9 +557,9 @@ Règles de l’air
 n’excédant pas 30 kg, sauf en ce qui concerne les prescriptions sur les hauteurs
 minimales de vol:
 
-35
 36
 37
+38
 
 8
 
@@ -585,7 +584,7 @@ Aéronefs de catégories spéciales. O du DETEC
 
 2 Les règles de l’air suivantes s’appliquent aux modèles réduits d’aéronefs:
 
-a.38 exclusivement les règles SERA.3101, 3115, 3120 et 3145 figurant dans le
+a.39 exclusivement les règles SERA.3101, 3115, 3120 et 3145 figurant dans le
 règlement d’exécution (UE) no 923/2012;
 b.
 
@@ -606,7 +605,7 @@ b.
 
 à une distance de moins de 3 km des pistes d’un aérodrome civil ou militaire.
 
-Art. 1639
+Art. 1640
 
 Restrictions applicables aux ballons libres
 
@@ -644,19 +643,19 @@ d.
 
 des ballons attachés les uns aux autres.
 
-Art. 1740
+Art. 1741
 
 Restrictions applicables aux modèles réduits d’aéronefs
 
 1 Celui qui utilise un modèle réduit d’aéronefs d’un poids allant jusqu’à 30 kg doit
 
 avoir constamment un contact visuel direct avec celui-ci et pouvoir en assurer la
-conduite en tout temps.41
+conduite en tout temps.42
 
-38
 39
 40
 41
+42
 
 Erratum du 18 juil. 2017 (RO 2017 3737).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 10 août 2016, en vigueur depuis le
@@ -679,10 +678,10 @@ a.
 
 à une distance de moins de 5 km des pistes d’un aérodrome civil ou militaire;
 
-b.42 dans les CTR actives, s’ils dépassent une hauteur de 150 m au-dessus du sol;
-c.43 à moins de 100 m de rassemblements de personnes en plein air autres que les
+b.43 dans les CTR actives, s’ils dépassent une hauteur de 150 m au-dessus du sol;
+c.44 à moins de 100 m de rassemblements de personnes en plein air autres que les
 manifestations publiques d’aviation mentionnées à l’art. 4.
-Art. 1844
+Art. 1845
 
 Exceptions aux restrictions
 
@@ -691,15 +690,14 @@ Exceptions aux restrictions
 a.
 
 restrictions visées aux art. 15, let. b, 16, al. 2, et 17, al. 2, let. a et b:
-1. par l’organe du contrôle de la circulation aérienne, en accord avec le
-chef d’aérodrome, pour les aérodromes avec services de la navigation
-aérienne,
+1.46 par l’organe compétent du contrôle de la circulation aérienne en accord
+avec le chef d’aérodrome, pour les aérodromes avec services du contrôle de la circulation aérienne,
 2. par le chef d’aérodrome pour les autres aérodromes;
 
 b.
 
 restrictions visées aux art. 15, let. a, 16, al. 1, et 17, al. 1 et 2, let. c: par
-l’OFAC.45
+l’OFAC.47
 
 2 De telles exceptions ne peuvent être autorisées que si elles ne mettent pas en dan-
 
@@ -724,22 +722,24 @@ rance responsabilité civile d’une somme de 1 million de francs au moins.
 
 a.
 
-42
 43
 44
 45
+46
+47
 
 10
 
 les cerfs-volants et les parachutes ascensionnels dont le poids est inférieur à
 1 kg et la hauteur ascensionnelle inférieure à 60 m;
-
 Nouvelle teneur selon le ch. I de l’O du DETEC du 10 août 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 2999).
 Introduite par le ch. I de l’O du DETEC du 30 juin 2014, en vigueur depuis le
 1er août 2014 (RO 2014 2315).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2009, en vigueur depuis le
 1er déc. 2009 (RO 2009 5399).
+Nouvelle teneur selon le ch. III de l’O du DETEC du 13 sept. 2017, en vigueur depuis le
+12 oct. 2017 (RO 2017 5067).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 10 août 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 2999).
 
@@ -765,7 +765,7 @@ les modèles réduits d’aéronefs dont le poids est inférieur à 0,5 kg.
 
 sabilité civile.
 
-Section 7a46
+Section 7a48
 Art. 20a
 
 Certification de type des modèles réduits d’aéronefs
@@ -776,10 +776,10 @@ Certification de type des modèles réduits d’aéronefs
 de l’OFAC.
 2 La procédure de certification et les exigences de navigabilité sont régies par les art.
 
-9, al. 1 et 2, et 10 de l’ordonnance du DETEC du 18 septembre 1995 sur la navigabilité des aéronefs47.
+9, al. 1 et 2, et 10 de l’ordonnance du DETEC du 18 septembre 1995 sur la navigabilité des aéronefs49.
 
-Section 7b48 Disposition pénale
-Art. 20b49
+Section 7b50 Disposition pénale
+Art. 20b51
 Quiconque enfreint l’une des obligations prévues à l’art. 10 est puni conformément à
 l’art. 91, al. 1, let. i, LA.
 
@@ -793,22 +793,22 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-46
-47
 48
 49
 50
 51
+52
+53
 
 a.
 
 l’ordonnance du 14 mars 1988 sur les planeurs de pente et certains autres
-aéronefs50;
+aéronefs52;
 
 b.
 
 l’ordonnance du 14 mars 1988 sur les restrictions applicables à certains
-appareils volants et projectiles51.
+appareils volants et projectiles53.
 
 Introduite par le ch. I de l’O du DETEC du 10 août 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 2999).
@@ -828,7 +828,7 @@ Aviation
 
 Modification du droit en vigueur
 
-…52
+…54
 Art. 23
 
 Disposition transitoire
@@ -841,7 +841,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-52
+54
 
 12
 
