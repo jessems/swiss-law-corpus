@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/326"
 title: "Ordonnance du DETEC du 20 mai 2015 concernant les règles de l'air applicables aux aéronefs (ORA)"
 short: "ORA"
 lang: "fr"
-version: "2015-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/326/20150715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-326-20150715-fr-pdf-a.pdf"
+version: "2017-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/326/20171012/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-326-20171012-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DETEC
 concernant les règles de l’air applicables aux aéronefs
 (ORA)
-du 20 mai 2015 (Etat le 15 juillet 2015)
+du 20 mai 2015 (Etat le 12 octobre 2017)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication (DETEC),
@@ -205,7 +205,8 @@ Art. 10
 
 Zones réglementées et zones dangereuses
 
-L’OFAC peut établir les zones suivantes afin de garantir la sécurité aérienne:
+En établissant l’espace aérien, l’OFAC peut définir les zones suivantes afin de
+garantir la sécurité aérienne:7
 a.
 
 zones réglementées au sens de la règle SERA.3145;
@@ -215,16 +216,18 @@ b.
 zones dangereuses au sens de l’art. 2, ch. 65, du règlement d’exécution (UE)
 no 923/2012.
 
-Art. 10a7
+Art. 10a8
 
 Restrictions à l’exploitation de certains aéronefs sur les aéroports
 nationaux
 
 L’exploitation d’autogires et d’avions à propulsion électrique dotés de commandes
 aérodynamiques est interdite sur les aéroports de Genève et de Zurich.
-
 7
+8
 
+Nouvelle teneur selon le ch. I de l’O du DETEC du 13 sept. 2017, en vigueur depuis le
+12 oct. 2017 (RO 2017 5067).
 Introduit par le ch. I de l’O du DETEC du 24 juin 2015, en vigueur depuis le 15 juil. 2015
 (RO 2015 2177).
 
@@ -275,10 +278,10 @@ Art. 15
 
 Zone d’information de vol
 
-1 Une zone d’information de vol (FIZ8) est un espace aérien défini autour d’un
+1 Une zone d’information de vol (FIZ9) est un espace aérien défini autour d’un
 
 aérodrome à l’intérieur duquel un service d’information de vol et un service d’alerte
-sont fournis par un service d’information de vol d’aérodrome (AFIS9).
+sont fournis par un service d’information de vol d’aérodrome (AFIS10).
 2 Un AFIS est un service dispensant aux commandants d’aéronefs des informations
 
 utiles pour assurer le déroulement sûr et efficace des vols aux environs de l’aérodrome ainsi que sur les pistes et les voies de circulation.
@@ -289,8 +292,8 @@ FIZ.
 
 sont applicables.
 
-8
 9
+10
 
 4
 
@@ -312,21 +315,30 @@ Dépôt du plan de vol
 
 ballon lorsque les pays étrangers concernés n’exigent pas le dépôt d’un plan de vol
 (règle SERA.4001 let. b, ch. 5). Les pays qui n’exigent pas le dépôt d’un plan de vol
-sont publiés dans la publication d’information aéronautique10.
+sont publiés dans la publication d’information aéronautique11.
 3 En vue de faciliter la tâche du service de recherches et de sauvetage, des plans de
 
 vol peuvent être déposés pour les vols effectués selon les règles de vol à vue qui ne
 sont pas soumis à l’obligation de déposer un plan de vol.
+4 L’exploitant
+
+d’un aérodrome doté d’un service du contrôle de la circulation
+aérienne peut, en application de la règle SERA.4001, let. d, demander à l’organe
+compétent du contrôle de la circulation aérienne d’autoriser des délais plus courts
+pour le dépôt des plans de vol. Des délais plus courts ne peuvent être autorisés que si
+la gestion de la circulation aérienne est assurée. L’exploitant d’aérodrome fait
+publier les délais raccourcis dans les publications d’information aéronautique.12
+
 Art. 17
 
 Contenu du plan de vol
 
 1 Un plan de vol doit comprendre les données à fournir conformément au formu-
 
-laire11 de plan de vol OACI12 standard.
+laire13 de plan de vol OACI14 standard.
 2 Un plan de vol simplifié au sens de la règle SERA.4001, let. a, qui n’a trait qu’à la
 
-partie du vol pour laquelle une autorisation ATC13 est nécessaire peut être déposé
+partie du vol pour laquelle une autorisation ATC15 est nécessaire peut être déposé
 par radio au moment même où l’autorisation est demandée.
 3 Le terme «aérodrome» figurant dans le plan de vol peut aussi se rapporter aux
 
@@ -338,34 +350,35 @@ Annonce des vols
 
 Un exploitant d’aérodrome peut exiger que les décollages prévus soient annoncés
 par écrit si les impératifs de la surveillance locale le requièrent.
-Art. 19
 
-Formulaire pour vol de distance
-
-Dans le cas des vols transfrontières en planeur ou en ballon pour lesquels le dépôt
-d’un plan de vol n’est pas obligatoire (art. 16, al. 2), le formulaire pour vol de distance14 publié par l’OFAC doit être dûment rempli et emporté à bord.
-
-10
 11
-
 12
 13
+
 14
+15
 
 La publication d’information aéronautique peut être obtenue contre paiement auprès de
 Skyguide (aipversand@skyguide.ch) et consultée gratuitement à l’OFAC, 3003 Berne.
+Introduit par le ch. I de l’O du DETEC du 13 sept. 2017, en vigueur depuis le
+12 oct. 2017 (RO 2017 5067).
 Le formulaire standard figure dans la publication d’information aéronautique. Cette
 dernière peut être obtenue contre paiement auprès de Skyguide (aipversand@skyguide.ch)
 et consultée gratuitement à l’Office fédéral de l’aviation civile (OFAC), 3003 Berne.
 OACI = Organisation de l’aviation civile internationale
 ATC = Air Traffic Control (contrôle de la circulation aérienne)
-Le formulaire pour vol de distance peut être obtenu auprès de l’OFAC, 3003 Berne.
 
 5
 
 748.121.11
+Art. 19
 
 Aviation
+
+Formulaire pour vol de distance
+
+Dans le cas des vols transfrontières en planeur ou en ballon pour lesquels le dépôt
+d’un plan de vol n’est pas obligatoire (art. 16, al. 2), le formulaire pour vol de distance16 publié par l’OFAC doit être dûment rempli et emporté à bord.
 
 Section 4
 
@@ -416,24 +429,33 @@ Comptes rendus de position
 1 Les renseignements requis seront transmis d’office à l’organe compétent du con-
 
 trôle de la circulation aérienne lors du passage à chaque point de compte rendu
-déclaré obligatoire dans la publication d’information aéronautique15, à moins que
+déclaré obligatoire dans la publication d’information aéronautique17, à moins que
 l’organe du contrôle de la circulation aérienne n’ait expressément stipulé le contraire.
 2 Lorsque de tels points de compte rendu ne sont pas spécifiés, les comptes rendus
 
 de position seront donnés conformément aux instructions de l’organe compétent du
 contrôle de la circulation aérienne.
+
+16
+17
+
+6
+
+Le formulaire pour vol de distance peut être obtenu auprès de l’OFAC, 3003 Berne.
+La publication d’information aéronautique peut être obtenue contre paiement auprès de
+Skyguide (aipversand@skyguide.ch) et consultée gratuitement à l’OFAC, 3003 Berne.
+
+Règles de l’air applicables aux aéronefs. O du DETEC
+
 Art. 22
+
+748.121.11
 
 Interruption des communications
 
 1 En cas de panne de l’équipement radio durant un vol contrôlé effectué en condi-
 
 tions météorologiques de vol à vue, il faut:
-
-15
-
-6
-
 a.
 
 poursuivre le vol conformément à la dernière clairance reçue;
@@ -442,14 +464,7 @@ b.
 
 atterrir sur le premier aérodrome approprié qui se présente;
 
-La publication d’information aéronautique peut être obtenue contre paiement auprès de
-Skyguide (aipversand@skyguide.ch) et consultée gratuitement à l’OFAC, 3003 Berne.
-
-Règles de l’air applicables aux aéronefs. O du DETEC
-
 c.
-
-748.121.11
 
 annoncer l’arrivée à l’organe compétent du contrôle de la circulation
 aérienne en ayant recours au moyen de communication le plus rapide.
@@ -482,10 +497,10 @@ de vol en vigueur.
 sera maintenu aux derniers niveaux communiqués et confirmés jusqu’aux points
 spécifiés dans la clairance. Par la suite, il sera maintenu aux niveaux de croisière
 spécifiés dans le plan de vol déposé.
-4 Le code SSR 7600 doit être activé en mode A.
+4 …18
 5 Les procédures locales particulières qui figurent dans la publication d’information
 
-aéronautique16 sont réservées.
+aéronautique19 sont réservées.
 
 Chapitre 3
 Section 1
@@ -500,8 +515,25 @@ Dispositions générales
 1 De jour, les vols selon les règles de vol à vue seront effectués de telle manière que
 
 les minimums de visibilité et de distance par rapport aux nuages visés à la règle
-SERA.5001 soient respectés.
-2 L’espace aérien de classe G va du sol à 600 m au-dessus du sol.
+SERA.5001 soient respectés, sauf exception prévue à l’al. 3.20
+18
+19
+20
+
+Abrogé par le ch. I de l’O du DETEC du 13 sept. 2017, avec effet au 12 oct. 2017
+(RO 2017 5067).
+La publication d’information aéronautique peut être obtenue contre paiement auprès de
+Skyguide (aipversand@skyguide.ch) et consultée gratuitement à l’OFAC, 3003 Berne.
+Nouvelle teneur selon le ch. I de l’O du DETEC du 13 sept. 2017, en vigueur depuis le
+12 oct. 2017 (RO 2017 5067).
+
+7
+
+748.121.11
+
+Aviation
+
+2 …21
 3 Dans l’espace aérien de classe G, le vol hors des nuages s’effectue en vue perma-
 
 nente du sol.
@@ -510,21 +542,11 @@ nente du sol.
 Des visibilités en vol réduites, au plus, à 1500 m peuvent être autorisées pour des
 vols effectués:
 a.
-16
-17
 
-à des vitesses de 140 kts IAS17, ou moins, pour laisser la possibilité de voir
+à des vitesses de 140 kts IAS22, ou moins, pour laisser la possibilité de voir
 tout autre aéronef ou tout obstacle à temps pour éviter une collision; ou
-La publication d’information aéronautique peut être obtenue contre paiement auprès de
-Skyguide (aipversand@skyguide.ch) et consultée gratuitement à l’OFAC, 3003 Berne.
-IAS = Indicated Airspeed (vitesse indiquée)
 
-7
-
-748.121.11
 b.
-
-Aviation
 
 dans des circonstances où la probabilité de rencontrer d’autres aéronefs
 serait normalement faible, par exemple dans des zones à faible densité de
@@ -538,23 +560,24 @@ autorisés dans des cas particuliers tels que les vols médicaux, les vols de re
 et de sauvetage ainsi que les vols de lutte contre les incendies.
 6 Les limites du jour et de la nuit sont fixées dans la publication d’information
 
-aéronautique18.
+aéronautique23.
 7 L’exploitation d’hélicoptères dans des cas particuliers tels que les vols médicaux,
 
 les vols de recherche et de sauvetage ainsi que les vols de lutte contre les incendies
 peut déroger aux conditions prévues par la règle SERA.5010, let. a et b.
-Art. 24
+Art. 2424
 
 Décollages d’hélicoptères et de ballons par brouillard au sol ou par
 brouillard élevé
 
-1 Lorsque les minima ne peuvent pas être respectés en raison du brouillard au sol ou
+1 Lorsque les minimums ne peuvent pas être respectés en raison du brouillard au sol
 
-du brouillard élevé, le décollage d’hélicoptères et de ballons est autorisé si:
+ou du brouillard élevé, le décollage d’hélicoptères conformément à l’art. 4, al. 1 du
+règlement d’exécution (UE) n° 923/2012 et le décollage de ballons sont autorisés si:
 a.
 
 des conditions météorologiques de vol à vue règnent au-dessus de la couche
-de brouillard; et si
+de brouillard;
 
 b.
 
@@ -563,8 +586,28 @@ la limite inférieure de la couche de brouillard ne se trouve pas à plus de
 une épaisseur supérieure à 300 m.
 
 2 L’OFAC définit des procédures de départ particulières pour ces cas-là.
+3 Ces décollages de ballon ne sont autorisés que dans l’espace aérien de classe G.
+
+21
+22
+23
+24
+
+8
+
+Abrogé par le ch. I de l’O du DETEC du 13 sept. 2017, avec effet au 12 oct. 2017
+(RO 2017 5067).
+IAS = Indicated Airspeed (vitesse indiquée)
+La publication d’information aéronautique peut être obtenue contre paiement auprès de
+Skyguide (aipversand@skyguide.ch) et consultée gratuitement à l’OFAC, 3003 Berne.
+Nouvelle teneur selon le ch. I de l’O du DETEC du 13 sept. 2017, en vigueur depuis le
+12 oct. 2017 (RO 2017 5067).
+
+Règles de l’air applicables aux aéronefs. O du DETEC
 
 Art. 25
+
+748.121.11
 
 Vol dans les nuages en planeur
 
@@ -592,18 +635,7 @@ Zones de vol à voile
 
 1 Les zones de vol à voile sont fixées dans la publication d’information aéronau-
 
-tique19. Elles sont publiées en tant que zones réglementées.
-18
-
-8
-
-La publication d’information aéronautique peut être obtenue contre paiement auprès de
-Skyguide (aipversand@skyguide.ch) et consultée gratuitement à l’OFAC, 3003 Berne.
-
-Règles de l’air applicables aux aéronefs. O du DETEC
-
-748.121.11
-
+tique25. Elles sont publiées en tant que zones réglementées.
 2 A l’intérieur de ces zones de vol à voile, dans l’espace aérien de la classe E, les
 
 planeurs observent, par dérogation à l’art. 23, al. 1, les distances minimales suivantes:
@@ -619,11 +651,11 @@ une distance horizontale par rapport aux nuages de 100 m au moins.
 
 a.
 
-à l’intérieur de zones de contrôle actives (CTR20);
+à l’intérieur de zones de contrôle actives (CTR26);
 
 b.
 
-dans les régions de contrôle terminales (TMA21);
+dans les régions de contrôle terminales (TMA27);
 
 c.
 
@@ -634,7 +666,8 @@ d.
 dans les autres zones réglementées ou dangereuses.
 
 4 La région de contrôle terminale est une portion de région de contrôle établie, en
-principe, au carrefour de routes ATS22 aux environs d’un ou de plusieurs aérodromes importants.
+
+principe, au carrefour de routes ATS28 aux environs d’un ou de plusieurs aérodromes importants.
 5 Les vols aux instruments sont interdits à l’intérieur des zones de vol à voile.
 
 Art. 27
@@ -646,6 +679,24 @@ Vols effectués de nuit selon les règles de vol à vue
 effectué de nuit selon les règles de vol à vue au-delà des abords d’un aérodrome.
 Cette obligation ne s’applique pas aux vols visés à l’art. 4, par. 1, du règlement (UE)
 no 923/2012 qui sont effectués de nuit dans les espaces aériens de classe E et G.
+
+25
+26
+27
+28
+
+La publication d’information aéronautique peut être obtenue contre paiement auprès de
+Skyguide (aipversand@skyguide.ch) et consultée gratuitement à l’OFAC, 3003 Berne.
+CTR = Control Zone
+TMA = Terminal Control Area
+ATS = Air Traffic Service (service de la circulation aérienne)
+
+9
+
+748.121.11
+
+Aviation
+
 2 Les vols selon les règles de vol à vue ne peuvent être effectués de nuit qu’à partir
 
 et à destination d’aérodromes équipés et autorisés à cet effet. L’OFAC peut, dans
@@ -664,43 +715,25 @@ b.
 
 distance horizontale par rapport aux nuages: 1,5 km;
 
-c.
+c.29 distance verticale par rapport aux nuages: 300 m (1000 ft);
+d.30 vue du sol: permanente à 900 m (3000 ft) au-dessus du niveau moyen de la
+mer et au-dessous ou à 300 m (1000 ft) au-dessus du relief, si ce niveau est
+plus élevé.
+4 Lorsque l’aérodrome n’est pas doté d’un organe du contrôle de la circulation
+aérienne en activité, une dérogation aux minimums prescrits à l’al. 3 est également
+admise avec l’autorisation du chef d’aérodrome si l’aérodrome et l’aéronef restent
+constamment en vue l’un de l’autre. Les minimums visés à la règle SERA.5001
+doivent cependant toujours être respectés.31
+5 L’exploitation d’hélicoptères peut déroger aux minimums prévus par les al. 3 et 4
 
-distance verticale par rapport aux nuages: 300 m.
-
-4 Une
-
-dérogation aux minimums prescrits à l’al. 3 est également admise si
-l’aérodrome et l’aéronef restent constamment en vue l’un de l’autre et si l’organe
-compétent du contrôle de la circulation aérienne en a donné l’autorisation, ou, si
-celui-ci fait défaut, avec l’autorisation du chef d’aérodrome.
-19
-20
-21
-22
-
-La publication d’information aéronautique peut être obtenue contre paiement auprès de
-Skyguide (aipversand@skyguide.ch) et consultée gratuitement à l’OFAC, 3003 Berne.
-CTR = Control Zone
-TMA = Terminal Control Area
-ATS = Air Traffic Service (service de la circulation aérienne)
-
-9
-
-748.121.11
-
-Aviation
-
-5 Des dérogations à ces conditions peuvent être autorisées pour les hélicoptères dans
-
-des cas particuliers tels que les vols médicaux, les vols de recherche et de sauvetage
-et de lutte contre les incendies.
+dans des cas particuliers tels que les vols médicaux, les vols de recherche et de
+sauvetage ainsi que les vols de lutte contre les incendies.32
 6 En vol effectué de nuit selon les règles de vol à vue, l’aéronef établit et maintient
 
 une communication bilatérale sur le canal radio approprié du service de la circulation aérienne, pour autant qu’il soit disponible.
-7 Conformément à la règle SERA.5010, des vols VFR spéciaux peuvent être autori-
+7 Conformément à la règle SERA.5010 et par dérogation à l’al. 3, des vols à vue spé-
 
-sés à l’intérieur d’une zone de contrôle.
+ciaux peuvent être autorisés à l’intérieur de zones de contrôle.33
 Art. 28
 
 Hauteurs minimales de vol
@@ -711,6 +744,29 @@ selon les règles de vol à vue de nuit comme de jour.
 2 Dans la mesure où ils sont nécessaires, les vols au-dessous des hauteurs minimales
 
 ne sont autorisés que:
+29
+30
+31
+32
+33
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 13 sept. 2017, en vigueur depuis le
+12 oct. 2017 (RO 2017 5067).
+Introduite par le ch. I de l’O du DETEC du 13 sept. 2017, en vigueur depuis le
+12 oct. 2017 (RO 2017 5067).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 13 sept. 2017, en vigueur depuis le
+12 oct. 2017 (RO 2017 5067).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 13 sept. 2017, en vigueur depuis le
+12 oct. 2017 (RO 2017 5067).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 13 sept. 2017, en vigueur depuis le
+12 oct. 2017 (RO 2017 5067).
+
+Règles de l’air applicables aux aéronefs. O du DETEC
+
+748.121.11
+
 a.
 
 lors de vols de recherche, de sauvetage ou de police;
@@ -748,47 +804,84 @@ Section 2
 
 Emport de transpondeurs
 
-Art. 29
-1 Les aéronefs motorisés volant selon les règles de vol à vue emportent et utilisent
+Art. 2934
 
-dans les cas suivants un transpondeur mode S de niveau 2 au moins répondant au
-besoin de la surveillance élémentaire disposant de la gestion du code SI:
+Emport et utilisation obligatoires
 
-10
+1 Les aéronefs motorisés qui volent selon les règles de vol à vue emportent et utili-
 
+sent dans les cas suivants un transpondeur mode S de niveau 2 au moins répondant
+au besoin de la surveillance élémentaire et disposant de la gestion du code SI:
 a.
 
-en cas de vol dans les espaces aériens des classes C ou D;
+lors de vols dans les espaces aériens des classes C et D;
 
 b.
 
-à une altitude qui n’est pas inférieure à 7000 ft en cas de vol dans les espaces
-aériens de la classe E;
-
-Règles de l’air applicables aux aéronefs. O du DETEC
+à une altitude qui n’est pas inférieure à 2100 m (7000 ft) en cas de vol dans
+les espaces aériens de la classe E;
 
 c.
 
-748.121.11
+lors de vols à vue de nuit, quelle que soit la classe d’espace aérien.
 
-dans toutes les classes d’espace aérien en cas de vol effectué de nuit selon
-les règles de vol à vue.
+2 L’emport et l’utilisation d’un transpondeur tel que celui visé à l’al. 1 sont égale-
 
-2 Dès lors qu’un transpondeur est embarqué, il doit aussi être utilisé hors des espaces
+ment obligatoires:
+a.
 
-aériens visés à l’al. 1.
-3 Par dérogation aux al. 1 et 2, l’organe compétent du contrôle de la circulation
+lors de vols de nuit en ballon, quelle que soit la classe d’espace aérien;
 
-aérienne peut émettre une consigne exigeant l’extinction du transpondeur.
-4 En outre, dans les zones à utilisation obligatoire de transpondeur définies par
+b.
+
+lors de vols selon les règles de vol à vue effectués au moyen d’aéronefs motorisés ou non motorisés dans l’espace aérien de classe G à plus de 300 m
+(1000 ft) au-dessus du relief dans le respect des minimums de visibilité visés
+à l’art. 23, al. 3;
+
+c.
+
+lors de décollages d’hélicoptères et de ballons par brouillard au sol ou par
+brouillard élevé conformément à l’art. 24, quelle que soit la classe d’espace
+aérien.
+
+3 En outre, dans les zones à utilisation obligatoire de transpondeur définies par
 
 l’OFAC en application du règlement d’exécution (UE) no 923/2012, l’emport et
-l’utilisation d’un transpondeur mode S satisfaisant les exigences énoncées à l’al. 1
-sont obligatoires.
-5 Les codes à employer sont publiés dans la publication d’information aéronau-
+34
 
-tique.23
-6 Les exploitants d’aéronefs veillent à ce que les données transmises par le transpon-
+Nouvelle teneur selon le ch. I de l’O du DETEC du 13 sept. 2017, en vigueur depuis le
+12 oct. 2017 (RO 2017 5067).
+
+11
+
+748.121.11
+
+Aviation
+
+l’utilisation d’un transpondeur mode S répondant aux exigences énoncées à l’al. 1
+sont obligatoires.
+4 Dès lors qu’un transpondeur est emporté, il doit aussi être utilisé lors de vols pour
+
+lesquels aucune utilisation n’est obligatoire aux termes des al. 1 à 3 (règle
+SERA.13001, let. a). Ce qui précède ne s’applique aux aéronefs non motorisés que
+pour autant que ceux-ci disposent d’une alimentation électrique suffisante (règle
+SERA.13001, let. c).
+5 Par dérogation aux al. 1 et 4, l’organe compétent du contrôle de la circulation
+
+aérienne peut émettre une consigne exigeant l’extinction du transpondeur.
+Art. 29a35
+
+Prescriptions d’utilisation
+
+1 L’utilisation
+
+du transpondeur est régie par les règles SERA.13001, let. b,
+SERA.13005, let. a et b, SERA.13010, let. a, et SERA.13015, let. a.
+
+2 Les codes à employer sont publiés dans la publication d’information aéronau-
+
+tique36.
+3 Les exploitants d’aéronefs veillent à ce que les données transmises par le transpon-
 
 deur mode S soient exactes, complètes et à jour. Cela vaut aussi pour les données
 transmises sur une base volontaire.
@@ -805,19 +898,38 @@ Hauteurs minimales de vol
 
 a.
 
-au-dessus des régions montagneuses de plus de 3050 m/mer: au moins
-600 m au-dessus de l’obstacle le plus élevé situé dans un rayon de 8 km
-autour de la position estimée de l’aéronef;
+au-dessus des régions montagneuses de plus de 3050 m d’altitude: au moins
+600 m (2000 ft) au-dessus de l’obstacle le plus élevé situé dans un rayon de
+8 km autour de la position estimée de l’aéronef;
 
 b.
 
-ailleurs: au moins 300 m au-dessus de l’obstacle le plus élevé situé dans un
-rayon de 8 km autour de la position estimée de l’aéronef.
+partout ailleurs: au moins 300 m (1000 ft) au-dessus de l’obstacle le plus
+élevé situé dans un rayon de 8 km autour de la position estimée de
+l’aéronef.37
 
 2 Il est admis de déroger aux hauteurs minimales de vol pour les besoins du décol-
 
 lage et de l’atterrissage.
+
+35
+36
+37
+
+12
+
+Introduit par le ch. I de l’O du DETEC du 13 sept. 2017, en vigueur depuis le
+12 oct. 2017 (RO 2017 5067).
+La publication d’information aéronautique peut être obtenue contre paiement auprès de
+Skyguide (aipversand@skyguide.ch) et consultée gratuitement à l’OFAC, 3003 Berne.
+Nouvelle teneur selon le ch. I de l’O du DETEC du 13 sept. 2017, en vigueur depuis le
+12 oct. 2017 (RO 2017 5067).
+
+Règles de l’air applicables aux aéronefs. O du DETEC
+
 Art. 31
+
+748.121.11
 
 Transpondeur
 
@@ -833,17 +945,6 @@ signe exigeant l’extinction du transpondeur.
 deur mode S soient exactes, complètes et à jour. Cela vaut aussi pour les données
 transmises sur une base volontaire.
 
-23
-
-La publication d’information aéronautique peut être obtenue contre paiement auprès de
-Skyguide (aipversand@skyguide.ch) et consultée gratuitement à l’OFAC, 3003 Berne.
-
-11
-
-748.121.11
-
-Aviation
-
 Chapitre 5
 
 Dispositions finales
@@ -854,7 +955,7 @@ Abrogation et modification d’autres actes
 
 1 L’ordonnance du DETEC du 4 mai 1981 concernant les règles de l’air applicables
 
-aux aéronefs24 est abrogée.
+aux aéronefs38 est abrogée.
 2 La modification d’autres actes est réglée dans l’appendice 2.
 
 Art. 33
@@ -873,18 +974,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 juin 2015.
 
-24
-
-12
+38
 
 RO 1981 1066, 1985 1908 ch. II, 1989 560, 1992 548, 1993 1377, 1994 3076
 art. 22 ch. 1, 1996 2802, 1997 905, 2001 511, 2006 4279 4701, 2008 639, 2011 1153
 
+13
+
 748.121.11
 
-Règles de l’air applicables aux aéronefs. O du DETEC
+Aviation
 
-Appendice 1
+Appendice 139
 (art. 5)
 
 Utilisation des classes d’espace aérien en Suisse
@@ -898,9 +999,9 @@ C
 
 N’est pas utilisée en Suisse
 N’est pas utilisée en Suisse
-– Espace aérien au-dessus du FL 19525
-conformément à la carte aéronautique 1:500 00026 et à la
-– Régions de contrôle terminales avec fort trafic selon les règles de vol aux instruments publication d’information aéronautique27
+– Espace aérien au-dessus du FL 19540
+conformément à la carte aéronautique 1:500 00041 et à la
+– Régions de contrôle terminales avec fort trafic selon les règles de vol aux instruments publication d’information aéronautique42
 – Jura-Plateau FL 100 jusqu’au FL 195
 – Voies aériennes dans les Alpes
 – Alpes:
@@ -908,14 +1009,14 @@ conformément à la carte aéronautique 1:500 00026 et à la
 hors des heures d’exploitation MIL FL 150 jusqu’au FL 195
 conformément à la carte aéronautique 1:500 000 et à la
 – Autres régions de contrôle terminales (TMA) avec trafic selon les règles de vol aux
-publication d’information aéronautique
 instruments
+publication d’information aéronautique
 – Zones de contrôle (CTR)
 – Hors des espaces des classes G, D et C
 conformément à la carte aéronautique 1:500 000 et à la
 publication d’information aéronautique
 N’est pas utilisée en Suisse
-– Sol jusqu’à 600 m AGL28
+– Sol jusqu’à 600 m (2 000 ft) AGL43
 conformément à la carte aéronautique 1:500 000 et à la
 publication d’information aéronautique
 
@@ -924,33 +1025,40 @@ E
 F
 G
 
-25
-26
-27
-28
+39
+40
+41
+42
+43
 
-13
+14
 
 Utilisation complémentaire
 
+Mise à jour selon le ch. II de l’O du DETEC du 13 sept. 2017, en vigueur depuis le 12 oct. 2017 (RO 2017 5067).
 FL = Flight Level (niveau de vol)
 La publication peut être obtenue contre paiement auprès de l’Office fédéral de la topographie, 3084 Wabern, et consultée gratuitement à l’OFAC, 3003 Berne.
 La publication d’information aéronautique peut être obtenue contre paiement auprès de Skyguide (aipversand@skyguide.ch) et consultée gratuitement à
 l’OFAC, 3003 Berne.
-AGL = Above Ground Level (au-dessus du sol)
+AGL = Above Ground Level (hauteur au-dessus du sol)
+
+Règles de l’air applicables aux aéronefs. O du DETEC
 
 748.121.11
-
-Aviation
-
 Appendice 2
 (art. 32, al. 2)
 
 Modification d’un autre acte
-…29
+…44
 
-29
-
-14
+44
 
 La mod. peut être consultée au RO 2015 1643.
+
+15
+
+748.121.11
+
+16
+
+Aviation
