@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/705"
 title: "Legge federale del 18 giugno 2010 sul numero d'identificazione delle imprese (LIDI)"
 short: "LIDI"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-705-20110101-it-pdf-a.pdf"
+version: "2017-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20171015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-705-20171015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul numero d’identificazione delle imprese
 431.03
 
 (LIDI)
-del 18 giugno 2010 (Stato 1° gennaio 2011)
+del 18 giugno 2010 (Stato 15 ottobre 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 59 capoverso 4, 61 capoverso 4, 65 capoverso 2, 77 capoverso 2,
@@ -52,13 +52,19 @@ IDI);
 c.
 
 l’attribuzione e l’utilizzo del numero amministrativo necessario in relazione
-all’IDI.
+all’IDI;
+
+d.3 l’attribuzione del numero d’identificazione internazionale unico «Legal
+Entity Identifier» (LEI) su richiesta dell’unità IDI.
 
 RU 2010 4989
 1
 RS 101
 2
 FF 2009 6817
+3
+Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 15 ott. 2017 (RU 2017 5155;
+FF 2017 1).
 
 1
 
@@ -70,6 +76,8 @@ Statistica
 Definizioni
 
 1 Ai sensi della presente legge s’intende per:
+
+2
 
 a.
 
@@ -122,15 +130,17 @@ determinati servizi IDI in adempimento dei loro compiti;
 f.
 
 registro IDI: registro centrale in cui sono iscritte tutte le unità IDI e le unità
-amministrative.
+amministrative;
 
-2 Il Consiglio federale precisa ulteriormente le unità IDI e i servizi IDI.
-
-2
-
-Numero d’identificazione delle imprese
+Numero d’identificazione delle imprese. LF
 
 431.03
+
+g.4 LEI: numero unico non significante secondo le raccomandazioni del «Global
+Legal Entity Identifier System» (GLEIS) che identifica un’unità IDI e le
+unità da essa gestite, ad esempio fondi e filiali, in modo univoco a livello
+internazionale.
+2 Il Consiglio federale precisa ulteriormente le unità IDI e i servizi IDI.
 
 Sezione 2: IDI, registro IDI e numero amministrativo
 Art. 4
@@ -178,12 +188,26 @@ Registro IDI
 (dati IDI):
 a.
 
+4
+
 caratteristiche di base:
 1. IDI, status dell’iscrizione nel registro IDI e complemento IDI,
 2. nome, ditta o designazione e indirizzo,
 3. status dell’iscrizione nel registro di commercio,
-4. status dell’iscrizione nel registro IVA con inizio e fine dell’assoggettamento all’IVA;
+4. status dell’iscrizione nel registro IVA con inizio e fine dell’assoggettamento all’IVA,
 
+Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 15 ott. 2017 (RU 2017 5155;
+FF 2017 1).
+
+3
+
+431.03
+
+Statistica
+
+5.5 LEI associato all’unità IDI e status dell’iscrizione nel registro della
+fondazione «Global Legal Entity Identifier Foundation» (registro
+GLEIF);
 b.
 
 caratteristiche addizionali: dati per la distinzione più precisa dell’unità IDI,
@@ -200,19 +224,12 @@ l’identificazione delle unità amministrative.
 4 Il Consiglio federale designa le caratteristiche addizionali e le caratteristiche del
 
 sistema delle unità IDI.
-
-3
-
-431.03
-
-Statistica
-
 Art. 7
 
 Effetto giuridico dell’IDI
 
 L’IDI non ha alcun effetto giuridico ai sensi della legge federale del 19 dicembre
-20033 sulla firma elettronica.
+20036 sulla firma elettronica.
 Art. 8
 
 Acquisizione, aggiornamento e utilizzo dei dati IDI
@@ -221,7 +238,7 @@ Acquisizione, aggiornamento e utilizzo dei dati IDI
 
 a.
 
-inizialmente, traendoli dal Registro delle imprese e degli stabilimenti conformemente all’articolo 10 capoverso 3 della legge del 9 ottobre 19924 sulla
+inizialmente, traendoli dal Registro delle imprese e degli stabilimenti conformemente all’articolo 10 capoverso 3 della legge del 9 ottobre 19927 sulla
 statistica federale;
 
 b.
@@ -240,6 +257,13 @@ Notifica e rettifica dei dati IDI
 
 1 I servizi IDI notificano all’UST:
 
+5
+6
+
+7
+
+4
+
 a.
 
 i dati sulle caratteristiche di base e sulle caratteristiche addizionali delle
@@ -253,9 +277,18 @@ c.
 
 la cessazione dell’attività economica di un’unità IDI.
 
-2 I servizi IDI secondo l’articolo 5 capoverso 2 possono notificare questi dati facol-
+Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 15 ott. 2017 (RU 2017 5155;
+FF 2017 1).
+[RU 2004 5085, 2008 3437 n. II 55. RU 2016 4651 n. I all.]. Vedi ora la LF del
+18 mar. 2016 sui servizi di certificazione nel campo della firma elettronica e di altre
+applicazioni di certificati digitalidel (RS 943.03).
+RS 431.01
 
-tativamente.
+Numero d’identificazione delle imprese. LF
+
+431.03
+
+2 I servizi IDI secondo l’articolo 5 capoverso 2 possono notificare questi dati facoltativamente.
 3 I dati del registro di commercio sono ripresi invariati.
 4 Il Consiglio federale può designare altri servizi IDI i cui dati sono ripresi invariati.
 
@@ -275,17 +308,40 @@ compiti.
 amministrativi nonché le caratteristiche necessarie per l’identificazione delle unità
 amministrative.
 
-3
-4
+Sezione 2a:8 LEI
+Art. 10a
 
-4
+Attribuzione del LEI
 
-RS 943.03
-RS 431.01
+1 L’UST attribuisce un LEI a ogni unità IDI che ne faccia richiesta.
+2 Le unità IDI che gestiscono unità quali fondi o filiali possono richiedere un LEI
 
-Numero d’identificazione delle imprese
+per ognuna di queste unità.
+Art. 10b
+
+Comunicazione dei dati LEI
+
+L’UST comunica alla GLEIF i dati necessari per l’iscrizione nel registro GLEIF.
+Art. 10c
+
+Costi
+
+1 L’attribuzione e il rinnovo del LEI sono soggetti a pagamento.
+2 L’UST fornisce i propri servizi sulla base di una contabilità analitica; gli importi
+
+fatturati devono consentire di coprire i costi.
+3 L’UST pubblica le tariffe.
+
+8
+
+Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 15 ott. 2017 (RU 2017 5155;
+FF 2017 1).
+
+5
 
 431.03
+
+Statistica
 
 Sezione 3:
 Comunicazione e cancellazione dei dati IDI, protezione dei dati
@@ -337,19 +393,20 @@ l’ambito della gestione e dell’utilizzo dei dati IDI.
 zione e la sicurezza dei dati nell’ambito della gestione e dell’utilizzo del registro
 IDI.
 
-5
-
-431.03
-
-Statistica
-
 Sezione 4: Disposizioni finali
 Art. 14
 
 Disposizioni d’esecuzione
 
 Il Consiglio federale emana le disposizioni d’esecuzione.
+
+6
+
+Numero d’identificazione delle imprese. LF
+
 Art. 15
+
+431.03
 
 Esecuzione
 
@@ -386,8 +443,8 @@ Ciascun Cantone designa un servizio che funge da servizio di coordinamento nei
 confronti dell’UST fino all’introduzione completa dell’IDI.
 Art. 19
 
-Disposizioni transitorie concernenti la modifica del numero
-del registro di commercio
+Disposizioni transitorie concernenti la modifica del numero del
+registro di commercio
 
 1 Il
 
@@ -401,12 +458,6 @@ modifica del numero è pubblicata esclusivamente in forma elettronica nel
 Foglio ufficiale svizzero di commercio. Con questa pubblicazione, il nuovo numero
 acquisisce validità giuridica.
 
-6
-
-Numero d’identificazione delle imprese
-
-431.03
-
 3 Se a un soggetto giuridico è attribuito un nuovo numero e questo soggetto giuri-
 
 dico è menzionato assieme al numero in qualsiasi forma in iscrizioni di altri soggetti
@@ -414,34 +465,43 @@ giuridici, queste iscrizioni devono essere adeguate d’ufficio al più tardi in
 della mutazione successiva.
 4 Il Consiglio federale disciplina i dettagli della modifica.
 
+7
+
+431.03
 Art. 20
+
+Statistica
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° gennaio 20115
+Data dell'entrata in vigore: 1° gennaio 20119
 
-5
+9
+
+8
 
 DCF del 27 ott. 2010.
 
-7
+Numero d’identificazione delle imprese. LF
 
 431.03
-
-Statistica
-
 Allegato
 (art. 16)
 
 Modifica del diritto vigente
-Le leggi qui appresso sono modificate come segue:
-...6
+...10
 
-6
+10
 
-8
+Le mod. possono essere consultate alla RU 2010 4989.
 
-Le modifiche possono essere consultate alla RU 2010 4989.
+9
+
+431.03
+
+10
+
+Statistica
