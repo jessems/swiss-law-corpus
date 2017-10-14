@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/705"
 title: "Bundesgesetz vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer (UIDG)"
 short: "UIDG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-705-20110101-de-pdf-a.pdf"
+version: "2017-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20171015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-705-20171015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 431.03
 
 (UIDG)
-vom 18. Juni 2010 (Stand am 1. Januar 2011)
+vom 18. Juni 2010 (Stand am 15. Oktober 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 59 Absatz 4, 61 Absatz 4, 65 Absatz 2, 77 Absatz 2,
@@ -49,8 +49,9 @@ die Führung und Verwendung des Unternehmens-Identifikationsregisters
 
 c.
 
-die Zuweisung und Verwendung der im Zusammenhang mit der UID erforderlichen Administrativnummer.
+die Zuweisung und Verwendung der im Zusammenhang mit der UID erforderlichen Administrativnummer;
 
+d.3 die Zuweisung der einheitlichen internationalen Identifikationsnummer «Legal Entity Identifier» (LEI) auf Verlangen der UID-Einheit.
 Art. 3
 
 Begriffe
@@ -67,6 +68,9 @@ AS 2010 4989
 SR 101
 2
 BBl 2009 7855
+3
+Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017
+(AS 2017 5155; BBl 2017 1).
 
 1
 
@@ -85,8 +89,7 @@ c.
 UID-Einheiten:
 1. die im Handelsregister eingetragenen Rechtsträger,
 2. die nicht im Handelsregister eingetragenen natürlichen und juristischen
-Personen, deren Steuern oder Abgaben durch den Bund oder seine
-Anstalten erhoben werden,
+Personen, deren Steuern oder Abgaben durch den Bund oder seine Anstalten erhoben werden,
 3. natürliche Personen, die ein nach kaufmännischer Art geführtes Gewerbe betreiben oder einen freien Beruf ausüben und nicht unter Ziffer 1
 oder 2 fallen, wobei die UID für jedes einzelne Gewerbe vergeben
 wird,
@@ -94,8 +97,7 @@ wird,
 müssen,
 5. ausländische oder internationale juristische Personen, die eine Geschäftsniederlassung in der Schweiz haben oder zur Durchsetzung des
 schweizerischen Rechts identifiziert werden müssen,
-6. alle Unternehmen und Personen, die der Landwirtschafts-, Forstwirtschafts-, Tierseuchen-, Tierschutz- oder Lebensmittelgesetzgebung
-unterworfen sind und zu administrativen Zwecken identifiziert werden
+6. alle Unternehmen und Personen, die der Landwirtschafts-, Forstwirtschafts-, Tierseuchen-, Tierschutz- oder Lebensmittelgesetzgebung unterworfen sind und zu administrativen Zwecken identifiziert werden
 müssen,
 7. Verwaltungseinheiten von Bund, Kantonen und Gemeinden, die aufgrund ihrer administrativen Aufgaben oder aus statistischen Gründen
 identifiziert werden müssen,
@@ -117,15 +119,25 @@ zur Aufgabenerfüllung identifiziert werden müssen;
 
 f.
 
-UID-Register: zentrales Register aller UID-Einheiten und Administrativeinheiten.
+UID-Register: zentrales Register aller UID-Einheiten und Administrativeinheiten;
 
-2 Der Bundesrat umschreibt die UID-Einheiten und die UID-Stellen näher.
+g.4 LEI: einheitliche, nichtsprechende Nummer gemäss den Vorgaben des
+«Global Legal Entity Identifier System» (GLEIS), die eine UID-Einheit so-
+
+4
 
 2
 
-Unternehmens-Identifikationsnummer
+Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017
+(AS 2017 5155; BBl 2017 1).
+
+Unternehmens-Identifikationsnummer. BG
 
 431.03
+
+wie Einheiten, die diese verwaltet, wie Fonds oder Tochtergesellschaften,
+auf internationaler Ebene eindeutig identifiziert.
+2 Der Bundesrat umschreibt die UID-Einheiten und die UID-Stellen näher.
 
 2. Abschnitt: UID, UID-Register und Administrativnummer
 Art. 4
@@ -173,12 +185,24 @@ UID-Register
 (UID-Daten):
 a.
 
+5
+
 Kernmerkmale:
 1. UID, Status des Eintrags im UID-Register und UID-Ergänzung,
 2. Name, Firma oder Bezeichnung und Adresse,
 3. Status des Eintrags im Handelsregister,
 4. Status des Eintrags im Mehrwertsteuerregister mit Beginn und Ende der
 Mehrwertsteuerpflicht;
+5.5 LEI zu einer UID-Einheit und Status des Eintrags im Register der Stiftung «Global Legal Entity Identifier Foundation» (GLEIF-Register);
+
+Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017
+(AS 2017 5155; BBl 2017 1).
+
+3
+
+431.03
+
+Statistik
 
 b.
 
@@ -196,18 +220,12 @@ das UID-Register.
 rung der Administrativeinheiten erforderlich sind.
 4 Der Bundesrat bezeichnet die Zusatz- und Systemmerkmale der UID-Einheiten.
 
-3
-
-431.03
-
-Statistik
-
 Art. 7
 
 Rechtswirkung der UID
 
 Die UID entfaltet keine Wirkungen nach dem Bundesgesetz vom 19. Dezember
-20033 über die elektronische Signatur.
+20036 über die elektronische Signatur.
 Art. 8
 
 Beschaffung, Aktualisierung und Verwendung der UID-Daten
@@ -216,8 +234,7 @@ Beschaffung, Aktualisierung und Verwendung der UID-Daten
 
 a.
 
-erstmals aus dem Betriebs- und Unternehmensregister nach Artikel 10
-Absatz 3 des Bundesstatistikgesetzes vom 9. Oktober 19924;
+erstmals aus dem Betriebs- und Unternehmensregister nach Artikel 10 Absatz 3 des Bundesstatistikgesetzes vom 9. Oktober 19927;
 
 b.
 
@@ -253,7 +270,21 @@ die Beendigung der wirtschaftlichen Tätigkeit einer UID-Einheit.
 
 Bundesrat kann weitere UID-Stellen bestimmen, deren Daten unverändert
 übernommen werden.
+
+6
+7
+
+4
+
+[AS 2004 5085, 2008 3437 Ziff. II 55. AS 2016 4651 Anhang Ziff. I]. Siehe heute: das
+BG vom 18. März 2016 (SR 943.03).
+SR 431.01
+
+Unternehmens-Identifikationsnummer. BG
+
 Art. 10
+
+431.03
 
 Administrativnummer
 
@@ -268,17 +299,30 @@ nur den UID-Stellen zugänglich, die sie zur Aufgabenerfüllung benötigen.
 und bezeichnet die zur Identifizierung der Administrativeinheiten erforderlichen
 Merkmale.
 
-3
-4
+2a. Abschnitt:8 LEI
+Art. 10a
 
-4
+Zuweisung der LEI
 
-SR 943.03
-SR 431.01
+1 Das BFS weist jeder UID-Einheit auf deren Verlangen eine LEI zu.
+2 UID-Einheiten, die Einheiten wie Fonds oder Tochtergesellschaften verwalten,
 
-Unternehmens-Identifikationsnummer
+können beim BFS eine LEI für jede einzelne Einheit beantragen.
+Art. 10b
 
-431.03
+Bekanntgabe der LEI-Daten
+
+Das BFS gibt der GLEIF die zur Registrierung im GLEIF-Register erforderlichen
+Daten bekannt.
+Art. 10c
+
+Kosten
+
+1 Die Zuweisung und die Erneuerung der LEI sind kostenpflichtig.
+2 Das BFS erbringt seine Dienstleistungen auf der Grundlage einer Kosten- und
+
+Leistungsrechnung; die Preise müssen kostendeckend sein.
+3 Das BFS gibt die Ansätze bekannt.
 
 3. Abschnitt:
 Bekanntgabe und Löschung der UID-Daten und Datenschutz
@@ -293,6 +337,18 @@ einzelnen UID-Einheiten.
 2 Der Bundesrat kann die UID ohne weitere Merkmale für Sammelabfragen öffent-
 
 lich zugänglich machen. Er regelt die Modalitäten der Abfrage.
+
+8
+
+Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017
+(AS 2017 5155; BBl 2017 1).
+
+5
+
+431.03
+
+Statistik
+
 3 Die Daten zu den Kernmerkmalen einer UID-Einheit werden nur mit deren Einwil-
 
 ligung veröffentlicht, soweit keine andere bundesgesetzliche Regelung die Veröffentlichung vorschreibt.
@@ -338,12 +394,7 @@ Vollzug
 
 Die Kantone erlassen die für den Vollzug notwendigen Ausführungsbestimmungen.
 Sie bringen diese dem Eidgenössischen Departement des Innern zur Kenntnis.
-5
-
-431.03
 Art. 16
-
-Statistik
 
 Änderung bisherigen Rechts
 
@@ -356,6 +407,13 @@ Art. 17
 
 dieses Gesetzes nach Artikel 5 Absatz 1 oder 2 zu verwenden und die UID-Daten
 nach Artikel 9 Absatz 1 dem BFS zu melden.
+
+6
+
+Unternehmens-Identifikationsnummer. BG
+
+431.03
+
 2 Der Bundesrat bestimmt diejenigen UID-Stellen, die die Pflichten nach Absatz 1
 
 bereits innert drei Jahren nach Inkrafttreten dieses Gesetzes erfüllen müssen.
@@ -394,22 +452,16 @@ müssen diese Einträge spätestens anlässlich der nächsten Mutation von Amtes
 wegen angepasst werden.
 4 Der Bundesrat regelt die Einzelheiten der Änderung.
 
-6
-
-Unternehmens-Identifikationsnummer
-
 Art. 20
-
-431.03
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 20115
+Datum des Inkrafttretens: 1. Januar 20119
 
-5
+9
 
 BRB vom 27. Okt. 2010
 
@@ -424,9 +476,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…6
+…10
 
-6
+10
 
 8
 
