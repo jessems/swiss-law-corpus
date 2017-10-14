@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/705"
 title: "Loi fédérale du 18 juin 2010 sur le numéro d'identification des entreprises (LIDE)"
 short: "LIDE"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-705-20110101-fr-pdf-a.pdf"
+version: "2017-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20171015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-705-20171015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le numéro d’identification des entreprises
 431.03
 
 (LIDE)
-du 18 juin 2010 (Etat le 1er janvier 2011)
+du 18 juin 2010 (Etat le 15 octobre 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 59, al. 4, 61, al. 4, 65, al. 2, 77, al. 2, 80, al. 1 et 2, 95, al. 1, 104, al. 1,
@@ -51,7 +51,11 @@ IDE);
 
 c.
 
-l’attribution et l’utilisation du numéro administratif en relation avec l’IDE.
+l’attribution et l’utilisation du numéro administratif en relation avec l’IDE;
+
+d.3
+
+l’attribution, à la demande de l’entité IDE, du numéro d’identification international unique (Legal Entity Identifier, LEI).
 
 Art. 3
 
@@ -64,23 +68,26 @@ a.
 IDE: le numéro non signifiant et immuable qui identifie une entité IDE de
 manière univoque;
 
-b.
-
-ajout IDE: l’indication supplémentaire qui précise si l’entité IDE n’est pas
-radiée du registre du commerce et si elle est inscrite comme assujettie au
-registre TVA;
-
 RO 2010 4989
 1
 RS 101
 2
 FF 2009 7093
+3
+Introduite par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 15 oct. 2017
+(RO 2017 5155; FF 2017 1).
 
 1
 
 431.03
 
 Statistique
+
+b.
+
+ajout IDE: l’indication supplémentaire qui précise si l’entité IDE n’est pas
+radiée du registre du commerce et si elle est inscrite comme assujettie au
+registre TVA;
 
 c.
 
@@ -107,8 +114,9 @@ raisons statistiques,
 
 d.
 
-services IDE: les unités administratives fédérales, cantonales et communales, les établissements de droit public et les institutions privées chargées de
-tâches de droit public qui gèrent des fichiers de données concernant des entités IDE du fait de leur activité économique;
+services IDE: les unités administratives fédérales, cantonales et communales, les établissements de droit public et les institutions privées chargées
+de tâches de droit public qui gèrent des fichiers de données concernant des
+entités IDE du fait de leur activité économique;
 
 e.
 
@@ -118,13 +126,22 @@ par certains services IDE pour l’exécution de leurs tâches;
 f.
 
 registre IDE: le registre central répertoriant les entités IDE et les entités
-administratives.
+administratives;
 
+g.4 LEI: le numéro non signifiant unique selon les recommandations du Global
+Legal Entity Identifier System (GLEIS) qui identifie une entité IDE et les
+entités gérées par elle, comme des fonds ou des filiales, de manière univoque
+au niveau international.
 2 Le Conseil fédéral décrit plus précisément les entités IDE et les services IDE.
+
+4
 
 2
 
-Numéro d'identification des entreprises
+Introduite par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 15 oct. 2017
+(RO 2017 5155; FF 2017 1).
+
+Numéro d’identification des entreprises. LF
 
 Section 2
 
@@ -176,13 +193,17 @@ Registre IDE
 2 Il contient les données relatives aux caractères suivants des entités IDE (données
 
 IDE):
+
+5
+
 a.
 
 caractères clés:
 1. IDE, statut de l’inscription au registre IDE et ajout IDE,
 2. nom, raison de commerce ou dénomination et adresse,
 3. statut de l’inscription au registre du commerce,
-4. statut de l’inscription au registre des assujettis, début et fin de l’assujettissement à la TVA;
+4. statut de l’inscription au registre des assujettis, début et fin de l’assujettissement à la TVA,
+5.5 LEI associé à l’entité IDE et statut de l’inscription au registre de la fondation Global Legal Entity Identifier Foundation (registre-GLEIF);
 
 b.
 
@@ -190,7 +211,15 @@ caractères additionnels: données servant à distinguer plus précisément
 l’entité IDE, notamment une désignation plus précise et des informations
 relatives à son activité économique;
 
+Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 15 oct. 2017
+(RO 2017 5155; FF 2017 1).
+
+3
+
+431.03
 c.
+
+Statistique
 
 caractères système: données techniques ou organisationnelles nécessaires à
 la tenue du registre IDE, notamment date d’inscription au registre IDE.
@@ -201,18 +230,12 @@ l’identification des entités administratives.
 4 Le Conseil fédéral désigne les caractères additionnels et les caractères système des
 
 entités IDE.
-3
-
-431.03
-
-Statistique
-
 Art. 7
 
 Portée juridique de l’IDE
 
 L’IDE n’a aucun des effets juridiques prévus par la loi fédérale du 19 décembre
-2003 sur la signature électronique3.
+2003 sur la signature électronique6.
 Art. 8
 
 Acquisition, actualisation et utilisation des données IDE
@@ -222,7 +245,7 @@ Acquisition, actualisation et utilisation des données IDE
 a.
 
 initialement, dans le Registre des entreprises et des établissements prévu à
-l’art. 10, al. 3, de la loi fédérale du 9 octobre 1992 sur la statistique fédérale4;
+l’art. 10, al. 3, de la loi fédérale du 9 octobre 1992 sur la statistique fédérale7;
 
 b.
 
@@ -260,13 +283,29 @@ informations.
 4 Le Conseil fédéral peut désigner d’autres services IDE dont les données sont
 
 reprises telles quelles.
+
+6
+
+7
+
+4
+
+[RO 2004 5085, 2008 3437 ch. II 55. RO 2016 4651 annexe ch. I]. Voir aujourd’hui la
+LF du 18 mars 2016 sur les services de certification dans le domaine de la signature
+électronique et des autres applications des certificats numériques (RS 943.03).
+RS 431.01
+
+Numéro d’identification des entreprises. LF
+
 Art. 10
+
+431.03
 
 Numéro administratif
 
-1 L’OFS désigne les services IDE qui peuvent faire inscrire des entités administrati-
+1 L’OFS désigne les services IDE qui peuvent faire inscrire des entités administra-
 
-ves dans le registre IDE. Il attribue le numéro administratif.
+tives dans le registre IDE. Il attribue le numéro administratif.
 2 Les numéros administratifs et leurs caractères ne sont pas publiés et sont unique-
 
 ment accessibles aux services IDE qui en ont besoin pour l’exécution de leurs
@@ -274,17 +313,30 @@ tâches.
 3 Le Conseil fédéral règle les modalités de l’attribution et de l’utilisation des numéros administratifs et spécifie les caractères nécessaires à l’identification des entités
 administratives.
 
-3
-4
+Section 2a8 LEI
+Art. 10a
 
-4
+Attribution du LEI
 
-RS 943.03
-RS 431.01
+1 L’OFS attribue un LEI à toute entité IDE qui en fait la demande.
+2 Les entités IDE qui gèrent des entités comme des fonds ou des filiales peuvent
 
-Numéro d'identification des entreprises
+demander un LEI pour chacune de ces entités.
+Art. 10b
 
-431.03
+Communication des données LEI
+
+L’OFS communique à la GLEIF les données nécessaires à l’inscription au registre
+GLEIF.
+Art. 10c
+
+Coûts
+
+1 L’attribution et le renouvellement du LEI sont payants.
+2 L’OFS fournit ses services selon les coûts calculés sur la base d’une comptabilité
+
+analytique; les montants facturés doivent couvrir les frais.
+3 Il publie les tarifs.
 
 Section 3
 Publication et radiation des données IDE, protection des données
@@ -299,6 +351,17 @@ entité IDE déterminée.
 2 Le Conseil fédéral peut rendre accessibles les seuls IDE, à l’exclusion des autres
 
 caractères, en cas de requêtes par lots. Il règle les modalités de la consultation.
+8
+
+Introduite par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 15 oct. 2017
+(RO 2017 5155; FF 2017 1).
+
+5
+
+431.03
+
+Statistique
+
 3 Les données relatives aux caractères clés d’une entité IDE sont publiées unique-
 
 ment avec son accord, sauf disposition contraire d’une autre loi fédérale.
@@ -347,13 +410,7 @@ Exécution
 
 Les cantons édictent les dispositions nécessaires à la mise en œuvre de la présente
 loi. Ils les communiquent au Département fédéral de l’intérieur.
-
-5
-
-431.03
 Art. 16
-
-Statistique
 
 Modification du droit en vigueur
 
@@ -369,6 +426,12 @@ les cinq ans suivant l’entrée en vigueur de la présente loi.
 2 Le Conseil fédéral désigne les services IDE qui doivent remplir les obligations
 
 visées à l’al. 1 dans les trois ans suivant l’entrée en vigueur de la présente loi.
+6
+
+Numéro d’identification des entreprises. LF
+
+431.03
+
 3 Au plus tard cinq ans après l’entrée en vigueur de la présente loi, l’IDE remplace
 
 tous les autres numéros d’identification des entités IDE utilisés par les services IDE
@@ -403,22 +466,16 @@ d’autres sujets de droit, ces inscriptions sont adaptées d’office au plus t
 mutation suivante.
 4 Le Conseil fédéral règle les modalités de la modification.
 
-6
-
-Numéro d'identification des entreprises
-
 Art. 20
-
-431.03
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 1er janvier 20115
+Date de l'entrée en vigueur: 1er janvier 20119
 
-5
+9
 
 ACF du 27 oct. 2010
 
@@ -433,10 +490,10 @@ Annexe
 
 Modification du droit en vigueur
 Les actes mentionnés ci-après sont modifiés comme suit:
-... 6
+…10
 
-6
+10
 
 8
 
-Les modifications peuvent être consultées au RO 2010 4989.
+Les mod. peuvent être consultées au RO 2010 4989.
