@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/280"
 title: "Ordinanza del 18 maggio 2016 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea"
 lang: "it"
-version: "2017-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20170602/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-280-20170602-it-pdf-a.pdf"
+version: "2017-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20171018/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-280-20171018-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,13 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica popolare democratica di Corea
-del 18 maggio 2016 (Stato 2 giugno 2017)
+del 18 maggio 2016 (Stato 18 ottobre 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
 in esecuzione delle risoluzioni 1718 (2006), 1874 (2009), 2087 (2013), 2094 (2013),
-2270 (2016) e 2321 (2016)2 del Consiglio di sicurezza delle Nazioni Unite,3
+2270 (2016), 2321 (2016), 2371 (2017) e 2375 (2017)2 del Consiglio di sicurezza
+delle Nazioni Unite (Consiglio di sicurezza dell’ONU),3
 ordina:
 
 Sezione 1: Definizioni
@@ -50,12 +51,12 @@ RU 2016 1459
 1
 RS 946.231
 2
-I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite possono essere
-consultati sul sito www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1718 Sanctions
-Commitee > Resolutions.
+I testi delle risoluzioni del Consiglio di sicurezza dell’ONU possono essere consultati sul
+sito www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1718 Sanctions Commitee >
+Resolutions.
 3
-Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
-(RU 2017 653).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00
+dal 18 ott. 2017 (RU 2017 5249).
 
 1
 
@@ -81,13 +82,36 @@ persone che agiscono in nome o per conto delle persone fisiche, delle imprese e 
 c.
 
 persone che violano la presente ordinanza o le risoluzioni pertinenti del
-Consiglio di sicurezza delle Nazioni Unite o che forniscono aiuti per
-eluderle.
+Consiglio di sicurezza dell’ONU4 o che forniscono aiuti per eluderle.
 
 2 La Segreteria di Stato della migrazione (SEM) può concedere deroghe al divieto di
 
-cui al capoverso 1, in conformità alle decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite oppure per tutelare interessi svizzeri.
-Art. 34
+cui al capoverso 1, in conformità alle decisioni del comitato competente del Consiglio di sicurezza dell’ONU oppure per tutelare interessi svizzeri.
+Art. 2a5
+
+Divieto di rilascio di permessi di lavoro
+
+1 Il rilascio di permessi di lavoro a cittadini della Repubblica popolare democratica
+
+di Corea è vietato.
+2 Previa
+
+autorizzazione del comitato competente del Consiglio di sicurezza
+dell’ONU, la SEM può concedere deroghe al divieto di cui al capoverso 1 se esse
+sono necessarie per:
+a.
+
+fornire aiuti umanitari;
+
+b.
+
+contribuire alla denuclearizzazione; oppure
+
+c.
+
+ulteriori scopi compatibili con le pertinenti risoluzioni del Consiglio di sicurezza dell’ONU.
+
+Art. 36
 
 Divieto di frequentare determinati cicli di studio
 
@@ -98,15 +122,34 @@ ingegneria aerospaziale e discipline correlate, scienza dei materiali avanzata, 
 fino al diploma di bachelor compreso.
 2 È sospesa qualsiasi cooperazione tecnica e scientifica con persone o gruppi soste-
 
-nuti ufficialmente dalla Repubblica popolare democratica di Corea o che rappresentano la Repubblica popolare democratica di Corea, ad eccezione della cooperazione
+nuti ufficialmente dalla Repubblica popolare democratica di Corea o che rappresen-
+
+4
+5
+6
+
+2
+
+Nuova espr. giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal
+18 ott. 2017 (RU 2017 5249). Di detta mod. é tenuto conto in tutto il presente testo.
+Introdotto n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017
+(RU 2017 5249).
+Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
+(RU 2017 653).
+
+Provvedimenti nei confronti della Repubblica popolare
+democratica di Corea. O
+
+946.231.127.6
+
+tano la Repubblica popolare democratica di Corea, ad eccezione della cooperazione
 in ambito medico.
 3 D’intesa con gli uffici competenti del Dipartimento federale degli affari esteri
 
 (DFAE) e conformemente alle decisioni del comitato competente del Consiglio di
-sicurezza delle Nazioni Unite, la Segreteria di Stato dell’economia (SECO) può
-autorizzare deroghe alle sospensioni di cui al capoverso 2, se la cooperazione non
-favorisce i programmi nucleari o missilistici della Repubblica popolare democratica
-di Corea.
+sicurezza dell’ONU, la Segreteria di Stato dell’economia (SECO) può autorizzare
+deroghe alle sospensioni di cui al capoverso 2, se la cooperazione non favorisce i
+programmi nucleari o missilistici della Repubblica popolare democratica di Corea.
 Art. 4
 
 Divieto concernente determinati servizi di formazione
@@ -114,20 +157,7 @@ Divieto concernente determinati servizi di formazione
 È vietato impartire una formazione militare, paramilitare o di polizia a formatori,
 consulenti e altri membri delle autorità della Repubblica popolare democratica di
 Corea.
-
-4
-
-2
-
-Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
-(RU 2017 653).
-
-Provvedimenti nei confronti della Repubblica popolare
-democratica di Corea. O
-
 Art. 5
-
-946.231.127.6
 
 Divieti concernenti materiale d’armamento e beni in relazione con
 armi di distruzione di massa
@@ -143,8 +173,8 @@ b.
 
 beni finalizzati a rafforzare direttamente le capacità operative delle forze armate della Repubblica popolare democratica di Corea, esclusi medicamenti,
 derrate alimentari e beni impiegabili esclusivamente per scopi umanitari o di
-sussistenza, purché il comitato competente del Consiglio di sicurezza delle
-Nazioni Unite sia stato informato in precedenza.5
+sussistenza, purché il comitato competente del Consiglio di sicurezza
+dell’ONU sia stato informato in precedenza.7
 
 2 Sono vietati l’acquisizione, l’acquisto, l’importazione, il transito e il trasporto dei
 beni di cui al capoverso 1 provenienti dalla Repubblica popolare democratica di
@@ -156,10 +186,24 @@ mesa a disposizione e l’accettazione di averi connessi alla vendita, alla forn
 all’importazione, all’esportazione, al transito, al transporto, all’acquisizione,
 all’acquisto, alla produzione, alla manutenzione e all’utilizzazione dei beni di cui al
 capoverso 1.
-4 Sono fatte salve le disposizioni della legge del 13 dicembre 19966 sul controllo dei
-beni a duplice impiego e della legge del 13 dicembre 19967 sul materiale bellico.
+4 Sono fatte salve le disposizioni della legge del 13 dicembre 19968 sul controllo dei
+beni a duplice impiego e della legge del 13 dicembre 19969 sul materiale bellico.
 
+7
+8
+9
+
+Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
+(RU 2017 653).
+RS 946.202
+RS 514.51
+
+3
+
+946.231.127.6
 Art. 6
+
+Commercio con l’estero
 
 Divieti concernenti il carburante per aeromobili
 
@@ -177,29 +221,13 @@ b.
 la vendita e la fornitura per aerei civili destinati al trasporto di passeggeri al
 di fuori della Repubblica popolare democratica di Corea per l’utilizzo esclusivo durante il volo verso la Repubblica popolare democratica di Corea e durante il volo di ritorno.
 
-3 Previa autorizzazione del comitato competente del Consiglio di sicurezza delle
+3 Previa
 
-Nazioni Unite, la SECO può concedere deroghe per le forniture per scopi umanitari
-comprovati.8
+autorizzazione del comitato competente del Consiglio di sicurezza
+dell’ONU, la SECO può concedere deroghe per le forniture per scopi umanitari
+comprovati.10
 
-5
-6
-7
-8
-
-Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
-(RU 2017 653).
-RS 946.202
-RS 514.51
-Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
-(RU 2017 653).
-
-3
-
-946.231.127.6
 Art. 7
-
-Commercio con l’estero
 
 Divieti concernenti le materie prime
 
@@ -218,80 +246,141 @@ b.
 
 la transazione non è legata al conseguimento di entrate per i programmi
 nucleari o missilistici della Repubblica popolare democratica di Corea o ad
-altre attività vietate secondo la presente ordinanza.9
+altre attività vietate secondo la presente ordinanza.11
 
-2bis Il carbone che ha origine nella Repubblica popolare democratica di Corea è
-escluso dal divieto di cui al capoverso 1 se:
+2bis ...12
+2ter ...13
+3 ...14
 
-a.
-
-le esportazioni già avvenute in tutti gli Stati membri delle Nazioni Unite non
-hanno superato il valore complessivo annuo di 400 870 018 USD o il quantitativo totale annuo di 7 500 000 tonnellate;
-
-b.
-
-nella sua acquisizione non sono coinvolte persone fisiche, imprese e organizzazioni legate ai programmi nucleari e missilistici della Repubblica popolare democratica di Corea o ad altre attività vietate secondo la presente ordinanza, comprese le persone, le imprese e le organizzazioni di cui all’articolo
-9 capoverso 1; e
-
-c.
-
-la transazione è finalizzata esclusivamente a scopi di sussistenza e non è
-legata al conseguimento di entrate per i programmi nucleari o missilistici
-della Repubblica popolare democratica di Corea o ad altre attività vietate
-secondo la presente ordinanza.10
-
-2ter Le transazioni previste dai capoversi 2 e 2bis devono essere preventivamente
-
-notificate alla SECO, che informa il comitato competente del Consiglio di sicurezza
-delle Nazioni Unite.11
-3 Sono esclusi dal divieto di cui al capoverso 1 il ferro e i minerali di ferro se:
-
-a.
-
-i beni sono finalizzati esclusivamente a scopi di sussistenza; e
-
-b.
-
-la transazione non è legata al conseguimento di entrate per i programmi nucleari o missilistici della Repubblica popolare democratica di Corea o ad altre attività vietate secondo la presente ordinanza.
-
-Art. 7a12
-
-Divieti in materia di statue, elicotteri e navi
-
-1 Sono vietati l’acquisizione, l’acquisto, l’importazione, il transito e il trasporto di
-
-statue provenienti dalla Repubblica popolare democratica di Corea.
-9
 10
 11
 12
+13
+14
 
 4
 
 Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
 (RU 2017 653).
-Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017 (RU 2017 653).
-Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017 (RU 2017 653).
-Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017 (RU 2017 653).
+Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
+(RU 2017 653).
+Introdotto dal n. I dell’O del 22 feb. 2017 (RU 2017 653). Abrogato dal n. I dell’O del 18
+ott. 2017, con effetto dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+Introdotto dal n. I dell’O del 22 feb. 2017 (RU 2017 653). Abrogato dal n. I dell’O del 18
+ott. 2017, con effetto dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dalle ore 18.00 dal 18 ott. 2017 (RU
+2017 5249).
 
 Provvedimenti nei confronti della Repubblica popolare
 democratica di Corea. O
 
 946.231.127.6
 
+4 Sono vietati la vendita, la fornitura, l’esportazione, il transito e il trasporto a desti-
+
+nazione della Repubblica popolare democratica di Corea dei seguenti beni:
+a.
+
+condensati e condensati del gas naturale di cui all’allegato 4 numero 13;
+
+b.
+
+prodotti derivati dal petrolio di cui all’allegato 4 numero 14.15
+
+5 Il divieto di cui al capoverso 4 lettera b non si applica se:
+
+a.
+
+le importazioni della Repubblica popolare democratica di Corea non superano annualmente i 2 milioni di barili;
+
+b.
+
+nella transazione non sono coinvolte persone fisiche, imprese e organizzazioni legate ai programmi nucleari e missilistici della Repubblica popolare
+democratica di Corea o ad altre attività vietate secondo la presente ordinanza, comprese le persone, le imprese e le organizzazioni di cui all’articolo 9
+capoverso 1; e
+
+c.
+
+la transazione è finalizzata esclusivamente a scopi di sussistenza e non è legata al conseguimento di entrate per i programmi nucleari o missilistici della
+Repubblica popolare democratica di Corea o ad altre attività vietate secondo
+la presente ordinanza.16
+
+6 La vendita, la fornitura, l’esportazione, il transito e il trasferimento di petrolio
+
+greggio alla Repubblica popolare democratica di Corea non devono superare annualmente le quantità registrate nei 12 mesi precedenti l’11 settembre 2017.17
+7 Le transazioni previste dai capoversi 2, 5 e 6 devono essere preventivamente
+
+notificate alla SECO, che informa il comitato competente del Consiglio di sicurezza
+dell’ONU.18
+Art. 7a19
+
+Divieti concernenti statue, elicotteri, navi e tessuti20
+
+1 Sono vietati l’acquisizione, l’acquisto, l’importazione, il transito e il trasporto di
+
+statue provenienti dalla Repubblica popolare democratica di Corea.
 2 Sono vietati la vendita, la fornitura, l’esportazione, il transito e il trasporto di nuovi
 
 elicotteri e navi a destinazione della Repubblica popolare democratica di Corea.
+
+15
+16
+17
+18
+19
+20
+
+Introdotto n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017
+(RU 2017 5249).
+Introdotto n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017
+(RU 2017 5249).
+Introdotto n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017
+(RU 2017 5249).
+Introdotto n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017
+(RU 2017 5249).
+Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017 (RU 2017 653).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00
+dal 18 ott. 2017 (RU 2017 5249).
+
+5
+
+946.231.127.6
+
+Commercio con l’estero
+
+2bis Sono vietati l’acquisizione, l’acquisto, l’importazione, il transito e il trasporto di
+tessuti, comprese stoffe, capi d’abbigliamento semilavorati o finiti, provenienti dalla
+Repubblica popolare democratica di Corea.21
 3 D’intesa con gli uffici competenti del DFAE e previa autorizzazione del comitato
 
-competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare
-deroghe ai divieti di cui ai capoversi 1 e 2.
+competente del Consiglio di sicurezza dell’ONU, la SECO può autorizzare deroghe
+ai divieti di cui ai capoversi 1–2bis.22
+Art. 7b23
+
+Divieti concernenti pesce e frutti di mare
+
+Sono vietati l’acquisizione, l’acquisto, l’importazione, il transito e il trasporto di
+pesce e frutti di mare, compresi crostacei, molluschi e altri invertebrati marini di
+ogni tipo di cui all’allegato 7 provenienti dalla Repubblica popolare democratica di
+Corea.
 Art. 8
 
 Divieti concernenti i beni di lusso
 
 Sono vietati la vendita, la fornitura, l’esportazione e il transito a destinazione della
 Repubblica popolare democratica di Corea dei beni di lusso di cui all’allegato 5.
+Art. 8a24
+
+Divieti concernenti joint venture e cooperative
+
+1 Sono vietati il mantenimento e la gestione di joint venture esistenti nonché la
+
+costituzione di nuove joint venture o cooperative con persone fisiche, imprese o
+organizzazioni della Repubblica popolare democratica di Corea.
+2 Previa
+
+autorizzazione del comitato competente del Consiglio di sicurezza
+dell’ONU, la SECO può concedere deroghe, in particolare per progetti infrastrutturali non commerciali
 Art. 9
 
 Blocco degli averi e delle risorse economiche
@@ -299,6 +388,14 @@ Blocco degli averi e delle risorse economiche
 1 Sono bloccati gli averi e le risorse economiche, incluse le navi di cui all’allegato 6,
 
 di proprietà o sotto il controllo di:
+
+21
+22
+23
+24
+
+6
+
 a.
 
 persone fisiche, imprese o organizzazioni di cui all’allegato 1;
@@ -312,6 +409,20 @@ c.
 
 imprese o organizzazioni di proprietà o sotto il controllo di persone fisiche,
 imprese o organizzazioni di cui alle lettere a o b.
+
+Introdotto n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017
+(RU 2017 5249).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00
+dal 18 ott. 2017 (RU 2017 5249).
+Introdotto n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017
+(RU 2017 5249).
+Introdotto n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017
+(RU 2017 5249).
+
+Provvedimenti nei confronti della Repubblica popolare
+democratica di Corea. O
+
+946.231.127.6
 
 2 Sono bloccati gli averi e le risorse economiche, incluse le navi di cui all’allegato 6,
 
@@ -343,16 +454,10 @@ Art. 10
 
 Divieti concernenti servizi finanziari e trasferimenti di averi
 
-1 È vietato fornire servizi finanziari e mettere a disposizione averi e risorse econo-
+1 È vietato fornire servizi finanziari, compreso il clearing, o mettere a disposizione
 
-miche, inclusi denaro contante e oro, in relazione con i programmi nucleari o missilistici della Repubblica popolare democratica di Corea o con altre attività vietate
-secondo la presente ordinanza.
-5
-
-946.231.127.6
-
-Commercio con l’estero
-
+averi e risorse economiche, inclusi denaro contante e oro, in relazione con i programmi nucleari o missilistici della Repubblica popolare democratica di Corea o con
+altre attività vietate secondo la presente ordinanza.25
 2 È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni che
 
 sottostanno al blocco di cui all’articolo 9 oppure mettere altrimenti a loro disposizione, direttamente o indirettamente, averi e risorse economiche.
@@ -382,9 +487,26 @@ contribuire alla denuclearizzazione.
 
 4 La SECO autorizza le deroghe di cui al capoverso 3 d’intesa con gli uffici compe-
 
-tenti del DFAE e del Dipartimento federale delle finanze, conformemente alle risoluzioni pertinenti del Consiglio di sicurezza delle Nazioni Unite e, qualora applicabile, previa autorizzazione del comitato competente del Consiglio di sicurezza delle
-Nazioni Unite.13
-Art. 10a14
+tenti del DFAE e del Dipartimento federale delle finanze, conformemente alle riso-
+
+25
+
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal
+18 ott. 2017 (RU 2017 5249).
+
+7
+
+946.231.127.6
+
+Commercio con l’estero
+
+luzioni pertinenti del Consiglio di sicurezza dell’ONU e, qualora applicabile, previa
+autorizzazione del comitato competente del Consiglio di sicurezza dell’ONU.26
+5 Sono escluse dai divieti le transazioni finanziarie con la banca per il commercio
+
+estero o la compagnia d’assicurazioni nazionale della Repubblica popolare democratica di Corea necessarie per la gestione delle rappresentanze diplomatiche o consolari nella Repubblica popolare democratica di Corea o che d’intesa con le Nazioni
+Unite servono a scopi umanitari.27
+Art. 10a28
 
 Divieti in materia di rappresentanze diplomatiche e consolari in
 Svizzera e nella Repubblica popolare democratica di Corea
@@ -411,22 +533,8 @@ tanze di banche della Repubblica popolare democratica di Corea.
 
 a.
 
-13
-14
-
-6
-
 costituire joint venture con banche della Repubblica popolare democratica di
 Corea;
-
-Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
-(RU 2017 653).
-Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017 (RU 2017 653).
-
-Provvedimenti nei confronti della Repubblica popolare
-democratica di Corea. O
-
-946.231.127.6
 
 b.
 
@@ -437,10 +545,29 @@ c.
 
 instaurare e intrattenere relazioni di corrispondenza con banche della Repubblica popolare democratica di Corea.
 
-3 Previa autorizzazione del comitato competente del Consiglio di sicurezza delle
+3 Previa
 
-Nazioni Unite, la SECO può concedere deroghe al divieto di cui al capoverso 2.
-Art. 1215
+autorizzazione del comitato competente del Consiglio di sicurezza
+dell’ONU, la SECO può concedere deroghe al divieto di cui al capoverso 2.
+
+26
+27
+28
+
+8
+
+Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
+(RU 2017 653).
+Introdotto n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017
+(RU 2017 5249).
+Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017 (RU 2017 653).
+
+Provvedimenti nei confronti della Repubblica popolare
+democratica di Corea. O
+
+Art. 1229
+
+946.231.127.6
 
 Succursali di banche svizzere nella Repubblica popolare democratica
 di Corea
@@ -451,8 +578,8 @@ conti bancari da parte di banche svizzere nella Repubblica popolare democratica 
 Corea.
 2 D’intesa con gli uffici competenti del DFAE e previa autorizzazione del comitato
 
-competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare
-deroghe ai divieti di cui al capoverso 1 per:
+competente del Consiglio di sicurezza dell’ONU, la SECO può autorizzare deroghe
+ai divieti di cui al capoverso 1 per:
 a.
 
 fornire aiuti umanitari;
@@ -468,9 +595,9 @@ sue organizzazioni correlate;
 
 d.
 
-ulteriori scopi compatibili con le pertinenti risoluzioni del Consiglio di sicurezza delle Nazioni Unite.
+ulteriori scopi compatibili con le pertinenti risoluzioni del Consiglio di sicurezza dell’ONU.
 
-Art. 1316
+Art. 1330
 
 Divieto concernente il sostegno finanziario del commercio
 
@@ -480,8 +607,8 @@ con la Repubblica popolare democratica di Corea, inclusa la concessione di credi
 garanzie e assicurazioni alle esportazioni.
 2 D’intesa con gli uffici competenti del DFAE e previa autorizzazione del comitato
 
-competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare
-deroghe al divieto di cui al capoverso 1.
+competente del Consiglio di sicurezza dell’ONU, la SECO può autorizzare deroghe
+al divieto di cui al capoverso 1.
 Art. 14
 
 Divieto di onorare determinati crediti
@@ -489,22 +616,15 @@ Divieto di onorare determinati crediti
 È vietato onorare crediti delle seguenti persone fisiche, imprese e organizzazioni se
 vi è correlazione tra queste e un contratto o un’attività la cui esecuzione viene impedita o pregiudicata direttamente o indirettamente da misure previste dalla presente
 ordinanza:
+
+29
+30
+
 a.
-15
-16
 
 il governo della Repubblica popolare democratica di Corea;
-Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
-(RU 2017 653).
-Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
-(RU 2017 653).
 
-7
-
-946.231.127.6
 b.
-
-Commercio con l’estero
 
 persone fisiche, imprese e organizzazioni che si trovano nella Repubblica
 popolare democratica di Corea;
@@ -519,7 +639,17 @@ persone fisiche, imprese e organizzazioni che operano in nome o per conto
 del Governo oppure persone, imprese e organizzazioni di cui alle lettere b e
 c.
 
-Art. 1517
+Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
+(RU 2017 653).
+Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
+(RU 2017 653).
+
+9
+
+946.231.127.6
+Art. 1531
+
+Commercio con l’estero
 
 Divieti concernenti il traffico marittimo e aereo
 
@@ -537,22 +667,24 @@ imprese e organizzazioni che hanno violato le misure della presente ordinanza o 
 agiscono in nome o per conto delle suddette persone fisiche, imprese o organizzazioni.
 4 D’intesa con gli uffici competenti del DFAE e in conformità alle decisioni del
 
-comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può
-autorizzare deroghe ai divieti di cui ai capoversi 1 e 3.
+comitato competente del Consiglio di sicurezza dell’ONU, la SECO può autorizzare
+deroghe ai divieti di cui ai capoversi 1 e 3.
 5 È vietato registrare navi nella Repubblica popolare democratica di Corea, ottenere
 
 l’autorizzazione affinché una nave batta la bandiera della Repubblica popolare
 democratica di Corea o essere proprietario, assuntore di leasing o gestore di una
-nave battente bandiera della Repubblica popolare democratica di Corea oppure
-fornire servizi correlati, inclusi servizi assicurativi.
+nave battente bandiera della Repubblica popolare democratica di Corea, noleggiare
+una simile nave oppure fornire servizi correlati, inclusi servizi assicurativi.32
+5bis È vietata qualsiasi attività di trasbordo da una nave a un’altra con navi che battono la bandiera della Repubblica popolare democratica di Corea di beni provenienti
+dalla Repubblica popolare democratica di Corea o ad essa destinati nonché fornire
+qualsiasi forma di assistenza a tali attività trasbordo.33
 6 È vietato fornire servizi di assicurazione o riassicurazione per navi appartenenti
 
 alla Repubblica popolare democratica di Corea o da essa controllate o gestite.
 7 D’intesa con gli uffici competenti del DFAE e in conformità alle decisioni del
 
-comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può
-autorizzare deroghe al divieto di cui al capoverso 6 se le attività delle nave servono
-esclusivamente:
+comitato competente del Consiglio di sicurezza dell’ONU, la SECO può autorizzare
+deroghe al divieto di cui al capoverso 6 se le attività delle nave servono esclusivamente:
 a.
 
 a soddisfare il fabbisogno vitale e non sono esercitate da persone e imprese
@@ -566,39 +698,43 @@ a scopi umanitari.
 
 ritenere che a bordo vi siano beni la cui vendita, fornitura, esportazione o transito
 violano la presente ordinanza.
+9 Il divieto di cui al capoverso 8 non si applica in caso di atterraggio d’emergenza o
+di atterraggio per scopi di verifica.
+31
+32
+33
 
-17
-
-8
+10
 
 Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
 (RU 2017 653).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00
+dal 18 ott. 2017 (RU 2017 5249).
+Introdotto n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017
+(RU 2017 5249).
 
 Provvedimenti nei confronti della Repubblica popolare
 democratica di Corea. O
 
 946.231.127.6
 
-9 Il divieto di cui al capoverso 8 non si applica in caso di atterraggio d’emergenza o
-di atterraggio per scopi di verifica.
-
 Sezione 3: Esecuzione e disposizioni penali
 Art. 16
 
 Controllo ed esecuzione
 
-1 La SECO sorveglia l’esecuzione dei provvedimenti di cui agli articoli 3–14 e
+1 La SECO sorveglia l’esecuzione dei provvedimenti di cui agli articoli 3–14, 15
 
-all’articolo 15 capoversi 3, 4 e 7.18
+capoversi 4, 6 e 7 e 18.34
 1bis L’Ufficio federale dell’aviazione civile sorveglia l’esecuzione dei provvedimenti
-
-di cui all’articolo 15 capoversi 1, 2, 8 e 9 per quanto concerne gli aerei.19
+di cui all’articolo 15 capoversi 1, 2, 8 e 9 per quanto concerne gli aerei.35
 1ter L’Ufficio svizzero della navigazione marittima sorveglia l’esecuzione dei prov-
 
-vedimenti di cui all’articolo 15 capoversi 1, 2, 5 e 6 per quanto concerne le navi.20
+vedimenti di cui all’articolo 15 capoversi 1, 2, 5 e 5bis, per quanto concerne le navi
+battenti la bandiera della Svizzera.36
 2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
-colo 2.
+colo 2 e del divieto di rilascio di permessi di lavoro di cui all’articolo 2a.37
 3 Il controllo al confine è di competenza dell’Amministrazione federale delle dogane
 
 (AFD).
@@ -615,10 +751,10 @@ Controlli dell’importazione, dell’esportazione e del transito
 
 da e verso la Repubblica popolare democratica di Corea. In caso di dubbi l’AFD
 blocca la spedizione e informa la SECO che decide l’iter da seguire. La SECO può
-ritirare o confiscare i beni.21
+ritirare o confiscare i beni.38
 2 La persona soggetta all’obbligo di dichiarazione ai sensi dell’articolo 26 della
 
-legge del 18 marzo 200522 sulle dogane notifica per iscritto alla SECO i beni da
+legge del 18 marzo 200539 sulle dogane notifica per iscritto alla SECO i beni da
 esportare verso la Repubblica popolare democratica di Corea almeno cinque giorni
 lavorativi prima dell’esportazione prevista. Conformemente alle istruzioni della
 SECO trasmette la spedizione a un ufficio doganale ai fini di una verifica.
@@ -626,21 +762,25 @@ SECO trasmette la spedizione a un ufficio doganale ai fini di una verifica.
 
 devono essere notificate in anticipo analogamente al capoverso 2.
 
-18
-19
-20
-21
-22
+34
+35
+36
+37
+38
+39
 
-Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
-(RU 2017 653).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00
+dal 18 ott. 2017 (RU 2017 5249).
 Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017 (RU 2017 653).
-Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017 (RU 2017 653).
+Introdotto dal n. I dell’O del 22 feb. 2017 (RU 2017 653). Nuovo testo giusta il n. I dell’O
+del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00
+dal 18 ott. 2017 (RU 2017 5249).
 Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
 (RU 2017 653).
 RS 631.0
 
-9
+11
 
 946.231.127.6
 Art. 18
@@ -654,7 +794,7 @@ Dichiarazioni obbligatorie
 averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti
 nel campo d’applicazione del blocco di cui all’articolo 9 capoversi 1 e 2 li dichiarano senza indugio alla SECO.
 1bis Le banche devono segnalare immediatamente alla SECO tutti i conti che amministrano per le rappresentanze diplomatiche e consolari della Repubblica popolare
-democratica di Corea e per i loro collaboratori.23
+democratica di Corea e per i loro collaboratori.40
 2 Le dichiarazioni devono indicare i nomi dei beneficiari, nonché l’oggetto e il
 
 valore degli averi e delle risorse economiche bloccati.
@@ -664,10 +804,10 @@ Disposizioni penali
 
 1 Chiunque viola gli articoli 2–15 o 22 capoversi 1–5 è punito conformemente
 
-all’articolo 9 LEmb.24
+all’articolo 9 LEmb.41
 2 Chiunque viola gli articoli 17 capoverso 2 o 3, 18 o 22 capoverso 6 è punito con-
 
-formemente all’articolo 10 LEmb.25
+formemente all’articolo 10 LEmb.42
 3 Le violazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
 
 SECO; essa può ordinare sequestri e confische.
@@ -677,9 +817,8 @@ Art. 20
 1 Le
 
 liste delle persone fisiche, imprese e organizzazioni o risorse economiche
-(allegati 1 e 6) emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite
-o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite vengono
-recepite automaticamente.
+(allegati 1 e 6) emanate o aggiornate dal Consiglio di sicurezza dell’ONU o dal
+comitato competente del Consiglio di sicurezza dell’ONU vengono recepite automaticamente.
 
 2 Le voci secondo gli allegati 1 e 6 non sono pubblicate né nella Raccolta ufficiale
 
@@ -690,14 +829,14 @@ Art. 21
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 25 ottobre 200626 che istituisce provvedimenti nei confronti della
+L’ordinanza del 25 ottobre 200643 che istituisce provvedimenti nei confronti della
 Repubblica popolare democratica di Corea è abrogata.
-23
-24
-25
-26
+40
+41
+42
+43
 
-10
+12
 
 Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017 (RU 2017 653).
 Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
@@ -721,39 +860,78 @@ democratica di Corea presenti in Svizzera devono essere chiuse entro il 2 giugno
 2016.
 2 Le partecipazioni e le relazioni esistenti secondo l’articolo 11 capoverso 2 devono
 essere interrotte definitivamente entro il 2 giugno 2016.
-3 ...27
+3 ...44
 4 Le succursali, le filiali e le rappresentanze nonché i conti bancari delle banche
 
 svizzere esistenti nella Repubblica popolare democratica di Corea devono essere
-chiusi entro il 31 marzo 2017.28
+chiusi entro il 31 marzo 2017.45
 5 I conti bancari in soprannumero secondo l’articolo 10a capoversi 1 e 2 devono
 
-essere chiusi entro il 31 marzo 2017.29
+essere chiusi entro il 31 marzo 2017.46
 6 La cessazione delle relazioni commerciali di cui ai capoversi 1–5 deve essere
 
-comunicata immediatamente alla SECO.30
-Art. 23
+comunicata immediatamente alla SECO.47
+Art. 22a48
 
-Entrata in vigore
+Disposizioni transitorie della modifica del 18 ottobre 2017
 
-La presente ordinanza entra in vigore il 18 maggio 2016 alle ore 18.00.
+1 Il divieto di cui all’articolo 2a capoverso 1 non si applica al rilascio di permessi di
 
-27
-28
-29
-30
+lavoro:
+a.
+
+relativi a contratti scritti stipulati prima dell’11 settembre 2017; e
+
+b.
+
+alle persone che hanno ottenuto un permesso di soggiorno prima dell’11 settembre 2017.
+
+2 Per il periodo compreso tra il 1° ottobre 2017 e il 31 dicembre 2017 vale, anziché
+
+il numero massimo di 2 milioni di barili di cui all’articolo 7 capoverso 5 lettera a, il
+numero massimo di 500 000 barili.
+3 Il divieto di cui all’articolo 7a capoverso 2bis non si applica ai contratti scritti
+riguardanti l’importazione di tessuti stipulati prima dell’11 settembre 2017. Tali
+importazioni possono essere effettuate al più tardi il 10 dicembre 2017.
+4 Le transazioni di cui al capoverso 3 devono essere segnalate immediatamente alla
+
+SECO affinché il comitato competente del Consiglio di sicurezza dell’ONU possa
+essere informato al più tardi il 24 gennaio 2018.
+5 Le joint venture e le cooperative esistenti di cui all’articolo 8a devono essere
+
+sciolte entro il 9 gennaio 2018.
+
+44
+45
+46
+47
+48
 
 Abrogato dal n. I dell’O del 22 feb. 2017, con effetto dal 22 feb. 2017 (RU 2017 653).
 Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
 (RU 2017 653).
 Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017 (RU 2017 653).
 Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017 (RU 2017 653).
+Introdotto n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017
+(RU 2017 5249).
 
-11
+13
 
 946.231.127.6
+Art. 23
 
 Commercio con l’estero
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 18 maggio 2016 alle ore 18.00.
+
+14
+
+Provvedimenti nei confronti della Repubblica popolare
+democratica di Corea. O
+
+946.231.127.6
 
 Allegato 1
 (art. 2 cpv. 1 lett. a, 9 cpv.1 lett. a)
@@ -762,15 +940,13 @@ Persone fisiche soggette al divieto di entrata e di transito e alle
 sanzioni finanziarie nonché imprese e organizzazioni soggette
 alle sanzioni finanziarie
 Nota
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato
-competente del Consiglio di sicurezza delle Nazioni Unite31.
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza dell’ONU o dal comitato competente
+del Consiglio di sicurezza dell’ONU49.
 2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
-Management) il giorno feriale successivo al comunicato delle Nazioni Unite32.
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite50.
 
-31
-32
-
-12
+49
+50
 
 La lista è consultabile sul sito www.un.org/en/sc/ > Subsidiary Organs > Sanctions >
 1718 Sanctions Committee (DPRK) > Sanctions List Materials.
@@ -779,29 +955,32 @@ esterna & Cooperazione economica > Controlli all’esportazione e sanzioni > San
 Embarghi. La versione cartacea della lista può essere ordinata presso la SECO, settore
 Sanzioni, Holzikofenweg 36, 3003 Berna.
 
+15
+
 946.231.127.6
 
-Provvedimenti nei confronti della Repubblica popolare
-democratica di Corea. O
+Commercio con l’estero
 
-Allegato 233
+Allegato 251
 (art. 5 cpv. 1 lett. a)
 
 Materiale d’armamento e beni in relazione con armi
 di distruzione di massa
 
-33
-34
-35
+51
+52
+53
+
+16
 
 1.
 
-Beni di cui all’allegato 1 dell’ordinanza del 25 febbraio 199834 sul materiale
+Beni di cui all’allegato 1 dell’ordinanza del 25 febbraio 199852 sul materiale
 bellico;
 
 2.
 
-beni di cui all’allegato 2 parte 1 dell’ordinanza del 3 giugno 201635 sul controllo dei beni a duplice impiego (OBDI);
+beni di cui all’allegato 2 parte 1 dell’ordinanza del 3 giugno 201653 sul controllo dei beni a duplice impiego (OBDI);
 
 3.
 
@@ -826,13 +1005,12 @@ Nuovo testo giusta il n. II cpv. 1 dell’O del 22 feb. 2017, in vigore dal 22 f
 RS 514.511
 RS 946.202.1
 
-13
+Provvedimenti nei confronti della Repubblica popolare
+democratica di Corea. O
 
 946.231.127.6
 
-Commercio con l’estero
-
-Allegato 336
+Allegato 354
 (art. 6 cpv. 1)
 
 Carburanti per aeromobili
@@ -857,19 +1035,18 @@ essere utilizzato come carburante:
 
 Idrazina come carburante per missili
 
-36
-
-14
+54
 
 Aggiornato dal n. II cpv. 2 dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
 (RU 2017 653).
 
-Provvedimenti nei confronti della Repubblica popolare
-democratica di Corea. O
+17
 
 946.231.127.6
 
-Allegato 437
+Commercio con l’estero
+
+Allegato 455
 (art. 7 cpv. 1)
 
 Materie prime
@@ -952,18 +1129,44 @@ Minerali di zinco e loro concentrati
 Oggetti di oreficeria e loro parti, di metalli preziosi
 o di placcati o doppiati di metalli preziosi
 
-37
+55
 
-Nuovo testo giusta il n. I dell’O del DEFR del 1° giu. 2017, in vigore dal 2 giu. 2017
-(RU 2017 3271).
+18
 
-15
+Nuovo testo giusta il n. I dell’O del DEFR del 1° giu. 2017 (RU 2017 3271). Aggiornato
+dal n. II cpv. 1 dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal
+18 ott. 2017 (RU 2017 5249).
+
+Provvedimenti nei confronti della Repubblica popolare
+democratica di Corea. O
+
+Voce di tariffa
+
+Designazione delle merci
+
+12. 78
+2607.0000
+
+Piombo e lavori di piombo
+Minerali di piombo e loro concentrati
+
+13. 27
+
+Condensati e condensati di gas naturale
+
+14. 27
+
+Prodotti derivati dal petrolio
+
+946.231.127.6
+
+19
 
 946.231.127.6
 
 Commercio con l’estero
 
-Allegato 538
+Allegato 556
 (art. 8)
 
 Beni di lusso
@@ -1022,9 +1225,9 @@ equitazione e sport acquatici;
 come piste da bowling, giochi d’azzardo e giochi a monete o a banconote;
 23. infrastrutture e attrezzature per impianti sportivi di lusso come stazioni sciistiche e piscine;
 24. articoli di cristallo al piombo;
-38
+56
 
-16
+20
 
 Aggiornato dal n. II cpv. 2 dell’O del 22 feb. 2017 (RU 2017 653). Correzione del
 28 feb. 2017 (RU 2017 685).
@@ -1038,7 +1241,7 @@ democratica di Corea. O
 26. articoli di porcellana il cui prezzo di vendita è superiore a fr. 100.–/pezzo;
 27. armi da caccia, per il tiro sportivo e relative munizioni.
 
-17
+21
 
 946.231.127.6
 
@@ -1051,16 +1254,15 @@ Navi sotto il controllo della Ocean Maritime Management
 Company (OMM)
 Nota
 1. Il presente allegato corrisponde alla lista delle navi designate dal Consiglio di
-sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza
-delle Nazioni Unite poste sotto il controllo della Ocean Maritime Management
-Company (OMM 39.
+sicurezza dell’ONU o dal comitato competente del Consiglio di sicurezza dell’ONU
+poste sotto il controllo della Ocean Maritime Management Company (OMM 57.
 2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
-Management) il giorno feriale successivo al comunicato delle Nazioni Unite40.
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite58.
 
-39
-40
+57
+58
 
-18
+22
 
 La lista è consultabile sul sito www.un.org/en/sc/ > Subsidiary Organs > Sanctions >
 1718 Sanctions Committee (DPRK) > Sanctions List Materials.
@@ -1068,3 +1270,43 @@ La banca dati SESAM è liberamente accessibile sul sito www.seco.admin.ch > Poli
 esterna & Cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni /
 Embarghi. La versione cartacea della lista può essere ordinata presso la SECO, settore
 Sanzioni, Holzikofenweg 36, 3003 Berna.
+
+Provvedimenti nei confronti della Repubblica popolare
+democratica di Corea. O
+
+946.231.127.6
+
+Allegato 759
+(art. 7b)
+
+Pesce e frutti di mare
+Voce di tariffa
+
+Designazione delle merci
+
+1. 03
+
+Pesci, crostacei, molluschi e altri invertebrati acquatici
+
+2. 1604
+
+Preparazioni e conserve di pesce; caviale e suoi succedanei
+preparati con uova di pesce
+
+3. 1605
+
+Crostacei, molluschi e altri invertebrati acquatici, preparati o
+conservati
+
+59
+
+Introdotto dal n. II cpv. 2 dell’O del 18 ott. 2017, in vigore dalle ore 18.00
+dal 18 ott. 2017 (RU 2017 5249).
+
+23
+
+946.231.127.6
+
+24
+
+Commercio con l’estero
