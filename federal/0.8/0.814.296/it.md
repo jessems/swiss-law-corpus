@@ -4,13 +4,14 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Convenzione internazionale del 2004 del 13 febbraio 2004 per il controllo e la gestione delle acque di zavorra e dei sedimenti delle navi (con all.)"
 lang: "it"
-version: "2017-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20170908/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-459-20170908-it-pdf-a.pdf"
+version: "2017-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20171018/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-459-20171018-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.814.296
 Traduzione
+
+0.814.296
 
 Convenzione internazionale del 2004
 per il controllo e la gestione delle acque di zavorra
@@ -20,7 +21,7 @@ Approvata dall’Assemblea federale il 22 marzo 20131
 Strumento di adesione depositato dalla Svizzera il 24 settembre 2013
 Entrata in vigore per la Svizzera l’8 settembre 2017
 
-(Stato 8 settembre 2017)
+(Stato 18 ottobre 2017)
 
 Le Parti alla presente Convenzione,
 ricordando l’articolo 196 paragrafo 1 della Convenzione delle Nazioni Unite del
@@ -45,6 +46,8 @@ consapevoli dell’approccio precauzionale enunciato al principio 15 della dichi
 dell’Organizzazione;
 consapevoli altresì che il Vertice mondiale del 2002 per lo sviluppo sostenibile nel
 paragrafo 34 (b) del suo piano di applicazione richiama ad azioni a tutti i livelli per
+accelerare la messa a punto di misure volte a risolvere il problema delle specie
+aliene invasive presenti nelle acque di zavorra;
 RU 2017 3837; FF 2012 7595
 1
 RU 2013 5523
@@ -57,10 +60,8 @@ RS 0.451.43
 
 0.814.296
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-accelerare la messa a punto di misure volte a risolvere il problema delle specie
-aliene invasive presenti nelle acque di zavorra;
 consapevoli che lo scarico incontrollato di acque di zavorra e di sedimenti da parte
 delle navi ha comportato il trasferimento di organismi acquatici nocivi e di agenti
 patogeni che pregiudicano o nuocciono all’ambiente, alla salute dell’uomo, ai beni
@@ -100,6 +101,9 @@ il Governo di detto Stato. Nel caso di piattaforme galleggianti adibite all’es
 sulle quali lo Stato costiero esercita diritti sovrani ai fini dell’esplorazione e dello
 sfruttamento delle sue risorse naturali ivi comprese le unità galleggianti di stoccaggio (FSU) nonché le unità galleggianti di produzione di stoccaggio e di scarico
 (FPSO) l’Amministrazione è il Governo dello Stato costiero interessato.
+2 Per «acque di zavorra» s’intendono le acque e il particolato in sospensione caricate
+
+a bordo di una nave per controllarne l’assetto longitudinale e trasversale il il pescaggio, la stabilità o le sollecitazioni/sforzi cui è soggetta la nave.
 
 2
 
@@ -108,9 +112,6 @@ Conv. internazionale del 2004
 
 0.814.296
 
-2 Per «acque di zavorra» s’intendono le acque e il particolato in sospensione caricate
-
-a bordo di una nave per controllarne l’assetto longitudinale e trasversale il il pescaggio, la stabilità o le sollecitazioni/sforzi cui è soggetta la nave.
 3 Per «gestione delle acque di zavorra» s’intendono i processi meccanici, fisici,
 
 chimici e biologici utilizzati, sia singolarmente o combinati, per eliminare, rendere
@@ -163,6 +164,8 @@ al contempo un riferimento al suo Allegato.
 disposizione della presente Convenzione deve essere interpretata nel
 senso di impedire a una Parte di prendere, individualmente o congiuntamente con
 altre Parti, misure più rigorose, volte a prevenire, ridurre o eliminare il trasferimento
+di organismi acquatici nocivi e di agenti patogeni grazie al controllo e alla gestione
+delle acque di zavorra e dei sedimenti delle navi, in conformità con il diritto internazionale.
 
 4
 
@@ -172,10 +175,8 @@ RS 0.747.305.412
 
 0.814.296
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-di organismi acquatici nocivi e di agenti patogeni grazie al controllo e alla gestione
-delle acque di zavorra e dei sedimenti delle navi, in conformità con il diritto internazionale.
 4 Le Parti si sforzano di cooperare al fine di garantire l’applicazione, l’osservanza e
 
 l’esecuzione della presente Convenzione
@@ -236,14 +237,14 @@ c.
 alle navi di una Parte che operano unicamente in acque sotto la giurisdizione
 di un’altra Parte, soggette all’autorizzazione di quest’ultima parte per tale
 esclusione. Nessuna Parte potrà dare l’autorizzazione se ciò può compromettere o danneggiare l’ambiente, la salute umana, i beni o le risorse suoi o
+quelli di Stati adiacenti o di altri Stati. Ogni Parte che non garantisce tale autorizzazione dovrà notificare all’Amministrazione della nave interessata che
+la Convenzione si applica a tale nave;
 
 Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
 Conv. internazionale del 2004
 
 0.814.296
 
-quelli di Stati adiacenti o di altri Stati. Ogni Parte che non garantisce tale autorizzazione dovrà notificare all’Amministrazione della nave interessata che
-la Convenzione si applica a tale nave;
 d.
 
 alle navi che operano unicamente nelle acque sotto la giurisdizione di una
@@ -297,19 +298,17 @@ nei quali avvengono la pulizia o le riparazioni delle cisterne per le acque di z
 siano presenti adeguati impianti predisposti per la raccolta dei sedimenti che tengano
 conto delle linee guida elaborate dall’Organizzazione. Gli impianti di raccolta
 dovrebbero operare senza causare indebiti ritardi alle navi e permettere di smaltire in
-
-5
-
-0.814.296
-
-Protezione dell'equilibrio ecologico
-
 tutta sicurezza i sedimenti, senza pregiudicare né nuocere all’ambiente, alla salute
 umana, ai beni o alle risorse, propri o degli altri Stati
 2 Ciascuna Parte informa l’Organizzazione della trasmissione alle altre Parti di tutti i
 
 casi in cui strutture gli impianti definiti dal paragrafo 1 siano inadeguati.
+5
+
+0.814.296
 Art. 6
+
+Protezione dell’equilibrio ecologico
 
 Ricerca scientifica e tecnica e monitoraggio
 
@@ -366,6 +365,11 @@ zione è vietata e sanzionata dalla legislazione dell’Amministrazione della na
 interessata. Se l’Amministrazione è informata di una violazione, procede alle dovute
 indagini e può richiedere alla Parte che l’ha informata di fornirle prove supplementari della presunta violazione. Se l’Amministrazione ritiene che esistono prove sufficienti per consentire azioni legali perla presunta violazione, fa in modo che tali
 azioni legali siano intraprese al più presto in conformità alla propria legislazione.
+L’Amministrazione informa rapidamente la Parte che ha segnalato la presunta
+violazione, nonché l’Organizzazione, delle misure adottate. Se l’Amministrazione
+non ha intrapreso alcuna azione entro il termine di un anno a decorrere dalla ricezione delle informazioni, essa ne informa la Parte che ha segnalato la presunta
+violazione.
+
 6
 
 Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
@@ -373,10 +377,6 @@ Conv. internazionale del 2004
 
 0.814.296
 
-L’Amministrazione informa rapidamente la Parte che ha segnalato la presunta
-violazione, nonché l’Organizzazione, delle misure adottate. Se l’Amministrazione
-non ha intrapreso alcuna azione entro il termine di un anno a decorrere dalla ricezione delle informazioni, essa ne informa la Parte che ha segnalato la presunta
-violazione.
 2 Ogni violazione alle prescrizioni della presente Convenzione che accada nella
 
 giurisdizione di una Parte è vietata e debbono essere previste sanzioni in base alla
@@ -437,19 +437,20 @@ casi previsti al paragrafo 2 del presente articolo, la Parte che procede
 all’ispezione prende i provvedimenti necessari per impedire alla nave di scaricare
 acque di zavorra fino a quando vengano esclusi i pericoli per l’ambiente, la salute
 umana, i beni o le risorse.
-
-7
-
-0.814.296
 Art. 10
-
-Protezione dell'equilibrio ecologico
 
 Rilevazione delle violazioni e controllo delle navi
 
 1 Le Parti cooperano al rilevamento delle violazioni e all’imposizione delle norme
 
 della presente Convenzione.
+
+7
+
+0.814.296
+
+Protezione dell’equilibrio ecologico
+
 2 Qualora si riscontri che una nave ha violato la presente convenzione, la Parte di cui
 
 la nave batte bandiera e/o la Parte nel cui porto o terminale offshore opera la nave
@@ -487,15 +488,7 @@ circostanze che hanno reso necessario il provvedimento. Inoltre deve essere info
 articoli 9 paragrafo 3, 10 paragrafo 2 o 10 paragrafo 3 o se la nave è stata autorizzata
 a recarsi al porto di scalo successivo, comunica al successivo porto di scalo, oltre
 alle parti menzionate al paragrafo 2, tutte le informazioni rilevanti sulla violazione.
-
-8
-
-Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
-Conv. internazionale del 2004
-
 Art. 12
-
-0.814.296
 
 Ritardo indebito delle navi
 
@@ -503,6 +496,14 @@ Ritardo indebito delle navi
 
 tamente fermata o ritardata a seguito dell’applicazione dell’articolo 7 paragrafo 2,
 dell’articolo 8, 9 o 10.
+
+8
+
+Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
+Conv. internazionale del 2004
+
+0.814.296
+
 2 Quando una nave è stata indebitamente fermata o ritardata a seguito dell’applica-
 
 zione dell’articolo 7 paragrafo 2, dell’articolo 8, 9 o 10 ha diritto a risarcimento per
@@ -564,16 +565,17 @@ b.
 la disponibilità e l’ubicazione degli impianti di raccolta per lo smaltimento
 sicuro delle acque di zavorra e dei sedimenti; e
 
-9
-
-0.814.296
 c.
-
-Protezione dell'equilibrio ecologico
 
 tutte le prescrizioni concernenti le informazioni richieste dalle navi che non
 possono soddisfare le disposizioni della presente Convenzione per le ragioni
 specificate nei regolamenti A-3 e B-4 dell’Allegato.
+
+9
+
+0.814.296
+
+Protezione dell’equilibrio ecologico
 
 2 L’Organizzazione informa le Parti di ogni comunicazione ricevuta ai sensi del
 
@@ -626,15 +628,7 @@ all’insieme delle sue unità territoriali o solo a una o più di esse e può i
 
 e indicherà espressamente l’unità e o le unità territoriali in cui si applica la presente
 Convenzione.
-
-10
-
-Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
-Conv. internazionale del 2004
-
 Art. 18
-
-0.814.296
 
 Entrata in vigore
 
@@ -642,6 +636,13 @@ Entrata in vigore
 
 trenta Stati, la cui flotta mercantile complessiva costituisce non meno del trentacinque per cento della stazza lorda del traffico mercantile mondiale, abbiano firmato
 senza riserva di ratifica, di accettazione o di approvazione, o abbiano depositato lo
+10
+
+Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
+Conv. internazionale del 2004
+
+0.814.296
+
 strumento necessario di ratifica, di accettazione, di approvazione o adesione, conformemente all’articolo 17.
 2 Per gli Stati che hanno depositato uno strumento di ratifica, di accettazione, di
 
@@ -697,19 +698,16 @@ Un emendamento è ritenuto accettato nei casi sottoelencati:
 i) Un emendamento a un articolo della presente Convenzione è ritenuto
 accettato alla data in cui due terzi delle Parti abbiano notificato la loro
 accettazione al Segretario generale.
+ii) Un emendamento all’Allegato è ritenuto accettato alla scadenza di un
+periodo di 12 mesi dopo la data della sua adozione o ogni altra data fissata dal Comitato. Tuttavia, se a questa data più di un terzo delle Parti
+avranno notificato al Segretario generale la propria obiezione a questo
+emendamento, quest’ultimo non sarà ritenuto accettato.
 
 11
 
 0.814.296
 
-Protezione dell'equilibrio ecologico
-
-ii)
-
-Un emendamento all’Allegato è ritenuto accettato alla scadenza di un
-periodo di 12 mesi dopo la data della sua adozione o ogni altra data fissata dal Comitato. Tuttavia, se a questa data più di un terzo delle Parti
-avranno notificato al Segretario generale la propria obiezione a questo
-emendamento, quest’ultimo non sarà ritenuto accettato.
+Protezione dell’equilibrio ecologico
 
 f.
 
@@ -766,11 +764,6 @@ generale.
 
 12
 
-Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
-Conv. internazionale del 2004
-
-0.814.296
-
 a.
 
 ciascun emendamento che entra in vigore e sulla data della sua entrata in
@@ -780,7 +773,12 @@ b.
 
 ogni notifica fatta ai sensi del presente articolo.
 
+Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
+Conv. internazionale del 2004
+
 Art. 20
+
+0.814.296
 
 Denuncia
 
@@ -826,6 +824,7 @@ francese, inglese, russa e spagnola, ciascun testo autentico facente ugualmente 
 In fede di che, i sottoscritti, debitamente autorizzati dai loro rispettivi governi, hanno
 firmato la presente Convenzione.
 Fatto a Londra, il tredici febbraio duemila e quattro.
+(Seguono le firme)
 
 5
 
@@ -834,16 +833,8 @@ RS 0.120
 13
 
 0.814.296
-(Seguono le firme)
 
-14
-
-Protezione dell'equilibrio ecologico
-
-Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
-Conv. internazionale del 2004
-
-0.814.296
+Protezione dell’equilibrio ecologico
 
 Allegato
 
@@ -888,6 +879,8 @@ la nave subisce una trasformazione rilevante.
 
 6
 
+14
+
 1.
 
 che modifica la capacità di acqua di zavorra di almeno il 15 per cento; o
@@ -908,11 +901,10 @@ che comporti modifiche del sistema di acque di zavorra diverse dalla sostituzion
 Si veda il Codice ISM, adottato dall'Organizzazione con la risoluzione A.714(18), come
 modificato.
 
-15
+Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
+Conv. internazionale del 2004
 
 0.814.296
-
-Protezione dell'equilibrio ecologico
 
 6 Con l’espressione «dalla terra più vicina» s’intende a partire dalla linea di base che
 serve a determinare il mare territoriale della zona in questione conformemente al
@@ -949,9 +941,6 @@ Eccezioni
 
 I requisiti del regolamento B-3, o eventuali misure adottate da una Parte ai sensi
 dell’articolo 2 paragrafo 3 o della Sezione C, non si applicano:
-
-16
-
 1.
 
 al carico o allo scarico di acqua di zavorra e dei sedimenti necessari per garantire la sicurezza di una nave in situazioni di emergenza o per salvare vite
@@ -969,10 +958,11 @@ e dopo il verificarsi dell’avaria o della scoperta dell’avaria o dello scari
 al carico e allo scarico delle acque di zavorra e dei sedimenti che si realizza
 con lo scopo di evitare o di ridurre al minimo gli eventi di inquinamento dovuti alla nave; o
 
-Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
-Conv. internazionale del 2004
+15
 
 0.814.296
+
+Protezione dell’equilibrio ecologico
 
 4.
 
@@ -1037,11 +1027,12 @@ zavorra di 8 metri cubi, la conformità equivalente al presente Allegato deve es
 determinata dall’Amministrazione, tenendo conto delle linee guida elaborate
 dall’Organizzazione.
 
-17
+16
+
+Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
+Conv. internazionale del 2004
 
 0.814.296
-
-Protezione dell'equilibrio ecologico
 
 Sezione B: Requisiti di gestione e di controllo applicabili alle navi
 Regolamento B-1
@@ -1110,12 +1101,11 @@ registro delle acque di zavorra descrivendo le circostanze dello scarico ed il m
 sultazione in tempi ragionevoli e, nel caso di una nave a rimorchio senza equipaggio,
 deve essere tenuto a bordo della nave rimorchiata.
 
-18
-
-Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
-Conv. internazionale del 2004
+17
 
 0.814.296
+
+Protezione dell’equilibrio ecologico
 
 5 Ogni operazione relativa alle acque di zavorra deve essere debitamente registrata
 
@@ -1170,11 +1160,12 @@ di zavorra ai sensi del paragrafo 1.2.
 uguale o superiore a 5000 metri cubi deve effettuare una gestione delle acque di
 zavorra che risponda almeno allo standard descritto nel regolamento di D-2.
 
-19
+18
+
+Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
+Conv. internazionale del 2004
 
 0.814.296
-
-Protezione dell'equilibrio ecologico
 
 6I
 
@@ -1235,15 +1226,15 @@ Gestione dei sedimenti delle navi
 re l’acqua di zavorra in conformità con le disposizioni del piano di gestione delle
 acque di zavorra della nave.
 2 Le navi di cui ai regolamenti dal B-3.3 al B-3.5 dovrebbero, senza compromettere
-la sicurezza o l’efficienza operativa, essere progettate e costruite al fine di minimizzare il prelievo indesiderato di sedimenti, facilitare la rimozione di questi, e fornire
+la sicurezza o l’efficienza operativa, essere progettate e costruite al fine di minimiz-
 
-20
-
-Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
-Conv. internazionale del 2004
+19
 
 0.814.296
 
+Protezione dell’equilibrio ecologico
+
+zare il prelievo indesiderato di sedimenti, facilitare la rimozione di questi, e fornire
 un accesso sicuro per consentire la rimozione dei sedimenti ed il campionamento,
 tenendo conto delle linee guida definite dall’Organizzazione. Le navi descritte nel
 regolamento B-3.1 dovrebbero, per quanto possibile, essere conformi al presente
@@ -1272,6 +1263,9 @@ da tali norme o requisiti.
 3 La Parte o le Parti che intendono introdurre misure supplementari, ai sensi del
 
 paragrafo 1 devono:
+
+20
+
 1.
 
 tenere in considerazione le linee guida sviluppate dall’Organizzazione;
@@ -1296,11 +1290,10 @@ ottenere l’approvazione dell’Organizzazione secondo quanto richiesto dal
 diritto internazionale, come risulta nella Convenzione delle Nazioni Unite
 sul diritto del mare.
 
-21
+Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
+Conv. internazionale del 2004
 
 0.814.296
-
-Protezione dell'equilibrio ecologico
 
 4 La Parte o le Parti che introducono tali misure supplementari devono mettere a
 
@@ -1357,12 +1350,11 @@ Comunicazione di informazioni
 L’Organizzazione deve mettere a disposizione, con qualsiasi mezzo idoneo, le
 informazioni comunicate ai sensi dei regolamenti C-1 e C-2.
 
-22
-
-Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
-Conv. internazionale del 2004
+21
 
 0.814.296
+
+Protezione dell’equilibrio ecologico
 
 Sezione D: Standard per la gestione delle acque di zavorra
 Regolamento D-1
@@ -1426,11 +1418,12 @@ tale approvazione nonché la modalità di applicazione prevista per tali sostanz
 caso in cui si revochi tale approvazione, l’utilizzo della sostanza o delle sostanze
 attive in questione è vietato per un anno dalla data di tale revoca.
 
-23
+22
+
+Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
+Conv. internazionale del 2004
 
 0.814.296
-
-Protezione dell'equilibrio ecologico
 
 3 I sistemi di gestione delle acque di zavorra utilizzati per conformarsi alla presente
 
@@ -1479,8 +1472,6 @@ socio-economiche sui paesi in via di sviluppo, in particolar modo sugli Stati ra
 presente nell’Allegato, comprese le linee guida sviluppate dall’Organizzazione.
 2 Le revisioni delle tecnologie devono anche tener conto:
 
-24
-
 1.
 
 degli aspetti relativi alla sicurezza della nave e dell’equipaggio;
@@ -1490,12 +1481,12 @@ degli aspetti relativi alla sicurezza della nave e dell’equipaggio;
 della sostenibilità ambientale delle tecnologie, ossia queste non debbono
 provocare maggiori problemi ambientali di quanti ne risolvano;
 
-Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
-Conv. internazionale del 2004
-
-3.
+23
 
 0.814.296
+3.
+
+Protezione dell’equilibrio ecologico
 
 della loro praticabilità, ovvero la compatibilità con il funzionamento e la
 progettazione delle navi;
@@ -1533,6 +1524,9 @@ Ispezioni
 
 venzione, ad esclusione delle piattaforme galleggianti, delle FSU e delle FPSO, sono
 soggette alle ispezioni descritte qui di seguito:
+
+24
+
 1.
 
 Un’ispezione iniziale prima che la nave entri in servizio o prima che il certificato richiesto ai sensi dei regolamenti E-2 o E-3 venga rilasciato per la
@@ -1553,13 +1547,13 @@ pienamente i requisiti della presente Convenzione.
 Un’ispezione intermedia entro i tre mesi antecedenti o successivi al secondo
 anniversario della data del rilascio del certificato o entro tre mesi prima o
 dopo la data del terzo anniversario, che sostituisce una delle ispezioni annuali specificate nel paragrafo 1.4. Le ispezioni intermedie devono garantire che
-le attrezzature, i sistemi ed i processi relativi alla gestione delle acque di za25
+le attrezzature, i sistemi ed i processi relativi alla gestione delle acque di zavorra siano pienamente conformi ai requisiti indicati dal presente Allegato e
+
+Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
+Conv. internazionale del 2004
 
 0.814.296
 
-Protezione dell'equilibrio ecologico
-
-vorra siano pienamente conformi ai requisiti indicati dal presente Allegato e
 siano funzionanti. Tali ispezioni devono essere riportate sul certificato rilasciato ai sensi dei regolamenti E-2 o E-3.
 4.
 
@@ -1614,16 +1608,15 @@ indicazioni del certificato richiesto ai sensi dei regolamenti E-2 o E-3 o è ta
 nave non è in grado di procedere in mare senza rappresentare una minaccia per
 7
 
-26
-
 Si vedano le linee guida adottate dall’Organizzazione con la risoluzione A.739(18),
 passibili di modifiche da parte dell’Organizzazione, e i requisiti fissati dall’ Organizzazione con la risoluzione A.789(18), anch'essi passibili di modifiche da parte
 dell’Organizzazione.
 
-Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
-Conv. internazionale del 2004
+25
 
 0.814.296
+
+Protezione dell’equilibrio ecologico
 
 l’ambiente, la salute umana, la proprietà o le risorse, tale ispettore od organizzazione
 deve immediatamente garantire che siano prese misure correttive per portare la nave
@@ -1672,18 +1665,18 @@ E-1 venga rilasciato il certificato dopo il compimento di un’ispezione andata 
 fine in conformità del regolamento E-1. Ciascun certificato rilasciato sotto l’autorità
 di una Parte deve essere accettato dalle altre Parti e considerato a tutti gli effetti
 avere la stessa validità di un certificato rilasciato dalla Parte stessa.
-
-27
-
-0.814.296
-
-Protezione dell'equilibrio ecologico
-
 2 I certificati devono essere rilasciati o convalidati dall’Amministrazione o da qual-
 
 siasi persona o organizzazione debitamente autorizzata da essa. In ogni caso,
 l’Amministrazione si assume la piena responsabilità dei certificati.
+26
+
+Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
+Conv. internazionale del 2004
+
 Regolamento E-3
+
+0.814.296
 
 Rilascio e approvazione del certificato da un’altra Parte
 
@@ -1742,16 +1735,15 @@ anni dalla data di completamento dell’ispezione di rinnovo.
 3 Se un certificato è rilasciato per un periodo inferiore a cinque anni, l’Amministra-
 
 zione può estendere la validità del certificato oltre la data di scadenza per il periodo
-28
-
-Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
-Conv. internazionale del 2004
-
-0.814.296
-
 massimo di cui al paragrafo 1, a condizione che le ispezioni, di cui al regolamento
 E-1.1.3 applicabile quando un certificato è rilasciato per un periodo di cinque anni,
 si svolgano in modo appropriato.
+27
+
+0.814.296
+
+Protezione dell’equilibrio ecologico
+
 4 Se un’ispezione di rinnovo è stata completata e il nuovo certificato non può essere
 
 rilasciato o collocato a bordo prima della data di scadenza del certificato esistente, la
@@ -1800,25 +1792,23 @@ nuova data di anniversario;
 
 la data di scadenza può rimanere inalterata a condizione che una o più ispezioni annuali, come previsto, siano effettuate in modo che gli intervalli massimi tra le ispezioni prescritte dal regolamento E-1 non vengano superati.
 
-29
-
-0.814.296
-
-Protezione dell'equilibrio ecologico
-
 9 Un certificato rilasciato ai sensi dei regolamenti E-2 o E-3 cessa di essere valido
 
 nei seguenti casi:
-
-30
-
 1.
+
+28
 
 se la struttura, le attrezzature, i sistemi, gli impianti, l’equipaggiamento, e i
 materiali necessari per conformarsi pienamente alla presente Convenzione
+
+Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
+Conv. internazionale del 2004
+
+0.814.296
+
 vengono modificati, sostituiti o riparati in modo significativo e il certificato
 non è stato convalidato in conformità al presente Allegato;
-
 2.
 
 se una nave cambia bandiera da uno Stato all’altro. Verrà rilasciato un nuovo
@@ -1837,10 +1827,11 @@ regolamento E-1.1; oppure
 
 se il certificato non è stato convalidato in conformità del regolamento E-1.1.
 
-Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
-Conv. internazionale del 2004
+29
 
 0.814.296
+
+Protezione dell’equilibrio ecologico
 
 Appendice I
 
@@ -1849,21 +1840,21 @@ di zavorra
 Certificato internazionale di gestione delle acque di zavorra
 Rilasciato sotto le disposizioni della Convenzione internazionale per il controllo e la
 gestione delle acque di zavorra e dei sedimenti delle navi (qui di seguito «la Convenzione») sotto l’autorità del Governo di
-.......................................................................................................................................................
+........................................................................................................................................................
 (nome per intero dello Stato)
-da ..................................................................................................................................................
+da ...................................................................................................................................................
 (nome per intero delle persone competenti o organizzazioni autorizzate dalle disposizioni della
 Convenzione)
 Dettagli della nave8
-Nome della nave ...........................................................................................................................
-Numeri o lettere di identificazione ...............................................................................................
+Nome della nave ............................................................................................................................
+Numeri o lettere di identificazione ................................................................................................
 Porto di registrazione ....................................................................................................................
-Stazza lorda ..................................................................................................................................
+Stazza lorda ...................................................................................................................................
 Numero IMO9 ...............................................................................................................................
-Data di Costruzione ......................................................................................................................
+Data di Costruzione .......................................................................................................................
 Capacità di acqua di zavorra (in metri cubi) .................................................................................
 Dati relativi al metodo o ai metodi utilizzati per la gestione delle acque di zavorra
-Metodi di gestione delle acque di zavorra utilizzati .....................................................................
+Metodi di gestione delle acque di zavorra utilizzati ......................................................................
 Data di istallazione (se disponibile) ..............................................................................................
 Nome del costruttore (se disponibile) ...........................................................................................
 I metodi principali utilizzati nella gestione delle acque di zavorra sono i seguenti:
@@ -1871,22 +1862,23 @@ I metodi principali utilizzati nella gestione delle acque di zavorra sono i segu
 in conformità al regolamento D-1
 
 in conformità al regolamento D-2
-(descrizione) .................................................................................................................................
+(descrizione) ..................................................................................................................................
 
 la nave è soggetta al regolamento D-4
 
 8
 9
 
+30
+
 In alternativa i dettagli della nave possono essere presentati orizzontalmente in riquadri.
 Sistema di attribuzione di un numero IMO alle navi per la loro identificazione adottato
 dall’Organizzazione con la risoluzione A.600(15).
 
-31
+Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
+Conv. internazionale del 2004
 
 0.814.296
-
-Protezione dell'equilibrio ecologico
 
 Si certifica:
 1 che la nave è stata ispezionata in conformità con il regolamento E-1 dell’Allegato della
@@ -1896,7 +1888,7 @@ all’Allegato della Convenzione.
 Il presente certificato è valido fino a .................................. qualora siano effettuate le ispezioni
 pertinenti in conformità con il regolamento E-1 dell’Allegato della Convenzione.
 Data di completamento dell’ispezione sulla quale si basa il presente certificato: gg/mm/aaaa
-Rilasciato a ....................................................................................................................................
+Rilasciato a ...................................................................................................................................
 (Luogo del rilascio del certificato)
 ..........................................
 (Data del rilascio)
@@ -1906,6 +1898,55 @@ Rilasciato a ...................................................................
 
 (Timbro o sigillo dell’autorità, se necessario)
 
+31
+
+0.814.296
+
+Protezione dell’equilibrio ecologico
+
+Visto dell’ispezione o ispezioni annuale e intermedia
+Si certifica che la nave, a seguito di un’ispezione richiesta, è stata trovata conforme
+alle principali disposizioni del regolamento E-1 dell’Appendice alla Convenzione
+Ispezione annuale:
+
+Firma: ............................................................................................
+(Firma dell’ufficiale debitamente autorizzato)
+Luogo: ...........................................................................................
+Data: ..............................................................................................
+
+(Sigillo o timbro dell’autorità, come richiesto)
+
+Ispezione Annuale*/
+Intermedia*:
+
+Firma: ............................................................................................
+(Firma dell’ufficiale debitamente autorizzato)
+Luogo: ...........................................................................................
+Data: ..............................................................................................
+
+(Sigillo o timbro dell’autorità, come richiesto)
+
+Ispezione Annuale*/
+Intermedia*:
+
+Firma: ............................................................................................
+(Firma dell’ufficiale debitamente autorizzato)
+Luogo: ...........................................................................................
+Data: ..............................................................................................
+
+(Sigillo o timbro dell’autorità, come richiesto)
+
+Ispezione Annuale:
+
+Firma: ............................................................................................
+(Firma dell’ufficiale debitamente autorizzato)
+Luogo: ...........................................................................................
+Data: ..............................................................................................
+
+(Sigillo o timbro dell’autorità, come richiesto)
+
+* Cancellare le voci inutilizzate
+
 32
 
 Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
@@ -1913,44 +1954,24 @@ Conv. internazionale del 2004
 
 0.814.296
 
-Visto dell’ispezione o ispezioni annuale e intermedia
-Si certifica che la nave, a seguito di un’ispezione richiesta, è stata trovata conforme
-alle principali disposizioni del regolamento E-1 dell’Appendice alla Convenzione
-Ispezione annuale:
-
-Firma: ...........................................................................................
+Ispezione annuale/intermedia in conformità con il regolamento E-5.8.3
+Si certifica che la nave, a seguito di un’ispezione annuale*/intermedia* in ottemperanza al regolamento E-5.8.3 dell’Annesso alla Convenzione, è stata trovata conforme alle disposizioni della Convenzione:
+Firma: ........................................................................................................
 (Firma dell’ufficiale debitamente autorizzato)
-Luogo: ...........................................................................................
-Data: .............................................................................................
+Luogo: .......................................................................................................
+Data: ..........................................................................................................
 
 (Sigillo o timbro dell’autorità, come richiesto)
 
-Ispezione Annuale*/
-Intermedia*:
-
-Firma: ...........................................................................................
+Proroga del certificato se il certificato è valido per meno di 5 anni
+qualora il regolamento E-5.3 è applicato
+La nave è conforme alle principali disposizioni della Convenzione e il presente
+certificato verrà convalidato, in conformità con il regolamento E-5.3 dell’Appendice
+alla seguente Convenzione, fino a ................................................................
+Firma: ........................................................................................................
 (Firma dell’ufficiale debitamente autorizzato)
-Luogo: ...........................................................................................
-Data: .............................................................................................
-
-(Sigillo o timbro dell’autorità, come richiesto)
-
-Ispezione Annuale*/
-Intermedia*:
-
-Firma: ...........................................................................................
-(Firma dell’ufficiale debitamente autorizzato)
-Luogo: ...........................................................................................
-Data: .............................................................................................
-
-(Sigillo o timbro dell’autorità, come richiesto)
-
-Ispezione Annuale:
-
-Firma: ...........................................................................................
-(Firma dell’ufficiale debitamente autorizzato)
-Luogo: ...........................................................................................
-Data: .............................................................................................
+Luogo: .......................................................................................................
+Data: ..........................................................................................................
 
 (Sigillo o timbro dell’autorità, come richiesto)
 
@@ -1960,10 +1981,13 @@ Data: ..........................................................................
 
 0.814.296
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-Ispezione annuale/intermedia in conformità con il regolamento E-5.8.3
-Si certifica che la nave, a seguito di un’ispezione annuale*/intermedia* in ottemperanza al regolamento E-5.8.3 dell’Annesso alla Convenzione, è stata trovata conforme alle disposizioni della Convenzione:
+Approvazione dell’ispezione annuale completata e applicazione
+del regolamento E-5.4
+La nave è conforme alle principali disposizioni della Convenzione e il presente
+certificato verrà convalidato, in conformità con il regolamento E-5.4 dell’Appendice
+della seguente Convenzione, fino a ..............................................................
 Firma: .........................................................................................................
 (Firma dell’ufficiale debitamente autorizzato)
 Luogo: ........................................................................................................
@@ -1971,11 +1995,11 @@ Data: ..........................................................................
 
 (Sigillo o timbro dell’autorità, come richiesto)
 
-Proroga del certificato se il certificato è valido per meno di 5 anni
-qualora il regolamento E-5.3 è applicato
-La nave è conforme alle principali disposizioni della Convenzione e il presente
-certificato verrà convalidato, in conformità con il regolamento E-5.3 dell’Appendice
-alla seguente Convenzione, fino a ................................................................
+Approvazione di proroga della validità del certificato fino al
+raggiungimento del porto di ispezione per un periodo di grazia qualora
+sono applicati i regolamenti E-5.5 o E-5.6
+Il certificato verrà convalidato, in conformità ai regolamenti E-5.5 o E-5.6*
+dell’Appendice alla seguente Convenzione, fino al ............................................................
 Firma: .........................................................................................................
 (Firma dell’ufficiale debitamente autorizzato)
 Luogo: ........................................................................................................
@@ -1992,11 +2016,10 @@ Conv. internazionale del 2004
 
 0.814.296
 
-Approvazione dell’ispezione annuale completata e applicazione
-del regolamento E-5.4
-La nave è conforme alle principali disposizioni della Convenzione e il presente
-certificato verrà convalidato, in conformità con il regolamento E-5.4 dell’Appendice
-della seguente Convenzione, fino a ..............................................................
+Approvazione di avanzamento della data di anniversario
+se il regolamento E-5.8 è applicato
+In conformità con il regolamento E-5.8 dell’Appendice alla Convenzione la nuova
+data di Anniversario è .......................................................................
 Firma: ........................................................................................................
 (Firma dell’ufficiale debitamente autorizzato)
 Luogo: .......................................................................................................
@@ -2004,65 +2027,33 @@ Data: ..........................................................................
 
 (Sigillo o timbro dell’autorità, come richiesto)
 
-Approvazione di proroga della validità del certificato fino al
-raggiungimento del porto di ispezione per un periodo di grazia qualora
-sono applicati i regolamenti E-5.5 o E-5.6
-Il certificato verrà convalidato, in conformità ai regolamenti E-5.5 o E-5.6*
-dell’Appendice alla seguente Convenzione, fino al ...........................................................
+In conformità con il regolamento E-5.8 dell’Appendice alla Convenzione la nuova
+data di Anniversario è .......................................................................
 Firma: ........................................................................................................
 (Firma dell’ufficiale debitamente autorizzato)
 Luogo: .......................................................................................................
 Data: ..........................................................................................................
 
 (Sigillo o timbro dell’autorità, come richiesto)
-
-* Cancellare le voci inutilizzate
 
 35
 
 0.814.296
 
-Protezione dell'equilibrio ecologico
-
-Approvazione di avanzamento della data di anniversario
-se il regolamento E-5.8 è applicato
-In conformità con il regolamento E-5.8 dell’Appendice alla Convenzione la nuova
-data di Anniversario è .......................................................................
-Firma: .........................................................................................................
-(Firma dell’ufficiale debitamente autorizzato)
-Luogo: ........................................................................................................
-Data: ...........................................................................................................
-
-(Sigillo o timbro dell’autorità, come richiesto)
-
-In conformità con il regolamento E-5.8 dell’Appendice alla Convenzione la nuova
-data di Anniversario è .......................................................................
-Firma: .........................................................................................................
-(Firma dell’ufficiale debitamente autorizzato)
-Luogo: ........................................................................................................
-Data: ...........................................................................................................
-
-(Sigillo o timbro dell’autorità, come richiesto)
-
-36
-
-Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
-Conv. internazionale del 2004
-
-0.814.296
+Protezione dell’equilibrio ecologico
 
 Appendice II
 
 Modello del registro per la gestione delle acque di zavorra
 Convenzione internazionale per il controllo e la gestione delle acque
 di zavorra e dei sedimenti delle navi
-Periodo dal: ................................................................
+Periodo dal: ...............................................................
 
-al: .........................................................
+al: ..........................................................
 
-Nome della nave ...........................................................................................................................
-Numero IMO ................................................................................................................................
-Stazza lorda ..................................................................................................................................
+Nome della nave ............................................................................................................................
+Numero IMO .................................................................................................................................
+Stazza lorda ...................................................................................................................................
 Bandiera ........................................................................................................................................
 Capacità totale dell’acqua di zavorra (in metri cubi) ....................................................................
 La nave è dotata di un programma di gestione delle acque di zavorra
@@ -2090,17 +2081,18 @@ guida10 sviluppate dall’Organizzazione.
 
 10
 
+36
+
 Si vedano le linee guida per il controllo e la gestione delle acque di zavorra delle navi per
 ridurre al minimo il trasferimento di organismi acquatici nocivi e agenti patogeni, adottate
 dall’Organizzazione con la risoluzione A.868(20).
 
-37
-
-0.814.296
+Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
+Conv. internazionale del 2004
 
 3
 
-Protezione dell'equilibrio ecologico
+0.814.296
 
 Inserimento dei dati nel registro delle acque di zavorra
 
@@ -2155,19 +2147,18 @@ di zavorra
 4. circostanze dello scarico, carico, eventuale perdita, ragione dell’evento
 e osservazioni generali;
 
-38
-
-Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
-Conv. internazionale del 2004
-
-5.
-6.
+37
 
 0.814.296
+
+Protezione dell’equilibrio ecologico
+
+5.
 
 indicare se prima dello scarico è stato applicato o meno il piano di gestione delle acque di zavorra approvato;
 firma dell’ufficiale responsabile al momento dell’operazione.
 
+6.
 3.6
 
 Procedure di esercizio supplementari e osservazioni generali
@@ -2183,8 +2174,8 @@ della zavorra è suscettibile di interpretazione.
 
 Registro delle operazioni delle acque di zavorra
 Esempio di una pagina del registro delle acque di zavorra
-Nome della nave: ..........................................................................................................................
-Numeri o lettere di identificazione: ..............................................................................................
+Nome della nave: ...........................................................................................................................
+Numeri o lettere di identificazione: ...............................................................................................
 Data
 
 Item (numero)
@@ -2194,13 +2185,14 @@ responsabile
 
 Firma del comandante: .........................................................
 
-39
+38
+
+Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
+Conv. internazionale del 2004
 
 0.814.296
 
-Protezione dell'equilibrio ecologico
-
-Campo d’applicazione il 28 giugno 201711
+Campo d’applicazione il 18 ottobre 201711
 Stati partecipanti
 
 Ratifica
@@ -2209,6 +2201,7 @@ Adesione (A)
 Albania
 Antigua e Barbuda
 Arabia Saudita
+Argentina
 Australia
 Bahamas
 Barbados
@@ -2228,8 +2221,11 @@ Francia*
 Georgia
 Germania
 Ghana
+Giamaica
 Giappone*
 Giordania
+Grecia
+Honduras
 Indonesia
 Iran*
 Isole Cook
@@ -2238,18 +2234,13 @@ Kenya
 Kiribati
 Libano
 Liberia
+Madagascar
 Malaysia
-Maldive
-Marocco
-Messico
-Mongolia
-Montenegro
-Nigeria
-Niue
 
 15 gennaio
 19 dicembre
 27 aprile
+2 agosto
 7 giugno
 8 giugno
 11 maggio
@@ -2269,8 +2260,11 @@ Niue
 12 gennaio
 20 giugno
 26 novembre
+11 settembre
 10 ottobre
 9 settembre
+26 giugno
+10 luglio
 24 novembre
 6 aprile
 2 febbraio
@@ -2279,24 +2273,17 @@ Niue
 5 febbraio
 15 dicembre
 18 settembre
+27 luglio
 27 settembre
-22 giugno
-23 novembre
-18 marzo
-28 settembre
-29 novembre
-13 ottobre
-18 maggio
 
 11
-
-40
 
 Entrata in vigore
 
 2009 A
 2008 A
 2017 A
+2017
 2017
 2017 A
 2007 A
@@ -2316,8 +2303,11 @@ Entrata in vigore
 2015 A
 2013
 2015 A
+2017 A
 2014 A
 2014 A
+2017 A
+2017 A
 2015
 2011 A
 2010
@@ -2326,18 +2316,13 @@ Entrata in vigore
 2007 A
 2011 A
 2008 A
+2017 A
 2010 A
-2005
-2015
-2008 A
-2011 A
-2011 A
-2005 A
-2012 A
 
 8 settembre
 8 settembre
 8 settembre
+2 novembre
 8 settembre
 8 settembre
 8 settembre
@@ -2357,6 +2342,11 @@ Entrata in vigore
 8 settembre
 8 settembre
 8 settembre
+11 dicembre
+8 settembre
+8 settembre
+26 settembre
+10 ottobre
 8 settembre
 8 settembre
 8 settembre
@@ -2365,65 +2355,57 @@ Entrata in vigore
 8 settembre
 8 settembre
 8 settembre
-8 settembre
-8 settembre
-8 settembre
-8 settembre
-8 settembre
-8 settembre
-8 settembre
-8 settembre
-8 settembre
+27 ottobre
 8 settembre
 
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+
+RU 2017 3837 5879.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-
-Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
-Conv. internazionale del 2004
+39
 
 0.814.296
+
+Protezione dell’equilibrio ecologico
 
 Stati partecipanti
 
@@ -2432,6 +2414,14 @@ Adesione (A)
 
 Entrata in vigore
 
+Maldive
+Malta
+Marocco
+Messico
+Mongolia
+Montenegro
+Nigeria
+Niue
 Norvegia
 Nuova Zelanda
 Paesi Bassi
@@ -2455,18 +2445,50 @@ Trinidad e Tobago
 Turchia*
 Tuvalu
 
+22 giugno
+7 settembre
+23 novembre
+18 marzo
+28 settembre
+29 novembre
+13 ottobre
+18 maggio
 29 marzo
 9 gennaio
 10 maggio
 
+2005
+2017 A
+2015
+2008 A
+2011 A
+2011 A
+2005 A
+2012 A
 2007 A
 2017 A
 2010
 
 8 settembre
+7 dicembre
+8 settembre
+8 settembre
+8 settembre
+8 settembre
+8 settembre
+8 settembre
+8 settembre
 8 settembre
 8 settembre
 
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
 2017
 2017
 2017
@@ -2552,12 +2574,6 @@ Le riserve e le dichiarazioni non sono pubblicate nella RU, a eccezione di quell
 Svizzera. I testi in inglese si possono consultare sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org/ od ottenere presso la
 Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
 3003 Berna.
-a La Convenzione non si applica alla Groenlandia.
+a La Conv. non si applica alla Groenlandia.
 
-41
-
-0.814.296
-
-42
-
-Protezione dell'equilibrio ecologico
+40
