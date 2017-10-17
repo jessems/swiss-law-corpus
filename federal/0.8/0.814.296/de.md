@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Internationales Übereinkommen von 2004 vom 13. Februar 2004 zur Kontrolle und Behandlung von Ballastwasser und Sedimenten von Schiffen (mit Anhang)"
 lang: "de"
-version: "2017-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20170908/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-459-20170908-de-pdf-a.pdf"
+version: "2017-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20171018/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-459-20171018-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. März 20131
 Schweizerische Beitrittsurkunde hinterlegt am 24. September 2013
 In Kraft getreten für die Schweiz am 8. September 2017
 
-(Stand am 8. September 2017)
+(Stand am 18. Oktober 2017)
 
 Die Vertragsparteien dieses Übereinkommens,
 unter Berufung auf Artikel 196 Absatz 1 des Seerechtsübereinkommens der Vereinten Nationen von 19822 der wie folgt lautet, «Die Staaten ergreifen alle notwendigen
@@ -2247,7 +2247,7 @@ Internationales Übereink. von 2004
 
 0.814.296
 
-Geltungsbereich am 28. Juni 201711
+Geltungsbereich am 18. Oktober 201711
 Vertragsstaaten
 
 Ratifikation
@@ -2258,6 +2258,7 @@ Inkrafttreten
 Ägypten
 Albanien
 Antigua und Barbuda
+Argentinien
 Australien
 Bahamas
 Barbados
@@ -2272,8 +2273,11 @@ Finnland*
 Frankreich*
 Georgien
 Ghana
+Griechenland
+Honduras
 Indonesien
 Iran*
+Jamaika
 Japan*
 Jordanien
 Kanada
@@ -2284,19 +2288,20 @@ Korea (Süd-)
 Kroatien*
 Libanon
 Liberia
+Madagaskar
 Malaysia
 Malediven
+Malta
 Marokko
 Marshallinseln
-Mexiko
-Mongolei
-Montenegro
 
 11. Mai
 2007 B
 15. Januar
 2009 B
 19. Dezember 2008 B
+2. August
+2017
 7. Juni
 2017
 8. Juni
@@ -2321,9 +2326,14 @@ Montenegro
 12. Januar
 2015 B
 26. November 2015 B
+26. Juni
+2017 B
+10. Juli
+2017 B
 24. November 2015
 6. April
 2011 B
+11. September 2017 B
 10. Oktober
 2014 B
 9. September 2014 B
@@ -2340,19 +2350,19 @@ Montenegro
 2010 B
 15. Dezember 2011 B
 18. September 2008 B
+27. Juli
+2017 B
 27. September 2010 B
 22. Juni
 2005
+7. September 2017 B
 23. November 2015
 26. November 2009 B
-18. März
-2008 B
-28. September 2011 B
-29. November 2011 B
 
 8. September 2017
 8. September 2017
 8. September 2017
+2. November 2017
 8. September 2017
 8. September 2017
 8. September 2017
@@ -2367,6 +2377,12 @@ Montenegro
 8. September 2017
 8. September 2017
 8. September 2017
+26. September 2017
+10. Oktober
+2017
+8. September 2017
+8. September 2017
+11. Dezember 2017
 8. September 2017
 8. September 2017
 8. September 2017
@@ -2377,20 +2393,18 @@ Montenegro
 8. September 2017
 8. September 2017
 8. September 2017
+27. Oktober
+2017
 8. September 2017
 8. September 2017
-8. September 2017
-8. September 2017
-8. September 2017
-8. September 2017
-8. September 2017
+7. Dezember 2017
 8. September 2017
 8. September 2017
 
 11
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2017 3837 und 5879. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 43
 
@@ -2403,6 +2417,11 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Mexiko
+Mongolei
+Montenegro
 Neuseeland
 Niederlande
 Karibische Gebiete (Bonaire,
@@ -2430,14 +2449,18 @@ Tuvalu
 Türkei*
 Vereinigte Arabische Emirate
 
+18. März
+2008 B
+28. September 2011 B
+29. November 2011 B
 9. Januar
-10. Mai
-
-Inkrafttreten
-
 2017 B
+10. Mai
 2010
 
+8. September 2017
+8. September 2017
+8. September 2017
 8. September 2017
 8. September 2017
 
@@ -2506,10 +2529,10 @@ Inkrafttreten
 8. September 2017
 
 * Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen
-Seeschifffahrtsorganisation (OMI): www.imo.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI):
+www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern, bezogen werden.
 a Das Übereinkommen gilt nicht für Grönland.
 
 44

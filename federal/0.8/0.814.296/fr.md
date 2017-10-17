@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Convention internationale de 2004 du 13 février 2004 pour le contrôle et la gestion des eaux de ballast et sédiments des navires (avec annexe)"
 lang: "fr"
-version: "2017-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20170908/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-459-20170908-fr-pdf-a.pdf"
+version: "2017-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20171018/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-459-20171018-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 22 mars 20131
 Instrument d’adhésion déposé par la Suisse le 24 septembre 2013
 Entrée en vigueur pour la Suisse le 8 septembre 2017
 
-(Etat le 8 septembre 2017)
+(Etat le 18 octobre 2017)
 
 Les Parties à la présente Convention,
 rappelant l’art. 196 par. 1 de la Convention des Nations Unies de 1982 sur le droit de
@@ -2234,7 +2234,7 @@ Signature du capitaine: ........................................................
 
 Protection de l’équilibre écologique
 
-Champ d’application le 28 juin 201711
+Champ d’application le 18 octobre 201711
 Etats parties
 
 Ratification
@@ -2245,6 +2245,7 @@ Albanie
 Allemagne
 Antigua-et-Barbuda
 Arabie Saoudite
+Argentine
 Australie
 Bahamas
 Barbade
@@ -2262,12 +2263,15 @@ Espagne
 Fidji
 Finlande*
 France*
-Ghana
 Géorgie
+Ghana
+Grèce
+Honduras
 Iles Cook
 Iles Marshall
 Indonésie
 Iran*
+Jamaïque
 Japon*
 Jordanie
 Kenya
@@ -2276,16 +2280,13 @@ Liban
 Libéria
 Malaisie
 Maldives
-Maroc
-Mexique
-Mongolie
-Monténégro
 
 15 avril
 15 janvier
 20 juin
 19 décembre
 27 avril
+2 août
 7 juin
 8 juin
 11 mai
@@ -2303,12 +2304,15 @@ Monténégro
 8 mars
 8 septembre
 24 septembre
-26 novembre
 12 janvier
+26 novembre
+26 juin
+10 juillet
 2 février
 26 novembre
 24 novembre
 6 avril
+11 septembre
 10 octobre
 9 septembre
 14 janvier
@@ -2317,10 +2321,6 @@ Monténégro
 18 septembre
 27 septembre
 22 juin
-23 novembre
-18 mars
-28 septembre
-29 novembre
 
 11
 
@@ -2333,6 +2333,7 @@ Entrée en vigueur
 2013
 2008 A
 2017 A
+2017
 2017
 2017 A
 2007 A
@@ -2352,10 +2353,13 @@ Entrée en vigueur
 2008 A
 2015 A
 2015 A
+2017 A
+2017 A
 2010
 2009 A
 2015
 2011 A
+2017 A
 2014 A
 2014 A
 2008
@@ -2364,16 +2368,13 @@ Entrée en vigueur
 2008 A
 2010 A
 2005
-2015
-2008 A
-2011 A
-2011 A
 
 8 septembre
 8 septembre
 8 septembre
 8 septembre
 8 septembre
+2 novembre
 8 septembre
 8 septembre
 8 septembre
@@ -2393,14 +2394,13 @@ Entrée en vigueur
 8 septembre
 8 septembre
 8 septembre
+26 septembre
+10 octobre
 8 septembre
 8 septembre
 8 septembre
 8 septembre
-8 septembre
-8 septembre
-8 septembre
-8 septembre
+11 décembre
 8 septembre
 8 septembre
 8 septembre
@@ -2451,8 +2451,8 @@ Entrée en vigueur
 2017
 2017
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
+RO 2017 3837 5879. Une version du champ d’application mise à jour est publiée sur le
+site web du DFAE (www.dfae.admin.ch/traites).
 
 Contrôle et gestion des eaux de ballast et sédiments des navires.
 Conv. internationale 2004
@@ -2466,6 +2466,12 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Madagascar
+Malte
+Maroc
+Mexique
+Mongolie
+Monténégro
 Nigéria
 Nioué
 Norvège
@@ -2489,6 +2495,12 @@ Trinité-et-Tobago
 Turquie*
 Tuvalu
 
+27 juillet
+7 septembre
+23 novembre
+18 mars
+28 septembre
+29 novembre
 13 octobre
 18 mai
 29 mars
@@ -2497,6 +2509,12 @@ Tuvalu
 19 octobre
 10 mai
 
+2017 A
+2017 A
+2015
+2008 A
+2011 A
+2011 A
 2005 A
 2012 A
 2007 A
@@ -2505,6 +2523,12 @@ Tuvalu
 2016 A
 2010
 
+27 octobre
+7 décembre
+8 septembre
+8 septembre
+8 septembre
+8 septembre
 8 septembre
 8 septembre
 8 septembre
@@ -2513,6 +2537,12 @@ Tuvalu
 8 septembre
 8 septembre
 
+2017
+2017
+2017
+2017
+2017
+2017
 2017
 2017
 2017
@@ -2582,10 +2612,10 @@ Tuvalu
 2017
 
 * Réserves et déclarations
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de
-l’Organisation maritime internationale (OMI): www.imo.org/ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
+consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI):
+www.imo.org/ou obtenus à la Direction du droit international public (DDIP), Section des
+traités internationaux, 3003 Berne.
 a La Conv. ne s’applique pas au Groënland.
 
 41
