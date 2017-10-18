@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2017-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170818/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170818-it-pdf-a.pdf"
+version: "2017-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171019/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171019-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 18 agosto 2017)
+del 18 novembre 2015 (Stato 19 ottobre 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -235,7 +235,7 @@ Decisione
 Decisione 92/260/CEE della Commissione, del 10 aprile 1992, relativa alle condizioni di polizia sanitaria e alla certificazione veterinaria
 cui è subordinata l’ammissione temporanea di cavalli registrati,
 GU L 130 del 15.5.1992, pag. 67; modificata da ultimo dalla decisione
-di esecuzione (UE) 2016/1899, GU L 293 del 28.10.2016, pag. 42.
+di esecuzione (UE) 2017/1851, GU L 264 del 13.10.2017, pag. 20.
 
 5.
 
@@ -258,8 +258,8 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2017
 107), del 30 gen. 2017 (RU 2017 471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017
 (RU 2017 1679), del 29 mag. 2017 (RU 2017 3265), del 30 mag. 2017 (RU 2017 3269),
-del 27 giu. 2017 (RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969) e del 16 ago. 2017, in
-vigore dal 18 ago. 2017 (RU 2017 4039).
+del 27 giu. 2017 (RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969), del 16 ago. 2017
+(RU 2017 4039) e del 17 ott. 2017, in vigore dal 19 ott. 2017 (RU 2017 5247).
 
 4
 
@@ -448,7 +448,7 @@ stabilisce l’elenco dei paesi terzi e delle parti di territorio dei paesi
 terzi da cui gli Stati membri autorizzano le importazioni di equidi vivi
 nonché di sperma, ovuli ed embrioni della specie equina e che modifica le decisioni 93/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004,
 pag. 1; modificata da ultimo dalla decisione di esecuzione (UE)
-2017/862, GU L 128 del 19.5.2017, pag. 55.
+2017/1851, GU L 264 del 13.10.2017, pag. 20.
 
 25. Regolamento (CE) Regolamento (CE) n. 136/2004 della Commissione, del 22 gennaio
 n. 136/2004
