@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2017-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170818/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170818-fr-pdf-a.pdf"
+version: "2017-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171019/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171019-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 18 août 2017)
+du 18 novembre 2015 (Etat le 19 octobre 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -243,7 +243,7 @@ Décision 92/260/CEE de la Commission du 10 avril 1992 relative
 aux conditions sanitaires et à la certification sanitaire requises pour
 l’admission temporaire de chevaux enregistrés, JO L 130 du
 15.5.1992, p. 67; modifiée en dernier lieu par la décision d’exécution
-(UE) 2016/1899, JO L 293 du 28.10.2016, p. 42.
+(UE) 2017/1851, JO L 264 du 13.10.2017, p. 20.
 
 5.
 
@@ -266,8 +266,9 @@ du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 27 mai 2016
 du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
 (RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703),
 du 24 mars 2017 (RO 2017 1679), du 29 mai 2017 (RO 2017 3265), du 30 mai 2017
-(RO 2017 3269), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969) et du
-16 août 2017, en vigueur depuis le 18 août 2017 (RO 2017 4039).
+(RO 2017 3269), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du
+16 août 2017 (RO 2017 4039) et du 17 oct. 2017, en vigueur depuis le 19 oct. 2017
+(RO 2017 5247).
 
 4
 
@@ -454,11 +455,11 @@ Titre et date de publication du texte législatif et de l’acte modificateur
 2004/211/CE
 
 Décision 2004/211/CE de la Commission du 6 janvier 2004 établissant
-la liste des pays tiers et des parties de territoires de ces pays en provenance desquels les Etats membres autorisent les importations
+la liste des pays tiers et des parties de territoires de ces pays en provenance desquels les États membres autorisent les importations
 d’équidés vivants et de sperme, d’ovules et d’embryons de l’espèce
 équine, et modifiant les décisions 93/195/CEE et 94/63/CE, JO L 73
 du 11.3.2004, p. 1; modifiée en dernier lieu par la décision
-d’exécution (UE) 2017/862, JO L 128 du 19.5.2017, p. 55.
+d’exécution (UE) 2017/1851, JO L 264 du 13.10.2017, p. 20.
 
 25. Règlement (CE)
 no 136/2004
@@ -1266,8 +1267,8 @@ oléo-margarine et huile de suif
 Autres graisses et huiles animales et
 Tous
 leurs fractions
-Tous
 Saucisses, saucissons et produits similaires,
+Tous
 de viande, d’abats ou de sang; préparations
 alimentaires à base de ces produits
 Tous

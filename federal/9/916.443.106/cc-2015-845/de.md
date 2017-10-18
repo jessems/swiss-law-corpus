@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2017-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170818/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170818-de-pdf-a.pdf"
+version: "2017-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171019/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171019-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 18. August 2017)
+vom 18. November 2015 (Stand am 19. Oktober 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -235,7 +235,7 @@ Entscheidung 92/260/EWG der Kommission vom 10. April 1992 über
 die tierseuchenrechtlichen Bedingungen und die Beurkundung für die
 zeitweilige Zulassung registrierter Pferde, ABl. L 130 vom 15.5.1992,
 S. 67; zuletzt geändert durch Durchführungsbeschluss (EU)
-2016/1899, ABl. L 293 vom 28.10.2016, S. 42.
+2017/1851, ABl. L 264 vom 13.10.2017, S. 20.
 
 5.
 
@@ -259,7 +259,8 @@ vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697), vom 4. Jan. 2
 (AS 2017 107), vom 30. Jan. 2017 (AS 2017 471), vom 9. März 2017 (AS 2017 703),
 vom 24. März 2017 (AS 2017 1679), vom 29. Mai 2017 (AS 2017 3265), vom
 30. Mai 2017 (AS 2017 3269), vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017
-(AS 2017 3969) und vom 16. Aug. 2017, in Kraft seit 18. Aug. 2017 (AS 2017 4039).
+(AS 2017 3969), vom 16. Aug. 2017 (AS 2017 4039) und vom 17. Okt. 2017, in Kraft
+seit 19. Okt. 2017 (AS 2017 5247).
 
 4
 
@@ -456,7 +457,7 @@ denen die Mitgliedstaaten die Einfuhr von lebenden Equiden sowie
 von Equidensperma, -eizellen und -embryonen zulassen, und zur
 Änderung der Entscheidungen 93/195/EWG und 94/63/EG, ABl. L 73
 vom 11.3.2004, S. 1; zuletzt geändert durch Durchführungsbeschluss
-(EU) 2017/862, ABl. L 128 vom 19.5.2017, S. 55.
+(EU) 2017/1851, ABl. L 264 vom 13.10.2017, S. 20.
 
 25. Verordnung (EG)
 Nr. 136/2004
