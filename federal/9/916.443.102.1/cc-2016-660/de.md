@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Verordnung des BLV vom 21. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2017-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170927/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170927-de-pdf-a.pdf"
+version: "2017-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171019/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171019-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 21. November 2016 (Stand am 27. September 2017)
+vom 21. November 2016 (Stand am 19. Oktober 2017)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -31,21 +31,23 @@ Zweck und Gegenstand
 1 Diese Verordnung soll die Einschleppung der Aviären Influenza in die Schweiz
 
 verhindern.
-2 Sie
+2 Sie regelt die Einfuhr von lebendem Geflügel, Eintagsküken, Bruteiern, Geflügel-
 
-regelt die Einfuhr von lebendem Geflügel, Junglegehennen, Eintagsküken,
-Bruteiern, Geflügelfleisch und Konsumeiern aus bestimmten Mitgliedstaaten der
-Europäischen Union (EU).3
-
+fleisch und Konsumeiern aus bestimmten Mitgliedstaaten der Europäischen Union
+(EU).3
 Art. 24
 
-Einfuhr von lebendem Geflügel, Junglegehennen, Eintagsküken und
-Bruteiern: Grundsatz
+Einfuhr von lebendem Geflügel, Eintagsküken und Bruteiern:
+Grundsatz
 
-1 Die Einfuhr von lebendem Geflügel, Junglegehennen, Eintagsküken und Bruteiern
+1 Die
 
-aus den im Anhang aufgeführten Schutzzonen und Überwachungszonen ist verboten.
-2 Erlaubt ist die Einfuhr von Eintagsküken nach Artikel 2a oder 2b unter Berücksichtigung der Anforderungen an die Gesundheitsbescheinigung nach Artikel 2c.
+Einfuhr von lebendem Geflügel, Eintagsküken und Bruteiern aus den im
+Anhang aufgeführten Schutzzonen, Überwachungszonen und weiteren Restriktionsgebieten ist verboten.
+
+2 Erlaubt ist die Einfuhr von Eintagsküken und Bruteiern nach Artikel 2a, 2b, 2c
+
+oder 2d unter Berücksichtigung der Anforderungen an die Gesundheitsbescheinigung nach Artikel 2e.
 
 AS 2016 3883
 1
@@ -53,11 +55,11 @@ SR 916.40
 2
 SR 916.443.11
 3
-Fassung gemäss Ziff. I der V des BLV vom 20. April 2017, in Kraft seit 22. April 2017
-(AS 2017 2545).
+Fassung gemäss Ziff. I der V des BLV vom 17. Okt. 2017, in Kraft seit 19. Okt. 2017
+(AS 2017 5243).
 4
-Fassung gemäss Ziff. I der V des BLV vom 20. April 2017, in Kraft seit 22. April 2017
-(AS 2017 2545).
+Fassung gemäss Ziff. I der V des BLV vom 17. Okt. 2017, in Kraft seit 19. Okt. 2017
+(AS 2017 5243).
 
 1
 
@@ -148,16 +150,91 @@ Art. 2c9
 
 916.443.102.1
 
-Gesundheitsbescheinigung für Eintagsküken
+Einfuhr von Eintagsküken aus den weiteren Restriktionsgebieten
 
-Sendungen von Eintagsküken, die nach Artikel 2a oder 2b eingeführt werden, müssen von einer Gesundheitsbescheinigung nach Artikel 20 und Anhang IV der Richtlinie 2009/158/EG10 begleitet sein, die folgenden Hinweis enthält:
-«Diese Sendung erfüllt die Tiergesundheitsbedingungen des Durchführungsbeschlusses (EU) 2017/24711 der Kommission.»
+Erlaubt ist die Einfuhr von Eintagsküken aus den weiteren Restriktionsgebieten,
+wenn:
+a.
+
+die Eintagsküken die Bedingungen nach Artikel 2a oder 2b erfüllen; und
+
+b.
+
+der Transport ohne unnötige Verzögerungen und in Fahrzeugen und Containern erfolgt, die gemäss den Anweisungen des amtlichen Tierarztes oder der
+amtlichen Tierärztin gereinigt und desinfiziert worden sind.
+
+Art. 2d10
+
+Einfuhr von Bruteiern aus den weiteren Restriktionsgebieten
+
+Erlaubt ist die Einfuhr von Bruteiern aus den weiteren Restriktionsgebieten, wenn:
+a.
+
+die Bruteier auf direktem Weg aus dem Restriktionsgebiet hinaustransportiert werden;
+
+b.
+
+die Bruteier von Elterntieren stammen, die in einer nach Artikel 6 Buchstabe
+a Ziffer i der Richtlinie 2009/158/EG11 zugelassenen Tierhaltung gehalten
+werden;
+
+c.
+
+die Tierhaltung der Elterntiere sich ausserhalb der Schutz- und Überwachungszonen befindet;
+
+d.
+
+eine in den 72 Stunden vor dem Versand der Bruteier durchgeführte klinische Untersuchung des Geflügels in allen Erzeugungseinheiten der Tierhaltung zufriedenstellend ausgefallen ist;
+
+e.
+
+die Bruteier sowie ihre Verpackung vor dem Versand gemäss den Anweisungen des amtlichen Tierarztes oder der amtlichen Tierärztin desinfiziert
+worden sind; und
+
+f.
+
+der Transport ohne unnötige Verzögerungen und in Fahrzeugen, Containern
+oder Kisten erfolgt, die gemäss den Anweisungen des amtlichen Tierarztes
+oder der amtlichen Tierärztin gereinigt und desinfiziert worden sind.
+
+Art. 2e12
+
+Gesundheitsbescheinigung
+
+Sendungen von Eintagsküken und Bruteiern, die nach den Artikeln 2a–2d eingeführt
+werden, müssen von einer Gesundheitsbescheinigung nach Artikel 20 und Anhang
+IV der Richtlinie 2009/158/EG13 begleitet sein, die folgenden Hinweis enthält:
+
+9
+
+10
+11
+12
+13
+
+Eingefügt durch Ziff. I der V des BLV vom 20. April 2017 (AS 2017 2545). Fassung
+gemäss Ziff. I der V des BLV vom 17. Okt. 2017, in Kraft seit 19. Okt. 2017
+(AS 2017 5243).
+Eingefügt durch Ziff. I der V des BLV vom 17. Okt. 2017, in Kraft seit 19. Okt. 2017
+(AS 2017 5243).
+Siehe Fussnote zu Art. 2a Bst. a.
+Eingefügt durch Ziff. I der V des BLV vom 17. Okt. 2017, in Kraft seit 19. Okt. 2017
+(AS 2017 5243).
+Siehe Fussnote zu Art. 2a Bst. a.
+
+3
+
+916.443.102.1
+
+Landwirtschaftliche Produktion
+
+«Diese Sendung erfüllt die Tiergesundheitsbedingungen des Durchführungsbeschlusses (EU) 2017/24714 der Kommission.»
 Art. 3
 
 Einfuhr von Geflügelfleisch
 
 Die Einfuhr von Geflügelfleisch aus den im Anhang aufgeführten Schutzzonen ist
-verboten, ausser wenn es nach der Richtlinie 2002/99/EG12 hitzebehandelt ist.
+verboten, ausser wenn es nach der Richtlinie 2002/99/EG15 hitzebehandelt ist.
 Art. 4
 
 Einfuhr von Konsumeiern
@@ -171,7 +248,7 @@ a.
 
 aus den Schutzzonen, wenn die Importeurin oder der Importeur nachweisen
 kann, dass die Voraussetzungen nach Artikel 26 Absatz 2 der Richtlinie
-2005/94/EG13 erfüllt sind;
+2005/94/EG16 erfüllt sind;
 
 b.
 
@@ -183,23 +260,25 @@ Art. 5
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des BLV vom 14. November 201614 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus Ungarn wird aufgehoben.
+Die Verordnung des BLV vom 14. November 201617 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus Ungarn wird aufgehoben.
+Art. 6
 
-9
-10
-11
+Inkrafttreten
 
-12
-
-13
+Diese Verordnung tritt am 22. November 2016 in Kraft.
 
 14
 
-Eingefügt durch Ziff. I der V des BLV vom 20. April 2017, in Kraft seit 22. April 2017
-(AS 2017 2545).
-Siehe Fussnote zu Art. 2a Bst. a.
+15
+
+16
+
+17
+
+4
+
 Durchführungsbeschluss (EU) 2017/247 der Kommission vom 9. Februar 2017 betreffend
-Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/696, ABl. L 101 vom 13.4.2017, S. 80.
+Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/1845, ABl. L 262 vom 12.10.2017, S.7.
 Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die
 Einfuhr von Lebensmitteln tierischen Ursprungs, ABl. L 18 vom 23.1.2003, S. 11; zuletzt
 geändert durch Verordnung (EU) 2016/429, ABl. L 84 vom 31.3.2016, S. 1.
@@ -208,42 +287,28 @@ Richtlinie 2005/94/EG des Rates vom 20. Dezember 2005 mit Gemeinschaftsmassnahme
 2016/429, ABl. L 84 vom 31.3.2016, S. 1.
 [AS 2016 3877]
 
-3
-
-916.443.102.1
-Art. 6
-
-Landwirtschaftliche Produktion
-
-Inkrafttreten
-
-Diese Verordnung tritt am 22. November 2016 in Kraft.
-
-4
-
 Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza
 aus bestimmten Mitgliedstaaten der Europäischen Union. V des BLV
 
 916.443.102.1
 
-Anhang15
+Anhang18
 (Art. 2–4)
 
 Betroffene Mitgliedstaaten und Gebiete
 1
 
-Mitgliedstaaten der EU, in denen Schutz- und
-Überwachungszonen festgelegt sind
+Betroffene Mitgliedstaaten der EU
 
 Italien
 
 2
 
-Schutz- und Überwachungszonen in den betroffenen
-Mitgliedstaaten der EU
+Schutzzonen, Überwachungszonen und weitere
+Restriktionsgebiete in den betroffenen Mitgliedstaaten der EU
 
-Die Schutz- und Überwachungszonen nach den Artikeln 2–4 in den unter Ziffer 1
-genannten Mitgliedstaaten der EU sind in folgendem Durchführungsbeschluss festgelegt:
+Die betroffenen Mitgliedstaaten der EU sowie die dort festgelegten Schutzzonen,
+Überwachungszonen und weiteren Restriktionsgebiete sind in folgendem Durchführungsbeschluss festgelegt:
 EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
@@ -252,13 +317,27 @@ mit Publikationsdaten
 Durchführungsbeschluss Durchführungsbeschluss (EU) 2017/247 der Kommission vom
 (EU) 2017/247
 9. Februar 2017 betreffend Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert durch
-Durchführungsbeschluss (EU) 2017/1593, ABl. L 243 vom
-21.9.2017, S. 14.
+Durchführungsbeschluss (EU) 2017/1845, ABl. L 262 vom
+12.10.2017, S. 7.
 
-15
+Der Durchführungsbeschluss (EU) 2017/247 listet im Anhang die Schutzzonen,
+Überwachungszonen und weiteren Restriktionsgebiete folgendermassen auf:
+Teil A
 
-Fassung gemäss Ziff. I der V des BLV vom 25. Sept. 2017, in Kraft seit 27. Sept. 2017
-(AS 2017 5063).
+Schutzzonen
+
+Teil B
+
+Überwachungszonen
+
+Teil C
+
+Weitere Restriktionsgebiete.
+
+18
+
+Fassung gemäss Ziff. II der V des BLV vom 17. Okt. 2017, in Kraft seit 19. Okt. 2017
+(AS 2017 5243).
 
 5
 
