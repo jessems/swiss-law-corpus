@@ -1,31 +1,33 @@
 ---
 jurisdiction: "BS"
 number: "952.600"
-title: "Verordnung über den Betrieb der Parkgaragen Elisabethen, Steinen, City und St. Jakob sowie des Parkplatzes St. Jakob"
+title: "Verordnung über den Betrieb der Parkgaragen Elisabethen, Steinen, City, Storchen und St. Jakob sowie des Parkplatzes St. Jakob"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.600/versions/4191/show_as_json"
+version: "2017-10-21"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.600/versions/4257/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2795"
 format: "lexwork"
 ---
 
 952.600
 
-Verordnung über den Betrieb der Parkgaragen Elisabethen, Steinen, City und St. Jakob sowie des Parkplatzes St. Jakob
+Verordnung über den Betrieb der Parkgaragen Elisabethen, Steinen, City, Storchen und St. Jakob sowie des Parkplatzes St. Jakob \*
 
 (Parkgaragenverordnung)
 
-Vom 13. Oktober 1992 (Stand 1. Juli 2007)
+Vom 13. Oktober 1992 (Stand 21. Oktober 2017)
 
-Der Regierungsrat des Kantons Basel-Stadt
+Der Regierungsrat des Kantons Basel-Stadt,
 
-erlässt gestützt auf die Verordnung über den Strassenverkehr vom 7. Dezember 1964[^1] für den Betrieb der Parkgaragen Elisabethen, Steinen, City und St. Jakob sowie des Parkplatzes St. Jakob die folgenden Vorschriften:
+gestützt auf die Verordnung über den Strassenverkehr (Strassenverkehrsverordnung, StVO) vom 17. Mai 2011 [^1], \*
+
+beschliesst:
 
 ###### § 1 Allgemeine Bestimmungen
 
-<sup>1</sup> In den Parkgaragen Elisabethen, Steinen, City und St. Jakob sowie auf dem Parkplatz St. Jakob stehen der Allgemeinheit Abstellflächen für das Parkieren von leichten Motorwagen gegen Bezahlung einer Gebühr zur Verfügung.
+<sup>1</sup> In den Parkgaragen Elisabethen, Steinen, City, Storchen und St. Jakob sowie auf dem Parkplatz St. Jakob stehen der Allgemeinheit Abstellflächen für das Parkieren von leichten Motorwagen gegen Bezahlung einer Gebühr zur Verfügung. \*
 
-<sup>2</sup> Die öffentlichen Parkgaragen Elisabethen und Steinen stehen auf Allmend. Die geltenden Vorschriften über die Benützung der Allmend sind daher anwendbar. Die der Allgemeinheit im City-Parking zur Verfügung stehenden Parkgeschosse sowie das Parkhaus und der Parkplatz St. Jakob sind öffentlich. Die geltenden Vorschriften über die Benützung der Allmend sind sinngemäss anwendbar.
+<sup>2</sup> Die öffentlichen Parkgaragen Elisabethen und Steinen stehen auf Allmend. Die geltenden Vorschriften über die Benützung der Allmend sind daher anwendbar. Die der Allgemeinheit im City-Parking zur Verfügung stehenden Parkgeschosse, das Parkhaus Storchen sowie das Parkhaus und der Parkplatz St. Jakob sind öffentlich. Die geltenden Vorschriften über die Benützung der Allmend sind sinngemäss anwendbar. \*
 
 ###### § 2 Zuständigkeiten
 
@@ -80,16 +82,24 @@ KB 25.11.1992
 | 05.12.2006 | 01.07.2007 | § 2 Abs. 1 | geändert | - |
 | 05.12.2006 | 01.07.2007 | § 2 Abs. 4 | geändert | - |
 | 05.12.2006 | 01.07.2007 | § 2 Abs. 5 | geändert | - |
+| 17.10.2017 | 21.10.2017 | Erlasstitel | geändert | KB 25.10.2017 |
+| 17.10.2017 | 21.10.2017 | Ingress | geändert | KB 25.10.2017 |
+| 17.10.2017 | 21.10.2017 | § 1 Abs. 1 | geändert | KB 25.10.2017 |
+| 17.10.2017 | 21.10.2017 | § 1 Abs. 2 | geändert | KB 25.10.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.10.1992 | 01.01.1992 | Erstfassung | KB 25.11.1992 |
+| Erlasstitel | 17.10.2017 | 21.10.2017 | geändert | KB 25.10.2017 |
+| Ingress | 17.10.2017 | 21.10.2017 | geändert | KB 25.10.2017 |
+| § 1 Abs. 1 | 17.10.2017 | 21.10.2017 | geändert | KB 25.10.2017 |
+| § 1 Abs. 2 | 17.10.2017 | 21.10.2017 | geändert | KB 25.10.2017 |
 | § 2 Abs. 1 | 05.12.2006 | 01.07.2007 | geändert | - |
 | § 2 Abs. 3 | 27.03.2001 | 01.04.2001 | geändert | - |
 | § 2 Abs. 4 | 05.12.2006 | 01.07.2007 | geändert | - |
 | § 2 Abs. 5 | 05.12.2006 | 01.07.2007 | geändert | - |
 
-[^1]: Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Strassenverkehrsverordnung vom 17. 5. 2011 (SG 952.200).
+[^1]: SG 952.200
 [^2]: Publiziert am 25. 11. 1992.
