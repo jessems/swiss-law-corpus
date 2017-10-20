@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2017-09-20"
-source: "https://www.lexfind.ch/tolv/172984/fr"
+version: "2017-10-21"
+source: "https://www.lexfind.ch/tolv/172985/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -591,10 +591,7 @@ Céligny
 
 Pregny-Chambésy
 
-Chêne-Bougeries
-
-Presinge
-
+Chêne-Bougeries Presinge
 Chêne-Bourg
 
 Puplinge
@@ -607,10 +604,7 @@ Collex-Bossy
 
 Satigny
 
-Collonge-Bellerive
-
-Soral
-
+Collonge-Bellerive Soral
 Cologny
 
 Thônex
@@ -637,7 +631,7 @@ Veyrier
 
 Grand-Saconnex
 
-ANNEXE 5(25)
+ANNEXE 5(27)
 Nombre de signatures pour une initiative populaire ou un référendum (art. 3C)
 1. Initiative populaire constitutionnelle cantonale
 (art. 56, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
@@ -645,9 +639,9 @@ Le nombre des électrices et électeurs au 31 décembre 2016 et le nombre de sig
 Nombre d’électeurs Pourcentage Nombre de signatures
 256 586
 
-4%
+3%
 
-10 263
+7 697
 
 2. Initiative populaire législative cantonale
 (art. 57, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
@@ -655,9 +649,9 @@ Le nombre des électrices et électeurs au 31 décembre 2016 et le nombre de sig
 Nombre d’électeurs Pourcentage Nombre de signatures
 256 586
 
-3%
+2%
 
-7 697
+5 131
 
 3. Référendum cantonal
 (art. 67, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
@@ -665,9 +659,9 @@ Le nombre des électrices et électeurs au 31 décembre 2016 et le nombre de sig
 Nombre d’électeurs Pourcentage Nombre de signatures
 256 586
 
-3%
+2%
 
-7 697
+5 131
 
 4. Initiative populaire communale ou référendum communal
 (art. 71, al. 1, et art. 77, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
@@ -677,367 +671,369 @@ Communes
 
 Nombre d’électeurs
 
+Pourcentage
+
+Nombre de signatures
+
 Aire-la-Ville
 
 819
 
-20%
+16%
 
-163
+131
 
 Anières
 
 1 556
 
-20%
+16%
 
-311
+248
 
 Avully
 
 1 301
 
-20%
+16%
 
-260
+208
 
 Avusy
 
 1 061
 
-20%
+16%
 
-212
+169
 
 Bardonnex
 
 1 648
 
-20%
+16%
 
-329
+263
 
 Bellevue
 
 1 952
 
-20%
+16%
 
-390
+312
 
 Bernex
 
 7 298
 
-10%, mais au minimum 1 000
+8%, mais au minimum 800
 
-1 000
+800
 
 Carouge
 
 14 742
 
-10%, mais au minimum 1 000
+8%, mais au minimum 800
 
-1 474
+1 179
 
 Cartigny
 
 628
 
-20%
+16%
 
-125
+100
 
 Céligny
 
 509
 
-20%
+16%
 
-101
+81
 
 Chancy
 
 1 082
 
-20%
+16%
 
-216
+173
 
 Chêne-Bougeries
 
 7 699
 
-10%, mais au minimum 1 000
+8%, mais au minimum 800
 
-1 000
+800
 
 Chêne-Bourg
 
 5 888
 
-10%, mais au minimum 1 000
+8%, mais au minimum 800
 
-1 000
+800
+
+Choulex
 
 790
 
-20%
+16%
 
-158
+126
 
 Collex-Bossy
 
 1 033
 
-20%
+16%
 
-206
+165
 
 Collonge-Bellerive
 
 5 536
 
-10%, mais au minimum 1 000
+8%, mais au minimum 800
 
-1 000
+800
 
 Cologny
 
 3 681
 
-20%
+16%
 
-736
+588
 
 Confignon
 
 3 264
 
-20%
+16%
 
-652
+522
 
 Corsier
 
 1 423
 
-20%
+16%
 
-284
+227
 
 Dardagny
 
 1 218
 
-20%
+16%
 
-243
-
-Choulex
+194
 
 Genève
 
-Pourcentage
+121 685
 
-121 685 5%, mais au minimum 3 000 et au maximum 4 000
+4%, mais au minimum 2 400 et au maximum 3 200
 
-Nombre de signatures
-
-4 000
+3 200
 
 Genthod
 
 1 713
 
-20%
+16%
 
-342
+274
 
 Grand-Saconnex
 
 6 987
 
-10%, mais au minimum 1 000
+8%, mais au minimum 800
 
-1 000
+800
 
 Gy
 
 341
 
-20%
+16%
 
-68
+54
 
 Hermance
 
 690
 
-20%
+16%
 
-138
+110
 
 Jussy
 
 924
 
-20%
+16%
 
-184
+147
 
 Laconnex
 
 506
 
-20%
+16%
 
-101
+80
 
 Lancy
 
 21 687
 
-10%, mais au minimum 1 000
+8%, mais au minimum 800
 
-2 168
+1 734
 
 Meinier
 
 1 544
 
-20%
+16%
 
-308
+247
 
 Meyrin
 
 14 851
 
-10%, mais au minimum 1 000
+8%, mais au minimum 800
 
-1 485
+1 188
 
 Onex
 
 13 211
 
-10%, mais au minimum 1 000
+8%, mais au minimum 800
 
-1 321
+1 056
 
 Perly-Certoux
 
 2 181
 
-20%
+16%
 
-436
+348
 
 Plan-les-Ouates
 
 7 374
 
-10%, mais au minimum 1 000
+8%, mais au minimum 800
 
-1 000
+800
 
 Pregny-Chambésy
 
 1 920
 
-20%
+16%
 
-384
+307
 
 Presinge
 
 469
 
-20%
+16%
 
-93
+75
 
 Puplinge
 
 1 722
 
-20%
+16%
 
-344
+275
 
 Russin
 
 402
 
-20%
+16%
 
-80
+64
 
 Satigny
 
 2 703
 
-20%
+16%
 
-540
+432
 
 Soral
 
 563
 
-20%
+16%
 
-112
+90
 
 Thônex
 
 9 894
 
-10%, mais au minimum 1 000
+8%, mais au minimum 800
 
-1 000
+800
 
 Troinex
 
 1 627
 
-20%
+16%
 
-325
+260
 
 Vandœuvres
 
 1 744
 
-20%
+16%
 
-348
+279
 
 Vernier
 
 23 440
 
-10%, mais au minimum 1 000
+8%, mais au minimum 800
 
-2 344
+1 875
 
 Versoix
 
 8 088
 
-10%, mais au minimum 1 000
+8%, mais au minimum 800
 
-1 000
+800
 
 Veyrier
 
 7 888
 
-10%, mais au minimum 1 000
+8%, mais au minimum 800
 
-1 000
+800
 
 ANNEXE 6(13)
 Nombre minimal d’emplacements d’affichage par commune (art. 10A)
@@ -1591,6 +1587,10 @@ R d’application de la loi sur l’exercice des droits politiques
 15.02.2017
 20.09.2017
 
+18.10.2017
+
+21.10.2017
+
 Modifications :
 1. n.t. : 8
 2. n.t. : 7/1, 20/3, 21/1
@@ -1632,6 +1632,7 @@ a. : 4C/3d, 4C/3e, 4C/3f, 4D/2c, 4D/2d, 4D/2e, 18, 28
 26. n. : (d. : 4A-4D >> 4B-4E) 4A;
 n.t. : 4B/6, 4D, 4E/4, 9, 10 phr. 1, annexe 4;
 a. : 32/1c (d. : 32/1d-e >> 32/1c-d)
+27. n.t. : annexe 5
 
 ANNEXE 1 : MODELE DE BILAN POUR LES PARTIS POLITIQUES
 
