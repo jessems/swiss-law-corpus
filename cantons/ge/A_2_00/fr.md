@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2016-10-22"
-source: "https://www.lexfind.ch/tolv/176728/fr"
+version: "2017-10-21"
+source: "https://www.lexfind.ch/tolv/176730/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -169,8 +169,8 @@ Art. 40 Garanties de procédure
 2 Le droit d’être entendu est garanti.
 3 Toute personne qui ne dispose pas de ressources suffisantes a droit à l’assistance juridique gratuite pour autant que sa cause ne paraisse pas dépourvue de toute chance de succès.
 Art. 41 Mise en œuvre
-
 1 Les droits fondamentaux doivent être respectés, protégés et réalisés dans l’ensemble de l’ordre juridique.
+
 2 Quiconque assume une tâche publique est tenu de respecter, de protéger et de réaliser les droits fondamentaux.
 3 Dans la mesure où ils s’y prêtent, les droits fondamentaux s’appliquent aux rapports entre particuliers.
 4 L’Etat dispense une éducation au respect de la dignité humaine et des droits fondamentaux.
@@ -243,17 +243,17 @@ genevoise au Conseil des Etats. (3)
 
 Chapitre III Initiative populaire cantonale
 Art. 56 Initiative constitutionnelle
-1 4% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition de révision totale ou partielle de la constitution.
+1 3% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition de révision totale ou partielle de la constitution. (4)
 2 La proposition peut être rédigée de toutes pièces (initiative formulée) ou conçue en termes généraux et susceptible de formulation par une révision de la constitution (initiative non formulée). Une
 initiative partiellement formulée est considérée comme non formulée.
 3 Une initiative constitutionnelle ne peut être transformée en initiative législative postérieurement à la publication de son lancement.
 Art. 57 Initiative législative
-1 3% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition législative dans toutes les matières de la compétence de ses membres.
+1 2% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition législative dans toutes les matières de la compétence de ses membres. (4)
 2 L’initiative peut être formulée ou non formulée. Une initiative partiellement formulée est considérée comme non formulée.
 Art. 58 Clause de retrait
 L’initiative indique la composition du comité d’initiative compétent pour la retirer.
-
 Art. 59 Délai
+
 Les signatures à l’appui d’une initiative doivent être déposées dans un délai de 4 mois dès la publication de son lancement.
 Art. 60 Examen de la validité
 1 La validité de l’initiative est examinée par le Conseil d’Etat.
@@ -288,7 +288,7 @@ Art. 66 Référendum en matière d’assainissement financier
 2 Pour chacune de ces mesures réduisant les charges, le vote oppose la modification législative proposée à une augmentation d’impôt d’effet équivalent.
 3 Chaque personne prenant part au vote doit procéder à un choix, ne pouvant opposer ni un double refus, ni une double acceptation à l’alternative proposée.
 Art. 67 Référendum facultatif
-1 Les lois, ainsi que les autres actes du Grand Conseil prévoyant des dépenses, sont soumis au corps électoral si le référendum est demandé par 3% des titulaires des droits politiques.
+1 Les lois, ainsi que les autres actes du Grand Conseil prévoyant des dépenses, sont soumis au corps électoral si le référendum est demandé par 2% des titulaires des droits politiques. (4)
 2 Sont également soumises au corps électoral si le référendum est demandé par 500 titulaires des droits politiques :
 a) les lois qui ont pour objet un nouvel impôt ou qui portent sur la modification du taux ou de l’assiette d’un impôt existant;
 b) les lois qui comportent une modification de la législation sur le logement, la protection des locataires et l’habitat, y compris les voies de droit en la matière.
@@ -309,9 +309,9 @@ renouvelée selon la procédure d’urgence.
 Chapitre V Initiative populaire communale
 Art. 71 Principes
 1 Peuvent demander au conseil municipal de délibérer sur un objet déterminé :
-a) 20% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
-b) 10% des titulaires des droits politiques, mais au moins 1 000 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
-c) 5% des titulaires des droits politiques, mais au moins 3 000 et au plus 4 000 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques,
+a) 16% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
+b) 8% des titulaires des droits politiques, mais au moins 800 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
+c) 4% des titulaires des droits politiques, mais au moins 2 400 et au plus 3 200 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques. (4)
 2 La loi définit les matières dans lesquelles le droit d’initiative peut s’exercer.
 3 Les articles 58 et 59 sont applicables.
 Art. 72 Examen de la validité
@@ -341,9 +341,9 @@ Chapitre VI Référendum communal
 
 Art. 77 Délibérations des conseils municipaux
 1 Les délibérations des conseils municipaux sont soumises au corps électoral communal si le référendum est demandé par :
-a) 20% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
-b) 10% des titulaires des droits politiques, mais au moins 1 000 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
-c) 5% des titulaires des droits politiques, mais au moins 3 000 et au plus 4 000 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.
+a) 16% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
+b) 8% des titulaires des droits politiques, mais au moins 800 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
+c) 4% des titulaires des droits politiques, mais au moins 2 400 et au plus 3 200 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques. (4)
 2 L’article 68 est applicable.
 Art. 78 Budget
 1 Le référendum est exclu contre le budget communal pris dans son ensemble.
@@ -421,8 +421,8 @@ Cour des comptes.
 Art. 95 Poursuite pénale
 La poursuite pénale des membres du Conseil d’Etat, de la magistrature du pouvoir judiciaire et de la Cour des comptes pour des infractions commises dans l’exercice de leurs fonctions est soumise à
 l’autorisation préalable du Grand Conseil.
-
 Art. 96 Finances
+
 Le Grand Conseil adopte le budget annuel, autorise les dépenses et approuve les comptes annuels. Il fixe les impôts.
 Art. 97 Vote du budget
 En adoptant le budget, le Grand Conseil ne peut dépasser la somme totale des dépenses inscrites dans le projet qui lui est soumis sans prévoir concurremment la couverture financière de ce
@@ -504,8 +504,8 @@ Art. 114 Chancellerie d’Etat
 3 La chancelière ou le chancelier dirige la chancellerie d’Etat et a voix consultative lors des séances du Conseil d’Etat.
 4 L’article 103 est applicable.
 Art. 115 Instance de médiation
-
 1 Une instance de médiation indépendante est compétente pour traiter de façon extrajudiciaire les différends entre l’administration et les administrés.
+
 2 Le Grand Conseil élit la personne responsable de l’instance de médiation après consultation du Conseil d’Etat pour la durée de la législature.
 
 Chapitre III Pouvoir judiciaire
@@ -585,8 +585,8 @@ Art. 133 Tâches
 Art. 134 Participation
 Les communes encouragent la population à participer à l’élaboration de la planification et des décisions communales. Les autorités en rendent compte dans la motivation de leurs décisions.
 Art. 135 Concertation
-
 1 Le canton tient compte des conséquences de son activité pour les communes.
+
 2 Il met en place un processus de concertation avec les communes, dès le début de la procédure de planification et de décision.
 Art. 136 Collaboration intercommunale
 1 En vue de l’accomplissement de leurs tâches, les communes peuvent collaborer entre elles, ainsi qu’avec des collectivités voisines situées de l’autre côté de la frontière cantonale ou nationale.
@@ -667,8 +667,8 @@ Art. 151 Evaluation
 Chapitre II Finances publiques
 Art. 152 Principes
 1 L’Etat établit une planification financière globale.
-
 2 La gestion des finances publiques est économe et efficace.
+
 3 En règle générale, l’Etat équilibre son budget de fonctionnement.
 4 Il tient compte de la situation conjoncturelle et se dote de réserves anticycliques. Les déficits doivent être compensés à moyen terme.
 5 Le budget et les comptes du canton, des communes et des institutions de droit public sont publiés.
@@ -832,8 +832,8 @@ Art. 190 Principes
 3 Il garantit la liberté individuelle du choix du mode de transport.
 4 Il encourage la mobilité douce.
 Art. 191 Transports publics
-
 1 L’Etat développe le réseau des transports publics et l’offre au niveau de l’agglomération.
+
 2 Il favorise l’utilisation de transports publics respectueux de l’environnement.
 3 Il veille à ce qu’ils soient accessibles à l’ensemble de la population et couvrent ses besoins prépondérants.
 4 Un établissement autonome de droit public gère les transports publics.
@@ -913,8 +913,8 @@ Art. 210 Population étrangère
 1 L’Etat facilite l’accueil, la participation et l’intégration des personnes étrangères.
 2 Il facilite leur naturalisation. La procédure est simple et rapide. Elle ne peut donner lieu qu’à un émolument destiné à la couverture des frais.
 Art. 211 Associations et bénévolat
-
 1 L’Etat reconnaît et soutient le rôle des associations et du bénévolat dans la vie collective.
+
 2 Il respecte l’autonomie des associations.
 3 Il peut nouer des partenariats pour des activités d’intérêt général.
 
@@ -1052,14 +1052,17 @@ Entrée en vigueur
 28.02.2016
 05.06.2016
 25.09.2016
+24.09.2017
 
 14.10.2012
 30.03.2016
 02.07.2016
 22.10.2016
+21.10.2017
 
 Modifications et commentaire :
 a. ad 229/2, 231 : (autre date d’entrée en vigueur)
 1. n.t. : 222/2
 2. n. : 192A
 3. n.t. : 55/5
+4. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1
