@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordinanza delll'USAV del 21 ottobre 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2017-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20170908/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20170908-it-pdf-a.pdf"
+version: "2017-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20171021/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20171021-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dellʼUSAV
 che istituisce provvedimenti per prevenire lʼintroduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 21 ottobre 2014 (Stato 8 settembre 2017)
+del 21 ottobre 2014 (Stato 21 ottobre 2017)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto lʼarticolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -190,8 +190,8 @@ Decisione di esecuzione 2014/709/UE della Commissione, del
 9 ottobre 2014, recante misure di protezione contro la peste suina
 africana in taluni Stati membri e che abroga la decisione di esecuzione
 2014/178/UE della Commissione, GU L 295 dell’11.10.2014, pag. 63;
-modificata da ultimo dalla decisione di esecuzione (UE) 2017/1521,
-GU L 229 del 5.9.2017, pag. 1.
+modificata da ultimo dalla decisione di esecuzione (UE) 2017/1850,
+GU L 264 del 13.10.2017, pag. 7.
 
 1
 
@@ -204,6 +204,7 @@ Estonia
 Lettonia
 Lituania
 Polonia
+Repubblica Ceca
 
 2
 
@@ -216,13 +217,14 @@ Estonia
 Lettonia
 Lituania
 Polonia
+Repubblica Ceca
 
 11
 
 4
 
-Nuovo testo giusta il n. I dellʼO dellʼUSAV del 6 set. 2017, in vigore dall’8 set. 2017
-(RU 2017 4817).
+Nuovo testo giusta il n. I dellʼO dellʼUSAV del 19 ott. 2017, in vigore dal 21 ott. 2017
+(RU 2017 5257).
 
 Provvedimenti per prevenire lʼintroduzione della peste suina africana
 da taluni Stati membri dell’UE. O dellʼUSAV

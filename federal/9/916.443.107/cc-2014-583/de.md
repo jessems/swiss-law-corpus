@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Verordnung des BLV vom 21. Oktober 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2017-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20170908/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20170908-de-pdf-a.pdf"
+version: "2017-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20171021/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20171021-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 21. Oktober 2014 (Stand am 8. September 2017)
+vom 21. Oktober 2014 (Stand am 21. Oktober 2017)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes vom
@@ -207,8 +207,8 @@ Durchführungsbeschluss Durchführungsbeschluss 2014/709/EU der Kommission vom
 Bekämpfung der Afrikanischen Schweinepest in bestimmten
 Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2017/1521, ABl. L 229 vom
-5.9.2017, S. 1.
+durch Durchführungsbeschluss (EU) 2017/1850, ABl. L 264 vom
+13.10.2017, S. 7.
 
 1
 
@@ -220,6 +220,7 @@ Estland
 Lettland
 Litauen
 Polen
+Tschechische Republik
 
 2
 
@@ -231,13 +232,13 @@ Estland
 Lettland
 Litauen
 Polen
-
+Tschechische Republik
 11
 
 4
 
-Fassung gemäss Ziff. I der V des BLV vom 6. Sept. 2017, in Kraft seit 8. Sept. 2017
-(AS 2017 4817).
+Fassung gemäss Ziff. I der V des BLV vom 19. Okt. 2017, in Kraft seit 21. Okt. 2017
+(AS 2017 5257).
 
 Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
 Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
