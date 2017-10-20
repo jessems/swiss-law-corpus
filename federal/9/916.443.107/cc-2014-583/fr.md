@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordonnance de lOSAV du 21 octobre 2014 instituant des mesures destinées à prévenir l'introduction de la peste porcine africaine présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2017-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20170908/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20170908-fr-pdf-a.pdf"
+version: "2017-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20171021/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20171021-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de la peste porcine africaine présente dans certains Etats
 membres de l’Union européenne1
-du 21 octobre 2014 (Etat le 8 septembre 2017)
+du 21 octobre 2014 (Etat le 21 octobre 2017)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -192,8 +192,8 @@ Production agricole
 Annexe12
 (art. 2, al. 1 et 2, 3, 4, 5, al. 1, 6, al. 1, et 7)
 
-Etats membres et zones concernés
-Les Etats membres de l’Union européenne et les zones considérés à risque élevé par
+États membres et zones concernés
+Les États membres de l’Union européenne et les zones considérés à risque élevé par
 rapport à l’introduction de la peste porcine africaine sont inscrits dans la décision
 d’exécution suivante:
 Acte de l’UE
@@ -207,8 +207,8 @@ Décision d’exécution 2014/709/UE de la Commission du
 9 octobre 2014 concernant des mesures zoosanitaires de lutte contre la
 peste porcine africaine dans certains États membres et abrogeant la
 décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014, p. 63;
-modifiée en dernier lieu par la décision d’exécution (UE) 2017/1521,
-JO L 229 du 5.9.2017, p. 1.
+modifiée en dernier lieu par la décision d’exécution (UE) 2017/1850,
+JO L 264 du 13.10.2017, p. 7.
 
 1
 
@@ -216,12 +216,13 @@ Risque découlant d’une proximité relative avec la population
 de porcs sauvages contaminée par la peste porcine africaine
 
 Les zones touchées sont inscrites dans la partie I de l’annexe de la décision
-d’exécution susmentionnée et concernent les Etats membres de l’Union européenne
+d’exécution susmentionnée et concernent les États membres de l’Union européenne
 suivants:
 Estonie
 Lettonie
 Lituanie
 Pologne
+République tchèque
 
 2
 
@@ -229,19 +230,19 @@ Risque découlant de la population de porcs sauvages contaminée
 par le virus de la peste porcine africaine
 
 Les zones touchées sont inscrites dans la partie II de l’annexe de la décision
-d’exécution susmentionnée et concernent les Etats membres de l’Union européenne
+d’exécution susmentionnée et concernent les États membres de l’Union européenne
 suivants:
 Estonie
 Lettonie
 Lituanie
 Pologne
-
+République tchèque
 12
 
 4
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 6 sept. 2017, en vigueur depuis le
-8 sept. 2017 (RO 2017 4817).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 19 oct. 2017, en vigueur depuis le
+21 oct. 2017 (RO 2017 5257).
 
 Mesures destinées à prévenir l’introduction de la peste porcine africaine
 présente dans certains Etats membres de l’UE. O de l’OSAV
@@ -255,7 +256,7 @@ de porcs sauvages contaminées par le virus de la peste porcine
 africaine: zones où la situation épidémiologique est instable
 
 Les zones touchées sont inscrites dans la partie III de l’annexe de la décision
-d’exécution susmentionnée et concernent les Etats membres de l’Union européenne
+d’exécution susmentionnée et concernent les États membres de l’Union européenne
 suivants:
 Estonie
 Lettonie
@@ -269,7 +270,7 @@ de porcs sauvages contaminées par le virus de la peste porcine
 africaine: zones où la maladie est endémique
 
 Les zones touchées sont inscrites dans la partie IV de l’annexe de la décision
-d’exécution susmentionnée et concernent l’Etat membre de l’Union européenne
+d’exécution susmentionnée et concernent l’État membre de l’Union européenne
 suivant:
 Italie
 
