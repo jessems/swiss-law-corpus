@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordonnance de l'OSAV du 21 novembre 2016 instituant des mesures destinées à prévenir l'introduction en Suisse de l'influenza aviaire présente dans certains Etats membres de l'Union européenne"
 lang: "fr"
-version: "2017-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171019/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171019-fr-pdf-a.pdf"
+version: "2017-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171027/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171027-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 en Suisse de l’influenza aviaire présente dans certains Etats
 membres de l’Union européenne
-du 21 novembre 2016 (Etat le 19 octobre 2017)
+du 21 novembre 2016 (Etat le 27 octobre 2017)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -314,6 +314,7 @@ Annexe18
 
 États membres concernés de l’UE
 
+Bulgarie
 Italie
 
 2
@@ -335,26 +336,18 @@ Décision d’exécution (UE) 2017/247 de la Commission du
 9 février 2017 concernant des mesures de protection motivées par
 l’apparition de foyers d’influenza aviaire hautement pathogène dans
 certains États membres, JO L 36 du 11.2.2017, p. 62; modifiée en
-dernier lieu par la décision d’exécution (UE) 2017/1845, JO L 262
-du 12.10.2017, p. 7.
+dernier lieu par la décision d’exécution (UE) 2017/1930, JO L 272
+du 21.10.2017, p. 18.
 
 Dans son annexe, la décision d’exécution (UE) 2017/247 liste les zones de protection, zones de surveillance et les autres zones réglementées comme suit:
-Partie A
-
-Zones de protection
-
-Partie B
-
-Zones de surveillance
-
-Partie C
-
-Autres zones réglementées
+Partie A Zones de protection
+Partie B Zones de surveillance
+Partie C Autres zones réglementées.
 
 18
 
-Nouvelle teneur selon le ch. II de l’O de l’OSAV du 17 oct. 2017, en vigueur depuis le
-19 oct. 2017 (RO 2017 5243).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 25 oct. 2017, en vigueur depuis le
+27 oct. 2017 (RO 2017 5569).
 
 5
 

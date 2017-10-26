@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordinanza dell'USAV del 21 novembre 2016 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2017-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171019/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171019-it-pdf-a.pdf"
+version: "2017-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171027/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171027-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria da taluni Stati membri dell’Unione
 europea
-del 21 novembre 2016 (Stato 19 ottobre 2017)
+del 21 novembre 2016 (Stato 27 ottobre 2017)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -309,15 +309,16 @@ Stati membri e aree colpiti
 
 Stati membri dell’UE colpiti
 
+Bulgaria
 Italia
 
 2
 
-Zone di protezione, zone di sorveglianza e ultierori zone
+Zone di protezione, zone di sorveglianza e ulteriori zone
 di restrizione negli Stati membri dell’UE colpiti
 
-Gli Stati membri dell’UE colpiti e le zone di protezione, le zone di sorveglianza e le
-ulteriori zone di restrizione sono istituite nella decisione di esecuzione seguente:
+Gli Stati membri dell’Unione europea colpiti e le zone di protezione, le zone di
+sorveglianza e le ulteriori zone di restrizione sono istituite nella decisione di esecuzione seguente:
 Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
@@ -329,25 +330,17 @@ Decisione di esecuzione (UE) 2017/247 della Commissione, del
 9 febbraio 2017, relativa a misure di protezione contro i focolai di
 influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 36
 dell’11.2.2017, pag. 62; modificata da ultimo dalla decisione di
-esecuzione (UE) 2017/1845, GU L 262 del 12.10.2017, pag. 7.
+esecuzione (UE) 2017/1930, GU L 272 del 21.10.2017, pag. 18.
 
-La decisione di esecuzione (UE) 2017/247 elenca nel suo allegato le zone di protezione, le zone di sorveglianza e le ulteriori zone di restrizione come segue:
-Parte A
-
-zone di protezione
-
-Parte B
-
-zone di sorveglianza
-
-Parte C
-
-ulteriori zone di restrizione.
+L’allegato della Decisione di esecuzione (UE) 2017/247 elenca le zone di protezione, le zone di sorveglianza e le ulteriori zone di restrizione come segue:
+Parte A zone di protezione
+Parte B zone di sorveglianza
+Parte C ulteriori zone di restrizione.
 
 18
 
-Nuovo testo giusta il n. II dell’O dell’USAV del 17 ott. 2017, in vigore dal 19 ott. 2017
-(RU 2017 5243).
+Nuovo testo giusta il n. I dell’O dell’USAV del 25 ott. 2017, in vigore dal 27 ott. 2017
+(RU 2017 5569).
 
 5
 
