@@ -4,8 +4,8 @@ sr: "0.632.314.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/597"
 title: "Freihandelsabkommen vom 21. Juni 2011 zwischen den EFTA-Staaten und Hongkong, China (mit Anhängen)"
 lang: "de"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/597/20121001/de/xml/fedlex-data-admin-ch-eli-cc-2012-597-20121001-de-xml-1.xml"
+version: "2017-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/597/20171031/de/xml/fedlex-data-admin-ch-eli-cc-2012-597-20171031-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 AS **2012** 5191; BBl **2011** 7865
 
-Übersetzung*[^1]*
+Übersetzung
 
 Freihandelsabkommen <br>zwischen den EFTA-Staaten und Hongkong, China
 
 Abgeschlossen in Schaan am 21. Juni 2011
 
-Von der Bundesversammlung genehmigt am 16. März 2012[^2]
+Von der Bundesversammlung genehmigt am 16. März 2012[^1]
 
 Ratifikationsurkunde von der Schweiz hinterlegt am 17. Juli 2012
 
 In Kraft getreten für die Schweiz am 1. Oktober 2012
 
-(Stand am 1. Oktober 2012)
+(Stand am 31. Oktober 2017)
 
 Präambel
 
@@ -45,11 +45,11 @@ nachfolgend einzeln als eine «Vertragspartei» und gemeinsam als die «Vertrags
 
 in Anerkennung des gemeinsamen Wunsches, die Bande zwischen den EFTA-Staaten einerseits und Hongkong, China, andererseits durch die Errichtung enger und dauerhafter Handels- und Investitionsbeziehungen zu festigen;
 
-in Bekräftigung ihres Bekenntnisses zur Demokratie, zum Rechtsstaat, zu den Menschenrechten und zu den politischen und wirtschaftlichen Grundfreiheiten im Einklang mit ihren völkerrechtlichen Verpflichtungen, einschliesslich den Grundsätzen und Zielen der Charta der Vereinten Nationen[^3] und der Allgemeinen Erklärung der Menschenrechte;
+in Bekräftigung ihres Bekenntnisses zur Demokratie, zum Rechtsstaat, zu den Menschenrechten und zu den politischen und wirtschaftlichen Grundfreiheiten im Einklang mit ihren völkerrechtlichen Verpflichtungen, einschliesslich den Grundsätzen und Zielen der Charta der Vereinten Nationen[^2] und der Allgemeinen Erklärung der Menschenrechte;
 
 in Bekräftigung ihres Bekenntnisses, das Ziel einer nachhaltigen Entwicklung zu verfolgen, und in Anerkennung, dass diesbezüglich die Handels-, Umwelt- und Arbeitspolitiken voneinander abhängig sind und sich gegenseitig unterstützen;
 
-eingedenk ihrer Rechte und Pflichten aus den auf sie anwendbaren multilateralen Umweltübereinkommen und der Einhaltung der grundlegenden Prinzipien und Rechte bei der Arbeit, einschliesslich der Grundsätze der auf sie anwendbaren massgeblichen Übereinkommen der Internationalen Arbeitsorganisation[^4];
+eingedenk ihrer Rechte und Pflichten aus den auf sie anwendbaren multilateralen Umweltübereinkommen und der Einhaltung der grundlegenden Prinzipien und Rechte bei der Arbeit, einschliesslich der Grundsätze der auf sie anwendbaren massgeblichen Übereinkommen der Internationalen Arbeitsorganisation[^3];
 
 mit dem Ziel, neue Beschäftigungsmöglichkeiten zu schaffen, die Lebensverhältnisse und Lebensbedingungen ihrer Menschen durch Handelsliberalisierung und den erhöhten Schutz von Gesundheit, Sicherheit und Umwelt zu verbessern;
 
@@ -57,7 +57,7 @@ mit dem Wunsch, günstige Voraussetzungen für die Entwicklung und Diversifizier
 
 in Anerkennung der Bedeutung von Handelserleichterungen durch die Förderung von effizienten und transparenten Verfahren, um Kosten zu verkleinern und die Vorhersehbarkeit für die Handelstreibenden der Vertragsparteien zu vergrössern;
 
-entschlossen, auf ihren jeweiligen Rechten und Pflichten aus dem Abkommen von Marrakesch zur Errichtung der Welthandelsorganisation[^5] (nachfolgend als «WTO» bezeichnet) und den anderen darunter fallenden Abkommen aufbauend das multilaterale Handelssystem zu fördern und zu stärken und damit zur harmonischen Entwicklung und Ausweitung des Welthandels beizutragen;
+entschlossen, auf ihren jeweiligen Rechten und Pflichten aus dem Abkommen von Marrakesch zur Errichtung der Welthandelsorganisation[^4] (nachfolgend als «WTO» bezeichnet) und den anderen darunter fallenden Abkommen aufbauend das multilaterale Handelssystem zu fördern und zu stärken und damit zur harmonischen Entwicklung und Ausweitung des Welthandels beizutragen;
 
 entschlossen, dieses Abkommen in Übereinstimmung mit dem Ziel zu verwirklichen, die Umwelt durch vernünftige Umweltbewirtschaftung zu erhalten und zu schützen und eine optimale Nutzung der natürlichen Ressourcen der Welt in Übereinstimmung mit dem Ziel der nachhaltigen Entwicklung zu fördern;
 
@@ -79,8 +79,8 @@ haben zur Erreichung dieser Ziele folgendes Freihandelsabkommen<br>(nachfolgend 
 
 Die Ziele dieses Abkommens sind:
 
-- (a) die Liberalisierung des Warenhandels in Übereinstimmung mit Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens[^6] (nachfolgend <br> als «GATT 1994» bezeichnet);
-- (b) die Liberalisierung des Handels mit Dienstleistungen in Übereinstimmung mit Artikel V des Allgemeinen Abkommens über den Handel mit Dienstleistungen[^7] (nachfolgend als «GATS» bezeichnet);
+- (a) die Liberalisierung des Warenhandels in Übereinstimmung mit Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens[^5] (nachfolgend <br> als «GATT 1994» bezeichnet);
+- (b) die Liberalisierung des Handels mit Dienstleistungen in Übereinstimmung mit Artikel V des Allgemeinen Abkommens über den Handel mit Dienstleistungen[^6] (nachfolgend als «GATS» bezeichnet);
 - (c) die gegenseitige Erhöhung von Investitionsgelegenheiten;
 - (d) die Erleichterung und Ausweitung des Waren- und Dienstleistungshandels;
 - (e) die Sicherstellung eines angemessenen und wirksamen Schutzes der Rechte an geistigem Eigentum in Übereinstimmung mit den auf die Vertragsparteien anwendbaren internationalen Normen;
@@ -107,13 +107,13 @@ Sofern nicht abweichend in Anhang IV bestimmt, findet dieses Abkommen Anwendung:
 
 <sup>1.</sup> Vorbehältlich anderslautender Bestimmungen gilt dieses Abkommen für die Handels- und Wirtschaftsbeziehungen zwischen den einzelnen EFTA-Staaten einerseits und Hongkong, China, andererseits, nicht aber für die Handelsbeziehungen zwischen den einzelnen EFTA-Staaten.
 
-<sup>2.</sup> Gestützt auf den Zollvertrag vom 29. März 1923[^8] zwischen der Schweiz und Liechtenstein vertritt die Schweiz Liechtenstein in den darunter fallenden Angelegenheiten.
+<sup>2.</sup> Gestützt auf den Zollvertrag vom 29. März 1923[^7] zwischen der Schweiz und Liechtenstein vertritt die Schweiz Liechtenstein in den darunter fallenden Angelegenheiten.
 
 ###### Art. 1.4 Verhältnis zu anderen internationalen Abkommen
 
 <sup>1.</sup> Die Vertragsparteien bekräftigen ihre Rechte und Pflichten, die sich aus dem Abkommen von Marrakesch zur Errichtung der Welthandelsorganisation (nachfolgend als «WTO-Abkommen» bezeichnet), den anderen im WTO-Rahmen ausgehandelten Abkommen, bei denen sie Vertragspartei sind, und aus irgendeinem anderen internationalen Übereinkommen, bei dem sie Vertragspartei sind oder das auf eine Vertragspartei anwendbar ist, ergeben. Ist eine Vertragspartei der Ansicht, es gebe eine Unvereinbarkeit zwischen diesem Abkommen und anderen internationalen Übereinkommen, bei denen sie Vertragspartei sind oder die auf eine Vertragspartei anwendbar sind, so halten die Vertragsparteien umgehend Konsultationen ab, um gemäss den üblichen Regeln des Völkerrechts eine gegenseitig zufriedenstellende Lösung zu finden.
 
-<sup>2.</sup> Ist eine Vertragspartei der Ansicht, die Beibehaltung oder Schaffung von Zollunionen, Freihandelszonen, Grenzverkehrsregelungen und anderen präferenziellen Abkommen durch eine andere Vertragspartei bewirke eine Änderung des in diesem Abkommen vorgesehenen Handelsregime, so kann sie um Konsultationen mit dieser Vertragspartei ersuchen. Diese räumt der ersuchenden Vertragspartei angemessene Gelegenheit für Konsultationen ein[^9].
+<sup>2.</sup> Ist eine Vertragspartei der Ansicht, die Beibehaltung oder Schaffung von Zollunionen, Freihandelszonen, Grenzverkehrsregelungen und anderen präferenziellen Abkommen durch eine andere Vertragspartei bewirke eine Änderung des in diesem Abkommen vorgesehenen Handelsregime, so kann sie um Konsultationen mit dieser Vertragspartei ersuchen. Diese räumt der ersuchenden Vertragspartei angemessene Gelegenheit für Konsultationen ein[^8].
 
 ###### Art. 1.5 Regionale und lokale Regierungen
 
@@ -131,7 +131,7 @@ Jede Vertragspartei ergreift alle verfügbaren Massnahmen, um sicher zu stellen,
 
 ###### Art. 1.7 Vertraulichkeit
 
-Stellt eine Vertragspartei einer anderen Vertragspartei in Übereinstimmung mit diesem Abkommen Informationen zur Verfügung und bezeichnet diese als vertraulich[^10], so behandelt die Vertragspartei, welche die Informationen erhält, die Informationen gemäss ihrem innerstaatlichen Recht und ihrer innerstaatlichen Praxis als vertraulich. Solche Informationen sind nur für den Zweck zu verwenden, für den sie zur Verfügung gestellt werden, und dürfen sonst nicht ohne besondere schriftliche Erlaubnis der Vertragspartei, welche die Informationen zur Verfügung stellt, offengelegt werden.
+Stellt eine Vertragspartei einer anderen Vertragspartei in Übereinstimmung mit diesem Abkommen Informationen zur Verfügung und bezeichnet diese als vertraulich[^9], so behandelt die Vertragspartei, welche die Informationen erhält, die Informationen gemäss ihrem innerstaatlichen Recht und ihrer innerstaatlichen Praxis als vertraulich. Solche Informationen sind nur für den Zweck zu verwenden, für den sie zur Verfügung gestellt werden, und dürfen sonst nicht ohne besondere schriftliche Erlaubnis der Vertragspartei, welche die Informationen zur Verfügung stellt, offengelegt werden.
 
 # 2. Kapitel Warenverkehr
 
@@ -141,7 +141,7 @@ Stellt eine Vertragspartei einer anderen Vertragspartei in Übereinstimmung mit 
 
 Dieses Kapitel gilt für die folgenden zwischen den Vertragsparteien gehandelten Waren:
 
-- (a) Erzeugnisse, die unter die Kapitel 25–97 des Harmonisierten Systems zur Bezeichnung und Codierung der Waren[^11] (HS) fallen, ausgenommen die in Anhang I aufgeführten Erzeugnisse;
+- (a) Erzeugnisse, die unter die Kapitel 25–97 des Harmonisierten Systems zur Bezeichnung und Codierung der Waren[^10] (HS) fallen, ausgenommen die in Anhang I aufgeführten Erzeugnisse;
 - (b) verarbeitete Landwirtschaftsprodukte nach Anhang II unter gebührender Berücksichtigung der in diesem Anhang vorgesehenen Bestimmungen; und
 - (c) Fische und andere Meeresprodukte nach Anhang III.
 
@@ -155,35 +155,35 @@ Die Ursprungsregeln und die Methoden der Zusammenarbeiter der Verwaltungen sind 
 
 <sup>1.</sup> Mit Inkrafttreten dieses Abkommens beseitigen die Vertragsparteien sämtliche Zölle auf Ein- und Ausfuhren von Waren nach Artikel 2.1 Absatz 1 mit Ursprung in einem EFTA-Staat oder in Hongkong, China. Es werden keine neuen Zölle eingeführt.
 
-<sup>2.</sup> Als Zoll gilt jede Abgabe oder jegliche Gebühr, einschliesslich jeglicher Art von Zusatzbesteuerung oder Zusatzgebühr, die im Zusammenhang mit der Ein- oder Ausfuhr einer Ware erhoben wird, nicht jedoch eine Abgabe, die von den Artikeln III und VIII GATT 1994[^12] erfasst wird.
+<sup>2.</sup> Als Zoll gilt jede Abgabe oder jegliche Gebühr, einschliesslich jeglicher Art von Zusatzbesteuerung oder Zusatzgebühr, die im Zusammenhang mit der Ein- oder Ausfuhr einer Ware erhoben wird, nicht jedoch eine Abgabe, die von den Artikeln III und VIII GATT 1994[^11] erfasst wird.
 
 ###### Art. 2.4 Ein- und Ausfuhrbeschränkungen
 
-Die Rechte und Pflichten der Vertragsparteien in Bezug auf Ein- und Ausfuhrbeschränkungen richten sich nach Artikel XI GATT 1994[^13], der hiermit*mutatis m**u**tandis* zum Bestandteil dieses Abkommens erklärt wird.
+Die Rechte und Pflichten der Vertragsparteien in Bezug auf Ein- und Ausfuhrbeschränkungen richten sich nach Artikel XI GATT 1994[^12], der hiermit*mutatis m**u**tandis* zum Bestandteil dieses Abkommens erklärt wird.
 
 ###### Art. 2.5 Interne Steuern und Regelungen
 
-<sup>1.</sup> Die Vertragsparteien verpflichten sich, alle internen Steuern und anderen Gebühren und Regelungen in Übereinstimmung mit Artikel III GATT 1994[^14] anzuwenden.
+<sup>1.</sup> Die Vertragsparteien verpflichten sich, alle internen Steuern und anderen Gebühren und Regelungen in Übereinstimmung mit Artikel III GATT 1994[^13] anzuwenden.
 
 <sup>2.</sup> Exporteuren darf keine Rückerstattung von indirekten Steuern gewährt werden, die über den Betrag der indirekten Steuern hinausgeht, der auf den für die Ausfuhren in eine der Vertragsparteien bestimmten Waren erhoben wird.
 
 ###### Art. 2.6 Gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen
 
-<sup>1.</sup> Die Rechte und Pflichten der Vertragsparteien in Bezug auf gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen richten sich nach dem WTO-Übereinkommen über die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen[^15] (nachfolgend als das «SPS-Übereinkommen» bezeichnet).
+<sup>1.</sup> Die Rechte und Pflichten der Vertragsparteien in Bezug auf gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen richten sich nach dem WTO-Übereinkommen über die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen[^14] (nachfolgend als das «SPS-Übereinkommen» bezeichnet).
 
 <sup>2.</sup> Die Vertragsparteien stärken ihre Zusammenarbeit auf dem Gebiet der gesundheitspolizeilichen und pflanzenschutzrechtlichen Massnahmen, um das gegenseitige Verständnis ihrer jeweiligen Systeme zu vergrössern und den Zugang zu ihren jeweiligen Märkten zu erleichtern.
 
-<sup>3.</sup> Unbeschadet von Absatz 1 kommen die Vertragsparteien überein, *Ad-hoc*-Konsultationen abzuhalten, wenn eine Vertragspartei der Ansicht ist, dass eine andere Vertragspartei Massnahmen ergriffen hat, die ein Handelshemmnis schaffen könnten oder geschaffen haben, um eine angemessene und mit dem SPS-Übereinkommen im Einklang stehende Lösung zu finden. Diese Konsultationen können persönlich, via Video- oder Telefonkonferenz oder jeder anderen vereinbarten Methode durchgeführt werden. Der nach Artikel 9.1 eingesetzte Gemischte Ausschuss (nachfolgend als der «Gemischte Ausschuss» bezeichnet) wird über den Beginn und die Ergebnisse solcher Konsultationen informiert[^16].
+<sup>3.</sup> Unbeschadet von Absatz 1 kommen die Vertragsparteien überein, *Ad-hoc*-Konsultationen abzuhalten, wenn eine Vertragspartei der Ansicht ist, dass eine andere Vertragspartei Massnahmen ergriffen hat, die ein Handelshemmnis schaffen könnten oder geschaffen haben, um eine angemessene und mit dem SPS-Übereinkommen im Einklang stehende Lösung zu finden. Diese Konsultationen können persönlich, via Video- oder Telefonkonferenz oder jeder anderen vereinbarten Methode durchgeführt werden. Der nach Artikel 9.1 eingesetzte Gemischte Ausschuss (nachfolgend als der «Gemischte Ausschuss» bezeichnet) wird über den Beginn und die Ergebnisse solcher Konsultationen informiert[^15].
 
 <sup>4.</sup> Die Vertragsparteien tauschen Namen und Adressen der bezeichneten Kontaktstellen für Angelegenheiten zu gesundheitspolizeilichen und pflanzenschutzrechtlichen Massnahmen aus, um die Kommunikation und den Informationsaustausch zu erleichtern.
 
 ###### Art. 2.7 Technische Vorschriften
 
-<sup>1.</sup> Die Rechte und Pflichten der Vertragsparteien in Bezug auf die technischen Vorschriften, die Normen und die Konformitätsbewertung richten sich nach dem WTO-Übereinkommen über technische Handelshemmnisse[^17] (nachfolgend als das «TBT-Übereinkommen» bezeichnet).
+<sup>1.</sup> Die Rechte und Pflichten der Vertragsparteien in Bezug auf die technischen Vorschriften, die Normen und die Konformitätsbewertung richten sich nach dem WTO-Übereinkommen über technische Handelshemmnisse[^16] (nachfolgend als das «TBT-Übereinkommen» bezeichnet).
 
 <sup>2.</sup> Die Vertragsparteien stärken ihre Zusammenarbeit auf dem Gebiet der technischen Vorschriften, der Normen und der Konformitätsbewertungsverfahren, um das gegenseitige Verständnis ihrer jeweiligen Systeme zu vergrössern und den Zugang zu ihren jeweiligen Märkten zu erleichtern.
 
-<sup>3.</sup> Unbeschadet von Absatz 1 kommen die Vertragsparteien überein, *Ad-hoc*-Konsultationen abzuhalten, wenn eine Vertragspartei der Ansicht ist, dass eine andere Vertragspartei Massnahmen ergriffen hat, die ein Handelshemmnis schaffen könnten oder geschaffen haben, um eine angemessene und mit dem TBT-Übereinkommen im Einklang stehende Lösung zu finden. Diese Konsultationen können persönlich, via Video- oder Telefonkonferenz oder jeder anderen vereinbarten Methode durchgeführt werden. Der Gemischte Ausschuss wird über den Beginn und die Ergebnisse solcher Konsultationen informiert[^18].
+<sup>3.</sup> Unbeschadet von Absatz 1 kommen die Vertragsparteien überein, *Ad-hoc*-Konsultationen abzuhalten, wenn eine Vertragspartei der Ansicht ist, dass eine andere Vertragspartei Massnahmen ergriffen hat, die ein Handelshemmnis schaffen könnten oder geschaffen haben, um eine angemessene und mit dem TBT-Übereinkommen im Einklang stehende Lösung zu finden. Diese Konsultationen können persönlich, via Video- oder Telefonkonferenz oder jeder anderen vereinbarten Methode durchgeführt werden. Der Gemischte Ausschuss wird über den Beginn und die Ergebnisse solcher Konsultationen informiert[^17].
 
 <sup>4.</sup> Die Vertragsparteien tauschen Namen und Adressen der bezeichneten Kontaktstellen für Angelegenheiten zu technischen Handelshemmnissen aus, um die Kommunikation und den Informationsaustausch zu erleichtern.
 
@@ -199,27 +199,27 @@ Die Vertragsparteien erleichtern den Handel in Übereinstimmung mit den Bestimmu
 
 ###### Art. 2.10 Staatliche Handelsunternehmen
 
-Die Rechte und Pflichten der Vertragsparteien in Bezug auf staatliche Handelsunternehmen richten sich nach Artikel XVII GATT 1994[^19] und nach der Vereinbarung zur Auslegung des Artikels XVII des Allgemeinen Zoll- und Handelsabkommens 1994[^20], die hiermit *mutatis mutandis* zu Bestandteilen dieses Abkommens erklärt werden.
+Die Rechte und Pflichten der Vertragsparteien in Bezug auf staatliche Handelsunternehmen richten sich nach Artikel XVII GATT 1994[^18] und nach der Vereinbarung zur Auslegung des Artikels XVII des Allgemeinen Zoll- und Handelsabkommens 1994[^19], die hiermit *mutatis mutandis* zu Bestandteilen dieses Abkommens erklärt werden.
 
 ###### Art. 2.11 Subventionen und Ausgleichsmassnahmen
 
-<sup>1.</sup> Hongkong, China, und Norwegen wenden auf Waren mit Ursprung in einer Vertragspartei nach diesem Absatz keine Ausgleichsmassnahmen nach Artikel VI GATT 1994[^21] und Teil V des WTO-Übereinkommens über Subventionen und Ausgleichsmassnahmen[^22] (nachfolgend als das «SCM-Übereinkommen» bezeichnet) an.
+<sup>1.</sup> Hongkong, China, und Norwegen wenden auf Waren mit Ursprung in einer Vertragspartei nach diesem Absatz keine Ausgleichsmassnahmen nach Artikel VI GATT 1994[^20] und Teil V des WTO-Übereinkommens über Subventionen und Ausgleichsmassnahmen[^21] (nachfolgend als das «SCM-Übereinkommen» bezeichnet) an.
 
 <sup>2.</sup> Vorbehältlich Absatz 1 richten sich die Rechte und Pflichten zwischen Hongkong, China, und Norwegen in Bezug auf Subventionen nach Artikel XVI GATT 1994 und dem SCM-Übereinkommen.
 
 <sup>3.</sup> Die Rechte und Pflichten von Hongkong, China, der Schweiz, Liechtenstein und Island richten sich in Bezug auf Subventionen und Ausgleichsmassnahmen bezüglich Waren mit Ursprung in einer in diesem Absatz genannten Vertragspartei nach den Artikeln VI und XVI GATT 1994 und dem SCM-Übereinkommen, vorbehältlich der Bestimmungen in den Absätzen 4 und 5.
 
-<sup>4.</sup> Bevor eine Vertragspartei nach Absatz 3 eine Untersuchung nach Artikel 11 SCM-Übereinkommen einleitet, um das Vorliegen, die Höhe und die Auswirkungen einer angeblichen Subvention in einer anderen Vertragspartei festzustellen, benachrichtigt die Vertragspartei, die eine Untersuchung einleiten will, schriftlich diejenige Vertragspartei, deren Waren untersucht werden sollen, und räumt für Konsultationen mit dieser Vertragspartei eine Frist von 45 Tagen oder, falls von den Vertragsparteien vereinbart, einen längeren Zeitraum ein, um eine beiderseits annehmbare Lösung zu finden.[^23]
+<sup>4.</sup> Bevor eine Vertragspartei nach Absatz 3 eine Untersuchung nach Artikel 11 SCM-Übereinkommen einleitet, um das Vorliegen, die Höhe und die Auswirkungen einer angeblichen Subvention in einer anderen Vertragspartei festzustellen, benachrichtigt die Vertragspartei, die eine Untersuchung einleiten will, schriftlich diejenige Vertragspartei, deren Waren untersucht werden sollen, und räumt für Konsultationen mit dieser Vertragspartei eine Frist von 45 Tagen oder, falls von den Vertragsparteien vereinbart, einen längeren Zeitraum ein, um eine beiderseits annehmbare Lösung zu finden.[^22]
 
 <sup>5.</sup> Eine Untersuchung nach Absatz 4 wird nur eingeleitet, wenn die inländischen Hersteller, die den Antrag nach Artikel 11 SCM-Übereinkommen ausdrücklich unterstützen, mindestens 50 Prozent der inländischen Gesamtproduktion der gleichartigen Ware darstellt.
 
 ###### Art. 2.12 Antidumping
 
-Keine Vertragspartei wendet bezüglich Waren mit Ursprung in einer anderen Vertragspartei Antidumpingmassnahmen an, wie sie in Artikel VI GATT 1994[^24] und im WTO-Übereinkommen zur Durchführung des Artikels VI des Allgemeinen Zoll- und Handelsabkommens 1994[^25] vorgesehen sind.
+Keine Vertragspartei wendet bezüglich Waren mit Ursprung in einer anderen Vertragspartei Antidumpingmassnahmen an, wie sie in Artikel VI GATT 1994[^23] und im WTO-Übereinkommen zur Durchführung des Artikels VI des Allgemeinen Zoll- und Handelsabkommens 1994[^24] vorgesehen sind.
 
 ###### Art. 2.13 Allgemeine Schutzmassnahmen
 
-<sup>1.</sup> Hongkong, China, und Norwegen leiten und führen bezüglich Waren mit Ursprung in einer Vertragspartei nach diesem Absatz keine Schutzmassnahmen nach Artikel XIX GATT 1994[^26] und dem WTO-Übereinkommen über Schutzmassnahmen[^27] (nachfolgend als «Schutzmassnahmen-Übereinkommen» bezeichnet) ein.
+<sup>1.</sup> Hongkong, China, und Norwegen leiten und führen bezüglich Waren mit Ursprung in einer Vertragspartei nach diesem Absatz keine Schutzmassnahmen nach Artikel XIX GATT 1994[^25] und dem WTO-Übereinkommen über Schutzmassnahmen[^26] (nachfolgend als «Schutzmassnahmen-Übereinkommen» bezeichnet) ein.
 
 <sup>2.</sup> Die Rechte und Pflichten von Hongkong, China, der Schweiz, Liechtenstein und Island in Bezug auf allgemeine Schutzmassnahmen bezüglich Waren mit Ursprung in einer Vertragspartei nach diesem Absatz richten sich nach Artikel XIX GATT 1994 und dem Schutzmassnahmen-Übereinkommen. Ergreift eine Vertragspartei allgemeine Schutzmassnahmen, so erstreckt sie diese in Übereinstimmung mit ihren Pflichten aus dem WTO-Abkommen nicht auf Waren mit Ursprung einer anderen in diesem Absatz genannten Vertragspartei, insbesondere falls solche Einfuhren nicht an sich einen ernsthaften Schaden verursachen oder zu verursachen drohen.
 
@@ -227,7 +227,7 @@ Keine Vertragspartei wendet bezüglich Waren mit Ursprung in einer anderen Vertr
 
 <sup>1.</sup> Wird ein Erzeugnis mit Ursprung in Hongkong, China, der Schweiz oder Island infolge der in diesem Abkommen vereinbarten Senkung oder Aufhebung von Zöllen absolut oder im Verhältnis zur inländischen Produktion in derart erhöhten Mengen und unter derartigen Bedingungen in eine andere in diesem Absatz genannte Vertragspartei eingeführt, dass dies eine erhebliche Ursache dafür ist, dass dem inländischen Wirtschaftszweig, der gleichartige oder unmittelbar konkurrierende Waren in der einführenden Vertragspartei herstellt, ernsthafter Schaden zugefügt wird oder zugefügt zu werden droht, so kann die einführende Vertragspartei zur Verhütung oder Behebung des Schadens gemäss den Bestimmungen der Absätze 2–10 die minimal erforderlichen Schutzmassnahmen ergreifen.
 
-<sup>2.</sup> Bilaterale Schutzmassnahmen dürfen nur ergriffen werden, wenn nach einer entsprechend den Verfahren nach dem Schutzmassnahmen-Übereinkommen[^28] durchgeführten Untersuchung eindeutige Beweise vorliegen, dass die erhöhten Einfuhren ernsthaften Schaden verursacht haben oder zu verursachen drohen.
+<sup>2.</sup> Bilaterale Schutzmassnahmen dürfen nur ergriffen werden, wenn nach einer entsprechend den Verfahren nach dem Schutzmassnahmen-Übereinkommen[^27] durchgeführten Untersuchung eindeutige Beweise vorliegen, dass die erhöhten Einfuhren ernsthaften Schaden verursacht haben oder zu verursachen drohen.
 
 <sup>3.</sup> Die Vertragspartei, die beabsichtigt, eine Schutzmassnahme nach diesem Artikel zu ergreifen, setzt unverzüglich und in jedem Fall vor Ergreifung einer Massnahme die anderen in Absatz 1 genannten Vertragsparteien darüber in Kenntnis. Die Notifikation enthält alle sachdienlichen Informationen einschliesslich des Nachweises des ernsthaften Schadens oder einer entsprechenden Gefahr aufgrund der erhöhten Einfuhren, einer genauen Beschreibung des fraglichen Erzeugnisses, der vorgeschlagenen Massnahme sowie des vorgeschlagenen Zeitpunktes für deren Einführung, der erwarteten Geltungsdauer und eines Zeitplans für die schrittweise Aufhebung der Massnahme. Einer Vertragspartei, die von der Massnahme betroffen sein kann, ist gleichzeitig ein Ausgleich in Form einer Handelsliberalisierung anzubieten, deren Umfang im Wesentlichen den Einfuhren aus dieser Vertragspartei entspricht.
 
@@ -254,17 +254,17 @@ Sind die Bedingungen von Absatz 1 erfüllt, so kann die einführende Vertragspar
 
 ###### Art. 2.15 Allgemeine Ausnahmen
 
-Die Rechte und Pflichten der Vertragsparteien in Bezug auf die allgemeinen Ausnahmen richten sich nach Artikel XX GATT 1994[^29], der hiermit *mutatis mutandis* zum Bestandteil dieses Abkommens erklärt wird.
+Die Rechte und Pflichten der Vertragsparteien in Bezug auf die allgemeinen Ausnahmen richten sich nach Artikel XX GATT 1994[^28], der hiermit *mutatis mutandis* zum Bestandteil dieses Abkommens erklärt wird.
 
 ###### Art. 2.16 Ausnahmen zur Wahrung der Sicherheit
 
-Die Rechte und Pflichten der Vertragsparteien in Bezug auf Ausnahmen zur Wahrung der Sicherheit richten sich nach Artikel XXI GATT 1994[^30], der hiermit *mutatis mutandis*zum Bestandteil dieses Abkommens erklärt wird.
+Die Rechte und Pflichten der Vertragsparteien in Bezug auf Ausnahmen zur Wahrung der Sicherheit richten sich nach Artikel XXI GATT 1994[^29], der hiermit *mutatis mutandis*zum Bestandteil dieses Abkommens erklärt wird.
 
 ###### Art. 2.17 Zahlungsbilanz
 
 <sup>1.</sup> Die Vertragsparteien bemühen sich, die Einführung von restriktiven Massnahmen aus Zahlungsbilanzgründen zu vermeiden.
 
-<sup>2.</sup> Bei bestehenden oder unmittelbar drohenden schwerwiegenden Zahlungsbilanzschwierigkeiten kann eine Vertragspartei in Übereinstimmung mit den Bedingungen gemäss GATT 1994[^31] und der WTO-Vereinbarung über die Zahlungsbilanzbestimmungen des GATT 1994[^32] handelsbeschränkende Massnahmen ergreifen, die zeitlich begrenzt und nichtdiskriminierend sein müssen und die das zur Behebung der Zahlungsbilanzschwierigkeiten erforderliche Mass nicht überschreiten dürfen.
+<sup>2.</sup> Bei bestehenden oder unmittelbar drohenden schwerwiegenden Zahlungsbilanzschwierigkeiten kann eine Vertragspartei in Übereinstimmung mit den Bedingungen gemäss GATT 1994[^30] und der WTO-Vereinbarung über die Zahlungsbilanzbestimmungen des GATT 1994[^31] handelsbeschränkende Massnahmen ergreifen, die zeitlich begrenzt und nichtdiskriminierend sein müssen und die das zur Behebung der Zahlungsbilanzschwierigkeiten erforderliche Mass nicht überschreiten dürfen.
 
 <sup>3.</sup> Die Vertragspartei, die eine Massnahme nach diesem Artikel einführt, notifiziert dies den anderen Vertragsparteien innert 14 Tagen nach Einführung der Massnahme.
 
@@ -274,24 +274,24 @@ Die Rechte und Pflichten der Vertragsparteien in Bezug auf Ausnahmen zur Wahrung
 
 <sup>1.</sup> Dieses Kapitel gilt für Massnahmen der Vertragsparteien, die den Dienstleistungshandel betreffen und von zentralen, regionalen oder lokalen Regierungen und Behörden sowie durch nichtstaatliche Stellen, die in Ausübung der ihnen von zentralen, regionalen oder lokalen Regierungen oder Behörden übertragenen Befugnisse handeln, ergriffen werden. Es gilt für alle Dienstleistungssektoren.
 
-<sup>2.</sup> Ungeachtet von Absatz 1 findet dieses Kapitel bezüglich Luftverkehrsdienstleistungen vorbehältlich Absatz 3 des GATS-Anhangs über Luftverkehrsdienstleistungen[^33] keine Anwendung auf Massnahmen, welche wie auch immer gewährte Luftverkehrsrechte oder Dienstleistungen betreffen, die unmittelbar mit der Ausübung von Luftverkehrsrechten zusammenhängen. Die Begriffsbestimmungen von Absatz 6 des GATS-Anhangs über Luftverkehrsdienstleistungen werden hiermit zu Bestandteilen dieses Kapitels erklärt.
+<sup>2.</sup> Ungeachtet von Absatz 1 findet dieses Kapitel bezüglich Luftverkehrsdienstleistungen vorbehältlich Absatz 3 des GATS-Anhangs über Luftverkehrsdienstleistungen[^32] keine Anwendung auf Massnahmen, welche wie auch immer gewährte Luftverkehrsrechte oder Dienstleistungen betreffen, die unmittelbar mit der Ausübung von Luftverkehrsrechten zusammenhängen. Die Begriffsbestimmungen von Absatz 6 des GATS-Anhangs über Luftverkehrsdienstleistungen werden hiermit zu Bestandteilen dieses Kapitels erklärt.
 
 <sup>3.</sup> Die Artikel 3.4‒3.6 finden keine Anwendung auf Gesetze, Vorschriften oder Erfordernisse in Bezug auf Dienstleistungen, die von öffentlichen Stellen für staatliche Zwecke beschafft werden und nicht für den kommerziellen Wiederverkauf oder zur Nutzung bei der Erbringung von Dienstleistungen für den kommerziellen Verkauf bestimmt sind.
 
 ###### Art. 3.2 Erklärung von GATS-Bestimmungen zum Bestandteil<br>dieses Kapitels
 
-Wo dieses Kapitel eine GATS-Bestimmung[^34] zum Bestandteil dieses Kapitels erklärt, werden der Begriff «Mitglied» der GATS-Bestimmung als «Vertragspartei» und der Begriff «Hoheitsgebiet» der GATS-Bestimmung als «Gebiet» verstanden.
+Wo dieses Kapitel eine GATS-Bestimmung[^33] zum Bestandteil dieses Kapitels erklärt, werden der Begriff «Mitglied» der GATS-Bestimmung als «Vertragspartei» und der Begriff «Hoheitsgebiet» der GATS-Bestimmung als «Gebiet» verstanden.
 
 ###### Art. 3.3 Begriffsbestimmungen
 
 Für die Zwecke dieses Kapitels:
 
 - (a)
-  werden folgende Begriffsbestimmungen von Artikel I GATS[^35] zu Bestandteilen dieses Kapitels erklärt:
+  werden folgende Begriffsbestimmungen von Artikel I GATS[^34] zu Bestandteilen dieses Kapitels erklärt:
   - (i) «Dienstleistungshandel»,
   - (ii) «Dienstleistungen», und
   - (iii) «in Ausübung hoheitlicher Gewalt erbrachte Dienstleistung»;
-- (b) bedeutet der Begriff «Dienstleistungserbringer» eine Person, die eine Dienstleistung erbringt oder zu erbringen sucht;[^36]
+- (b) bedeutet der Begriff «Dienstleistungserbringer» eine Person, die eine Dienstleistung erbringt oder zu erbringen sucht;[^35]
 - (c)
   bedeutet der Begriff «natürliche Person einer anderen Vertragspartei»:
   - (i) in Bezug auf die EFTA-Staaten: eine Person mit dauerhaftem Aufenthalt in der Besonderen Verwaltungsregion Hongkong der Volksrepublik China nach deren innerstaatlichem Recht, die sich im Gebiet einer Vertragspartei aufhält,
@@ -332,7 +332,7 @@ Für die Zwecke dieses Kapitels:
 
 ###### Art. 3.4 Meistbegünstigung
 
-<sup>1.</sup> Unbeschadet von Massnahmen, die in Übereinstimmung mit Artikel VII GATS[^37] getroffen werden, und vorbehältlich Artikel 3.17, gewährt eine Vertragspartei hinsichtlich aller Massnahmen, die von diesem Kapitel erfasst werden, unverzüglich und bedingungslos eine Behandlung, die nicht weniger günstig ist als diejenige, die sie den gleichen Dienstleistungen oder Dienstleistungserbringern eines jeglichen Drittstaates gewährt.
+<sup>1.</sup> Unbeschadet von Massnahmen, die in Übereinstimmung mit Artikel VII GATS[^36] getroffen werden, und vorbehältlich Artikel 3.17, gewährt eine Vertragspartei hinsichtlich aller Massnahmen, die von diesem Kapitel erfasst werden, unverzüglich und bedingungslos eine Behandlung, die nicht weniger günstig ist als diejenige, die sie den gleichen Dienstleistungen oder Dienstleistungserbringern eines jeglichen Drittstaates gewährt.
 
 <sup>2.</sup> Die Gewährung einer Behandlung im Rahmen anderer durch eine Vertragspartei abgeschlossenen oder zukünftigen Übereinkünfte, die nach Artikel V oder Artikel V<sup>bis</sup> GATS notifiziert werden, fällt nicht unter Absatz 1.
 
@@ -342,11 +342,11 @@ Für die Zwecke dieses Kapitels:
 
 ###### Art. 3.5 Marktzugang
 
-Vorbehältlich Artikel 3.17 darf eine Vertragspartei hinsichtlich des Marktzugangs durch die in Artikel 3.3 Buchstabe (a)(i) definierten Erbringungsarten weder regional noch für ihr gesamtes Gebiet Massnahmen gemäss Artikel XVI Absatz 2 Buchstaben a) bis f) GATS[^38]<sup>,</sup> [^39] aufrechterhalten oder einführen.
+Vorbehältlich Artikel 3.17 darf eine Vertragspartei hinsichtlich des Marktzugangs durch die in Artikel 3.3 Buchstabe (a)(i) definierten Erbringungsarten weder regional noch für ihr gesamtes Gebiet Massnahmen gemäss Artikel XVI Absatz 2 Buchstaben a) bis f) GATS[^37]<sup>,</sup> [^38] aufrechterhalten oder einführen.
 
 ###### Art. 3.6 Inländerbehandlung
 
-<sup>1.</sup> Vorbehältlich Artikel 3.17 gewährt jede Vertragspartei den Dienstleistungen und Dienstleistungserbringern einer anderen Vertragspartei hinsichtlich aller Massnahmen, welche die Erbringung von Dienstleistungen betreffen, eine Behandlung, die nicht weniger günstig ist als diejenige, die sie ihren eigenen gleichen Dienstleistungen und Dienstleistungserbringern gewährt[^40].
+<sup>1.</sup> Vorbehältlich Artikel 3.17 gewährt jede Vertragspartei den Dienstleistungen und Dienstleistungserbringern einer anderen Vertragspartei hinsichtlich aller Massnahmen, welche die Erbringung von Dienstleistungen betreffen, eine Behandlung, die nicht weniger günstig ist als diejenige, die sie ihren eigenen gleichen Dienstleistungen und Dienstleistungserbringern gewährt[^39].
 
 <sup>2.</sup> Eine Vertragspartei kann das Erfordernis von Absatz 1 dadurch erfüllen, dass sie den Dienstleistungen und den Dienstleistungserbringern einer anderen Vertragspartei eine Behandlung gewährt, die mit derjenigen, die sie ihren gleichen Dienstleistungen oder Dienstleistungserbringern gewährt, entweder formal identisch oder formal unterschiedlich ist.
 
@@ -365,10 +365,10 @@ Vorbehältlich Artikel 3.17 darf eine Vertragspartei hinsichtlich des Marktzugan
   - (i) auf objektiven und transparenten Kriterien wie Fachkenntnis und Fähigkeit zur Erbringung der Dienstleistung beruhen; und
   - (ii) im Fall von Zulassungsverfahren nicht als solche die Erbringung der Dienstleistung beschränken.
 - (b) Dieser Absatz findet keine Anwendung auf Sektoren oder Teilsektoren, in denen eine Vertragspartei nach ihrem Appendix zu Anhang X keine Verpflichtungen zu Marktzugang und Inländerbehandlung hat.
-- (c) Treten die Ergebnisse der Verhandlungen bezüglich Artikel VI Absatz 4 GATS[^41] in Kraft, so prüfen die Vertragsparteien diese Ergebnisse gemeinsam und befinden über die Aufnahme dieser Ergebnisse in dieses Abkommen.
+- (c) Treten die Ergebnisse der Verhandlungen bezüglich Artikel VI Absatz 4 GATS[^40] in Kraft, so prüfen die Vertragsparteien diese Ergebnisse gemeinsam und befinden über die Aufnahme dieser Ergebnisse in dieses Abkommen.
 - (d) Die Vertragsparteien bekräftigen ihre Rechte und Pflichten nach Artikel VI GATS.
 
-<sup>5.</sup> Bei der Beurteilung, ob eine Vertragspartei die Pflichten nach Absatz 4 erfüllt, sind die von dieser Vertragspartei angewendeten internationalen Normen entsprechender internationaler Organisationen[^42] zu berücksichtigen.
+<sup>5.</sup> Bei der Beurteilung, ob eine Vertragspartei die Pflichten nach Absatz 4 erfüllt, sind die von dieser Vertragspartei angewendeten internationalen Normen entsprechender internationaler Organisationen[^41] zu berücksichtigen.
 
 <sup>6.</sup> Jede Vertragspartei sieht angemessene Verfahren zur Überprüfung der Fachkenntnisse der Angehörigen freier Berufe der anderen Vertragsparteien vor.
 
@@ -378,7 +378,7 @@ Vorbehältlich Artikel 3.17 darf eine Vertragspartei hinsichtlich des Marktzugan
 
 <sup>2.</sup> Anerkennt eine Vertragspartei durch Abkommen oder Vereinbarung die Ausbildung oder Berufserfahrung oder die Erfüllung von Anforderungen, Zulassungen oder Bescheinigungen, die in einer Nichtvertragspartei erworben, erfüllt oder erteilt worden sind, so räumt die betreffende Vertragspartei einer anderen Vertragspartei angemessene Gelegenheit ein, über den Beitritt zu einem solchen bestehenden oder zukünftigen Abkommen oder zu einer solchen Vereinbarung zu verhandeln oder ähnliche Abkommen oder Vereinbarungen mit ihr auszuhandeln. Gewährt eine Vertragspartei eine Anerkennung einseitig, so gibt sie einer anderen Vertragspartei angemessene Gelegenheit, den Nachweis zu erbringen, dass die Ausbildung, Berufserfahrung, Erfüllung von Anforderungen, Zulassungen oder Bescheinigungen, die im Gebiet der anderen Vertragspartei erworben, erfüllt oder erteilt worden sind, ebenfalls anzuerkennen sind.
 
-<sup>3.</sup> Jedes derartige Abkommen, jede derartige Vereinbarung oder jede derartige einseitige Anerkennung muss mit den entsprechenden Bedingungen des WTO-Abkommens, insbesondere mit Artikel VII Absatz 3 GATS[^43], vereinbar sein.
+<sup>3.</sup> Jedes derartige Abkommen, jede derartige Vereinbarung oder jede derartige einseitige Anerkennung muss mit den entsprechenden Bedingungen des WTO-Abkommens, insbesondere mit Artikel VII Absatz 3 GATS[^42], vereinbar sein.
 
 ###### Art. 3.9 Grenzüberschreitung von natürlichen Personen
 
@@ -388,41 +388,41 @@ Vorbehältlich Artikel 3.17 darf eine Vertragspartei hinsichtlich des Marktzugan
 
 <sup>3.</sup> Natürliche Personen, für welche die Vorbehaltsliste eines EFTA-Staates nach Anhang X oder die Liste der Verpflichtungen über die Grenzüberschreitung von natürlichen Personen von Hongkong, China, nach Anhang X gilt, erhalten die Erlaubnis, die Dienstleistung gemäss den Bedingungen der betreffenden Liste zu erbringen.
 
-<sup>4.</sup> Dieses Kapitel hindert eine Vertragspartei nicht daran, Massnahmen zur Regelung der Einreise oder des vorübergehenden Aufenthalts natürlicher Personen einer anderen Vertragspartei in ihrem Gebiet zu treffen, einschliesslich solcher Massnahmen, die zum Schutz der Unversehrtheit ihrer Grenzen und zur Gewährleistung der ordnungsgemässen Grenzüberschreitung natürlicher Personen erforderlich sind, soweit solche Massnahmen nicht auf eine Weise angewendet werden, dass sie die Vorteile, die einer Vertragspartei aufgrund der Bedingungen der Vorbehaltsliste eines EFTA-Staates nach Anhang X oder der Liste der Verpflichtungen von Hongkong, China, über die Grenzüberschreitung von natürlichen Personen nach Anhang X zustehen, zunichtemachen oder schmälern[^44].
+<sup>4.</sup> Dieses Kapitel hindert eine Vertragspartei nicht daran, Massnahmen zur Regelung der Einreise oder des vorübergehenden Aufenthalts natürlicher Personen einer anderen Vertragspartei in ihrem Gebiet zu treffen, einschliesslich solcher Massnahmen, die zum Schutz der Unversehrtheit ihrer Grenzen und zur Gewährleistung der ordnungsgemässen Grenzüberschreitung natürlicher Personen erforderlich sind, soweit solche Massnahmen nicht auf eine Weise angewendet werden, dass sie die Vorteile, die einer Vertragspartei aufgrund der Bedingungen der Vorbehaltsliste eines EFTA-Staates nach Anhang X oder der Liste der Verpflichtungen von Hongkong, China, über die Grenzüberschreitung von natürlichen Personen nach Anhang X zustehen, zunichtemachen oder schmälern[^43].
 
 ###### Art. 3.10 Transparenz
 
-Die Rechte und Pflichten der Vertragsparteien in Bezug auf Transparenz richten sich nach Artikel III Absätze 1 und 2 und nach Artikel III<sup>bis</sup> GATS[^45], die hiermit zu Bestandteilen dieses Kapitels erklärt werden.
+Die Rechte und Pflichten der Vertragsparteien in Bezug auf Transparenz richten sich nach Artikel III Absätze 1 und 2 und nach Artikel III<sup>bis</sup> GATS[^44], die hiermit zu Bestandteilen dieses Kapitels erklärt werden.
 
 ###### Art. 3.11 Monopole und Dienstleistungserbringer<br>mit ausschliesslichen Rechten
 
-Die Rechte und Pflichten der Vertragsparteien in Bezug auf Monopole und Dienstleistungserbringer mit ausschliesslichen Rechten richten sich nach Artikel VIII Absätze 1, 2 und 5 GATS[^46], die hiermit zu Bestandteilen dieses Kapitels erklärt werden.
+Die Rechte und Pflichten der Vertragsparteien in Bezug auf Monopole und Dienstleistungserbringer mit ausschliesslichen Rechten richten sich nach Artikel VIII Absätze 1, 2 und 5 GATS[^45], die hiermit zu Bestandteilen dieses Kapitels erklärt werden.
 
 ###### Art. 3.12 Geschäftspraktiken
 
-Die Rechte und Pflichten der Vertragsparteien in Bezug auf Geschäftspraktiken richten sich nach Artikel IX GATS[^47], der hiermit zum Bestandteil dieses Kapitels erklärt wird.
+Die Rechte und Pflichten der Vertragsparteien in Bezug auf Geschäftspraktiken richten sich nach Artikel IX GATS[^46], der hiermit zum Bestandteil dieses Kapitels erklärt wird.
 
 ###### Art. 3.13 Subventionen
 
-<sup>1.</sup> Eine Vertragspartei, die sich durch eine Subvention einer anderen Vertragspartei beeinträchtigt sieht, kann diese Vertragspartei um *Ad-hoc*-Konsultationen über diese Fragen ersuchen. Die Vertragspartei, an die das Gesuch gerichtet ist, tritt in solche Konsultationen ein[^48].
+<sup>1.</sup> Eine Vertragspartei, die sich durch eine Subvention einer anderen Vertragspartei beeinträchtigt sieht, kann diese Vertragspartei um *Ad-hoc*-Konsultationen über diese Fragen ersuchen. Die Vertragspartei, an die das Gesuch gerichtet ist, tritt in solche Konsultationen ein[^47].
 
-<sup>2.</sup> Die Vertragsparteien überprüfen die nach Artikel XV GATS[^49] vereinbarten Disziplinen, um sie in dieses Kapitel aufzunehmen.
+<sup>2.</sup> Die Vertragsparteien überprüfen die nach Artikel XV GATS[^48] vereinbarten Disziplinen, um sie in dieses Kapitel aufzunehmen.
 
 ###### Art. 3.14 Zahlungen und Überweisungen
 
 <sup>1.</sup> Ausser unter den in Artikel 3.15 vorgesehenen Umständen verzichtet eine Vertragspartei auf eine Beschränkung internationaler Überweisungen und Zahlungen für laufende Geschäfte mit einer anderen Vertragspartei.
 
-<sup>2.</sup> Dieses Kapitel lässt die Rechte und Pflichten der Vertragsparteien nach dem Übereinkommen über den Internationalen Währungsfonds[^50] (nachfolgend als «IWF» bezeichnet) einschliesslich Massnahmen im Zahlungsverkehr, die in Übereinstimmung mit dem IWF-Übereinkommen getroffen werden, unter der Voraussetzung unberührt, dass eine Vertragspartei, vorbehältlich Artikel 3.15 oder auf Ersuchen des IWF, keine Beschränkungen für Kapitalbewegungen erlässt, die mit ihren Pflichten aus diesem Kapitel in Bezug auf solche Bewegungen unvereinbar sind.
+<sup>2.</sup> Dieses Kapitel lässt die Rechte und Pflichten der Vertragsparteien nach dem Übereinkommen über den Internationalen Währungsfonds[^49] (nachfolgend als «IWF» bezeichnet) einschliesslich Massnahmen im Zahlungsverkehr, die in Übereinstimmung mit dem IWF-Übereinkommen getroffen werden, unter der Voraussetzung unberührt, dass eine Vertragspartei, vorbehältlich Artikel 3.15 oder auf Ersuchen des IWF, keine Beschränkungen für Kapitalbewegungen erlässt, die mit ihren Pflichten aus diesem Kapitel in Bezug auf solche Bewegungen unvereinbar sind.
 
 ###### Art. 3.15 Beschränkungen zum Schutz der Zahlungsbilanz
 
 <sup>1.</sup> Die Vertragsparteien bemühen sich, die Einführung von Beschränkungen zum Schutz der Zahlungsbilanz zu vermeiden.
 
-<sup>2.</sup> Jede Beschränkung zum Schutz der Zahlungsbilanz, die von einer Vertragspartei nach und in Übereinstimmung mit Artikel XII GATS[^51] eingeführt oder beibehalten wird, gilt im Rahmen dieses Kapitels.
+<sup>2.</sup> Jede Beschränkung zum Schutz der Zahlungsbilanz, die von einer Vertragspartei nach und in Übereinstimmung mit Artikel XII GATS[^50] eingeführt oder beibehalten wird, gilt im Rahmen dieses Kapitels.
 
 ###### Art. 3.16 Ausnahmen
 
-Die Rechte und Pflichten der Vertragsparteien in Bezug auf allgemeine Ausnahmen und auf Ausnahmen zur Wahrung der Sicherheit richten sich nach Artikel XIV GATS[^52] und Artikel XIV<sup>bis</sup> Absatz 1 GATS, die hiermit zu Bestandteilen dieses Kapitels erklärt werden.
+Die Rechte und Pflichten der Vertragsparteien in Bezug auf allgemeine Ausnahmen und auf Ausnahmen zur Wahrung der Sicherheit richten sich nach Artikel XIV GATS[^51] und Artikel XIV<sup>bis</sup> Absatz 1 GATS, die hiermit zu Bestandteilen dieses Kapitels erklärt werden.
 
 ###### Art. 3.17 Vorbehaltslisten und Listen der Verpflichtungen
 
@@ -445,24 +445,24 @@ Mit dem Ziel, den Dienstleistungshandel zwischen ihnen weiter zu liberalisieren,
 
 ###### Art. 3.20 Verhältnis zu Investitions- und Steuerabkommen
 
-Dieses Kapitel lässt die Auslegung und Anwendung anderer internationaler Abkommen über Investitionen und Steuern, denen Hongkong, China, und einer oder mehrere EFTA-Staaten angehören, unberührt[^53].
+Dieses Kapitel lässt die Auslegung und Anwendung anderer internationaler Abkommen über Investitionen und Steuern, denen Hongkong, China, und einer oder mehrere EFTA-Staaten angehören, unberührt[^52].
 
 ###### Art. 3.21 Anhänge
 
 Die folgenden Anhänge bilden Bestandteile dieses Kapitels:
 
-- (a) Anhang VII betreffend Disziplinen zu innerstaatlichen Regelungen[^54];
+- (a) Anhang VII betreffend Disziplinen zu innerstaatlichen Regelungen[^53];
 - (b) Anhang VIII betreffend Finanzdienstleistungen;
 - (c) Anhang IX betreffend Telekommunikationsdienstleistungen; und
 - (d) Anhang X, der die Vorbehaltslisten und die Listen der Verpflichtungen enthält.
 
 # 4. Kapitel Investitionen
 
-###### Art. 4.1 Anwendungs- und Geltungsbereich[^55]
+###### Art. 4.1 Anwendungs- und Geltungsbereich[^54]
 
-<sup>1.</sup> Dieses Kapitel gilt für die gewerbliche Niederlassung in anderen Sektoren als den Dienstleistungssektoren, die vom 3. Kapitel erfasst werden[^56].
+<sup>1.</sup> Dieses Kapitel gilt für die gewerbliche Niederlassung in anderen Sektoren als den Dienstleistungssektoren, die vom 3. Kapitel erfasst werden[^55].
 
-<sup>2.</sup> Dieses Kapitel lässt die Auslegung und Anwendung anderer internationaler Abkommen über Investitionen und Steuern, denen einer oder mehrere EFTA-Staaten und Hongkong, China, angehören, unberührt[^57].
+<sup>2.</sup> Dieses Kapitel lässt die Auslegung und Anwendung anderer internationaler Abkommen über Investitionen und Steuern, denen einer oder mehrere EFTA-Staaten und Hongkong, China, angehören, unberührt[^56].
 
 ###### Art. 4.2 Begriffsbestimmungen
 
@@ -500,7 +500,7 @@ soweit solche Vorbehalte mit Artikel 4.3 unvereinbar sind.
 
 <sup>3.</sup> Eine Vertragspartei kann entweder auf Ersuchen einer anderen Vertragspartei oder einseitig durch schriftliche Mitteilung an die anderen Vertragsparteien jederzeit ihre in Anhang XI aufgeführten Vorbehalte teilweise oder vollständig aufheben.
 
-<sup>4.</sup> Eine Vertragspartei kann durch schriftliche Mitteilung an die anderen Vertragsparteien jederzeit einen neuen Vorbehalt gemäss Absatz 1 Buchstabe (c) in Anhang XI aufnehmen. Nach Erhalt einer solchen schriftlichen Mitteilung kann eine andere Vertragspartei Konsultationen über den Vorbehalt verlangen. Auf schriftliches Gesuch einer Vertragspartei tritt die Vertragspartei, die den neuen Vorbehalt aufnimmt, innert 30 Tagen nach Erhalt des Gesuchs in Konsultationen mit der Vertragspartei ein, die das Gesuch gestellt hat[^58].
+<sup>4.</sup> Eine Vertragspartei kann durch schriftliche Mitteilung an die anderen Vertragsparteien jederzeit einen neuen Vorbehalt gemäss Absatz 1 Buchstabe (c) in Anhang XI aufnehmen. Nach Erhalt einer solchen schriftlichen Mitteilung kann eine andere Vertragspartei Konsultationen über den Vorbehalt verlangen. Auf schriftliches Gesuch einer Vertragspartei tritt die Vertragspartei, die den neuen Vorbehalt aufnimmt, innert 30 Tagen nach Erhalt des Gesuchs in Konsultationen mit der Vertragspartei ein, die das Gesuch gestellt hat[^57].
 
 ###### Art. 4.5 Personal in Schlüsselpositionen
 
@@ -520,19 +520,19 @@ soweit solche Vorbehalte mit Artikel 4.3 unvereinbar sind.
 
 <sup>1.</sup> Ausser unter den in Artikel 4.8 vorgesehenen Umständen verzichtet eine Vertragspartei auf eine Beschränkung laufender Zahlungen und Kapitalbewegungen im Zusammenhang mit Tätigkeiten von gewerblichen Niederlassungen in Nichtdienstleistungssektoren.
 
-<sup>2.</sup> Dieses Kapitel lässt die Rechte und Pflichten der Vertragsparteien nach den Artikeln des IWF-Übereinkommens[^59] einschliesslich Massnahmen im Zahlungsverkehr, die in Übereinstimmung mit den Artikeln des IWF-Übereinkommens getroffen werden, unberührt, sofern eine Vertragspartei keine Beschränkungen für Kapitalbewegungen erlässt, die mit ihren Pflichten aus diesem Kapitel unvereinbar sind.
+<sup>2.</sup> Dieses Kapitel lässt die Rechte und Pflichten der Vertragsparteien nach den Artikeln des IWF-Übereinkommens[^58] einschliesslich Massnahmen im Zahlungsverkehr, die in Übereinstimmung mit den Artikeln des IWF-Übereinkommens getroffen werden, unberührt, sofern eine Vertragspartei keine Beschränkungen für Kapitalbewegungen erlässt, die mit ihren Pflichten aus diesem Kapitel unvereinbar sind.
 
 ###### Art. 4.8 Beschränkungen zum Schutz der Zahlungsbilanz
 
 <sup>1.</sup> Die Vertragsparteien bemühen sich, die Einführung von Beschränkungen aus Zahlungsbilanzgründen zu vermeiden.
 
-<sup>2.</sup> Die Rechte und Pflichten der Vertragsparteien in Bezug auf solche Beschränkungen richten sich nach Artikel XII Absätze 1–3 GATS[^60], die hiermit *mutatis mutandis* zu Bestandteilen dieses Kapitels erklärt werden.
+<sup>2.</sup> Die Rechte und Pflichten der Vertragsparteien in Bezug auf solche Beschränkungen richten sich nach Artikel XII Absätze 1–3 GATS[^59], die hiermit *mutatis mutandis* zu Bestandteilen dieses Kapitels erklärt werden.
 
 <sup>3.</sup> Eine Vertragspartei, die solche Beschränkungen einführt oder beibehält, notifiziert dies unverzüglich dem Gemischten Ausschuss.
 
 ###### Art. 4.9 Ausnahmen
 
-Die Rechte und Pflichten der Vertragsparteien in Bezug auf allgemeine Ausnahmen und Ausnahmen zur Wahrung der Sicherheit richten sich nach Artikel XIV GATS[^61] und Artikel XIV<sup>bis</sup> Absatz 1 GATS, die hiermit *mutatis mutandis* zu Bestandteilen dieses Kapitels erklärt werden.
+Die Rechte und Pflichten der Vertragsparteien in Bezug auf allgemeine Ausnahmen und Ausnahmen zur Wahrung der Sicherheit richten sich nach Artikel XIV GATS[^60] und Artikel XIV<sup>bis</sup> Absatz 1 GATS, die hiermit *mutatis mutandis* zu Bestandteilen dieses Kapitels erklärt werden.
 
 ###### Art. 4.10 Überprüfung
 
@@ -544,7 +544,7 @@ Dieses Kapitel wird im Rahmen des Gemischten Ausschusses regelmässig hinsichtli
 
 <sup>1.</sup> Die Vertragsparteien gewähren und gewährleisten einen angemessenen, wirksamen und nichtdiskriminierenden Schutz der Rechte an geistigem Eigentum und treffen in Übereinstimmung mit den Bestimmungen dieses Artikels, mit Anhang XII und den darin genannten internationalen Abkommen Massnahmen zur Durchsetzung dieser Rechte gegen deren Verletzung, Fälschung und Piraterie.
 
-<sup>2.</sup> Die Vertragsparteien gewähren bezüglich des Schutzes des geistigen Eigentums den Staatsangehörigen[^62] der anderen Vertragsparteien eine Behandlung, die nicht ungünstiger ist als diejenige, die sie ihren eigenen Staatsangehörigen gewähren. Ausnahmen von dieser Verpflichtung müssen in Übereinstimmung mit den materiellen Bestimmungen der Artikel 3 und 5 des WTO-Abkommens über handelsbezogene Aspekte der Rechte an geistigem Eigentum[^63] (nachfolgend als «TRIPS-Abkommen» bezeichnet) stehen.
+<sup>2.</sup> Die Vertragsparteien gewähren bezüglich des Schutzes des geistigen Eigentums den Staatsangehörigen[^61] der anderen Vertragsparteien eine Behandlung, die nicht ungünstiger ist als diejenige, die sie ihren eigenen Staatsangehörigen gewähren. Ausnahmen von dieser Verpflichtung müssen in Übereinstimmung mit den materiellen Bestimmungen der Artikel 3 und 5 des WTO-Abkommens über handelsbezogene Aspekte der Rechte an geistigem Eigentum[^62] (nachfolgend als «TRIPS-Abkommen» bezeichnet) stehen.
 
 <sup>3.</sup> Die Vertragsparteien gewähren bezüglich des Schutzes des geistigen Eigentums den Staatsangehörigen der anderen Vertragsparteien eine Behandlung, die nicht ungünstiger ist als diejenige, die sie den Staatsangehörigen einer jeden Nichtvertragspartei gewähren. Ausnahmen von dieser Verpflichtung müssen in Übereinstimmung mit den materiellen Bestimmungen des TRIPS-Abkommens, insbesondere mit dessen Artikeln 4 und 5, stehen.
 
@@ -615,7 +615,7 @@ Die Vertragsparteien bekräftigen ihre Verpflichtung, die für sie gültigen mul
 
 <sup>1.</sup> Die Vertragsparteien sind bestrebt, Investitionen in, den Handel mit und die Verbreitung von umweltfreundlichen Waren und Dienstleistungen, einschliesslich Umwelttechnik, nachhaltiger erneuerbarer Energie und von Waren und Dienstleistungen, die energieeffizient sind oder ein Umweltzeichen tragen, zu erleichtern und zu fördern sowie nichttarifäre Handelshemmnisse für solche Waren und Dienstleistungen anzugehen.
 
-<sup>2.</sup> Die Vertragsparteien sind bestrebt, Investitionen in, den Handel mit und die Verbreitung von Waren und Dienstleistungen, die einen Beitrag zur nachhaltigen Entwicklung leisten[^64], zu vereinfachen und zu fördern.
+<sup>2.</sup> Die Vertragsparteien sind bestrebt, Investitionen in, den Handel mit und die Verbreitung von Waren und Dienstleistungen, die einen Beitrag zur nachhaltigen Entwicklung leisten[^63], zu vereinfachen und zu fördern.
 
 <sup>3.</sup> Die Vertragsparteien erleichtern auf angemessene Weise die Zusammenarbeit zwischen Unternehmen bezüglich Waren, Dienstleistungen und Technologien, die einen Beitrag zur nachhaltigen Entwicklung leisten und umweltfreundlich sind.
 
@@ -670,9 +670,9 @@ Der Gemischte Ausschuss:
 
 <sup>1.</sup> Die Bestimmungen dieses Kapitels gelten für die Beilegung jeder Streitigkeit, auch durch Konsultationen, hinsichtlich Auslegung oder Anwendung dieses Abkommens.
 
-<sup>2.</sup> Streitigkeiten in derselben Angelegenheit, die sich sowohl nach diesem Abkommen als auch nach dem WTO-Abkommen ergeben, werden in dem Forum beigelegt, das die beschwerdeführende Vertragspartei[^65] zu diesem Zweck auswählt. Das gewählte Forum schliesst die Benutzung des anderen aus.
+<sup>2.</sup> Streitigkeiten in derselben Angelegenheit, die sich sowohl nach diesem Abkommen als auch nach dem WTO-Abkommen ergeben, werden in dem Forum beigelegt, das die beschwerdeführende Vertragspartei[^64] zu diesem Zweck auswählt. Das gewählte Forum schliesst die Benutzung des anderen aus.
 
-<sup>3.</sup> Für den Zweck von Absatz 2 gelten die Streitbeilegungsverfahren nach dem WTO-Abkommen als gewählt, sobald eine Vertragspartei die Einsetzung einer Sondergruppe nach Artikel 6 der Vereinbarung über Regeln und Verfahren für die Streitbeilegung[^66] der WTO beantragt, während die Streitbeilegungsverfahren nach diesem Abkommen mit dem Antrag auf Schiedsverfahren gemäss Artikel 10.4 Absatz 1 als gewählt gelten.
+<sup>3.</sup> Für den Zweck von Absatz 2 gelten die Streitbeilegungsverfahren nach dem WTO-Abkommen als gewählt, sobald eine Vertragspartei die Einsetzung einer Sondergruppe nach Artikel 6 der Vereinbarung über Regeln und Verfahren für die Streitbeilegung[^65] der WTO beantragt, während die Streitbeilegungsverfahren nach diesem Abkommen mit dem Antrag auf Schiedsverfahren gemäss Artikel 10.4 Absatz 1 als gewählt gelten.
 
 <sup>4.</sup> Bevor eine Vertragspartei ein Streitbeilegungsverfahren nach dem WTO-Abkommen gegen eine andere Vertragspartei anstrengt, unterrichtet diese Vertragspartei alle anderen Vertragsparteien schriftlich von ihrer Absicht.
 
@@ -840,7 +840,7 @@ Die Vertragsparteien überprüfen auf Antrag einer Vertragspartei Fragen bezügl
 
 <sup>2.</sup> Tritt Hongkong, China, zurück, erlischt dieses Abkommen, sobald der Rücktritt Wirkung erlangt.
 
-<sup>3.</sup> Jeder EFTA-Staat, der vom Übereinkommen zur Errichtung der Europäischen Freihandelsassoziation[^67] zurücktritt, hört am Tag, an dem sein Rücktritt wirksam wird, *ipso facto* auf, Vertragspartei dieses Abkommens zu sein. Eine Kopie der Rücktrittsnotifikation von diesem Übereinkommen wird ohne Verzug den anderen Vertragsparteien unterbreitet.
+<sup>3.</sup> Jeder EFTA-Staat, der vom Übereinkommen zur Errichtung der Europäischen Freihandelsassoziation[^66] zurücktritt, hört am Tag, an dem sein Rücktritt wirksam wird, *ipso facto* auf, Vertragspartei dieses Abkommens zu sein. Eine Kopie der Rücktrittsnotifikation von diesem Übereinkommen wird ohne Verzug den anderen Vertragsparteien unterbreitet.
 
 ###### Art. 11.8 Inkrafttreten
 
@@ -864,7 +864,7 @@ Geschehen zu Schaan, am 21. Juni 2011, in einer englischen Urschrift, die beim D
 
 (Es folgen die Unterschriften)
 
-# Liste der Anhänge[^68]
+Liste der Anhänge
 
 | Annex I | Referred to in Subparagraph (a) of Article 2.1 (Scope) regarding Excluded Products |  |
 |---|---|---|
@@ -886,8 +886,10 @@ Geschehen zu Schaan, am 21. Juni 2011, in einer englischen Urschrift, die beim D
 |  | Appendix 5 to Annex X | List of Reservations of Switzerland |
 | Annex XI | Referred to in Subparagraph 1 (a) of Article 4.4 (Reservations) regarding Investment Reservations |  |
 | Annex XII | Referred to in Article 5 (Protection of Intellectual Property Rights) |  |
+| Joint Committee Decisions |  |  |
+| No 7/2017 | Amendments to Appendix 1 and 5 to Annex X "Lists of Reservations and Commitments" |  |
 
-# Geltungsbereich am 1. Oktober 2012
+Geltungsbereich am 1. Oktober 2012
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -897,71 +899,69 @@ Geschehen zu Schaan, am 21. Juni 2011, in einer englischen Urschrift, die beim D
 | Norwegen | 24. August | 2012 | 1. November | 2012 |
 | Schweiz | 17. Juli | 2012 | 1. Oktober | 2012 |
 
-[^1]: Übersetzung des englischen Originaltextes.
-[^2]: Art. 1 Abs. 1 Bst. a des BB vom 16. März 2012 (AS 2012 5189)
-[^3]: SR 0.120
-[^4]: SR 0.82
-[^5]: SR 0.632.20
-[^6]: SR 0.632.20, Anhang 1A.1
-[^7]: SR 0.632.20, Anhang 1.B
-[^8]: SR 0.631.112.514
-[^9]: Es herrscht Einvernehmen darüber, dass Konsultationen nach Absatz 2 die Rechte und Pflichten der Vertragsparteien, die sich aus dem 10. Kapitel oder der WTO-Vereinbarung über Regeln und Verfahren für die Streitbeilegung (nachfolgend als «WTO-Streitbeilegungsvereinbarung» bezeichnet; SR 0.632.20, Anhang 2) ergeben, unberührt lassen.
-[^10]: Es herrscht Einvernehmen darüber, dass jede Information, die im Zusammenhang mit den Ursprungsregeln nach Anhang IV oder mit der Einfuhr, Ausfuhr, verbindlichen Auskünften oder Durchfuhr von Waren nach Anhang V zur Verfügung gestellt wird, ungeachtet ihrer Bezeichnung, vertraulich ist.
-[^11]: SR 0.632.11
+[^1]: Art. 1 Abs. 1 Bst. a des BB vom 16. März 2012 (AS 2012 5189)
+[^2]: SR 0.120
+[^3]: SR 0.82
+[^4]: SR 0.632.20
+[^5]: SR 0.632.20, Anhang 1A.1
+[^6]: SR 0.632.20, Anhang 1.B
+[^7]: SR 0.631.112.514
+[^8]: Es herrscht Einvernehmen darüber, dass Konsultationen nach Absatz 2 die Rechte und Pflichten der Vertragsparteien, die sich aus dem 10. Kapitel oder der WTO-Vereinbarung über Regeln und Verfahren für die Streitbeilegung (nachfolgend als «WTO-Streitbeilegungsvereinbarung» bezeichnet; SR 0.632.20, Anhang 2) ergeben, unberührt lassen.
+[^9]: Es herrscht Einvernehmen darüber, dass jede Information, die im Zusammenhang mit den Ursprungsregeln nach Anhang IV oder mit der Einfuhr, Ausfuhr, verbindlichen Auskünften oder Durchfuhr von Waren nach Anhang V zur Verfügung gestellt wird, ungeachtet ihrer Bezeichnung, vertraulich ist.
+[^10]: SR 0.632.11
+[^11]: SR 0.632.20, Anhang 1A.1
 [^12]: SR 0.632.20, Anhang 1A.1
 [^13]: SR 0.632.20, Anhang 1A.1
-[^14]: SR 0.632.20, Anhang 1A.1
-[^15]: SR 0.632.20, Anhang 1A.4
-[^16]: Es herrscht Einvernehmen darüber, dass Konsultationen nach Absatz 3 die Rechte und Pflichten der Vertragsparteien, die sich aus dem 10. Kapitel oder aus der WTO-Streitbeilegungsvereinbarung ergeben, unberührt lassen.
-[^17]: SR 0.632.20, Anhang 1A.6
-[^18]: Es herrscht Einvernehmen darüber, dass Konsultationen nach Absatz 3 die Rechte und Pflichten der Vertragsparteien, die sich aus dem 10. Kapitel oder aus der WTO-Streitbeilegungsvereinbarung ergeben, unberührt lassen.
-[^19]: SR 0.632.20, Anhang 1A.1
-[^20]: SR 0.632.20, Anhang 1A.1b
-[^21]: SR 0.632.20, Anhang 1A.1
-[^22]: SR 0.632.20, Anhang 1A.13
-[^23]: Es besteht Einvernehmen darüber, dass Konsultationen nach Absatz 4 die Rechte und Pflichten der Vertragsparteien, die sich aus dem 10. Kapitel oder der WTO-Streitbeilegungsvereinbarung ergeben, unberührt lassen.
-[^24]: SR 0.632.20, Anhang 1A.1
-[^25]: SR 0.632.20, Anhang 1A.8
-[^26]: SR 0.632.20, Anhang 1A.1
+[^14]: SR 0.632.20, Anhang 1A.4
+[^15]: Es herrscht Einvernehmen darüber, dass Konsultationen nach Absatz 3 die Rechte und Pflichten der Vertragsparteien, die sich aus dem 10. Kapitel oder aus der WTO-Streitbeilegungsvereinbarung ergeben, unberührt lassen.
+[^16]: SR 0.632.20, Anhang 1A.6
+[^17]: Es herrscht Einvernehmen darüber, dass Konsultationen nach Absatz 3 die Rechte und Pflichten der Vertragsparteien, die sich aus dem 10. Kapitel oder aus der WTO-Streitbeilegungsvereinbarung ergeben, unberührt lassen.
+[^18]: SR 0.632.20, Anhang 1A.1
+[^19]: SR 0.632.20, Anhang 1A.1b
+[^20]: SR 0.632.20, Anhang 1A.1
+[^21]: SR 0.632.20, Anhang 1A.13
+[^22]: Es besteht Einvernehmen darüber, dass Konsultationen nach Absatz 4 die Rechte und Pflichten der Vertragsparteien, die sich aus dem 10. Kapitel oder der WTO-Streitbeilegungsvereinbarung ergeben, unberührt lassen.
+[^23]: SR 0.632.20, Anhang 1A.1
+[^24]: SR 0.632.20, Anhang 1A.8
+[^25]: SR 0.632.20, Anhang 1A.1
+[^26]: SR 0.632.20, Anhang 1A.14
 [^27]: SR 0.632.20, Anhang 1A.14
-[^28]: SR 0.632.20, Anhang 1A.14
+[^28]: SR 0.632.20, Anhang 1A.1
 [^29]: SR 0.632.20, Anhang 1A.1
 [^30]: SR 0.632.20, Anhang 1A.1
-[^31]: SR 0.632.20, Anhang 1A.1
-[^32]: SR 0.632.20, Anhang 1A.1.c
+[^31]: SR 0.632.20, Anhang 1A.1.c
+[^32]: SR 0.632.20, Anhang 1.B
 [^33]: SR 0.632.20, Anhang 1.B
 [^34]: SR 0.632.20, Anhang 1.B
-[^35]: SR 0.632.20, Anhang 1.B
-[^36]: Wird eine Dienstleistung nicht unmittelbar von einer juristischen Person, sondern durch andere Formen der gewerblichen Niederlassung wie eine Zweigstelle oder eine Vertretung erbracht oder zu erbringen gesucht, so erhält der Dienstleistungserbringer (d.h. die juristische Person) durch eine solche Niederlassung dennoch die Behandlung, die den Dienstleistungserbringern im Rahmen dieses Kapitels gewährt wird. Eine solche Behandlung wird auf die Niederlassung ausgeweitet, durch welche die Dienstleistung erbracht oder zu erbringen gesucht wird; sie braucht sonstigen Betriebsteilen des Dienstleistungserbringers, die ausserhalb des Gebiets ansässig sind, in dem die Dienstleistung erbracht oder zu erbringen gesucht wird, nicht gewährt zu werden.
+[^35]: Wird eine Dienstleistung nicht unmittelbar von einer juristischen Person, sondern durch andere Formen der gewerblichen Niederlassung wie eine Zweigstelle oder eine Vertretung erbracht oder zu erbringen gesucht, so erhält der Dienstleistungserbringer (d.h. die juristische Person) durch eine solche Niederlassung dennoch die Behandlung, die den Dienstleistungserbringern im Rahmen dieses Kapitels gewährt wird. Eine solche Behandlung wird auf die Niederlassung ausgeweitet, durch welche die Dienstleistung erbracht oder zu erbringen gesucht wird; sie braucht sonstigen Betriebsteilen des Dienstleistungserbringers, die ausserhalb des Gebiets ansässig sind, in dem die Dienstleistung erbracht oder zu erbringen gesucht wird, nicht gewährt zu werden.
+[^36]: SR 0.632.20, Anhang 1.B
 [^37]: SR 0.632.20, Anhang 1.B
-[^38]: SR 0.632.20, Anhang 1.B
-[^39]: Sofern in ihrer Vorbehaltsliste nach Anhang X bezüglich des Marktzugangs nicht anders bestimmt und falls der grenzüberschreitende Kapitalverkehr einen wesentlichen Teil der nach Erbringungsart gemäss Artikel I Buchstabe 2 a) GATS erbrachten Dienstleistung selbst darstellt, wird eine Vertragspartei hiermit verpflichtet, diesen Kapitalverkehr zuzulassen. Soweit in ihrer Vorbehaltsliste nach Anhang X bezüglich des Marktzugangs nicht anders bestimmt und falls eine Dienstleistung nach Erbringungsart gemäss Artikel I Buchstabe 2 c) GATS erbracht wird, wird eine Vertragspartei hiermit verpflichtet, entsprechende Vermögensübertragungen in ihr Gebiet zuzulassen.
-[^40]: Dieser Artikel wird nicht so ausgelegt, dass eine Vertragspartei Ausgleich für etwaige inhärente Wettbewerbsnachteile gewähren muss, die sich daraus ergeben, dass die betreffenden Dienstleistungen oder Dienstleistungserbringer aus dem Ausland stammen.
-[^41]: SR 0.632.20, Anhang 1.B
-[^42]: Der Begriff «entsprechende internationale Organisationen» bezieht sich auf internationale Gremien, denen die Vertragsparteien angehören können.
-[^43]: SR 0.632.20, Anhang 1.B
-[^44]: Allein die Tatsache, dass für natürliche Personen einer Vertragspartei ein Visum gefordert wird, nicht aber für natürliche Personen einer anderen Vertragspartei oder einer Nichtvertragspartei, wird nicht als Zunichtemachung oder Schmälerung von Vorteilen zugunsten einer anderen Vertragspartei aufgrund dieses Kapitels betrachtet.
+[^38]: Sofern in ihrer Vorbehaltsliste nach Anhang X bezüglich des Marktzugangs nicht anders bestimmt und falls der grenzüberschreitende Kapitalverkehr einen wesentlichen Teil der nach Erbringungsart gemäss Artikel I Buchstabe 2 a) GATS erbrachten Dienstleistung selbst darstellt, wird eine Vertragspartei hiermit verpflichtet, diesen Kapitalverkehr zuzulassen. Soweit in ihrer Vorbehaltsliste nach Anhang X bezüglich des Marktzugangs nicht anders bestimmt und falls eine Dienstleistung nach Erbringungsart gemäss Artikel I Buchstabe 2 c) GATS erbracht wird, wird eine Vertragspartei hiermit verpflichtet, entsprechende Vermögensübertragungen in ihr Gebiet zuzulassen.
+[^39]: Dieser Artikel wird nicht so ausgelegt, dass eine Vertragspartei Ausgleich für etwaige inhärente Wettbewerbsnachteile gewähren muss, die sich daraus ergeben, dass die betreffenden Dienstleistungen oder Dienstleistungserbringer aus dem Ausland stammen.
+[^40]: SR 0.632.20, Anhang 1.B
+[^41]: Der Begriff «entsprechende internationale Organisationen» bezieht sich auf internationale Gremien, denen die Vertragsparteien angehören können.
+[^42]: SR 0.632.20, Anhang 1.B
+[^43]: Allein die Tatsache, dass für natürliche Personen einer Vertragspartei ein Visum gefordert wird, nicht aber für natürliche Personen einer anderen Vertragspartei oder einer Nichtvertragspartei, wird nicht als Zunichtemachung oder Schmälerung von Vorteilen zugunsten einer anderen Vertragspartei aufgrund dieses Kapitels betrachtet.
+[^44]: SR 0.632.20, Anhang 1.B
 [^45]: SR 0.632.20, Anhang 1.B
 [^46]: SR 0.632.20, Anhang 1.B
-[^47]: SR 0.632.20, Anhang 1.B
-[^48]: Es herrscht Einvernehmen darüber, dass Konsultationen nach Absatz 1 die Rechte und Pflichten der Vertragsparteien, die sich aus dem 10. Kapitel oder aus der WTO-Streitbeilegungsvereinbarung ergeben, unberührt lassen.
-[^49]: SR 0.632.20, Anhang 1.B
-[^50]: SR 0.979.1
+[^47]: Es herrscht Einvernehmen darüber, dass Konsultationen nach Absatz 1 die Rechte und Pflichten der Vertragsparteien, die sich aus dem 10. Kapitel oder aus der WTO-Streitbeilegungsvereinbarung ergeben, unberührt lassen.
+[^48]: SR 0.632.20, Anhang 1.B
+[^49]: SR 0.979.1
+[^50]: SR 0.632.20, Anhang 1.B
 [^51]: SR 0.632.20, Anhang 1.B
-[^52]: SR 0.632.20, Anhang 1.B
-[^53]: Es herrscht Einvernehmen darüber, dass ein allfälliges Streitbeilegungsverfahren in einem Investitionsschutzabkommen, dem einer oder mehrere EFTA-Staaten und Hongkong, China, angehören, nicht auf angebliche Verletzungen dieses Kapitels anwendbar ist.
-[^54]: Dieser Anhang gilt für Hongkong, China, Island, Liechtenstein und die Schweiz, nicht aber für Norwegen.
-[^55]: Es herrscht Einvernehmen darüber, dass dieses Kapitel in Bezug auf Investitionsschutzangelegenheiten wie dem Schutz vor Enteignung, Schutz und Sicherheit sowie anderen Investitionsschutzfragen keinerlei Verpflichtung auferlegt.
-[^56]: Es herrscht Einvernehmen darüber, dass Dienstleistungen, die ausdrücklich vom Geltungsbereich des 3. Kapitels ausgenommen wurden, nicht vom Geltungsbereich dieses Kapitels erfasst werden.
-[^57]: Es herrscht Einvernehmen darüber, dass ein Streitbeilegungsverfahren in einem Investitionsschutzabkommen, dem einer oder mehrere EFTA-Staaten und Hongkong, China, angehören, nicht auf angebliche Verletzungen dieses Kapitels anwendbar ist.
-[^58]: Es herrscht Einvernehmen darüber, dass Konsultationen nach Absatz 4 die Rechte und Pflichten der Vertragsparteien, die sich aus dem 10. Kapitel oder der WTO-Streitbeilegungsvereinbarung ergeben, unberührt lassen.
-[^59]: SR 0.979.1
+[^52]: Es herrscht Einvernehmen darüber, dass ein allfälliges Streitbeilegungsverfahren in einem Investitionsschutzabkommen, dem einer oder mehrere EFTA-Staaten und Hongkong, China, angehören, nicht auf angebliche Verletzungen dieses Kapitels anwendbar ist.
+[^53]: Dieser Anhang gilt für Hongkong, China, Island, Liechtenstein und die Schweiz, nicht aber für Norwegen.
+[^54]: Es herrscht Einvernehmen darüber, dass dieses Kapitel in Bezug auf Investitionsschutzangelegenheiten wie dem Schutz vor Enteignung, Schutz und Sicherheit sowie anderen Investitionsschutzfragen keinerlei Verpflichtung auferlegt.
+[^55]: Es herrscht Einvernehmen darüber, dass Dienstleistungen, die ausdrücklich vom Geltungsbereich des 3. Kapitels ausgenommen wurden, nicht vom Geltungsbereich dieses Kapitels erfasst werden.
+[^56]: Es herrscht Einvernehmen darüber, dass ein Streitbeilegungsverfahren in einem Investitionsschutzabkommen, dem einer oder mehrere EFTA-Staaten und Hongkong, China, angehören, nicht auf angebliche Verletzungen dieses Kapitels anwendbar ist.
+[^57]: Es herrscht Einvernehmen darüber, dass Konsultationen nach Absatz 4 die Rechte und Pflichten der Vertragsparteien, die sich aus dem 10. Kapitel oder der WTO-Streitbeilegungsvereinbarung ergeben, unberührt lassen.
+[^58]: SR 0.979.1
+[^59]: SR 0.632.20, Anhang 1.B
 [^60]: SR 0.632.20, Anhang 1.B
-[^61]: SR 0.632.20, Anhang 1.B
-[^62]: Für die Zwecke dieses Kapitels gilt die Auslegung des Begriffs «Staatsangehörige» nach Fussnote 1 TRIPS-Abkommen.
-[^63]: SR 0.632.20, Anhang 1C
-[^64]: Beispielsweise Waren und Dienstleistungen im Rahmen von Programmen für fairen oder ethischen Handel.
-[^65]: In diesem Kapitel können die Begriffe «Vertragspartei», «Streitpartei», «beschwerdeführende Partei» und «Partei, gegen die Beschwerde geführt wird» eine oder mehrere Vertragsparteien bezeichnen.
-[^66]: SR 0.632.20, Anhang 2
-[^67]: SR 0.632.31
-[^68]: Die Anhänge sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse: www.efta.int/free-trade/free-trade-agreements/hong-kong/
+[^61]: Für die Zwecke dieses Kapitels gilt die Auslegung des Begriffs «Staatsangehörige» nach Fussnote 1 TRIPS-Abkommen.
+[^62]: SR 0.632.20, Anhang 1C
+[^63]: Beispielsweise Waren und Dienstleistungen im Rahmen von Programmen für fairen oder ethischen Handel.
+[^64]: In diesem Kapitel können die Begriffe «Vertragspartei», «Streitpartei», «beschwerdeführende Partei» und «Partei, gegen die Beschwerde geführt wird» eine oder mehrere Vertragsparteien bezeichnen.
+[^65]: SR 0.632.20, Anhang 2
+[^66]: SR 0.632.31
