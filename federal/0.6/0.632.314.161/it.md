@@ -4,8 +4,8 @@ sr: "0.632.314.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/597"
 title: "Accordo del 21 giugno 2011 di libero scambio tra gli Stati dell'AELS e Hong Kong, Cina (con all.)"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/597/20121001/it/xml/fedlex-data-admin-ch-eli-cc-2012-597-20121001-it-xml-1.xml"
+version: "2017-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/597/20171031/it/xml/fedlex-data-admin-ch-eli-cc-2012-597-20171031-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 RU **2012** 5191; FF **2011** 6987
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo<br>di libero scambio tra gli Stati dell’AELS e <br>Hong Kong, Cina
 
 Firmato a Schaan il 21 giugno 2011
 
-Approvato dall’Assemblea federale il 16 marzo 2012[^2]
+Approvato dall’Assemblea federale il 16 marzo 2012[^1]
 
 Strumento di ratifica depositato dalla Svizzera il 17 luglio 2012
 
 Entrato in vigore per la Svizzera il 1° ottobre 2012
 
-(Stato 1° ottobre 2012)
+(Stato 31 ottobre 2017)
 
 Preambolo
 
@@ -45,11 +45,11 @@ qui di seguito denominati singolarmente «Parte» o collettivamente «Parti»:
 
 riconoscendo il desiderio comune di consolidare i legami tra gli Stati dell’AELS, da una parte, e Hong Kong, Cina, dall’altra, instaurando a tal fine rapporti commerciali e d’investimento stretti e duraturi;
 
-riaffermando il loro impegno a favore della democrazia, dello Stato di diritto, dei diritti dell’uomo e delle libertà politiche ed economiche fondamentali conformemente ai loro obblighi previsti dal diritto internazionale, compresi i principi e gli obiettivi sanciti dallo Statuto delle Nazioni Unite[^3] e dalla Dichiarazione Universale dei Diritti dell’uomo;
+riaffermando il loro impegno a favore della democrazia, dello Stato di diritto, dei diritti dell’uomo e delle libertà politiche ed economiche fondamentali conformemente ai loro obblighi previsti dal diritto internazionale, compresi i principi e gli obiettivi sanciti dallo Statuto delle Nazioni Unite[^2] e dalla Dichiarazione Universale dei Diritti dell’uomo;
 
 riaffermando il loro impegno a favore dello sviluppo sostenibile e riconoscendo l’interdipendenza e la complementarietà delle politiche commerciali, ambientali e del lavoro;
 
-richiamando i loro diritti e obblighi derivanti da accordi multilaterali sull’ambiente ad esse applicabili e il rispetto dei principi e dei diritti fondamentali dei lavoratori, inclusi i principi stabiliti nelle Convenzioni dell’Organizzazione internazionale del lavoro[^4] (OIL) ad esse applicabili;
+richiamando i loro diritti e obblighi derivanti da accordi multilaterali sull’ambiente ad esse applicabili e il rispetto dei principi e dei diritti fondamentali dei lavoratori, inclusi i principi stabiliti nelle Convenzioni dell’Organizzazione internazionale del lavoro[^3] (OIL) ad esse applicabili;
 
 con l’obiettivo di creare nuove opportunità di impiego, di migliorare il tenore e le condizioni di vita della loro popolazione attraverso la liberalizzazione del commercio e di aumentare i livelli di protezione della salute, della sicurezza e dell’ambiente;
 
@@ -57,7 +57,7 @@ animati dal desiderio di creare condizioni favorevoli allo sviluppo e alla diver
 
 consapevoli dell’importanza che le agevolazioni commerciali rivestono nell’ottica di promuovere procedure efficienti e trasparenti tese a ridurre i costi e ad aumentare la prevedibilità per gli operatori commerciali delle Parti;
 
-decisi a promuovere e a rafforzare ulteriormente il sistema di scambi multilaterale basandosi sui rispettivi diritti e obblighi derivanti dall’Accordo di Marrakech che istituisce l’Organizzazione mondiale del commercio[^5] (qui di seguito denominata «OMC») e dagli altri accordi negoziati in base ad esso, contribuendo in tal modo allo sviluppo armonioso e all’espansione del commercio mondiale;
+decisi a promuovere e a rafforzare ulteriormente il sistema di scambi multilaterale basandosi sui rispettivi diritti e obblighi derivanti dall’Accordo di Marrakech che istituisce l’Organizzazione mondiale del commercio[^4] (qui di seguito denominata «OMC») e dagli altri accordi negoziati in base ad esso, contribuendo in tal modo allo sviluppo armonioso e all’espansione del commercio mondiale;
 
 determinati ad applicare il presente Accordo nell’ottica di preservare e proteggere l’ambiente attraverso un’oculata gestione ambientale e di promuovere un impiego ottimale delle risorse naturali mondiali in virtù del principio dello sviluppo sostenibile;
 
@@ -79,8 +79,8 @@ hanno convenuto, al fine di conseguire gli obiettivi sopraelencati,<br>di conclu
 
 Gli obiettivi del presente Accordo sono:
 
-- (a) liberalizzare gli scambi di merci, conformemente all’articolo XXIV dell’Accordo generale sulle tariffe doganali e il commercio[^6] (qui di seguito denominato «GATT 1994»);
-- (b) liberalizzare gli scambi di servizi, conformemente all’articolo V dell’Accordo generale sugli scambi di servizi[^7] (qui di seguito denominato «GATS»);
+- (a) liberalizzare gli scambi di merci, conformemente all’articolo XXIV dell’Accordo generale sulle tariffe doganali e il commercio[^5] (qui di seguito denominato «GATT 1994»);
+- (b) liberalizzare gli scambi di servizi, conformemente all’articolo V dell’Accordo generale sugli scambi di servizi[^6] (qui di seguito denominato «GATS»);
 - (c) accrescere reciprocamente le opportunità d’investimento;
 - (d) agevolare ed espandere gli scambi di beni e servizi;
 - (e) garantire una protezione adeguata ed efficace dei diritti di proprietà intellettuale conformemente alle norme internazionali applicabili alle Parti; e
@@ -107,13 +107,13 @@ Salvo altrimenti disposto nell’Allegato IV, il presente Accordo si applica:
 
 <sup>1.</sup> Il presente Accordo si applica alle relazioni commerciali ed economiche tra ciascuno degli Stati dell’AELS, da una parte, e Hong Kong, Cina, dall’altra, ma non alle relazioni commerciali tra i singoli Stati dell’AELS, salvo altrimenti disposto dal presente Accordo.
 
-<sup>2.</sup> In virtù dell’unione doganale stabilita dal Trattato del 29 marzo 1923[^8] tra la Confederazione Svizzera e il Principato del Liechtenstein, la Svizzera rappresenta il Principato del Liechtenstein nelle questioni disciplinate dal suddetto Trattato.
+<sup>2.</sup> In virtù dell’unione doganale stabilita dal Trattato del 29 marzo 1923[^7] tra la Confederazione Svizzera e il Principato del Liechtenstein, la Svizzera rappresenta il Principato del Liechtenstein nelle questioni disciplinate dal suddetto Trattato.
 
 ###### Art. 1.4 Rapporto con altri accordi internazionali
 
 <sup>1.</sup> Le Parti confermano i loro diritti e obblighi previsti dall’Accordo di Marrakech che istituisce l’OMC (qui di seguito denominato «Accordo OMC»), dagli altri accordi negoziati in virtù di quest’ultimo di cui sono Parti e da qualsiasi altro accordo internazionale di cui sono Parti o che è applicabile a una Parte. Se una Parte ritiene che vi sia un’incompatibilità tra il presente Accordo e qualsiasi altro accordo internazionale di cui è Parte o che è applicabile a una Parte, le Parti si consultano immediatamente al fine di trovare una soluzione che soddisfi entrambe, tenendo conto dei principi generali del diritto internazionale.
 
-<sup>2.</sup> Se una Parte ritiene che il mantenimento o l’istituzione, ad opera di un’altra Parte, di unioni doganali, zone di libero scambio, convenzioni sul commercio frontaliero e altri accordi preferenziali pregiudichi il regime commerciale previsto dal presente Accordo, essa può chiedere consultazioni con tale Parte. Quest’ultima deve offrire alla Parte richiedente adeguate opportunità di consultazione[^9].
+<sup>2.</sup> Se una Parte ritiene che il mantenimento o l’istituzione, ad opera di un’altra Parte, di unioni doganali, zone di libero scambio, convenzioni sul commercio frontaliero e altri accordi preferenziali pregiudichi il regime commerciale previsto dal presente Accordo, essa può chiedere consultazioni con tale Parte. Quest’ultima deve offrire alla Parte richiedente adeguate opportunità di consultazione[^8].
 
 ###### Art. 1.5 Governi regionali e locali
 
@@ -131,7 +131,7 @@ Ciascuna Parte adotta ogni misura possibile per garantire il rispetto di tutti g
 
 ###### Art. 1.7 Confidenzialità
 
-Se, conformemente al presente Accordo, una Parte trasmette a un’altra Parte informazioni che definisce confidenziali[^10], l’altra Parte è tenuta a trattarle in modo confidenziale, conformemente alla propria legislazione e prassi interne. Tali informazioni possono essere utilizzate esclusivamente per i fini originariamente previsti e non possono essere rese note senza l’esplicito consenso scritto della Parte che le ha fornite.
+Se, conformemente al presente Accordo, una Parte trasmette a un’altra Parte informazioni che definisce confidenziali[^9], l’altra Parte è tenuta a trattarle in modo confidenziale, conformemente alla propria legislazione e prassi interne. Tali informazioni possono essere utilizzate esclusivamente per i fini originariamente previsti e non possono essere rese note senza l’esplicito consenso scritto della Parte che le ha fornite.
 
 # Capitolo 2 Scambi di merci
 
@@ -141,7 +141,7 @@ Se, conformemente al presente Accordo, una Parte trasmette a un’altra Parte in
 
 Il presente capitolo si applica ai seguenti prodotti oggetto di scambio fra le Parti:
 
-- (a) i prodotti contemplati nei capitoli 25–97 del Sistema armonizzato di designazione e di codificazione delle merci[^11] (SA), salvo i prodotti elencati nell’Allegato I;
+- (a) i prodotti contemplati nei capitoli 25–97 del Sistema armonizzato di designazione e di codificazione delle merci[^10] (SA), salvo i prodotti elencati nell’Allegato I;
 - (b) i prodotti agricoli trasformati menzionati nell’Allegato II, nel rispetto delle disposizioni previste dallo stesso Allegato; e
 - (c) il pesce e gli altri prodotti del mare elencati nell’Allegato III.
 
@@ -155,35 +155,35 @@ Le regole in materia di origine e i metodi di cooperazione amministrativa sono e
 
 <sup>1.</sup> Con l’entrata in vigore del presente Accordo, le Parti aboliscono tutti i dazi doganali sulle importazioni ed esportazioni di prodotti originari di uno Stato dell’AELS o di Hong Kong, Cina contemplati nel paragrafo 1 dell’articolo 2.1. Non vengono introdotti nuovi dazi doganali.
 
-<sup>2.</sup> Per dazio doganale si intende qualsiasi dazio o onere di qualsiasi tipo applicato in relazione all’importazione o all’esportazione di un prodotto, comprese tutte le forme di sovrattassa o maggiorazione, ma non gli oneri di cui agli articoli III e VIII del GATT 1994[^12].
+<sup>2.</sup> Per dazio doganale si intende qualsiasi dazio o onere di qualsiasi tipo applicato in relazione all’importazione o all’esportazione di un prodotto, comprese tutte le forme di sovrattassa o maggiorazione, ma non gli oneri di cui agli articoli III e VIII del GATT 1994[^11].
 
 ###### Art. 2.4 Restrizioni all’importazione e all’esportazione
 
-I diritti e gli obblighi delle Parti relativi alle restrizioni all’importazione e all’esportazione sono disciplinati dall’articolo XI del GATT 1994[^13], che è integrato nel presente Accordo e ne diviene parte integrante, *mut**a**tis mutandis*.
+I diritti e gli obblighi delle Parti relativi alle restrizioni all’importazione e all’esportazione sono disciplinati dall’articolo XI del GATT 1994[^12], che è integrato nel presente Accordo e ne diviene parte integrante, *mut**a**tis mutandis*.
 
 ###### Art. 2.5 Imposizioni e regolamenti interni
 
-<sup>1.</sup> Le Parti si impegnano ad applicare qualsiasi tassa e altro onere o regolamento interno in conformità con l’articolo III del GATT 1994[^14].
+<sup>1.</sup> Le Parti si impegnano ad applicare qualsiasi tassa e altro onere o regolamento interno in conformità con l’articolo III del GATT 1994[^13].
 
 <sup>2.</sup> Per i prodotti esportati verso il territorio di una Parte, gli esportatori non possono beneficiare di alcun rimborso di tasse indirette superiore all’importo delle tasse indirette riscosse su tali prodotti.
 
 ###### Art. 2.6 Misure sanitarie e fitosanitarie
 
-<sup>1.</sup> I diritti e gli obblighi delle Parti in merito alle misure sanitarie e fitosanitarie sono disciplinati dall’Accordo dell’OMC sull’applicazione di misure sanitarie e fitosanitarie[^15] (qui di seguito denominato «Accordo SPS»).
+<sup>1.</sup> I diritti e gli obblighi delle Parti in merito alle misure sanitarie e fitosanitarie sono disciplinati dall’Accordo dell’OMC sull’applicazione di misure sanitarie e fitosanitarie[^14] (qui di seguito denominato «Accordo SPS»).
 
 <sup>2.</sup> Le Parti rafforzano la loro cooperazione nel campo delle misure sanitarie e fitosanitarie al fine di migliorare la comprensione reciproca dei rispettivi sistemi e di facilitare l’accesso ai rispettivi mercati.
 
-<sup>3.</sup> Fatto salvo il paragrafo 1, le Parti convengono di tenere consultazioni *ad hoc* qualora una di esse ritenga che una Parte abbia adottato misure suscettibili di creare o che hanno creato un ostacolo al commercio, nell’ottica di trovare una soluzione conforme all’Accordo SPS. Tali consultazioni possono avvenire nell’ambito di incontri personali, videoconferenze o teleconferenze o con qualsiasi altra modalità condivisa. Il Comitato misto istituito ai sensi dell’articolo 9.1 (qui di seguito denominato «Comitato misto») è informato sull’avvio e sugli esiti di tali consultazioni[^16].
+<sup>3.</sup> Fatto salvo il paragrafo 1, le Parti convengono di tenere consultazioni *ad hoc* qualora una di esse ritenga che una Parte abbia adottato misure suscettibili di creare o che hanno creato un ostacolo al commercio, nell’ottica di trovare una soluzione conforme all’Accordo SPS. Tali consultazioni possono avvenire nell’ambito di incontri personali, videoconferenze o teleconferenze o con qualsiasi altra modalità condivisa. Il Comitato misto istituito ai sensi dell’articolo 9.1 (qui di seguito denominato «Comitato misto») è informato sull’avvio e sugli esiti di tali consultazioni[^15].
 
 <sup>4.</sup> Le Parti si scambiano i nomi e gli indirizzi degli organi di contatto designati per questioni concernenti le misure sanitarie e fitosanitarie al fine di facilitare la comunicazione e lo scambio di informazioni.
 
 ###### Art. 2.7 Regolamenti tecnici
 
-<sup>1.</sup> I diritti e gli obblighi delle Parti concernenti i regolamenti tecnici, le norme e le procedure di valutazione della conformità sono disciplinati dall’Accordo dell’OMC sugli ostacoli tecnici al commercio[^17] (qui di seguito denominato «Accordo sugli OTC»).
+<sup>1.</sup> I diritti e gli obblighi delle Parti concernenti i regolamenti tecnici, le norme e le procedure di valutazione della conformità sono disciplinati dall’Accordo dell’OMC sugli ostacoli tecnici al commercio[^16] (qui di seguito denominato «Accordo sugli OTC»).
 
 <sup>2.</sup> Le Parti rafforzano la loro cooperazione in materia di regolamenti tecnici, norme e procedure di valutazione della conformità al fine di migliorare la comprensione reciproca dei rispettivi sistemi e di facilitare l’accesso ai rispettivi mercati.
 
-<sup>3.</sup> Fatto salvo il paragrafo 1, le Parti convengono di tenere consultazioni *ad hoc* qualora una di esse ritenga che una Parte abbia adottato misure suscettibili di creare o che hanno creato un ostacolo al commercio, nell’ottica di trovare una soluzione conforme all’Accordo OTC. Tali consultazioni possono avvenire nell’ambito di incontri personali, videoconferenze o teleconferenze o con qualsiasi altra modalità condivisa. Il Comitato misto è informato sull’avvio e sugli esiti di tali consultazioni[^18].
+<sup>3.</sup> Fatto salvo il paragrafo 1, le Parti convengono di tenere consultazioni *ad hoc* qualora una di esse ritenga che una Parte abbia adottato misure suscettibili di creare o che hanno creato un ostacolo al commercio, nell’ottica di trovare una soluzione conforme all’Accordo OTC. Tali consultazioni possono avvenire nell’ambito di incontri personali, videoconferenze o teleconferenze o con qualsiasi altra modalità condivisa. Il Comitato misto è informato sull’avvio e sugli esiti di tali consultazioni[^17].
 
 <sup>4.</sup> Le Parti si scambiano i nomi e gli indirizzi degli organi di contatto designati per questioni concernenti gli ostacoli tecnici al commercio al fine di facilitare la comunicazione e lo scambio di informazioni.
 
@@ -199,27 +199,27 @@ Le Parti provvedono ad agevolare gli scambi conformemente alle disposizioni cont
 
 ###### Art. 2.10 Imprese commerciali di Stato
 
-I diritti e gli obblighi delle Parti concernenti le imprese commerciali di Stato sono disciplinati dall’Articolo XVII del GATT 1994[^19] e dall’Intesa sull’interpretazione dell’Articolo XVII del GATT 1994[^20], i quali sono inseriti nel presente Accordo e ne divengono parte integrante, *mutatis m**u**tandis*.
+I diritti e gli obblighi delle Parti concernenti le imprese commerciali di Stato sono disciplinati dall’Articolo XVII del GATT 1994[^18] e dall’Intesa sull’interpretazione dell’Articolo XVII del GATT 1994[^19], i quali sono inseriti nel presente Accordo e ne divengono parte integrante, *mutatis m**u**tandis*.
 
 ###### Art. 2.11 Sovvenzioni e misure compensative
 
-<sup>1.</sup> Hong Kong, Cina e la Norvegia non applicano le misure compensative di cui all’articolo VI del GATT 1994[^21] e alla parte V dell’Accordo sulle sovvenzioni e sulle misure compensative dell’OMC[^22] (qui di seguito denominato «Accordo SMC») sui prodotti originari di una delle Parti citate nel presente paragrafo.
+<sup>1.</sup> Hong Kong, Cina e la Norvegia non applicano le misure compensative di cui all’articolo VI del GATT 1994[^20] e alla parte V dell’Accordo sulle sovvenzioni e sulle misure compensative dell’OMC[^21] (qui di seguito denominato «Accordo SMC») sui prodotti originari di una delle Parti citate nel presente paragrafo.
 
 <sup>2.</sup> Fatto salvo quanto disposto al paragrafo 1, i diritti e gli obblighi di Hong Kong, Cina e della Norvegia concernenti le sovvenzioni sono disciplinati dall’articolo XVI del GATT 1994 e dall’Accordo SMC.
 
 <sup>3.</sup> I diritti e gli obblighi di Hong Kong, Cina, della Svizzera, del Liechtenstein e dell’Islanda concernenti le sovvenzioni e le misure compensative per prodotti originari di una Parte citata nel presente paragrafo sono disciplinati dagli articoli VI e XVI del GATT 1994 e dall’Accordo SMC, fatte salve le disposizioni di cui ai paragrafi 4 e 5.
 
-<sup>4.</sup> La Parte citata nel paragrafo 3 che, conformemente all’articolo 11 dell’Accordo SMC, intenda avviare un’inchiesta per determinare l’esistenza, il grado e l’effetto di una presunta sovvenzione in un’altra Parte, ne informa per iscritto la Parte le cui merci saranno oggetto dell’inchiesta, accordandole un periodo di 45 giorni o di durata superiore, se così convenuto dalle Parti, al fine di tenere consultazioni tese a trovare una soluzione reciprocamente accettabile[^23].
+<sup>4.</sup> La Parte citata nel paragrafo 3 che, conformemente all’articolo 11 dell’Accordo SMC, intenda avviare un’inchiesta per determinare l’esistenza, il grado e l’effetto di una presunta sovvenzione in un’altra Parte, ne informa per iscritto la Parte le cui merci saranno oggetto dell’inchiesta, accordandole un periodo di 45 giorni o di durata superiore, se così convenuto dalle Parti, al fine di tenere consultazioni tese a trovare una soluzione reciprocamente accettabile[^22].
 
 <sup>5.</sup> Un’inchiesta di cui al paragrafo 4 può essere avviata unicamente se i produttori nazionali che sostengono espressamente la domanda ai sensi dell’articolo 11 dell’Accordo SMC rappresentano almeno il 50 per cento della produzione nazionale totale di prodotti analoghi.
 
 ###### Art. 2.12 Antidumping
 
-Nessuna delle Parti applica misure antidumping ai sensi dell’articolo VI del GATT 1994[^24] e dell’Accordo dell’OMC sull’attuazione dell’articolo VI del GATT 1994[^25] in relazione ai prodotti originari di un’altra Parte.
+Nessuna delle Parti applica misure antidumping ai sensi dell’articolo VI del GATT 1994[^23] e dell’Accordo dell’OMC sull’attuazione dell’articolo VI del GATT 1994[^24] in relazione ai prodotti originari di un’altra Parte.
 
 ###### Art. 2.13 Misure di salvaguardia globali
 
-<sup>1.</sup> Hong Kong, Cina e la Norvegia non avviano né adottano misure di salvaguardia ai sensi dell’articolo XIX del GATT 1994[^26] e dell’Accordo dell’OMC sulle misure di salvaguardia[^27] (qui di seguito denominato «Accordo sulle misure di salvaguardia») in relazione a prodotti originari di una delle Parti citate nel presente paragrafo.
+<sup>1.</sup> Hong Kong, Cina e la Norvegia non avviano né adottano misure di salvaguardia ai sensi dell’articolo XIX del GATT 1994[^25] e dell’Accordo dell’OMC sulle misure di salvaguardia[^26] (qui di seguito denominato «Accordo sulle misure di salvaguardia») in relazione a prodotti originari di una delle Parti citate nel presente paragrafo.
 
 <sup>2.</sup> I diritti e gli obblighi di Hong Kong, Cina, della Svizzera, del Liechtenstein e dell’Islanda concernenti le misure di salvaguardia globali in relazione a prodotti originari di una delle Parti di cui al presente paragrafo sono disciplinati dall’articolo XIX del GATT 1994 e dall’Accordo sulle misure di salvaguardia. Nell’adottare misure di salvaguardia globali, una Parte esclude, conformemente ai suoi obblighi derivanti dagli accordi dell’OMC, le importazioni di un prodotto originario di un’altra Parte di cui al presente paragrafo, in particolare se di per sé tali importazioni non provocano o minacciano di provocare grave pregiudizio.
 
@@ -227,7 +227,7 @@ Nessuna delle Parti applica misure antidumping ai sensi dell’articolo VI del G
 
 <sup>1.</sup> Se in seguito alla riduzione o all’eliminazione di dazi doganali in virtù del presente Accordo un prodotto originario di Hong Kong, Cina, della Svizzera o dell’Islanda è importato nel territorio di un’altra Parte citata nel presente paragrafo in quantità tanto elevate, in termini assoluti o in relazione alla produzione nazionale, e in condizioni tali da provocare o rischiare di provocare un grave danno all’industria nazionale che produce prodotti simili o direttamente concorrenziali nel territorio della Parte importatrice, quest’ultima può adottare misure di salvaguardia bilaterali limitate al minimo necessario per prevenire o porre rimedio al danno conformemente alle disposizioni previste nei paragrafi da 2 a 10.
 
-<sup>2.</sup> Le misure di salvaguardia bilaterali sono adottate soltanto quando, in seguito a un’inchiesta condotta conformemente alla procedura stabilita dall’Accordo sulle misure di salvaguardia[^28], sia dimostrato chiaramente che l’aumento delle importazioni ha causato o rischia di causare un grave danno.
+<sup>2.</sup> Le misure di salvaguardia bilaterali sono adottate soltanto quando, in seguito a un’inchiesta condotta conformemente alla procedura stabilita dall’Accordo sulle misure di salvaguardia[^27], sia dimostrato chiaramente che l’aumento delle importazioni ha causato o rischia di causare un grave danno.
 
 <sup>3.</sup> La Parte intenzionata ad adottare una misura di salvaguardia bilaterale in virtù del presente articolo lo notifica immediatamente alle altre Parti di cui paragrafo 1 e in ogni caso prima di adottare la misura. La notifica contiene tutte le informazioni pertinenti, segnatamente le prove del grave danno o del rischio di danno causato dall’aumento delle importazioni, una descrizione precisa del prodotto in questione e della misura di salvaguardia proposta, nonché la data proposta per l’introduzione della misura, la durata prevista e il calendario che ne contempli la progressiva revoca. Alla Parte suscettibile di essere colpita dalla misura è offerta contemporaneamente una compensazione sotto forma di una liberalizzazione degli scambi sostanzialmente equivalente alle importazioni provenienti da detta Parte.
 
@@ -254,17 +254,17 @@ Se le condizioni di cui al paragrafo 1 sono adempite, la Parte importatrice può
 
 ###### Art. 2.15 Eccezioni generali
 
-I diritti e gli obblighi delle Parti concernenti le eccezioni generali sono disciplinati dall’articolo XX del GATT 1994[^29], il quale è integrato nel presente Accordo e ne diviene parte integrante, *mutatis mutandis*.
+I diritti e gli obblighi delle Parti concernenti le eccezioni generali sono disciplinati dall’articolo XX del GATT 1994[^28], il quale è integrato nel presente Accordo e ne diviene parte integrante, *mutatis mutandis*.
 
 ###### Art. 2.16 Eccezioni in materia di sicurezza
 
-I diritti e gli obblighi delle Parti concernenti le eccezioni in materia di sicurezza sono disciplinati dall’articolo XX del GATT 1994[^30], il quale è integrato nel presente Accordo e ne diviene parte integrante, *mutatis mutandis*.
+I diritti e gli obblighi delle Parti concernenti le eccezioni in materia di sicurezza sono disciplinati dall’articolo XX del GATT 1994[^29], il quale è integrato nel presente Accordo e ne diviene parte integrante, *mutatis mutandis*.
 
 ###### Art. 2.17 Bilancia dei pagamenti
 
 <sup>1.</sup> Le Parti si impegnano a impedire l’imposizione di misure restrittive inerenti alla bilancia dei pagamenti.
 
-<sup>2.</sup> Se si trova o corre l’imminente pericolo di trovarsi in gravi difficoltà concernenti la bilancia dei pagamenti, una Parte può, conformemente alle condizioni stabilite nel GATT 1994[^31] e nell’Intesa sulle disposizioni relative alla bilancia dei pagamenti del GATT 1994[^32], adottare misure commerciali restrittive, a condizione che siano di durata limitata, non siano discriminatorie e abbiano una portata non superiore a quanto necessario per ovviare alle difficoltà inerenti alla bilancia dei pagamenti.
+<sup>2.</sup> Se si trova o corre l’imminente pericolo di trovarsi in gravi difficoltà concernenti la bilancia dei pagamenti, una Parte può, conformemente alle condizioni stabilite nel GATT 1994[^30] e nell’Intesa sulle disposizioni relative alla bilancia dei pagamenti del GATT 1994[^31], adottare misure commerciali restrittive, a condizione che siano di durata limitata, non siano discriminatorie e abbiano una portata non superiore a quanto necessario per ovviare alle difficoltà inerenti alla bilancia dei pagamenti.
 
 <sup>3.</sup> La Parte che adotta una misura conformemente al presente articolo lo notifica alle altre Parti entro 14 giorni dall’introduzione di tale misura.
 
@@ -274,24 +274,24 @@ I diritti e gli obblighi delle Parti concernenti le eccezioni in materia di sicu
 
 <sup>1.</sup> Il presente capitolo si applica alle misure delle Parti relative allo scambio di servizi adottate da governi e autorità centrali, regionali o locali nonché da organismi non governativi nell’esercizio dei poteri delegati da governi e autorità centrali, regionali o locali. Esso si applica a tutti i settori dei servizi.
 
-<sup>2.</sup> Per quanto concerne i servizi di trasporto aereo, il presente capitolo non si applica, nonostante le disposizioni di cui al paragrafo 1, a misure che riguardano i diritti di traffico aereo, comunque siano concessi, né a misure in rapporto diretto con l’esercizio dei diritti di traffico aereo, fatta salva la disposizione prevista dal paragrafo 3 dell’Allegato sui servizi di trasporto aereo del GATS[^33]. Le definizioni del paragrafo 6 dell’Allegato sui servizi di trasporto aereo del GATS sono inserite nel presente capitolo e ne divengono parte integrante.
+<sup>2.</sup> Per quanto concerne i servizi di trasporto aereo, il presente capitolo non si applica, nonostante le disposizioni di cui al paragrafo 1, a misure che riguardano i diritti di traffico aereo, comunque siano concessi, né a misure in rapporto diretto con l’esercizio dei diritti di traffico aereo, fatta salva la disposizione prevista dal paragrafo 3 dell’Allegato sui servizi di trasporto aereo del GATS[^32]. Le definizioni del paragrafo 6 dell’Allegato sui servizi di trasporto aereo del GATS sono inserite nel presente capitolo e ne divengono parte integrante.
 
 <sup>3.</sup> Gli articoli da 3.4 a 3.6 non si applicano a leggi, regolamenti o prescrizioni che disciplinano gli appalti pubblici di servizi acquistati a scopi governativi e non ai fini di una rivendita commerciale o di una fornitura di servizi per una vendita commerciale.
 
 ###### Art. 3.2 Integrazione delle disposizioni del GATS
 
-Se nel presente capitolo si prevede che una disposizione del GATS[^34] sia integrata nel presente capitolo e ne divenga parte integrante, i termini «Membro» e «territorio» utilizzati nella disposizione del GATS sono da intendersi, rispettivamente, nel senso di «Parte» e «area».
+Se nel presente capitolo si prevede che una disposizione del GATS[^33] sia integrata nel presente capitolo e ne divenga parte integrante, i termini «Membro» e «territorio» utilizzati nella disposizione del GATS sono da intendersi, rispettivamente, nel senso di «Parte» e «area».
 
 ###### Art. 3.3 Definizioni
 
 Ai fini del presente capitolo:
 
 - (a)
-  le seguenti definizioni dell’articolo I del GATS[^35] sono integrate nel presente capitolo e ne divengono parte integrante:
+  le seguenti definizioni dell’articolo I del GATS[^34] sono integrate nel presente capitolo e ne divengono parte integrante:
   - (i) «scambi di servizi»,
   - (ii) «servizi», e
   - (iii) «un servizio fornito nell’esercizio dei poteri governativi»,
-- (b) «prestatore di servizi» si riferisce a qualsiasi persona che fornisce o cerca di fornire un servizio[^36];
+- (b) «prestatore di servizi» si riferisce a qualsiasi persona che fornisce o cerca di fornire un servizio[^35];
 - (c)
   «persona fisica di un’altra Parte» significa:
   - (i) relativamente agli Stati dell’AELS: un residente permanente della Regione amministrativa speciale di Hong Kong della Repubblica Popolare Cinese ai sensi della legislazione nazionale, che risiede nell’area di un’altra Parte,
@@ -332,7 +332,7 @@ Ai fini del presente capitolo:
 
 ###### Art. 3.4 Trattamento della nazione più favorita
 
-<sup>1.</sup> Fatte salve le misure adottate conformemente all’articolo VII del GATS[^37] e con riserva dell’articolo 3.17, ogni Parte accorda immediatamente e incondizionatamente per tutte le misure contemplate nel presente capitolo un trattamento non meno favorevole di quello accordato ad analoghi servizi e prestatori di servizi di qualsiasi Stato non Parte del presente Accordo.
+<sup>1.</sup> Fatte salve le misure adottate conformemente all’articolo VII del GATS[^36] e con riserva dell’articolo 3.17, ogni Parte accorda immediatamente e incondizionatamente per tutte le misure contemplate nel presente capitolo un trattamento non meno favorevole di quello accordato ad analoghi servizi e prestatori di servizi di qualsiasi Stato non Parte del presente Accordo.
 
 <sup>2.</sup> Il paragrafo 1 non si applica ai trattamenti accordati in virtù di altri accordi attuali o futuri conclusi da una delle Parti e notificati conformemente alle disposizioni dell’articolo V o dell’articolo V<sup>bis</sup> del GATS.
 
@@ -342,11 +342,11 @@ Ai fini del presente capitolo:
 
 ###### Art. 3.5 Accesso al mercato
 
-Fatto salvo l’articolo 3.17, una Parte non mantiene o adotta né a livello regionale né per tutto il suo territorio le misure definite nei sottoparagrafi 2 (a) (f) dell’articolo XVI del GATS[^38]<sup>,</sup>[^39] relative all’accesso di mercato tramite le modalità di fornitura definite nei sottoparagrafi (a) (i) dell’articolo 3.3.
+Fatto salvo l’articolo 3.17, una Parte non mantiene o adotta né a livello regionale né per tutto il suo territorio le misure definite nei sottoparagrafi 2 (a) (f) dell’articolo XVI del GATS[^37]<sup>,</sup>[^38] relative all’accesso di mercato tramite le modalità di fornitura definite nei sottoparagrafi (a) (i) dell’articolo 3.3.
 
 ###### Art. 3.6 Trattamento nazionale
 
-<sup>1.</sup> Fatto salvo l’articolo 3.17, ogni Parte accorda ai servizi e ai prestatori di servizi di qualsiasi altra Parte, per quanto concerne tutte le misure riguardanti la fornitura di servizi, un trattamento non meno favorevole di quello accordato ad analoghi servizi e prestatori di servizi nazionali[^40].
+<sup>1.</sup> Fatto salvo l’articolo 3.17, ogni Parte accorda ai servizi e ai prestatori di servizi di qualsiasi altra Parte, per quanto concerne tutte le misure riguardanti la fornitura di servizi, un trattamento non meno favorevole di quello accordato ad analoghi servizi e prestatori di servizi nazionali[^39].
 
 <sup>2.</sup> Una Parte può adempiere all’obbligo di cui al paragrafo 1 accordando ai servizi e ai prestatori di servizi di qualsiasi altra Parte un trattamento formalmente identico o formalmente diverso rispetto a quello accordato ad analoghi servizi e prestatori di servizi nazionali.
 
@@ -365,10 +365,10 @@ Fatto salvo l’articolo 3.17, una Parte non mantiene o adotta né a livello reg
   - (i) basate su criteri oggettivi e trasparenti, quali la competenza e la capacità di prestare il servizio; e
   - (ii) nel caso di procedure di concessione di licenza, non rappresentino di per sé una limitazione alla fornitura del servizio.
 - (b) Il presente paragrafo non si applica a un settore o sottosettore in cui una Parte non ha alcun obbligo in termini di accesso di mercato o di trattamento nazionale conformemente alla sua Appendice all’Allegato X.
-- (c) Se i risultati di una negoziazione ai sensi del paragrafo 4 dell’articolo VI del GATS[^41] entrano in vigore, le Parti esaminano congiuntamente tali risultati e decidono se integrarli nel presente Accordo.
+- (c) Se i risultati di una negoziazione ai sensi del paragrafo 4 dell’articolo VI del GATS[^40] entrano in vigore, le Parti esaminano congiuntamente tali risultati e decidono se integrarli nel presente Accordo.
 - (d) Le Parti ribadiscono i loro diritti e obblighi risultanti dall’articolo VI del GATS.
 
-<sup>5.</sup> Nel determinare se una Parte agisce in conformità con gli obblighi previsti dal paragrafo 4, si terrà conto degli standard internazionali stabiliti da organizzazioni internazionali pertinenti[^42] applicati da tale Parte.
+<sup>5.</sup> Nel determinare se una Parte agisce in conformità con gli obblighi previsti dal paragrafo 4, si terrà conto degli standard internazionali stabiliti da organizzazioni internazionali pertinenti[^41] applicati da tale Parte.
 
 <sup>6.</sup> Ciascuna Parte stabilisce procedure adeguate per verificare le competenze dei professionisti di qualsiasi altra Parte.
 
@@ -378,7 +378,7 @@ Fatto salvo l’articolo 3.17, una Parte non mantiene o adotta né a livello reg
 
 <sup>2.</sup> Ove una Parte riconosca, mediante accordo o intesa, la formazione o l’esperienza acquisita, i requisiti soddisfatti, le licenze o i certificati ottenuti nel territorio di uno Stato che non è Parte del presente Accordo, essa offre alle altre Parti adeguate possibilità di negoziare con essa l’adesione a tale accordo o intesa, esistente o futura, o di negoziare un accordo o intesa analoga. Ove il riconoscimento venga accordato autonomamente da una Parte, quest’ultima offre adeguate opportunità a ogni altra Parte di dimostrare che anche la formazione o l’esperienza acquisita, i requisiti soddisfatti, le licenze o i certificati ottenuti nella sua area debbano essere riconosciuti.
 
-<sup>3.</sup> Ogni accordo, intesa o riconoscimento autonomo di questo tipo deve essere conforme alle disposizioni pertinenti dell’Accordo OMC e, in particolare, al paragrafo 3 dell’articolo VII del GATS[^43].
+<sup>3.</sup> Ogni accordo, intesa o riconoscimento autonomo di questo tipo deve essere conforme alle disposizioni pertinenti dell’Accordo OMC e, in particolare, al paragrafo 3 dell’articolo VII del GATS[^42].
 
 ###### Art. 3.9 Circolazione di persone fisiche
 
@@ -388,41 +388,41 @@ Fatto salvo l’articolo 3.17, una Parte non mantiene o adotta né a livello reg
 
 <sup>3.</sup> Alle persone fisiche riportate nell’elenco di esenzioni di uno Stato dell’AELS di cui all’Allegato X o nell’elenco di Hong Kong, Cina sugli impegni relativi alla circolazione di persone fisiche di cui all’Allegato X, sarà consentito prestare il relativo servizio conformemente ai termini di tale elenco.
 
-<sup>4.</sup> Il presente capitolo non impedisce alle Parti di applicare misure per regolamentare l’ingresso o il soggiorno temporaneo di persone fisiche di un’altra Parte nelle rispettive aree, ivi comprese le misure necessarie per tutelare l’integrità dei confini e garantirne il regolare attraversamento da parte di persone fisiche, purché tali misure non siano applicate in maniera tale da annullare o compromettere i vantaggi che le Parti traggono dai termini definiti nell’elenco di esenzioni degli Stati dell’AELS di cui all’Allegato X o nell’elenco di Hong Kong, Cina sugli impegni relativi alla circolazione di persone fisiche di cui all’Allegato X[^44].
+<sup>4.</sup> Il presente capitolo non impedisce alle Parti di applicare misure per regolamentare l’ingresso o il soggiorno temporaneo di persone fisiche di un’altra Parte nelle rispettive aree, ivi comprese le misure necessarie per tutelare l’integrità dei confini e garantirne il regolare attraversamento da parte di persone fisiche, purché tali misure non siano applicate in maniera tale da annullare o compromettere i vantaggi che le Parti traggono dai termini definiti nell’elenco di esenzioni degli Stati dell’AELS di cui all’Allegato X o nell’elenco di Hong Kong, Cina sugli impegni relativi alla circolazione di persone fisiche di cui all’Allegato X[^43].
 
 ###### Art. 3.10 Trasparenza
 
-I diritti e gli obblighi delle Parti concernenti la trasparenza sono disciplinati dai paragrafi 1 e 2 dell’articolo III e dall’articolo III<sup>bis</sup> del GATS[^45], i quali sono integrati nel presente capitolo e ne divengono parte integrante.
+I diritti e gli obblighi delle Parti concernenti la trasparenza sono disciplinati dai paragrafi 1 e 2 dell’articolo III e dall’articolo III<sup>bis</sup> del GATS[^44], i quali sono integrati nel presente capitolo e ne divengono parte integrante.
 
 ###### Art. 3.11 Monopoli e prestatori esclusivi di servizi
 
-I diritti e gli obblighi delle Parti concernenti i monopoli e i prestatori esclusivi di servizi sono disciplinati dai paragrafi 1, 2 e 5 dell’articolo VIII del GATS[^46], i quali sono integrati nel presente capitolo e ne divengono parte integrante.
+I diritti e gli obblighi delle Parti concernenti i monopoli e i prestatori esclusivi di servizi sono disciplinati dai paragrafi 1, 2 e 5 dell’articolo VIII del GATS[^45], i quali sono integrati nel presente capitolo e ne divengono parte integrante.
 
 ###### Art. 3.12 Pratiche commerciali
 
-I diritti e gli obblighi delle Parti concernenti le pratiche commerciali sono disciplinati dall’articolo IX del GATS[^47], il quale è integrato nel presente capitolo e ne diviene parte integrante.
+I diritti e gli obblighi delle Parti concernenti le pratiche commerciali sono disciplinati dall’articolo IX del GATS[^46], il quale è integrato nel presente capitolo e ne diviene parte integrante.
 
 ###### Art. 3.13 Sovvenzioni
 
-<sup>1.</sup> Una Parte che ritenga di essere danneggiata da una sovvenzione concessa da un’altra Parte, può chiedere consultazioni *ad hoc* con tale Parte. Quest’ultima Parte è tenuta ad accondiscendere a tale richiesta[^48].
+<sup>1.</sup> Una Parte che ritenga di essere danneggiata da una sovvenzione concessa da un’altra Parte, può chiedere consultazioni *ad hoc* con tale Parte. Quest’ultima Parte è tenuta ad accondiscendere a tale richiesta[^47].
 
-<sup>2.</sup> Le Parti esaminano le disposizioni concordate ai sensi dell’articolo XV del GATS[^49] con l’intento di incorporarle nel presente capitolo.
+<sup>2.</sup> Le Parti esaminano le disposizioni concordate ai sensi dell’articolo XV del GATS[^48] con l’intento di incorporarle nel presente capitolo.
 
 ###### Art. 3.14 Pagamenti e trasferimenti
 
 <sup>1.</sup> Ad eccezione delle circostanze previste nell’articolo 3.15, una Parte si astiene dall’applicare restrizioni ai trasferimenti e ai pagamenti internazionali per transazioni correnti con un’altra Parte.
 
-<sup>2.</sup> Nessuna disposizione del presente capitolo pregiudica i diritti e gli obblighi delle Parti derivanti dagli articoli degli accordi statutari del Fondo monetario internazionale[^50] (qui di seguito denominato «FMI»), ivi compreso il ricorso a provvedimenti valutari conformi con gli accordi statutari del FMI, purché le Parti si astengano dall’applicare restrizioni a transazioni di capitale incompatibili con gli obblighi derivanti dal presente capitolo, fatto salvo per quanto disposto dall’articolo 3.15 o su richiesta del FMI.
+<sup>2.</sup> Nessuna disposizione del presente capitolo pregiudica i diritti e gli obblighi delle Parti derivanti dagli articoli degli accordi statutari del Fondo monetario internazionale[^49] (qui di seguito denominato «FMI»), ivi compreso il ricorso a provvedimenti valutari conformi con gli accordi statutari del FMI, purché le Parti si astengano dall’applicare restrizioni a transazioni di capitale incompatibili con gli obblighi derivanti dal presente capitolo, fatto salvo per quanto disposto dall’articolo 3.15 o su richiesta del FMI.
 
 ###### Art. 3.15 Restrizioni a salvaguardia della bilancia dei pagamenti
 
 <sup>1.</sup> Le Parti s’impegnano a evitare di applicare restrizioni a salvaguardia della bilancia dei pagamenti.
 
-<sup>2.</sup> Rientrano nel campo d’applicazione del presente capitolo tutte le restrizioni adottate o mantenute da una Parte a salvaguardia della bilancia dei pagamenti ai sensi e in conformità con l’articolo XII del GATS[^51].
+<sup>2.</sup> Rientrano nel campo d’applicazione del presente capitolo tutte le restrizioni adottate o mantenute da una Parte a salvaguardia della bilancia dei pagamenti ai sensi e in conformità con l’articolo XII del GATS[^50].
 
 ###### Art. 3.16 Eccezioni
 
-I diritti e gli obblighi delle Parti concernenti le eccezioni generali e le eccezioni in materia di sicurezza sono disciplinati dall’articolo XIV e dal paragrafo 1 dell’articolo XIV<sup>bis</sup> del GATS[^52], i quali sono integrati nel presente capitolo e ne divengono parte integrante.
+I diritti e gli obblighi delle Parti concernenti le eccezioni generali e le eccezioni in materia di sicurezza sono disciplinati dall’articolo XIV e dal paragrafo 1 dell’articolo XIV<sup>bis</sup> del GATS[^51], i quali sono integrati nel presente capitolo e ne divengono parte integrante.
 
 ###### Art. 3.17 Elenchi di esenzioni e impegni
 
@@ -445,24 +445,24 @@ Con l’obiettivo di liberalizzare ulteriormente il reciproco scambio di servizi
 
 ###### Art. 3.20 Relazione con accordi di investimento e di tassazione
 
-Il presente capitolo non pregiudica l’interpretazione o applicazione di altri accordi internazionali di investimento e di tassazione di cui Hong Kong, Cina e uno o più Stati dell’AELS sono Parti[^53].
+Il presente capitolo non pregiudica l’interpretazione o applicazione di altri accordi internazionali di investimento e di tassazione di cui Hong Kong, Cina e uno o più Stati dell’AELS sono Parti[^52].
 
 ###### Art. 3.21 Allegati
 
 I seguenti allegati costituiscono parte integrante del presente capitolo:
 
-- (a) Allegato VII relativo alle disposizioni sulla regolamentazione interna[^54];
+- (a) Allegato VII relativo alle disposizioni sulla regolamentazione interna[^53];
 - (b) Allegato VIII relativo ai servizi finanziari;
 - (c) Allegato IX relativo ai servizi di telecomunicazione; e
 - (d) Allegato X contenente gli elenchi delle esenzioni e degli impegni.
 
 # Capitolo 4 Investimenti
 
-###### Art. 4.1 Portata e campo d’applicazione[^55]
+###### Art. 4.1 Portata e campo d’applicazione[^54]
 
-<sup>1.</sup> Il presente capitolo si applica alla presenza commerciale in tutti i settori ad eccezione di quello dei servizi, di cui al capitolo 3[^56].
+<sup>1.</sup> Il presente capitolo si applica alla presenza commerciale in tutti i settori ad eccezione di quello dei servizi, di cui al capitolo 3[^55].
 
-<sup>2.</sup> Le disposizioni del presente capitolo non pregiudicano l’interpretazione o l’applicazione dei diritti e degli obblighi derivanti da altri accordi internazionali in materia di investimenti o tassazione dei quali uno o più Stati dell’AELS e Hong Kong, Cina sono Parti[^57].
+<sup>2.</sup> Le disposizioni del presente capitolo non pregiudicano l’interpretazione o l’applicazione dei diritti e degli obblighi derivanti da altri accordi internazionali in materia di investimenti o tassazione dei quali uno o più Stati dell’AELS e Hong Kong, Cina sono Parti[^56].
 
 ###### Art. 4.2 Definizioni
 
@@ -498,7 +498,7 @@ nella misura in cui tali riserve siano incompatibili con l’articolo 4.3.
 
 <sup>3.</sup> Una Parte può in qualsiasi momento, su richiesta di un’altra Parte o unilateralmente, eliminare interamente o parzialmente le riserve di cui all’Allegato XI mediante notifica scritta alle altre Parti.
 
-<sup>4.</sup> Una Parte può in qualsiasi momento introdurre una nuova riserva nell’Allegato XI conformemente al sottoparagrafo 1 (c) mediante notifica scritta alle altre Parti. Ricevuta tale notifica, le altre Parti possono richiedere consultazioni in merito alla riserva. Su richiesta scritta di una Parte, la Parte che intende introdurre la nuova riserva è tenuta a tenere consultazioni con la Parte richiedente entro 30 giorni dalla data di ricezione della richiesta[^58].
+<sup>4.</sup> Una Parte può in qualsiasi momento introdurre una nuova riserva nell’Allegato XI conformemente al sottoparagrafo 1 (c) mediante notifica scritta alle altre Parti. Ricevuta tale notifica, le altre Parti possono richiedere consultazioni in merito alla riserva. Su richiesta scritta di una Parte, la Parte che intende introdurre la nuova riserva è tenuta a tenere consultazioni con la Parte richiedente entro 30 giorni dalla data di ricezione della richiesta[^57].
 
 ###### Art. 4.5 Personale chiave
 
@@ -518,19 +518,19 @@ nella misura in cui tali riserve siano incompatibili con l’articolo 4.3.
 
 <sup>1.</sup> Ad eccezione delle circostanze previste nell’articolo 4.8, le Parti si astengono dall’applicare restrizioni ai pagamenti correnti e ai movimenti di capitali relativi alle attività legate alla presenza commerciale in settori diversi da quello dei servizi.
 
-<sup>2.</sup> Nessuna disposizione del presente capitolo pregiudica i diritti e gli obblighi delle Parti derivanti dagli articoli dell’accordo del FMI[^59], ivi compreso il ricorso a provvedimenti valutari conformi ai suddetti articoli, a condizione che una Parte si astenga dall’applicare restrizioni a transazioni di capitale incompatibili con gli obblighi derivanti dal presente capitolo.
+<sup>2.</sup> Nessuna disposizione del presente capitolo pregiudica i diritti e gli obblighi delle Parti derivanti dagli articoli dell’accordo del FMI[^58], ivi compreso il ricorso a provvedimenti valutari conformi ai suddetti articoli, a condizione che una Parte si astenga dall’applicare restrizioni a transazioni di capitale incompatibili con gli obblighi derivanti dal presente capitolo.
 
 ###### Art. 4.8 Restrizioni a salvaguardia della bilancia dei pagamenti
 
 <sup>1.</sup> Le Parti s’impegnano a evitare di applicare restrizioni a salvaguardia della bilancia dei pagamenti.
 
-<sup>2.</sup> I diritti e gli obblighi delle Parti per quanto concerne tali restrizioni sono disciplinati dai paragrafi da 1 a 3 dell’articolo XII del GATS[^60], che sono integrati nel presente capitolo e ne divengono parte integrante, *mutatis mutandis*.
+<sup>2.</sup> I diritti e gli obblighi delle Parti per quanto concerne tali restrizioni sono disciplinati dai paragrafi da 1 a 3 dell’articolo XII del GATS[^59], che sono integrati nel presente capitolo e ne divengono parte integrante, *mutatis mutandis*.
 
 <sup>3.</sup> Una Parte che adotta o mantiene tali restrizioni deve prontamente informare il Comitato misto.
 
 ###### Art. 4.9 Eccezioni
 
-I diritti e gli obblighi delle Parti concernenti le eccezioni generali e le eccezioni in materia di sicurezza sono disciplinati dall’articolo XIV e dal paragrafo 1 dell’articolo XIV<sup>bis</sup> del GATS[^61], i quali sono integrati nel presente capitolo e ne divengono parte integrante, *mutatis mutandis*.
+I diritti e gli obblighi delle Parti concernenti le eccezioni generali e le eccezioni in materia di sicurezza sono disciplinati dall’articolo XIV e dal paragrafo 1 dell’articolo XIV<sup>bis</sup> del GATS[^60], i quali sono integrati nel presente capitolo e ne divengono parte integrante, *mutatis mutandis*.
 
 ###### Art. 4.10 Riesame
 
@@ -542,7 +542,7 @@ Il presente capitolo è oggetto di una revisione periodica nel quadro del Comita
 
 <sup>1.</sup> Le Parti concedono e assicurano una protezione adeguata, efficace e non discriminatoria dei diritti di proprietà intellettuale e prevedono misure per tutelare tali diritti contro la loro violazione, contraffazione e pirateria, conformemente alle disposizioni del presente articolo, dell’Allegato XII e degli accordi internazionali ivi menzionati.
 
-<sup>2.</sup> In materia di protezione della proprietà intellettuale, le Parti accordano ai cittadini delle altre Parti[^62] un trattamento non meno favorevole di quello riservato ai propri cittadini. Le deroghe a tale obbligo devono essere conformi alle disposizioni materiali degli articoli 3 e 5 dell’Accordo dell’OMC sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio[^63] (qui di seguito denominato «Accordo TRIPS»).
+<sup>2.</sup> In materia di protezione della proprietà intellettuale, le Parti accordano ai cittadini delle altre Parti[^61] un trattamento non meno favorevole di quello riservato ai propri cittadini. Le deroghe a tale obbligo devono essere conformi alle disposizioni materiali degli articoli 3 e 5 dell’Accordo dell’OMC sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio[^62] (qui di seguito denominato «Accordo TRIPS»).
 
 <sup>3.</sup> In materia di protezione della proprietà intellettuale, le Parti accordano ai cittadini delle altre Parti un trattamento non meno favorevole di quello riservato ai cittadini di qualsiasi Stato che non sia Parte del presente Accordo. Le deroghe a tale obbligo devono essere conformi alle disposizioni materiali dell’Accordo TRIPS, in particolare agli articoli 4 e 5.
 
@@ -613,7 +613,7 @@ Le Parti riaffermano il loro impegno per un’integrazione effettiva nella propr
 
 <sup>1.</sup> Le Parti si impegnano a facilitare e a promuovere gli investimenti, il commercio e la diffusione di beni e servizi che arrecano beneficio all’ambiente, comprese le tecnologie ambientali, le energie rinnovabili, i beni e i servizi efficienti sul piano energetico e contrassegnati da marchi ecologici nonché ad affrontare le barriere commerciali non tariffarie per tali beni e servizi.
 
-<sup>2.</sup> Le Parti si impegnano a facilitare e a promuovere gli investimenti, il commercio e la diffusione di beni e servizi che contribuiscono allo sviluppo sostenibile[^64].
+<sup>2.</sup> Le Parti si impegnano a facilitare e a promuovere gli investimenti, il commercio e la diffusione di beni e servizi che contribuiscono allo sviluppo sostenibile[^63].
 
 <sup>3.</sup> Le Parti facilitano, ove opportuno, la cooperazione tra le imprese in relazione a beni, servizi e tecnologie che contribuiscono allo sviluppo sostenibile e che arrecano beneficio all’ambiente.
 
@@ -668,9 +668,9 @@ Il Comitato misto:
 
 <sup>1.</sup> Le disposizioni del presente capitolo si applicano alla composizione, anche mediante consultazioni, di qualsiasi controversia concernente l’interpretazione o l’applicazione del presente Accordo.
 
-<sup>2.</sup> Le controversie riguardanti la medesima questione derivanti dal presente Accordo e dall’Accordo OMC sono risolte nel foro scelto dalla Parte che sporge reclamo[^65]. Il foro scelto è esclusivo.
+<sup>2.</sup> Le controversie riguardanti la medesima questione derivanti dal presente Accordo e dall’Accordo OMC sono risolte nel foro scelto dalla Parte che sporge reclamo[^64]. Il foro scelto è esclusivo.
 
-<sup>3.</sup> Ai fini del paragrafo 2, si considera scelta la procedura di composizione delle controversie contemplata dall’Accordo OMC se una Parte richiede la costituzione di un tribunale arbitrale (panel) secondo l’articolo 6 dell’Intesa sulla composizione delle controversie dell’OMC[^66], mentre si considera scelta la procedura di composizione delle controversie del presente Accordo se viene presentata richiesta di arbitrato secondo il paragrafo 1 dell’articolo 10.4.
+<sup>3.</sup> Ai fini del paragrafo 2, si considera scelta la procedura di composizione delle controversie contemplata dall’Accordo OMC se una Parte richiede la costituzione di un tribunale arbitrale (panel) secondo l’articolo 6 dell’Intesa sulla composizione delle controversie dell’OMC[^65], mentre si considera scelta la procedura di composizione delle controversie del presente Accordo se viene presentata richiesta di arbitrato secondo il paragrafo 1 dell’articolo 10.4.
 
 <sup>4.</sup> La Parte che intende avviare una procedura di composizione delle controversie contro un’altra Parte nel quadro dell’Accordo OMC, notifica per iscritto la sua intenzione alle altre Parti.
 
@@ -838,7 +838,7 @@ Su richiesta di una Parte, le Parti riesaminano le questioni relative allo svilu
 
 <sup>2.</sup> In caso di recesso da parte di Hong Kong, Cina, il presente Accordo si estingue alla data in cui il recesso diviene effettivo.
 
-<sup>3.</sup> Qualsiasi Stato dell’AELS che recede dalla Convenzione istitutiva dell’Associazione europea di libero scambio[^67] cessa *ipso facto* di essere Parte del presente Accordo il giorno stesso in cui il suo recesso diviene effettivo. Una copia della notifica di recesso dalla suddetta Convenzione è trasmessa tempestivamente alle altre Parti.
+<sup>3.</sup> Qualsiasi Stato dell’AELS che recede dalla Convenzione istitutiva dell’Associazione europea di libero scambio[^66] cessa *ipso facto* di essere Parte del presente Accordo il giorno stesso in cui il suo recesso diviene effettivo. Una copia della notifica di recesso dalla suddetta Convenzione è trasmessa tempestivamente alle altre Parti.
 
 ###### Art. 11.8 Entrata in vigore
 
@@ -862,7 +862,7 @@ Fatto a Schaan, il 21 giugno 2011, in un esemplare originale in lingua inglese, 
 
 (Seguono le firme)
 
-# Lista degli Allegati[^68]
+Lista degli Allegati
 
 | Annex I | Referred to in Subparagraph (a) of Article 2.1 (Scope) regarding Excluded Products |  |
 |---|---|---|
@@ -884,6 +884,8 @@ Fatto a Schaan, il 21 giugno 2011, in un esemplare originale in lingua inglese, 
 |  | Appendix 5 to Annex X | List of Reservations of Switzerland |
 | Annex XI | Referred to in Subparagraph 1 (a) of Article 4.4 (Reservations) regarding Investment Reservations |  |
 | Annex XII | Referred to in Article 5 (Protection of Intellectual Property Rights) |  |
+| Joint <br>Committee Decisions |  |  |
+| No 7/2017 | Amendments to Appendix 1 and 5 to Annex X "Lists of Reservations and Commitments" |  |
 
 # Campo d’applicazione il 1° ottobre 2012
 
@@ -895,71 +897,69 @@ Fatto a Schaan, il 21 giugno 2011, in un esemplare originale in lingua inglese, 
 | Norvegia | 24 agosto | 2012 | 1° novembre | 2012 |
 | Svizzera | 17 luglio | 2012 | 1° ottobre | 2012 |
 
-[^1]: Dal testo originale inglese.
-[^2]: Art. 1 cpv. 1 lett. a del DF del 16 mar. 2012 (RU 2012 5189).
-[^3]: RS 0.120
-[^4]: RS 0.82
-[^5]: RS 0.632.20
-[^6]: RS 0.632.20, All. 1A.1
-[^7]: RS 0.632.20, All. 1B
-[^8]: RS 0.631.112.514
-[^9]: Resta inteso che le consultazioni tenute conformemente al paragrafo 2 non pregiudicano i diritti e gli obblighi delle Parti sanciti nel capitolo 10 o nell’Intesa sulla composizione delle controversie dell’OMC (qui di seguito denominata «Intesa sulla composizione delle controversie»; RS 0.632.20, All. 2).
-[^10]: Resta inteso che tutte le informazioni trasmesse in relazione alle regole in materia di origine ai sensi dell’Allegato IV o all’importazione, all’esportazione, alle decisioni anticipate o al transito di merci ai sensi dell’Allegato V sono considerate confidenziali a prescindere dalla definizione data.
-[^11]: RS 0.632.11
+[^1]: Art. 1 cpv. 1 lett. a del DF del 16 mar. 2012 (RU 2012 5189).
+[^2]: RS 0.120
+[^3]: RS 0.82
+[^4]: RS 0.632.20
+[^5]: RS 0.632.20, All. 1A.1
+[^6]: RS 0.632.20, All. 1B
+[^7]: RS 0.631.112.514
+[^8]: Resta inteso che le consultazioni tenute conformemente al paragrafo 2 non pregiudicano i diritti e gli obblighi delle Parti sanciti nel capitolo 10 o nell’Intesa sulla composizione delle controversie dell’OMC (qui di seguito denominata «Intesa sulla composizione delle controversie»; RS 0.632.20, All. 2).
+[^9]: Resta inteso che tutte le informazioni trasmesse in relazione alle regole in materia di origine ai sensi dell’Allegato IV o all’importazione, all’esportazione, alle decisioni anticipate o al transito di merci ai sensi dell’Allegato V sono considerate confidenziali a prescindere dalla definizione data.
+[^10]: RS 0.632.11
+[^11]: RS 0.632.20, All. 1A.1
 [^12]: RS 0.632.20, All. 1A.1
 [^13]: RS 0.632.20, All. 1A.1
-[^14]: RS 0.632.20, All. 1A.1
-[^15]: RS 0.632.20, All. 1A.4
-[^16]: Resta inteso che le consultazioni tenute in conformità con il paragrafo 3 non pregiudicano i diritti e gli obblighi delle Parti sanciti al capitolo 10 o nell’Intesa sulla composizione delle controversie dell’OMC.
-[^17]: RS 0.632.20, All. 1A.6
-[^18]: Resta inteso che le consultazioni tenute in conformità con il paragrafo 3 non pregiudicano i diritti e gli obblighi delle Parti sanciti al capitolo 10 o nell’Intesa sulla composizione delle controversie dell’OMC.
-[^19]: RS 0.632.20, All. 1A.1
-[^20]: RS 0.632.20, All. 1A.1.b
-[^21]: RS 0.632.20, All. 1A.1
-[^22]: RS 0.632.20, All. 1A.13
-[^23]: Resta inteso che le consultazioni tenute in conformità con il paragrafo 4 non pregiudicano i diritti e gli obblighi delle Parti sanciti nel capitolo 10 o nell’Intesa sulla composizione delle controversie dell’OMC.
-[^24]: RS 0.632.20, All. 1A.1
-[^25]: RS 0.632.20, All. 1A.8
-[^26]: RS 0.632.20, All. 1A.1
+[^14]: RS 0.632.20, All. 1A.4
+[^15]: Resta inteso che le consultazioni tenute in conformità con il paragrafo 3 non pregiudicano i diritti e gli obblighi delle Parti sanciti al capitolo 10 o nell’Intesa sulla composizione delle controversie dell’OMC.
+[^16]: RS 0.632.20, All. 1A.6
+[^17]: Resta inteso che le consultazioni tenute in conformità con il paragrafo 3 non pregiudicano i diritti e gli obblighi delle Parti sanciti al capitolo 10 o nell’Intesa sulla composizione delle controversie dell’OMC.
+[^18]: RS 0.632.20, All. 1A.1
+[^19]: RS 0.632.20, All. 1A.1.b
+[^20]: RS 0.632.20, All. 1A.1
+[^21]: RS 0.632.20, All. 1A.13
+[^22]: Resta inteso che le consultazioni tenute in conformità con il paragrafo 4 non pregiudicano i diritti e gli obblighi delle Parti sanciti nel capitolo 10 o nell’Intesa sulla composizione delle controversie dell’OMC.
+[^23]: RS 0.632.20, All. 1A.1
+[^24]: RS 0.632.20, All. 1A.8
+[^25]: RS 0.632.20, All. 1A.1
+[^26]: RS 0.632.20, All. 1A.14
 [^27]: RS 0.632.20, All. 1A.14
-[^28]: RS 0.632.20, All. 1A.14
+[^28]: RS 0.632.20, All. 1A.1
 [^29]: RS 0.632.20, All. 1A.1
 [^30]: RS 0.632.20, All. 1A.1
-[^31]: RS 0.632.20, All. 1A.1
-[^32]: RS 0.632.20, All. 1A.1.c
+[^31]: RS 0.632.20, All. 1A.1.c
+[^32]: RS 0.632.20, All. 1B
 [^33]: RS 0.632.20, All. 1B
 [^34]: RS 0.632.20, All. 1B
-[^35]: RS 0.632.20, All. 1B
-[^36]: Nel caso in cui non si fornisca o non si cerchi di fornire il servizio direttamente tramite una persona giuridica, bensì mediante altre forme di presenza commerciale come una filiale o un ufficio di rappresentanza, si deve comunque accordare al prestatore di servizi (ossia alla persona giuridica), mediante la suddetta presenza commerciale, il trattamento riservato ai prestatori di servizi in virtù del presente capitolo. Tale trattamento è esteso alla presenza commerciale che fornisce o cerca di fornire il servizio e non deve essere esteso ad altre parti facenti capo al prestatore di servizi al di fuori del territorio in cui è fornito o si cerca di fornire il servizio.
+[^35]: Nel caso in cui non si fornisca o non si cerchi di fornire il servizio direttamente tramite una persona giuridica, bensì mediante altre forme di presenza commerciale come una filiale o un ufficio di rappresentanza, si deve comunque accordare al prestatore di servizi (ossia alla persona giuridica), mediante la suddetta presenza commerciale, il trattamento riservato ai prestatori di servizi in virtù del presente capitolo. Tale trattamento è esteso alla presenza commerciale che fornisce o cerca di fornire il servizio e non deve essere esteso ad altre parti facenti capo al prestatore di servizi al di fuori del territorio in cui è fornito o si cerca di fornire il servizio.
+[^36]: RS 0.632.20, All. 1B
 [^37]: RS 0.632.20, All. 1B
-[^38]: RS 0.632.20, All. 1B
-[^39]: Salvo altrimenti specificato nell’elenco di esenzioni di una Parte conformemente all’Allegato X, per quanto concerne l’accesso al mercato, qualora il trasferimento di capitali oltre confine costituisca una parte essenziale del servizio prestato secondo la modalità di fornitura di cui al sottoparagrafo (2)(a) dell’articolo I del GATS, detta Parte è tenuta a consentire tale movimento di capitali. Salvo altrimenti specificato nell’elenco di esenzioni di una Parte conformemente all’Allegato X, per quanto concerne l’accesso al mercato, qualora il trasferimento di capitali oltre confine costituisca una parte essenziale del servizio prestato secondo la modalità di fornitura di cui al sottoparagrafo (2)(c) dell’articolo I del GATS, detta Parte è tenuta a consentire tale movimento di capitali verso la sua area.
-[^40]: Gli impegni specifici assunti a norma del presente articolo non vanno intesi come un obblighi a carico delle Parti di compensare eventuali svantaggi di tipo concorrenziale derivanti dal fatto che i servizi o i fornitori pertinenti siano stranieri.
-[^41]: RS 0.632.20, All. 1B
-[^42]: L’espressione «organizzazioni internazionali pertinenti» si riferisce a organismi internazionali ai quali le Parti possono aderire.
-[^43]: RS 0.632.20, All. 1B
-[^44]: Il semplice fatto di richiedere un visto per le persone fisiche di una Parte e non per quelle di un’altra Parte o di uno Stato non Parte del presente Accordo non va interpretato nel senso di annullare o compromettere i vantaggi derivanti dai termini del presente capitolo.
+[^38]: Salvo altrimenti specificato nell’elenco di esenzioni di una Parte conformemente all’Allegato X, per quanto concerne l’accesso al mercato, qualora il trasferimento di capitali oltre confine costituisca una parte essenziale del servizio prestato secondo la modalità di fornitura di cui al sottoparagrafo (2)(a) dell’articolo I del GATS, detta Parte è tenuta a consentire tale movimento di capitali. Salvo altrimenti specificato nell’elenco di esenzioni di una Parte conformemente all’Allegato X, per quanto concerne l’accesso al mercato, qualora il trasferimento di capitali oltre confine costituisca una parte essenziale del servizio prestato secondo la modalità di fornitura di cui al sottoparagrafo (2)(c) dell’articolo I del GATS, detta Parte è tenuta a consentire tale movimento di capitali verso la sua area.
+[^39]: Gli impegni specifici assunti a norma del presente articolo non vanno intesi come un obblighi a carico delle Parti di compensare eventuali svantaggi di tipo concorrenziale derivanti dal fatto che i servizi o i fornitori pertinenti siano stranieri.
+[^40]: RS 0.632.20, All. 1B
+[^41]: L’espressione «organizzazioni internazionali pertinenti» si riferisce a organismi internazionali ai quali le Parti possono aderire.
+[^42]: RS 0.632.20, All. 1B
+[^43]: Il semplice fatto di richiedere un visto per le persone fisiche di una Parte e non per quelle di un’altra Parte o di uno Stato non Parte del presente Accordo non va interpretato nel senso di annullare o compromettere i vantaggi derivanti dai termini del presente capitolo.
+[^44]: RS 0.632.20, All. 1B
 [^45]: RS 0.632.20, All. 1B
 [^46]: RS 0.632.20, All. 1B
-[^47]: RS 0.632.20, All. 1B
-[^48]: Resta inteso che le consultazioni tenute in conformità con il paragrafo 1 non pregiudicano i diritti e gli obblighi delle Parti sanciti nel capitolo 10 o nell’Intesa sulla composizione delle controversie dell’OMC.
-[^49]: RS 0.632.20, All. 1B
-[^50]: RS 0.979.1
+[^47]: Resta inteso che le consultazioni tenute in conformità con il paragrafo 1 non pregiudicano i diritti e gli obblighi delle Parti sanciti nel capitolo 10 o nell’Intesa sulla composizione delle controversie dell’OMC.
+[^48]: RS 0.632.20, All. 1B
+[^49]: RS 0.979.1
+[^50]: RS 0.632.20, All. 1B
 [^51]: RS 0.632.20, All. 1B
-[^52]: RS 0.632.20, All. 1B
-[^53]: Resta inteso che qualsiasi meccanismo di composizione delle controversie in un accordo di protezione degli investimenti di cui uno o più Stati dell’AELS sono Parti non è applicabile a presunte violazioni del presente capitolo.
-[^54]: Questo Allegato si applica a Hong Kong, Cina, all’Islanda, al Liechtenstein e alla Svizzera, ma non alla Norvegia.
-[^55]: Resta inteso che nessuna disposizione del presente capitolo va intesa nel senso di imporre un obbligo concernente le questioni relative alla protezione degli investimenti, tra cui la protezione contro l’espropriazione, la protezione e la sicurezza integrali o altri aspetti correlati.
-[^56]: Resta inteso che i servizi espressamente esclusi dal campo di applicazione del capitolo 3 non rientrano in quello del presente capitolo.
-[^57]: Resta inteso che qualsiasi meccanismo di composizione delle controversie previsto da un accordo di protezione degli investimenti di cui uno o più Stati dell’AELS sono Parti non è applicabile a presunte violazioni del presente capitolo.
-[^58]: Resta inteso che le consultazioni tenute in conformità con il paragrafo 4 non pregiudicano i diritti e gli obblighi delle Parti sanciti nel capitolo 10 o nell’Intesa sulla composizione delle controversie dell’OMC.
-[^59]: RS 0.979.1
+[^52]: Resta inteso che qualsiasi meccanismo di composizione delle controversie in un accordo di protezione degli investimenti di cui uno o più Stati dell’AELS sono Parti non è applicabile a presunte violazioni del presente capitolo.
+[^53]: Questo Allegato si applica a Hong Kong, Cina, all’Islanda, al Liechtenstein e alla Svizzera, ma non alla Norvegia.
+[^54]: Resta inteso che nessuna disposizione del presente capitolo va intesa nel senso di imporre un obbligo concernente le questioni relative alla protezione degli investimenti, tra cui la protezione contro l’espropriazione, la protezione e la sicurezza integrali o altri aspetti correlati.
+[^55]: Resta inteso che i servizi espressamente esclusi dal campo di applicazione del capitolo 3 non rientrano in quello del presente capitolo.
+[^56]: Resta inteso che qualsiasi meccanismo di composizione delle controversie previsto da un accordo di protezione degli investimenti di cui uno o più Stati dell’AELS sono Parti non è applicabile a presunte violazioni del presente capitolo.
+[^57]: Resta inteso che le consultazioni tenute in conformità con il paragrafo 4 non pregiudicano i diritti e gli obblighi delle Parti sanciti nel capitolo 10 o nell’Intesa sulla composizione delle controversie dell’OMC.
+[^58]: RS 0.979.1
+[^59]: RS 0.632.20, All. 1B
 [^60]: RS 0.632.20, All. 1B
-[^61]: RS 0.632.20, All. 1B
-[^62]: Ai fini del presente capitolo fa stato l’interpretazione di «cittadini» enunciata nella nota a piè di pagina 1 dell’Accordo TRIPS.
-[^63]: RS 0.632.20, All. 1C
-[^64]: Ad esempio i beni e i servizi prodotti o forniti secondo determinati principi quali quello del commercio equo ed etico.
-[^65]: Nel presente capitolo, i termini «Parte», «Parte alla controversia», «Parte che sporge reclamo» e «Parte contro cui è sporto reclamo» possono denotare una o più Parti.
-[^66]: RS 0.632.20, All. 2
-[^67]: RS 0.632.31
-[^68]: Questi All. e Prot. sono disponibili solo in inglese e possono essere consultati sul sito Internet dell’EFTA, all’indirizzo seguente: www.efta.int/free-trade/free-trade-agreements/hong-kong.aspx
+[^61]: Ai fini del presente capitolo fa stato l’interpretazione di «cittadini» enunciata nella nota a piè di pagina 1 dell’Accordo TRIPS.
+[^62]: RS 0.632.20, All. 1C
+[^63]: Ad esempio i beni e i servizi prodotti o forniti secondo determinati principi quali quello del commercio equo ed etico.
+[^64]: Nel presente capitolo, i termini «Parte», «Parte alla controversia», «Parte che sporge reclamo» e «Parte contro cui è sporto reclamo» possono denotare una o più Parti.
+[^65]: RS 0.632.20, All. 2
+[^66]: RS 0.632.31

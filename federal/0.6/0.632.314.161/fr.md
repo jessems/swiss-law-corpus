@@ -4,8 +4,8 @@ sr: "0.632.314.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/597"
 title: "Accord du 21 juin 2011 de libre-échange entre les Etats de l'AELE et Hong Kong, Chine (avec annexes)"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/597/20121001/fr/xml/fedlex-data-admin-ch-eli-cc-2012-597-20121001-fr-xml-1.xml"
+version: "2017-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/597/20171031/fr/xml/fedlex-data-admin-ch-eli-cc-2012-597-20171031-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,25 +13,25 @@ format: "akn"
 
 RO **2012** 5191; FF **2011**7241
 
-Traduction*[^1]*
+Traduction
 
-Accord<br>de libre-échange entre les Etats de l’AELE et <br>Hong Kong, Chine
+Accord<br>de libre-échange entre les États de l’AELE et <br>Hong Kong, Chine
 
 Conclu à Schaan le 21 juin 2011
 
-Approuvé par l’Assemblée fédérale le 16 mars 2012[^2]
+Approuvé par l’Assemblée fédérale le 16 mars 2012[^1]
 
 Instrument de ratification déposé par la Suisse le 17 juillet 2012
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> octobre 2012
 
-(Etat le 1<sup>er</sup> octobre 2012)
+(Etat le 31 octobre 2017)
 
 Préambule
 
 L’Islande, la Principauté de Liechtenstein, le Royaume de Norvège,<br>la Confédération suisse
 
-(ci-après dénommés «Etats de l’AELE»),
+(ci-après dénommés «États de l’AELE»),
 
 d’une part,
 
@@ -43,29 +43,29 @@ d’autre part,
 
 ci-après dénommés individuellement «Partie» ou collectivement «Parties»:
 
-reconnaissant leur vœu commun de renforcer les liens entre les Etats de l’AELE, d’une part, et Hong Kong, Chine, d’autre part, en établissant des relations étroites et durables en matière de commerce et d’investissement;
+reconnaissant leur vœu commun de renforcer les liens entre les États de l’AELE, d’une part, et Hong Kong, Chine, d’autre part, en établissant des relations étroites et durables en matière de commerce et d’investissement,
 
-réaffirmant leur attachement à la démocratie, à l’Etat de droit, aux droits de l’homme, ainsi qu’aux libertés politiques et économiques fondamentales, conformément à leurs obligations découlant du droit international, y compris les principes et les objectifs fixés par la Charte des Nations Unies[^3] et la Déclaration universelle des droits de l’homme;
+réaffirmant leur attachement à la démocratie, à l’État de droit, aux droits de l’homme, ainsi qu’aux libertés politiques et économiques fondamentales, conformément à leurs obligations découlant du droit international, y compris les principes et les objectifs fixés par la Charte des Nations Unies[^2] et la Déclaration universelle des droits de l’homme,
 
-réaffirmant leur engagement en faveur du développement durable et reconnaissant l’interdépendance et les synergies entre les politiques commerciale, environnementale et du travail à cet égard;
+réaffirmant leur engagement en faveur du développement durable et reconnaissant l’interdépendance et les synergies entre les politiques commerciale, environnementale et du travail à cet égard,
 
-rappelant leurs droits et obligations en vertu des accords multilatéraux de protection de l’environnement qui leur sont applicables et le respect des droits et des principes fondamentaux des travailleurs, y compris les principes inscrits dans les conventions pertinentes de l’Organisation internationale du travail (OIT) qui leur sont applicables[^4];
+rappelant leurs droits et obligations en vertu des accords multilatéraux de protection de l’environnement qui leur sont applicables et le respect des droits et des principes fondamentaux des travailleurs, y compris les principes inscrits dans les conventions pertinentes de l’Organisation internationale du travail (OIT) qui leur sont applicables[^3],
 
-entendant créer de nouveaux emplois, améliorer le niveau et la qualité de vie de leur population en libéralisant les échanges commerciaux et en accroissant la protection de la santé et de la sécurité, ainsi que la protection de l’environnement;
+entendant créer de nouveaux emplois, améliorer le niveau et la qualité de vie de leur population en libéralisant les échanges commerciaux et en accroissant la protection de la santé et de la sécurité, ainsi que la protection de l’environnement,
 
-désireux de créer des conditions favorables au développement et à la diversification des échanges commerciaux entre eux et à la promotion de leur coopération commerciale et économique dans des domaines d’intérêt commun, en se fondant sur l’égalité, le bénéfice mutuel, la non-discrimination et le droit international;
+désireux de créer des conditions favorables au développement et à la diversification des échanges commerciaux entre eux et à la promotion de leur coopération commerciale et économique dans des domaines d’intérêt commun, en se fondant sur l’égalité, le bénéfice mutuel, la non-discrimination et le droit international,
 
-reconnaissant l’importance de la facilitation des échanges pour la promotion de procédures efficaces et transparentes afin de réduire les coûts et d’améliorer la prévisibilité pour les communautés commerciales des Parties;
+reconnaissant l’importance de la facilitation des échanges pour la promotion de procédures efficaces et transparentes afin de réduire les coûts et d’améliorer la prévisibilité pour les communautés commerciales des Parties,
 
-déterminés à promouvoir et à renforcer davantage le système commercial multilatéral, sur la base de leurs droits et obligations respectifs découlant de l’Accord de Marrakech instituant l’Organisation mondiale du commerce[^5] (ci-après dénommé «Accord sur l’OMC») et des autres accords négociés dans ce cadre, contribuant ainsi à l’expansion et au développement harmonieux du commerce mondial;
+déterminés à promouvoir et à renforcer davantage le système commercial multilatéral, sur la base de leurs droits et obligations respectifs découlant de l’Accord de Marrakech instituant l’Organisation mondiale du commerce[^4] (ci-après dénommé «Accord sur l’OMC») et des autres accords négociés dans ce cadre, contribuant ainsi à l’expansion et au développement harmonieux du commerce mondial,
 
-déterminés à mettre le présent Accord en œuvre dans l’intention de préserver et de protéger l’environnement par le biais d’une saine gestion environnementale et de promouvoir une utilisation optimale des ressources naturelles mondiales conforme au principe du développement durable;
+déterminés à mettre le présent Accord en œuvre dans l’intention de préserver et de protéger l’environnement par le biais d’une saine gestion environnementale et de promouvoir une utilisation optimale des ressources naturelles mondiales conforme au principe du développement durable,
 
-affirmant leur attachement à prévenir et à combattre la corruption dans les échanges et les investissements internationaux et à promouvoir les principes de transparence et de bonne gouvernance;
+affirmant leur attachement à prévenir et à combattre la corruption dans les échanges et les investissements internationaux et à promouvoir les principes de transparence et de bonne gouvernance,
 
-reconnaissant l’importance que revêtent une bonne gouvernance d’entreprise et la responsabilité sociale des entreprises s’agissant du développement durable et affirmant leur volonté d’encourager les entreprises à tenir compte des normes et des principes internationalement reconnus, lorsque c’est indiqué;
+reconnaissant l’importance que revêtent une bonne gouvernance d’entreprise et la responsabilité sociale des entreprises s’agissant du développement durable et affirmant leur volonté d’encourager les entreprises à tenir compte des normes et des principes internationalement reconnus, lorsque c’est indiqué,
 
-convaincus que le présent Accord renforcera la compétitivité de leurs entreprises sur les marchés mondiaux et qu’il créera des conditions encourageant entre eux les relations dans les domaines de l’économie, du commerce et des investissements;
+convaincus que le présent Accord renforcera la compétitivité de leurs entreprises sur les marchés mondiaux et qu’il créera des conditions encourageant entre eux les relations dans les domaines de l’économie, du commerce et des investissements,
 
 ont décidé, dans l’intention de poursuivre les objectifs mentionnés ci-dessus, <br>de conclure l’accord de libre-échange suivant (ci-après dénommé «le présent Accord»):
 
@@ -73,14 +73,14 @@ ont décidé, dans l’intention de poursuivre les objectifs mentionnés ci-dess
 
 ###### Art. 1.1 Objectifs
 
-<sup>1.</sup> Par le présent Accord et les accords complémentaires sur l’agriculture, conclus simultanément par chaque Etat de l’AELE avec Hong Kong, Chine, les Parties établissent une zone de libre-échange.
+<sup>1.</sup> Par le présent Accord et les accords complémentaires sur l’agriculture, conclus simultanément par chaque État de l’AELE avec Hong Kong, Chine, les Parties établissent une zone de libre-échange.
 
 <sup>2.</sup>
 
 Les objectifs du présent Accord sont les suivants:
 
-- (a) réaliser la libéralisation du commerce des marchandises, conformément à l’art. XXIV de l’Accord général sur les tarifs douaniers et le commerce[^6] (ci‑après dénommé «GATT 1994»);
-- (b) réaliser la libéralisation des échanges de services, en conformité avec l’art. V de l’Accord général sur le commerce des services[^7] (ci-après dénommé «AGCS»);
+- (a) réaliser la libéralisation du commerce des marchandises, conformément à l’art. XXIV de l’Accord général sur les tarifs douaniers et le commerce[^5] (ci‑après dénommé «GATT 1994»);
+- (b) réaliser la libéralisation des échanges de services, en conformité avec l’art. V de l’Accord général sur le commerce des services[^6] (ci-après dénommé «AGCS»);
 - (c) accroître les possibilités d’investissement mutuelles;
 - (d) faciliter et intensifier les échanges de marchandises et de services;
 - (e) garantir une protection adéquate et effective des droits de propriété intellectuelle, conformément aux normes internationales applicables aux Parties;
@@ -96,7 +96,7 @@ Les objectifs du présent Accord sont les suivants:
 Sauf indication contraire spécifiée dans l’annexe IV, le présent Accord s’applique:
 
 - (a)
-  s’agissant d’un Etat de l’AELE:
+  s’agissant d’un État de l’AELE:
   - (i) à son territoire terrestre, à ses eaux intérieures, à ses eaux territoriales, ainsi qu’à l’espace aérien qui les surplombe, conformément au droit international, et
   - (ii) au-delà des eaux territoriales, en ce qui concerne les mesures prises par une Partie dans l’exercice de ses droits souverains ou de sa juridiction, conformément au droit international;
 - (b) s’agissant de Hong Kong, Chine: exclusivement aux terres et aux eaux comprises à l’intérieur des limites de la Région Administrative Spéciale de Hong Kong, y compris l’île de Hong Kong, Kowloon, les Nouveaux Territoires et les eaux de Hong Kong.
@@ -105,15 +105,15 @@ Sauf indication contraire spécifiée dans l’annexe IV, le présent Accord s�
 
 ###### Art. 1.3 Relations économiques et commerciales régies par le présent accord
 
-<sup>1.</sup> Le présent Accord s’applique aux relations commerciales entre chacun des Etats de l’AELE, d’une part, et Hong Kong, Chine, d’autre part, mais ne s’applique pas aux relations commerciales entre les différents Etats de l’AELE, sauf disposition contraire du présent accord.
+<sup>1.</sup> Le présent Accord s’applique aux relations commerciales entre chacun des États de l’AELE, d’une part, et Hong Kong, Chine, d’autre part, mais ne s’applique pas aux relations commerciales entre les différents États de l’AELE, sauf disposition contraire du présent accord.
 
-<sup>2.</sup> En vertu de l’union douanière établie entre la Suisse et la Principauté de Liechtenstein par le traité du 29 mars 1923[^8], la Suisse représente la Principauté de Liechtenstein pour toutes les questions couvertes par ce traité.
+<sup>2.</sup> En vertu de l’union douanière établie entre la Suisse et la Principauté de Liechtenstein par le traité du 29 mars 1923[^7], la Suisse représente la Principauté de Liechtenstein pour toutes les questions couvertes par ce traité.
 
 ###### Art. 1.4 Relations avec d’autres accords internationaux
 
 <sup>1.</sup> Les Parties confirment leurs droits et obligations découlant de l’Accord sur l’OMC et des autres accords négociés sous ses auspices auxquels elles sont parties, ainsi que de tout autre accord international auxquels elles sont parties ou qui sont applicables à une Partie. Si une Partie estime qu’il y a une incohérence entre le présent Accord et tout autre accord international auquel elle est partie ou qui s’applique à une Partie, les Parties engagent immédiatement des consultations en vue de trouver une solution mutuellement satisfaisante, conformément aux règles coutumières du droit international public.
 
-<sup>2.</sup> Si une Partie estime que le maintien ou la constitution, par une autre Partie, d’unions douanières, de zones de libre-échange, d’arrangements relatifs au commerce frontalier ou d’autres accords préférentiels porte atteinte au régime des relations commerciales instauré par le présent accord, elle peut demander à engager des consultations avec la Partie en question. Cette dernière ménage une possibilité adéquate de mener des consultations avec la Partie requérante[^9].
+<sup>2.</sup> Si une Partie estime que le maintien ou la constitution, par une autre Partie, d’unions douanières, de zones de libre-échange, d’arrangements relatifs au commerce frontalier ou d’autres accords préférentiels porte atteinte au régime des relations commerciales instauré par le présent accord, elle peut demander à engager des consultations avec la Partie en question. Cette dernière ménage une possibilité adéquate de mener des consultations avec la Partie requérante[^8].
 
 ###### Art. 1.5 Gouvernements régionaux et locaux
 
@@ -131,7 +131,7 @@ Chaque Partie prend toutes les mesures possibles afin de garantir que les obliga
 
 ###### Art. 1.7 Confidentialité
 
-Lorsqu’une Partie fournit des informations à une autre Partie conformément au présent Accord et qu’elle qualifie ces informations de confidentielles[^10], la Partie destinataire des informations les traite de manière confidentielle conformément à son droit et à ses pratiques nationaux. Ces informations ne sont utilisées que pour les fins auxquelles elles ont été fournies et ne sont pas rendues publiques sans la permission écrite expresse de la Partie fournissant les informations.
+Lorsqu’une Partie fournit des informations à une autre Partie conformément au présent Accord et qu’elle qualifie ces informations de confidentielles[^9], la Partie destinataire des informations les traite de manière confidentielle conformément à son droit et à ses pratiques nationaux. Ces informations ne sont utilisées que pour les fins auxquelles elles ont été fournies et ne sont pas rendues publiques sans la permission écrite expresse de la Partie fournissant les informations.
 
 # Chapitre 2 Commerce des marchandises
 
@@ -141,11 +141,11 @@ Lorsqu’une Partie fournit des informations à une autre Partie conformément a
 
 Le présent chapitre s’applique aux produits suivants faisant l’objet d’un commerce entre les Parties:
 
-- (a) les produits couverts par les chap. 25 à 97 du Système harmonisé de désignation et de codification des marchandises[^11] (SH), à l’exclusion des produits énumérés à l’annexe I;
+- (a) les produits couverts par les chap. 25 à 97 du Système harmonisé de désignation et de codification des marchandises[^10] (SH), à l’exclusion des produits énumérés à l’annexe I;
 - (b) les produits agricoles transformés figurant à l’annexe II, compte dûment tenu des arrangements prévus par cette annexe; et
 - (c) le poisson et les autres produits de la mer qui figurent à l’annexe III.
 
-<sup>2.</sup> Hong Kong, Chine et chaque Etat de l’AELE ont conclu bilatéralement des accords sur le commerce des produits agricoles. Ces accords font partie des instruments établissant une zone de libre-échange entre les Etats de l’AELE et Hong Kong, Chine.
+<sup>2.</sup> Hong Kong, Chine et chaque État de l’AELE ont conclu bilatéralement des accords sur le commerce des produits agricoles. Ces accords font partie des instruments établissant une zone de libre-échange entre les États de l’AELE et Hong Kong, Chine.
 
 ###### Art. 2.2 Règles d’origine
 
@@ -153,37 +153,37 @@ Les dispositions relatives aux règles d’origine et aux méthodes de coopérat
 
 ###### Art. 2.3 Suppression des droits de douane
 
-<sup>1.</sup> Dès l’entrée en vigueur du présent accord, les Parties suppriment tous les droits de douane sur les importations et les exportations des produits originaires d’un Etat de l’AELE ou de Hong Kong, Chine couverts par l’art. 2.1, al. 1. Elles n’introduisent aucun nouveau droit de douane.
+<sup>1.</sup> Dès l’entrée en vigueur du présent accord, les Parties suppriment tous les droits de douane sur les importations et les exportations des produits originaires d’un État de l’AELE ou de Hong Kong, Chine couverts par l’art. 2.1, al. 1. Elles n’introduisent aucun nouveau droit de douane.
 
-<sup>2.</sup> Les droits de douane comprennent tout droit ou taxe, de quelque nature que ce soit, se rapportant à l’importation ou à l’exportation d’un produit, y compris toute forme de surtaxe ou de surcoût se rapportant à une telle importation ou exportation, à l’exception d’une taxe imposée couverte par les art. III et VIII du GATT 1994[^12].
+<sup>2.</sup> Les droits de douane comprennent tout droit ou taxe, de quelque nature que ce soit, se rapportant à l’importation ou à l’exportation d’un produit, y compris toute forme de surtaxe ou de surcoût se rapportant à une telle importation ou exportation, à l’exception d’une taxe imposée couverte par les art. III et VIII du GATT 1994[^11].
 
 ###### Art. 2.4 Restrictions à l’importation et à l’exportation
 
-Les droits et obligations des Parties concernant les restrictions à l’exportation et à l’importation sont régis par l’art. XI du GATT 1994[^13], qui est incorporé *mutatis mutandis* au présent Accord et en fait partie intégrante.
+Les droits et obligations des Parties concernant les restrictions à l’exportation et à l’importation sont régis par l’art. XI du GATT 1994[^12], qui est incorporé *mutatis mutandis* au présent Accord et en fait partie intégrante.
 
 ###### Art. 2.5 Imposition et réglementations intérieures
 
-<sup>1.</sup> Les Parties s’engagent à appliquer toute taxe intérieure ou autre mesure ou réglementation en conformité avec l’art. III du GATT 1994[^14].
+<sup>1.</sup> Les Parties s’engagent à appliquer toute taxe intérieure ou autre mesure ou réglementation en conformité avec l’art. III du GATT 1994[^13].
 
 <sup>2.</sup> Les exportateurs ne peuvent pas, pour les produits exportés vers l’une des Parties, bénéficier d’une remise des taxes indirectes dépassant le montant des taxes indirectes qui ont frappé ces produits.
 
 ###### Art. 2.6 Mesures sanitaires et phytosanitaires
 
-<sup>1.</sup> Les droits et obligations des Parties quant aux mesures sanitaires et phytosanitaires sont régis par l’Accord de l’OMC sur l’application des mesures sanitaires et phytosanitaires[^15] (ci-après dénommé l’«Accord SPS»).
+<sup>1.</sup> Les droits et obligations des Parties quant aux mesures sanitaires et phytosanitaires sont régis par l’Accord de l’OMC sur l’application des mesures sanitaires et phytosanitaires[^14] (ci-après dénommé l’«Accord SPS»).
 
 <sup>2.</sup> Les Parties renforcent leur coopération dans le domaine des mesures sanitaires et phytosanitaires en vue d’accroître la compréhension mutuelle de leurs systèmes respectifs et de faciliter l’accès à leurs marchés respectifs.
 
-<sup>3.</sup> Sans préjudice de l’al. 1, les Parties conviennent de tenir des consultations *ad hoc* si une Partie estime qu’une autre Partie a pris des mesures qui risquent de créer, ou qui ont déjà créé, un obstacle au commerce, afin de trouver une solution appropriée en conformité avec l’Accord SPS. Ces consultations peuvent être menées en personne ou par vidéoconférence, téléconférence ou toute autre méthode convenue. Le Comité mixte institué en vertu de l’art. 9.1 (ci-après dénommé «Comité mixte») est informé de l’ouverture et des résultats de telles consultations[^16].
+<sup>3.</sup> Sans préjudice de l’al. 1, les Parties conviennent de tenir des consultations *ad hoc* si une Partie estime qu’une autre Partie a pris des mesures qui risquent de créer, ou qui ont déjà créé, un obstacle au commerce, afin de trouver une solution appropriée en conformité avec l’Accord SPS. Ces consultations peuvent être menées en personne ou par vidéoconférence, téléconférence ou toute autre méthode convenue. Le Comité mixte institué en vertu de l’art. 9.1 (ci-après dénommé «Comité mixte») est informé de l’ouverture et des résultats de telles consultations[^15].
 
 <sup>4.</sup> Les Parties échangent les noms et adresses de points de contact désignés pour les affaires relevant du domaine des mesures sanitaires et phytosanitaires, afin de faciliter la communication et l’échange d’informations.
 
 ###### Art. 2.7 Réglementations techniques
 
-<sup>1.</sup> Les droits et obligations des Parties en matière de réglementations techniques, de normes et de procédures d’évaluation de la conformité, sont régis par l’Accord de l’OMC sur les obstacles techniques au commerce[^17] (ci-après dénommé l’«Accord OTC»).
+<sup>1.</sup> Les droits et obligations des Parties en matière de réglementations techniques, de normes et de procédures d’évaluation de la conformité, sont régis par l’Accord de l’OMC sur les obstacles techniques au commerce[^16] (ci-après dénommé l’«Accord OTC»).
 
 <sup>2.</sup> Les Parties renforcent leur coopération en matière de réglementations techniques, de normes et de procédures d’évaluation de la conformité en vue d’accroître la compréhension mutuelle de leurs systèmes respectifs et de faciliter l’accès à leurs marchés respectifs.
 
-<sup>3.</sup> Sans préjudice de l’al. 1, les Parties conviennent de tenir des consultations *ad hoc* si une Partie estime qu’une autre Partie a pris des mesures qui risquent de créer, ou qui ont déjà créé, un obstacle au commerce, afin de trouver une solution appropriée en conformité avec l’Accord OTC. Ces consultations peuvent être menées en personne ou par vidéoconférence, téléconférence ou toute autre méthode convenue. Le Comité mixte est informé de l’ouverture et des résultats de telles consultations[^18].
+<sup>3.</sup> Sans préjudice de l’al. 1, les Parties conviennent de tenir des consultations *ad hoc* si une Partie estime qu’une autre Partie a pris des mesures qui risquent de créer, ou qui ont déjà créé, un obstacle au commerce, afin de trouver une solution appropriée en conformité avec l’Accord OTC. Ces consultations peuvent être menées en personne ou par vidéoconférence, téléconférence ou toute autre méthode convenue. Le Comité mixte est informé de l’ouverture et des résultats de telles consultations[^17].
 
 <sup>4.</sup> Les Parties échangent les noms et adresses de points de contact pour les affaires relevant des obstacles techniques au commerce, afin de faciliter la communication et l’échange d’informations.
 
@@ -197,29 +197,29 @@ Les Parties veillent à faciliter le commerce conformément aux dispositions pr�
 
 <sup>2.</sup> Le mandat du sous-comité figure à l’annexe VI.
 
-###### Art. 2.10 Entreprises commerciales d’Etat
+###### Art. 2.10 Entreprises commerciales d’État
 
-Les droits et obligations des Parties quant aux entreprises commerciales d’Etat sont régis par l’art. XVII du GATT 1994[^19] et le Mémorandum d’accord sur l’interprétation de l’art. XVII du GATT 1994[^20], qui sont incorporés *mutatis mutandis* au présent Accord et en font partie intégrante.
+Les droits et obligations des Parties quant aux entreprises commerciales d’État sont régis par l’art. XVII du GATT 1994[^18] et le Mémorandum d’accord sur l’interprétation de l’art. XVII du GATT 1994[^19], qui sont incorporés *mutatis mutandis* au présent Accord et en font partie intégrante.
 
 ###### Art. 2.11 Subventions et mesures compensatoires
 
-<sup>1.</sup> Hong Kong, Chine et la Norvège n’appliquent pas de mesures compensatoires prévues à l’art. VI du GATT 1994[^21] et à la partie V de l’Accord de l’OMC sur les subventions et les mesures compensatoires[^22] (ci-après dénommé «Accord SMC») aux produits originaires d’une Partie mentionnée au présent alinéa.
+<sup>1.</sup> Hong Kong, Chine et la Norvège n’appliquent pas de mesures compensatoires prévues à l’art. VI du GATT 1994[^20] et à la partie V de l’Accord de l’OMC sur les subventions et les mesures compensatoires[^21] (ci-après dénommé «Accord SMC») aux produits originaires d’une Partie mentionnée au présent alinéa.
 
 <sup>2.</sup> Sous réserve des dispositions de l’al. 1, les droits et les obligations de Hong Kong, Chine et de la Norvège s’agissant des subventions sont régis par l’art. XVI du GATT 1994 et l’Accord SMC.
 
 <sup>3.</sup> Les droits et obligations de Hong Kong, Chine, de la Suisse, du Liechtenstein et de l’Islande concernant les subventions et les mesures compensatoires relatives à des produits originaires d’une Partie citée dans le présent alinéa sont régis par les art. VI et XVI du GATT 1994 et par l’accord SMC, sous réserve des dispositions prévues aux al. 4 et 5.
 
-<sup>4.</sup> Avant d’engager une enquête visant à déterminer l’existence, le degré et l’impact de toute subvention alléguée dans une autre Partie, conformément à l’art. 11 de l’Accord SMC, une Partie citée à l’al. 3 le notifie par écrit à la Partie dont les marchandises seront soumises à l’enquête et elle ménage une période de 45 jours, ou plus, si les Parties en conviennent ainsi, pour mener des consultations afin de trouver une solution mutuellement acceptable[^23].
+<sup>4.</sup> Avant d’engager une enquête visant à déterminer l’existence, le degré et l’impact de toute subvention alléguée dans une autre Partie, conformément à l’art. 11 de l’Accord SMC, une Partie citée à l’al. 3 le notifie par écrit à la Partie dont les marchandises seront soumises à l’enquête et elle ménage une période de 45 jours, ou plus, si les Parties en conviennent ainsi, pour mener des consultations afin de trouver une solution mutuellement acceptable[^22].
 
 <sup>5.</sup> Une enquête visée à l’al. 4 est engagée uniquement lorsque les producteurs nationaux soutenant expressément une demande conforme à l’art. 11 de l’Accord SMC produisent au moins 50 % de la production nationale totale de produits similaires.
 
 ###### Art. 2.12 Mesures antidumping
 
-Aucune Partie n’applique de mesures antidumping telles que prévues à l’art. VI du GATT 1994[^24] et dans l’Accord de l’OMC sur la mise en œuvre de l’art. VI du GATT 1994[^25], en relation avec des produits originaires d’une autre Partie.
+Aucune Partie n’applique de mesures antidumping telles que prévues à l’art. VI du GATT 1994[^23] et dans l’Accord de l’OMC sur la mise en œuvre de l’art. VI du GATT 1994[^24], en relation avec des produits originaires d’une autre Partie.
 
 ###### Art. 2.13 Mesures de sauvegarde générales
 
-<sup>1.</sup> Hong Kong, Chine et la Norvège n’engagent ni n’appliquent de mesures de sauvegarde prévues à l’art. XIX du GATT 1994[^26] et dans l’Accord de l’OMC sur les sauvegardes[^27] (ci-après dénommé «Accord sur les sauvegardes») en relation avec des produits originaires d’une Partie mentionnée dans le présent alinéa.
+<sup>1.</sup> Hong Kong, Chine et la Norvège n’engagent ni n’appliquent de mesures de sauvegarde prévues à l’art. XIX du GATT 1994[^25] et dans l’Accord de l’OMC sur les sauvegardes[^26] (ci-après dénommé «Accord sur les sauvegardes») en relation avec des produits originaires d’une Partie mentionnée dans le présent alinéa.
 
 <sup>2.</sup> Les droits et les obligations de Hong Kong, Chine, de la Suisse, du Liechtenstein et de l’Islande s’agissant des mesures de sauvegarde générales en relation avec les produits originaires d’une Partie mentionnée dans le présent alinéa sont régis par l’art. XIX du GATT 1994 et l’Accord sur les sauvegardes. Lorsqu’elle prend des mesures de sauvegarde générales, une Partie, conformément à ses engagements au titre des accords de l’OMC, exclut les importations d’un produit originaire d’une Partie mentionnée dans le présent alinéa, en particulier lorsque ces importations, en elles-mêmes et à elles seules, ne causent pas ou ne menacent pas de causer un dommage grave.
 
@@ -227,7 +227,7 @@ Aucune Partie n’applique de mesures antidumping telles que prévues à l’art
 
 <sup>1.</sup> Si la réduction ou l’élimination d’un droit de douane prévue par le présent Accord entraîne des importations d’un quelconque produit originaire de Hong Kong, Chine, de Suisse ou d’Islande sur le territoire d’une autre Partie visée par le présent alinéa en quantités tellement accrues, dans l’absolu ou par rapport à la production nationale, et ce dans des conditions telles que cela constitue une cause substantielle ou une menace de dommage grave pour la branche de production nationale qui produit ces mêmes marchandises ou des produits directement concurrents sur le territoire de la Partie importatrice, celle-ci peut prendre des mesures de sauvegarde bilatérales dans les proportions minimales requises pour remédier au dommage ou pour le prévenir, sous réserve des conditions fixées aux al. 2 à 10.
 
-<sup>2.</sup> Des mesures de sauvegarde bilatérales sont prises uniquement lorsque la preuve est clairement fournie, sur la base d’une enquête conduite conformément aux procédures de l’Accord sur les sauvegardes[^28], que l’accroissement des importations a causé ou menace de causer un dommage grave.
+<sup>2.</sup> Des mesures de sauvegarde bilatérales sont prises uniquement lorsque la preuve est clairement fournie, sur la base d’une enquête conduite conformément aux procédures de l’Accord sur les sauvegardes[^27], que l’accroissement des importations a causé ou menace de causer un dommage grave.
 
 <sup>3.</sup> La Partie qui entend prendre une mesure de sauvegarde bilatérale au titre du présent article le notifie immédiatement, dans tous les cas avant de prendre la mesure, aux autres Parties citées à l’al. 1. La notification contient toutes les informations pertinentes, notamment la preuve d’un dommage grave ou de la menace d’un tel dommage en raison de l’accroissement des importations, une description précise du produit concerné, la mesure proposée et la date proposée de son introduction, la durée probable de la mesure et le calendrier de son retrait progressif. Une Partie susceptible d’être affectée par la mesure de sauvegarde se voit simultanément offrir une compensation sous la forme d’une libéralisation du commerce substantiellement équivalente aux importations provenant de cette Partie.
 
@@ -242,29 +242,29 @@ Si les conditions visées à l’al. 1 sont remplies, la Partie importatrice peu
 
 <sup>6.</sup> Dans un délai de 30 jours à compter de la date de notification visée à l’al. 3, les Parties examinent l’information fournie en vertu de l’al. 3, afin de faciliter une résolution mutuellement acceptable de l’affaire. En l’absence d’une telle résolution, la Partie importatrice peut adopter une mesure de sauvegarde bilatérale selon l’al. 4 pour remédier au problème et, en l’absence de compensation mutuellement convenue, la Partie dont le produit est visé par la mesure de sauvegarde bilatérale peut prendre des mesures compensatoires. La mesure de sauvegarde et la mesure compensatoire sont immédiatement notifiées aux autres Parties énoncées à l’al. 1. Le choix de la mesure de sauvegarde bilatérale et de la mesure compensatoire porte prioritairement sur la mesure perturbant le moins le fonctionnement du présent accord. La mesure compensatoire consiste normalement en la suspension de concessions d’effet commercial équivalent en substance ou équivalentes en substance à la valeur des droits additionnels attendus de la mesure de sauvegarde bilatérale, en vertu du présent accord. La Partie qui prend une mesure compensatoire l’applique seulement pendant la période minimale nécessaire pour obtenir les effets commerciaux équivalents en substance et, quelles que soient les circonstances, au plus aussi longtemps que la mesure visée à l’al. 4 est appliquée.
 
-<sup>7.</sup> A l’expiration de la mesure, le taux du droit de douane est le taux qui aurait été appliqué en l’absence de la mesure.
+<sup>7.</sup> À l’expiration de la mesure, le taux du droit de douane est le taux qui aurait été appliqué en l’absence de la mesure.
 
 <sup>8.</sup> Si les circonstances sont critiques et qu’un délai entraînerait un dommage difficile à réparer, une Partie citée à l’al. 1 peut prendre une mesure de sauvegarde bilatérale provisoire, si elle peut apporter une preuve préliminaire claire démontrant que l’accroissement des importations constitue une cause substantielle de dommage grave ou de menace d’un tel dommage pour sa branche de production nationale. La Partie qui entend prendre une telle mesure le notifie immédiatement aux autres Parties citées à l’al. 1. Les procédures pertinentes prévues aux al. 2 à 6, y compris celles concernant les mesures compensatoires, sont engagées dans un délai de 30 jours à compter de la date de cette notification. Toute compensation est basée sur la période totale d’application de la mesure de sauvegarde bilatérale provisoire et de la mesure de sauvegarde bilatérale.
 
 <sup>9.</sup> Toute mesure de sauvegarde bilatérale provisoire expire au plus tard au terme d’une période de 200 jours. La période d’application d’une mesure de sauvegarde bilatérale provisoire, quelle qu’elle soit, est prise en compte dans la durée de la mesure visée à l’al. 4 et dans son extension prévue à l’al. 5. Toute augmentation tarifaire est remboursée dans les meilleurs délais si l’enquête décrite à l’al. 2 ne révèle pas que les conditions visées à l’al. 1 sont remplies.
 
-<sup>10.</sup> Cinq ans après la date d’entrée en vigueur du présent accord, les Parties citées à l’al. 1 réexaminent s’il est nécessaire de maintenir la possibilité de prendre des mesures de sauvegarde bilatérales entre elles. A l’issue du réexamen, les Parties peuvent, s’il y a consensus, notifier au Comité mixte que le présent article n’est plus applicable. Il cesse d’être applicable à la date spécifiée dans la notification.
+<sup>10.</sup> Cinq ans après la date d’entrée en vigueur du présent accord, les Parties citées à l’al. 1 réexaminent s’il est nécessaire de maintenir la possibilité de prendre des mesures de sauvegarde bilatérales entre elles. À l’issue du réexamen, les Parties peuvent, s’il y a consensus, notifier au Comité mixte que le présent article n’est plus applicable. Il cesse d’être applicable à la date spécifiée dans la notification.
 
 <sup>11.</sup> L’application simultanée, par une Partie, du présent article et de l’art. 2.13 à l’importation du même produit n’est pas autorisée.
 
 ###### Art. 2.15 Exceptions générales
 
-Les droits et obligations des Parties quant aux exceptions générales sont régis par l’art. XX du GATT 1994[^29], qui est incorporé *mutatis mutandis* au présent Accord et en fait partie intégrante.
+Les droits et obligations des Parties quant aux exceptions générales sont régis par l’art. XX du GATT 1994[^28], qui est incorporé *mutatis mutandis* au présent Accord et en fait partie intégrante.
 
 ###### Art. 2.16 Exceptions concernant la sécurité
 
-Les droits et obligations des Parties quant aux exceptions concernant la sécurité sont régis par l’art. XXI du GATT 1994[^30], qui est incorporé *mutatis mutandis* au présent Accord et en fait partie intégrante.
+Les droits et obligations des Parties quant aux exceptions concernant la sécurité sont régis par l’art. XXI du GATT 1994[^29], qui est incorporé *mutatis mutandis* au présent Accord et en fait partie intégrante.
 
 ###### Art. 2.17 Balance des paiements
 
 <sup>1.</sup> Les Parties s’efforcent d’éviter l’application de mesures restrictives liées à la balance des paiements.
 
-<sup>2.</sup> La Partie qui se trouve dans de graves difficultés de balance des paiements ou en est menacée de façon imminente, peut, conformément aux conditions fixées dans le GATT 1994[^31] et le Mémorandum d’accord sur les dispositions du GATT 1994 relatives à la balance des paiements[^32], adopter des mesures commerciales restrictives, pour autant qu’elles soient limitées dans le temps, non discriminatoires et ne dépassent pas ce qui est nécessaire pour remédier à la situation de balance des paiements.
+<sup>2.</sup> La Partie qui se trouve dans de graves difficultés de balance des paiements ou en est menacée de façon imminente, peut, conformément aux conditions fixées dans le GATT 1994[^30] et le Mémorandum d’accord sur les dispositions du GATT 1994 relatives à la balance des paiements[^31], adopter des mesures commerciales restrictives, pour autant qu’elles soient limitées dans le temps, non discriminatoires et ne dépassent pas ce qui est nécessaire pour remédier à la situation de balance des paiements.
 
 <sup>3.</sup> La Partie qui adopte une mesure au titre du présent article le notifie aux autres Parties dans les 14 jours suivant la prise de la mesure.
 
@@ -274,28 +274,28 @@ Les droits et obligations des Parties quant aux exceptions concernant la sécuri
 
 <sup>1.</sup> Le présent chapitre s’applique aux mesures des Parties qui affectent le commerce des services, prises aussi bien par des gouvernements et autorités centraux, régionaux ou locaux que par des organismes non gouvernementaux lorsqu’ils exercent des pouvoirs délégués par des gouvernements ou autorités centraux, régionaux ou locaux. Il s’applique à tous les secteurs des services.
 
-<sup>2.</sup> Sans préjudice de l’al. 1, s’agissant des services de transport aérien, le présent chapitre ne s’applique pas aux mesures qui affectent les droits de trafic aérien, quelle que soit la façon dont ils aient été accordés, ni aux mesures affectant les services directement liés à l’exercice des droits de trafic aérien, à l’exception des dispositions de l’al. 3 de l’Annexe de l’AGCS[^33] sur les services de transport aérien. Les définitions de l’al. 6 de l’Annexe de l’AGCS sur les services de transport aérien sont incorporées au présent chapitre et en font partie intégrante.
+<sup>2.</sup> Sans préjudice de l’al. 1, s’agissant des services de transport aérien, le présent chapitre ne s’applique pas aux mesures qui affectent les droits de trafic aérien, quelle que soit la façon dont ils aient été accordés, ni aux mesures affectant les services directement liés à l’exercice des droits de trafic aérien, à l’exception des dispositions de l’al. 3 de l’Annexe de l’AGCS[^32] sur les services de transport aérien. Les définitions de l’al. 6 de l’Annexe de l’AGCS sur les services de transport aérien sont incorporées au présent chapitre et en font partie intégrante.
 
 <sup>3.</sup> Les art. 3.4 à 3.6 ne s’appliquent pas aux lois, réglementations ou prescriptions régissant l’acquisition, par des organes gouvernementaux, de services achetés pour les besoins des pouvoirs publics, et non pour être revendus dans le commerce ou pour être utilisés dans la fourniture de services destinés à la vente dans le commerce.
 
 ###### Art. 3.2 Incorporation des dispositions de l’AGCS
 
-Lorsqu’une disposition du présent chapitre prévoit qu’une disposition de l’AGCS[^34] y est incorporée et fait partie intégrante du présent chapitre, les termes de la disposition de l’AGCS sont compris comme suit: le terme «Membre» s’entend de «Partie» et le terme «territoire» s’entend de «zone».
+Lorsqu’une disposition du présent chapitre prévoit qu’une disposition de l’AGCS[^33] y est incorporée et fait partie intégrante du présent chapitre, les termes de la disposition de l’AGCS sont compris comme suit: le terme «Membre» s’entend de «Partie» et le terme «territoire» s’entend de «zone».
 
 ###### Art. 3.3 Définitions
 
 Aux fins du présent chapitre:
 
 - (a)
-  les définitions suivantes de l’art. I de l’AGCS[^35] sont incorporées dans le présent chapitre et en font partie intégrante:
+  les définitions suivantes de l’art. I de l’AGCS[^34] sont incorporées dans le présent chapitre et en font partie intégrante:
   - (i) «commerce des services»,
   - (ii) «services», et
   - (iii) un «service fourni dans l’exercice du pouvoir gouvernemental»;
-- (b) l’expression «fournisseur de services» s’entend de toute personne qui fournit ou cherche à fournir un service[^36];
+- (b) l’expression «fournisseur de services» s’entend de toute personne qui fournit ou cherche à fournir un service[^35];
 - (c)
   l’expression «personne physique d’une autre Partie» s’entend:
-  - (i) s’agissant des Etats de l’AELE, d’un résident permanent de Hong Kong, Chine conformément à sa législation nationale, qui réside dans la zone de toute Partie;
-  - (ii) s’agissant de Hong Kong, Chine, d’une personne physique qui, conformément à la législation nationale d’un Etat de l’AELE, est un ressortissant ou un résident permanent de cet Etat de l’AELE et qui réside dans la zone de toute Partie;
+  - (i) s’agissant des États de l’AELE, d’un résident permanent de Hong Kong, Chine conformément à sa législation nationale, qui réside dans la zone de toute Partie;
+  - (ii) s’agissant de Hong Kong, Chine, d’une personne physique qui, conformément à la législation nationale d’un État de l’AELE, est un ressortissant ou un résident permanent de cet État de l’AELE et qui réside dans la zone de toute Partie;
 - (d)
   l’expression «personne morale d’une autre Partie» s’entend d’une personne morale:
   - (i)
@@ -323,7 +323,7 @@ Aux fins du présent chapitre:
 - (f)
   «zone» s’entend:
   - (i)
-    s’agissant d’un Etat de l’AELE:
+    s’agissant d’un État de l’AELE:
     - (A) de son territoire terrestre, de ses eaux intérieures, de ses eaux territoriales et de l’espace aérien qui les surplombe, conformément au droit international, et
     - (B) au-delà des eaux territoriales, en ce qui concerne les mesures prises par une Partie dans l’exercice de ses droits souverains ou de sa juridiction, conformément au droit international;
   - (ii) s’agissant de Hong Kong, Chine: exclusivement des terres et des eaux comprises à l’intérieur des limites de la Région Administrative Spéciale de Hong Kong, y compris l’île de Hong Kong, Kowloon, les Nouveaux Territoires et les eaux de Hong Kong;
@@ -331,7 +331,7 @@ Aux fins du présent chapitre:
 
 ###### Art. 3.4 Traitement de la nation la plus favorisée
 
-<sup>1.</sup> Sans préjudice des mesures prises conformément à l’art. VII de l’AGCS[^37] et sous réserve de l’art. 3.17, chaque Partie accordera immédiatement et sans condition, s’agissant de toutes les mesures visées par le présent chapitre, un traitement non moins favorable que celui qu’elle accorde aux services similaires et fournisseurs de services similaires de toute non-Partie au présent accord.
+<sup>1.</sup> Sans préjudice des mesures prises conformément à l’art. VII de l’AGCS[^36] et sous réserve de l’art. 3.17, chaque Partie accordera immédiatement et sans condition, s’agissant de toutes les mesures visées par le présent chapitre, un traitement non moins favorable que celui qu’elle accorde aux services similaires et fournisseurs de services similaires de toute non-Partie au présent accord.
 
 <sup>2.</sup> Les traitements accordés en vertu d’autres accords, existants ou futurs, conclus par l’une des Parties et notifiés aux termes de l’art. V ou de l’art. V<sup>bis</sup>de l’AGCS ne sont pas soumis à l’al. 1.
 
@@ -341,11 +341,11 @@ Aux fins du présent chapitre:
 
 ###### Art. 3.5 Accès aux marchés
 
-Sous réserve de l’art. 3.17, une Partie ne maintient ni n’adopte, que ce soit au niveau d’une subdivision régionale ou au niveau de l’ensemble de sa zone, aucune mesure visée à l’art. XVI, al. 2 (a) à (f), de l’AGCS[^38]<sup>,</sup> [^39], s’agissant de l’accès aux marchés suivant les modes de fourniture identifiés à l’art. 3.3, al. (a) (i).
+Sous réserve de l’art. 3.17, une Partie ne maintient ni n’adopte, que ce soit au niveau d’une subdivision régionale ou au niveau de l’ensemble de sa zone, aucune mesure visée à l’art. XVI, al. 2 (a) à (f), de l’AGCS[^37]<sup>,</sup> [^38], s’agissant de l’accès aux marchés suivant les modes de fourniture identifiés à l’art. 3.3, al. (a) (i).
 
 ###### Art. 3.6 Traitement national
 
-<sup>1.</sup> Sous réserve de l’art. 3.17, chaque Partie accorde aux services et fournisseurs de services de toute autre Partie, en ce qui concerne toutes les mesures affectant la fourniture de services, un traitement non moins favorable que celui qu’elle accorde à ses propres services similaires et à ses propres fournisseurs de services similaires[^40].
+<sup>1.</sup> Sous réserve de l’art. 3.17, chaque Partie accorde aux services et fournisseurs de services de toute autre Partie, en ce qui concerne toutes les mesures affectant la fourniture de services, un traitement non moins favorable que celui qu’elle accorde à ses propres services similaires et à ses propres fournisseurs de services similaires[^39].
 
 <sup>2.</sup> Une Partie peut satisfaire à la prescription de l’al. 1 en accordant aux services et fournisseurs de services d’une autre Partie soit un traitement formellement identique à celui qu’elle accorde à ses propres services similaires et à ses propres fournisseurs de services similaires, soit un traitement formellement différent.
 
@@ -357,17 +357,17 @@ Sous réserve de l’art. 3.17, une Partie ne maintient ni n’adopte, que ce so
 
 <sup>2.</sup> Chaque Partie maintient, ou instituera dès que possible, des tribunaux ou procédures judiciaires, arbitraux ou administratifs qui permettent, à la demande d’un fournisseur de services affecté, de réviser dans les moindres délais les décisions administratives affectant le commerce des services et, dans le cas où cela est justifié, de prendre les mesures correctives appropriées. Dans les cas où ces procédures ne sont pas indépendantes de l’organisme chargé de prendre la décision administrative en question, la Partie fera en sorte qu’elles permettent de fait de procéder à une révision objective et impartiale.
 
-<sup>3.</sup> Dans les cas où une autorisation est exigée pour la fourniture d’un service, les autorités compétentes de chaque Partie informeront le requérant, dans un délai raisonnable après la présentation d’une demande qui est jugée complète au regard du droit national, de la décision concernant la demande. A la demande du requérant, les autorités compétentes de la Partie fourniront, sans retard indu, des renseignements sur ce qu’il advient de la demande.
+<sup>3.</sup> Dans les cas où une autorisation est exigée pour la fourniture d’un service, les autorités compétentes de chaque Partie informeront le requérant, dans un délai raisonnable après la présentation d’une demande qui est jugée complète au regard du droit national, de la décision concernant la demande. À la demande du requérant, les autorités compétentes de la Partie fourniront, sans retard indu, des renseignements sur ce qu’il advient de la demande.
 
 - 4. (a)
   Dans l’attente de l’incorporation des résultats conformément à l’al. 4 (c), chaque Partie fait en sorte que les mesures en rapport avec les prescriptions et procédures en matière de qualifications, les normes techniques et les prescriptions et procédures en matière de licences qu’elle adopte ou maintient:
   - (i) sont fondées sur des critères objectifs et transparents, tels que la compétence et l’aptitude à fournir le service; et
   - (ii) dans le cas des procédures de licences, ne constituent pas en elles-mêmes une restriction à la fourniture du service.
 - (b) Le présent alinéa ne s’applique pas à un secteur ou un sous-secteur dans lequel une Partie n’a pas d’obligations relatives à l’accès aux marchés ou au traitement national au titre de son appendice à l’annexe X.
-- (c) Si les résultats des négociations visées à l’art. VI, al. 4, de l’AGCS[^41] entrent en vigueur, les Parties les examineront conjointement et décideront de leur incorporation dans le présent accord.
+- (c) Si les résultats des négociations visées à l’art. VI, al. 4, de l’AGCS[^40] entrent en vigueur, les Parties les examineront conjointement et décideront de leur incorporation dans le présent accord.
 - (d) Les Parties confirment leurs droits et leurs obligations au titre de l’art. VI de l’AGCS.
 
-<sup>5.</sup> Pour déterminer si une Partie se conforme aux obligations énoncées à l’al. 4, on tient compte des normes internationales des organisations internationales compétentes[^42] appliquées par cette Partie.
+<sup>5.</sup> Pour déterminer si une Partie se conforme aux obligations énoncées à l’al. 4, on tient compte des normes internationales des organisations internationales compétentes[^41] appliquées par cette Partie.
 
 <sup>6.</sup> Chaque Partie prévoit des procédures adéquates pour vérifier la compétence des professionnels de toute autre Partie.
 
@@ -377,7 +377,7 @@ Sous réserve de l’art. 3.17, une Partie ne maintient ni n’adopte, que ce so
 
 <sup>2.</sup> Dans les cas où une Partie reconnaît, dans un accord ou un arrangement, l’éducation ou l’expérience acquise, les prescriptions remplies, les licences ou certificats accordés dans une non-Partie au présent accord, cette Partie ménagera à une autre Partie une possibilité adéquate de négocier avec elle l’adhésion à un tel accord ou arrangement, existant ou futur, ou de négocier la conclusion d’un accord ou arrangement comparable. Dans le cas où une Partie accordera la reconnaissance de manière autonome, elle ménagera à une autre Partie une possibilité adéquate de démontrer que l’éducation ou l’expérience acquise, les prescriptions remplies, les licences ou certificats obtenus dans sa zone devraient également être reconnus.
 
-<sup>3.</sup> Tout accord, arrangement ou reconnaissance autonome de ce type devra être conforme aux dispositions pertinentes de l’Accord sur l’OMC, en particulier à l’art. VII, al. 3 de l’AGCS[^43].
+<sup>3.</sup> Tout accord, arrangement ou reconnaissance autonome de ce type devra être conforme aux dispositions pertinentes de l’Accord sur l’OMC, en particulier à l’art. VII, al. 3 de l’AGCS[^42].
 
 ###### Art. 3.9 Circulation des personnes physiques
 
@@ -385,43 +385,43 @@ Sous réserve de l’art. 3.17, une Partie ne maintient ni n’adopte, que ce so
 
 <sup>2.</sup> Le présent chapitre ne s’applique pas aux mesures affectant les personnes physiques qui cherchent à accéder au marché du travail d’une Partie, ni aux mesures concernant la nationalité ou le statut de résident permanent, la résidence ou l’emploi à titre permanent.
 
-<sup>3.</sup> Les personnes physiques visées par une liste de réserves de l’un des Etats de l’AELE en vertu de l’annexe X ou par la liste des engagements pris par Hong Kong, Chine s’agissant de la circulation des personnes physiques en vertu de l’annexe X sont autorisées à fournir le service conformément aux modalités de la liste en question.
+<sup>3.</sup> Les personnes physiques visées par une liste de réserves de l’un des États de l’AELE en vertu de l’annexe X ou par la liste des engagements pris par Hong Kong, Chine s’agissant de la circulation des personnes physiques en vertu de l’annexe X sont autorisées à fournir le service conformément aux modalités de la liste en question.
 
-<sup>4.</sup> Le présent chapitre n’empêche pas une Partie d’appliquer des mesures pour réglementer l’admission ou le séjour temporaire dans sa zone de personnes physiques d’une autre Partie, y compris les mesures nécessaires pour protéger l’intégrité de ses frontières et assurer leur passage ordonné par les personnes physiques, à condition que ces mesures ne soient pas appliquées de manière à annuler ou à compromettre les avantages découlant pour toute Partie des modalités énoncées dans la liste des réserves de l’un des Etats de l’AELE en vertu de l’annexe X ou de la liste des engagements pris par Hong Kong, Chine s’agissant de la circulation des personnes physiques en vertu de l’annexe X[^44].
+<sup>4.</sup> Le présent chapitre n’empêche pas une Partie d’appliquer des mesures pour réglementer l’admission ou le séjour temporaire dans sa zone de personnes physiques d’une autre Partie, y compris les mesures nécessaires pour protéger l’intégrité de ses frontières et assurer leur passage ordonné par les personnes physiques, à condition que ces mesures ne soient pas appliquées de manière à annuler ou à compromettre les avantages découlant pour toute Partie des modalités énoncées dans la liste des réserves de l’un des États de l’AELE en vertu de l’annexe X ou de la liste des engagements pris par Hong Kong, Chine s’agissant de la circulation des personnes physiques en vertu de l’annexe X[^43].
 
 ###### Art. 3.10 Transparence
 
-Les droits et obligations des Parties quant à la transparence sont régis par l’art. III, al. 1 et 2, et l’art. III<sup>bis</sup> de l’AGCS[^45], qui sont incorporés au présent chapitre et en font partie intégrante.
+Les droits et obligations des Parties quant à la transparence sont régis par l’art. III, al. 1 et 2, et l’art. III<sup>bis</sup> de l’AGCS[^44], qui sont incorporés au présent chapitre et en font partie intégrante.
 
 ###### Art. 3.11 Monopoles et fournisseurs exclusifs de services
 
-Les droits et obligations des Parties quant aux monopoles et aux fournisseurs exclusifs de services sont régis par l’art. VIII, al. 1, 2 et 5, de l’AGCS[^46], qui sont incorporés au présent chapitre et en font partie intégrante.
+Les droits et obligations des Parties quant aux monopoles et aux fournisseurs exclusifs de services sont régis par l’art. VIII, al. 1, 2 et 5, de l’AGCS[^45], qui sont incorporés au présent chapitre et en font partie intégrante.
 
 ###### Art. 3.12 Pratiques commerciales
 
-Les droits et obligations des Parties quant aux pratiques commerciales sont régis par l’art. IX de l’AGCS[^47], qui est incorporé au présent chapitre et en fait partie intégrante.
+Les droits et obligations des Parties quant aux pratiques commerciales sont régis par l’art. IX de l’AGCS[^46], qui est incorporé au présent chapitre et en fait partie intégrante.
 
 ###### Art. 3.13 Subventions
 
-<sup>1.</sup> Une Partie considérant qu’une subvention accordée par une autre Partie lui est préjudiciable peut demander des consultations *ad hoc* avec cette dernière à ce sujet. La Partie sollicitée est tenue d’engager des consultations.[^48]
+<sup>1.</sup> Une Partie considérant qu’une subvention accordée par une autre Partie lui est préjudiciable peut demander des consultations *ad hoc* avec cette dernière à ce sujet. La Partie sollicitée est tenue d’engager des consultations.[^47]
 
-<sup>2.</sup> Les Parties examineront les disciplines conclues au titre de l’art. XV de l’AGCS[^49] en vue de les incorporer au présent chapitre.
+<sup>2.</sup> Les Parties examineront les disciplines conclues au titre de l’art. XV de l’AGCS[^48] en vue de les incorporer au présent chapitre.
 
 ###### Art. 3.14 Paiements et transferts
 
 <sup>1.</sup> Sauf dans les cas envisagés à l’art. 3.15, une Partie n’applique pas de restrictions aux transferts et aux paiements internationaux concernant les transactions courantes avec une autre Partie.
 
-<sup>2.</sup> Aucune disposition du présent chapitre n’affecte les droits et obligations des Parties découlant des Statuts du Fonds monétaire international[^50] (ci-après dénommé «FMI»), y compris l’utilisation de mesures de change qui sont conformes aux Statuts du FMI, étant entendu qu’une Partie n’impose pas de restrictions à des transactions en capital d’une manière incompatible avec les obligations au titre du présent chapitre concernant les transactions de ce type, sauf en vertu de l’art. 3.15, ou à la demande du FMI.
+<sup>2.</sup> Aucune disposition du présent chapitre n’affecte les droits et obligations des Parties découlant des Statuts du Fonds monétaire international[^49] (ci-après dénommé «FMI»), y compris l’utilisation de mesures de change qui sont conformes aux Statuts du FMI, étant entendu qu’une Partie n’impose pas de restrictions à des transactions en capital d’une manière incompatible avec les obligations au titre du présent chapitre concernant les transactions de ce type, sauf en vertu de l’art. 3.15, ou à la demande du FMI.
 
 ###### Art. 3.15 Restrictions destinées à protéger l’équilibre de la balance <br>des paiements
 
 <sup>1.</sup> Les Parties s’efforcent de ne pas imposer de restrictions en vue de protéger l’équilibre de leur balance des paiements.
 
-<sup>2.</sup> Toute restriction destinée à protéger l’équilibre de la balance des paiements adoptée ou maintenue par une Partie conformément à l’art. XII de l’AGCS[^51] s’applique en vertu du présent chapitre.
+<sup>2.</sup> Toute restriction destinée à protéger l’équilibre de la balance des paiements adoptée ou maintenue par une Partie conformément à l’art. XII de l’AGCS[^50] s’applique en vertu du présent chapitre.
 
 ###### Art. 3.16 Exceptions
 
-Les droits et obligations des Parties relatifs aux exceptions générales et aux exceptions concernant la sécurité sont régis par l’art. XIV et l’art. XIV<sup>bis</sup>, al. 1, de l’AGCS[^52], qui sont incorporés au présent chapitre et en font partie intégrante.
+Les droits et obligations des Parties relatifs aux exceptions générales et aux exceptions concernant la sécurité sont régis par l’art. XIV et l’art. XIV<sup>bis</sup>, al. 1, de l’AGCS[^51], qui sont incorporés au présent chapitre et en font partie intégrante.
 
 ###### Art. 3.17 Listes de réserves et d’engagements
 
@@ -429,10 +429,10 @@ Les droits et obligations des Parties relatifs aux exceptions générales et aux
 
 Les art. 3.4 à 3.6 ne s’appliquent pas:
 
-- (a) aux mesures existantes qu’une Partie peut maintenir, renouveler à tout moment ou modifier sans réduire le niveau de conformité avec les art. 3.4 à 3.6, s’agissant d’un Etat de l’AELE, conformément à sa liste de réserve en vertu de l’annexe X, et, s’agissant de Hong Kong, Chine, conformément à sa première liste de réserves figurant à l’annexe X; ni
-- (b) aux mesures qu’une Partie peut adopter, maintenir ou modifier, s’agissant d’un Etat de l’AELE, conformément à sa liste de réserve en vertu de l’annexe X, et, s’agissant de Hong Kong, Chine, conformément à sa seconde liste de réserves en vertu de l’annexe X.
+- (a) aux mesures existantes qu’une Partie peut maintenir, renouveler à tout moment ou modifier sans réduire le niveau de conformité avec les art. 3.4 à 3.6, s’agissant d’un État de l’AELE, conformément à sa liste de réserve en vertu de l’annexe X, et, s’agissant de Hong Kong, Chine, conformément à sa première liste de réserves figurant à l’annexe X; ni
+- (b) aux mesures qu’une Partie peut adopter, maintenir ou modifier, s’agissant d’un État de l’AELE, conformément à sa liste de réserve en vertu de l’annexe X, et, s’agissant de Hong Kong, Chine, conformément à sa seconde liste de réserves en vertu de l’annexe X.
 
-<sup>2.</sup> Les engagements d’une Partie au titre de l’art. 3.9 sont exposés, s’agissant d’un Etat de l’AELE, dans sa liste de réserves en vertu de l’annexe X, et, s’agissant de Hong Kong, Chine, dans sa liste d’engagements relative à la circulation des personnes physiques en vertu de l’annexe X.
+<sup>2.</sup> Les engagements d’une Partie au titre de l’art. 3.9 sont exposés, s’agissant d’un État de l’AELE, dans sa liste de réserves en vertu de l’annexe X, et, s’agissant de Hong Kong, Chine, dans sa liste d’engagements relative à la circulation des personnes physiques en vertu de l’annexe X.
 
 ###### Art. 3.18 Modification des listes de réserves et d’engagements
 
@@ -444,24 +444,24 @@ Dans le but de poursuivre la libéralisation du commerce des services entre elle
 
 ###### Art. 3.20 Rapports avec les accords relatifs aux investissements et <br>à l’imposition
 
-Le présent chapitre est sans préjudice de l’interprétation ou de l’application d’autres accords internationaux relatifs aux investissements ou à l’imposition auxquels Hong Kong, Chine et un ou plusieurs Etats de l’AELE sont parties[^53].
+Le présent chapitre est sans préjudice de l’interprétation ou de l’application d’autres accords internationaux relatifs aux investissements ou à l’imposition auxquels Hong Kong, Chine et un ou plusieurs États de l’AELE sont parties[^52].
 
 ###### Art. 3.21 Annexes
 
 Les annexes suivantes font partie intégrante du présent chapitre:
 
-- (a) annexe VII (Disciplines sur la réglementation intérieure);[^54]
+- (a) annexe VII (Disciplines sur la réglementation intérieure);[^53]
 - (b) annexe VIII (Services financiers);
 - (c) annexe IX (Services de télécommunications); et
 - (d) annexe X (Listes de réserves et d’engagements).
 
 # Chapitre 4 Investissements
 
-###### Art. 4.1 Portée et champ d’application[^55]
+###### Art. 4.1 Portée et champ d’application[^54]
 
-<sup>1.</sup> Le présent chapitre s’applique aux présences commerciales dans les secteurs autres que le secteur des services visé au chapitre 3[^56].
+<sup>1.</sup> Le présent chapitre s’applique aux présences commerciales dans les secteurs autres que le secteur des services visé au chapitre 3[^55].
 
-<sup>2.</sup> Les dispositions du présent chapitre sont sans préjudice de l’interprétation ou de l’application d’autres accords internationaux relatifs aux investissements ou à l’imposition auxquels un ou plusieurs Etats de l’AELE et Hong Kong, Chine sont parties[^57].
+<sup>2.</sup> Les dispositions du présent chapitre sont sans préjudice de l’interprétation ou de l’application d’autres accords internationaux relatifs aux investissements ou à l’imposition auxquels un ou plusieurs États de l’AELE et Hong Kong, Chine sont parties[^56].
 
 ###### Art. 4.2 Définitions
 
@@ -470,7 +470,7 @@ Aux fins du présent chapitre:
 - (a) l’expression «personne morale» s’entend de toute entité juridique dûment constituée ou autrement organisée conformément à la législation nationale, à des fins lucratives ou non, et détenue par le secteur privé ou le secteur public, y compris toute société de capitaux («corporation») société de fiducie («trust»), société de personnes («partnership»), coentreprise, entreprise individuelle ou association;
 - (b) l’expression «personne morale d’une Partie» s’entend d’une personne morale constituée ou autrement organisée conformément à la législation de cette Partie et qui effectue d’importantes opérations commerciales dans l’une des Parties;
 - (c) l’expression «personne physique» s’entend:
-- (i) s’agissant d’un Etat de l’AELE, d’un ressortissant de cet Etat ou d’un résident permanent de cet Etat en vertu de sa législation nationale,
+- (i) s’agissant d’un État de l’AELE, d’un ressortissant de cet État ou d’un résident permanent de cet État en vertu de sa législation nationale,
 - (ii) s’agissant de Hong Kong, Chine, d’un résident permanent de la Région Administrative Spéciale de Hong Kong de la République populaire de Chine en vertu de sa législation nationale;
 - (d)
   l’expression «présence commerciale» s’entend de tout type d’établissement commercial, y compris sous la forme:
@@ -498,7 +498,7 @@ dans la mesure où de telles réserves ne sont pas conformes à l’art. 4.3.
 
 <sup>3.</sup> Une Partie peut, à tout moment, à la demande d’une autre Partie ou unilatéralement, supprimer, en tout ou en partie, ses réserves prévues à l’annexe XI par notification écrite aux autres Parties.
 
-<sup>4.</sup> Une Partie peut, à tout moment, ajouter une nouvelle réserve à l’annexe XI conformément à l’al. 1, let. (c), du présent article, par notification écrite aux autres Parties. Lorsqu’elle reçoit une notification écrite de ce type, une Partie peut demander des consultations relatives à la réserve en question. Sur demande écrite d’une Partie, la Partie qui ajoute la réserve engage des consultations avec la Partie demanderesse dans les 30 jours suivant la réception de la demande[^58].
+<sup>4.</sup> Une Partie peut, à tout moment, ajouter une nouvelle réserve à l’annexe XI conformément à l’al. 1, let. (c), du présent article, par notification écrite aux autres Parties. Lorsqu’elle reçoit une notification écrite de ce type, une Partie peut demander des consultations relatives à la réserve en question. Sur demande écrite d’une Partie, la Partie qui ajoute la réserve engage des consultations avec la Partie demanderesse dans les 30 jours suivant la réception de la demande[^57].
 
 ###### Art. 4.5 Personnel clé
 
@@ -516,21 +516,21 @@ dans la mesure où de telles réserves ne sont pas conformes à l’art. 4.3.
 
 ###### Art. 4.7 Paiements et transferts
 
-<sup>1.</sup> A l’exception des circonstances visées à l’art. 4.8, une Partie n’applique aucune restriction aux paiements courants et aux mouvements de capitaux afférents aux activités des présences commerciales dans les secteurs autres que les services.
+<sup>1.</sup> À l’exception des circonstances visées à l’art. 4.8, une Partie n’applique aucune restriction aux paiements courants et aux mouvements de capitaux afférents aux activités des présences commerciales dans les secteurs autres que les services.
 
-<sup>2.</sup> Aucune disposition du présent chapitre n’affecte les droits et obligations des Parties en vertu des Statuts du FMI[^59], y compris l’utilisation de mesures de change qui sont conformes auxdits Statuts, pour autant qu’une Partie n’impose pas aux transactions en capital de restrictions incompatibles avec les obligations en vertu du présent chapitre.
+<sup>2.</sup> Aucune disposition du présent chapitre n’affecte les droits et obligations des Parties en vertu des Statuts du FMI[^58], y compris l’utilisation de mesures de change qui sont conformes auxdits Statuts, pour autant qu’une Partie n’impose pas aux transactions en capital de restrictions incompatibles avec les obligations en vertu du présent chapitre.
 
 ###### Art. 4.8 Restrictions destinées à protéger l’équilibre de la balance <br>des paiements
 
 <sup>1.</sup> Les Parties s’efforcent d’éviter l’imposition de restrictions destinées à protéger l’équilibre de la balance des paiements.
 
-<sup>2.</sup> Les droits et obligations des Parties relatifs aux restrictions de ce type sont régis par l’art. XII, al. 1 à 3, AGCS[^60], qui sont incorporés *mutatis mutandis* au présent chapitre et en font partie intégrante.
+<sup>2.</sup> Les droits et obligations des Parties relatifs aux restrictions de ce type sont régis par l’art. XII, al. 1 à 3, AGCS[^59], qui sont incorporés *mutatis mutandis* au présent chapitre et en font partie intégrante.
 
 <sup>3.</sup> Une Partie qui adopte ou maintient de telles restrictions le notifie au Comité mixte dans les meilleurs délais.
 
 ###### Art. 4.9 Exceptions
 
-Les droits et obligations des Parties relatifs aux exceptions générales et aux exceptions concernant la sécurité sont régis par l’art. XIV et l’art. XIV<sup>bis</sup>, al. 1, AGCS[^61], qui sont incorporés *mutatis mutandis* au présent chapitre et en font partie intégrante.
+Les droits et obligations des Parties relatifs aux exceptions générales et aux exceptions concernant la sécurité sont régis par l’art. XIV et l’art. XIV<sup>bis</sup>, al. 1, AGCS[^60], qui sont incorporés *mutatis mutandis* au présent chapitre et en font partie intégrante.
 
 ###### Art. 4.10 Réexamen
 
@@ -542,7 +542,7 @@ Le présent chapitre fera l’objet d’un réexamen périodique au sein du Comi
 
 <sup>1.</sup> Les Parties accordent et assurent une protection adéquate, efficace et non discriminatoire des droits de propriété intellectuelle; elles prennent des mesures pour faire respecter ces droits en cas d’infraction, de contrefaçon et de piraterie, conformément aux dispositions du présent article, de l’annexe XII et des accords internationaux qui y sont mentionnés.
 
-<sup>2.</sup> S’agissant de la protection de la propriété intellectuelle, les Parties accordent aux ressortissants des autres Parties[^62] un traitement non moins favorable que celui qu’elles accordent à leurs propres ressortissants. Les exceptions à cette obligation doivent être conformes aux dispositions matérielles des art. 3 et 5 de l’Accord de l’OMC sur les aspects des droits de propriété intellectuelle qui touchent au commerce[^63] (ci-après dénommé «Accord sur les ADPIC»).
+<sup>2.</sup> S’agissant de la protection de la propriété intellectuelle, les Parties accordent aux ressortissants des autres Parties[^61] un traitement non moins favorable que celui qu’elles accordent à leurs propres ressortissants. Les exceptions à cette obligation doivent être conformes aux dispositions matérielles des art. 3 et 5 de l’Accord de l’OMC sur les aspects des droits de propriété intellectuelle qui touchent au commerce[^62] (ci-après dénommé «Accord sur les ADPIC»).
 
 <sup>3.</sup> S’agissant de la protection de la propriété intellectuelle, les Parties accordent aux ressortissants des autres Parties un traitement non moins favorable que celui qu’elles accordent aux ressortissants dde toute non-Partie. Les exceptions à cette obligation doivent être conformes aux dispositions matérielles de l’Accord sur les ADPIC, en particulier à ses art. 4 et 5.
 
@@ -552,7 +552,7 @@ Le présent chapitre fera l’objet d’un réexamen périodique au sein du Comi
 
 ###### Art. 6 Marchés publics
 
-<sup>1.</sup> Les droits et obligations des Parties relatifs aux marchés publics sont régis par les dispositions concernant les marchés publics des accords de l’OMC applicables entre Hong Kong, Chine et l’Etat de l’AELE concerné, qui sont incorporées *mut**a**tis mutandis* au présent chapitre et en font partie intégrante.
+<sup>1.</sup> Les droits et obligations des Parties relatifs aux marchés publics sont régis par les dispositions concernant les marchés publics des accords de l’OMC applicables entre Hong Kong, Chine et l’État de l’AELE concerné, qui sont incorporées *mutatis mutandis* au présent chapitre et en font partie intégrante.
 
 <sup>2.</sup> Les Parties coopèrent au sein du Comité mixte en vue d’améliorer l’accès de leurs fournisseurs à leurs marchés publics respectifs et de renforcer la transparence des marchés publics.
 
@@ -613,7 +613,7 @@ Les Parties réaffirment leur engagement à mettre en œuvre de manière effecti
 
 <sup>1.</sup> Les Parties s’efforcent de faciliter et de promouvoir les investissements, les échanges commerciaux et la diffusion de produits et services bénéfiques à l’environnement, y compris les technologies environnementales, les énergies renouvelables, les produits et services énergétiquement efficients ou encore portant un label écologique, et de traiter des obstacles non tarifaires pour ce type de produits et services.
 
-<sup>2.</sup> Les Parties s’efforcent de faciliter et de promouvoir les investissements ainsi que les échanges et la diffusion de produits et services contribuant au développement durable[^64].
+<sup>2.</sup> Les Parties s’efforcent de faciliter et de promouvoir les investissements ainsi que les échanges et la diffusion de produits et services contribuant au développement durable[^63].
 
 <sup>3.</sup> Les Parties facilitent, de manière appropriée, la coopération entre entreprises concernant les produits, services et technologies contribuant au développement durable et étant bénéfiques à l’environnement.
 
@@ -631,7 +631,7 @@ Les Parties s’efforcent de renforcer leur coopération en matière de commerce
 
 ###### Art. 8.9 Réexamen
 
-A la demande d’une Partie, les Parties réexaminent au sein du Comité mixte les progrès réalisés dans l’atteinte des objectifs fixés par le présent chapitre, et prennent en considération les évolutions internationales en la matière pour identifier des domaines dans lesquels des actions supplémentaires pourraient promouvoir ces objectifs.
+À la demande d’une Partie, les Parties réexaminent au sein du Comité mixte les progrès réalisés dans l’atteinte des objectifs fixés par le présent chapitre, et prennent en considération les évolutions internationales en la matière pour identifier des domaines dans lesquels des actions supplémentaires pourraient promouvoir ces objectifs.
 
 # Chapitre 9 Dispositions institutionnelles
 
@@ -644,7 +644,7 @@ A la demande d’une Partie, les Parties réexaminent au sein du Comité mixte l
 Le Comité mixte:
 
 - (a) supervise et examine la mise en œuvre du présent accord;
-- (b) continue d’examiner la possibilité d’éliminer les obstacles au commerce et d’autres mesures restrictives demeurant dans le commerce entre les Etats de l’AELE et Hong Kong, Chine;
+- (b) continue d’examiner la possibilité d’éliminer les obstacles au commerce et d’autres mesures restrictives demeurant dans le commerce entre les États de l’AELE et Hong Kong, Chine;
 - (c) supervise le développement du présent accord;
 - (d) supervise le travail de tous les sous-comités et des groupes de travail institués en vertu du présent accord;
 - (e) œuvre à résoudre les différends pouvant survenir quant à l’interprétation ou à l’application du présent accord, sans préjudice du mécanisme de règlement des différends prévu au chap. 10; et
@@ -654,7 +654,7 @@ Le Comité mixte:
 
 <sup>4.</sup> Le Comité mixte prend ses décisions en vertu des dispositions du présent Accord et formule ses recommandations par consensus.
 
-<sup>5.</sup> Le Comité mixte se réunit dans un délai d’un an à compter de l’entrée en vigueur du présent accord. Par la suite, il se réunit chaque fois que cela est nécessaire, mais normalement tous les deux ans. Les réunions du Comité mixte sont présidées conjointement par un représentant des Etats de l’AELE et par un représentant de Hong Kong, Chine. Le Comité mixte établit ses règles de procédure.
+<sup>5.</sup> Le Comité mixte se réunit dans un délai d’un an à compter de l’entrée en vigueur du présent accord. Par la suite, il se réunit chaque fois que cela est nécessaire, mais normalement tous les deux ans. Les réunions du Comité mixte sont présidées conjointement par un représentant des États de l’AELE et par un représentant de Hong Kong, Chine. Le Comité mixte établit ses règles de procédure.
 
 <sup>6.</sup> Chaque Partie peut demander en tout temps, par un message écrit adressé aux autres Parties, la tenue d’une réunion spéciale du Comité mixte. Une telle réunion a lieu dans les 30 jours à compter de la date de réception de la demande, à moins que les Parties n’en conviennent autrement.
 
@@ -668,9 +668,9 @@ Le Comité mixte:
 
 <sup>1.</sup> Les dispositions du présent chapitre s’appliquent au règlement des différends concernant l’interprétation ou l’application du présent accord, y compris par le biais de consultations.
 
-<sup>2.</sup> Les différends concernant la même matière et relevant à la fois du présent Accord et de l’Accord sur l’OMC peuvent être réglés indifféremment dans le forum choisi par la Partie plaignante[^65]. Le forum ainsi choisi est employé à l’exclusion de l’autre.
+<sup>2.</sup> Les différends concernant la même matière et relevant à la fois du présent Accord et de l’Accord sur l’OMC peuvent être réglés indifféremment dans le forum choisi par la Partie plaignante[^64]. Le forum ainsi choisi est employé à l’exclusion de l’autre.
 
-<sup>3.</sup> Aux fins de l’al. 2, une procédure de règlement des différends en vertu de l’Accord sur l’OMC est réputée choisie lorsqu’une Partie demande la constitution d’un panel arbitral tel que prévu à l’art. 6 du Mémorandum d’accord de l’OMC sur le règlement des différends[^66], tandis qu’une procédure de règlement des différends en vertu du présent Accord est réputée choisie lors de la présentation de la demande d’arbitrage conformément à l’art. 10.4, al. 1.
+<sup>3.</sup> Aux fins de l’al. 2, une procédure de règlement des différends en vertu de l’Accord sur l’OMC est réputée choisie lorsqu’une Partie demande la constitution d’un panel arbitral tel que prévu à l’art. 6 du Mémorandum d’accord de l’OMC sur le règlement des différends[^65], tandis qu’une procédure de règlement des différends en vertu du présent Accord est réputée choisie lors de la présentation de la demande d’arbitrage conformément à l’art. 10.4, al. 1.
 
 <sup>4.</sup> Avant d’engager contre une autre Partie, une procédure de règlement des différends en vertu de l’Accord sur l’OMC, une Partie notifie son intention par écrit aux autres Parties.
 
@@ -702,7 +702,7 @@ Le Comité mixte:
 
 <sup>3.</sup>
 
-A moins que les Parties au différend n’en conviennent autrement dans les 20 jours suivant la réception de la demande de constitution d’un panel arbitral, le mandat du panel est le suivant:
+À moins que les Parties au différend n’en conviennent autrement dans les 20 jours suivant la réception de la demande de constitution d’un panel arbitral, le mandat du panel est le suivant:
 
 - «Examiner, à la lumière des dispositions pertinentes du présent accord, l’affaire exposée dans la demande de constitution d’un panel arbitral selon l’art. 10.4, rendre des conclusions de droit et de fait motivées et formuler, le cas échéant, des recommandations en vue du règlement du différend et de la mise en œuvre de la décision.»
 
@@ -742,11 +742,11 @@ Tous les membres:
 
 ###### Art. 10.6 Procédures du panel arbitral
 
-<sup>1.</sup> A moins que le présent Accord ou les Parties au différend n’en disposent autrement, les procédures du panel arbitral sont régies par les Règles de procédure modèle, qui sont adoptées par le Comité mixte dans l’année suivant la date d’entrée en vigueur du présent accord.
+<sup>1.</sup> À moins que le présent Accord ou les Parties au différend n’en disposent autrement, les procédures du panel arbitral sont régies par les Règles de procédure modèle, qui sont adoptées par le Comité mixte dans l’année suivant la date d’entrée en vigueur du présent accord.
 
 <sup>2.</sup> Le panel arbitral examine l’affaire qui lui est soumise dans la demande de constitution d’un panel arbitral à la lumière des dispositions pertinentes du présent accord, interprétées conformément aux règles d’interprétation du droit international public.
 
-<sup>3.</sup> A moins que les Parties au différend n’en conviennent autrement, le panel arbitral décide du lieu où se tiennent les auditions. Les auditions du panel arbitral sont ouvertes au public, à moins que les Parties au différend n’en conviennent autrement.
+<sup>3.</sup> À moins que les Parties au différend n’en conviennent autrement, le panel arbitral décide du lieu où se tiennent les auditions. Les auditions du panel arbitral sont ouvertes au public, à moins que les Parties au différend n’en conviennent autrement.
 
 <sup>4.</sup> Les décisions du panel arbitral sont prises à la majorité de ses membres. Un membre est habilité à fournir des opinions divergentes sur les points qui ne font pas l’unanimité. Le panel arbitral n’est pas autorisé à révéler lesquels de ses membres sont associés aux opinions majoritaires ou minoritaires.
 
@@ -788,7 +788,7 @@ Tous les membres:
 
 <sup>4.</sup> La compensation et la suspension d’avantages sont des mesures temporaires; elles peuvent être appliquées par la Partie plaignante que jusqu’à ce que la mesure ou l’affaire jugée incompatible avec le présent Accord ait été retirée ou suffisamment amendée pour la rendre conforme au présent accord, ou jusqu’à ce que les Parties au différend aient réglé leur différend d’une autre manière.
 
-<sup>5.</sup> A la demande d’une Partie au différend, le panel arbitral d’origine se prononce sur la conformité au rapport final de toute mesure d’application adoptée après la suspension des avantages et, à la lumière de cette décision, il juge s’il faut mettre fin à la suspension des avantages ou lui apporter des modifications. Le panel arbitral se prononce dans les 30 jours à compter de la réception de cette demande.
+<sup>5.</sup> À la demande d’une Partie au différend, le panel arbitral d’origine se prononce sur la conformité au rapport final de toute mesure d’application adoptée après la suspension des avantages et, à la lumière de cette décision, il juge s’il faut mettre fin à la suspension des avantages ou lui apporter des modifications. Le panel arbitral se prononce dans les 30 jours à compter de la réception de cette demande.
 
 ###### Art. 10.11 Autres dispositions
 
@@ -810,11 +810,11 @@ Les notes de bas de page, annexes et appendices au présent Accord en font parti
 
 ###### Art. 11.3 Accord sur les standards du travail
 
-Les Parties améliorent leur dialogue et leur coopération en matière de travail par le biais de l’accord sur les standards du travail conclu séparément, mais parallèlement au présent accord, par Hong Kong, Chine et chacun des Etats de l’AELE.
+Les Parties améliorent leur dialogue et leur coopération en matière de travail par le biais de l’accord sur les standards du travail conclu séparément, mais parallèlement au présent accord, par Hong Kong, Chine et chacun des États de l’AELE.
 
 ###### Art. 11.4 Réexamen relatif au développement durable
 
-A la demande de l’une des Parties, les Parties réexaminent les questions liées au développement durable à la lumière des évolutions internationales en la matière.
+À la demande de l’une des Parties, les Parties réexaminent les questions liées au développement durable à la lumière des évolutions internationales en la matière.
 
 ###### Art. 11.5 Amendements
 
@@ -822,15 +822,15 @@ A la demande de l’une des Parties, les Parties réexaminent les questions lié
 
 <sup>2.</sup> Exception faite des amendements aux annexes et aux appendices régis par l’art. 9.1, al. 7, les amendements au présent Accord sont soumis aux Parties pour ratification, acceptation ou approbation conformément aux exigences légales des Parties, après avoir été examinés et approuvés par le Comité mixte.
 
-<sup>3.</sup> A moins que les Parties n’en conviennent autrement, les amendements entrent en vigueur le premier jour du troisième mois suivant le dépôt du dernier instrument de ratification, d’acceptation ou d’approbation.
+<sup>3.</sup> À moins que les Parties n’en conviennent autrement, les amendements entrent en vigueur le premier jour du troisième mois suivant le dépôt du dernier instrument de ratification, d’acceptation ou d’approbation.
 
 <sup>4.</sup> Le texte des amendements et les instruments de ratification, d’acceptation ou d’approbation sont déposés auprès du Dépositaire.
 
 ###### Art. 11.6 Adhésion
 
-<sup>1.</sup> Tout Etat qui devient membre de l’Association européenne de libre-échange peut adhérer au présent accord, sous réserve que le Comité mixte approuve cette adhésion, aux termes et conditions à convenir par les Parties. L’instrument d’adhésion est déposé auprès du Dépositaire.
+<sup>1.</sup> Tout État qui devient membre de l’Association européenne de libre-échange peut adhérer au présent accord, sous réserve que le Comité mixte approuve cette adhésion, aux termes et conditions à convenir par les Parties. L’instrument d’adhésion est déposé auprès du Dépositaire.
 
-<sup>2.</sup> A l’égard d’un Etat qui y adhère, le présent Accord entre en vigueur le premier jour du troisième mois suivant le dépôt de son instrument d’adhésion ou l’approbation des termes de son adhésion par les Parties existantes, si celle-ci intervient ultérieurement.
+<sup>2.</sup> À l’égard d’un État qui y adhère, le présent Accord entre en vigueur le premier jour du troisième mois suivant le dépôt de son instrument d’adhésion ou l’approbation des termes de son adhésion par les Parties existantes, si celle-ci intervient ultérieurement.
 
 ###### Art. 11.7 Retrait et expiration
 
@@ -838,7 +838,7 @@ A la demande de l’une des Parties, les Parties réexaminent les questions lié
 
 <sup>2.</sup> Si Hong Kong, Chine se retire, le présent Accord expire au moment où son retrait prend effet.
 
-<sup>3.</sup> Tout Etat de l’AELE qui dénonce la Convention instituant l’Association européenne de libre-échange[^67] cesse *ipso facto* d’être une Partie au présent Accord le jour même où la dénonciation prend effet. Une copie de la notification de dénonciation de la Convention est transmise aux autres Parties dans les meilleurs délais.
+<sup>3.</sup> Tout État de l’AELE qui dénonce la Convention instituant l’Association européenne de libre-échange[^66] cesse *ipso facto* d’être une Partie au présent Accord le jour même où la dénonciation prend effet. Une copie de la notification de dénonciation de la Convention est transmise aux autres Parties dans les meilleurs délais.
 
 ###### Art. 11.8 Entrée en vigueur
 
@@ -846,11 +846,11 @@ A la demande de l’une des Parties, les Parties réexaminent les questions lié
 
 <sup>2.</sup> Le présent Accord entre en vigueur le 1<sup>er</sup> juin 2012, pour celles des Parties qui ont déposé leurs instruments de ratification, d’acceptation ou d’approbation auprès du Dépositaire au moins deux mois avant cette date, à condition que Hong Kong, Chine soit au nombre de ces Parties.
 
-<sup>3.</sup> Au cas où le présent Accord n’entre pas en vigueur le 1<sup>er</sup> juin 2012, il entre en vigueur le premier jour du troisième mois suivant le dépôt par au moins un Etat de l’AELE et par Hong Kong, Chine de leurs instruments de ratification, d’acceptation ou d’approbation auprès du Dépositaire.
+<sup>3.</sup> Au cas où le présent Accord n’entre pas en vigueur le 1<sup>er</sup> juin 2012, il entre en vigueur le premier jour du troisième mois suivant le dépôt par au moins un État de l’AELE et par Hong Kong, Chine de leurs instruments de ratification, d’acceptation ou d’approbation auprès du Dépositaire.
 
-<sup>4.</sup> S’agissant d’un Etat de l’AELE qui dépose son instrument de ratification, d’acceptation ou d’approbation après que le présent Accord est entré en vigueur, l’entrée en vigueur du présent Accord survient le premier jour du troisième mois suivant le dépôt de son instrument.
+<sup>4.</sup> S’agissant d’un État de l’AELE qui dépose son instrument de ratification, d’acceptation ou d’approbation après que le présent Accord est entré en vigueur, l’entrée en vigueur du présent Accord survient le premier jour du troisième mois suivant le dépôt de son instrument.
 
-<sup>5.</sup> Le présent Accord n’entre pas en vigueur entre un Etat de l’AELE et Hong Kong, Chine à moins que l’accord sur l’agriculture entre cet Etat de l’AELE et Hong Kong, Chine visé à l’art. 2.1, al. 2, n’entre en vigueur simultanément. Il reste en vigueur tant que l’accord sur l’agriculture reste en vigueur entre ces Parties.
+<sup>5.</sup> Le présent Accord n’entre pas en vigueur entre un État de l’AELE et Hong Kong, Chine à moins que l’accord sur l’agriculture entre cet État de l’AELE et Hong Kong, Chine visé à l’art. 2.1, al. 2, n’entre en vigueur simultanément. Il reste en vigueur tant que l’accord sur l’agriculture reste en vigueur entre ces Parties.
 
 ###### Art. 11.9 Dépositaire
 
@@ -862,7 +862,7 @@ Fait à Schaan, le 21 juin 2011, en un exemplaire original en langue anglaise, d
 
 (Suivent les signatures)
 
-# Liste des annexes[^68]
+Liste des annexes
 
 | Annex I | Referred to in Subparagraph (a) of Article 2.1 (Scope) regarding Excluded Products |  |
 |---|---|---|
@@ -884,10 +884,12 @@ Fait à Schaan, le 21 juin 2011, en un exemplaire original en langue anglaise, d
 |  | Appendix 5 to Annex X | List of Reservations of Switzerland |
 | Annex XI | Referred to in Subparagraph 1 (a) of Article 4.4 (Reservations) regarding Investment Reservations |  |
 | Annex XII | Referred to in Article 5 (Protection of Intellectual Property Rights) |  |
+| Joint Committee Decisions |  |  |
+| No 7/2017 | Amendments to Appendix 1 and 5 to Annex X "Lists of Reservations and Commitments" |  |
 
 # Champ d’application le 1<sup>er</sup> octobre 2012
 
-| Etats parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Hong Kong | 22 juin | 2012 | 1<sup>er</sup> octobre | 2012 |
 | Islande | 3 juillet | 2012 | 1<sup>er</sup> octobre | 2012 |
@@ -895,71 +897,69 @@ Fait à Schaan, le 21 juin 2011, en un exemplaire original en langue anglaise, d
 | Norvège | 24 août | 2012 | 1<sup>er</sup> novembre | 2012 |
 | Suisse | 17 juillet | 2012 | 1<sup>er</sup> octobre | 2012 |
 
-[^1]: Traduction du texte original anglais.
-[^2]: Art. 1 al. 1 let. a de l’AF du 16 mars 2012 (RO 2012 5189)
-[^3]: RS 0.120
-[^4]: RS 0.82
-[^5]: RS 0.632.20
-[^6]: RS 0.632.20, annexe 1A.1
-[^7]: RS 0.632.20, annexe 1B
-[^8]: RS 0.631.112.514
-[^9]: Les consultations tenues conformément à l’al. 2 sont sans préjudice des droits et obligations des Parties au titre du chap. 10 ou du Mémorandum d’accord de l’OMC sur les règles et procédures régissant le règlement des différends (ci-après dénommé «Mémorandum d’accord OMC sur le règlement des différends»; RS 0.632.20 annexe 2).
-[^10]: Les informations fournies en relation avec les règles d’origine énoncées à l’annexe IV, l’importation, l’exportation, les décisions anticipées ou le transfert de marchandises en vertu de l’annexe V sont réputées confidentielles, quelle que soit leur désignation.
-[^11]: RS 0.632.11
+[^1]: Art. 1 al. 1 let. a de l’AF du 16 mars 2012 (RO 2012 5189)
+[^2]: RS 0.120
+[^3]: RS 0.82
+[^4]: RS 0.632.20
+[^5]: RS 0.632.20, annexe 1A.1
+[^6]: RS 0.632.20, annexe 1B
+[^7]: RS 0.631.112.514
+[^8]: Les consultations tenues conformément à l’al. 2 sont sans préjudice des droits et obligations des Parties au titre du chap. 10 ou du Mémorandum d’accord de l’OMC sur les règles et procédures régissant le règlement des différends (ci-après dénommé «Mémorandum d’accord OMC sur le règlement des différends»; RS 0.632.20 annexe 2).
+[^9]: Les informations fournies en relation avec les règles d’origine énoncées à l’annexe IV, l’importation, l’exportation, les décisions anticipées ou le transfert de marchandises en vertu de l’annexe V sont réputées confidentielles, quelle que soit leur désignation.
+[^10]: RS 0.632.11
+[^11]: RS 0.632.20, annexe 1A.1
 [^12]: RS 0.632.20, annexe 1A.1
 [^13]: RS 0.632.20, annexe 1A.1
-[^14]: RS 0.632.20, annexe 1A.1
-[^15]: RS 0.632.20, annexe 1A.4
-[^16]: Les consultations tenues conformément à l’al. 3 sont sans préjudice des droits et obligations des Parties au titre du chap. 10 ou du Mémorandum d’accord OMC sur le règlement des différends.
-[^17]: RS 0.632.20, annexe 1A.6
-[^18]: Les consultations tenues conformément à l’al. 3 sont sans préjudice des droits et obligations des Parties au titre du chap. 10 ou du Mémorandum d’accord OMC sur le règlement des différends.
-[^19]: RS 0.632.20, annexe 1A.1
-[^20]: RS 0.632.20, annexe 1A.1.b
-[^21]: RS 0.632.20, annexe 1A.1
-[^22]: RS 0.632.20, annexe 1A.13
-[^23]: Les consultations tenues conformément à l’al. 4 sont sans préjudice des droits et obligations des Parties au titre du chap. 10 ou du Mémorandum d’accord OMC sur le règlement des différends.
-[^24]: RS 0.632.20, annexe 1A.1
-[^25]: RS 0.632.20, annexe 1A.8
-[^26]: RS 0.632.20, annexe 1A.1
+[^14]: RS 0.632.20, annexe 1A.4
+[^15]: Les consultations tenues conformément à l’al. 3 sont sans préjudice des droits et obligations des Parties au titre du chap. 10 ou du Mémorandum d’accord OMC sur le règlement des différends.
+[^16]: RS 0.632.20, annexe 1A.6
+[^17]: Les consultations tenues conformément à l’al. 3 sont sans préjudice des droits et obligations des Parties au titre du chap. 10 ou du Mémorandum d’accord OMC sur le règlement des différends.
+[^18]: RS 0.632.20, annexe 1A.1
+[^19]: RS 0.632.20, annexe 1A.1.b
+[^20]: RS 0.632.20, annexe 1A.1
+[^21]: RS 0.632.20, annexe 1A.13
+[^22]: Les consultations tenues conformément à l’al. 4 sont sans préjudice des droits et obligations des Parties au titre du chap. 10 ou du Mémorandum d’accord OMC sur le règlement des différends.
+[^23]: RS 0.632.20, annexe 1A.1
+[^24]: RS 0.632.20, annexe 1A.8
+[^25]: RS 0.632.20, annexe 1A.1
+[^26]: RS 0.632.20, annexe 1A.14
 [^27]: RS 0.632.20, annexe 1A.14
-[^28]: RS 0.632.20, annexe 1A.14
+[^28]: RS 0.632.20, annexe 1A.1
 [^29]: RS 0.632.20, annexe 1A.1
 [^30]: RS 0.632.20, annexe 1A.1
-[^31]: RS 0.632.20, annexe 1A.1
-[^32]: RS 0.632.20, annexe 1A.1.c
+[^31]: RS 0.632.20, annexe 1A.1.c
+[^32]: RS 0.632.20, annexe 1B
 [^33]: RS 0.632.20, annexe 1B
 [^34]: RS 0.632.20, annexe 1B
-[^35]: RS 0.632.20, annexe 1B
-[^36]: Dans le cas où le service n’est pas fourni ou lorsqu’on ne cherche pas à le fournir directement par une personne morale mais grâce à d’autres formes de présence commerciale, telles qu’une succursale ou un bureau de représentation, le fournisseur de services (c’est-à-dire la personne morale) ne bénéficiera pas moins, grâce à une telle présence commerciale, du traitement prévu pour les fournisseurs de services en vertu du présent chapitre. Ce traitement sera accordé à la présence commerciale grâce à laquelle le service est fourni ou qui cherche à le fournir et ne devra pas nécessairement être étendu à d’autres entités du fournisseur situées hors de la zone dans laquelle le service est fourni ou dans laquelle on cherche à le fournir.
+[^35]: Dans le cas où le service n’est pas fourni ou lorsqu’on ne cherche pas à le fournir directement par une personne morale mais grâce à d’autres formes de présence commerciale, telles qu’une succursale ou un bureau de représentation, le fournisseur de services (c’est-à-dire la personne morale) ne bénéficiera pas moins, grâce à une telle présence commerciale, du traitement prévu pour les fournisseurs de services en vertu du présent chapitre. Ce traitement sera accordé à la présence commerciale grâce à laquelle le service est fourni ou qui cherche à le fournir et ne devra pas nécessairement être étendu à d’autres entités du fournisseur situées hors de la zone dans laquelle le service est fourni ou dans laquelle on cherche à le fournir.
+[^36]: RS 0.632.20, annexe 1B
 [^37]: RS 0.632.20, annexe 1B
-[^38]: RS 0.632.20, annexe 1B
-[^39]: A moins qu’il n’en soit spécifié autrement dans sa liste de réserves d’une Partie en vertu de l’annexe X quant à l’accès aux marchés, si le mouvement transfrontières de capitaux constitue une partie essentielle du service fourni suivant le mode de fourniture visé à l’art. I, al. 2 (a), de l’AGCS, la Partie s’engage par là à permettre ce mouvement de capitaux. A moins qu’il n’en soit spécifié autrement dans sa liste de réserves d’une Partie en vertu de l’annexe X quant à l’accès aux marchés, si un service est fourni suivant le mode de fourniture visé à l’art. I, al. 2 (c), de l’AGCS, une Partie s’engage à permettre les transferts de capitaux connexes dans sa zone.
-[^40]: Les engagements spécifiques contractés en vertu du présent article ne seront pas interprétés comme obligeant une Partie à compenser tous désavantages concurrentiels intrinsèques qui résultent du caractère étranger des services ou fournisseurs de services pertinents.
-[^41]: RS 0.632.20, annexe 1B
-[^42]: L’expression «organisations internationales compétentes» s’entend des organismes internationaux auxquels les Parties peuvent adhérer.
-[^43]: RS 0.632.20, annexe 1B
-[^44]: Le seul fait d’exiger un visa pour les personnes physiques d’une Partie et non pour celles d’une autre Partie ou d’une non-partie au présent Accord n’est pas considéré comme annulant ou compromettant des avantages pour une Partie en vertu des modalités du présent chapitre.
+[^38]: À moins qu’il n’en soit spécifié autrement dans sa liste de réserves d’une Partie en vertu de l’annexe X quant à l’accès aux marchés, si le mouvement transfrontières de capitaux constitue une partie essentielle du service fourni suivant le mode de fourniture visé à l’art. I, al. 2 (a), de l’AGCS, la Partie s’engage par là à permettre ce mouvement de capitaux. À moins qu’il n’en soit spécifié autrement dans sa liste de réserves d’une Partie en vertu de l’annexe X quant à l’accès aux marchés, si un service est fourni suivant le mode de fourniture visé à l’art. I, al. 2 (c), de l’AGCS, une Partie s’engage à permettre les transferts de capitaux connexes dans sa zone.
+[^39]: Les engagements spécifiques contractés en vertu du présent article ne seront pas interprétés comme obligeant une Partie à compenser tous désavantages concurrentiels intrinsèques qui résultent du caractère étranger des services ou fournisseurs de services pertinents.
+[^40]: RS 0.632.20, annexe 1B
+[^41]: L’expression «organisations internationales compétentes» s’entend des organismes internationaux auxquels les Parties peuvent adhérer.
+[^42]: RS 0.632.20, annexe 1B
+[^43]: Le seul fait d’exiger un visa pour les personnes physiques d’une Partie et non pour celles d’une autre Partie ou d’une non-partie au présent Accord n’est pas considéré comme annulant ou compromettant des avantages pour une Partie en vertu des modalités du présent chapitre.
+[^44]: RS 0.632.20, annexe 1B
 [^45]: RS 0.632.20, annexe 1B
 [^46]: RS 0.632.20, annexe 1B
-[^47]: RS 0.632.20, annexe 1B
-[^48]: Les consultations tenues conformément à l’al. 1 sont sans préjudice des droits et obligations des Parties au titre du chap. 10 ou du Mémorandum d’accord de l’OMC sur les règles et procédures.
-[^49]: RS 0.632.20, annexe 1B
-[^50]: RS 0.979.1
+[^47]: Les consultations tenues conformément à l’al. 1 sont sans préjudice des droits et obligations des Parties au titre du chap. 10 ou du Mémorandum d’accord de l’OMC sur les règles et procédures.
+[^48]: RS 0.632.20, annexe 1B
+[^49]: RS 0.979.1
+[^50]: RS 0.632.20, annexe 1B
 [^51]: RS 0.632.20, annexe 1B
-[^52]: RS 0.632.20, annexe 1B
-[^53]: Aucun mécanisme de règlement des différends prévu par un accord de protection des investissements auquel un ou plusieurs membres de l’AELE et Hong Kong (Chine) sont Parties n’est applicable à des infractions supposées du présent chapitre.
-[^54]: Cette annexe s’applique à Hong Kong (Chine), à l’Islande, au Liechtenstein et à la Suisse, mais pas à la Norvège.
-[^55]: Aucune disposition du présent chapitre n’est interprétée comme imposant une obligation relative aux questions de protection des investissements telles que la protection contre l’expropriation et la protection et la sécurité intégrales, entre autres.
-[^56]: Les services expressément exclus de la portée du chap. 3 ne sont pas non plus couverts par le présent chapitre.
-[^57]: Aucun mécanisme de règlement des différends prévu par un accord de protection des investissements auquel un ou plusieurs membres de l’AELE et Hong Kong (Chine) sont Parties n’est applicable à des infractions supposées du présent chapitre.
-[^58]: Les consultations tenues conformément à l’al. 4 sont sans préjudice des droits et obligations des Parties au titre du chap. 10 ou du Mémorandum d’accord de l’OMC sur les règles et procédures régissant le règlement des différends.
-[^59]: RS 0.979.1
+[^52]: Aucun mécanisme de règlement des différends prévu par un accord de protection des investissements auquel un ou plusieurs membres de l’AELE et Hong Kong (Chine) sont Parties n’est applicable à des infractions supposées du présent chapitre.
+[^53]: Cette annexe s’applique à Hong Kong (Chine), à l’Islande, au Liechtenstein et à la Suisse, mais pas à la Norvège.
+[^54]: Aucune disposition du présent chapitre n’est interprétée comme imposant une obligation relative aux questions de protection des investissements telles que la protection contre l’expropriation et la protection et la sécurité intégrales, entre autres.
+[^55]: Les services expressément exclus de la portée du chap. 3 ne sont pas non plus couverts par le présent chapitre.
+[^56]: Aucun mécanisme de règlement des différends prévu par un accord de protection des investissements auquel un ou plusieurs membres de l’AELE et Hong Kong (Chine) sont Parties n’est applicable à des infractions supposées du présent chapitre.
+[^57]: Les consultations tenues conformément à l’al. 4 sont sans préjudice des droits et obligations des Parties au titre du chap. 10 ou du Mémorandum d’accord de l’OMC sur les règles et procédures régissant le règlement des différends.
+[^58]: RS 0.979.1
+[^59]: RS 0.632.20, annexe 1B
 [^60]: RS 0.632.20, annexe 1B
-[^61]: RS 0.632.20, annexe 1B
-[^62]: Aux fins du présent chapitre, l’interprétation de «ressortissants» est celle de la note de bas de page 1 de l’Accord sur les ADPIC.
-[^63]: RS 0.632.20, annexe 1C
-[^64]: Tels que des produits et services relevant de programmes en faveur du commerce équitable ou éthique.
-[^65]: Aux fins du présent chapitre, les termes «Partie», «Partie au différend», «Partie plaignante» et «Partie visée par la plainte» peuvent s’appliquer à plusieurs Parties.
-[^66]: RS 0.632.20, annexe 2
-[^67]: RS 0.632.31
-[^68]: Les annexes ne sont disponibles qu’en anglais et peuvent être consultés sur le site Internet de l’EFTA, à l’adresse suivante: www.efta.int/free-trade/free-trade-agreements/hong-kong.aspx
+[^61]: Aux fins du présent chapitre, l’interprétation de «ressortissants» est celle de la note de bas de page 1 de l’Accord sur les ADPIC.
+[^62]: RS 0.632.20, annexe 1C
+[^63]: Tels que des produits et services relevant de programmes en faveur du commerce équitable ou éthique.
+[^64]: Aux fins du présent chapitre, les termes «Partie», «Partie au différend», «Partie plaignante» et «Partie visée par la plainte» peuvent s’appliquer à plusieurs Parties.
+[^65]: RS 0.632.20, annexe 2
+[^66]: RS 0.632.31
