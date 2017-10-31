@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.511"
 title: "Besondere Studienordnung für den Bachelor of Arts in Musik und den Bachelor of Arts in Musik und Bewegung der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/133781/de"
+version: "2017-11-01"
+source: "https://www.lexfind.ch/tolv/133784/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23873"
 format: "pdf"
 ---
@@ -27,22 +27,21 @@ A. Allgemeines
 § 1. 1 Die Besondere Studienordnung (BSO) regelt die Zulassung Gegenstand und
 zum Studium und die Organisation des Studiums in den Studiengän- Geltungsbereich
 gen:
-a. Bachelor of Arts in Musik mit den Vertiefungs- und Schwerpunktrichtungen gemäss § 8 Abs. 2,
+a.8 Bachelor of Arts in Musik mit den Vertiefungen und Schwerpunkten gemäss § 8 Abs. 2,
 b. Bachelor of Arts in Musik und Bewegung.
 2 Unter Studiengangsleitung wird in dieser BSO die studiengangsspezifische Organisationsform verstanden, zu der auch Profil-, Vertiefungs- und Schwerpunktleitungen gezählt werden.
 3 Soweit die BSO keine Regelung enthält, gelten die Bestimmungen
 der ASO.
 4 Die Ausbildungskonzepte regeln die inhaltlichen Ziele und Grundlagen.
-§ 2. 1 Der Studiengang Bachelor in Musik vermittelt als generalis- Ziele des
-tische Grundausbildung künstlerisch-musikalische und pädagogische Studiums
-Fertigkeiten sowie die spezifischen Fähigkeiten und Kenntnisse der in
-§ 8 aufgeführten Vertiefungen und Schwerpunkte. Der Studiengang
-ermöglicht den Erwerb der Kompetenzen für den Zugang zum Masterstudium, dessen Abschluss als Regelabschluss eines Musikstudiums
-gilt. Der Bachelorabschluss kann zudem Voraussetzungen für einen
-Eintritt in Berufe im Musikmanagement, in der Kulturadministration
-oder in der Musikpublizistik vermitteln.
+§ 2. 1 Der Studiengang Bachelor in Musik vermittelt eine musika- Ziele des
+lische Grundausbildung, künstlerisch-musikalische Fertigkeiten sowie Studiums
+die spezifischen Fähigkeiten und Kenntnisse der in § 8 aufgeführten
+Vertiefungen und Schwerpunkte. Der Studiengang ermöglicht den
+Erwerb der Kompetenzen für den Zugang zum Masterstudium, dessen
+Abschluss als Regelabschluss eines Musikstudiums gilt. Der Bachelorabschluss kann zudem Voraussetzungen für einen Eintritt in Berufe im
+Musikmanagement, in der Kulturadministration oder in der Musikpublizistik vermitteln.8
 
-1. 10. 16 - 94
+1. 10. 17 - 98
 
 1
 
@@ -100,36 +99,32 @@ c. Lebenslauf,
 d. handschriftliches Motivationsschreiben mit Begründung der Studienabsicht und Angaben zu Berufszielen,
 2 Die einzelnen Vertiefungen und Schwerpunkte können zusätzliche Unterlagen und Arbeitsproben einfordern.
 3 Die positive Beurteilung der eingereichten Unterlagen ist Voraussetzung für die Einladung zur künstlerischen Eignungsabklärung.
-§ 6. 1 Die künstlerische Eignungsabklärung besteht aus folgenden Künstlerische
-EignungsTeilen:
+§ 6.8 1 An der künstlerischen Eignungsabklärung wird Folgendes Künstlerische
+Eignungsüberprüft:
 abklärung
 a. Künstlerisch-musikalische Performance,
-b. Musiktheorieprüfung,
-c. Eignungsgespräch,
-d. Improvisationsprüfung,
-e. Weitere studiengangs-, vertiefungs- oder schwerpunktspezifische
-Prüfungsteile.
+b. Musiktheorie,
+c. Improvisation,
+d. Weitere vertiefungs- oder schwerpunktspezifische Inhalte.
 2 Für die Bewertung sind insbesondere folgende Aspekte zu berücksichtigen5:
 a. Musikalisch-künstlerische Fähigkeiten,
-b. Handwerkliches und sprachliches Können,
-c. Künstlerisches Potenzial,
-d. Arbeitsverhalten (Engagement, Motivation, Interesse),
-e. Selbsteinschätzung (Selbstkompetenz/Reflexionsfähigkeit),
-f. Team- und Kommunikationsfähigkeit (soziale Kompetenz).
+b. Künstlerisches Potenzial,
+c. Motivation,
+d. Selbsteinschätzung,
+e. Soziale Kompetenz und Kommunikationsfähigkeit.
 3 Eine nicht bestandene künstlerische Eignungsabklärung kann zu
 einem späteren Zeitpunkt höchstens einmal pro Studiengang wiederholt werden.
 § 7. 1 Für das Aufnahmeverfahren ist die Studiengangsleitung Zuständigkeiten
 und Termine
 zuständig.
-2 Sie bestimmt für jeden Studiengang bzw. jede Vertiefungsrichtung
-eine Prüfungskommission für die künstlerische Eignungsabklärung.
-Diese besteht aus mindestens je einer Vertretung der Studiengangsleitung und der Fachdozierenden.
+2 Sie bestimmt für jeden Studiengang bzw. jede Vertiefung eine Prüfungskommission für die künstlerische Eignungsabklärung. Diese besteht aus mindestens je einer Vertretung der Studiengangsleitung und
+der Fachdozierenden.8
 3 Über die definitive Zulassung entscheidet die Departementsleitung auf Antrag der Studiengangsleitung.
 4 Die Departementsleitung bestimmt den Termin der künstlerischen
 Eignungsabklärung. In der Regel findet diese im Lauf des vorherigen
 Semesters statt.
 
-1. 10. 16 - 94
+1. 10. 17 - 98
 
 3
 
@@ -224,7 +219,7 @@ g. Team- und Kommunikationsfähigkeit (soziale Kompetenz).
 internen und/oder externen Fachexpertinnen und -experten bestehen,
 werden von der Studiengangsleitung eingesetzt.
 
-1. 10. 16 - 94
+1. 10. 17 - 98
 
 5
 
@@ -234,21 +229,15 @@ Bachelor of Arts in Musik / in Musik und Bewegung
 
 4
 
-Folgende Leistungen sind für die Diplomnote massgebend:
-Modulnote Kernfach,
-Modulnote Musikalische Allgemeinbildung,
-Modulnote Musikalische Praxis,
-Modulnote Individuelles Profil bzw. Bachelorprojekt,
-Modulnote Kirchenmusik (nur in der Vertiefung Kirchenmusik).
+Folgende Leistungen sind für die Diplomnote massgebend:8
+a. Modulnote Core/Kern,
+b. Modulnote Context/Zusammenhang,
+c. Modulnote Experience/Erfahrung,
+d. Modulnote Extension/Erweitertes Profil,
+e. Modulnote Kirchenmusik (nur in der Vertiefung Kirchenmusik).
 5 Für die Diplomierung müssen sämtliche unter Abs. 4 aufgeführten Modulnoten genügend sein.
 6 Zuständig für die Organisation der Leistungsnachweise ist die
 Studiengangsleitung.
-a.
-b.
-c.
-d.
-e.
-
 Erteilung von
 ECTS-Punkten
 
@@ -323,7 +312,7 @@ von Urlaub und Studienunterbruch.
 § 22. 1 Gast- und Austauschsemester können an Hochschulen im Gast- und AusIn- und Ausland absolviert werden, wenn die Studienangebote den tauschsemester
 Ausbildungszielen entsprechen.
 
-1. 10. 16 - 94
+1. 10. 17 - 98
 
 7
 
@@ -385,6 +374,9 @@ Transcript of Records sowie ein Zeugnisblatt mit Diplomnote und
 Bewertungen der einzelnen Studienleistungen.
 3 Die Diplomurkunde wird nach Ende des Abschlusssemesters
 erteilt.
+4 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:7
+a. Bachelor of Arts ZFH in Musik mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt]),
+b. Bachelor of Arts ZFH in Musik und Bewegung.
 
 H. Schlussbestimmung
 § 28. Diese Studienordnung ersetzt die Allgemeinen Prüfungs- Aufhebung bisbestimmungen des Bachelor of Arts in Musik der ZHdK vom 2. Feb- herigen Rechts
@@ -407,12 +399,25 @@ unterstellt.
 OS 66, 793; Begründung siehe ABl 2011, 2374. Vom Fachhochschulrat genehmigt am 30. August 2011.
 2 Inkrafttreten: 1. Februar 2012.
 3 LS 414.262.
-4 Eingefügt durch B vom 16. März 2016 (OS 71, 307; ABl 2016-06-10). In Kraft
+1. 10. 17 - 98
+
+9
+
+414.263.511
+
+4
+
+Bachelor of Arts in Musik / in Musik und Bewegung
+
+Eingefügt durch B vom 16. März 2016 (OS 71, 307; ABl 2016-06-10). In Kraft
 seit 1. September 2016.
 5 Fassung gemäss B vom 16. März 2016 (OS 71, 307; ABl 2016-06-10). In Kraft
 seit 1. September 2016.
 6 Aufgehoben durch B vom 16. März 2016 (OS 71, 307; ABl 2016-06-10). In
 Kraft seit 1. September 2016.
-1. 10. 16 - 94
+7 Eingefügt durch B vom 31. Mai 2017 (OS 72, 427; ABl 2017-07-28). In Kraft
+seit 1. November 2017.
+8 Fassung gemäss B vom 31. Mai 2017 (OS 72, 427; ABl 2017-07-28). In Kraft
+seit 1. November 2017.
 
-9
+10
