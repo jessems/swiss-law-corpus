@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/701"
 title: "Ordonnance du 5 novembre 2014 sur les domaines Internet (ODI)"
 short: "ODI"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/701/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-701-20150101-fr-pdf-a.pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/701/20171101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-701-20171101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur les domaines Internet
 784.104.2
 
 (ODI)
-du 5 novembre 2014 (Etat le 1er janvier 2015)
+du 5 novembre 2014 (Etat le 1er novembre 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 28, al. 2 et 2bis, 48a, 59, al. 3, 62 et 64, al. 2, de la loi du 30 avril 1997
-sur les télécommunications (LTC)1,
+vu les art. 28, al. 2 et 2bis, 48a, 59, al. 3, 62 et 64, al. 2, de la loi du 30 avril 1997 sur
+les télécommunications (LTC)1,
 arrête:
 
 Chapitre 1
@@ -147,7 +147,7 @@ Organisation
 de registre et de registraire.
 2
 
-Domaine Internet. O
+Domaines Internet. O
 
 784.104.2
 
@@ -237,15 +237,11 @@ i.
 lutter contre la cybercriminalité conformément aux dispositions prévues par
 la présente ordonnance;
 
-j.
+j.2
 
-fournir au public, en ligne par le biais d’un site dédié et facilement identifiable, toute information utile sur les activités du registre ainsi qu’un annuaire des registraires qui soit consultable en fonction des prestations recherchées;
+fournir au public, en ligne par le biais d’un site dédié et facilement identifiable, toute information utile sur les activités du registre;
 
-k.
-
-mettre à la disposition des registraires un système qui leur permet de maintenir à jour, sous une forme harmonisée, les informations qu’ils souhaitent
-publier dans l’annuaire des registraires.
-
+k.3 …
 2 Le registre n’examine pas de manière générale et continue les activités des regis-
 
 traires ainsi que des titulaires. Sous réserve de l’art. 51, let. b, il n’est pas tenu de
@@ -268,9 +264,10 @@ pendant dix ans à partir de la révocation d’un nom de domaine.
 qui concerne un nom de domaine particulier. Le registre fixe les modalités techniques et administratives de la consultation. Il peut demander une rémunération pour
 la consultation.
 Art. 12
-1 Lorsque
 
 Dépôt d’une sauvegarde du système d’enregistrement et de gestion
+
+1 Lorsque
 
 la fonction de registre est déléguée, le registre peut être tenu par
 l’OFCOM de conclure avec un mandataire indépendant un contrat de droit privé qui
@@ -279,15 +276,22 @@ gestion d’un domaine de premier niveau avec toutes les données et information
 relatives aux titulaires et aux caractéristiques notamment techniques des noms de
 domaine attribués.
 
-4
-
-Domaine Internet. O
-
-784.104.2
-
 2 L’OFCOM ne peut donner des instructions au mandataire et exploiter ou faire
 
 exploiter le système, les données et les informations sauvegardés que dans les circonstances suivantes:
+2
+3
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+Abrogée par le ch. I de l’O du 15 sept. 2017, avec effet au 1er nov. 2017 (RO 2017 5225).
+
+Domaines Internet. O
+
+784.104.2
+
 a.
 
 le registre se trouve en état de faillite, en liquidation ou dans une procédure
@@ -334,8 +338,8 @@ d.
 à l’obtention du paiement des montants dus pour les prestations du registre.
 
 2 Sous réserve de l’art. 11, al. 2, la durée maximale des traitements de données
-
 personnelles opérés par le registre est de 10 ans.
+
 Art. 14
 
 Services de règlement des différends
@@ -364,16 +368,17 @@ d.
 
 les décisions des experts portent sur la légitimité de l’attribution d’un nom
 de domaine; elles ne peuvent accorder de dommages-intérêts ou se prononcer quant à la validité de droits attachés à des signes distinctifs;
-5
-
-784.104.2
-
-Télécommunications
 
 e.
 
 les règles régissant la résolution des litiges doivent s’inspirer des meilleures
 pratiques en la matière;
+
+5
+
+784.104.2
+
+Télécommunications
 
 f.
 
@@ -396,68 +401,166 @@ la propriété intellectuelle et de l’Office fédéral de la justice.
 
 toutes les données personnelles en sa possession qui sont nécessaires à la résolution
 d’un litige.
-4 Il peut publier ou faire publier les décisions prises par les experts, à l’exception du
+4 Il peut publier ou faire publier les décisions prises par les experts. Le nom et
 
-nom et d’autres indications personnelles permettant d’identifier les parties.
-Art. 15
+d’autres données personnelles des parties ne peuvent être publiées que s’ils sont
+indispensables pour la compréhension des décisions.4
+Art. 155
 
-Blocage d’un nom de domaine en cas de soupçon d’abus
+Mesures en cas de soupçon d’abus: blocage
 
-1 Le registre doit bloquer techniquement et administrativement un nom de domaine
+1 Le registre peut bloquer techniquement et administrativement un nom de domaine
 
-si les conditions suivantes sont réunies:
+durant 5 jours ouvrables au maximum si des raisons fondées permettent de supposer
+que le nom de domaine en question est utilisé:
 a.
 
-il existe un soupçon fondé de présumer que le nom de domaine en question
-est utilisé:
-1. pour accéder par des méthodes illicites à des données critiques, ou
-2. pour diffuser des logiciels malveillants;
+pour accéder par des méthodes illicites à des données critiques;
 
 b.
 
-un service de lutte contre la cybercriminalité reconnu par l’OFCOM a présenté une demande de blocage.
+pour diffuser ou exploiter des logiciels malveillants, ou
 
-2 Si
+c.
 
-les conditions mentionnées à l’al. 1, let. a, sont remplies, mais qu’aucune
-demande de blocage n’a été transmise par un service au sens de l’al. 1, let. b, le
-registre peut bloquer techniquement et administrativement un nom de domaine
-durant 5 jours ouvrables au maximum. A l’expiration de la durée fixée, il lève toute
-mesure qui n’est pas confirmée par une demande émanant d’un service au sens de
-l’al. 1, let. b.
+pour soutenir des activités au sens des let. a ou b.
 
-3 Il informe immédiatement le titulaire, par voie électronique, du blocage. Il demande simultanément au titulaire d’indiquer, si besoin est, une adresse de correspondance valable en Suisse et de s’identifier dans les 30 jours. Il révoque le nom de
-domaine si le titulaire ne s’exécute pas dans le délai imparti.
-4 L’Office fédéral de la police (fedpol) rend une décision sur le blocage si, dans les
+2 Il peut prolonger le blocage durant 30 jours au maximum:
 
-30 jours suivant ce blocage, le titulaire:
 a.
+
+si des raisons fondées permettent de supposer que le titulaire recourt manifestement à de fausses données d’identification ou usurpe l’identité d’un
+tiers, et
+
+b.
+
+s’il est urgent de prévenir la survenance d’un préjudice imminent et difficilement réparable.
+
+3 Un service de lutte contre la cybercriminalité reconnu par l’OFCOM peut exiger le
+
+blocage durant 30 jours au maximum si les conditions mentionnées à l’al. 1 sont
+remplies.
+4 Un blocage ne peut être maintenu au-delà des délais fixés dans le présent article
+
+que si l’Office fédéral de la police (fedpol) l’ordonne.
+4
+5
+
 6
 
-demande une telle décision;
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
 
-Domaine Internet. O
+Domaines Internet. O
+
+Art. 15a6
 
 784.104.2
 
+Mesures en cas de soupçon d’abus: redirection du trafic
+
+Le registre redirige à des fins d’analyse le trafic destiné à un nom de domaine ou
+transitant par ce nom de domaine si les conditions suivantes sont réunies:
+a.
+
+le nom de domaine concerné est bloqué conformément à l’art. 15;
+
 b.
 
-s’identifie correctement; et
+le traitement des informations vise uniquement à identifier et à informer les
+victimes d’activités au sens de l’art. 15, al. 1, ainsi qu’à en analyser le fonctionnement dans le but de développer les techniques visant à identifier, combattre, limiter ou poursuivre ces activités; les informations recueillies qui
+n’ont aucun rapport avec ces activités ne peuvent être utilisées et doivent
+être immédiatement supprimées;
+
+c.
+
+la redirection du trafic à des fins d’analyse est requise:
+1. par un service au sens de l’art. 15, al. 3, pour 30 jours au maximum,
+2. par fedpol.
+
+Art. 15b7
+
+Mesures en cas de soupçon d’abus: information et demande
+d’identification
+
+1 Le registre informe le titulaire du nom de domaine concerné immédiatement, par
+
+voie électronique, du blocage ou de la redirection du trafic.
+2 Il demande simultanément au titulaire d’indiquer, si besoin est, une adresse de
+
+correspondance valable en Suisse et de s’identifier dans les 30 jours.
+3 L’information du titulaire peut être différée si cela est indispensable pour protéger
+
+des intérêts publics ou privés prépondérants.
+Art. 15c8
+
+Mesures en cas de soupçon d’abus: décision et révocation
+
+1 fedpol rend une décision sur le blocage ou sur la redirection du trafic si, dans les 30
+
+jours suivant l’information par le registre portant sur la mesure, le titulaire:
+a.
+
+demande une telle décision;
+
+b.
+
+s’identifie correctement, et
 
 c.
 
 indique une adresse de correspondance valable en Suisse lorsqu’il est établi
 à l’étranger.
 
-5 Le registre lève le blocage technique et administratif du nom de domaine 30 jours
+2 Si le titulaire ne s’identifie pas correctement ou n’indique pas une adresse de
 
-après l’exécution d’une demande de blocage au sens de l’al. 1, let. b, à moins que
-fedpol ou une autre autorité suisse intervenant dans le cadre de l’exécution de ses
-tâches n’ait confirmé par décision la mesure prise.
-6 Il documente les cas de blocage et présente un rapport à l’OFCOM chaque tri-
+correspondance valable dans le délai, le registre révoque l’attribution du nom de
+domaine.
 
-mestre ou sur demande. Il peut également informer les services reconnus au sens de
-l’al. 1, let. b, des cas de blocage.
+6
+7
+8
+
+Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+
+7
+
+784.104.2
+Art. 15d9
+
+Télécommunications
+
+Mesures en cas de soupçon d’abus: noms de domaine non attribués
+
+Le registre peut, de son propre fait, ou doit, sur demande d’un service au sens de
+l’art. 15, al. 3, prendre les mesures suivantes concernant un nom de domaine qui
+n’est pas encore attribué s’il y a des raisons fondées de supposer que ce nom de
+domaine pourrait faire l’objet d’une demande d’attribution et d’une utilisation à une
+fin ou d’une manière illicite:
+a.
+
+il s’attribue le nom de domaine ou l’attribue à un tiers qui prête son concours
+à la lutte contre la cybercriminalité;
+
+b.
+
+il redirige à des fins d’analyse le trafic destiné au nom de domaine ou transitant par ce nom de domaine.
+
+Art. 15e10
+
+Mesures en cas de soupçon d’abus: documentation et rapports
+
+1 Le registre documente les cas de blocage et de redirection du trafic.
+2 Il présente périodiquement ou sur demande un rapport à l’OFCOM. Il peut égale-
+
+ment le transmettre aux services reconnus au sens de l’art. 15, al. 3.
 Art. 16
 
 Assistance administrative et coopération
@@ -467,18 +570,39 @@ Assistance administrative et coopération
 et à l’évaluation des menaces, abus et dangers qui touchent ou pourraient toucher la
 gestion du domaine dont il a la charge, l’infrastructure dédiée à cette gestion ou le
 DNS. Il veille à ce que les tiers concernés puissent, sur une base volontaire, échanger avec lui en toute sécurité des informations et des données personnelles sur ces
-menaces, abus ou dangers. Il peut leur communiquer de telles données ou informations personnelles.
+menaces, abus ou dangers. Il peut leur communiquer de telles données ou informations personnelles, au besoin à l’insu des personnes concernées. Cette communication peut être opérée par procédure d’appel.11
 2 Il signale aux services spécialisés de la Confédération les incidents en matière de
 
 sécurité de l’information qui touchent le domaine dont il a la charge ou le DNS. Il
-peut traiter des données personnelles en rapport avec ces incidents et les communiquer aux services spécialisés, au besoin à l’insu des personnes concernées.
+peut traiter des données personnelles en rapport avec ces incidents et les communiquer aux services spécialisés, au besoin à l’insu des personnes concernées. Cette
+communication peut être opérée par procédure d’appel ou par transfert en bloc de
+données.12
 3 Lorsqu’une autorité suisse intervenant dans le cadre de l’exécution de ses tâches le
 
-requiert et que le registraire concerné n’a pas entrepris cette démarche dans les
-10 jours à compter de la requête de l’autorité, le registre demande au titulaire qui ne
-possède pas d’adresse de correspondance valable en Suisse d’indiquer une telle
-adresse dans les 30 jours. Le registre révoque le nom de domaine si le titulaire ne
-s’exécute pas dans le délai imparti.
+requiert, le registre demande au titulaire qui ne possède pas d’adresse de correspondance valable en Suisse d’indiquer une telle adresse et de s’identifier dans les
+
+9
+10
+11
+12
+
+8
+
+Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+
+Domaines Internet. O
+
+784.104.2
+
+30 jours. Le registre révoque le nom de domaine si le titulaire ne s’exécute pas dans
+le délai imparti et informe l’autorité suisse requérante de la révocation.13
 4 Pour le surplus, l’art. 13b LTC s’applique par analogie à l’assistance administrative
 
 garantie par le registre.
@@ -503,15 +627,14 @@ b.
 
 a conclu avec le registre un contrat portant sur l’enregistrement de noms de
 domaine (contrat de registraire).
-7
-
-784.104.2
-
-Télécommunications
 
 2 Le registre a l’obligation de conclure un contrat de registraire lorsque le deman-
 
 deur remplit les conditions suivantes:
+
+13
+14
+
 a.
 
 il s’engage à respecter le droit suisse, en particulier la présente ordonnance
@@ -543,12 +666,22 @@ f.
 il dispose des matériels et logiciels informatiques nécessaires pour assurer la
 sécurité des données personnelles fournies par les requérants de noms de
 domaine et conserve ces dernières dans le respect des dispositions de la loi
-fédérale du 19 juin 1992 sur la protection des données2;
+fédérale du 19 juin 1992 sur la protection des données14;
 
 g.
 
 il s’est acquitté des sûretés exigibles en cas de solvabilité douteuse ou de
 non-paiement; le montant de ces sûretés, rémunérées au taux d’intérêt appliqué aux comptes d’épargne, ne peut excéder la couverture du risque vraisemblable auquel s’expose le registre.
+
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+RS 235.1
+
+9
+
+784.104.2
+
+Télécommunications
 
 3 La demande de conclure un contrat de registraire est adressée au registre. Elle
 
@@ -571,17 +704,7 @@ activité ou se trouve en état de faillite ou en liquidation. Il doit informer 
 8 Les art. 40, al. 1, 3 et 4, et art. 41 s’appliquent par analogie à la surveillance exer-
 
 cée par l’OFCOM sur les registraires.
-2
-
-8
-
-RS 235.1
-
-Domaine Internet. O
-
 Art. 18
-
-784.104.2
 
 Information du public
 
@@ -611,8 +734,14 @@ Obligations des registraires
 1 Les registraires doivent proposer une offre comprenant exclusivement l’attribution
 
 d’un nom de domaine (offre dégroupée).
-2 Ils doivent garantir en tout temps à leurs clients la faculté de transférer la gestion
 
+10
+
+Domaines Internet. O
+
+784.104.2
+
+2 Ils doivent garantir en tout temps à leurs clients la faculté de transférer la gestion
 administrative d’un nom de domaine à un nouveau registraire. Sont réservées les
 prétentions civiles pour inexécution du contrat.
 3 Les registraires doivent conserver la correspondance commerciale, les justificatifs,
@@ -640,19 +769,15 @@ Devoirs d’information
 
 présentant un caractère manifestement illicite ou contraire à l’ordre public dès qu’ils
 en ont connaissance.
-
-9
-
-784.104.2
-
-Télécommunications
-
 2 Ils annoncent immédiatement au registre toute perturbation technique qu’ils cons-
 
 tatent de leurs systèmes, des services d’enregistrement du registre ou de l’exploitation du DNS.
-3 Ils sont tenus de transmettre aux titulaires les informations émanant du registre
+3 Ils sont tenus de transmettre ou de faire transmettre aux titulaires ou aux requérants
 
-pour ces derniers.
+dans les meilleurs délais les informations émanant du registre pour ces derniers. Ils
+veillent à ce que leurs clients concernés soient informés de tout refus d’attribuer des
+noms de domaine au plus tard dans les 3 jours qui suivent la communication de ce
+refus qui leur a été faite par le registre.15
 Art. 22
 
 Relations juridiques
@@ -667,7 +792,18 @@ leurs services d’enregistrement.
 3 Les registraires publient les prix et les conditions générales de leur offre de ser-
 
 vices.
+
+15
+
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+
+11
+
+784.104.2
 Art. 23
+
+Télécommunications
 
 Obligation de collaborer
 
@@ -682,11 +818,7 @@ incidents, au besoin à l’insu des personnes concernées.
 de sécurité de l’information qui touchent leurs systèmes et infrastructures de gestion
 ou le DNS. Ils peuvent traiter et communiquer aux services concernés des données
 personnelles en rapport avec ces incidents, au besoin à l’insu des personnes concernées.
-3 Lorsqu’une autorité suisse intervenant dans le cadre de l’exécution de ses tâches le
-
-requiert, le registraire concerné demande dans les 5 jours à compter de la requête de
-l’autorité au titulaire qui ne possède pas en Suisse d’adresse de correspondance
-valable d’indiquer une telle adresse dans les 30 jours.
+3 …16
 4 Les registraires transmettent sur demande au service de règlement des différends
 
 saisi toutes les données personnelles en leur possession qui sont nécessaires à la
@@ -703,13 +835,6 @@ Demande d’enregistrement
 1 Lorsqu’un registraire dépose une demande d’enregistrement pour le compte d’un
 
 requérant, le registre lance un processus d’attribution d’un nom de domaine.
-
-10
-
-Domaine Internet. O
-
-784.104.2
-
 2 Il traite la demande d’enregistrement lorsque celle-ci:
 
 a.
@@ -736,9 +861,18 @@ et l’existence juridique d’un requérant ou le respect des conditions d’at
 nom de domaine, en particulier:
 a.
 
+16
+
+12
+
 si le requérant est une personne physique: une copie d’un document
 d’identité national ou d’un passeport valable et une attestation de domicile
 actuelle;
+Abrogé par le ch. I de l’O du 15 sept. 2017, avec effet au 1er nov. 2017 (RO 2017 5225).
+
+Domaines Internet. O
+
+784.104.2
 
 b.
 
@@ -755,7 +889,7 @@ commerce étranger ou, lorsque l’extrait ne contient pas d’indications suffi
 d.
 
 le numéro d’identification des entreprises (IDE) au sens de la loi fédérale du
-18 juin 2010 sur le numéro d’identification des entreprises3.
+18 juin 2010 sur le numéro d’identification des entreprises17.
 
 4 Il règle au besoin les modalités du dépôt des demandes d’enregistrement. Il peut
 
@@ -768,22 +902,13 @@ Conditions générales d’attribution
 
 a.
 
-3
-
 la dénomination requise, respectivement l’ACE-String correspondant, comprend de 3 à 63 caractères autorisés; l’OFCOM détermine les caractères
 autorisés et peut prévoir des exceptions concernant le nombre minimum de
 caractères lorsqu’un intérêt public prépondérant le justifie; les abréviations
 comportant deux caractères qui désignent les cantons suisses et les noms de
-communes politiques formés de deux caractères qui sont réservés conforRS 431.03
-
-11
-
-784.104.2
-
-Télécommunications
-
-mément à l’art. 26, al. 1, let. b, peuvent être attribuées aux collectivités
+communes politiques formés de deux caractères qui sont réservés conformément à l’art. 26, al. 1, let. b, peuvent être attribuées aux collectivités
 publiques concernées;
+
 b.
 
 la dénomination requise ne fait pas l’objet d’une réservation conformément à
@@ -804,8 +929,28 @@ au droit en vigueur;
 
 b.
 
-des motifs techniques l’exigent.
+des motifs techniques l’exigent;
 
+c.18 une autorité compétente lui communique que des raisons fondées permettent
+de supposer que le requérant utilisera le nom de domaine demandé à une fin
+ou d’une manière illicite;
+
+17
+18
+
+RS 431.03
+Introduite par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+
+13
+
+784.104.2
+
+Télécommunications
+
+d.19 le requérant demande l’attribution d’un même nom de domaine ayant été
+révoqué conformément à l’art. 15c, al. 2, ou 16, al. 3, sans indiquer une
+adresse de correspondance valable en Suisse.
 3 Il peut refuser d’attribuer un nom de domaine lorsque le requérant se trouve en état
 
 de faillite, en liquidation ou dans une procédure concordataire.
@@ -849,14 +994,7 @@ ou catégories de personnes en faveur desquelles la réservation est prévue, à
 que celles-ci n’aient permis l’attribution à des tiers et sous réserve des dénominations attribuées à des tiers avant leur réservation ou avant l’entrée en vigueur de la
 présente ordonnance. En l’absence d’accord, les désignations homonymes de canton
 et de commune sont attribuées à la commune politique concernée.
-
-12
-
-Domaine Internet. O
-
 Art. 27
-
-784.104.2
 
 Processus d’attribution
 
@@ -869,13 +1007,25 @@ l’attribution ou le refus d’attribution du nom de domaine demandé.
 
 effet dès sa confirmation sous forme électronique par l’intermédiaire du système
 d’enregistrement au registraire opérant pour le compte du requérant concerné.
+
+19
+
+14
+
+Introduite par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+
+Domaines Internet. O
+
+784.104.2
+
 3 Il communique sous forme électronique le refus d’attribuer un nom de domaine par
 
 l’intermédiaire du système d’enregistrement ou au besoin par d’autres moyens au
 registraire opérant pour le compte du requérant concerné.
 4 L’OFCOM rend une décision sur le refus d’attribuer un nom de domaine si, dans
 
-les 30 jours suivant la communication de ce refus, le requérant:
+les 40 jours suivant la communication de ce refus par le registre au registraire opérant pour le compte du requérant, celui-ci:20
 a.
 
 demande une telle décision; et
@@ -918,7 +1068,7 @@ attribués aux entreprises fusionnées;
 b.
 
 en cas de scission ou de transfert de patrimoine régis par la loi du 3 octobre
-2003 sur la fusion4, à la société reprenante, qui devient titulaire des noms de
+2003 sur la fusion21, à la société reprenante, qui devient titulaire des noms de
 domaine attribués à la société transférante mentionnés dans l’inventaire;
 
 c.
@@ -926,11 +1076,15 @@ c.
 aux héritiers du titulaire décédé.
 
 6 Il tombe dans la masse en faillite du titulaire failli.
-4
 
+20
+21
+
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
 RS 221.301
 
-13
+15
 
 784.104.2
 Art. 29
@@ -980,7 +1134,7 @@ des normes ou des mesures d’harmonisation internationales.
 
 2 Le registre révoque l’attribution d’un nom de domaine:
 
-14
+16
 
 a.
 
@@ -1014,7 +1168,7 @@ f.
 
 lorsqu’un tribunal ou un tribunal arbitral l’ordonne dans le cadre d’une procédure qui mène à un jugement ou à une décision exécutoire en Suisse;
 
-Domaine Internet. O
+Domaines Internet. O
 
 g.
 
@@ -1023,16 +1177,57 @@ g.
 lorsqu’une autorité administrative ou de poursuite pénale suisse l’ordonne
 conformément à ses compétences.
 
-3 Comme mesure préliminaire, le registre peut:
+3 Un expert mandaté par un service de règlement des différends, un tribunal, un
 
+tribunal arbitral ou une autorité administrative ou de poursuite pénale suisse peut,
+conformément à ses compétences, ordonner au registre de prendre des mesures
+provisoires; celles-ci peuvent consister notamment à:
 a.
 
-bloquer techniquement le fonctionnement d’un nom de domaine;
+bloquer ou modifier techniquement le fonctionnement d’un nom de domaine
+en supprimant les serveurs de noms qui y sont liés dans le fichier de zone, en
+les remplaçant par de nouveaux serveurs de noms ou en s’abstenant de les
+réintroduire après leur suppression;
 
 b.
 
-bloquer administrativement un nom de domaine en interdisant sa réattribution à un tiers, son transfert ou tout changement de paramètre technique ou
-administratif y relatif.
+bloquer administrativement un nom de domaine en interdisant son attribution ou sa réattribution à un tiers, son transfert ou tout changement de paramètre technique ou administratif y relatif;
+
+c.
+
+transférer un nom de domaine à un nouveau registraire;
+
+d.
+
+corriger, modifier ou supprimer toute information ou paramètre technique ou
+administratif qui concernent la gestion d’un nom de domaine;
+
+e.
+
+corriger, modifier, rendre anonyme ou supprimer toute information qui
+figure dans la banque de données WHOIS;
+
+f.
+
+s’attribuer un nom de domaine ou l’attribuer à une personne désignée;
+
+g.
+
+rediriger à des fins d’analyse le trafic destiné à un nom de domaine ou transitant par ce nom de domaine.22
+
+4 Le registre peut prendre des mesures préliminaires au sens de l’al. 3:
+
+a.
+
+si cela s’avère nécessaire afin de protéger l’intégrité ou la stabilité du DNS
+et s’il est urgent de prévenir la survenance d’un préjudice imminent et difficilement réparable;
+
+b.
+
+durant 5 jours ouvrables au maximum si des raisons fondées permettent de
+supposer que le titulaire utilise le nom de domaine à une fin ou d’une
+manière illicite et s’il est urgent de prévenir la survenance d’un préjudice
+imminent et difficilement réparable.23
 
 Art. 31
 
@@ -1045,6 +1240,20 @@ concerné par l’intermédiaire du système d’enregistrement. Elle entraîne 
 2 L’OFCOM rend une décision sur la révocation d’un nom de domaine si, dans les
 
 30 jours suivant la communication de cette révocation, le titulaire:
+22
+23
+
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+
+17
+
+784.104.2
+
+Télécommunications
+
 a.
 
 demande une telle décision; et
@@ -1076,23 +1285,14 @@ domaine géré par la Confédération ou des tâches particulières liées à ce
 2 Il désigne le ou les délégataires directement ou en lançant une procédure ouverte
 
 ou sélective au sens de l’art. 34, al. 1, de l’ordonnance du 11 décembre 1995 sur les
-marchés publics5.
+marchés publics24.
 Art. 33
 
 Forme de la délégation
 
 La délégation à des tiers de la fonction de registre d’un domaine géré par la Confédération ou de tâches particulières liées à cette fonction doit revêtir la forme d’un
 contrat de droit administratif (contrat de délégation).
-5
-
-RS 172.056.11
-
-15
-
-784.104.2
 Art. 34
-
-Télécommunications
 
 Durée de la délégation
 
@@ -1115,6 +1315,17 @@ Indépendance
 1 Le délégataire ne peut pas en même temps exercer une fonction de registraire pour
 
 le domaine qu’il gère.
+
+24
+
+18
+
+RS 172.056.11
+
+Domaines Internet. O
+
+784.104.2
+
 2 Si le délégataire est lié juridiquement ou économiquement à une entreprise qui
 
 exerce une fonction de registraire pour le domaine, une exécution indépendante des
@@ -1148,9 +1359,6 @@ délégation.
 2 Lorsque la délégation des tâches résulte d’une procédure ouverte ou sélective selon
 
 l’art. 32, al. 2, les règles suivantes s’appliquent:
-
-16
-
 a.
 
 le prix correspond à l’offre;
@@ -1161,10 +1369,6 @@ le prix offert peut être adapté pendant la durée de la délégation si la tâ
 déléguée est modifiée; la différence de prix est calculée d’après les modifications de coûts découlant de l’adaptation des prestations; le délégataire
 soumet une offre à l’OFCOM et apporte la preuve des modifications de
 coûts; pour examiner l’offre, l’OFCOM peut recourir à des valeurs de comparaison et exiger la fourniture de tout document utile.
-
-Domaine Internet. O
-
-784.104.2
 
 3 Lorsque la délégation des tâches a lieu directement, le prix couvre les coûts perti-
 
@@ -1178,9 +1382,18 @@ Obligation d’informer
 
 les documents nécessaires à l’exécution de la présente ordonnance et de ses dispositions d’application.
 2 Ils sont tenus de transmettre gratuitement à l’OFCOM les renseignements nécessaires à l’établissement d’une statistique officielle. Pour le surplus, les art. 97 à 103
-de l’ordonnance du 9 mars 2007 sur les services de télécommunication6 sont applicables par analogie.
+de l’ordonnance du 9 mars 2007 sur les services de télécommunication25 sont applicables par analogie.
 
+25
+
+RS 784.101.1
+
+19
+
+784.104.2
 Art. 40
+
+Télécommunications
 
 Surveillance
 
@@ -1225,16 +1438,7 @@ un délai déterminé.
 
 2 L’OFCOM peut ordonner des mesures provisionnelles.
 
-6
-
-RS 784.101.1
-
-17
-
-784.104.2
 Art. 42
-
-Télécommunications
 
 Modification du contrat de délégation
 
@@ -1259,7 +1463,13 @@ concordataire.
 2 Il peut résilier le contrat de délégation en indemnisant de façon appropriée le
 
 délégataire si les conditions de fait ou de droit ont changé et si la résiliation est
-nécessaire pour préserver des intérêts publics prépondérants. L’indemnité ne comprend pas la compensation du gain manqué. Elle tient compte du montant reçu par le
+nécessaire pour préserver des intérêts publics prépondérants. L’indemnité ne com20
+
+Domaines Internet. O
+
+784.104.2
+
+prend pas la compensation du gain manqué. Elle tient compte du montant reçu par le
 délégataire selon l’al. 5, let. b, pour l’assistance fournie.
 3 L’OFCOM peut reprendre la fonction ou la tâche déléguée ou charger un nouveau
 
@@ -1287,10 +1497,6 @@ informatique indispensable à la poursuite de la fonction ou des tâches délég
 cessation de ses activités et des démarches à entreprendre pour sauvegarder leurs
 prétentions.
 
-18
-
-Domaine Internet. O
-
 Chapitre 4
 
 Domaine «.ch»
@@ -1298,8 +1504,6 @@ Domaine «.ch»
 Art. 44
 
 Objet
-
-784.104.2
 
 Les dispositions du présent chapitre régissent la gestion du domaine de premier
 niveau «.ch» ainsi que la gestion et l’attribution des noms de domaine de deuxième
@@ -1326,7 +1530,12 @@ entités ayant conclu un contrat de registraire avec le registre.
 
 2 Le registre institue un service de règlement des différends au sens de l’art. 14.
 
+21
+
+784.104.2
 Art. 46
+
+Télécommunications
 
 Données mises à la disposition du public
 
@@ -1336,29 +1545,10 @@ a.
 
 la dénomination du nom de domaine attribué et l’ACE-String correspondant;
 
-b.
-
-le nom complet du titulaire du nom de domaine concerné;
-
-c.
-
-l’adresse postale du domicile ou du siège du titulaire, indiquant le nom de la
-rue ou un numéro de case postale, la localité, le code postal, l’Etat ou la province (le canton pour la Suisse) et le pays;
-
-d.
-
-si le titulaire est une personne morale ou une société de personnes, le nom
-d’une personne physique autorisée à le représenter;
-
-e.
-
-la langue déterminante lors d’éventuelles procédures de règlement des différends;
-
-f.
-
-le nom et l’adresse postale du responsable technique, indiquant le nom de la
-rue ou un numéro de case postale, la localité, le code postal, l’Etat ou la province (le canton pour la Suisse) et le pays;
-
+b.26 le nom et l’adresse postale du titulaire du nom de domaine concerné;
+c.27 dans le cas où le nom de domaine concerné est activé, les données des serveurs de noms qui lui sont assignés;
+d. et e. …28
+f.29 le nom et l’adresse postale du responsable technique;
 g.
 
 l’information selon laquelle un nom de domaine est ou non sécurisé par le
@@ -1377,13 +1567,7 @@ domaine concerné.
 
 une utilisation abusive des données mises à la disposition du public, en particulier
 leur utilisation à des fins de publicité ou de promotion commerciale.
-
-19
-
-784.104.2
 Art. 47
-
-Télécommunications
 
 Conditions particulières d’attribution
 
@@ -1407,6 +1591,24 @@ cette gestion au registre du domaine «.ch».
 
 «.ch» s’appliquent par analogie à la gestion d’un domaine «.ch» transposé.
 
+26
+27
+28
+29
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+Abrogées par le ch. I de l’O du 15 sept. 2017, avec effet au 1er nov. 2017
+(RO 2017 5225).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+
+Domaines Internet. O
+
 Chapitre 5
 Section 1
 
@@ -1417,6 +1619,8 @@ Art. 49
 
 Objet
 
+784.104.2
+
 Les dispositions du présent chapitre régissent la gestion du domaine de premier
 niveau «.swiss», ainsi que la gestion et l’attribution des noms de domaine de deuxième niveau qui lui sont subordonnés.
 Art. 50
@@ -1424,9 +1628,6 @@ Art. 50
 Caractéristiques
 
 Le domaine «.swiss» présente les caractéristiques suivantes:
-
-20
-
 a.
 
 il est géré par la Confédération;
@@ -1453,8 +1654,6 @@ e.
 la fonction de registraire est assurée en libre concurrence par l’ensemble des
 entités ayant conclu un contrat de registraire avec le registre.
 
-Domaine Internet. O
-
 Section 2
 
 Registre
@@ -1462,8 +1661,6 @@ Registre
 Art. 51
 
 Tâches particulières
-
-784.104.2
 
 Dans l’exercice de sa fonction, le registre a les tâches particulières suivantes:
 a.
@@ -1480,13 +1677,17 @@ c.
 prendre des mesures de communication commerciale ou de sponsoring afin
 de promouvoir le domaine «.swiss».
 
+23
+
+784.104.2
 Art. 52
+
+Télécommunications
 
 Données mises à la disposition du public
 
-1 Les données suivantes doivent figurer dans la banque de données WHOIS confor-
+1 Les données suivantes doivent figurer dans la banque de données WHOIS:30
 
-mément aux règles qui s’appliquent à l’échelon international:
 a.
 
 la dénomination du nom de domaine attribué et l’ACE-String correspondant;
@@ -1506,10 +1707,7 @@ d.
 les informations relatives au statut technique, opérationnel ou administratif
 du nom de domaine concerné;
 
-e.
-
-les données du serveur de noms assigné au nom de domaine concerné;
-
+e.31 dans le cas où le nom de domaine concerné est activé, les données des serveurs de noms qui lui sont assignés;
 f.
 
 le nom, l’adresse et les données de contact du registraire opérant pour le
@@ -1531,15 +1729,16 @@ Conditions particulières d’attribution
 1 Un nom de domaine est attribué lorsque les conditions particulières suivantes sont
 
 remplies, en sus des conditions générales prévues par l’art. 25:
+
+30
+31
+
+24
+
 a.
 
 le requérant peut faire état d’un lien suffisant avec la Suisse; tel est en particulier le cas lorsque son siège et un réel site administratif ou son domicile se
 trouvent en Suisse, ou s’il peut faire état de la nationalité suisse;
-21
-
-784.104.2
-
-Télécommunications
 
 b.
 
@@ -1556,6 +1755,15 @@ l’usage prévu est conforme au droit suisse; lorsque le nom de domaine est
 utilisé pour offrir des produits ou fournir des services, ou pour faire de la
 publicité en leur faveur, un siège et un réel site administratif ou un domicile
 en Suisse sont indispensables;
+
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+
+Domaines Internet. O
+
+784.104.2
 
 e.
 
@@ -1581,8 +1789,6 @@ la dénomination requise ne correspond ou ne s’apparente pas à une dénominat
 
 2 Le registre peut refuser l’attribution d’un nom de domaine:
 
-22
-
 a.
 
 lorsque la dénomination choisie peut manifestement porter à confusion avec
@@ -1601,63 +1807,23 @@ c.
 lorsque les caractéristiques ou les valeurs qui sous-tendent le domaine
 s’opposent à cette attribution.
 
-Domaine Internet. O
-
-784.104.2
-
 3 Dans des cas exceptionnels, le registre peut attribuer des noms de domaine qui ne
 
 remplissent pas les conditions particulières mises à l’attribution lorsque l’intérêt de
 cette attribution pour la communauté suisse le justifie.
-Art. 54
 
-Attribution privilégiée
+25
 
-1 Des noms de domaine peuvent être attribués avant l’ouverture générale du domaine
+784.104.2
 
-«.swiss» dans les catégories suivantes de dénominations:
-a.
+Télécommunications
 
-les dénominations pouvant objectivement être considérées comme relevant
-des collectivités publiques et autres organisations de droit public suisses ou
-de leurs activités publiques;
+Art. 5432
+Art. 5533
 
-b.
+Eligibilité
 
-les marques protégées en Suisse et les autres droits attachés à des signes distinctifs protégés par la législation suisse;
-
-c.
-
-les marques inscrites dans la Trademark Clearing House conformément aux
-règles qui s’appliquent à l’échelon international;
-
-d.
-
-les dénominations ou catégories de dénominations concernant des activités
-ou des secteurs d’activités essentiels pour la Suisse ou ses communautés.
-
-2 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-
-communication (DETEC) détermine les catégories de dénomination bénéficiant
-d’une attribution privilégiée, leur ordre de priorité et la durée de la ou des périodes
-d’attribution en fonction des règles qui s’appliquent à l’échelon international, des
-besoins promotionnels pour le domaine et des contraintes opérationnelles en vue de
-créer un espace de nommage de qualité aussi sûr que possible. Il tient compte des
-conditions du marché national et international des noms de domaine. Le registre fixe
-et publie les dates à partir desquelles les périodes d’attribution privilégiée ont lieu.
-3 Le registre publie sur son site Internet après clôture de chaque période d’attribution
-privilégiée l’ensemble des demandes d’enregistrement de noms de domaine déposées qui remplissent a priori les conditions générales et particulières d’attribution.
-L’art. 57, al. 2 et 3, s’applique pour le surplus.
-4 Le registre fixe et publie la date d’ouverture générale à partir de laquelle l’attri-
-
-bution de noms de domaine peut être requise dans toutes les catégories de dénomination.
-Art. 55
-
-Eligibilité et ouverture échelonnée
-
-1 L’éligibilité à l’attribution d’un nom de domaine peut faire l’objet d’une ouverture
-
-échelonnée en fonction des catégories suivantes de personnes:
+Sont éligibles à l’attribution d’un nom de domaine:
 a.
 
 les collectivités publiques ou autres organisations de droit public suisses;
@@ -1670,23 +1836,8 @@ site administratif en Suisse;
 c.
 
 les associations et les fondations non inscrites au registre du commerce
-suisse ayant leur siège et un réel site administratif en Suisse;
+suisse ayant leur siège et un réel site administratif en Suisse.
 
-23
-
-784.104.2
-d.
-
-Télécommunications
-
-les personnes physiques ayant leur domicile en Suisse ou possédant la nationalité suisse.
-
-2 Le DETEC fixe l’ordre, la planification et les modalités d’application de l’ouver-
-
-ture échelonnée en fonction des règles qui s’appliquent à l’échelon international, des
-besoins promotionnels pour le domaine et des contraintes opérationnelles en vue de
-créer un espace de nommage de qualité aussi sûr que possible. Il tient compte des
-conditions du marché national et international des noms de domaine.
 Art. 56
 
 Mandat de nommage
@@ -1712,9 +1863,11 @@ sur la base d’une candidature spontanée.
 
 doit:
 
-7
+32
+33
+34
 
-24
+26
 
 a.
 
@@ -1738,19 +1891,21 @@ ou services offerts en lien avec ce nom bénéficient à l’ensemble de la comm
 e.
 
 montrer de quelle manière il veillera à ce que les exigences prévues au titre 2
-de la loi du 28 août 1992 sur la protection des marques7 sont respectées par
-tous les produits proposés à l’aide d’un nom de domaine dont la dénomination se réfère à un produit, à ses caractéristiques ou à une catégorie de produits;
+de la loi du 28 août 1992 sur la protection des marques34 sont respectées par
+tous les produits proposés à l’aide d’un nom de domaine dont la dénominaAbrogé par le ch. I de l’O du 15 sept. 2017, avec effet au 1er nov. 2017 (RO 2017 5225).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+RS 232.11
 
+Domaines Internet. O
+
+784.104.2
+
+tion se réfère à un produit, à ses caractéristiques ou à une catégorie de produits;
 f.
 
 démontrer dans quelle mesure son projet apporte une plus-value pour la
 communauté concernée et pour la communauté suisse;
-
-RS 232.11
-
-Domaine Internet. O
-
-784.104.2
 
 g.
 
@@ -1807,15 +1962,14 @@ b.
 requérantes qui prévoit une utilisation du nom de domaine concerné apportant une plus-value clairement supérieure pour la communauté suisse par
 rapport aux autres utilisations prévues; si aucun projet ne satisfait à cette
 exigence et que les collectivités publiques ou organisations de droit public
-requérantes ne peuvent se mettre d’accord sur une candidature unique ou
-commune, le registre renonce à attribuer le nom de domaine;
-
-25
+27
 
 784.104.2
 
 Télécommunications
 
+requérantes ne peuvent se mettre d’accord sur une candidature unique ou
+commune, le registre renonce à attribuer le nom de domaine;
 c.
 
 par principe au requérant qui dispose d’un droit attaché à un signe distinctif
@@ -1859,7 +2013,7 @@ Art. 58
 Le registre peut révoquer, de son propre fait ou sur demande du registraire concerné,
 l’attribution d’un nom de domaine:
 
-26
+28
 
 a.
 
@@ -1879,13 +2033,13 @@ lorsque le nom de domaine contient une dénomination géographique qui
 présente un intérêt particulier pour tout ou partie de la communauté suisse et
 est requis par une collectivité publique ou une autre organisation de droit
 public; celle-ci verse à l’ancien titulaire un dédommagement qui comprend
-l’ensemble des frais d’enregistrement et de gestion du nom de domaine
-révoqué;
 
-Domaine Internet. O
+Domaines Internet. O
 
 784.104.2
 
+l’ensemble des frais d’enregistrement et de gestion du nom de domaine
+révoqué;
 d.
 
 lorsque des motifs laissent raisonnablement supposer que le titulaire a
@@ -1938,7 +2092,7 @@ disposition du public.
 
 règles nécessaires, elle gère ce domaine conformément aux dispositions de la présente ordonnance qui régissent le domaine «.ch».
 
-27
+29
 
 784.104.2
 
@@ -1958,139 +2112,34 @@ des accords internationaux portant sur des questions techniques ou administrativ
 
 Section 2
 
-Dispositions transitoires
+…
 
-Art. 61
-
-Clients de SWITCH
-
-1 A compter de l’entrée en vigueur de la présente ordonnance, SWITCH, en sa
-
-qualité de registre mandaté, ne peut plus établir de nouvelles relations contractuelles
-avec des clients finaux.
-2 SWITCH peut encore prolonger ses relations contractuelles avec des clients finaux
-
-dans les 3 mois suivant l’entrée en vigueur de la présente ordonnance et pour
-12 mois au plus.
-3 Les clients finaux de SWITCH doivent charger un registraire de gérer leurs noms
-
-de domaine. Si, malgré une invitation répétée à le faire, ils ne désignent pas de
-registraire, SWITCH peut à la fin du contrat désactiver les noms de domaine.
-4 Les noms de domaine qui n’ont été transférés à aucun registraire quatre mois après
-
-l’échéance du contrat sont révoqués. Ils ne peuvent être réattribués à un tiers que
-40 jours après leur révocation.
-5 L’OFCOM et SWITCH établissent conjointement les conditions-cadres en vue de
-
-garantir le déroulement non discriminatoire et transparent de la migration des clients
-finaux vers un nouveau registraire conformément aux al. 3 et 4.
-Art. 62
-
-Contrat de délégation avec SWITCH
-
-1 Le contrat de délégation du 31 janvier 2007 conclu entre l’OFCOM et SWITCH
-
-peut être prolongé au plus tard jusqu’au 30 juin 2018.
-2 Les conditions suivantes, entre autres, s’appliquent à la prolongation du contrat de
-
-délégation:
-
-28
-
-a.
-
-les prix de détail applicables au moment de l’entrée en vigueur de la présente
-ordonnance demeurent inchangés jusqu’à l’échéance du contrat de délégation;
-
-b.
-
-le prix de gros valable lors de l’entrée en vigueur de la présente ordonnance
-peut être adapté durant la période de délégation en fonction des coûts et des
-revenus provenant de l’activité déléguée; toute modification du prix est
-soumise à l’approbation de l’OFCOM;
-
-Domaine Internet. O
-
-784.104.2
-
-c.
-
-les revenus provenant des prix facturés par SWITCH servent à couvrir les
-coûts de l’activité déléguée et à réaliser un gain équitable; sont déterminants
-les coûts pertinents d’un fournisseur efficace;
-
-d.
-
-l’OFCOM examine chaque année les coûts et les revenus que SWITCH fait
-valoir et détermine l’excédent ou la perte en résultant; il fixe sur cette base
-l’excédent cumulé existant à la fin de l’année;
-
-e.
-
-SWITCH remet à l’OFCOM les documents nécessaires à l’examen des
-coûts, conformément aux dispositions pertinentes du contrat du 31 janvier
-2007; la présentation des coûts par secteur d’activité ainsi que l’état des
-investissements doivent être remis à l’OFCOM jusqu’au 31 mai de l’année
-suivante; celui-ci peut exiger de SWITCH la production d’autres documents
-et informations nécessaires à l’examen des coûts;
-
-f.
-
-le site Internet www.nic.ch ne sert qu’à l’activité du registre et ne peut contenir aucune information ou lien concernant d’autres activités de SWITCH
-ou de registraires; à l’échéance du contrat de délégation, SWITCH transfère
-le droit d’utiliser le nom de domaine nic.ch à l’OFCOM ou à un délégataire
-désigné par lui.
-
-Art. 63
-
-Utilisation d’éventuels excédents
-
-1 Au terme de la durée de délégation, SWITCH doit verser la totalité de l’excédent
-
-cumulé restant à la caisse fédérale dans le délai d’un mois.
-2 L’OFCOM affecte l’excédent qui lui est versé avant l’expiration du contrat de
-
-délégation au financement de tâches et projets d’intérêt public dans le cadre de la
-gestion du DNS. Il désigne les tâches et projets bénéficiant d’un financement, fixe
-les conditions mises au financement et en surveille la bonne exécution. Il publie la
-liste des tâches et projets désignés avec les montants alloués et les noms des bénéficiaires.
-3 L’excédent non utilisé selon l’al. 2 doit être versé à la caisse fédérale à la fin de la
-période de délégation.
-
-Art. 64
-
-Contrats de partenaires
-
-1 Les partenaires de SWITCH sont considérés comme des registraires pour le do-
-
-maine «.ch» au sens de la présente ordonnance.
-2 Les contrats de partenaires existants doivent être adaptés au nouveau droit dans le
-
-délai de deux ans à compter de l’entrée en vigueur de la présente ordonnance.
-
-29
-
-784.104.2
+Art. 61 à 6435
 
 Section 3
-
-Télécommunications
 
 Entrée en vigueur
 
 Art. 65
 La présente ordonnance entre en vigueur le 1er janvier 2015.
 
+35
+
 30
 
-Domaine Internet. O
+Abrogés par ch. I de l’O du 15 sept. 2017, avec effet au 1er nov. 2017 (RO 2017 5225).
+
+Domaines Internet. O
 
 784.104.2
-Annexe
+Annexe36
 (art. 3)
 
 Termes et abréviations
 Au sens de la présente ordonnance, on entend par:
+
+36
+
 a.
 
 DNS (système des noms de domaine [Domain Name System]): système mettant en œuvre une organisation collective et une gestion structurée de
@@ -2150,18 +2199,22 @@ domaine de pays de premier niveau: (country code Top Level Domain
 [ccTLD]): domaine de premier niveau dont la désignation, formée par une
 chaîne de caractères conforme à la norme ISO 3166-1 alpha-2, identifie un
 pays ou une zone géographique;
+Mise à jour selon le ch. II de l’O du 15 sept. 2017, en vigueur depuis le 1er nov. 2017
+(RO 2017 5225).
+
+31
+
+784.104.2
+
+Télécommunications
 
 k.
 
 banque de données WHOIS: banque de données qui garantit à toute personne
 intéressée un accès en temps réel à des informations relatives aux titulaires
 de noms de domaine;
-31
 
-784.104.2
 l.
-
-Télécommunications
 
 registre (registry): entité chargée de l’organisation, de l’administration et de
 la gestion centrales d’un domaine de premier niveau, ainsi que de l’attribution et de la révocation des droits d’utilisation sur les noms de domaine
@@ -2191,8 +2244,7 @@ q.
 
 dénomination à caractère générique: dénomination qui se réfère à ou décrit
 d’une manière générale une catégorie ou une classe de biens, de services, de
-personnes, de groupes, d’organisations, de choses, de techniques, de secteurs
-ou encore d’activités;
+personnes, de groupes, d’organisations, de produits, de techniques, de secteurs ou encore d’activités;
 
 r.
 

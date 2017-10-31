@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/701"
 title: "Verordnung vom 5. November 2014 über Internet-Domains (VID)"
 short: "VID"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/701/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-701-20150101-de-pdf-a.pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/701/20171101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-701-20171101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 784.104.2
 
 (VID)
-vom 5. November 2014 (Stand am 1. Januar 2015)
+vom 5. November 2014 (Stand am 1. November 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 28 Absätze 2 und 2bis, 48a, 59 Absatz 3, 62 und 64 Absatz 2
@@ -234,17 +234,12 @@ i.
 
 Bekämpfung der Cyberkriminalität nach den Bestimmungen dieser Verordnung;
 
-j.
+j.2
 
-Bereitstellung einer leicht auffindbaren und zugänglichen Website, auf der
-alle nützlichen Informationen über die Tätigkeit der Registerbetreiberin sowie ein Verzeichnis der Registrare, das nach gewünschten Dienstleistungen
-durchsucht werden kann, online abrufbar sind;
+Bereitstellung einer spezifischen und leicht zugänglichen Website, auf der
+alle nützlichen Informationen über die Tätigkeit der Registerbetreiberin online abrufbar sind;
 
-k.
-
-Bereitstellung eines Systems zugunsten der Registrare, mit dem die im Registrar-Verzeichnis zu publizierenden Informationen in vereinheitlichter
-Form verwaltet werden können.
-
+k.3 …
 2 Die Registerbetreiberin prüft die Aktivitäten der Registrare sowie der Halterinnen
 
 und Halter nicht generell und kontinuierlich. Sie ist nicht verpflichtet, Tatsachen und
@@ -261,8 +256,15 @@ einem Tätigkeitsjournal fest.
 2 Sie bewahrt die entsprechenden Daten und Belege während zehn Jahren ab Wider-
 
 ruf eines Domain-Namens auf.
+2
+3
 
 4
+
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+Aufgehoben durch Ziff. I der V vom 15. Sept. 2017, mit Wirkung seit 1. Nov. 2017
+(AS 2017 5225).
 
 Internet-Domains. V
 
@@ -401,46 +403,124 @@ bei ihr vorhandenen Personendaten, die für die Beilegung der Streitigkeit notwe
 sind.
 4 Sie
 
-kann die Expertenentscheide veröffentlichen oder veröffentlichen lassen;
-ausgenommen sind Namen und andere persönliche Angaben, welche die Identifikation der Parteien erlauben.
-Art. 15
+kann die Expertenentscheide veröffentlichen oder veröffentlichen lassen.
+Namen und andere persönliche Angaben der Parteien dürfen nur publiziert werden,
+wenn sie für das Verständnis der Entscheide zwingend erforderlich sind.4
 
-Blockierung eines Domain-Namens bei Missbrauchsverdacht
-
-1 Die Registerbetreiberin muss einen Domain-Namen technisch und administrativ
-
-blockieren, wenn die folgenden Voraussetzungen erfüllt sind:
+4
 
 6
 
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+
 Internet-Domains. V
+
+Art. 155
 
 784.104.2
 
+Massnahmen bei Missbrauchsverdacht: Blockierung
+
+1 Die Registerbetreiberin kann einen Domain-Namen für höchstens fünf Werktage
+
+technisch und administrativ blockieren, wenn der begründete Verdacht besteht, dass
+der Domain-Name benutzt wird, um:
 a.
 
-Es besteht der begründete Verdacht, dass der Domain-Name benutzt wird:
-1. um mit unrechtmässigen Methoden an sensible Daten zu gelangen; oder
-2. um schädliche Software zu verbreiten.
+mit unrechtmässigen Methoden an sensible Daten zu gelangen;
 
 b.
 
-Eine zur Bekämpfung der Cyberkriminalität vom BAKOM anerkannte Stelle
-hat die Blockierung beantragt.
+schädliche Software zu verbreiten oder zu nutzen; oder
 
-2 Sind die Voraussetzungen nach Absatz 1 Buchstabe a erfüllt, liegt aber kein Blo-
+c.
 
-ckierungsantrag nach Absatz 1 Buchstabe b vor, so kann die Registerbetreiberin
-einen Domain-Namen für höchstens fünf Werktage technisch und administrativ
-blockieren. Nach Ablauf der festgelegten Frist hebt sie jede Massnahme auf, die
-nicht durch eine anerkannte Stelle nach Absatz 1 Buchstabe b bestätigt wird.
-3 Die Registerbetreiberin teilt der Halterin oder dem Halter die Blockierung umge-
+Handlungen im Sinne von Buchstabe a oder b zu unterstützen.
 
-hend elektronisch mit. Wenn nötig fordert sie die Halterin oder den Halter gleichzeitig auf, eine gültige Korrespondenzadresse in der Schweiz zu bezeichnen und innerhalb von 30 Tagen ihre oder seine Identität bekannt zu geben. Sie widerruft den
-Domain-Namen, wenn die Halterin oder der Halter der Aufforderung nicht fristgerecht nachkommt.
-4 Das Bundesamt für Polizei (fedpol) erlässt eine Verfügung über die Blockierung,
-wenn die Halterin oder der Halter innerhalb von 30 Tagen nach der Blockierung:
+2 Sie kann die Blockierung um höchstens 30 Tage verlängern, wenn:
 
+a.
+
+der begründete Verdacht besteht, dass die Halterin oder der Halter falsche
+Identifizierungsangaben macht oder unrechtmässig die Identität eines Dritten
+verwendet; und
+
+b.
+
+die zeitliche Dringlichkeit besteht, einen drohenden, nicht leicht wiedergutzumachenden Nachteil abzuwenden.
+
+3 Eine zur Bekämpfung der Cyberkriminalität vom BAKOM anerkannte Stelle kann
+
+die Blockierung für höchstens 30 Tage verlangen, wenn die Voraussetzungen nach
+Absatz 1 erfüllt sind.
+4 Eine Blockierung über die in diesem Artikel genannten Maximalfristen hinaus
+
+kann nur aufrechterhalten werden, wenn das Bundesamt für Polizei (fedpol) dies
+anordnet.
+Art. 15a6
+
+Massnahmen bei Missbrauchsverdacht:
+Umleitung des Datenverkehrs
+
+Die Registerbetreiberin leitet den zu einem Domain-Namen führenden oder über
+diesen geführten Datenverkehr zu Analysezwecken um, wenn folgende Voraussetzungen erfüllt sind:
+
+5
+6
+
+a.
+
+Der betreffende Domain-Name ist nach Artikel 15 blockiert.
+
+b.
+
+Die Bearbeitung von Informationen dient einzig dazu, von Handlungen nach
+Artikel 15 Absatz 1 betroffene Personen zu identifizieren und zu informieren
+sowie die Funktionsweise zu analysieren, damit Techniken entwickelt werden können, die das Erkennen, Bekämpfen, Beschränken oder Nachverfolgen solcher Handlungen ermöglichen; die erfassten Informationen, die keinen Bezug zu diesen Handlungen haben, dürfen nicht verwendet und müssen
+unmittelbar gelöscht werden.
+
+c.
+
+Die Umleitung des Datenverkehrs zu Analysezwecken wird beantragt:
+1. von einer Stelle nach Artikel 15 Absatz 3 für höchstens 30 Tage,
+2. vom fedpol.
+
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+
+7
+
+784.104.2
+Art. 15b7
+
+Fernmeldeverkehr
+
+Massnahmen bei Missbrauchsverdacht: Information und Antrag
+auf Identifikation
+
+1 Die Registerbetreiberin informiert die Halterin oder den Halter des betreffenden
+
+Domain-Namens umgehend elektronisch über die Blockierung oder die Umleitung
+des Datenverkehrs.
+2 Wenn nötig, fordert sie die Halterin oder den Halter gleichzeitig auf, eine gültige
+
+Korrespondenzadresse in der Schweiz zu bezeichnen und innerhalb von 30 Tagen
+ihre oder seine Identität bekannt zu geben.
+3 Die Information an die Halterin oder den Halter kann zu einem späteren Zeitpunkt
+
+erfolgen, wenn dies zum Schutz von überwiegenden öffentlichen oder privaten
+Interessen erforderlich ist.
+Art. 15c8
+
+Massnahmen bei Missbrauchsverdacht: Verfügung und Widerruf
+
+1 Das fedpol erlässt eine Verfügung über die Blockierung oder die Umleitung des
+
+Datenverkehrs, wenn die Halterin oder der Halter innerhalb von 30 Tagen nach der
+Mitteilung der Massnahme durch die Registerbetreiberin:
 a.
 
 eine solche Verfügung verlangt;
@@ -451,19 +531,61 @@ ihre oder seine Identität korrekt bekannt gibt; und
 
 c.
 
-bei Sitz oder Wohnsitz im Ausland eine gültige Korrespondenzadresse in der
-Schweiz bezeichnet.
+eine gültige Korrespondenzadresse in der Schweiz bezeichnet, falls ihr oder
+sein Sitz oder Wohnsitz im Ausland liegt.
 
-5 Die Registerbetreiberin hebt 30 Tage nach Erledigung eines Antrags auf Blockie-
+2 Wenn die Halterin oder der Halter innerhalb dieser Frist ihre oder seine Identität
 
-rung nach Absatz 1 Buchstabe b die technische und administrative Blockierung des
-Domain-Namens auf, sofern fedpol oder eine andere Schweizer Behörde, die im
-Rahmen ihrer Zuständigkeit interveniert, die getroffene Massnahme nicht mittels
-Verfügung bestätigt.
-6 Sie dokumentiert die Fälle von Blockierung und erstattet dem BAKOM vierteljähr-
+nicht korrekt bekannt gibt oder keine gültige Korrespondenzadresse in der Schweiz
+bezeichnet, widerruft die Registerbetreiberin die Zuteilung des Domain-Namens.
+Art. 15d9
 
-lich oder auf Verlangen Bericht. Sie kann den anerkannten Stellen nach Absatz 1
-Buchstabe b über Blockierungen Auskunft geben.
+Massnahmen bei Missbrauchsverdacht: nicht zugeteilte DomainNamen
+
+Die Registerbetreiberin kann aus eigenem Anlass oder muss auf Antrag einer Stelle
+nach Artikel 15 Absatz 3 für noch nicht zugeteilte Domain-Namen folgende Massnahmen ergreifen, wenn der begründete Verdacht besteht, dass eine Zuteilung und
+Nutzung zu einem unrechtmässigen Zweck oder auf unrechtmässige Weise erfolgen
+könnte:
+
+7
+8
+9
+
+8
+
+a.
+
+Sie teilt den Domain-Namen sich selber oder einem Dritten, der seine Mitarbeit bei der Bekämpfung der Cyberkriminalität anbietet, zu.
+
+b.
+
+Sie leitet den zum Domain-Namen führenden oder über diesen geführten
+Datenverkehr zu Analysezwecken um.
+
+Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+
+Internet-Domains. V
+
+Art. 15e10
+
+784.104.2
+
+Massnahmen bei Missbrauchsverdacht: Dokumentation und Bericht
+
+1 Die
+
+Registerbetreiberin dokumentiert Blockierungen sowie Umleitungen des
+Datenverkehrs.
+
+2 Sie erstattet dem BAKOM periodisch oder auf Verlangen Bericht. Die Registerbe-
+
+treiberin kann den Bericht ausserdem an die anerkannten Stellen nach Artikel 15
+Absatz 3 weiterleiten.
 Art. 16
 
 Amtshilfe und Zusammenarbeit
@@ -471,31 +593,47 @@ Amtshilfe und Zusammenarbeit
 1 Die Registerbetreiberin kann mit Dritten zusammenarbeiten, die ihre Mitarbeit zur
 
 Feststellung und Beurteilung von Bedrohungen, Missbräuchen und Gefahren anbieten, welche die von ihr verwalteten Domains, die dazugehörende Infrastruktur oder
-das DNS betreffen oder betreffen könnten. Sie sorgt dafür, dass die betreffenden
-Dritten mit ihr auf freiwilliger Basis und in gesicherter Form Informationen und
-Personendaten im Zusammenhang mit solchen Bedrohungen, Missbräuchen und
-Gefahren austauschen können. Sie kann den betreffenden Dritten solche Personendaten und personenbezogenen Informationen übermitteln.
+das DNS betreffen oder betreffend könnten. Sie sorgt dafür, dass die betreffenden
+Dritten mit ihr auf freiwilliger Basis und in gesicherter Form personenbezogene
+Informationen und Personendaten im Zusammenhang mit solchen Bedrohungen,
+Missbräuchen und Gefahren austauschen können. Sie kann ihnen solche personenbezogenen Informationen und Personendaten bekannt geben, nötigenfalls auch ohne
+Wissen der betroffenen Personen. Diese Bekanntgabe kann im Abrufverfahren
+erfolgen.11
 2 Sie
 
 meldet den spezialisierten Bundesbehörden Zwischenfälle im Bereich der
-Informationssicherheit, welche die von ihr verwaltete Domain oder das DNS betref7
+Informationssicherheit, welche die von ihr verwaltete Domain oder das DNS betreffen. Sie kann die Personendaten im Zusammenhang mit diesen Zwischenfällen
+bearbeiten und den spezialisierten Stellen bekannt geben, nötigenfalls auch ohne
+Wissen der betroffenen Personen. Diese Bekanntgabe kann im Abrufverfahren oder
+durch blockweise Übertragung der Daten erfolgen.12
+
+3 Auf Verlangen einer im Rahmen ihrer Zuständigkeit intervenierenden Schweizer
+
+Behörde fordert die Registerbetreiberin die Halterin oder den Halter eines DomainNamens ohne gültige Schweizer Korrespondenzadresse auf, innerhalb von 30 Tagen
+eine solche zu bezeichnen und die Identität bekannt zu geben. Die Registerbetreiberin widerruft den Domain-Namen, wenn die Halterin oder der Halter der Aufforderung nicht fristgerecht nachkommt; sie teilt den Widerruf der ersuchenden Schweizer Behörde mit.13
+4 Im Übrigen ist Artikel 13b FMG auf die von der Registerbetreiberin gewährte
+
+Amtshilfe sinngemäss anwendbar.
+
+10
+11
+12
+13
+
+Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+
+9
 
 784.104.2
 
 Fernmeldeverkehr
-
-fen. Sie kann die Personendaten im Zusammenhang mit diesen Zwischenfällen
-bearbeiten und den spezialisierten Stellen bekannt geben, nötigenfalls auch ohne
-Wissen der betroffenen Personen.
-3 Verlangt eine Schweizer Behörde im Rahmen ihrer Zuständigkeit vom Registrar,
-
-dass eine Halterin oder ein Halter eines Domain-Namens innerhalb von 30 Tagen
-eine gültige Korrespondenzadresse in der Schweiz bezeichnet, und unternimmt der
-Registrar die notwendigen Schritte nicht innerhalb von zehn Tagen ab Gesuchseingang, so fordert die Registerbetreiberin die Halterin oder den Halter des DomainNamens zur Erfüllung der entsprechenden Pflicht auf. Die Registerbetreiberin widerruft den Domain-Namen, wenn die Halterin oder der Halter der Aufforderung
-nicht fristgerecht nachkommt.
-4 Im Übrigen ist Artikel 13b FMG auf die von der Registerbetreiberin gewährte
-
-Amtshilfe sinngemäss anwendbar.
 
 3. Abschnitt: Registrare
 Art. 17
@@ -518,9 +656,6 @@ von Domain-Namen abgeschlossen hat.
 2 Die Registerbetreiberin muss einen Registrarvertrag abschliessen, wenn die Ge-
 
 suchstellerin oder der Gesuchsteller die folgenden Bedingungen erfüllt:
-
-8
-
 a.
 
 Sie oder er verpflichtet sich zur Einhaltung des schweizerischen Rechts, insbesondere der vorliegenden Verordnung, ihrer Ausführungsbestimmungen
@@ -545,15 +680,11 @@ e.
 Sie oder er verfügt über die notwendigen personellen und technischen Ressourcen, um die Ablage und Aktualisierung der administrativen und technischen Daten zu gewährleisten, die von Personen, die einen Domain-Namen
 beantragen, oder von Halterinnen und Haltern von Domain-Namen eingereicht werden.
 
-Internet-Domains. V
-
-784.104.2
-
 f.
 
 Sie oder er verfügt im Bereich Informatik über die notwendige Hard- und
 Software zur Gewährleistung der Sicherheit der Personendaten, die von Personen eingereicht werden, die einen Domain-Namen beantragen, und bewahrt diese Daten unter Einhaltung der Bestimmungen des Bundesgesetzes
-vom 19. Juni 19922 über den Datenschutz auf.
+vom 19. Juni 199214 über den Datenschutz auf.
 
 g.
 
@@ -567,6 +698,16 @@ Sparkontos zu verzinsen.
 Gesuch um Abschluss eines Registrarvertrags ist der Registerbetreiberin
 einzureichen. Es beinhaltet alle Dokumente, Angaben und Informationen, die notwendig sind, um zu beurteilen, ob die Gesuchstellerin oder der Gesuchsteller die
 Voraussetzungen erfüllt.
+
+14
+
+10
+
+SR 235.1
+
+Internet-Domains. V
+
+784.104.2
 
 4 Änderungen von Tatsachen, die Grundlage des Vertrags bilden, sind der Register-
 
@@ -607,16 +748,6 @@ Recht auf Zugriff auf das Registrierungssystem
 1 Die Registrare, die einen Registrarvertrag abgeschlossen haben, können auf das
 
 Registrierungssystem der Registerbetreiberin zugreifen und Domain-Namen im
-2
-
-SR 235.1
-
-9
-
-784.104.2
-
-Fernmeldeverkehr
-
 Namen Dritter und zu deren Lasten registrieren und verwalten. Sie können sich
 Domain-Namen im eigenen Namen für den Eigenbedarf zuweisen.
 2 Sie können ihr Recht nur so weit geltend machen, als die von der Registerbetreibe-
@@ -635,6 +766,13 @@ eines Domain-Namens beinhaltet (entbündeltes Angebot).
 administrative Verwaltung eines Domain-Namens an einen anderen Registrar zu
 transferieren. Vorbehalten bleiben zivilrechtliche Forderungen wegen Nichterfüllung
 des Vertrags.
+
+11
+
+784.104.2
+
+Fernmeldeverkehr
+
 3 Sie müssen die Geschäftskorrespondenz, Belege, Titel und Journaldateien (log
 
 files), geordnet nach Domain-Namen, während zehn Jahren ab Aufhebung der
@@ -665,9 +803,12 @@ Ordnung verstossen, sobald sie davon Kenntnis haben.
 
 sie an ihren Systemen, ihren Registrierungsdienstleistungen oder im Betrieb des
 DNS feststellen.
-3 Sie leiten sämtliche Informationen der Registerbetreiberin an ihre Kundinnen und
-Kunden weiter.
+3 Sie leiten sämtliche Informationen der Registerbetreiberin unverzüglich den Halte-
 
+rinnen und Halter oder den Gesuchstellerinnen und Gesuchstellern weiter oder
+lassen sie übermitteln. Die Registrare informieren ihre Kundinnen und Kunden über
+die Verweigerung der Zuteilung von Domain-Namen spätestens drei Tage nach der
+entsprechenden Mitteilung durch die Registerbetreiberin.15
 Art. 22
 
 Rechtsbeziehungen
@@ -675,13 +816,6 @@ Rechtsbeziehungen
 1 Die Rechtsbeziehungen zwischen Registraren, Gesuchstellerinnen und Gesuchstel-
 
 lern sowie Halterinnen und Haltern von Domain-Namen unterstehen dem Privatrecht. Vorbehalten bleiben die Bestimmungen dieser Verordnung und ihrer Ausführungsvorschriften.
-
-10
-
-Internet-Domains. V
-
-784.104.2
-
 2 Die Registrare sind in der Preisfestlegung für ihre Registrierungsdienstleistungen
 
 frei; vorbehalten bleibt Artikel 40 Absatz 4 FMG.
@@ -696,17 +830,24 @@ Pflicht zur Zusammenarbeit
 
 Missbräuche und Gefahren zu identifizieren, welche die Verwaltung der Domains
 und der ihnen untergeordneten Domain-Namen, die dafür verwendete Infrastruktur
+15
+
+12
+
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+
+Internet-Domains. V
+
+784.104.2
+
 oder das DNS betreffen oder betreffen könnten. Sie können Personendaten im Zusammenhang mit solchen Vorfällen bearbeiten, nötigenfalls auch ohne Wissen der
 betroffenen Personen.
 2 Sie melden den zuständigen Stellen des Bundes sicherheitsrelevante Zwischenfälle
 
 in ihren Systemen, ihrer Verwaltungsinfrastruktur oder dem DNS. Sie können Personendaten im Zusammenhang mit Zwischenfällen bearbeiten und den zuständigen
 Stellen weiterleiten, nötigenfalls auch ohne Wissen der betroffenen Personen.
-3 Auf Verlangen einer im Rahmen ihrer Zuständigkeit intervenierenden Schweizer
-
-Behörde fordert der betreffende Registrar die Halterin oder den Halter eines Domain-Namens ohne gültige Korrespondenzadresse in der Schweiz innerhalb von
-fünf Tagen nach Eingang des Ersuchens auf, eine solche innerhalb von 30 Tagen zu
-bezeichnen.
+3 …16
 4 Die Registrare übermitteln dem angerufenen Streitbeilegungsdienst auf Verlangen
 
 alle bei ihnen vorhandenen Personendaten, die für die Beilegung einer Streitigkeit
@@ -733,16 +874,7 @@ und Dokumente enthält, insbesondere:
 1. die gewünschte Bezeichnung des Domain-Namens,
 2. die aktuellen, vollständigen und korrekten Angaben der Gesuchstellerin
 oder des Gesuchstellers, insbesondere deren oder dessen Namen, Postund E-Mail-Adresse,
-
-11
-
-784.104.2
-
-Fernmeldeverkehr
-
-3.
-
-die aktuellen, vollständigen und korrekten Informationen zur Prüfung,
+3. die aktuellen, vollständigen und korrekten Informationen zur Prüfung,
 ob die allgemeinen und besonderen Voraussetzungen für die Zuteilung
 des beantragten Domain-Namens erfüllt sind.
 
@@ -752,7 +884,18 @@ terbetreiberin oder den Registraren zur Überprüfung des Namens, der Adresse un
 der rechtlichen Existenz der Gesuchstellerin oder des Gesuchstellers oder der Zuteilungsvoraussetzungen verlangt werden können, notwendig sind, insbesondere:
 a.
 
+16
+
 bei natürlichen Personen: die Kopie eines gültigen nationalen Identitätsausweises oder Passes sowie eine aktuelle Wohnsitzbestätigung;
+
+Aufgehoben durch Ziff. I der V vom 15. Sept. 2017, mit Wirkung seit 1. Nov. 2017
+(AS 2017 5225).
+
+13
+
+784.104.2
+
+Fernmeldeverkehr
 
 b.
 
@@ -769,7 +912,7 @@ Recht bestätigt;
 d.
 
 die Unternehmens-Identifikationsnummer (UID) nach dem Bundesgesetz
-vom 18. Juni 20103 über die Unternehmens-Identifikationsnummer.
+vom 18. Juni 201017 über die Unternehmens-Identifikationsnummer.
 
 4 Es regelt im Bedarfsfall die Modalitäten für die Einreichung von Registrierungsge-
 
@@ -779,10 +922,6 @@ Art. 25
 Allgemeine Zuteilungsvoraussetzungen
 
 1 Ein Domain-Name wird zugeteilt, wenn:
-
-3
-
-12
 
 a.
 
@@ -798,13 +937,12 @@ c.
 
 die besonderen Zuteilungsvoraussetzungen für die betreffende Domain erfüllt sind.
 
-SR 431.03
-
-Internet-Domains. V
-
-784.104.2
-
 2 Die Registerbetreiberin verweigert die Zuteilung eines Domain-Namens, wenn:
+
+17
+18
+
+14
 
 a.
 
@@ -813,8 +951,24 @@ anwendbare Recht verstösst;
 
 b.
 
-technische Gründe dies erfordern.
+technische Gründe dies erfordern;
 
+c.18
+
+ihr eine im Rahmen ihrer Zuständigkeit intervenierende Behörde mitteilt,
+dass berechtige Gründe zur Annahme bestehen, dass die Gesuchstellerin oder der Gesuchsteller den beantragten Domain-Namen zu einem unrechtmässigen Zweck oder in unrechtmässiger Weise nutzen wird;
+
+SR 431.03
+Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+
+Internet-Domains. V
+
+784.104.2
+
+d.19 ein Gesuchsteller, dessen Domain-Name nach Artikel 15c Absatz 2 oder Artikel 16 Absatz 3 widerrufen wurde, die Zuteilung desselben Domainnamens
+erneut beantragt, ohne eine gültige Korrespondenzadresse in der Schweiz zu
+bezeichnen.
 3 Sie kann die Zuteilung eines Domain-Namens verweigern, wenn die Gesuchstelle-
 
 rin oder der Gesuchsteller Konkurs anmeldet oder sich in Liquidation oder Nachlassstundung befindet.
@@ -864,22 +1018,27 @@ Zuteilungsverfahren
 mit der Zuteilung oder der Verweigerung der Zuteilung des beantragten DomainNamens abgeschlossen.
 2 Die Registerbetreiberin teilt das Nutzungsrecht an einem Domain-Namen zu. Die
 
-Zuteilung tritt mit der elektronischen Bestätigung in Kraft, die über das Registrierungssystem an den Registrar erfolgt, der im Auftrag der Gesuchstellerin oder des
-Gesuchstellers tätig ist.
-13
+Zuteilung tritt mit der elektronischen Bestätigung in Kraft, die über das Registrie19
+
+Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+
+15
 
 784.104.2
 
 Fernmeldeverkehr
 
+rungssystem an den Registrar erfolgt, der im Auftrag der Gesuchstellerin oder des
+Gesuchstellers tätig ist.
 3 Sie teilt die Verweigerung der Zuteilung eines Domain-Namens dem Registrar, der
 
 im Auftrag der Gesuchstellerin oder des Gesuchstellers tätig ist, elektronisch über
 das Registrierungssystem oder nötigenfalls auf anderem Wege mit.
 4 Das BAKOM entscheidet über die Verweigerung der Zuteilung eines Domain-
 
-Namens, wenn die Gesuchstellerin oder der Gesuchsteller innerhalb von 30 Tagen
-nach Empfang der entsprechenden Mitteilung:
+Namens, wenn innerhalb von 40 Tagen, nachdem die Registerbetreiberin dem Registrar, der im Auftrag der betroffenen Gesuchstellerin oder des betroffenen Gesuchstellers tätig ist, die Verweigerung der Zuteilung mitgeteilt hat, die Gesuchstellerin
+oder der Gesuchsteller:20
 a.
 
 einen solchen Entscheid verlangt; und
@@ -913,34 +1072,36 @@ der Halterin oder des Halters stellt.
 bleiben die zivilrechtlichen Ansprüche aus dem Vertrag mit dem Registrar.
 5 Das Nutzungsrecht an einem Domain-Namen geht von Amtes wegen über:
 
+20
+21
+
+16
+
 a.
 
 an das aus einer Fusion hervorgehende Unternehmen, das Halter der den fusionierten Unternehmen zugeteilten Domain-Namen wird;
 
 b.
 
-im Falle einer Spaltung oder Vermögensübertragung nach dem Fusionsgesetz vom 3. Oktober 20034: an die übernehmenden Gesellschaft, die Halterin
-der Domain-Namen wird, die der im Inventar erwähnten übertragenden Gesellschaft zugeteilt waren;
+im Falle einer Spaltung oder Vermögensübertragung nach dem Fusionsgesetz vom 3. Oktober 200321: an die übernehmenden Gesellschaft, die Halterin der Domain-Namen wird, die der im Inventar erwähnten übertragenden
+Gesellschaft zugeteilt waren;
+
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+SR 221.301
+
+Internet-Domains. V
 
 c.
+
+784.104.2
 
 an die Erben der verstorbenen Halterin oder des verstorbenen Halters.
 
 6 Es fällt in die Konkursmasse der konkursiten Halterin oder des konkursiten Hal-
 
 ters.
-
-4
-
-14
-
-SR 221.301
-
-Internet-Domains. V
-
 Art. 29
-
-784.104.2
 
 Pflichten der Halterin oder des Halters
 
@@ -1003,15 +1164,14 @@ d.
 
 wenn sich der im Auftrag der Halterin oder des Halters handelnde Registrar
 in Konkurs oder Liquidation befindet oder wenn sein Registrarvertrag aufgelöst wurde und die Halterin oder der Halter die Verwaltung des DomainNamens nicht innerhalb von 90 Tagen auf einen anderen Registrar transferiert hat; diese Frist läuft ab dem Zeitpunkt, zu dem die Registerbetreiberin
-die Halterin oder den Halter über die Notwendigkeit des Transfers der Verwaltung des Domain-Namens auf einen anderen Registrar informiert hat; die
-Frist nach Artikel 31 Absatz 3 beträgt 90 Tage;
-
-15
+17
 
 784.104.2
 
 Fernmeldeverkehr
 
+die Halterin oder den Halter über die Notwendigkeit des Transfers der Verwaltung des Domain-Namens auf einen anderen Registrar informiert hat; die
+Frist nach Artikel 31 Absatz 3 beträgt 90 Tage;
 e.
 
 wenn ein Expertenentscheid im Rahmen eines Streitbeilegungsverfahrens
@@ -1028,18 +1188,71 @@ g.
 wenn eine Schweizer Verwaltungs- oder Strafverfolgungsbehörde dies im
 Rahmen ihrer Zuständigkeit anordnet.
 
-3 Als provisorische Massnahme kann die Registerbetreiberin:
+3 Eine von einem Streitbeilegungsdienst beauftragte Fachperson, ein Gericht, ein
 
+Schiedsgericht oder eine Schweizer Verwaltungs- oder Strafverfolgungsbehörde
+kann entsprechend ihrer oder seiner Zuständigkeit vorläufige Anordnungen an die
+Registerbetreiberin richten; die Registerbetreiberin kann insbesondere verpflichtet
+werden:
 a.
 
-einen Domain-Namen technisch blockieren;
+einen Domain-Namen technisch zu sperren oder zu ändern, indem die damit
+verbundenen Namensserver in der Zonendatei gelöscht, mit neuen Namensservern ersetzt oder nach ihrer Löschung nicht wieder eingefügt werden;
 
 b.
 
-einen Domain-Namen administrativ blockieren, indem dessen Neuzuteilung
-an einen Dritten, dessen Transfer sowie jegliche Veränderung technischer
-oder administrativer Parameter untersagt wird.
+einen Domain-Namen administrativ zu sperren, indem dessen Zuteilung oder
+Neuzuteilung an einen Dritten, dessen Transfer sowie jegliche Veränderung
+technischer oder administrativer Parameter untersagt wird;
 
+c.
+
+einen Domain-Namen an einen anderen Registrar zu übertragen;
+
+d.
+
+alle Informationen oder technischen oder administrativen Parameter betreffend die Verwaltung eines Domain-Namens zu korrigieren, zu ändern oder
+zu löschen;
+
+e.
+
+alle Informationen in der WHOIS-Datenbank zu korrigieren, zu ändern, zu
+anonymisieren oder zu löschen;
+
+f.
+
+einen Domain-Namen sich selber oder einer bestimmten Person zuzuteilen;
+
+g.
+
+den zu einem Domain-Namen führenden oder über diesen geführten Datenverkehr zu Analysezwecken umzuleiten.22
+
+4 Die Registerbetreiberin kann provisorische Massnahmen nach Absatz 3 treffen:
+
+22
+
+18
+
+a.
+
+wenn sich dies zum Schutz der Integrität und Stabilität des DNS als notwendig erweist und zeitliche Dringlichkeit besteht, einen drohenden, nicht leicht
+wiedergutzumachenden Nachteil abzuwenden;
+
+b.
+
+für höchstens fünf Werktage, wenn der begründete Verdacht besteht , dass
+die Halterin oder der Halter den Domain-Namen in unrechtmässiger Weise
+oder zu einem unrechtmässigen Zweck benutzt, und die zeitliche Dringlich-
+
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+
+Internet-Domains. V
+
+784.104.2
+
+keit besteht, einen drohenden, nicht leicht wiedergutzumachenden Nachteil
+abzuwenden.23
 Art. 31
 
 Wirkung eines Widerrufs
@@ -1075,24 +1288,30 @@ Art. 32
 
 ten Domain oder besondere, mit dieser Funktion verbundene Aufgaben an Dritte
 (Beauftragte) übertragen.
-
-16
-
-Internet-Domains. V
-
-784.104.2
-
 2 Es bezeichnet den oder die Beauftragten direkt oder im Rahmen eines offenen oder
 
 selektiven Vergabeverfahrens nach Artikel 34 Absatz 1 der Verordnung vom
-11. Dezember 19955 über das öffentliche Beschaffungswesen.
+11. Dezember 199524 über das öffentliche Beschaffungswesen.
 Art. 33
 
 Form der Übertragung
 
 Die Funktion der Registerbetreiberin einer vom Bund verwalteten Domain oder
 besondere, mit dieser Funktion verbundene Aufgaben müssen in Form eines verwaltungsrechtlichen Vertrags (Delegationsvertrag) übertragen werden.
+
+23
+24
+
+Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+SR 172.056.11
+
+19
+
+784.104.2
 Art. 34
+
+Fernmeldeverkehr
 
 Dauer der Übertragung
 
@@ -1132,17 +1351,7 @@ lich hinsichtlich der Zusammenarbeit in geeigneten internationalen Foren und Org
 3 Die Registerbetreiberin muss nachweisen, dass sie für ihre Tätigkeiten im Zusam-
 
 menhang mit der Verwaltung und Zuteilung von Domain-Namen über eine ausreichende Versicherungsdeckung verfügt.
-
-5
-
-SR 172.056.11
-
-17
-
-784.104.2
 Art. 38
-
-Fernmeldeverkehr
 
 Preis
 
@@ -1153,6 +1362,9 @@ Daten jährlich geschuldet ist.
 2 Wurde die Aufgabenübertragung im Rahmen eines offenen oder selektiven Verga-
 
 beverfahrens nach Artikel 32 Absatz 2 vorgenommen, so gelten folgende Regeln:
+
+20
+
 a.
 
 der Preis entspricht der Offerte;
@@ -1162,10 +1374,15 @@ b.
 der offerierte Preis kann während der Delegationsdauer angepasst werden,
 wenn sich die delegierten Aufgaben ändern; die Preisdifferenz errechnet sich
 aus den durch die Leistungsanpassung verursachten Kostenveränderungen;
-der Beauftragte unterbreitet dem BAKOM eine Offerte und weist die entsprechenden Kostenveränderungen nach; zur Überprüfung der Offerte kann
+der Beauftragte unterbreitet dem BAKOM eine Offerte und weist die ent-
+
+Internet-Domains. V
+
+784.104.2
+
+sprechenden Kostenveränderungen nach; zur Überprüfung der Offerte kann
 das BAKOM Vergleichswerte heranziehen und sachdienliche Unterlagen
 einfordern.
-
 3 Erfolgt die Aufgabenübertragung direkt, so deckt der Preis die relevanten Kosten
 
 der Registerbetreiberin, die aufgrund des mit dem BAKOM vereinbarten Leistungskatalogs anfallen, und erlaubt zudem einen angemessenen Gewinn.
@@ -1179,7 +1396,7 @@ Verordnung und ihrer Ausführungsbestimmungen notwendigen Angaben und Dokumente 
 2 Sie sind verpflichtet, dem BAKOM die für die Erstellung einer offiziellen Statistik
 
 erforderlichen Auskünfte unentgeltlich zur Verfügung zu stellen. Die Artikel 97–103
-der Verordnung vom 9. März 20076 über die Fernmeldedienste sind sinngemäss
+der Verordnung vom 9. März 200725 über die Fernmeldedienste sind sinngemäss
 anwendbar.
 Art. 40
 
@@ -1197,17 +1414,6 @@ haben Zutritt zu ihren Räumlichkeiten und Anlagen zu gewähren und alle erforde
 ihren Ausführungsbestimmungen oder im Delegationsvertrag festgelegten Verpflichtungen nicht nachkommt, so führt das BAKOM eine Überprüfung durch. Der
 Beauftragte hat Zutritt zu seinen Räumlichkeiten und Anlagen zu gewähren und alle
 erforderlichen Informationen zu liefern.
-
-6
-
-18
-
-SR 784.101.1
-
-Internet-Domains. V
-
-784.104.2
-
 4 Wird aufgrund der Überprüfung festgestellt, dass der Beauftragte seine Verpflich-
 
 tungen nicht erfüllt, so trägt er die Kosten der Überprüfung.
@@ -1216,6 +1422,8 @@ Art. 41
 Aufsichtsmassnahmen
 
 1 Erfüllt der Beauftragte seine Verpflichtungen nicht, so kann das BAKOM:
+
+25
 
 a.
 
@@ -1231,7 +1439,14 @@ c.
 
 den Delegationsvertrag mit Auflagen ergänzen;
 
+SR 784.101.1
+
+21
+
+784.104.2
 d.
+
+Fernmeldeverkehr
 
 den Delegationsvertrag mit sofortiger Wirkung oder innerhalb einer bestimmten Frist einschränken oder auflösen.
 
@@ -1271,18 +1486,14 @@ wieder selber übernehmen oder einem Dritten übertragen.
 4 Die Ansprüche der Halterinnen und Halter bezüglich der ihnen zugeteilten Do-
 
 main-Namen bleiben auch gegenüber einer neuen Registerbetreiberin gewahrt.
-
-19
-
-784.104.2
-
-Fernmeldeverkehr
-
 5 Der Beauftragte muss mit der neuen Registerbetreiberin zusammenarbeiten und ihr
 
 jede notwendige technische und organisatorische Hilfe und Unterstützung leisten,
 die zur Sicherstellung der Kontinuität und der Sicherheit der Verwaltung der betreffenden Domain und der ihr untergeordneten Domain-Namen notwendig ist. Er hat
 Anspruch auf eine auf dem Nutzwert seiner Unterstützung basierende Entschädigung. Die Höhe der Entschädigung wird auf Verlangen durch das BAKOM festgesetzt. Der Beauftragte muss insbesondere Folgendes bereitstellen:
+
+22
+
 a.
 
 unentgeltlich: die Tätigkeitsjournale und alle aufgezeichneten Daten und Informationen über die betreffende Domain und die Halterinnen und Halter
@@ -1291,6 +1502,10 @@ von zugeteilten Domain-Namen sowie über die Verwaltungshandlungen bezüglich di
 b.
 
 gegen Entschädigung zum Buchwert: die für die Weiterführung der übertragenen Funktion oder der übertragenen Aufgaben nötige technische Infrastruktur und Informatik.
+
+784.104.2
+
+Internet-Domains. V
 
 6 Der Beauftragte sorgt dafür, dass die betroffenen Personen über die Einstellung der
 
@@ -1333,39 +1548,32 @@ Art. 46
 
 a.
 
-20
-
 Bezeichnung des zugeteilten Domain-Namens und entsprechenden ACEString;
 
-Internet-Domains. V
+b.26 Name und Postadresse der Halterin oder des Halters des betreffenden Domain-Namens;
+c.27 bei einem aktivierten Domain-Namen: die Daten der zugeteilten Namensserver;
+d. und e.28
+
+26
+27
+28
+
+…
+
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+Aufgehoben durch Ziff. I der V vom 15. Sept. 2017, mit Wirkung seit 1. Nov. 2017
+(AS 2017 5225).
+
+23
 
 784.104.2
 
-b.
+Fernmeldeverkehr
 
-vollständiger Name der Halterin oder des Halters des betreffenden DomainNamens;
-
-c.
-
-Postadresse des Sitzes oder Wohnsitzes der Halterin oder des Halters, mit
-Angabe des Strassennamens oder einer Postfachnummer, des Orts, der Postleitzahl, des Staates oder der Provinz (des Kantons für die Schweiz) und des
-Landes;
-
-d.
-
-wenn die Halterin eine juristische Person oder eine Personengesellschaft ist:
-Name der mit der Vertretung betrauten natürlichen Person;
-
-e.
-
-die massgebende Sprache für die Durchführung eines allfälligen Streitbeilegungsverfahrens;
-
-f.
-
-Name und Postadresse der technisch verantwortlichen Person, mit Angabe
-des Strassennamens oder einer Postfachnummer, des Orts, der Postleitzahl,
-des Staates oder der Provinz (des Kantons für die Schweiz) und des Landes;
-
+f.29 Name und Postadresse der technisch verantwortlichen Person;
 g.
 
 die Angabe, ob ein Domain-Name durch das DNSSEC-System gesichert ist;
@@ -1406,12 +1614,6 @@ Das BAKOM kann diese Verwaltung an die Registerbetreiberin der Domain «.ch»
 
 umgesetzter Domains «.ch» sinngemäss anwendbar.
 
-21
-
-784.104.2
-
-Fernmeldeverkehr
-
 5. Kapitel: Domain «.swiss»
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 49
@@ -1420,7 +1622,19 @@ Gegenstand
 
 Die Bestimmungen des vorliegenden Kapitels regeln die Verwaltung der Domain
 der ersten Ebene «.swiss» sowie die Verwaltung und die Zuteilung der dieser untergeordneten Domain-Namen der zweiten Ebene.
+
+29
+
+24
+
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+
+Internet-Domains. V
+
 Art. 50
+
+784.104.2
 
 Eigenschaften
 
@@ -1457,9 +1671,6 @@ Besondere Aufgaben
 
 In der Ausübung ihrer Funktion hat die Registerbetreiberin folgende besondere
 Aufgaben:
-
-22
-
 a.
 
 Bereitstellen einer zentralen Anlaufstelle (single point of contact), bei der
@@ -1475,21 +1686,26 @@ c.
 Durchführung von Werbe- oder Sponsoringmassnahmen zur Förderung der
 Domain «.swiss».
 
-Internet-Domains. V
-
 Art. 52
-
-784.104.2
 
 Öffentlich zugängliche Daten
 
-1 Folgende
+1 Folgende Angaben müssen in der WHOIS-Datenbank abrufbar sein:30
 
-Angaben müssen gemäss den Regeln, die auf internationaler Ebene
-angewendet werden, in der WHOIS-Datenbank abrufbar sein:
 a.
 
+30
+
 Bezeichnung des zugeteilten Domain-Namens und entsprechenden ACEString;
+
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+
+25
+
+784.104.2
+
+Fernmeldeverkehr
 
 b.
 
@@ -1504,10 +1720,7 @@ d.
 Informationen zum technischen, operationellen oder administrativen Status
 des betreffenden Domain-Namens;
 
-e.
-
-die Daten des Namensservers, der dem betreffenden Domain-Namen zugewiesen ist;
-
+e.31 bei einem aktivierten Domain-Namen: die Daten der zugeteilten Namensserver;
 f.
 
 Name, Adresse und Kontaktdaten des Registrars, der im Auftrag der Halterin oder des Halters des betroffenen Domain-Namens handelt.
@@ -1525,6 +1738,11 @@ Besondere Zuteilungsvoraussetzungen
 
 setzungen nach Artikel 25 die folgenden besonderen Zuteilungsbedingungen erfüllt
 sind:
+
+31
+
+26
+
 a.
 
 Die Gesuchstellerin oder der Gesuchsteller kann eine ausreichende Verbindung mit der Schweiz darlegen; dies ist insbesondere dann der Fall, wenn
@@ -1547,22 +1765,31 @@ d.
 Die vorgesehene Nutzung entspricht Schweizer Recht; ein Sitz und ein Ort
 der tatsächlichen Verwaltung oder ein Wohnsitz in der Schweiz sind unabdingbar, wenn der Domain-Name zum Anbieten von Waren, Dienstleistungen oder für eigene Werbung verwendet werden soll.
 
-23
-
-784.104.2
-
-Fernmeldeverkehr
-
 e.
 
 Die beantragte Bezeichnung lässt berechtigterweise einen objektiven Bezug
 zur Gesuchstellerin oder zum Gesuchsteller oder zur vorgesehenen Nutzung
 des Domain-Namens zu; dies ist insbesondere dann der Fall, wenn der Domain-Name eine der folgenden Bedingungen erfüllt:
-1. Er beinhaltet eine Bezeichnung, auf welche die Gesuchstellerin oder der
+
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+
+Internet-Domains. V
+
+1.
+2.
+
+3.
+
+4.
+
+784.104.2
+
+Er beinhaltet eine Bezeichnung, auf welche die Gesuchstellerin oder der
 Gesuchsteller einen Anspruch aus dem Kennzeichenrecht hat.
-2. Er bezieht sich auf eine objektiv mit dem Staat oder seinen Tätigkeiten
+Er bezieht sich auf eine objektiv mit dem Staat oder seinen Tätigkeiten
 verbundene Bezeichnung, die von der betreffenden öffentlich-rechtlichen Körperschaft oder Organisation des öffentlichen Rechts beansprucht wird.
-3. Er beinhaltet eine geografische Bezeichnung:
+Er beinhaltet eine geografische Bezeichnung:
 – auf welche die Gesuchstellerin oder der Gesuchsteller ein Recht
 hat oder an welcher sie oder er ein legitimes Interesse hat;
 – die in der Öffentlichkeit wahrgenommen wird, als habe die Gesuchstellerin oder der Gesuchsteller darauf ein Recht oder als habe
@@ -1570,7 +1797,7 @@ sie oder er daran ein legitimes Interesse; oder
 – für deren Nutzung die Gesuchstellerin oder der Gesuchsteller von
 der oder den betreffenden öffentlich-rechtlichen Körperschaften
 oder anderen Organisationen autorisiert ist.
-4. Er leitet sich von einer Bezeichnung ab, an welcher die gesuchstellende
+Er leitet sich von einer Bezeichnung ab, an welcher die gesuchstellende
 Person ein legitimes Interesse hat oder die von der Öffentlichkeit mit
 ihr in Verbindung gebracht wird.
 
@@ -1606,61 +1833,26 @@ sprechen.
 
 füllung der besonderen Zuteilungsvoraussetzungen zuteilen, wenn dies durch ein
 überwiegendes Interesse der schweizerischen Community gerechtfertigt ist.
-Art. 54
+Art. 5432
 
-Privilegierte Zuteilung
+32
 
-1 Für folgende Bezeichnungskategorien können Domain-Namen vor der allgemeinen
+Aufgehoben durch Ziff. I der V vom 15. Sept. 2017, mit Wirkung seit 1. Nov. 2017
+(AS 2017 5225).
 
-Öffnung der Domain «.swiss» zugeteilt werden:
-24
-
-Internet-Domains. V
+27
 
 784.104.2
+Art. 5533
 
+Fernmeldeverkehr
+
+Berechtigung
+
+Zur Zuteilung eines Domain-Namens berechtigt sind:
 a.
 
-Bezeichnungen, die objektiv gesehen als öffentlich-rechtliche Körperschaften oder Organisation des öffentlichen Rechts oder ihren öffentlichen Tätigkeiten zugehörig erscheinen;
-
-b.
-
-in der Schweiz geschützte Marken oder andere von der schweizerischen Gesetzgebung geschützte Kennzeichen;
-
-c.
-
-nach den Regeln, die auf internationaler Ebene angewendet werden, im Trademark Clearing House eingetragene Marken;
-
-d.
-
-die Bezeichnungen oder Kategorien von Bezeichnungen betreffend Tätigkeiten oder Tätigkeitssektoren, die für die Schweiz und ihre Gemeinden wesentlich sind.
-
-2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
-
-tion (UVEK) bestimmt im Hinblick auf die Schaffung eines Namensraums von
-hoher Qualität und höchstmöglicher Sicherheit die Bezeichnungskategorien, die
-privilegiert zugeteilt werden können, deren Prioritäten und die Dauer der Zuteilungsperioden nach den Regeln, die auf internationaler Ebene angewendet werden,
-dem Werbebedarf für die Domain und den betrieblichen Sachzwängen. Es berücksichtigt die inländischen und internationalen Marktbedingungen der DomainNamen. Die Registerbetreiberin bestimmt und publiziert die Daten, an welchen die
-privilegierten Zuteilungsperioden beginnen.
-3 Die Registerbetreiberin publiziert auf ihrer Webseite jeweils nach der Schliessung
-
-der privilegierten Zuteilungsperiode die eingegangenen Registrierungsgesuche für
-Domain-Namen, welche die allgemeinen und besonderen Zuteilungsvoraussetzungen grundsätzlich erfüllen. Im Übrigen ist Artikel 57 Absätze 2 und 3 anwendbar.
-4 Die Registerbetreiberin bestimmt und publiziert das allgemeine Eröffnungsdatum,
-
-ab welchem die Zuteilung von Domain-Namen für alle Bezeichnungskategorien
-beantragt werden kann.
-Art. 55
-
-Berechtigung und gestaffelte Öffnung
-
-1 Für die folgenden Personenkategorien kann die Berechtigung an der Zuteilung
-
-eines Domain-Namens Gegenstand einer gestaffelten Eröffnung sein:
-a.
-
-schweizerische öffentlich-rechtliche Körperschaften oder Organisationen des
-öffentlichen Rechts;
+schweizerische öffentlich-rechtliche Körperschaften oder andere schweizerische Organisationen des öffentlichen Rechts;
 
 b.
 
@@ -1670,24 +1862,8 @@ Sitz sowie einen physischen Verwaltungssitz in der Schweiz haben;
 c.
 
 Vereine und Stiftungen ohne Eintrag im Schweizerischen Handelsregister,
-die ihren Sitz sowie einen physischen Verwaltungssitz in der Schweiz haben;
+die ihren Sitz sowie einen physischen Verwaltungssitz in der Schweiz haben.
 
-d.
-
-natürliche Personen mit Wohnsitz in der Schweiz oder Schweizer Staatsangehörigkeit.
-
-2 Das UVEK bestimmt im Hinblick auf die Schaffung eines Namensraums von
-
-hoher Qualität und höchstmöglicher Sicherheit die Reihenfolge, die Planung und die
-Anwendungsmodalitäten der gestaffelten Öffnung nach den Regeln, die auf interna25
-
-784.104.2
-
-Fernmeldeverkehr
-
-tionaler Ebene angewendet werden, dem Werbebedarf für die Domain und den
-betrieblichen Sachzwängen. Es berücksichtigt die Bedingungen des inländischen
-und internationalen Domain-Namen-Marktes.
 Art. 56
 
 Namenszuteilungsmandat
@@ -1715,9 +1891,9 @@ auf der Basis einer Spontanbewerbung.
 
 ten Bewerberinnen und Bewerber müssen:
 
-7
+33
 
-26
+28
 
 a.
 
@@ -1741,21 +1917,22 @@ d.
 darlegen, dass die geplante Nutzung des Domain-Namens und die damit angebotenen Dienstleistungen der Gesamtheit der betroffenen Personengruppe
 zum Vorteil gereichen;
 
+Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
+
+Internet-Domains. V
+
+784.104.2
+
 e.
 
 aufzeigen, wie sie sicherstellen, dass die Bestimmungen des 2. Titels des
-Markenschutzgesetzes vom 28. August 19927 bei allen Produkten eingehalten werden, die über den Domain-Namen angeboten werden, dessen Bezeichnung sich auf ein Produkt, dessen Eigenschaften oder auf eine Produktkategorie bezieht;
+Markenschutzgesetzes vom 28. August 199234 bei allen Produkten eingehalten werden, die über den Domain-Namen angeboten werden, dessen Bezeichnung sich auf ein Produkt, dessen Eigenschaften oder auf eine Produktkategorie bezieht;
 
 f.
 
 aufzeigen, inwiefern ihr Projekt für die betreffende Personengruppe und für
 die schweizerische Community einen Mehrwert beinhaltet;
-
-SR 232.11
-
-Internet-Domains. V
-
-784.104.2
 
 g.
 
@@ -1803,6 +1980,17 @@ Zuteilungsprozess
 Namen und publiziert diese, es sei denn, das Gesuch erfüllt die allgemeinen und
 besonderen Zuteilungsvoraussetzungen offensichtlich nicht. Andere Gesuchstellerinnen und Gesuchsteller können innerhalb von 20 Tagen nach Veröffentlichung ein
 Registrierungsgesuch für denselben Domain-Namen stellen.
+
+34
+
+SR 232.11
+
+29
+
+784.104.2
+
+Fernmeldeverkehr
+
 2 Bei mehreren Gesuchen teilt die Registerbetreiberin den betreffenden Domain-
 
 Namen in folgender Reihenfolge zu:
@@ -1817,14 +2005,9 @@ der gesuchstellenden öffentlich-rechtlichen Körperschaft oder Organisation
 des öffentlichen Rechts, die eine Nutzung des betreffenden Domain-Namens
 vorsieht, der für die schweizerische Community, verglichen mit den anderen
 vorgesehenen Verwendungen, einen eindeutig höheren Mehrwert beinhaltet;
-wenn kein Projekt diese Voraussetzungen erfüllt und sich die gesuchstellen27
-
-784.104.2
-
-Fernmeldeverkehr
-
-den öffentlich-rechtlichen Körperschaften oder Organisationen des öffentlichen Rechts auf keine einzelne oder gemeinsame Bewerbung einigen können, verzichtet die Registerbetreiberin auf die Zuteilung des betreffenden
+wenn kein Projekt diese Voraussetzungen erfüllt und sich die gesuchstellenden öffentlich-rechtlichen Körperschaften oder Organisationen des öffentlichen Rechts auf keine einzelne oder gemeinsame Bewerbung einigen können, verzichtet die Registerbetreiberin auf die Zuteilung des betreffenden
 Domain-Namens;
+
 c.
 
 grundsätzlich der Gesuchstellerin oder dem Gesuchsteller, der oder dem bezüglich des betreffenden Domain-Namens ein Recht am Kennzeichen zusteht, falls sie oder er im Wettbewerb mit anderen Gesuchstellerinnen und
@@ -1855,21 +2038,21 @@ chenfolge nicht, vorbehalten bleibt die summarische Prüfung nach Artikel 53 Abs
 2 Buchstabe b. Streitigkeiten bezüglich Ansprüchen aus dem Kennzeichenrecht im
 Zusammenhang mit Domain-Namen sind zivilrechtlich zu regeln.
 
+30
+
+Internet-Domains. V
+
+784.104.2
+
 4. Abschnitt: Widerruf
 Art. 58
 Die Registerbetreiberin kann die Zuteilung eines Domain-Namens aus eigenem
 Anlass oder auf Antrag des betreffenden Registrars widerrufen:
 a.
 
-28
-
 wenn es naheliegt, dass eine generische Bezeichnung, deren Zuteilung als
 Domain-Name vorgenommen wurde, mit Namenszuteilungsmandat hätte erfolgen müssen; die Halterin oder der Halter des Namenszuteilungsmandats
 bezahlt der bisherigen Halterin oder dem bisherigen Halter eine Entschädigung in Höhe der gesamten Registrierungs- und Verwaltungskosten des widerrufenen Domain-Namens;
-
-Internet-Domains. V
-
-784.104.2
 
 b.
 
@@ -1908,6 +2091,12 @@ ICANN um generische Domains der ersten Ebene ihrer Wahl bewerben.
 
 2 Dabei halten sie die folgenden Grundsätze ein:
 
+31
+
+784.104.2
+
+Fernmeldeverkehr
+
 a.
 
 Sie stellen sicher, dass das Schweizer Recht und die Interessen der Schweiz
@@ -1927,12 +2116,6 @@ Sie ergreifen Massnahmen zur Verhinderung einer missbräuchlichen Verwendung von
 siert bei Bedarf die Massnahmen oder die Anforderungen hinsichtlich der Sicherheit
 und Verfügbarkeit der Infrastruktur, der für das Funktionieren des DNS erforderlichen Dienste und der Massnahmen zur Verhinderung der missbräuchlichen Nutzung
 von Daten, die der Öffentlichkeit zur Verfügung gestellt werden.
-29
-
-784.104.2
-
-Fernmeldeverkehr
-
 4 Hat eine öffentlich-rechtliche Körperschaft, der eine generische Domain zugeteilt
 
 wurde, die notwendigen Regelungen nicht getroffen, so verwaltet sie die Domain
@@ -1946,137 +2129,31 @@ Art. 60
 
 abschliessen, die in den Anwendungsbereich dieser Verordnung fallen.
 
-2. Abschnitt: Übergangsbestimmungen
-Art. 61
-
-Kundinnen und Kunden von SWITCH
-
-1 Mit
-
-Inkrafttreten der vorliegenden Verordnung darf SWITCH als beauftragte
-Registerbetreiberin keine neuen Vertragsverhältnisse mit Endkundinnen und Endkunden mehr eingehen.
-
-2 Bestehende Vertragsverhältnisse zwischen SWITCH und ihren Endkundinnen und
-
-Endkunden, dürfen noch während drei Monaten nach Inkrafttreten der vorliegenden
-Verordnung für höchstens zwölf Monate verlängert werden.
-3 Endkundinnen
-
-und Endkunden von SWITCH müssen einen Registrar mit der
-Verwaltung ihrer Domain-Namen betrauen. Bestimmen sie trotz wiederholter Aufforderung keinen Registrar, so kann SWITCH nach Vertragsende die DomainNamen deaktivieren.
-
-4 Domain-Namen,
-
-die vier Monate nach Vertragsende nicht zu einem Registrar
-transferiert wurden, werden widerrufen. Die Domain-Namen können erst 40 Tage
-nach Widerruf einem Dritten neu zugeteilt werden.
-
-5 Das BAKOM und SWITCH erarbeiten gemeinsam die Rahmenbedingungen, um
-
-einen diskriminierungsfreien und transparenten Ablauf der Migration der Endkundinnen und Endkunden zu einem neuen Registrar nach den Absätzen 3 und 4 sicherzustellen.
-Art. 62
-
-Bestehendes Delegationsverhältnis mit SWITCH
-
-1 Das Delegationsverhältnis zwischen dem BAKOM und SWITCH nach dem Ver-
-
-trag vom 31. Januar 2007 kann längstens bis zum 30. Juni 2018 verlängert werden.
-2 Für eine Verlängerung des Delegationsverhältnisses gelten namentlich folgende
-
-Bedingungen:
-
-30
-
-Internet-Domains. V
-
-784.104.2
-
-a.
-
-Die im Zeitpunkt des Inkrafttretens der vorliegenden Verordnung gültigen
-Retailpreise bleiben bis zum Ende des Delegationsverhältnisses unverändert.
-
-b.
-
-Der im Zeitpunkt des Inkrafttretens der vorliegenden Verordnung gültige
-Wholesalepreis kann während des Delegationsverhältnisses entsprechend
-den aus der delegierten Geschäftstätigkeit anfallenden Kosten und Erträgen
-angepasst werden; eine Preisänderung unterliegt der Genehmigungspflicht
-durch das BAKOM.
-
-c.
-
-Die Preiserträge dienen SWITCH zur Deckung der Kosten der delegierten
-Geschäftstätigkeit und zur Erzielung eines angemessenen Gewinns; massgebend sind die relevanten Kosten einer effizient arbeitenden Dienstleistungserbringerin.
-
-d.
-
-Das BAKOM prüft jährlich die von SWITCH ausgewiesenen Kosten und
-Erträge und legt den resultierenden Überschuss oder Verlust fest; gestützt
-darauf legt das BAKOM den per Ende eines Jahres bestehenden kumulierten
-Überschuss fest.
-
-e.
-
-SWITCH unterbreitet dem BAKOM die für die Kostenüberprüfung erforderlichen Unterlagen betreffend die Preisgenehmigung nach dem Vertrag vom
-31. Januar 2007; die Kostendarstellung, aufgeteilt nach einzelnen Geschäftsbereichen, sowie der Anlagespiegel sind jeweils bis zum 31. Mai des Folgejahres dem BAKOM einzureichen; dieses kann weitere Dokumente und Informationen, die es für die Kostenüberprüfung als erforderlich erachtet, bei
-SWITCH einfordern.
-
-f.
-
-Die Website www.nic.ch besteht ausschliesslich zum Zweck der Registrytätigkeit und darf keine Informationen oder Verknüpfungen zu anderen Tätigkeiten von SWITCH oder einzelnen Registraren aufweisen. Bei Ablauf des
-Delegationsverhältnisses überträgt SWITCH das Nutzungsrecht am DomainNamen nic.ch auf das BAKOM oder auf eine von diesem bestimmte Delegierte.
-
-Art. 63
-
-Verwendung eventueller Überschüsse
-
-1 Am
-
-Ende der Delegationsdauer hat SWITCH den verbleibenden kumulierten
-Überschuss innerhalb eines Monats vollständig an die Bundeskasse zu überweisen.
-
-2 Das BAKOM verwendet den ihm bereits vor Beendigung des Delegationsverhält-
-
-nisses überwiesenen Überschuss für die Finanzierung von Aufgaben und Projekten
-von öffentlichem Interesse im Rahmen der Verwaltung des DNS. Es bezeichnet die
-Aufgaben und Projekte, die finanziert werden, legt die Bedingungen zur Finanzierung fest und beaufsichtigt die korrekte Durchführung. Es veröffentlicht die Liste
-der bezeichneten Aufgaben und Projekte mit den gewährten Beträgen und den
-Namen der Begünstigten.
-3 Ein nach Absatz 2 nicht verwendeter Überschuss ist mit Ablauf der Delegations-
-
-dauer an die allgemeine Bundeskasse zu überweisen.
-
-31
-
-784.104.2
-Art. 64
-
-Fernmeldeverkehr
-
-Partnerverträge
-
-1 Die Wholesale-Partner von SWITCH gelten als Registrare für die Domain «.ch»
-
-im Sinne dieser Verordnung.
-2 Die bestehenden Partnerverträge sind innerhalb von zwei Jahren nach Inkrafttreten
-
-dieser Verordnung an das neue Recht anzupassen.
+2. Abschnitt: …
+Art. 61–6435
 
 3. Abschnitt: Inkrafttreten
 Art. 65
 Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 
+35
+
 32
+
+Aufgehoben durch Ziff. I der V vom 15. Sept. 2017, mit Wirkung seit 1. Nov. 2017
+(AS 2017 5225).
 
 Internet-Domains. V
 
 784.104.2
-Anhang
+Anhang36
 (Art. 3)
 
 Begriffe und Abkürzungen
 Im Sinne der vorliegenden Verordnung bedeutet:
+
+36
+
 a.
 
 DNS (Domain-Namen-System [Domain Name System]): System für eine
@@ -2129,7 +2206,9 @@ Unterscheidungsfunktion, einen Tätigkeits- oder einen spezifischen Interessenbe
 j.
 
 Länderspezifische Domain der ersten Ebene (country code Top Level Domain [ccTLD]): Domain der ersten Ebene, die mittels einer Zeichenkette
-nach ISO 3166-1 ALPHA-2 ein Land oder ein geografisches Gebiet bezeichnet;
+
+Bereinigt gemäss Ziff. II der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5225).
 
 33
 
@@ -2137,6 +2216,7 @@ nach ISO 3166-1 ALPHA-2 ein Land oder ein geografisches Gebiet bezeichnet;
 
 Fernmeldeverkehr
 
+nach ISO 3166-1 ALPHA-2 ein Land oder ein geografisches Gebiet bezeichnet;
 k.
 
 WHOIS-Datenbank: Datenbank, die allen Interessierten einen Zugang zu
@@ -2170,7 +2250,7 @@ Halterin/Halter: eine natürliche oder juristische Person, der von der Registerb
 q.
 
 Bezeichnung mit generischem Charakter: Bezeichnung, die sich in allgemeiner Weise auf eine Kategorie oder Gattung von Waren, Dienstleistungen,
-Personen, Gemeinschaften, Organisationen, Dingen, Techniken, Sachgebieten oder Aktivitäten bezieht oder diese beschreibt;
+Personen, Gemeinschaften, Organisationen, Produkten, Techniken, Sachgebieten oder Aktivitäten bezieht oder diese beschreibt;
 
 r.
 
