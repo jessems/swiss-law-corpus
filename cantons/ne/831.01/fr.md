@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.01"
 title: "Règlement d'exécution de la loi sur l'action sociale"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/57129/fr"
+version: "2017-11-01"
+source: "https://www.lexfind.ch/tolv/57131/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10816"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur l'action sociale (RELASoc)1)
 
 Etat au
 er
-1 janvier 2017
+1 novembre 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la compétence en matière d'assistance des personnes
@@ -89,10 +89,18 @@ A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
 
 831.01
 Section 2: Services sociaux
+Service chargé
+des contrôles
+
+Art. 2a6) Le service de l'emploi est le service chargé d'effectuer des contrôles
+portant sur les conditions d'octroi de l'aide matérielle, sur la conformité de
+l'utilisation des prestations d'aide sociale ou sur les conditions d'un
+remboursement de l'aide fournie (art. 42a LASoc).
+
 Regroupement de
 communes
 
-Art. 2a6) 1Les communes qui se regroupent précisent leurs règles de
+Art. 2b7) 1Les communes qui se regroupent précisent leurs règles de
 fonctionnement et définissent les compétences respectives du service social et
 de la commission sociale ou du comité s'il y a un syndicat.
 2
@@ -102,7 +110,7 @@ s'organisent pour le surplus selon les articles 66ss de la loi sur les communes.
 Service social
 a) organisation
 
-Art. 37) 1Les services sociaux communaux ou régionaux doivent être
+Art. 38) 1Les services sociaux communaux ou régionaux doivent être
 organisés de manière à garantir que les personnes dans le besoin bénéficient
 de l'aide sociale prévue par la loi.
 2
@@ -133,10 +141,10 @@ Est considérée comme suffisante une structure administrative correspondant
 qualifié à plein temps.
 b) compétence
 
-Art. 3a8) 1Les services sociaux instruisent les dossiers d'aide sociale en
+Art. 3a9) 1Les services sociaux instruisent les dossiers d'aide sociale en
 principe après réception de la demande de prestations transmise par les
 guichets sociaux régionaux au sens de la loi sur l'harmonisation et la
-coordination des prestations sociale (LHaCoPS), du 23 février 20059) et les
+coordination des prestations sociale (LHaCoPS), du 23 février 200510) et les
 soumettent à l'autorité d'aide sociale pour décision.
 2
 
@@ -144,6 +152,28 @@ Ils décident, en cas d'urgence et dans la mesure de leur compétence
 financière, de l'octroi d'une aide limitée et soumettent leur décision à l'autorité
 d'aide sociale pour ratification.
 
+6)
+
+er
+
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006 et
+modifié par A du 20 septembre 2017 (FO 2017 N° 38) avec effet immédiat
+7)
+Introduit par A du 20 septembre 2017 (FO 2017 N° 38) avec effet immédiat
+8)
+er
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+9)
+er
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006 et
+er
+modifié par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+10)
+RSN 831.4
+
+2
+
+831.01
 Section 3 : Coordination de l'action sociale
 Coordination interdépartementale
 
@@ -152,26 +182,6 @@ collaboration avec un groupe de travail composé de représentants des
 services de l'administration cantonale concernés par la politique sociale de
 l'Etat.
 
-6)
-7)
-8)
-
-9)
-
-2
-
-er
-
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-er
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006 et
-er
-modifié par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-RSN 831.4
-
-831.01
 Groupe de travail
 a) organisation
 
@@ -183,7 +193,7 @@ Il est présidé par le chef du service et son secrétariat est assuré par le
 service.
 b) attributions
 
-Art. 6
+Art. 611)
 
 1
 
@@ -195,13 +205,13 @@ b) de proposer les adaptations nécessaires pour atteindre les buts de la
 coordination interdépartementale définis à l'article 17 LASoc.
 2
 
-Il est consulté sur les projets de lois, de règlements et des principaux arrêtés
-touchant à la politique sociale de l'Etat.
+Abrogé.
+
 Coordination de
 l'action sociale
 publique et privée
 
-Art. 710) 1Le service veille à la mise en œuvre des principes définis par le
+Art. 712) 1Le service veille à la mise en œuvre des principes définis par le
 Conseil d'Etat en matière de coordination de l'action sociale publique et privée.
 2
 
@@ -236,6 +246,19 @@ personnalité
 
 Art. 9 1La personne qui sollicite une aide a droit aux attentions et aux égards
 qui conviennent, dans le respect de sa dignité et de sa personnalité.
+
+11)
+12)
+
+er
+
+Teneur selon A du 18 octobre 2017 (FO 2017 N° 42) avec effet au 1 novembre 2017
+er
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+
+3
+
+831.01
 2
 
 Toute autorité et tout fonctionnaire, chargés ou non de l'aide sociale, veilleront
@@ -248,18 +271,9 @@ promesses ou octroi de prestations.
 Sont réservées les dispositions relatives au séjour et à l'établissement des
 étrangers.
 
-10)
-
-er
-
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-
-3
-
-831.01
 CHAPITRE 3
 Contrat d'insertion
-Section 1: Projet et contrat11)
+Section 1: Projet et contrat13)
 Principe
 
 Art. 10 1L'autorité chargée de l'aide sociale propose la conclusion d'un
@@ -292,7 +306,7 @@ sociale en vue de la conclusion d'un contrat.
 Contrat
 a) forme
 
-Art. 1312)
+Art. 1314)
 
 1
 
@@ -308,7 +322,7 @@ L'autorité d'aide sociale ne peut déléguer cette compétence à la personne e
 charge du dossier.
 b) contenu
 
-Art. 1413) Le contrat indique:
+Art. 1415) Le contrat indique:
 a) la définition du projet et les moyens envisagés pour le réaliser;
 b) les engagements pris par les parties;
 c) les prestations particulières versées au bénéficiaire;
@@ -328,6 +342,21 @@ Le contrat est conclu pour une première période de trois mois.
 
 Il peut ensuite être prolongé jusqu'à une année, puis renouvelé selon les
 objectifs du projet.
+13)
+
+er
+
+Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+er
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+15)
+er
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+14)
+
+4
+
+831.01
 Révision
 
 Art. 16 1L'autorité d'aide sociale réexamine la situation avec le bénéficiaire au
@@ -337,25 +366,10 @@ moins tous les trois mois.
 S'il apparaît que le contrat ou certaines de ses clauses ne sont pas ou plus
 adaptés aux circonstances, les parties peuvent, d'un commun accord,
 procéder à leur révision.
-11)
-
-er
-
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-13)
-er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-12)
-
-4
-
-831.01
 Devoir
 d'information
 
-Art. 1714) 1L'autorité d'aide sociale donne au bénéficiaire les conseils
+Art. 1716) 1L'autorité d'aide sociale donne au bénéficiaire les conseils
 nécessaires.
 2
 
@@ -367,11 +381,11 @@ En cas de contestation sur le principe, le contenu ou la résiliation du contrat
 d'insertion, l'autorité d'aide sociale informe l'intéressé qu'il peut s'adresser au
 service.
 
-Section 2: Financement et collaboration15)
+Section 2: Financement et collaboration17)
 Financement des
 programmes
 
-Art. 1816) 1L'Etat et les communes assurent le financement des programmes
+Art. 1818) 1L'Etat et les communes assurent le financement des programmes
 d'insertion mis en place par l'Etat (art. 53, al. 1, LASoc).
 2
 
@@ -381,55 +395,39 @@ les communes ou les organisations privées (art. 53, al. 2, LASoc).
 Autres
 programmes
 
-Art. 1917)
+Art. 1919)
 
-Section 3: Autorité de conciliation18)
+Section 3: Autorité de conciliation20)
 Composition
 
-Art. 2019)
+Art. 2021)
 
 Demande
 
-Art. 2120)
+Art. 2122)
 
 Instruction
 
-Art. 2221)
+Art. 2223)
 
 CHAPITRE 4
 Dispositions d'exécution
-Section 1: Aide matérielle22)
+Section 1: Aide matérielle24)
 Avis d'aide sociale
 
 Art. 23 1Lorsqu'elle accorde une aide matérielle, l'autorité d'aide sociale en
 informe le service dans les soixante jours qui suivent sa décision.
-2
 
-En cas d'octroi d'une aide d'urgence (art. 22 LASoc), elle en informe le service
-immédiatement.
-Décomptes
-périodiques
-
-Art. 24 1L'autorité d'aide sociale présente au service les décomptes de l'aide
-matérielle accordée dans les soixante jours qui suivent la fin de chaque
-trimestre lorsque toute ou partie de cette aide est remboursée par une autorité
-non neuchâteloise.
-14)
-
-er
-
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-er
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
 16)
+
 er
+
 Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-17)
 er
 Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
 18)
 er
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
 19)
 er
 Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
@@ -441,19 +439,36 @@ er
 Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
 22)
 er
+Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+23)
+er
+Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+24)
+er
 Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-15)
+17)
 
 5
 
 831.01
 2
 
+En cas d'octroi d'une aide d'urgence (art. 22 LASoc), elle en informe le service
+immédiatement.
+Décomptes
+périodiques
+
+Art. 24 1L'autorité d'aide sociale présente au service les décomptes de l'aide
+matérielle accordée dans les soixante jours qui suivent la fin de chaque
+trimestre lorsque toute ou partie de cette aide est remboursée par une autorité
+non neuchâteloise.
+2
+
 Dans les autres cas, le décompte doit être présenté dans les soixante jours
 qui suivent la fin de chaque semestre.
 
-Section 2: Frais de personnel23)
-Frais de personnel Art. 24a24)
+Section 2: Frais de personnel25)
+Frais de personnel Art. 24a26)
 
 1
 
@@ -466,7 +481,7 @@ décompte définitif.
 Dotation en
 personnel
 
-Art. 24b25) 1Sont pris en compte dans le calcul de la dotation les postes du
+Art. 24b27) 1Sont pris en compte dans le calcul de la dotation les postes du
 personnel social qualifié et du personnel administratif liés directement à la
 gestion des dossiers d'aide sociale.
 2
@@ -483,7 +498,7 @@ Les postes des personnes en formation ne sont pris en compte que pour la
 part du temps de travail effectivement consacrée à la gestion des dossiers.
 Répartition
 
-Art. 24c26) 1Fait l'objet de la répartition entre l'Etat et les communes la somme
+Art. 24c28) 1Fait l'objet de la répartition entre l'Etat et les communes la somme
 totale des forfaits accordés pour les postes pris en compte dans le calcul de la
 dotation.
 2
@@ -494,7 +509,7 @@ de 11.000 francs pour les apprenti-e-s.
 Modalités
 d'application
 
-Art. 2527) 1Le département détermine la forme et le contenu des avis d'aide
+Art. 2529) 1Le département détermine la forme et le contenu des avis d'aide
 sociale, des décomptes périodiques et des décomptes de frais de personnel,
 ainsi que les modalités d'application nécessaires.
 2
@@ -504,53 +519,49 @@ Il fixe les données statistiques qui doivent lui être transmises.
 Décompte frais de
 personnel
 
-Art. 25a28) 1Le service adresse aux autorités d’aide sociale en décembre le
+Art. 25a30) 1Le service adresse aux autorités d’aide sociale en décembre le
 décompte global comprenant, pour l’année en cours, les frais de personnel des
 services sociaux de même que la répartition de ces charges (art. 64ss LASoc).
-2
 
-Le décompte global comprend également le montant de l'ajustement calculé
-sur la base du décompte définitif adressé par l'autorité d'aide sociale (art. 24a,
-al. 2).
-
-23)
+25)
 
 er
 
 Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
 er
 Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-25)
-er
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-26)
-er
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006 et
-er
-modifié par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
 27)
 er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
 28)
 er
 Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006 et
 er
-modifié par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-24)
+modifié par A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+29)
+er
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+26)
 
 6
 
 831.01
-Section 3: Facture sociale29)
+2
+
+Le décompte global comprend également le montant de l'ajustement calculé
+sur la base du décompte définitif adressé par l'autorité d'aide sociale (art. 24a,
+al. 2).
+
+Section 3: Facture sociale31)
 Facture sociale
 
-Art. 25b30) Par facture sociale, il faut entendre les charges de la prévoyance
+Art. 25b32) Par facture sociale, il faut entendre les charges de la prévoyance
 sociale, partagées entre l’Etat et les communes, au sens des articles 12a, 12b
 et 12c de la LASoc.
 
 Composantes
 
-Art. 25c31) 1La facture sociale harmonisée est déterminée sur la base de
+Art. 25c33) 1La facture sociale harmonisée est déterminée sur la base de
 charges nettes, à savoir pour chaque composante de la facture les charges
 brutes diminuées des subventions fédérales et de tout remboursement et
 recouvrement liés à ces charges.
@@ -580,31 +591,36 @@ f) avances de contributions d’entretien:
 LRACE;
 g) participation du canton prévue par la LACI, selon l’article 92, alinéa 7bis;
 h) indemnités aux organismes du social ambulatoire privé:
+
+30)
+
+er
+
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006 et
+er
+modifié par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
+31)
+er
+Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
+32)
+er
+Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
+33)
+er
+Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
+
+7
+
+831.01
 - indemnités versées aux organismes du social ambulatoire privé qui sont
 au bénéfice d’un contrat de prestations selon la LASoc. Toute inclusion
 étant soumise au préavis positif du Conseil de la facture sociale;
 i) allocations familiales versées aux personnes sans activité lucrative:
 - allocations familiales aux personnes sans activité lucrative selon la
 LILAFam et autres charges y relatives.
-
-29)
-
-er
-
-Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-er
-Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-31)
-er
-Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-30)
-
-7
-
-831.01
 Comptes
 
-Art. 25d32) 1La facturation aux communes de leurs parts à la facture sociale
+Art. 25d34) 1La facturation aux communes de leurs parts à la facture sociale
 est établie par année civile, appelée année de référence.
 2
 
@@ -637,7 +653,7 @@ est versée parallèlement à l’envoi de chaque facture.
 Communication
 aux communes
 
-Art. 25e33) 1Durant l’élaboration du budget et lors des bouclements
+Art. 25e35) 1Durant l’élaboration du budget et lors des bouclements
 provisoires et définitifs, les membres du Conseil de la facture sociale reçoivent
 une information sur les composantes de la facture sociale.
 2
@@ -647,43 +663,43 @@ prévisionnels de leurs parts à la facture sociale dès que le budget et le pla
 financier et des tâches de l’année suivante sont adoptés par le Conseil d'Etat.
 Consultation
 
-Art. 25f34) Le Conseil de la facture sociale est consulté pour préavis, lors de
+Art. 25f36) Le Conseil de la facture sociale est consulté pour préavis, lors de
 toute modification significative relative aux programmes d’insertion ou aux
 indemnités aux organismes du social ambulatoire privé.
 
-Section 4: Autres dispositions35)
+Section 4: Autres dispositions37)
 Cession des droits
 
 Art. 26 1Lorsqu'une aide matérielle est accordée à titre d'avance sur des
 prestations d'assurances sociales, l'autorité d'aide sociale introduit une
 demande de versement de rente en sa faveur.
+34)
+
+er
+
+Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
+er
+Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
+36)
+er
+Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
+37)
+er
+Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
+35)
+
+8
+
+831.01
 2
 
 Lorsque l'aide est accordée par suite d'un événement engageant la
 responsabilité d'un tiers, le bénéficiaire cède ses droits à l'autorité d'aide
 sociale, à concurrence des prestations reçues.
 
-32)
-
-er
-
-Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-er
-Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-34)
-er
-Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-35)
-er
-Introduit par A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au 1 janvier 2017
-33)
-
-8
-
-831.01
 Intérêt
 
-Art. 2736) 1Lorsque l'aide matérielle a été obtenue indûment, l'intérêt de la
+Art. 2738) 1Lorsque l'aide matérielle a été obtenue indûment, l'intérêt de la
 dette à rembourser est calculé au taux de 5% l'an (art. 44 LASoc).
 2
 
@@ -715,7 +731,7 @@ Abrogation
 
 Art. 30 L'arrêté concernant la prise en charge des frais d'exécution des
 mesures pénales et leur remboursement aux autorités d'assistance, du
-24 novembre 199337), est abrogé.
+24 novembre 199339), est abrogé.
 
 Entrée en vigueur
 
@@ -730,7 +746,7 @@ Le présent règlement entre en vigueur le 1er janvier 1997.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-36)
+38)
 
 er
 
@@ -741,7 +757,7 @@ er
 5) avec effet au 1 janvier 2017 et A du 29 mai 2017 (FO 2017 N° 22) avec effet rétroactif au
 er
 1 janvier 2017
-37)
+39)
 FO 1993 N° 93
 
 9
