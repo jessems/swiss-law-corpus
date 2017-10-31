@@ -4,3307 +4,744 @@ sr: "451.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/270_270_270"
 title: "Ordonnance du 21 janvier 1991 sur la protection des hauts-marais et des marais de transition d'importance nationale (Ordonnance sur les hauts-marais)"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/270_270_270/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-270_270_270-20150701-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/270_270_270/20171101/fr/xml/fedlex-data-admin-ch-eli-cc-1991-270_270_270-20171101-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur la protection des hauts-marais et des marais
-de transition d’importance nationale
-
 451.32
+
+Ordonnance<br>sur la protection des hauts-marais et des marais de transition d’importance nationale
 
 (Ordonnance sur les hauts-marais)
-du 21 janvier 1991 (Etat le 1er juillet 2015)
+
+du 21 janvier 1991 (État le 1<sup>er</sup> novembre 2017)
 
 Le Conseil fédéral suisse,
-vu l’art. 18a, al. 1 et 3, de la loi fédérale du 1er juillet 1966 sur la protection
-de la nature et du paysage (LPN)1,
+
+vu l’art. 18*a*, al. 1 et 3, de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)[^1],
+
 arrête:
 
-Art. 1
+###### Art. 1[^2] Inventaire fédéral
 
-Inventaire fédéral
+<sup>1</sup> L’inventaire fédéral des hauts-marais et des marais de transition d’importance nationale (inventaire des hauts-marais) comprend les objets énumérés en annexe. Ces objets satisfont en même temps à l’exigence de la beauté particulière au sens de l’art. 78, al. 5, de la Constitution[^3].
 
-L’Inventaire fédéral des hauts-marais et des marais de transition d’importance nationale (Inventaire des hauts-marais) comprend les objets énumérés dans l’annexe 1.
-Ces objets satisfont en même temps à l’exigence de la beauté particulière au sens de
-l’art. 24sexies, al. 5, de la constitution2.
-Art. 2
+<sup>2</sup> La description des objets, publiée séparément, fait partie intégrante de la présente ordonnance.
 
-Description des objets
+###### Art. 2[^4] Publication
 
-1 La description des objets est publiée séparément. En tant qu’annexe 2, cette publi-
+<sup>1</sup> La description des objets est publiée dans le Recueil officiel du droit fédéral (RO) sous la forme d’un renvoi (art. 5, al. 1, let. c, de la loi du 18 juin 2004 sur les publications officielles[^5]). Elle est accessible en ligne[^6].
 
-cation fait partie intégrante de la présente ordonnance.
-2 La publication peut être consultée en tout temps à l’Office fédéral de l’environne-
+<sup>2</sup> L’inventaire des hauts-marais peut être consulté gratuitement auprès de l’Office fédéral de l’environnement (OFEV) et des services cantonaux responsables.
 
-ment3 (office fédéral) et auprès des cantons.4 Ceux-ci désignent les services concernés.
-Art. 3
+###### Art. 3 Délimitation des objets
 
-Délimitation des objets
+<sup>1</sup> Les cantons, après avoir pris l’avis des propriétaires fonciers et des exploitants, fixent les limites précises des objets. Ils délimitent des zones-tampon suffisantes du point de vue écologique en tenant compte, notamment, de la zone de contact ainsi que des bas-marais attenants aux objets.
 
-1 Les cantons, après avoir pris l’avis des propriétaires fonciers et des exploitants,
+<sup>2</sup> Lorsque les limites précises n’ont pas encore été fixées, l’autorité cantonale compétente prend, sur demande, une décision de constatation de l’appartenance d’un bien-fonds à un objet. Le requérant doit pouvoir fonder sa demande sur l’existence d’un intérêt digne de protection.
 
-fixent les limites précises des objets. Ils délimitent des zones-tampon suffisantes du
-point de vue écologique en tenant compte, notamment, de la zone de contact ainsi
-que des bas-marais attenants aux objets.
+###### Art. 4 But visé par la protection
 
-RO 1991 270
-RS 451
-[RS 1 3; RO 1988 352]
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette mod. dans tout le texte.
-4
-Nouvelle teneur selon le ch. I 2 de l’O du 15 janv. 2003 concernant la modification de la
-réglementation sur la consultation dans les ordonnances en matière de biotopes selon
-l’art. 18a LPN (RO 2003 249).
-1
-2
-3
+Les objets doivent être conservés intacts; dans les zones marécageuses détériorées, la régénération sera encouragée dans la mesure où elle est judicieuse. Font notamment partie de ce but la conservation et le développement de la flore et de la faune indigènes et des éléments écologiques indispensables à leur existence ainsi que la conservation des particularités géomorphologiques.
 
-1
+###### Art. 5 Mesures de protection et d’entretien
 
-451.32
+<sup>1</sup>
 
-Protection de la nature et du paysage
+Les cantons, après avoir pris l’avis des propriétaires fonciers et des exploitants, prennent les mesures de protection et d’entretien adéquates pour conserver intacts les objets. Ils veillent en particulier à ce que:
 
-2 Lorsque les limites précises n’ont pas encore été fixées, l’autorité cantonale com-
+- a. les plans et les prescriptions qui règlent le mode d’utilisation du sol au sens de la législation en matière d’aménagement du territoire soient conformes à la présente ordonnance;
+- b.[^7] soient interdites toute installation ou construction et toute modification de terrain, notamment par l’extraction de tourbe, le labour de sols marécageux et l’apport de substances ou de préparations au sens de l’ordonnance du 5 juin 2015 sur les produits chimiques[^8], ou encore de produits biocides au sens de l’ordonnance du 18 mai 2005 sur les produits biocides[^9]; font exception, sous réserve de la let. c, les constructions, installations et modifications de terrain servant à assurer la protection conformément au but visé;
+- c. les installations ou constructions servant à la poursuite de l’exploitation agricole et toute modification de terrain dans le même but ne soient autorisées que lorsqu’elles n’entrent pas en contradiction avec le but visé par la protection;
+- d.[^10] soit démantelée toute installation ou construction entreprise après le 1<sup>er</sup> juin 1983 et remis dans son état d’origine tout terrain modifié après cette date, aux frais du responsable, lorsque ces ouvrages ou modifications sont en contradiction avec le but visé par la protection et n’ont pas été autorisés par décision ayant force de chose jugée sur la base de zones d’affectation conformes à la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^11]. S’il n’est pas possible de rétablir l’état du 1<sup>er</sup> juin 1983, il y a lieu de prévoir un remplacement ou une compensation adéquats.
+- e. le régime local des eaux soit maintenu et, si cela favorise la régénération du marais, amélioré;
+- f. la gestion forestière soit adaptée au but visé par la protection;
+- g. l’embroussaillement soit évité et la végétation marécageuse caractéristique conservée, si nécessaire par une exploitation appropriée;
+- h. les fossés soient entretenus correctement et avec ménagement, pour autant qu’ils soient compatibles avec le but visé par la protection;
+- i. les marais soient protégés contre les dégâts dus au piétinement;
+- k. l’exploitation à des fins touristiques et récréatives soit subordonnée au but visé par la protection.
 
-pétente prend, sur demande, une décision de constatation de l’appartenance d’un
-bien-fonds à un objet. Le requérant doit pouvoir fonder sa demande sur l’existence
-d’un intérêt digne de protection.
-Art. 4
+<sup>2</sup> Les dispositions de l’al. 1 sont aussi applicables aux zones-tampon dans la mesure où le but visé par la protection l’exige.
 
-But visé par la protection
+###### Art. 6 Délais
 
-Les objets doivent être conservés intacts; dans les zones marécageuses détériorées,
-la régénération sera encouragée dans la mesure où elle est judicieuse. Font notamment partie de ce but la conservation et le développement de la flore et de la faune
-indigènes et des éléments écologiques indispensables à leur existence ainsi que la
-conservation des particularités géomorphologiques.
-Art. 5
+<sup>1</sup> Les mesures prévues à l’art. 3, al. 1, et à l’art. 5 doivent être prises dans un délai de trois ans.
 
-Mesures de protection et d’entretien
+<sup>2</sup> Pour les cantons à faible et à moyenne capacité financière, pour lesquels la protection des hauts-marais représente une charge considérable, ce délai est de six ans au maximum lorsqu’il s’agit d’objets dont la conservation n’est pas menacée. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication[^12] désigne ces cantons.
 
-1 Les cantons, après avoir pris l’avis des propriétaires fonciers et des exploitants,
+###### Art. 7 Protection transitoire
 
-prennent les mesures de protection et d’entretien adéquates pour conserver intacts
-les objets. Ils veillent en particulier à ce que:
-a.
-
-les plans et les prescriptions qui règlent le mode d’utilisation du sol au sens
-de la législation en matière d’aménagement du territoire soient conformes à
-la présente ordonnance;
-
-b.5 soient interdites toute installation ou construction et toute modification de
-terrain, notamment par l’extraction de tourbe, le labour de sols marécageux
-et l’apport de substances ou de préparations au sens de l’ordonnance du
-5 juin 2015 sur les produits chimiques6, ou encore de produits biocides au
-sens de l’ordonnance du 18 mai 2005 sur les produits biocides7; font exception, sous réserve de la let. c, les constructions, installations et modifications
-de terrain servant à assurer la protection conformément au but visé;
-c.
-
-les installations ou constructions servant à la poursuite de l’exploitation agricole et toute modification de terrain dans le même but ne soient autorisées
-que lorsqu’elles n’entrent pas en contradiction avec le but visé par la protection;
-
-d.8 soit démantelée toute installation ou construction entreprise après le 1er juin
-1983 et remis dans son état d’origine tout terrain modifié après cette date,
-aux frais du responsable, lorsque ces ouvrages ou modifications sont en contradiction avec le but visé par la protection et n’ont pas été autorisés par
-décision ayant force de chose jugée sur la base de zones d’affectation conformes à la loi fédérale du 22 juin 1979 sur l’aménagement du territoire9.
-
-5
-6
-7
-8
-9
-
-2
-
-Nouvelle teneur selon le ch. 1 de l’annexe 6 de l’O du 5 juin 2015 sur les produits
-chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
-RS 813.11
-RS 813.12
-Nouvelle teneur selon le ch. II 3 de l’O du 18 déc. 1995, en vigueur depuis le
-1er fév. 1996 (RO 1996 225).
-RS 700
-
-O sur les hauts-marais
-
-451.32
-
-S’il n’est pas possible de rétablir l’état du 1er juin 1983, il y a lieu de prévoir
-un remplacement ou une compensation adéquats.
-e.
-
-le régime local des eaux soit maintenu et, si cela favorise la régénération du
-marais, amélioré;
-
-f.
-
-la gestion forestière soit adaptée au but visé par la protection;
-
-g.
-
-l’embroussaillement soit évité et la végétation marécageuse caractéristique
-conservée, si nécessaire par une exploitation appropriée;
-
-h.
-
-les fossés soient entretenus correctement et avec ménagement, pour autant
-qu’ils soient compatibles avec le but visé par la protection;
-
-i.
-
-les marais soient protégés contre les dégâts dus au piétinement;
-
-k.
-
-l’exploitation à des fins touristiques et récréatives soit subordonnée au but
-visé par la protection.
-
-2 Les dispositions de l’al. 1 sont aussi applicables aux zones-tampon dans la mesure
-
-où le but visé par la protection l’exige.
-Art. 6
-
-Délais
-
-1 Les mesures prévues à l’art. 3, al. 1, et à l’art. 5 doivent être prises dans un délai de
-
-trois ans.
-2 Pour les cantons à faible et à moyenne capacité financière, pour lesquels la protec-
-
-tion des hauts-marais représente une charge considérable, ce délai est de six ans au
-maximum lorsqu’il s’agit d’objets dont la conservation n’est pas menacée. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication10 désigne ces cantons.
-Art. 7
-
-Protection transitoire
-
-Les constructions, installations et modifications de terrain ainsi que les changements
-notables du mode d’utilisation du sol sont interdits dans les objets tant que les cantons n’ont pas pris de mesures de protection et d’entretien. Les cantons peuvent
-autoriser des dérogations si elles sont compatibles avec l’art. 5.
-Art. 8
-
-Réparation des dommages
-
-Les cantons veillent, chaque fois que l’occasion s’en présente, à la meilleure remise
-en état possible des objets déjà atteints.
-Art. 9
-
-Devoirs de la Confédération
-
-1 Dans leur activité, les autorités, services, instituts et établissements fédéraux sont
-
-tenus de conserver intacts les objets.
-
-10
-
-La désignation de l’unité administrative a été adaptée en application l’art. 16 al. 3 de l’O
-du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-
-3
-
-451.32
-
-Protection de la nature et du paysage
-
-2 Ils prennent les mesures prévues aux art. 5, 7 et 8 dans les domaines relevant de
-
-leur compétence en vertu de la législation fédérale spéciale y relative.
-Art. 10
-
-Compte rendu
-
-Tant qu’ils n’ont pas pris les mesures nécessaires selon l’art. 3, al. 1, et l’art. 5, les
-cantons rendent compte à l’office fédéral à la fin de chaque année de l’état de la
-protection des hauts-marais sur leur territoire.
-Art. 11
-
-Prestations de la Confédération
-
-1 La Confédération conseille et soutient les cantons dans l’accomplissement des
-
-tâches prévues par la présente ordonnance.
-2 Les indemnités de la Confédération pour les mesures prévues aux art. 3, 5 et 8 de
-
-la présente ordonnance sont régies par les art. 18 et 19 de l’ordonnance du 16 janvier
-1991 sur la protection de la nature et du paysage11.12
-Art. 12
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er février 1991.
-
-11
-12
-
-4
-
-RS 451.1
-Nouvelle teneur selon le ch. I 6 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-
-451.32
-
-O sur les hauts-marais
-
-Annexe 113
-(art. 1)
-
-Liste des hauts-marais et des marais de transition d’importance
-nationale
-N°
-
-Localité
-
-Commune(s)14
-
-Inscription Révision
-
-Canton de Zurich
-80
-81
-97
-98
-99
-100
-101
-102
-103
-
-Räubrichseen
-Gurisee
-Mettmenhasler See
-Chräenriet
-Chatzensee
-Wildert
-Weid
-Torfriet
-Robenhauseriet/Pfäffikersee
-
-104
-105
-106
-109
-110
-111
-112
-114
-
-Ambitzgi/Böhnlerriet
-Oberhöfler Riet
-Hiwiler Riet
-Seeweidsee
-Egelsee
-Schönbühl
-Rütiwald
-Moor Rinderweiderhau/
-Hinter Bisliken
-Unterrifferswilermoos/
-Chrutzlen/Oberrifferswilermoos
-Rorholz
-Hagenholz/Hagenmoos
-Häglimoos
-Aegelsee
-Vermoorungen um das
-Sagenhölzli
-Hinterbergried
-Gubelmoos
-Spitzenmoos
-Chrutzelenmoos
-Grindelmoos
-
-115
-116
-117
-118
-119
-120
-121
-122
-123
-124
-125
-13
-14
-15
-
-Kleinandelfingen
-Dägerlen, Dinhard
-Niederhasli
-Regensdorf
-Zürich
-Illnau-Effretikon
-Fehraltorf
-Pfäffikon
-Pfäffikon, Seegräben,
-Wetzikon
-Wetzikon
-Gossau Hinwil, Wetzikon
-Hinwil, Wetzikon
-Hombrechtikon
-Bubikon
-Bubikon
-Rüti
-Affoltern am Albis
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-Hausen am Albis, Rifferswil
-
-1991
-
-Rifferswil
-Kappel am Albis, Rifferswil
-Kappel am Albis, Knonau15
-Knonau, Maschwanden
-Schönenberg
-
-1991
-1991
-1991
-1991
-1991
-
-Schönenberg
-Schönenberg
-Hirzel, Wädenswil
-Hirzel
-Horgen
-
-1991
-1991
-1991
-1991
-1991
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-2003
-
-Nouvelle teneur selon le ch. I al. 1 de l’O du 16 mai 2007, en vigueur depuis le
-1er juil. 2007 (RO 2007 2565).
-Liste des communes et des localités 2002.
-L’objet est situé dans les communes de Kappel am Albis, Knonau ZH/Steinhausen ZG.
-
-5
-
-451.32
-
-Protection de la nature et du paysage
-
-N°
-
-Localité
-
-Commune(s)14
-
-Inscription Révision
-
-132
-
-Moos Schönenhof bei
-Wallisellen
-
-Wallisellen
-
-1991
-
-Saicourt
-
-1991
-
-Tramelan16
-Mont Tramelan, Tramelan17
-
-1991
-1991
-
-Saint-Imier, Sonvilier
-
-1991
-
-Saint-Imier
-Tramelan
-Tramelan
-Saint-Imier
-Wahlern
-Wohlen bei Bern
-Kirchlindach
-Hindelbank
-Burgdorf, Lyssach
-Reutigen
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-Niederönz, Oberönz18
-Eggiwil
-Eggiwil
-Eggiwil
-Eriz
-Eriz
-Eriz
-Oberlangenegg
-Wachseldorn
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-Buchholterberg
-Eriz, Habkern
-
-1991
-1991
-
-Beatenberg, Habkern
-
-1991
-
-Habkern
-Habkern
-Habkern
-
-1991
-1991
-1991
-
-Canton de Berne
-1
-2
-3
-10
-11
-41
-42
-55
-70
-71
-72
-73
-74
-75
-76
-180
-181
-182
-183
-184
-185
-186
-187
-188
-193
-194
-195
-196
-197
-16
-17
-18
-
-6
-
-La Sagne et les Tourbières
-de Bellelay
-Etang de la Gruère
-La Tourbière de la Chauxdes-Breuleux
-Tourbières de la Chaux
-d’Abel
-Les Pontins
-La Tourbière/Ronde Sagne
-Pâturage du Droit
-Champ Meusel
-Gänsenmoos
-Lörmoos
-Büsselimoos
-Heidmoos
-Meienmoos
-Sewelimoos (Hochmoor
-Seeliswald)
-Chlepfimoos/Burgmoos
-Siehenmoos
-Flüegfääl/Steinmoos
-Pfaffenmoos
-Hängstmoor
-Rotmoos
-Vorderes Rotmösli
-Fischbachmoos/Obermoos
-Moos bei Wachseldorn/
-Untermoos
-Wachseldornmoos
-Moore nördlich
-Grünenbergpass
-Moore südwestlich
-Grünenbergpass
-Trogenmoos
-Moore im Schöpfewald
-Luegiboden
-
-L’objet est situé dans les communes de Tramelan BE/Le Bémont, Montfaucon,
-Saignelégier JU.
-L’objet est situé dans les communes de Mont Tramelan, Tramelan, BE/La Chaux-desBreuleux, Saignelégier JU.
-L’objet est situé dans les communes de Niederönz, Oberönz BE/Aeschi SO.
-
-451.32
-
-O sur les hauts-marais
-
-N°
-
-Localité
-
-Commune(s)14
-
-198
-199
-200
-302
-
-Moore östlich Aellgäuli
-Möser östlich Widegg
-Moore im Steiniwald
-Turen/Chaltenbrunnen/
-Stäckewäldli
-Witiwald/Dälenwald
-Lischboden
-Schalenberg
-Schwändlibachgraben
-Sortel
-Grossfischbächen
-Ladengrat
-Hinters Läger
-Moorwald Hinters Läger
-Moor nördlich Oberes
-Hörnli
-Moor nordöstlich Oberes
-Hörnli
-Moor südwestlich Steinige
-Schöriz
-Moor westlich Steinige
-Schöriz
-Gmeine Schöriz
-Stouffe
-Moore westlich Bütlerschwandgraben
-Grüöbiwald
-Harzisboden
-Moore bei Unter
-Hungerschwand
-Moor südlich Möser
-Moor nordöstlich Färrich
-am Bol
-Moore südöstlich Färrich
-am Bol
-Moor zwischen Flösch und
-Hälibach
-Moor oberhalb Burgfeldflüe
-Moore östlich Gemmenalp
-Moor im Unterholz/Waldegg
-Moor bei Lombachalp
-Moor zwischen Lombachalp
-und Teufengraben
-Esleren/Gummenalp
-
-Habkern
-Habkern
-Habkern
-Meiringen, Schattenhalb
-
-1991
-1991
-1991
-1991
-
-Beatenberg
-Rüschegg
-Rüschegg
-Rüeggisberg
-Guggisberg, Rüschegg
-Rüschegg
-Guggisberg
-Habkern
-Habkern
-Sigriswil
-
-2003
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-Horrenbach-Buchen,
-Sigriswil
-Horrenbach-Buchen
-
-1991
-
-Horrenbach-Buchen
-
-1991
-
-Horrenbach-Buchen
-Horrenbach-Buchen
-Schangnau
-
-1991
-1991
-2003
-
-Hasliberg
-Habkern
-Eriz
-
-2003
-2003
-2003
-
-Habkern
-Habkern
-
-1991
-1991
-
-Habkern
-
-1991
-
-Beatenberg
-
-1991
-
-Beatenberg
-Beatenberg
-Beatenberg
-
-1991
-1991
-1991
-
-Habkern
-Habkern
-
-1991
-1991
-
-Hofstetten bei Brienz
-
-1991
-
-328
-330
-331
-332
-333
-334
-335
-336
-337
-338
-339
-340
-341
-342
-343
-348
-350
-354
-355
-501
-502
-503
-504
-505
-506
-507
-508
-509
-510
-
-Inscription Révision
-
-2003
-
-1991
-
-7
-
-451.32
-
-Protection de la nature et du paysage
-
-N°
-
-Localité
-
-Commune(s)14
-
-511
-512
-513
-
-Höhenschwandmoor
-Moore hinder der Egg
-Seelein bei der Mägisalp/
-Seemad
-In Miseren
-Feldmoos/Moore auf dem
-Feldmooshubel
-Moor oberhalb
-Cholischwand
-Breitmoos
-Moore und Seen bei
-Burstblätz
-Moor beim Fysteren Graben
-Moor bei Aelbi Flue
-Moor nordöstlich
-Hohchräjen
-Feldmoos
-Moor nordöstlich Mettlen
-Selenen
-Rotmoos
-Moor östlich Wissenbach/
-Gurnigel
-Moor westlich Wissenbach/
-Gurnigel
-Ägelsee-Moor auf dem
-Diemtigbergli
-Moor nördlich Toffelsweid
-Zettenalp
-Moor östlich Unteres Hörnli
-
-Hasliberg
-Hasliberg
-Hasliberg
-
-1991
-1991
-1991
-
-Gadmen
-Gadmen
-
-1991
-1991
-
-Gadmen
-
-1991
-
-Grindelwald
-Grindelwald
-
-1991
-1991
-
-Grindelwald
-Grindelwald
-Grindelwald
-
-1991
-1991
-1991
-
-Grindelwald
-Grindelwald
-Rüschegg
-Rüti bei Riggisberg
-Rüschegg
-
-1991
-1991
-1991
-1991
-1991
-
-Rüschegg
-
-1991
-
-Diemtigen
-
-1991
-
-Boltigen
-Sigriswil
-Horrenbach-Buchen,
-Sigriswil
-Eriz
-Horrenbach-Buchen
-Oberried am Brienzersee
-
-1991
-1991
-1991
-
-514
-515
-516
-517
-518
-519
-520
-521
-522
-523
-524
-525
-526
-527
-528
-529
-534
-535
-541
-542
-543
-557
-558
-559
-560
-561
-562
-563
-564
-565
-566
-567
-
-8
-
-Schluchhole
-Horneggwald
-Moore zwischen Mirrenegg
-und Aellgäuli
-Chuchifang
-Boltigen
-Sparemoos/Tots Mädli
-Zweisimmen
-Moore südwestlich Tolmoos Boltigen, Zweisimmen
-Saanenmöser/Dälweid
-Saanen
-Lauenensee
-Lauenen
-Moore auf Betelberg
-Lenk
-Moore südöstlich Haslerberg Lenk
-Dälmoos Achseten
-Frutigen
-Filfalle
-Kandersteg
-Chänelegg
-Lauterbrunnen
-Träjen
-Innertkirchen
-
-Inscription Révision
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-2003
-
-2003
-
-451.32
-
-O sur les hauts-marais
-
-N°
-
-Localité
-
-Commune(s)14
-
-571
-
-Moor oberhalb Geilsbüel
-(Hahnenmoospass)
-Bruchsee auf dem Jaunpass
-Understeinberg
-Station Wengernalp
-Dürrentännli
-Rüwlispass
-
-Adelboden
-
-1991
-
-Boltigen
-Lauterbrunnen
-Lauterbrunnen
-Rüschegg
-St. Stephan
-
-1991
-1991
-1991
-1991
-1991
-
-Schlierbach
-Lieli
-Entlebuch19
-
-1991
-1991
-1991
-
-Entlebuch
-Entlebuch
-Entlebuch20
-Hasle
-Entlebuch
-Hasle
-Entlebuch
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-Flühli
-Flühli
-Flühli
-Flühli
-Flühli
-Flühli
-Flühli
-Flühli
-Flühli
-Flühli
-Flühli
-Flühli
-Hasle
-Hasle
-Hasle
-Flühli
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-2003
-1991
-1991
-1991
-1991
-
-Flühli
-Flühli
-
-1991
-1991
-
-Menznau
-
-1991
-
-572
-606
-607
-608
-609
-
-Inscription Révision
-
-Canton de Lucerne
-77
-78
-257
-259
-294
-295
-296
-297
-298
-299
-301
-312
-313
-314
-315
-316
-317
-318
-319
-320
-322
-362
-400
-401
-402
-403
-404
-405
-406
-19
-20
-
-Hochmoor bei Etzelwil
-Ballmoos Lieli
-Zwischen Glaubenberg und
-Rossalp
-Gürmschwald
-Ober Lauenberg
-Riedboden
-Balmoos
-Rosswängenwald
-Unter Wasserfallen
-Zwischen Schwand und
-Gürmschbach
-Hagleren
-Stächelegg/Ghack
-Salwidili
-Zopf/Salwiden
-Laubersmadghack
-Türnliwald
-Gross Gfäl
-Husegg-Hurnischwand
-Husegg-Ochsenweid
-Rossweid
-Mittlerschwarzenegg
-Zopf
-Juchmoos
-Müllerenmösli
-Stächtenmösli
-Zwischen Guggenen und
-Unter Änggenlauenen
-Rüchiwald
-Zwischen Fürsteinwald und
-Blattli
-Tuetenseeli
-
-L’objet est situé dans les communes de Entlebuch LU/Sarnen OW.
-L’objet est situé dans les communes de Entlebuch LU/Alpnach OW.
-
-9
-
-451.32
-
-Protection de la nature et du paysage
-
-N°
-
-Localité
-
-407
-
-Fuchserenmoos/
-Entlebuch
-Geugelhusenmoos
-Mettilimoos
-Entlebuch
-Östlich Brandchnubel
-Flühli, Schüpfheim
-Tällenmoos
-Escholzmatt
-Wagliseichnubel
-Flühli
-Forrenmoos/MeienstossSchwarzenberg
-moos im Eigental
-Ehemaliger Pilatussee
-Schwarzenberg
-Follenwald im Krienser
-Horw, Kriens
-Hohwald
-Gibelegg
-Kriens
-Furenmoos bei der
-Kriens
-Krienseregg
-Zwischen Wagliseichnubel Flühli
-und Ghack
-Fuchseren
-Entlebuch
-Moos nordwestlich Gibelegg Kriens
-Ausfluss des Rotsees
-Ebikon
-Vorderes Steinetli
-Flühli
-Husegg
-Flühli
-Bärsel
-Flühli
-Südlich Ober Saffertberg
-Flühli
-Wagliseiboden
-Flühli
-Cheiserschwand
-Flühli
-Zwischen Schlund und
-Flühli
-Änzihütten
-Forenmoos im Sigiger Wald Ruswil
-Rischli
-Flühli
-Buholzer Schwändi
-Horw
-Ober Gründli
-Entlebuch
-Äbnistetten
-Hasle
-Guntlishütten
-Flühli
-Bründlen
-Schwarzenberg
-Südlich Grön
-Flühli
-Tällenmoos im Hilferental
-Flühli
-
-408
-409
-410
-411
-412
-414
-415
-416
-417
-432
-435
-436
-437
-443
-448
-449
-450
-451
-452
-453
-455
-457
-464
-470
-471
-473
-495
-938
-939
-
-Commune(s)14
-
-Inscription Révision
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-2003
-2003
-1991
-1991
-1991
-1991
-1991
-
-Canton d’Uri
-249
-250
-251
-438
-700
-
-10
-
-Urnerboden
-Berg beim Göscheneralpsee
-Rüti am Arnisee
-Fulensee
-Unter Wängi
-
-Spiringen
-Göschenen
-Gurtnellen
-Erstfeld
-Bürglen
-
-1991
-1991
-1991
-1991
-2003
-
-451.32
-
-O sur les hauts-marais
-
-N°
-
-Localité
-
-Commune(s)14
-
-Inscription Révision
-
-Canton de Schwyz
-303
-304
-305
-306
-307
-308
-309
-310
-311
-323
-324
-325
-326
-386
-430
-444
-445
-446
-454
-
-Altmatt-Biberbrugg
-Schwantenau
-Breitried
-Hessenmoos
-Roblosen
-Hobacher
-Furenwald
-Chli Underbäch
-Gross Underbäch
-Witi
-Schönboden
-Tierfäderen
-Tubenmoos
-Fuederegg
-Hinter den Weiden
-Westlich Etzel
-Platten
-Inner und Usser Schnabel
-Teufböni
-
-Einsiedeln, Rothenthurm21
-Einsiedeln
-Einsiedeln, Unteriberg
-Einsiedeln
-Einsiedeln
-Oberiberg
-Oberiberg
-Oberiberg, Schwyz
-Oberiberg
-Feusisberg
-Einsiedeln, Freienbach
-Unteriberg
-Oberiberg
-Oberiberg
-Rothenthurm
-Einsiedeln, Feusisberg
-Unteriberg
-Schwyz
-Morschach
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-2003
-2003
-1991
-1991
-1991
-1991
-
-Alpnach
-Sarnen
-Sarnen
-Sarnen22
-
-2003
-1991
-1991
-1991
-
-Sarnen
-Sarnen
-Sarnen
-Giswil, Sarnen
-Sarnen
-Giswil, Sarnen
-
-1991
-1991
-1991
-1991
-1991
-1991
-
-Sarnen
-Sarnen
-Sarnen
-Sarnen
-Sarnen
-Sarnen
-Sarnen
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-Canton d’Obwald
-203
-254
-256
-257
-258
-260
-261
-262
-263
-264
-265
-266
-267
-268
-269
-270
-271
-21
-22
-
-Aelggäu
-Rischi
-Talhubel/Siterenmoos
-Zwischen Glaubenberg und
-Rossalp
-Marchmettlen
-Trogenwald
-Gross Trogen
-Chli Trogen
-Seeliwald
-Münchenboden/Grund/
-Ochsenalp
-Ober Sewen
-Unter Sewen
-Schwand
-Schwendi Kaltbad
-Unteres Schlierental
-Hüenergütsch
-Riedboden bei Zischlig
-
-2003
-
-2003
-2003
-
-L’objet est situé dans les communes de Einsiedeln, Rothenthurm SZ/Oberägeri ZG.
-L’objet est situé dans les communes de Sarnen OW/Entlebuch LU.
-
-11
-
-451.32
-
-Protection de la nature et du paysage
-
-N°
-
-Localité
-
-Commune(s)14
-
-272
-273
-
-Fangboden
-Obere Schluecht/Untere
-Schluecht
-Teilenboden
-Wengli
-Häsiseggboden
-Meiengraben
-Zwischen Horweli und der
-Grossen Schliere
-Zwischen Horweli und
-Rossweid
-Rischigenmatt-Rotibach
-Längenfeldmoos
-Moor nördlich First
-Riedmattschwand
-Dälenboden
-Dörsmatt
-Ried unter dem Rämsiboden
-Totmoos
-Merliwald
-Gerzensee im Kernwald
-Gerschni
-Feldmoos (Gerschni)
-Oberer Rorwald
-Nollen
-Riedboden
-Unter dem Heidberistöckli
-Nördlich Haldimattstock
-Hüenergütsch
-Witi
-Bärmettlen
-Lengenschwand
-Nassboden
-Loomettlen
-Obermattboden
-Gross Lucht
-Gerenstock
-Riedzöpf
-Rormettlen
-Rorwald
-
-Sarnen
-Sarnen
-
-1991
-1991
-
-Sarnen
-Sarnen
-Sarnen
-Alpnach
-Alpnach
-
-1991
-1991
-1991
-1991
-1991
-
-Alpnach
-
-1991
-
-Alpnach
-Alpnach
-Alpnach
-Giswil
-Giswil
-Giswil
-Giswil
-Giswil
-Giswil
-Kerns
-Engelberg
-Engelberg
-Giswil
-Giswil
-Alpnach23
-Giswil
-Giswil
-Sarnen
-Sarnen
-Sarnen
-Sarnen
-Sarnen
-Giswil
-Sarnen
-Sarnen
-Sarnen
-Alpnach
-Giswil
-Giswil
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-1991
-1991
-1991
-1991
-1991
-1991
-
-Stans
-
-1991
-
-274
-275
-276
-277
-278
-279
-280
-281
-282
-283
-284
-285
-286
-287
-288
-289
-290
-291
-292
-293
-295
-360
-361
-461
-462
-465
-466
-467
-474
-931
-932
-933
-935
-936
-937
-
-Inscription Révision
-
-Canton de Nidwald
-107
-23
-
-12
-
-Grossriet/Gnappiriet
-
-L’objet est situé dans les communes de Alpnach OW/Entlebuch LU.
-
-451.32
-
-O sur les hauts-marais
-
-N°
-
-Localité
-
-Commune(s)14
-
-Inscription Révision
-
-413
-433
-434
-491
-
-Arven unter Fräkmünt
-Scheidegg im Choltal
-Seeliboden im Choltal
-Dürrenboden
-
-Hergiswil
-Emmetten
-Emmetten
-Dallenwil
-
-1991
-1991
-1991
-1991
-
-Oberurnen
-Näfels, Oberurnen
-Haslen
-Braunwald
-Schwanden
-Schwanden
-
-1991
-1991
-1991
-1991
-1991
-1991
-
-Obstalden
-Engi, Matt
-
-1991
-2003
-
-Steinhausen24
-Walchwil, Zoug
-
-1991
-1991
-
-Zoug
-Unterägeri
-Walchwil
-Unterägeri
-Neuheim
-
-1991
-1991
-1991
-1991
-1991
-
-Menzingen
-Menzingen
-Unterägeri
-Unterägeri
-Oberägeri
-Menzingen, Oberägeri
-
-1991
-1991
-1991
-1991
-1991
-1991
-
-Oberägeri
-Oberägeri25
-Oberägeri
-Menzingen
-
-1991
-1991
-2003
-1991
-
-Menzingen
-
-1991
-
-Menzingen
-Unterägeri
-
-1991
-1991
-
-Canton de Glaris
-245
-246
-247
-248
-422
-427
-441
-492
-
-Gross Moos im Schwendital
-Boggenberg
-Etzelhüsli
-Grotzenbüel (Braunwald)
-Garichti
-Matt oberhalb Stausee
-Garichti
-Mürtschen
-Längriet
-
-Canton de Zoug
-118
-170
-171
-172
-173
-174
-175
-176
-177
-178
-179
-189
-190
-191
-303
-369
-530
-531
-532
-533
-24
-25
-
-Häglimoos
-Eigenried/Birchried/
-Kellersforen/Früebüelmoos
-Vorderer Geissboden
-Zigermoos
-Chnoden/Heumoos
-Im Fang
-Moor zwischen Büel und
-Blattwald
-Egelsee
-Chälenmoor
-Blimoos
-Chäsgaden
-Brämenegg/Furen
-Moore beim
-Chlausechappeli
-Breitried
-Altmatt-Biberbrugg
-Wissenbach
-Tännlimoos/HintercherMoos/Muserholz
-Moor nördlich Schwandegg/
-Twärfallen
-Neugrundmoor/Würzgarten
-Moor im Hürital
-
-L’objet est situé dans les communes de Steinhausen ZG/Kappel am Albis, Knonau ZH.
-L’objet est situé dans les communes de Oberägeri ZG/Einsiedeln, Rothenthurm SZ.
-
-13
-
-451.32
-
-Protection de la nature et du paysage
-
-N°
-
-Localité
-
-Commune(s)14
-
-Inscription Révision
-
-540
-573
-
-Tubenloch/Hünggi
-Schindellegi
-
-Unterägeri
-Zoug
-
-1991
-1991
-
-Marsens, Sâles
-
-1991
-
-Sâles (Gruyère), Vaulruz
-Saint-Martin26
-Fiaugères, Porsel
-Les Ecasseys
-Le Crêt
-La Tour-de-Trême
-St. Ursen
-Rechthalten, St. Ursen
-Echarlens
-Rechthalten
-Guin
-Charmey
-Semsales
-Semsales
-Semsales
-Châtel-Saint-Denis
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-Châtel-Saint-Denis
-Châtel-Saint-Denis
-Châtel-Saint-Denis
-
-1991
-1991
-2003
-
-Hauteville
-Plasselb
-Cerniat
-
-2003
-2003
-1991
-
-Hauteville
-
-1991
-
-Hauteville
-Cerniat, Hauteville
-Cerniat
-
-1991
-1991
-1991
-
-Plasselb
-La Roche
-Vaulruz
-Planfayon
-
-1991
-1991
-1991
-1991
-
-Canton de Fribourg
-58
-59
-60
-61
-62
-63
-64
-65
-66
-67
-68
-69
-113
-126
-127
-128
-129
-130
-131
-327
-358
-359
-544
-545
-546
-547
-548
-555
-556
-570
-576
-
-26
-
-14
-
-Les Gurles/Les Communs
-de Maules
-Les Mosses-Rosez
-Les Mosses de la Rogivue
-Les Tourbières
-Les Grands Marais
-La Mosse d’en Bas
-Les Bouleyres
-Schwandholz
-Rotmoos
-La Tourbière d’Echarlens
-Entenmoos
-Düdingermoos
-Gros Mont
-Tourbière des Alpettes
-Niremont, Arête ouest
-Niremont, Arête nord
-Tourbière au sud-est de
-Fruence
-Dévin des Dailles
-Lac de Lussy
-Marais au nord du Petit
-Niremont
-Pré aux Oies
-Wusta
-Tourbières dans la forêt
-du Frachy
-Tourbière à l’ouest de la
-Joux d’Allière
-Tourbière au Pâquier dessus
-Pré Colard
-La Spielmannda/
-Untertierliberg
-Muschenegg
-Rigeli
-Petit Sauvage
-Moore am Schwyberg (Einzugsgebiet des Rotenbaches)
-
-L’objet est situé dans les communes de Saint-Martin FR/La Rogivue VD.
-
-2003
-2003
-
-2003
-
-451.32
-
-O sur les hauts-marais
-
-N°
-
-Localité
-
-Commune(s)14
-
-Inscription Révision
-
-Canton de Soleure
-76
-
-Chlepfimoos/Burgmoos
-
-Aeschi27
-
-1991
-
-Canton de Bâle-Ville
-Aucun objet
-Canton de Bâle-Campagne
-Aucun objet
-Canton de Schaffhouse
-Aucun objet
-Canton d’Appenzell Rhodes-Extérieures
-138
-139
-143
-144
-145
-146
-165
-166
-167
-168
-537
-580
-581
-582
-583
-592
-596
-597
-
-27
-28
-29
-30
-
-Moore auf dem Chräzerenpass
-Cholwald Schwägalp
-Forenmösli/Burketwald/
-Paradisli
-Bruggerenwald
-Stillert
-Potersalp
-Suruggen/Chellersegg
-Hofguetmoor
-Hirschberg
-Forenmoos/Schachenmoos
-Untere Fischeren
-Moor südöstlich Beldschwendi
-Guggenhalden
-Moor auf dem Schwarzenberg
-Moor nordwestlich
-Gisleren/Schönauwald
-Breitmoos
-Moore zwischen Alp Stöck
-und Gschwend
-Moor zwischen Telleren und
-Chli Langboden
-
-Hundwil28
-
-1991
-
-Hundwil, Urnäsch
-Urnäsch
-
-1991
-1991
-
-Urnäsch
-Urnäsch
-Hundwil29
-Trogen
-Gais
-Gais30
-Gais
-Urnäsch
-Schwellbrunn
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-Urnäsch
-Urnäsch
-
-1991
-1991
-
-Urnäsch
-
-1991
-
-Urnäsch
-Urnäsch
-
-1991
-1991
-
-Urnäsch
-
-1991
-
-2003
-
-2003
-
-L’objet est situé dans les communes de Aeschi SO/Niederönz, Oberönz BE.
-L’objet est situé dans les communes de Hundwil AR/Krummenau SG.
-L’objet est situé dans les communes de Hundwil AR/Schwende AI.
-L’objet est situé dans les communes de Gais AR/Rüte AI.
-
-15
-
-451.32
-
-N°
-
-Protection de la nature et du paysage
-
-Localité
-
-Commune(s)14
-
-Inscription Révision
-
-Canton d’Appenzell Rhodes-Intérieures
-146
-163
-164
-167
-601
-602
-603
-604
-
-Potersalp
-Gontenmoos
-Helchen
-Hirschberg
-Nisplismoos
-Hütten
-Vordere Wartegg
-Löchli
-
-Schwende31
-Gonten
-Appenzell, Schwende
-Rüte32
-Appenzell, Rüte
-Gonten
-Schwende
-Gonten
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-Oberbüren
-Muolen33
-Ernetschwil
-Ebnat-Kappel, Wattwil
-Krummenau34
-
-1991
-1991
-1991
-1991
-1991
-
-Krummenau
-Krummenau
-
-1991
-1991
-
-Krummenau
-Ebnat-Kappel
-
-1991
-1991
-
-Ebnat-Kappel, Hemberg
-Nesslau
-
-1991
-1991
-
-Grabs
-
-1991
-
-Grabs
-Gams
-
-1991
-1991
-
-Grabs, Wildhaus
-Alt St. Johann, Wildhaus
-Rieden
-Nesslau
-Wildhaus
-Ernetschwil
-
-1991
-1991
-1991
-1991
-1991
-1991
-
-2003
-
-Canton de Saint-Gall
-134
-135
-136
-137
-138
-140
-141
-142
-147
-148
-149
-150
-151
-152
-153
-154
-155
-156
-157
-158
-
-31
-32
-33
-34
-
-16
-
-Bergwis
-Hudelmoos
-Moore auf dem Rickenpass
-Unter Hüttenbüel
-Moore auf dem
-Chräzerenpass (Schwarzegg,
-Lauchriet, Witiriet)
-Gruen/Neuhüttli
-Bilchenriet/
-Unterwald/Schiltmoos
-Lütisalp
-Chelen/Allmeindswald/
-Bendelried
-Salomonstempel
-Moore auf der Wolzenalp
-(Hännis/Allmen/Rietbach)
-Gamperfin/Turbenriet/
-Tischenriet/Gapels
-Hirzenbäder/Sommerweid
-Schönenboden/
-Sommerigchopf
-Aelpli/Eggenriet
-Schwendiseen
-Gubelspitz
-Feldmoos
-Dreihütten/Gamplüt
-Eggweid auf dem Ricken
-
-2003
-
-L’objet est situé dans les communes de Schwende AI/Hundwil AR.
-L’objet est situé dans les communes de Rüte AI/Gais AR.
-L’objet est situé dans les communes de Muolen SG/Amriswil, Sitterdorf, Zihlschlacht
-TG.
-L’objet est situé dans les communes de Krummenau SG/Hundwil AR.
-
-451.32
-
-O sur les hauts-marais
-
-N°
-
-Localité
-
-Commune(s)14
-
-159
-
-Hinter Höhi/Bönisriet/
-Stöcklerriet
-Altstofel
-Grossriet/Arvenbüel
-Munzenriet
-Rotmoos
-Prodriet
-Madils
-Westlich Längenegg
-Chapfensee
-Märzental
-Schwarzsee
-Rietlichopf im Murgtal
-Unter Murgsee
-Nüchenstöck
-Naserina
-Tobelwald/Guetental
-Obersäss
-Vorderwängi
-Friessen
-Hinter Engi
-Altschenchopf
-Schärsboden-Moor
-Moore im Trämelloch
-Hinterschluchen
-Chlosterwald-Moore/
-Ampferenbödeli
-Moor zwischen Turn und
-Laub
-Moore bei Steig und
-Schartegg
-Au/Hinterlaad
-Goldach
-Moor nördlich Heeg
-Unterloch /Grundlosen
-Moore nördlich Guggeien
-Ober Bad
-
-Amden
-
-1991
-
-Amden
-Amden
-Wildhaus
-Degersheim
-Flums
-Flums, Quarten
-Amden
-Mels
-Mels
-Quarten
-Quarten
-Quarten
-Quarten
-Quarten
-Quarten
-Vilters-Wangs
-Kaltbrunn
-Nesslau
-Ebnat-Kappel
-Amden
-Amden
-Krummenau
-Krummenau
-Krummenau
-
-1991
-1991
-1991
-1991
-1991
-1991
-2003
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-Krummenau
-
-1991
-
-Krummenau
-
-1991
-
-Nesslau
-Nesslau
-Gams
-Krummenau
-Hemberg
-Hemberg
-
-1991
-1991
-1991
-1991
-1991
-1991
-
-Davos
-St. Moritz
-Celerina/Schlarigna
-Celerina/Schlarigna
-Celerina/Schlarigna
-Disentis/Mustér
-
-1991
-1991
-1991
-1991
-1991
-1991
-
-160
-161
-162
-169
-244
-252
-375
-423
-424
-425
-426
-428
-440
-442
-456
-459
-536
-538
-539
-578
-579
-584
-585
-586
-587
-588
-589
-590
-591
-593
-594
-595
-
-Inscription Révision
-
-2003
-
-Canton des Grisons
-89
-90
-91
-92
-93
-216
-
-Grossweid bei Laret
-Mauntschas
-Stazer Wald
-Lej da Staz
-Plaun da las Mujas
-Caischavedra
-
-17
-
-451.32
-
-Protection de la nature et du paysage
-
-N°
-
-Localité
-
-Commune(s)14
-
-217
-218
-219
-220
-221
-222
-223
-224
-225
-226
-
-Palius (Val Mutschnengia)
-Alp Nadels
-Tgiern Grond
-Ufem Sand
-Riederen
-Affeier/Pifal
-Suossa
-Lagh Doss
-Bosch de San Remo
-Sass de la Golp
-(Lucomagno)
-Pian Casuleta
-Pian di Scignan
-Rongg
-Choma Sur
-Pè d’Munt/Pradè
-God Surlej
-Bosch de la Furcela
-Passo del Maloja/Aira da la
-Palza
-Lai Neir
-Paleis
-Usserberg
-Heidsee
-Sporz Davains
-Schwarzsee bei Arosa
-Fulried am Stelserberg
-Clavadeler Berg
-Horn bei Tratza
-Choma Suot – Palüd Chapè
-Zwischen Malojapass und
-Val da Pila (Malojariegel)
-Plansena (Val da Camp)
-Kristalloch
-Pascumier See/Bischolsee
-Caritsch
-Nursera
-Son Roc
-Muotta da Güvè
-Plustorna
-Alp de Mem – Bosch
-Mosghé
-Alp Flix
-Lai Nair
-
-Medel (Lucmagn)
-Trun
-Trun
-Vals
-Obersaxen
-Obersaxen
-Mesocco
-Mesocco
-Mesocco
-Mesocco
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-Mesocco
-Castaneda
-Furna, Jenaz
-Celerina/Schlarigna
-Samedan
-St. Moritz, Silvaplana
-Stampa
-Stampa
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-Sur
-Sur
-Parpan
-Vaz/Obervaz
-Vaz/Obervaz
-Arosa
-Schiers
-Davos
-Luzein
-Celerina/Schlarigna
-Stampa
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-Poschiavo
-Vals
-Flerden, Portein, Tschappina
-Andeer
-Andeer
-Sur
-Stampa
-Luzein
-Buseno, San Vittore
-
-1991
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-
-Sur
-Tarasp
-
-1991
-1991
-
-227
-228
-229
-230
-231
-232
-233
-234
-235
-236
-237
-238
-239
-240
-241
-242
-243
-253
-255
-421
-476
-478
-480
-481
-483
-486
-488
-499
-917
-921
-
-18
-
-Inscription Révision
-
-451.32
-
-O sur les hauts-marais
-
-N°
-
-Localité
-
-Commune(s)14
-
-Inscription Révision
-
-Canton d’Argovie
-82
-83
-
-Taumoos
-Fischbacher Moos
-
-Niederrohrdorf
-Fischbach-Göslikon
-
-1991
-1991
-
-Oberneunforn
-Amriswil, Sitterdorf,
-Zihlschlacht35
-
-1991
-1991
-
-Quinto
-Dalpe, Prato (Leventina)
-Dalpe, Faido
-Airolo
-Quinto
-Airolo
-Chironico
-Bignasco, Cevio
-Camignolo, Capriasca
-Intragna, Mosogno
-Iragna, Personico
-Biasca
-Olivone
-Olivone
-Olivone
-Olivone
-Astano
-Vergeletto
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-2003
-
-Sainte-Croix
-Sainte-Croix
-Sainte-Croix
-Sainte-Croix
-Sainte-Croix
-Le Lieu
-Le Lieu
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-Le Chenit
-Le Chenit
-Le Chenit
-
-1991
-1991
-1991
-
-Canton de Thurgovie
-133
-135
-
-Barchetsee
-Hudelmoos
-
-Canton du Tessin
-94
-95
-96
-202
-204
-205
-206
-207
-208
-209
-210
-211
-212
-213
-214
-215
-458
-702
-
-Cadagno di fuori
-Bedrina
-Bolle di Piana Selva
-Pian Secco
-Mottone di Garzonera
-Piano della Bolla
-Vél (Gribbio)
-Piano sopra Visletto
-Gola di Lago
-Pian Segna
-Bolle di Pianazzora
-Alpe di Sceng
-Vall’Ambròsa
-Campra di là
-Pian Segno
-Frodalera
-Erbagni
-Pièi Bachei
-
-2003
-
-Canton de Vaud
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-35
-
-Mouille de la Vraconne
-Mouille au Sayet
-Les Mouilles
-Les Araignys
-Mouille de la Sagne
-La Sagne du Séchey
-La Sagne au sud-ouest du
-Lieu
-Pontet
-Derrière la Côte, sud-est
-Derrière la Côte, sud-ouest
-
-L’objet est situé dans les communes de Amriswil, Sitterdorf, Zihlschlacht TG/Muolen
-SG.
-
-19
-
-451.32
-
-Protection de la nature et du paysage
-
-N°
-
-Localité
-
-Commune(s)14
-
-32
-33
-34
-35
-36
-37
-38
-39
-40
-51
-52
-53
-54
-60
-85
-
-La Thomassette
-Les Sagnes du Sentier
-La Sagne du Campe
-La Bursine
-Sagne de Pré Rodet
-Sagnes de la Burtignière
-Bois du Carre
-Petits Plats
-Bois du Marchairuz
-La Trélasse
-Rière la Givrine
-Marais Rouge
-Creux du Croue
-Les Mosses de la Rogivue
-Les Tenasses
-
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-550
-
-Tourbière à l’est de la
-Lécherette
-Communs des Mosses, est
-Communs des Mosses, ouest
-Tourbière de Pra Cornet
-Col des Mosses
-Tourbière sous les Plans
-Bois des Cent Toises
-Sèche de Gimel
-
-Le Chenit
-Le Chenit
-Le Chenit
-Le Chenit
-Le Chenit
-Le Chenit
-Le Chenit
-Arzier
-Le Chenit
-Gingins, Saint-Cergue
-Saint-Cergue
-Arzier
-Arzier
-La Rogivue36
-Blonay, Saint-LégierLa Chiésaz
-Château-d’Oex
-Ormont-Dessous
-Ormont-Dessous
-Château-d’Oex
-Ormont-Dessous
-Château-d’Oex
-Arzier
-Le Chenit
-
-1991
-1991
-1991
-1991
-1991
-1991
-2003
-
-Martigny-Combe
-Orsières
-Collonges
-Champéry
-Simplon
-Goppisberg
-Törbel
-Oberwald
-Ried bei Mörel
-
-1991
-1991
-1991
-2003
-1991
-1991
-1991
-1991
-1991
-
-Le Cerneux-Péquignot
-La Brévine, Le CerneuxPéquignot
-Noiraigue
-
-1991
-1991
-
-551
-552
-553
-554
-569
-600
-701
-
-Inscription Révision
-
-1991
-
-Canton du Valais
-86
-87
-88
-357
-419
-420
-431
-439
-941
-
-Gouille Verte
-Lac de Champex
-La Maraiche de Plex
-Barme
-Simplonpass/Hopschusee
-Flesch
-Boniger See
-Bärfel
-Aletschwald
-
-Canton de Neuchâtel
-12
-13
-
-Les Chauchets
-Vers le Maix Rochat
-
-14
-
-Les Sagnes-Rouges
-
-36
-
-20
-
-L’objet est situé dans les communes de La Rogivue VD/Saint-Martin FR.
-
-2003
-
-1991
-
-2003
-
-451.32
-
-O sur les hauts-marais
-
-N°
-
-Localité
-
-Commune(s)14
-
-15
-
-Vallée des Ponts-de-Martel,
-(Bois des Lattes/Marais
-Rouge)
-Tourbières du Cachot
-(Le Marais/Marais Rouge)
-Marais de la Châtagne
-Rond Buisson
-Le Marais de la Joux du
-Plâne
-Les Saignolis
-
-Brot-Plamboz, Les Ponts-deMartel, Travers
-
-1991
-
-2003
-
-La Chaux-du-Milieu,
-Le Cerneux-Péquignot
-La Brévine
-La Brévine
-Dombresson
-
-1991
-
-2003
-
-1991
-1991
-1991
-
-2003
-
-16
-17
-18
-19
-20
-47
-48
-49
-50
-56
-57
-568
-575
-
-La Chaux-de-Fonds,
-Le Locle, Les Brenets,
-Les Planchettes,
-La Sagnette/Les Tourbières Les Verrières
-Tourbière près de la Cornée La Brévine
-Le Brouillet
-La Brévine
-Bémont/Chez Petoud
-La Brévine
-Le Marais/Les Bochats
-Môtiers
-Les Sagnettes sur Boveresse Boveresse
-Les Eplatures-Temple
-La Chaux-de-Fonds
-Marais de Pouillerel/Marais La Chaux-de-Fonds
-Jean Colard
-
-Inscription Révision
-
-1991 2003/
-2007
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-1991
-
-2003
-
-Canton de Genève
-Aucun objet
-Canton du Jura
-2
-
-Etang de la Gruère
-
-3
-
-La Tourbière de la Chauxdes-Breuleux
-La Tourbière au sud des
-Veaux
-Les Embreux
-Plain de Saigne
-La Tourbière des Enfers
-La Saigne à l’est des
-Rouges-Terres
-Tourbières de Chanteraine
-Creux de l’Epral
-Tourbière à l’ouest de
-Prédame
-
-4
-5
-6
-7
-8
-9
-21
-43
-
-37
-38
-
-Le Bémont, Montfaucon,
-Saignelégier37
-La Chaux-des-Breuleux,
-Saignelégier38
-Les Genevez
-
-1991
-
-Les Genevez
-Montfaucon
-Le Bémont, Les Enfers
-Le Bémont, Montfaucon
-
-1991
-1991
-1991
-1991
-
-Le Noirmont
-Le Noirmont
-Les Genevez
-
-1991
-1991
-1991
-
-1991
-1991
-
-L’objet est situé dans les communes du Bémont, de Montfaucon, Saignelégier JU/
-Tramelan BE.
-L’objet est situé dans les communes de La Chaux-des-Breuleux, Saignelégier JU/
-Tramelan. Mont Tramelan BE.
-
-21
-
-451.32
-
-Protection de la nature et du paysage
-
-N°
-
-Localité
-
-Commune(s)14
-
-44
-45
-46
-599
-
-Derrière les Embreux
-Forêt du Péché
-Les Royes
-Tourbière à l’est des Neufs
-Prés
-La Couaye
-
-Lajoux
-Le Bémont
-Le Bémont, Saignelégier
-Montfaucon
-
-1991
-1991
-1991
-1991
-
-Lajoux
-
-1991
-
-605
-
-22
-
-Inscription Révision
-
-O sur les hauts-marais
-
-451.32
-Annexe 239
-(art. 2)
-
-Description des hauts-marais et marais de transition
-d’importance nationale
-
-39
-
-Cette annexe et ses mod. ne sont publiées ni au RO ni au RS (voir RO 1991 270,
-2003 709, 2007 2565). Conformément à l’art. 2, al. 2, elle peut être consultée à l’Office
-fédéral de l’environnement et auprès des cantons.
-
-23
-
-451.32
-
-24
-
-Protection de la nature et du paysage
+Les constructions, installations et modifications de terrain ainsi que les changements notables du mode d’utilisation du sol sont interdits dans les objets tant que les cantons n’ont pas pris de mesures de protection et d’entretien. Les cantons peuvent autoriser des dérogations si elles sont compatibles avec l’art. 5.
+
+###### Art. 8 Réparation des dommages
+
+Les cantons veillent, chaque fois que l’occasion s’en présente, à la meilleure remise en état possible des objets déjà atteints.
+
+###### Art. 9 Devoirs de la Confédération
+
+<sup>1</sup> Dans leur activité, les autorités, services, instituts et établissements fédéraux sont tenus de conserver intacts les objets.
+
+<sup>2</sup> Ils prennent les mesures prévues aux art. 5, 7 et 8 dans les domaines relevant de leur compétence en vertu de la législation fédérale spéciale y relative.
+
+###### Art. 10 Compte rendu
+
+Tant qu’ils n’ont pas pris les mesures nécessaires selon l’art. 3, al. 1, et l’art. 5, les cantons rendent compte à l’OFEV[^13] à la fin de chaque année de l’état de la protection des hauts-marais sur leur territoire.
+
+###### Art. 11 Prestations de la Confédération
+
+<sup>1</sup> La Confédération conseille et soutient les cantons dans l’accomplissement des tâches prévues par la présente ordonnance.
+
+<sup>2</sup> Les indemnités de la Confédération pour les mesures prévues aux art. 3, 5 et 8 de la présente ordonnance sont régies par les art. 18 et 19 de l’ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage[^14].[^15]
+
+###### Art. 12 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1<sup>er</sup> février 1991.
+
+Annexe 1
+
+(art. 1, al. 1)
+
+# Liste des hauts-marais et des marais de transition d’importance nationale
+
+| N<sup>o</sup> | Localité | Commune(s)[^16] | Inscription | Révisions |
+|---|---|---|---|---|
+|  | Canton de Zurich |  |  |  |
+| 80 | Räubrichseen | Kleinandelfingen | 1991 |  |
+| 81 | Gurisee | Dägerlen, Dinhard | 1991 |  |
+| 97 | Mettmenhasler See | Niederhasli | 1991 |  |
+| 98 | Chräenriet | Regensdorf | 1991 |  |
+| 99 | Chatzensee | Zürich | 1991 |  |
+| 100 | Wildert | Illnau-Effretikon | 1991 |  |
+| 101 | Weid | Fehraltorf | 1991 |  |
+| 102 | Torfriet | Fehraltorf, Pfäffikon | 1991 |  |
+| 103 | Robenhauserriet/Pfäffikersee | Pfäffikon, Seegräben, Wetzikon | 1991 |  |
+| 104 | Ambitzgi/Böhnlerriet | Wetzikon | 1991 |  |
+| 105 | Oberhöfler Riet | Gossau, Hinwil, Wetzikon | 1991 |  |
+| 106 | Hiwiler Riet | Hinwil, Wetzikon | 1991 | 2003 |
+| 109 | Seeweidsee | Hombrechtikon | 1991 |  |
+| 110 | Egelsee | Bubikon | 1991 |  |
+| 111 | Schönbühl | Bubikon | 1991 |  |
+| 112 | Rütiwald | Rüti | 1991 |  |
+| 114 | Moor Rinderweiderhau/Hinter Bisliken | Affoltern am Albis | 1991 |  |
+| 115 | Unterrifferswilermoos/Chrutzelen/Oberrifferswilermoos | Hausen am Albis, Rifferswil | 1991 |  |
+| 116 | Rorholz | Rifferswil | 1991 |  |
+| 117 | Hagenholz/Hagenmoos | Kappel am Albis, Rifferswil | 1991 |  |
+| 118 | Häglimoos | Kappel am Albis, Knonau[^17] | 1991 |  |
+| 119 | Aegelsee | Knonau, Maschwanden | 1991 |  |
+| 120 | Vermoorungen um das Sagenhölzli | Schönenberg | 1991 |  |
+| 121 | Hinterbergried | Schönenberg | 1991 |  |
+
+| N<sup>o</sup> | Localité | Commune(s) | Inscription | Révisions |
+|---|---|---|---|---|
+| 122 | Gubelmoos | Schönenberg | 1991 |  |
+| 123 | Spitzenmoos | Hirzel, Wädenswil | 1991 |  |
+| 124 | Chrutzelenmoos | Hirzel | 1991 |  |
+| 125 | Grindelmoos | Horgen | 1991 |  |
+| 132 | Moos Schönenhof bei Wallisellen | Wallisellen | 1991 |  |
+|  | Canton de Berne |  |  |  |
+| 1 | La Sagne et les Tourbières de Bellelay | Saicourt | 1991 |  |
+| 2 | Etang de la Gruère | Tramelan[^18] | 1991 |  |
+| 3 | La Tourbière de la Chaux-des-Breuleux | Mont-Tramelan, Tramelan[^19] | 1991 |  |
+| 10 | Tourbières de la Chaux d’Abel | Saint-Imier, Sonvilier | 1991 |  |
+| 11 | Les Pontins | Saint-Imier | 1991 |  |
+| 41 | La Tourbière/Ronde Sagne | Tramelan | 1991 |  |
+| 42 | Pâturage du Droit | Tramelan | 1991 |  |
+| 55 | Champ Meusel | Saint-Imier | 1991 |  |
+| 70 | Gänsenmoos | Schwarzenburg | 1991 |  |
+| 71 | Lörmoos | Wohlen bei Bern | 1991 |  |
+| 72 | Büsselimoos | Kirchlindach | 1991 |  |
+| 73 | Heidmoos | Hindelbank | 1991 |  |
+| 74 | Meienmoos | Burgdorf, Lyssach | 1991 |  |
+| 75 | Sewelimoos (Hochmoor Seeliswald) | Reutigen | 1991 |  |
+| 76 | Chlepfimoos/Burgmoos | Herzogenbuchsee, Niederönz[^20] | 1991 |  |
+| 180 | Siehenmoos | Eggiwil | 1991 |  |
+| 181 | Flüegfääl/Steinmoos | Eggiwil | 1991 |  |
+| 182 | Pfaffenmoos | Eggiwil | 1991 |  |
+| 183 | Hängstmoor | Eriz | 1991 |  |
+| 184 | Rotmoos | Eriz | 1991 |  |
+| 185 | Vorderes Rotmösli | Eriz | 1991 |  |
+| 186 | Fischbachmoos/Obermoos | Oberlangenegg | 1991 |  |
+| 187 | Moos bei Wachseldorn/Untermoos | Wachseldorn | 1991 |  |
+| 188 | Wachseldornmoos | Buchholterberg | 1991 |  |
+| 193 | Moore nördlich Grünenbergpass | Eriz, Habkern | 1991 |  |
+| 194 | Moore südwestlich Grünenbergpass | Beatenberg, Habkern | 1991 |  |
+| 195 | Trogenmoos | Habkern | 1991 |  |
+| 196 | Moore im Schöpfewald | Habkern | 1991 |  |
+| 197 | Luegiboden | Habkern | 1991 |  |
+| 198 | Moore östlich Aellgäuli | Habkern | 1991 |  |
+| 199 | Möser östlich Widegg | Habkern | 1991 |  |
+| 200 | Moore im Steiniwald | Habkern | 1991 |  |
+| 302 | Turen/Chaltenbrunnen/Stäckewäldli | Meiringen, Schattenhalb | 1991 | 2003 |
+| 328 | Witiwald/Dälenwald | Beatenberg | 2003 |  |
+| 330 | Lischboden | Rüschegg | 1991 |  |
+| 331 | Schalenberg | Rüschegg | 1991 |  |
+| 332 | Schwändlibachgraben | Rüeggisberg | 1991 |  |
+| 333 | Sortel | Guggisberg, Rüschegg | 1991 |  |
+| 334 | Grossfischbächen | Rüschegg | 1991 |  |
+| 335 | Ladengrat | Guggisberg | 1991 |  |
+| 336 | Hinters Läger | Habkern | 1991 |  |
+| 337 | Moorwald Hinters Läger | Habkern | 1991 |  |
+| 338 | Moor nördlich Oberes Hörnli | Sigriswil | 1991 |  |
+| 339 | Moor nordöstlich Oberes Hörnli | Horrenbach-Buchen, Sigriswil | 1991 |  |
+| 340 | Moor südwestlich Steinige Schöriz | Horrenbach-Buchen | 1991 |  |
+| 341 | Moor westlich Steinige Schöriz | Horrenbach-Buchen | 1991 |  |
+| 342 | Gmeine Schöriz | Horrenbach-Buchen | 1991 |  |
+| 343 | Stouffe/Pfidertschegg | Horrenbach-Buchen | 1991 | 2017 |
+| 348 | Moore westlich Bütlerschwandgraben | Schangnau | 2003 |  |
+| 350 | Grüöbiwald | Hasliberg | 2003 |  |
+| 354 | Harzisboden | Habkern | 2003 |  |
+| 355 | Moore bei Unter Hungerschwand | Eriz | 2003 |  |
+| 501 | Moor südlich Möser | Habkern | 1991 |  |
+| 502 | Moor nordöstlich Färrich am Bol | Habkern | 1991 |  |
+| 503 | Moore südöstlich Färrich am Bol | Habkern | 1991 |  |
+| 504 | Moor zwischen Flösch und Hälibach | Beatenberg | 1991 |  |
+| 505 | Moor oberhalb Burgfeldflüe | Beatenberg | 1991 |  |
+| 506 | Moore östlich Gemmenalp | Beatenberg | 1991 |  |
+| 507 | Moor im Unterholz/Waldegg | Beatenberg | 1991 |  |
+| 508 | Moor bei Lombachalp | Habkern | 1991 |  |
+| 509 | Moor zwischen Lombachalp und Teufengraben | Habkern | 1991 |  |
+| 510 | Esleren/Gummenalp | Hofstetten bei Brienz | 1991 |  |
+| 511 | Höhenschwandmoor | Hasliberg | 1991 | 2003 |
+| 512 | Moore hinder der Egg | Hasliberg | 1991 |  |
+| 513 | Seelein bei der Mägisalp/Seemad | Hasliberg | 1991 |  |
+| 514 | In Miseren | Innertkirchen | 1991 |  |
+| 515 | Feldmoos/Moore auf dem Feldmooshubel | Innertkirchen | 1991 |  |
+| 516 | Moor oberhalb Cholischwand | Innertkirchen | 1991 |  |
+| 517 | Breitmoos | Grindelwald | 1991 |  |
+| 518 | Moore und Seen bei Brustplätz | Grindelwald | 1991 |  |
+| 519 | Moor beim Fysteren Graben | Grindelwald | 1991 |  |
+| 520 | Moor bei Aelbi Flue | Grindelwald | 1991 |  |
+| 521 | Moor nordöstlich Hochräjen | Grindelwald | 1991 |  |
+| 522 | Feldmoos | Grindelwald | 1991 |  |
+| 523 | Moor nordöstlich Mettlen | Grindelwald | 1991 |  |
+| 524 | Selenen | Rüschegg | 1991 |  |
+| 525 | Rotmoos | Riggisberg | 1991 |  |
+| 526 | Moor östlich Wissenbach/Gurnigel | Rüschegg | 1991 |  |
+| 527 | Moor westlich Wissenbach/Gurnigel | Rüschegg | 1991 |  |
+| 528 | Ägelsee-Moor auf dem Diemtigbergli | Diemtigen | 1991 |  |
+| 529 | Moor nördlich Toffelsweid | Boltigen | 1991 |  |
+| 534 | Zettenalp | Sigriswil | 1991 |  |
+| 535 | Moor östlich Unteres Hörnli | Horrenbach-Buchen, Sigriswil | 1991 |  |
+| 541 | Schluchhole | Eriz | 1991 |  |
+| 542 | Horneggwald | Horrenbach-Buchen | 1991 |  |
+| 543 | Moore zwischen Mirrenegg und Aellgäuli | Oberried am Brienzersee | 1991 | 2003 |
+| 557 | Chuchifang | Boltigen | 1991 |  |
+| 558 | Sparemoos/Tots Mädli | Zweisimmen | 1991 |  |
+| 559 | Moore südwestlich Tolmoos | Boltigen, Zweisimmen | 1991 |  |
+| 561 | Lauenensee | Lauenen | 1991 |  |
+| 562 | Moore auf Betelberg | Lenk | 1991 |  |
+| 563 | Moore südöstlich Haslerberg | Lenk | 1991 |  |
+| 564 | Dälmoos Achseten | Frutigen | 1991 |  |
+| 565 | Filfalle | Kandersteg | 1991 |  |
+| 566 | Chänelegg | Lauterbrunnen | 1991 |  |
+| 567 | Träjen | Innertkirchen | 1991 |  |
+| 571 | Moor oberhalb Geilsbüel (Hahnenmoospass) | Adelboden | 1991 |  |
+| 572 | Bruchsee auf dem Jaunpass | Boltigen | 1991 |  |
+| 606 | Understeinberg | Lauterbrunnen | 1991 |  |
+| 607 | Station Wengernalp | Lauterbrunnen | 1991 |  |
+| 608 | Dürrentännli | Rüschegg | 1991 |  |
+| 609 | Rüwlispass | St. Stephan | 1991 |  |
+| 710 | Bois des Muses | Moutier | 2017 | 2017 |
+| 711 | Métairie de Diesse | Corgémont | 2017 | 2017 |
+| 713 | Verbrenntes Wääli | Lauterbrunnen | 2017 | 2017 |
+| 717 | Wimmisalp | Schangnau | 2017 | 2017 |
+|  | Canton de Lucerne |  |  |  |
+| 77 | Hochmoor bei Etzelwil | Schlierbach | 1991 |  |
+| 78 | Ballmoos Lieli | Hohenrain | 1991 |  |
+| 257 | Zwischen Glaubenberg und Rossalp | Entlebuch[^21] | 1991 |  |
+| 259 | Gürmschwald | Entlebuch | 1991 |  |
+| 294 | Ober Lauenberg | Entlebuch | 1991 |  |
+| 295 | Riedboden | Entlebuch[^22] | 1991 |  |
+| 296 | Balmoos | Hasle | 1991 |  |
+| 297 | Rosswängenwald | Entlebuch | 1991 |  |
+| 298 | Unter Wasserfallen | Entlebuch, Hasle | 1991 |  |
+| 299 | Zwischen Schwand und Gürmschbach | Entlebuch | 1991 |  |
+| 301 | Hagleren | Flühli | 1991 |  |
+| 312 | Stächelegg/Ghack | Flühli | 1991 |  |
+| 313 | Salwidili | Flühli | 1991 |  |
+| 314 | Zopf/Salwiden | Flühli | 1991 |  |
+| 315 | Laubersmadghack | Flühli | 1991 |  |
+| 316 | Türnliwald | Flühli | 1991 |  |
+| 317 | Gross Gfäl | Flühli | 1991 |  |
+| 318 | Husegg-Hurnischwand | Flühli | 1991 |  |
+| 319 | Husegg-Ochsenweid | Flühli | 1991 |  |
+| 320 | Rossweid | Flühli | 1991 |  |
+| 322 | Mittlerschwarzenegg | Flühli | 1991 |  |
+| 362 | Zopf | Flühli | 2003 |  |
+| 400 | Juchmoos | Hasle | 1991 |  |
+| 401 | Müllerenmösli | Hasle | 1991 |  |
+| 402 | Stächtenmösli | Hasle | 1991 |  |
+| 403 | Zwischen Guggenen und Unter Änggenlauenen | Flühli | 1991 |  |
+| 404 | Rüchiwald | Flühli | 1991 |  |
+| 405 | Zwischen Fürsteinwald und Blattli | Flühli | 1991 |  |
+| 406 | Tuetenseeli | Menznau | 1991 |  |
+| 407 | Fuchserenmoos/Geugelhusenmoos | Entlebuch | 1991 |  |
+| 408 | Mettilimoos | Entlebuch | 1991 |  |
+| 409 | Östlich Brandchnubel | Flühli, Schüpfheim | 1991 |  |
+| 410 | Tällenmoos | Escholzmatt-Marbach | 1991 |  |
+| 411 | Wagliseichnubel | Flühli | 1991 |  |
+| 412 | Forrenmoos/Meienstossmoos im Eigental | Schwarzenberg | 1991 |  |
+| 414 | Ehemaliger Pilatussee | Schwarzenberg | 1991 |  |
+| 415 | Follenwald im Krienser Hohwald | Horw, Kriens | 1991 |  |
+| 416 | Gibelegg | Kriens | 1991 |  |
+| 417 | Furenmoos bei der Krienseregg | Kriens | 1991 |  |
+| 432 | Zwischen Wagliseichnubel und Ghack | Flühli | 1991 |  |
+| 435 | Fuchseren | Entlebuch | 1991 |  |
+| 436 | Moos nordwestlich Gibelegg | Kriens | 1991 |  |
+| 437 | Ausfluss des Rotsees | Ebikon | 1991 |  |
+| 443 | Vorderes Steinetli | Flühli | 1991 |  |
+| 448 | Husegg | Flühli | 1991 |  |
+| 449 | Bärsel | Flühli | 1991 |  |
+| 450 | Südlich Ober Saffertberg | Flühli | 1991 |  |
+| 451 | Wagliseiboden | Flühli | 1991 |  |
+| 452 | Cheiserschwand | Flühli | 1991 |  |
+| 453 | Zwischen Schlund und Änzihütten | Flühli | 1991 |  |
+| 455 | Forenmoos im Sigiger Wald | Ruswil | 1991 |  |
+| 457 | Rischli | Flühli | 1991 |  |
+| 464 | Buholzer Schwändi | Horw | 2003 |  |
+| 470 | Ober Gründli | Entlebuch | 2003 |  |
+| 471 | Äbnistetten | Hasle | 1991 |  |
+| 473 | Guntlishütten | Flühli | 1991 |  |
+| 495 | Bründlen | Schwarzenberg | 1991 |  |
+| 938 | Südlich Grön | Flühli | 1991 |  |
+| 939 | Tällenmoos im Hilferental | Flühli | 1991 |  |
+|  | Canton d’Uri |  |  |  |
+| 249 | Urnerboden | Spiringen | 1991 |  |
+| 250 | Berg beim Göscheneralpsee | Göschenen | 1991 |  |
+| 251 | Rüti am Arnisee | Gurtnellen | 1991 |  |
+| 438 | Fulensee | Erstfeld | 1991 |  |
+| 700 | Unter Wängi | Bürglen | 2003 |  |
+|  | Canton de Schwyz |  |  |  |
+| 303 | Altmatt-Biberbrugg | Einsiedeln, Rothenthurm[^23] | 1991 |  |
+| 304 | Schwantenau | Einsiedeln | 1991 |  |
+| 305 | Breitried | Einsiedeln, Unteriberg | 1991 |  |
+| 306 | Hessenmoos | Einsiedeln | 1991 |  |
+| 307 | Roblosen | Einsiedeln | 1991 |  |
+| 308 | Hobacher | Oberiberg | 1991 |  |
+| 309 | Furenwald | Oberiberg | 1991 |  |
+| 310 | Chli Underbäch | Oberiberg, Schwyz | 1991 |  |
+| 311 | Gross Underbäch | Oberiberg | 1991 |  |
+| 323 | Witi | Feusisberg | 1991 |  |
+| 324 | Schönboden | Einsiedeln, Freienbach | 1991 |  |
+| 325 | Tierfäderen | Unteriberg | 1991 |  |
+| 326 | Tubenmoos | Oberiberg | 1991 |  |
+| 386 | Fuederegg | Oberiberg | 2003 |  |
+| 430 | Hinter den Weiden | Rothenthurm | 2003 |  |
+| 444 | Westlich Etzel | Einsiedeln, Feusisberg | 1991 |  |
+| 445 | Platten | Unteriberg | 1991 |  |
+| 446 | Inner und Usser Schnabel | Schwyz | 1991 |  |
+| 454 | Teufböni | Morschach | 1991 |  |
+|  | Canton d’Obwald |  |  |  |
+| 203 | Aelggäu | Alpnach | 2003 |  |
+| 254 | Rischi | Sarnen | 1991 |  |
+| 256 | Talhubel/Siterenmoos | Sarnen | 1991 | 2003 |
+| 257 | Zwischen Glaubenberg und Rossalp | Sarnen[^24] | 1991 |  |
+| 258 | Marchmettlen | Sarnen | 1991 |  |
+| 260 | Trogenwald | Sarnen | 1991 |  |
+| 261 | Gross Trogen | Sarnen | 1991 | 2003 |
+| 262 | Chli Trogen | Giswil, Sarnen | 1991 |  |
+| 263 | Seeliwald | Sarnen | 1991 |  |
+| 264 | Münchenboden/Grund/Ochsenalp | Giswil, Sarnen | 1991 | 2003 |
+| 265 | Ober Sewen | Sarnen | 1991 |  |
+| 266 | Unter Sewen | Sarnen | 1991 |  |
+| 267 | Schwand | Sarnen | 1991 |  |
+| 268 | Schwendi Kaltbad | Sarnen | 1991 |  |
+| 269 | Unteres Schlierental | Sarnen | 1991 |  |
+| 270 | Hüenergütsch | Sarnen | 1991 |  |
+| 271 | Riedboden bei Zischlig | Sarnen | 1991 |  |
+| 272 | Fangboden | Sarnen | 1991 |  |
+| 273 | Obere Schluecht/Untere Schluecht | Sarnen | 1991 |  |
+| 274 | Teilenboden | Sarnen | 1991 |  |
+| 275 | Wengli | Sarnen | 1991 |  |
+| 276 | Häsiseggboden | Sarnen | 1991 |  |
+| 277 | Meiengraben | Alpnach | 1991 |  |
+| 278 | Zwischen Horweli und der Grossen Schliere | Alpnach | 1991 |  |
+| 279 | Zwischen Horweli und Rossweid | Alpnach | 1991 |  |
+| 280 | Rischigenmatt-Rotibach | Alpnach | 1991 |  |
+| 281 | Längenfeldmoos | Alpnach | 1991 |  |
+| 282 | Moor nördlich First | Alpnach | 1991 |  |
+| 283 | Riedmattschwand | Giswil | 1991 |  |
+| 284 | Dälenboden | Giswil | 1991 |  |
+| 285 | Dörsmatt | Giswil | 1991 |  |
+| 286 | Ried unter dem Rämisboden | Giswil | 1991 |  |
+| 287 | Totmoos | Giswil | 1991 |  |
+| 288 | Merliwald | Giswil | 1991 |  |
+| 289 | Gerzensee im Kernwald | Kerns | 1991 |  |
+| 290 | Gerschni | Engelberg | 1991 |  |
+| 291 | Feldmoos (Gerschni) | Engelberg | 1991 |  |
+| 292 | Oberer Rorwald | Giswil | 1991 |  |
+| 293 | Nollen | Giswil | 1991 |  |
+| 295 | Riedboden | Alpnach[^25] | 1991 |  |
+| 360 | Unter dem Heidberistöckli | Giswil | 2003 |  |
+| 361 | Nördlich Haldimattstock | Giswil | 2003 |  |
+| 461 | Hüenergütsch | Sarnen | 2003 |  |
+| 462 | Witi | Sarnen | 2003 |  |
+| 465 | Bärmettlen | Sarnen | 2003 |  |
+| 466 | Lengenschwand | Sarnen | 2003 |  |
+| 467 | Nassboden | Sarnen | 2003 |  |
+| 474 | Loomettlen | Giswil | 2003 |  |
+| 712 | Chlusboden/Blattligboden | Giswil | 2017 | 2017 |
+| 931 | Obermattboden | Sarnen | 1991 |  |
+| 932 | Gross Lucht | Sarnen | 1991 |  |
+| 933 | Gerenstock | Sarnen | 1991 |  |
+| 935 | Riedzöpf | Alpnach | 1991 |  |
+| 936 | Rormettlen | Giswil | 1991 |  |
+| 937 | Rorwald | Giswil | 1991 |  |
+|  | Canton de Nidwald |  |  |  |
+| 107 | Grossriet/Gnappiriet | Stans | 1991 |  |
+| 413 | Arven unter Fräkmünt | Hergiswil | 1991 |  |
+| 433 | Scheidegg im Choltal | Emmetten | 1991 |  |
+| 434 | Seeliboden im Choltal | Emmetten | 1991 |  |
+| 491 | Dürrenboden | Dallenwil | 1991 |  |
+|  | Canton de Glaris |  |  |  |
+| 245 | Gross Moos im Schwendital | Glarus Nord | 1991 |  |
+| 246 | Boggenberg | Glarus Nord | 1991 |  |
+| 247 | Etzelhüsli | Glarus Süd | 1991 |  |
+| 248 | Grotzenbüel (Braunwald) | Glarus Süd | 1991 |  |
+| 422 | Garichti | Glarus Süd | 1991 |  |
+| 427 | Matt oberhalb Stausee Garichti | Glarus Süd | 1991 |  |
+| 441 | Mürtschen | Glarus Nord | 1991 |  |
+| 492 | Längriet | Glarus Süd | 2003 |  |
+|  | Canton de Zoug |  |  |  |
+| 118 | Haeglimoos | Steinhausen[^26] | 1991 |  |
+| 170 | Eigenried/Birchried/Kellersforen/Früebüelmoos | Walchwil, Zug | 1991 | 2017 |
+| 171 | Vorderer Geissboden | Zug | 1991 | 2017 |
+| 172 | Zigermoos | Unterägeri | 1991 |  |
+| 173 | Chnoden/Heumoos | Walchwil | 1991 |  |
+| 174 | Im Fang | Unterägeri | 1991 |  |
+| 175 | Moor zwischen Büel und Blattwald | Neuheim | 1991 |  |
+| 176 | Egelsee | Menzingen | 1991 | 2017 |
+| 177 | Chälenmoor | Menzingen | 1991 |  |
+| 178 | Blimoos | Unterägeri | 1991 |  |
+| 179 | Chäsgaden | Unterägeri | 1991 |  |
+| 189 | Brämenegg/Furen | Oberägeri | 1991 | 2017 |
+| 190 | Moore beim Chlausechappeli | Menzingen, Oberägeri | 1991 |  |
+| 191 | Breitried | Oberägeri | 1991 |  |
+| 303 | Altmatt-Biberbrugg | Oberägeri[^27] | 1991 |  |
+| 369 | Wissenbach | Oberägeri | 2003 |  |
+| 530 | Tännlimoos/Hintercher-Moos/Muserholz | Menzingen | 1991 |  |
+| 531 | Moor nördlich Schwandegg/Twaerfallen | Menzingen | 1991 | 2017 |
+| 532 | Neugrundmoor/Würzgarten | Menzingen | 1991 |  |
+| 533 | Moor im Hürital | Unterägeri | 1991 |  |
+| 540 | Tubenloch/Hünggi | Unterägeri | 1991 |  |
+| 573 | Schindellegi | Zug | 1991 |  |
+|  | Canton de Fribourg |  |  |  |
+| 58 | Les Gurles/Les Communs de Maules | Marsens, Sâles | 1991 | 2017 |
+| 59 | Les Mosses-Rosez | Sâles, Vaulruz | 1991 |  |
+| 60 | Les Mosses de la Rogivue | Saint-Martin[^28] | 1991 | 2017 |
+| 61 | Les Tourbières | Le Flon, Saint-Martin | 1991 | 2017 |
+| 62 | Les Grands Marais | Vuisternens-devant-Romont | 1991 |  |
+| 63 | La Mosse d’en Bas | La Verrerie | 1991 |  |
+| 64 | Les Bouleyres | Bulle | 1991 |  |
+| 65 | Schwandholz | St. Ursen | 1991 |  |
+| 66 | Rotmoos | Rechthalten, St. Ursen | 1991 |  |
+| 67 | La Tourbière d’Echarlens | Echarlens | 1991 |  |
+| 68 | Entenmoos | Rechthalten | 1991 |  |
+| 69 | Düdingermoos | Düdingen | 1991 |  |
+| 113 | Gros Mont | Val-de-Charmey | 1991 |  |
+| 126 | Tourbière des Alpettes | Semsales | 1991 |  |
+| 127 | Niremont, Arête ouest | Semsales | 1991 |  |
+| 128 | Niremont, Arête nord | Semsales | 1991 |  |
+| 129 | Tourbière au sud-est de Fruence | Châtel-Saint-Denis | 1991 |  |
+| 130 | Dévin des Dailles | Châtel-Saint-Denis | 1991 | 2003 |
+| 131 | Lac de Lussy | Châtel-Saint-Denis | 1991 | 2003 |
+| 327 | Marais au nord du Petit Niremont | Châtel-Saint-Denis | 2003 |  |
+| 358 | Pré aux Oies | Hauteville | 2003 |  |
+| 359 | Wusta | Plasselb | 2003 |  |
+| 544 | Tourbières dans la Foret du Frachy | Val-de-Charmey | 1991 |  |
+| 545 | Tourbière à l’ouest de la Joux d’Allière | Hauteville | 1991 |  |
+| 546 | Tourbière au Pâquier dessus | Hauteville | 1991 |  |
+| 547 | Pré Colard | Hauteville, Val-de-Charmey | 1991 |  |
+| 548 | La Spielmannda/Untertierli-berg | Plaffeien, Val-de-Charmey | 1991 |  |
+| 555 | Muschenegg | Plasselb | 1991 |  |
+| 556 | Rigeli | La Roche | 1991 |  |
+| 570 | Petit Sauvage | Vaulruz | 1991 |  |
+| 576 | Moore am Schwyberg (Einzugsgebiet des Rotenbaches) | Plaffeien | 1991 | 2003/17 |
+|  | Canton de Soleure |  |  |  |
+| 76 | Chlepfimoos/Burgmoos | Aeschi[^29] | 1991 |  |
+|  | Canton de Bâle-Ville |  |  |  |
+|  | *Aucun objet* |  |  |  |
+|  | Canton de Bâle-Campagne |  |  |  |
+|  | *Aucun objet* |  |  |  |
+|  | Canton de Schaffhouse |  |  |  |
+|  | *Aucun objet* |  |  |  |
+|  | Canton d’Appenzell Rhodes-Extérieures |  |  |  |
+| 138 | Moore auf dem Chräzeren-pass (Schwarzegg, Lauchriet, Witiriet) | Hundwil[^30] | 1991 | 2003 |
+| 139 | Cholwald Schwägalp | Hundwil, Urnäsch | 1991 |  |
+| 143 | Forenmösli/Burketwald/Paradisli | Urnäsch | 1991 |  |
+| 144 | Bruggerenwald | Urnäsch | 1991 |  |
+| 145 | Stillert | Urnäsch | 1991 |  |
+| 146 | Potersalp | Hundwil[^31] | 1991 | 2003 |
+| 165 | Suruggen/Chellersegg | Trogen | 1991 |  |
+| 166 | Hofguetmoor | Gais | 1991 |  |
+| 167 | Hirschberg | Gais[^32] | 1991 |  |
+| 168 | Forenmoos/Schachenmoos | Gais | 1991 |  |
+| 537 | Untere Fischeren | Urnäsch | 1991 |  |
+| 580 | Moor südöstlich Beldschwendi | Schwellbrunn | 1991 |  |
+| 581 | Guggenhalden | Urnäsch | 1991 |  |
+| 582 | Moor auf dem Schwarzenberg | Urnäsch | 1991 |  |
+| 583 | Moor nordwestlich Gisleren/Schönauwald | Urnäsch | 1991 |  |
+| 592 | Breitmoos | Urnäsch | 1991 |  |
+| 596 | Moore zwischen Alp Stöck und Gschwend | Urnäsch | 1991 |  |
+| 597 | Moor zwischen Telleren und Chli Langboden | Urnäsch | 1991 |  |
+|  | Canton d’Appenzell Rhodes-Intérieures |  |  |  |
+| 146 | Potersalp | Schwende[^33] | 1991 | 2003 |
+| 163 | Gontenmoos | Gonten | 1991 |  |
+| 164 | Helchen | Schwende | 1991 |  |
+| 167 | Hirschberg | Rüte[^34] | 1991 |  |
+| 601 | Nisplismoos | Appenzell, Rüte | 1991 |  |
+| 602 | Hütten | Gonten | 1991 |  |
+| 603 | Vordere Wartegg | Schwende | 1991 |  |
+| 604 | Löchli | Gonten | 1991 |  |
+|  | Canton de Saint-Gall |  |  |  |
+| 134 | Bergwis | Oberbüren | 1991 |  |
+| 135 | Hudelmoos | Muolen[^35] | 1991 |  |
+| 136 | Moore auf dem Rickenpass | Gommiswald | 1991 |  |
+| 137 | Unter Hüttenbüel | Ebnat-Kappel, Wattwil | 1991 |  |
+| 138 | Moore auf dem Chräzerenpass | Nesslau[^36] | 1991 | 2003 |
+| 140 | Gruen/Neuhüttli | Nesslau | 1991 |  |
+| 141 | Bilchenriet/Unterwald/Schiltmoos | Nesslau | 1991 |  |
+| 142 | Lütisalp | Nesslau | 1991 |  |
+| 147 | Chellen/Allmeindswald/Bendelried | Ebnat-Kappel, Hemberg | 1991 |  |
+| 148 | Salomonstempel | Ebnat-Kappel, Hemberg | 1991 |  |
+| 149 | Moore auf der Wolzenalp (Hännis/Allmen/Rietbach) | Nesslau | 1991 |  |
+| 150 | Gamperfin/Turbenriet/Tischenriet/Gapels | Grabs | 1991 |  |
+| 151 | Hirzenbäder/Sommerweid | Grabs | 1991 |  |
+| 152 | Schönenboden/Sommerigchopf | Gams | 1991 |  |
+| 153 | Aelpli/Eggenriet | Grabs | 1991 |  |
+| 154 | Schwendiseen | Wildhaus-Alt St. Johann | 1991 |  |
+| 155 | Gubelspitz | Gommiswald | 1991 |  |
+| 156 | Feldmoos | Nesslau | 1991 |  |
+| 157 | Dreihütten/Gamplüt | Wildhaus-Alt St. Johann | 1991 |  |
+| 158 | Eggweid auf dem Ricken | Gommiswald | 1991 |  |
+| 159 | Hinter Höhi/Bönisriet/Stöcklerriet | Amden | 1991 |  |
+| 160 | Altstofel | Amden | 1991 |  |
+| 161 | Grossriet/Arvenbüel | Amden | 1991 |  |
+| 162 | Munzenriet | Wildhaus-Alt St. Johann | 1991 |  |
+| 169 | Rotmoos | Degersheim | 1991 |  |
+| 244 | Prodriet | Flums | 1991 |  |
+| 252 | Madils | Flums, Quarten | 1991 | 2003 |
+| 375 | Westlich Längenegg | Amden | 2003 |  |
+| 423 | Chapfensee | Mels | 1991 |  |
+| 424 | Märzental | Mels | 1991 |  |
+| 425 | Schwarzsee | Quarten | 1991 |  |
+| 426 | Rietlichopf im Murgtal | Quarten | 1991 |  |
+| 428 | Unter Murgsee | Quarten | 1991 |  |
+| 440 | Nüchenstöck | Quarten | 1991 |  |
+| 442 | Naserina | Quarten | 1991 |  |
+| 456 | Tobelwald/Guetental | Quarten | 1991 |  |
+| 459 | Obersäss | Vilters-Wangs | 1991 |  |
+| 536 | Vorderwängi | Kaltbrunn | 1991 |  |
+| 538 | Friessen | Nesslau | 1991 |  |
+| 539 | Hinter Engi | Ebnat-Kappel | 1991 |  |
+| 578 | Altschenchopf | Amden | 1991 |  |
+| 579 | Schärsboden-Moor | Amden | 1991 |  |
+| 584 | Moore im Trämelloch | Nesslau | 1991 |  |
+| 585 | Hinterschluchen | Nesslau | 1991 |  |
+| 586 | Chlosterwald-Moore/Ampferenbödeli | Nesslau | 1991 |  |
+| 587 | Moor zwischen Turn und Laub | Nesslau | 1991 |  |
+| 588 | Moore bei Steig und Schartegg | Nesslau | 1991 |  |
+| 589 | Au/Hinterlaad | Nesslau | 1991 |  |
+| 590 | Goldach | Nesslau | 1991 |  |
+| 591 | Moor nördlich Heeg | Gams | 1991 |  |
+| 593 | Unterloch/Grundlosen | Ebnat-Kappel, Nesslau | 1991 |  |
+| 594 | Moore nördlich Guggeien | Hemberg | 1991 |  |
+| 595 | Ober Bad | Hemberg | 1991 |  |
+|  | Canton des Grisons |  |  |  |
+| 89 | Grossweid bei Laret | Davos | 1991 |  |
+| 90 | Mauntschas | St. Moritz | 1991 |  |
+| 91 | Stazer Wald | Celerina/Schlarigna | 1991 |  |
+| 92 | Lej da Staz | Celerina/Schlarigna | 1991 |  |
+| 93 | Plaun da las Mujas | Celerina/Schlarigna | 1991 |  |
+| 216 | Caischavedra | Disentis/Mustér | 1991 |  |
+| 217 | Palius (Val Mutschnengia) | Medel (Lucmagn) | 1991 |  |
+| 218 | Alp Nadels | Trun | 1991 |  |
+| 219 | Tgiern Grond | Trun | 1991 |  |
+| 220 | Ufem Sand | Vals | 1991 |  |
+| 221 | Riederen | Obersaxen Mundaun | 1991 |  |
+| 222 | Affeier/Pifal | Obersaxen Mundaun | 1991 |  |
+| 223 | Suossa | Mesocco | 1991 |  |
+| 224 | Lagh Doss | Mesocco | 1991 |  |
+| 225 | Bosch de San Remo | Mesocco | 1991 |  |
+| 226 | Sass de la Golp (Lucomagno) | Mesocco | 1991 |  |
+| 227 | Pian Casuleta | Mesocco | 1991 |  |
+| 228 | Pian di Scignan | Castaneda | 1991 |  |
+| 229 | Rongg | Furna, Jenaz | 1991 |  |
+| 230 | Choma Sur | Celerina/Schlarigna | 1991 |  |
+| 231 | Pè d’Munt/Pradè | Samedan | 1991 |  |
+| 232 | God Surlej | Silvaplana, St. Moritz | 1991 |  |
+| 233 | Bosch da la Furcela | Bregaglia | 1991 |  |
+| 234 | Passo del Maloja/Aira da la Palza | Bregaglia | 1991 |  |
+| 235 | Lai Neir | Surses | 1991 |  |
+| 236 | Paleis | Surses | 1991 |  |
+| 237 | Usserberg | Churwalden | 1991 |  |
+| 238 | Heidsee | Vaz/Obervaz | 1991 |  |
+| 239 | Sporz Davains | Vaz/Obervaz | 1991 |  |
+| 240 | Schwarzsee bei Arosa | Arosa | 1991 |  |
+| 241 | Fulried am Stelserberg | Schiers | 1991 |  |
+| 242 | Clavadeler Berg | Davos | 1991 |  |
+| 243 | Horn bei Tratza | Luzein | 1991 |  |
+| 253 | Choma Suot-Palüd Chapè | Celerina/Schlarigna | 1991 |  |
+| 255 | Zwischen Malojapass und Val da Pila (Malojariegel) | Bregaglia | 1991 |  |
+| 421 | Plansena (Val da Camp) | Poschiavo | 1991 |  |
+| 476 | Kristalloch | Vals | 2003 |  |
+| 478 | Pascuminer See/Bischolsee | Cazis, Flerden, Safiental | 2003 | 2017 |
+| 480 | Caritsch | Andeer | 2003 |  |
+| 481 | Nursera | Andeer | 2003 |  |
+| 483 | Son Roc | Surses | 2003 |  |
+| 486 | Muotta da Güvè | Bregaglia | 2003 |  |
+| 488 | Plustorna | Luzein | 2003 |  |
+| 499 | Alp de Mem-Bosch Mosghé | Buseno, San Vittore | 2003 |  |
+| 714 | Riedboden | Churwalden | 2017 | 2017 |
+| 917 | Alp Flix | Surses | 1991 |  |
+| 921 | Lai Nair | Scuol | 1991 |  |
+|  | Canton d’Argovie |  |  |  |
+| 82 | Taumoos | Niederrohrdorf | 1991 |  |
+| 83 | Fischbacher Moos | Bremgarten, Fischbach-Göslikon | 1991 |  |
+|  | Canton de Thurgovie |  |  |  |
+| 133 | Barchetsee | Neunforn | 1991 |  |
+| 135 | Hudelmoos | Amriswil, Zihlschlacht-Sitterdorf[^37] | 1991 |  |
+|  | Canton du Tessin |  |  |  |
+| 94 | Cadagno di fuori | Quinto | 1991 |  |
+| 95 | Bedrina | Dalpe, Faido, Prato (Leventina) | 1991 |  |
+| 96 | Bolle di Piana Selva | Dalpe, Faido | 1991 |  |
+| 202 | Pian Secco | Airolo | 1991 |  |
+| 204 | Mottone di Garzonera | Quinto | 1991 |  |
+| 205 | Piano della Bolla | Airolo | 1991 |  |
+| 206 | Vél (Gribbio) | Faido | 1991 |  |
+| 207 | Piano sopra Visletto | Cevio | 1991 |  |
+| 208 | Gola di Lago | Capriasca, Monteceneri | 1991 |  |
+| 209 | Pian Segna | Centovalli, Onsernone | 1991 |  |
+| 210 | Bolle di Pianazzora | Iragna, Personico | 1991 |  |
+| 211 | Alpe di Sceng | Biasca | 1991 |  |
+| 212 | Vall’ Ambròsa | Blenio | 1991 | 2017 |
+| 213 | Campra di là | Blenio | 1991 |  |
+| 214 | Pian Segno | Blenio | 1991 | 2003 |
+| 215 | Frodalera | Blenio | 1991 |  |
+| 458 | Erbagni | Astano | 1991 |  |
+| 702 | Pièi Bachei | Onsernone | 2003 |  |
+| 716 | Campala | Lavizzara | 2017 | 2017 |
+|  | Canton de Vaud |  |  |  |
+| 22 | Mouille de la Vraconne | Sainte-Croix | 1991 |  |
+| 23 | Mouille au Sayet | Sainte-Croix | 1991 | 2017 |
+| 24 | Les Mouilles | Sainte-Croix | 1991 | 2017 |
+| 25 | Les Araignys | Sainte-Croix | 1991 | 2017 |
+| 26 | Mouille de la Sagne | Sainte-Croix | 1991 | 2017 |
+| 27 | La Sagne du Séchey | Le Lieu | 1991 |  |
+| 28 | La Sagne au sud-ouest du Lieu | Le Lieu | 1991 | 2017 |
+| 29 | Pontet | Le Chenit | 1991 | 2017 |
+| 30 | Derrière la Côte, sud-est | Le Chenit | 1991 | 2017 |
+| 31 | Derrière la Côte, sud-ouest | Le Chenit | 1991 | 2017 |
+| 32 | La Thomassette | Le Chenit | 1991 | 2017 |
+| 33 | Les Sagnes du Sentier | Le Chenit | 1991 |  |
+| 34 | La Sagne du Campe | Le Chenit | 1991 | 2017 |
+| 35 | La Bursine | Le Chenit | 1991 | 2017 |
+| 36 | Sagne de Pré Rodet | Le Chenit | 1991 | 2017 |
+| 37 | Sagnes de la Burtignière | Le Chenit | 1991 | 2017 |
+| 38 | Bois du Carre | Le Chenit | 1991 | 2003/17 |
+| 39 | Petits Plats | Arzier-Le Muids | 1991 |  |
+| 40 | Bois du Marchairuz | Le Chenit | 1991 |  |
+| 51 | La Trélasse | Gingins, Saint-Cergue | 1991 | 2017 |
+| 52 | Rière la Givrine | Saint-Cergue | 1991 |  |
+| 53 | Marais Rouge | Arzier-Le Muids | 1991 |  |
+| 54 | Creux du Croue | Arzier-Le Muids | 1991 | 2017 |
+| 60 | Les Mosses de la Rogivue | Maracon[^38] | 1991 | 2017 |
+| 85 | Les Tenasses | Blonay, Saint-Légier-La Chiésaz | 1991 | 2017 |
+| 550 | Tourbière à l’est de la Lécherette | Château-d’Oex | 1991 | 2017 |
+| 551 | Communs des Mosses, est | Ormont-Dessous | 1991 | 2017 |
+| 552 | Communs des Mosses, ouest | Ormont-Dessous | 1991 | 2017 |
+| 553 | Tourbière de Pra Cornet | Château-d’Oex | 1991 | 2017 |
+| 554 | Col des Mosses | Ormont-Dessous | 1991 | 2003/17 |
+| 569 | Tourbière sous les Plans | Château-d’Oex | 1991 | 2017 |
+| 600 | Bois des Cent Toises | Arzier-Le Muids | 1991 |  |
+| 701 | Sèche de Gimel | Le Chenit | 2003 |  |
+|  | Canton du Valais |  |  |  |
+| 86 | Gouille Verte | Martigny-Combe | 1991 |  |
+| 87 | Lac de Champex | Orsières | 1991 |  |
+| 88 | La Maraiche de Plex | Collonges | 1991 |  |
+| 357 | Barme | Champéry | 2003 |  |
+| 419 | Simplonpass/Hopschusee | Simplon | 1991 |  |
+| 420 | Flesch | Riederalp | 1991 |  |
+| 431 | Boniger See | Törbel | 1991 |  |
+| 439 | Bärfel | Obergoms | 1991 |  |
+| 941 | Aletschwald | Riederalp | 1991 |  |
+|  | Canton de Neuchâtel |  |  |  |
+| 12 | Les Chauchets | Le Cerneux-Péquignot | 1991 | 2017 |
+| 13 | Vers le Maix Rochat | La Brévine, Le Cerneux-Péquignot | 1991 | 2017 |
+| 14 | Les Sagnes-Rouges | Val-de-Travers | 1991 | 2017 |
+| 15 | Vallée des Ponts-de-Martel (Bois des Lattes/Marais Rouge) | Brot-Plamboz, Les Ponts-de-Martel, Val-de-Travers | 1991 | 2003/17 |
+| 16 | Tourbières du Cachot (Le Marais/Marais Rouge) | La Chaux-du-Milieu, Le Cerneux-Péquignot | 1991 | 2003/17 |
+| 17 | Marais de la Châtagne | La Brévine | 1991 | 2017 |
+| 18 | Rond Buisson | La Brévine | 1991 | 2003/17 |
+| 19 | Le Marais de la Joux du Plâne | Val-de-Ruz | 1991 | 2017 |
+| 20 | Les Saignolis | La Chaux-de-Fonds, Le Locle, Les Brenets, Les Planchettes | 1991 | 2003/ 07/17 |
+| 47 | La Sagnette/Les Tourbières | Les Verrières | 1991 | 2017 |
+| 48 | Tourbière près de la Cornée | La Brévine | 1991 | 2017 |
+| 49 | Le Brouillet | La Brévine | 1991 | 2017 |
+| 50 | Bémont/Chez Petoud | La Brévine | 1991 | 2003/17 |
+| 56 | Le Marais/Les Bochats | Val-de-Travers | 1991 | 2017 |
+| 57 | Les Sagnettes sur Boveresse | Val-de-Travers | 1991 | 2017 |
+| 568 | Les Eplatures-Temple | La Chaux-de-Fonds | 1991 | 2017 |
+| 575 | Marais de Pouillerel/Marais Jean Colard | La Chaux-de-Fonds | 1991 | 2017 |
+|  | Canton de Genève |  |  |  |
+|  | *Aucun objet* |  |  |  |
+|  | Canton du Jura |  |  |  |
+| 2 | Etang de la Gruère | Le Bémont, Montfaucon, Saignelégier[^39] | 1991 | 2017 |
+| 3 | La Tourbiere de la Chaux-des-Breuleux | La Chaux-des-Breuleux, Saignelégier[^40] | 1991 |  |
+| 4 | La Tourbière au sud des Veaux | Les Genevez | 1991 | 2017 |
+| 5 | Les Embreux | Lajoux, Les Genevez | 1991 |  |
+| 6 | Plain de Saigne | Montfaucon | 1991 |  |
+| 7 | La Tourbière des Enfers | Le Bémont, Les Enfers | 1991 | 2017 |
+| 8 | La Saigne à l’est des Rouges-Terres | Le Bémont, Montfaucon | 1991 |  |
+| 9 | Tourbières de Chanteraine | Le Noirmont | 1991 | 2017 |
+| 21 | Creux de l’Epral | Le Noirmont | 1991 |  |
+| 43 | Tourbière à l’ouest de Prédame | Les Genevez | 1991 |  |
+| 44 | Derrière les Embreux | Lajoux | 1991 |  |
+| 45 | Forêt du Péché | Le Bémont | 1991 |  |
+| 46 | Les Royes | Le Bémont, Saignelégier | 1991 | 2017 |
+| 599 | Tourbière à l’est des Neufs Prés | Montfaucon | 1991 |  |
+| 605 | La Couaye | Lajoux | 1991 |  |
+
+Annexe 2
+
+[^1]: RS 451
+[^2]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5303).
+[^3]: RS 101
+[^4]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5303).
+[^5]: RS 170.512
+[^6]: www.ofev.admin.ch > Thèmes > Biodiversité > Informations pour spécialistes > Mesures > Infrastructure écologique > Biotopes d’importance nationale > Marais
+[^7]: Nouvelle teneur selon le ch. 1 de l’annexe 6 de l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
+[^8]: RS 813.11
+[^9]: RS 813.12
+[^10]: Nouvelle teneur selon le ch. II 3 de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 225).
+[^11]: RS 700
+[^12]: La désignation de l’unité administrative a été adaptée en application l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^13]: Nouvelle expression selon le ch. I de l’O du 29 sept. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5303).
+[^14]: RS 451.1
+[^15]: Nouvelle teneur selon le ch. I 6 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^16]: Liste officielle des communes de la Suisse, version du 16 décembre 2016.
+[^17]: L’objet est situé dans les communes de Kappel am Albis, Knonau ZH/Steinhausen ZG.
+[^18]: L’objet est situé dans les communes de Tramelan BE/Le Bémont, Montfaucon, Saignelégier JU.
+[^19]: L’objet est situé dans les communes de Mont-Tramelan, Tramelan BE/La Chaux-des-Breuleux, Saignelégier JU.
+[^20]: L’objet est situé dans les communes de Herzogenbuchsee, Niederönz BE/Aeschi SO.
+[^21]: L’objet est situé dans les communes d’Entlebuch LU/Sarnen OW.
+[^22]: L’objet est situé dans les communes d’Entlebuch LU/Alpnach OW.
+[^23]: L’objet est situé dans les communes d’Einsiedeln, Rothenthurm SZ/Oberägeri ZG.
+[^24]: L’objet est situé dans les communes de Sarnen OW/Entlebuch LU.
+[^25]: L’objet est situé dans les communes d’Alpnach OW/Entlebuch LU.
+[^26]: L’objet est situé dans les communes de Steinhausen ZG/Kappel am Albis, Knonau ZH.
+[^27]: L’objet est situé dans les communes d’Oberägeri ZG/Einsiedeln, Rothenthurm SZ.
+[^28]: L’objet est situé dans les communes de Saint-Martin FR/Maracon VD.
+[^29]: L’objet est situé dans les communes d’Aeschi SO/Herzogenbuchsee, Niederönz BE.
+[^30]: L’objet est situé dans les communes de Hundwil AR/Nesslau SG.
+[^31]: L’objet est situé dans les communes de Hundwil AR/Schwende AI.
+[^32]: L’objet est situé dans les communes de Gais AR/Rüte AI.
+[^33]: L’objet est situé dans les communes de Schwende AI/Hundwil AR.
+[^34]: L’objet est situé dans les communes de Rüte AI/Gais AR.
+[^35]: L’objet est situé dans les communes de Muolen SG/Amriswil, Zihlschlacht-Sitterdorf TG.
+[^36]: L’objet est situé dans les communes de Nesslau SG/Hundwil AR.
+[^37]: L’objet est situé dans les communes d’Amriswil, Zihlschlacht-Sitterdorf TG/Muolen SG.
+[^38]: L’objet est situé dans les communes de Maracon VD/Saint-Martin FR.
+[^39]: L’objet est situé dans les communes de Bémont, Montfaucon, Saignelégier JU/Tramelan BE.
+[^40]: L’objet est situé dans les communes de La Chaux-des-Breuleux, Saignelégier JU/Mont-Tramelan, Tramelan BE.
