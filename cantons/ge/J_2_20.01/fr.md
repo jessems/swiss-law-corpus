@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.01"
 title: "Règlement d'exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2016-08-31"
-source: "https://www.lexfind.ch/tolv/172148/fr"
+version: "2017-11-01"
+source: "https://www.lexfind.ch/tolv/172149/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ Lorsque l'assuré réalise, durant une période de contrôle, un gain intermédi
 Art. 11 Calcul de la cotisation
 1 Le montant de la cotisation au sens de l'article 10 de la loi cantonale est égal à l'indemnité journalière fédérale brute multipliée par le nombre de jours ouvrables moyens par mois
 (21,7), multipliée par le taux de cotisation.
-2 Le taux de cotisation est fixé à 3%. (2)
+2 Le taux de cotisation est fixé à 2%. (11)
 Art. 12 Prélèvement de la cotisation sur les indemnités de chômage
 1 Les caisses de chômage agissent sur délégation de l'autorité compétente pour le prélèvement de la cotisation au sens de l’article 10 de la loi cantonale.
 2 Les rapports entre l'autorité compétente et les caisses de chômage, notamment la rémunération de ces dernières, sont réglés par un contrat de prestations.
@@ -87,9 +87,16 @@ une pièce d'identité ainsi qu'une attestation de domicile.
 apporter la preuve qu'il a été empêché d'agir en temps utile pour une cause indépendante de sa volonté, le versement des prestations intervient rétroactivement.
 5 Si la demande ou d'autres documents sont adressés par erreur à une autorité ou caisse incompétente, ces dernières sont tenues de les transmettre à l'autorité ou à la caisse
 compétente, sans préjudice des droits de l'assuré.
+Art. 14A(11) Délai d'attente
+Un délai d'attente de 2 jours ouvrables est applicable lors de chaque demande de prestations.
+
+Art. 14B(11) Cas de rigueur
+Sont considérées comme des cas de rigueur au sens de l'article 13 de la loi cantonale :
+a) la grossesse;
+b) l'incapacité de travail intervenant après une période de chômage de 3 mois minimum durant laquelle l'aptitude au placement de l'assuré a été constatée et si le refus de
+prestations devait le placer dans une situation financière difficile.
 Art. 15 Médecins-conseils et visiteur
 L'autorité compétente dispose de la collaboration des médecins-conseils de l'office, ainsi que d'un visiteur de malades.
-
 Art. 16 Examen médical
 1 L'autorité compétente peut ordonner un examen médical du requérant par un médecin-conseil. Dans la règle, un examen est ordonné après trois mois de versement de prestations
 cantonales.
@@ -137,17 +144,19 @@ Les prestations ne peuvent être cédées qu'à un organisme public du canton de
 
 Chapitre II Allocation de retour en emploi
 Art. 23(7) Conditions d'octroi
-1 Pour pouvoir bénéficier d'une allocation de retour en emploi, le chômeur doit remplir les conditions énumérées aux articles 31 et 32 de la loi cantonale et présenter par écrit une
-demande d'allocation de retour en emploi à l'office, accompagnée d'un contrat de travail d'une durée indéterminée avec l'entreprise disposée à l'engager.
-2 L'office transmet la demande pour préavis à la commission tripartite du marché de l'emploi, qui vérifie si l'entreprise respecte les conditions posées à l'article 34, alinéa 4, de la loi
-cantonale et si les conditions d'engagement sont conformes aux usages professionnels et locaux de la branche.
+1 Pour que le chômeur puisse bénéficier d'une allocation de retour en emploi, il doit, avec l'employeur, remplir les conditions énumérées aux articles 31 à 34 de la loi cantonale et
+présenter par écrit une demande d'allocation de retour en emploi à l'office, accompagnée d'un contrat de travail d'une durée indéterminée.(11)
+2 L'office transmet la demande pour préavis à la commission tripartite pour l'économie. (11)
 3 Sur la base de ce préavis, dont il ne s'écarte pas sans raison dûment justifiée, l'office rend une décision écrite et motivée concernant l'octroi ou le refus de l'allocation de retour en
 emploi.
-Art. 24 Cas de rigueur
-1 Sont notamment considérés comme cas de rigueur au sens de l'article 33, alinéa 1, de la loi cantonale :
-a) la prise d'un emploi avant la fin du droit aux indemnités ou dans le mois qui suit;
-b) l'incapacité de travail due à une maladie ou à un accident pendant le mois qui suit la fin du droit aux indemnités.
-2 Dans tous les cas, le chômeur doit s'inscrire auprès de l'autorité compétente au plus tard dans le mois qui suit la fin de l'empêchement.
+Art. 24(11) Stages et emplois de courte durée
+1 Sont considéréscomme des stages au sens de l'article 31, alinéa 4, lettre e, de la loi cantonale :
+a) les stages obligatoires ou optionnels suivis dans le cadre d'une formation certifiante;
+b) les stages d'orientation en vue d'une deuxième formation, après une première formation finalisée, sous condition que l'utilité de la formation soit attestée par l'institut de
+formation organisant la deuxième formation;
+c) les stages de réinsertion professionnelle ou sociale dans la mesure où ils relèvent d'un dispositif légal fédéral ou cantonal.
+2 Sont considérés comme emplois de courte durée au sens de l'article 31, alinéa 4, lettre e, de la loi cantonale tous les emplois exercés pendant 3 mois au plus auprès de l'employeur
+qui sollicite l'allocation de retour en emploi.
 Art. 24A(7) Indépendants
 1 Peuvent bénéficier d'une allocation de retour en emploi les personnes qui ont exercé une activité indépendante et qui :
 a) ont totalement renoncé à leur activité indépendante;
@@ -155,23 +164,33 @@ b) ont produit une attestation de radiation du registre du commerce;
 c) sont aptes au placement.
 2 La mise en gérance de l'entreprise n'équivaut pas à une renonciation d'activité.
 3 L'activité indépendante doit avoir été exercée en dernier lieu dans le canton de Genève et s'y être déroulée de manière prépondérante pendant 6 mois au minimum.
+Art. 24B(11) Entreprises privées
+Sont considérées comme entreprises privées au sens de l'article 33, alinéa 1, de la loi cantonale les entreprises à raison individuelle, celles constituées selon les dispositions des titres
+vingt-troisième à vingt-neuvième du code des obligations, ainsi que les fondations de droit privé et les associations.
 Art. 25 Promotion de la mesure
 L'office est chargé de promouvoir la mesure auprès des entreprises et d'inciter ces dernières à offrir des places de travail permettant son application.
 Art. 26(7)
-Art. 27 Montant de l'allocation
-L'allocation de retour en emploi est versée de manière dégressive. Elle correspond à 80% du salaire mensuel brut pendant le premier quart de la mesure, puis est réduite de 20% par
-quart suivant.
-Art. 28 Cumul des suspensions
-Les jours de suspension du droit à l'indemnité visés à l'article 32, alinéa 3, lettre d, de la loi cantonale sont comptés de manière cumulative.
+Art. 27(11) Nombre maximum de bénéficiaires par entreprise
+
+Le nombre de personnes bénéficiant simultanément de l'allocation de retour en emploi par entreprise est limité comme suit :
+a) 1 bénéficiaire pour une entreprise employant jusqu'à 10 travailleurs;
+b) 3 bénéficiaires pour une entreprise employant jusqu'à 50 travailleurs;
+c) 5 bénéficiaires pour une entreprise employant 51 travailleurs et plus.
+Art. 27A(11) Durée de la mesure
+La durée de la mesure selon l'article 35, alinéa 1, de la loi cantonale est fixée notamment en fonction de l'éloignement du chômeur du marché de l'emploi, de ses besoins en formation
+nécessaires au poste de travail et de son âge.
+Art. 28(11) Cumul des suspensions
+Les jours de suspension du droit à l'indemnité visés à l'article 31, alinéa 4, lettre c, de la loi cantonale sont comptés de manière cumulative.
 Art. 29 Interruption de la mesure
 1 Lorsque pendant la durée de la mesure le chômeur perd son emploi pour des raisons qui ne lui sont pas imputables et retrouve un travail salarié au sens des articles 30 et suivants
 de la loi cantonale, de nouvelles allocations de retour en emploi peuvent lui être octroyées dans les limites fixées à l'article 35 de la loi cantonale.
 2 Dans ce cas, le chômeur doit présenter sa demande écrite au sens de l'article 23 du présent règlement dans le délai de 3 mois suivant la perte de l'emploi.
-Art. 30 Réserves
-Le présent chapitre ne consacre pas un droit pour le chômeur d'obtenir une allocation de retour en emploi.
+Art. 30(11) Motifs sérieux et justifiés de révocation
+Sont notamment considérés comme des motifs sérieux et justifiés au sens de l'article 36B, alinéa 2, de la loi cantonale :
+a) un licenciement pour des motifs économiques avérés;
+b) des prestations durablement insuffisantes du travailleur, malgré les efforts d'encadrement et de formation qu'on était raisonnablement en droit d'attendre de l'employeur.
 Art. 31 Refus
 Le chômeur qui, sans motifs sérieux et justifiés, refuse une allocation de retour en emploi proposée en vertu de l'article 30 de la loi cantonale n'a droit à aucune autre proposition, ni à
-
 aucune autre mesure cantonale prévue au titre de ladite loi.
 
 Chapitre III(7) Stage de requalification cantonal
@@ -231,6 +250,7 @@ emplois. Il soumet les candidatures retenues aux institutions partenaires qui en
 6 Les jours de suspension du droit à l'indemnité visés à l'article 45E, alinéa 4, lettre c, de la loi cantonale sont comptés de manière cumulative.
 7 L'office rend sur demande une décision écrite et motivée concernant l'éligibilité du chômeur à bénéficier d'un emploi de solidarité, en cas de recrutement par une institution partenaire.
 Art. 39A(7) Indépendants
+
 1 Peuvent bénéficier d'un emploi de solidarité les personnes qui ont exercé une activité indépendante et qui :
 a) ont totalement renoncé à leur activité indépendante;
 b) ont produit une attestation de radiation du registre du commerce;
@@ -249,7 +269,6 @@ les modalités de résiliation ou de modification de la collaboration et la proc
 Art. 42A(7) Transfert de domicile
 En cas de transfert par le bénéficiaire d'un emploi de solidarité de son domicile hors du canton de Genève, l'Etat cesse le versement de sa participation au salaire à l'échéance du délai
 de congé convenu dans le contrat de travail, mais au plus tard au terme du troisième mois suivant l'annonce du changement de domicile à l'employeur.
-
 Art. 43(9) Marché complémentaire de l'emploi
 1 Le marché complémentaire de l'emploi, au sens de l'article 45D, alinéa 1, de la loi cantonale, rassemble les activités de production de biens ou de services ayant une utilité pour la
 collectivité ou répondant à un besoin social, mais qui sont délaissées par les entreprises privées à but lucratif en raison d'un manque de rentabilité lié notamment au besoin
@@ -328,8 +347,10 @@ Entrée en vigueur
 27.01.2016
 
 24.08.2016
+11.10.2017
 
 31.08.2016
+01.11.2017
 
 Modifications :
 1. n.t. : 48/2, 48/3
@@ -345,3 +366,5 @@ a. : 9, 24/3, 26
 9. n.t. : chap. IV du titre III, 39/2, 39/3, 43, 44A;
 a. : 44
 10. a. : 41
+11. n. : 14A, 14B, 24B, 27A;
+n.t. : 11/2, 23/1, 23/2, 24, 27, 28, 30
