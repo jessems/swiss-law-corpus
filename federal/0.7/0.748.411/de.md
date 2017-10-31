@@ -4,12 +4,12 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Übereinkommen vom 28. Mai 1999 zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2017-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20170126/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20170126-de-pdf-a.pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20171101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20171101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.748.411
 
@@ -17,33 +17,31 @@ format: "pdf"
 zur Vereinheitlichung bestimmter Vorschriften über
 die Beförderung im internationalen Luftverkehr
 Abgeschlossen in Montreal am 28. Mai 1999
-Von der Bundesversammlung genehmigt am 17. Dezember 20042
+Von der Bundesversammlung genehmigt am 17. Dezember 20041
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 2005
 Inkrafttreten für die Schweiz am 5. September 2005
 
-(Stand am 26. Januar 2017)
+(Stand am 1. November 2017)
 
 Die Vertragsstaaten dieses Übereinkommens,
-in Anerkennung des bedeutenden Beitrags, den das am 12. Oktober 19293 in Warschau unterzeichnete Abkommen zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr (im Folgenden als «Warschauer Abkommen»
+in Anerkennung des bedeutenden Beitrags, den das am 12. Oktober 19292 in Warschau unterzeichnete Abkommen zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr (im Folgenden als «Warschauer Abkommen»
 bezeichnet) und andere damit zusammenhängende Übereinkünfte zur Harmonisierung des internationalen Luftprivatrechts geleistet haben,
 in der Erkenntnis, dass es notwendig ist, das Warschauer Abkommen und die damit
 zusammenhängenden Übereinkünfte zu modernisieren und zusammenzuführen;
 in Anerkennung der Bedeutung des Schutzes der Verbraucherinteressen bei der Beförderung im internationalen Luftverkehr und eines angemessenen Schadenersatzes
 nach dem Grundsatz des vollen Ausgleichs;
 in Bekräftigung des Wunsches nach einer geordneten Entwicklung des internationalen Luftverkehrs und einer reibungslosen Beförderung von Reisenden, Reisegepäck
-und Gütern in Übereinstimmung mit den Grundsätzen und Zielen des am 7. Dezember 19444 in Chicago beschlossenen Abkommens über die Internationale Zivilluftfahrt;
+und Gütern in Übereinstimmung mit den Grundsätzen und Zielen des am 7. Dezember 19443 in Chicago beschlossenen Abkommens über die Internationale Zivilluftfahrt;
 in der Überzeugung, dass gemeinsames Handeln der Staaten zur weiteren Harmonisierung und Kodifizierung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr durch ein neues Übereinkommen das beste Mittel ist, um
 einen gerechten Interessenausgleich zu erreichen
 sind wie folgt übereingekommen:
 
 AS 2005 4395; BBl 2004 2893
 1
-Übersetzung des französischen Originaltextes.
-2
 AS 2005 4393
-3
+2
 SR 0.748.410
-4
+3
 SR 0.748.0
 
 1
@@ -62,6 +60,7 @@ Anwendungsbereich
 Reisegepäck oder Gütern, die durch Luftfahrzeuge gegen Entgelt erfolgt. Es gilt
 auch für unentgeltliche Beförderungen durch Luftfahrzeuge, wenn sie von einem
 Luftfahrtunternehmen ausgeführt werden.
+
 2 Als «internationale Beförderung» im Sinne dieses Übereinkommens ist jede Be-
 
 förderung anzusehen, bei der nach den Vereinbarungen der Parteien der Abgangsort
@@ -93,9 +92,8 @@ andere juristische Person des öffentlichen Rechts ausführt, wenn die Vorausset
 
 der zuständigen Postverwaltung nach Massgabe der auf die Beziehungen zwischen
 Luftfrachtführern und Postverwaltungen anwendbaren Vorschriften.
-3 Mit Ausnahme des Absatzes 2 gilt dieses Übereinkommen nicht für die Beförde-
 
-rung von Postsendungen.
+3 Mit Ausnahme des Absatzes 2 gilt dieses Übereinkommen nicht für die Beförderung von Postsendungen.
 
 2
 
@@ -133,7 +131,6 @@ Beleg zur Gepäckidentifizierung auszuhändigen.
 Reisende ist schriftlich darauf hinzuweisen, dass dieses Übereinkommen,
 soweit es Anwendung findet, die Haftung des Luftfrachtführers für Tod oder Körperverletzung, für Zerstörung, Verlust oder Beschädigung von Gepäck sowie für
 Verspätung regelt und beschränken kann.
-
 5 Die Nichtbeachtung der Absätze 1 bis 4 berührt weder den Bestand noch die Wirk-
 
 samkeit des Beförderungsvertrags; dieser unterliegt gleichwohl den Vorschriften
@@ -191,6 +188,7 @@ dem Absender ausgehändigt.
 3 Die Unterschrift des Luftfrachtführers und diejenige des Absenders können ge-
 
 druckt oder durch einen Stempel ersetzt werden.
+
 4 Wird der Luftfrachtbrief auf Verlangen des Absenders vom Luftfrachtführer aus-
 
 gestellt, so wird bis zum Beweis des Gegenteils vermutet, dass der Luftfrachtführer
@@ -283,10 +281,12 @@ Luftfahrt
 2 Ist die Ausführung der Weisungen des Absenders unmöglich, so hat der Luftfracht-
 
 führer ihn unverzüglich zu verständigen.
+
 3 Kommt der Luftfrachtführer den Weisungen des Absenders nach, ohne die Vorlage
 
 der diesem übergebenen Ausfertigung des Luftfrachtbriefs oder der Empfangsbestätigung über die Güter zu verlangen, so haftet er unbeschadet seines Rückgriffsanspruchs gegen den Absender dem rechtmässigen Besitzer des Luftfrachtbriefs oder
 der Empfangsbestätigung über die Güter für den daraus entstehenden Schaden.
+
 4 Das Recht des Absenders erlischt mit dem Zeitpunkt, in dem das Recht des Emp-
 
 fängers nach Artikel 13 entsteht. Es lebt jedoch wieder auf, wenn der Empfänger die
@@ -303,6 +303,7 @@ Beträge und gegen Erfüllung der Beförderungsbedingungen zu verlangen.
 2 Sofern nichts anderes vereinbart ist, hat der Luftfrachtführer dem Empfänger das
 
 Eintreffen der Güter unverzüglich anzuzeigen.
+
 3 Hat der Luftfrachtführer den Verlust der Güter anerkannt oder sind die Güter nach
 
 Ablauf von sieben Tagen seit dem Tag, an dem sie hätten eintreffen sollen, nicht
@@ -344,7 +345,6 @@ im internationalen Luftverkehr. Übereink.
 
 die Unvollständigkeit oder die Unrichtigkeit dieser Auskünfte und Urkunden entsteht, es sei denn, dass den Luftfrachtführer oder seine Leute ein Verschulden trifft.
 2 Der Luftfrachtführer ist nicht verpflichtet, diese Auskünfte und Urkunden auf ihre
-
 Richtigkeit und Vollständigkeit zu prüfen.
 
 Kapitel III:
@@ -355,7 +355,6 @@ Tod und Körperverletzung von Reisenden – Beschädigung
 von Reisegepäck
 
 1 Der Luftfrachtführer hat den Schaden zu ersetzen, der dadurch entsteht, dass ein
-
 Reisender getötet oder körperlich verletzt wird, jedoch nur, wenn sich der Unfall,
 durch den der Tod oder die Körperverletzung verursacht wurde, an Bord des Luftfahrzeugs oder beim Ein- oder Aussteigen ereignet hat.
 2 Der Luftfrachtführer hat den Schaden zu ersetzen, der durch Zerstörung, Verlust
@@ -373,6 +372,7 @@ haftet der Luftfrachtführer, wenn der Schaden auf sein Verschulden oder das Ver
 oder ist das aufgegebene Reisegepäck nach Ablauf von einundzwanzig Tagen seit
 dem Tag, an dem es hätte eintreffen sollen, nicht eingetroffen, so kann der Reisende die Rechte aus dem Beförderungsvertrag gegen den Luftfrachtführer geltend
 machen.
+
 4 Vorbehältlich entgegenstehender Bestimmungen bezeichnet in diesem Überein-
 
 kommen der Begriff «Reisegepäck» sowohl aufgegebenes als auch nicht aufgegebenes Reisegepäck.
@@ -385,7 +385,6 @@ Beschädigung von Gütern
 oder Beschädigung von Gütern entsteht, jedoch nur, wenn das Ereignis, durch das
 der Schaden verursacht wurde, während der Luftbeförderung eingetreten ist.
 2 Der Luftfrachtführer haftet jedoch nicht, wenn und soweit er nachweist, dass die
-
 Zerstörung, der Verlust oder die Beschädigung der Güter durch einen oder mehrere
 der folgenden Umstände verursacht wurde:
 
@@ -459,10 +458,10 @@ Schadenersatz bei Tod oder Körperverletzung von Reisenden
 
 1 Für Schäden nach Artikel 17 Absatz 1, die 113 100 Sonderziehungsrechte je Rei-
 
-senden nicht übersteigen, kann die Haftung des Luftfrachtführers nicht ausgeschlossen oder beschränkt werden.5
+senden nicht übersteigen, kann die Haftung des Luftfrachtführers nicht ausgeschlossen oder beschränkt werden.4
 2 Der Luftfrachtführer haftet nicht für Schäden nach Artikel 17 Absatz 1, soweit sie
 
-113 100 Sonderziehungsrechte je Reisenden übersteigen, wenn er nachweist, dass6
+113 100 Sonderziehungsrechte je Reisenden übersteigen, wenn er nachweist, dass5
 a)
 
 dieser Schaden nicht auf eine unrechtmässige Handlung oder Unterlassung
@@ -479,15 +478,14 @@ Haftungshöchstbeträge bei Verspätung sowie für Reisegepäck
 und Güter
 
 1 Für Verspätungsschäden im Sinne des Artikels 19 haftet der Luftfrachtführer bei
-
-der Beförderung von Personen nur bis zu einem Betrag von 4 694 Sonderziehungsrechten je Reisenden.7
+der Beförderung von Personen nur bis zu einem Betrag von 4 694 Sonderziehungsrechten je Reisenden.6
 2 Bei der Beförderung von Reisegepäck haftet der Luftfrachtführer für Zerstörung,
 
 Verlust, Beschädigung oder Verspätung nur bis zu einem Betrag von 1 131 Sonderziehungsrechten je Reisenden; diese Beschränkung gilt nicht, wenn der Reisende bei
 der Übergabe des aufgegebenen Reisegepäcks an den Luftfrachtführer das Interesse
 an der Ablieferung am Bestimmungsort betragsmässig angegeben und den verlangten Zuschlag entrichtet hat. In diesem Fall hat der Luftfrachtführer bis zur Höhe des
 angegebenen Betrags Ersatz zu leisten, sofern er nicht nachweist, dass dieser höher
-ist als das tatsächliche Interesse des Reisenden an der Ablieferung am Bestimmungsort.8
+ist als das tatsächliche Interesse des Reisenden an der Ablieferung am Bestimmungsort.7
 3 Bei der Beförderung von Gütern haftet der Luftfrachtführer für Zerstörung, Ver-
 
 lust, Beschädigung oder Verspätung nur bis zu einem Betrag von 19 Sonderziehungsrechten für das Kilogramm; diese Beschränkung gilt nicht, wenn der Absender
@@ -495,13 +493,13 @@ bei der Übergabe des Frachtstücks an den Luftfrachtführer das Interesse an de
 Ablieferung am Bestimmungsort betragsmässig angegeben und den verlangten
 Zuschlag entrichtet hat. In diesem Fall hat der Luftfrachtführer bis zur Höhe des
 angegebenen Betrags Ersatz zu leisten, sofern er nicht nachweist, dass dieser höher
-ist als das tatsächliche Interesse des Absenders an der Ablieferung am Bestimmungsort.9
+ist als das tatsächliche Interesse des Absenders an der Ablieferung am Bestimmungsort.8
 
+4
 5
 6
 7
 8
-9
 
 Höchstbetrag gemäss Änd. vom 4. Nov. 2009, in Kraft seit 30. Dez. 2009 (AS 2010 63).
 Höchstbetrag gemäss Änd. vom 4. Nov. 2009, in Kraft seit 30. Dez. 2009 (AS 2010 63).
@@ -516,7 +514,6 @@ Höchstbetrag gemäss Änd. vom 4. Nov. 2009, in Kraft seit 30. Dez. 2009 (AS 20
 Luftfahrt
 
 4 Im Fall der Zerstörung, des Verlusts, der Beschädigung oder der Verspätung eines
-
 Teiles der Güter oder irgendeines darin enthaltenen Gegenstands ist für die Feststellung, bis zu welchem Betrag der Luftfrachtführer haftet, nur das Gesamtgewicht der
 betroffenen Frachtstücke massgebend. Beeinträchtigt jedoch die Zerstörung, der
 Verlust, die Beschädigung oder die Verspätung eines Teiles der Güter oder eines
@@ -532,8 +529,8 @@ oder leichtfertig und in dem Bewusstsein begangen wurde, dass wahrscheinlich ein
 Schaden eintreten wird; im Fall einer Handlung oder Unterlassung der Leute ist
 ausserdem nachzuweisen, dass diese in Ausführung ihrer Verrichtungen gehandelt
 haben.
-6 Die in Artikel 21 und in diesem Artikel festgesetzten Haftungsbeschränkungen
 
+6 Die in Artikel 21 und in diesem Artikel festgesetzten Haftungsbeschränkungen
 hindern das Gericht nicht, zusätzlich nach seinem Recht einen Betrag zuzusprechen,
 der ganz oder teilweise den vom Kläger aufgewendeten Gerichtskosten und sonstigen Ausgaben für den Rechtsstreit, einschliesslich Zinsen, entspricht. Dies gilt nicht,
 wenn der zugesprochene Schadenersatz, ohne Berücksichtigung der Gerichtskosten
@@ -541,6 +538,7 @@ und der sonstigen Ausgaben für den Rechtsstreit, den Betrag nicht übersteigt, 
 der Luftfrachtführer dem Kläger schriftlich innerhalb einer Frist von sechs Monaten
 seit dem Ereignis, das den Schaden verursacht hat, oder, falls die Klage nach Ablauf
 dieser Frist erhoben worden ist, vor ihrer Erhebung angeboten hat.
+
 Art. 23
 
 Umrechnung von Rechnungseinheiten
@@ -593,7 +591,6 @@ Inflationsfaktors zu verwendende Inflationsrate ist der gewogene Mittelwert der
 jährlichen Zuwachs- oder Rückgangsraten der Verbraucherpreisindizes der Staaten,
 deren Währungen das in Artikel 23 Absatz 1 genannte Sonderziehungsrecht bilden.
 2 Ergibt die in Absatz 1 genannte Überprüfung, dass der Inflationsfaktor 10 Prozent
-
 übersteigt, so notifiziert der Depositar den Vertragsstaaten die angepassten Haftungshöchstbeträge. Jede Anpassung tritt sechs Monate nach ihrer Notifikation an
 die Vertragsstaaten in Kraft. Teilt innerhalb von drei Monaten nach der Notifikation
 an die Vertragsstaaten eine Mehrheit der Vertragsstaaten ihre Ablehnung mit, so tritt
@@ -719,6 +716,7 @@ erhoben werden, und zwar nach Wahl des Klägers entweder bei dem Gericht des
 Ortes, an dem sich der Wohnsitz des Luftfrachtführers, seine Hauptniederlassung
 oder seine Geschäftsstelle befindet, durch die der Vertrag geschlossen worden ist,
 oder bei dem Gericht des Bestimmungsorts.
+
 2 Die Klage auf Ersatz des Schadens, der durch Tod oder Körperverletzung eines
 
 Reisenden entstanden ist, kann bei einem der in Absatz 1 genannten Gerichte oder
@@ -756,6 +754,7 @@ Schiedsverfahren
 
 dieses Artikels vereinbaren, dass Streitigkeiten über die Haftung des Luftfrachtführers nach diesem Übereinkommen in einem Schiedsverfahren beigelegt werden.
 Eine derartige Vereinbarung bedarf der Schriftform.
+
 2 Das Schiedsverfahren wird nach Wahl des Anspruchstellers an einem der in Arti-
 
 kel 33 genannten Gerichtsstände durchgeführt.
@@ -787,7 +786,10 @@ Aufeinanderfolgende Beförderung
 Beförderungen im Sinne des Artikels 1 Absatz 3, die nacheinander durch mehrere
 Luftfrachtführer ausgeführt werden, den Vorschriften dieses Übereinkommens
 unterworfen; er gilt für den Teil der Beförderung, der unter seiner Leitung ausgeführt wird, als Partei des Beförderungsvertrags.
-2 Bei einer solchen Beförderung kann der Reisende oder die sonst anspruchsberechtigte Person nur den Luftfrachtführer in Anspruch nehmen, der die Beförderung
+
+2 Bei einer solchen Beförderung kann der Reisende oder die sonst anspruchsberech-
+
+tigte Person nur den Luftfrachtführer in Anspruch nehmen, der die Beförderung
 ausgeführt hat, in deren Verlauf der Unfall oder die Verspätung eingetreten ist, es sei
 
 14
@@ -865,9 +867,7 @@ Handlungen und Unterlassungen des ausführenden Luftfrachtführers und
 seiner Leute, soweit diese in Ausführung ihrer Verrichtungen handeln, gelten bezüglich der von dem ausführenden Luftfrachtführer ausgeführten Beförderung auch als
 solche des vertraglichen Luftfrachtführers.
 
-2 Die
-
-Handlungen und Unterlassungen des vertraglichen Luftfrachtführers und
+2 Die Handlungen und Unterlassungen des vertraglichen Luftfrachtführers und
 seiner Leute, soweit diese in Ausführung ihrer Verrichtungen handeln, gelten bezüglich der von dem ausführenden Luftfrachtführer ausgeführten Beförderung auch als
 solche des ausführenden Luftfrachtführers. Der ausführende Luftfrachtführer kann
 jedoch durch solche Handlungen oder Unterlassungen nicht einer Haftung unterworfen werden, welche die in den Artikeln 21, 22, 23 und 24 genannten Beträge übersteigt. Eine besondere Vereinbarung, wonach der vertragliche Luftfrachtführer
@@ -875,6 +875,7 @@ Verpflichtungen eingeht, die nicht durch dieses Übereinkommen auferlegt werden,
 oder ein Verzicht auf Rechte oder Einwendungen nach diesem Übereinkommen oder
 eine betragsmässige Angabe des Interesses an der Lieferung nach Artikel 22 ist
 gegenüber dem ausführenden Luftfrachtführer nur mit seiner Zustimmung wirksam.
+
 Art. 42
 
 Beanstandungen und Weisungen
@@ -991,9 +992,7 @@ Unterzeichnung auf, die an der Internationalen Konferenz über Luftrecht vom
 10. bis zum 28. Mai 1999 in Montreal teilgenommen haben. Nach dem 28. Mai 1999
 liegt das Übereinkommen am Sitz der Internationalen Zivilluftfahrt-Organisation in
 Montreal für alle Staaten zur Unterzeichnung auf, bis es nach Absatz 6 in Kraft tritt.
-2 Dieses
-
-Übereinkommen liegt ebenso für Organisationen der regionalen Wirtschaftsintegration zur Unterzeichnung auf. Im Sinne dieses Übereinkommens bedeutet eine «Organisation der regionalen Wirtschaftsintegration» eine von souveränen
+2 Dieses Übereinkommen liegt ebenso für Organisationen der regionalen Wirtschaftsintegration zur Unterzeichnung auf. Im Sinne dieses Übereinkommens bedeutet eine «Organisation der regionalen Wirtschaftsintegration» eine von souveränen
 Staaten einer bestimmten Region gebildete Organisation, die für bestimmte, durch
 dieses Übereinkommen geregelte Gegenstände zuständig ist und gehörig befugt ist,
 dieses Übereinkommen zu unterzeichnen und es zu ratifizieren, anzunehmen, zu
@@ -1014,17 +1013,12 @@ Organisation der regionalen Wirtschaftsintegration.
 3 Dieses Übereinkommen bedarf der Ratifikation durch die Staaten und Organisatio-
 
 nen der regionalen Wirtschaftsintegration, die es unterzeichnet haben.
-4 Staaten
-
-oder Organisationen der regionalen Wirtschaftsintegration, die dieses
+4 Staaten oder Organisationen der regionalen Wirtschaftsintegration, die dieses
 Übereinkommen nicht unterzeichnen, können es jederzeit annehmen oder genehmigen oder ihm beitreten.
 5 Die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden werden bei
-
 der Internationalen Zivilluftfahrt-Organisation hinterlegt; diese wird hiermit zum
 Depositar bestimmt.
-6 Dieses Übereinkommen tritt am sechzigsten Tag nach Hinterlegung der dreissigs-
-
-ten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde beim Depositar
+6 Dieses Übereinkommen tritt am sechzigsten Tag nach Hinterlegung der dreissigsten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde beim Depositar
 zwischen den Staaten in Kraft, die eine solche Urkunde hinterlegt haben. Eine von
 einer Organisation der regionalen Wirtschaftsintegration hinterlegte Urkunde wird
 insoweit nicht gezählt.
@@ -1090,17 +1084,17 @@ internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober
 1929 (im Folgenden als «Warschauer Abkommen» bezeichnet);
 Protokoll zur Änderung des Abkommens zur Vereinheitlichung von
 Regeln über die Beförderung im internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober 1929, beschlossen in Den Haag
-am 28. September 195510 (im Folgenden als «Haager Protokoll» bezeichnet);
+am 28. September 19559 (im Folgenden als «Haager Protokoll» bezeichnet);
 Zusatzabkommen zum Warschauer Abkommen zur Vereinheitlichung
 von Regeln über die von einem anderen als dem vertraglichen Luftfrachtführer ausgeführte Beförderung im internationalen Luftverkehr,
-unterzeichnet in Guadalajara am 18. September 196111 (im Folgenden
+unterzeichnet in Guadalajara am 18. September 196110 (im Folgenden
 als «Abkommen von Guadalajara» bezeichnet);
 Protokoll zur Änderung des am 12. Oktober 1929 in Warschau unterzeichneten Abkommens zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr in der Fassung des Haager
 Protokolls vom 28. September 1955, unterzeichnet in Guatemala-Stadt
 am 8. März 1971 (im Folgenden als «Protokoll von Guatemala-Stadt»
 bezeichnet);
 Zusatzprotokolle Nr. 1 bis 3 und Protokoll von Montreal Nr. 4 zur Änderung des Warschauer Abkommens in der Fassung des Haager Protokolls oder des Warschauer Abkommens in der Fassung des Haager Protokolls und des Protokolls von Guatemala-Stadt, unterzeichnet in
-Montreal am 25. September 197512 (im Folgenden als «Protokolle von
+Montreal am 25. September 197511 (im Folgenden als «Protokolle von
 Montreal» bezeichnet) oder
 
 b)
@@ -1124,14 +1118,16 @@ Staaten mit mehreren Rechtsordnungen
 der Genehmigung oder dem Beitritt erklären, dass dieses Übereinkommen sich auf
 alle seine Gebietseinheiten oder nur auf eine oder mehrere derselben erstreckt; er
 kann seine Erklärung jederzeit durch eine neue Erklärung ersetzen.
+
 2 Die Erklärungen werden dem Depositar notifiziert und müssen ausdrücklich ange-
 
 ben, auf welche Gebietseinheiten sich das Übereinkommen erstreckt.
+
 3 Hinsichtlich eines Vertragsstaats, der eine solche Erklärung abgegeben hat,
 
+9
 10
 11
-12
 
 20
 
@@ -1184,7 +1180,7 @@ des Protokolls von Guatemala-Stadt und der Protokolle von Montreal übermittelt.
 
 Luftfahrt
 
-Geltungsbereich am 26. Januar 201713
+Geltungsbereich am 1. November 201712
 Vertragsstaaten
 
 Ratifikation
@@ -1244,8 +1240,8 @@ Georgien
 23. April
 2014 B
 25. November 2008
-2. Februar
 2001 B
+2. Februar
 2. Januar
 2002 B
 29. April
@@ -1369,13 +1365,12 @@ Georgien
 18. Februar
 2011
 
-13
+12
 
 22
 
 AS 2005 4395, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63, 2011 4321,
-2014 2389, 2015 5993 und 2017 507. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2014 2389, 2015 5993, 2017 507 und 6009. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.748.411
 
@@ -1394,6 +1389,7 @@ Guatemala*
 Guyana
 Honduras
 Indien
+Indonesien
 Irland
 Island
 Israel*
@@ -1424,6 +1420,7 @@ Malediven
 Mali
 Malta
 Marokko
+Mauritius
 Mazedonien
 Mexiko
 Moldau
@@ -1431,7 +1428,6 @@ Monaco
 Mongolei
 Montenegro*
 Mosambik
-Namibia
 
 22. Juli
 2002
@@ -1441,12 +1437,14 @@ Namibia
 25. November 2015 B
 1. Mai
 2009 B
+20. März
+2017 B
 29. April
 2004
 17. Juni
 2004
-19. Januar
 2011 B
+19. Januar
 29. April
 2004
 7. Juli
@@ -1471,8 +1469,8 @@ Namibia
 2014 B
 30. Oktober
 2007 B
-23. Januar
 2008 B
+23. Januar
 14. Oktober
 2005
 11. Juni
@@ -1485,14 +1483,16 @@ Namibia
 2004
 28. Dezember 2006
 31. Dezember 2007 B
-31. Oktober
 2005 B
+31. Oktober
 16. Januar
 2008 B
 5. Mai
 2004
 15. April
 2010 B
+2. Februar
+2017
 15. Mai
 2000 B
 20. November 2000
@@ -1500,13 +1500,12 @@ Namibia
 2009 B
 18. August
 2004
-5. Oktober
 2004 B
+5. Oktober
 15. Januar
 2010 B
 27. Januar
 2014
-27. September 2001
 
 4. November 2003
 5. August
@@ -1517,6 +1516,8 @@ Namibia
 2016
 30. Juni
 2009
+19. Mai
+2017
 28. Juni
 2004
 16. August
@@ -1565,6 +1566,8 @@ Namibia
 2004
 14. Juni
 2010
+3. April
+2017
 4. November 2003
 4. November 2003
 17. Mai
@@ -1576,8 +1579,6 @@ Namibia
 2010
 27. März
 2014
-4. November 2003
-
 23
 
 0.748.411
@@ -1591,6 +1592,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Namibia
 Neuseeland
 Tokelau
 Niederlande*
@@ -1609,6 +1611,7 @@ Polen
 Portugal
 Ruanda
 Rumänien
+Russland*
 Saudi-Arabien
 Schweden
 Schweiz
@@ -1622,25 +1625,26 @@ Slowenien
 Spanien*
 St. Vincent und die Grenadinen
 Südafrika
+Sudan
 Swasiland
 Syrien
 Tansania
+Thailand*
 Togo*
 Tonga
+Tschad
 Tschechische Republik*
 Türkei*
 Ukraine
 Ungarn
-Uruguay
-Vanuatu
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
 
+27. September 2001
 18. November 2002
 18. November 2002
 29. April
 2004
 
+4. November 2003
 4. November 2003
 4. November 2003
 28. Juni
@@ -1661,18 +1665,20 @@ Vereinigte Staaten*
 2001
 11. April
 2002
-19. Oktober
 2015 B
+19. Oktober
 17. Januar
 2006
 28. Februar
 2003
-20. Oktober
 2015 B
+20. Oktober
 20. März
 2001
-15. Oktober
+22. Juni
+2017 B
 2003
+15. Oktober
 29. April
 2004
 7. Juli
@@ -1692,25 +1698,25 @@ Vereinigte Staaten*
 29. März
 2004 B
 22. November 2006
+18. August
+2017
 23. November 2016
 18. Juli
 2002 B
 11. Februar
 2003 B
+3. August
+2017 B
 27. September 2016
 20. November 2003 B
+12. Juli
+2017 B
 16. November 2000
 25. Januar
 2011
 6. März
 2009 B
 8. November 2004 B
-4. Februar
-2008
-9. November 2005 B
-7. Juli
-2000 B
-5. September 2003
 
 1. Oktober
 2016
@@ -1732,6 +1738,8 @@ Vereinigte Staaten*
 4. November 2003
 19. Dezember 2015
 4. November 2003
+21. August
+2017
 14. Dezember 2003
 28. Juni
 2004
@@ -1751,13 +1759,18 @@ Vereinigte Staaten*
 2004
 21. Januar
 2007
+17. Oktober
+2017
 22. Januar
 2017
 4. November 2003
 4. November 2003
+2. Oktober
+2017
 26. November 2016
 19. Januar
 2004
+10. September 2017
 4. November 2003
 26. März
 2011
@@ -1765,12 +1778,6 @@ Vereinigte Staaten*
 2009
 7. Januar
 2005
-4. April
-2008
-8. Januar
-2006
-4. November 2003
-4. November 2003
 
 24
 
@@ -1786,13 +1793,29 @@ Beitritt (B)
 
 Inkrafttreten
 
+Uruguay
+Vanuatu
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
 Vereinigtes Königreich
 Zypern
 
+4. Februar
+2008
+9. November 2005 B
+7. Juli
+2000 B
+5. September 2003
 29. April
 2004
 20. November 2002 B
 
+4. April
+2008
+8. Januar
+2006
+4. November 2003
+4. November 2003
 28. Juni
 2004
 4. November 2003
