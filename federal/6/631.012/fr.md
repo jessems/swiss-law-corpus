@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20171001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20171001-fr-pdf-a.pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20171101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20171101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er octobre 2017)
+du 4 avril 2007 (Etat le 1er novembre 2017)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -801,11 +801,11 @@ brut
 —.10
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 16 mars 2016 (RO 2016 1093). Mise à
-jour selon le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), de la DGD du
-20 oct. 2016 (RO 2016 3569), du DFF du 28 oct. 2016 (RO 2016 4031), du 28 oct. 2016
-(RO 2016 4033), de la DGD du 11 nov. 2016 (RO 2016 4035), du 24 mai 2017
-(RO 2017 3233), du 21 juin 2017 (RO 2017 3573) et du DFF du 11 août 2017, en vigueur
-depuis le 1er oct. 2017 (RO 2017 4889).
+jour selon le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), du 28 oct. 2016
+(RO 2016 4031), du 28 oct. 2016 (RO 2016 4033), de la DGD du 11 nov. 2016
+(RO 2016 4035), du 24 mai 2017 (RO 2017 3233), du 21 juin 2017 (RO 2017 3573), du
+DFF du 11 août 2017 (RO 2017 4889) et de la DGD du 23 oct. 2017, en vigueur depuis le
+1er nov. 2017 (RO 2017 5585).
 
 11
 
@@ -1327,13 +1327,13 @@ exempt
 
 1.50
 
-6.50
+6. —
 
-6.50
+6. —
 
 9.––
 
-6.50
+6. —
 
 20.—
 20.—
@@ -1629,7 +1629,7 @@ Fr. par 100 kg
 brut
 
 10.—
-12.60
+12. —
 
 10.—
 10.—
