@@ -3,198 +3,110 @@ jurisdiction: "GR"
 number: "760.180"
 title: "Verordnung über die Fischereipatentgebühren"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/42393/de"
+version: "2017-11-01"
+source: "https://www.lexfind.ch/tolv/263362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7995"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-760.180
-
 Verordnung über die Fischereipatentgebühren (PGbV)
-Vom 6. November 2001 (Stand 1. Januar 2014)
 
-Gestützt auf Art. 9 und Art. 30 Abs. 1 des kantonalen Fischereigesetzes vom 26. November 20001)
+Vom 6. November 2001 (Stand 1. November 2017)
+
+Gestützt auf Art. 9 und Art. 30 Abs. 1 des kantonalen Fischereigesetzes vom 26. November 2000[^1]
+
 von der Regierung erlassen am 6. November 2001
-Art. 1 *
-Patentgebühren für Personen ohne Wohnsitz im Kanton
-1
-Personen ohne Wohnsitz im Kanton haben folgende Fischereipatentgebühren zu
-entrichten:
-a)
-Saisonpatent
-Fr. 429.–
-b)
-Monatspatent
-Fr. 322.–
-c)
-Halbmonatspatent
-Fr. 215.–
-d)
-Wochenpatent
-Fr. 129.–
-e)
-Tagespatent
-Fr. 40.–
-Art. 2
-Patentgebühren für Jugendliche
-1
-Von Jugendlichen bis und mit 17 Jahren mit Wohnsitz im Kanton werden folgende
-Fischereipatentgebühren erhoben: *
-a)
-Saisonpatent
-Fr. 107.–
-b)
-Monatspatent
-Fr. 80.–
-c)
-Halbmonatspatent
-Fr. 64.–
-d)
-Wochenpatent
-Fr. 43.–
-e)
-Tagespatent
-Fr. 15.–
-2
-Jugendliche bis und mit 17 Jahren ohne Wohnsitz im Kanton haben folgende Fischereipatentgebühren zu entrichten: *
-a)
-Saisonpatent
-Fr. 215.–
-b)
-Monatspatent
-Fr. 161.–
-c)
-Halbmonatspatent
-Fr. 107.–
-d)
-Wochenpatent
-Fr. 64.–
-e)
-Tagespatent
-Fr. 20.–
-1)
 
-BR 760.100
+###### Art. 1 \* Patentgebühren für Personen ohne Wohnsitz im Kanton
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Personen ohne Wohnsitz im Kanton haben folgende Fischereipatentgebühren zu entrichten:
 
-1
+- a) Saisonpatent Fr. 429.–
+- b) Monatspatent Fr. 322.–
+- c) Halbmonatspatent Fr. 215.–
+- d) Wochenpatent Fr. 129.–
+- e) Tagespatent Fr. 40.–
 
-760.180
-3
+###### Art. 2 Patentgebühren für Jugendliche
 
-Massgebend für die Berechtigung zur Abgabe des Jugendpatentes ist der Jahrgang
-der Bezügerin oder des Bezügers.
-Art. 3
-Gültigkeitsdauer der Patente
-1
-Das Saisonpatent berechtigt die Fischerin oder den Fischer zur Ausübung der Fischerei während der ganzen Fangzeit. Das Tagespatent gilt für das auf dem Patent
-vermerkte Datum. *
-2
-Die Laufzeit der Monats-, Halbmonats- und Wochenpatente beginnt an einem beliebigen, auf dem Patent vermerkten Datum. Sie endet für das Monatspatent nach 30
-Tagen, für das Halbmonatspatent nach 15 Tagen und für das Wochenpatent nach 7
-Tagen.
-Art. 4
-Kanzleigebühren
-1
-Für sämtliche Amtshandlungen im Zusammenhang mit dem Ausstellen und der Abgabe eines Jahres-, Monats- und Halbmonatspatentes wird eine Kanzleigebühr von
-20 Franken erhoben.
-2
-Für den Bezug eines Wochenpatentes ist eine Kanzleigebühr von 12 Franken und
-für den Bezug eines Tagespatentes eine Gebühr von 6 Franken zu entrichten.
-3
-Für das Ausstellen und die Abgabe des Ehrenpatentes werden keine Kanzleigebühren erhoben.
-Art. 5
-Personen mit Wohnsitz im Kanton
-1
-Artikel 3 und 4 dieser Verordnung gelten auch für Personen gemäss Artikel 9 Absatz 1 des kantonalen Fischereigesetzes1).
-Art. 6
-Aufhebung bisherigen Rechts
-1
-Die Verordnung über die Fischereipatentgebühren vom 5. Dezember 2000 wird
-aufgehoben2).
-Art. 7
-In-Kraft-Treten
-1
-Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+<sup>1</sup> Von Jugendlichen bis und mit 17 Jahren mit Wohnsitz im Kanton werden folgende Fischereipatentgebühren erhoben: \*
 
-1)
-2)
+- a) Saisonpatent Fr. 107.–
+- b) Monatspatent Fr. 80.–
+- c) Halbmonatspatent Fr. 64.–
+- d) Wochenpatent Fr. 43.–
+- e) Tagespatent Fr. 15.–
 
-2
+<sup>2</sup> Jugendliche bis und mit 17 Jahren ohne Wohnsitz im Kanton haben folgende Fischereipatentgebühren zu entrichten: \*
 
-BR 760.100
-AGS 2000, 4765
+- a) Saisonpatent Fr. 215.–
+- b) Monatspatent Fr. 161.–
+- c) Halbmonatspatent Fr. 107.–
+- d) Wochenpatent Fr. 64.–
+- e) Tagespatent Fr. 20.–
 
-760.180
+<sup>3</sup> Massgebend für die Berechtigung zur Abgabe des Jugendpatentes ist der Jahrgang der Bezügerin oder des Bezügers.
+
+###### Art. 3 Gültigkeitsdauer der Patente
+
+<sup>1</sup> Das Saisonpatent berechtigt die Fischerin oder den Fischer zur Ausübung der Fischerei während der ganzen Fangzeit. Das Tagespatent gilt für das auf dem Patent vermerkte Datum. \*
+
+<sup>2</sup> Die Laufzeit der Monats-, Halbmonats- und Wochenpatente beginnt an einem beliebigen, auf dem Patent vermerkten Datum. Sie endet für das Monatspatent nach 30 Tagen, für das Halbmonatspatent nach 15 Tagen und für das Wochenpatent nach 7 Tagen.
+
+###### Art. 3a \* Abgabe des Ehrenpatentes
+
+<sup>1</sup> Das Fischereipatent wird Fischerinnen und Fischern einmal unentgeltlich abgegeben, sofern:
+
+- a) sie mindestens 50 Saisonpatente gelöst haben;
+- b) ihnen das Fischereipatent in den letzten zehn Jahren weder bedingt noch unbedingt entzogen wurde;
+- c) sie in den letzten zehn Jahren nicht wegen eines vorsätzlichen Fischereivergehens bestraft worden sind.
+
+<sup>2</sup> Die Abgabe des Ehrenpatentes erfolgt gebührenfrei.
+
+###### Art. 4 Kanzleigebühren
+
+<sup>1</sup> Für sämtliche Amtshandlungen im Zusammenhang mit dem Ausstellen und der Abgabe eines Jahres-, Monats- und Halbmonatspatentes wird eine Kanzleigebühr von 20 Franken erhoben.
+
+<sup>2</sup> Für den Bezug eines Wochenpatentes ist eine Kanzleigebühr von 12 Franken und für den Bezug eines Tagespatentes eine Gebühr von 6 Franken zu entrichten.
+
+<sup>3</sup> … \*
+
+###### Art. 5 Personen mit Wohnsitz im Kanton
+
+<sup>1</sup> Artikel 3 und 4 dieser Verordnung gelten auch für Personen gemäss Artikel 9 Absatz 1 des kantonalen Fischereigesetzes[^2].
+
+###### Art. 6 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung über die Fischereipatentgebühren vom 5. Dezember 2000 wird aufgehoben[^3].
+
+###### Art. 7 In-Kraft-Treten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-06.11.2001
-05.11.2013
-05.11.2013
-05.11.2013
-05.11.2013
 
-Inkrafttreten
-01.01.2002
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-
-Element
-Erlass
-Art. 1
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 3 Abs. 1
-
-Änderung
-Erstfassung
-totalrevidiert
-geändert
-geändert
-geändert
-
-AGS Fundstelle
--
-
-3
-
-760.180
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 06.11.2001 | 01.01.2002 | Erlass | Erstfassung | - |
+| 05.11.2013 | 01.01.2014 | Art. 1 | totalrevidiert | - |
+| 05.11.2013 | 01.01.2014 | Art. 2 Abs. 1 | geändert | - |
+| 05.11.2013 | 01.01.2014 | Art. 2 Abs. 2 | geändert | - |
+| 05.11.2013 | 01.01.2014 | Art. 3 Abs. 1 | geändert | - |
+| 28.02.2017 | 01.11.2017 | Art. 3a | eingefügt | 2017-010 |
+| 28.02.2017 | 01.11.2017 | Art. 4 Abs. 3 | aufgehoben | 2017-010 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 1
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 3 Abs. 1
 
-4
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.11.2001 | 01.01.2002 | Erstfassung | - |
+| Art. 1 | 05.11.2013 | 01.01.2014 | totalrevidiert | - |
+| Art. 2 Abs. 1 | 05.11.2013 | 01.01.2014 | geändert | - |
+| Art. 2 Abs. 2 | 05.11.2013 | 01.01.2014 | geändert | - |
+| Art. 3 Abs. 1 | 05.11.2013 | 01.01.2014 | geändert | - |
+| Art. 3a | 28.02.2017 | 01.11.2017 | eingefügt | 2017-010 |
+| Art. 4 Abs. 3 | 28.02.2017 | 01.11.2017 | aufgehoben | 2017-010 |
 
-Beschluss
-06.11.2001
-05.11.2013
-05.11.2013
-05.11.2013
-05.11.2013
-
-Inkrafttreten
-01.01.2002
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-
-Änderung
-Erstfassung
-totalrevidiert
-geändert
-geändert
-geändert
-
-AGS Fundstelle
--
+[^1]: BR 760.100
+[^2]: BR 760.100
+[^3]: AGS 2000, 4765
