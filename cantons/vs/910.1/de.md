@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "910.1"
 title: "Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/96120/de"
+version: "2017-11-01"
+source: "https://www.lexfind.ch/tolv/96122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18971"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über die Landwirtschaft und die Entwicklung
 des ländlichen Raumes
 (Landwirtschaftsgesetz, kLwG)
-vom 08.02.2007 (Stand 01.06.2016)
+vom 08.02.2007 (Stand 01.11.2017)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen den Artikel 104 der Schweizerischen Bundesverfassung;
@@ -370,7 +370,8 @@ Wer seine eigene Ernte vermarktet oder verarbeitet, muss Abgaben für
 die Produktion und für die Vermarktung entrichten. Gleiches gilt für denjenigen, der seine Ernte einem ausserhalb des Kantons ansässigen Käufer liefert.
 4
 
-Für die Abgaben ist der Stand des Eigentums am 31. Dezember massgebend.
+Der Stand des Eigentums am 31. Dezember des Produktionsjahres ist
+massgebend. *
 5
 
 Art. 16
@@ -399,9 +400,9 @@ für den Handel:
 Obst und Gemüse,
 2.3. von 15 bis 30 Rappen Kilo vermarkteter Käse.
 
-Für die gemäss Artikel 15 Absatz 2 neu der Abgabepflicht unterstellten
+Für die gemäss Artikel 15 Absatz 3 neu der Abgabepflicht unterstellten
 Produzenten werden die Abgaben für Produktion und Vermarktung nach
-demselben Prinzip erhoben. Sie betragen insgesamt höchstens vier Prozent des Marktpreises.
+demselben Prinzip erhoben. Sie betragen insgesamt höchstens vier Prozent des Marktpreises. *
 3
 
 7
@@ -539,7 +540,7 @@ nur im Weingebiet und das Anpflanzen von Reben, die zur Tafeltraubenproduktion b
 9
 
 910.1
-Der Staatsrat kann spezifische Regeln für gewisse Tafeltraubensorten vorsehen.
+Der Staatsrat kann spezifische Regeln für gewisse Tafeltraubensorten vorsehen. *
 2
 
 Art. 26
@@ -858,33 +859,39 @@ Nutzen ziehen.
 5 Aufsicht, Kulturpflege und Schutzperimeter
 Art. 45
 
-Kantonale Bekämpfungsmassnahmen
+Schadorganismen *
 
-Das Departement kann durch einen im Amtsblatt veröffentlichten Entscheid die obligatorische Bekämpfung auf Organismen ausweiten, die nicht
-auf der eidgenössischen Liste aufgeführt sind.
+Unter Schadorganismen versteht man Krankheiten, Schädlinge, invasive
+Pflanzen oder alle anderen Organismen, die eine potenzielle Gesundheitsgefahr für Pflanzenkulturen darstellen. *
 1
 
-Art. 46
-
-Immissionen, Parasiten und Krankheiten
-
-Jeder Bewirtschafter, und bei Fehlen desselben der Eigentümer, ist gehalten, innert nützlicher Zeit die geeigneten Behandlungen gegen Parasiten
-vorzunehmen und die notwendigen Massnahmen zur Zerstörung von
-schädlichen Gewächsen, die eine gesundheitliche Gefahr für die Nachbarparzellen darstellen, zu ergreifen.
-1
-
-Mit Einverständnis des Departements und wenn das allgemeine Interesse
-dies erfordert, kann die Gemeinde durch Reglement eine Bekämpfungsmethode vorschreiben.
+Jeder Bewirtschafter, oder andernfalls der Eigentümer, muss rechtzeitig
+Präventiv- oder Bekämpfungsmassnahmen gegen Pflanzenschadorganismen einsetzen, um die Gesundheit der Nachbarparzellen zu wahren. *
 2
 
-Werden Massnahmen vom Kanton finanziell unterstützt, haben sich die
-betroffenen Gemeinden maximal bis zur Höhe des kantonalen Beitrages zu
-beteiligen.
+Das Departement kann durch einen im Amtsblatt veröffentlichten Beschluss die obligatorische Bekämpfung auf Schadorganismen ausweiten,
+die nicht auf den eidgenössischen Listen aufgeführt sind. *
 3
+
+Mit Einverständnis des Departements und wenn das allgemeine Interesse
+dies erfordert, kann die Gemeinde durch Reglement Präventiv- oder Bekämpfungsmethoden gegen Schadorganismen vorschreiben. *
+4
+
+Jede Ersatzvornahme von nützlichen Massnahmen, die für den Vollzug eines in Kraft getretenen Beschlusses des Departements nötig ist, wird von
+der Gemeinde des Standorts der Parzelle umgesetzt und den Zuwiderhandelnden in Rechnung gestellt. *
+5
 
 15
 
 910.1
+Werden Massnahmen vom Kanton finanziell unterstützt, haben sich die
+betroffenen Gemeinden maximal in Höhe des kantonalen Beitrags zu beteiligen. *
+6
+
+Art. 46 *
+
+…
+
 Art. 47
 
 Rückverfolgbarkeit von Pflanzen und Gewächsen
@@ -900,6 +907,11 @@ Brachland und vernachlässigter Boden
 
 Das Departement ergreift geeignete Massnahmen, wenn eine brachliegende oder vernachlässigte Parzelle eine Gefahr darstellen oder der Nachbarschaft Schaden zufügen kann.
 1
+
+Jede Ersatzvornahme von nützlichen Massnahmen, die für den Vollzug
+eines in Kraft getretenen Beschlusses des Departements nötig ist, wird von
+der Gemeinde des Standorts der Parzelle umgesetzt und den Zuwiderhandelnden in Rechnung gestellt. *
+1bis
 
 Falls es im öffentlichen Interesse liegt, kann jeder Bewirtschafter das Departement um eine Bewilligung ersuchen, dieses Land kostenlos zu bewirtschaften.
 2
@@ -923,6 +935,9 @@ Das Departement kann besondere Schutzperimeter ausscheiden und die
 entsprechenden Vorschriften erlassen.
 2
 
+16
+
+910.1
 Art. 50
 
 Anbringen eines Banns
@@ -931,9 +946,6 @@ Die Gemeinden können durch einen im Amtsblatt veröffentlichten Entscheid gewis
 stellen.
 1
 
-16
-
-910.1
 6 Strukturverbesserungen
 6.1 Allgemeine Bestimmungen
 Art. 51
@@ -983,13 +995,13 @@ Strukturverbesserungsgenossenschaften;
 Körperschaften des öffentlichen Rechts;
 Privaten.
 
+17
+
+910.1
 Das Departement kann die Verfahren im Fall von Bodenverbesserungen
 leiten, die nicht ausschliesslich die Landwirtschaft betreffen, wie Landumlegungen in Verbindung mit Grossprojekten.
 2
 
-17
-
-910.1
 Art. 53
 
 Öffentliche Auflage
@@ -1029,7 +1041,7 @@ Art. 55
 Gebührenbefreiung
 
 Alle Geschäfte, die zur Ausführung der mit Investitionshilfen unterstützten
-Strukturverbesserungen erforderlich sind, werden von Handänderungssteuern und sonstigen Gebühren befreit.
+Strukturverbesserungen erforderlich sind, werden von Handänderungssteuern und sonstigen Gebühren des Grundbuchamtes befreit. *
 1
 
 Art. 56
@@ -1040,6 +1052,9 @@ Das Departement berät den Bauherrn, leitet die Verfahren zur Projektgenehmigung
 über die Ausführung und den Unterhalt der unterstützten Werke aus.
 1
 
+18
+
+910.1
 Art. 57
 
 Grundbuchanmerkung
@@ -1048,9 +1063,6 @@ Eine Grundbuchanmerkung wird für sämtliche durch Beiträge unterstützte
 Werke verlangt.
 1
 
-18
-
-910.1
 Die Anmerkung verbleibt während 20 Jahren ab der Schlusszahlung des
 Beitrags im Grundbuch aufgeführt. Im Falle einer Landumlegung verbleibt
 die Anmerkung für unbegrenzte Zeit, auf Grund des Verbots der Zerstücke lung gemäss Artikel 87 nachstehend.
@@ -1100,11 +1112,16 @@ Ein Alpbewirtschaftungsplan rechtfertigt sich namentlich:
 
 a)
 b)
-c)
 
 wenn dies für eine gute Alpbewirtschaftung erforderlich ist;
 wenn der Alpbetrieb oder Infrastrukturprojekte die Wasserqualität der
 Trinkwasserversorgung beeinträchtigen;
+
+19
+
+910.1
+c)
+
 wenn ein offenkundiger Koordinierungsbedarf, insbesondere bei der
 Bestimmung von Natur- und Landschaftsschutzzonen, festgestellt
 wird.
@@ -1113,9 +1130,6 @@ Die Gewährung von Kantonsbeiträgen kann von der Ausarbeitung eines
 solchen Planes abhängig gemacht werden.
 5
 
-19
-
-910.1
 6.2 Bodenverbesserungen
 Art. 60
 
@@ -1166,14 +1180,14 @@ Obligatorische Bodenverbesserungen
 Wenn es das öffentliche Interesse verlangt, kann der Staatsrat eine obligatorische Bodenverbesserung beschliessen.
 1
 
+20
+
+910.1
 Die Ausführung wird entweder einer Bodenverbesserungsgenossenschaft,
 deren Gründung von Amtes wegen angeordnet werden kann, oder einer
 Körperschaft des öffentlichen Rechts übertragen.
 2
 
-20
-
-910.1
 Art. 64
 
 Landumlegung
@@ -1211,24 +1225,21 @@ nach folgenden Grundsätzen behandelt:
 
 a)
 
-b)
-
-c)
-
-d)
-
 die für die Durchführung einer Gesamtmelioration erforderlichen Flächen werden in Form des entschädigungslosen prozentualen
 Abzuges auf den Wert der in das Unternehmen einbezogenen Grundstücke erworben. Für bedeutende Arbeiten, die im öffentlichen Interesse liegen, entspricht die Entschädigung dem Verkehrswert;
-die Ansprüche, welche nicht 20 Prozent des Durchschnittsanspruches
-erreichen, können von der Verkehrswertentschädigung ausgeschlossen werden;
+b) * die Ansprüche, welche nicht 20 Prozent des Durchschnittsanspruches
+erreichen, können gegen Verkehrswertentschädigung ausgeschlossen werden;
+c)
 können einem Eigentümer bei der Neuzuteilung seine abgetretenen
 Flächen und Werte nicht ersetzt werden, so werden Mehr- oder Minderzuteilungen zum Verkehrswert abgerechnet;
-die Dienstbarkeiten sind aufzuheben, den neuen Gegebenheiten entsprechend anzupassen oder neu zu begründen. Bei Landumlegungen, mit Inbesitznahme der neuen Parzellen, werden alle Dienstbarkeiten des alten Zustandes aufgehoben, mit Ausnahme von übertragenen oder neuen Lasten und Dienstbarkeiten;
 21
 
 910.1
+d)
+
 e)
 
+die Dienstbarkeiten sind aufzuheben, den neuen Gegebenheiten entsprechend anzupassen oder neu zu begründen. Bei Landumlegungen, mit Inbesitznahme der neuen Parzellen, werden alle Dienstbarkeiten des alten Zustandes aufgehoben, mit Ausnahme von übertragenen oder neuen Lasten und Dienstbarkeiten;
 während der Ausarbeitung des neuen Zustandes darf ohne Zustimmung des Departements keine Eigentumsübertragung vorgenommen
 und ins Grundbuch eingetragen werden.
 
@@ -1266,6 +1277,9 @@ Die Nachbarn haben gegen Entschädigung die erforderlichen Arbeiten zur
 Ausführung des Werkes zu dulden.
 3
 
+22
+
+910.1
 Art. 69
 
 Änderungen
@@ -1274,9 +1288,6 @@ Von der Eintragung der Anmerkung Bodenverbesserung bis zum Inkrafttreten des neu
 Tatsachen und Rechten vorgenommen werden.
 1
 
-22
-
-910.1
 Art. 70
 
 Ausführungskommission
@@ -1304,7 +1315,7 @@ von Gesetzes wegen ab Genehmigung des neuen Zustandes.
 6.3 Bodenverbesserungsgenossenschaft
 Art. 72
 
-Definition und Gründung
+Definition *
 
 Eine Bodenverbesserungsgenossenschaft ist eine öffentlich-rechtliche
 Körperschaft, welche gegenüber ihren Mitgliedern im erforderlichen Masse
@@ -1312,7 +1323,8 @@ hoheitliche Befugnisse ausüben kann, um geplante Verbesserungswerke zu
 verwirklichen.
 1
 
-Die Gründung einer Genossenschaft und die Ausführung des Werkes werden mit Flächenmehr des betroffenen Gebietes beschlossen.
+Die Ausführung des Werkes wird mit dem Flächenmehr des betroffenen
+Gebietes beschlossen. *
 2
 
 Die an der Beschlussfassung nicht mitwirkenden Grundeigentümer gelten
@@ -1325,12 +1337,15 @@ Mitglieder.
 
 Art. 73
 
-Statuten der Genossenschaft
+Gründung und Statuten der Genossenschaft *
 
 Die Gründungsversammlung genehmigt die Statuten der Genossenschaft,
 deren Mindestinhalt vom Departement festgelegt wird.
 1
 
+23
+
+910.1
 Die Statuten und deren Änderungen müssen nach Anhörung der betroffenen Gemeinden vom Staatsrat genehmigt werden.
 2
 
@@ -1340,9 +1355,7 @@ Die Genehmigung der Statuten verleiht der Genossenschaft öffentlichrechtlichen 
 4
 
 Nicht genehmigte Statuten und Änderungen sind nichtig.
-23
 
-910.1
 Art. 74
 
 Organe
@@ -1391,12 +1404,12 @@ Werden weitere Werke von der Standortgemeinde übernommen, erfolgt
 dies im Einvernehmen mit den Eigentümern und in der Regel ohne Entschädigung.
 2
 
-Die Beteiligung der betroffenen Eigentümer an der Finanzierung der Werke wird dennoch berücksichtigt.
-3
-
 24
 
 910.1
+Die Beteiligung der betroffenen Eigentümer an der Finanzierung der Werke wird dennoch berücksichtigt.
+3
+
 Art. 79
 
 Auflösung der Genossenschaft
@@ -1483,7 +1496,8 @@ Art. 85
 
 Kosten im Falle der Nichtausführung
 
-Der Kanton übernimmt die Kosten der Vorstudien, falls eine Genossenschaftsgründung nicht zustande kommt.
+Der Kanton übernimmt die Kosten der Vorstudien, falls die Genossenschaftsgründung nicht zustande kommt oder die Projektumsetzung nicht
+möglich ist. *
 1
 
 Art. 86
@@ -1638,13 +1652,9 @@ Der Kanton ist für die Verwaltung und für die Auszahlung der vom Bund finanzie
 Das Departement erlässt die erforderlichen Ausführungsbestimmungen.
 
 910.1
-Art. 94
+Art. 94 *
 
-Verwaltungsentscheide
-
-Wenn die Eintragung des Pfandrechts, die der Sicherstellung des Darlehens dient, aufgrund eines Verwaltungsentscheides gefordert wird, kann
-die zuständige Behörde eine Gebühr erheben.
-1
+…
 
 7 Bildung, Beratung, Forschung und Entwicklung
 Art. 95
@@ -1688,9 +1698,6 @@ die der Zielerreichung dieses Gesetzes dienen.
 
 Das Departement erlässt die Ausführungsbestimmungen.
 
-29
-
-910.1
 8 Verschiedene Bestimmungen
 Art. 98
 
@@ -1699,6 +1706,9 @@ Landwirtschaftliche Pacht
 Die Nachkommen des Verpächters, die einen Landwirtschaftsbetrieb selber bewirtschaften wollen und dafür geeignet sind, haben ein Vorpachtrecht.
 1
 
+29
+
+910.1
 Ein Vorpachtrecht an benachbarten Alpweiden wird für Landwirte in Bergregionen eingeführt.
 2
 
@@ -1751,13 +1761,13 @@ Die Gemeinden sind verpflichtet, die erforderlichen Daten zu liefern, deren
 Genauigkeit zu überprüfen und zu gewährleisten.
 2
 
-30
-
-910.1
 3
+
+30
 
 Der Staatsrat kann regionale Verantwortliche ernennen.
 
+910.1
 9 Rechtsmittel, Verwaltungsmassnahmen und
 Strafbestimmungen
 9.1 Rechtsmittel
@@ -1794,6 +1804,16 @@ kann weder Einsprache noch Beschwerde bei der kantonalen Rekurskommission für d
 
 Eine Beschwerde ans Kantonsgericht ist zulässig.
 
+Art. 105a * Entscheide im Bereich der Ringkuhkämpfe
+Gegen Entscheide im Bereich der Ringkuhkämpfe kann bei der kantonalen Rekurskommission für den Bereich Landwirtschaft und Landumlegungen weder Einsprache noch Beschwerde erhoben werden.
+1
+
+Sie werden gemäss den Statuten des Schweizerischen Eringerviehzuchtverbands schiedsrichterlich geregelt.
+2
+
+31
+
+910.1
 Art. 106
 
 Aufschiebende Wirkung
@@ -1804,9 +1824,6 @@ Ausser in ausdrücklich erwähnten Fällen haben Einsprache und Beschwerde an di
 Wenn ein Fall es rechtfertigt, kann die zuständige Behörde die aufschiebende Wirkung entziehen.
 2
 
-31
-
-910.1
 Art. 107
 
 Verfahren
@@ -1835,6 +1852,8 @@ j)
 k)
 l)
 
+32
+
 Verwarnung;
 Entzug von Anerkennung oder Bewilligung;
 Deklassierung der Ware;
@@ -1848,6 +1867,7 @@ Ersatzvornahme auf Kosten des Zuwiderhandelnden;
 Beschlagnahme;
 Ordnungsbusse in Höhe des Betrags der unrechtmässig vermarkteten Produkte oder der zu Unrecht bezogenen Beiträge oder des aufgrund falscher Angaben erzielten Gewinns.
 
+910.1
 Art. 109
 
 Übertretungen
@@ -1859,11 +1879,8 @@ oder Anzeige mit Gefängnis oder Busse bis zu 100'000 Franken bestraft.
 
 2
 
-32
-
 Der Versuch und die Mittäterschaft sind strafbar.
 
-910.1
 Art. 110
 
 Juristische Personen und Personengemeinschaften
@@ -1910,12 +1927,12 @@ Der Staat und die Gemeinden können im Strafverfahren Parteistellung
 einnehmen.
 2
 
-Die Berufung ans Kantonsgericht ist durch die Strafprozessordnung geregelt.
-3
-
 33
 
 910.1
+Die Berufung ans Kantonsgericht ist durch die Strafprozessordnung geregelt.
+3
+
 10 Schlussbestimmungen
 10.1 Vollzug
 Art. 112
@@ -1962,13 +1979,13 @@ Das Departement greift zu Ersatzmassnahmen, wenn die Behörden oder
 die zuständigen Organe ihren Aufgaben nicht nachkommen.
 1
 
-2
-
 34
+
+910.1
+2
 
 Es kann die Kosten diesen Behörden oder Organen überbinden.
 
-910.1
 10.2 Übergangs- und Aufhebungsbestimmungen
 Art. 116
 
@@ -2026,20 +2043,178 @@ Erstfassung
 12.05.2016
 12.05.2016
 12.05.2016
+08.06.2017
 
 01.06.2016
 01.06.2016
 01.06.2016
+01.11.2017
 
 Art. 31 Abs. 4
 Art. 114 Abs. 1
 Art. 114 Abs. 3
+Art. 15 Abs. 5
 
 geändert
 geändert
 eingefügt
+geändert
+
+08.06.2017
+
+01.11.2017
+
+Art. 16 Abs. 3
+
+geändert
+
+08.06.2017
+
+01.11.2017
+
+Art. 25 Abs. 2
+
+geändert
+
+08.06.2017
+
+01.11.2017
+
+Art. 45
+
+Titel geändert
+
+08.06.2017
+
+01.11.2017
+
+Art. 45 Abs. 1
+
+geändert
+
+08.06.2017
+
+01.11.2017
+
+Art. 45 Abs. 2
+
+eingefügt
+
+08.06.2017
+
+01.11.2017
+
+Art. 45 Abs. 3
+
+eingefügt
+
+08.06.2017
+
+01.11.2017
+
+Art. 45 Abs. 4
+
+eingefügt
+
+08.06.2017
+
+01.11.2017
+
+Art. 45 Abs. 5
+
+eingefügt
+
+08.06.2017
+
+01.11.2017
+
+Art. 45 Abs. 6
+
+eingefügt
+
+08.06.2017
+
+01.11.2017
+
+Art. 46
+
+aufgehoben
+
+08.06.2017
+
+01.11.2017
+
+Art. 48 Abs. 1
+
+eingefügt
+
+08.06.2017
+
+01.11.2017
+
+Art. 55 Abs. 1
+
+geändert
+
+08.06.2017
+
+01.11.2017
+
+Art. 66 Abs. 1, b)
+
+geändert
+
+08.06.2017
+
+01.11.2017
+
+Art. 72
+
+Titel geändert
+
+08.06.2017
+
+01.11.2017
+
+Art. 72 Abs. 2
+
+geändert
+
+08.06.2017
+
+01.11.2017
+
+Art. 73
+
+Titel geändert
+
+08.06.2017
+
+01.11.2017
+
+Art. 85 Abs. 1
+
+geändert
+
+08.06.2017
+
+01.11.2017
+
+Art. 94
+
+aufgehoben
+
+08.06.2017
+
+01.11.2017
+
+Art. 105a
+
+eingefügt
 
 36
+
+bis
 
 Quelle Publikation
 BO/Abl. 10/2007,
@@ -2047,6 +2222,46 @@ BO/Abl. 10/2007,
 BO/Abl. 24/2016
 BO/Abl. 24/2016
 BO/Abl. 24/2016
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
 
 910.1
 
@@ -2063,26 +2278,228 @@ Inkrafttreten
 Änderung
 Erstfassung
 
+Art. 15 Abs. 5
+
+08.06.2017
+
+01.11.2017
+
+geändert
+
+Art. 16 Abs. 3
+
+08.06.2017
+
+01.11.2017
+
+geändert
+
+Art. 25 Abs. 2
+
+08.06.2017
+
+01.11.2017
+
+geändert
+
 Art. 31 Abs. 4
+Art. 45
+
+12.05.2016
+08.06.2017
+
+01.06.2016
+01.11.2017
+
+geändert
+Titel geändert
+
+Art. 45 Abs. 1
+
+08.06.2017
+
+01.11.2017
+
+geändert
+
+Art. 45 Abs. 2
+
+08.06.2017
+
+01.11.2017
+
+eingefügt
+
+Art. 45 Abs. 3
+
+08.06.2017
+
+01.11.2017
+
+eingefügt
+
+Art. 45 Abs. 4
+
+08.06.2017
+
+01.11.2017
+
+eingefügt
+
+Art. 45 Abs. 5
+
+08.06.2017
+
+01.11.2017
+
+eingefügt
+
+Art. 45 Abs. 6
+
+08.06.2017
+
+01.11.2017
+
+eingefügt
+
+Art. 46
+
+08.06.2017
+
+01.11.2017
+
+aufgehoben
+
+Art. 48 Abs. 1
+
+08.06.2017
+
+01.11.2017
+
+eingefügt
+
+Art. 55 Abs. 1
+
+08.06.2017
+
+01.11.2017
+
+geändert
+
+Art. 66 Abs. 1, b)
+
+08.06.2017
+
+01.11.2017
+
+geändert
+
+Art. 72
+
+08.06.2017
+
+01.11.2017
+
+Titel geändert
+
+Art. 72 Abs. 2
+
+08.06.2017
+
+01.11.2017
+
+geändert
+
+Art. 73
+
+08.06.2017
+
+01.11.2017
+
+Titel geändert
+
+Art. 85 Abs. 1
+
+08.06.2017
+
+01.11.2017
+
+geändert
+
+Art. 94
+
+08.06.2017
+
+01.11.2017
+
+aufgehoben
+
+Art. 105a
+
+08.06.2017
+
+01.11.2017
+
+eingefügt
+
 Art. 114 Abs. 1
 Art. 114 Abs. 3
 
 12.05.2016
 12.05.2016
-12.05.2016
 
 01.06.2016
 01.06.2016
-01.06.2016
 
-geändert
 geändert
 eingefügt
+
+bis
 
 Quelle Publikation
 BO/Abl. 10/2007,
 26/2007
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
 BO/Abl. 24/2016
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
 BO/Abl. 24/2016
 BO/Abl. 24/2016
 

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "910.1"
 title: "Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes"
 lang: "fr"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/96120/fr"
+version: "2017-11-01"
+source: "https://www.lexfind.ch/tolv/96122/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18971"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur l'agriculture et le développement rural
 (Loi sur l'agriculture, LcAgr)
-du 08.02.2007 (état 01.06.2016)
+du 08.02.2007 (état 01.11.2017)
 
 Le Grand Conseil du canton du Valais
 vu l'article 104 de la Constitution fédérale;
@@ -379,7 +379,7 @@ de celui qui livre la récolte à un acquéreur établi hors canton.
 
 5
 
-L'état de propriété au 31 décembre de l'année de taxation fait foi.
+L'état de propriété au 31 décembre de l'année de production fait foi. *
 
 Art. 16
 
@@ -408,9 +408,9 @@ ou transformés,
 2.3. de 15 à 30 centimes par kilo de fromage commercialisé.
 
 Pour les producteurs nouvellement assujettis au sens de l'article 15 alinéa
-2, la redevance est prélevée à la production et au commerce selon les
+3, la redevance est prélevée à la production et au commerce selon les
 mêmes principes. Elle ne dépasse pas au total quatre pour cent du prix de
-commercialisation.
+commercialisation. *
 3
 
 Art. 17
@@ -554,7 +554,7 @@ que dans l'aire vinicole et la plantation de vignes destinées à la production
 de raisins de table en dehors de cette aire.
 1
 
-Le Conseil d'Etat peut prévoir des règles spécifiques pour certains cépages dévolus aux raisains de table.
+Le Conseil d'Etat peut prévoir des règles spécifiques pour certains cépages dévolus aux raisins de table. *
 2
 
 9
@@ -880,30 +880,43 @@ revus, affinés et homologués peuvent bénéficier de l'appellation Grand Cru.
 5 Surveillance, entretien des cultures et zones de protection
 Art. 45
 
-Mesures de lutte cantonales
+Organismes nuisibles *
+
+Par organisme nuisible, on entend les maladies, ravageurs, plantes envahissantes ou tous les autres organismes qui constituent un danger sanitaire
+potentiel pour les cultures. *
+1
+
+Tout exploitant et, à défaut, le propriétaire, est tenu de prendre en temps
+utile des mesures préventives ou de lutte appropriées contre les orga nismes nuisibles aux cultures pour préserver l'état sanitaire des parcelles
+voisines. *
+2
 
 Le Département peut, par voie de décision publiée dans le Bulletin officiel,
-élargir la lutte obligatoire à des organismes ne figurant pas sur la liste fédérale.
-1
+élargir la lutte obligatoire à des organismes nuisibles ne figurant pas sur les
+listes fédérales. *
+3
 
-Art. 46
+Avec l'accord du Département et lorsque l'intérêt général l'exige, la commune peut imposer par règlement des méthodes préventives ou de lutte
+pour combattre un organisme nuisible. *
+4
 
-Nuisances, parasites et maladies
-
-Tout exploitant et, à défaut, le propriétaire, est tenu de procéder en temps
-utile à des traitements appropriés contre les parasites et de prendre les
-mesures nécessaires pour détruire les végétaux nuisibles qui constituent
-un danger sanitaire pour les parcelles voisines.
-1
-
-Avec l'accord du Département et lorsque l'intérêt général l'exige, la commune peut imposer par règlement une méthode de lutte.
-2
+Toute exécution par substitution des mesures utiles, rendue nécessaire en
+application d'une décision entrée en force du Département, est mise en
+œuvre par la commune de situation de la parcelle et facturée aux contrevenants. *
+5
 
 Si le canton participe au financement des mesures, les communes
 concernées sont tenues d'y participer à hauteur maximale de la contribution
-cantonale.
-3
+cantonale. *
+6
 
+Art. 46 *
+
+…
+
+15
+
+910.1
 Art. 47
 
 Traçabilité du matériel végétal
@@ -912,9 +925,6 @@ Toute plantation avec du matériel végétal viticole et arboricole importé doi
 être annoncée au Département au plus tard le 30 juin qui suit la plantation.
 1
 
-15
-
-910.1
 Art. 48
 
 Terres en friche ou mal entretenues
@@ -923,6 +933,11 @@ Le Département prend les mesures utiles lorsque des parcelles en friche
 ou mal entretenues peuvent constituer un danger ou porter préjudice au
 voisinage.
 1
+
+Toute exécution par substitution des mesures utiles, rendue nécessaire
+en application d'une décision entrée en force du Département, est mise en
+œuvre par la commune de situation de la parcelle et facturée aux contrevenants. *
+1bis
 
 Tout exploitant peut demander au Département l'autorisation de les exploiter gratuitement lorsque l'intérêt public l'exige.
 2
@@ -956,6 +971,9 @@ Les communes peuvent, par décision publiée dans le Bulletin Officiel, prononce
 donnée.
 1
 
+16
+
+910.1
 6 Amélioration de structures
 6.1 Dispositions générales
 Art. 51
@@ -967,16 +985,6 @@ a)
 
 b)
 
-16
-
-Définitions
-
-les améliorations foncières, à savoir les ouvrages et installations de
-génie rural, la réorganisation de la propriété foncière, des rapports
-d'affermage et l'amélioration des conditions de production;
-les constructions et assainissements de bâtiments ruraux, les améliorations alpestres et l'amélioration des conditions de vie de la population paysanne;
-
-910.1
 c)
 
 d)
@@ -985,6 +993,10 @@ e)
 
 f)
 
+les améliorations foncières, à savoir les ouvrages et installations de
+génie rural, la réorganisation de la propriété foncière, des rapports
+d'affermage et l'amélioration des conditions de production;
+les constructions et assainissements de bâtiments ruraux, les améliorations alpestres et l'amélioration des conditions de vie de la population paysanne;
 la remise en état périodique et l'adaptation technique des ouvrages
 d'améliorations foncières, des constructions rurales et des infrastructures alpestres;
 les projets de développement régional, la promotion des produits indigènes et régionaux et les améliorations de toute structure en milieu
@@ -996,6 +1008,8 @@ bisses, murs en pierres sèches et bâtiments alpestres.
 
 Art. 52
 1
+
+Définitions
 
 Forme juridique de l'entreprise
 
@@ -1012,6 +1026,9 @@ des privés.
 Le Département peut conduire les procédures dans le cas des améliorations foncières non exclusivement liées à l'agriculture, tels que les remaniements parcellaires liés à la réalisation de grands chantiers.
 2
 
+17
+
+910.1
 Art. 53
 
 Enquête publique
@@ -1038,9 +1055,6 @@ toutes les approbations nécessaires à l'exécution des ouvrages bénéficiant
 de contributions.
 1
 
-17
-
-910.1
 Demeurent réservées les autorisations relevant de législations spéciales,
 notamment en matière de forêts, de pêche, de routes, d'environnement et
 de protection des eaux.
@@ -1060,7 +1074,7 @@ Art. 55
 Exonération de droits et d'émoluments
 
 Toutes les opérations rendues nécessaires pour l'exécution d'ouvrages
-d'amélioration de structures bénéficiant d'aides à l'investissement sont exonérées de tout droit de mutation et de tout émolument.
+d'amélioration de structures bénéficiant d'aides à l'investissement sont exonérées de tout droit de mutation et de tout émolument du registre foncier. *
 1
 
 Art. 56
@@ -1072,6 +1086,9 @@ d'approbation des projets et d'octroi des aides à l'investissement et exerce
 la haute surveillance sur l'exécution et l'entretien des ouvrages mis au bénéfice de contributions.
 1
 
+18
+
+910.1
 Art. 57
 
 Mention au registre foncier
@@ -1098,9 +1115,6 @@ Les propriétaires d'immeubles, d'ouvrages et d'installations ayant bénéficié
 Le Département statue sur le raccordement et fixe, au besoin, une rétribution équitable.
 2
 
-18
-
-910.1
 Art. 59
 
 Plans
@@ -1130,11 +1144,15 @@ Un plan d'exploitation d'alpage se justifie notamment:
 a)
 b)
 
-c)
-
 lorsqu'une bonne gestion de l'alpage le requiert;
 lorsque l'exploitation alpestre ou des projets d'infrastructures entrent
 en conflit avec la qualité des eaux souterraines utilisées pour l'approvisionnement en eau potable;
+
+19
+
+910.1
+c)
+
 lorsqu'un besoin de coordination manifeste est constaté, notamment
 lors de la détermination de périmètres de protection de la nature et du
 paysage.
@@ -1159,9 +1177,6 @@ b)
 démontrer la faisabilité du projet sous les angles technique et économique;
 déterminer le périmètre de l'oeuvre.
 
-19
-
-910.1
 Art. 61
 
 Périmètre
@@ -1195,6 +1210,9 @@ Amélioration foncière obligatoire
 Lorsque l'intérêt public l'exige, le Conseil d'Etat peut décider d'une amélioration foncière obligatoire.
 1
 
+20
+
+910.1
 Les tâches d'exécution sont confiées soit à un syndicat d'améliorations
 foncières, dont la constitution peut être ordonnée d'office, soit à une collectivité de droit public.
 2
@@ -1214,9 +1232,6 @@ création ou l'amélioration du réseau des chemins, des installations d'irrigat
 Les remaniements parcellaires ne peuvent être exécutés que par un syndicat d'améliorations foncières.
 3
 
-20
-
-910.1
 Art. 65
 
 Remaniement parcellaire de gré à gré
@@ -1237,22 +1252,23 @@ Les restrictions à la propriété sont, dans le cadre de remaniements parcellai
 
 a)
 
-b)
-c)
-
-d)
-
-e)
-
 les terrains nécessaires à la réalisation d'un remaniement parcellaire
 intégral sont prélevés sur les propriétés comprises dans l'entreprise,
 sous forme d'un pourcentage de la valeur sans indemnisation. Pour
 les grands travaux d'intérêt public, l'indemnisation est due à la valeur
 vénale;
-les prétentions qui n'atteignent pas 20 pour cent de la prétention
+b) * les prétentions qui n'atteignent pas 20 pour cent de la prétention
 moyenne peuvent être éliminées à la valeur vénale;
+c)
 si le nouvel état ne permet pas d'attribuer à un propriétaire l'équivalent des surfaces et des valeurs qu'il cède, les différences en plus
 ou en moins seront compensées en argent à la valeur vénale;
+21
+
+910.1
+d)
+
+e)
+
 les servitudes sont abolies, adaptées à la nouvelle situation ou fixées
 de nouvelle façon. Lors de remaniements parcellaires, avec la prise
 de possession des nouvelles parcelles, toutes les servitudes de l'ancien état sont abolies, à l'exception des charges et servitudes reportées ou nouvelles;
@@ -1268,16 +1284,11 @@ foncière sont traitées selon la législation sur les expropriations, sous rés
 1
 
 a)
-
-lorsqu'une commission d'exécution a été nommée, elle est compétente pour taxer les immeubles;
-
-21
-
-910.1
 b)
 
 c)
 
+lorsqu'une commission d'exécution a été nommée, elle est compétente pour taxer les immeubles;
 les soldes des parcelles trop exigus pour être utilisés rationnellement
 ou nécessaires à la desserte de fonds voisins sont, dans toute la mesure du possible et dans le cadre du projet définitif, éliminés par
 réunion aux fonds contigus;
@@ -1301,6 +1312,9 @@ Les voisins sont tenus de supporter, moyennant indemnité, les travaux
 nécessaires à l'exécution de l'oeuvre.
 3
 
+22
+
+910.1
 Art. 69
 
 Modifications
@@ -1333,21 +1347,18 @@ Les modifications juridiques résultant de la nouvelle répartition s'opèrent
 de plein droit dès l'approbation du nouvel état.
 2
 
-22
-
-910.1
 6.3 Syndicat d'améliorations foncières
 Art. 72
 
-Définition et constitution
+Définition *
 
 Un syndicat d'améliorations foncières est une corporation de droit public,
 investie à l'égard de ses membres de la puissance publique dans la mesure
 requise pour réaliser l'oeuvre d'amélioration projetée.
 1
 
-La constitution du syndicat et la réalisation de l'oeuvre sont décidées à la
-majorité des surfaces de terrain comprises dans le périmètre concerné.
+La réalisation de l'œuvre est décidée à la majorité des surfaces de terrain
+comprises dans le périmètre concerné. *
 2
 
 3
@@ -1359,11 +1370,14 @@ Pour toutes les autres décisions, la majorité absolue des membres présents su
 
 Art. 73
 
-Statuts du syndicat
+Constitution et statuts du syndicat *
 
 L'assemblée constitutive approuve les statuts du syndicat, dont le Département définit le contenu minimal.
 1
 
+23
+
+910.1
 Les statuts et leurs modifications sont soumis à l'homologation du Conseil
 d'Etat, les communes concernées entendues.
 2
@@ -1401,9 +1415,7 @@ Art. 76
 Responsabilité
 
 La responsabilité du syndicat est limitée à sa fortune.
-23
 
-910.1
 Le Conseil d'Etat peut obliger le syndicat à conclure une assurance responsabilité civile, pour un montant qu'il détermine au moment de l'homologation des statuts.
 2
 
@@ -1427,6 +1439,9 @@ Lorsque d'autres ouvrages sont repris par la commune de situation, ils le
 sont avec l'accord des propriétaires et en principe sans indemnités.
 2
 
+24
+
+910.1
 Il sera toutefois tenu compte de la participation des propriétaires concernés au financement des ouvrages.
 3
 
@@ -1462,9 +1477,6 @@ Le syndicat d'entretien est régi par les mêmes dispositions qu'un syndicat
 ordinaire et jouit des mêmes prérogatives.
 4
 
-24
-
-910.1
 Art. 81
 
 Dispositions subsidiaires
@@ -1486,6 +1498,9 @@ sont applicables pour l'octroi des aides cantonales, même si la mesure ne
 fait l'objet d'aucune aide fédérale à l'investissement.
 2
 
+25
+
+910.1
 Art. 83
 
 Participation communale
@@ -1514,7 +1529,8 @@ Art. 85
 Frais en cas de non-exécution
 
 Le canton prend en charge les frais des études préliminaires dans les cas
-où le syndicat ne se constitue pas.
+où le syndicat ne se constitue pas et dans ceux où la mise en œuvre du
+projet n'est pas possible. *
 1
 
 Art. 86
@@ -1525,9 +1541,6 @@ L'acquéreur d'un bien-fonds compris dans le périmètre reprend envers le
 maître de l'oeuvre tous les droits et les obligations de l'ancien propriétaire.
 1
 
-25
-
-910.1
 En cas de transfert de propriété en cours d'exécution de l'oeuvre, la
 contribution est due par celui qui est propriétaire au moment de la mise à
 l'enquête publique du tableau de répartition.
@@ -1545,6 +1558,9 @@ Les immeubles, les ouvrages, les installations et les bâtiments ruraux et
 alpestres ayant fait l'objet d'un financement public ne doivent pas être utilisés à des fins autres qu'agricoles pendant les 20 ans qui suivent le versement du solde des contributions cantonales.
 1
 
+26
+
+910.1
 Les terrains ayant été compris dans le périmètre d'un remaniement parcellaire ne doivent pas être morcelés. Cette interdiction est d'une durée illimitée.
 2
 
@@ -1580,9 +1596,6 @@ S'il n'est pas donné suite aux injonctions, la restitution des contributions
 est exigée.
 3
 
-26
-
-910.1
 Art. 89
 
 Assurances
@@ -1607,13 +1620,17 @@ a)
 b)
 
 c)
-d)
 
 les conditions et charges imposées ne sont pas remplies;
 l'ouvrage n'est que partiellement exécuté, s'il est modifié dans son
 principe ou si les délais d'exécution ne sont pas respectés, et cela
 sans motif suffisant;
 l'ouvrage exécuté n'assure que partiellement ou plus du tout les fonctions qui ont motivé son subventionnement;
+27
+
+910.1
+d)
+
 un bâtiment détruit n'est pas reconstruit.
 
 Lorsque le Département exige le remboursement des contributions cantonales, il informe la commune de situation de l'ouvrage de son droit de demander le remboursement.
@@ -1647,9 +1664,6 @@ Cette hypothèque prime tous les autres droits de gage existant sur l'immeuble, 
 fiscale cantonale.
 2
 
-27
-
-910.1
 Les contributions cantonales et communales sont garanties à parité de
 rang.
 3
@@ -1671,15 +1685,13 @@ des crédits d'investissement financés par la Confédération.
 
 Le Département édicte les dispositions d'application nécessaires.
 
-Art. 94
+Art. 94 *
 
-Décision administrative
+28
 
-Lorsque l'inscription hypothécaire garantissant le prêt est requise sur la
-base d'une décision administrative, l'autorité compétente peut percevoir un
-émolument.
-1
+…
 
+910.1
 7 Formation, vulgarisation, recherche et développement
 Art. 95
 
@@ -1708,11 +1720,8 @@ Cette commission est l'organe consultatif du canton pour toutes les questions re
 
 3
 
-28
-
 Le Conseil d'Etat en règle la composition et l'organisation.
 
-910.1
 Art. 97
 
 Recherche et développement
@@ -1746,6 +1755,9 @@ Il peut adapter la valeur locative des alpages et droits de jouissance et de
 participation à ceux-ci lorsque cela est nécessaire à leur entretien.
 4
 
+29
+
+910.1
 Art. 99
 
 Patrimoine agricole
@@ -1778,9 +1790,6 @@ Le Conseil d'Etat peut fixer les conditions d'autorisation et réglementer
 l'organisation des combats de reines.
 1
 
-29
-
-910.1
 Art. 102
 
 Données agricoles
@@ -1807,6 +1816,9 @@ Toute décision prise en vertu de la législation agricole fédérale, de la pr�
 prévu, susceptible de réclamation.
 1
 
+30
+
+910.1
 Art. 104
 
 Recours
@@ -1828,11 +1840,17 @@ cantonale de recours en matière agricole et de remaniements parcellaires.
 
 2
 
-30
-
 Elles peuvent faire l'objet d'un recours auprès du Tribunal cantonal.
 
-910.1
+Art. 105a * Décisions liées aux combats de reines
+Les décisions relatives aux combats de reines ne sont susceptibles ni de
+réclamation ni de recours auprès de la Commission cantonale de recours
+en matière agricole et de remaniements parcellaires.
+1
+
+Elles sont traitées par la voie arbitrale conformément aux statuts de la Fédération suisse d'élevage de la race d'Hérens.
+2
+
 Art. 106
 
 Effet suspensif
@@ -1851,6 +1869,9 @@ Procédure
 Pour le surplus, la législation sur la procédure et la juridiction administra tives est applicable par analogie.
 1
 
+31
+
+910.1
 9.2 Mesures administratives et dispositions pénales
 Art. 108
 
@@ -1886,9 +1907,6 @@ le séquestre;
 l'amende disciplinaire à concurrence d'un montant équivalant aux recettes tirées des produits commercialisés illégalement ou aux contributions indûment perçues ou aux profits réalisés sur la base de
 fausses indications.
 
-31
-
-910.1
 Art. 109
 
 Contraventions
@@ -1910,6 +1928,9 @@ manière dans l'exercice d'une activité pour un tiers, les dispositions pénale
 sont applicables aux personnes physiques qui ont commis l'acte.
 1
 
+32
+
+910.1
 Le chef d'entreprise, l'employeur, le mandant ou le représenté qui, intentionnellement ou par négligence et en violation d'une obligation juridique,
 omet de prévenir une infraction commise par le subordonné, le mandataire
 ou le représentant ou d'en supprimer les effets, tombe sous le coup des
@@ -1942,11 +1963,8 @@ de la procédure pénale.
 
 3
 
-32
-
 L'appel au Tribunal cantonal est régi par le code de procédure pénale.
 
-910.1
 10 Dispositions finales
 10.1 Exécution
 Art. 112
@@ -1956,6 +1974,9 @@ Dispositions d'exécution
 
 Le Conseil d'Etat édicte les dispositions d'exécution de la présente loi.
 
+33
+
+910.1
 Art. 113
 
 Obligation de renseigner
@@ -1997,9 +2018,6 @@ les cas où les autorités ou les organes compétents négligent leurs tâches.
 Il peut mettre ses frais d'intervention à la charge de ces autorités ou organes.
 2
 
-33
-
-910.1
 10.2 Dispositions transitoires et abrogatoires
 Art. 116
 
@@ -2014,6 +2032,9 @@ Les plans du cadastre viticole et les secteurs d'encépagement existants
 doivent être revus et homologués d'ici au 31 décembre 2009.
 2
 
+34
+
+910.1
 Art. 117
 1
 
@@ -2036,7 +2057,7 @@ La présente loi est soumise au référendum facultatif.
 
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
-34
+35
 
 910.1
 
@@ -2060,19 +2081,175 @@ Acte législatif
 12.05.2016
 12.05.2016
 12.05.2016
+08.06.2017
 
 01.06.2016
 01.06.2016
 01.06.2016
+01.11.2017
 
 Art. 31 al. 4
 Art. 114 al. 1
 Art. 114 al. 3
+Art. 15 al. 5
 
 première
 version
 modifié
 modifié
+introduit
+modifié
+
+08.06.2017
+
+01.11.2017
+
+Art. 16 al. 3
+
+modifié
+
+08.06.2017
+
+01.11.2017
+
+Art. 25 al. 2
+
+modifié
+
+08.06.2017
+
+01.11.2017
+
+Art. 45
+
+titre modifié
+
+08.06.2017
+
+01.11.2017
+
+Art. 45 al. 1
+
+modifié
+
+08.06.2017
+
+01.11.2017
+
+Art. 45 al. 2
+
+introduit
+
+08.06.2017
+
+01.11.2017
+
+Art. 45 al. 3
+
+introduit
+
+08.06.2017
+
+01.11.2017
+
+Art. 45 al. 4
+
+introduit
+
+08.06.2017
+
+01.11.2017
+
+Art. 45 al. 5
+
+introduit
+
+08.06.2017
+
+01.11.2017
+
+Art. 45 al. 6
+
+introduit
+
+08.06.2017
+
+01.11.2017
+
+Art. 46
+
+abrogé
+
+08.06.2017
+
+01.11.2017
+
+Art. 48 al. 1
+
+introduit
+
+08.06.2017
+
+01.11.2017
+
+Art. 55 al. 1
+
+modifié
+
+08.06.2017
+
+01.11.2017
+
+Art. 66 al. 1, b)
+
+modifié
+
+08.06.2017
+
+01.11.2017
+
+Art. 72
+
+titre modifié
+
+08.06.2017
+
+01.11.2017
+
+Art. 72 al. 2
+
+modifié
+
+08.06.2017
+
+01.11.2017
+
+Art. 73
+
+titre modifié
+
+08.06.2017
+
+01.11.2017
+
+Art. 85 al. 1
+
+modifié
+
+08.06.2017
+
+01.11.2017
+
+Art. 94
+
+abrogé
+
+08.06.2017
+
+01.11.2017
+
+Art. 105a
+
 introduit
 
 BO/Abl. 10/2007,
@@ -2080,8 +2257,50 @@ BO/Abl. 10/2007,
 BO/Abl. 24/2016
 BO/Abl. 24/2016
 BO/Abl. 24/2016
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
 
-35
+36
+
+bis
 
 910.1
 
@@ -2098,32 +2317,233 @@ Entrée en
 vigueur
 01.07.2007
 
+Modification
+
+Source publication
+
+01.11.2017
+
+première
+version
+modifié
+
+01.11.2017
+
+modifié
+
+08.06.2017
+
+01.11.2017
+
+modifié
+
 Art. 31 al. 4
+Art. 45
+
+12.05.2016
+08.06.2017
+
+01.06.2016
+01.11.2017
+
+modifié
+titre modifié
+
+Art. 45 al. 1
+
+08.06.2017
+
+01.11.2017
+
+modifié
+
+Art. 45 al. 2
+
+08.06.2017
+
+01.11.2017
+
+introduit
+
+Art. 45 al. 3
+
+08.06.2017
+
+01.11.2017
+
+introduit
+
+Art. 45 al. 4
+
+08.06.2017
+
+01.11.2017
+
+introduit
+
+Art. 45 al. 5
+
+08.06.2017
+
+01.11.2017
+
+introduit
+
+Art. 45 al. 6
+
+08.06.2017
+
+01.11.2017
+
+introduit
+
+08.06.2017
+
+01.11.2017
+
+abrogé
+
+08.06.2017
+
+01.11.2017
+
+introduit
+
+Art. 55 al. 1
+
+08.06.2017
+
+01.11.2017
+
+modifié
+
+Art. 66 al. 1, b)
+
+08.06.2017
+
+01.11.2017
+
+modifié
+
+Art. 72
+
+08.06.2017
+
+01.11.2017
+
+titre modifié
+
+Art. 72 al. 2
+
+08.06.2017
+
+01.11.2017
+
+modifié
+
+Art. 73
+
+08.06.2017
+
+01.11.2017
+
+titre modifié
+
+Art. 85 al. 1
+
+08.06.2017
+
+01.11.2017
+
+modifié
+
+Art. 94
+
+08.06.2017
+
+01.11.2017
+
+abrogé
+
+Art. 105a
+
+08.06.2017
+
+01.11.2017
+
+introduit
+
 Art. 114 al. 1
 Art. 114 al. 3
 
 12.05.2016
 12.05.2016
-12.05.2016
 
 01.06.2016
 01.06.2016
-01.06.2016
 
-36
-
-Modification
-
-Source publication
-
-première
-version
-modifié
 modifié
 introduit
 
 BO/Abl. 10/2007,
 26/2007
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 24/2016
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
+BO/Abl. 26/2017,
+43/2017
 BO/Abl. 24/2016
 BO/Abl. 24/2016
-BO/Abl. 24/2016
+
+Art. 15 al. 5
+
+08.06.2017
+
+Art. 16 al. 3
+
+08.06.2017
+
+Art. 25 al. 2
+
+Art. 46
+Art. 48 al. 1
+
+bis
+
+37
