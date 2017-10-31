@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/13119/de"
+version: "2017-11-01"
+source: "https://www.lexfind.ch/tolv/13121/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Dekret
 zum Gesetz über die Organisation und die
 Geschäftsführung des Landrats (Geschäftsordnung des
 Landrats)
-Vom 21. November 1994 (Stand 1. Juli 2017)
+Vom 21. November 1994 (Stand 1. November 2017)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 70 Absatz 2 der Kantonsverfassung1),
 beschliesst:
@@ -1134,12 +1134,7 @@ Sachanträge haben die Annahme, Änderung oder Verwerfung einer Vorlage
 oder einzelner Teile einer Vorlage zum Gegenstand.
 2
 Sachanträge sind dem Landratspräsidium schriftlich einzureichen. *
-§ 79
-Budgetanträge
-1
-Anträge zum Voranschlag bezwecken:
-a.
-die Aufnahme einer neuen Ausgabe oder
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -1148,16 +1143,28 @@ GS 32.77
 
 131.1
 
-b.
-
-die Änderung oder Streichung einer im Entwurf des Voranschlags enthaltenen Ausgabe.
+§ 79
+Anträge zum Aufgaben- und Finanzplan *
+1
+Anträge zum Budget im Aufgaben- und Finanzplan (Budgetanträge) haben
+die Änderung oder Streichung eines Budgetkredits zum Gegenstand. *
+a. * …
+b. * …
 2
-Sie sind spätestens an der 2. ordentlichen Oktober-Landratssitzung einzureichen. Sofern nur eine ordentliche Oktober-Landratssitzung stattfindet, sind sie
-spätestens an der ersten November-Landratssitzung einzureichen. Sie können
-an der Sitzung, an der sie dem Landrat bekanntgegeben werden, mündlich begründet werden. *
+Anträge zu den darauffolgenden 3 Jahren des Aufgaben- und Finanzplans
+(AFP-Anträge) haben die Aufnahme, Änderung oder Streichung von weiteren
+Elementen des Aufgaben- und Finanzplans zum Gegenstand. *
 3
-Regierungsrat und Finanzkommission haben bei der Beratung des Voranschlags dazu Stellung zu nehmen. Weitergehende Anträge zum Voranschlag
-können nicht mehr gestellt werden.
+…*
+§ 79a * Verfahren
+1
+Anträge zum Aufgaben- und Finanzplan sind spätestens an der 2. ordentlichen Oktober-Landratssitzung einzureichen. Sofern nur 1 ordentliche OktoberLandratssitzung stattfindet, sind sie spätestens an der 1. November-Landratssitzung einzureichen.
+2
+Sie können an der Sitzung, an der sie dem Landrat bekanntgegeben werden,
+mündlich begründet werden.
+3
+Der Regierungsrat und die Finanzkommission nehmen bei der Beratung des
+Aufgaben- und Finanzplans zu den Anträgen Stellung.
 § 80
 Ordnungsanträge
 1
@@ -1183,13 +1190,6 @@ Jedes Ratsmitglied kann eine persönliche Erklärung abgeben, um Angriffe auf
 seine Person zurückzuweisen.
 2
 Die Fraktionen können Erklärungen zu bestimmten Vorkommnissen abgeben.
-§ 82
-Schluss der Beratung
-1
-Das Landratspräsidium schliesst die Beratung, wenn die Rednerliste erschöpft ist. *
-2
-Schluss der Beratung kann auf Antrag beschlossen werden, sofern die Vertreter oder Vertreterinnen der Fraktionen gesprochen haben und alle Anträge
-begründet sind.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1199,6 +1199,13 @@ GS 32.77
 
 131.1
 
+§ 82
+Schluss der Beratung
+1
+Das Landratspräsidium schliesst die Beratung, wenn die Rednerliste erschöpft ist. *
+2
+Schluss der Beratung kann auf Antrag beschlossen werden, sofern die Vertreter oder Vertreterinnen der Fraktionen gesprochen haben und alle Anträge
+begründet sind.
 § 83
 Protokoll der Landratssitzungen
 1
@@ -1237,13 +1244,6 @@ Abstimmungsergebnis und Abstimmungsverhalten werden in Form einer Namensliste im
 6
 Durch Handerheben wird abgestimmt:
 a. * In besonderen Fällen auf Anordnung des Landratspräsidiums;
-b. * wenn die elektronische Abstimmungsanlage ihren Dienst versagt.
-7
-In den Fällen gemäss Absatz 6 stellt das Landratspräsidium fest, ob das Mehr
-unzweifelhaft ist oder ob die Stimmen gezählt werden müssen. Jedes Ratsmitglied kann die Zählung verlangen. *
-8
-Das Landratspräsidium kann mitstimmen und gibt bei Stimmengleichheit den
-Stichentscheid. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -1252,6 +1252,13 @@ GS 32.77
 
 131.1
 
+b. * wenn die elektronische Abstimmungsanlage ihren Dienst versagt.
+7
+In den Fällen gemäss Absatz 6 stellt das Landratspräsidium fest, ob das Mehr
+unzweifelhaft ist oder ob die Stimmen gezählt werden müssen. Jedes Ratsmitglied kann die Zählung verlangen. *
+8
+Das Landratspräsidium kann mitstimmen und gibt bei Stimmengleichheit den
+Stichentscheid. *
 § 86 *
 Abstimmungen mit Namensliste
 1
@@ -1290,14 +1297,7 @@ Erreichen mehr Personen, als zu wählen sind, das absolute Mehr, so sind
 jene mit der höheren Stimmenzahl gewählt. Ergeben sich wegen gleicher Stimmenzahl überzählige Gewählte, so findet ein 2. Wahlgang statt, bei dem das
 relative Mehr gilt. Ergibt sich erneut Stimmengleichheit, so entscheidet das
 vom Landratspräsidium gezogene Los. *
-4
-Erreichen weniger Personen, als zu wählen sind, das absolute Mehr, so findet
-ein 2. Wahlgang statt, bei dem das relative Mehr gilt. Ergibt sich dabei Stimmengleichheit, so entscheidet das vom Landratspräsidium gezogene Los. *
-5.5 Medien
-§ 90
-Unterstützung der Medien
-1
-Der Landrat und seine Organe unterstützen die Medien bei der Berichterstattung über die Tätigkeit des Landrates.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -1306,12 +1306,21 @@ GS 32.77
 
 131.1
 
+Erreichen weniger Personen, als zu wählen sind, das absolute Mehr, so findet
+ein 2. Wahlgang statt, bei dem das relative Mehr gilt. Ergibt sich dabei Stimmengleichheit, so entscheidet das vom Landratspräsidium gezogene Los. *
+4
+
+5.5 Medien
+§ 90
+Unterstützung der Medien
+1
+Der Landrat und seine Organe unterstützen die Medien bei der Berichterstattung über die Tätigkeit des Landrates.
+2
 Zur Ausübung ihrer Tätigkeit stehen den Medien die Pressetribüne und
 Arbeitsräume zur Verfügung. *
 a. * …
 b. * …
 c. * …
-2
 
 6 Schlussbestimmungen
 § 91
@@ -3182,6 +3191,86 @@ Inhalt geändert
 
 GS 2016.041
 
+01.06.2017
+
+01.11.2017
+
+§ 79
+
+Titel geändert
+
+GS 2017.058
+
+01.06.2017
+
+01.11.2017
+
+§ 79 Abs. 1
+
+geändert
+
+GS 2017.058
+
+01.06.2017
+
+01.11.2017
+
+§ 79 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2017.058
+
+01.06.2017
+
+01.11.2017
+
+§ 79 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2017.058
+
+01.06.2017
+
+01.11.2017
+
+§ 79 Abs. 2
+
+geändert
+
+GS 2017.058
+
+01.06.2017
+
+01.11.2017
+
+§ 79 Abs. 3
+
+aufgehoben
+
+GS 2017.058
+
+01.06.2017
+
+01.11.2017
+
+§ 79a
+
+eingefügt
+
+GS 2017.058
+
+01.06.2017
+
+01.11.2017
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.058
+
 15.06.2017
 
 01.07.2017
@@ -3362,6 +3451,23 @@ geändert
 
 GS 2017.035
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+31
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 15.06.2017
 
 01.07.2017
@@ -3441,23 +3547,6 @@ GS 2017.035
 geändert
 
 GS 2017.035
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-31
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 15.06.2017
 
@@ -5356,6 +5445,46 @@ geändert
 
 GS 2017.035
 
+§ 79
+
+01.06.2017
+
+01.11.2017
+
+Titel geändert
+
+GS 2017.058
+
+§ 79 Abs. 1
+
+01.06.2017
+
+01.11.2017
+
+geändert
+
+GS 2017.058
+
+§ 79 Abs. 1, lit. a.
+
+01.06.2017
+
+01.11.2017
+
+aufgehoben
+
+GS 2017.058
+
+§ 79 Abs. 1, lit. b.
+
+01.06.2017
+
+01.11.2017
+
+aufgehoben
+
+GS 2017.058
+
 § 79 Abs. 2
 
 02.05.2002
@@ -5365,6 +5494,36 @@ GS 2017.035
 geändert
 
 GS 34.521
+
+§ 79 Abs. 2
+
+01.06.2017
+
+01.11.2017
+
+geändert
+
+GS 2017.058
+
+§ 79 Abs. 3
+
+01.06.2017
+
+01.11.2017
+
+aufgehoben
+
+GS 2017.058
+
+§ 79a
+
+01.06.2017
+
+01.11.2017
+
+eingefügt
+
+GS 2017.058
 
 § 80 Abs. 1, lit. dbis.
 
@@ -5586,6 +5745,23 @@ geändert
 
 GS 2014.100
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+37
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 89 Abs. 3
 
 10.04.2014
@@ -5656,23 +5832,6 @@ geändert
 
 GS 2014.100
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-37
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 91 Abs. 2
 
 10.04.2014
@@ -5709,11 +5868,10 @@ Anhang 1
 
 01.07.2015
 
-Name und Inhalt geän-
+Name und Inhalt geändert
 
 GS 2014.100
 
-dert
 Anhang 1
 
 12.02.2015
@@ -5756,6 +5914,16 @@ GS 2016.041
 
 Anhang 1
 
+01.06.2017
+
+01.11.2017
+
+Inhalt geändert
+
+GS 2017.058
+
+Anhang 1
+
 15.06.2017
 
 01.07.2017
@@ -5772,15 +5940,33 @@ Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats
 (Geschäftsordnung des Landrats)
 
 2
+15.02.2007
+
+36.26
+
+01.07.2007
+
+SGS-Nr.
+
+131.1
+
+16.02.2006
+
+35.900
+
+01.04.2006
+
+GS-Nr.
+
+32.77
+
 01.12.2005
 
 35.762
 
 01.01.2006
 
-SGS-Nr.
-
-131.1
+Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
 
 23.09.2004
 
@@ -5790,9 +5976,7 @@ SGS-Nr.
 
 LRV 2004/080
 
-GS-Nr.
-
-32.77
+In Kraft seit
 
 02.05.2002
 
@@ -5802,8 +5986,6 @@ GS-Nr.
 
 LRV 2002/058
 
-Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
-
 07.02.2002
 
 34.514
@@ -5811,8 +5993,6 @@ Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
 01.07.2002
 
 LRV 2001/295
-
-In Kraft seit
 
 20.09.2001
 
@@ -5846,6 +6026,15 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+01.06.2017
+
+2017.058
+
+01.11.2017
+
+LRV 2015-435 bzw. 2014-348, §§ 79
+und 79a
 
 15.06.2017
 
@@ -5964,17 +6153,5 @@ mit Finanzkontrollgesetz
 36.263
 
 01.01.2008
-
-15.02.2007
-
-36.26
-
-01.07.2007
-
-16.02.2006
-
-35.900
-
-01.04.2006
 
 LRV 2007/021
