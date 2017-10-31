@@ -5,172 +5,100 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/625"
 title: "Loi fédérale du 19 mars 2004 sur l'aide monétaire internationale (Loi sur l'aide monétaire, LAMO)"
 short: "LAMO"
 lang: "fr"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/625/20041001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-625-20041001-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/625/20171101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-625-20171101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur l’aide monétaire internationale
-
 941.13
+
+Loi fédérale<br>sur l’aide monétaire internationale
 
 (Loi sur l’aide monétaire, LAMO)
-du 19 mars 2004 (Etat le 21 septembre 2004)
+
+du 19 mars 2004 (Etat le 1<sup>er</sup> novembre 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 54, al. 1, et 99 de la Constitution1,
-vu le message du Conseil fédéral du 21 mai 20032,
+
+vu les art. 54, al. 1, et 99 de la Constitution[^1],<br>vu le message du Conseil fédéral du 21 mai 2003[^2],
+
 arrête:
-Art. 1
 
-Principe
+###### Art. 1 Principe
 
-1 Afin de maintenir et de promouvoir la stabilité des relations monétaires et financiè-
+<sup>1</sup> Afin de maintenir et de promouvoir la stabilité des relations monétaires et financières internationales, la Confédération peut, dans le cadre des crédits autorisés, fournir une aide monétaire à des organisations internationales, à des Etats ou à des groupes d’Etats.
 
-res internationales, la Confédération peut, dans le cadre des crédits autorisés, fournir
-une aide monétaire à des organisations internationales, à des Etats ou à des groupes
-d’Etats.
-2 L’aide monétaire peut être octroyée sous la forme de prêts, de garanties ou de
+<sup>2</sup> L’aide monétaire peut être octroyée sous la forme de prêts, de garanties ou de contributions à fonds perdu.
 
-contributions à fonds perdu.
-Art. 2
+###### Art. 2 Aide monétaire en cas de perturbation du système monétaire international
 
-Aide monétaire en cas de perturbation du système monétaire
-international
+<sup>1</sup> La Confédération peut participer à des actions d’aide multilatérales visant à prévenir ou à corriger des perturbations graves du système monétaire international.
 
-1 La Confédération peut participer à des actions d’aide multilatérales visant à préve-
+<sup>2</sup> …[^3]
 
-nir ou à corriger des perturbations graves du système monétaire international.
-2 Les prestations accordées à cette fin ne doivent pas être liées à l’acquisition de
+<sup>3</sup> La durée maximale des prêts ou des garanties est, en règle générale, de dix ans.[^4]
 
-biens ou de services suisses.
-3 La durée maximale des prêts ou des garanties est de sept ans.
+###### Art. 3 Participations spéciales dans le cadre du Fonds monétaire international
 
-Art. 3
+La Confédération peut participer, notamment en faveur d’Etats à faible revenu, à des fonds spéciaux et à d’autres instruments du Fonds monétaire international.
 
-Participations spéciales dans le cadre du Fonds monétaire
-international
+###### Art. 4 Aide monétaire en faveur d’Etats déterminés
 
-La Confédération peut participer, notamment en faveur d’Etats à faible revenu, à des
-fonds spéciaux et à d’autres instruments du Fonds monétaire international.
-Art. 4
+<sup>1</sup> La Confédération peut accorder à un Etat une aide monétaire à court ou à moyen terme, si cet Etat collabore de manière particulièrement étroite avec la Suisse en matière de politique monétaire et économique.
 
-Aide monétaire en faveur d’Etats déterminés
+<sup>2</sup> Elle peut accorder à un Etat une aide monétaire dans le cadre d’actions de soutien à moyen ou à long terme, qui font l’objet d’une coordination internationale.
 
-1 La Confédération peut accorder à un Etat une aide monétaire à court ou à moyen
+<sup>3</sup> Les prestations sont accordées en premier lieu à des Etats à revenu faible ou moyen, qui doivent procéder à des ajustements structurels ou à un renforcement de leurs positions extérieures.
 
-terme, si cet Etat collabore de manière particulièrement étroite avec la Suisse en
-matière de politique monétaire et économique.
+###### Art. 5 Compétences du Conseil fédéral
 
-RO 2004 4177
-1
-RS 101
-2
-FF 2003 4306
+<sup>1</sup>
 
-1
+Lorsque les conditions d’une aide monétaire sont remplies, le Conseil fédéral est habilité à:
 
-941.13
+- a. accorder des prêts dans les limites des crédits autorisés, s’engager à fournir des garanties et verser des contributions à fonds perdu;
+- b. conclure, à cet effet, des accords avec des organisations internationales, des Etats ou des groupes d’Etats.
 
-Commerce
+<sup>2</sup> Le Conseil fédéral peut autoriser la Banque nationale suisse (BNS) à conclure les accords pour autant qu’elle accorde les prêts ou les garanties.
 
-2 Elle peut accorder à un Etat une aide monétaire dans le cadre d’actions de soutien à
+###### Art. 6[^5] Participation de la BNS
 
-moyen ou à long terme, qui font l’objet d’une coordination internationale.
-3 Les prestations sont accordées en premier lieu à des Etats à revenu faible ou
+<sup>1</sup> Aux fins de l’art. 2, al. 1, le Conseil fédéral peut charger la BNS d’accorder un prêt ou une garantie.
 
-moyen, qui doivent procéder à des ajustements structurels ou à un renforcement de
-leurs positions extérieures.
-Art. 5
+<sup>2</sup> Il peut demander à la BNS de procéder à l’octroi de prêts selon l’art. 3. Dans ce cas, il attend d’avoir obtenu l’assentiment de la BNS avant de demander un crédit d’engagement au sens de l’art. 8, al. 2, à l’Assemblée fédérale.
 
-Compétences du Conseil fédéral
+<sup>3</sup> Lorsque les conditions d’une aide monétaire au sens de l’art. 4 sont remplies, le Conseil fédéral peut demander à la BNS de procéder à l’octroi d’un prêt ou d’une garantie.
 
-1 Lorsque les conditions d’une aide monétaire sont remplies, le Conseil fédéral est
+<sup>4</sup> La Confédération garantit à la BNS l’exécution dans les délais convenus des accords que celle-ci a conclus.
 
-habilité à:
-a.
+###### Art. 7 Coordination
 
-accorder des prêts dans les limites des crédits autorisés, s’engager à fournir
-des garanties et verser des contributions à fonds perdu;
+Le Conseil fédéral coordonne, d’entente avec la BNS, la préparation et la mise en œuvre des mesures d’aide monétaire.
 
-b.
+###### Art. 8 Financement
 
-conclure, à cet effet, des accords avec des organisations internationales, des
-Etats ou des groupes d’Etats.
+<sup>1</sup> L’Assemblée fédérale accorde, par un arrêté fédéral simple, un crédit-cadre pour des aides au sens des art. 2 et 4. Les prêts remboursés et les garanties échues sans pertes peuvent être reportés à compte nouveau.
 
-2 Le Conseil fédéral peut autoriser la Banque nationale suisse (BNS) à conclure les
+<sup>2</sup> Pour des participations au sens de l’art. 3, un crédit d’engagement doit être obtenu conformément à l’art. 21 de la loi du 7 octobre 2005 sur les finances[^6].[^7]
 
-accords pour autant qu’elle accorde les prêts ou les garanties.
-Art. 6
+###### Art. 9 Abrogation du droit en vigueur
 
-Participation de la BNS
+L’arrêté fédéral du 20 mars 1975 sur la collaboration de la Suisse à des mesures monétaires internationales[^8] est abrogé.
 
-1 Le Conseil fédéral peut, lorsque les conditions d’une aide monétaire au sens de
+###### Art. 10 Référendum et entrée en vigueur
 
-l’art. 2 sont remplies, charger la BNS d’accorder le prêt ou la garantie.
-2 Il peut demander à la BNS de procéder à l’octroi de prêts au sens de l’art. 3. Dans
+<sup>1</sup> La présente loi est sujette au référendum.
 
-ce cas, il attend d’avoir obtenu l’assentiment de la BNS avant de demander un crédit
-d’engagement au sens de l’art. 8, al. 2, à l’Assemblée fédérale.
-3 La
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Confédération garantit à la BNS l’exécution dans les délais convenus des
-accords que celle-ci a conclus.
-Art. 7
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2004[^9]
 
-Coordination
-
-Le Conseil fédéral coordonne, d’entente avec la BNS, la préparation et la mise en
-œuvre des mesures d’aide monétaire.
-Art. 8
-
-Financement
-
-1 L’Assemblée fédérale accorde, par un arrêté fédéral simple, un crédit-cadre pour
-
-des aides au sens des art. 2 et 4. Les prêts remboursés et les garanties échues sans
-pertes peuvent être reportés à compte nouveau.
-2 Un crédit d’engagement doit être requis pour toute participation au sens de l’art. 3,
-
-conformément à l’art. 25 de la loi fédérale du 6 octobre 1989 sur les finances de la
-Confédération3.
-
-3
-
-2
-
-RS 611.0
-
-Aide monétaire internationale
-
-Art. 9
-
-941.13
-
-Abrogation du droit en vigueur
-
-L’arrêté fédéral du 20 mars 1975 sur la collaboration de la Suisse à des mesures
-monétaires internationales4 est abrogé.
-Art. 10
-
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er octobre 20045
-
-4
-5
-
-[RO 1975 1293, 1980 325, 1985 1036, 1995 3658, 1999 2889]
-ACF du 9 sept. 2004 (RO 2004 4179).
-
-3
-
-941.13
-
-4
-
-Commerce
+[^1]: RS 101
+[^2]: FF 2003 4306
+[^3]: Abrogé par le ch. I de la LF du 16 juin 2017, avec effet au 1er nov. 2017 (RO 2017 5567; FF 2016 7813).
+[^4]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5567; FF 2016 7813).
+[^5]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5567; FF 2016 7813).
+[^6]: RS 611.0
+[^7]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5567; FF 2016 7813).
+[^8]: [RO 1975 1293, 1980 325, 1985 1036, 1995 3658, 1999 2889]
+[^9]: ACF du 9 sept. 2004

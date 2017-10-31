@@ -5,171 +5,100 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/625"
 title: "Bundesgesetz vom 19. März 2004 über die internationale Währungshilfe (Währungshilfegesetz, WHG)"
 short: "WHG"
 lang: "de"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/625/20041001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-625-20041001-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/625/20171101/de/xml/fedlex-data-admin-ch-eli-cc-2004-625-20171101-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die internationale Währungshilfe
-
 941.13
+
+Bundesgesetz<br>über die internationale Währungshilfe
 
 (Währungshilfegesetz, WHG)
-vom 19. März 2004 (Stand am 21. September 2004)
+
+vom 19. März 2004 (Stand am 1. November 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 54 Absatz 1 und 99 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 21. Mai 20032,
+
+gestützt auf die Artikel 54 Absatz 1 und 99 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 21. Mai 2003[^2],
+
 beschliesst:
-Art. 1
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-1 Um die Stabilität der internationalen Währungs- und Finanzbeziehungen zu erhal-
+<sup>1</sup> Um die Stabilität der internationalen Währungs- und Finanzbeziehungen zu erhalten und zu fördern, kann der Bund im Rahmen der bewilligten Kredite internationalen Organisationen, einzelnen Staaten und Staatengruppen Währungshilfe leisten.
 
-ten und zu fördern, kann der Bund im Rahmen der bewilligten Kredite internationalen Organisationen, einzelnen Staaten und Staatengruppen Währungshilfe leisten.
-2 Die
+<sup>2</sup> Die Währungshilfe kann in Form von Darlehen, Garantieverpflichtungen und À‑fonds-perdu-Beiträgen geleistet werden.
 
-Währungshilfe kann in Form von Darlehen, Garantieverpflichtungen und
-À-fonds-perdu-Beiträgen geleistet werden.
-Art. 2
+###### Art. 2 Währungshilfe bei Störungen des internationalen Währungssystems
 
-Währungshilfe bei Störungen des internationalen Währungssystems
+<sup>1</sup> Der Bund kann an multilateralen Hilfsaktionen zur Verhütung oder Behebung ernsthafter Störungen des internationalen Währungssystems mitwirken.
 
-1 Der Bund kann an multilateralen Hilfsaktionen zur Verhütung oder Behebung
+<sup>2</sup> …[^3]
 
-ernsthafter Störungen des internationalen Währungssystems mitwirken.
-2 Die
+<sup>3</sup> Die maximale Laufzeit von Darlehen oder Garantieverpflichtungen beträgt in der Regel zehn Jahre.[^4]
 
-zu diesem Zweck gewährten Leistungen dürfen nicht an die Bezüge von
-schweizerischen Gütern oder Dienstleistungen gebunden werden.
+###### Art. 3 Besondere Beteiligungen im Rahmen des Internationalen <br>Währungsfonds
 
-3 Die Laufzeit von Darlehen oder Garantieverpflichtungen beträgt höchstens sie-
+Der Bund kann sich, insbesondere zu Gunsten einkommensschwacher Staaten, an Spezialfonds und anderen Einrichtungen des Internationalen Währungsfonds beteiligen.
 
-ben Jahre.
-Art. 3
+###### Art. 4 Währungshilfe zu Gunsten einzelner Staaten
 
-Besondere Beteiligungen im Rahmen des Internationalen
-Währungsfonds
+<sup>1</sup> Der Bund kann einem einzelnen Staat kurz- oder mittelfristige Währungshilfe leisten, wenn dieser Staat im Bereich der Währungs- und Wirtschaftspolitik besonders eng mit der Schweiz zusammenarbeitet.
 
-Der Bund kann sich, insbesondere zu Gunsten einkommensschwacher Staaten, an
-Spezialfonds und anderen Einrichtungen des Internationalen Währungsfonds beteiligen.
-Art. 4
+<sup>2</sup> Er kann einem einzelnen Staat auch im Rahmen mittel- oder längerfristiger, international koordinierter Stützungsaktionen Währungshilfe leisten.
 
-Währungshilfe zu Gunsten einzelner Staaten
+<sup>3</sup> Die Leistungen sollen in erster Linie Staaten mit mittlerem und tiefem Einkommen zugute kommen, die unter aussenwirtschaftlichem oder strukturellem Anpassungsdruck stehen.
 
-1 Der Bund kann einem einzelnen Staat kurz- oder mittelfristige Währungshilfe
+###### Art. 5 Befugnisse des Bundesrates
 
-leisten, wenn dieser Staat im Bereich der Währungs- und Wirtschaftspolitik besonders eng mit der Schweiz zusammenarbeitet.
+<sup>1</sup>
 
-AS 2004 4177
-1
-SR 101
-2
-BBl 2003 4775
+Sind die Voraussetzungen einer Währungshilfe erfüllt, so ist der Bundesrat ermächtigt:
 
-1
+- a. im Rahmen der bewilligten Kredite Darlehen zu gewähren, Garantieverpflichtungen einzugehen und À-fonds-perdu-Beiträge zu leisten;
+- b. mit internationalen Organisationen, einzelnen Staaten und Staatengruppen entsprechende Vereinbarungen abzuschliessen.
 
-941.13
+<sup>2</sup> Der Bundesrat kann die Schweizerische Nationalbank (SNB) zum Abschluss der Vereinbarungen ermächtigen, sofern sie die Darlehen und Garantien gewährt.
 
-Handel
+###### Art. 6[^5] Mitwirkung der SNB
 
-2 Er kann einem einzelnen Staat auch im Rahmen mittel- oder längerfristiger, inter-
+<sup>1</sup> Im Fall von Artikel 2 Absatz 1 kann der Bundesrat die SNB mit der Darlehens- oder Garantiegewährung beauftragen.
 
-national koordinierter Stützungsaktionen Währungshilfe leisten.
-3 Die Leistungen sollen in erster Linie Staaten mit mittlerem und tiefem Einkommen
+<sup>2</sup> Er kann der SNB den Antrag stellen, die Darlehensgewährung nach Artikel 3 zu übernehmen. Stellt er einen solchen Antrag, so unterbreitet er der Bundesversammlung das Verpflichtungskreditbegehren nach Artikel 8 Absatz 2 erst, wenn er die Zustimmung der SNB erhalten hat.
 
-zugute kommen, die unter aussenwirtschaftlichem oder strukturellem Anpassungsdruck stehen.
-Art. 5
+<sup>3</sup> Sind die Voraussetzungen einer Währungshilfe nach Artikel 4 erfüllt, so kann der Bundesrat der SNB den Antrag stellen, die Darlehens- oder Garantiegewährung zu übernehmen.
 
-Befugnisse des Bundesrates
+<sup>4</sup> Der Bund garantiert der SNB die fristgerechte Erfüllung der von ihr abgeschlossenen Vereinbarungen.
 
-1 Sind
+###### Art. 7 Koordination
 
-die Voraussetzungen einer Währungshilfe erfüllt, so ist der Bundesrat
-ermächtigt:
-a.
+Der Bundesrat koordiniert in enger Absprache mit der SNB die Vorbereitung und Durchführung der Währungshilfemassnahmen.
 
-im Rahmen der bewilligten Kredite Darlehen zu gewähren, Garantieverpflichtungen einzugehen und À-fonds-perdu-Beiträge zu leisten;
+###### Art. 8 Finanzierung
 
-b.
+<sup>1</sup> Die Bundesversammlung bewilligt für Hilfeleistungen nach den Artikeln 2 und 4 mit einfachem Bundesbeschluss einen Rahmenkredit. Zurückfliessende Darlehen und verlustfrei erloschene Garantien dürfen wieder angerechnet werden.
 
-mit internationalen Organisationen, einzelnen Staaten und Staatengruppen
-entsprechende Vereinbarungen abzuschliessen.
+<sup>2</sup> Für Beteiligungen nach Artikel 3 ist nach Massgabe von Artikel 21 des Finanzhaushaltgesetzes vom 7. Oktober 2005[^6] ein Verpflichtungskredit einzuholen.[^7]
 
-2 Der Bundesrat kann die Schweizerische Nationalbank (SNB) zum Abschluss der
+###### Art. 9 Aufhebung bisherigen Rechts
 
-Vereinbarungen ermächtigen, sofern sie die Darlehen und Garantien gewährt.
-Art. 6
+Der Bundesbeschluss vom 20. März 1975[^8] über die Mitwirkung der Schweiz an internationalen Währungsmassnahmen wird aufgehoben.
 
-Mitwirkung der SNB
+###### Art. 10 Referendum und Inkrafttreten
 
-1 Sind die Voraussetzungen einer Währungshilfe nach Artikel 2 erfüllt, so kann der
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Bundesrat die SNB mit der Darlehens- oder Garantiegewährung beauftragen.
-2 Er kann der SNB den Antrag stellen, die Darlehensgewährung nach Artikel 3 zu
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-übernehmen. Stellt er einen solchen Antrag, so unterbreitet er der Bundesversammlung das Verpflichtungskreditbegehren nach Artikel 8 Absatz 2 erst, wenn er die
-Zustimmung der SNB erhalten hat.
-3 Der Bund garantiert der SNB die fristgerechte Erfüllung der von ihr abgeschlosse-
+Datum des Inkrafttretens: 1. Oktober 2004[^9]
 
-nen Vereinbarungen.
-Art. 7
-
-Koordination
-
-Der Bundesrat koordiniert in enger Absprache mit der SNB die Vorbereitung und
-Durchführung der Währungshilfemassnahmen.
-Art. 8
-
-Finanzierung
-
-1 Die Bundesversammlung bewilligt für Hilfeleistungen nach den Artikeln 2 und 4
-
-mit einfachem Bundesbeschluss einen Rahmenkredit. Zurückfliessende Darlehen
-und verlustfrei erloschene Garantien dürfen wieder angerechnet werden.
-2 Für
-
-jede Beteiligung nach Artikel 3 muss nach Massgabe von Artikel 25 des
-Finanzhaushaltgesetzes vom 6. Oktober 19893 ein besonderer Verpflichtungskredit
-eingeholt werden.
-
-3
-
-2
-
-SR 611.0
-
-Währungshilfegesetz
-
-Art. 9
-
-941.13
-
-Aufhebung bisherigen Rechts
-
-Der Bundesbeschluss vom 20. März 19754 über die Mitwirkung der Schweiz an
-internationalen Währungsmassnahmen wird aufgehoben.
-Art. 10
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Oktober 20045
-
-4
-5
-
-[AS 1975 1293, 1980 325, 1985 1036, 1995 3658, 1999 2889]
-BRB vom 9. Sept. 2004 (AS 2004 4179)
-
-3
-
-941.13
-
-4
-
-Handel
+[^1]: SR 101
+[^2]: BBl 2003 4775
+[^3]: Aufgehoben durch Ziff. I des BG vom 16. Juni 2017, mit Wirkung seit 1. Nov. 2017 (AS 2017 5567; BBl 2016 8049).
+[^4]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5567; BBl 2016 8049).
+[^5]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5567; BBl 2016 8049).
+[^6]: SR 611.0
+[^7]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5567; BBl 2016 8049).
+[^8]: [AS 1975 1293, 1980 325, 1985 1036, 1995 3658, 1999 2889]
+[^9]: BRB vom 9. Sept. 2004
