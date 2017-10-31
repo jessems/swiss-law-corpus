@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.901"
 title: "Verordnung über das Prostitutionsgewerbe"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/133478/de"
+version: "2017-11-01"
+source: "https://www.lexfind.ch/tolv/133481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23789"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Prostitutionsgewerbe (PGV)
-vom 05.12.2012 (Stand 01.04.2013)
+vom 05.12.2012 (Stand 01.11.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 19 und 25 des Gesetzes vom 7. Juni 2012 über das Prostitutionsgewerbe (PGG)1),
@@ -47,14 +47,7 @@ f
 
 Vor- und Nachname, Geschlecht, Geburtsdatum, Heimatort bzw. Staatsangehörigkeit sowie Wohnadresse,
 gut leserliche Farbkopie eines amtlichen Identitätsausweises,
-bei Ausländerinnen und Ausländern zusätzlich eine amtliche Bescheinigung
-über
-die
-Aufenthaltsregelung
-(z.B.
-Kopie
-der
-Aufenthaltsbewilligung),
+bei Ausländerinnen und Ausländern zusätzlich eine amtliche Bescheinigung über die Aufenthaltsregelung (z.B. Kopie der Aufenthaltsbewilligung),
 Handlungsfähigkeitszeugnis
 Strafregisterauszug,
 Betreibungsregisterauszug über die letzten fünf Jahre.
@@ -185,13 +178,15 @@ Die Bewilligungsinhaberin oder der Bewilligungsinhaber sorgt insbesondere
 dafür, dass
 a
 b
-c
+c*
+d*
 
 die Räumlichkeiten, das Mobiliar und das Bettzeug regelmässig gereinigt
 werden,
 die die Prostitution ausübenden Personen über eine angemessene Raumfläche und Sanitäranlagen mit Duschmöglichkeit verfügen,
-den die Prostitution ausübenden Personen Präservative unentgeltlich
-oder höchstens zum Ankaufspreis zur Verfügung gestellt werden.
+den die Prostitution ausübenden Personen Präservative und wasserlösliche Gleitmittel kostenlos zur Verfügung gestellt werden,
+geeignetes Informationsmaterial zur Verhütung von HIV/Aids und anderen
+sexuell übertragbaren Krankheiten gut sichtbar, mehrsprachig und kostenlos im Betrieb zugänglich ist.
 
 Art. 8
 Kommission für das Prostitutionsgewerbe
@@ -199,34 +194,31 @@ Kommission für das Prostitutionsgewerbe
 Die Kommission für das Prostitutionsgewerbe (KOPG) ist ein beratendes Fachorgan des Kantons und der Gemeinden.
 2
 
-Sie setzt sich zusammen aus Vertreterinnen und Vertretern
-
 a
 b
 c
-d
-e
-f
+1)
 
+Sie setzt sich zusammen aus Vertreterinnen und Vertretern
 der Kantonspolizei,
 der Staatsanwaltschaft,
 der Regierungsstatthalterämter,
-des Amts für Migration und Personenstand,
-der Gesundheits- und Fürsorgedirektion,
-der Arbeitsmarktbehörde der Volkswirtschaftsdirektion,
-
-1)
-
 BSG 860.1
 
 5
 
 935.901
 
+d
+e
+f
 g
 h
 3
 
+des Amts für Migration und Personenstand,
+der Gesundheits- und Fürsorgedirektion,
+der Arbeitsmarktbehörde der Volkswirtschaftsdirektion,
 der vom Prostitutionsgewerbe betroffenen Gemeinden,
 der Leistungserbringer gemäss Artikel 58 Absatz 2 SHG.
 Sie
@@ -275,7 +267,6 @@ vom 19. Februar 1986 (KDSG)1) für den Datenschutz.
 
 Die Auskunfts- und Einsichtsrechte richten sich nach den Bestimmungen der
 Datenschutzgesetzgebung.
-
 1)
 
 BSG 152.04
@@ -318,18 +309,28 @@ Der Staatsschreiber: Nuspliger
 Änderungstabelle - nach Beschluss
 Beschluss
 05.12.2012
+30.08.2017
+30.08.2017
 
 Inkrafttreten
 01.04.2013
+01.11.2017
+01.11.2017
 
 Element
 Erlass
+Art. 7 Abs. 1, c
+Art. 7 Abs. 1, d
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 BAG-Fundstelle
 13-7
+17-043
+17-043
 
 935.901
 
@@ -338,15 +339,25 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 7 Abs. 1, c
+Art. 7 Abs. 1, d
 
 Beschluss
 05.12.2012
+30.08.2017
+30.08.2017
 
 Inkrafttreten
 01.04.2013
+01.11.2017
+01.11.2017
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 BAG-Fundstelle
 13-7
+17-043
+17-043
