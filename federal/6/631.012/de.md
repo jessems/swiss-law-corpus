@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20171001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20171001-de-pdf-a.pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20171101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20171101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Oktober 2017)
+vom 4. April 2007 (Stand am 1. November 2017)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -766,11 +766,11 @@ brutto
 —.10
 
 Fassung gemäss Ziff. I der V des EFD vom 16. März 2016 (AS 2016 1093). Bereinigt
-gemäss Ziff. I der V des EFD vom 12. Aug. 2016 (AS 2016 2947), der OZD vom
-20. Okt. 2016 (AS 2016 3569), des EFD vom 28. Okt. 2016 (AS 2016 4031), vom
-28. Okt. 2016 (AS 2016 4033), der OZD vom 11. Nov. 2016 (AS 2016 4035), vom
-24. Mai 2017 (AS 2017 3233), vom 21. Juni 2017 (AS 2017 3573) und des EFD vom
-11. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4889).
+gemäss Ziff. I der V des EFD vom 12. Aug. 2016 (AS 2016 2947), vom 28. Okt. 2016
+(AS 2016 4031), vom 28. Okt. 2016 (AS 2016 4033), der OZD vom 11. Nov. 2016
+(AS 2016 4035), vom 24. Mai 2017 (AS 2017 3233), vom 21. Juni 2017 (AS 2017 3573),
+des EFD vom 11. Aug. 2017 (AS 2017 4889) und der OZD vom 23. Okt. 2017, in Kraft
+seit 1. Nov. 2017 (AS 2017 5585).
 
 631.012
 
@@ -1231,10 +1231,10 @@ brutto
 
 frei
 1.50
-6.50
-6.50
+6.––
+6.––
 9.––
-6.50
+6.––
 20.—
 20.—
 20.—
@@ -1414,7 +1414,7 @@ brutto
 40.—
 —.35
 10.—
-12.60
+12.––
 
 15
 
