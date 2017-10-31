@@ -4,8 +4,8 @@ sr: "0.232.112.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2810_2810_2810"
 title: "Règlement d'exécution commun du 18 janvier 1996 de l'Arrangement de Madrid concernant l'enregistrement international des marques et au protocole relatif à cet arrangement (avec barème et instr.)"
 lang: "fr"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2810_2810_2810/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2810_2810_2810-20170701-fr-pdf-a.pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2810_2810_2810/20171101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2810_2810_2810-20171101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ relatif à cet arrangement
 Adopté par l’Assemblée de l’Union de Madrid le 18 janvier 1996
 Entré en vigueur le 1er avril 1996
 
-(Etat le 1er juillet 2017)
+(Etat le 1er novembre 2017)
 
 Liste des règles1
 Chapitre 1: Dispositions générales
@@ -86,10 +86,12 @@ est issu ou de l’enregistrement de base
 Règle 23 Division ou fusion des demandes de base, des enregistrements qui en
 sont issus ou des enregistrements de base
 Chapitre 5: Désignations postérieures; modifications
+Règle 23bis Communications des Offices des parties contracctantes désignées envoyées par l’intermédiaire du Bureau international
 Règle 24 Désignation postérieure à l’enregistrement international
-Règle 25 Demande d’inscription
+Règle 25 Demande d’inscription d’une modification; demande d’inscription d’une
+radiation
 Règle 26 Irrégularités dans les demandes d’inscription en vertu de la règle 25
-Règle 27 Inscription et notification relatives à la rèble 25; fusion
+Règle 27 Inscription et notification relatives à la règle 25; fusion
 d’enregistrements internationaux; déclaration selon laquelle un changement de titulaire ou une limitation est sans effet
 Règle 28 Rectifications apportées au registre international
 Chapitre 6: Renouvellements
@@ -103,14 +105,19 @@ Chapitre 8: Émoluments et taxes
 Règle 34 Montants et paiement des émoluments et taxes
 Règle 35 Monnaie de paiement
 Règle 36 Exemption de taxes
-Règle 37 Répartition des émoluments supplémentaires et des compléments
-d’émoluments
-Règle 38 Inscription du montant des taxes individuelles au crédit des parties contractantes intéressées
+
 2
 
 Enregistrement international des marques. R d’ex. commun
 
+Règle 37
+Règle 38
+
 0.232.112.21
+
+Répartition des émoluments supplémentaires et des compléments
+d’émoluments
+Inscription du montant des taxes individuelles au crédit des parties contractantes intéressées
 
 Chapitre 9: Dispositions diverses
 Règle 39 Continuation des effets des enregistrements internationaux dans certains
@@ -152,10 +159,6 @@ le cas;
 viii)5 «demande internationale relevant exclusivement de l’Arrangement6»
 s’entend d’une demande internationale dont l’Office d’origine est l’Office
 – d’un Etat lié par l’Arrangement mais non par le Protocole7, ou
-– d’un Etat lié à la fois par l’Arrangement et par le Protocole, lorsque
-seuls des Etats sont désignés dans la demande internationale et que tous
-les Etats désignés sont liés par l’Arrangement mais non par le Protocole;
-
 2
 3
 4
@@ -175,8 +178,13 @@ RS 0.232.112.4
 3
 
 0.232.112.21
+–
 
 Propriété industrielle
+
+d’un Etat lié à la fois par l’Arrangement et par le Protocole, lorsque
+seuls des Etats sont désignés dans la demande internationale et que tous
+les Etats désignés sont liés par l’Arrangement mais non par le Protocole;
 
 ix)8 «demande internationale relevant exclusivement du Protocole» s’entend
 d’une demande internationale dont l’Office d’origine est l’Office
@@ -207,7 +215,6 @@ telle extension inscrite au registre international;
 xvi) «partie contractante désignée» s’entend d’une partie contractante pour laquelle a été demandée l’extension de la protection («extension territoriale»)
 visée à l’art. 3ter.1) ou 2) de l’Arrangement ou l’art. 3ter.1) ou 2) du Protocole, selon le cas, ou à l’égard de laquelle une telle extension a été inscrite
 au registre international;
-
 8
 9
 
@@ -426,29 +433,32 @@ déposant ou titulaire a un mandataire, ainsi que le nom et l’adresse du manda
 est la date à laquelle le Bureau international a reçu la demande internationale, la désignation postérieure, la demande ou la communication distincte
 dans laquelle le mandataire est constitué.
 
-b)
-
-Le Bureau international notifie l’inscription visée au sous-alinéa a) à la fois
-au déposant ou titulaire et au mandataire. Lorsque la constitution de mandataire a été faite dans une communication distincte présentée par l’intermédiaire d’un Office, le Bureau international notifie aussi l’inscription à cet Office.
-
-5) [Effets de la constitution d’un mandataire]
-a)
+b)27 Le Bureau international notifie l’inscription visée au sous-al. a) à la fois au
+déposant ou titulaire et, dans ce dernier cas, aux Offices des parties contractantes désignées, ainsi qu’au mandataire. Lorsque la constitution de mandataire a été faite dans une communication distincte présentée par
+l’intermédiaire d’un Office, le Bureau international notifie aussi l’inscription
+à cet Office.
 
 25
 26
+27
 
 8
-
-Sauf disposition expresse contraire du présent règlement d’exécution, la signature d’un mandataire inscrit selon l’al. 4)a) remplace la signature du déposant ou titulaire.
 
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006, en
 vigueur depuis le 1er avr. 2007 (RO 2009 279).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
+vigueur depuis le 1er nov. 2017 (RO 2017 7187).
 
 Enregistrement international des marques. R d’ex. commun
 
 0.232.112.21
+
+5) [Effets de la constitution d’un mandataire]
+a)
+
+Sauf disposition expresse contraire du présent règlement d’exécution, la signature d’un mandataire inscrit selon l’al. 4)a) remplace la signature du déposant ou titulaire.
 
 b)
 
@@ -497,15 +507,19 @@ six mois qui précèdent la date de la notification.
 e)
 
 Dès l’instant où la date de prise d’effet de la radiation est connue, le Bureau
-international notifie la radiation et la date à laquelle elle prend effet au mandataire dont l’inscription a été radiée, au déposant ou titulaire et, si la constitution du mandataire a été présentée par l’intermédiaire d’un Office, à cet
-Office.
+international notifie la radiation et la date à laquelle elle prend effet au mandataire dont l’inscription a été radiée, au déposant ou titulaire et, si la cons-
 
 9
 
 0.232.112.21
-Règle 4
 
 Propriété industrielle
+
+titution du mandataire a été présentée par l’intermédiaire d’un Office, à cet
+Office.
+f)28 Les radiations à la demande du titulaire ou du mandataire du titulaire sont
+également notifiées aux Offices des parties contractantes désignées.
+Règle 4
 
 Calcul des délais
 
@@ -532,18 +546,28 @@ Dans tous les cas où le Bureau international communique un délai, il indique l
 Règle 5
 
 Perturbations dans le service postal et dans les entreprises
-d’acheminement du courrier27
+d’acheminement du courrier29
 
 1) [Communications envoyées par l’intermédiaire d’un service postal]
 L’inobservation, par une partie intéressée, d’un délai pour une communication
 adressée au Bureau international et expédiée par l’intermédiaire d’un service postal
+28
+29
+
+10
+
+Introduite par la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en vigueur
+depuis le 1er nov. 2017 (RO 2017 7187).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 14 oct. 2015, en
+vigueur depuis le 1er avr. 2016 (RO 2017 3519).
+
+Enregistrement international des marques. R d’ex. commun
+
+0.232.112.21
+
 est excusée si la partie intéressée apporte la preuve, d’une façon satisfaisante pour le
 Bureau international, que
 i)
-
-27
-
-10
 
 la communication a été expédiée au moins cinq jours avant l’expiration du
 délai ou, lorsque le service postal a été interrompu lors de l’un quelconque
@@ -551,14 +575,8 @@ des dix jours qui ont précédé la date d’expiration du délai pour raison de
 guerre, de révolution, de désordre civil, de grève, de calamité naturelle ou
 d’autres raisons semblables, la communication a été expédiée au plus tard
 cinq jours après la reprise du service postal, que
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 14 oct. 2015, en
-vigueur depuis le 1er avr. 2016 (RO 2017 3519).
-
-Enregistrement international des marques. R d’ex. commun
 
 ii)
-
-0.232.112.21
 
 l’expédition de la communication a été effectuée par le service postal sous
 pli recommandé ou que les données relatives à l’expédition ont été enregistrées par le service postal au moment de l’expédition, et que,
@@ -592,18 +610,9 @@ adressée au Bureau international et envoyée par voie électronique est excusé
 partie intéressée apporte la preuve, d’une façon satisfaisante pour le Bureau international, que le délai n’a pas été respecté en raison de défaillances dans la communication électronique avec le Bureau international, ou concernant la localité de la partie
 intéressée en raison de circonstances extraordinaires indépendantes de la volonté de
 la partie intéressée, et que la communication a été effectuée au plus tard cinq jours
-après la reprise du service de communication électronique.28
-4) [Limites à l’excuse]
-L’inobservation d’un délai n’est excusée en vertu de la présente règle que si la
-preuve visée à l’al. 1), 2) ou 3) et la communication ou, le cas échéant, un double de
-celle-ci, sont reçus par le Bureau international au plus tard six mois après
-l’expiration du délai.29
+après la reprise du service de communication électronique.30
+30
 
-28
-29
-
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 14 oct. 2015, en
-vigueur depuis le 1er avr. 2016 (RO 2017 3519).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 14 oct. 2015, en
 vigueur depuis le 1er avr. 2016 (RO 2017 3519).
 
@@ -613,12 +622,17 @@ vigueur depuis le 1er avr. 2016 (RO 2017 3519).
 
 Propriété industrielle
 
+4) [Limites à l’excuse]
+L’inobservation d’un délai n’est excusée en vertu de la présente règle que si la
+preuve visée à l’al. 1), 2) ou 3) et la communication ou, le cas échéant, un double de
+celle-ci, sont reçus par le Bureau international au plus tard six mois après
+l’expiration du délai.31
 5) [Demande internationale et désignation postérieure]
 Lorsque le Bureau international reçoit une demande internationale ou une désignation postérieure après le délai de deux mois visé à l’art. 3.4) de l’Arrangement, à
 l’art. 3.4) du Protocole et à la règle 24.6)b), et que l’Office concerné indique que la
 réception tardive résulte de circonstances visées à l’al. 1), 2) ou 3), l’al. 1), 2) ou 3)
-et l’al. 4) s’appliquent.30
-Règle 5bis 31
+et l’al. 4) s’appliquent.32
+Règle 5bis 33
 
 Poursuite de la procédure
 
@@ -641,33 +655,34 @@ reçoit une notification à cet effet.
 
 2) [Inscription et notification]
 Le Bureau international inscrit au registre international toute poursuite de la procédure et notifie ce fait au déposant ou au titulaire.
-Règle 632
+
+31
+32
+33
+
+12
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 14 oct. 2015, en
+vigueur depuis le 1er avr. 2016 (RO 2017 3519).
+Introduit par la D de l’Assemblée de l’Union de Madrid du 14 oct. 2015, en vigueur
+depuis le 1er avr. 2016 (RO 2017 3519).
+Introduite par la D de l’Assemblée de l’Union de Madrid du 30 oct. 2014, en vigueur
+depuis le 1er janv. 2015 (RO 2015 3969).
+
+Enregistrement international des marques. R d’ex. commun
+
+Règle 634
+
+0.232.112.21
 
 Langues
 
 1) [Demande internationale]
 a)
 
-30
-31
-32
-
-12
-
 La demande internationale doit être rédigée en français, en anglais ou en espagnol selon ce qui est prescrit par l’Office d’origine, étant entendu que
 l’Office d’origine peut donner aux déposants le choix entre le français,
 l’anglais et l’espagnol.
-
-Introduit par la D de l’Assemblée de l’Union de Madrid du 14 oct. 2015, en vigueur
-depuis le 1er avr. 2016 (RO 2017 3519).
-Introduite par la D de l’Assemblée de l’Union de Madrid du 30 oct. 2014, en vigueur
-depuis le 1er janv. 2015 (RO 2015 3969).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2007, en
-vigueur depuis le 1er sept. 2008 (RO 2009 591).
-
-Enregistrement international des marques. R d’ex. commun
-
-0.232.112.21
 
 2) [Communications autres que la demande internationale]
 Toute communication relative à une demande internationale ou à un enregistrement
@@ -692,6 +707,9 @@ une notification adressée par le Bureau international au déposant ou au titula
 de telles notifications en français, les recevoir en anglais ou les recevoir en
 espagnol.
 3) [Inscription et publication]
+
+34
+
 a)
 
 L’inscription au registre international et la publication dans la gazette de
@@ -703,14 +721,10 @@ Bureau international a reçu la demande internationale.
 b)
 
 Lorsqu’une première désignation postérieure est faite en ce qui concerne un
-enregistrement international qui, en vertu de versions antérieures de la présente règle, a été publié uniquement en français, ou uniquement en français
-et en anglais, le Bureau international effectue, en même temps que la publication de cette désignation postérieure dans la gazette, soit une publication
-de l’enregistrement international en anglais et en espagnol et une nouvelle
-publication de l’enregistrement international en français, soit une publication
-de l’enregistrement international en espagnol et une nouvelle publication de
-l’enregistrement international en anglais et en français, selon le cas. Cette
-désignation postérieure est inscrite au registre international en français, en
-anglais et en espagnol.
+enregistrement international qui, en vertu de versions antérieures de la pré-
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2007, en
+vigueur depuis le 1er sept. 2008 (RO 2009 591).
 
 13
 
@@ -718,6 +732,14 @@ anglais et en espagnol.
 
 Propriété industrielle
 
+sente règle, a été publié uniquement en français, ou uniquement en français
+et en anglais, le Bureau international effectue, en même temps que la publication de cette désignation postérieure dans la gazette, soit une publication
+de l’enregistrement international en anglais et en espagnol et une nouvelle
+publication de l’enregistrement international en français, soit une publication
+de l’enregistrement international en espagnol et une nouvelle publication de
+l’enregistrement international en anglais et en français, selon le cas. Cette
+désignation postérieure est inscrite au registre international en français, en
+anglais et en espagnol.
 4) [Traduction]
 a)
 
@@ -740,7 +762,7 @@ Règle 7
 
 Notification de certaines exigences particulières
 
-1) …33
+1) …35
 2) [Intention d’utiliser la marque]
 Lorsqu’une partie contractante exige, en tant que partie contractante désignée en
 vertu du Protocole, une déclaration d’intention d’utiliser la marque, elle notifie cette
@@ -748,23 +770,12 @@ exigence au Directeur général. Lorsque cette partie contractante exige que la 
 distinct annexé à la demande internationale, la notification doit mentionner une telle
 exigence et préciser le libellé exact de la déclaration exigée. Lorsque, de surcroît, la
 partie contractante exige que la déclaration soit rédigée en français, en anglais ou en
-espagnol, la notification doit préciser la langue requise.34
-3) [Notification]
-a)
+espagnol, la notification doit préciser la langue requise.36
 
-33
-34
+35
+36
 
 14
-
-Toute notification visée à l’al. 2) peut être faite par la partie contractante lors
-du dépôt de son instrument de ratification, d’acceptation ou d’approbation
-du Protocole ou de son instrument d’adhésion au Protocole, auquel cas elle
-prend effet à la date d’entrée en vigueur du Protocole à l’égard de la partie
-contractante dont elle émane. Cette notification peut également être faite ultérieurement, auquel cas elle prend effet trois mois après sa réception par le
-Directeur général, ou à toute date ultérieure que y est indiquée, à l’égard des
-enregistrements internationaux dont la date est la même que celle à laquelle
-la notification prend effet ou est postérieure à cette date.
 
 Abrogé par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, avec effet au
 4 oct. 2001 (RO 2004 5131).
@@ -775,10 +786,22 @@ Enregistrement international des marques. R d’ex. commun
 
 0.232.112.21
 
-b)35 Toute notification faite en vertu de l’al. 2) peut être retirée à tout moment.
+3) [Notification]
+a)
+
+Toute notification visée à l’al. 2) peut être faite par la partie contractante lors
+du dépôt de son instrument de ratification, d’acceptation ou d’approbation
+du Protocole ou de son instrument d’adhésion au Protocole, auquel cas elle
+prend effet à la date d’entrée en vigueur du Protocole à l’égard de la partie
+contractante dont elle émane. Cette notification peut également être faite ultérieurement, auquel cas elle prend effet trois mois après sa réception par le
+Directeur général, ou à toute date ultérieure que y est indiquée, à l’égard des
+enregistrements internationaux dont la date est la même que celle à laquelle
+la notification prend effet ou est postérieure à cette date.
+
+b)37 Toute notification faite en vertu de l’al. 2) peut être retirée à tout moment.
 L’avis de retrait doit être communiqué au Directeur général. Le retrait prend
 effet à la date à laquelle le Directeur général reçoit l’avis de retrait, ou à
-toute date ultérieure indiquée dans cet avis.36
+toute date ultérieure indiquée dans cet avis.38
 
 Chapitre 2
 
@@ -807,21 +830,8 @@ Conditions relatives à la demande internationale
 1) [Présentation]
 La demande internationale est présentée au Bureau international par l’Office
 d’origine.
-2) [Formulaire et signature]
-
-35
-36
-
-a)
-
-La demande internationale doit être présentée sur le formulaire officiel en un
-exemplaire.
-
-b)
-
-La demande internationale doit être signée par l’Office d’origine et, lorsque
-l’Office d’origine l’exige, aussi par le déposant. Lorsque l’Office d’origine,
-sans exiger que la demande internationale soit signée par le déposant, autorise qu’elle soit aussi signée par le déposant, le déposant peut signer la demande internationale.
+37
+38
 
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 9 oct. 2012, en
 vigueur depuis le 1er janv. 2013 (RO 2015 3967).
@@ -834,25 +844,36 @@ vigueur depuis le 4 oct. 2001 (RO 2004 5131).
 
 Propriété industrielle
 
+2) [Formulaire et signature]
+a)
+
+La demande internationale doit être présentée sur le formulaire officiel en un
+exemplaire.
+
+b)
+
+La demande internationale doit être signée par l’Office d’origine et, lorsque
+l’Office d’origine l’exige, aussi par le déposant. Lorsque l’Office d’origine,
+sans exiger que la demande internationale soit signée par le déposant, autorise qu’elle soit aussi signée par le déposant, le déposant peut signer la demande internationale.
+
 3) [Emoluments et taxes]
 Les émoluments et taxes prescrits qui sont applicables à la demande internationale
 doivent être payés conformément aux règles 10, 34 et 35.
 4) [Contenu de la demande internationale]
 a)
 
-37
-38
 39
 40
 41
+42
 
 16
 
 La demande internationale doit contenir ou indiquer
-i)37 le nom du déposant, indiqué conformément aux instructions administratives,
-ii)38 l’adresse du déposant, indiquée conformément aux instructions administratives,
-iii)39 le nom et l’adresse du mandataire, s’il y en a un, indiqués conformément aux instructions administratives,
-iv)40 lorsque le déposant souhaite, en vertu de la Convention de Paris pour la
+i)39 le nom du déposant, indiqué conformément aux instructions administratives,
+ii)40 l’adresse du déposant, indiquée conformément aux instructions administratives,
+iii)41 le nom et l’adresse du mandataire, s’il y en a un, indiqués conformément aux instructions administratives,
+iv)42 lorsque le déposant souhaite, en vertu de la Convention de Paris pour la
 protection de la propriété industrielle, bénéficier de la priorité d’un dépôt antérieur, une déclaration revendiquant la priorité de ce dépôt antérieur, assortie de l’indication du nom de l’Office auprès duquel ce dépôt
 a été effectué ainsi que de la date et, s’il est disponible, du numéro de
 ce dépôt et, lorsque le dépôt antérieur ne couvre pas l’ensemble des
@@ -865,15 +886,7 @@ dans la demande de base ou l’enregistrement de base est en noir et
 blanc ou en couleur,
 vi) lorsque le déposant souhaite que la marque soit considérée comme une
 marque en caractères standard, une déclaration à cet effet,
-vii)41 lorsque la couleur est revendiquée dans la demande de base ou l’enregistrement de base à titre d’élément distinctif de la marque, ou lorsque
-le déposant souhaite revendiquer la couleur à titre d’élément distinctif
-de la marque et que la marque contenue dans la demande de base ou
-l’enregistrement de base est en couleur, une indication que la couleur
-est revendiquée et une indication, exprimée par des mots, de la couleur
-ou de la combinaison de couleurs revendiquée et, lorsque la reproduction fournie en application du point v) est en noir et blanc, une reproduction de la marque en couleur,
 
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
@@ -887,7 +900,13 @@ Enregistrement international des marques. R d’ex. commun
 
 0.232.112.21
 
-viibis)42 lorsque la marque qui fait l’objet de la demande de base ou de
+vii)43 lorsque la couleur est revendiquée dans la demande de base ou l’enregistrement de base à titre d’élément distinctif de la marque, ou lorsque
+le déposant souhaite revendiquer la couleur à titre d’élément distinctif
+de la marque et que la marque contenue dans la demande de base ou
+l’enregistrement de base est en couleur, une indication que la couleur
+est revendiquée et une indication, exprimée par des mots, de la couleur
+ou de la combinaison de couleurs revendiquée et, lorsque la reproduction fournie en application du point v) est en noir et blanc, une reproduction de la marque en couleur,
+viibis)44 lorsque la marque qui fait l’objet de la demande de base ou de
 l’enregistrement de base consiste en une couleur ou une combinaison de
 couleurs en tant que telles, une indication de ce fait,
 viii) lorsque la demande de base ou l’enregistrement de base concerne une
@@ -896,48 +915,46 @@ ix) lorsque la demande de base ou l’enregistrement de base concerne une
 marque sonore, l’indication «marque sonore»,
 x) lorsque la demande de base ou l’enregistrement de base concerne une
 marque collective ou une marque de certification ou une marque de garantie, une indication de ce fait,
-xi)43 lorsque la demande de base ou l’enregistrement de base contient une
-description de la marque exprimée par des mots et que le déposant souhaite inclure la description ou que l’Office d’origine exige l’inclusion
-de la description, cette même description; lorsque ladite description est
-dans une langue autre que la langue de la demande internationale, la
-description doit être donnée dans la langue de la demande internationale,
+xi)45 lorsque la demande de base ou l’enregistrement de base contient une
+description de la marque exprimée par des mots et que l’Office d’origine exige l’inclusion de la description, cette même description; lorsque
+ladite description est dans une langue autre que la langue de la demande
+internationale, la description doit être donnée dans la langue de la
+demande internationale;
 xii) lorsque la marque se compose, en tout ou en partie, de caractères autres
 que latins ou de chiffres autres qu’arabes ou romains, une translittération de ces caractères en caractères latins ou de ces chiffres en chiffres
 arabes; la translittération en caractères latins doit suivre la phonétique
 de la langue de la demande internationale,
-xiii)44 les noms des produits et services pour lesquels l’enregistrement international de la marque est demandé, groupés selon les classes appropriées de la classification internationale des produits et des services,
+xiii)46 les noms des produits et services pour lesquels l’enregistrement international de la marque est demandé, groupés selon les classes appropriées de la classification internationale des produits et des services,
 chaque groupe étant précédé du numéro de la classe et présenté dans
 l’ordre des classes de cette classification ; les produits et services doivent être indiqués en termes précis, de préférence au moyen des termes
-qui figurent dans la liste alphabétique de ladite classification; la demande internationale peut contenir une limitation de la liste des produits et services à l’égard de l’une ou de plusieurs ou de l’ensemble des
-parties contractantes désignées; la limitation peut être différente pour
-chaque partie contractante,
-xiv)45 le montant des émoluments et taxes payés et le mode de paiement,
-ou des instructions à l’effet de prélever le montant requis des émoluments et taxes sur un compte ouvert auprès du Bureau international, et
-l’identité de l’auteur du paiement ou des instructions, et
-
-42
-43
+qui figurent dans la liste alphabétique de ladite classification; la demande internationale peut contenir une limitation de la liste des pro43
 44
 45
+46
 
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 Introduit par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
 depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 14 oct. 2015, en
+vigueur depuis le 1er nov. 2017 (RO 2017 5029).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 
 17
 
 0.232.112.21
-xv)46
-b)
 
 Propriété industrielle
 
-les parties contractantes désignées.
+duits et services à l’égard de l’une ou de plusieurs ou de l’ensemble des
+parties contractantes désignées; la limitation peut être différente pour
+chaque partie contractante,
+xiv)47 le montant des émoluments et taxes payés et le mode de paiement,
+ou des instructions à l’effet de prélever le montant requis des émoluments et taxes sur un compte ouvert auprès du Bureau international, et
+l’identité de l’auteur du paiement ou des instructions, et
+xv)48 les parties contractantes désignées.
+b)
 
 La demande internationale peut également contenir,
 i) lorsque le déposant est une personne physique, une indication de l’Etat
@@ -945,62 +962,71 @@ dont le déposant est ressortissant;
 ii) lorsque le déposant est une personne morale, des indications relatives à
 la forme juridique de cette personne morale ainsi qu’à l’Etat, et, le cas
 échéant, à l’entité territoriale à l’intérieur de cet Etat, selon la législation duquel ou desquels ladite personne morale a été constituée;
-iii)47 lorsque la marque se compose, en tout ou en partie, d’un ou de plusieurs mots qui peuvent être traduits, une traduction de ce mot ou de ces
+iii)49 lorsque la marque se compose, en tout ou en partie, d’un ou de plusieurs mots qui peuvent être traduits, une traduction de ce mot ou de ces
 mots en français, en anglais et en espagnol, ou dans l’une quelconque
 ou deux de ces trois langues;
 iv) lorsque le déposant revendique la couleur à titre d’élément distinctif de
 la marque, une indication, exprimée par des mots, pour chaque couleur,
 des parties principales de la marque qui ont cette couleur;
-v)48 lorsque le déposant souhaite ne pas revendiquer la protection à l’égard
+v)50 lorsque le déposant souhaite ne pas revendiquer la protection à l’égard
 de tout élément de la marque, une indication de ce fait et de l’élément
-ou des éléments dont la protection n’est pas revendiquée.
+ou des éléments dont la protection n’est pas revendiquée;
+vi)51 une description de la marque exprimée par des mots ou, si le déposant
+le souhaite, la description de la marque exprimée par des mots figurant
+dans la demande de base ou l’enregistrement de base, lorsqu’elle n’a
+pas été fournie en vertu de l’al. 4)a)xi).
 
 5) [Contenu supplémentaire d’une demande internationale]
+a)
 
-46
 47
 48
+49
+50
+51
 
 18
-
-a)
 
 Une demande internationale qui relève exclusivement de l’Arrangement ou à
 la fois de l’Arrangement et du Protocole doit contenir le numéro et la date de
 l’enregistrement de base et doit comporter une des indications suivantes:
-i) l’indication que le déposant a un établissement industriel ou commercial effectif et sérieux sur le territoire de l’Etat contractant dont l’Office
-est l’Office d’origine, ou
-ii) si le déposant n’a pas un tel établissement sur le territoire d’un Etat
-contractant lié par l’Arrangement, l’indication qu’il a un domicile sur le
-territoire de l’Etat dont l’Office est l’Office d’origine, ou
-iii) si le déposant n’a ni un tel établissement ni un domicile sur le territoire
-d’un Etat contractant lié par l’Arrangement, l’indication qu’il est ressortissant de l’Etat dont l’Office est l’Office d’origine.
 
-b)
-
-Une demande internationale qui relève exclusivement du Protocole doit contenir le numéro et la date de la demande de base ou de l’enregistrement de
-base et doit comporter une ou plusieurs des indications suivantes:
-i) si la partie contractante dont l’Office est l’Office d’origine est un Etat,
-l’indication que le déposant est ressortissant de cet Etat;
-
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 Introduit par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
 depuis le 1er avr. 2002 (RO 2004 5131).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2007, en
 vigueur depuis le 1er sept. 2008 (RO 2009 591).
 Introduit par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
 depuis le 1er avr. 2002 (RO 2004 5131).
+Introduit par la D de l’Assemblée de l’Union de Madrid du 14 oct. 2015, en vigueur
+depuis le 1er nov. 2017 (RO 2017 5029).
 
 Enregistrement international des marques. R d’ex. commun
 
 0.232.112.21
 
-ii)
+i)
 
-si la partie contractante dont l’Office est l’Office d’origine est une organisation, le nom de l’Etat membre de cette organisation dont le déposant est ressortissant;
+l’indication que le déposant a un établissement industriel ou commercial effectif et sérieux sur le territoire de l’Etat contractant dont l’Office
+est l’Office d’origine, ou
+ii) si le déposant n’a pas un tel établissement sur le territoire d’un Etat
+contractant lié par l’Arrangement, l’indication qu’il a un domicile sur le
+territoire de l’Etat dont l’Office est l’Office d’origine, ou
+iii) si le déposant n’a ni un tel établissement ni un domicile sur le territoire
+d’un Etat contractant lié par l’Arrangement, l’indication qu’il est ressortissant de l’Etat dont l’Office est l’Office d’origine.
+b)
+
+Une demande internationale qui relève exclusivement du Protocole doit contenir le numéro et la date de la demande de base ou de l’enregistrement de
+base et doit comporter une ou plusieurs des indications suivantes:
+i) si la partie contractante dont l’Office est l’Office d’origine est un Etat,
+l’indication que le déposant est ressortissant de cet Etat;
+ii) si la partie contractante dont l’Office est l’Office d’origine est une organisation, le nom de l’Etat membre de cette organisation dont le déposant est ressortissant;
 iii) l’indication que le déposant a un domicile sur le territoire de la partie
 contractante dont l’Office est l’Office d’origine;
 iv) l’indication que le déposant a un établissement industriel ou commercial effectif et sérieux sur le territoire de la partie contractante dont
 l’Office est l’Office d’origine.
+
 c)
 
 Lorsque l’adresse du déposant indiquée conformément à l’alinéa 4)a)ii) n’est
@@ -1024,14 +1050,19 @@ iv) que la marque faisant l’objet de la demande internationale est la même
 que dans la demande de base ou l’enregistrement de base, selon le cas,
 v) que, si la couleur est revendiquée à titre d’élément distinctif de la
 marque dans la demande de base ou l’enregistrement de base, la même
-revendication figure dans la demande internationale ou que, si la couleur est revendiquée à titre d’élément distinctif de la marque dans la
+revendication figure dans la demande internationale ou que, si la cou19
+
+0.232.112.21
+
+Propriété industrielle
+
+leur est revendiquée à titre d’élément distinctif de la marque dans la
 demande internationale sans l’avoir été dans la demande de base ou
 l’enregistrement de base, la marque dans la demande de base ou dans
 l’enregistrement de base est bien dans la couleur ou la combinaison de
 couleurs revendiquée, et
 vi) que les produits et services indiqués dans la demande internationale
 sont couverts par la liste de produits et services figurant dans la demande de base
-
 e)
 
 Lorsque la demande internationale est fondée sur plusieurs demandes de
@@ -1040,18 +1071,13 @@ réputée s’appliquer à toutes ces demandes de base et à tous ces enregistre
 
 f)
 
-Lorsque la demande internationale contient la désignation d’une partie contractante qui a fait la notification prévue à la règle 7.2), la demande interna19
-
-0.232.112.21
-
-Propriété industrielle
-
-tionale doit également contenir une déclaration d’intention d’utiliser la
+Lorsque la demande internationale contient la désignation d’une partie contractante qui a fait la notification prévue à la règle 7.2), la demande internationale doit également contenir une déclaration d’intention d’utiliser la
 marque sur le territoire de cette partie contractante; la déclaration est considérée comme faisant partie de la désignation de la partie contractante qui
 l’exige et elle doit, selon ce qui est prescrit par cette partie contractante,
 i) être signée par le déposant lui-même et être faite sur un formulaire officiel distinct annexé à la demande internationale, ou
 ii) être comprise dans la demande internationale.
-g)49 Lorsqu’une demande internationale contient la désignation d’une organisation contractante, elle peut également contenir les indications suivantes:
+
+g)52 Lorsqu’une demande internationale contient la désignation d’une organisation contractante, elle peut également contenir les indications suivantes:
 i) si le déposant souhaite revendiquer, en vertu de la législation de cette
 organisation contractante, l’ancienneté d’une ou plusieurs marques antérieures enregistrées dans, ou pour, un Etat membre de cette organisation, une déclaration à cet effet avec l’indication du ou des Etats
 Membres dans ou pour lesquels la marque antérieure est enregistrée, la
@@ -1059,8 +1085,23 @@ date à partir de laquelle l’enregistrement correspondant a pris effet, le
 numéro d’enregistrement concerné et les produits et services pour lesquels la marque antérieure est enregistrée. Ces indications sont fournies
 sur un formulaire officiel qui est annexé à la demande internationale;
 ii) si, en vertu de la législation de cette organisation contractante, le déposant doit indiquer une deuxième langue de travail devant l’Office de
-cette organisation contractante, en plus de celle de la demande internationale, une indication de cette deuxième langue.50
-6) et 7) …51
+cette organisation contractante, en plus de celle de la demande internationale, une indication de cette deuxième langue.53
+
+52
+53
+
+20
+
+Introduite par la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en vigueur
+depuis le 1er avr. 2004 (RO 2005 111).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+
+Enregistrement international des marques. R d’ex. commun
+
+0.232.112.21
+
+6) et 7) …54
 Règle 10
 
 Emoluments et taxes concernant la demande internationale
@@ -1076,23 +1117,6 @@ Une demande internationale relevant exclusivement du Protocole donne lieu au
 paiement de l’émolument de base, du complément d’émolument ou de la taxe individuelle ou des deux et, le cas échéant, de l’émolument supplémentaire, indiqués ou
 visés au point 2 du barème des émoluments et taxes. Ces émoluments et taxes sont
 payés pour une période de dix ans.
-49
-50
-51
-
-20
-
-Introduite par la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en vigueur
-depuis le 1er avr. 2004 (RO 2005 111).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Abrogés par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, avec effet au
-1er avr. 2002 (RO 2004 5131).
-
-Enregistrement international des marques. R d’ex. commun
-
-0.232.112.21
-
 3) [Demande internationale relevant à la fois de l’Arrangement et du Protocole]
 Une demande internationale relevant à la fois de l’Arrangement et du Protocole
 donne lieu au paiement de l’émolument de base, du complément d’émolument et, le
@@ -1113,11 +1137,25 @@ Lorsque l’Office d’origine a reçu une requête en présentation au Bureau i
 d’origine, aux fins de l’art. 3.4) de l’Arrangement, à la date d’enregistrement
 de la marque dans le registre dudit Office.
 
-b)52 Sous réserve du sous-al. c), lorsque l’Office d’origine reçoit une requête en
+b)55 Sous réserve du sous-al. c), lorsque l’Office d’origine reçoit une requête en
 présentation au Bureau international d’une demande internationale relevant à
-la fois de l’Arrangement et du Protocole avant l’enregistrement dans le registre dudit Office de la marque visée dans cette requête, la demande internationale est traitée comme une demande internationale relevant exclusivement du Protocole, et l’Office d’origine supprime la désignation de toute
+la fois de l’Arrangement et du Protocole avant l’enregistrement dans le registre dudit Office de la marque visée dans cette requête, la demande inter54
+55
+
+Abrogés par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, avec effet au
+1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2007, en
+vigueur depuis le 1er sept. 2008 (RO 2009 591).
+
+21
+
+0.232.112.21
+
+Propriété industrielle
+
+nationale est traitée comme une demande internationale relevant exclusivement du Protocole, et l’Office d’origine supprime la désignation de toute
 partie contractante liée par l’Arrangement mais non par le Protocole.
-c)53 Lorsque la requête visée au sous-al. b) est accompagnée d’une demande expresse tendant à ce que la demande internationale soit traitée comme une
+c)56 Lorsque la requête visée au sous-al. b) est accompagnée d’une demande expresse tendant à ce que la demande internationale soit traitée comme une
 demande internationale relevant à la fois de l’Arrangement et du Protocole
 dès l’instant où la marque est enregistrée dans le registre de l’Office
 d’origine, ledit Office ne supprime pas la désignation de toute partie contractante liée par l’Arrangement mais non par le Protocole et la requête en présentation de la demande internationale est réputée avoir été reçue par cet Office, aux fins de l’art. 3.4) de l’Arrangement et de l’art. 3.4) du Protocole, à
@@ -1125,25 +1163,12 @@ la date d’enregistrement de la marque dans le registre dudit Office.
 2) [Irrégularités dont la correction incombe au déposant]
 a)
 
-52
-53
-
 Si le Bureau international considère que la demande internationale contient
 des irrégularités autres que celles visées aux alinéas 3), 4) et 6) et aux règles
 12 et 13, il notifie l’irrégularité au déposant et en informe en même temps
 l’Office d’origine.
 
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2007, en
-vigueur depuis le 1er sept. 2008 (RO 2009 591).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2007, en
-vigueur depuis le 1er sept. 2008 (RO 2009 591).
-
-21
-
-0.232.112.21
 b)
-
-Propriété industrielle
 
 De telles irrégularités peuvent être corrigées par le déposant dans un délai de
 trois mois à compter de la date à laquelle elles ont été notifiées par le Bureau
@@ -1171,41 +1196,29 @@ déposant.
 4) [Irrégularités dont la correction incombe à l’Office d’origine]
 a)
 
-54
-55
 56
-57
-58
 
 22
 
 Si le Bureau international
-i)54 constate que la demande internationale ne remplit pas les conditions
-fixées à la règle 2 ou n’a pas été présentée sur le formulaire officiel
-prescrit par la règle 9.2)a),
-ii)55 constate que la demande internationale contient une ou plusieurs des irrégularités visées à la règle 15.1),
-iii) considère que la demande internationale contient des irrégularités relatives au droit du déposant à déposer une demande internationale,]
-iv)56 considère que la demande internationale contient des irrégularités relatives à la déclaration de l’Office d’origine visée à la règle 9.5)d),
-v)57 …
-vi)58 constate que la demande internationale n’est pas signée par l’Office
-d’origine, ou
 
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Supprimé par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, avec effet au
-1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2007, en
+vigueur depuis le 1er sept. 2008 (RO 2009 591).
 
 Enregistrement international des marques. R d’ex. commun
 
 0.232.112.21
 
-vii)59 constate que la demande internationale ne contient pas la date et le
+i)57 constate que la demande internationale ne remplit pas les conditions
+fixées à la règle 2 ou n’a pas été présentée sur le formulaire officiel
+prescrit par la règle 9.2)a),
+ii)58 constate que la demande internationale contient une ou plusieurs des irrégularités visées à la règle 15.1),
+iii) considère que la demande internationale contient des irrégularités relatives au droit du déposant à déposer une demande internationale,]
+iv)59 considère que la demande internationale contient des irrégularités relatives à la déclaration de l’Office d’origine visée à la règle 9.5)d),
+v)60 …
+vi)61 constate que la demande internationale n’est pas signée par l’Office
+d’origine, ou
+vii)62 constate que la demande internationale ne contient pas la date et le
 numéro de la demande de base ou de l’enregistrement de base, selon le
 cas,
 il le notifie à l’Office d’origine et en informe en même temps le déposant.
@@ -1221,17 +1234,40 @@ international notifie ce fait en même temps à l’Office d’origine et au dé
 5) [Remboursement des émoluments et taxes]
 Lorsque, conformément aux al. 2)b), 3) ou 4)b), la demande internationale est réputée abandonnée, le Bureau international rembourse à l’auteur du paiement les émoluments et taxes payés pour cette demande, après déduction d’un montant correspondant à la moitié de l’émolument de base visé aux points 1.1.1, 2.1.1 ou 3.1.1 du
 barème des émoluments et taxes.
+
+57
+58
+59
+60
+61
+62
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Supprimé par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, avec effet au
+1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Introduit par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
+depuis le 1er avr. 2002 (RO 2004 5131).
+
+23
+
+0.232.112.21
+
+Propriété industrielle
+
 6) [Autre irrégularité relative à la désignation d’une partie contractante en vertu du
 Protocole]
-a)60 Lorsque, conformément à l’art. 3.4) du Protocole, une demande internationale est reçue par le Bureau international dans un délai de deux mois suivant
+a)63 Lorsque, conformément à l’art. 3.4) du Protocole, une demande internationale est reçue par le Bureau international dans un délai de deux mois suivant
 la date de la réception de cette demande internationale par l’Office d’origine
 et que le Bureau international considère qu’une déclaration d’intention
 d’utiliser la marque est exigée selon la règle 9.5)f) mais qu’elle fait défaut
 ou ne satisfait pas aux prescriptions applicables, le Bureau international notifie ce fait à bref délai et en même temps au déposant et à l’Office d’origine.
-
-59
-60
-
 b)
 
 La déclaration d’intention d’utiliser la marque est réputée avoir été reçue par
@@ -1248,17 +1284,6 @@ d’origine, rembourse la taxe de désignation déjà payée pour cette partie c
 effectuée sous la forme d’une désignation postérieure selon la règle 24, pour
 autant que cette désignation soit accompagnée de la déclaration requise.
 
-Introduit par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
-depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-
-23
-
-0.232.112.21
-
-Propriété industrielle
-
 7) [Demande internationale non considérée comme telle]
 Si la demande internationale est présentée directement auprès du Bureau international par le déposant ou si elle ne remplit pas la condition requise à la règle 6.1), elle
 n’est pas considérée comme telle et est renvoyée à l’expéditeur.
@@ -1267,6 +1292,11 @@ Règle 12
 Irrégularités concernant le classement des produits et des services
 
 1) [Proposition de classement]
+
+63
+
+24
+
 a)
 
 Si le Bureau international considère que les conditions fixées à la règle
@@ -1278,6 +1308,13 @@ b)
 
 La notification de la proposition indique également, le cas échéant, le montant des émoluments et taxes qu’il y a lieu de payer en raison du classement
 et du groupement proposés.
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+
+Enregistrement international des marques. R d’ex. commun
+
+0.232.112.21
 
 2) [Divergence d’avis sur la proposition]
 L’Office d’origine peut, dans un délai de trois mois à compter de la date de la notification de la proposition, communiquer au Bureau international son avis sur le classement et le groupement proposés.
@@ -1298,17 +1335,10 @@ il notifie ce fait à l’Office d’origine et en informe en même temps le dé
 7) [Emoluments et taxes]
 a)
 
-24
-
 Si aucun avis n’a été communiqué au Bureau international selon l’al. 2), le
-montant visé à l’al. 1)b) doit être payé dans un délai de quatre mois à comp-
-
-Enregistrement international des marques. R d’ex. commun
-
-0.232.112.21
-
-ter de la date de la notification visée à l’al. 1)a), faute de quoi la demande internationale est réputée abandonnée et le Bureau international notifie ce fait
+montant visé à l’al. 1)b) doit être payé dans un délai de quatre mois à compter de la date de la notification visée à l’al. 1)a), faute de quoi la demande internationale est réputée abandonnée et le Bureau international notifie ce fait
 à l’Office d’origine et en informe en même temps le déposant.
+
 b)
 
 Si un avis a été communiqué au Bureau international selon l’al. 2), le montant visé à l’al. 1)b) ou, le cas échéant, à l’al. 5) doit être payé dans un délai
@@ -1320,6 +1350,12 @@ c)
 
 Si un avis a été communiqué au Bureau international en vertu de l’al. 2) et
 si, compte tenu de cet avis, le Bureau international retire sa proposition conformément à l’al. 4), le montant visé à l’al. 1)b) n’est pas dû.
+
+25
+
+0.232.112.21
+
+Propriété industrielle
 
 8) [Remboursement des émoluments et taxes]
 Lorsque, conformément à l’al. 7), la demande internationale est réputée abandonnée,
@@ -1333,7 +1369,7 @@ classes de la classification internationale des produits et des services énumé
 la demande internationale concernée, modifiée le cas échéant en vertu des al. 1) à 6),
 le Bureau international soulève une irrégularité. Lorsque l’irrégularité n’est pas
 corrigée dans un délai de trois mois à compter de la date de la notification de
-l’irrégularité, la limitation est réputée ne pas contenir les produits et services concernés.61
+l’irrégularité, la limitation est réputée ne pas contenir les produits et services concernés.64
 9) [Classement indiqué dans l’enregistrement]
 Pour autant que la demande internationale remplisse les autres conditions requises,
 la marque est enregistrée avec le classement et le groupement que le Bureau international considère comme corrects.
@@ -1343,21 +1379,15 @@ Irrégularités concernant l’indication des produits et des services
 
 1) [Communication d’une irrégularité par le Bureau international à l’Office d’origine]
 Si le Bureau international considère que certains des produits et services sont indiqués dans la demande internationale par un terme qui est trop vague aux fins du
-61
-
-Introduit par la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en vigueur
-depuis le 1er juil. 2017 (RO 2017 4049).
-
-25
-
-0.232.112.21
-
-Propriété industrielle
-
 classement, ou qui est incompréhensible, ou incorrect du point de vue linguistique, il
 notifie ce fait à l’Office d’origine et en informe en même temps le déposant. Le
 Bureau international peut, dans la même notification, suggérer un terme de remplacement ou la suppression du terme en question.
 2) [Délai pour corriger l’irrégularité]
+
+64
+
+26
+
 a)
 
 L’Office d’origine peut faire une proposition visant à corriger l’irrégularité
@@ -1367,7 +1397,16 @@ b)
 
 Si aucune proposition acceptable n’est faite au Bureau international en vue
 de corriger l’irrégularité dans le délai indiqué au sous-alinéa a), le Bureau international fait figurer dans l’enregistrement international le terme contenu
-dans la demande internationale, à condition que l’Office d’origine ait indiqué la classe dans laquelle ce terme devrait être classé; l’enregistrement international contient une indication selon laquelle, de l’avis du Bureau international, ledit terme est trop vague aux fins du classement, ou incompréhensible, ou incorrect du point de vue linguistique, selon le cas. Lorsqu’aucune
+dans la demande internationale, à condition que l’Office d’origine ait indiqué la classe dans laquelle ce terme devrait être classé; l’enregistrement international contient une indication selon laquelle, de l’avis du Bureau inter-
+
+Introduit par la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en vigueur
+depuis le 1er juil. 2017 (RO 2017 4049).
+
+Enregistrement international des marques. R d’ex. commun
+
+0.232.112.21
+
+national, ledit terme est trop vague aux fins du classement, ou incompréhensible, ou incorrect du point de vue linguistique, selon le cas. Lorsqu’aucune
 classe n’a été indiquée par l’Office d’origine, le Bureau international supprime d’office ledit terme, notifie ce fait à l’Office d’origine et en informe
 en même temps le déposant.
 
@@ -1384,7 +1423,7 @@ Lorsque le Bureau international considère que la demande internationale remplit
 conditions requises, il enregistre la marque au registre international, notifie
 l’enregistrement international aux Offices des parties contractantes désignées et en
 informe l’Office d’origine, et adresse un certificat au titulaire. Le certificat est
-adressé au titulaire par l’intermédiaire de l’Office d’origine lorsque celui-ci le souhaite et qu’il a informé le Bureau international de ce fait.62
+adressé au titulaire par l’intermédiaire de l’Office d’origine lorsque celui-ci le souhaite et qu’il a informé le Bureau international de ce fait.65
 2) [Contenu de l’enregistrement]
 L’enregistrement international contient
 i)
@@ -1397,18 +1436,6 @@ ii)
 la date de l’enregistrement international,
 
 iii) le numéro de l’enregistrement international,
-
-62
-
-26
-
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-
-Enregistrement international des marques. R d’ex. commun
-
-0.232.112.21
-
 iv) lorsque la marque peut être classée selon la classification internationale des
 éléments figuratifs, et à moins que la demande internationale contienne une
 déclaration selon laquelle le déposant souhaite que la marque soit considérée
@@ -1420,102 +1447,124 @@ pour chaque partie contractante désignée, une indication précisant s’il s�
 d’une partie contractante désignée en vertu de l’Arrangement ou d’une partie
 contractante désignée en vertu du Protocole,
 
-vi)63 les indications annexées à la demande internationale, conformément à la
+vi)66 les indications annexées à la demande internationale, conformément à la
 règle 9.5)g)i), relatives à l’Etat membre ou aux Etats membres dans ou pour
 lesquels une marque antérieure, dont l’ancienneté est revendiquée, est enregistrée, à la date à partir de laquelle l’enregistrement de cette marque antérieure a pris effet et au numéro de l’enregistrement correspondant.
+65
+66
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Introduit par la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en vigueur
+depuis le 1er avr. 2004 (RO 2005 111).
+
+27
+
+0.232.112.21
 Règle 15
 
-Date de l’enregistrement international64
+Propriété industrielle
 
-1) [Irrégularités ayant une incidence sur la date de l’enregistrement international]65
+Date de l’enregistrement international67
+
+1) [Irrégularités ayant une incidence sur la date de l’enregistrement international]68
 a)
 
 Lorsque la demande internationale reçue par le Bureau international ne contient pas tous les éléments suivants:
 i) des indications qui permettent d’établir l’identité du déposant et qui
 soient suffisantes pour entrer en relations avec lui ou son mandataire,
 s’il y en a un,
-ii)66 les parties contractantes qui sont désignées,
-iii)67 une reproduction de la marque,
-iv)68 l’indication des produits et services pour lesquels l’enregistrement de la
+ii)69 les parties contractantes qui sont désignées,
+iii)70 une reproduction de la marque,
+iv)71 l’indication des produits et services pour lesquels l’enregistrement de la
 marque est demandé,
-v)69 …
+v)72 …
 vi) une reproduction de la marque,
 vii) l’indication des produits et services pour lesquels l’enregistrement de la
 marque est demandé,
 l’enregistrement international porte la date à laquelle le dernier des éléments
 faisant défaut est parvenu au Bureau international; toutefois, si le dernier des
-
-63
-64
-65
-66
-67
-68
-69
-
-Introduit par la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en vigueur
-depuis le 1er avr. 2004 (RO 2005 111).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Abrogé par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, avec effet au
-1er avr. 2002 (RO 2004 5131).
-
-27
-
-0.232.112.21
-
-Propriété industrielle
-
 éléments faisant défaut parvient au Bureau international dans le délai de
 deux mois visé à l’art. 3.4) de l’Arrangement et à l’art. 3.4) du Protocole,
 l’enregistrement international porte la date à laquelle la demande internationale défectueuse a été reçue ou, conformément à la règle 11.1), est réputée
-avoir été reçue par l’Office d’origine.70
-b)71 …
+avoir été reçue par l’Office d’origine.73
+
+b)74 …
 2) [Date de l’enregistrement international dans les autres cas]
-Dans tous les autres cas, l’enregistrement international porte la date qui est déterminée conformément à l’art. 3.4) de l’Arrangement et à l’art. 3.4) du Protocole.72
+Dans tous les autres cas, l’enregistrement international porte la date qui est déterminée conformément à l’art. 3.4) de l’Arrangement et à l’art. 3.4) du Protocole.75
 
-Chapitre 4
-Faits survenant dans les parties contractantes et ayant une incidence
-sur les enregistrements internationaux
-Règle 1673
-
-Possibilité de notification d’un refus provisoire fondé sur une
-opposition selon l’art. 5.2)c) du Protocole74
-
-1) [Informations relatives à d’éventuelles oppositions et délai pour notifier un refus
-provisoire fondé sur une opposition]75
-a)76 Sous réserve de l’art. 9sexies.1)b) du Protocole, lorsqu’une déclaration a été
-faite par une partie contractante en vertu de l’art. 5.2)b) et c), première
-phrase, du Protocole, et qu’il apparaît qu’à l’égard d’un enregistrement international donné désignant cette partie contractante le délai d’opposition
-expirera trop tard pour qu’un refus provisoire fondé sur une opposition
-puisse être notifié au Bureau international dans le délai de 18 mois visé à
-l’art. 5.2)b), l’Office de cette partie contractante informe le Bureau international du numéro, et du nom du titulaire, de cet enregistrement international.
-b)77 Lorsque, au moment de la communication des informations visées au sousal. a), les dates auxquelles le délai d’opposition commence et prend fin sont
+67
+68
+69
 70
 71
 72
 73
 74
 75
-76
-77
 
 28
 
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Abrogé par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, avec effet au
+1er avr. 2002 (RO 2004 5131).
 Nouvelle teneur du par. selon la D de l’Assemblée de l’Union de Madrid du 26 sept.
 2001, en vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 Abrogé par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, avec effet au
 1er avr. 2002 (RO 2004 5131).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+
+Enregistrement international des marques. R d’ex. commun
+
+0.232.112.21
+
+Chapitre 4
+Faits survenant dans les parties contractantes et ayant une incidence
+sur les enregistrements internationaux
+Règle 1676
+
+Possibilité de notification d’un refus provisoire fondé sur une
+opposition selon l’art. 5.2)c) du Protocole77
+
+1) [Informations relatives à d’éventuelles oppositions et délai pour notifier un refus
+provisoire fondé sur une opposition]78
+a)79 Sous réserve de l’art. 9sexies.1)b) du Protocole, lorsqu’une déclaration a été
+faite par une partie contractante en vertu de l’art. 5.2)b) et c), première
+phrase, du Protocole, et qu’il apparaît qu’à l’égard d’un enregistrement international donné désignant cette partie contractante le délai d’opposition
+expirera trop tard pour qu’un refus provisoire fondé sur une opposition
+puisse être notifié au Bureau international dans le délai de 18 mois visé à
+l’art. 5.2)b), l’Office de cette partie contractante informe le Bureau international du numéro, et du nom du titulaire, de cet enregistrement international.
+b)80 Lorsque, au moment de la communication des informations visées au sousal. a), les dates auxquelles le délai d’opposition commence et prend fin sont
+connues, ces dates sont indiquées dans la communication. Si, à ce moment,
+ces dates ne sont pas encore connues, elles sont communiquées au Bureau
+international dès qu’elles sont connues81.
+c)
+
+76
+77
+78
+79
+80
+81
+
+Lorsque le sous-alinéa a) s’applique et que l’Office visé dans ce sous-alinéa
+a informé le Bureau international, avant l’expiration du délai de 18 mois visé
+dans le même sous-alinéa, que le délai pour le dépôt des oppositions expirera
+dans les 30 jours précédant l’expiration du délai de 18 mois et de la possibilité que des oppositions soient déposées au cours de ces 30 jours, un refus
+provisoire fondé sur une opposition déposée au cours de ces 30 jours peut
+être notifié au Bureau international dans un délai d’un mois à compter de la
+date du dépôt de l’opposition.
+
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en
@@ -1526,30 +1575,21 @@ Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 20
 vigueur depuis le 1er sept. 2008 (RO 2009 591).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en
 vigueur depuis le 1er sept. 2009 (RO 2015 3959).
+Lorsqu’elle a adopté cette disposition, l’Assemblée de l’Union de Madrid a considéré que
+si le délai d’opposition est prorogeable, l’Office peut ne communiquer que la date à laquelle ce délai commence.
 
-Enregistrement international des marques. R d’ex. commun
+29
 
 0.232.112.21
 
-connues, ces dates sont indiquées dans la communication. Si, à ce moment,
-ces dates ne sont pas encore connues, elles sont communiquées au Bureau
-international dès qu’elles sont connues78.
-c)
-
-Lorsque le sous-alinéa a) s’applique et que l’Office visé dans ce sous-alinéa
-a informé le Bureau international, avant l’expiration du délai de 18 mois visé
-dans le même sous-alinéa, que le délai pour le dépôt des oppositions expirera
-dans les 30 jours précédant l’expiration du délai de 18 mois et de la possibilité que des oppositions soient déposées au cours de ces 30 jours, un refus
-provisoire fondé sur une opposition déposée au cours de ces 30 jours peut
-être notifié au Bureau international dans un délai d’un mois à compter de la
-date du dépôt de l’opposition.
+Propriété industrielle
 
 2) [Inscription et transmission des informations]
 Le Bureau international inscrit au registre international les informations reçues selon
 l’al. 1) et les transmet au titulaire.
 Règle 17
 
-Refus provisoire79
+Refus provisoire82
 
 1) [Notification de refus provisoire]
 a)
@@ -1561,71 +1601,29 @@ ne peut être accordée dans la partie contractante concernée parce qu’une op
 
 b)
 
-Une notification de refus provisoire doit se rapporter à un seul enregistrement international, être datée et être signée par l’Office faisant la notification.80
+Une notification de refus provisoire doit se rapporter à un seul enregistrement international, être datée et être signée par l’Office faisant la notification.83
 
 2) [Contenu de la notification]
-Une notification de refus provisoire contient ou indique81
+Une notification de refus provisoire contient ou indique84
 i)
 
 l’Office qui fait la notification,
 
-ii)82 le numéro de l’enregistrement international, accompagné, de préférence,
+ii)85 le
+
+numéro de l’enregistrement international, accompagné, de préférence,
 d’autres indications permettant de confirmer l’identité de l’enregistrement
-
-78
-
-79
-80
-81
-82
-
-Lorsqu’elle a adopté cette disposition, l’Assemblée de l’Union de Madrid a considéré que
-si le délai d’opposition est prorogeable, l’Office peut ne communiquer que la date à laquelle ce délai commence.
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en
-vigueur depuis le 1er sept. 2009 (RO 2015 3959).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 1997, en
-vigueur depuis le 1er janv. 1998 (RO 2000 695).
-
-29
-
-0.232.112.21
-
-Propriété industrielle
-
 international, telles que les éléments verbaux de la marque ou le numéro de
 la demande de base ou de l’enregistrement de base,
-iii)83 …
-iv)84 tous les motifs sur lesquels le refus provisoire est fondé, accompagnés d’un
+
+iii)86 …
+iv)87 tous les motifs sur lesquels le refus provisoire est fondé, accompagnés d’un
 renvoi aux dispositions essentielles correspondantes de la loi,
-v)85 lorsque les motifs sur lesquels le refus provisoire est fondé se rapportent à
+v)88 lorsque les motifs sur lesquels le refus provisoire est fondé se rapportent à
 une marque qui a fait l’objet d’une demande ou d’un enregistrement et avec
 laquelle la marque qui fait l’objet de l’enregistrement international semble
 être en conflit, la date et le numéro de dépôt, la date de priorité (le cas
-échéant), la date et le numéro d’enregistrement (s’ils sont disponibles), le
-nom et l’adresse du titulaire et une reproduction de cette première marque,
-ainsi que la liste de tous les produits et services ou des produits et services
-pertinents figurant dans la demande ou l’enregistrement concernant cette
-première marque, étant entendu que ladite liste peut être rédigée dans la
-langue de ladite demande ou dudit enregistrement,
-vi)86 soit que les motifs sur lesquels le refus provisoire est fondé concernent la
-totalité des produits et services, soit une indication des produits et services
-qui sont concernés, ou qui ne sont pas concernés, par le refus provisoire,
-vii)87 le délai, raisonnable eu égard aux circonstances, pour présenter une requête
-en réexamen ou un recours se rapportant au refus provisoire d’office ou au
-refus provisoire fondé sur une opposition et, le cas échéant, pour présenter
-une réponse à l’opposition, de préférence avec une indication de la date à laquelle ledit délai expire, ainsi que l’autorité compétente pour connaître de
-cette requête en réexamen, de ce recours ou de cette réponse, avec indication, le cas échéant, de l’obligation de présenter la requête en réexamen, le
-recours ou la réponse par l’intermédiaire d’un mandataire qui a son adresse
-sur le territoire de la partie contractante dont l’Office a prononcé le refus.
-viii)88 …
-3) [Conditions supplémentaires relatives à une notification de refus provisoire fondé
-sur une opposition]
-Lorsque le refus provisoire de protection est fondé sur une opposition, ou sur une
-opposition et d’autres motifs, la notification doit non seulement remplir les conditions requises à l’al. 2) mais aussi indiquer ce fait ainsi que le nom et l’adresse de
+82
 83
 84
 85
@@ -1635,63 +1633,68 @@ opposition et d’autres motifs, la notification doit non seulement remplir les 
 
 30
 
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en
+vigueur depuis le 1er sept. 2009 (RO 2015 3959).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 1997, en
+vigueur depuis le 1er janv. 1998 (RO 2000 695).
 Abrogé par la D de l’Assemblée de l’Union de Madrid du 26 sept. 1997, avec effet au
 1er janv. 1998 (RO 2000 695).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+
+Enregistrement international des marques. R d’ex. commun
+
+0.232.112.21
+
+échéant), la date et le numéro d’enregistrement (s’ils sont disponibles), le
+nom et l’adresse du titulaire et une reproduction de cette première marque,
+ainsi que la liste de tous les produits et services ou des produits et services
+pertinents figurant dans la demande ou l’enregistrement concernant cette
+première marque, étant entendu que ladite liste peut être rédigée dans la
+langue de ladite demande ou dudit enregistrement,
+vi)89 soit que les motifs sur lesquels le refus provisoire est fondé concernent la
+totalité des produits et services, soit une indication des produits et services
+qui sont concernés, ou qui ne sont pas concernés, par le refus provisoire,
+vii)90 le délai, raisonnable eu égard aux circonstances, pour présenter une requête
+en réexamen ou un recours se rapportant au refus provisoire d’office ou au
+refus provisoire fondé sur une opposition et, le cas échéant, pour présenter
+une réponse à l’opposition, de préférence avec une indication de la date à laquelle ledit délai expire, ainsi que l’autorité compétente pour connaître de
+cette requête en réexamen, de ce recours ou de cette réponse, avec indication, le cas échéant, de l’obligation de présenter la requête en réexamen, le
+recours ou la réponse par l’intermédiaire d’un mandataire qui a son adresse
+sur le territoire de la partie contractante dont l’Office a prononcé le refus.
+viii)91 …
+3) [Conditions supplémentaires relatives à une notification de refus provisoire fondé
+sur une opposition]
+Lorsque le refus provisoire de protection est fondé sur une opposition, ou sur une
+opposition et d’autres motifs, la notification doit non seulement remplir les conditions requises à l’al. 2) mais aussi indiquer ce fait ainsi que le nom et l’adresse de
+l’opposant; toutefois, nonobstant l’al. 2)v), l’Office qui fait la notification doit,
+lorsque l’opposition est fondée sur une marque qui a fait l’objet d’une demande ou
+d’un enregistrement, communiquer la liste des produits et services sur lesquels
+l’opposition est fondée et peut, en outre, communiquer la liste complète des produits
+et services de cette demande antérieure ou de cet enregistrement antérieur, étant
+entendu que lesdites listes peuvent être rédigées dans la langue de la demande antérieure ou de l’enregistrement antérieur.92
+4) [Inscription; transmission de copies des notifications]
+Le Bureau international inscrit le refus provisoire au registre international avec les
+données figurant dans la notification et avec une indication de la date à laquelle la
+notification a été envoyée au Bureau international ou est réputée l’avoir été en vertu
+de la règle 18.1)d) et en transmet une copie à l’Office d’origine, si cet Office a fait
+89
+90
+91
+92
+
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 Abrogé par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, avec effet au
 1er avr. 2002 (RO 2004 5131).
-
-Enregistrement international des marques. R d’ex. commun
-
-0.232.112.21
-
-l’opposant; toutefois, nonobstant l’al. 2)v), l’Office qui fait la notification doit,
-lorsque l’opposition est fondée sur une marque qui a fait l’objet d’une demande ou
-d’un enregistrement, communiquer la liste des produits et services sur lesquels
-l’opposition est fondée et peut, en outre, communiquer la liste complète des produits
-et services de cette demande antérieure ou de cet enregistrement antérieur, étant
-entendu que lesdites listes peuvent être rédigées dans la langue de la demande antérieure ou de l’enregistrement antérieur.89
-4) [Inscription; transmission de copies des notifications]
-Le Bureau international inscrit le refus provisoire au registre international avec les
-données figurant dans la notification et avec une indication de la date à laquelle la
-notification a été envoyée au Bureau international ou est réputée l’avoir été en vertu
-de la règle 18.1)d) et en transmet une copie à l’Office d’origine, si cet Office a fait
-savoir au Bureau international qu’il souhaite recevoir de telles copies, et en même
-temps au titulaire.90
-5) [Déclarations relatives à la possibilité d’un réexamen]91
-a) à c)92 …
-d)
-
-L’Office d’une partie contractante peut, dans une déclaration, notifier au Directeur général le fait que, conformément à la législation de ladite partie contractante,
-i) tout refus provisoire notifié au Bureau international fait l’objet d’un réexamen par ledit Office, que ce réexamen ait été demandé par le titulaire ou non, et
-ii)93 la décision prise à l’issue dudit réexamen peut faire l’objet d’un nouveau réexamen ou d’un recours devant l’Office.
-Lorsque cette déclaration s’applique et que l’Office n’est pas en mesure de
-communiquer ladite décision directement au titulaire de l’enregistrement international concerné, l’Office adresse au Bureau international, nonobstant le
-fait que toutes les procédures devant ledit Office concernant la protection de
-la marque peuvent ne pas être achevées, la déclaration visée à la
-règle 18ter.2) ou 3) immédiatement après ladite décision. Toute nouvelle décision ayant une incidence sur la protection de la marque est adressée au Bureau international conformément à la règle 18ter.4).
-
-e)94 L’Office d’une partie contractante peut, dans une déclaration, notifier au Directeur général le fait que, conformément à la législation de ladite partie con89
-90
-91
-92
-93
-
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en
-vigueur depuis le 1er sept. 2009 (RO 2015 3959).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en
-vigueur depuis le 1er sept. 2009 (RO 2015 3959).
-Abrogées par la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, avec effet au
-1er sept. 2009 (RO 2015 3959).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en
 vigueur depuis le 1er sept. 2009 (RO 2015 3959).
 
@@ -1701,85 +1704,130 @@ vigueur depuis le 1er sept. 2009 (RO 2015 3959).
 
 Propriété industrielle
 
-tractante, un refus provisoire d’office notifié au Bureau international n’est
+savoir au Bureau international qu’il souhaite recevoir de telles copies, et en même
+temps au titulaire.93
+5) [Déclarations relatives à la possibilité d’un réexamen]94
+a) à c)95 …
+d)
+
+L’Office d’une partie contractante peut, dans une déclaration, notifier au Directeur général le fait que, conformément à la législation de ladite partie contractante,
+i) tout refus provisoire notifié au Bureau international fait l’objet d’un réexamen par ledit Office, que ce réexamen ait été demandé par le titulaire ou non, et
+ii)96 la décision prise à l’issue dudit réexamen peut faire l’objet d’un nouveau réexamen ou d’un recours devant l’Office.
+Lorsque cette déclaration s’applique et que l’Office n’est pas en mesure de
+communiquer ladite décision directement au titulaire de l’enregistrement international concerné, l’Office adresse au Bureau international, nonobstant le
+fait que toutes les procédures devant ledit Office concernant la protection de
+la marque peuvent ne pas être achevées, la déclaration visée à la
+règle 18ter.2) ou 3) immédiatement après ladite décision. Toute nouvelle décision ayant une incidence sur la protection de la marque est adressée au Bureau international conformément à la règle 18ter.4).
+
+e)97 L’Office d’une partie contractante peut, dans une déclaration, notifier au Directeur général le fait que, conformément à la législation de ladite partie contractante, un refus provisoire d’office notifié au Bureau international n’est
 pas susceptible de réexamen devant ledit Office. Lorsque cette déclaration
 s’applique, toute notification d’un refus provisoire d’office émise par ledit
 Office est réputée inclure une déclaration conformément à la règle 18ter.2)ii)
 ou 3).
-6) …95
+
+93
+94
+95
+96
+97
+
+32
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en
+vigueur depuis le 1er sept. 2009 (RO 2015 3959).
+Abrogées par la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, avec effet au
+1er sept. 2009 (RO 2015 3959).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en
+vigueur depuis le 1er sept. 2009 (RO 2015 3959).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en
+vigueur depuis le 1er sept. 2009 (RO 2015 3959).
+
+Enregistrement international des marques. R d’ex. commun
+
+0.232.112.21
+
+6) …98
 Règle 18
 
-Notifications de refus provisoire irrégulières96
+Notifications de refus provisoire irrégulières99
 
 1) [Partie contractante désignée en vertu de l’Arrangement]
 a)
 
 Une notification de refus provisoire communiquée par l’Office d’une partie
 contractante désignée en vertu de l’Arrangement n’est pas considérée
-comme telle par le Bureau international97
-i)98 si elle ne contient aucun numéro d’enregistrement international, à
+comme telle par le Bureau international100
+i)101 si elle ne contient aucun numéro d’enregistrement international, à
 moins que d’autres indications contenues dans la notification ne permettent d’identifier l’enregistrement international auquel le refus provisoire se rapporte,
 ii) si elle n’indique aucun motif de refus, ou
-iii)99 si elle est adressée tardivement au Bureau international, c’est-à-dire
-après l’expiration d’un délai d’un an à compter de la date à laquelle a
-été effectuée l’inscription de l’enregistrement international ou l’inscription de la désignation postérieure à l’enregistrement international, étant
-entendu que cette date est la même que celle de l’envoi de la notification de l’enregistrement international ou de la désignation postérieure.
+iii)102
+si elle est adressée tardivement au Bureau international, c’est-àdire après l’expiration d’un délai d’un an à compter de la date à laquelle
+a été effectuée l’inscription de l’enregistrement international ou
+l’inscription de la désignation postérieure à l’enregistrement international, étant entendu que cette date est la même que celle de l’envoi de la
+notification de l’enregistrement international ou de la désignation postérieure.
 
-b)100 Lorsque le sous-alinéa a) s’applique, le Bureau international transmet néanmoins une copie de la notification au titulaire, informe en même temps le titulaire et l’Office qui a envoyé la notification de refus provisoire que celle-ci
+b)103 Lorsque le sous-alinéa a) s’applique, le Bureau international transmet néanmoins une copie de la notification au titulaire, informe en même temps le titulaire et l’Office qui a envoyé la notification de refus provisoire que celle-ci
 n’est pas considérée comme telle par le Bureau international et en indique
 les raisons.
 c)
-94
 
-Si la notification101
+98
+99
+100
+101
+102
+103
+104
+105
 
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en
-vigueur depuis le 1er sept. 2009 (RO 2015 3959).
-95
+Si la notification104
+i)105 n’est pas signée au nom de l’Office qui l’a communiquée, ou ne remplit
+pas les conditions fixées à la règle 2 ou la condition requise à la
+règle 6.2),
+
 Abrogé par la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, avec effet au
 1er sept. 2009 (RO 2015 3959).
-96
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-97
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-98
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-99
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-100 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-101 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 
-32
-
-Enregistrement international des marques. R d’ex. commun
+33
 
 0.232.112.21
 
-i)102 n’est pas signée au nom de l’Office qui l’a communiquée, ou ne remplit
-pas les conditions fixées à la règle 2 ou la condition requise à la
-règle 6.2),
-ii) ne contient pas, le cas échéant, d’indications détaillées sur la marque
+Propriété industrielle
+
+ii)
+
+ne contient pas, le cas échéant, d’indications détaillées sur la marque
 avec laquelle la marque qui fait l’objet de l’enregistrement international
 semble être en conflit (règle 17.2)v) et 3)),
-iii)103
+iii)106
 ne remplit pas les conditions fixées à la règle 17.2)vi),
-iv)104
+iv)107
 ne remplit pas les conditions fixées à la règle 17.2)vii), ou
-v)105 …
+v)108 …
 vi) ne contient pas, le cas échéant, le nom et l’adresse de l’opposant ni
 l’indication des produits et services sur lesquels l’opposition est fondée
 (règle 17.3)), le Bureau international, sauf lorsque le sous-alinéa d)
 s’applique, inscrit néanmoins le refus provisoire au registre international.
 Le Bureau international invite l’Office qui a communiqué le refus provisoire
 à envoyer une notification régularisée dans un délai de deux mois à compter
-de l’invitation et transmet au titulaire une copie de la notification de refus irrégulière et de l’invitation envoyée à l’Office concerné.106
-d)107 Lorsque la notification ne remplit pas les conditions fixées à la
+de l’invitation et transmet au titulaire une copie de la notification de refus irrégulière et de l’invitation envoyée à l’Office concerné.109
+d)110 Lorsque la notification ne remplit pas les conditions fixées à la
 règle 17.2)vii), le refus provisoire n’est pas inscrit au registre international.
 Toutefois, si une notification régularisée est envoyée dans le délai mentionné
 au sous-alinéa c), elle sera réputée, aux fins de l’art. 5 de l’Arrangement,
@@ -1789,18 +1837,20 @@ ce délai, elle n’est pas considérée comme une notification de refus proviso
 titulaire et l’Office qui a envoyé la notification du fait que la notification de
 refus provisoire n’est pas considérée comme telle par le Bureau international
 et en indique les raisons.
-e)108 Toute notification régularisée indique, lorsque la législation applicable le
+e)111 Toute notification régularisée indique, lorsque la législation applicable le
 permet, un nouveau délai, raisonnable eu égard aux circonstances, pour présenter une requête en réexamen ou un recours se rapportant au refus provisoire prononcé d’office ou au refus provisoire fondé sur une opposition et, le
-102
-103
-104
-105
+cas échéant, pour présenter une réponse à l’opposition, avec de préférence
+une indication de la date à laquelle ledit délai expire.
+
 106
 107
 108
+109
+110
+111
 
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+34
+
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
@@ -1814,18 +1864,14 @@ depuis le 1er avr. 2002 (RO 2004 5131).
 Introduite par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
 depuis le 1er avr. 2002 (RO 2004 5131).
 
-33
+Enregistrement international des marques. R d’ex. commun
 
 0.232.112.21
 
-Propriété industrielle
-
-cas échéant, pour présenter une réponse à l’opposition, avec de préférence
-une indication de la date à laquelle ledit délai expire.
-f)109 Le Bureau international transmet une copie de toute notification régularisée
+f)112 Le Bureau international transmet une copie de toute notification régularisée
 au titulaire.
 2) [Partie contractante désignée en vertu du Protocole]
-a)110 L’al. 1) s’applique également dans le cas d’une notification de refus provisoire communiquée par l’Office d’une partie contractante désignée en vertu
+a)113 L’al. 1) s’applique également dans le cas d’une notification de refus provisoire communiquée par l’Office d’une partie contractante désignée en vertu
 du Protocole, étant entendu que le délai visé à l’al. 1)a)iii) est le délai applicable selon l’art. 5.2)a) ou, sous réserve de l’art. 9sexies.1)b) du Protocole, selon l’art. 5.2)b) ou c)ii) du Protocole.
 b)
 
@@ -1834,43 +1880,49 @@ l’Office de la partie contractante concernée doit donner au Bureau internatio
 cette information est donnée après l’expiration de ce délai, elle est réputée ne
 pas avoir été donnée et le Bureau international en informe l’Office concerné.
 
-c)111 Lorsque la notification de refus provisoire est faite en vertu de l’art. 5.2)c)ii)
+c)114 Lorsque la notification de refus provisoire est faite en vertu de l’art. 5.2)c)ii)
 du Protocole sans que les conditions de l’art. 5.2)c)i) aient été remplies, cette
 notification de refus provisoire n’est pas considérée comme telle. Dans un
 tel cas, le Bureau international transmet néanmoins une copie de la notification au titulaire, informe en même temps le titulaire et l’Office qui a envoyé
 la notification du fait que la notification de refus provisoire n’est pas considérée comme telle par le Bureau international et en indique les raisons.
-Règle 18bis 112 Situation provisoire de la marque dans une partie
+Règle 18bis 115 Situation provisoire de la marque dans une partie
 contractante désignée
 1) [Examen d’office achevé, mais opposition ou observations de la part de tiers
 encore possibles]
 a)
 
-109
+112
+113
+114
+115
+116
 
 Un Office qui n’a pas communiqué de notification de refus provisoire peut,
 dans le délai applicable en vertu de l’art. 5.2) de l’Arrangement ou de l’art.
 5.2)a) ou b) du Protocole, envoyer au Bureau international une déclaration
 indiquant que l’examen d’office est achevé et que l’Office n’a relevé aucun
 motif de refus mais que la protection de la marque peut encore faire l’objet
+d’une opposition ou d’observations de la part de tiers; l’Office indiquera
+jusqu’à quelle date les oppositions ou observations peuvent être formées116.
 
 Introduite par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
 depuis le 1er avr. 2002 (RO 2004 5131).
-110 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2007, en
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2007, en
 vigueur depuis le 1er sept. 2008 (RO 2009 591).
-111 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-112 Introduite par la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en vigueur
+Introduite par la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en vigueur
 depuis le 1er sept. 2009 (RO 2015 3959).
+Déclaration interprétative approuvée par l’Assemblée de l’Union de Madrid: «Dans la
+règle 18bis, la référence aux observations de la part de tiers s’applique uniquement aux
+parties contractantes dont la législation prévoit cette possibilité.»
 
-34
-
-Enregistrement international des marques. R d’ex. commun
+35
 
 0.232.112.21
-
-d’une opposition ou d’observations de la part de tiers; l’Office indiquera
-jusqu’à quelle date les oppositions ou observations peuvent être formées113.
 b)
+
+Propriété industrielle
 
 Un Office qui a communiqué une notification de refus provisoire peut envoyer au Bureau international une déclaration indiquant que l’examen
 d’office est achevé mais que la protection de la marque peut encore faire
@@ -1881,47 +1933,46 @@ Le Bureau international inscrit au registre international toute déclaration re�
 vertu de la présente règle, il en informe le titulaire et, lorsque la déclaration a été
 communiquée, ou peut être reproduite, sous forme de document distinct, il transmet
 une copie de ce document au titulaire.
-Règle 18ter 114 Décision finale concernant la situation de la marque dans une partie
+Règle 18ter 117 Décision finale concernant la situation de la marque dans une partie
 contractante désignée
 1) [Déclaration d’octroi de la protection lorsque aucune notification de refus
-provsoire n’a été communiquée]115
+provsoire n’a été communiquée]118
 Lorsque, avant l’expiration du délai applicable en vertu de l’art. 5.2) de
 l’Arrangement ou de l’art. 5.2)a), b) ou c) du Protocole, toutes les procédures devant
 un Office sont achevées et qu’il n’y a pas de motif pour cet Office de refuser la
 protection, cet Office envoie au Bureau international, dès que possible et avant
 l’expiration de ce délai, une déclaration selon laquelle la protection de la marque qui
 fait l’objet de l’enregistrement international est accordée dans la partie contractante
-concernée116.
+concernée119.
 2) [Déclaration d’octroi de la protection faisant suite à un refus provisoire]
 Sauf s’il envoie une déclaration en vertu de l’al. 3), un Office qui a communiqué une
 notification de refus provisoire envoie au Bureau international, une fois que toutes
 les procédures devant cet Office concernant la protection de la marque sont achevées
+
+117
+
 i)
 
 soit une déclaration indiquant que le refus provisoire est retiré et que la protection de la marque est accordée, dans la partie contractante concernée,
 pour tous les produits et services pour lesquels la protection a été demandée,
 
-113
-
-Déclaration interprétative approuvée par l’Assemblée de l’Union de Madrid: «Dans la
-règle 18bis, la référence aux observations de la part de tiers s’applique uniquement aux
-parties contractantes dont la législation prévoit cette possibilité.»
-114 Introduite par la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en vigueur
-depuis le 1er sept. 2009 (RO 2015 3959).
-115 Lorsqu’elle a adopté cette disposition, l’Assemblée de l’Union de Madrid a considéré
-qu’une déclaration d’octroi de la protection pouvait se rapporter à plusieurs enregistrements internationaux et prendre la forme d’une liste, communiquée par voie électronique
-ou sur papier, permettant d’identifier ces enregistrements internationaux.
-116 Lorsqu’elle a adopté les alinéas 1) et 2) de cette règle, l’Assemblée de l’Union de Madrid
-a considéré que lorsque la règle 34.3) sera applicable, l’octroi de la protection sera subordonné au paiement de la deuxième partie de la taxe.
-
-35
-
-0.232.112.21
 ii)
 
-Propriété industrielle
-
 soit une déclaration indiquant les produits et services pour lesquels la protection de la marque est accordée dans la partie contractante concernée.
+
+Introduite par la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en vigueur
+depuis le 1er sept. 2009 (RO 2015 3959).
+118 Lorsqu’elle a adopté cette disposition, l’Assemblée de l’Union de Madrid a considéré
+qu’une déclaration d’octroi de la protection pouvait se rapporter à plusieurs enregistrements internationaux et prendre la forme d’une liste, communiquée par voie électronique
+ou sur papier, permettant d’identifier ces enregistrements internationaux.
+119 Lorsqu’elle a adopté les alinéas 1) et 2) de cette règle, l’Assemblée de l’Union de Madrid
+a considéré que lorsque la règle 34.3) sera applicable, l’octroi de la protection sera subordonné au paiement de la deuxième partie de la taxe.
+
+36
+
+Enregistrement international des marques. R d’ex. commun
+
+0.232.112.21
 
 3) [Confirmation de refus provisoire total]
 Un Office qui a envoyé au Bureau international une notification de refus provisoire
@@ -1930,11 +1981,13 @@ Office concernant la protection de la marque sont achevées et que cet Office a
 décidé de confirmer le refus de la protection de la marque dans la partie contractante
 concernée pour tous les produits et services, une déclaration à cet effet.
 4) [Nouvelle décision]
-Lorsque, après l’envoi d’une déclaration en vertu soit de l’al. 2), soit de l’al. 3), une
-nouvelle décision a une incidence sur la protection de la marque, l’Office, dans la
-mesure où il a connaissance de cette décision, envoie au Bureau international une
-nouvelle déclaration indiquant les produits et services pour lesquels la marque est
-protégée dans la partie contractante considérée117.
+Lorsqu’une notification de refus provisoire n’a pas été envoyée dans le délai applicable en vertu de l’art. 5.2) de l’Arrangement ou du Protocole, ou lorsque, après
+l’envoi d’une déclaration en vertu de l’al. 1), 2), ou 3), une nouvelle décision, prise
+par l’Office ou une autre autorité, a une incidence sur la protection de la marque,
+l’Office, dans la mesure où il a connaissance de cette décision, sans préjudice de la
+règle 19, envoie au Bureau international une nouvelle déclaration indiquant le statut
+de la marque et, s’il y a lieu, les produits et services pour lesquels la marque est
+protégée dans la partie contractante considérée120.121
 5) [Inscription, information au titulaire et transmission de copies]
 Le Bureau international inscrit au registre international toute déclaration reçue en
 vertu de la présente règle, il en informe le titulaire et, lorsque la déclaration a été
@@ -1960,23 +2013,26 @@ le fait que l’invalidation ne peut plus faire l’objet d’un recours,
 
 iii) le numéro de l’enregistrement international,
 iv) le nom du titulaire,
+
+120
+
+Déclaration interprétative approuvée par l’Assemblée de l’Union de Madrid:
+«Dans la règle 18ter.4), la référence à une nouvelle décision ayant une incidence sur la
+protection de la marque couvre également le cas d’une nouvelle décision prise par
+l’Office, par exemple en cas de restitutio in integrum, même si cet Office a déjà déclaré
+que les procédures devant l’Office sont achevées.»
+121 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
+vigueur depuis le 1er nov. 2017 (RO 2017 7187).
+
+37
+
+0.232.112.21
 v)
 
-117
-
-36
+Propriété industrielle
 
 si l’invalidation ne concerne pas la totalité des produits et des services, ceux
 pour lesquels elle a été prononcée ou ceux pour lesquels elle n’a pas été prononcée, et
-
-Déclaration interprétative approuvée par l’Assemblée de l’Union de Madrid: «Dans la
-règle 18ter.4), la référence à une nouvelle décision ayant une incidence sur la protection
-de la marque couvre également le cas d’une nouvelle décision prise par l’Office, par
-exemple en cas de restitutio in integrum, même si cet Office a déjà déclaré que les procédures devant l’Office sont achevées.»
-
-Enregistrement international des marques. R d’ex. commun
-
-0.232.112.21
 
 vi) la date à laquelle l’invalidation a été prononcée ainsi que, si possible, la date
 à laquelle elle prend effet.
@@ -1991,7 +2047,7 @@ informations.
 b)
 
 L’invalidation est inscrite à la date de réception par le Bureau international
-d’une notification remplissant les conditions requises.118
+d’une notification remplissant les conditions requises.122
 
 Règle 20
 
@@ -2011,43 +2067,40 @@ a été restreint sur le territoire de cette partie contractante.
 c)
 
 L’information donnée conformément au sous-alinéa a) ou b) doit consister
-en un résumé des faits principaux relatifs à une telle restriction.119
+en un résumé des faits principaux relatifs à une telle restriction.123
 
 2) [Retrait partiel ou total de la restriction]
 Lorsque le Bureau international a été informé, conformément à l’al. 1), d’une restriction du droit qu’a le titulaire de disposer de l’enregistrement, la partie qui a communiqué cette information informe aussi le Bureau international de tout retrait
-partiel ou total de cette restriction.120
+partiel ou total de cette restriction.124
 3) [Inscription]
 a)
+122
 
 Le Bureau international inscrit au registre international les informations
 communiquées en vertu des al. 1) et 2) et en informe le titulaire, l’Office de
-la partie contractante du titulaire et les Offices des parties contractantes désignées concernées.
-
-118
 
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006, en
 vigueur depuis le 1er avr. 2007 (RO 2009 279).
-119 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+123 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-120 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+124 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 
-37
+38
+
+Enregistrement international des marques. R d’ex. commun
 
 0.232.112.21
+
+la partie contractante du titulaire et les Offices des parties contractantes désignées concernées.
 b)
 
-Propriété industrielle
-
 Les informations communiquées en vertu des al. 1) et 2) sont inscrites à la
-date de leur réception par le Bureau international, à condition que la communication remplisse les conditions requises.121
+date de leur réception par le Bureau international, à condition que la communication remplisse les conditions requises.125
 
-4) …122
-Règle 20bis 123 Licences
+4) …126
+Règle 20bis 127 Licences
 1) [Demande d’inscription d’une licence]
-
-121
-
 a)
 
 Une demande d’inscription d’une licence doit être présentée au Bureau international sur le formulaire officiel prévu à cet effet, par le titulaire ou, si
@@ -2079,22 +2132,26 @@ iii) le fait que la licence ne concerne qu’une partie du territoire d’une pa
 contractante déterminée,
 iv) lorsque le preneur de licence a un mandataire, le nom et l’adresse du
 mandataire, indiqués conformément aux instructions administratives,
-v) lorsque la licence est une licence exclusive ou une licence unique, ce
-fait,
+
+125
 
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006, en
 vigueur depuis le 1er avr. 2007 (RO 2009 279).
-122 Abrogé par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, avec effet au
+126 Abrogé par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, avec effet au
 1er avr. 2002 (RO 2004 5131).
-123 Introduite par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
+127 Introduite par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
 depuis le 1er avr. 2002 (RO 2004 5131).
 
-38
-
-Enregistrement international des marques. R d’ex. commun
+39
 
 0.232.112.21
 
+Propriété industrielle
+
+v)
+
+lorsque la licence est une licence exclusive ou une licence unique, ce
+fait,
 vi) le cas échéant, la durée de la licence.
 d)
 
@@ -2128,13 +2185,16 @@ b)
 La licence est inscrite à la date de réception par le Bureau international
 d’une demande remplissant les conditions requises.
 
-c)124 Nonobstant le sous-al. b), lorsque la poursuite de la procédure a été inscrite
+c)128 Nonobstant le sous-al. b), lorsque la poursuite de la procédure a été inscrite
 en vertu de la règle 5bis, la licence est inscrite au registre international à la
-date d’expiration du délai prescrit à l’al. 2)b).125
+date d’expiration du délai prescrit à l’al. 2)b).129
 4) [Modification ou radiation de l’inscription d’une licence]
 Les al. 1) à 3) s’appliquent mutatis mutandis à une demande de modification ou de
 radiation de l’inscription d’une licence.
 5) [Déclaration selon laquelle l’inscription d’une licence donnée est sans effet]
+
+128
+
 a)
 
 L’Office d’une partie contractante désignée à qui le Bureau international notifie l’inscription d’une licence concernant cette partie contractante peut déclarer que cette inscription est sans effet dans ladite partie contractante.
@@ -2142,23 +2202,22 @@ L’Office d’une partie contractante désignée à qui le Bureau international
 b)
 
 La déclaration visée au sous-alinéa a) doit indiquer
-i) les motifs pour lesquels l’inscription de la licence est sans effet,
-
-124
 
 Introduite par la D de l’Assemblée de l’Union de Madrid du 30 oct. 2014, en vigueur
 depuis le 1er janv. 2015 (RO 2015 3969).
-125 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006, en
+129 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006, en
 vigueur depuis le 1er avr. 2007 (RO 2009 279).
 
-39
+40
+
+Enregistrement international des marques. R d’ex. commun
 
 0.232.112.21
 
-Propriété industrielle
-
+i)
 ii)
 
+les motifs pour lesquels l’inscription de la licence est sans effet,
 lorsque la déclaration ne concerne pas tous les produits et services auxquels la licence se rapporte, les produits et services qui sont concernés,
 ou ceux qui ne sont pas concernés, par la déclaration,
 iii) les dispositions essentielles correspondantes de la loi, et
@@ -2169,7 +2228,7 @@ La déclaration visée au sous-alinéa a) est envoyée au Bureau international
 avant l’expiration d’un délai de 18 mois à compter de la date à laquelle la
 notification visée à l’al. 3) a été envoyée à l’Office concerné.
 
-d)126 Le Bureau international inscrit au registre international toute déclaration
+d)130 Le Bureau international inscrit au registre international toute déclaration
 faite conformément au sous-al. c), et la notifie, selon que la demande
 d’inscription de la licence a été présentée par le titulaire ou par l’Office, audit titulaire ou audit Office. La déclaration est inscrite à la date de réception
 par le Bureau international d’une communication remplissant les conditions
@@ -2206,17 +2265,16 @@ enregistrement international
 Lorsque, conformément à l’art. 4bis.2) de l’Arrangement ou à l’art. 4bis.2) du Protocole, l’Office d’une partie contractante désignée a, à la suite d’une demande présentée directement par le titulaire auprès de cet Office, pris note, dans son registre, du
 fait qu’un enregistrement national ou régional a été remplacé par un enregistrement
 international, cet Office le notifie au Bureau international. Cette notification indique
-
-126
-
-40
+130
 
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006, en
 vigueur depuis le 1er avr. 2007 (RO 2009 279).
 
-Enregistrement international des marques. R d’ex. commun
+41
 
 0.232.112.21
+
+Propriété industrielle
 
 i)
 
@@ -2232,7 +2290,7 @@ iii) la date et le numéro de dépôt, la date et le numéro d’enregistrement 
 remplacé par l’enregistrement international.
 La notification peut aussi inclure des informations sur tout autre droit acquis du fait
 de cet enregistrement national ou régional, sous une forme convenue entre le Bureau
-international et l’Office concerné.127
+international et l’Office concerné.131
 2) [Inscription]
 a)
 
@@ -2241,9 +2299,9 @@ Le Bureau international inscrit au registre international les indications notifi
 b)
 
 Les indications notifiées en vertu de l’al. 1) sont inscrites à la date de réception par le Bureau international d’une notification remplissant les conditions
-requises.128
+requises.132
 
-Règle 21bis 129 Autres faits concernant une revendication d’ancienneté
+Règle 21bis 133 Autres faits concernant une revendication d’ancienneté
 1) [Refus définitif d’une revendication d’ancienneté]
 Lorsqu’une revendication d’ancienneté a été inscrite au registre international à
 l’égard de la désignation d’une organisation contractante, l’Office de cette organisation notifie au Bureau international toute décision définitive refusant, en tout ou en
@@ -2254,6 +2312,9 @@ contractante a, en vertu de la législation de cette organisation contractante, 
 plusieurs marques antérieures dans, ou pour, un Etat membre de cette organisation,
 et lorsque cette revendication a été acceptée par l’Office concerné, cet Office notifie
 ce fait au Bureau international. La notification indique:
+
+131
+
 i)
 
 le numéro de l’enregistrement international concerné, et
@@ -2264,20 +2325,18 @@ le ou les Etats membres dans lesquels, ou pour lesquels, la marque antérieure
 est enregistrée, ainsi que la date à partir de laquelle l’enregistrement de cette
 marque a pris effet et le numéro de l’enregistrement correspondant.
 
-127
-
 Phrase introduite par la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006, en
 vigueur depuis le 1er avr. 2007 (RO 2009 279).
-128 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006, en
+132 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006, en
 vigueur depuis le 1er avr. 2007 (RO 2009 279).
-129 Introduite par la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en vigueur
+133 Introduite par la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en vigueur
 depuis le 1er avr. 2004 (RO 2005 111).
 
-41
+42
+
+Enregistrement international des marques. R d’ex. commun
 
 0.232.112.21
-
-Propriété industrielle
 
 3) [Autres décisions concernant une revendication d’ancienneté]
 L’Office d’une organisation contractante notifie au Bureau international toute autre
@@ -2292,9 +2351,6 @@ Cessation des effets de la demande de base, de l’enregistrement qui
 en est issu ou de l’enregistrement de base
 
 1) [Notification relative à la cessation des effets de la demande de base, de l’enregistrement qui en est issu ou de l’enregistrement de base]
-
-42
-
 a)
 
 Lorsque l’art. 6.3) et 4) de l’Arrangement ou l’art. 6.3) et 4) du Protocole, ou
@@ -2324,18 +2380,25 @@ l’Arrangement, ou à la décision finale visée à la deuxième phrase de l’
 phrase de l’art. 6.3) du Protocole, l’Office d’origine, lorsqu’il en a connaissance, notifie ce fait au Bureau international dès que possible après
 l’expiration de ladite période.
 
-c)
+c)134 À bref délai après que l’action judiciaire ou la procédure visée au sous-al. b)
+a abouti au jugement définitif visé à l’art. 6.4) de l’Arrangement, à la déci134
 
-A bref délai après que l’action judiciaire ou la procédure visée au sous-alinéa b) a abouti au jugement définitif visé à l’art. 6.4) de l’Arrangement, à la
-décision finale visée à la deuxième phrase de l’art. 6.3) du Protocole ou au
-retrait ou à la renonciation visés à la troisième phrase de l’art. 6.3) du Proto-
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
+vigueur depuis le 1er nov. 2017 (RO 2017 7187).
 
-Enregistrement international des marques. R d’ex. commun
+43
 
 0.232.112.21
 
-cole, l’Office d’origine, lorsqu’il en a connaissance, notifie ce fait au Bureau
-international et donne les indications visées au sous-alinéa a)i) à iv).
+Propriété industrielle
+
+sion finale visée à la deuxième phrase de l’art. 6.3) du Protocole ou au retrait
+ou à la renonciation visés à la troisième phrase de l’art. 6.3) du Protocole,
+l’Office d’origine, lorsqu’il en a connaissance, notifie ce fait au Bureau international et donne les indications visées au sous-al. a)i) à iv). Lorsque
+l’action judiciaire ou la procédure visée au sous-al. b) est achevée et n’a pas
+abouti à la décision finale, au retrait ou à la renonciation susmentionné,
+l’Office d’origine, lorsqu’il en a connaissance, ou à la demande du titulaire,
+notifie ce fait au Bureau international.
 2) [Inscription et transmission de la notification; radiation de l’enregistrement international]
 a)
 
@@ -2343,12 +2406,12 @@ Le Bureau international inscrit au registre international la notification visée
 l’al. 1) et transmet une copie de cette notification aux Offices des parties
 contractantes désignées et au titulaire.
 
-b)
-
-Lorsqu’une notification visée à l’al. 1)a) ou c) requiert la radiation de l’enregistrement international et remplit les conditions de cet alinéa, le Bureau
-international radie, dans la mesure applicable, l’enregistrement international
-du registre international.
-
+b)135 Lorsqu’une notification visée à l’al. 1)a) ou c) requiert la radiation de
+l’enregistrement international et remplit les conditions de cet alinéa, le Bureau international radie, dans la mesure applicable, l’enregistrement international du registre international. Le Bureau international radie également,
+dans la mesure applicable, les enregistrements internationaux issus d’un
+changement partiel de titulaire inscrits sous l’enregistrement international
+qui a été radié, à la suite de la notification susmentionnée, et ceux issus de
+leur fusion.
 c)
 
 Lorsque l’enregistrement international a été radié du registre international
@@ -2363,13 +2426,27 @@ iii) lorsque la radiation ne concerne que certains des produits et des services,
 Règle 23
 
 Division ou fusion des demandes de base, des enregistrements qui en
-sont issus ou des enregistrements de base130
+sont issus ou des enregistrements de base136
 
 1) [Notification de la division de la demande de base ou de la fusion des demandes
 de base]
 Lorsque, au cours de la période de cinq ans visée à l’art. 6.3) du Protocole, la demande de base est divisée en plusieurs demandes, ou que plusieurs demandes de
+
+135
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
+vigueur depuis le 1er nov. 2017 (RO 2017 7187).
+136 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+
+44
+
+Enregistrement international des marques. R d’ex. commun
+
+0.232.112.21
+
 base sont fusionnées en une seule demande, l’Office d’origine notifie ce fait au
-Bureau international et indique131
+Bureau international et indique137
 i)
 
 le numéro de l’enregistrement international ou, si l’enregistrement international n’a pas encore été effectué, le numéro de la demande de base,
@@ -2378,23 +2455,7 @@ ii)
 
 le nom du titulaire ou du déposant,
 
-iii)132 le numéro de chaque demande issue de la division ou le numéro de la demande issue de la fusion.
-
-130
-
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-131 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-132 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-
-43
-
-0.232.112.21
-
-Propriété industrielle
-
+iii)138 le numéro de chaque demande issue de la division ou le numéro de la demande issue de la fusion.
 2) [Inscription et notification par le Bureau international]
 Le Bureau international inscrit au registre international la notification visée à l’al. 1)
 et en envoie notification en même temps aux Offices des parties contractantes désignées et au titulaire.
@@ -2405,64 +2466,103 @@ de base si cette division ou cette fusion est intervenue au cours de la période
 ans visée à l’art. 6.3) du Protocole, et à la division de l’enregistrement de base ou à
 la fusion d’enregistrements de base si cette division ou cette fusion est intervenue au
 cours de la période de cinq ans visée à l’art. 6.3) de l’Arrangement et à l’art. 6.3) du
-Protocole.133
+Protocole.139
 
 Chapitre 5
 
 Désignations postérieures; modifications
 
+Règle 23bis 140 Communications des Offices des parties contractantes désignées
+envoyées par l’intermédiaire du Bureau international
+1) [Communications des Offices des parties contractantes désignées qui ne sont pas
+couvertes par le présent règlement d’exécution]
+Lorsque la législation d’une partie contractante désignée n’autorise pas l’Office à
+transmettre une communication concernant un enregistrement international directement au titulaire, cet Office peut demander au Bureau international de transmettre
+cette communication en son nom au titulaire.
+2) [Format de la communication]
+Le Bureau international établit le format dans lequel la communication visée à
+l’al. 1) est envoyée par l’Office concerné.
+137
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+138 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+139 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+140 Introduite par la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en vigueur
+depuis le 1er nov. 2017 (RO 2017 7187).
+
+45
+
+0.232.112.21
+
+Propriété industrielle
+
+3) [Transmission au titulaire]
+Le Bureau international transmet au titulaire la communication visée à l’al. 1), au
+format établi par le Bureau international, sans examiner son contenu ni l’inscrire au
+registre international.
 Règle 24
 
 Désignation postérieure à l’enregistrement international
 
 1) [Capacité]
-a)134 Une partie contractante peut faire l’objet d’une désignation postérieurement
+a)141 Une partie contractante peut faire l’objet d’une désignation postérieurement
 à l’enregistrement international (ci-après dénommée «désignation postérieure») lorsque, au moment de cette désignation, le titulaire remplit les conditions prévues aux art. 1.2) et 2 de l’Arrangement ou à l’art. 2 du Protocole
 pour être le titulaire d’un enregistrement international.
-b)135 Lorsque la partie contractante du titulaire est liée par l’Arrangement, le titulaire peut désigner, en vertu de l’Arrangement, toute partie contractante qui
+b)142 Lorsque la partie contractante du titulaire est liée par l’Arrangement, le titulaire peut désigner, en vertu de l’Arrangement, toute partie contractante qui
 est liée par l’Arrangement, à condition que lesdites parties contractantes ne
 soient pas toutes deux liées aussi par le Protocole.
-c)136 Lorsque la partie contractante du titulaire est liée par le Protocole, le titulaire
+c)143 Lorsque la partie contractante du titulaire est liée par le Protocole, le titulaire
 peut désigner, en vertu du Protocole, toute partie contractante qui est liée par
 le Protocole, que lesdites parties contractantes soient ou non toutes deux
 liées aussi par l’Arrangement.
+2) [Présentation; formulaire et signature]
+a)144 Une désignation postérieure doit être présentée au Bureau international par
+le titulaire ou par l’Office de la partie contractante du titulaire; toutefois,
+i)145 …
+ii) lorsqu’une ou plusieurs des parties contractantes sont désignées en vertu de l’Arrangement, la désignation postérieure doit être présentée par
+l’Office de la partie contractante du titulaire;
+iii)146 lorsque l’al. 7) s’applique, la désignation postérieure issue d’une conversion doit être présentée par l’Office de l’organisation contractante.
+b)
 
-133
+141
+142
+143
+144
+145
+146
 
+46
+
+La désignation postérieure doit être présentée sur le formulaire officiel en un
+exemplaire. Lorsqu’elle est présentée par le titulaire, elle doit être signée par
+le titulaire. Lorsqu’elle est présentée par un Office, elle doit être signée par
+
+Nouvelle teneur la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
+depuis le 4 oct. 2001 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2007, en
+vigueur depuis le 1er sept. 2008 (RO 2009 591).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2007, en
+vigueur depuis le 1er sept. 2008 (RO 2009 591).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-134 Nouvelle teneur la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
-depuis le 4 oct. 2001 (RO 2004 5131).
-135 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2007, en
-vigueur depuis le 1er sept. 2008 (RO 2009 591).
-136 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2007, en
-vigueur depuis le 1er sept. 2008 (RO 2009 591).
-
-44
+Abrogé par la D de l’Assemblée de l’Union de Madrid du 9 oct. 2012, avec effet au
+1er janv. 2013 (RO 2015 3967).
+Introduit par la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en vigueur
+depuis le 1er avr. 2004 (RO 2005 111).
 
 Enregistrement international des marques. R d’ex. commun
 
 0.232.112.21
 
-2) [Présentation; formulaire et signature]
-a)137 Une désignation postérieure doit être présentée au Bureau international par
-le titulaire ou par l’Office de la partie contractante du titulaire; toutefois,
-i)138 …
-ii) lorsqu’une ou plusieurs des parties contractantes sont désignées en vertu de l’Arrangement, la désignation postérieure doit être présentée par
-l’Office de la partie contractante du titulaire;
-iii)139 lorsque l’al. 7) s’applique, la désignation postérieure issue d’une conversion doit être présentée par l’Office de l’organisation contractante.
-b)
-
-La désignation postérieure doit être présentée sur le formulaire officiel en un
-exemplaire. Lorsqu’elle est présentée par le titulaire, elle doit être signée par
-le titulaire. Lorsqu’elle est présentée par un Office, elle doit être signée par
 cet Office et, lorsque l’Office l’exige, aussi par le titulaire. Lorsqu’elle est
 présentée par un Office et que cet Office, sans exiger que la désignation postérieure soit signée par le titulaire, autorise qu’elle soit aussi signée par le titulaire, le titulaire peut signer la désignation postérieure.
-
 3) [Contenu]
 a)
 
-Sous réserve de l’al. 7)b), la désignation postérieure doit contenir ou indiquer140
+Sous réserve de l’al. 7)b), la désignation postérieure doit contenir ou indiquer147
 i) le numéro de l’enregistrement international concerné,
 ii) le nom et l’adresse du titulaire,
 iii) la partie contractante qui est désignée,
@@ -2482,39 +2582,36 @@ b)
 Lorsque la désignation postérieure concerne une partie contractante qui a fait
 une notification en vertu de la règle 7.2), cette désignation postérieure doit
 aussi contenir une déclaration d’intention d’utiliser la marque sur le territoire
-
-137
-
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-138 Abrogé par la D de l’Assemblée de l’Union de Madrid du 9 oct. 2012, avec effet au
-1er janv. 2013 (RO 2015 3967).
-139 Introduit par la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en vigueur
-depuis le 1er avr. 2004 (RO 2005 111).
-140 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en
-vigueur depuis le 1er avr. 2004 (RO 2005 111).
-
-45
-
-0.232.112.21
-
-Propriété industrielle
-
 de cette partie contractante; la déclaration doit, selon ce qui est prescrit par
 cette partie contractante,
 i) être signée par le titulaire lui-même et être faite sur un formulaire officiel distinct annexé à la désignation postérieure, ou
 ii) être comprise dans la désignation postérieure.
-c)141 La désignation postérieure peut également contenir
+
+c)148 La désignation postérieure peut également contenir
 i) les indications et la ou les traductions, selon le cas, visées à la règle
 9.4)b),
 ii) une requête tendant à ce que la désignation postérieure prenne effet
 après l’inscription d’une modification ou d’une radiation concernant
 l’enregistrement international en cause ou après le renouvellement de
 l’enregistrement international,
-iii)142 lorsque la désignation postérieure concerne une organisation contractante, les indications visées à la règle 9.5)g)i), qui sont fournies sur un
+iii)149 lorsque la désignation postérieure concerne une organisation contractante, les indications visées à la règle 9.5)g)i), qui sont fournies sur un
+
+147
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en
+vigueur depuis le 1er avr. 2004 (RO 2005 111).
+148 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 1997, en
+vigueur depuis le 1er janv. 1998 (RO 2000 695).
+
+47
+
+0.232.112.21
+
+Propriété industrielle
+
 formulaire officiel annexé à la désignation postérieure, et les indications
 visées à la règle 9.5)g)ii).
-d)143 Lorsque l’enregistrement international est fondé sur une demande de base,
+d)150 Lorsque l’enregistrement international est fondé sur une demande de base,
 une désignation postérieure faite en vertu de l’Arrangement doit être accompagnée d’une déclaration, signée par l’Office d’origine, certifiant que cette
 demande a abouti à un enregistrement et indiquant la date et le numéro de
 cet enregistrement, à moins que cette déclaration n’ait déjà été reçue par le
@@ -2523,37 +2620,19 @@ Bureau international.
 La désignation postérieure donne lieu au paiement des émoluments et taxes précisés
 ou visés au point 5 du barème des émoluments et taxes.
 5) [Irrégularités]
-a)144 Si la désignation postérieure ne remplit pas les conditions requises, et sous
+a)151 Si la désignation postérieure ne remplit pas les conditions requises, et sous
 réserve de l’al. 10), le Bureau international notifie ce fait au titulaire et, si la
 désignation postérieure a été présentée par un Office, à cet Office.
 b)
-
-141
 
 Si l’irrégularité n’est pas corrigée dans un délai de trois mois à compter de la
 date de sa notification par le Bureau international, la désignation postérieure
 est réputée abandonnée, et le Bureau international notifie ce fait en même
 temps au titulaire et, si la désignation postérieure a été présentée par un Office, à cet Office, et il rembourse à l’auteur du paiement les émoluments et
-
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 1997, en
-vigueur depuis le 1er janv. 1998 (RO 2000 695).
-142 Introduit par la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en vigueur
-depuis le 1er avr. 2004 (RO 2005 111).
-143 Introduite par la D de l’Assemblée de l’Union de Madrid du 26 sept. 1997
-(RO 2000 695). Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du
-26 sept. 2001, en vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-144 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en
-vigueur depuis le 1er avr. 2004 (RO 2005 111).
-
-46
-
-Enregistrement international des marques. R d’ex. commun
-
-0.232.112.21
-
 taxes payés, après déduction d’un montant correspondant à la moitié de
 l’émolument de base visé au point 5.1 du barème des émoluments et taxes.
-c)145 Nonobstant les sous-alinéas a) et b), lorsque les conditions fixées à l’al. 1)b)
+
+c)152 Nonobstant les sous-alinéas a) et b), lorsque les conditions fixées à l’al. 1)b)
 ou c) ne sont pas remplies à l’égard d’une ou de plusieurs des parties contractantes désignées, la désignation postérieure est réputée ne pas contenir la
 désignation de ces parties contractantes, et tous les compléments
 d’émoluments ou taxes individuelles déjà payés au titre de ces parties contractantes sont remboursés. Lorsque les conditions de l’al. 1)b) ou c) ne sont
@@ -2561,11 +2640,29 @@ remplies à l’égard d’aucune des parties contractantes désignées, le sous
 6) [Date de la désignation postérieure]
 a)
 
+149
+
 Une désignation postérieure présentée au Bureau international directement
 par le titulaire porte, sous réserve du sous-alinéa c)i), la date de sa réception
 par le Bureau international.
 
-b)146 Une désignation postérieure présentée au Bureau international par un Office
+Introduit par la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en vigueur
+depuis le 1er avr. 2004 (RO 2005 111).
+150 Introduite par la D de l’Assemblée de l’Union de Madrid du 26 sept. 1997
+(RO 2000 695). Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du
+26 sept. 2001, en vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+151 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en
+vigueur depuis le 1er avr. 2004 (RO 2005 111).
+152 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+
+48
+
+Enregistrement international des marques. R d’ex. commun
+
+0.232.112.21
+
+b)153 Une désignation postérieure présentée au Bureau international par un Office
 porte, sous réserve du sous-al. c)i), d) et e), la date à laquelle elle a été reçue
 par cet Office, à condition que ladite désignation ait été reçue par le Bureau
 international dans un délai de deux mois à compter de cette date. Si la désignation postérieure n’a pas été reçue par le Bureau international dans ce délai, elle porte, sous réserve du sous-al. c)i), d) et e), la date de sa réception
@@ -2586,26 +2683,11 @@ ii) une irrégularité portant sur les conditions autres que celles visées aux
 alinéas 3)a)i), iii) et iv) et b)i) n’a pas d’incidence sur la date applicable
 en vertu du sous-alinéa a) ou du sous-alinéa b), selon le cas.
 
-d)147 Nonobstant les sous-alinéas a), b) et c), lorsque la désignation postérieure
+d)154 Nonobstant les sous-alinéas a), b) et c), lorsque la désignation postérieure
 contient une requête présentée conformément à l’al. 3)c)ii), elle peut porter
 une date postérieure à celle qui résulte de l’application du sous-alinéa a), b)
 ou c).
-145
-
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-146 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en
-vigueur depuis le 1er avr. 2004 (RO 2005 111).
-147 Introduite par la D de l’Assemblée de l’Union de Madrid du 26 sept. 1997, en vigueur
-depuis le 1er janv. 1998 (RO 2000 695).
-
-47
-
-0.232.112.21
-
-Propriété industrielle
-
-e)148 Lorsqu’une désignation postérieure est issue d’une conversion conformément à l’al. 7), cette désignation postérieure porte la date à laquelle la désignation de l’organisation contractante a été inscrite au registre international.
+e)155 Lorsqu’une désignation postérieure est issue d’une conversion conformément à l’al. 7), cette désignation postérieure porte la date à laquelle la désignation de l’organisation contractante a été inscrite au registre international.
 7) [Désignation postérieure issue d’une conversion]
 a)
 
@@ -2617,51 +2699,54 @@ b)
 
 une demande de conversion selon le sous-al. a) indique les éléments visés à
 l’al. 3)a)i) à iii) et v), ainsi que:
-i) l’organisation contractante dont la désignation doit être convertie; et
-ii) le fait que la désignation postérieure d’un Etat membre issue de la conversion concerne tous les produits et services couverts par la désignation de l’organisation contractante ou, si la désignation postérieure de
-cet État membre concerne une partie seulement de ces produits et services, ces produits et services.149
+
+153
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en
+vigueur depuis le 1er avr. 2004 (RO 2005 111).
+154 Introduite par la D de l’Assemblée de l’Union de Madrid du 26 sept. 1997, en vigueur
+depuis le 1er janv. 1998 (RO 2000 695).
+155 Introduite par la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en vigueur
+depuis le 1er avr. 2004 (RO 2005 111).
+
+49
+
+0.232.112.21
+i)
+ii)
+
+Propriété industrielle
+
+l’organisation contractante dont la désignation doit être convertie; et
+le fait que la désignation postérieure d’un Etat membre issue de la conversion concerne tous les produits et services couverts par la désignation de l’organisation contractante ou, si la désignation postérieure de
+cet État membre concerne une partie seulement de ces produits et services, ces produits et services.156
 
 8) [Inscription et notification]
 Lorsque le Bureau international constate que la désignation postérieure remplit les
 conditions requises, il l’inscrit au registre international et notifie ce fait à l’Office de
 la partie contractante qui a été désignée dans la désignation postérieure, et il en
 informe en même temps le titulaire et, si la désignation postérieure a été présentée
-par un Office, cet Office.150
+par un Office, cet Office.157
 9) [Refus]
-Les règles 16 à 18ter s’appliquent mutatis mutandis.151
+Les règles 16 à 18ter s’appliquent mutatis mutandis.158
 10) [Désignation postérieure non considérée comme telle]
 Si les conditions de l’al. 2)a) ne sont pas remplies, la désignation postérieure n’est
-pas considérée comme telle et le Bureau international en informe l’expéditeur.152
-
-148
-149
-150
-151
-152
-
-48
-
-Introduite par la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en vigueur
-depuis le 1er avr. 2004 (RO 2005 111).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en
-vigueur depuis le 1er avr. 2004 (RO 2005 111).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en
-vigueur depuis le 1er avr. 2004 (RO 2005 111).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en
-vigueur depuis le 1er sept. 2009 (RO 2015 3959).
-Introduit par la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en vigueur
-depuis le 1er avr. 2004 (RO 2005 111).
-
-Enregistrement international des marques. R d’ex. commun
-
+pas considérée comme telle et le Bureau international en informe l’expéditeur.159
 Règle 25
 
-0.232.112.21
-
-Demande d’inscription153
+Demande d’inscription d’une modification; demande d’inscription
+d’une radiation160
 
 1) [Présentation de la demande]
 a)
+
+156
+157
+158
+159
+160
+
+50
 
 Une demande d’inscription doit être présentée au Bureau international, en un
 seul exemplaire, sur le formulaire officiel correspondant lorsque cette demande se rapporte à :
@@ -2670,118 +2755,132 @@ ou partie des produits et services et à l’égard de l’ensemble ou de certai
 ii) une limitation de la liste des produits et services à l’égard de l’ensemble
 ou de certaines des parties contractantes désignées;
 iii) une renonciation à l’égard de certaines des parties contractantes désignées pour tous les produits et services;
-iv)154 une modification du nom ou de l’adresse du titulaire ou, lorsque le titulaire est une personne morale, l’introduction ou une modification des
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en
+vigueur depuis le 1er avr. 2004 (RO 2005 111).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en
+vigueur depuis le 1er avr. 2004 (RO 2005 111).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en
+vigueur depuis le 1er sept. 2009 (RO 2015 3959).
+Introduit par la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en vigueur
+depuis le 1er avr. 2004 (RO 2005 111).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
+vigueur depuis le 1er nov. 2017 (RO 2017 7187).
+
+Enregistrement international des marques. R d’ex. commun
+
+0.232.112.21
+
+iv)161 une modification du nom ou de l’adresse du titulaire ou, lorsque le titulaire est une personne morale, l’introduction ou une modification des
 indications relatives à la forme juridique du titulaire ainsi qu’à l’Etat et,
 le cas échéant, à l’entité territoriale à l’intérieur de cet Etat selon la
 législation duquel ou desquels ladite personne morale a été constituée;
-v) la radiation de l’enregistrement international à l’égard de toutes les parties contractantes désignées pour tout ou partie des produits et services.
-
-b)155 Sous réserve du sous-alinéa c), la demande doit être présentée par le titulaire
+v)162 la radiation de l’enregistrement international à l’égard de toutes les parties contractantes désignées pour tout ou partie des produits et services.
+vi)163 un changement de nom ou d’adresse du mandataire.
+b)164 Sous réserve du sous-alinéa c), la demande doit être présentée par le titulaire
 ou par l’Office de la partie contractante du titulaire; toutefois, la demande
 d’inscription d’un changement de titulaire peut être présentée par l’intermédiaire de l’Office de la partie contractante ou de l’une des parties contractantes indiquées dans cette demande conformément à l’al. 2)a)iv).
-c)156 La demande d’inscription d’une renonciation ou d’une radiation ne peut pas
+c)165 La demande d’inscription d’une renonciation ou d’une radiation ne peut pas
 être présentée directement par le titulaire lorsque la renonciation ou la radiation concerne une partie contractante dont la désignation relève, à la date de
 réception de la demande par le Bureau international, de l’Arrangement.
-d)157 Lorsque la demande est présentée par le titulaire, elle doit être signée par le
+d)166 Lorsque la demande est présentée par le titulaire, elle doit être signée par le
 titulaire. Lorsqu’elle est présentée par un Office, elle doit être signée par cet
 Office et, lorsque l’Office l’exige, aussi par le titulaire. Lorsqu’elle est présentée par un Office et que cet Office, sans exiger que la demande soit signée par le titulaire, autorise qu’elle soit aussi signée par le titulaire, le titulaire peut signer la demande.
+2) [Contenu de la demande]
+a)
 
-153
-154
-155
-156
-157
+161
+162
+163
+164
+165
+166
+167
+168
+
+La demande d’inscription d’une modification ou la demande d’inscription
+d’une radiation doit contenir ou indiquer, en sus de la modification ou de la
+radiation demandée:167
+i) le numéro de l’enregistrement international concerné,
+ii)168le nom du titulaire ou le nom du mandataire lorsque la modification se
+rapporte au nom ou à l’adresse du mandataire,
 
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
 vigueur depuis le 1er juil. 2017 (RO 2017 4049).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
-vigueur depuis le 1er juil. 2017 (RO 2017 4049).
+vigueur depuis le 1er nov. 2017 (RO 2017 7187).
+Introduit par la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en vigueur
+depuis le 1er nov. 2017 (RO 2017 7187).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2007, en
 vigueur depuis le 1er janv. 2008 (RO 2009 283).
 Introduite par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
 depuis le 1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
+vigueur depuis le 1er nov. 2017 (RO 2017 7187).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
+vigueur depuis le 1er nov. 2017 (RO 2017 7187).
 
-49
+51
 
 0.232.112.21
 
 Propriété industrielle
 
-2) [Contenu de la demande]
-
-158
-159
-160
-161
-162
-
-50
-
-a)
-
-Une demande en vertu de l’al. 1)a) doit contenir ou indiquer, en sus de
-l’inscription demandée:158
-i) le numéro de l’enregistrement international concerné,
-ii) le nom du titulaire, sauf lorsque la modification se rapporte au nom ou à
-l’adresse du mandataire,
-iii)159 dans le cas d’un changement de titulaire de l’enregistrement international, le nom et l’adresse, indiqués conformément aux instructions
+iii)169 dans le cas d’un changement de titulaire de l’enregistrement international, le nom et l’adresse, indiqués conformément aux instructions
 administratives, de la personne physique ou morale mentionnée dans la
 demande comme étant le nouveau titulaire de l’enregistrement international (ci-après dénommé le «nouveau titulaire»),
-iv)160 dans le cas d’un changement de titulaire de l’enregistrement international, la partie contractante ou les parties contractantes à l’égard de
+iv)170 dans le cas d’un changement de titulaire de l’enregistrement international, la partie contractante ou les parties contractantes à l’égard de
 laquelle ou desquelles le nouveau titulaire remplit les conditions prévues aux art. 1.2) et 2 de l’Arrangement ou à l’art. 2.1) du Protocole
 pour être le titulaire d’un enregistrement international,
-v)161 dans le cas d’un changement de titulaire de l’enregistrement international, lorsque l’adresse du nouveau titulaire indiquée conformément au
+v)171 dans le cas d’un changement de titulaire de l’enregistrement international, lorsque l’adresse du nouveau titulaire indiquée conformément au
 point iii) n’est pas sur le territoire de la partie contractante ou de l’une
 des parties contractantes, indiquée conformément au point iv), et sauf si
 le nouveau titulaire a indiqué qu’il est ressortissant d’un Etat contractant ou d’un Etat membre d’une organisation contractante, l’adresse de
 l’établissement, ou le domicile, du nouveau titulaire dans la partie contractante ou dans une des parties contractantes à l’égard de laquelle ou
 desquelles celui-ci remplit les conditions requises pour être le titulaire
 d’un enregistrement international,
-vi)162 dans le cas d’un changement de titulaire de l’enregistrement international qui ne concerne pas tous les produits et services ni toutes les
+vi)172 dans le cas d’un changement de titulaire de l’enregistrement international qui ne concerne pas tous les produits et services ni toutes les
 parties contractantes désignées, les produits et services et les parties
 contractantes désignées que le changement de titulaire concerne, et
 vii) le montant des taxes payées et le mode de paiement ou des instructions
 à l’effet de prélever le montant requis des émoluments et taxes sur un
 compte ouvert auprès du Bureau international, et l’identité de l’auteur
 du paiement ou des instructions.
-
 b)
+
+169
 
 La demande d’inscription d’un changement de titulaire de l’enregistrement
 international peut également contenir,
-
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
-vigueur depuis le 1er juil. 2017 (RO 2017 4049).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-
-Enregistrement international des marques. R d’ex. commun
-
-i)
-ii)
-
-0.232.112.21
-
-lorsque le nouveau titulaire est une personne physique, une indication
+i) lorsque le nouveau titulaire est une personne physique, une indication
 de l’Etat dont le nouveau titulaire est ressortissant;
-lorsque le nouveau titulaire est une personne morale, des indications relatives à la forme juridique de cette personne morale ainsi qu’à l’Etat,
+ii) lorsque le nouveau titulaire est une personne morale, des indications relatives à la forme juridique de cette personne morale ainsi qu’à l’Etat,
 et, le cas échéant, à l’entité territoriale à l’intérieur de cet Etat, selon la
 législation duquel ou desquels ladite personne morale a été constituée.
 
-c)163 La demande d’inscription d’une modification ou d’une radiation peut aussi
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+170 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+171 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+172 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+
+52
+
+Enregistrement international des marques. R d’ex. commun
+
+0.232.112.21
+
+c)173 La demande d’inscription d’une modification ou d’une radiation peut aussi
 contenir une requête tendant à ce que cette inscription soit effectuée avant,
 ou après, celle d’une autre modification ou radiation ou d’une désignation
 postérieure concernant l’enregistrement international en cause ou après le
 renouvellement de l’enregistrement international.
-d)164 La demande d’inscription d’une limitation doit grouper uniquement les produits et services limités selon les numéros correspondants des classes de la
+d)174 La demande d’inscription d’une limitation doit grouper uniquement les produits et services limités selon les numéros correspondants des classes de la
 classification internationale des produits et des services figurant dans l’enregistrement international ou, lorsque la limitation vise tous les produits et
 services dans une ou plusieurs de ces classes, indiquer les classes à supprimer.
 3) [Irrecevabilité de la demande]
@@ -2805,29 +2904,31 @@ international indique plusieurs nouveaux titulaires, ce changement ne peut pas �
 inscrit à l’égard d’une partie contractante désignée si un ou plusieurs des nouveaux
 titulaires ne remplissent pas les conditions requises pour être titulaires de
 l’enregistrement international à l’égard de cette partie contractante.
-
-163
-
-Introduite par la D de l’Assemblée de l’Union de Madrid du 26 sept. 1997, en vigueur
-depuis le 1er janv. 1998 (RO 2000 695).
-164 Introduite par la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en vigueur
-depuis le 1er juil. 2017 (RO 2017 4049).
-
-51
-
-0.232.112.21
 Règle 26
 
-Propriété industrielle
-
 Irrégularités dans les demandes d’inscription en vertu
-de la règle 25165
+de la règle 25175
 
 1) [Demande irrégulière]
 Lorsqu’une demande en vertu de la règle 25.1)a) ne remplit pas les conditions requises, et sous réserve de l’al. 3), le Bureau international notifie ce fait au titulaire et,
 si la demande a été présentée par un Office, à cet Office. Aux fins de la présente
-règle, lorsque la demande porte sur l’inscription d’une limitation, le Bureau international examine uniquement si les numéros des classes indiqués dans la limitation
-figurent dans l’enregistrement international concerné.166
+règle, lorsque la demande porte sur l’inscription d’une limitation, le Bureau interna173
+
+Introduite par la D de l’Assemblée de l’Union de Madrid du 26 sept. 1997, en vigueur
+depuis le 1er janv. 1998 (RO 2000 695).
+174 Introduite par la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en vigueur
+depuis le 1er juil. 2017 (RO 2017 4049).
+175 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
+vigueur depuis le 1er juil. 2017 (RO 2017 4049).
+
+53
+
+0.232.112.21
+
+Propriété industrielle
+
+tional examine uniquement si les numéros des classes indiqués dans la limitation
+figurent dans l’enregistrement international concerné.176
 2) [Délai pour corriger l’irrégularité]
 L’irrégularité peut être corrigée dans un délai de trois mois à compter de la date de
 la notification de l’irrégularité par le Bureau international. Si l’irrégularité n'est pas
@@ -2835,46 +2936,24 @@ corrigée dans un délai de trois mois à compter de la date de la notification 
 l’irrégularité par le Bureau international, la demande est réputée abandonnée, et le
 Bureau international notifie ce fait en même temps au titulaire ainsi que, si la demande en vertu de la règle 25.1)a) a été présentée par un Office, à cet Office, et il
 rembourse toutes les taxes payées à l’auteur du paiement de ces taxes, après déduction d’un montant correspondant à la moitié des taxes pertinentes visées au point 7
-du barème des émoluments et taxes.167
+du barème des émoluments et taxes.177
 3) [Demande non considérée comme telle]
 Si les conditions de la règle 25.1)b) ou c) ne sont pas remplies, la demande n’est pas
-considérée comme telle et le Bureau international en informe l’expéditeur.168
+considérée comme telle et le Bureau international en informe l’expéditeur.178
 Règle 27
 
 Inscription et notification relatives à la règle 25;
 fusion d’enregistrements internationaux; déclaration selon laquelle
-un changement de titulaire ou une limitation est sans effet 169
+un changement de titulaire ou une limitation est sans effet179
 
 1) [Inscription et notification]
 a)
 
-165
-166
-167
-168
-169
-
-52
+176
 
 Pour autant que la demande visée à la règle 25.1)a) soit régulière, le Bureau
 international inscrit à bref délai les indications, la modification ou la radiation au registre international et notifie ce fait aux Offices des parties contractantes désignées dans lesquelles l’inscription a effet ou, dans le cas d’une radiation, aux Offices de toutes les parties contractantes désignées, et il en
 informe en même temps le titulaire et, si la demande a été présentée par un
-
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
-vigueur depuis le 1er juil. 2017 (RO 2017 4049).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
-vigueur depuis le 1er juil. 2017 (RO 2017 4049).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
-vigueur depuis le 1er juil. 2017 (RO 2017 4049).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
-vigueur depuis le 1er juil. 2017 (RO 2017 4049).
-
-Enregistrement international des marques. R d’ex. commun
-
-0.232.112.21
-
 Office, cet Office. Lorsque l’inscription a trait à un changement de titulaire,
 le Bureau international doit aussi informer l’ancien titulaire, s’il s’agit d’un
 changement global de titulaire, et le titulaire de la partie de l’enregistrement
@@ -2882,12 +2961,41 @@ international qui a été cédée ou transmise, s’il s’agit d’un changemen
 de titulaire. Lorsque la demande d’inscription d’une radiation a été présentée par le titulaire ou par un Office autre que l’Office d’origine au cours de
 la période de cinq ans visée à l’art. 6.3) de l’Arrangement et à l’art. 6.3) du
 Protocole, le Bureau international informe aussi l’Office d’origine.
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
+vigueur depuis le 1er juil. 2017 (RO 2017 4049).
+177 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
+vigueur depuis le 1er juil. 2017 (RO 2017 4049).
+178 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+179 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
+vigueur depuis le 1er juil. 2017 (RO 2017 4049).
+
+54
+
+Enregistrement international des marques. R d’ex. commun
+
 b)
 
-Les indications, la modification ou la radiation sont inscrites à la date de réception par le Bureau international de la demande d’inscription remplissant
-les conditions requises; toutefois, lorsqu’une requête a été présentée conformément à la règle 25.2)c), elle peut être inscrite à une date ultérieure.170
+0.232.112.21
 
-2) …171
+Les indications, la modification ou la radiation sont inscrites à la date de réception par le Bureau international de la demande d’inscription remplissant
+les conditions requises; toutefois, lorsqu’une requête a été présentée conformément à la règle 25.2)c), elle peut être inscrite à une date ultérieure.180
+
+2) [Inscription d’un changement partiel de titulaire]
+a)
+
+Un changement de titulaire de l’enregistrement international à l’égard d’une
+partie seulement des produits et services ou pour certaines seulement des
+parties contractantes désignées est inscrit au registre international sous le
+numéro de l’enregistrement international concerné par le changement partiel
+de titulaire.
+
+b)
+
+La partie de l’enregistrement international pour laquelle le changement de
+titulaire a été inscrit est supprimée de l’enregistrement international concerné et fait l’objet d’un enregistrement international distinct.181
+
 3) [Inscription de la fusion d’enregistrements internationaux]
 Lorsque la même personne physique ou morale a été inscrite comme titulaire de
 deux ou plus de deux enregistrements internationaux issus d’un changement partiel
@@ -2895,7 +3003,7 @@ de titulaire, ces enregistrements sont fusionnés à la demande de ladite person
 présentée directement ou par l’intermédiaire de l’Office de la partie contractante du
 titulaire. Le Bureau international notifie ce fait aux Offices des parties contractantes
 désignées qui sont concernées par la modification et en informe en même temps le
-titulaire et, si la demande a été présentée par un Office, cet Office.172
+titulaire et, si la demande a été présentée par un Office, cet Office.182
 4) [Déclaration selon laquelle un changement de titulaire est sans effet]
 a)
 
@@ -2910,37 +3018,37 @@ i) les motifs pour lesquels le changement de titulaire est sans effet,
 ii) les dispositions essentielles correspondantes de la loi, et
 iii) si cette déclaration peut faire l’objet d’un réexamen ou d’un recours.
 
-c)173 La déclaration visée au sous-alinéa a) est envoyée au Bureau international
+c)183 La déclaration visée au sous-alinéa a) est envoyée au Bureau international
 avant l’expiration d’un délai de 18 mois à compter de la date à laquelle la
 notification visée au sous-alinéa a) a été envoyée à l’Office concerné.
-170
+180
 
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
 vigueur depuis le 1er juil. 2017 (RO 2017 4049).
-171 Abrogé par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, avec effet au
-1er avr. 2002 (RO 2004 5131).
-172 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+181 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
+vigueur depuis le 1er nov. 2017 (RO 2017 7187).
+182 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-173 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+183 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 
-53
+55
 
 0.232.112.21
 
 Propriété industrielle
 
-d)174 le Bureau international inscrit au registre international toute déclaration faite
+d)184 le Bureau international inscrit au registre international toute déclaration faite
 conformément au sous-alinéa c) et, le cas échéant, inscrit en tant qu’enregistrement international distinct la partie de l’enregistrement international
 qui a fait l’objet de ladite déclaration, et notifie ce fait, selon que la demande
 d’inscription d’un changement de titulaire a été présentée par le titulaire ou
 par un Office, audit titulaire ou audit Office, ainsi qu’au nouveau titulaire.
-e)175 Toute décision définitive relative à une déclaration faite conformément au
+e)185 Toute décision définitive relative à une déclaration faite conformément au
 sous-alinéa c) est notifiée au Bureau international, qui l’inscrit au registre international et, le cas échéant, modifie le registre international en conséquence, et notifie ce fait, selon que la demande d’inscription d’un changement de titulaire a été présentée par le titulaire ou par un Office, audit
 titulaire ou audit Office, ainsi qu’au nouveau titulaire.
 5) [Déclaration selon laquelle une limitation est sans effet]
 
-174
+184
 
 a)
 
@@ -2976,16 +3084,16 @@ sous-alinéa c) est notifiée au Bureau international, qui l’inscrit au regist
 
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-175 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+185 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 
-54
+56
 
 Enregistrement international des marques. R d’ex. commun
 
 0.232.112.21
 
-été présentée par le titulaire ou par un Office, audit titulaire ou audit Office.176
+été présentée par le titulaire ou par un Office, audit titulaire ou audit Office.186
 Règle 28
 
 Rectifications apportées au registre international
@@ -2996,32 +3104,32 @@ Office, considère que le registre international contient une erreur relative à
 2) [Notification]
 Le Bureau international notifie ce fait en même temps au titulaire et aux Offices des
 parties contractantes désignées dans lesquelles la rectification a effet. En outre,
-lorsque l’Office qui a demandé la rectification n’est pas l’Office d’une partie contractante désignée dans laquelle la rectification a effet, le Bureau international informe de ce fait également cet Office.177
+lorsque l’Office qui a demandé la rectification n’est pas l’Office d’une partie contractante désignée dans laquelle la rectification a effet, le Bureau international informe de ce fait également cet Office.187
 3) [Refus consécutif à une rectification]
 Tout Office visé à l’al. 2) a le droit de déclarer dans une notification de refus provisoire adressée au Bureau international qu’il considère que la protection ne peut pas,
 ou ne peut plus, être accordée à l’enregistrement international tel que rectifié.
 L’art. 5 de l’Arrangement ou l’art. 5 du Protocole et les règles 16 à 18ter s’appliquent
 mutatis mutandis, étant entendu que le délai pour adresser ladite notification se
 calcule à compter de la date d’envoi de la notification de la rectification à l’Office
-concerné.178
+concerné.188
 4) [Délai pour demander une rectification]
 Nonobstant l’al. 1), une erreur qui est imputable à un Office et dont la rectification
 aurait une incidence sur les droits découlant de l’enregistrement international ne peut
 être rectifiée que si une demande de rectification est reçue par le Bureau international dans un délai de neuf mois à compter de la date de publication de l’inscription au
-registre international qui fait l’objet de la rectification.179
+registre international qui fait l’objet de la rectification.189
 
-176
+186
 
 Introduit par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
 depuis le 1er avr. 2002 (RO 2004 5131).
-177 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006, en
+187 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006, en
 vigueur depuis le 1er avr. 2007 (RO 2009 279).
-178 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en
+188 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008, en
 vigueur depuis le 1er sept. 2009 (RO 2015 3959).
-179 Introduit par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
+189 Introduit par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
 depuis le 1er avr. 2002 (RO 2004 5131).
 
-55
+57
 
 0.232.112.21
 
@@ -3049,7 +3157,7 @@ tard à la date à laquelle le renouvellement de l’enregistrement internationa
 doit être effectué,
 i) de l’émolument de base,
 ii) le cas échéant, de l’émolument supplémentaire, et
-iii)180 du complément d’émolument ou de la taxe individuelle, selon le cas,
+iii)190 du complément d’émolument ou de la taxe individuelle, selon le cas,
 pour chaque partie contractante désignée pour laquelle aucune déclaration de refus en vertu de la règle 18ter ni aucune invalidation pour
 l’ensemble des produits et services concernés ne sont inscrites au registre international, tels que spécifiés ou visés au point 6 du barème des
 émoluments et taxes. Toutefois, ce paiement peut être fait dans un délai
@@ -3071,9 +3179,9 @@ l’enregistrement international doit être effectué est considéré comme ayan
 2) [Précisions supplémentaires]
 a)
 
-180
+190
 
-56
+58
 
 Lorsque le titulaire ne souhaite pas renouveler l’enregistrement international
 à l’égard d’une partie contractante désignée pour laquelle aucune déclaration
@@ -3122,11 +3230,11 @@ Le fait que l’enregistrement international ne soit pas renouvelé en vertu du
 sous-al. d) pour l’ensemble des produits et services concernés n’est pas considéré comme constituant une modification au sens de l’art. 7.2) de
 l’Arrangement ou de l’art. 7.2) du Protocole. Le fait que l’enregistrement international ne soit pas renouvelé à l’égard de toutes les parties contractantes
 désignées n’est pas considéré comme constituant une modification au sens
-de l’art. 7.2) de l’Arrangement ou de l’art. 7.2) du Protocole.181
+de l’art. 7.2) de l’Arrangement ou de l’art. 7.2) du Protocole.191
 
 3) [Paiement insuffisant]
 
-181
+191
 
 a)
 
@@ -3142,7 +3250,7 @@ Si, à l’expiration du délai de six mois visé à l’al. 1)a), le montant de
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 30 oct. 2014, en
 vigueur depuis le 1er janv. 2015 (RO 2015 3969).
 
-57
+59
 
 0.232.112.21
 
@@ -3170,7 +3278,7 @@ parties contractantes désignées, uniquement des parties contractantes dont la 
 relève de l’Arrangement et des parties contractantes dont la désignation relève du
 Protocole. En ce qui concerne les paiements effectués en vertu de l’Arrangement, le
 paiement pour dix ans sera considéré comme constituant un versement pour une
-période de dix ans.182
+période de dix ans.192
 Règle 31
 
 Inscription du renouvellement; notification et certificat
@@ -3186,9 +3294,9 @@ Le Bureau international notifie le renouvellement aux Offices des parties contra
 4) [Notification en cas de non-renouvellement]
 a)
 
-182
+192
 
-58
+60
 
 Lorsqu’un enregistrement international n’est pas renouvelé, le Bureau international notifie ce fait au titulaire, au mandataire, le cas échéant, et aux Of-
 
@@ -3203,7 +3311,7 @@ fices de toutes les parties contractantes désignées dans cet enregistrement in
 b)
 
 Lorsqu’un enregistrement international n’est pas renouvelé à l’égard d’une
-partie contractante désignée, le Bureau international notifie ce fait au titulaire, au mandataire, le cas échéant, et à l’Office de cette partie contractante.183
+partie contractante désignée, le Bureau international notifie ce fait au titulaire, au mandataire, le cas échéant, et à l’Office de cette partie contractante.193
 
 Chapitre 7
 
@@ -3216,27 +3324,27 @@ Gazette
 1) [Informations concernant les enregistrements internationaux]
 a)
 
-183
-184
-185
-186
-187
-188
-189
+193
+194
+195
+196
+197
+198
+199
 
-Le Bureau international publie dans la gazette les données pertinentes relatives
-i)184 aux enregistrements internationaux effectués en vertu de la règle 14;
-ii)185aux informations communiquées en vertu de la règle 16.1);
-iii)186 aux refus provisoires inscrits en vertu de la règle 17.4), en indiquant si
+Le Bureau international publie dans la gazette les données pertinentes relatives:
+i)194 aux enregistrements internationaux effectués en vertu de la règle 14;
+ii)195aux informations communiquées en vertu de la règle 16.1);
+iii)196 aux refus provisoires inscrits en vertu de la règle 17.4), en indiquant si
 le refus concerne tous les produits et services ou seulement une partie
 d’entre eux, mais sans l’indication des produits et services concernés et
 sans l’indication des motifs de refus, des déclarations et des informations inscrites en vertu des règles 18bis.2) et 18ter.5);
 iv) aux renouvellements inscrits en vertu de la règle 31.1);
-v)187 aux désignations postérieures inscrites en vertu de la règle 24.8);
+v)197 aux désignations postérieures inscrites en vertu de la règle 24.8);
 vi) à la continuation des effets des enregistrements internationaux en vertu
 de la règle 39;
-vii)188 aux inscriptions effectuées en vertu de la règle 27;
-viii)189 aux radiations effectuées en vertu de la règle 22.2) ou inscrites en
+vii)198 aux inscriptions effectuées en vertu de la règle 27;
+viii)199 aux radiations effectuées en vertu de la règle 22.2) ou inscrites en
 vertu de la règle 27.1) ou de la règle 34.3)d);
 ix) aux rectifications effectuées en vertu de la règle 28;
 x) aux invalidations inscrites en vertu de la règle 19.2);
@@ -3256,15 +3364,16 @@ vigueur depuis le 1er juil. 2017 (RO 2017 4049).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 
-59
+61
 
 0.232.112.21
 
 Propriété industrielle
 
-xi)190 aux informations inscrites en vertu des règles 20, 20bis, 21, 21bis,
+xi)200 aux informations inscrites en vertu des règles 20, 20bis, 21, 21bis,
 22.2)a), 23, 27.3) et 4) et 40.3);
-xii) aux enregistrements internationaux qui n’ont pas été renouvelés.
+xii)201 aux enregistrements internationaux qui n’ont pas été renouvelés;
+xiii)202 aux inscriptions de la constitution du mandataire du titulaire communiquée en vertu de la règle 3.2)b) et aux radiations à la demande du titulaire ou du mandataire du titulaire en vertu de la règle 3.6)a).
 b)
 
 La reproduction de la marque est publiée telle qu’elle figure dans la demande internationale. Lorsque le déposant a fait la déclaration visée à la règle 9.4)a)vi), la publication indique ce fait.
@@ -3278,50 +3387,58 @@ blanc et la reproduction en couleur.
 2) [Informations concernant des exigences particulières et certaines déclarations de
 parties contractantes, ainsi que d’autres informations générales]
 Le Bureau international publie dans la gazette
-i)191 toute notification faite en vertu de la règle 7 ou de la règle 20bis.6) et toute
+i)203 toute notification faite en vertu de la règle 7 ou de la règle 20bis.6) et toute
 déclaration faite en vertu de la règle 17.5)d) ou e);
 ii)
 
 toute déclaration faite en vertu de l’art. 5.2)b) ou de l’art. 5.2)b) et c), première phrase, du Protocole;
 
 iii) toute déclaration faite en vertu de l’art. 8.7) du Protocole;
-iv)192 toute notification faite en vertu de la règle 34.2)b) ou 3)a);
-v)193 la liste des jours où il est prévu que le Bureau international ne sera pas ouvert au public pendant l’année civile en cours et l’année civile suivante.
-3) La gazette est publiée sur le site Internet de l’Organisation Mondiale de la Propriété Intellectuelle.194
-4) …195
+iv)204 toute notification faite en vertu de la règle 34.2)b) ou 3)a);
+v)205 la liste des jours où il est prévu que le Bureau international ne sera pas ouvert au public pendant l’année civile en cours et l’année civile suivante.
+3) Le Bureau international effectue les publications visées aux al. 1) et 2) sur le site
+Internet de l’Organisation Mondiale de la Propriété Intellectuelle.206
+4) …207
+
+200
+201
+202
+203
+204
+205
+206
+207
+
+62
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en
+vigueur depuis le 1er avr. 2004 (RO 2005 111).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
+vigueur depuis le 1er nov. 2017 (RO 2017 7187).
+Introduit par la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en vigueur
+depuis le 1er nov. 2017 (RO 2017 7187).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 11 oct. 2016, en
+vigueur depuis le 1er nov. 2017 (RO 2017 7187).
+Abrogé par la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006, avec effet au
+1er avr. 2007 (RO 2009 279).
+
+Enregistrement international des marques. R d’ex. commun
+
 Règle 33
+
+0.232.112.21
 
 Base de données informatisée
 
 1) [Contenu de la base de données]
 Les données qui sont à la fois inscrites au registre international et publiées dans la
 gazette en vertu de la règle 32 sont incorporées dans une base de données informatisée.
-190
-191
-192
-193
-194
-195
-
-60
-
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003, en
-vigueur depuis le 1er avr. 2004 (RO 2005 111).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 5 oct. 2011, en
-vigueur depuis le 1er janv. 2012 (RO 2015 3965).
-Abrogé par la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006, avec effet au
-1er avr. 2007 (RO 2009 279).
-
-Enregistrement international des marques. R d’ex. commun
-
-0.232.112.21
-
 2) [Données concernant les demandes internationales et les désignations postérieures en instance]
 Si une demande internationale ou une désignation visée à la règle 24 n’est pas inscrite au registre international dans un délai de trois jours ouvrables à compter de sa
 réception par le Bureau international, celui-ci incorpore dans la base de données
@@ -3342,43 +3459,46 @@ Emoluments et taxes
 
 Règle 34
 
-Montants et paiement des émoluments et taxes196
+Montants et paiement des émoluments et taxes208
 
 1) [Montants des émoluments et taxes]
 Les montants des émoluments et taxes dus en vertu de l’Arrangement, du Protocole
 ou du présent règlement d’exécution, autres que les taxes individuelles, sont indiqués dans le barème des émoluments et taxes qui est annexé au présent règlement
-d’exécution et en fait partie intégrante.197
+d’exécution et en fait partie intégrante.209
 2) [Paiements]
-a)198 Les émoluments et taxes figurant au barème des émoluments et taxes peuvent être payés au Bureau international par le déposant ou le titulaire ou,
+a)210 Les émoluments et taxes figurant au barème des émoluments et taxes peuvent être payés au Bureau international par le déposant ou le titulaire ou,
 lorsque l’Office de la partie contractante du titulaire accepte de les percevoir
-et de les transférer et que le déposant ou le titulaire le souhaite, par cet Office.
-b)
-
-Les émoluments et taxes figurant au barème des émoluments et taxes peuvent être payés au Bureau international
-i) par prélèvement sur un compte courant ouvert auprès du Bureau international,
-
-196
+208
 
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-197 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001 en
+209 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001 en
 vigueur depuis le 4 oct. 2001 (RO 2004 5131).
-198 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+210 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 
-61
+63
 
 0.232.112.21
 
 Propriété industrielle
 
-ii)
+et de les transférer et que le déposant ou le titulaire le souhaite, par cet Office.
+b)
 
-par versement sur le compte de chèques postaux suisse du Bureau international ou sur tout compte bancaire du Bureau international indiqué
+Les émoluments et taxes figurant au barème des émoluments et taxes peuvent être payés au Bureau international
+i) par prélèvement sur un compte courant ouvert auprès du Bureau international,
+ii) par versement sur le compte de chèques postaux suisse du Bureau international ou sur tout compte bancaire du Bureau international indiqué
 à cette fin,
 iii) par chèque bancaire,
 iv) par versement en espèces au Bureau international.
+
 3) [Taxe individuelle payable en deux parties]
+
+211
+
+64
+
 a)
 
 Une partie contractante qui fait, ou qui a fait, une déclaration en vertu de
@@ -3409,25 +3529,18 @@ Le Bureau international transmet la notification au titulaire. Si la seconde
 partie de la taxe individuelle est payée dans le délai applicable, le Bureau international inscrit le paiement au registre international et notifie ce fait à
 l’Office de la partie contractante concernée. Si la seconde partie de la taxe
 individuelle n’est pas payée dans le délai applicable, le Bureau international
-notifie ce fait à l’Office de la partie contractante concernée, radie l’enregistrement international du registre international à l’égard de la partie contractante concernée et notifie ce fait au titulaire.199
-
-4) [Modes de paiement des émoluments et des taxes au Bureau international]
-Les émoluments et taxes sont payés au Bureau international selon les modalités
-spécifiées dans les instructions administratives.200
-
-199
+notifie ce fait à l’Office de la partie contractante concernée, radie l’enregistrement international du registre international à l’égard de la partie contractante concernée et notifie ce fait au titulaire.211
 
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 4 oct. 2001 (RO 2004 5131)
-200 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-
-62
 
 Enregistrement international des marques. R d’ex. commun
 
 0.232.112.21
 
+4) [Modes de paiement des émoluments et des taxes au Bureau international]
+Les émoluments et taxes sont payés au Bureau international selon les modalités
+spécifiées dans les instructions administratives.212
 5) [Indications accompagnant le paiement]
 Lors du paiement d’un émolument ou d’une taxe au Bureau international, il y a lieu
 d’indiquer,
@@ -3437,7 +3550,7 @@ avant l’enregistrement international, le nom du déposant, la marque concerné
 
 ii)
 
-après l’enregistrement international, le nom du titulaire, le numéro de l’enregistrement international concerné et l’objet du paiement.201
+après l’enregistrement international, le nom du titulaire, le numéro de l’enregistrement international concerné et l’objet du paiement.213
 
 6) [Date du paiement]
 a)
@@ -3449,7 +3562,7 @@ b)
 
 Lorsque le montant requis est disponible sur un compte ouvert auprès du Bureau international et que le Bureau a reçu du titulaire du compte l’instruction
 d’opérer un prélèvement, l’émolument ou la taxe est réputé payé au Bureau
-international le jour où le Bureau international reçoit une demande internationale, une désignation postérieure, une demande d’inscription de modification, ou l’instruction de renouveler un enregistrement international.202
+international le jour où le Bureau international reçoit une demande internationale, une désignation postérieure, une demande d’inscription de modification, ou l’instruction de renouveler un enregistrement international.214
 
 7) [Modification du montant des émoluments et taxes]
 a)
@@ -3470,6 +3583,21 @@ date de réception par l’Office de la requête du titulaire aux fins de ladite
 Bureau international, les émoluments et taxes applicables sont ceux qui
 étaient en vigueur à la première de ces deux dates.
 
+212
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+213 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
+214 Introduit par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
+depuis le 1er avr. 2002 (RO 2004 5131).
+
+65
+
+0.232.112.21
+
+Propriété industrielle
+
 c)
 
 Lorsque l’al. 3)a) s’applique, le montant de la seconde partie de la taxe individuelle qui est en vigueur à la date ultérieure visée dans cet alinéa est applicable.
@@ -3479,28 +3607,15 @@ d)
 Lorsque le montant des émoluments et taxes qui doivent être payés pour le
 renouvellement d’un enregistrement international est modifié entre la date
 du paiement et la date à laquelle le renouvellement doit être effectué, le
-
-201
-
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-202 Introduit par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
-depuis le 1er avr. 2002 (RO 2004 5131).
-
-63
-
-0.232.112.21
-
-Propriété industrielle
-
 montant qui est applicable est celui qui était en vigueur à la date du paiement, ou à la date considérée comme étant celle du paiement conformément
 à la règle 30.1)b) Lorsque le paiement a lieu après la date à laquelle le renouvellement devait être effectué, le montant qui est applicable est celui qui
 était en vigueur à cette date.
+
 e)
 
 Lorsque le montant de tout émolument ou de toute taxe autre que les émoluments et taxes visés aux sous-alinéas a), b), c) et d) est modifié, le montant
 applicable est celui qui était en vigueur à la date à laquelle l’émolument ou
-la taxe a été reçu par le Bureau international.203
+la taxe a été reçu par le Bureau international.215
 
 Règle 35
 
@@ -3510,7 +3625,7 @@ Monnaie de paiement
 Tous les paiements dus aux termes du présent règlement d’exécution doivent être
 effectués au Bureau international en monnaie suisse nonobstant le fait que, si les
 émoluments et taxes sont payés par un Office, cet Office a pu les percevoir dans une
-autre monnaie.204
+autre monnaie.216
 2) [Etablissement du montant des taxes individuelles en monnaie suisse]
 a)
 
@@ -3524,32 +3639,32 @@ une monnaie autre que la monnaie suisse, le Directeur général établit le
 montant de la taxe individuelle en monnaie suisse, après consultation de
 l’Office de la partie contractante intéressée, sur la base du taux de change officiel des Nations Unies.
 
-c)205 Lorsque, pendant plus de trois mois consécutifs, le taux de change officiel
+c)217 Lorsque, pendant plus de trois mois consécutifs, le taux de change officiel
 des Nations Unies entre la monnaie suisse et une autre monnaie dans laquelle le montant d’une taxe individuelle a été indiqué par une partie contractante est supérieur ou inférieur d’au moins 5 % au dernier taux de change
-appliqué pour la détermination du montant de la taxe individuelle en monnaie suisse, l’Office de cette partie contractante peut demander au Directeur
-général d’établir un nouveau montant de la taxe individuelle en monnaie
-suisse sur la base du taux de change officiel des Nations Unies applicable le
-jour précédant celui où cette demande est faite. Le Directeur général prend
-les dispositions nécessaires à cet effet. Le nouveau montant est applicable à
-partir de la date fixée par le Directeur général, étant entendu que cette date
-203
+appliqué pour la détermination du montant de la taxe individuelle en mon215
 
 Introduit par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
 depuis le 4 oct. 2001 (RO 2004 5131).
-204 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+216 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-205 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 1997, en
+217 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 1997, en
 vigueur depuis le 1er janv. 1998 (RO 2000 695).
 
-64
+66
 
 Enregistrement international des marques. R d’ex. commun
 
 0.232.112.21
 
+naie suisse, l’Office de cette partie contractante peut demander au Directeur
+général d’établir un nouveau montant de la taxe individuelle en monnaie
+suisse sur la base du taux de change officiel des Nations Unies applicable le
+jour précédant celui où cette demande est faite. Le Directeur général prend
+les dispositions nécessaires à cet effet. Le nouveau montant est applicable à
+partir de la date fixée par le Directeur général, étant entendu que cette date
 est située au plus tôt un mois et au plus tard deux mois après la date de la
 publication dudit montant dans la gazette.
-d)206 Lorsque, pendant plus de trois mois consécutifs, le taux de change officiel
+d)218 Lorsque, pendant plus de trois mois consécutifs, le taux de change officiel
 des Nations Unies entre la monnaie suisse et une autre monnaie dans laquelle le montant d’une taxe individuelle a été indiqué par une partie contractante est inférieur d’au moins 10 % au dernier taux de change appliqué
 pour la détermination du montant de la taxe individuelle en monnaie suisse,
 le Directeur général établit un nouveau montant de la taxe individuelle en
@@ -3557,7 +3672,7 @@ monnaie suisse sur la base du taux de change officiel actuel des Nations
 Unies. Le nouveau montant est applicable à partir de la date fixée par le Directeur général, étant entendu que cette date est située au plus tôt un mois et
 au plus tard deux mois après la date de la publication dudit montant dans la
 gazette.
-Règle 36207
+Règle 36219
 
 Exemption de taxes
 
@@ -3585,24 +3700,24 @@ l’art. 6.4) de l’Arrangement ou en vertu de la première phrase de l’art. 
 du Protocole;
 vii) l’existence d’une action judiciaire ou d’un jugement définitif ayant une incidence sur la demande de base, sur l’enregistrement qui en est issu ou sur
 l’enregistrement de base;
+218
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 1997, en
+vigueur depuis le 1er janv. 1998 (RO 2000 695).
+219 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 14 oct. 2015, en
+vigueur depuis le 1er avr. 2016 (RO 2017 3519).
+
+67
+
+0.232.112.21
+
+Propriété industrielle
+
 viii) tout refus selon la règle 17, la règle 24.9) ou la règle 28.3) ou toute déclaration selon les règles 18bis ou 18ter, la règle 20bis.5) ou la règle 27.4) ou 5);
 ix) l’invalidation de l’enregistrement international;
 x)
 
 les informations communiquées en vertu de la règle 20;
-
-206
-
-Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 1997, en
-vigueur depuis le 1er janv. 1998 (RO 2000 695).
-207 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 14 oct. 2015, en
-vigueur depuis le 1er avr. 2016 (RO 2017 3519).
-
-65
-
-0.232.112.21
-
-Propriété industrielle
 
 xi) toute notification en vertu de la règle 21 ou de la règle 23;
 xii) toute rectification du registre international.
@@ -3634,7 +3749,7 @@ quatre.
 
 2) Le coefficient quatre est également appliqué aux parties contractantes qui procèdent d’office à des recherches d’antériorité avec indication des antériorités les plus
 pertinentes.
-Règle 38208
+Règle 38220
 
 Inscription du montant des taxes individuelles au crédit des parties
 contractantes intéressées
@@ -3655,13 +3770,9 @@ Continuation des effets des enregistrements internationaux dans
 certains Etats successeurs
 
 1) Lorsqu’un Etat («Etat successeur») dont le territoire faisait partie, avant
-l’indépendance de cet Etat, du territoire d’une partie contractante («partie contractante prédécesseur») a déposé auprès du Directeur général de l’Organisation Mondiale de la Propriété Intellectuelle une déclaration de continuation qui a pour effet
-l’application de l’Arrangement, du Protocole ou à la fois de l’Arrangement et du
-Protocole par l’Etat successeur, tout enregistrement international qui était en vigueur
+l’indépendance de cet Etat, du territoire d’une partie contractante («partie contrac220
 
-208
-
-66
+68
 
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
@@ -3670,15 +3781,18 @@ Enregistrement international des marques. R d’ex. commun
 
 0.232.112.21
 
+tante prédécesseur») a déposé auprès du Directeur général de l’Organisation Mondiale de la Propriété Intellectuelle une déclaration de continuation qui a pour effet
+l’application de l’Arrangement, du Protocole ou à la fois de l’Arrangement et du
+Protocole par l’Etat successeur, tout enregistrement international qui était en vigueur
 dans la partie contractante prédécesseur à la date fixée selon l’al. 2) produit ses
-effets dans l’Etat successeur si les conditions ci-après sont remplies:209
+effets dans l’Etat successeur si les conditions ci-après sont remplies:221
 i)
 
 dépôt auprès du Bureau international, dans les six mois qui suivent un avis
 adressé à cet effet par le Bureau international au titulaire de l’enregistrement
 international en cause, d’une demande visant à ce que cet enregistrement international continue de produire ses effets dans l’Etat successeur, et
 
-ii)210paiement au Bureau international, dans le même délai, d’une taxe de
+ii)222paiement au Bureau international, dans le même délai, d’une taxe de
 41 francs suisses, qui sera transférée par le Bureau international à l’Office
 national de l’Etat successeur, et d’une taxe de 23 francs suisses au profit du
 Bureau international.
@@ -3690,28 +3804,23 @@ indiquées à l’al. 1), notifie ce fait à l’Office national de l’Etat suc
 l’Etat successeur a reçu une notification en vertu de l’al. 3), cet Office ne peut refuser la protection que si le délai applicable visé à l’art. 5.2) de l’Arrangement ou à
 l’art. 5.2)a), b) ou c) du Protocole n’a pas expiré en ce qui concerne l’extension
 territoriale à la partie contractante prédécesseur et si la notification du refus est reçue
-par le Bureau international dans ce délai.211
+par le Bureau international dans ce délai.223
 5) La présente règle ne s’applique pas à la Fédération de Russie, ni à un Etat qui a
 déposé auprès du Directeur général une déclaration selon laquelle il continue la
-personnalité juridique d’une partie contractante.212
+personnalité juridique d’une partie contractante.224
 Règle 40
 
 Entrée en vigueur; dispositions transitoires
 
 1) [Entrée en vigueur]
 Le présent règlement d’exécution entre en vigueur le 1er avril 1996 et remplace, à
-partir de cette date, le règlement d’exécution de l’Arrangement213 tel qu’il était en
-vigueur au 31 mars 1996 (ci-après dénommé «règlement d’exécution de
-l’Arrangement»).
-2) [Dispositions transitoires générales]
-a)
-209
-210
-211
-212
-213
+partir de cette date, le règlement d’exécution de l’Arrangement225 tel qu’il était en
 
-Nonobstant l’al. 1),
+221
+222
+223
+224
+225
 
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006, en
 vigueur depuis le 3 oct. 2006 (RO 2007 2865).
@@ -3723,15 +3832,19 @@ Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 20
 vigueur depuis le 3 oct. 2006 (RO 2007 2865).
 [RO 1989 102, 1994 834]
 
-67
+69
 
 0.232.112.21
 
 Propriété industrielle
 
-i)
+vigueur au 31 mars 1996 (ci-après dénommé «règlement d’exécution de
+l’Arrangement»).
+2) [Dispositions transitoires générales]
+a)
 
-une demande internationale dont la requête en présentation au Bureau
+Nonobstant l’al. 1),
+i) une demande internationale dont la requête en présentation au Bureau
 international a été reçue, ou est réputée avoir été reçue en vertu de la
 règle 11.1)a) ou c), par l’Office d’origine avant le 1er avril 1996, est réputée, dans la mesure où elle remplit les conditions requises par le règlement d’exécution de l’Arrangement, remplir les conditions applicables aux fins de la règle 14;
 ii) une demande d’inscription d’une modification en vertu de la règle 20
@@ -3749,32 +3862,31 @@ régie par les règles 15 ou 22 du règlement d’exécution de l’Arrangement;
 iv) une notification de refus ou une notification d’invalidation envoyée par
 l’Office d’une partie contractante désignée avant le 1er avril 1996 est
 réputée, dans la mesure où elle remplit les conditions requises par le règlement d’exécution de l’Arrangement, remplir les conditions applicables aux fins de la règle 17.4) et 5) ou de la règle 19.2).
-b)214 Aux fins de la règle 34.7), les émoluments et taxes en vigueur à toute date
+
+b)226 Aux fins de la règle 34.7), les émoluments et taxes en vigueur à toute date
 antérieure au 1er avril 1996 sont les émoluments et taxes prescrits par la
 règle 32 du règlement d’exécution de l’Arrangement.
-c)215 Nonobstant la règle 10.1), lorsque, conformément à la règle 34.7)a), les
+c)227 Nonobstant la règle 10.1), lorsque, conformément à la règle 34.7)a), les
 émoluments et taxes payés pour le dépôt d’une demande internationale sont
 les émoluments et taxes prescrits pour 20 ans par la règle 32 du règlement
 d’exécution de l’Arrangement, il n’est pas dû de second versement.
-d)216 Lorsque, conformément à la règle 34.7)b), les émoluments et taxes payés
-pour une désignation postérieure sont les émoluments et taxes prescrits par
-la règle 32 du règlement d’exécution de l’Arrangement, l’al. 3) ne s’applique
-pas.
-214
+226
 
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-215 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
-vigueur depuis le 1er avr. 2002 (RO 2004 5131).
-216 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+227 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
 vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 
-68
+70
 
 Enregistrement international des marques. R d’ex. commun
 
 0.232.112.21
 
+d)228 Lorsque, conformément à la règle 34.7)b), les émoluments et taxes payés
+pour une désignation postérieure sont les émoluments et taxes prescrits par
+la règle 32 du règlement d’exécution de l’Arrangement, l’al. 3) ne s’applique
+pas.
 3) [Dispositions transitoires applicables aux enregistrements internationaux pour
 lesquels les émoluments et taxes requis ont été payés pour 20 ans]
 a)
@@ -3813,33 +3925,41 @@ pour la seconde période de dix ans et informe en même temps le titulaire.
 4) [Dispositions transitoires relatives aux langues]
 a)
 
+228
+
 La règle 6 telle qu’elle était en vigueur avant le 1er avril 2004 continue de
 s’appliquer à l’égard de toute demande internationale déposée avant cette
 date et de toute demande internationale relevant exclusivement de l’Arrangement déposée entre cette date et le 31 août 2008 inclus, ainsi qu’à l’égard
 de toute communication s’y rapportant et de toute communication, inscription au registre international ou publication dans la gazette relative à l’enregistrement international qui en est issu , sauf si
-i) l’enregistrement international a fait l’objet d’une désignation postérieure en vertu du Protocole entre le 1er avril 2004 et le 31 août 2008;
-ou
-ii) l’enregistrement international fait l’objet d’une désignation postérieure
-à compter du 1er septembre 2008; et
-iii) la désignation postérieure est inscrite au registre international.
 
-b)
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en
+vigueur depuis le 1er avr. 2002 (RO 2004 5131).
 
-Aux fins du présent alinéa, une demande internationale est réputée déposée à
-la date à laquelle la requête en présentation de la demande internationale au
-Bureau international a été reçue, ou est réputée avoir été reçue, conformé69
+71
 
 0.232.112.21
 
 Propriété industrielle
 
-ment à la règle 11.1)a) ou c), par l’Office d’origine et un enregistrement international est réputé faire l’objet d’une désignation postérieure à la date à
+i)
+
+l’enregistrement international a fait l’objet d’une désignation postérieure en vertu du Protocole entre le 1er avril 2004 et le 31 août 2008;
+ou
+ii) l’enregistrement international fait l’objet d’une désignation postérieure
+à compter du 1er septembre 2008; et
+iii) la désignation postérieure est inscrite au registre international.
+b)
+
+Aux fins du présent alinéa, une demande internationale est réputée déposée à
+la date à laquelle la requête en présentation de la demande internationale au
+Bureau international a été reçue, ou est réputée avoir été reçue, conformément à la règle 11.1)a) ou c), par l’Office d’origine et un enregistrement international est réputé faire l’objet d’une désignation postérieure à la date à
 laquelle la désignation postérieure est présentée au Bureau international, si
 elle est présentée directement par le titulaire, ou à la date à laquelle la requête en présentation de la désignation postérieure a été remise à l’Office de
 la partie contractante du titulaire, si elle est présentée par l’intermédiaire de
-cet Office.217
-5) …218
-Règle 41219
+cet Office.229
+
+5) …230
+Règle 41231
 
 Instructions administratives
 
@@ -3858,32 +3978,31 @@ détails relatifs à l’application du présent règlement d’exécution.
 2) [Contrôle par l’Assemblée]
 L’Assemblée peut inviter le Directeur général à modifier toute disposition des instructions administratives, et le Directeur général agit en conséquence.
 3) [Publication et entrée en vigueur]
-
-217
-
 a)
+
+229
 
 Les instructions administratives et toute modification qui leur est apportée
 sont publiées dans la gazette.
 
-b)
-
-Chaque publication précise la date à laquelle les dispositions publiées entrent en vigueur. Les dates peuvent être différentes pour des dispositions différentes, étant entendu qu’aucune disposition ne peut entrer en vigueur avant
-sa publication dans la gazette.
-
 Introduit par la D de l’Assemblée de l’Union de Madrid du 1er oct. 2003 (RO 2005 111).
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2007, en vigueur depuis le 1er sept. 2008 (RO 2009 591).
-218 Introduit par la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008
+230 Introduit par la D de l’Assemblée de l’Union de Madrid du 30 sept. 2008
 (RO 2015 3959). Abrogé par la D de l’Assemblée de l’Union de Madrid du 9 oct. 2012,
 avec effet au 1er janv. 2013 (RO 2015 3967).
-219 Introduite par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
+231 Introduite par la D de l’Assemblée de l’Union de Madrid du 26 sept. 2001, en vigueur
 depuis le 1er avr. 2002 (RO 2004 5131).
 
-70
+72
 
 Enregistrement international des marques. R d’ex. commun
 
+b)
+
 0.232.112.21
+
+Chaque publication précise la date à laquelle les dispositions publiées entrent en vigueur. Les dates peuvent être différentes pour des dispositions différentes, étant entendu qu’aucune disposition ne peut entrer en vigueur avant
+sa publication dans la gazette.
 
 4) [Divergence entre les instructions administratives et l’Arrangement, le Protocole
 ou le présent règlement d’exécution]
@@ -3891,13 +4010,13 @@ En cas de divergence entre une disposition des instructions administratives, d�
 part, et une disposition de l’Arrangement, du Protocole ou du présent règlement
 d’exécution, d’autre part, c’est cette dernière qui prime.
 
-71
+73
 
 0.232.112.21
 
 Propriété industrielle
 
-Barème des émoluments et taxes220
+Barème des émoluments et taxes232
 Francs suisses
 
 1. Demands internationales relevant exclusivement de l’Arrangement
@@ -3958,13 +4077,13 @@ telle partie contractante, un complément d’émolument doit être
 payé): le montant de la taxe individuelle est fixé par chaque partie
 contractante concernée
 
-220
+232
 
 Mis à jour par les D de l’Assemblée de l’Union de Madrid du 3 oct. 2007 (RO 2009 591),
 du 30 oct. 2014 (RO 2015 3969) et du 11 oct. 2016, en vigueur depuis le 1er juil. 2017
 (RO 2017 4049).
 
-72
+74
 
 Enregistrement international des marques. R d’ex. commun
 
@@ -4042,7 +4161,7 @@ Emolument de base
 
 300
 
-73
+75
 
 0.232.112.21
 
@@ -4108,7 +4227,7 @@ le point 6.1
 7. Inscriptions diverses
 7.1
 
-74
+76
 
 Transmission totale d’un enregistrement international
 
@@ -4196,7 +4315,7 @@ lui-même le montant, pour les opérations qui doivent être effectuées
 d’urgence et pour les services qui ne sont pas couverts par le présent
 barème des émoluments et taxes.
 
-75
+77
 
 0.232.112.21
 
@@ -4204,7 +4323,7 @@ Propriété industrielle
 
 Instructions administratives pour l’application de l’Arrangement de
 Madrid concernant l’enregistrement international des marques et du
-Protocole y relatif221
+Protocole y relatif233
 Liste des Instructions
 Première partie:
 Instruction 1
@@ -4258,9 +4377,9 @@ Instruction 18
 Septième partie:
 Instruction 19
 
-221
+233
 
-76
+78
 
 Numérotation des enregistrements internationaux
 Numérotation résultant d’un changement partiel de titulaire
@@ -4362,7 +4481,7 @@ g)
 
 Une demande de modification de l’inscription d’une licence doit être faite
 sur le formulaire MM14.
-77
+79
 
 0.232.112.21
 
@@ -4429,7 +4548,7 @@ peut être remplacée par l’apposition d’un sceau. En ce qui concerne les co
 remplacée par un mode d’identification convenu entre le Bureau international et
 l’Office concerné. S’agissant des communications électroniques visées à l’instruction 11.a)ii), une signature peut être remplacée par un mode d’identification à déterminer par le Bureau international.
 
-78
+80
 
 Enregistrement international des marques. R d’ex. commun
 
@@ -4497,7 +4616,7 @@ Si un Office le souhaite, les communications entre cet Office et le
 Bureau international, y compris la présentation de la demande internationale, se feront par des moyens électroniques selon des modalités
 convenues entre le Bureau international et l’Office concerné.
 
-79
+81
 
 0.232.112.21
 ii)
@@ -4563,7 +4682,7 @@ Adresse pour la correspondance
 Lorsqu’il y a plusieurs déposants, plusieurs nouveaux propriétaires ou plusieurs
 preneurs de licence avec des adresses différentes, une adresse unique pour la correspondance doit être indiquée. Lorsqu’une telle adresse n’est pas indiquée, l’adresse
 pour la correspondance est l’adresse de la personne qui est nommée en premier.
-80
+82
 
 Enregistrement international des marques. R d’ex. commun
 
@@ -4628,7 +4747,7 @@ transmise.
 b)
 
 Toute partie cédée ou transmise est radiée sous le numéro dudit enregistrement international et fait l’objet d’un enregistrement international distinct.
-81
+83
 
 0.232.112.21
 
@@ -4676,4 +4795,4 @@ iii) par carte de crédit, lorsque, dans le cas d’une communication électroni
 visée à l’instruction 11, une interface électronique pour un paiement en ligne
 a été mise à disposition par le Bureau international.
 
-82
+84
