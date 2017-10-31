@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convention du 28 mai 1999 pour l'unification de certaines règles relatives au transport aérien international"
 lang: "fr"
-version: "2017-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20170126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20170126-fr-pdf-a.pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20171101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20171101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 17 décembre 20041
 Instrument de ratification déposé par la Suisse le 7 juillet 2005
 Entrée en vigueur pour la Suisse le 5 septembre 2005
 
-(Etat le 26 janvier 2017)
+(Etat le 1er novembre 2017)
 
 Les Etats parties à la présente Convention,
 reconnaissant l’importante contribution de la Convention pour l’unification de
@@ -70,7 +70,6 @@ RS 0.748.0
 Aviation
 
 2 Au sens de la présente Convention, l’expression transport international s’entend de
-
 tout transport dans lequel, d’après les stipulations des parties, le point de départ et le
 point de destination, qu’il y ait ou non interruption de transport ou transbordement,
 sont situés soit sur le territoire de deux Etats parties, soit sur le territoire d’un seul
@@ -138,9 +137,8 @@ Unification de certaines règles relatives au transport aérien international. C
 3 Le transporteur délivrera au passager une fiche d’identification pour chaque article
 
 de bagage enregistré.
-4 Il sera donné au passager un avis écrit indiquant que, lorsque la présente Conven-
 
-tion s’applique, elle régit la responsabilité des transporteurs en cas de mort ou de
+4 Il sera donné au passager un avis écrit indiquant que, lorsque la présente Convention s’applique, elle régit la responsabilité des transporteurs en cas de mort ou de
 lésion ainsi qu’en cas de destruction, de perte ou d’avarie des bagages, ou de retard.
 5 L’inobservation des dispositions des paragraphes précédents n’affecte ni l’exis-
 
@@ -191,6 +189,7 @@ Description de la lettre de transport aérien
 1 La lettre de transport aérien est établie par l’expéditeur en trois exemplaires origi-
 
 naux.
+
 2 Le premier exemplaire porte la mention «pour le transporteur»; il est signé par
 
 l’expéditeur. Le deuxième exemplaire porte la mention «pour le destinataire»; il est
@@ -206,6 +205,7 @@ Aviation
 3 La signature du transporteur et celle de l’expéditeur peuvent être imprimées ou
 
 remplacées par un timbre.
+
 4 Si, à la demande de l’expéditeur, le transporteur établit la lettre de transport aérien,
 
 ce dernier est considéré, jusqu’à preuve du contraire, comme agissant au nom de
@@ -244,8 +244,8 @@ ainsi que de celles fournies et faites par lui ou en son nom au transporteur en 
 d’être insérées dans le récépissé de marchandises ou pour insertion dans les données
 enregistrées par les autres moyens prévus au par. 2 de l’art. 4. Ces dispositions
 s’appliquent aussi au cas où la personne agissant au nom de l’expéditeur est également l’agent du transporteur.
-2 L’expéditeur assume la responsabilité de tout dommage subi par le transporteur ou
 
+2 L’expéditeur assume la responsabilité de tout dommage subi par le transporteur ou
 par toute autre personne à l’égard de laquelle la responsabilité du transporteur est
 engagée, en raison d’indications et de déclarations irrégulières, inexactes ou incomplètes fournies et faites par lui ou en son nom.
 3 Sous réserve des dispositions des par. 1 et 2 du présent article, le transporteur
@@ -298,7 +298,6 @@ le transporteur exécute les instructions de disposition de l’expéditeur, san
 exiger la production de l’exemplaire de la lettre de transport aérien ou du récépissé
 de la marchandise délivré à celui-ci, il sera responsable, sauf son recours contre
 l’expéditeur, du préjudice qui pourra être causé par ce fait à celui qui est régulièrement en possession de la lettre de transport aérien ou du récépissé de la marchandise.
-
 4 Le droit de l’expéditeur cesse au moment où celui du destinataire commence,
 
 conformément à l’art. 13. Toutefois, si le destinataire refuse la marchandise, ou s’il
@@ -314,6 +313,7 @@ contre l’exécution des conditions de transport.
 2 Sauf stipulation contraire, le transporteur doit aviser le destinataire dès l’arrivée de
 
 la marchandise.
+
 3 Si la perte de la marchandise est reconnue par le transporteur ou si, à l’expiration
 
 d’un délai de sept jours après qu’elle aurait dû arriver, la marchandise n’est pas
@@ -354,6 +354,7 @@ formalités de douane, de police ou d’autres autorités publiques. L’expédi
 responsable envers le transporteur de tous dommages qui pourraient résulter de
 l’absence, de l’insuffisance ou de l’irrégularité de ces renseignements et pièces, sauf
 le cas de faute de la part du transporteur ou de ses préposés ou mandataires.
+
 2 Le transporteur n’est pas tenu d’examiner si ces renseignements et documents sont
 
 exacts ou suffisants.
@@ -379,19 +380,22 @@ transporteur n’est pas responsable si et dans la mesure où le dommage résult
 nature ou du vice propre des bagages. Dans le cas des bagages non enregistrés,
 notamment des effets personnels, le transporteur est responsable si le dommage
 résulte de sa faute ou de celle de ses préposés ou mandataires.
+
 3 Si le transporteur admet la perte des bagages enregistrés ou si les bagages enregis-
 
 trés ne sont pas arrivés à destination dans les vingt et un jours qui suivent la date à
 laquelle ils auraient dû arriver, le passager est autorisé à faire valoir contre le transporteur les droits qui découlent du contrat de transport.
+
 6
 
 Unification de certaines règles relatives au transport aérien international. Conv.
 
 0.748.411
 
-4 Sous réserve de dispositions contraires, dans la présente Convention le terme
-«bagages» désigne les bagages enregistrés aussi bien que les bagages non enregistrés.
+4 Sous
 
+réserve de dispositions contraires, dans la présente Convention le terme
+«bagages» désigne les bagages enregistrés aussi bien que les bagages non enregistrés.
 Art. 18
 
 Dommage causé à la marchandise
@@ -487,7 +491,6 @@ Limites de responsabilité relatives aux retards, aux bagages
 et aux marchandises
 
 1 En cas de dommage subi par des passagers résultant d’un retard, aux termes de
-
 l’art. 19, la responsabilité du transporteur est limitée à la somme de 46946 droits de
 tirage spéciaux par passager.
 2 Dans le transport de bagages, la responsabilité du transporteur en cas de destruc-
@@ -537,7 +540,6 @@ couverts par la même lettre de transport aérien ou par le même récépissé o
 l’absence de ces documents, par les mêmes indications consignées par les autres
 moyens visés à l’art. 4, par. 2, le poids total de ces colis doit être pris en considération pour déterminer la limite de responsabilité.
 5 Les dispositions des par. 1 et 2 du présent article ne s’appliquent pas s’il est prouvé
-
 que le dommage résulte d’un acte ou d’une omission du transporteur, de ses préposés ou de ses mandataires, fait soit avec l’intention de provoquer un dommage, soit
 témérairement et avec conscience qu’un dommage en résultera probablement, pour
 autant que, dans le cas d’un acte ou d’une omission de préposés ou de mandataires,
@@ -612,8 +614,8 @@ mesure du taux d’inflation à utiliser pour déterminer le coefficient pour in
 la moyenne pondérée des taux annuels de la hausse ou de la baisse des indices de
 prix à la consommation des Etats dont les monnaies composent le droit de tirage
 spécial cité au par. 1 de l’art. 23.
-2 Si la révision mentionnée au paragraphe précédent conclut que le coefficient pour
 
+2 Si la révision mentionnée au paragraphe précédent conclut que le coefficient pour
 inflation a dépassé 10 %, le dépositaire notifie aux Etats parties une révision des
 limites de responsabilité. Toute révision ainsi adoptée prend effet six mois après sa
 notification aux Etats parties. Si, dans les trois mois qui suivent cette notification
@@ -712,20 +714,19 @@ destinataire constituera présomption, sauf preuve du contraire, que les bagages
 marchandises ont été livrés en bon état et conformément au titre de transport ou aux
 indications consignées par les autres moyens visés à l’art. 3, par. 2, et à l’art. 4,
 par. 2.
-2 En
-
-cas d’avarie, le destinataire doit adresser au transporteur une protestation
+2 En cas d’avarie, le destinataire doit adresser au transporteur une protestation
 immédiatement après la découverte de l’avarie et, au plus tard, dans un délai de sept
 jours pour les bagages enregistrés et de quatorze jours pour les marchandises à dater
 de leur réception. En cas de retard, la protestation devra être faite au plus tard dans
 les vingt et un jours à dater du jour où le bagage ou la marchandise auront été mis à
 sa disposition.
-
 3 Toute protestation doit être faite par réserve écrite et remise ou expédiée dans le
-délai prévu pour cette protestation.
-4 A défaut de protestation dans les délais prévus, toutes actions contre le transporteur
-sont irrecevables, sauf le cas de fraude de celui-ci.
 
+délai prévu pour cette protestation.
+
+4 A défaut de protestation dans les délais prévus, toutes actions contre le transporteur
+
+sont irrecevables, sauf le cas de fraude de celui-ci.
 Art. 32
 
 Décès de la personne responsable
@@ -746,6 +747,7 @@ soin duquel le contrat a été conclu, soit devant le tribunal du lieu de destin
 subie par un passager, l’action en responsabilité peut être intentée devant l’un des
 tribunaux mentionnés au par. 1 du présent article ou, eu égard aux spécificités du
 transport aérien, sur le territoire d’un Etat partie où le passager a sa résidence principale et permanente au moment de l’accident et vers lequel ou à partir duquel le
+
 12
 
 Unification de certaines règles relatives au transport aérien international. Conv.
@@ -784,9 +786,11 @@ en vertu de la présente Convention sera réglé par arbitrage. Cette entente se
 2 La procédure d’arbitrage se déroulera, au choix du demandeur, dans l’un des lieux
 
 de compétence des tribunaux prévus à l’art. 33.
+
 3 L’arbitre ou le tribunal arbitral appliquera les dispositions de la présente Conven-
 
 tion.
+
 4 Les dispositions des par. 2 et 3 du présent article seront réputées faire partie de
 
 toute clause ou de tout accord arbitral, et toute disposition contraire à telle clause ou
@@ -885,9 +889,8 @@ Attribution mutuelle
 1 Les actes et omissions du transporteur de fait ou de ses préposés et mandataires
 
 agissant dans l’exercice de leurs fonctions, relatifs au transport effectué par le transporteur de fait, sont réputés être également ceux du transporteur contractuel.
-2 Les actes et omissions du transporteur contractuel ou de ses préposés et manda-
 
-taires agissant dans l’exercice de leurs fonctions, relatifs au transport effectué par le
+2 Les actes et omissions du transporteur contractuel ou de ses préposés et mandataires agissant dans l’exercice de leurs fonctions, relatifs au transport effectué par le
 transporteur de fait, sont réputés être également ceux du transporteur de fait. Toutefois, aucun de ces actes ou omissions ne pourra soumettre le transporteur de fait à
 une responsabilité dépassant les montants prévus aux art. 21, 22, 23 et 24. Aucun
 accord spécial aux termes duquel le transporteur contractuel assume des obligations
@@ -895,6 +898,7 @@ que n’impose pas la présente Convention, aucune renonciation à des droits ou
 moyens de défense prévus par la présente Convention ou aucune déclaration spéciale
 d’intérêt à la livraison, visée à l’art. 22 de la présente Convention, n’auront d’effet à
 l’égard du transporteur de fait, sauf consentement de ce dernier.
+
 Art. 42
 
 Notification des ordres et protestations
@@ -1030,6 +1034,7 @@ les mentions faites d’«une majorité des Etats parties» et d’«un tiers de
 3 La présente Convention est soumise à la ratification des Etats et des organisations
 
 d’intégration économique qui l’ont signée.
+
 4 Tout Etat ou organisation régionale d’intégration économique qui ne signe pas la
 
 présente Convention peut l’accepter, l’approuver ou y adhérer à tout moment.
@@ -1041,7 +1046,6 @@ présente Convention peut l’accepter, l’approuver ou y adhérer à tout mome
 Aviation
 
 5 Les instruments de ratification d’acceptation, d’approbation ou d’adhésion seront
-
 déposés auprès de l’Organisation de l’aviation civile internationale, qui est désignée
 par les présentes comme dépositaire.
 6 La présente Convention entrera en vigueur le soixantième jour après la date du
@@ -1207,7 +1211,7 @@ Unification de certaines règles relatives au transport aérien international. C
 
 0.748.411
 
-Champ d’application le 26 janvier 201712
+Champ d’application le 1er novembre 201712
 Etats parties
 
 Ratification
@@ -1413,7 +1417,7 @@ Entrée en vigueur
 2008
 
 RO 2005 4415, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63, 2011 4321,
-2014 2389, 2015 5993, 2017 507.
+2014 2389, 2015 5993, 2017 507 6009.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1448,6 +1452,7 @@ Honduras
 Hongrie
 Iles Cook
 Inde
+Indonésie
 Irlande
 Islande
 Israël*
@@ -1469,10 +1474,9 @@ Maldives
 Mali
 Malte
 Maroc
+Maurice
 Mexique
 Moldova
-Monaco
-Mongolie
 
 7 juillet
 27 juin
@@ -1494,6 +1498,7 @@ Mongolie
 8 novembre
 22 mai
 1er mai
+20 mars
 29 avril
 17 juin
 19 janvier
@@ -1515,10 +1520,9 @@ Mongolie
 16 janvier
 5 mai
 15 avril
+2 février
 20 novembre
 17 mars
-18 août
-5 octobre
 
 22
 
@@ -1544,6 +1548,7 @@ Entrée en vigueur
 2004 A
 2007 A
 2009 A
+2017 A
 2004
 2004
 2011 A
@@ -1565,10 +1570,9 @@ Entrée en vigueur
 2008 A
 2004
 2010 A
+2017
 2000
 2009 A
-2004
-2004 A
 
 4 novembre
 26 août
@@ -1590,6 +1594,7 @@ Entrée en vigueur
 7 janvier
 21 juillet
 30 juin
+19 mai
 28 juin
 16 août
 20 mars
@@ -1611,10 +1616,9 @@ Entrée en vigueur
 16 mars
 4 juillet
 14 juin
+3 avril
 4 novembre
 17 mai
-17 octobre
-4 décembre
 
 2003
 2006
@@ -1636,6 +1640,7 @@ Entrée en vigueur
 2005
 2007
 2009
+2017
 2004
 2004
 2011
@@ -1657,22 +1662,23 @@ Entrée en vigueur
 2008
 2004
 2010
+2017
 2003
 2009
-2004
-2004
 
 Unification de certaines règles relatives au transport aérien international. Conv.
 
 0.748.411
+
+Entrée en vigueur
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Monaco
+Mongolie
 Monténégro*
 Mozambique
 Namibie
@@ -1696,6 +1702,7 @@ République dominicaine
 République tchèque*
 Roumanie
 Royaume-Uni
+Russie*
 Rwanda
 Saint-Vincent-et-les Grenadines
 Sénégal
@@ -1705,19 +1712,19 @@ Sierra Leone
 Singapour*
 Slovaquie
 Slovénie
+Soudan
 Suède
 Suisse
 Swaziland
 Syrie
 Togo*
 Tanzanie
+Tchad
+Thaïlande*
 Tonga
-Turquie*
-Ukraine
-Union européenne*
-Uruguay
-Vanuatu
 
+18 août
+5 octobre
 15 janvier
 27 janvier
 27 septembre
@@ -1731,6 +1738,8 @@ Vanuatu
 29 mars
 29 avril
 
+2004
+2004 A
 2010 A
 2014
 2001
@@ -1744,6 +1753,8 @@ Vanuatu
 2001
 2004
 
+17 octobre
+4 décembre
 16 mars
 27 mars
 4 novembre
@@ -1757,6 +1768,8 @@ Vanuatu
 4 novembre
 28 juin
 
+2004
+2004
 2010
 2014
 2003
@@ -1780,6 +1793,7 @@ Vanuatu
 16 novembre
 20 mars
 29 avril
+22 juin
 20 octobre
 29 mars
 7 septembre
@@ -1789,18 +1803,16 @@ Vanuatu
 17 septembre
 11 octobre
 27 mars
+18 août
 29 avril
 7 juillet
 23 novembre
 18 juillet
 27 septembre
 11 février
+12 juillet
+3 août
 20 novembre
-25 janvier
-6 mars
-29 avril
-4 février
-9 novembre
 
 2016
 2002
@@ -1812,6 +1824,7 @@ Vanuatu
 2000
 2001
 2004
+2017 A
 2015 A
 2004 A
 2016
@@ -1821,18 +1834,16 @@ Vanuatu
 2007 A
 2000
 2002
+2017
 2004
 2005
 2016
 2002 A
 2016
 2003 A
+2017 A
+2017 A
 2003 A
-2011
-2009 A
-2004
-2008
-2005 A
 
 1er octobre
 4 novembre
@@ -1844,6 +1855,7 @@ Vanuatu
 4 novembre
 4 novembre
 28 juin
+21 août
 19 décembre
 28 mai
 6 novembre
@@ -1853,18 +1865,16 @@ Vanuatu
 16 novembre
 4 novembre
 4 novembre
+17 octobre
 28 juin
 5 septembre
 22 janvier
 4 novembre
 26 novembre
 4 novembre
+10 septembre
+2 octobre
 19 janvier
-26 mars
-6 mai
-28 juin
-4 avril
-8 janvier
 
 2016
 2003
@@ -1876,6 +1886,7 @@ Vanuatu
 2003
 2003
 2004
+2017
 2015
 2004
 2016
@@ -1885,37 +1896,63 @@ Vanuatu
 2007
 2003
 2003
+2017
 2004
 2005
 2017
 2003
 2016
 2003
+2017
+2017
 2004
+23
+
+0.748.411
+
+Aviation
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Turquie*
+Ukraine
+Union européenne*
+Uruguay
+Vanuatu
+
+25 janvier
+6 mars
+29 avril
+4 février
+9 novembre
+
+Entrée en vigueur
+
+2011
+2009 A
+2004
+2008
+2005 A
+
+26 mars
+6 mai
+28 juin
+4 avril
+8 janvier
+
 2011
 2009
 2004
 2008
 2006
 
-23
-
-0.748.411
-
-Etats parties
-
-Aviation
-
-Ratification
-Adhésion (A)
-
-Entrée en vigueur
-
 * Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français ou en anglais
-peuvent être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale (OACI): www.icao.int/secretariat/legal > TreatyCollection > Current lists of
-parties to multilateral air law treaties ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale (OACI): www.icao.int/secretariat/legal/Pages/FR/TreatyCollection_FR.aspx ou
+obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 a La Convention ne s’applique pas à la Région administrative spéciale (RAS) Hong Kong.
 b La Convention ne s’applique pas aux Iles Féroé.
 
