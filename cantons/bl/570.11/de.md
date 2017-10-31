@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "570.11"
 title: "Kantonale Waldverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/7798/de"
+version: "2017-11-01"
+source: "https://www.lexfind.ch/tolv/7800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2133"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Kantonale Waldverordnung (kWaV)
-Vom 22. Dezember 1998 (Stand 1. Januar 2016)
+Vom 22. Dezember 1998 (Stand 1. November 2017)
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -408,15 +408,19 @@ GS 33.0505
 570.11
 
 g.
-die Boden- und Vegetationsverhältnisse des Waldes,
 h.
-die Vorratserhebung und die Zuwachsermittlung,
 i.
-die kantonal bezeichneten Genreservate sowie die Samenerntebestände,
 k.
+l. *
+m. *
+
+die Boden- und Vegetationsverhältnisse des Waldes,
+die Vorratserhebung und die Zuwachsermittlung,
+die kantonal bezeichneten Genreservate sowie die Samenerntebestände,
 die forstlichen Projekte, die subventionsrechtlich genehmigt sind;
-l.
-die forstlichen und nicht-forstlichen Bauten, Anlagen und Einrichtungen.
+die forstlichen und nicht forstlichen Bauten, Anlagen und Einrichtungen;
+den Ausweis über die von den Einwohnergemeinden für die Allgemeinheit
+erbrachten Leistungen gemäss §§ 29 und 30 kWaG.
 2
 Das Forstamt stellt die Planungsgrundlagen zusammen und führt sie nach.
 3
@@ -451,6 +455,15 @@ Einwohnergemeinden in geeigneter Weise.
 2
 Jede Einwohnerin und jeder Einwohner kann beim Gemeinderat zum Entwurf
 des Waldentwicklungsplanes Stellung nehmen. Dieser stellt die Stellungnahmen zusammen, kann sie kommentieren und leitet sie an das Forstamt weiter.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+9
+
+570.11
+
 § 28
 
 Erlass des Waldentwicklungsplanes (§ 16 Absatz 3 Satz 2
@@ -458,17 +471,8 @@ kWaG)
 1
 Vor dem Erlass des Waldentwicklungsplanes durch den Regierungsrat ist den
 Waldeigentümerinnen und Waldeigentümern, die durch den Waldentwicklungsplan in ihren Rechten betroffen sind, sowie den beschwerdeberechtigten Verbänden das rechtliche Gehör zu gewähren.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0505
-
-570.11
-
-9
-
-Dies gilt auch vor dem Erlass ganz- oder teilrevidierter Waldentwicklungspläne.
 2
-
+Dies gilt auch vor dem Erlass ganz- oder teilrevidierter Waldentwicklungspläne.
 § 29
 Benützung und Einsicht
 1
@@ -508,13 +512,6 @@ Einreichung
 1
 Der Entwurf des Betriebsplanes kann der Kreisforstingenieurin oder dem
 Kreisforstingenieur zur Vorprüfung eingereicht werden.
-2
-Der Betriebsplan ist spätestens 2 Jahre nach Ablauf der vergangenen
-Betriebsplanperiode zur Genehmigung einzureichen.
-§ 33
-Genehmigung (§ 18 Absatz 3 kWaG)
-1
-Das Forstamt ist zuständig für die Genehmigung der Betriebspläne.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0505
@@ -523,9 +520,16 @@ GS 33.0505
 
 570.11
 
-Die Genehmigung erfolgt nach den Kriterien der Rechtmässigkeit, der Angemessenheit und der Realisierbarkeit der Planung.
+Der Betriebsplan ist spätestens 2 Jahre nach Ablauf der vergangenen
+Betriebsplanperiode zur Genehmigung einzureichen.
 2
 
+§ 33
+Genehmigung (§ 18 Absatz 3 kWaG)
+1
+Das Forstamt ist zuständig für die Genehmigung der Betriebspläne.
+2
+Die Genehmigung erfolgt nach den Kriterien der Rechtmässigkeit, der Angemessenheit und der Realisierbarkeit der Planung.
 § 34
 Planungsrevision
 1
@@ -557,12 +561,6 @@ Genehmigung (§ 19 Absatz 2 kWaG)
 1
 Die Revierförsterin oder der Revierförster bespricht mit der Kreisforstingenieurin oder dem Kreisforstingenieur die im Entwurf zum Nutzungsprogramm
 oder zum Pflegeprogramm beabsichtigten Schläge.
-2
-Die Kreisforstingenieurin oder der Kreisforstingenieur ist zuständig für die Genehmigung der Programme. Diese hat die Wirkung einer Holzschlagbewilligung
-gemäss Art. 21 WaG.
-3
-Die Revierförsterin oder der Revierförster nimmt aufgrund des genehmigten
-Programms die Anzeichnung der Bäume vor.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -571,6 +569,13 @@ GS 33.0505
 11
 
 570.11
+
+Die Kreisforstingenieurin oder der Kreisforstingenieur ist zuständig für die Genehmigung der Programme. Diese hat die Wirkung einer Holzschlagbewilligung
+gemäss Art. 21 WaG.
+3
+Die Revierförsterin oder der Revierförster nimmt aufgrund des genehmigten
+Programms die Anzeichnung der Bäume vor.
+2
 
 § 38
 Holznutzung ohne Nutzungsprogramm (§ 20 kWaG)
@@ -606,14 +611,6 @@ Forstlicher Pflanzenschutzdienst (Art. 26 Absatz 3 WaG)
 Das Forstamt nimmt die Aufgaben des forstlichen Pflanzenschutzdienstes
 wahr.
 
-11 Ausbildung (§§ 24 und 25 kWaG)
-§ 42 *
-Grundsatz
-1
-Das Amt für Wald beider Basel koordiniert die forstfachliche Fort- und Weiterbildung des Forstpersonals sowie der Waldarbeiterinnen und Waldarbeiter. *
-2
-Es arbeitet mit den kantonalen und regionalen Organisationen der Arbeitswelt
-Wald zusammen. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0505
@@ -621,7 +618,15 @@ GS 33.0505
 570.11
 
 12
+11 Ausbildung (§§ 24 und 25 kWaG)
 
+§ 42 *
+Grundsatz
+1
+Das Amt für Wald beider Basel koordiniert die forstfachliche Fort- und Weiterbildung des Forstpersonals sowie der Waldarbeiterinnen und Waldarbeiter. *
+2
+Es arbeitet mit den kantonalen und regionalen Organisationen der Arbeitswelt
+Wald zusammen. *
 § 43
 Försterinnen und Förster
 1
@@ -666,6 +671,14 @@ kumulativ:
 a.
 mindestens 12 Monate Tätigkeit in der Holzhauerei während der letzten 6
 Jahre;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+13
+
+570.11
+
 b.
 einen gültigen Nothelferausweis.
 3
@@ -675,13 +688,6 @@ Praktikantinnen und Praktikanten (§ 24 Absatz 1 kWaG)
 1
 Das Forstamt bietet Praktikantenplätze für angehende Forstingenieurinnen
 und Forstingenieure sowie für angehende Försterinnen und Förster an.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0505
-
-13
-
-570.11
 
 12 Beiträge
 § 49
@@ -691,6 +697,8 @@ Kantonsbeiträge werden nur ausgerichtet, wenn die Voraussetzungen von
 Art. 38 WaV und die Voraussetzungen des kantonalen Rechtes erfüllt sind. *
 2
 Beitragsgesuche sind dem Forstamt einzureichen. Es erlässt die Beitragsverfügungen.
+3
+Dritte, die Nutzniesser oder Schadenverursacher sind, haben für Massnahmen gemäss Art. 36 und 37 WaG von den subventionsberechtigten Gesamtkosten mindestens 20% zu übernehmen. *
 § 50
 Beitragsplanung
 1
@@ -704,6 +712,15 @@ Die Vergütungen des Kantons an die Revierverbände für die Ausübung der
 Forstaufsicht im Forstrevier sowie für die Erteilung der Holzschlagbewilligungen für die nicht-betriebsplanpflichtigen Waldeigentümerinnen und Waldeigentümer und deren Beratung erfolgen jährlich und pauschal.
 2
 Die übrigen Vergütungen des Kantons an die Revierverbände erfolgen jährlich und nach den aufgewändeten Selbstkosten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+14
+
+570.11
+
 § 52
 
 Pauschale für die Forstaufsicht (§ 28 Absatz 2 Buchstabe a
@@ -729,19 +746,9 @@ a.
 CHF 6.15 pro ha Waldfläche;
 b.
 CHF 2.80 pro Silve Hiebsatz, jedoch höchstens 5 Silven pro ha Waldfläche;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0505
-
-14
-
-570.11
-
 c.
-
 CHF 0.55 pro Einwohnerin oder Einwohner, jedoch mindestens CHF
 2'200 oder höchstens CHF 6'600.
-
 § 53 *
 
 Pauschale für die Holzschlagbewilligungen (§ 28 Absatz 2 Buchstabe b kWaG)
@@ -764,6 +771,14 @@ Vergütungen der Einwohnergemeinden an den Revierverband
 1
 Die Vergütungen der Einwohnergemeinden an den Revierverband erfolgen
 jährlich und nach den aufgewändeten Selbstkosten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+15
+
+570.11
 
 13 Hoheitliche Forstorganisation
 § 56 *
@@ -789,14 +804,7 @@ Einwohnergemeinden Frenkendorf, Muttenz (ohne den Hardwald) und
 Pratteln;
 g.
 Einwohnergemeinde Ettingen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0505
-
-15
-
-570.11
-
+2
 Der Forstkreis 2 (Ergolz) umfasst die wie folgt gebildeten Forstreviere:
 a.
 Einwohnergemeinden Anwil, Hemmiken, Oltingen, Ormalingen, Rothenfluh und Wenslingen;
@@ -832,7 +840,13 @@ h.
 Einwohnergemeinden Laufen und Wahlen;
 i.
 Einwohnergemeinden Liesberg und Roggenburg.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+16
+
+570.11
 
 § 57 *
 Gebühren (§ 24 Absatz 2 VwVG)
@@ -858,24 +872,13 @@ für eine Kahlschlagbewilligung CHF 100 bis 1'000;
 h.
 für eine Bewilligung zur Teilung von Wald oder Veräusserung von Wald
 im öffentlichen Eigentum von Wald CHF 100 bis 1'000;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0505
-
-16
-
-570.11
-
 i.
-
 für das Ausstellen eines Pflanzenschutzzeugnisses CHF 100 im Einzelfall, CHF 300 für die periodische Kontrolle als Voraussetzung für das
 administrative Ausstellen von Pflanzenschutzzeugnissen;
+j.
 für Einspracheentscheide im Zusammenhang mit Rodungsverfahren,
 Waldfeststellungsverfahren im Einzelfall oder im Rahmen von Nutzungsplanverfahren und Bewilligungen zur Durchführung von Veranstaltungen
 im Wald CHF 100 bis 2'000.
-
-j.
 
 14 Betriebliche Forstorganisation
 § 58
@@ -896,7 +899,17 @@ die Verteilung der übrigen Kosten sowie die Verteilung von Gewinn oder
 Verlust;
 e.
 die Zusammensetzung, die Organisation, die Aufgaben, die Zuständigkeiten und das Stimmrecht in der Revierkommission;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+17
+
+570.11
+
 f.
+
 die Wahlbehörde und das Dienstrecht der Revierförsterin oder des Revierförsters und des Forstpersonals;
 g.
 die Rechnungsführung und die Rechnungsprüfung im Revierverband.
@@ -913,20 +926,10 @@ Bildung der Revierkommission (§ 34 Absatz 3 Buchstabe a
 kWaG)
 1
 Die Vertreterinnen und Vertreter der im Revierverband beteiligten Körperschaften bilden die Revierkommission.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0505
-
-17
-
-570.11
-
+2
 Die Vertreterinnen und Vertreter der kommunalen Körperschaften werden von
 diesen nach deren Recht bestimmt. Mindestens je 1 Vertreterin oder 1 Vertreter müssen deren Exekutiven angehören. Die Vertreterinnen und Vertreter des
 Kantons werden von der Direktion bestimmt.
-2
-
 § 61
 Aufgaben der Revierkommission
 1
@@ -944,7 +947,17 @@ Die Rechnungsführung des Revierverbandes hat mittels einer Betriebsbuchhaltung 
 2
 Der Revierverband reicht dem Forstamt die Betriebsabrechnung zur Kenntnisnahme ein.
 
+1) GS 24.293, SGS 180
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+570.11
+
+18
 15 Revierförsterin, Revierförster
+
 § 63
 Genehmigung (§ 35 Absatz 2 kWaG)
 1
@@ -958,17 +971,7 @@ jährlich Bericht über die erfolgten Tätigkeiten zugunsten der Einwohnergemein
 Sie bzw. er erstattet der Kreisforstingenieurin oder dem Kreisforstingenieur
 jährlich Bericht über die ausgeübte Forstaufsicht im Forstrevier.
 
-1) GS 24.293, SGS 180
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0505
-
-570.11
-
-18
 16 Schlussbestimmungen
-
 § 65
 Beschwerderecht des Kantons (Art. 46 Absatz 3 WaG)
 1
@@ -991,15 +994,37 @@ Die Verordnung vom 28. März 19955) über die Förderungsbeiträge nach dem
 Energiegesetz wird wie folgt geändert: ... 6)
 § 69
 
+1)
+2)
+3)
+4)
+5)
+6)
+
 Aufhebung bisherigen Rechts
+
+GS 29.397, SGS 140.25
+GS 33.520
+GS 31.211, SGS 520.11
+GS 33.521
+GS 32.161, SGS 490.10
+GS 33.521
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+19
+
+570.11
 
 § 70
 Übergangsrecht
 1
-Solange kein rechtskräftiger Betriebsplan besteht, gelten die bisherigen Waldwirtschaftspläne.7)
+Solange kein rechtskräftiger Betriebsplan besteht, gelten die bisherigen Waldwirtschaftspläne.1)
 2
 Innerhalb von 2 Jahren nach Erlass des Waldentwicklungsplanes ist der
-Betriebsplan dem Forstamt zur Genehmigung einzureichen. 8)
+Betriebsplan dem Forstamt zur Genehmigung einzureichen. 2)
 3
 Solange die Revierverbände nicht gebildet sind, werden die Pauschalen für
 die Forstaufsicht gemäss § 52, die Pauschalen für die Holzschlagbewilligungen
@@ -1010,23 +1035,8 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-
-GS 29.397, SGS 140.25
-GS 33.520
-GS 31.211, SGS 520.11
-GS 33.521
-GS 32.161, SGS 490.10
-GS 33.521
-Vom Bund genehmigt am 2. August 2000.
-Vom Bund genehmigt am 2. August 2000.
+1) Vom Bund genehmigt am 2. August 2000.
+2) Vom Bund genehmigt am 2. August 2000.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1034,7 +1044,7 @@ GS 33.0505
 
 570.11
 
-19
+20
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1347,13 +1357,43 @@ eingefügt
 
 GS 2015.047
 
+12.09.2017
+
+01.11.2017
+
+§ 25 Abs. 1, lit. l.
+
+geändert
+
+GS 2017.048
+
+12.09.2017
+
+01.11.2017
+
+§ 25 Abs. 1, lit. m.
+
+eingefügt
+
+GS 2017.048
+
+12.09.2017
+
+01.11.2017
+
+§ 49 Abs. 3
+
+eingefügt
+
+GS 2017.048
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0505
 
 570.11
 
-20
+21
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1496,6 +1536,26 @@ geändert
 
 GS 35.429
 
+§ 25 Abs. 1, lit. l.
+
+12.09.2017
+
+01.11.2017
+
+geändert
+
+GS 2017.048
+
+§ 25 Abs. 1, lit. m.
+
+12.09.2017
+
+01.11.2017
+
+eingefügt
+
+GS 2017.048
+
 § 42
 
 20.01.2009
@@ -1625,6 +1685,16 @@ GS 36.913
 geändert
 
 GS 36.913
+
+§ 49 Abs. 3
+
+12.09.2017
+
+01.11.2017
+
+eingefügt
+
+GS 2017.048
 
 § 52 Abs. 2
 
