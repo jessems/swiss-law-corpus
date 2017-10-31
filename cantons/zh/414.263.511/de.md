@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.511"
 title: "Besondere Studienordnung für den Bachelor of Arts in Musik und den Bachelor of Arts in Musik und Bewegung der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2016-09-01"
-source: "https://zh.odat.ch/cc/414.263.511-094.html"
+version: "2017-11-01"
+source: "https://zh.odat.ch/cc/414.263.511-098.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23873"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,7 +26,7 @@ beschliesst:
 
 <sup>1</sup> Die Besondere Studienordnung (BSO) regelt die Zulassung zum Studium und die Organisation des Studiums in den Studiengängen:
 
-- a. Bachelor of Arts in Musik mit den Vertiefungs- und Schwerpunktrichtungen gemäss § 8 Abs. 2,
+- a. [^4] Bachelor of Arts in Musik mit den Vertiefungen und Schwerpunkten gemäss § 8 Abs. 2,
 - b. Bachelor of Arts in Musik und Bewegung.
 
 <sup>2</sup> Unter Studiengangsleitung wird in dieser BSO die studiengangsspezifische Organisationsform verstanden, zu der auch Profil-, Vertiefungs- und Schwerpunktleitungen gezählt werden.
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### § 2 Ziele des Studiums
 
-<sup>1</sup> Der Studiengang Bachelor in Musik vermittelt als generalistische Grundausbildung künstlerisch-musikalische und pädagogische Fertigkeiten sowie die spezifischen Fähigkeiten und Kenntnisse der in § 8 aufgeführten Vertiefungen und Schwerpunkte. Der Studiengang ermöglicht den Erwerb der Kompetenzen für den Zugang zum Masterstudium, dessen Abschluss als Regelabschluss eines Musikstudiums gilt. Der Bachelorabschluss kann zudem Voraussetzungen für einen Eintritt in Berufe im Musikmanagement, in der Kulturadministration oder in der Musikpublizistik vermitteln.
+<sup>1</sup> Der Studiengang Bachelor in Musik vermittelt eine musikalische Grundausbildung, künstlerisch-musikalische Fertigkeiten sowie die spezifischen Fähigkeiten und Kenntnisse der in § 8 aufgeführten Vertiefungen und Schwerpunkte. Der Studiengang ermöglicht den Erwerb der Kompetenzen für den Zugang zum Masterstudium, dessen Abschluss als Regelabschluss eines Musikstudiums gilt. Der Bachelorabschluss kann zudem Voraussetzungen für einen Eintritt in Berufe im Musikmanagement, in der Kulturadministration oder in der Musikpublizistik vermitteln.[^4]
 
 <sup>2</sup> Der Bachelor in Musik und Bewegung ist ein Regelabschluss und befähigt zum Fachunterricht in Musik und Bewegung für Kinder im Alter von drei bis zwölf Jahren. Die Studierenden erwerben künstlerisch-musikalische, pädagogische und didaktische Kenntnisse, Fähigkeiten und Fertigkeiten in Musikpraxis, Musiktheorie, Bewegungpraxis sowie Musik und Bewegung/Rhythmik. Der Studiengang ermöglicht den Erwerb der Kompetenzen für den Zugang zum Masterstudium in Musikpädagogik in den Vertiefungen Musik und Bewegung und Schulmusik.
 
@@ -83,24 +83,22 @@ Das gestufte Aufnahmeverfahren besteht aus:
 
 <sup>3</sup> Die positive Beurteilung der eingereichten Unterlagen ist Voraussetzung für die Einladung zur künstlerischen Eignungsabklärung.
 
-###### § 6 Künstlerische Eignungsabklärung
+###### § 6[^4] Künstlerische Eignungsabklärung
 
-<sup>1</sup> Die künstlerische Eignungsabklärung besteht aus folgenden Teilen:
+<sup>1</sup> An der künstlerischen Eignungsabklärung wird Folgendes überprüft:
 
 - a. Künstlerisch-musikalische Performance,
-- b. Musiktheorieprüfung,
-- c. Eignungsgespräch,
-- d. Improvisationsprüfung,
-- e. Weitere studiengangs-, vertiefungs- oder schwerpunktspezifische Prüfungsteile.
+- b. Musiktheorie,
+- c. Improvisation,
+- d. Weitere vertiefungs- oder schwerpunktspezifische Inhalte.
 
-<sup>2</sup> Für die Bewertung sind insbesondere folgende Aspekte zu berücksichtigen[^4]:
+<sup>2</sup> Für die Bewertung sind insbesondere folgende Aspekte zu berücksichtigen[^5]:
 
 - a. Musikalisch-künstlerische Fähigkeiten,
-- b. Handwerkliches und sprachliches Können,
-- c. Künstlerisches Potenzial,
-- d. Arbeitsverhalten (Engagement, Motivation, Interesse),
-- e. Selbsteinschätzung (Selbstkompetenz/Reflexionsfähigkeit),
-- f. Team- und Kommunikationsfähigkeit (soziale Kompetenz).
+- b. Künstlerisches Potenzial,
+- c. Motivation,
+- d. Selbsteinschätzung,
+- e. Soziale Kompetenz und Kommunikationsfähigkeit.
 
 <sup>3</sup> Eine nicht bestandene künstlerische Eignungsabklärung kann zu einem späteren Zeitpunkt höchstens einmal pro Studiengang wiederholt werden.
 
@@ -108,7 +106,7 @@ Das gestufte Aufnahmeverfahren besteht aus:
 
 <sup>1</sup> Für das Aufnahmeverfahren ist die Studiengangsleitung zuständig.
 
-<sup>2</sup> Sie bestimmt für jeden Studiengang bzw. jede Vertiefungsrichtung eine Prüfungskommission für die künstlerische Eignungsabklärung. Diese besteht aus mindestens je einer Vertretung der Studiengangsleitung und der Fachdozierenden.
+<sup>2</sup> Sie bestimmt für jeden Studiengang bzw. jede Vertiefung eine Prüfungskommission für die künstlerische Eignungsabklärung. Diese besteht aus mindestens je einer Vertretung der Studiengangsleitung und der Fachdozierenden.[^4]
 
 <sup>3</sup> Über die definitive Zulassung entscheidet die Departementsleitung auf Antrag der Studiengangsleitung.
 
@@ -120,7 +118,7 @@ Das gestufte Aufnahmeverfahren besteht aus:
 
 <sup>1</sup> Die Studiengänge BA in Musik und BA in Musik und Bewegung sind modular strukturiert.
 
-<sup>2</sup> Der Studiengang BA in Musik ist in Vertiefungen und Schwerpunkte gegliedert:[^4]
+<sup>2</sup> Der Studiengang BA in Musik ist in Vertiefungen und Schwerpunkte gegliedert:[^5]
 
 - a. Klassik (mit Schwerpunkten Instrumental/Vokal, Orchesterleitung, Chorleitung weltlich),
 - b. Jazz und Pop (mit Schwerpunkten Instrumental/Vokal Jazz, Instrumental/Vokal Pop),
@@ -131,7 +129,7 @@ Das gestufte Aufnahmeverfahren besteht aus:
 
 <sup>3</sup> Die Lehrangebote können in sämtlichen Lehrformen der ZHdK durchgeführt werden.
 
-###### § 9[^4] Disziplin- und departementsübergreifende Lehrangebote
+###### § 9[^5] Disziplin- und departementsübergreifende Lehrangebote
 
 <sup>1</sup> Die Studierenden müssen einen Teil der Studienleistungen in den disziplin- und departementsübergreifenden Modulen der ZHdK erbringen.
 
@@ -153,7 +151,7 @@ Das gestufte Aufnahmeverfahren besteht aus:
 
 # E. Studienleistungen und Bewertungen
 
-###### § 12[^4] Studienleistungen und Leistungsnachweise
+###### § 12[^5] Studienleistungen und Leistungsnachweise
 
 <sup>1</sup> Studienleistungen werden als Einzel- oder Gruppenarbeiten in Lehrveranstaltungen erbracht.
 
@@ -180,7 +178,7 @@ Das gestufte Aufnahmeverfahren besteht aus:
 
 <sup>1</sup> Die Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» oder mit den Noten 6 bis 1 in Viertelschritten bewertet.
 
-<sup>2</sup> Für die Bewertung sind insbesondere folgende Aspekte zu berücksichtigen[^4]:
+<sup>2</sup> Für die Bewertung sind insbesondere folgende Aspekte zu berücksichtigen[^5]:
 
 - a. Musikalisch-künstlerische Fähigkeiten,
 - b. Handwerkliches und sprachliches Können,
@@ -192,12 +190,12 @@ Das gestufte Aufnahmeverfahren besteht aus:
 
 <sup>3</sup> Die Prüfungskommissionen, welche aus einer Vertretung der Studiengangsleitung, einem/einer Fachdozierenden und gegebenenfalls internen und/oder externen Fachexpertinnen und -experten bestehen, werden von der Studiengangsleitung eingesetzt.
 
-<sup>4</sup> Folgende Leistungen sind für die Diplomnote massgebend:
+<sup>4</sup> Folgende Leistungen sind für die Diplomnote massgebend:[^4]
 
-- a. Modulnote Kernfach,
-- b. Modulnote Musikalische Allgemeinbildung,
-- c. Modulnote Musikalische Praxis,
-- d. Modulnote Individuelles Profil bzw. Bachelorprojekt,
+- a. Modulnote Core/Kern,
+- b. Modulnote Context/Zusammenhang,
+- c. Modulnote Experience/Erfahrung,
+- d. Modulnote Extension/Erweitertes Profil,
 - e. Modulnote Kirchenmusik (nur in der Vertiefung Kirchenmusik).
 
 <sup>5</sup> Für die Diplomierung müssen sämtliche unter Abs. 4 aufgeführten Modulnoten genügend sein.
@@ -206,9 +204,9 @@ Das gestufte Aufnahmeverfahren besteht aus:
 
 ###### § 14 Erteilung von ECTS-Punkten
 
-<sup>1</sup> ECTS-Punkte werden in den Modulen und Lehrveranstaltungen erteilt, wenn der Leistungsnachweis erfolgreich erbracht wurde.[^4]
+<sup>1</sup> ECTS-Punkte werden in den Modulen und Lehrveranstaltungen erteilt, wenn der Leistungsnachweis erfolgreich erbracht wurde.[^5]
 
-<sup>2</sup> ECTS-Punkte zu Modulen oder Lehrveranstaltungen werden entweder vollständig oder gar nicht vergeben.[^4]
+<sup>2</sup> ECTS-Punkte zu Modulen oder Lehrveranstaltungen werden entweder vollständig oder gar nicht vergeben.[^5]
 
 <sup>3</sup> Bei Gruppenarbeiten wird das gemeinsam erzielte Arbeitsprodukt allen Gruppenmitgliedern gleichmässig zugerechnet. Einzelleistungen werden soweit als möglich getrennt beurteilt.
 
@@ -252,7 +250,7 @@ Beim Nachweis gleichwertiger Studienleistungen, die innerhalb vorangegangener Ho
 
 # F. Organisation des Studiums
 
-###### § 20[^4] Praktikum
+###### § 20[^5] Praktikum
 
 <sup>1</sup> Die Studiengangsleitung genehmigt Art, Inhalt, Dauer sowie Anerkennung des allfälligen Praktikums vor Praktikumsbeginn.
 
@@ -268,7 +266,7 @@ Die Studiengangsleitung entscheidet über die Bewilligung von Urlaub und Studien
 
 <sup>1</sup> Gast- und Austauschsemester können an Hochschulen im In- und Ausland absolviert werden, wenn die Studienangebote den Ausbildungszielen entsprechen.
 
-<sup>2</sup> Gast- und Austauschsemester an anderen Hochschulen sind in der Regel im Umfang von einem Semester möglich.[^4]
+<sup>2</sup> Gast- und Austauschsemester an anderen Hochschulen sind in der Regel im Umfang von einem Semester möglich.[^5]
 
 <sup>3</sup> Die Studiengangsleitung bewilligt Gast- und Austauschsemester. In einer Lernvereinbarung werden die im Rahmen von Gast- und Austauschsemestern zu besuchenden Studienangebote und deren Anerkennung seitens der ZHdK festgehalten.
 
@@ -308,6 +306,11 @@ Die Studiengangsleitung entscheidet über die Bewilligung von Urlaub und Studien
 
 <sup>3</sup> Die Diplomurkunde wird nach Ende des Abschlusssemesters erteilt.
 
+<sup>4</sup> Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:[^6]
+
+- a. Bachelor of Arts ZFH in Musik mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt]),
+- b. Bachelor of Arts ZFH in Musik und Bewegung.
+
 # H. Schlussbestimmung
 
 ###### § 28 Aufhebung bisherigen Rechts
@@ -316,11 +319,11 @@ Diese Studienordnung ersetzt die Allgemeinen Prüfungsbestimmungen des Bachelor 
 
 # I. Übergangsbestimmung
 
-###### § 29[^5]
+###### § 29[^7]
 
-# J. Übergangsbestimmung zur Änderung vom 16. März 2016[^6]
+# J. Übergangsbestimmung zur Änderung vom 16. März 2016[^8]
 
-###### § 30[^6] Vertiefungen «Instrument/ Gesang» und «Dirigieren»
+###### § 30[^8] Vertiefungen «Instrument/ Gesang» und «Dirigieren»
 
 <sup>1</sup> Studierende, die ihr Studium in der Vertiefung «Instrument/Gesang» und «Dirigieren» vor dem Herbstsemester 2016/17 begonnen haben, werden für das weitere Studium dieser Studienordnung unterstellt.
 
@@ -329,6 +332,8 @@ Diese Studienordnung ersetzt die Allgemeinen Prüfungsbestimmungen des Bachelor 
 [^1]: OS 66, 793; Begründung siehe ABl 2011, 2374. Vom Fachhochschulrat genehmigt am 30. August 2011.
 [^2]: Inkrafttreten: 1. Februar 2012.
 [^3]: LS 414.262.
-[^4]: Fassung gemäss B vom 16. März 2016 (OS 71, 307; ABl 2016-06-10). In Kraft seit 1. September 2016.
-[^5]: Aufgehoben durch B vom 16. März 2016 (OS 71, 307; ABl 2016-06-10). In Kraft seit 1. September 2016.
-[^6]: Eingefügt durch B vom 16. März 2016 (OS 71, 307; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^4]: Fassung gemäss B vom 31. Mai 2017 (OS 72, 427; ABl 2017-07-28). In Kraft seit 1. November 2017.
+[^5]: Fassung gemäss B vom 16. März 2016 (OS 71, 307; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^6]: Eingefügt durch B vom 31. Mai 2017 (OS 72, 427; ABl 2017-07-28). In Kraft seit 1. November 2017.
+[^7]: Aufgehoben durch B vom 16. März 2016 (OS 71, 307; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^8]: Eingefügt durch B vom 16. März 2016 (OS 71, 307; ABl 2016-06-10). In Kraft seit 1. September 2016.
