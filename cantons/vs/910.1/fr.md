@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "910.1"
 title: "Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes"
 lang: "fr"
-version: "2016-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/910.1/versions/2193/show_as_json"
+version: "2017-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/910.1/versions/2319/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18971"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'agriculture et le développement rural
 
 (Loi sur l'agriculture, LcAgr)
 
-du 08.02.2007 (état 01.06.2016)
+du 08.02.2007 (état 01.11.2017)
 
 Le Grand Conseil du canton du Valais
 
@@ -195,7 +195,7 @@ ordonne:
 
 <sup>4</sup> Celui qui commercialise ou transforme sa propre production doit acquitter les redevances relatives à la production et au commerce. Il en va de même de celui qui livre la récolte à un acquéreur établi hors canton.
 
-<sup>5</sup> L'état de propriété au 31 décembre de l'année de taxation fait foi.
+<sup>5</sup> L'état de propriété au 31 décembre de l'année de production fait foi. \*
 
 ###### Art. 16 Redevances
 
@@ -212,7 +212,7 @@ ordonne:
   -  de 0.8 à 1 centime par kilo de fruits et légumes commercialisés ou transformés,
   -  de 15 à 30 centimes par kilo de fromage commercialisé.
 
-<sup>3</sup> Pour les producteurs nouvellement assujettis au sens de l'article 15 alinéa 2, la redevance est prélevée à la production et au commerce selon les mêmes principes. Elle ne dépasse pas au total quatre pour cent du prix de commercialisation.
+<sup>3</sup> Pour les producteurs nouvellement assujettis au sens de l'article 15 alinéa 3, la redevance est prélevée à la production et au commerce selon les mêmes principes. Elle ne dépasse pas au total quatre pour cent du prix de commercialisation. \*
 
 ###### Art. 17 Perception
 
@@ -281,7 +281,7 @@ ordonne:
 
 <sup>1</sup> La plantation de vignes destinées à la production de vin n'est autorisée que dans l'aire vinicole et la plantation de vignes destinées à la production de raisins de table en dehors de cette aire.
 
-<sup>2</sup> Le Conseil d'Etat peut prévoir des règles spécifiques pour certains cépages dévolus aux raisains de table.
+<sup>2</sup> Le Conseil d'Etat peut prévoir des règles spécifiques pour certains cépages dévolus aux raisins de table. \*
 
 ###### Art. 26 Cépages et porte-greffes
 
@@ -441,17 +441,21 @@ ordonne:
 
 # 5 Surveillance, entretien des cultures et zones de protection
 
-###### Art. 45 Mesures de lutte cantonales
+###### Art. 45 Organismes nuisibles \*
 
-<sup>1</sup> Le Département peut, par voie de décision publiée dans le Bulletin officiel, élargir la lutte obligatoire à des organismes ne figurant pas sur la liste fédérale.
+<sup>1</sup> Par organisme nuisible, on entend les maladies, ravageurs, plantes envahissantes ou tous les autres organismes qui constituent un danger sanitaire potentiel pour les cultures. \*
 
-###### Art. 46 Nuisances, parasites et maladies
+<sup>2</sup> Tout exploitant et, à défaut, le propriétaire, est tenu de prendre en temps utile des mesures préventives ou de lutte appropriées contre les organismes nuisibles aux cultures pour préserver l'état sanitaire des parcelles voisines. \*
 
-<sup>1</sup> Tout exploitant et, à défaut, le propriétaire, est tenu de procéder en temps utile à des traitements appropriés contre les parasites et de prendre les mesures nécessaires pour détruire les végétaux nuisibles qui constituent un danger sanitaire pour les parcelles voisines.
+<sup>3</sup> Le Département peut, par voie de décision publiée dans le Bulletin officiel, élargir la lutte obligatoire à des organismes nuisibles ne figurant pas sur les listes fédérales. \*
 
-<sup>2</sup> Avec l'accord du Département et lorsque l'intérêt général l'exige, la commune peut imposer par règlement une méthode de lutte.
+<sup>4</sup> Avec l'accord du Département et lorsque l'intérêt général l'exige, la commune peut imposer par règlement des méthodes préventives ou de lutte pour combattre un organisme nuisible. \*
 
-<sup>3</sup> Si le canton participe au financement des mesures, les communes concernées sont tenues d'y participer à hauteur maximale de la contribution cantonale.
+<sup>5</sup> Toute exécution par substitution des mesures utiles, rendue nécessaire en application d'une décision entrée en force du Département, est mise en œuvre par la commune de situation de la parcelle et facturée aux contrevenants. \*
+
+<sup>6</sup> Si le canton participe au financement des mesures, les communes concernées sont tenues d'y participer à hauteur maximale de la contribution cantonale. \*
+
+###### Art. 46 \* …
 
 ###### Art. 47 Traçabilité du matériel végétal
 
@@ -460,6 +464,8 @@ ordonne:
 ###### Art. 48 Terres en friche ou mal entretenues
 
 <sup>1</sup> Le Département prend les mesures utiles lorsque des parcelles en friche ou mal entretenues peuvent constituer un danger ou porter préjudice au voisinage.
+
+<sup>1<sup>bis</sup></sup> Toute exécution par substitution des mesures utiles, rendue nécessaire en application d'une décision entrée en force du Département, est mise en œuvre par la commune de situation de la parcelle et facturée aux contrevenants. \*
 
 <sup>2</sup> Tout exploitant peut demander au Département l'autorisation de les exploiter gratuitement lorsque l'intérêt public l'exige.
 
@@ -522,7 +528,7 @@ ordonne:
 
 ###### Art. 55 Exonération de droits et d'émoluments
 
-<sup>1</sup> Toutes les opérations rendues nécessaires pour l'exécution d'ouvrages d'amélioration de structures bénéficiant d'aides à l'investissement sont exonérées de tout droit de mutation et de tout émolument.
+<sup>1</sup> Toutes les opérations rendues nécessaires pour l'exécution d'ouvrages d'amélioration de structures bénéficiant d'aides à l'investissement sont exonérées de tout droit de mutation et de tout émolument du registre foncier. \*
 
 ###### Art. 56 Département
 
@@ -612,7 +618,7 @@ ordonne:
 <sup>1</sup> Les restrictions à la propriété sont, dans le cadre de remaniements parcellaires, traités conformément aux principes suivants:
 
 - a) les terrains nécessaires à la réalisation d'un remaniement parcellaire intégral sont prélevés sur les propriétés comprises dans l'entreprise, sous forme d'un pourcentage de la valeur sans indemnisation. Pour les grands travaux d'intérêt public, l'indemnisation est due à la valeur vénale;
-- b) les prétentions qui n'atteignent pas 20 pour cent de la prétention moyenne peuvent être éliminées à la valeur vénale;
+- b) \* les prétentions qui n'atteignent pas 20 pour cent de la prétention moyenne peuvent être éliminées à la valeur vénale;
 - c) si le nouvel état ne permet pas d'attribuer à un propriétaire l'équivalent des surfaces et des valeurs qu'il cède, les différences en plus ou en moins seront compensées en argent à la valeur vénale;
 - d) les servitudes sont abolies, adaptées à la nouvelle situation ou fixées de nouvelle façon. Lors de remaniements parcellaires, avec la prise de possession des nouvelles parcelles, toutes les servitudes de l'ancien état sont abolies, à l'exception des charges et servitudes reportées ou nouvelles;
 - e) pendant l'élaboration du nouvel état, aucun transfert de propriété ne peut se faire et ne peut être inscrit au registre foncier, sauf autorisation délivrée par le Département.
@@ -651,17 +657,17 @@ ordonne:
 
 ## 6.3 Syndicat d'améliorations foncières
 
-###### Art. 72 Définition et constitution
+###### Art. 72 Définition \*
 
 <sup>1</sup> Un syndicat d'améliorations foncières est une corporation de droit public, investie à l'égard de ses membres de la puissance publique dans la mesure requise pour réaliser l'oeuvre d'amélioration projetée.
 
-<sup>2</sup> La constitution du syndicat et la réalisation de l'oeuvre sont décidées à la majorité des surfaces de terrain comprises dans le périmètre concerné.
+<sup>2</sup> La réalisation de l'œuvre est décidée à la majorité des surfaces de terrain comprises dans le périmètre concerné. \*
 
 <sup>3</sup> Ceux qui ne prennent pas part à la décision sont réputés y adhérer.
 
 <sup>4</sup> Pour toutes les autres décisions, la majorité absolue des membres présents suffit.
 
-###### Art. 73 Statuts du syndicat
+###### Art. 73 Constitution et statuts du syndicat \*
 
 <sup>1</sup> L'assemblée constitutive approuve les statuts du syndicat, dont le Département définit le contenu minimal.
 
@@ -741,7 +747,7 @@ ordonne:
 
 ###### Art. 85 Frais en cas de non-exécution
 
-<sup>1</sup> Le canton prend en charge les frais des études préliminaires dans les cas où le syndicat ne se constitue pas.
+<sup>1</sup> Le canton prend en charge les frais des études préliminaires dans les cas où le syndicat ne se constitue pas et dans ceux où la mise en œuvre du projet n'est pas possible. \*
 
 ###### Art. 86 Changement de propriétaire
 
@@ -816,9 +822,7 @@ ordonne:
 
 <sup>2</sup> Le Département édicte les dispositions d'application nécessaires.
 
-###### Art. 94 Décision administrative
-
-<sup>1</sup> Lorsque l'inscription hypothécaire garantissant le prêt est requise sur la base d'une décision administrative, l'autorité compétente peut percevoir un émolument.
+###### Art. 94 \* …
 
 # 7 Formation, vulgarisation, recherche et développement
 
@@ -899,6 +903,12 @@ ordonne:
 <sup>1</sup> Les décisions d'approbation de projets d'améliorations de structures ne sont susceptibles ni de réclamation ni de recours auprès de la Commission cantonale de recours en matière agricole et de remaniements parcellaires.
 
 <sup>2</sup> Elles peuvent faire l'objet d'un recours auprès du Tribunal cantonal.
+
+###### Art. 105a \* Décisions liées aux combats de reines
+
+<sup>1</sup> Les décisions relatives aux combats de reines ne sont susceptibles ni de réclamation ni de recours auprès de la Commission cantonale de recours en matière agricole et de remaniements parcellaires.
+
+<sup>2</sup> Elles sont traitées par la voie arbitrale conformément aux statuts de la Fédération suisse d'élevage de la race d'Hérens.
 
 ###### Art. 106 Effet suspensif
 
@@ -1015,12 +1025,52 @@ RCV BO/Abl. 10/2007, 26/2007
 | 12.05.2016 | 01.06.2016 | Art. 31 al. 4 | modifié | BO/Abl. 24/2016 |
 | 12.05.2016 | 01.06.2016 | Art. 114 al. 1 | modifié | BO/Abl. 24/2016 |
 | 12.05.2016 | 01.06.2016 | Art. 114 al. 3 | introduit | BO/Abl. 24/2016 |
+| 08.06.2017 | 01.11.2017 | Art. 15 al. 5 | modifié | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 16 al. 3 | modifié | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 25 al. 2 | modifié | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 45 | titre modifié | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 45 al. 1 | modifié | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 45 al. 2 | introduit | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 45 al. 3 | introduit | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 45 al. 4 | introduit | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 45 al. 5 | introduit | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 45 al. 6 | introduit | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 46 | abrogé | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 48 al. 1<sup>bis</sup> | introduit | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 55 al. 1 | modifié | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 66 al. 1, b) | modifié | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 72 | titre modifié | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 72 al. 2 | modifié | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 73 | titre modifié | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 85 al. 1 | modifié | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 94 | abrogé | BO/Abl. 26/2017, 43/2017 |
+| 08.06.2017 | 01.11.2017 | Art. 105a | introduit | BO/Abl. 26/2017, 43/2017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 08.02.2007 | 01.07.2007 | première version | BO/Abl. 10/2007, 26/2007 |
+| Art. 15 al. 5 | 08.06.2017 | 01.11.2017 | modifié | BO/Abl. 26/2017, 43/2017 |
+| Art. 16 al. 3 | 08.06.2017 | 01.11.2017 | modifié | BO/Abl. 26/2017, 43/2017 |
+| Art. 25 al. 2 | 08.06.2017 | 01.11.2017 | modifié | BO/Abl. 26/2017, 43/2017 |
 | Art. 31 al. 4 | 12.05.2016 | 01.06.2016 | modifié | BO/Abl. 24/2016 |
+| Art. 45 | 08.06.2017 | 01.11.2017 | titre modifié | BO/Abl. 26/2017, 43/2017 |
+| Art. 45 al. 1 | 08.06.2017 | 01.11.2017 | modifié | BO/Abl. 26/2017, 43/2017 |
+| Art. 45 al. 2 | 08.06.2017 | 01.11.2017 | introduit | BO/Abl. 26/2017, 43/2017 |
+| Art. 45 al. 3 | 08.06.2017 | 01.11.2017 | introduit | BO/Abl. 26/2017, 43/2017 |
+| Art. 45 al. 4 | 08.06.2017 | 01.11.2017 | introduit | BO/Abl. 26/2017, 43/2017 |
+| Art. 45 al. 5 | 08.06.2017 | 01.11.2017 | introduit | BO/Abl. 26/2017, 43/2017 |
+| Art. 45 al. 6 | 08.06.2017 | 01.11.2017 | introduit | BO/Abl. 26/2017, 43/2017 |
+| Art. 46 | 08.06.2017 | 01.11.2017 | abrogé | BO/Abl. 26/2017, 43/2017 |
+| Art. 48 al. 1<sup>bis</sup> | 08.06.2017 | 01.11.2017 | introduit | BO/Abl. 26/2017, 43/2017 |
+| Art. 55 al. 1 | 08.06.2017 | 01.11.2017 | modifié | BO/Abl. 26/2017, 43/2017 |
+| Art. 66 al. 1, b) | 08.06.2017 | 01.11.2017 | modifié | BO/Abl. 26/2017, 43/2017 |
+| Art. 72 | 08.06.2017 | 01.11.2017 | titre modifié | BO/Abl. 26/2017, 43/2017 |
+| Art. 72 al. 2 | 08.06.2017 | 01.11.2017 | modifié | BO/Abl. 26/2017, 43/2017 |
+| Art. 73 | 08.06.2017 | 01.11.2017 | titre modifié | BO/Abl. 26/2017, 43/2017 |
+| Art. 85 al. 1 | 08.06.2017 | 01.11.2017 | modifié | BO/Abl. 26/2017, 43/2017 |
+| Art. 94 | 08.06.2017 | 01.11.2017 | abrogé | BO/Abl. 26/2017, 43/2017 |
+| Art. 105a | 08.06.2017 | 01.11.2017 | introduit | BO/Abl. 26/2017, 43/2017 |
 | Art. 114 al. 1 | 12.05.2016 | 01.06.2016 | modifié | BO/Abl. 24/2016 |
 | Art. 114 al. 3 | 12.05.2016 | 01.06.2016 | introduit | BO/Abl. 24/2016 |
