@@ -4,15 +4,15 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20170101-de-pdf-a.pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20171101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20171101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 784.101.113
 Verordnung des BAKOM
 über Fernmeldedienste und Adressierungselemente1
-vom 9. Dezember 1997 (Stand am 1. Januar 2017)
+vom 9. Dezember 1997 (Stand am 1. November 2017)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf Artikel 28 des Fernmeldegesetzes vom 30. April 19972,
@@ -166,7 +166,7 @@ Verwaltung der Domain-Namen der zweiten Ebene, die der Internet-Domain
 «.ch» untergeordnet sind (Ausgabe 7)
 14. Technische und administrative Vorschriften betreffend die Zuteilung und
 Verwaltung der Domain-Namen der zweiten Ebene, die der Internet-Domain
-«.swiss» untergeordnet sind (Ausgabe 1)
+«.swiss» untergeordnet sind (Ausgabe 2)
 15. Technische und administrative Vorschriften betreffend die Verwendung von
 Adressierungselementen ohne formelle Zuteilung (Ausgabe 4)
 9
@@ -178,13 +178,13 @@ Adressierungselementen ohne formelle Zuteilung (Ausgabe 4)
 13
 
 Bereinigt gemäss Ziff. II der V des BAKOM vom 14. Nov. 2014 (AS 2014 4353), Ziff. I
-der V des BAKOM vom 14. Aug. 2015 (AS 2015 2769) ) und Ziff. II der V des BAKOM
-vom 25. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4631).
-Die Nummerierungspläne und die technischen und administrativen Vorschriften werden
-in der AS nicht publiziert. Sie können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen oder im Internet unter www.bakom.admin.ch >
-Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Telekommunikation abgerufen werden (AS 1999 600 2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130,
-2002 2673, 2003 276 368 3246, 2004 1031, 2005 673 4625 5033, 2006 4907, 2007 989,
-2009 5831, 2013 1095, 2014 4353, 2015 2769, 2016 4631).
+der V des BAKOM vom 14. Aug. 2015 (AS 2015 2769), Ziff. II der V des BAKOM vom
+25. Nov. 2016 (AS 2016 4631) und Ziff. I der V des BAKOM vom 15. Sept. 2017, in
+Kraft seit 1. Nov. 2017 (AS 2017 5223).
+Der Text der nationalen Nummerierungspläne und technischen und administrativen
+Vorschriften wird in der AS nicht publiziert. Er kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen oder im Internet unter
+www.bakom.admin.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis >
+Telekommunikation abgerufen werden.
 Von der Eidgenössischen Kommunikationskommission genehmigt am 29. Okt. 2009.
 Von der Eidgenössischen Kommunikationskommission genehmigt am 28. Febr. 2007.
 Von der Eidgenössischen Kommunikationskommission genehmigt am 9. Dez. 1997
