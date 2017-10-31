@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/847"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland (EDAV-EU-EDI)"
 short: "EDAV-EU-EDI"
 lang: "de"
-version: "2016-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/847/20160827/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-847-20160827-de-pdf-a.pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/847/20171101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-847-20171101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 Tierprodukten im Verkehr mit den EU-Mitgliedstaaten,
 Island und Norwegen
 (EDAV-EU-EDI)
-vom 18. November 2015 (Stand am 27. August 2016)
+vom 18. November 2015 (Stand am 1. November 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absatz 2, 6 Absatz 2, 10 Absatz 4, 24 Absatz 3 und
@@ -178,13 +178,13 @@ Richtlinie
 
 Richtlinie 91/68/EWG des Rates vom 28. Januar 1991 zur Regelung
 tierseuchenrechtlicher Fragen beim innergemeinschaftlichen Handelsverkehr mit Schafen und Ziegen, ABl. L 46 vom 19.2.1991, S. 19;
-zuletzt geändert durch Durchführungsbeschluss 2013/784/EU,
-ABl. L 346 vom 20.12.2013, S. 75.
+zuletzt geändert durch Durchführungsbeschluss (EU) 2016/2002,
+ABl. L 308 vom 16.11.2016, S. 29
 
 2
 
-Bereinigt gemäss Ziff. I der V des BLV vom 25. Aug. 2016, in Kraft seit 27. Aug. 2016
-(AS 2016 2987).
+Bereinigt gemäss Ziff. I der V des BLV vom 18. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5563).
 
 3
 
@@ -223,12 +223,15 @@ Kapitel I der Richtlinie 89/662/EWG und – in Bezug auf Krankheitserreger – d
 15.3.1993, S. 49; zuletzt geändert durch Richtlinie 2001/41,
 ABl. L 157 vom 30.4.2004, S. 33.
 
-9. Verordnung (EG)
+9.
+
+Verordnung (EG)
 Nr. 999/2001
 
 Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des
 Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle
-und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2016/1396, ABl. L 225 vom 19.8.2016, S. 76.
+und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch
+Verordnung (EU) Nr. 2017/894, ABl. L 138 vom 25.5.2017, S. 117.
 
 10. Richtlinie
 2002/99/EG
@@ -306,8 +309,8 @@ Entscheidung 2008/185/EG der Kommission vom 21. Februar 2008
 zur Festlegung zusätzlicher Garantien für den innergemeinschaftlichen
 Handel mit Schweinen hinsichtlich der Aujeszky-Krankheit und der
 Kriterien für die Informationsübermittlung, ABl. L 59 vom 4.3.2008,
-S. 19; zuletzt geändert durch Durchführungsbeschluss (EU) 2015/398,
-ABl. L 66 vom 11.3.2015, S. 16.
+S. 19; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/888,
+ABl. L 135 vom 24.5.2017, S. 27.
 
 18. Verordnung (EG)
 Nr. 1251/2008
@@ -336,8 +339,8 @@ vom 28.12.2013, S. 86.
 Richtlinie 2009/156/EG des Rates vom 30. November 2009 zur
 Festlegung der tierseuchenrechtlichen Vorschriften für das Verbringen
 von Equiden und für ihre Einfuhr aus Drittländern, ABl. L 192 vom
-23.7.2010, S. 1; zuletzt geändert durch Richtlinie 2013/20/EU,
-ABl. L 158 vom 10.6.2013, S. 234.
+23.7.2010, S. 1; zuletzt geändert durch Durchführungsbeschluss (EU)
+2016/1840, ABl. L 280 vom 18.10.2016, S. 33.
 
 21. Richtlinie
 2009/158/EG
@@ -373,7 +376,7 @@ Muster-Veterinärbescheinigungen für den Handel innerhalb der Union
 mit Samen, Eizellen und Embryonen von Pferden, Schafen und Ziegen
 sowie mit Eizellen und Embryonen von Schweinen, ABl. L 228 vom
 31.8.2010, S. 15; zuletzt geändert durch Durchführungsbeschluss (EU)
-2015/261, ABl. L 52 vom 24.2.2015, S. 1.
+2016/2002, ABl. L 308 vom 16.11.2016, S. 29.
 
 24. Verordnung (EU)
 Nr. 142/2011
@@ -383,8 +386,8 @@ Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar
 Europäischen Parlaments und des Rates mit Hygienevorschriften für
 nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates
 hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54
-vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2015/9,
-ABl. L 3 vom 7.1.2015, S. 10.
+vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU)
+2017/1262, ABl. L 182 vom 13.7.2017, S. 34.
 
 25. Verordnung (EU)
 Nr. 576/2013
@@ -435,17 +438,17 @@ erfüllt sind.
 
 5
 
-Bereinigt gemäss Ziff. I der V des BLV vom 25. Aug. 2016, in Kraft seit 27. Aug. 2016
-(AS 2016 2987).
+Bereinigt gemäss Ziff. I der V des BLV vom 18. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5563).
 Entscheidung 2004/558/EG der Kommission vom 15. Juli 2004 zur Umsetzung der
 Richtlinie 64/432/EWG des Rates hinsichtlich ergänzender Garantien im innergemeinschaftlichen Handel mit Rindern in Bezug auf die infektiöse bovine Rhinotracheitis und
 der Genehmigung der von einigen Mitgliedstaaten vorgelegten Tilgungsprogramme,
 ABl. L 249 vom 23.7.2004, S. 20; zuletzt geändert durch Durchführungsbeschluss (EU)
-2016/1101, ABl. L 182 vom 7.7.2016, S. 51.
+2017/888, ABl. L 135 vom 24.5.2017, S. 27.
 Entscheidung 2008/185/EG der Kommission vom 21. Februar 2008 zur Festlegung
 zusätzlicher Garantien für den innergemeinschaftlichen Handel mit Schweinen hinsichtlich der Aujeszky-Krankheit und der Kriterien für die Informationsübermittlung,
 ABl. L 59 vom 4.3.2008, S. 19; zuletzt geändert durch Durchführungsbeschluss (EU)
-2015/398, ABl. L 66 vom 11.3.2015, S. 16.
+2017/888, ABl. L 135 vom 24.5.2017, S. 27.
 
 7
 

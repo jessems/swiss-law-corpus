@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/847"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les États membres de l'UE, l'Islande, la Norvège et l’Irlande du Nord (OITE-UE-DFI)"
 short: "OITE-UE-DFI"
 lang: "fr"
-version: "2016-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/847/20160827/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-847-20160827-fr-pdf-a.pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/847/20171101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-847-20171101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux avec
 les Etats membres de l’UE, l’Islande et la Norvège
 (OITE-UE-DFI)
-du 18 novembre 2015 (Etat le 27 août 2016)
+du 18 novembre 2015 (Etat le 1er novembre 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2, 6, al. 2, 10, al. 4, 24, al. 3, et 25, al. 1, de l’ordonnance du
@@ -178,15 +178,15 @@ d’exécution (UE) 176/2012, JO L 61 du 2.3.2012, p. 1
 Directive
 91/68/CEE
 
-Directive 91/68/CEE du Conseil du 28 janvier 1991 relative à des
-problèmes de police sanitaire en matière d’échanges intracommunautaires d’animaux des espèces ovine et caprine, JO L 46 du 19.2.1991,
-p. 19; modifiée en dernier lieu par la décision d’exécution
-2013/784/UE, JO L 346 du 20.12.2013, p. 75
+Directive 91/68/CEE du Conseil du 28 janvier 1991 relative aux
+conditions de police sanitaire régissant les échanges intracommunautaires d’ovins et de caprins, JO L 46 du 19.2.1991, p. 19; modifiée en
+dernier lieu par la décision d’exécution (UE) 2016/2002, JO L 308 du
+16.11.2016, p. 29.
 
 2
 
-Mise à jour selon le ch. I de l’O de l’OSAV du 25 août 2016, en vigueur depuis le
-27 août 2016 (RO 2016 2987).
+Mise à jour selon le ch. I de l’O de l’OSAV du 18 sept. 2017, en vigueur depuis le
+1er nov. 2017 (RO 2017 5563).
 
 3
 
@@ -226,13 +226,15 @@ pathogènes, de la directive 90/425/CEE, JO L 62 du 15.3.1993, p. 49;
 modifiée en dernier lieu par la directive 2001/41, JO L 157 du
 30.4.2004, p. 33
 
-9. Règlement (CE)
+9.
+
+Règlement (CE)
 no 999/2001
 
 Règlement (CE) no 999/2001 du Parlement européen et du Conseil du
-mardi 22 mai 2001 fixant des règles pour la prévention, le contrôle et
+22 mai 2001 fixant les règles pour la prévention, le contrôle et
 l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1; modifié en dernier lieu par le
-règlement (UE) 2016/1396, JO L 225 du 19.8.2016, p. 76
+règlement (UE) 2017/894, JO L 138 du 25.5.2017, p. 117.
 
 10. Directive
 2002/99/CE
@@ -314,7 +316,7 @@ Décision 2008/185/CE de la Commission du 21 février 2008 établissant des gara
 pour les porcs destinés aux échanges intracommunautaires et fixant les
 critères relatifs aux renseignements à fournir sur cette maladie,
 JO L 59 du 4.3.2008, p. 19; modifiée en dernier lieu par la décision
-d’exécution (UE) no 2015/398, JO L 66 du 11.3.2015, p. 16
+d’exécution (UE) 2017/888, JO L 135 du 24.5.2017, p. 27.
 
 18. Règlement (CE)
 no 1251/2008
@@ -337,13 +339,13 @@ p. 1 ; modifié en dernier lieu par le règlement (UE) no 1385/2013,
 JO L 354 du 28.12.2013, p. 86
 
 20. Directive
-2009/156/CEE
+2009/156/CE
 
-Directive 2009/156/CEE du Conseil du 30 novembre 2009 relative
-aux conditions de police sanitaire régissant les mouvements d’équidés
-et les importations d’équidés en provenance des pays tiers, JO L 192
-du 23.7.2010, p. 1; modifiée en dernier lieu par la directive
-2013/20/UE, JO L 158 du 10.6.2013, p. 234
+Directive 2009/156/CE du Conseil du 30 novembre 2009 relative aux
+conditions de police sanitaire régissant les mouvements d’équidés et
+les importations d’équidés en provenance des pays tiers, JO L 192 du
+23.7.2010, p. 1; modifiée en dernier lieu par la décision
+d’exécution (UE) 2016/1840, JO L 280 du 18.10.2016, p. 33.
 
 21. Directive
 2009/158/CE
@@ -379,19 +381,19 @@ les modèles de certificats sanitaires applicables aux échanges dans
 l’Union de sperme, d’ovules et d’embryons d’équidés, d’ovins et de
 caprins ainsi que d’ovules et d’embryons de porcins, JO L 228 du
 31.8.2010, p. 15; modifiée en dernier lieu par la décision d’exécution
-(UE) 2015/261, JO L 52 du 24.2.2015, p. 1
+(UE) 2016/2002, JO L 308 du 16.11.2016, p. 29.
 
 24. Règlement (UE)
 no 142/2011
 
 Règlement (UE) no 142/2011 de la Commission du 25 février 2011
-portant application du règlement (CE) n 1069/2009 du Parlement
+portant application du règlement (CE) no 1069/2009 du Parlement
 européen et du Conseil établissant des règles sanitaires applicables aux
 sous-produits animaux et produits dérivés non destinés à la consommation humaine et portant application de la directive 97/78/CE du
 Conseil en ce qui concerne certains échantillons et articles exemptés
 des contrôles vétérinaires effectués aux frontières en vertu de cette
-directive, JO L 54 du 26.2.2011, p. 1 ; modifié en dernier lieu par le
-règlement (UE) no 2015/9, JO L 3 du 7.1.2015, p. 10
+directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu par le
+règlement (UE) 2017/1262, JO L 182 du 13.7.2017, p. 34.
 
 25. Règlement (UE)
 no 576/2013
@@ -445,19 +447,17 @@ que si les conditions fixées à l’art. 1 de la décision 2008/185/CE5 sont re
 
 5
 
-Mise à jour selon le ch. I de l’O de l’OSAV du 25 août 2016, en vigueur depuis le
-27 août 2016 (RO 2016 2987).
-Décision 2004/558/CE de la Commission du 15 juillet 2004 mettant en œuvre la directive
-64/432/CEE du Conseil en ce qui concerne des garanties additionnelles pour les échanges
-intracommunautaires de bovins en rapport avec la rhinotrachéite infectieuse bovine et
-l’approbation des programmes d’éradication présentés par certains Etats membres,
-JO L 249 du 23.7.2004, p. 20 ; modifiée en dernier lieu par la décision d’exécution (UE)
-no 2016/1101, JO L 182 du 7.7.2016, p. 51.
+Mise à jour selon le ch. I de l’O de l’OSAV du 18 sept. 2017, en vigueur depuis le
+1er nov. 2017 (RO 2017 5563).
+Décision 2004/558/CE de la Commission du 15 juillet 2004 mettant en œuvre la directive 64/432/CEE du Conseil en ce qui concerne des garanties additionnelles pour les
+échanges intracommunautaires de bovins en rapport avec la rhinotrachéite infectieuse bovine et l’approbation des programmes d’éradication présentés par certains États membres,
+JO L 249 du 23.7.2004, p. 20; modifiée en dernier lieu par la décision d’exécution
+(UE) 2017/888, JO L 135 du 24.5.2017, p. 27.
 Décision 2008/185/CE de la Commission du 21 février 2008 établissant des garanties
 supplémentaires concernant la maladie d’Aujeszky pour les porcs destinés aux échanges
 intracommunautaires et fixant les critères relatifs aux renseignements à fournir sur cette
-maladie, JO L 59 du 4.3.2008, p. 19 ; modifiée en dernier lieu par la décision d’exécution
-(UE) no 2015/398, JO L 66 du 11.3.2015, p. 16.
+maladie, JO L 59 du 4.3.2008, p. 19; modifiée en dernier lieu par la décision d’exécution
+(UE) 2017/888, JO L 135 du 24.5.2017, p. 27.
 
 7
 
