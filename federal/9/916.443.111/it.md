@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/847"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Stati membri dell'UE, Islanda e Norvegia nonché Irlanda del Nord (OITE-UE-DFI)"
 short: "OITE-UE-DFI"
 lang: "it"
-version: "2016-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/847/20160827/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-847-20160827-it-pdf-a.pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/847/20171101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-847-20171101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Stati membri
 dell’UE, Islanda e Norvegia
 (OITE-UE-DFI)
-del 18 novembre 2015 (Stato 27 agosto 2016)
+del 18 novembre 2015 (Stato 1° novembre 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoverso 2, 6 capoverso 2, 10 capoverso 4, 24 capoverso 3 e
@@ -170,13 +170,13 @@ Direttiva
 
 Direttiva 91/68/CEE del Consiglio, del 28 gennaio 1991, relativa alle
 condizioni di polizia sanitaria da applicare negli scambi intracomunitari di ovini e caprini, GU L 46 del 19.2.1991, pag. 19; modificata da
-ultimo dalla decisione di esecuzione 2013/784/UE, GU L 346 del
-20.12.2013, pag. 75.
+ultimo dalla decisione di esecuzione 2016/2002/UE, GU L 308 del
+16.11.2016, pag. 29.
 
 2
 
-Aggiornato dal n. I dell’O dell’USAV del 25 ago. 2016, in vigore dal 27 ago. 2016
-(RU 2016 2987).
+Aggiornato dal n. I dell’O dell’USAV 18 set. 2017, in vigore dal 1° nov. 2017
+(RU 2017 5563).
 
 3
 
@@ -215,12 +215,13 @@ riguarda i patogeni, alla direttiva 90/425/CEE, GU L 62 del 15.3.1993,
 pag. 49; modificata da ultimo dalla direttiva 2001/41, GU L 157 del
 30.4.2004, pag. 33.
 
-9. Regolamento (CE)
-n. 999/2001
+9.
 
-Regolamento (UE) n. 999/2001 del Parlamento europeo e del Consiglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il
-controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo dal
-regolamento (UE) n. 2016/1396, GU L 225 del 19.8.2016, pag. 76.
+Regolamento (CE) Regolamento (UE) n. 999/2001 del Parlamento europeo e del Consin. 999/2001
+glio, del 22 maggio 2001, recante disposizioni per la prevenzione,
+il controllo e l’eradicazione di alcune encefalopatie spongiformi
+trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo
+dal regolamento (UE) n. 2017/894, GU L 138 del 25.5.2017, pag. 117.
 
 10. Direttiva
 2002/99/CE
@@ -286,8 +287,8 @@ pag. 45.
 Decisione 2008/185/CE della Commissione, del 21 febbraio 2008, che
 stabilisce garanzie supplementari per la malattia di Aujeszky negli
 scambi intracomunitari di suini, e fissa i criteri relativi alle informazioni da fornire su tale malattia, GU L 59 del 4.3.2008, pag. 19;
-modificata da ultimo dalla decisione di esecuzione (UE) n. 2015/398,
-GU L 66 dell’11.3.2015, pag. 16.
+modificata da ultimo dalla decisione di esecuzione (UE) 2017/888,
+GU L 135 del 24.5.2017, pag. 27.
 
 18. Regolamento (CE) Regolamento (CE) n. 1251/2008 della Commissione, del 12 dicembre
 n. 1251/2008
@@ -308,10 +309,10 @@ GU L 354 del 28.12.2013, pag. 86.
 2009/156/CE
 
 Direttiva 2009/156/CE del Consiglio, del 30 novembre 2009, relativa
-alle condizioni di polizia sanitaria che disciplinano i movimenti di
-equidi e le importazioni di equidi in provenienza dai paesi terzi,
-GU L 192 del 23.7.2010, pag. 1; modificata da ultimo dalla direttiva
-2013/20/UE, GU L 158 del 10.6.2013, pag. 234.
+alle condizioni di polizia sanitaria che disciplinano i movimenti
+di equidi e le importazioni di equidi in provenienza dai paesi terzi,
+GU L 192 del 23.7.2010, pag. 1; modificata da ultimo dalla decisione
+di esecuzione (UE) 2016/1840, GU L 280 del 18.10.2016, pag. 33.
 
 21. Direttiva
 2009/158/CE
@@ -347,18 +348,20 @@ Decisione 2010/470/UE della Commissione, del 26 agosto 2010, che
 stabilisce modelli di certificati sanitari per gli scambi allʼinterno
 dellʼUnione di sperma, ovuli ed embrioni di animali delle specie
 equina, ovina e caprina nonché di ovuli ed embrioni di animali della
-specie suina, GU L 228 del 31.8.2010, pag. 15;
+specie suina, GU L 228 del 31.8.2010, pag. 15; modificata da ultimo
+dalla decisione di esecuzione (UE) 2016/2002, GU L 308 del
+16.11.2016, pag. 29.
 
-24. Regolamento (CE) Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio
-n. 142/2011
-2011, recante disposizioni di applicazione del regolamento (CE) n.
-1069/2009 del Parlamento europeo e del Consiglio recante norme
+24. Regolamento (UE) Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio
+N. 142/2011
+2011, recante disposizioni di applicazione del regolamento (CE)
+n. 1069/2009 del Parlamento europeo e del Consiglio recante norme
 sanitarie relative ai sottoprodotti di origine animale e ai prodotti
 derivati non destinati al consumo umano, e della direttiva 97/78/CE
 del Consiglio per quanto riguarda taluni campioni e articoli non
 sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011,
-pag. 1; modificato da ultimo dal regolamento (UE) n. 2015/9, GU L 3
-del 7.01.2015, pag. 10.
+pag. 1; da ultimo modificato dal regolamento (UE) n. 2017/1262,
+GU L 182 del 13.7.2017, pag. 34.
 25. Regolamento (UE) Regolamento (UE) n. 576/2013 del Parlamento europeo e del Consin. 576/2013
 glio, del 12 giugno 2013, sui movimenti a carattere non commerciale
 di animali da compagnia e che abroga il regolamento (CE)
@@ -409,18 +412,18 @@ unicamente se sono soddisfatti i requisiti di cui all’articolo 1 della decisio
 
 5
 
-Aggiornato dal n. I dell’O dell’USAV del 25 ago. 2016, in vigore dal 27 ago. 2016
-(RU 2016 2987).
+Aggiornato dal n. I dell’O dell’USAV 18 set. 2017, in vigore dal 1° nov. 2017
+(RU 2017 5563).
 Decisione 2004/558/CE della Commissione, del 15 luglio 2004, che stabilisce le modalità
 d’applicazione della direttiva 64/432/CEE del Consiglio per quanto riguarda le garanzie
 complementari per gli scambi intracomunitari di animali della specie bovina in relazione
 alla rinotracheite bovina infettiva e l’approvazione dei programmi di eradicazione presentati da alcuni Stati membri, GU L 249 del 23.7.2004, pag. 20; modificata da ultimo dalla
-decisione di esecuzione (UE) 2016/1101, GU L 182 del 7.7.2016, pag. 51.
+decisione di esecuzione (UE) 2017/888, GU L 135 del 24.5.2017, pag. 27.
 Decisione 2008/185/CE della Commissione, del 21 febbraio 2008, che stabilisce garanzie
 supplementari per la malattia di Aujeszky negli scambi intracomunitari di suini, e fissa i
 criteri relativi alle informazioni da fornire su tale malattia, GU L 59 del 4.3.2008, pag. 19;
-modificata da ultimo dalla decisione di esecuzione (UE) 2015/398, GU L 66
-dell’11.3.2015, pag 16.
+modificata da ultimo dalla decisione di esecuzione (UE) 2017/888, GU L 135 del
+24.5.2017, pag. 27.
 
 7
 
@@ -463,5 +466,6 @@ certificato sanitario composto di una serie di pagine, ciascuna pagina deve reca
 detto numero.
 6. Eventuali modifiche si effettuano depennando le indicazioni erronee e aggiungendo la firma e il timbro della persona che rilascia il certificato.
 7. I certificati sanitari devono essere rilasciati prima che la partita cui si riferisce
+esca dal controllo dell’autorità competente del Paese di spedizione.
 
 8
