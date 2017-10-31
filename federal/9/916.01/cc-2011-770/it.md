@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20171001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20171001-it-pdf-a.pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20171101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20171101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° ottobre 2017)
+del 26 ottobre 2011 (Stato 1° novembre 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -8046,15 +8046,26 @@ Aliquote di dazio dei disciplinamenti di mercato:
 cereali da semina, alimenti per animali, semi oleosi, merci dalla
 cui trasformazione si ottengono alimenti per animali nonché
 aliquote di dazio sui cereali grezzi per l’alimentazione umana
-Voce di
-tariffa
-
-Aliquota di Voce di
+Voce di tariffa Aliquota di Voce di tariffa Aliquota di Voce di tariffa Aliquota di Voce di tariffa Aliquota di
 dazio per
-tariffa
+dazio per
+dazio per
+dazio per
+100 kg
+100 kg
+100 kg
 100 kg
 lordi
+lordi
+lordi
+lordi
 (CHF)
+(CHF)
+(CHF)
+(CHF)
+[1]
+[1]
+[1]
 [1]
 
 0505.9011
@@ -8115,28 +8126,28 @@ lordi
 0.70
 3.70
 0.00
-1.30
-1.30
-1.30
-3.00
+1.20 *
+1.20 *
+1.20 *
+2.75 *
 42.00
 0.00
-12.00 *
+13.00 *
 18.00
 18.00
 0.20
 18.00
 3.00
-0.40
+0.35 *
 57.00
 18.00
-24.00
-19.00
-23.00
-22.00
-21.00
+23.00 *
+18.00 *
+22.00 *
+21.00 *
+20.00 *
 18.00
-24.30
+23.95 *
 
 0508.0091
 0708.9010
@@ -8178,20 +8189,6 @@ lordi
 1104.1290
 1104.1993
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
 4.70
 9.00
 0.80
@@ -8215,7 +8212,7 @@ lordi
 18.00
 0.00
 43.00
-1.20 *
+1.30 *
 0.00
 0.00
 18.00
@@ -8223,54 +8220,14 @@ lordi
 0.10
 18.00
 18.00
-13.00
-24.30 *
-17.00
-21.00
-17.00
-20.00
-20.00
-21.00
-
-0.00
 12.00 *
-8.00
-9.00
-0.90
-9.00
-9.00
-0.90
-9.00
-8.00
-0.90
-0.00
-0.00
-0.00
-0.00
-0.00
-18.00
-18.00
-18.00
-6.50
-13.00
-18.00
-3.00 *
-18.00
-18.00
-18.00
-3.00
-0.00
-18.00
-13.00
-18.00
-0.40
-18.00 *
-1.70
+24.65 *
+16.00 *
+20.00 *
+17.00
 19.00 *
 20.00
-19.00
-21.00
-20.00
+20.00 *
 
 0511.9110
 0709.9991
@@ -8312,6 +8269,46 @@ lordi
 1104.1912
 1104.2220
 
+0.00
+13.00 *
+8.00
+9.00
+0.90
+9.00
+9.00
+0.90
+9.00
+8.00
+0.90
+0.00
+0.00
+0.00
+0.00
+0.00
+18.00
+18.00
+18.00
+6.00 *
+12.00 *
+18.00
+3.25 *
+18.00
+18.00
+18.00
+3.00
+0.00
+18.00
+12.00 *
+18.00
+0.35 *
+19.00 *
+1.70
+20.00 *
+20.00
+18.00 *
+20.00 *
+20.00
+
 0511.9911
 0712.9070
 0713.2011
@@ -8352,15 +8349,8 @@ lordi
 1104.1922
 1104.2230
 
-Aliquota di
-dazio per
-100 kg
-lordi
-(CHF)
-[1]
-
 3.70
-12.00 *
+13.00 *
 8.00
 0.90
 9.00
@@ -8375,11 +8365,11 @@ lordi
 0.00
 0.00
 3.70
-13.00
-13.00
-13.00
-0.40
-1.95
+12.00 *
+12.00 *
+12.00 *
+0.35 *
+1.80 *
 0.00
 18.00
 0.00
@@ -8387,36 +8377,47 @@ lordi
 7.00
 0.10
 18.00
-13.00
-0.40
+12.00 *
+0.35 *
 1.80
-20.00
+19.00 *
 29.00
-24.00
-26.00 *
+23.00 *
+26.50 *
 0.00
-20.00
-22.00
+19.00 *
+21.00 *
 17.00
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 18 set. 2017, in vigore dal 1° ott. 2017
-(RU 2017 5055).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 20 ott. 2017, in vigore dal 1° nov. 2017
+(RU 2017 5683).
 
 59
 
 916.01
 
-Voce di
-tariffa
-
 Produzione agricola
 
-Aliquota di Voce di
-tariffa
+Voce di tariffa Aliquota di Voce di tariffa Aliquota di Voce di tariffa Aliquota di Voce di tariffa Aliquota di
+dazio per
+dazio per
+dazio per
 dazio per
 100 kg
+100 kg
+100 kg
+100 kg
+lordi
+lordi
+lordi
 lordi
 (CHF)
+(CHF)
+(CHF)
+(CHF)
+[1]
+[1]
+[1]
 [1]
 
 1104.2320
@@ -8475,8 +8476,8 @@ lordi
 
 60
 
-9.00 *
-24.30
+9.00
+23.95 *
 2.70
 11.00
 1.70
@@ -8583,15 +8584,8 @@ lordi
 1512.1110
 1512.2910
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-28.35 *
-21.00
+29.05 *
+20.00 *
 0.00
 0.00
 1.70
@@ -8604,10 +8598,10 @@ lordi
 6.70
 0.10
 50.05
-7.00
+6.00 *
 0.10
 60.00
-7.00
+6.00 *
 0.10
 60.00
 0.00
@@ -8632,7 +8626,7 @@ lordi
 0.65
 2.70
 9.70
-3.00 *
+2.00 *
 0.00
 0.00
 0.00
@@ -8698,15 +8692,8 @@ lordi
 1512.1911
 1513.1110
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-21.00
-19.00
+20.00 *
+18.00 *
 8.70
 19.70
 1.70
@@ -8813,18 +8800,11 @@ lordi
 1512.1991
 1513.1911
 
-Aliquota di
-dazio per
-100 kg
-lordi
-(CHF)
-[1]
-
 0.70
 2.70
 10.70
 1.70
-2.00 *
+0.00 *
 3.70
 0.10
 0.10
@@ -8835,10 +8815,10 @@ lordi
 0.00
 0.10
 52.90
-7.00
+6.00 *
 0.10
 52.90
-7.00
+6.00 *
 0.10
 58.30
 1.70
@@ -8878,15 +8858,26 @@ lordi
 
 O sulle importazioni agricole
 
-Voce di
-tariffa
-
-Aliquota di Voce di
+Voce di tariffa Aliquota di Voce di tariffa Aliquota di Voce di tariffa Aliquota di Voce di tariffa Aliquota di
 dazio per
-tariffa
+dazio per
+dazio per
+dazio per
+100 kg
+100 kg
+100 kg
 100 kg
 lordi
+lordi
+lordi
+lordi
 (CHF)
+(CHF)
+(CHF)
+(CHF)
+[1]
+[1]
+[1]
 [1]
 
 1513.1991
@@ -8924,7 +8915,7 @@ lordi
 15.00
 0.00
 0.00
-5.00
+4.00 *
 11.70
 8.70
 0.00
@@ -8952,13 +8943,6 @@ lordi
 3505.2010
 3823.1910
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -8971,9 +8955,9 @@ lordi
 8.70
 15.00
 0.00
-8.00 *
+8.00
 0.00
-5.00
+4.00 *
 0.00
 6.00
 161.45
@@ -9000,13 +8984,6 @@ lordi
 2309.9082
 3809.1010
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -9024,7 +9001,7 @@ lordi
 0.00
 2.70
 0.00
-8.60 *
+8.35 *
 17.70
 
 1513.2991
@@ -9047,13 +9024,6 @@ lordi
 2309.9089
 3823.1110
 
-Aliquota di
-dazio per
-100 kg
-lordi
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -9068,10 +9038,10 @@ lordi
 3.00
 0.00
 0.00
-2.00
+0.00 *
 0.00
-8.60 *
-8.60 *
+8.35 *
+8.35 *
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
