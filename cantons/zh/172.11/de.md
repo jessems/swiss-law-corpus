@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2016-07-01"
-source: "https://zh.odat.ch/cc/172.11-093.html"
+version: "2017-11-01"
+source: "https://zh.odat.ch/cc/172.11-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -309,7 +309,7 @@ Der Regierungsrat verhandelt an seinen Sitzungen folgende Geschäftsarten:
 - b. Kreditvorlagen an den Kantonsrat,
 - c. Stellungnahmen sowie Berichte und Anträge zu parlamentarischen Vorstössen, zu Initiativen und zu Ergebnissen von Kommissionsberatungen, ausgenommen Beantwortungen von Anfragen,
 - d. Erlass, Änderung und Aufhebung von Verordnungen,
-- e. Vernehmlassungen an die Bundesversammlung sowie den Bundesrat und seine Departemente,
+- e. [^7] Vernehmlassungen zu eidgenössischen Verfassungs- und Gesetzesvorlagen,
 - f. Geschäfte im Bereich der Aussenbeziehungen gemäss § 20,
 - g. Vorlagen betreffend die Organisation der kantonalen Verwaltung,
 - h. Geschäfte, die von den Direktionen als Besondere Geschäfte zur Traktandierung angemeldet werden,
@@ -327,9 +327,9 @@ Der Regierungsrat verhandelt an seinen Sitzungen folgende Geschäftsarten:
 
 <sup>3</sup> Ist zu einem Schwerpunktthema ein Beschluss erforderlich, ist er besonders zu beantragen.
 
-###### § 34 Einzelne Geschäfte – a. Entgegennahme parlamentarischer Vorstösse
+###### § 34[^7] Einzelne Geschäfte – a. Entgegennahme parlamentarischer Vorstösse
 
-Soll eine Motion oder ein Postulat entgegengenommen werden, teilt dies die zuständige Direktion der Staatskanzlei schriftlich mit. Bei Motionen erstellt die Direktion zudem einen kurzen Bericht.
+Soll eine Motion oder ein Postulat entgegengenommen werden, teilt dies die zuständige Direktion der Staatskanzlei mit einer kurzen Begründung schriftlich mit.
 
 ###### § 35 b. Ergebnisse von Kommissionsberatungen
 
@@ -345,7 +345,13 @@ Soll eine Motion oder ein Postulat entgegengenommen werden, teilt dies die zust�
 
 <sup>3</sup> Die zuständige Behörde oder Verwaltungsstelle prüft die Petition und nimmt dazu innert sechs Monaten Stellung. Betrifft die Petition ein hängiges Rechtsmittelverfahren, wird lediglich der Eingang der Petition bestätigt und dabei auf die Hängigkeit dieses Verfahrens hingewiesen.
 
-### C. Vorbereitung von Geschäften
+### C. Elektronischer Geschäftsverkehr[^8]
+
+###### § 36a[^8]
+
+Der Geschäftsverkehr zwischen den Direktionen und der Staatskanzlei untereinander erfolgt elektronisch über die Geschäftsverwaltungssysteme.
+
+### D.[^9] Vorbereitung von Geschäften
 
 ###### § 37 Geschäftszuweisung
 
@@ -373,13 +379,11 @@ Soll eine Motion oder ein Postulat entgegengenommen werden, teilt dies die zust�
 
 <sup>3</sup> Bei Geschäften mit finanztechnischen Gesichtspunkten und bei Personalgeschäften, die gemäss Personalrecht das Einvernehmen mit dem Personalamt oder dessen Begutachtung erfordern, ist die Finanzdirektion immer zur Antragsbereinigung einzuladen.
 
-###### § 41 b. Verfahren
+###### § 41[^7] b. Verfahren
 
 <sup>1</sup> Die Antragsbereinigung erfolgt schriftlich. Die Frist beträgt grundsätzlich eine Woche. Hat eine Direktion deren Erledigung einer Verwaltungseinheit delegiert, gilt deren Eingabe als solche der Direktion.
 
-<sup>2</sup> Die Eingaben werden den Akten beigelegt.
-
-<sup>3</sup> Die Konferenz der Generalsekretärinnen und -sekretäre regelt die Einzelheiten.
+<sup>2</sup> Die Eingaben werden den Akten beigefügt.
 
 ###### § 42 Antragstellung
 
@@ -397,33 +401,31 @@ Soll eine Motion oder ein Postulat entgegengenommen werden, teilt dies die zust�
 
 <sup>2</sup> Anträge sind in der Regel so einzureichen, dass sie spätestens auf die zweitletzte Sitzung vor Fristablauf traktandiert werden können.
 
-###### § 44 Einreichung und Traktandierung
+###### § 44[^7] Einreichung und Traktandierung
 
-<sup>1</sup> Anträge, die bis Dienstagmittag einer Woche bei der Staatskanzlei eingereicht oder angemeldet werden, werden für die Sitzung der Folgewoche traktandiert.
+<sup>1</sup> Anträge, die bis Dienstagmittag bei der Staatskanzlei eingereicht oder angemeldet werden, werden für die Sitzung der Folgewoche traktandiert.
 
-<sup>2</sup> Anträge zu angemeldeten Geschäften sind der Staatskanzlei mit den Akten einzureichen:
+<sup>2</sup> Anträge zu angemeldeten Geschäften gemäss § 30 lit. f–h und Unterlagen zu Schwerpunktthemen sind bis Mittwochabend, ausnahmsweise bis Freitagmittag, einzureichen.
 
-- a. bei Besonderen Geschäften bis Mittwochabend,
-- b. bei Summarischen Geschäften und Rekursen bis Freitagmittag,
-- c. bei geänderten Anträgen für einzuhaltende Fristen bis Montagmittag.
+<sup>3</sup> An der Sitzung der laufenden Woche geänderte Anträge sind bis Montagmittag der folgenden Woche einzureichen.
 
-<sup>3</sup> Nach diesen Terminen eingereichte Anträge werden für die übernächstfolgende Sitzung traktandiert.
+<sup>4</sup> Nach diesen Terminen eingereichte Anträge werden für die übernächstfolgende Sitzung traktandiert.
 
-<sup>4</sup> Die Direktionen legen ihren Anträgen die für die Entscheidung wesentlichen Akten bei. Die Staatskanzlei legt diese auf.
+<sup>5</sup> Unterlagen für die Geschäftsarten gemäss § 30 lit. a–e sind in der Regel bis zum Mittag des Vortags der Sitzung einzureichen.
 
-###### § 45 Antragsverteilung
+<sup>6</sup> Die Direktionen übermitteln ihre Anträge mitsamt den für die Entscheidung wesentlichen Akten der Staatskanzlei.
 
-<sup>1</sup> Die Direktionen und die Staatskanzlei stellen ihre Anträge zu Summarischen und Besonderen Geschäften sowie die Unterlagen zu Schwerpunktthemen in Kopie den anderen Regierungsmitgliedern zu. Anträgen zu Besonderen Geschäften sind Kopien der wichtigsten Akten beizulegen.
+###### § 45[^7] Geschäftszugang
 
-<sup>2</sup> Die Direktionen und die Staatskanzlei stellen ihre Anträge in die entsprechende Datenbank des Regierungsrates ein.
+Die Staatskanzlei stellt den Zugang der Direktionen zu traktandierten Geschäften sicher.
 
 ###### § 46 Geänderte und neue Anträge
 
-<sup>1</sup> Wird ein der Staatskanzlei eingereichter Antrag vor oder nach der Behandlung durch den Regierungsrat geändert, ist die neue Fassung als geänderter Antrag zu bezeichnen. Die Änderungen sind mit Randstrichen zu kennzeichnen.
+<sup>1</sup> Wird ein der Staatskanzlei eingereichter Antrag vor oder nach der Behandlung durch den Regierungsrat geändert, ist die neue Fassung als geänderter Antrag zu bezeichnen. Die Änderungen sind nachvollziehbar zu kennzeichnen.[^7]
 
 <sup>2</sup> Wird der Inhalt oder Aufbau umfassend geändert, wird er als neuer Antrag eingereicht.
 
-### D. Verhandlung und Beschlussfassung
+### E.[^9] Verhandlung und Beschlussfassung
 
 ###### § 47 Ausserordentliche Beschlussfassung
 
@@ -437,7 +439,7 @@ Soll eine Motion oder ein Postulat entgegengenommen werden, teilt dies die zust�
 
 <sup>2</sup> Der Minderheitsantrag wird unter der nächstfolgenden Beschlussnummer in das Protokoll aufgenommen. Er wird nicht veröffentlicht.
 
-### E. Protokoll und Ausfertigung
+### F.[^9] Protokoll und Ausfertigung
 
 ###### § 49 Protokoll
 
@@ -463,17 +465,19 @@ Soll eine Motion oder ein Postulat entgegengenommen werden, teilt dies die zust�
 
 Die Beschlüsse werden in der Regel durch Protokollauszug oder ausnahmsweise durch besondere Mitteilung eröffnet.
 
-### F. Geschäftskontrolle und Datenbanken
+### G. Geschäftsverwaltungssystem[^7]
 
-###### § 52 Geschäftskontrolle und Datenbanken
+###### § 52[^7]
 
-<sup>1</sup> Die Staatskanzlei führt eine Geschäftskontrolle über die beim Regierungsrat eingegangenen Geschäfte.
+<sup>1</sup> Die Staatskanzlei betreibt ein Geschäftsverwaltungssystem zur
 
-<sup>2</sup> Sie bewirtschaftet Datenbanken insbesondere mit Traktandenlisten, Anträgen, Regierungsratsbeschlüssen und Terminen.
+- a. Erfassung und Weiterleitung der beim Regierungsrat eingegangenen Geschäfte,
+- b. Führung einer Geschäftskontrolle,
+- c. Abwicklung der Geschäfte des Regierungsrates.
 
-<sup>3</sup> Der Regierungsrat regelt den Zugriff auf die Geschäftskontrolle und die Datenbanken sowie die Dauer der Datenaufbewahrung.
+<sup>2</sup> Der Regierungsrat regelt den Zugriff auf das Geschäftsverwaltungssystem und die Dauer der Datenaufbewahrung.
 
-<sup>4</sup> Die Staatskanzlei regelt in Absprache mit dem Staatsarchiv die langfristige Archivierung der Daten.
+<sup>3</sup> Die Staatskanzlei regelt in Absprache mit dem Staatsarchiv die langfristige Archivierung der Daten.
 
 ## 3. Abschnitt: Staatskanzlei
 
@@ -483,11 +487,11 @@ Die Staatskanzlei nimmt insbesondere folgende Aufgaben wahr:
 
 - a. Herausgabe der amtlichen Publikationsorgane,
 - b. Förderung und Koordination der Nutzung von elektronischen Mitteln zur Kommunikation und für den Geschäftsverkehr mit der Öffentlichkeit (e-Government),
-- c. [^7] Koordination der Umsetzung des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^8] durch die kantonale Verwaltung,
+- c. [^10] Koordination der Umsetzung des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^11] durch die kantonale Verwaltung,
 - d. Unterstützung des Regierungsrates bei dessen Repräsentationsaufgaben, insbesondere Organisation von Anlässen,
 - e. Postdienst und Weibeldienst,
 - f. Beglaubigungen,
-- g. [^9] Entgegennahme von Betreibungsurkunden, insbesondere Zahlungsbefehlen, und Erhebung des Rechtsvorschlags,
+- g. [^12] Entgegennahme von Betreibungsurkunden, insbesondere Zahlungsbefehlen, und Erhebung des Rechtsvorschlags,
 - h. weitere Aufgaben gemäss dieser Verordnung.
 
 ###### § 54 Ausserordentliche Stellvertretung
@@ -548,7 +552,7 @@ Die Direktionen des Regierungsrates sind:
 - b. die Unterstellung der Leitungen der Verwaltungseinheiten gemäss Anhang 2 dieser Verordnung,
 - c. die Zuweisung der einzelnen Aufgabenbereiche,
 - d. Vertretungsbefugnisse und Finanzkompetenzen,
-- e. [^7] Grundsätze der Information und Kommunikation der Direktionen, einschliesslich die zur Umsetzung des IDG[^8] erforderlichen Regelungen.
+- e. [^10] Grundsätze der Information und Kommunikation der Direktionen, einschliesslich die zur Umsetzung des IDG[^11] erforderlichen Regelungen.
 
 <sup>2</sup> Vertretungsbefugnisse und Finanzkompetenzen werden schriftlich festgehalten.
 
@@ -690,7 +694,7 @@ Das Generalsekretariat führt eine Geschäftskontrolle über die Direktionsgesch
 
 ###### § 76 Kantonales IT-Team
 
-Das Kantonale IT-Team (KITT) setzt sich aus je einer Vertretung der Direktionen und der Staatskanzlei zusammen. Es erfüllt die Aufgaben gemäss Verordnung über die direktionsübergreifende Informatik vom 14. Dezember 2005[^10].
+Das Kantonale IT-Team (KITT) setzt sich aus je einer Vertretung der Direktionen und der Staatskanzlei zusammen. Es erfüllt die Aufgaben gemäss Verordnung über die direktionsübergreifende Informatik vom 14. Dezember 2005[^13].
 
 # 4. Teil: Schlussbestimmung
 
@@ -702,7 +706,7 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 (§ 58)
 
-## A. Direktion der Justiz und des Innern[^11][^12][^13][^14][^15]
+## A. Direktion der Justiz und des Innern[^14][^15][^16][^17][^18]
 
 - 1. Justizvollzug einschliesslich Begnadigungen
 - 2. Strafverfolgung Erwachsene einschliesslich Rechtshilfe und Auslieferungen
@@ -728,7 +732,7 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 - 22. Rechtsetzungstechnik
 - 23. Übertretungsstrafrecht und Aufsicht über die Statthalterämter
 
-## B. Sicherheitsdirektion[^11][^12][^16]
+## B. Sicherheitsdirektion[^14][^15][^19]
 
 - 1. Polizei (Kriminal-, Sicherheits-, Verkehrs-, Regional-, Flughafenpolizei)
 - 2. Sozialwesen
@@ -744,9 +748,9 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 - 12. Fonds zur Bekämpfung des Alkoholismus
 - 13. Fonds zur Bekämpfung der Lotteriespielsucht
 - 14. Feuerwehrwesen, Feuerpolizei und Gebäudeversicherung
-- 15. [^17] Intervention gegen häusliche Gewalt
+- 15. [^20] Intervention gegen häusliche Gewalt
 
-## C. Finanzdirektion[^18]
+## C. Finanzdirektion[^21]
 
 - 1. Finanz- und Rechnungswesen sowie Finanzcontrolling
 - 2. Vermögensverwaltung und Tresorerie
@@ -762,7 +766,7 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 - 12. Zentrale Beschaffung von Drucksachen und Material
 - 13. Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
 
-## D. Volkswirtschaftsdirektion[^19][^18]
+## D. Volkswirtschaftsdirektion[^22][^21]
 
 - 1. Politische und strategische Steuerung Verkehr, einschliesslich Bewirtschaftung Verkehrsfonds und Strassenfonds (ohne Liegenschaften)
 - 2. Öffentlicher Verkehr
@@ -777,7 +781,7 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 - 11. Arbeitnehmerschutz (betriebliche Unfallverhütung und Gesundheitsschutz), Arbeitszeitbewilligungen (Vollzug ArG und UVG)
 - 12. Belange des Aussenlärms von Industrie und Gewerbe (Umweltschutzgesetz)
 - 13. Vollzug des Produktesicherheitsgesetzes und der Gefahrgutbeauftragten-verordnung
-- 14. [^20] Vollzug der Bundesgesetzgebung über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten
+- 14. [^23] Vollzug der Bundesgesetzgebung über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten
 - 15. Aufsicht über das Konsumkreditgewerbe sowie die private Arbeitsvermittlung und den Personalverleih
 - 16. Öffentliche Arbeitsvermittlung, Arbeitslosenversicherung (Vollzug AVG und AVIG)
 - 17. Interinstitutionelle Zusammenarbeit (iiz)
@@ -790,7 +794,7 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 - 24. Gastgewerbe, Ruhetage und Ladenöffnung
 - 25. Aufsicht im Bereich des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland
 
-## E. Gesundheitsdirektion[^18]
+## E. Gesundheitsdirektion[^21]
 
 - 1. Gesundheitswesen, einschliesslich Bewilligungen und Aufsicht, Epidemie-wesen, Gesundheitsförderung, Prävention sowie Krankentransport- und Rettungswesen
 - 2. Gesundheitsversorgung, einschliesslich Spital- und Pflegeversorgung
@@ -801,7 +805,7 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 - 7. Lebensmittel, Gebrauchsgegenstände und Chemikalien
 - 8. Veterinärwesen, einschliesslich Prävention und Bekämpfung von Tierseuchen, Tierschutz, Tierische Primärproduktion, Hundehaltung und Findeltiermeldestelle
 
-## F. Bildungsdirektion[^18]
+## F. Bildungsdirektion[^21]
 
 - 1. Bildungswesen, einschliesslich Planung, Controlling und Aufsicht
 - 2. Bildungsplanung, -monitoring und -statistik
@@ -816,11 +820,11 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 ## G. Baudirektion
 
-- 1. [^19] Strasseninfrastruktur (Projektierung und Realisierung; Werterhaltung; Betrieb und Unterhalt)
-- 2. [^11] Öffentlicher Grund einschliesslich Bewilligungen und Konzessionen, ausgenommen strategische Vorentscheide im Bereich der Strassen
+- 1. [^22] Strasseninfrastruktur (Projektierung und Realisierung; Werterhaltung; Betrieb und Unterhalt)
+- 2. [^14] Öffentlicher Grund einschliesslich Bewilligungen und Konzessionen, ausgenommen strategische Vorentscheide im Bereich der Strassen
 - 3. Planung, Bau und Unterhalt von Hochbauten und technischen Anlagen, Planung und Steuerung des Bestandes und der Nutzung der Betriebsliegenschaften des Kantons sowie der Spezialfonds
-- 4. [^18] Bewirtschaftung der Betriebsliegenschaften und der Liegenschaften im Finanzvermögen
-- 5. [^11] Liegenschaftengeschäfte
+- 4. [^21] Bewirtschaftung der Betriebsliegenschaften und der Liegenschaften im Finanzvermögen
+- 5. [^14] Liegenschaftengeschäfte
 - 6. Formelle und materielle Enteignungsrechte (einschliesslich Prozessvertretung bei Fluglärmentschädigungsforderungen) und Landerwerbsgeschäfte
 - 7. Öffentliches Baurecht
 - 8. Begutachtungen (zu baulichen Aspekten im Bereich Staats- und weiterer Beiträge)
@@ -829,8 +833,8 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 - 11. Raumplanung
 - 12. Vermessungswesen und Kantonsgrenzen
 - 13. Geographisches Informationssystem (GIS)
-- 14. [^11] Datenlogistik
-- 15. [^21] Gebäude- und Wohnungsregister
+- 14. [^14] Datenlogistik
+- 15. [^24] Gebäude- und Wohnungsregister
 - 16. Energie und Lufthygiene
 - 17. Wasserbau, Gewässernutzung, Gewässerschutz
 - 18. Abfallwirtschaft
@@ -843,8 +847,8 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 - 25. Forstwesen
 - 26. Fischerei und Jagd
 - 27. Lärmschutz
-- 28. [^22] Bergregal
-- 29. [^22] Aufsicht über das Zweitwohnungswesen
+- 28. [^25] Bergregal
+- 29. [^25] Aufsicht über das Zweitwohnungswesen
 
 ## Anhang 2: Gliederung der Direktionen
 
@@ -854,23 +858,23 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 - 1.1 Verwaltungseinheiten mit Amtsstruktur
   - a. Amt für Justizvollzug
-  - b. [^19] Oberstaatsanwaltschaft und Staatsanwaltschaften (Strafverfolgung Erwachsene)
-  - c. [^11] Oberjugendanwaltschaft und Jugendanwaltschaften (Jugendstrafrechtspflege)
+  - b. [^22] Oberstaatsanwaltschaft und Staatsanwaltschaften (Strafverfolgung Erwachsene)
+  - c. [^14] Oberjugendanwaltschaft und Jugendanwaltschaften (Jugendstrafrechtspflege)
   - d. Gemeindeamt
   - e. Handelsregisteramt
   - f. Amt für berufliche Vorsorge und Stiftungen
   - g. Statistisches Amt
   - h. Staatsarchiv
 - 1.2 Weitere Verwaltungseinheiten
-  - a. [^19] Fachstelle für Gleichstellung von Frau und Mann
+  - a. [^22] Fachstelle für Gleichstellung von Frau und Mann
   - b. Fachstelle für Integrationsfragen
   - c. Fachstelle Kultur
   - d. Kantonale Opferhilfestelle
-- 1.3 Administrativ angegliederte Einheiten[^11]
+- 1.3 Administrativ angegliederte Einheiten[^14]
   - a. Bezirksratskanzleien
-  - b. [^13] Statthalterämter
+  - b. [^16] Statthalterämter
 
-### 2. Sicherheitsdirektion[^16]
+### 2. Sicherheitsdirektion[^19]
 
 - 2.1 Verwaltungseinheiten mit Amtsstruktur
   - a. Kantonspolizei
@@ -878,10 +882,10 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
   - c. Migrationsamt
   - d. Amt für Militär und Zivilschutz
   - e. Sozialamt
-  - f. [^23] Sportamt
-- 2.2 Weitere Verwaltungseinheiten[^24]
+  - f. [^26] Sportamt
+- 2.2 Weitere Verwaltungseinheiten[^27]
   - a. Passbüro
-  - b. [^19] Eichämter
+  - b. [^22] Eichämter
   - c. Gewerbebewilligungen und Beglaubigungen
   - d. [^6] Rekursabteilung
 
@@ -895,28 +899,28 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 - 3.2 Weitere Verwaltungseinheiten
   - a. KITT-Geschäftsstelle
   - b. Kantonale Drucksachen- und Materialzentrale
-  - c. . . .[^25]
-- 3.3 [^25]
+  - c. . . .[^28]
+- 3.3 [^28]
 
 ### 4. Volkswirtschaftsdirektion
 
-- 4.1 Verwaltungseinheiten mit Amtsstruktur[^19]
+- 4.1 Verwaltungseinheiten mit Amtsstruktur[^22]
   - a. Amt für Wirtschaft und Arbeit
   - b. Amt für Verkehr
 - 4.2 Administrativ angegliederte Einheiten
   - a. Zürcher Verkehrsverbund ZVV
 
-### 5. Gesundheitsdirektion[^19][^26]
+### 5. Gesundheitsdirektion[^22][^29]
 
-- 5.1 Verwaltungseinheiten mit Amtsstruktur[^18]
+- 5.1 Verwaltungseinheiten mit Amtsstruktur[^21]
   - a. Psychiatrische Universitätsklinik Zürich
   - b. Integrierte Psychiatrie Winterthur
   - c. Kantonsapotheke
   - d. Kantonale Heilmittelkontrolle
-  - e. [^27] Kantonales Labor
+  - e. [^30] Kantonales Labor
   - f. Veterinäramt
-- 5.2 Weitere Verwaltungseinheiten[^28]
-  - a. [^22] Abteilung Gesundheitsberufe und Bewilligungen
+- 5.2 Weitere Verwaltungseinheiten[^31]
+  - a. [^25] Abteilung Gesundheitsberufe und Bewilligungen
   - b. Kantonsärztlicher Dienst
   - c. Kantonszahnärztlicher Dienst
 
@@ -935,11 +939,11 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
   - a. Hochbauamt
   - b. Tiefbauamt
   - c. Immobilienamt
-  - d. [^11] Amt für Raumentwicklung
+  - d. [^14] Amt für Raumentwicklung
   - e. Amt für Abfall, Wasser, Energie und Luft
   - f. Amt für Landschaft und Natur
 - 7.2 Weitere Verwaltungseinheiten
-  - a. [^18] Koordination Bau und Umwelt
+  - a. [^21] Koordination Bau und Umwelt
 
 ### Anhang 3: Selbstständige Entscheidkompetenzen der Verwaltungseinheiten
 
@@ -947,55 +951,55 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 | Verwaltungseinheit | Sachbereiche mit Entscheidungskompetenz im eigenen Namen |
 |---|---|
-| 1. Direktion der Justiz und des Innern<sup>[^19]</sup> |  |
+| 1. Direktion der Justiz und des Innern<sup>[^22]</sup> |  |
 | 1.1 Gemeindeamt | a. Bürgerrechtswesen, soweit der Kanton zuständig ist, b. Erteilung der Ermächtigung an Banken zur Entgegennahme von Mündelvermögen gemäss § 1 der Verordnung über die Aufbewahrung von Mündelvermögen bei Banken vom 16. Dezember 1911, c. Namensänderungen gemäss Art. 30 ZGB, d. Anordnungen gegenüber Gemeinden gestützt auf das Finanzausgleichsgesetz, e. Aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den Gemeinden. |
 | 1.2 Handelsregisteramt | Ordnungsbussen gemäss Art. 943 OR. |
 
-### 2. Sicherheitsdirektion[^24]
+### 2. Sicherheitsdirektion[^27]
 
 - 2.1 Kantonspolizei, StrassenverkehrsGesamter Aufgabenbereich, unter Vorbehalt amt, Migrationsamt, Amt für Militär abweichender Regelungen in anderen und Zivilschutz, Sozialamt, Sportamt Verordnungen
 - 2.2 Passbüro, Eichämter Gesamter Aufgabenbereich, unter Vorbehalt abweichender Regelungen in anderen Verordnungen
 
-### 4. Volkswirtschaftsdirektion[^19]
+### 4. Volkswirtschaftsdirektion[^22]
 
 | 4.1 Amt für Wirtschaft und Arbeit | Gesamter Aufgabenbereich, einschliesslich Anordnungen betreffend die Erwerbstätigkeit kontrollpflichtiger Ausländerinnen und Ausländer. |
 |---|---|
 
 | Verwaltungseinheit | Sachbereiche mit Entscheidungskompetenz im eigenen Namen |
 |---|---|
-| 4.2 Amt für Verkehr | a. Alle Aufgaben der Volkswirtschaftsdirektion beim Vollzug des Strassengesetzes, b. Alle Aufgaben der Volkswirtschaftsdirektion im Bereich Flughafen und Luftverkehr, c.<sup>[^22]</sup> Alle Aufgaben gemäss Seilbahngesetz und Personenbeförderungsgesetz. |
+| 4.2 Amt für Verkehr | a. Alle Aufgaben der Volkswirtschaftsdirektion beim Vollzug des Strassengesetzes, b. Alle Aufgaben der Volkswirtschaftsdirektion im Bereich Flughafen und Luftverkehr, c.<sup>[^25]</sup> Alle Aufgaben gemäss Seilbahngesetz und Personenbeförderungsgesetz. |
 
-### 5. Gesundheitsdirektion[^29][^26][^18]
+### 5. Gesundheitsdirektion[^32][^29][^21]
 
-| 5.1<sup>[^19]</sup> | Veterinäramt | Gesamter Aufgabenbereich. |
+| 5.1<sup>[^22]</sup> | Veterinäramt | Gesamter Aufgabenbereich. |
 |---|---|---|
-| 5.2<sup>[^27]</sup> | Kantonales Labor | Gesamter Aufgabenbereich. |
+| 5.2<sup>[^30]</sup> | Kantonales Labor | Gesamter Aufgabenbereich. |
 | 5.3 | Kantonsapotheke | Gesamter Aufgabenbereich. |
-| 5.4<sup>[^19]</sup> | Heilmittelkontrolle | Gesamter Aufgabenbereich. |
-| 5.5 | Psychiatrische Universitätsklinik Gesamter Zürich | Aufgabenbereich. |
+| 5.4<sup>[^22]</sup> | Heilmittelkontrolle | Gesamter Aufgabenbereich. |
+| 5.5 | Psychiatrische Universitätsklinik Zürich | Gesamter Aufgabenbereich. |
 | 5.6 | Integrierte Psychiatrie Winterthur | Gesamter Aufgabenbereich. |
 | 5.7 | Kinder- und Jugendpsychiatrischer Dienst | Gesamter Aufgabenbereich. |
 | 5.8 | Abteilung Gesundheitsberufe und Bewilligungen | Gesamter Aufgabenbereich unter Vorbehalt von personalrechtlichen Anordnungen. |
 | 5.9 | Kantonsärztlicher Dienst | Gesamter Aufgabenbereich unter Vorbehalt von personalrechtlichen Anordnungen. |
 | 5.10 | Kantonszahnärztlicher Dienst | Gesamter Aufgabenbereich unter Vorbehalt von personalrechtlichen Anordnungen. |
 
-### 6. Bildungsdirektion[^30]
+### 6. Bildungsdirektion[^33]
 
 | 6.1 Hochschulamt | Anordnungen im Vollzug des Fachhochschulgesetzes. |
 |---|---|
-| 6.2 Mittelschul- und Berufsbildungsamt | Gesamter Aufgabenbereich der Mittelschulen und der Berufsbildung, soweit das Verordnungsrecht nichts anderes regelt.<sup>[^11]</sup> |
+| 6.2 Mittelschul- und Berufsbildungsamt | Gesamter Aufgabenbereich der Mittelschulen und der Berufsbildung, soweit das Verordnungsrecht nichts anderes regelt.<sup>[^14]</sup> |
 | 6.3 Volksschulamt | a. Anordnungen beim Vollzug des Lehrpersonalgesetzes vom 10. Mai 1999, ausgenommen Anordnungen gemäss §§ 3 Abs. 1, 10, 14 Abs. 2 und 20, b. Anordnungen beim Vollzug von § 12 des Gesetzes über die Pädagogische Hochschule Zürich vom 25. Oktober 1999, |
 
 | Verwaltungseinheit | Sachbereiche mit Entscheidungskompetenz im eigenen Namen |
 |---|---|
-|  | c. Bewilligungen gestützt auf § 68 des Volksschulgesetzes (VSG) vom 7. Februar 2005, d. Anordnungen im Zusammenhang mit der Aufsicht über die Privatschulen und den Privatunterricht gestützt auf § 70 VSG, e. Anerkennung von Kursen in heimatlicher Sprache und Kultur gestützt auf § 15 VSG, f. Bewilligung von Lehrerstellen an Durchgangszentren für Asylsuchende gestützt auf § 62 Abs. 3 VSG, g.<sup>[^18]</sup> Beitragsberechtigung von Sonderschulen und Schulheimen gemäss § 65 Abs. 1 VSG. |
+|  | c. Bewilligungen gestützt auf § 68 des Volksschulgesetzes (VSG) vom 7. Februar 2005, d. Anordnungen im Zusammenhang mit der Aufsicht über die Privatschulen und den Privatunterricht gestützt auf § 70 VSG, e. Anerkennung von Kursen in heimatlicher Sprache und Kultur gestützt auf § 15 VSG, f. Bewilligung von Lehrerstellen an Durchgangszentren für Asylsuchende gestützt auf § 62 Abs. 3 VSG, g.<sup>[^21]</sup> Beitragsberechtigung von Sonderschulen und Schulheimen gemäss § 65 Abs. 1 VSG. |
 | 6.4 Amt für Jugend und Berufsberatung | a. Ausrichtung und Rückforderung von Ausbildungsbeiträgen, b. Aufsicht über die Adoptionsvermittlung. |
 
 ### 7. Baudirektion
 
-| 7.1<sup>[^31]</sup><sup>[^32]</sup> Amt für Landschaft und Natur | a. Anordnungen im Bereich Bodenschutz, b. Anordnungen im Bereich Direktzahlungen, c. Anordnungen im Bereich des landwirtschaftlichen Pachtrechtes, ausgenommen Entscheide über Einsprachen gegen den Pachtzins für Grundstücke. |
+| 7.1<sup>[^34]</sup><sup>[^35]</sup> Amt für Landschaft und Natur | a. Anordnungen im Bereich Bodenschutz, b. Anordnungen im Bereich Direktzahlungen, c. Anordnungen im Bereich des landwirtschaftlichen Pachtrechtes, ausgenommen Entscheide über Einsprachen gegen den Pachtzins für Grundstücke. |
 |---|---|
-| 7.2<sup>[^22]</sup> Amt für Abfall, Wasser, Energie und Luft | Anordnungen im Bereich Luftreinhaltung, soweit der Kanton zuständig ist. |
+| 7.2<sup>[^25]</sup> Amt für Abfall, Wasser, Energie und Luft | Anordnungen im Bereich Luftreinhaltung, soweit der Kanton zuständig ist. |
 
 [^1]: OS 62, 273; Begründung siehe ABl 2007, 1333.
 [^2]: LS 172.1.
@@ -1003,29 +1007,33 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 [^4]: LS 171.1.
 [^5]: Fassung gemäss RRB vom 12. Dezember 2012 (OS 68, 107; ABl 2012-12-21). In Kraft seit 1. April 2013.
 [^6]: Eingefügt durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft seit 1. August 2011.
-[^7]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 332; ABl 2008, 916). In Kraft seit 1. Oktober 2008.
-[^8]: LS 170.4.
-[^9]: Eingefügt durch RRB vom 24. Oktober 2012 (OS 67, 588; ABl 2012-11-02). In Kraft seit 1. Januar 2013.
-[^10]: LS 170.7.
-[^11]: Fassung gemäss RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft seit 1. August 2011.
-[^12]: Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft seit 1. August 2011.
-[^13]: Eingefügt durch RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft seit 1. Januar 2012.
-[^14]: Fassung gemäss RRB vom 28. September 2011 (OS 66, 864; ABl 2011, 2945). In Kraft seit 1. Januar 2012.
-[^15]: Fassung gemäss RRB vom 28. August 2013 (OS 68, 378; ABl 2013-09-13). In Kraft seit 1. Januar 2014.
-[^16]: Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft seit 1. Januar 2012.
-[^17]: Eingefügt durch RRB vom 28. August 2013 (OS 68, 378; ABl 2013-09-13). In Kraft seit 1. Januar 2014.
-[^18]: Fassung gemäss RRB vom 9. März 2016 (OS 71, 158; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
-[^19]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft seit 1. Juli 2010.
-[^20]: Eingefügt durch RRB vom 23. Oktober 2013 (OS 68, 456; ABl 2013-11-01). In Kraft seit 1. Januar 2014.
-[^21]: Eingefügt durch RRB vom 29. Januar 2014 (OS 69, 117; ABl 2014-02-14). In Kraft seit 1. April 2014.
-[^22]: Eingefügt durch RRB vom 9. März 2016 (OS 71, 158; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
-[^23]: Eingefügt durch RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft seit 1. Januar 2013.
-[^24]: Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft seit 1. Januar 2013.
-[^25]: Aufgehoben durch RRB vom 9. März 2016 (OS 71, 158; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
-[^26]: Fassung gemäss RRB vom 13. Juli 2011 (OS 66, 576; ABl 2011, 2065). In Kraft seit 1. Juli 2011.
-[^27]: Fassung gemäss RRB vom 10. September 2014 (OS 69, 400; ABl 2014-09-26). In Kraft seit 1. Januar 2015.
-[^28]: Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft seit 1. Juli 2010.
-[^29]: Fassung gemäss RRB vom 28. Oktober 2009 (OS 64, 636; ABl 2009, 2215). In Kraft seit 1. Januar 2010.
-[^30]: Fassung gemäss RRB vom 4. November 2009 (OS 64, 651; ABl 2009, 2266). In Kraft seit 1. Januar 2010.
-[^31]: Aufgehoben durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft seit 1. August 2011.
-[^32]: Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 392; ABl 2012-07-20). In Kraft seit 1. November 2012.
+[^7]: Fassung gemäss RRB vom 23. August 2017 (OS 72, 445; ABl 2017-09-01). In Kraft seit 1. November 2017.
+[^8]: Eingefügt durch RRB vom 23. August 2017 (OS 72, 445; ABl 2017-09-01). In Kraft seit 1. November 2017.
+[^9]: Nummerierung gemäss RRB vom 23. August 2017 (OS 72, 445; ABl 2017-09-01). In Kraft seit 1. November 2017.
+[^10]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 332; ABl 2008, 916). In Kraft seit 1. Oktober 2008.
+[^11]: LS 170.4.
+[^12]: Eingefügt durch RRB vom 24. Oktober 2012 (OS 67, 588; ABl 2012-11-02). In Kraft seit 1. Januar 2013.
+[^13]: LS 170.7.
+[^14]: Fassung gemäss RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft seit 1. August 2011.
+[^15]: Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft seit 1. August 2011.
+[^16]: Eingefügt durch RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft seit 1. Januar 2012.
+[^17]: Fassung gemäss RRB vom 28. September 2011 (OS 66, 864; ABl 2011, 2945). In Kraft seit 1. Januar 2012.
+[^18]: Fassung gemäss RRB vom 28. August 2013 (OS 68, 378; ABl 2013-09-13). In Kraft seit 1. Januar 2014.
+[^19]: Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft seit 1. Januar 2012.
+[^20]: Eingefügt durch RRB vom 28. August 2013 (OS 68, 378; ABl 2013-09-13). In Kraft seit 1. Januar 2014.
+[^21]: Fassung gemäss RRB vom 9. März 2016 (OS 71, 158; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
+[^22]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft seit 1. Juli 2010.
+[^23]: Eingefügt durch RRB vom 23. Oktober 2013 (OS 68, 456; ABl 2013-11-01). In Kraft seit 1. Januar 2014.
+[^24]: Eingefügt durch RRB vom 29. Januar 2014 (OS 69, 117; ABl 2014-02-14). In Kraft seit 1. April 2014.
+[^25]: Eingefügt durch RRB vom 9. März 2016 (OS 71, 158; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
+[^26]: Eingefügt durch RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft seit 1. Januar 2013.
+[^27]: Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft seit 1. Januar 2013.
+[^28]: Aufgehoben durch RRB vom 9. März 2016 (OS 71, 158; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
+[^29]: Fassung gemäss RRB vom 13. Juli 2011 (OS 66, 576; ABl 2011, 2065). In Kraft seit 1. Juli 2011.
+[^30]: Fassung gemäss RRB vom 10. September 2014 (OS 69, 400; ABl 2014-09-26). In Kraft seit 1. Januar 2015.
+[^31]: Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft seit 1. Juli 2010.
+[^32]: Fassung gemäss RRB vom 28. Oktober 2009 (OS 64, 636; ABl 2009, 2215). In Kraft seit 1. Januar 2010.
+[^33]: Fassung gemäss RRB vom 4. November 2009 (OS 64, 651; ABl 2009, 2266). In Kraft seit 1. Januar 2010.
+[^34]: Aufgehoben durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft seit 1. August 2011.
+[^35]: Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 392; ABl 2012-07-20). In Kraft seit 1. November 2012.
+[^36]: LS 131.1.
