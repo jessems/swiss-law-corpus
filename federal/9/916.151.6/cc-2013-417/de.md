@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/417"
 title: "Verordnung des BLW vom 12. Juni 2013 über Sortenkataloge und Sortenlisten landwirtschaftlich genutzter Pflanzenarten (Sortenverordnung)"
 lang: "de"
-version: "2016-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20160715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-417-20160715-de-pdf-a.pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20171101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-417-20171101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über Sortenkataloge und Sortenlisten landwirtschaftlich
 genutzter Pflanzenarten
 (Sortenverordnung)
-vom 12. Juni 2013 (Stand am 15. Juli 2015)
+vom 12. Juni 2013 (Stand am 1. November 2017)
 
 Das Bundesamt für Landwirtschaft (BLW),
 gestützt auf die Artikel 4 Absatz 3 und 9 Absatz 3 der
@@ -136,8 +136,8 @@ Anhang 14
 
 Sortenkatalog für Getreidearten
 Liste A:
-Sorten, deren Saatgut produziert, anerkannt
-und als anerkanntes Material in Verkehr gebracht werden darf
+Sorten, deren Saatgut produziert, anerkannt und als anerkanntes
+Material in Verkehr gebracht werden darf
 Sortenbezeichnung
 
 Registrierung
@@ -151,12 +151,10 @@ Schwarzhafer, Sommerform
 
 134
 
-mehrzeilige Winterform
 zweizeilige Sommerform
 mehrzeilige Winterform
 mehrzeilige Winterform
 
-131
 154
 150
 54
@@ -171,12 +169,11 @@ Ebène
 1990
 
 2. Gerste/Hordeum vulgare L.
-Estérel
+
 Eunova
 Landi
 Plaisant
 
-1997
 2001
 1997
 1993
@@ -206,11 +203,12 @@ Campioni
 Caral
 Carasso
 Caroti
-Cassia
 Cervino
 Chaumont
 Chasseral
 CH Camedo
+CH Campala
+CH Claro
 4
 
 1983
@@ -232,10 +230,11 @@ CH Camedo
 2014
 2005
 2010
-2007
 2011
 2012
 2012
+2007
+2008
 2007
 
 Sommerform
@@ -257,6 +256,7 @@ Winterform
 Sommerform
 Sommerform
 Winterform
+Sommerform
 Winterform
 Sommerform
 Winterform
@@ -282,14 +282,15 @@ Winterform
 41
 41
 266
-56
+41
+41
 41
 41
 41
 41
 
-Fassung gemäss Ziff. I der V des BLW vom 2. Juni 2015 (AS 2015 1765). Bereinigt gemäss Ziff. I der V des BLW vom 24. Juni 2016, in Kraft seit 15. Juli 2016 (AS 2016
-2359).
+Fassung gemäss Ziff. I der V des BLW vom 2. Juni 2015 (AS 2015 1765). Bereinigt gemäss Ziff. I der V des BLW vom 24. Juni 2016 (AS 2016 2359) und vom 28. Sept. 2017,
+in Kraft seit 1. Nov. 2017 (AS 2017 5555).
 
 3
 
@@ -306,22 +307,19 @@ Bemerkungen
 Verantwortliche für die
 Erhaltungszüchtung
 
-CH Campala
-CH Claro
 CH Combin
 CH Matro
 CH Nara
 CH Rubli
 Ciavena
-Cimetta
-Clivio
 Colmetta
 Corbetta
-Delloro
 Digana
+Dilago
 Fiorina
 Forel
 Galaxie
+Glaruna
 Greina
 Hanswin
 Harry
@@ -331,6 +329,7 @@ Lambro
 Lamotta
 Laurin
 Levis
+Linard
 Logia
 Lona
 Lorenzo
@@ -338,47 +337,46 @@ Luteus
 Magno
 Mayen
 Moiry
-Molera
 Molinera
 Montalbano
 Montalto
 Montdor
-Muretto
 Muveran
 Nadro
 Nendaz
-Orsino
 Orzival
 Paradisin
 Piotta
-Pizol
 Pizza
 Poesie
 Pollux
+Poncione
+Posmeda
 Prosa
 Rigi
+Rosatch
 Royal
 Runal
 Scaletta
 Scaro
 Segor
+Sella
+Sertori
+Siala
 
-2008
-2007
 2007
 2009
 2007
 2007
 2013
-2007
-2007
 2015
 2012
-2007
 2011
+2017
 2001
 2007
 1991
+2017
 1994
 2013
 2014
@@ -388,6 +386,7 @@ Segor
 2016
 2006
 1997
+2017
 2006
 1994
 2011
@@ -395,47 +394,46 @@ Segor
 2011
 2007
 2013
-1997
 2010
 2016
 2014
 2015
-2007
 2004
 2002
 2014
-1997
 2010
 2016
 2004
-1997
 2013
 2015
 2004
+2017
+2017
 2011
 2004
+2017
 2016
 1995
 2005
 2006
 2003
+2007
+2009
+2005
 
-Sommerform
-Winterform
 Winterform
 Sommerform
 Winterform
 Sommerform
 Sommerform
 Winterform
-Winterform
-Winterform
-Sommerform
-Winterform
 Sommerform
 Sommerform
 Winterform
+Sommerform
 Winterform
+Winterform
+Sommerform
 Sommerform
 Winterform
 Winterform
@@ -443,6 +441,7 @@ Winterform
 Winterform
 Sommerform
 Sommerform
+Winterform
 Winterform
 Winterform
 Winterform
@@ -452,14 +451,6 @@ Winterform
 Winterform
 Winterform
 Winterform
-Sommerform
-Winterform
-Winterform
-Winterform
-Winterform
-Winterform
-Winterform
-Sommerform
 Winterform
 Winterform
 Winterform
@@ -469,11 +460,21 @@ Sommerform
 Winterform
 Winterform
 Winterform
+Winterform
+Winterform
+Winterform
+Winterform
+Winterform
+Winterform
 Sommerform
 Winterform
 Winterform
 Winterform
 Winterform
+Winterform
+Winterform
+Winterform
+Sommerform
 Winterform
 Winterform
 
@@ -485,14 +486,11 @@ Winterform
 41
 41
 41
-56
-41
-41
-41
 41
 41
 41
 116
+41
 41
 41
 61
@@ -501,6 +499,7 @@ Winterform
 41
 41
 56
+41
 41
 41
 41
@@ -519,19 +518,21 @@ Winterform
 41
 41
 41
-41
-41
-41
-41
 56
 56
 56
 41
 41
+41
+41
+41
 56
 41
 41
 56
+41
+41
+41
 41
 
 4
@@ -549,16 +550,15 @@ Bemerkungen
 Verantwortliche für die
 Erhaltungszüchtung
 
-Sella
-Sertori
-Siala
 Simano
 Soliat
+Spigolo
+Spluga
 Stanga
 Suretta
 Tamaro
-Taneda
 Tanelin
+Tenca
 Tengri
 Terri
 Tirone
@@ -570,16 +570,15 @@ Vully
 Wiwa
 Zinal
 
-2007
-2009
-2005
 2011
 2010
+2017
+2017
 2011
 2009
 1992
-1997
 2011
+2017
 2007
 2010
 2002
@@ -591,16 +590,15 @@ Zinal
 2005
 2003
 
+Winterform
+Sommerform
+Winterform
+Winterform
 Sommerform
 Winterform
 Winterform
 Winterform
 Sommerform
-Sommerform
-Winterform
-Winterform
-Winterform
-Winterform
 Winterform
 Sommerform
 Winterform
@@ -612,7 +610,6 @@ Sommerform
 Winterform
 Winterform
 
-41
 41
 41
 41
@@ -638,8 +635,8 @@ Alkor
 2002
 Hubel
 1992
-Lueg
 1990
+Lueg
 Oberkulmer Rotkorn 1948
 Ostro
 1978
@@ -665,7 +662,6 @@ Rotkorn
 6. Triticale/X Triticosecale Wittm.
 Bedretto
 Blenio
-Dorena
 Larossa
 Prader
 Sandro
@@ -673,12 +669,10 @@ Trado
 Trialdo
 Tridel
 Villars
-
 Sortenbezeichnung
 
 2003
 2003
-2007
 2014
 1997
 1992
@@ -686,7 +680,6 @@ Sortenbezeichnung
 2011
 1994
 2013
-
 Aufnahme
 
 7. Mais/Zea mays L.
@@ -694,12 +687,19 @@ Aufnahme
 Ceresia
 Delcampo
 Delizia
+Farmgold
+Fox
+Gottardo KWS
+Poya
 
 2011
 2011
 2009
+2012
+2013
+2014
+2010
 
-Winterform
 Winterform
 Winterform
 Winterform
@@ -710,7 +710,6 @@ Winterform
 Winterform
 Sommerform
 
-41
 41
 41
 41
@@ -733,7 +732,15 @@ Erhaltungszüchtung
 K.M./S.M.
 K.M.
 S.M.
+K.M.
+S.M.
+K.M./S.M.
+S.M.
 
+N
+N
+N
+N
 N
 N
 N
@@ -741,9 +748,17 @@ N
 mittelfrüh
 mittelspät
 früh
+früh
+früh
+früh
+früh
 
 41
 41
+41
+255
+41
+78
 41
 
 5
@@ -765,41 +780,21 @@ Frühreife
 Verantwortliche für die
 Erhaltungszüchtung
 
-Farmgold
-Fox
-Gottardo KWS
-Poya
 Pralinia
 Quattro
-Stuard
 Suvitan
 Tiago
 
-2012
-2013
-2014
-2010
 2008
 2015
-2007
 2015
 2009
 
-K.M.
-S.M.
-K.M./S.M.
 S.M.
 S.M.
-S.M.
-K.M.
 K.M.
 S.M.
 
-N
-N
-N
-N
-N
 N
 N
 N
@@ -809,19 +804,9 @@ früh
 früh
 früh
 früh
-früh
-früh
-früh
-früh
-früh
 
-255
-41
-78
 41
 41
-41
-78
 41
 41
 
@@ -839,22 +824,16 @@ Sortenbezeichnung
 
 Registrierung
 
+1. …
+2. Triticale/X Triticosecale Wittm.
+–
+
+6
+
 Bemerkung
 
 Verantwortliche für die
 Erhaltungszüchtung
-
-Sommerform
-
-41
-
-1. …
-2. Triticale/X Triticosecale Wittm.
-Vidor
-
-6
-
-2007
 
 916.151.6
 
@@ -903,10 +882,10 @@ Erhaltungszüchtung
 Fioringras/Agrostis gigantea Roth
 –
 Wiesenfuchsschwanz/Alopecurus pratensis L.
-2006
 Alopex
-Vulpera
+2006
 1988
+Vulpera
 
 162
 162
@@ -922,8 +901,8 @@ Knaulgras/Dactylis glomerata L.
 Beluga
 Foly
 2005
-2005
 Greenly
+2005
 Pizza
 2013
 Prato
@@ -968,8 +947,6 @@ Praniza
 2012
 Preval
 1993
-Tetrax
-2013
 5
 
 8
@@ -979,10 +956,9 @@ Tetrax
 162
 162
 162
-162
 
-Fassung gemäss Ziff. I der V des BLW vom 2. Juni 2015 (AS 2015 1765). Bereinigt gemäss Ziff. I der V des BLW vom 24. Juni 2016, in Kraft seit 15. Juli 2016 (AS 2016
-2359).
+Fassung gemäss Ziff. I der V des BLW vom 2. Juni 2015 (AS 2015 1765). Bereinigt gemäss Ziff. I der V des BLW vom 24. Juni 2016 (AS 2016 2359) und vom 28. Sept. 2017,
+in Kraft seit 1. Nov. 2017 (AS 2017 5555).
 
 916.151.6
 
@@ -994,6 +970,12 @@ Registrierung Bemerkungen
 
 Verantwortliche für die
 Erhaltungszüchtung
+
+Tetrax
+
+2013
+
+162
 
 Rotschwingel/Festuca rubra L.
 –
@@ -1084,6 +1066,9 @@ früh
 Artesia
 2006
 früh
+Artonis
+2017
+früh
 Arvicola
 1996
 früh
@@ -1108,6 +1093,9 @@ früh
 2012
 spät
 Soraya
+Soronia
+2017
+spät
 Vercade
 2013
 früh
@@ -1123,10 +1111,12 @@ spät
 162
 162
 162
+162
 192
 162
 182
 21
+162
 162
 162
 162
@@ -1138,17 +1128,8 @@ Bastard-Raigras/Lolium x boucheanum Kunth
 Antilope
 Bobak
 2016
-2010
-Daboya
-Delicial
-2000
-Dorcas
-1995
 
 162
-162
-162
-116
 162
 
 9
@@ -1164,24 +1145,36 @@ Registrierung Bemerkungen
 Verantwortliche für die
 Erhaltungszüchtung
 
+Daboya
+Delicial
+Dorcas
 Ibex
 Leonis
 Marmota
 Ocadia
 Palio
 Palmata
+Pereneia
 Rusa
 Sorex
 
+2010
+2000
+1995
 2000
 2005
 2001
 2010
 2016
 2011
+2017
 2000
 2011
 
+162
+116
+162
+162
 162
 162
 162
@@ -1192,10 +1185,10 @@ Sorex
 162
 
 Timothe/Phleum pratense L.
-Anjo
 2005
-1998
+Anjo
 Comer
+1998
 Moverdi
 2004
 
@@ -1257,30 +1250,14 @@ Winner
 224
 
 Rotklee/Trifolium pratense L.
-1999
 Astur
-Carbo
-2010
-Columba
-2016
-Corvus
 1999
-Dafila
-2008
 
-162
-162
-162
-162
 162
 
 10
 
 tetraploider Mattenklee
-tetraploider Mattenklee
-diploider Mattenklee
-diploider Mattenklee
-diploider Mattenklee
 
 916.151.6
 
@@ -1293,11 +1270,39 @@ Registrierung Bemerkungen
 Verantwortliche für die
 Erhaltungszüchtung
 
+Carbo
+Columba
+Corvus
+Dafila
 Forelia
 Formica
 Fregata
 Larus
 Lestris
+LINRA
+
+2010
+2016
+1999
+2008
+2016
+1993
+2008
+1999
+2009
+2017
+
+162
+162
+162
+162
+162
+162
+162
+162
+162
+162
+
 Maro
 Merula
 Merviot
@@ -1310,11 +1315,6 @@ Pavona
 Semperina
 Tedi
 
-2016
-1993
-2008
-1999
-2009
 1998
 2004
 1988
@@ -1327,11 +1327,39 @@ Tedi
 2016
 1998
 
+Weissklee/Trifolium repens L.
+2000
+Apis
+Beaumont
+2015
+Bombus
+2000
+Fiona
+2008
+Hebe
+2000
+Munida
+2014
+Pepsi
+2009
+Regal
+1987
+Seminole
+1995
+Vysocan
+2000
+
+tetraploider Mattenklee
+diploider Mattenklee
+diploider Mattenklee
+diploider Mattenklee
 tetraploider Mattenklee
 diploider Mattenklee
 diploider Mattenklee
 tetraploider Mattenklee
 diploider Mattenklee
+diploid, nicht zur Nutzung als
+Futterpflanze bestimmt
 tetraploider Ackerklee
 diploider Mattenklee
 diploider Ackerklee
@@ -1344,11 +1372,6 @@ tetraploider Mattenklee
 diploider Mattenklee
 tetraploider Ackerklee
 
-162
-162
-162
-162
-162
 228
 162
 202
@@ -1382,28 +1405,6 @@ mittel- bis kleinblättrig
 231
 232
 234
-
-Weissklee/Trifolium repens L.
-2000
-Apis
-Beaumont
-2015
-Bombus
-2000
-Fiona
-2008
-Hebe
-2000
-Munida
-2014
-Pepsi
-2009
-Regal
-1987
-Seminole
-1995
-Vysocan
-2000
 
 Perserklee/Trifolium resupinatum L.
 2001
@@ -1439,7 +1440,6 @@ Erhaltungszüchtung
 
 1. Hanf/Cannabis sativa
 –
-
 Sortenbezeichnung
 
 Registrierung
@@ -1447,57 +1447,7 @@ Registrierung
 Verantwortliche für die
 Erhaltungszüchtung
 
-2012
-2005
-2007
-2000
-2007
-2000
-2014
-2000
-2013
-2015
-2000
-2014
-2009
-2000
-2012
-2000
-2009
-2013
-2000
-2014
-2000
-2013
-2015
-2005
-
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-41
-
-2. Soja/Glycine max.
+2. Soja/Glycine max (L.) Merr.
 Amandine
 Aveline
 Bagera
@@ -1509,6 +1459,7 @@ Estel
 Falbala
 Galice
 Gallec
+Kalinka
 Obélix
 Opaline
 Paradis
@@ -1523,15 +1474,60 @@ Tourmaline
 Toutatis
 Vanessa
 
-3. Raps/Brassica napus L. (partim)
-V141OL
-Splendor
-
+2012
+2005
 2007
+2000
+2007
+2000
+2014
+2000
+2013
+2015
+2000
+2017
+2014
+2009
+2000
+2012
+2000
+2009
+2013
+2000
+2014
+2000
+2013
+2015
 2005
 
-267
-167
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+41
+
+3. Raps/Brassica napus L. (partim)
+–
 
 4. Rübsen/Brassica rapa L. var. silvestris (Lam.) Briggs
 –
@@ -1540,8 +1536,9 @@ Splendor
 
 12
 
-Fassung gemäss Ziff. I der V des BLW vom 2. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1765).
+Fassung gemäss Ziff. I der V des BLW vom 2. Juni 2015 (AS 2015 1765). Bereinigt
+gemäss Ziff. I der V des BLW vom 28. Sept. 2017, in Kraft seit 1. Nov. 2017
+(AS 2017 5555).
 
 916.151.6
 
@@ -1618,8 +1615,8 @@ Bittenfelder
 1.2 Birne (Pyrus L.) und Quitte (Cydonia oblonga)
 Quitte Adams
 Quitte BA29
-Sämling Pyrus
 Kirchensaller
+Sämling Pyrus
 Quitte C
 Peters
 Quitte A – EMA
@@ -2226,11 +2223,6 @@ Klon
 
 5BB
 
-Gravesac
-
-24
-
-5 Gm
 198
 111
 143
@@ -2238,11 +2230,20 @@ Gravesac
 173
 RAC 1
 
+RAC 66
+
+Fercal
+Gravesac
+
+24
+
+5 Gm
+
 6-13 Gm
 6-16 Gm
 6-22 Gm
 
-Fercal
+8B
 
 8
 
@@ -2269,16 +2270,23 @@ ENTAV 264
 2 Wü
 31 Op
 6-13 Gm
-762
-FR 78
 
 Fassung gemäss Ziff. I der V des BLW vom 2. Juni 2015 (AS 2015 1765). Bereinigt
-gemäss Ziff. I der V des BLW vom 24. Juni 2016, in Kraft seit 15. Juli 2016
-(AS 2016 2359).
+gemäss Ziff. I der V des BLW vom 24. Juni 2016 (AS 2016 2359) und vom
+28. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5555).
 
 916.151.6
 
 Sortenverordnung
+
+Sorte
+
+Klon
+
+Synonym
+
+762
+FR 78
 
 2. Edelreiser
 Sorte
@@ -2286,11 +2294,14 @@ Sorte
 Amigne B
 Arvine B
 
+Cabernello
 Carminoir N
 Chardonnay B
 
 Charmont B
 Chasselas B
+
+Completer B
 
 Klon
 
@@ -2306,10 +2317,12 @@ RAC 46
 
 Petite Arvine
 
+RAC 52
 RAC 30
 ENTAV 76
 RAC 17
 RAC 26
+RAC 63
 RMW 95-1
 RAC 27
 ENTAV 31
@@ -2321,37 +2334,23 @@ RAC 8
 
 Gutedel
 
+RAC 67
 Landroter/Rouge du Pays
 
 Cornalin N
 RAC 41
+Cornarello
 Diolinoir N
 Divico
 Doral B
-Galotta N
-Gamaret N
-Gamay N
 
-Gamay de Chaudenay N
-Garanoir N
-Gewürztraminer RS
-
+RAC 53
 RAC 16
 RMW 1
 RAC 40
 RAC 13
-RAC 29
-RAC 14
-RAC 9
-RAC 10
-RAC 23
-RAC 37
 
-Färbertraube/Gamay teinturier
-
-RAC 15
-Roter Traminer/Savagnin rose aromatique/
-Traminer
+Galotta N
 
 25
 
@@ -2365,7 +2364,26 @@ Klon
 
 Synonym/Bemerkungen
 
+RAC 29
+Gamarello
+Gamaret N
+Gamay N
+
+Gamay de Chaudenay N
+Garanoir N
+
+RAC 51
+RAC 14
+RAC 9
+RAC 10
+RAC 23
+RAC 37
+RAC 55
+RAC 15
+
+Gewürztraminer RS
 RAC 25
+RAC 64
 RMW 97-43
 Humagne blanc B
 Humagne rouge N
@@ -2374,72 +2392,50 @@ IRAC 2060
 Johanniter B
 Mara N
 Marsanne B
+Merello
 Merlot N
 
 Müller-Thurgau B
 
+Nerolo
+
+26
+
+Färbertraube/Gamay teinturier
+
+Roter Traminer/Savagnin rose aromatique/
+Traminer
+
 RAC 33
 RAC 38
 RAC 47
+
+Provisorische Aufnahme nach Artikel 9 Absatz 6
+der Rebenpflanzgutverordnung des WBF
+(SR 916.151.3)
 
 FR 340
 RAC 31
 RAC 35
 RAC 36
 
+Ermitage/Hermitage/Marsanne blanche
+
+RAC 50
+ENTAV 181
+RAC 19
+RAC 20
+RAC 21
+RAC 65
+RMW 97-34
 FR1
 FR2
 FR3
 RAC 48
 RMW 50/30
-FR 70
-RAC 28
-RAC 18
-RMW 95-8
-
-Pinot noir N
-FAW 1
-RAC 11
-RAC 12
-RMW 10/5-5
-RMW 89-3
-RMW Classic
-RMW M891
-RMW M903
-Pinotage N
-Räuschling B
-Rheinriesling B
-
-26
-
-Ermitage/Hermitage/Marsanne blanche
-
-ENTAV 181
-RAC 19
-RAC 20
-RAC 21
-RMW 97-34
-
-Pinot blanc B
-
-Pinot gris G
-
-Provisorische Aufnahme nach Artikel 9 Absatz 6
-der Rebenpflanzgutverordnung des WBF
-(SR 916.151.3)
+RAC 54
 
 Riesling x Sylvaner
-
-Weissburgunder/Weisser Burgunder/
-Pinot bianco
-Grauburgunder/Pinot grigio/Malvoisie/Ruländer
-Blauburgunder/Blauer Burgunder/Blauer
-Spätburgunder/Clevner/Frühburgunder/Klevner/
-Pinot nero
-
-48C
-RAC 49
-Weisser Riesling
 
 916.151.6
 
@@ -2449,25 +2445,63 @@ Sorte
 
 Klon
 
-Synonym/Bemerkungen
+Pinot blanc B
+FR 70
+RAC 28
+Pinot gris G
 
-FR 52
-Gm 239-25
+RAC 18
+RAC 56
+RAC 57
+RAC 58
+RMW 95-8
+
+Pinot noir N
+FAW 1
+RAC 11
+RAC 12
+RAC 59
+RAC 60
+RAC 61
+RAC 62
+RMW 10/5-5
+RMW 89-3
+RMW Classic
+RMW M891
+RMW M903
+Pinotage N
+Räuschling B
+Rheinriesling B
 Savagnin blanc B
 Solaris B
 
+Weissburgunder/Weisser Burgunder/
+Pinot bianco
+Grauburgunder/Pinot grigio/Malvoisie/Ruländer
+
+Blauburgunder/Blauer Burgunder/Blauer
+Spätburgunder/Clevner/Frühburgunder/Klevner/
+Pinot nero
+
+48C
+RAC 49
+FR 52
+Gm 239-25
+RAC 34
+
+Weisser Riesling
 Heida/Païen/Weisser Traminer
 
-RAC 34
 FR 240-75
 
 Sylvaner B
+RAC 39
+Syrah N
+
+Synonym/Bemerkungen
 
 Gros Rhin/Grüner Sylvaner/
 Johannisberg/Rhin/Silvaner
-
-RAC 39
-Syrah N
 
 ENTAV 470
 
@@ -2476,6 +2510,10 @@ Sorten, deren Vermehrungsmaterial als Standardmaterial produziert
 und in Verkehr gebracht werden darf
 Nebst dem Vermehrungsmaterial der folgenden Sorten darf auch das Vermehrungsmaterial der Edelreisersorten nach Liste A als Standardmaterial produziert und in
 Verkehr gebracht werden:
+27
+
+916.151.6
+
 Sorte
 
 Aligoté B
@@ -2508,21 +2546,6 @@ Dakapo N
 Dirju Campbell early N
 Dornfelder N
 Dunkelfelder N
-
-Synonym
-
-VB 91-26-01
-
-VB 91-26-17
-
-Gutedel Rot
-
-27
-
-916.151.6
-
-Sorte
-
 Durize N
 Early Campbell N
 Elbling B
@@ -2550,6 +2573,35 @@ Muscat à petits grains blancs B
 Muscat bleu N
 Muscat dit du Pays B
 Muscat Olivier B
+
+28
+
+Landwirtschaftliche Produktion
+
+Synonym
+
+VB 91-26-01
+
+VB 91-26-17
+
+Gutedel Rot
+
+Freiburger
+Färbertraube/Gamay teinturier
+Färbertraube/Gamay teinturier
+Gwäss
+
+Blauer Lemberger/Blaufränkisch/Lemberger
+
+Muscat blanc/Muscat en Valais
+Moscato giallo/Muscat en Valais
+
+916.151.6
+
+Sortenverordnung
+
+Sorte
+
 Nero N
 New York B
 Ontario N
@@ -2579,21 +2631,7 @@ Viognier B
 Zalagyöngye B
 Zweigelt N
 
-28
-
-Landwirtschaftliche Produktion
-
 Synonym
-
-Freiburger
-Färbertraube/Gamay teinturier
-Färbertraube/Gamay teinturier
-Gwäss
-
-Blauer Lemberger/Blaufränkisch/Lemberger
-
-Muscat blanc/Muscat en Valais
-Moscato giallo/Muscat en Valais
 
 VB 91-26-19
 
@@ -2606,9 +2644,11 @@ Blauer Trollinger/Schiava/Vernatsch
 Petit Viognier/Vionnier
 Zweigeltrebe
 
+29
+
 916.151.6
 
-Sortenverordnung
+Landwirtschaftliche Produktion
 
 Anhang 99
 (Art. 1 Bst. i)
@@ -2621,16 +2661,9 @@ Sortenbezeichnung
 Darf in Verkehr gebracht
 werden bis
 
-Hafer/Avena sativa L.
-Expander
-
-30. Juni 2017
-
 Mais/Zea mays L.
-Cecilia
 Maeva
 
-30. Juni 2017
 30. Juni 2018
 
 Knaulgras/Dactylis glomerata L.
@@ -2640,25 +2673,28 @@ Reda
 
 Weizen/Triticum aestivum L.
 Casana
+Cassia
+Clivio
 Fluela
 Terza
 
 30. Juni 2018
+30. Juni 2019
+30. Juni 2019
 30. Juni 2018
 30. Juni 2018
 
 9
 
-Fassung gemäss Ziff. I der V des BLW vom 2. Juni 2015 (AS 2015 1765). Bereinigt
-gemäss Ziff. I der V des BLW vom 24. Juni 2016, in Kraft seit 15. Juli 2016
-(AS 2016 2359).
+30
 
-29
+Fassung gemäss Ziff. I der V des BLW vom 2. Juni 2015 (AS 2015 1765). Bereinigt
+gemäss Ziff. I der V des BLW vom 24. Juni 2016 (AS 2016 2359) und vom
+28. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5555).
+
+Sortenverordnung
 
 916.151.6
-
-Landwirtschaftliche Produktion
-
 Anhang 1010
 (Art. 1 Bst. j)
 
@@ -2761,12 +2797,14 @@ Offereins H., Norg, NL
 97
 10
 
-30
-
 Bereinigt gemäss Ziff. I der V des BLW vom 24. Juni 2016, in Kraft seit 15. Juli 2016
 (AS 2016 2359).
 
-Sortenverordnung
+31
+
+916.151.6
+
+Landwirtschaftliche Produktion
 
 Nr.
 
@@ -2888,13 +2926,11 @@ Syngenta Seeds AB, Landskrona, SE
 Dairyland Seed Co, Sloughhouse, CA, US
 IG Saatzucht GmbH & Co KG, Biendorf, DE
 
+32
+
+Sortenverordnung
+
 916.151.6
-
-31
-
-916.151.6
-
-Landwirtschaftliche Produktion
 
 Nr.
 
@@ -3016,9 +3052,11 @@ Szarvas Research Institute, Szarvas, HU
 Agrogen, Troubsko, CZ
 Saatzucht M. Herz, DE
 
-32
+33
 
-Sortenverordnung
+916.151.6
+
+Landwirtschaftliche Produktion
 
 Nr.
 
@@ -3074,12 +3112,4 @@ Saaten-Zentrum Schöndorf, Weimar/Thür., DE
 Monsanto SAS, St. Amand Longpré, FR
 Südwestsaat GbR, Rastatt, DE
 
-916.151.6
-
-33
-
-916.151.6
-
 34
-
-Landwirtschaftliche Produktion
