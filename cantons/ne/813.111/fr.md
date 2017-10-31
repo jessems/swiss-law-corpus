@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.111"
 title: "Règlement d'organisation de la commission tripartite chargée de l'observation du marché du travail"
 lang: "fr"
-version: "2013-11-01"
-source: "https://www.lexfind.ch/tolv/57885/fr"
+version: "2017-11-01"
+source: "https://www.lexfind.ch/tolv/57887/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10954"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la commission tripartite chargée de l'observation du
 marché du travail
 
 Etat au
-1er novembre 2013
+1er novembre 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'accord entre, d'une part, la Confédération suisse et, d'autre part, la
@@ -40,13 +40,14 @@ arrête:
 
 Rôle
 
-Article premier 1La commission tripartite chargée de l'observation du marché
-du travail (ci-après: la commission) est la commission cantonale tripartite au
-sens de l'article 360b du code des obligations (CO), du 30 mars 1911.
+Article premier7) 1La commission tripartite chargée de l'observation du
+marché du travail (ci-après: la commission) est la commission cantonale
+tripartite au sens de l'article 360b du code des obligations (CO), du 30 mars
+1911.
 2
 
-Elle peut également être saisie de questions relevant de la lutte contre le
-travail illicite.
+Le Conseil d'Etat peut lui confier d'autres tâches en relation avec le marché
+du travail.
 Composition
 
 Art. 2 1La commission est composée d'un président, d'un président suppléant
@@ -55,11 +56,6 @@ et de douze membres.
 
 Elle peut inviter d'autres personnes à participer aux séances en fonction de
 l'ordre du jour.
-Présidence
-
-Art. 3 1Le président ou, en cas d’empêchement, le président suppléant fixe
-l'ordre du jour, convoque et dirige les séances de la commission et du bureau
-et règle les affaires courantes.
 
 o
 
@@ -76,10 +72,19 @@ RS 210
 RS 221.215.311
 6)
 RSN 813.10
+7)
+er
+Teneur selon A du 25 octobre 2017 (RSN 813.100.0; FO 2017 N° 43) avec effet au 1
+novembre 2017
 
 1
 
 813.111
+Présidence
+
+Art. 3 1Le président ou, en cas d’empêchement, le président suppléant fixe
+l'ordre du jour, convoque et dirige les séances de la commission et du bureau
+et règle les affaires courantes.
 2
 
 Le président et son suppléant se répartissent le suivi des dossiers en fonction
@@ -152,6 +157,9 @@ cas, une majorité de trois quarts des voix exprimées est requise.
 
 Les décisions font l'objet d'un procès-verbal.
 
+2
+
+813.111
 Réunions
 
 Art. 10 1La commission se réunit sur convocation du président aussi souvent
@@ -161,15 +169,12 @@ moins quatre membres.
 
 La convocation doit être adressée aux membres au moins deux semaines
 avant la séance et contenir un ordre du jour précis.
-2
-
-813.111
 Rémunération
 
-Art. 117) 1Les membres de la commission sont indemnisés conformément à
+Art. 118) 1Les membres de la commission sont indemnisés conformément à
 l'arrêté concernant les indemnités de présence et de déplacement des
 membres des commissions administratives, consultatives, d'examens ou
-d'experts, du 26 décembre 19728).
+d'experts, du 26 décembre 19729).
 2
 
 Le président et le président suppléant de la commission reçoivent une
@@ -219,6 +224,18 @@ disponibles concernant le marché du travail et des rapports qui lui sont soumis
 par les partenaires sociaux et les commissions paritaires, les services de l'Etat
 pour les questions relevant de leur domaine d'activité, les autorités judiciaires
 et d'autres sources.
+
+8)
+9)
+
+er
+
+Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 novembre 2013
+RSN 152.72
+
+3
+
+813.111
 2
 
 Elle reçoit au moins une fois par année des rapports concernant les évolutions
@@ -229,17 +246,6 @@ L'exécution des contrôles relevant de la compétence de la commission en
 matière d'observation du marché du travail et de respect des conditions fixées
 par la loi sur les travailleurs détachés est en principe déléguée aux organes
 désignés à l'article 56, alinéa 2, LEmpl.
-7)
-8)
-
-er
-
-Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 novembre 2013
-RSN 152.72
-
-3
-
-813.111
 4
 
 La commission peut commander des rapports d'experts nécessaires à
@@ -248,7 +254,6 @@ l'accomplissement de son mandat.
 
 Elle adopte une fois par année un rapport d'activité destiné au Secrétariat
 d’Etat à l'économie conformément à l'article 11, alinéa 1, lettre k, Odét.
-
 Bureau
 
 Art. 16 1Le bureau de la commission est composé du président, du président
@@ -269,7 +274,7 @@ Le secrétaire et un représentant du service juridique assistent aux séances.
 
 Financement
 
-Art. 189) 1Le financement de la commission est assuré par le Conseil d'Etat,
+Art. 1810) 1Le financement de la commission est assuré par le Conseil d'Etat,
 sur la base d'un budget annuel du Département de l'économie et de l'action
 sociale (ci-après: le département).
 2
@@ -290,7 +295,7 @@ l'emploi et l'assurance-chômage, du 25 mai 2004.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-9)
+10)
 
 4
 
