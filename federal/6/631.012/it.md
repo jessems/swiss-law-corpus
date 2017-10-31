@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20171001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20171001-it-pdf-a.pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20171101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20171101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° ottobre 2017)
+del 4 aprile 2007 (Stato 1° novembre 2017)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -779,8 +779,9 @@ peso lordo
 Nuovo testo giusta il n. I dell’O del DFF del 16 mar. 2016 (RU 2016 1093). Aggiornato
 dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016 (RU 2016
 4031), del 28 ott. 2016 (RU 2016 4033), della DGD dell’11 nov. 2016 (RU 2016 4035),
-del 24 mag. 2017 (RU 2017 3233), del 21 giu. 2017 (RU 2017 3573) e del DFF dell’11
-ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 4889).
+del 24 mag. 2017 (RU 2017 3233), del 21 giu. 2017 (RU 2017 3573), del DFF
+dell’11 ago. 2017 (RU 2017 4889) e della DGD del 23 ott. 2017, in vigore dal
+1° nov. 2017 (RU 2017 5585).
 
 11
 
@@ -1296,13 +1297,13 @@ esente
 
 1.50
 
-6.50
+6.––
 
-6.50
+6.––
 
 9.––
 
-6.50
+6.––
 
 20.—
 20.—
@@ -1489,10 +1490,6 @@ foraggiamento
 
 40.—
 
-Altri cereali lavorati, di orzo
-
-10.—
-
 1104.
 1104.
 1104.
@@ -1534,6 +1531,8 @@ Altri cereali lavorati, di orzo
 
 10 12
 10 93
+
+Altri cereali lavorati, di orzo
 
 Altri cereali lavorati di altri cereali
 
@@ -1584,7 +1583,9 @@ peso lordo
 —.35
 
 10.—
-12.60
+12. —
+
+10.—
 
 10.—
 28.80
