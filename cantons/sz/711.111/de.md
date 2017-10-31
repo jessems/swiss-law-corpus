@@ -3,26 +3,36 @@ jurisdiction: "SZ"
 number: "711.111"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Umweltschutzgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84789/de"
+version: "2017-11-01"
+source: "https://www.lexfind.ch/tolv/84798/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17189"
 format: "pdf"
 ---
 
+Vollzugsverordnung
+(VVzUSG) 1
+
+zum
+
+Einführungsgesetz
+
+zum
+
 711.111
-Vollzugsverordnung zum Einführungsgesetz zum Umweltschutzgesetz (VVzUSG) 1
+Umweltschutzgesetz
+
 (Vom 3. Juli 2001)
 
 Der Regierungsrat des Kantons Schwyz
 gestützt auf Art. 36 des Bundesgesetzes über den Umweltschutz vom 7. Oktober
-1983 (USG), 2 Art. 47 Abs. 2 des Strahlenschutzgesetzes vom 22. März 1991 3
-und § 3 Abs. 1 des Einführungsgesetzes zum Umweltschutzgesetz vom 24. Mai
-2000 (EGzUSG), 4
+1983 (USG), 2 Art. 47 Abs. 2 des Strahlenschutzgesetzes vom 22. März 1991, 3
+Art. 31 f. des Bundesgesetzes über den Schutz vor gefährlichen Stoffen und
+Zubereitungen vom 15. Dezember 2000 (ChemG) 4 und § 3 Abs. 1 des Einführungsgesetzes zum Umweltschutzgesetz vom 24. Mai 2000 (EGzUSG) 5,
 
-beschliesst:
+beschliesst 6:
 
 I. Allgemeine Bestimmungen
-§15
+§17
 
 1. Zweck und Geltungsbereich
 
@@ -46,52 +56,50 @@ Er erlässt generelle Weisungen an die kantonale Verwaltung, die Bezirke und
 die Gemeinden.
 1
 
-§36
+§38
 
 3. Umweltdepartement
 
 Das Umweltdepartement ist zuständig für die Koordination des Vollzugs in den
 zuständigen Departementen und Amtsstellen, insbesondere:
-a) der Luftreinhalte-Verordnung (LRV); 7
-b) der Lärmschutz-Verordnung (LSV); 8
-c) der Verordnung über Belastungen des Bodens (VBBo); 9
-d) der Verordnung über die Umweltverträglichkeitsprüfung (UVPV); 10
-e) der Verordnung über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV); 11
-f) der technischen Verordnung über die Abfälle (TVA); 12
-g) der Verordnung über den Verkehr mit Abfällen (VeVA); 13
-h) der Verordnung über die Rückgabe, Rücknahme und Entsorgung elektrischer
-und elektronischer Geräte (VREG); 14
+a) der Luftreinhalte-Verordnung (LRV); 9
+b) der Lärmschutz-Verordnung (LSV); 10
+c) der Verordnung über Belastungen des Bodens (VBBo); 11
+d) der Verordnung über die Umweltverträglichkeitsprüfung (UVPV); 12
+e) der Verordnung über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV); 13
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 1
 
 711.111
-i)
-j)
-
-der Verordnung über Getränkeverpackungen (VGV); 15
-der Verordnung über die Sanierung belasteter Standorte (Altlastenverordnung, AltlV); 16
-k) der Verordnung über die Abgabe zur Sanierung von Altlasten (VASA); 17
-l) der Verordnung über den Schutz vor nichtionisierender Strahlung (NISV); 18
+f) der Verordnung über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA); 14
+g) der Verordnung über den Verkehr mit Abfällen (VeVA); 15
+h) der Verordnung über die Rückgabe, Rücknahme und Entsorgung elektrischer
+und elektronischer Geräte (VREG); 16
+i) der Verordnung über Getränkeverpackungen (VGV); 17
+j) der Verordnung über die Sanierung von belasteten Standorten (AltlastenVerordnung, AltlV);
+k) der Verordnung über die Abgabe zur Sanierung von Altlasten (VASA); 18
+l) der Verordnung über den Schutz vor nichtionisierender Strahlung (NISV); 19
 m) der Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen
-(Chemikalienverordnung, ChemV); 19
-n) der Verordnung über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV); 20
-o) der Verordnung über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV); 21
-p) der Verordnung über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP); 22
+(Chemikalienverordnung, ChemV); 20
+n) der Verordnung über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV); 21
+o) der Verordnung über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV); 22
+p) der Verordnung über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP); 23
 q) der Verordnung zur Reduktion von Risiken beim Umgang mit bestimmten
-besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV); 23
-r) der Verordnung über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV); 24
+besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV); 24
+r) der Verordnung über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV); 25
 s) der Verordnung über das Inverkehrbringen von Düngern (Dünger-Verordnung,
-DüV). 25
+DüV); 26
+t) der Verordnung über den Schutz vor Störfällen (Störfallverordnung, StFV). 27
 2
 Es fördert die Zusammenarbeit mit der Wirtschaft und kann in Absprache mit
 den betroffenen Departementen Branchenvereinbarungen abschliessen (Art. 41a
 USG).
 3
 Es gibt die Kontrollausweise ab (§ 34 EGzUSG).
-§ 4 26
+§ 4 28
 
 4. Umweltschutzfachstelle
 
@@ -104,12 +112,29 @@ EGzUSG).
 In dringenden Fällen kann es zu Lasten der Verursacher oder der gesetzlich zuständigen Körperschaften die unaufschiebbaren Sofortmassnahmen anordnen.
 1
 
-§ 5 27
+§ 5 29
 
 5. Kantonspolizei
 
 Die Kantonspolizei erfüllt die umweltschutzpolizeilichen Aufgaben im Sinne der
 Polizeigesetzgebung.
+
+2
+
+711.111
+§ 5a 30
+
+5a. Laboratorium der Urkantone
+
+Das Laboratorium der Urkantone erfüllt die umweltschutzpolizeilichen Aufgaben gemäss dem Konkordat betreffend das Laboratorium der Urkantone vom 14.
+September 1999 31 und der kantonalen Gesetzgebung.
+2
+Gegen Verfügungen des Kantonschemikers kann innert 20 Tagen ab Zustellung
+beim Kantonschemiker Einsprache erhoben werden.
+3
+Im Übrigen sind für das Einsprache- und Beschwerdeverfahren die Bestimmungen des Verwaltungsrechtspflegegesetzes 32 anwendbar.
+1
+
 §6
 
 6. Umweltschutzbeauftragte der Gemeinden
@@ -118,21 +143,15 @@ Jede Gemeinde bezeichnet einen Umweltschutzbeauftragten.
 Der Umweltschutzbeauftragte informiert und berät die Bevölkerung sowie
 Behörden und Amtsstellen der Gemeinde über die Belange des Umwelt- und
 Gewässerschutzes.
-
-1
-2
-
-2
-
-711.111
+3
 Er stellt sicher, dass die Umwelt- und Gewässerschutzvorschriften auf kommunaler Ebene eingehalten werden, indem er Kontrollen vornimmt. Bei unmittelbar
 drohenden oder bereits eingetretenen Umweltverschmutzungen kann er die
 notwendigen und unaufschiebbaren Massnahmen anordnen, wenn der Pflichtige
 dazu nicht im Stande oder nicht willens ist. Die nachträgliche Genehmigung
 dieser Massnahmen und die Anordnung weiter gehender Massnahmen obliegen
 dem Gemeinderat.
-
-3
+1
+2
 
 §7
 
@@ -166,9 +185,16 @@ und persönliche Kontrollausweise (§ 34 EGzUSG).
 2
 Die Polizeiorgane weisen sich mit ihrem Polizeiausweis aus, welcher diesem
 Kontrollausweis gleichgestellt ist.
-3
-Für Kontrollen und Zutritt zu Anlagen haben die Zutrittsberechtigten den Kontrollausweis vorzuweisen.
 1
+
+SRSZ 1.2.2018
+
+3
+
+711.111
+Für Kontrollen und Zutritt zu Anlagen haben die Zutrittsberechtigten den Kontrollausweis vorzuweisen.
+
+3
 
 § 10
 
@@ -178,12 +204,6 @@ Die Vollzugsstellen der kantonalen Verwaltung sowie der kommunalen Behörden
 sind zur Weitergabe von Akten sowie Anzeigen und Strafentscheiden an andere
 Amtsstellen und Behörden berechtigt, soweit sie für deren Vollzugsaufgaben
 erforderlich sind.
-
-SRSZ 1.1.2015
-
-3
-
-711.111
 II. Luft
 
 A. Zuständigkeiten
@@ -197,17 +217,17 @@ Vorschriften.
 1
 2
 
-§ 12 28
+§ 12 33
 
 2. Amt für Umweltschutz
 
 1
 Das Amt für Umweltschutz vollzieht die Luftreinhalte-Verordnung bei
 a) Bauten und Anlagen, die dem Arbeitsgesetz unterstehen;
-b) Anlagen mit einer Feuerungsleistung über 350 kW, die mit Heizöl «extra
-leicht» oder Gas betrieben werden;
-c) Anlagen mit einer Feuerungswärmeleistung von über 70 kW, die mit Holz
-oder Kohle betrieben werden;
+b) Anlagen mit einer Feuerungswärmeleistung über 1000 kW, die mit Heizöl
+«extra leicht» oder Gas betrieben werden;
+c) Anlagen mit einer Feuerungswärmeleistung über 70 kW, die mit Holz oder
+Kohle betrieben werden.
 2
 Es erfüllt diese Vollzugsaufgaben insbesondere, indem es:
 a) die vorsorglichen Emissionsbegrenzungen bei neuen (Art. 3 LRV) und bestehenden Betrieben (Art. 7 LRV) überwacht;
@@ -227,6 +247,10 @@ LRV in Kleinanlagen mit einer Feuerungswärmeleistung von mehr als
 Das Amt für Umweltschutz überwacht die Schadstoffbelastung der Luft, indem
 es:
 a) für den Aufbau und Betrieb eines Immissionsmessnetzes besorgt ist;
+
+4
+
+711.111
 b) Immissionsüberwachungen nach Art. 29 LRV verlangt;
 c) die Resultate der ermittelten Immissionen (Art. 27 bis 29 LRV) publiziert
 und im Sinne von Art. 30 LRV beurteilt;
@@ -234,17 +258,12 @@ d) einen Emissionskataster erarbeitet (Art. 32 Abs. 1 LRV);
 e) mit Zustimmung des Amtes für Wald und Naturgefahren oder des Amtes für
 Landwirtschaft im Einzelfall Bewilligungen gemäss § 24 Abs. 2 dieser Verordnung erteilt;
 f) Einschränkungen oder Verbote gemäss § 24 Abs. 4 dieser Verordnung ausspricht.
-
 4
-
-711.111
 Im Falle von übermässigen Immissionen arbeitet das Amt für Umweltschutz
 den Massnahmenplan aus (Art. 32 Abs. 1 LRV).
 5
 Es unterstützt den Bund beim Vollzug der Verordnung über die Lenkungsabgabe auf flüchtigen organischen Verbindungen.
-4
-
-§ 13 29
+§ 13 34
 
 3. Amt für Landwirtschaft
 
@@ -258,7 +277,7 @@ bestehenden Betrieben (Art. 8 LRV) und erlässt verschärfte Emissionsbegrenzung
 Es verfügt gestützt auf den Massnahmenplan die zur Verhinderung oder Beseitigung übermässiger Immissionen gemäss Art. 33 LRV notwendigen Massnahmen.
 1
 
-§ 14 30
+§ 14 35
 
 4. Baudepartement
 
@@ -273,35 +292,34 @@ Bei Verkehrsanlagen im Zuständigkeitsbereich der Bezirke und Gemeinden
 überwacht es den Vollzug der Luftreinhalte-Verordnung.
 1
 
-§ 15 31
-§ 16 32
-§ 17
+§ 15 36
+§ 16 37
+§ 17 38
 
 7. Gemeinden
 a) Feuerungskontrolle: Aufgaben
 
 Die Gemeinden sind für die Kontrolle der folgenden Feuerungsanlagen zuständig:
-a) Anlagen bis zu einer Feuerungswärmeleistung von 350 kW, die mit Heizöl
-«extra leicht» und Gas betrieben werden.
-b) Anlagen bis zu einer Feuerungswärmeleistung von 70 kW, die mit Holz,
-Kohle usw. betrieben werden.
-2
-Sie führen dazu einen Kataster der Öl-, Gas- und Holzfeuerungen und wählen
-einen geeigneten, ausgewiesenen Fachmann zum amtlichen Feuerungskontrolleur. Sie können Dritte mit der Katasterführung und der Administration der
-Routinemessungen beauftragen.
+
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 5
 
 711.111
+a) Anlagen bis zu einer Feuerungswärmeleistung von 1000 kW, die mit Heizöl
+«extra leicht» oder Gas betrieben werden;
+b) Anlagen bis zu einer Feuerungswärmeleistung von 70 kW, die mit Holz oder
+Kohle betrieben werden.
+2
+Sie führen dazu einen Kataster der Öl-, Gas- und Holzfeuerungen und wählen
+einen geeigneten, ausgewiesenen Fachmann zum amtlichen Feuerungskontrolleur. Sie können Dritte mit der Katasterführung und der Administration der
+Routinemessungen beauftragen.
+3
 Die Gemeinden stellen im Rahmen der Feuerungskontrolle und des Bewilligungsverfahrens bei Neuanlagen, Umbauten und Sanierungen sicher, dass nur
 typengeprüfte Feuerungsanlagen gemäss Art. 20 LRV installiert werden.
-
-3
-
-§ 18 33
+§ 18 39
 
 Zulassung zur Kontrolle
 
@@ -331,6 +349,7 @@ Die Einzelheiten regelt das Amt für Umweltschutz.
 
 b) Betriebe, Bauten und Anlagen
 
+1
 Bei allen Betrieben, Bauten und Anlagen, für die keine besondere Zuständigkeit besteht, ist der Gemeinderat für den Vollzug der Luftreinhalte-Verordnung
 zuständig.
 2
@@ -342,24 +361,20 @@ LRV anordnet;
 d) Erleichterungen nach Art. 11 LRV gewährt;
 e) die vorschriftsgemässe Ableitung der Emissionen nach Art. 6 und 7 LRV
 kontrolliert;
+
+6
+
+711.111
 f) Emissionsmessungen und Kontrollen nach Art. 13 LRV anordnet und die
 Resultate nach Art. 15 LRV beurteilt;
 g) Immissionsprognosen im Sinne von Art. 28 LRV oder eine Immissionsüberwachung nach Art. 29 LRV anordnen kann.
-1
-
-§ 21 34
+§ 21 40
 
 c) Abfallverbrennung in Kleinanlagen
 
 Die Gemeinden überwachen:
 a) das Verbot der Abfallverbrennung in den unter § 17 genannten Kleinanlagen
 gemäss Anhang 2 Ziffer 718 und 728 zur LRV;
-
-1
-
-6
-
-711.111
 b) das Verbot der Abfallverbrennung ausserhalb von Anlagen gemäss Art. 30c
 USG, Art. 26b LRV und § 24 dieser Verordnung.
 2
@@ -368,6 +383,8 @@ Bei Beanstandungen oder Verdacht kontrollieren sie die entsprechenden Anlagen. N
 Die Betreiber der Anlagen haften bei begründetem Verdacht für die Kosten der
 Untersuchung und Kontrolle. Die Gemeinde kann beim Strafrichter zusätzlich
 die Einziehung der eingesparten Entsorgungskosten beantragen.
+1
+
 § 22
 
 d) Verkehrs- und Parkierungsanlagen
@@ -391,10 +408,11 @@ Die Eigentümer oder Betriebsinhaber von bestehenden Anlagen, die Luftverunreini
 gemäss Art. 12 LRV abzugeben.
 1
 
-§ 24 35
+§ 24 41
 
 2. Verbrennen ausserhalb von Anlagen
 
+1
 Ausserhalb der Wohngebiete dürfen natürliche Wald-, Feld- und Gartenabfälle
 ausserhalb von Anlagen verbrannt werden, wenn sie so trocken sind, dass dabei
 nur wenig Rauch entsteht (Art. 26b Abs. 1, 3 LRV).
@@ -402,13 +420,18 @@ nur wenig Rauch entsteht (Art. 26b Abs. 1, 3 LRV).
 Im Einzelfall kann das Verbrennen von nicht ausreichend trockenen Wald-,
 Feld- und Gartenabfällen bewilligt werden, wenn ein überwiegendes Interesse
 besteht und keine übermässigen Immissionen entstehen (Art. 26b Abs. 2 LRV).
-3
+
+SRSZ 1.2.2018
+
+7
+
+711.111
 Innerhalb von Wohngebieten ist das Abbrennen von Feuern, die Teil eines
 Brauchtums sind, im Sinne von Abs. 1 gestattet (Art. 26b Abs. 3 LRV).
 4
 Das Verbrennen von Wald-, Feld- und Gartenabfällen kann für bestimmte Gebiete oder Zeiten weiter eingeschränkt oder verboten werden, wenn übermässige
 Immissionen zu erwarten sind (Art. 26b Abs. 3 LRV).
-1
+3
 
 § 25
 
@@ -416,12 +439,7 @@ Immissionen zu erwarten sind (Art. 26b Abs. 3 LRV).
 
 Bei übermässigen gas-, dampf- oder partikelförmigen Immissionen sowie Geruchsimmissionen führt die gemäss §§ 12, 13, 14 oder 17 zuständige Behörde
 die Erhebung gemäss Art. 2 Abs. 5 Bst. b LRV durch.
-SRSZ 1.1.2015
-
-7
-
-711.111
-§ 25a 36
+§ 25a 42
 
 4. Luftreinhaltung auf Baustellen
 
@@ -436,20 +454,20 @@ A. Organisation und Zuständigkeit
 1. Regierungsrat
 a) Raumplanung
 
+1
 Der Regierungsrat koordiniert wichtige raumwirksame Lärmschutzmassnahmen
 im Rahmen der Richtplanung.
 2
 Er genehmigt die kommunalen Nutzungspläne mit den Empfindlichkeitsstufen.
-1
 
-§ 27 37
+§ 27 43
 
 b) Strassen
 
 Beim Neubau und bei bedeutenden Ausbauten von Hauptstrassen prüft der
 Regierungsrat die Einhaltung der Vorschriften der Lärmschutz-Verordnung im
 Projektbeschluss.
-§ 28 38
+§ 28 44
 
 2. Amt für Umweltschutz
 a) Ortsfeste Anlagen
@@ -464,10 +482,15 @@ beurteilt (Art. 36 LSV);
 b) vorsorgliche Emissionsbegrenzungen im Sinne von Art. 7 Abs. 1 LSV sowie
 von Art. 8 LSV verfügt;
 c) Erleichterungen gemäss Art. 7 Abs. 2 LSV gewährt;
-e) Schallschutzmassnahmen bei lärmbelasteten Gebäuden im Sinne von
+1
+
+8
+
+711.111
+d) Schallschutzmassnahmen bei lärmbelasteten Gebäuden im Sinne von
 Art. 10 LSV anordnet;
-f) die Bewilligung verweigert, wenn die Lärmschutzvorschriften nicht eingehalten werden können;
-g) die Einhaltung und Wirksamkeit der angeordneten Massnahmen spätestens
+e) die Bewilligung verweigert, wenn die Lärmschutzvorschriften nicht eingehalten werden können;
+f) die Einhaltung und Wirksamkeit der angeordneten Massnahmen spätestens
 ein Jahr nach Inbetriebnahme kontrolliert (Art. 12 LSV).
 3
 Bei bestehenden Anlagen erfüllt es diese Aufgaben namentlich, indem es:
@@ -475,17 +498,12 @@ a) prüft, ob die Belastungsgrenzwerte in der Umgebung bestehender Anlagen
 überschritten werden (Art. 36 LSV);
 b) die Sanierungspflicht feststellt und die erforderlichen Massnahmen anordnet
 (Art. 13 und 17 LSV);
-1
-
-8
-
-711.111
 c) Erleichterungen im Sinne von Art. 14 LSV gewährt;
 d) Schallschutzmassnahmen bei lärmbelasteten Gebäuden im Sinne von
 Art. 15 LSV anordnet;
 e) die Einhaltung und Wirksamkeit der angeordneten Sanierungs- und Schallschutzmassnahmen spätestens ein Jahr nach der Durchführung kontrolliert
 (Art. 18 LSV).
-§ 29 39
+§ 29 45
 
 b) Bewegliche Geräte und Maschinen
 
@@ -493,20 +511,18 @@ Bei beweglichen Geräten und Maschinen, die in und um Betriebe, die dem
 Arbeitsgesetz unterstehen, verwendet werden und nicht Bauzwecken dienen,
 obliegt der Vollzug der Lärmschutz-Verordnung dem Amt für Umweltschutz (Art.
 3 und 4 LSV).
-§ 29a 40
+§ 29a 46
 
 c) Weitere Aufgaben
 
-Das Amt für Umweltschutz sammelt die von Behörden und Amtsstellen getroffenen Erhebungen über die Lärmbelastung und ergänzt diese soweit erforderlich. Es informiert das BAFU über den Stand der Sanierungen und Schallschutzmassnahmen gemäss Art. 20 LSV.
+Das Amt für Umweltschutz stimmt der Erteilung von Baubewilligungen in
+lärmbelasteten Gebieten im Sinne von Art. 31 Abs. 2 LSV zu.
 2
-Es stimmt der Erteilung von Baubewilligungen in lärmbelasteten Gebieten im
-Sinne von Art. 31 Abs. 2 LSV zu.
-3
-Bevor Vollzugsbehörden Erleichterungen nach Art. 4 Abs. 3, 7 Abs. 2 , 14 und
+Bevor Vollzugsbehörden Erleichterungen nach Art. 4 Abs. 3, 7 Abs. 2, 14 und
 32 Abs. 3 LSV gewähren, hören sie das Amt für Umweltschutz an.
 1
 
-§ 29b 41
+§ 29b 47
 
 d) Raumplanung
 
@@ -515,44 +531,44 @@ a) die Zuweisung der Empfindlichkeitsstufen in den kantonalen und kommunalen Nut
 b) die Einhaltung der Vorschriften der Lärmschutz-Verordnung bei kantonalen
 Nutzungsplänen für Hauptstrassen;
 c) die ausnahmsweise Erschliessung für kleine Teile von Bauzonen im Sinne
-von Art. 30 letzter Satz LSV.
-§ 30 42
+von Art. 30 letzter Satz LSV;
+d) das Vorgehen in Bezug auf die Massnahmen zur Einhaltung der Planungswerte bei der Ausscheidung neuer Bauzonen und neuer Zonen mit erhöhtem
+Lärmschutzbedürfnis (Art. 29 LSV).
+§ 30 48
 
 3. Amt für Landwirtschaft
 
 Das Amt für Landwirtschaft vollzieht die Lärmschutz-Verordnung bei landwirtschaftlichen Bauten und Anlagen.
-§ 31 43
+SRSZ 1.2.2018
+
+9
+
+711.111
+§ 31 49
 
 4. Tiefbauamt
 a) Aufsicht, Koordination
 
 1
 Die Aufsicht über den Vollzug der Lärmschutz-Verordnung im Bereich von
-Strassen und anderen staatlichen Anlagen obliegt dem Tiefbauamt.
+Strassen obliegt dem Tiefbauamt.
 2
 Es sorgt für die Koordination zwischen Kanton, Bezirken und Gemeinden,
-indem es
-
-SRSZ 1.1.2015
-
-9
-
-711.111
+indem es:
 a) die Ermittlung von Aussenlärmimmissionen im Auswirkungsbereich von
-Anlagen verschiedener Träger leitet (Art. 36 LSV);
+verschiedenen Strassen leitet (Art. 36 LSV);
 b) die Beitragsgesuche der Bezirke und Gemeinden sammelt, welche in die
 Programmvereinbarungen mit dem Bund aufgenommen werden sollen
 (Art. 21 LSV) und das Gesuch gemäss Art. 22 LSV dem Bund einreicht;
 c) die Höhe der Beiträge mit dem Bundesamt aushandelt (Art. 24 Abs. 3 LSV);
 d) mit den Bezirken und Gemeinden die Bundesbeiträge abrechnet.
 3
-Das Tiefbauamt besorgt den Verkehr mit den Bundesbehörden, indem es
-a) dem Bundesamt für Umwelt jährlich Bericht erstattet über die Verwendung
-der Beiträge (Art. 26 LSV);
-b) dem Bundesamt für Strassenbau Kostenüberschreitungen meldet und diese
-begründet (Art. 27 LSV);
-c) die Abrechnung beim Bundesamt für Strassenbau einreicht (Art. 28 LSV).
-§ 32 44
+Das Tiefbauamt besorgt den Verkehr mit den Bundesbehörden, indem es:
+a) dem BAFU jährlich Bericht über die Verwendung der Beiträge erstattet (Art.
+26 LSV);
+b) dem BAFU jährlich die Unterlagen gemäss Art. 20 LSV einreicht.
+
+§ 32 50
 
 b) Strassenbau
 
@@ -561,32 +577,29 @@ Beim Neubau und bei der Änderung von Hauptstrassen vollzieht das Tiefbauamt die
 a) die zu erwartenden Lärmbelastungen ermittelt (Art. 36 LSV);
 b) die Auswirkungen durch die Mehrbelastung anderer Verkehrsanlagen in
 Zusammenarbeit mit den zuständigen Stellen prüft (Art. 9 LSV);
-c) Emissionsbegrenzungen (Art. 7, 8 und 10 LSV) zusammen mit dem
-Bauprojekt über das Baudepartement dem Regierungsrat beantragen
-lässt;
+c) Emissionsbegrenzungen (Art. 7, 8 und 10 LSV) zusammen mit dem Bauprojekt über das Baudepartement dem Regierungsrat beantragen lässt;
 d) Schallschutzmassnahmen an bestehenden Gebäuden anordnet (Art. 10
 LSV);
 e) die Einhaltung und Wirksamkeit der angeordneten Massnahmen spätestens
 ein Jahr nach der Inbetriebnahme kontrolliert (Art. 12 LSV).
 2
-Bei bestehenden Hauptstrassen erfüllt es diese Aufgabe namentlich, indem es
+Bei bestehenden Hauptstrassen erfüllt es diese Aufgabe namentlich, indem es:
 a) die Lärmkataster erstellt (Art. 37 LSV);
-b) …
-c) die erforderlichen Sanierungen anordnet (Art. 13 LSV);
-d) Erleichterungen im Sinne von Art. 14 LSV gewährt und die erforderlichen
-Schallschutzmassnahmen anordnet (Art. 15 LSV);
-e) die Einhaltung und Wirksamkeit der angeordneten Sanierungs- und Schallschutzmassnahmen spätestens ein Jahr nach der Durchführung kontrolliert
+b) die erforderlichen Sanierungen anordnet (Art. 13 LSV);
+c) nach Anhörung des Amtes für Umweltschutz Erleichterungen im Sinne von
+Art. 14 LSV gewährt und die erforderlichen Schallschutzmassnahmen anordnet (Art. 15 LSV);
+d) die Einhaltung und Wirksamkeit der angeordneten Sanierungs- und Schallschutzmassnahmen spätestens ein Jahr nach der Durchführung kontrolliert
 (Art. 18 LSV).
 3
 Während dem Bau von Hauptstrassen trifft es Massnahmen zur Vermeidung
-und Begrenzung des Baulärms. Die Baulärm-Richtlinie des BUWAL vom 2. Februar 2000 ist verbindlich.
+und Begrenzung des Baulärms. Die Baulärm-Richtlinie des BAFU ist verbindlich.
 
-§ 33 45
-§ 34 46
+§ 33 51
 
 10
 
 711.111
+§ 34 52
 § 35
 
 6. Gemeinden
@@ -630,7 +643,7 @@ e) die Einhaltung und Wirksamkeit der angeordneten Sanierungs- und Schallschutzm
 (Art. 18 LSV).
 1
 
-§ 37 47
+§ 37 53
 
 c) Strassen
 
@@ -640,7 +653,7 @@ b) die Auswirkungen durch die Mehrbelastung anderer Verkehrsanlagen in
 Zusammenarbeit mit den zuständigen Stellen prüft (Art. 9 LSV);
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 11
 
@@ -678,7 +691,7 @@ c) Erleichterungen gemäss Art. 32 Abs. 3 LSV gewährt;
 d) nach Abschluss der Bauarbeiten kontrolliert, ob die Schallschutzmassnahmen die gestellten Anforderungen erfüllen (Art. 35 LSV).
 1
 
-§ 40 48
+§ 40 54
 
 f) Bewegliche Geräte und Maschinen
 
@@ -689,8 +702,7 @@ Vollzug der Lärmschutz-Verordnung zuständig (Art. 3 und 4 LSV).
 Er kontrolliert, ob nur typengeprüfte und gekennzeichnete bewegliche Geräte
 und Maschinen verwendet werden.
 3
-Für den Lärmschutz auf Baustellen ist die Baulärm-Richtlinie des BAFU vom
-24. März 2006 verbindlich.
+Für den Lärmschutz auf Baustellen ist die Baulärm-Richtlinie des BAFU verbindlich.
 1
 
 § 41
@@ -712,16 +724,16 @@ B. Verfahren
 
 Lärmprognose
 
+1
 Wer eine ortsfeste Anlage neu errichten oder eine bestehende ändern will, die
 Lärmimmissionen verursacht, hat zusammen mit dem Baugesuch der zuständigen Vollzugsbehörde eine Lärmprognose gemäss Art. 36 LSV abzugeben.
 2
 Die Eigentümer oder Betriebsinhaber von bestehenden Anlagen, die Lärmimmissionen verursachen, sind verpflichtet, der Vollzugsbehörde innerhalb von 60
 Tagen nach erfolgter schriftlicher Aufforderung eine Lärmprognose gemäss
 Art. 36 LSV abzugeben.
-1
 
-IV. Schadstoffe im Boden
-§ 43 49
+IV. Belastungen des Bodens 55
+§ 43 56
 
 Amt für Umweltschutz
 
@@ -740,7 +752,7 @@ USG und Art. 8 bis 10 VBBo).
 V. Umweltverträglichkeitsprüfung (UVP)
 
 A. Zuständigkeit
-§ 44 50
+§ 44 57
 
 Zuständige Behörde
 
@@ -752,7 +764,7 @@ a) nach Anhörung des Amtes für Umweltschutz der Entscheid, ob bei der Errichtu
 (Art. 1 und 2 UVP);
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 13
 
@@ -775,7 +787,7 @@ kantonaler Umweltschutzfachstelle direkt dem Amt für Umweltschutz oder
 einem Dritten übertragen (Art. 14 Abs. 3 UVPV).
 
 B. Verfahren
-§ 45 51
+§ 45 58
 
 1. Massgebliches Verfahren
 
@@ -784,37 +796,40 @@ Absätze 2 und 3 dieser Bestimmung.
 2
 Wird für die Errichtung oder Änderung einer Anlage ein kantonaler Nutzungsplan, eine projektbezogene Einzonung oder ein Gestaltungsplan erlassen, so gilt
 das entsprechende Erlassverfahren als massgebliches Verfahren, soweit es eine
-umfassende Überprüfung ermöglicht. Davon ausgenommen ist das Planungsverfahren für öffentliche Strassen gemäss dem Strassengesetz. 52
+umfassende Überprüfung ermöglicht. Davon ausgenommen ist das Planungsverfahren für öffentliche Strassen gemäss dem Strassengesetz. 59
 3
 Ist für die Errichtung oder Änderung einer Anlage ausserhalb der Bauzone eine
-Raumplanungsbewilligung nach § 76 des Planungs- und Baugesetzes 53 erforderlich, so gilt diese, an Stelle der Baubewilligung, als massgebliches Verfahren.
+Raumplanungsbewilligung nach § 76 des Planungs- und Baugesetzes 60 erforderlich, so gilt diese, an Stelle der Baubewilligung, als massgebliches Verfahren.
 Ausgenommen sind Anlagen, für die der Anhang das Konzessionsverfahren als
 massgebliches Verfahren bestimmt.
 1
 
-§ 46 54
+§ 46 61
 
 2. Voruntersuchung und Pflichtenheft
 
 1
-Der Gesuchsteller fasst in einer Voruntersuchung die voraussichtlichen Auswirkungen seiner Anlage zusammen (Art. 8 UVPV) und ergänzt sie nötigenfalls mit
-einem Pflichtenheft für den Bericht.
+Der Gesuchsteller fasst in einer Voruntersuchung die voraussichtlichen Auswirkungen seiner Anlage zusammen (Art. 8a UVPV) und ergänzt sie mit einem
+Pflichtenheft für den Bericht (Art. 8 UVPV).
 2
-Das Amt für Umweltschutz nimmt zu Voruntersuchung und Pflichtenheft in der
-Regel innert zwei Monaten Stellung.
+Gemäss Art. 8a UVPV gelten Voruntersuchungen als Bericht, wenn darin die
+Auswirkungen des Vorhabens auf die Umwelt und die Umweltschutzmassnahmen abschliessend ermittelt und dargestellt werden. In diesen Fällen kann auf
+die Erarbeitung eines Pflichtenhefts verzichtet werden.
 3
-Bei mehrstufigen UVP-Verfahren sind im jeweiligen Pflichtenheft die für die
-1. oder 2. Stufe zu treffenden Untersuchungen festzulegen.
+Das Amt für Umweltschutz nimmt zu Voruntersuchungen und Pflichtenheft in
+der Regel innert zwei Monate Stellung.
+4
+Bei mehrstufigen UVP-Verfahren sind im jeweiligen Pflichtenheft die für die 1.
+und 2. Stufe zu treffenden Untersuchungen festzulegen.
 
 14
 
 711.111
-§ 47 55
+§ 47 62
 
 3. Umweltverträglichkeitsbericht
 
-Der Gesuchsteller erarbeitet gestützt auf die Voruntersuchung, das Pflichtenheft und die Stellungnahme des Amtes für Umweltschutz den Umweltverträglichkeitsbericht (Art. 9 UVPV). Für diesen Bericht sind die Richtlinien aller
-Umweltschutzfachstellen und die Weisungen des Amtes für Umweltschutz massgebend.
+Der Gesuchsteller erarbeitet gestützt auf die Voruntersuchung, das Pflichtenheft und die Stellungnahme des Amtes für Umweltschutz den Umweltverträglichkeitsbericht (Art. 9 UVPV). Für diesen Bericht sind die Richtlinien der Umweltschutzfachstellen und die Weisungen des Amtes für Umweltschutz massgebend.
 2
 Er reicht den Bericht der zuständigen Behörde ein und diese leitet ihn an das
 Amt für Umweltschutz weiter. Dieses überprüft ihn auf Vollständigkeit. Stellt es
@@ -840,11 +855,10 @@ Die zuständige Behörde leitet Einsprachen, die gegen das Projekt eingereicht
 werden, und Eingaben zum Umweltverträglichkeitsbericht dem Amt für Umweltschutz zur Kenntnisnahme zu.
 1
 
-§ 49 56
+§ 49 63
 
 5. Beurteilung der Umweltverträglichkeit
 
-1
 Das Amt für Umweltschutz koordiniert die Beurteilung des Umweltverträglichkeitsberichtes durch die kantonalen Amtsstellen und die Standortgemeinde.
 2
 Sind kantonale Amtsstellen oder andere Behörden für besondere Bewilligungen
@@ -856,6 +870,7 @@ Zustellung der Einsprachen gegen das Projekt sowie der Eingaben zum Umweltvertr�
 zuständigen Behörde unter Beilage der eingegangenen Stellungnahmen seine
 Beurteilung zu; wenn nötig beantragt es Auflagen und Bedingungen (Art. 13
 Abs. 4 UVPV).
+1
 
 § 50
 
@@ -865,7 +880,7 @@ Abs. 4 UVPV).
 Verordnung. Die wesentlichen Änderungen des Projektes sowie die ergänzenden
 Abklärungen werden erneut öffentlich zugänglich gemacht.
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 15
 
@@ -902,7 +917,7 @@ Subventionierung daran gebunden, sofern sich die Voraussetzungen für die
 Beurteilung in der Zwischenzeit nicht geändert haben.
 1
 
-§ 53 57
+§ 53 64
 
 9. Kantonale Aufgabe bei Bundes-UVP und Anhörung des BAFU
 
@@ -915,60 +930,58 @@ UVPV).
 1
 
 VI. Störfälle und Katastrophenschutz
-§ 54 58
+§ 54 65
 
-1. Sicherheitsdepartement
+1. Amt für Umweltschutz
 
-Das Sicherheitsdepartement übt die Aufsicht über den Vollzug der Störfallverordnung aus.
+Das Amt für Umweltschutz vollzieht die Störfallverordnung, soweit nach dieser
+Verordnung nicht eine andere Behörde zuständig ist.
 2
-Ihm obliegen:
-a) die Anordnung von Risikoermittlungen (Art. 6 Abs. 4 StFV);
-b) die Anordnung zusätzlicher Sicherheitsmassnahmen (Art. 8 Abs. 1 StFV);
-c) die Koordination der Dienste für den Katastrophenschutz.
+Das Amt:
+a) koordiniert den Vollzug der Störfallverordnung innerhalb des Kantons;
+b) unterstellt weitere Betriebe, Verkehrswege oder Rohrleitungen unter die
+Störfallverordnung (Art. 1 Abs. 3 StFV);
 1
 
 16
 
 711.111
-§ 55 59
+c) kontrolliert die Sicherheitsmassnahmen zur Reduktion von Gefahrenpotentialen und Risiken bei Betrieben, Verkehrswegen und Rohrleitungen (Art. 3 und
+8b sowie Anhang 2 StFV);
+d) kontrolliert die Einreichung und Nachführung der Kurzberichte bei Betrieben, Verkehrswegen und Rohrleitungen (Art. 5 StFV);
+e) beurteilt und überprüft die Kurzberichte und die Risikoermittlungen (Art. 6
+und 7 StFV);
+f) ordnet Risikoermittlungen an (Art. 6 Abs. 4 StFV);
+g) stellt Anträge für Massnahmen zuhanden anderer Gemeinwesen (Art. 8 Abs.
+2 StFV);
+h) ordnet zusätzliche Sicherheitsmassnahmen an (Art. 8 Abs. 1 StFV);
+i) kontrolliert die Einreichung der Berichte über Störfälle und wertet diese aus
+(Art. 11 StFV);
+j) sorgt für die Koordination zwischen Störfallvorsorge und Raumplanung (Art.
+11a Abs. 2 StFV);
+k) koordiniert die Kontrollen von Betrieben und Verkehrswegen (Art. 15 StFV);
+l) erstellt den Kataster der Gefahrenpotentiale und Risiken, führt diesen nach
+und informiert das BAFU (Art. 16 und 17 StFV).
+§ 55 66
 
 2. Amt für Militär, Feuer- und Zivilschutz
 
-1
-Soweit nach dieser Verordnung nicht eine andere Behörde zuständig ist, vollzieht das Amt für Militär, Feuer- und Zivilschutz die Störfallverordnung.
-2
-Es erfüllt diese Aufgabe, indem es
-a) weitere Betriebe und Verkehrswege unter die StFV unterstellt (Art. 1 Abs. 3
+Das Amt für Militär, Feuer- und Zivilschutz:
+a) koordiniert die Ereignisdienste mit der Einsatzplanung der Inhaber (Art. 14
 StFV);
-b) das Bundesamt informiert (Art. 16, 17 StFV);
-c) die allgemeinen und besondern Sicherheitsmassnahmen zur Reduktion von
-Gefahrenpotentialen und Risiken kontrolliert (Art. 3, 4 und Art. 8 sowie Anhang 2 StFV);
-d) den Kataster der Gefahrenpotentiale und Risiken erstellt und nachführt;
-e) die Einreichung und Nachführung der Kurzberichte kontrolliert (Art. 5 und
-25 StFV);
-f) die Kurzberichte und die Risikoermittlung beurteilt und überprüft (Art. 6
-und 7 StFV);
-g) Anträge für Massnahmen zuhanden anderer Gemeinwesen stellt (Art. 8
-Abs. 2 StFV);
-h) die Zusammenfassung der Risikoermittlung sowie des Kontrollberichtes
-bekannt gibt (Art. 9 StFV);
-i) die Meldungen der Transportunternehmen entgegennimmt und kontrolliert
-(Art. 10 Abs. 2 StFV);
-j) die Einreichung der Berichte über Störfälle kontrolliert und diese auswertet
-(Art. 11 StFV);
-k) die Ereignisdienste mit der Einsatzplanung der Inhaber sowie die Betriebskontrollen koordiniert (Art. 14 und 15 StFV).
-
+b) erstellt die Einsatzpläne für stationäre Betriebe, Verkehrswege und Rohrleitungen, welche der Störfallverordnung unterstehen, sowie für weitere Betriebe mit gefährlichen Stoffen nach Absprache mit dem Amt für Umweltschutz;
+c) stellt die Rekrutierung der Chemiefachberater sowie deren regelmässige Fortund Weiterbildung sicher.
 § 56
 
 3. Kantonspolizei
 
+1
 Die Kantonspolizei ist Meldestelle im Sinne von Art. 12 StFV und Art. 10 Abs.
 2 USG.
 2
 Sie informiert und alarmiert die betroffene Bevölkerung innerhalb des Kantons
 sowie gegebenenfalls in den Nachbarkantonen bei Störfällen (Art. 13 StFV). Sie
 koordiniert die Ereignisdienste im Störfall, bis die Einsatzleitung vor Ort sichergestellt ist.
-1
 
 § 57
 
@@ -977,95 +990,95 @@ koordiniert die Ereignisdienste im Störfall, bis die Einsatzleitung vor Ort sic
 Die Gemeinden sind verpflichtet, für das Aufstellen und Einrichten der Sirenen
 zu sorgen.
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 17
 
 711.111
-VII. Abfälle, Sonderabfälle sowie andere kontrollpflichtige Abfälle (ak-Abfälle) 60
+VII. Abfälle, Sonderabfälle sowie andere kontrollpflichtige Abfälle (ak-Abfälle) 67
 
 A. Zuständigkeit und Organisation
-§ 58
+§ 58 68
 
 1. Regierungsrat
 
 Der Regierungsrat erlässt die Abfallplanung (Art. 31 USG; § 8 EGzUSG) und
-legt die Einzugsgebiete für die Abfallanlagen fest (Art. 18 TVA).
+legt die Einzugsgebiete für die Abfallanlagen fest (Art. 4 VVEA).
 2
-Er fördert zusammen mit Gemeinden und Verbänden Massnahmen zur getrennten Sammlung und Verwertung von Siedlungsabfällen (Art. 6 und 7 TVA).
+Er fördert zusammen mit Gemeinden und Verbänden Massnahmen zur getrennten Sammlung und Verwertung von Siedlungsabfällen (Art. 12 und 13 VVEA).
 3
-Er kann Vorschriften über die weiter gehende Trennung von Bauabfällen erlassen (Art. 9 Abs. 2 TVA).
+Er kann Vorschriften über die weiter gehende Trennung von Bauabfällen erlassen (Art. 17 Abs. 3 VVEA).
 1
 
-§ 59 61
+§ 59 69
 
 2. Amt für Umweltschutz
 
 Das Amt für Umweltschutz vollzieht die Vorschriften im Umgang mit Abfällen,
 soweit nicht die Gemeinden oder Inhaber zuständig sind, indem es:
 a) Private und Behörden über die Verminderung, Vermeidung und Verwertung
-von Abfällen informiert (Art. 4 TVA);
+von Abfällen informiert (Art. 7 VVEA);
 b) für die Einhaltung der nötigen fachlichen Ausbildung des Personals von
-Deponien und Abfallanlagen für Siedlungsabfälle sorgt (Art. 5 TVA);
-c) die Verwertung von Abfällen aus Industrie-, Gewerbe und Dienstleistungsbetrieben abklärt und fördert. Es kann diese gemäss Art. 12 TVA zur Verwertung verpflichten;
-d) jährlich ein kantonales Abfallverzeichnis erstellt (Art. 15 TVA);
-e) die Abfallplanung periodisch nachführt(Art. 16 Abs. 1 TVA);
-f) die Verwirklichung der Abfallplanung fördert und koordiniert (Art.16 Abs. 2
-TVA);
-g) Errichtung und Betrieb von Abfallanlagen, Deponien und Zwischenlager
-bewilligt (Art. 21, 25, 27, 37 TVA; Art. 8 VeVA; Art. 13 Abs. 2 EGzUSG);
-h) ein Verzeichnis über die Deponien auf dem Kantonsgebiet führt (Art. 23
-TVA);
+Abfallanlagen für Siedlungsabfälle sorgt (Art. 8 VVEA);
+c) die Verwertung von Abfällen aus Industrie-, Gewerbe- und Dienstleistungsbetrieben abklärt und fördert (Art. 12 VVEA);
+d) jährlich ein kantonales Abfallverzeichnis erstellt (Art. 6 Abs. 1 und 2 VVEA);
+e) die Abfallplanung alle fünf Jahre überprüft und wenn nötig anpasst (Art. 4
+Abs. 3 VVEA);
+f) die Verwirklichung der Abfallplanung fördert und koordiniert (Art. 4 VVEA);
+g) Errichtung und Betrieb von Abfallanlagen bewilligt (Art. 26 bis 30 und 38
+bis 40 VVEA; Art. 8 VeVA; § 13 Abs. 2 EGzUSG);
+h) ein Verzeichnis über die Deponien auf dem Kantonsgebiet führt (Art. 6 Abs.
+3 VVEA);
 i) die Überwachung der Deponien während dem Betrieb und nach Abschluss
-gewährleistet (Art. 28 TVA);
-j) die Behebung von Mängeln anordnet (Art. 29 TVA);
-k) den Betrieb der Kompostierungsanlagen überwacht (Art. 44 und 45 TVA)
-und die notwendigen Massnahmen verfügt;
+gewährleistet (Art. 25 sowie 41 bis 43 VVEA);
+j) die Abfallanlagen kontrolliert und beim Feststellen von Mängeln die Behebung dieser anordnet (Art. 28 VVEA);
+k) den Betrieb der Kompostierungs- und Vergärungsanlagen überwacht und die
+notwendigen Massnahmen verfügt (Art. 33 und 34 VVEA);
 l) die Bewilligung für die Entgegennahme von Sonderabfällen und anderen
-kontrollpflichtigen Abfällen erteilt (Art. 8 Abs. 1 VeVA, Art. 10 Abs. 1 VeVA);
-m) Kopie der Bewilligung an das Bundesamt für Umwelt (BAFU) weiterleitet
-(Art. 10 Abs. 4 VeVA);
-n) die Gemeinde und betroffene kantonale Stellen bei der Erteilung von Bewilligungen vorgängig anhört
+kontrollpflichtigen Abfällen erteilt (Art. 8 Abs. 1 und Art. 10 Abs. 1 VeVA);
+m) die Datenbank des Bundes entsprechend aktualisiert (Art. 10 Abs. 4 VeVA);
+n) die Gemeinde und betroffene kantonale Stellen bei der Erteilung von Bewilligungen vorgängig anhört;
 o) den Abgeberbetrieben von Sonderabfällen sowie den Entsorgungsunternehmen, die Sonderabfälle oder andere kontrollpflichtige Abfälle entsorgen,
 nach den Vorgaben des BAFU eine Betriebsnummer erteilt (Art. 40 Abs. 1
 VeVA);
 
-1
-
 18
 
 711.111
-p) die schriftlichen Meldungen nach Art. 12 Abs. 1 VeVA in die elektronische
-Datenbank eingibt (Art. 40 Abs. 3 VeVA);
-q) die schriftlichen Meldungen nach Art. 12 Abs. 4 VeVA dem BAFU weiterleitet (Art. 12 Abs. 5 VeVA);
-r) die Zollorgane auf deren Verlangen bei der Entnahme und Untersuchung von
-Abfallproben unterstützt (Art. 40 Abs. 4 VeVA).
-§ 60 62
+p) dafür sorgt, dass die Entsorgungsunternehmen ihre Meldepflichten erfüllen
+(Art. 40 Abs. 2 VeVA; Art. 27 Abs. 1 Bst. e VVEA);
+q) die Zollorgane auf deren Verlangen bei der Entnahme und Untersuchung von
+Abfallproben unterstützt (Art. 40 Abs. 3 VeVA).
+§ 60 70
 
 3. Laboratorium der Urkantone
 
-Das Laboratorium der Urkantone organisiert die Entsorgung von Chemikalienund Giftabfällen aus Haushaltungen und kommunalen Sammelstellen.
-§ 61 63
+Das Laboratorium der Urkantone organisiert die Entsorgung von Sonderabfällen
+aus Haushaltungen ab den Sammelstellen.
+§ 61 71
 
 4. Gemeinden
 
-Die Gemeinden erfüllen die Aufgaben in der Abfallentsorgung (§§ 10 ff. EGzUSG; § 62, § 63).
+Die Gemeinden erfüllen die Aufgaben in der Abfallentsorgung (§§ 10 ff. EGzUSG; §§ 62 f.).
 2
 Sonderabfälle und andere kontrollpflichtige Abfälle, deren Inhaber unbekannt
 oder zahlungsunfähig sind, werden von den betroffenen Gemeinden nach Anweisung des Amtes für Umweltschutz gesichert, verwertet und beseitigt.
 3
 Die Gemeinden ordnen die korrekte Verwertung oder Entsorgung von Abfällen
-und Altfahrzeugen an (§ 12 EGzUSG). Als Altfahrzeuge gelten Fahrzeuge, welche nur mittels grösseren Aufwendungen in einen vorführtauglichen Zustand
-versetzt werden können.
-1
+insbesondere Altfahrzeugen, die nur auf bewilligten Plätzen zwischengelagert
+werden dürfen, an (§ 12 EGzUSG). Als Altfahrzeuge gelten im Regelfall Fahrzeuge:
+a) welche nur mittels grösseren Aufwendungen in einen betriebsbereiten Zustand versetzt werden können;
+b) welche nicht betriebssicher (Flüssigkeitsverluste) sind oder
+c) welche zur Gewinnung von Ersatzteilen benutzt werden.
 
 B. Weitere Vorschriften
-§ 62
+§ 62 72
 
 1. Bauabfälle
 
-Für Bauvorhaben von Gemeinden, Bezirken und Kanton ist die Norm 430/1993
-des Schweizerischen Ingenieur- und Architektenvereins (SIA) über die Entsorgung von Bauabfällen einzuhalten (Art. 9 TVA, § 3 Abs. 3 EGzUSG).
+Für Bauvorhaben von Gemeinden, Bezirken und Kanton ist die Norm
+430/1993 des Schweizerischen Ingenieur- und Architektenvereins (SIA) über
+die Entsorgung von Bauabfällen einzuhalten (Art. 17 VVEA; § 3 Abs. 3 EGzUSG).
 2
 Die kommunalen Baubehörden prüfen die Einhaltung der Vorschriften betreffend Abfällen auf den Baustellen.
 3
@@ -1073,51 +1086,61 @@ Das Amt für Umweltschutz führt eine Liste der bewilligten Recyclingplätze fü
 Bauabfälle und publiziert diese.
 1
 
-§ 63
+§ 63 73
 
 2. Strassenwischgut und Strassensammlerschlämme
 
-Für die Entsorgung von Strassenwischgut und Strassensammlerschlämme ist
-die Wegleitung des BUWAL vom Mai 2001 verbindlich. Die Auftraggeber kontrollieren den Vollzug.
+Der Auftraggeber sorgt für die Entsorgung von Strassenwischgut und Strassensammlerschlämmen (Art. 22 VVEA). Zudem sind die Vorgaben gemäss Vollzugshilfe über den Verkehr mit Abfällen und anderen kontrollpflichtigen Abfällen des
+BAFU umzusetzen.
 2
 Ist der Weg zur nächsten Entsorgungsanlage unzumutbar, kann das Amt für
-Umweltschutz Ausnahmen von der Wegleitung bewilligen.
+Umweltschutz Ausnahmen bewilligen.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 19
 
 711.111
 VIII. Belastete Standorte
-§ 64 64
+§ 64 74
 
 1. Amt für Umweltschutz
 
-1
-Das Amt für Umweltschutz erstellt und führt ein Verzeichnis der Verdachtsflächen und den Kataster der belasteten Standorte (Art. 5 und 6 AltlV; § 14 EGzUSG).
+Das Amt für Umweltschutz erstellt und führt den Kataster der belasteten
+Standorte (Art. 5 und 6 AltlV; § 14 EGzUSG).
 2
 Es ist weiter zuständig für:
 a) die Aufforderung zur Erstellung einer Voruntersuchung (Art. 7 Abs. 1 AltlV);
 b) die Stellungnahme zur Voruntersuchung und zum Pflichtenheft (Art. 7 Abs.
 3 AltlV);
-c) die Beurteilung der Überwachungs- und Sanierungsbedürftigkeit von Deponien und anderen mit Abfällen belasteten Standorten (Art. 8 AltlV; § 15 Abs.
-1 EGzUSG);
+c) die Beurteilung der Überwachungs- und Sanierungsbedürftigkeit belasteter
+Standorte (Art. 8 AltlV; § 15 Abs. 1 EGzUSG);
 d) die Aufforderung zur Erstellung einer Detailuntersuchung oder einer Überwachung (Art. 13 AltlV);
 e) die Aufforderung zur Ausarbeitung eines Sanierungsprojektes (Art. 17 AltlV),
 dessen Beurteilung (Art. 18 Abs. 1 AltlV) sowie die Anordnung der erforderlichen Sanierungsmassnahmen (Art. 18 Abs. 2 AltlV);
-f) die Erfolgskontrolle und Meldepflichten (Art. 19 AltlV);
+f) die Entgegennahme und Beurteilung von Sanierungsberichten (Art. 19
+AltlV);
 g) die Verpflichtung Dritter zur Durchführung von Untersuchungen oder zur
 Ausarbeitung und Durchführung eines Sanierungsprojektes (Art. 20 AltlV);
-h) die Verfügung über die Kostenverteilung einer Sanierung (Art. 32d Abs. 3
-USG);
-i) die Einreichung von Abgeltungsgesuchen an das zuständige Bundesamt
-(Art. 11 VASA);
+h) die Verfügung über die Kostenverteilung (Art. 32d Abs. 4 USG);
+i) die Anhörung des BAFU und die Einreichung von Abgeltungsgesuchen an
+das BAFU (Art. 14 Abs. 1 und 15 VASA);
 j) die Meldung der Angaben nach den Art. 5 Abs. 3 und 6 AltlV sowie der
 Angaben für die sanierten Standorte nach Art. 17 AltlV an das BAFU
-(Art. 21 Abs. 1 AltlV).
+(Art. 21 Abs. 1 AltlV);
+k) die Beurteilung von Abgeltungsgesuchen für die kantonalen Abgeltungen von
+Untersuchungs-, Überwachungs- und Sanierungskosten von belasteten
+Standorten bei Schiessanlagen sowie die Veranlassung von deren Auszahlung
+(§ 39a Abs. 1 EGzUSG);
+l) das Verlangen einer Sicherstellung für die Deckung der Kosten für Untersuchung, Überwachung und Sanierung, wenn von einem belasteten Standort
+schädliche oder lästige Einwirkungen zu erwarten sind (Art. 32dbis Abs. 1
+und 2 USG);
+m) die Erteilung einer Bewilligung zur Veräusserung oder Teilung eines Grundstücks, auf dem sich ein im Kataster der belasteten Standorte eingetragener
+Standort befindet (Art. 32dbis Abs. 3 USG).
 3
 Es erteilt auf schriftliche Anfrage Auskunft über Einträge im Kataster der belasteten Standorte.
+1
 
 § 65
 
@@ -1127,135 +1150,173 @@ Die Gemeinden prüfen bei allen Zonenplanänderungen sowie der Erstellung
 und Änderung von Bauten und Anlagen, ob sich der betreffende Standort im
 Kataster der belasteten Standorte oder im Verzeichnis der Verdachtsflächen
 befindet.
-2
+
+1
+
+20
+
+711.111
 Ist ein Standort im Kataster aufgeführt, so ist das Gesuch dem Amt für Umweltschutz via kantonale Baukontrolle zur Beurteilung einzureichen. Ist der
 Standort nur im Verzeichnis aufgeführt, erlässt die zuständige Behörde im entsprechenden Verfahren die notwendigen Auflagen.
 3
 Die Gemeinden melden dem Amt für Umweltschutz alle belasteten sowie verdächtigen Standorte, welche noch nicht erfasst wurden. Die Gemeinden können
 in Absprache mit dem Amt für Umweltschutz die Abklärungen bei belasteten
 Standorten auf ihrem Gebiet koordinieren und begleiten.
-1
+2
 
-20
-
-711.111
 IX. Stoffe, Gen- und Biotechnologie
-§ 66 65
+§ 66 75
 
 1. Laboratorium der Urkantone
 
 Das Laboratorium der Urkantone vollzieht die Bestimmungen über den Schutz
-vor gefährlichen Stoffen und Zubereitungen, soweit diese Verordnung den Vollzug nicht einer anderen Stelle zuweist.
+vor gefährlichen Stoffen, Zubereitungen und Gegenständen, soweit diese Verordnung den Vollzug nicht einer anderen Stelle zuweist.
 2
-Es ist insbesondere zuständig für:
-a) die Überwachung und die Kontrolle von Stoffen, Zubereitungen und Gegenständen, die sich auf dem Markt befinden sowie die Anordnung der nötigen
-Massnahmen (Art. 100 bis 103 ChemV);
-b) die Kontrolle von Biozidprodukten und die Anordnung der nötigen Massnahmen vornimmt (Art. 41, 58 und 59 VBP);
-c) die Überwachung der Einhaltung der Bestimmungen der ChemikalienRisikoreduktions-Verordnung (Art. 13 ChemRRV);
-d) die Marktüberwachung und die Kontrolle der Abgabe und Aufbewahrung von
-Pflanzenschutzmitteln (Art. 64 PSMV);
-e) die Kontrolle der in Verkehr gebrachten Düngern und die Einhaltung der
-Verwendungsverbote (Art. 29 Abs. 2 DüV).
-3
-Es vollzieht die Bestimmungen betreffend die Gen- und Biotechnologie, 66
+Es vollzieht die Bestimmungen betreffend die Gen- und Biotechnologie, 76
 soweit die Kantone zuständig sind und diese Verordnung den Vollzug nicht einer
 anderen Stelle zuweist.
 1
 
-§ 67 67
+§ 67 77
 
 2. Amt für Landwirtschaft
 
-Das Amt für Landwirtschaft organisiert die Fachberatung für die Verwendung
-von Düngern und Pflanzenschutzmitteln nach Art. 20 Abs. 1 ChemRRV.
-2
-Es bestimmt die Pflicht zur Fachberatung gemäss Art. 20 Abs. 2 ChemRRV.
-3
-Es überwacht die vorschriftsgemässe Verwendung von Pflanzenschutzmitteln
-und Düngern in der Landwirtschaft (Art. 64 PSMV; Anhang 2.5 Ziff. 1
-ChemRRV; Anhang 2.6 Ziff. 3 ChemRRV; Anhang 2.6 Ziff. 5.2 ChemRRV).
-1
-
-§ 68 68
+Das Amt für Landwirtschaft:
+a) erteilt die Bewilligung für die berufliche und gewerbliche Anwendung von
+Mitteln zum Schutz von Pflanzen gegen Nagetiere (Rodentizide) bei überbetrieblichem und maschinellem Einsatz (Art. 4 Bst. a ChemRRV);
+b) organisiert die Fachberatung für die Verwendung von Düngern und Pflanzenschutzmitteln für Landwirte und Private (Art. 20 Abs. 1 ChemRRV);
+c) bestimmt die Pflicht zur Fachberatung (Art. 20 Abs. 2 ChemRRV);
+d) überwacht die vorschriftsgemässe Verwendung von Pflanzenschutzmitteln,
+Biozidprodukten und Düngern in der Landwirtschaft sowie im Gemüse-,
+Obst- und Weinbau (Anhang 2.5 Ziff. 1 und Anhang 2.6 Ziff. 3 ChemRRV;
+Art. 41 VBP; Art. 61 PSMV);
+e) kontrolliert die Einhaltung der Vorschriften über die Aufzeichnungen bei der
+Verwendung von Pflanzenschutzmitteln in der Landwirtschaft sowie im Gemüse-, Obst- und Weinbau (Art. 62 PSMV);
+f) kontrolliert, ob berufliche Verwender von Pflanzenschutzmitteln in der
+Landwirtschaft und im Gartenbau (Gemüse, Obst und Weinbau) über den
+Nachweis einer Fachbewilligung verfügen (Art. 7 ChemRRV).
+§ 68 78
 
 3. Amt für Umweltschutz
 
 Das Amt für Umweltschutz:
 a) berät Private und Behörden, soweit nicht das Laboratorium der Urkantone
-oder eine andere Stelle zuständig ist und fördert das umweltgerechte Verhalten (Art. 103 Abs. 2 ChemV);
-b) überwacht die Einschränkungen und Verbote bei der Verwendung von Holzschutzmitteln, Pflanzenschutzmitteln und Düngern in Grundwasserschutzzonen, Gewässerschutz- und Zuströmbereichen (Anhang 2.4 Ziff. 1.4
-ChemRRV; Art. 49 PSMV; Anhang 2.4 Ziff. 1 ChemRRV; Anhang 2.6 Ziff.
-3.3.1 ChemRRV);
-c) legt für die Verwendung von Pflanzenschutzmitteln und Düngern in den
-Zuströmbereichen Zu und Zo Einschränkungen fest, soweit dies zum Schutze
-der Gewässer erforderlich ist (Anhang 2.5 Ziff. 1.1 Abs. 4; Anhang 2.6 Ziff.
-3.3.1 Abs. 3 ChemRRV);
-d) überwacht die Einhaltung der Qualität von Kompost, Gärgut und Presswasser
-sowie die Erfüllung der Aufgaben der Inhaberinnen von Kompostier- und
-SRSZ 1.1.2015
+oder eine andere Stelle zuständig ist und fördert das umweltgerechte Verhalten (Art. 90 Abs. 2 ChemV);
+SRSZ 1.2.2018
 
 21
 
 711.111
-Vergärungsanlagen (Anhang 2.6 Ziff. 2.2.1 und Ziff. 4 Absatz 2 ChemRRV;
-Anhang 2.6 Ziff. 2.3 ChemRRV);
-e) erteilt die Ausnahmebewilligungen zur Verwertung von Rückständen aus
-Kleinkläranlagen und aus nichtlandwirtschaftlichen Abwassergruben auf Futterflächen (Anhang 2.6 Ziff. 3.2.3 ChemRRV);
-f) koordiniert die Bekämpfung der Neobioten und sorgt für den Vollzug
-(Art. 15, 16 und 52 FrSV).
-§ 69 69
+b) kontrolliert den Umgang mit Abfällen halogenierter Lösungsmittel nach
+Anhang 2.3 Ziff. 5 ChemRRV;
+c) überwacht die Einschränkungen und Verbote bei der Verwendung von Pflanzenschutzmitteln, Holzschutzmitteln und anderen Biozidprodukten sowie
+Düngern in und an oberirdischen Gewässern, in Grundwasserschutzzonen, in
+Zuströmbereichen sowie auf und an Gleisanlagen (Anhang 2.4 Ziff. 1.4, Anhang 2.5 Ziff. 1.1 und Anhang 2.6 Ziff. 3.3.1 und 3.3.2 ChemRRV; Art. 47
+VBP; Art. 68 PSMV);
+d) legt für die Verwendung von Pflanzenschutzmitteln und Düngern in den
+Zuströmbereichen Zu und Zo Einschränkungen fest, soweit dies zum Schutze
+der Gewässer erforderlich ist (Anhang 2.5 Ziff. 1.1 Abs. 4 und Anhang 2.6
+Ziff. 3.3.1 Abs. 3 ChemRRV);
+e) erteilt Ausnahmebewilligungen für das Ausbringen flüssiger Hof- und Recyclingdünger in der Zone S2 von Grundwasserschutzzonen (Anhang 2.6 Ziff.
+3.3.2 Abs. 1 ChemRRV);
+f) überwacht die Einhaltung der Qualität von Kompost, Gärgut und Presswasser
+sowie die Erfüllung der Aufgaben der Inhaberinnen von Kompostier- und
+Vergärungsanlagen (Anhang 2.6 Ziff. 2.2.1 und Ziff. 4 ChemRRV);
+g) ordnet erforderlichenfalls die Ausserbetriebnahme und Entsorgung von
+schadstoffhaltigen (z.B. PCB-haltigen) Kondensatoren und Transformatoren
+an (Anhang 2.14 ChemRRV);
+h) koordiniert im Rahmen einer kantonalen Arbeitsgruppe bestehend aus Vertretern des Amtes für Natur, Jagd und Fischerei, des Amtes für Wald und
+Naturgefahren, des Amtes für Landwirtschaft, des Tiefbauamtes sowie bei
+Bedarf weiterer Fachstellen (z.B. Amt für Gesundheit und Soziales, Laboratorium der Urkantone) die Bekämpfung der Neobioten und ordnet die für
+den Vollzug notwendigen Massnahmen an (Art. 15, 16 und 52 FrSV);
+i) überprüft die Verwendung von aliphatischen Chorkohlenwasserstoffen, ozonabbauenden oder in der Luft stabilen Stoffen in Industrie und Gewerbe (Anhänge 1.3, 1.4 und 1.5 ChemRRV);
+j) berät Privatpersonen und Betreiber bei Asbestverdacht betreffend Entsorgung (Anhang 1.6 ChemRRV).
+§ 69 79
 
 4. Tiefbauamt
 
 Das Tiefbauamt vollzieht die Bestimmungen über die Verwendung von Auftaumittel im öffentlichen Winterdienst (Anhang 2.7 Ziff. 3.3 ChemRRV).
-§ 69a 70
+§ 69a 80
 
 5. Amt für Wald und Naturgefahren
 
-Das Amt für Wald und Naturgefahren überwacht die Einhaltung der Vorschriften über die Anwendung von Pflanzenschutzmitteln und Düngern im Wald (Anhang 2.5 Ziff. 1.1 ChemRRV; Anhang 2.6 Ziff. 3.3.1 Abs. 5 ChemRRV).
-2
-Es erteilt die Ausnahmebewilligungen zur Verwendung von Pflanzenschutzmitteln und Düngern im Wald (Anhang 2.5 Ziff. 1.2 Abs. 3 und Anhang 2.6 Ziff.
-3.3.2 Abs. 2 ChemRRV).
-1
+Das Amt für Wald und Naturgefahren:
+a) überwacht die Einhaltung der Vorschriften über die Anwendung von Pflanzenschutzmitteln, Holzschutzmitteln und anderen Biozidprodukten sowie
+Düngern im Wald (Anhang 2.4 Ziff. 1.4, Anhang 2.5 Ziff. 1.1, Anhang 2.6
+Ziff. 3.3.1 Abs. 5 ChemRRV; Art. 41 VBP; Art. 61 PSMV);
+b) erteilt die Ausnahmebewilligungen zur Verwendung von Pflanzenschutzmitteln und Düngern im Wald (Anhang 2.5 Ziff. 1.2 Abs. 3 und Anhang 2.6
+Ziff. 3.3.2 Abs. 2 ChemRRV);
+22
+
+711.111
+c) kontrolliert die Einhaltung der Vorschriften über die Aufzeichnungen bei der
+Verwendung von Pflanzenschutzmitteln im Wald (Art. 62 PSMV);
+d) kontrolliert, ob berufliche oder gewerbliche Verwender von Pflanzenschutzmitteln und Holzschutzmitteln im Wald über den Nachweis einer Fachbewilligung verfügen (Art. 7 ChemRRV).
+§ 69b 81
+
+6. Amt für Natur, Jagd und Fischerei
+
+Das Amt für Natur, Jagd und Fischerei überwacht die Einhaltung der Einschränkungen und Verbote bei der Verwendung von Pflanzenschutzmitteln und Düngern in Gebieten, die gestützt auf eidgenössisches oder kantonales Recht unter
+Naturschutz stehen, soweit die dazugehörenden Vorschriften nichts anderes
+bestimmen, in Riedgebieten und Mooren und in Hecken und Feldgehölzen sowie
+in einem Streifen von drei Metern Breite entlang von Hecken und Feldgehölzen
+(Anhang 2.5 Ziff. 1.1, Anhang 2.6 Ziff. 3.3.1 ChemRRV).
+§ 69c 82
+
+7. Amt für Arbeit
+
+Das Amt für Arbeit:
+a) kontrolliert in Betrieben, welche dem Arbeitsgesetz unterstehen, die Lagerung und Handhabung der gefährlichen Stoffe, Zubereitungen und Gegenstände (Art. 21 und 31 ChemG);
+b) berät Private und Betriebe bei Asbestverdacht betreffend Arbeitssicherheit
+(Anhang 1.6 ChemRRV);
+c) überprüft das Verbot zur Verwendung von Lösungsmitteln, die ozonschichtabbauende oder in der Luft stabile Stoffe enthalten nach Anhang 2.3
+ChemRRV in Betrieben, welche dem Arbeitsgesetz unterstehen.
 
 X. Strahlung
-§ 70 71
+§ 70 83
 
 1. Amt für Umweltschutz
 
 Das Amt für Umweltschutz vollzieht die Bestimmungen der Verordnung über den
 Schutz vor nichtionisierender Strahlung (NISV) sowie die Strahlenschutzverordnung (StSV), indem es:
-a) vorsorgliche Emissionsbegrenzungen erlässt (Art. 4 NISV);
-b) ergänzende oder verschärfte Emissionsbegrenzungen erlässt (Art. 5 NISV);
+a) vorsorgliche Emissionsbegrenzungen anordnet (Art. 4 NISV);
+b) ergänzende oder verschärfte Emissionsbegrenzungen
+anordnet (Art. 5
+NISV);
 c) die Sanierung alter Anlagen verfügt und Massnahmen bewilligt (Art. 7 bis 9
 NISV);
 d) die Einhaltung der Emissionsbegrenzungen überprüft (Art. 12 NISV);
 e) die Immissionen gemäss Art. 14 NISV ermittelt und diese beurteilt (Art. 15
 NISV);
 f) die erforderlichen Sanierungen anordnet und Sanierungsmassnahmen festlegt (Art. 113 und 116 StSV);
-g) das Laboratorium der Urkantone und das Bundesamt für Gesundheit regelmässig über den Stand der Sanierungen informiert (Art. 117 Abs. 2 StSV);
+
+SRSZ 1.2.2018
+
+23
+
+711.111
+g) das Laboratorium der Urkantone und das Bundesamt für Gesundheit (BAG)
+regelmässig über den Stand der Sanierungen informiert (Art. 117 Abs. 2
+StSV);
 h) bei Neu- und Umbauten den zuständigen Behörden geeignete bauliche
 Massnahmen beantragt (Art. 114 StSV).
-§ 70a 72
+§ 70a 84
 
 2. Laboratorium der Urkantone
 
 Das Laboratorium der Urkantone vollzieht die Strahlenschutzverordnung, indem
 es:
-22
-
-711.111
 a) die Radongebiete im Kanton Schwyz ermittelt (Art. 111 und 115 StSV);
 b) dem Amt für Umweltschutz und dem BAG regelmässig die aktualisierten
 Pläne mit den Radongebieten übergibt (Art. 117 Abs. 1 StSV).
 
 XI. Schall und Laser
-§ 71 73
+§ 71 85
 
 Gemeinde
 
 Die zuständige Gemeindebehörde vollzieht die Bestimmungen der Schall- und
-Laserverordnung (SLV), 74 indem sie:
+Laserverordnung (SLV), 86 indem sie:
 a) die Meldungen auf Vollständigkeit überprüft und bei Lücken den Veranstalter zur Behebung auffordert (Art. 13 SLV);
 b) Veranstaltungen stichprobenmässig kontrolliert, Massnahmen anordnet und
 bei Überschreitungen die Verantwortlichen zur Emissionsbegrenzung auffordert (Art. 14 und 15 SLV).
@@ -1271,7 +1332,7 @@ Verfahren, die beim Inkrafttreten dieser Vollzugsverordnung hängig sind, werden
 Mit dem Inkrafttreten dieser Verordnung wird die Kommission für Störfallvorsorge aufgehoben.
 1
 
-§ 73 75
+§ 73 87
 
 b) Feuerungskontrolleure
 
@@ -1281,29 +1342,26 @@ haben aber die Anforderungen des BAFU innerhalb von zwei Jahren nach Inkrafttret
 2
 Amtliche Feuerungskontrolleure mit einer Ausbildung gemäss den bisherigen
 Vorgaben haben die Anforderungen des BAFU innerhalb von zwei Jahren nach
+1
+
+24
+
+711.111
 Inkrafttreten dieser Verordnung zu erfüllen. Sie sind während dieser Übergangszeit zur amtlichen und nicht amtlichen Feuerungskontrolle zugelassen.
 3
 Werden die Anforderungen nicht erfüllt, erlöscht eine vor dem Inkrafttreten
 dieser Verordnung erteilte Bewilligung.
-1
-
 § 74
 
 c) Strassenwischgut
 
 Die Entsorgung von Strassenwischgut ausserhalb bewilligter Abfallanlagen ist ab
 1. Januar 2003 verboten.
-
-SRSZ 1.1.2015
-
-23
-
-711.111
 § 75
 
 2. Änderung von Erlassen
 
-Die Vollzugsverordnung zum Planungs- und Baugesetz vom 2. Dezember 1997 76
+Die Vollzugsverordnung zum Planungs- und Baugesetz vom 2. Dezember 1997 88
 wird wie folgt geändert:
 
 § 29 Satz 1
@@ -1354,6 +1412,16 @@ für Wärme von Grundwasser
 Konzessionsverfahren
 (§ 9 ff. Wasserrechtsgesetz,
 SRSZ 451.100)
+30.3
+
+Schüttungen in Seen von mehr
+als 10 000 m³
+
+SRSZ 1.2.2018
+
+Gewässerschutzrechtliches
+Bewilligungsverfahren
+(Art. 39 GSchG, SR 814.20)
 
 Gemeinderat
 (§ 76 Abs. 1 PBG, SRSZ
@@ -1361,20 +1429,13 @@ Gemeinderat
 Regierungsrat
 (§ 14 Wasserrechtsgesetz, SRSZ
 451.100)
-
-30.3
-
-Schüttungen in Seen von mehr
-als 10 000 m³
-
-Gewässerschutzrechtliches
-Bewilligungsverfahren
-(Art. 39 GSchG, SR 814.20)
-
 Amt für Umweltschutz
 (§ 4 Abs. 2 Bst. h VVzGSchG,
 SRSZ 712.111)
 
+25
+
+711.111
 80.3
 
 Kies- und Sandgruben, Steinbrüche und andere nicht der
@@ -1396,23 +1457,19 @@ Baubewilligungsverfahren
 Regierungsrat, Justizdepartement oder Amt für Raumplanung
 (§§ 3 und 4 Vollzugsverordnung
 zum GBNU, SRSZ 215.111)
-
-24
-
 Gemeinderat
 (§ 76 Abs. 1 PBG, SRSZ
 400.100)
 
-711.111
 Mit dem Inkrafttreten dieser Vollzugsverordnung werden aufgehoben:
-a) Vollzugsverordnung zur Luftreinhalte-Verordnung vom 18. August 1987; 77
+a) Vollzugsverordnung zur Luftreinhalte-Verordnung vom 18. August 1987; 89
 b) Vollzugsverordnung zur Verordnung über Schadstoffe im Boden vom 25.
-August 1987; 78
-c) Vollzugsverordnung zur Lärmschutz-Verordnung vom 28. November 1989; 79
+August 1987; 90
+c) Vollzugsverordnung zur Lärmschutz-Verordnung vom 28. November 1989; 91
 d) Vollzugsverordnung zur Verordnung über die Umweltverträglichkeitsprüfung
-vom 8. September 1992; 80
+vom 8. September 1992; 92
 e) Vollzugsverordnung zur Verordnung über den Schutz vor Störfällen vom
-17. Mai 1994. 81
+17. Mai 1994. 93
 2
 
 § 77
@@ -1420,12 +1477,12 @@ e) Vollzugsverordnung zur Verordnung über den Schutz vor Störfällen vom
 4. Inkrafttreten
 
 Diese Vollzugsverordnung tritt unter Vorbehalt der Genehmigung durch den
-Bund 82 rückwirkend auf den 1. Juli 2001 in Kraft. 83
+Bund 94 rückwirkend auf den 1. Juli 2001 in Kraft. 95
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
 
-Anhang: UVP-Anlagen und massgebliche Verfahren im Kanton Schwyz 84
+Anhang: UVP-Anlagen und massgebliche Verfahren im Kanton Schwyz 96
 (Gemäss § 45, vorbehalten bleiben § 45 Abs. 2 und 3)
 (Die Randnummern entsprechen der Nummerierung des Anhangs zur UVPV, SR
 814.011)
@@ -1433,13 +1490,13 @@ Nr.
 
 Anlagetyp
 
-1
-
-Verkehr
-
 Massgebliches Verfahren
 
 Zuständige Behörde
+
+1
+
+Verkehr
 
 11
 
@@ -1483,15 +1540,6 @@ Gemeinderat
 (§ 76 Abs. 1 PBG, SRSZ
 400.100)
 
-13
-
-Schifffahrt
-
-13.2
-
-Industriehafen mit ortsfesten
-Lade- und EntladeEinrichtungen
-
 Bewilligungsverfahren für
 Anlagen für die Schifffahrt
 (§ 7 VO über den Einsatz sowie
@@ -1502,11 +1550,31 @@ Gemeinderat
 (§ 76 Abs. 1 PBG, SRSZ
 400.100)
 
+13
+
+Schifffahrt
+
+13.2
+
+Industriehafen mit ortsfesten
+Lade- und EntladeEinrichtungen
+
+26
+
+711.111
 13.3
 
 Bootshafen mit mehr als 100
 Bootsplätzen in Seen oder mehr
 als 50 Bootsplätzen in Fliessgewässern
+
+2
+
+Energie
+
+21.2
+
+21
 
 Bewilligungsverfahren für
 Anlagen für die Schifffahrt
@@ -1517,21 +1585,6 @@ von Schiffen, SRSZ 784.311)
 Gemeinderat
 (§ 76 PBG, SRSZ 400.100)
 
-SRSZ 1.1.2015
-
-25
-
-711.111
-2
-
-Energie
-
-21
-
-Erzeugung von Energie
-
-21.2
-
 Anlagen zur thermischen
 Energieerzeugung * mit einer
 Feuerungswärmeleistung oder
@@ -1541,6 +1594,8 @@ Plangenehmigungsverfahren
 (Art. 7 des BG über die Arbeit in
 Industrie, Gewerbe und Handel,
 (Arbeitsgesetz; SR 822.11)
+
+Amt für Arbeit
 
 −
 
@@ -1560,7 +1615,9 @@ mehr als 20 MWth bei
 kombinierten Energieträgern
 (fossil und erneuerbar)
 
-Baubewilligungsverfahren 85
+Erzeugung von Energie
+
+Baubewilligungsverfahren 97
 
 Gemeinderat
 
@@ -1601,7 +1658,7 @@ Wasserkräfte WRG; SR 721.80)
 Baubewilligungsverfahren
 (§ 77 PBG, SRSZ 400.100)
 
-21.4 86
+21.4 98
 
 21.6
 
@@ -1612,7 +1669,6 @@ mehr als 5 MWth
 
 Erdölraffinerien*
 
-Amt für Arbeit
 (§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
 SRSZ 351.111)
 
@@ -1633,7 +1689,7 @@ Gemeinderat
 Volkswirtschaftsdepartement
 oder Amt für Raumentwicklung
 (§§ 3 und 4 Vollzugsverordnung
-zum GBNU, SRSZ 215.111) 87
+zum GBNU, SRSZ 215.111) 99
 Gemeinderat (§ 76 Abs. 1 PBG,
 SRSZ 400.100)
 
@@ -1651,7 +1707,7 @@ Plangenehmigungsverfahren
 Industrie, Gewerbe und Handel,
 Arbeitsgesetz; SR 822.11)
 oder
-Baubewilligungsverfahren 88
+Baubewilligungsverfahren 100
 (§ 77 PBG, SRSZ 400.100)
 
 Amt für Arbeit
@@ -1680,18 +1736,20 @@ Plangenehmigungsverfahren
 Industrie, Gewerbe und Handel,
 (Arbeitsgesetz; SR 822.11)
 oder
-Baubewilligungsverfahren 89
+Baubewilligungsverfahren 101
 (§ 77 PBG, SRSZ 400.100)
 
 Amt für Arbeit
 (§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
 SRSZ 351.111)
 
-26
+SRSZ 1.2.2018
 
 Gemeinderat
 (§ 76 Abs. 1 PBG SRSZ
 400.100)
+
+27
 
 711.111
 21.9
@@ -1717,7 +1775,7 @@ Plangenehmigungsverfahren
 Industrie, Gewerbe und Handel,
 (Arbeitsgesetz; SR 822.11)
 oder
-Baubewilligungsverfahren 90
+Baubewilligungsverfahren 102
 (§ 77 PBG, SRSZ 400.100)
 
 Amt für Arbeit
@@ -1729,7 +1787,7 @@ Plangenehmigungsverfahren
 Industrie, Gewerbe und Handel,
 Arbeitsgesetz; SR 822.11)
 oder
-Baubewilligungsverfahren 91
+Baubewilligungsverfahren 103
 (§ 77 PBG , SRSZ 400.100)
 
 Amt für Arbeit
@@ -1779,7 +1837,7 @@ Gemeinderat
 (§ 76 Abs. 1 PBG , SRSZ
 400.100)
 
-30.3 92
+30.3 104
 
 Schüttungen in Seen von mehr
 als 10 000 m³
@@ -1851,9 +1909,7 @@ Gemeinderat
 (§ 76 Abs. 1 PBG, SRSZ
 400.100)
 
-SRSZ 1.1.2015
-
-27
+28
 
 711.111
 40.7
@@ -1880,7 +1936,7 @@ Plangenehmigungsverfahren
 Industrie, Gewerbe und Handel)
 (Arbeitsgesetz; SR 822.11)
 oder
-Baubewilligungsverfahren 93
+Baubewilligungsverfahren 105
 (§ 77 PBG, SRSZ 400.100)
 
 Amt für Arbeit
@@ -1895,7 +1951,7 @@ Plangenehmigungsverfahren
 Industrie, Gewerbe und Handel)
 (Arbeitsgesetz; SR 822.11)
 oder
-Baubewilligungsverfahren 94
+Baubewilligungsverfahren 106
 (§ 77 PBG, SRSZ 400.100)
 
 Amt für Arbeit
@@ -1907,7 +1963,7 @@ Plangenehmigungsverfahren
 Industrie, Gewerbe und Handel)
 (Arbeitsgesetz; SR 822.11)
 oder
-Baubewilligungsverfahren 95
+Baubewilligungsverfahren 107
 (§ 77 PBG, SRSZ 400.100)
 
 Amt für Arbeit
@@ -2017,7 +2073,9 @@ Gemeinderat
 (§ 76 Abs. 1 PBG, SRSZ
 400.100)
 
-28
+SRSZ 1.2.2018
+
+29
 
 711.111
 60.8
@@ -2042,6 +2100,10 @@ Aluminiumhütten*
 
 70.5a
 
+70.6
+
+30
+
 Stahlwerke
 
 Buntmetallwerke
@@ -2060,7 +2122,8 @@ Anlagen mit einer Produktionskapazität von mehr als 100 t pro
 Jahr zur Synthese von Pflanzenschutzmittel-, Biozid- und
 Arzneimittelwirkstoffen
 
-SRSZ 1.1.2015
+Anlagen mit mehr als 5000 m2
+Betriebsfläche oder einer
 
 Baubewilligungsverfahren
 (§ 77 PBG, SRSZ 400.100)
@@ -2074,266 +2137,12 @@ Plangenehmigungsverfahren
 Industrie, Gewerbe und Handel,
 Arbeitsgesetz; SR 822.11)
 oder
-Baubewilligungsverfahren 96
-(§ 77 PBG, SRSZ 400.100)
-
-Amt für Arbeit
-(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
-SRSZ 351.111)
-
-Plangenehmigungsverfahren
-(Art. 7 des BG über die Arbeit in
-Industrie, Gewerbe und Handel,
-Arbeitsgesetz; SR 822.11)
-oder
-Baubewilligungsverfahren 97
-(§ 77 PBG, SRSZ 400.100)
-
-Amt für Arbeit
-(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
-SRSZ 351.111)
-
-Plangenehmigungsverfahren
-(Art. 7 des BG über die Arbeit in
-Industrie, Gewerbe und Handel,
-Arbeitsgesetz; SR 822.11)
-oder
-Baubewilligungsverfahren 98
-(§ 77 PBG, SRSZ 400.100)
-
-Amt für Arbeit
-(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
-SRSZ 351.111)
-
-Plangenehmigungsverfahren
-(Art. 7 des BG über die Arbeit in
-Industrie, Gewerbe und Handel,
-Arbeitsgesetz; SR 822.11)
-oder
-Baubewilligungsverfahren 99
-(§ 77 PBG, SRSZ 400.100)
-
-Amt für Arbeit
-(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
-SRSZ 351.111)
-
-Plangenehmigungsverfahren
-(Art. 7 des BG über die Arbeit in
-Industrie, Gewerbe und Handel,
-Arbeitsgesetz; SR 822.11)
-oder
-Baubewilligungsverfahren 100
-§ 77 PBG, SRSZ 400.100)
-
-Amt für Arbeit
-(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
-SRSZ 351.111)
-
-Plangenehmigungsverfahren
-(Art. 7 des BG über die Arbeit in
-Industrie, Gewerbe und Handel,
-Arbeitsgesetz; SR 822.11)
-oder
-Baubewilligungsverfahren 101
-§ 77 PBG, SRSZ 400.100)
-
-Amt für Arbeit
-(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
-SRSZ 351.111)
-
-Gemeinderat
-(§ 76 Abs. 1 PBG, SRSZ
-400.100)
-
-Gemeinderat
-(§ 76 Abs. 1 PBG, SRSZ
-400.100)
-
-Gemeinderat
-(§ 76 Abs. 1 PBG, SRSZ
-400.100)
-
-Gemeinderat
-(§ 76 Abs. 1 PBG, SRSZ
-400.100)
-
-Gemeinderat
-(§ 76 Abs. 1 PBG, SRSZ
-400.100)
-
-Gemeinderat
-(§ 76 Abs. 1 PBG, SRSZ
-400.100)
-
-29
-
-711.111
-
-70.6
-
-70.7
-
-70.8
-
-70.9
-
-70.10
-
-70.10a
-
-70.11
-
-30
-
-Anlagen mit mehr als 5000 m2
-Betriebsfläche oder einer
-Produktionskapazität von mehr
-als 10 000 t pro Jahr für die
-Verarbeitung von chemischen
-Produkten nach den Anlagetypen
-Nrn. 70.5 und 70.5a
-
-Plangenehmigungsverfahren
-(Art. 7 des BG über die Arbeit in
-Industrie, Gewerbe und Handel,
-Arbeitsgesetz; SR 822.11)
-oder
-Baubewilligungsverfahren 102
-(§ 77 PBG, SRSZ 400.100)
-
-Amt für Arbeit
-(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
-SRSZ 351.111)
-
-Chemikalienlager mit einer
-Lagerkapazität von mehr als
-1000 t
-
-Plangenehmigungsverfahren
-(Art. 7 des BG über die Arbeit in
-Industrie, Gewerbe und Handel,
-Arbeitsgesetz; SR 822.11)
-oder
-Baubewilligungsverfahren 103
-(§ 77 PBG, SRSZ 400.100)
-
-Amt für Arbeit
-(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
-SRSZ 351.111)
-
-Plangenehmigungsverfahren
-(Art. 7 des BG über die Arbeit in
-Industrie, Gewerbe und Handel,
-Arbeitsgesetz; SR 822.11)
-oder
-Baubewilligungsverfahren 104
-(§ 77 PBG, SRSZ 400.100)
-
-Amt für Arbeit
-(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
-SRSZ 351.111)
-
-Plangenehmigungsverfahren
-(Art. 7 des BG über die Arbeit in
-Industrie, Gewerbe und Handel,
-Arbeitsgesetz; SR 822.11)
-oder
-Baubewilligungsverfahren 105
-(§ 77 PBG, SRSZ 400.100)
-
-Amt für Arbeit
-(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
-SRSZ 351.111)
-
-Plangenehmigungsverfahren
-(Art. 7 des BG über die Arbeit in
-Industrie, Gewerbe und Handel,
-Arbeitsgesetz; SR 822.11)
-oder
-Baubewilligungsverfahren 106
-(§ 77 PBG, SRSZ 400.100)
-
-Amt für Arbeit
-(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
-SRSZ 351.111)
-
-Plangenehmigungsverfahren
-(Art. 7 des BG über die Arbeit in
-Industrie, Gewerbe und Handel,
-Arbeitsgesetz; SR 822.11)
-oder
-Baubewilligungsverfahren 107
-(§ 77 PBG, SRSZ 400.100)
-
-Amt für Arbeit
-(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
-SRSZ 351.111)
-
-Plangenehmigungsverfahren
-(Art. 7 des BG über die Arbeit in
-Industrie, Gewerbe und Handel,
-Arbeitsgesetz; SR 822.11)
-oder
 Baubewilligungsverfahren 108
 (§ 77 PBG, SRSZ 400.100)
 
 Amt für Arbeit
 (§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
 SRSZ 351.111)
-
-Sprengstoff- und Munitionsfabriken
-
-Schlächtereien und Fleisch
-verarbeitende Betriebe mit einer
-Produktionskapazität von mehr
-als 5000 t im Jahr
-
-Zementfabriken
-
-Belagswerke mit einer Produktionskapazität von mehr als
-20 000 t pro Jahr
-
-Glashütten mit einer Produktionskapazität von mehr als
-30 000 t im Jahr
-
-Gemeinderat
-(§ 76 Abs. 1 PBG, SRSZ
-400.100)
-
-Gemeinderat
-(§ 76 Abs. 1 PBG, SRSZ
-400.100)
-
-Gemeinderat
-(§ 76 Abs. 1 PBG, SRSZ
-400.100)
-
-Gemeinderat
-(§ 76 Abs. 1 PBG, SRSZ
-400.100)
-
-Gemeinderat
-(§ 76 Abs. 1 PBG, SRSZ
-400.100)
-
-Gemeinderat
-(§ 76 Abs. 1 PBG, SRSZ
-400.100)
-
-Gemeinderat
-(§ 76 Abs. 1 PBG, SRSZ
-400.100)
-
-711.111
-70.12
-
-70.14
-
-Zellstoff-(Zellulose-)Fabriken mit
-einer Produktionskapazität von
-mehr als 50 000 t im Jahr
-
-Spanplattenwerke
 
 Plangenehmigungsverfahren
 (Art. 7 des BG über die Arbeit in
@@ -2353,6 +2162,263 @@ Industrie, Gewerbe und Handel,
 Arbeitsgesetz; SR 822.11)
 oder
 Baubewilligungsverfahren 110
+(§ 77 PBG, SRSZ 400.100)
+
+Amt für Arbeit
+(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
+SRSZ 351.111)
+
+Plangenehmigungsverfahren
+(Art. 7 des BG über die Arbeit in
+Industrie, Gewerbe und Handel,
+Arbeitsgesetz; SR 822.11)
+oder
+Baubewilligungsverfahren 111
+(§ 77 PBG, SRSZ 400.100)
+
+Amt für Arbeit
+(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
+SRSZ 351.111)
+
+Plangenehmigungsverfahren
+(Art. 7 des BG über die Arbeit in
+Industrie, Gewerbe und Handel,
+Arbeitsgesetz; SR 822.11)
+oder
+Baubewilligungsverfahren 112
+§ 77 PBG, SRSZ 400.100)
+
+Amt für Arbeit
+(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
+SRSZ 351.111)
+
+Plangenehmigungsverfahren
+(Art. 7 des BG über die Arbeit in
+Industrie, Gewerbe und Handel,
+Arbeitsgesetz; SR 822.11)
+oder
+Baubewilligungsverfahren 113
+§ 77 PBG, SRSZ 400.100)
+
+Amt für Arbeit
+(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
+SRSZ 351.111)
+
+Plangenehmigungsverfahren
+(Art. 7 des BG über die Arbeit in
+
+Amt für Arbeit
+(§ 3 Abs. 2 Bst. a Vollzugsver-
+
+Gemeinderat
+(§ 76 Abs. 1 PBG, SRSZ
+400.100)
+
+Gemeinderat
+(§ 76 Abs. 1 PBG, SRSZ
+400.100)
+
+Gemeinderat
+(§ 76 Abs. 1 PBG, SRSZ
+400.100)
+
+Gemeinderat
+(§ 76 Abs. 1 PBG, SRSZ
+400.100)
+
+Gemeinderat
+(§ 76 Abs. 1 PBG, SRSZ
+400.100)
+
+Gemeinderat
+(§ 76 Abs. 1 PBG, SRSZ
+400.100)
+
+711.111
+
+70.7
+
+70.8
+
+70.9
+
+70.10
+
+70.10a
+
+70.11
+
+70.12
+
+Produktionskapazität von mehr
+als 10 000 t pro Jahr für die
+Verarbeitung von chemischen
+Produkten nach den Anlagetypen
+Nrn. 70.5 und 70.5a
+
+Industrie, Gewerbe und Handel,
+Arbeitsgesetz; SR 822.11)
+oder
+Baubewilligungsverfahren 114
+(§ 77 PBG, SRSZ 400.100)
+
+ordnung zum Arbeitsgesetz,
+SRSZ 351.111)
+
+Chemikalienlager mit einer
+Lagerkapazität von mehr als
+1000 t
+
+Plangenehmigungsverfahren
+(Art. 7 des BG über die Arbeit in
+Industrie, Gewerbe und Handel,
+Arbeitsgesetz; SR 822.11)
+oder
+Baubewilligungsverfahren 115
+(§ 77 PBG, SRSZ 400.100)
+
+Amt für Arbeit
+(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
+SRSZ 351.111)
+
+Plangenehmigungsverfahren
+(Art. 7 des BG über die Arbeit in
+Industrie, Gewerbe und Handel,
+Arbeitsgesetz; SR 822.11)
+oder
+Baubewilligungsverfahren 116
+(§ 77 PBG, SRSZ 400.100)
+
+Amt für Arbeit
+(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
+SRSZ 351.111)
+
+Plangenehmigungsverfahren
+(Art. 7 des BG über die Arbeit in
+Industrie, Gewerbe und Handel,
+Arbeitsgesetz; SR 822.11)
+oder
+Baubewilligungsverfahren 117
+(§ 77 PBG, SRSZ 400.100)
+
+Amt für Arbeit
+(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
+SRSZ 351.111)
+
+Plangenehmigungsverfahren
+(Art. 7 des BG über die Arbeit in
+Industrie, Gewerbe und Handel,
+Arbeitsgesetz; SR 822.11)
+oder
+Baubewilligungsverfahren 118
+(§ 77 PBG, SRSZ 400.100)
+
+Amt für Arbeit
+(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
+SRSZ 351.111)
+
+Plangenehmigungsverfahren
+(Art. 7 des BG über die Arbeit in
+Industrie, Gewerbe und Handel,
+Arbeitsgesetz; SR 822.11)
+oder
+Baubewilligungsverfahren 119
+(§ 77 PBG, SRSZ 400.100)
+
+Amt für Arbeit
+(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
+SRSZ 351.111)
+
+Plangenehmigungsverfahren
+(Art. 7 des BG über die Arbeit in
+Industrie, Gewerbe und Handel,
+Arbeitsgesetz; SR 822.11)
+oder
+Baubewilligungsverfahren 120
+(§ 77 PBG, SRSZ 400.100)
+
+Amt für Arbeit
+(§ 3 Abs. 2 Bst. a Vollzugsverordnung zum Arbeitsgesetz,
+SRSZ 351.111)
+
+Plangenehmigungsverfahren
+(Art. 7 des BG über die Arbeit in
+
+Amt für Arbeit
+(§ 3 Abs. 2 Bst. a Vollzugsver-
+
+Sprengstoff- und Munitionsfabriken
+
+Schlächtereien und Fleisch
+verarbeitende Betriebe mit einer
+Produktionskapazität von mehr
+als 5000 t im Jahr
+
+Zementfabriken
+
+Belagswerke mit einer Produktionskapazität von mehr als
+20 000 t pro Jahr
+
+Glashütten mit einer Produktionskapazität von mehr als
+30 000 t im Jahr
+
+Zellstoff-(Zellulose-)Fabriken mit
+einer Produktionskapazität von
+
+SRSZ 1.2.2018
+
+Gemeinderat
+(§ 76 Abs. 1 PBG, SRSZ
+400.100)
+
+Gemeinderat
+(§ 76 Abs. 1 PBG, SRSZ
+400.100)
+
+Gemeinderat
+(§ 76 Abs. 1 PBG, SRSZ
+400.100)
+
+Gemeinderat
+(§ 76 Abs. 1 PBG, SRSZ
+400.100)
+
+Gemeinderat
+(§ 76 Abs. 1 PBG, SRSZ
+400.100)
+
+Gemeinderat
+(§ 76 Abs. 1 PBG, SRSZ
+400.100)
+
+Gemeinderat
+(§ 76 Abs. 1 PBG, SRSZ
+400.100)
+
+31
+
+711.111
+mehr als 50 000 t im Jahr
+
+70.14
+
+Spanplattenwerke
+
+Industrie, Gewerbe und Handel,
+Arbeitsgesetz; SR 822.11)
+oder
+Baubewilligungsverfahren 121
+(§ 77 PBG, SRSZ 400.100)
+
+ordnung zum Arbeitsgesetz,
+SRSZ 351.111)
+
+Plangenehmigungsverfahren
+(Art. 7 des BG über die Arbeit in
+Industrie, Gewerbe und Handel,
+Arbeitsgesetz; SR 822.11)
+oder
+Baubewilligungsverfahren 122
 (§ 77 PBG, SRSZ 400.100)
 
 Amt für Arbeit
@@ -2389,7 +2455,7 @@ Projektierungsverfahren
 forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung;
 SRSZ 312.310)
 oder
-Baubewilligungsverfahren 111
+Baubewilligungsverfahren 123
 (§ 77 PBG, SRSZ 400.100)
 
 Volkswirtschaftsdepartement
@@ -2404,7 +2470,7 @@ Projektierungsverfahren
 forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung;
 SRSZ 312.310)
 oder
-Baubewilligungsverfahren 112
+Baubewilligungsverfahren 124
 (§ 77 PBG, SRSZ 400.100)
 
 Volkswirtschaftsdepartement
@@ -2430,7 +2496,9 @@ PBG, SRSZ 400.100)
 Volkswirtschaftsdepartement
 oder Amt für Raumentwicklung
 (§§ 3 und 4 Vollzugsverordnung
-zum GBNU, SRSZ 215.111) 114
+zum GBNU, SRSZ 215.111) 126
+
+80.4
 
 Anlagen für die Haltung landwirtschaftlicher Nutztiere, wenn
 die Gesamtkapazität des Betriebs 125 Grossvieheinheiten
@@ -2447,29 +2515,6 @@ Gemeinderat
 (§ 76 Abs. 1 PBG, SRSZ
 400.100)
 
-80.2
-
-80.3 113
-
-80.4
-
-SRSZ 1.1.2015
-
-Gemeinderat
-(§ 76 Abs. 1 PBG, SRSZ
-400.100)
-
-Gemeinderat
-(§ 76 Abs. 1 PBG, SRSZ
-400.100)
-
-Gemeinderat (§ 76 Abs. 1 PBG,
-SRSZ 400.100)
-
-31
-
-711.111
-
 80.5
 
 Einkaufszentren und Fachmärkte
@@ -2483,6 +2528,24 @@ Gemeinderat
 (§ 76 Abs. 1 PBG, SRSZ
 400.100)
 
+80.2
+
+80.3 125
+
+32
+
+Gemeinderat
+(§ 76 Abs. 1 PBG, SRSZ
+400.100)
+
+Gemeinderat
+(§ 76 Abs. 1 PBG, SRSZ
+400.100)
+
+Gemeinderat (§ 76 Abs. 1 PBG,
+SRSZ 400.100)
+
+711.111
 80.6
 
 Güterumschlagplätze und
@@ -2515,14 +2578,14 @@ Gemeinderat
 Betriebe, in denen mit gentechnisch veränderten oder pathogenen Organismen eine Tätigkeit
 der Klasse 3 oder 4 nach der
 Einschliessungsverordnung vom
-25. August 1999 115 durchgeführt werden soll
+25. August 1999 127 durchgeführt werden soll
 
 Plangenehmigungsverfahren
 (Art. 7 des BG über die Arbeit in
 Industrie, Gewerbe und Handel,
 Arbeitsgesetz; SR 822.11)
 oder
-Baubewilligungsverfahren 116
+Baubewilligungsverfahren 128
 (§ 77 PBG, SRSZ 400.100)
 
 Amt für Arbeit
@@ -2543,226 +2606,235 @@ Für die Begriffsbestimmung vergleiche Artikel 2 der Verordnung vom 14. Juni 200
 1
 
 GS 20-137 mit Änderungen vom 18. Dezember 2001 (GS 20-190), vom 17. Juni 2008 (GS
-22-22ac), vom 18. Juni 2008 (VVzPBG, GS 22-19h), vom 2. Februar 2010 (GS 22-91) und vom
-17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+22-22ac), vom 18. Juni 2008 (VVzPBG, GS 22-19h), vom 2. Februar 2010 (GS 22-91), vom 17.
+Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 11. April
+2017 (GS 25-7).
 2
 SR 814.01.
 3
 SR 814.50.
 4
-SRSZ 711.110.
+SR 813.1.
 5
-Überschrift und Abs. 3 (neu) in der Fassung vom 18. Juni 2008.
+SRSZ 711.110.
 6
-Überschrift und Einleitung in Abs. 1 in der Fassung vom 17. Juni 2008, Abs. 1 Bst. g, k, m
-und p sowie q bis s (neu) in der Fassung vom 2. Februar 2010.
+Ingress in der Fassung vom 11. April 2017.
 7
-SR 814.318.142.1.
+Überschrift und Abs. 3 (neu) in der Fassung vom 18. Juni 2008.
 8
-SR 814.41.
+Überschrift und Einleitung in Abs. 1 in der Fassung vom 17. Juni 2008, Abs. 1 Bst. g, k, m
+und p sowie q bis s (neu) in der Fassung vom 2. Februar 2010; Abs. 1 Bst. f und j in der Fassung
+vom und Bst. t neu eingefügt am 11. April 2017.
 9
-SR 814.12.
+SR 814.318.142.1.
 10
-SR 814.011.
+SR 814.41.
 11
-SR 814.018.
+SR 814.12.
 12
-SR 814.600.
+SR 814.011.
 13
-SR 814.610.
+SR 814.018.
 14
-SR 814.016.
+SR 814.600.
 15
-SR 814.017.
+SR 814.610.
 16
-SR 814.680.
+SR 814.016.
 17
-SR 814.681.
+SR 814.017.
 18
-SR 814.710.
+SR 814.681.
 19
-SR 813.11.
+SR 814.710.
 20
-SR 814.911.
+SR 813.11.
 21
-SR 814.912.
-
-32
-
-711.111
+SR 814.911.
 22
-
-SR 813.12.
-SR 814.81.
-24
-SR 916.161.
-25
-SR 916.171.
-26
-Abs. 3 in der Fassung vom 2. Februar 2010.
-27
-Fassung vom 2. Februar 2010.
-28
-Abs. 1 Bst. b und c in der Fassung vom und Abs. 3 und 6 aufgehoben am 2. Februar 2010;
-bisherige Abs. 4 und 5 werden zu Abs. 3 und 4; Abs. 3 Bst. e und f neu eingefügt und Abs. 5 in
-der Fassung vom 2. Februar 2010.
-29
-Überschrift und Abs. 1 in der Fassung vom 17. Juni 2008.
-30
-Abs. 1 in der Fassung vom 2. Februar 2010.
-31
-Aufgehoben am 17. Juni 2008.
-32
-Aufgehoben am 2. Februar 2010.
-33
-Abs. 1 in der Fassung vom 17. Juni 2008.
-34
-Abs. 1 Bst. b in der Fassung vom 2. Februar 2010.
-35
-Fassung vom 2. Februar 2010 (Abs. 4 neu).
-36
-Neu eingefügt am 2. Februar 2010.
-37
-Abs. 2 aufgehoben am 2. Februar 2010.
-38
-Überschrift und Abs. 1 in der Fassung vom 17. Juni 2008.
-39
-Fassung vom 17. Juni 2008.
-40
-Neu eingefügt am 17. Juni 2008.
-41
-Neu eingefügt am 17. Juni 2008.
-42
-Fassung vom 17. Juni 2008.
-43
-Abs. 2 Bst. b und c und Abs. 3 Bst. a in der Fassung vom 2. Februar 2010.
-44
-Abs. 2 (Bst. b aufgehoben) und Abs. 3 Bst. a in der Fassung vom 2. Februar 2010.
-45
-Aufgehoben am 17. Juni 2008.
-46
-Aufgehoben am 17. Juni 2008.
-47
-Abs. 2 Bst. b aufgehoben am 2. Februar 2010.
-48
-Abs. 3 in der Fassung vom 2. Februar 2010.
-49
-Bst. f in der Fassung vom 17. Juni 2008.
-50
-Abs. 2 Bst. f in der Fassung vom 2. Februar 2010.
-51
-Abs. 2 in der Fassung vom 17. Dezember 2013.
-52
-SRSZ 442.110.
-53
-SRSZ 400.100.
-54
-Abs. 1 und 2 in der Fassung vom 2. Februar 2010.
-55
-Abs. 1 in der Fassung vom 2. Februar 2010.
-56
-Abs. 3 in der Fassung vom 2. Februar 2010.
-57
-Überschrift und Abs. 2 in der Fassung vom 17. Juni 2008.
-58
-Überschrift und Einleitung in Abs. 1 in der Fassung vom 17. Juni 2008. Abs. 2 Bst. c und d
-aufgehoben am 2. Februar 2010; bisheriger Bst. e wird zu Bst. c.
-59
-Überschrift und Abs. 1 in der Fassung vom 17. Juni 2008. Abs. 2 Bst. a und b neu eingefügt
-sowie Bst. k aufgehoben am 2. Februar 2010; bisherige Bst. a bis i werden zu Bst. c bis k.
-60
-Fassung vom 2. Februar 2010.
-61
-Abs. 1 Bst. g sowie l bis p in der Fassung vom und q und r neu eingefügt am 2. Februar 2010.
-62
-Fassung vom 2. Februar 2010.
-63
-Abs. 2 in der Fassung vom 2. Februar 2010 und Abs. 3 in der Fassung vom 18. Dezember
-2001.
-64
-Abs. 2 Bst. i und j (neu) in der Fassung vom 2. Februar 2010.
+SR 814.912.
 23
-
-SRSZ 1.1.2015
+SR 813.12.
+24
+SR 814.81.
+25
+SR 916.161.
+SRSZ 1.2.2018
 
 33
 
 711.111
-65
+26
 
-Abs. 1, 2 und 3 (neu) in der Fassung vom 2. Februar 2010.
-Freisetzungsverordnung, SR 814.911; Einschliessungsverordnung, SR 814.912.
-67
-Abs. 1, 2 und 3 (neu) in der Fassung vom 2. Februar 2010.
-68
-Fassung vom 2. Februar 2010; Abs. 2 und 3 aufgehoben.
-69
+SR 916.171.
+SR 814.012.
+28
+Abs. 3 in der Fassung vom 2. Februar 2010.
+29
 Fassung vom 2. Februar 2010.
+30
+Neu eingefügt am 11. April 2017.
+31
+SRSZ 581.220.1.
+32
+SRSZ 234.110.
+33
+Abs. 3 und 6 aufgehoben am 2. Februar 2010; bisherige Abs. 4 und 5 werden zu Abs. 3 und
+4; Abs. 3 Bst. e und f neu eingefügt und Abs. 5 in der Fassung vom 2. Februar 2010; Abs. 1 Bst.
+b und c in der Fassung vom 11. April 2017.
+34
+Überschrift und Abs. 1 in der Fassung vom 17. Juni 2008.
+35
+Abs. 1 in der Fassung vom 2. Februar 2010.
+36
+Aufgehoben am 17. Juni 2008.
+37
+Aufgehoben am 2. Februar 2010.
+38
+Abs. 1 Bst. a und b in der Fassung vom 11. April 2017.
+39
+Abs. 1 in der Fassung vom 17. Juni 2008.
+40
+Abs. 1 Bst. b in der Fassung vom 2. Februar 2010.
+41
+Fassung vom 2. Februar 2010 (Abs. 4 neu).
+42
+Neu eingefügt am 2. Februar 2010.
+43
+Abs. 2 aufgehoben am 2. Februar 2010.
+44
+Überschrift und Abs. 1 in der Fassung vom 17. Juni 2008; Abs. 1 Aufzählung in der Fassung
+vom 11. April 2017, bisherige Bst. e bis g werden zu Bst. d bis f.
+45
+Fassung vom 17. Juni 2008.
+46
+Neu eingefügt am 17. Juni 2008; Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 11.
+April 2017, bisheriger Abs. 3 zu Abs. 2.
+47
+Neu eingefügt am 17. Juni 2008; Bst. d neu eingefügt am 11. April 2017.
+48
+Fassung vom 17. Juni 2008.
+49
+Abs. 2 Bst. b und c und Abs. 3 Bst. a in der Fassung vom 2. Februar 2010; Abs. 1, Abs. 2
+Bst. a und Abs. 3 (Bst. c aufgehoben) in der Fassung vom 11. April 2017.
+50
+Abs. 3 Bst. a in der Fassung vom 2. Februar 2010; Abs. 2 Bst b bis d (Bst. e aufgehoben) und
+Abs. 3 in der Fassung vom 11. April 2017.
+51
+Aufgehoben am 17. Juni 2008.
+52
+Aufgehoben am 17. Juni 2008.
+53
+Abs. 2 Bst. b aufgehoben am 2. Februar 2010.
+54
+Abs. 3 in der Fassung vom 11. April 2017.
+55
+Fassung vom 11. April 2017.
+56
+Bst. f in der Fassung vom 17. Juni 2008.
+57
+Abs. 2 Bst. f in der Fassung vom 2. Februar 2010.
+58
+Abs. 2 in der Fassung vom 17. Dezember 2013.
+59
+SRSZ 442.110.
+60
+SRSZ 400.100.
+61
+Abs. 1, 2 und 3 in der Fassung vom und Abs. 4 neu eingefügt am 11. April 2016.
+62
+Abs. 1 in der Fassung vom 11. April 2017.
+63
+Abs. 3 in der Fassung vom 2. Februar 2010.
+64
+Überschrift und Abs. 2 in der Fassung vom 17. Juni 2008.
+65
+Überschrift, Abs. 1 und 2 in der Fassung vom 11. April 2017.
+66
+Überschrift in der Fassung vom 17. Juni 2008; Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 11. April 2017.
+67
+Fassung vom 2. Februar 2010.
+27
+
+34
+
+711.111
+68
+
+Abs. 1, 2 und 3 in der Fassung vom 11. April 2017.
+Bst. n und o in der Fassung vom 2. Februar 2010; Bst. a bis m und p bis q in der Fassung
+vom, Bst. r aufgehoben am 11. April 2017.
 70
-Neu eingefügt am 2. Februar 2010.
+Fassung vom 1. April 2017.
 71
-Fassung vom 2. Februar 2010; Bst. f bis h neu eingefügt und Abs. 2 aufgehoben.
+Abs. 2 in der Fassung vom 2. Februar 2010; Abs. 1 und 3 in der Fassung vom 11. April 2017.
 72
-Neu eingefügt am 2. Februar 2010.
+Abs. 1 in der Fassung vom 11. April 2017.
 73
-Fassung vom 2. Februar 2010; Bst. c und d aufgehoben.
+Abs. 1 in der Fassung vom 11. April 2017.
 74
+Abs. 2 Bst. j in der Fassung vom 2. Februar 2010; Abs. 1, Abs. 2 Bst. c, f, h und i in der
+Fassung vom, Abs. 2 Bst. k bis m neu eingefügt am 11. April 2017.
+75
+Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 11. April 2017, bisheriger Abs. 3 wird
+zu Abs. 2.
+76
+Freisetzungsverordnung, SR 814.911; Einschliessungsverordnung, SR 814.912.
+77
+Abs. 1 in der Fassung vom, Abs. 2 und 3 aufgehoben am 11. April 2017.
+78
+Abs. 2 und 3 aufgehoben am 2. Februar 2010; Abs. 1 Bst. a bis f in der Fassung vom, Bst. g
+bis j neu eingefügt am 11. April 2017.
+79
+Fassung vom 2. Februar 2010.
+80
+Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 11. April 2017.
+81
+Neu eingefügt am 11. April 2017.
+82
+Neu eingefügt am 11. April 2017.
+83
+Fassung vom 2. Februar 2010, Bst. f bis h neu eingefügt und Abs. 2 aufgehoben; Bst. a, b und
+g in der Fassung vom 11. April 2017.
+84
+Neu eingefügt am 2. Februar 2010.
+85
+Fassung vom 2. Februar 2010; Bst. c und d aufgehoben.
+86
 Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden
 Schalleinwirkungen und Laserstrahlen vom 28. Februar 2007, SLV, SR 814.49.
-75
+87
 Abs. 1 in der Fassung vom 17. Juni 2008 und Abs. 2 in der Fassung vom 2. Februar 2010.
-76
+88
 SRSZ 400.111.
-77
+89
 GS 17-707.
-78
+90
 GS 17-683.
-79
+91
 GS 18-33.
-80
+92
 GS 18-269.
-81
+93
 GS 18-444.
-82
+94
 Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 24.
-September 2001; Änderung vom 2. Februar 2010 am 30. April 2010.
-83
+September 2001; Änderungen vom 2. Februar 2010 am 30. April 2010 und vom 11. April 2017
+am 24. August 2017.
+95
 Änderungen vom 18. Dezember 2001 (Abl 2002 10) am 1. Januar 2002, vom 17. und 18.
 Juni 2008 am 1. Juli 2008 (Abl 2008 1323, 1339), vom 2. Februar 2010 am 1. April 2010
-(Abl 2010 336), vom 2. Februar 2010 am 1. April 2010 (Abl 2010 336) und vom 17. Dezember
-2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
-84
-Fassung vom 2. Februar 2010; Ziffern 21.8, 21.9, 60.8, 70.5a, 70.10a und 80.8 neu eingefügt sowie Ziffern 21.5, 22.4, 40.3, 50.5, 70.13 und 70.15 aufgehoben.
-85
-Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
-86
-Fassung vom 18. Dezember 2001.
-87
-Fassung vom 18. Juni 2008.
-88
-Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
-89
-Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
-90
-Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
-91
-Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
-92
-Fassung vom 3. Juli 2001.
-93
-Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
-94
-Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
-95
-Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
+(Abl 2010 336), vom 2. Februar 2010 am 1. April 2010 (Abl 2010 336), vom 17. Dezember
+2013 am 1. Januar 2014 (Abl 2013 2974) und vom 11. April 2017 am 1. November 2017 (Abl
+2017 2169) in Kraft getreten.
 96
-Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
+Fassung vom 2. Februar 2010; Ziffern 21.8, 21.9, 60.8, 70.5a, 70.10a und 80.8 neu eingefügt sowie Ziffern 21.5, 22.4, 40.3, 50.5, 70.13 und 70.15 aufgehoben.
 97
 Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
 98
-Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
+Fassung vom 18. Dezember 2001.
 99
-Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
+Fassung vom 18. Juni 2008.
 100
 Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
 101
@@ -2772,21 +2844,23 @@ Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
 103
 Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
 104
-Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
+Fassung vom 3. Juli 2001.
+69
+
+SRSZ 1.2.2018
+
+35
+
+711.111
 105
+
 Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
-106
 Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
 107
 Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
-66
-
-34
-
-711.111
 108
-
 Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
+109
 Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
 110
 Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
@@ -2795,15 +2869,37 @@ Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
 112
 Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
 113
-Fassung vom 18. Dezember 2001.
+Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
 114
-Fassung vom 18. Juni 2008.
+Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
 115
-SR 814.912.
+Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
 116
 Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
-109
+117
+Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
+118
+Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
+119
+Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
+120
+Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
+121
+Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
+122
+Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
+123
+Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
+124
+Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
+125
+Fassung vom 18. Dezember 2001.
+126
+Fassung vom 18. Juni 2008.
+127
+SR 814.912.
+128
+Bei Anlagen, die dem Arbeitsgesetz nicht unterstehen.
+106
 
-SRSZ 1.1.2015
-
-35
+36
