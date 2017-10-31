@@ -4,1149 +4,665 @@ sr: "414.131.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/249"
 title: "Verordnung der ETH Zürich vom 30. November 2010 über die Zulassung zu den Studien an der ETH Zürich (Zulassungsverordnung ETH Zürich)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/249/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-249-20130101-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/249/20171101/de/xml/fedlex-data-admin-ch-eli-cc-2011-249-20171101-de-xml-8.xml"
+format: "akn"
 ---
 
-Verordnung der ETH Zürich
-über die Zulassung zu den Studien
-an der ETH Zürich
-
 414.131.52
+
+Verordnung der ETH Zürich <br>über die Zulassung zu den Studien <br>an der ETH Zürich
 
 (Zulassungsverordnung ETH Zürich)
-vom 30. November 2010 (Stand am 1. Januar 2013)
+
+vom 30. November 2010 (Stand am 1. November 2017)
 
 Die Schulleitung der ETH Zürich (Schulleitung),
-gestützt auf Artikel 16 des ETH-Gesetzes vom 4. Oktober 19911,
+
+gestützt auf Artikel 16 des ETH-Gesetzes vom 4. Oktober 1991[^1],
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Gegenstand und Geltungsbereich
+###### Art. 1 Gegenstand und Geltungsbereich
 
-1 Diese Verordnung legt die Grundsätze für die Zulassung zu den Studien an der
+<sup>1</sup> Diese Verordnung legt die Grundsätze für die Zulassung zu den Studien an der Eidgenössischen Technischen Hochschule Zürich (ETH Zürich) fest.
 
-Eidgenössischen Technischen Hochschule Zürich (ETH Zürich) fest.
-2 Die
+<sup>2</sup> Die spezifischen Zulassungsvoraussetzungen für die einzelnen Studiengänge richten sich nach dieser Verordnung und nach den Bestimmungen einschlägiger nationaler und internationaler Abkommen und Richtlinien.
 
-spezifischen Zulassungsvoraussetzungen für die einzelnen Studiengänge
-richten sich nach dieser Verordnung und nach den Bestimmungen einschlägiger
-nationaler und internationaler Abkommen und Richtlinien.
+<sup>3</sup>
 
-3 Diese Verordnung gilt nicht für:
+Diese Verordnung gilt nicht für:
 
-a.
+- a. das Doktorat; für dieses gilt die Doktoratsverordnung ETH Zürich vom 1. Juli 2008[^2];
+- b.[^3] die Programme der universitären Weiterbildung; für diese gilt die Weiterbildungsverordnung ETH Zürich vom 26. März 2013[^4].
 
-das Doktorat; für dieses gilt die Doktoratsverordnung ETH Zürich vom
-1. Juli 20082;
+<sup>4</sup> Für die Zulassung zu Studiengängen, für die der ETH-Rat Zulassungsbeschränkungen beschlossen hat, gelten diese Verordnung und die speziellen, von der Schulleitung erlassenen Zulassungsbestimmungen.[^5] Diese speziellen Bestimmungen können von den Grundsätzen der vorliegenden Verordnung abweichen.[^6]
 
-b.
+###### Art. 2 Studienjahr und Zeitpunkt des Studienbeginns
 
-die Programme der universitären Weiterbildung; für diese gilt die Weiterbildungsverordnung vom 14. September 19883.
+<sup>1</sup> Das Studienjahr beginnt an der ETH Zürich mit dem Herbstsemester.
 
-Art. 2
+<sup>2</sup> Zulassungen zum ersten Studienjahr des Bachelor-Studiums sowie erstmalige Zulassungen zum Bachelor-Studium erfolgen nur auf Beginn des Herbstsemesters.
 
-Studienjahr und Zeitpunkt des Studienbeginns
+<sup>3</sup> Zulassungen zum Master-Studium und zu den Studiengängen der didaktischen Ausbildung sowie Wiedereintritte und Studiengangwechsel auf Bachelor-Stufe können auch auf Beginn des Frühjahrssemesters erfolgen, sofern diese Möglichkeit im jeweiligen Studiengang angeboten wird.
 
-1 Das Studienjahr beginnt an der ETH Zürich mit dem Herbstsemester.
-2 Zulassungen
+###### Art. 3 Begriff «Studienfristen»
 
-zum ersten Studienjahr des Bachelor-Studiums sowie erstmalige
-Zulassungen zum Bachelor-Studium erfolgen nur auf Beginn des Herbstsemesters.
+Der Begriff «Studienfristen» umfasst sämtliche das Studium betreffende Fristen, insbesondere:
 
-3 Zulassungen zum Master-Studium und zu den Studiengängen der didaktischen
+- a. die maximal zulässige Studiendauer für das Bachelor- und das Master-Studium sowie für die Studiengänge der didaktischen Ausbildung;
+- b. die Fristen für die Anmeldung zu und die Abmeldung von Leistungskontrollen;
+- c. die Fristen für das Ablegen von Leistungskontrollen;
+- d. vom Rektor oder der Rektorin verfügte individuelle Terminauflagen.
 
-Ausbildung sowie Wiedereintritte und Studiengangwechsel auf Bachelor-Stufe
-können auch auf Beginn des Frühjahrssemesters erfolgen, sofern diese Möglichkeit
-im jeweiligen Studiengang angeboten wird.
+###### Art. 4 Verlängerung und Verkürzung der maximal zulässigen Studiendauer
 
-AS 2011 1641
-1
-SR 414.110
-2
-SR 414.133.1
-3
-SR 414.136
+<sup>1</sup> Erfolgt die Zulassung zu einem Master-Studiengang mit der Auflage, zusätzliche Kreditpunkte nach dem European Credit Transfer System (ECTS-Kreditpunkte) zu erwerben, so berechtigt dies ab einer bestimmten Anzahl Auflagen-ECTS-Kreditpunkte zu einer Verlängerung der maximal zulässigen Studiendauer. Die Schulleitung regelt die Einzelheiten auf Antrag des Rektors oder der Rektorin.
 
-1
+<sup>2</sup> Werden bei der Zulassung zum Studium, bei einem Wiedereintritt oder bei einem Studiengangwechsel ECTS-Kreditpunkte für bisherige Studienleistungen angerechnet, so führt dies zu einer entsprechenden Verkürzung der maximal zulässigen Studiendauer. Die Einzelheiten sind in den Artikeln 43–45 geregelt.[^7]
 
-414.131.52
-Art. 3
+# 2. Kapitel: Zulassungsgrundsätze, Immatrikulation und Exmatrikulation
 
-Hochschule
+## 1. Abschnitt: Zulassungsgrundsätze und Immatrikulation
 
-Begriff «Studienfristen»
+###### Art. 5[^8] Grundsätze
 
-Der Begriff «Studienfristen» umfasst sämtliche das Studium betreffende Fristen,
-insbesondere:
-a.
+<sup>1</sup> Die Zulassung zum Studium setzt den Nachweis der für den gewählten Studiengang erforderlichen Vorbildung, einschliesslich der erforderlichen Sprachkenntnisse, voraus.
 
-die maximal zulässige Studiendauer für das Bachelor- und das Master-Studium sowie für die Studiengänge der didaktischen Ausbildung;
+<sup>2</sup> Die Immatrikulation erfolgt stets für einen bestimmten Studiengang.
 
-b.
+<sup>3</sup> Wer zu einem bestimmten Studiengang zugelassen wird, erwirbt dadurch kein Anrecht auf Zulassung zu einem anderen Studiengang.
 
-die Fristen für die Anmeldung zu und die Abmeldung von Leistungskontrollen;
+###### Art. 6[^9] Zulassungshindernis Studierunfähigkeit
 
-c.
+<sup>1</sup> Gibt es bei einer um Zulassung nachsuchenden Person Indizien für eine medizinisch bedingte Studierunfähigkeit, so kann der Rektor oder die Rektorin ein ärztliches Zeugnis verlangen.
 
-die Fristen für das Ablegen von Leistungskontrollen;
+<sup>2</sup> Studierende, die von der ETH Zürich aufgrund einer ärztlich attestierten Studierunfähigkeit exmatrikuliert worden sind, können nur nach Vorlage eines ärztlichen Zeugnisses, das die Studierfähigkeit bescheinigt, wieder zugelassen werden.
 
-d.
+<sup>3</sup> Bildet in den Fällen nach den Absätzen 1 und 2 das Zeugnis keine hinreichende Entscheidungsgrundlage, so kann die Schulleitung auf Antrag des Rektors oder der Rektorin eine vertrauensärztliche Untersuchung anordnen.
 
-vom Rektor oder der Rektorin verfügte individuelle Terminauflagen.
+<sup>4</sup> Über eine Verweigerung der Zulassung wegen Studierunfähigkeit entscheidet die Schulleitung auf Antrag des Rektors oder der Rektorin.
 
-Art. 4
+###### Art. 6a[^10] Weitere Zulassungshindernisse
 
-Verlängerung und Verkürzung der maximal zulässigen Studiendauer
+<sup>1</sup> Geben dokumentierte Handlungen einer um Zulassung nachsuchenden Person Anlass zur begründeten Annahme, dass eine Zulassung den Betrieb der ETH Zürich oder die Sicherheit ihrer Angehörigen gefährden könnte, so kann die Schulleitung auf Antrag des Rektors oder der Rektorin die Zulassung verweigern.
 
-1 Erfolgt die Zulassung zu einem Master-Studiengang mit der Auflage, zusätzliche
+<sup>2</sup> Wird im Rahmen des Zulassungsverfahrens festgestellt, dass eine um Zulassung nachsuchende Person unehrlich handelt, namentlich indem sie unrichtige oder unvollständige Angaben macht oder ebensolche Dokumente einreicht, so weist der Rektor oder die Rektorin das Gesuch um Zulassung ab. Er oder sie kann der betreffenden Person überdies die Zulassung zu sämtlichen Studien an der ETH Zürich während höchstens dreier Jahre verweigern.
 
-Kreditpunkte nach dem European Credit Transfer System (ECTS-Kreditpunkte) zu
-erwerben, so berechtigt dies ab einer bestimmten Anzahl Auflagen-ECTS-Kreditpunkte zu einer Verlängerung der maximal zulässigen Studiendauer. Die Schulleitung regelt die Einzelheiten auf Antrag des Rektors oder der Rektorin.
-2 Werden bei der Zulassung zum Studium oder bei einem Wiedereintritt ECTS-
+<sup>3</sup> Kommt bei einem Verstoss nach Absatz 2 der Tatbestand einer strafbaren Handlung nach eidgenössischem oder kantonalem Recht in Betracht, so erstattet die ETH Zürich Anzeige. Bei Antragsdelikten kann darauf verzichtet werden.
 
-Kreditpunkte für bisherige Studienleistungen angerechnet, so führt dies zu einer
-entsprechenden Verkürzung der maximal zulässigen Studiendauer. Die Einzelheiten
-sind in den Artikeln 43–45 geregelt.
+<sup>4</sup> Personen, die an der ETH Zürich oder an einer anderen Hochschule endgültig vom Weiterstudium in einem Studiengang ausgeschlossen worden sind, bleiben in sinngemässer Anwendung von Artikel 40 von einer Zulassung zu den entsprechenden Studiengängen an der ETH Zürich ausgeschlossen.
 
-2. Kapitel:
-Zulassungsgrundsätze, Immatrikulation und Exmatrikulation
-1. Abschnitt: Zulassungsgrundsätze und Immatrikulation
-Art. 5
+<sup>5</sup> Für den Fall eines Wiedereintritts in die ETH Zürich gelten die Zulassungshindernisse nach Artikel 42.
 
-Grundsätze
+<sup>6</sup> Überdies gelten die Zulassungshindernisse nach erfolgter Exmatrikulation durch die ETH Zürich nach Artikel 21 Absatz 4.
 
-1 Die Immatrikulation erfolgt stets für einen bestimmten Studiengang.
-2 Wer zu einem bestimmten Studiengang zugelassen wird, erwirbt dadurch kein
+###### Art. 7 Gesuch um Zulassung zum Studium
 
-Anrecht auf Zulassung zu einem anderen Studiengang.
-Art. 6
+<sup>1</sup> Personen, die an der ETH Zürich studieren wollen, müssen ein Gesuch um Zulassung stellen. Mit der Gesuchseinreichung wird das Immatrikulationsverfahren eröffnet.
 
-Generelle Zulassungsvoraussetzungen
+<sup>2</sup> Bei der Zulassung muss eine Anmeldegebühr nach der Gebührenverordnung ETH-Bereich vom 31. Mai 1995[^11] entrichtet werden. Ausgenommen ist der Übertritt von der Eidgenössischen Technischen Hochschule Lausanne (ETH Lausanne).[^12]
 
-1 Die Zulassung zum Studium setzt den Nachweis der für den gewählten Studien-
+<sup>3</sup> Der Rektor oder die Rektorin bestimmt Daten, Fristen und erforderliche Unterlagen für die Zulassung. Sie werden in geeigneter Weise, insbesondere auf der Website der ETH Zürich, veröffentlicht.
 
-gang erforderlichen Vorbildung, einschliesslich der erforderlichen Sprachkenntnisse,
-voraus.
-2 Gibt es Indizien für eine psychisch bedingte Studierunfähigkeit, so kann der Rektor
+<sup>4</sup>
 
-oder die Rektorin ein ärztliches Zeugnis verlangen. Bildet das Zeugnis keine hinreichende Entscheidungsgrundlage, so kann die Schulleitung auf Antrag des Rektors
-oder der Rektorin eine vertrauensärztliche Untersuchung anordnen. Über eine Verweigerung der Zulassung wegen psychisch bedingter Studierunfähigkeit entscheidet
-die Schulleitung auf Antrag des Rektors oder der Rektorin.
-2
+Auf Gesuche wird nicht eingetreten, wenn:
 
-Zulassungsverordnung ETH Zürich
+- a. sie nicht frist- oder formgerecht eingereicht werden; oder
+- b.[^13] die Anmeldegebühr nicht entrichtet wird.
 
-414.131.52
+<sup>5</sup> Bei hochschulübergreifenden Studiengängen (Joint-Degree-Studiengänge) kann die ETH Zürich die Zuständigkeit für das Immatrikulationsverfahren vollständig oder teilweise an eine der beteiligten Hochschulen übertragen. Die Einzelheiten sind in einer Vereinbarung mit den beteiligten Hochschulen zu regeln.
 
-3 Geben
+###### Art. 8 Entscheid über die Zulassung
 
-dokumentierte Handlungen einer um Zulassung nachsuchenden Person
-Anlass zur begründeten Annahme, dass eine Zulassung den Betrieb der ETH Zürich
-oder die Sicherheit ihrer Angehörigen gefährden könnte, so kann die Schulleitung
-auf Antrag des Rektors oder der Rektorin die Zulassung verweigern.
-Art. 7
+<sup>1</sup> Über ein Gesuch um Zulassung zum Studium entscheidet der Rektor oder die Rektorin.
 
-Gesuch um Zulassung zum Studium
+<sup>2</sup> Die Zulassung kann mit Bedingungen und Auflagen verbunden werden.
 
-1 Personen, die an der ETH Zürich studieren wollen, müssen ein Gesuch um Zulas-
-
-sung stellen. Mit der Gesuchseinreichung wird das Immatrikulationsverfahren eröffnet.
-2 Für die Zulassung muss eine Gebühr nach der Gebührenverordnung ETH-Bereich
-
-vom 31. Mai 19954 entrichtet werden. Ausgenommen ist der Übertritt von der Eidgenössischen Technischen Hochschule Lausanne (ETH Lausanne).
-3 Der Rektor oder die Rektorin bestimmt Daten, Fristen und erforderliche Unter-
-
-lagen für die Zulassung. Sie werden in geeigneter Weise, insbesondere auf der
-Website der ETH Zürich, veröffentlicht.
-4 Auf Gesuche wird nicht eingetreten, wenn:
-
-a.
-
-sie nicht frist- oder formgerecht eingereicht werden; oder
-
-b.
-
-die Zulassungsgebühr nicht entrichtet wird.
-
-5 Bei
-
-hochschulübergreifenden Studiengängen (Joint-Degree-Studiengänge) kann
-die ETH Zürich die Zuständigkeit für das Immatrikulationsverfahren vollständig
-oder teilweise an eine der beteiligten Hochschulen übertragen. Die Einzelheiten sind
-in einer Vereinbarung mit den beteiligten Hochschulen zu regeln.
-Art. 8
-
-Entscheid über die Zulassung
-
-1 Über ein Gesuch um Zulassung zum Studium entscheidet der Rektor oder die
-
-Rektorin.
-2 Die Zulassung kann mit Bedingungen und Auflagen verbunden werden.
-
-Art. 9
-
-Zustellung des Entscheids
+###### Art. 9 Zustellung des Entscheids
 
 Der Entscheid über die Zulassung wird dem Bewerber oder der Bewerberin zusammen mit den entsprechenden Unterlagen zugestellt.
-Art. 10
 
-Schulgeld, Semesterbeiträge und weitere Gebühren
+###### Art. 10 Schulgeld, Semesterbeiträge und weitere Gebühren
 
-Das Schulgeld, die Semesterbeiträge sowie die weiteren Gebühren sind in der Gebührenverordnung ETH-Bereich vom 31. Mai 19955 geregelt.
+Das Schulgeld, die Semesterbeiträge sowie die weiteren Gebühren sind in der Gebührenverordnung ETH-Bereich vom 31. Mai 1995[^14] geregelt.
 
-4
-5
+###### Art. 11 Mehrfachstudium[^15]
 
-SR 414.131.7
-SR 414.131.7
+<sup>1</sup> Die gleichzeitige Immatrikulation in mehreren Studiengängen auf derselben Studienstufe ist unzulässig. Ausgenommen sind die Studiengänge der didaktischen Ausbildung.
 
-3
+<sup>2</sup> Die mit einem Mehrfachstudium auf unterschiedlichen Studienstufen verbundenen Gegebenheiten, insbesondere eine stärkere Arbeitsbelastung der Studierenden oder terminliche Überschneidungen, werden nicht als Grund für die Verlängerung einer Studienfrist oder für andere Ausnahmebewilligungen anerkannt.[^16]
 
-414.131.52
-Art. 11
+###### Art. 12[^17] Immatrikulation an mehreren Hochschulen
 
-Hochschule
+<sup>1</sup>
 
-Ausschluss des Mehrfachstudiums auf derselben Studienstufe
+Studierende, die an einer anderen Hochschule immatrikuliert sind, können nicht gleichzeitig an der ETH Zürich immatrikuliert sein. Ausgenommen sind:
 
-Die gleichzeitige Immatrikulation in mehreren Studiengängen auf derselben Studienstufe ist unzulässig. Ausgenommen sind die Studiengänge der didaktischen
-Ausbildung.
-Art. 12
+- a. Austauschstudierende und Gaststudierende;
+- b. Studierende in hochschulübergreifenden Studiengängen;
+- c. Studierende, die an der ETH Zürich ausschliesslich in Studiengängen der didaktischen Ausbildung immatrikuliert sind.
 
-Immatrikulation an mehreren Hochschulen
+<sup>2</sup>
 
-1 Studierende, die an einer anderen Hochschule immatrikuliert sind, können nicht
+Der Rektor oder die Rektorin kann auf Gesuch hin in Einzelfällen weitere Ausnahmen vom Grundsatz nach Absatz 1 bewilligen, sofern die folgenden Voraussetzungen erfüllt sind:
 
-gleichzeitig an der ETH Zürich immatrikuliert sein. Ausgenommen sind:
-a.
+- a. Die Studierenden treten an der ETH Zürich in einen Bachelor- oder Master-Studiengang ein.
+- b. Sie verfügen über mindestens einen Bachelor-Abschluss.
+- c. Sie zeichnen sich durch eine ausserordentlich hohe Leistungsfähigkeit aus, die sich namentlich in der Höhe der Noten und der Anzahl erworbener ECTS-Kreditpunkte pro Semester zeigt.
+- d. Die andere Hochschule ist mit der gleichzeitigen Immatrikulation an der ETH Zürich einverstanden.
 
-Studierende im Rahmen eines Mobilitäts- oder Austauschprogramms;
+<sup>3</sup> Artikel 11 Absatz 2 gilt sinngemäss.
 
-b.
+###### Art. 13 Urlaub
 
-Studierende in hochschulübergreifenden Studiengängen;
+<sup>1</sup> Beurlaubte Studierende bleiben immatrikuliert. Sie müssen eine Semestereinschreibung vornehmen und haben die obligatorischen Semesterbeiträge und gegebenenfalls, namentlich im Falle eines Urlaubs mit Fächerbelegung, weitere Gebühren zu entrichten.
 
-c.
+<sup>2</sup> Die Studienfristen nach Artikel 3 werden durch Urlaub nicht unterbrochen.
 
-Gaststudierende.
+###### Art. 14 Lehrveranstaltungen mit beschränkter Zulassung
 
-2 Gibt es im Laufe der Zeit weitere Kategorien von Studierenden, die von der Be-
+<sup>1</sup> Setzt der Besuch von Lehrveranstaltungen bestimmte Vorkenntnisse oder bestandene Leistungskontrollen voraus, so haben die Studierenden die entsprechenden Nachweise zu erbringen.
 
-stimmung nach Absatz 1 auszunehmen sind, so entscheidet darüber der Rektor oder
-die Rektorin.
-Art. 13
+<sup>2</sup> Die Dozenten und Dozentinnen sind berechtigt, die Zulassung zu solchen Lehrveranstaltungen zu verweigern, wenn dieser Nachweis nicht erbracht wird.
 
-Urlaub
+<sup>3</sup> Der Rektor oder die Rektorin kann auf Antrag eines Departements den Besuch bestimmter Lehrveranstaltungen den Studierenden eines bestimmten Studiengangs vorbehalten.
 
-1 Beurlaubte
+<sup>4</sup> Die Departemente können bei Lehrveranstaltungen die Teilnehmerzahl beschränken. Davon ausgenommen sind Lehrveranstaltungen, die im Vorlesungsverzeichnis als obligatorisch gekennzeichnet sind.
 
-Studierende bleiben immatrikuliert. Sie müssen eine Semestereinschreibung vornehmen und haben die obligatorischen Semesterbeiträge und gegebenenfalls, namentlich im Falle eines Urlaubs mit Fächerbelegung, weitere Gebühren
-zu entrichten.
+###### Art. 15 Immatrikulationsobligatorium
 
-2 Die Studienfristen nach Artikel 3 werden durch Urlaub nicht unterbrochen.
+<sup>1</sup> Die Studierenden müssen so lange an der ETH Zürich immatrikuliert sein, wie sie Leistungen der ETH Zürich beanspruchen.
 
-Art. 14
+<sup>2</sup> Zu den Leistungen gehören insbesondere Lehrveranstaltungen, Leistungskontrollen, die Vergabe von ECTS-Kreditpunkten, Beratung und Betreuung, Bibliotheken und Sammlungen sowie Informatikdienstleistungen.
 
-Lehrveranstaltungen mit beschränkter Zulassung
+###### Art. 16 Immatrikulationsnachweis
 
-1 Setzt der Besuch von Lehrveranstaltungen bestimmte Vorkenntnisse oder bestan-
+<sup>1</sup> Personen, die Leistungen der ETH Zürich oder von Organisationen der Hochschulangehörigen der ETH Zürich in Anspruch nehmen, sind verpflichtet, sich auf Aufforderung hin mittels ETH-Karte (Legitimationskarte) über die Berechtigung zur Benutzung der entsprechenden Leistungen auszuweisen.
 
-dene Leistungskontrollen voraus, so haben die Studierenden die entsprechenden
-Nachweise zu erbringen.
-2 Die Dozenten und Dozentinnen sind berechtigt, die Zulassung zu solchen Lehrver-
+<sup>2</sup> Wer dieser Pflicht nicht nachkommt oder die Berechtigung, Leistungen in Anspruch zu nehmen, nicht nachweisen kann, wird von der entsprechenden Leistung ausgeschlossen.
 
-anstaltungen zu verweigern, wenn dieser Nachweis nicht erbracht wird.
-3 Der Rektor oder die Rektorin kann auf Antrag eines Departements den Besuch
+###### Art. 17 E-Mail-Konto und Verbindlichkeit der Informationen
 
-bestimmter Lehrveranstaltungen den Studierenden eines bestimmten Studiengangs
-vorbehalten.
-4 Die Departemente können bei Lehrveranstaltungen die Teilnehmerzahl beschrän-
+<sup>1</sup> Mit der Immatrikulation wird den Studierenden ein persönliches E-Mail-Konto der ETH Zürich mit entsprechender E-Mailbox zugeteilt.
 
-ken. Davon ausgenommen sind Lehrveranstaltungen, die im Vorlesungsverzeichnis
-als obligatorisch gekennzeichnet sind.
-Art. 15
+<sup>2</sup> Die Studierenden sind verpflichtet, die Mailbox regelmässig zu konsultieren.
 
-Immatrikulationsobligatorium
+<sup>3</sup> Informationen, die das Studium betreffen, gelten als verbindlich zugestellt, sobald sie von der E-Mailbox der ETH Zürich abrufbar sind.
 
-1 Die Studierenden müssen so lange an der ETH Zürich immatrikuliert sein, wie sie
+###### Art. 18 Adressänderung undÄnderung weiterer persönlicher Daten
 
-Leistungen der ETH Zürich beanspruchen.
+<sup>1</sup> Die Studierenden sind verpflichtet, Adressänderungen umgehend über Internet in der entsprechenden Applikation der ETH Zürich einzugeben. Wurde die Adressänderung nicht angezeigt, so gelten Postzustellungen an die bisherige Versandadresse als rechtmässig erfolgt.
 
-4
+<sup>2</sup> Die Studierenden sind verpflichtet, Änderungen ihrer weiteren persönlichen Daten umgehend den Akademischen Diensten[^18] zu melden. Die Meldung muss schriftlich und unter Vorlage der entsprechenden amtlichen Ausweise erfolgen.
 
-Zulassungsverordnung ETH Zürich
+## 2. Abschnitt: Exmatrikulation
 
-414.131.52
-
-2 Zu den Leistungen gehören insbesondere Lehrveranstaltungen, Leistungskontrol-
-
-len, die Vergabe von ECTS-Kreditpunkten, Beratung und Betreuung, Bibliotheken
-und Sammlungen sowie Informatikdienstleistungen.
-Art. 16
-
-Immatrikulationsnachweis
-
-1 Personen, die Leistungen der ETH Zürich oder von Organisationen der Hochschul-
-
-angehörigen der ETH Zürich in Anspruch nehmen, sind verpflichtet, sich auf Aufforderung hin mittels ETH-Karte (Legitimationskarte) über die Berechtigung zur
-Benutzung der entsprechenden Leistungen auszuweisen.
-2 Wer dieser Pflicht nicht nachkommt oder die Berechtigung, Leistungen in An-
-
-spruch zu nehmen, nicht nachweisen kann, wird von der entsprechenden Leistung
-ausgeschlossen.
-Art. 17
-
-E-Mail-Konto und Verbindlichkeit der Informationen
-
-1 Mit der Immatrikulation wird den Studierenden ein persönliches E-Mail-Konto der
-
-ETH Zürich mit entsprechender E-Mailbox zugeteilt.
-2 Die Studierenden sind verpflichtet, die Mailbox regelmässig zu konsultieren.
-3 Informationen, die das Studium betreffen, gelten als verbindlich zugestellt, sobald
-
-sie von der E-Mailbox der ETH Zürich abrufbar sind.
-Art. 18
-
-Adressänderung und Änderung weiterer persönlicher Daten
-
-1 Die Studierenden sind verpflichtet, Adressänderungen umgehend über Internet in
-
-der entsprechenden Applikation der ETH Zürich einzugeben. Wurde die Adressänderung nicht angezeigt, so gelten Postzustellungen an die bisherige Versandadresse
-als rechtmässig erfolgt.
-2 Die Studierenden sind verpflichtet, Änderungen ihrer weiteren persönlichen Daten
-
-umgehend dem Rektorat zu melden. Die Meldung muss schriftlich und unter Vorlage der entsprechenden amtlichen Ausweise erfolgen.
-
-2. Abschnitt: Exmatrikulation
-Art. 19
-
-Wirkung
+###### Art. 19 Wirkung
 
 Durch Exmatrikulation erlöschen alle mit der Immatrikulation erworbenen Rechte.
-Art. 20
 
-Exmatrikulation durch die Studierenden
+###### Art. 20 Exmatrikulation durch die Studierenden
 
-1 Studierende, die vor Studienabschluss aus der ETH Zürich austreten wollen, geben
+<sup>1</sup> Studierende, die vor Studienabschluss aus der ETH Zürich austreten wollen, geben schriftlich oder durch persönliche Vorsprache bei den Akademischen Diensten eine Austrittserklärung (Exmatrikulationserklärung) ab.
 
-schriftlich oder durch persönliche Vorsprache beim Rektorat eine Austrittserklärung
-(Exmatrikulationserklärung) ab.
+<sup>2</sup> Der Rektor oder die Rektorin legt die Modalitäten des Exmatrikulationsverfahrens fest. Diese werden in geeigneter Weise, insbesondere auf der Website der ETH Zürich, veröffentlicht.
 
-5
+###### Art. 21 Exmatrikulation durch die ETH Zürich
 
-414.131.52
+<sup>1</sup> Absolventen und Absolventinnen eines Studiengangs werden mit Datum der Abschlussverfügung (Diplomerteilung) automatisch exmatrikuliert.
 
-Hochschule
+<sup>2</sup>
 
-2 Der Rektor oder die Rektorin legt die Modalitäten des Exmatrikulationsverfahrens
+Im Weiteren werden Studierende insbesondere dann exmatrikuliert, wenn:
 
-fest. Diese werden in geeigneter Weise, insbesondere auf der Website der ETH
-Zürich, veröffentlicht.
-Art. 21
+- a. sie die Zulassung zum Studium gestützt auf unrichtige oder unvollständige Angaben erwirkt haben;
+- b. sie keine Semestereinschreibung vornehmen;
+- c. sie die Zahlungsfristen für das Schulgeld, die obligatorischen Semesterbeiträge und allfällige weitere Gebühren nicht einhalten;
+- d. sie endgültig vom Weiterstudium in einem bestimmten Studiengang ausgeschlossen worden sind;
+- e. gegen sie gestützt auf die Disziplinarordnung ETH Zürich vom 2. November 2004[^19] eine entsprechende Disziplinarmassnahme verhängt worden ist; oder
+- f. eine ärztlich attestierte Studierunfähigkeit vorliegt.
 
-Exmatrikulation durch die ETH Zürich
+<sup>3</sup> Besteht der Verdacht auf Studierunfähigkeit, so kann der Rektor oder die Rektorin ein ärztliches Zeugnis verlangen. Bildet das Zeugnis keine hinreichende Entscheidungsgrundlage, so kann die Schulleitung auf Antrag des Rektors oder der Rektorin eine vertrauensärztliche Untersuchung anordnen. Wird diese verweigert, so entscheidet die Schulleitung abschliessend.
 
-1 Absolventen und Absolventinnen eines Studiengangs werden mit Datum der Ab-
+<sup>4</sup>
 
-schlussverfügung (Diplomerteilung) automatisch exmatrikuliert.
-2 Im Weiteren werden Studierende insbesondere dann exmatrikuliert, wenn:
+Mit der Exmatrikulation nach Absatz 2 kann der Rektor oder die Rektorin gleichzeitig weitere Massnahmen anordnen. Zu diesen gehört insbesondere, dass ein allfälliger Wiedereintritt in die ETH Zürich erst nach Ablauf einer bestimmten Frist möglich ist. Es gelten die folgenden Fristen:
 
-a.
+- a. in Fällen nach Absatz 2 Buchstabe a: höchstens drei Jahre;
+- b. in Fällen eines Ausschlusses nach Absatz 2 Buchstabe e: die Dauer des Ausschlusses;
+- c. in den übrigen Fällen nach Absatz 2: höchstens zwölf Monate.[^20]
 
-sie die Zulassung zum Studium gestützt auf unrichtige oder unvollständige
-Angaben erwirkt haben;
+# 3. Kapitel: Zulassung zum Bachelor-Studium
 
-b.
+## 1. Abschnitt: Allgemeine und spezifische Zulassungsvoraussetzungen
 
-sie keine Semestereinschreibung vornehmen;
+###### Art. 22
 
-c.
+<sup>1</sup> Wer zum Bachelor-Studium an der ETH Zürich zugelassen werden will, muss die Voraussetzungen nach den Artikeln 23–30 erfüllen.
 
-sie die Zahlungsfristen für das Schulgeld, die obligatorischen Semesterbeiträge und allfällige weitere Gebühren nicht einhalten;
+<sup>2</sup> Er oder sie muss überdies allfällige spezifische Zulassungsvoraussetzungen erfüllen; dazu gehören namentlich Zulassungsvoraussetzungen für Inhaberinnen und Inhaber ausländischer oder internationaler Vorbildungsausweise.
 
-d.
+<sup>3</sup> Der Rektor oder die Rektorin aktualisiert die für die einzelnen Länder und die anerkannten Vorbildungsausweise geltenden spezifischen Zulassungsvoraussetzungen jährlich gestützt auf die aktuellen grundsätzlichen Bestimmungen und Empfehlungen der Kammer «universitäre Hochschulen» der Rektorenkonferenz der schweizerischen Hochschulen[^21] und veröffentlicht sie in geeigneter Weise, insbesondere auf der Website der ETH Zürich[^22].[^23]
 
-sie endgültig vom Weiterstudium in einem bestimmten Studiengang ausgeschlossen worden sind;
+## 2. Abschnitt: Zulassung ohne Aufnahmeprüfung
 
-e.
+###### Art. 23 Schweizerische Vorbildungsausweise
 
-gegen sie gestützt auf die Disziplinarordnung ETH Zürich vom 2. November
-20046 eine entsprechende Disziplinarmassnahme verhängt worden ist; oder
+<sup>1</sup>
 
-f.
+Zum Bachelor-Studium an der ETH Zürich werden prüfungsfrei zugelassen die Personen, die einen der folgenden schweizerischen Vorbildungsausweise besitzen:
 
-eine ärztlich attestierte Studierunfähigkeit vorliegt.
+- a. eidgenössischer oder eidgenössisch anerkannter Maturitätsausweis oder gleichwertiger Ausweis einer schweizerischen oder liechtensteinischen Mittelschule;
+- b.[^24] eidgenössisches oder vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) anerkanntes liechtensteinisches Berufsmaturitätszeugnis in Verbindung mit dem Ausweis über die bestandenen Ergänzungsprüfungen;
+- b<sup>bis</sup>.[^25] gesamtschweizerisch anerkanntes Fachmaturitätszeugnis in Verbindung mit dem Ausweis über die bestandenen Ergänzungsprüfungen;
+- c. Bachelor-Abschluss, Diplom, Lizenziat oder Staatsexamen einer schweizerischen universitären Hochschule (universitärer Erstabschluss);
+- d. Bachelor- oder Diplomabschluss einer vom Bund anerkannten Fachhochschule (FH);
+- e.[^26] Diplom einer höheren technischen Lehranstalt (HTL) mit einem vom SBFI verfügten schweizerischen Fachhochschultitel (FH-Titel);
+- f. Bachelor- oder Diplomabschluss einer schweizerischen pädagogischen Hochschule;
+- g. schweizerisches Primarlehrerpatent mit fünfjähriger Ausbildung oder Lehramtsmaturität, im Jahr 2000 oder später erworben;
+- h. Ausweis über zwei nach Massgabe des Regelstudienplans erfolgreich absolvierte Studienjahre mit allen dazugehörenden Prüfungen oder mit bestandener Zwischenprüfung (Vordiplom) an einer schweizerischen universitären Hochschule; die prüfungsfreie Zulassung beschränkt sich in diesem Fall auf die bisherige Studienrichtung.
 
-3 Besteht der Verdacht auf Studierunfähigkeit, so kann der Rektor oder die Rektorin
+<sup>2</sup> Vorbehalten bleibt der Nachweis ausreichender Deutschkenntnisse.
 
-ein ärztliches Zeugnis verlangen. Bildet das Zeugnis keine hinreichende Entscheidungsgrundlage, so kann die Schulleitung auf Antrag des Rektors oder der Rektorin
-eine vertrauensärztliche Untersuchung anordnen. Wird diese verweigert, so entscheidet die Schulleitung abschliessend.
-4 Mit der Exmatrikulation nach Absatz 2 kann der Rektor oder die Rektorin gleich-
+###### Art. 24 Ausländische Vorbildungsausweise
 
-zeitig weitere Massnahmen anordnen. Zu diesen gehört insbesondere, dass ein
-allfälliger Wiedereintritt in die ETH Zürich erst nach Ablauf einer bestimmten Frist
-möglich ist. Die maximal mögliche Frist beträgt 12 Monate.
+<sup>1</sup>
 
-3. Kapitel: Zulassung zum Bachelor-Studium
-1. Abschnitt: Allgemeine und spezifische Zulassungsvoraussetzungen
-Art. 22
-1 Wer zum Bachelor-Studium an der ETH Zürich zugelassen werden will, muss die
+Zum Bachelor-Studium an der ETH Zürich werden prüfungsfrei zugelassen die Personen, die einen der folgenden ausländischen Vorbildungsausweise besitzen:
 
-Voraussetzungen nach den Artikeln 23–30 erfüllen.
-2 Er oder sie muss überdies allfällige spezifische Zulassungsvoraussetzungen erfül-
+- a.
+  allgemeinbildender und hinsichtlich Ausbildungsziel, Ausbildungstiefe und Ausbildungsbreite einer schweizerischen gymnasialen Maturität entsprechender Abschluss einer ausländischen Mittelschule, der zudem:
+  - 1. die Voraussetzungen nach Artikel 25 vollständig erfüllt, und
+  - 2. im Ausstellerstaat dem höchstmöglichen Abschluss der Sekundarstufe II entspricht;
+- b.
+  bei Staaten, die das Übereinkommen vom 11. April 1997[^27] über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region ratifiziert haben, zusätzlich auch:
+  - 1.
+    Bachelor-Abschluss, Diplom, Lizenziat oder Staatsexamen eines mindestens drei Studienjahre (Regelstudienplan) umfassenden Studiengangs, der an einer der ETH Zürich entsprechenden universitären Hochschule des betreffenden Staates absolviert worden ist (universitärer Erstabschluss); für diesen Abschluss gilt zudem:
+    - – er muss in einer Studienrichtung erworben sein, die auch an einer schweizerischen universitären Hochschule angeboten wird und
+    - – sämtliche Studienleistungen für den Abschluss wurden an einer der ETH Zürich entsprechenden universitären Hochschule erworben,
+  - 2. allgemeinbildender Mittelschulabschluss, der die Voraussetzungen nach Buchstabe a nur teilweise erfüllt, ergänzt mit einem Ausweis über mindestens zwei nach Massgabe des Regelstudienplans erfolgreich absolvierte Studienjahre mit allen dazugehörenden Prüfungen einer der ETH Zürich entsprechenden universitären Hochschule des betreffenden Staates; die prüfungsfreie Zulassung beschränkt sich in diesem Fall auf die bisherige Studienrichtung;
+- c. bei anderen Staaten zusätzlich auch: Bachelor-Abschluss, Diplom, Lizenziat oder Staatsexamen eines mindestens drei Studienjahre (Regelstudienplan) umfassenden Studiengangs einer der ETH Zürich entsprechenden universitären Hochschule des betreffenden Staates in den Fachbereichen Mathematik, Naturwissenschaften, Ingenieurwissenschaften oder Medizin (universitärer Erstabschluss).[^28]
 
-len; dazu gehören namentlich Zulassungsvoraussetzungen für Inhaberinnen und
-Inhaber ausländischer oder internationaler Vorbildungsausweise.
+<sup>2</sup> Bei Vorbildungsausweisen aus Staaten, mit denen bilaterale Abkommen über Gleichwertigkeiten im Hochschulbereich bestehen, richtet sich die Zulassung nach dem Abkommen.
 
-6
+<sup>3</sup> Vorbehalten bleibt der Nachweis ausreichender Deutschkenntnisse.
 
-6
+###### Art. 25 Besondere Bestimmungen für die Zulassung <br>aufgrund ausländischer Maturitätsausweise
 
-SR 414.138.1
+<sup>1</sup>
 
-Zulassungsverordnung ETH Zürich
+Ausländische Maturitätsausweise berechtigen zur prüfungsfreien Zulassung zum Bachelor-Studium an der ETH Zürich, wenn:
 
-414.131.52
+- a. die Voraussetzungen nach Artikel 24 Absätze 1 Buchstabe a und 3 erfüllt sind;
+- b.
+  die folgenden Fächer in den letzten zwei Schuljahren vor dem Mittelschulabschluss ununterbrochen Unterrichts- und Prüfungsfächer sowie Fächer der Abschlussprüfung waren:
+  - 1. Mathematik,
+  - 2. Physik, Chemie oder Biologie,
+  - 3. eine Sprache;
+- c. der Notendurchschnitt der Abschlussprüfungen in den drei Prüfungsfächern nach Buchstabe a mindestens 70 Prozent des Maximalwertes erreicht;
+- d. vier weitere Fächer aus den folgenden Disziplinen in den letzten drei Schuljahren Unterrichtsfächer waren: Physik, Naturwissenschaften, Informatik, eine Sprache, Geografie, Geschichte, Wirtschaft; und
+- e. eine offizielle Bescheinigung bestätigt, dass der Maturitätsausweis im Ausstellerstaat den allgemeinen Zugang zu universitären Hochschulen gewährt.[^29]
 
-3 Die spezifischen Zulassungsvoraussetzungen werden jährlich vom Rektor oder der
+<sup>2</sup>
 
-Rektorin aktualisiert und in geeigneter Weise, insbesondere auf der Website der
-ETH Zürich, veröffentlicht.
+Der Rektor oder die Rektorin kann zudem verlangen:
 
-2. Abschnitt: Zulassung ohne Aufnahmeprüfung
-Art. 23
+- a.[^30] den Nachweis eines Studienplatzes in der gewünschten Studienrichtung an einer der ETH Zürich entsprechenden universitären Hochschule des Herkunftsstaates (Ausstellerstaat); der Studienplatznachweis muss für dasselbe Studienjahr gelten, das für die Immatrikulation an der ETH Zürich vorgesehen ist;
+- b. eine Mindestabschlussnote des Maturitätsausweises.
 
-Schweizerische Vorbildungsausweise
+<sup>3</sup> Bei Maturitätsausweisen, für welche die ETH Zürich ein entsprechendes Abkommen abgeschlossen hat, kann eine Zulassung ohne Prüfung ausnahmsweise auch dann gewährt werden, wenn die Voraussetzungen nach Absatz 1 nicht vollständig erfüllt sind.
 
-1 Zum Bachelor-Studium an der ETH Zürich werden prüfungsfrei zugelassen die
+###### Art. 26 Aufnahmeprüfung und Vorbereitungskurs an der ETH Lausanne
 
-Personen, die einen der folgenden schweizerischen Vorbildungsausweise besitzen:
-a.
+<sup>1</sup> Wer an der ETH Lausanne die Aufnahmeprüfung bestanden oder den Cours de mathématiques spéciales (CMS) erfolgreich abgeschlossen hat, wird an der ETH Zürich prüfungsfrei zum Bachelor-Studium zugelassen, sofern die ETH Zürich denselben Zulassungsentscheid gefällt hätte. In den andern Fällen werden Ergänzungsprüfungen verlangt.
 
-eidgenössischer oder eidgenössisch anerkannter Maturitätsausweis oder
-gleichwertiger Ausweis einer schweizerischen oder liechtensteinischen Mittelschule;
+<sup>2</sup> Vorbehalten bleibt der Nachweis ausreichender Deutschkenntnisse.
 
-b.
+## 3. Abschnitt: Zulassung mit Aufnahmeprüfung
 
-eidgenössisches Berufsmaturitätszeugnis in Verbindung mit dem Ausweis
-über die bestandenen Ergänzungsprüfungen;
+###### Art. 27 Aufnahmeprüfung: Voraussetzung der Zulassung und Modalitäten[^31]
 
-c.
+<sup>1</sup> Die Zulassung zur Aufnahmeprüfung setzt den Nachweis ausreichender Deutschkenntnisse voraus.[^32]
 
-Bachelor-Abschluss, Diplom, Lizenziat oder Staatsexamen einer schweizerischen universitären Hochschule (universitärer Erstabschluss);
+<sup>1bis</sup> Der Rektor oder die Rektorin regelt die Modalitäten der Aufnahmeprüfung in einem separaten Reglement. Er oder sie legt die Prüfungsfächer in Absprache mit der ETH Lausanne fest.[^33]
 
-d.
+<sup>2</sup> Der Prüfungsstoff entspricht den Bildungszielen der Maturitäts-Anerkennungsverordnung vom 15. Februar 1995[^34] unter Berücksichtigung der besonderen Bedürfnisse der ETH Zürich.
 
-Bachelor- oder Diplomabschluss einer vom Bund anerkannten Fachhochschule (FH);
+<sup>3</sup> Die Aufnahmeprüfung wird in deutscher Sprache abgelegt, soweit nicht eine Fremdsprache Prüfungsgegenstand ist.
 
-e.
+<sup>4</sup> Die Fächer und Stoffgebiete der Aufnahmeprüfung werden in geeigneter Weise, insbesondere auf der Website der ETH Zürich, veröffentlicht.
 
-Diplom einer höheren technischen Lehranstalt (HTL) mit einem vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI)7 verfügten
-schweizerischen Fachhochschultitel (FH-Titel);
+###### Art. 28 Zulassung mit reduzierter Aufnahmeprüfung
 
-f.
+Zum Bachelor-Studium an der ETH Zürich zugelassen werden mit bestandener reduzierter Aufnahmeprüfung die Personen, die einen der folgenden Ausweise besitzen:
 
-Bachelor- oder Diplomabschluss einer schweizerischen pädagogischen
-Hochschule;
+- a.[^35] kantonaler oder liechtensteinischer gymnasialer Maturitätsausweis, der Artikel 23 Absatz 1 Buchstabe a nicht entspricht;
+- b. schweizerisches Lehrerpatent, das Artikel 23 Absatz 1 Buchstabe a, f oder g nicht entspricht;
+- c.[^36] ausländischer gymnasialer, nicht berufsbildender Maturitätsausweis, der die prüfungsfreie Zulassung nach Artikel 24 Absatz 1 Buchstabe a nicht ermöglicht, jedoch im Ausstellerstaat allgemein zum Studium an einer universitären Hochschule berechtigt; der Rektor oder die Rektorin kann zudem den Nachweis eines Studienplatzes an einer der ETH Zürich entsprechenden universitären Hochschule des Ausstellerstaates verlangen.
 
-g.
+###### Art. 29 Zulassung mit umfassender Aufnahmeprüfung
 
-schweizerisches Primarlehrerpatent mit fünfjähriger Ausbildung oder Lehramtsmaturität, im Jahr 2000 oder später erworben;
+Wer keine der Voraussetzungen nach Artikel 28 erfüllt, wird nach Bestehen einer umfassenden Aufnahmeprüfung zum Bachelor-Studium an der ETH Zürich zugelassen.
 
-h.
+## 4. Abschnitt: Bachelor-Studiengang Staatswissenschaften[^37]
 
-Ausweis über zwei nach Massgabe des Regelstudienplans erfolgreich absolvierte Studienjahre mit allen dazugehörenden Prüfungen oder mit bestandener Zwischenprüfung (Vordiplom) an einer schweizerischen universitären
-Hochschule; die prüfungsfreie Zulassung beschränkt sich in diesem Fall auf
-die bisherige Studienrichtung.
+###### Art. 30
 
-2 Vorbehalten bleibt der Nachweis ausreichender Deutschkenntnisse.
+Für die Zulassung zum Bachelor-Studiengang Staatswissenschaften gelten zusätzlich zu den Voraussetzungen nach den Artikeln 23–29 die Voraussetzungen:[^38]
 
-Art. 24
+- a. nach den Bestimmungen der Leistungsvereinbarung vom 8. Februar/11. März 2011 zwischen der ETH Zürich und dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport für den Bachelor-Studiengang Staatswissenschaften (Berufsoffizier)[^39]; und
+- b. nach Artikel 4 Absätze 2 und 3 der Verordnung vom 24. September 2004[^40] über die Militärakademie an der ETH Zürich.
 
-Ausländische Vorbildungsausweise
+# 4. Kapitel: Zulassung zum Master-Studium
 
-1 Zum Bachelor-Studium an der ETH Zürich werden prüfungsfrei zugelassen die
+###### Art. 31 Allgemeine Zulassungsvoraussetzungen
 
-Personen, die einen der folgenden ausländischen Vorbildungsausweise besitzen:
-a.
+<sup>1</sup>
 
-7
+Die Zulassung zum Master-Studium an der ETH Zürich setzt voraus:
 
-allgemeinbildender und hinsichtlich Ausbildungsziel, Ausbildungstiefe und
-Ausbildungsbreite einer schweizerischen gymnasialen Maturität entspreDie Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+- a.[^41] ein Bachelor-Diplom mit Studienleistungen im Umfang von mindestens 180 ECTS-Kreditpunkten einer von der ETH Zürich anerkannten Hochschule oder einen mindestens gleichwertigen Hochschulabschluss in einer für den gewählten Master-Studiengang qualifizierenden Studienrichtung; und
+- b. die für das gewählte Studium erforderlichen Sprachkenntnisse.
 
-7
+<sup>2</sup> Die Departemente können für die Zulassung zu den spezialisierten Master-Studiengängen zusätzliche Voraussetzungen aufstellen. Diese müssen für alle Bewerberinnen und Bewerber die gleichen sein.
 
-414.131.52
+<sup>3</sup> Ein Bachelor-Diplom einer Hochschule ermöglicht nur dann die Zulassung zum Master-Studium an der ETH Zürich, wenn dieses im Hochschulsystem, in dem es erworben wurde, die auflagenfreie Zulassung zum gewünschten universitären Master-Studium erlaubt. Der Rektor oder die Rektorin kann zudem den Nachweis eines Studienplatzes in der gewünschten Studienrichtung an einer der ETH Zürich entsprechenden universitären Hochschule des Ausstellerstaates verlangen. Der Studienplatznachweis muss für dasselbe Studienjahr gelten, das für die Immatrikulation an der ETH Zürich vorgesehen ist.[^42]
 
-Hochschule
+###### Art. 32 Spezifische Zulassungsvoraussetzungen
 
-chender Abschluss einer ausländischen Mittelschule, sofern die Voraussetzungen nach Artikel 25 vollständig erfüllt sind;
-b.
+<sup>1</sup> …[^43]
 
-bei Staaten, die das Übereinkommen vom 11. April 19978 über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region
-ratifiziert haben, zusätzlich auch:
-1. Bachelor-Abschluss, Diplom, Lizenziat oder Staatsexamen einer universitären Hochschule des betreffenden Staates (universitärer Erstabschluss),
-2. allgemeinbildender Mittelschulabschluss, der die Voraussetzungen nach
-Buchstabe a nur teilweise erfüllt, ergänzt mit einem Ausweis über mindestens zwei nach Massgabe des Regelstudienplans erfolgreich absolvierte Studienjahre mit allen dazugehörenden Prüfungen einer universitären Hochschule des betreffenden Staates; die prüfungsfreie Zulassung beschränkt sich in diesem Fall auf die bisherige
-Studienrichtung;
+<sup>2</sup>
 
-c.
+Jedes Departement formuliert die spezifischen Zulassungsvoraussetzungen für jeden Master-Studiengang, für den es verantwortlich ist. Es definiert insbesondere:
 
-bei anderen Staaten zusätzlich auch: Bachelor-Abschluss, Diplom, Lizenziat
-oder Staatsexamen einer universitären Hochschule des betreffenden Staates
-in den Fachbereichen Mathematik, Naturwissenschaften, Ingenieurwissenschaften oder Medizin (universitärer Erstabschluss).
+- a. die für den Master-Studiengang qualifizierenden Studienrichtungen;
+- b. die in jedem Fachgebiet erforderlichen Kenntnisse und Fähigkeiten;
+- c. die erforderlichen Sprachkenntnisse;
+- d. bei spezialisierten Master-Studiengängen: zusätzlich die leistungsbezogenen Voraussetzungen (Mindestnoten usw.).
 
-2 Bei
+<sup>3</sup> Es kann für Fälle, in denen zwischen dem Erwerb des qualifizierenden Studienabschlusses und dem Gesuch um Zulassung zum Master-Studium an der ETH Zürich mehr als vier Jahre liegen, eine Zulassung mit Auflagen vorsehen auch für Studienabschlüsse, die im Regelfall die auflagenfreie Zulassung zu einem bestimmten Master-Studiengang ermöglichen.
 
-Vorbildungsausweisen aus Staaten, mit denen bilaterale Abkommen über
-Gleichwertigkeiten im Hochschulbereich bestehen, richtet sich die Zulassung nach
-dem Abkommen.
+<sup>4</sup> Die Zulassungsvoraussetzungen bedürfen der Genehmigung des Rektors oder der Rektorin.
 
-3 Vorbehalten bleibt der Nachweis ausreichender Deutschkenntnisse.
+<sup>5</sup> Sie werden im Studienreglement für den entsprechenden Master-Studiengang festgeschrieben und in geeigneter Weise, insbesondere auf der Website der ETH Zürich, veröffentlicht.
 
-Art. 25
+###### Art. 33 Zulassung mit Bedingungen oder Auflagen
 
-Besondere Bestimmungen für die Zulassung
-aufgrund ausländischer Maturitätsausweise
+Das Departement kann die Zulassung im Einzelfall, abhängig von der Qualifikation und den Vorkenntnissen des Bewerbers oder der Bewerberin, vom Nachweis zusätzlicher Kenntnisse und Fähigkeiten abhängig machen. Diese müssen:
 
-1 Ausländische Maturitätsausweise berechtigen zur prüfungsfreien Zulassung zum
+- a. vor Eintritt ins Master-Studium nachgewiesen werden (Zulassung mit Bedingungen); oder
+- b. während des Master-Studiums innerhalb der dafür gesetzten Frist erworben werden (Zulassung mit Auflagen).
 
-Bachelor-Studium an der ETH Zürich, wenn:
+###### Art. 34[^44] Bachelor-Diplom einer ETH
 
-8
+<sup>1</sup> Ein Bachelor-Diplom der ETH Zürich berechtigt zur Zulassung zu mindestens einem konsekutiven Master-Studiengang der ETH Zürich. Davon ausgenommen ist das Bachelor-Diplom im Bachelor-Studiengang Staatswissenschaften.
 
-8
+<sup>2</sup> Ein Bachelor-Diplom der ETH Lausanne berechtigt zur Zulassung zum konsekutiven Master-Studiengang in der entsprechenden Studienrichtung an der ETH Zürich. Vorbehalten bleibt der Nachweis der für den gewählten Studiengang erforderlichen Sprachkenntnisse.
 
-a.
+# 5. Kapitel: Zulassung zu anderen Studien
 
-die folgenden Fächer in den letzten zwei Schuljahren vor dem Mittelschulabschluss ununterbrochen Unterrichts- und Prüfungsfächer sowie Fächer der
-Abschlussprüfung waren:
-1. Mathematik,
-2. Physik, Chemie oder Biologie,
-3. eine Sprache;
+###### Art. 35 Didaktische Ausbildung
 
-b.
+<sup>1</sup> Die Voraussetzungen für die Zulassung zu den Studiengängen der didaktischen Ausbildung sind in den entsprechenden Studienreglementen geregelt.
 
-der Notendurchschnitt der Abschlussprüfungen in den drei Prüfungsfächern
-nach Buchstabe a mindestens 70 Prozent des Maximalwertes erreicht;
+<sup>2</sup> Sie können von den Grundsätzen in dieser Verordnung abweichen.
 
-c.
+###### Art. 36[^45] Austauschstudium
 
-vier weitere Fächer aus den folgenden Disziplinen in den letzten drei Schuljahren Unterrichtsfächer waren: Physik, Naturwissenschaften, Anwendungen
-der Mathematik, eine Sprache, Geografie, Geschichte, Wirtschaft; und
+<sup>1</sup> Wer an einer universitären Hochschule immatrikuliert ist, die mit der ETH Zürich ein Austauschabkommen abgeschlossen hat, kann zu einem Austauschstudium an der ETH Zürich zugelassen werden, sofern die im jeweiligen Abkommen festgelegten Zulassungsvoraussetzungen erfüllt sind. Die Modalitäten richten sich nach dem Abkommen.
 
-SR 0.414.8
+<sup>2</sup> Zulassungsbeschränkungen für normale Studierende gelten auch für Austauschstudierende.
 
-Zulassungsverordnung ETH Zürich
+<sup>3</sup> Austauschstudierende sind nicht berechtigt, an der ETH Zürich akademische Abschlüsse zu erwerben.
 
-d.
+<sup>4</sup> Der Rektor oder die Rektorin bestimmt die administrativen Aufnahmemodalitäten.
 
-414.131.52
+###### Art. 37 Gaststudium
 
-eine offizielle Bescheinigung bestätigt, dass der Maturitätsausweis im Ausstellerstaat den allgemeinen Zugang zu universitären Hochschulen gewährt.
+<sup>1</sup> Wer an einer universitären Hochschule mit Promotionsrecht immatrikuliert ist und nicht im Rahmen eines Austauschabkommens an die ETH Zürich kommen kann, kann zu einem Gaststudium an der ETH Zürich zugelassen werden.[^46]
 
-2 Der Rektor oder die Rektorin kann zudem verlangen:
+<sup>2</sup> Es besteht kein Anspruch auf Zulassung zu einem Gaststudium.
 
-a.
+<sup>3</sup> Ein Gaststudium wird für maximal zwei Semester bewilligt.
 
-den Nachweis eines Studienplatzes an einer der ETH Zürich entsprechenden
-universitären Hochschule des Herkunftsstaates (Ausstellerstaat);
+<sup>4</sup> Zulassungsbeschränkungen für normale Studierende gelten auch für Gaststudierende.
 
-b.
+<sup>5</sup> Die Zulassung zum Gaststudium sowie die Fächerbelegung durch die Gaststudierenden bedürfen der Zustimmung des für den jeweiligen Studiengang verantwortlichen Departements. Die Departemente sind berechtigt, die Anzahl Studienplätze für Gaststudierende zu begrenzen.
 
-eine Mindestabschlussnote des Maturitätsausweises.
+<sup>6</sup> Gaststudierende sind nicht berechtigt, an der ETH Zürich akademische Abschlüsse zu erwerben.
 
-3 Bei Maturitätsausweisen, für welche die ETH Zürich ein entsprechendes Abkom-
+<sup>7</sup> Der Rektor oder die Rektorin bestimmt die administrativen Aufnahmemodalitäten.[^47]
 
-men abgeschlossen hat, kann eine Zulassung ohne Prüfung ausnahmsweise auch
-dann gewährt werden, wenn die Voraussetzungen nach Absatz 1 nicht vollständig
-erfüllt sind.
-Art. 26
+###### Art. 38 Fachstudierende
 
-Aufnahmeprüfung und Vorbereitungskurs an der ETH Lausanne
+<sup>1</sup> Wer an einer Hochschule immatrikuliert ist, die mit der ETH Zürich ein entsprechendes Abkommen abgeschlossen hat, oder wer an einem Ausbildungsprogramm teilnimmt, für das ein Abkommen mit der ETH Zürich besteht, kann als Fachstudierende oder Fachstudierender an der ETH Zürich einzelne Lehrveranstaltungen besuchen und die entsprechenden Leistungskontrollen ablegen.[^48]
 
-1 Wer an der ETH Lausanne die Aufnahmeprüfung bestanden oder den Cours de
+<sup>1bis</sup> Als Fachstudierende oder Fachstudierender wird überdies zugelassen, wer an einer anderen schweizerischen universitären Hochschule als Doktorandin oder Doktorand immatrikuliert ist, sofern die Leiterin oder der Leiter der Doktorarbeit schriftlich bestätigt, dass der Besuch einzelner Lehrveranstaltungen an der ETH Zürich im Rahmen des Doktoratsstudiums erfolgt.[^49]
 
-mathématiques spéciales (CMS) erfolgreich abgeschlossen hat, wird an der ETH
-Zürich prüfungsfrei zum Bachelor-Studium zugelassen, sofern die ETH Zürich
-denselben Zulassungsentscheid gefällt hätte. In den andern Fällen werden Ergänzungsprüfungen verlangt.
-2 Vorbehalten bleibt der Nachweis ausreichender Deutschkenntnisse.
+<sup>2</sup> Zulassungsbeschränkungen für normale Studierende gelten auch für Fachstudierende.
 
-3. Abschnitt: Zulassung mit Aufnahmeprüfung
-Art. 27
+<sup>3</sup> Fachstudierende sind nicht berechtigt, an der ETH Zürich akademische Abschlüsse zu erwerben.
 
-Modalitäten der Aufnahmeprüfung
+<sup>4</sup> Der Rektor oder die Rektorin bestimmt die administrativen Aufnahmemodalitäten.[^50]
 
-1 Der Rektor oder die Rektorin regelt die Modalitäten der Aufnahmeprüfung in
+###### Art. 39 Hörer und Hörerinnen
 
-einem separaten Reglement. Er oder sie legt die Prüfungsfächer in Absprache mit
-der ETH Lausanne fest.
-2 Der Prüfungsstoff entspricht den Bildungszielen der Maturitäts-Anerkennungsver-
+<sup>1</sup> Wer Lehrveranstaltungen besuchen, aber keinen akademischen Abschluss erwerben will, kann als Hörer oder Hörerin zugelassen werden. Es besteht kein Anspruch auf Zulassung.
 
-ordnung vom 15. Februar 19959 unter Berücksichtigung der besonderen Bedürfnisse
-der ETH Zürich.
-3 Die
+<sup>2</sup>
 
-Aufnahmeprüfung wird in deutscher Sprache abgelegt, soweit nicht eine
-Fremdsprache Prüfungsgegenstand ist.
+Hörer und Hörerinnen sind nicht berechtigt, an der ETH Zürich:
 
-4 Die Fächer und Stoffgebiete der Aufnahmeprüfung werden in geeigneter Weise,
+- a. Leistungskontrollen abzulegen;
+- b. Kreditpunkte zu erwerben;
+- c. akademische Abschlüsse zu erwerben.
 
-insbesondere auf der Website der ETH Zürich, veröffentlicht.
-Art. 28
+<sup>3</sup> Zulassungsbeschränkungen für normale Studierende gelten auch für Hörer und Hörerinnen.
 
-Zulassung mit reduzierter Aufnahmeprüfung
+<sup>4</sup> Die Departemente sowie die Dozenten und Dozentinnen können Hörer und Hörerinnen von bestimmten Lehrveranstaltungen, die nicht allgemein freigegeben sind, ausschliessen oder sie nur so weit zulassen, als sie sich über entsprechende Vorkenntnisse ausweisen und es die Raum-, Ausrüstungs- und Betreuungsverhältnisse erlauben. Spezifische Zulassungsbeschränkungen für Hörer und Hörerinnen werden im Vorlesungsverzeichnis angekündigt.
 
-Zum Bachelor-Studium an der ETH Zürich zugelassen werden mit bestandener
-reduzierter Aufnahmeprüfung die Personen, die einen der folgenden Ausweise
-besitzen:
+<sup>5</sup> Bei fehlendem Einvernehmen mit den zuständigen Dozenten und Dozentinnen entscheidet der Rektor oder die Rektorin über die Zulassung zu den entsprechenden Lehrveranstaltungen.
 
-9
+# 6. Kapitel: Einschränkung der Studienwahl, Studiengangwechsel, <br>Wiedereintritt und Anrechnung von Studienleistungen
 
-SR 413.11
+## 1. Abschnitt: Einschränkung der Studienwahl, Studiengangwechsel und <br>Wiedereintritt
 
-9
+###### Art. 40 Einschränkung der Studienwahl
 
-414.131.52
+<sup>1</sup>
 
-Hochschule
+Für Personen, die an der ETH Zürich endgültig vom Weiterstudium in einem bestimmten Studiengang ausgeschlossen worden sind, gilt:
 
-a.
+- a. Sind sie ausgeschlossen worden, weil sie Leistungskontrollen nicht bestanden haben, so bleiben sie von der Immatrikulation ins Bachelor- und Master-Studium derselben oder einer vergleichbaren Studienrichtung an der ETH Zürich ausgeschlossen.
+- b. Sind sie ausgeschlossen worden, weil sie Studienfristen nicht eingehalten haben, so bleiben sie von der Immatrikulation ins Bachelor- und Master-Studium derselben Studienrichtung an der ETH Zürich ausgeschlossen.
 
-kantonaler oder liechtensteinischer Maturitätsausweis, der Artikel 23 Absatz 1 Buchstabe a nicht entspricht;
+<sup>2</sup>
 
-b.
+Für Personen, die an einer anderen Hochschule endgültig vom Weiterstudium in einem bestimmten Studiengang ausgeschlossen worden sind, weil sie Leistungskontrollen nicht bestanden oder Studienfristen nicht eingehalten haben, und die sich um die Aufnahme an die ETH Zürich bewerben, gilt:
 
-schweizerisches Lehrerpatent, das Artikel 23 Absatz 1 Buchstabe a, f oder g
-nicht entspricht;
+- a.[^51] Sie erhalten keine Zulassung zu denjenigen Studiengängen, von denen sie an der Herkunftshochschule ausgeschlossen worden sind.
+- b. Sie erhalten keine Zulassung zu vergleichbaren Bachelor- und Master-Studiengängen.
 
-c.
+<sup>3</sup> Die Grundsätze nach den Absätzen 1 und 2 gelten sinngemäss auch für die Studiengänge der didaktischen Ausbildung.
 
-ausländischer Maturitäts- oder Studienausweis, der die prüfungsfreie Zulassung nach Artikel 24 Absatz 1 Buchstabe a nicht ermöglicht, jedoch im Ausstellerstaat allgemein zum Studium an einer universitären Hochschule berechtigt; der Rektor oder die Rektorin kann zudem den Nachweis eines
-Studienplatzes an einer der ETH Zürich entsprechenden universitären Hochschule des Ausstellerstaates verlangen.
+<sup>4</sup> Die Schulleitung führt auf Antrag des Rektors oder der Rektorin eine Liste der vergleichbaren Studienrichtungen nach den Absätzen 1 Buchstabe a und 2 Buchstabe b und veröffentlicht sie auf der Website der ETH Zürich[^52].[^53]
 
-Art. 29
+###### Art. 41 Studiengangwechsel vor Erwerb eines Studienabschlusses
 
-Zulassung mit umfassender Aufnahmeprüfung
+<sup>1</sup> Nach Eintritt ins Bachelor-Studium an der ETH Zürich kann vor Erwerb des Bachelor-Diploms zweimal der Studiengang gewechselt werden. Ein zweiter Studiengangwechsel ist jedoch nicht zulässig, wenn ein endgültiger Ausschluss aus dem ersten und zweiten Herkunftsstudiengang vorliegt.[^54]
 
-Wer keine der Voraussetzungen nach Artikel 28 erfüllt, wird nach Bestehen einer
-umfassenden Aufnahmeprüfung zum Bachelor-Studium an der ETH Zürich zugelassen.
+<sup>2</sup> Erfolgt ein Studiengangwechsel nach nicht bestandener Basisprüfung, so muss im neuen Bachelor-Studiengang stets die gesamte Basisprüfung abgelegt werden.
 
-4. Abschnitt: Bachelor-Studiengang Berufsoffizier
-Art. 30
-Für die Zulassung zum Bachelor-Studiengang Berufsoffizier gelten zusätzlich zu
-den Voraussetzungen nach den Artikeln 23–29 die Voraussetzungen:
-a.
+<sup>3</sup>
 
-nach den Bestimmungen der Leistungsvereinbarung vom 8. Februar/11. März 2011 zwischen der ETH Zürich und dem Eidgenössischen
-Departement für Verteidigung, Bevölkerungsschutz und Sport für den Bachelor-Studiengang Staatswissenschaften (Berufsoffizier)10; und
+Nach Eintritt ins Master-Studium an der ETH Zürich kann vor Erwerb des Master-Diploms einmal der Studiengang gewechselt werden, sofern:
 
-b.
+- a. kein endgültiger Ausschluss aus dem Herkunftsstudiengang vorliegt; und
+- b. die Zulassungsvoraussetzungen für den neuen Master-Studiengang erfüllt sind.
 
-nach Artikel 4 Absätze 2 und 3 der Verordnung vom 24. September 200411
-über die Militärakademie an der ETH Zürich.
+<sup>4</sup> Vorbehalten bleibt bei jedem Studiengangwechsel die Einschränkung der Studienwahl nach Artikel 40.
 
-4. Kapitel: Zulassung zum Master-Studium
-Art. 31
+<sup>5</sup>
 
-Allgemeine Zulassungsvoraussetzungen
+Im neuen Studiengang gelten die regulären Studienfristen. Vorbehalten bleiben:
 
-1 Die Zulassung zum Master-Studium an der ETH Zürich setzt voraus:
+- a. eine allfällige Reduktion der maximal zulässigen Studiendauer, wenn im neuen Studiengang ECTS-Kreditpunkte für bisherige Studienleistungen angerechnet werden;
+- b. besondere Bestimmungen für die Fristen der Basisprüfung, wenn den Studierenden im neuen Bachelor-Studiengang nur noch ein Versuch für die Basisprüfung zusteht.
 
-10
-11
+<sup>6</sup> Die Schulleitung bestimmt auf Antrag des Rektors oder der Rektorin die Berechnungsmodi für die Vorbehalte nach Absatz 5 in einer Weisung und veröffentlicht sie auf der Website der ETH Zürich[^55].[^56]
 
-10
+###### Art. 42 Wiedereintritt in die ETH Zürich
 
-a.
+<sup>1</sup> Studierende, die aus der ETH Zürich ausgetreten oder von der ETH Zürich exmatrikuliert worden sind, können sich erneut in einen Studiengang an der ETH Zürich immatrikulieren, sofern die entsprechenden Voraussetzungen erfüllt sind.
 
-ein Bachelor-Diplom von mindestens 180 ECTS-Kreditpunkten einer Hochschule oder einen mindestens gleichwertigen Hochschulabschluss in einer
-für den gewählten Master-Studiengang qualifizierenden Studienrichtung;
-und
+<sup>2</sup> Vorbehalten bleibt bei jedem Wiedereintritt die Einschränkung der Studienwahl nach Artikel 40.
 
-b.
+<sup>3</sup>
 
-die für das gewählte Studium erforderlichen Sprachkenntnisse.
+Für den Wiedereintritt in denselben Studiengang gelten die folgenden besonderen Bestimmungen:
 
-Zu finden unter www.rechtssammlung.ethz.ch (RSETHZ 801.1).
-SR 414.131.1
+- a. Die maximal zulässige Studiendauer reduziert sich um die Anzahl derjenigen Semester, für die in früheren Immatrikulationen eine Einschreibung in diesen Studiengang bestand.
+- b. Der Wiedereintritt ist nur möglich, wenn der Studienabschluss innerhalb der Frist nach Buchstabe a erworben werden kann. Die Berechnung erfolgt auf der Grundlage von 30 ECTS-Kreditpunkten pro Halbjahr.
+- c.[^57] Muss in einem Bachelor-Studiengang die Basisprüfung abgelegt werden, so ist der Wiedereintritt nur möglich, wenn die Fristen für die Basisprüfung nach Artikel 24 der Leistungskontrollenverordnung ETH Zürich vom 22. Mai 2012[^58] eingehalten werden können. Die Fristen beginnen mit dem erstmaligen Eintritt in den Bachelor-Studiengang zu laufen. Sie werden durch den Austritt aus dem Bachelor-Studiengang nicht unterbrochen.
+- d. Die Bestimmungen nach den Buchstaben a und c gelten nicht, wenn der Austritt aus einem Bachelor-Studiengang spätestens am Ende des zweiten Semesters erfolgt und ohne dass die Basisprüfung abgelegt wurde. In diesem Fall gelten bei einem Wiedereintritt in denselben Bachelor-Studiengang die regulären Studienfristen.
 
-Zulassungsverordnung ETH Zürich
+<sup>4</sup>
 
-414.131.52
+Erfolgt der Wiedereintritt in einen anderen Studiengang, so gelten in diesem die regulären Studienfristen. Vorbehalten bleiben:
 
-2 Die Departemente können für die Zulassung zu den spezialisierten Master-Stu-
+- a. eine allfällige Reduktion der maximal zulässigen Studiendauer, wenn im neuen Studiengang ECTS-Kreditpunkte für bisherige Studienleistungen angerechnet werden;
+- b. besondere Bestimmungen für die Fristen der Basisprüfung, wenn den Studierenden im neuen Bachelor-Studiengang nur noch ein Versuch für die Basisprüfung zusteht.
 
-diengängen zusätzliche Voraussetzungen aufstellen. Diese müssen für alle Bewerberinnen und Bewerber die gleichen sein.
-3 Ein Bachelor-Diplom einer Hochschule ermöglicht nur dann die Zulassung zum
+<sup>5</sup> Die Schulleitung bestimmt auf Antrag des Rektors oder der Rektorin die Berechnungsmodi für die Vorbehalte nach Absatz 4 in einer Weisung und veröffentlicht sie auf der Website der ETH Zürich[^59].[^60]
 
-Master-Studium an der ETH Zürich, wenn dieses im Hochschulsystem, in dem es
-erworben wurde, die auflagenfreie Zulassung zum gewünschten universitären Master-Studium erlaubt. Der Rektor oder die Rektorin kann zudem den Nachweis eines
-Studienplatzes verlangen.
-Art. 32
+## 2. Abschnitt: Anrechnung von Studienleistungen und Erlass von Leistungskontrollen
 
-Spezifische Zulassungsvoraussetzungen
+###### Art. 43 Grundsätze
 
-1 Die Schulleitung legt auf Antrag des Rektors oder der Rektorin die Grundsätze und
+<sup>1</sup> Bei der Zulassung von Studierenden aus anderen Hochschulen oder aus anderen Studiengängen der ETH Zürich sowie bei Wiedereintritt in die ETH Zürich können ECTS-Kreditpunkte für bisherige Studienleistungen angerechnet werden.
 
-den Rahmen für den Erlass spezifischer Zulassungsvoraussetzungen fest.
-2 Jedes
+<sup>2</sup> Von nicht bestandenen Leistungskontrollen werden keine ECTS-Kreditpunkte angerechnet.
 
-Departement formuliert die spezifischen Zulassungsvoraussetzungen für
-jeden Master-Studiengang, für den es verantwortlich ist. Es definiert insbesondere:
-a.
+<sup>3</sup> Eine allfällige Anrechnung kann nur dann erfolgen, wenn die erworbenen Kenntnisse und Fähigkeiten inhaltlicher Bestandteil des gewünschten Studiengangs der ETH Zürich sind.
 
-die für den Master-Studiengang qualifizierenden Studienrichtungen;
+<sup>4</sup> Über die Anrechnung entscheidet der Rektor oder die Rektorin auf Antrag des aufnehmenden Departements. Er oder sie kann diese Kompetenz den Departementen übertragen.
 
-b.
+<sup>5</sup> Es besteht kein Anspruch auf Anrechnung. Vorbehalten bleiben entsprechende Regelungen in den Studienreglementen einzelner Studiengänge.
 
-die in jedem Fachgebiet erforderlichen Kenntnisse und Fähigkeiten;
+<sup>6</sup> Der Rektor oder die Rektorin kann auf Antrag des aufnehmenden Departements verlangen, dass Studierende bereits bestandene Leistungskontrollen, einschliesslich ganzer Prüfungsblöcke, erneut ablegen, wenn zwischen dem Ablegen der Leistungskontrolle und dem Gesuch um Anrechnung mehr als sechs Jahre liegen.
 
-c.
+<sup>7</sup> Werden Studienleistungen angerechnet, so führt dies im neuen Studiengang zu einer entsprechenden Reduktion der maximal zulässigen Studiendauer. Davon ausgenommen sind Wiedereintritte in denselben Studiengang nach Artikel 42 Absatz 3.
 
-die erforderlichen Sprachkenntnisse;
+<sup>8</sup> Die Schulleitung bestimmt auf Antrag des Rektors oder der Rektorin den Berechnungsmodus für die Reduktion nach Absatz 7 in einer Weisung und veröffentlicht sie auf der Website der ETH Zürich[^61].[^62]
 
-d.
+###### Art. 44 Besondere Bestimmungen für die Bachelor-Stufe
 
-bei spezialisierten Master-Studiengängen: zusätzlich die leistungsbezogenen
-Voraussetzungen (Mindestnoten usw.).
+<sup>1</sup>
 
-3 Es kann für Fälle, in denen zwischen dem Erwerb des qualifizierenden Studienab-
+Bei der Zulassung zum Bachelor-Studium können ECTS-Kreditpunkte für bisherige Studienleistungen angerechnet werden. Dies gilt unabhängig davon, ob die Kreditpunkte bereits für einen Studienabschluss angerechnet worden sind. Es können maximal angerechnet werden:
 
-schlusses und dem Gesuch um Zulassung zum Master-Studium an der ETH Zürich
-mehr als vier Jahre liegen, eine Zulassung mit Auflagen vorsehen auch für Studienabschlüsse, die im Regelfall die auflagenfreie Zulassung zu einem bestimmten
-Master-Studiengang ermöglichen.
-4 Die Zulassungsvoraussetzungen bedürfen der Genehmigung des Rektors oder der
+- a. 120 ECTS-Kreditpunkte, sofern diese an der ETH Zürich oder an der ETH Lausanne erworben worden sind;
+- b. 60 ECTS-Kreditpunkte, sofern diese an einer anderen Hochschule erworben worden sind.
 
-Rektorin.
-5 Sie
+<sup>2</sup> Die Einschränkung nach Absatz 1 Buchstabe a gilt nicht für Wiedereintritte in denselben Bachelor-Studiengang.
 
-werden im Studienreglement für den entsprechenden Master-Studiengang
-festgeschrieben und in geeigneter Weise, insbesondere auf der Website der ETH
-Zürich, veröffentlicht.
-Art. 33
+<sup>3</sup> Die Einschränkung nach Absatz 1 Buchstabe b gilt nicht für Hochschulen, mit welchen die ETH Zürich entsprechende Abkommen abgeschlossen hat.
 
-Zulassung mit Bedingungen oder Auflagen
+###### Art. 45 Besondere Bestimmungen für die Master-Stufe
 
-Das Departement kann die Zulassung im Einzelfall, abhängig von der Qualifikation
-und den Vorkenntnissen des Bewerbers oder der Bewerberin, vom Nachweis zusätzlicher Kenntnisse und Fähigkeiten abhängig machen. Diese müssen:
-a.
+<sup>1</sup> Bei der Zulassung zum Master-Studium ist die Anrechnung von ECTS-Kreditpunkten für bisherige Studienleistungen ausgeschlossen.
 
-vor Eintritt ins Master-Studium nachgewiesen werden (Zulassung mit Bedingungen); oder
+<sup>2</sup> An der ETH Zürich erworbene ECTS-Kreditpunkte können jedoch angerechnet werden, sofern diese nicht bereits für einen Studienabschluss angerechnet worden sind.
 
-b.
+<sup>3</sup> In begründeten Ausnahmefällen können die für einen Master-Abschluss der ETH Zürich angerechneten Kreditpunkte für einen zweiten Master-Abschluss angerechnet werden. Über solche Ausnahmen entscheidet der Rektor oder die Rektorin.
 
-während des Master-Studiums innerhalb der dafür gesetzten Frist erworben
-werden (Zulassung mit Auflagen).
+<sup>4</sup> Jedes Departement definiert im Studienreglement die Einzelheiten für jeden Master-Studiengang, für den es verantwortlich ist.
 
-11
+# 7. Kapitel: Rechtspflege
 
-414.131.52
-Art. 34
+###### Art. 46
 
-Hochschule
+Verfügungen, die gestützt auf diese Verordnung ergehen, können innert 30 Tagen nach Empfang mit Beschwerde bei der ETH-Beschwerdekommission angefochten werden.
 
-Bachelor-Diplom einer ETH
+# 8. Kapitel: Schlussbestimmungen
 
-1 Ein Bachelor-Diplom der ETH Zürich berechtigt zur Zulassung zu mindestens
+###### Art. 47 Aufhebung bisherigen Rechts
 
-einem konsekutiven Master-Studiengang der ETH Zürich. Davon ausgenommen ist
-das Bachelor-Diplom im Bachelor-Studiengang Berufsoffizier.
-2 Die
+Die Zulassungsverordnung ETHZ vom 10. September 2002[^63] wird aufgehoben.
 
-Zulassung zu den Master-Studiengängen einer ETH mit einem BachelorDiplom der jeweils anderen ETH ist in einer Vereinbarung geregelt.
+###### Art. 48 Übergangsbestimmung
 
-5. Kapitel: Zulassung zu anderen Studien
-Art. 35
+Wer vor dem 1. Januar 2011 einen Entscheid über die Zulassung zum Studium erhalten hat mit der Auflage, eine Aufnahmeprüfung abzulegen, zur Aufnahmeprüfung aber noch nicht angetreten ist oder vor dem 1. Januar 2011 die Aufnahmeprüfung bereits einmal nicht bestanden hat, erhält einen neuen Entscheid nach dieser Verordnung.
 
-Didaktische Ausbildung
-
-1 Die Voraussetzungen für die Zulassung zu den Studiengängen der didaktischen
-
-Ausbildung sind in den entsprechenden Studienreglementen geregelt.
-2 Sie können von den Grundsätzen in dieser Verordnung abweichen.
-
-Art. 36
-
-Mobilitätsstudium
-
-1 Wer an einer universitären Hochschule immatrikuliert ist, die mit der ETH Zürich
-
-ein Mobilitäts- oder Austauschabkommen abgeschlossen hat, kann zu einem Mobilitätsaufenthalt an der ETH Zürich zugelassen werden, sofern die im jeweiligen
-Abkommen festgelegten Zulassungsvoraussetzungen erfüllt sind. Die Modalitäten
-richten sich nach dem Abkommen.
-2 Zulassungsbeschränkungen für normale Studierende gelten auch für Mobilitätsstu-
-
-dierende.
-3 Mobilitätsstudierende
-
-sind nicht berechtigt, an der ETH Zürich akademische
-Abschlüsse zu erwerben.
-4 Die Schulleitung regelt die Einzelheiten auf Antrag des Rektors oder der Rektorin.
-
-Art. 37
-
-Gaststudium
-
-1 Wer an einer universitären Hochschule mit Promotionsrecht immatrikuliert ist und
-
-nicht im Rahmen eines Mobilitäts- oder Austauschabkommens an die ETH Zürich
-kommen kann oder will, kann zu einem Gaststudium an der ETH Zürich zugelassen
-werden, sofern die Zulassungsvoraussetzungen nach Absatz 7 erfüllt sind.
-2 Es besteht kein Anspruch auf Zulassung zu einem Gaststudium.
-3 Ein Gaststudium wird für maximal zwei Semester bewilligt.
-4 Zulassungsbeschränkungen für normale Studierende gelten auch für Gaststudie-
-
-rende.
-5 Die Zulassung zum Gaststudium sowie die Fächerbelegung durch die Gaststudie-
-
-renden bedürfen der Zustimmung des für den jeweiligen Studiengang verantwortlichen Departements. Die Departemente sind berechtigt, die Anzahl Studienplätze für
-Gaststudierende zu begrenzen.
-
-12
-
-Zulassungsverordnung ETH Zürich
-
-414.131.52
-
-6 Gaststudierende sind nicht berechtigt, an der ETH Zürich akademische Abschlüsse
-
-zu erwerben.
-7 Die Schulleitung regelt die Zulassungsvoraussetzungen sowie die weiteren Einzel-
-
-heiten auf Antrag des Rektors oder der Rektorin.
-Art. 38
-
-Fachstudierende
-
-1 Wer an einer universitären Hochschule immatrikuliert ist, die mit der ETH Zürich
-
-ein entsprechendes Abkommen abgeschlossen hat, oder wer an einem Ausbildungsprogramm teilnimmt, für das ein Abkommen mit der ETH Zürich besteht, kann als
-Fachstudierende oder Fachstudierender an der ETH Zürich einzelne Lehrveranstaltungen besuchen und die entsprechenden Leistungskontrollen ablegen.
-2 Zulassungsbeschränkungen für normale Studierende gelten auch für Fachstudie-
-
-rende.
-3 Fachstudierende sind nicht berechtigt, an der ETH Zürich akademische Abschlüsse
-
-zu erwerben.
-4 Die Schulleitung regelt die Einzelheiten auf Antrag des Rektors oder der Rektorin.
-
-Art. 39
-
-Hörer und Hörerinnen
-
-1 Wer Lehrveranstaltungen besuchen, aber keinen akademischen Abschluss erwer-
-
-ben will, kann als Hörer oder Hörerin zugelassen werden. Es besteht kein Anspruch
-auf Zulassung.
-2 Hörer und Hörerinnen sind nicht berechtigt, an der ETH Zürich:
-
-a.
-
-Leistungskontrollen abzulegen;
-
-b.
-
-Kreditpunkte zu erwerben;
-
-c.
-
-akademische Abschlüsse zu erwerben.
-
-3 Zulassungsbeschränkungen für normale Studierende gelten auch für Hörer und
-
-Hörerinnen.
-4 Die Departemente sowie die Dozenten und Dozentinnen können Hörer und Höre-
-
-rinnen von bestimmten Lehrveranstaltungen, die nicht allgemein freigegeben sind,
-ausschliessen oder sie nur so weit zulassen, als sie sich über entsprechende Vorkenntnisse ausweisen und es die Raum-, Ausrüstungs- und Betreuungsverhältnisse
-erlauben. Spezifische Zulassungsbeschränkungen für Hörer und Hörerinnen werden
-im Vorlesungsverzeichnis angekündigt.
-5 Bei fehlendem Einvernehmen mit den zuständigen Dozenten und Dozentinnen
-
-entscheidet der Rektor oder die Rektorin über die Zulassung zu den entsprechenden
-Lehrveranstaltungen.
-
-13
-
-414.131.52
-
-Hochschule
-
-6. Kapitel:
-Einschränkung der Studienwahl, Studiengangwechsel,
-Wiedereintritt und Anrechnung von Studienleistungen
-1. Abschnitt:
-Einschränkung der Studienwahl, Studiengangwechsel und
-Wiedereintritt
-Art. 40
-
-Einschränkung der Studienwahl
-
-1 Für Personen, die an der ETH Zürich endgültig vom Weiterstudium in einem
-
-bestimmten Studiengang ausgeschlossen worden sind, gilt:
-a.
-
-Sind sie ausgeschlossen worden, weil sie Leistungskontrollen nicht bestanden haben, so bleiben sie von der Immatrikulation ins Bachelor- und MasterStudium derselben oder einer vergleichbaren Studienrichtung an der ETH
-Zürich ausgeschlossen.
-
-b.
-
-Sind sie ausgeschlossen worden, weil sie Studienfristen nicht eingehalten
-haben, so bleiben sie von der Immatrikulation ins Bachelor- und MasterStudium derselben Studienrichtung an der ETH Zürich ausgeschlossen.
-
-2 Für Personen, die an einer anderen Hochschule endgültig vom Weiterstudium in
-
-einem bestimmten Studiengang ausgeschlossen worden sind, weil sie Leistungskontrollen nicht bestanden oder Studienfristen nicht eingehalten haben, und die sich um
-die Aufnahme an die ETH Zürich bewerben, gilt:
-a.
-
-Sie erhalten keine Zulassung zu denjenigen Studiengängen, von denen sie an
-der Herkunftshochschule ausgeschlossen sind.
-
-b.
-
-Sie erhalten keine Zulassung zu vergleichbaren Bachelor- und MasterStudiengängen.
-
-3 Die Grundsätze nach den Absätzen 1 und 2 gelten sinngemäss auch für die Stu-
-
-diengänge der didaktischen Ausbildung.
-4 Die Schulleitung regelt die Einzelheiten auf Antrag des Rektors oder der Rektorin.
-
-Art. 41
-
-Studiengangwechsel vor Erwerb eines Studienabschlusses
-
-1 Nach Eintritt ins Bachelor-Studium an der ETH Zürich kann vor Erwerb des Ba-
-
-chelor-Diploms zweimal der Studiengang gewechselt werden.
-2 Erfolgt ein Studiengangwechsel nach nicht bestandener Basisprüfung, so muss im
-
-neuen Bachelor-Studiengang stets die gesamte Basisprüfung abgelegt werden.
-3 Nach Eintritt ins Master-Studium an der ETH Zürich kann vor Erwerb des Master-
-
-Diploms einmal der Studiengang gewechselt werden, sofern:
-a.
-
-kein endgültiger Ausschluss aus dem Herkunftsstudiengang vorliegt; und
-
-b.
-
-die Zulassungsvoraussetzungen für den neuen Master-Studiengang erfüllt
-sind.
-
-4 Vorbehalten
-
-bleibt bei jedem Studiengangwechsel die Einschränkung der Studienwahl nach Artikel 40.
-
-14
-
-Zulassungsverordnung ETH Zürich
-
-414.131.52
-
-5 Im neuen Studiengang gelten die regulären Studienfristen. Vorbehalten bleiben:
-
-a.
-
-eine allfällige Reduktion der maximal zulässigen Studiendauer, wenn im
-neuen Studiengang ECTS-Kreditpunkte für bisherige Studienleistungen angerechnet werden;
-
-b.
-
-besondere Bestimmungen für die Fristen der Basisprüfung, wenn den Studierenden im neuen Bachelor-Studiengang nur noch ein Versuch für die Basisprüfung zusteht.
-
-6 Die Schulleitung regelt die Einzelheiten auf Antrag des Rektors oder der Rektorin.
-
-Art. 42
-
-Wiedereintritt in die ETH Zürich
-
-1 Studierende, die aus der ETH Zürich ausgetreten oder von der ETH Zürich exmat-
-
-rikuliert worden sind, können sich erneut in einen Studiengang an der ETH Zürich
-immatrikulieren, sofern die entsprechenden Voraussetzungen erfüllt sind.
-2 Vorbehalten bleibt bei jedem Wiedereintritt die Einschränkung der Studienwahl
-
-nach Artikel 40.
-3 Für den Wiedereintritt in denselben Studiengang gelten die folgenden besonderen
-
-Bestimmungen:
-a.
-
-Die maximal zulässige Studiendauer reduziert sich um die Anzahl derjenigen Semester, für die in früheren Immatrikulationen eine Einschreibung in
-diesen Studiengang bestand.
-
-b.
-
-Der Wiedereintritt ist nur möglich, wenn der Studienabschluss innerhalb der
-Frist nach Buchstabe a erworben werden kann. Die Berechnung erfolgt auf
-der Grundlage von 30 ECTS-Kreditpunkten pro Halbjahr.
-
-c.
-
-Muss in einem Bachelor-Studiengang die Basisprüfung abgelegt werden, so
-ist der Wiedereintritt nur möglich, wenn die Fristen für die Basisprüfung
-nach Artikel 20 der Allgemeinen Verordnung vom 10. September 200212
-über Leistungskontrollen an der ETH Zürich eingehalten werden können.
-Die Fristen beginnen mit dem erstmaligen Eintritt in den Bachelor-Studiengang zu laufen. Sie werden durch den Austritt aus der ETH Zürich nicht unterbrochen.
-
-d.
-
-Die Bestimmungen nach den Buchstaben a und c gelten nicht, wenn der
-Austritt aus einem Bachelor-Studiengang spätestens am Ende des zweiten
-Semesters erfolgt und ohne dass die Basisprüfung abgelegt wurde. In diesem
-Fall gelten bei einem Wiedereintritt in denselben Bachelor-Studiengang die
-regulären Studienfristen.
-
-4 Erfolgt der Wiedereintritt in einen anderen Studiengang, so gelten in diesem die
-
-regulären Studienfristen. Vorbehalten bleiben:
-a.
-
-12
-
-eine allfällige Reduktion der maximal zulässigen Studiendauer, wenn im
-neuen Studiengang ECTS-Kreditpunkte für bisherige Studienleistungen angerechnet werden;
-SR 414.135.1
-
-15
-
-414.131.52
-b.
-
-Hochschule
-
-besondere Bestimmungen für die Fristen der Basisprüfung, wenn den Studierenden im neuen Bachelor-Studiengang nur noch ein Versuch für die Basisprüfung zusteht.
-
-5 Die Schulleitung regelt die Einzelheiten auf Antrag des Rektors oder der Rektorin.
-
-2. Abschnitt:
-Anrechnung von Studienleistungen und Erlass von Leistungskontrollen
-Art. 43
-
-Grundsätze
-
-1 Bei der Zulassung von Studierenden aus anderen Hochschulen oder aus anderen
-
-Studiengängen der ETH Zürich sowie bei Wiedereintritt in die ETH Zürich können
-ECTS-Kreditpunkte für bisherige Studienleistungen angerechnet werden.
-2 Von
-
-nicht bestandenen Leistungskontrollen werden keine ECTS-Kreditpunkte
-angerechnet.
-
-3 Eine allfällige Anrechnung kann nur dann erfolgen, wenn die erworbenen Kennt-
-
-nisse und Fähigkeiten inhaltlicher Bestandteil des gewünschten Studiengangs der
-ETH Zürich sind.
-4 Über die Anrechnung entscheidet der Rektor oder die Rektorin auf Antrag des
-
-aufnehmenden Departements. Er oder sie kann diese Kompetenz den Departementen
-übertragen.
-5 Es besteht kein Anspruch auf Anrechnung. Vorbehalten bleiben entsprechende
-
-Regelungen in den Studienreglementen einzelner Studiengänge.
-6 Der Rektor oder die Rektorin kann auf Antrag des aufnehmenden Departements
-
-verlangen, dass Studierende bereits bestandene Leistungskontrollen, einschliesslich
-ganzer Prüfungsblöcke, erneut ablegen, wenn zwischen dem Ablegen der Leistungskontrolle und dem Gesuch um Anrechnung mehr als sechs Jahre liegen.
-7 Werden Studienleistungen angerechnet, so führt dies im neuen Studiengang zu
-
-einer entsprechenden Reduktion der maximal zulässigen Studiendauer. Davon
-ausgenommen sind Wiedereintritte in denselben Studiengang nach Artikel 42 Absatz 3.
-8 Die Schulleitung regelt die Einzelheiten auf Antrag des Rektors oder der Rektorin.
-
-Art. 44
-
-Besondere Bestimmungen für die Bachelor-Stufe
-
-1 Bei der Zulassung zum Bachelor-Studium können ECTS-Kreditpunkte für bishe-
-
-rige Studienleistungen angerechnet werden. Dies gilt unabhängig davon, ob die
-Kreditpunkte bereits für einen Studienabschluss angerechnet worden sind. Es können maximal angerechnet werden:
-
-16
-
-a.
-
-120 ECTS-Kreditpunkte, sofern diese an der ETH Zürich oder an der ETH
-Lausanne erworben worden sind;
-
-b.
-
-60 ECTS-Kreditpunkte, sofern diese an einer anderen Hochschule erworben
-worden sind.
-
-Zulassungsverordnung ETH Zürich
-
-414.131.52
-
-2 Die Einschränkung nach Absatz 1 Buchstabe a gilt nicht für Wiedereintritte in
-
-denselben Bachelor-Studiengang.
-3 Die Einschränkung nach Absatz 1 Buchstabe b gilt nicht für Hochschulen, mit
-
-welchen die ETH Zürich entsprechende Abkommen abgeschlossen hat.
-Art. 45
-
-Besondere Bestimmungen für die Master-Stufe
-
-1 Bei der Zulassung zum Master-Studium ist die Anrechnung von ECTS-Kredit-
-
-punkten für bisherige Studienleistungen ausgeschlossen.
-2 An der ETH Zürich erworbene ECTS-Kreditpunkte können jedoch angerechnet
-
-werden, sofern diese nicht bereits für einen Studienabschluss angerechnet worden
-sind.
-3 In begründeten Ausnahmefällen können die für einen Master-Abschluss der ETH
-
-Zürich angerechneten Kreditpunkte für einen zweiten Master-Abschluss angerechnet
-werden. Über solche Ausnahmen entscheidet der Rektor oder die Rektorin.
-4 Jedes Departement definiert im Studienreglement die Einzelheiten für jeden Mas-
-
-ter-Studiengang, für den es verantwortlich ist.
-
-7. Kapitel: Rechtspflege
-Art. 46
-Verfügungen, die gestützt auf diese Verordnung ergehen, können innert 30 Tagen
-nach Empfang mit Beschwerde bei der ETH-Beschwerdekommission angefochten
-werden.
-
-8. Kapitel: Schlussbestimmungen
-Art. 47
-
-Aufhebung bisherigen Rechts
-
-Die Zulassungsverordnung ETHZ vom 10. September 200213 wird aufgehoben.
-Art. 48
-
-Übergangsbestimmung
-
-Wer vor dem 1. Januar 2011 einen Entscheid über die Zulassung zum Studium
-erhalten hat mit der Auflage, eine Aufnahmeprüfung abzulegen, zur Aufnahmeprüfung aber noch nicht angetreten ist oder vor dem 1. Januar 2011 die Aufnahmeprüfung bereits einmal nicht bestanden hat, erhält einen neuen Entscheid nach dieser
-Verordnung.
-
-13
-
-[AS 2003 3053]
-
-17
-
-414.131.52
-Art. 49
-
-Hochschule
-
-Inkrafttreten
+###### Art. 49 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-18
+[^1]: SR 414.110
+[^2]: SR 414.133.1
+[^3]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^4]: SR 414.134.1
+[^5]: Verordnung der ETH Zürich vom 1. November 2016 über die Zulassungsbeschränkungen zum Bachelor-Studiengang Humanmedizin an der ETH Zürich (Pilotphase 2017–2023), RSETHZ 310.51 (https://rechtssammlung.sp.ethz.ch)
+[^6]: Eingefügt durch Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^7]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^8]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^9]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^10]: Eingefügt durch Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^11]: SR 414.131.7
+[^12]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^13]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^14]: SR 414.131.7
+[^15]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^16]: Eingefügt durch Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^17]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^18]: Ausdruck gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^19]: SR 414.138.1
+[^20]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^21]: www.swissuniversities.ch > Services > Zulassung zur Universität > Länder
+[^22]: www.ethz.ch > Studium > Anmeldung/Bewerbung > Bachelor-Studium
+[^23]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^24]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^25]: Eingefügt durch Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^26]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^27]: SR 0.414.8
+[^28]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^29]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^30]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^31]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^32]: Eingefügt durch Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^33]: Ursprünglich: Abs. 1
+[^34]: SR 413.11
+[^35]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^36]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^37]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^38]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^39]: Zu finden unter www.rechtssammlung.ethz.ch (RSETHZ 801.1).
+[^40]: SR 414.131.1
+[^41]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^42]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^43]: Aufgehoben durch Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, mit Wirkung seit 1. Nov. 2017 (AS 2017 3811).
+[^44]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^45]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^46]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^47]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^48]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^49]: Eingefügt durch Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^50]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^51]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^52]: www.weisungen.ethz.ch
+[^53]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^54]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^55]: www.weisungen.ethz.ch
+[^56]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^57]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^58]: SR 414.135.1
+[^59]: www.weisungen.ethz.ch
+[^60]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^61]: www.weisungen.ethz.ch
+[^62]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 4. Juli 2017, in Kraft seit 1. Nov. 2017 (AS 2017 3811).
+[^63]: [AS 2003 3053]
