@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Verordnung des BLV vom 21. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2017-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171027/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171027-de-pdf-a.pdf"
+version: "2017-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171103/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171103-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 21. November 2016 (Stand am 27. Oktober 2017)
+vom 21. November 2016 (Stand am 3. November 2017)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -317,9 +317,11 @@ mit Publikationsdaten
 
 Durchführungsbeschluss Durchführungsbeschluss (EU) 2017/247 der Kommission vom
 (EU) 2017/247
-9. Februar 2017 betreffend Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert durch
-Durchführungsbeschluss (EU) 2017/1930, ABl. L 272 vom
-21.10.2017, S. 18.
+9. Februar 2017 betreffend Massnahmen zum Schutz vor
+Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten
+Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert
+durch Durchführungsbeschluss (EU) 2017/1969, ABl. L 279 vom
+28.10.2017, S. 56.
 
 Der Durchführungsbeschluss (EU) 2017/247 listet im Anhang die Schutzzonen,
 Überwachungszonen und weiteren Restriktionsgebiete folgendermassen auf:
@@ -329,8 +331,8 @@ Teil C Weitere Restriktionsgebiete.
 
 18
 
-Fassung gemäss Ziff. I der V des BLV vom 25. Okt. 2017, in Kraft seit 27. Okt. 2017
-(AS 2017 5569).
+Fassung gemäss Ziff. I der V des BLV vom 1. Nov. 2017, in Kraft seit 3. Nov. 2017
+(AS 2017 5763).
 
 5
 
