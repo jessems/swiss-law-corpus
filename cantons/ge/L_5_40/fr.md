@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 40"
 title: "Loi sur l’exercice des professions d’architecte et d’ingénieur"
 lang: "fr"
-version: "2017-05-13"
-source: "https://www.lexfind.ch/tolv/170705/fr"
+version: "2017-11-03"
+source: "https://www.lexfind.ch/tolv/170706/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30974"
 format: "pdf"
 ---
@@ -171,6 +171,10 @@ Entrée en vigueur
 15.05.2014
 13.05.2017
 
+03.11.2017
+
+03.11.2017
+
 Modifications :
 1. n.t. : 15
 2. n.t. : 1/1
@@ -188,3 +192,4 @@ a. : 4/1d (d. : 4/1e >> 4/1d),
 10. n.t. : rectification selon 7C/1, B 2 05 (3/4)
 11. n.t. : 4, 9/2a, 9/2b, 9/2c, 9/2d, 9/2e, 9/2f, 9/3, 9/4, 18/1;
 a. :18/2
+12. n.t. : 4/1a, 4/1b (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/22/2017)
