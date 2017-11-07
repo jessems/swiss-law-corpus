@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 55.05"
 title: "Règlement sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/180246/fr"
+version: "2017-11-08"
+source: "https://www.lexfind.ch/tolv/180247/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31951"
 format: "pdf"
 ---
@@ -160,8 +160,9 @@ Chapitre VI Etablissements d’exécution des peines et des mesures
 Art. 16(3) Organisation et missions
 1 L’organisation et les missions des établissements pénitentiaires sont définies par le concordat, par la loi sur l'organisation des établissements et le statut du personnel pénitentiaires,
 du 3 novembre 2016, et par son règlement d'application, ainsi que par les règlements relatifs à ces établissements.
-2 L'organisation et les missions de l'établissement fermé de Favra sont régies par le concordat sur l'exécution de la détention administrative à l'égard des étrangers, du 4 juillet 1996,
-ainsi que par la loi sur l'organisation des établissements et le statut du personnel pénitentiaires, du 3 novembre 2016, et par son règlement d'application, applicables par analogie.
+2 L'organisation et les missions de l'établissement de détention administrative de Favra sont régies par le concordat sur l'exécution de la détention administrative à l'égard des
+étrangers, du 4 juillet 1996, par la loi sur l'organisation des établissements et le statut du personnel pénitentiaires, du 3 novembre 2016, et par son règlement d'application, ainsi que par
+le règlement relatif à cet établissement. (4)
 Art. 17 Plan d’exécution de la sanction pénale
 1 Un plan d’exécution de la sanction pénale en force ou subie à titre anticipé est établi par la direction de l’établissement de détention, en collaboration avec le service de probation et
 d’insertion, après incarcération du condamné; un plan d’exécution de la sanction pénale simplifié est prévu pour les séjours de moins de 6 mois.
@@ -181,8 +182,8 @@ Art. 18(1) Compétences
 2 L'office peut recourir à la police pour l'exécution de l'expulsion.
 
 Chapitre VIII(1) Dispositions finales et transitoires
-Art. 19(1) Directives
 
+Art. 19(1) Directives
 Le département chargé de la sécurité, ses offices et ses services édictent les directives nécessaires à l’application du présent règlement.
 Art. 20(1) Clause abrogatoire
 Le règlement désignant les autorités compétentes en matière d’application du code pénal, du 10 mars 1942, est abrogé.
@@ -213,8 +214,10 @@ Entrée en vigueur
 01.01.2017
 
 22.02.2017
+01.11.2017
 
 01.03.2017
+08.11.2017
 
 Modifications :
 1. n. : (d. : chap. VII >> chap. VIII) chap. VII, (d. : 18-20 >> 19-21) 18
@@ -222,3 +225,4 @@ Modifications :
 n.t. : 11/1e;
 a. : 4
 3. n.t. : 7/1, 8/3, 16
+4. n.t. : 16/2
