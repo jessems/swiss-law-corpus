@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2017-07-07"
-source: "https://www.lexfind.ch/tolv/176307/fr"
+version: "2017-11-08"
+source: "https://www.lexfind.ch/tolv/176308/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -18,7 +18,9 @@ L 5 05.01
 du 27 février 1978
 (Entrée en vigueur : 23 mars 1978)
 
-Le CONSEIL D’ÉTAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+
+vu la loi sur les constructions et les installations diverses, du 14 avril 1988,(127)
 arrête :
 
 Chapitre I Définitions et renvois(74)
@@ -88,8 +90,8 @@ Art. 4(20) Inconvénients graves
 1 Peuvent notamment être cause d’inconvénients graves, au sens de l’article 14, lettre a, de la loi, les établissements publics
 dont l’exploitation est, par genre ou par nature, propre à créer des dégradations sensibles de l’environnement bâti ou des
 nuisances qui ne sont pas tolérables pour le voisinage, notamment en raison de la proximité d’habitations.(39)
-2 Tout changement dans le type d’exploitation d’un établissement public, sans modification de sa destination, est également
 
+2 Tout changement dans le type d’exploitation d’un établissement public, sans modification de sa destination, est également
 soumis à l’article 14, lettre a, de la loi s’il peut en résulter une aggravation des nuisances ou des dégradations visées à
 l’alinéa 1.(39)
 3 Par établissements publics, il faut entendre des locaux accessibles au public.
@@ -163,8 +165,8 @@ camions transportant les hydrocarbures et liquides assimilés à destination de 
 i) un plan situant les arbres à abattre et à conserver; les emplacements réservés pour de nouvelles plantations doivent
 pareillement être mentionnés. Cas échéant, la décision de constatation de la nature forestière doit également être
 présentée;(78)
-
 j) pour les constructions et installations faisant l'objet d'un concept énergétique au sens de la loi sur l'énergie, du 18
+
 septembre 1986, le cahier des charges de ce concept et ses annexes;(103)
 k) les éléments du calcul du ratio des places de parcs et au besoin les pièces nécessaires à l’octroi d’une éventuelle
 dérogation à ce calcul, selon les dispositions du règlement relatif aux places de stationnement sur fonds privés, du 16
@@ -178,8 +180,8 @@ de l'article 27C de la loi d’application de la loi fédérale sur l’aménage
 
 n) calcul détaillé des rapports de surface et schémas explicatifs, pour les constructions et installations en zone 5.(119)
 3 Les alinéas 1 et 2 sont applicables, par analogie, à la demande de renseignement. Sont réservées les pièces
-complémentaires mentionnées à l’article 2, alinéa 4, du règlement d'application de la loi générale sur les zones de
 
+complémentaires mentionnées à l’article 2, alinéa 4, du règlement d'application de la loi générale sur les zones de
 développement, du 20 décembre 1978, lorsque la demande de renseignement porte sur un périmètre soumis ou destiné à
 l'adoption d’un plan localisé de quartier.(95)
 Art. 8(21)
@@ -266,8 +268,8 @@ surface de l’installation projetée doit être figurée et cotée par rapport 
 camions transportant les hydrocarbures et liquides assimilés à destination de l’installation doivent être précisés. Doivent
 également être joints à la demande :
 1° plan de détail sur lequel doit figurer la topographie des lieux à l’échelle 1:100 avec les indications relatives à la
-situation des réservoirs (par exemple en cave, en surface ou enterrés), le volume et le genre de l’installation de
 
+situation des réservoirs (par exemple en cave, en surface ou enterrés), le volume et le genre de l’installation de
 stockage, le profil du terrain et coupe, la profondeur de la fouille destinée à recevoir la citerne,
 2° plan d’ensemble des sous-sols et coupe verticale du bâtiment en travers du local du réservoir (10 ex.),
 3° rapport technique établi sur formule officielle (10 ex.),
@@ -304,10 +306,9 @@ constructions voisines, pour permettre d’apprécier l’intégration du projet
 4 Pour les établissements dont les constructions et les installations sont soumises à la loi fédérale sur le travail dans
 l’industrie, l’artisanat et le commerce, du 13 mars 1964, ou à la loi fédérale sur l’assurance-accidents, du 20 mars 1981, une
 série complète des documents et plans énumérés à l’alinéa 2, lettres f, k, l et o, doit porter le visa d’examen de l’office
-cantonal de l’inspection et des relations du travail (département de la sécurité et de l’économie(115)).(111)
+cantonal de l’inspection et des relations du travail (département de la sécurité et de l’économie(115)).
 5 Qu'il y ait ou non obligation de construire un abri de protection civile au sens de la législation fédérale, les plans des soussols ou, si la construction n'en comporte pas, ceux du rez-de-chaussée joints à la demande doivent porter le visa
 d'approbation accordé par l’office cantonal de la protection de la population et des affaires militaires.(109)
-
 6 (111)
 
 7 Pour les constructions profondes, à plusieurs étages en sous-sol ou pénétrant de plus de 4 mètres en dessous du niveau
@@ -357,10 +358,9 @@ encore été délivré.(119)
 
 d'un ouvrage séparé et d'une certaine importance est traitée comme une demande nouvelle et distincte.(119)
 3 La demande complémentaire doit être adressée au département sur formule officielle, en 10 exemplaires, respectivement
-
 5 exemplaires en cas de travaux soumis à la procédure accélérée. Dans le but d'accélérer l'instruction d'une demande
-impliquant le recueil de nombreux préavis ou en fonction de l'importance de l'objet, le département peut solliciter un nombre
 
+impliquant le recueil de nombreux préavis ou en fonction de l'importance de l'objet, le département peut solliciter un nombre
 inférieur ou supérieur d'exemplaires. Le dossier de la demande complémentaire est limité aux pièces additionnelles utiles et
 joint au dossier de la demande principale dont il reçoit le numéro, suivi d'un indice. Les modifications doivent figurer sur les
 plans dans les teintes conventionnelles, soit jaune pour ce qui est à modifier et rouge pour ce qui est à construire.(119)
@@ -381,6 +381,7 @@ supplémentaires qu'il est nécessaire.(119)
 2 Il y a notamment lieu de joindre, dans la mesure où ils sont nécessaires, les plans et documents suivants :(119)
 
 a) extrait du plan d'ensemble, lequel peut être obtenu soit sur le guichet cartographique de la mensuration officielle,
+
 soit auprès d'un ingénieur-géomètre officiel, avec indication de la ou des parcelles concernées (5 ex.);(119)
 b) extrait du plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la mensuration
 officielle, du 18 novembre 1992, obtenu soit sur le guichet cartographique de la mensuration officielle, soit auprès d'un
@@ -392,6 +393,7 @@ c) (108)
 d) (88)
 
 e) un plan situant les arbres à abattre et à conserver, en précisant, pour ces derniers, les mesures de protection
+
 envisagées; les emplacements réservés pour de nouvelles plantations doivent pareillement être mentionnés;(66)
 f) plan des canalisations d’évacuation des eaux usées et pluviales existantes et à construire, jusqu’aux points de
 déversement aux collecteurs en indiquant les diamètres et niveaux (5 ex.);(123)
@@ -450,8 +452,8 @@ A2, A1 et A0). De plus, ils doivent être pliés au format A4 (210/297 mm), form
 désignation.(29)
 
 4 Toutes les demandes d’autorisation doivent être datées et signées par le propriétaire de l’immeuble intéressé, ainsi que par
-le requérant ou l'éventuel mandataire professionnellement qualifié, conformément à l’article 2, alinéa 3, de la loi.(119)
 
+le requérant ou l'éventuel mandataire professionnellement qualifié, conformément à l’article 2, alinéa 3, de la loi.(119)
 Art. 12(111) Servitudes
 Les servitudes de distances et vues droites doivent être énoncées, en principe, dans la forme suivante : « Il est constitué sur
 la parcelle n° ..... (fonds servant) au profit de la parcelle n° ..... (fonds dominant) et au profit de l’Etat de Genève une
@@ -530,8 +532,8 @@ Art. 19(19) Décision
 Section 3(21) Modes de calcul
 Art. 20 Niveau inférieur du gabarit
 1 Pour le calcul du gabarit, le point de référence au sol est mesuré conformément aux dispositions du plan d'aménagement
-
 ou des prescriptions du département ou, à défaut, à partir du niveau moyen du terrain naturel adjacent.(88)
+
 2 En bordure des voies en pente, le point de référence est mesuré à l'axe des sections de façades, conformément aux
 
 dispositions des articles 35, alinéa 2, et 63, alinéa 2, de la loi (voir croquis n° VI).(123)
@@ -616,8 +618,8 @@ Art. 28 Distances sur angles
 
 des courbes tangentes la limite des distances nécessaires à chaque façade (voir croquis n° VIII).(123)
 2 Des dérogations à ce principe (vues droites croisées) peuvent être accordées, sur préavis de la commission d’architecture,
-dans les première, deuxième et troisième zones, si elles sont nécessaires à la construction de maisons d’angle dans les
 
+dans les première, deuxième et troisième zones, si elles sont nécessaires à la construction de maisons d’angle dans les
 groupes de maisons en voie d’achèvement.
 Art. 29(123) Rapports de surface
 La surface des constructions, selon l'article 59 de la loi, comprend les constructions annexes faisant corps avec le bâtiment
@@ -783,6 +785,7 @@ Art. 44(17) Constructions à proximité de l’hôpital cantonal
 
 compte tenu de la protection particulièrement étendue dont doivent jouir les établissements hospitaliers, sont soumises aux
 dispositions des articles 14 et 121 de la loi.(39)
+
 2 Sont notamment interdites les constructions qui peuvent être, par leur nature, leur exploitation ou le trafic qu’elles
 
 provoquent, la source ou la cause de dangers, de bruits, d’émanations ou d’autres inconvénients qui ne peuvent être tolérés
@@ -861,9 +864,9 @@ Art. 50B(31) Ancrage des échafaudages
 2 Lorsqu’il n’est pas possible de placer des vérins dans les tableaux des baies (par exemple dans le cas des façades rideaux),
 des points d’ancrage permanents doivent être prévus, en nombre suffisant, afin d’assurer la stabilité des échafaudages
 installés pour l’entretien des façades.
+
 Art. 51 Clôtures
 Les excavations telles que pièce d’eau, fosse, puits ou canal doivent être entourées de protections suffisantes.
-
 Art. 52 Escaliers
 1 La largeur minimale des escaliers et des paliers doit être 0,9 m pour les villas et les appartements en duplex et de 1,2 m
 
@@ -946,11 +949,10 @@ Dérogations et prolongations de délais
 ces exigences sont disproportionnées. Les dérogations et les prolongations de délai sont accordées sur demande écrite par
 l'office chargé de l'énergie, par voie de décision administrative, dans un délai de 3 mois, sur préavis des services
 concernés.(121)
-
 Art. 56B(100) Construction de bâtiments publics
+
 Par bâtiments publics au sens de l'article 113, alinéa 2, de la loi, on entend les bâtiments comprenant des locaux
 administratifs ou des logements construits par des collectivités publiques, des établissements ou corporations de droit public
-
 ou par des fondations immobilières de droit public.
 
 Section 3 Antennes
@@ -983,7 +985,7 @@ Art. 62(86) Locaux pour conteneurs et emplacements pour la levée
 
 sélectif des déchets ménagers adaptés à la taille de l'immeuble et au mode de collecte des déchets choisi par la commune.
 Les communes établissent des directives en accord avec le département de l’environnement, des transports et de
-l’agriculture(115).(111)
+l’agriculture(115).
 
 2 Lors de la transformation d'un immeuble non doté d'un local à conteneurs, le département peut exiger la création d'un tel
 local lorsque les circonstances le permettent.
@@ -1025,8 +1027,8 @@ Art. 70(123) Autorisation
 Les installations de production de chaleur, notamment celles destinées au chauffage des locaux, à la production d’eau chaude
 ou à des usages industriels, ne peuvent être établies sans autorisation de construire. Cette disposition est applicable aux
 installations dont la puissance est supérieure à 70 kW. Leur renouvellement, leur transformation et leur entretien ne sont pas
-soumis à autorisation de construire.
 
+soumis à autorisation de construire.
 Art. 71 Réservoirs de combustible
 1 Dans toutes les catégories de constructions, les réservoirs de combustible liquide nécessaires aux installations de
 
@@ -1092,9 +1094,9 @@ d’une autorisation écrite, délivrée à cet effet par les Services industrie
 installations à courant fort.
 [Art. 92, 93](17)
 Art. 94(9) Inspections
+
 1 Le département peut faire procéder par les Services industriels de Genève à des inspections des installations d’électricité,
 notamment lorsque celles-ci ne sont pas régulièrement contrôlées par un organe compétent.
-
 2 Il prescrit les mesures jugées nécessaires pour l’entretien et le bon fonctionnement de ces installations ainsi que pour la
 sécurité des personnes.
 
@@ -1143,9 +1145,9 @@ immeubles;
 c) du service de l'environnement et des risques majeurs et du service de l'air, du bruit et des rayonnements non
 ionisants;(112)
 
-d) des entreprises privées de dépannage et d'interventions, les agences de sécurité, les agents de ville et les services
-techniques d'immeubles appelés à intervenir en tout temps sur les installations techniques précitées, sous réserve, en
-ce qui concerne l'accès depuis le domaine public, des dispositions de l'article 105E, alinéa 3, du présent règlement.(84)
+d) des entreprises privées de dépannage et d'interventions, des agences de sécurité, des agents de ville et des services
+techniques d'immeubles appelés à intervenir sur les installations techniques précitées, sous réserve, en ce qui concerne
+l'accès depuis le domaine public, des dispositions de l'article 105E, alinéa 3.(127)
 
 2 Les articles 105A à 105G ne s’appliquent pas aux villas.
 
@@ -1154,7 +1156,6 @@ Art. 105B(24) Mode de fermeture
 à double cylindre ou un système équivalent agréé par les Service industriels de Genève; lorsqu’il existe plusieurs accès, les
 « portes équipées » de la serrure à double cylindre sont déterminées par les Services industriels de Genève après
 consultation de la direction de l’inspectorat de la construction(124).
-
 2 Les coffrets « feu », les coffrets de colonnes sèches et les commandes de rappel « ascenseur » doivent être munis d’un
 cylindre de service.
 
@@ -1166,8 +1167,8 @@ actionner indépendamment le pêne dormant; cette serrure est installée par le 
 
 Genève aux frais du propriétaire.
 3 L’entaille supérieure doit être munie d’un cylindre privé dont les caractéristiques sont laissées au choix du propriétaire qui
-est responsable de sa mise en place.
 
+est responsable de sa mise en place.
 Art. 105D(24) Changement des cylindres
 1 Les Services industriels de Genève, après consultation du département, du service d'incendie et de secours de la Ville de
 
@@ -1245,8 +1246,8 @@ pourvus à cet effet d’un obstacle incombustible approprié.
 Art. 119 Cours
 La ventilation des cours doit être assurée par des ouvertures suffisantes.
 Art. 120(11) W.-C.
-Les W.-C. des appartements doivent comporter au minimum une cuvette à siège.
 
+Les W.-C. des appartements doivent comporter au minimum une cuvette à siège.
 Art. 121 Distribution
 L’eau doit être distribuée dans tous les W.-C., salles d’eau, cuisines et buanderies.
 Art. 122 Courettes
@@ -1301,6 +1302,7 @@ services communs, doivent pouvoir être éclairés instantanément et de manièr
 2 Doivent être éclairés en permanence :
 
 a) les voies d'évacuation telles que couloirs, escaliers et cages d'escaliers des établissements hébergeant des
+
 personnes, des grands magasins ainsi que des locaux destinés à recevoir un grand nombre de personnes;(123)
 b) les parkings collectifs.
 
@@ -1315,6 +1317,7 @@ constructions
 Section 1(123)
 Art. 133(123)
 Art. 134(7)
+
 [Art. 135, 136, 137, 138, 139, 140, 141](74)
 
 Section 2 Dispositions particulières à certaines catégories d’établissements
@@ -1326,7 +1329,6 @@ Art. 143 Pièces à fournir
 1 En plus des renseignements exigés par les articles 9 et 10B, les plans doivent indiquer le nombre de places ainsi que la
 
 disposition et la largeur des dégagements, décrire en détail les installations, notamment celles d’éclairage, de ventilation, de
-
 défense contre l’incendie et, d’une manière générale, de protection du public.(123)
 2 Le département peut ordonner, en plus de celles qui font l’objet de la présente section, toutes autres mesures propres à
 assurer la salubrité et la sécurité du personnel et du public.
@@ -1381,8 +1383,8 @@ Dans les cinémas et auditoriums, tout appareil de projection cinématographique
 dans une cabine formant une cellule coupe-feu; le système de ventilation de celle-ci doit permettre l’isolement par rapport à
 la salle et autres locaux recevant du public.
 Art. 173(74)
-Art. 174(27)
 
+Art. 174(27)
 Art. 175(123)
 [Art. 176, 177, 178, 179, 180](74)
 
@@ -1445,9 +1447,9 @@ Art. 206 Evacuation
 1 Dans tout atelier doit être installé un dispositif avec tuyau souple branché au pot d’échappement permettant l’évacuation
 directe des gaz d’échappement sur l’extérieur.
 2 Il est interdit d’essayer un moteur sans que les gaz soient évacués par ledit dispositif.
+
 Art. 207(11) Fosses de révision
 Les fosses de révision doivent être ventilées mécaniquement.
-
 Art. 208(74)
 
 Section 4 Postes de distribution de carburant(74)
@@ -1528,6 +1530,7 @@ et séparées par une distance, mesurée le long de l’axe de la chaussée, inf
 6 Le département peut déroger à la présente disposition s’il ne s’agit pas de construire ou de transformer une station-
 
 service ou un poste de distribution de carburants et pour autant que la dérogation soit compatible avec les exigences de la
+
 circulation.
 
 Section 5 Stationnement et utilisation de roulottes
@@ -1571,10 +1574,11 @@ Art. 227 Constructions en limite de propriété
 que :
 
 a) des murs en attente;
+
 b) des constructions basses;
 c) des constructions de peu d’importance;
-
 d) des constructions en sous-sol.
+
 2 Restent réservées les dispositions sur les droits de jour et celles des plans d’aménagement et d’extension.
 Art. 228 Constructions sur cour
 1 Des constructions basses peuvent être édifiées sur cour, à proximité de façades où s’ouvrent des jours, à condition :
@@ -1652,9 +1656,9 @@ base inférieure des jours (croquis n° IV).(123)
 
 Section 4 Quatrième zone
 Art. 238 Gabarits de hauteur
+
 Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabarits figurés au croquis n° III (voir également :
 modes de calcul, articles 20 à 31).
-
 Art. 239(123) Profondeur des constructions
 La profondeur des constructions autorisées en limite de propriété, selon les dispositions de l’article 33, alinéa 1, de la loi, est
 mesurée selon les indications du croquis n° V.
@@ -1729,8 +1733,8 @@ autoriser la construction de porcheries fermières en quatrième zone rurale et 
 2 La construction de porcheries industrielles n’est autorisée qu’en zone agricole, s’il n’en résulte pas d’inconvénients graves
 pour le voisinage. Elle est interdite dans les villages et hameaux.(39)
 3 Demeurent réservées les dispositions du règlement d’exécution de la loi sur les eaux, du 15 mars 2006.(91)
-Art. 249(28)
 
+Art. 249(28)
 Art. 249A(25) Cabane à outils
 1 En zone agricole, le département peut, sur requête, tolérer à bien plaire la pose de cabanes amovibles sans fenêtres, de
 
@@ -1814,7 +1818,9 @@ proportionnel à la surface de plancher utile dont l’édification, cas échéa
 s'élève à 50 F par unité de surface de 10 m2; il est indivisible.(123)
 4 Pour les aménagements extérieurs tels que remblayages, aménagements routiers, terrains de sport, ainsi que les
 ouvrages liés à l'exploitation agricole, l’émolument de base s'élève de 10 F par unité de surface de 10 m2; il est
+
 indivisible.(123)
+
 Dépôts de liquides inflammables
 
 5 Pour les autorisations de construire et la mise en service de dépôts de liquides inflammables, l’émolument est, sous
@@ -1907,15 +1913,17 @@ Elimination
 2 A défaut, ils sont réputés renoncer à la restitution des choses conservées qui sont dès lors éliminées sans délai.
 Art. 264(93) Tarif
 Le montant des frais est calculé conformément au tarif ci-après :
+
 a)
 
 transport (manutention incluse)
 
-selon débours
-
 b)
 
 entrepôt (à l’avantage de la marchandise) :
+
+selon débours
+
 1° 100 kg par mois
 
 0,70 F
@@ -3101,3 +3109,9 @@ a. : 220, 221, 222, 223, 224, 225
 07.07.2017
 
 07.07.2017
+
+127. n. : cons.; n.t. : 105A/1d
+
+01.11.2017
+
+08.11.2017
