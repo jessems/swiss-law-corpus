@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2017-08-05"
-source: "https://www.lexfind.ch/tolv/169809/fr"
+version: "2017-11-08"
+source: "https://www.lexfind.ch/tolv/169810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -200,7 +200,7 @@ c) l'office cantonal de la détention, auquel est rattaché le service des mesur
 3° le service de probation et d'insertion, (9)
 4° la prison de Champ-Dollon, (9)
 5° l'établissement fermé de La Brenaz, (9)
-6° l'établissement fermé de Favra, (9)
+6° l'établissement de détention administrative de Favra, (21)
 7° l'établissement fermé de Curabilis, (9)
 8° l'établissement ouvert avec section fermée de Villars, (17)
 9° l'établissement ouvert Le Vallon, (2)
@@ -454,8 +454,10 @@ Entrée en vigueur
 22.04.2017
 
 26.07.2017
+01.11.2017
 
 05.08.2017
+08.11.2017
 
 Modifications :
 1. n.t. : 7/1e 1°;
@@ -490,3 +492,4 @@ a. : 5/1a 8°, 5/1f 4° ( d. : 5/1f 5° >> 5/1f 4°)
 19. n. : 3/1c 7°, 6/1a 6°;
 n.t. : 3/1e, 3/1f, 6/1b 4°, 6/1c 2°, 6/1c 4°, 6/1g, 8/1a
 20. a. : 2/3b (d. : 2/3c-d >> 2/3b-c)
+21. n.t. : 5/1c 6°
