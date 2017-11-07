@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.01"
 title: "Règlement sur l'organisation des établissements et le statut du personnel pénitentiaires"
 lang: "fr"
-version: "2017-05-08"
-source: "https://www.lexfind.ch/tolv/176216/fr"
+version: "2017-11-08"
+source: "https://www.lexfind.ch/tolv/176217/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31492"
 format: "pdf"
 ---
@@ -35,8 +35,8 @@ c) l’établissement fermé de Curabilis;
 d) l’établissement ouvert avec section fermée de Villars;
 e) l’établissement ouvert Le Vallon;
 f) le centre éducatif de détention et d’observation de la Clairière. (1)
-3 L’établissement de détention administrative sous l’autorité de la direction générale, au sens de l’article 1, alinéa 3, de la loi, est l’établissement fermé de Favra. Le présent règlement
-s'y applique par analogie.
+3 L’établissement de détention administrative sous l’autorité de la direction générale, au sens de l’article 1, alinéa 3, de la loi, est l’établissement de détention administrative de Favra.
+Le présent règlement s'y applique par analogie.(2)
 4 L’établissement concordataire de détention administrative de Frambois n’est pas soumis au présent règlement.
 Art. 2 Personnel pénitentiaire
 1 Tous les membres du personnel pénitentiaire sont subordonnés hiérarchiquement au directeur général de l’office cantonal de la détention et à son suppléant, le directeur général
@@ -585,8 +585,11 @@ Entrée en vigueur
 01.03.2017
 
 29.03.2017
+01.11.2017
 
 08.05.2017
+08.11.2017
 
-Modification :
+Modifications :
 1. a. : 1/2f ( d. : 1/2g >> 1/2f)
+2. n.t. : 1/3
