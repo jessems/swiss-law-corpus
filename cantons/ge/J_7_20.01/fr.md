@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20.01"
 title: "Règlement d'application de la loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/177564/fr"
+version: "2017-11-08"
+source: "https://www.lexfind.ch/tolv/177565/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31616"
 format: "pdf"
 ---
@@ -32,10 +32,10 @@ b) la surveillance de la gestion financière et de la qualité des prestations;
 c) la procédure d'octroi des autorisations d'exploitation des établissements et des résidences;
 d) les modalités de l'octroi de la subvention accordée aux établissements dans le cadre du contrat de prestations;
 e) les règles de fixation du prix de pension.
-Art. 2 Autorité compétente
-1 Le département de l'emploi, des affaires sociales et de la santé (2) (ci-après : département), soit pour lui la direction générale de l'action sociale, est chargé de l'exécution de la loi,
-sous réserve des compétences que la loi ou le présent règlement attribue à une autre instance.
-2 La direction générale de l'action sociale requiert, le cas échéant, tout préavis émanant d'autres départements, directions ou services concernés et consulte, selon les besoins, les
+Art. 2 (4) Autorité compétente
+1 Le département de l'emploi, des affaires sociales et de la santé (ci-après : département), soit pour lui la direction générale de la santé, est chargé de l'exécution de la loi, sous
+réserve des compétences que la loi ou le présent règlement attribue à une autre instance.
+2 La direction générale de la santé requiert, le cas échéant, tout préavis émanant d'autres départements, directions ou services concernés et consulte, selon les besoins, les
 organisations et milieux intéressés.
 
 Chapitre II Etablissements médico-sociaux
@@ -52,9 +52,9 @@ décembre 1946, peuvent être admises dans un établissement, sur dérogation.
 2 Une dérogation est accordée sur la base du préavis positif :
 a) de la commission d'indication instituée par les articles 48 et suivants de la loi sur l'intégration des personnes handicapées, du 16 mai 2003; et
 b) de l'organe chargé de la surveillance des soins en application de la loi sur la santé, du 7 avril 2006.
-3 La dérogation fait l'objet d'une décision de la direction générale de l'action sociale. Une directive règle la procédure.
+3 La dérogation fait l'objet d'une décision de la direction générale de la santé. Une directive règle la procédure. (4)
 Art. 5 Contrat-type d'accueil
-1 Un contrat-type d'accueil unique, selon modèle approuvé par la direction générale de l'action sociale, est conclu par l'établissement avec chaque résidant.
+1 Un contrat-type d'accueil unique, selon modèle approuvé par la direction générale de la santé, est conclu par l'établissement avec chaque résidant. (4)
 2 Il contient notamment :
 a) la description des prestations fournies par l'établissement;
 b) le montant du prix de pension;
@@ -63,12 +63,12 @@ d) les modalités d'utilisation du forfait mensuel pour dépenses personnelles (
 e) le nom de la personne responsable du paiement du prix de pension;
 f) la procédure appliquée en cas de non-paiement;
 g) les modalités de conservation de la place dans l'établissement et les conditions financières en cas d'hospitalisation ou de décès.
-3 Les modifications apportées au contrat-type d'accueil sont préalablement validées par la direction générale de l'action sociale.
+3 Les modifications apportées au contrat-type d'accueil sont préalablement validées par la direction générale de la santé. (4)
 
 Section 2 Octroi de l'autorisation d'exploitation
 Art. 6 Autorisation préalable : principes
-1 Le département délivre, sur demande écrite adressée à la direction générale de l'action sociale, une autorisation préalable, lorsque le projet de création de nouveaux lits ou de
-transformation conséquente remplit les conditions définies à l'article 7 du présent règlement.
+1 Le département délivre, sur demande écrite adressée à la direction générale de la santé, une autorisation préalable, lorsque le projet de création de nouveaux lits ou de
+transformation conséquente remplit les conditions définies à l'article 7 du présent règlement.(4)
 2 L'autorisation préalable accordée ne fonde aucune prétention à l'obtention de l'autorisation au sens de l'article 7, alinéa 2, de la loi, ni à un dédommagement en cas d'interruption du
 projet.
 3 Elle est délivrée à titre gracieux.
@@ -91,13 +91,13 @@ Art. 9 Standards de construction
 établie en collaboration avec le département auquel est rattaché l’office des bâtiments. Les standards de construction portent notamment sur l'organisation spatiale de l'établissement,
 les chambres des résidants ainsi que la délimitation et la circulation entre les espaces dévolus aux différentes activités.(3)
 Art. 10 Autorisation d'exploitation
-1 La demande d'autorisation d'exploitation est adressée par écrit à la direction générale de l'action sociale.
+1 La demande d'autorisation d'exploitation est adressée par écrit à la direction générale de la santé. (4)
 2 La demande est accompagnée des informations ou des documents suivants :
 a) la raison sociale et les statuts de l'exploitant de l'établissement ainsi que la composition de ses organes;
 b) l'extrait du registre du commerce;
 c) le projet institutionnel tel que défini à l'article 13 du présent règlement;
-d) le plan des locaux;
 
+d) le plan des locaux;
 e) l'effectif du personnel par catégorie;
 f) le nom du directeur, avec les documents suivants :
 1° un curriculum vitae avec l'attestation démontrant qu'il correspond aux exigences de la fonction définie dans le cahier des charges,
@@ -112,27 +112,27 @@ santé relatif au respect des exigences découlant de la loi sur la santé, du 7
 4 Le requérant se conforme aux dispositions légales et réglementaires en matière de sécurité du bâtiment, de salubrité et d'hygiène.
 Art. 11 Publication et émoluments
 1 Les autorisations d'exploitation délivrées par le département sont publiées dans la Feuille d'avis officielle.
-2 La direction générale de l'action sociale tient un registre public des autorisations délivrées par le département et, sur cette base, le département édicte la liste des établissements
-reconnus par le canton.
+2 La direction générale de la santé tient un registre public des autorisations délivrées par le département et, sur cette base, le département édicte la liste des établissements reconnus
+par le canton.(4)
 3 Il est perçu :
 a) un émolument de 1 000 F pour une autorisation d'exploitation;
 b) un émolument de 300 F pour les modifications de ladite autorisation.
 Art. 12 Modifications
-1 Toute modification d'un des éléments contenus dans l'autorisation d'exploitation doit être soumise par écrit pour approbation à la direction générale de l'action sociale.
+1 Toute modification d'un des éléments contenus dans l'autorisation d'exploitation doit être soumise par écrit pour approbation à la direction générale de la santé. (4)
 2 Le département délivre, le cas échéant, une nouvelle autorisation d'exploitation.
 Art. 13 Projet institutionnel
 1 Le projet institutionnel permet de mesurer l'adéquation entre les objectifs propres de l'établissement et la mission assignée par la loi, en particulier par l'article 7, alinéa 2, lettre d.
 2 Le projet institutionnel décrit les principes retenus par l'établissement en ce qui concerne la politique de soins et de prise en charge des résidants, les relations avec les proches des
 résidants et le réseau social ainsi que l'organisation du travail des collaborateurs et les principes de gouvernance.
-3 L'établissement transmet à la direction générale de l'action sociale les mises à jour significatives de ce document.
+3 L'établissement transmet à la direction générale de la santé les mises à jour significatives de ce document. (4)
 
 Section 3 Retrait de l'autorisation d'exploitation
 Art. 14 Retrait de l'autorisation
 1 L'autorisation d'exploitation peut être retirée à l'établissement par le conseiller d’Etat chargé du département en application des motifs définis à l'article 9, alinéa 1, de la loi.
 2 La décision est publiée dans la Feuille d'avis officielle.
 Art. 15 Fermeture
-1 La fermeture provisoire ou définitive d'un établissement, décidée par le titulaire de l'autorisation, doit être annoncée par écrit à la direction générale de l'action sociale avec un préavis
-de 6 mois pour la fin d'un mois.
+1 La fermeture provisoire ou définitive d'un établissement, décidée par le titulaire de l'autorisation, doit être annoncée par écrit à la direction générale de la santé avec préavis de 6 mois
+pour la fin d'un mois.(4)
 2 Une directive fixe :
 a) les actions à mener pour transmettre les informations aux résidants et à leurs familles ainsi que les informations et les démarches légales concernant le personnel;
 b) la mise en place, si nécessaire, d'un groupe d'accompagnement;
@@ -164,8 +164,8 @@ b) le nom du pharmacien responsable, son taux d'activité et son cahier des char
 c) les plans des locaux et les aménagements envisagés.
 2 L'autorisation d'exploiter une pharmacie d'assistance pharmaceutique est en outre subordonnée aux conditions de l'article 81 du règlement sur les institutions de santé, du 22 août
 2006.
-3 Le département délivre l'autorisation d'exploitation sur préavis de la direction générale de l'action sociale concernant les éléments financiers qui justifieraient la mise en place d'une
-assistance pharmaceutique.(3)
+3 Le département délivre l'autorisation d'exploitation sur préavis de la direction générale de la santé concernant les éléments financiers qui justifieraient la mise en place d'une
+assistance pharmaceutique.(4)
 4 Le changement de pharmacien responsable et/ou de tout autre élément relatif à l'autorisation d'assistance pharmaceutique doit être annoncé au pharmacien cantonal. Le cas échéant,
 l'autorisation est modifiée ou retirée par le département.
 5 Les conditions concernant la conformité des locaux et des installations contenues dans les législations fédérales et cantonales relatives au travail, à la sécurité et à la salubrité des
@@ -180,9 +180,9 @@ l'élimination des médicaments.
 concernant l'utilisation de médicaments. Son nom doit être communiqué au pharmacien cantonal.
 Art. 22 Directives et contrôles
 1 Le pharmacien cantonal peut émettre des directives concernant l'application des articles précédents.
-2 Des inspections peuvent être effectuées. Une copie du rapport d'inspection est transmise à la direction générale de l'action sociale.
-Art. 23 Appui administratif aux résidants
+2 Des inspections peuvent être effectuées. Une copie du rapport d'inspection est transmise à la direction générale de la santé. (4)
 
+Art. 23 Appui administratif aux résidants
 Dans le cadre de l'appui administratif prévu par l'article 7, lettre d, de la loi, les établissements transmettent aux organes compétents les demandes et justificatifs permettant l'octroi de
 prestations sociales et le remboursement des frais de maladie et d'invalidité prévus par la législation fédérale et cantonale en matière de prestations complémentaires, ainsi que par la
 loi et les directives en matière de prestations d'aide sociale.
@@ -240,7 +240,6 @@ b) le regroupement des tâches administratives, telles que la facturation, le co
 les autres services techniques;
 c) la mise en place d'un pool de remplacement du personnel.
 2 Le département peut demander la mise en œuvre des mesures définies à l'alinéa 1 lors de la détermination du forfait socio-hôtelier retenu.
-3 L'établissement achète le matériel de soins via la centrale d'achats Vaud-Genève, à moins qu'il ne démontre des conditions d'achat plus économiques.
 Art. 33 Sous-traitance
 1 La sous-traitance est admise pour autant qu'elle respecte le principe d'économicité.
 2 En application de l'article 27 de la loi, le département se fonde sur les principes suivants pour examiner les prestations sous-traitées :
@@ -265,9 +264,10 @@ d'application.(3)
 conditions dont dépend l'autorisation d'exploitation sont remplies.
 3 Cette surveillance porte sur l'organisation et le fonctionnement de l'encadrement nécessaires à la prise en charge des résidants.
 4 Les visites de contrôle sont en principe annoncées. Elles peuvent être inopinées si la situation le requiert.
-5 Les constatations et les injonctions documentées, y compris le calendrier des mesures à prendre, sont transmises à la direction de l'établissement, au médecin-répondant ainsi qu'à la
-direction générale de l'action sociale.
+5 Les constatations et les injonctions documentées, y compris le calendrier des mesures à prendre, sont transmises à la direction de l'établissement, au médecin-répondant, ainsi qu'à
+la direction générale de la santé.(4)
 Art. 36 Instruction des réclamations
+
 La procédure de réclamation au sens des articles 32, alinéa 1, et 35 de la loi est précisée par une directive.
 
 Section 7 Surveillance de la gestion financière
@@ -276,19 +276,19 @@ Art. 37 Comptabilité financière, analytique et statistique
 l'établissement au sens de l'article 23, alinéa 3, de la loi.
 2 Le département fixe annuellement les directives comptables et statistiques prévues à l'article 8, lettre d, de la loi, ainsi que le calendrier de remise de ces documents.
 Art. 38 Contrôle financier et suivi des contrats de prestations
-1 Le service du contrôle interne du département veille à la conformité des états financiers aux règles usuelles applicables aux entités subventionnées.
+1 La direction générale de la santé veille à la conformité des états financiers aux règles usuelles applicables aux entités subventionnées. (4)
 2 Le département est chargé du suivi des contrats de prestations. Il coordonne les demandes d'informations aux établissements nécessaires aux contrôles prévus dans le contrat de
 prestations et celles qui résultent de l'application des directives transversales édictées par le département.
 
 Chapitre III Résidences
 Art. 39 Autorisation d'exploitation
-1 La demande d'autorisation d'exploitation est adressée par écrit à la direction générale de l'action sociale.
+1 La demande d'autorisation d'exploitation est adressée par écrit à la direction générale de la santé. (4)
 2 Le département indique les documents, les informations et les préavis des départements nécessaires.
 3 L'autorisation d'exploitation est délivrée par le conseiller d’Etat chargé du département et publiée dans la Feuille d'avis officielle.
 4 Les articles 11 et 12 sont applicables par analogie.
-Art. 40 Surveillance
-Les départements concernés assurent la surveillance définie par les législations dont ils ont la charge. Ils informent sans délai la direction générale de l'action sociale de tout problème
-détecté, en application de l'article 9 de la loi.
+Art. 40(4) Surveillance
+Les départements concernés assurent la surveillance définie par les législations dont ils ont la charge. Ils informent sans délai la direction générale de la santé de tout problème détecté,
+en application de l'article 9 de la loi.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 41 Clause abrogatoire
@@ -315,12 +315,16 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 25.06.2014
+01.11.2017
 
 03.09.2012
 15.05.2014
 02.07.2014
+08.11.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (9/2)
 2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 3. n.t. : 9/2, 15/2d, 18/1, 20/3, 35/1
+4. n.t. : 2, 4/3, 5/1, 5/3, 6/1, 10/1, 11/2, 12/1, 13/3, 15/1, 20/3, 22/2, 35/5, 38/1, 39/1, 40;
+a. : 32/3
