@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.12"
 title: "Verordnung über die Kosten im Verfahren vor dem Verwaltungsgericht"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/109828/de"
+version: "2017-11-11"
+source: "https://www.lexfind.ch/tolv/243207/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20593"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über die Kosten im Verfahren vor dem Verwaltungsgericht
-Vom 30. August 1977 (Stand 1. Januar 2007)
+Vom 30. August 1977 (Stand 11. November 2017)
 
 Das Verwaltungsgericht des Kantons Zug,
 gestützt auf § 22 Absatz 2 des Verwaltungsrechtspflegegesetzes vom
@@ -26,8 +26,9 @@ beschliesst:
 § 1
 Spruchgebühr
 1
-Das Verwaltungsgericht erhebt eine Spruchgebühr; diese beträgt Fr. 50.–
-bis Fr. 10’000.–. *
+Das Verwaltungsgericht erhebt für die Deckung des Verfahrensaufwands
+und die Kosten des Entscheids eine pauschale Spruchgebühr; diese beträgt
+Fr. 400.– bis Fr. 15’000.–. *
 2
 Sie ist nach dem Zeit- und Arbeitsaufwand des Gerichtes, der Wichtigkeit
 und Schwierigkeit der Sache sowie nach dem Streitwert oder den sonstigen
@@ -37,13 +38,11 @@ erhoben werden darf, sind der Streitwert und die sonstigen Interessen der
 Parteien an der Beurteilung der Sache erst in zweiter Linie zu berücksichtigen.
 3
 In ausserordentlichen Fällen setzt das Gericht die Spruchgebühr nach den
-Bemessungsgrundsätzen des Absatzes 2 fest, ohne an die obere Bemessungsgrenze gebunden zu sein.
-§ 2
-Barauslagen
-1
-Neben der Spruchgebühr können die Barauslagen verlangt werden.
-2
-Diese umfassen insbesondere die Entschädigung von Zeugen, Sachverständigen und Übersetzern.
+Bemessungsgrundsätzen des Absatzes 2 fest, ohne an die untere oder obere
+Bemessungsgrenze gebunden zu sein. *
+4
+Das Gericht erlässt Richtlinien zur Festlegung der Gerichtskosten in den
+verschiedenen Rechtsgebieten. Diese werden auf der Internetseite des Verwaltungsgerichts publiziert. *
 
 1)
 
@@ -54,20 +53,37 @@ GS 21, 61
 1
 
 162.12
+§ 2
+Barauslagen
+1
+Neben der Spruchgebühr können die Barauslagen verlangt werden.
+2
+Diese umfassen insbesondere die Entschädigung von Zeuginnen und Zeugen, Sachverständigen und Übersetzerinnen und Übersetzern. *
+3
+Soweit Barauslagen im Zeitpunkt des Entscheids noch nicht bekannt sind,
+können sie vorbehalten und später in Rechnung gestellt werden; der Vorbehalt ist im Entscheid aufzuführen. *
 § 3
 Entschädigung an Zeugen
 1
-Der Zeuge bezieht für jedes Erscheinen vor dem Verwaltungsgericht eine
-Entschädigung von Fr. 20.– bis Fr. 100.–. *
+Zeuginnen und Zeugen beziehen für jedes Erscheinen vor dem Verwaltungsgericht eine Entschädigung von Fr. 30.– bis Fr. 100.–. *
 2
-Ein allfälliger Verdienstausfall ist ihm angemessen zu ersetzen.
+Sie haben Anspruch auf Ersatz ihrer notwendigen Spesen und Auslagen. *
 3
-Der Zeuge hat Anspruch auf Ersatz seiner Spesen und Auslagen.
+Ein hinreichend nachgewiesener Verdienstausfall ist ihnen angemessen zu
+ersetzen, höchstens aber mit Fr. 150.– pro Stunde. *
+4
+Bedürfen Zeuginnen und Zeugen wegen besonderer Umstände einer Begleitperson, so hat diese die gleichen Ansprüche wie die Zeuginnen und
+Zeugen. *
 § 4
 Entschädigung an Sachverständige und Übersetzer
 1
-Die Entschädigung an Sachverständige und Übersetzer wird auf Grund der
-eingereichten Honorarrechnung nach Ermessen festgesetzt.
+Sachverständige werden nach Aufwand entschädigt. Die Entschädigung
+wird auf Grund der eingereichten und auf ihre Angemessenheit überprüften
+Honorar- und Auslagenrechnung, nach Vereinbarung oder nach Ermessen
+festgesetzt. *
+2
+Übersetzerinnen und Übersetzer werden nach der Verordnung betreffend
+das Übersetzungswesen im behördlichen Verkehr2) entschädigt. *
 § 5
 Kosten der Vorinstanzen
 1
@@ -76,54 +92,101 @@ Wenn das Verwaltungsgericht den angefochtenen Entscheid aufhebt oder
 § 6
 Vollstreckung
 1
-Für die Bezahlung der Verfahrenskosten ist eine Frist anzusetzen; der säumige Schuldner ist nach Ablauf der Frist zu mahnen.
+Die Verfahrenskosten werden mit der Rechtskraft des Entscheids fällig
+und in Rechnung gestellt. Es gilt eine Zahlungsfrist von 30 Tagen. *
+
+2)
+
 2
-Erfolgt die Zahlung trotz der Mahnung nicht innert nützlicher Frist, so ist
-vom Tage der Mahnung an ein Verzugszins von 5 Prozent zu entrichten.
+
+BGS 161.15
+
+162.12
+2
+
+Wird die Rechnung innert der Zahlungsfrist nicht beglichen, so ist die gebührenpflichtige Person mit einer Mahnung in Verzug zu setzen. Erfolgt die
+Zahlung trotz der Mahnung nicht innert Frist, so ist vom Tage der Mahnung
+an ein Verzugszins von 5 Prozent zu entrichten. *
 3
+Ab zweiter Mahnung werden Mahnkosten in der Höhe von Fr. 35.– in
+Rechnung gestellt. *
+4
 Für die Kostenforderung gilt die zehnjährige Verjährungsfrist gemäss dem
-Obligationenrecht.
+Obligationenrecht. *
 
 2. Parteientschädigung
 § 7
 Anspruch der Partei
 1
-Soweit eine Partei gemäss § 28 Absätze 2 und 3 des Verwaltungsrechtspflegegesetzes1) Anspruch auf eine Parteientschädigung hat, so hat sie für
-jedes Erscheinen vor Gericht oder vor einem Sachverständigen Anspruch
-auf die für den Zeugen vorgesehene Entschädigung.
+Soweit eine Partei gemäss § 28 Abs. 2 und 3 des Verwaltungsrechtspflegegesetzes3) Anspruch auf eine Parteientschädigung hat, so hat sie für jedes
+Erscheinen vor Gericht oder vor Sachverständigen Anspruch auf die
+für Zeuginnen oder Zeugen vorgesehene Entschädigung. *
 2
 In umfangreichen Angelegenheiten kann der Partei eine angemessene Entschädigung für ihre Bemühungen zugesprochen werden.
 3
 Die Partei hat Anspruch auf Ersatz ihrer Barauslagen, soweit sie insgesamt
 Fr. 50.– übersteigen.
-
-1)
-
-2
-
-BGS 162.1
-
-162.12
 § 8
 Anspruch bei berufsmässiger Vertretung - Grundsatz
 1
-Hat die Partei einen berufsmässigen Vertreter, so ist ihr für das Honorar
-und die Barauslagen des Vertreters eine angemessene Entschädigung zuzusprechen.
+Hat die Partei eine berufsmässige Vertreterin oder einen berufsmässigen
+Vertreter, so ist ihr für das Honorar und die notwendigen Barauslagen der
+Vertreterin oder des Vertreters, die unmittelbar mit der Vertretung im Verfahren zusammenhängen, eine angemessene Entschädigung zuzusprechen. *
 § 9
 
 Anspruch bei berufsmässiger Vertretung - Bemessung des
 Honorars
 1
-Das Honorar beträgt Fr. 100.– bis Fr. 10’000.–. *
+Das Honorar beträgt Fr. 100.– bis Fr. 10’000.– und versteht sich inklusive
+Mehrwertsteuer und Barauslagen. *
+
+3)
+
+BGS 162.1
+
+3
+
+162.12
 2
+
 Es ist nach dem Zeit- und Arbeitsaufwand, der Wichtigkeit und Schwierigkeit der Sache sowie nach dem Streitwert oder den sonstigen Interessen der
 Parteien an der Beurteilung der Angelegenheit festzusetzen, wobei in sozialversicherungsrechtlichen Streitigkeiten der Streitwert und die sonstigen Interessen der Parteien an der Beurteilung der Sache erst in zweiter Linie zu
 berücksichtigen sind.
 3
 In ausserordentlichen Fällen setzt das Gericht das Honorar nach den Bemessungsgrundsätzen des Absatzes 2 fest, ohne an die obere Bemessungsgrenze gebunden zu sein.
 4
-Das Honorar des unentgeltlichen Rechtsbeistandes wird bei patentierten
-Anwälten in der Regel nach einem Stundenansatz von Fr. 200.– berechnet. *
+Das Honorar der unentgeltlichen Rechtsbeiständin oder des unentgeltlichen Rechtsbeistandes wird bei patentierten Anwältinnen und Anwälten in
+der Regel nach einem Stundenansatz von Fr. 200.– (inklusive Mehrwertsteuer und Barauslagen) berechnet. *
+
+2a. Kanzleigebühren *
+§ 9a *
+Kanzleigebühren
+1
+Das Gericht erhebt für Dienstleistungen der Gerichtskanzlei folgende Gebühren:
+a) Erstellung von Kopien, je Seite: Fr. 2.–;
+b) Erstellung eines elektronischen Datenträgers, pro Datenträger zuzüglich Seitenpreis bei vorgängigem Scan: Fr. 35.–;
+c) Vollstreckbarkeitsbescheinigungen und Rechtskraftbescheinigungen
+(mehr als drei Monate nach Rechtskraft des Entscheids): Fr. 20.– bis
+Fr. 50.–;
+d) Abgabe von anonymisierten Entscheiden: Verrechnung des Stundenaufwands bei einem Ansatz von Fr. 90.–/h;
+e) Als Entschädigung für jeden zusätzlichen Versand infolge nicht abgeholter Postsendungen oder dem Gericht nicht mitgeteilter Adressänderungen können Fr. 40.– in Rechnung gestellt werden;
+f)
+Andere Dienstleistungen: Verrechnung des Stundenaufwands bei einem Ansatz von Fr. 90.–/h.
+2
+Bei besonders geringem Aufwand oder für wissenschaftliche Zwecke können diese Gebühren angemessen herabgesetzt oder erlassen werden.
+3
+Dienstleistungen für zugerische Amtsstellen erfolgen kostenlos.
+4
+Für Dienstleistungen der Kanzlei ausserhalb hängiger Verfahren kann ein
+angemessener Kostenvorschuss verlangt werden.
+
+4
+
+162.12
+5
+
+Kanzleigebühren werden sofort fällig und sind wie Gerichtskosten gemäss
+§ 6 dieser Verordnung zu vollstrecken.
 
 3. Schlussbestimmungen
 § 10
@@ -138,7 +201,7 @@ Diese Verordnung tritt sofort in Kraft. Sie gilt auch für die bereits hängigen
 2
 Sie ist in die Gesetzessammlung aufzunehmen.
 
-3
+5
 
 162.12
 
@@ -150,8 +213,29 @@ Beschluss
 04.12.2006
 04.12.2006
 04.12.2006
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
 
-4
+6
 
 Inkrafttreten
 30.08.1977
@@ -160,6 +244,27 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
 
 Element
 Erlass
@@ -168,6 +273,27 @@ Ingress
 § 1 Abs. 1
 § 9 Abs. 1
 § 9 Abs. 4
+§ 1 Abs. 1
+§ 1 Abs. 3
+§ 1 Abs. 4
+§ 2 Abs. 2
+§ 2 Abs. 3
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 4
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6 Abs. 4
+§ 7 Abs. 1
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 4
+Titel 2a.
+§ 9a
 
 Änderung
 Erstfassung
@@ -176,6 +302,27 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 21, 61
@@ -184,6 +331,27 @@ GS 28, 961
 GS 28, 961
 GS 28, 961
 GS 28, 961
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
 
 162.12
 
@@ -192,25 +360,88 @@ Element
 Erlass
 Ingress
 § 1 Abs. 1
+§ 1 Abs. 1
+§ 1 Abs. 3
+§ 1 Abs. 4
+§ 2 Abs. 2
+§ 2 Abs. 3
 § 3 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 4
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6 Abs. 4
+§ 7 Abs. 1
+§ 8 Abs. 1
+§ 9 Abs. 1
 § 9 Abs. 1
 § 9 Abs. 4
+§ 9 Abs. 4
+Titel 2a.
+§ 9a
 
 Beschluss
 30.08.1977
 04.12.2006
 04.12.2006
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
 28.08.2001
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
 04.12.2006
+25.10.2017
 04.12.2006
+25.10.2017
+25.10.2017
+25.10.2017
 
 Inkrafttreten
 30.08.1977
 01.01.2007
 01.01.2007
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
 01.01.2002
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
+11.11.2017
 01.01.2007
+11.11.2017
 01.01.2007
+11.11.2017
+11.11.2017
+11.11.2017
 
 Änderung
 Erstfassung
@@ -218,14 +449,56 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 21, 61
 GS 28, 961
 GS 28, 961
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
 GS 27, 179
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
+GS 2017/045
 GS 28, 961
+GS 2017/045
 GS 28, 961
+GS 2017/045
+GS 2017/045
+GS 2017/045
 
-5
+7
