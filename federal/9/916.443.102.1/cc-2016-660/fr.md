@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordonnance de l'OSAV du 21 novembre 2016 instituant des mesures destinées à prévenir l'introduction en Suisse de l'influenza aviaire présente dans certains Etats membres de l'Union européenne"
 lang: "fr"
-version: "2017-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171103-fr-pdf-a.pdf"
+version: "2017-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171111/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171111-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 en Suisse de l’influenza aviaire présente dans certains Etats
 membres de l’Union européenne
-du 21 novembre 2016 (Etat le 3 novembre 2017)
+du 21 novembre 2016 (Etat le 11 novembre 2017)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -31,16 +31,15 @@ But et objet
 
 Suisse.
 2 Elle réglemente l’importation de volailles vivantes, de poussins d’un jour, d’œufs à
-
 couver, de viande de volaille et d’œufs de table en provenance de certains États
 membres de l’Union européenne (UE).3
+
 Art. 24
 
 Importation de volailles vivantes, de poussins d’un jour et d’œufs
 à couver: principe
 
 1 L’importation de volailles vivantes, de poussins d’un jour et d’œufs à couver en
-
 provenance des zones de protection, de surveillance et des autres zones réglementées
 figurant en annexe est interdite.
 2 L’importation de poussins d’un jour et d’œufs à couver est admise si les conditions
@@ -322,8 +321,8 @@ Italie
 Zones de protection, zones de surveillance et autres zones
 réglementées dans les États membres concernés
 
-Les États membres de l’Union Européenne concernés et les zones de protection, les
-zones de surveillance et les autres zones réglementées sont inscrites dans la décision
+Les États membres de l’Union Européenne concernés, les zones de protection, les
+zones de surveillance et les autres zones réglementées sont inscrits dans la décision
 d’exécution suivante:
 Acte de l’UE
 
@@ -336,8 +335,8 @@ Décision d’exécution (UE) 2017/247 de la Commission du
 9 février 2017 concernant des mesures de protection motivées par
 l’apparition de foyers d’influenza aviaire hautement pathogène dans
 certains États membres, JO L 36 du 11.2.2017, p. 62; modifiée en
-dernier lieu par la décision d’exécution (UE) 2017/1969, JO L 279
-du 28.10.2017, p. 56.
+dernier lieu par la décision d’exécution (UE) 2017/2000, JO L 289
+du 8.11.2017, p. 9.
 
 Dans son annexe, la décision d’exécution (UE) 2017/247 liste les zones de protection, zones de surveillance et les autres zones réglementées comme suit:
 Partie A Zones de protection
@@ -346,8 +345,8 @@ Partie C Autres zones réglementées.
 
 18
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 1er nov. 2017, en vigueur depuis le
-3 nov. 2017 (RO 2017 5763).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 9 nov. 2017, en vigueur depuis le
+11 nov. 2017 (RO 2017 5885).
 
 5
 

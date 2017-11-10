@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Verordnung des BLV vom 21. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2017-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171103/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171103-de-pdf-a.pdf"
+version: "2017-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171111/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171111-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 21. November 2016 (Stand am 3. November 2017)
+vom 21. November 2016 (Stand am 11. November 2017)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -31,10 +31,12 @@ Zweck und Gegenstand
 1 Diese Verordnung soll die Einschleppung der Aviären Influenza in die Schweiz
 
 verhindern.
+
 2 Sie regelt die Einfuhr von lebendem Geflügel, Eintagsküken, Bruteiern, Geflügel-
 
 fleisch und Konsumeiern aus bestimmten Mitgliedstaaten der Europäischen Union
 (EU).3
+
 Art. 24
 
 Einfuhr von lebendem Geflügel, Eintagsküken und Bruteiern:
@@ -44,7 +46,6 @@ Grundsatz
 
 Einfuhr von lebendem Geflügel, Eintagsküken und Bruteiern aus den im
 Anhang aufgeführten Schutzzonen, Überwachungszonen und weiteren Restriktionsgebieten ist verboten.
-
 2 Erlaubt ist die Einfuhr von Eintagsküken und Bruteiern nach Artikel 2a, 2b, 2c
 
 oder 2d unter Berücksichtigung der Anforderungen an die Gesundheitsbescheinigung nach Artikel 2e.
@@ -242,6 +243,7 @@ Einfuhr von Konsumeiern
 1 Die Einfuhr von Konsumeiern aus den im Anhang aufgeführten Schutzzonen und
 
 Überwachungszonen ist verboten.
+
 2 Erlaubt ist die Einfuhr von Konsumeiern:
 
 a.
@@ -317,22 +319,28 @@ mit Publikationsdaten
 
 Durchführungsbeschluss Durchführungsbeschluss (EU) 2017/247 der Kommission vom
 (EU) 2017/247
-9. Februar 2017 betreffend Massnahmen zum Schutz vor
-Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten
-Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2017/1969, ABl. L 279 vom
-28.10.2017, S. 56.
+9. Februar 2017 betreffend Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert durch
+Durchführungsbeschluss (EU) 2017/2000, ABl. L 289 vom
+8.11.2017, S. 9.
 
 Der Durchführungsbeschluss (EU) 2017/247 listet im Anhang die Schutzzonen,
 Überwachungszonen und weiteren Restriktionsgebiete folgendermassen auf:
-Teil A Schutzzonen
-Teil B Überwachungszonen
-Teil C Weitere Restriktionsgebiete.
+Teil A
+
+Schutzzonen
+
+Teil B
+
+Überwachungszonen
+
+Teil C
+
+Weitere Restriktionsgebiete.
 
 18
 
-Fassung gemäss Ziff. I der V des BLV vom 1. Nov. 2017, in Kraft seit 3. Nov. 2017
-(AS 2017 5763).
+Fassung gemäss Ziff. I der V des BLV vom 9. Nov. 2017, in Kraft seit 11. Nov. 2017
+(AS 2017 5885).
 
 5
 

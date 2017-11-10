@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordinanza dell'USAV del 21 novembre 2016 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2017-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171103/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171103-it-pdf-a.pdf"
+version: "2017-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171111/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171111-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria da taluni Stati membri dell’Unione
 europea
-del 21 novembre 2016 (Stato 3 novembre 2017)
+del 21 novembre 2016 (Stato 11 novembre 2017)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -31,10 +31,11 @@ Scopo e oggetto
 1 La presente ordinanza si prefigge di evitare l’introduzione dell’influenza aviaria in
 
 Svizzera.
-2 Essa disciplina l’importazione di pollame vivo, pulcini di un giorno, uova da cova,
 
+2 Essa disciplina l’importazione di pollame vivo, pulcini di un giorno, uova da cova,
 carni di pollame e uova da consumo da taluni Stati membri dell’Unione europea
 (UE).3
+
 Art. 24
 
 Importazione di pollame vivo, pulcini di un giorno e uova da cova:
@@ -44,6 +45,7 @@ principio
 protezione, dalle zone di sorveglianza e dalle ulteriori zone di restrizione elencate
 nell’allegato è vietata.
 2 È possibile l’importazione di pulcini di un giorno e uova da cova secondo gli
+
 articoli 2a, 2b, 2c o 2d nel rispetto dei requisiti relativi al certificato sanitario di cui
 all’articolo 2e.
 
@@ -307,7 +309,7 @@ Allegato18
 Stati membri e aree colpiti
 1
 
-Stati membri dell’UE colpiti
+Stati membri colpiti
 
 Bulgaria
 Italia
@@ -330,17 +332,24 @@ Decisione di esecuzione (UE) 2017/247 della Commissione, del
 9 febbraio 2017, relativa a misure di protezione contro i focolai di
 influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 36
 dell’11.2.2017, pag. 62; modificata da ultimo dalla decisione di
-esecuzione (UE) 2017/1969, GU L 279 del 28.10.2017, pag. 56.
+esecuzione (UE) 2017/2000, GU L 289 dell'8.11.2017, pag. 9.
 
-L’allegato della Decisione di esecuzione (UE) 2017/247 elenca le zone di protezione, le zone di sorveglianza e le ulteriori zone di restrizione come segue:
-Parte A zone di protezione
-Parte B zone di sorveglianza
+L’allegato della decisione di esecuzione (UE) 2017/247 elenca le zone di protezione,
+le zone di sorveglianza e le ulteriori zone di restrizione come segue:
+Parte A
+
+zone di protezione
+
+Parte B
+
+zone di sorveglianza
+
 Parte C ulteriori zone di restrizione.
 
 18
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 1° nov. 2017, in vigore dal 3 nov. 2017
-(RU 2017 5763).
+Nuovo testo giusta il n. I dell’O dell’USAV del 9 nov. 2017, in vigore dall’11 nov. 2017
+(RU 2017 5885).
 
 5
 
