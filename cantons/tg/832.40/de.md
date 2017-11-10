@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.40"
 title: "Ostschweizer Spitalvereinbarung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/89165/de"
+version: "2017-11-11"
+source: "https://www.lexfind.ch/tolv/89168/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18016"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 832.40
 
 Ostschweizer Spitalvereinbarung
-vom 17. August 2011 (Stand 1. Januar 2016)
+vom 17. August 2011 (Stand 11. November 2017)
 
 von den Gesundheitsdirektorinnen und Gesundheitsdirektoren der Kantone der
 GDK–Ost (AI, AR, GL, GR, SG, SH, TG und ZH) beschlossen1)
@@ -228,8 +228,8 @@ den 31. Dezember 2014. Kündigt ein Kanton die Vereinbarung, so können die übr
 
 1)
 
-Mit RRB vom 22. Dezember 2015 wurde die Geltungsdauer der Artikel 4 und 6 bis am
-31. Dezember 2016 verlängert.
+Mit RRB vom 7. November 2017 wurde die Geltungsdauer der Artikel 4 und 6 bis am
+31. Dezember 2017 verlängert.
 
 5
 
