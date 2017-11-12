@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.101"
 title: "Règlement du cycle 3 de la scolarité obligatoire"
 lang: "fr"
-version: "2016-08-15"
-source: "https://www.lexfind.ch/tolv/64665/fr"
+version: "2017-11-13"
+source: "https://www.lexfind.ch/tolv/64666/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12436"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ mai
 Règlement
 du cycle 3 de la scolarité obligatoire
 
-Etat en
-août 2016
+Etat au
+13 novembre 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
@@ -48,7 +48,7 @@ Art. 2 L'année scolaire est divisée en deux semestres:
 Enseignement
 dans le cycle 3
 
-Art. 3 1Les abréviations utilisées pour les domaines disciplinaires ou les
+Art. 33) 1Les abréviations utilisées pour les domaines disciplinaires ou les
 disciplines définis dans le Plan d'études romand (ci-après: PER) sont les
 suivantes:
 
@@ -89,6 +89,8 @@ FO 2015 N 18
 RSN 410.23
 2)
 RSN 410.10
+3)
+Teneur selon A du 6 novembre 2017 (FO 2017 N° 45) avec effet au 13 novembre 2017
 
 1
 
@@ -154,7 +156,7 @@ Mathématiques renforcement
 
 ACF
 FRR
-MAR
+MTR
 
 Choix cantonaux
 
@@ -355,11 +357,6 @@ Enseignement spécialisé
 La dotation horaire hebdomadaire est la suivante:
 Disciplines
 
-Epreuves
-cantonales
-e
-de 9
-
 Nombre de périodes
 
 FRA
@@ -372,12 +369,7 @@ Autres disciplines de la grille horaire
 6
 22
 
-Art. 15 1Des épreuves cantonales sont organisées en 9e année en allemand,
-en anglais et en sciences de la nature.
-2
-
-En cas d'absence, même partielle, l'élève passe en principe des épreuves de
-remplacement.
+Art. 154)
 
 CHAPITRE 4
 Organisation de la 10e année
@@ -414,8 +406,6 @@ ANG
 SCN
 Autres disciplines de la grille horaire
 
-4
-
 Nombre de périodes
 6
 5
@@ -426,10 +416,16 @@ Nombre de périodes
 3
 12
 
+4
+
 L'élève de niveau 2 en français suit également un enseignement de langues
 et cultures de l'Antiquité.
 
+4)
+
 4
+
+Abrogé par A du 6 novembre 2017 (FO 2017 N° 45) avec effet au 13 novembre 2017
 
 410.101
 CHAPITRE 5
@@ -498,7 +494,7 @@ SCN
 Disciplines
 communes
 
-Art. 203)
+Art. 205)
 
 1
 
@@ -525,33 +521,32 @@ Nombre de périodes
 2
 3
 
-Art. 214) 1L'élève suit une discipline à choix parmi les trois proposées; le choix
+Art. 216) 1L'élève suit une discipline à choix parmi les trois proposées; le choix
 s'opère en fonction des formations envisagées et/ou des renforcements à
 mettre en place.
-
-3)
-
-4)
-
-Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
-2016-2017
-Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
-2016-2017
-
-5
-
-410.101
 2
 
 L'élève qui souhaite s'orienter vers une filière de maturité (professionnelle,
 spécialisée ou gymnasiale) à l'issue de sa scolarité obligatoire doit suivre
 l'anglais.
+5)
+
+6)
+
+Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
+2016-2017
+Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
+2016-2017 et A du 6 novembre 2017 (FO 2017 N° 45) avec effet au 13 novembre 2017
+
+5
+
+410.101
 3
 
 La dotation horaire hebdomadaire des disciplines à choix est la suivante:
 Disciplines
 FRR
-MAR
+MTR
 ANG
 
 Disciplines à
@@ -616,7 +611,7 @@ du domaine de la formation générale du PER.
 Options
 académiques
 
-Art. 255) 1Les options académiques et leur dotation horaire hebdomadaire
+Art. 257) 1Les options académiques et leur dotation horaire hebdomadaire
 sont les suivantes:
 Options académiques
 
@@ -643,7 +638,12 @@ OSH
 Pour accéder à une option académique, l'élève doit suivre, en début de 11e
 année, au minimum trois disciplines de niveau 2, sous réserve de la situation
 prévue à l’alinéa 3.
-5)
+3
+
+L'élève qui en début d'année suit deux disciplines de niveau 2 peut accéder à
+une option académique aux conditions suivantes:
+
+7)
 
 6
 
@@ -651,10 +651,6 @@ Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentr�
 2016-2017
 
 410.101
-3
-
-L'élève qui en début d'année suit deux disciplines de niveau 2 peut accéder à
-une option académique aux conditions suivantes:
 a) suivre un niveau 2 en mathématiques et en sciences de la nature pour
 l'option sciences expérimentales;
 b) suivre un niveau 2 en allemand et en anglais pour l'option langues
@@ -688,41 +684,44 @@ Art. 26 Les conditions d'admission dans les niveaux de 9e année sont fixées
 par la réglementation applicable à la 8e année.
 e
 
-Art. 27 L'admission dans les niveaux de 10e année en allemand, anglais et
+Art. 278) L'admission dans les niveaux de 10e année en allemand, anglais et
 sciences de la nature, se fait comme suit en fonction de la moyenne annuelle
 de 9e année de la discipline concernée arrondie au centième:
 a) niveau 2 si la moyenne annuelle est égale ou supérieure à 4,75;
 b) niveau 1 si la moyenne annuelle est inférieure à 4,50;
-c) niveau 2 si la moyenne annuelle est comprise entre 4,50 et 4,74 et si deux
-critères sur les trois cités ci-après sont remplis:
-- une indication de niveau 2 aux résultats des épreuves cantonales de 9e
-année ou l’avis du conseil de classe si l'élève n'a pas participé aux
-épreuves;
-- un avis des enseignants concernés favorable au niveau 2;
-- un avis des représentants légaux favorable au niveau 2 suite à un
-entretien avec les enseignants concernés.
+c) niveau 2 si la moyenne annuelle est comprise entre 4,50 et 4,74 et si les
+avis de l’enseignant ou de l’enseignante de la discipline concernée ainsi
+que des représentants légaux sont favorables au niveau 2. En cas de
+divergence, l’avis des représentants légaux est prépondérant.
 
 CHAPITRE 2
-Changements dans les niveaux d'enseignement6)
+Changements dans les niveaux d'enseignement9)
 Principe
 
-Art. 287) Selon les aptitudes et résultats de l’élève, un changement de niveau
-peut avoir lieu chaque année au semestre, ou en fin de 9e et de 10e années.
-6)
+Art. 2810) Selon les aptitudes et résultats de l’élève, un changement de
+niveau peut avoir lieu chaque année au semestre, ou en fin de 9e et de 10e
+années.
 
-Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
-2016-2017
-
-7
-
-410.101
 Changement du
 niveau 1 au niveau
 2
 
-Art. 298) 1A la fin du premier semestre ou en fin d'année, un changement du
+Art. 2911) 1A la fin du premier semestre ou en fin d'année, un changement du
 niveau 1 au niveau 2 est possible si la moyenne calculée au dixième dans les
 disciplines considérées est égale ou supérieure à 5,0.
+8)
+
+Teneur selon A du 6 novembre 2017 (FO 2017 N° 45) avec effet au 13 novembre 2017
+Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
+2016-2017
+10)
+Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
+2016-2017
+9)
+
+7
+
+410.101
 2
 
 En cas de changement au semestre, la moyenne obtenue au niveau 1 dans
@@ -736,10 +735,10 @@ Changement du
 niveau 2 au niveau
 1
 
-Art. 309) 1Jusqu'à la fin du premier semestre, avec l'accord des représentants
-légaux, un changement du niveau 2 au niveau 1 est possible si la situation
-scolaire de l'élève le justifie. Dans ce cas, la moyenne de fin d'année ne tient
-compte que des notes obtenues dans le niveau 1.
+Art. 3012) 1Jusqu'à la fin du premier semestre, avec l'accord des
+représentants légaux, un changement du niveau 2 au niveau 1 est possible si
+la situation scolaire de l'élève le justifie. Dans ce cas, la moyenne de fin
+d'année ne tient compte que des notes obtenues dans le niveau 1.
 2
 
 A la fin du premier semestre, l'élève qui refait son année mais qui a une
@@ -753,7 +752,7 @@ concernée.
 Non promotion en
 fin d’année
 
-Art. 3110) 1L’élève non promu recommence l'année en gardant en principe les
+Art. 3113) 1L’élève non promu recommence l'année en gardant en principe les
 niveaux 2 qui étaient les siens en fin d'année scolaire.
 2
 
@@ -764,33 +763,13 @@ l'élève peut recommencer l'année en niveau 1 dans la discipline concernée.
 L'élève qui était en niveau 2 au premier semestre et qui est passé en niveau 1
 au deuxième semestre peut recommencer l'année en niveau 2 dans la
 discipline concernée.
-Procédure pour les Art. 31a11) Sous réserve des changements d'office, la demande est adressée
+Procédure pour les Art. 31a14) Sous réserve des changements d'office, la demande est adressée
 demandes de
 à l'autorité scolaire communale ou intercommunale par les représentants
 changements de
 légaux.
 niveaux
 
-7)
-
-Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
-2016-2017
-8)
-Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
-2016-2017
-9)
-Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
-2016-2017
-10)
-Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
-2016-2017
-11)
-Introduit par A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
-2016-2017
-
-8
-
-410.101
 TITRE III
 Promotion, promotion par dérogation, passage, non-promotion
 CHAPITRE PREMIER
@@ -811,7 +790,23 @@ L’élève non promu recommence l'année.
 
 Toute moyenne de fin d'année inférieure à 3 sur l'ensemble des disciplines de
 tous les groupes, y compris pour les niveaux 2, entraîne la non-promotion.
+11)
 
+Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
+2016-2017
+12)
+Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
+2016-2017
+13)
+Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
+2016-2017
+14)
+Introduit par A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
+2016-2017
+
+8
+
+410.101
 CHAPITRE 2
 En fin de 9e et de 10e années
 Compétence
@@ -825,7 +820,7 @@ Elles décident également de son passage ou, après consultation du conseil
 de classe, de sa promotion par dérogation.
 Promotion
 
-Art. 3412)
+Art. 3415)
 
 1
 
@@ -841,8 +836,8 @@ d) ne doit pas avoir plus d'une moyenne annuelle à 3 sur l'ensemble des
 disciplines de tous les groupes.
 2
 
-Pour les disciplines dans lesquelles un passage d'office intervient au sens de
-l'article 30, alinéa 3, les moyennes insuffisantes au niveau 2, ne sont pas
+Pour les disciplines dans lesquelles un changement d’office intervient au sens
+de l’article 30, alinéa 3, les moyennes insuffisantes au niveau 2, ne sont pas
 comptabilisées dans les critères de promotion définis aux lettres c et d ciavant.
 3
 
@@ -852,21 +847,9 @@ entretien personnel.
 Promotion par
 dérogation
 
-Art. 3513) 1Au terme des 9e et 10e années, en dérogation des conditions de
+Art. 3516) 1Au terme des 9e et 10e années, en dérogation des conditions de
 promotion précitées, une promotion par dérogation peut être envisagée dans
 les cas où un élève est:
-
-12)
-
-Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
-2016-2017
-13)
-Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
-2016-2017
-
-9
-
-410.101
 a) non francophone et/ou externe et scolarisé dans le canton depuis une durée
 inférieure à deux ans;
 b) non promu mais dont la scolarité a déjà été prolongée de 2 ans.
@@ -889,6 +872,17 @@ Art. 36 Le passage permet à un élève, relevant de l'enseignement spécialisé
 et bénéficiant d'un projet pédagogique individualisé pour l'ensemble des
 disciplines, de poursuivre sa scolarité dans le cycle 3.
 
+15)
+
+Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
+2016-2017 et A du 6 novembre 2017 (FO 2017 N° 45) avec effet au 13 novembre 2017
+16)
+Teneur selon A du 23 mai 2016 (FO 2016 N° 21) avec effet au début de la rentrée scolaire
+2016-2017
+
+9
+
+410.101
 CHAPITRE 3
 En fin de 11e année
 Compétence
@@ -938,9 +932,6 @@ supérieure à 5,0 dans au moins deux disciplines suivies au niveau 1, lui
 permettant ainsi d'être transféré au niveau 2, tout en ayant une moyenne
 générale de 4,8 au moins.
 
-10
-
-410.101
 TITRE IV
 Communication avec les parents
 Séance des
@@ -958,6 +949,10 @@ fait le lien entre l’école et la famille.
 La direction, les enseignants, les représentants légaux et l’élève peuvent y
 consigner régulièrement les observations, les communications et les
 remarques ponctuelles.
+
+10
+
+410.101
 3
 
 Il sert également à aviser rapidement les représentants légaux des
@@ -996,9 +991,10 @@ e
 niveaux de 10
 année
 
-Art. 43 1A la fin du deuxième semestre de la 9e année, le titulaire de classe
-établit pour chacun de ses élèves un rapport d'évaluation qui est transmis aux
-représentants légaux.
+Art. 4317) 1A la fin du deuxième semestre de la 9e année, le titulaire de classe
+établit un rapport d’évaluation pour chacun de ses élèves dont la moyenne
+annuelle en allemand et/ou anglais et/ou sciences de la nature se situe entre
+4,50 et 4,74.
 2
 
 Ce rapport consigne les différents critères permettant de définir l'admission,
@@ -1008,21 +1004,14 @@ a) les résultats scolaires comprenant:
 nature, indiquée une fois au centième et une fois au demi-point;
 - la moyenne générale;
 b) l'avis des enseignants concernés;
-c) l'évaluation en termes de compétences obtenue à l'issue des épreuves
-cantonales de 9e année;
+c) abrogée;
 d) l'avis des représentants légaux de l'élève dont la moyenne annuelle en
 allemand et/ou en anglais et/ou en sciences de la nature se situe entre 4,50
 et 4,74.
 3
 
-Avant que la décision finale d'admission dans les niveaux ne soit prise, ce
-rapport est présenté aux représentants légaux de l'élève pour avis, dans les
-
-11
-
-410.101
-cas visés par l'alinéa 2, lettre d, ainsi qu'à ceux de l'élève concerné par une
-promotion par dérogation.
+Ce rapport est présenté aux représentants légaux pour avis avant que la
+décision finale d’admission ne soit prise.
 4
 
 Il est ensuite restitué à la direction selon les modalités définies dans chaque
@@ -1038,6 +1027,13 @@ Entrée en vigueur
 
 Art. 44 1Le présent règlement entre en vigueur au début de l'année scolaire
 2015-2016.
+17)
+
+Teneur selon A du 6 novembre 2017 (FO 2017 N°45) avec effet au 13 novembre 2017
+
+11
+
+410.101
 2
 
 Il est applicable aux élèves à mesure de leur intégration dans le système à
