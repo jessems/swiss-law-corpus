@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.523"
 title: "Règlement de la 8e année de la scolarité obligatoire"
 lang: "fr"
-version: "2015-08-17"
-source: "https://www.lexfind.ch/tolv/64558/fr"
+version: "2017-11-13"
+source: "https://www.lexfind.ch/tolv/64560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12393"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 de la 8e année de la scolarité obligatoire
 
 Etat au
-17 août 2015
+13 novembre 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
@@ -165,22 +165,7 @@ Art. 9 Les membres du corps enseignant et de direction concernés tiennent
 compte, lors de l’évaluation des apprentissages, des éventuelles mesures
 d’adaptation dont les élèves ayant des besoins éducatifs particuliers
 bénéficient, selon les dispositions cantonales en vigueur.
-
-Epreuves
-e
-cantonales de 8
-année
-
-Art. 10 1Des épreuves cantonales sont organisées en 8e année en français et
-en mathématiques.
-2
-
-Les résultats obtenus permettent, au besoin, d'admettre l'élève dans les
-niveaux 1 ou 2 de 9e année, en français et en mathématiques.
-3
-
-En cas d'absence, même partielle, l'élève passe en principe des épreuves de
-remplacement.
+Art. 103)
 
 TITRE 2
 Promotion au cycle 3 et admission dans les niveaux de la 9e année
@@ -188,15 +173,19 @@ CHAPITRE PREMIER
 Promotion, promotion par dérogation, passage et non-promotion
 Compétence
 
-2
-
 Art. 11 Au terme de la 8e année, l’autorité scolaire communale ou
 intercommunale compétente décide, sur la base des résultats scolaires de
 l’élève, de sa promotion, de sa promotion par dérogation, de son passage, ou
-
-410.523
 de sa non-promotion ainsi que de son admission dans les niveaux de la 9e
 année.
+
+3)
+
+2
+
+Abrogé par A du 6 novembre 2017 (FO 2017 N° 45) avec effet au 13 novembre 2017
+
+410.523
 Promotion
 
 Art. 12 1La promotion d'un élève lui permet d'accéder à l’enseignement du
@@ -265,6 +254,7 @@ soit le niveau 2 décrit dans le PER pour le français et les mathématiques.
 b) Niveau 2: un enseignement basé sur l'atteinte des objectifs de niveaux plus
 élevés, soit le niveau 3 décrit dans le PER pour le français et les
 mathématiques.
+
 3
 
 410.523
@@ -273,19 +263,15 @@ e
 les niveaux de 9
 année
 
-Art. 17 L'admission dans les niveaux de 9e année en français et en
+Art. 174) L'admission dans les niveaux de 9e année en français et en
 mathématiques, se fait comme suit en fonction de la moyenne annuelle de 8e
 année de la discipline concernée arrondie au centième:
 a) niveau 2 si la moyenne annuelle est égale ou supérieure à 4,75;
 b) niveau 1 si la moyenne annuelle est inférieure à 4,50;
-c) niveau 2 si la moyenne annuelle est comprise entre 4,50 et 4,74 et si deux
-critères sur les trois cités ci-après sont remplis:
-- une indication de niveau 2 aux résultats des épreuves cantonales de 8e
-année ou l’avis du conseil de classe si l'élève n'a pas participé aux
-épreuves;
-- un avis des enseignants concernés favorable au niveau 2;
-- un avis des représentants légaux favorable au niveau 2 suite à un
-entretien avec les enseignants concernés.
+c) niveau 2 si la moyenne annuelle est comprise entre 4,50 et 4,74 et si les
+avis de l’enseignant ou de l’enseignante de la discipline concernée ainsi
+que des représentants légaux sont favorables au niveau 2. En cas de
+divergence, l’avis des représentants légaux est prépondérant.
 
 TITRE 3
 Communication avec les parents
@@ -331,35 +317,37 @@ année.
 
 Un espace y est ouvert aux enseignants des cours de langue et de culture
 d’origine.
-
-4
-
-410.523
 Rapport
 d'évaluation
 
-Art. 21 1A la fin du deuxième semestre, le titulaire de classe établit pour
-chacun de ses élèves un rapport d'évaluation qui est transmis aux
-représentants légaux.
+Art. 215) 1A la fin du deuxième semestre, le titulaire de classe établit un
+rapport d’évaluation pour chacun de ses élèves dont la moyenne annuelle en
+français et/ou mathématiques se situe entre 4,50 et 4,74.
 2
 
 Ce rapport consigne les différents critères permettant de définir l'admission,
 dans les niveaux 1 et 2 de 9e année, soit:
+4)
+5)
+
+4
+
+Teneur selon A du 6 novembre 2017 (FO 2017 N° 45) avec effet au 13 novembre 2017
+Teneur selon A du 6 novembre 2017 (FO 2017 N° 45) avec effet au 13 novembre 2017
+
+410.523
 a) les résultats scolaires comprenant:
 - la moyenne annuelle en français et en mathématiques, indiquée une fois
 au centième et une fois au demi-point;
 - la moyenne générale.
 b) l'avis des enseignants concernés;
-c) l'évaluation en termes de compétences obtenue à l'issue des épreuves
-cantonales de 8e année;
+c) abrogée;
 d) l'avis des représentants légaux de l'élève dont la moyenne annuelle en
 français et/ou en mathématiques se situe entre 4,50 et 4,74.
 3
 
-Avant que la décision finale d'admission dans les niveaux ne soit prise, ce
-rapport est présenté aux représentants légaux de l'élève pour avis, dans les
-cas visés par l'alinéa 2, lettre d, ainsi qu'à ceux de l'élève concerné par une
-promotion par dérogation.
+Ce rapport est présenté aux représentants légaux pour avis avant que la
+décision finale d’admission ne soit prise.
 4
 
 Il est ensuite restitué à la direction selon les modalités définies dans chaque
@@ -374,7 +362,7 @@ Dispositions finales
 Abrogation
 
 Art. 22 L'arrêté concernant l’évaluation des apprentissages de l’élève en 8e
-année et les conditions de promotion au cycle 3, du 21 mai 20143), est abrogé.
+année et les conditions de promotion au cycle 3, du 21 mai 20146), est abrogé.
 
 Entrée en vigueur
 
@@ -385,7 +373,7 @@ Publication
 Art. 24 Il est publié dans la Feuille officielle et inséré au Recueil de la
 législation neuchâteloise.
 
-3)
+6)
 
 FO 2014 N° 21
 
