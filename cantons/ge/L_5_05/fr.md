@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2017-07-29"
-source: "https://www.lexfind.ch/tolv/171265/fr"
+version: "2017-11-15"
+source: "https://www.lexfind.ch/tolv/171266/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -345,23 +345,7 @@ a) le gabarit des toitures n’est pas modifié;
 b) les nouveaux locaux remplissent les conditions de salubrité et de sécurité requises par leur destination;
 c) le caractère, l’harmonie et l’aménagement du quartier et le caractère esthétique de la construction autorisent cette
 mesure.
-Art. 12A(18) Logements sociaux
-Le département peut déroger aux dispositions de la présente loi pour permettre d’abaisser le coût de construction des
-logements sociaux. Ces dérogations ne doivent pas affecter la sécurité et la salubrité des constructions ni les qualités
-minimales des logements fixés à l’article 25 de la loi générale sur le logement et la protection des locataires, du 4 décembre
-1977.
-Art. 12B(18)
-L’article 12A est applicable dès son entrée en vigueur aux demandes en cours d’instruction.
-Art. 12C(18) Durée de validité
-1 Les dispositions de l’article 12A restent en vigueur pendant 3 ans à dater de la promulgation de la présente loi. A
-
-l’échéance d’une période expérimentale de 2 ans, le Conseil d’Etat devra établir un rapport d’évaluation qui devra être
-communiqué au Grand Conseil dans un délai de 6 mois. Si, à l’échéance d’un nouveau délai de 6 mois dès réception du
-rapport du Conseil d’Etat, le Grand Conseil n’a pas adopté l’article 12A de manière définitive, les articles 12A et suivants
-seront automatiquement abrogés.
-2 Le Conseil d’Etat présente au Grand Conseil un rapport annuel sur les effets de la loi et la nature des dérogations
-accordées.
-
+[Art. 12A, 12B, 12C](67)
 Art. 12D(59) Eclairage des combles
 Des jours ouvrants peuvent être créés dans les combles aux conditions suivantes :
 a) la base de l’ouverture ne doit pas être située à plus de 1,50 m du sol;
@@ -378,6 +362,7 @@ hameaux situés en zone agricole sont fixées conformément aux articles 22, 25 
 sur l’aménagement du territoire, du 4 juin 1987.
 
 Chapitre IV Conditions spéciales de l’autorisation
+
 Art. 14(7) Sécurité et salubrité
 1 Le département peut refuser les autorisations prévues à l’article 1 lorsqu’une construction ou une installation :
 
@@ -439,8 +424,8 @@ Art. 18 Gabarits
 1 Les constructions ne doivent en aucun cas dépasser un gabarit limité par un alignement et une ligne verticale de façade
 dont la hauteur est définie à l’article 19.
 2 Le même gabarit doit être appliqué à toutes les faces d’une construction, à l’exception des murs en attente.
-Art. 19 Dimensions du gabarit
 
+Art. 19 Dimensions du gabarit
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m les 5 quarts de
 la distance fixée entre alignements
 
@@ -511,7 +496,6 @@ privées, conformément aux dispositions de l'article 25, alinéa 2 (H ≤ 2D + 
 6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m (H ≤ 24). Afin de permettre la construction de
 logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du gabarit ne peut dépasser nulle part
 30 m (H ≤ 30).(41)
-
 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente loi, restent
 
 applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la loi sur l'extension des
@@ -634,8 +618,8 @@ sur les zones de développement, du 29 juin 1957 (H ≤ 15 ou H ≤ 10).(7)
 Section 2 Rapport des constructions avec les limites de propriétés
 Art. 33 Constructions à la limite de propriétés
 1 Les constructions ne peuvent être édifiées au-dessus du sol, à la limite de propriétés privées, que sur une profondeur de
-
 20 m mesurée :
+
 a) soit de l’alignement de construction fixé le long des voies publiques ou privées;
 b) soit de part et d’autre de l’axe des implantations fixé par les plans d’aménagement et d’extension.
 
@@ -652,6 +636,7 @@ Art. 34 Distances aux limites de propriétés
 1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite
 doit être au moins égale à la hauteur du gabarit diminuée de 1 m (D ≥ H – 1).(56)
 2 Sous réserve des dispositions des articles 33, 42 et 43, la distance entre une construction et une limite de propriété ne
+
 peut en aucun cas être inférieure à 5 m (D ≥ 5).(56)
 3 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus.
 
@@ -708,7 +693,6 @@ Art. 43 Constructions basses ou de peu d’importance
 2 En 3e et 4 e zones, seules des constructions de peu d’importance peuvent être édifiées à la limite des propriétés ou à une
 
 distance inférieure à celle prévue pour les distances aux limites de propriétés, dans les conditions fixées par le règlement
-
 d’application.
 
 Section 3 Constructions en sous-sol
@@ -726,6 +710,7 @@ chacune de ces constructions et une limite de propriété passant entre elles.
 1er mai 1940 et qui ne bénéficie pas d’une servitude sur le fonds où s’élève la nouvelle construction.
 3 Restent réservées les dispositions des règlements de quartier et des plans localisés de quartier adoptés conformément à la
 loi sur l’extension des voies de communications et l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi
+
 générale sur les zones de développement, du 29 juin 1957; restent également réservées, en ce qui concerne la 4e zone, les
 dispositions des articles 33 et 43.
 
@@ -798,8 +783,8 @@ nuire ni aux habitants d’un immeuble, ni aux voisins.
 
 Art. 56 Cheminées
 1 Les canaux de fumée collectifs, desservant plusieurs appareils situés à des étages différents ou plusieurs appartements,
-
 sont interdits.
+
 2 Toutefois, il peut être dérogé aux dispositions de l’alinéa précédent pour les cuisines et les buanderies, dans les conditions
 fixées par le règlement d’application.
 
@@ -867,7 +852,6 @@ chacune de ces constructions ou pour chacun de ces corps de bâtiments.
 hors sol qui peut être autorisée en application de l’alinéa 1.(3)
 9 Dans tous les cas, la surface du sous-sol, y compris celle du sous-sol des constructions de peu d’importance, ne peut
 excéder le 20% de la surface de la parcelle. Cette surface peut être portée à 22% lorsque la construction est conforme à un
-
 standard de haute performance énergétique, respectivement à 24% lorsque la construction est conforme à un standard de
 très haute performance énergétique, reconnue comme telle par le service compétent.(60)
 10 Le département peut, toutefois, admettre une surface de sous-sol non comprise dans le calcul du rapport des surfaces,
@@ -883,6 +867,7 @@ Art. 60 Gabarit
 dont la hauteur est définie à l’article 61.(60)
 2 Le même gabarit doit être appliqué à toutes les faces d’une construction, à l’exception des murs en attente.
 Art. 61 Dimensions du gabarit
+
 1 (60)
 2 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la distance fixée
 
@@ -943,7 +928,6 @@ Art. 70 Distances entre constructions
 chacune de ces constructions et une limite de propriétés passant entre elles.
 2 Toutefois, cette disposition n’est pas applicable lorsqu’il existe, sur la propriété voisine, une construction autorisée avant le
 1er mai 1940 et qui ne bénéficie pas d’une servitude sur le fonds où s’élève la nouvelle construction.
-
 3 Pour permettre une réalisation architecturale satisfaisante sur une parcelle déterminée, le département peut accorder, sur
 
 préavis de la commission d’architecture, des dérogations aux dispositions du présent article, à la condition que les locaux
@@ -962,6 +946,7 @@ inscrite au registre foncier.
 
 Section 4 Vues droites
 Art. 72 Baies et vues droites
+
 Les pièces servant à l’habitation de jour ou de nuit, les cuisines et les locaux où l’on travaille en permanence doivent être
 pourvus de baies ouvrant directement sur l’extérieur et disposant d’un champ de vue libre dénommé vue droite.
 Art. 73 Calcul des vues droites
@@ -1022,7 +1007,6 @@ assurer la garde ou la surveillance des installations.
 Art. 81 Dérogations
 1 Le règlement d’application détermine la mesure dans laquelle il peut être dérogé aux distances entre constructions; ces
 dérogations ne doivent toutefois pas porter atteinte aux jours des locaux de travail.
-
 Constructions basses ou de peu d’importance
 
 2 Des constructions basses ou de peu d’importance peuvent être édifiées à la limite de propriété ou à une distance inférieure
@@ -1041,6 +1025,7 @@ de l’agriculture; de même, sur préavis dudit département, la caducité d’
 cette ordonnance, pourra être constatée.(32)
 
 Chapitre IX Zones protégées
+
 Section 1 Vieille-Ville et secteur sud des anciennes fortifications
 Art. 83 Principe
 1 L’aménagement et le caractère architectural original des quartiers de la Vieille-Ville et du secteur sud des anciennes
@@ -1100,7 +1085,6 @@ Art. 90 Mesures de protection
 1 Les ensembles dont l’unité architecturale et urbanistique est complète sont maintenus. En cas de rénovation ou de
 
 transformation, les structures porteuses, de même que les autres éléments particulièrement dignes de protection doivent,
-
 en règle générale, être sauvegardés. L’article 12 est en outre applicable.
 2 En cas de transformation ou de rénovation, des mesures de rationalisation énergétique doivent être entreprises. Des
 
@@ -1178,7 +1162,6 @@ Art. 98 Gabarit des constructions
 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder les
 
 dérogations en vue de faciliter la rénovation du vieux Carouge, s'il n'en résulte pas d'atteinte au caractère architectural.(45)
-
 Art. 99 Toitures
 1 Les constructions doivent être couvertes par un toit dont la pente ne peut excéder 40° ni être inférieure à 30°. Le faîtage
 ne doit pas, par sa hauteur, nuire au caractère d’ensemble.
@@ -1253,7 +1236,6 @@ communication et l’aménagement des quartiers ou localités, du 9 mars 1929.(5
 Art. 107 Dispositions applicables
 
 Dans la mesure où il n’y est pas dérogé par l’article 106, les dispositions applicables à la 4e zone rurale sont applicables aux
-
 constructions édifiées dans la zone des villages protégés.
 
 Chapitre X Dispositions concernant certaines catégories de
@@ -1269,6 +1251,7 @@ Art. 108A(1) Edification et exploitation de garages collectifs
 conforme aux exigences de la stratégie multimodale à long terme, prévue dans la loi sur la mobilité, du 23 septembre 2016,
 et s’il n’en résulte pas d’inconvénients graves pour l’environnement, le voisinage ou la circulation. Elles doivent en outre ne
 pas nuire au bon fonctionnement des transports publics.(64)
+
 2 Le département peut demander au requérant de produire un rapport d’impact établissant que le projet répond aux
 
 exigences précitées.
@@ -1337,7 +1320,6 @@ Isolation thermique
 4 A cet effet, l’enveloppe extérieure des constructions neuves, régulièrement chauffées, doit présenter une isolation et une
 
 inertie adéquates selon des normes fixées dans le règlement d’application. Des exigences peuvent également être imposées
-
 pour les bâtiments existants, telles notamment l’isolation des embrasures et fenêtres.(40)
 Art. 114 Transformation et rénovation d’immeubles existants
 En cas de transformation ou de rénovation importante d’un immeuble existant, des mesures visant à économiser l’énergie
@@ -1353,6 +1335,7 @@ dans le calcul du gabarit, ni dans celui des distances aux limites de propriét�
 
 Art. 115 Installations de chauffage
 1 Les installations de chauffage doivent être dimensionnées conformément à la nature et à la destination de la construction
+
 et munies d’une régulation adéquate, permettant notamment une adaptation automatique de la température du fluide à la
 température extérieure, aux horaires naturels et aux horaires d’utilisation.
 2 En règle générale, les corps de chauffe doivent être munis de vannes thermostatiques agréées par le département.
@@ -1412,7 +1395,6 @@ formellement.
 3 Le département est tenu d’aviser les propriétaires d’immeubles du contenu du présent article et de l’obligation qui leur est
 faite de lui adresser dans le délai précité une attestation du service d’entretien de leurs ascenseurs et monte-charges
 confirmant que ceux-ci répondent aux exigences de sécurité du règlement d’application.
-
 4 Le département fait apposer dans les ascenseurs non conformes des mises en garde illustrées sur le danger que présente
 l’absence de porte intérieure.
 
@@ -1428,8 +1410,8 @@ dépendent par une porte ou par tout autre dispositif.
 Art. 127 Logements en sous-sol
 1 Il est interdit d’utiliser, pour l’habitation, des locaux dont le plancher est situé au-dessous du niveau général du sol adjacent.
 2 Ces logements doivent être supprimés sur demande du département.
-
 Art. 128 Stockage des résidus
+
 1 Tout immeuble destiné à l’habitation ou au travail doit être pourvu de locaux réservés à la remise de conteneurs. Ces
 
 locaux doivent en principe être dimensionnés de manière à permettre un tri et une collecte sélective des déchets.(25)
@@ -1486,11 +1468,10 @@ Titre VI Sanctions et voies de recours
 Chapitre I Sanctions administratives
 Art. 137 Amendes
 1 Est passible d’une amende administrative de 100 F à 150 000 F tout contrevenant :
+
 a) à la présente loi;
 b) aux règlements et arrêtés édictés en vertu de la présente loi;
-
 c) aux ordres donnés par le département dans les limites de la présente loi et des règlements et arrêtés édictés en
-
 vertu de celle-ci.(43)
 
 2 Le montant maximum de l’amende est de 20 000 F lorsqu’une construction, une installation ou tout autre ouvrage a été
@@ -1573,7 +1554,6 @@ d’hygiène publique.
 Art. 144(50)
 
 Section 2 Recours au Tribunal administratif de première instance(48)
-
 Art. 145 Recours
 
 en général
@@ -1594,10 +1574,10 @@ des monuments, de la nature ou des sites ont qualité pour recourir.(26)
 4 La qualité pour recourir contre une autorisation de construire ou de transformer consacrant une inégalité qui affecte un
 nombre important de personnes handicapées appartient, en outre, aux associations d'importance nationale d'aide aux
 personnes handicapées qui existent depuis 10 ans au moins, selon la liste établie par le Conseil fédéral en annexe de
+
 l’ordonnance fédérale sur l’élimination des inégalités frappant les personnes handicapées, du 19 novembre 2003.(49)
 Composition du Tribunal administratif de première instance(48)
 5 En cas de recours formé contre les décisions rendues en vertu de la présente loi et de la loi sur les démolitions,
-
 transformations et rénovations de maisons d’habitation, du 25 janvier 1996, le Tribunal administratif de première
 instance(48) siège dans la composition prévue à l’article 45, alinéa 3, de cette dernière loi.(49)
 
@@ -1656,8 +1636,8 @@ propriété qui n’a pas reçu l’agrément préalable du département.
 Art. 154 Emoluments
 1 Le département perçoit un émolument pour toutes les autorisations et permis d’habiter ou d’occuper qu’il délivre, ainsi que
 pour les recherches d’archives ayant trait aux autorisations de construire.
-
 2 Ces émoluments sont fixés par le Conseil d’Etat.
+
 Art. 155 Clause abrogatoire
 La loi sur les constructions et les installations diverses, du 25 mars 1961, est abrogée.
 Art. 156(49) Dispositions transitoires
@@ -2108,3 +2088,9 @@ n.t. : 3A/2, 4/1
 12.05.2017
 
 29.07.2017
+
+67. a. : 12A, 12B, 12C
+
+15.11.2017
+
+15.11.2017
