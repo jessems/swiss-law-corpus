@@ -4,1770 +4,1177 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordinanza del 16 marzo 2007 concernente il trapianto di organi, tessuti e cellule umani (Ordinanza sui trapianti)"
 lang: "it"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20160501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20160501-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20171115/it/xml/fedlex-data-admin-ch-eli-cc-2007-280-20171115-it-xml-1.xml"
+format: "akn"
 ---
 
 810.211
-Ordinanza
-concernente il trapianto di organi, tessuti e cellule umani
+
+Ordinanza <br>concernente il trapianto di organi, tessuti e cellule umani
+
 (Ordinanza sui trapianti)
-del 16 marzo 2007 (Stato 1° maggio 2016)
+
+del 16 marzo 2007 (Stato 15 novembre 2017) (Stato 15 novembre 2017)
 
 Il Consiglio federale svizzero,
-visti gli articoli 2 capoverso 3, 8 capoverso 8, 9 capoverso 2, 10 capoverso 3,
-14 capoverso 4, 15, 24 capoverso 2, 25 capoverso 4, 26, 29 capoverso 2,
-30 capoverso 3, 31 capoversi 2 e 3, 36 capoverso 3, 42, 50 capoverso 2, 54,
-59 capoverso 6 e 60 capoverso 1 della legge dell’8 ottobre 20041 sui trapianti
-(legge sui trapianti),
+
+visti gli articoli 2 capoverso 3, 8 capoverso 8, 9 capoverso 2, 10 capoversi 4 e 8, <br>14 capoverso 4, 15, 15*a* capoverso 4, 24 capoverso 2, 25 capoverso 4, 26, <br>29 capoverso 2, 30 capoverso 3, 31 capoversi 2 e 3, 36 capoverso 3, 42, <br>50 capoverso 2, 54 capoverso 1, 59 capoverso 6 e 60 capoverso 1 della legge <br>dell’8 ottobre 2004[^1] sui trapianti (legge sui trapianti),[^2]
+
 ordina:
 
-Capitolo primo: Oggetto, campo d’applicazione e definizioni
-Art. 1
+# Capitolo primo: Oggetto, campo d’applicazione e definizioni
 
-Oggetto e campo d’applicazione
+###### Art. 1 Oggetto e campo d’applicazione
 
-1 La presente ordinanza disciplina:
+<sup>1</sup>
 
-a.
+La presente ordinanza disciplina:
 
-l’impiego di organi, tessuti e cellule umani, segnatamente:
-1. il prelievo da persone decedute e da persone viventi,
-2.2 ...
-3. il trapianto di tessuti o cellule provenienti da embrioni o feti;
+- a.
+  l’impiego di organi, tessuti e cellule umani, segnatamente:
+  - 1. il prelievo da persone decedute e da persone viventi,
+  - 2.[^3] ...
+  - 3. il trapianto di tessuti o cellule provenienti da embrioni o feti;
+- b. i compiti di organizzazione e di coordinamento dei Cantoni;
+- c. i compiti in relazione con la tenuta del registro delle cellule staminali.
 
-b.
+<sup>2</sup>
 
-i compiti di organizzazione e di coordinamento dei Cantoni;
+L’impiego di organi, tessuti e cellule destinati a un trapianto autogeno è retto:[^4]
 
-c.
+- a.[^5] dagli articoli 2, 19, 26, 37−44, 48, 49 e 56;
+- b.[^6] inoltre dagli articoli 13, 14 e 15*d*, qualora gli organi, i tessuti o le cellule siano preparati prima del trapianto.
 
-i compiti in relazione con la tenuta del registro delle cellule staminali.
+<sup>3</sup> L’impiego di organi, tessuti o cellule utilizzati nella fabbricazione di espianti standardizzati autogeni è retto dagli articoli 2, 48 e 49; l’impiego di organi, tessuti o cellule utilizzati nella fabbricazione di espianti standardizzati allogeni è retto inoltre dagli articoli 2–12.[^7]
 
-2 L’impiego di organi, tessuti e cellule destinati a un trapianto autogeno è retto:3
+###### Art. 2[^8] Definizioni
 
-a.4 dagli articoli 2, 19, 26, 37−44, 48, 49 e 56;
-b.5 inoltre dagli articoli 13, 14 capoversi 2 e 3 e 15a, qualora gli organi, i tessuti
-o le cellule siano preparati prima del trapianto.
-3 L’impiego
+<sup>1</sup>
 
-di organi, tessuti o cellule utilizzati nella fabbricazione di espianti
-standardizzati autogeni è retto dagli articoli 2, 48 e 49; l’impiego di organi, tessuti o
+Nell’ambito della presente ordinanza si intende per:
 
-RU 2007 1961
-1
-RS 810.21
-2
-Abrogato dal n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, con
-effetto dal 1° gen. 2014 (RU 2013 3407).
-3
-Nuovo testo giusta il n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche,
-in vigore dal 1° gen. 2014 (RU 2013 3407).
-4
-Nuovo testo giusta il n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche,
-in vigore dal 1° gen. 2014 (RU 2013 3407).
-5
-Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4461).
+- a. *impiego*: ogni attività con organi, tessuti o cellule, segnatamente il prelievo, l’analisi, la preparazione, l’importazione e l’esportazione, la conservazione e il trapianto degli stessi;
+- b.[^9] *preparazione:* ogni attività con organi, tessuti o cellule destinata a predisporre gli stessi in vista di un successivo trapianto senza modificare le loro proprietà fisiologiche o le loro funzioni;
+- c.[^10]
+  *espianti standardizzati:*
+  - 1.
+    i prodotti costituiti da o contenenti organi, tessuti o cellule di origine umana, laddove questi organi, tessuti o cellule:
+    - – sono stati sottoposti a una manipolazione rilevante, oppure
+    - – non sono destinati a svolgere nel ricevente la stessa funzione come nel donatore,
+  - 2. i prodotti costituiti da o contenenti organi, tessuti o cellule di origine animale;
+- d.[^11]
+  *manipolazione rilevante:*
+  - 1. la moltiplicazione di cellule mediante coltura cellulare,
+  - 2. la modificazione genetica di cellule,
+  - 3. la differenziazione o l’attivazione di cellule.
 
-1
+<sup>2</sup> Per il rimanente si applicano le definizioni di cui all’articolo 2 dell’ordinanza del 20 settembre 2013[^12] sulle sperimentazioni cliniche nella ricerca umana.
 
-810.211
+# Capitolo 2: Prelievo di organi, tessuti o cellule su persone decedute
 
-Medicina e dignità umana
+## Sezione 1: Coinvolgimento di congiunti prossimi o di persone di fiducia nella decisione
 
-cellule utilizzati nella fabbricazione di espianti standardizzati allogeni è retto inoltre
-dagli articoli 2–12.6
-Art. 27
+###### Art. 3 Congiunti prossimi
 
-Definizioni
+Sono considerati congiunti prossimi ai sensi dell’articolo 8 capoverso 8 della legge sui trapianti:
 
-1 Nell’ambito della presente ordinanza si intende per:
+- a. il coniuge, il partner registrato e il convivente;
+- b. i figli, i genitori, i fratelli e le sorelle;
+- c. i nonni e i nipoti;
+- d. altre persone prossime alla persona deceduta.
 
-a.
+###### Art. 4 Assenza di un consenso o di un rifiuto documentati
 
-impiego: ogni attività con organi, tessuti o cellule, segnatamente il prelievo,
-l’analisi, la preparazione, l’importazione e l’esportazione, la conservazione e
-il trapianto degli stessi;
+<sup>1</sup> Se non vi è un consenso o un rifiuto documentati, deve essere chiesto ad almeno una persona appartenente alla cerchia dei congiunti prossimi se sia a conoscenza di una dichiarazione di donazione della persona deceduta o se possa designare persone che siano a conoscenza di una siffatta dichiarazione.
 
-b.
+<sup>2</sup> Se, interpellati più congiunti prossimi, risulta che vi siano diverse dichiarazioni di donazione, è considerata quella più recente.
 
-preparazione: ogni attività con organi, tessuti o cellule, destinata a predisporre gli stessi in vista di un successivo trapianto senza modificare le loro
-proprietà fisiologiche o le loro funzioni; è considerata preparazione anche la
-coltura;
+<sup>3</sup> Una dichiarazione di donazione della persona deceduta può essere comunicata anche da una persona che non abbia ancora compiuto i 16 anni.
 
-c.8 espianti standardizzati:
-1. i prodotti costituiti da o contenenti organi, tessuti o cellule di origine
-umana, laddove questi organi, tessuti o cellule:
-– sono stati sottoposti a una manipolazione rilevante, oppure
-– non sono destinati a svolgere nel ricevente la stessa funzione come
-nel donatore,
-2. i prodotti costituiti da o contenenti organi, tessuti o cellule di origine
-animale;
-d.9 manipolazione rilevante:
-1. la moltiplicazione di cellule mediante coltura cellulare,
-2. la modificazione genetica di cellule,
-3. la differenziazione o l’attivazione di cellule.
-2 Per il rimanente si applicano le definizioni di cui all’articolo 2 dell’ordinanza
-del 20 settembre 201310 sulle sperimentazioni cliniche nella ricerca umana.
+###### Art. 5 Decisione dei congiunti prossimi
 
-6
-7
-8
-9
-10
+<sup>1</sup> È autorizzato a decidere colui che, fra i congiunti, era più prossimo alla persona deceduta e ha compiuto i 16 anni. La persona che interpella i congiunti prossimi constata chi fra questi adempie tali condizioni.
 
-2
+<sup>2</sup>
 
-Nuovo testo giusta il n. I 1 dell’O del 23 mar. 2016 concernente l’esecuzione della legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
-Nuovo testo giusta il n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche,
-in vigore dal 1° gen. 2014 (RU 2013 3407).
-Introdotta dal n. I 1 dell’O del 23 mar. 2016 concernente l’esecuzione della legislazione
-sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
-Introdotta dal n. I 1 dell’O del 23 mar. 2016 concernente l’esecuzione della legislazione
-sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
-RS 810.305
+Se non vi sono indizi contrari, la persona che interpella i congiunti prossimi può ritenere che le persone menzionate nell’ordine seguente abbiano avuto un legame più stretto con la persona deceduta qualora esse avessero mantenuto regolarmente con la stessa un contatto personale fino alla sua morte:
 
-810.211
+- a. il coniuge, il partner registrato, il convivente;
+- b. i figli;
+- c. i genitori, i fratelli e le sorelle;
+- d. i nonni e i nipoti;
+- e. altre persone prossime alla persona deceduta.
 
-O sui trapianti
+<sup>3</sup>
 
-Capitolo 2:
-Prelievo di organi, tessuti o cellule su persone decedute
-Sezione 1:
-Coinvolgimento di congiunti prossimi o di persone di fiducia nella
-decisione
-Art. 3
+Se vi sono più congiunti prossimi di cui al capoverso 1, il prelievo è ammesso se:
 
-Congiunti prossimi
+- a. tutti i congiunti raggiungibili in un lasso di tempo appropriato vi acconsentono, e
+- b. non si è a conoscenza di un’opposizione da parte dei congiunti non raggiungibili.
 
-Sono considerati congiunti prossimi ai sensi dell’articolo 8 capoverso 8 della legge
-sui trapianti:
-a.
+###### Art. 6 Persona di fiducia
 
-il coniuge, il partner registrato e il convivente;
+<sup>1</sup> Chi abbia compiuto i 16 anni può designare una persona di fiducia ai sensi dell’articolo 8 capoverso 6 della legge sui trapianti.
 
-b.
+<sup>2</sup>
 
-i figli, i genitori, i fratelli e le sorelle;
+Se la persona deceduta ha designato più persone di fiducia, il prelievo è ammesso se:
 
-c.
+- a. tutte le persone di fiducia raggiungibili in un lasso di tempo appropriato vi acconsentono e
+- b. non si è a conoscenza di un’opposizione da parte delle persone di fiducia non raggiungibili.
 
-i nonni e i nipoti;
+## Sezione 2: Accertamento della morte e provvedimenti medici preparatori
 
-d.
+###### Art. 7[^13] Accertamento della morte
 
-altre persone prossime alla persona deceduta.
+La morte è accertata secondo le direttive dell’allegato 1.
 
-Art. 4
+###### Art. 8[^14] Durata dei provvedimenti medici preparatori
 
-Assenza di un consenso o di un rifiuto documentati
+I provvedimenti medici preparatori possono essere eseguiti al più tardi entro 72 ore dopo la morte del paziente.
 
-1 Se non vi è un consenso o un rifiuto documentati, deve essere chiesto ad almeno
+###### Art. 8a[^15] Provvedimenti medici preparatori non ammessi
 
-una persona appartenente alla cerchia dei congiunti prossimi se sia a conoscenza di
-una dichiarazione di donazione della persona deceduta o se possa designare persone
-che siano a conoscenza di una siffatta dichiarazione.
-2 Se, interpellati più congiunti prossimi, risulta che vi siano diverse dichiarazioni di
+I provvedimenti medici preparatori non ammessi ai sensi dell’articolo 10 capoverso 4 della legge sui trapianti sono stabiliti nelle direttive dell’allegato 1.
 
-donazione, è considerata quella più recente.
-3 Una dichiarazione di donazione della persona deceduta può essere comunicata
+# Capitolo 3: Prelievo di organi, tessuti o cellule su persone viventi
 
-anche da una persona che non abbia ancora compiuto i 16 anni.
-Art. 5
+###### Art. 9 Informazione del donatore vivente
 
-Decisione dei congiunti prossimi
+<sup>1</sup> I medici che prelevano organi, tessuti o cellule devono, prima del prelievo, informare il potenziale donatore in modo esauriente e comprensibile, per scritto e oralmente.
 
-1 È autorizzato a decidere colui che, fra i congiunti, era più prossimo alla persona
+<sup>2</sup>
 
-deceduta e ha compiuto i 16 anni. La persona che interpella i congiunti prossimi
-constata chi fra questi adempie tali condizioni.
-2 Se non vi sono indizi contrari, la persona che interpella i congiunti prossimi può
+Essi informano la persona segnatamente in merito:
 
-ritenere che le persone menzionate nell’ordine seguente abbiano avuto un legame
-più stretto con la persona deceduta qualora esse avessero mantenuto regolarmente
-con la stessa un contatto personale fino alla sua morte:
-a.
+- a. allo scopo e allo svolgimento delle inchieste preliminari e dell’intervento;
+- b. al carattere volontario e gratuito della donazione nonché alla punibilità di una donazione dietro retribuzione;
+- c. ai rischi a corto e a lungo termine per la salute del donatore;
+- d. alla durata probabile della degenza ospedaliera e all’entità dell’incapacità al lavoro oppure ad altre limitazioni per il donatore;
+- e. alla necessità di sottoporsi, in quanto donatore, a un esame regolare dello stato di salute;
+- f.[^16] all’obbligo del servizio dei controlli postdonazione di assicurare il controllo postoperatorio dello stato di salute del donatore;
+- g. alla garanzia di una copertura assicurativa di cui all’articolo 11 e del risarcimento spese di cui all’articolo 12;
+- h. ai principi di base del trattamento di dati;
+- i. al diritto di rifiutare la donazione senza indicarne i motivi o di revocare senza formalità un consenso dato;
+- j. alle possibili conseguenze psichiche di una donazione da parte di persone viventi e alla possibilità di un’assistenza psicologica;
+- k. ai vantaggi prospettabili e ai possibili svantaggi nonché a eventuali altre opzioni terapeutiche per il ricevente.
 
-il coniuge, il partner registrato, il convivente;
+<sup>3</sup> Essi devono impartire al potenziale donatore un adeguato termine di riflessione ai fini della decisione.
 
-b.
+<sup>4</sup> Essi devono documentare lo svolgimento dell’informazione e conservare i documenti durante dieci anni.
 
-i figli;
+###### Art. 10 Accertamento concernente il carattere volontario e gratuito della donazione da parte di una persona vivente
 
-c.
+<sup>1</sup> Possono essere prelevati organi, tessuti o cellule da una persona vivente soltanto se un professionista esperto in questo genere di accertamenti si è accertato che la donazione ha luogo a titolo volontario e gratuito.
 
-i genitori, i fratelli e le sorelle;
+<sup>2</sup> Il professionista esperto deve documentare l’accertamento e conservare i documenti separatamente dalla cartella medica durante dieci anni.
 
-d.
+<sup>3</sup> Se gli è rifiutata la qualità di donatore, il potenziale donatore ha il diritto di chiedere un secondo parere medico.
 
-i nonni e i nipoti;
+###### Art. 10a[^17] Controllo postoperatorio dello stato di salute dei donatori viventi
 
-e.
+<sup>1</sup>
 
-altre persone prossime alla persona deceduta.
+Il servizio dei controlli postdonazione garantisce il controllo postoperatorio dello stato di salute dei donatori viventi di organi e cellule staminali del sangue come segue:
 
-3
+- a. tratta i dati dei donatori di cui all’allegato 2 numeri 1, 2 e 3 lettere a e b;
+- b.
+  rileva segnatamente i seguenti dati per il controllo postdonazione dei donatori:
+  - 1. l’attività professionale attuale e l’autovalutazione dell’efficienza psicofisica prima della donazione di organi,
+  - 2. i problemi di salute, le limitazioni nell’attività professionale connesse con la donazione, le terapie mediche, l’autovalutazione dell’efficienza dopo la donazione;
+- c. offre ai donatori un esame dello stato di salute a intervalli appropriati;
+- d. informa e consiglia i donatori, in particolare nel caso in cui in base ai risultati degli esami l’adozione di misure si riveli opportuna;
+- e. analizza regolarmente i risultati degli esami, pubblica l’analisi e la mette a disposizione in forma anonimizzata di tutti i centri che prelevano organi o cellule staminali del sangue per una donazione da parte di una persona vivente;
+- f. integra le conoscenze rilevanti in materia di salute scaturite dall’analisi dei risultati degli esami nelle informazioni ai futuri donatori;
+- g. allestisce e pubblica una statistica di tutti i donatori viventi della Svizzera il cui stato di salute è sottoposto a controllo postoperatorio. La statistica è pubblicata in modo da escludere qualsiasi identificazione.
 
-810.211
+<sup>2</sup> Esso collabora con servizi dei controlli postdonazione esteri e internazionali. Può rendere noti in forma anonimizzata a servizi dei controlli postdonazione esteri e internazionali i dati registrati e l’analisi dei risultati degli esami.
 
-Medicina e dignità umana
+###### Art. 11 Copertura assicurativa
 
-3 Se vi sono più congiunti prossimi di cui al capoverso 1, il prelievo è ammesso se:
+<sup>1</sup> Chi preleva organi, tessuti o cellule da una persona vivente deve accertarsi che la stessa abbia concluso un contratto di assicurazione in virtù della legge federale del 2 aprile 1908[^18] sul contratto d’assicurazione, a copertura, durante almeno dodici mesi dal prelievo, dei rischi di morte e invalidità che potrebbero insorgere in questo periodo in conseguenza del prelievo.
 
-a.
+<sup>2</sup> In caso di morte la prestazione assicurativa ammonta a 250 000 franchi. Ne hanno diritto i superstiti.
 
-tutti i congiunti raggiungibili in un lasso di tempo appropriato vi acconsentono, e
+<sup>3</sup> In caso di invalidità dev’essere assicurata una somma di 250 000 franchi. La prestazione assicurativa si calcola secondo le disposizioni sulle indennità per menomazione dell’integrità di cui all’allegato 3 dell’ordinanza del 20 dicembre 1982[^19] sull’assicurazione contro gli infortuni.
 
-b.
+###### Art. 12 Risarcimento spese
 
-non si è a conoscenza di un’opposizione da parte dei congiunti non raggiungibili.
+Sono considerate altre spese secondo l’articolo 14 capoverso 2 lettera b della legge sui trapianti tutte le spese debitamente comprovate che il prelievo di organi, tessuti o cellule comporta per il donatore, segnatamente:
 
-Art. 6
+- a. le spese di viaggio;
+- b. i costi degli accertamenti volti a stabilire l’idoneità di donatore;
+- c.[^20] ...
+- d. i costi concernenti gli aiuti necessari retribuiti, segnatamente l’assistenza domestica o l’assistenza di persone.
 
-Persona di fiducia
+###### Art. 12a[^21] Versamento dell’importo forfettario per il controllo postoperatorio dello stato di salute dei donatori
 
-1 Chi
+<sup>1</sup> L’importo forfettario di cui all’articolo 15*a* capoverso 4 lettera a della legge sui trapianti è stabilito nell’allegato 3.
 
-abbia compiuto i 16 anni può designare una persona di fiducia ai sensi
-dell’articolo 8 capoverso 6 della legge sui trapianti.
+<sup>2</sup> L’importo forfettario è esigibile nel momento in cui il servizio dei controlli postdonazione ha notificato all’istituzione comune la donazione da parte di una persona vivente. L’istituzione comune esige dall’assicuratore competente il pagamento dell’importo forfettario.
 
-2 Se la persona deceduta ha designato più persone di fiducia, il prelievo è ammesso
+<sup>3</sup> In caso di contestazione tra l’assicuratore e l’istituzione comune in merito al versamento dell’importo forfettario, l’istituzione comune emana una decisione ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^22] sulla procedura amministrativa.
 
-se:
-a.
+###### Art. 12b[^23] Fondo per i controlli postdonazione
 
-tutte le persone di fiducia raggiungibili in un lasso di tempo appropriato vi
-acconsentono e
+<sup>1</sup>
 
-b.
+L’istituzione comune informa l’Ufficio federale della sanità pubblica (UFSP):
 
-non si è a conoscenza di un’opposizione da parte delle persone di fiducia
-non raggiungibili.
+- a. per tempo del delinearsi di un’eccedenza o di una copertura insufficiente del fondo;
+- b. entro la fine di giugno sullo stato del patrimonio del fondo al 31 dicembre dell’anno precedente, sulle spese di gestione del fondo nell’anno precedente e sul risultato degli investimenti.
 
-Sezione 2:
-Accertamento della morte e provvedimenti medici preparatori
-Art. 7
+<sup>2</sup> Essa versa al servizio dei controlli postdonazione il dividendo di cui all’articolo 15*b* capoverso 3 della legge sui trapianti in due rate; la prima è versata entro il 15 gennaio e la seconda entro il 15 luglio.
 
-Accertamento della morte
+<sup>3</sup> Essa vigila sulla sicurezza degli investimenti del patrimonio del fondo e garantisce la liquidità necessaria.
 
-La morte è accertata secondo le direttive dell’allegato 1 numero 1.
-Art. 8
+<sup>4</sup> Trasmette all’UFSP entro la fine di giugno un rapporto annuale sulla sua attività. Il rapporto è parte integrante dei rapporti di cui all’articolo 46 della legge del 26 settembre 2014[^24] sulla vigilanza sull’assicurazione malattie.
 
-Durata dei provvedimenti medici preparatori
+###### Art. 12c[^25] Direzione del servizio dei controlli postdonazione
 
-I provvedimenti medici preparatori di cui all’articolo 10 capoverso 3 della legge sui
-trapianti possono essere eseguiti al più tardi entro 72 ore dopo la morte del paziente.
+<sup>1</sup>
 
-Capitolo 3:
-Prelievo di organi, tessuti o cellule su persone viventi
-Art. 9
+La direzione del servizio dei controlli postdonazione è affidata a:
 
-Informazione del donatore vivente
+- a. la Fondazione svizzera per il controllo dei donatori d’organo viventi: per il controllo postoperatorio dello stato di salute dei donatori di organi;
+- b. Trasfusione CRS Svizzera SA: per il controllo postoperatorio dello stato di salute dei donatori di cellule staminali del sangue.
 
-1 I medici che prelevano organi, tessuti o cellule devono, prima del prelievo, infor-
+<sup>2</sup> A tale scopo, l’UFSP stipula una convenzione, di norma limitata a quattro anni, con la Fondazione svizzera per il controllo dei donatori d’organo viventi e con Trasfusione CRS Svizzera SA. Tale convenzione disciplina segnatamente le prestazioni da fornire e l’indennizzo finanziario da parte della Confederazione.
 
-mare il potenziale donatore in modo esauriente e comprensibile, per scritto e oralmente.
-2 Essi informano la persona segnatamente in merito:
+###### Art. 12d[^26] Contributo della Confederazione
 
-4
+La Confederazione versa il contributo di cui all’articolo 15*a* capoverso 3 della legge sui trapianti al servizio dei controlli postdonazione in due rate. Il contributo può essere corrisposto a titolo forfettario.
 
-a.
+###### Art. 12e[^27] Preventivo delle spese e conteggio
 
-allo scopo e allo svolgimento delle inchieste preliminari e dell’intervento;
+<sup>1</sup> Il servizio dei controlli postdonazione informa l’istituzione comune e l’UFSP entro la fine di ottobre sulle spese previste per l’anno successivo per il controllo postoperatorio dello stato di salute dei donatori e le motiva.
 
-b.
+<sup>2</sup> Presenta all’UFSP e all’istituzione comune entro la fine di marzo il conteggio delle spese sostenute l’anno precedente. Eventuali differenze dall’anno precedente vengono compensate con la seconda rata di cui all’articolo 12*b*capoverso 2 o all’articolo 12*d*.
 
-al carattere volontario e gratuito della donazione nonché alla punibilità di
-una donazione dietro retribuzione;
+###### Art. 12f[^28] Casi particolari di assunzione delle spese
 
-c.
+<sup>1</sup> Chi in Svizzera preleva da una persona vivente un organo destinato a un ricevente assicurato presso un assicuratore estero deve assicurarsi che quest’ultimo paghi in anticipo al fondo per i controlli postdonazione le spese per il controllo postoperatorio dello stato di salute del donatore oppure fornisca una garanzia di assunzione di queste spese.
 
-ai rischi a corto e a lungo termine per la salute del donatore;
+<sup>2</sup> Se in Svizzera da una persona vivente vengono prelevate cellule staminali del sangue destinate a un ricevente all’estero, il servizio dei controlli postdonazione esige dal registro delle cellule staminali estero o dal servizio dei controlli postdonazione estero il pagamento delle spese per il controllo postoperatorio dello stato di salute del donatore e versa i mezzi finanziari ricevuti al fondo per i controlli postdonazione.
 
-810.211
+<sup>3</sup> Se il controllo postoperatorio dello stato di salute del donatore è assicurato da un altro Paese e il ricevente sottostà in Svizzera all’assicurazione obbligatoria delle cure medico-sanitarie, l’importo forfettario corrisponde alle spese attestate da tale Paese per il controllo postoperatorio dello stato di salute, fino al massimo all’importo forfettario di cui all’allegato 3.
 
-O sui trapianti
+<sup>4</sup> Se, nel caso di trapianto incrociato tra vivi tra una coppia incompatibile in Svizzera e una coppia incompatibile all’estero, un servizio estero assicura il controllo postoperatorio dello stato di salute del donatore della coppia estera, l’assicuratore del ricevente svizzero versa l’importo forfettario per il controllo postoperatorio dello stato di salute del donatore con il quale tale ricevente costituisce una coppia incompatibile.
 
-d.
+# Capitolo 4: Impiego di organi, tessuti e cellule
 
-alla durata probabile della degenza ospedaliera e all’entità dell’incapacità al
-lavoro oppure ad altre limitazioni per il donatore;
+## Sezione 1: Disposizioni generali
 
-e.
+###### Art. 13[^29] Garanzia della qualità
 
-alla necessità di sottoporsi, in quanto donatore, a un esame regolare dello
-stato di salute;
+<sup>1</sup> Chi impiega organi, tessuti o cellule deve disporre di un sistema di garanzia della qualità corrispondente allo stato della scienza e della tecnica.
 
-f.
+<sup>2</sup>
 
-all’obbligo del centro di trapianto di assicurare un costante controllo postoperatorio dello stato di salute del donatore;
+Lo stato della scienza e della tecnica si desume in particolare da:
 
-g.
+- a. le direttive nazionali e internazionali;
+- b. le raccomandazioni di organizzazioni specializzate nazionali e internazionali;
+- c. le linee guida dell’UFSP.
 
-alla garanzia di una copertura assicurativa di cui all’articolo 11 e del risarcimento spese di cui all’articolo 12;
+###### Art. 14[^30] Obbligo di diligenza
 
-h.
+<sup>1</sup> L’impiego di organi, tessuti e cellule deve corrispondere allo stato della scienza e della tecnica.
 
-ai principi di base del trattamento di dati;
+<sup>2</sup>
 
-i.
+Lo stato della scienza e della tecnica si desume in particolare da:
 
-al diritto di rifiutare la donazione senza indicarne i motivi o di revocare senza formalità un consenso dato;
+- a. le direttive nazionali e internazionali;
+- b. le raccomandazioni di organizzazioni specializzate nazionali e internazionali;
+- c. le linee guida dell’UFSP.
 
-j.
+## Sezione 2: Obblighi di notifica
 
-alle possibili conseguenze psichiche di una donazione da parte di persone
-viventi e alla possibilità di un’assistenza psicologica;
+###### Art. 15[^31] Notifica all’UFSP di trapianti all’estero
 
-k.
+<sup>1</sup>
 
-ai vantaggi prospettabili e ai possibili svantaggi nonché a eventuali altre
-opzioni terapeutiche per il ricevente.
+Se l’organo è stato trapiantato all’estero, il medico responsabile del controllo periodico postdonazione notifica all’UFSP entro un anno dall’inizio di questo controllo i seguenti dati:
 
-3 Essi devono impartire al potenziale donatore un adeguato termine di riflessione ai
+- a. l’organo che è stato trapiantato e se tale organo funziona;
+- b. l’anno di nascita, il sesso, la nazionalità, il Paese di domicilio e lo stato vitale del ricevente;
+- c. l’anno di nascita e il sesso del donatore;
+- d. se l’organo è stato prelevato da una persona vivente o deceduta;
+- e. in caso di donazione da parte di una persona vivente: la relazione tra il donatore e il ricevente;
+- f. le complicazioni gravi insorte nel primo anno dal trapianto, segnatamente le infezioni da agenti patogeni;
+- g. il mese e l’anno del trapianto;
+- h. il Paese in cui è stato effettuato il trapianto;
+- i. l’indicazione se il ricevente era iscritto nella lista d’attesa in Svizzera e, in caso affermativo, la data dell’iscrizione.
 
-fini della decisione.
-4 Essi devono documentare lo svolgimento dell’informazione e conservare i docu-
+<sup>2</sup> L’UFSP analizza regolarmente i dati, pubblica l’analisi e la mette a disposizione dei centri di trapianto per l’informazione delle persone nella lista d’attesa.
 
-menti durante dieci anni.
-Art. 10
+<sup>3</sup> L’UFSP trasmette regolarmente i dati in forma anonimizzata al Comitato per i trapianti di organi del Consiglio d’Europa.
 
-Accertamento concernente il carattere volontario e gratuito della
-donazione da parte di una persona vivente
+###### Art. 15a[^32] Notifica all’UFSP di donazioni da parte di persone viventi
 
-1 Possono essere prelevati organi, tessuti o cellule da una persona vivente soltanto se
+<sup>1</sup>
 
-un professionista esperto in questo genere di accertamenti si è accertato che la donazione ha luogo a titolo volontario e gratuito.
-2 Il professionista esperto deve documentare l’accertamento e conservare i documen-
+Chi preleva organi a una persona vivente deve notificare all’UFSP i seguenti dati:
 
-ti separatamente dalla cartella medica durante dieci anni.
-3 Se gli è rifiutata la qualità di donatore, il potenziale donatore ha il diritto di chiede-
+- a. la nazionalità del donatore e del ricevente;
+- b. il Paese di domicilio del donatore e del ricevente; se il domicilio in Svizzera è stato stabilito da meno di tre mesi, deve essere indicato anche il Paese di domicilio precedente;
+- c. la relazione tra il donatore e il ricevente; in caso di trapianto incrociato tra vivi la relazione tra il donatore e il ricevente della coppia incompatibile;
+- d. l’organo prelevato e la data del prelievo;
+- e. l’indicazione se l’organo prelevato è stato trapiantato e la data del trapianto;
+- f. l’indicazione se il donatore acconsente al controllo postoperatorio dello stato di salute e, se del caso, il motivo del rifiuto.
 
-re un secondo parere medico.
-Art. 11
+<sup>2</sup> La notifica deve avvenire al più tardi entro una settimana dal prelievo.
 
-Copertura assicurativa
+<sup>3</sup> La notifica avviene per mezzo di una registrazione online nella banca dati Swiss Organ Allocation System (SOAS).
 
-1 Chi preleva organi, tessuti o cellule da una persona vivente deve accertarsi che la
+###### Art. 15b[^33] Notifica al servizio dei controlli postdonazione e all’istituzione comune di donazioni da parte di persone viventi
 
-stessa abbia concluso un contratto di assicurazione in virtù della legge federale del
-2 aprile 190811 sul contratto d’assicurazione, a copertura, durante almeno dodici
-mesi dal prelievo, dei rischi di morte e invalidità che potrebbero insorgere in questo
-periodo in conseguenza del prelievo.
-2 In caso di morte la prestazione assicurativa ammonta a 250 000 franchi. Ne hanno
+<sup>1</sup>
 
-diritto i superstiti.
+Chi preleva organi da una persona vivente deve notificare ai servizi qui appresso i seguenti dati:
 
-11
+- a. al servizio dei controlli postdonazione: i dati di cui all’allegato 2 numeri 1.1, 2 e 3 lettere a e b;
+- b. all’istituzione comune: i dati di cui all’allegato 2 numero 3 lettera c.
 
-RS 221.229.1
+<sup>2</sup> Chi preleva cellule staminali del sangue da una persona vivente deve notificare al servizio dei controlli postdonazione i dati di cui all’allegato 2 numero 1.2 lettere a–f, h e j e numero 2.2 lettere a e c.
 
-5
+<sup>3</sup>
 
-810.211
+Chi effettua il trapianto di cellule staminali del sangue in una persona deve notificare ai servizi qui appresso i seguenti dati:
 
-Medicina e dignità umana
+- a. al servizio dei controlli postdonazione: i dati di cui all’allegato 2 numero 1.2 lettere g e i, numero 2.2 lettere b e d nonché numero 3 lettere a e b;
+- b. all’istituzione comune: i dati di cui all’allegato 2 numero 3 lettera c.
 
-3 In caso di invalidità dev’essere assicurata una somma di 250 000 franchi. La pre-
+<sup>4</sup> Se il prelievo non è eseguito ma sono già stati avviati provvedimenti medici per l’ottenimento di cellule staminali del sangue che richiedono un controllo postoperatorio dello stato di salute del donatore, i dati di cui al capoverso 2 devono essere notificati dalla persona che ha avviato tali provvedimenti. La persona che intendeva effettuare il trapianto notifica i dati di cui al capoverso 3.
 
-stazione assicurativa si calcola secondo le disposizioni sulle indennità per menomazione dell’integrità di cui all’allegato 3 dell’ordinanza del 20 dicembre 198212
-sull’assicurazione contro gli infortuni.
-Art. 12
+<sup>5</sup> I dati vengono notificati solo se il donatore dà il suo consenso. Il decesso del donatore in conseguenza del prelievo deve sempre essere notificato. In tal caso i dati personali devono essere anonimizzati prima della loro trasmissione.
 
-Risarcimento spese
+<sup>6</sup> La notifica deve avvenire al più tardi entro una settimana dal prelievo dell’organo o delle cellule staminali del sangue o dall’avvio dei provvedimenti medici. La persona soggetta all’obbligo di notifica trasmette i dati di cui all’allegato 2 numero 1.1 lettere i e j nonché numero 1.2 lettere c e j al più tardi entro una settimana da quando ne viene a conoscenza.
 
-Sono considerate altre spese secondo l’articolo 14 capoverso 2 lettera b della legge
-sui trapianti tutte le spese debitamente comprovate che il prelievo di organi, tessuti o
-cellule comporta per il donatore, segnatamente:
-a.
+###### Art. 15c[^34] Notifica all’istituzione comune di donazioni da parte di persone viventi
 
-le spese di viaggio;
+Il servizio dei controlli postdonazione notifica immediatamente all’istituzione comune le donazioni da parte di persone viventi e le trasmette i dati di cui all’allegato 2 numeri 2 e 3 lettere a e b.
 
-b.
+###### Art. 15d[^35] Notifica all’Istituto svizzero per gli agenti terapeutici di attività con tessuti e cellule
 
-i costi degli accertamenti volti a stabilire l’idoneità di donatore;
+Chi intende preparare, consegnare, conservare, importare o esportare tessuti o cellule destinati a un trapianto autogeno deve preventivamente notificare queste attività all’Istituto svizzero per gli agenti terapeutici.
 
-c.
+###### Art. 15e[^36] Notifica sommaria all’UFSP del prelievo e trapianto di organi, tessuti e cellule
 
-i costi dell’esame del controllo successivo dello stato di salute del donatore
-durante l’intero arco di vita secondo l’articolo 16 lettera e numero 2;
+<sup>1</sup>
 
-d.
+Chi preleva o trapianta tessuti o cellule, deve notificarlo all’UFSP entro la fine di aprile dell’anno successivo fornendo i seguenti dati:
 
-i costi concernenti gli aiuti necessari retribuiti, segnatamente l’assistenza
-domestica o l’assistenza di persone.
+- a. il tipo e il numero di tessuti prelevati;
+- b. il tipo di cellule prelevate e il numero di unità cellulari prelevate;
+- c. il numero di donatori di tessuti e cellule, suddivisi secondo il tipo di tessuti e di cellule prelevati;
+- d. il numero di tessuti e di unità cellulari manipolati, suddivisi secondo il tipo di tessuti e di cellule;
+- e. il numero di tessuti e di unità cellulari consegnati ad altri istituti in Svizzera, suddivisi secondo il tipo di tessuti e di cellule;
+- f. il tipo e il numero di tessuti trapiantati;
+- g. il tipo di cellule trapiantate e il numero di unità cellulari trapiantate;
+- h. il numero di persone che hanno ricevuto un trapianto, suddivise secondo il tipo di tessuti e di cellule trapiantati;
+- i. il numero di trapianti effettuati, suddivisi secondo il tipo di tessuti e di cellule trapiantati.
 
-Capitolo 4: Impiego di organi, tessuti e cellule
-Sezione 1: Disposizioni generali
-Art. 13
+<sup>2</sup>
 
-Garanzia della qualità
+Chi preleva organi per la preparazione di tessuti o cellule destinati al trapianto, deve notificarlo all’UFSP entro la fine di aprile dell’anno successivo fornendo i seguenti dati:
 
-Chi impiega organi, tessuti o cellule deve disporre di un adeguato sistema di garanzia della qualità secondo l’allegato 2 numero 1.
-Art. 14
+- a. il tipo e il numero di organi prelevati con l’indicazione del tipo di tessuti o di cellule preparati;
+- b. il numero di donatori di organi, suddivisi secondo il tipo di tessuti e di cellule preparati.
 
-Normative internazionali
+<sup>3</sup>
 
-1 Tutte le attività svolte dal momento del prelievo di organi al momento immediata-
+Chi preleva o trapianta da donatori deceduti organi la cui attribuzione non è disciplinata dagli articoli 16–23 della legge sui trapianti, deve notificarlo all’UFSP entro la fine di aprile dell’anno successivo fornendo i seguenti dati:
 
-mente precedente il loro trapianto sono rette dalle disposizioni dell’allegato 2 numero 2.
-2 Tutte le attività in relazione con il prelievo, la preparazione e la conservazione di
+- a. il tipo e il numero di organi prelevati;
+- b. il numero di donatori, suddivisi secondo il tipo di organi prelevati;
+- c. il tipo e il numero di organi trapiantati;
+- d. il numero di persone che hanno ricevuto un trapianto, suddivise secondo il tipo di organi trapiantati.
 
-tessuti o cellule, ad eccezione delle cellule staminali del sangue, sono rette
-dall’allegato 2 numero 3 nonché dalle norme della Buona prassi di fabbricazione
-(GMP) secondo l’allegato 3.
-3 L’impiego di cellule staminali del sangue è retto dalle disposizioni dell’allegato 4;
+## Sezione 3: Obbligo d’autorizzazione e condizioni d’autorizzazione
 
-in caso di esito reattivo dei test, dall’allegato 5 numero 6.
-
-12
-
-6
-
-RS 832.202
-
-810.211
-
-O sui trapianti
-
-Sezione 2: Obblighi di notifica
-Art. 15
-
-Prelievo di organi, tessuti e cellule13
-
-La notifica concernente il prelievo di organi, tessuti o cellule, rispettivamente il
-trapianto di tessuti o cellule deve aver luogo ogni volta entro la fine di aprile per
-l’anno civile precedente e deve indicare:
-a.
-
-il tipo e il numero degli organi o tessuti prelevati;
-
-b.
-
-il tipo delle cellule prelevate e il numero dei prelievi di cellule;
-
-c.
-
-il tipo e il numero dei tessuti trapiantati;
-
-d.
-
-il tipo di cellule trapiantate e il numero dei trapianti di cellule.
-
-Art. 15a14
-
-Conservazione di cellule staminali del sangue del cordone
-ombelicale destinate a un trapianto autogeno
-
-Chi intende conservare cellule staminali del sangue del cordone ombelicale destinate
-a un trapianto autogeno deve annunciarlo all’Ufficio federale della sanità pubblica
-(UFSP) prima dell’inizio della conservazione.
-
-Sezione 3: Obbligo d’autorizzazione e condizioni d’autorizzazione
-Art. 16
-
-Trapianto di organi
+###### Art. 16 Trapianto di organi
 
 L’autorizzazione per un trapianto di organi è rilasciata se:
 
-13
-14
+- a. la struttura dispone di un responsabile tecnico con le conoscenze specifiche e l’esperienza necessarie, il quale è autorizzato a emanare istruzioni nel suo campo d’attività e risponde della qualità;
+- b. vi sono persone dei settori specifici richiesti di cui all’allegato 6 numero 1 nonché personale medico;
+- c. i locali, gli apparecchi e l’infrastruttura tecnica sono idonei all’intervento e corrispondono allo stato della scienza e della tecnica (all. 6 n. 2);
+- d.[^37] il sistema di garanzia della qualità corrisponde allo stato della scienza e della tecnica;
+- e.[^38] ...
 
-a.
-
-la struttura dispone di un responsabile tecnico con le conoscenze specifiche e
-l’esperienza necessarie, il quale è autorizzato a emanare istruzioni nel suo
-campo d’attività e risponde della qualità;
-
-b.
-
-vi sono persone dei settori specifici richiesti di cui all’allegato 6 numero 1
-nonché personale medico;
-
-c.
-
-i locali, gli apparecchi e l’infrastruttura tecnica sono idonei all’intervento e
-corrispondono allo stato della scienza e della tecnica (all. 6 n. 2);
-
-d.
-
-il sistema di garanzia della qualità corrisponde ai requisiti di cui all’allegato 2 numero 1;
-
-e.
-
-il sistema di garanzia della qualità garantisce il controllo postoperatorio dello stato di salute del donatore come segue:
-1. i parametri medici e psicosociali del donatore rilevati prima e dopo
-l’operazione sono redatti e documentati con il consenso del donatore,
-2. ai donatori è offerto un esame dello stato di salute durante l’intero arco
-di vita a intervalli appropriati,
-
-Introdotto dal n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
-Introdotto dal n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
-
-7
-
-810.211
-3.
-4.
-5.
-
-Art. 17
-
-Medicina e dignità umana
-
-i risultati degli esami sono sottoposti regolarmente a una valutazione
-scientifica e resi disponibili a tutti i centri di trapianto,
-i donatori sono informati e consigliati nel caso in cui, in base ai risultati, l’adozione di misure si riveli opportuna,
-le conoscenze rilevanti in materia di salute sono trasmesse ai futuri
-donatori.
-Conservazione di tessuti o cellule
+###### Art. 17 Conservazione di tessuti o cellule
 
 L’autorizzazione per la conservazione di tessuti o cellule è rilasciata se:
-a.
 
-la struttura dispone di un responsabile tecnico con le necessarie conoscenze
-specifiche, il quale è autorizzato a emanare istruzioni nel suo campo d’attività e risponde della qualità;
+- a. la struttura dispone di un responsabile tecnico con le necessarie conoscenze specifiche, il quale è autorizzato a emanare istruzioni nel suo campo d’attività e risponde della qualità;
+- b.[^39] il sistema di garanzia della qualità corrisponde allo stato della scienza e della tecnica.
 
-b.
+###### Art. 18 Importazione ed esportazione di tessuti o cellule nonché di organi la cui attribuzione non è disciplinata dagli articoli 16–23 della legge sui trapianti
 
-il sistema di garanzia della qualità corrisponde ai requisiti di cui all’allegato 2 numero 1.
+L’autorizzazione per l’importazione e l’esportazione di tessuti o cellule nonché di organi, la cui attribuzione non è disciplinata dagli articoli 16–23 della legge sui trapianti è rilasciata se:
 
-Art. 18
+- a. la struttura dispone di un responsabile tecnico con le conoscenze specifiche e l’esperienza necessarie, il quale è autorizzato a emanare istruzioni nel suo campo d’attività e risponde della qualità;
+- b.[^40] il sistema di garanzia della qualità corrisponde allo stato della scienza e della tecnica.
 
-Importazione ed esportazione di tessuti o cellule nonché di organi la
-cui attribuzione non è disciplinata dagli articoli 16–23 della legge sui
-trapianti
+###### Art. 19 Impiego di organi, tessuti o cellule geneticamente modificati
 
-L’autorizzazione per l’importazione e l’esportazione di tessuti o cellule nonché di
-organi, la cui attribuzione non è disciplinata dagli articoli 16–23 della legge sui
-trapianti è rilasciata se:
-a.
+<sup>1</sup> Chi, nell’ambito di un trattamento standard, intende trapiantare o consegnare a terzi organi, tessuti o cellule geneticamente modificati, necessita di un’autorizzazione dell’UFSP.[^41]
 
-la struttura dispone di un responsabile tecnico con le conoscenze specifiche e
-l’esperienza necessarie, il quale è autorizzato a emanare istruzioni nel suo
-campo d’attività e risponde della qualità;
+<sup>2</sup>
 
-b.
+L’autorizzazione è rilasciata se:
 
-il sistema di garanzia della qualità corrisponde ai requisiti di cui all’allegato 2 numero 1.
+- a. la struttura dispone di un responsabile tecnico con le necessarie conoscenze specifiche, il quale è autorizzato a emanare istruzioni nel suo campo d’attività e risponde della qualità;
+- b. la qualità e la sicurezza biologica degli organi, tessuti o cellule geneticamente modificati è garantita nei confronti del paziente nonché degli esseri umani, degli animali e dell’ambiente;
+- c. l’Ufficio federale dell’ambiente (UFAM) ha acconsentito alla sperimentazione standard in considerazione della protezione dell’ambiente e della protezione indiretta degli esseri umani.
 
-Art. 19
+## Sezione 4: Obblighi del titolare di un’autorizzazione
 
-Impiego di organi, tessuti o cellule geneticamente modificati
+###### Art. 20 Obblighi dei centri di trapianto
 
-1 Chi, nell’ambito di un trattamento standard, intende trapiantare o consegnare a
+<sup>1</sup> I centri di trapianto devono pubblicare i risultati dei trapianti dell’anno civile precedente ogni volta entro la fine di giugno e trasmetterli all’UFSP.
 
-terzi organi, tessuti o cellule geneticamente modificati, necessita di un’autorizzazione dell’UFSP.15
-2 L’autorizzazione è rilasciata se:
+<sup>2</sup>
 
-15
+I risultati devono contenere segnatamente:
 
-8
+- a. il tipo e il numero di primi trapianti e di ritrapianti nonché i tassi di ritrapianto;
+- b. i tassi di sopravvivenza dei riceventi dopo un mese, dopo sei mesi e dopo dodici mesi, dopodichè annualmente;
+- c. i tassi di sopravvivenza degli organi dopo un mese, dopo sei mesi e dopo dodici mesi, dopodichè annualmente;
+- d.[^42] importanti conoscenze sugli effetti e sugli effetti secondari della terapia immunosoppressiva;
+- d<sup>bis</sup>.[^43] fattori importanti che influiscono sul tasso di sopravvivenza degli organi e dei riceventi, come il tipo di donazione, le caratteristiche tissutali e il gruppo sanguigno;
+- d<sup>ter</sup>.[^44] l’età e il sesso dei donatori e dei riceventi;
+- e. il numero di pazienti colpiti da malattie cancerogene dopo il trapianto, il tipo di malattia cancerogena e il tempo trascorso fra il trapianto e l’insorgere della malattia cancerogena;
+- f. tutti i dati ulteriori rilevati dai centri di trapianto nell’ambito di studi nazionali e internazionali o registri nonché le relative valutazioni.[^45]
 
-a.
+<sup>3</sup>
 
-la struttura dispone di un responsabile tecnico con le necessarie conoscenze
-specifiche, il quale è autorizzato a emanare istruzioni nel suo campo d’attività e risponde della qualità;
+Il Dipartimento federale dell’interno può:
 
-b.
+- a. definire i criteri di registrazione e di valutazione dei risultati sui trapianti;
+- b. prescrivere che i centri di trapianto trasmettano all’UFSP ulteriori dati, qualora gli stessi siano necessari alla valutazione della qualità dei trapianti.
 
-la qualità e la sicurezza biologica degli organi, tessuti o cellule geneticamente modificati è garantita nei confronti del paziente nonché degli esseri umani, degli animali e dell’ambiente;
+<sup>4</sup>
 
-Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4461).
+Il centro di trapianto che sospende temporaneamente o durevolmente un programma di trapianto deve:
 
-810.211
+- a. prendere senza indugio le misure necessarie affinché i trapianti possano aver luogo, per i pazienti che lo desiderino, in un altro centro;
+- b. informarne i pazienti interessati nonché il servizio nazionale di attribuzione.
 
-O sui trapianti
+###### Art. 20a[^46] Confronto di dati tra l’UFSP e i centri di trapianto
 
-c.
+<sup>1</sup>
 
-l’Ufficio federale dell’ambiente (UFAM) ha acconsentito alla sperimentazione standard in considerazione della protezione dell’ambiente e della protezione indiretta degli esseri umani.
+L’UFSP comunica ogni anno ai centri di trapianto i seguenti dati sui donatori e i riceventi, registrati in SOAS:
 
-Sezione 4: Obblighi del titolare di un’autorizzazione
-Art. 20
+- a. il numero di riconoscimento generato in SOAS;
+- b. il sesso;
+- c. l’età;
+- d. il gruppo sanguigno;
+- e. il centro di trapianto;
+- f. la data del trapianto;
+- g. se si tratta di una donazione da parte di una persona vivente o se la donazione proviene da una persona deceduta;
+- h. la gravità della malattia del ricevente ed eventuali trapianti precedenti.
 
-Obblighi dei centri di trapianto
+<sup>2</sup> I centri di trapianto confrontano i dati e segnalano gratuitamente all’UFSP quelli incompleti o errati. L’UFSP trasmette i dati corretti al servizio nazionale di attribuzione.
 
-1 I centri di trapianto devono pubblicare i risultati dei trapianti dell’anno civile
+###### Art. 21 Obblighi concernenti la conservazione
 
-precedente ogni volta entro la fine di giugno e trasmetterli all’UFSP.
-2 I risultati devono contenere segnatamente:
+<sup>1</sup> Il titolare di un’autorizzazione per la conservazione di tessuti o cellule deve conservare i campioni biologici idonei del donatore in quantità sufficienti da permetterne l’esame fino a due anni dopo il trapianto dei tessuti o delle cellule.
 
-a.
+<sup>2</sup>
 
-il tipo e il numero di primi trapianti e di ritrapianti nonché i tassi di ritrapianto;
+Egli notifica ogni volta all’UFSP, entro la fine di aprile, i seguenti dati per l’anno civile precedente:
 
-b.
+- a. il tipo e il numero dei tessuti conservati;
+- b. il tipo delle cellule conservate e il loro numero in unità d’applicazione;
+- c. il numero di entrate e di uscite dei tessuti nonché delle cellule in unità d’applicazione;
 
-i tassi di sopravvivenza dei riceventi dopo un mese, dopo sei mesi e dopo
-dodici mesi, dopodichè annualmente;
+###### Art. 22 Obblighi concernenti l’importazione e l’esportazione
 
-c.
+<sup>1</sup> Il titolare di un’autorizzazione per l’importazione e l’esportazione di organi, tessuti o cellule può importare gli stessi da un servizio estero o esportarli verso un servizio estero soltanto se quest’ultimo è autorizzato all’utilizzazione di tessuti, cellule o organi in virtù della legislazione del Paese di provenienza o di destinazione.
 
-i tassi di sopravvivenza degli organi dopo un mese, dopo sei mesi e dopo
-dodici mesi, dopodichè annualmente;
+<sup>2</sup>
 
-d.
+Egli notifica annualmente all’UFSP, entro la fine di aprile, i seguenti dati per l’anno civile precedente:
 
-importanti conoscenze riguardanti gli effetti e gli effetti secondari della terapia immunosoppressiva e dell’influsso della compatibilità delle caratteristiche tissutali sulla funzione degli organi;
+- a. il tipo e il numero di tessuti o organi importati o esportati;
+- b. il tipo di cellule importate o esportate e il loro numero in unità d’applicazione;
+- c. il Paese rispettivamente di provenienza o di destinazione.
 
-e.
+## Sezione 5: Obblighi di diligenza
 
-il numero di pazienti colpiti da malattie cancerogene dopo il trapianto, il tipo
-di malattia cancerogena e il tempo trascorso fra il trapianto e l’insorgere
-della malattia cancerogena;
+###### Art. 23 Idoneità alla donazione, test obbligatori e procedimento in caso di esito reattivo dei test
 
-f.
+<sup>1</sup> L’idoneità alla donazione è valutata da un medico che dispone della necessaria esperienza al riguardo o da una persona con formazione per tale attività e subordinata alla vigilanza di un medico.
 
-tutti i dati ulteriori rilevati dai centri di trapianto nell’ambito di studi nazionali e internazionali o registri nonché le relative valutazioni.16
+<sup>2</sup> La valutazione dell’idoneità alla donazione, l’esclusione dalla donazione, l’obbligo di eseguire test, i test da eseguire, i requisiti dei test su tessuti o cellule nonché il procedimento in caso di esito reattivo dei test sono retti per il resto dalle disposizioni di cui all’allegato 5.
 
-3 Il Dipartimento federale dell’interno può:
+###### Art. 24 Comunicazione di un esito reattivo dei test al donatore
 
-a.
+<sup>1</sup> Un esito reattivo dei test può essere comunicato al donatore soltanto se confermato mediante metodi idonei.
 
-definire i criteri di registrazione e di valutazione dei risultati sui trapianti;
+<sup>2</sup> La comunicazione dev’essere correlata all’offerta di una consulenza e di un’assistenza idonee.
 
-b.
+<sup>3</sup> Il donatore può rinunciare alla comunicazione di un esito reattivo dei test soltanto se non presenta rischi di infezione per altre persone.
 
-prescrivere che i centri di trapianto trasmettano all’UFSP ulteriori dati, qualora gli stessi siano necessari alla valutazione della qualità dei trapianti.
+###### Art. 25 Designazione di organi, tessuti o cellule geneticamente modificati
 
-4 Il centro di trapianto che sospende temporaneamente o durevolmente un program-
+Gli organi, i tessuti o le cellule che sono stati geneticamente modificati devono essere contrassegnati in quanto tali con i termini «geneticamente modificati».
 
-ma di trapianto deve:
+# Capitolo 5:[^47] Sperimentazioni cliniche
 
-16
+###### Art. 26
 
-a.
+Per le sperimentazioni cliniche di trapianti di organi, tessuti e cellule umane si applica l’ordinanza del 20 settembre 2013[^48] sulle sperimentazioni cliniche nella ricerca umana.
 
-prendere senza indugio le misure necessarie affinché i trapianti possano aver
-luogo, per i pazienti che lo desiderino, in un altro centro;
+###### Art. 27 a 33
 
-b.
-
-informarne i pazienti interessati nonché il servizio nazionale di attribuzione.
-
-Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4461).
-
-9
-
-810.211
-Art. 21
-
-Medicina e dignità umana
-
-Obblighi concernenti la conservazione
-
-1 Il titolare di un’autorizzazione per la conservazione di tessuti o cellule deve con-
-
-servare i campioni biologici idonei del donatore in quantità sufficienti da permetterne l’esame fino a due anni dopo il trapianto dei tessuti o delle cellule.
-2 Egli notifica ogni volta all’UFSP, entro la fine di aprile, i seguenti dati per l’anno
-
-civile precedente:
-a.
-
-il tipo e il numero dei tessuti conservati;
-
-b.
-
-il tipo delle cellule conservate e il loro numero in unità d’applicazione;
-
-c.
-
-il numero di entrate e di uscite dei tessuti nonché delle cellule in unità
-d’applicazione;
-
-Art. 22
-
-Obblighi concernenti l’importazione e l’esportazione
-
-1 Il titolare di un’autorizzazione per l’importazione e l’esportazione di organi, tessuti
-
-o cellule può importare gli stessi da un servizio estero o esportarli verso un servizio
-estero soltanto se quest’ultimo è autorizzato all’utilizzazione di tessuti, cellule o
-organi in virtù della legislazione del Paese di provenienza o di destinazione.
-2 Egli notifica annualmente all’UFSP, entro la fine di aprile, i seguenti dati per
-
-l’anno civile precedente:
-a.
-
-il tipo e il numero di tessuti o organi importati o esportati;
-
-b.
-
-il tipo di cellule importate o esportate e il loro numero in unità d’applicazione;
-
-c.
-
-il Paese rispettivamente di provenienza o di destinazione.
-
-Sezione 5: Obblighi di diligenza
-Art. 23
-
-Idoneità alla donazione, test obbligatori e procedimento in caso di
-esito reattivo dei test
-
-1 L’idoneità alla donazione è valutata da un medico che dispone della necessaria
-
-esperienza al riguardo o da una persona con formazione per tale attività e subordinata alla vigilanza di un medico.
-2 La valutazione dell’idoneità alla donazione, l’esclusione dalla donazione, l’obbligo
-
-di eseguire test, i test da eseguire, i requisiti dei test su tessuti o cellule nonché il
-procedimento in caso di esito reattivo dei test sono retti per il resto dalle disposizioni
-di cui all’allegato 5.
-Art. 24
-
-Comunicazione di un esito reattivo dei test al donatore
-
-1 Un esito reattivo dei test può essere comunicato al donatore soltanto se confermato
-
-mediante metodi idonei.
-
-10
-
-810.211
-
-O sui trapianti
-
-2 La comunicazione dev’essere correlata all’offerta di una consulenza e di un’assis-
-
-tenza idonee.
-3 Il donatore può rinunciare alla comunicazione di un esito reattivo dei test soltanto
-
-se non presenta rischi di infezione per altre persone.
-Art. 25
-
-Designazione di organi, tessuti o cellule geneticamente modificati
-
-Gli organi, i tessuti o le cellule che sono stati geneticamente modificati devono
-essere contrassegnati in quanto tali con i termini «geneticamente modificati».
-
-Capitolo 5:17 Sperimentazioni cliniche
-Art. 26
-Per le sperimentazioni cliniche di trapianti di organi, tessuti e cellule umane si
-applica l’ordinanza del 20 settembre 201318 sulle sperimentazioni cliniche nella
-ricerca umana.
-Art. 27 a 33
 Abrogati
 
-Capitolo 6:
-Impiego di tessuti o cellule provenienti da embrioni o feti
-Art. 34
+# Capitolo 6: Impiego di tessuti o cellule provenienti da embrioni o feti
 
-Requisiti tecnici e gestionali per il rilascio dell’autorizzazione
+###### Art. 34 Requisiti tecnici e gestionali per il rilascio dell’autorizzazione
 
-L’autorizzazione per il trapianto di tessuti o cellule provenienti da embrioni o feti è
-rilasciata se:
-a.
+L’autorizzazione per il trapianto di tessuti o cellule provenienti da embrioni o feti è rilasciata se:
 
-la struttura dispone di un responsabile tecnico con le conoscenze specifiche e
-l’esperienza necessarie, il quale è autorizzato a emanare istruzioni nel suo
-campo d’attività e risponde della qualità;
+- a. la struttura dispone di un responsabile tecnico con le conoscenze specifiche e l’esperienza necessarie, il quale è autorizzato a emanare istruzioni nel suo campo d’attività e risponde della qualità;
+- b.[^49] il sistema di garanzia della qualità corrisponde allo stato della scienza e della tecnica.
 
-b.
+###### Art. 35 Informazione della donna donatrice
 
-il sistema di garanzia della qualità corrisponde ai requisiti di cui all’allegato 2 numero 1.
+<sup>1</sup>
 
-Art. 35
+La donna donatrice di tessuti o cellule di un embrione o di un feto ottenuti in caso di un’interruzione di gravidanza o di un aborto spontaneo deve essere informata in modo esaustivo e comprensibile da un medico specializzato, segnatamente in merito:
 
-Informazione della donna donatrice
+- a. allo scopo e alle modalità d’impiego dei tessuti o delle cellule;
+- b. agli esami diagnostici eseguiti su di lei a tutela del ricevente.
 
-1 La donna donatrice di tessuti o cellule di un embrione o di un feto ottenuti in caso
+<sup>2</sup> Alla donna donatrice è concesso un adeguato periodo di riflessione per decidere in merito al consenso.
 
-di un’interruzione di gravidanza o di un aborto spontaneo deve essere informata in
-modo esaustivo e comprensibile da un medico specializzato, segnatamente in merito:
-a.
-17
-18
+###### Art. 36 Informazione della coppia interessata
 
-allo scopo e alle modalità d’impiego dei tessuti o delle cellule;
-Nuovo testo giusta il n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche,
-in vigore dal 1° gen. 2014 (RU 2013 3407).
-RS 810.305
+<sup>1</sup>
 
-11
+La coppia interessata ai sensi dell’articolo 40 della legge sui trapianti deve essere informata in modo esaustivo e comprensibile da un medico specializzato, segnatamente in merito:
 
-810.211
-b.
+- a. allo scopo e alle modalità d’impiego dei tessuti o delle cellule provenienti dall’embrione soprannumerario;
+- b. agli esami diagnostici eseguiti su di essa o sull’embrione soprannumerario a tutela del ricevente.
 
-Medicina e dignità umana
+<sup>2</sup> Alla coppia è concesso un adeguato periodo di riflessione per decidere in merito al consenso.
 
-agli esami diagnostici eseguiti su di lei a tutela del ricevente.
+# Capitolo 7: Procedura di autorizzazione
 
-2 Alla donna donatrice è concesso un adeguato periodo di riflessione per decidere in
+###### Art. 37 Domanda
 
-merito al consenso.
-Art. 36
+<sup>1</sup> La domanda per il rilascio di un’autorizzazione deve essere presentata all’UFSP.
 
-Informazione della coppia interessata
+<sup>2</sup> ...[^50]
 
-1 La coppia interessata ai sensi dell’articolo 40 della legge sui trapianti deve essere
+<sup>3</sup>
 
-informata in modo esaustivo e comprensibile da un medico specializzato, segnatamente in merito:
-a.
+Per il trapianto di organi, tessuti o cellule geneticamente modificati nell’ambito di un trattamento standard o ai fini della loro consegna a terzi devono essere presentate:
 
-allo scopo e alle modalità d’impiego dei tessuti o delle cellule provenienti
-dall’embrione soprannumerario;
+- a. una documentazione scientifica contenente i risultati delle sperimentazioni cliniche e precliniche;
+- b. indicazioni concernenti i rischi che gli organi, i tessuti o le cellule comportano per gli esseri umani, gli animali e l’ambiente, inclusi gli accertamenti dei rischi allestiti conformemente all’ordinanza del 25 agosto 1999[^51] sull’impiego confinato o nell’ambito di una procedura estera relativa a sistemi confinati;
+- c. una valutazione del rischio insito nel trapianto per gli esseri umani, gli animali e l’ambiente;
+- d. una descrizione delle misure di sicurezza necessarie per la protezione degli esseri umani, degli animali e dell’ambiente, segnatamente al fine di impedire un’immissione di microrganismi nell’ambiente durante e dopo il trapianto o durante il trasporto, la conservazione e l’eliminazione.[^52]
 
-b.
+<sup>4</sup> ...[^53]
 
-agli esami diagnostici eseguiti su di essa o sull’embrione soprannumerario a
-tutela del ricevente.
+###### Art. 38 Valutazione scientifica di domande d’autorizzazione
 
-2 Alla coppia è concesso un adeguato periodo di riflessione per decidere in merito al
+<sup>1</sup> L’UFSP può, per la valutazione scientifica di domande di autorizzazione, ricorrere a periti o a organismi autonomi.
 
-consenso.
+<sup>2</sup> Esso rende noti pareri su domande concernenti l’autorizzazione di sperimentazioni cliniche alla commissione d’etica competente.
 
-Capitolo 7: Procedura di autorizzazione
-Art. 37
+###### Art. 39 Procedura di consultazione
 
-Domanda
+<sup>1</sup> L’UFSP decide in merito a domande concernenti il trapianto e la consegna a terzi di organi, tessuti o cellule geneticamente modificati dopo aver ottenuto i pareri dell’UFAM, della Commissione federale per la sicurezza biologica (CFSB) e della Commissione federale d’etica per l’ingegneria genetica nel settore non umano (CENU).
 
-1 La domanda per il rilascio di un’autorizzazione deve essere presentata all’UFSP.
-2 ...19
-3 Per il trapianto di organi, tessuti o cellule geneticamente modificati nell’ambito di
+<sup>2</sup> Comunica la sua decisione all’UFAM, alla CFSB e alla CENU nonché, nel caso di sperimentazioni cliniche, alla competente Commissione d’etica.
 
-un trattamento standard o ai fini della loro consegna a terzi devono essere presentate:
+###### Art. 40 Ispezione
 
-19
-20
-21
+<sup>1</sup> L’UFSP accerta mediante un’ispezione se sono adempiute le condizioni per il rilascio di un’autorizzazione. Può rinunciare a un’ispezione qualora sia provato altrimenti che le condizioni d’autorizzazione sono adempiute.
 
-12
+<sup>2</sup> L’UFSP può eseguire in ogni momento altre ispezioni. Può affidare l’esecuzione delle ispezioni ai Cantoni o a terzi.
 
-a.
+###### Art. 41 Estensione materiale e temporale dell’autorizzazione
 
-una documentazione scientifica contenente i risultati delle sperimentazioni
-cliniche e precliniche;
+<sup>1</sup> L’autorizzazione è rilasciata a nome del richiedente; essa non è trasmissibile.
 
-b.
+<sup>2</sup> Essa è valida al massimo cinque anni.
 
-indicazioni concernenti i rischi che gli organi, i tessuti o le cellule comportano per gli esseri umani, gli animali e l’ambiente, inclusi gli accertamenti dei
-rischi allestiti conformemente all’ordinanza del 25 agosto 199920 sull’impiego confinato o nell’ambito di una procedura estera relativa a sistemi confinati;
+<sup>3</sup> ...[^54]
 
-c.
-
-una valutazione del rischio insito nel trapianto per gli esseri umani, gli animali e l’ambiente;
-
-d.
-
-una descrizione delle misure di sicurezza necessarie per la protezione degli
-esseri umani, degli animali e dell’ambiente, segnatamente al fine di impedire
-un’immissione di microrganismi nell’ambiente durante e dopo il trapianto o
-durante il trasporto, la conservazione e l’eliminazione.21
-
-Abrogato dal n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, con
-effetto dal 1° gen. 2014 (RU 2013 3407).
-RS 814.912
-Nuovo testo giusta il n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche,
-in vigore dal 1° gen. 2014 (RU 2013 3407).
-
-810.211
-
-O sui trapianti
-
-4 ...22
-
-Art. 38
-
-Valutazione scientifica di domande d’autorizzazione
-
-1 L’UFSP può, per la valutazione scientifica di domande di autorizzazione, ricorrere
-
-a periti o a organismi autonomi.
-2 Esso rende noti pareri su domande concernenti l’autorizzazione di sperimentazioni
-
-cliniche alla commissione d’etica competente.
-Art. 39
-
-Procedura di consultazione
-
-1 L’UFSP decide in merito a domande concernenti il trapianto e la consegna a terzi
-
-di organi, tessuti o cellule geneticamente modificati dopo aver ottenuto i pareri
-dell’UFAM, della Commissione federale per la sicurezza biologica (CFSB) e della
-Commissione federale d’etica per l’ingegneria genetica nel settore non umano
-(CENU).
-2 Comunica la sua decisione all’UFAM, alla CFSB e alla CENU nonché, nel caso di
-
-sperimentazioni cliniche, alla competente Commissione d’etica.
-Art. 40
-
-Ispezione
-
-1 L’UFSP accerta mediante un’ispezione se sono adempiute le condizioni per il
-
-rilascio di un’autorizzazione. Può rinunciare a un’ispezione qualora sia provato
-altrimenti che le condizioni d’autorizzazione sono adempiute.
-2 L’UFSP può eseguire in ogni momento altre ispezioni. Può affidare l’esecuzione
-
-delle ispezioni ai Cantoni o a terzi.
-Art. 41
-
-Estensione materiale e temporale dell’autorizzazione
-
-1 L’autorizzazione è rilasciata a nome del richiedente; essa non è trasmissibile.
-2 Essa è valida al massimo cinque anni.
-3 ...23
-
-Art. 42
-
-Sospensione e revoca
+###### Art. 42 Sospensione e revoca
 
 L’UFSP può sospendere o revocare l’autorizzazione se:
 
-22
-23
+- a. le condizioni per il rilascio non sono o non sono più adempiute;
+- b. il titolare dell’autorizzazione non ottempera ai suoi obblighi.
+- c. lo esigono nuove informazioni sull’innocuità o sulla base scientifica.
 
-a.
-
-le condizioni per il rilascio non sono o non sono più adempiute;
-
-b.
-
-il titolare dell’autorizzazione non ottempera ai suoi obblighi.
-
-c.
-
-lo esigono nuove informazioni sull’innocuità o sulla base scientifica.
-
-Abrogato dal n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, con
-effetto dal 1° gen. 2014 (RU 2013 3407).
-Abrogato dal n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, con
-effetto dal 1° gen. 2014 (RU 2013 3407).
-
-13
-
-810.211
-Art. 43
-
-Medicina e dignità umana
-
-Pubblicazione
+###### Art. 43 Pubblicazione
 
 L’UFSP pubblica:
-a.
 
-una volta all’anno, l’identità dei titolari di autorizzazioni con la descrizione
-dell’attività autorizzata;
+- a. una volta all’anno, l’identità dei titolari di autorizzazioni con la descrizione dell’attività autorizzata;
+- b. entro 30 giorni le decisioni concernenti il rilascio, la revoca o la sospensione dell’autorizzazione e le comunicazioni concernenti la decadenza dell’autorizzazione.
 
-b.
+###### Art. 44 Prescrizioni tecniche sul regime di autorizzazione e di notifica
 
-entro 30 giorni le decisioni concernenti il rilascio, la revoca o la sospensione
-dell’autorizzazione e le comunicazioni concernenti la decadenza dell’autorizzazione.
+Il Dipartimento federale dell’interno può emanare prescrizioni tecniche sul regime di autorizzazione e di notifica e sui documenti; a tale scopo tiene conto delle norme internazionali corrispondenti.
 
-Art. 44
+# Capitolo 8: Esecuzione
 
-Prescrizioni tecniche sul regime di autorizzazione e di notifica
+## Sezione 1: Compiti dei Cantoni e delle persone competenti del coordinamento locale
 
-Il Dipartimento federale dell’interno può emanare prescrizioni tecniche sul regime di
-autorizzazione e di notifica e sui documenti; a tale scopo tiene conto delle norme
-internazionali corrispondenti.
+###### Art. 45 Definizione e garanzia di procedimenti
 
-Capitolo 8: Esecuzione
-Sezione 1:
-Compiti dei Cantoni e delle persone competenti del coordinamento
-locale
-Art. 45
+<sup>1</sup>
 
-Definizione e garanzia di procedimenti
+I Cantoni provvedono affinché gli ospedali con reparto di terapia intensiva definiscano segnatamente i seguenti procedimenti e ne garantiscano lo svolgimento 24 ore su 24:
 
-1 I Cantoni provvedono affinché gli ospedali con reparto di terapia intensiva defi-
+- a. individuazione e assistenza di possibili donatori di organi, tessuti o cellule nonché notifica di tali persone alla persona competente del coordinamento locale;
+- b. accertamento della morte;
+- c. informazione e assistenza ai congiunti prossimi, incluso l’ottenimento del consenso.
 
-niscano segnatamente i seguenti procedimenti e ne garantiscano lo svolgimento
-24 ore su 24:
-a.
+<sup>2</sup> Essi provvedono affinché gli ospedali con reparto di terapia intensiva notifichino al servizio nazionale di attribuzione le persone competenti del coordinamento locale.
 
-individuazione e assistenza di possibili donatori di organi, tessuti o cellule
-nonché notifica di tali persone alla persona competente del coordinamento
-locale;
+###### Art. 46 Compiti nei centri di trapianto
 
-b.
+<sup>1</sup>
 
-accertamento della morte;
+La persona competente del coordinamento locale deve assicurare l’avvio e il coordinamento corretti dei seguenti procedimenti nel centro di trapianto interessato:
 
-c.
+- a. notifica dei pazienti che devono essere iscritti nella lista d’attesa o cancellati dalla stessa al servizio nazionale di attribuzione;
+- b. individuazione e assistenza di possibili donatori di organi, tessuti o cellule;
+- c. accertamento della morte;
+- d. informazione e assistenza di congiunti prossimi, incluso l’ottenimento del consenso;
+- e. notifica dei donatori al servizio nazionale di attribuzione;
+- f. notifica di trapianti di organi al servizio nazionale di attribuzione;
+- g. informazione delle banche dei tessuti e delle cellule su donatori;
 
-informazione e assistenza ai congiunti prossimi, incluso l’ottenimento del
-consenso.
+<sup>2</sup> Essa è altresì competente della garanzia della qualità e del controllo dei procedimenti elencati nel capoverso 1.
 
-2 Essi provvedono affinché gli ospedali con reparto di terapia intensiva notifichino al
+<sup>3</sup> Collabora con il servizio nazionale di attribuzione, altri centri di trapianto, gli ospedali nonché con le banche dei tessuti e delle cellule.
 
-servizio nazionale di attribuzione le persone competenti del coordinamento locale.
-Art. 46
+###### Art. 47 Compiti negli ospedali
 
-Compiti nei centri di trapianto
+<sup>1</sup>
 
-1 La persona competente del coordinamento locale deve assicurare l’avvio e il coor-
+La persona competente del coordinamento locale deve assicurare l’avvio e il coordinamento corretti dei seguenti procedimenti nell’ospedale interessato:
 
-dinamento corretti dei seguenti procedimenti nel centro di trapianto interessato:
+- a. individuazione e assistenza di potenziali donatori di organi, tessuti o cellule;
+- b. accertamento della morte;
+- c. informazione e assistenza dei congiunti prossimi, compreso l’ottenimento del consenso;
+- d. notifica di donatori al servizio nazionale di attribuzione;
+- e. informazione delle banche dei tessuti e delle cellule su donatori;
+- f. prelievo.
 
-14
+<sup>2</sup> Essa è altresì competente della garanzia della qualità e del controllo dei procedimenti di cui al capoverso 1.
 
-a.
+<sup>3</sup> Collabora con il servizio nazionale di attribuzione, i centri di trapianto nonché con le banche dei tessuti e delle cellule.
 
-notifica dei pazienti che devono essere iscritti nella lista d’attesa o cancellati
-dalla stessa al servizio nazionale di attribuzione;
+## Sezione 2: Protezione dei dati
 
-b.
+###### Art. 48 Trattamento di dati personali
 
-individuazione e assistenza di possibili donatori di organi, tessuti o cellule;
+<sup>1</sup> I servizi incaricati dell’esecuzione sono autorizzati a trattare i dati personali di cui necessitano per adempiere i compiti loro attribuiti dalla legge sui trapianti.
 
-c.
+<sup>2</sup> Possono trasmettere dati non confidenziali ad autorità e istituzioni esteri nonché a organizzazioni internazionali.
 
-accertamento della morte;
+<sup>3</sup> Tutti i trattamenti di dati nonché i diritti delle persone i cui dati sono trattati, sono retti dalla legge federale del 19 giugno 1992[^55] sulla protezione dei dati.
 
-810.211
+###### Art. 49 Sicurezza dei dati
 
-O sui trapianti
+I servizi incaricati dell’esecuzione prendono le misure organizzative e tecniche necessarie secondo le disposizioni in materia di protezione dei dati affinché i dati personali trattati siano protetti dalla perdita e da qualsiasi trattamento o consultazione non autorizzati o da sottrazione da parte di terzi. Essi emanano segnatamente i necessari regolamenti per il trattamento dei dati secondo l’ordinanza del 14 giugno 1993[^56] relativa alla legge federale sulla protezione dei dati.
 
-d.
+## Sezione 2a:[^57] Delega di compiti all’Istituto svizzero per gli agenti terapeutici
 
-informazione e assistenza di congiunti prossimi, incluso l’ottenimento del
-consenso;
+###### Art. 49a
 
-e.
+<sup>1</sup> L’Istituto svizzero per gli agenti terapeutici esercita la vigilanza sulla preparazione, la consegna, la conservazione nonché sull’importazione o l’esportazione di tessuti e cellule destinati a un trapianto autogeno.
 
-notifica dei donatori al servizio nazionale di attribuzione;
+<sup>2</sup> La vigilanza include il controllo e l’adozione di provvedimenti ai sensi degli articoli 63 e 65 della legge sui trapianti.
 
-f.
+<sup>3</sup> Per l’attività di vigilanza, l’Istituto svizzero per gli agenti terapeutici riscuote emolumenti ai sensi dell’ordinanza del 2 dicembre 2011[^58] sugli emolumenti per gli agenti terapeutici.
 
-notifica di trapianti di organi al servizio nazionale di attribuzione;
+## Sezione 2b:[^59] Registro del servizio dei controlli postdonazione dei donatori viventi
 
-g.
+###### Art. 49b Scopo e contenuto del registro
 
-informazione delle banche dei tessuti e delle cellule su donatori;
+<sup>1</sup> Il registro del servizio dei controlli postdonazione serve per il controllo postoperatorio dello stato di salute dei donatori.
 
-2 Essa è altresì competente della garanzia della qualità e del controllo dei procedi-
+<sup>2</sup>
 
-menti elencati nel capoverso 1.
-3 Collabora con il servizio nazionale di attribuzione, altri centri di trapianto, gli
+Contiene dati sui donatori viventi che:
 
-ospedali nonché con le banche dei tessuti e delle cellule.
-Art. 47
+- a. sono notificati ai sensi dell’articolo 15*b*;
+- b. sono generati dal servizio dei controlli postdonazione nel quadro del controllo postoperatorio dello stato di salute.
 
-Compiti negli ospedali
+<sup>3</sup> Il servizio dei controlli postdonazione può trattare in forma pseudonimizzata i dati medici dei donatori di cellule staminali del sangue contenuti nel registro della Società europea per il trapianto di sangue e midollo osseo.
 
-1 La persona competente del coordinamento locale deve assicurare l’avvio e il coor-
+###### Art. 49c Compiti del servizio dei controlli postdonazione
 
-dinamento corretti dei seguenti procedimenti nell’ospedale interessato:
-a.
+<sup>1</sup> Il servizio dei controlli postdonazione, in qualità di detentore della raccolta di dati, è responsabile del registro. Risponde della sicurezza del registro e della legittimità del trattamento dei dati personali.
 
-individuazione e assistenza di potenziali donatori di organi, tessuti o cellule;
+<sup>2</sup>
 
-b.
+Il servizio dei controlli postdonazione ha i seguenti compiti:
 
-accertamento della morte;
+- a. garantisce la programmazione, la gestione e l’ulteriore sviluppo del registro;
+- b. assegna i diritti di accesso e controlla gli accessi da parte degli utenti;
+- c. fornisce supporto agli utenti nella risoluzione di problemi di applicazione;
+- d. allestisce statistiche riguardanti la donazione di organi e cellule staminali del sangue da parte di persone viventi.
 
-c.
+###### Art. 49d Registrazione dei dati
 
-informazione e assistenza dei congiunti prossimi, compreso l’ottenimento
-del consenso;
+<sup>1</sup>
 
-d.
+Per adempiere i loro compiti, i servizi qui appresso inseriscono online nel registro i seguenti dati sulla donazione di organi da parte di persone viventi:
 
-notifica di donatori al servizio nazionale di attribuzione;
+- a. i centri di trapianto: i dati di cui all’allegato 2 numeri 1.1, 2 e 3 lettere a e b;
+- b. il servizio dei controlli postdonazione: i dati sull’attività professionale attuale e l’autovalutazione dell’efficienza psicofisica prima del prelievo nonché i dati che il servizio genera nel quadro del controllo postoperatorio dello stato di salute dei donatori.
 
-e.
+<sup>2</sup> Il servizio dei controlli postdonazione inserisce nel registro i dati sulla donazione di cellule staminali del sangue da parte di persone viventi.
 
-informazione delle banche dei tessuti e delle cellule su donatori;
+###### Art. 49e Consultazione dei dati
 
-f.
+<sup>1</sup>
 
-prelievo.
+Per adempiere i loro compiti, i servizi qui appresso possono consultare online nel registro i seguenti dati sulla donazione di organi da parte di persone viventi:
 
-2 Essa è altresì competente della garanzia della qualità e del controllo dei procedi-
+- a.
+  i centri di trapianto:
+  - 1. i dati di donatori da loro inseriti nel registro,
+  - 2. i dati medici di donatori registrati presso di loro per il controllo periodico postdonazione,
+  - 3. i dati anonimizzati di tutti gli altri donatori;
+- b. il servizio dei controlli postdonazione: tutti i dati;
+- c. l’istituzione comune: i dati di cui all’allegato 2 numeri 2 e 3;
+- d.
+  l’UFSP:
+  - 1. i dati anonimizzati di tutti i donatori,
+  - 2. le analisi e statistiche.
 
-menti di cui al capoverso 1.
-3 Collabora con il servizio nazionale di attribuzione, i centri di trapianto nonché con
+<sup>2</sup> Soltanto il servizio dei controlli postdonazione può consultare i dati sulla donazione di cellule staminali del sangue da parte di persone viventi.
 
-le banche dei tessuti e delle cellule.
+###### Art. 49f Persone autorizzate all’accesso
 
-Sezione 2: Protezione dei dati
-Art. 48
+<sup>1</sup>
 
-Trattamento di dati personali
+Hanno accesso online ai dati contenuti nel registro relativi alla donazione di organi da parte di persone viventi:
 
-1 I servizi incaricati dell’esecuzione sono autorizzati a trattare i dati personali di cui
+- a.
+  presso il servizio dei controlli postdonazione:
+  - 1. il direttore,
+  - 2. il responsabile amministrativo,
+  - 3. il coordinatore degli studi,
+  - 4. il consulente medico,
+  - 5. il gestore dei dati;
+- b.
+  presso i centri di trapianto:
+  - 1. le persone responsabili del coordinamento a livello locale,
+  - 2. i medici responsabili del prelievo di organi,
+  - 3. le persone responsabili della notifica di dati sulla donazione di organi da parte di persone viventi;
+- c. presso l’istituzione comune: i collaboratori che gestiscono il fondo per i controlli postdonazione;
+- d. presso l’UFSP: i collaboratori della Sezione trapianti e medicina della procreazione responsabili dell’esecuzione.
 
-necessitano per adempiere i compiti loro attribuiti dalla legge sui trapianti.
-2 Possono trasmettere dati non confidenziali ad autorità e istituzioni esteri nonché a
+<sup>2</sup> Hanno accesso ai dati sulla donazione di cellule staminali del sangue da parte di persone viventi presso il servizio dei controlli postdonazione: i collaboratori del settore Swiss Blood Stem Cells responsabili dei controlli postdonazione.
 
-organizzazioni internazionali.
-3 Tutti i trattamenti di dati nonché i diritti delle persone i cui dati sono trattati, sono
+###### Art. 49g Comunicazione dei dati
 
-retti dalla legge federale del 19 giugno 199224 sulla protezione dei dati.
+Se, dopo una donazione da parte di persona vivente, i risultati degli esami indicano l’opportunità di adottare misure, il servizio dei controlli postdonazione mette a disposizione del medico curante i dati sul decorso, unitamente a una proposta terapeutica.
 
-24
+###### Art. 49h Diritto d’accesso e di rettifica nonché trattamento dei dati per scopi di ricerca
 
-RS 235.1
+<sup>1</sup> Le domande di accesso ai dati personali e di rettifica devono essere indirizzate al servizio dei controlli postdonazione.
 
-15
+<sup>2</sup> L’articolo 34*m* dell’ordinanza del 16 marzo 2007[^60] sull’attribuzione di organi si applica per analogia al trattamento dei dati per scopi di ricerca.
 
-810.211
-Art. 49
+## Sezione 3: Registro delle cellule staminali
 
-Medicina e dignità umana
+###### Art. 50 Tenuta del registro
 
-Sicurezza dei dati
+<sup>1</sup> Trasfusione CRS Svizzera SpA (Trasfusione CRS)[^61] è incaricata della tenuta del registro delle cellule staminali secondo l’articolo 62 della legge sui trapianti.
 
-I servizi incaricati dell’esecuzione prendono le misure organizzative e tecniche
-necessarie secondo le disposizioni in materia di protezione dei dati affinché i dati
-personali trattati siano protetti dalla perdita e da qualsiasi trattamento o consultazione non autorizzati o da sottrazione da parte di terzi. Essi emanano segnatamente i
-necessari regolamenti per il trattamento dei dati secondo l’ordinanza del 14 giugno
-199325 relativa alla legge federale sulla protezione dei dati.
+<sup>2</sup> L’UFSP conclude un pertinente accordo con Trasfusione CRS disciplinante segnatamente anche l’indennizzo finanziario dei compiti attribuiti da parte della Confederazione.
 
-Sezione 3: Registro delle cellule staminali
-Art. 50
+###### Art. 51 Compiti
 
-Tenuta del registro
+<sup>1</sup> Trasfusione CRS elabora tutte le richieste dall’interno e dall’estero, destinate alla ricerca di cellule staminali del sangue compatibili con i tessuti di un paziente.
 
-1 Trasfusione CRS Svizzera SpA (Trasfusione CRS)26 è incaricata della tenuta del
+<sup>2</sup> Coordina il prelievo, la tipizzazione dei tessuti e il trapianto di cellule staminali del sangue.[^62]
 
-registro delle cellule staminali secondo l’articolo 62 della legge sui trapianti.
-2 L’UFSP conclude un pertinente accordo con Trasfusione CRS disciplinante segna-
+<sup>3</sup> Adempie i suoi compiti secondo lo stato della scienza e della tecnica.[^63]
 
-tamente anche l’indennizzo finanziario dei compiti attribuiti da parte della Confederazione.
-Art. 51
+###### Art. 52 Obbligo di notifica
 
-Compiti
+<sup>1</sup> Chi elabora i dati necessari per accertare la compatibilità dei tessuti deve notificare tali dati a Trasfusione CRS.
 
-1 Trasfusione CRS elabora tutte le richieste dall’interno e dall’estero, destinate alla
+<sup>2</sup>
 
-ricerca di cellule staminali del sangue compatibili con i tessuti di un paziente.
-2 Coordina il prelievo, la tipizzazione dei tessuti e il trapianto di cellule staminali del
+La notifica ha luogo in forma pseudonimizzata e include segnatamente:
 
-sangue e assicura le cure successive dello stato di salute del donatore.
-3 Adempie i suoi compiti secondo le direttive di cui all’allegato 1 numero 3.
+- a. il codice del donatore;
+- b. la data di nascita;
+- c. il sesso;
+- d. lo stato infettivo in relazione con il citomegalo virus;
+- e. le caratteristiche dei tessuti.
 
-Art. 52
+# Capitolo 9: Disposizioni finali
 
-Obbligo di notifica
+###### Art. 53[^64] Adeguamento degli allegati
 
-1 Chi elabora i dati necessari per accertare la compatibilità dei tessuti deve notificare
+<sup>1</sup> Il Dipartimento federale dell’interno può adeguare gli allegati 3 e 6, tenendo conto degli sviluppi internazionali, dei progressi tecnici, dell’evoluzione dei costi e del rincaro.
 
-tali dati a Trasfusione CRS.
-2 La notifica ha luogo in forma pseudonimizzata e include segnatamente:
+<sup>2</sup> Esso procede agli adeguamenti che possono rivelarsi ostacoli tecnici al commercio d’intesa con il Dipartimento federale dell’economia, della formazione e della ricerca.
 
-25
-26
+###### Art. 54 Diritto previgente: abrogazione
 
-16
+L’ordinanza del 26 giugno 1996[^65] concernente il controllo degli espianti è abrogata.
 
-a.
-
-il codice del donatore;
-
-b.
-
-la data di nascita;
-
-c.
-
-il sesso;
-
-d.
-
-lo stato infettivo in relazione con il citomegalo virus;
-
-e.
-
-le caratteristiche dei tessuti.
-
-RS 235.11
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta
-mod. è tenuto conto in tutto il presente testo.
-
-810.211
-
-O sui trapianti
-
-Capitolo 9: Disposizioni finali
-Art. 53
-
-Adeguamento degli allegati
-
-Il Dipartimento federale dell’interno può adeguare gli allegati 1–6 ai più recenti
-sviluppi a livello internazionale o nel campo della tecnica. Esso procede agli adeguamenti che possono rivelarsi ostacoli tecnici al commercio, d’intesa con il Dipartimento federale dell’economia, della formazione e della ricerca27.
-Art. 54
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 26 giugno 199628 concernente il controllo degli espianti è abrogata.
-Art. 55
-
-Modifica del diritto vigente
+###### Art. 55 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato 7.
-Art. 56
 
-Disposizioni transitorie
+###### Art. 56[^66] Disposizioni transitorie della modifica del 18 ottobre 2017
 
-1 Le sperimentazioni cliniche di trapianti di organi, tessuti o cellule iniziate prima
+<sup>1</sup> Il servizio dei controlli postdonazione notifica all’istituzione comune al più tardi entro il 14 febbraio 2018 le donazioni da parte di persone viventi avvenute prima dell’entrata in vigore della modifica del 18 ottobre 2017. Esso allega alla notifica delle donazioni di organi da parte di persone viventi i dati di cui all’articolo 15*c*.
 
-dell’entrata in vigore della presente ordinanza, possono essere proseguite fino alla
-seguente modifica essenziale del protocollo delle sperimentazioni o fino alla scadenza dell’autorizzazione, ma al più tardi fino al 1° luglio 2012, secondo le disposizioni
-dell’ordinanza del 26 giugno 199629 concernente il controllo degli espianti.
-2 …30
+<sup>2</sup> L’istituzione comune calcola per ogni donazione di organi da parte di persone viventi avvenuta prima del 1° gennaio 2012 la differenza rispetto all’importo forfettario di cui all’articolo 12*a* capoverso 1 in considerazione della speranza di vita residua attesa del donatore e delle spese annuali dei controlli postdonazione, e ne esige il pagamento. La speranza di vita residua attesa è calcolata mediante le tavole di mortalità trasversali per la Svizzera (1900–2150) dell’Ufficio federale di statistica[^67].
 
-Art. 56a31
+<sup>3</sup> Le istituzioni che hanno garantito il controllo postoperatorio dello stato di salute dei donatori di organi o di cellule staminali del sangue prima dell’entrata in vigore della modifica del 18 ottobre 2017 versano al fondo per i controlli postdonazione al più tardi entro il 14 febbraio 2018 i mezzi finanziari ricevuti dagli assicuratori a tale scopo.
 
-Disposizione transitoria della modifica del 10 settembre 2008
+<sup>4</sup>
 
-Chi, al momento dell’entrata in vigore della modifica del 10 settembre 2008 della
-presente ordinanza, conserva cellule staminali del sangue del cordone ombelicale
-destinate a un trapianto autogeno deve annunciarlo all’UFSP entro il 15 prile 2009.
-Art. 57
+Esse presentano nel contempo al fondo per i controlli postdonazione un conteggio dei mezzi finanziari ricevuti e del loro impiego. Il conteggio deve contenere quanto segue:
 
-Entrata in vigore
+- a. il numero e l’ammontare degli importi forfettari ricevuti;
+- b. le spese sostenute fino a quel momento per la gestione patrimoniale e i redditi conseguiti con l’investimento di tali mezzi;
+- c. indicazioni sugli importi forfettari ad esse dovuti, ma non ancora versati;
+- d. l’importo dei mezzi finanziari utilizzati fino a quel momento, compresa la media annua della quota percentuale delle spese mediche e amministrative di tenuta del registro.
+
+<sup>5</sup> L’istituzione comune verifica la plausibilità del conteggio di cui al capoverso 4 e, se del caso, lo rispedisce all’istituzione responsabile per una sua rielaborazione.
+
+<sup>6</sup> L’indennizzo finanziario versato ogni anno dalla Confederazione si riduce dei pagamenti destinati alla copertura delle spese amministrative di tenuta del registro per l’anno in questione effettuati dagli assicuratori mediante gli importi forfettari prima dell’entrata in vigore della modifica del 18 ottobre 2017.
+
+<sup>7</sup> L’istituzione comune versa al servizio dei controlli postdonazione i pagamenti di cui al capoverso 6 destinati alla copertura delle spese amministrative di tenuta del registro per l’anno in questione, effettuati dagli assicuratori.
+
+###### Art. 56a[^68]
+
+###### Art. 57 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-27
+Allegato 1
 
-28
-29
-30
-31
+(art. 7 e 8*a*)
 
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
-dal 1° gen. 2013.
-[RU 1996 2309, 1999 1403, 2001 1508 3294 n. II 10, 2002 82]
-[RU 1996 2309, 1999 1403, 2001 1508 3294 n. II 10, 2002 82]
-Abrogato dal n. I dell’O del 10 set. 2008, con effetto dal 15 ott. 2008 (RU 2008 4461).
-Introdotto dal n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
+# Direttive
 
-17
+Numero II. 3. nonché numero III. C–H delle Direttive medico-etiche dell’Accademia svizzera delle scienze mediche concernenti l’accertamento della morte nel contesto del trapianto di organi e della preparazione all’espianto, nella versione del 16 maggio 2017[^69].
 
-810.211
+Allegato 2
 
-Medicina e dignità umana
+(art. 10*a*cpv. 1 lett. a, 15*b* cpv. 1–3 e 6, 15*c*)
 
-Allegato 132
-(art. 7, 27, 29 cpv. 1 lett. a e 51 cpv. 3)
+# Notifica al servizio dei controlli postdonazione e all’istituzione comune di donazioni di organi e cellule staminali del sangue da parte di persone viventi
 
-Direttive
-1.
+## 1 Notifiche al servizio dei controlli postdonazione
 
-Numero II 1 e 2 nonché numero III A–C delle Direttive medico-etiche
-dell’Accademia svizzera delle scienze mediche concernenti l’accertamento
-della morte nel contesto del trapianto di organi, nella versione del 24 maggio
-201133.
+Al servizio dei controlli postdonazione devono essere notificati i seguenti dati:
 
-2.
+### 1.1
 
-Abrogato
+per la donazione di organi:
 
-3.
+- a. il cognome, il nome, l’indirizzo, il numero di telefono, l’indirizzo e-mail e la lingua per la corrispondenza del donatore;
+- b. i dati medici e fisiologici del donatore prima del prelievo, come il peso, la pressione sanguigna, le terapie mediche o i problemi di salute;
+- c. la copia del consenso scritto del donatore al controllo postoperatorio dello stato di salute e alla notifica dei dati;
+- d. il centro di prelievo;
+- e. l’organo prelevato e l’indicazione se è stato trapiantato;
+- f. il numero di riconoscimento SOAS del ricevente;
+- g. la relazione tra il donatore e il ricevente;
+- h. in caso di donazione a favore di una determinata persona, se il donatore vive all’estero: l’indirizzo, il numero di telefono, l’indirizzo e-mail del ricevente;
+- i. i dati su complicanze precoci;
+- j. il decesso del donatore in conseguenza del prelievo.
 
-Direttive della World Marrow Donor Association nella versione del
-1° novembre 200834.
+### 1.2
 
-32
+per la donazione di cellule staminali del sangue:
 
-Aggiornato dal n. I cpv. 1 dell’O del DFI del 12 gen. 2010 (RU 2010 373), dal n. I dell’O
-del DFI del 15 ago. 2011 (RU 2011 3797) e dal n. 1 dell’all. 6 all’O del 20 set. 2013 sulle
-sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
-Il testo delle Direttive può essere visionato gratuitamente presso l’Ufficio federale della
-sanità pubblica, Divisione biomedicina, 3003 Berna. Può essere ottenuto presso
-l’Accademia svizzera delle scienze mediche, Petersplatz 13, 4051 Basilea o richiamato
-dal sito Internet www.samw.ch > Rubrica Etica > Direttive.
-Il testo delle Direttive può essere ottenuto dietro fattura o visionato gratuitamente presso
-l’Ufficio federale della sanità pubblica, Divisione biomedicina, 3003 Berna o richiamato
-dal sito Internet www.bag.admin.ch/transplantation/.
+- a. il cognome, il nome, la data di nascita, il sesso, l’indirizzo, il numero di telefono, l’indirizzo e-mail e la lingua per la corrispondenza del donatore;
+- b. l’analisi medica dello stato di salute del donatore prima del prelievo;
+- c. i dati medici correlati con il prelievo, segnatamente relativi a complicanze;
+- d. il numero di prelievi di cellule staminali del sangue finora effettuati sul donatore;
+- e. il tipo di cellule prelevate;
+- f. l’avvio della procedura di prelievo delle cellule staminali del sangue;
+- g. se le cellule staminali del sangue sono state trapiantate;
+- h. la copia del consenso scritto del donatore al controllo postoperatorio dello stato di salute e alla notifica dei dati;
+- i. il numero di riconoscimento del ricevente;
+- j. il decesso del donatore in conseguenza del prelievo.
 
-33
+## 2 Notifiche al servizio dei controlli postdonazione e all’istituzione comune
 
-34
+Al servizio dei controlli postdonazione e all’istituzione comune devono essere notificati i seguenti dati:
 
-18
+### 2.1
 
-O sui trapianti
+per la donazione di organi:
 
-810.211
-Allegato 235
-(art. 13, 14 cpv. 1 e 2, 16 lett. d, 17 lett. b, 18 lett. b e 34 lett. b)
+- a. la data di nascita del donatore;
+- b. il sesso del donatore.
 
-Norme internazionali concernenti la sicurezza e la garanzia della
-qualità nell’impiego di organi, tessuti e cellule
-La guida del Consiglio d’Europa concernente la sicurezza e la garanzia della qualità
-di organi, tessuti e cellule nella versione del 200936 è applicabile come segue:
+### 2.2
 
-35
-36
+per la donazione di organi e cellule staminali del sangue:
 
-1.
+- a. il numero di riconoscimento del donatore;
+- b. il cognome, il nome, la data di nascita e il sesso del ricevente;
+- c. la data del prelievo;
+- d. la data del trapianto.
 
-alla garanzia della qualità di cui all’articolo 13, le disposizioni del capitolo 2;
+## 3 Notifiche all’istituzione comune
 
-2.
+All’istituzione comune devono essere notificati i seguenti dati concernenti gli aspetti assicurativi:
 
-al periodo che si estende dal prelievo di organi fino al momento immediatamente precedente il loro trapianto, le disposizioni del capitolo 4;
+- a. se la competenza è dell’assicurazione malattie: il nome dell’assicuratore-malattie, il numero della tessera europea di assicurazione malattia o il numero della tessera d’assicurato del ricevente per l’assicurazione obbligatoria delle cure medico-sanitarie;
+- b. se la competenza è dell’assicurazione contro gli infortuni: il nome dell’assicuratore-infortuni, il numero del danno e il datore di lavoro;
+- c. se la competenza è dell’assicurazione per l’invalidità: il numero d’assicurato di cui all’articolo 50*c*della legge federale del 20 dicembre 1946[^70] sull’assicurazione per la vecchiaia e per i superstiti.
 
-3.
+Allegato 3
 
-al prelievo, alla preparazione e alla conservazione di tessuti e cellule, eccettuate le cellule staminali del sangue, le disposizioni del capitolo 5 (eccettuato il n. 7) e del capitolo 6;
+(art. 12*a* cpv. 1 e 12*f* cpv. 3)
 
-Aggiornato dal n. I cpv. 1 dell’O del DFI del 12 gen. 2010, in vigore dal 1° feb. 2010
-(RU 2010 373).
-La guida («Guide sur la sécurité et l’assurance de qualité des organes, tissus et cellules,
-3e édition et addendum 2009») può essere ottenuta dietro fattura o visionata gratuitamente in lingua francese o inglese presso l’Ufficio federale della sanità pubblica,
-Divisione biomedicina, 3003 Berna.
+# Importi forfettari per il controllo postoperatorio dello stato di salute dei donatori
 
-19
+Gli importi forfettari di cui all’articolo 15*a* capoverso 2 della legge sui trapianti per il controllo postoperatorio dello stato di salute dei donatori ammontano, imposta sul valore aggiunto inclusa, a:
 
-810.211
-
-Medicina e dignità umana
-
-Allegato 337
-(art. 14 cpv. 2)
-
-Norme internazionali della Buona prassi di fabbricazione
-Quali norme della Buona prassi di fabbricazione (Good Manufacturing Practice;
-GMP) sono applicabili le seguenti disposizioni:
-
-37
-38
-
-39
-
-40
-
-20
-
-1.
-
-Direttiva 2003/94/CE della Commissione, dell’8 ottobre 200338, che stabilisce le linee direttrici delle buone prassi di fabbricazione relative ai medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione;
-
-2.
-
-Guida per la Buona prassi di fabbricazione, medicinali per uso umano e
-medicamenti per uso veterinario della Commissione europea (EudraLex,
-volume 4)39;
-
-3.
-
-Principi e direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 197040 per il riconoscimento reciproco delle ispezioni
-concernenti la fabbricazione dei prodotti farmaceutici, nella versione del
-gennaio 2009.
-
-Aggiornato dal n. II cpv. 1 dell’O del 10 set. 2008 (RU 2008 4461) e dal n. I cpv. 1
-dell’O del DFI del 12 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 373).
-GUCE n. L 262 del 14.10.2003, pag. 22. Il testo della direttiva può essere ottenuto dietro
-fattura presso l’Ufficio federale della sanità pubblica, Divisione biomedicina, visionato
-gratuitamente o richiamato sul sito Internet www.bag.admin.ch/transplantation/.
-La guida («Rules Governing Medicinal Products in the European Union, Volume 4:
-Medicinal Products for Human and Veterinary Use – Good Manufacturing Practices
-(2009)») può essere ottenuta dietro fattura o visionata gratuitamente presso l’Ufficio
-federale della sanità pubblica, Divisione biomedicina, 3003 Berna o richiamata dal sito
-Internet www.bag.admin.ch/transplantation/.
-RS 0.812.101. Il testo delle Direttive può essere visionato gratuitamente presso l’Ufficio
-federale della sanità pubblica, Divisione biomedicina, 3003 Berna. Può essere ottenuto
-presso l’Accademia svizzera delle scienze mediche, Petersplatz 13, 4051 Basilea o
-richiamato dal sito Internet www.samw.ch > Rubrica Etica > Direttive.
-
-810.211
-
-O sui trapianti
-
-Allegato 441
-(art. 14 cpv. 3)
-
-Norme internazionali concernenti l’utilizzazione di cellule
-staminali del sangue
-Quali norme per l’impiego di cellule staminali del sangue sono applicabili le
-seguenti disposizioni:
-
-41
-42
-
-43
-
-1.
-
-norme internazionali concernenti il prelievo, la preparazione e il trapianto di
-cellule staminali ematopoietiche, quarta versione dell’ottobre 200842;
-
-2.
-
-norme internazionali concernenti il prelievo, la preparazione, l’analisi, la
-conservazione, la selezione e la consegna di sangue del cordone ombelicale,
-nella versione del dicembre 200843.
-
-Nuovo testo giusta il n. I cpv. 2 dell’O del DFI del 12 gen. 2010, in vigore dal
-1° feb. 2010 (RU 2010 373).
-Il testo dei «FACT-JACIE International Standards for Cellular Therapy Product
-Collection, Processing, and Administration» può essere ottenuto dietro fattura o visionato
-gratuitamente presso l’Ufficio federale della sanità pubblica, Divisione biomedicina,
-3003 Berna o richiamato dal sito Internet www.bag.admin.ch/transplantation/.
-Il testo dei «NetCord FACT International Standards for Cord Blood Collection, Processing, Testing, Banking, Selection and Release» può essere ottenuto dietro fattura o
-visionato gratuitamente presso l’Ufficio federale della sanità pubblica, Divisione biomedicina, 3003 Berna o richiamato dal sito Internet www.bag.admin.ch/transplantation/.
-
-21
-
-810.211
-
-Medicina e dignità umana
-
-Allegato 544
-(art. 14 cpv. 3, 23 cpv. 2)
-
-Valutazione dell’idoneità alla donazione, esclusione dalla
-donazione, test obbligatori, test da eseguire, requisiti dei test e
-procedura applicabile in caso di esito reattivo del test all’HIV,
-all’HBV e all’HCV
-1
-
-Valutazione dell’idoneità alla donazione
-Nella valutazione dell’idoneità alla donazione secondo l’articolo 23 capoverso 1 dell’ordinanza devono essere inclusi:
-a. l’anamnesi medica e sociale;
-b. lo stato clinico;
-c. l’esame fisico;
-d. l’esame del sangue;
-e. la consultazione della persona donatrice o dei suoi congiunti prossimi in
-merito:
-1. al rischio di un’infezione con il virus HI (HIV), con il virus
-dell’epatite B (HBV) o con il virus dell’epatite C (HCV),
-2. la presenza di segni di altre infezioni sistemiche gravi incurabili o
-di origine sconosciuta o di una malattia prionica.
-
-2
-
-Esclusione dalla donazione
-Sono escluse dalla donazione le persone:
-a. con infezioni sistemiche gravi incurabili o di origine sconosciuta;
-b. con una malattia prionica o che presentano il rischio di essere colpite da
-una tale malattia, il sospetto di un’infezione con il virus della rabbia o
-con un’altra malattia degenerativa del sistema nervoso centrale di origine sconosciuta;
-c. con neoplasie maligne, indipendentemente dalla loro localizzazione, ad
-eccezione di singoli tumori primari del sistema nervoso centrale che
-non danno metastasi, del carcinoma primario basocellulare della cute e
-del carcinoma in situ del collo dell’utero. È possibile prescindere da
-un’esclusione:
-1. nel caso di persone in fase di remissione da almeno cinque anni;
-2. nel caso di donatori di cornea che soffrono di affezioni maligne,
-purché non si tratti di persone affette da retinoblastoma, da neoplasie ematologiche o da tumori maligni del fondo dell’occhio.
-
-44
-
-22
-
-Aggiornato dal n. II cpv. 1 dell’O del 10 set. 2008 (RU 2008 4461) e dal n. I cpv. 1
-dell’O del DFI del 12 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 373).
-
-O sui trapianti
-
-810.211
-
-3
-
-Test obbligatori
-
-3.1
-
-Gli organi, i tessuti, le cellule o la persona che li ha donati sono sottoposti ai
-test disponibili per l’accertamento di agenti patogeni o di loro indicatori,
-secondo lo stato della scienza e della tecnica.
-
-3.2
-
-Il campione di sangue necessario per l’esecuzione dei test è prelevato, se
-possibile, prima di una trasfusione o di una emodiluizione. Se il campione di
-sangue è prelevato successivamente, tale circostanza dev’essere considerata
-nella valutazione dei risultati dei test sierologici.
-
-3.3
-
-Se i test sono eseguiti all’estero, dev’essere dimostrato che essi corrispondono allo stato della scienza e della tecnica.
-
-4
-
-Test da eseguire
-
-4.1
-
-I test dell’HIV 1 e dell’HIV 2, dell’HBV e dell’HCV devono essere eseguiti
-in ogni caso.
-
-4.2
-
-Mediante i test sono determinati:
-a. gli anticorpi contro l’HIV 1 e l’HIV 2 per i donatori di organi, tessuti o
-cellule;
-abis. l’antigene p24 dell’HIV 1 per i donatori di tessuti o cellule, ad
-eccezione delle isole di Langerhans trapiantate direttamente;
-b. il genoma virale HIV 1 mediante una tecnica appropriata di amplificazione degli acidi nucleici per i donatori viventi di organi;
-c. l’antigene di superficie dell’HBV (HBsAg) e gli anticorpi anti-HBc per
-i donatori di organi, tessuti o cellule;
-d. gli anticorpi contro l’HCV per i donatori di organi, tessuti o cellule;
-e. il genoma virale HCV mediante una tecnica appropriata di amplificazione degli acidi nucleici per i donatori di tessuti e cellule, ad eccezione
-delle isole di Langerhans trapiantate direttamente, nonché per i donatori
-viventi di organi.
-
-4.3
-
-Se ha soggiornato in regioni ad alta prevalenza, il donatore deve essere
-sottoposto al test per il virus della leucemia a cellule T dell’uomo (HTLV-1
-e -2).
-
-4.4
-
-Se il trapianto comporta il rischio di un’infezione, devono essere eseguiti i
-test relativi ai seguenti agenti patogeni:
-a. citomegalo virus;
-b. treponema pallidum;
-c. virus di Epstein-Barr;
-d. toxoplasma gondii;
-e. virus herpes-simplex;
-f. virus herpes-zoster.
-
-23
-
-810.211
-
-Medicina e dignità umana
-
-5
-
-Requisiti dei test su tessuti e cellule
-
-5.1
-
-In caso di persone decedute, i campioni necessari per l’esecuzione dei test
-devono essere prelevati prima o immediatamente dopo il prelievo di tessuti o
-cellule.
-
-5.2
-
-In caso di persone viventi, i campioni necessari per l’esecuzione dei test
-devono essere prelevati al momento del prelievo dei tessuti o delle cellule
-oppure al massimo sette giorni prima o dopo lo stesso.
-
-5.2.1
-
-180 giorni dopo il primo prelievo di campioni deve esserne effettuato un
-secondo, da sottoporre a esame sierologico secondo il numero 4.2 lettere a, c
-e d. I tessuti e le cellule possono essere trapiantati soltanto se l’esito del
-secondo test non esclude il trapianto.
-
-5.2.2
-
-Si può rinunciare al secondo test di cui al numero 5.2.1 se:
-a. i genomi virali HIV 1 nonché HBV e HCV sono stati determinati, oltre
-che dai test sierologici, anche mediante una tecnica appropriata di
-amplificazione degli acidi nucleici; o
-b. è applicato un procedimento per eliminare o inattivare gli agenti patogeni, convalidato per i virus in questione.
-
-6
-
-Procedura applicabile in caso di esito reattivo del test all’HIV,
-all’HBV e all’HCV
-
-6.1
-
-In generale
-L’esito dei test è considerato reattivo se, in base allo stato della scienza e
-della tecnica si può concludere la presenza di un’infezione, rispettivamente
-di parametri di infezione. In tal caso possono rendersi necessari la combinazione di diversi test o la condizione di un esito reattivo ripetuto a singoli test.
-
-6.1.1
-
-In caso di esito reattivo del test all’HIV, all’HBV o all’HCV o ad altri agenti
-patogeni, il trapianto è ammesso se, secondo lo stato della scienza e della
-tecnica, sono prese misure atte a ridurre il rischio di un’infezione ed è eseguita all’occorrenza una profilassi dell’infezione o della reinfezione e un
-monitoraggio postoperatorio.
-
-6.1.2
-
-Il ricevente è informato in modo esauriente sul potenziale rischio per la
-salute. Qualora accetti siffatto rischio, ne dà conferma per scritto. Se non è
-possibile in via preliminare, l’informazione ha luogo dopo il trapianto.
-
-6.2
-
-Procedura applicabile agli organi e alle isole di Langerhans in caso di esito
-reattivo dei test
-
-6.2.1
-
-In caso di esito reattivo del test all’HIV, il trapianto di organi e di isole di
-Langerhans è ammesso qualora vi sia anche un esito reattivo dei test all’HIV
-eseguiti sul ricevente.
-
-6.2.2
-
-In caso di esito reattivo del test all’HBV, gli organi e le isole di Langerhans
-possono essere trapiantati se:
-a. il test eseguito sul donatore e sul ricevente ha esito positivo all’antigene
-di superficie del virus dell’HBV (HBsAg);
-
-24
-
-810.211
-
-O sui trapianti
-
-b.
-c.
-
-il donatore è risultato positivo al test per il rilevamento di anticorpi antiHBc; o
-il donatore è risultato positivo al test per il rilevamento di anticorpi antiHBc e per il rilevamento degli antigeni di superficie dell’HBV
-(HBsAg) e il ricevente è risultato positivo al test per il rilevamento di
-antigeni di superficie dell’HBV (HBsAg).
-
-6.2.3
-
-In caso di esito reattivo del test all’HCV, gli organi e le isole di Langerhans
-possono essere trapiantati se:
-a. il donatore deceduto è risultato positivo al test per il rilevamento di
-anticorpi anti-HCV e il ricevente è risultato positivo o negativo al test
-per il rilevamento di anticorpi anti-HCV e sul ricevente sia stata inoltre
-provata la presenza di acido ribonucleico dell’HCV mediante una tecnica appropriata di amplificazione degli acidi nucleici;
-b. il donatore vivente e il ricevente sono risultati positivi o negativi al test
-per il rilevamento di anticorpi anti-HCV e su entrambi sia stata provata
-la presenza di acido ribonucleico dell’HCV mediante una tecnica
-appropriata di amplificazione degli acidi nucleici;
-c. il donatore vivente è risultato positivo al test per il rilevamento di anticorpi anti-HCV e sul donatore vivente non è stata provata la presenza di
-acido ribonucleico dell’HCV mediante una tecnica appropriata di
-amplificazione degli acidi nucleici e il ricevente:
-1. è risultato positivo al test per il rilevamento di anticorpi anti-HCV,
-o
-2. è risultato negativo al test per il rilevamento di anticorpi anti-HCV
-e sia stata provata la presenza di acido ribonucleico dell’HCV
-mediante una tecnica appropriata di amplificazione degli acidi
-nucleici.
-
-6.3
-
-Procedura applicabile ai tessuti e alle cellule in caso di esito reattivo dei test.
-
-6.3.1
-
-In caso di esito reattivo del test all’HIV, possono essere trapiantate cellule
-staminali del sangue nel caso in cui il trapianto può salvare la vita della persona ricevente e se il test ha esito reattivo all’HIV anche sulla stessa.
-
-6.3.2
-
-In caso di esito reattivo del test all’HBV o all’HCV, possono essere trapiantate cellule staminali del sangue se il trapianto può salvare la vita del ricevente.
-
-6.3.3
-
-In caso di esito reattivo del test all’HIV, all’HBV o all’HCV, non possono
-essere trapiantati altri tessuti o cellule fatto salvo il numero 6.3.4.
-
-6.3.4
-
-In caso di esito negativo del test all’antigene di superficie del virus
-dell’HBV (HBsAg) e positivo agli anticorpi anti-HBc, possono essere trapiantati altri tessuti o cellule se sia garantita l’esclusione di un’infezione da
-HBV del donatore.
-
-6.3.5. I numeri 6.3.3 e 6.3.4 non si applicano alle isole di Langerhans.
-
-25
-
-810.211
-
-Medicina e dignità umana
+- a. per gli organi: 9700 franchi;
+- b. per le cellule staminali del sangue: 2150 franchi.
+
+Allegato 4
+
+Allegato 5
+
+(art. 23 cpv. 2)
+
+# Valutazione dell’idoneità alla donazione, esclusione dalla donazione, test obbligatori, test da eseguire, requisiti dei test e procedura applicabile in caso di esito reattivo del test all’HIV, all’HBV e all’HCV
+
+## 1 Valutazione dell’idoneità alla donazione
+
+-
+  Nella valutazione dell’idoneità alla donazione secondo l’articolo 23 capoverso 1 dell’ordinanza devono essere inclusi:
+  - a. l’anamnesi medica e sociale;
+  - b. lo stato clinico;
+  - c. l’esame fisico;
+  - d. l’esame del sangue;
+  - e.
+    la consultazione della persona donatrice o dei suoi congiunti prossimi in merito:
+    - 1. al rischio di un’infezione con il virus HI (HIV), con il virus dell’epatite B (HBV) o con il virus dell’epatite C (HCV),
+    - 2. la presenza di segni di altre infezioni sistemiche gravi incurabili o di origine sconosciuta o di una malattia prionica.
+
+## 2 Esclusione dalla donazione
+
+-
+  Sono escluse dalla donazione le persone:
+  - a. con infezioni sistemiche gravi incurabili o di origine sconosciuta;
+  - b. con una malattia prionica o che presentano il rischio di essere colpite da una tale malattia, il sospetto di un’infezione con il virus della rabbia o con un’altra malattia degenerativa del sistema nervoso centrale di origine sconosciuta;
+  - c.
+    con neoplasie maligne, indipendentemente dalla loro localizzazione, ad eccezione di singoli tumori primari del sistema nervoso centrale che non danno metastasi, del carcinoma primario basocellulare della cute e del carcinoma *in situ* del collo dell’utero. È possibile prescindere da un’esclusione:
+    - 1. nel caso di persone in fase di remissione da almeno cinque anni;
+    - 2. nel caso di donatori di cornea che soffrono di affezioni maligne, purché non si tratti di persone affette da retinoblastoma, da neoplasie ematologiche o da tumori maligni del fondo dell’occhio.
+
+## 3 Test obbligatori
+
+- 3.1 Gli organi, i tessuti, le cellule o la persona che li ha donati sono sottoposti ai test disponibili per l’accertamento di agenti patogeni o di loro indicatori, secondo lo stato della scienza e della tecnica.
+- 3.2 Il campione di sangue necessario per l’esecuzione dei test è prelevato, se possibile, prima di una trasfusione o di una emodiluizione. Se il campione di sangue è prelevato successivamente, tale circostanza dev’essere considerata nella valutazione dei risultati dei test sierologici.
+- 3.3 Se i test sono eseguiti all’estero, dev’essere dimostrato che essi corrispondono allo stato della scienza e della tecnica.
+
+## 4 Test da eseguire
+
+- 4.1 I test dell’HIV 1 e dell’HIV 2, dell’HBV e dell’HCV devono essere eseguiti in ogni caso.
+- 4.2
+  Mediante i test sono determinati:
+  - a. gli anticorpi contro l’HIV 1 e l’HIV 2 per i donatori di organi, tessuti o cellule;
+  - a<sup>bis</sup>. l’antigene p24 dell’HIV 1 per i donatori di tessuti o cellule, ad eccezione delle isole di Langerhans trapiantate direttamente;
+  - b. il genoma virale HIV 1 mediante una tecnica appropriata di amplificazione degli acidi nucleici per i donatori viventi di organi;
+  - c. l’antigene di superficie dell’HBV (HBsAg) e gli anticorpi anti-HBc per i donatori di organi, tessuti o cellule;
+  - d. gli anticorpi contro l’HCV per i donatori di organi, tessuti o cellule;
+  - e.
+    il genoma virale HCV mediante una tecnica appropriata di amplificazione degli acidi nucleici per:
+    - 1. i donatori di tessuti e cellule, ad eccezione delle isole di Langerhans trapiantate direttamente,
+    - 2. i donatori viventi di organi,
+    - 3. i donatori deceduti di organi che presentano un rischio elevato di infezione da HCV.
+- 4.3 Se ha soggiornato in regioni ad alta prevalenza, il donatore deve essere sottoposto al test per il virus della leucemia a cellule T dell’uomo (HTLV-1 e -2).
+- 4.4
+  Se il trapianto comporta il rischio di un’infezione, devono essere eseguiti i test relativi ai seguenti agenti patogeni:
+  - a. citomegalo virus;
+  - b. treponema pallidum;
+  - c. virus di Epstein-Barr;
+  - d. toxoplasma gondii;
+  - e. virus herpes-simplex;
+  - f. virus herpes-zoster.
+
+## 5 Requisiti dei test su tessuti e cellule
+
+- 5.1 In caso di persone decedute, i campioni necessari per l’esecuzione dei test devono essere prelevati prima o immediatamente dopo il prelievo di tessuti o cellule.
+- 5.2 In caso di persone viventi, i campioni necessari per l’esecuzione dei test devono essere prelevati al momento del prelievo dei tessuti o delle cellule oppure al massimo sette giorni prima o dopo lo stesso.
+- 5.2.1 180 giorni dopo il primo prelievo di campioni deve esserne effettuato un secondo, da sottoporre a esame sierologico secondo il numero 4.2 lettere a, c e d. I tessuti e le cellule possono essere trapiantati soltanto se l’esito del secondo test non esclude il trapianto.
+- 5.2.2
+  Si può rinunciare al secondo test di cui al numero 5.2.1 se:
+  - a. i genomi virali HIV 1 nonché HBV e HCV sono stati determinati, oltre che dai test sierologici, anche mediante una tecnica appropriata di amplificazione degli acidi nucleici; o
+  - b. è applicato un procedimento per eliminare o inattivare gli agenti patogeni, convalidato per i virus in questione.
+
+## 6 Procedura applicabile in caso di esito reattivo del test all’HIV, all’HBV e all’HCV
+
+- 6.1 In generale
+- L’esito dei test è considerato reattivo se, in base allo stato della scienza e della tecnica si può concludere la presenza di un’infezione, rispettivamente di parametri di infezione. In tal caso possono rendersi necessari la combinazione di diversi test o la condizione di un esito reattivo ripetuto a singoli test.
+- 6.1.1 In caso di esito reattivo del test all’HIV, all’HBV, all’HCV o ad altri agenti patogeni, il trapianto è ammesso se, secondo lo stato della scienza e della tecnica, sono prese misure atte a ridurre il rischio di un’infezione e sono eseguite la profilassi e la terapia del caso. Dopo il trapianto, i centri di trapianto effettuano almeno due test secondo lo stato della scienza e della tecnica ad adeguata distanza di tempo l’uno dall’altro e comunicano il risultato al servizio nazionale di attribuzione.
+- 6.1.2 Il ricevente è informato in modo esauriente sul potenziale rischio per la salute. Qualora accetti siffatto rischio, ne dà conferma per scritto. Se non è possibile in via preliminare, l’informazione ha luogo dopo il trapianto.
+- 6.2 Procedura applicabile agli organi e alle isole di Langerhans in caso di esito reattivo dei test
+- 6.2.1 In caso di esito reattivo del test all’HIV, il trapianto di organi e di isole di Langerhans è ammesso qualora vi sia anche un esito reattivo dei test all’HIV eseguiti sul ricevente.
+- 6.2.2
+  In caso di esito reattivo del test all’HBV, gli organi e le isole di Langerhans possono essere trapiantati se:
+  - a. il test eseguito sul donatore e sul ricevente ha esito positivo all’antigene di superficie del virus dell’HBV (HBsAg);
+  - b. il donatore è risultato positivo al test per il rilevamento di anticorpi anti-HBc; o
+  - c. il donatore è risultato positivo al test per il rilevamento di anticorpi anti-HBc e per il rilevamento degli antigeni di superficie dell’HBV (HBsAg) e il ricevente è risultato positivo al test per il rilevamento di antigeni di superficie dell’HBV (HBsAg).
+- 6.2.3
+  In caso di esito reattivo del test agli anticorpi anti-HCV e se al momento del prelievo nel donatore non è riscontrabile, mediante una tecnica appropriata di amplificazione degli acidi nucleici, il genoma virale HCV, si applica quanto segue:
+  - a. il fegato può essere trapiantato se la biopsia epatica non rivela alcuna fibrosi significativa e se il ricevente ha confermato per scritto, previa informazione preliminare, di accettare il potenziale rischio per la salute;
+  - b. gli altri organi e le isole di Langerhans possono essere trapiantati se il ricevente ha confermato per scritto, previa informazione preliminare, di accettare il potenziale rischio per la salute.
+- 6.2.4
+  Se mediante una tecnica appropriata di amplificazione degli acidi nucleici è riscontrabile il genoma virale HCV, indipendentemente dal risultato del test agli anticorpi anti-HCV possono essere trapiantati gli organi soltanto in una persona:
+  - a. in cui è stato riscontrato il genoma virale HCV; oppure
+  - b. in cui non è stato riscontrato il genoma virale HCV, ma a cui il trapianto può salvare la vita.
+- 6.3 Procedura applicabile ai tessuti e alle cellule in caso di esito reattivo dei test.
+- 6.3.1 In caso di esito reattivo del test all’HIV, possono essere trapiantate cellule staminali del sangue nel caso in cui il trapianto può salvare la vita della persona ricevente e se il test ha esito reattivo all’HIV anche sulla stessa.
+- 6.3.2 In caso di esito reattivo del test all’HBV o all’HCV, possono essere trapiantate cellule staminali del sangue se il trapianto può salvare la vita del ricevente.
+- 6.3.3 In caso di esito reattivo del test all’HIV, all’HBV o all’HCV, non possono essere trapiantati altri tessuti o cellule fatto salvo il numero 6.3.4.
+- 6.3.4 In caso di esito negativo del test all’antigene di superficie del virus dell’HBV (HBsAg) e positivo agli anticorpi anti-HBc, possono essere trapiantati altri tessuti o cellule se sia garantita l’esclusione di un’infezione da HBV del donatore.
+- 6.3.5. I numeri 6.3.3 e 6.3.4 non si applicano alle isole di Langerhans.
 
 Allegato 6
+
 (art. 16 lett. b e c)
 
-Settori specifici richiesti e requisiti gestionali per il trapianto di
-organi
-1
+# Settori specifici richiesti e requisiti gestionali per il trapianto di organi
 
-Settori specifici richiesti
+## 1 Settori specifici richiesti
 
-1.1
+- 1.1 Trapianto di cuore, fegato, polmoni, reni, intestino tenue, pancreas e isole di Langerhans
+  - a. anestesiologia (esperienza in materia di trapianti e sostegno extracorporeo della circolazione);
+  - b. angiologia;
+  - c. chirurgia dei trapianti;
+  - d. diabetologia (per il trapianto del pancreas e di isole di Langerhans: esperienza in materia di trapianto acuto e isolazione delle isole di Langerhans);
+  - e. immunologia;
+  - f. infettivologia;
+  - g. medicina intensiva;
+  - h. cardiologia (esperienza nel trattamento dell’insufficienza cardiaca grave, del sostegno meccanico della circolazione e in materia di trapianti);
+  - i. nefrologia, dialisi d’urgenza inclusa (per il trapianto di reni: esperienza in materia di trapianto acuto e dialisi d’urgenza);
+  - j. patologia;
+  - k. pneumologia, inclusa la possibilità di broncoscopia d’urgenza (per il trapianto di polmoni: esperienza in materia di trapianto acuto e broncoscopia d’urgenza);
+  - l. psicosomatica, psicologia;
+  - m. radiologia interventiva;
+- 1.2 Trapianto di cuore, polmoni, reni, intestino tenue, pancreas, isole di Langerhans
+  - – gastroenterologia, inclusa l’endoscopia d’urgenza
+- 1.3 Trapianto di fegato
+  - – epatologia (esperienza in materia di trapianto acuto e di endoscopia d’urgenza)
 
-Trapianto di cuore, fegato, polmoni, reni, intestino tenue, pancreas e isole di
-Langerhans
-a. anestesiologia (esperienza in materia di trapianti e sostegno extracorporeo della circolazione);
-b. angiologia;
-c. chirurgia dei trapianti;
-d. diabetologia (per il trapianto del pancreas e di isole di Langerhans:
-esperienza in materia di trapianto acuto e isolazione delle isole di
-Langerhans);
-e. immunologia;
-f. infettivologia;
-g. medicina intensiva;
-h. cardiologia (esperienza nel trattamento dell’insufficienza cardiaca
-grave, del sostegno meccanico della circolazione e in materia di trapianti);
-i. nefrologia, dialisi d’urgenza inclusa (per il trapianto di reni: esperienza
-in materia di trapianto acuto e dialisi d’urgenza);
-j. patologia;
-k. pneumologia, inclusa la possibilità di broncoscopia d’urgenza (per il
-trapianto di polmoni: esperienza in materia di trapianto acuto e broncoscopia d’urgenza);
-l. psicosomatica, psicologia;
-m. radiologia interventiva;
+## 2 Requisiti gestionali
 
-1.2
-
-Trapianto di cuore, polmoni, reni, intestino tenue, pancreas, isole di Langerhans
-– gastroenterologia, inclusa l’endoscopia d’urgenza
-
-1.3
-
-Trapianto di fegato
-– epatologia (esperienza in materia di trapianto acuto e di endoscopia
-d’urgenza)
-
-2
-
-Requisiti gestionali
-
-2.1
-
-Requisiti gestionali che prevedono un esercizio di 24 ore su 24 durante
-365 giorni
-a. pronto soccorso e ricovero d’urgenza;
-b. reparto cure intense;
-
-26
-
-810.211
-
-O sui trapianti
-
-c.
-d.
-e.
-f.
-
-sale operatorie;
-coordinamento dei trapianti;
-laboratorio chimico ed ematologico con determinazione d’urgenza;
-laboratorio di tipizzazione.
-
-2.2
-
-Laboratorio microbiologico.
-
-2.3
-
-Laboratorio di determinazione del tasso di immunosoppressori nel siero.
-
-27
-
-810.211
-
-Medicina e dignità umana
+- 2.1 Requisiti gestionali che prevedono un esercizio di 24 ore su 24 durante 365 giorni
+  - a. pronto soccorso e ricovero d’urgenza;
+  - b. reparto cure intense;
+  - c. sale operatorie;
+  - d. coordinamento dei trapianti;
+  - e. laboratorio chimico ed ematologico con determinazione d’urgenza;
+  - f. laboratorio di tipizzazione.
+- 2.2 Laboratorio microbiologico.
+- 2.3 Laboratorio di determinazione del tasso di immunosoppressori nel siero.
 
 Allegato 7
+
 (art. 55)
 
-Modifica del diritto vigente
-Le seguenti ordinanze sono modificate come segue:
-…45
+# Modifica del diritto vigente
 
-45
+…[^71]
 
-28
-
-Le mod. possono essere consultate alla RU 2007 1961.
+[^1]: RS 810.21
+[^2]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^3]: Abrogato dal n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
+[^4]: Nuovo testo giusta il n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
+[^5]: Nuovo testo giusta il n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
+[^6]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^7]: Nuovo testo giusta il n. I 1 dell’O del 23 mar. 2016 concernente l’esecuzione della legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
+[^8]: Nuovo testo giusta il n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
+[^9]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^10]: Introdotta dal n. I 1 dell’O del 23 mar. 2016 concernente l’esecuzione della legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
+[^11]: Introdotta dal n. I 1 dell’O del 23 mar. 2016 concernente l’esecuzione della legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
+[^12]: RS 810.305
+[^13]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^14]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^15]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^16]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^17]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^18]: RS 221.229.1
+[^19]: RS 832.202
+[^20]: Abrogata dal n. I dell’O del 18 ott. 2017, con effetto dal 15 nov. 2017 (RU 2017 5631).
+[^21]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^22]: RS 172.021
+[^23]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^24]: RS 832.12
+[^25]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^26]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^27]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^28]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^29]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^30]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^31]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^32]: Introdotto dal n. I dell’O del 10 set. 2008 (RU 2008 4461). Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^33]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^34]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^35]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^36]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^37]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^38]: Abrogata dal n. I dell’O del 18 ott. 2017, con effetto dal 15 nov. 2017 (RU 2017 5631).
+[^39]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^40]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^41]: Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
+[^42]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^43]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^44]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^45]: Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
+[^46]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^47]: Nuovo testo giusta il n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
+[^48]: RS 810.305
+[^49]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^50]: Abrogato dal n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
+[^51]: RS 814.912
+[^52]: Nuovo testo giusta il n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
+[^53]: Abrogato dal n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
+[^54]: Abrogato dal n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
+[^55]: RS 235.1
+[^56]: RS 235.11
+[^57]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^58]: RS 812.214.5
+[^59]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^60]: RS 810.212.4
+[^61]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
+[^62]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^63]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^64]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^65]: [RU 1996 2309, 1999 1403, 2001 1508 3294 n. II 10, 2002 82]
+[^66]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^67]: Le tavole di mortalità trasversali per la Svizzera (1900–2150) suddivise per anno, sesso ed età sono consultabili in tedesco e francese all’indirizzo www.ust.admin.ch ˃ Trovare statistiche > Cataloghi e banche dati > Dati > Tema: Nascite e decessi 01.04.
+[^68]: Introdotto dal n. I dell’O del 10 set. 2008 (RU 2008 4461). Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 15 nov. 2017 (RU 2017 5631).
+[^69]: Il testo delle Direttive può essere consultato gratuitamente presso l’UFSP, Divisione biomedicina, 3003 Berna. Può inoltre essere ottenuto presso l’Accademia svizzera delle scienze mediche, Laupenstrasse 7, 3001 Berna o all’indirizzo www.samw.ch > Pubblicazioni > Direttive.
+[^70]: RS 831.10
+[^71]: Le mod. possono essere consultate alla RU 2007 1961.

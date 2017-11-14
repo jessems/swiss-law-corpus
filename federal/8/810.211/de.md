@@ -4,1765 +4,1185 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Verordnung vom 16. März 2007 über die Transplantation von menschlichen Organen, Geweben und Zellen (Transplantationsverordnung)"
 lang: "de"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20160501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20160501-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20171115/de/xml/fedlex-data-admin-ch-eli-cc-2007-280-20171115-de-xml.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Transplantation von menschlichen
-Organen, Geweben und Zellen
-
 810.211
+
+Verordnung <br>über die Transplantation von menschlichen <br>Organen, Geweben und Zellen
 
 (Transplantationsverordnung)
-vom 16. März 2007 (Stand am 1. Mai 2016)
+
+vom 16. März 2007 (Stand am 15. November 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 2 Absatz 3, 8 Absatz 8, 9 Absatz 2, 10 Absatz 3,
-14 Absatz 4, 15, 24 Absatz 2, 25 Absatz 4, 26, 29 Absatz 2, 30 Absatz 3,
-31 Absätze 2 und 3, 36 Absatz 3, 42, 50 Absatz 2, 54, 59 Absatz 6 und 60 Absatz 1
-des Transplantationsgesetzes vom 8. Oktober 20041 (Transplantationsgesetz),
+
+gestützt auf die Artikel 2 Absatz 3, 8 Absatz 8, 9 Absatz 2, 10 Absätze 4 und 8, <br>14 Absatz 4, 15, 15*a* Absatz 4, 24 Absatz 2, 25 Absatz 4, 26, 29 Absatz 2, <br>30 Absatz 3, 31 Absätze 2 und 3, 36 Absatz 3, 42, 50 Absatz 2, 54 Absatz 1, <br>59 Absatz 6 und 60 Absatz 1 des Transplantationsgesetzes vom 8. Oktober 2004[^1] (Transplantationsgesetz),[^2]
+
 verordnet:
 
-1. Kapitel: Gegenstand, Geltungsbereich und Begriffe
-Art. 1
+# 1. Kapitel: Gegenstand, Geltungsbereich und Begriffe
 
-Gegenstand und Geltungsbereich
+###### Art. 1 Gegenstand und Geltungsbereich
 
-1 Diese Verordnung regelt:
+<sup>1</sup>
 
-a.
+Diese Verordnung regelt:
 
-den Umgang mit menschlichen Organen, Geweben und Zellen, namentlich:
-1. die Entnahme bei verstorbenen und bei lebenden Personen,
-2. …2
-3. die Transplantation embryonaler oder fötaler Gewebe oder Zellen;
+- a.
+  den Umgang mit menschlichen Organen, Geweben und Zellen, namentlich:
+  - 1. die Entnahme bei verstorbenen und bei lebenden Personen,
+  - 2. …[^3]
+  - 3. die Transplantation embryonaler oder fötaler Gewebe oder Zellen;
+- b. die Organisations- und Koordinationsaufgaben der Kantone;
+- c. die Aufgaben im Zusammenhang mit der Führung des Stammzellenregisters.
 
-b.
+<sup>2</sup>
 
-die Organisations- und Koordinationsaufgaben der Kantone;
+Für den Umgang mit Organen, Geweben und Zellen zur autogenen Transplantation gelten:
 
-c.
+- a.[^4] die Artikel 2, 19, 26, 37–44, 48, 49 und 56;
+- b.[^5] zusätzlich die Artikel 13, 14 und 15*d*, wenn die Organe, Gewebe und Zellen vor der Übertragung aufbereitet werden.
 
-die Aufgaben im Zusammenhang mit der Führung des Stammzellenregisters.
+<sup>3</sup> Für den Umgang mit Organen, Geweben oder Zellen, die für die Herstellung autogener Transplantatprodukte verwendet werden, gelten die Artikel 2, 48 und 49, für den Umgang mit Organen, Geweben oder Zellen, die für die Herstellung allogener Transplantatprodukte verwendet werden, zusätzlich die Artikel 2–12.[^6]
 
-2 Für den Umgang mit Organen, Geweben und Zellen zur autogenen Transplantation
+###### Art. 2[^7] Begriffe
 
-gelten:
-a.3 die Artikel 2, 19, 26, 37–44, 48, 49 und 56;
-b.4 zusätzlich die Artikel 13, 14 Absätze 2 und 3 sowie 15a, wenn die Organe,
-Gewebe und Zellen vor der Übertragung aufbereitet werden.
-3 Für den Umgang mit Organen, Geweben oder Zellen, die für die Herstellung
+<sup>1</sup>
 
-autogener Transplantatprodukte verwendet werden, gelten die Artikel 2, 48 und 49,
+Im Sinne dieser Verordnung gelten als:
 
-AS 2007 1961
-1
-SR 810.21
-2
-Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche,
-mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
-3
-Fassung gemäss Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche, in
-Kraft seit 1. Jan. 2014 (AS 2013 3407).
-4
-Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4461).
+- a. *Umgang:* jede Tätigkeit mit Organen, Geweben und Zellen, namentlich deren Entnahme, Testung, Aufbereitung, Ein- und Ausfuhr, Lagerung und Transplantation;
+- b.[^8] *Aufbereitung:* jede Tätigkeit mit Organen, Geweben und Zellen, die dazu dient, sie für eine spätere Transplantation bereitzustellen, ohne dass sie in ihren physiologischen Eigenschaften oder in ihren Funktionen verändert werden;
+- c.[^9]
+  *Transplantatprodukte:*
+  - 1.
+    Produkte, die aus menschlichen Organen, Geweben oder Zellen bestehen oder solche enthalten, wobei die Organe, Gewebe oder Zellen:
+    - – substanziell bearbeitet wurden oder
+    - – nicht dazu bestimmt sind, bei der empfangenden Person dieselbe Funktion wie bei der spendenden Person auszuüben,
+  - 2. Produkte, die aus tierischen Organen, Geweben oder Zellen bestehen oder solche enthalten;
+- d.[^10]
+  *substanzielle Bearbeitung:*
+  - 1. die Vermehrung von Zellen über eine Zellkultur,
+  - 2. die genetische Modifikation von Zellen,
+  - 3. die Differenzierung oder Aktivierung von Zellen.
 
-1
+<sup>2</sup> Im Übrigen gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung vom 20. September 2013[^11] über klinische Versuche.
 
-810.211
+# 2. Kapitel: Entnahme von Organen, Geweben oder Zellen bei verstorbenen <br>Personen
 
-Medizin und Menschenwürde
+## 1. Abschnitt: Einbezug der nächsten Angehörigen oder von Vertrauenspersonen <br>in die Entscheidfindung
 
-für den Umgang mit Organen, Geweben oder Zellen, die für die Herstellung allogener Transplantatprodukte verwendet werden, zusätzlich die Artikel 2–12.5
-Art. 26
-
-Begriffe
-
-1 Im Sinne dieser Verordnung gelten als:
-
-a.
-
-Umgang: jede Tätigkeit mit Organen, Geweben und Zellen, namentlich deren Entnahme, Testung, Aufbereitung, Ein- und Ausfuhr, Lagerung und
-Transplantation;
-
-b.
-
-Aufbereitung: jede Tätigkeit mit Organen, Geweben und Zellen, die dazu
-dient, sie für eine spätere Transplantation bereitzustellen, ohne dass sie in ihren physiologischen Eigenschaften oder in ihren Funktionen verändert werden; als Aufbereitung gilt namentlich auch die Kultivierung;
-
-c.7 Transplantatprodukte:
-1. Produkte, die aus menschlichen Organen, Geweben oder Zellen bestehen oder solche enthalten, wobei die Organe, Gewebe oder Zellen:
-– substanziell bearbeitet wurden oder
-– nicht dazu bestimmt sind, bei der empfangenden Person dieselbe
-Funktion wie bei der spendenden Person auszuüben,
-2. Produkte, die aus tierischen Organen, Geweben oder Zellen bestehen
-oder solche enthalten;
-d.8 substanzielle Bearbeitung:
-1. die Vermehrung von Zellen über eine Zellkultur,
-2. die genetische Modifikation von Zellen,
-3. die Differenzierung oder Aktivierung von Zellen.
-2 Im Übrigen gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung vom
-
-20. September 20139 über klinische Versuche.
-
-5
-6
-7
-8
-9
-
-2
-
-Fassung gemäss Ziff. I 1 der V vom 23. März 2016 über den Vollzug der Transplantationsgesetzgebung, in Kraft seit 1. Mai 2016 (AS 2016 1171).
-Fassung gemäss Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche, in
-Kraft seit 1. Jan. 2014 (AS 2013 3407).
-Eingefügt durch Ziff. I 1 der V vom 23. März 2016 über den Vollzug der Transplantationsgesetzgebung, in Kraft seit 1. Mai 2016 (AS 2016 1171).
-Eingefügt durch Ziff. I 1 der V vom 23. März 2016 über den Vollzug der Transplantationsgesetzgebung, in Kraft seit 1. Mai 2016 (AS 2016 1171).
-SR 810.305
-
-Transplantationsverordnung
-
-810.211
-
-2. Kapitel:
-Entnahme von Organen, Geweben oder Zellen bei verstorbenen
-Personen
-1. Abschnitt:
-Einbezug der nächsten Angehörigen oder von Vertrauenspersonen
-in die Entscheidfindung
-Art. 3
-
-Nächste Angehörige
+###### Art. 3 Nächste Angehörige
 
 Nächste Angehörige nach Artikel 8 Absatz 8 des Transplantationsgesetzes sind:
-a.
 
-Ehefrau oder Ehemann, eingetragene Partnerin oder eingetragener Partner,
-Lebenspartnerin oder Lebenspartner;
+- a. Ehefrau oder Ehemann, eingetragene Partnerin oder eingetragener Partner, Lebenspartnerin oder Lebenspartner;
+- b. Kinder, Eltern und Geschwister;
+- c. Grosseltern und Grosskinder;
+- d. andere Personen, die der verstorbenen Person nahestehen.
 
-b.
+###### Art. 4 Fehlen einer dokumentierten Zustimmung oder Ablehnung
 
-Kinder, Eltern und Geschwister;
+<sup>1</sup> Liegt keine dokumentierte Zustimmung oder Ablehnung vor, so muss mindestens eine Person aus dem Kreis der nächsten Angehörigen angefragt werden, ob ihr eine Erklärung der verstorbenen Person zur Spende bekannt ist oder ob sie Personen bezeichnen kann, denen eine solche Erklärung bekannt ist.
 
-c.
+<sup>2</sup> Werden mehrere nächste Angehörige angefragt und sind ihnen unterschiedliche Erklärungen zur Spende bekannt, so gilt die aktuellste.
 
-Grosseltern und Grosskinder;
+<sup>3</sup> Eine Erklärung der verstorbenen Person zur Spende kann auch mitteilen, wer das 16. Altersjahr noch nicht vollendet hat.
 
-d.
+###### Art. 5 Entscheid der nächsten Angehörigen
 
-andere Personen, die der verstorbenen Person nahestehen.
+<sup>1</sup> Zum Entscheid befugt ist, wer mit der verstorbenen Person am engsten verbunden war und das 16. Altersjahr vollendet hat. Die anfragende Person hat dies durch Befragung der nächsten Angehörigen festzustellen.
 
-Art. 4
+<sup>2</sup>
 
-Fehlen einer dokumentierten Zustimmung oder Ablehnung
+Die anfragende Person kann, sofern keine gegenteiligen Anhaltspunkte vorliegen, davon ausgehen, dass die folgenden Personen der Reihe nach mit der verstorbenen Person am engsten verbunden waren, wenn sie mit dieser bis zu deren Tod einen regelmässigen persönlichen Kontakt gepflegt haben:
 
-1 Liegt keine dokumentierte Zustimmung oder Ablehnung vor, so muss mindestens
+- a. Ehefrau oder Ehemann, eingetragene Partnerin oder eingetragener Partner, Lebenspartnerin oder Lebenspartner;
+- b. Kinder;
+- c. Eltern und Geschwister;
+- d. Grosseltern und Grosskinder;
+- e. andere Personen, die der verstorbenen Person nahestehen.
 
-eine Person aus dem Kreis der nächsten Angehörigen angefragt werden, ob ihr eine
-Erklärung der verstorbenen Person zur Spende bekannt ist oder ob sie Personen
-bezeichnen kann, denen eine solche Erklärung bekannt ist.
-2 Werden mehrere nächste Angehörige angefragt und sind ihnen unterschiedliche
+<sup>3</sup>
 
-Erklärungen zur Spende bekannt, so gilt die aktuellste.
-3 Eine Erklärung der verstorbenen Person zur Spende kann auch mitteilen, wer das
+Gibt es mehrere nächste Angehörige nach Absatz 1, so ist die Entnahme zulässig wenn:
 
-16. Altersjahr noch nicht vollendet hat.
-Art. 5
+- a. alle, die innerhalb angemessener Zeit erreichbar sind, ihr zustimmen; und
+- b. von den nicht erreichbaren Angehörigen kein Widerspruch bekannt wird.
 
-Entscheid der nächsten Angehörigen
+###### Art. 6 Vertrauensperson
 
-1 Zum Entscheid befugt ist, wer mit der verstorbenen Person am engsten verbunden
+<sup>1</sup> Wer das 16. Lebensjahr vollendet hat, kann eine Vertrauensperson nach Artikel 8 Absatz 6 des Transplantationsgesetzes bestimmen.
 
-war und das 16. Altersjahr vollendet hat. Die anfragende Person hat dies durch
-Befragung der nächsten Angehörigen festzustellen.
-2 Die anfragende Person kann, sofern keine gegenteiligen Anhaltspunkte vorliegen,
+<sup>2</sup>
 
-davon ausgehen, dass die folgenden Personen der Reihe nach mit der verstorbenen
-Person am engsten verbunden waren, wenn sie mit dieser bis zu deren Tod einen
-regelmässigen persönlichen Kontakt gepflegt haben:
-a.
+Hat die verstorbene Person mehrere Personen ihres Vertrauens bestimmt, so ist die Entnahme zulässig, wenn:
 
-Ehefrau oder Ehemann, eingetragene Partnerin oder eingetragener Partner,
-Lebenspartnerin oder Lebenspartner;
+- a. alle, die innerhalb angemessener Zeit erreichbar sind, ihr zustimmen; und
+- b. von den nicht erreichbaren Vertrauenspersonen kein Widerspruch bekannt wird.
 
-b.
+## 2. Abschnitt: Feststellung des Todes und vorbereitende medizinische Massnahmen
 
-Kinder;
+###### Art. 7[^12] Feststellung des Todes
 
-c.
+Der Tod ist nach den Richtlinien nach Anhang 1 festzustellen.
 
-Eltern und Geschwister;
+###### Art. 8[^13] Dauer der vorbereitenden medizinischen Massnahmen
 
-d.
+Vorbereitende medizinische Massnahmen dürfen nach dem Tod der Patientin oder des Patienten während längstens 72 Stunden durchgeführt werden.
 
-Grosseltern und Grosskinder;
+###### Art. 8a[^14] Unzulässige vorbereitende medizinische Massnahmen
 
-e.
+Die vorbereitenden medizinischen Massnahmen, die nach Artikel 10 Absatz 4 des Transplantationsgesetzes unzulässig sind, sind in den Richtlinien nach Anhang 1 festgelegt.
 
-andere Personen, die der verstorbenen Person nahestehen.
+# 3. Kapitel: Entnahme von Organen, Geweben oder Zellen bei lebenden Personen
 
-3
+###### Art. 9 Information der Lebendspenderin oder des Lebendspenders
 
-810.211
+<sup>1</sup> Ärztinnen oder Ärzte, die Organe, Gewebe oder Zellen entnehmen, müssen die für eine Spende in Frage kommende Person vor der Entnahme in mündlicher und schriftlicher Form umfassend und verständlich informieren.
 
-Medizin und Menschenwürde
+<sup>2</sup>
 
-3 Gibt es mehrere nächste Angehörige nach Absatz 1, so ist die Entnahme zulässig
+Sie informieren die Person namentlich über:
 
-wenn:
-a.
+- a. Zweck und Ablauf der Vorabklärungen und des Eingriffs;
+- b. die Freiwilligkeit und Unentgeltlichkeit der Spende sowie die Strafbarkeit einer Spende gegen Entgelt;
+- c. die Kurz- und Langzeitrisiken für die Gesundheit der Spenderin oder des Spenders;
+- d. die voraussichtliche Dauer des Spitalaufenthalts und das Ausmass der Arbeitsunfähigkeit oder anderer Einschränkungen für die Spenderin oder den Spender;
+- e. die Notwendigkeit, sich als Spenderin oder Spender einer regelmässigen Überprüfung des Gesundheitszustands zu unterziehen;
+- f.[^15] die Pflicht der Lebendspende-Nachsorgestelle, die Nachverfolgung des Gesundheitszustands der Spenderin oder des Spenders sicherzustellen;
+- g. den Versicherungsschutz nach Artikel 11 und den Aufwandersatz nach Artikel 12;
+- h. die Grundzüge der Datenbearbeitung;
+- i. das Recht, die Spende ohne Angabe von Gründen abzulehnen oder die erteilte Zustimmung formlos zu widerrufen;
+- j. die möglichen psychischen Folgen einer Lebendspende und die Möglichkeit einer psychologischen Betreuung;
+- k. die zu erwartenden Vorteile und die möglichen Nachteile sowie allfällige andere Therapiemöglichkeiten für die Empfängerin oder den Empfänger.
 
-alle, die innerhalb angemessener Zeit erreichbar sind, ihr zustimmen; und
+<sup>3</sup> Sie müssen der für eine Spende in Frage kommenden Person eine angemessene Bedenkzeit für den Entscheid einräumen.
 
-b.
+<sup>4</sup> Sie müssen den Ablauf der Information dokumentieren und die Unterlagen während zehn Jahren aufbewahren.
 
-von den nicht erreichbaren Angehörigen kein Widerspruch bekannt wird.
+###### Art. 10 Abklärung betreffend Freiwilligkeit und Unentgeltlichkeit <br>der Lebendspende
 
-Art. 6
+<sup>1</sup> Einer lebenden Person dürfen Organe, Gewebe oder Zellen nur entnommen werden, wenn eine unabhängige und in solchen Abklärungen erfahrene Fachperson sich vergewissert hat, dass die Spende freiwillig und unentgeltlich erfolgt.
 
-Vertrauensperson
+<sup>2</sup> Die Fachperson muss die Abklärung dokumentieren und die Unterlagen getrennt von der Krankengeschichte während zehn Jahren aufbewahren.
 
-1 Wer das 16. Lebensjahr vollendet hat, kann eine Vertrauensperson nach Artikel 8
+<sup>3</sup> Wird die für eine Lebendspende in Frage kommende Person als Spenderin oder als Spender abgelehnt, so hat sie das Recht, eine Zweitmeinung einzuholen.
 
-Absatz 6 des Transplantationsgesetzes bestimmen.
-2 Hat die verstorbene Person mehrere Personen ihres Vertrauens bestimmt, so ist die
+###### Art. 10a[^16] Nachverfolgung des Gesundheitszustands von Lebendspenderinnen und Lebendspendern
 
-Entnahme zulässig, wenn:
-a.
+<sup>1</sup>
 
-alle, die innerhalb angemessener Zeit erreichbar sind, ihr zustimmen; und
+Die Lebendspende-Nachsorgestelle stellt die Nachverfolgung des Gesundheitszustands der Lebendspenderinnen und Lebendspender von Organen und Blut-Stammzellen wie folgt sicher:
 
-b.
+- a. Sie bearbeitet die Daten der Lebendspenderinnen und Lebendspender nach Anhang 2 Ziffern 1, 2 und 3 Buchstaben a und b.
+- b.
+  Sie erhebt namentlich die folgenden Daten zur Nachsorge der Lebendspenderinnen und Lebendspender:
+  - 1. aktuelle berufliche Tätigkeit und Selbsteinschätzung der psychischen und physischen Leistungsfähigkeit vor der Lebendspende von Organen,
+  - 2. gesundheitliche Probleme, berufliche Einschränkungen in Zusammenhang mit der Spende, Medikation, Selbsteinschätzung der Leistungsfähigkeit nach der Spende.
+- c. Sie bietet den Lebendspenderinnen und Lebendspendern in geeigneten Zeitabständen eine Überprüfung des Gesundheitszustands an.
+- d. Sie informiert und berät die Lebendspenderinnen und Lebendspender, insbesondere wenn aufgrund der Untersuchungsergebnisse Massnahmen angezeigt sind.
+- e. Sie wertet die Untersuchungsergebnisse regelmässig aus, veröffentlicht die Auswertung und stellt sie allen Zentren, die Organe oder Blut-Stammzellen für eine Lebendspende entnehmen, in anonymisierter Form zur Verfügung.
+- f. Sie lässt die gesundheitlich relevanten Erkenntnisse aus der Auswertung der Untersuchungsergebnisse in die Information künftiger Lebendspenderinnen und Lebendspender einfliessen.
+- g. Sie führt und veröffentlicht eine Statistik über alle Lebendspenderinnen und Lebendspender in der Schweiz, deren Gesundheitszustand nachverfolgt wird. Die Statistik wird so veröffentlicht, dass jede Identifizierung ausgeschlossen ist.
 
-von den nicht erreichbaren Vertrauenspersonen kein Widerspruch bekannt
-wird.
+<sup>2</sup> Sie arbeitet mit ausländischen und internationalen Nachsorgestellen zusammen. Sie kann die erfassten Daten und die Auswertung der Untersuchungsergebnisse ausländischen und internationalen Nachsorgestellen in anonymisierter Form bekannt geben.
 
-2. Abschnitt:
-Feststellung des Todes und vorbereitende medizinische Massnahmen
-Art. 7
+###### Art. 11 Versicherungsschutz
 
-Feststellung des Todes
+<sup>1</sup> Wer einer lebenden Person Organe, Gewebe oder Zellen entnimmt, muss sicherstellen, dass für diese Person mindestens für die Dauer von 12 Monaten ab der Entnahme ein Versicherungsvertrag nach dem Versicherungsvertragsgesetz vom 2. April 1908[^17] besteht für die Risiken Tod und Invalidität, die als Folge der Entnahme eintreten.
 
-Der Tod ist nach den Richtlinien gemäss Anhang 1 Ziffer 1 festzustellen.
-Art. 8
+<sup>2</sup> Im Todesfall beträgt die Versicherungsleistung 250 000 Franken. Anspruchsberechtigt sind die Hinterbliebenen.
 
-Dauer der vorbereitenden medizinischen Massnahmen
+<sup>3</sup> Für den Invaliditätsfall ist eine Summe von 250 000 Franken zu versichern. Die Versicherungsleistung ist nach den Bestimmungen über die Bemessung der Integritätsentschädigung nach Anhang 3 der Verordnung vom 20. Dezember 1982[^18] über die Unfallversicherung zu berechnen.
 
-Vorbereitende medizinische Massnahmen nach Artikel 10 Absatz 3 des Transplantationsgesetzes dürfen nach dem Tod der Patientin oder des Patienten während längstens 72 Stunden durchgeführt werden.
+###### Art. 12 Aufwandersatz
 
-3. Kapitel:
-Entnahme von Organen, Geweben oder Zellen bei lebenden Personen
-Art. 9
+Als anderer Aufwand, der nach Artikel 14 Absatz 2 Buchstabe b des Transplantationsgesetzes zu ersetzen ist, gelten alle ausgewiesenen Kosten, die der Spenderin oder dem Spender im Zusammenhang mit der Entnahme von Organen, Geweben oder Zellen entstehen, namentlich:
 
-Information der Lebendspenderin oder des Lebendspenders
+- a. Reisekosten;
+- b. die Kosten der Abklärungen betreffend die Eignung als Spenderin oder als Spender;
+- c.[^19] …
+- d. die Kosten für den notwendigen Beizug entgeltlicher Hilfen, namentlich Haushalthilfen oder Hilfen für die Betreuung von Personen.
 
-1 Ärztinnen oder Ärzte, die Organe, Gewebe oder Zellen entnehmen, müssen die für
+###### Art. 12a[^20] Entrichtung der Pauschale für die Nachverfolgung des Gesundheitszustands von Lebendspenderinnen und Lebendspendern
 
-eine Spende in Frage kommende Person vor der Entnahme in mündlicher und
-schriftlicher Form umfassend und verständlich informieren.
-2 Sie informieren die Person namentlich über:
+<sup>1</sup> Die Pauschale nach Artikel 15*a* Absatz 4 Buchstabe a des Transplantationsgesetzes ist in Anhang 3 festgelegt.
 
-4
+<sup>2</sup> Sie ist fällig, sobald die Lebendspende-Nachsorgestelle der gemeinsamen Einrichtung die Lebendspende gemeldet hat. Die gemeinsame Einrichtung fordert die Pauschale beim zuständigen Versicherer ein.
 
-a.
+<sup>3</sup> Bei Streitigkeiten zwischen dem Versicherer und der gemeinsamen Einrichtung über die Entrichtung der Pauschale entscheidet die gemeinsame Einrichtung in der Form einer Verfügung im Sinne von Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^21].
 
-Zweck und Ablauf der Vorabklärungen und des Eingriffs;
+###### Art. 12b[^22] Lebendspende-Nachsorgefonds
 
-b.
+<sup>1</sup>
 
-die Freiwilligkeit und Unentgeltlichkeit der Spende sowie die Strafbarkeit
-einer Spende gegen Entgelt;
+Die gemeinsame Einrichtung informiert das Bundesamt für Gesundheit (BAG):
 
-c.
+- a. rechtzeitig über eine sich abzeichnende Über- oder Unterdeckung des Fonds;
+- b. jeweils bis Ende Juni über den Stand des Fondsvermögens am 31. Dezember des Vorjahrs, die Kosten der Fondsverwaltung im Vorjahr und das Anlageergebnis.
 
-die Kurz- und Langzeitrisiken für die Gesundheit der Spenderin oder des
-Spenders;
+<sup>2</sup> Sie entrichtet der Lebendspende-Nachsorgestelle die Ausschüttung nach Artikel 15*b* Absatz 3 des Transplantationsgesetzes in zwei Tranchen; die erste Tranche wird per 15. Januar entrichtet, die zweite per 15. Juli.
 
-Transplantationsverordnung
+<sup>3</sup> Sie achtet auf die Sicherheit der Anlagen des Fondsvermögens und gewährleistet die erforderliche Liquidität.
 
-810.211
+<sup>4</sup> Sie reicht dem BAG jeweils bis Ende Juni einen Jahresbericht über ihre Tätigkeit ein. Der Bericht ist Teil der Berichterstattung nach Artikel 46 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^23].
 
-d.
+###### Art. 12c[^24] Führung der Lebendspende-Nachsorgestelle
 
-die voraussichtliche Dauer des Spitalaufenthalts und das Ausmass der Arbeitsunfähigkeit oder anderer Einschränkungen für die Spenderin oder den
-Spender;
+<sup>1</sup>
 
-e.
+Die Führung der Lebendspende-Nachsorgestelle wird übertragen an:
 
-die Notwendigkeit, sich als Spenderin oder Spender einer regelmässigen
-Überprüfung des Gesundheitszustands zu unterziehen;
+- a. die Stiftung zur Nachbetreuung von Organ-Lebendspendern: für die Nachverfolgung des Gesundheitszustands der Spenderinnen und Spender von Organen;
+- b. die Blutspende SRK Schweiz AG: für die Nachverfolgung des Gesundheitszustands von Spenderinnen und Spendern von Blut-Stammzellen.
 
-f.
+<sup>2</sup> Das BAG schliesst zu diesem Zweck mit der Stiftung zur Nachbetreuung von Organ-Lebendspendern und der Blutspende SRK Schweiz AG eine in der Regel auf vier Jahre befristete Vereinbarung ab. Diese legt namentlich die zu erbringenden Leistungen und die finanzielle Abgeltung durch den Bund fest.
 
-die Pflicht des Transplantationszentrums, die Nachverfolgung des Gesundheitszustands der Spenderin oder des Spenders sicherzustellen;
+###### Art. 12d[^25] Beitrag des Bundes
 
-g.
+Der Bund entrichtet den Beitrag nach Artikel 15*a* Absatz 3 des Transplantationsgesetzes zugunsten der Lebendspende-Nachsorgestelle jeweils in zwei Tranchen. Der Beitrag kann pauschal geleistet werden.
 
-den Versicherungsschutz nach Artikel 11 und den Aufwandersatz nach Artikel 12;
+###### Art. 12e[^26] Kostenplanung und Abrechnung
 
-h.
+<sup>1</sup> Die Lebendspende-Nachsorgestelle informiert die gemeinsame Einrichtung und das BAG jeweils bis Ende Oktober über die für das Folgejahr zu erwartenden Kosten für die Nachverfolgung des Gesundheitszustands der Lebendspenderinnen und Lebendspender und begründet sie.
 
-die Grundzüge der Datenbearbeitung;
+<sup>2</sup> Sie legt dem BAG und der gemeinsamen Einrichtung jeweils bis Ende März die Abrechnung über die im Vorjahr entstandenen Kosten vor. Allfällige Differenzen aus dem Vorjahr werden jeweils mit der zweiten Tranche nach Artikel 12*b* Absatz 2 beziehungsweise 12*d* ausgeglichen.
 
-i.
+###### Art. 12f[^27] Sonderfälle der Kostentragung
 
-das Recht, die Spende ohne Angabe von Gründen abzulehnen oder die erteilte Zustimmung formlos zu widerrufen;
+<sup>1</sup> Wer einer lebenden Person in der Schweiz ein Organ entnimmt, das für eine Empfängerin oder einen Empfänger bestimmt ist, die oder der bei einem ausländischen Versicherer versichert ist, hat sicherzustellen, dass dieser Versicherer die Kosten für die Nachverfolgung des Gesundheitszustands der Spenderin oder des Spenders dem Lebendspende-Nachsorgefonds im Voraus bezahlt oder dafür eine Kostengutsprache leistet.
 
-j.
+<sup>2</sup> Werden einer lebenden Person in der Schweiz Blut-Stammzellen für eine Empfängerin oder einen Empfänger im Ausland entnommen, so fordert die Lebendspende-Nachsorgestelle die Kosten für die Nachverfolgung des Gesundheitszustands der Spenderin oder des Spenders beim ausländischen Stammzellenregister oder bei der ausländischen Lebendspende-Nachsorgestelle ein und überweist die erhaltenen finanziellen Mittel dem Lebendspende-Nachsorgefonds.
 
-die möglichen psychischen Folgen einer Lebendspende und die Möglichkeit
-einer psychologischen Betreuung;
+<sup>3</sup> Stellt ein anderes Land die Nachverfolgung des Gesundheitszustands der spendenden Person sicher und ist die Empfängerin oder der Empfänger in der Schweiz der obligatorischen Krankenpflegeversicherung unterstellt, so entspricht die Pauschale den von diesem Land für die Nachverfolgung des Gesundheitszustands ausgewiesenen Kosten, höchstens aber dem Betrag für die Pauschale nach Anhang 3.
 
-k.
+<sup>4</sup> Erfolgt eine Überkreuz-Lebendspende zwischen einem inkompatiblen Paar in der Schweiz und einem inkompatiblen Paar im Ausland und stellt eine ausländische Stelle die Nachverfolgung des Gesundheitszustands der Spenderin oder des Spenders des ausländischen Paars sicher, so entrichtet der Versicherer der Schweizer Empfängerin oder des Schweizer Empfängers die Pauschale für die Nachverfolgung des Gesundheitszustands der spendenden Person, die mit dieser Empfängerin oder diesem Empfänger ein inkompatibles Paar bildet.
 
-die zu erwartenden Vorteile und die möglichen Nachteile sowie allfällige
-andere Therapiemöglichkeiten für die Empfängerin oder den Empfänger.
+# 4. Kapitel: Umgang mit Organen, Geweben und Zellen
 
-3 Sie müssen der für eine Spende in Frage kommenden Person eine angemessene
+## 1. Abschnitt: Allgemeine Bestimmungen
 
-Bedenkzeit für den Entscheid einräumen.
-4 Sie müssen den Ablauf der Information dokumentieren und die Unterlagen wäh-
+###### Art. 13[^28] Qualitätssicherung
 
-rend zehn Jahren aufbewahren.
-Art. 10
+<sup>1</sup> Wer mit Organen, Geweben oder Zellen umgeht, muss über ein Qualitätssicherungssystem verfügen, das dem Stand von Wissenschaft und Technik entspricht.
 
-Abklärung betreffend Freiwilligkeit und Unentgeltlichkeit
-der Lebendspende
+<sup>2</sup>
 
-1 Einer lebenden Person dürfen Organe, Gewebe oder Zellen nur entnommen wer-
+Der Stand von Wissenschaft und Technik ergibt sich insbesondere aus:
 
-den, wenn eine unabhängige und in solchen Abklärungen erfahrene Fachperson sich
-vergewissert hat, dass die Spende freiwillig und unentgeltlich erfolgt.
-2 Die Fachperson muss die Abklärung dokumentieren und die Unterlagen getrennt
+- a. nationalen und internationalen Richtlinien;
+- b. Empfehlungen von nationalen und internationalen Fachorganisationen;
+- c. Wegleitungen des BAG.
 
-von der Krankengeschichte während zehn Jahren aufbewahren.
-3 Wird die für eine Lebendspende in Frage kommende Person als Spenderin oder als
+###### Art. 14[^29] Sorgfaltspflicht
 
-Spender abgelehnt, so hat sie das Recht, eine Zweitmeinung einzuholen.
-Art. 11
+<sup>1</sup> Der Umgang mit Organen, Geweben und Zellen muss dem Stand von Wissenschaft und Technik entsprechen.
 
-Versicherungsschutz
+<sup>2</sup>
 
-1 Wer einer lebenden Person Organe, Gewebe oder Zellen entnimmt, muss sicher-
+Der Stand von Wissenschaft und Technik ergibt sich insbesondere aus:
 
-stellen, dass für diese Person mindestens für die Dauer von 12 Monaten ab der
-Entnahme ein Versicherungsvertrag nach dem Versicherungsvertragsgesetz vom
-2. April 190810 besteht für die Risiken Tod und Invalidität, die als Folge der Entnahme eintreten.
-2 Im
+- a. nationalen und internationalen Richtlinien;
+- b. Empfehlungen von nationalen und internationalen Fachorganisationen;
+- c. Wegleitungen des BAG.
 
-Todesfall beträgt die Versicherungsleistung 250 000 Franken. Anspruchsberechtigt sind die Hinterbliebenen.
+## 2. Abschnitt: Meldepflichten[^30]
 
-10
+###### Art. 15[^31] Meldung an das BAG von Transplantationen im Ausland
 
-SR 221.229.1
+<sup>1</sup>
 
-5
+Wurde das Organ im Ausland transplantiert, so meldet die für die medizinische Nachbetreuung zuständige Ärztin oder der für die medizinische Nachbetreuung zuständige Arzt dem BAG innerhalb eines Jahres ab Beginn der Nachbetreuung die folgenden Daten:
 
-810.211
+- a. die Angabe, welches Organ transplantiert wurde und ob es funktioniert;
+- b. das Geburtsjahr, das Geschlecht, die Nationalität, das Wohnsitzland und den Vitalstatus der Empfängerin oder des Empfängers;
+- c. das Geburtsjahr und das Geschlecht der Spenderin oder des Spenders;
+- d. die Angabe, ob das Organ einer lebenden oder einer verstorbenen Person entnommen wurde;
+- e. bei einer Lebendspende: die Beziehung zwischen der Spenderin oder dem Spender und der Empfängerin oder dem Empfänger;
+- f. schwerwiegende Komplikationen, die im ersten Jahr nach der Transplantation aufgetreten sind, namentlich die Infektion mit Krankheitserregern;
+- g. den Monat und das Jahr der Transplantation;
+- h. das Land, in dem die Transplantation vorgenommen wurde;
+- i. die Angabe, ob und wenn ja wann die Empfängerin oder der Empfänger in der Schweiz in die Warteliste aufgenommen wurde.
 
-Medizin und Menschenwürde
+<sup>2</sup> Das BAG wertet die Daten regelmässig aus, veröffentlicht die Auswertung und stellt sie den Transplantationszentren für die Information der Personen auf der Warteliste zur Verfügung.
 
-3 Für den Invaliditätsfall ist eine Summe von 250 000 Franken zu versichern. Die
+<sup>3</sup> Das BAG leitet die Daten in anonymisierter Form regelmässig an das Komitee für Organtransplantationen des Europarats weiter.
 
-Versicherungsleistung ist nach den Bestimmungen über die Bemessung der Integritätsentschädigung nach Anhang 3 der Verordnung vom 20. Dezember 198211 über
-die Unfallversicherung zu berechnen.
-Art. 12
+###### Art. 15a[^32] Meldung von Lebendspenden an das BAG
 
-Aufwandersatz
+<sup>1</sup>
 
-Als anderer Aufwand, der nach Artikel 14 Absatz 2 Buchstabe b des Transplantationsgesetzes zu ersetzen ist, gelten alle ausgewiesenen Kosten, die der Spenderin
-oder dem Spender im Zusammenhang mit der Entnahme von Organen, Geweben
-oder Zellen entstehen, namentlich:
-a.
+Wer einer lebenden Person Organe entnimmt, muss dem BAG die folgenden Daten melden:
 
-Reisekosten;
+- a. die Nationalität der Spenderin oder des Spenders und der Empfängerin oder des Empfängers;
+- b. das Wohnsitzland der Spenderin oder des Spenders und der Empfängerin oder des Empfängers; ist der Wohnsitz in der Schweiz vor weniger als drei Monaten begründet worden, so muss zudem das vorhergehende Wohnsitzland angegeben werden;
+- c. die Beziehung zwischen der Spenderin oder dem Spender und der Empfängerin oder dem Empfänger; bei einer Überkreuz-Lebendspende die Beziehung zwischen der spendenden und der empfangenden Person des inkompatiblen Paars;
+- d. die Angabe, welches Organ wann entnommen wurde;
+- e. die Angabe, ob und wenn ja wann das entnommene Organ transplantiert wurde;
+- f. die Angabe, ob die Spenderin oder der Spender mit der Nachverfolgung des Gesundheitszustands einverstanden ist, und gegebenenfalls den Grund, warum sie oder er nicht einverstanden ist.
+- [tab] <sup>2</sup> Die Meldung muss bis spätestens eine Woche nach der Entnahme erfolgen.
+- [tab] <sup>3</sup> Sie erfolgt durch einen Online-Eintrag in die Datenbank Swiss Organ Allocation System (SOAS).
 
-b.
+###### Art. 15b[^33] Meldung von Lebendspenden an die Lebendspende-Nachsorgestelle und an die gemeinsame Einrichtung
 
-die Kosten der Abklärungen betreffend die Eignung als Spenderin oder als
-Spender;
+<sup>1</sup>
 
-c.
+Wer einer lebenden Person Organe entnimmt, muss den folgenden Stellen die nachstehenden Daten melden:
 
-die Kosten der lebenslangen Nachverfolgung des Gesundheitszustands der
-Spenderin oder des Spenders nach Artikel 16 Buchstabe e Ziffer 2;
+- a. der Lebendspende-Nachsorgestelle: die Daten nach Anhang 2 Ziffern 1.1, 2 und 3 Buchstaben a und b;
+- b. der gemeinsamen Einrichtung: die Daten nach Anhang 2 Ziffer 3 Buchstabe c.
 
-d.
+<sup>2</sup> Wer einer lebenden Person Blut-Stammzellen entnimmt, muss der Lebendspende-Nachsorgestelle die Daten nach Anhang 2 Ziffer 1.2 Buchstaben a–f, h und j sowie Ziffer 2.2 Buchstaben a und c melden.
 
-die Kosten für den notwendigen Beizug entgeltlicher Hilfen, namentlich
-Haushalthilfen oder Hilfen für die Betreuung von Personen.
+<sup>3</sup>
 
-4. Kapitel: Umgang mit Organen, Geweben und Zellen
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 13
+Wer einer Person Blut-Stammzellen transplantiert, muss den folgenden Stellen die nachstehenden Daten melden:
 
-Qualitätssicherung
+- a. der Lebendspende-Nachsorgestelle: die Daten nach Anhang 2 Ziffer 1.2 Buchstaben g und i, Ziffer 2.2 Buchstaben b und d sowie Ziffer 3 Buchstaben a und b;
+- b. der gemeinsamen Einrichtung: die Daten nach Anhang 2 Ziffer 3 Buchstabe c.
 
-Wer mit Organen, Geweben oder Zellen umgeht, muss über ein geeignetes Qualitätssicherungssystem nach Anhang 2 Ziffer 1 verfügen.
-Art. 14
+<sup>4</sup> Kommt es nicht zur Entnahme, sind aber bereits medizinische Massnahmen zur Gewinnung von Blut-Stammzellen eingeleitet worden, die eine Nachverfolgung des Gesundheitszustands der Lebendspenderin oder des Lebendspenders erfordern, so muss diejenige Person die Daten nach Absatz 2 melden, welche die Massnahmen eingeleitet hat. Die Person, die die Transplantation durchführen wollte, meldet die Daten nach Absatz 3.
 
-Internationale Regelungen
+<sup>5</sup> Die Daten werden nur gemeldet, wenn die Spenderin oder der Spender damit einverstanden ist. Der Tod der Spenderin oder des Spenders als Folge der Entnahme muss in jedem Fall gemeldet werden. Die Personendaten sind in diesem Fall vor der Übermittlung zu anonymisieren.
 
-1 Für sämtliche Tätigkeiten vom Zeitpunkt der Entnahme von Organen bis unmittel-
+<sup>6</sup> Die Meldung muss bis spätestens eine Woche nach der Entnahme des Organs oder der Blut-Stammzellen oder der Einleitung der medizinischen Massnahmen erfolgen. Die meldepflichtige Person meldet die Daten nach Anhang 2 Ziffer 1.1 Buchstaben i und j sowie Ziffer 1.2 Buchstaben c und j bis spätestens eine Woche, nachdem sie davon Kenntnis erhalten hat.
 
-bar vor deren Transplantation gelten die Bestimmungen nach Anhang 2 Ziffer 2.
-2 Für sämtliche Tätigkeiten im Zusammenhang mit der Entnahme, der Aufbereitung
+###### Art. 15c[^34] Meldung von Lebendspenden an die gemeinsame Einrichtung
 
-und der Lagerung von Geweben oder Zellen, mit Ausnahme von Blut-Stammzellen,
-gelten die Bestimmungen nach Anhang 2 Ziffer 3 sowie die Regeln der Guten Herstellungspraxis (GMP) nach Anhang 3.
-3 Für den Umgang mit Blut-Stammzellen gelten die Bestimmungen nach Anhang 4;
+Die Lebendspende-Nachsorgestelle meldet der gemeinsamen Einrichtung Lebendspenden umgehend und stellt ihr die Daten nach Anhang 2 Ziffern 2 und 3 Buchstaben a und b zu.
 
-bei reaktivem Testergebnis ist nach Anhang 5 Ziffer 6 vorzugehen.
+###### Art. 15d[^35] Meldung von Tätigkeiten mit Geweben und Zellen an das Schweizerische Heilmittelinstitut
 
-11
+Wer Gewebe oder Zellen zur autogenen Transplantation aufbereiten, weitergeben, lagern, ein- oder ausführen will, muss dies dem Schweizerischen Heilmittelinstitut vorgängig melden.
 
-6
+###### Art. 15e[^36] Summarische Meldung der Entnahme und Transplantation von Organen, Geweben und Zellen an das BAG
 
-SR 832.202
+<sup>1</sup>
 
-Transplantationsverordnung
+Wer Gewebe oder Zellen entnimmt oder transplantiert, muss dies dem BAG bis Ende April des Folgejahres melden und die folgenden Angaben liefern:
 
-810.211
+- a. Art und Anzahl der entnommenen Gewebe;
+- b. Art der entnommenen Zellen und Anzahl der entnommenen Zelleinheiten;
+- c. Anzahl der Spenderinnen und Spender von Geweben und Zellen, aufgeteilt nach Art der entnommenen Gewebe und Zellen;
+- d. Anzahl der bearbeiteten Gewebe und Zelleinheiten, aufgeteilt nach Art der Gewebe und Zellen;
+- e. Anzahl der an andere Institutionen in der Schweiz weitergegebenen Gewebe und Zelleinheiten, aufgeteilt nach Art der Gewebe und Zellen;
+- f. Art und Anzahl der transplantierten Gewebe;
+- g. Art der transplantierten Zellen und Anzahl der transplantierten Zelleinheiten;
+- h. Anzahl der transplantierten Personen, aufgeteilt nach Art der transplantierten Gewebe und Zellen;
+- i. Anzahl der durchgeführten Transplantationen, aufgeteilt nach Art der transplantierten Gewebe und Zellen.
 
-2. Abschnitt: Meldepflichten12
-Art. 15
+<sup>2</sup>
 
-Entnahme von Organen, Geweben und Zellen13
+Wer Organe für die Aufbereitung von Geweben oder Zellen zur Transplantation entnimmt, muss dies dem BAG bis Ende April des Folgejahres melden und die folgenden Angaben liefern:
 
-Die Meldung über die Entnahme von Organen, Geweben oder Zellen beziehungsweise die Transplantation von Geweben oder Zellen muss jeweils bis Ende April für
-das vergangene Kalenderjahr erfolgen und Aufschluss geben über:
-a.
+- a. Art und Anzahl der entnommenen Organe mit Angabe der Art der aufbereiteten Gewebe oder Zellen;
+- b. Anzahl der Spenderinnen und Spendern der Organe, aufgeteilt nach Art der aufbereiteten Gewebe und Zellen.
 
-Art und Anzahl der entnommenen Organe oder Gewebe;
+<sup>3</sup>
 
-b.
+Wer Organe von verstorbenen Spenderinnen und Spendern entnimmt oder transplantiert, die nicht nach den Artikeln 16–23 des Transplantationsgesetzes zugeteilt werden, muss dies dem BAG bis Ende April des Folgejahres melden und die folgenden Angaben liefern:
 
-Art der entnommenen Zellen und Anzahl der Zellentnahmen;
+- a. Art und Anzahl der entnommenen Organe;
+- b. Anzahl der Spenderinnen und Spender, aufgeteilt nach Art der entnommenen Organe;
+- c. Art und Anzahl der transplantierten Organe;
+- d. Anzahl der transplantierten Personen, aufgeteilt nach Art der transplantierten Organe.
 
-c.
+## 3. Abschnitt: Bewilligungspflicht und -voraussetzungen
 
-Art und Anzahl der transplantierten Gewebe;
-
-d.
-
-Art der transplantierten Zellen und Anzahl der Zelltransplantationen.
-
-Art. 15a14
-
-Lagerung von Blut-Stammzellen aus Nabelschnurblut
-zur autogenen Transplantation
-
-Wer Blut-Stammzellen aus Nabelschnurblut zur autogenen Transplantation lagern
-will, muss dies dem Bundesamt für Gesundheit (BAG) vor Beginn der Tätigkeit
-melden.
-
-3. Abschnitt: Bewilligungspflicht und -voraussetzungen
-Art. 16
-
-Transplantation von Organen
+###### Art. 16 Transplantation von Organen
 
 Die Bewilligung für die Transplantation von Organen wird erteilt, wenn:
 
-12
-13
-14
+- a. der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich weisungsbefugt ist und die Verantwortung für die Qualität trägt;
+- b. Personen der erforderlichen Fachbereiche nach Anhang 6 Ziffer 1 sowie medizinisches Personal vorhanden sind;
+- c. die räumliche, apparative und technische Infrastruktur dem jeweiligen Eingriff angepasst ist und dem Stand von Wissenschaft und Technik entspricht (Anhang 6 Ziff. 2);
+- d.[^37] das Qualitätssicherungssystem dem Stand von Wissenschaft und Technik entspricht;
+- e.[^38] …
 
-a.
-
-der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich
-weisungsbefugt ist und die Verantwortung für die Qualität trägt;
-
-b.
-
-Personen der erforderlichen Fachbereiche nach Anhang 6 Ziffer 1 sowie
-medizinisches Personal vorhanden sind;
-
-c.
-
-die räumliche, apparative und technische Infrastruktur dem jeweiligen Eingriff angepasst ist und dem Stand von Wissenschaft und Technik entspricht
-(Anhang 6 Ziff. 2);
-
-d.
-
-das Qualitätssicherungssystem den Anforderungen nach Anhang 2 Ziffer 1
-entspricht;
-
-e.
-
-das Qualitätssicherungssystem zusätzlich die Nachverfolgung des Gesundheitszustands der Lebendspenderinnen und -spender wie folgt sicherstellt:
-
-Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4461).
-Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4461).
-Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4461).
-
-7
-
-810.211
-1.
-2.
-3.
-4.
-5.
-
-Art. 17
-
-Medizin und Menschenwürde
-
-Die vor und nach der Operation erhobenen medizinischen und psychosozialen Daten der Lebendspenderinnen und -spender werden mit deren
-Zustimmung erfasst und dokumentiert.
-Den Lebendspenderinnen und -spendern wird lebenslang in geeigneten
-Zeitabständen eine Überprüfung des Gesundheitszustands angeboten.
-Die Untersuchungsergebnisse werden regelmässig wissenschaftlich
-ausgewertet und allen Transplantationszentren zur Verfügung gestellt.
-Die Lebendspenderinnen und -spender werden informiert und beraten,
-wenn aufgrund der Untersuchungsergebnisse Massnahmen angezeigt
-sind.
-Die gesundheitlich relevanten Erkenntnisse fliessen in die Information
-künftiger Lebendspenderinnen und -spender ein.
-Lagerung von Geweben oder Zellen
+###### Art. 17 Lagerung von Geweben oder Zellen
 
 Die Bewilligung für die Lagerung von Geweben oder Zellen wird erteilt, wenn:
-a.
 
-der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich
-weisungsbefugt ist und die Verantwortung für die Qualität trägt;
+- a. der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich weisungsbefugt ist und die Verantwortung für die Qualität trägt;
+- b.[^39] das Qualitätssicherungssystem dem Stand von Wissenschaft und Technik entspricht.
 
-b.
+###### Art. 18 Ein- und Ausfuhr von Geweben oder Zellen sowie von Organen, <br>die nicht nach den Artikeln 16–23 des Transplantationsgesetzes <br>zugeteilt werden
 
-das Qualitätssicherungssystem den Anforderungen nach Anhang 2 Ziffer 1
-entspricht.
+Die Bewilligung für die Ein- und Ausfuhr von Geweben oder Zellen sowie von Organen, die nicht nach den Artikeln 16–23 des Transplantationsgesetzes zugeteilt werden, wird erteilt, wenn:
 
-Art. 18
+- a. der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich weisungsbefugt ist und die Verantwortung für die Qualität trägt;
+- b.[^40] das Qualitätssicherungssystem dem Stand von Wissenschaft und Technik entspricht.
 
-Ein- und Ausfuhr von Geweben oder Zellen sowie von Organen,
-die nicht nach den Artikeln 16–23 des Transplantationsgesetzes
-zugeteilt werden
+###### Art. 19 Umgang mit gentechnisch veränderten Organen, Geweben <br>oder Zellen
 
-Die Bewilligung für die Ein- und Ausfuhr von Geweben oder Zellen sowie von
-Organen, die nicht nach den Artikeln 16–23 des Transplantationsgesetzes zugeteilt
-werden, wird erteilt, wenn:
-a.
+<sup>1</sup> Wer gentechnisch veränderte Organe, Gewebe oder Zellen im Rahmen einer Standardbehandlung transplantieren oder an Dritte abgeben will, braucht eine Bewilligung des BAG.[^41]
 
-der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich
-weisungsbefugt ist und die Verantwortung für die Qualität trägt;
+<sup>2</sup>
 
-b.
+Die Bewilligung wird erteilt, wenn:
 
-das Qualitätssicherungssystem den Anforderungen nach Anhang 2 Ziffer 1
-entspricht.
+- a. der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich weisungsbefugt ist und die Verantwortung für die Qualität trägt;
+- b. die Qualität und die biologische Sicherheit der gentechnisch veränderten Organe, Gewebe oder Zellen gegenüber der Patientin oder dem Patienten sowie für Mensch, Tier und Umwelt gewährleistet sind;
+- c. das Bundesamt für Umwelt (BAFU) der Standardbehandlung im Hinblick auf den Schutz der Umwelt und den indirekten Schutz des Menschen zugestimmt hat.
 
-Art. 19
+## 4. Abschnitt: Pflichten der Inhaberin oder des Inhabers einer Bewilligung
 
-Umgang mit gentechnisch veränderten Organen, Geweben
-oder Zellen
+###### Art. 20 Pflichten der Transplantationszentren
 
-1 Wer gentechnisch veränderte Organe, Gewebe oder Zellen im Rahmen einer Stan-
+<sup>1</sup> Die Transplantationszentren müssen die Ergebnisse der Transplantationen des vergangenen Kalenderjahrs jeweils bis Ende Juni veröffentlichen und dem BAG zustellen.
 
-dardbehandlung transplantieren oder an Dritte abgeben will, braucht eine Bewilligung des BAG.15
-2 Die Bewilligung wird erteilt, wenn:
+<sup>2</sup>
 
-15
+Die Ergebnisse müssen namentlich beinhalten:
 
-8
+- a.[^42] Art und Anzahl der Erst- und Retransplantationen sowie die Retransplantationsrate;
+- b. die Überlebensrate der Empfängerinnen und Empfänger nach einem, nach sechs und nach zwölf Monaten, danach jährlich;
+- c. die Überlebensrate der Organe nach einem, nach sechs und nach zwölf Monaten, danach jährlich;
+- d.[^43] wichtige Erkenntnisse über die Wirkungen und Nebenwirkungen der immunsuppressiven Therapie;
+- d<sup>bis</sup>.[^44] wichtige Faktoren, die die Überlebensrate der Organe sowie der Empfängerinnen und Empfänger beeinflussen, wie Art der Spende, Gewebemerkmale und Blutgruppe;
+- d<sup>ter</sup>.[^45] Alter und Geschlecht der Spenderinnen und Spender sowie der Empfängerinnen und Empfänger;
+- e. die Anzahl von Patientinnen und Patienten, bei denen nach der Transplantation Krebserkrankungen aufgetreten sind, die Art der Krebserkrankungen und das Zeitintervall ihres Auftretens nach der Transplantation;
+- f. alle weiteren Daten, welche die Transplantationszentren im Rahmen von nationalen und internationalen Studien oder Registern erheben, sowie die dazugehörigen Auswertungen.[^46]
 
-Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4461).
+<sup>3</sup>
 
-Transplantationsverordnung
+Das Eidgenössische Departement des Innern kann:
 
-810.211
+- a. Kriterien für die Aufzeichnung und Auswertung der Transplantationsergebnisse festlegen;
+- b. vorschreiben, dass die Transplantationszentren dem BAG weitere Daten zustellen müssen, wenn diese für die Beurteilung der Qualität der Transplantationen erforderlich sind.
 
-a.
+<sup>4</sup>
 
-der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich
-weisungsbefugt ist und die Verantwortung für die Qualität trägt;
+Stellt ein Transplantationszentrum ein Transplantationsprogramm vorübergehend oder dauernd ein, so muss es:
 
-b.
+- a. unverzüglich die erforderlichen Massnahmen treffen, damit die Transplantationen für Patientinnen und Patienten, die das wünschen, in einem anderen Zentrum vorgenommen werden können;
+- b. die betroffenen Patientinnen und Patienten sowie die Nationale Zuteilungsstelle darüber informieren.
 
-die Qualität und die biologische Sicherheit der gentechnisch veränderten Organe, Gewebe oder Zellen gegenüber der Patientin oder dem Patienten sowie
-für Mensch, Tier und Umwelt gewährleistet sind;
+###### Art. 20a[^47] Abgleich von Daten zwischen dem BAG und den Transplantationszentren
 
-c.
+<sup>1</sup>
 
-das Bundesamt für Umwelt (BAFU) der Standardbehandlung im Hinblick
-auf den Schutz der Umwelt und den indirekten Schutz des Menschen zugestimmt hat.
+Das BAG gibt den Transplantationszentren jährlich die folgenden Daten der im SOAS eingetragenen Spenderinnen und Spender sowie Empfängerinnen und Empfänger bekannt:
 
-4. Abschnitt:
-Pflichten der Inhaberin oder des Inhabers einer Bewilligung
-Art. 20
+- a. im SOAS generierte Erkennungsnummer;
+- b. Geschlecht;
+- c. Alter;
+- d. Blutgruppe;
+- e. Transplantationszentrum;
+- f. Datum der Transplantation;
+- g. die Angabe, ob es sich um eine Lebendspende handelt oder ob die Spende von einer verstorbenen Person stammt;
+- h. Schweregrad der Erkrankung der Empfängerin oder des Empfängers und allfällige frühere Transplantationen.
 
-Pflichten der Transplantationszentren
+<sup>2</sup> Die Transplantationszentren gleichen die Daten ab und melden dem BAG kostenlos unvollständige oder falsche Daten. Das BAG leitet die berichtigten Daten an die Nationale Zuteilungsstelle weiter.
 
-1 Die
+###### Art. 21 Pflichten bei der Lagerung
 
-Transplantationszentren müssen die Ergebnisse der Transplantationen des
-vergangenen Kalenderjahrs jeweils bis Ende Juni veröffentlichen und dem BAG
-zustellen.
+<sup>1</sup> Die Inhaberin oder der Inhaber einer Bewilligung für die Lagerung von Geweben oder Zellen muss geeignete biologische Proben der Spenderinnen und Spender in genügender Menge so aufbewahren, dass sie bis zwei Jahre nach der Transplantation der Gewebe oder Zellen getestet werden können.
 
-2 Die Ergebnisse müssen namentlich beinhalten:
+<sup>2</sup>
 
-a.
+Sie oder er muss dem BAG für das vergangene Kalenderjahr jeweils bis Ende April folgende Daten melden:
 
-Art und Anzahl der erst- und Retransplantationen sowie die Retransplantationsrate;
+- a. Art und Anzahl der gelagerten Gewebe;
+- b. Art der gelagerten Zellen und deren Anzahl in Applikationseinheiten;
+- c. Anzahl der Ein- und Ausgänge der Gewebe und der Zellen in Applikationseinheiten.
 
-b.
+###### Art. 22 Pflichten bei der Ein- und Ausfuhr
 
-die Überlebensrate der Empfängerinnen und Empfänger nach einem, nach
-sechs und nach zwölf Monaten, danach jährlich;
+<sup>1</sup> Die Inhaberin oder der Inhaber einer Bewilligung für die Ein- und Ausfuhr darf Organe, Gewebe oder Zellen nur von einer ausländischen Stelle einführen oder an eine solche ausführen, die nach der Gesetzgebung des Herkunfts- oder des Bestimmungslandes zum Umgang mit Geweben, Zellen oder Organen berechtigt ist.
 
-c.
+<sup>2</sup>
 
-die Überlebensrate der Organe nach einem, nach sechs und nach zwölf Monaten, danach jährlich;
+Sie oder er muss dem BAG für das vergangene Kalenderjahr jeweils bis Ende April folgende Daten melden:
 
-d.
+- a. Art und Anzahl der ein- oder ausgeführten Gewebe oder Organe;
+- b. Art der ein- oder ausgeführten Zellen und deren Anzahl in Applikationseinheiten;
+- c. das Herkunfts- beziehungsweise das Bestimmungsland.
 
-wichtige Erkenntnisse bezüglich der Wirkungen und Nebenwirkungen der
-immunsuppressiven Therapie sowie des Einflusses der Übereinstimmung der
-Gewebemerkmale auf die Organfunktion;
+## 5. Abschnitt: Sorgfaltspflichten
 
-e.
+###### Art. 23 Spendetauglichkeit, Testpflicht und Vorgehen bei reaktivem <br>Testergebnis
 
-die Anzahl von Patientinnen und Patienten, bei denen nach der Transplantation Krebserkrankungen aufgetreten sind, die Art der Krebserkrankungen
-und das Zeitintervall ihres Auftretens nach der Transplantation;
+<sup>1</sup> Die Spendetauglichkeit muss von einer Ärztin oder einem Arzt mit der dafür notwendigen Erfahrung oder von einer für diese Tätigkeit ausgebildeten Person, die unter der Aufsicht einer Ärztin oder eines Arztes steht, beurteilt werden.
 
-f.
+<sup>2</sup> Für die Beurteilung der Spendetauglichkeit, den Ausschluss von der Spende, die Testpflicht, die durchzuführenden Tests, die Testanforderungen bei Geweben oder Zellen sowie das Vorgehen bei reaktivem Testergebnis gelten die Bestimmungen nach Anhang 5.
 
-alle weiteren Daten, welche die Transplantationszentren im Rahmen von nationalen und internationalen Studien oder Registern erheben, sowie die dazugehörigen Auswertungen.16
+###### Art. 24 Mitteilung eines reaktiven Testergebnisses an die spendende Person
 
-3 Das Eidgenössische Departement des Innern kann:
+<sup>1</sup> Ein reaktives Testergebnis darf der spendenden Person erst mitgeteilt werden, wenn es durch geeignete Methoden bestätigt worden ist.
 
-a.
+<sup>2</sup> Die Mitteilung ist mit dem Angebot einer angemessenen Beratung und Betreuung zu verbinden.
 
-16
+<sup>3</sup> Die spendende Person kann auf die Mitteilung eines reaktiven Testergebnisses nur dann verzichten, wenn von ihr kein Infektionsrisiko für andere Personen ausgeht.
 
-Kriterien für die Aufzeichnung und Auswertung der Transplantationsergebnisse festlegen;
+###### Art. 25 Kennzeichnung von gentechnisch veränderten Organen, <br>Geweben oder Zellen
 
-Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4461).
+Organe, Gewebe oder Zellen, die gentechnisch verändert wurden, müssen mit den Worten «gentechnisch verändert» oder «genetisch verändert» gekennzeichnet werden.
 
-9
+# 5. Kapitel:[^48] Klinische Versuche
 
-810.211
-b.
+###### Art. 26
 
-Medizin und Menschenwürde
+Für klinische Versuche der Transplantation menschlicher Organe, Gewebe und Zellen ist die Verordnung vom 20. September 2013[^49] über klinische Versuche anwendbar.
 
-vorschreiben, dass die Transplantationszentren dem BAG weitere Daten zustellen müssen, wenn diese für die Beurteilung der Qualität der Transplantationen erforderlich sind.
+###### Art. 27–33
 
-4 Stellt ein Transplantationszentrum ein Transplantationsprogramm vorübergehend
-
-oder dauernd ein, so muss es:
-a.
-
-unverzüglich die erforderlichen Massnahmen treffen, damit die Transplantationen für Patientinnen und Patienten, die das wünschen, in einem anderen
-Zentrum vorgenommen werden können;
-
-b.
-
-die betroffenen Patientinnen und Patienten sowie die Nationale Zuteilungsstelle darüber informieren.
-
-Art. 21
-
-Pflichten bei der Lagerung
-
-1 Die Inhaberin oder der Inhaber einer Bewilligung für die Lagerung von Geweben
-
-oder Zellen muss geeignete biologische Proben der Spenderinnen und Spender in
-genügender Menge so aufbewahren, dass sie bis zwei Jahre nach der Transplantation
-der Gewebe oder Zellen getestet werden können.
-2 Sie oder er muss dem BAG für das vergangene Kalenderjahr jeweils bis Ende
-
-April folgende Daten melden:
-a.
-
-Art und Anzahl der gelagerten Gewebe;
-
-b.
-
-Art der gelagerten Zellen und deren Anzahl in Applikationseinheiten;
-
-c.
-
-Anzahl der Ein- und Ausgänge der Gewebe und der Zellen in Applikationseinheiten.
-
-Art. 22
-
-Pflichten bei der Ein- und Ausfuhr
-
-1 Die Inhaberin oder der Inhaber einer Bewilligung für die Ein- und Ausfuhr darf
-
-Organe, Gewebe oder Zellen nur von einer ausländischen Stelle einführen oder an
-eine solche ausführen, die nach der Gesetzgebung des Herkunfts- oder des Bestimmungslandes zum Umgang mit Geweben, Zellen oder Organen berechtigt ist.
-2 Sie oder er muss dem BAG für das vergangene Kalenderjahr jeweils bis Ende
-
-April folgende Daten melden:
-
-10
-
-a.
-
-Art und Anzahl der ein- oder ausgeführten Gewebe oder Organe;
-
-b.
-
-Art der ein- oder ausgeführten Zellen und deren Anzahl in Applikationseinheiten;
-
-c.
-
-das Herkunfts- beziehungsweise das Bestimmungsland.
-
-Transplantationsverordnung
-
-810.211
-
-5. Abschnitt: Sorgfaltspflichten
-Art. 23
-
-Spendetauglichkeit, Testpflicht und Vorgehen bei reaktivem
-Testergebnis
-
-1 Die Spendetauglichkeit muss von einer Ärztin oder einem Arzt mit der dafür
-
-notwendigen Erfahrung oder von einer für diese Tätigkeit ausgebildeten Person, die
-unter der Aufsicht einer Ärztin oder eines Arztes steht, beurteilt werden.
-2 Für die Beurteilung der Spendetauglichkeit, den Ausschluss von der Spende, die
-Testpflicht, die durchzuführenden Tests, die Testanforderungen bei Geweben oder
-Zellen sowie das Vorgehen bei reaktivem Testergebnis gelten die Bestimmungen
-nach Anhang 5.
-
-Art. 24
-
-Mitteilung eines reaktiven Testergebnisses an die spendende Person
-
-1 Ein reaktives Testergebnis darf der spendenden Person erst mitgeteilt werden,
-
-wenn es durch geeignete Methoden bestätigt worden ist.
-2 Die Mitteilung ist mit dem Angebot einer angemessenen Beratung und Betreuung
-
-zu verbinden.
-3 Die spendende Person kann auf die Mitteilung eines reaktiven Testergebnisses nur
-
-dann verzichten, wenn von ihr kein Infektionsrisiko für andere Personen ausgeht.
-Art. 25
-
-Kennzeichnung von gentechnisch veränderten Organen,
-Geweben oder Zellen
-
-Organe, Gewebe oder Zellen, die gentechnisch verändert wurden, müssen mit den
-Worten «gentechnisch verändert» oder «genetisch verändert» gekennzeichnet werden.
-
-5. Kapitel:17 Klinische Versuche
-Art. 26
-Für klinische Versuche der Transplantation menschlicher Organe, Gewebe und
-Zellen ist die Verordnung vom 20. September 201318 über klinische Versuche
-anwendbar.
-Art. 27–33
 Aufgehoben
 
-17
-18
+# 6. Kapitel: Umgang mit embryonalen oder fötalen Geweben oder Zellen
 
-Fassung gemäss Anhang 6 Ziff. 1 der V über klinische Versuche vom 20. Sept. 2013, in
-Kraft seit 1. Jan. 2014 (AS 2013 3407).
-SR 810.305
+###### Art. 34 Fachliche und betriebliche Bewilligungsvoraussetzungen
 
-11
+Die Bewilligung für die Transplantation von embryonalen oder fötalen Geweben oder Zellen wird erteilt, wenn:
 
-810.211
+- a. der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich weisungsbefugt ist und die Verantwortung für die Qualität trägt;
+- b.[^50] das Qualitätssicherungssystem dem Stand von Wissenschaft und Technik entspricht.
 
-Medizin und Menschenwürde
+###### Art. 35 Information der Spenderin
 
-6. Kapitel: Umgang mit embryonalen oder fötalen Geweben oder Zellen
-Art. 34
+<sup>1</sup>
 
-Fachliche und betriebliche Bewilligungsvoraussetzungen
+Die Spenderin embryonaler oder fötaler Gewebe oder Zellen, die bei einem Schwangerschaftsabbruch oder einem Spontanabort gewonnen wurden, muss von einer ärztlichen Fachperson umfassend und verständlich informiert werden, namentlich über:
 
-Die Bewilligung für die Transplantation von embryonalen oder fötalen Geweben
-oder Zellen wird erteilt, wenn:
-a.
+- a. den Zweck und die Art der Verwendung der Gewebe oder Zellen;
+- b. diagnostische Untersuchungen, die an ihr zum Schutz der Empfängerin oder des Empfängers vorgenommen werden.
 
-der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich
-weisungsbefugt ist und die Verantwortung für die Qualität trägt;
+<sup>2</sup> Der Spenderin muss für den Entscheid über die Zustimmung eine angemessene Bedenkzeit eingeräumt werden.
 
-b.
+###### Art. 36 Information des betroffenen Paares
 
-das Qualitätssicherungssystem den Anforderungen nach Anhang 2 Ziffer 1
-entspricht.
+<sup>1</sup>
 
-Art. 35
+Das betroffene Paar nach Artikel 40 des Transplantationsgesetzes muss von einer ärztlichen Fachperson umfassend und verständlich informiert werden, namentlich über:
 
-Information der Spenderin
+- a. den Zweck und die Art der Verwendung der Gewebe oder Zellen des überzähligen Embryos;
+- b. diagnostische Untersuchungen, die am betroffenen Paar oder am überzähligen Embryo zum Schutz der Empfängerin oder des Empfängers vorgenommen werden.
 
-1 Die
+<sup>2</sup> Dem betroffenen Paar muss für den Entscheid über die Zustimmung eine angemessene Bedenkzeit eingeräumt werden.
 
-Spenderin embryonaler oder fötaler Gewebe oder Zellen, die bei einem
-Schwangerschaftsabbruch oder einem Spontanabort gewonnen wurden, muss von
-einer ärztlichen Fachperson umfassend und verständlich informiert werden, namentlich über:
-a.
+# 7. Kapitel: Bewilligungsverfahren
 
-den Zweck und die Art der Verwendung der Gewebe oder Zellen;
+###### Art. 37 Gesuch
 
-b.
+<sup>1</sup> Das Gesuch um Erteilung einer Bewilligung ist beim BAG einzureichen.
 
-diagnostische Untersuchungen, die an ihr zum Schutz der Empfängerin oder
-des Empfängers vorgenommen werden.
+<sup>2</sup> …[^51]
 
-2 Der Spenderin muss für den Entscheid über die Zustimmung eine angemessene
+<sup>3</sup>
 
-Bedenkzeit eingeräumt werden.
-Art. 36
+Für die Transplantation gentechnisch veränderter Organe, Gewebe oder Zellen im Rahmen einer Standardbehandlung oder für deren Abgabe an Dritte sind vorzulegen:
 
-Information des betroffenen Paares
+- a. eine wissenschaftliche Dokumentation, welche die Ergebnisse der klinischen und präklinischen Versuche enthält;
+- b. Angaben zu den Risiken der Organe, Gewebe oder Zellen für Mensch, Tier und Umwelt, einschliesslich der im Rahmen der Einschliessungsverordnung vom 25. August 1999[^52] oder in einem ausländischen Verfahren für geschlossene Systeme erstellten Risikoermittlungen;
+- c. eine Bewertung des mit der Transplantation verbundenen Risikos für Mensch, Tier und Umwelt;
+- d. eine Beschreibung der für den Schutz von Mensch, Tier und Umwelt notwendigen Sicherheitsmassnahmen, namentlich zur Verhinderung einer Freisetzung von Mikroorganismen in die Umwelt während und nach der Transplantation, beim Transport, bei der Lagerung und der Entsorgung.[^53]
 
-1 Das betroffene Paar nach Artikel 40 des Transplantationsgesetzes muss von einer
+<sup>4</sup> …[^54]
 
-ärztlichen Fachperson umfassend und verständlich informiert werden, namentlich
-über:
-a.
+<sup>5</sup>
 
-den Zweck und die Art der Verwendung der Gewebe oder Zellen des überzähligen Embryos;
+Für die Transplantation embryonaler oder fötaler Gewebe oder Zellen im Rahmen einer Standardbehandlung sind vorzulegen:
 
-b.
+- a. eine wissenschaftliche Dokumentation, welche die Ergebnisse der klinischen und präklinischen Versuche enthält;
+- b. Unterlagen und Formulare betreffend die Information und die Zustimmung der Spenderin oder des betroffenen Paares.
 
-diagnostische Untersuchungen, die am betroffenen Paar oder am überzähligen Embryo zum Schutz der Empfängerin oder des Empfängers vorgenommen werden.
+###### Art. 38 Wissenschaftliche Beurteilung von Bewilligungsgesuchen
 
-2 Dem betroffenen Paar muss für den Entscheid über die Zustimmung eine angemes-
+<sup>1</sup> Das BAG kann für die wissenschaftliche Beurteilung von Bewilligungsgesuchen unabhängige Expertinnen und Experten oder unabhängige Gremien beiziehen.
 
-sene Bedenkzeit eingeräumt werden.
+<sup>2</sup> Es bringt Gutachten zu Gesuchen betreffend die Bewilligung klinischer Versuche der zuständigen Ethikkommission zur Kenntnis.
 
-7. Kapitel: Bewilligungsverfahren
-Art. 37
+###### Art. 39 Konsultationsverfahren
 
-Gesuch
+<sup>1</sup> Das BAG entscheidet über Gesuche für die Transplantation und die Abgabe an Dritte von gentechnisch veränderten Organen, Geweben oder Zellen, nachdem es die Stellungnahme des BAFU, der Eidgenössischen Fachkommission für biologische Sicherheit (EFBS) und der Eidgenössischen Ethikkommission für die Biotechnologie im Ausserhumanbereich (EKAH) eingeholt hat.
 
-1 Das Gesuch um Erteilung einer Bewilligung ist beim BAG einzureichen.
+<sup>2</sup> Es stellt seinen Entscheid dem BAFU, der EFBS, der EKAH und bei klinischen Versuchen zudem der zuständigen Ethikkommission zu.
 
-12
+###### Art. 40 Inspektion
 
-Transplantationsverordnung
+<sup>1</sup> Das BAG stellt durch eine Inspektion fest, ob die Voraussetzungen für die Erteilung einer Bewilligung erfüllt sind. Es kann auf eine Inspektion verzichten, wenn anderweitig nachgewiesen ist, dass die Bewilligungsvoraussetzungen erfüllt sind.
 
-810.211
+<sup>2</sup> Das BAG kann jederzeit weitere Inspektionen durchführen. Es kann die Kantone oder Dritte mit der Durchführung von Inspektionen beauftragen.
 
-2 …19
-3 Für die Transplantation gentechnisch veränderter Organe, Gewebe oder Zellen im
+###### Art. 41 Sachlicher und zeitlicher Umfang der Bewilligung
 
-Rahmen einer Standardbehandlung oder für deren Abgabe an Dritte sind vorzulegen:
-a.
+<sup>1</sup> Die Bewilligung wird auf die Gesuchstellerin oder den Gesuchsteller ausgestellt; sie ist nicht übertragbar.
 
-eine wissenschaftliche Dokumentation, welche die Ergebnisse der klinischen
-und präklinischen Versuche enthält;
+<sup>2</sup> Sie ist längstens fünf Jahre gültig.
 
-b.
+<sup>3</sup> …[^55]
 
-Angaben zu den Risiken der Organe, Gewebe oder Zellen für Mensch, Tier
-und Umwelt, einschliesslich der im Rahmen der Einschliessungsverordnung
-vom 25. August 199920 oder in einem ausländischen Verfahren für geschlossene Systeme erstellten Risikoermittlungen;
-
-c.
-
-eine Bewertung des mit der Transplantation verbundenen Risikos für
-Mensch, Tier und Umwelt;
-
-d.
-eine Beschreibung der für den Schutz von Mensch, Tier und Umwelt
-notwendigen Sicherheitsmassnahmen, namentlich zur Verhinderung einer Freisetzung von Mikroorganismen in die Umwelt während und nach der Transplantation,
-beim Transport, bei der Lagerung und der Entsorgung.21
-4 …22
-5 Für die Transplantation embryonaler oder fötaler Gewebe oder Zellen im Rahmen
-
-einer Standardbehandlung sind vorzulegen:
-a.
-
-eine wissenschaftliche Dokumentation, welche die Ergebnisse der klinischen
-und präklinischen Versuche enthält;
-
-b.
-
-Unterlagen und Formulare betreffend die Information und die Zustimmung
-der Spenderin oder des betroffenen Paares.
-
-Art. 38
-
-Wissenschaftliche Beurteilung von Bewilligungsgesuchen
-
-1 Das BAG kann für die wissenschaftliche Beurteilung von Bewilligungsgesuchen
-
-unabhängige Expertinnen und Experten oder unabhängige Gremien beiziehen.
-2 Es bringt Gutachten zu Gesuchen betreffend die Bewilligung klinischer Versuche
-
-der zuständigen Ethikkommission zur Kenntnis.
-Art. 39
-
-Konsultationsverfahren
-
-1 Das BAG entscheidet über Gesuche für die Transplantation und die Abgabe an
-
-Dritte von gentechnisch veränderten Organen, Geweben oder Zellen, nachdem es die
-Stellungnahme des BAFU, der Eidgenössischen Fachkommission für biologische
-Sicherheit (EFBS) und der Eidgenössischen Ethikkommission für die Biotechnologie im Ausserhumanbereich (EKAH) eingeholt hat.
-19
-20
-21
-22
-
-Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche,
-mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
-SR 814.912
-Fassung gemäss Anhang 6 Ziff. 1 der V über klinische Versuche vom 20. Sept. 2013, in
-Kraft seit 1. Jan. 2014 (AS 2013 3407).
-Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche,
-mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
-
-13
-
-810.211
-
-Medizin und Menschenwürde
-
-2 Es stellt seinen Entscheid dem BAFU, der EFBS, der EKAH und bei klinischen
-
-Versuchen zudem der zuständigen Ethikkommission zu.
-Art. 40
-
-Inspektion
-
-1 Das BAG stellt durch eine Inspektion fest, ob die Voraussetzungen für die Ertei-
-
-lung einer Bewilligung erfüllt sind. Es kann auf eine Inspektion verzichten, wenn
-anderweitig nachgewiesen ist, dass die Bewilligungsvoraussetzungen erfüllt sind.
-2 Das BAG kann jederzeit weitere Inspektionen durchführen. Es kann die Kantone
-
-oder Dritte mit der Durchführung von Inspektionen beauftragen.
-Art. 41
-
-Sachlicher und zeitlicher Umfang der Bewilligung
-
-1 Die Bewilligung wird auf die Gesuchstellerin oder den Gesuchsteller ausgestellt;
-
-sie ist nicht übertragbar.
-2 Sie ist längstens fünf Jahre gültig.
-3 …23
-
-Art. 42
-
-Sistierung und Entzug
+###### Art. 42 Sistierung und Entzug
 
 Das BAG kann die Bewilligung sistieren oder entziehen, wenn:
-a.
 
-die Voraussetzungen für die Erteilung nicht oder nicht mehr erfüllt sind;
+- a. die Voraussetzungen für die Erteilung nicht oder nicht mehr erfüllt sind;
+- b. die Inhaberin oder der Inhaber der Bewilligung ihre oder seine Pflichten nicht erfüllt;
+- c. neue Informationen hinsichtlich der Unbedenklichkeit oder der wissenschaftlichen Grundlage dies erfordern.
 
-b.
-
-die Inhaberin oder der Inhaber der Bewilligung ihre oder seine Pflichten
-nicht erfüllt;
-
-c.
-
-neue Informationen hinsichtlich der Unbedenklichkeit oder der wissenschaftlichen Grundlage dies erfordern.
-
-Art. 43
-
-Veröffentlichung
+###### Art. 43 Veröffentlichung
 
 Das BAG veröffentlicht:
-a.
 
-einmal jährlich die Inhaberinnen und Inhaber von Bewilligungen mit der
-Umschreibung der bewilligten Tätigkeit;
+- a. einmal jährlich die Inhaberinnen und Inhaber von Bewilligungen mit der Umschreibung der bewilligten Tätigkeit;
+- b. innerhalb von 30 Tagen die Entscheide über Erteilung, Entzug oder Sistierung der Bewilligung und die Mitteilungen betreffend das Erlöschen der Bewilligung.
 
-b.
+###### Art. 44 Technische Vorschriften über das Bewilligungs- und Meldewesen
 
-innerhalb von 30 Tagen die Entscheide über Erteilung, Entzug oder Sistierung der Bewilligung und die Mitteilungen betreffend das Erlöschen der
-Bewilligung.
+Das Eidgenössische Departement des Innern kann technische Vorschriften über das Bewilligungs- und Meldewesen und die Unterlagen erlassen; es berücksichtigt dabei die entsprechenden internationalen Normen.
 
-Art. 44
+# 8. Kapitel: Vollzug
 
-Technische Vorschriften über das Bewilligungs- und Meldewesen
+## 1. Abschnitt: Aufgaben der Kantone und der für die lokale Koordination zuständigen Personen
 
-Das Eidgenössische Departement des Innern kann technische Vorschriften über das
-Bewilligungs- und Meldewesen und die Unterlagen erlassen; es berücksichtigt dabei
-die entsprechenden internationalen Normen.
+###### Art. 45 Definition und Sicherstellung von Prozessen
 
-23
+<sup>1</sup>
 
-14
+Die Kantone sorgen dafür, dass Spitäler mit einer Intensivpflegestation namentlich die folgenden Prozesse definieren und deren Ablauf rund um die Uhr sicherstellen:
 
-Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche,
-mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
+- a. Erkennung und Betreuung möglicher Spenderinnen und Spender von Organen, Geweben oder Zellen sowie Meldung solcher Personen an die für die lokale Koordination zuständige Person;
+- b. Todesfeststellung;
+- c. Information und Betreuung der nächsten Angehörigen, einschliesslich Einholung der Zustimmung.
 
-Transplantationsverordnung
+<sup>2</sup> Sie sorgen dafür, dass Spitäler mit einer Intensivpflegestation die für die lokale Koordination zuständigen Personen der Nationalen Zuteilungsstelle melden.
 
-810.211
+###### Art. 46 Aufgaben in Transplantationszentren
 
-8. Kapitel: Vollzug
-1. Abschnitt:
-Aufgaben der Kantone und der für die lokale Koordination
-zuständigen Personen
-Art. 45
+<sup>1</sup>
 
-Definition und Sicherstellung von Prozessen
+Die für die lokale Koordination zuständige Person muss sicherstellen, dass im betreffenden Transplantationszentrum die folgenden Prozesse korrekt eingeleitet und koordiniert werden:
 
-1 Die Kantone sorgen dafür, dass Spitäler mit einer Intensivpflegestation namentlich
+- a. Meldung von Patientinnen und Patienten, die in die Warteliste aufzunehmen oder daraus zu streichen sind, an die Nationale Zuteilungsstelle;
+- b. Erkennung und Betreuung möglicher Spenderinnen und Spender von Organen, Geweben oder Zellen;
+- c. Todesfeststellung;
+- d. Information und Betreuung der nächsten Angehörigen, einschliesslich Einholung der Zustimmung;
+- e. Meldung von Spenderinnen und Spendern an die Nationale Zuteilungsstelle;
+- f. Meldung von Organtransplantationen an die Nationale Zuteilungsstelle;
+- g. Information von Gewebe- und Zellbanken über Spenderinnen und Spender.
 
-die folgenden Prozesse definieren und deren Ablauf rund um die Uhr sicherstellen:
-a.
+<sup>2</sup> Sie ist zuständig für die Qualitätssicherung und Kontrolle der in Absatz 1 aufgeführten Prozesse.
 
-Erkennung und Betreuung möglicher Spenderinnen und Spender von Organen, Geweben oder Zellen sowie Meldung solcher Personen an die für die
-lokale Koordination zuständige Person;
+<sup>3</sup> Sie arbeitet mit der Nationalen Zuteilungsstelle, anderen Transplantationszentren, den Spitälern sowie mit Gewebe- und Zellbanken zusammen.
 
-b.
+###### Art. 47 Aufgaben in Spitälern
 
-Todesfeststellung;
+<sup>1</sup>
 
-c.
+Die für die lokale Koordination zuständige Person muss sicherstellen, dass im betreffenden Spital die folgenden Prozesse korrekt eingeleitet und koordiniert werden:
 
-Information und Betreuung der nächsten Angehörigen, einschliesslich Einholung der Zustimmung.
+- a. Erkennung und Betreuung möglicher Spenderinnen und Spender von Organen, Geweben oder Zellen;
+- b. Todesfeststellung;
+- c. Information und Betreuung der nächsten Angehörigen, einschliesslich Einholung der Zustimmung;
+- d. Meldung von Spenderinnen und Spendern an die Nationale Zuteilungsstelle;
+- e. Information von Gewebe- und Zellbanken über Spenderinnen und Spender;
+- f. Entnahme.
 
-2 Sie sorgen dafür, dass Spitäler mit einer Intensivpflegestation die für die lokale
+<sup>2</sup> Sie ist zuständig für die Qualitätssicherung und Kontrolle der in Absatz 1 aufgeführten Prozesse.
 
-Koordination zuständigen Personen der Nationalen Zuteilungsstelle melden.
-Art. 46
+<sup>3</sup> Sie arbeitet mit der Nationalen Zuteilungsstelle, den Transplantationszentren sowie mit Gewebe- und Zellbanken zusammen.
 
-Aufgaben in Transplantationszentren
+## 2. Abschnitt: Datenschutz
 
-1 Die für die lokale Koordination zuständige Person muss sicherstellen, dass im
+###### Art. 48 Bearbeiten von Personendaten
 
-betreffenden Transplantationszentrum die folgenden Prozesse korrekt eingeleitet und
-koordiniert werden:
-a.
+<sup>1</sup> Die mit dem Vollzug beauftragten Stellen sind befugt, die Personendaten zu bearbeiten, die sie benötigen, um die ihnen nach dem Transplantationsgesetz übertragenen Aufgaben zu erfüllen.
 
-Meldung von Patientinnen und Patienten, die in die Warteliste aufzunehmen
-oder daraus zu streichen sind, an die Nationale Zuteilungsstelle;
+<sup>2</sup> Sie dürfen Daten, die nicht vertraulich sind, an ausländische Behörden und Institutionen sowie internationale Organisationen weitergeben.
 
-b.
+<sup>3</sup> Alle Datenbearbeitungen sowie die Rechte der Personen, deren Daten bearbeitet werden, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^56] über den Datenschutz.
 
-Erkennung und Betreuung möglicher Spenderinnen und Spender von Organen, Geweben oder Zellen;
+###### Art. 49 Datensicherheit
 
-c.
+Die mit dem Vollzug beauftragten Stellen treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, um die bearbeiteten Personendaten vor Verlust und unbefugter Bearbeitung, Kenntnisnahme oder Entwendung durch Dritte zu schützen. Sie erstellen namentlich die nach der Verordnung vom 14. Juni 1993[^57] zum Bundesgesetz über den Datenschutz notwendigen Bearbeitungsreglemente.
 
-Todesfeststellung;
+## 2a. Abschnitt:[^58] Übertragung von Aufgaben an das Schweizerische Heilmittelinstitut
 
-d.
+###### Art. 49a
 
-Information und Betreuung der nächsten Angehörigen, einschliesslich Einholung der Zustimmung;
+<sup>1</sup> Das Schweizerische Heilmittelinstitut übt die Aufsicht über die Aufbereitung, die Weitergabe, die Lagerung sowie die Ein- oder Ausfuhr von Geweben und Zellen zur autogenen Transplantation aus.
 
-e.
+<sup>2</sup> Die Aufsicht beinhaltet die Kontrolle und die Anordnung von Massnahmen nach den Artikeln 63 und 65 des Transplantationsgesetzes.
 
-Meldung von Spenderinnen und Spendern an die Nationale Zuteilungsstelle;
+<sup>3</sup> Das Schweizerische Heilmittelinstitut erhebt die Gebühren für die Aufsicht nach der Heilmittel-Gebührenverordnung vom 2. Dezember 2011[^59].
 
-f.
+## 2b. Abschnitt:[^60] Register der Lebendspende-Nachsorgestelle
 
-Meldung von Organtransplantationen an die Nationale Zuteilungsstelle;
+###### Art. 49b Zweck und Inhalt des Registers
 
-g.
+<sup>1</sup> Das Register der Lebendspende-Nachsorgestelle dient zur Nachverfolgung des Gesundheitszustands der Spenderinnen und Spender.
 
-Information von Gewebe- und Zellbanken über Spenderinnen und Spender.
+<sup>2</sup>
 
-2 Sie ist zuständig für die Qualitätssicherung und Kontrolle der in Absatz 1 aufge-
+Es enthält Daten zu den Lebendspenderinnen und Lebendspendern, die:
 
-führten Prozesse.
-3 Sie arbeitet mit der Nationalen Zuteilungsstelle, anderen Transplantationszentren,
+- a. nach Artikel 15*b* gemeldet werden;
+- b. von der Lebendspende-Nachsorgestelle im Rahmen der Nachverfolgung des Gesundheitszustands generiert werden.
 
-den Spitälern sowie mit Gewebe- und Zellbanken zusammen.
+<sup>3</sup> Die Lebendspende-Nachsorgestelle kann die medizinischen Daten der Spenderinnen und Spender von Blut-Stammzellen in pseudonymisierter Form im Register der Europäischen Gesellschaft für Blut- und Knochenmarktransplantation bearbeiten.
 
-15
+###### Art. 49c Aufgaben der Lebendspende-Nachsorgestelle
 
-810.211
-Art. 47
+<sup>1</sup> Die Lebendspende-Nachsorgestelle trägt als Inhaberin der Datensammlung die Verantwortung für das Register. Sie ist für die Sicherheit des Registers und die Rechtmässigkeit der Bearbeitung der Personendaten verantwortlich.
 
-Medizin und Menschenwürde
+<sup>2</sup>
 
-Aufgaben in Spitälern
+Sie hat folgende Aufgaben:
 
-1 Die für die lokale Koordination zuständige Person muss sicherstellen, dass im
+- a. Sie stellt die Programmierung, den Betrieb und die Weiterentwicklung des Registers sicher.
+- b. Sie vergibt die Zugriffsberechtigungen und kontrolliert die Zugriffe der Nutzerinnen und Nutzer.
+- c. Sie unterstützt die Nutzerinnen und Nutzer bei der Lösung von Anwendungsproblemen.
+- d. Sie erstellt Statistiken zur Lebendspende von Organen und Blut-Stammzellen.
 
-betreffenden Spital die folgenden Prozesse korrekt eingeleitet und koordiniert werden:
-a.
+###### Art. 49d Eintragung von Daten
 
-Erkennung und Betreuung möglicher Spenderinnen und Spender von Organen, Geweben oder Zellen;
+<sup>1</sup>
 
-b.
+Die folgenden Stellen tragen zur Erfüllung ihrer Aufgaben die nachstehenden Daten zur Lebendspende von Organen online im Register ein:
 
-Todesfeststellung;
+- a. die Transplantationszentren: die Daten nach Anhang 2 Ziffern 1.1, 2 und 3 Buchstaben a und b;
+- b. die Lebendspende-Nachsorgestelle: die Daten zur aktuellen beruflichen Tätigkeit und die Selbsteinschätzung der psychischen und physischen Leistungsfähigkeit vor der Entnahme sowie die Daten, die sie im Rahmen der Nachverfolgung des Gesundheitszustands der Spenderinnen und Spender generiert.
 
-c.
+<sup>2</sup> Die Lebendspende-Nachsorgestelle trägt die Daten zur Lebendspende von Blut-Stammzellen im Register ein.
 
-Information und Betreuung der nächsten Angehörigen, einschliesslich Einholung der Zustimmung;
+###### Art. 49e Einsicht in Daten
 
-d.
+<sup>1</sup>
 
-Meldung von Spenderinnen und Spendern an die Nationale Zuteilungsstelle;
+Die folgenden Stellen können zur Erfüllung ihrer Aufgaben die nachstehenden Daten zur Lebendspende von Organen online im Register einsehen:
 
-e.
+- a.
+  die Transplantationszentren:
+  - 1. die Daten von Spenderinnen und Spendern, die sie selber in das Register eingetragen haben,
+  - 2. die medizinischen Daten von Spenderinnen und Spendern, die zur Nachkontrolle bei ihnen erfasst sind,
+  - 3. die anonymisierten medizinischen Daten aller anderen Spenderinnen und Spender;
+- b. die Lebendspende-Nachsorgestelle: alle Daten;
+- c. die gemeinsame Einrichtung: die Daten nach Anhang 2 Ziffern 2 und 3;
+- d.
+  das BAG:
+  - 1. die anonymisierten Daten aller Spenderinnen und Spender,
+  - 2. die Auswertungen und Statistiken.
 
-Information von Gewebe- und Zellbanken über Spenderinnen und Spender;
+<sup>2</sup> Nur die Lebendspende-Nachsorgestelle hat Einsicht in die Daten zur Lebendspende von Blut-Stammzellen.
 
-f.
+###### Art. 49f Zugriffsberechtigte Personen
 
-Entnahme.
+<sup>1</sup>
 
-2 Sie ist zuständig für die Qualitätssicherung und Kontrolle der in Absatz 1 aufge-
+Online-Zugriff auf die im Register erfassten Daten zur Lebendspende von Organen haben:
 
-führten Prozesse.
-3 Sie arbeitet mit der Nationalen Zuteilungsstelle, den Transplantationszentren sowie
+- a.
+  bei der Lebendspende-Nachsorgestelle:
+  - 1. die Leiterin oder der Leiter,
+  - 2. die administrative Leiterin oder der administrative Leiter,
+  - 3. die Studienkoordinatorin oder der Studienkoordinator,
+  - 4. die medizinische Beraterin oder der medizinische Berater,
+  - 5. die Datenmanagerin oder der Datenmanager;
+- b.
+  in den Transplantationszentren:
+  - 1. die für die lokale Koordination zuständigen Personen,
+  - 2. die für die Organentnahme zuständigen Ärztinnen und Ärzte,
+  - 3. die für die Meldung von Daten über die Lebendspende von Organen zuständigen Personen;
+- c. bei der gemeinsamen Einrichtung: die Mitarbeiterinnen und Mitarbeiter, die den Lebendspende-Nachsorgefonds führen;
+- d. im BAG: die für den Vollzug zuständigen Mitarbeiterinnen und Mitarbeiter der Sektion Transplantation und Fortpflanzungsmedizin.
 
-mit Gewebe- und Zellbanken zusammen.
+<sup>2</sup> Zugriff auf die Daten zur Lebendspende von Blut-Stammzellen haben bei der Lebendspende-Nachsorgestelle: die für die Nachsorge zuständigen Mitarbeiterinnen und Mitarbeiter der Abteilung Swiss Blood Stem Cells.
 
-2. Abschnitt: Datenschutz
-Art. 48
+###### Art. 49g Bekanntgabe von Daten
 
-Bearbeiten von Personendaten
+Sind nach einer Lebendspende aufgrund der Untersuchungsergebnisse Massnahmen angezeigt, so stellt die Lebendspende-Nachsorgestelle der behandelnden Ärztin oder dem behandelnden Arzt die Verlaufsdaten mit einem Therapievorschlag zur Verfügung.
 
-1 Die mit dem Vollzug beauftragten Stellen sind befugt, die Personendaten zu bear-
+###### Art. 49h Auskunfts- und Berichtigungsrecht sowie Bearbeitung der Daten zu Forschungszwecken
 
-beiten, die sie benötigen, um die ihnen nach dem Transplantationsgesetz übertragenen Aufgaben zu erfüllen.
-2 Sie dürfen Daten, die nicht vertraulich sind, an ausländische Behörden und Institu-
+<sup>1</sup> Begehren um Auskunft über Personendaten und um Berichtigung sind an die Lebendspende-Nachsorgestelle zu richten.
 
-tionen sowie internationale Organisationen weitergeben.
-3 Alle Datenbearbeitungen sowie die Rechte der Personen, deren Daten bearbeitet
+<sup>2</sup> Für die Bearbeitung von Daten zu Forschungszwecken gilt Artikel 34*m* der Organzuteilungsverordnung vom 16. März 2007[^61] sinngemäss.
 
-werden, richten sich nach dem Bundesgesetz vom 19. Juni 199224 über den Datenschutz.
-Art. 49
+## 3. Abschnitt: Stammzellenregister
 
-Datensicherheit
+###### Art. 50 Führung des Registers
 
-Die mit dem Vollzug beauftragten Stellen treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, um die bearbeiteten Personendaten vor Verlust und unbefugter Bearbeitung,
-Kenntnisnahme oder Entwendung durch Dritte zu schützen. Sie erstellen namentlich
-die nach der Verordnung vom 14. Juni 199325 zum Bundesgesetz über den Datenschutz notwendigen Bearbeitungsreglemente.
+<sup>1</sup> Die Blutspende SRK Schweiz AG (Blutspende SRK)[^62] wird mit der Führung des Stammzellenregisters nach Artikel 62 des Transplantationsgesetzes beauftragt.
 
-24
-25
+<sup>2</sup> Das BAG schliesst mit der Blutspende SRK zu diesem Zweck eine Vereinbarung ab, die namentlich auch die finanzielle Abgeltung der übertragenen Aufgaben durch den Bund regelt.
 
-16
+###### Art. 51 Aufgaben
 
-SR 235.1
-SR 235.11
+<sup>1</sup> Die Blutspende SRK bearbeitet alle Anfragen aus dem In- und Ausland, mit denen für eine Patientin oder einen Patienten gewebeverträgliche Blut-Stammzellen gesucht werden.
 
-Transplantationsverordnung
+<sup>2</sup> Sie koordiniert die Entnahme, die Gewebetypisierung und die Transplantation von Blut-Stammzellen.[^63]
 
-810.211
+<sup>3</sup> Sie erfüllt ihre Aufgaben nach dem Stand von Wissenschaft und Technik.[^64]
 
-3. Abschnitt: Stammzellenregister
-Art. 50
+###### Art. 52 Meldepflicht
 
-Führung des Registers
+<sup>1</sup> Wer die zur Abklärung der Gewebeübereinstimmung notwendigen Daten bearbeitet, muss diese der Blutspende SRK melden.
 
-1 Die Blutspende SRK Schweiz AG (Blutspende SRK)26 wird mit der Führung des
+<sup>2</sup>
 
-Stammzellenregisters nach Artikel 62 des Transplantationsgesetzes beauftragt.
-2 Das BAG schliesst mit der Blutspende SRK zu diesem Zweck eine Vereinbarung
-ab, die namentlich auch die finanzielle Abgeltung der übertragenen Aufgaben durch
-den Bund regelt.
+Die Meldung erfolgt in pseudonymisierter Form und umfasst namentlich:
 
-Art. 51
+- a. den Code der Spenderinnen und Spender;
+- b. das Geburtsdatum;
+- c. das Geschlecht;
+- d. den Infektionsstatus bezüglich des Zytomegalie-Virus;
+- e. die Gewebemerkmale.
 
-Aufgaben
+# 9. Kapitel: Schlussbestimmungen
 
-1 Die Blutspende SRK bearbeitet alle Anfragen aus dem In- und Ausland, mit denen
+###### Art. 53[^65] Nachführung der Anhänge
 
-für eine Patientin oder einen Patienten gewebeverträgliche Blut-Stammzellen gesucht werden.
-2 Sie koordiniert die Entnahme, Gewebetypisierung und Transplantation von Blut-
+<sup>1</sup> Das Eidgenössische Departement des Innern kann die Anhänge 3 und 6 nachführen. Es berücksichtigt dabei die internationale Entwicklung, die Entwicklung der Technik und der Kosten und die Teuerung.
 
-Stammzellen und stellt die Nachsorge des Gesundheitszustands der Spenderinnen
-und Spender sicher.
-3 Sie erfüllt ihre Aufgaben nach den Richtlinien gemäss Anhang 1 Ziffer 3.
+<sup>2</sup> Es nimmt Nachführungen, die sich als technische Handelshemmnisse auswirken können, im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung vor.
 
-Art. 52
+###### Art. 54 Aufhebung bisherigen Rechts
 
-Meldepflicht
+Die Verordnung vom 26. Juni 1996[^66] über die Kontrolle von Transplantaten wird aufgehoben.
 
-1 Wer die zur Abklärung der Gewebeübereinstimmung notwendigen Daten bearbei-
-
-tet, muss diese der Blutspende SRK melden.2 Die Meldung erfolgt in pseudonymisierter Form und umfasst namentlich:
-a.
-
-den Code der Spenderinnen und Spender;
-
-b.
-
-das Geburtsdatum;
-
-c.
-
-das Geschlecht;
-
-d.
-
-den Infektionsstatus bezüglich des Zytomegalie-Virus;
-
-e.
-
-die Gewebemerkmale.
-
-9. Kapitel: Schlussbestimmungen
-Art. 53
-
-Nachführung der Anhänge
-
-Das Eidgenössische Departement des Innern kann die Anhänge 1–6 entsprechend
-der internationalen oder der technischen Entwicklung nachführen. Es nimmt Nachführungen, die sich als technische Handelshemmnisse auswirken können, im Ein-
-
-26
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
-
-17
-
-810.211
-
-Medizin und Menschenwürde
-
-vernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und
-Forschung27 vor.
-Art. 54
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 26. Juni 199628 über die Kontrolle von Transplantaten wird
-aufgehoben.
-Art. 55
-
-Änderung bisherigen Rechts
+###### Art. 55 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird in Anhang 7 geregelt.
-Art. 56
 
-Übergangsbestimmungen
+###### Art. 56[^67] Übergangsbestimmungen zur Änderung vom 18. Oktober 2017
 
-1 Klinische Versuche der Transplantation von Organen, Geweben oder Zellen, die
+<sup>1</sup> Die Lebendspende-Nachsorgestelle meldet der gemeinsamen Einrichtung bis spätestens 14. Februar 2018 die Lebendspenden, die vor dem Inkrafttreten der Änderung vom 18. Oktober 2017 erfolgt sind. Sie legt der Meldung für Lebendspenden von Organen die Daten nach Artikel 15*c* bei.
 
-vor Inkrafttreten dieser Verordnung begonnen wurden, dürfen bis zur nächsten
-wesentlichen Änderung des Versuchsplans oder bis zum Ablauf der Bewilligung,
-längstens aber bis zum 1. Juli 2012, nach den Bestimmungen der Verordnung vom
-26. Juni 199629 über die Kontrolle von Transplantaten weitergeführt werden.
-2 …30
+<sup>2</sup> Die gemeinsame Einrichtung berechnet für jede Lebendspende eines Organs, die vor dem 1. Januar 2012 erfolgt ist, den Fehlbetrag zur Pauschale nach Artikel 12*a* Absatz 1 unter Berücksichtigung der erwarteten verbleibenden Lebenszeit der Lebendspenderin oder des Lebendspenders und der jährlichen Kosten der Nachsorge und fordert ihn ein. Sie berechnet die erwartete verbleibende Lebenszeit nach den Periodensterbetafeln des Bundesamts für Statistik für die Schweiz (1900–2150)[^68].
 
-Art. 56a31
+<sup>3</sup> Institutionen, die vor dem Inkrafttreten der Änderung vom 18. Oktober 2017 die Nachverfolgung des Gesundheitszustands der Spenderinnen und Spender von Organen oder Blut-Stammzellen sichergestellt haben, überweisen die finanziellen Mittel, die sie von den Versicherern dafür erhalten haben, dem Lebendspende-Nachsorgefonds bis spätestens 14. Februar 2018.
 
-Übergangsbestimmung zur Änderung vom 10. September 2008
+<sup>4</sup>
 
-Wer im Zeitpunkt des Inkrafttretens der Änderung vom 10. September 2008 dieser
-Verordnung Blut-Stammzellen aus Nabelschnurblut zur autogenen Transplantation
-lagert, muss dies dem BAG bis zum 15. April 2009 melden.
-Art. 57
+Sie legen dem Lebendspende-Nachsorgefonds gleichzeitig eine Abrechnung über die erhaltenen finanziellen Mittel und deren Verwendung vor. Die Abrechnung muss folgende Angaben enthalten:
 
-Inkrafttreten
+- a. Anzahl und Höhe der erhaltenen Pauschalen;
+- b. bisher angefallene Kosten für die Vermögensverwaltung und Erträge aus der Anlage dieser Mittel;
+- c. Angaben zu fälligen, aber bisher nicht entrichteten Pauschalen;
+- d. Höhe der bisher verwendeten finanziellen Mittel, inklusive Angabe des jährlichen Durchschnitts des prozentualen Anteils der medizinischen und administrativen Registerführungskosten.
+
+<sup>5</sup> Die gemeinsame Einrichtung überprüft die Abrechnung nach Absatz 4 auf ihre Nachvollziehbarkeit und weist sie gegebenenfalls zur Überarbeitung zurück.
+
+<sup>6</sup> Die jährliche Abgeltung des Bundes reduziert sich jeweils um die für das betreffende Jahr bestimmten Zahlungen für die administrativen Registerkosten, die von den Versicherern mit den Pauschalen vor dem Inkrafttreten der Änderung vom 18. Oktober 2017 geleistet wurden.
+
+<sup>7</sup> Die gemeinsame Einrichtung entrichtet der Lebendspende-Nachsorgestelle die für das betreffende Jahr bestimmten Zahlungen der Versicherer nach Absatz 6 für die administrativen Registerkosten.
+
+###### Art. 56a[^69]
+
+###### Art. 57 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-27
+Anhang 1
 
-28
-29
-30
-31
+(Art. 7 und 8*a*)
 
-18
+# Richtlinien
 
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[AS 1996 2309, 1999 1403, 2001 1508 3294 Ziff. II 10, 2002 82]
-[AS 1996 2309, 1999 1403, 2001 1508 3294 Ziff. II 10, 2002 82]
-Aufgehoben durch Ziff. I der V vom 10. Sept. 2008, mit Wirkung seit 15. Okt. 2008
-(AS 2008 4461).
-Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4461).
+Ziffer II. 3. sowie Ziffer III. C–H der Medizinisch-ethischen Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften zur Feststellung des Todes im Hinblick auf Organtransplantationen und Vorbereitung der Organentnahme in der Fassung vom 16. Mai 2017[^70].
 
-Transplantationsverordnung
+Anhang 2
 
-810.211
-Anhang 132
-(Art. 7, 27, 29 Abs. 1 Bst. a und 51 Abs. 3)
+(Art. 10*a*Abs. 1 Bst. a, 15*b* Abs. 1–3 und 6, 15*c*)
 
-Richtlinien
-1.
+# Meldung von Lebendspenden von Organen und <br>Blut-Stammzellen an die Lebendspende-Nachsorgestelle <br>und an die gemeinsame Einrichtung
 
-Ziffer II 1 und 2 sowie Ziffer III A–C der Medizinisch-ethischen Richtlinien
-der Schweizerischen Akademie der Medizinischen Wissenschaften zur Feststellung des Todes mit Bezug auf Organtransplantationen in der Fassung
-vom 24. Mai 201133.
+## 1 Meldungen an die Lebendspende-Nachsorgestelle
 
-2.
+Der Lebendspende-Nachsorgestelle müssen folgende Daten gemeldet werden:
 
-…
+### 1.1
 
-3.
+bei der Spende von Organen:
 
-Richtlinien der World Marrow Donor Association in der Fassung vom
-1. November 200834.
+- a. Name, Vorname, Adresse, Telefonnummer, E-Mail-Adresse und Korrespondenzsprache der Spenderin oder des Spenders,
+- b. medizinische und physiologische Daten der Spenderin oder des Spenders vor der Entnahme, wie Gewicht, Blutdruck, Medikation oder gesundheitliche Einschränkungen,
+- c. Kopie der schriftlichen Erklärung der Spenderin oder des Spenders, dass sie oder er mit der Nachverfolgung des Gesundheitszustands und der Meldung der Daten einverstanden ist,
+- d. Entnahmezentrum,
+- e. entnommenes Organ und Angabe, ob es transplantiert wurde,
+- f. SOAS-Erkennungsnummer der Empfängerin oder des Empfängers,
+- g. Beziehung zwischen der spendenden und der empfangenden Person,
+- h. bei Spenden zugunsten einer bestimmten Person, wenn die Spenderin oder der Spender im Ausland lebt: Adresse, Telefonnummer, E-Mail-Adresse der Empfängerin oder des Empfängers,
+- i. Daten zu Frühkomplikationen,
+- j. Tod der Spenderin oder des Spenders als Folge der Entnahme.
 
-32
+### 1.2
 
-Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 12. Jan. 2010 (AS 2010 373),
-Ziff. I der V des EDI vom 15. Aug. 2011 (AS 2011 3797) und Anhang 6 Ziff. 1 der V
-vom 20. Sept. 2013 über klinische Versuche, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
-Der Text der Richtlinien kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
-3003 Bern kostenlos eingesehen werden. Er kann bei der Schweizerischen Akademie der
-Medizinischen Wissenschaften, Petersplatz 13, 4051 Basel bezogen oder unter der Internetadresse www.samw.ch > Ethik > Richtlinien abgerufen werden.
-Der Text der Richtlinien kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
-3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
+bei der Spende von Blut-Stammzellen:
 
-33
+- a. Name, Vorname, Geburtsdatum, Geschlecht, Adresse, Telefonnummer, E‑Mail-Adresse und Korrespondenzsprache der Spenderin oder des Spenders,
+- b. medizinische Auswertung des Gesundheitszustands der Spenderin oder des Spenders vor der Entnahme,
+- c. medizinische Daten im Zusammenhang mit der Entnahme, namentlich zu Komplikationen,
+- d. die Angabe, wie viele Male der Spenderin oder dem Spender bisher Blut-Stammzellen entnommen wurden,
+- e. Art der entnommenen Zellen,
+- f. Beginn des Verfahrens zur Entnahme der Blut-Stammzellen,
+- g. Angabe, ob die Blut-Stammzellen transplantiert wurden,
+- h. Kopie der schriftlichen Erklärung der Spenderin oder des Spenders, dass sie oder er mit der Nachverfolgung des Gesundheitszustands und der Meldung der Daten einverstanden ist,
+- i. Erkennungsnummer der Empfängerin oder des Empfängers,
+- j. Tod der Spenderin oder des Spenders als Folge der Entnahme.
 
-34
+## 2 Meldungen an die Lebendspende-Nachsorgestelle und die gemeinsame Einrichtung
 
-19
+Der Lebendspende-Nachsorgestelle und der gemeinsamen Einrichtung müssen folgende Daten gemeldet werden:
 
-810.211
+### 2.1
 
-Medizin und Menschenwürde
+bei der Spende von Organen:
 
-Anhang 235
-(Art. 13, 14 Abs. 1 und 2, 16 Bst. d, 17 Bst. b, 18 Bst. b und 34 Bst. b)
+- a. Geburtsdatum der Spenderin oder des Spenders;
+- b. Geschlecht der Spenderin oder des Spenders.
 
-Internationale Regeln zur Sicherheit und Qualitätssicherung
-beim Umgang mit Organen, Geweben und Zellen
-Der Ratgeber des Europarates über die Sicherheit und die Qualitätssicherung von
-Organen, Geweben und Zellen in der Fassung von 200936 ist wie folgt anwendbar:
+### 2.2
 
-35
-36
+bei der Spende von Organen und Blut-Stammzellen:
 
-20
+- a. Erkennungsnummer der Spenderin oder des Spenders;
+- b. Name, Vorname, Geburtsdatum und Geschlecht der Empfängerin oder des Empfängers;
+- c. Datum der Entnahme;
+- d. Datum der Transplantation.
 
-1.
+## 3 Meldungen an die gemeinsame Einrichtung
 
-auf die Qualitätssicherung nach Artikel 13 die Bestimmungen des 2. Kapitels;
+Der gemeinsamen Einrichtung müssen folgende Angaben zur Versicherung gemeldet werden:
 
-2.
+- a. bei Zuständigkeit der Krankenversicherung: Name des Krankenversicherers, Nummer der europäischen Krankenversicherungskarte oder Nummer der Versichertenkarte der Empfängerin oder des Empfängers für die obligatorische Krankenpflegeversicherung;
+- b. bei Zuständigkeit der Unfallversicherung: Name des Unfallversicherers, Schadennummer und Arbeitgeber;
+- c. bei Zuständigkeit der Invalidenversicherung: Versichertennummer nach Artikel 50*c*des Bundesgesetzes vom 20. Dezember 1946[^71] über die Alters- und Hinterlassenenversicherung.
 
-auf die Entnahme von Organen bis unmittelbar vor deren Transplantation die
-Bestimmungen des 4. Kapitels;
+Anhang 3
 
-3.
+(Art. 12*a*Abs. 1 und 12*f* Abs. 3)
 
-auf die Entnahme, Aufbereitung und Lagerung von Geweben und Zellen,
-mit Ausnahme von Blut-Stammzellen, die Bestimmungen des 5. (mit Ausnahme von Ziff. 7) und des 6. Kapitels.
+# Pauschale für die Nachverfolgung des Gesundheitszustands von Lebendspenderinnen und Lebendspendern
 
-Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 12. Jan. 2010, in Kraft seit
-1. Febr. 2010 (AS 2010 373).
-Der Text des Ratgebers («Guide sur la sécurité et l’assurance de qualité des organes,
-tissus et cellules», 3e édition et addendum 2009) kann beim Bundesamt für Gesundheit,
-Abteilung Biomedizin, 3003 Bern kostenlos eingesehen oder gegen Verrechnung in französischer oder englischer Sprache bezogen werden.
+Die Pauschale nach Artikel 15*a* Absatz 2 des Transplantationsgesetzes für die Nachverfolgung des Gesundheitszustands von Lebendspenderinnen und Lebendspendern beträgt (Mehrwertsteuer berücksichtigt):
 
-Transplantationsverordnung
+- a. für Organe: 9700 Franken;
+- b. für Blut-Stammzellen: 2150 Franken.
+- [tab]
+
+Anhang 4
 
-810.211
-Anhang 337
-(Art. 14 Abs. 2)
+Anhang 5
 
-Internationale Regeln der Guten Herstellungspraxis
-Als Regeln der Guten Herstellungspraxis (Good Manufacturing Practice; GMP) sind
-folgende Bestimmungen anwendbar:
+(Art. 23 Abs. 2)
 
-37
-38
+# Beurteilung der Spendetauglichkeit, Ausschluss von der Spende, Testpflicht, durchzuführende Tests, Testanforderungen und Vorgehen bei reaktivem Testergebnis auf HIV, HBV und HCV
 
-39
+## 1 Beurteilung der Spendetauglichkeit
 
-40
+-
+  In die Beurteilung der Spendetauglichkeit nach Artikel 23 Absatz 1 sind einzubeziehen:
+  - a. die medizinische und soziale Anamnese;
+  - b. der klinische Status;
+  - c. die physische Untersuchung;
+  - d. die Blutuntersuchung;
+  - e.
+    die Befragung der spendenden Person oder ihrer nächsten Angehörigen hinsichtlich:
+    - 1. des Risikos einer Infektion mit dem HI-Virus (HIV), dem Hepatitis-B-Virus (HBV) oder dem Hepatitis-C-Virus (HCV),
+    - 2. des Vorhandenseins von Anzeichen anderer schwerer systemischer Infektionen, die nicht behandelbar oder unbekannten Ursprungs sind, oder von Anzeichen einer Prionenerkrankung.
+
+## 2 Ausschluss von der Spende
+
+-
+  Von der Spende auszuschliessen sind Personen:
+  - a. mit schweren systemischen Infektionen, die nicht behandelbar oder unbekannten Ursprungs sind;
+  - b. mit einer Prionenerkrankung, dem Risiko für eine solche Erkrankung, dem Verdacht auf eine Infektion mit dem Tollwutvirus oder mit einer anderen degenerativen Erkrankung des zentralen Nervensystems unbekannten Ursprungs;
+  - c.
+    mit bösartigen Neoplasien jeder Lokalisation, mit Ausnahme von einzelnen primären nicht metastasierenden Tumoren des Zentralnervensystems, des primären Basalzellkarzinoms der Haut und des *Carcinoma in situ* des Gebärmutterhalses; vom Ausschluss kann abgesehen werden bei Personen:
+    - 1. die seit mindestens fünf Jahren tumorfrei sind;
+    - 2. mit malignen Erkrankungen für Augenhornhautspenden, jedoch mit Ausnahme von Personen mit Retinoblastom, hämatologischen Neoplasien oder malignen Tumoren des Augenhintergrunds.
+
+## 3 Testpflicht
+
+- 3.1 Organe, Gewebe, Zellen oder die Person, die sie gespendet hat, sind nach dem Stand von Wissenschaft und Technik mit den verfügbaren Tests auf Krankheitserreger oder Hinweise auf solche zu testen.
+- 3.2 Die Blutprobe zur Durchführung der Tests muss wenn möglich vor einer Transfusion oder Hämodilution entnommen werden. Wurde die Blutprobe nachträglich entnommen, so muss dies bei der Beurteilung der Ergebnisse der serologischen Tests berücksichtigt werden.
+- 3.3 Werden die Tests im Ausland durchgeführt, so ist nachzuweisen, dass sie dem Stand von Wissenschaft und Technik entsprechen.
+
+## 4 Durchzuführende Tests
+
+- 4.1 Die Tests auf HIV 1 und HIV 2, HBV sowie HCV müssen in jedem Fall durchgeführt werden.
+- 4.2
+  Mit den Tests müssen bestimmt werden:
+  - a. Antikörper gegen HIV 1 und HIV 2 bei Spenderinnen oder Spendern von Organen, Geweben oder Zellen;
+  - a<sup>bis</sup>. das HIV 1-Antigen p24 bei Spenderinnen und Spendern von Geweben oder Zellen, mit Ausnahme der direkt transplantierten Inseln;
+  - b. das HIV 1-Virusgenom mit einer geeigneten Nukleinsäuren-Amplifikationstechnik bei Lebendspenderinnen und -spendern von Organen;
+  - c. das Oberflächenantigen des HBV (HBsAg) und die Antikörper anti-HBc bei Spenderinnen oder Spendern von Organen, Geweben oder Zellen;
+  - d. Antikörper gegen das HCV bei Spenderinnen oder Spendern von Organen, Geweben oder Zellen;
+  - e.
+    das HCV-Virusgenom mittels einer geeigneten Nukleinsäuren-Amplifikationstechnik bei:
+    - 1. Spenderinnen oder Spendern von Geweben und Zellen, mit Ausnahme der direkt transplantierten Inseln,
+    - 2. Lebendspenderinnen oder -spendern von Organen,
+    - 3. verstorbenen Spenderinnen oder Spendern von Organen, die ein erhöhtes Risiko einer Infektion mit dem HCV aufweisen.
+- 4.3 Hat sich die Spenderin oder der Spender in Gebieten mit hoher Prävalenz aufgehalten, so muss auf das Humane T-Zell-Leukämie-Virus (HTLV-1 und -2) getestet werden.
+- 4.4
+  Besteht bei der Transplantation das Risiko einer Infektion, so muss auf die folgenden Krankheitserreger getestet werden:
+  - a. Zytomegalie-Virus;
+  - b. Treponema pallidum;
+  - c. Epstein-Barr-Virus;
+  - d. Toxoplasma gondii;
+  - e. Herpes-simplex-Virus;
+  - f. Herpes-Zoster-Virus.
+
+## 5 Testanforderungen bei Geweben und Zellen
+
+- 5.1 Bei verstorbenen Personen sind die Proben zur Durchführung der Tests unmittelbar vor oder nach der Entnahme der Gewebe oder Zellen zu entnehmen.
+- 5.2 Bei lebenden Personen sind die Proben zur Durchführung der Tests zum Zeitpunkt der Entnahme der Gewebe oder Zellen, höchstens aber sieben Tage vorher oder nachher zu entnehmen.
+- 5.2.1 180 Tage nach der ersten Probenentnahme ist eine weitere Probe zu entnehmen und gemäss Ziffer 4.2 Buchstaben a, c und d serologisch zu untersuchen. Die Gewebe und Zellen dürfen erst transplantiert werden, wenn das Ergebnis des Tests der zweiten Probe die Transplantation nicht ausschliesst.
+- 5.2.2
+  Auf einen zweiten Test nach Ziffer 5.2.1 kann verzichtet werden, wenn:
+  - a. zusätzlich zu den serologischen Tests das HIV 1- sowie das HBV- und HCV-Virusgenom mit einer geeigneten Nukleinsäuren-Amplifikationstechnik bestimmt worden sind; oder
+  - b. ein Verfahren zur Entfernung oder Inaktivierung von Krankheitserregern zur Anwendung kommt, das für die betreffenden Viren validiert ist.
+
+## 6 Vorgehen bei reaktivem Testergebnis auf HIV, HBV und HCV
+
+- 6.1 Allgemein Ein Testergebnis gilt als reaktiv, wenn nach dem Stand von Wissenschaft und Technik auf das Vorhandensein einer Infektion beziehungsweise von Infektionsparametern geschlossen werden kann. Dies kann bedingen, dass verschiedene Tests kombiniert werden oder einzelne Testergebnisse wiederholt reaktiv sein müssen.
+- 6.1.1 Bei einem reaktiven Testergebnis auf HIV, HBV, HCV oder andere Krankheitserreger darf transplantiert werden, wenn nach dem Stand von Wissenschaft und Technik Massnahmen zur Verminderung des Infektionsrisikos getroffen werden und die erforderliche Prophylaxe und Therapie durchgeführt werden. Die Transplantationszentren führen nach der Transplantation in geeignetem Abstand mindestens zwei Tests nach dem Stand von Wissenschaft und Technik durch und melden das Ergebnis der Nationalen Zuteilungsstelle.
+- 6.1.2 Die empfangende Person ist umfassend über das potenzielle Gesundheitsrisiko aufzuklären. Falls sie dieses Risiko akzeptiert, muss sie dies schriftlich bestätigen. Ist eine vorgängige Information nicht möglich, so muss eine solche nach der Transplantation erfolgen.
+- 6.2 Vorgehen bei reaktivem Testergebnis bei Organen und Inseln
+- 6.2.1 Ist das Testergebnis reaktiv auf HIV, so dürfen Organe und Inseln transplantiert werden, wenn auch bei der empfangenden Person das Testergebnis reaktiv auf HIV ist.
+- 6.2.2
+  Ist das Testergebnis reaktiv auf HBV, so dürfen Organe und Inseln transplantiert werden, wenn:
+  - a. bei der spendenden und bei der empfangenden Person der Test auf das Oberflächenantigen des HBV (HBsAg) positiv ist;
+  - b. bei der spendenden Person der Test auf die Antikörper anti-HBc positiv ist; oder
+  - c. bei der spendenden Person der Test auf die Antikörper anti-HBc und auf das Oberflächenantigen des HBV (HBsAg) positiv ist und bei der empfangenden Person der Test auf das Oberflächenantigen des HBV (HBsAg) positiv ist.
+- 6.2.3
+  Ist das Testergebnis reaktiv auf Antikörper gegen das HCV und ist bei der spendenden Person zum Zeitpunkt der Entnahme kein HCV-Virusgenom mittels einer geeigneten Nukleinsäuren-Amplifikationstechnik nachweisbar, so gilt Folgendes:
+  - a. Die Leber darf transplantiert werden, wenn die Leberbiopsie keine wesentliche Fibrose aufweist, und die Empfängerin oder der Empfänger nach vorgängiger Information schriftlich bestätigt hat, dass sie oder er das potenzielle Gesundheitsrisiko akzeptiert.
+  - b. Andere Organe und Inseln dürfen transplantiert werden, wenn die Empfängerin oder der Empfänger nach vorgängiger Information schriftlich bestätigt hat, dass sie oder er das potenzielle Gesundheitsrisiko akzeptiert.
+- 6.2.4
+  Ist das HCV-Virusgenom mittels einer geeigneten Nukleinsäuren-Amplifikationstechnik nachweisbar, so dürfen Organe unabhängig vom Testergebnis auf Antikörper gegen das HCV nur einer Person transplantiert werden:
+  - a. bei der das HCV-Virusgenom nachgewiesen worden ist; oder
+  - b. bei der das HCV-Virusgenom nicht nachgewiesen worden ist, die Transplantation aber lebensrettend ist.
+- 6.3 Vorgehen bei reaktivem Testergebnis bei Geweben und Zellen
+- 6.3.1 Ist das Testergebnis reaktiv auf HIV, so dürfen Blut-Stammzellen transplantiert werden, wenn die Transplantation lebensrettend ist und auch bei der empfangenden Person das Testergebnis auf HIV reaktiv ist.
+- 6.3.2 Ist das Testergebnis reaktiv auf HBV oder HCV, so dürfen Blut-Stammzellen transplantiert werden, wenn die Transplantation lebensrettend ist.
+- 6.3.3 Ist das Testergebnis reaktiv auf HIV, HBV oder HCV, so dürfen andere Gewebe oder Zellen vorbehältlich Ziffer 6.3.4 nicht transplantiert werden.
+- 6.3.4 Ist das Testergebnis negativ auf das Oberflächenantigen des HBV (HBsAg) und positiv auf die Antikörper anti-HBc, so dürfen andere Gewebe oder Zellen transplantiert werden, wenn gewährleistet werden kann, dass eine HBV-Infektion der Spenderin oder des Spenders ausgeschlossen ist.
+- 6.3.5 Die Ziffern 6.3.3 und 6.3.4 gelten für Inseln nicht.
 
-1.
-
-Richtlinie 2003/94/EG der Kommission vom 8. Oktober 200338 zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für Humanarzneimittel und für zur Anwendung beim Menschen bestimmte Prüfpräparate.
-
-2.
-
-Leitfaden für die Gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)39.
-
-3.
-
-Grundsätze und Leitlinien der Guten Herstellungspraxis nach dem Übereinkommen vom 8. Oktober 197040 zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer Produkte in der Fassung vom Januar 2009.
-
-Bereinigt gemäss Ziff. II Abs. 2 der V vom 10. Sept. 2008 (AS 2008 4461) und Ziff. I
-Abs. 1 der V des EDI vom 12. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 373).
-ABl. L 262 vom 14.10.2003, S. 22. Der Text der Richtlinie kann beim Bundesamt für
-Gesundheit, Abteilung Biomedizin, 3003 Bern gegen Verrechnung bezogen, kostenlos
-eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen
-werden.
-Der Text des Leitfadens «Rules Governing Medicinal Products in the European Union,
-Volume 4: Medicinal Products for Human and Veterinary Use – Good Manufacturing
-Practices (2009)» kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
-3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
-SR 0.812.101. Der Text der Grundsätze und Leitlinien kann beim Bundesamt für Gesundheit, Abteilung Biomedizin, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen
-werden.
-
-21
-
-810.211
-
-Medizin und Menschenwürde
-
-Anhang 441
-(Art. 14 Abs. 3)
-
-Internationale Regeln für den Umgang mit Blut-Stammzellen
-Als Regeln für den Umgang mit Blut-Stammzellen sind folgende Bestimmungen
-anwendbar:
-
-41
-42
-
-43
-
-22
-
-1.
-
-Internationale Normen für die Entnahme, Aufbereitung und Transplantation
-von hämatopoietischen Stammzellen, Vierte Version in der Fassung vom
-Oktober 200842.
-
-2.
-
-Internationale Normen für die Entnahme, Aufbereitung, Testung, Lagerung,
-Auswahl und Abgabe von Nabelschnurblut, in der Fassung vom Dezember
-200843.
-
-Fassung gemäss Ziff. I Abs. 2 der V des EDI vom 12. Jan. 2010, in Kraft seit
-1. Febr. 2010 (AS 2010 373).
-Der Text der «FACT-JACIE International Standards for Cellular Therapy Product
-Collection, Processing, and Administration» kann beim Bundesamt für Gesundheit, Abteilung Biomedizin, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder
-unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
-Der Text der «NetCord FACT International Standards for Cord Blood Collection, Processing, Testing, Banking, Selection, and Release» kann beim Bundesamt für Gesundheit,
-Abteilung Biomedizin, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
-
-Transplantationsverordnung
-
-810.211
-Anhang 544
-(Art. 14 Abs. 3, 23 Abs. 2)
-
-Beurteilung der Spendetauglichkeit, Ausschluss von der Spende,
-Testpflicht, durchzuführende Tests, Testanforderungen und
-Vorgehen bei reaktivem Testergebnis auf HIV, HBV und HCV
-1
-
-Beurteilung der Spendetauglichkeit
-In die Beurteilung der Spendetauglichkeit nach Artikel 23 Absatz 1 sind einzubeziehen:
-a. die medizinische und soziale Anamnese;
-b. der klinische Status;
-c. die physische Untersuchung;
-d. die Blutuntersuchung;
-e. die Befragung der spendenden Person oder ihrer nächsten Angehörigen
-hinsichtlich:
-1. des Risikos einer Infektion mit dem HI-Virus (HIV), dem Hepatitis-B-Virus (HBV) oder dem Hepatitis-C-Virus (HCV),
-2. des Vorhandenseins von Anzeichen anderer schwerer systemischer
-Infektionen, die nicht behandelbar oder unbekannten Ursprungs
-sind, oder von Anzeichen einer Prionenerkrankung.
-
-2
-
-Ausschluss von der Spende
-Von der Spende auszuschliessen sind Personen:
-a. mit schweren systemischen Infektionen, die nicht behandelbar oder unbekannten Ursprungs sind;
-b. mit einer Prionenerkrankung, dem Risiko für eine solche Erkrankung,
-dem Verdacht auf eine Infektion mit dem Tollwutvirus oder mit einer
-anderen degenerativen Erkrankung des zentralen Nervensystems unbekannten Ursprungs;
-c. mit bösartigen Neoplasien jeder Lokalisation, mit Ausnahme von einzelnen primären nicht metastasierenden Tumoren des Zentralnervensystems, des primären Basalzellkarzinoms der Haut und des Carcinoma in
-situ des Gebärmutterhalses; vom Ausschluss kann abgesehen werden
-bei Personen:
-1. die seit mindestens fünf Jahren tumorfrei sind;
-2. mit malignen Erkrankungen für Augenhornhautspenden, jedoch
-mit Ausnahme von Personen mit Retinoblastom, hämatologischen
-Neoplasien oder malignen Tumoren des Augenhintergrunds.
-
-44
-
-Bereinigt gemäss Ziff. II Abs. 2 der V vom 10. Sept. 2008 (AS 2008 4461) und Ziff. I
-Abs. 1 der V des EDI vom 12. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 373).
-
-23
-
-810.211
-
-Medizin und Menschenwürde
-
-3
-
-Testpflicht
-
-3.1
-
-Organe, Gewebe, Zellen oder die Person, die sie gespendet hat, sind nach
-dem Stand von Wissenschaft und Technik mit den verfügbaren Tests auf
-Krankheitserreger oder Hinweise auf solche zu testen.
-
-3.2
-
-Die Blutprobe zur Durchführung der Tests muss wenn möglich vor einer
-Transfusion oder Hämodilution entnommen werden. Wurde die Blutprobe
-nachträglich entnommen, so muss dies bei der Beurteilung der Ergebnisse
-der serologischen Tests berücksichtigt werden.
-
-3.3
-
-Werden die Tests im Ausland durchgeführt, so ist nachzuweisen, dass sie
-dem Stand von Wissenschaft und Technik entsprechen.
-
-4
-
-Durchzuführende Tests
-
-4.1
-
-Die Tests auf HIV 1 und HIV 2, HBV sowie HCV müssen in jedem Fall
-durchgeführt werden.
-
-4.2
-
-Mit den Tests müssen bestimmt werden:
-a. Antikörper gegen HIV 1 und HIV 2 bei Spenderinnen oder Spendern
-von Organen, Geweben oder Zellen;
-abis. das HIV 1-Antigen p24 bei Spenderinnen und Spendern von Geweben
-oder Zellen, mit Ausnahme der direkt transplantierten Inseln;
-b. das HIV 1-Virusgenom mit einer geeigneten Nukleinsäuren-Amplifikationstechnik bei Lebendspenderinnen und -spendern von Organen;
-c. das Oberflächenantigen des HBV (HBsAg) und die Antikörper antiHBc bei Spenderinnen oder Spendern von Organen, Geweben oder Zellen;
-d. Antikörper gegen das HCV bei Spenderinnen oder Spendern von Organen, Geweben oder Zellen;
-e. das HCV-Virusgenom mittels einer geeigneten Nukleinsäuren-Amplifikationstechnik bei Spenderinnen oder Spendern von Geweben und
-Zellen, mit Ausnahme der direkt transplantierten Inseln, sowie bei Lebendspenderinnen und -spendern von Organen.
-
-4.3
-
-Hat sich die Spenderin oder der Spender in Gebieten mit hoher Prävalenz
-aufgehalten, so muss auf das Humane T-Zell-Leukämie-Virus (HTLV-1 und
--2) getestet werden.
-
-4.4
-
-Besteht bei der Transplantation das Risiko einer Infektion, so muss auf die
-folgenden Krankheitserreger getestet werden:
-a. Zytomegalie-Virus;
-b. Treponema pallidum;
-c. Epstein-Barr-Virus;
-d. Toxoplasma gondii;
-e. Herpes-simplex-Virus;
-f. Herpes-Zoster-Virus.
-
-24
-
-Transplantationsverordnung
-
-810.211
-
-5
-
-Testanforderungen bei Geweben und Zellen
-
-5.1
-
-Bei verstorbenen Personen sind die Proben zur Durchführung der Tests
-unmittelbar vor oder nach der Entnahme der Gewebe oder Zellen zu entnehmen.
-
-5.2
-
-Bei lebenden Personen sind die Proben zur Durchführung der Tests zum
-Zeitpunkt der Entnahme der Gewebe oder Zellen, höchstens aber sieben Tage vorher oder nachher zu entnehmen.
-
-5.2.1
-
-180 Tage nach der ersten Probenentnahme ist eine weitere Probe zu entnehmen und gemäss Ziffer 4.2 Buchstaben a, c und d serologisch zu untersuchen. Die Gewebe und Zellen dürfen erst transplantiert werden, wenn das
-Ergebnis des Tests der zweiten Probe die Transplantation nicht ausschliesst.
-
-5.2.2
-
-Auf einen zweiten Test nach Ziffer 5.2.1 kann verzichtet werden, wenn:
-a. zusätzlich zu den serologischen Tests das HIV 1- sowie das HBV- und
-HCV-Virusgenom mit einer geeigneten Nukleinsäuren-Amplifikationstechnik bestimmt worden sind; oder
-b. ein Verfahren zur Entfernung oder Inaktivierung von Krankheitserregern zur Anwendung kommt, das für die betreffenden Viren validiert
-ist.
-
-6
-
-Vorgehen bei reaktivem Testergebnis auf HIV, HBV und HCV
-
-6.1
-
-Allgemein
-Ein Testergebnis gilt als reaktiv, wenn nach dem Stand von Wissenschaft
-und Technik auf das Vorhandensein einer Infektion beziehungsweise von Infektionsparametern geschlossen werden kann. Dies kann bedingen, dass verschiedene Tests kombiniert werden oder einzelne Testergebnisse wiederholt
-reaktiv sein müssen.
-
-6.1.1
-
-Bei einem reaktiven Testergebnis auf HIV, HBV, HCV oder andere Krankheitserreger darf transplantiert werden, wenn nach dem Stand von Wissenschaft und Technik Massnahmen zur Verminderung des Infektionsrisikos
-getroffen werden und bei Bedarf eine Infektions- oder Reinfektionsprophylaxe und ein postoperatives Monitoring durchgeführt werden.
-
-6.1.2
-
-Die empfangende Person ist umfassend über das potenzielle Gesundheitsrisiko aufzuklären. Falls sie dieses Risiko akzeptiert, muss sie dies schriftlich bestätigen. Ist eine vorgängige Information nicht möglich, so muss eine
-solche nach der Transplantation erfolgen.
-
-6.2
-
-Vorgehen bei reaktivem Testergebnis bei Organen und Inseln
-
-6.2.1
-
-Ist das Testergebnis reaktiv auf HIV, so dürfen Organe und Inseln transplantiert werden, wenn auch bei der empfangenden Person das Testergebnis reaktiv auf HIV ist.
-
-6.2.2
-
-Ist das Testergebnis reaktiv auf HBV, so dürfen Organe und Inseln transplantiert werden, wenn:
-a. bei der spendenden und bei der empfangenden Person der Test auf das
-Oberflächenantigen des HBV (HBsAg) positiv ist;
-25
-
-810.211
-b.
-c.
-
-Medizin und Menschenwürde
-
-bei der spendenden Person der Test auf die Antikörper anti-HBc positiv
-ist; oder
-bei der spendenden Person der Test auf die Antikörper anti-HBc und
-auf das Oberflächenantigen des HBV (HBsAg) positiv ist und bei der
-empfangenden Person der Test auf das Oberflächenantigen des HBV
-(HBsAg) positiv ist.
-
-6.2.3
-
-Ist das Testergebnis reaktiv auf HCV, so dürfen Organe und Inseln transplantiert werden, wenn:
-a. bei der verstorbenen spendenden Person der Test auf die Antikörper anti-HCV positiv ist und bei der empfangenden Person der Test auf die
-Antikörper anti-HCV positiv oder negativ ist und bei ihr HCV-Ribonukleinsäure mittels einer geeigneten Nukleinsäuren-Amplifikationstechnik nachgewiesen worden ist;
-b. bei der Lebendspenderin oder dem Lebendspender und bei der empfangenden Person der Test auf die Antikörper anti-HCV positiv oder negativ ist und bei beiden HCV-Ribonukleinsäure mittels einer geeigneten
-Nukleinsäuren-Amplifikationstechnik nachgewiesen worden ist;
-c. bei der Lebendspenderin oder dem Lebendspender der Test auf die Antikörper anti-HCV positiv ist, bei ihr oder ihm keine HCV-Ribonukleinsäure mittels einer geeigneten Nukleinsäuren-Amplifikationstechnik nachgewiesen worden ist und bei der empfangenden Person:
-1. der Test auf die Antikörper anti-HCV positiv ist, oder
-2. der Test auf die Antikörper anti-HCV negativ ist und HCV-Ribonukleinsäure mittels einer geeigneten Nukleinsäuren-Amplifikationstechnik nachgewiesen worden ist.
-
-6.3
-
-Vorgehen bei reaktivem Testergebnis bei Geweben und Zellen
-
-6.3.1
-
-Ist das Testergebnis reaktiv auf HIV, so dürfen Blut-Stammzellen transplantiert werden, wenn die Transplantation lebensrettend ist und auch bei der
-empfangenden Person das Testergebnis auf HIV reaktiv ist.
-
-6.3.2
-
-Ist das Testergebnis reaktiv auf HBV oder HCV, so dürfen Blut-Stammzellen transplantiert werden, wenn die Transplantation lebensrettend ist.
-
-6.3.3
-
-Ist das Testergebnis reaktiv auf HIV, HBV oder HCV, so dürfen andere
-Gewebe oder Zellen vorbehältlich Ziffer 6.3.4 nicht transplantiert werden.
-
-6.3.4
-
-Ist das Testergebnis negativ auf das Oberflächenantigen des HBV (HBsAg)
-und positiv auf die Antikörper anti-HBc, so dürfen andere Gewebe oder Zellen transplantiert werden, wenn gewährleistet werden kann, dass eine HBVInfektion der Spenderin oder des Spenders ausgeschlossen ist.
-
-6.3.5
-
-Die Ziffern 6.3.3 und 6.3.4 gelten für Inseln nicht.
-
-26
-
-Transplantationsverordnung
-
-810.211
 Anhang 6
+
 (Art. 16 Bst. b und c)
 
-Erforderliche Fachbereiche und betriebliche Voraussetzungen
-für die Transplantation von Organen
-1
+# Erforderliche Fachbereiche und betriebliche Voraussetzungen für die Transplantation von Organen
 
-Erforderliche Fachbereiche
+## 1 Erforderliche Fachbereiche
 
-1.1
+- 1.1 Herz-, Leber-, Lungen-, Nieren-, Dünndarm-, Bauchspeicheldrüsen- und Inseltransplantation
+  - a. Anästhesiologie (mit Erfahrung in Transplantation und extrakorporeller Kreislaufunterstützung);
+  - b. Angiologie;
+  - c. Transplantationschirurgie;
+  - d. Diabetologie (bei Bauchspeicheldrüsen- und Inseltransplantation mit Erfahrung in Akuttransplantation und Inselisolation);
+  - e. Immunologie;
+  - f. Infektiologie;
+  - g. Intensivmedizin;
+  - h. Kardiologie (mit Erfahrung im Umgang mit schwersten Herzinsuffizienzen, mechanischer Kreislaufunterstützung und Transplantation);
+  - i. Nephrologie, inkl. Notfalldialyse (bei Nierentransplantation mit Erfahrung in Akuttransplantation und Notfalldialyse);
+  - j. Pathologie;
+  - k. Pneumologie, inkl. Möglichkeit der Notfallbronchoskopie (bei Lungentransplantation mit Erfahrung in Akuttransplantation und Notfallbronchoskopie);
+  - l. Psychosomatik bzw. Psychologie;
+  - m. interventionelle Radiologie.
+- 1.2 Herz-, Lungen-, Nieren-, Dünndarm-, Bauchspeicheldrüsen- und Inseltransplantation
+  - – Gastroenterologie, inkl. Notfallendoskopie
+- 1.3 Lebertransplantation
+  - – Hepatologie (mit Erfahrung in Akuttransplantation und Notfallendoskopie)
 
-Herz-, Leber-, Lungen-, Nieren-, Dünndarm-, Bauchspeicheldrüsen- und
-Inseltransplantation
-a. Anästhesiologie (mit Erfahrung in Transplantation und extrakorporeller
-Kreislaufunterstützung);
-b. Angiologie;
-c. Transplantationschirurgie;
-d. Diabetologie (bei Bauchspeicheldrüsen- und Inseltransplantation mit
-Erfahrung in Akuttransplantation und Inselisolation);
-e. Immunologie;
-f. Infektiologie;
-g. Intensivmedizin;
-h. Kardiologie (mit Erfahrung im Umgang mit schwersten Herzinsuffizienzen, mechanischer Kreislaufunterstützung und Transplantation);
-i. Nephrologie, inkl. Notfalldialyse (bei Nierentransplantation mit Erfahrung in Akuttransplantation und Notfalldialyse);
-j. Pathologie;
-k. Pneumologie, inkl. Möglichkeit der Notfallbronchoskopie (bei Lungentransplantation mit Erfahrung in Akuttransplantation und Notfallbronchoskopie);
-l. Psychosomatik bzw. Psychologie;
-m. interventionelle Radiologie.
+## 2 Betriebliche Voraussetzungen
 
-1.2
+- 2.1 Betriebliche Voraussetzungen mit 24-Stunden-Betrieb über 365 Tage
+  - a. Notfallstation mit Notfallaufnahme;
+  - b. Intensivstation;
+  - c. Operationssäle;
+  - d. Transplantationskoordination;
+  - e. chemisches und hämatologisches Laboratorium mit Notfallbestimmungen;
+  - f. Typisierungslaboratorium.
+- 2.2 Mikrobiologisches Laboratorium.
+- 2.3 Laboratorium zur Bestimmung der Immunsuppressiva-Serumspiegel.
 
-Herz-, Lungen-, Nieren-, Dünndarm-, Bauchspeicheldrüsen- und Inseltransplantation
-– Gastroenterologie, inkl. Notfallendoskopie
-
-1.3
-
-Lebertransplantation
-– Hepatologie (mit Erfahrung in Akuttransplantation und Notfallendoskopie)
-
-2
-
-Betriebliche Voraussetzungen
-
-2.1
-
-Betriebliche Voraussetzungen mit 24-Stunden-Betrieb über 365 Tage
-a. Notfallstation mit Notfallaufnahme;
-b. Intensivstation;
-c. Operationssäle;
-d. Transplantationskoordination;
-
-27
-
-810.211
-
-Medizin und Menschenwürde
-
-e.
-
-chemisches und hämatologisches Laboratorium mit Notfallbestimmungen;
-Typisierungslaboratorium.
-
-f.
-2.2
-
-Mikrobiologisches Laboratorium.
-
-2.3
-
-Laboratorium zur Bestimmung der Immunsuppressiva-Serumspiegel.
-
-28
-
-Transplantationsverordnung
-
-810.211
 Anhang 7
+
 (Art. 55)
 
-Änderung bisherigen Rechts
+# Änderung bisherigen Rechts
+
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…45
 
-45
+…[^72]
 
-Die Änderungen können unter AS 2007 1961 konsultiert werden.
-
-29
-
-810.211
-
-30
-
-Medizin und Menschenwürde
+[^1]: SR 810.21
+[^2]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^3]: Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche, mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
+[^4]: Fassung gemäss Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
+[^5]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^6]: Fassung gemäss Ziff. I 1 der V vom 23. März 2016 über den Vollzug der Transplantationsgesetzgebung, in Kraft seit 1. Mai 2016 (AS 2016 1171).
+[^7]: Fassung gemäss Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
+[^8]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^9]: Eingefügt durch Ziff. I 1 der V vom 23. März 2016 über den Vollzug der Transplantationsgesetzgebung, in Kraft seit 1. Mai 2016 (AS 2016 1171).
+[^10]: Eingefügt durch Ziff. I 1 der V vom 23. März 2016 über den Vollzug der Transplantationsgesetzgebung, in Kraft seit 1. Mai 2016 (AS 2016 1171).
+[^11]: SR 810.305
+[^12]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^13]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^14]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^15]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^16]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^17]: SR 221.229.1
+[^18]: SR 832.202
+[^19]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 15. Nov. 2017 (AS 2017 5631).
+[^20]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^21]: SR 172.021
+[^22]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^23]: SR 832.12
+[^24]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^25]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^26]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^27]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^28]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^29]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^30]: Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4461).
+[^31]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^32]: Eingefügt durch Ziff. I der V vom 10. Sept. 2008 (AS 2008 4461). Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^33]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^34]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^35]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^36]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^37]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^38]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 15. Nov. 2017 (AS 2017 5631).
+[^39]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^40]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^41]: Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4461).
+[^42]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^43]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^44]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^45]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^46]: Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4461).
+[^47]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^48]: Fassung gemäss Anhang 6 Ziff. 1 der V über klinische Versuche vom 20. Sept. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
+[^49]: SR 810.305
+[^50]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^51]: Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche, mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
+[^52]: SR 814.912
+[^53]: Fassung gemäss Anhang 6 Ziff. 1 der V über klinische Versuche vom 20. Sept. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
+[^54]: Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche, mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
+[^55]: Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche, mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
+[^56]: SR 235.1
+[^57]: SR 235.11
+[^58]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^59]: SR 812.214.5
+[^60]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^61]: SR 810.212.4
+[^62]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^63]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^64]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^65]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^66]: [AS 1996 2309, 1999 1403, 2001 1508 3294 Ziff. II 10, 2002 82]
+[^67]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
+[^68]: Die Periodensterbetafeln für die Schweiz (1900–2150) nach Jahr, Geschlecht und Alter können abgerufen werden unter www.bfs.admin.ch ˃ Statistiken finden > Kataloge und Datenbanken > Daten > Thema: Geburten und Todesfälle 01.04.
+[^69]: Eingefügt durch Ziff. I der V vom 10. Sept. 2008 (AS 2008 4461). Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 15. Nov. 2017 (AS 2017 5631).
+[^70]: Der Text der Richtlinien kann beim BAG, Abteilung Biomedizin, 3003 Bern, kostenlos eingesehen werden. Er kann zudem bezogen werden bei der Schweizerischen Akademie der Medizinischen Wissenschaften, Laupenstrasse 7, 3001 Bern, oder unter www.samw.ch > Publikationen > Richtlinien.
+[^71]: SR 831.10
+[^72]: Die Änderungen können unter AS 2007 1961 konsultiert werden.
