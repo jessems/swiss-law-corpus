@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/174474/fr"
+version: "2017-11-15"
+source: "https://www.lexfind.ch/tolv/174475/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -969,7 +969,7 @@ d) la disparition durable d’un motif de la mission.
 Art. 131 Engagement
 1 Le Conseil d’Etat engage les membres du corps enseignant et fixe leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations
 alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, et le règlement fixant le statut des membres du corps
-enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002. Il peut déléguer cette compétence aux directions générales.
+enseignant primaire, secondaire et tertiaire B (3), du 12 juin 2002. Il peut déléguer cette compétence aux directions générales.
 2 Le Conseil d’Etat fixe les conditions d’engagement.
 Art. 132 Stages dans l’enseignement primaire et dans l’enseignement spécialisé
 1 Le nombre de places de stage et leur attribution sont déterminés par le département.
@@ -1117,10 +1117,13 @@ Entrée en vigueur
 
 16.10.2015
 18.03.2016
+15.11.2017
 
 19.12.2015
 01.01.2017
+15.11.2017
 
 Modifications :
 1. n.t. : 147
 2. n. : 111/4; n.t. : 111/1, 113
+3. n.t. : rectification selon 7C/1, B 2 05 (131/1)
