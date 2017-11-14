@@ -4,1882 +4,1187 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordonnance du 16 mars 2007 sur la transplantation d'organes, de tissus et de cellules d'origine humaine (Ordonnance sur la transplantation)"
 lang: "fr"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20160501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20160501-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20171115/fr/xml/fedlex-data-admin-ch-eli-cc-2007-280-20171115-fr-xml-1.xml"
+format: "akn"
 ---
 
 810.211
-Ordonnance
-sur la transplantation d’organes, de tissus et de cellules
-d’origine humaine
+
+Ordonnance<br>sur la transplantation d’organes, de tissus et de cellules d’origine humaine
+
 (Ordonnance sur la transplantation)
-du 16 mars 2007 (Etat le 1er mai 2016)
+
+du 16 mars 2007 (Etat le 15 novembre 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 2, al. 3, 8, al. 8, 9, al. 2, 10, al. 3, 14, al. 4, 15, 24, al. 2, 25, al. 4, 26,
-29, al. 2, 30, al. 3, 31, al. 2 et 3, 36, al. 3, 42, 50, al. 2, 54, 59, al. 6, et 60, al. 1,
-de la loi du 8 octobre 2004 sur la transplantation (loi sur la transplantation)1,
+
+vu les art. 2, al. 3, 8, al. 8, 9, al. 2, 10, al. 4 et 8, 14, al. 4, 15, 15*a*, al. 4, 24, al. 2, 25, al. 4, 26, 29, al. 2, 30, al. 3, 31, al. 2 et 3, 36, al. 3, 42, 50, al. 2, 54, al. 1, 59, al. 6, et 60, al. 1, de la loi du 8 octobre 2004 sur la transplantation (loi sur la transplantation)[^1],[^2]
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Objet, champ d’application et définitions
 
-Objet, champ d’application et définitions
+###### Art. 1 Objet et champ d’application
 
-Art. 1
+<sup>1</sup>
 
-Objet et champ d’application
+La présente ordonnance règle:
 
-1 La présente ordonnance règle:
+- a.
+  l’utilisation d’organes, de tissus et de cellules d’origine humaine, notamment:
+  - 1. leur prélèvement sur des personnes décédées ou sur des personnes vivantes,
+  - 2.[^3] …
+  - 3. la transplantation de tissus ou de cellules issus d’embryons ou de fœtus;
+- b. les tâches des cantons en matière d’organisation et de coordination;
+- c. les tâches liées à la tenue du registre des cellules souches.
 
-a.
+<sup>2</sup>
 
-l’utilisation d’organes, de tissus et de cellules d’origine humaine, notamment:
-1. leur prélèvement sur des personnes décédées ou sur des personnes
-vivantes,
-2.2 …
-3. la transplantation de tissus ou de cellules issus d’embryons ou de fœtus;
+L’utilisation d’organes, de tissus ou de cellules destinés à une transplantation autogène est régie:
 
-b.
+- a.[^4] par les art. 2, 19, 26, 37 à 44, 48, 49 et 56;
+- b.[^5] en outre, par les art. 13, 14 et 15*d* lorsque les organes, tissus ou cellules sont préparés avant la transplantation.
 
-les tâches des cantons en matière d’organisation et de coordination;
+<sup>3</sup> L’utilisation d’organes, de tissus ou de cellules servant à la fabrication de transplants standardisés autogènes est régie par les art. 2, 48 et 49; l’utilisation d’organes, de tissus ou de cellules servant à la fabrication de transplants standardisés allogènes est régie en outre par les art. 2 à 12.[^6]
 
-c.
+###### Art. 2[^7] Définitions
 
-les tâches liées à la tenue du registre des cellules souches.
-
-2 L’utilisation
-
-d’organes, de tissus ou de cellules destinés à une transplantation
-autogène est régie:
-a.3 par les art. 2, 19, 26, 37 à 44, 48, 49 et 56;
-b.4 en outre, par les art. 13, 14, al. 2 et 3, et par l’art. 15a lorsque les organes,
-tissus ou cellules sont préparés avant la transplantation.
-
-3 L’utilisation d’organes, de tissus ou de cellules servant à la fabrication de trans-
-
-plants standardisés autogènes est régie par les art. 2, 48 et 49; l’utilisation d’organes,
-
-RO 2007 1961
-1
-RS 810.21
-2
-Abrogé par le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec
-effet au 1er janv. 2014 (RO 2013 3407).
-3
-Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais
-cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
-4
-Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
-(RO 2008 4461).
-
-1
-
-810.211
-
-Médecine et dignité humaine
-
-de tissus ou de cellules servant à la fabrication de transplants standardisés allogènes
-est régie en outre par les art. 2 à 12.5
-Art. 26
-
-Définitions
+<sup>1</sup>
 
 Au sens de la présente ordonnance, on entend par:
-a.
 
-utilisation: toute activité impliquant l’emploi d’organes, de tissus ou de cellules, notamment leur prélèvement, le fait de les soumettre à un test, leur
-préparation, leur importation, leur exportation, leur stockage et leur transplantation;
+- a. *utilisation:* toute activité impliquant l’emploi d’organes, de tissus ou de cellules, notamment leur prélèvement, le fait de les soumettre à un test, leur préparation, leur importation, leur exportation, leur stockage et leur transplantation;
+- b.[^8] *préparation:*toute activité consistant à préparer des organes, des tissus ou des cellules en vue d’une transplantation ultérieure, sans modifier leurs propriétés physiologiques ni leurs fonctions;
+- c.[^9]
+  *transplants standardisés:*
+  - 1.
+    les produits composés d’organes, de tissus ou de cellules d’origine humaine, ou qui en contiennent, lorsque ces organes, tissus ou cellules:
+    - – ont été soumis à une manipulation substantielle, ou
+    - – ne sont pas destinés à assurer la même fonction chez le receveur que chez le donneur,
+  - 2. les produits composés d’organes, de tissus ou de cellules d’origine animale, ou qui en contiennent;
+- d.[^10]
+  *manipulation substantielle:*
+  - 1. la multiplication des cellules par culture cellulaire,
+  - 2. la modification génétique des cellules,
+  - 3. la différenciation ou l’activation des cellules.
 
-b.
+<sup>2</sup> Au surplus, les définitions données à l’art. 2 de l’ordonnance du 20 septembre 2013 sur les essais cliniques[^11] sont applicables.
 
-préparation: toute activité consistant à préparer des organes, des tissus ou
-des cellules en vue d’une transplantation ultérieure, sans modifier leurs propriétés physiologiques ni leurs fonctions; par préparation on entend notamment la culture;
+# Chapitre 2 Prélèvement d’organes, de tissus ou de cellules sur des personnes décédées
 
-c.7 transplants standardisés:
-1. les produits composés d’organes, de tissus ou de cellules d’origine
-humaine, ou qui en contiennent, lorsque ces organes, tissus ou cellules:
-– ont été soumis à une manipulation substantielle, ou
-– ne sont pas destinés à assurer la même fonction chez le receveur
-que chez le donneur,
-2. les produits composés d’organes, de tissus ou de cellules d’origine animale, ou qui en contiennent;
-d.8 manipulation substantielle:
-1. la multiplication des cellules par culture cellulaire,
-2. la modification génétique des cellules,
-3. la différenciation ou l’activation des cellules.
-2 Au surplus, les définitions données à l’art. 2 de l’ordonnance du 20 septembre
+## Section 1 Participation des proches ou des personnes de confiance à la prise de décision
 
-2013 sur les essais cliniques9 sont applicables.
-
-5
-6
-7
-8
-9
-
-2
-
-Nouvelle teneur selon le ch. I 1 de l’O du 23 mars 2016 sur l’exécution de la législation
-relative à la transplantation, en vigueur depuis le 1er mai 2016 (RO 2016 1171).
-Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
-Introduite par le ch. I 1 de l’O du 23 mars 2016 sur l’exécution de la législation relative à
-la transplantation, en vigueur depuis le 1er mai 2016 (RO 2016 1171).
-Introduite par le ch. I 1 de l’O du 23 mars 2016 sur l’exécution de la législation relative à
-la transplantation, en vigueur depuis le 1er mai 2016 (RO 2016 1171).
-RS 810.305
-
-O sur la transplantation
-
-810.211
-
-Chapitre 2
-Prélèvement d’organes, de tissus ou de cellules sur des personnes
-décédées
-Section 1
-Participation des proches ou des personnes de confiance à la prise
-de décision
-Art. 3
-
-Proches
+###### Art. 3 Proches
 
 Sont réputés proches selon l’art. 8, al. 8, de la loi sur la transplantation:
-a.
 
-le conjoint, le partenaire enregistré ou la personne ayant mené de fait une vie
-de couple avec la personne décédée;
+- a. le conjoint, le partenaire enregistré ou la personne ayant mené de fait une vie de couple avec la personne décédée;
+- b. les enfants, les parents, les frères et sœurs;
+- c. les grands-parents et les petits-enfants;
+- d. les autres personnes qui entretenaient des liens étroits avec la personne décédée.
 
-b.
+###### Art. 4 Absence de documents attestant le consentement ou le refus
 
-les enfants, les parents, les frères et sœurs;
+<sup>1</sup> En l’absence de documents attestant le consentement ou le refus de la personne décédée, il est demandé à au moins un des proches s’il a connaissance d’une déclaration de don faite par la personne décédée ou s’il peut désigner une autre personne ayant connaissance d’une telle déclaration.
 
-c.
+<sup>2</sup> Si plusieurs proches sont consultés et que les déclarations dont ils ont connaissance sont divergentes, la dernière déclaration en date est considérée comme déterminante.
 
-les grands-parents et les petits-enfants;
+<sup>3</sup> Les personnes de moins de 16 ans peuvent elles aussi faire état d’une déclaration de don faite par la personne décédée.
 
-d.
+###### Art. 5 Décision des proches
 
-les autres personnes qui entretenaient des liens étroits avec la personne
-décédée.
+<sup>1</sup> Est habilité à prendre la décision le proche de plus de 16 ans qui entretenait les liens les plus étroits avec la personne décédée. La personne requérante établit cela en interrogeant les proches.
 
-Art. 4
+<sup>2</sup>
 
-Absence de documents attestant le consentement ou le refus
+La personne requérante peut admettre, pour autant qu’aucun élément ne puisse faire penser le contraire, que les personnes dans l’ordre ci-après étaient le plus étroitement liées à la personne décédée si elles ont entretenu un contact personnel régulier avec elle jusqu’à son décès:
 
-1 En l’absence de documents attestant le consentement ou le refus de la personne
+- a. le conjoint, le partenaire enregistré ou la personne ayant mené de fait une vie de couple avec la personne décédée;
+- b. les enfants;
+- c. les parents, les frères et sœurs;
+- d. les grands-parents et les petits-enfants;
+- e. les autres personnes qui entretenaient des liens étroits avec la personne décédée.
 
-décédée, il est demandé à au moins un des proches s’il a connaissance d’une déclaration de don faite par la personne décédée ou s’il peut désigner une autre personne
-ayant connaissance d’une telle déclaration.
-2 Si plusieurs proches sont consultés et que les déclarations dont ils ont connaissance
+<sup>3</sup>
 
-sont divergentes, la dernière déclaration en date est considérée comme déterminante.
-3 Les personnes de moins de 16 ans peuvent elles aussi faire état d’une déclaration
+S’il existe plusieurs proches au sens de l’al. 1, le prélèvement est autorisé si:
 
-de don faite par la personne décédée.
-Art. 5
+- a. toutes les personnes joignables dans un délai raisonnable donnent leur accord; et si
+- b. aucune opposition de la part des proches non joignables n’est connue.
 
-Décision des proches
+###### Art. 6 Personne de confiance
 
-1 Est habilité à prendre la décision le proche de plus de 16 ans qui entretenait les
+<sup>1</sup> Toute personne de plus de 16 ans est habilitée à désigner une personne de confiance en vertu de l’art. 8, al. 6, de la loi sur la transplantation.
 
-liens les plus étroits avec la personne décédée. La personne requérante établit cela en
-interrogeant les proches.
-2 La personne requérante peut admettre, pour autant qu’aucun élément ne puisse
+<sup>2</sup>
 
-faire penser le contraire, que les personnes dans l’ordre ci-après étaient le plus
-étroitement liées à la personne décédée si elles ont entretenu un contact personnel
-régulier avec elle jusqu’à son décès:
-a.
+Si la personne décédée a désigné plusieurs personnes de confiance, le prélèvement est autorisé si:
 
-le conjoint, le partenaire enregistré ou la personne ayant mené de fait une vie
-de couple avec la personne décédée;
+- a. toutes les personnes joignables dans un délai raisonnable donnent leur accord; et si
+- b. aucune opposition de la part des personnes de confiance non joignables n’est connue.
 
-b.
+## Section 2 Constatation du décès et mesures médicales préliminaires
 
-les enfants;
+###### Art. 7[^12] Constatation du décès
 
-c.
+Le décès doit être constaté conformément aux directives mentionnées à l’annexe 1.
 
-les parents, les frères et sœurs;
+###### Art. 8[^13] Durée des mesures médicales préliminaires
 
-d.
+Les mesures médicales préliminaires ne doivent pas durer plus de 72 heures après le décès du patient.
 
-les grands-parents et les petits-enfants;
+###### Art. 8a[^14] Mesures médicales préliminaires interdites
 
-3
+Les mesures médicales préliminaires interdites en vertu de l’art. 10, al. 4, de la loi sur la transplantation sont fixées dans les directives visées à l’annexe 1.
 
-810.211
-e.
+# Chapitre 3 Prélèvement d’organes, de tissus ou de cellules sur des personnes vivantes
 
-Médecine et dignité humaine
+###### Art. 9 Information du donneur vivant
 
-les autres personnes qui entretenaient des liens étroits avec la personne
-décédée.
+<sup>1</sup> Les médecins chargés du prélèvement d’organes, de tissus ou de cellules doivent fournir au donneur potentiel des informations exhaustives et compréhensibles, par oral et par écrit, avant de procéder au prélèvement.
 
-3 S’il existe plusieurs proches au sens de l’al. 1, le prélèvement est autorisé si:
+<sup>2</sup>
 
-a.
+Ils l’informent notamment:
 
-toutes les personnes joignables dans un délai raisonnable donnent leur
-accord; et si
+- a. du but et du déroulement des examens préliminaires et de l’intervention;
+- b. du fait que le don doit être librement consenti et gratuit et qu’il est punissable s’il est effectué à titre onéreux;
+- c. des risques à court et à long terme que le don peut présenter pour la santé du donneur;
+- d. de la durée probable de son hospitalisation et de l’étendue de l’incapacité de travail ou des autres contraintes qui pourraient lui être imposées;
+- e. de la nécessité, pour le donneur, de se soumettre à des examens de santé réguliers;
+- f.[^15] de l’obligation, pour le service chargé du suivi des donneurs vivants, d’assurer le suivi de l’état de santé du donneur;
+- g. de l’assurance prévue à l’art. 11 et de l’indemnisation des frais en vertu de l’art. 12;
+- h. des principes généraux du traitement des données;
+- i. du droit qu’il a de s’opposer au don sans avoir à motiver son refus ou de révoquer son consentement sans aucune condition de forme;
+- j. des conséquences psychiques que le don fait par un donneur vivant peut avoir sur ce dernier et de la possibilité qu’il a de bénéficier d’une prise en charge psychologique;
+- k. des avantages attendus de la transplantation, des inconvénients qu’elle peut présenter et des éventuelles autres options thérapeutiques qui s’offrent au receveur.
 
-b.
+<sup>3</sup> Ils lui accordent un délai de réflexion raisonnable pour décider s’il donne son consentement ou non.
 
-aucune opposition de la part des proches non joignables n’est connue.
+<sup>4</sup> Ils documentent le processus d’information et conservent les documents pendant dix ans.
 
-Art. 6
+###### Art. 10 Vérification du caractère librement consenti et de la gratuité du don fait par une personne vivante
 
-Personne de confiance
+<sup>1</sup> Des organes, des tissus ou des cellules ne peuvent être prélevés sur une personne vivante que si un spécialiste indépendant, disposant de l’expérience nécessaire à ce type de vérification, s’est assuré que le donneur a librement consenti au don et que celui-ci est gratuit.
 
-1 Toute personne de plus de 16 ans est habilitée à désigner une personne de con-
+<sup>2</sup> Le spécialiste doit documenter la vérification et conserver les documents pendant dix ans, séparément du dossier médical.
 
-fiance en vertu de l’art. 8, al. 6, de la loi sur la transplantation.
-2 Si la personne décédée a désigné plusieurs personnes de confiance, le prélèvement
+<sup>3</sup> Si un donneur potentiel vivant est exclu du don, il a le droit de requérir un deuxième avis.
 
-est autorisé si:
-a.
+###### Art. 10a[^16] Suivi de l’état de santé des donneurs vivants
 
-toutes les personnes joignables dans un délai raisonnable donnent leur
-accord; et si
+<sup>1</sup>
 
-b.
+Le service chargé du suivi des donneurs vivants d’organes ou de cellules souches hématopoïétiques procède de la manière suivante pour évaluer l’état de santé des personnes concernées:
 
-aucune opposition de la part des personnes de confiance non joignables n’est
-connue.
+- a. il traite les données concernant le donneur vivant répertoriées à l’annexe 2, ch. 1, 2 et 3, let. a et b;
+- b.
+  il saisit notamment les données suivantes pour assurer le suivi de l’état de santé du donneur vivant:
+  - 1. l’activité professionnelle et la propre évaluation du donneur concernant ses capacités physiques et son état psychique avant le don,
+  - 2. les problèmes de santé, les difficultés professionnelles liés au don, la médication, la propre évaluation du donneur sur sa capacité à gérer le quotidien après le don;
+- c. il propose au donneur vivant de contrôler son état de santé à des intervalles appropriés;
+- d. il informe et conseille le donneur vivant, en particulier lorsque des résultats d’examens montrent que des mesures sont indiquées;
+- e. il analyse régulièrement les résultats des examens, publie l’analyse et la met, sous forme anonymisée, à la disposition de tous les centres qui effectuent des prélèvements d’organes ou de cellules souches hématopoïétiques sur des donneurs vivants;
+- f. il intègre à l’information destinée aux futurs donneurs vivants les données de santé pertinentes issues de l’analyse des résultats;
+- g. il tient et publie une statistique de tous les donneurs vivants de Suisse dont l’état de santé fait l’objet d’un suivi. La statistique est publiée de manière à rendre impossible toute identification.
 
-Section 2
+<sup>2</sup> Il collabore avec des services homologues étrangers et internationaux. Il est habilité à communiquer, sous forme anonymisée, les données saisies et l’analyse des résultats d’examens à des services étrangers et internationaux chargés du suivi des donneurs vivants.
 
-Constatation du décès et mesures médicales préliminaires
+###### Art. 11 Assurance
 
-Art. 7
+<sup>1</sup> Quiconque prélève des organes, des tissus ou des cellules sur une personne vivante doit veiller à ce qu’un contrat d’assurance au sens de la loi du 2 avril 1908 sur le contrat d’assurance[^17] ait été conclu pour cette personne pour les risques de décès et d’invalidité liés au prélèvement et pour une durée de douze mois au minimum à compter de la date du prélèvement.
 
-Constatation du décès
+<sup>2</sup> En cas de décès, la prestation d’assurance s’élève à 250 000 francs. Le droit à la prestation revient aux survivants.
 
-Le décès doit être constaté conformément aux directives mentionnées à l’annexe 1,
-ch. 1.
-Art. 8
+<sup>3</sup> Le montant à assurer pour une éventuelle invalidité est de 250 000 francs. La prestation d’assurance est calculée d’après les dispositions sur l’évaluation des indemnités pour atteinte à l’intégrité prévues dans l’annexe 3 de l’ordonnance du 20 décembre 1982 sur l’assurance-accidents[^18].
 
-Durée des mesures médicales préliminaires
+###### Art. 12 Indemnisation des frais
 
-Les mesures médicales préliminaires prises en vertu de l’art. 10, al. 3, de la loi sur la
-transplantation ne doivent pas durer plus de 72 heures après le décès du patient.
+Sont considérés comme autres coûts à rembourser en vertu de l’art. 14, al. 2, let. b, de la loi sur la transplantation tous les frais attestés que le prélèvement d’organes, de tissus ou de cellules occasionne au donneur, en particulier:
 
-Chapitre 3
-Prélèvement d’organes, de tissus ou de cellules sur des
-personnes vivantes
-Art. 9
+- a. les frais de déplacement;
+- b. les frais liés à la vérification de l’aptitude du donneur;
+- c.[^19] …
+- d. les frais engagés pour les auxiliaires rémunérés auxquels le donneur doit faire appel, notamment les aides ménagères ou les aides nécessaires à la prise en charge de personnes.
 
-Information du donneur vivant
+###### Art. 12a[^20] Versement de la somme forfaitaire pour le suivi de l’état de santé d’un donneur vivant
 
-1 Les médecins chargés du prélèvement d’organes, de tissus ou de cellules doivent
+<sup>1</sup> La somme forfaitaire visée à l’art. 15*a*, al. 4, let. a, de la loi sur la transplantation est fixée dans l’annexe 3.
 
-fournir au donneur potentiel des informations exhaustives et compréhensibles, par
-oral et par écrit, avant de procéder au prélèvement.
-2 Ils l’informent notamment:
+<sup>2</sup> La somme est due dès que le service chargé du suivi des donneurs vivants a déclaré le don auprès de l’institution commune. Cette dernière réclame le montant en question à l’assureur concerné.
 
-4
+<sup>3</sup> En cas de litige sur le versement de la somme forfaitaire entre l’assureur et l’institution commune, celle-ci rend une décision au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^21].
 
-a.
+###### Art. 12b[^22] Fonds chargé du suivi des donneurs vivants
 
-du but et du déroulement des examens préliminaires et de l’intervention;
+<sup>1</sup>
 
-b.
+L’institution commune informe l’Office fédéral de la santé publique (OFSP):
 
-du fait que le don doit être librement consenti et gratuit et qu’il est punissable s’il est effectué à titre onéreux;
+- a. en temps voulu, d’un éventuel surplus ou déficit de couverture du fonds;
+- b. jusqu’à la fin du mois de juin, de la fortune du fonds au 31 décembre de l’année précédente ainsi que des frais d’administration du fonds pour l’année précédente et du rendement des placements.
 
-O sur la transplantation
+<sup>2</sup> Elle effectue en deux tranches le versement visé à l’art. 15*b*, al. 3, de la loi sur la transplantation au service chargé du suivi des donneurs vivants; la première est payée au 15 janvier et la deuxième au 15 juillet.
 
-810.211
+<sup>3</sup> Elle veille à la sécurité des placements de la fortune du fonds et garantit les liquidités nécessaires.
 
-c.
+<sup>4</sup> Elle remet à l’OFSP un rapport annuel sur son activité, au plus tard à la fin juin. Ce document fait partie des rapports visés à l’art. 46 de la loi du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^23].
 
-des risques à court et à long terme que le don peut présenter pour la santé du
-donneur;
+###### Art. 12c[^24] Gestion du service chargé du suivi des donneurs vivants
 
-d.
+<sup>1</sup>
 
-de la durée probable de son hospitalisation et de l’étendue de l’incapacité de
-travail ou des autres contraintes qui pourraient lui être imposées;
+La gestion du service chargé du suivi des donneurs vivants est confiée à:
 
-e.
+- a. la Fondation pour le suivi des donneurs vivants d’organes en ce qui concerne le suivi de l’état de santé de donneurs d’organes;
+- b. Transfusion CRS Suisse SA en ce qui concerne le suivi de l’état de santé des donneurs de cellules souches hématopoïétiques.
 
-de la nécessité, pour le donneur, de se soumettre à des examens de santé
-réguliers;
+<sup>2</sup> À cet effet, l’OFSP conclut avec la Fondation pour le suivi des donneurs vivants d’organes et Transfusion CRS Suisse SA un accord, en règle générale limité à quatre ans. Cet accord règle notamment les prestations à fournir et la rémunération versée par la Confédération.
 
-f.
+###### Art. 12d[^25] Contribution de la Confédération
 
-de l’obligation, pour le centre de transplantation, d’assurer le suivi de l’état
-de santé du donneur;
+La Confédération verse en deux tranches la contribution visée à l’art. 15*a*, al. 3, de la loi sur la transplantation au service chargé du suivi des donneurs vivants. La contribution peut être versée sous forme forfaitaire.
 
-g.
+###### Art. 12e[^26] Estimation et décompte des coûts
 
-de l’assurance prévue à l’art. 11 et de l’indemnisation des frais en vertu de
-l’art. 12;
+<sup>1</sup> Le service chargé du suivi des donneurs vivants communique à l’institution commune et à l’OFSP, jusqu’à la fin du mois d’octobre, une estimation des coûts pour le suivi de l’état de santé des donneurs vivants pour l’année suivante et il les justifie.
 
-h.
+<sup>2</sup> Il présente à l’OFSP et à l’institution commune, jusqu’à la fin du mois de mars, le décompte des coûts de l’année précédente. Une éventuelle différence entre l’estimation et le décompte des coûts est compensée lors du versement de la deuxième tranche de versement visée à l’art. 12*b*, al. 2, ou à l’art. 12*d.*
 
-des principes généraux du traitement des données;
+###### Art. 12f[^27] Cas spéciaux de prise en charge des coûts
 
-i.
+<sup>1</sup> Quiconque en Suisse prélève sur une personne vivante un organe destiné à une personne assurée auprès d’un assureur étranger doit veiller à ce que ce dernier paie par avance les coûts du suivi de l’état de santé du donneur ou qu’il fourni au préalable une garantie de prise en charge de ces frais.
 
-du droit qu’il a de s’opposer au don sans avoir à motiver son refus ou de
-révoquer son consentement sans aucune condition de forme;
+<sup>2</sup> En cas de prélèvement en Suisse de cellules souches hématopoïétiques sur un donneur vivant qui sont destinées à une personne à l’étranger, le service chargé du suivi des donneurs vivants réclame au registre des cellules souches étranger ou au service chargé du suivi des donneurs vivants étranger le montant couvrant les coûts relatifs au suivi de l’état de santé du donneur et il verse les moyens financiers reçus au fonds chargé du suivi des donneurs vivants.
 
-j.
+<sup>3</sup> Lorsqu’un État tiers assure le suivi de l’état de santé du donneur et que le receveur est soumis à l’assurance-maladie obligatoire en Suisse, la somme forfaitaire correspond au coût du suivi de l’état de santé attesté par l’État tiers, ou au maximum au montant de la somme forfaitaire prévue à l’annexe 3.
 
-des conséquences psychiques que le don fait par un donneur vivant peut
-avoir sur ce dernier et de la possibilité qu’il a de bénéficier d’une prise en
-charge psychologique;
+<sup>4</sup> Si, en cas de transplantation croisée impliquant une paire incompatible en Suisse et une paire incompatible à l’étranger, un service du pays en question assure le suivi de l’état de santé du donneur de la paire étrangère, l’assureur du receveur suisse prend en charge la somme forfaitaire pour le suivi de l’état de santé du donneur formant une paire incompatible avec ce receveur.
 
-k.
+# Chapitre 4 Utilisation d’organes, de tissus et de cellules
 
-des avantages attendus de la transplantation, des inconvénients qu’elle peut
-présenter et des éventuelles autres options thérapeutiques qui s’offrent au
-receveur.
+## Section 1 Dispositions générales
 
-3 Ils lui accordent un délai de réflexion raisonnable pour décider s’il donne son
+###### Art. 13[^28] Assurance qualité
 
-consentement ou non.
-4 Ils documentent le processus d’information et conservent les documents pendant
+<sup>1</sup> Quiconque utilise des organes, des tissus ou des cellules doit disposer d’un système d’assurance qualité correspondant à l’état de la science et de la technique.
 
-dix ans.
-Art. 10
+<sup>2</sup>
 
-Vérification du caractère librement consenti et de la gratuité du don
-fait par une personne vivante
+L’état de la science et de la technique est notamment déterminé par:
 
-1 Des organes, des tissus ou des cellules ne peuvent être prélevés sur une personne
+- a. les directives nationales et internationales;
+- b. les recommandations d’organisations spécialisées nationales et internationales;
+- c. les guides de l’OFSP.
 
-vivante que si un spécialiste indépendant, disposant de l’expérience nécessaire à ce
-type de vérification, s’est assuré que le donneur a librement consenti au don et que
-celui-ci est gratuit.
-2 Le spécialiste doit documenter la vérification et conserver les documents pendant
+###### Art. 14[^29] Devoir de diligence
 
-dix ans, séparément du dossier médical.
-3 Si un donneur potentiel vivant est exclu du don, il a le droit de requérir un deu-
+<sup>1</sup> L’utilisation d’organes, de tissus ou de cellules doit être adaptée à l’état de la science et de la technique.
 
-xième avis.
-Art. 11
+<sup>2</sup>
 
-Assurance
+L’état de la science et de la technique est notamment déterminé par:
 
-1 Quiconque prélève des organes, des tissus ou des cellules sur une personne vivante
+- a. les directives nationales et internationales;
+- b. les recommandations d’organisations spécialisées nationales et internationales;
+- c. les guides de l’OFSP.
 
-doit veiller à ce qu’un contrat d’assurance au sens de la loi du 2 avril 1908 sur le
-contrat d’assurance10 ait été conclu pour cette personne pour les risques de décès et
-10
+## Section 2 Obligation de déclarer
 
-RS 221.229.1
+###### Art. 15[^30] Communication à l’OFSP des transplantations effectuées à l’étranger
 
-5
+<sup>1</sup>
 
-810.211
+En cas de transplantation effectuée à l’étranger, le médecin qui assure le suivi du patient communique à l’OFSP, dans le délai d’une année à compter du début du suivi, les données suivantes:
 
-Médecine et dignité humaine
+- a. l’organe qui a été transplanté et son état de fonctionnement;
+- b. l’année de naissance, le sexe, la nationalité, le pays de résidence ainsi que le statut vital du receveur;
+- c. l’année de naissance et le sexe du donneur;
+- d. l’indication précisant si l’organe a été prélevé sur une personne vivante ou sur une personne décédée;
+- e. en cas de don par une personne vivante: le lien existant entre le donneur et le receveur;
+- f. les complications graves survenues durant la première année après la transplantation, notamment les infections avec des agents pathogènes;
+- g. le mois et l’année de la transplantation;
+- h. le pays où la transplantation a été effectuée;
+- i. l’indication précisant si le receveur était inscrit ou non sur une liste d’attente en Suisse et, le cas échéant, la date de l’inscription.
 
-d’invalidité liés au prélèvement et pour une durée de douze mois au minimum à
-compter de la date du prélèvement.
-2 En cas de décès, la prestation d’assurance s’élève à 250 000 francs. Le droit à la
+<sup>2</sup> L’OFSP analyse régulièrement les données, publie l’analyse et la met à la disposition des centres de transplantation à fins d’information des personnes en liste d’attente.
 
-prestation revient aux survivants.
-3 Le montant à assurer pour une éventuelle invalidité est de 250 000 francs. La
+<sup>3</sup> L’OFSP transmet régulièrement les données au Comité européen sur la transplantation d’organes, sous une forme anonymisée.
 
-prestation d’assurance est calculée d’après les dispositions sur l’évaluation des
-indemnités pour atteinte à l’intégrité prévues dans l’annexe 3 de l’ordonnance du
-20 décembre 1982 sur l’assurance-accidents11.
-Art. 12
+###### Art. 15a[^31] Communication à l’OFSP des dons faits par des donneurs vivants
 
-Indemnisation des frais
+<sup>1</sup>
 
-Sont considérés comme autres coûts à rembourser en vertu de l’art. 14, al. 2, let. b,
-de la loi sur la transplantation tous les frais attestés que le prélèvement d’organes, de
-tissus ou de cellules occasionne au donneur, en particulier:
-a.
+Quiconque prélève des organes sur un donneur vivant doit communiquer les données suivantes à l’OFSP:
 
-les frais de déplacement;
+- a. la nationalité du donneur et du receveur;
+- b. le pays de résidence du donneur et du receveur; si l’installation en Suisse date de moins de trois mois, le pays de résidence précédent doit également être communiqué;
+- c. le lien existant entre le donneur et le receveur; en cas de don croisé, le lien existant entre le donneur et le receveur de la paire incompatible;
+- d. l’organe qui a été prélevé et la date du prélèvement;
+- e. l’indication précisant si l’organe prélevé a été transplanté et la date de la transplantation;
+- f. l’indication précisant si le donneur accepte ou non un suivi de son état de santé et, le cas échéant, la raison pour laquelle il s’y oppose.
 
-b.
+<sup>2</sup> La communication doit avoir lieu au plus tard une semaine après le prélèvement.
 
-les frais liés à la vérification de l’aptitude du donneur;
+<sup>3</sup> Elle est saisie en ligne dans la banque de données Swiss Organ Allocation Software (SOAS).
 
-c.
+###### Art. 15b[^32] Communication des dons au service chargé du suivi des donneurs vivants et à l’institution commune
 
-les frais découlant du suivi à vie de l’état de santé du donneur conformément
-à l’art. 16, let. e, ch. 2;
+<sup>1</sup>
 
-d.
+Quiconque prélève des organes sur un donneur vivant doit communiquer les données ci-après aux services suivants:
 
-les frais engagés pour les auxiliaires rémunérés auxquels le donneur doit
-faire appel, notamment les aides ménagères ou les aides nécessaires à la
-prise en charge de personnes.
+- a. au service chargé du suivi des donneurs vivants: les données visées à l’annexe 2, ch 1.1, 2 et 3, let. a et b;
+- b. à l’institution commune: les données visées à l’annexe 2, ch. 3, let. c.
 
-Chapitre 4
-Section 1
+<sup>2</sup> Quiconque prélève des cellules souches hématopoïétiques sur un donneur vivant doit communiquer au service chargé du suivi des donneurs vivants les données visées à l’annexe 2, ch. 1.2, let. a à f, h et j, ch. 2.2, let. a et c.
 
-Utilisation d’organes, de tissus et de cellules
-Dispositions générales
+<sup>3</sup>
 
-Art. 13
+Quiconque transplante des cellules souches hématopoïétiques doit communiquer les données ci-après aux services suivants:
 
-Assurance qualité
+- a. au service chargé du suivi des donneurs vivants: les données visées à l’annexe 2, ch. 1.2, let. g et i, ch. 2.2, let. b et d, ainsi que ch. 3, let. a et b;
+- b. à l’institution commune: les données visées à l’annexe 2, ch. 3, let. c.
 
-Quiconque utilise des organes, des tissus ou des cellules doit disposer d’un système
-d’assurance qualité conformément à l’annexe 2, ch. 1.
-Art. 14
+<sup>4</sup> Si le prélèvement n’a pas lieu, mais que des mesures médicales visant à obtenir des cellules souches hématopoïétiques ont déjà été prises et que celles-ci nécessitent un suivi de l’état de santé du donneur vivant, la communication des données visées à l’al. 2 incombe à celui qui a ordonné les mesures. La personne qui voulait effectuer la transplantation communique les données visées à l’al. 3.
 
-Réglementations internationales
+<sup>5</sup> Les données sont communiquées uniquement si le donneur y consent. Le décès du donneur, s’il est dû au don, doit impérativement être communiqué. Dans ce cas, ses données personnelles doivent être anonymisées avant d’être transmises.
 
-1 Toutes les activités effectuées entre le moment où l’organe est prélevé et l’instant
+<sup>6</sup> La communication doit s’effectuer au plus tard une semaine après le prélèvement d’organe ou de cellules souches hématopoïétiques ou après la prise de mesures médicales. La personne à laquelle incombe l’obligation de déclarer communique les données visées à l’annexe 2, ch. 1.1, let. i et j, ainsi que ch. 1.2, let. c et j, au plus tard une semaine après qu’elle en a eu connaissance.
 
-qui précède la greffe sont régies par l’annexe 2, ch. 2.
-2 Toutes les activités en rapport avec le prélèvement, la préparation et le stockage de
+###### Art. 15c[^33] Communication à l’institution commune des dons faits par des donneurs vivants
 
-tissus ou de cellules, exception faite des cellules souches hématopoïétiques, sont
-régies par l’annexe 2, ch. 3, et par les règles de Bonnes pratiques de fabrication
-(BPF) visées à l’annexe 3.
-3 L’utilisation de cellules souches hématopoïétiques est régie par l’annexe 4; la
+Le service chargé du suivi des donneurs vivants communique immédiatement à l’institution commune les dons ainsi que les données visées à l’annexe 2, ch. 2 et 3, let. a et b.
 
-procédure à suivre en cas de réactivité aux tests est régie par l’annexe 5, ch. 6.
+###### Art. 15d[^34] Déclaration à l’Institut suisse des produits thérapeutiques des activités impliquant des tissus et des cellules
 
-11
+Quiconque souhaite préparer, transmettre, stocker, importer ou exporter des tissus ou des cellules en vue d’une transplantation autogène doit le déclarer à l’Institut suisse des produits thérapeutiques avant le début de l’activité.
 
-6
+###### Art. 15e[^35] Déclaration sommaire à l’OFSP des prélèvements et transplantations d’organes, de tissus ou de cellules
 
-RS 832.202
+<sup>1</sup>
 
-O sur la transplantation
+Quiconque prélève ou transplante des tissus ou des cellules doit le déclarer à l’OFSP au plus tard à la fin du mois d’avril de l’année suivante en indiquant:
 
-Section 2
+- a. la nature et le nombre de tissus prélevés;
+- b. la nature des cellules et le nombre d’unités de cellules prélevées;
+- c. le nombre de donneurs de tissus et de cellules, répartis selon la nature des tissus et des cellules prélevés;
+- d. le nombre de tissus et d’unités de cellules traités, répartis selon la nature des tissus et des cellules;
+- e. le nombre de tissus et d’unités de cellules transmis à d’autres institutions suisses, répartis selon la nature des tissus et des cellules;
+- f. la nature et le nombre de tissus transplantés;
+- g. la nature des cellules et le nombre d’unités de cellules transplantées;
+- h. le nombre de bénéficiaires d’une transplantation, répartis selon la nature des tissus et des cellules transplantés;
+- i. le nombre de transplantations effectuées, réparties selon la nature des tissus et des cellules.
 
-Obligation de déclarer
+<sup>2</sup>
 
-Art. 15
+Quiconque prélève des organes pour préparer des tissus ou des cellules en vue d’une transplantation doit le déclarer à l’OFSP au plus tard à la fin du mois d’avril de l’année suivante en indiquant:
 
-Prélèvement d’organes, de tissus et de cellules12
+- a. la nature et le nombre d’organes prélevés en précisant la nature des tissus ou cellules préparés;
+- b. le nombre de donneurs d’organes, répartis selon la nature des tissus et des cellules prélevés.
 
-810.211
+<sup>3</sup>
 
-La déclaration concernant le prélèvement d’organes, de tissus ou de cellules ou la
-transplantation de tissus ou de cellules doit être déposée au plus tard à la fin du mois
-d’avril pour l’année civile écoulée et indiquer:
-a.
+Quiconque prélève ou transplante des organes provenant de donneurs décédés qui ne sont pas attribués selon les art. 16 à 23 de la loi sur la transplantation doit le déclarer à l’OFSP au plus tard à la fin du mois d’avril de l’année suivante en indiquant:
 
-la nature et le nombre des organes ou tissus prélevés;
+- a. la nature et le nombre d’organes prélevés;
+- b. le nombre de donneurs, répartis selon la nature des organes prélevés;
+- c. la nature et le nombre d’organes transplantés;
+- d. le nombre de bénéficiaires d’une transplantation, répartis selon la nature des organes transplantés.
 
-b.
+## Section 3 Régime et conditions d’octroi de l’autorisation
 
-la nature des cellules prélevées et le nombre de prélèvements de cellules;
-
-c.
-
-la nature et le nombre des tissus transplantés;
-
-d.
-
-la nature des cellules transplantées et le nombre de transplantations de cellules.
-
-Art. 15a13
-
-Stockage de cellules souches hématopoïétiques issues du sang
-ombilical en vue d’une transplantation autogène
-
-Quiconque souhaite stocker des cellules souches hématopoïétiques issues du sang de
-cordon ombilical en vue d’une transplantation autogène, doit le déclarer à l’Office
-fédéral de la santé publique (OFSP) avant le début de l’activité.
-
-Section 3
-
-Régime et conditions d’octroi de l’autorisation
-
-Art. 16
-
-Transplantation d’organes
+###### Art. 16 Transplantation d’organes
 
 L’autorisation de transplanter des organes est délivrée si:
 
-12
-13
+- a. l’entreprise dispose d’un responsable technique ayant les connaissances et l’expérience nécessaires, habilité à donner des instructions dans son domaine d’activité et responsable de la qualité;
+- b. les spécialités médicales requises à l’annexe 6, ch. 1, sont représentées et que le personnel médical nécessaire est disponible;
+- c. les locaux, les appareils et les équipements techniques sont adaptés à l’intervention en question et à l’état de la science et de la technique (annexe 6, ch. 2);
+- d.[^36] le système d’assurance qualité correspond à l’état de la science et de la technique.
+- e.[^37] …
 
-a.
-
-l’entreprise dispose d’un responsable technique ayant les connaissances et
-l’expérience nécessaires, habilité à donner des instructions dans son domaine
-d’activité et responsable de la qualité;
-
-b.
-
-les spécialités médicales requises à l’annexe 6, ch. 1, sont représentées et
-que le personnel médical nécessaire est disponible;
-
-c.
-
-les locaux, les appareils et les équipements techniques sont adaptés à
-l’intervention en question et à l’état de la science et de la technique
-(annexe 6, ch. 2);
-
-d.
-
-le système d’assurance qualité respecte les exigences fixées dans l’annexe 2,
-ch. 1;
-
-e.
-
-le système d’assurance qualité intègre en outre un suivi de l’état de santé du
-donneur vivant propre à garantir que:
-
-Introduit par le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
-(RO 2008 4461).
-Introduit par le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
-(RO 2008 4461).
-
-7
-
-810.211
-1.
-2.
-3.
-4.
-5.
-
-Art. 17
-
-Médecine et dignité humaine
-
-les données médicales et psychosociales recueillies avant et après l’opération seront saisies et documentées avec le consentement du donneur
-vivant,
-le donneur vivant se verra proposer, pendant toute sa vie, des examens
-de santé à intervalles appropriés,
-les résultats des examens seront régulièrement soumis à une évaluation
-scientifique et qu’ils seront mis à la disposition de tous les centres de
-transplantation,
-le donneur vivant sera informé et conseillé si les résultats des examens
-révèlent la nécessité de prendre certaines mesures,
-les constatations faites quant à l’impact sur la santé seront intégrées
-dans les informations fournies aux futurs donneurs vivants.
-Stockage de tissus ou de cellules
+###### Art. 17 Stockage de tissus ou de cellules
 
 L’autorisation de stocker des tissus ou des cellules est délivrée si:
-a.
 
-l’entreprise dispose d’un responsable technique ayant les connaissances et
-l’expérience nécessaires, habilité à donner des instructions dans son domaine
-d’activité et responsable de la qualité;
+- a. l’entreprise dispose d’un responsable technique ayant les connaissances et l’expérience nécessaires, habilité à donner des instructions dans son domaine d’activité et responsable de la qualité;
+- b.[^38] le système d’assurance qualité correspond à l’état de la science et de la technique.
 
-b.
+###### Art. 18 Importation et exportation de tissus ou de cellules ainsi que d’organes dont l’attribution n’est pas définie selon les art. 16 à 23 de la loi sur la transplantation
 
-le système d’assurance qualité respecte les exigences fixées dans l’annexe 2,
-ch. 1.
+L’autorisation d’importer ou d’exporter des tissus ou des cellules ainsi que des organes dont l’attribution n’est pas définie selon les art. 16 à 23 de la loi sur la transplantation est délivrée si:
 
-Art. 18
+- a. l’entreprise dispose d’un responsable technique ayant les connaissances et l’expérience nécessaires, habilité à donner des instructions dans son domaine d’activité et responsable de la qualité;
+- b.[^39] le système d’assurance qualité correspond à l’état de la science et de la technique.
 
-Importation et exportation de tissus ou de cellules ainsi que
-d’organes dont l’attribution n’est pas définie selon les art. 16 à 23 de
-la loi sur la transplantation
+###### Art. 19 Utilisation d’organes, de tissus ou de cellules génétiquement modifiés
 
-L’autorisation d’importer ou d’exporter des tissus ou des cellules ainsi que des
-organes dont l’attribution n’est pas définie selon les art. 16 à 23 de la loi sur la
-transplantation est délivrée si:
-a.
+<sup>1</sup> Toute personne qui souhaite transplanter, dans le cadre d’un traitement standard, des organes, des tissus ou des cellules génétiquement modifiés, ou les remettre à des tiers, doit être titulaire d’une autorisation de l’OFSP.[^40]
 
-l’entreprise dispose d’un responsable technique ayant les connaissances et
-l’expérience nécessaires, habilité à donner des instructions dans son domaine
-d’activité et responsable de la qualité;
+<sup>2</sup>
 
-b.
+L’autorisation est délivrée si:
 
-le système d’assurance qualité respecte les exigences fixées dans l’annexe 2,
-ch. 1.
+- a. l’entreprise dispose d’un responsable technique ayant les connaissances et l’expérience nécessaires, habilité à donner des instructions dans son domaine d’activité et responsable de la qualité;
+- b. la qualité et la sécurité biologique des organes, des tissus ou des cellules génétiquement modifiés sont garanties vis-à-vis des patients et, en général, pour l’être humain, les animaux et l’environnement;
+- c. l’Office fédéral de l’environnement (OFEV) a, en considération de la protection de l’environnement et de la protection indirecte de l’être humain, donné son accord pour le traitement standard.
 
-Art. 19
+## Section 4 Obligations des titulaires d’une autorisation
 
-Utilisation d’organes, de tissus ou de cellules génétiquement
-modifiés
+###### Art. 20 Obligations des centres de transplantation
 
-1 Toute personne qui souhaite transplanter, dans le cadre d’un traitement standard,
+<sup>1</sup> Les centres de transplantation doivent publier et transmettre à l’OFSP, au plus tard à la fin du mois de juin, les résultats des transplantations effectuées pendant l’année civile écoulée.
 
-des organes, des tissus ou des cellules génétiquement modifiés, ou les remettre à des
-tiers, doit être titulaire d’une autorisation de l’OFSP.14
-2 L’autorisation est délivrée si:
+<sup>2</sup>
 
-14
+Les résultats doivent notamment indiquer:
 
-8
+- a. la nature et le nombre de transplantations et de retransplantations ainsi que le taux de retransplantations;
+- b. le taux de survie des receveurs après un, six et douze mois, puis annuellement;
+- c. le taux de survie des organes après un, six et douze mois, puis annuellement;
+- d.[^41] les informations importantes concernant les effets et effets secondaires de la thérapie immunosuppressive;
+- d<sup>bis</sup>.[^42] les facteurs importants, comme le type de don, les caractéristiques tissulaires et le groupe sanguin, qui influent sur le taux de survie des organes et des receveurs;
+- d<sup>ter</sup>.[^43] l’âge et le sexe des donneurs et des receveurs;
+- e. le nombre de patients ayant développé un cancer après une transplantation, les types de cancer concernés et le temps écoulé entre la transplantation et l’apparition du cancer;
+- f. toute autre donnée que les centres de transplantation collectent à partir d’études ou de registres nationaux et internationaux ainsi que les évaluations y relatives.[^44]
 
-Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
-(RO 2008 4461).
+<sup>3</sup>
 
-O sur la transplantation
+Le Département fédéral de l’intérieur peut:
 
-810.211
+- a. fixer des critères pour la consignation et l’évaluation des résultats de la transplantation;
+- b. prévoir que les centres de transplantation soumettent à l’OFSP d’autres données si celles-ci sont nécessaires pour juger de la qualité des transplantations.
 
-a.
+<sup>4</sup>
 
-l’entreprise dispose d’un responsable technique ayant les connaissances et
-l’expérience nécessaires, habilité à donner des instructions dans son domaine
-d’activité et responsable de la qualité;
+Tout centre de transplantation qui interrompt provisoirement ou durablement un programme de transplantation doit:
 
-b.
+- a. prendre immédiatement les mesures nécessaires pour que les transplantations puissent être effectuées dans un autre centre si les patients concernés le souhaitent;
+- b. informer les patients concernés et le service national des attributions.
 
-la qualité et la sécurité biologique des organes, des tissus ou des cellules
-génétiquement modifiés sont garanties vis-à-vis des patients et, en général,
-pour l’être humain, les animaux et l’environnement;
+###### Art. 20a[^45] Correspondance des données entre l’OFSP et les centres de transplantation
 
-c.
+<sup>1</sup>
 
-l’Office fédéral de l’environnement (OFEV) a, en considération de la protection de l’environnement et de la protection indirecte de l’être humain, donné
-son accord pour le traitement standard.
+L’OFSP communique chaque année aux centres de transplantation les données ci-après relatives aux donneurs et aux receveurs enregistrés dans SOAS:
 
-Section 4
+- a. le numéro d’identification généré dans SOAS;
+- b. le sexe;
+- c. l’âge;
+- d. le groupe sanguin;
+- e. le centre de transplantation;
+- f. la date de la transplantation;
+- g. la provenance du don, à savoir: donneur vivant ou personne décédée;
+- h. le degré de gravité de la maladie du receveur et les transplantations dont il a éventuellement bénéficié.
 
-Obligations des titulaires d’une autorisation
+<sup>2</sup> Les centres de transplantation comparent les données et communiquent gratuitement à l’OFSP les lacunes ou les erreurs constatées. L’OFSP transmet les données rectifiées au service national des attributions.
 
-Art. 20
+###### Art. 21 Obligations des titulaires d’une autorisation de stockage
 
-Obligations des centres de transplantation
+<sup>1</sup> Le titulaire d’une autorisation de stockage de tissus ou de cellules doit conserver une quantité suffisante d’échantillons biologiques appropriés prélevés sur les donneurs, de façon à ce qu’ils puissent être soumis aux tests requis pendant les deux années qui suivent la transplantation des tissus ou des cellules.
 
-1 Les centres de transplantation doivent publier et transmettre à l’OFSP, au plus tard
+<sup>2</sup>
 
-à la fin du mois de juin, les résultats des transplantations effectuées pendant l’année
-civile écoulée.
-2 Les résultats doivent notamment indiquer:
+Il est tenu de déclarer à l’OFSP, au plus tard à la fin du mois d’avril, les données ci-après pour l’année civile écoulée:
 
-a.
+- a. la nature et le nombre des tissus qu’il a stockés;
+- b. la nature des cellules qu’il a stockées et leur nombre en doses unitaires;
+- c. le nombre d’entrées et de sorties de tissus ainsi que de cellules en doses unitaires.
 
-la nature et le nombre de transplantations et de retransplantations ainsi que le
-taux de retransplantations;
+###### Art. 22 Obligations des titulaires d’une autorisation d’importation ou d’exportation
 
-b.
+<sup>1</sup> Le titulaire d’une autorisation d’importation ou d’exportation ne peut importer ou exporter des organes, des tissus ou des cellules qu’en provenance ou à destination de services étrangers qui possèdent une autorisation d’utilisation de tissus, de cellules ou d’organes conforme à la législation de leur pays.
 
-le taux de survie des receveurs après un, six et douze mois, puis annuellement;
+<sup>2</sup>
 
-c.
+Il est tenu de déclarer à l’OFSP, au plus tard à la fin du mois d’avril, les données ci-après pour l’année civile écoulée:
 
-le taux de survie des organes après un, six et douze mois, puis annuellement;
+- a. la nature et le nombre des tissus ou des organes qu’il a importés ou exportés;
+- b. la nature des cellules qu’il a importées ou exportées et leur nombre en doses unitaires;
+- c. le pays d’origine, pour les importations, et le pays de destination, pour les exportations.
 
-d.
+## Section 5 Devoirs de diligence
 
-les informations importantes concernant les effets et effets secondaires de la
-thérapie immunosuppressive et l’influence de la compatibilité des caractéristiques tissulaires sur le fonctionnement de l’organe;
+###### Art. 23 Aptitude au don, obligation d’effectuer des tests et procédure à suivre en cas de réactivité aux tests
 
-e.
+<sup>1</sup> L’aptitude au don est évaluée par un médecin disposant de l’expérience requise ou par une personne formée à cette activité qui est placée sous la surveillance d’un médecin.
 
-le nombre de patients ayant développé un cancer après une transplantation,
-les types de cancer concernés et le temps écoulé entre la transplantation et
-l’apparition du cancer;
+<sup>2</sup> L’évaluation de l’aptitude au don, l’exclusion du don, l’obligation d’effectuer des tests, les tests à effectuer, les exigences auxquelles doivent satisfaire les tests effectués sur des tissus ou des cellules, ainsi que la procédure à suivre en cas de réactivité aux tests, sont régis par l’annexe 5.
 
-f.
+###### Art. 24 Communication au donneur de la réactivité au test
 
-toute autre donnée que les centres de transplantation collectent à partir
-d’études ou de registres nationaux et internationaux ainsi que les évaluations
-y relatives.15
+<sup>1</sup> La réactivité à un test ne peut être communiquée au donneur que si elle a été préalablement confirmée par des méthodes appropriées.
 
-3 Le Département fédéral de l’intérieur peut:
+<sup>2</sup> Cette communication doit être accompagnée d’une proposition de conseils et de suivi appropriés.
 
-15
+<sup>3</sup> Le donneur ne peut renoncer à obtenir la communication de la réactivité à un test que s’il n’y a aucun risque d’infection pour autrui.
 
-a.
+###### Art. 25 Désignation des organes, tissus ou cellules génétiquement modifiés
 
-fixer des critères pour la consignation et l’évaluation des résultats de la
-transplantation;
+Les organes, tissus ou cellules génétiquement modifiés doivent porter la mention «génétiquement modifiés».
 
-b.
+# Chapitre 5[^46] Essais cliniques
 
-prévoir que les centres de transplantation soumettent à l’OFSP d’autres données si celles-ci sont nécessaires pour juger de la qualité des transplantations.
+###### Art. 26
 
-Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
-(RO 2008 4461).
+L’ordonnance du 20 septembre 2013 sur les essais cliniques[^47] est applicable aux essais cliniques de transplantation d’organes, de tissus ou de cellules d’origine humaine.
 
-9
+###### Art. 27 à 33
 
-810.211
-
-Médecine et dignité humaine
-
-4 Tout centre de transplantation qui interrompt provisoirement ou durablement un
-
-programme de transplantation doit:
-a.
-
-prendre immédiatement les mesures nécessaires pour que les transplantations puissent être effectuées dans un autre centre si les patients concernés le
-souhaitent;
-
-b.
-
-informer les patients concernés et le service national des attributions.
-
-Art. 21
-
-Obligations des titulaires d’une autorisation de stockage
-
-1 Le titulaire d’une autorisation de stockage de tissus ou de cellules doit conserver
-
-une quantité suffisante d’échantillons biologiques appropriés prélevés sur les donneurs, de façon à ce qu’ils puissent être soumis aux tests requis pendant les deux
-années qui suivent la transplantation des tissus ou des cellules.
-2 Il est tenu de déclarer à l’OFSP, au plus tard à la fin du mois d’avril, les données
-
-ci-après pour l’année civile écoulée:
-a.
-
-la nature et le nombre des tissus qu’il a stockés;
-
-b.
-
-la nature des cellules qu’il a stockées et leur nombre en doses unitaires;
-
-c.
-
-le nombre d’entrées et de sorties de tissus ainsi que de cellules en doses unitaires.
-
-Art. 22
-
-Obligations des titulaires d’une autorisation d’importation ou
-d’exportation
-
-1 Le titulaire d’une autorisation d’importation ou d’exportation ne peut importer ou
-
-exporter des organes, des tissus ou des cellules qu’en provenance ou à destination de
-services étrangers qui possèdent une autorisation d’utilisation de tissus, de cellules
-ou d’organes conforme à la législation de leur pays.
-2 Il est tenu de déclarer à l’OFSP, au plus tard à la fin du mois d’avril, les données
-
-ci-après pour l’année civile écoulée:
-a.
-
-la nature et le nombre des tissus ou des organes qu’il a importés ou exportés;
-
-b.
-
-la nature des cellules qu’il a importées ou exportées et leur nombre en doses
-unitaires;
-
-c.
-
-le pays d’origine, pour les importations, et le pays de destination, pour les
-exportations.
-
-Section 5
-
-Devoirs de diligence
-
-Art. 23
-
-Aptitude au don, obligation d’effectuer des tests et procédure à
-suivre en cas de réactivité aux tests
-
-1 L’aptitude au don est évaluée par un médecin disposant de l’expérience requise ou
-
-par une personne formée à cette activité qui est placée sous la surveillance d’un
-médecin.
-10
-
-O sur la transplantation
-
-810.211
-
-2 L’évaluation de l’aptitude au don, l’exclusion du don, l’obligation d’effectuer des
-
-tests, les tests à effectuer, les exigences auxquelles doivent satisfaire les tests effectués sur des tissus ou des cellules, ainsi que la procédure à suivre en cas de réactivité
-aux tests, sont régis par l’annexe 5.
-Art. 24
-
-Communication au donneur de la réactivité au test
-
-1 La réactivité à un test ne peut être communiquée au donneur que si elle a été préa-
-
-lablement confirmée par des méthodes appropriées.
-2 Cette communication doit être accompagnée d’une proposition de conseils et de
-
-suivi appropriés.
-3 Le donneur ne peut renoncer à obtenir la communication de la réactivité à un test
-
-que s’il n’y a aucun risque d’infection pour autrui.
-Art. 25
-
-Désignation des organes, tissus ou cellules génétiquement modifiés
-
-Les organes, tissus ou cellules génétiquement modifiés doivent porter la mention
-«génétiquement modifiés».
-
-Chapitre 516 Essais cliniques
-Art. 26
-L’ordonnance du 20 septembre 2013 sur les essais cliniques17 est applicable aux
-essais cliniques de transplantation d’organes, de tissus ou de cellules d’origine
-humaine.
-Art. 27 à 33
 Abrogés
 
-Chapitre 6
-Utilisation de tissus ou de cellules issus d’embryons ou de fœtus
-Art. 34
+# Chapitre 6 Utilisation de tissus ou de cellules issus d’embryons ou de fœtus
 
-Conditions d’octroi de l’autorisation relatives aux qualifications du
-personnel et à l’exploitation
+###### Art. 34 Conditions d’octroi de l’autorisation relatives aux qualifications du personnel et à l’exploitation
 
-L’autorisation de transplanter des tissus ou des cellules issus d’embryons ou de
-fœtus est délivrée si:
+L’autorisation de transplanter des tissus ou des cellules issus d’embryons ou de fœtus est délivrée si:
 
-16
-17
+- a. l’entreprise dispose d’un responsable technique ayant les connaissances et l’expérience nécessaires, habilité à donner des instructions dans son domaine d’activité et responsable de la qualité;
+- b.[^48] le système d’assurance qualité correspond à l’état de la science et de la technique.
 
-Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais
-cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
-RS 810.305
+###### Art. 35 Information de la donneuse
 
-11
+<sup>1</sup>
 
-810.211
+La donneuse de tissus ou de cellules embryonnaires ou fœtaux obtenus par suite de l’interruption volontaire de grossesse ou de l’avortement spontané doit recevoir de la part d’un médecin spécialisé des informations exhaustives et compréhensibles, notamment sur:
 
-Médecine et dignité humaine
+- a. le but et la nature de l’utilisation qui sera faite des tissus ou des cellules;
+- b. les examens diagnostiques auxquels elle sera soumise aux fins de protéger le receveur.
 
-a.
+<sup>2</sup> Elle doit disposer d’un délai de réflexion raisonnable pour décider si elle donne son consentement ou non.
 
-l’entreprise dispose d’un responsable technique ayant les connaissances et
-l’expérience nécessaires, habilité à donner des instructions dans son domaine
-d’activité et responsable de la qualité;
+###### Art. 36 Information du couple concerné
 
-b.
+<sup>1</sup>
 
-le système d’assurance qualité respecte les exigences fixées dans l’annexe 2,
-ch. 1.
+Le couple concerné visé à l’art. 40 de la loi sur la transplantation doit recevoir de la part d’un médecin spécialisé des informations exhaustives et compréhensibles, notamment sur:
 
-Art. 35
+- a. le but et la nature de l’utilisation qui sera faite des tissus ou des cellules issus de l’embryon surnuméraire;
+- b. les examens diagnostiques auxquels le couple ou l’embryon surnuméraire seront soumis aux fins de protéger le receveur.
 
-Information de la donneuse
+<sup>2</sup> Il doit disposer d’un délai de réflexion raisonnable pour décider s’il donne son consentement ou non.
 
-1 La donneuse de tissus ou de cellules embryonnaires ou fœtaux obtenus par suite de
+# Chapitre 7 Procédure d’autorisation
 
-l’interruption volontaire de grossesse ou de l’avortement spontané doit recevoir de la
-part d’un médecin spécialisé des informations exhaustives et compréhensibles,
-notamment sur:
-a.
+###### Art. 37 Demande
 
-le but et la nature de l’utilisation qui sera faite des tissus ou des cellules;
+<sup>1</sup> La demande d’autorisation doit être adressée à l’OFSP.
 
-b.
+<sup>2</sup> …[^49]
 
-les examens diagnostiques auxquels elle sera soumise aux fins de protéger le
-receveur.
+<sup>3</sup>
 
-2 Elle doit disposer d’un délai de réflexion raisonnable pour décider si elle donne son
+La demande d’autorisation pour la transplantation, dans le cadre d’un traitement standard, d’organes, de tissus ou de cellules génétiquement modifiés ou pour leur remise à des tiers doit comprendre:
 
-consentement ou non.
-Art. 36
+- a. une documentation scientifique faisant état des résultats des essais cliniques et des examens précliniques;
+- b. les données relatives aux risques que les organes, les tissus ou les cellules présentent pour l’être humain, l’animal et l’environnement, y compris les analyses de risques effectuées en vertu de l’ordonnance du 25 août 1999 sur l’utilisation confinée[^50] ou en vertu d’une procédure à l’étranger relative aux systèmes confinés;
+- c. une évaluation des risques liés à la transplantation pour l’être humain, l’animal et l’environnement;
+- d. une description des mesures de sécurité nécessaires à la protection de l’être humain, de l’animal et de l’environnement, notamment afin d’empêcher la libération de microorganismes dans l’environnement pendant et après la transplantation, lors du transport, du stockage et du traitement des déchets.[^51]
 
-Information du couple concerné
+<sup>4</sup> …[^52]
 
-1 Le couple concerné visé à l’art. 40 de la loi sur la transplantation doit recevoir de la
+<sup>5</sup>
 
-part d’un médecin spécialisé des informations exhaustives et compréhensibles,
-notamment sur:
-a.
+La demande d’autorisation pour la transplantation, dans le cadre d’un traitement standard, de tissus ou de cellules issus d’embryons ou de fœtus doit comprendre:
 
-le but et la nature de l’utilisation qui sera faite des tissus ou des cellules issus
-de l’embryon surnuméraire;
+- a. une documentation scientifique faisant état des résultats des essais cliniques et des examens précliniques;
+- b. les documents et les formulaires rendant compte de l’information fournie à la donneuse ou au couple concerné et de leur consentement.
 
-b.
+###### Art. 38 Evaluation scientifique de la demande d’autorisation
 
-les examens diagnostiques auxquels le couple ou l’embryon surnuméraire
-seront soumis aux fins de protéger le receveur.
+<sup>1</sup> L’OFSP peut faire appel à des experts ou des organismes indépendants pour l’évaluation scientifique de la demande d’autorisation.
 
-2 Il doit disposer d’un délai de réflexion raisonnable pour décider s’il donne son
+<sup>2</sup> Il informe la commission d’éthique compétente des expertises effectuées sur les demandes d’autorisation d’essais cliniques.
 
-consentement ou non.
+###### Art. 39 Procédure de consultation
 
-Chapitre 7
+<sup>1</sup> L’OFSP statue sur les demandes concernant la transplantation et la remise à des tiers d’organes, de tissus ou de cellules génétiquement modifiés, après avoir recueilli l’avis de l’OFEV, de la Commission fédérale d’experts pour la sécurité biologique (CFSB) et de la Commission fédérale d’éthique pour la biotechnologie dans le domaine non humain (CENH).
 
-Procédure d’autorisation
+<sup>2</sup> Il communique sa décision à l’OFEV, à la CFSB, à la CENH et, en outre, à la commission d’éthique compétente lorsqu’il s’agit d’essais cliniques.
 
-Art. 37
+###### Art. 40 Inspection
 
-Demande
+<sup>1</sup> L’OFSP procède à une inspection pour vérifier si les conditions d’octroi de l’autorisation sont remplies. Il peut renoncer à une inspection s’il est établi d’une autre manière que les conditions d’octroi de l’autorisation sont remplies.
 
-1 La demande d’autorisation doit être adressée à l’OFSP.
-2 …18
-3 La demande d’autorisation pour la transplantation, dans le cadre d’un traitement
+<sup>2</sup> Il peut, en tout temps, procéder à des inspections complémentaires. Il peut charger les cantons ou des tiers de procéder à des inspections.
 
-standard, d’organes, de tissus ou de cellules génétiquement modifiés ou pour leur
-remise à des tiers doit comprendre:
+###### Art. 41 Etendue et durée de validité de l’autorisation
 
-18
+<sup>1</sup> L’autorisation est délivrée au nom du requérant; elle n’est pas transmissible.
 
-12
+<sup>2</sup> Sa durée de validité est de cinq ans au maximum.
 
-Abrogé par le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec
-effet au 1er janv. 2014 (RO 2013 3407).
+<sup>3</sup> …[^53]
 
-O sur la transplantation
-
-810.211
-
-a.
-
-une documentation scientifique faisant état des résultats des essais cliniques
-et des examens précliniques;
-
-b.
-
-les données relatives aux risques que les organes, les tissus ou les cellules
-présentent pour l’être humain, l’animal et l’environnement, y compris les
-analyses de risques effectuées en vertu de l’ordonnance du 25 août 1999 sur
-l’utilisation confinée19 ou en vertu d’une procédure à l’étranger relative aux
-systèmes confinés;
-
-c.
-
-une évaluation des risques liés à la transplantation pour l’être humain,
-l’animal et l’environnement;
-
-d.
-
-une description des mesures de sécurité nécessaires à la protection de l’être
-humain, de l’animal et de l’environnement, notamment afin d’empêcher la
-libération de microorganismes dans l’environnement pendant et après la
-transplantation, lors du transport, du stockage et du traitement des déchets.20
-
-4 …21
-5 La demande d’autorisation pour la transplantation, dans le cadre d’un traitement
-
-standard, de tissus ou de cellules issus d’embryons ou de fœtus doit comprendre:
-a.
-
-une documentation scientifique faisant état des résultats des essais cliniques
-et des examens précliniques;
-
-b.
-
-les documents et les formulaires rendant compte de l’information fournie à
-la donneuse ou au couple concerné et de leur consentement.
-
-Art. 38
-
-Evaluation scientifique de la demande d’autorisation
-
-1 L’OFSP
-
-peut faire appel à des experts ou des organismes indépendants pour
-l’évaluation scientifique de la demande d’autorisation.
-2 Il informe la commission d’éthique compétente des expertises effectuées sur les
-
-demandes d’autorisation d’essais cliniques.
-Art. 39
-
-Procédure de consultation
-
-1 L’OFSP statue sur les demandes concernant la transplantation et la remise à des
-
-tiers d’organes, de tissus ou de cellules génétiquement modifiés, après avoir recueilli
-l’avis de l’OFEV, de la Commission fédérale d’experts pour la sécurité biologique
-(CFSB) et de la Commission fédérale d’éthique pour la biotechnologie dans le
-domaine non humain (CENH).
-2 Il communique sa décision à l’OFEV, à la CFSB, à la CENH et, en outre, à la
-
-commission d’éthique compétente lorsqu’il s’agit d’essais cliniques.
-
-19
-20
-21
-
-RS 814.912
-Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais
-cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
-Abrogé par le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec
-effet au 1er janv. 2014 (RO 2013 3407).
-
-13
-
-810.211
-Art. 40
-
-Médecine et dignité humaine
-
-Inspection
-
-1 L’OFSP
-
-procède à une inspection pour vérifier si les conditions d’octroi de
-l’autorisation sont remplies. Il peut renoncer à une inspection s’il est établi d’une
-autre manière que les conditions d’octroi de l’autorisation sont remplies.
-
-2 Il peut, en tout temps, procéder à des inspections complémentaires. Il peut charger
-
-les cantons ou des tiers de procéder à des inspections.
-Art. 41
-
-Etendue et durée de validité de l’autorisation
-
-1 L’autorisation est délivrée au nom du requérant; elle n’est pas transmissible.
-2 Sa durée de validité est de cinq ans au maximum.
-3 …22
-
-Art. 42
-
-Suspension et retrait
+###### Art. 42 Suspension et retrait
 
 L’OFSP peut suspendre ou retirer l’autorisation lorsque:
-a.
 
-les conditions d’octroi de l’autorisation ne sont pas ou ne sont plus remplies;
+- a. les conditions d’octroi de l’autorisation ne sont pas ou ne sont plus remplies;
+- b. le titulaire de l’autorisation ne respecte pas les obligations qui lui sont assignées;
+- c. de nouvelles informations relatives à l’innocuité ou aux bases scientifiques l’exigent.
 
-b.
-
-le titulaire de l’autorisation ne respecte pas les obligations qui lui sont assignées;
-
-c.
-
-de nouvelles informations relatives à l’innocuité ou aux bases scientifiques
-l’exigent.
-
-Art. 43
-
-Publication
+###### Art. 43 Publication
 
 L’OFSP publie:
-a.
 
-une fois par an, l’identité des personnes titulaires d’une autorisation et la
-description de l’activité autorisée;
+- a. une fois par an, l’identité des personnes titulaires d’une autorisation et la description de l’activité autorisée;
+- b. dans un délai de 30 jours, les décisions d’octroi, de retrait ou de suspension d’une autorisation et les avis d’expiration d’une autorisation.
 
-b.
+###### Art. 44 Prescriptions techniques relatives au régime d’autorisation et de déclaration
 
-dans un délai de 30 jours, les décisions d’octroi, de retrait ou de suspension
-d’une autorisation et les avis d’expiration d’une autorisation.
+Le Département fédéral de l’intérieur peut édicter des prescriptions techniques relatives au régime d’autorisation et de déclaration et aux dossiers; il tient compte des normes internationales pertinentes.
 
-Art. 44
+# Chapitre 8 Exécution
 
-Prescriptions techniques relatives au régime d’autorisation et
-de déclaration
+## Section 1 Tâches des cantons et des coordinateurs locaux
 
-Le Département fédéral de l’intérieur peut édicter des prescriptions techniques
-relatives au régime d’autorisation et de déclaration et aux dossiers; il tient compte
-des normes internationales pertinentes.
+###### Art. 45 Définition et garantie des procédures
 
-22
+<sup>1</sup>
 
-14
+Les cantons veillent à ce que les hôpitaux dotés d’un service de soins intensifs définissent notamment les procédures ci-après et assurent leur déroulement 24 heures sur 24:
 
-Abrogé par le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec
-effet au 1er janv. 2014 (RO 2013 3407).
+- a. identification et prise en charge des donneurs potentiels d’organes, de tissus ou de cellules et communication de leurs noms au coordinateur local;
+- b. constatation du décès;
+- c. information et prise en charge des proches, demande du consentement y comprise.
 
-O sur la transplantation
+<sup>2</sup> Ils veillent à ce que les hôpitaux dotés d’un service de soins intensifs communiquent le nom des coordinateurs locaux au service national des attributions.
 
-Chapitre 8
-Section 1
+###### Art. 46 Tâches au sein des centres de transplantation
 
-Exécution
-Tâches des cantons et des coordinateurs locaux
+<sup>1</sup>
 
-Art. 45
+Le coordinateur local veille à ce qu’au sein du centre de transplantation les procédures ci-après soient correctement engagées et coordonnées:
 
-Définition et garantie des procédures
+- a. communication au service national des attributions du nom des patients à inscrire sur la liste d’attente ou à radier de cette liste;
+- b. identification et prise en charge des donneurs potentiels d’organes, de tissus ou de cellules;
+- c. constatation du décès;
+- d. information et prise en charge des proches, demande du consentement y comprise;
+- e. communication au service national des attributions du nom des donneurs;
+- f. communication au service national des attributions des transplantations d’organe;
+- g. notification aux banques de tissus et de cellules de l’existence de donneurs.
 
-810.211
+<sup>2</sup> Il est responsable de l’assurance qualité et du contrôle des procédures définies à l’al. 1.
 
-1 Les cantons veillent à ce que les hôpitaux dotés d’un service de soins intensifs
+<sup>3</sup> Il collabore avec le service national des attributions, les autres centres de transplantation, les hôpitaux et les banques de tissus et de cellules.
 
-définissent notamment les procédures ci-après et assurent leur déroulement
-24 heures sur 24:
-a.
+###### Art. 47 Tâches au sein des hôpitaux
 
-identification et prise en charge des donneurs potentiels d’organes, de tissus
-ou de cellules et communication de leurs noms au coordinateur local;
+<sup>1</sup>
 
-b.
+Le coordinateur local veille à ce qu’au sein de l’hôpital les procédures ci-après soient correctement engagées et coordonnées:
 
-constatation du décès;
+- a. identification et prise en charge des donneurs potentiels d’organes, de tissus ou de cellules;
+- b. constatation du décès;
+- c. information et prise en charge des proches, demande du consentement y comprise;
+- d. communication au service national des attributions du nom des donneurs;
+- e. notification aux banques de tissus et de cellules de l’existence de donneurs;
+- f. prélèvement.
 
-c.
+<sup>2</sup> Il est responsable de l’assurance qualité et du contrôle des procédures définies à l’al. 1.
 
-information et prise en charge des proches, demande du consentement y
-comprise.
+<sup>3</sup> Il collabore avec le service national des attributions, les centres de transplantation et les banques de tissus et de cellules.
 
-2 Ils veillent à ce que les hôpitaux dotés d’un service de soins intensifs communi-
+## Section 2 Protection des données
 
-quent le nom des coordinateurs locaux au service national des attributions.
-Art. 46
+###### Art. 48 Traitement des données personnelles
 
-Tâches au sein des centres de transplantation
+<sup>1</sup> Les organes chargés de l’exécution de la législation sont autorisés à traiter les données personnelles nécessaires à l’accomplissement des tâches qui leur sont assignées par la loi sur la transplantation.
 
-1 Le coordinateur local veille à ce qu’au sein du centre de transplantation les pro-
+<sup>2</sup> Ils peuvent transmettre les données non confidentielles à des autorités ou des institutions étrangères et à des organisations internationales.
 
-cédures ci-après soient correctement engagées et coordonnées:
-a.
+<sup>3</sup> Le traitement des données et les droits des personnes qui font l’objet d’un traitement de données sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^54].
 
-communication au service national des attributions du nom des patients à
-inscrire sur la liste d’attente ou à radier de cette liste;
+###### Art. 49 Sécurité des données
 
-b.
+Les organes chargés de l’exécution de la législation prennent les mesures techniques et organisationnelles prévues par la législation sur la protection des données pour empêcher que des données personnelles ne soient perdues, traitées ou consultées sans autorisation, ou encore volées par des tiers. Ils établissent notamment le règlement de traitement prévu par l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^55].
 
-identification et prise en charge des donneurs potentiels d’organes, de tissus
-ou de cellules;
+## Section 2a[^56] Délégation de tâches à l’Institut suisse des produits thérapeutiques
 
-c.
+###### Art. 49a
 
-constatation du décès;
+<sup>1</sup> L’Institut suisse des produits thérapeutiques assure la surveillance de la préparation, de la transmission, du stockage ainsi que de l’importation et de l’exportation de tissus et de cellules en vue d’une transplantation autogène.
 
-d.
+<sup>2</sup> La surveillance inclut le contrôle et la prise de mesures selon les art. 63 et 65 de la loi sur la transplantation.
 
-information et prise en charge des proches, demande du consentement y
-comprise;
+<sup>3</sup> L’Institut suisse des produits thérapeutiques prélève des émoluments pour son activité de surveillance conformément à l’ordonnance du 2 décembre 2011 sur les émoluments des produits thérapeutiques[^57].
 
-e.
+## Section 2b[^58] Registre du service chargé du suivi des donneurs vivants
 
-communication au service national des attributions du nom des donneurs;
+###### Art. 49b But et contenu du registre
 
-f.
+<sup>1</sup> Le registre du service chargé du suivi des donneurs vivants sert à observer l’évolution de l’état de santé des donneurs*.*
 
-communication au service national des attributions des transplantations
-d’organe;
+<sup>2</sup>
 
-g.
+Il contient les données concernant les donneurs vivants:
 
-notification aux banques de tissus et de cellules de l’existence de donneurs.
+- a. qui lui ont été communiquées conformément à l’art. 15*b*;
+- b. qui sont générées par le service chargé du suivi de donneurs vivants dans le cadre de l’exécution de ses tâches.
 
-2 Il est responsable de l’assurance qualité et du contrôle des procédures définies à
+<sup>3</sup> Le service chargé du suivi des donneurs vivants peut traiter, sous forme pseudonymisée, les données des donneurs de cellules souches hématopoïétiques dans le registre de la Société européenne de greffe de moelle et de thérapie cellulaire.
 
-l’al. 1.
-3 Il collabore avec le service national des attributions, les autres centres de transplan-
+###### Art. 49c Tâches du service chargé du suivi des donneurs vivants
 
-tation, les hôpitaux et les banques de tissus et de cellules.
-Art. 47
+<sup>1</sup> En sa qualité de maître du fichier, le service chargé du suivi des donneurs vivants est responsable du registre. Il veille à la sécurité du registre et à ce que les données personnelles soient traitées en toute légalité.
 
-Tâches au sein des hôpitaux
+<sup>2</sup>
 
-1 Le coordinateur local veille à ce qu’au sein de l’hôpital les procédures ci-après
+Ses tâches sont les suivantes:
 
-soient correctement engagées et coordonnées:
-a.
+- a. il assure la programmation, l’exploitation et le développement du registre;
+- b. il attribue les droits d’accès et contrôle les accès des utilisateurs;
+- c. il assiste les utilisateurs en cas de problèmes liés à l’application;
+- d. il établit des statistiques sur les dons d’organes et de cellules souches hématopoïétiques provenant de donneurs vivants.
 
-identification et prise en charge des donneurs potentiels d’organes, de tissus
-ou de cellules;
-15
+###### Art. 49d Enregistrement de données
 
-810.211
+<sup>1</sup>
 
-Médecine et dignité humaine
+Pour accomplir les tâches qui leur incombent, les services suivants enregistrent en ligne les données ci-après relatives aux dons d’organes faits par des donneurs vivants:
 
-b.
+- a. les centres de transplantation: données visées à l’annexe 2, ch 1.1, 2 et 3, let. a et b;
+- b. le service chargé du suivi des donneurs vivants: données relatives à l’activité professionnelle et à la propre évaluation du donneur concernant ses capacités physiques et son état psychique relevées avant le prélèvement, ainsi que les données que ledit service génère dans le cadre du suivi de l’état de santé des donneurs.
 
-constatation du décès;
+<sup>2</sup> Le service chargé du suivi des donneurs vivants enregistre les données relatives au don de cellules souches hématopoïétiques provenant de donneurs vivants.
 
-c.
+###### Art. 49e Consultation des données
 
-information et prise en charge des proches, demande du consentement y
-comprise;
+<sup>1</sup>
 
-d.
+Pour accomplir les tâches qui leur incombent, les services suivants peuvent consulter en ligne les données du registre ci-après relatives aux dons d’organes faits par des donneurs vivants:
 
-communication au service national des attributions du nom des donneurs;
+- a.
+  les centres de transplantation:
+  - 1. les données concernant les donneurs qu’ils ont enregistrées,
+  - 2. les données médicales concernant les donneurs pour lesquels le contrôle de santé après le prélèvement s’effectue chez eux,
+  - 3. les données médicales anonymisées concernant tous les autres donneurs;
+- b. le service chargé du suivi des donneurs vivants: toutes les données;
+- c. l’institution commune: les données visées à l’annexe 2, ch. 2 et 3;
+- d.
+  l’OFSP:
+  - 1. les données anonymisées de tous les donneurs,
+  - 2. les évaluations et les statistiques.
 
-e.
+<sup>2</sup> Seul le service chargé du suivi des donneurs vivants peut consulter les données relatives aux dons de cellules souches hématopoïétiques provenant de donneurs vivants.
 
-notification aux banques de tissus et de cellules de l’existence de donneurs;
+###### Art. 49f Personnes bénéficiant des droits d’accès
 
-f.
+<sup>1</sup>
 
-prélèvement.
+Les personnes ci-après ont accès en ligne aux données relatives aux dons d’organes faits par des donneurs vivants saisies dans le registre:
 
-2 Il est responsable de l’assurance qualité et du contrôle des procédures définies à
+- a.
+  au sein du service chargé du suivi des donneurs vivants:
+  - 1. le directeur,
+  - 2. le responsable administratif,
+  - 3. le coordinateur d’étude,
+  - 4. le conseiller médical,
+  - 5. le gestionnaire des données;
+- b.
+  dans les centres de transplantation:
+  - 1. les personnes en charge de la coordination locale,
+  - 2. les médecins en charge des prélèvements d’organes,
+  - 3. les personnes chargées de communiquer les données relatives aux dons d’organes faits par des donneurs vivants;
+- c. au sein de l’institution commune: les collaborateurs gérant le fonds chargé du suivi des donneurs vivants;
+- d. à l’OFSP: les collaborateurs de la section Transplantation et procréation médicalement assistée chargés de l’exécution.
 
-l’al. 1.
-3 Il collabore avec le service national des attributions, les centres de transplantation
+<sup>2</sup> Au sein du service chargé du suivi des donneurs vivants, ont accès aux données relatives aux dons de cellules souches hématopoïétiques: les collaborateurs chargés du suivi de donneurs et les collaborateurs du secteur Swiss Blood Stem Cells.
 
-et les banques de tissus et de cellules.
+###### Art. 49g Communication des données
 
-Section 2
+Lorsque des mesures s’avèrent nécessaires au vu des résultats des examens, le service chargé du suivi des donneurs vivants communique au médecin traitant les données historiques ainsi qu’une proposition de thérapie.
 
-Protection des données
+###### Art. 49h Droit d’être renseigné et rectification des données, ainsi que traitement des données à des fins de recherche
 
-Art. 48
+<sup>1</sup> Les demandes concernant les données personnelles ou des rectifications sont adressées au service chargé du suivi des donneurs vivants.
 
-Traitement des données personnelles
+<sup>2</sup> Pour le traitement des données à des fins de recherche, l’art. 34*m* de l’ordonnance du 16 mars 2007 sur l’attribution d’organes[^59] s’applique par analogie.
 
-1 Les organes chargés de l’exécution de la législation sont autorisés à traiter les
+## Section 3 Registre des cellules souches
 
-données personnelles nécessaires à l’accomplissement des tâches qui leur sont
-assignées par la loi sur la transplantation.
-2 Ils peuvent transmettre les données non confidentielles à des autorités ou des
+###### Art. 50 Tenue du registre des cellules souches
 
-institutions étrangères et à des organisations internationales.
-3 Le traitement des données et les droits des personnes qui font l’objet d’un traite-
+<sup>1</sup> La tenue du registre des cellules souches visé à l’art. 62 de la loi sur la transplantation est confiée à Transfusion CRS Suisse SA (Transfusion CRS)[^60].
 
-ment de données sont régis par la loi fédérale du 19 juin 1992 sur la protection des
-données23.
-Art. 49
+<sup>2</sup> A cet effet, l’OFSP conclut avec Transfusion CRS un accord qui règle notamment la rémunération, par la Confédération, des tâches déléguées.
 
-Sécurité des données
+###### Art. 51 Tâches
 
-Les organes chargés de l’exécution de la législation prennent les mesures techniques
-et organisationnelles prévues par la législation sur la protection des données pour
-empêcher que des données personnelles ne soient perdues, traitées ou consultées
-sans autorisation, ou encore volées par des tiers. Ils établissent notamment le règlement de traitement prévu par l’ordonnance du 14 juin 1993 relative à la loi fédérale
-sur la protection des données24.
+<sup>1</sup> Transfusion CRS traite toutes les demandes de recherche de cellules souches hématopoïétiques histocompatibles avec un patient donné qui émanent de la Suisse ou de l’étranger.
 
-23
-24
+<sup>2</sup> Elle coordonne le prélèvement, le typage tissulaire et la transplantation des cellules hématopoïétiques.[^61]
 
-16
+<sup>3</sup> Elle accomplit ses tâches conformément à l’état de la science et de la technique.[^62]
 
-RS 235.1
-RS 235.11
+###### Art. 52 Obligation de communiquer des données
 
-O sur la transplantation
+<sup>1</sup> Quiconque traite les données nécessaires à l’établissement de la compatibilité des tissus doit communiquer ces données à Transfusion CRS.
 
-Section 3
+<sup>2</sup>
 
-Registre des cellules souches
+La communication se fait sous une forme pseudonymisée et comprend notamment:
 
-Art. 50
+- a. le code du donneur;
+- b. sa date de naissance;
+- c. son sexe;
+- d. son statut infectieux à l’égard du cytomégalovirus;
+- e. les caractéristiques tissulaires.
 
-Tenue du registre des cellules souches
+# Chapitre 9 Dispositions finales
 
-810.211
+###### Art. 53[^63] Mise à jour des annexes
 
-1 La tenue du registre des cellules souches visé à l’art. 62 de la loi sur la transplan-
+<sup>1</sup> Le Département fédéral de l’intérieur peut mettre à jour les annexes 3 et 6. Ce faisant, il tient compte des développements internationaux, des progrès techniques, de l’évolution des coûts et du renchérissement.
 
-tation est confiée à Transfusion CRS Suisse SA (Transfusion CRS)25.
-2 A cet effet, l’OFSP conclut avec Transfusion CRS un accord qui règle notamment
+<sup>2</sup> Il procède aux mises à jour qui pourraient constituer des entraves techniques au commerce en accord avec le Département fédéral de l’économie, de la formation et de la recherche.
 
-la rémunération, par la Confédération, des tâches déléguées.
-Art. 51
+###### Art. 54 Abrogation du droit en vigueur
 
-Tâches
+L’ordonnance du 26 juin 1996 sur le contrôle des transplants[^64] est abrogée.
 
-1 Transfusion
-
-CRS traite toutes les demandes de recherche de cellules souches
-hématopoïétiques histocompatibles avec un patient donné qui émanent de la Suisse
-ou de l’étranger.
-
-2 Elle coordonne le prélèvement, le typage tissulaire et la transplantation des cellules
-
-souches hématopoïétiques et assure le suivi de l’état de santé du donneur.
-3 Elle remplit les tâches qui lui sont assignées dans le respect des directives visées à
-
-l’annexe 1, ch. 3.
-Art. 52
-
-Obligation de communiquer des données
-
-1 Quiconque traite les données nécessaires à l’établissement de la compatibilité des
-
-tissus doit communiquer ces données à Transfusion CRS.
-2 La communication se fait sous une forme pseudonymisée et comprend notamment:
-
-a.
-
-le code du donneur;
-
-b.
-
-sa date de naissance;
-
-c.
-
-son sexe;
-
-d.
-
-son statut infectieux à l’égard du cytomégalovirus;
-
-e.
-
-les caractéristiques tissulaires.
-
-Chapitre 9
-
-Dispositions finales
-
-Art. 53
-
-Mise à jour des annexes
-
-Le Département fédéral de l’intérieur peut mettre à jour les annexes 1 à 6 afin de les
-adapter aux évolutions internationales ou aux progrès techniques. Il procède aux
-mises à jour qui pourraient constituer des entraves techniques au commerce en
-
-25
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
-de cette mod. dans tout le texte.
-
-17
-
-810.211
-
-Médecine et dignité humaine
-
-accord avec le Département fédéral de l’économie, de la formation et de la recherche26.
-Art. 54
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 26 juin 1996 sur le contrôle des transplants27 est abrogée.
-Art. 55
-
-Modification du droit en vigueur
+###### Art. 55 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée dans l’annexe 7.
-Art. 56
 
-Dispositions transitoires
+###### Art. 56[^65] Disposition transitoire relative à la modification du 18 octobre 2017
 
-1 Les essais cliniques de transplantation d’organes, de tissus ou de cellules commen-
+<sup>1</sup> Le service chargé du suivi des donneurs vivants déclare à l’institution commune, au plus tard le 14 février 2018, les dons antérieurs à l’entrée en vigueur de la modification du 18 octobre 2017. Pour les dons d’organe, il joint à sa déclaration les données visées à l’art. 15*c*.
 
-cés avant l’entrée en vigueur de la présente ordonnance peuvent être poursuivis
-jusqu’à la prochaine modification essentielle apportée au protocole ou jusqu’à
-l’expiration de l’autorisation, mais jusqu’au 1er juillet 2012 au plus tard, conformément aux dispositions de l’ordonnance du 26 juin 1996 sur le contrôle des transplants28.
-2 …29
+<sup>2</sup> L’institution commune calcule pour chaque don d’organe effectué avant le 1<sup>er</sup> janvier 2012 la différence par rapport à la somme forfaitaire visée à l’art. 12*a*, al. 1, en se basant sur la durée de vie restante prévisible pour le donneur et les coûts annuels résultant du suivi de son état de santé, et elle réclame le versement du montant en question. Elle calcule la durée de vie restante prévisible à l’aide des tables de mortalité transversales pour la Suisse (1900–2150) de l’Office fédéral de la statistique[^66].
 
-Art. 56a30
+<sup>3</sup> Les institutions ayant assuré, avant l’entrée en vigueur de la modification du 18 octobre 2017, le suivi de l’état de santé des donneurs d’organes ou de cellules souches hématopoïétiques, transfèrent au fonds chargé du suivi des donneurs vivants, au plus tard le 14 février 2018, les moyens financiers qu’elles ont reçus des assureurs à cette fin.
 
-Dispositions transitoires relative à la modification du
-10 septembre 2008
+<sup>4</sup>
 
-Quiconque stocke déjà, au moment de l’entrée en vigueur de la modification du
-10 septembre 2008 de la présente ordonnance, des cellules souches hématopoïétiques issues du sang de cordon ombilical en vue d’une transplantation autogène,
-doit le communiquer à l’OFSP jusqu’au 15 avril 2009.
-Art. 57
+Elles présentent en même temps à ce fonds un décompte indiquant les moyens financiers mis à disposition et leur affectation. Les données suivantes doivent figurer dans le décompte:
 
-Entrée en vigueur
+- a. le nombre de sommes forfaitaires reçues ainsi que leur montant;
+- b. les frais d’administration du fonds ainsi que le rendement du placement des moyens financiers à ladite date;
+- c. les sommes forfaitaires dues, mais pas encore versées;
+- d. le montant des moyens financiers utilisés à ladite date, ainsi que la moyenne annuelle de leur répartition sur les frais administratifs et médicaux engendrés par la tenue du registre.
 
-La présente ordonnance entre en vigueur le 1er juillet 2007.
+<sup>5</sup> L’institution commune examine le décompte visé à l’al. 4 sous l’angle de sa plausibilité et, si nécessaire, le renvoie à l’institution concernée pour retraitement.
 
-26
-27
-28
-29
-30
+<sup>6</sup> La contribution annuelle de la Confédération se réduit de la somme payée pour les frais administratifs du registre de l’année concernée via les sommes forfaitaires versées par les assureurs avant l’entrée en vigueur de la modification du 18 octobre 2017.
 
-18
+<sup>7</sup> L’institution commune verse au service chargé du suivi des donneurs vivants la somme provenant des assureurs, visée à l’al. 6, pour payer les frais administratifs du registre de l’année concernée.
 
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[RO 1996 2309, 1999 1403, 2001 1508 3294 ch. II 10, 2002 82]
-[RO 1996 2309, 1999 1403, 2001 1508 3294 ch. II 10, 2002 82]
-Abrogé par le ch. I de l’O du 10 sept. 2008, avec effet au 15 oct. 2008 (RO 2008 4461).
-Introduit par le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
-(RO 2008 4461).
+###### Art. 56a[^67]
 
-O sur la transplantation
+###### Art. 57 Entrée en vigueur
 
-810.211
-Annexe 131
-(art. 7, 27, 29, al. 1, let. a, et 51, al. 3)
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2007.
 
-Directives
-1.
+Annexe 1
 
-Ch. II, chap. 1 et 2, et ch. III, chap. A à C, des directives médico-éthiques de
-l’Académie suisse des sciences médicales relatives au diagnostic de la mort
-dans le contexte de la transplantation d’organes, dans leur version du
-24 mai 201132.
+(art. 7 et 8*a*)
 
-2.
+# Directives
 
-…
+Ch. II. 3. et ch. III. C.-H. des directives médico-éthiques de l’Académie Suisse des Sciences Médicales Diagnostic de la mort et préparation du prélèvement d’organes en vue de la transplantation d’organes, dans leur version du 16 mai 2017[^68].
 
-3.
+Annexe 2
 
-Lignes directrices de la World Marrow Donor Association (association mondiale des donneurs de moelle), dans leur version du 1er novembre 200833.
+(art. 10*a*, al. 1, let. a, 15*b*, al. 1 à 3 et 6, 15*c*)
 
-31
+# Communication, au service chargé du suivi des donneurs vivants et à l’institution commune, des dons d’organes ou de cellules souches hématopoïétiques
 
-Mise à jour selon le ch. I al. 1 de l’O du DFI du 12 janv. 2010 (RO 2010 373), le ch. I de
-l’O du DFI du 15 août 2011 (RO 2011 3797) et le ch. 1 de l’annexe 6 à l’O du
-20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
-Ce texte peut être consulté gratuitement auprès de l’Office fédéral de la santé publique,
-division Biomédecine, 3003 Berne. Il peut être obtenu auprès de l’Académie suisse des
-sciences médicales, Petersplatz 13, 4051 Bâle ou téléchargé à l’adresse Internet
-www.samw.ch > Ethique > Directives.
-Ce texte peut être commandé contre paiement, consulté gratuitement auprès de l’Office
-fédéral de le santé publique, division Biomédecine, 3003 Berne ou téléchargé à l’adresse
-Internet www.bag.admin.ch/transplantation/.
+## 1 Communication au service chargé du suivi des donneurs vivants
 
-32
+Les données suivantes doivent être communiquées au service chargé du suivi des donneurs vivants:
 
-33
+### 1.1
 
-19
+en cas de don d’organe:
 
-810.211
+- a. le nom, le prénom, l’adresse, le numéro de téléphone et l’adresse électronique du donneur, ainsi que la langue souhaitée pour la correspondance;
+- b. les données médicales et physiologiques concernant le donneur avant le prélèvement, comme son poids, sa pression artérielle, sa médication ou ses problèmes de santé;
+- c. la copie de la déclaration écrite du donneur attestant qu’il accepte un suivi de son état de santé et que ses données fassent l’objet d’une déclaration;
+- d. le centre de prélèvement;
+- e. l’organe prélevé et l’indication précisant s’il a été transplanté ou non;
+- f. le numéro d’identification du receveur généré dans SOAS;
+- g. le lien existant entre le donneur et le receveur de l’organe;
+- h. en cas de don destiné à une personne précise, si le donneur vit à l’étranger: l’adresse, le numéro de téléphone et l’adresse électronique du receveur;
+- i. les données concernant des complications précoces;
+- j. le décès du donneur par suite du prélèvement.
 
-Médecine et dignité humaine
+### 1.2
 
-Annexe 234
-(art. 13, 14, al. 1 et 2, 16, let. d, 17, let. b, 18, let. b, et 34, let. b)
+en cas de don de cellules souches hématopoïétiques:
 
-Règles internationales concernant la sécurité et l’assurance
-qualité applicables à l’utilisation d’organes, de tissus et
-de cellules
-Le Guide sur la sécurité et l’assurance de qualité des organes, tissus et cellules du
-Conseil de l’Europe, dans sa version de 200935, est applicable de la façon suivante:
+- a. le nom, le prénom, la date de naissance, le sexe, l’adresse, le numéro de téléphone et l’adresse électronique du donneur, ainsi que la langue souhaitée pour la correspondance;
+- b. l’évaluation médicale de l’état de santé du donneur avant le prélèvement;
+- c. les données médicales en lien avec le prélèvement, en particulier les complications;
+- d. le nombre de prélèvements de cellules souches hématopoïétiques effectués sur le donneur;
+- e. la nature des cellules prélevées;
+- f. la date marquant le début de la procédure de prélèvement des cellules souches hématopoïétiques;
+- g. l’indication précisant si les cellules souches hématopoïétiques ont été transplantées ou non;
+- h. la copie de la déclaration écrite du donneur attestant qu’il accepte un suivi de son état de santé et que ses données fassent l’objet d’une déclaration;
+- i. le numéro d’identification du receveur;
+- j. le décès du donneur par suite du prélèvement.
 
-34
-35
+## 2 Communication au service chargé du suivi des donneurs vivants et à l’institution commune
 
-20
+Les données suivantes doivent être communiquées au service chargé du suivi des donneurs vivants et à l’institution commune:
 
-1.
+### 2.1
 
-l’assurance qualité visée à l’art. 13 est régie par les dispositions du chap. 2;
+en cas de don d’organe:
 
-2.
+- a. la date de naissance du donneur;
+- b. le sexe du donneur.
 
-les activités allant du prélèvement d’organes à l’instant qui précède leur
-greffe sont régies par les dispositions du chap. 4;
+### 2.2
 
-3.
+en cas de don d’organe ou de cellules souches hématopoïétiques:
 
-le prélèvement, la préparation et le stockage de tissus et de cellules, exception faite des cellules souches hématopoïétiques, sont régis par les dispositions du chap. 5 (à l’exception du ch. 7) et du chap. 6.
+- a. le numéro d’identification du donneur;
+- b. le nom, le prénom, la date de naissance et le sexe du receveur;
+- c. la date du prélèvement;
+- d. la date de la transplantation.
 
-Mise à jour selon le ch. I al. 1 de l’O du DFI du 12 janv. 2010, en vigueur depuis le
-1er fév. 2010 (RO 2010 373).
-Le Guide sur la sécurité et l’assurance de qualité des organes, tissus et cellules
-(3e édition et addendum 2009) peut être commandé contre paiement ou consulté gratuitement auprès de l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne.
+## 3 Communication à l’institution commune
 
-810.211
+Pour ce qui est de l’assurance, les données suivantes doivent être communiquées à l’institution commune:
 
-O sur la transplantation
+- a. si l’assurance-maladie est compétente: le nom de l’assureur, le numéro de la carte européenne d’assurance maladie ou le numéro de la carte d’assurance du receveur pour l’assurance obligatoire des soins;
+- b. si l’assurance-accidents est compétente: le nom de l’assureur-accidents, le numéro de sinistre et le nom de l’employeur;
+- c. si l’assurance-invalidité est compétente: le numéro AVS selon l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants.[^69]
 
-Annexe 336
-(art. 14, al. 2)
+Annexe 3
 
-Règles internationales de Bonnes pratiques de fabrication
-Les dispositions applicables au titre des règles de Bonnes pratiques de fabrication
-(BPF) sont les suivantes:
+(art. 12*a*, al. 1, et 12*f*, al. 3)
 
-36
-37
+# Somme forfaitaire versée au titre du suivi de l’état de santé d’un donneur vivant
 
-38
+En vertu de l’art. 15*a*, al. 4, de la loi sur la transplantation, les assureurs versent au titre du suivi de l’état de santé des donneurs vivants la somme forfaitaire (taxe sur la valeur ajoutée incluse) de:
 
-39
+- a. 9700 francs pour un don d’organes;
+- b. 2150 francs pour un don de cellules souches hématopoïétiques.
 
-1.
+Annexe 4
 
-Directive 2003/94/CE de la Commission du 8 octobre 2003 établissant les
-principes et lignes directrices de bonnes pratiques de fabrication concernant
-les médicaments à usage humain et les médicaments expérimentaux à usage
-humain37;
+Annexe 5
 
-2.
-
-Guide de bonnes pratiques de fabrication établies par la Commission européenne pour les médicaments à usage humain et les médicaments vétérinaires, (EudraLex, volume 4)38.
-
-3.
-
-Principes et lignes directrices de bonnes pratiques de fabrication établies en
-vertu de la Convention du 8 octobre 1970 pour la reconnaissance mutuelle
-des inspections concernant la fabrication des produits pharmaceutiques39,
-dans leur version de janvier 2009.
-
-Mise à jour selon le ch. II al. 1 de l’O du 10 sept. 2008 (RO 2008 4461) et le ch. I al. 1 de
-l’O du DFI du 12 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 373).
-JO L 262 du 14.10.2003, p. 22. Ce texte directive peut être commandé contre paiement,
-consulté gratuitement auprès de l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne ou téléchargé à l’adresse Internet www.bag.admin.ch/transplantation/.
-Le texte du guide «Rules Governing Medicinal Products in the European Union,
-Volume 4: Medicinal Products for Human and Veterinary Use – Good Manufacturing
-Practices (2009)» peut être commandé contre paiement, consulté gratuitement auprès de
-l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne ou téléchargé à
-l’adresse Internet www.bag.admin.ch/transplantation/.
-RS 0.812.101. Ce texte peut être commandé contre paiement, consulté gratuitement
-auprès de l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne ou téléchargé à l’adresse Internet www.bag.admin.ch/transplantation.
-
-21
-
-810.211
-
-Médecine et dignité humaine
-
-Annexe 440
-(art. 14, al. 3)
-
-Règles internationales concernant l’utilisation de cellules souches
-hématopoïétiques
-Les dispositions applicables à l’utilisation de cellules souches hématopoïétiques sont
-les suivantes:
-
-40
-41
-
-42
-
-22
-
-1.
-
-Normes internationales régissant le prélèvement, la préparation et la transplantation de cellules souches hématopoïétiques, quatrième édition, dans
-leur version d’octobre 200841.
-
-2.
-
-Normes internationales régissant le prélèvement, la préparation, la soumission à des tests, le stockage, la sélection et la remise du sang de cordon
-ombilical, dans leur version de décembre 200842.
-
-Nouvelle teneur selon le ch. I al. 2 de l’O du DFI du 12 janv. 2010, en vigueur depuis le
-1er fév. 2010 (RO 2010 373).
-Le texte intitulé «FACT-JACIE International Standards for Cellular Therapy Product
-Collection, Processing, and Administration» peut être commandé contre paiement, consulté gratuitement auprès de l’Office fédéral de la santé publique, division Biomédecine,
-3003 Berne ou téléchargé à l’adresse Internet www.bag.admin.ch/transplantation/.
-Le texte intitulé «NetCord FACT International Standards for Cord Blood Collection,
-Processing, Testing, Banking, Selection, and Release» peut être commandé contre
-paiement, consulté gratuitement auprès de l’Office fédéral de la santé publique, division
-Biomédecine, 3003 Berne ou téléchargé à l’adresse Internet
-www.bag.admin.ch/transplantation/.
-
-O sur la transplantation
-
-810.211
-Annexe 543
 (art. 14, al. 3, et 23, al. 2)
 
-Evaluation de l’aptitude au don, exclusion du don, obligation
-d’effectuer des tests, tests à effectuer, exigences auxquelles
-doivent satisfaire les tests et procédure à suivre en cas de
-réactivité aux tests VIH, VHB et VHC
-1
+# Évaluation de l’aptitude au don, exclusion du don, obligation d’effectuer des tests, tests à effectuer, exigences auxquelles ils doivent satisfaire et procédure à suivre en cas de réactivité aux tests VIH, VHB et VHC
+
+## 1 Evaluation de l’aptitude au don
+
+-
+  Dans l’évaluation de l’aptitude au don visée à l’art. 23, al. 1, il y a lieu d’inclure:
+  - a. l’anamnèse médicale et sociale;
+  - b. le statut clinique;
+  - c. l’examen physique;
+  - d. l’analyse sanguine;
+  - e.
+    l’interrogation du donneur ou de ses proches sur:
+    - 1. le risque d’une infection par le virus IH (VIH) et les virus de l’hépatite B (VHB) ou de l’hépatite C (VHC);
+    - 2. la présence de signes d’autres infections systémiques graves incurables ou d’origine inconnue, ou de signes d’une contamination par une maladie à prions.
+
+## 2 Exclusion du don
+
+-
+  Sont exclues de tout don les personnes:
+  - a. atteintes d’une infection systémique grave incurable ou d’origine inconnue;
+  - b. atteintes d’une maladie à prions, présentant un risque d’être infectées par une telle maladie, suspectées d’être infectées par le virus de la rage ou souffrant d’une autre maladie dégénérative d’origine inconnue affectant le système nerveux central;
+  - c.
+    atteintes d’un néoplasme malin, quelle que soit sa localisation, à l’exception de certaines tumeurs primaires du système nerveux central ne formant pas de métastases, du carcinome primaire des cellules basales de la peau ou d’un carcinome in situ du col de l’utérus; ne sont toutefois pas exclues du don:
+    - 1. les personnes qui n’ont pas développé de tumeur pendant au moins cinq ans;
+    - 2. les personnes atteintes par une affection maligne pour les dons de cornée, à l’exception toutefois des personnes atteintes d’un rétinoblastome, d’un néoplasme hématologique ou d’une tumeur maligne susceptible d’affecter le pôle antérieur de l’œil.
+
+## 3 Obligation d’effectuer des tests
+
+- 3.1 Des analyses adaptées à l’état de la science et de la technique sont effectuées, au moyen des tests disponibles, sur les organes, les tissus, les cellules ou la personne qui en a fait don afin de détecter la présence d’agents pathogènes ou d’indices suggérant la présence de tels agents.
+- 3.2 L’échantillon de sang sur lequel porteront les tests doit être prélevé dans la mesure du possible avant une transfusion ou une hémodilution. Si l’échantillon est prélevé ultérieurement, cet élément doit être pris en compte lors de l’évaluation des résultats des tests sérologiques.
+- 3.3 Si les tests sont effectués à l’étranger, il y a lieu de prouver qu’ils sont adaptés à l’état de la science et de la technique.
+
+## 4 Tests à effectuer
+
+- 4.1 Doivent être effectués, dans tous les cas, les tests suivants: VIH-1 et VIH-2, VHB et VHC.
+- 4.2
+  Les tests doivent porter sur la détection des éléments suivants:
+  - a. anticorps anti-VIH-1 et anti-VIH-2 chez les donneurs d’organes, de tissus ou de cellules;
+  - a<sup>bis</sup>. antigène p24 du VIH-1 chez les donneurs de tissus ou de cellules, à l’exception des îlots pancréatiques transplantés directement;
+  - b. génome viral VIH-1 au moyen d’une technique appropriée d’amplification des acides nucléiques chez les donneurs vivants d’organes;
+  - c. antigène de surface du VHB (Ag HBs) et anticorps anti-HBc chez les donneurs d’organes, de tissus ou de cellules;
+  - d. anticorps anti-VHC chez les donneurs d’organes, de tissus ou de cellules;
+  - e.
+    génome viral VHC au moyen d’une technique appropriée d’amplification des acides nucléiques chez:
+    - 1. les donneurs de tissus ou de cellules, à l’exception des îlots pancréatiques transplantés directement,
+    - 2. les donneurs vivants d’organes,
+    - 3. les donneurs d’organes décédés qui présentent un risque accru d’infection au VHC.
+- 4.3 Si le donneur a séjourné dans des régions à haute prévalence, le test doit porter sur la détection du virus de la leucémie humaine à cellules T (HTLV 1 et 2).
+- 4.4
+  Si la transplantation risque d’entraîner une infection, les tests doivent porter sur la détection des agents pathogènes suivants:
+  - a. cytomégalovirus;
+  - b. tréponème pâle;
+  - c. virus d’Epstein-Barr;
+  - d. toxoplasme gondii;
+  - e. virus Herpes simplex;
+  - f. virus Herpes Zoster.
+
+## 5 Exigences auxquelles doivent satisfaire les tests effectués sur des tissus ou des cellules
+
+- 5.1 Si le donneur est décédé, les échantillons destinés aux tests doivent être recueillis immédiatement avant ou immédiatement après le prélèvement des tissus ou des cellules.
+- 5.2 Si le donneur est vivant, les échantillons destinés aux tests doivent être recueillis au moment du prélèvement des tissus ou cellules, ou sept jours au maximum avant ou après ledit prélèvement.
+- 5.2.1 Un nouvel échantillon doit être recueilli 180 jours après le premier; il doit faire l’objet des tests sérologiques mentionnés au ch. 4.2, let. a, c et d. Les tissus et les cellules ne peuvent être transplantés que si le résultat du test effectué sur le second échantillon n’exclut pas une transplantation.
+- 5.2.2
+  Il est possible de renoncer à un second test selon le ch. 5.2.1, si:
+  - a. en complément aux tests sérologiques, le génomes viraux VIH-1, VHB et VHC ont pu être déterminés à l’aide d’une technique appropriée d’amplification des acides nucléiques, ou que
+  - b. un procédé d’extraction ou d’inactivation des agents pathogènes, validé pour les virus concernés, a pu être appliqué.
+
+## 6 Procédure à suivre en cas de réactivité aux tests VIH, VHB et VHC
+
+- 6.1 Généralités
+- Un résultat de test est réactif si, d’après l’état de la science et de la technique, il peut être établi qu’il y a présence d’une infection ou de paramètres indiquant une infection. Ceci peut impliquer que différents tests soient combinés ou que les résultats de certains tests soient réactifs de façon répétée.
+- 6.1.1 En cas de réactivité aux tests VIH, VHB ou VHC ou à des tests de détection d’autres agents pathogènes, la transplantation est autorisée si des mesures de réduction du risque d’infection adaptées à l’état de la science et de la technique sont prises et que les mesures prophylactiques et thérapeutiques nécessaires sont appliquées. Après la transplantation, le centre de transplantation effectue à intervalles appropriés au moins deux tests conformes à l’état de la science et de la technique et en communique les résultats au service national des attributions.
+- 6.1.2 Le receveur doit être informé de manière exhaustive sur le risque que la transplantation comporte pour sa santé. S’il accepte ce risque, il doit le confirmer par écrit. Si cette information ne peut lui être donnée avant la transplantation, elle doit lui être donnée après l’intervention.
+- 6.2 Procédure à suivre en cas de réactivité d’organes et d’îlots pancréatiques aux tests.
+- 6.2.1 En cas de réactivité au test VIH, les organes et les îlots pancréatiques peuvent être transplantés si le receveur est également réactif au test VIH.
+- 6.2.2
+  En cas de réactivité au test VHB, les organes et les îlots pancréatiques peuvent être transplantés si:
+  - a. le résultat du test de détection de l’antigène de surface du VHB (Ag HBs) est positif chez le donneur comme chez le receveur;
+  - b. le résultat du test de détection des anticorps anti-HBc est positif chez le donneur, ou si
+  - c. le résultat du test de détection des anticorps anti-HBc et de l’antigène de surface du VHB (Ag HBs) est positif chez le donneur et que le résultat du test de détection de l’antigène de surface du VHB (Ag HBs) est positif chez le receveur.
+- 6.2.3
+  Si le test de détection d’anticorps anti-VHC affiche un résultat positif et que, au moment du prélèvement, on n’a pu détecter chez le donneur la présence du génome viral VHC au moyen d’une technique appropriée d’amplification des acides nucléiques, les mesures suivantes s’appliquent:
+  - a. le foie peut être transplanté si la biopsie hépatique ne révèle pas de fibrose significative et que le receveur a confirmé par écrit, après information préalable, qu’il acceptait le risque sanitaire encouru;
+  - b. les autres organes et les îlots pancréatiques peuvent être transplantés si le receveur a confirmé par écrit, après information préalable, qu’il acceptait le risque sanitaire encouru.
+- 6.2.4
+  En cas de présence du génome viral VHC détectée par le test effectué au moyen d’une technique appropriée d’amplification des acides nucléiques et indépendamment du résultat du test de détection des anticorps anti-VHC, les organes ne peuvent être transplantés qu’à un receveur:
+  - a. chez lequel la présence du génome viral VHC a été détectée, ou
+  - b. chez lequel la présence du génome viral VHC n’a pas été détectée, mais pour lequel la transplantation est vitale.
+- 6.3 Procédure à suivre en cas de réactivité de tissus et de cellules aux tests.
+- 6.3.1 En cas de réactivité au test VIH, les cellules souches hématopoïétiques peuvent être transplantées si la vie du patient en dépend et que le receveur est également réactif au test VIH.
+- 6.3.2 En cas de réactivité aux tests VHB ou VHC, les cellules souches hématopoïétiques peuvent être transplantées si la vie du patient en dépend.
+- 6.3.3 En cas de réactivité aux tests VIH, VHB ou VHC, il est interdit de transplanter d’autres tissus ou cellules, sous réserve du ch. 6.3.4.
+- 6.3.4 Si le résultat du test de détection de l’antigène de surface du VHB (Ag HBs) est négatif et que celui des anticorps anti-HBc est positif, d’autres tissus ou cellules peuvent être transplantés s’il peut être garanti qu’une infection au VHB du donneur est exclue.
+- 6.3.5 Les ch. 6.3.3 et 6.3.4 ne s’appliquent pas aux îlots pancréatiques.
 
-Evaluation de l’aptitude au don
-Dans l’évaluation de l’aptitude au don visée à l’art. 23, al. 1, il y a lieu
-d’inclure:
-a. l’anamnèse médicale et sociale;
-b. le statut clinique;
-c. l’examen physique;
-d. l’analyse sanguine;
-e. l’interrogation du donneur ou de ses proches sur:
-1. le risque d’une infection par le virus IH (VIH) et les virus de
-l’hépatite B (VHB) ou de l’hépatite C (VHC);
-2. la présence de signes d’autres infections systémiques graves incurables ou d’origine inconnue, ou de signes d’une contamination
-par une maladie à prions.
-
-2
-
-Exclusion du don
-Sont exclues de tout don les personnes:
-a. atteintes d’une infection systémique grave incurable ou d’origine
-inconnue;
-b. atteintes d’une maladie à prions, présentant un risque d’être infectées
-par une telle maladie, suspectées d’être infectées par le virus de la rage
-ou souffrant d’une autre maladie dégénérative d’origine inconnue affectant le système nerveux central;
-c. atteintes d’un néoplasme malin, quelle que soit sa localisation, à
-l’exception de certaines tumeurs primaires du système nerveux central
-ne formant pas de métastases, du carcinome primaire des cellules basales de la peau ou d’un carcinome in situ du col de l’utérus; ne sont
-toutefois pas exclues du don:
-1. les personnes qui n’ont pas développé de tumeur pendant au moins
-cinq ans;
-2. les personnes atteintes par une affection maligne pour les dons de
-cornée, à l’exception toutefois des personnes atteintes d’un rétinoblastome, d’un néoplasme hématologique ou d’une tumeur maligne susceptible d’affecter le pôle antérieur de l’œil.
-
-43
-
-Mise à jour selon le ch. II al. 1 de l’O du 10 sept. 2008 (RO 2008 4461) et le ch. I al. 1 de
-l’O du DFI du 12 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 373).
-
-23
-
-810.211
-
-Médecine et dignité humaine
-
-3
-
-Obligation d’effectuer des tests
-
-3.1
-
-Des analyses adaptées à l’état de la science et de la technique sont effectuées, au moyen des tests disponibles, sur les organes, les tissus, les cellules
-ou la personne qui en a fait don afin de détecter la présence d’agents pathogènes ou d’indices suggérant la présence de tels agents.
-
-3.2
-
-L’échantillon de sang sur lequel porteront les tests doit être prélevé dans la
-mesure du possible avant une transfusion ou une hémodilution. Si l’échantillon est prélevé ultérieurement, cet élément doit être pris en compte lors de
-l’évaluation des résultats des tests sérologiques.
-
-3.3
-
-Si les tests sont effectués à l’étranger, il y a lieu de prouver qu’ils sont
-adaptés à l’état de la science et de la technique.
-
-4
-
-Tests à effectuer
-
-4.1
-
-Doivent être effectués, dans tous les cas, les tests suivants: VIH-1 et VIH-2,
-VHB et VHC.
-
-4.2
-
-Les tests doivent porter sur la détection des éléments suivants:
-a. anticorps anti-VIH-1 et anti-VIH-2 chez les donneurs d’organes, de tissus ou de cellules;
-abis. antigène p24 du VIH-1 chez les donneurs de tissus ou de cellules, à
-l’exception des îlots pancréatiques transplantés directement;
-b. génome viral VIH-1 au moyen d’une technique appropriée d’amplification des acides nucléiques chez les donneurs vivants d’organes;
-c. antigène de surface du VHB (Ag HBs) et anticorps anti-HBc chez les
-donneurs d’organes, de tissus ou de cellules;
-d. anticorps anti-VHC chez les donneurs d’organes, de tissus ou de cellules;
-e. génome viral VHC au moyen d’une technique appropriée d’amplification des acides nucléiques chez les donneurs de tissus et de cellules, à
-l’exception des îlots pancréatiques transplantés directement, et chez les
-donneurs vivants d’organes.
-
-4.3
-
-Si le donneur a séjourné dans des régions à haute prévalence, le test doit
-porter sur la détection du virus de la leucémie humaine à cellules T (HTLV 1
-et 2).
-
-4.4
-
-Si la transplantation risque d’entraîner une infection, les tests doivent porter
-sur la détection des agents pathogènes suivants:
-a. cytomégalovirus;
-b. tréponème pâle;
-c. virus d’Epstein-Barr;
-d. toxoplasme gondii;
-e. virus Herpes simplex;
-f. virus Herpes Zoster.
-
-24
-
-O sur la transplantation
-
-810.211
-
-5
-
-Exigences auxquelles doivent satisfaire les tests effectués sur des
-tissus ou des cellules
-
-5.1
-
-Si le donneur est décédé, les échantillons destinés aux tests doivent être
-recueillis immédiatement avant ou immédiatement après le prélèvement des
-tissus ou des cellules.
-
-5.2
-
-Si le donneur est vivant, les échantillons destinés aux tests doivent être
-recueillis au moment du prélèvement des tissus ou cellules, ou sept jours au
-maximum avant ou après ledit prélèvement.
-
-5.2.1
-
-Un nouvel échantillon doit être recueilli 180 jours après le premier; il doit
-faire l’objet des tests sérologiques mentionnés au ch. 4.2, let. a, c et d. Les
-tissus et les cellules ne peuvent être transplantés que si le résultat du test
-effectué sur le second échantillon n’exclut pas une transplantation.
-
-5.2.2
-
-Il est possible de renoncer à un second test selon le ch. 5.2.1, si:
-a. en complément aux tests sérologiques, le génomes viraux VIH-1, VHB
-et VHC ont pu être déterminés à l’aide d’une technique appropriée
-d’amplification des acides nucléiques, ou que
-b. un procédé d’extraction ou d’inactivation des agents pathogènes, validé
-pour les virus concernés, a pu être appliqué.
-
-6
-
-Procédure à suivre en cas de réactivité aux tests VIH, VHB et
-VHC
-
-6.1
-
-Généralités
-Un résultat de test est réactif si, d’après l’état de la science et de la technique, il peut être établi qu’il y a présence d’une infection ou de paramètres
-indiquant une infection. Ceci peut impliquer que différents tests soient combinés ou que les résultats de certains tests soient réactifs de façon répétée.
-
-6.1.1
-
-En cas de réactivité aux tests VIH, VHB ou VHC ou à des tests de détection
-d’autres agents pathogènes, la transplantation est autorisée si des mesures de
-réduction du risque d’infection adaptées à l’état de la science et de la technique sont prises et que, si nécessaire, une prophylaxie de l’infection ou de
-la réinfection et un suivi postopératoire sont effectués.
-
-6.1.2
-
-Le receveur doit être informé de manière exhaustive sur le risque que la
-transplantation comporte pour sa santé. S’il accepte ce risque, il doit le confirmer par écrit. Si cette information ne peut lui être donnée avant la transplantation, elle doit lui être donnée après l’intervention.
-
-6.2
-
-Procédure à suivre en cas de réactivité d’organes et d’îlots pancréatiques aux
-tests.
-
-6.2.1
-
-En cas de réactivité au test VIH, les organes et les îlots pancréatiques peuvent être transplantés si le receveur est également réactif au test VIH.
-
-6.2.2
-
-En cas de réactivité au test VHB, les organes et les îlots pancréatiques peuvent être transplantés si:
-a. le résultat du test de détection de l’antigène de surface du VHB
-(Ag HBs) est positif chez le donneur comme chez le receveur;
-25
-
-810.211
-b.
-c.
-
-Médecine et dignité humaine
-
-le résultat du test de détection des anticorps anti-HBc est positif chez le
-donneur, ou si
-le résultat du test de détection des anticorps anti-HBc et de l’antigène
-de surface du VHB (Ag HBs) est positif chez le donneur et que le résultat du test de détection de l’antigène de surface du VHB (Ag HBs) est
-positif chez le receveur.
-
-6.2.3
-
-En cas de réactivité au test VHC, les organes et les îlots pancréatiques peuvent être transplantés si:
-a. le résultat du test de détection des anticorps anti-VHC est positif chez le
-donneur décédé et positif ou négatif chez le receveur et que la présence
-d’acide ribonucléique du VHC a été mise en évidence chez le receveur
-au moyen d’une technique appropriée d’amplification des acides
-nucléiques;
-b. le résultat du test de détection des anticorps anti-VHC est positif ou
-négatif chez le donneur vivant comme chez le receveur et que la présence d’acide ribonucléique du VHC a été mise en évidence chez le
-donneur comme chez le receveur, au moyen d’une technique appropriée
-d’amplification des acides nucléiques;
-c. le résultat du test de détection des anticorps anti-VHC est positif chez le
-donneur vivant et qu’aucune trace d’acide ribonucléique du VHC n’a
-été mise en évidence chez le donneur vivant au moyen d’une technique
-appropriée d’amplification des acides nucléiques et que, chez le receveur:
-1. le résultat du test de détection des anticorps anti-VHC est positif,
-ou que
-2. le résultat du test de détection des anticorps anti-VHC est négatif
-et que la présence d’acide ribonucléique du VHC a été mise en
-évidence au moyen d’une technique appropriée d’amplification
-des acides nucléiques.
-
-6.3
-
-Procédure à suivre en cas de réactivité de tissus et de cellules aux tests.
-
-6.3.1
-
-En cas de réactivité au test VIH, les cellules souches hématopoïétiques
-peuvent être transplantées si la vie du patient en dépend et que le receveur
-est également réactif au test VIH.
-
-6.3.2
-
-En cas de réactivité aux tests VHB ou VHC, les cellules souches hématopoïétiques peuvent être transplantées si la vie du patient en dépend.
-
-6.3.3
-
-En cas de réactivité aux tests VIH, VHB ou VHC, il est interdit de transplanter d’autres tissus ou cellules, sous réserve du ch. 6.3.4.
-
-6.3.4
-
-Si le résultat du test de détection de l’antigène de surface du VHB (Ag HBs)
-est négatif et que celui des anticorps anti-HBc est positif, d’autres tissus ou
-cellules peuvent être transplantés s’il peut être garanti qu’une infection au
-VHB du donneur est exclue.
-
-6.3.5
-
-Les ch. 6.3.3 et 6.3.4 ne s’appliquent pas aux îlots pancréatiques.
-
-26
-
-O sur la transplantation
-
-810.211
 Annexe 6
+
 (art. 16, let. b et c)
 
-Transplantation d’organes: spécialités médicales et conditions
-d’exploitation requises
-1
+# Transplantation d’organes: spécialités médicales et conditions d’exploitation requises
 
-Spécialités médicales requises
+## 1 Spécialités médicales requises
 
-1.1
+- 1.1
+  Transplantations du cœur, du foie, du poumon, du rein, de l’intestin grêle, du pancréas ou des îlots pancréatiques:
+  - a. anesthésiologie (avec expérience de la transplantation et de l’assistance circulatoire externe);
+  - b. angiologie;
+  - c. chirurgie de la transplantation;
+  - d. diabétologie (avec expérience de la transplantation aiguë et de l’isolement des îlots pancréatiques, pour la transplantation du pancréas ou desdits îlots);
+  - e. immunologie;
+  - f. infectiologie;
+  - g. médecine intensive;
+  - h. cardiologie (avec expérience du traitement des insuffisances cardiaques les plus graves, de l’assistance circulatoire mécanique et de la transplantation);
+  - i. néphrologie, y compris dialyse d’urgence (avec expérience de la transplantation aiguë et de la dialyse d’urgence, pour la transplantation du rein);
+  - j. pathologie;
+  - k. pneumologie, y compris possibilité de bronchoscopie d’urgence (avec expérience de la transplantation aiguë et de la bronchoscopie d’urgence, pour la transplantation du poumon);
+  - l. psychosomatique ou psychologie;
+  - m. radiologie interventionnelle.
+- 1.2
+  Transplantations du cœur, du poumon, du rein, de l’intestin grêle, du pancréas ou des îlots pancréatiques:
+  - – gastroentérologie, y compris endoscopie d’urgence.
+- 1.3
+  Transplantation du foie:
+  - – hépatologie (avec expérience de la transplantation aiguë et de l’endoscopie d’urgence).
 
-Transplantations du cœur, du foie, du poumon, du rein, de l’intestin grêle, du
-pancréas ou des îlots pancréatiques:
-a. anesthésiologie (avec expérience de la transplantation et de l’assistance
-circulatoire externe);
-b. angiologie;
-c. chirurgie de la transplantation;
-d. diabétologie (avec expérience de la transplantation aiguë et de l’isolement des îlots pancréatiques, pour la transplantation du pancréas ou
-desdits îlots);
-e. immunologie;
-f. infectiologie;
-g. médecine intensive;
-h. cardiologie (avec expérience du traitement des insuffisances cardiaques
-les plus graves, de l’assistance circulatoire mécanique et de la transplantation);
-i. néphrologie, y compris dialyse d’urgence (avec expérience de la transplantation aiguë et de la dialyse d’urgence, pour la transplantation du
-rein);
-j. pathologie;
-k. pneumologie, y compris possibilité de bronchoscopie d’urgence (avec
-expérience de la transplantation aiguë et de la bronchoscopie d’urgence,
-pour la transplantation du poumon);
-l. psychosomatique ou psychologie;
-m. radiologie interventionnelle.
+## 2 Conditions d’exploitation requises
 
-1.2
+- 2.1
+  Conditions requises au niveau de l’entreprise, avec exploitation 24 heures sur 24, 365 jours par an:
+  - a. service des urgences avec accueil des urgences;
+  - b. service de soins intensifs;
+  - c. salles d’opération;
+  - d. coordination des transplantations;
+  - e. laboratoire de chimie et d’hématologie avec service de détermination en urgence;
+  - f. laboratoire avec système de typage.
+- 2.2 Laboratoire de microbiologie.
+- 2.3 Laboratoire de détermination des concentrations sériques pour les immunosuppresseurs.
 
-Transplantations du cœur, du poumon, du rein, de l’intestin grêle, du pancréas ou des îlots pancréatiques:
-– gastroentérologie, y compris endoscopie d’urgence.
-
-1.3
-
-Transplantation du foie:
-– hépatologie (avec expérience de la transplantation aiguë et de l’endoscopie d’urgence).
-
-27
-
-810.211
-
-Médecine et dignité humaine
-
-2
-
-Conditions d’exploitation requises
-
-2.1
-
-Conditions requises au niveau de l’entreprise, avec exploitation 24 heures
-sur 24, 365 jours par an:
-a. service des urgences avec accueil des urgences;
-b. service de soins intensifs;
-c. salles d’opération;
-d. coordination des transplantations;
-e. laboratoire de chimie et d’hématologie avec service de détermination en
-urgence;
-f. laboratoire avec système de typage.
-
-2.2
-
-Laboratoire de microbiologie.
-
-2.3
-
-Laboratoire de détermination des concentrations sériques pour les immunosuppresseurs.
-
-28
-
-O sur la transplantation
-
-810.211
 Annexe 7
+
 (art. 55)
 
-Modification du droit en vigueur
-…44
+# Modification du droit en vigueur
 
-44
+…[^70]
 
-Les mod. peuvent être consultées au RO 2007 1961.
-
-29
-
-810.211
-
-30
-
-Médecine et dignité humaine
+[^1]: RS 810.21
+[^2]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^3]: Abrogé par le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
+[^4]: Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^6]: Nouvelle teneur selon le ch. I 1 de l’O du 23 mars 2016 sur l’exécution de la législation relative à la transplantation, en vigueur depuis le 1er mai 2016 (RO 2016 1171).
+[^7]: Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^9]: Introduite par le ch. I 1 de l’O du 23 mars 2016 sur l’exécution de la législation relative à la transplantation, en vigueur depuis le 1er mai 2016 (RO 2016 1171).
+[^10]: Introduite par le ch. I 1 de l’O du 23 mars 2016 sur l’exécution de la législation relative à la transplantation, en vigueur depuis le 1er mai 2016 (RO 2016 1171).
+[^11]: RS 810.305
+[^12]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^14]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^16]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^17]: RS 221.229.1
+[^18]: RS 832.202
+[^19]: Abrogée par le ch. I de l’O du 18 oct. 2017, avec effet au 15 nov. 2017 (RO 2017 5631).
+[^20]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^21]: RS 172.021
+[^22]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^23]: RS 832.12
+[^24]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^25]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^26]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^27]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^31]: Introduit par le ch. I de l’O du 10 sept. 2008 (RO 2008 4461). Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^32]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^33]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^34]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^35]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^37]: Abrogée par le ch. I de l’O du 18 oct. 2017, avec effet au 15 nov. 2017 (RO 2017 5631).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4461).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^42]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^43]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4461).
+[^45]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^46]: Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
+[^47]: RS 810.305
+[^48]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^49]: Abrogé par le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
+[^50]: RS 814.912
+[^51]: Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
+[^52]: Abrogé par le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
+[^53]: Abrogé par le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
+[^54]: RS 235.1
+[^55]: RS 235.11
+[^56]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^57]: RS 812.214.5
+[^58]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^59]: RS 810.212.4
+[^60]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^61]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^64]: [RO 1996 2309, 1999 1403, 2001 1508 3294 ch. II 10, 2002 82]
+[^65]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^66]: Les tables de mortalité transversales pour la Suisse (1900–2150) selon l’année, le sexe et l’âge sont disponibles à l’adresse Internet suivante: www.bfs.admin.ch>Trouver des statistiques>Catalogues et banques de données>Données>Thème: Naissances et décès 01.04
+[^67]: Introduit par le ch. I de l’O du 10 sept. 2008 (RO 2008 4461). Abrogé par ch. I de l’O du 18 oct. 2017, avec effet au 15 nov. 2017 (RO 2017 5631).
+[^68]: Ce texte peut être consulté gratuitement auprès de l’OFSP, division Biomédecine, 3003 Berne. Il peut aussi être obtenu auprès de l’Académie Suisse des Sciences Médicales, Laupenstrasse 7, 3001 Berne, ou à l’adresse Internet www.samw.ch > Publications > Directives.
+[^69]: RS 831.10
+[^70]: Les mod. peuvent être consultées au RO 2007 1961.
