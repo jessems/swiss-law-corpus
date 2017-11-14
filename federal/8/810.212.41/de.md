@@ -4,997 +4,520 @@ sr: "810.212.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/282"
 title: "Verordnung des EDI vom 2. Mai 2007 über die Zuteilung von Organen zur Transplantation (Organzuteilungsverordnung EDI)"
 lang: "de"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20150601-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20171115/de/xml/fedlex-data-admin-ch-eli-cc-2007-282-20171115-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung des EDI
-über die Zuteilung von Organen
-zur Transplantation
-
 810.212.41
+
+Verordnung des EDI<br>über die Zuteilung von Organen<br>zur Transplantation
 
 (Organzuteilungsverordnung EDI)
-vom 2. Mai 2007 (Stand am 1. Juni 2015)
+
+vom 2. Mai 2007 (Stand am 15. November 2017)
 
 Das Eidgenössische Departement des Innern,
-gestützt auf die Verordnung vom 16. März 20071 über die Zuteilung von Organen
-zur Transplantation (Organzuteilungsverordnung),
+
+gestützt auf die Verordnung vom 16. März 2007[^1] über die Zuteilung von Organen zur Transplantation (Organzuteilungsverordnung),
+
 verordnet:
 
-1. Kapitel: Begriffe
-Art. 1
+# 1. Kapitel: Begriffe
+
+###### Art. 1
+
 Im Sinne dieser Verordnung gelten als:
-a.
 
-Organe von adäquater Qualität: Organe, die aufgrund ihres Zustands nur
-einem eingeschränkten Kreis von Empfängerinnen und Empfängern zugeteilt werden können;
+- a. *Organe von adäquater Qualität:* Organe, die aufgrund ihres Zustands nur einem eingeschränkten Kreis von Empfängerinnen und Empfängern zugeteilt werden können;
+- b.[^2] *präformierte Anti-HLA-Antikörper:* im Blut zirkulierende körpereigene Abwehrstoffe, die gegen körperfremde menschliche Zellen gerichtet sind und im Falle einer Transplantation zur Zerstörung des transplantierten Organs führen können;
+- c. *HLA-Locus:* der Genort der Gewebemerkmale.
 
-b.2 präformierte Anti-HLA-Antikörper: im Blut zirkulierende körpereigene Abwehrstoffe, die gegen körperfremde menschliche Zellen gerichtet sind und
-im Falle einer Transplantation zur Zerstörung des transplantierten Organs
-führen können;
-c.
+# 2. Kapitel: Zuteilungskriterien und -prioritäten
 
-HLA-Locus: der Genort der Gewebemerkmale.
+## 1. Abschnitt: Allgemeine Bestimmungen
 
-2. Kapitel: Zuteilungskriterien und -prioritäten
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 2
+###### Art. 2 Übereinstimmung der Blutgruppe
 
-Übereinstimmung der Blutgruppe
+Organe können Neugeborenen und Kleinkindern mit nicht kompatibler Blutgruppe zugeteilt werden, wenn der gesetzliche Vertreter darin einwilligt.
 
-Organe können Neugeborenen und Kleinkindern mit nicht kompatibler Blutgruppe
-zugeteilt werden, wenn der gesetzliche Vertreter darin einwilligt.
-Art. 3
+###### Art. 3[^3] Beginn der Wartezeit
 
-Berechnung der Wartezeit
+<sup>1</sup>
 
-1 Die Wartezeit beginnt mit dem Tag der Aufnahme in die Warteliste. Sie wird in
+Die Wartezeit wird in Tagen berechnet. Sie beginnt:
 
-Tagen berechnet.
-AS 2007 2007
-1
-SR 810.212.4
-2
-Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012
-(AS 2012 3139).
+- a. am Tag der Aufnahme in die Warteliste; oder
+- b. am Tag des Beginns der Dialyse, wenn dieser Tag vor dem Tag der Aufnahme in die Warteliste liegt.
 
-1
+<sup>2</sup> Ist die rechtzeitige Aufnahme in die Warteliste aus Gründen unterblieben, welche die Patientin oder der Patient nicht zu verantworten hat, so beginnt die Wartezeit an dem Tag, an dem die Voraussetzungen für die Aufnahme erfüllt waren. Das zuständige Transplantationszentrum teilt der Nationalen Zuteilungsstelle das Datum mit.
 
-810.212.41
+<sup>3</sup>
 
-Medizin und Menschenwürde
+Ist bei einer Patientin oder einem Patienten eine erneute Transplantation indiziert, so beginnt die Wartezeit:
 
-1bis Ist die rechtzeitige Aufnahme in die Warteliste aus Gründen unterblieben, welche die Patientin oder der Patient nicht zu verantworten hat, so beginnt die Wartezeit
-mit dem Tag, an dem die Voraussetzungen für die Aufnahme erfüllt waren. Das
-zuständige Transplantationszentrum teilt der Nationalen Zuteilungsstelle diesen Tag
-mit.3
-2 Wird die Beschwerde einer Patientin oder eines Patienten gegen einen Entscheid
+- a. am Tag der erneuten Aufnahme in die Warteliste; oder
+- b. am Tag des Beginns der erneuten Dialyse, wenn dieser Tag vor dem Tag des Beginns der erneuten Aufnahme in die Warteliste liegt.
 
-des Transplantationszentrums über die Nichtaufnahme in die Warteliste gutgeheissen, so beginnt die Wartezeit mit dem Tag dieses Entscheids.
-3 Wird die Beschwerde einer Patientin oder eines Patienten gegen einen Entscheid
+<sup>4</sup> Ist bei einer Patientin oder einem Patienten innerhalb von 90 Tagen nach der Transplantation einer Niere eine erneute Nierentransplantation indiziert, so wird die Wartezeit vor der ersten dieser Nierentransplantationen ebenfalls angerechnet.
 
-des Transplantationszentrums über die Streichung aus der Warteliste gutgeheissen,
-so wird die Zeit ab der Streichung als Wartezeit angerechnet.
-4 Ist bei einer Patientin oder einem Patienten eine erneute Transplantation indiziert,
+<sup>5</sup>
 
-so beginnt die Wartezeit mit dem Tag der erneuten Aufnahme in die Warteliste.
-4bis Ist bei einer Patientin oder einem Patienten innerhalb von 90 Tagen nach der
+Wird die Beschwerde einer Patientin oder eines Patienten gegen einen Entscheid des Transplantationszentrums über die Nichtaufnahme in die Warteliste gutgeheissen, so beginnt die Wartezeit:
 
-Transplantation einer Niere eine erneute Transplantation indiziert, so wird als Wartezeit die gesamte Zeit angerechnet, während deren sie oder er auf die Transplantation einer Niere gewartet hat.4
-5 Die Zeit, während deren eine Transplantation vorübergehend nicht möglich ist, gilt
+- a. am Tag des Entscheids des Transplantationszentrums; oder
+- b. am Tag des Beginns der Dialyse, wenn dieser Tag vor dem Tag des Entscheids des Transplantationszentrums liegt.
 
-als Wartezeit.
-6 Bei der Zuteilung von Herzen dürfen höchstens zwei Jahre als Wartezeit angerech-
+<sup>6</sup> Wird die Beschwerde einer Patientin oder eines Patienten gegen einen Entscheid des Transplantationszentrums über die Streichung aus der Warteliste gutgeheissen, so wird die Zeit ab der Streichung als Wartezeit angerechnet.
 
-net werden.
-7 Bei Patientinnen und Patienten mit medizinischer Dringlichkeit wird als Wartezeit
+###### Art. 3a[^4] Berechnung und Begrenzung der Wartezeit
 
-nur die Zeit angerechnet, während deren sie in diesem Status auf eine Transplantation gewartet haben.
-8 Bei Patientinnen und Patienten ohne medizinische Dringlichkeit wird als Wartezeit
+<sup>1</sup> Ist eine Transplantation vorübergehend nicht möglich, so wird die betreffende Zeit als Wartezeit angerechnet.
 
-die gesamte Zeit angerechnet, während deren sie auf eine Transplantation gewartet
-haben.
-9 Die Wartezeit im Ausland wird ab dem Tag der Aufnahme in die ausländische
+<sup>2</sup> Bei Patientinnen und Patienten, bei denen eine medizinische Dringlichkeit vorliegt, wird nur die Zeit als Wartezeit angerechnet, während der sie in diesem Status auf eine Transplantation warten.
 
-Warteliste angerechnet, wenn die Patientin oder der Patient über deren Dauer eine
-schriftliche Bestätigung der zuständigen ausländischen Stelle vorlegt.5
+<sup>3</sup> Bei Patientinnen und Patienten, bei denen keine medizinische Dringlichkeit vorliegt, wird die gesamte Zeit als Wartezeit angerechnet, während der sie auf eine Transplantation warten.
 
-2. Abschnitt: Zuteilung von Herzen
-Art. 4
+<sup>4</sup> Ist die Transplantation einer Niere indiziert, so beträgt die anrechenbare Wartezeit ohne Dialyse höchstens 18 Monate.
 
-Medizinische Dringlichkeit
+<sup>5</sup> Ist die Transplantation eines Herzens indiziert, so beträgt die anrechenbare Wartezeit höchstens zwei Jahre.
 
-1 Eine unmittelbare Bedrohung des Lebens liegt vor bei Patientinnen und Patienten:
+<sup>6</sup> Die Wartezeit auf einer Warteliste im Ausland wird angerechnet, wenn die Patientin oder der Patient eine schriftliche Bestätigung der zuständigen ausländischen Stelle über die betreffende Zeit vorlegt; die Absätze 4 und 5 bleiben vorbehalten.
 
-3
-4
-5
+## 2. Abschnitt: Zuteilung von Herzen
 
-2
+###### Art. 4 Medizinische Dringlichkeit
 
-Eingefügt durch Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010
-(AS 2010 5073). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4469).
-Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4469).
+<sup>1</sup>
 
-Organzuteilungsverordnung EDI
+Eine unmittelbare Bedrohung des Lebens liegt vor bei Patientinnen und Patienten:
 
-810.212.41
+- a. die sich auf einer Intensivpflegestation befinden und hochdosierte positive inotrope oder äquivalente vasoaktive Medikamente benötigen;
+- b. bei denen nach Implantation eines ventrikulären Unterstützungssystems methodenbedingte Komplikationen auftreten;
+- c. die ein transplantiertes Herz akut abgestossen haben;
+- d. die die Kriterien nach den Buchstaben a–c nicht erfüllen, ohne Transplantation aber eine ähnlich schlechte Prognose haben.
 
-a.
+<sup>2</sup> Eine medizinische Dringlichkeit gilt während 14 Tagen. Sie bleibt für jeweils weitere 14 Tage bestehen, wenn das zuständige Transplantationszentrum sie bestätigt.
 
-die sich auf einer Intensivpflegestation befinden und hochdosierte positive
-inotrope oder äquivalente vasoaktive Medikamente benötigen;
-
-b.
-
-bei denen nach Implantation eines ventrikulären Unterstützungssystems methodenbedingte Komplikationen auftreten;
-
-c.
-
-die ein transplantiertes Herz akut abgestossen haben;
-
-d.
-
-die die Kriterien nach den Buchstaben a–c nicht erfüllen, ohne Transplantation aber eine ähnlich schlechte Prognose haben.
-
-2 Eine medizinische Dringlichkeit gilt während 14 Tagen. Sie bleibt für jeweils
-
-weitere 14 Tage bestehen, wenn das zuständige Transplantationszentrum sie bestätigt.
-Art. 5
-
-Medizinischer Nutzen
+###### Art. 5 Medizinischer Nutzen
 
 Liegt keine medizinische Dringlichkeit vor, so gilt folgende Reihenfolge:
-a.
 
-Ist die Spenderin oder der Spender weniger als 16 Jahre alt, so ist das Herz
-einer Patientin oder einem Patienten unter 16 Jahren zuzuteilen.
+- a. Ist die Spenderin oder der Spender weniger als 16 Jahre alt, so ist das Herz einer Patientin oder einem Patienten unter 16 Jahren zuzuteilen.
+- b.
+  Ist eine Zuteilung nach Buchstabe a nicht möglich oder ist die Spenderin oder der Spender 16 oder mehr Jahre alt, so sind Herzen Patientinnen und Patienten zuzuteilen:
+  - 1. deren Körpergewicht von demjenigen der Spenderin oder des Spenders um höchstens 25 Prozent abweicht, und
+  - 2. deren Alter von demjenigen der Spenderin oder des Spenders um höchstens 15 Jahre abweicht.
 
-b.
+###### Art. 6 Zuteilung bei gleicher Priorität
 
-Ist eine Zuteilung nach Buchstabe a nicht möglich oder ist die Spenderin oder der Spender 16 oder mehr Jahre alt, so sind Herzen Patientinnen und Patienten zuzuteilen:
-1. deren Körpergewicht von demjenigen der Spenderin oder des Spenders
-um höchstens 25 Prozent abweicht, und
-2. deren Alter von demjenigen der Spenderin oder des Spenders um
-höchstens 15 Jahre abweicht.
+<sup>1</sup>
 
-Art. 6
+Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist das Herz wie folgt zuzuteilen:
 
-Zuteilung bei gleicher Priorität
+- a. an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert ist;
+- b. an zweiter Stelle einer Patientin oder einem Patienten mit der Blutgruppe 0 oder B, wenn die Spenderin oder der Spender die Blutgruppe 0 hat;
+- c. an dritter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
 
-1 Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist das
+<sup>2</sup> Liegt bei mehreren Patientinnen und Patienten eine medizinische Dringlichkeit nach Artikel 4 Absatz 1 vor, so ist das Herz der Patientin oder dem Patienten mit der grössten medizinischen Dringlichkeit zuzuteilen. Ist die Dringlichkeit bei mehreren Patientinnen und Patienten gleich, so gilt für die Zuteilung die Reihenfolge nach Absatz 1.
 
-Herz wie folgt zuzuteilen:
-a.
+## 3. Abschnitt: Zuteilung von Lungen
 
-an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert
-ist;
+###### Art. 7 Medizinische Dringlichkeit
 
-b.
+<sup>1</sup> Eine unmittelbare Bedrohung des Lebens liegt namentlich vor bei Patientinnen und Patienten, bei denen die Notwendigkeit einer invasiven mechanischen Beatmung auf der Intensivpflegestation besteht.
 
-an zweiter Stelle einer Patientin oder einem Patienten mit der Blutgruppe 0
-oder B, wenn die Spenderin oder der Spender die Blutgruppe 0 hat;
+<sup>2</sup> Eine medizinische Dringlichkeit gilt während 28 Tagen. Sie bleibt für jeweils weitere 28 Tage bestehen, wenn das zuständige Transplantationszentrum sie bestätigt.
 
-c.
+###### Art. 8 Medizinischer Nutzen
 
-an dritter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
+<sup>1</sup>
 
-2 Liegt bei mehreren Patientinnen und Patienten eine medizinische Dringlichkeit nach
+Liegt keine medizinische Dringlichkeit vor, so sind Lungen von optimaler Qualität wie folgt zuzuteilen:
 
-Artikel 4 Absatz 1 vor, so ist das Herz der Patientin oder dem Patienten mit der grössten medizinischen Dringlichkeit zuzuteilen. Ist die Dringlichkeit bei mehreren Patientinnen und Patienten gleich, so gilt für die Zuteilung die Reihenfolge nach Absatz 1.
+- a. an erster Stelle Patientinnen und Patienten, die eine kombinierte Transplantation der Lunge und des Herzens benötigen;
+- b. an zweiter Stelle Patientinnen und Patienten mit pulmonaler Hypertonie;
+- c.[^5] an dritter Stelle Patientinnen und Patienten unter 40 Jahren, wenn die Spenderin oder der Spender weniger als 40 Jahre alt ist;
+- d.[^6] an vierter Stelle Patientinnen und Patienten mit pulmonaler Fibrose.
 
-3
+<sup>2</sup>
 
-810.212.41
+Lungen von adäquater Qualität sind wie folgt zuzuteilen:
 
-Medizin und Menschenwürde
+- a.[^7] an erster Stelle Patientinnen und Patienten unter 40 Jahren, wenn die Spenderin oder der Spender weniger als 40 Jahre alt ist;
+- b. an zweiter Stelle Patientinnen und Patienten mit pulmonaler Fibrose.[^8]
 
-3. Abschnitt: Zuteilung von Lungen
-Art. 7
+###### Art. 9 Zuteilung bei gleicher Priorität
 
-Medizinische Dringlichkeit
+<sup>1</sup>
 
-1 Eine unmittelbare Bedrohung des Lebens liegt namentlich vor bei Patientinnen und
+Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist die Lunge wie folgt zuzuteilen:
 
-Patienten, bei denen die Notwendigkeit einer invasiven mechanischen Beatmung auf
-der Intensivpflegestation besteht.
-2 Eine medizinische Dringlichkeit gilt während 28 Tagen. Sie bleibt für jeweils
+- a. an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert ist;
+- b. an zweiter Stelle einer Patientin oder einem Patienten mit extrakorporaler Membranoxigenierung und invasiver mechanischer Beatmung auf der Intensivpflegestation;
+- c. an dritter Stelle einer Patientin oder einem Patienten mit der Blutgruppe 0 oder B, wenn die Spenderin oder der Spender die Blutgruppe 0 hat;
+- d. an vierter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.[^9]
 
-weitere 28 Tage bestehen, wenn das zuständige Transplantationszentrum sie bestätigt.
-Art. 8
+<sup>2</sup> Liegt bei mehreren Patientinnen und Patienten eine medizinische Dringlichkeit nach Artikel 7 Absatz 1 vor, so ist die Lunge der Patientin oder dem Patienten mit der grössten medizinischen Dringlichkeit zuzuteilen. Ist die Dringlichkeit bei mehreren Patientinnen und Patienten gleich, so gilt für die Zuteilung die Reihenfolge nach Absatz 1.
 
-Medizinischer Nutzen
+## 4. Abschnitt: Zuteilung von Lebern
 
-1 Liegt keine medizinische Dringlichkeit vor, so sind Lungen von optimaler Qualität
+###### Art. 10 Medizinische Dringlichkeit
 
-wie folgt zuzuteilen:
-a.
+<sup>1</sup>
 
-an erster Stelle Patientinnen und Patienten, die eine kombinierte Transplantation der Lunge und des Herzens benötigen;
+Eine unmittelbare Bedrohung des Lebens liegt namentlich vor bei Patientinnen und Patienten:
 
-b.
+- a. bei denen innerhalb von acht Tagen nach der Transplantation eine primäre oder durch eine Thrombose der Leberschlagader bedingte Nichtfunktion der Leber auftritt;
+- b. die ein akutes fulminantes Leberversagen haben;
+- c. die einen dekompensierten fulminanten Morbus Wilson haben.
 
-an zweiter Stelle Patientinnen und Patienten mit pulmonaler Hypertonie;
+<sup>2</sup> Eine medizinische Dringlichkeit gilt während längstens sechs Tagen. Sie bleibt nach Ablauf von jeweils zwei Tagen bestehen, wenn das zuständige Transplantationszentrum sie bestätigt.
 
-c.6
+<sup>3</sup> Ist eine Zuteilung nach der Identität oder Kompatibilität der Blutgruppe nicht möglich, so kann eine Leber einer Patientin oder einem Patienten mit nicht kompatibler Blutgruppe zugeteilt werden, wenn sie oder er darin einwilligt.
 
-an dritter Stelle Patientinnen und Patienten unter 40 Jahren, wenn die Spenderin oder der Spender weniger als 40 Jahre alt ist;
+###### Art. 11[^10] Zuteilung nach Punktesystem bei Spenderinnen und Spendern unter 18 Jahren
 
-d.7 an vierter Stelle Patientinnen und Patienten mit pulmonaler Fibrose.
-2 Lungen von adäquater Qualität sind wie folgt zuzuteilen:
+<sup>1</sup>
 
-a.8 an erster Stelle Patientinnen und Patienten unter 40 Jahren, wenn die Spenderin oder der Spender weniger als 40 Jahre alt ist;
-b.
-Art. 9
+Liegt keine unmittelbare Bedrohung des Lebens nach Artikel 10 Absatz 1 vor und ist die Spenderin oder der Spender jünger als 18 Jahre, so ist die Leber wie folgt zuzuteilen:
 
-an zweiter Stelle Patientinnen und Patienten mit pulmonaler Fibrose.9
-Zuteilung bei gleicher Priorität
+- a. an erster Stelle einer Patientin oder einem Patienten unter zwölf Jahren;
+- b. an zweiter Stelle einer Patientin oder einem Patienten ab zwölf Jahren, aber unter 18 Jahren;
+- c. an dritter Stelle einer Patientin oder einem Patienten ab 18 Jahren.
 
-1 Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist die
+<sup>2</sup>
 
-Lunge wie folgt zuzuteilen:
+Hat die Spenderin oder der Spender die Blutgruppe 0, so ist die Leber innerhalb der Prioritäten nach Absatz 1 wie folgt zuzuteilen:
 
-6
-7
-8
-9
+- a. an erster Stelle Patientinnen und Patienten mit der Blutgruppe 0, denen nach Anhang 1 die meisten, mindestens aber 20 Punkte zugeordnet wurden;
+- b. an zweiter Stelle Patientinnen und Patienten mit der Blutgruppe B, denen nach Anhang 1 die meisten, mindestens aber 20 Punkte zugeordnet wurden;
+- c. an dritter Stelle Patientinnen und Patienten mit der Blutgruppe A oder AB, denen nach Anhang 1 die meisten, mindestens aber 20 Punkte zugeordnet wurden;
+- d. an vierter Stelle Patientinnen und Patienten, denen nach Anhang 1 die meisten, jedoch weniger als 20 Punkte zugeordnet wurden.
 
-4
+<sup>3</sup> Hat die Spenderin oder der Spender eine andere Blutgruppe als die Blutgruppe 0, so ist die Leber innerhalb der Prioritäten nach Absatz 1 der Patientin oder dem Patienten zuzuteilen, der oder dem nach Anhang 1 die meisten Punkte zugeordnet wurden.
 
-a.
+###### Art. 11a[^11] Zuteilung nach Punktesystem bei Spenderinnen und Spendern <br>von 18‒49 Jahren
 
-an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert
-ist;
+<sup>1</sup> Liegt keine unmittelbare Bedrohung des Lebens nach Artikel 10 Absatz 1 vor und ist die Spenderin oder der Spender zwischen 18 und 49 Jahre alt, so ist die Leber an erster Stelle der Patientin oder dem Patienten mit einem Körpergewicht bis 25 Kilogramm zuzuteilen.
 
-b.
+<sup>2</sup> Hat die Spenderin oder der Spender die Blutgruppe 0, so ist die Leber innerhalb der Prioritäten nach Absatz 1 nach den Prioritäten nach Artikel 11 Absatz 2 zuzuteilen.
 
-an zweiter Stelle einer Patientin oder einem Patienten mit extrakorporaler
-Membranoxigenierung und invasiver mechanischer Beatmung auf der Intensivpflegestation;
+<sup>3</sup> Hat die Spenderin oder der Spender eine andere Blutgruppe als die Blutgruppe 0, so ist die Leber innerhalb der Prioritäten nach Absatz 1 der Patientin oder dem Patienten zuzuteilen, der oder dem nach Anhang 1 die meisten Punkte zugeordnet wurden.
 
-Fassung gemäss Ziff. I der V des EDI vom 1. Juli 2011, in Kraft seit 1. Aug. 2011
-(AS 2011 3377).
-Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4469).
-Fassung gemäss Ziff. I der V des EDI vom 1. Juli 2011, in Kraft seit 1. Aug. 2011
-(AS 2011 3377).
-Fassung gemäss Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4469).
+###### Art. 11b[^12] Zuteilung nach Punktesystem bei Spenderinnen und Spendern ab 50 Jahren
 
-Organzuteilungsverordnung EDI
+Liegt keine unmittelbare Bedrohung des Lebens nach Artikel 10 Absatz 1 vor und ist die Spenderin oder der Spender 50 Jahre alt oder älter, so ist die Leber wie folgt zuzuteilen:
 
-810.212.41
+- a. bei Spenderinnen und Spendern mit Blutgruppe 0: gemäss den Prioritäten nach Artikel 11 Absatz 2;
+- b. bei Spenderinnen und Spendern mit einer anderen Blutgruppe als Blutgruppe 0: der Patientin oder dem Patienten, der oder dem nach Anhang 1 die meisten Punkte zugeordnet wurden.
 
-c.
+###### Art. 12 Zuteilung bei gleicher Priorität
 
-an dritter Stelle einer Patientin oder einem Patienten mit der Blutgruppe 0
-oder B, wenn die Spenderin oder der Spender die Blutgruppe 0 hat;
+Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist die Leber wie folgt zuzuteilen:
 
-d.
+- a. an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert ist;
+- b. an zweiter Stelle der Patientin oder dem Patienten mit identischer Blutgruppe;
+- c. an dritter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
 
-an vierter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.10
+###### Art. 12a[^13] Zuteilung bei einer Mehrfachtransplantation
 
-2 Liegt bei mehreren Patientinnen und Patienten eine medizinische Dringlichkeit
+Ein erhöhtes Mortalitätsrisiko nach Artikel 11 Absatz 1<sup>bis</sup> Buchstabe b der Organzuteilungsverordnung weisen Patientinnen und Patienten auf, denen nach Anhang 1 mindestens 25 Punkte zugeordnet wurden.
 
-nach Artikel 7 Absatz 1 vor, so ist die Lunge der Patientin oder dem Patienten mit
-der grössten medizinischen Dringlichkeit zuzuteilen. Ist die Dringlichkeit bei mehreren Patientinnen und Patienten gleich, so gilt für die Zuteilung die Reihenfolge nach
-Absatz 1.
+## 5. Abschnitt: Zuteilung von Nieren
 
-4. Abschnitt: Zuteilung von Lebern
-Art. 10
+###### Art. 13 Medizinische Dringlichkeit
 
-Medizinische Dringlichkeit
+Eine unmittelbare Bedrohung des Lebens liegt namentlich vor bei Patientinnen und Patienten, bei denen eine Dialyse nicht oder nicht mehr möglich ist.
 
-1 Eine unmittelbare Bedrohung des Lebens liegt namentlich vor bei Patientinnen und
+###### Art. 13a[^14] Übereinstimmung der Blutgruppe und des Alters
 
-Patienten:
-a.
+<sup>1</sup>
 
-bei denen innerhalb von acht Tagen nach der Transplantation eine primäre
-oder durch eine Thrombose der Leberschlagader bedingte Nichtfunktion der
-Leber auftritt;
+Liegt keine medizinische Dringlichkeit nach Artikel 13 vor und ist die Spenderin oder der Spender 60 oder weniger Jahre alt, so sind Nieren in zweiter Priorität wie folgt zuzuteilen:
 
-b.
+- a. an erster Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
+- b. an zweiter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist;
+- c. an dritter Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
+- d. an vierter Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist.
 
-die ein akutes fulminantes Leberversagen haben;
+<sup>2</sup>
 
-c.
+Ist die Spenderin oder der Spender mehr als 60 Jahre alt, so sind Nieren wie folgt zuzuteilen:
 
-die einen dekompensierten fulminanten Morbus Wilson haben.
+- a. an erster Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
+- b. an zweiter Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist;
+- c. an dritter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
+- d. an vierter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist.
 
-2 Eine medizinische Dringlichkeit gilt während längstens sechs Tagen. Sie bleibt
+###### Art. 14[^15] Gewebeverträglichkeit
 
-nach Ablauf von jeweils zwei Tagen bestehen, wenn das zuständige Transplantationszentrum sie bestätigt.
-3 Ist eine Zuteilung nach der Identität oder Kompatibilität der Blutgruppe nicht
+<sup>1</sup>
 
-möglich, so kann eine Leber einer Patientin oder einem Patienten mit nicht kompatibler Blutgruppe zugeteilt werden, wenn sie oder er darin einwilligt.
-Art. 1111
+Nieren sind in dritter Priorität Patientinnen und Patienten zuzuteilen, die:
 
-Zuteilung nach Punktesystem bei Spenderinnen und Spendern unter
-18 Jahren
+- a. keine spenderspezifischen Anti-HLA-Antikörper haben; oder
+- b. höchstens so viele spenderspezifische Anti-HLA-Antikörper haben, wie ihnen von der Nationalen Zuteilungsstelle genehmigt wurden.
 
-1 Liegt keine unmittelbare Bedrohung des Lebens nach Artikel 10 Absatz 1 vor und
+<sup>2</sup>
 
-ist die Spenderin oder der Spender jünger als 18 Jahre, so ist die Leber wie folgt
-zuzuteilen:
+Die Nationale Zuteilungsstelle genehmigt nur spenderspezifische Anti-HLA-Antikörper:
 
-10
-11
+- a. deren mittlere Fluoreszenzintensität weniger als 10 000 beträgt; oder
+- b. bei denen kein erhöhtes Risiko für eine Organabstossung besteht.
 
-a.
+<sup>3</sup> Die zu genehmigende Anzahl spenderspezifische Anti-HLA-Antikörper ist so zu berechnen, dass jede Patientin und jeder Patient von mindestens 2 Prozent der für sie oder ihn in Frage kommenden Spenderinnen und Spender ein Organangebot erhalten könnte. Die Berechnung erfolgt aufgrund aller bisher erfassten Spenderdaten.
 
-an erster Stelle einer Patientin oder einem Patienten unter zwölf Jahren;
+<sup>4</sup> Die zu genehmigende Anzahl spenderspezifische Anti-HLA-Antikörper ist bei der Aufnahme in die Warteliste zu berechnen. Sie ist jeweils zu Beginn des Kalenderjahres oder wenn neue Erkenntnisse zu den spenderspezifischen Anti-HLA-Antikörpern einer Patientin oder eines Patienten vorliegen, neu zu berechnen.
 
-b.
+###### Art. 15[^16] Infektionsstatus
 
-an zweiter Stelle einer Patientin oder einem Patienten ab zwölf Jahren, aber
-unter 18 Jahren;
+Werden Spenderinnen und Spender auf das Epstein-Barr-Virus negativ getestet, so werden Nieren in vierter Priorität Patientinnen und Patienten zugeteilt, die auf das Epstein-Barr-Virus ebenfalls negativ getestet wurden.
 
-c.
+###### Art. 15a[^17] Zuteilung nach Punktesystem
 
-an dritter Stelle einer Patientin oder einem Patienten ab 18 Jahren.
-Fassung gemäss Ziff. I der V des EDI vom 1. Juli 2011, in Kraft seit 1. Aug. 2011
-(AS 2011 3377).
-Fassung gemäss Ziff. I der V des EDI vom 12. Mai 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1429).
+Nieren sind in fünfter Priorität Patientinnen und Patienten zuzuteilen, denen nach Anhang 2 die meisten Punkte zugeordnet wurden.
 
-5
+###### Art. 16 Zuteilung bei gleicher Priorität
 
-810.212.41
+Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist die Niere wie folgt zuzuteilen:
 
-Medizin und Menschenwürde
+- a. an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert ist;
+- b. an zweiter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
 
-2 Hat die Spenderin oder der Spender die Blutgruppe 0, so ist die Leber innerhalb
+## 6. Abschnitt: Zuteilung von Bauchspeicheldrüsen und Inseln
 
-der Prioritäten nach Absatz 1 wie folgt zuzuteilen:
-a.
+###### Art. 17[^18] Übereinstimmung der Blutgruppe und des Alters
 
-an erster Stelle Patientinnen und Patienten mit der Blutgruppe 0, denen nach
-Anhang 1 die meisten, mindestens aber 20 Punkte zugeordnet wurden;
+<sup>1</sup>
 
-b.
+Ist die Spenderin oder der Spender 60 oder weniger Jahre alt, so sind Bauchspeicheldrüsen und Inseln in erster Priorität wie folgt zuzuteilen:
 
-an zweiter Stelle Patientinnen und Patienten mit der Blutgruppe B, denen
-nach Anhang 1 die meisten, mindestens aber 20 Punkte zugeordnet wurden;
+- a. an erster Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
+- b. an zweiter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist;
+- c. an dritter Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
+- d. an vierter Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist.
 
-c.
+<sup>2</sup>
 
-an dritter Stelle Patientinnen und Patienten mit der Blutgruppe A oder AB,
-denen nach Anhang 1 die meisten, mindestens aber 20 Punkte zugeordnet
-wurden;
+Ist die Spenderin oder der Spender mehr als 60 Jahre alt, so sind Bauchspeicheldrüsen und Inseln in erster Priorität wie folgt zuzuteilen:
 
-d.
+- a. an erster Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
+- b. an zweiter Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist;
+- c. an dritter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
+- d. an vierter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist.
 
-an vierter Stelle Patientinnen und Patienten, denen nach Anhang 1 die meisten, jedoch weniger als 20 Punkte zugeordnet wurden.
+###### Art. 18[^19] Zuteilung nach Punktesystem
 
-3 Hat die Spenderin oder der Spender eine andere Blutgruppe als die Blutgruppe 0,
+Bauchspeicheldrüsen und Inseln sind in zweiter Priorität Patientinnen und Patienten zuzuteilen, denen nach Anhang 2*a* die meisten Punkte zugeordnet wurden.
 
-so ist die Leber innerhalb der Prioritäten nach Absatz 1 der Patientin oder dem
-Patienten zuzuteilen, der oder dem nach Anhang 1 die meisten Punkte zugeordnet
-wurden.
-Art. 11a12
+###### Art. 19[^20] Zuteilung bei gleicher Priorität
 
-Zuteilung nach Punktesystem bei Spenderinnen und Spendern
-von 18‒49 Jahren
+Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so sind Bauchspeicheldrüsen und Inseln wie folgt zuzuteilen:
 
-1 Liegt keine unmittelbare Bedrohung des Lebens nach Artikel 10 Absatz 1 vor und
+- a. an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert ist;
+- b. an zweiter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
 
-ist die Spenderin oder der Spender zwischen 18 und 49 Jahre alt, so ist die Leber an
-erster Stelle der Patientin oder dem Patienten mit einem Körpergewicht bis
-25 Kilogramm zuzuteilen.
-2 Hat die Spenderin oder der Spender die Blutgruppe 0, so ist die Leber innerhalb
+## 7. Abschnitt: Zuteilung von Dünndärmen
 
-der Prioritäten nach Absatz 1 nach den Prioritäten nach Artikel 11 Absatz 2 zuzuteilen.
-3 Hat die Spenderin oder der Spender eine andere Blutgruppe als die Blutgruppe 0,
+###### Art. 20 Medizinische Dringlichkeit
 
-so ist die Leber innerhalb der Prioritäten nach Absatz 1 der Patientin oder dem
-Patienten zuzuteilen, der oder dem nach Anhang 1 die meisten Punkte zugeordnet
-wurden.
-Art. 11b13
+Eine unmittelbare Bedrohung des Lebens liegt namentlich vor bei Patientinnen und Patienten, bei denen die parenterale Ernährung nicht oder nicht mehr möglich ist.
 
-Zuteilung nach Punktesystem bei Spenderinnen und Spendern
-ab 50 Jahren
+###### Art. 21 Zuteilung bei gleicher Priorität
 
-Liegt keine unmittelbare Bedrohung des Lebens nach Artikel 10 Absatz 1 vor und ist
-die Spenderin oder der Spender 50 Jahre alt oder älter, so ist die Leber wie folgt
-zuzuteilen:
-a.
+<sup>1</sup>
 
-12
-13
+Liegt bei mehreren Patientinnen und Patienten eine medizinische Dringlichkeit vor, so ist ein Dünndarm wie folgt zuzuteilen:
 
-6
+- a. an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert ist;
+- b. an zweiter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
 
-bei Spenderinnen und Spendern mit Blutgruppe 0: gemäss den Prioritäten
-nach Artikel 11 Absatz 2;
+<sup>2</sup>
 
-Eingefügt durch Ziff. I der V des EDI vom 12. Mai 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1429).
-Eingefügt durch Ziff. I der V des EDI vom 12. Mai 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1429).
+Liegt bei mehreren Patientinnen und Patienten keine medizinische Dringlichkeit vor, so ist ein Dünndarm wie folgt zuzuteilen:
 
-Organzuteilungsverordnung EDI
+- a. an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert ist;
+- b. an zweiter Stelle der Patientin oder dem Patienten, der oder dem nach dem Punktesystem in Anhang 3 die meisten Punkte zugeordnet wurden;
+- c. an dritter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
 
-b.
+# 3. Kapitel: Inkrafttreten
 
-810.212.41
+###### Art. 22
 
-bei Spenderinnen und Spendern mit einer anderen Blutgruppe als Blutgruppe
-0: der Patientin oder dem Patienten, der oder dem nach Anhang 1 die meisten Punkte zugeordnet wurden.
-
-Art. 12
-
-Zuteilung bei gleicher Priorität
-
-Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist die
-Leber wie folgt zuzuteilen:
-a.
-
-an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert
-ist;
-
-b.
-
-an zweiter Stelle der Patientin oder dem Patienten mit identischer Blutgruppe;
-
-c.
-
-an dritter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
-
-5. Abschnitt: Zuteilung von Nieren
-Art. 13
-
-Medizinische Dringlichkeit
-
-Eine unmittelbare Bedrohung des Lebens liegt namentlich vor bei Patientinnen und
-Patienten, bei denen eine Dialyse nicht oder nicht mehr möglich ist.
-Art. 13a14
-
-Übereinstimmung der Blutgruppe und des Alters
-
-1 Liegt keine medizinische Dringlichkeit nach Artikel 13 vor und ist die Spenderin
-
-oder der Spender 60 oder weniger Jahre alt, so sind Nieren in zweiter Priorität wie
-folgt zuzuteilen:
-a.
-
-an erster Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
-
-b.
-
-an zweiter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist;
-
-c.
-
-an dritter Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
-
-d.
-
-an vierter Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist.
-
-2 Ist die Spenderin oder der Spender mehr als 60 Jahre alt, so sind Nieren wie folgt
-
-zuzuteilen:
-a.
-
-14
-
-an erster Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
-
-Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4469).
-
-7
-
-810.212.41
-
-Medizin und Menschenwürde
-
-b.
-
-an zweiter Stelle Patientinnen und Patienten ab 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist;
-
-c.
-
-an dritter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders identisch ist;
-
-d.
-
-an vierter Stelle Patientinnen und Patienten unter 20 Jahren, wenn ihre Blutgruppe mit derjenigen der Spenderin oder des Spenders kompatibel ist.
-
-Art. 1415
-
-Gewebeverträglichkeit
-
-1 Nieren sind in dritter Priorität Patientinnen und Patienten zuzuteilen, die:
-
-a.
-
-keine spenderspezifischen Anti-HLA-Antikörper haben; oder
-
-b.
-
-höchstens so viele spenderspezifische Anti-HLA-Antikörper haben, wie
-ihnen von der Nationalen Zuteilungsstelle genehmigt wurden.
-
-2 Die Nationale Zuteilungsstelle genehmigt nur spenderspezifische Anti-HLA-Anti-
-
-körper:
-a.
-
-deren mittlere Fluoreszenzintensität weniger als 10 000 beträgt; oder
-
-b.
-
-bei denen kein erhöhtes Risiko für eine Organabstossung besteht.
-
-3 Die zu genehmigende Anzahl spenderspezifische Anti-HLA-Antikörper ist so zu
-
-berechnen, dass jede Patientin und jeder Patient von mindestens 2 Prozent der für sie
-oder ihn in Frage kommenden Spenderinnen und Spender ein Organangebot erhalten
-könnte. Die Berechnung erfolgt aufgrund aller bisher erfassten Spenderdaten.
-4 Die zu genehmigende Anzahl spenderspezifische Anti-HLA-Antikörper ist bei der
-
-Aufnahme in die Warteliste zu berechnen. Sie ist jeweils zu Beginn des Kalenderjahres oder wenn neue Erkenntnisse zu den spenderspezifischen Anti-HLA-Antikörpern einer Patientin oder eines Patienten vorliegen, neu zu berechnen.
-Art. 1516
-
-Infektionsstatus
-
-Werden Spenderinnen und Spender auf das Epstein-Barr-Virus negativ getestet, so
-werden Nieren in vierter Priorität Patientinnen und Patienten zugeteilt, die auf das
-Epstein-Barr-Virus ebenfalls negativ getestet wurden.
-Art. 15a17
-
-Zuteilung nach Punktesystem
-
-Nieren sind in fünfter Priorität Patientinnen und Patienten zuzuteilen, denen nach
-Anhang 2 die meisten Punkte zugeordnet wurden.
-
-15
-16
-17
-
-8
-
-Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012
-(AS 2012 3139).
-Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012
-(AS 2012 3139).
-Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008 (AS 2008 4469). Fassung
-gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012
-(AS 2012 3139).
-
-Organzuteilungsverordnung EDI
-
-Art. 16
-
-810.212.41
-
-Zuteilung bei gleicher Priorität
-
-Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so ist die
-Niere wie folgt zuzuteilen:
-a.
-
-an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert
-ist;
-
-b.
-
-an zweiter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
-
-6. Abschnitt: Zuteilung von Bauchspeicheldrüsen und Inseln
-Art. 17
-
-Prioritäten
-
-Bauchspeicheldrüsen für eine Transplantation der Inseln sind wie folgt zuzuteilen:
-a.
-
-an erster Stelle Patientinnen und Patienten, die innerhalb eines Jahres nach
-einer Transplantation der Inseln eine zusätzliche Transplantation der Inseln
-benötigen;
-
-b.
-
-an zweiter Stelle Patientinnen und Patienten, denen erstmals Inseln transplantiert werden sollen oder die nach mehr als einem Jahr nach einer Transplantation der Inseln eine zusätzliche Transplantation der Inseln benötigen.
-
-Art. 1818
-
-Kombinierte Transplantation der Bauchspeicheldrüse
-oder der Inseln und der Niere
-
-Patientinnen und Patienten, die nur die Niere benötigen, sind gegenüber Patientinnen
-und Patienten, bei denen die Transplantation der Bauchspeicheldrüse oder der Inseln
-und der Niere indiziert ist, zu bevorzugen, wenn:
-a.
-
-nur bei ihnen eine medizinische Dringlichkeit vorliegt; oder
-
-b.
-
-ihr Anteil an präformierten Anti-HLA-Antikörpern nach Anhang 2 mindestens 90 Prozent beträgt.
-
-Art. 19
-
-Zuteilung bei gleicher Priorität
-
-1 Liegt bei mehreren Patientinnen und Patienten die gleiche Priorität vor, so sind die
-
-Bauchspeicheldrüse oder die Inseln wie folgt zuzuteilen:
-a.
-
-18
-
-an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert
-ist, mit Ausnahme einer kombinierten Transplantation der Bauchspeicheldrüse oder der Inseln und der Niere;
-
-Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012
-(AS 2012 3139).
-
-9
-
-810.212.41
-b.
-
-Medizin und Menschenwürde
-
-an zweiter Stelle der Patientin oder dem Patienten mit einer Blutgruppenübereinstimmung nach Absatz 3;
-
-c.
-
-an dritter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit;
-
-d.
-
-an vierter Stelle der Patientin oder dem Patienten, deren oder dessen Gewebemerkmale mit denjenigen der Spenderin oder des Spenders am besten
-übereinstimmen.
-
-2 Die beste Übereinstimmung der Gewebemerkmale ist nach dem Punktesystem in
-
-Anhang 2a zu ermitteln.19
-3 Eine Blutgruppenübereinstimmung liegt vor, wenn:
-
-a.
-
-die Spenderin oder der Spender die Blutgruppe A hat und die Patientin oder
-der Patient:
-1. die Blutgruppe A hat, oder
-2. die Blutgruppe AB hat und sie oder er mehr als ein Jahr auf der Warteliste ist;
-
-b.
-
-die Spenderin oder der Spender die Blutgruppe 0 hat und die Patientin oder
-der Patient:
-1. die Blutgruppe 0 hat, oder
-2. die Blutgruppe B hat und sie oder er mehr als ein Jahr auf der Warteliste ist;
-
-c.
-
-die Spenderin oder der Spender und die Patientin oder der Patient die Blutgruppe B haben.
-
-7. Abschnitt: Zuteilung von Dünndärmen
-Art. 20
-
-Medizinische Dringlichkeit
-
-Eine unmittelbare Bedrohung des Lebens liegt namentlich vor bei Patientinnen und
-Patienten, bei denen die parenterale Ernährung nicht oder nicht mehr möglich ist.
-Art. 21
-
-Zuteilung bei gleicher Priorität
-
-1 Liegt bei mehreren Patientinnen und Patienten eine medizinische Dringlichkeit
-
-vor, so ist ein Dünndarm wie folgt zuzuteilen:
-
-19
-
-10
-
-a.
-
-an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert
-ist;
-
-b.
-
-an zweiter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
-
-Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012
-(AS 2012 3139).
-
-Organzuteilungsverordnung EDI
-
-810.212.41
-
-2 Liegt bei mehreren Patientinnen und Patienten keine medizinische Dringlichkeit
-
-vor, so ist ein Dünndarm wie folgt zuzuteilen:
-a.
-
-an erster Stelle der Patientin oder dem Patienten, für die oder den eine Mehrfachtransplantation nach Artikel 11 der Organzuteilungsverordnung indiziert
-ist;
-
-b.
-
-an zweiter Stelle der Patientin oder dem Patienten, der oder dem nach dem
-Punktesystem in Anhang 3 die meisten Punkte zugeordnet wurden;
-
-c.
-
-an dritter Stelle der Patientin oder dem Patienten mit der längsten Wartezeit.
-
-3. Kapitel: Inkrafttreten
-Art. 22
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-Übergangsbestimmung zur Änderung vom 3. November 201020
-1 Artikel 3 Absatz 1bis gilt auch für Patientinnen und Patienten, die beim Inkraft-
+# Übergangsbestimmung zur Änderung vom 3. November 2010[^21]
 
-treten dieser Änderung bereits in die Warteliste aufgenommen worden sind.
-2 Patientinnen und Patienten, die bereits in die Warteliste aufgenommen worden sind
+<sup>1</sup> Artikel 3 Absatz 2 gilt auch für Patientinnen und Patienten, die beim Inkrafttreten dieser Änderung bereits in die Warteliste aufgenommen worden sind.
 
-oder bei denen die rechtzeitige Aufnahme nach Artikel 3 Absatz 1bis unterblieben
-ist, wird bis zum Inkrafttreten dieser Änderung im Punktesystem nach Anhang 2 pro
-Monat Wartezeit vor Beginn der Dialyse 1 Punkt zugeordnet.
+<sup>2</sup> Patientinnen und Patienten, die bereits in die Warteliste aufgenommen worden sind oder bei denen die rechtzeitige Aufnahme nach Artikel 3 Absatz 2 unterblieben ist, wird bis zum Inkrafttreten dieser Änderung im Punktesystem nach Anhang 2 pro Monat Wartezeit vor Beginn der Dialyse 1 Punkt zugeordnet.
 
-20
+Anhang 1
 
-AS 2010 5073
+(Art. 11–11*b*)
 
-11
+# Punktesystem für die Zuteilung von Lebern
 
-810.212.41
+- 1. Die für die Zuteilung von Lebern nach den Artikeln 11–11*b* relevanten Punkte sind für Patientinnen und Patienten ab 12 Jahren aus den Laborwerten von Serumkreatinin, Serumbilirubin und des International Normalized Ratio (INR) zu berechnen.
+- 2. Für die Berechnung werden Laborwerte, die weniger als 1,0 betragen, auf 1,0 gesetzt. Der Laborwert von Serumkreatinin beträgt höchstens 4,0 mg/dl. Für Patientinnen und Patienten mit Dialyse beträgt der Laborwert von Serumkreatinin 4,0 mg/dl.
+- 3. Die relevanten Punkte sind wie folgt zu berechnen:
+- 0,957 × Log<sub>e</sub> (Kreatinin mg/dl) + 0,378 × Log<sub>e</sub> (Bilirubin mg/dl) + 1,120 × Log<sub>e</sub> (INR) + 0,643
+- Die berechneten Punkte werden mit dem Faktor 10 multipliziert, auf ganze Zahlen gerundet und auf maximal 40 begrenzt.
+- 4. Die berechneten Punkte sind wie folgt zu aktualisieren:
 
-Medizin und Menschenwürde
+| Punkte | Aktualisierung nach | Laborwerte nicht älter als |
+|---|---|---|
+| ≥ 25 | 7 Tagen | 48 h |
+| 24–19 | 1 Monat | 7 Tage |
+| 18–11 | 3 Monaten | 14 Tage |
+| ≤ 10 | 12 Monaten | 30 Tage |
 
-Anhang 121
-(Art. 11–11b)
+- 5. Für Patientinnen und Patienten mit einer länger dauernden oralen Antikoagulation werden die nach den Artikeln 11–11*b* relevanten Punkte ohne Berücksichtigung des International Normalized Ratio (INR) wie folgt ermittelt:
+- 11,76 × Ln (Kreatinin mg/dl) + 5,11 × Ln (Bilirubin mg/dl) + 9,44
+- Die berechneten Punkte werden auf ganze Zahlen gerundet und auf maximal 40 begrenzt.
+- 6. Patientinnen und Patienten, für die nach den Ziffern 3 und 5 erstmals mindestens 20 Punkte ermittelt worden sind, werden ab dem der Ermittlung folgenden Monat monatlich 1,5 Punkte zusätzlich zugeordnet.
+- 7.
+  Patientinnen und Patienten unter 12 Jahren oder mit insbesondere einer der folgenden Krankheiten werden 14 Punkte zugeordnet:
+  - a. hepatozelluläres Karzinom (HCC), cholangiozelluläres Karzinom (CCC), neuroendokriner Tumor oder anderer seltener Tumor;
+  - b. hepatorenales Syndrom;
+  - c. pulmonale Hypertension;
+  - d. metabolische Erkrankung der Leber.
+- Dieser Wert wird ab dem Zeitpunkt der Erstzuordnung monatlich um 1,5 Punkte erhöht.
+- 8. Für Patientinnen und Patienten nach Ziffer 7 ist die Punktezahl zusätzlich nach Ziffer 3 oder 5 zu ermitteln. Für die Zuteilung der Leber ist der höchste nach den Ziffern 3 und 5–7 ermittelte Punktewert massgebend.
+- 9. Geben die nach den Ziffern 3–8 ermittelten Punkte die Dringlichkeit der Transplantation nicht korrekt wieder, so legt die Nationale Zuteilungsstelle nach Konsultation von Expertinnen und Experten die Punktezahl im Einzelfall fest.
 
-Punktesystem für die Zuteilung von Lebern
-1.
+Anhang 2
 
-Die für die Zuteilung von Lebern nach den Artikeln 11–11b relevanten
-Punkte sind für Patientinnen und Patienten ab 12 Jahren aus den Laborwerten von Serumkreatinin, Serumbilirubin und des International Normalized
-Ratio (INR) zu berechnen.
+(Art. 15*a*)
 
-2.
+# Punktesystem für die Zuteilung von Nieren
 
-Für die Berechnung werden Laborwerte, die weniger als 1,0 betragen, auf
-1,0 gesetzt. Der Laborwert von Serumkreatinin beträgt höchstens 4,0 mg/dl.
-Für Patientinnen und Patienten mit Dialyse beträgt der Laborwert von Serumkreatinin 4,0 mg/dl.
+| Kriterien | Punkte |
+|---|---|
+| für jede Übereinstimmung auf dem HLA-DR-Locus | 12 |
+| für jede Übereinstimmung auf dem HLA-B-Locus | 4 |
+| für jede Übereinstimmung auf dem HLA-A-Locus | 4 |
+| Wartezeit pro Monat seit der Aufnahme in die Warteliste ohne Dialyse | 0,75 |
+| Wartezeit pro Monat seit Beginn der Dialyse | 1,5 |
 
-3.
+<sup>1</sup> Für jede Patientin und jeden Patienten ist der prozentuale Anteil aller in der Datenbank der Nationalen Zuteilungsstelle erfassten Spenderinnen und Spender zu ermitteln, gegen die sie oder er präformierte Anti-HLA-Antikörper hat (kalkulierte Panel-reaktive Antikörper).
 
-Die relevanten Punkte sind wie folgt zu berechnen:
-0,957 × Loge (Kreatinin mg/dl) + 0,378 × Loge (Bilirubin mg/dl) + 1,120 ×
-Loge (INR) + 0,643
-Die berechneten Punkte werden mit dem Faktor 10 multipliziert, auf ganze
-Zahlen gerundet und auf maximal 40 begrenzt.
+<sup>2</sup> Für die kalkulierten Panel-reaktiven Antikörper ist für jede Patientin und jeden Patienten eine Punktezahl nach folgender Formel zu berechnen:
 
-4.
+Punktezahl = 84 × x<sup>2</sup> (x = kalkulierte Panel-reaktive Antikörper)
 
-5.
+Anhang 2a
 
-Die berechneten Punkte sind wie folgt zu aktualisieren:
-Punkte
+(Art. 18)
 
-Aktualisierung nach
+# Punktesystem für die Zuteilung von Bauchspeicheldrüsen und Inseln
 
-Laborwerte nicht älter als
+## 1 Kriterien und Berechnung der Punkte
 
-≥ 25
+-
+  Die für die Zuteilung von Bauchspeicheldrüsen und Inseln nach Artikel 18 relevanten Punkte sind für jede Patientin und jeden Patienten aus den folgenden Kriterien zu berechnen und anschliessend zu addieren:
+  - a. Übereinstimmung auf dem HLA-Locus;
+  - b. prozentualer Anteil der kalkulierten Panel-reaktiven Antikörper;
+  - c. Wartezeit und allfällige frühere Transplantationen;
+  - d. Bauchumfang und Alter der Spenderin oder des Spenders.
 
-7 Tagen
+## 2 Übereinstimmung auf dem HLA-Locus
 
-48 h
+| Kriterien | Punkte |
+|---|---|
+| Für jede Übereinstimmung auf dem HLA-DR-Locus | 300 |
+| Für jede Übereinstimmung auf dem HLA-B-Locus | 100 |
+| Für jede Übereinstimmung auf dem HLA-A-Locus | 100 |
 
-24–19
+## 3 Prozentualer Anteil der kalkulierten Panel-reaktiven Antikörper
 
-1 Monat
+- 3.1 Für jede Patientin und jeden Patienten ist der prozentuale Anteil aller in der Datenbank der Nationalen Zuteilungsstelle erfassten Spenderinnen und Spender zu ermitteln, gegen die sie oder er präformierte Anti-HLA-Antikörper hat (kalkulierte Panel-reaktive Antikörper).
+- 3.2 Für die kalkulierten Panel-reaktiven Antikörper ist für jede Patientin und jeden Patienten eine Punktezahl nach folgender Formel zu berechnen:
+- Punktezahl = (kalkulierte Panel-reaktive Antikörper)<sup>3</sup> ÷ 1000
 
-7 Tage
+## 4 Wartezeit und allfällige frühere Transplantationen
 
-18–11
+- 4.1 Kriterien
 
-3 Monaten
+| Kriterien | Punkte |
+|---|---|
+| Erneute Transplantation einer Bauchspeicheldrüse oder von Inseln innerhalb von 180 Tagen. | 500 |
+| Erneute Transplantation einer Bauchspeicheldrüse oder von Inseln zwischen 181 und 365 Tagen. | 250 |
+| Nach der Transplantation eines Organs aus einer Lebendspende <br>benötigt die Patientin oder der Patient zusätzlich die Transplantation einer Bauchspeicheldrüse oder der Inseln. | 500 |
 
-14 Tage
-
-≤ 10
-
-12 Monaten
-
-30 Tage
-
-Für Patientinnen und Patienten mit einer länger dauernden oralen Antikoagulation werden die nach den Artikeln 11–11b relevanten Punkte ohne
-Berücksichtigung des International Normalized Ratio (INR) wie folgt ermittelt:
-11,76 × Ln (Kreatinin mg/dl) + 5,11 × Ln (Bilirubin mg/dl) + 9,44
-Die berechneten Punkte werden auf ganze Zahlen gerundet und auf maximal
-40 begrenzt.
-
-6.
-
-21
-
-12
-
-Patientinnen und Patienten, für die nach den Ziffern 3 und 5 erstmals mindestens 20 Punkte ermittelt worden sind, werden ab dem der Ermittlung folgenden Monat monatlich 1,5 Punkte zusätzlich zugeordnet.
-
-Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 12. Mai 2015, in Kraft seit
-1. Juni 2015 (AS 2015 1429).
-
-Organzuteilungsverordnung EDI
-
-7.
-
-810.212.41
-
-Patientinnen und Patienten unter 12 Jahren oder mit insbesondere einer der
-folgenden Krankheiten werden 14 Punkte zugeordnet:
-a. hepatozelluläres Karzinom (HCC), cholangiozelluläres Karzinom
-(CCC), neuroendokriner Tumor oder anderer seltener Tumor;
-b. hepatorenales Syndrom;
-c. pulmonale Hypertension;
-d. metabolische Erkrankung der Leber.
-Dieser Wert wird ab dem Zeitpunkt der Erstzuordnung monatlich um
-1,5 Punkte erhöht.
-
-8.
-
-Für Patientinnen und Patienten nach Ziffer 7 ist die Punktezahl zusätzlich
-nach Ziffer 3 oder 5 zu ermitteln. Für die Zuteilung der Leber ist der höchste
-nach den Ziffern 3 und 5–7 ermittelte Punktewert massgebend.
-
-9.
-
-Geben die nach den Ziffern 3–8 ermittelten Punkte die Dringlichkeit der
-Transplantation nicht korrekt wieder, so legt die Nationale Zuteilungsstelle
-nach Konsultation von Expertinnen und Experten die Punktezahl im Einzelfall fest.
-
-13
-
-810.212.41
-
-Medizin und Menschenwürde
-
-Anhang 222
-(Art. 15a und 18)
-
-Punktesystem für die Zuteilung von Nieren
-Kriterien
-
-Punkte
-
-für jede Übereinstimmung auf dem HLA-DR-Locus
-
-12
-
-für jede Übereinstimmung auf dem HLA-B-Locus
-
-4
-
-für jede Übereinstimmung auf dem HLA-A-Locus
-
-4
-
-Wartezeit pro Monat seit der Aufnahme in die Warteliste und
-vor Beginn der Dialyse
-
-0,75
-
-Wartezeit pro Monat seit der Aufnahme in die Warteliste und
-nach Beginn der Dialyse
-
-1,5
-
-1 Für jede Patientin und jeden Patienten ist der prozentuale Anteil aller in der Daten-
-
-bank der Nationalen Zuteilungsstelle erfassten Spenderinnen und Spender zu ermitteln, gegen die sie oder er präformierte Anti-HLA-Antikörper hat (kalkulierte Panelreaktive Antikörper).
-2 Für die kalkulierten Panel-reaktiven Antikörper ist für jede Patientin und jeden
-
-Patienten eine Punktezahl nach folgender Formel zu berechnen:
-Punktezahl = 84 × x2 (x = kalkulierte Panel-reaktive Antikörper)
-
-22
-
-14
-
-Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 23. Mai 2012 (AS 2012 3139).
-Bereinigt gemäss Ziff. II Abs. 2 der V des EDI vom 12. Mai 2015, in Kraft seit
-1. Juni 2015 (AS 2015 1429).
-
-Organzuteilungsverordnung EDI
-
-810.212.41
-Anhang 2a23
-(Art. 19 Abs. 2)
-
-Punktesystem für die Zuteilung von Bauchspeicheldrüsen
-und Inseln
-Kriterien
-
-Punkte
-
-für jede Übereinstimmung auf dem HLA-DR-Locus
-
-6
-
-für jede Übereinstimmung auf dem HLA-B-Locus
-
-4
-
-für jede Übereinstimmung auf dem HLA-A-Locus
-
-1
-
-23
-
-Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 23. Mai 2012, in Kraft seit
-1. Juli 2012 (AS 2012 3139).
-
-15
-
-810.212.41
-
-Medizin und Menschenwürde
+- 4.2 Für die erstmalige Transplantation einer Bauchspeicheldrüse oder der Inseln ohne vorherige Dialyse ist die Punktezahl nach folgender Formel zu berechnen:
+- Punktezahl = (Wartezeit in Tagen)<sup>2</sup> ÷ 365
+- 4.3 Nach Beginn der Dialyse ist die Punktezahl nach folgender Formel zu berechnen:
+- Punktezahl = 2 × (Wartezeit in Tagen)<sup>2</sup>÷ 365
+
+## 5 Bauchumfang der Spenderin oder des Spenders
+
+| Bauchumfang des Spenders in cm | Bauchumfang der Spenderin in cm | Punkte Bauchspeicheldrüse | Punkte Inseln |
+|---|---|---|---|
+| ˂ 85 | ˂ 75 | 730 | –730 |
+| 85–94 | 75–80 | 365 | –365 |
+| 95–102 | 81–88 | 0 | 0 |
+| 103–110 | 89–96 | –365 | 365 |
+| ˃ 110 | ˃ 96 | –730 | 730 |
+
+## 6 Alter der Spenderin oder des Spenders
+
+| Alter der Spenderin oder des Spenders | Punkte Bauchspeicheldrüse | Punkte Inseln |
+|---|---|---|
+| ˂15 | 10 000 | –730 |
+| 15–19 | 730 | –365 |
+| 20–49 | 0 | 0 |
+| 50–55 | –365 | 365 |
+| ˃55 | –730 | 730 |
 
 Anhang 3
+
 (Art. 21 Abs. 2 Bst. b)
 
-Punktesystem für die Bestimmung der intestinalen Insuffizienz
-Kriterien
+# Punktesystem für die Bestimmung der intestinalen Insuffizienz
 
-Punkte
+| Kriterien |  | Punkte |
+|---|---|---|
+| Hepatopathie: |  |  |
+| – keine Hepatopathie |  | 0 |
+| – Biopsie + keine biologischen Anzeichen |  | 1 |
+| – Biopsie + «Transaminierung» und/oder Bilirubin 25–30 µmol/l |  | 2 |
+| – Biopsie + Bilirubin > 30 µmol/l |  | 3 |
+| Infektionen: |  |  |
+| – keine Vorgeschichte einer schweren Infektion |  | 0 |
+| – Infektion mit multiresistenten Keimen |  | 1 |
+| – 1–2 Vorfälle einer schweren Infektion |  | 2 |
+| – mehr als 2 Vorfälle einer schweren Infektion |  | 3 |
+| zentralvenöse Zugänge: |  |  |
+| – kein thrombosierter Zugang |  | 0 |
+| – Verlust eines Zugangs beim Erwachsenen |  | 1 |
+| – Verlust eines Zugangs beim Kind oder von zwei Zugängen beim<br>Erwachsenen |  | <br>2 |
+| – Verlust von mehr als einem Zugang beim Kind und von mehr als<br>zwei Zugängen beim Erwachsenen |  | <br>3 |
+| Dünndarm: |  |  |
+| – kein Kurzdarmsyndrom |  | 0 |
+| – Ultra-Kurzdarm in Kontinuität beim Erwachsenen |  | 1 |
+| – Ultra-Kurzdarm mit Stoma beim Erwachsenen |  | 2 |
+| – Kurzdarmsyndrom beim Kind oder angeborene Enteropathie mit<br>Malabsorption |  | <br>3 |
 
-Hepatopathie:
-– keine Hepatopathie
-– Biopsie + keine biologischen Anzeichen
-– Biopsie + «Transaminierung» und/oder Bilirubin 25–30 µmol/l
-– Biopsie + Bilirubin > 30 µmol/l
-
-0
-1
-2
-3
-
-Infektionen:
-– keine Vorgeschichte einer schweren Infektion
-– Infektion mit multiresistenten Keimen
-– 1–2 Vorfälle einer schweren Infektion
-– mehr als 2 Vorfälle einer schweren Infektion
-
-0
-1
-2
-3
-
-zentralvenöse Zugänge:
-– kein thrombosierter Zugang
-– Verlust eines Zugangs beim Erwachsenen
-– Verlust eines Zugangs beim Kind oder von zwei Zugängen beim
-Erwachsenen
-– Verlust von mehr als einem Zugang beim Kind und von mehr als
-zwei Zugängen beim Erwachsenen
-Dünndarm:
-– kein Kurzdarmsyndrom
-– Ultra-Kurzdarm in Kontinuität beim Erwachsenen
-– Ultra-Kurzdarm mit Stoma beim Erwachsenen
-– Kurzdarmsyndrom beim Kind oder angeborene Enteropathie mit
-Malabsorption
-
-16
-
-0
-1
-2
-3
-0
-1
-2
-3
+[^1]: SR 810.212.4
+[^2]: Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012 (AS 2012 3139).
+[^3]: Fassung gemäss Ziff. I der V des EDI vom 19. Okt. 2017, in Kraft seit 15. Nov 2017 (AS 2017 5671). Siehe auch die UeB Änd. 3.11.2010 am Schluss des Textes.
+[^4]: Eingefügt durch Ziff. I der V des EDI vom 19. Okt. 2017, in Kraft seit 15. Nov 2017 (AS 2017 5671).
+[^5]: Fassung gemäss Ziff. I der V des EDI vom 1. Juli 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3377).
+[^6]: Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4469).
+[^7]: Fassung gemäss Ziff. I der V des EDI vom 1. Juli 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3377).
+[^8]: Fassung gemäss Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4469).
+[^9]: Fassung gemäss Ziff. I der V des EDI vom 1. Juli 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3377).
+[^10]: Fassung gemäss Ziff. I der V des EDI vom 12. Mai 2015, in Kraft seit 1. Juni 2015 (AS 2015 1429).
+[^11]: Eingefügt durch Ziff. I der V des EDI vom 12. Mai 2015, in Kraft seit 1. Juni 2015 (AS 2015 1429).
+[^12]: Eingefügt durch Ziff. I der V des EDI vom 12. Mai 2015, in Kraft seit 1. Juni 2015 (AS 2015 1429).
+[^13]: Eingefügt durch Ziff. I der V des EDI vom 19. Okt. 2017, in Kraft seit 15. Nov 2017 (AS 2017 5671).
+[^14]: Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4469).
+[^15]: Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012 (AS 2012 3139).
+[^16]: Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012 (AS 2012 3139).
+[^17]: Eingefügt durch Ziff. I der V des EDI vom 17. Sept. 2008 (AS 2008 4469). Fassung gemäss Ziff. I der V des EDI vom 23. Mai 2012, in Kraft seit 1. Juli 2012 (AS 2012 3139).
+[^18]: Fassung gemäss Ziff. I der V des EDI vom 19. Okt. 2017, in Kraft seit 15. Nov 2017 (AS 2017 5671).
+[^19]: Fassung gemäss Ziff. I der V des EDI vom 19. Okt. 2017, in Kraft seit 15. Nov 2017 (AS 2017 5671).
+[^20]: Fassung gemäss Ziff. I der V des EDI vom 19. Okt. 2017, in Kraft seit 15. Nov 2017 (AS 2017 5671).
+[^21]: AS 2010 5073, 2017 5671
