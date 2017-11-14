@@ -4,8 +4,8 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Ordinanza dell'UFCL del 10 settembre 2014 sulla designazione di atti normativi d'esecuzione e atti normativi delegati europei relativi a prodotti da costruzione"
 lang: "it"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20171001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20171001-it-pdf-a.pdf"
+version: "2017-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20171115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20171115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ da costruzione
 
 933.011.3
 
-del 10 settembre 2014 (Stato 1° ottobre 2017)
+del 10 settembre 2014 (Stato 15 novembre 2017)
 
 L’Ufficio federale delle costruzioni e della logistica (UFCL),
 previa consultazione della Segreteria di Stato dell’economia e della
@@ -84,8 +84,9 @@ relativi a prodotti da costruzione. O dell’UFCL
 933.011.3
 
 Allegato 29
+(art. 1)
 
-(art. 1) Atti normativi d’esecuzione e atti normativi delegati
+Atti normativi d’esecuzione e atti normativi delegati
 dell’Unione europea secondo il regolamento (UE) n. 305/2011
 Gli atti normativi d’esecuzione qui appresso sono disposizioni d’esecuzione ai sensi
 dell’articolo 35 capoverso 3 LProdC10.
@@ -93,27 +94,44 @@ Categoria
 
 Atto normativo dell’Unione europea
 
+Definizione delle classi di
+prestazione in relazione alle
+caratteristiche essenziali di un
+prodotto da costruzione
+(art. 3 lett. a OProdC)
+
+Regolamento delegato (UE) 2017/1475 della Commissione,
+del 26 gennaio 2017, relativo alla classificazione della
+prestazione di resistenza al gelo per le tegole di laterizio ai
+sensi della norma EN 1304 in applicazione del regolamento
+(UE) n. 305/2011 del Parlamento europeo e del Consiglio,
+GU L 211 del 17.8.2017, pag. 1.
+
 Definizione delle classi
-Regolamento delegato (UE) 2017/959 della Commissione,
 di prestazione in relazione
-del 24 febbraio 2017, sulla classificazione
-alle caratteristiche essenziali di un dell’assestamento orizzontale e dell’assorbimento d’acqua a
-prodotto da costruzione
-breve termine dei prodotti di cellulosa sfusa (LFCI) per
+alle caratteristiche essenziali
+di un prodotto da costruzione
 (art. 3 lett. a OProdC)
-isolamento termico realizzato in sito ai sensi della norma
-EN 15101-1 in conformità del regolamento (UE)
-n. 305/2011 del Parlamento europeo e del Consiglio,
-GU L 145 dell’8.6.2017, pag. 1.
-Regolamento delegato (UE) 2016/364 della Commissione,
+
+Regolamento delegato (UE) 2017/959 della Commissione,
+del 24 febbraio 2017, sulla classificazione dell’assestamento orizzontale e dell’assorbimento d’acqua a breve
+termine dei prodotti di cellulosa sfusa (LFCI) per isolamento termico realizzato in sito ai sensi della norma EN
+15101-1 in conformità del regolamento (UE) n. 305/2011
+del Parlamento europeo e del Consiglio, GU L 145
+dell’8.6.2017, pag. 1.
+
 Definizione delle classi
-del 1° luglio 2015, relativo alla classificazione della prestadi prestazione in relazione
-alle caratteristiche essenziali di un zione dei prodotti da costruzione in relazione alla reazione
-prodotto da costruzione
-al fuoco a norma del regolamento (UE) n. 305/2011 del
+di prestazione in relazione
+alle caratteristiche essenziali
+di un prodotto da costruzione
 (art. 3 lett. a OProdC)
+
+Regolamento delegato (UE) 2016/364 della Commissione,
+del 1° luglio 2015, relativo alla classificazione della prestazione dei prodotti da costruzione in relazione alla reazione
+al fuoco a norma del regolamento (UE) n. 305/2011 del
 Parlamento europeo e del Consiglio, GU L 68 del
 15.3.2016, pag. 4.
+
 Classificazione di prodotti
 da costruzione senza prove
 in determinati livelli o classi
@@ -123,7 +141,7 @@ di prestazione
 Regolamento delegato (UE) 2017/1228 della Commissione,
 del 20 marzo 2017, relativo alle condizioni di classificazione, senza prove, degli intonaci esterni ed interni a base di
 leganti organici contemplati dalla norma armonizzata EN
-15824 e delle malte per intonaci contemplate dalle norma
+15824 e delle malte per intonaci contemplate dalla norma
 armonizzata EN 998-1 per quanto riguarda la loro reazione
 al fuoco, GU L 177 dell’8.7.2017, pag. 4.
 
@@ -140,6 +158,23 @@ prodotti di legno massiccio strutturale giuntato a dita
 contemplati dalla norma armonizzata EN 15497 per quanto
 riguarda la loro reazione al fuoco, e che modifica la decisione 2005/610/CE, GU L 177 dell’8.7.2017, pag. 1.
 
+9
+10
+
+Originario all. Nuovo testo giusta il n. I dell’O dell’UFCL del 13 ott. 2017, in vigore dal
+15 nov. 2017 (RU 2017 5873).
+RS 933.0
+
+3
+
+933.011.3
+
+Edilizia
+
+Categoria
+
+Atto normativo dell’Unione europea
+
 Classificazione di prodotti
 da costruzione senza prove
 in determinati livelli o classi
@@ -153,23 +188,6 @@ intonaco esterno oggetto della norma EN 13658-2 e dei
 profili metallici oggetto della norma EN 14353, per quanto
 riguarda la loro reazione all’azione dell’incendio, GU L 349
 del 5.12.2014, pag. 29.
-
-9
-10
-
-Originario all. Nuovo testo giusta il n. I dell’O dell’UFCL dell’8 set. 2017,
-in vigore dal 1° ott. 2017 (RU 2017 5025).
-RS 933.0
-
-3
-
-933.011.3
-
-Edilizia
-
-Categoria
-
-Atto normativo dell’Unione europea
 
 Classificazione di prodotti
 da costruzione senza prove
@@ -194,59 +212,78 @@ massiccio oggetto della norma EN 14915 per quanto
 riguarda la loro capacità di protezione dal fuoco se impiegati come rivestimento per pareti e soffitti, GU L 349 del
 5.12.2014, pag. 25.
 
-Definizione dei sistemi di valutazione e verifica della costanza
-della prestazione applicabili a
-prodotti da costruzione, a
-famiglie di prodotti da
-costruzione o a una determinata
-caratteristica essenziale
+Definizione dei sistemi
+di valutazione e verifica della
+costanza della prestazione
+applicabili a prodotti
+da costruzione, a famiglie
+di prodotti da costruzione o
+a una determinata caratteristica
+essenziale
 (art. 4 cpv. 2 OProdC)
 
-Decisione delegata (UE) 2015/1959 della Commissione, del
-1° luglio 2015, relativa ai sistemi applicabili per la valutazione e la verifica della costanza della prestazione dei
-prodotti per il trattamento delle acque reflue a norma del
-regolamento (UE) n. 305/2011 del Parlamento europeo e
-del Consiglio, GU L 284 del 30.10.2015, pag. 184.
+Decisione delegata (UE) 2015/1959 della Commissione,
+del 1° luglio 2015, relativa ai sistemi applicabili per la
+valutazione e la verifica della costanza della prestazione
+dei prodotti per il trattamento delle acque reflue a norma
+del regolamento (UE) n. 305/2011 del Parlamento europeo
+e del Consiglio, GU L 284 del 30.10.2015, pag. 184.
 
-Definizione dei sistemi di valutazione e verifica della costanza
-della prestazione applicabili a
-prodotti da costruzione, a
-famiglie di prodotti da
-costruzione o a una determinata
-caratteristica essenziale
+Definizione dei sistemi
+di valutazione e verifica della
+costanza della prestazione
+applicabili a prodotti
+da costruzione, a famiglie
+di prodotti da costruzione o
+a una determinata caratteristica
+essenziale
 (art. 4 cpv. 2 OProdC)
 
-Decisione delegata (UE) 2015/1958 della Commissione, del
-1° luglio 2015, relativa ai sistemi applicabili per la valutazione e la verifica della costanza della prestazione dei
-prodotti geosintetici e dei prodotti correlati a norma del
-regolamento (UE) n. 305/2011 del Parlamento europeo e
-del Consiglio, GU L 284 del 30.10.2015, pag. 181.
+Decisione delegata (UE) 2015/1958 della Commissione,
+del 1° luglio 2015, relativa ai sistemi applicabili per
+la valutazione e la verifica della costanza della prestazione
+dei prodotti geosintetici e dei prodotti correlati a norma
+del regolamento (UE) n. 305/2011 del Parlamento europeo
+e del Consiglio, GU L 284 del 30.10.2015, pag. 181.
 
-Definizione dei sistemi di valutazione e verifica della costanza
-della prestazione applicabili a
-prodotti da costruzione, a
-famiglie di prodotti da
-costruzione o a una determinata
-caratteristica essenziale
+Definizione dei sistemi
+di valutazione e verifica della
+costanza della prestazione
+applicabili a prodotti
+da costruzione, a famiglie
+di prodotti da costruzione o
+a una determinata caratteristica
+essenziale
 (art. 4 cpv. 2 OProdC)
 
 Decisione delegata (UE) 2015/1936 della Commissione,
 dell’8 luglio 2015, relativa ai sistemi applicabili per la
-valutazione e la verifica della costanza della prestazione dei
-condotti e dei tubi di ventilazione dell’aria a norma del
-regolamento (UE) n. 305/2011 del Parlamento europeo e
-del Consiglio, GU L 282 del 28.10.2015, pag. 34.
+valutazione e la verifica della costanza della prestazione
+dei condotti e dei tubi di ventilazione dell’aria a norma
+del regolamento (UE) n. 305/2011 del Parlamento europeo
+e del Consiglio, GU L 282 del 28.10.2015, pag. 34.
+
+4
+
+Designazione di atti normativi d’esecuzione e atti normativi delegati europei
+relativi a prodotti da costruzione. O dell’UFCL
+
+933.011.3
+
+Categoria
+
+Atto normativo dell’Unione europea
 
 Condizioni per la messa a
 disposizione della dichiarazione
-di prestazione per i prodotti da
-costruzione su un sito web
+di prestazione per i prodotti
+da costruzione su un sito web
 (art. 9 cpv. 4 lett. a OProdC)
 
-Regolamento delegato (UE) n. 157/2014 della Commissione, del 30 ottobre 2013, relativo alle condizioni per
-rendere disponibile su un sito web una dichiarazione di
-prestazione per i prodotti da costruzione, GU L 52 del
-21.2.2014, pag. 1.
+Regolamento delegato (UE) n. 157/2014 della Commissione, del 30 ottobre 2013, relativo alle condizioni
+per rendere disponibile su un sito web una dichiarazione
+di prestazione per i prodotti da costruzione, GU L 52
+del 21.2.2014, pag. 1.
 
 Definizione del formato delle
 valutazioni tecniche europee
@@ -257,4 +294,10 @@ Commissione, del 30 ottobre 2013, relativo al formato della
 valutazione tecnica europea per i prodotti da costruzione,
 GU L 289 del 31.10.2013, pag. 42.
 
-4
+5
+
+933.011.3
+
+6
+
+Edilizia

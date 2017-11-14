@@ -4,8 +4,8 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Ordonnance de l'OFCL du 10 septembre 2014 sur la désignation d'actes d'exécution et d'actes délégués européens concernant les produits de construction"
 lang: "fr"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20171001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20171001-fr-pdf-a.pdf"
+version: "2017-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20171115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20171115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OFCL
 sur la désignation d’actes d’exécution et d’actes délégués
 européens concernant les produits de construction
-du 10 septembre 2014 (Etat le 1er octobre 2017)
+du 10 septembre 2014 (Etat le 15 novembre 2017)
 
 L’Office fédéral des constructions et de la logistique (OFCL),
 après avoir consulté le Secrétariat d’État à l’économie et la Commission fédérale
@@ -97,14 +97,26 @@ les caractéristiques essentielles
 des produits de construction
 (art. 3, let. a, OPCo)
 
+Règlement délégué (UE) 2017/1475 de la Commission du
+26 janvier 2017 relatif à la classification de la performance
+des tuiles en terre cuite relevant de la norme EN 1304 en
+ce qui concerne leur résistance au gel conformément au
+règlement (UE) no 305/2011 du Parlement européen et du
+conseil, JO L 211 du 17.8.2017, p. 1.
+
+Classes de performance pour
+les caractéristiques essentielles
+des produits de construction
+(art. 3, let. a, OPCo)
+
 Règlement délégué (UE) 2017/959 de la Commission du
 24 février 2017 relatif à la classification des performances
-des produits d’isolation thermique formée en place à base de
-cellulose (LFCI) relevant de la norme EN 15101-1 en ce qui
-concerne leur tassement horizontal et leur absorption d’eau à
-court terme conformément au règlement (UE) no 305/2011 du
-Parlement européen et du Conseil, JO L 145 du 8.6.2017,
-p. 1.
+des produits d’isolation thermique formée en place à base
+de cellulose (LFCI) relevant de la norme EN 15101-1 en
+ce qui concerne leur tassement horizontal et leur absorption
+d’eau à court terme conformément au règlement (UE)
+no 305/2011 du Parlement européen et du Conseil,
+JO L 145 du 8.6.2017, p. 1.
 
 Classes de performance pour
 les caractéristiques essentielles
@@ -117,8 +129,8 @@ de réaction au feu des produits de construction en vertu du
 règlement (UE) no 305/2011 du Parlement européen et du
 Conseil, JO L 68 du 15.3.2016, p. 4.
 
-Conditions dans lesquelles un
-produit de construction est
+Conditions dans lesquelles
+un produit de construction est
 présumé atteindre un certain
 niveau ou une certaine classe
 de performance sans essais
@@ -132,8 +144,8 @@ des mortiers d’enduit couverts par la norme harmonisée EN
 998-1 en ce qui concerne leur réaction au feu, JO L 177 du
 8.7.2017, p. 4.
 
-Conditions dans lesquelles un
-produit de construction est
+Conditions dans lesquelles
+un produit de construction est
 présumé atteindre un certain
 niveau ou une certaine classe
 de performance sans essais
@@ -141,16 +153,17 @@ de performance sans essais
 
 Règlement délégué (UE) 2017/1227 de la Commission du
 20 mars 2017 énonçant les conditions de classification, sans
-essais, des produits en bois lamellé-collé relevant de la norme
-harmonisée EN 14080 et des produits en bois massif de
-structure à entures multiples relevant de la norme harmonisée
-EN 15497 en ce qui concerne leur réaction au feu et modifiant la décision 2005/610/CE, JO L 177 du 8.7.2017, p. 1.
+essais, des produits en bois lamellé-collé relevant de la
+norme harmonisée EN 14080 et des produits en bois massif
+de structure à entures multiples relevant de la norme harmonisée EN 15497 en ce qui concerne leur réaction au feu
+et modifiant la décision 2005/610/CE, JO L 177 du
+8.7.2017, p. 1.
 
 9
 10
 
-Anciennement annexe. Nouvelle teneur selon le ch. I de l’O de l’OFCL du 8 sept. 2017,
-en vigueur depuis le 1er oct. 2017 (RO 2017 5025).
+Anciennement annexe. Nouvelle teneur selon le ch. I de l’O de l’OFCL du 13 oct. 2017,
+en vigueur depuis le 15 nov. 2017 (RO 2017 5873).
 RS 933.0
 
 3
@@ -163,104 +176,95 @@ Catégorie
 
 Acte de l’Union européenne
 
-Conditions dans lesquelles un
-produit de construction est
+Conditions dans lesquelles
+un produit de construction est
 présumé atteindre un certain
 niveau ou une certaine classe
 de performance sans essais
 (art. 3, let. b, OPCo)
 
-Règlement délégué (UE) no 1293/2014 de la Commission du
-17 juillet 2014 sur les conditions de classification, sans
+Règlement délégué (UE) no 1293/2014 de la Commission
+du 17 juillet 2014 sur les conditions de classification, sans
 essais, des lattis et cornières métalliques destinés à l’application d’enduits intérieurs relevant de la norme harmonisée
 EN 13658-1, des lattis et cornières métalliques destinés à
-l’application d’enduits extérieurs relevant de la norme harmonisée EN 13658-2, ainsi que des cornières et profilés
-métalliques relevant de la norme harmonisée EN 14353,
-en ce qui concerne leurs caractéristiques de réaction au feu,
+l’application d’enduits extérieurs relevant de la norme
+harmonisée EN 13658-2, ainsi que des cornières et profilés
+métalliques relevant de la norme harmonisée EN 14353, en
+ce qui concerne leurs caractéristiques de réaction au feu,
 JO L 349 du 5.12.2014, p. 29.
 
-Conditions dans lesquelles un
-produit de construction est
+Conditions dans lesquelles
+un produit de construction est
 présumé atteindre un certain
 niveau ou une certaine classe
 de performance sans essais
 (art. 3, let. b, OPCo)
 
-Règlement délégué (UE) no 1292/2014 de la Commission du
-17 juillet 2014 concernant les conditions de la classification,
-sans essais complémentaires, de certains planchers et parquets en bois non revêtus conformes à la norme EN 14342 en
-ce qui concerne leur réaction au feu, JO L 349 du 5.12.2014,
-p. 27.
+Règlement délégué (UE) no 1292/2014 de la Commission
+du 17 juillet 2014 concernant les conditions de la classification, sans essais complémentaires, de certains planchers et
+parquets en bois non revêtus conformes à la norme
+EN 14342 en ce qui concerne leur réaction au feu, JO L 349
+du 5.12.2014, p. 27.
 
-Conditions dans lesquelles un
-produit de construction est
+Conditions dans lesquelles
+un produit de construction est
 présumé atteindre un certain
 niveau ou une certaine classe
 de performance sans essais
 (art. 3, let. b, OPCo)
 
-Règlement délégué (UE) no 1291/2014 de la Commission du
-16 juillet 2014 relatif aux conditions de classification, sans
-essais, des panneaux à base de bois relevant de la norme
-EN 13986 et des lambris et bardages en bois relevant de la
-norme EN 14915 en ce qui concerne leur capacité de protection contre l’incendie, lorsqu’ils sont utilisés pour le revêtement des murs et plafonds, JO L 349 du 5.12.2014, p. 25.
+Règlement délégué (UE) no 1291/2014 de la Commission
+du 16 juillet 2014 relatif aux conditions de classification,
+sans essais, des panneaux à base de bois relevant de la
+norme EN 13986 et des lambris et bardages en bois relevant
+de la norme EN 14915 en ce qui concerne leur capacité de
+protection contre l’incendie, lorsqu’ils sont utilisés pour le
+revêtement des murs et plafonds, JO L 349 du 5.12.2014,
+p. 25.
 
-Systèmes d’évaluation et
-de vérification de la constance
-des performances applicables
-à un produit de construction,
-à une famille de produits
-de construction ou à
-une caractéristique essentielle
-(art. 4, al. 2, OPCo)
-
+Systèmes d’évaluation et de
 Décision déléguée (UE) 2015/1959 de la Commission du
+vérification de la constance des
 1er juillet 2015 relative aux systèmes applicables pour
-l’évaluation et la vérification de la constance des performances des produits d’assainissement en vertu du règlement
-(UE) no 305/2011 du Parlement européen et du Conseil,
-JO L 284 du 30.10.2015, p. 184.
-
+performances applicables à un
+l’évaluation et la vérification de la constance des perforproduit de construction, à une
+mances des produits d’assainissement en vertu du règlefamille de produits de construction ment (UE) no 305/2011 du Parlement européen et du
+ou à une caractéristique essentielle Conseil, JO L 284 du 30.10.2015, p. 184.
+(art. 4, al. 2, OPCo)
 Systèmes d’évaluation et
 de vérification de la constance
 des performances applicables
 à un produit de construction,
 à une famille de produits
-de construction ou à
-une caractéristique essentielle
+de construction ou à une caractéristique essentielle
 (art. 4, al. 2, OPCo)
 
 Décision déléguée (UE) 2015/1958 de la Commission du
 1er juillet 2015 relative aux systèmes applicables pour
 l’évaluation et la vérification de la constance des performances des géosynthétiques et des produits connexes en
-vertu du règlement (UE) no 305/2011 du Parlement européen
-et du Conseil, JO L 284 du 30.10.2015, p. 181.
+vertu du règlement (UE) no 305/2011 du Parlement européen et du Conseil, JO L 284 du 30.10.2015, p. 181.
 
 Systèmes d’évaluation et
 de vérification de la constance
 des performances applicables
 à un produit de construction,
-à une famille de produits
-de construction ou à
-une caractéristique essentielle
+à une famille de produits de
+construction ou à une caractéristique essentielle
 (art. 4, al. 2, OPCo)
 
-Décision déléguée (UE) 2015/1936 de la Commission
-du 8 juillet 2015 relative aux systèmes applicables pour
+Décision déléguée (UE) 2015/1936 de la Commission du
+8 juillet 2015 relative aux systèmes applicables pour
 l’évaluation et la vérification de la constance des performances des conduits et gaines de ventilation d’air en vertu
 du règlement (UE) no 305/2011 du Parlement européen et
 du Conseil, JO L 282 du 28.10.2015, p. 34.
 
-Conditions de la mise à
-disposition de la déclaration
-des performances sur un site
-Internet
+Conditions de la mise à disposition de la déclaration des performances sur un site Internet
 (art. 9, al. 4, let. a, OPCo)
 
 Règlement délégué (UE) no 157/2014 de la Commission
-du 30 octobre 2013 concernant les conditions de publication
-sur un site internet d’une déclaration des performances
-relative à des produits de construction, JO L 52 du 21.2.2014,
-p. 1.
+du 30 octobre 2013 concernant les conditions de publication sur un site internet d’une déclaration des performances
+relative à des produits de construction, JO L 52 du
+21.2.2014, p. 1.
 
 4
 
@@ -273,13 +277,12 @@ Catégorie
 
 Acte de l’Union européenne
 
-Format des évaluations
-techniques européennes
+Format des évaluations techniques européennes
 (art. 20, al. 2, OPCo)
 
-Règlement d’exécution (UE) no 1062/2013 de la Commission
-du 30 octobre 2013 relatif au format de l’évaluation technique européenne pour les produits de construction, JO L 289
-du 31.10.2013, p. 42.
+Règlement d’exécution (UE) no 1062/2013 de la Commission du 30 octobre 2013 relatif au format de l’évaluation
+technique européenne pour les produits de construction,
+JO L 289 du 31.10.2013, p. 42.
 
 5
 
