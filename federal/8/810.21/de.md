@@ -4,8 +4,8 @@ sr: "810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/279"
 title: "Bundesgesetz vom 8. Oktober 2004 über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz)"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20170101-de-pdf-a.pdf"
+version: "2017-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20171115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20171115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Geweben und Zellen
 810.21
 
 (Transplantationsgesetz)
-vom 8. Oktober 2004 (Stand am 1. Januar 2017)
+vom 8. Oktober 2004 (Stand am 15. November 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 119a Absätze 1 und 2 der Bundesverfassung1,
@@ -222,6 +222,9 @@ Spende bekannt ist.
 Gewebe oder Zellen entnommen werden, wenn die nächsten Angehörigen einer
 Entnahme zustimmen. Sie haben bei ihrer Entscheidung den mutmasslichen Willen
 der verstorbenen Person zu beachten.
+3bis Die Anfrage an die nächsten Angehörigen und deren Zustimmung können erst
+erfolgen, nachdem entschieden worden ist, die lebenserhaltenden Massnahmen
+abzubrechen.4
 4 Sind keine nächsten Angehörigen vorhanden oder erreichbar, so ist die Entnahme
 
 unzulässig.
@@ -256,35 +259,71 @@ b.
 
 die Anforderungen an die Ärztinnen oder Ärzte, die den Tod feststellen.
 
-Art. 10
+Art. 105
 
 Vorbereitende medizinische Massnahmen
 
 1 Medizinische Massnahmen, die ausschliesslich der Erhaltung von Organen, Gewe-
 
 ben oder Zellen dienen, dürfen vor dem Tod der spendenden Person nur vorgenommen werden, wenn diese umfassend informiert worden ist und frei zugestimmt hat.
-2 Solche Massnahmen sind verboten, wenn sie:
+2 Ist die spendende Person urteilsunfähig und liegt von ihr keine Zustimmung vor, so
 
-a.
-
-den Tod der Patientin oder des Patienten beschleunigen;
-
-b.
-
-dazu führen können, dass die Spenderin oder der Spender in einen dauernden vegetativen Zustand gerät.
-
-3 Liegt keine Erklärung zur Spende vor, so dürfen solche Massnahmen nach dem
-
-Tod der Patientin oder des Patienten bis zur Entscheidung der nächsten Angehörigen
-durchgeführt werden. Der Bundesrat legt fest, wie lange solche Massnahmen längstens durchgeführt werden dürfen.
+können Massnahmen nach Absatz 1 nur vorgenommen werden, wenn die nächsten
+Angehörigen diesen zustimmen, und die Massnahmen den Voraussetzungen nach
+4
+5
 
 4
 
+Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+
 Transplantationsgesetz
 
-Art. 11
-
 810.21
+
+Absatz 3 Buchstaben a und b entsprechen. Die nächsten Angehörigen haben bei
+ihrer Entscheidung den mutmasslichen Willen der spendenden Person zu beachten.
+3 Lässt sich der mutmassliche Wille der spendenden Person nicht eruieren, so kön-
+
+nen die nächsten Angehörigen Massnahmen nach Absatz 1 zustimmen, wenn diese:
+a.
+
+für eine erfolgreiche Transplantation von Organen, Geweben oder Zellen
+unerlässlich sind; und
+
+b.
+
+für die spendende Person nur mit minimalen Risiken und Belastungen verbunden sind.
+
+4 Der Bundesrat legt fest, welche Massnahmen die Voraussetzungen nach Absatz 3
+
+Buchstaben a und b nicht erfüllen. Er hört vorgängig die interessierten Kreise an.
+5 Die nächsten Angehörigen können Massnahmen nach Absatz 1 zustimmen, erst
+
+nachdem entschieden worden ist, die lebenserhaltenden Massnahmen abzubrechen.
+6 Massnahmen nach Absatz 1 sind unzulässig, wenn die spendende Person urteils-
+
+unfähig ist und keine nächsten Angehörigen vorhanden oder erreichbar sind.
+7 Sie sind ebenfalls unzulässig, wenn sie:
+
+a.
+
+den Tod der spendenden Person beschleunigen;
+
+b.
+
+dazu führen können, dass die spendende Person in einen dauernden vegetativen Zustand gerät.
+
+8 Liegt keine Erklärung zur Spende vor, so dürfen nach dem Tod der Spenderin oder
+
+des Spenders Massnahmen nach Absatz 1 durchgeführt werden, bis die Entscheidung der nächsten Angehörigen vorliegt. Der Bundesrat legt fest, wie lange solche
+Massnahmen höchstens durchgeführt werden dürfen.
+9 Artikel 8 Absatz 6 gilt sinngemäss.
+
+Art. 11
 
 Unabhängigkeit der beteiligten Personen
 
@@ -306,6 +345,12 @@ tieren, sowie das daran beteiligte medizinische Personal dürfen Personen, welch
 sterbende Person betreuen oder den Tod feststellen, nicht unter Zeitdruck setzen
 oder anderweitig zu beeinflussen versuchen.
 
+5
+
+810.21
+
+Medizin und Menschenwürde
+
 3. Abschnitt:
 Entnahme von Organen, Geweben oder Zellen bei lebenden Personen
 Art. 12
@@ -316,7 +361,7 @@ Organe, Gewebe oder Zellen dürfen einer lebenden Person entnommen werden,
 wenn:
 a.
 
-sie urteilsfähig und volljährig4 ist;
+sie urteilsfähig und volljährig6 ist;
 
 b.
 
@@ -333,7 +378,7 @@ Methode von vergleichbarem Nutzen behandelt werden kann.
 
 Art. 13
 
-Schutz urteilsunfähiger oder minderjähriger5 Personen
+Schutz urteilsunfähiger oder minderjähriger7 Personen
 
 1 Urteilsunfähigen oder minderjährigen Personen dürfen keine Organe, Gewebe oder
 
@@ -342,9 +387,11 @@ Zellen entnommen werden.
 
 wenn:
 
-4
+6
 
-5
+7
+
+6
 
 a.
 
@@ -358,16 +405,6 @@ Methode von vergleichbarem Nutzen behandelt werden kann;
 c.
 
 eine geeignete urteilsfähige und volljährige spendende Person nicht zur Verfügung steht;
-Ausdruck gemäss Anhang Ziff. 21 Abs. 1 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725;
-BBl 2006 7001). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-Ausdruck gemäss Anhang Ziff. 21 Abs. 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725;
-BBl 2006 7001). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-
-5
-
-810.21
-
-Medizin und Menschenwürde
 
 d.
 
@@ -397,6 +434,15 @@ i.
 
 eine unabhängige Instanz zugestimmt hat.
 
+Ausdruck gemäss Anhang Ziff. 21 Abs. 1 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725;
+BBl 2006 7001). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Anhang Ziff. 21 Abs. 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725;
+BBl 2006 7001). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+Transplantationsgesetz
+
+810.21
+
 3 Eine urteilsunfähige Person ist so weit wie möglich in das Informations- und
 
 Zustimmungsverfahren einzubeziehen.
@@ -411,19 +457,19 @@ Aufwandersatz und Versicherungsschutz
 
 stellen, dass diese Person gegen mögliche schwer wiegende Folgen der Entnahme
 angemessen versichert ist.
-2 Der
+2 Der Versicherer, der ohne Lebendspende die Kosten für die Behandlung der ge-
 
-Versicherer, der ohne Lebendspende die Kosten für die Behandlung der
-Krankheit der Empfängerin oder des Empfängers zu tragen hätte, übernimmt:
+sundheitlichen Beeinträchtigung der Empfängerin oder des Empfängers zu tragen
+hätte, übernimmt:8
 a.
 
 die Kosten dieser Versicherung;
 
-b.
-
-eine angemessene Entschädigung für den Erwerbsausfall oder anderen Aufwand, welcher der spendenden Person im Zusammenhang mit der Entnahme
-entsteht.
-
+b.9 die Entschädigung für den Erwerbsausfall und anderen Aufwand, welcher
+der spendenden Person im Zusammenhang mit der Entnahme entsteht.
+2bis Endet das Versicherungsverhältnis aus anderen Gründen als einem Wechsel des
+Versicherers, so bleibt der vor dem Ende des Versicherungsverhältnisses zuständige
+Versicherer kostentragungspflichtig.10
 3 Die Kostentragungspflicht nach Absatz 2 gilt auch dann, wenn die Entnahme oder
 
 Transplantation nicht vorgenommen werden kann. Ist der Versicherer der Empfängerin oder des Empfängers nicht bekannt, so trägt der Bund die Kosten.
@@ -449,16 +495,134 @@ Vorschriften des Bundesrates
 1 Der Bundesrat umschreibt die Anforderungen an die Information nach den Arti-
 
 keln 12 Buchstabe b und 13 Absatz 2 Buchstaben f und g.
+2 Er kann festlegen, welche anderen therapeutischen Methoden für die Empfänge-
 
-6
+rinnen oder Empfänger keinen vergleichbaren Nutzen haben.
+
+8
+9
+10
+
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+
+7
+
+810.21
+
+Medizin und Menschenwürde
+
+3a. Abschnitt:11
+Nachverfolgung des Gesundheitszustands von Lebendspenderinnen
+und Lebendspendern
+Art. 15a
+
+Kostenübernahme im Zusammenhang mit der Nachverfolgung
+des Gesundheitszustands
+
+1 Die Versicherer nach Artikel 14 Absatz 2 übernehmen die medizinischen Kosten,
+
+die im Zusammenhang mit der Nachverfolgung des Gesundheitszustands der Spenderinnen und Spender von Organen oder Blut-Stammzellen entstehen.
+2 Sie entrichten eine einmalige Pauschale an den Lebendspende-Nachsorgefonds
+
+nach Artikel 15b.
+3 Der Bund übernimmt die administrativen Kosten für die Führung des Registers,
+
+soweit diese nicht anderweitig gedeckt werden. Er leistet der LebendspendeNachsorgestelle nach Artikel 15c jährliche Beiträge auf Basis der für das betreffende
+Jahr zu erwartenden Kosten.
+4 Der Bundesrat legt fest:
+
+a.
+
+die Höhe der Pauschale;
+
+b.
+
+den Zeitpunkt, in dem die Pauschale und der Beitrag des Bundes fällig werden.
+
+5 Er berücksichtigt bei der Festlegung der Pauschale:
+
+a.
+
+die Kosten der medizinischen Untersuchungen;
+
+b.
+
+die Kosten der Laboruntersuchungen;
+
+c.
+
+den Aufwand für die Leistungen der Lebendspende-Nachsorgestelle;
+
+d.
+
+die Lebenserwartung der Spenderinnen und Spender;
+
+e.
+
+die Häufigkeit der medizinischen Kontrollen;
+
+f.
+
+die Anlageerträge und Verwaltungskosten des Lebendspende-Nachsorgefonds; und
+
+g.
+
+eine entstandene oder sich abzeichnende Über- oder Unterdeckung des
+Fonds.
+
+Art. 15b
+
+Lebendspende-Nachsorgefonds
+
+1 Die gemeinsame Einrichtung nach Artikel 18 des Bundesgesetzes vom 18. März
+
+199412 über die Krankenversicherung führt einen Lebendspende-Nachsorgefonds,
+dessen Zweck die Verwaltung der Pauschale der Versicherer nach Artikel 15a
+Absatz 2 ist.
+2 Der Lebendspende-Nachsorgefonds wird durch die Pauschale der Versicherer nach
+
+Artikel 15a Absatz 2 geäufnet. Er kann zusätzlich durch Zuwendungen Dritter
+11
+12
+
+8
+
+Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+SR 832.10
 
 Transplantationsgesetz
 
 810.21
 
-2 Er kann festlegen, welche anderen therapeutischen Methoden für die Empfänge-
+gespiesen werden. Die gemeinsame Einrichtung fordert die Pauschale ein und erhebt
+bei verspäteter Zahlung einen Verzugszins. Die Höhe des Verzugszinses bemisst
+sich nach den Reglementen der gemeinsamen Einrichtung.
+3 Die gemeinsame Einrichtung entrichtet der Lebendspende-Nachsorgestelle nach
 
-rinnen oder Empfänger keinen vergleichbaren Nutzen haben.
+Artikel 15c eine jährliche Ausschüttung auf Basis der für das betreffende Jahr zu
+erwartenden Kosten für die Nachverfolgung des Gesundheitszustands der Spenderinnen und Spender.
+4 Die Verwaltungskosten des Fonds sind Teil der Kosten für die Nachverfolgung des
+
+Gesundheitszustands der Spenderinnen und Spender. Sie sind auf das für eine wirtschaftliche Geschäftsführung erforderliche Mass zu beschränken.
+Art. 15c
+
+Lebendspende-Nachsorgestelle
+
+1 Die
+
+Lebendspende-Nachsorgestelle stellt die Nachverfolgung des Gesundheitszustands der Spenderinnen und Spender von Organen oder Blut-Stammzellen sicher;
+sie führt auf zweckmässige und kostengünstige Art ein Register.
+
+2 Sie verwendet die finanziellen Mittel ausschliesslich zur Deckung der nachgewie-
+
+senen Kosten für die Nachverfolgung des Gesundheitszustands der Spenderinnen
+und Spender. Sie legt dem Bundesamt für Gesundheit (BAG) jährlich eine Abrechnung über die Kosten vor.
 
 4. Abschnitt: Zuteilung von Organen
 Art. 16
@@ -485,10 +649,7 @@ Nichtdiskriminierung
 1 Bei der Zuteilung eines Organs darf niemand diskriminiert werden.
 2 Folgende Personen sind bei der Zuteilung gleich zu behandeln:
 
-6
-7
-8
-9
+13
 
 a.
 
@@ -497,35 +658,31 @@ Personen mit Wohnsitz in der Schweiz;
 b.
 
 Personen, die in einem Mitgliedstaat der Europäischen Union, in Island oder
-Norwegen wohnen und die nach dem Abkommen vom 21. Juni 19996 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit oder nach dem Übereinkommen vom 4. Januar 19607 zur
-Errichtung der Europäischen Freihandelsassoziation:
-1. in der Schweiz der obligatorischen Krankenpflegeversicherung unterstellt sind, oder
-2. während ihres zeitlich begrenzten Aufenthalts in der Schweiz Anspruch
-auf internationale Leistungsaushilfe haben;
-
-c.
-
-Grenzgängerinnen und Grenzgänger nach Artikel 25 des Ausländergesetzes
-vom 16. Dezember 20058, die auf eigenes Gesuch hin in der Schweiz der
-obligatorischen Krankenpflegeversicherung unterstellt worden sind, sowie
-deren in der Schweiz der obligatorischen Krankenpflegeversicherung unterstellte Familienangehörige.9
+Norwegen wohnen und die nach dem Abkommen vom 21. Juni 199913 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Frei-
 
 SR 0.142.112.681
-SR 0.632.31
-SR 142.20
-Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Mai 2016
-(AS 2016 1163; BBl 2013 2317).
 
-7
+9
 
 810.21
 
 Medizin und Menschenwürde
 
+zügigkeit oder nach dem Übereinkommen vom 4. Januar 196014 zur Errichtung der Europäischen Freihandelsassoziation:
+1. in der Schweiz der obligatorischen Krankenpflegeversicherung unterstellt sind, oder
+2. während ihres zeitlich begrenzten Aufenthalts in der Schweiz Anspruch
+auf internationale Leistungsaushilfe haben;
+c.
+
+Grenzgängerinnen und Grenzgänger nach Artikel 25 des Ausländergesetzes
+vom 16. Dezember 200515, die auf eigenes Gesuch hin in der Schweiz der
+obligatorischen Krankenpflegeversicherung unterstellt worden sind, sowie
+deren in der Schweiz der obligatorischen Krankenpflegeversicherung unterstellte Familienangehörige.16
+
 3 Personen, die keiner der Personengruppen nach Absatz 2 angehören, die aber nach
 
 Artikel 21 Absatz 1 in die Warteliste aufgenommen wurden, wird ein verfügbares
-Organ zugeteilt, wenn:10
+Organ zugeteilt, wenn:17
 a.
 
 die Transplantation medizinisch dringlich ist und keine Personen mit Wohnsitz in der Schweiz sich in der gleichen Situation befinden; oder
@@ -569,6 +726,23 @@ Nationale Zuteilungsstelle
 
 1 Der Bund schafft eine Nationale Zuteilungsstelle.
 2 Die Nationale Zuteilungsstelle:
+14
+15
+16
+17
+
+10
+
+SR 0.632.31
+SR 142.20
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Mai 2016
+(AS 2016 1163; BBl 2013 2317).
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Mai 2016
+(AS 2016 1163; BBl 2013 2317).
+
+Transplantationsgesetz
+
+810.21
 
 a.
 
@@ -591,18 +765,7 @@ arbeitet mit ausländischen Zuteilungsorganisationen zusammen.
 diese zehn Jahre auf.
 4 Der Bundesrat regelt das Zuteilungsverfahren.
 
-10
-
-8
-
-Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Mai 2016
-(AS 2016 1163; BBl 2013 2317).
-
-Transplantationsgesetz
-
 Art. 20
-
-810.21
 
 Meldung von Patientinnen und Patienten
 
@@ -616,7 +779,7 @@ Warteliste
 
 1 In die Warteliste aufgenommen werden Personen nach Artikel 17 Absatz 2. Der
 
-Bundesrat legt fest, welche Personen, die die Anforderungen nach Artikel 17 Absatz 2 nicht erfüllen, ebenfalls in die Warteliste aufgenommen werden.11
+Bundesrat legt fest, welche Personen, die die Anforderungen nach Artikel 17 Absatz 2 nicht erfüllen, ebenfalls in die Warteliste aufgenommen werden.18
 2 Die Transplantationszentren entscheiden, wer in die Warteliste aufzunehmen oder
 
 daraus zu streichen ist. Sie dürfen dabei nur medizinische Gründe berücksichtigen.
@@ -647,6 +810,17 @@ erforderlichen Daten näher.
 
 Person sich bereit erklärt, einer ihr unbekannten Person zu Lebzeiten ein Organ zu
 spenden, sind zur Meldung an die Nationale Zuteilungsstelle verpflichtet.
+18
+
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Mai 2016
+(AS 2016 1163; BBl 2013 2317).
+
+11
+
+810.21
+
+Medizin und Menschenwürde
+
 Art. 23
 
 Internationaler Organaustausch
@@ -659,28 +833,16 @@ Absatz 2.
 2 Organangebote aus dem Ausland dürfen nur von der Nationalen Zuteilungsstelle
 
 angenommen werden.
-
-11
-
-Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Mai 2016
-(AS 2016 1163; BBl 2013 2317).
-
-9
-
-810.21
-
-Medizin und Menschenwürde
-
 3 Die Nationale Zuteilungsstelle kann mit ausländischen Zuteilungsorganisationen
 
-Vereinbarungen über den gegenseitigen Organaustausch abschliessen. Diese bedürfen der Genehmigung durch das Bundesamt für Gesundheit (Bundesamt).
+Vereinbarungen über den gegenseitigen Organaustausch abschliessen. Diese bedürfen der Genehmigung durch das BAG.19
 
 5. Abschnitt: Entnahme, Lagerung, Ein- und Ausfuhr, Aufbereitung
 Art. 24
 
 Meldepflicht für die Entnahme
 
-1 Wer Menschen Organe, Gewebe oder Zellen entnimmt, muss dies dem Bundesamt
+1 Wer Menschen Organe, Gewebe oder Zellen entnimmt, muss dies dem BAG20
 
 melden.
 2 Der Bundesrat legt den Inhalt der Meldung sowie die Pflichten der meldepflichti-
@@ -690,7 +852,7 @@ Art. 25
 
 Bewilligungspflicht für Lagerung sowie Ein- und Ausfuhr
 
-1 Eine Bewilligung des Bundesamtes braucht, wer:
+1 Eine Bewilligung des BAG braucht, wer:
 
 a.
 
@@ -715,7 +877,22 @@ ein geeignetes Qualitätssicherungssystem vorhanden ist.
 4 Der Bundesrat regelt die Voraussetzungen für die Bewilligung sowie das Bewilli-
 
 gungsverfahren und legt die Pflichten der bewilligungspflichtigen Personen fest.
+
+19
+20
+
+12
+
+Fassung des zweiten Satzes gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit
+15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+Ausdruck gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+Transplantationsgesetz
+
 Art. 26
+
+810.21
 
 Aufbereitung
 
@@ -730,22 +907,16 @@ Bewilligungspflicht
 
 1 Organe dürfen nur in Transplantationszentren transplantiert werden, die dafür über
 
-eine Bewilligung des Bundesamtes verfügen.
+eine Bewilligung des BAG verfügen.
 2 Die Bewilligung wird erteilt, wenn:
 
 a.
 
-10
-
 die erforderlichen fachlichen und betrieblichen Voraussetzungen erfüllt sind;
 
-Transplantationsgesetz
+b.21
 
-810.21
-
-b.
-
-ein geeignetes Qualitätssicherungssystem vorhanden ist, das auch die Nachverfolgung des Gesundheitszustandes der Lebendspenderinnen und Lebendspender sicherstellt;
+ein geeignetes Qualitätssicherungssystem vorhanden ist;
 
 c.
 
@@ -756,7 +927,7 @@ die Qualität der Transplantationen gesichert ist.
 einheitlichen Kriterien aufzeichnen, auswerten und regelmässig veröffentlichen.
 4 Der Bundesrat kann die Transplantation von Geweben oder Zellen von einer Be-
 
-willigung des Bundesamtes abhängig machen.
+willigung des BAG abhängig machen.
 Art. 28
 
 Beschränkung der Anzahl Transplantationszentren
@@ -767,7 +938,7 @@ Art. 29
 
 Meldepflicht
 
-1 Wer Gewebe oder Zellen transplantiert, muss dies dem Bundesamt melden.
+1 Wer Gewebe oder Zellen transplantiert, muss dies dem BAG melden.
 2 Der Bundesrat legt den Inhalt der Meldung sowie die Pflichten der meldepflichti-
 
 gen Personen fest.
@@ -781,6 +952,17 @@ Tauglichkeit der spendenden Person
 
 lichkeit der spendenden Person überprüfen.
 2 Von der Spende auszuschliessen sind:
+
+21
+
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+
+13
+
+810.21
+
+Medizin und Menschenwürde
 
 a.
 
@@ -802,12 +984,6 @@ Testpflicht
 wissern, dass diese auf Krankheitserreger oder Hinweise auf solche getestet worden
 sind.
 2 Der Bundesrat legt insbesondere fest:
-
-11
-
-810.21
-
-Medizin und Menschenwürde
 
 a.
 
@@ -831,8 +1007,7 @@ Art. 32
 Entfernung und Inaktivierung von Krankheitserregern
 
 Der Bundesrat kann vorsehen, dass Verfahren zur Entfernung oder Inaktivierung
-von Krankheitserregern erst angewendet werden dürfen, wenn das Bundesamt sie
-zugelassen hat.
+von Krankheitserregern erst angewendet werden dürfen, wenn das BAG sie zugelassen hat.
 Art. 33
 
 Kennzeichnungspflicht
@@ -857,7 +1032,14 @@ empfangenden Person zurückverfolgt werden können.
 
 sind insbesondere Namen, Vornamen und Geburtsdaten der spendenden sowie der
 empfangenden Person aufzuzeichnen.
+
+14
+
+Transplantationsgesetz
+
 Art. 35
+
+810.21
 
 Aufbewahrungspflicht
 
@@ -866,25 +1048,18 @@ Aufbewahrungspflicht
 20 Jahren aufzubewahren.
 2 Endet die Geschäftstätigkeit vor Ablauf dieser Frist, so ist die gesamte Dokumen-
 
-tation sicher aufzubewahren oder, falls dies nicht möglich ist, dem Bundesamt zu
-übergeben.
-
-12
-
-Transplantationsgesetz
-
-810.21
+tation sicher aufzubewahren oder, falls dies nicht möglich ist, dem BAG zu übergeben.
 
 8. Abschnitt: Klinische Versuche
-Art. 3612
+Art. 3622
 1 Klinische Versuche der Transplantation menschlicher Organe, Gewebe oder Zel-
 
-len, bedürfen vor ihrer Durchführung einer Bewilligung des Bundesamtes. Der
-Bundesrat kann bestimmte Versuche von der Bewilligungspflicht ausnehmen oder
-dafür eine Meldepflicht vorsehen.
-2 Das Bundesamt prüft, ob die im klinischen Versuch verwendeten Organe, Gewebe
+len, bedürfen vor ihrer Durchführung einer Bewilligung des BAG. Der Bundesrat
+kann bestimmte Versuche von der Bewilligungspflicht ausnehmen oder dafür eine
+Meldepflicht vorsehen.
+2 Das BAG prüft, ob die im klinischen Versuch verwendeten Organe, Gewebe oder
 
-oder Zellen die Anforderungen dieses Gesetzes erfüllen. Es kann klinische Versuche
+Zellen die Anforderungen dieses Gesetzes erfüllen. Es kann klinische Versuche
 jederzeit inspizieren.
 3 Der Bundesrat erlässt Vorschriften zum Verfahren. Er kann Änderungen an klini-
 
@@ -910,7 +1085,20 @@ Personen auswirken können.
 anerkannte internationale Regelungen.
 6 Auf klinische Versuche ist zudem das Humanforschungsgesetz vom 30. September
 
-201113 anwendbar.
+201123 anwendbar.
+
+22
+23
+
+Fassung gemäss Anhang Ziff. 4 des Humanforschungsgesetzes vom 30. Sept. 2011, in
+Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+SR 810.30
+
+15
+
+810.21
+
+Medizin und Menschenwürde
 
 9. Abschnitt:
 Umgang mit embryonalen oder fötalen menschlichen Geweben oder Zellen
@@ -924,9 +1112,6 @@ einer späteren Transplantation embryonaler oder fötaler menschlicher Gewebe od
 Zellen gewählt werden.
 2 Es ist verboten:
 
-12
-13
-
 a.
 
 überzählige Embryonen nach dem siebten Tag ihrer Entwicklung oder abortierte Embryonen oder Föten als Ganzes künstlich am Leben zu erhalten, um
@@ -937,26 +1122,18 @@ b.
 embryonale oder fötale Gewebe oder Zellen einer Person zu transplantieren,
 die von der Spenderin dafür bezeichnet worden ist;
 
-Fassung gemäss Anhang Ziff. 4 des Humanforschungsgesetzes vom 30. Sept. 2011, in
-Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-SR 810.30
-
-13
-
-810.21
 c.
-
-Art. 38
-
-Medizin und Menschenwürde
 
 embryonale oder fötale Gewebe oder Zellen von urteilsunfähigen Frauen zu
 Transplantationszwecken zu verwenden.
+
+Art. 38
+
 Bewilligungspflicht
 
 1 Wer embryonale oder fötale menschliche Gewebe oder Zellen auf den Menschen
 
-transplantieren will, braucht eine Bewilligung des Bundesamtes.
+transplantieren will, braucht eine Bewilligung des BAG.
 2 Die Bewilligung für einen klinischen Versuch wird erteilt, wenn:
 
 a.
@@ -998,7 +1175,14 @@ Entscheid zum Schwangerschaftsabbruch feststeht.
 
 werden, wenn die Spenderin umfassend informiert worden ist und der vorgesehenen
 Verwendung frei und schriftlich zugestimmt hat.
+
+16
+
+Transplantationsgesetz
+
 Art. 40
+
+810.21
 
 Information und Zustimmung des betroffenen Paares
 
@@ -1016,14 +1200,7 @@ Die an der Transplantation beteiligten Personen dürfen das medizinische Persona
 das den Schwangerschaftsabbruch vornimmt oder das beim Fortpflanzungsverfahren
 mitwirkt, nicht beeinflussen. Sie dürfen weder beim Schwangerschaftsabbruch noch
 beim Fortpflanzungsverfahren mitwirken und dürfen gegenüber den daran beteiligten Personen keine Weisungsbefugnis haben.
-
-14
-
-Transplantationsgesetz
-
 Art. 42
-
-810.21
 
 Vorschriften des Bundesrates
 
@@ -1047,7 +1224,7 @@ Bewilligungspflicht
 
 1 Wer tierische Organe, Gewebe oder Zellen oder daraus hergestellte Transplantat-
 
-produkte auf den Menschen übertragen will, braucht eine Bewilligung des Bundesamtes.
+produkte auf den Menschen übertragen will, braucht eine Bewilligung des BAG.
 2 Die Bewilligung für einen klinischen Versuch wird erteilt, wenn:
 
 a.
@@ -1080,7 +1257,12 @@ c.
 
 die Voraussetzungen nach Absatz 2 Buchstaben c und d erfüllt sind.
 
+17
+
+810.21
 Art. 44
+
+Medizin und Menschenwürde
 
 Pflichten der Inhaberin oder des Inhabers der Bewilligung
 
@@ -1108,18 +1290,15 @@ Proben zurückverfolgt werden können;
 e.
 
 die Aufzeichnungen und die entnommenen biologischen Proben aufzubewahren und den zuständigen Behörden auf Verlangen zur Verfügung zu stellen;
-15
 
-810.21
 f.
-
-Art. 45
-
-Medizin und Menschenwürde
 
 bei einer Feststellung, die für den Schutz der Gesundheit der Bevölkerung
 von Bedeutung sein könnte, unverzüglich alle notwendigen Massnahmen zu
 treffen und die zuständigen Behörden sofort zu informieren.
+
+Art. 45
+
 Testpflicht
 
 Wer einem Tier Organe, Gewebe oder Zellen entnimmt oder solche sowie daraus
@@ -1142,8 +1321,7 @@ den Umfang und die Dauer dieser Sicherstellung festlegen;
 
 c.
 
-die Sicherstellenden verpflichten, dem Bundesamt Bestehen, Aussetzen und
-Aufhören der Sicherstellung zu melden.
+die Sicherstellenden verpflichten, dem BAG Bestehen, Aussetzen und Aufhören der Sicherstellung zu melden.
 
 Art. 47
 
@@ -1151,6 +1329,9 @@ Kosten für Massnahmen der Behörden
 
 Die Verursacherin oder der Verursacher trägt die Kosten von Massnahmen, welche
 die zuständigen Behörden treffen, um:
+
+18
+
 a.
 
 ein Infektionsrisiko für die Bevölkerung abzuwehren oder zu vermindern;
@@ -1159,7 +1340,11 @@ b.
 
 durch Infektionen entstandene Schäden festzustellen oder zu beseitigen.
 
+Transplantationsgesetz
+
 Art. 48
+
+810.21
 
 Vorschriften des Bundesrates
 
@@ -1167,9 +1352,6 @@ Vorschriften des Bundesrates
 
 Bundesrat erlässt Vorschriften über den Umgang mit tierischen Organen,
 Geweben und Zellen. Er legt insbesondere fest:
-
-16
-
 a.
 
 die Anforderungen an den Umgang mit Spendertieren;
@@ -1199,10 +1381,6 @@ g.
 
 in welchen Fällen tierische Organe, Gewebe oder Zellen trotz reaktivem
 Testergebnis transplantiert werden dürfen;
-
-Transplantationsgesetz
-
-810.21
 
 h.
 
@@ -1238,12 +1416,18 @@ d.
 die Artikel 6–42 auf den Umgang mit tierischen Organen, Geweben oder
 Zellen anwendbar erklären.
 
+19
+
+810.21
+
+Medizin und Menschenwürde
+
 4. Kapitel: Transplantatprodukte
 Art. 49
 1 Auf den Umgang mit Transplantatprodukten sind zusätzlich zu den Vorschriften
 
 dieses Gesetzes die Artikel 3, 5–33, 58–67 sowie 84–90 des Heilmittelgesetzes vom
-15. Dezember 200014 (HMG) sinngemäss anwendbar.
+15. Dezember 200024 (HMG) sinngemäss anwendbar.
 2 Das Schweizerische Heilmittelinstitut ist auch zuständig für Inspektionen nach
 
 Artikel 60 Absatz 2 HMG im Bereich Transplantatprodukte.
@@ -1260,16 +1444,6 @@ entnimmt.
 5 Artikel 86 Absatz 1 Buchstabe d HMG gilt auch für den Umgang mit mensch-
 
 lichen Transplantatprodukten.
-
-14
-
-SR 812.21
-
-17
-
-810.21
-
-Medizin und Menschenwürde
 
 5. Kapitel: Vollzug
 1. Abschnitt: Bund
@@ -1305,7 +1479,17 @@ Internationale Zusammenarbeit
 Der Bund trifft Massnahmen, um den Austausch von Informationen sowie den
 raschen und sicheren Austausch von Organen, Geweben oder Zellen zu erleichtern
 und den Organhandel aktiv zu bekämpfen.
-Art. 5315
+24
+
+20
+
+SR 812.21
+
+Transplantationsgesetz
+
+Art. 5325
+
+810.21
 
 Weiterbildung des medizinischen Personals
 
@@ -1320,10 +1504,9 @@ Art. 54
 ten Rechts Vollzugsaufgaben übertragen.
 2 Dies gilt insbesondere für:
 
-a.
-
-die Zuteilung von Organen nach Artikel 19;
-
+a.26 die Nachverfolgung des Gesundheitszustands der Spenderinnen und Spender
+von Organen oder Blut-Stammzellen nach Artikel 15c;
+abis.27 die Zuteilung von Organen nach Artikel 19;
 b.
 
 das Führen eines Stammzellenregisters nach Artikel 62;
@@ -1334,24 +1517,15 @@ die Kontrolle nach Artikel 63.
 
 3 Der Bundesrat sorgt für die finanzielle Abgeltung der übertragenen Aufgaben.
 
-15
-
-18
-
-Fassung gemäss Anhang Ziff. 29 des BG vom 20. Juni 2014 über die Weiterbildung, in
-Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
-
-Transplantationsgesetz
-
 Art. 55
-
-810.21
 
 Evaluation
 
-1 Das Bundesamt sorgt für wissenschaftliche Evaluationen über den Vollzug und die
+1 Das
 
+BAG sorgt für wissenschaftliche Evaluationen über den Vollzug und die
 Wirkungen dieses Gesetzes.
+
 2 Diese Evaluationen haben namentlich zum Gegenstand:
 
 a.
@@ -1366,6 +1540,23 @@ und die Verfügbarkeit von Organen, Geweben und Zellen zur Transplantation.
 3 Das Eidgenössische Departement des Innern erstattet nach Abschluss von Evalua-
 
 tionen dem Bundesrat Bericht über die Resultate und unterbreitet ihm einen Vorschlag für das weitere Vorgehen.
+
+25
+26
+27
+
+Fassung gemäss Anhang Ziff. 29 des BG vom 20. Juni 2014 über die Weiterbildung, in
+Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+
+21
+
+810.21
+
+Medizin und Menschenwürde
 
 2. Abschnitt: Kantone
 Art. 56
@@ -1390,11 +1581,12 @@ a.
 
 eine Person für die lokale Koordination zuständig ist;
 
-b.16 die erforderlichen Weiterbildungsprogramme für das medizinische Personal
-durchgeführt werden.
-3 Die für die lokale Koordination zuständige Person sorgt insbesondere dafür, dass:
+b.28
 
-16
+die erforderlichen Weiterbildungsprogramme für das medizinische Personal
+durchgeführt werden.
+
+3 Die für die lokale Koordination zuständige Person sorgt insbesondere dafür, dass:
 
 a.
 
@@ -1405,15 +1597,6 @@ b.
 
 die Spenderinnen und Spender der Nationalen Zuteilungsstelle gemeldet
 werden (Art. 22).
-
-Fassung gemäss Anhang Ziff. 29 des BG vom 20. Juni 2014 über die Weiterbildung, in
-Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
-
-19
-
-810.21
-
-Medizin und Menschenwürde
 
 3. Abschnitt: Schweigepflicht und Datenbekanntgabe
 Art. 57
@@ -1435,6 +1618,11 @@ Datenbekanntgabe
 1 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Daten im Einzel-
 
 fall und auf schriftliches und begründetes Gesuch hin bekannt gegeben werden an:
+
+28
+
+22
+
 a.
 
 Zivilgerichte, wenn die Daten für die Beurteilung eines Streitfalles erforderlich
@@ -1443,6 +1631,13 @@ sind;
 b.
 
 Strafgerichte und Strafuntersuchungsbehörden, wenn die Daten für die Abklärung eines Verbrechens oder eines Vergehens erforderlich sind.
+
+Fassung gemäss Anhang Ziff. 29 des BG vom 20. Juni 2014 über die Weiterbildung, in
+Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+
+Transplantationsgesetz
+
+810.21
 
 2 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Daten bekannt
 
@@ -1478,14 +1673,7 @@ Zweck erforderlich sind.
 6 Der Bundesrat regelt die Modalitäten der Bekanntgabe und die Information der
 
 betroffenen Personen.
-
-20
-
-Transplantationsgesetz
-
 Art. 60
-
-810.21
 
 Datenaustausch mit ausländischen Behörden und mit internationalen
 Organisationen
@@ -1509,23 +1697,28 @@ c.
 es dadurch möglich ist, illegalen Handel oder weitere schwer wiegende
 Verstösse gegen dieses Gesetz aufzudecken.
 
+23
+
+810.21
+
+Medizin und Menschenwürde
+
 4. Abschnitt: Information der Öffentlichkeit
 Art. 61
-1 Das Bundesamt und die Kantone informieren die Öffentlichkeit regelmässig über
+1 Das BAG und die Kantone informieren die Öffentlichkeit regelmässig über Belan-
 
-Belange der Transplantationsmedizin. Sie können zu diesem Zweck mit Organisationen und Personen des öffentlichen oder des privaten Rechts zusammenarbeiten.
+ge der Transplantationsmedizin. Sie arbeiten zu diesem Zweck mit Organisationen
+und Personen des öffentlichen oder des privaten Rechts zusammen.29
 2 Die Information umfasst namentlich:
 
-a.
-
-das Aufzeigen der Möglichkeiten, den eigenen Willen bezüglich der Spende
-von Organen, Geweben oder Zellen zu äussern, und der mit der Willensäusserung verbundenen Konsequenzen;
-
+a. 30 das Aufzeigen der Möglichkeiten, den eigenen Willen bezüglich der Spende
+von Organen, Geweben oder Zellen sowie bezüglich der vorbereitenden medizinischen Massnahmen und der mit diesen verbundenen Risiken und Belastungen zu äussern und der mit der Willensäusserung verbundenen Konsequenzen;
 b.
 
 die gesetzliche Regelung und die Praxis, namentlich die Darstellung der Voraussetzungen der Entnahme, Zuteilung und Transplantation von Organen,
-Geweben und Zellen in der Schweiz.
+Geweben und Zellen in der Schweiz;
 
+c.31 den Bedarf an Organen, Geweben und Zellen sowie den Nutzen einer Spende für die Patientinnen und Patienten.
 3 Der
 
 Bundesrat kann festlegen, dass eine Erklärung zur Spende von Organen,
@@ -1534,7 +1727,7 @@ werden kann.
 
 5. Abschnitt: Stammzellenregister
 Art. 62
-1 Das Bundesamt führt ein Stammzellenregister.
+1 Das BAG führt ein Stammzellenregister.
 2 Das Stammzellenregister hat zum Zweck, für eine bestimmte Empfängerin oder für
 
 einen bestimmten Empfänger geeignete Stammzellen zu finden. Die im Register
@@ -1542,12 +1735,6 @@ gespeicherten Daten dürfen nur zu diesem Zweck verwendet werden.
 3 Im Stammzellenregister werden die zur Abklärung der Gewebeübereinstimmung
 
 notwendigen Daten gespeichert:
-21
-
-810.21
-
-Medizin und Menschenwürde
-
 a.
 
 von gelagerten Stammzellen;
@@ -1560,6 +1747,23 @@ von Personen, die sich zur Spende bereit erklärt haben.
 
 Daten sind nur dann personenbezogen zu melden, wenn der Zweck des Registers es
 erfordert.
+29
+30
+31
+
+24
+
+Fassung des zweiten Satzes gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit
+15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+
+Transplantationsgesetz
+
+810.21
+
 5 Eine im Register eingetragene Person kann jederzeit die Löschung der über sie
 
 gespeicherten Daten verlangen.
@@ -1572,11 +1776,9 @@ Art. 63
 
 Kontrolle
 
-1 Das
+1 Das BAG kontrolliert, ob die Vorschriften dieses Gesetzes eingehalten werden. Es
 
-Bundesamt kontrolliert, ob die Vorschriften dieses Gesetzes eingehalten
-werden. Es führt dazu insbesondere periodische Inspektionen durch.
-
+führt dazu insbesondere periodische Inspektionen durch.
 2 Es kann unentgeltlich die dazu notwendigen Proben erheben, die erforderlichen
 
 Auskünfte oder Unterlagen verlangen und jede andere erforderliche Unterstützung
@@ -1588,8 +1790,7 @@ Art. 64
 
 Mitwirkungspflicht
 
-Wer mit Organen, Geweben oder Zellen oder daraus hergestellten Transplantatprodukten umgeht, muss dem Bundesamt bei der Wahrnehmung seiner Aufgaben
-unentgeltlich behilflich sein. Sie oder er muss insbesondere:
+Wer mit Organen, Geweben oder Zellen oder daraus hergestellten Transplantatprodukten umgeht, muss dem BAG bei der Wahrnehmung seiner Aufgaben unentgeltlich behilflich sein. Sie oder er muss insbesondere:
 a.
 
 Probeentnahmen gestatten oder auf Verlangen Proben zur Verfügung stellen;
@@ -1606,12 +1807,10 @@ Art. 65
 
 Massnahmen
 
-1 Das Bundesamt kann alle Massnahmen treffen, die zum Vollzug dieses Gesetzes
+1 Das BAG kann alle Massnahmen treffen, die zum Vollzug dieses Gesetzes erfor-
 
-erforderlich sind.
+derlich sind.
 2 Insbesondere kann es:
-
-22
 
 a.
 
@@ -1622,10 +1821,6 @@ b.
 gesundheitsgefährdende oder den Vorschriften dieses Gesetzes nicht entsprechende Organe, Gewebe, Zellen oder Transplantatprodukte einziehen
 und beseitigen;
 
-Transplantationsgesetz
-
-810.21
-
 c.
 
 die Benützung von Räumen oder Einrichtungen verbieten oder Betriebe
@@ -1635,14 +1830,20 @@ d.
 
 Bewilligungen oder Zulassungen sistieren oder widerrufen.
 
-3 Das Bundesamt kann die notwendigen vorsorglichen Massnahmen treffen. Insbe-
+25
 
-sondere kann es beanstandete Organe, Gewebe, Zellen oder Transplantatprodukte
-auch im Falle eines begründeten Verdachts beschlagnahmen oder verwahren.
+810.21
+
+Medizin und Menschenwürde
+
+3 Das BAG kann die notwendigen vorsorglichen Massnahmen treffen. Insbesondere
+
+kann es beanstandete Organe, Gewebe, Zellen oder Transplantatprodukte auch im
+Falle eines begründeten Verdachts beschlagnahmen oder verwahren.
 4 Die Zollorgane sind berechtigt, bei Verdacht einer Zuwiderhandlung gegen Best-
 
-immungen dieses Gesetzes Sendungen mit Organen, Geweben, Zellen oder Transplantatprodukten an der Grenze oder in Zolllagern zurückzuhalten und das Bundesamt beizuziehen. Dieses nimmt die weiteren Abklärungen vor und trifft die
-erforderlichen Massnahmen.
+immungen dieses Gesetzes Sendungen mit Organen, Geweben, Zellen oder Transplantatprodukten an der Grenze oder in Zolllagern zurückzuhalten und das BAG
+beizuziehen. Dieses nimmt die weiteren Abklärungen vor und trifft die erforderlichen Massnahmen.
 
 7. Abschnitt: Finanzierung
 Art. 66
@@ -1671,7 +1872,7 @@ die Anordnung und Durchführung von Massnahmen.
 2 Der Bundesrat setzt die Gebühren für den Vollzug durch die Bundesbehörden fest.
 
 8. Abschnitt: Rechtsschutz
-Art. 6817
+Art. 6832
 1 Gegen
 
 Verfügungen, die sich auf dieses Gesetz und seine Ausführungserlasse
@@ -1683,31 +1884,29 @@ gründet, so stellt das Bundesverwaltungsgericht lediglich fest, inwiefern die a
 3 Im Übrigen richtet sich der Rechtsschutz nach den allgemeinen Bestimmungen
 
 über die Bundesrechtspflege.
-17
+
+32
+
+26
 
 Fassung gemäss Ziff. I 11 der V der BVers vom 20. Dez. 2006 über die Anpassung von
 Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Juli 2007 (AS 2006 5599; BBl 2006 7759).
 
-23
+Transplantationsgesetz
 
 810.21
 
-Medizin und Menschenwürde
-
-6. Kapitel: Strafbestimmungen18
+6. Kapitel: Strafbestimmungen
 Art. 69
 
 Vergehen
 
-1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch19 vorliegt,
+1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch33 vorliegt,
 
-wird mit Gefängnis oder mit Busse bis zu 200 000 Franken bestraft, wer vorsätzlich:
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich:34
 
-18
-
-19
-
-24
+33
+34
 
 a.
 
@@ -1769,19 +1968,19 @@ k.
 ihnen Gewebe oder Zellen zu Transplantationszwecken zu entnehmen
 (Art. 37 Abs. 2 Bst. a);
 
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-SR 311.0
-
-Transplantationsgesetz
-
 l.
-
-810.21
 
 embryonale oder fötale Gewebe oder Zellen einer Person überträgt, die von
 der Spenderin dafür bezeichnet worden ist (Art. 37 Abs. 2 Bst. b);
+SR 311.0
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+
+27
+
+810.21
+
+Medizin und Menschenwürde
 
 m. embryonale oder fötale Gewebe oder Zellen von urteilsunfähigen Frauen zu
 Transplantationszwecken verwendet (Art. 37 Abs. 2 Bst. c);
@@ -1790,19 +1989,27 @@ n.
 die Vorschriften über die Information und Zustimmung der Spenderin oder
 des betroffenen Paares verletzt (Art. 39 und 40).
 
-2 Wird die Tat gewerbsmässig begangen, so ist die Strafe Gefängnis bis zu fünf
+2 Wird die Tat gewerbsmässig begangen, so ist die Strafe Freiheitsstrafe bis zu fünf
 
-Jahren oder Busse bis zu 500 000 Franken.
-3 Wird die Tat fahrlässig begangen, so ist die Strafe Gefängnis bis zu sechs Monaten
+Jahren oder Geldstrafe.35
+3 Wird die Tat fahrlässig begangen, so ist die Strafe Geldstrafe bis zu 180 Tages-
 
-oder Busse bis zu 100 000 Franken.
+sätzen.36
 Art. 70
 
 Übertretungen
 
-1 Mit Haft oder Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich oder
+1 Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich und ohne dass ein
 
-fahrlässig und ohne dass ein Vergehen nach Artikel 69 vorliegt:
+Vergehen nach Artikel 69 vorliegt:37
+
+35
+36
+37
+38
+
+28
+
 a.
 
 die Vorschriften über die Entnahme von Organen, Geweben oder Zellen zu
@@ -1835,7 +2042,7 @@ Bewilligung geknüpfte Auflagen nicht erfüllt (Art. 25, 27, 38 und 43);
 g.
 
 gegen die Schweigepflicht verstösst, soweit nicht die Artikel 320 oder 321
-des Strafgesetzbuches20 verletzt sind (Art. 57);
+des Strafgesetzbuches38 verletzt sind (Art. 57);
 
 h.
 
@@ -1852,21 +2059,24 @@ gegen eine Ausführungsvorschrift, deren Übertretung vom Bundesrat für
 strafbar erklärt wird, oder gegen eine unter Hinweis auf die Strafdrohung
 dieses Artikels an ihn gerichtete Verfügung verstösst.
 
-2 Versuch und Gehilfenschaft sind strafbar.
-3 Eine Übertretung und die Strafe für eine Übertretung verjähren in fünf Jahren.
-4 In besonders leichten Fällen kann auf Strafanzeige, Strafverfolgung und Bestra-
-
-fung verzichtet werden.
-20
-
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
 SR 311.0
 
-25
+Transplantationsgesetz
 
 810.21
-Art. 71
 
-Medizin und Menschenwürde
+1bis Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 20 000 Franken.39
+2 Versuch und Gehilfenschaft sind strafbar.
+3 Eine Übertretung und die Strafe für eine Übertretung verjähren in sieben Jahren.40
+4 …41
+
+Art. 71
 
 Zuständigkeit und Verwaltungsstrafrecht
 
@@ -1874,41 +2084,67 @@ Zuständigkeit und Verwaltungsstrafrecht
 2 Die Artikel 6 und 7 (Widerhandlung in Geschäftsbetrieben) sowie 15 (Urkunden-
 
 fälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom
-22. März 197421 über das Verwaltungsstrafrecht sind anwendbar.
+22. März 197442 über das Verwaltungsstrafrecht sind anwendbar.
 
 7. Kapitel: Schlussbestimmungen
 Art. 72
 
 Aufhebung bisherigen Rechts
 
-Der Bundesbeschluss vom 22. März 199622 über die Kontrolle von Transplantaten
+Der Bundesbeschluss vom 22. März 199643 über die Kontrolle von Transplantaten
 wird aufgehoben.
 Art. 73
 
 Änderung bisherigen Rechts
 
 Folgende Bundesgesetze werden wie folgt geändert:
-…23
-Art. 74
+…44
+Art. 7445
 
-Übergangsbestimmung
+Übergangsbestimmungen zur Änderung vom 19. Juni 2015
 
-1 Wer eine Tätigkeit im Sinne der Artikel 24 und 29 bereits aufgenommen hat, muss
+1 Die
 
-dem Bundesamt innerhalb von sechs Monaten nach Inkrafttreten dieses Gesetzes
-Meldung erstatten.
-2 Wer eine Tätigkeit im Sinne der Artikel 25 und 27 bereits aufgenommen hat, muss
+Pflicht der Versicherer zur Entrichtung einer Pauschale nach Artikel 15a
+Absatz 2 gilt für alle Lebendspenden, die vor dem Inkrafttreten der Änderung vom
+19. Juni 2015 erfolgt sind.
 
-dem Bundesamt das Gesuch um Erteilung der Bewilligung innerhalb von sechs
-Monaten nach Inkrafttreten dieses Gesetzes einreichen. Sie oder er darf die Tätigkeit
-bis zum Entscheid des Bundesamtes weiter ausüben.
-3 Bewilligungen
+2 Versicherer, die vor dem Inkrafttreten der Änderung vom 19. Juni 2015 bereits
 
-nach den Artikeln 18 und 18a des Bundesbeschlusses vom
-22. März 199624 über die Kontrolle von Transplantaten bleiben bis zum Ablauf der
-Bewilligungsdauer gültig.
-4 Massnahmen des Bundesamtes nach Artikel 65 bleiben vorbehalten.
+Kosten für die Nachverfolgung des Gesundheitszustands von Spenderinnen und
+Spendern übernommen haben, leisten den Fehlbetrag zur Pauschale nach Artikel 15a
+Absatz 2.
+39
+40
+41
+42
+43
+44
+45
 
+Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+Aufgehoben durch Ziff. I des BG vom 19. Juni 2015, mit Wirkung seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+SR 313.0
+[AS 1996 2296, 2001 1505 2790 Anhang Ziff. 7, 2002 3335 Art. 1, 2005 4779]
+Die Änderungen können unter AS 2007 1935 konsultiert werden.
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317).
+
+29
+
+810.21
+
+Medizin und Menschenwürde
+
+3 Institutionen, die vor dem Inkrafttreten der Änderung vom 19. Juni 2015 die Nach-
+
+verfolgung des Gesundheitszustands der Spenderinnen und Spender von Organen
+oder Blut-Stammzellen sichergestellt haben, überweisen die finanziellen Mittel, die
+sie von den Versicherern dafür erhalten haben, dem Lebendspende-Nachsorgefonds.
 Art. 75
 
 Referendum und Inkrafttreten
@@ -1916,17 +2152,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 200725
-21
-22
-23
-24
-25
+Datum des Inkrafttretens: 1. Juli 200746
 
-26
+46
 
-SR 313.0
-[AS 1996 2296, 2001 1505 2790 Anhang Ziff. 7, 2002 3335 Art. 1, 2005 4779]
-Die Änderungen können unter AS 2007 1935 konsultiert werden.
-[AS 2001 1505]
+30
+
 BRB vom 16. März 2007
