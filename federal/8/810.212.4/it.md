@@ -4,786 +4,587 @@ sr: "810.212.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/281"
 title: "Ordinanza del 16 marzo 2007 concernente l'attribuzione di organi per il trapianto (Ordinanza sull'attribuzione di organi)"
 lang: "it"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20160501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20160501-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20171115/it/xml/fedlex-data-admin-ch-eli-cc-2007-281-20171115-it-xml-1.xml"
+format: "akn"
 ---
 
 810.212.4
-Ordinanza
-concernente l’attribuzione di organi per il trapianto
+
+Ordinanza<br>concernente l’attribuzione di organi per il trapianto
+
 (Ordinanza sull’attribuzione di organi)
-del 16 marzo 2007 (Stato 1° maggio 2016)
+
+del 16 marzo 2007 (Stato 15 novembre 2017)
 
 Il Consiglio federale svizzero,
-visti gli articoli 16 capoverso 2, 18 capoverso 3, 19 capoverso 4, 21 capoversi 1 e 4,
-22 capoverso 1 e 50 capoverso 2 della legge dell’8 ottobre 20041 sui trapianti,
+
+visti gli articoli 16 capoverso 2, 18 capoverso 3, 19 capoverso 4, 21 capoversi 1 e 4, 22 capoverso 1 e 50 capoverso 2 della legge dell’8 ottobre 2004[^1] sui trapianti,
+
 ordina:
 
-Capitolo 1: Disposizioni generali
-Sezione 1: Oggetto e definizioni
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Oggetto
+## Sezione 1: Oggetto e definizioni
+
+###### Art. 1 Oggetto
 
 La presente ordinanza disciplina l’attribuzione dei seguenti organi:
-a.
 
-il cuore;
+- a. il cuore;
+- b. i polmoni;
+- c. il fegato;
+- d. i reni;
+- e. il pancreas e le isole di Langerhans;
+- f. l’intestino tenue.
 
-b.
-
-i polmoni;
-
-c.
-
-il fegato;
-
-d.
-
-i reni;
-
-e.
-
-il pancreas e le isole di Langerhans;
-
-f.
-
-l’intestino tenue.
-
-Art. 2
-
-Definizioni
+###### Art. 2 Definizioni
 
 Ai sensi della presente ordinanza si intende per:
-a.
 
-caratteristiche tissutali: le strutture, determinate geneticamente e poste sulla
-superficie delle cellule, che permettono al sistema immunitario di distinguere ciò che è proprio dell’organismo da ciò che è estraneo; dopo un trapianto
-esse possono provocare nel ricevente una reazione immunitaria e pertanto un
-rigetto dell’organo, dei tessuti o delle cellule trapiantati;
+- a. *caratteristiche tissutali:* le strutture, determinate geneticamente e poste sulla superficie delle cellule, che permettono al sistema immunitario di distinguere ciò che è proprio dell’organismo da ciò che è estraneo; dopo un trapianto esse possono provocare nel ricevente una reazione immunitaria e pertanto un rigetto dell’organo, dei tessuti o delle cellule trapiantati;
+- b. *isole di Langerhans:* l’insieme delle cellule situate nel pancreas, responsabili per la produzione e la secrezione dell’insulina; nella presente ordinanza le isole di Langerhans sono parificate agli organi;
+- c. *trapianto combinato:* il trapianto simultaneo di due organi diversi sulla stessa persona;
+- d. *multitrapianto:* il trapianto simultaneo di almeno tre organi diversi sulla stessa persona.
 
-b.
+## Sezione 2: Lista d’attesa
 
-isole di Langerhans: l’insieme delle cellule situate nel pancreas, responsabili
-per la produzione e la secrezione dell’insulina; nella presente ordinanza le
-isole di Langerhans sono parificate agli organi;
+###### Art. 3 Iscrizione nella lista d’attesa
 
-RU 2007 1995
-1
-RS 810.21
+<sup>1</sup>
 
-1
+I pazienti vengono iscritti nella lista d’attesa se:
 
-810.212.4
+- a. un trapianto è indicato dal profilo medico;
+- b. alcuna controindicazione medica permanente vi si oppone; e
+- c. non vi sono altre ragioni di ordine medico in grado di compromettere il successo del trapianto.
 
-Medicina e dignità umana
+<sup>2</sup> L’iscrizione nella lista d’attesa presuppone il consenso scritto del paziente.
 
-c.
+<sup>2bis</sup> I pazienti che figurano in una lista d’attesa all’estero non vengono iscritti nella lista d’attesa. Una doppia iscrizione è tuttavia ammissibile nell’ambito di un accordo di reciprocità sullo scambio di organi.[^2]
 
-trapianto combinato: il trapianto simultaneo di due organi diversi sulla stessa persona;
+<sup>3</sup> Il Dipartimento federale dell’interno (DFI) può disciplinare le indicazioni e controindicazioni mediche per un trapianto.
 
-d.
+###### Art. 4 Condizioni supplementari per le persone non domiciliate in Svizzera
 
-multitrapianto: il trapianto simultaneo di almeno tre organi diversi sulla
-stessa persona.
+Le persone non domiciliate in Svizzera, che non rientrano nei gruppi di persone di cui all’articolo 17 capoverso 2 lettere b e c della legge dell’8 ottobre 2004 sui trapianti, sono iscritte nella lista d’attesa se adempiono le condizioni di cui all’articolo 3 e se:[^3]
 
-Sezione 2: Lista d’attesa
-Art. 3
+- a. durante il loro soggiorno in Svizzera si rende necessario un trapianto in seguito a un’urgenza medica;
+- b. sottostanno all’obbligo d’assicurazione conformemente all’articolo 1 dell’ordinanza del 27 giugno 1995[^4] sull’assicurazione malattie; o
+- c. sono domiciliate nella regione di frontiera con la Svizzera e da tempo sono state sottoposte a cure mediche in un ospedale svizzero.
 
-Iscrizione nella lista d’attesa
+###### Art. 5 Cancellazione dalla lista d’attesa
 
-1 I pazienti vengono iscritti nella lista d’attesa se:
+I pazienti sono immediatamente cancellati dalla lista d’attesa se non adempiono più le condizioni di cui agli articoli 3 e 4.
 
-a.
+###### Art. 6 Decisione in merito all’iscrizione o alla cancellazione
 
-un trapianto è indicato dal profilo medico;
+<sup>1</sup> I centri di trapianto decidono, mediante una decisione impugnabile, sull’iscrizione di un paziente nella lista d’attesa e sulla sua cancellazione dalla stessa.
 
-b.
+<sup>2</sup> Essi conservano le pratiche per dieci anni.
 
-alcuna controindicazione medica permanente vi si oppone; e
+###### Art. 7 Notifica dei dati dei pazienti al servizio nazionale di attribuzione
 
-c.
+<sup>1</sup> I centri di trapianto notificano immediatamente al servizio nazionale di attribuzione ogni paziente che dev’essere iscritto nella lista d’attesa o esserne cancellato.
 
-non vi sono altre ragioni di ordine medico in grado di compromettere il successo del trapianto.
+<sup>2</sup> Essi allegano alla notifica tutti i dati necessari per la decisione di attribuzione.
 
-2 L’iscrizione nella lista d’attesa presuppone il consenso scritto del paziente.
-2bis I pazienti che figurano in una lista d’attesa all’estero non vengono iscritti nella
+<sup>3</sup>
 
-lista d’attesa. Una doppia iscrizione è tuttavia ammissibile nell’ambito di un accordo
-di reciprocità sullo scambio di organi.2
-3 Il Dipartimento federale dell’interno (DFI) può disciplinare le indicazioni e con-
+Sono considerati necessari in particolare i seguenti dati:
 
-troindicazioni mediche per un trapianto.
-Art. 4
+- a. cognome, nome, data di nascita, sesso e domicilio del paziente;
+- b. gruppo sanguigno;
+- c. altezza e peso;
+- d. il risultato dei test per rilevare la presenza di agenti patogeni;
+- e. lo statuto del paziente nella lista d’attesa.
 
-Condizioni supplementari per le persone non domiciliate in Svizzera
+<sup>4</sup>
 
-Le persone non domiciliate in Svizzera, che non rientrano nei gruppi di persone di
-cui all’articolo 17 capoverso 2 lettere b e c della legge dell’8 ottobre 2004 sui trapianti, sono iscritte nella lista d’attesa se adempiono le condizioni di cui all’articolo
-3 e se:3
-a.
+I centri di trapianto informano immediatamente il servizio nazionale di attribuzione se:
 
-durante il loro soggiorno in Svizzera si rende necessario un trapianto in
-seguito a un’urgenza medica;
+- a. i dati di cui al capoverso 3 subiscono modifiche;
+- b. sussistono o non sussistono più controindicazioni temporanee al trapianto per un paziente iscritto nella lista d’attesa.
 
-b.
+<sup>5</sup> …[^5]
 
-sottostanno all’obbligo d’assicurazione conformemente all’articolo 1
-dell’ordinanza del 27 giugno 19954 sull’assicurazione malattie; o
+###### Art. 8 Gestione della lista d’attesa
 
-c.
+Il servizio nazionale di attribuzione gestisce la lista d’attesa. Si assicura che un paziente non venga iscritto più volte per uno stesso organo.
 
-sono domiciliate nella regione di frontiera con la Svizzera e da tempo sono
-state sottoposte a cure mediche in un ospedale svizzero.
+# Capitolo 2: Criteri di attribuzione e priorità
 
-Art. 5
+## Sezione 1: Disposizioni generali
 
-Cancellazione dalla lista d’attesa
+###### Art. 9 Principio
 
-I pazienti sono immediatamente cancellati dalla lista d’attesa se non adempiono più
-le condizioni di cui agli articoli 3 e 4.
-2
-3
-4
+<sup>1</sup> Un organo può essere attribuito a un paziente unicamente se vi sono fondate possibilità di successo per il trapianto.
 
-2
+<sup>2</sup> Un organo può essere attribuito unicamente se il suo trapianto è autorizzato conformemente all’allegato 5 numero 6 dell’ordinanza del 16 marzo 2007[^6] sui trapianti.
 
-Introdotto dal n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4467).
-Nuovo testo giusta il n. I 2 dell’O del 23 mar. 2016 concernente l’esecuzione della
-legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
-RS 832.102
+###### Art. 10 Compatibilità del gruppo sanguigno
 
-O sull’attribuzione di organi
+<sup>1</sup> Un organo può essere attribuito unicamente a un paziente il cui gruppo sanguigno è identico o compatibile con quello del donatore.
 
-Art. 6
+<sup>2</sup> Il DFI stabilisce a quali condizioni un organo può essere attribuito a un paziente il cui gruppo sanguigno non è compatibile con quello del donatore.
 
-810.212.4
+<sup>3</sup> Il DFI può stabilire che i pazienti i quali, a causa del loro gruppo sanguigno, devono attendere a lungo un organo abbiano la precedenza al momento dell’attribuzione.
 
-Decisione in merito all’iscrizione o alla cancellazione
+###### Art. 11 Attribuzione di più organi
 
-1 I centri di trapianto decidono, mediante una decisione impugnabile, sull’iscrizione
+<sup>1</sup> Se è indicato il trapianto di più organi e a un paziente con urgenza medica viene attribuito uno di questi organi, gli sono attribuiti anche tutti gli altri organi di cui ha bisogno.[^7]
 
-di un paziente nella lista d’attesa e sulla sua cancellazione dalla stessa.
-2 Essi conservano le pratiche per dieci anni.
+<sup>1bis</sup>
 
-Art. 7
+Se è indicato il trapianto di più organi ma senza urgenza medica, vale quanto segue:
 
-Notifica dei dati dei pazienti al servizio nazionale di attribuzione
+- a. se sono attribuiti il cuore, i polmoni, il fegato o l’intestino tenue, al paziente sono attribuiti anche tutti gli altri organi di cui ha bisogno;
+- b. se sono attribuiti un rene, il pancreas o le isole di Langerhans e il paziente ha bisogno anche del fegato, quest’ultimo gli viene attribuito se in assenza di tale trapianto sussiste un rischio di mortalità elevato;
+- c. se è indicato il trapianto sia di un rene sia del pancreas o delle isole di Langerhans e al paziente è attribuito uno di questi organi, gli è attribuito anche l’altro organo di cui ha bisogno.[^8]
 
-1 I centri di trapianto notificano immediatamente al servizio nazionale di attribu-
+<sup>2</sup> Il paziente che ha bisogno di un unico organo è prioritario se vi è un’urgenza medica solo nel suo caso.
 
-zione ogni paziente che dev’essere iscritto nella lista d’attesa o esserne cancellato.
-2 Essi allegano alla notifica tutti i dati necessari per la decisione di attribuzione.
-3 Sono considerati necessari in particolare i seguenti dati:
+<sup>3</sup> Se il trapianto di più organi è indicato per più pazienti e non è possibile attribuire loro contemporaneamente tutti gli organi di cui hanno bisogno, gli organi sono attribuiti al paziente per il quale vi è maggiore urgenza.
 
-a.
+<sup>4</sup> Il DFI precisa la nozione di «rischio di mortalità elevato» di cui al capoverso 1<sup>bis</sup> lettera b.[^9]
 
-cognome, nome, data di nascita, sesso e domicilio del paziente;
+###### Art. 12 Attribuzione in caso di pari grado di priorità
 
-b.
+<sup>1</sup> Se il grado di priorità è lo stesso per più pazienti, sono prioritari i pazienti per i quali è indicato un trapianto combinato o un multitrapianto.
 
-gruppo sanguigno;
+<sup>2</sup>
 
-c.
+Il DFI disciplina le modalità dell’attribuzione in caso di pari grado di priorità. Tiene conto:
 
-altezza e peso;
+- a. dell’urgenza medica;
+- b. del fatto che taluni pazienti, a causa del loro gruppo sanguigno, devono attendere a lungo un organo;
+- c. del tempo d’attesa;
+- d. della compatibilità delle caratteristiche tissutali.
 
-d.
+<sup>3</sup> Il DFI può ponderare i criteri di cui al capoverso 2 attribuendo loro un punteggio.
 
-il risultato dei test per rilevare la presenza di agenti patogeni;
-
-e.
-
-lo statuto del paziente nella lista d’attesa.
-
-4 I centri di trapianto informano immediatamente il Servizio nazionale di attribu-
-
-zione se:
-a.
-
-i dati di cui al capoverso 3 subiscono modifiche;
-
-b.
-
-sussistono o non sussitono più controindicazioni temporanee al trapianto per
-un paziente iscritto nella lista d’attesa.
-
-5 Il servizio nazionale di attribuzione può fornire ai centri di trapianto l’accesso,
-
-mediante procedura di richiamo, ai dati riguardanti i loro pazienti.
-Art. 8
-
-Gestione della lista d’attesa
-
-Il servizio nazionale di attribuzione gestisce la lista d’attesa. Si assicura che un
-paziente non venga iscritto più volte per uno stesso organo.
-
-Capitolo 2: Criteri di attribuzione e priorità
-Sezione 1: Disposizioni generali
-Art. 9
-
-Principio
-
-1 Un organo può essere attribuito a un paziente unicamente se vi sono fondate possi-
-
-bilità di successo per il trapianto.
-2 Un organo può essere attribuito unicamente se il suo trapianto è autorizzato con-
-
-formemente all’allegato 5 numero 6 dell’ordinanza del 16 marzo 20075 sui trapianti.
-
-5
-
-RS 810.211
-
-3
-
-810.212.4
-Art. 10
-
-Medicina e dignità umana
-
-Compatibilità del gruppo sanguigno
-
-1 Un organo può essere attribuito unicamente a un paziente il cui gruppo sanguigno è
-
-identico o compatibile con quello del donatore.
-2 Il DFI stabilisce a quali condizioni un organo può essere attribuito a un paziente il
-
-cui gruppo sanguigno non è compatibile con quello del donatore.
-3 Il DFI può stabilire che i pazienti i quali, a causa del loro gruppo sanguigno,
-
-devono attendere a lungo un organo abbiano la precedenza al momento dell’attribuzione.
-Art. 11
-
-Attribuzione di più organi
-
-1 Se è indicato il trapianto di più organi e al paziente viene attribuito uno di questi
-
-organi, gli sono attribuiti anche tutti gli altri organi di cui ha bisogno.
-2 Il paziente che ha bisogno di un unico organo è prioritario se vi è un’urgenza
-
-medica solo nel suo caso.
-3 Se il trapianto di più organi è indicato per più pazienti e non è possibile attribuire
-
-loro contemporaneamente tutti gli organi di cui hanno bisogno, gli organi sono
-attribuiti al paziente per il quale vi è maggiore urgenza.
-4 Il
-
-DFI può disciplinare diversamente l’attribuzione di organi per un trapianto
-combinato o un multitrapianto. Può in particolare stabilire che il paziente che ha
-bisogno soltanto di un rene abbia la precedenza se, a causa di un’immunizzazione,
-deve contare su un tempo d’attesa molto lungo.
-Art. 12
-
-Attribuzione in caso di pari grado di priorità
-
-1 Se il grado di priorità è lo stesso per più pazienti, sono prioritari i pazienti per i
-
-quali è indicato un trapianto combinato o un multitrapianto.
-2 Il DFI disciplina le modalità dell’attribuzione in caso di pari grado di priorità.
-
-Tiene conto:
-a.
-
-dell’urgenza medica;
-
-b.
-
-del fatto che taluni pazienti, a causa del loro gruppo sanguigno, devono
-attendere a lungo un organo;
-
-c.
-
-del tempo d’attesa;
-
-d.
-
-della compatibilità delle caratteristiche tissutali.
-
-3 Il DFI può ponderare i criteri di cui al capoverso 2 attribuendo loro un punteggio.
-
-Art. 13
-
-Calcolo del tempo d’attesa
+###### Art. 13 Calcolo del tempo d’attesa
 
 Il DFI disciplina il calcolo del tempo d’attesa.
 
-4
+###### Art. 13a[^10] Computo del tempo d’attesa all’estero
 
-O sull’attribuzione di organi
+<sup>1</sup> Il tempo d’attesa all’estero è computato dal giorno dell’iscrizione nella lista d’attesa estera.
 
-Art. 13a6
+<sup>2</sup> Il DFI disciplina le condizioni per il computo del tempo d’attesa.
 
-810.212.4
+## Sezione 2: Attribuzione di un cuore
 
-Computo del tempo d’attesa all’estero
+###### Art. 14 Urgenza medica
 
-1 Il
+<sup>1</sup> Il cuore è attribuito prioritariamente a un paziente che, senza un trapianto, è in imminente pericolo di morte.
 
-tempo d’attesa all’estero è computato dal giorno dell’iscrizione nella lista
-d’attesa estera.
-2 Il DFI disciplina le condizioni per il computo del tempo d’attesa.
+<sup>2</sup> Il DFI disciplina le condizioni che determinano un’urgenza medica nonché la durata della stessa.
 
-Sezione 2: Attribuzione di un cuore
-Art. 14
+###### Art. 15 Efficacia del trapianto dal profilo medico
 
-Urgenza medica
+<sup>1</sup> Il cuore è attribuito in seconda priorità al paziente per il quale il trapianto promette la maggiore efficacia dal profilo medico in base alla corrispondenza di peso e di età fra il paziente e il donatore.
 
-1 Il cuore è attribuito prioritariamente a un paziente che, senza un trapianto, è in
+<sup>2</sup> Il DFI stabilisce il grado di corrispondenza richiesto per quanto riguarda il peso e l’età.
 
-imminente pericolo di morte.
-2 Il DFI disciplina le condizioni che determinano un’urgenza medica nonché la
+## Sezione 3: Attribuzione di un polmone
 
-durata della stessa.
-Art. 15
+###### Art. 16 Urgenza medica
 
-Efficacia del trapianto dal profilo medico
+<sup>1</sup> Il polmone è attribuito prioritariamente a un paziente che, senza un trapianto, è in imminente pericolo di morte.
 
-1 Il cuore è attribuito in seconda priorità al paziente per il quale il trapianto promette
+<sup>2</sup> Il DFI disciplina le condizioni che determinano un’urgenza medica nonché la durata della stessa.
 
-la maggiore efficacia dal profilo medico in base alla corrispondenza di peso e di età
-fra il paziente e il donatore.
-2 Il DFI stabilisce il grado di corrispondenza richiesto per quanto riguarda il peso e
+###### Art. 17 Efficacia del trapianto dal profilo medico
 
-l’età.
+<sup>1</sup> Il polmone è attribuito in seconda priorità al paziente per il quale il trapianto promette la maggiore efficacia dal profilo medico.
 
-Sezione 3: Attribuzione di un polmone
-Art. 16
+<sup>2</sup> Il DFI stabilisce i criteri che permettono di valutare la maggiore efficacia dal profilo medico. A tale scopo considera in particolare le caratteristiche mediche del donatore e del ricevente.
 
-Urgenza medica
+## Sezione 4: Attribuzione di un fegato
 
-1 Il polmone è attribuito prioritariamente a un paziente che, senza un trapianto, è in
+###### Art. 18 Urgenza medica
 
-imminente pericolo di morte.
-2 Il DFI disciplina le condizioni che determinano un’urgenza medica nonché la
+<sup>1</sup> Il fegato è attribuito prioritariamente a un paziente che, senza un trapianto, è in imminente pericolo di morte.
 
-durata della stessa.
-Art. 17
+<sup>2</sup> Se il donatore ha meno di 18 anni, il fegato è attribuito in primo luogo a un paziente di età inferiore a 18 anni.
 
-Efficacia del trapianto dal profilo medico
+<sup>3</sup> Il DFI disciplina le condizioni che determinano un’urgenza medica nonché la durata della stessa.
 
-1 Il polmone è attribuito in seconda priorità al paziente per il quale il trapianto pro-
+###### Art. 19[^11] Attribuzione secondo un sistema a punti
 
-mette la maggiore efficacia dal profilo medico.
-2 Il DFI stabilisce i criteri che permettono di valutare la maggiore efficacia dal
+<sup>1</sup> Il fegato è attribuito in seconda priorità al paziente che, senza un trapianto, non è in imminente pericolo di morte.
 
-profilo medico. A tale scopo considera in particolare le caratteristiche mediche del
-donatore e del ricevente.
+<sup>2</sup>
 
-6
+Il DFI stabilisce le priorità per l’attribuzione. Tiene conto:
 
-Introdotto dal n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4467).
+- a. del grado di urgenza di un trapianto entro i tre mesi successivi;
+- b. della possibilità di un trapianto parziale di fegato, in particolare per i pazienti giovani;
+- c. del fatto che determinati pazienti, a causa del loro gruppo sanguigno, devono contare su un tempo d’attesa molto lungo;
+- d. del grado di corrispondenza dell’età tra donatore e ricevente.
 
-5
+<sup>3</sup> Il DFI può precisare i criteri di cui al capoverso 2 e ponderarli attribuendo loro un punteggio.
 
-810.212.4
+## Sezione 5: Attribuzione di un rene
 
-Medicina e dignità umana
+###### Art. 20 Urgenza medica
 
-Sezione 4: Attribuzione di un fegato
-Art. 18
+<sup>1</sup> Il rene è attribuito prioritariamente a un paziente che, senza un trapianto, è in imminente pericolo di morte.
 
-Urgenza medica
+<sup>2</sup> Il DFI disciplina le condizioni che determinano un’urgenza medica.
 
-1 Il fegato è attribuito prioritariamente a un paziente che, senza un trapianto, è in
+###### Art. 21[^12] Attribuzione in mancanza di urgenza medica
 
-imminente pericolo di morte.
-2 Se il donatore ha meno di 18 anni, il fegato è attribuito in primo luogo a un pazien-
+<sup>1</sup>
 
-te di età inferiore a 18 anni.
-3 Il DFI disciplina le condizioni che determinano un’urgenza medica nonché la
+Il DFI stabilisce le priorità per l’attribuzione nei casi in cui non vi è un’urgenza medica. Tiene conto:
 
-durata della stessa.
-Art. 197
+- a. della compatibilità del gruppo sanguigno e della corrispondenza dell’età;
+- b. della compatibilità delle caratteristiche tissutali;
+- c. del fatto che determinati pazienti, a causa di un’immunizzazione, devono contare su un tempo d’attesa molto lungo;
+- d. dell’efficacia del trapianto dal profilo medico;
+- e. del tempo d’attesa.
 
-Attribuzione secondo un sistema a punti
+<sup>2</sup> Il DFI può ponderare i criteri di cui al capoverso 1 attribuendo loro un punteggio.
 
-1 Il fegato è attribuito in seconda priorità al paziente che, senza un trapianto, non è in
+###### Art. 22 e 23[^13]
 
-imminente pericolo di morte.
-2 Il DFI stabilisce le priorità per l’attribuzione. Tiene conto:
+## Sezione 6: Attribuzione di un pancreas e di isole di Langerhans
 
-a.
+###### Art. 24[^14]
 
-del grado di urgenza di un trapianto entro i tre mesi successivi;
+<sup>1</sup>
 
-b.
+Il DFI stabilisce le priorità per l’attribuzione del pancreas e delle isole di Langerhans. Tiene conto:
 
-della possibilità di un trapianto parziale di fegato, in particolare per i pazienti
-giovani;
+- a. della compatibilità del gruppo sanguigno e della corrispondenza dell’età;
+- b. della compatibilità delle caratteristiche tissutali;
+- c. del fatto che determinati pazienti, a causa di un’immunizzazione, devono prevedere un tempo d’attesa molto lungo;
+- d. dell’efficacia del trapianto dal profilo medico;
+- e. del tempo d’attesa.
 
-c.
+<sup>2</sup> Il DFI può ponderare i criteri di cui al capoverso 1 attribuendo loro un punteggio
 
-del fatto che determinati pazienti, a causa del loro gruppo sanguigno, devono
-contare su un tempo d’attesa molto lungo;
+## Sezione 7: Attribuzione di un intestino tenue
 
-d.
+###### Art. 25 Urgenza medica
 
-del grado di corrispondenza dell’età tra donatore e ricevente.
+<sup>1</sup> L’intestino tenue è attribuito prioritariamente a un paziente che, senza un trapianto, è in imminente pericolo di morte.
 
-3 Il DFI può precisare i criteri di cui al capoverso 2 e ponderarli attribuendo loro un
+<sup>2</sup> Il DFI disciplina le condizioni che determinano un’urgenza medica.
 
-punteggio.
+###### Art. 26 Corrispondenza dell’età
 
-Sezione 5: Attribuzione di un rene
-Art. 20
+Se il donatore ha meno di 12 anni, l’intestino tenue è attribuito in primo luogo a un paziente di età inferiore a 12 anni fra le persone che hanno lo stesso grado di priorità.
 
-Urgenza medica
+# Capitolo 3: Procedura di attribuzione
 
-1 Il rene è attribuito prioritariamente a un paziente che, senza un trapianto, è in
+###### Art. 27 Notifica dei dati relativi ai donatori
 
-imminente pericolo di morte.
-2 Il DFI disciplina le condizioni che determinano un’urgenza medica.
+<sup>1</sup> Gli ospedali e i centri di trapianto notificano immediatamente al servizio nazionale di attribuzione il decesso di tutte le persone che adempiono le condizioni per un prelievo di organi.
 
-Art. 218
+<sup>2</sup> Allegano alla notifica tutti i dati relativi a questa persona che sono necessari per una decisione di attribuzione.
 
-Attribuzione in mancanza di urgenza medica
+<sup>3</sup>
 
-1 Il DFI stabilisce le priorità per l’attribuzione nei casi in cui non vi è un’urgenza
+Sono considerati necessari in particolare i seguenti dati:
 
-medica. Tiene conto:
-a.
-7
-8
+- a. cognome, nome, data di nascita e sesso del donatore;
+- b. gruppo sanguigno;
+- b<sup>bis</sup>.[^15] le caratteristiche tissutali;
+- c. altezza e peso;
+- d. il risultato dei test per rilevare la presenza di agenti patogeni;
+- e. informazioni relative all’anamnesi;
+- f. dati clinici.
 
-6
+<sup>4</sup> I medici e gli ospedali notificano al servizio nazionale di attribuzione l’identità di ogni persona che si è offerta di donare un organo, da viva, a una persona a lei sconosciuta.
 
-della compatibilità del gruppo sanguigno e della corrispondenza dell’età;
+<sup>5</sup> I centri di trapianto notificano al servizio nazionale di attribuzione, allegando i dati necessari secondo il capoverso 3, l’identità di ogni persona che si è offerta di donare un organo, da viva, a una persona a lei sconosciuta e che adempie le condizioni per un prelievo di organi.
 
-Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015
-(RU 2015 1253).
-Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4467).
+###### Art. 28 Selezione del ricevente
 
-O sull’attribuzione di organi
+<sup>1</sup> Il servizio nazionale di attribuzione stabilisce una graduatoria, per ordine di priorità, dei potenziali riceventi in funzione dei dati relativi ai donatori e ai pazienti iscritti nella lista d’attesa nonché sulla base dei criteri di attribuzione e delle priorità secondo gli articoli 9–26.
 
-810.212.4
+<sup>2</sup> Esso comunica a tutti i centri di trapianto con un programma di trapianti corrispondente l’identità di vari pazienti selezionati, la loro posizione nella graduatoria e i dati relativi ai donatori.
 
-b.
+<sup>3</sup>
 
-della compatibilità delle caratteristiche tissutali;
+I centri di trapianto notificano al servizio nazionale di attribuzione, entro un termine fissato da quest’ultimo:
 
-c.
+- a. le circostanze che rendono impossibile un trapianto nel caso di un paziente selezionato;
+- b. le circostanze mediche che possono rendere necessario attribuire l’organo a un altro paziente.
 
-del fatto che determinati pazienti, a causa di un’immunizzazione, devono
-contare su un tempo d’attesa molto lungo;
+<sup>4</sup> Il servizio nazionale di attribuzione in caso d’urgenza può rinunciare a consultare i centri di trapianto.
 
-d.
+###### Art. 29[^16] Trapianto parziale di fegato
 
-dell’efficacia del trapianto dal profilo medico;
+Se ha selezionato il paziente con il grado di priorità più alto e se l’età e il peso del donatore lasciano presumere che il fegato può essere diviso, il servizio nazionale di attribuzione intraprende immediatamente le verifiche necessarie con i centri di trapianto che entrano in considerazione.
 
-e.
+###### Art. 30 Attribuzione dell’organo
 
-del tempo d’attesa.
+Il servizio nazionale di attribuzione, in base alle notifiche dei centri di trapianto, attribuisce l’organo al paziente con il grado di priorità più alto. Rimane salvo l’articolo 32.
 
-2 Il DFI può ponderare i criteri di cui al capoverso 1 attribuendo loro un punteggio.
+###### Art. 31 Modifica dell’attribuzione
 
-Art. 22 e 239
+<sup>1</sup>
 
-Sezione 6: Attribuzione di un pancreas e di isole di Langerhans
-Art. 24
-1 I pazienti che necessitano il trapianto del pancreas o di un segmento del pancreas
+L’ospedale che effettua il prelievo o il centro di trapianto informa immediatamente il servizio nazionale di attribuzione se:
 
-hanno la priorità rispetto ai pazienti in attesa di un trapianto di isole di Langerhans.
-2 Se le possibilità di successo di un trapianto del pancreas sono fortemente ridotte a
+- a. l’organo non può essere trapiantato con ragionevoli possibilità di successo alla persona selezionata; o
+- b. il trapianto non ha potuto essere effettuato o non ha avuto successo.
 
-causa dell’età o del peso del donatore, il pancreas è attribuito in primo luogo a un
-paziente in attesa di un trapianto di isole di Langerhans.
-3 Il DFI stabilisce le priorità per l’attribuzione di isole di Langerhans ai pazienti in
-attesa di trapianto.
+<sup>2</sup> Se l’organo può essere trapiantato a un’altra persona, il servizio nazionale di attribuzione lo attribuisce al paziente con il grado di priorità più alto. In caso d’urgenza può rinunciare a consultare i centri di trapianto.
 
-Sezione 7: Attribuzione di un intestino tenue
-Art. 25
+###### Art. 32 Trapianto non effettuato per motivi imputabili al centro
 
-Urgenza medica
+<sup>1</sup> Se un centro di trapianto non è in grado di effettuare il trapianto o rifiuta di effettuarlo, il servizio nazionale di attribuzione accerta immediatamente se il trapianto può essere effettuato in un altro centro di trapianto.
 
-1 L’intestino tenue è attribuito prioritariamente a un paziente che, senza un trapianto,
+<sup>2</sup> Se non è possibile effettuare il trapianto in un altro centro, il servizio nazionale di attribuzione attribuisce l’organo al successivo paziente con la priorità più alta.
 
-è in imminente pericolo di morte.
-2 Il DFI disciplina le condizioni che determinano un’urgenza medica.
+###### Art. 33 Comunicazione e documentazione della decisione di attribuzione
 
-Art. 26
+<sup>1</sup> Il servizio nazionale di attribuzione comunica la propria decisione di attribuzione ai centri di trapianto consultati.
 
-Corrispondenza dell’età
+<sup>2</sup>
 
-Se il donatore ha meno di 12 anni, l’intestino tenue è attribuito in primo luogo a un
-paziente di età inferiore a 12 anni fra le persone che hanno lo stesso grado di priorità.
+Il servizio nazionale di attribuzione per ogni decisione allestisce una pratica, che contiene:
 
-9
+- a. i motivi, espressi in modo trasparente e comprensibile, che hanno indotto ad attribuire l’organo alla persona selezionata;
+- b. eventuali obiezioni dei centri di trapianto contro la decisione di attribuzione.
 
-Abrogati dal n. I dell’O del 10 set. 2008, con effetto dal 15 ott. 2008 (RU 2008 4467).
+###### Art. 34 Notifica da parte dei centri di trapianto
 
-7
+<sup>1</sup> I centri di trapianto notificano al servizio nazionale di attribuzione ogni trapianto di un organo attribuito.
 
-810.212.4
+<sup>2</sup> Se un trapianto non ha potuto essere effettuato o non ha avuto successo, il centro di trapianto ne comunica le ragioni al servizio nazionale di attribuzione.
 
-Medicina e dignità umana
+# Capitolo 3a:[^17] Swiss Organ Allocation System
 
-Capitolo 3: Procedura di attribuzione
-Art. 27
+###### Art. 34a Gestione e scopo
 
-Notifica dei dati relativi ai donatori
+<sup>1</sup> L’UFSP gestisce la banca dati Swiss Organ Allocation System (SOAS) e la mette a disposizione del servizio nazionale di attribuzione per l’adempimento dei suoi compiti.
 
-1 Gli ospedali e i centri di trapianto notificano immediatamente al servizio nazionale
+<sup>2</sup>
 
-di attribuzione il decesso di tutte le persone che adempiono le condizioni per un
-prelievo di organi.
-2 Allegano alla notifica tutti i dati relativi a questa persona che sono necessari per
+SOAS serve ad attribuire rapidamente gli organi e fornisce supporto al servizio nazionale di attribuzione nell’adempimento dei seguenti compiti:
 
-una decisione di attribuzione.
-3 Sono considerati necessari in particolare i seguenti dati:
+- a. la gestione della lista d’attesa;
+- b. l’elaborazione di un elenco di priorità dei potenziali riceventi;
+- c. l’attribuzione degli organi;
+- d. la tracciabilità di tutte le azioni e decisioni;
+- e. la valutazione delle regole di attribuzione;
+- f. l’organizzazione e il coordinamento delle attività legate all’attribuzione a livello nazionale;
+- g. la collaborazione con organismi di attribuzione esteri.
 
-a.
+<sup>3</sup>
 
-cognome, nome, data di nascita e sesso del donatore;
+SOAS serve inoltre:
 
-b.
+- a. all’attribuzione di reni secondo l’ordinanza del 18 ottobre 2017[^18] sul trapianto incrociato tra vivi;
+- b. all’allestimento di statistiche sull’attribuzione di organi e al controllo dell’esecuzione in questo settore;
+- c. alla vigilanza sulle attività nel settore delle donazioni da parte di persone viventi;
+- d. alla garanzia della qualità dei dati sui risultati dei trapianti;
+- e. alla ricerca nel settore della medicina dei trapianti (art. 34*m*).
 
-gruppo sanguigno;
+###### Art. 34b Contenuto di SOAS
 
-c.
+SOAS contiene i dati:
 
-altezza e peso;
+- a. sui donatori secondo l’articolo 27;
+- b. sulle persone iscritte nella lista d’attesa secondo l’articolo 7;
+- c. generati durante la procedura di attribuzione dai servizi coinvolti in vista di una decisione di attribuzione;
+- d. sulle persone ammesse al programma nazionale di trapianto incrociato tra vivi;
+- e. sulla donazione di organi da parte di persone viventi secondo l’articolo 15*a* dell’ordinanza del 16 marzo 2007[^19] sui trapianti.
 
-d.
+###### Art. 34c Compiti dell’UFSP
 
-il risultato dei test per rilevare la presenza di agenti patogeni;
+<sup>1</sup> In qualità di detentore della banca dati, l’UFSP è responsabile di SOAS. Risponde della sicurezza di SOAS e della legittimità del trattamento dei dati personali.
 
-e.
+<sup>2</sup>
 
-informazioni relative all’anamnesi;
+Ha i seguenti compiti:
 
-f.
+- a. garantisce la programmazione, la gestione e l’ulteriore sviluppo di SOAS;
+- b. assegna i diritti di accesso e controlla gli accessi da parte degli utenti;
+- c. elabora le basi necessarie per l’attuazione delle direttive in materia di sicurezza TIC nell’Amministrazione federale e documenta e verifica l’attuazione e l’efficacia delle misure di sicurezza;
+- d. fornisce supporto al servizio nazionale di attribuzione nella risoluzione di problemi di applicazione;
+- e. allestisce statistiche riguardanti la donazione, l’attribuzione e il trapianto di organi;
+- f. verifica periodicamente se le decisioni di attribuzione sono conformi alle prescrizioni legali.
 
-dati clinici.
+###### Art. 34d Compiti del servizio nazionale di attribuzione
 
-4 I medici e gli ospedali notificano al servizio nazionale di attribuzione l’identità di
+Il servizio nazionale di attribuzione ha i seguenti compiti:
 
-ogni persona che si è offerta di donare un organo, da viva, a una persona a lei sconosciuta.
-5 I centri di trapianto notificano al servizio nazionale di attribuzione, allegando i dati
+- a. fornisce supporto agli utenti nella risoluzione di problemi di applicazione;
+- b. attua le misure previste dal piano di sicurezza;
+- c. allestisce statistiche riguardanti la donazione, l’attribuzione e il trapianto di organi.
 
-necessari secondo il capoverso 3, l’identità di ogni persona che si è offerta di donare
-un organo, da viva, a una persona a lei sconosciuta e che adempie le condizioni per
-un prelievo di organi.
-Art. 28
+###### Art. 34e Registrazione dei dati
 
-Selezione del ricevente
+<sup>1</sup>
 
-1 Il nazionale di attribuzione stabilisce una graduatoria, per ordine di priorità, dei
+Per adempiere i loro compiti, i servizi qui appresso registrano online in SOAS i seguenti dati:
 
-potenziali riceventi in funzione dei dati relativi ai donatori e ai pazienti iscritti nella
-lista d’attesa nonché sulla base dei criteri di attribuzione e delle priorità secondo gli
-articoli 9–26.
-2 Esso comunica a tutti i centri di trapianto con un programma di trapianti corrispon-
+- a.
+  i centri di trapianto:
+  - 1. i dati dei riceventi da essi assistiti,
+  - 2. i dati dei donatori assistiti da tali centri o da un ospedale,
+  - 3. l’indicazione se a un donatore di organi sono stati prelevati anche tessuti o cellule per il trapianto, specificando di quali tessuti o cellule si tratta e a chi sono stati inviati,
+  - 4. i dati secondo l’articolo 27 capoverso 2 dell’ordinanza del 18 ottobre 2017[^20] sul trapianto incrociato tra vivi,
+  - 5. i dati generati durante la procedura di attribuzione, e
+  - 6. i dati sulla donazione di organi da parte di persone viventi secondo l’articolo 15*a*dell’ordinanza del 16 marzo 2007[^21] sui trapianti;
+- b. gli ospedali: i dati dei donatori da essi assistiti;
+- c.
+  il servizio nazionale di attribuzione:
+  - 1. il risultato della verifica dell’idoneità del donatore,
+  - 2. i dati del donatore in caso di offerta di organi provenienti dall’estero,
+  - 3. i dati generati durante la procedura di attribuzione, e
+  - 4. l’indicazione del donatore e del ricevente di un rene nel quadro del programma nazionale di trapianto incrociato tra vivi;
+- d. il laboratorio HLA nazionale: il risultato della verifica della determinazione delle caratteristiche tissutali del ricevente.
 
-dente l’identità di vari pazienti selezionati, la loro posizione nella graduatoria e i dati
-relativi ai donatori.
-3 I centri di trapianto notificano al servizio nazionale di attribuzione, entro un ter-
+<sup>2</sup> Il servizio nazionale di attribuzione verifica la completezza dei dati registrati dai centri di trapianto e dagli ospedali. D’intesa con i centri di trapianto e con gli ospedali completa i dati mancanti o corregge quelli errati.
 
-mine fissato da quest’ultimo:
-a.
+###### Art. 34f Consultazione dei dati
 
-le circostanze che rendono impossibile un trapianto nel caso di un paziente
-selezionato;
+Per adempiere i loro compiti, i servizi qui appresso possono consultare online in SOAS i seguenti dati:
 
-b.
+- a. i centri di trapianto: i dati dei donatori e dei riceventi da loro registrati in SOAS e, se è in corso una procedura di attribuzione, anche i dati dei donatori di altri centri di trapianto e degli ospedali;
+- b. gli ospedali: i dati dei donatori da essi assistiti;
+- c. il servizio nazionale di attribuzione: tutti i dati;
+- d. il laboratorio HLA nazionale: i dati concernenti le caratteristiche tissutali di tutti i riceventi;
+- e. l’UFSP: tutti i dati fatta eccezione per il cognome e il nome dei donatori e dei riceventi.
 
-le circostanze mediche che possono rendere necessario attribuire l’organo a
-un altro paziente.
+###### Art. 34g Persone autorizzate all’accesso
 
-4 Il servizio nazionale di attribuzione in caso d’urgenza può rinunciare a consultare i
+Hanno accesso online ai dati contenuti in SOAS:
 
-centri di trapianto.
+- a.
+  presso il servizio nazionale di attribuzione:
+  - 1. i coordinatori nazionali,
+  - 2. il direttore,
+  - 3. la persona responsabile della gestione della qualità,
+  - 4. i consulenti medici,
+  - 5. i collaboratori scientifici;
+- b.
+  presso i centri di trapianto:
+  - 1. le persone responsabili del coordinamento a livello locale,
+  - 2. i medici che effettuano i trapianti,
+  - 3. gli specialisti dei laboratori HLA locali,
+  - 4. gli esperti medici,
+  - 5. le persone responsabili della notifica di dati sulla donazione di organi da parte di persone viventi;
+- c. presso gli ospedali: le persone responsabili del coordinamento a livello locale;
+- d. presso l’UFSP: i collaboratori della Sezione trapianti e medicina della procreazione responsabili di SOAS;
+- e. presso il laboratorio HLA nazionale: i collaboratori scientifici.
 
-8
+###### Art. 34h Comunicazione di dati
 
-O sull’attribuzione di organi
+Il servizio nazionale di attribuzione può, in caso di offerta di organi all’estero, comunicare in forma pseudonimizzata dati contenuti in SOAS ai seguenti enti:
 
-Art. 29
+- a. gli organismi di attribuzione esteri;
+- b. la piattaforma europea FOEDUS-EOEO per lo scambio di organi in Europa.
 
-810.212.4
+###### Art. 34i Sicurezza dei dati e verbalizzazione
 
-Trapianto parziale di fegato
+<sup>1</sup> Per garantire la sicurezza dei dati si applicano gli articoli 20 e 21 dell’ordinanza del 14 giugno 1993[^22] relativa alla legge federale sulla protezione dei dati e le disposizioni in materia di sicurezza TIC dell’ordinanza del 9 dicembre 2011[^23] sull’informatica nell’Amministrazione federale.
 
-1 Se ha selezionato il paziente con il grado di priorità più alto e se l’età e il peso del
+<sup>2</sup> Gli accessi a SOAS sono verbalizzati.
 
-donatore lasciano presumere che il fegato può essere diviso, il servizio nazionale di
-attribuzione intraprende immediatamente le verifiche necessarie con i centri di
-trapianto che entrano in considerazione.
-2 Il fegato può essere diviso se:
+###### Art. 34j Periodo di conservazione dei dati
 
-a.
+Fatta eccezione per i dati di cui all’articolo 15*a* dell’ordinanza del 16 marzo 2007[^24] sui trapianti, i dati contenuti in SOAS sono conservati per dieci anni.
 
-la divisione non compromette oltremisura il successo del trapianto;
+###### Art. 34k Diritto d’accesso e di rettifica
 
-b.
+Le domande di accesso ai dati personali e di rettifica devono essere indirizzate all’UFSP.
 
-il paziente corrispondente al grado di priorità più alto vi consente.
+###### Art. 34l Interfacce con altre banche dati
 
-3 Se non può essere selezionato un ricevente per la seconda parte del fegato, al
+<sup>1</sup> Il servizio nazionale di attribuzione può trattare, in forma pseudonimizzata, i dati registrati in SOAS a scopo di analisi o per l’organizzazione e il coordinamento a livello nazionale delle attività legate all’attribuzione.
 
-paziente corrispondente al grado di priorità più alto viene attribuito il fegato intero.
-Art. 30
+<sup>2</sup> Ai fini dell’attribuzione di reni secondo l’ordinanza del 18 ottobre 2017[^25] sul trapianto incrociato tra vivi, il servizio nazionale di attribuzione trasferisce nella banca dati Swiss Kidney Paired Donation System i dati delle persone ammesse al programma e già registrate in SOAS.
 
-Attribuzione dell’organo
+###### Art. 34m Trattamento dei dati per scopi di ricerca
 
-Il servizio nazionale di attribuzione, in base alle notifiche dei centri di trapianto,
-attribuisce l’organo al paziente con il grado di priorità più alto. Rimane salvo l’articolo 32.
-Art. 31
+<sup>1</sup> L’UFSP può trattare per scopi di ricerca i dati personali registrati in SOAS o, su richiesta, comunicarli a terzi. Può collegare tali dati, come pure i dati ottenuti da terzi, con i dati già esistenti. Si applicano le disposizioni della legge del 30 settembre 2011[^26] sulla ricerca umana.
 
-Modifica dell’attribuzione
+<sup>2</sup>
 
-1 L’ospedale che effettua il prelievo o il centro di trapianto informa immediatamente
+L’UFSP mette a disposizione i dati personali in forma anonimizzata, salvo che il richiedente:
 
-il servizio nazionale di attribuzione se:
-a.
+- a. attesti che la persona interessata ha acconsentito alla comunicazione dei dati che la riguardano; o
+- b. sia in possesso di un’autorizzazione della commissione d’etica competente secondo l’articolo 45 della legge sulla ricerca umana.
 
-l’organo non può essere trapiantato con ragionevoli possibilità di successo
-alla persona selezionata; o
+# Capitolo 4: Scambio internazionale di organi
 
-b.
+###### Art. 35 Offerte di organi all’estero
 
-il trapianto non ha potuto essere effettuato o non ha avuto successo.
+Se un organo non ha trovato un ricevente in Svizzera, il servizio nazionale di attribuzione lo offre a organismi di attribuzione esteri comunicando i dati del donatore in forma anonimizzata conformemente all’articolo 27 capoverso 3.
 
-2 Se l’organo può essere trapiantato a un’altra persona, il servizio nazionale di attri-
+###### Art. 36[^27] Offerte di organi provenienti dall’estero
 
-buzione lo attribuisce al paziente con il grado di priorità più alto. In caso d’urgenza
-può rinunciare a consultare i centri di trapianto.
-Art. 32
+<sup>1</sup>
 
-Trapianto non effettuato per motivi imputabili al centro
+Il servizio nazionale di attribuzione può accettare un’offerta relativa a un organo proveniente dall’estero soltanto se:
 
-1 Se un centro di trapianto non è in grado di effettuare il trapianto o rifiuta di effet-
+- a. la qualità, la sicurezza e la rintracciabilità dell’organo sono garantite;
+- b. il prelievo dell’organo è avvenuto in condizioni paragonabili a quelle applicate in Svizzera; e
+- c. l’organo è stato donato gratuitamente e non è stato oggetto di compravendita.
 
-tuarlo, il servizio nazionale di attribuzione accerta immediatamente se il trapianto
-può essere effettuato in un altro centro di trapianto.
-2 Se non è possibile effettuare il trapianto in un altro centro, il servizio nazionale di
+<sup>2</sup> Se nel quadro di un accordo relativo allo scambio internazionale di organi viene offerto un fegato per un determinato paziente con urgenza medica secondo l’articolo 18 e non vi sono circostanze che rendono impossibile un trapianto (art. 28 cpv. 3 lett. a), il servizio nazionale di attribuzione attribuisce il fegato a tale paziente. La procedura di cui agli articoli 28 capoversi 1 e 2, 30, 31 capoverso 2 e 32 capoverso 2 non si applica.
 
-attribuzione attribuisce l’organo al successivo paziente con la priorità più alta.
-Art. 33
+###### Art. 37 Accordi relativi allo scambio internazionale di organi
 
-Comunicazione e documentazione della decisione di attribuzione
+<sup>1</sup> Il servizio nazionale di attribuzione può concludere accordi sullo scambio di organi con organismi di attribuzione esteri per gli organi per i quali in Svizzera non è possibile selezionare un ricevente.
 
-1 Il servizio nazionale di attribuzione comunica la propria decisione di attribuzione
+<sup>2</sup> Per i pazienti di cui all’articolo 18 capoverso 2 della legge dell’8 ottobre 2004 sui trapianti, gli accordi secondo il capoverso 1 possono essere conclusi per tutti gli organi per i quali in Svizzera non è possibile selezionare un ricevente con un grado di priorità uguale o superiore a quello del ricevente estero.[^28]
 
-ai centri di trapianto consultati.
+<sup>3</sup> L’Ufficio federale della sanità pubblica approva questi accordi se è garantito che lo scambio di organi avviene secondo le condizioni dell’articolo 36.
 
-9
+# Capitolo 5: Delega di compiti e protezione dei dati
 
-810.212.4
+###### Art. 38 Delega di compiti a Swisstransplant
 
-Medicina e dignità umana
+<sup>1</sup> I compiti del servizio nazionale di attribuzione sono delegati alla Fondazione nazionale svizzera per il dono e il trapianto di organi (Swisstransplant).
 
-2 Il servizio nazionale di attribuzione per ogni decisione allestisce una pratica, che
+<sup>2</sup> A tale scopo, l’Ufficio federale della sanità pubblica conclude con Swisstransplant una convenzione, che disciplina in particolare la rimunerazione, da parte della Confederazione, dei compiti delegati.
 
-contiene:
-a.
+###### Art. 39 Protezione dei dati
 
-i motivi, espressi in modo trasparente e comprensibile, che hanno indotto ad
-attribuire l’organo alla persona selezionata;
+Il trattamento dei dati personali e la sicurezza dei dati si conformano agli articoli 48 e 49 dell’ordinanza del 16 marzo 2007[^29] sui trapianti.
 
-b.
+# Capitolo 6: Entrata in vigore
 
-eventuali obiezioni dei centri di trapianto contro la decisione di attribuzione.
+###### Art. 40
 
-Art. 34
-
-Notifica da parte dei centri di trapianto
-
-1 I centri di trapianto notificano al servizio nazionale di attribuzione ogni trapianto di
-
-un organo attribuito.
-2 Se un trapianto non ha potuto essere effettuato o non ha avuto successo, il centro di
-
-trapianto ne comunica le ragioni al servizio nazionale di attribuzione.
-
-Capitolo 4: Scambio internazionale di organi
-Art. 35
-
-Offerte di organi all’estero
-
-Se un organo non ha trovato un ricevente in Svizzera, il servizio nazionale di attribuzione lo offre a organismi di attribuzione esteri comunicando i dati del donatore in
-forma anonimizzata conformemente all’articolo 27 capoverso 3.
-Art. 36
-
-Offerte di organi provenienti dall’estero
-
-Il servizio nazionale di attribuzione può accettare un’offerta relativa a un organo
-proveniente dall’estero soltanto se:
-a.
-
-la qualità, la sicurezza e la rintracciabilità dell’organo sono garantite;
-
-b.
-
-il prelievo dell’organo è avvenuto in condizioni paragonabili a quelle applicate in Svizzera;
-
-c.
-
-l’organo è stato donato gratuitamente e non è stato oggetto di compravendita.
-
-Art. 37
-
-Accordi relativi allo scambio internazionale di organi
-
-1 Il servizio nazionale di attribuzione può concludere accordi sullo scambio di organi
-
-con organismi di attribuzione esteri per gli organi per i quali in Svizzera non è
-possibile selezionare un ricevente.
-2 Per i pazienti di cui all’articolo 18 capoverso 2 della legge dell’8 ottobre 2004 sui
-
-trapianti, gli accordi secondo il capoverso 1 possono essere conclusi per tutti gli
-organi per i quali in Svizzera non è possibile selezionare un ricevente con un grado
-di priorità uguale o superiore a quello del ricevente estero.10
-
-10
-
-10
-
-Nuovo testo giusta il n. I 2 dell’O del 23 mar. 2016 concernente l’esecuzione della
-legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
-
-O sull’attribuzione di organi
-
-810.212.4
-
-3 L’Ufficio federale della sanità pubblica approva questi accordi se è garantito che lo
-
-scambio di organi avviene secondo le condizioni dell’articolo 36.
-
-Capitolo 5: Delega di compiti e protezione dei dati
-Art. 38
-
-Delega di compiti a Swisstransplant
-
-1I
-
-compiti del servizio nazionale di attribuzione sono delegati alla Fondazione
-nazionale svizzera per il dono e il trapianto di organi (Swisstransplant).
-
-2 A tale scopo, l’Ufficio federale della sanità pubblica conclude con Swisstransplant
-
-una convenzione, che disciplina in particolare la rimunerazione, da parte della Confederazione, dei compiti delegati.
-Art. 39
-
-Protezione dei dati
-
-Il trattamento dei dati personali e la sicurezza dei dati si conformano agli articoli 48
-e 49 dell’ordinanza del 16 marzo 200711 sui trapianti.
-
-Capitolo 6: Entrata in vigore
-Art. 40
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-11
-
-RS 810.211
-
-11
-
-810.212.4
-
-12
-
-Medicina e dignità umana
+[^1]: RS 810.21
+[^2]: Introdotto dal n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4467).
+[^3]: Nuovo testo giusta il n. I 2 dell’O del 23 mar. 2016 concernente l’esecuzione della legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
+[^4]: RS 832.102
+[^5]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 15 nov. 2017 (RU 2017 5663).
+[^6]: RS 810.211
+[^7]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5663).
+[^8]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5663).
+[^9]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5663).
+[^10]: Introdotto dal n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4467).
+[^11]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1253).
+[^12]: Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4467).
+[^13]: Abrogati dal n. I dell’O del 10 set. 2008, con effetto dal 15 ott. 2008 (RU 2008 4467).
+[^14]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5663).
+[^15]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5663).
+[^16]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5663).
+[^17]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5663).
+[^18]: RS 810.212.3
+[^19]: RS 810.211
+[^20]: RS 810.212.3
+[^21]: RS 810.211
+[^22]: RS 235.11
+[^23]: RS 172.010.58
+[^24]: RS 810.211
+[^25]: RS 810.212.3
+[^26]: RS 810.30
+[^27]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5663).
+[^28]: Nuovo testo giusta il n. I 2 dell’O del 23 mar. 2016 concernente l’esecuzione della legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
+[^29]: RS 810.211
