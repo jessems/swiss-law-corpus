@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 132.100"
 title: "Ordnung der politischen Rechte in der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2015-06-08"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20132.100/versions/3467/show_as_json"
+version: "2017-11-16"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20132.100/versions/4447/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4837"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 132.100
 
 Ordnung der politischen Rechte in der Einwohnergemeinde Riehen
 
-Vom 24. April 1996 (Stand 8. Juni 2015)
+Vom 24. April 1996 (Stand 16. November 2017)
 
 Der Einwohnerrat der Einwohnergemeinde Riehen
 
@@ -442,6 +442,8 @@ erlässt, auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetz
 
 <sup>6</sup> Die Gemeindeverwaltung teilt die Streichung von Kandidaten und Kandidatinnen den Vertretern und Vertreterinnen der davon betroffenen Wahlvorschläge mit und setzt ihnen eine Frist von drei Tagen, um allfällige Ersatzvorschläge einzureichen.
 
+<sup>7</sup> Parteien oder Gruppierungen, welche bei der Wahl für die laufende Amtsdauer im Einwohnerrat mindestens einen Sitz erzielten, werden von der Unterzeichnungspflicht gemäss Abs. 1 befreit. Auf dem Wahlvorschlag haben zwei in Riehen stimmberechtigte Personen zu unterzeichnen, die den Wahlvorschlag gegenüber den Behörden vertreten. \*
+
 ###### § 56 Listen
 
 <sup>1</sup> Die so entstandenen definitiven Wahlvorschläge heissen Listen und können nicht mehr geändert werden.
@@ -527,6 +529,8 @@ erlässt, auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetz
 <sup>3</sup> Wahlvorschläge für den ersten Wahlgang sind dem Gemeinderat auf dem amtlichen Formular einzureichen. Sie müssen spätestens am achtletzten Montag vor dem Wahlsonntag, Schalterschluss, im Besitz der Gemeindeverwaltung sein.
 
 <sup>4</sup> Der gleiche Name darf nur einmal auf dem Wahlvorschlag stehen. Im ganzen darf der Wahlvorschlag nicht mehr Namen enthalten, als Personen zu wählen sind.
+
+<sup>5</sup> Parteien oder Gruppierungen, welche bei der Wahl für die laufende Amtsdauer im Gemeinderat einen Sitz erzielten, werden von der Unterzeichnungspflicht gemäss Abs. 1 befreit. Das gleiche gilt für bisherige Mandatsträger, welche keiner Partei oder Gruppierung angehören. Auf dem Wahlvorschlag haben zwei in Riehen stimmberechtigte Personen zu unterzeichnen, die den Wahlvorschlag gegenüber den Behörden vertreten. \*
 
 ###### § 65 Veröffentlichung, Zustellung
 
@@ -696,6 +700,8 @@ KB 06.07.1996
 | 29.04.2015 | 08.06.2015 | § 66 Abs. 3 | eingefügt | KB 09.05.2015 |
 | 29.04.2015 | 08.06.2015 | § 78 Abs. 1 | geändert | KB 09.05.2015 |
 | 29.04.2015 | 08.06.2015 | § 78 Abs. 2 | geändert | KB 09.05.2015 |
+| 27.09.2017 | 16.11.2017 | § 55 Abs. 7 | eingefügt | KB 07.10.2017 |
+| 27.09.2017 | 16.11.2017 | § 64 Abs. 5 | eingefügt | KB 07.10.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -720,6 +726,8 @@ KB 06.07.1996
 | § 32 | 24.09.2003 | 31.10.2003 | totalrevidiert | - |
 | § 37 | 24.09.2003 | 31.10.2003 | totalrevidiert | - |
 | § 38 | 24.09.2003 | 31.10.2003 | totalrevidiert | - |
+| § 55 Abs. 7 | 27.09.2017 | 16.11.2017 | eingefügt | KB 07.10.2017 |
+| § 64 Abs. 5 | 27.09.2017 | 16.11.2017 | eingefügt | KB 07.10.2017 |
 | § 65 Abs. 1 | 29.04.2015 | 08.06.2015 | geändert | KB 09.05.2015 |
 | § 65 Abs. 2 | 29.04.2015 | 08.06.2015 | eingefügt | KB 09.05.2015 |
 | § 65a | 29.04.2015 | 08.06.2015 | eingefügt | KB 09.05.2015 |
