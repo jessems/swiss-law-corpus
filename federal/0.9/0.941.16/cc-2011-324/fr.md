@@ -4,8 +4,8 @@ sr: "0.941.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/324"
 title: "Nouveaux accords d'emprunt du Fonds monétaire international du 12 avril 2010 (avec annexes)"
 lang: "fr"
-version: "2011-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/324/20110311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-324-20110311-fr-pdf-a.pdf"
+version: "2017-11-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/324/20171117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-324-20171117-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,19 +20,19 @@ Approuvés par l’Assemblée fédérale le 1er mars 20112
 Adhésion de la Suisse notifiée le 10 mars 2011
 Entrés en vigueur pour la Suisse le 11 mars 2011
 
-(Etat le 11 mars 2011)
+(Etat le 17 novembre 2017)
 
 Préambule
-En vue de permettre au Fonds monétaire international (le Fonds) de remplir plus
-efficacement son rôle dans le système monétaire international, un certain nombre de
-pays dotés d’une capacité financière suffisante pour soutenir le système monétaire
-international ont convenu de fournir des ressources au Fonds à concurrence de
-montants déterminés selon les modalités prévues par la présente décision. Le Fonds
-étant une institution fondée sur des quotes-parts, les accords de crédit mis à disposition selon les modalités prévues par la présente décision ne seront tirés qu’au cas
-où des quotes-parts de ressources doivent être complétées pour prévenir ou pallier
-une détérioration du système monétaire international. Afin de donner suite à ces
-intentions, les modalités suivantes sont adoptées en vertu de l’art. VII, section 1(i),
-des statuts du Fonds3.
+En vue de permettre au Fonds monétaire international (le Fonds, FMI) de remplir
+plus efficacement son rôle dans le système monétaire international, un certain
+nombre de pays dotés d’une capacité financière suffisante pour soutenir le système
+monétaire international ont convenu de fournir des ressources au Fonds à concurrence de montants déterminés selon les modalités prévues par la présente décision.
+Le Fonds étant une institution fondée sur des quotes-parts, les accords de crédit mis
+à disposition selon les modalités prévues par la présente décision ne seront tirés
+qu’au cas où des quotes-parts de ressources doivent être complétées pour prévenir
+ou pallier une détérioration du système monétaire international. Afin de donner suite
+à ces intentions, les modalités suivantes sont adoptées en vertu de l’art. VII, section
+1(i), des statuts du Fonds3.
 Art. 1
 
 Définitions
@@ -58,7 +58,6 @@ d’effectuer un transfert au compte du Fonds en vertu de son accord de crédit;
 
 vi) «accord de crédit»: l’engagement de mettre des ressources à la disposition
 du Fonds selon les modalités prévues par la présente décision;
-
 RO 2011 2307; FF 2010 5541
 1
 Traduction du texte original anglais, dans la version décidée par le Conseil
@@ -72,10 +71,10 @@ RS 0.979.1
 
 0.941.16
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux
 
-vii) «monnaie effectivement convertible»: une monnaie incluse aux fins des
-transferts dans le plan trimestriel des transactions financières du Fonds;
+vii)4 «monnaie effectivement convertible»: une monnaie incluse aux fins des
+transferts dans le plan des transactions financières du Fonds;
 viii) «tireur»: l’Etat membre qui achète la monnaie empruntée au Compte Général du Fonds;
 ix) «endettement du Fonds»: le montant que le Fonds est tenu de rembourser au
 titre d’un accord de crédit;
@@ -94,7 +93,9 @@ est considérée comme un organisme officiel de l’Etat membre dont les territo
 comprennent Hong Kong, étant entendu que:
 i)
 
-les prêts consentis par l’AMHK et les paiements du Fonds à l’AMHK au titre de la présente décision s’effectuent en monnaie des Etats-Unis d’Amérique, à moins que le Fonds et l’AMHK ne conviennent d’une monnaie émise par un autre Etat membre;
+les prêts consentis par l’AMHK et les paiements du Fonds à l’AMHK au
+titre de la présente décision s’effectuent en monnaie des Etats-Unis d’Amérique, à moins que le Fonds et l’AMHK ne conviennent d’une monnaie
+émise par un autre Etat membre;
 
 ii)
 
@@ -118,16 +119,22 @@ Accords de crédit
 
 a) Tout Etat membre ou institution qui adhère à la présente décision s’engage à
 mettre des ressources à la disposition du Fonds selon les modalités de la présente
+4
+
+2
+
+Nouvelle teneur selon les D du Conseil d’asministration du FMI no 15014-(11/110) du
+16 nov. 2011 et no 16079-(16/99) du 4 nov. 2016, en vigueur pour la Suisse depuis le
+17 nov. 2017 (RO 2017 5031).
+
+FMI. Nouveaux Ac. d’emprunt
+
+0.941.16
+
 décision, à concurrence du montant en droits de tirage spéciaux stipulé à l’Annexe I
 de la présente décision (Annexe I), laquelle pourra être amendée périodiquement
 afin d’intégrer les modification des accords de crédit intervenues suite à la mise en
 œuvre des art. 3 b), 4, 15 b), 16, 17 et 19 b).
-2
-
-Nouveaux accords d’emprunt du Fonds monétaire international
-
-0.941.16
-
 b) A l’exception des cas prévus à l’art.1 b) i) et sauf convention contraire avec le
 Fonds, les ressources mises à la disposition du Fonds en vertu de la présente décision sont versées dans la monnaie du participant. Les dispositions convenues en
 vertu du présent article en vue de l’utilisation de la monnaie d’un autre Etat membre
@@ -158,9 +165,7 @@ c) Un Etat membre ou une institution adhère à la présente décision en dépos
 auprès du Fonds un instrument spécifiant que cette adhésion est conforme à sa
 législation et que toutes les mesures nécessaires ont été prises pour être à même de
 satisfaire aux modalités de la présente décision. Lorsque l’instrument est déposé,
-l’Etat membre ou l’institution devient participant à compter de la date du dépôt ou
-de la date d’entrée en vigueur des amendements à la présente décision conformément à la décision du Conseil d’administration no 14577-(10/35) du 12 avril 2010, si
-celle-ci est postérieure.
+l’Etat membre ou l’institution devient participant à compter de la date du dépôt.5
 Art. 4
 
 Modification des montants des accords de crédit
@@ -168,17 +173,23 @@ Modification des montants des accords de crédit
 a) Lorsqu’un Etat membre ou une institution est autorisé à adhérer à la présente
 décision en vertu de l’art. 3 b), le Fonds peut augmenter le montant total des accords
 de crédit avec le consentement de participants dont les accords de crédit représentent
+5
+
+Nouvelle teneur selon les D du Conseil d’asministration du FMI no 15014-(11/110) du
+16 nov. 2011 et no 16079-(16/99) du 4 nov. 2016, en vigueur pour la Suisse depuis le
+17 nov. 2017 (RO 2017 5031).
+
+3
+
+0.941.16
+
+Monnaie. Poids et mesures. Métaux précieux
+
 85 % du total; l’augmentation ne doit pas être supérieure au montant de l’accord de
 crédit du nouveau participant.
 b) Le montant des accords de crédit individuels des participants peut être revu
 périodiquement, à la lumière de l’évolution des circonstances, et modifié avec le
 consentement du Fonds et de participants dont les accords de crédit représentent
-3
-
-0.941.16
-
-Commerce
-
 85 % du total, y compris du participant dont l’accord de crédit est modifié. La présente disposition ne peut être amendée qu’avec le consentement de tous les participants.
 Art. 5
 
@@ -218,35 +229,39 @@ l’art. 5 a), la question est soumise à un vote. Une décision favorable exige
 c) Un participant n’est pas admis à voter si, en raison de la situation actuelle et
 prévisible de la balance des paiements et des réserves de l’Etat membre, au moment
 de la décision relative à la proposition d’ouverture d’une période d’activation la
+
+4
+
+FMI. Nouveaux Ac. d’emprunt
+
+0.941.16
+
 monnaie de l’Etat membre n’est pas incluse aux fins des transferts dans le plan des
 transactions financières.
 d) Une période d’activation ne prend effet que si elle est acceptée par les participants conformément aux dispositions de l’art. 5 b) et est ensuite approuvée par le
 Conseil d’administration.
-
-4
-
-Nouveaux accords d’emprunt du Fonds monétaire international
-
 Art. 6
-
-0.941.16
 
 Plans de mobilisation de ressources et appels de fonds
 
 a) Pour financer des achats fermes pendant une période d’activation et des engagements au titre des accords approuvés pendant une période d’activation, des appels de
 fonds au titre des accords de crédit des participants peuvent être lancés sur la base de
-plans de mobilisation de ressources approuvés par le Conseil d’administration, en
-principe trimestriellement, conjointement au plan trimestriel des transactions financières du Compte général. Ces plans de mobilisation de ressources précisent le
-montant maximum des appels de fonds possibles, pour chaque participant, pendant
-la période visée. Le Conseil d’administration peut modifier en tout temps les montants maximum et les périodes d’appels de fonds de ces plans. Dans un plan de
-mobilisation de ressources, les montants maximum attribués aux participants sont
-normalement répartis de façon à ce que les engagements des participants soient
-proportionnels à leurs accords de crédit.
-(b) Un participant n’est pas inclus dans le plan de mobilisation de ressources si, en
+plans de mobilisation de ressources approuvés par le Conseil d’administration,
+conjointement au plan des transactions financières du Compte général, en principe
+trimestriellement en période d’activation des Nouveaux accords d’emprunt et pour
+une période allant jusqu’à six mois lorsque les Nouveaux accords d’emprunt ne sont
+pas activés. Ces plans de mobilisation de ressources précisent le montant maximum
+des appels de fonds possibles, pour chaque participant, pendant la période visée. Le
+Conseil d’administration peut modifier en tout temps les montants maximum et les
+périodes d’appels de fonds de ces plans. Dans un plan de mobilisation de ressources,
+les montants maximum attribués aux participants sont normalement répartis de façon
+à ce que les engagements des participants soient proportionnels à leurs accords de
+crédit.6
+b) Un participant n’est pas inclus dans le plan de mobilisation de ressources si, en
 raison de la situation actuelle et prévisible de sa balance des paiements et de ses
 réserves, l’Etat membre ne figure pas, et le Directeur général ne propose pas de le
 faire figurer, sur la liste des pays dont la monnaie est incluse aux fins des transferts
-dans le plan trimestriel des transactions financières.
+dans le plan des transactions financières.7
 (c) Le Directeur général propose des appels de fonds aux participants durant la
 période du plan de mobilisation de ressources en tenant dûment compte de l’objectif
 fixé à l’art. 6 a), à savoir que les engagements des participants soient proportionnels
@@ -256,7 +271,24 @@ monnaie de l’Etat membre n’est pas utilisée dans les transferts du plan de 
 de l’Etat membre.
 (d) Lorsque le Fonds lance un appel de fonds conformément au présent article, le
 participant doit effectuer promptement le transfert correspondant à l’appel.
+
+6
+
+7
+
+Nouvelle teneur selon les D du Conseil d’asministration du FMI no 15014-(11/110) du
+16 nov. 2011 et no 16079-(16/99) du 4 nov. 2016, en vigueur pour la Suisse depuis le
+17 nov. 2017 (RO 2017 5031).
+Nouvelle teneur selon les D du Conseil d’asministration du FMI no 15014-(11/110) du
+16 nov. 2011 et no 16079-(16/99) du 4 nov. 2016, en vigueur pour la Suisse depuis le
+17 nov. 2017 (RO 2017 5031).
+
+5
+
+0.941.16
 Art. 7
+
+Monnaie. Poids et mesures. Métaux précieux
 
 Procédures relatives aux appels de fonds spéciaux
 
@@ -266,18 +298,11 @@ des participants soient proportionnels à leurs accords de crédit. Ces appels d
 ne peuvent pas être adressés à un participant si, en raison de la situation actuelle et
 prévisible de sa balance des paiements et de ses réserves, l’Etat membre ne figure
 pas, et le Directeur général ne propose pas de le faire figurer, sur la liste des pays
-dont la monnaie est incluse aux fins des transferts dans le plan trimestriel des transactions financières ou, lorsque l’Etat membre figure dans le plan de transactions
-financières, si, au moment de l’appel, la monnaie de l’Etat membre n’est pas utilisée
-dans les transferts du plan en raison de la situation de la balance des paiements et
-des réserves de l’Etat membre. Les appels de fonds lancés conformément au présent
-paragraphe ne sont pas soumis aux règles de procédure stipulées aux art. 5 et 6.
-
-5
-
-0.941.16
-
-Commerce
-
+dont la monnaie est incluse aux fins des transferts dans le plan des transactions
+financières ou, lorsque l’Etat membre figure dans le plan de transactions financières,
+si, au moment de l’appel, la monnaie de l’Etat membre n’est pas utilisée dans les
+transferts du plan en raison de la situation de la balance des paiements et des réserves de l’Etat membre. Les appels de fonds lancés conformément au présent
+paragraphe ne sont pas soumis aux règles de procédure stipulées aux art. 5 et 6.8
 b) Des appels de fonds au sens de l’art. 23 peuvent être lancés en tout temps et ne
 sont pas soumis aux règles de procédure stipulées aux art. 5 et 6.
 c) Lorsque le Fonds lance un appel de fonds conformément au présent article, le
@@ -291,8 +316,7 @@ vertu de la présente décision revêtent la forme de prêts au Fonds. A la dema
 participant, le Fonds émet un ou plusieurs billets à ordre établis au nom de ce participant, et ce participant les acquiert, à concurrence du montant de l’appel de fonds
 auquel il a répondu. Ces billets à ordre ont la même portée et les mêmes effets que
 les prêts octroyés au titre de la présente décision et sont soumis aux Conditions
-générales relatives aux billets à ordre NAE (CG) stipulées à l’Annexe II de la présente décision. Les CG peuvent être modifiées par décision du Fonds, avec le
-consentement de participants dont les accords de crédit représentent 85 % du total.
+générales relatives aux billets à ordre NAE (CG) stipulées à l’Annexe II de la présente décision. Les CG peuvent être modifiées par décision du Fonds, avec le consentement de participants dont les accords de crédit représentent 85 % du total.
 Toute modification des CG doit être en accord avec les dispositions de la présente
 décision. Dès leur entrée en vigueur, les CG modifiées s’appliquent à tous les billets
 à ordre en circulation qui ont été émis en vertu de la présente décision.
@@ -306,6 +330,18 @@ d’un montant égal au solde dû et portant la même date d’échéance que l�
 est substitué.
 c) Lorsque la créance du participant revêt la forme de billets à ordre, ceux-ci sont
 émis sous forme d’écriture comptable. A la demande du participant, le Fonds émet
+8
+
+6
+
+Nouvelle teneur selon les D du Conseil d’asministration du FMI no 15014-(11/110) du
+16 nov. 2011 et no 16079-(16/99) du 4 nov. 2016, en vigueur pour la Suisse depuis le
+17 nov. 2017 (RO 2017 5031).
+
+FMI. Nouveaux Ac. d’emprunt
+
+0.941.16
+
 un billet à ordre nominatif dans les formes prévues à l’annexe au CG. Lors du remboursement d’un billet à ordre et des intérêts échus, le billet à ordre est restitué au
 Fonds pour être annulé. Si le remboursement est inférieur au montant du billet à
 ordre, ce dernier est restitué au Fonds et un nouveau billet à ordre, d’un montant égal
@@ -320,13 +356,6 @@ pour déterminer le taux des intérêts qu’il paie sur les avoirs en droits de
 des participants dont les accords de crédit représentent 85 % du total.
 b) Les intérêts sont calculés sur une base quotidienne et versés le plus tôt possible
 après les 31 juillet, 31 octobre, 31 janvier et 30 avril.
-
-6
-
-Nouveaux accords d’emprunt du Fonds monétaire international
-
-0.941.16
-
 c) Les intérêts dus à un participant sont versés, selon que le Fonds en décide en
 consultation avec le participant, en droits de tirage spéciaux, dans la monnaie du
 participant, dans la monnaie empruntée, en monnaies librement utilisables ou, avec
@@ -345,40 +374,39 @@ Art. 11
 
 Remboursements effectués par le Fonds
 
-a) Sous réserve des autres dispositions du présent article, le Fonds, cinq ans après
+a) Sous réserve des autres dispositions du présent article, le Fonds, dix ans après
 qu’un transfert a été opéré par un participant en réponse à un appel de fonds au titre
 de la présente décision, rembourse à celui-ci un montant équivalant à ce transfert,
 calculé conformément aux dispositions de l’art. 12. Si un tireur pour l’achat duquel
 des ressources ont été mises à disposition en vertu de la présente décision effectue
-un rachat moins de cinq ans après l’achat, le Fonds rembourse aux participants un
-montant équivalent pendant le trimestre au cours duquel le rachat est effectué,
-conformément à l’art. 11 d). Le remboursement en application des art. 11 a) ou 11 c)
-est effectué, selon que le Fonds en décide, dans la monnaie empruntée dans toute la
+un rachat moins de dix ans après l’achat, le Fonds rembourse aux participants un
+montant équivalent pendant le trimestre au cours duquel le rachat est effectué, conformément à l’art. 11 d). Le remboursement en application des art. 11 a) ou 11 c) est
+effectué, selon que le Fonds en décide, dans la monnaie empruntée dans toute la
 mesure du possible, ou dans la monnaie du participant, ou en droits de tirage spéciaux, sous réserve de ne pas porter les avoirs en droits de tirage spéciaux du participant au-delà de la limite prévue par l’art. XIX, section 4, des statuts, à moins que le
 participant n’accepte de recevoir des droits de tirage spéciaux au-delà de cette limite
-pour ce remboursement, en monnaies librement utilisables ou, avec le consentement
-du participant, en autres monnaies effectivement convertibles.
-b) Avant la date spécifiée à l’art. 11 a), le Fonds, après consultation avec les participants, peut rembourser un ou plusieurs participants en partie ou en totalité, conformément à l’art. 11 d). Le Fonds a l’option d’effectuer le remboursement en application du présent paragraphe dans la monnaie du participant, dans la monnaie
-empruntée, en droits de tirage spéciaux, sous réserve de ne pas porter les avoirs en
-droits de tirage spéciaux du participant au-delà de la limite prévue par l’art. XIX,
-section 4, des statuts, à moins que le participant accepte de recevoir des droits de
-tirage spéciaux au-delà de cette limite pour ce remboursement, en monnaies librement utilisables ou, avec le consentement du participant, en autres monnaies effectivement convertibles.
-c) Lorsqu’une réduction des avoirs du Fonds dans la monnaie d’un tireur est imputée à l’achat d’une monnaie empruntée en vertu de la présente décision, le Fonds
-rembourse promptement un montant équivalent aux participants. Si le Fonds a utilisé
-des ressources au titre de la présente décision pour financer l’achat d’une tranche de
+
 7
 
 0.941.16
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux
 
+pour ce remboursement, en monnaies librement utilisables ou, avec le consentement
+du participant, en autres monnaies effectivement convertibles.9
+b) Avant la date spécifiée à l’art. 11 a), le Fonds, après consultation avec les participants, peut rembourser un ou plusieurs participants en partie ou en totalité, conformément à l’art. 11 d). Le Fonds a l’option d’effectuer le remboursement en application du présent paragraphe dans la monnaie du participant, dans la monnaie
+empruntée, en droits de tirage spéciaux, sous réserve de ne pas porter les avoirs en
+droits de tirage spéciaux du participant au-delà de la limite prévue par l’art. XIX,
+section 4, des statuts, à moins que le participant accepte de recevoir des droits de
+tirage spéciaux au-delà de cette limite pour ce remboursement, en monnaies librement utilisables ou, avec le consentement du participant, en autres monnaies effectivement convertibles.10
+c) Lorsqu’une réduction des avoirs du Fonds dans la monnaie d’un tireur est imputée à l’achat d’une monnaie empruntée en vertu de la présente décision, le Fonds
+rembourse promptement un montant équivalent aux participants. Si le Fonds a utilisé
+des ressources au titre de la présente décision pour financer l’achat d’une tranche de
 réserve par un tireur et que les avoirs du Fonds dans la monnaie de ce dernier qui ne
 sont pas soumis à rachat sont réduits par suite de ventes nettes de cette monnaie
-pendant une période trimestrielle couverte par un plan de transactions financières, le
-Fonds rembourse au début de la période trimestrielle suivante un montant équivalant
-à cette réduction aux participants, jusqu’à concurrence du montant de l’achat de la
-tranche de réserve. Les paiements effectués au titre du présent paragraphe sont
-répartis entre les participants conformément aux dispositions stipulées à l’art. 11 d).
+pendant une période trimestrielle, le Fonds rembourse au début de la période trimestrielle suivante un montant équivalant à cette réduction aux participants, jusqu’à
+concurrence du montant de l’achat de la tranche de réserve. Les paiements effectués
+au titre du présent paragraphe sont répartis entre les participants conformément aux
+dispositions stipulées à l’art. 11 d).11
 d) Les montants remboursés en application des art. 11 a), deuxième phrase, 11 b) et
 11 c) sont répartis entre les participants en tenant dûment compte de l’objectif fixé à
 l’art. 6 a), à savoir que les engagements des participants soient proportionnels à leurs
@@ -390,6 +418,28 @@ d’une partie de l’endettement du Fonds envers lui et demander ce rembourseme
 Le participant désireux d’obtenir un remboursement doit consulter le Directeur
 général et les autres participants avant de notifier son intention. Le Fonds fait bénéficier d’une présomption éminemment favorable la déclaration du participant. Le
 remboursement est effectué promptement, en consultation avec le participant, en
+9
+
+10
+
+11
+
+8
+
+Nouvelle teneur selon les D du Conseil d’asministration du FMI no 15014-(11/110) du
+16 nov. 2011 et no 16079-(16/99) du 4 nov. 2016, en vigueur pour la Suisse depuis le
+17 nov. 2017 (RO 2017 5031).
+Nouvelle teneur selon les D du Conseil d’asministration du FMI no 15014-(11/110) du
+16 nov. 2011 et no 16079-(16/99) du 4 nov. 2016, en vigueur pour la Suisse depuis le
+17 nov. 2017 (RO 2017 5031).
+Nouvelle teneur selon les D du Conseil d’asministration du FMI no 15014-(11/110) du
+16 nov. 2011 et no 16079-(16/99) du 4 nov. 2016, en vigueur pour la Suisse depuis le
+17 nov. 2017 (RO 2017 5031).
+
+FMI. Nouveaux Ac. d’emprunt
+
+0.941.16
+
 monnaies librement utilisables ou en droits de tirage spéciaux, selon que le Fonds en
 décide, ou en monnaies effectivement convertibles d’autres Etats membres. Si les
 avoirs du Fonds dans les monnaies devant être utilisées pour le remboursement ne
@@ -414,14 +464,7 @@ g) Sauf accord contraire entre le Fonds et l’institution participante, le Fond
 réputé s’être acquitté de son obligation de rembourser l’institution participante
 conformément aux dispositions du présent article, ou de verser les intérêts conformément aux dispositions de l’art. 9, s’il transfère un montant équivalent en droits de
 tirage spéciaux à l’Etat membre où l’institution participante est établie.
-
-8
-
-Nouveaux accords d’emprunt du Fonds monétaire international
-
 Art. 12
-
-0.941.16
 
 Taux de change
 
@@ -446,6 +489,11 @@ tout moment, à un participant ou à un non-participant qui a qualité:
 (i)
 
 d’Etat membre du Fonds;
+9
+
+0.941.16
+
+Monnaie. Poids et mesures. Métaux précieux
 
 (ii) de banque centrale ou d’autre institution financière d’un Etat membre désignée conformément à l’art. V, section 1, des statuts (autre institution financière); ou
 (iii) d’organisme officiel agréé comme détenteur de droits de tirage spéciaux
@@ -457,10 +505,10 @@ le cédant (si le cessionnaire est un non-participant):
 (i)
 
 le cessionnaire n’a toutefois le droit de demander le remboursement anticipé
-de la créance cédée pour des raisons de balance des paiements conformément aux dispositions de l’art. 11 e) que si le cessionnaire est un Etat membre ou une institution d’un Etat membre dont la situation de la balance des
-paiements et des réserves, au moment du transfert, est jugée suffisamment
-solide pour que sa monnaie soit utilisée dans des transferts effectués dans le
-cadre du plan de transactions financières du Fonds;
+de la créance cédée pour des raisons de balance des paiements conformément aux dispositions de l’art. 11 e) que si le cessionnaire est un Etat
+membre ou une institution d’un Etat membre dont la situation de la balance
+des paiements et des réserves, au moment du transfert, est jugée suffisamment solide pour que sa monnaie soit utilisée dans des transferts effectués
+dans le cadre du plan de transactions financières du Fonds;
 
 (ii) si le cessionnaire est un non-participant, les références à la monnaie du participant sont réputées se rapporter:
 A) si le cessionnaire est un Etat membre, à la monnaie du cessionnaire,
@@ -468,16 +516,10 @@ B) si le cessionnaire est une institution d’un Etat membre, à la monnaie de
 cet Etat membre, et
 C) dans les autres cas à une monnaie librement utilisable selon que le
 Fonds en décide; et
-
-9
-
-0.941.16
-
-Commerce
-
-(iii) les créances cédées conformément au présent article sont considérées comme des montants tirés par le premier participant cédant lors de la détermination du crédit disponible selon son accord de crédit et les créances reçues par
-un participant dans le cadre d’une cession ne sont pas considérées comme
-des montants tirés par le cessionnaire lors de la détermination du crédit disponible selon son accord de crédit.
+(iii) les créances cédées conformément au présent article sont considérées
+comme des montants tirés par le premier participant cédant lors de la détermination du crédit disponible selon son accord de crédit et les créances reçues par un participant dans le cadre d’une cession ne sont pas considérées
+comme des montants tirés par le cessionnaire lors de la détermination du
+crédit disponible selon son accord de crédit.
 d) Le prix de la créance cédée est convenu entre le cessionnaire et le cédant.
 e) Le cédant doit communiquer promptement au Fonds les renseignements suivants:
 créance cédée, nom du cessionnaire, montant de la créance cédée, prix de cession
@@ -488,6 +530,12 @@ convenue entre le cessionnaire et le cédant.
 g) Toute notification donnée à ou par un cessionnaire qui a qualité de nonparticipant doit être transmise par lettre ou par les voies les plus rapides et adressée à
 l’institution financière ou par l’institution financière désignée par le cessionnaire
 conformément à l’art. V, section 1, des statuts et à la règle G-1 des Règles et règlements du Fonds, si le cessionnaire est un Etat membre, et par le cessionnaire luimême s’il n’a pas qualité d’Etat membre.
+10
+
+FMI. Nouveaux Ac. d’emprunt
+
+0.941.16
+
 h) Si tout ou partie d’une créance est cédée au cours de l’une des périodes trimestrielles définies à l’art. 9 b), les intérêts sont versés par le Fonds au cessionnaire sur
 le montant de la créance cédée pour la totalité de ladite période.
 i) Sauf accord contraire entre le Fonds et le cessionnaire, si celui-ci est soit une
@@ -505,14 +553,7 @@ même montant conformément au CG, ou qu’il échange une créance sous forme d
 billet à ordre contre une créance sous forme de prêt d’un même montant.
 (l) Les opérations dérivées sur les créances émises conformément à la présente
 décision et la cession de participations dans ces créances sont interdites.
-
-10
-
-Nouveaux accords d’emprunt du Fonds monétaire international
-
 Art. 14
-
-0.941.16
 
 Notifications
 
@@ -536,7 +577,13 @@ b) Si un participant estime qu’un amendement contre lequel il a voté porte ma
 présente décision en le notifiant au Fonds et aux autres participants dans un délai de
 90 jours suivant la date de l’adoption dudit amendement. La présente disposition ne
 peut être amendée qu’avec le consentement de tous les participants.
+
+11
+
+0.941.16
 Art. 16
+
+Monnaie. Poids et mesures. Métaux précieux
 
 Retrait de l’adhésion
 
@@ -559,13 +606,6 @@ Suspension des transactions de change et liquidation
 a) Le droit du Fonds de lancer des appels de fonds en vertu des dispositions des
 art. 6, 11 e) et 23 et l’obligation d’effectuer des remboursements en vertu des dispositions de l’art. 11 sont suspendus pendant toute interruption des transactions de
 change en vertu de l’art. XXVII des statuts.
-
-11
-
-0.941.16
-
-Commerce
-
 b) En cas de liquidation du Fonds, les accords de crédit prennent fin et l’endettement du Fonds constitue des engagements au sens de l’annexe K des statuts. Aux
 fins des dispositions de l’art. 1 a) de l’annexe K, la monnaie dans laquelle les engagements du Fonds sont payables est en premier lieu la monnaie empruntée, puis la
 monnaie du participant et enfin la monnaie du tireur pour les achats duquel les
@@ -574,19 +614,31 @@ Art. 19
 
 Période de validité et prorogation
 
-a) La présente décision reste en vigueur jusqu’au 16 novembre 2012. Lorsqu’ils
+a) La présente décision reste en vigueur jusqu’au 16 novembre 2022. Lorsqu’ils
 envisageront la prorogation de la présente décision pour une période suivant la
 période visée au présent paragraphe, le Fonds et les participants examineront l’application de la décision, en particulier:
 (i)
 
-le fonctionnement des procédures d’activation; et
+le fonctionnement des procédures d’activation, et
 
-(ii) les effets de la quatorzième révision générale des quotes-parts sur le volume
+(ii) les effets de la quinzième révision générale des quotes-parts sur le volume
 général des quotes-parts;
-et se consulteront pour décider de toute modification éventuelle.
+et se consulteront pour décider de toute modification éventuelle.12
 b) La présente décision peut être prorogée pour toute(s) période(s) et avec toutes les
 modifications dont le Fonds pourra décider, sous réserve des dispositions des
 art. 4 b), 15 b) et 16. Le Fonds prendra une décision sur la prorogation et la modification, le cas échéant, douze mois au plus tard avant l’expiration de la période
+12
+
+12
+
+Nouvelle teneur selon les D du Conseil d’asministration du FMI no 15014-(11/110) du
+16 nov. 2011 et no 16079-(16/99) du 4 nov. 2016, en vigueur pour la Suisse depuis le
+17 nov. 2017 (RO 2017 5031).
+
+FMI. Nouveaux Ac. d’emprunt
+
+0.941.16
+
 spécifiée à l’art. 19 a). Tout participant peut notifier au Fonds six mois au moins
 avant l’expiration de la période spécifiée à l’art. 19 a), son intention de retirer son
 adhésion à la décision ainsi prorogée. En l’absence de notification, le participant est
@@ -611,33 +663,38 @@ Fonds, du participant ou du cessionnaire d’une créance ayant soulevé la ques
 de tous les autres participants. Aux fins de l’application du présent article, les participants sont réputés inclure les anciens participants auxquels les art. 8 à 14, 17 et
 18 b) continuent d’être applicables en vertu de l’art. 19 c), dans la mesure où l’un de
 ces anciens participants est concerné par une question d’interprétation soulevée.
-12
-
-Nouveaux accords d’emprunt du Fonds monétaire international
-
 Art. 21
 
-0.941.16
-
-Rapport avec les Accords généraux d’emprunt et avec
-les Accords d’emprunt associés
+Rapport avec les Accords généraux d’emprunt et avec les Accords
+d’emprunt associés
 
 a) Lorsqu’il sera amené à décider d’activer les Nouveaux accords d’emprunt ou les
-Accords généraux d’emprunt4, le Fonds sera guidé par le principe selon lequel les
+Accords généraux d’emprunt13, le Fonds sera guidé par le principe selon lequel les
 Nouveaux accords d’emprunt sont la facilité de premier et principal recours, étant
 entendu que si une proposition d’ouvrir une période d’activation au titre des Nouveaux accords d’emprunt n’est pas acceptée en vertu des dispositions de l’art. 5 a),
 une proposition d’appels de fonds peut être soumise au titre des Accords généraux
 d’emprunt.
 b) L’encours des tirages et des crédits disponibles au titre des Nouveaux accords
-d’emprunt et des Accords généraux d’emprunt ne dépassera pas 367 467,36 millions
+d’emprunt et des Accords généraux d’emprunt ne dépassera pas 180 572,58 millions
 de DTS, ou tout autre montant total des accords de crédit pouvant être applicable
 conformément à la présente décision. Le crédit disponible d’un participant au titre
 des Nouveaux accords d’emprunt est réduit du montant de tout tirage non remboursé
 sur le montant de son accord de crédit et de ses engagements au titre des Accords
 généraux d’emprunt. Le crédit disponible d’un participant au titre des Accords
 généraux d’emprunt est réduit dans la mesure où le montant de son accord de crédit
+
+13
+
+RS 0.941.15
+
+13
+
+0.941.16
+
+Monnaie. Poids et mesures. Métaux précieux
+
 au titre des Accords généraux d’emprunt dépasse son crédit disponible au titre des
-Nouveaux accords d’emprunt.
+Nouveaux accords d’emprunt.14
 c) Les références aux tirages et engagements au titre des Accords généraux
 d’emprunt comprennent les tirages et engagements au titre des Accords d’emprunt
 associés visés à l’art. 23 des Accords généraux d’emprunt.
@@ -647,35 +704,25 @@ Autres accords d’emprunt
 
 Aucune disposition de la présente décision n’empêchera le Fonds de conclure tout
 autre type d’accords d’emprunt.
-Art. 23
+Art. 2315
 
 Accords transitoires relatifs aux amendements adoptés en vertu
 de la décision no 14577-(10/35)
 
 A la demande d’un participant qui détient des créances envers le Fonds sous forme
 de prêts ou de billets à ordre en vertu d’accords d’emprunts bilatéraux conclus par le
-Fonds avant l’entrée en vigueur des amendements à la présente décision adoptés le
-12 avril 2010 en vertu de la décision n° 14577-(10/35), le Directeur général peut
-lancer des appels de fonds au titre de l’accord de crédit de ce participant afin de
-financer le remboursement de ces créances. Par analogie, à la demande du participant concerné, des appels de fonds peuvent être proposés à un participant qui a le
-statut d’institution participante, afin de rembourser les créances détenues par l’Etat
-membre dont le participant est un organisme officiel, ou par la banque centrale ou
-d’autres institutions financières désignées par l’Etat membre, ou à un participant qui
-est un Etat membre, afin de rembourser les créances détenues par la banque centrale
-ou d’autres institutions financières désignées par l’Etat membre. Nonobstant les
-dispositions de l’art. 11 a), la date d’échéance des créances au titre des accords de
-4
-
-RS 0.941.15
-
-13
-
-0.941.16
-
-Commerce
-
-crédit découlant de ce type d’appels de fonds est la date d’échéance de la créance au
-titre de l’accord d’emprunt bilatéral que l’appel de fonds est destiné à rembourser.
+Fonds avant le 11 mars 2011, le Directeur général peut lancer des appels de fonds au
+titre de l’accord de crédit de ce participant afin de financer le remboursement de ces
+créances. Par analogie, à la demande du participant concerné, des appels de fonds
+peuvent être proposés à un participant qui a le statut d’institution participante, afin
+de rembourser les créances détenues par l’Etat membre dont le participant est un
+organisme officiel, ou par la banque centrale ou d’autres institutions financières
+désignées par l’Etat membre, ou à un participant qui est un Etat membre, afin de
+rembourser les créances détenues par la banque centrale ou d’autres institutions
+financières désignées par l’Etat membre. Nonobstant les dispositions de l’art. 11 a),
+la date d’échéance des créances au titre des accords de crédit découlant de ce type
+d’appels de fonds est la date d’échéance de la créance au titre de l’accord d’emprunt
+bilatéral que l’appel de fonds est destiné à rembourser.
 Art. 24
 
 Report des tirages
@@ -686,104 +733,89 @@ figurant dans la liste de l’annexe I aient adhéré à la présente décision 
 
 14
 
+15
+
+14
+
+Nouvelle teneur selon les D du Conseil d’asministration du FMI no 15014-(11/110) du
+16 nov. 2011 et no 16079-(16/99) du 4 nov. 2016, en vigueur pour la Suisse depuis le
+17 nov. 2017 (RO 2017 5031).
+Nouvelle teneur selon les D du Conseil d’asministration du FMI no 15014-(11/110) du
+16 nov. 2011 et no 16079-(16/99) du 4 nov. 2016, en vigueur pour la Suisse depuis le
+17 nov. 2017 (RO 2017 5031).
+
 0.941.16
 
-Nouveaux accords d’emprunt du Fonds monétaire international
+FMI. Nouveaux Ac. d’emprunt
 
-Annexe I
+Annexe I16
 
-Participants et montants des accords de crédit5
-(en millions de droits de tirage spéciaux)
-Accords de crédit
-en cours
-
+Participants et montants des accords de crédit
+(en millions de droits de tirage spéciaux)17
 Nouveaux accords
 de crédit
 
-1 760,86
-801,29
-340,00
-407,57
-340,00
-367,01
-1 540,26
-956,60
-1 380,99
-3 518,75
-664,77
-6 639,83
-340,00
-2 549,29
-1 752,95
-3 518,75
-341,29
-340,00
-340,00
-378,88
-1 301,85
-340,00
-2 549,29
-340,00
-849,76
-340,00
-
-11 126,03
-4 370,41
-340,00
-3 579,24
-1 360,00
-3 207,78
-10 905,42
-7 861,85
-7 624,43
-25 370,81
-6 702,18
-69 074,27
-2 231,76
-18 657,38
-13 578,03
-65 953,20
-341,29
-970,59
-340,00
-3 870,94
-9 043,72
-6 583,44
-18 657,38
-1 276,52
-4 439,74
-340,00
-
 Participants actuels
+Afrique du Sud
 Arabie Saoudite
 Australie
 Autorité monétaire de Hong Kong
 Autriche
 Banque centrale du Chili
 Banque centrale du Danemark
+Banque centrale israélienne
+Banque centrale des Philippines
+Banque centrale de Suède
+Banque du Portugal
+Banque nationale polonaise
 Banque nationale suisse
 Belgique
+Brésil
 Canada
+Chine
+Chypre
 Deutsche Bundesbank
 Espagne
 Etats-Unis d’Amérique
 Finlande
 France
+Inde
 Italie
 Japon
-Koweït
-Luxembourg
-Malaisie
-Norvège
-Pays-Bas
-République de Corée
-Royaume-Uni
-Singapour
-Sveriges Riksbank
-Thaïlande
+16
 
-5
+17
 
+340,00
+5 652,74
+2 220,45
+340,00
+1 818,49
+690,97
+1 629,76
+340,00
+340,00
+2 255,68
+783,50
+1 285,40
+5 540,66
+3 994,33
+4 440,91
+3 873,71
+15 860,38
+340,00
+12 890,02
+3 405,14
+28 202,47
+1 133,88
+9 479,16
+4 440,91
+6 898,52
+33 508,50
+
+Nouvelle teneur selon les D du Conseil d’asministration du FMI no 15014-(11/110) du
+16 nov. 2011 et no 16079-(16/99) du 4 nov. 2016, en vigueur pour la Suisse depuis le
+17 nov. 2017 (RO 2017 5031).
 Le montant minimum des accords de crédit est de 340 millions de droits de tirage
 spéciaux.
 
@@ -791,83 +823,74 @@ spéciaux.
 
 0.941.16
 
-Commerce
-
-Accords de crédit
-en cours
+Monnaie. Poids et mesures. Métaux précieux
 
 Nouveaux accords
 de crédit
 
-…
-…
-…
-…
-…
-…
-…
-…
-…
-…
-…
-…
-…
+Koweït
+Luxembourg
+Malaisie
+Mexique
+Norvège
+Nouvelle-Zélande
+Pays-Bas
+République de Corée
+Royaume-Uni
+Russie
+Singapour
+Thaïlande
+Total
 
+341,29
+493,12
 340,00
-4 994,76
-500,00
-8 740,82
-31 217,22
+2 537,66
+1 966,69
 340,00
-1 654,51
-8 740,82
-1 885,52
-624,34
+4 594,80
+3 344,82
+9 479,16
+4 440,91
+648,55
 340,00
-1 542,13
-8 740,82
+180 572,58
 
 Nouveaux participants
-Afrique du Sud
-Banque centrale du Mexique
-Banque centrale israélienne
-Brésil
-Chine
-Chypre
 Grèce
-Inde
 Irlande
-Nouvelle-Zélande
-Philippines
-Portugal
-Russie
-Total
+Total après adhésion des
+nouveaux participants
 
 16
 
-367 467,36
+840,60
+957.97
+182 371,15
 
-Nouveaux accords d’emprunt du Fonds monétaire international
+FMI. Nouveaux Ac. d’emprunt
 
 0.941.16
-Annexe II
+Annexe II18
 
-Conditions générales du Fonds monétaire international
-relatives aux billets à ordre émis au titre des
-Nouveaux accords d’emprunt (NAE)
+Conditions générales du Fonds monétaire international relatives
+aux billets à ordre émis au titre des Nouveaux accords
+d’emprunt (NAE)
 Les présentes Conditions générales relatives aux billets à ordre sont édictées par le
 Fonds monétaire international (Fonds) en vertu des art. 8 et 13 k) de la décision du
-Conseil d’administration no 11428-(97/6) du 27 janvier 1997 concernant les Nouveaux accords d’emprunt (décision NAE) dans leur version amendée6. Les termes
+Conseil d’administration no 11428-(97/6) du 27 janvier 1997 concernant les Nouveaux accords d’emprunt (décision NAE) dans leur version amendée19. Les termes
 utilisés dans les présentes Conditions générales sans y être définis ont la portée qui
 leur est donnée dans la décision NAE.
 Art. 1
 
-Emission de billets à ordres pour les participants et
-autres détenteurs
+Emission de billets à ordres pour les participants et autres détenteurs
 
 a) A la demande d’un participant aux termes de l’art. 8 a) de la décision NAE, le
 Fonds émet, et le participant acquiert, des billets à ordre établis au nom du participant et pour le montant demandé, à concurrence du montant de l’appel de fonds au
-titre de l’accord de crédit du participant. A la demande du cessionnaire d’une créance sous forme de prêt, le Fonds émet des billets à ordre établis au nom du cessionnaire en échange de la créance, conformément à l’art. 13 k) de la décision NAE.
+titre de l’accord de crédit du participant. A la demande du cessionnaire d’une
+créance sous forme de prêt, le Fonds émet des billets à ordre établis au nom du
+cessionnaire en échange de la créance, conformément à l’art. 13 k) de la décision
+NAE.
 b) Les billets à ordre sont libellés en droits de tirage spéciaux.
 Art. 2
 
@@ -887,17 +910,22 @@ formes définies à l’Annexe des présentes Conditions générales, notamment 
 clause sur les restrictions de transfert des billets à ordre. Les billets à ordre nominatifs sont établis au nom de leur détenteur et portent comme date d’émission soit la
 date de valeur de l’achat du billet à ordre soit la date de valeur de la créance sous
 forme de prêt en échange de laquelle le billet à ordre a été émis en vertu de
-l’art. 13 k) de la décision NAE. Sauf accord contraire entre le détenteur et le Fonds,
-6
+18
 
+19
+
+Mise à jour selon les D du Conseil d’asministration du FMI no 15014-(11/110) du
+16 nov. 2011 et no 16079-(16/99) du 4 nov. 2016, en vigueur pour la Suisse depuis le
+17 nov. 2017 (RO 2017 5031).
 [RO 2002 3614]
 
 17
 
 0.941.16
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux
 
+l’art. 13 k) de la décision NAE. Sauf accord contraire entre le détenteur et le Fonds,
 le Fonds agit comme dépositaire des billets à ordre nominatifs pour le compte des
 détenteurs et l’acceptation de la garde en dépôt par le Fonds vaut livraison des billets
 à ordre nominatifs aux détenteurs.
@@ -921,7 +949,7 @@ Art. 4
 
 Echéance et remboursement par le Fonds
 
-a) Les billets à ordre émis ont une échéance à cinq ans. Lorsque le billet à ordre est
+a) Les billets à ordre émis ont une échéance à dix ans. Lorsque le billet à ordre est
 émis en vertu de l’art. 13 k) de la décision NAE, son échéance est celle de la créance
 sous forme de prêt en échange de laquelle il est émis. Le montant nominal du billet à
 ordre est remboursé au détenteur selon les modalités prévues à l’art. 11 de la décision NAE.
@@ -945,7 +973,7 @@ d’un montant égal au solde dû.
 
 18
 
-Nouveaux accords d’emprunt du Fonds monétaire international
+FMI. Nouveaux Ac. d’emprunt
 
 0.941.16
 
@@ -976,8 +1004,7 @@ b) Un billet à ordre peut être cédé en tout ou en partie, à tout moment, à
 d’Etat membre du Fonds;
 
 (ii) de banque centrale ou d’autre institution financière d’un Etat membre désignée conformément à l’art. V, section 1, des statuts (autre institution financière); ou
-(iii) d’organisme officiel agréé comme détenteur de droits de tirage spéciaux
-conformément à l’art. XVII, section 3, des statuts.
+(iii) d’organisme officiel agréé comme détenteur de droits de tirage spéciaux conformément à l’art. XVII, section 3, des statuts.
 c) A compter de la date de valeur de la cession, le cessionnaire détient le billet à
 ordre cédé selon les mêmes modalités que les billets à ordre émis au titre de son
 accord de crédit (si le cessionnaire est un participant aux NAE) ou comme si le billet
@@ -986,12 +1013,9 @@ NAE):
 (i)
 
 le cessionnaire n’a toutefois le droit de demander le remboursement anticipé
-du billet à ordre cédé pour des raisons de balance des paiements conformément aux dispositions de l’art. 11 e) de la décision NAE que si le cessionnaire est un Etat membre ou une institution d’un Etat membre dont la situation
-de la balance des paiements et des réserves, au moment du transfert, est jugée suffisamment solide pour que sa monnaie soit utilisée dans des transferts
-effectués dans le cadre du plan de transactions financières du Fonds ou, dans
-le cas de l’AMHK, si la situation de la balance des paiements et des réserves
-de Hong Kong est jugée suffisamment solide par le Fonds pour justifier ce
-droit;
+du billet à ordre cédé pour des raisons de balance des paiements conformément aux dispositions de l’art. 11 e) de la décision NAE que si le cessionnaire est un Etat membre ou une institution d’un Etat membre dont la situation de la balance des paiements et des réserves, au moment du transfert, est
+jugée suffisamment solide pour que sa monnaie soit utilisée dans des transferts effectués dans le cadre du plan de transactions financières du Fonds ou,
+dans le cas de l’AMHK, si la situation de la balance des paiements et des réserves de Hong Kong est jugée suffisamment solide par le Fonds pour justifier ce droit;
 
 ii)
 
@@ -1001,7 +1025,7 @@ A) si le cessionnaire est un Etat membre, à la monnaie du cessionnaire,
 
 0.941.16
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux
 
 B) si le cessionnaire est une institution d’un Etat membre, à la monnaie de
 cet Etat membre, et
@@ -1041,7 +1065,7 @@ annulés. L’échéance des nouveaux billets à ordre est celle des billets à 
 (y compris si la date d’échéance résulte de la prorogation d’échéances antérieures).
 20
 
-Nouveaux accords d’emprunt du Fonds monétaire international
+FMI. Nouveaux Ac. d’emprunt
 
 0.941.16
 
@@ -1084,7 +1108,7 @@ ordre en circulation qui ont été émis au titre de la décision NAE.
 
 0.941.16
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux
 
 Formulaire de billet à ordre NAE nominatif
 No .........................................................
@@ -1117,8 +1141,7 @@ un Etat membre du fonds;
 membre du Fonds conformément à l’art. V, section 1, des statuts du Fonds;
 (iii) un organisme officiel agréé comme détenteur de droits de tirage spéciaux
 conformément à l’art. XVII, section 3, des statuts du Fonds; ou
-(iv) une entité que le Fonds à autorisée par écrit à détenir le billet à ordre
-conformément à l’art. 6 a) des conditions générales.
+(iv) une entité que le Fonds à autorisée par écrit à détenir le billet à ordre conformément à l’art. 6 a) des conditions générales.
 Les opérations dérivées sur ce billet à ordre et la cession de participations dans ce
 billet à ordre sont interdites.
 Le Fonds paie des intérêts sur ce billet à ordre à un taux égal au taux composite du
@@ -1128,7 +1151,7 @@ qu’il paie sur les avoirs en droits de tirage spéciaux ou, le cas échéant, 
 crédit au titre des NAE représentent 85 % du total. Les intérêts sont calculés sur une
 22
 
-Nouveaux accords d’emprunt du Fonds monétaire international
+FMI. Nouveaux Ac. d’emprunt
 
 0.941.16
 
@@ -1145,4 +1168,4 @@ en autres monnaies effectivement convertibles.
 
 24
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux

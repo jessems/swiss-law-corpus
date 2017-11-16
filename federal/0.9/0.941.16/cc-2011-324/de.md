@@ -4,34 +4,31 @@ sr: "0.941.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/324"
 title: "Neue Kreditvereinbarungen des Internationalen Währungsfonds vom 12. April 2010 (mit Anhängen)"
 lang: "de"
-version: "2011-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/324/20110311/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-324-20110311-de-pdf-a.pdf"
+version: "2017-11-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/324/20171117/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-324-20171117-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.941.16
 
-Übersetzung1
+Übersetzung
 
 Neue Kreditvereinbarungen
 des Internationalen Währungsfonds
 Abgeschlossen in Washington am 12. April 2010
-Von der Bundesversammlung genehmigt am 1. März 20112
+Von der Bundesversammlung genehmigt am 1. März 20111
 Beitritt der Schweiz notifiziert am 10. März 2011
 In Kraft getreten für die Schweiz am 11. März 2011
 
-(Stand am 11. März 2011)
+(Stand am 17. November 2017)
 
 Präambel
-Um den Internationalen Währungsfonds («Fonds») in die Lage zu versetzen, seine
-Rolle in der internationalen Währungsordnung wirkungsvoller zu erfüllen, sind eine
-Anzahl Länder mit der finanziellen Fähigkeit zur Unterstützung der internationalen
-Währungsordnung übereingekommen, dem Fonds gemäss den Regeln und Bedingungen dieses Beschlusses Mittel bis zu einem festgelegten Betrag zur Verfügung zu
-stellen. Da der Fonds auf Quoten beruht, werden die gemäss diesem Beschluss
-bereitgestellten Kreditvereinbarungen nur eingelöst, wenn die Quotenmittel ergänzt
-werden müssen, um eine Beeinträchtigung der internationalen Währungsordnung zu
-verhindern oder zu bewältigen. Um diese Absicht zu verwirklichen, werden aufgrund von Artikel VII Absatz 1 i) des IWF-Übereinkommens3 die folgenden Regeln
-und Bedingungen angenommen.
+Um den Internationalen Währungsfonds (Fonds; IWF) in die Lage zu versetzen,
+seine Rolle in der internationalen Währungsordnung wirkungsvoller zu erfüllen, sind
+eine Anzahl Länder mit der finanziellen Fähigkeit zur Unterstützung der internationalen Währungsordnung übereingekommen, dem Fonds gemäss den Regeln und
+Bedingungen dieses Beschlusses Mittel bis zu einem festgelegten Betrag zur Verfügung zu stellen. Da der Fonds auf Quoten beruht, werden die gemäss diesem Beschluss bereitgestellten Kreditvereinbarungen nur eingelöst, wenn die Quotenmittel
+ergänzt werden müssen, um eine Beeinträchtigung der internationalen Währungsordnung zu verhindern oder zu bewältigen. Um diese Absicht zu verwirklichen,
+werden aufgrund von Artikel VII Absatz 1 i) des IWF-Übereinkommens2 die folgenden Regeln und Bedingungen angenommen.
 Art. 1
 
 Begriffsbestimmungen
@@ -56,24 +53,21 @@ seiner Kreditvereinbarung eine Überweisung auf das Konto des Fonds vorzunehmen.
 
 AS 2011 2307; BBl 2010 6105
 1
-Übersetzung des englischen Originaltextes. Fassung gemäss Beschluss des Exekutivrats
-des Internationalen Währungsfonds (IWF).
-2
 SR 941.16
-3
+2
 SR 0.979.1
 
 1
 
 0.941.16
 
-Handel
+Handel Geld. Mass und Gewicht. Edelmetalle
 
 vi) «Kreditvereinbarung»: eine Verpflichtung, dem Fonds unter den in diesem
 Beschluss festgehaltenen Regeln und Bedingungen Mittel zur Verfügung zu
 stellen.
-vii) «Tatsächlich konvertierbare Währung»: eine Währung, welche im vierteljährlichen Finanztransaktionsplan des Internationalen Währungsfonds für
-Überweisungen enthalten ist.
+vii)3 «Tatsächlich konvertierbare Währung»: eine Währung, welche im Finanztransaktionsplan des Internationalen Währungsfonds für Überweisungen
+enthalten ist.
 viii) «Ziehendes Land»: ein Mitglied, das aufgenommene Währungsbeträge vom
 Allgemeinen Konto des Fonds kauft.
 ix) «Verschuldung des Fonds»: den Betrag, den er im Rahmen einer Kreditvereinbarung zurückzuzahlen verpflichtet ist.
@@ -107,16 +101,21 @@ seiner Kreditvereinbarung nicht nachkommen kann;
 
 iii) die HKMA ist berechtigt, gemäss Artikel 13 c) eine vorzeitige Rückzahlung
 betreffend an die HKMA übertragene Forderungen zu verlangen, wenn zum
-Zeitpunkt der Übertragung die Zahlungsbilanzposition von Hongkong nach
-Gutachten des Fonds ausreichend stark ist, um dieses Recht zu begründen.
+
+3
 
 2
 
-Neue Kreditvereinbarungen des Internationalen Währungsfonds
+Fassung gemäss den Beschlüssen Nr. 15014-(11/110) vom 16. Nov. 2011 und Nr. 16079(16/99) vom 4. Nov. 2016 des Exekutivrates des IWF, in Kraft getreten für die Schweiz
+am 17. Nov. 2017 (AS 2017 5031).
 
-Art. 2
+Neue Kreditvereinbarungen des IWF
 
 0.941.16
+
+Zeitpunkt der Übertragung die Zahlungsbilanzposition von Hongkong nach
+Gutachten des Fonds ausreichend stark ist, um dieses Recht zu begründen.
+Art. 2
 
 Kreditvereinbarungen
 
@@ -150,17 +149,16 @@ c) Die Mitglieder oder Institutionen treten diesem Beschluss bei, indem sie beim
 Fonds eine Urkunde hinterlegen, die darlegt, dass sie gemäss den Gesetzen ihres
 Landes beigetreten sind und alle erforderlichen Schritte getan haben, um die Regeln
 und Bestimmungen dieses Beschlusses zu erfüllen. Mit der Hinterlegung dieser
-Urkunde werden die Mitglieder oder Institutionen Teilnehmer ab dem Zeitpunkt der
-Hinterlegung oder dem Inkrafttreten der Änderungen dieses Beschlusses gemäss
-Beschluss 14577-(10/35) des Exekutivrats vom 12. April 2010, je nachdem welches
-Datum später liegt.
 
 3
 
 0.941.16
-Art. 4
 
-Handel
+Handel Geld. Mass und Gewicht. Edelmetalle
+
+Urkunde werden die Mitglieder oder Institutionen Teilnehmer ab dem Zeitpunkt der
+Hinterlegung.4
+Art. 4
 
 Änderungen der Beträge der Kreditvereinbarungen
 
@@ -205,15 +203,19 @@ das Gleichgewicht zwischen voraussichtlich gezogenen und voraussichtlich
 vorsorglichen Vereinbarungen;
 
 iii) den zusätzlichen Finanzierungsbedarf, der nach Ansicht des Geschäftsführenden Direktors während des vorgeschlagenen Aktivierungszeitraums auftreten kann;
-iv) die Kombination von Quoten und NKV-Mitteln für Käufe aus dem Allgemeinen Konto nach der Genehmigung des Aktivierungszeitraums.
-Die Angaben werden während eines Aktivierungszeitraums vierteljährlich aktualisiert.
+4
 
 4
 
-Neue Kreditvereinbarungen des Internationalen Währungsfonds
+Fassung gemäss den Beschlüssen Nr. 15014-(11/110) vom 16. Nov. 2011 und Nr. 16079(16/99) vom 4. Nov. 2016 des Exekutivrates des IWF, in Kraft getreten für die Schweiz
+am 17. Nov. 2017 (AS 2017 5031).
+
+Neue Kreditvereinbarungen des IWF
 
 0.941.16
 
+iv) die Kombination von Quoten und NKV-Mitteln für Käufe aus dem Allgemeinen Konto nach der Genehmigung des Aktivierungszeitraums.
+Die Angaben werden während eines Aktivierungszeitraums vierteljährlich aktualisiert.
 b) Wenn unter den Mitgliedern keine Einstimmigkeit herrscht, wird die Frage, ob
 die Teilnehmer bereit sind, den Vorschlag des Geschäftsführenden Direktors zur
 Einführung eines Aktivierungszeitraums gemäss Artikel 5 a) anzunehmen, mittels
@@ -231,16 +233,32 @@ Mittelbereitstellungspläne und Abrufe
 a) Zur Finanzierung von Direktkäufen während eines Aktivierungszeitraums und
 von Verpflichtungen gemäss für den Aktivierungszeitraum genehmigten Vereinbarungen können im Rahmen der Kreditvereinbarungen der einzelnen Teilnehmer
 Abrufe vorgenommen werden, und zwar gestützt auf die Mittelbereitstellungspläne,
-die der Exekutivrat in der Regel vierteljährlich in Verbindung mit dem vierteljährlichen Finanztransaktionsplan für das Allgemeinen Konto genehmigt. Die Mittelbereitstellungspläne geben für jeden Teilnehmer den Höchstbetrag der möglichen
-Abrufe während des anwendbaren Zeitraums an. Der Exekutivrat kann den Plan
-jederzeit abändern, um den Höchstbetrag und den Zeitraum für Abrufe zu ändern. In
-der Regel sieht der Mittelbereitstellungsplan die Zuweisung der Höchstbeträge unter
-den Teilnehmern so vor, dass ihre verfügbaren Verpflichtungen proportional dem
-Umfang ihrer Kreditvereinbarungen entsprechen.
+die der Exekutivrat in Verbindung mit dem Finanztransaktionsplan für das Allgemeinen Konto genehmigt, in der Regel vierteljährlich, wenn die Neuen Kreditvereinbarungen aktiviert sind, und für einen Zeitraum bis zu sechs Monaten, wenn die
+Neuen Kreditvereinbarungen nicht aktiviert sind. Die Mittelbereitstellungspläne
+geben für jeden Teilnehmer den Höchstbetrag der möglichen Abrufe während des
+anwendbaren Zeitraums an. Der Exekutivrat kann den Plan jederzeit abändern, um
+den Höchstbetrag und den Zeitraum für Abrufe zu ändern. In der Regel sieht der
+Mittelbereitstellungsplan die Zuweisung der Höchstbeträge unter den Teilnehmern
+so vor, dass ihre verfügbaren Verpflichtungen proportional dem Umfang ihrer Kreditvereinbarungen entsprechen.5
 b) Teilnehmer werden nicht in den Mittelbereitstellungsplan aufgenommen, wenn
 sie aufgrund ihrer gegenwärtigen und erwarteten Zahlungsbilanz- und Reserveposition nicht darin enthalten sind und wenn der Geschäftsführende Direktor nicht
-vorschlägt, sie in die Liste der Länder, welche im vierteljährlichen Haushaltsplan für
-Überweisungen ihrer Währungen stehen, aufzunehmen.
+vorschlägt, sie in die Liste der Länder, welche im Haushaltsplan für Überweisungen
+ihrer Währungen stehen, aufzunehmen.6
+5
+
+6
+
+Fassung gemäss den Beschlüssen Nr. 15014-(11/110) vom 16. Nov. 2011 und Nr. 16079(16/99) vom 4. Nov. 2016 des Exekutivrates des IWF, in Kraft getreten für die Schweiz
+am 17. Nov. 2017 (AS 2017 5031).
+Fassung gemäss den Beschlüssen Nr. 15014-(11/110) vom 16. Nov. 2011 und Nr. 16079(16/99) vom 4. Nov. 2016 des Exekutivrates des IWF, in Kraft getreten für die Schweiz
+am 17. Nov. 2017 (AS 2017 5031).
+
+5
+
+0.941.16
+
+Handel Geld. Mass und Gewicht. Edelmetalle
+
 c) Während des Zeitraums eines Mittelbereitstellungsplans richtet der Geschäftsführende Direktor unter gebührender Berücksichtigung des Ziels von Artikel 6 a),
 verfügbare Verpflichtungen der Teilnehmer zu erlangen, die dem Umfang ihrer
 Kreditvereinbarung entsprechen, Abrufe an die Teilnehmer. An einen Teilnehmer,
@@ -249,24 +267,16 @@ gerichtet, wenn die Währung des Mitglieds aufgrund seiner Zahlungsbilanz- und
 Reserveposition zum fraglichen Zeitpunkt nicht für Überweisungen im Haushaltsplan verwendet wird.
 d) Wenn der Fonds einen Abruf gemäss Artikel 6 vornimmt, hat der Teilnehmer die
 dementsprechende Überweisung zügig durchzuführen.
-
-5
-
-0.941.16
 Art. 7
-
-Handel
 
 Verfahren für besondere Abrufe
 
 a) Abrufe nach Artikel 11 e) sind jederzeit mit Blick auf das in Artikel 6 a) niedergelegte Ziel, verfügbare Verpflichtungen der Teilnehmer erlangen, die dem Umfang
 ihrer Kreditvereinbarungen entsprechen, möglich, sofern Abrufe nicht an einen
-Teilnehmer gerichtet werden, der aufgrund seiner gegenwärtigen und voraussichtlichen Zahlungsbilanz- und Reserveposition nicht auf der Liste der Länder im vierteljährlichen Haushaltsplan betreffend die Überweisung seiner Währung steht und
-vom Geschäftsführenden Direktor nicht dafür vorgeschlagen wird; oder, falls das
-Mitglied in den Haushaltsplan aufgenommen wurde, die Währung des Mitglieds
-aufgrund seiner Zahlungsbilanz- und Reserveposition zum Zeitpunkt des Abrufs
-nicht für Überweisungen gemäss dem Plan verwendet wird. Abrufe nach Artikel 7 a)
-unterliegen nicht den in Artikel 5 oder Artikel 6 niedergelegten Verfahren.
+Teilnehmer gerichtet werden, der aufgrund seiner gegenwärtigen und voraussichtlichen Zahlungsbilanz- und Reserveposition nicht auf der Liste der Länder im Haushaltsplan betreffend die Überweisung seiner Währung steht und vom Geschäftsführenden Direktor nicht dafür vorgeschlagen wird; oder, falls das Mitglied in den
+Haushaltsplan aufgenommen wurde, die Währung des Mitglieds aufgrund seiner
+Zahlungsbilanz- und Reserveposition zum Zeitpunkt des Abrufs nicht für Überweisungen gemäss dem Plan verwendet wird. Abrufe nach Artikel 7 a) unterliegen nicht
+den in Artikel 5 oder Artikel 6 niedergelegten Verfahren.7
 b) Abrufe nach Artikel 23 können jederzeit vorgenommen werden und unterliegen
 nicht den in Artikel 5 oder Artikel 6 niedergelegten Verfahren.
 c) Wenn der Fonds nach Artikel 7 einen Abruf vornimmt, hat der Teilnehmer die
@@ -285,6 +295,17 @@ den Allgemeinen Geschäftsbedingungen für NKV in Anhang II dieses Beschlusses
 («AGB»). Die AGB können durch eine Entscheidung des Fonds mit Zustimmung
 der Teilnehmer, die 85 Prozent der gesamten Kreditvereinbarungen vertreten, geändert werden, sofern die Änderung der AGB den Bedingungen dieses Beschlusses
 entspricht. Die geänderten AGB gelten ab Inkrafttreten für alle nach diesem Beschluss ausgestellten ausstehenden Schuldscheine.
+7
+
+6
+
+Fassung gemäss den Beschlüssen Nr. 15014-(11/110) vom 16. Nov. 2011 und Nr. 16079(16/99) vom 4. Nov. 2016 des Exekutivrates des IWF, in Kraft getreten für die Schweiz
+am 17. Nov. 2017 (AS 2017 5031).
+
+Neue Kreditvereinbarungen des IWF
+
+0.941.16
+
 b) Besteht die Forderung eines Teilnehmers gegenüber dem Fonds in Form eines
 Darlehens, so stellt der Fonds dem Teilnehmer auf dessen Anfrage Schuldurkunden
 aus, welche die Verschuldung des Fonds belegen. Die Form der Schuldurkunden
@@ -299,12 +320,6 @@ Auf Anfrage eines Teilnehmers gibt der Fonds einen eingetragenen Schuldschein
 materiell in der im Anhang zu den AGB niederlegten Form aus. Bei Rückzahlung
 des Schuldscheins und der aufgelaufenen Zinsen wird der Schuldschein dem Fonds
 zur Entwertung zurückgegeben. Wird weniger als der Betrag des Schuldscheins
-6
-
-Neue Kreditvereinbarungen des Internationalen Währungsfonds
-
-0.941.16
-
 zurückgezahlt, so ist der Schuldschein dem Fonds zurückzugeben, der dafür einen
 neuen Schuldschein über den Restbetrag mit dem Fälligkeitsdatum des alten Schuldscheins ausgibt.
 Art. 9
@@ -331,15 +346,21 @@ Inanspruchnahme seiner Mittel durch einzelne Mitglieder werden durch diesen
 Beschluss nicht berührt. Der Zugang der Mitglieder zu diesen Mitteln richtet sich
 nach den Geschäftsgrundsätzen und Gepflogenheiten des Fonds und hängt nicht
 davon ab, ob der Fonds Kredite aufgrund dieses Beschlusses aufnehmen kann.
+
+7
+
+0.941.16
 Art. 11
+
+Handel Geld. Mass und Gewicht. Edelmetalle
 
 Rückzahlung durch den Fonds
 
-a) Vorbehaltlich der anderen Bestimmungen des Artikels 11 zahlt der Fonds fünf
+a) Vorbehaltlich der anderen Bestimmungen des Artikels 11 zahlt der Fonds zehn
 Jahre nach der Überweisung durch einen Teilnehmer diesem Teilnehmer einen
 Betrag zurück, der dem gemäss Artikel 12 errechneten Gegenwert der Überweisung
 entspricht. Falls das ziehende Land, für dessen Kauf nach diesem Beschluss Mittel
-bereitgestellt wurden, den Rückkauf früher als fünf Jahre nach dem Kauf tätigt, so
+bereitgestellt wurden, den Rückkauf früher als zehn Jahre nach dem Kauf tätigt, so
 zahlt der Fonds den Teilnehmern den entsprechenden Betrag während der Vierteljahres-Periode, in welcher der Rückkauf stattfindet, gemäss Artikel 11 d) zurück.
 Die Rückzahlung gemäss diesem Artikel 11 a) oder gemäss Artikel 11 c) erfolgt,
 nach Ermessen des Fonds, wenn immer möglich in der aufgenommenen Währung,
@@ -347,30 +368,42 @@ in der Währung des Teilnehmers oder in Sonderziehungsrechten in einer Höhe, so
 dass der Bestand des Teilnehmers an Sonderziehungsrechten die festgelegte Grenze
 gemäss Artikel XIX Absatz 4 des IWF-Übereinkommens nicht überschreitet, oder,
 falls der Teilnehmer damit einverstanden ist, dass bei einer solchen Rückzahlung
-diese Grenze überschritten wird, in frei verwendbaren Währungen oder mit Zustimmung des Teilnehmers in anderen tatsächlich konvertierbaren Währungen.
-7
-
-0.941.16
-
-Handel
-
+diese Grenze überschritten wird, in frei verwendbaren Währungen oder mit Zustimmung des Teilnehmers in anderen tatsächlich konvertierbaren Währungen.8
 b) Der Fonds kann nach Konsultationen mit den Teilnehmern eine teilweise oder
-volle Rückzahlung an einen oder mehrere Teilnehmer vor dem in Artikel 11 a)
-vorgeschriebenen Zeitpunkt nach Artikel 11 d) vornehmen. Die Rückzahlung nach
+volle Rückzahlung an einen oder mehrere Teilnehmer vor dem in Artikel 11 a) vorgeschriebenen Zeitpunkt nach Artikel 11 d) vornehmen. Die Rückzahlung nach
 diesem Artikel 11 b) erfolgt nach Wahl des Fonds in der Währung des Teilnehmers,
 in der aufgenommenen Währung oder in Sonderziehungsrechten in einer Höhe, so
 dass der Bestand des Teilnehmers an Sonderziehungsrechten die festgelegte Grenze
 gemäss Artikel XIX Absatz 4 des IWF-Übereinkommens nicht überschreitet, oder,
 falls der Teilnehmer damit einverstanden ist, dass bei einer solchen Rückzahlung
-diese Grenze überschritten wird, in frei verwendbaren Währungen oder mit Zustimmung des Teilnehmers in tatsächlich konvertierbaren Währungen.
+diese Grenze überschritten wird, in frei verwendbaren Währungen oder mit Zustimmung des Teilnehmers in tatsächlich konvertierbaren Währungen.9
 c) Ist eine Verringerung der Bestände des Fonds an der Währung eines ziehenden
 Landes auf einen Kauf von unter diesem Beschluss aufgenommener Währung zurückzuführen, so zahlt der Fonds unverzüglich einen gleich hohen Betrag zurück.
 Schuldet der Fonds einem Teilnehmer aufgrund von Überweisungen zur Finanzierung einer Reservetranchen-Ziehung eines Landes Beträge und verringern sich die
 keiner Rückkaufspflicht unterliegenden Bestände des Fonds an der Währung des
 ziehenden Landes aufgrund von Nettoverkäufen dieser Währung während einer
-Vierteljahres-Periode, auf die sich ein Haushaltsplan erstreckt, so zahlt der Fonds zu
-Beginn der nächsten Vierteljahres-Periode einen dieser Verringerung entsprechenden Betrag zurück. Zahlungen nach Artikel 11 c) werden unter den Teilnehmern
-gemäss Artikel 11 d) aufgeteilt.
+Vierteljahres-Periode, so zahlt der Fonds zu Beginn der nächsten VierteljahresPeriode einen dieser Verringerung entsprechenden Betrag zurück. Zahlungen nach
+Artikel 11 c) werden unter den Teilnehmern gemäss Artikel 11 d) aufgeteilt.10
+
+8
+
+9
+
+10
+
+8
+
+Fassung gemäss den Beschlüssen Nr. 15014-(11/110) vom 16. Nov. 2011 und Nr. 16079(16/99) vom 4. Nov. 2016 des Exekutivrates des IWF, in Kraft getreten für die Schweiz
+am 17. Nov. 2017 (AS 2017 5031).
+Fassung gemäss den Beschlüssen Nr. 15014-(11/110) vom 16. Nov. 2011 und Nr. 16079(16/99) vom 4. Nov. 2016 des Exekutivrates des IWF, in Kraft getreten für die Schweiz
+am 17. Nov. 2017 (AS 2017 5031).
+Fassung gemäss den Beschlüssen Nr. 15014-(11/110) vom 16. Nov. 2011 und Nr. 16079(16/99) vom 4. Nov. 2016 des Exekutivrates des IWF, in Kraft getreten für die Schweiz
+am 17. Nov. 2017 (AS 2017 5031).
+
+Neue Kreditvereinbarungen des IWF
+
+0.941.16
+
 d) Rückzahlungen gemäss Artikel 11 a) zweiter Satz, 11 b) und c) werden unter den
 Teilnehmern unter Berücksichtigung des in Artikel 6 a) angegebenen Ziels, verfügbare Verpflichtungen der Teilnehmer zu erlangen, die proportional dem Umfang
 ihrer Kreditvereinbarungen entsprechen, aufgeteilt. Für jeden Teilnehmer beziehen
@@ -385,13 +418,6 @@ der Geschäftsführende Direktor Abrufe an einzelne Teilnehmer, im Rahmen ihrer
 Kreditvereinbarungen die erforderlichen Beträge zur Verfügung zu stellen, sofern
 deren verfügbare Verpflichtungen nicht überschritten werden. Zum Zeitpunkt des
 Abrufs und falls vom Teilnehmer, der eine vorzeitige Rückzahlung beantragt, gewünscht:
-
-8
-
-Neue Kreditvereinbarungen des Internationalen Währungsfonds
-
-0.941.16
-
 i)
 
 haben Teilnehmer, die erforderliche Beträge im Rahmen ihrer Kreditvereinbarungen nicht in frei verwendbarer Währung liefern, sicherzustellen, dass
@@ -413,6 +439,12 @@ Art. 12
 Umrechnungskurse
 
 a) Der Wert jeder Übertragung wird zum Zeitpunkt der Absendung des Übertragungsauftrags berechnet. Die Berechnung ist auf der Grundlage des Sonderziehungsrechts gemäss Artikel XIX Absatz 7 a) des IWF-Übereinkommens vorzunehmen. Der Fonds ist zur Rückzahlung eines entsprechenden Wertes verpflichtet.
+9
+
+0.941.16
+
+Handel Geld. Mass und Gewicht. Edelmetalle
+
 b) Für alle Zwecke dieses Beschlusses ist der Wert einer Währung in Sonderziehungsrechten vom Fonds gemäss Regel O–2 der Geschäftsbestimmungen des Fonds
 zu errechnen.
 Art. 13
@@ -445,15 +477,12 @@ Absatz 1 des IWF-Übereinkommens bezeichnete andere Fiskalstelle ist
 
 iii) eine amtliche Stelle ist, die als Inhaberin von Sonderziehungsrechten gemäss
 Artikel XVII Absatz 3 des IWF-Übereinkommens vorgeschrieben ist.
-9
-
-0.941.16
-
-Handel
-
 c) Ab dem Valutatag der Übertragung wird die übertragene Forderung vom Empfänger zu den gleichen Bedingungen gehalten wie die Forderungen, die auf seine
 Kreditvereinbarungen zurückgehen (falls die Empfänger Teilnehmer sind), oder zu
 denen der Übertragende die Forderung innehatte (falls die Empfänger Nicht-Teilnehmer sind), mit den folgenden Ausnahmen:
+
+10
+
 i)
 
 der Forderungsempfänger darf eine vorzeitige Rückzahlung der übertragenen Forderung aufgrund der Zahlungsbilanzlage gemäss Artikel 11 e) nur
@@ -469,6 +498,10 @@ auf die Währung des Teilnehmers:
 A) auf die Währung des Forderungsempfängers, falls der Forderungsempfänger Mitglied ist,
 B) auf die Währung des Mitglieds, falls der Forderungsempfänger eine Institution des Mitglieds ist,
 C) auf eine vom Fonds beschlossene frei verwendbare Währung in den anderen Fällen;
+
+Neue Kreditvereinbarungen des IWF
+
+0.941.16
 
 iii) nach diesem Artikel 13 übertragene Forderungen gelten als gezogene erforderliche Beträge des ersten übertragenden Teilnehmers zwecks Ermittlung
 der verfügbaren Verpflichtung nach seiner Kreditvereinbarung; von einem
@@ -488,13 +521,6 @@ erfolgen schriftlich oder mittels raschem Kommunikationsmittel und sind an die
 Fiskalstelle oder von der Fiskalstelle des teilnehmenden Mitglieds, die gemäss
 Artikel V Absatz 1 des IWF-Übereinkommens und Regel G-1 der Geschäftsbestimmungen des Fonds bezeichnet worden ist, zu übermitteln, falls der Forderungsempfänger ein Mitglied ist, oder direkt an einen Forderungsempfänger oder von einem
 solchen, wenn der Forderungsempfänger Nicht-Mitglied ist.
-
-10
-
-Neue Kreditvereinbarungen des Internationalen Währungsfonds
-
-0.941.16
-
 h) Bei teilweiser oder gesamthafter Übertragung der Forderung in der VierteljahresPeriode, wie in Artikel 9 b) beschrieben, leistet der Fonds im Umfang der für diese
 ganze Periode übertragenen Forderung Zinszahlungen an den Forderungsempfänger.
 i) Falls nicht anderweitig zwischen dem Fonds und dem Forderungsempfänger, der
@@ -510,7 +536,13 @@ Forderung in Form eines Schuldscheins durch eine Darlehensforderung zu den
 gleichen materiellen Bedingungen ersetzt.
 l) Sekundäre Transaktionen betreffend Forderungen nach diesem Beschluss sowie
 die Übertragung von Zinsen auf Beteiligungen an Forderungen sind verboten.
+
+11
+
+0.941.16
 Art. 14
+
+Handel Geld. Mass und Gewicht. Edelmetalle
 
 Benachrichtigung
 
@@ -533,12 +565,7 @@ b) Sieht ein Teilnehmer seine Interessen durch eine Änderung, gegen die er gest
 Beschluss durch Benachrichtigung des Fonds und der anderen Teilnehmer innerhalb
 von 90 Tagen nach der Annahme der Änderung zurückzutreten. Diese Bestimmung
 kann nur mit der Zustimmung aller Teilnehmer geändert werden.
-11
-
-0.941.16
 Art. 16
-
-Handel
 
 Rücktritt
 
@@ -561,6 +588,12 @@ a) Das Recht des Fonds, gemäss Artikel 6, 11 e) und 23 Abrufe vorzunehmen, und
 die Pflicht, gemäss Artikel 11 Rückzahlungen vorzunehmen, werden für die Dauer
 einer Einstellung der Geschäfte gemäss Artikel XXVII des IWF-Übereinkommens
 ausgesetzt.
+12
+
+Neue Kreditvereinbarungen des IWF
+
+0.941.16
+
 b) Im Fall der Liquidation des Fonds enden die Kreditvereinbarungen, und die vom
 Fonds geschuldeten Beträge stellen Verbindlichkeiten gemäss Anhang K des IWFÜbereinkommens dar. Im Sinne von Absatz 1 a) des Anhangs K ist die Währung, in
 der die Verbindlichkeit des Fonds zahlbar ist, zunächst die aufgenommene Währung, dann die Währung des Teilnehmers und schliesslich die Währung des ziehenden Landes, für dessen Käufe die Teilnehmer in Verbindung mit Abrufen nach
@@ -569,7 +602,7 @@ Art. 19
 
 Laufzeit und Verlängerung
 
-a) Dieser Beschluss bleibt bis zum 16. November 2012 gültig. Bei Erneuerung
+a) Dieser Beschluss bleibt bis zum 16. November 2022 gültig. Bei Erneuerung
 dieses Beschlusses für eine Laufzeit, die auf den in diesem Artikel 19 a) bezeichneten Zeitraum folgt, überprüfen der Fonds und die Teilnehmer die Funktionsweise
 dieses Beschlusses, insbesondere:
 i)
@@ -578,19 +611,14 @@ die Erfahrungen mit dem Aktivierungszeitraum; und
 
 ii)
 
-die Auswirkung der Vierzehnten Allgemeinen Quotenüberprüfung des gesamten Quotenvolumens, und beraten über allfällige Abänderungen.
+die Auswirkung der Fünfzehnten Allgemeinen Quotenüberprüfung des gesamten Quotenvolumens;
 
+und beraten über allfällige Abänderungen.11
 b) Der Fonds kann eine oder mehrere Verlängerungen der Laufzeit dieses Beschlusses, auch mit Abänderungen, vorbehaltlich der Artikel 4 b), 15 b) und 16, beschliessen. Der Fonds hat einen allfälligen Beschluss über Verlängerung und Änderung
 spätestens zwölf Monate vor Ablauf des in Artikel 19 a) vorgeschriebenen Zeitraums zu fassen. Jeder Teilnehmer kann dem Fonds spätestens sechs Monate vor
 Ablauf des in Artikel 19 a) vorgeschriebenen Zeitraums mitteilen, dass er sich am
 verlängerten Beschluss nicht mehr beteiligt. Erfolgt keine derartige Mitteilung, so
 wird davon ausgegangen, dass der Teilnehmer sich am verlängerten Beschluss
-12
-
-Neue Kreditvereinbarungen des Internationalen Währungsfonds
-
-0.941.16
-
 weiter beteiligt. Durch Rücktritt eines Teilnehmers gemäss Artikel 19 b) verliert
 dieser, ohne Rücksicht darauf, ob er im Anhang aufgeführt ist oder nicht, nicht das
 Recht auf erneuten Beitritt gemäss Artikel 3 b).
@@ -601,7 +629,18 @@ so hört er auf, Teilnehmer im Rahmen dieses Beschlusses zu sein, doch gelten di
 Artikel 8 bis einschliesslich 14, 17 und 18 b) des Beschlusses ab dem Zeitpunkt
 dieses Rücktritts auch weiterhin für die Verschuldung des Fonds aus der früheren
 Kreditvereinbarung, bis die Rückzahlung abgeschlossen ist.
+
+11
+
+Fassung gemäss den Beschlüssen Nr. 15014-(11/110) vom 16. Nov. 2011 und Nr. 16079(16/99) vom 4. Nov. 2016 des Exekutivrates des IWF, in Kraft getreten für die Schweiz
+am 17. Nov. 2017 (AS 2017 5031).
+
+13
+
+0.941.16
 Art. 20
+
+Handel Geld. Mass und Gewicht. Edelmetalle
 
 Auslegung
 
@@ -616,31 +655,19 @@ Verhältnis zu den Allgemeinen Kreditvereinbarungen und
 assoziierten Kreditvereinbarungen
 
 a) Erwägt der Fonds eine Aktivierung der Neuen Kreditvereinbarungen oder der
-Allgemeinen Kreditvereinbarungen4, so soll er dem Grundsatz folgen, wonach für
+Allgemeinen Kreditvereinbarungen12, so soll er dem Grundsatz folgen, wonach für
 die Kreditgewährung zuerst und hauptsächlich die Neuen Kreditvereinbarungen
 angerufen werden; ausser wenn ein Vorschlag für die Einführung eines Aktivierungszeitraums gemäss den Neuen Kreditvereinbarungen nach Artikel 5 a) nicht
 akzeptiert wird, kann ein Vorschlag für weitere Abrufe gemäss den Allgemeinen
 Kreditvereinbarungen unterbreitet werden.
-b) Ausstehende Ziehungen und verfügbare Verpflichtungen unter den Neuen Kreditvereinbarungen und den Allgemeinen Kreditvereinbarungen sollen 367 467,36
+b) Ausstehende Ziehungen und verfügbare Verpflichtungen unter den Neuen Kreditvereinbarungen und den Allgemeinen Kreditvereinbarungen sollen 180 572,58
 Millionen SZR oder einen gemäss diesem Beschluss geltenden Gesamtbetrag der
 Kreditvereinbarungen nicht überschreiten. Die verfügbare Verpflichtung eines
 Teilnehmers unter den Neuen Kreditvereinbarungen reduziert sich pro tanto durch
 ausstehende Ziehungen beim Teilnehmer und Verpflichtungen des Teilnehmers
 unter den Allgemeinen Kreditvereinbarungen. Die verfügbare Verpflichtung eines
 Teilnehmers unter den Allgemeinen Kreditvereinbarungen reduziert sich pro tanto
-im Umfang, in welchem seine Kreditvereinbarung unter den Allgemeinen Kredit-
-
-4
-
-SR 0.941.15
-
-13
-
-0.941.16
-
-Handel
-
-vereinbarungen seine verfügbare Verpflichtung unter den Neuen Kreditvereinbarungen überschreitet.
+im Umfang, in welchem seine Kreditvereinbarung unter den Allgemeinen Kreditvereinbarungen seine verfügbare Verpflichtung unter den Neuen Kreditvereinbarungen überschreitet.13
 c) Verweise auf Ziehungen und Verpflichtungen unter den Allgemeinen Kreditvereinbarungen schliessen Ziehungen und Verpflichtungen unter den assoziierten
 Kreditvereinbarungen, auf welche Artikel 23 der Allgemeinen Kreditvereinbarungen
 verweist, mit ein.
@@ -650,22 +677,36 @@ Andere Kreditvereinbarungen
 
 Dieser Beschluss schliesst in keiner Weise aus, dass der Fonds auch andere Arten
 von Kreditvereinbarungen eingeht.
-Art. 23
+
+12
+13
+
+14
+
+SR 0.941.15
+Fassung gemäss den Beschlüssen Nr. 15014-(11/110) vom 16. Nov. 2011 und Nr. 16079(16/99) vom 4. Nov. 2016 des Exekutivrates des IWF, in Kraft getreten für die Schweiz
+am 17. Nov. 2017 (AS 2017 5031).
+
+Neue Kreditvereinbarungen des IWF
+
+Art. 2314
+
+0.941.16
 
 Übergangsvereinbarungen für laut Beschluss Nr. 14577-(10/35)
 angenommene Änderungen
 
 Stellt ein Teilnehmer, der Forderungen in Form von Darlehen oder Schuldscheinen
 innehat, im Rahmen von bilateralen Kreditvereinbarungen, die der Fonds vor dem
-Inkrafttreten dieser in Beschluss Nr. 14577-(10/35) vom 12. April 2010 niedergelegten Änderungen abgeschlossen hat, einen Antrag an den Fonds, so nimmt der
-Geschäftsführende Direktor gemäss der Kreditvereinbarung des Teilnehmers Abrufe zur Rückzahlung der Forderungen vor. Ähnlich werden auf Antrag des betreffenden Teilnehmers Abrufe an einen Teilnehmer gerichtet, der eine teilnehmende
-Institution für die Rückzahlung der Forderungen ist, die das Mitglied, dessen amtliche Institution er ist, die Zentralbank oder eine vom Mitglied bezeichnete andere
-Fiskalstelle innehat; oder es werden Abrufe an einen Teilnehmer gerichtet, der
-Mitglied für die Rückzahlung von Forderungen ist, welche die Zentralbank oder eine
-vom Mitglied bezeichnete andere Fiskalstelle innehat. Unbeschadet von Artikel 11
-a) entspricht die Fälligkeit der Forderungen gemäss Kreditvereinbarungen infolge
-solcher Abrufe jener der Forderung gemäss der bilateralen Kreditvereinbarung, für
-deren Rückzahlung der Abruf getätigt wurde.
+11. März 2011 abgeschlossen hat, einen Antrag an den Fonds, so nimmt der Geschäftsführende Direktor gemäss der Kreditvereinbarung des Teilnehmers Abrufe
+zur Rückzahlung der Forderungen vor. Ähnlich werden auf Antrag des betreffenden
+Teilnehmers Abrufe an einen Teilnehmer gerichtet, der eine teilnehmende Institution
+für die Rückzahlung der Forderungen ist, die das Mitglied, dessen amtliche Institution er ist, die Zentralbank oder eine vom Mitglied bezeichnete andere Fiskalstelle
+innehat; oder es werden Abrufe an einen Teilnehmer gerichtet, der Mitglied für die
+Rückzahlung von Forderungen ist, welche die Zentralbank oder eine vom Mitglied
+bezeichnete andere Fiskalstelle innehat. Unbeschadet von Artikel 11 a) entspricht
+die Fälligkeit der Forderungen gemäss Kreditvereinbarungen infolge solcher Abrufe
+jener der Forderung gemäss der bilateralen Kreditvereinbarung, für deren Rückzahlung der Abruf getätigt wurde.
 Art. 24
 
 Verspätete Ziehung
@@ -676,82 +717,34 @@ neuen Teilnehmer vertreten, diesem Beschluss nach Artikel 3c) beigetreten sind.
 
 14
 
+Fassung gemäss den Beschlüssen Nr. 15014-(11/110) vom 16. Nov. 2011 und Nr. 16079(16/99) vom 4. Nov. 2016 des Exekutivrates des IWF, in Kraft getreten für die Schweiz
+am 17. Nov. 2017 (AS 2017 5031).
+
+15
+
 0.941.16
 
-Neue Kreditvereinbarungen des Internationalen Währungsfonds
+Handel Geld. Mass und Gewicht. Edelmetalle
 
-Anhang I
+Anhang I15
 
-Teilnehmer und Höhe der Kreditvereinbarungen5
-(in Millionen Sonderziehungsrechten)
-Gegenwärtige
-Kreditvereinbarungen
-
-Neue
-Kreditvereinbarungen
-
-801,29
-956,60
-340,00
-367,01
-3 518,75
-340,00
-2 549,29
-1 752,95
-3 518,75
-1 380,99
-340,00
-341,29
-340,00
-340,00
-1 301,85
-378,88
-407,57
-1 760,86
-849,76
-1 540,26
-340,00
-664,77
-340,00
-2 549,29
-6 639,83
-340,00
-
-4 370,41
-7 861,85
-1 360,00
-3 207,78
-25 370,81
-2 231,76
-18 657,38
-13 578,03
-65 953,20
-7 624,43
-6 583,44
-341,29
-970,59
-340,00
-9 043,72
-3 870,94
-3 579,24
-11 126,03
-4 439,74
-10 905,42
-1 276,52
-6 702,18
-340,00
-18 657,38
-69 074,27
-340,00
+Teilnehmer und Höhe der Kreditvereinbarungen
+(in Millionen Sonderziehungsrechten)16
+Neue Kreditvereinbarungen
 
 Gegenwärtige Teilnehmer
 Australien
+Bank von Portugal
 Belgien
+Brasilien
 Chilenische Zentralbank
+China
 Dänische Nationalbank
 Deutsche Bundesbank
 Finnland
 Frankreich
+Indien
+Israelische Zentralbank
 Italien
 Japan
 Kanada
@@ -759,100 +752,114 @@ Republik Korea
 Kuwait
 Luxemburg
 Malaysia
+Mexiko
 Niederlande
+Neuseeland
 Norwegen
+Russland
 Österreich
+Philippinische Zentralbank
+Polnische Nationalbank
+15
+
+16
+
+16
+
+2 220,45
+783,50
+3 994,33
+4 440,91
+690,97
+15 860,38
+1 629,76
+12 890,02
+1 133,88
+9 479,16
+4 440,91
+340,00
+6 898,52
+33 508,50
+3 873,71
+3 344,82
+341,29
+493,12
+340,00
+2 537,66
+4 594,80
+340,00
+1 966,69
+4 440,91
+1 818,49
+340,00
+1 285,40
+
+Fassung gemäss den Beschlüssen Nr. 15014-(11/110) vom 16. Nov. 2011 und Nr. 16079(16/99) vom 4. Nov. 2016 des Exekutivrates des IWF, in Kraft getreten für die Schweiz
+am 17. Nov. 2017 (AS 2017 5031).
+Kreditvereinbarungen betragen mindestens 340 Millionen Sonderziehungsrechte.
+
+0.941.16
+
+Neue Kreditvereinbarungen des IWF
+
+Neue Kreditvereinbarungen
+
 Saudi-Arabien
 Schwedische Reichsbank
 Schweizerische Nationalbank
 Singapur
 Spanien
+Südafrika
 Thailand
 Vereinigtes Königreich
 Vereinigte Staaten von Amerika
 Währungsbehörde von Hongkong
-
-5
-
-Kreditvereinbarungen betragen mindestens 340 Millionen Sonderziehungsrechte.
-
-15
-
-0.941.16
-
-Handel
-
-Gegenwärtige
-Kreditvereinbarungen
-
-Neue
-Kreditvereinbarungen
-
-…
-…
-…
-…
-…
-…
-…
-…
-…
-…
-…
-…
-…
-
-8 740,82
-31 217,22
-1 654,51
-8 740,82
-1 885,52
-500,00
-4 994,76
-624,34
-340,00
-1 542,13
-8 740,82
-340,00
-340,00
-
-Neue Teilnehmer
-Brasilien
-China
-Griechenland
-Indien
-Irland
-Israelische Zentralbank
-Mexikanische Zentralbank
-Neuseeland
-Philippinen
-Portugal
-Russland
-Südafrika
 Zypern
+
+5 652,74
+2 255,68
+5 540,66
+648,55
+3 405,14
+340,00
+340,00
+9 479,16
+28 202,47
+340,00
+340,00
+
 Total
 
-16
+180 572,58
 
-367 467,36
+Neue Teilnehmer
+Griechenland
+Irland
+Total nach Beitritt der neuen
+Teilnehmer
 
-Neue Kreditvereinbarungen des Internationalen Währungsfonds
+840,60
+957,97
+182 371,15
+
+17
 
 0.941.16
-Anhang II
+
+Handel Geld. Mass und Gewicht. Edelmetalle
+
+Anhang II17
 
 Allgemeine Geschäftsbedingungen des
 Internationalen Währungsfonds unter den
 Neuen Kreditvereinbarungen («NKV»)
 Unten folgen die Allgemeinen Geschäftsbedingungen des Internationalen Währungsfonds («Fonds») für Schuldscheine («Schuldscheine»), die gemäss Artikel 8
-und 13 k) des Beschlusses Nr. 11428-(97/6) des Exekutivrats vom 27. Januar 19976
-über die geänderten Neuen Kreditvereinbarungen («NKV-Beschluss») niedergelegt
-sind. In den vorliegenden Allgemeinen Geschäftsbedingungen nicht anderweitig
-definierte Begriffe besitzen die Bedeutung, die ihnen der NKV-Beschluss zuschreibt.
+und 13 k) des Beschlusses Nr. 11428-(97/6) des Exekutivrats vom
+27. Januar 199718 über die geänderten Neuen Kreditvereinbarungen («NKVBeschluss») niedergelegt sind. In den vorliegenden Allgemeinen Geschäftsbedingungen nicht anderweitig definierte Begriffe besitzen die Bedeutung, die ihnen
+der NKV-Beschluss zuschreibt.
 Art. 1
 
-Ausstellung von Schuldscheinen an Teilnehmer und
-andere Inhaber
+Ausstellung von Schuldscheinen an Teilnehmer und andere Inhaber
 
 a) Gemäss Artikel 8 a) des NKV-Beschlusses stellt der Fonds dem Teilnehmer auf
 dessen Antrag für den Betrag des nach seiner Kreditvereinbarung an ihn gerichteten
@@ -877,17 +884,22 @@ Inhaberin des Schuldscheins.
 b) Der Fonds stellt dem Inhaber eines Schuldscheins auf dessen Antrag einen eingetragenen Schuldschein aus, welcher materiell den Regelungen im Anhang zu diesen
 Allgemeinen Geschäftsbedingungen entspricht, einschliesslich und uneingeschränkt
 der Legende zu Einschränkungen zur Übertragung von Schuldscheinen. Jeder eingetragene Schuldschein trägt als Valutadatum das Kaufdatum des Schuldscheins oder
-das Valutadatum der Darlehensforderung, gegen die er nach Artikel 13 k) des NKVBeschlusses ausgetauscht wurde, und wird auf den Namen des betreffenden Inhabers
-6
+das Valutadatum der Darlehensforderung, gegen die er nach Artikel 13 k) des NKV17
 
+18
+
+18
+
+Bereinigt gemäss den Beschlüssen Nr. 15014-(11/110) vom 16. Nov. 2011 und
+Nr. 16079-(16/99) vom 4. Nov. 2016 des Exekutivrates des IWF, in Kraft getreten für die
+Schweiz am 17. Nov. 2017 (AS 2017 5031).
 [AS 2002 3614]
 
-17
+Neue Kreditvereinbarungen des IWF
 
 0.941.16
 
-Handel
-
+Beschlusses ausgetauscht wurde, und wird auf den Namen des betreffenden Inhabers
 ausgestellt. Soweit nicht vom Inhaber und vom Fonds anderweitig vereinbart, nimmt
 der Fonds die eingetragenen Schuldscheine für den Inhaber in Verwahrung, und die
 Zustimmung zur Verwahrung durch den Fonds stellt die Übergabe der eingetragenen
@@ -896,8 +908,9 @@ Art. 3
 
 Zinsen
 
-a) Der Fonds zahlt auf Schuldscheine Zinsen in der Höhe des kombinierten Marktzinssatzes, welchen er jeweils zur Bestimmung des Satzes errechnet, zu dem er
-Bestände an Sonderziehungsrechten verzinst, oder eines höheren Satzes, auf den
+a) Der Fonds zahlt auf Schuldscheine Zinsen in der Höhe des kombinierten
+Marktzinssatzes, welchen er jeweils zur Bestimmung des Satzes errechnet, zu dem
+er Bestände an Sonderziehungsrechten verzinst, oder eines höheren Satzes, auf den
 sich der Fonds und Teilnehmer, die zusammen 85 Prozent aller Kreditvereinbarungen gemäss dem NKV-Beschluss vertreten, einigen.
 b) Die Zinsen fallen täglich an und sind so bald wie möglich jeweils nach dem
 31. Juli, 31. Oktober, 31. Januar und 30. April zu zahlen.
@@ -910,7 +923,7 @@ Art. 4
 
 Fälligkeit und Rückzahlung durch den Fonds
 
-a) Die Fälligkeit der Schuldscheine beträgt fünf Jahre, sofern der gemäss Artikel 13 k) des NKV-Beschlusses ausgegebene Schuldschein die gleiche Fälligkeit
+a) Die Fälligkeit der Schuldscheine beträgt zehn Jahre, sofern der gemäss Artikel 13 k) des NKV-Beschlusses ausgegebene Schuldschein die gleiche Fälligkeit
 besitzt wie die Darlehensforderung, gegen die er ausgetauscht wurde. Die Rückzahlung des Kapitals des Schuldscheins an den Inhaber erfolgt gemäss Artikel 11 des
 NKV-Beschlusses.
 b) Falls nicht anderweitig zwischen dem Fonds und dem Inhaber, der entweder eine
@@ -931,15 +944,16 @@ bei Übertragung des Schuldscheins gemäss Artikel 6 dieser Allgemeinen
 Geschäftsbedingungen;
 
 iii) bei Austausch des Schuldscheins gegen eine Darlehensforderung gemäss Artikel 13 k) des NKV-Beschlusses.
-Ist die vorzeitige Rückzahlung geringer als der Kapitalbetrag des Schuldscheins, so
-entwertet der Fonds den alten Schuldschein und stellt einen neuen Schuldschein über
-den Restbetrag aus.
-18
 
-Neue Kreditvereinbarungen des Internationalen Währungsfonds
+19
 
 0.941.16
 
+Handel Geld. Mass und Gewicht. Edelmetalle
+
+Ist die vorzeitige Rückzahlung geringer als der Kapitalbetrag des Schuldscheins, so
+entwertet der Fonds den alten Schuldschein und stellt einen neuen Schuldschein über
+den Restbetrag aus.
 d) Eingetragene Schuldscheine, die der Fonds zu entwerten hat, die sich aber noch
 nicht in seiner Verwahrung befinden, übergibt der Inhaber dem Fonds zur Entwertung.
 Art. 5
@@ -981,6 +995,8 @@ seine Kreditvereinbarungen zurückgehen (falls die Empfänger am NKV teilnehmen)
 die Empfänger nicht am NKV teilnehmen), mit den folgenden Ausnahmen:
 i)
 
+20
+
 der Schuldscheinempfänger darf eine vorzeitige Rückzahlung des übertragenen Schuldscheins aufgrund der Zahlungsbilanzlage gemäss Artikel 11 e)
 des NKV-Beschlusses nur beantragen, wenn er ein Mitglied oder eine Institution eines Mitglieds ist, dessen Zahlungsbilanz- und Reserveposition zum
 Zeitpunkt der Überweisung ausreichend stark ist, so dass seine Währung in
@@ -989,21 +1005,19 @@ im Fall der HKMA, wenn die Zahlungsbilanzposition von Hongkong nach
 Ermessen des Fonds zum Zeitpunkt der Überweisung ausreichend stark ist,
 um dieses Recht zu begründen;
 
+Neue Kreditvereinbarungen des IWF
+
 ii)
-
-ist der Schuldscheinempfänger Nicht-Mitglied, so beziehen sich Verweise
-auf die Währung des Teilnehmers in Artikel 11 des NKV-Beschlusses:
-
-19
 
 0.941.16
 
-Handel
-
+ist der Schuldscheinempfänger Nicht-Mitglied, so beziehen sich Verweise
+auf die Währung des Teilnehmers in Artikel 11 des NKV-Beschlusses:
 A) auf die Währung des Schuldscheinempfängers, falls der Schuldscheinempfänger ein Mitglied ist,
 B) auf die Währung des Mitglieds, falls der Schuldscheinempfänger eine
 Institution des Mitglieds ist,
 C) auf eine vom Fonds beschlossene frei verwendbare Währung in den anderen Fällen;
+
 iii) nach Artikel 6 übertragene Schuldscheine gelten als gezogene erforderliche
 Beträge des ersten übertragenden Teilnehmers zwecks Ermittlung der verfügbaren Verpflichtung nach seiner Kreditvereinbarung; von einem Teilnehmer empfangene Schuldscheine gelten nicht als gezogene erforderliche
 Beträge dieses Empfängers zwecks Ermittlung der verfügbaren Verpflichtung nach seiner Kreditvereinbarung.
@@ -1029,15 +1043,16 @@ direkt an einen Empfänger oder von einem solchen, falls der Empfänger NichtMit
 i) Bei teilweiser oder gesamthafter Übertragung des Schuldscheins in der Vierteljahres-Periode, wie in Artikel 3 b) dieser Allgemeinen Geschäftsbedingungen beschrieben, zahlt der Fonds im Umfang des für diese ganze Periode übertragenen
 Schuldscheins Zinsen an den Schuldscheinempfänger.
 j) Auf Anfrage leistet der Fonds Unterstützung bei der Vereinbarung von Übertragungen.
-k) Bei allen Übertragungen nach Artikel 6 entwertet der Fonds den gesamthaft oder
-teilweise übertragenen Schuldschein; ist der Schuldschein eingetragen, so hat der
-Übertragende den eingetragenen Schuldschein als Voraussetzung für die Übertra20
 
-Neue Kreditvereinbarungen des Internationalen Währungsfonds
+21
 
 0.941.16
 
-gung zur Entwertung zu übergeben, sofern dieser nicht bereits vom Fonds verwahrt
+Handel Geld. Mass und Gewicht. Edelmetalle
+
+k) Bei allen Übertragungen nach Artikel 6 entwertet der Fonds den gesamthaft oder
+teilweise übertragenen Schuldschein; ist der Schuldschein eingetragen, so hat der
+Übertragende den eingetragenen Schuldschein als Voraussetzung für die Übertragung zur Entwertung zu übergeben, sofern dieser nicht bereits vom Fonds verwahrt
 wird. Nach Entwertung des entsprechenden Schuldscheins stellt der Fonds für den
 übertragenen Kapitalbetrag und gegebenenfalls für den teilweise vom Fonds zurückbehaltenen Kapitalbetrag einen neuen Schuldschein auf den Namen des Schuldscheinempfängers aus. Der neue Schuldschein trägt dasselbe Ausstellungsdatum und
 dasselbe Fälligkeitsdatum (einschliesslich Fälligkeitsdaten infolge von Verlängerungen) wie der entwertete Schuldschein. Form und Übergabe der neuen Schuldscheine
@@ -1074,11 +1089,11 @@ Zeitpunkt geltenden NKV-Beschlusses. Gemäss Artikel 8 a) des NKV-Beschlusses
 angenommene Änderungen dieser Allgemeinen Geschäftsbedingungen gelten für
 alle nach dem NKV-Beschluss ausgestellten ausstehenden Schuldscheine.
 
-21
+22
 
 0.941.16
 
-Handel
+Neue Kreditvereinbarungen des IWF
 
 Formular für eingetragene NKV-Schuldscheine
 Nr. ........................................................
@@ -1090,7 +1105,7 @@ Eingetragener NKV-Schuldschein
 Ausgabedatum: .................................................
 Fälligkeitsdatum: .............................................
 Der Internationale Währungsfonds («der Fonds») erklärt aufgrund der erhaltenen
-Gegenleistung und verspricht hiermit, dem eingetragenen Inhaber dieses Schuldscheins, ................................................................................................ den Betrag von
+Gegenleistung und verspricht hiermit, dem eingetragenen Inhaber dieses Schuldscheins, ............................................................................................... den Betrag von
 ................................................. Sonderziehungsrechten (SZR .......) zum oben angegebenen Fälligkeitsdatum zu zahlen und wie unten dargelegt Zinsen dafür zu leisten.
 Dieser Schuldschein wird in Übereinstimmung mit den Neuen Kreditvereinbarungen
 («NKV») und den vom Internationalen Währungsfonds im Rahmen der Neuen
@@ -1116,13 +1131,13 @@ Interessen aus Beteiligungen an diesem Schuldschein sind verboten.
 Der Fonds zahlt für diesen Schuldschein Zinsen in der Höhe des kombinierten
 Marktzinssatzes, welchen er jeweils zur Bestimmung des Satzes errechnet, zu dem
 er Bestände an Sonderziehungsrechten verzinst, oder eines höheren Satzes, auf den
-sich der Fonds und Teilnehmer, die zusammen 85 Prozent aller Kreditvereinbarun22
-
-Neue Kreditvereinbarungen des Internationalen Währungsfonds
+23
 
 0.941.16
 
-gen im Rahmen der NKV vertreten, einigen. Die Zinsen fallen täglich an und sind so
+Handel Geld. Mass und Gewicht. Edelmetalle
+
+sich der Fonds und Teilnehmer, die zusammen 85 Prozent aller Kreditvereinbarungen im Rahmen der NKV vertreten, einigen. Die Zinsen fallen täglich an und sind so
 bald wie möglich jeweils nach dem 31. Juli, 31. Oktober, 31. Januar und 30. April zu
 zahlen. Die einem Inhaber zustehenden, vom Fonds in Konsultation mit dem Inhaber
 festgelegten Zinsen sind in Sonderziehungsrechten, in der Währung des Inhabers,
@@ -1130,10 +1145,4 @@ falls er ein Mitglied ist, in der aufgenommenen Währung oder in anderen tatsäc
 konvertierbaren Währungen zu zahlen.
 (Es folgen die Unterschriften)
 
-23
-
-0.941.16
-
 24
-
-Handel
