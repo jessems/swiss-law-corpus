@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10"
 title: "Loi sur les forêts"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/173628/fr"
+version: "2017-11-18"
+source: "https://www.lexfind.ch/tolv/173629/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31258"
 format: "pdf"
 ---
@@ -110,19 +110,22 @@ fixée à 80% de la plus-value.
 Section 3 Constructions
 Art. 11 Constructions à proximité de la forêt
 1 L’implantation de constructions à moins de 20 mètres de la lisière de la forêt, telle que constatée au sens de l’article 4 de la présente loi, est interdite. (15)
-2 Le département de l’aménagement, du logement et de l’énergie (13) peut, après consultation du département, de la commune, de la commission des monuments, de la nature et des
-sites et de la commission consultative de la diversité biologique, accorder des dérogations pour :(1)
+2 Le département de l’aménagement, du logement et de l’énergie peut accorder des dérogations pour : (16)
 a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
 b) des constructions de peu d'importance contiguës au bâtiment principal ou des rénovations, reconstructions, transformations, ainsi que pour un léger agrandissement de
 constructions existantes;
 c) des constructions respectant l’alignement fixé par un plan d’affectation du sol, un plan d’alignement, ou s’inscrivant dans un alignement de constructions existantes, pour autant
 que la construction nouvelle soit réalisée sur un terrain en zone à bâtir et située à 10 mètres au moins de la lisière de la forêt et qu’elle ne porte pas atteinte à la valeur biologique
 de la lisière.(3)
-3 L'octroi de dérogations est subordonné aux intérêts de la conservation de la forêt et de sa gestion, au bien-être des habitants, ainsi qu'à la sécurité de ces derniers et des installations;
-ces dérogations peuvent être assorties de conditions relatives à l'entretien de la lisière et de compensations, au sens des articles 8 et 9 de la présente loi.
-4 Les surfaces sur lesquelles il n’est pas possible d’implanter des constructions, en vertu de l’alinéa 1, entrent dans le calcul de l’indice de l’utilisation du sol pour autant qu’elles soient
+3 Sont consultés préalablement, hormis pour les requêtes en autorisation de construire instruites en procédure accélérée, le département, la commune, la commission consultative de
+la diversité biologique et la commission des monuments, de la nature et des sites.(16)
+4 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, au département, à la commune concernée, à la commission consultative de la diversité
+biologique ainsi qu’à l’office du patrimoine et des sites. (16)
+5 L'octroi de dérogations est subordonné aux intérêts de la conservation de la forêt et de sa gestion, au bien-être des habitants, ainsi qu'à la sécurité de ces derniers et des installations;
+ces dérogations peuvent être assorties de conditions relatives à l'entretien de la lisière et de compensations, au sens des articles 8 et 9 de la présente loi.(16)
+6 Les surfaces sur lesquelles il n’est pas possible d’implanter des constructions, en vertu de l’alinéa 1, entrent dans le calcul de l’indice de l’utilisation du sol pour autant qu’elles soient
 situées dans une zone à bâtir adoptée conformément aux buts, principes et procédures prévues par la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, ou à des secteurs
-déjà largement bâtis. (3)
+déjà largement bâtis. (16)
 Art. 12 Responsabilité
 Pour les dommages émanant de la forêt et de sa gestion, la responsabilité des propriétaires est supprimée dans la mesure admise par le droit fédéral :
 a) si les bâtiments ou installations endommagés ont été érigés en vertu d'une dérogation;
@@ -176,9 +179,9 @@ Art. 22 Feux
 Les feux sont interdits en forêt et à moins de 10 m des lisières sauf :
 a) aux emplacements prévus à cet effet;
 b) pour les besoins de l'exploitation forestière et pour l'entretien de milieux naturels.
+
 Art. 23 Dépôts
 Tous dépôts de déchets sont interdits, y compris ceux de matière organique ne provenant pas de l'exploitation forestière.
-
 Art. 24 Substances dangereuses
 L'inspecteur est compétent pour délivrer les autorisations d'utilisation, en forêt, de substances dangereuses pour l'environnement, nécessaires au traitement des bois façonnés.
 
@@ -257,7 +260,6 @@ Art. 41 Produits de la forêt
 
 Section 4 Prévention et réparation des dégâts
 Art. 42 Lutte contre les parasites
-
 1 Le département surveille l'état de santé des forêts.
 2 Il peut ordonner des mesures de prévention et de réparation des dégâts.
 3 Tout propriétaire est tenu de veiller à empêcher le développement des parasites et, en particulier, doit exécuter les mesures ordonnées par le département.
@@ -333,11 +335,11 @@ j) les dons et legs en relation avec la conservation du milieu forestier.
 
 Chapitre VI Mesures, sanctions et voies de recours
 Art. 59 Mesures
+
 En cas d'inobservation des dispositions de la présente loi et de son règlement d'application, le département peut ordonner les mesures suivantes :
 a) la suspension de travaux;
 b) l'exécution de travaux;
 c) l'interdiction d'utiliser une installation ou une chose;
-
 d) la suppression d'une installation ou d'une chose;
 e) la remise en état des lieux.
 Art. 60 Exécution d'office
@@ -423,6 +425,10 @@ Entrée en vigueur
 21.03.2015
 01.01.2017
 
+22.09.2017
+
+18.11.2017
+
 Modifications :
 1. n.t. : 11/2 phr. 1, 47
 2. n.t. : 63-64
@@ -442,3 +448,5 @@ Modifications :
 14. n.t. : 43/2
 15. n. : 4/2d, (d. : 4/3-5 >> 4/5-7) 4/3, 4/4;
 n.t. : 4/5, 5 (note), 11/1
+16. n. : (d. : 11/3-4 >> 11/5-6) 11/3, 11/4;
+n.t. : 11/2 phr. 1
