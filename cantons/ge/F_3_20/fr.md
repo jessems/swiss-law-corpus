@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 20"
 title: "Loi sur les procédés de réclame"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/173340/fr"
+version: "2017-11-18"
+source: "https://www.lexfind.ch/tolv/173341/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31230"
 format: "pdf"
 ---
@@ -53,8 +53,7 @@ signalisation, et à ne pas gêner la pose éventuelle de toute nouvelle signali
 confusion avec la signalisation.
 4 Dans tous les cas, la commune notifie sa décision au département de la sécurité et de l’économie (12), qui a qualité pour recourir.
 Art. 7 Protection du patrimoine et des sites
-1 La commission des monuments, de la nature et des sites doit, dans les limites de ses compétences, être consultée préalablement par l'autorité de décision pour les procédés de
-réclame apposés sur ou à proximité des immeubles suivants :(5)
+1 L’office du patrimoine et des sites doit être consulté préalablement par l’autorité de décision pour les procédés de réclame apposés sur ou à proximité des immeubles suivants : (13)
 a) immeubles classés ou inscrits à l’inventaire au sens des articles 7 et suivants de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, ainsi que les
 immeubles situés dans les périmètres des plans de sites au sens des articles 38 et suivants de ladite loi;
 b) immeubles situés dans les zones protégées et à protéger mentionnées aux articles 28 et 29 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
@@ -93,8 +92,8 @@ consommation.
 Art. 15 Taxes et redevances
 1 Les autorisations concernant les procédés de réclame situés, diffusés ou faisant saillie sur le domaine public, ne sont délivrées que contre paiement d’une taxe fixe ou d’une
 redevance annuelle.
-
 2 Les saillies sur le domaine public sont comptées à partir de la limite de propriété. Le mur de l’immeuble, sis à front de la voie publique, est présumé limite de propriété.
+
 3 Les taxes fixes sont perçues pour les procédés de réclame provisoires ou temporaires. Elles ne sont perçues qu’une fois lors de la délivrance de l’autorisation.
 4 Les redevances annuelles sont dues chaque année pendant toute la durée du procédé de réclame. Elles se fractionnent par trimestre de l’année civile pour la première année. Pour
 les années suivantes, elles restent dues pour l’année entière, même si le procédé de réclame n’a existé qu’une partie de l’année.
@@ -178,8 +177,8 @@ b) la remise en état, la réparation ou la modification du procédé de réclam
 c) la suppression du procédé de réclame.
 2 Le Conseil d’Etat peut ordonner aux communes qu’elles prennent ces mesures administratives.
 Art. 29 Procédure
-
 1 La commune notifie aux intéressés, par lettre recommandée, les mesures qu’elle ordonne. Elle fixe un délai pour leur exécution, à moins qu’il n’y ait urgence.
+
 2 Elle peut procéder elle-même à la suppression immédiate des procédés de réclame installés sans autorisation sur le domaine public communal et cantonal qui relève de sa
 compétence au sens de la présente loi, sur son domaine privé et sur les parcelles privées propriétés des fondations communales sises sur son territoire.(2)
 Art. 30 Travaux d’office
@@ -287,6 +286,7 @@ Entrée en vigueur
 03.09.2012
 25.01.2013
 15.05.2014
+22.09.2017
 
 12.10.2007
 01.01.2009
@@ -298,6 +298,7 @@ Entrée en vigueur
 03.09.2012
 23.03.2013
 15.05.2014
+18.11.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2)
@@ -313,3 +314,4 @@ n.t. : 23/2, 32, 34/1, 35, 36
 10. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2)
 11. n. : 3/2g
 12. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2)
+13. n.t. : 7/1 phr. 1
