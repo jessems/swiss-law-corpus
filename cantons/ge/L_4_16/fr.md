@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 16"
 title: "Loi sur la protection générale et l’aménagement des rives de l’Arve"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/176131/fr"
+version: "2017-11-18"
+source: "https://www.lexfind.ch/tolv/176132/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31479"
 format: "pdf"
 ---
@@ -37,9 +37,12 @@ Le Conseil d’Etat peut établir, au fur et à mesure des besoins, et plus part
 au sens de l’article 38 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976.
 Art. 4 Alignements
 Les dispositions de l’article 26 de la loi sur les eaux, du 5 juillet 1961, sont notamment applicables.
-Art. 5 (7) Requêtes en autorisation de construire
-Les requêtes en autorisation de construire font l’objet, notamment, d’un préavis de la commune concernée, de la commission des monuments, de la nature et des sites, le cas échéant
-de la direction générale de l'agriculture et de la nature, ainsi que de la commission consultative de la diversité biologique.
+Art. 5 (8) Requêtes en autorisation de construire
+1 Les requêtes en autorisation de construire, à l’exception de celles instruites en procédure accélérée, font l’objet, notamment, d’un préavis de la commune concernée, de la
+commission des monuments, de la nature et des sites, le cas échéant de la direction générale de l’agriculture et de la nature, ainsi que de la commission consultative de la diversité
+biologique.
+2 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune concernée, à l’office du patrimoine et des sites, le cas échéant à la
+direction générale de l’agriculture et de la nature, ainsi qu’à la commission consultative de la diversité biologique.
 Art. 6 Secteurs inconstructibles
 1 La rénovation, la transformation, l’agrandissement de peu d’importance, ou la reconstruction de bâtiments et d’installations existants, peuvent être autorisés.
 2 Sous réserve de constructions ou aménagement d’intérêt général dont l’emplacement est imposé par leur destination, aucune construction ou installation nouvelle, aucune route ou
@@ -65,13 +68,13 @@ l’aménagement, du logement et de l’énergie(6) prises en application de la 
 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département de l’aménagement, du logement et de l’énergie (6). Ont également qualité pour recourir
 les communes et les associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude des questions relatives à l’aménagement du territoire et à la
 protection de l’environnement, des monuments, de la nature et des sites.
-Art. 11
+Art. 11 Oppositions
 Les oppositions à la création de la zone à protéger formées par :
 – la Nouvelle Société des Tennis de Champel SA et l’Association du Tennis-Club de Genève-Champel, représentées par M e Nicolas Peyrot, avocat;
 – M. François Lombard;
 – M me Laure Brolliet,
 sont rejetées, dans la mesure où elles sont recevables, pour les motifs exposés dans le rapport de la commission chargée de l’étude de la présente loi.
-Art. 12
+Art. 12 Plan
 Un exemplaire du plan n° 28616A-610-544-511-537-541 visé à l’article 2, certifié conforme par la présidente du Grand Conseil, est déposé, en annexe, aux Archives d’Etat de
 Genève(5).
 
@@ -98,6 +101,7 @@ Entrée en vigueur
 04.03.2013
 15.05.2014
 18.03.2016
+22.09.2017
 
 01.01.2000
 30.05.2006
@@ -106,6 +110,7 @@ Entrée en vigueur
 04.03.2013
 15.05.2014
 17.05.2016
+18.11.2017
 
 Modifications :
 1. n.t. : 5, 7 phr. 2, 8
@@ -115,3 +120,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (12)
 6. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2)
 7. n.t. : 5, 7
+8. n.t. : 5
