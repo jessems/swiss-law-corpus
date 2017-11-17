@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05"
 title: "Loi sur les eaux"
 lang: "fr"
-version: "2017-06-03"
-source: "https://www.lexfind.ch/tolv/178009/fr"
+version: "2017-11-18"
+source: "https://www.lexfind.ch/tolv/178010/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31663"
 format: "pdf"
 ---
@@ -148,14 +148,17 @@ atteinte aux fonctions écologiques du cours d'eau et de ses rives ou à la séc
 a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
 b) des constructions ou installations en relation avec le cours d'eau;
 c) la construction de piscines au bord du lac, pour autant que celles-ci ne dépassent pas le niveau moyen du terrain naturel.
-4 Ces dérogations doivent être approuvées par le département (33) et faire l'objet d'une consultation de la commune et de la commission des monuments, de la nature et des sites (33).
-5 Ces dérogations peuvent être assorties de charges ou conditions.
-6 Les constructions et installations existantes dûment autorisées, qui peuvent être utilisées conformément à leur destination mais qui ne sont pas conformes à l'affectation de la zone,
+4 Ces dérogations doivent être approuvées par le département et faire l’objet, hormis pour les requêtes en autorisation de construire instruites en procédure accélérée, d’une
+consultation de la commune et de la commission des monuments, de la nature et des sites.(40)
+5 Les demandes d’autorisation instruites en procédure accélérée doivent être approuvées par le département et être soumises, pour préavis, à la commune concernée ainsi qu’à l’office
+du patrimoine et des sites.(40)
+6 Ces dérogations peuvent être assorties de charges ou conditions. (40)
+7 Les constructions et installations existantes dûment autorisées, qui peuvent être utilisées conformément à leur destination mais qui ne sont pas conformes à l'affectation de la zone,
 bénéficient en principe de la garantie de la situation acquise. Le département de l’aménagement, du logement et de l’énergie (36) peut autoriser la rénovation de telles constructions et
-installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction.
-7 Les surfaces inconstructibles prévues par les plans d'affectation du sol visés aux alinéas 1 et 2 entrent dans le calcul de l'indice d'utilisation du sol pour autant qu'elles se superposent
+installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction.(40)
+8 Les surfaces inconstructibles prévues par les plans d'affectation du sol visés aux alinéas 1 et 2 entrent dans le calcul de l'indice d'utilisation du sol pour autant qu'elles se superposent
 à des zones à bâtir adoptées conformément aux buts, principes et procédures prévues par la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà
-largement bâtis.
+largement bâtis.(40)
 
 Chapitre II(21) Qualité et quantité des eaux
 Art. 16(21) Qualité des eaux
@@ -172,9 +175,9 @@ Art. 18(21) Surveillance et exécution
 quantité renforcées.
 
 Chapitre III(21) Aménagement des cours d’eau
+
 Section 1(21) Travaux d’intérêt général
 Art. 19(21) Etudes, exécution et charge
-
 1 Les travaux d’aménagement, de protection et d’entretien important du cours d’eau et de ses rives sont étudiés :
 a) pour le domaine public cantonal par le département (33);
 b) pour le domaine public communal par les communes;
@@ -251,10 +254,10 @@ c) pour le captage des eaux souterraines, à raison de 2 à 20 centimes par m 3 
 communes ou la Confédération ou pour le prélèvement d’eau dans les eaux superficielles destiné à la production d’eau potable ainsi que pour des usages agricoles, pour autant que ce
 prélèvement soit accompagné de mesures d'utilisation parcimonieuse de l'eau.
 6 Le règlement d’application fixe les modalités de perception des émoluments et redevances dans le cadre des montants prévus à l’alinéa 4.
+
 Art. 34(21) Nappe du Genevois(25)
 1 La nappe du Genevois fait l'objet d'opérations de réalimentation artificielle.
 2 Afin d’assurer la couverture des coûts de réalimentation artificielle de la nappe, une taxe spéciale est perçue. Elle est adaptée chaque année en fonction des charges comptabilisées
-
 par les Services industriels de Genève (ci-après : Services industriels) dans l'exercice de l'année hydrologique (1er novembre de l'année précédente au 31 octobre de l'année
 suivante).(25)
 3 La répartition des frais de réalimentation s'effectue en fonction des m 3 d'eau prélevés dans l'exercice de l'année hydrologique.
@@ -329,11 +332,11 @@ Art. 46(34) Principe
 2013(39), selon une priorité définie par le Conseil d’Etat, et par un financement spécial dénommé fonds cantonal de renaturation. (35)
 2 Le montant annuel alloué à cette fin est d’au moins 10 millions de francs.
 Art. 47(21) Fonds cantonal de renaturation
+
 Le fonds cantonal contribue au financement du programme de renaturation; notamment il assure les coûts des avant-projets des travaux d’utilité publique, des travaux d’entretien, ainsi
 que celui de l’assistance à maîtrise d’œuvre, au moyen :
 a) des attributions budgétaires annuelles de l'Etat; (34)
 b) des subventions fédérales allouées sur la base de conventions-programmes; (26)
-
 c) des redevances perçues en vertu de l’article 33, alinéa 4, de la présente loi; (35)
 d) des contributions éventuelles issues d’action de partenariat avec des communes et autres collectivités publiques;
 e) des contributions éventuelles issues d’action de partenariat avec le privé, des dons et des legs.
@@ -410,10 +413,10 @@ secondaire, pour autant que la commune concernée donne son accord. (35)
 actuelle des réseaux et des équipements, du degré de réalisation des installations publiques, ainsi que de l’état du réseau et des coûts d’exploitation et de réhabilitation prévisibles.
 Art. 61(19) Intervention du Conseil d’Etat
 En cas de carence des communes ou de désaccord entre elles, le Conseil d’Etat prend les mesures nécessaires pour que les plans et les objectifs du réseau secondaire soient
+
 réalisés.
 Art. 62(19) Déclaration d’utilité publique
 1 L’aliénation des droits et immeubles nécessaires à l’établissement des réseaux d’assainissement et des installations de traitement des eaux prévus aux plans régionaux et généraux
-
 d’évacuation des eaux, approuvés par le Conseil d’Etat, est déclarée d’utilité publique, au sens de l’article 3, alinéa 1, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du
 10 juin 1933.
 2 En conséquence, toute acquisition de terrains, constitution de servitude ou fixation d’indemnité qui n’a pas lieu de gré à gré est soumise aux dispositions relatives à l’expropriation
@@ -492,10 +495,10 @@ Art. 69(19) Autorisation – Frais d’expertise et de levé géométrique
 1 Aucune installation ne peut être établie ou modifiée sans autorisation préalable du département (33).
 2 Les frais d’expertise éventuels sont à la charge du requérant.
 3 Lors de leur réalisation, les installations privées doivent faire l’objet d’un levé géométrique conforme à l’exécution et réalisé aux frais des propriétaires.
+
 Art. 70(19) Mise hors service
 Au fur et à mesure de la construction d’installations publiques d’évacuation et de traitement des eaux, les propriétaires peuvent être tenus de mettre leurs installations privées hors
 service.
-
 Art. 71(19) Installations individuelles d’assainissement
 1 Le département (33) fixe, par voie réglementaire, les conditions que doivent respecter les installations individuelles d’assainissement.
 2 Le département (33) peut fixer des conditions particulières.
@@ -566,11 +569,11 @@ Art. 87(35) Perception de la taxe d’épuration
 Art. 88(35) Calcul de la taxe d’épuration
 1 La taxe annuelle d’épuration est calculée par tranches de consommation d’eau, dont le montant de base de la première tranche est fixe. Les montants maximums figurent dans le
 tableau suivant :
+
 Consommation d’eau potable Taxe annuelle Prix au m3 supplémentaire
 [F/an]
 [m3 /an]
 [F/m3 ]
-
 0 à 100
 
 268
@@ -1001,3 +1004,5 @@ a. : § 1 du chap. IV du titre V, § 2 du chap. IV du titre V, § 3 du chap. IV 
 07.04.2017 03.06.2017
 39. n.t. : rectification selon 7C/1, B 2 05 (46/1)
 17.05.2017 17.05.2017
+40. n. : (d. : 15/5-7 >> 15/6-8) 15/5; n.t. : 15/4
+22.09.2017 18.11.2017
