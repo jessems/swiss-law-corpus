@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2017-06-03"
-source: "https://www.lexfind.ch/tolv/174704/fr"
+version: "2017-11-18"
+source: "https://www.lexfind.ch/tolv/174705/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -1161,10 +1161,9 @@ b) les questions régionales importantes;
 c) le plan financier quadriennal;
 d) la gestion du Fonds d’équipement communal;
 e) la gestion de la Fondation pour l’aménagement du quartier des Grottes;
-f) l’activité de la commission des monuments, de la nature et des sites;
-g) l’application de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968;
+f) l’application de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; (126)
 
-h) l'activité de la commission consultative de la diversité biologique.
+g) l'activité de la commission consultative de la diversité biologique. (126)
 Art. 173A(113)
 Art. 174 (65) Procédure applicable à un rapport divers
 1 A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil prend acte du rapport, à moins qu'il ne décide de le renvoyer en commission ou au Conseil d'Etat.
@@ -2053,6 +2052,7 @@ n.t. : 107A/3
 124. n. : 152/2, 152/3, 152/4, 152/5, 234/5;
 n.t. : 152 (note)
 125. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8)
+126. a. : 173/2f (d. : 173/2g-h >> 173/2f-g)
 
 14.06.2007 28.08.2007
 
@@ -2117,3 +2117,4 @@ n.t. : 152 (note)
 17.03.2017 13.05.2017
 07.04.2017 03.06.2017
 15.04.2017 15.04.2017
+22.09.2017 18.11.2017
