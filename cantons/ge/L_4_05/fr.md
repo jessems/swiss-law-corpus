@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/170604/fr"
+version: "2017-11-18"
+source: "https://www.lexfind.ch/tolv/170606/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30961"
 format: "pdf"
 ---
@@ -79,8 +79,8 @@ Art. 8 Préavis communal
 2 L’autorité municipale doit communiquer son préavis dans un délai de 30 jours à compter de la réception du dossier.
 3 Le silence de la commune vaut approbation sans réserve.
 Art. 9 Effets
-1 Les immeubles inscrits à l’inventaire doivent être maintenus et leurs éléments dignes d’intérêt préservés. L’article 90, alinéa 1, de la loi sur les constructions et installations diverses
-est applicable par analogie aux travaux exécutés dans ces immeubles. Restent réservés les cas d’intérêt public.(17)
+1 Les immeubles inscrits à l’inventaire doivent être maintenus et leurs éléments dignes d’intérêt préservés. Les articles 90, alinéa 1, et 93, alinéas 1, 2 et 4, de la loi sur les constructions
+et les installations diverses, du 14 avril 1988, sont applicables par analogie aux travaux exécutés dans ces immeubles. Restent réservés les cas d’intérêt public. (41)
 2 Toute personne qui envisage d’exécuter des travaux sur un immeuble porté à l’inventaire doit annoncer son intention en temps utile à l’autorité compétente. (17)
 3 Pendant l’enquête, aucun travail ne peut être exécuté sur un immeuble porté à l’inventaire. (17)
 4 Sous réserve de l’ouverture d’une procédure en vue de mesures de classement dans un délai de 3 mois dès la date de réception de l’annonce des travaux projetés, ceux-ci sont
@@ -287,8 +287,8 @@ cours d’eau; angles de vue, arborisation;
 b) les conditions relatives aux constructions, installations et exploitations de toute nature (implantation, gabarit, volume, aspect, destination);
 c) les cheminements ouverts au public ainsi que les voies d’accès à un site ou à un point de vue;
 d) les réserves naturelles.
-3 A défaut d’autres règles fixées dans le plan de site ou son règlement, l’article 90, alinéa 1, de la loi sur les constructions et installations diverses est applicable par analogie aux
-travaux exécutés dans les immeubles déclarés maintenus, sous réserve des cas d’intérêt public.(17)
+3 A défaut d’autres règles fixées dans le plan de site ou son règlement, les articles 90, alinéa 1, et 93, alinéas 1, 2 et 4, de la loi sur les constructions et les installations diverses, du 14
+avril 1988, sont applicables par analogie aux travaux exécutés dans les immeubles déclarés maintenus, sous réserve des cas d’intérêt public.(41)
 4 Les immeubles maintenus au sens de l’alinéa 2, lettre a, ne peuvent, sans l’autorisation du Conseil d’Etat, être démolis, transformés ou faire l’objet de réparations importantes. (17)
 Art. 39(27)
 1 Le projet de plan de site est élaboré par le département de sa propre initiative ou sur demande du Conseil d’Etat, du Grand Conseil ou d’une commune; il est mis au point par le
@@ -393,8 +393,7 @@ Par bâtiment présentant un intérêt sur le plan du patrimoine, il faut en pri
 historique.
 Art. 42D(26) Utilisation du crédit
 Le crédit est utilisé sous forme de subventions aux propriétaires d'immeubles.
-Art. 42E (40) Commission d’attribution (22)
-La commission des monuments, de la nature et des sites est chargée de préaviser l'attribution de subventions.
+Art. 42E (41)
 Art. 42F Ayants droit(22)
 1 Les propriétaires d’immeubles qui ont déposé une demande d’autorisation de construire pour des travaux de rénovation peuvent demander l’octroi d’une subvention, jusqu’à
 l’ouverture du chantier.
@@ -405,11 +404,8 @@ Art. 42G Modalités (22)
 1 Une subvention peut être accordée si les travaux concernés répondent aux buts définis à l'article 42A.
 2 La subvention accordée ne pourra pas être répercutée sur les loyers.
 3 La subvention est fixée avant les travaux; elle est payée après que le département a contrôlé la conformité des travaux réalisés avec ceux autorisés.
-Art. 42H Décision (22)
-1 Le département, sur préavis de la commission des monuments, de la nature et des sites, statue sur chaque demande de subvention. (40)
-Voie de recours
-
-2 Cette décision est susceptible d’un recours au Conseil d’Etat dans les 10 jours dès sa notification. (31)
+Art. 42H(41) Décision
+Le département statue sur chaque demande de subvention.
 
 Chapitre VII Autorités
 Art. 43 Haute surveillance
@@ -430,16 +426,16 @@ cantonale poursuivant les buts énoncés à l'article 1, les autres membres comp
 commission. (32)
 3 La commission est présidée par l'un de ses membres, élu pour une année, sous réserve d’approbation du Conseil d’Etat. Ce mandat est renouvelable. (40)
 Art. 47 Compétence
-1 La commission est consultative. Elle donne son préavis sur tous les objets qui, à raison de la matière, sont de son ressort.
+1 La commission des monuments, de la nature et des sites est consultative. Elle donne son préavis sur tous les objets qui, en raison de la matière, sont de son ressort. Elle se
+prononce en principe une seule fois sur chaque demande d’autorisation, les éventuels préavis complémentaires étant donnés par l’office du patrimoine et des sites par délégation de la
+commission. (41)
 2 Elle peut proposer toutes mesures propres à concourir aux buts de la présente loi.
-3 Elle peut déléguer ses pouvoirs à des sous-commissions permanentes ou occasionnelles.
-4 En matière d'autorisations de construire instruites selon la procédure accélérée, sauf exception, le préavis de la commission est exprimé, sur délégation, par le service spécialisé
-concerné. Si nécessaire, les exceptions sont définies par ladite commission.(39)
+3 Elle peut déléguer ses pouvoirs à des sous-commissions permanentes ainsi qu’à l’office du patrimoine et des sites. (41)
 Art. 48 Attributions et fonctionnement
 Le Conseil d’Etat fixe, par voie réglementaire, les attributions spécifiques et le mode de fonctionnement de la commission des monuments, de la nature et des sites.
-Art. 49(32) Rapport annuel
-Le rapport rédigé par la commission conformément à l’article 14, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009, est transmis par le Conseil d’Etat au Grand
-Conseil.
+Art. 49(41) Rapport annuel
+Le rapport rédigé par la commission des monuments, de la nature et des sites conformément à l’article 14, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009, est
+transmis au Conseil d’Etat et rendu public.
 
 Chapitre VIII Mesures administratives, sanctions, recouvrement des amendes et des frais
 Section 1 Mesures administratives
@@ -456,9 +452,9 @@ Art. 52 Surveillance et accès
 1 Les propriétaires ou leurs mandataires, les entrepreneurs et les usagers doivent se conformer aux mesures ordonnées par l’autorité compétente.
 2 Ils sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la présente loi et de ses règlements; ils doivent répondre sans délai à toute demande de
 renseignement.
-
 Art. 53 Travaux d’office
 1 En cas d’urgence, les mesures qui n’ont pas été exécutées dans les 24 heures qui suivent la notification sont entreprises d’office.
+
 2 Toutefois, en cas de dommage imminent, l’autorité compétente prend immédiatement les mesures nécessaires. Elle en informe les intéressés dans les délais les plus courts.
 3 Dans les autres cas, si le délai d’exécution est expiré sans résultat, il n’est procédé d’office aux mesures ordonnées qu’à l’échéance d’un nouveau délai de 5 jours au moins, imparti
 par lettre recommandée.
@@ -471,7 +467,7 @@ le libère des conséquences civiles, pénales et administratives des infraction
 
 Section 2 Sanctions
 Art. 56 Amendes
-1 Est passible d’une amende administrative de 20 F à 40 000 F tout contrevenant :
+1 Est passible d’une amende administrative de 20 francs à 40 000 francs tout contrevenant :
 a) à la présente loi;
 b) aux règlements et arrêtés édictés en vertu de la présente loi;
 c) aux ordres donnés par l’autorité compétente dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.
@@ -522,7 +518,7 @@ Art. 63(27) Recours des communes et des associations
 Les communes et les associations d’importance cantonale et actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à
 l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.
 
-Chapitre X Dispositions finales
+Chapitre X Dispositions finales et transitoires
 Art. 64 Mention au registre foncier
 Les restrictions à la propriété foncière résultant de la présente loi peuvent faire l’objet d’une mention au registre foncier.
 Art. 65 Concours de lois
@@ -535,16 +531,12 @@ La loi pour la conservation des monuments et la protection des sites, du 19 juin
 Art. 68(21)
 Art. 69 Entrée en vigueur
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
-
-Chapitre XI(21) Dispositions transitoires
 Art. 70(21) Immeubles classés selon la loi de 1920
-
 Sont et demeurent classés, en vertu de la présente loi, les monuments et les sites classés en vertu de la loi pour la conservation des monuments et la protection des sites, du 19 juin
 1920.
 Art. 71(21) Immeubles maintenus selon un plan de site
 A défaut d’autres règles fixées dans le plan de site ou son règlement, l’article 90, alinéa 1, de la loi sur les constructions et installations diverses est applicable par analogie aux travaux
 exécutés dans les immeubles déclarés maintenus, sous réserve des cas d’intérêt public.
-[Art. 72, 73, 74, 75, 76, 77] (38)
 
 RSG
 
@@ -646,6 +638,7 @@ Entrée en vigueur
 04.10.2013
 24.01.2014
 15.10.2015
+22.09.2017
 
 27.01.2007
 01.01.2008
@@ -660,6 +653,7 @@ Entrée en vigueur
 01.01.2014
 04.02.2015
 19.12.2015
+18.11.2017
 
 Modifications et commentaires :
 a. ad 62/4b : FAO du 16.07.1976
@@ -715,3 +709,5 @@ a. : 39A
 38. n.t. : 42B; a. : 72, 73, 74, 75, 76, 77
 39. n. : 47/4
 40. n.t. : 42E, 42H/1, 46/3; a. : 42B/3
+41. n.t. : 9/1, 38/3, 42H, 47/1, 47/3, 49;
+a. : 42E, 47/4
