@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 19"
 title: "Loi sur la protection générale et l’aménagement des rives de la Versoix"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/170741/fr"
+version: "2017-11-18"
+source: "https://www.lexfind.ch/tolv/170742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30977"
 format: "pdf"
 ---
@@ -60,10 +60,13 @@ parc de stationnement, aucune clôture durable ne peut être réalisé. Seules l
 a) les aménagements résultant de besoins de l'agriculture ou d'une opération d'amélioration foncière;
 b) l'aménagement de structure d'accueil, de chemins pédestres, d’emplacements pour les promeneurs et pistes cavalières;
 c) la réalisation de certains ouvrages utiles au cours d'eau, à la protection des milieux naturels ou contre l'érosion.
-Art. 7 Autorisation de construire
-Les requêtes en autorisation de construire font l'objet d'un préavis, notamment de la commune concernée, de la commission des monuments, de la nature et des sites et de la
-commission consultative de la diversité biologique. Dans le périmètre des zones dangereuses dues aux crues délimitées par le plan visé à l'article 2, alinéa 1, la délivrance des
-autorisations de construire peut être subordonnée à des mesures de protection contre les dangers dus aux crues ou à des mesures d’assainissement du site.
+Art. 7 (10) Autorisation de construire
+1 Les requêtes en autorisation de construire, à l’exception de celles instruites en procédure accélérée, font l’objet, notamment, d’un préavis de la commune concernée, de la
+commission des monuments, de la nature et des sites et de la commission consultative de la diversité biologique. Dans le périmètre des zones dangereuses dues aux crues délimitées
+par le plan visé à l’article 2, alinéa 1, la délivrance des autorisations de construire peut être subordonnée à des mesures de protection contre les dangers dus aux crues ou à des
+mesures d’assainissement du site.
+2 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune concernée, à l’office du patrimoine et des sites, le cas échéant à la
+direction générale de l’agriculture et de la nature, ainsi qu’à la commission consultative de la diversité biologique.
 Art. 8 Terres agricoles
 Sauf dérogation accordée par le département de l’environnement, des transports et de l’agriculture (8) ou convention particulière conclue entre ce département et les exploitants, les
 terrains sis en zone agricole, compris à l'intérieur du périmètre du plan de protection visé à l'article 2, sont cultivés selon les exigences des prestations écologiques requises, soit une
@@ -92,10 +95,10 @@ l'aménagement du territoire et à la protection de l'environnement, des monumen
 Art. 14 Oppositions
 Les oppositions à la création d'une zone à protéger formées par : la commune de Collex-Bossy, M. et M me René et Danièle Buchmann, M. et M me Michel et Suzy Mezzena ainsi que
 M. Christian Salzmann, Mme Fabienne Brunet, M. et M me Jean-François et Christiane Cohanier, représentés par M e Pierre-Louis Manfrini, avocat, la société Usine Electrique Jean
+
 Estier SA, la société Sarkos SA et M. Robert Louis Détraz, tous représentés par Me Pierre-Louis Manfrini, avocat, M. et M me Claude et Jan Sanz, représentés par M e Antoine E.
 Böhler, avocat, MM. Jean-Philippe et Jean Cartier, Mme Helen Maria Eberstark et M. Antonio Mistro, M. et M me Roland et Nathalie Muller, M. et M me Peter et Marinette Doble, tous
 représentés par Me Jean-Marc Siegrist, avocat, sont rejetées, dans la mesure où elles sont recevables, voire devenues sans objet, pour les motifs exposés dans le rapport de la
-
 commission chargée de l'étude de la présente loi.
 Art. 15 Plan
 Un exemplaire du plan N° 29206-A-514-541 visé à l'article 2, certifié conforme par la présidence du Grand Conseil est déposé en annexe, aux Archives d'Etat de Genève (7).
@@ -125,6 +128,7 @@ Entrée en vigueur
 04.03.2013
 15.05.2014
 18.03.2016
+22.09.2017
 
 30.05.2006
 11.11.2008
@@ -135,6 +139,7 @@ Entrée en vigueur
 04.03.2013
 15.05.2014
 17.05.2016
+18.11.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (8, 9, 13/1, 13/2)
@@ -146,3 +151,4 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (15)
 8. n.t. : rectification selon 7C/1, B 2 05 (8, 13/1, 13/2)
 9. n.t. : 9
+10. n.t. : 7
