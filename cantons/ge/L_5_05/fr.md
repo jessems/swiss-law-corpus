@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2017-11-15"
-source: "https://www.lexfind.ch/tolv/171266/fr"
+version: "2017-11-18"
+source: "https://www.lexfind.ch/tolv/171267/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -345,7 +345,7 @@ a) le gabarit des toitures n’est pas modifié;
 b) les nouveaux locaux remplissent les conditions de salubrité et de sécurité requises par leur destination;
 c) le caractère, l’harmonie et l’aménagement du quartier et le caractère esthétique de la construction autorisent cette
 mesure.
-[Art. 12A, 12B, 12C](67)
+[Art. 12A, 12B, 12C](68)
 Art. 12D(59) Eclairage des combles
 Des jours ouvrants peuvent être créés dans les combles aux conditions suivantes :
 a) la base de l’ouverture ne doit pas être située à plus de 1,50 m du sol;
@@ -1052,10 +1052,12 @@ panneaux solaires thermiques ou photovoltaïques peuvent être autorisés.(53)
 Art. 84 Dispositions applicables
 Sous réserve des dispositions spéciales de la présente section, les dispositions générales de la loi sont applicables à la zone
 de la Vieille-Ville et du secteur sud des anciennes fortifications.
-Art. 85(36) Préavis
-1 Les demandes d'autorisation, ainsi que les travaux de réfection de façades et de toiture sont soumis, pour préavis, à la
+Art. 85(67) Préavis
+1 Les demandes d’autorisation, à l’exception de celles instruites en procédure accélérée, sont soumises, pour préavis, à la
 commission des monuments, de la nature et des sites.
-2 Ce préavis est motivé.
+2 Les demandes d’autorisation instruites en procédure accélérée ainsi que les travaux de réfection de façades et de toitures
+sont soumis, pour préavis, à l’office du patrimoine et des sites.
+3 Les préavis sont motivés.
 Art. 86 Alignements
 En règle générale, les alignements sur rue sont maintenus.
 Art. 87 Gabarit des constructions
@@ -1069,8 +1071,7 @@ En vue d’assainir un îlot ou d’améliorer l’aménagement des cours et jar
 autorisation de construire ou de transformer à des mesures telles que la démolition partielle ou totale de bâtiments,
 l’exécution de terrassements ou la suppression de murs de clôture.
 
-Section 2 Ensembles du XIXe siècle et du début
-du XXe siècle
+Section 2 Ensembles du XIXe siècle et du début du XXe siècle
 Art. 89 Principes et buts
 1 L’unité architecturale et urbanistique des ensembles du XIXe siècle et du début du XXe siècle situés en dehors des
 périmètres de protection :
@@ -1106,11 +1107,18 @@ reconstruits au sein des ensembles visés à l’article 89 doivent être mainte
 Dérogation
 
 2 Une dérogation quant au nombre de niveaux peut être accordée par le département si l’esthétique de l’ensemble le justifie.
-Art. 93(36) Préavis
-1 Les demandes d'autorisation, ainsi que les travaux de réfection de façades et de toitures concernant des immeubles visés
-à l'article 89 sont soumis, pour préavis, à la commission des monuments, de la nature et des sites.
-2 La commission formule son préavis après s'être renseignée sur les servitudes et les dispositions qui ont régi
-l'aménagement initial du quartier, de la rue et des constructions au XIXe siècle et au début du XXe siècle.
+Art. 93(67) Préavis
+1 Les demandes d’autorisation, à l’exception de celles instruites en procédure accélérée, concernant des immeubles visés à
+
+l’article 89 sont soumises, pour préavis, à la commission des monuments, de la nature et des sites.
+2 Les demandes d’autorisation instruites en procédure accélérée ainsi que les travaux de réfection de façades et de toitures
+sont soumis, pour préavis, à l’office du patrimoine et des sites.
+3 La commission des monuments, de la nature et des sites, respectivement l’office du patrimoine et des sites, formulent
+
+leurs préavis après s’être renseignés sur les servitudes et les dispositions qui ont régi l’aménagement initial du quartier, de la
+
+rue et des constructions au XIXe siècle et au début du XXe siècle.
+4 Les préavis sont motivés.
 
 Section 2B(14) Secteur Rôtisserie-Pélisserie
 Art. 93A(14) Normes spéciales
@@ -1118,11 +1126,14 @@ Art. 93A(14) Normes spéciales
 que des locaux à usage administratif et un garage collectif souterrain, dont les modalités d’exploitation sont fixées par le
 Conseil d’Etat.
 2 Les constructions doivent s’harmoniser avec celles de la zone protégée de la Vieille-Ville et du secteur sud des anciennes
-
 fortifications selon l’article 83, ainsi qu’avec la salle de spectacle existante de l’Alhambra. Des liaisons entre la basse et la
 haute ville doivent être aménagées.
-3 Les demandes d'autorisation sont soumises, pour préavis, à la commission des monuments, de la nature et des sites. Ce
-préavis est motivé.(36)
+3 Les demandes d’autorisation, à l’exception de celles instruites en procédure accélérée, sont soumises, pour préavis, à la
+
+commission des monuments, de la nature et des sites.(67)
+4 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à l’office du patrimoine et des
+sites.(67)
+5 Les préavis sont motivés.(67)
 
 Art. 93B(14) Dispositions applicables
 Sous réserve de l’article 93A, les dispositions des articles 18 à 21 et 35 à 57 sont applicables au secteur RôtisseriePélisserie.
@@ -1147,9 +1158,13 @@ Dispositions applicables
 2 Sous réserve des dispositions de la présente section, et de celles pouvant résulter des plans de site, les dispositions
 relatives à la 4e zone urbaine sont applicables à la zone du vieux Carouge.
 
-Art. 96(45) Préavis
-Les demandes d'autorisation ainsi que les travaux de réfection de façades et de toitures sont soumis aux préavis de la
+Art. 96(67) Préavis
+1 Les demandes d’autorisation, à l’exception de celles instruites en procédure accélérée, sont soumises aux préavis de la
+
 commune de Carouge et de la commission des monuments, de la nature et des sites.
+2 Les demandes d’autorisation instruites en procédure accélérée ainsi que les travaux de réfection de façades et de toitures
+sont soumis, pour préavis, à la commune de Carouge et à l’office du patrimoine et des sites.
+3 Les préavis sont motivés.
 
 § 2 Dispositions spéciales
 Art. 97 Alignements
@@ -1167,8 +1182,8 @@ Art. 99 Toitures
 ne doit pas, par sa hauteur, nuire au caractère d’ensemble.
 2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des
 dérogations aux dispositions de l'alinéa 1 pour harmoniser la toiture d'une construction avec celles des constructions
-voisines, ou pour d'autres motifs d'ordre esthétique.(45)
 
+voisines, ou pour d'autres motifs d'ordre esthétique.(45)
 Art. 100 Lucarnes
 1 Des lucarnes isolées ou groupées peuvent être établies sur cour au-dessus du gabarit défini par l’article 98, si elles ne
 nuisent pas à l’ordonnance générale des toitures et au caractère architectural du vieux Carouge.
@@ -1217,22 +1232,18 @@ Sous réserve des dispositions de l’article 15 de la loi d’application de la
 d’Etat sur préavis du département(46), de la commune intéressée, de la commission d’urbanisme et de la commission des
 monuments, de la nature et des sites.
 
-Art. 106 Dispositions spéciales
+Art. 106(67) Dispositions spéciales
 1 Dans les villages protégés, le département, sur préavis de la commune et de la commission des monuments, de la nature
 
 et des sites, fixe dans chaque cas particulier l’implantation, le gabarit, le volume et le style des constructions à édifier, de
 manière à sauvegarder le caractère architectural et l’échelle de ces agglomérations ainsi que le site environnant. Le
 département peut en conséquence, à titre exceptionnel, déroger aux dispositions régissant les distances entre bâtiments, les
-distances aux limites de propriétés et les vues droites. Lors de travaux de réfection de façades ou de toitures, la commune
-et la commission des monuments, de la nature et des sites sont également consultées.
-2 Il en est de même des enseignes, attributs de commerce, panneaux, réclames, vitrines mobiles et autres objets soumis à
-la vue du public.
-3 La pose de panneaux solaires thermiques et photovoltaïques peut être autorisée.(53)
-Plan localisé de quartier
-
-4 Le département peut également subordonner l’autorisation de construire à l’adoption préalable d’un plan localisé de
-quartier; dans ce cas, la procédure applicable est celle prévue par l’article 2 de la loi sur l’extension des voies de
-communication et l’aménagement des quartiers ou localités, du 9 mars 1929.(53)
+distances aux limites de propriétés et les vues droites.
+2 Les demandes d’autorisation instruites en procédure accélérée, notamment les travaux de réfection de façades et de
+toitures, ainsi que les enseignes, attributs de commerce, panneaux, réclames, vitrines mobiles et autres objets soumis à la
+vue du public, sont soumises, pour préavis, à la commune et à l’office du patrimoine et des sites.
+3 Les préavis sont motivés.
+4 La pose de panneaux solaires thermiques et photovoltaïques peut être autorisée.
 Art. 107 Dispositions applicables
 
 Dans la mesure où il n’y est pas dérogé par l’article 106, les dispositions applicables à la 4e zone rurale sont applicables aux
@@ -1243,15 +1254,14 @@ constructions
 Art. 108 Constructions spéciales
 1 Le règlement d’application détermine les conditions que doivent remplir les constructions à destination spéciale, celles qui
 présentent des inconvénients particuliers pour le voisinage et celles destinées à recevoir un grand nombre de personnes.
-2 L’article 121, alinéa 2, est réservé.(21)
 
+2 L’article 121, alinéa 2, est réservé.(21)
 Art. 108A(1) Edification et exploitation de garages collectifs
 1 L’édification et l’exploitation de garages collectifs, en élévation ou en excavation, sont autorisées si une telle réalisation est
 
 conforme aux exigences de la stratégie multimodale à long terme, prévue dans la loi sur la mobilité, du 23 septembre 2016,
 et s’il n’en résulte pas d’inconvénients graves pour l’environnement, le voisinage ou la circulation. Elles doivent en outre ne
 pas nuire au bon fonctionnement des transports publics.(64)
-
 2 Le département peut demander au requérant de produire un rapport d’impact établissant que le projet répond aux
 
 exigences précitées.
@@ -1326,6 +1336,7 @@ En cas de transformation ou de rénovation importante d’un immeuble existant, 
 doivent être prises, lorsque leur coût n’est pas disproportionné par rapport au résultat obtenu.
 Art. 114A(44)Isolation périphérique de constructions existantes
 1 En cas d'isolation périphérique de constructions existantes, celle-ci n'est pas prise en compte dans le calcul des rapports de
+
 surface.
 2 L'alinéa 1 n'est pas applicable si les constructions bénéficient de rapports de surface augmentés en raison de la
 
@@ -1335,7 +1346,6 @@ dans le calcul du gabarit, ni dans celui des distances aux limites de propriét�
 
 Art. 115 Installations de chauffage
 1 Les installations de chauffage doivent être dimensionnées conformément à la nature et à la destination de la construction
-
 et munies d’une régulation adéquate, permettant notamment une adaptation automatique de la température du fluide à la
 température extérieure, aux horaires naturels et aux horaires d’utilisation.
 2 En règle générale, les corps de chauffe doivent être munis de vannes thermostatiques agréées par le département.
@@ -1404,14 +1414,15 @@ Art. 126 Locaux d’habitation
 2 Les locaux destinés à l’habitation de nuit doivent avoir un volume d’air de 15 m3 au moins et être pourvus d’une fenêtre
 
 d’une surface de 1 m2 au moins.
+
 3 Il est interdit de louer, de sous-louer ou d’utiliser pour l’habitation des alcôves qui sont séparées des locaux dont elles
 dépendent par une porte ou par tout autre dispositif.
 
 Art. 127 Logements en sous-sol
 1 Il est interdit d’utiliser, pour l’habitation, des locaux dont le plancher est situé au-dessous du niveau général du sol adjacent.
 2 Ces logements doivent être supprimés sur demande du département.
-Art. 128 Stockage des résidus
 
+Art. 128 Stockage des résidus
 1 Tout immeuble destiné à l’habitation ou au travail doit être pourvu de locaux réservés à la remise de conteneurs. Ces
 
 locaux doivent en principe être dimensionnés de manière à permettre un tri et une collecte sélective des déchets.(25)
@@ -1480,8 +1491,8 @@ entrepris sans autorisation mais que les travaux sont conformes aux prescription
 
 des circonstances aggravantes la violation des prescriptions susmentionnées par cupidité, les cas de récidive et
 l'établissement, par le mandataire professionnellement qualifié ou le requérant, d'une attestation, au sens de l'article 7, non
-conforme à la réalité.(43)
 
+conforme à la réalité.(43)
 4 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom
 
 collectif ou d’une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir
@@ -1563,6 +1574,7 @@ déférée au Tribunal administratif de première instance(48); l’article 150 
 de la commune
 
 2 La commune du lieu de situation peut recourir contre la délivrance d’une autorisation. Elle peut également intervenir en
+
 procédure dans un délai de 30 jours dès réception de l’avis du dépôt d’un recours contre le refus d’une autorisation.
 des associations
 
@@ -1574,9 +1586,9 @@ des monuments, de la nature ou des sites ont qualité pour recourir.(26)
 4 La qualité pour recourir contre une autorisation de construire ou de transformer consacrant une inégalité qui affecte un
 nombre important de personnes handicapées appartient, en outre, aux associations d'importance nationale d'aide aux
 personnes handicapées qui existent depuis 10 ans au moins, selon la liste établie par le Conseil fédéral en annexe de
-
 l’ordonnance fédérale sur l’élimination des inégalités frappant les personnes handicapées, du 19 novembre 2003.(49)
 Composition du Tribunal administratif de première instance(48)
+
 5 En cas de recours formé contre les décisions rendues en vertu de la présente loi et de la loi sur les démolitions,
 transformations et rénovations de maisons d’habitation, du 25 janvier 1996, le Tribunal administratif de première
 instance(48) siège dans la composition prévue à l’article 45, alinéa 3, de cette dernière loi.(49)
@@ -2089,7 +2101,14 @@ n.t. : 3A/2, 4/1
 
 29.07.2017
 
-67. a. : 12A, 12B, 12C
+67. n. : 93A/4, 93A/5;
+n.t. : 85, 93, 93A/3, 96, 106
+
+22.09.2017
+
+18.11.2017
+
+68. a. : 12A, 12B, 12C
 
 15.11.2017
 
