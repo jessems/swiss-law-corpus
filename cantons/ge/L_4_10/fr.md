@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 lang: "fr"
-version: "2016-11-19"
-source: "https://www.lexfind.ch/tolv/178292/fr"
+version: "2017-11-18"
+source: "https://www.lexfind.ch/tolv/178293/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31689"
 format: "pdf"
 ---
@@ -108,10 +108,13 @@ a) les destinations, implantations, gabarits et volumes des constructions;
 b) la végétation existante digne d’intérêt;
 c) les aménagements extérieurs tels que voies d’accès et places de parc;
 d) le calcul du rapport des surfaces.
-Art. 13(12) Dérogation
-Si les circonstances le justifient et que cette mesure ne porte pas atteinte au but général poursuivi par la présente loi, le département peut déroger aux articles 6 à 11 de la présente loi
-après consultation de la commune, de la commission des monuments, de la nature et des sites, le cas échéant de la direction générale de l'agriculture et de la nature, de la direction
-générale de l'eau et de la commission consultative de la diversité biologique.
+Art. 13(14) Dérogation
+1 Si les circonstances le justifient et que cette mesure ne porte pas atteinte au but général poursuivi par la présente loi, le département peut déroger aux articles 6 à 11.
+2 Dans ce cadre, les requêtes en autorisation de construire, à l’exception de celles instruites en procédure accélérée, font l’objet d’un préavis de la commune concernée, de la
+commission des monuments, de la nature et des sites, le cas échéant de la direction générale de l’agriculture et de la nature, ainsi que de la commission consultative de la diversité
+biologique.
+3 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune concernée, à l’office du patrimoine et des sites, le cas échéant à la
+direction générale de l’agriculture et de la nature, ainsi qu’à la commission consultative de la diversité biologique.
 Art. 14 Restrictions du droit de propriété
 Les restrictions du droit de propriété résultant de l’application de la présente loi peuvent faire l’objet d’une mention au registre foncier.
 Art. 15 Voies de recours
@@ -162,6 +165,10 @@ Entrée en vigueur
 17.05.2016
 19.11.2016
 
+22.09.2017
+
+18.11.2017
+
 Modifications :
 1. n.t. : dénomination du département (2/1, 3/2, 6/3)
 2. n.t. : 6/3, 11 phr. 2, 13
@@ -177,3 +184,4 @@ Modifications :
 12. n.t. : 11, 13
 13. n. : 2A, (d. : 6/3 >> 6/4) 6/3;
 n.t. : 2, 5, 6/4
+14. n.t. : 13
