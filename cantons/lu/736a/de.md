@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2017-07-04"
-source: "https://www.lexfind.ch/tolv/62779/de"
+version: "2017-11-21"
+source: "https://www.lexfind.ch/tolv/62781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 4. Juli 2017)
+vom 4. Juli 2017 (Stand 21. November 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
@@ -30,8 +30,10 @@ Gemeinde
 Beschlussfassung Gemeinde
 
 Eich
+Menznau *
 
 18. Januar 2017
+21. Juni 2017
 
 1
 
@@ -50,6 +52,7 @@ Inkrafttreten
 6
 
 4. Juli 2017
+21. November 2017
 
 G 2013 490. Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über
 die Harmonisierung der Baubegriffe (IVHB; SRL Nr. 737) bei und passte auf dieses Datum hin das
@@ -83,8 +86,18 @@ Inkrafttreten
 Änderung
 Erstfassung
 
+Ziff. 1 Abs. 1, Tabelle,
+"Menznau"
+
+21.11.2017
+
+21.11.2017
+
+eingefügt
+
 Fundstelle G
 K 2017 1947 | G 2017084
+G 2017-103
 
 Nr. 736a
 
@@ -103,5 +116,15 @@ Erlass
 Änderung
 Erstfassung
 
+21.11.2017
+
+21.11.2017
+
+Ziff. 1 Abs. 1, Tabelle,
+"Menznau"
+
+eingefügt
+
 Fundstelle G
 K 2017 1947 | G 2017084
+G 2017-103
