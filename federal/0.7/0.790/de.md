@@ -4,12 +4,12 @@ sr: "0.790"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/87_90_90"
 title: "Vertrag vom 27. Januar 1967 über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper"
 lang: "de"
-version: "2010-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20100127/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20100127-de-pdf-a.pdf"
+version: "2017-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20171122/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20171122-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.790
 
@@ -19,11 +19,11 @@ Staaten bei der Erforschung und Nutzung des Weltraums
 einschliesslich des Mondes und anderer Himmelskörper
 Abgeschlossen in Washington, Moskau und London am 27. Januar 1967
 Unterzeichnet von der Schweiz am 27. Januar 1967
-Von der Bundesversammlung genehmigt am 2. Oktober 19692
+Von der Bundesversammlung genehmigt am 2. Oktober 19691
 Schweizerische Ratifikationsurkunde hinterlegt am 18. Dezember 1969
 In Kraft getreten für die Schweiz am 18. Dezember 1969
 
-(Stand am 27. Januar 2010)
+(Stand am 22. November 2017)
 
 Die Vertragsstaaten,
 Angespornt durch die grossartigen Aussichten, die der Vorstoss des Menschen in
@@ -46,11 +46,9 @@ mit derartigen Waffen zu bestücken,
 Unter Berücksichtigung der Entschliessung Nr. 110 (II) der Generalversammlung
 der Vereinten Nationen vom 3. November 1947, mit der jede Propaganda verurteilt
 wird, die dazu bestimmt oder geeignet ist, eine Bedrohung oder einen Bruch des
+Friedens oder eine Aggression hervorzurufen oder zu unterstützen, und in der Erwägung, dass diese Entschliessung auch für den Weltraum gilt,
 AS 1970 87; BBl 1969 I 857
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
 AS 1970 85
 
 1
@@ -59,11 +57,11 @@ AS 1970 85
 
 Weltraumrecht
 
-Friedens oder eine Aggression hervorzurufen oder zu unterstützen, und in der Erwägung, dass diese Entschliessung auch für den Weltraum gilt,
 In der Überzeugung, dass ein Vertrag über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich
 des Mondes und anderer Himmelskörper die Ziele und Grundsätze der Charta der
-Vereinten Nationen3 fördern wird,
+Vereinten Nationen2 fördern wird,
 Sind wie folgt übereingekommen:
+
 Art. I
 Die Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper wird zum Vorteil und im Interesse aller Länder ohne Ansehen
 ihres wirtschaftlichen und wissenschaftlichen Entwicklungsstandes durchgeführt und
@@ -89,14 +87,15 @@ andere Massenvernichtungswaffen tragen, in eine Erdumlaufbahn zu bringen und
 weder Himmelskörper mit derartigen Waffen zu bestücken noch solche Waffen im
 Weltraum zu stationieren.
 
-3
+2
 
 2
 
 SR 0.120
 
 Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und
-Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper
+Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper.
+Vertrag
 
 0.790
 
@@ -130,14 +129,15 @@ Jeder Vertragsstaat, der einen Gegenstand in den Weltraum einschliesslich des
 Mondes und anderer Himmelskörper startet oder starten lässt, sowie jeder Vertragsstaat, von dessen Hoheitsgebiet oder Anlagen aus ein Gegenstand gestartet wird,
 haftet völkerrechtlich für jeden Schaden, den ein solcher Gegenstand oder dessen
 Bestandteile einem anderen Vertragsstaat oder dessen natürlichen oder juristischen
-Personen auf der Erde, im Luftraum oder im Weltraum einschliesslich des Mondes
-oder anderer Himmelskörper zufügen.
+
 3
 
 0.790
 
 Weltraumrecht
 
+Personen auf der Erde, im Luftraum oder im Weltraum einschliesslich des Mondes
+oder anderer Himmelskörper zufügen.
 Art. VIII
 Ein Vertragsstaat, in dem ein in den Weltraum gestarteter Gegenstand registriert ist,
 behält die Hoheitsgewalt und Kontrolle über diesen Gegenstand und dessen gesamte
@@ -170,16 +170,16 @@ und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper 
 Experiment verlangen.
 Art. X
 Um die internationale Zusammenarbeit bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper im Einklang mit den
-Zielen dieses Vertrags zu fördern, prüfen die Vertragsstaaten auf der Grundlage der
-Gleichberechtigung jegliches Ersuchen anderer Vertragsstaaten, ihnen Gelegenheit
-
 4
 
 Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und
-Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper
+Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper.
+Vertrag
 
 0.790
 
+Zielen dieses Vertrags zu fördern, prüfen die Vertragsstaaten auf der Grundlage der
+Gleichberechtigung jegliches Ersuchen anderer Vertragsstaaten, ihnen Gelegenheit
 zur Beobachtung des Flugs von Weltraumgegenständen zu geben, die von jenen
 Staaten gestartet werden.
 Die Art dieser Beobachtungsgelegenheit und die Bedingungen, zu denen sie gegebenenfalls gewährt wird, bedürfen der Festlegung durch Übereinkunft zwischen den
@@ -206,10 +206,6 @@ mit anderen Staaten durchgeführt werden; hierunter fallen auch Tätigkeiten im
 Rahmen zwischenstaatlicher Organisationen.
 Treten in Verbindung mit Tätigkeiten zwischenstaatlicher Organisationen zur Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper in der Praxis Fragen auf, so werden sie von den Vertragsstaaten entweder mit der zuständigen zwischenstaatlichen Organisation oder mit einem oder
 mehreren Mitgliedstaaten dieser Organisation geregelt, die Vertragsstaaten sind.
-Art. XIV
-1. Dieser Vertrag liegt für alle Staaten zur Unterzeichnung auf. Jeder Staat, der ihn
-vor seinem Inkrafttreten nach Absatz 3 nicht unterzeichnet hat, kann ihm jederzeit
-beitreten.
 
 5
 
@@ -217,6 +213,10 @@ beitreten.
 
 Weltraumrecht
 
+Art. XIV
+1. Dieser Vertrag liegt für alle Staaten zur Unterzeichnung auf. Jeder Staat, der ihn
+vor seinem Inkrafttreten nach Absatz 3 nicht unterzeichnet hat, kann ihm jederzeit
+beitreten.
 2. Dieser Vertrag bedarf der Ratifizierung durch die Unterzeichnerstaaten. Die
 Ratifikations- und Beitrittsurkunden sind bei den Regierungen der Union der Sozialistischen Sowjetrepubliken, des Vereinigten Königreichs Grossbritannien und
 Nordirland sowie der Vereinigten Staaten von Amerika zu hinterlegen, die hiermit
@@ -246,7 +246,8 @@ Depositarregierungen zugeleitet.
 6
 
 Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und
-Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper
+Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper.
+Vertrag
 
 0.790
 
@@ -261,10 +262,10 @@ Geschehen zu London, Moskau und Washington am 27. Januar 1967 in drei Urschrifte
 
 Weltraumrecht
 
-Geltungsbereich am 27. Januar 20104
+Geltungsbereich am 22. November 20173
 Vertragsstaaten
 
-Ratifikation5
+Ratifikation4
 Beitritt (B)
 Nachfolgeerklärung (N)
 
@@ -282,6 +283,8 @@ Antigua und Barbuda
 Argentinien
 26. März
 1969
+Aserbaidschan
+9. September 2015 B
 Australien
 10. Oktober
 1967
@@ -315,11 +318,11 @@ Chile
 8. Oktober
 1981
 China
-Hongkonga
+Hongkong a
 3. Juni
 1997
+Macau b
 20. Dezember 1999
-Macaub
 Dänemark
 10. Oktober
 1967
@@ -334,6 +337,9 @@ Ecuador
 El Salvador
 15. Januar
 1969
+Estland
+19. April
+2010 B
 EUMETSAT
 19. Dezember 2005
 Europäische Weltraumorganisation
@@ -355,15 +361,9 @@ Gambia
 Griechenland
 19. Januar
 1971
-Indien
-18. Januar
-1982
-Indonesien
-27. Juni
-1999
+3
 
 4
-5
 
 8
 
@@ -378,6 +378,7 @@ Inkrafttreten
 1989
 26. März
 1969
+9. September 2015
 10. Oktober
 1967
 10. Juli
@@ -411,6 +412,8 @@ Inkrafttreten
 1969
 15. Januar
 1969
+19. April
+2010
 19. Dezember 2005
 25. Juni
 10. Oktober
@@ -418,8 +421,6 @@ Inkrafttreten
 5. August
 2. Juni
 19. Januar
-18. Januar
-27. Juni
 
 1975
 1970
@@ -427,11 +428,9 @@ Inkrafttreten
 1970
 1968
 1971
-1982
-1999
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
+AS 1970 87, 1973 886, 1976 2863, 1979 1563, 1982 1736, 1985 1691, 1987 1217,
+1990 1994, 2005 1663, 2010 601 und 2018 31. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 Die Ratifikations- oder Beitrittsurkunden oder die Nachfolgeerklärungen werden bei den
 Regierungen der Vereinigten Staaten, des Vereinigten Königreichs und der Russischen
 Föderation, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder nur bei einer oder
@@ -439,18 +438,21 @@ mehreren dieser Regierungen, hinterlegt. Die in der Liste enthaltenen Daten betr
 zuerst stattgefundene Hinterlegung.
 
 Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und
-Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper
+Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper.
+Vertrag
 
 0.790
 
 Vertragsstaaten
 
-Ratifikation5
+Ratifikation4
 Beitritt (B)
 Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Indien
+Indonesien
 Irak
 Iran
 Irland
@@ -462,6 +464,7 @@ Japan
 Jemen
 Kanada
 Kasachstan
+Katar
 Kenia
 Korea (Nord-)
 Korea (Süd-)
@@ -472,6 +475,7 @@ Libyen
 Luxemburg
 Madagaskar*
 Mali
+Malta
 Marokko
 Mauritius
 Mexiko
@@ -479,22 +483,21 @@ Mongolei
 Myanmar
 Nepal
 Neuseeland
+Nicaragua
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba
+Sint Maarten
 Niger
 Nigeria
 Norwegen
-Österreich
-Pakistan
-Papua-Neuguinea
-Peru
-Polen
-Portugal
-Rumänien
-Russland
-Sambia
 
+18. Januar
+1982
+27. Juni
+1999
 4. Dezember 1968
 22. April
 1968
@@ -516,6 +519,8 @@ Sambia
 1967
 11. Juli
 1998 B
+13. März
+2012 B
 19. Januar
 1984 B
 5. März
@@ -535,6 +540,8 @@ Sambia
 1968 B
 11. Juni
 1968 B
+22. Mai
+2017 B
 21. Dezember 1967 B
 7. April
 1969 N
@@ -548,35 +555,19 @@ Sambia
 1967
 31. Mai
 1968
+30. Juni
+2017
 10. Oktober
 1969
-20. Dezember 1985
 10. Oktober
 1969
-17. April
-1967
-14. November 1967 B
-1. Juli
-1969
-26. Februar
-1968
-8. April
-1968
-27. Oktober
-1980 N
-28. Februar
-1979
-30. Januar
-1968
-29. Mai
-1996 B
-9. April
-1968
 10. Oktober
-1967
-20. August
-1973 B
+1969
 
+18. Januar
+1982
+27. Juni
+1999
 4. Dezember 1968
 21. Dezember 1970
 17. Juli
@@ -597,6 +588,8 @@ Sambia
 1967
 11. Juli
 1998
+13. März
+2012
 19. Januar
 1984
 5. März
@@ -616,6 +609,8 @@ Sambia
 1968
 11. Juni
 1968
+22. Mai
+2017
 21. Dezember 1967
 12. März
 1968
@@ -629,10 +624,27 @@ Sambia
 1967
 31. Mai
 1968
+30. Juni
+2017
 10. Oktober
 1969
-1. Januar
-1986
+10. Oktober
+1969
+10. Oktober
+1969
+
+10. Oktober
+1969
+10. Oktober
+1969
+17. April
+1967
+14. November 1967 B
+1. Juli
+1969
+
+10. Oktober
+1969
 10. Oktober
 1969
 10. Oktober
@@ -640,23 +652,6 @@ Sambia
 14. November 1967
 1. Juli
 1969
-26. Februar
-1968
-8. April
-1968
-16. September 1975
-28. Februar
-1979
-30. Januar
-1968
-29. Mai
-1996
-9. April
-1968
-10. Oktober
-1967
-20. August
-1973
 9
 
 0.790
@@ -665,12 +660,22 @@ Weltraumrecht
 
 Vertragsstaaten
 
-Ratifikation5
+Ratifikation4
 Beitritt (B)
 Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Österreich
+Pakistan
+Papua-Neuguinea
+Paraguay
+Peru
+Polen
+Portugal
+Rumänien
+Russland
+Sambia
 San Marino
 Saudi-Arabien
 Schweden
@@ -703,9 +708,26 @@ Anguilla
 Gebiete unter territorialer
 Souveränität des Vereinigten
 Königreichs
-Vietnam
-Zypern
 
+26. Februar
+1968
+8. April
+1968
+27. Oktober
+1980 N
+22. Dezember 2016 B
+28. Februar
+1979
+30. Januar
+1968
+29. Mai
+1996 B
+9. April
+1968
+10. Oktober
+1967
+20. August
+1973 B
 29. Oktober
 1968
 17. Dezember 1976 B
@@ -756,6 +778,24 @@ Zypern
 10. Oktober
 1967
 
+26. Februar
+1968
+8. April
+1968
+16. September 1975
+22. Dezember 2016
+28. Februar
+1979
+30. Januar
+1968
+29. Mai
+1996
+9. April
+1968
+10. Oktober
+1967
+20. August
+1973
 29. Oktober
 1968
 17. Dezember 1976
@@ -808,50 +848,55 @@ Zypern
 1967
 
 10. Oktober
-20. Juni
-5. Juli
 
 10. Oktober
-20. Juni
-5. Juli
-
-*
-a
-
-b
 
 10
 
 1967
-1980 B
-1972
 
 1967
-1980
-1972
-
-Vorbehalte und Erklärungen siehe hiernach.
-Vom 10. Okt. 1967 bis zum 30. Juni 1997 war der Vertrag auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997
-bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
-Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist der Vertrag seit dem
-1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Auf Grund einer Erklärung der Volksrepublik China vom 9. Dez. 1999 ist der Vertrag seit
-dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
 
 Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und
-Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper
+Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper.
+Vertrag
+
+Vertragsstaaten
+
+Ratifikation4
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Vietnam
+Zypern
+
+20. Juni
+5. Juli
 
 0.790
 
-Vorbehalte und Erklärungen
-Brasilien
-Die brasilianische Regierung legt Artikel 10 des Vertrages als ausdrückliche Feststellung aus, dass die Gewährung von Beobachtungsgelegenheiten durch die Vertragsstaaten einer Übereinkunft zwischen den betreffenden Staaten bedarf.
-Madagaskar
-Die Regierung der Madagassischen Republik versteht, dass die Bestimmungen von
-Artikel 10 in keiner Weise den Grundsatz der nationalen Souveränität des Staates
-beeinträchtigen können, der in seinem Entscheid über die allfällige Einrichtung
-fremder Beobachtungsstationen auf seinem Boden frei bleibt und das Recht behält,
-von Fall zu Fall die Bedingungen für deren Einrichtung festzulegen.
+Inkrafttreten
+
+1980 B
+1972
+
+20. Juni
+5. Juli
+
+1980
+1972
+
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen
+http://untreaty.un.org oder bei der Direktion Völkerrecht, Sektion Staatsverträge,
+3003 Bern, bezogen werden.
+a Vom 10. Okt. 1967 bis zum 30. Juni 1997 war der Vertrag auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997
+bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
+Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist der Vertrag seit dem
+1. Juli 1997 auch in der SAR Hongkong anwendbar.
+b Auf Grund einer Erklärung der Volksrepublik China vom 9. Dez. 1999 ist der Vertrag seit
+dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
 
 11
 

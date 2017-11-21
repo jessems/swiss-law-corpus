@@ -4,8 +4,8 @@ sr: "0.790"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/87_90_90"
 title: "Traité du 27 janvier 1967 sur les principes régissant les activités des États en matière d'exploration et d'utilisation de l'espace extra-atmosphérique, y compris la lune et les autres corps célestes"
 lang: "fr"
-version: "2010-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20100127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20100127-fr-pdf-a.pdf"
+version: "2017-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20171122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20171122-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,39 +15,36 @@ Texte original
 
 Traité
 sur les principes régissant les activités des Etats en matière
-d’exploration et d’utilisation de l’espace extra-atmosphérique,
-y compris la lune et les autres corps célestes
+d’exploration et d’utilisation de l’espace extraatmosphérique, y compris la lune et les autres corps célestes
 Conclu à Washington, Moscou et Londres le 27 janvier 1967
 Signé par la Suisse le 27 janvier 1967
 Approuvé par l’Assemblée fédérale le 2 octobre 19691
 Instrument de ratification déposé par la Suisse le 18 décembre 1969
 Entré en vigueur pour la Suisse le 18 décembre 1969
 
-(Etat le 27
-
-janvier 2010)
+(Etat le 22 novembre 2017)
 
 Les Etats parties au présent Traité,
-S’inspirant des vastes perspectives qui s’offrent à l’humanité du fait de la découverte
+s’inspirant des vastes perspectives qui s’offrent à l’humanité du fait de la découverte
 de l’espace extra-atmosphérique par l’homme,
-Reconnaissant l’intérêt que présente pour l’humanité tout entière le progrès de
+reconnaissant l’intérêt que présente pour l’humanité tout entière le progrès de
 l’exploration et de l’utilisation de l’espace extra-atmosphérique à des fins pacifiques,
-Estimant que l’exploration et l’utilisation de l’espace extra-atmosphérique devraient
+estimant que l’exploration et l’utilisation de l’espace extra-atmosphérique devraient
 s’effectuer pour le bien de tous les peuples, quel que soit le stade de leur développement économique ou scientifique,
-Désireux de contribuer au développement d’une large coopération internationale en
+désireux de contribuer au développement d’une large coopération internationale en
 ce qui concerne les aspects scientifiques aussi bien que juridiques de l’exploration et
 de l’utilisation de l’espace extra-atmosphérique à des fins pacifiques,
-Estimant que cette coopération contribuera à développer la compréhension mutuelle
+estimant que cette coopération contribuera à développer la compréhension mutuelle
 et à consolider les relations amicales entre les Etats et entre les peuples,
-Rappelant la résolution 1962 (XVIII), intitulée «Déclaration des principes juridiques
+rappelant la résolution 1962 (XVIII), intitulée «Déclaration des principes juridiques
 régissant les activités des Etats en matière d’exploration et d’utilisation de l’espace
 extra-atmosphérique», que l’Assemblée générale des Nations Unis a adoptée à
 l’unanimité le 13 décembre 1963,
-Rappelant la résolution 1884 (XVIII), qui engage les Etats à s’abstenir de mettre sur
+rappelant la résolution 1884 (XVIII), qui engage les Etats à s’abstenir de mettre sur
 orbite autour de la terre des objets porteurs d’armes nucléaires ou de tous autres
 types d’armes de destruction massive et d’installer de telles armes sur des corps
 célestes, résolution que l’Assemblée générale des Nations Unies a adoptée à l’unanimité le 17 octobre 1963,
-Tenant compte de la résolution 110 (II) de l’Assemblée générale des Nations Unies
+tenant compte de la résolution 110 (II) de l’Assemblée générale des Nations Unies
 en date du 3 novembre 1947, résolution qui condamne la propagande destinée ou de
 nature à provoquer ou à encourager toute menace à la paix, toute rupture de la paix
 ou tout acte d’agression, et considérant que ladite résolution est applicable à l’espace
@@ -63,10 +60,12 @@ RO 1970 89
 
 Droit spatial
 
-Convaincus que le Traité sur les principes régissant les activités des Etats en matière
+convaincus que le Traité sur les principes régissant les activités des Etats en matière
 d’exploration et d’utilisation de l’espace extra-atmosphérique, y compris la lune et
-les autres corps célestes, contribuera à la réalisation des buts et principes de la Charte des Nations Unies2,
-Sont convenus de ce qui suit:
+les autres corps célestes, contribuera à la réalisation des buts et principes de la
+Charte des Nations Unies2,
+sont convenus de ce qui suit:
+
 Art. I
 L’exploration et l’utilisation de l’espace extra-atmosphérique, y compris la lune et
 les autres corps célestes, doivent se faire pour le bien et dans l’intérêt de tous les
@@ -90,11 +89,10 @@ Unies, en vue de maintenir la paix et la sécurité internationales et de favori
 coopération et la compréhension internationales.
 Art. IV
 Les Etats parties au Traité s’engagent à ne mettre sur orbite autour de la terre aucun
-objet porteur d’armes nucléaires ou de tout autre type d’armes de destruction massive, à ne pas installer de telles armes sur des corps célestes et à ne pas placer de telles
-armes, de toute autre manière, dans l’espace extra-atmosphérique.
+objet porteur d’armes nucléaires ou de tout autre type d’armes de destruction massive, à ne pas installer de telles armes sur des corps célestes et à ne pas placer de
+telles armes, de toute autre manière, dans l’espace extra-atmosphérique.
 Tous les Etats parties au Traité utiliseront la lune et les autres corps célestes exclusivement à des fins pacifiques. Sont interdits sur les corps célestes l’aménagement de
 bases et installations militaires et de fortifications, les essais d’armes de tous types et
-l’exécution de manœuvres militaires. N’est pas interdite l’utilisation de personnel
 2
 
 2
@@ -102,10 +100,11 @@ l’exécution de manœuvres militaires. N’est pas interdite l’utilisation d
 RS 0.120
 
 Principes régissant les activités des Etats en matière d’exploration
-et d’utilisation de l’espace extra-atmosphérique
+et d’utilisation de l’espace extra-atmosphérique. Traité
 
 0.790
 
+l’exécution de manœuvres militaires. N’est pas interdite l’utilisation de personnel
 militaire à des fins de recherche scientifique ou à toute autre fin pacifique. N’est pas
 interdite non plus l’utilisation de tout équipement ou installation nécessaire à
 l’exploration pacifique de la lune et des autres corps célestes.
@@ -139,16 +138,16 @@ Tout Etat partie au Traité qui procède ou fait procéder au lancement d’un o
 l’espace extra-atmosphérique, y compris la lune et les autres corps célestes, et tout
 Etat partie dont le territoire ou les installations servent au lancement d’un objet, est
 responsable du point de vue international des dommages causés par ledit objet ou
-par ses éléments constitutifs, sur la terre, dans l’atmosphère ou dans l’espace
-extra-atmosphérique, y compris la lune et les autres corps célestes, à un autre Etat
-partie au Traité ou aux personnes physiques ou morales qui relèvent de cet autre
-Etat.
+par ses éléments constitutifs, sur la terre, dans l’atmosphère ou dans l’espace extra-atmosphérique, y compris la lune et les autres corps célestes, à un autre Etat
+
 3
 
 0.790
 
 Droit spatial
 
+partie au Traité ou aux personnes physiques ou morales qui relèvent de cet autre
+Etat.
 Art. VIII
 L’Etat partie au Traité sur le registre duquel est inscrit un objet lancé dans l’espace
 extra-atmosphérique conservera sous sa juridiction et son contrôle ledit objet et tout
@@ -188,17 +187,16 @@ Art. X
 Pour favoriser la coopération internationale en matière d’exploration et d’utilisation
 de l’espace extra-atmosphérique, y compris la lune et les autres corps célestes,
 conformément aux buts du présent Traité, les Etats parties au Traité examineront
-dans des conditions d’égalité les demandes des autres Etats parties au Traité tendant
-à obtenir des facilités pour l’observation du vol des objets spatiaux lancés par ces
-Etats.
-
 4
 
 Principes régissant les activités des Etats en matière d’exploration
-et d’utilisation de l’espace extra-atmosphérique
+et d’utilisation de l’espace extra-atmosphérique. Traité
 
 0.790
 
+dans des conditions d’égalité les demandes des autres Etats parties au Traité tendant
+à obtenir des facilités pour l’observation du vol des objets spatiaux lancés par ces
+Etats.
 La nature de telles facilités d’observation et les conditions dans lesquelles elles
 pourraient être consenties seront déterminées d’un commun accord par les Etats
 intéressés.
@@ -226,10 +224,6 @@ Toutes questions pratiques se posant à l’occasion des activités poursuivies 
 organisations intergouvernementales internationales en matière d’exploration et
 d’utilisation de l’espace extra-atmosphérique, y compris la lune et les autres corps
 célestes, seront réglées par les Etats parties au Traité soit avec l’organisation internationale compétente, soit avec un ou plusieurs des Etats membres de ladite organisation qui sont parties au Traité.
-Art. XIV
-1. Le présent Traité est ouvert à la signature de tous les Etats. Tout Etat qui n’aura
-pas signé le présent Traité avant son entrée en vigueur conformément au par. 3 du
-présent article pourra y adhérer à tout moment.
 
 5
 
@@ -237,6 +231,10 @@ présent article pourra y adhérer à tout moment.
 
 Droit spatial
 
+Art. XIV
+1. Le présent Traité est ouvert à la signature de tous les Etats. Tout Etat qui n’aura
+pas signé le présent Traité avant son entrée en vigueur conformément au par. 3 du
+présent article pourra y adhérer à tout moment.
 2. Le présent Traité sera soumis à la ratification des Etats signataires. Les instruments de ratification et les instruments d’adhésion seront déposés auprès des Gouvernements des Etats-Unis d’Amérique, du Royaume-Uni de Grande-Bretagne et
 d’Irlande du Nord et de l’Union des Républiques socialistes soviétiques, qui sont,
 dans le présent Traité, désignés comme étant les gouvernements dépositaires.
@@ -273,7 +271,7 @@ adhéré.
 6
 
 Principes régissant les activités des Etats en matière d’exploration
-et d’utilisation de l’espace extra-atmosphérique
+et d’utilisation de l’espace extra-atmosphérique. Traité
 
 0.790
 
@@ -288,7 +286,7 @@ neuf cent soixante-sept.
 
 Droit spatial
 
-Champ d’application le 27 janvier 20103
+Champ d’application le 22 novembre 20173
 Etats parties
 
 Ratification4
@@ -305,6 +303,7 @@ Arabie Saoudite
 Argentine
 Australie
 Autriche
+Azerbaïdjan
 Bahamas
 Bangladesh
 Barbade
@@ -317,8 +316,8 @@ Burkina Faso
 Canada
 Chili
 Chine
-Hong Konga
-Macaob
+Hong Kong a
+Macao b
 Chypre
 Corée (Nord)
 Corée (Sud)
@@ -337,6 +336,7 @@ Equateur
 26 mars
 10 octobre
 26 février
+9 septembre
 11 août
 14 janvier
 12 septembre
@@ -361,6 +361,7 @@ Equateur
 7 mars
 
 3
+
 4
 
 8
@@ -376,6 +377,7 @@ Entrée en vigueur
 1969
 1967
 1968
+2015 A
 1976 S
 1986 A
 1968 A
@@ -408,6 +410,7 @@ Entrée en vigueur
 26 mars
 10 octobre
 26 février
+9 septembre
 10 juillet
 14 janvier
 12 septembre
@@ -440,6 +443,7 @@ Entrée en vigueur
 1969
 1967
 1968
+2015
 1973
 1986
 1968
@@ -463,8 +467,10 @@ Entrée en vigueur
 2000
 1969
 
+RO 1970 960, 1973 886, 1976 2863, 1979 1563, 1982 1736, 1985 1691, 1987 1217,
+1990 1994, 2005 1663, 2010 601, 2018 31.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 Les instruments de ratification ou d’adhésion ou les déclarations de succession sont
 déposés auprès des Gouvernements des Etats-Unis, du Royaume-Uni et de la Fédération
 de Russie, soit simultanément, soit à des dates différentes, ou seulement auprès de l’un ou
@@ -475,7 +481,7 @@ intervenue.
 0.790
 
 Principes régissant les activités des Etats en matière d’exploration
-et d’utilisation de l’espace extra-atmosphérique
+et d’utilisation de l’espace extra-atmosphérique. Traité
 
 Etats parties
 
@@ -485,6 +491,7 @@ Déclaration de
 succession (S)
 
 Espagne
+Estonie
 Etats-Unis
 EUMETSAT
 Fidji
@@ -513,21 +520,22 @@ Libye
 Luxembourg
 Madagascar*
 Mali
+Malte
 Maroc
 Maurice
 Mexique
 Mongolie
 Myanmar
 Népal
+Nicaragua
 Niger
 Nigéria
 Norvège
 Nouvelle-Zélande
 Ouganda
-Pakistan
-Papouasie-Nouvelle-Guinée
 
 27 novembre
+19 avril
 10 octobre
 19 décembre
 18 juillet
@@ -556,23 +564,24 @@ Papouasie-Nouvelle-Guinée
 17 janvier
 22 août
 11 juin
+22 mai
 21 décembre
 7 avril
 31 janvier
 10 octobre
 18 mars
 10 octobre
+30 juin
 17 avril
 14 novembre
 1er juillet
 31 mai
 24 avril
-8 avril
-27 octobre
 
 Entrée en vigueur
 
 1968 A
+2010 A
 1967
 2005
 1972 S
@@ -601,21 +610,22 @@ Entrée en vigueur
 2006
 1968 A
 1968 A
+2017 A
 1967 A
 1969 S
 1968
 1967
 1970
 1967
+2017
 1967
 1967 A
 1969
 1968
 1968 A
-1968
-1980 S
 
 27 novembre
+19 avril
 10 octobre
 19 décembre
 10 octobre
@@ -644,21 +654,22 @@ Entrée en vigueur
 17 janvier
 22 août
 11 juin
+22 mai
 21 décembre
 12 mars
 31 janvier
 10 octobre
 18 mars
 10 octobre
+30 juin
 10 octobre
 14 novembre
 1er juillet
 31 mai
 24 avril
-8 avril
-16 septembre
 
 1968
+2010
 1967
 2005
 1970
@@ -687,25 +698,26 @@ Entrée en vigueur
 2006
 1968
 1968
+2017
 1967
 1968
 1968
 1967
 1970
 1967
+2017
 1967
 1967
 1969
 1968
 1968
-1968
-1975
-
 9
 
 0.790
 
 Droit spatial
+
+Entrée en vigueur
 
 Etats parties
 
@@ -714,12 +726,20 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Pakistan
+Papouasie-Nouvelle-Guinée
 Pays-Bas
 Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Paraguay
 Pérou
 Pologne
 Portugal
+Qatar
 République dominicaine
 République tchèque
 Roumanie
@@ -748,13 +768,44 @@ Ukraine
 Uruguay
 Venezuela
 Vietnam
+Yémen
+Zambie
+
+8 avril
+27 octobre
+10 octobre
+10 octobre
+10 octobre
+10 octobre
+
+1968
+1980 S
+1969
+1969
+1969
+1969
+
+8 avril
+16 septembre
+10 octobre
+10 octobre
+10 octobre
+10 octobre
+
+1968
+1975
+1969
+1969
+1969
+1969
 
 10 octobre
 10 octobre
-20 décembre
+22 décembre
 28 février
 30 janvier
 29 mai
+13 mars
 21 novembre
 15 septembre
 9 avril
@@ -763,10 +814,11 @@ Vietnam
 
 1969
 1969
-1985
+2016 A
 1979
 1968
 1996 A
+2012 A
 1968
 1993 S
 1968
@@ -775,10 +827,11 @@ Vietnam
 
 10 octobre
 10 octobre
-1er janvier
+22 décembre
 28 février
 30 janvier
 29 mai
+13 mars
 21 novembre
 1er janvier
 9 avril
@@ -787,10 +840,11 @@ Vietnam
 
 1969
 1969
-1986
+2016
 1979
 1968
 1996
+2012
 1968
 1993
 1968
@@ -819,6 +873,8 @@ Vietnam
 31 août
 3 mars
 20 juin
+1er juin
+20 août
 
 1967
 1967
@@ -842,6 +898,8 @@ Vietnam
 1970
 1970
 1980 A
+1979 A
+1973 A
 
 10 octobre
 10 octobre
@@ -865,6 +923,8 @@ Vietnam
 31 août
 3 mars
 20 juin
+1er juin
+20 août
 
 1967
 1967
@@ -888,15 +948,15 @@ Vietnam
 1970
 1970
 1980
+1979
+1973
 
 10
-
-Entrée en vigueur
 
 0.790
 
 Principes régissant les activités des Etats en matière d’exploration
-et d’utilisation de l’espace extra-atmosphérique
+et d’utilisation de l’espace extra-atmosphérique. Traité
 
 Etats parties
 
@@ -905,49 +965,20 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Yémen
-Zambie
-
-1er juin
-20 août
-
-*
-a
-
-b
-
 Entrée en vigueur
 
-1979 A
-1973 A
-
-1er juin
-20 août
-
-1979
-1973
-
-Réserves et déclarations, voir ci-après.
-Du 10 oct. 1967 au 30 juin 1997, le traité était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 3 juin 1997, le traité est
-également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-En vertu d’une déclaration de la République populaire de Chine du 9 déc. 1999,
-le traité est applicable à la Région administrative spéciale (RAS) de Macao à partir du
-20 déc. 1999.
-
-Réserves et déclarations
-Brésil
-Le Gouvernement brésilien interprète l’art. 10 du Traité comme une constatation
-expresse que la concession de «facilités d’observation» par les parties au Traité fera
-l’objet d’un accord entre les Etats concernés.
-Madagascar
-Le Gouvernement de la République malgache comprend que les dispositions de
-l’art. 10 ne peuvent, de quelque manière que ce soit, porter atteinte au principe de la
-souveraineté nationale de l’Etat, qui demeure libre de sa décision quant à
-l’installation éventuelle de bases d’observations étrangères sur son sol, et conserve le
-droit de fixer, cas par cas, les conditions de telles installations.
+* Réserves et déclarations
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l'adresse du site Internet des Nations Unies: http://treaties.un.org ou
+obtenus à la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
+a Du 10 oct. 1967 au 30 juin 1997, le traité était applicable à Hong Kong sur la base d’une
+déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong Kong
+est devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
+En vertu de la déclaration chinoise du 3 juin 1997, le traité est également applicable à la RAS
+Hong Kong à partir du 1er juillet 1997.
+b En vertu d’une déclaration de la République populaire de Chine du 9 déc. 1999, le traité est
+applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc. 1999.
 
 11
 

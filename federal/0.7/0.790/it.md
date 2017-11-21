@@ -4,12 +4,12 @@ sr: "0.790"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/87_90_90"
 title: "Trattato del 27 gennaio 1967 sulle norme per l'esplorazione e l'utilizzazione, da parte degli Stati, dello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti"
 lang: "it"
-version: "2010-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20100127/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20100127-it-pdf-a.pdf"
+version: "2017-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20171122/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20171122-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.790
 
@@ -19,36 +19,37 @@ degli Stati, dello spazio extra-atmosferico, compresi la luna
 e gli altri corpi celesti
 Conchiuso a Londra, Mosca e Washington il 27 gennaio 1967
 Firmato dalla Svizzera il 27 gennaio 1967
-Approvato dall’Assemblea federale il 2 ottobre 19692
+Approvato dall’Assemblea federale il 2 ottobre 19691
 Strumento di ratificazione depositato dalla Svizzera il 18 dicembre 1969
 Entrato in vigore per la Svizzera il 18 dicembre 1969
 
-(Stato 27 gennaio 2010)
+(Stato 22 novembre 2017)
 
 Gli Stati partecipanti del presente Trattato,
 ispirati dalle vaste aspettative che si offrono al genere umano, grazie all’esplorazione
-dello spazio extra-atmosferico,
+dello spazio extra-atmosferico;
 riconosciuto l’interesse che il progresso dell’esplorazione e dell’utilizzazione, a
-scopi pacifici, dello spazio extra-atmosferico, rappresenta per l’intero genere umano,
+scopi pacifici, dello spazio extra-atmosferico, rappresenta per l’intero genere umano;
 ritenuto che l’esplorazione e l’utilizzazione dello spazio extra-atmosferico devono
 essere condotte per il bene di tutti i Paesi, senza riguardo alcuno al livello del loro
-sviluppo economico o scientifico,
+sviluppo economico o scientifico;
 desiderosi di contribuire allo sviluppo di una vasta cooperazione internazionale per
-quanto concerne gli aspetti scientifici e giuridici dell’esplorazione e dell’utilizzazione, a scopi pacifici, dello spazio extra-atmosferico,
+quanto concerne gli aspetti scientifici e giuridici dell’esplorazione e dell’utilizzazione, a scopi pacifici, dello spazio extra-atmosferico;
 ritenuto che detta cooperazione potrà contribuire allo sviluppo di una comprensione
-reciproca e al rafforzamento delle relazioni amichevoli tra Stati e tra popoli,
+reciproca e al rafforzamento delle relazioni amichevoli tra Stati e tra popoli;
 richiamata la «Dichiarazione sulle norme giuridiche circa l’esplorazione e l’utilizzazione da parte degli Stati dello spazio extra-atmosferico», risoluzione 1962 (XVIII)
 adottata all’unanimità, il 13 dicembre 1963, dall’Assemblea generale delle Nazioni
-Unite,
+Unite;
 richiamata la risoluzione 1884 (XVIII) sulla rinuncia degli Stati a collocare in orbita
 terrestre oggetti vettori di armi nucleari o di qualsivoglia altro tipo di armi di distruzione di massa, nonché sulla rinuncia a insediare dette armi su corpi celesti, risoluzione adottata all’unanimità, il 17 ottobre 1963, dall’Assemblea generale delle
-Nazioni Unite,
+Nazioni Unite;
+tenuto conto della risoluzione 110 (II) sulla condanna della propaganda destinata o
+propria a suscitare o a incoraggiare il turbamento della pace, la sua rottura o qualsivoglia atto d’aggressione, adottata il 3 novembre 1947 dall’Assemblea generale
+delle Nazioni Unite e considerato che detta risoluzione è applicabile allo spazio
+extra-atmosferico;
 
 RU 1970 90; FF 1969 I 645
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
 RU 1970 89
 
 1
@@ -57,15 +58,12 @@ RU 1970 89
 
 Diritto spaziale
 
-tenuto conto della risoluzione 110 (II) sulla condanna della propaganda destinata o
-propria a suscitare o a incoraggiare il turbamento della pace, la sua rottura o qualsivoglia atto d’aggressione, adottata il 3 novembre 1947 dall’Assemblea generale
-delle Nazioni Unite e considerato che detta risoluzione è applicabile allo spazio
-extra-atmosferico,
 convinti che il Trattato sulle norme per l’esplorazione e l’utilizzazione, da parte
 degli Stati, dello spazio extra-atomosferico, compresi la luna e gli altri corpi celesti,
 contribuirà alla realizzazione degli scopi e dei principi della Carta delle Nazioni
-Unite3,
+Unite2,
 hanno convenuto quanto segue:
+
 Art. I
 L’esplorazione e l’utilizzazione dello spazio extra-atmosferico, compresi la luna e
 gli altri corpi celesti, devono essere condotte per il bene e nell’interesse di tutti i
@@ -87,24 +85,24 @@ dello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti, devo
 essere condotte secondo le norme del diritto internazionale, inclusa la Carta delle
 Nazioni Unite, nell’intento di mantenere la pace e la sicurezza internazionale e di
 promuovere la cooperazione e la comprensione fra gli Stati.
-
-3
-
-2
-
-RS 0.120
-
-Norme per l’esplorazione e l’utilizzazione, da parte degli Stati,
-dello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti
-
-0.790
-
 Art. IV
 Gli Stati contraenti rinunciano a collocare in orbita terrestre oggetti vettori di armi
 nucleari o di qualsivoglia altro tipo di armi di distruzione di massa, a insediare dette
 armi su corpi celesti e a collocarle, in qualsiasi altro modo, nello spazio extraatmosferico.
 Gli Stati contraenti utilizzano la luna e gli altri corpi celesti a scopi esclusivamente
 pacifici.
+
+2
+
+2
+
+RS 0.120
+
+Norme per l’esplorazione e l’utilizzazione, da parte degli Stati,
+dello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti. Tratt.
+
+0.790
+
 Sui corpi celesti sono vietati l’insediamento di basi e installazioni militari, l’insediamento di opere di difesa militare, gli esperimenti di qualsiasi tipo di arma e l’esecuzione di manovre militari. È lecita l’utilizzazione di personale militare a scopi di
 ricerca scientifica o a qualsiasi altro fine pacifico. È parimente lecita l’utilizzazione
 di armamenti o installazioni necessari all’esplorazione pacifica della luna e degli
@@ -132,19 +130,18 @@ nello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti, veng
 condotte da una Organizzazione internazionale, la responsabilità del rispetto delle
 norme del presente Trattato ricade su detta Organizzazione internazionale e sugli
 Stati contraenti che ne fanno parte.
-
-3
-
-0.790
-
-Diritto spaziale
-
 Art. VII
 Lo Stato contraente che effettua o fa effettuare il lancio di un oggetto nello spazio
 extra-atmosferico, compresi la luna e gli altri corpi celesti, come pure lo Stato contraente dal cui territorio un oggetto viene lanciato o le cui installazioni servono al
 lancio, sono responsabili internazionalmente per i danni arrecati, ad altri Stati partecipi del Trattato o a persone fisiche o giuridiche rilevanti da quest’ultimi, da parte
 dell’oggetto suddetto o delle sue parti componenti, sulla terra, nell’atmosfera o nello
 spazio extra-atmosferico, compresi la luna e gli altri corpi celesti.
+3
+
+0.790
+
+Diritto spaziale
+
 Art. VIII
 Lo Stato contraente, nel quale è registrato un oggetto lanciato nello spazio extraatmosferico, conserva giurisdizione e controllo su detto oggetto e sull’eventuale suo
 equipaggio, quando essi si trovano nello spazio extra-atmosferico o su un corpo
@@ -170,14 +167,6 @@ compresi la luna e gli altri corpi celesti, detto Stato deve procedere a opportu
 consultazioni internazionali prima di iniziare l’attività o l’esperimento programmato.
 Ogni Stato contraente, il quale abbia ragione di ritenere che un’attività o un esperimento nello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti, programmato da un altro Stato partecipi del Trattato, possa cagionare possibili interferenze con attività di esplorazione e utilizzazione a scopi pacifici dello spazio extraatmosferico, compresi la luna e gli altri corpi celesti, è autorizzato a richiedere
 consultazioni internazionali rispetto all’attività o all’esperimento di cui si tratta.
-
-4
-
-Norme per l’esplorazione e l’utilizzazione, da parte degli Stati,
-dello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti
-
-0.790
-
 Art. X
 Gli Stati contraenti, al fine di promuovere la cooperazione tra gli Stati nel campo
 dell’esplorazione e dell’utilizzazione dello spazio extra-atmosferico, compresi la
@@ -187,6 +176,14 @@ l’ottenimento di facilitazioni per l’osservazione del volo di oggetti spazia
 da essi.
 Gli Stati interessati stabiliscono congiuntamente la natura di dette facilitazioni e
 determinano a quali condizioni esse possano venir accordate.
+
+4
+
+Norme per l’esplorazione e l’utilizzazione, da parte degli Stati,
+dello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti. Tratt.
+
+0.790
+
 Art. XI
 Gli Stati contraenti che conducono attività nello spazio extra-atmosferico, compresi
 la luna e gli altri corpi celesti, convengono, al fine di promuovere la cooperazione tra
@@ -209,13 +206,6 @@ singolarmente da uno Stato partecipe del Trattato o in comune con altri Stati, s
 Ove le attività nel campo dell’esplorazione e dell’utilizzazione dello spazio extraatmosferico, compresi la luna e gli altri corpi celesti, vengano condotte da organizzazioni governative internazionali, i problemi pratici che si pongono in merito sono
 risolti dagli Stati contraenti, d’intesa con l’organizzazione internazionale competente
 o con uno o più Stati membri della detta organizzazione, partecipi del Trattato.
-
-5
-
-0.790
-
-Diritto spaziale
-
 Art. XIV
 1. Il presente Trattato è aperto alla firma di tutti gli Stati. A partire dalla sua entrata
 in vigore, giusta il numero 3 del presente articolo, il Trattato è aperto in ogni
@@ -226,6 +216,13 @@ dell’Unione Sovietica, designati nel presente Trattato quali Governi depositar
 3. Il presente Trattato entra in vigore non appena cinque Governi, compresi quelli
 depositari designati nel presente Trattato, abbiano depositato i rispettivi strumenti di
 ratificazione.
+
+5
+
+0.790
+
+Diritto spaziale
+
 4. Il presente Trattato entra successivamente in vigore, per gli Stati che hanno
 depositato i rispettivi strumenti di ratificazione o di adesione dopo la sua entrata in
 vigore, il giorno del deposito del rispettivo strumento di ratificazione o di adesione.
@@ -246,29 +243,22 @@ Il presente Trattato, i cui testi inglese, russo, spagnolo, francese e cinese fa
 ugualmente fede, è depositato negli archivi dei Governi depositari. Detti governi
 inviano copie certificate conformi del presente Trattato a tutti i Governi degli Stati
 firmatari o aderenti.
-
-6
-
-Norme per l’esplorazione e l’utilizzazione, da parte degli Stati,
-dello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti
-
-0.790
-
 In fede di che, i sottoscritti plenipotenziari, debitamente autorizzati dai loro Governi,
 hanno firmato il presente Trattato.
 Fatto a Londra, Mosca e Washington, il 27 gennaio 1967, in triplo esemplare.
 (Seguono le firme)
 
-7
+6
+
+Norme per l’esplorazione e l’utilizzazione, da parte degli Stati,
+dello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti. Tratt.
 
 0.790
 
-Diritto spaziale
-
-Campo di applicazione il 27 gennaio 20104
+Campo d’applicazione il 22 novembre 20173
 Stati partecipanti
 
-Ratifica5
+Ratifica4
 Adesione (A)
 Dichiarazione di
 successione (S)
@@ -280,6 +270,7 @@ Arabia Saudita
 Argentina
 Australia
 Austria
+Azerbaigian
 Bahamas
 Bangladesh
 Barbados
@@ -293,8 +284,8 @@ Canada
 Ceca, Repubblica
 Cile
 Cina
-Hong Konga
-Macaob
+Hong Kong a
+Macao b
 Cipro
 Corea (Nord)
 Corea (Sud)
@@ -302,11 +293,6 @@ Danimarca
 Dominicana, Repubblica
 Ecuador
 Egitto
-El Salvador
-Emirati Arabi Uniti
-EUMETSAT
-Figi
-Finlandia
 
 17 marzo
 25 giugno
@@ -315,6 +301,7 @@ Finlandia
 26 marzo
 10 ottobre
 26 febbraio
+9 settembre
 11 agosto
 14 gennaio
 12 settembre
@@ -335,6 +322,7 @@ Finlandia
 1969
 1967
 1968
+2015 A
 1976 S
 1986 A
 1968 A
@@ -360,6 +348,7 @@ Finlandia
 1967
 26 febbraio
 1968
+9 settembre 2015
 10 luglio
 1973
 14 gennaio
@@ -392,11 +381,6 @@ Finlandia
 21 novembre
 7 marzo
 10 ottobre
-15 gennaio
-4 ottobre
-19 dicembre
-18 luglio
-12 luglio
 
 1997
 1999
@@ -406,11 +390,6 @@ Finlandia
 1967
 1968
 1969
-1967
-1969
-2000 A
-2005
-1972 S
 1967
 
 1° luglio
@@ -422,16 +401,10 @@ Finlandia
 21 novembre
 7 marzo
 10 ottobre
-15 gennaio
-4 ottobre
-19 dicembre
-10 ottobre
-10 ottobre
+
+3
 
 4
-5
-
-8
 
 Entrata in vigore
 
@@ -444,30 +417,34 @@ Entrata in vigore
 1968
 1969
 1967
-1969
-2000
-2005
-1970
-1967
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 1970 90, 1973 887, 1976 2863, 1979 1563, 1982 1736, 1985 1691, 1987 1217, 1990
+1994, 2005 1663, 2010 601 e 2018 31.
+Una versione aggiornata del campo d’applicazione è pubblicata sul Sito Internet
+del DFAE (www.dfae.admin.ch/trattati)
 Gli strumenti di ratifica o di adesione o le dichiarazioni di successione sono stati
 depositati presso i Governi degli Stati Uniti, del Regno Unito e della Federazione Russa,
 sia smultaneamente, sia in date diverse, sia presso uno, sia presso alcuni dei Governi precitati. Le date si riferiscono alla prima ratifica, adesione o dichiarazione di successione.
 
+7
+
 0.790
 
-Norme per l’esplorazione e l’utilizzazione, da parte degli Stati,
-dello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti
+Diritto spaziale
 
 Stati partecipanti
 
-Ratifica5
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+El Salvador
+Emirati Arabi Uniti
+Estonia
+EUMETSAT
+Figi
+Finlandia
 Francia
 Gambia
 Germania
@@ -492,24 +469,24 @@ Libia
 Lussemburgo
 Madagascar*
 Mali
+Malta
 Marocco
 Maurizio
 Messico
 Mongolia
 Myanmar
 Nepal
+Nicaragua
 Niger
 Nigeria
 Norvegia
-Nuova Zelanda
-Paesi Bassi
-Antille olandesi
-Aruba
-Pakistan
-Papua Nuova Guinea
-Perù
-Polonia
 
+15 gennaio
+4 ottobre
+19 aprile
+19 dicembre
+18 luglio
+12 luglio
 5 agosto
 2 giugno
 10 febbraio
@@ -534,26 +511,28 @@ Polonia
 17 gennaio
 22 agosto
 11 giugno
+22 maggio
 21 dicembre
 7 aprile
 31 gennaio
 10 ottobre
 18 marzo
 10 ottobre
+30 giugno
 17 aprile
 14 novembre
 1° luglio
-31 maggio
-10 ottobre
-10 ottobre
-20 dicembre
-8 aprile
-27 ottobre
-28 febbraio
-30 gennaio
+
+8
 
 Entrata in vigore
 
+1969
+2000 A
+2010 A
+2005
+1972 S
+1967
 1970
 1968
 1971
@@ -578,24 +557,24 @@ Entrata in vigore
 2006
 1968 A
 1968 A
+2017 A
 1967 A
 1969 S
 1968
 1967
 1970
 1967
+2017
 1967
 1967 A
 1969
-1968
-1969
-1969
-1985
-1968
-1980 S
-1979
-1968
 
+15 gennaio
+4 ottobre
+19 aprile
+19 dicembre
+10 ottobre
+10 ottobre
 5 agosto
 2 giugno
 10 febbraio
@@ -620,24 +599,24 @@ Entrata in vigore
 17 gennaio
 22 agosto
 11 giugno
+22 maggio
 21 dicembre
 12 marzo
 31 gennaio
 10 ottobre
 18 marzo
 10 ottobre
+30 giugno
 10 ottobre
 14 novembre
 1° luglio
-31 maggio
-10 ottobre
-10 ottobre
-1° gennaio
-8 aprile
-16 settembre
-28 febbraio
-30 gennaio
 
+1969
+2000
+2010
+2005
+1970
+1967
 1970
 1968
 1971
@@ -662,38 +641,46 @@ Entrata in vigore
 2006
 1968
 1968
+2017
 1967
 1968
 1968
 1967
 1970
 1967
+2017
 1967
 1967
 1969
-1968
-1969
-1969
-1986
-1968
-1975
-1979
-1968
 
-9
+Norme per l’esplorazione e l’utilizzazione, da parte degli Stati,
+dello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti. Tratt.
 
 0.790
 
-Diritto spaziale
+Entrata in vigore
 
 Stati partecipanti
 
-Ratifica5
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Nuova Zelanda
+Paesi Bassi
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Pakistan
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia
 Portogallo
+Qatar
 Regno Unito
 Anguilla
 Territori sotto la sovranità
@@ -723,24 +710,72 @@ Ucraina
 Uganda
 Ungheria
 Uruguay
-Venezuela
-Vietnam
-Yemen
-Zambia
 
+31 maggio
+10 ottobre
+10 ottobre
+10 ottobre
+
+1968
+1969
+1969
+1969
+
+31 maggio
+10 ottobre
+10 ottobre
+10 ottobre
+
+1968
+1969
+1969
+1969
+
+10 ottobre
+10 ottobre
+8 aprile
+27 ottobre
+22 dicembre
+28 febbraio
+30 gennaio
 29 maggio
+13 marzo
 10 ottobre
 10 ottobre
 
+1969
+1969
+1968
+1980 S
+2016 A
+1979
+1968
 1996 A
+2012 A
 1967
 1967
 
+10 ottobre
+10 ottobre
+8 aprile
+16 settembre
+22 dicembre
+28 febbraio
+30 gennaio
 29 maggio
+13 marzo
 10 ottobre
 10 ottobre
 
+1969
+1969
+1968
+1975
+2016
+1979
+1968
 1996
+2012
 1967
 1967
 
@@ -770,10 +805,6 @@ Zambia
 24 aprile
 26 giugno
 31 agosto
-3 marzo
-20 giugno
-1° giugno
-20 agosto
 
 1967
 1968
@@ -801,10 +832,6 @@ Zambia
 1968 A
 1967
 1970
-1970
-1980 A
-1979 A
-1973 A
 
 10 ottobre
 9 aprile
@@ -832,10 +859,6 @@ Zambia
 24 aprile
 10 ottobre
 31 agosto
-3 marzo
-20 giugno
-1° giugno
-20 agosto
 
 1967
 1968
@@ -863,45 +886,57 @@ Zambia
 1968
 1967
 1970
+9
+
+0.790
+
+Diritto spaziale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Venezuela
+Vietnam
+Yemen
+Zambia
+
+3 marzo
+20 giugno
+1° giugno
+20 agosto
+
+Entrata in vigore
+
+1970
+1980 A
+1979 A
+1973 A
+
+3 marzo
+20 giugno
+1° giugno
+20 agosto
+
 1970
 1980
 1979
 1973
 
-Entrata in vigore
-
-* Riserve e dichiarazioni, vedi qui appresso.
-a Dal 10 ott. 1967 al 30 giu. 1997, il trattato era applicabile a Hong Kong in base a una dichia-
-
-razione d’estensione territoriale del Regno Unito. Il 1° lug. 1997, Hong Kong è diventata una
-Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 3 giu. 1997, il trattato è applicabile dal 1° lug. 1997 anche alla RAS
-Hong Kong.
-b In vitrù di una dichiarazione della Repubblica Popolare Cinese del 9 dic. 1999, il trattato
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
+essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Dal 10 ott. 1967 al 30 giu. 1997, il trattato era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
+virtù della dichiarazione cinese del 3 giu. 1997, il trattato è applicabile dal 1° lug. 1997
+anche alla RAS Hong Kong.
+b In virtù di una dichiarazione della Repubblica Popolare Cinese del 9 dic. 1999, il trattato
 è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
 
 10
-
-Norme per l’esplorazione e l’utilizzazione, da parte degli Stati,
-dello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti
-
-0.790
-
-Riserve e dichiarazioni
-Brasile
-Il Governo brasiliano interpreta l’articolo X del Trattato come un esplicito accertamento che la concessione «facilitazioni per l’osservazione» fatte dagli Stati partecipi
-del Trattato costituirà oggetto d’un accordo tra gli Stati interessati.
-Madagascar
-Il Governo della Repubblica malgascia interpreta le disposizioni dell’articolo X che
-non possono, in qualsiasi modo, infirmare il principio della sovranità nazionale dello
-Stato, il quale ha piena libertà di decidere quanto all’impianto di eventuali basi
-d’osservazione straniere sul proprio territorio e conserva il diritto di stabilire, caso
-per caso, i presupposti a tali impianti.
-
-11
-
-0.790
-
-12
-
-Diritto spaziale
