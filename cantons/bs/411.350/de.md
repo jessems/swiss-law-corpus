@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.350"
 title: "Verordnung für die Schulleitungen der Volksschulen"
 lang: "de"
-version: "2014-08-18"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.350/versions/2994/show_as_json"
+version: "2017-11-23"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.350/versions/4285/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4701"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung für die Schulleitungen der Volksschulen
 
-Vom 26. Juni 2012 (Stand 18. August 2014)
+Vom 26. Juni 2012 (Stand 23. November 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -57,21 +57,23 @@ beschliesst:
 
 ###### § 6 Schulprogramm
 
-<sup>1</sup> Das Schulprogramm umfasst
+<sup>1</sup> … \*
+
+<sup>1<sup>bis</sup></sup> Das Schulprogramm umfasst \*
 
 - a) das Leitbild für eine Schule als Lern- und Lebensraum;
-- b) das betriebliche Organigramm;
-- c) die Hausordnung;
-- d) die Konzepte für
+- b) das Betriebskonzept der Schule (einschliesslich der Hausordnung);
+- c) die Konzepte für
   -  die Organisation des Unterrichts,
-  -  die Berufsorientierung innerhalb der Sekundarschule und die Gewährleistung der Durchlässigkeit innerhalb der Sekundarschule und beim Übergang in die Angebote der Sekundarstufe II,
-  -  die Lernorganisation für Schülerinnen und Schüler mit besonderem Bildungsbedarf,
+  -  die Durchlässigkeit innerhalb der Sekundarschule und beim Übergang in die Angebote der Sekundarstufe II,
+  -  die berufliche Orientierung an der Sekundarschule,
+  -  die Lernorganisation für Schülerinnen und Schüler mit besonderem Bildungsbedarf,
   -  die Tagesstrukturen,
   -  den Einbezug der Schülerinnen und Schüler,
   -  die Kooperation mit den Erziehungsberechtigten,
-  -  die Vernetzung mit ausserschulischen Partnerinnen und Partnern,
-  -  das Qualitätsmanagement mit Jahres- und Mehrjahresplanung,
-  -  die Personalentwicklung, die arbeitsplatzbezogene Weiterbildung sowie die Berufseinsteigerinnen und -einsteiger,
+  -  die Vernetzung mit Fachstellen, Unterstützungsangeboten, schulnahen Diensten sowie ausserschulischen Partnerinnen und Partnern,
+  -  die Personalentwicklung,
+  -  das Qualitätsmanagement,
   -  die Gesundheitsförderung und Prävention und
   -  die Schulbibliothek.
 
@@ -79,7 +81,7 @@ beschliesst:
 
 <sup>3</sup> Die übrigen Teile des Schulprogramms werden von der Schulleitung erlassen. Bei der Erarbeitung arbeitet die Schulkonferenz mit, beim Konzept für den Einbezug der Schülerinnen und Schüler und der Hausordnung zusätzlich die Schülerschaft, bei der Hausordnung zusätzlich die Hauswartung. \*
 
-<sup>4</sup> Das Schulprogramm wird jeweils für vier Jahre beschlossen.
+<sup>4</sup> Das Schulprogramm wird jeweils für mindestens vier Jahre beschlossen. \*
 
 <sup>5</sup> Die Schulleitung gibt der Volksschulleitung und, bei den von den Gemeinden geführten Schulen, zusätzlich der zuständigen Stelle der Gemeinden das Schulprogramm zur Kenntnis.
 
@@ -87,7 +89,7 @@ beschliesst:
 
 ###### § 7 Standortbestimmung
 
-<sup>1</sup> Alle vier Jahre nehmen die Schulleitung und die Schulkonferenz eine Standortbestimmung vor. Sie prüfen gemeinsam, ob die im Schulprogramm festgelegten Ziele erreicht wurden. Basierend auf dieser Standortbestimmung wird das Schulprogramm für die nächste Periode beschlossen. Das Vorgehen ist mit den Evaluationen zu koordinieren.
+<sup>1</sup> Die Schulleitung und die Schulkonferenz nehmen regelmässig eine Standortbestimmung vor. Sie prüfen gemeinsam, ob die im Schulprogramm festgelegten Ziele erreicht wurden. Basierend auf dieser Standortbestimmung wird das Schulprogramm für die nächste Periode beschlossen. Das Vorgehen ist mit den Evaluationen zu koordinieren. \*
 
 # III. Zuständigkeiten im pädagogischen, organisatorischen und finanziellen Bereich
 
@@ -108,21 +110,21 @@ beschliesst:
 - f<sup>bis</sup>) \* Einbezug der Schülerinnen und Schüler;
 - g) Kooperation mit den Erziehungsberechtigten;
 - h) Kooperation mit anderen Institutionen;
-- i) Vernetzung mit ausserschulischen Partnerinnen und Partnern.
+- i) \* Vernetzung mit Fachstellen, Unterstützungsangeboten, schulnahen Diensten und ausserschulischen Partnerinnen und Partnern.
 
 ###### § 10 Zuständigkeiten im finanziellen Bereich
 
-<sup>1</sup> Die Schulleitung ist zuständig für die Verwendung und Verwaltung der Betriebsmittel. Dazu gehören:
+<sup>1</sup> Die Schulleitung ist zuständig für die Verwendung und Verwaltung der Betriebsmittel. \*
 
-- a) das von der Volksschulleitung bzw. der zuständigen Stelle der Gemeinden zur Verfügung gestellte Lektionenbudget;
-- b) das von der Volksschulleitung bzw. der zuständigen Stelle der Gemeinden zur Verfügung gestellte Budget für die Entlastung und Entschädigung von Lehrpersonen;
-- c) das Budget für den Tagesstrukturbetrieb;
-- d) das Budget für die Gesundheitsförderung und Prävention;
-- e) das Budget für die Weiterbildung;
-- f) das Budget für das Qualitätsmanagement;
-- g) das von der Volksschulleitung bzw. der zuständigen Stelle der Gemeinden zur Verfügung gestellte Budget für den Sachaufwand für den Schulbetrieb und die Verwaltung;
-- h) das von der Volksschulleitung bzw. der zuständigen Stelle der Gemeinden zur Verfügung gestellte Budget für die Schulentwicklung;
-- i) individuelle Ressourcen für verstärkte Massnahmen.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
+- f) \* …
+- g) \* …
+- h) \* …
+- i) \* …
 
 <sup>2</sup> Die Schulleitung ist gegenüber der Volksschulleitung bzw. der zuständigen Stelle der Gemeinden für die Einhaltung der Budgets verantwortlich.
 
@@ -130,23 +132,23 @@ beschliesst:
 
 ###### § 11 Zuständigkeiten der Schulleitung
 
-<sup>1</sup> Die Schulleitung hat für die Lehr- und Fachpersonen, die Mitarbeitenden des Schulsekretariats und die Leitung der Tagesstrukturen die Personalverantwortung und ist für die Personalentwicklung zuständig. Sie kann dabei die Unterstützung der Volksschulleitung und der Personalabteilung des Erziehungsdepartements in Anspruch nehmen.
+<sup>1</sup> Die Schulleitung hat für die Leitung Tagesstrukturen, die Mitarbeitenden des Schulsekretariats sowie die Lehr- und Fachpersonen, mit Ausnahme der Fachpersonen für die Tagesstrukturen, die Personalverantwortung und ist für die Personalentwicklung zuständig. Sie kann dabei die Unterstützung der Volksschulleitung und der Personalabteilung des Erziehungsdepartements in Anspruch nehmen. \*
 
 <sup>2</sup> Der Führungsstil wahrt die folgenden Prinzipien: Partizipation, Kooperation, Transparenz und Subsidiarität.
 
-<sup>3</sup> Die Schulleitung hat insbesondere die folgenden Aufgaben:
+<sup>3</sup> Die Schulleitung hat die folgenden Aufgaben: \*
 
-- a) Sie trifft die Personalauswahl und ist Anstellungsbehörde. Eine neu zu besetzende Stelle oder eine Veränderung des Beschäftigungsgrads muss vor dem Entscheid von der Volksschulleitung freigegeben werden. Die Anstellung von Lehr- und Fachpersonen muss von der Volksschulleitung genehmigt werden.
+- a) \* Sie trifft die Personalauswahl und ist Anstellungsbehörde. Eine neu zu besetzende Stelle oder eine Veränderung des Beschäftigungsgrads muss vor dem Entscheid von der Volksschulleitung freigegeben werden. Die unbefristete Anstellung der Leitung Tagesstrukturen und der Lehr- und Fachpersonen muss von der Volksschulleitung genehmigt werden.
 - b) Sie fördert die Zusammenarbeit zwischen allen Mitarbeitenden der Schule.
 - c) Sie legt im Rahmen des Anstellungsvertrags den Beschäftigungsumfang der Lehr- und Fachpersonen fest und teilt den Lehrpersonen die Lektionen, Fächer und Klassen zu. Sie kann die Präsenzzeit der Lehr- und Fachpersonen festlegen und sie verständigt sich mit ihnen, wie sie neben dem Unterricht die weiteren im Berufsauftrag definierten Arbeitsfelder erfüllen.
-- d) Sie bestimmt die Verantwortlichen für die Pensenlegung, die Materialverwaltung, das Mentorat und die Schulbibliothek sowie Gesundheitsbeauftragte, Qualitätsbeauftragte und weitere besondere Aufgabenträgerinnen und -träger.
-- e) Sie führt die Mitarbeitendengespräche (§§ 13–14) und besucht in regelmässigen Abständen den Unterricht der Lehrpersonen (§ 12) sowie die Förder- oder Betreuungsangebote der Fachpersonen.
+- d) \* Sie bestimmt insbesondere die Verantwortlichen für die Pensenlegung, die Materialverwaltung, das Mentorat und die Schulbibliothek sowie Gesundheitsbeauftragte, Qualitätsbeauftragte und weitere besondere Aufgabenträgerinnen und -träger.
+- e) \* Sie führt die Mitarbeitendengespräche (§§ 13–14) und besucht in regelmässigen Abständen den Unterricht der Lehrpersonen (§ 12), die Förderangebote der Fachpersonen sowie die Tagesstrukturangebote der Leitung Tagesstrukturen.
 - f) Sie führt die Personalakte.
-- g) Sie kann Weiterbildungen der Lehr- und Fachpersonen und anderer Mitarbeitenden für obligatorisch erklären.
-- h) Sie bewilligt Urlaub und bei Lehrpersonen Entlastungen. Bei Lehr- und Fachpersonen, deren Urlaub oder Entlastung ein Semester oder länger dauert, ist die Bewilligung der Volksschulleitung zur Kenntnis zu geben, bei Urlaub oder Entlastung für schulübergreifende Aufgaben zur Genehmigung zu unterbreiten.
-- i) Sie ist bei ungenügenden Leistungen oder einfachen Verletzungen von vertraglichen oder gesetzlichen Pflichten für die Ansetzung einer Bewährungsfrist zuständig (für Lehr- und Fachpersonen siehe § 15).
-- j) Sie ist für personalrechtliche Massnahmen (§§ 24 und 25 Personalgesetz) und die Beendigung des Arbeitsverhältnisses (§§ 27ff. Personalgesetz) zuständig. Bei Lehr- und Fachpersonen bedürfen personalrechtliche Massnahmen und die Beendigung des Arbeitsverhältnisses gemäss §§ 30 Abs. 2, 32 und 33 Personalgesetz der Genehmigung durch die Volksschulleitung.
-- k) Sie behandelt Aufsichtsbeschwerden gegen Lehr- und Fachpersonen und andere Mitarbeitende der Schule.
+- g) \* Sie kann Weiterbildungen der Leitung Tagesstrukturen, der Lehr- und Fachpersonen und anderer Mitarbeitenden für obligatorisch erklären.
+- h) \* Sie bewilligt Urlaub und bei Lehrpersonen Entlastungen. Bei der Leitung Tagesstrukturen und den Lehr- und Fachpersonen, deren Urlaub oder Entlastung ein Semester oder länger dauert, ist die Bewilligung der Volksschulleitung zur Kenntnis zu geben, bei Urlaub oder Entlastung für schulübergreifende Aufgaben zur Genehmigung zu unterbreiten.
+- i) \* Sie ist bei ungenügenden Leistungen oder einfachen Verletzungen von vertraglichen oder gesetzlichen Pflichten für die Ansetzung einer Bewährungsfrist zuständig (für die Leitung Tagesstrukturen und die Lehr- und Fachpersonen siehe § 15).
+- j) \* Sie ist für personalrechtliche Massnahmen (§§ 24 und 25 Personalgesetz) und die Beendigung des Arbeitsverhältnisses (§§ 27ff. Personalgesetz) zuständig. Bei der Leitung Tagesstrukturen und den Lehr- und Fachpersonen bedürfen personalrechtliche Massnahmen und die Beendigung des Arbeitsverhältnisses gemäss §§ 30 Abs. 2, 32 und 33 Personalgesetz der Genehmigung durch die Volksschulleitung.
+- k) \* Sie behandelt Aufsichtsbeschwerden gegen die Leitung Tagesstrukturen, Lehr- und Fachpersonen und andere Mitarbeitende der Schule.
 - l) Sie kontrolliert die Einhaltung der Vorschriften für Nebenbeschäftigungen.
 - m) Sie schlägt dem Erziehungsdepartement die Anstellung der Schulhauswartinnen und Schulhauswarte vor.
 
@@ -169,15 +171,15 @@ beschliesst:
 
 ###### § 13 Mitarbeitendengespräche
 
-<sup>1</sup> Die Schulleitung führt mit allen Mitarbeitenden in der Regel ein Mal jährlich ein Mitarbeitendengespräch. Auf der Grundlage eines schulinternen Personalentwicklungskonzepts kann für Lehrpersonen ein anderer Rhythmus der Mitarbeitendengespräche vorgesehen werden. Die Schulleitung oder die Mitarbeitenden können zusätzliche Mitarbeitendengespräche verlangen.
+<sup>1</sup> Die Schulleitung führt mit allen Mitarbeitenden in der Regel ein Mal jährlich ein Mitarbeitendengespräch. Auf der Grundlage eines schulinternen Personalentwicklungskonzepts kann für Lehr- und Fachpersonen ein anderer Rhythmus der Mitarbeitendengespräche vorgesehen werden. Die Schulleitung oder die Mitarbeitenden können zusätzliche Mitarbeitendengespräche verlangen. \*
 
 <sup>2</sup> Im Mitarbeitendengespräch werden Ziele vereinbart.
 
 <sup>3</sup> Vom Mitarbeitendengespräch wird ein Protokoll erstellt. Es wird von den Mitarbeitenden und von der Schulleitung unterzeichnet.
 
-###### § 14 Themen der Mitarbeitendengespräche mit Lehrpersonen
+###### § 14 Mitarbeitendengespräche mit der Leitung Tagesstrukturen und den Lehr- und Fachpersonen \*
 
-<sup>1</sup> Themen der Mitarbeitendengespräche mit Lehrpersonen sind insbesondere:
+<sup>1</sup> Die Schulleitung beurteilt die Leistungen der Leitung Tagesstrukturen und der Lehr- und Fachpersonen. Themen sind insbesondere: \*
 
 - a) die Erfüllung des Bildungs- und Erziehungsauftrags;
 - b) die Arbeit für die Schule als Ganzes sowie im pädagogischen Team und Fachteam;
@@ -187,13 +189,13 @@ beschliesst:
 - f) die individuelle Zielvereinbarung;
 - g) die Arbeitsbedingungen an der Schule.
 
-<sup>2</sup> Die Lehrpersonen beurteilen aus ihrer Sicht die Leistungen der Schulleitung und das Verhältnis der Schulleitung zu den Lehrpersonen.
+<sup>2</sup> Die Leitung Tagesstrukturen und die Lehr- und Fachpersonen beurteilen aus ihrer Sicht die Leistungen der Schulleitung und das Verhältnis der Schulleitung zu der Leitung Tagesstrukturen und den Lehr- und Fachpersonen. \*
 
-###### § 15 Bewährungsfrist bei Lehr- und Fachpersonen
+###### § 15 Bewährungsfrist bei der Leitung Tagesstrukturen und den Lehr- und Fachpersonen \*
 
-<sup>1</sup> Erbringt eine Lehr- oder Fachperson ungenügende Leistungen oder liegen einfache Verletzungen von vertraglichen oder gesetzlichen Pflichten vor, setzt die Schulleitung schriftlich und begründet eine Bewährungsfrist an und informiert die Volksschulleitung.
+<sup>1</sup> Erbringt die Leitung Tagesstrukturen, eine Lehr- oder eine Fachperson ungenügende Leistungen oder liegen einfache Verletzungen von vertraglichen oder gesetzlichen Pflichten vor, setzt die Schulleitung schriftlich und begründet eine Bewährungsfrist an und informiert die Volksschulleitung. \*
 
-<sup>2</sup> Die Bewährungsfrist beträgt in der Regel sechs Monate. Sie ist mit einer Zielsetzung zu versehen und soll der Lehr- oder Fachperson aufzeigen, wie diese erreicht werden kann. Die Schulleitung unterstützt die Lehr- oder Fachperson durch Mentorat, Weiterbildung oder andere Angebote.
+<sup>2</sup> Die Bewährungsfrist beträgt in der Regel sechs Monate. Sie ist mit einer Zielsetzung zu versehen und soll der Leitung Tagesstrukturen, der Lehr- oder der Fachperson aufzeigen, wie diese erreicht werden kann. Die Schulleitung unterstützt die Lehr- oder Fachperson durch Mentorat, Weiterbildung oder andere Angebote. \*
 
 # V. Schulbetrieb
 
@@ -204,22 +206,24 @@ beschliesst:
 <sup>2</sup> Die Schulleitung hat insbesondere die folgenden Aufgaben:
 
 - a) Sie entscheidet im Rahmen der gesetzlichen Vorgaben und des Lektionenbudgets für den Unterricht über die Klassen- und Lerngruppenbildung sowie über die Führung von Kursen. Auf der Primarstufe entscheidet sie über die Zuteilung der Kinder auf die zum Standort zugehörigen Kindergärten. Die Überschreitung von Klassengrössen meldet sie der Volksschulleitung und, bei den von den Gemeinden geführten Schulen, zusätzlich der zuständigen Stelle der Gemeinden.
+- a<sup>bis</sup>) \* Sie arbeitet mit der Leitung Tagesstrukturen bei der Planung und der Organisation der Tagesstrukturen zusammen.
 - b) Sie legt den Stundenplan der Schülerinnen und Schüler fest, teilt die Schülerinnen und Schüler in die Klassen ein und ist für schulinterne Klassenwechsel zuständig.
 - c) Sie ist verantwortlich für die Zuteilung der Schulräume für den Schulbetrieb.
 - d) Sie sorgt für einen möglichst lückenlosen Unterricht. Der Ausfall von Unterricht in der gesamten Schule darf nur in besonderen Fällen angeordnet werden und bedarf der Bewilligung der Volksschulleitung bzw. der zuständigen Stelle der Gemeinden.
-- e) Sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von Schülerinnen und Schülern mit besonderem Bildungsbedarf, verantwortet die Zuteilung der Förderressourcen und entscheidet nach § 21a der Sonderpädagogikverordnung über die Festlegung von individuellen Lernzielen.
-- f) Sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten der Schülerinnen und Schüler in Schulfragen und sorgt für eine förderliche Kooperation zwischen der Schule und den Erziehungsberechtigten (siehe § 91 Schulgesetz).
-- g) Sie entscheidet, ob besonders leistungsfähige Schülerinnen und Schüler ein Schuljahr überspringen oder in Einzelfällen während des Schuljahres in eine nächsthöhere Klasse oder Schulstufe wechseln können (siehe § 57a Schulgesetz).
+- e) \* Sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von Schülerinnen und Schülern mit besonderem Bildungsbedarf, verantwortet die Zuteilung der Förderressourcen und entscheidet nach § 70a der Schullaufbahnverordnung über die Festlegung von individuellen Lernzielen.
+- f) \* Sie sorgt für den Einbezug der Schülerinnen und Schüler an der Schule und für eine förderliche Kooperation zwischen der Schule und den Erziehungsberechtigten.
+- g) \* Sie entscheidet, ob besonders leistungsfähige Schülerinnen und Schüler ein Schuljahr überspringen oder in Einzelfällen während des Schuljahres in eine nächsthöhere Klasse oder Schulstufe wechseln können (§ 57 Schulgesetz).
 - h) Sie kann einzelne Schülerinnen und Schüler zu zusätzlichem Unterricht oder zur Teilnahme an Förderangeboten verpflichten, wenn es für das schulische Fortkommen notwendig ist (§ 66 Schulgesetz).
-- i) Sie entscheidet auf Antrag des Lehrpersonenteams über Massnahmen zum Nachteilsausgleich.
-- j) Sie ist zuständig für die Beurlaubung und die Dispensation von Schülerinnen und Schülern gemäss § 66 des Schulgesetzes und den Bestimmungen der Schulordnung.
-- k) Sie ist Disziplinarinstanz für Schülerinnen und Schüler und verhängt Sanktionen gemäss § 58 lit. b, c, d und e der Schulordnung. Sie kann zudem Schülerinnen und Schüler von fakultativen Fächern ausschliessen (§ 39 Schulordnung) oder nach der Bestimmung von § 60 Schulordnung ein Schulausschlussverfahren einleiten.
+- i) \* Sie entscheidet auf Antrag des Lehrpersonenteams über Massnahmen zum Nachteilsausgleich (§ 24 Schullaufbahnverordnung).
+- j) \* Sie ist zuständig für die Bewilligung von Urlauben und die Dispensation von Schülerinnen und Schülern gemäss § 66 des Schulgesetzes und den Bestimmungen der Absenzen- und Disziplinarverordnung.
+- k) \* Sie ist Disziplinarinstanz für Schülerinnen und Schüler und verhängt Sanktionen gemäss § 30 der Absenzen- und Disziplinarverordnung.
 - l) \* Sie meldet Gefährdungen der Entwicklung von Schülerinnen und Schülern der Kindes- und Erwachsenenschutzbehörde (KESB) oder gestützt auf § 8 Abs. 2 der Verordnung zum Kindes- und Erwachsenenschutzgesetz dem Kinder- und Jugenddienst (KJD), wenn eine Hilfestellung auf freiwilliger Basis erbracht werden kann.
-- m) Sie übernimmt die in der Schullaufbahnverordnung festgelegten Aufgaben für die Beurteilung und die Laufbahnentscheide der Schülerinnen und Schüler.
-- n) Sie bewilligt die von Lehrpersonen durchgeführten Anlässe wie Ausflüge, Exkursionen, Lager oder Sportveranstaltungen.
+- m) \* Sie übernimmt die in der Schullaufbahnverordnung festgelegten Aufgaben für die Beurteilung und die Schullaufbahnentscheide der Schülerinnen und Schüler.
+- n) \* Sie bewilligt die auswärtigen Schulanlässe.
 - o) Sie kann schulinterne Anlässe für obligatorisch erklären.
-- p) Sie befragt regelmässig, in der Regel ein Mal jährlich, die Mitarbeitenden der Schule zu ihrer Leitungsqualität und informiert die Volksschulleitung bzw. die zuständige Stelle der Gemeinden über das Ergebnis. Zum Verfahren wird die Schulkonferenz angehört.
+- p) \* Sie befragt regelmässig die Mitarbeitenden der Schule zu ihrer Leitungsqualität und informiert die Volksschulleitung bzw. die zuständige Stelle der Gemeinden über das Ergebnis. Zum Verfahren wird die Schulkonferenz angehört.
 - q) Sie kann Schulkonferenzen (§ 118 Schulgesetz) und Schulsitzungen anordnen.
+- q<sup>bis</sup>) \* Sie legt in Absprache mit den Lehr- und Fachpersonen fest, welche Fachgruppen oder -organisationen gebildet werden.
 - r) Sie leitet das Sekretariat.
 - s) Sie ist für die Kommunikation an die Schulöffentlichkeit (z.B. Internetauftritt, Elternbriefe) zuständig und pflegt das Ansehen der Schule im Umfeld.
 - t) Sie ist verantwortlich für den Aufbau und die Durchführung des Qualitätsmanagements nach den kantonalen Vorgaben. Sie steuert den Schulentwicklungsprozess.
@@ -263,17 +267,19 @@ beschliesst:
 
 <sup>1</sup> Für die vom Kanton geführten Schulen ist die Volksschulleitung die vorgesetzte Stelle der Schulleitung.
 
-<sup>2</sup> Die Volksschulleitung schliesst jährlich mit der Schulleitung einer vom Kanton geführten Schule eine Zielvereinbarung ab. Im Rahmen dieser Vereinbarung werden die zu erreichenden Ziele und das dafür zur Verfügung stehende Budget festgelegt. Ende des Schuljahres erstattet die Schulleitung einen standardisierten Bericht als Grundlage für das Mitarbeitendengespräch und den Abschluss einer neuen Zielvereinbarung.
+<sup>1<sup>bis</sup></sup> Für die von den Gemeinden geführten Schulen wird die vorgesetzte Stelle von den Gemeinden bezeichnet. Die Volksschulleitung kann den Schulleitungen der Gemeinden fachliche Weisungen erteilen. \*
 
-<sup>3</sup> Für die von den Gemeinden geführten Schulen wird die vorgesetzte Stelle von den Gemeinden bezeichnet. Die Volksschulleitung kann den Schulleitungen der Gemeinden fachliche Weisungen erteilen.
+<sup>2</sup> Die Volksschulleitung und die zuständige Stelle der Gemeinden schliessen mindestens alle zwei Jahre mit den Schulleitungen der in ihren Zuständigkeitsbereich fallenden Schulen Zielvereinbarungen ab. \*
+
+<sup>3</sup> … \*
 
 ###### § 23 Leitungskonferenzen
 
-<sup>1</sup> Die Schulleitungsmitglieder der vom Kanton geführten Schulen beteiligen sich an den Schulkreis-, Stufen- und Gesamtkonferenzen.
+<sup>1</sup> Die Schulleitungsmitglieder der vom Kanton geführten Schulen beteiligen sich an den Stufen- und Gesamtkonferenzen. \*
 
-<sup>2</sup> Die Schulleitungsmitglieder der von den Gemeinden geführten Schulen beteiligen sich an den Schulleitungssitzungen der Gemeinden und den kantonalen Stufen- und Gesamtkonferenzen.
+<sup>2</sup> Die Schulleitungsmitglieder der von den Gemeinden geführten Schulen beteiligen sich an den Schulleitungssitzungen der Gemeinden und den kantonalen Gesamtkonferenzen. Nach Absprache können sie auch die kantonalen Stufenkonferenzen besuchen. \*
 
-<sup>3</sup> Die Schulkreis-, Stufen- und Gesamtkonferenzen werden von der zuständigen Person der Volksschulleitung, die Schulleitungssitzungen der Gemeinden von der zuständigen Stelle der Gemeinden geleitet.
+<sup>3</sup> Die Stufen- und Gesamtkonferenzen werden von der zuständigen Person der Volksschulleitung, die Schulleitungssitzungen der Gemeinden von der zuständigen Stelle der Gemeinden geleitet. \*
 
 ###### § 24 Zusammenarbeit mit dem Schulrat
 
@@ -298,15 +304,113 @@ KB 30.06.2012
 | 27.05.2014 | 18.08.2014 | § 6 Abs. 1, lit. d), dd<sup>bis</sup>) | eingefügt | - |
 | 27.05.2014 | 18.08.2014 | § 6 Abs. 3 | geändert | - |
 | 27.05.2014 | 18.08.2014 | § 9 Abs. 1, lit. f<sup>bis</sup>) | eingefügt | - |
+| 14.11.2017 | 23.11.2017 | § 6 Abs. 1 | aufgehoben | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 6 Abs. 1<sup>bis</sup> | eingefügt | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 6 Abs. 4 | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 7 Abs. 1 | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 9 Abs. 1, lit. i) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 10 Abs. 1 | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 10 Abs. 1, lit. a) | aufgehoben | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 10 Abs. 1, lit. b) | aufgehoben | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 10 Abs. 1, lit. c) | aufgehoben | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 10 Abs. 1, lit. d) | aufgehoben | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 10 Abs. 1, lit. e) | aufgehoben | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 10 Abs. 1, lit. f) | aufgehoben | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 10 Abs. 1, lit. g) | aufgehoben | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 10 Abs. 1, lit. h) | aufgehoben | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 10 Abs. 1, lit. i) | aufgehoben | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 11 Abs. 1 | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 11 Abs. 3 | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 11 Abs. 3, lit. a) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 11 Abs. 3, lit. d) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 11 Abs. 3, lit. e) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 11 Abs. 3, lit. g) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 11 Abs. 3, lit. h) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 11 Abs. 3, lit. i) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 11 Abs. 3, lit. j) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 11 Abs. 3, lit. k) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 13 Abs. 1 | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 14 | Titel geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 14 Abs. 1 | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 14 Abs. 2 | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 15 | Titel geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 15 Abs. 1 | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 15 Abs. 2 | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 16 Abs. 2, lit. a<sup>bis</sup>) | eingefügt | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 16 Abs. 2, lit. e) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 16 Abs. 2, lit. f) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 16 Abs. 2, lit. g) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 16 Abs. 2, lit. i) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 16 Abs. 2, lit. j) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 16 Abs. 2, lit. k) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 16 Abs. 2, lit. m) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 16 Abs. 2, lit. n) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 16 Abs. 2, lit. p) | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 16 Abs. 2, lit. q<sup>bis</sup>) | eingefügt | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 22 Abs. 1<sup>bis</sup> | eingefügt | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 22 Abs. 2 | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 22 Abs. 3 | aufgehoben | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 23 Abs. 1 | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 23 Abs. 2 | geändert | KB 18.11.2017 |
+| 14.11.2017 | 23.11.2017 | § 23 Abs. 3 | geändert | KB 18.11.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.06.2012 | 13.08.2012 | Erstfassung | KB 30.06.2012 |
+| § 6 Abs. 1 | 14.11.2017 | 23.11.2017 | aufgehoben | KB 18.11.2017 |
 | § 6 Abs. 1, lit. d), dd<sup>bis</sup>) | 27.05.2014 | 18.08.2014 | eingefügt | - |
+| § 6 Abs. 1<sup>bis</sup> | 14.11.2017 | 23.11.2017 | eingefügt | KB 18.11.2017 |
 | § 6 Abs. 3 | 27.05.2014 | 18.08.2014 | geändert | - |
+| § 6 Abs. 4 | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 7 Abs. 1 | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
 | § 9 Abs. 1, lit. f<sup>bis</sup>) | 27.05.2014 | 18.08.2014 | eingefügt | - |
+| § 9 Abs. 1, lit. i) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 10 Abs. 1 | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 10 Abs. 1, lit. a) | 14.11.2017 | 23.11.2017 | aufgehoben | KB 18.11.2017 |
+| § 10 Abs. 1, lit. b) | 14.11.2017 | 23.11.2017 | aufgehoben | KB 18.11.2017 |
+| § 10 Abs. 1, lit. c) | 14.11.2017 | 23.11.2017 | aufgehoben | KB 18.11.2017 |
+| § 10 Abs. 1, lit. d) | 14.11.2017 | 23.11.2017 | aufgehoben | KB 18.11.2017 |
+| § 10 Abs. 1, lit. e) | 14.11.2017 | 23.11.2017 | aufgehoben | KB 18.11.2017 |
+| § 10 Abs. 1, lit. f) | 14.11.2017 | 23.11.2017 | aufgehoben | KB 18.11.2017 |
+| § 10 Abs. 1, lit. g) | 14.11.2017 | 23.11.2017 | aufgehoben | KB 18.11.2017 |
+| § 10 Abs. 1, lit. h) | 14.11.2017 | 23.11.2017 | aufgehoben | KB 18.11.2017 |
+| § 10 Abs. 1, lit. i) | 14.11.2017 | 23.11.2017 | aufgehoben | KB 18.11.2017 |
+| § 11 Abs. 1 | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 11 Abs. 3 | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 11 Abs. 3, lit. a) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 11 Abs. 3, lit. d) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 11 Abs. 3, lit. e) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 11 Abs. 3, lit. g) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 11 Abs. 3, lit. h) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 11 Abs. 3, lit. i) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 11 Abs. 3, lit. j) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 11 Abs. 3, lit. k) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 13 Abs. 1 | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 14 | 14.11.2017 | 23.11.2017 | Titel geändert | KB 18.11.2017 |
+| § 14 Abs. 1 | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 14 Abs. 2 | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 15 | 14.11.2017 | 23.11.2017 | Titel geändert | KB 18.11.2017 |
+| § 15 Abs. 1 | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 15 Abs. 2 | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 16 Abs. 2, lit. a<sup>bis</sup>) | 14.11.2017 | 23.11.2017 | eingefügt | KB 18.11.2017 |
+| § 16 Abs. 2, lit. e) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 16 Abs. 2, lit. f) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 16 Abs. 2, lit. g) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 16 Abs. 2, lit. i) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 16 Abs. 2, lit. j) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 16 Abs. 2, lit. k) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
 | § 16 Abs. 2, lit. l) | 16.04.2013 | 01.01.2013 | geändert | - |
+| § 16 Abs. 2, lit. m) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 16 Abs. 2, lit. n) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 16 Abs. 2, lit. p) | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 16 Abs. 2, lit. q<sup>bis</sup>) | 14.11.2017 | 23.11.2017 | eingefügt | KB 18.11.2017 |
+| § 22 Abs. 1<sup>bis</sup> | 14.11.2017 | 23.11.2017 | eingefügt | KB 18.11.2017 |
+| § 22 Abs. 2 | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 22 Abs. 3 | 14.11.2017 | 23.11.2017 | aufgehoben | KB 18.11.2017 |
+| § 23 Abs. 1 | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 23 Abs. 2 | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
+| § 23 Abs. 3 | 14.11.2017 | 23.11.2017 | geändert | KB 18.11.2017 |
 
 [^1]: SG 410.100.
