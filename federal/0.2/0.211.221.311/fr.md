@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Convention du 29 mai 1993 sur la protection des enfants et la coopération en matière d'adoption internationale (avec liste)"
 lang: "fr"
-version: "2014-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20140318/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20140318-fr-pdf-a.pdf"
+version: "2017-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20171124/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20171124-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,16 +14,16 @@ Texte original
 0.211.221.311
 
 Convention
-sur la protection des enfants et la coopération
-en matière d’adoption internationale
+sur la protection des enfants et la coopération en matière
+d’adoption internationale
 Conclue à La Haye le 29 mai 1993
 Approuvée par l’Assemblée fédérale le 22 juin 20011
 Instrument de ratification déposé par la Suisse le 24 septembre 2002
 Entrée en vigueur pour la Suisse le 1er janvier 2003
 
-(Etat le 18
+(Etat le 24
 
-mars 2014)
+novembre 2017)
 
 Les Etats signataires de la présente Convention,
 reconnaissant que, pour l’épanouissement harmonieux de sa personnalité, l’enfant
@@ -268,22 +268,20 @@ familiale et médicale, leur milieu social, les motifs qui les animent, leur apt
 assumer une adoption internationale, ainsi que sur les enfants qu’ils seraient aptes à
 prendre en charge.
 (2) Elle transmet le rapport à l’Autorité centrale de l’Etat d’origine.
-
-5
-
-0.211.221.311
-
-Droit des personnes, de la famille et des successions. Droits réels
-
 Art. 16
 (1) Si l’Autorité centrale de l’Etat d’origine considère que l’enfant est adoptable,
 a)
 
 elle établit un rapport contenant des renseignements sur l’identité de
 l’enfant, son adoptabilité, son milieu social, son évolution personnelle et
+5
+
+0.211.221.311
+
+Droit des personnes, de la famille et des successions. Droits réels
+
 familiale, son passé médical et celui de sa famille, ainsi que sur ses besoins
 particuliers;
-
 b)
 
 elle tient dûment compte des conditions d’éducation de l’enfant, ainsi que de
@@ -336,14 +334,15 @@ Art. 19
 conditions de l’art. 17 ont été remplies.
 (2) Les Autorités centrales des deux Etats veillent à ce que ce déplacement
 s’effectue en toute sécurité, dans des conditions appropriées et, si possible, en compagnie des parents adoptifs ou des futurs parents adoptifs.
+(3) Si ce déplacement n’a pas lieu, les rapports visés aux art. 15 et 16 sont renvoyés
+aux autorités expéditrices.
+
 6
 
 Protection des enfants et coopération en matière d’adoption. Conv.
 
 0.211.221.311
 
-(3) Si ce déplacement n’a pas lieu, les rapports visés aux art. 15 et 16 sont renvoyés
-aux autorités expéditrices.
 Art. 20
 Les Autorités centrales se tiennent informées sur la procédure d’adoption et les
 mesures prises pour la mener à terme, ainsi que sur le déroulement de la période probatoire, lorsque celle-ci est requise.
@@ -391,6 +390,9 @@ agir dans le domaine de l’adoption internationale.
 (3) L’Etat contractant qui fait la déclaration visée au par. 2 informe régulièrement le
 Bureau Permanent de la Conférence de La Haye de droit international privé des
 noms et adresses de ces organismes et personnes.
+(4) Un Etat contractant peut déclarer auprès du dépositaire de la Convention que les
+adoptions d’enfants dont la résidence habituelle est située sur son territoire ne peuvent avoir lieu que si les fonctions conférées aux Autorités centrales sont exercées
+conformément au par. 1.
 
 7
 
@@ -398,9 +400,6 @@ noms et adresses de ces organismes et personnes.
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-(4) Un Etat contractant peut déclarer auprès du dépositaire de la Convention que les
-adoptions d’enfants dont la résidence habituelle est située sur son territoire ne peuvent avoir lieu que si les fonctions conférées aux Autorités centrales sont exercées
-conformément au par. 1.
 (5) Nonobstant toute déclaration effectuée conformément au par. 2, les rapports
 prévus aux art. 15 et 16 sont, dans tous les cas, établis sous la responsabilité de
 l’Autorité centrale ou d’autres autorités ou organismes, conformément au par. 1.
@@ -415,8 +414,7 @@ l’Etat contractant où elle a eu lieu est reconnue de plein droit dans les aut
 contractants. Le certificat indique quand et par qui les acceptations visées à l’art. 17,
 let. c, ont été données.
 (2) Tout Etat contractant, au moment de la signature, de la ratification, de
-l’acceptation, de l’approbation ou de l’adhésion, notifiera au dépositaire de la
-Convention l’identité et les fonctions de l’autorité ou des autorités qui, dans cet Etat,
+l’acceptation, de l’approbation ou de l’adhésion, notifiera au dépositaire de la Convention l’identité et les fonctions de l’autorité ou des autorités qui, dans cet Etat,
 sont compétentes pour délivrer le certificat. Il lui notifiera aussi toute modification
 dans la désignation de ces autorités.
 Art. 24
@@ -446,14 +444,15 @@ père, si l’adoption produit cet effet dans l’Etat contractant où elle a eu
 dans l’Etat d’accueil et dans tout autre Etat contractant où l’adoption est reconnue,
 des droits équivalents à ceux résultant d’une adoption produisant cet effet dans
 chacun de ces Etats.
+(3) Les paragraphes précédents ne portent pas atteinte à l’application de toute disposition plus favorable à l’enfant, en vigueur dans l’Etat contractant qui reconnaît
+l’adoption.
+
 8
 
 Protection des enfants et coopération en matière d’adoption. Conv.
 
 0.211.221.311
 
-(3) Les paragraphes précédents ne portent pas atteinte à l’application de toute disposition plus favorable à l’enfant, en vigueur dans l’Etat contractant qui reconnaît
-l’adoption.
 Art. 27
 (1) Lorsqu’une adoption faite dans l’Etat d’origine n’a pas pour effet de rompre le
 lien préexistant de filiation, elle peut, dans l’Etat d’accueil qui reconnaît l’adoption
@@ -493,6 +492,7 @@ Art. 31
 Sous réserve de l’art. 30, les données personnelles rassemblées ou transmises conformément à la Convention, en particulier celles visées aux art. 15 et 16, ne peuvent
 être utilisées à d’autres fins que celles pour lesquelles elles ont été rassemblées ou
 transmises.
+
 9
 
 0.211.221.311
@@ -623,15 +623,14 @@ période de trois mois après la notification visée dans cet article.
 Art. 47
 (1) Tout Etat Partie à la Convention pourra dénoncer celle-ci par une notification
 adressée par écrit au dépositaire.
-
+(2) La dénonciation prendra effet le premier jour du mois suivant l’expiration d’une
+période de douze mois après la date de réception de la notification par le dépositaire.
 12
 
 Protection des enfants et coopération en matière d’adoption. Conv.
 
 0.211.221.311
 
-(2) La dénonciation prendra effet le premier jour du mois suivant l’expiration d’une
-période de douze mois après la date de réception de la notification par le dépositaire.
 Lorsqu’une période plus longue pour la prise d’effet de la dénonciation est spécifiée
 dans la notification, la dénonciation prendra effet à l’expiration de la période en
 question après la date de réception de la notification.
@@ -678,8 +677,8 @@ autres Etats ayant participé à cette Session.
 Droit des personnes, de la famille et des successions. Droits réels
 
 Liste des autorités centrales et autorités compétentes chargées de
-satisfaire aux obligations qui lui sont imposées par la Convention
-sur la protection des enfants et la coopération en matière d’adoption
+satisfaire aux obligations qui lui sont imposées par la Convention sur la
+protection des enfants et la coopération en matière d’adoption
 internationale selon art. 6 et 233
 Suisse
 Autorité centrale fédérale:
@@ -688,8 +687,8 @@ Unité Droit international privé
 Bundesrain 20
 3003 Berne
 Suisse
-Téléphone +41 (31) 323 8864
-Téléfax +41 (31) 322 7864
+Téléphone +41 (58) 463 8864
+Téléfax +41 (58) 462 7864
 e-mail: kindesschutz@bj.admin.ch
 Autorités centrales cantonales4
 
@@ -707,13 +706,13 @@ Direction du droit international public (DDIP), Section des traités internation
 (voir RO 2014 883).
 La liste des autorités centrales cantonales peut être consultée à l’adresse du site Internet
 de l’Office fédérale de la justice:
-www.bj.admin.ch/content/dam/data/gesellschaft/adoption/kant_zentralbehoerden.pdf
+https://www.bj.admin.ch/dam/data/bj/gesellschaft/adoption/zentralbehoerden.pdf
 
 Protection des enfants et coopération en matière d’adoption. Conv.
 
 0.211.221.311
 
-Champ d’application le 18 mars 20145
+Champ d’application le 24 novembre 20175
 Etats parties
 
 Ratification
@@ -743,6 +742,7 @@ Chine*
 Chypre*
 Colombie*
 Costa Rica
+Côte d’Ivoire
 Croatie*
 Cuba
 Danemark*
@@ -757,7 +757,6 @@ Fidji
 Finlande
 France*
 Géorgie
-Grèce*
 
 21 août
 12 septembre
@@ -783,6 +782,7 @@ Grèce*
 20 février
 13 juillet
 30 octobre
+11 juin
 5 décembre
 20 février
 2 juillet
@@ -797,7 +797,6 @@ Grèce*
 27 mars
 30 juin
 9 avril
-2 septembre
 
 5
 
@@ -827,6 +826,7 @@ Entrée en vigueur
 1995
 1998
 1995
+2015 A
 2013 A
 2007
 1997
@@ -841,7 +841,6 @@ Entrée en vigueur
 1997
 1998
 1999 A
-2009
 
 1er décembre
 1er janvier
@@ -867,6 +866,7 @@ Entrée en vigueur
 1er juin
 1er novembre
 1er février
+1er octobre
 1er avril
 1er juin
 1er novembre
@@ -881,7 +881,6 @@ Entrée en vigueur
 1er juillet
 1er octobre
 1er août
-1er janvier
 
 2003
 2001
@@ -907,6 +906,7 @@ Entrée en vigueur
 1995
 1998
 1996
+2015
 2014
 2007
 1997
@@ -921,9 +921,8 @@ Entrée en vigueur
 1997
 1998
 1999
-2010
 
-RO 2006 1655, 2008 1635, 2010 937, 2011 3297, 2013 3561, 2014 883.
+RO 2006 1655, 2008 1635, 2010 937, 2011 3297, 2013 3561, 2014 883, 2018 21.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -933,11 +932,15 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Droit des personnes, de la famille et des successions. Droits réels
 
+Entrée en vigueur
+
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Ghana
+Grèce*
 Guatemala b
 Guinée c
 Haïti
@@ -949,6 +952,7 @@ Israël
 Italie*
 Kazakhstan
 Kenya
+Kirghizistan
 Lesotho d
 Lettonie*
 Liechtenstein*
@@ -964,6 +968,7 @@ Moldova
 Monaco
 Mongolie
 Monténégro*
+Namibie*
 Norvège*
 Nouvelle-Zélande
 Panama*
@@ -979,11 +984,9 @@ République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni*
-Ile de Man
-Rwanda e
-Saint-Marin
-Sénégal
 
+16 septembre
+2 septembre
 26 novembre
 21 octobre
 16 décembre
@@ -995,6 +998,7 @@ Sénégal
 18 janvier
 9 juillet
 12 février
+12 août
 24 août
 9 août
 26 janvier
@@ -1010,12 +1014,15 @@ Sénégal
 29 juin
 25 avril
 9 mars
+21 septembre
 25 septembre
 18 septembre
 29 septembre
 13 mai
 26 juin
 
+2016 A
+2009
 2002 A
 2003 A
 2013
@@ -1027,6 +1034,7 @@ Sénégal
 2000
 2010 A
 2007 A
+2016 A
 2012 A
 2002
 2009 A
@@ -1042,12 +1050,15 @@ Sénégal
 1999 A
 2000 A
 2012 A
+2015 A
 1997
 1998 A
 1999
 1998 A
 1998
 
+1er janvier
+1er janvier
 1er mars
 1er février
 1er avril
@@ -1059,6 +1070,7 @@ Sénégal
 1er mai
 1er novembre
 1er juin
+1er novembre
 1er décembre
 1er décembre
 1er mai
@@ -1077,9 +1089,12 @@ Sénégal
 1er janvier
 1er janvier
 1er janvier
+1er janvier
 1er septembre
 1er octobre
 
+2017
+2010
 2003
 2004
 2014
@@ -1091,6 +1106,7 @@ Sénégal
 2000
 2010
 2007
+2016
 2012
 2002
 2009
@@ -1106,6 +1122,7 @@ Sénégal
 1999
 2000
 2012
+2016
 1998
 1999
 2000
@@ -1121,10 +1138,6 @@ Sénégal
 11 février
 28 décembre
 27 février
-1er juillet
-28 mars
-6 octobre
-24 août
 
 2010
 1995
@@ -1135,10 +1148,6 @@ Sénégal
 2000
 1994
 2003
-2003
-2012 A
-2004 A
-2011 A
 
 1er février
 1er janvier
@@ -1149,10 +1158,6 @@ Sénégal
 1er juin
 1er mai
 1er juin
-1er novembre
-1er juillet
-1er février
-1er décembre
 
 2011
 1996
@@ -1163,14 +1168,8 @@ Sénégal
 2000
 1995
 2003
-2003
-2012
-2005
-2011
 
 16
-
-Entrée en vigueur
 
 Protection des enfants et coopération en matière d’adoption. Conv.
 
@@ -1179,6 +1178,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Ile de Man
+Rwanda e
+Saint-Marin
+Sénégal
 Serbie
 Seychelles
 Slovaquie
@@ -1193,7 +1196,12 @@ Turquie
 Uruguay
 Venezuela*
 Vietnam
+Zambie
 
+1er juillet
+28 mars
+6 octobre
+24 août
 18 décembre
 26 juin
 6 juin
@@ -1208,19 +1216,16 @@ Vietnam
 3 décembre
 10 janvier
 1er novembre
-
-*
-
-a
-b
-c
-d
-e
+11 juin
 
 0.211.221.311
 
 Entrée en vigueur
 
+2003
+2012 A
+2004 A
+2011 A
 2013 A
 2008 A
 2001
@@ -1235,7 +1240,12 @@ Entrée en vigueur
 2003
 1997
 2011
+2015 A
 
+1er novembre
+1er juillet
+1er février
+1er décembre
 1er avril
 1er octobre
 1er octobre
@@ -1250,7 +1260,12 @@ Entrée en vigueur
 1er avril
 1er mai
 1er février
+1er octobre
 
+2003
+2012
+2005
+2011
 2014
 2008
 2001
@@ -1265,18 +1280,25 @@ Entrée en vigueur
 2004
 1997
 2012
+2015
 
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-de la Conférence de La Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-L’adhésion du Cambodge n’a pas été accéptée par l’Allemagne, les Pay-Bas et
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de
+la Conférence de La Haye: www.hcch.net/fr/instruments/conventions ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a L’adhésion du Cambodge n’a pas été accéptée par l’Allemagne, les Pay-Bas et
 le Royaume-Uni.
-L’adhésion du Guatemala n’a pas été acceptée par l’Allemagne, le Canada, l’Espagne,
-les Pays-Bas et le Royaume-Uni.
-L’adhésion de la Guinée n’a pas été acceptée par l’Allemagne.
-L’adhésion du Lesotho n’a pas été accéptée par l’Allemagne.
-L’adhésion du Rwanda n’a pas été accéptée par l’Allemagne.
+b L’adhésion du Guatemala n’a pas été acceptée par l’Allemagne, le Canada, l’Espagne, les
+Pays-Bas et le Royaume-Uni.
+c L’adhésion de la Guinée n’a pas été acceptée par l’Allemagne.
+d L’adhésion du Lesotho n’a pas été accéptée par l’Allemagne.
+e L’adhésion du Rwanda n’a pas été accéptée par l’Allemagne.
+
+17
+
+0.211.221.311
+
+Droit des personnes, de la famille et des successions. Droits réels
 
 Déclarations
 Suisse
@@ -1289,10 +1311,4 @@ La Suisse déclare qu’elle ne sera pas tenue de reconnaître en vertu de la Co
 les adoptions faites conformément à un accord conclu en application de l’art. 39
 par. 2 , de celle -ci.
 
-17
-
-0.211.221.311
-
 18
-
-Droit des personnes, de la famille et des successions. Droits réels

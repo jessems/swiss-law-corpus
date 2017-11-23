@@ -4,12 +4,12 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Convenzione del 29 maggio 1993 sulla protezione dei minori e sulla cooperazione in materia di adozione internazionale (Elenco)"
 lang: "it"
-version: "2014-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20140318/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20140318-it-pdf-a.pdf"
+version: "2017-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20171124/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20171124-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.211.221.311
 
@@ -17,11 +17,11 @@ Convenzione
 sulla protezione dei minori e sulla cooperazione
 in materia di adozione internazionale
 Conclusa all’Aia il 29 maggio 1993
-Approvata dall’Assemblea federale il 22 giugno 20012
+Approvata dall’Assemblea federale il 22 giugno 20011
 Ratificata dalla Svizzera con strumento depositato il 24 settembre 2002
 Entrata in vigore per la Svizzera il 1° gennaio 2003
 
-(Stato 18 marzo 2014)
+(Stato 24 novembre 2017)
 
 Gli Stati firmatari della presente Convenzione,
 riconoscendo che, per lo sviluppo armonioso della sua personalità, il minore deve
@@ -34,25 +34,10 @@ convinti della necessità di prevedere misure atte a garantire che le adozioni i
 fondamentali, e che siano evitate la sottrazione, la vendita e la tratta dei minori,
 desiderando stabilire, a questo scopo, disposizioni comuni che tengano conto dei
 principi riconosciuti dagli strumenti internazionali, in particolare dalla Convenzione
-delle Nazioni Unite sui Diritti del Fanciullo del 20 novembre 19893, e dalla Dichiarazione delle Nazioni Unite sui Principi Sociali e Giuridici applicabili alla Protezione ed all’Assistenza ai Minori, con particolare riferimento alle prassi in materia di
+delle Nazioni Unite sui Diritti del Fanciullo del 20 novembre 19892, e dalla Dichiarazione delle Nazioni Unite sui Principi Sociali e Giuridici applicabili alla Protezione ed all’Assistenza ai Minori, con particolare riferimento alle prassi in materia di
 adozione e di affidamento familiare, sul piano nazionale e su quello internazionale
 (Risoluzione dell’Assemblea Generale 41/85 del 3 dicembre 1986),
 hanno convenuto le seguenti disposizioni:
-
-RU 2003 415; FF 1999 4799
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
-RU 2003 414
-3
-RS 0.107
-
-1
-
-0.211.221.311
-
-Diritto privato - Procedura civile - Esecuzione
 
 Capitolo I: Sfera di applicazione della Convenzione
 Art. 1
@@ -62,6 +47,18 @@ a)
 di stabilire delle garanzie, affinché le adozioni internazionali si facciano
 nell’interesse superiore del minore e nel rispetto dei diritti fondamentali che
 gli sono riconosciuti nel diritto internazionale;
+
+RU 2003 415; FF 1999 4799
+1
+RU 2003 414
+2
+RS 0.107
+
+1
+
+0.211.221.311
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
 
 b)
 
@@ -102,24 +99,19 @@ c)
 si sono assicurate:
 1) che le persone, istituzioni ed autorità, il cui consenso è richiesto per
 l’adozione, sono state assistite con la necessaria consulenza e sono state
-debitamente informate sulle conseguenze del loro consenso, in partico-
+debitamente informate sulle conseguenze del loro consenso, in particolare per quanto riguarda il mantenimento o la cessazione, a causa dell’adozione, dei legami giuridici fra il minore e la sua famiglia d’origine;
+2) che tali persone, istituzioni ed autorità hanno prestato il consenso liberamente, nelle forme legalmente stabilite e che questo consenso è stato
+espresso o attestato per iscritto;
+3) che i consensi non sono stati ottenuti mediante pagamento o contropartita di alcun genere e non sono stati revocati; e
+4) che il consenso della madre, qualora sia richiesto, sia stato prestato solo
+successivamente alla nascita del minore; e
 
 Protezione dei minori e cooperazione in materia di adozione
 internazionale. Conv.
 
-2)
-3)
-4)
 d)
 
 0.211.221.311
-
-lare per quanto riguarda il mantenimento o la cessazione, a causa dell’adozione, dei legami giuridici fra il minore e la sua famiglia d’origine;
-che tali persone, istituzioni ed autorità hanno prestato il consenso liberamente, nelle forme legalmente stabilite e che questo consenso è stato
-espresso o attestato per iscritto;
-che i consensi non sono stati ottenuti mediante pagamento o contropartita di alcun genere e non sono stati revocati; e
-che il consenso della madre, qualora sia richiesto, sia stato prestato solo
-successivamente alla nascita del minore; e
 
 si sono assicurate, tenuto conto dell’età e della maturità del minore,
 1) che questi è stato assistito mediante una consulenza e che è stato debitamente informato sulle conseguenze dell’adozione e del suo consenso
@@ -152,13 +144,6 @@ Art. 6
 Stati comprendenti unità territoriali autonome sono liberi di designare più di una
 Autorità Centrale, specificando l’estensione territoriale o soggettiva delle rispettive
 funzioni. Lo Stato che ha nominato più di un’Autorità Centrale designerà l’Autorità
-
-3
-
-0.211.221.311
-
-Diritto privato - Procedura civile - Esecuzione
-
 Centrale cui potrà essere indirizzata ogni comunicazione, per la successiva remissione all’Autorità Centrale competente nell’ambito dello Stato medesimo.
 Art. 7
 1. Le Autorità Centrali debbono cooperare fra loro e promuovere la collaborazione
@@ -169,8 +154,12 @@ a)
 
 fornire informazioni sulla legislazione dei loro Stati in materia d’adozione,
 ed altre informazioni generali, come statistiche e formulari-tipo;
+3
 
+0.211.221.311
 b)
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
 
 informarsi scambievolmente sul funzionamento della Convenzione e, per
 quanto possibile, eliminare gli ostacoli all’applicazione della medesima.
@@ -206,16 +195,11 @@ rispondere, nella misura consentita dalla legge del proprio Stato, alle richiest
 Art. 10
 Possono ottenere l’abilitazione e conservarla solo quegli organismi che dimostrino la
 loro idoneità a svolgere correttamente i compiti che potrebbero essere loro affidati.
+Art. 11
+Un organismo abilitato deve:
 
 4
 
-Protezione dei minori e cooperazione in materia di adozione
-internazionale. Conv.
-
-0.211.221.311
-
-Art. 11
-Un organismo abilitato deve:
 a)
 
 perseguire solo scopi non lucrativi nelle condizioni e nei limiti fissati dalle
@@ -230,6 +214,11 @@ c)
 
 essere sottoposto alla sorveglianza di autorità competenti dello Stato medesimo, per quanto riguarda la sua composizione, il suo funzionamento e la sua
 situazione finanziaria.
+
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
+
+0.211.221.311
 
 Art. 12
 Un organismo abilitato in uno Stato contraente non potrà agire in un altro Stato se le
@@ -251,13 +240,6 @@ personale, familiare e sanitaria, sul loro ambiente sociale, sulle motivazioni c
 determinano, sulla loro attitudine a farsi carico di un’adozione internazionale nonché
 sulle caratteristiche dei minori che essi sarebbero in grado di accogliere.
 2. Essa trasmette la relazione all’Autorità Centrale dello Stato d’origine.
-
-5
-
-0.211.221.311
-
-Diritto privato - Procedura civile - Esecuzione
-
 Art. 16
 1. Se ritiene che il minore è adottabile, l’Autorità Centrale dello Stato d’origine:
 a)
@@ -278,6 +260,12 @@ d)
 
 constata, basandosi particolarmente sulle relazioni concernenti il minore ed i
 futuri genitori adottivi, che l’affidamento prefigurato è nel superiore interesse del minore.
+
+5
+
+0.211.221.311
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
 
 2. Trasmette all’Autorità Centrale dello Stato di accoglienza la relazione sul minore,
 la prova dei consensi richiesti e le ragioni della sua decisione sull’affidamento,
@@ -312,14 +300,6 @@ residenza permanente nello Stato d’accoglienza.
 Art. 19
 1. Il trasferimento del minore nello Stato d’accoglienza può aver luogo solo se le
 condizioni fissate dall’articolo 17 si sono verificate.
-
-6
-
-Protezione dei minori e cooperazione in materia di adozione
-internazionale. Conv.
-
-0.211.221.311
-
 2. Le Autorità Centrali di entrambi gli Stati si adoperano affinché il trasferimento
 avvenga in assoluta sicurezza, in condizioni appropriate e, se possibile, in compagnia dei genitori adottivi o dei futuri genitori adottivi.
 3. Se il trasferimento non ha luogo, le relazioni indicate agli articoli 15 e 16 vengono restituite alle autorità mittenti.
@@ -329,7 +309,14 @@ prese per condurla a termine e sullo svolgimento del periodo di prova, quando è
 richiesto.
 Art. 21
 1. Allorché l’adozione deve aver luogo successivamente al trasferimento del minore
-nello Stato di accoglienza l’Autorità Centrale di tale Stato, se ritiene che la permanenza del minore nella famiglia che lo ha accolto non è più conforme al superiore
+nello Stato di accoglienza l’Autorità Centrale di tale Stato, se ritiene che la perma6
+
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
+
+0.211.221.311
+
+nenza del minore nella famiglia che lo ha accolto non è più conforme al superiore
 interesse di lui, prende le misure necessarie alla protezione del minore, particolarmente al fine di:
 a)
 
@@ -363,12 +350,7 @@ a)
 
 soddisfino le condizioni di moralità, di competenza professionale, d’esperienza e di responsabilità richieste dallo Stato medesimo; e
 
-7
-
-0.211.221.311
 b)
-
-Diritto privato - Procedura civile - Esecuzione
 
 siano, per integrità morale e formazione od esperienza, qualificate ad agire
 nel campo dell’adozione internazionale.
@@ -382,6 +364,12 @@ comma.
 5. Anche se è stata fatta la dichiarazione indicata al comma 2, le relazioni previste
 dagli articoli 15 e 16 sono, in ogni caso, redatte sotto la responsabilità dell’Autorità
 Centrale o di altre autorità o organismi, in conformità al primo comma.
+
+7
+
+0.211.221.311
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
 
 Capitolo V: Riconoscimento ed effetti dell’adozione
 Art. 23
@@ -403,9 +391,6 @@ tenuto a riconoscere, in base a questa, le adozioni fatte in conformità a un ac
 concluso in applicazione dell’articolo 39, comma 2.
 Art. 26
 1. Il riconoscimento dell’adozione comporta quello:
-
-8
-
 a)
 
 del legame giuridico di filiazione tra il minore ed i suoi genitori adottivi;
@@ -414,12 +399,7 @@ b)
 
 della responsabilità parentale dei genitori adottivi nei confronti del minore;
 
-Protezione dei minori e cooperazione in materia di adozione
-internazionale. Conv.
-
 c)
-
-0.211.221.311
 
 della cessazione del legame giuridico preesistente di filiazione tra il minore,
 sua madre e suo padre, se l’adozione produce questo effetto nello Stato contraente in cui ha avuto luogo.
@@ -432,6 +412,13 @@ Stati.
 più favorevole al minore, in vigore nello Stato contraente che riconosce l’adozione.
 Art. 27
 1. L’adozione fatta nello Stato d’origine, se non ha per effetto di porre fine al legame preesistente di filiazione, può essere convertita, nello Stato di accoglienza che la
+8
+
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
+
+0.211.221.311
+
 riconosce in conformità alla Convenzione, in una adozione che produce questo
 effetto,
 a)
@@ -456,13 +443,6 @@ Nessun contatto può aver luogo fra i futuri genitori adottivi ed i genitori del
 o qualsiasi altra persona che ne abbia la custodia, fino a quando non sono soddisfatte
 le condizioni previste dall’articolo 4, lettere da a) a c), e dall’articolo 5 lettera a),
 salvo se l’adozione abbia luogo fra i membri della stessa famiglia o se siano osservate le condizioni fissate dall’autorità competente dello Stato d’origine.
-
-9
-
-0.211.221.311
-
-Diritto privato - Procedura civile - Esecuzione
-
 Art. 30
 1. Le autorità competenti di ciascuno Stato contraente conservano con cura le
 informazioni in loro possesso sulle origini del minore, in particolare quelle relative
@@ -477,6 +457,13 @@ possono essere utilizzati a fini diversi da quelli per cui sono stati raccolti o
 Art. 32
 1. Non è consentito alcun profitto materiale indebito in relazione a prestazioni per
 una adozione internazionale.
+
+9
+
+0.211.221.311
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
+
 2. Possono essere richiesti e pagati soltanto gli oneri e le spese, compresi gli onorari, in misura ragionevole, dovuti alle persone che sono intervenute nell’adozione.
 3. I dirigenti, gli amministratori e gli impiegati degli organismi che intervengono
 nell’adozione non possono ricevere una remunerazione sproporzionata in rapporto ai
@@ -492,14 +479,6 @@ di traduzione, salvo se diversamente stabilito, sono a carico dei futuri genitor
 Art. 35
 Le autorità competenti degli Stati contraenti trattano le procedure di adozione in
 modo sollecito.
-
-10
-
-Protezione dei minori e cooperazione in materia di adozione
-internazionale. Conv.
-
-0.211.221.311
-
 Art. 36
 Riguardo a quegli Stati che hanno, in materia di adozione, due o più sistemi di
 diritto, applicabili in differenti unità territoriali:
@@ -527,6 +506,14 @@ Art. 37
 Quando uno Stato ha, in materia di adozione, due o più sistemi di diritto, applicabili
 a differenti categorie di persone, ogni riferimento alla legge di detto Stato s’intende
 fatto al sistema di diritto indicato dall’ordinamento dello Stato medesimo.
+
+10
+
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
+
+0.211.221.311
+
 Art. 38
 Uno Stato in cui diverse unità territoriali abbiano proprie regole giuridiche in materia di adozione, non è tenuto ad applicare la Convenzione, qualora uno Stato con
 ordinamento giuridico unitario non fosse tenuto ad applicarla.
@@ -542,13 +529,6 @@ da 14 a 16 e da 18 a 21. Gli Stati che concludono simili accordi ne trasmettono 
 copia al depositario della Convenzione.
 Art. 40
 Non è ammessa alcuna riserva alla Convenzione.
-
-11
-
-0.211.221.311
-
-Diritto privato - Procedura civile - Esecuzione
-
 Art. 41
 La Convenzione è applicabile in ogni caso in cui la domanda, prevista dall’articolo 14, sia pervenuta in epoca successiva all’entrata in vigore della Convenzione nello
 Stato di accoglienza ed in quello d’origine.
@@ -561,6 +541,13 @@ Art. 43
 1. La Convenzione è aperta alla firma degli Stati che erano Membri della Conferenza dell’Aia di diritto internazionale privato al momento della diciassettesima Sessione e degli altri Stati che hanno partecipato a tale Sessione.
 2. Essa sarà ratificata, accettata o approvata e gli strumenti di ratifica, di accettazione e di approvazione saranno depositati presso il Ministero degli Affari Esteri del
 Regno dei Paesi Bassi, depositario della Convenzione.
+
+11
+
+0.211.221.311
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
+
 Art. 44
 1. Gli altri Stati potranno aderire alla Convenzione, successivamente alla sua entrata
 in vigore, ai sensi dell’articolo 46, comma 1.
@@ -577,14 +564,6 @@ dell’adesione, dichiarare che la presente Convenzione si applica a tutte le un
 territoriali o soltanto ad una o ad alcune di esse, e può in qualsiasi momento modificare tale dichiarazione facendone una nuova.
 2. Queste dichiarazioni sono notificate al depositario ed indicano espressamente le
 unità territoriali in cui la Convenzione si applica.
-
-12
-
-Protezione dei minori e cooperazione in materia di adozione
-internazionale. Conv.
-
-0.211.221.311
-
 3. Se uno Stato non fa alcuna dichiarazione ai sensi del presente articolo, la Convenzione si applica a tutte le unità territoriali di detto Stato.
 Art. 46
 1. La Convenzione entra in vigore il primo giorno del mese successivo allo scadere
@@ -605,7 +584,14 @@ Art. 47
 1. Ogni Stato Parte alla Convenzione può denunciarla mediante notifica indirizzata
 per iscritto al depositario.
 2. La denuncia avrà effetto dal primo giorno del mese successivo allo scadere di un
-periodo di dodici mesi dopo la data di ricevimento della notifica da parte del depositario. Se è specificato nella notifica un periodo più lungo perché abbia efficacia la
+periodo di dodici mesi dopo la data di ricevimento della notifica da parte del deposi12
+
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
+
+0.211.221.311
+
+tario. Se è specificato nella notifica un periodo più lungo perché abbia efficacia la
 denuncia, questa avrà effetto allo scadere del periodo in questione, dopo la data di
 ricevimento della notifica.
 Art. 48
@@ -635,12 +621,6 @@ f)
 
 le denunce previste dall’articolo 47.
 
-13
-
-0.211.221.311
-
-Diritto privato - Procedura civile - Esecuzione
-
 In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
 Fatto all’Aia, il 29 maggio 1993, in francese e in inglese, entrambi i testi facenti
 ugualmente fede, in un solo esemplare, che sarà depositato negli archivi del Governo
@@ -649,17 +629,16 @@ via diplomatica, a ciascuno Stato membro della Conferenza dell’Aia di diritto 
 Stati che hanno partecipato a tale Sessione.
 (Seguono le firme)
 
-14
-
-Protezione dei minori e cooperazione in materia di adozione
-internazionale. Conv.
+13
 
 0.211.221.311
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
 
 Elenco delle Autorità Centrali e delle autorità competenti incaricate
 di svolgere le mansioni previste dagli articoli 6 e 23 della Convenzione
 sulla protezione dei minori e sulla cooperazione in materia
-di adozione internazionale4
+di adozione internazionale3
 Svizzera
 Autorità centrale federale
 Ufficio federale di giustizia
@@ -667,14 +646,16 @@ Settore Diritto internazionale privato
 Bundesrain 20
 3003 Berna
 Svizzera
-Telefono +41 (31) 323 8864
-Telefax +41 (31) 322 7864
+Telefono +41 (58) 463 8864
+Telefax +41 (58) 462 7864
 e-mail: kindesschutz@bj.admin.ch
-Autorità centrali cantonali5
+Autorità centrali cantonali4
+
+3
 
 4
 
-5
+14
 
 L’elenco delle Autorità centrali e delle autorità competenti estere non è pubblicato nella
 Raccolta ufficiale Gli elenchi in francese e in inglese possono essere consultati sul sito
@@ -684,15 +665,14 @@ la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati intern
 3003 Berna (RU 2014 883).
 L’elenco delle Autorità centrali cantonali puo essere consultato sul sito Internet
 dell’Ufficio federale di giustizia:
-www.bj.admin.ch/content/dam/data/gesellschaft/adoption/kant_zentralbehoerden.pdf
+https://www.bj.admin.ch/dam/data/bj/gesellschaft/adoption/zentralbehoerden.pdf
 
-15
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
 
 0.211.221.311
 
-Diritto privato - Procedura civile - Esecuzione
-
-Campo d’applicazione il 18 marzo 20146
+Campo d’applicazione il 24 novembre 20175
 Stati partecipanti
 
 Ratifica
@@ -712,7 +692,7 @@ Brasile*
 Bulgaria*
 Burkina Faso*
 Burundi
-Cambogiaa
+Cambogia a
 Canada*
 Capo Verde
 Ceca, Repubblica
@@ -722,6 +702,7 @@ Cina*
 Cipro*
 Colombia*
 Costa Rica
+Costa d’Avorio
 Cuba
 Danimarca*
 Groenlandia
@@ -735,8 +716,6 @@ Filippine
 Finlandia
 Francia*
 Georgia
-Germania*
-Grecia*
 
 12 settembre
 3 gennaio
@@ -762,6 +741,7 @@ Grecia*
 20 febbraio
 13 luglio
 30 ottobre
+11 giugno
 20 febbraio
 2 luglio
 4 settembre
@@ -775,12 +755,8 @@ Grecia*
 27 marzo
 30 giugno
 9 aprile
-22 novembre
-2 settembre
 
-6
-
-16
+5
 
 Entrata in vigore
 
@@ -808,6 +784,7 @@ Entrata in vigore
 1995
 1998
 1995
+2015 A
 2007
 1997
 2009
@@ -821,8 +798,6 @@ Entrata in vigore
 1997
 1998
 1999 A
-2001
-2009
 
 1° gennaio 2001
 1° maggio
@@ -860,6 +835,8 @@ Entrata in vigore
 1995
 1° novembre 1998
 1° febbraio 1996
+1° ottobre
+2015
 1° giugno
 2007
 1° novembre 1997
@@ -882,28 +859,30 @@ Entrata in vigore
 1998
 1° agosto
 1999
-1° marzo
-2002
-1° gennaio 2010
 
-RU 2006 1655, 2008 1635, 2010 937, 2011 3297, 2013 3561 e 2014 883.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2003 415, 2006 1655, 2008 1635, 2010 937, 2011 3297, 2013 3561, 2014 883 e 2018
+21.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
-Protezione dei minori e cooperazione in materia di adozione
-internazionale. Conv.
+15
 
 0.211.221.311
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
+
+Entrata in vigore
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Entrata in vigore
-
-Guatemalab
-Guineac
+Germania*
+Ghana
+Grecia*
+Guatemala b
+Guinea c
 Haiti
 India
 Irlanda
@@ -912,7 +891,8 @@ Israele
 Italia*
 Kazakistan
 Kenya
-Lesothod
+Kirghizistan
+Lesotho d
 Lettonia*
 Liechtenstein*
 Lituania
@@ -927,6 +907,7 @@ Moldova
 Monaco
 Mongolia
 Montenegro*
+Namibia*
 Norvegia*
 Nuova Zelanda
 Paesi Bassi
@@ -938,15 +919,14 @@ Perù*
 Polonia*
 Portogallo*
 Regno Unito*
-Isola di Man
+Man, Isola di
 Romania
-Ruandae
+Ruanda e
 San Marino
-Seicelle
-Senegal
-Serbia
-Slovacchia
 
+22 novembre
+16 settembre
+2 settembre
 26 novembre
 21 ottobre
 16 dicembre
@@ -957,6 +937,7 @@ Slovacchia
 18 gennaio
 9 luglio
 12 febbraio
+12 agosto
 24 agosto
 9 agosto
 26 gennaio
@@ -972,10 +953,14 @@ Slovacchia
 29 giugno
 25 aprile
 9 marzo
+21 settembre
 25 settembre
 18 settembre
 26 giugno
 
+2001
+2016 A
+2009
 2002 A
 2003 A
 2013
@@ -986,6 +971,7 @@ Slovacchia
 2000
 2010 A
 2007 A
+2016 A
 2012 A
 2002
 2009 A
@@ -1001,10 +987,15 @@ Slovacchia
 1999 A
 2000 A
 2012 A
+2015 A
 1997
 1998 A
 1998
 
+1° marzo
+2002
+1° gennaio 2017
+1° gennaio 2010
 1° marzo
 2003
 1° febbraio 2004
@@ -1022,6 +1013,7 @@ Slovacchia
 1° novembre 2010
 1° giugno
 2007
+1° novembre 2016
 1° dicembre 2012
 1° dicembre 2002
 1° maggio
@@ -1045,6 +1037,7 @@ Slovacchia
 2000
 1° luglio
 2012
+1° gennaio 2016
 1° gennaio 1998
 1° gennaio 1999
 1° ottobre
@@ -1061,10 +1054,6 @@ Slovacchia
 28 dicembre
 28 marzo
 6 ottobre
-26 giugno
-24 agosto
-18 dicembre
-6 giugno
 
 2010
 1999
@@ -1077,10 +1066,6 @@ Slovacchia
 1994
 2012 A
 2004 A
-2008 A
-2011 A
-2013 A
-2001
 
 1° febbraio 2011
 1° gennaio 2000
@@ -1098,18 +1083,13 @@ Slovacchia
 1° luglio
 2012
 1° febbraio 2005
-1° ottobre
-2008
-1° dicembre 2011
-1° aprile
-2014
-1° ottobre
-2001
-17
+
+16
+
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
 
 0.211.221.311
-
-Diritto privato - Procedura civile - Esecuzione
 
 Stati partecipanti
 
@@ -1118,6 +1098,10 @@ Adesione (A)
 
 Entrata in vigore
 
+Seicelle
+Senegal
+Serbia
+Slovacchia
 Slovenia
 Spagna*
 Sri Lanka*
@@ -1133,7 +1117,15 @@ Ungheria*
 Uruguay
 Venezuela*
 Vietnam
+Zambia
 
+26 giugno
+2008 A
+24 agosto
+2011 A
+18 dicembre 2013 A
+6 giugno
+2001
 24 gennaio
 2002
 11 luglio
@@ -1160,7 +1152,16 @@ Vietnam
 10 gennaio
 1997
 1° novembre 2011
+11 giugno
+2015 A
 
+1° ottobre
+2008
+1° dicembre 2011
+1° aprile
+2014
+1° ottobre
+2001
 1° maggio
 2002
 1° novembre 1995
@@ -1184,33 +1185,34 @@ Vietnam
 1° maggio
 1997
 1° febbraio 2012
+1° ottobre
+2015
 
-*
-
-a
-b
-c
-d
-e
-
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e dichiarazione non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
-dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-L’adesione della Cambogia non è stata accettata dalla Germania, dai Paesi Bassi e dal
+dell’Aja: www.hcch.net/fr/instruments/conventions oppure ottenuto presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a L’adesione della Cambogia non è stata accettata dalla Germania, dai Paesi Bassi e dal
 Regno Unito.
-L’adesione del Guatemala non è stata accettata dal Canada, dalla Germania, dai Paesi
+b L’adesione del Guatemala non è stata accettata dal Canada, dalla Germania, dai Paesi
 Bassi, dal Regno Unito e dalla Spagna.
-L’adesione della Guinea non è stata accettata dalla Germania.
-L’adesione della Lesotho non è stata accettata dalla Germania.
-L’adesione della Ruanda non è stata accettata dalla Germania.
+c L’adesione della Guinea non è stata accettata dalla Germania.
+d L’adesione della Lesotho non è stata accettata dalla Germania.
+e L’adesione della Ruanda non è stata accettata dalla Germania.
 
 Dichiarazioni
 Svizzera
 Articolo 22
 La Svizzera dichiara che le adozioni di minori che risiedono abitualmente nel territorio della Svizzera possono essere realizzate soltanto se le funzioni conferite alle
 Autorità Centrali sono esercitate conformemente all’articolo 22 comma 1 della Convenzione
+
+17
+
+0.211.221.311
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
+
 Articolo 25
 La Svizzera dichiara che in virtù della Convenzione essa non sarà tenuta a riconoscere le adozioni realizzate conformemente a un accordo concluso in applicazione
 dell’articolo 39 comma 2.
