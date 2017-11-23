@@ -4,12 +4,12 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Übereinkommen vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der Internationalen Adoption (mit Verzeichnis)"
 lang: "de"
-version: "2014-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20140318/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20140318-de-pdf-a.pdf"
+version: "2017-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20171124/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20171124-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.211.221.311
 
@@ -17,11 +17,11 @@ format: "pdf"
 über den Schutz von Kindern und die Zusammenarbeit
 auf dem Gebiet der Internationalen Adoption
 Abgeschlossen in Den Haag am 29. Mai 1993
-Von der Bundesversammlung genehmigt am 22. Juni 20012
+Von der Bundesversammlung genehmigt am 22. Juni 20011
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. September 2002
 In Kraft getreten für die Schweiz am 1. Januar 2003
 
-(Stand am 18. März 2014)
+(Stand am 24. November 2017)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der Erkenntnis, dass das Kind zur vollen und harmonischen Entfaltung seiner
@@ -38,18 +38,19 @@ Handel mit Kindern zu verhindern,
 in dem Wunsch, zu diesem Zweck gemeinsame Bestimmungen festzulegen, die von
 den Grundsätzen ausgehen, die in internationalen Übereinkünften anerkannt sind,
 insbesondere dem Übereinkommen der Vereinten Nationen vom 20. November
-19893 über die Rechte des Kindes und der Erklärung der Vereinten Nationen über
+19892 über die Rechte des Kindes und der Erklärung der Vereinten Nationen über
 die sozialen und rechtlichen Grundsätze für den Schutz und das Wohl von Kindern
 unter besonderer Berücksichtigung der Aufnahme in eine Pflegefamilie und der
 Adoption auf nationaler und internationaler Ebene (Resolution 41/85 der Generalversammlung vom 3. Dezember 1986),
 haben die folgenden Bestimmungen vereinbart:
 
+Kapitel I: Anwendungsbereich des Übereinkommens
+Art. 1
+Ziel dieses Übereinkommens ist es,
 AS 2003 415; BBl 1999 5795
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 AS 2003 414
-3
+2
 SR 0.107
 
 1
@@ -58,9 +59,6 @@ SR 0.107
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Kapitel I: Anwendungsbereich des Übereinkommens
-Art. 1
-Ziel dieses Übereinkommens ist es,
 a)
 
 Schutzvorschriften einzuführen, damit internationale Adoptionen zum Wohl
@@ -103,11 +101,6 @@ nach gebührender Prüfung der Unterbringungsmöglichkeiten für das Kind
 im Heimatstaat entschieden haben, dass eine internationale Adoption dem
 Wohl des Kindes dient;
 
-Schutz von Kindern und die Zusammenarbeit
-auf dem Gebiet der Internationalen Adoption. Übereink.
-
-0.211.221.311
-
 c)
 
 sich vergewissert haben,
@@ -115,14 +108,23 @@ sich vergewissert haben,
 Adoption notwendig ist, soweit erforderlich beraten und gebührend
 über die Wirkungen ihrer Zustimmung unterrichtet worden sind, insbesondere darüber, ob die Adoption dazu führen wird, dass das Rechtsverhältnis zwischen dem Kind und seiner Herkunftsfamilie erlischt oder
 weiter besteht;
-2. dass diese Personen, Institutionen und Behörden ihre Zustimmung unbeeinflusst in der gesetzlich vorgeschriebenen Form erteilt haben und
+
+Schutz von Kindern und Zusammenarbeit auf dem Gebiet
+der Internationalen Adoption. Übereink.
+
+2.
+3.
+4.
+d)
+
+0.211.221.311
+
+dass diese Personen, Institutionen und Behörden ihre Zustimmung unbeeinflusst in der gesetzlich vorgeschriebenen Form erteilt haben und
 diese Zustimmung schriftlich gegeben oder bestätigt worden ist;
-3. dass die Zustimmungen nicht durch irgendeine Zahlung oder andere
+dass die Zustimmungen nicht durch irgendeine Zahlung oder andere
 Gegenleistung herbeigeführt worden sind und nicht widerrufen wurden
 und
-4. dass die Zustimmung der Mutter, sofern erforderlich, erst nach der Geburt des Kindes erteilt worden ist, und
-
-d)
+dass die Zustimmung der Mutter, sofern erforderlich, erst nach der Geburt des Kindes erteilt worden ist, und
 
 sich unter Berücksichtigung des Alters und der Reife des Kindes vergewissert haben,
 1. dass das Kind beraten und gebührend über die Wirkungen der Adoption
@@ -150,12 +152,6 @@ c)
 
 entschieden haben, dass dem Kind die Einreise in diesen Staat und der ständige Aufenthalt dort bewilligt worden sind oder werden.
 
-3
-
-0.211.221.311
-
-Personen-, Familien-, Erb- und Sachenrecht
-
 Kapitel III: Zentrale Behörden und zugelassene Organisationen
 Art. 6
 (1) Jeder Vertragsstaat bestimmt eine Zentrale Behörde, welche die ihr durch dieses
@@ -163,6 +159,12 @@ Art. 6
 (2) Einem Bundesstaat, einem Staat mit mehreren Rechtssystemen oder einem
 Staat, der aus autonomen Gebietseinheiten besteht, steht es frei, mehrere Zentrale
 Behörden zu bestimmen und deren räumliche und persönliche Zuständigkeit festzulegen. Macht ein Staat von dieser Möglichkeit Gebrauch, so bestimmt er die
+3
+
+0.211.221.311
+
+Personen-, Familien-, Erb- und Sachenrecht
+
 Zentrale Behörde, an welche Mitteilungen zur Übermittlung an die zuständige
 Zentrale Behörde in diesem Staat gerichtet werden können.
 Art. 7
@@ -205,11 +207,6 @@ c)
 den Aufbau von Diensten zur Beratung während und nach der Adoption in
 ihrem Staat zu fördern;
 
-Schutz von Kindern und die Zusammenarbeit
-auf dem Gebiet der Internationalen Adoption. Übereink.
-
-0.211.221.311
-
 d)
 
 Berichte über allgemeine Erfahrungen auf dem Gebiet der internationalen
@@ -220,6 +217,11 @@ e)
 begründete Auskunftsersuchen anderer Zentraler Behörden oder staatlicher
 Stellen zu einem bestimmten Adoptionsfall zu beantworten, soweit das
 Recht ihres Staates dies zulässt.
+
+Schutz von Kindern und Zusammenarbeit auf dem Gebiet
+der Internationalen Adoption. Übereink.
+
+0.211.221.311
 
 Art. 10
 Die Zulassung erhalten und behalten nur Organisationen, die darlegen, dass sie fähig
@@ -257,17 +259,17 @@ Personen mit gewöhnlichem Aufenthalt in einem Vertragsstaat, die ein Kind mit
 gewöhnlichem Aufenthalt in einem anderen Vertragsstaat adoptieren möchten,
 haben sich an die Zentrale Behörde im Staat ihres gewöhnlichen Aufenthalts zu
 wenden.
-5
+Art. 15
+(1) Hat sich die Zentrale Behörde des Aufnahmestaats davon überzeugt, dass die
+Antragsteller für eine Adoption in Betracht kommen und dazu geeignet sind, so
+verfasst sie einen Bericht, der Angaben zur Person der Antragsteller und über ihre
+rechtliche Fähigkeit und ihre Eignung zur Adoption, ihre persönlichen und familiä5
 
 0.211.221.311
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Art. 15
-(1) Hat sich die Zentrale Behörde des Aufnahmestaats davon überzeugt, dass die
-Antragsteller für eine Adoption in Betracht kommen und dazu geeignet sind, so
-verfasst sie einen Bericht, der Angaben zur Person der Antragsteller und über ihre
-rechtliche Fähigkeit und ihre Eignung zur Adoption, ihre persönlichen und familiären Umstände, ihre Krankheitsgeschichte, ihr soziales Umfeld, die Beweggründe für
+ren Umstände, ihre Krankheitsgeschichte, ihr soziales Umfeld, die Beweggründe für
 die Adoption, ihre Fähigkeit zur Übernahme der mit einer internationalen Adoption
 verbundenen Aufgaben sowie die Eigenschaften der Kinder enthält, für die zu sorgen sie geeignet wären.
 (2) Sie übermittelt den Bericht der Zentralen Behörde des Heimatstaats.
@@ -320,17 +322,17 @@ c)
 
 die Zentralen Behörden beider Staaten der Fortsetzung des Adoptionsverfahrens zugestimmt haben und
 
-Schutz von Kindern und die Zusammenarbeit
-auf dem Gebiet der Internationalen Adoption. Übereink.
-
 d)
-
-0.211.221.311
 
 nach Artikel 5 entschieden wurde, dass die künftigen Adoptiveltern für eine
 Adoption in Betracht kommen und dazu geeignet sind und dem Kind die
 Einreise in den Aufnahmestaat und der ständige Aufenthalt dort bewilligt
 worden sind oder werden.
+
+Schutz von Kindern und Zusammenarbeit auf dem Gebiet
+der Internationalen Adoption. Übereink.
+
+0.211.221.311
 
 Art. 18
 Die Zentralen Behörden beider Staaten treffen alle erforderlichen Massnahmen, um
@@ -361,23 +363,22 @@ b)
 
 in Absprache mit der Zentralen Behörde des Heimatstaats unverzüglich die
 Unterbringung des Kindes in einer neuen Familie mit dem Ziel der Adoption
-veranlasst oder, falls dies nicht angebracht ist, für eine andere dauerhafte
-Betreuung sorgt; eine Adoption kann erst durchgeführt werden, wenn die
-Zentrale Behörde des Heimatstaats gebührend über die neuen Adoptiveltern
-unterrichtet worden ist;
+veranlasst oder, falls dies nicht angebracht ist, für eine andere dauerhafte Betreuung sorgt; eine Adoption kann erst durchgeführt werden, wenn die Zentrale Behörde des Heimatstaats gebührend über die neuen Adoptiveltern unterrichtet worden ist;
 
 c)
 
 als letzte Möglichkeit die Rückkehr des Kindes veranlasst, wenn sein Wohl
 dies erfordert.
+
+(2) Unter Berücksichtigung insbesondere des Alters und der Reife des Kindes ist es
+zu den nach diesem Artikel zu treffenden Massnahmen zu befragen und gegebenenfalls seine Zustimmung dazu einzuholen.
+
 7
 
 0.211.221.311
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-(2) Unter Berücksichtigung insbesondere des Alters und der Reife des Kindes ist es
-zu den nach diesem Artikel zu treffenden Massnahmen zu befragen und gegebenenfalls seine Zustimmung dazu einzuholen.
 Art. 22
 (1) Die Aufgaben einer Zentralen Behörde nach diesem Kapitel können von staatlichen Stellen oder nach Kapitel III zugelassenen Organisationen wahrgenommen
 werden, soweit das Recht des Staates der Zentralen Behörde dies zulässt.
@@ -413,10 +414,11 @@ Buchstabe c erteilt worden sind.
 Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt
 Identität und Aufgaben der Behörde oder Behörden, die in diesem Staat für die
 Ausstellung der Bescheinigung zuständig sind. Er notifiziert ihm ferner jede Änderung in der Bezeichnung dieser Behörden.
+
 8
 
-Schutz von Kindern und die Zusammenarbeit
-auf dem Gebiet der Internationalen Adoption. Übereink.
+Schutz von Kindern und Zusammenarbeit auf dem Gebiet
+der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -503,8 +505,8 @@ unangemessen hohe Vergütung erhalten.
 
 10
 
-Schutz von Kindern und die Zusammenarbeit
-auf dem Gebiet der Internationalen Adoption. Übereink.
+Schutz von Kindern und Zusammenarbeit auf dem Gebiet
+der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -545,6 +547,9 @@ Art. 37
 Bestehen in einem Staat auf dem Gebiet der Adoption zwei oder mehr Rechtssysteme, die für verschiedene Personengruppen gelten, so ist eine Verweisung auf das
 Recht dieses Staates als Verweisung auf das Rechtssystem zu verstehen, das sich aus
 dem Recht dieses Staates ergibt.
+Art. 38
+Ein Staat, in dem verschiedene Gebietseinheiten ihre eigenen Rechtsvorschriften auf
+dem Gebiet der Adoption haben, ist nicht verpflichtet, das Übereinkommen anzu-
 
 11
 
@@ -552,9 +557,7 @@ dem Recht dieses Staates ergibt.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Art. 38
-Ein Staat, in dem verschiedene Gebietseinheiten ihre eigenen Rechtsvorschriften auf
-dem Gebiet der Adoption haben, ist nicht verpflichtet, das Übereinkommen anzuwenden, wenn ein Staat mit einheitlichem Rechtssystem dazu nicht verpflichtet
+wenden, wenn ein Staat mit einheitlichem Rechtssystem dazu nicht verpflichtet
 wäre.
 Art. 39
 (1) Das Übereinkommen lässt internationale Übereinkünfte unberührt, denen Vertragsstaaten als Vertragsparteien angehören und die Bestimmungen über die in dem
@@ -565,7 +568,7 @@ Vereinbarungen zur erleichterten Anwendung des Übereinkommens in ihren gegensei
 solche Vereinbarung geschlossen haben, übermitteln dem Depositar des Übereinkommens eine Abschrift.
 Art. 40
 Vorbehalte zu dem Übereinkommen sind nicht zulässig.
-Art. 414
+Art. 413
 Das Übereinkommen ist in jedem Fall anzuwenden, in dem ein Antrag nach Artikel 14 eingegangen ist, nachdem das Übereinkommen im Aufnahme- und im Heimatstaat in Kraft getreten ist.
 Art. 42
 Der Generalsekretär der Haager Konferenz für Internationales Privatrecht beruft in
@@ -577,21 +580,20 @@ Art. 43
 (1) Das Übereinkommen liegt für die Staaten, die zur Zeit der siebzehnten Tagung
 der Haager Konferenz für Internationales Privatrecht Mitglied der Konferenz waren,
 sowie für die anderen Staaten, die an dieser Tagung teilgenommen haben, zur Unterzeichnung auf.
-
-4
+(2) Es bedarf der Ratifikation, Annahme oder Genehmigung; die Ratifikations-,
+Annahme- oder Genehmigungsurkunden werden beim Ministerium für Auswärtige
+Angelegenheiten des Königreichs der Niederlande, dem Depositar des Übereinkommens, hinterlegt.
+3
 
 12
 
 AS 2008 5909
 
-Schutz von Kindern und die Zusammenarbeit
-auf dem Gebiet der Internationalen Adoption. Übereink.
+Schutz von Kindern und Zusammenarbeit auf dem Gebiet
+der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
-(2) Es bedarf der Ratifikation, Annahme oder Genehmigung; die Ratifikations-,
-Annahme- oder Genehmigungsurkunden werden beim Ministerium für Auswärtige
-Angelegenheiten des Königreichs der Niederlande, dem Depositar des Übereinkommens, hinterlegt.
 Art. 44
 (1) Jeder andere Staat kann dem Übereinkommen beitreten, nachdem es gemäss
 Artikel 46 Absatz 1 in Kraft getreten ist.
@@ -625,17 +627,19 @@ für jede Gebietseinheit, auf die es nach Artikel 45 erstreckt worden ist, am
 ersten Tag des Monats, der auf einen Zeitabschnitt von drei Monaten nach
 der in jenem Artikel vorgesehenen Notifikation folgt.
 
+Art. 47
+(1) Jeder Vertragsstaat kann das Übereinkommen durch eine an den Depositar
+gerichtete schriftliche Notifikation kündigen.
+(2) Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von zwölf Monaten nach Eingang der Notifikation beim Depositar
 13
 
 0.211.221.311
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Art. 47
-(1) Jeder Vertragsstaat kann das Übereinkommen durch eine an den Depositar
-gerichtete schriftliche Notifikation kündigen.
-(2) Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von zwölf Monaten nach Eingang der Notifikation beim Depositar folgt.
-Ist in der Notifikation für das Wirksamwerden der Kündigung ein längerer Zeitabschnitt angegeben, so wird die Kündigung nach Ablauf des entsprechenden Zeitabschnitts nach Eingang der Notifikation wirksam.
+folgt. Ist in der Notifikation für das Wirksamwerden der Kündigung ein längerer
+Zeitabschnitt angegeben, so wird die Kündigung nach Ablauf des entsprechenden
+Zeitabschnitts nach Eingang der Notifikation wirksam.
 Art. 48
 Der Depositar notifiziert den Mitgliedstaaten der Haager Konferenz für Internationales Privatrecht, den anderen Staaten, die an der siebzehnten Tagung teilgenommen
 haben, sowie den Staaten, die nach Artikel 44 beigetreten sind,
@@ -675,15 +679,15 @@ Tagung teilgenommen hat, auf diplomatischem Weg eine beglaubigte Abschrift
 
 14
 
-Schutz von Kindern und die Zusammenarbeit
-auf dem Gebiet der Internationalen Adoption. Übereink.
+Schutz von Kindern und Zusammenarbeit auf dem Gebiet
+der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
 Verzeichnis der zentralen und der zuständigen Behörden, welche die
 ihnen gemäss Artikel 6 und 23 des Übereinkommens über den Schutz
 von Kindern und die Zusammenarbeit auf dem Gebiet der
-Internationalen Adoption übertragenen Aufgaben wahrnehmen5
+Internationalen Adoption übertragenen Aufgaben wahrnehmen4
 Schweiz
 Zentrale eidgenössische Behörde
 Bundesamt für Justiz
@@ -691,14 +695,14 @@ Fachbereich Internationales Privatrecht
 Bundesrain 20
 3003 Bern
 Schweiz
-Telefon +41 (31) 323 8864
-Telefax +41 (31) 322 7864
+Telefon +41 (58) 463 8864
+Telefax +41 (58) 462 7864
 E-Mail: kindesschutz@bj.admin.ch
-Zuständige kantonale Behörden6
+Zuständige kantonale Behörden5
+
+4
 
 5
-
-6
 
 Die Übersicht über die zentralen und die zuständigen Behörden wird in der AS nicht
 veröffentlicht. Die französische und englische Übersicht kann auf der Internetseite der
@@ -707,7 +711,8 @@ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 30
 bezogen werden (siehe AS 2014 883).
 Die Übersicht über die Zuständige kantonale Behörde kann auf der Internetseite des
 Bundesamt für Justiz:
-www.bj.admin.ch/content/dam/data/gesellschaft/adoption/kant_zentralbehoerden.pdf eingesehen.
+https://www.bj.admin.ch/dam/data/bj/gesellschaft/adoption/zentralbehoerden.pdf
+eingesehen.
 
 15
 
@@ -715,7 +720,7 @@ www.bj.admin.ch/content/dam/data/gesellschaft/adoption/kant_zentralbehoerden.pdf
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich am 18. März 20147
+Geltungsbereich am 24. November 20176
 Vertragsstaaten
 
 Ratifikation
@@ -739,6 +744,7 @@ Burundi
 Chile
 China*
 Costa Rica
+Côte d’Ivoire
 Dänemark*
 Färöer
 Grönland
@@ -751,17 +757,16 @@ Fidschi
 Finnland
 Frankreich*
 Georgien
+Ghana
 Griechenland*
-Guatemalaa
-Guineab
+Guatemala a
+Guinea b
 Haiti
 Indien
 Irland
 Island
 Israel
 Italien*
-Kambodschac
-Kanada*
 
 12. September 2000
 3. Januar
@@ -792,6 +797,8 @@ Kanada*
 16. September 2005
 30. Oktober
 1995
+11. Juni
+2015 B
 2. Juli
 1997
 15. Dezember 2006
@@ -810,6 +817,7 @@ Kanada*
 1998
 9. April
 1999 B
+16. September 2016 B
 2. September 2009
 26. November 2002 B
 21. Oktober
@@ -825,9 +833,6 @@ Kanada*
 1999
 18. Januar
 2000
-6. April
-2007 B
-19. Dezember 1996
 
 1. Januar
 2001
@@ -856,6 +861,8 @@ Kanada*
 2006
 1. Februar
 1996
+1. Oktober
+2015
 1. November 1997
 1. April
 2007
@@ -880,6 +887,8 @@ Kanada*
 1. August
 1999
 1. Januar
+2017
+1. Januar
 2010
 1. März
 2003
@@ -896,21 +905,16 @@ Kanada*
 1999
 1. Mai
 2000
-1. August
-2007
-1. April
-1997
 
-7
+6
 
 16
 
-AS 2006 1655, 2008 1635, 2010 937, 2011 3297, 2013 3561 und 2014 883.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2003 415, 2006 1655, 2008 1635, 2010 937, 2011 3297, 2013 3561, 2014 883 und
+2018 21. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
-Schutz von Kindern und die Zusammenarbeit
-auf dem Gebiet der Internationalen Adoption. Übereink.
+Schutz von Kindern und Zusammenarbeit auf dem Gebiet
+der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -921,13 +925,16 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kambodscha c
+Kanada*
 Kap Verde
 Kasachstan
 Kenia
+Kirgisistan
 Kolumbien*
 Kroatien*
 Kuba
-Lesothod
+Lesotho d
 Lettland*
 Liechtenstein*
 Litauen
@@ -942,6 +949,7 @@ Moldau
 Monaco
 Mongolei
 Montenegro*
+Namibia*
 Neuseeland
 Niederlande
 Karibische Gebiete (Bonaire,
@@ -954,23 +962,24 @@ Peru*
 Philippinen
 Polen*
 Portugal*
-Ruandae
+Ruanda e
 Rumänien
+Sambia
 San Marino
 Schweden*
 Schweiz*
 Senegal
-Serbien
-Seychellen
-Slowakei
-Slowenien
-Spanien*
 
+6. April
+2007 B
+19. Dezember 1996
 4. September 2009 B
 9. Juli
 2010 B
 12. Februar
 2007 B
+12. August
+2016 B
 13. Juli
 1998
 5. Dezember 2013 B
@@ -1003,15 +1012,21 @@ Spanien*
 2000 B
 9. März
 2012 B
+21. September 2015 B
 18. September 1998 B
 26. Juni
 1998
 
+1. August
+2007
+1. April
+1997
 1. Januar
 2010
 1. November 2010
 1. Juni
 2007
+1. November 2016
 1. November 1998
 1. April
 2014
@@ -1043,6 +1058,8 @@ Spanien*
 1. Juli
 2012
 1. Januar
+2016
+1. Januar
 1999
 1. Oktober
 1998
@@ -1065,6 +1082,8 @@ Spanien*
 28. März
 2012 B
 28. Dezember 1994
+11. Juni
+2015 B
 6. Oktober
 2004 B
 28. Mai
@@ -1072,15 +1091,6 @@ Spanien*
 24. September 2002
 24. August
 2011 B
-18. Dezember 2013 B
-26. Juni
-2008 B
-6. Juni
-2001
-24. Januar
-2002
-11. Juli
-1995
 
 1. Februar
 2011
@@ -1101,21 +1111,14 @@ Spanien*
 2012
 1. Mai
 1995
+1. Oktober
+2015
 1. Februar
 2005
 1. September 1997
 1. Januar
 2003
 1. Dezember 2011
-1. April
-2014
-1. Oktober
-2008
-1. Oktober
-2001
-1. Mai
-2002
-1. November 1995
 17
 
 0.211.221.311
@@ -1129,6 +1132,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Serbien
+Seychellen
+Slowakei
+Slowenien
+Spanien*
 Sri Lanka*
 Südafrika
 Swasiland
@@ -1145,6 +1153,15 @@ Insel Man
 Vietnam
 Zypern*
 
+18. Dezember 2013 B
+26. Juni
+2008 B
+6. Juni
+2001
+24. Januar
+2002
+11. Juli
+1995
 23. Januar
 1995
 21. August
@@ -1173,6 +1190,15 @@ Zypern*
 20. Februar
 1995
 
+1. April
+2014
+1. Oktober
+2008
+1. Oktober
+2001
+1. Mai
+2002
+1. November 1995
 1. Mai
 1995
 1. Dezember 2003
@@ -1201,26 +1227,16 @@ Zypern*
 1. Juni
 1995
 
-*
-
-a
-b
-c
-d
-e
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Der Beitritt Guatemalas wurde durch Kanada, Deutschland, die Niederlande, Spanien und
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Haager Konferenz: www.hcch.net/de/instruments/conventions eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Der Beitritt Guatemalas wurde durch Kanada, Deutschland, die Niederlande, Spanien und
 das Vereinigte Königreich nicht angenommen.
-Der Beitritt Guineas wurde durch Deutschland nicht angenommen.
-Der Beitritt Kambodschas wurde durch Deutschland, die Niederlande und das Vereinigte
+b Der Beitritt Guineas wurde durch Deutschland nicht angenommen.
+c Der Beitritt Kambodschas wurde durch Deutschland, die Niederlande und das Vereinigte
 Königreich nicht angenommen.
-Der Beitritt Lesothos wurde durch Deutschland nicht angenommen.
-Der Beitritt Ruandas wurde durch Deutschland nicht angenommen.
+d Der Beitritt Lesothos wurde durch Deutschland nicht angenommen.
+e Der Beitritt Ruandas wurde durch Deutschland nicht angenommen.
 
 Erklärungen
 Schweiz
@@ -1229,9 +1245,23 @@ Die Schweiz erklärt, dass Adoptionen von Kindern mit gewöhnlichem Aufenthalt i
 Hoheitsgebiet der Schweiz nur durchgeführt werden können, wenn die Aufgaben der
 Zentralen Behörden in Übereinstimmung mit Artikel 22 Absatz 1 wahrgenommen
 werden.
+
+18
+
+Schutz von Kindern und Zusammenarbeit auf dem Gebiet
+der Internationalen Adoption. Übereink.
+
+0.211.221.311
+
 Artikel 25
 Nach Artikel 25 erklärt die Schweiz, dass sie nicht verpflichtet ist, aufgrund des
 Übereinkommens Adoptionen anzuerkennen, die gemäss einer nach Artikel 39
 Absatz 2 geschlossenen Vereinbarung zu Stande gekommen sind.
 
-18
+19
+
+0.211.221.311
+
+20
+
+Personen-, Familien-, Erb- und Sachenrecht
