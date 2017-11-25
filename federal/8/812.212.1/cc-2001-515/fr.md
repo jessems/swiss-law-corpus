@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/515"
 title: "Ordonnance du 17 octobre 2001 sur les autorisations dans le domaine des médicaments (OAMéd)"
 short: "OAMéd"
 lang: "fr"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/515/20160501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-515-20160501-fr-pdf-a.pdf"
+version: "2017-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/515/20171126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-515-20171126-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les autorisations dans le domaine des médicaments
 (OAMéd)
-du 17 octobre 2001 (Etat le 1er mai 2016)
+du 17 octobre 2001 (Etat le 26 novembre 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 2, 5, al. 2, 7, al. 2, 18, al. 3, let. a, al. 5, 20, al. 2 et 3, 29, al. 2,
@@ -59,6 +59,7 @@ en rapport avec le sang ou les produits sanguins labiles.
 
 par analogie, à l’utilisation des transplants standardisés au sens de l’art. 2, al. 1,
 let. c, de l’ordonnance du 16 mars 2007 sur la transplantation4.5
+
 3 Les art. 17 à 26 ne s’appliquent pas aux transplants standardisés au sens de l’art. 2,
 
 al. 1, let. c, ch. 2, de l’ordonnance du 16 mars 2007 sur la transplantation.6
@@ -223,6 +224,7 @@ diligence au sens des art. 16 à 26 sont respectés en ce qui concerne la fabric
 
 un cahier des charges, et les rapports hiérarchiques doivent être représentés au
 moyen d’un organigramme.
+
 3 L’institut peut préciser les exigences techniques et les modalités.10
 
 9
@@ -245,9 +247,11 @@ Devoirs de diligence
 1 Le titulaire d’une autorisation au sens de l’art. 3 assume la responsabilité de toutes
 
 les opérations qu’il effectue.
+
 2 La fabrication des médicaments doit respecter les bonnes pratiques de fabrication
 
 (BPF) figurant à l’annexe 1.
+
 3 La fabrication des médicaments de médecine complémentaire doit respecter par
 
 analogie les règles des bonnes pratiques de fabrication (BPF) ainsi que les prescriptions spécifiques des pharmacopées reconnues par l’institut pour les méthodes thérapeutiques concernées.
@@ -265,9 +269,8 @@ d’activité.
 2 Il décide la libération ou la non-libération d’un lot en toute indépendance par rap-
 
 port à la direction de l’établissement.
-3 Il doit disposer des connaissances techniques nécessaires et être digne de con-
 
-fiance. L’institut peut exiger un extrait du casier judiciaire.
+3 Il doit disposer des connaissances techniques nécessaires et être digne de confiance. L’institut peut exiger un extrait du casier judiciaire.
 4 Il doit en particulier satisfaire aux exigences professionnelles suivantes:
 
 a.
@@ -303,7 +306,6 @@ Autorisations dans le domaine des médicaments. O
 812.212.1
 
 6 Dans la mesure où la taille et le genre de l’établissement permettent au responsable
-
 technique d’exercer son activité à temps partiel, il convient de fixer par écrit ses responsabilités et son temps de présence minimal dans l’établissement.
 7 La suppléance du responsable technique doit être assurée par des collaborateurs
 
@@ -316,6 +318,7 @@ Autorisation cantonale de fabrication
 
 de faire le commerce de détail au sens de l’art. 30 LPTh et qui fabriquent des médicaments visés à l’art. 9, al. 2, let. a à cbis, ou 2bis, LPTh, doivent effectuer une évaluation du risque conformément à l’annexe 1b.
 2 Si cette évaluation donne une valeur inférieure au seuil fixé par l’annexe 1b, une
+
 autorisation cantonale de fabrication est nécessaire en lieu et place d’une autorisation de l’institut.
 3 L’autorisation est octroyée si le respect des Règles des bonnes pratiques de fabrica-
 
@@ -468,6 +471,7 @@ Devoirs de diligence
 1 Le titulaire d’une autorisation au sens de l’art. 7 assume la responsabilité de toutes
 
 les opérations qu’il effectue.
+
 2 La distribution en gros des médicaments doit être conforme aux règles des bonnes
 
 pratiques de distribution (BPD) visées à l’annexe 2. Ces règles sont applicables par
@@ -483,9 +487,7 @@ ment et veille en particulier à ce que les médicaments soient manipulés de ma
 appropriée au sein de l’établissement. Il doit veiller à ce que la distribution en gros
 des médicaments soit conforme aux règles des bonnes pratiques de distribution
 (BPD). Il est habilité à donner des instructions dans son domaine d’activité.
-2 Il doit disposer des connaissances techniques nécessaires et être digne de con-
-
-fiance. L’institut peut exiger un extrait du casier judiciaire.
+2 Il doit disposer des connaissances techniques nécessaires et être digne de confiance. L’institut peut exiger un extrait du casier judiciaire.
 3 Pour obtenir une autorisation au sens de l’art. 7, al. 3, le responsable technique doit
 
 en outre remplir les exigences et les tâches suivantes:
@@ -517,7 +519,6 @@ RS 812.212.21
 Substances thérapeutiques
 
 4 Dans la mesure où la taille et le genre de l’établissement permettent au responsable
-
 technique d’exercer son activité à temps partiel, il convient de fixer par écrit ses responsabilités et son temps de présence minimal dans l’établissement.
 5 La suppléance du responsable technique doit être assurée par des collaborateurs
 
@@ -581,6 +582,7 @@ et adresse des fournisseurs et des destinataires.
 3 Il doit transmettre au fournisseur toutes les informations déterminantes du point de
 
 vue qualitatif et officiel que lui communique le destinataire, et vice versa.
+
 4 Il doit dans tous les cas communiquer au destinataire les informations relatives au
 
 fabricant originel et au numéro de lot originel de la marchandise livrée.
@@ -601,9 +603,7 @@ Responsable technique
 1 Le responsable technique exerce la surveillance technique directe de l’établis-
 
 sement et veille en particulier à garantir le bon déroulement du commerce de médicaments. Il est habilité à donner des instructions dans son domaine d’activité.
-2 Il doit disposer des connaissances techniques nécessaires et être digne de con-
-
-fiance. L’institut peut exiger un extrait du casier judiciaire.
+2 Il doit disposer des connaissances techniques nécessaires et être digne de confiance. L’institut peut exiger un extrait du casier judiciaire.
 3 Si la taille et le genre de l’établissement permettent au responsable technique
 
 d’exercer son activité à temps partiel, il convient de fixer par écrit ses responsabilités et son temps de présence minimal dans l’établissement.
@@ -665,6 +665,7 @@ Substances thérapeutiques
 
 sumer l’obligation d’annoncer les effets indésirables de médicaments conformément
 aux art. 35 et 39 de l’ordonnance du 17 octobre 2001 sur les médicaments16.
+
 3 L’institut peut reconnaître d’autres diplômes pour autant que la personne concer-
 
 née puisse justifier de connaissances et d’une expérience suffisantes.
@@ -683,6 +684,7 @@ placée sous la surveillance d’un médecin diplômé.
 
 liés aux principaux agents pathogènes avant le prélèvement, afin que les personnes
 ne pouvant exclure tout risque d’infection renoncent à donner leur sang.
+
 3 Doivent notamment être exclus:
 
 a.
@@ -724,6 +726,7 @@ Test obligatoire
 
 test visant à dépister la présence des marqueurs sériques des VIH 1 et 2, de
 l’hépatite B (VHB), de l’hépatite C (VHC) ainsi que du tréponème pâle.
+
 2 Pour tout prélèvement de sang destiné aux transfusions homologues ou à la fabri-
 
 cation de produits sanguins labiles, un échantillon, mélangé ou non, doit en plus être
@@ -780,12 +783,13 @@ Tests et procédures appropriés
 1 Seuls peuvent être utilisés, pour l’analyse du sang et du plasma, les tests qualifiés
 
 d’appropriés par l’institut.
-2 Si les tests sont effectués à l’étranger, la preuve doit être apportée à l’institut qu’ils
 
+2 Si les tests sont effectués à l’étranger, la preuve doit être apportée à l’institut qu’ils
 sont conformes à l’état des connaissances techniques et scientifiques.
 3 L’institut peut préciser les exigences techniques et les modalités relatives aux tests
 
 et procédures de test.
+
 4 Les règles des bonnes pratiques au sens de l’annexe 1 de l’ordonnance du 29 avril
 
 2015 sur les laboratoires de microbiologie21 doivent être respectées lors des tests
@@ -818,10 +822,10 @@ Marche à suivre en cas de test positif
 1 Si le résultat du test est réactif de manière répétée, le sang prélevé ne doit en aucun
 
 cas être utilisé ni pour une transfusion, ni pour la fabrication de produits sanguins.
-2 Si, en cas de transfusion autologue, les tests de confirmation supplémentaires don-
 
-nent un résultat négatif ou que les résultats des tests visés à l’art. 18, al. 3, let. d et e,
+2 Si, en cas de transfusion autologue, les tests de confirmation supplémentaires donnent un résultat négatif ou que les résultats des tests visés à l’art. 18, al. 3, let. d et e,
 s’écartent de la norme, le médecin traitant décide de la transfusion.
+
 Art. 21
 
 Information du donneur
@@ -829,9 +833,11 @@ Information du donneur
 1 En cas de test positif, les résultats ne seront communiqués au donneur que si le test
 
 a été confirmé par des méthodes appropriées.
+
 2 La communication au donneur des résultats d’un test positif doit être assortie du
 
 conseil et de l’assistance nécessaires.
+
 3 Le donneur peut refuser que les résultats d’un test positif lui soient communiqués.
 
 Art. 22
@@ -843,6 +849,7 @@ Etiquetage
 doivent être étiquetés dans le respect des bonnes pratiques de fabrication (BPF) et
 des bonnes pratiques au sens de l’annexe 1 de l’ordonnance du 26 juin 1996 sur les
 laboratoires de microbiologie et de sérologie23.
+
 2 En cas de transfusion autologue, l’étiquette doit porter en sus le nom du donneur,
 
 qui doit signer l’étiquette immédiatement avant le prélèvement.
@@ -858,7 +865,6 @@ Documentation et traçabilité
 les est tenu de documenter toutes les opérations déterminantes du point de vue de la
 sécurité, notamment le prélèvement de sang, la fabrication et la libération, la livraison, la destruction et le retrait de sang ou de produits sanguins labiles.
 2 Il doit faire en sorte que la traçabilité du sang et des produits sanguins labiles soit
-
 garantie jusqu’au donneur. A cet effet, il doit apposer sur chaque don de sang un
 numéro spécifique permettant d’identifier en tout temps et de manière univoque le
 don, le donneur, son anamnèse, les produits sanguins réalisés à partir de ce don et
@@ -934,12 +940,10 @@ e.
 la collecte de sang ou la fabrication de produits sanguins labiles présente de
 graves lacunes en regard des bonnes pratiques de fabrication (BPF).
 
-2 Toute mesure prise suite à une constatation au sens de l’al. 1, let. b à e, sera annon-
-
-cée à l’institut.
+2 Toute mesure prise suite à une constatation au sens de l’al. 1, let. b à e, sera annoncée à l’institut.
 3 Les mesures prises suite à une constatation au sens de l’al. 1, let. c et d, peuvent
-
 comprendre des investigations sur des dons de sang antérieurs ou d’autres donneurs.
+
 Art. 26
 
 Mesures de sécurité supplémentaires
@@ -1030,6 +1034,7 @@ est susceptible d’influer sur la qualité.
 3 Dans un délai de 30 jours, l’institut statue sur les demandes au sens de l’al. 1 et
 
 formule ses objections éventuelles au sujet des modifications au sens de l’al. 2.
+
 14
 
 Autorisations dans le domaine des médicaments. O
@@ -1121,17 +1126,18 @@ Procédure
 1 La demande d’autorisation d’importer à l’unité doit être adressée à l’institut avec
 
 les documents nécessaires.
+
 2 L’autorisation est valable un mois.
 3 Le requérant doit veiller à ce que l’autorisation soit présentée au bureau de douane
-
 lors de l’importation.
 4 Lors
 
 du placement sous régime douanier, le bureau de douane décharge
 l’autorisation et la transmet à l’institut.25
 
-5 Les envois de médicaments non accompagnés d’une autorisation d’importer à
+5 Les envois
 
+de médicaments non accompagnés d’une autorisation d’importer à
 l’unité au sens de l’art. 32, al. 1, sont refoulés à la frontière, et le refoulement est
 communiqué à l’institut.
 Art. 35
@@ -1143,8 +1149,8 @@ vétérinaire
 
 usage vétérinaire au sens de l’art. 34, al. 1, doit être déposée auprès de l’Office
 fédéral de la sécurité alimentaire et des affaires vétérinaires26.
-2 Le requérant doit veiller à ce que l’autorisation soit présentée au bureau de douane
 
+2 Le requérant doit veiller à ce que l’autorisation soit présentée au bureau de douane
 lors de l’importation.27
 3 Lors de la taxation douanière, le bureau de douane décharge l’autorisation et la
 
@@ -1206,6 +1212,7 @@ les médicaments immunologiques à usage vétérinaire.
 ment prêt à l’emploi à usage humain doit être au bénéfice d’une autorisation
 octroyée par l’institut pour les importations à l’unité. Ce médicament doit servir au
 traitement d’un patient donné.
+
 3 Toute personne exerçant une profession médicale peut importer sans autorisation
 
 de tels médicaments à usage humain en petites quantités, à condition qu’elle soit au
@@ -1225,18 +1232,19 @@ d.33 que pour le médicament en question:
 ou
 3. un changement de médication ne soit pas approprié.
 3bis Dans les pharmacies d’hôpital, la personne exerçant une profession médicale qui
+
 est responsable de la pharmacie peut importer sans autorisation, pour la clientèle de
 l’établissement, de tels médicaments à usage humain en petites quantités si les
 conditions visées à l’al. 3, let. b à d, sont satisfaites.34
 4 La personne exerçant une profession médicale qui entend importer un tel médica-
 
 ment vérifie ces conditions et tient un registre ad hoc.
+
 5 L’importation de médicaments au sens de l’art. 32, al. 1, de médicaments conte-
 
 nant des organismes génétiquement modifiés et de produits radiopharmaceutiques
 requiert dans tous les cas une autorisation.
 6 L’importation de médicaments à usage vétérinaire par des personnes exerçant une
-
 profession médicale est régie par l’art. 7 de l’ordonnance du 18 août 2004 sur les
 médicaments vétérinaires35.
 
@@ -1286,9 +1294,10 @@ Exigences auxquelles doivent satisfaire les inspecteurs
 1 Les inspecteurs doivent être au bénéfice d’une formation universitaire complète
 
 appropriée ou justifier d’une formation équivalente ainsi que d’une expérience pratique; ils doivent en outre se perfectionner régulièrement.
-2 Les inspecteurs doivent être indépendants des entreprises qu’ils inspectent. Ils sont
 
+2 Les inspecteurs doivent être indépendants des entreprises qu’ils inspectent. Ils sont
 tenus de se récuser si tel n’est pas le cas.
+
 Art. 40
 
 Délégation d’inspections
@@ -1310,15 +1319,14 @@ Envoi d’inspecteurs et inspections à l’étranger
 1 L’autorité compétente peut, en tout temps, ordonner ou effectuer elle-même des
 
 inspections, si elle le juge nécessaire.
+
 2 L’institut
 
 peut procéder à l’inspection de fabricants de médicaments sis à
 l’étranger. Cette inspection a lieu aux frais de l’importateur, qui doit toutefois en être
 informé au préalable.
 
-3 Dans
-
-les Etats avec lesquels la Suisse a conclu un accord de reconnaissance
+3 Dans les Etats avec lesquels la Suisse a conclu un accord de reconnaissance
 mutuelle des systèmes de contrôle des bonnes pratiques de fabrication (BPF),
 l’institut ne procède à des inspections que dans des cas dûment motivés et après
 concertation avec les autorités sanitaires étrangères compétentes.
@@ -1388,6 +1396,7 @@ les inspections.
 3 Les autorités cantonales communiquent à l’institut toute information laissant sup-
 
 poser la présence de défauts de qualité ou de sécurité.
+
 4 L’institut peut seconder les services cantonaux d’inspection dans la mise en œuvre
 
 de la formation continue et du perfectionnement de leurs inspecteurs.
@@ -1413,7 +1422,6 @@ vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Substances thérapeutiques
 
 2 Les autorités douanières fournissent à l’institut des renseignements concernant
-
 l’importation, l’exportation et le transit des médicaments.
 3 L’institut peut confier aux autorités douanières le soin de retenir des médicaments
 
@@ -1447,26 +1455,12 @@ assumer les tâches qui lui incombent.
 2 Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992
 
 sur la protection des données39.
-Art. 46b
+
+Art. 46b40
 
 Information du public au sujet des autorisations
 
-L’institut publie une liste comportant les données suivantes:
-a.
-
-le nom et l’adresse du titulaire de l’autorisation;
-
-b.
-
-les différents sites de l’établissement;
-
-c.
-
-les activités autorisées;
-
-d.
-
-la durée de validité de l’autorisation.
+Swissmedic publie des listes comportant les informations mentionnées à l’annexe 4.
 
 Chapitre 6
 
@@ -1479,25 +1473,30 @@ Modification des annexes
 1 Le Département fédéral de l’intérieur peut adapter les annexes de la présente
 
 ordonnance à l’évolution des normes internationales ou des connaissances techniques.
+2 Lorsque ces adaptations peuvent constituer des entraves techniques au commerce,
+il procède d’accord avec le Département fédéral de l’économie, de la formation et de
+la recherche41.
 
 38
 39
+40
+41
 
 20
 
 Introduite par le ch. I 2 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
 (RO 2004 4037).
 RS 235.1
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 25 oct. 2017, en vigueur depuis le
+26 nov. 2017 (RO 2017 5935).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 
 Autorisations dans le domaine des médicaments. O
 
-812.212.1
-
-2 Lorsque ces adaptations peuvent constituer des entraves techniques au commerce,
-il procède d’accord avec le Département fédéral de l’économie, de la formation et de
-la recherche40.
-
 Art. 48
+
+812.212.1
 
 Dispositions transitoires
 
@@ -1508,18 +1507,13 @@ vigueur de la présente ordonnance.
 2 L’institut et les autorités cantonales règlent le transfert réciproque des documents
 
 résultant de la nouvelle répartition des compétences.
-3 Les cantons désignent, dans les trois mois suivant l’entrée en vigueur de la pré-
 
-sente ordonnance, les services d’inspection auxquels l’institut peut déléguer des inspections.
-4 Les
-
-services d’inspection peuvent poursuivre leurs activités jusqu’à ce que
+3 Les cantons désignent, dans les trois mois suivant l’entrée en vigueur de la présente ordonnance, les services d’inspection auxquels l’institut peut déléguer des inspections.
+4 Les services d’inspection peuvent poursuivre leurs activités jusqu’à ce que
 l’institut les reconnaisse officiellement.
+5 L’institut peut accorder aux services d’inspection un délai de cinq ans au maximum pour remplir les exigences stipulées aux art. 38 et 39.
 
-5 L’institut peut accorder aux services d’inspection un délai de cinq ans au maxi-
-
-mum pour remplir les exigences stipulées aux art. 38 et 39.
-Art. 48a41
+Art. 48a42
 
 Disposition transitoire pour les transplants standardisés
 
@@ -1527,28 +1521,26 @@ Quiconque a déjà commencé une activité impliquant des transplants standardis
 soumise à autorisation adresse à l’institut une demande d’octroi de l’autorisation
 jusqu’au 31 décembre 2007. L’activité peut être poursuivie jusqu’à ce que l’institut
 rende sa décision.
-Art. 48b42
+Art. 48b43
 
 Disposition transitoire de la modification du 8 septembre 2010
 
 1 La documentation de l’évaluation du risque visée à l’art. 6, al. 4 doit être établie à
 
 partir du 1er janvier 2011 au plus tard.
-2 Les autorisations cantonales de fabrication établies selon l’ancien droit restent
-valables jusqu’à leur échéance, mais au plus tard jusqu’au 1er octobre 2015.
 
+2 Les autorisations cantonales de fabrication établies selon l’ancien droit restent
+
+valables jusqu’à leur échéance, mais au plus tard jusqu’au 1er octobre 2015.
 Art. 49
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-40
-41
 42
+43
 
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 Introduit par le ch. 1 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation,
 en vigueur depuis le 1er juil. 2007 (RO 2007 1961).
 Introduit par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010
@@ -1560,20 +1552,20 @@ Introduit par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2
 
 Substances thérapeutiques
 
-Annexe 143
+Annexe 144
 (art. 4, al. 2, 15, al. 1, let. c)
 
 Règles internationales des Bonnes pratiques de fabrication
 1.
 
-43
 44
 45
 46
-
 47
 
 48
+
+49
 
 22
 
@@ -1581,16 +1573,16 @@ Sont applicables au titre de règles des bonnes pratiques de fabrication (BPF)
 les dispositions suivantes:
 a. Directive 2003/94/CE de la Commission du 8 octobre 2003 établissant
 les principes et lignes directrices de bonnes pratiques de fabrication
-concernant les médicaments à usage humain et les médicaments expérimentaux à usage humain44;
+concernant les médicaments à usage humain et les médicaments expérimentaux à usage humain45;
 b. Directive 91/412/CEE de la Commission, du 23 juillet 1991, établissant
 les principes et lignes directrices de bonnes pratiques de fabrication
-pour les médicaments vétérinaires45;
+pour les médicaments vétérinaires46;
 c. Guide des bonnes pratiques de fabrication pour les médicaments à
 usage humain et les médicaments à usage vétérinaire (EudraLex,
-volume 4)46;
+volume 4)47;
 d. Principes et lignes directrices des bonnes pratiques de fabrication selon
 la Convention du 8 octobre 1970 pour la reconnaissance mutuelle des
-inspections concernant la fabrication des produits pharmaceutiques47.
+inspections concernant la fabrication des produits pharmaceutiques48.
 
 2.
 
@@ -1600,7 +1592,7 @@ inspections concernant la fabrication des produits pharmaceutiques47.
 
 Dispositions particulières pour les aliments médicamenteux pour animaux:
 Directive 90/167/CEE du Conseil, du 26 mars 1990, établissant les conditions de préparation, de mise sur le marché et d’utilisation des aliments
-médicamenteux pour animaux dans la Communauté48.
+médicamenteux pour animaux dans la Communauté49.
 
 Mise à jour par le ch. I 2 de l’O du 18 août 2004 (RO 2004 4037) et le ch. I de l’O du DFI
 du 7 juil. 2006, en vigueur depuis le 1er août 206 (RO 2006 2945).
@@ -1608,7 +1600,7 @@ JO L 262 du 14.10.2003, p. 22.
 JO L 228 du 17.8.1991, p. 70.
 Ce guide peut être obtenu auprès de l’Association suisse de normalisation, Bürglistr. 29,
 8400 Winterthour (www.snv.ch) ou téléchargé à l’adresse:
-http://ec.europa.eu/health/documents/eudralex/vol-4/index_en.htm
+https://ec.europa.eu/health/documents/eudralex/vol-4_en.
 RS 0.812.101. Ces principes et lignes directrices peuvent être obtenus auprès du
 Secrétariat PIC/S, case postale 5695, CH-1211 Genève 11, ou téléchargés à l’adresse:
 www.picscheme.org
@@ -1617,7 +1609,7 @@ JO L 092 du 7.4.1990, p. 42.
 Autorisations dans le domaine des médicaments. O
 
 812.212.1
-Annexe 1a49
+Annexe 1a50
 (art. 6, al. 3)
 
 Règles de bonnes pratiques de fabrication de médicaments en
@@ -1625,7 +1617,7 @@ petites quantités
 Les chapitres 20.1 et 20.2 de la Pharmacopée suisse sont applicables au titre de
 Règles de bonnes pratiques de fabrication de médicaments en petites quantités.
 
-49
+50
 
 Introduite par le ch. II de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 4031).
@@ -1636,7 +1628,7 @@ Introduite par le ch. II de l’O du 8 sept. 2010, en vigueur depuis le 1er oct.
 
 Substances thérapeutiques
 
-Annexe 1b50
+Annexe 1b51
 (art. 6, al. 1)
 
 Evaluation du risque lors de la fabrication des médicaments visés
@@ -1655,53 +1647,82 @@ Critères
 Facteur
 
 1. Mode d’utilisation:
-a. Voie parentérale
-b. Utilisation ophtalmologique en chirurgie ou dans le cas de lésions traumatiques
-c. Inhalation
-d. Voie entérale ou utilisation topique avec des exigences de stérilité
-e. Voie entérale
-f. Utilisation ophtalmologique sur l’œil sans lésion
-g. Utilisation topique
+a.
+
+Voie parentérale
+
+b.
+
+Utilisation ophtalmologique en chirurgie ou dans le cas de lésions
+traumatiques
+4
+
+5
+
+c.
+
+Inhalation
+
+4
+
+d.
+
+Voie entérale ou utilisation topique avec des exigences de stérilité
+
+4
+
+e.
+
+Voie entérale
+
+3
+
+f.
+
+Utilisation ophtalmologique sur l’œil sans lésion
+
+1
+
+g.
+
+Utilisation topique
+
+1
+
 2. Production annuelle: quantité
-a. Médicaments sous forme liquide dans des unités d’emballage usuelles
-ou dans des unités d’application, en litres
+
+51
+
+24
+
+a.
+
+Médicaments sous forme liquide dans des unités d’emballage usuelles ou
+dans des unités d’application, en litres
+5
 1. plus de 2000
+4
 2. 1000 à 2000
+3
 3. 500 à 999
+2
 4. 100 à 499
+1
 5. moins de 100
-b. Médicaments sous forme solide, nombre de pièces
+
+b.
+
+Médicaments sous forme solide, nombre de pièces
 1. plus de 120 000
 2. 60 000 à 120 000
 3. 30 000 à 59 999
-4. 6000 à 29 999
-5. moins de 6000
-
-50
-
-24
 
 Introduite par le ch. II de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 4031).
 
 5
 4
-4
-4
 3
-1
-1
-
-5
-4
-3
-2
-1
-5
-4
-3
-2
-1
 
 Autorisations dans le domaine des médicaments. O
 
@@ -1709,18 +1730,32 @@ Autorisations dans le domaine des médicaments. O
 
 Facteur
 
-c. Médicaments sous forme semi-solide (suppositoires), nombre de pièces
-1. plus de 40 000
-5
-2. 20 000 à 40 000
-4
-3. 10 000 à 19 999
-3
-4. 2000 à 9999
+4.
+5.
+
+6000 à 29 999
+moins de 6000
+
 2
-5. moins de 2000
 1
-d. Médicaments sous forme semi-solide (pommades, crèmes), en grammes
+
+c.
+
+Médicaments sous forme semi-solide (suppositoires), nombre de pièces
+5
+1. plus de 40 000
+4
+2. 20 000 à 40 000
+3
+3. 10 000 à 19 999
+2
+4. 2000 à 9999
+1
+5. moins de 2000
+
+d.
+
+Médicaments sous forme semi-solide (pommades, crèmes), en grammes
 1. plus de 200 000
 5
 2. 100 000 à 200 000
@@ -1731,49 +1766,76 @@ d. Médicaments sous forme semi-solide (pommades, crèmes), en grammes
 2
 5. moins de 10 000
 1
-e. Gouttes oculaires, en litres
+
+e.
+
+Gouttes oculaires, en litres
 1. plus de 200
-5
 2. 100 à 200
-4
 3. 50 à 99
-3
 4. 10 à 49
-2
 5. moins de 10
-1
-3. Risques inhérents au principe actif:
-a. Risque élevé
-b. Risque moyen
-c. Risque faible
 
 5
+4
 3
+2
+1
+
+3. Risques inhérents au principe actif:
+a.
+
+Risque élevé
+
+5
+
+b.
+
+Risque moyen
+
+3
+
+c.
+
+Risque faible
+
 1
 
 Le risque que présente un principe actif doit être évalué au moins en fonction des
-critères suivants: caractère cancérigène, caractère mutagène, toxicité environnementale, risque allergène, spectre thérapeutique, unité de dose, stabilité (lumière, oxygène, température, modification de la valeur du ph) et qualité pharmaceutique (conformité avec la pharmacopée).
+critères suivants: caractère cancérigène, caractère mutagène, toxicité
+environnementale, risque allergène, spectre thérapeutique, unité de dose, stabilité
+(lumière, oxygène, température, modification de la valeur du ph) et qualité
+pharmaceutique (conformité avec la pharmacopée).
 4. Procédés de fabrication:
-a. Fabrication aseptique
-b. Fabrication aseptique avec stérilisation finale
-c. Dissolution et mélange
-d. Dilution
-e. Conditionnement des formes de médicaments non stériles
+a.
+
+Fabrication aseptique
 
 5
+
+b.
+
+Fabrication aseptique avec stérilisation finale
+
 4
+
+c.
+
+Dissolution et mélange
+
 3
+
+d.
+
+Dilution
+
 2
-1
 
-5. Rapport entre les médicaments fabriqués à façon et les médicaments destinés à être remis à la clientèle de l’établissement
-a. Fabrication exclusivement pour une commande à façon
-5
-b. Fabrication principalement pour une commande à façon (rapport
-d’environ 2:1)
-4
-c. Répartition équilibrée (rapport de 1:1)
-3
+e.
+
+Conditionnement des formes de médicaments non stériles
+
+1
 
 25
 
@@ -1783,19 +1845,47 @@ Substances thérapeutiques
 
 Facteur
 
-d. Fabrication principalement destinée à la clientèle de l’établissement
-(rapport d’environ 1:2)
-e. Fabrication exclusivement destinée à la clientèle de l’établissement
+5. Rapport entre les médicaments fabriqués à façon et les médicaments destinés à
+être remis à la clientèle de l’établissement
 
 26
 
+a.
+
+Fabrication exclusivement pour une commande à façon
+
+5
+
+b.
+
+Fabrication principalement pour une commande à façon (rapport
+d’environ 2:1)
+
+4
+
+c.
+
+Répartition équilibrée (rapport de 1:1)
+
+3
+
+d.
+
+Fabrication principalement destinée à la clientèle de l’établissement
+(rapport d’environ 1:2)
+
 2
+
+e.
+
+Fabrication exclusivement destinée à la clientèle de l’établissement
+
 0,2
 
 Autorisations dans le domaine des médicaments. O
 
 812.212.1
-Annexe 251
+Annexe 252
 (art. 9, al. 2)
 
 Règles internationales des bonnes pratiques de distribution
@@ -1804,32 +1894,32 @@ Sont applicables au titre de règles de bonnes pratiques de distribution (BPD) l
 a.
 
 lignes directrices de la Commission européenne du 5 novembre 2013 concernant les bonnes pratiques de distribution en gros des médicaments à usage
-humain52;
+humain53;
 
 b.
 
 dispositions particulières pour les principes actifs: EudraLex, volume 4,
-Part II53;
+Part II54;
 
 c.
 
 dispositions particulières pour les aliments médicamenteux pour animaux:
-directive 90/167/CEE54.
+directive 90/167/CEE55.
 
 2. Disposition transitoire relative à la modification du 10 juin 2015
 La distribution en gros des médicaments peut être effectuée selon l’ancien droit
 jusqu’au 1er janvier 2016.
 
-51
 52
 53
 54
+55
 
 Nouvelle teneur selon le ch. II de l’O du 10 juin 2015, en vigueur depuis le 1er juil. 2015
 (RO 2015 1901).
 Communication de la Commission européenne, JO C 343 du 23.11.2013, p. 1.
 Ce texte n’est disponible qu’en anglais sous le lien suivant:
-http://ec.europa.eu/health/documents/eudralex/vol-4/index_en.htm
+https://ec.europa.eu/health/documents/eudralex/vol-4_en.
 Directive 90/167/CEE du Conseil, du 26 mars 1990, établissant les conditions de préparation, de mise sur le marché et d’utilisation des aliments médicamenteux pour animaux
 dans la Communauté, JO L 92 du 7.4.1990, p. 42.
 
@@ -1844,11 +1934,73 @@ Annexe 3
 
 Appréciation de l’aptitude à donner son sang
 Recommandation du Conseil de l’Europe du 12 octobre 1995 (avec appendices)
-pour la fabrication, l’utilisation et l’assurance de la qualité des composants sanguins55.
+pour la fabrication, l’utilisation et l’assurance de la qualité des composants sanguins56.
 
-55
+56
 
 28
 
 Cette recommandation peut être obtenue auprès du Conseil de l’Europe,
 F-67075 Strasbourg.
+
+Autorisations dans le domaine des médicaments. O
+
+812.212.1
+Annexe 457
+(art. 46b)
+
+Information du public au sujet des autorisations
+Les listes comportent les informations suivantes:
+
+57
+
+a.
+
+le nom et l’adresse du titulaire de l’autorisation;
+
+b.
+
+les différents sites de l’établissement;
+
+c.
+
+les activités autorisées;
+
+d.
+
+la durée de validité de l’autorisation;
+
+e.
+
+la date de la dernière inspection;
+
+f.
+
+la liste des médicaments (principes actifs) non prêts à l’emploi inspectés;
+
+g.
+
+le statut de conformité aux BPF;
+
+h.
+
+le numéro de certificat BPF;
+
+i.
+
+la date de délivrance du certificat BPF;
+
+j.
+
+les éventuels commentaires.
+
+Introduite par le ch. 2 de l’annexe à l’O du 25 oct. 2017, en vigueur depuis le
+26 nov. 2017 (RO 2017 5935).
+
+29
+
+812.212.1
+
+30
+
+Substances thérapeutiques
