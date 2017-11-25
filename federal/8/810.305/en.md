@@ -4,8 +4,8 @@ sr: "810.305"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Verordnung vom 20. September 2013 über klinische Versuche mit Ausnahme klinischer Versuche mit Medizinprodukten (Verordnung über klinische Versuche; KlinV)"
 lang: "en"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20170501/en/pdf-a/fedlex-data-admin-ch-eli-cc-2013-643-20170501-en-pdf-a.pdf"
+version: "2017-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20171126/en/pdf-a/fedlex-data-admin-ch-eli-cc-2013-643-20171126-en-pdf-a.pdf"
 format: "pdf"
 ---
 
