@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.10"
 title: "Règlement relatif à la protection de la personnalité à l'Etat de Genève"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/179415/fr"
+version: "2017-11-29"
+source: "https://www.lexfind.ch/tolv/190249/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31811"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ B 5 05.10
 
 Tableau historique
 du 12 décembre 2012
-(Entrée en vigueur : 1 er avril 2013)
+(Entrée en vigueur : 1er avril 2013)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 2B de la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997;
@@ -26,10 +26,10 @@ vu l'article 21B de la loi cantonale sur les Hautes écoles spécialisées, du 1
 arrête :
 
 Chapitre I Dispositions générales
-Art. 1 Principe
-1 Le Conseil d'Etat veille à la protection de la personnalité de tous ses collaborateurs dans le cadre de leur activité professionnelle.
-2 Il prend les mesures nécessaires à la prévention, à la constatation, à la cessation et à la sanction de toute atteinte à la personnalité d'un collaborateur, en particulier en cas de
-harcèlement sexuel ou psychologique.
+Art. 1 (4) Principe
+1 Le Conseil d'Etat veille à la protection de la personnalité de tous les membres du personnel dans le cadre de leur activité professionnelle.
+2 Il prend les mesures nécessaires à la prévention, à la constatation, à la cessation et à la sanction de toute atteinte à la personnalité d'un membre du personnel, en particulier en cas
+de harcèlement sexuel ou psychologique.
 Art. 2 Champ d'application
 1 Est soumis au présent règlement le personnel engagé au sein d'un des départements de l'administration publique cantonale genevoise, de la chancellerie d'Etat, du secrétariat
 général du Grand Conseil et du pouvoir judiciaire.
@@ -45,28 +45,29 @@ sociale, la jouissance des libertés individuelles ou de la sphère privée.
 2 Est constitutif d'un harcèlement psychologique tout enchaînement de propos ou d'agissements hostiles, répétés fréquemment pendant une période assez longue, par lesquels une ou
 plusieurs personnes tendent à déstabiliser, à isoler, à marginaliser, voire à exclure une ou plusieurs personnes de leur lieu de travail.
 3 Est constitutif d'un harcèlement sexuel tout comportement importun de caractère sexuel ou tout autre comportement fondé sur l'appartenance sexuelle qui porte atteinte à la dignité
-du collaborateur sur son lieu de travail, en particulier le fait de proférer des menaces, de promettre des avantages, d'imposer des contraintes ou d'exercer des pressions de toute nature
-sur un collaborateur en vue d'obtenir de sa part des faveurs de nature sexuelle.
+du membre du personnel sur son lieu de travail, en particulier le fait de proférer des menaces, de promettre des avantages, d'imposer des contraintes ou d'exercer des pressions de
+toute nature sur un membre du personnel en vue d'obtenir de sa part des faveurs de nature sexuelle. (4)
 4 Le harcèlement est une forme aiguë d'atteinte à la personnalité.
 
 Chapitre II Groupe de confiance
 Art. 4 Constitution
 1 Le Conseil d'Etat instaure un groupe de confiance.
-2 Ce groupe est constitué de 5 collaborateurs au minimum, dont les postes équivalent à 5 plein temps, aptes, par leurs compétences et expériences professionnelles, à exercer cette
-fonction, à laquelle ils seront formés spécifiquement.
-3 Après consultation des organisations représentatives du personnel, le Conseil d'Etat désigne le responsable du groupe de confiance.
+2 Ce groupe est constitué de 5 membres au minimum, dont les postes équivalent à 5 plein temps, aptes, par leurs compétences et expériences professionnelles, à exercer cette
+fonction, pour laquelle ils reçoivent une formation spécifique.(4)
+3 Après consultation des organisations représentatives du personnel, le Conseil d'Etat désigne la personne responsable du groupe de confiance. (4)
 Art. 5 Missions
 1 Le groupe de confiance est chargé de la mise en œuvre et de la bonne application du dispositif de protection de la personnalité prévu aux articles 5 à 30.
-2 Il participe à la promotion de la politique de prévention du harcèlement psychologique et sexuel et intervient lors de la séance d'accueil des nouveaux collaborateurs.
+2 Il participe à la promotion de la politique de prévention du harcèlement psychologique et sexuel et intervient lors de la séance d'accueil des nouveaux membres du personnel. (4)
 3 Sa mission principale consiste à traiter les demandes des personnes qui font appel à lui. Il contribue à ce que la hiérarchie fasse cesser les atteintes à la personnalité.
 Art. 6 Organisation
 1 Le groupe de confiance décide de son organisation interne.
 2 Il est établi dans un lieu permettant un accueil confidentiel.
 3 Il est mis au bénéfice d'une supervision régulière par un spécialiste de la protection de la personnalité.
 4 Les ressources humaines et financières nécessaires à son bon fonctionnement lui sont allouées. Il est garant de leur bonne utilisation.
-5 Chaque fin d'année civile, son responsable remet son rapport d'activité à la présidence du Conseil d'Etat.
-Art. 7 (1) Indépendance
-Le groupe de confiance travaille en toute indépendance. Il est rattaché administrativement au département présidentiel.
+5 Chaque fin d'année civile, un rapport d’activité est remis au président ou à la présidente du Conseil d'Etat. (4)
+Art. 7 (4) Indépendance
+Le groupe de confiance travaille en toute indépendance. Il est rattaché fonctionnellement au président ou à la présidente du Conseil d'Etat et administrativement au département
+présidentiel.
 
 Chapitre III Principes
 Art. 8 Confidentialité
@@ -78,21 +79,21 @@ Le groupe de confiance peut suspendre son action, selon les circonstances, en ca
 Art. 10 Accès aux documents
 Le groupe de confiance a accès, à sa demande :
 a) au fichier informatisé du personnel de l'autorité d'engagement;
-b) au dossier personnel des collaborateurs;
+b) au dossier personnel des membres du personnel; (4)
 c) à tous documents utiles à son intervention.
 Art. 11 Protection des parties et des témoins
 1 Les parties et les témoins ne doivent subir aucun préjudice du fait de leur démarche ou de leur déposition, à moins qu'ils n'agissent de manière abusive ou dans l'intention de nuire.
-2 Lorsque la situation l'exige, le groupe de confiance veille à ce que leur protection soit assurée, en préconisant les mesures opportunes. De même, il appartient à l'autorité
-d'engagement de prendre cas échéant toute mesure provisionnelle nécessaire.
+2 Lorsque la situation l'exige, le groupe de confiance veille à ce que leur protection soit assurée, en préconisant les mesures opportunes. En cas de recommandations écrites à l'autorité
+d'engagement, le groupe de confiance en remet une copie à la personne protégée. (4)
+3 Il appartient à l'autorité d'engagement de prendre cas échéant toute mesure provisionnelle nécessaire. (4)
 
 Chapitre IV Démarches informelles
 Art. 12 Appel au groupe de confiance
 Peut s'adresser librement au groupe de confiance :
-a) tout collaborateur qui, dans sa relation de travail avec d'autres personnes, estime rencontrer d'importantes difficultés qui pourraient notamment constituer du harcèlement
-psychologique ou sexuel;
+a) tout membre du personnel qui, dans sa relation de travail avec d'autres personnes, estime rencontrer d'importantes difficultés qui pourraient notamment constituer du
+harcèlement psychologique ou sexuel;(4)
 b) l'autorité d'engagement ou les ressources humaines.
 Art. 13 Entretiens confidentiels et propositions de mesures
-
 1 Avant toute autre démarche, le groupe de confiance reçoit et entend la personne requérante, laquelle peut être accompagnée d'une personne de son choix, l'autorité d'engagement ou
 les ressources humaines qui ont fait appel à lui.
 2 A l'issue d'un ou de plusieurs entretiens avec la personne requérante, le groupe de confiance peut, outre la médiation, lui proposer :
@@ -140,20 +141,31 @@ a) 60 jours après réception de la communication écrite mettant fin à la dém
 b) 90 jours après la cessation des rapports de travail;
 c) 2 ans après la cessation des évènements dont se plaint la personne requérante.
 Art. 21 Classement et dénonciation manifestement abusive
-1 Le groupe de confiance a la faculté de refuser que soit menée une investigation. Dans ce cas, il classe la demande et en informe par écrit le requérant et l'autorité d'engagement, ainsi
-que la personne mise en cause lorsqu'elle a été entendue.
+1 Le groupe de confiance a la faculté de refuser que soit menée une investigation, notamment lorsque l'atteinte à la personnalité alléguée ne revêt pas une certaine gravité. Dans ce
+cas, il classe la demande et en informe par écrit la personne requérante et l'autorité d'engagement, ainsi que la personne mise en cause lorsqu'elle a été entendue.(4)
 2 Dans les 20 jours après réception de l'avis de classement, la personne requérante peut demander à l'autorité d'engagement la confirmation de cet avis par voie de décision sujette à
 recours auprès de la chambre administrative de la Cour de justice.
 3 L'autorité d'engagement conserve la faculté d'ouvrir une procédure disciplinaire à l'encontre de celui qui aura dénoncé une personne sur la base de faits qu'il savait manifestement
 infondés, par pure mauvaise foi ou dans l'intention de nuire.
 4 En cas de décisions visées aux alinéas 2 et 3, l'autorité d'engagement informe le groupe de confiance de leur existence et lui adresse une copie intégrale des décisions à l'issue du
 délai de recours, en mentionnant si ces décisions ont fait ou non l'objet d'un recours.
+Art. 21A(4) Conciliation
+1 Si la demande d'investigation n'est pas classée au sens de l'article 21, alinéa 1, et tant que l'instruction n'est pas terminée au sens de l'article 28, alinéa 1, le groupe de confiance
+peut initier une tentative de conciliation entre les parties, notamment à la demande de l'une d'entre elles.
+2 Lors de la tentative de conciliation, les parties peuvent venir accompagnées d'une personne de leur choix, qui ne peut être directement impliquée dans la procédure.
+3 La tentative de conciliation peut faire l'objet de plusieurs séances.
+4 L'article 25 est applicable en cas d'absence d'une partie lors d'une séance de conciliation.
+5 Lorsque la tentative de conciliation aboutit, le groupe de confiance consigne l'accord dans un procès-verbal, qui est soumis à la signature des parties. L'accord vaut retrait
+inconditionnel de la demande d'investigation. Chaque partie reçoit une copie du procès-verbal.
+6 Lorsque la conciliation n'aboutit pas, son échec est consigné au procès‑verbal et la procédure d'investigation est reprise.
+7 Les déclarations des parties dans le cadre de la conciliation sont confidentielles.
 Art. 22 Enquête préliminaire
 1 Avant d'ouvrir l'investigation, le groupe de confiance peut procéder à une enquête préliminaire du cas. Il procède conformément aux articles 23 à 26 et entend les parties, ainsi que les
 témoins qu'il juge utiles.
 2 Si, sur la base de cette enquête préliminaire, le groupe de confiance conclut que les conditions d'une atteinte à la personnalité d'une certaine gravité ne sont manifestement pas
 réalisées, il classe l'affaire sans suite et en informe par écrit les parties et l'autorité d'engagement. L'article 21 est applicable pour le surplus.
 3 Faute de classement, le groupe de confiance notifie aux parties et à l'autorité d'engagement l'ouverture de l'investigation et poursuit l'instruction.
+
 Art. 23 Notification de la demande d'ouverture d'investigation
 1 Le groupe de confiance notifie à toute personne mise en cause et à l'autorité d'engagement une copie de la demande et des éventuelles pièces annexées.
 2 Dans un délai de 20 jours dès réception de la demande, toute personne mise en cause peut faire parvenir au groupe de confiance une réponse écrite à la demande et d'éventuelles
@@ -175,7 +187,6 @@ Art. 26 Instruction
 Art. 27 Renonciation à la demande
 1 Avant la fin de l'instruction au sens de l'article 28, alinéa 1, la personne plaignante peut déclarer par écrit au groupe de confiance qu'elle renonce à sa demande. Cette renonciation est
 inconditionnelle.
-
 2 Selon la gravité des faits établis au moment de la renonciation, le groupe de confiance met un terme ou non à l'investigation et en informe les parties et l'autorité d'engagement par
 écrit.
 Art. 28 Fin de l'instruction et consultation du dossier
@@ -189,12 +200,12 @@ Art. 29 Détermination des parties et rapport
 2 Dans les 30 jours qui suivent la réception des déterminations des parties, le groupe de confiance établit un rapport contenant l'exposé des faits, donne son appréciation sur l'existence
 ou non d'une atteinte à la personnalité et indique l'identité de l’auteur identifié. Sont annexées au rapport les déterminations des parties.
 3 Le groupe de confiance notifie le rapport aux parties et à l'autorité d'engagement. Le rapport d'investigation établi suite à une demande de l'autorité d'engagement est également notifié
-à tout collaborateur reconnu victime d'une atteinte à sa personnalité, ce qui lui confère la qualité de partie au sens de l'article 30.
+à tout membre du personnel reconnu victime d'une atteinte à sa personnalité, ce qui lui confère la qualité de partie au sens de l'article 30.(4)
 
 Chapitre VI Décision de l'autorité d'engagement
 Art. 30 Décision de l'autorité d'engagement
-1 Dès réception du rapport définitif, l'autorité d'engagement dispose d'un délai de 15 jours pour notifier aux parties une décision motivée, par laquelle elle constate l'existence ou non
-d'une atteinte à la personnalité et son auteur.
+1 Dès réception du rapport définitif, l'autorité d'engagement dispose d'un délai de 60 jours pour entendre les parties et leur notifier une décision motivée, par laquelle elle constate
+l'existence ou non d'une atteinte à la personnalité et son auteur. (4)
 2 Sa décision peut être contestée auprès de la chambre administrative de la Cour de justice.
 3 Vis-à-vis de l’auteur d'un harcèlement ou d'une atteinte à la personnalité, l'autorité d'engagement peut prendre – ou proposer à l'autorité compétente – toute mesure disciplinaire utile.
 4 Le fait qu'une ou des sanctions ont été prises à la suite des faits dénoncés est porté à la connaissance de la personne plaignante.
@@ -234,12 +245,16 @@ Entrée en vigueur
 25.06.2014
 20.01.2016
 22.02.2017
+22.11.2017
 
 02.07.2014
 27.01.2016
 01.03.2017
+29.11.2017
 
 Modifications :
 1. n.t. : 7
 2. n.t. : 2°cons.
 3. a. : 4°cons., 5°cons.
+4. n. : 11/3, 21A;
+n.t. : 1, 3/3, 4/2, 4/3, 5/2, 6/5, 7, 10/b, 11/2, 12/a, 21/1, 29/3, 30/1
