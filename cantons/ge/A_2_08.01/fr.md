@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/179989/fr"
+version: "2017-11-29"
+source: "https://www.lexfind.ch/tolv/179990/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -346,8 +346,8 @@ Appel à candidatures
 
 1 La chancellerie d’Etat fait paraître durant l'année qui précède l'échéance du mandat électif du préposé cantonal et du préposé adjoint un appel à candidatures en vue de repourvoir
 ces postes. Le délai de postulation est au moins d'un mois.(10)
-2 L'appel à candidatures est diffusé simultanément dans le bulletin des places vacantes de l'Etat de Genève, dans la Feuille d'avis officielle et dans la presse. La chancellerie d’Etat
-peut prolonger ou renouveler l'appel à candidatures par toute voie utile si aucune candidature ne répondant aux exigences légales ne lui parvient dans le délai prescrit.
+2 L'appel à candidatures est diffusé simultanément dans le bulletin des places vacantes de l'Etat de Genève et dans la Feuille d'avis officielle. La chancellerie d’Etat peut prolonger ou
+renouveler l'appel à candidatures par toute voie utile si aucune candidature ne répondant aux exigences légales ne lui parvient dans le délai prescrit.(17)
 3 Les titulaires des postes en fonction sont en parallèle interpellés formellement par écrit par le Conseil d'Etat sur leur souhait d'être candidat ou non à leur réélection et invités à postuler
 formellement à ces fins dans le même délai que celui prévu par l'appel à candidatures et selon les mêmes modalités.
 Comité de sélection
@@ -355,21 +355,21 @@ Comité de sélection
 4 Avant l'échéance du délai de postulation, le Conseil d'Etat désigne un comité de sélection ad hoc composé de 4 personnes, dont 2 nommées sur proposition du bureau du Grand
 Conseil.
 5 La chancellerie d’Etat procède à une première sélection des dossiers et soumet l'intégralité de ceux-ci ainsi que ses propositions d'auditions au comité de sélection.
-6 Le comité de sélection délibère sur les candidats à auditionner et délègue 2 de ses membres pour les auditions. Il peut procéder à plusieurs auditions successives et solliciter des
-candidats tout éclaircissement complémentaire ainsi que la production de toute pièce utile.
+6 Le comité de sélection procède aux auditions qu'il estime nécessaires. Il peut solliciter des candidats tout éclaircissement complémentaire ainsi que la production de toute pièce
+utile.(17)
 7 A l'issue des auditions, le comité de sélection dresse un tableau récapitulatif de l'ensemble des candidatures répondant aux exigences légales et parvenues dans les délais; après en
 avoir délibéré, il dresse une liste des dossiers pour lesquels une audition a eu lieu, puis procède pour chaque poste à un classement des candidatures en lice en indiquant les critères
 pertinents retenus par le comité de sélection. En cas de divergence, le comité de sélection vote. Le classement est arrêté à la majorité.
-8 Sur la base du classement opéré en application de l'alinéa 7, le comité de sélection écrit au moins 6 mois avant l'échéance au Conseil d'Etat en lui recommandant une candidature
-pour chacun des 2 postes au concours et en lui fournissant le tableau récapitulatif des candidatures retenues pour le classement final ainsi que leurs dossiers.
+8 Sur la base du classement opéré en application de l'alinéa 7, le comité de sélection propose au Conseil d'Etat une candidature pour chacun des 2 postes au concours, en lui
+fournissant le tableau récapitulatif des candidatures retenues pour le classement final ainsi que leurs dossiers.(17)
 Proposition de candidats au Grand Conseil
 
 9 Le Conseil d'Etat arrête, après en avoir délibéré, son choix quant aux personnes à proposer au Grand Conseil pour l'élection aux postes de préposé cantonal et de préposé adjoint en
 retenant une seule candidature pour chacun des postes.(10)
-10 Il communique sa proposition à la présidence du Grand Conseil au moins 5 mois avant l'échéance du mandat à repourvoir.
-11 Le Grand Conseil procède à l'élection du préposé cantonal et du préposé adjoint au moins 3 mois avant l'échéance du mandat à repourvoir. (10)
-12 L'absence d'élection dans le délai prescrit à l'alinéa 11 pour l'un ou l'autre poste à repourvoir n'a pas pour effet de prolonger d'office la fin du mandat électif correspondant en cours
-ni de retarder d'autant le début du nouveau.
+10 Il communique sa proposition à la présidence du Grand Conseil dans un délai suffisant afin de permettre l'élection du préposé cantonal et du préposé adjoint au moins 3 mois avant
+l'échéance du mandat à repourvoir.(17)
+11 L'absence d'élection dans le délai prescrit à l'alinéa 10 pour l'un ou l'autre poste à repourvoir n'a pas pour effet de prolonger d'office la fin du mandat électif correspondant en cours
+ni de retarder d'autant le début du nouveau.(17)
 Art. 23 Compétences du préposé cantonal (art. 56 de la loi)
 Renseignement au public
 
@@ -402,8 +402,8 @@ b) lorsque la requête implique un traitement informatique, des recherches ou de
 c) la remise de copies de documents par voie électronique demeure gratuite, sous réserve de la lettre b du présent alinéa;
 d) la remise d'une copie ou d'un tirage d'un document se prêtant à une commercialisation intervient au prix du marché, moyennant accord préalable portant sur le prix convenu
 entre le requérant et l'institution, à défaut d’un tarif spécifique prévu par règlement du Conseil d’Etat pour l'institution ou la prestation concernée.
-e) sont réservés les tarifs de prestations particulières prévus par des règlements spécifiques.
 
+e) sont réservés les tarifs de prestations particulières prévus par des règlements spécifiques.
 Accès aux données personnelles concernant le requérant (art. 44 de la loi)
 
 2 La communication de données personnelles à la personne concernée est gratuite, sauf lorsque la requête implique un traitement informatique, des recherches ou des opérations dont
@@ -487,8 +487,10 @@ données personnelles
 15.02.2017
 
 22.02.2017
+22.11.2017
 
 01.03.2017
+29.11.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
@@ -509,3 +511,5 @@ Modifications :
 n.t. : 13, 21/3;
 a. : 9°cons., 3/3, 3/4 ( d. : 3/5 >> 3/3)
 16. a. : 9°cons.
+17. n.t. : 22A/2, 22A/6, 22A/8, 22A/10, 22A/11;
+a. : 22A/11 ( d. : 22A/12 >> 22A/11)
