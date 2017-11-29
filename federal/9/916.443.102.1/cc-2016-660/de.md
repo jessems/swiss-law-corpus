@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Verordnung des BLV vom 21. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2017-11-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171111/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171111-de-pdf-a.pdf"
+version: "2017-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 21. November 2016 (Stand am 11. November 2017)
+vom 21. November 2016 (Stand am 30. November 2017)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -314,14 +314,14 @@ Die betroffenen Mitgliedstaaten der EU sowie die dort festgelegten Schutzzonen,
 Überwachungszonen und weiteren Restriktionsgebiete sind in folgendem Durchführungsbeschluss festgelegt:
 EU-Grunderlass
 
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
-mit Publikationsdaten
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 Durchführungsbeschluss Durchführungsbeschluss (EU) 2017/247 der Kommission vom
 (EU) 2017/247
 9. Februar 2017 betreffend Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert durch
-Durchführungsbeschluss (EU) 2017/2000, ABl. L 289 vom
-8.11.2017, S. 9.
+Durchführungsbeschluss (EU) 2017/2175, ABl. L 306 vom
+22.11.2017, S. 31.
 
 Der Durchführungsbeschluss (EU) 2017/247 listet im Anhang die Schutzzonen,
 Überwachungszonen und weiteren Restriktionsgebiete folgendermassen auf:
@@ -339,8 +339,8 @@ Weitere Restriktionsgebiete.
 
 18
 
-Fassung gemäss Ziff. I der V des BLV vom 9. Nov. 2017, in Kraft seit 11. Nov. 2017
-(AS 2017 5885).
+Fassung gemäss Ziff. I der V des BLV vom 28. Nov. 2017, in Kraft seit 30. Nov. 2017
+(AS 2017 6509).
 
 5
 
