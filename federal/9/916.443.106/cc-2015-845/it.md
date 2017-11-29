@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2017-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171019/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171019-it-pdf-a.pdf"
+version: "2017-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 19 ottobre 2017)
+del 18 novembre 2015 (Stato 30 novembre 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -39,6 +39,7 @@ Ulteriori garanzie sanitarie
 1 Per l’importazione devono essere fornite le seguenti garanzie sanitarie supplemen-
 
 tari:
+
 a.
 
 per gli animali della specie bovina, una garanzia attestante che gli animali
@@ -189,8 +190,8 @@ Produzione agricola
 Allegato 15
 (art. 1)
 
-Atti normativi determinanti dell’UE sulle condizioni di
-importazione e transito armonizzate
+Atti normativi determinanti dell’UE sulle condizioni
+di importazione e transito armonizzate
 Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
@@ -246,9 +247,9 @@ Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992, che stabilisce
 norme sanitarie per gli scambi e le importazioni nella Comunità di
 animali, sperma, ovuli e embrioni non soggetti, per quanto riguarda le
 condizioni di polizia sanitaria, alle normative comunitarie specifiche
-di cui all’allegato A, sezione I, della direttiva 90/425/CEE, GU L 268
+di cui all'allegato A, sezione I, della direttiva 90/425/CEE, GU L 268
 del 14.9.1992, pag. 54; modificata da ultimo dal regolamento di
-esecuzione (UE) n. 846/2014, GU L 232 del 5.8.2014, pag. 5.
+esecuzione (UE) 2017/2174, GU L 306 del 22.11.2017, pag. 28.
 
 5
 
@@ -259,7 +260,8 @@ nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2
 107), del 30 gen. 2017 (RU 2017 471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017
 (RU 2017 1679), del 29 mag. 2017 (RU 2017 3265), del 30 mag. 2017 (RU 2017 3269),
 del 27 giu. 2017 (RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969), del 16 ago. 2017
-(RU 2017 4039) e del 17 ott. 2017, in vigore dal 19 ott. 2017 (RU 2017 5247).
+(RU 2017 4039), del 17 ott. 2017 (RU 2017 5247) e del 28 nov. 2017, in vigore dal 30
+nov. 2017 (RU 2017 6511).
 
 4
 
@@ -992,6 +994,28 @@ dell’8.4.2017, pag. 31; modificata da ultimo dalla decisione di esecuzione (UE
 
 Produzione agricola
 
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
+85. Decisione di
+esecuzione (UE)
+2017/2181
+
+Decisione di esecuzione (UE) 2017/2181 della Commissione, del
+21 novembre 2017, che modifica la decisione di esecuzione (UE)
+2016/1918 relativa a talune misure di salvaguardia per la malattia
+del dimagrimento cronico, versione della GU L 307 del 23.11.2017,
+pag. 58.
+
+14
+
+Importazione, transito ed esportazione di animali
+e prodotti animali nel traffico con Paesi terzi. O del DFI
+
+916.443.106
+
 Allegato 26
 (art. 2 cpv. 2)
 
@@ -1017,8 +1041,6 @@ soltanto se rispondono ai requisiti definiti nell’articolo 1 della decisione
 
 8
 
-14
-
 Aggiornato dai n. I delle O dell’USAV dell’11 lug. 2016 (RU 2016 2557) e del 13 ott.
 2016, in vigore dal 15 ott. 2016 (RU 2016 3441).
 Decisione 2004/558/CE della Commissione, del 15 luglio 2004, che stabilisce le modalità
@@ -1032,10 +1054,11 @@ criteri relativi alle informazioni da fornire su tale malattia, GU L 59 del 4.3.
 modificata da ultimo dalla decisione di esecuzione (UE) 2016/1782, GU L 272 del
 7.10.2016, pag. 90.
 
-Importazione, transito ed esportazione di animali
-e prodotti animali nel traffico con Paesi terzi. O del DFI
+15
 
 916.443.106
+
+Produzione agricola
 
 Allegato 39
 (art. 3)
@@ -1048,6 +1071,8 @@ per i quali è indispensabile uno dei seguenti documenti di accompagnamento:
 
 9
 10
+
+16
 
 1.
 
@@ -1099,27 +1124,25 @@ per quanto riguarda taluni campioni e articoli non sottoposti a controlli veteri
 frontiera, GU L 54 del 26.2.2011, pag. 1, modificato da ultimo dal regolamento (UE)
 n. 2017/786, GU L 119 del 9.5.2017, pag. 1.
 
-15
+Importazione, transito ed esportazione di animali
+e prodotti animali nel traffico con Paesi terzi. O del DFI
 
 916.443.106
-
-Produzione agricola
 
 per mangimi, fertilizzanti organici o ammendanti secondo lʼallegato XV
 capoverso 16 del regolamento (UE) n. 142/2011.
 8.
-
-16
 
 Certificato per la spedizione o il transito di corna e prodotti a base di corna,
 esclusa la farina di corna, e zoccoli e prodotti a base di zoccoli, esclusa la
 farina di zoccoli, destinati alla produzione di fertilizzanti organici o ammendanti secondo lʼallegato XV capoverso 18 del regolamento (CE)
 n. 142/2011.
 
+17
+
 916.443.106
 
-Importazione, transito ed esportazione di animali
-e prodotti animali nel traffico con Paesi terzi. O del DFI
+Produzione agricola
 
 Allegato 411
 (art. 5)
@@ -1201,16 +1224,28 @@ Tutti
 1702.1900
 11. ex 1901
 
-12. ex 1902
-
-11
-
 Estratti di malto; preparazioni alimentari
 di farine, semole, semolini, amidi, fecole
 o estratti di malto
+
+12. ex 1902
+
 Paste alimentari come spaghetti,
 maccheroni, tagliatelle, lasagne, gnocchi,
 ravioli o cannelloni; cuscus
+
+13. ex 1905 90
+
+Pane e altri prodotti di panetteria comuni,
+torte, biscotti e altri prodotti di panetteria;
+ostie, capsule vuote dei tipi adoperati per
+medicamenti, ostie per sigilli, paste in
+sfoglie essiccate di farina, di amido o di
+fecola e prodotti simili
+
+11
+
+18
 
 Tutti
 Tutti
@@ -1225,15 +1260,17 @@ base di carne, latte o prodotti a base di latte
 Soltanto preparazioni
 contenenti carne, prodotti a
 base di carne, latte o prodotti a base di latte
+Soltanto preparazioni
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
 
 Nuovo testo giusta il n. I dell’O dell’USAV del 9 mag. 2017, in vigore dal 1° giu. 2017
 (RU 2017 3215).
 
-17
+Importazione, transito ed esportazione di animali
+e prodotti animali nel traffico con Paesi terzi. O del DFI
 
 916.443.106
-
-Produzione agricola
 
 Voce di tariffa
 
@@ -1241,23 +1278,12 @@ Designazione
 
 Campo di applicazione
 
-13. ex 1905 90
+14. ex 2004,
+ex 2005
 
-Pane e altri prodotti di panetteria comuni,
-torte, biscotti e altri prodotti di panetteria;
-ostie, capsule vuote dei tipi adoperati per
-medicamenti, ostie per sigilli, paste in
-sfoglie essiccate di farina, di amido o di
-fecola e prodotti simili
 Ortaggi, preparati o conservati, ma non
 nell’aceto o nell’acido acetico
 
-Soltanto preparazioni
-contenenti carne, prodotti a
-base di carne, latte o prodotti a base di latte
-
-14. ex 2004,
-ex 2005
 15. ex 2103
 
 Preparazioni per salse e salse preparate;
@@ -1271,6 +1297,22 @@ preparazioni alimentari composte
 omogeneizzate
 Gelati
 
+Soltanto preparazioni
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
+Soltanto preparazioni
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
+Soltanto preparazioni
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
+Soltanto preparazioni
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
+Soltanto preparazioni
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
+
 17. ex 2105
 
 18. ex 2106
@@ -1278,27 +1320,8 @@ Gelati
 Preparazioni alimentari non nominate né
 comprese altrove
 
-Soltanto preparazioni
-contenenti carne, prodotti a
-base di carne, latte o prodotti a base di latte
-Soltanto preparazioni
-contenenti carne, prodotti a
-base di carne, latte o prodotti a base di latte
-Soltanto preparazioni
-contenenti carne, prodotti a
-base di carne, latte o prodotti a base di latte
-Soltanto preparazioni
-contenenti carne, prodotti a
-base di carne, latte o prodotti a base di latte
-Soltanto preparazioni
-contenenti carne, prodotti a
-base di carne, latte o prodotti a base di latte
-
 II. Possono essere importate o fatte transitare senza restrizioni le seguenti derrate
 alimentari:
-
-18
-
 a.
 
 estratti e concentrati di carne;
@@ -1326,13 +1349,15 @@ di latte, e
 – sono composti per meno della metà da ovoprodotti o prodotti della
 pesca.
 
-916.443.106
-
-Importazione, transito ed esportazione di animali
-e prodotti animali nel traffico con Paesi terzi. O del DFI
-
 III. I seguenti prodotti animali possono essere importati o fatti transitare solo nei
 quantitativi indicati di seguito:
+
+19
+
+916.443.106
+
+Produzione agricola
+
 Prodotto
 
 Provenienza
@@ -1391,16 +1416,17 @@ Groenlandia
 Al massimo 10 kg per
 persona
 
+20
+
 Altri Paesi terzi
 
 Isole Faeröer
 Altri Paesi terzi
 
-19
+Importazione, transito ed esportazione di animali
+e prodotti animali nel traffico con Paesi terzi. O del DFI
 
 916.443.106
-
-Produzione agricola
 
 Allegato 5
 (art. 7)
@@ -1417,12 +1443,11 @@ di igiene per gli alimenti di origine animale, GU L 139 del 30.4.2004,
 pag. 55; modificato da ultimo dal regolamento (UE) n. 1137/2014,
 GU L 307 del 28.10.2014, pag. 28.
 
-20
-
-Importazione, transito ed esportazione di animali
-e prodotti animali nel traffico con Paesi terzi. O del DFI
+21
 
 916.443.106
+
+Produzione agricola
 
 Allegato 6
 (art. 8)
@@ -1473,11 +1498,12 @@ aggiungendo la firma e il timbro della persona che rilascia il certificato.
 
 I certificati sanitari devono essere rilasciati prima che la partita cui si riferiscono esca dal controllo dell’autorità competente del Paese di spedizione.
 
-21
+22
+
+Importazione, transito ed esportazione di animali
+e prodotti animali nel traffico con Paesi terzi. O del DFI
 
 916.443.106
-
-Produzione agricola
 
 Allegato 7
 (art. 9)
@@ -1506,12 +1532,11 @@ e. di attrezzature adeguate che consentano scambi rapidi di informazioni
 mediante TRACES; e
 f. di prodotti, attrezzature e impianti di pulizia e disinfezione.
 
-22
-
-Importazione, transito ed esportazione di animali
-e prodotti animali nel traffico con Paesi terzi. O del DFI
+23
 
 916.443.106
+
+Produzione agricola
 
 Allegato 8
 (art. 10)
@@ -1558,15 +1583,17 @@ livello di igiene adeguato ed evitare ogni contaminazione incrociata.
 
 I locali in cui i prodotti animali vengono scaricati, esaminati o immagazzinati devono essere sufficientemente ampi e disporre di:
 
-23
+24
 
-916.443.106
+Importazione, transito ed esportazione di animali
+e prodotti animali nel traffico con Paesi terzi. O del DFI
+
 a.
 b.
 c.
 d.
 
-Produzione agricola
+916.443.106
 
 superfici murali con rifiniture lisce e lavabili, nonché pavimenti facili
 da pulire e disinfettare e un sistema di drenaggio adeguato;
@@ -1611,15 +1638,12 @@ g. i servizi di un laboratorio che sia in grado di esaminare i campioni prelevat
 h. locali e refrigeratori per immagazzinare i campioni di partite prelevati e
 i prodotti animali non rilasciati dal veterinario di frontiera competente;
 i. celle frigorifere e attrezzature in cui le derrate alimentari e gli altri prodotti animali sono conservati separatamente e mantenuti alla temperatura richiesta per ogni categoria di prodotto;
-
-24
-
-Importazione, transito ed esportazione di animali
-e prodotti animali nel traffico con Paesi terzi. O del DFI
+25
 
 916.443.106
-
 j.
+
+Produzione agricola
 
 attrezzature adeguate che consentano scambi rapidi di informazioni
 mediante TRACES;
@@ -1633,12 +1657,6 @@ controllo della temperatura in attesa del loro invio al laboratorio, nonché con
 
 12
 
-RS 916.441.22
-
-25
-
-916.443.106
-
 26
 
-Produzione agricola
+RS 916.441.22

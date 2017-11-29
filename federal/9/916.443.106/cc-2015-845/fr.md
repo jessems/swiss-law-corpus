@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2017-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171019/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171019-fr-pdf-a.pdf"
+version: "2017-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 19 octobre 2017)
+du 18 novembre 2015 (Etat le 30 novembre 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -256,7 +256,7 @@ d’embryons non soumis, en ce qui concerne les conditions de police
 sanitaire, aux réglementations communautaires spécifiques visées à
 l’annexe A section I de la directive 90/425/CEE, JO L 268 du
 14.9.1992, p. 54; modifiée en dernier lieu par le règlement d’exécution
-(UE) 846/2014, JO L 232 du 5.8.2014, p. 5
+(UE) 2017/2174, JO L 306 du 22.11.2017, p. 28.
 
 5
 
@@ -267,8 +267,8 @@ du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
 (RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703),
 du 24 mars 2017 (RO 2017 1679), du 29 mai 2017 (RO 2017 3265), du 30 mai 2017
 (RO 2017 3269), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du
-16 août 2017 (RO 2017 4039) et du 17 oct. 2017, en vigueur depuis le 19 oct. 2017
-(RO 2017 5247).
+16 août 2017 (RO 2017 4039) et du 17 oct. 2017 (RO 2017 5247) et du 28 nov. 2017, en
+vigueur depuis le 30 nov. 2017 (RO 2017 6511).
 
 4
 
@@ -1051,6 +1051,15 @@ virus de la fièvre aphteuse dans l’Union à partir de l’Algérie, JO L 97
 du 8.4.2017, p. 31; modifiée en dernier lieu par la décision
 d’exécution (UE) 2017/887, JO L 135 du 24.5.2017, p. 25.
 
+85. Décision
+d’exécution (UE)
+2017/2181
+
+Décision d’exécution (UE) 2017/2181 de la Commission du
+21 novembre 2017 modifiant la décision d'exécution (UE) 2016/1918
+relative à certaines mesures de sauvegarde concernant la maladie du
+dépérissement chronique, version du JO L 307 du 23.11.2017, p. 58.
+
 14
 
 Echanges d’importation, de transit et d’exportation d’animaux
@@ -1224,11 +1233,6 @@ Viandes et abats comestibles
 0401–0406
 0504
 
-Tous, sauf les cuisses
-de grenouilles
-Tous
-Tous
-
 4.
 
 1501
@@ -1257,24 +1261,23 @@ Lait et produits de la laiterie
 Boyaux, vessies et estomacs d’animaux,
 sauf de poissons
 Graisses de porc (y compris le saindoux) et
-Tous
 graisses de volailles
-Tous
 Graisses des animaux des espèces bovine,
 ovine ou caprine
-Stéarine solaire, huile de saindoux, oléo-stéarine, Tous
+Stéarine solaire, huile de saindoux, oléo-stéarine,
 oléo-margarine et huile de suif
 Autres graisses et huiles animales et
-Tous
 leurs fractions
 Saucisses, saucissons et produits similaires,
-Tous
 de viande, d’abats ou de sang; préparations
 alimentaires à base de ces produits
-Tous
 Autres préparations et conserves de viande,
 d’abats ou de sang
 Lactose et sirop de lactose
+
+Tous, sauf les cuisses
+de grenouilles
+Tous
 Tous
 
 10. 1702.1100
@@ -1294,6 +1297,13 @@ Pâtes alimentaires, telles que spaghetti,
 macaroni, nouilles, lasagnes, gnocchi,
 ravioli ou cannelloni; couscous
 
+Tous
+Tous
+Tous
+Tous
+Tous
+Tous
+Tous
 Uniquement les préparations contenant de la
 viande, des produits à
 base de viande, du lait
@@ -1454,15 +1464,15 @@ sous le ch. I, let. b, et sous-produits
 animaux destinés à l’alimentation
 des animaux de compagnie.
 
+Iles Féroé, Groenland
+autres pays tiers
+
 20
 
 autres pays tiers
 
 Iles Féroé
 tous les pays tiers
-
-Iles Féroé, Groenland
-autres pays tiers
 
 Iles Féroé, Groenland
 

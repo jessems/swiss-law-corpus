@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2017-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171019/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171019-de-pdf-a.pdf"
+version: "2017-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 19. Oktober 2017)
+vom 18. November 2015 (Stand am 30. November 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -39,6 +39,7 @@ Zusätzliche Gesundheitsgarantien
 1 Für die Einfuhr sind die folgenden zusätzlichen Gesundheitsgarantien zu erbrin-
 
 gen:
+
 a.
 
 für Tiere der Rindergattung: eine Garantie, dass die Tiere frei von Infektiöser boviner Rhinotracheitis und Infektiöser pustulöser Vulvovaginitis
@@ -247,8 +248,8 @@ Eizellen und Embryonen in der Gemeinschaft sowie für ihre Einfuhr
 in die Gemeinschaft, soweit sie diesbezüglich nicht den spezifischen
 Gemeinschaftsregelungen nach Anhang A Abschnitt I der Richtlinie
 90/425/EWG unterliegen, ABl. L 268 vom 14.9.1992, S. 54; zuletzt
-geändert durch Durchführungsverordnung (EU) Nr. 846/2014,
-ABl. L 232 vom 5.8.2014, S. 5.
+geändert durch Durchführungsverordnung (EU) 2017/2174,
+ABl. L 306 vom 22.11.2017, S. 28.
 
 5
 
@@ -259,8 +260,8 @@ vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697), vom 4. Jan. 2
 (AS 2017 107), vom 30. Jan. 2017 (AS 2017 471), vom 9. März 2017 (AS 2017 703),
 vom 24. März 2017 (AS 2017 1679), vom 29. Mai 2017 (AS 2017 3265), vom
 30. Mai 2017 (AS 2017 3269), vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017
-(AS 2017 3969), vom 16. Aug. 2017 (AS 2017 4039) und vom 17. Okt. 2017, in Kraft
-seit 19. Okt. 2017 (AS 2017 5247).
+(AS 2017 3969), vom 16. Aug. 2017 (AS 2017 4039), vom 17. Okt. 2017
+(AS 2017 5247) und vom 28. Nov. 2017, in Kraft seit 30. Nov. 2017 (AS 2017 6511).
 
 4
 
@@ -717,8 +718,8 @@ ABl. L 203 vom 4.8.2017, S. 4.
 Entscheidung 2008/866/EG der Kommission vom 12. November 2008
 über Sofortmassnahmen zur Aussetzung der Einfuhr bestimmter
 Muscheln für den menschlichen Verzehr aus Peru, ABl. L 307 vom
-18.11.2008, S. 9; zuletzt geändert durch Durchführungsbeschluss
-(EU) 2015/2022, ABl. L 295 vom 12.11.2015, S. 45.
+18.11.2008, S. 9; zuletzt geändert durch Durchführungsbeschluss (EU)
+2015/2022, ABl. L 295 vom 12.11.2015, S. 45.
 
 51. Entscheidung
 2008/946/EG
@@ -745,8 +746,8 @@ Nr. 1252/2008
 Verordnung (EG) Nr. 1252/2008 der Kommission vom 12. Dezember
 2008 zur Abweichung von der Verordnung (EG) Nr. 1251/2008 und
 zur Aussetzung der Einfuhr von Sendungen bestimmter Tiere in
-Aquakultur aus Malaysia in die Gemeinschaft, Fassung gemäss
-ABl. L 337 vom 16.12.2008, S. 76.
+Aquakultur aus Malaysia in die Gemeinschaft, Fassung gemäss ABl. L
+337 vom 16.12.2008, S. 76.
 
 54. Verordnung (EG)
 Nr. 119/2009
@@ -785,8 +786,8 @@ Publikationsdaten
 56. Richtlinie
 2009/156/EG
 
-Richtlinie 2009/156/EG des Rates vom 30. November 2009 zur Festlegung der tierseuchenrechtlichen Vorschriften für das Verbringen
-von Equiden und für ihre Einfuhr aus Drittländern, ABl. L 192 vom
+Richtlinie 2009/156/EG des Rates vom 30. November 2009 zur Festlegung der tierseuchenrechtlichen Vorschriften für das Verbringen von
+Equiden und für ihre Einfuhr aus Drittländern, ABl. L 192 vom
 23.7.2010, S. 1; zuletzt geändert durch Durchführungsbeschluss (EU)
 2016/1840, ABl. L 280 vom 18.10.2016, S. 33.
 
@@ -845,8 +846,8 @@ die Einfuhr von Samen, Eizellen und Embryonen von Equiden in die
 Union bezüglich der Listen der Besamungsstationen, Samendepots,
 Embryo-Entnahmeeinheiten und Embryo-Erzeugungseinheiten sowie
 bezüglich der Bescheinigungsanforderungen, ABl. L 228 vom
-31.8.2010, S. 52; zuletzt geändert durch Durchführungsbeschluss
-(EU) 2015/261, ABl. L 52 vom 24.2.2015, S. 1.
+31.8.2010, S. 52; zuletzt geändert durch Durchführungsbeschluss (EU)
+2015/261, ABl. L 52 vom 24.2.2015, S. 1.
 
 63. Beschluss
 2010/472/EU
@@ -916,8 +917,9 @@ Nr. 139/2013
 
 Durchführungsverordnung (EU) Nr. 139/2013 der Kommission vom
 7. Januar 2013 zur Festlegung der Veterinärbedingungen für die
-Einfuhr bestimmter Vogelarten in die Union sowie der dafür geltenden Quarantänebedingungen, Fassung gemäss ABl. L 47 vom
-20.2.2013, S. 1.
+Einfuhr bestimmter Vogelarten in die Union sowie der dafür geltenden
+Quarantänebedingungen, Fassung gemäss ABl. L 47 vom 20.2.2013,
+S. 1.
 
 70. Durchführungsverordnung (EU)
 Nr. 577/2013
@@ -993,8 +995,8 @@ Neuseeland in die Union sowie zur Aufhebung der Entscheidung
 Durchführungsverordnung (EU) 2016/6 der Kommission vom
 5. Januar 2016 mit besonderen Bedingungen für die Einfuhr von
 Lebens- und Futtermitteln, deren Ursprung oder Herkunft Japan ist,
-nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung
-der Durchführungsverordnung (EU) Nr. 322/2014, Fassung gemäss
+nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung der
+Durchführungsverordnung (EU) Nr. 322/2014, Fassung gemäss
 ABl. L 3 vom 6.1.2016, S. 5.
 
 82. Durchführungsverordnung (EU)
@@ -1033,6 +1035,15 @@ Durchführungsbeschluss (EU) 2017/675 der Kommission vom
 7. April 2017 über Massnahmen zum Schutz der Union gegen die
 Einschleppung des Maul- und Klauenseuche-Virus aus Algerien,
 ABl. L 97 vom 8.4.2017, S. 31; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/887, ABl. L 135, vom 24.5.2017, S. 25.
+
+85. Durchführungsbeschluss (EU)
+2017/2181
+
+Durchführungsbeschluss (EU) 2017/2181 der Kommission vom
+21. November 2017 zur Änderung des Durchführungsbeschlusses
+(EU) 2016/1918 der Kommission mit bestimmten Schutzmassnahmen
+in Bezug auf Chronic Wasting Disease, Fassung gemäss ABl. L 307
+vom 23.11.2017, S. 58.
 
 14
 
@@ -1216,17 +1227,17 @@ ex Kapitel 2
 
 1602
 
-Alle ausser Froschschenkel
-Fleisch und geniessbare Schlachtnebenprodukte
+Fleisch und geniessbare SchlachtnebenAlle ausser Froschschenkel
+produkte
 Milch und Molkereiprodukte
 Alle
 Därme, Blasen und Mägen von anderen
 Alle
 Tieren als Fischen
-Schweinefett, einschliesslich SchweineAlle
-schmalz, und Geflügelfett
 Alle
+Schweinefett, einschliesslich Schweineschmalz, und Geflügelfett
 Fette von Tieren der Rinder-, Schaf- oder
+Alle
 Ziegengattung
 Alle
 Schmalzstearin, Schmalzöl, Oleostearin,
@@ -1234,12 +1245,12 @@ Oleomargarin und Talgöl
 Andere tierische Fette und Öle und ihre
 Alle
 Fraktionen
-Alle
 Würste und ähnliche Erzeugnisse aus
+Alle
 Fleisch, Schlachtnebenprodukten oder Blut;
 Nahrungsmittelzubereitungen auf der Grundlage dieser Erzeugnisse
-Andere Zubereitungen und Konserven aus
 Alle
+Andere Zubereitungen und Konserven aus
 Fleisch, Schlachtnebenprodukten oder Blut
 Lactose und Lactosesirup
 Alle
@@ -1256,14 +1267,13 @@ Alle
 
 Geltungsbereich
 
-Malzextrakt; Nahrungsmittelzubereitungen aus Mehl, Grütze, Griess, Stärke oder
-Malzextrakt
-
 Nur Fleisch, Fleischerzeugnisse, Milch oder Milchprodukte enthaltende
 Zubereitungen
-Nur Fleisch, FleischerzeugTeigwaren wie Spaghetti, Makkaroni, Nudeln, Lasagne, Gnocchi, Ravioli oder Cannel- nisse, Milch oder Milchprodukte enthaltende
-loni; Couscous
+Teigwaren wie Spaghetti, Makkaroni, NuNur Fleisch, Fleischerzeugdeln, Lasagne, Gnocchi, Ravioli oder Cannel- nisse, Milch oder Milchloni; Couscous
+produkte enthaltende
 Zubereitungen
+Malzextrakt; Nahrungsmittelzubereitungen aus Mehl, Grütze, Griess, Stärke oder
+Malzextrakt
 
 Fassung gemäss Ziff. I der V des BVET vom 9. Mai 2017, in Kraft seit 1. Juni 2017
 (AS 2017 3215).
@@ -1282,23 +1292,23 @@ Bezeichnung
 Brot und andere gewöhnliche Backwaren,
 Nur Fleisch, FleischerzeugKuchen, Biscuits und andere Backwaren;
 nisse, Milch oder MilchHostien, leere Oblatenkapseln der für Arznei- produkte enthaltende
-Zubereitungen
-waren verwendeten Art, Siegeloblaten, getrocknete Teigblätter aus Mehl
+waren verwendeten Art, SiegelZubereitungen
+oblaten, getrocknete Teigblätter aus Mehl
 oder Stärke und ähnliche Waren
 Gemüse, in anderer Weise als mit Essig
-Nur Fleisch, Fleischerzeugoder Essigsäure zubereitet oder haltbar genisse, Milch oder Milchprodukte enthaltende
-macht
+Nur Fleisch, Fleischerzeugoder Essigsäure zubereitet oder haltbar genisse, Milch oder Milchmacht
+produkte enthaltende
 Zubereitungen
-Zubereitungen zum Herstellen von Gewürz- Nur Fleisch, Fleischerzeugsaucen und zubereitete Gewürzsaucen; zunisse, Milch oder Milchprodukte enthaltende
-sammengesetzte Würzmittel
+Zubereitungen zum Herstellen von Gewürz- Nur Fleisch, Fleischerzeugsaucen und zubereitete Gewürzsaucen; zunisse, Milch oder Milchsammengesetzte Würzmittel
+produkte enthaltende
 Zubereitungen
-Nur Fleisch, FleischerzeugZubereitungen zum Herstellen von Suppen
-nisse, Milch oder Milchoder Brühen; zubereitete Suppen oder Brüprodukte enthaltende
-hen; zusammengesetzte homogenisierte
+Zubereitungen zum Herstellen von Suppen
+Nur Fleisch, Fleischerzeugoder Brühen; zubereitete Suppen oder Brünisse, Milch oder Milchhen; zusammengesetzte homogenisierte
+produkte enthaltende
 Nahrungsmittelzubereitungen
 Zubereitungen
-Speiseeis
-Nur Fleisch, Fleischerzeugnisse, Milch oder Milchprodukte enthaltende
+Nur Fleisch, FleischerzeugSpeiseeis
+nisse, Milch oder Milchprodukte enthaltende
 Zubereitungen
 Nahrungsmittelzubereitungen, anderweit
 Nur Fleisch, Fleischerzeugweder genannt noch inbegriffen
