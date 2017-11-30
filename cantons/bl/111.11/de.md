@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "111.11"
 title: "Anmeldungs- und Registerverordnung"
 lang: "de"
-version: "2017-11-01"
-source: "https://www.lexfind.ch/tolv/13383/de"
+version: "2017-12-01"
+source: "https://www.lexfind.ch/tolv/13384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3244"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 111.11
 
 Anmeldungs- und Registerverordnung (ARV)
-Vom 13. Mai 2014 (Stand 1. November 2017)
+Vom 13. Mai 2014 (Stand 1. Dezember 2017)
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -879,6 +879,16 @@ Inhalt geändert
 
 GS 2017.057
 
+07.11.2017
+
+01.12.2017
+
+Anhang II
+
+Inhalt geändert
+
+GS 2017.061
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.043
@@ -1268,7 +1278,25 @@ Inhalt geändert
 
 GS 2017.057
 
+Anhang II
+
+07.11.2017
+
+01.12.2017
+
+Inhalt geändert
+
+GS 2017.061
+
 * Änderungstabellen am Schluss des Erlasses
+
+GS 2014.043
+
+12
+
+* Änderungstabellen am Schluss des Erlasses
+
+111.11
 
 GS 2014.043
 
@@ -1339,7 +1367,7 @@ u. Todesdatum.
 
 1
 
-Anhang zu SGS 111.11, Stand 1. November 2017
+Anhang zu SGS 111.11, Stand 1. Dezember 2017
 
 Anhang II: Abfragerechte 1
 A.
@@ -1411,49 +1439,84 @@ GS 2015.027, 28.04.2015.
 
 2
 
-Anhang zu SGS 111.11, Stand 1. November 2017
+Anhang zu SGS 111.11, Stand 1. Dezember 2017
 
-sowie § 2 Absatz 3 Buchstaben a, b, c und d ARG
-Kantonaler Personenidentifikator: keine Bekanntgabe
-Protokollierung: vollständig
 A.1.4
-Personalamt
 A.1.5
-Statistisches Amt
+A.1.5.1
+
+A.1.5.2
+
 A.1.6
-Steuerverwaltung
-A.1.6.1 Team Adresszentrale
-Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
-Zugängliche Datenstände: der aktuelle und die vorangegangenen
-Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben a, b, c, d, e, f, g, h, i, j, k,
-l, m, n, o, p, q, r, s und u RHG sowie § 2 Absatz 3 Buchstaben a, b, c und d ARG
-Kantonaler Personenidentifikator: keine Bekanntgabe
-Protokollierung: vollständig
-A.1.6.2 Bereich Quellensteuer
-Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
-Zugängliche Datenstände: der aktuelle und die vorangegangenen
-Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben a, b, c, d, e, f, g, h, i, j, k,
-l, m, n, o, p, q, r, s und u RHG sowie § 2 Absatz 3 Buchstaben a, b, c und d ARG
-Kantonaler Personenidentifikator: keine Bekanntgabe
-Protokollierung: vollständig
+A.1.6.1
+
+A.1.6.2
+
 A.1.7
-Zentrale Informatik
 A.2
 A.2.1
 A.2.2
 A.2.3
 A.2.3.1
 
+1
+2
+
+sowie § 2 Absatz 3 Buchstaben a, b, c und d ARG
+Kantonaler Personenidentifikator: keine Bekanntgabe
+Protokollierung: vollständig
+Personalamt
+Statistisches Amt des Kantons Basel-Landschaft 1
+Fachbereich Bevölkerung
+Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
+Zugängliche Datenstände: der aktuelle und die vorangegangenen
+Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, c, d, e (nur Amtlicher
+Name), f (nur Vornamen), h (nur Geburtsdatum), j, k (nur Zivilstand), l, m, n (nur
+Ausländerkategorie), o, p, q, r, s und u RHG, Art. 7 RHG (Haushaltsnummer) sowie
+§ 2 Absatz 3 Buchstabe c ARG
+Kantonaler Personenidentifikator: keine Bekanntgabe
+Protokollierung: vollständig
+Fachbereich Bildung
+Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
+Zugängliche Datenstände: der aktuelle und die vorangegangenen
+Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben a, b, e (nur Amtlicher
+Name), f, h (nur Geburtsdatum), j, m, o, p, q, r (nur Wegzugsdatum) und u RHG
+Kantonaler Personenidentifikator: keine Bekanntgabe
+Protokollierung: vollständig
+Steuerverwaltung
+Team Adresszentrale
+Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
+Zugängliche Datenstände: der aktuelle und die vorangegangenen
+Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben a, b, c, d, e, f, g, h, i, j, k,
+l, m, n, o, p, q, r, s und u RHG sowie § 2 Absatz 3 Buchstaben a, b, c und d ARG
+Kantonaler Personenidentifikator: keine Bekanntgabe
+Protokollierung: vollständig
+Bereich Quellensteuer
+Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
+Zugängliche Datenstände: der aktuelle und die vorangegangenen
+Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben a, b, c, d, e, f, g, h, i, j, k,
+l, m, n, o, p, q, r, s und u RHG sowie § 2 Absatz 3 Buchstaben a, b, c und d ARG
+Kantonaler Personenidentifikator: keine Bekanntgabe
+Protokollierung: vollständig
+Zentrale Informatik
 Volkswirtschafts- und Gesundheitsdirektion
 Generalsekretariat
 Standortförderung Baselland
-Amt für Industrie, Gewerbe und Arbeit 1
+Amt für Industrie, Gewerbe und Arbeit 2
 Personalverleih/private Arbeitsvermittlung
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle und die vorangegangenen
 Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, e (nur Amtlicher Name
 und Lediger Name), f, g, h (ohne Geburtsort), i, j, m, n, o, p, r und u RHG
 Kantonaler Personenidentifikator: keine Bekanntgabe
+
+GS 2017.061, 07.11.2017.
+GS 2016.081, 20.12.2016.
+
+3
+
+Anhang zu SGS 111.11, Stand 1. Dezember 2017
+
 Protokollierung: vollständig
 A.2.3.2 Ressort Wohnbauförderung
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
@@ -1471,14 +1534,6 @@ Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, e, f, g, h, i, j, m, n
 q, r, s und u RHG sowie § 2 Absatz 3 Buchstaben a und b ARG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
-1
-
-GS 2016.081, 20.12.2016.
-
-3
-
-Anhang zu SGS 111.11, Stand 1. November 2017
-
 A.2.3.4 Ressort Arbeitsbewilligungen
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle
@@ -1513,7 +1568,15 @@ Amt für Lebensmittelsicherheit und Veterinärwesen
 A.2.8
 Amt für Gesundheit
 A.2.8.1 Abteilung Spitäler und Therapieeinrichtungen1
-Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
+Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemein1
+
+GS 2015.074, 01.12.2015.
+
+4
+
+Anhang zu SGS 111.11, Stand 1. Dezember 2017
+
+schaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle und die vorangegangenen
 Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben a, b, e, f, g (ohne Zustelladresse), h (ohne Geburtsort), j, o, p, q, r und u RHG
 Kantonaler Personenidentifikator: keine Bekanntgabe
@@ -1529,40 +1592,12 @@ A.4.2.1
 
 Sicherheitsdirektion
 Bereich Generalsekretariat
-Bereich Polizei 2
+Bereich Polizei 1
 Polizeiliche Aufgaben
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle und die vorangegangenen
 Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, c, d, e, f, g, h, i, j, k, l,
-m, n, o, p, q, r, s und u RHG, Art. 7 RHG (Korrespondenzsprache und Haushalts-
-
-1
-2
-
-GS 2015.074, 01.12.2015.
-GS 2015.062, 27.10.2015.
-
-4
-
-Anhang zu SGS 111.11, Stand 1. November 2017
-
-A.4.2.2
-
-A.4.3
-A.4.3.1
-
-A.4.3.2
-
-A.4.3.3
-
-A.4.4
-A.4.4.1
-A.4.4.2
-
-1
-2
-
-nummer) sowie § 2 Absatz 3 Buchstaben a, b, c und d und Absatz 4 Buchstaben a
+m, n, o, p, q, r, s und u RHG, Art. 7 RHG (Korrespondenzsprache und Haushaltsnummer) sowie § 2 Absatz 3 Buchstaben a, b, c und d und Absatz 4 Buchstaben a
 und b ARG
 Kantonaler Personenidentifikator: Bekanntgabe
 Protokollierung: vollständig
@@ -1573,7 +1608,7 @@ Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, e, f, g, h (ohne Gebur
 2 Absatz 4 Buchstabe a ARG
 Kantonaler Personenidentifikator: Bekanntgabe
 Protokollierung: vollständig
-Bereich Sicherheit 1 1
+Bereich Sicherheit 1 2
 Amt für Militär und Bevölkerungsschutz
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle
@@ -1591,29 +1626,30 @@ sowie § 2 Absatz 3 Buchstabe a ARG
 Kantonaler Personenidentifikator: Bekanntgabe
 Protokollierung: vollständig
 Amt für Migration
-Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
-Zugängliche Datenstände: der aktuelle
-Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, e (ohne Allianzname),
-f, g, h, j, k, m, n, o, p, q, r, s und u RHG, Art. 7 RHG (Haushaltsnummer) sowie § 2
-Absatz 3 Buchstaben a, b, c und d und Absatz 4 Buchstabe a ARG
-Kantonaler Personenidentifikator: keine Bekanntgabe
-Protokollierung: vollständig
-Bereich Sicherheit 2
-Massnahmenzentrum für junge Erwachsene Arxhof
-Jugendanwaltschaft 2
-Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
-Zugängliche Datenstände: der aktuelle
-Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, e (ohne Lediger Name
-und Allianzname), f, g, h, i, j, k (ohne Trennung und Auflösungsgrund), l, m, n, o, p,
-q, r, s und u RHG, Art. 7 RHG (Korrespondenzsprache und Haushaltsnummer) sowie § 2 Absatz 3 Buchstaben a und b und Absatz 4 Buchstabe b ARG
-Kantonaler Personenidentifikator: keine Bekanntgabe
+Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemein-
 
+A.4.2.2
+
+A.4.3
+A.4.3.1
+
+A.4.3.2
+
+A.4.3.3
+
+1
+2
+
+GS 2015.062, 27.10.2015.
 GS 2015.006, 27.01.2015.
-GS 2015.075, 01.12.2015.
 
 5
 
-Anhang zu SGS 111.11, Stand 1. November 2017
+Anhang zu SGS 111.11, Stand 1. Dezember 2017
+
+A.4.4
+A.4.4.1
+A.4.4.2
 
 A.4.5
 
@@ -1624,12 +1660,25 @@ A.4.6.2
 
 A.4.6.3
 
-A.4.6.4
-
-A.4.6.5
-
 1
+2
 
+schaften, alle Gemeinden
+Zugängliche Datenstände: der aktuelle
+Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, e (ohne Allianzname),
+f, g, h, j, k, m, n, o, p, q, r, s und u RHG, Art. 7 RHG (Haushaltsnummer) sowie § 2
+Absatz 3 Buchstaben a, b, c und d und Absatz 4 Buchstabe a ARG
+Kantonaler Personenidentifikator: keine Bekanntgabe
+Protokollierung: vollständig
+Bereich Sicherheit 2
+Massnahmenzentrum für junge Erwachsene Arxhof
+Jugendanwaltschaft 1
+Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
+Zugängliche Datenstände: der aktuelle
+Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, e (ohne Lediger Name
+und Allianzname), f, g, h, i, j, k (ohne Trennung und Auflösungsgrund), l, m, n, o, p,
+q, r, s und u RHG, Art. 7 RHG (Korrespondenzsprache und Haushaltsnummer) sowie § 2 Absatz 3 Buchstaben a und b und Absatz 4 Buchstabe b ARG
+Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: unvollständig (ohne Identifikation der abgefragten Person)
 Bereich Staatsanwaltschaft
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
@@ -1639,7 +1688,7 @@ l, m, n, o, p, q, r, s und u RHG, Art. 7 RHG (Korrespondenzsprache und Haushalts
 und b ARG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: unvollständig (ohne Identifikation der abgefragten Person)
-Bereich Zivilrechtsverwaltung 1
+Bereich Zivilrechtsverwaltung 2
 Erbschaftsamt
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle
@@ -1657,6 +1706,26 @@ Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
 Stabstellen Recht & Aufsicht
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
+
+GS 2015.075, 01.12.2015.
+GS 2017.051, 17.10.2017.
+
+6
+
+A.4.6.4
+
+A.4.6.5
+
+A.4.6.6
+
+A.4.6.7
+
+A.4.6.8
+
+A.4.6.9
+
+Anhang zu SGS 111.11, Stand 1. Dezember 2017
+
 Zugängliche Datenstände: der aktuelle
 Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, c, d (ohne Haushaltsart), e (ohne Allianzname), f, g, h, i, j, k (ohne Trennung und Auflösungsgrund), m,
 n, o, p, q, r, s und u RHG, Art. 7 RHG (Haushaltsnummer) sowie § 2 Absatz 3
@@ -1672,21 +1741,6 @@ Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
 Handelsregisteramt
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
-
-GS 2017.051, 17.10.2017.
-
-6
-
-Anhang zu SGS 111.11, Stand 1. November 2017
-
-A.4.6.6
-
-A.4.6.7
-
-A.4.6.8
-
-A.4.6.9
-
 Zugängliche Datenstände: der aktuelle
 Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, c, d (ohne Haushaltsart), e, f, g, h, i, j, m, n, o, p, q, r, s und u RHG, Art. 7 RHG (Haushaltsnummer) sowie § 2 Absatz 4 Buchstabe a ARG
 Kantonaler Personenidentifikator: keine Bekanntgabe
@@ -1714,13 +1768,18 @@ Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, c, d (ohne Haushaltsar
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
 Ressort Finanzen
-Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
+Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemein-
+
+7
+
+Anhang zu SGS 111.11, Stand 1. Dezember 2017
+
+schaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle
 Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, c, d (ohne Haushaltsart), e (ohne Name in ausländischem Pass), f, g, h, i, j, m, o, p, q, r, s und u RHG
 und Art. 7 RHG (Haushaltsnummer)
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
-
 A.5
 Bildungs-, Kultur- und Sportdirektion
 A.5.1
@@ -1730,18 +1789,10 @@ Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemein
 Zugängliche Datenstände: der aktuelle
 Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben a, b, e, f, g, h (ohne Geburtsort), i, j, m, o, p, q, r, s und u RHG sowie § 2 Absatz 3 Buchstaben a und b
 ARG
-1
-
-GS 2014.103, 21.10.2014.
-
-7
-
-Anhang zu SGS 111.11, Stand 1. November 2017
-
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
 A.5.2
-Amt für Berufsbildung und Berufsberatung1
+Amt für Berufsbildung und Berufsberatung2
 A.5.2.1 Hauptabteilung Ausbildungsbeiträge und Finanzen
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle und die vorangegangenen
@@ -1759,7 +1810,7 @@ Dienststelle Gymnasien
 A.5.6
 Fachstelle Erwachsenenbildung
 A.5.7
-Amt für Kind, Jugend und Behindertenangebote 2
+Amt für Kind, Jugend und Behindertenangebote 3
 A.5.7.1 Abteilung Kind und Jugend
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle und die vorangegangenen
@@ -1772,6 +1823,18 @@ Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemein
 Zugängliche Datenstände: der aktuelle
 Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben a, b, d (ohne Wohnungsidentifikator), e (nur Amtlicher Name), f, g, h (ohne Geburtsort), j, m, n, o, p, q, r, s
 und u RHG
+1
+
+GS 2014.103, 21.10.2014.
+GS 2017.057, 24.10.2017.
+3
+GS 2015.058, 29.09.2015.
+2
+
+8
+
+Anhang zu SGS 111.11, Stand 1. Dezember 2017
+
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
 A.5.8
@@ -1788,23 +1851,11 @@ Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
 B.
 
-1
-2
-
 Landeskanzlei
-
-GS 2017.057, 24.10.2017.
-GS 2015.058, 29.09.2015.
-
-8
-
-Anhang zu SGS 111.11, Stand 1. November 2017
 
 C.
 C.1
 C.1.1
-
-C.1.2
 
 Gerichte
 Kantonale Gerichtsverwaltung
@@ -1822,6 +1873,8 @@ Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, e (ohne Aliasname
 und Anderer Name), f, g, h (ohne Geburtsort), j, o, p, q, r, s und u RHG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
+
+C.1.2
 
 D.
 
@@ -1848,10 +1901,22 @@ Zugängliche Datenbestände: Niedergelassene, Aufenthalter, Grundeigentümer ohn
 Zugängliche Datenstände: der aktuelle
 Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, e (ohne Name in ausländischem Pass), f, g, h (ohne Geburtsort), j, o, p, q, r, s und u RHG sowie § 2 Absatz 4 Buchstabe a ARG
 Kantonaler Personenidentifikator: Bekanntgabe
-Protokollierung: vollständig
 
+1
+
+GS 2015.024, 14.04.2015.
+
+9
+
+Anhang zu SGS 111.11, Stand 1. Dezember 2017
+
+Protokollierung: vollständig
 I.
 I.1
+
+I.2
+
+I.3
 
 Sozialversicherungsanstalt Basel-Landschaft
 Bereich kantonale Ausgleichskasse
@@ -1865,21 +1930,7 @@ Team kantonale Familienausgleichskasse
 Zugängliche Datenbestände: Niedergelassene, alle Religionsgemeinschaften, alle
 Gemeinden
 Zugängliche Datenstände: der aktuelle und die vorangegangenen
-Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben a, b, e (ohne Allianzna-
-
-I.2
-
-1
-
-GS 2015.024, 14.04.2015.
-
-9
-
-Anhang zu SGS 111.11, Stand 1. November 2017
-
-I.3
-
-me, Aliasname und Anderer Name), f, g (ohne Zustelladresse), h (ohne Geburtsort), j, r (ohne Zielort) und u RHG
+Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben a, b, e (ohne Allianzname, Aliasname und Anderer Name), f, g (ohne Zustelladresse), h (ohne Geburtsort), j, r (ohne Zielort) und u RHG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
 Bereich IV-Stelle Basel-Landschaft
@@ -1911,6 +1962,16 @@ Aliasname und Anderer Name), f, g, h (ohne Geburtsort), j, o, p, q, r und u RHG
 Kantonaler Personenidentifikator: Bekanntgabe
 Protokollierung: vollständig
 
+1
+2
+
+GS 2017.037, 27.06.2017.
+GS 2015.054, 15.09.2015.
+
+10
+
+Anhang zu SGS 111.11, Stand 1. Dezember 2017
+
 L.
 L.1
 
@@ -1929,21 +1990,6 @@ Zugängliche Datenstände: der aktuelle
 Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben a, b, e, f, g, h (ohne Geburtsort), j, k (ohne Trennung und Auflösungsgrund), o, p, r und u RHG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
-
-L.2
-
-1
-2
-
-GS 2017.037, 27.06.2017.
-GS 2015.054, 15.09.2015.
-
-10
-
-Anhang zu SGS 111.11, Stand 1. November 2017
-
-L.3
-
 Gemeindepolizei 1
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle
@@ -1972,7 +2018,41 @@ Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, e, f, g, h (ohne Gebur
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
 Bereich Hundehaltung
-Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
+Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemein-
+
+L.2
+
+L.3
+
+L.4
+
+L.5
+
+L.6
+
+L.7
+
+1
+
+GS 2016.050, 27.09.2016.
+
+11
+
+L.8
+
+L.9
+
+L.10
+
+L.11
+
+L.12
+
+L.13
+
+Anhang zu SGS 111.11, Stand 1. Dezember 2017
+
+schaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle
 Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben b, e, f, g, h (ohne Geburtsort), j, o, p, r und u RHG
 Kantonaler Personenidentifikator: keine Bekanntgabe
@@ -1988,43 +2068,6 @@ Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
 Bereich übrige zivile Sicherheit / Regionaler Führungsstab
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
-
-L.4
-
-L.5
-
-L.6
-
-L.7
-
-L.8
-
-L.9
-
-1
-
-GS 2016.050, 27.09.2016.
-
-11
-
-L.10
-
-L.11
-
-L.12
-
-L.13
-
-M.
-M.1
-M.2
-M.3
-M.3.1
-
-1
-
-Anhang zu SGS 111.11, Stand 1. November 2017
-
 Zugängliche Datenstände: der aktuelle
 Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben a, b, c, d e, f, g, h (ohne
 Geburtsort), m, o, p, r und u RHG, Art. 7 RHG (Haushaltsnummer) sowie § 2 Absatz 3 Buchstabe b und Absatz 4 Buchstabe b ARG
@@ -2059,7 +2102,18 @@ Gemeinden
 Zugängliche Datenstände: der aktuelle
 Zugängliche Daten: Merkmale gemäss Art. 6 Buchstaben a, b, e, f, g, h (ohne Geburtsort), j, o, p, r und u RHG
 Kantonaler Personenidentifikator: keine Bekanntgabe
+
+12
+
+Anhang zu SGS 111.11, Stand 1. Dezember 2017
+
 Protokollierung: vollständig
+M.
+M.1
+M.2
+M.3
+M.3.1
+
 Verwaltungen der gemeinsamen Behörden, der Kindes- und Erwachsenenschutzbehörden sowie der Zweckverbände der Einwohnergemeinden
 Gemeinsame Behörden der Einwohnergemeinden
 Kindes- und Erwachsenenschutzbehörden
@@ -2073,12 +2127,6 @@ Buchstabe b ARG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
 
-GS 2015.037, 09.06.2015.
-
-12
-
-Anhang zu SGS 111.11, Stand 1. November 2017
-
 N.
 
 Verwaltungen der Bürgergemeinden
@@ -2090,3 +2138,7 @@ Verwaltungen der Zweckverbände der Bürgergemeinden
 P.
 
 Verwaltungen der Kirchgemeinden der Landeskirchen
+
+1
+
+GS 2015.037, 09.06.2015.
