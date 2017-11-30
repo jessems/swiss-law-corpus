@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600"
 title: "Gesetz über die Steuerung der Finanzen und Leistungen"
 lang: "de"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/52086/de"
+version: "2017-12-01"
+source: "https://www.lexfind.ch/tolv/52087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9820"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 600
 Gesetz
 über die Steuerung der Finanzen und Leistungen
 (FLG)
-vom 13. September 2010 (Stand 1. September 2017)
+vom 13. September 2010 (Stand 1. Dezember 2017)
 
 Der Kantonsrat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 2010 1,
@@ -104,44 +104,94 @@ Nr. 600
 2.2 Finanzpolitische Steuerung
 § 5
 
-Ziel und Gegenstand
-Die finanzpolitische Steuerung dient dem Erhalt des Eigenkapitals und der Vermeidung
-neuer Schulden.
+Ziele und Gegenstand *
+Ziele der finanzpolitischen Steuerung sind der Erhalt des Eigenkapitals und tragbare
+Schulden. Damit sollen die langfristige Handlungsfähigkeit des Kantons und eine sichere Finanzierung der staatlichen Leistungen und Infrastrukturen gewährleistet werden. *
 1
 
 2
 
-Gegenstand der finanzpolitischen Steuerung sind die Erfolgsrechnung und die Geldflussrechnung. Das ausserordentliche Ergebnis nach § 37 Absatz 4 ist ausgenommen.
+Gegenstand der finanzpolitischen Steuerung sind die Erfolgsrechnung und die Nettoschulden. Das ausserordentliche Ergebnis nach § 37 Absatz 4 ist ausgenommen. *
 3
 
+Die Nettoschulden sind das Fremdkapital ohne die passivierten Investitionsbeiträge abzüglich des Finanzvermögens. *
+4
+
 Der Kantonsrat kann beschliessen, dass Investitionen für Infrastrukturprojekte, die
-mindestens 3⁄10 einer Einheit der Staatssteuern beanspruchen, den §§ 6 und 7 nicht unterliegen. Er fasst diesen Beschluss im Rahmen der Ausgabenbewilligung.
+mindestens 3/10 einer Einheit der Staatssteuern beanspruchen, dem § 6a nicht unterliegen. Er fasst diesen Beschluss im Rahmen der Ausgabenbewilligung. *
 
 § 6
 
-Mittelfristiger Ausgleich
-Innert fünf Jahren sind auszugleichen:
-a.
-die Erfolgsrechnung,
-b.
-der Geldzufluss aus der betrieblichen Tätigkeit und der Geldabfluss aus der Investitionstätigkeit in das Verwaltungsvermögen.
+Ausgleich der Erfolgsrechnung (Schuldenbremse Erfolgsrechnung) *
+Die ordentlichen Ergebnisse der Erfolgsrechnung werden ab dem Jahr 2018 in einem
+statistischen Ausgleichskonto kumuliert. *
+a. * …
+b. * …
 2
-Wird eine der Vorgaben zum mittelfristigen Ausgleich verletzt, leitet der Regierungsrat
-Massnahmen ein und integriert sie in den Aufgaben- und Finanzplan. Reichen diese
-nicht aus, um beide Vorgaben zum mittelfristigen Ausgleich zu erfüllen, beantragt der
-Regierungsrat für das Voranschlagsjahr eine Erhöhung des Steuerfusses.
+Für das statistische Ausgleichskonto wird per 1. Januar 2018 ein Ertragsüberschuss von
+140 Millionen Franken als Anfangssaldo festgesetzt. *
+1
+
+3
+
+Das Ausgleichskonto darf keinen Aufwandüberschuss aufweisen. *
+
+§ 6a *
+
+Schuldengrenze (Schuldenbremse Nettoschulden)
+Die Nettoschulden dürfen 90 Prozent des durchschnittlichen Bruttoertrages einer Einheit der Staatssteuern der vergangenen fünf Jahre nicht überschreiten.
 1
 
 § 7
 
-Jährliche Vorgaben
-Der Voranschlag darf in der Erfolgsrechnung einen Aufwandüberschuss von höchstens
-4 Prozent des Bruttoertrags einer Einheit der Staatssteuern aufweisen.
+Auswirkung der Schuldenbremsen auf den Aufgaben- und Finanzplan *
+Zeichnet sich im Aufgaben- und Finanzplan eine Überschreitung der Schuldengrenze
+ab oder liegt der Ertragsüberschuss des Ausgleichskontos im letzten Planjahr unter 100
+Millionen Franken, leitet der Regierungsrat Massnahmen ein und integriert sie in den
+nächsten Aufgaben- und Finanzplan. *
 1
 
 2
 
-Der budgetierte Geldzufluss aus der betrieblichen Tätigkeit muss mindestens 80 Prozent des budgetierten Geldabflusses aus der Investitionstätigkeit in das Verwaltungsvermögen betragen.
+…*
+
+§ 7a *
+
+Auswirkung der Schuldenbremsen auf den Voranschlag
+Im Voranschlag muss das Ausgleichskonto mindestens ausgeglichen sein und die
+Schuldengrenze eingehalten werden.
+1
+
+4
+
+Nr. 600
+
+2
+
+Ein Aufwandüberschuss in der Erfolgsrechnung darf im Voranschlag nur vorgesehen
+werden, wenn die Vorgaben von Absatz 1 eingehalten werden. Er darf höchstens 4 Prozent des Bruttoertrages einer Einheit der Staatssteuern betragen.
+
+§ 7b *
+
+Auswirkung der Schuldenbremsen auf die Jahresrechnung
+In der Jahresrechnung ist nachzuweisen, dass das Ausgleichskonto keinen Aufwandüberschuss aufweist und die Schuldengrenze eingehalten ist.
+1
+
+§ 7c *
+
+Verletzung der Schuldenbremsen in der Jahresrechnung
+Sind bei Rechnungsabschluss die Vorgaben zum Ausgleichskonto oder zur Schuldengrenze verletzt, dürfen nur noch die für die ordentliche und wirtschaftliche Staatstätigkeit unerlässlichen Ausgaben getätigt werden.
+1
+
+2
+
+Zudem hat der Regierungsrat unverzüglich Massnahmen einzuleiten, mit denen im
+nächsten Aufgaben- und Finanzplan sowohl für das Voranschlagsjahr als auch für die
+nachfolgenden Planjahre die Anforderungen der Schuldenbremsen erfüllt werden.
+3
+
+Die Beschränkung der Ausgaben auf die für die ordentliche und wirtschaftliche Staatstätigkeit unerlässlichen Ausgaben gilt so lange, bis ein vom Kantonsrat beschlossener
+Voranschlag mit gültig festgesetzten Einheiten der Staatssteuern vorliegt, der die Anforderungen der Schuldenbremsen einhält.
 
 2.3 Aufgaben- und Finanzplan
 § 8
@@ -154,10 +204,6 @@ Kantonsrat zur Genehmigung vor.
 2
 
 Der Aufgaben- und Finanzplan beruht auf der Kantonsstrategie und dem Legislaturprogramm.
-
-4
-
-Nr. 600
 
 § 9
 
@@ -177,13 +223,19 @@ a.
 die Analyse der Ausgangslage,
 b.
 die Veränderungen gegenüber dem Aufgaben- und Finanzplan des Vorjahres,
+
+Nr. 600
 c.
+
+5
+
 die Planung der Aufgaben und Finanzen mit einem Bericht zu den Hauptaufgaben
 und den politischen Leistungsaufträgen in den Aufgabenbereichen,
-d.
 die Planrechnungen und die konsolidierten Planrechnungen und
-e.
 Erläuterungen.
+
+d.
+e.
 
 § 10
 
@@ -213,7 +265,14 @@ a.
 einen politischen Leistungsauftrag und
 b.
 je einen Voranschlagskredit in der Erfolgsrechnung und in der Investitionsrechnung.
+2
+DieVoranschlagskredite der Erfolgsrechnung werden als Saldo des Aufwandes und des
+Ertrags festgesetzt (Globalbudget). Aufwand und Ertrag werden separat ausgewiesen.
 1
+
+3
+
+Die Voranschlagskredite der Investitionsrechnung werden als Saldo der Investitionsausgaben und der Investitionseinnahmen festgesetzt (Globalbudget). Die Investitionsausgaben und die Investitionseinnahmen werden separat ausgewiesen. *
 
 3
 4
@@ -222,18 +281,9 @@ SRL Nr. 30
 Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
 2013 (G 2012 189), wurde in den §§ 11, 16 und 23 die Bezeichnung «Obergericht und/oder Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 
+6
+
 Nr. 600
-
-5
-
-2
-
-DieVoranschlagskredite der Erfolgsrechnung werden als Saldo des Aufwandes und des
-Ertrags festgesetzt (Globalbudget). Aufwand und Ertrag werden separat ausgewiesen.
-3
-
-Die Voranschlagskredite der Investitionsrechnung umfassen die Investitionsausgaben.
-Die Investitionseinnahmen werden separat ausgewiesen.
 
 § 13
 
@@ -279,23 +329,21 @@ wenn das Bundesrecht, ein kantonales Gesetz oder ein rechtskräftiger Entscheid
 eines Gerichtes eine Ausgabe unmittelbar vorschreiben oder eine andere unumgängliche Leistungspflicht besteht,
 b.
 bei dringlichen Vorhaben aufgrund unvorhersehbarer Ereignisse, wenn der Aufschub für den Kanton nachteilige Folgen hätte,
-c.
-für durchlaufende Beiträge,
+c. * …
 d.
 für Abschreibungen und Wertberichtigungen nach § 47.
+2
+Die Kreditüberschreitung ist nur zulässig, wenn eine Kompensation innerhalb des bewilligten Voranschlagskredites unverhältnismässig wäre.
 1
 
-6
-
-Nr. 600
-
-2
-
-Die Kreditüberschreitung ist nur zulässig, wenn eine Kompensation innerhalb des bewilligten Voranschlagskredites unverhältnismässig wäre.
 3
 
 Kreditüberschreitungen sind dem Kantonsrat mit dem Jahresbericht zur Genehmigung
 zu unterbreiten.
+
+Nr. 600
+
+7
 
 § 17
 
@@ -344,12 +392,9 @@ Der Regierungsrat unterbreitet dem Kantonsrat den Jahresbericht zur Genehmigung.
 
 Betriebliche Steuerung
 Die Departemente, die Gerichte und die Staatskanzlei erstellen pro Aufgabenbereich
-eine mehrjährige, in der Regel vierjährige Leistungsplanung.
+eine mehrjährige, in der Regel vierjährige Leistungsplanung. Diese ist im Rahmen des
+ersten Aufgaben- und Finanzplanes einer Legislatur zu erstellen. *
 1
-
-Nr. 600
-
-7
 
 2
 
@@ -359,6 +404,10 @@ und Leistungen.
 3
 
 Für die betriebliche Führung wird eine Kosten-, Leistungs- und Erlösrechnung geführt.
+
+8
+
+Nr. 600
 
 4
 
@@ -409,21 +458,19 @@ c.
 der Umsetzung der Risikopolitik,
 d.
 der Transparenz über die Beteiligungen,
-1
-
-8
-
-Nr. 600
-
 e.
-
 der Standardisierung der Instrumente und Prozesse für das Beteiligungscontrolling.
+1
 
 § 20c *
 
 Beteiligungsstrategie
 Die Beteiligungsstrategie enthält die strategischen Vorgaben für die Gesamtheit der Beteiligungen des Kantons. Sie ist auf die Kantonsstrategie abgestimmt.
 1
+
+Nr. 600
+
+9
 
 2
 
@@ -458,6 +505,13 @@ Eignerstrategie.
 
 Die Eignerstrategie enthält die unternehmerischen, wirtschaftlichen, politischen, ökologischen und sozialen Ziele des Kantons als Eigner sowie Vorgaben zur Führung,
 Kontrolle, Effizienz und Transparenz.
+3
+
+Die Eignerstrategie für die konsolidierten Einheiten gemäss § 42 enthält Vorgaben zur
+maximalen Verschuldung. *
+4
+
+Bei Minderheitsbeteiligungen mit tiefem Risiko kann der Regierungsrat auf die Bestimmung einer Eignerstrategie verzichten. *
 
 § 20f *
 
@@ -478,12 +532,13 @@ Wahl in strategische Leitungsorgane
 Der Regierungsrat strebt bei Wahlen in strategische Leitungsorgane eine der Organisation angemessene Zusammensetzung an. Er legt in Zusammenarbeit mit dem strategischen Leitungsorgan der Organisation ein Anforderungsprofil fest.
 1
 
-Nr. 600
 2
 
-9
-
 In begründeten Fällen kann er auf die Festlegung eines Anforderungsprofils verzichten.
+
+10
+
+Nr. 600
 
 § 20h *
 
@@ -544,9 +599,9 @@ Die Berichterstattung über das Beitragscontrolling und die Erfüllung der Leist
 SRL Nr. 733
 SRL Nr. 601
 
-10
-
 Nr. 600
+
+11
 
 3 Ausgaben
 3.1 Allgemeines
@@ -609,9 +664,9 @@ Die Ausgabenbewilligung darf sich nur dann auf mehrere Gegenstände beziehen, we
 die Ausgaben sich gegenseitig bedingen oder einem gemeinsamen Zweck dienen, der
 zwischen ihnen eine enge sachliche Verbindung schafft.
 
-Nr. 600
+12
 
-11
+Nr. 600
 
 4
 
@@ -678,9 +733,9 @@ Kontrolle
 des Vorhabens betraute Dienststelle eine Kontrolle zu führen.
 1
 
-12
-
 Nr. 600
+
+13
 
 2
 
@@ -732,9 +787,9 @@ Die Rechnungslegung erfolgt nach allgemein anerkannten Normen der Rechnungslegun
 Der Regierungsrat bezeichnet das anzuwendende Regelwerk und die Abweichungen
 davon in einer Verordnung.
 
-Nr. 600
+14
 
-13
+Nr. 600
 
 4.2 Jahresrechnung
 § 34
@@ -803,9 +858,9 @@ das Finanzergebnis,
 c.
 das ausserordentliche Ergebnis.
 
-14
-
 Nr. 600
+
+15
 
 3
 
@@ -849,16 +904,11 @@ b.
 fasst die Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze, zusammen,
 c.
 bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten,
-d.
-enthält einen Beteiligungsspiegel und einen Bericht über die Eventualverpflichtungen,
+d. * enthält einen Bericht über die Eventualverpflichtungen,
 e.
 enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und
 Ertragslage des Kantons von Bedeutung sind.
 1
-
-Nr. 600
-
-15
 
 4.3 Konsolidierte Rechnung
 § 42
@@ -869,6 +919,12 @@ Aufwand, Ertrag, Vermögen oder Schulden. Die konsolidierte Rechnung umfasst neb
 dem kantonalen Finanzhaushalt
 a.
 die Universität Luzern,
+1
+
+16
+
+Nr. 600
+
 b.
 die Lustat Statistik Luzern,
 c.
@@ -882,7 +938,6 @@ f. * die Pädagogische Hochschule Luzern.
 Auf die Konsolidierung einer Organisation kann verzichtet werden, wenn durch deren
 Besonderheiten die Transparenz, Übersichtlichkeit oder Aussagekraft der konsolidierten
 Rechnung beeinträchtigt würde.
-1
 
 § 43
 
@@ -919,10 +974,6 @@ besteht, die gemeinschaftlich geführt werden oder die gemäss § 42 Absatz 2 vo
 Konsolidierung ausgenommen sind, kann der Regierungsrat vorschreiben, dass das anteilige Eigenkapital und der anteilige Erfolg von Beteiligungen in der konsolidierten
 Rechnung abzubilden sind.
 
-16
-
-Nr. 600
-
 4.4 Bilanzierung und Bewertung
 § 45
 
@@ -936,6 +987,10 @@ ihr Wert zuverlässig ermittelt werden kann.
 2
 Verpflichtungen werden passiviert, wenn ihr Ursprung in einem Ereignis der Vergangenheit liegt, ein Mittelabfluss zu ihrer Erfüllung sicher oder wahrscheinlich ist und dessen Höhe geschätzt werden kann.
 1
+
+Nr. 600
+
+17
 
 § 46
 1
@@ -980,10 +1035,6 @@ den Abschluss von Programmvereinbarungen mit dem Bund.
 Er erlässt eine Vollzugsverordnung zu diesem Gesetz.
 1
 
-Nr. 600
-
-17
-
 § 49
 
 Departemente, Gerichte und Staatskanzlei
@@ -1005,22 +1056,29 @@ Finanzdepartement
 Das Finanzdepartement ist insbesondere zuständig für
 a.
 den Erlass von Richtlinien und Weisungen über die Rechnungslegung,
+1
+
+18
+
+Nr. 600
+
 b.
+
 den Entwurf des Aufgaben- und Finanzplans mit dem Voranschlag sowie den Entwurf der Jahresrechnung zuhanden des Regierungsrates,
-c.
 den Mitbericht an den Regierungsrat zu Vorlagen mit finanziellen Auswirkungen,
-d.
 die sichere und zinsgünstige Anlage sowie die Verwaltung des Finanzvermögens,
-e.
 die Bereitstellung der zur Erfüllung der Staatsaufgaben erforderlichen finanziellen
 Mittel,
-f.
 die Organisation des Rechnungswesens,
-g.
 die Erstellung der Finanzstatistik,
-h.
 das Versicherungswesen.
-1
+
+c.
+d.
+e.
+f.
+g.
+h.
 
 6 Schlussbestimmungen
 § 51
@@ -1039,6 +1097,18 @@ a.
 Organisationsgesetz vom 13. März 19959,
 b.
 Kantonsratsgesetz vom 28. Juni 197610,
+c.
+Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Straf-verfahren vom 10. Mai 201011,
+d.
+Kulturförderungsgesetz vom 13. September 199412,
+e.
+Universitätsgesetz vom 17. Januar 200013,
+f.
+Staatsbeitragsgesetz vom 17. September 199614,
+g.
+Finanzkontrollgesetz vom 8. März 200415,
+h.
+Umwandlungsgesetz vom 8. Mai 200016,
 1
 
 7
@@ -1047,6 +1117,12 @@ Kantonsratsgesetz vom 28. Juni 197610,
 
 9
 10
+11
+12
+13
+14
+15
+16
 
 G 1977 138 und G 1978 34 (SRL Nr. 600). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 Die Erlassänderungen, die der Kantonsrat am 13. September 2010 zusammen mit dem Gesetz über
@@ -1056,26 +1132,19 @@ Gesetzessammlung veröffentlicht wurde (G 2010 268). Bei der vorliegenden Ausgab
 Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
 SRL Nr. 20
 SRL Nr. 30
-
-18
+SRL Nr. 260 (G 2010 129)
+SRL Nr. 402
+SRL Nr. 539
+SRL Nr. 601
+SRL Nr. 615
+SRL Nr. 690
 
 Nr. 600
 
-c.
+19
 
-Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Straf-verfahren vom 10. Mai 201011,
-Kulturförderungsgesetz vom 13. September 199412,
-Universitätsgesetz vom 17. Januar 200013,
-Staatsbeitragsgesetz vom 17. September 199614,
-Finanzkontrollgesetz vom 8. März 200415,
-Umwandlungsgesetz vom 8. Mai 200016,
 Spitalgesetz vom 11. September 200617.
 
-d.
-e.
-f.
-g.
-h.
 i.
 
 § 53
@@ -1091,93 +1160,195 @@ Der konsolidierte Aufgaben- und Finanzplan wird erstmals für die Planjahre 2014
 2017 erstellt.
 1
 
+§ 53a *
+
+Übergangsbestimmung der Änderung vom 11. September 2017
+Für die Berichterstattung in der Jahresrechnung 2017 bleiben die Bestimmungen dieses
+Gesetzes vor dem Inkrafttreten der Änderung vom 11. September 2017 anwendbar.
+1
+
+§ 53b *
+
+Schuldenbremsen beim Voranschlag 2018
+Zur Konsolidierung des Finanzhaushaltes des Kantons Luzern darf in Abweichung von
+§ 7a Absatz 2 dieses Gesetzes im Voranschlag 2018 in der Erfolgsrechnung einmalig ein
+Aufwandüberschuss von höchstens 7 Prozent des Bruttoertrages einer Einheit der Staatssteuern vorgesehen werden. Die übrigen Bestimmungen dieses Gesetzes zu den Schuldenbremsen und deren Auswirkungen gelten unverändert.
+1
+
 § 54
 
 Inkrafttreten
 Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum18.
 1
 
-11
-12
-13
-14
-15
-16
 17
 18
 
-SRL Nr. 260 (G 2010 129)
-SRL Nr. 402
-SRL Nr. 539
-SRL Nr. 601
-SRL Nr. 615
-SRL Nr. 690
 SRL Nr. 800a
 Die Referendumsfrist lief am 17. November 2010 unbenützt ab (K 2010 3367).
 
-Nr. 600
+20
 
-19
+Nr. 600
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
 § 4 Abs. 2, a.
 § 4 Abs. 2, c.
+§5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 4
+§6
+§ 6 Abs. 1
+§ 6 Abs. 1, a.
+§ 6 Abs. 1, b.
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6a
+§7
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 7a
+§ 7b
+§ 7c
+§ 12 Abs. 3
+§ 16 Abs. 1, c.
+§ 19 Abs. 1
 Titel 2.7
 § 20a
 § 20b
 § 20c
 § 20d
 § 20e
+§ 20e Abs. 3
+§ 20e Abs. 4
 § 20f
 § 20g
 § 20h
 Titel 2.8
 § 20i
 § 20j
+§ 41 Abs. 1, d.
 § 42 Abs. 1, f.
+§ 53a
+§ 53b
 
 Beschlussdatum
 13.09.2010
 15.05.2017
 10.09.2012
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
 10.09.2012
 10.09.2012
 10.09.2012
 10.09.2012
 10.09.2012
 10.09.2012
+11.09.2017
+11.09.2017
 10.09.2012
 10.09.2012
 10.09.2012
 10.09.2012
 10.09.2012
 10.09.2012
+11.09.2017
 10.12.2012
+11.09.2017
+11.09.2017
 
 Inkrafttreten
 01.01.2011
 01.09.2017
 01.01.2013
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+01.12.2017
+01.12.2017
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+01.12.2017
 01.08.2013
+01.12.2017
+01.12.2017
 
 Änderung
 Erstfassung
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1188,6 +1359,11 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1196,23 +1372,49 @@ Fundstelle G
 K 2010 2598 | G 2010 252
 G 2017-085
 G 2012 247
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
 G 2012 247
 G 2012 247
 G 2012 247
 G 2012 247
 G 2012 247
 G 2012 247
+G 2017-100
+G 2017-100
 G 2012 247
 G 2012 247
 G 2012 247
 G 2012 247
 G 2012 247
 G 2012 247
+G 2017-100
 G 2013 133
-
-20
+G 2017-100
+G 2017-100
 
 Nr. 600
+
+21
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1232,6 +1434,32 @@ Beschlussdatum
 10.09.2012
 10.12.2012
 15.05.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
+11.09.2017
 
 Inkrafttreten
 01.01.2011
@@ -1250,6 +1478,32 @@ Inkrafttreten
 01.01.2013
 01.08.2013
 01.09.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
+01.12.2017
 
 Element
 Erlass
@@ -1268,6 +1522,32 @@ Titel 2.8
 § 20j
 § 42 Abs. 1, f.
 § 4 Abs. 2, a.
+§5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 4
+§6
+§ 6 Abs. 1
+§ 6 Abs. 1, a.
+§ 6 Abs. 1, b.
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6a
+§7
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 7a
+§ 7b
+§ 7c
+§ 12 Abs. 3
+§ 16 Abs. 1, c.
+§ 19 Abs. 1
+§ 20e Abs. 3
+§ 20e Abs. 4
+§ 41 Abs. 1, d.
+§ 53a
+§ 53b
 
 Änderung
 Erstfassung
@@ -1286,6 +1566,32 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 K 2010 2598 | G 2010 252
@@ -1304,3 +1610,29 @@ G 2012 247
 G 2012 247
 G 2013 133
 G 2017-085
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
+G 2017-100
