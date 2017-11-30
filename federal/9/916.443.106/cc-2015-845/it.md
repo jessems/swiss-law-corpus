@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2017-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171130-it-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 30 novembre 2017)
+del 18 novembre 2015 (Stato 1° dicembre 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -190,8 +190,8 @@ Produzione agricola
 Allegato 15
 (art. 1)
 
-Atti normativi determinanti dell’UE sulle condizioni
-di importazione e transito armonizzate
+Atti normativi determinanti dell’UE sulle condizioni di
+importazione e transito armonizzate
 Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
@@ -260,8 +260,8 @@ nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2
 107), del 30 gen. 2017 (RU 2017 471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017
 (RU 2017 1679), del 29 mag. 2017 (RU 2017 3265), del 30 mag. 2017 (RU 2017 3269),
 del 27 giu. 2017 (RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969), del 16 ago. 2017
-(RU 2017 4039), del 17 ott. 2017 (RU 2017 5247) e del 28 nov. 2017, in vigore dal 30
-nov. 2017 (RU 2017 6511).
+(RU 2017 4039), del 17 ott. 2017 (RU 2017 5247), del 28 nov. 2017 (RU 2017 6511) e
+del 27 nov. 2017, in vigore dal 1° dic. 2017 (RU 2017 6507).
 
 4
 
@@ -685,7 +685,7 @@ Decisione 2008/866/CE della Commissione, del 12 novembre 2008,
 relativa a misure di emergenza che sospendono le importazioni dal
 Perù di determinati molluschi bivalvi destinati al consumo umano,
 GU L 307 del 18.11.2008, pag. 9; modificata da ultimo dalla decisione
-di esecuzione 2015/2022, GU L 295 del 12.11.2015, pag. 45.
+di esecuzione (UE) 2017/1840, GU L 261 dell’11.10.2017, pag. 24.
 
 51. Decisione
 2008/946/CE
@@ -950,15 +950,17 @@ che abroga la decisione 2003/56/CE, versione della GU L 277 del
 
 80. ...
 81. Regolamento di
-esecuzione
-(UE) 2016/6
+esecuzione (UE)
+2016/6
 
 Regolamento di esecuzione (UE) 2016/6 della Commissione, del
-5 gennaio 2016, che impone condizioni speciali per l’importazione di
-alimenti per animali e prodotti alimentari originari del Giappone o da
-esso provenienti, a seguito dell’incidente alla centrale nucleare di
-Fukushima e che abroga il regolamento di esecuzione (UE)
-n. 322/2014, versione della GU L 3 del 6.1.2016, pag. 5.
+5 gennaio 2016, che impone condizioni speciali per l’importazione
+di alimenti per animali e prodotti alimentari originari del Giappone o
+da esso provenienti, a seguito dell’incidente alla centrale nucleare
+di Fukushima e che abroga il regolamento di esecuzione (UE)
+n. 322/2014, GU L 3 del 6.1.2016, pag. 5; modificata da ultimo dal
+regolamento di esecuzione (UE) 2017/2058, GU L 294
+dell’11.11.2017, pag. 29.
 
 82. Regolamento di
 esecuzione
