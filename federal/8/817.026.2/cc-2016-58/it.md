@@ -4,8 +4,8 @@ sr: "817.026.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/58"
 title: "Ordinanza dell'USAV del 28 gennaio 2016 sull'importazione di derrate alimentari originarie o provenienti dal Giappone"
 lang: "it"
-version: "2016-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/58/20160130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-58-20160130-it-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/58/20171201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-58-20171201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ o provenienti dal Giappone
 
 817.026.2
 
-del 28 gennaio 2016 (Stato 30 gennaio 2016)
+del 28 gennaio 2016 (Stato 1° dicembre 2017)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 68 capoverso 1 dell’ordinanza del 23 novembre 20051 sulle derrate
@@ -29,31 +29,22 @@ Campo d’applicazione
 1 La presente ordinanza si applica alle derrate alimentari originarie o provenienti dal
 
 Giappone.
+
 2 Sono fatti salvi le derrate alimentari che sono state raccolte o trasformate prima
 
 dell’11 marzo 2011.
+
 3 All’importazione di derrate alimentari che sono di origine animale o contengono
 
 una parte di derrate alimentari di origine animale, e sono originarie o provengono
 dal Giappone, si applicano le disposizioni particolari dell’ordinanza del DFI del
 18 novembre 20152 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi.
-Art. 2
+Art. 23
 
 Valori massimi
 
-Le derrate alimentari secondo l’articolo 1 possono essere immesse sul mercato solo
-se non superano i valori massimi riportati nell’allegato I del regolamento di esecuzione (UE) 2016/63.
-Art. 3
-
-Dichiarazione
-
-1 Le seguenti derrate alimentari ai sensi dell’articolo 1 possono essere importate in
-
-Svizzera soltanto se accompagnate da una dichiarazione secondo l’allegato III del
-regolamento di esecuzione (UE) n. 2016/64:
-a.
-
-funghi;
+Le derrate alimentari di cui allʼarticolo 1 possono essere immesse sul mercato solo
+se non superano i valori massimi riportati nellʼallegato I del regolamento di esecuzione (UE) 2016/64.
 
 RU 2016 385
 1
@@ -61,65 +52,29 @@ RS 817.02
 2
 RS 916.443.106
 3
-Regolamento di esecuzione (UE) 2016/6 della Commissione, del 5 gennaio 2016,
-che impone condizioni speciali per l’importazione di alimenti per animali e prodotti alimentari originari del Giappone o da esso provenienti, a seguito dell’incidente alla centrale
-nucleare di Fukushima e che abroga il regolamento di esecuzione (UE) n. 322/2014;
-versione della GU L 3 del 6.1.2016, pag. 5.
+Nuovo testo giusta il n. I dell’O dell’USAV del 29 nov. 2017, in vigore dal 1° dic. 2017
+(RU 2017 6513).
 4
-Cfr. nota a piè di pagina relativa all’art. 2.
+Regolamento di esecuzione (UE) 2016/6 della Commissione, del 5 gennaio 2016, che
+impone condizioni speciali per lʼimportazione di alimenti per animali e prodotti alimentari originari del Giappone o da esso provenienti, a seguito dellʼincidente alla centrale
+nucleare di Fukushima e che abroga il regolamento di esecuzione (UE) n. 322/2014;
+modificato da ultimo dal regolamento di esecuzione (UE) 2017/2058 della Commissione,
+del 10 novembre 2017, che modifica il regolamento di esecuzione (UE) 2016/6 che impone condizioni speciali per lʼimportazione di alimenti per animali e prodotti alimentari originari del Giappone o da esso provenienti, a seguito dellʼincidente alla centrale nucleare
+di Fukushima, GU L 294 dellʼ11.11.2017, pag. 29.
 
 1
 
 817.026.2
+Art. 3
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
-b.
+Dichiarazione
 
-pesci e prodotti della pesca, ad eccezione dei pettinidi;
+1 Le derrate alimentari di cui allʼarticolo 1 elencate nellʼallegato o contenenti per
 
-c.
-
-riso;
-
-d.
-
-semi di soia;
-
-e.
-
-kaki;
-
-f.
-
-farfaraccio giapponese o maggiore (fuki);
-
-g.
-
-Aralia sp.;
-
-h.
-
-germoglio di bambù;
-
-i.
-
-felce maggiore;
-
-j.
-
-felce florida giapponese;
-
-k.
-
-felce penna di struzzo;
-
-l.
-
-koshiabura;
-
-m. un prodotto derivato da derrate alimentari di cui alle lettere a-l o derrate
-alimentari composte contenenti più del 50 per cento di tali prodotti.
+oltre il 50 per cento tali prodotti possono essere importate in Svizzera soltanto se
+accompagnate da una dichiarazione secondo lʼallegato III del regolamento di esecuzione (UE) 2016/65.6
 2 La dichiarazione deve essere redatta in tedesco, francese, italiano o inglese.
 3 Deve essere firmata da un rappresentante autorizzato:
 
@@ -131,9 +86,10 @@ b.
 
 da un ente autorizzato dall’autorità giapponese competente, sotto la responsabilità e la supervisione di quest’ultima.
 
-4 Se alla dichiarazione deve essere allegato un rapporto d’analisi secondo l’articolo 4, l’autorità di cui al capoverso 3 lettera a deve confermare che il tenore dei
-radionuclidi cesio 134 e cesio 137 non supera i valori massimi indicati nell’articolo 2.
+4 Se alla dichiarazione deve essere allegato un rapporto d’analisi secondo l’arti-
 
+colo 4, l’autorità di cui al capoverso 3 lettera a deve confermare che il tenore dei
+radionuclidi cesio 134 e cesio 137 non supera i valori massimi indicati nell’articolo 2.
 Art. 4
 
 Rapporto d’analisi
@@ -156,20 +112,17 @@ Notifica agli uffici doganali
 
 Le partite contenenti derrate alimentari secondo l’articolo 3 capoverso 1 devono
 essere notificate all’ufficio doganale interessato.
-
-2
-
-Importazione di derrate alimentari originarie o provenienti dal Giappone.
-O dell’USAV
-
 Art. 7
-
-817.026.2
 
 Attività di controllo nell’ambito dell’importazione e della
 liberazione di una partita
 
 1 I controlli ufficiali eseguiti nell’ambito dell’importazione comprendono:
+
+5
+6
+
+2
 
 a.
 
@@ -179,6 +132,15 @@ capoverso 1;
 b.
 
 un esame della merce a campione e un controllo d’identità, comprese le analisi di laboratorio per rilevare la presenza di cesio 134 e cesio 137.
+
+Cfr. nota a piè di pagina relativa allʼart. 2.
+Nuovo testo giusta il n. I dell’O dell’USAV del 29 nov. 2017, in vigore dal 1° dic. 2017
+(RU 2017 6513).
+
+Importazione di derrate alimentari originarie o provenienti dal Giappone.
+O dell’USAV
+
+817.026.2
 
 2 È responsabile per la liberazione della partita:
 
@@ -213,11 +175,26 @@ b.
 sono accompagnate da una dichiarazione secondo il diritto anteriore, redatta
 prima dell’entrata in vigore della presente ordinanza.
 
+Art. 9a7
+
+Disposizione della modifica del 29 novembre 2017
+
+Le derrate alimentari di cui allʼarticolo 1 possono essere importate secondo il diritto
+anteriore se:
+a.
+
+hanno lasciato il Giappone prima del 1° dicembre 2017; oppure
+
+b.
+
+sono accompagnate da una dichiarazione secondo il diritto anteriore, redatta
+prima dellʼentrata in vigore della presente ordinanza.
+
 Art. 10
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza dell’USAV del 30 marzo 20115 sull’importazione di derrate alimentari
+L’ordinanza dell’USAV del 30 marzo 20118 sull’importazione di derrate alimentari
 originarie o provenienti dal Giappone è abrogata.
 Art. 11
 
@@ -225,22 +202,25 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 30 gennaio 2016.
 
-5
+7
+8
 
+Introdotto dal n. I dell’O dell’USAV del 29 nov. 2017, in vigore dal 1° dic. 2017
+(RU 2017 6513).
 [RU 2011 1295 1569, 2012 455 2333 3865 6321, 2013 1721, 2014 789]
 
 3
 
 817.026.2
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
-Allegato
-(art. 4)
+Allegato9
+(art. 3 cpv. 1 e art. 4)
 
 Derrate alimentari per le quali sono richiesti campionamento e
 analisi per accertare la presenza di cesio 134 e cesio 137 prima
-dell’esportazione verso la Svizzera
+dellʼesportazione verso la Svizzera
 a) Prefettura di Fukushima
 Voce di tariffa doganale
 
@@ -255,25 +235,15 @@ Designazione della merce
 
 funghi e relativi prodotti trasformati
 
-0302; 0303; 0304; 0305; 0306; pesci e prodotti della pesca ad eccezione dei pettinidi
-0307; 0308 (ad eccezione
-(0307.2100, 0307.2900 e 1605.5200) (0307.1900)
-0307.2100 und 0307.2900);
-0308; 1504 10; 1504 20; 1604
-und 1605 (ad eccezione
-1605.5200)
-1006
-1102.9051/9059,
-1103.1931/1939, 2091/2099,
-1104.1991/1999, 2991/2999,
-3039, 3070, 3091/3099 , ,
-1901,
-1904.1010/1090, 2000,
-9010/9090
-1905.90
-
-riso e relativi prodotti trasformati
-
+0302; 0303; 0304; 0305; 0308; pesci e prodotti della pesca ad eccezione di:
+1504 10; 1504 20; 1604
+– ricciola giapponese (Seriola quinqueradiata) e ricciola del
+Pacifico (Seriola lalandi),
+– ricciola (Seriola dumerili),
+– pagro del Giappone (Pagrus major),
+– carango dentice (Pseudocaranx dentex),
+– tonno rosso del Pacifico (Thunnus orientalis),
+– lanzardo (Scomber japonicus).
 1201.9010/9099
 1208.1010/1090
 1507
@@ -285,14 +255,14 @@ semi di soia e relativi prodotti trasformati
 0711.9090
 0712.9081/9089
 
-farfaraccio maggiore o giapponese (fuki) (petasides japonicus) e relativi prodotti trasformati
+farfaraccio maggiore o giapponese (fuki) (Petasites japonicus) e relativi prodotti trasformati
 
 0709.9999
 0710.8090
 0711.9090
 0712.9081/9089
 
-parti commestibili di Aralia sp. e relativi prodotti trasformati
+Aralia spp. e relativi prodotti trasformati
 
 0709.9999
 0710.8090
@@ -304,7 +274,20 @@ parti commestibili di Aralia sp. e relativi prodotti trasformati
 germoglio di bambù (Phyllostacys pubescens) e relativi
 prodotti trasformati
 
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+felce maggiore (Pteridium aquilinum) e relativi prodotti
+trasformati
+
+9
+
 4
+
+Nuovo testo giusta il n. II dell’O dell’USAV del 29 nov. 2017, in vigore dal 1° dic. 2017
+(RU 2017 6513).
 
 Importazione di derrate alimentari originarie o provenienti dal Giappone.
 O dell’USAV
@@ -314,14 +297,6 @@ O dell’USAV
 Voce di tariffa doganale
 
 Designazione della merce
-
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-
-felce maggiore (Pteridium aquilinum) e relativi prodotti
-trasformati
 
 0709.9999
 0710.8090
@@ -354,12 +329,12 @@ prodotti trasformati
 
 kaki (Diospyros sp.) e relativi prodotti trasformati
 
-b) Prefetture di Akita, Yamagata e Nagano
+b) Prefettura di Nagano
 Voce di tariffa doganale
 
 Designazione della merce
 
-0709.5100./5900
+0709.5100/5900
 0710.8090
 0711.5100/5900
 0712.3100/3200/3300/3900
@@ -373,7 +348,89 @@ funghi e relativi prodotti trasformati
 0711.9090
 0712.9081/9089
 
-parti commestibili di Aralia sp. e relativi prodotti trasformati
+Aralia spp. e relativi prodotti trasformati
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+koshiabura (germoglio di Eleuterococcus sciadophylloides) e
+relativi prodotti trasformati
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+felce florida giapponese (Osmunda japonica) e relativi
+prodotti trasformati
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+felce penna di struzzo (Matteuccia struthioptheris) e relativi
+prodotti trasformati
+
+5
+
+817.026.2
+
+Derrate alimentari e oggetti d’uso
+
+c) Prefetture di Yamanashi, Yamagata, Shizuoka e Niigata
+Voce di tariffa doganale
+
+Designazione della merce
+
+0709.5100/5900
+0710.8090
+0711.5100/5900
+0712.3100/3200/3300/3900
+2003.1000/9010/9090
+2005.9911/9941
+
+funghi e relativi prodotti trasformati
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+koshiabura (germoglio di Eleuterococcus sciadophylloides) e
+relativi prodotti trasformati
+
+d) Prefettura di Miyagi
+Voce di tariffa doganale
+
+Designazione della merce
+
+0709.5100/5900
+0710.8090
+0711.5100/5900
+0712.3100/3200/3300/3900
+2003.1000/9010/9090
+2005.9911/9941
+
+funghi e relativi prodotti trasformati
+
+0302; 0303; 0304; 0305; 0308; pesci e prodotti della pesca ad eccezione di:
+1504 10; 1504 20; 1604
+– ricciola giapponese (Seriola quinqueradiata) e ricciola del
+Pacifico (Seriola lalandi),
+– ricciola (Seriola dumerili),
+– pagro del Giappone (Pagrus major),
+– carango dentice (Pseudocaranx dentex),
+– tonno rosso del Pacifico (Thunnus orientalis),
+– lanzardo (Scomber japonicus).
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+Aralia spp. e relativi prodotti trasformati
 
 0709.9999
 0710.8090
@@ -390,87 +447,16 @@ prodotti trasformati
 0711.9090
 0712.9081/9089
 
-felce florida giapponese (Osmunda japonica) e relativi
-prodotti trasformati
-
-5
-
-817.026.2
-
-Derrate alimentari e oggetti d'uso
-
-Voce di tariffa doganale
-
-Designazione della merce
-
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-
-koshiabura (germoglio di Eleuterococcus sciadophylloides) e
-relativi prodotti trasformati
-
-c) Prefetture di Yamanashi, Shizuoka e Niigata
-Voce di tariffa doganale
-
-Designazione della merce
-
-0709.5100./5900
-0710.8090
-0711.5100/5900
-0712.3100/3200/3300/3900
-2003.1000/9010/9090
-2005.9911/9941
-
-funghi e relativi prodotti trasformati
-
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-
-koshiabura (germoglio di Eleuterococcus sciadophylloides) e
-relativi prodotti trasformati
-
-d) Prefetture di Gunma, Ibaraki, Tochigi, Miyagi, Saitama, Chiba e
-Iwate
-Voce di tariffa doganale
-
-Designazione della merce
-
-0709.5100./5900
-0710.8090
-0711.5100/5900
-0712.3100/3200/3300/3900
-2003.1000/9010/9090
-2005.9911/9941
-
-funghi e relativi prodotti trasformati
-
-0302; 0303; 0304; 0305; 0306; 0307;
-pesci e prodotti della pesca ad eccezione dei
-pettinidi (0307.2100, 0307.2900 e 1605.5200)
-0308 (ad eccezione 0307.2100 und
-0307.2900); 0308; 1504 10; 1504 20; 1604 (0307.1900)
-und 1605 (ad eccezione 1605.5200)
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-
-parti commestibili di Aralia sp. e relativi prodotti
+felce maggiore (Pteridium aquilinum) e relativi prodotti
 trasformati
 
 0709.9999
 0710.8090
 0711.9090
 0712.9081/9089
-2004.9018/9049
-2005.9110/9190
 
-germoglio di bambù (Phyllostacys pubescens) e
-relativi prodotti trasformati
+felce florida giapponese (Osmunda japonica) e relativi
+prodotti trasformati
 
 6
 
@@ -488,7 +474,48 @@ Designazione della merce
 0711.9090
 0712.9081/9089
 
-felce maggiore (Pteridium aquilinum) e relativi
+koshiabura (germoglio di Eleuterococcus sciadophylloides) e
+relativi prodotti trasformati
+
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+
+felce penna di struzzo (Matteuccia struthioptheris) e relativi
+prodotti trasformati
+
+e) Prefetture di Gunma, Ibaraki, Tochigi, Chiba e Iwate
+Voce di tariffa doganale
+
+Designazione della merce
+
+0709.5100/5900
+0710.8090
+0711.5100/5900
+0712.3100/3200/3300/3900
+2003.1000/9010/9090
+2005.9911/9941
+
+funghi e relativi prodotti trasformati
+
+0302; 0303; 0304; 0305; 0308; pesci e prodotti della pesca ad eccezione di:
+1504 10; 1504 20; 1604
+– ricciola giapponese (Seriola quinqueradiata) e ricciola del
+Pacifico (Seriola lalandi),
+– ricciola (Seriola dumerili),
+– pagro del Giappone (Pagrus major),
+– carango dentice (Pseudocaranx dentex),
+– tonno rosso del Pacifico (Thunnus orientalis),
+– lanzardo (Scomber japonicus).
+0709.9999
+0710.8090
+0711.9090
+0712.9081/9089
+2004.9018/9049
+2005.9110/9190
+
+germoglio di bambù (Phyllostacys pubescens) e relativi
 prodotti trasformati
 
 0709.9999
@@ -496,24 +523,11 @@ prodotti trasformati
 0711.9090
 0712.9081/9089
 
-felce florida giapponese (Osmunda japonica) e
+koshiabura (germoglio di Eleuterococcus sciadophylloides) e
 relativi prodotti trasformati
 
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-0709.9999
-0710.8090
-0711.9090
-0712.9081/9089
-
-koshiabura (germoglio di Eleuterococcus sciadophylloides) e relativi prodotti trasformati
-felce penna di struzzo (Matteuccia struthioptheris)
-e relativi prodotti trasformati
-
-e) Prodotti composti contenenti più del 50 per cento dei prodotti di cui
-alle lettere a˗d del presente allegato.
+f) Prodotti composti contenenti più del 50 per cento dei prodotti di cui
+alle lettere a–e del presente allegato
 
 7
 
@@ -521,4 +535,4 @@ alle lettere a˗d del presente allegato.
 
 8
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
