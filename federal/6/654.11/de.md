@@ -1,0 +1,380 @@
+---
+jurisdiction: "CH"
+sr: "654.11"
+eli: "https://fedlex.data.admin.ch/eli/cc/2017/646"
+title: "Verordnung vom 29. September 2017 über den internationalen automatischen Austausch länderbezogener Berichte multinationaler Konzerne (ALBAV)"
+short: "ALBAV"
+lang: "de"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/646/20171201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-646-20171201-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Verordnung
+über den internationalen automatischen Austausch
+länderbezogener Berichte multinationaler Konzerne
+
+654.11
+
+(ALBAV)
+vom 29. September 2017 (Stand am 1. Dezember 2017)
+
+Der Schweizerische Bundesrat,
+gestützt auf das Bundesgesetz vom 16. Juni 20171 über den internationalen
+automatischen Austausch länderbezogener Berichte multinationaler Konzerne
+(ALBAG),
+verordnet:
+
+Art. 1
+
+Inhalt eines länderbezogenen Berichts
+(Art. 3 Abs. 1 ALBAG)
+
+Der länderbezogene Bericht enthält, gegliedert nach Staaten und Hoheitsgebieten
+(Steuerhoheitsgebieten):
+a.
+
+eine Auflistung der folgenden Angaben zur Summe der konstitutiven Rechtsträger des multinationalen Konzerns im Steuerhoheitsgebiet (Tabelle 1 des
+Anhangs):
+1. Umsatzerlöse durch Geschäftsvorfälle mit nicht verbundenen Unternehmen,
+2. Umsatzerlöse durch Geschäftsvorfälle mit verbundenen Unternehmen,
+3. Umsatzerlöse insgesamt,
+4. Gewinn oder Verlust vor Steuern,
+5. entrichtete Gewinnsteuern auf Kassenbasis,
+6. aufgelaufene Gewinnsteuern im laufenden Jahr,
+7. ausgewiesenes Kapital,
+8. einbehaltener Gewinn vor Gewinnverwendung,
+9. Beschäftigtenzahl,
+10. materielle Vermögenswerte ohne flüssige Mittel;
+
+b.
+
+eine Auflistung aller konstitutiven Rechtsträger des multinationalen Konzerns mit den folgenden Angaben zu ihren wichtigsten Geschäftstätigkeiten
+in den Steuerhoheitsgebieten, in denen sie ansässig sind oder gegründet oder
+ins Handelsregister eingetragen wurden (Tabelle 2 des Anhangs):
+1. Forschung und Entwicklung,
+2. Besitz oder Verwaltung von geistigem Eigentum,
+
+AS 2017 5919
+1
+SR 654.1
+
+1
+
+654.11
+
+Länderbezogene Berichterstattung in Steuersachen
+
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+
+Einkauf oder Beschaffung,
+Verarbeitung oder Produktion,
+Verkauf, Marketing oder Vertrieb,
+Verwaltungs-, Management- oder Supportdienstleistungen,
+Erbringung von Dienstleistungen für nicht verbundene Dritte,
+konzerninterne Finanzierung,
+regulierte Finanzdienstleistungen,
+Versicherung,
+Besitz von Aktien oder anderen Wertpapieren mit Beteiligungscharakter,
+12. ruhend,
+13. sonstige Tätigkeiten;
+c.
+
+zusätzliche Informationen, die der berichtende Rechtsträger als notwendig
+oder nützlich erachtet, sowie Angaben zur Art der sonstigen Tätigkeiten
+(Tabelle 3 des Anhangs).
+
+Art. 2
+
+Wahlmöglichkeiten
+(Art. 3 Abs. 2 ALBAG)
+
+Sehen die OECD-Leitlinien vom 6. September 20172 für den länderbezogenen
+Bericht Wahlmöglichkeiten vor, so können diese von jedem berichtenden Rechtsträger in Anspruch genommen werden.
+Art. 3
+
+Schwellenwert für die Pflicht zur Erstellung
+eines länderbezogenen Berichts
+(Art. 6 ALBAG)
+
+Der Schwellenwert, über dem die Pflicht zur Erstellung eines länderbezogenen
+Berichts besteht, beträgt 900 Millionen Franken.
+Art. 4
+
+Einreichungspflicht eines anderen in der Schweiz
+ansässigen konstitutiven Rechtsträgers
+(Art. 8 Abs. 1 ALBAG)
+
+Verpflichtet die Eidgenössische Steuerverwaltung (ESTV) einen anderen in der
+Schweiz ansässigen konstitutiven Rechtsträger eines multinationalen Konzerns zur
+Einreichung des länderbezogenen Berichts und will dieser den Bericht nicht selber
+einreichen, so fordert sie ihn auf, ihr innert 30 Tagen mitzuteilen, welcher in der
+Schweiz ansässige konstitutive Rechtsträger des multinationalen Konzerns den
+Bericht einreichen wird.
+
+2
+
+2
+
+Die OECD-Leitlinien können bei der ESTV kostenlos abgerufen werden unter
+www.estv.admin.ch > Internationales Steuerrecht > Fachinformationen > Country-byCountry-Reporting CbCR > Publikationen > Dokumente der OECD.
+
+Internationaler automatischer Austausch länderbezogener Berichte
+multinationaler Konzerne.V
+
+Art. 5
+
+654.11
+
+Zuordnung länderbezogener Berichte und Abrufverfahren
+(Art. 13 Abs. 2 und 15 Abs. 1 ALBAG)
+
+1 Die Kantone melden der ESTV innerhalb von zwei Monaten nach Ende jedes
+
+Kalenderjahres die Unternehmens-Identifikationsnummer der in der Schweiz ansässigen konstitutiven Rechtsträger nach Artikel 2 Buchstabe e ALBAG.
+2 Die
+
+ESTV ordnet die erhaltenen Berichte aufgrund der UnternehmensIdentifikationsnummer sowie nötigenfalls aufgrund weiterer nach dem anwendbaren
+Abkommen zur Identifikation erforderlicher Angaben den Kantonen zu.
+3 Sie macht die Berichte im Abrufverfahren der zur Festsetzung und Erhebung der
+direkten Steuern zuständigen Behörde des Kantons zugänglich, in dem die in der
+Schweiz ansässigen konstitutiven Rechtsträger steuerpflichtig sind.
+4 Mitarbeiterinnen und Mitarbeiter dieser Behörde haben nur dann auf diese Informationen Zugriff im Abrufverfahren, wenn sie sich durch zwei Faktoren authentifizieren, wobei einer der Faktoren ein physisches, eindeutiges und fälschungssicheres
+Identifikationsmerkmal sein muss.
+
+Art. 6
+
+Organisation und Führung des Informationssystems
+(Art. 18 Abs. 1 ALBAG)
+
+1 Das Informationssystem der ESTV wird als eigenständiges Informationssystem auf
+
+der Plattform des Bundesamts für Informatik und Telekommunikation im Auftrag
+der ESTV betrieben.
+2 Werden gleiche Daten von verschiedenen Organisationseinheiten der ESTV bearbeitet, so können die entsprechenden Informationssysteme zum Austausch von
+Stammdaten vernetzt werden, soweit dies für eine effiziente Datenbearbeitung
+notwendig ist.
+3 Das Eidgenössische Finanzdepartement regelt die Organisation und den Betrieb
+
+des Informationssystems der ESTV im Einzelnen.
+Art. 7
+
+Kategorien der bearbeiteten Personendaten
+(Art. 18 Abs. 4 Bst. b ALBAG)
+
+Die ESTV kann die ihr nach dem anwendbaren Abkommen und dem ALBAG
+übermittelten Personendaten bearbeiten.
+Art. 8
+
+Vernichtung der Daten
+(Art. 18 Abs. 4 Bst. d ALBAG)
+
+Die ESTV vernichtet die Daten spätestens 20 Jahre nach Ablauf des Kalenderjahres,
+in dem sie diese erhalten hat.
+
+3
+
+654.11
+Art. 9
+
+Länderbezogene Berichterstattung in Steuersachen
+
+Anträge auf Aussetzung des automatischen Austauschs
+länderbezogener Berichte mit einem Partnerstaat
+(Art. 24 Abs. 1 ALBAG)
+
+Anträge auf Aussetzung des automatischen Austauschs länderbezogener Berichte
+mit einem Partnerstaat sind an das Staatssekretariat für internationale Finanzfragen
+zu richten.
+Art. 10
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Dezember 2017 in Kraft.
+
+4
+
+Internationaler automatischer Austausch länderbezogener Berichte
+multinationaler Konzerne.V
+
+654.11
+
+Anhang
+(Art. 1)
+
+Inhalt eines länderbezogenen Berichts
+Tabelle 1
+Name des multinationalen Konzerns [Name of the MNE group]:
+Berichtssteuerperiode [Fiscal year concerned]:
+Währung der angegebenen Beträge [Currency used]:
+Steuerhoheitsgebiet
+[Tax Jurisdiction]
+
+5
+
+Umsatzerlöse [Revenues]
+durch Geschäftsvorfälle mit nicht
+verbundenen
+Unternehmen
+[Unrelated
+Party]
+
+durch Geschäftsvorfälle mit
+verbundenen
+Unternehmen
+[Related Party]
+
+Insgesamt
+[Total]
+
+Gewinn/Verlust
+vor Steuern
+[Profit (Loss)
+before Income
+Tax]
+
+Entrichtete
+Gewinnsteuern
+auf Kassenbasis
+[Income Tax
+Paid (on Cash
+Basis)]
+
+Aufgelaufene
+Gewinnsteuern
+im laufenden
+Jahr
+[Income Tax
+Accrued –
+Current Year]
+
+Ausgewiesenes Einbehaltener
+Kapital
+Gewinn vor
+[Stated Capital] Gewinnverwendung
+[Accumulated
+Earnings]
+
+Beschäftigtenzahl
+[Number of
+Employees]
+
+Materielle Vermögenswerte
+ohne flüssige
+Mittel
+[Tangible Assets
+other than Cash
+and Cash
+Equivalents]
+
+3
+
+6
+1.
+
+2.
+
+3.
+
+1.
+
+2.
+
+3.
+
+Die Art der sonstigen Tätigkeiten des konstitutiven Rechtsträgers des multinationalen Konzerns ist als zusätzliche Information in Tabelle 3 anzugeben.
+Sonstige Tätigkeiten3
+[other]
+
+Ruhend
+[Dormant]
+
+Besitz von Aktien oder anderen Wertpapieren mit Beteiligungscharakter
+[Holding Shares or Other Equity instruments]
+
+Versicherung
+[Insurance]
+
+Regulierte Finanzdienstleistungen
+[Regulated Financial Services]
+
+Konzerninterne Finanzierung
+[Internal Group Finance]
+
+Erbringung von Dienstleistungen für fremde
+Dritte
+[Provision of Services to Unrelated Parties]
+
+Verwaltungs-, Management- oder Supportdienstleistungen
+[Administrative, Management or Support
+Services]
+
+Verkauf, Marketing oder Vertrieb
+[Sales, Marketing or Distribution]
+
+Verarbeitung oder Produktion
+[Manufacturing or Production]
+
+Einkauf oder Beschaffung
+[Purchasing or Procurement]
+
+Besitz oder Verwaltung von geistigem
+Eigentum
+[Holding or Managing Intellectual Property]
+
+Forschung und Entwicklung
+[Research and Development]
+
+Steuerhoheitsgebiet nach dessen Recht der
+konstitutive Rechtsträger gegründet oder ins
+Handelsregister eingetragen wurde, sofern
+abweichend vom Ansässigkeitsstaat
+[Tax Jurisdiction of Organisation or Incorporation
+if Different from Tax Jurisdiction of Residence]
+
+Im Steuerhoheitsgebiet ansässige konstitutive
+Rechtsträger des multinationalen Konzerns
+[Constituent Entities Resident in the Tax Jurisdiction]
+
+Steuerhoheitsgebiet
+[Tax Jurisdiction]
+
+Länderbezogene Berichterstattung in Steuersachen
+
+654.11
+
+Tabelle 2
+
+Name des multinationalen Konzerns [Name of the MNE group]:
+Berichtssteuerperiode [Fiscal year concerned]:
+Wichtigste Geschäftstätigkeit(en)
+
+Internationaler automatischer Austausch länderbezogener Berichte
+multinationaler Konzerne.V
+
+654.11
+
+Tabelle 3
+Name des multinationalen Konzerns [Name of the MNE group]:
+Berichtssteuerperiode [Fiscal year concerned]:
+
+Bitte geben Sie hier kurz alle weiteren Informationen oder Erläuterungen an, die Sie für
+notwendig erachten oder die das Verständnis der vorgeschriebenen Informationen im länderbezogenen Bericht erleichtern können.
+[Please include any further brief information or explanation you consider necessary or that
+would facilitate the understanding of the compulsory information provided in the Countryby-Country Report.]
+
+7
+
+654.11
+
+8
+
+Länderbezogene Berichterstattung in Steuersachen
