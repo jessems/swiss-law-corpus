@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.11"
 title: "Verordnung über das Gesundheitswesen im Kanton Zug"
 lang: "de"
-version: "2017-08-26"
-source: "https://www.lexfind.ch/tolv/102760/de"
+version: "2017-12-01"
+source: "https://www.lexfind.ch/tolv/102768/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19877"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 über das Gesundheitswesen im Kanton Zug
 (Gesundheitsverordnung, GesV)
-Vom 30. Juni 2009 (Stand 26. August 2017)
+Vom 30. Juni 2009 (Stand 1. Dezember 2017)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf das Bundesgesetz über die universitären Medizinalberufe vom
@@ -902,12 +902,10 @@ Suchtprävention und Suchtberatung werden durch das Amt für Gesund­
 heit sichergestellt. Die auf amtliche Anordnung besuchte Suchtberatung ist
 gebührenpflichtig (Ziff. 38 Verwaltungsgebührentarif3)). *
 2
-Soweit der Beizug einer Fachärztin oder eines Facharztes für Psychiatrie
-und Psychotherapie notwendig ist, wird diese Funktion durch die Ambulan­
-ten Psychiatrischen Dienste sichergestellt. Das Aufgabengebiet umfasst na­
-mentlich psychiatrisch­psychotherapeutische Abklärungen und Behandlun­
-gen sowie psychiatrische Begutachtungen. Diese Leistungen werden nach
-den gültigen Medizinaltarifen in Rechnung gestellt.
+Das Amt für Gesundheit kann Fachärztinnen oder Fachärzte für
+Psychiatrie und Psychotherapie beiziehen, namentlich für psychiatrisch­
+psychotherapeutische Abklärungen und Behandlungen sowie für psychiatri­
+sche Begutachtungen. *
 3
 Das Amt für Gesundheit kann im Rahmen einer Suchtberatung bei den zu­
 ständigen Behörden fürsorgerische oder Massnahmen des Kindes­ und Er­
@@ -928,6 +926,7 @@ Die Betriebsorganisation ist so zu gestalten, dass die Kundschaft keines­
 falls gezwungen ist, einen Raucherraum zu betreten. Dies gilt namentlich
 für Wirtschaftsflächen, Garderoben, Toiletten sowie Zahl­ und Warenausga­
 bestellen sowie deren Zugänge.
+
 1)
 2)
 3)
@@ -1355,6 +1354,7 @@ Beschluss
 08.09.2015
 08.09.2015
 08.09.2015
+27.06.2017
 21.08.2017
 21.08.2017
 
@@ -1388,6 +1388,7 @@ Inkrafttreten
 12.09.2015
 12.09.2015
 12.09.2015
+01.12.2017
 26.08.2017
 26.08.2017
 
@@ -1421,6 +1422,7 @@ Ingress
 § 20 Abs. 1, c)
 § 20 Abs. 1, d)
 § 20 Abs. 1, e)
+§ 49 Abs. 2
 § 15 Abs. 2
 § 15 Abs. 3
 
@@ -1450,6 +1452,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1487,6 +1490,7 @@ GS 2015/044
 GS 2015/044
 GS 2015/044
 GS 2015/044
+GS 2017/028
 GS 2017/032
 GS 2017/032
 
@@ -1525,6 +1529,7 @@ Ingress
 § 42 Abs. 1, b)
 § 42 Abs. 1, c)
 § 49 Abs. 1
+§ 49 Abs. 2
 § 49 Abs. 3
 § 49 Abs. 3
 § 49 Abs. 4
@@ -1600,6 +1605,7 @@ GS 2015/044
 12.04.2011
 12.04.2011
 01.04.2014
+27.06.2017
 27.11.2012
 01.04.2014
 01.04.2014
@@ -1621,6 +1627,7 @@ GS 2015/044
 01.05.2011
 01.05.2011
 01.01.2015
+01.12.2017
 01.01.2013
 01.01.2015
 01.01.2015
@@ -1645,6 +1652,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 GS 2015/044
 GS 2015/044
@@ -1663,6 +1671,7 @@ GS 2013/010
 GS 31, 111
 GS 31, 111
 GS 2014/009
+GS 2017/028
 GS 31, 687
 GS 2014/009
 GS 2014/009
