@@ -3,177 +3,151 @@ jurisdiction: "FR"
 number: "922.31"
 title: "Verordnung über die Wildruhezone La Berra"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/31833/fr"
+version: "2017-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.31/versions/5929/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6539"
-format: "pdf"
+format: "lexwork"
 ---
 
 922.31
-Ordonnance
-du 11 novembre 2013
 
-concernant la zone de tranquillité de la Berra
-Le Conseil d’Etat du canton de Fribourg
-Vu l’article 7 al. 4 de la loi fédérale du 20 juin 1986 sur la chasse et la
-protection des mammifères et oiseaux sauvages et l’article 4bis de son
-ordonnance d’exécution du 29 février 1988 ;
-Vu l’article 10 al. 1 de la loi du 14 novembre 1996 sur la chasse et la
-protection des mammifères, des oiseaux sauvages et de leurs biotopes ;
-Sur la proposition de la Direction des institutions, de l’agriculture et des
-forêts,
+Ordonnance concernant la zone de tranquillité de La Berra
 
-Arrête :
-1. Dispositions générales
-Art. 1
+du 11.11.2013 (version entrée en vigueur le 01.12.2017)
 
-But
+Le Conseil d'Etat du canton de Fribourg
 
-La zone de tranquillité a pour but la protection des mammifères et des
-oiseaux sauvages contre les dérangements, en particulier ceux qui sont
-causés par les activités de loisirs, durant la période hivernale et la période
-d’élevage des jeunes animaux sauvages.
-Art. 2
+Vu l'article 7 al. 4 de la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammifères et oiseaux sauvages et l'article 4<sup>bis</sup> de son ordonnance d'exécution du 29 février 1988;
 
-Définition
+Vu l'article 10 al. 1 de la loi du 14 novembre 1996 sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes;
 
-1 Est considéré comme zone de tranquillité de la Berra le périmètre reporté
+Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
-sur la carte de l’Annexe 1.
+Arrête:
 
-2 Les réseaux officiels d’itinéraires pour les activités de loisirs indiqués sur
+# 1 Dispositions générales
 
-les cartes des Annexes 2 et 3 font partie intégrante de la zone de
-tranquillité.
+###### Art. 1 But
 
-1
+<sup>1</sup> La zone de tranquillité a pour but la protection des mammifères et des oiseaux sauvages contre les dérangements, en particulier ceux qui sont causés par les activités de loisirs, durant la période hivernale et la période d'élevage des jeunes animaux sauvages.
 
-Zone de tranquillité de La Berra – O
+###### Art. 2 Définition
 
-922.31
+<sup>1</sup> Est considéré comme zone de tranquillité de La Berra le périmètre reporté sur la carte de l'Annexe 1.
 
-2. Mesures de protection
-Art. 3
+<sup>2</sup> Les itinéraires autorisés pour les activités de loisirs indiqués sur la carte de l'Annexe 1 font partie intégrante de la zone de tranquillité. Les dispositions en matière de réseaux de randonnée officiels, selon la législation sur le tourisme, demeurent réservées.
 
-Obligation de rester sur les itinéraires officiels
+# 2 Mesures de protection
 
-1 Du 1er décembre au 30 juin, la zone de tranquillité ne peut être parcourue
+###### Art. 3 Obligation de rester sur les itinéraires autorisés
 
-que sur les itinéraires officiels. Cette obligation est valable pour tout moyen
-de locomotion ou de déplacement.
-2 Le réseau officiel d’itinéraires pour les activités de loisirs d’hiver (Annexe
-3) concerne exclusivement les activités pratiquées lorsque le sol est
-recouvert de neige, tels ski de randonnée ou raquettes à neige.
-Art. 4
+<sup>1</sup> Du 1<sup>er</sup> décembre au 30 juin, la zone de tranquillité ne peut être parcourue que sur les itinéraires autorisés, sous réserve de la restriction d'horaire indiquée sur la carte. Cette obligation est valable pour tout moyen de locomotion ou de déplacement.
 
-Obligation de tenir les chiens en laisse
+<sup>2</sup> ...
 
-1 Du 1er décembre au 30 juin, les chiens doivent être tenus en laisse à
+###### Art. 4 Obligation de tenir les chiens en laisse
 
-l’intérieur de la zone de tranquillité.
+<sup>1</sup> Du 1<sup>er</sup> décembre au 30 juin, les chiens doivent être tenus en laisse à l'intérieur de la zone de tranquillité.
 
-2 Les autres dispositions en la matière sont réservées.
+<sup>2</sup> Les autres dispositions en la matière sont réservées.
 
-Art. 5
+###### Art. 5 Organisation de réunions sportives, de manifestations touristiques ou d'autres manifestations collectives
 
-Organisation de réunions sportives, de manifestations
-touristiques ou d’autres manifestations collectives
-1 Pour la période du 1er décembre au 30 juin, une autorisation du Service
-des forêts et de la faune (ci-après : le Service) est nécessaire pour les
-courses pédestres et les courses d’orientation, pour les courses cyclistes,
-équestres, à skis ou en raquettes ainsi que pour les autres rassemblements
-festifs ou sportifs réunissant plus de 50 participants et qui se déroulent en
-tout ou en partie dans le périmètre de la zone de tranquillité.
-2 De telles manifestations ne peuvent être autorisées que si elles se
-déroulent sur les itinéraires officiels et si elles ne compromettent pas les
-buts de protection de la zone de tranquillité.
-Art. 6
-Trafic motorisé
-Les dispositions en matière de circulation routière sur les routes
-d’exploitation agricole ou forestière demeurent réservées.
-3. Exceptions et autorisations
-Art. 7
+<sup>1</sup> Pour la période du 1<sup>er</sup> décembre au 30 juin, une autorisation du Service des forêts et de la faune (ci-après: le Service) est nécessaire pour les courses pédestres et les courses d'orientation, pour les courses cyclistes, équestres, à skis ou en raquettes ainsi que pour les autres rassemblements festifs ou sportifs réunissant plus de 50 participants et qui se déroulent en tout ou en partie dans le périmètre de la zone de tranquillité.
 
-Exploitants agricoles, alpestres et forestiers et propriétaires
-fonciers
-Les exploitants agricoles, alpestres et forestiers ainsi que les propriétaires
-dont les immeubles sont situés dans le périmètre ne sont pas soumis aux
-dispositions en vigueur dans la zone de tranquillité.
+<sup>2</sup> De telles manifestations ne peuvent être admises que si elles se déroulent sur les itinéraires autorisés et si elles ne compromettent pas les buts de protection de la zone de tranquillité.
 
-2
+###### Art. 6 Trafic motorisé
 
-Zone de tranquillité de La Berra – O
+<sup>1</sup> Les dispositions en matière de circulation routière sur les routes d'exploitation agricole ou forestière demeurent réservées.
 
-922.31
+# 3 Exceptions et autorisations
 
-Art. 8
-Mesures cynégétiques
-1 En cas de dégâts importants causés par la faune sauvage aux alpages, des
-mesures de régulation peuvent être prises.
-2 Le Service est responsable de l’organisation des mesures de régulation. Il
-veille à réduire au maximum les dérangements engendrés par ces mesures.
-Art. 9
+###### Art. 7 Exploitants agricoles, alpestres et forestiers et propriétaires fonciers
 
-Recherches scientifiques
+<sup>1</sup> Les exploitants agricoles, alpestres et forestiers ainsi que les propriétaires dont les immeubles sont situés dans le périmètre ne sont pas soumis aux dispositions en vigueur dans la zone de tranquillité.
 
-Pour la période du 1er décembre au 30 juin, les recherches scientifiques à
-l’intérieur de la zone de tranquillité sont soumises à l’autorisation du
-Service. Celui-ci précise les conditions dans lesquelles ces recherches
-doivent être effectuées.
-Art. 10
-Piste de randonnée
-La société en charge de l’exploitation des remontées mécaniques de la
-Berra est autorisée à damer, sur l’itinéraire officiel de la crête, une piste de
-5 mètres de large durant l’hiver entre la station d’arrivée de l’installation de
-télésiège et le chalet du Cousimbert.
-Art. 11
-Cas de force majeure ou de catastrophes naturelles
-Dans les cas de force majeure ou de catastrophes naturelles, les dispositions
-en vigueur dans la zone de tranquillité peuvent être levées par le Service.
-4. Dispositions pénales et finales
-Art. 12
-Infractions
-1 La personne qui contrevient à l’une des obligations énoncées dans les
-articles 3 à 5 est passible d’une amende, conformément aux articles 54 et
-suivants de la loi du 14 novembre 1996 sur la chasse et la protection des
-mammifères, des oiseaux sauvages et de leurs biotopes.
-2 L’application des dispositions pénales prévues par la législation sur la
-protection de la nature et du paysage, par la législation sur la circulation
-routière ainsi que par la législation sur les forêts demeure réservée.
-Art. 13
+###### Art. 8 Mesures cynégétiques
 
-Entrée en vigueur
+<sup>1</sup> En cas de dégâts importants causés par la faune sauvage aux alpages, des mesures de régulation peuvent être prises.
 
-Cette ordonnance entre en vigueur le 1er décembre 2013.
+<sup>2</sup> Le Service est responsable de l'organisation des mesures de régulation. Il veille à réduire au maximum les dérangements engendrés par ces mesures.
 
-3
+###### Art. 9 Recherches scientifiques
 
-Zone de tranquillité de La Berra – O
+<sup>1</sup> Pour la période du 1<sup>er</sup> décembre au 30 juin, les recherches scientifiques à l'intérieur de la zone de tranquillité sont soumises à l'autorisation du Service. Celui-ci précise les conditions dans lesquelles ces recherches doivent être effectuées.
 
-922.31
+###### Art. 10 Piste de randonnée
 
-ANNEXE 1
+<sup>1</sup> La société en charge de l'exploitation des remontées mécaniques de La Berra est autorisée à damer, sur l'itinéraire sis sur la crête, une piste de 5 mètres de large durant l'hiver entre la station d'arrivée de l'installation de télésiège et le chalet du Cousimbert.
 
-Périmètre de la zone de tranquillité de la Berra
+###### Art. 11 Cas de force majeure ou de catastrophes naturelles
 
-4
+<sup>1</sup> Dans les cas de force majeure ou de catastrophes naturelles, les dispositions en vigueur dans la zone de tranquillité peuvent être levées par le Service.
 
-Zone de tranquillité de La Berra – O
+# 4 Dispositions pénales et finales
 
-922.31
+###### Art. 12 Infractions
 
-ANNEXE 2
+<sup>1</sup> La personne qui contrevient à l'obligation énoncée à l'article 5 est passible d'une amende, conformément aux articles 54 et suivants LCha.
 
-Réseau officiel d’itinéraires pour les activités de loisirs d’été
+<sup>2</sup> L'application des dispositions pénales prévues par la législation sur la protection de la nature et du paysage, par la législation sur la circulation routière ainsi que par la législation sur les forêts demeure réservée.
 
-5
+###### Art. 12a Amendes d'ordre
 
-Zone de tranquillité de La Berra – O
+<sup>1</sup> La personne qui contrevient à l'une des obligations énoncées aux articles 3 et 4 est passible d'une amende d'ordre, conformément aux articles 54a et suivants LCha.
 
-922.31
+###### Art. 12b Montant forfaitaire des amendes d'ordre
 
-ANNEXE 3
+<sup>1</sup> Le montant forfaitaire des amendes d'ordre est le suivant:
 
-Réseau officiel d’itinéraires pour les activités de loisirs d’hiver
+| No | Infractions | Montant forfaitaire |
+|---|---|---|
+| FR 401 | Obligation de rester sur les itinéraires autorisés (art. 3) | Fr. 100 |
+| FR 402 | Obligation de tenir les chiens en laisse (art. 4 al. 1) | Fr. 150 |
 
-6
+###### Art. 13 Entrée en vigueur
+
+<sup>1</sup> Cette ordonnance entre en vigueur le 1<sup>er</sup> décembre 2013.
+
+2013_101
+
+# ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
+
+- [Annexe 1: Périmètre de la zone de tranquillité de la Berra et réseau d’itinéraires autorisés pour les activités de loisirs (art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/125)
+- [Annexe 2: ...](#)
+- [Annexe 3: ...](#)
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 11.11.2013 | Acte | acte de base | 01.12.2013 | 2013_101 |
+| 18.03.2014 | Annexe 2 | titre et contenu modifiés | 01.04.2014 | 2014_027 |
+| 28.11.2017 | Art. 2 | modifié | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Art. 3 | modifié | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Art. 5 | modifié | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Art. 10 | modifié | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Art. 12 | modifié | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Art. 12a | introduit | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Art. 12b | introduit | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Annexe 1 | contenu modifié | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Annexe 2 | abrogé | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Annexe 3 | abrogé | 01.12.2017 | 2017_105 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 11.11.2013 | 01.12.2013 | 2013_101 |
+| Art. 2 | modifié | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 3 | modifié | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 5 | modifié | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 10 | modifié | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 12 | modifié | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 12a | introduit | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 12b | introduit | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Annexe 1 | contenu modifié | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Annexe 2 | titre et contenu modifiés | 18.03.2014 | 01.04.2014 | 2014_027 |
+| Annexe 2 | abrogé | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Annexe 3 | abrogé | 28.11.2017 | 01.12.2017 | 2017_105 |
