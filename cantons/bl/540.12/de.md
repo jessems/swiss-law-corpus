@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "540.12"
 title: "Verordnung über den Fähigkeitsausweis und gleichwertige Nachweise zur Führung eines gastwirtschaftlichen Betriebes"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/8070/de"
+version: "2017-12-01"
+source: "https://www.lexfind.ch/tolv/8072/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2215"
 format: "pdf"
 ---
@@ -16,10 +16,9 @@ format: "pdf"
 Verordnung
 über den Fähigkeitsausweis und gleichwertige Nachweise
 zur Führung eines gastwirtschaftlichen Betriebes *
-Vom 28. April 1998 (Stand 1. März 2013)
+Vom 28. April 1998 (Stand 1. Dezember 2017)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 19 des Gesetzes vom 26. Februar 19591) über das Gastgewerbe
-und den Klein- und Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz),
+gestützt auf § 7 des Gastgewerbegesetzes vom 5. Juni 2003 1),
 beschliesst:
 § 1*
 1
@@ -27,9 +26,7 @@ Der Nachweis der fachlichen Eignung zur Führung eines gastwirtschaftlichen
 Betriebes kann erbracht werden durch:
 a.
 Ablegen der basellandschaftlichen Fachprüfung oder
-*
-b.
-Nachweis einer von der Sicherheitsdirektion (kurz Direktion) anerkannten
+b. * Nachweis einer von der Sicherheitsdirektion (kurz Direktion) anerkannten
 auswärtigen Fachprüfung oder
 c.
 Nachweis einer anderen gleichwertigen Ausbildung oder
@@ -51,7 +48,7 @@ unter dem Vorbehalt der bestandenen Prüfung, erteilen.
 
 …
 
-1) GS 21.425, SGS 540
+1) GS 34.1331, SGS 540
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -66,9 +63,11 @@ GS 33.0121
 Die Anmeldung zur Fachprüfung erfolgt schriftlich bei der Direktion unter Angabe der Personalien sowie der Ausbildung und der bisherigen beruflichen Tä tigkeit.
 § 4
 1
-Der Regierungsrat setzt zur Durchführung der Prüfungen eine Wirteprüfungskommission ein. Diese besteht aus 5 Mitgliedern, davon je 1 Vertreterin oder
-1 Vetreter der JPMD und des Kantonalen Laboratoriums. Die Kommission konstituiert sich selbst und zieht zu den Prüfungen erforderlichenfalls weitere
-Fachleute bei.
+Der Regierungsrat setzt zur Durchführung der Prüfungen eine Wirteprüfungskommission ein. *
+1bis
+Diese besteht aus 5 Mitgliedern, davon je 1 Vertretung der Sicherheitsdirektion, des Amtes für Lebensmittelsicherheit und Veterinärwesen sowie der Geschäftsleitung des Ausbildungszentrums der Gastro Baselland. *
+1ter
+Die Kommission konstituiert sich selbst und zieht zu den Prüfungen erforderlichenfalls weitere Fachleute bei. *
 2
 Mitglieder der Prüfungskommission haben in Ausstand zu treten, wenn Angestellte ihrer Betriebe geprüft werden, ferner bei der Prüfung der Ehegattin oder
 des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners,
@@ -99,9 +98,6 @@ Die Prüfung erfolgt in deutscher Sprache und in der Regel schriftlich. Die Dire
 § 6
 1
 Die Leistungen in den Prüfungen werden in ganzen und halben Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen. *
-2
-Die Prüfung gilt als bestanden, wenn keine Note der Prüfungsfächer gemäss
-§ 5 Absatz 1 den Wert 4.0 unterschreitet. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -111,11 +107,14 @@ GS 33.0121
 
 540.12
 
+Die Prüfung gilt als bestanden, wenn keine Note der Prüfungsfächer gemäss
+§ 5 Absatz 1 den Wert 4.0 unterschreitet. *
+3
 Haben Kandidatinnen und Kandidaten die Prüfung nicht bestanden, können
 sie maximal 2-mal zu einer Wiederholungsprüfung der Fächer, die sie nicht bestanden haben, zugelassen werden. In diesem Fall gilt die Prüfung als bestanden, wenn in jedem der zu wiederholenden Fächer mindestens die Note 4.0 erreicht wird. *
 4
 ... *
-3
+2
 
 § 7
 1
@@ -277,6 +276,36 @@ geändert
 
 wg. GS 38.12
 
+31.10.2017
+
+01.12.2017
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2017.059
+
+31.10.2017
+
+01.12.2017
+
+§ 4 Abs. 1bis
+
+eingefügt
+
+GS 2017.059
+
+31.10.2017
+
+01.12.2017
+
+§ 4 Abs. 1ter
+
+eingefügt
+
+GS 2017.059
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0121
@@ -345,6 +374,36 @@ wg. GS 38.12
 aufgehoben
 
 GS 35.923
+
+§ 4 Abs. 1
+
+31.10.2017
+
+01.12.2017
+
+geändert
+
+GS 2017.059
+
+§ 4 Abs. 1bis
+
+31.10.2017
+
+01.12.2017
+
+eingefügt
+
+GS 2017.059
+
+§ 4 Abs. 1ter
+
+31.10.2017
+
+01.12.2017
+
+eingefügt
+
+GS 2017.059
 
 § 4 Abs. 2
 
