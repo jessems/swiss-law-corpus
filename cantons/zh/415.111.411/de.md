@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111.411"
 title: "Allgemeine Hausordnung der Universität Zürich"
 lang: "de"
-version: "2010-04-01"
-source: "https://zh.odat.ch/cc/415.111.411-069.html"
+version: "2017-12-01"
+source: "https://zh.odat.ch/cc/415.111.411-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23749"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -67,12 +67,13 @@ Innerhalb des Geltungsbereichs gemäss § 1 Abs. 1 sind alle Personen verpflicht
 <sup>1</sup> Unzulässig ist allgemein:
 
 - a. das Betteln und Hausieren,
-- b. das unbewilligte Mitführen oder Lagern von verbotenen, gefährlichen oder übelriechenden Stoffen und Gegenständen.
+- b. das unbewilligte Mitführen oder Lagern von verbotenen, gefährlichen oder übelriechenden Stoffen und Gegenständen,
+- c. [^5] jegliche Form des Konsums von rechtswidrigen, pornografischen, rassistischen, sexistischen oder Gewalt verherrlichenden Inhalten.\* Ausnahmen können im begründeten Einzelfall bei nachweislich genehmigten Zwecken, z.B. für Forschung, Lehre, Kunst, Ausbildung oder offizielle Aufgaben, gemacht werden.
 
 <sup>2</sup> Unzulässig im Innern von universitären Gebäuden ist zudem:
 
 - a. das Rauchen ausserhalb der dafür speziell gekennzeichneten Raucherzonen,
-- b. das Essen an Orten, wo entsprechende Verbote angebracht sind,
+- b. das Essen an Orten, wo entsprechende Verbote angebracht sind, \* Unter Konsum wird Nutzung, Verarbeitung, Speicherung, Übermittlung und/ oder Weiterverbreitung insbesondere von Internetangeboten, E-Mails, Mitteilungen in Nachrichtendiensten, Bild-/Tonaufnahmen oder sonstigen Abbildungen verstanden.
 - c. das Mitbringen von Haustieren. Vorbehalten bleibt das Mitführen von Assistenz- und Diensthunden sowie die Tierhaltung für Forschung und Lehre sowie in Dienstwohnungen,
 - d. das Mitführen oder Abstellen von Fahrrädern,
 - e. das Benutzen von allen übrigen Fortbewegungsmitteln auf Rädern, mit Ausnahme von Hilfsmitteln für Menschen mit Mobilitätsbehinderung,
@@ -80,7 +81,11 @@ Innerhalb des Geltungsbereichs gemäss § 1 Abs. 1 sind alle Personen verpflicht
 
 ###### § 7 Sanktionen
 
-Bei Zuwiderhandlungen gegen Bestimmungen dieser allgemeinen Hausordnung können Personen von den zuständigen universitären Stellen aus den Gebäuden und vom Areal verwiesen, mit einem Hausverbot belegt, disziplinarisch belangt, strafrechtlich verfolgt und/ oder zu einer finanziellen Entschädigung verpflichtet werden.
+<sup>1</sup> Bei Zuwiderhandlungen gegen Bestimmungen dieser allgemeinen Hausordnung können Personen von den zuständigen universitären Stellen aus den Gebäuden und vom Areal verwiesen, mit einem Hausverbot belegt, disziplinarisch belangt, strafrechtlich verfolgt und/ oder zu einer finanziellen Entschädigung verpflichtet werden.
+
+<sup>2</sup> Die für die Einhaltung der Hausordnung zuständigen Ansprechpersonen oder -stellen können, wo dies notwendig und zweckmässig erscheint, in den einzelnen Räumlichkeiten in geeigneter Weise bezeichnet werden.[^5]
+
+<sup>3</sup> Die Telefonnummer des Service Centers muss in sämtlichen Gebäuden in geeigneter Weise ausgehängt werden.[^5]
 
 ###### § 8 Inkrafttreten
 
@@ -90,3 +95,4 @@ Diese allgemeine Hausordnung tritt am 1. April 2010 in Kraft. Sie ersetzt die Ha
 [^2]: LS 415.11.
 [^3]: LS 415.111.
 [^4]: Unter Fahrnisbauten versteht man Bauten, die nicht als Dauereinrichtung erstellt wurden (Zelte, Verpflegungs- und Verkaufsstätten, Service-Stationen für Sport- und Freizeitgeräte, Hütten, Buden, Baracken usw.).
+[^5]: Eingefügt durch B vom 5. April 2017 (OS 72, 483; ABl 2017-09-29). In Kraft seit 1. Dezember 2017.
