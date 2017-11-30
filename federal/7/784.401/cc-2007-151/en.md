@@ -4,8 +4,8 @@ sr: "784.401"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Radio- und Fernsehverordnung vom 9. März 2007 (RTVV)"
 lang: "en"
-version: "2017-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20171101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20171101-en-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20171201/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20171201-en-pdf-a.pdf"
 format: "pdf"
 ---
 

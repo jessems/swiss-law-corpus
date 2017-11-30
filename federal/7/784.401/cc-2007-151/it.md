@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Ordinanza del 9 marzo 2007 sulla radiotelevisione (ORTV)"
 short: "ORTV"
 lang: "it"
-version: "2017-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20171101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20171101-it-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20171201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20171201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla radiotelevisione
 784.401
 
 (ORTV)
-del 9 marzo 2007 (Stato 1° novembre 2017)
+del 9 marzo 2007 (Stato 1° dicembre 2017)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 24 marzo 20061 sulla radiotelevisione (LRTV),
@@ -121,6 +121,7 @@ k.4 il momento in cui hanno iniziato l’emittenza del programma.
 
 di notificazione è limitato alle indicazioni di cui al capoverso 1 lettere a–e.
 3 L’UFCOM può pubblicare le indicazioni notificate.
+
 4 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
 
 cazioni (DATEC5) stabilisce quali modifiche della fattispecie sottoposta all’obbligo
@@ -160,9 +161,9 @@ Protezione della gioventù
 
 sioni nocive per la gioventù mediante un segnale acustico o un simbolo ottico durante tutta la durata della trasmissione.
 2 Mediante adeguate misure tecniche le emittenti di televisione in abbonamento sono
-
 tenute a offrire ai loro abbonati la possibilità di impedire ai minorenni l’accesso a
 trasmissioni nocive per la gioventù.
+
 Art. 5
 
 Quote minime di opere europee e di produzioni indipendenti
@@ -222,6 +223,7 @@ che non trasmettono alcun programma a diffusione limitata.7
 forniti nell’ambito della promozione cinematografica. L’UFCOM decide, d’intesa
 con l’UFCOM della cultura, l’importo di un’eventuale tassa di promozione cinematografica. Tutte le spese affrontate durante l’esercizio annuo per l’acquisto, la produzione o la coproduzione di lungometraggi, documentari o film d’animazione svizzeri
 sono computate.
+
 3 L’utilizzazione della tassa di promozione cinematografica è retta dall’articolo 15
 capoversi 2 e 3 della legge del 14 dicembre 20018 sul cinema.
 
@@ -240,9 +242,11 @@ capoverso 4 LRTV.
 2 La SSR è tenuta a trasmettere quotidianamente in ogni lingua ufficiale almeno una
 
 trasmissione informativa elaborata in linguaggio gestuale.
+
 3 La SSR è tenuta a trasmettere annualmente in ogni regione linguistica almeno
 
 24 trasmissioni televisive con descrizione audio per gli ipovedenti.9
+
 4 I contenuti da sottotitolare e la portata delle altre prestazioni che la SSR deve
 
 fornire, come pure lo scadenziario di attuazione sono fissati in un accordo concluso
@@ -299,7 +303,6 @@ lingue.12
 ogni emittente l’UFCOM determina anticipatamente l’importo massimo
 dell’indennizzo in base ai mezzi disponibili e all’importo previsto delle spese computabili, risultante dall’adempimento dell’obbligo di cui al capoverso 3. Il conteggio
 definitivo è effettuato non appena l’emittente presenta il conteggio finale.13
-
 Art. 914
 
 Obblighi di diffusione
@@ -370,7 +373,6 @@ degli organi specializzati della Confederazione che secondo l’OAll sono respon
 pericoli naturali.
 
 3 L’organo che ordina la diffusione provvede affinché le emittenti siano informate
-
 tempestivamente e dettagliatamente.
 4 La diffusione ha luogo:
 
@@ -403,6 +405,7 @@ Informazione nelle situazioni di crisi
 
 consentono più l’accesso diretto alle fonti d’informazione ufficiali della Confederazione nella stessa misura per tutte le emittenti, i primi programmi radiofonici della
 SSR hanno la priorità.
+
 2 La Cancelleria federale garantisce che le emittenti non autorizzate abbiano accesso
 
 immediatamente e gratuitamente ai dati elettronici grezzi della SSR.
@@ -440,6 +443,7 @@ costi di produzione.
 2 Per pubblicità occulta si intende la presentazione a carattere pubblicitario di beni,
 
 servizi o idee in trasmissioni redazionali, in particolare a titolo oneroso.
+
 3 Non è considerata sponsorizzazione la coproduzione di una trasmissione da parte
 
 di persone fisiche e giuridiche che svolgono un’attività nel settore radiofonico o
@@ -463,6 +467,7 @@ mediante la dicitura «pubblicità».18
 3 Le emissioni pubblicitarie radiofoniche che costituiscono un’unità a sé stante e non
 
 sono chiaramente riconoscibili in quanto tali non possono durare più di 60 secondi.
+
 4 I collaboratori ai programmi di emittenti radiofoniche locali o regionali le cui zone
 
 di copertura comprendono meno di 150 000 abitanti di almeno 15 anni d’età possono
@@ -618,6 +623,7 @@ sottolineare il tenore alcolico.
 2 Nessuna pubblicità per le bevande alcoliche può essere trasmessa prima, durante e
 
 dopo le trasmissioni indirizzate ai bambini o agli adolescenti.
+
 3 Le offerte di vendita di bevande alcoliche sono vietate.
 4 Nei programmi sottoposti a un divieto in materia di pubblicità per le bevande
 
@@ -640,10 +646,12 @@ Pubblicità politica
 1 Per partito politico si intende un gruppo di persone che partecipa a elezioni popo-
 
 lari.
+
 2 Per cariche politiche si intendono le cariche conferite da un’elezione popolare.
 3 Il divieto di pubblicità per temi oggetto di votazione popolare si applica a partire
 
 dal momento in cui l’autorità competente rende nota la data della votazione.
+
 Art. 1819
 
 Inserimento della pubblicità
@@ -652,6 +660,7 @@ Inserimento della pubblicità
 1 Gli spot pubblicitari possono essere diffusi isolatamente tra una trasmissione e
 
 l’altra e durante la trasmissione di manifestazioni sportive.
+
 2 Le seguenti trasmissioni possono essere interrotte da pubblicità una volta per ogni
 
 periodo programmato di almeno 30 minuti:
@@ -670,12 +679,15 @@ i notiziari e le trasmissioni di attualità politica.
 3 Non è ammesso interrompere con pubblicità le trasmissioni per bambini e la tra-
 
 smissione di servizi religiosi.
+
 4 A tutte le altre trasmissioni, in particolare serie, seriali e documentari, non si appli-
 
 cano restrizioni.
+
 5 Durante la trasmissione di avvenimenti che includono pause, la pubblicità può
 
 essere inserita, oltre ai casi previsti dal capoverso 2, solo nelle pause.
+
 6 Nelle trasmissioni composte di parti autonome, l’inserimento della pubblicità è
 
 autorizzato soltanto fra queste parti.
@@ -726,13 +738,13 @@ servizi dello sponsor.
 2 Ogni citazione dello sponsor deve stabilire un rapporto esplicito tra lo sponsor e la
 
 trasmissione.
+
 3 La citazione dello sponsor non può indurre direttamente alla conclusione di un
 
 negozio giuridico riguardante beni o servizi, in particolare facendo specifici riferimenti promozionali a tali beni o servizi.
-4 Durante la diffusione di una trasmissione televisiva è consentito ricordare breve-
-
-mente il rapporto di sponsorizzazione (insert). Lo sponsor può essere citato una volta
+4 Durante la diffusione di una trasmissione televisiva è consentito ricordare brevemente il rapporto di sponsorizzazione (insert). Lo sponsor può essere citato una volta
 ogni dieci minuti. Nelle trasmissioni per bambini gli insert sono vietati.
+
 Art. 2123
 
 Inserimento di prodotti
@@ -743,7 +755,6 @@ Inserimento di prodotti
 trasmissione (inserimento di prodotti). All’inserimento di prodotti si applicano le
 norme sulla sponsorizzazione, sempre che il presente articolo non preveda altrimenti.
 2 Gli inserimenti di prodotti non sono ammessi nelle trasmissioni per bambini, nei
-
 documentari né nelle trasmissioni religiose, salvo se lo sponsor mette a disposizione
 gratuitamente soltanto beni o servizi di valore non significativo, per esempio a titolo
 di aiuti alla produzione o premi, senza versare ulteriori compensi.
@@ -815,7 +826,6 @@ durante il resto della giornata gli spot pubblicitari non devono eccedere
 12 minuti nell’arco di un’ora d’orologio.
 
 3 La pubblicità a schermo ripartito e la pubblicità virtuale sono vietate, salvo nella
-
 trasmissione di manifestazioni sportive.
 4 La diffusione di trasmissioni di televendita è vietata.
 5 La SSR può autopromuoversi nei suoi programmi radiofonici, per quanto tale
@@ -848,8 +858,8 @@ Radiotelevisione. O
 784.401
 
 7 Le citazioni degli sponsor nei programmi radiofonici della SSR possono contenere
-
 solo elementi necessari per identificare lo sponsor.27
+
 Art. 23
 
 Pubblicità e sponsorizzazione nell’ulteriore offerta editoriale
@@ -889,11 +899,15 @@ nell’emittente
 
 per un volume di almeno il 5 per cento nel caso di un’emittente concessionaria o di
 almeno un terzo nel caso di un’emittente senza concessione deve essere notificato.
+
 2 Deve parimenti essere notificato ogni trasferimento che modifichi la posizione di
 
 dominanza economica all’interno dell’emittente.
 3 La notificazione deve avvenire entro un mese.
-4 Le emittenti senza concessione le cui spese annue d’esercizio ammontano al massimo a 1 milione di franchi sono esentate dall’obbligo di notificazione.29
+
+4 Le emittenti senza concessione le cui spese annue d’esercizio ammontano al mas-
+
+simo a 1 milione di franchi sono esentate dall’obbligo di notificazione.29
 
 27
 28
@@ -924,8 +938,11 @@ concessione.
 2 Devono essere notificate anche tutte le modifiche delle partecipazioni sottoposte
 
 all’obbligo di notificazione secondo il capoverso 1.
+
 3 La notificazione deve avvenire entro un mese.
-4 Le emittenti senza concessione le cui spese annue d’esercizio ammontano al massimo a 1 milione di franchi sono esentate dall’obbligo di notificazione.30
+4 Le emittenti senza concessione le cui spese annue d’esercizio ammontano al mas-
+
+simo a 1 milione di franchi sono esentate dall’obbligo di notificazione.30
 
 Art. 26
 
@@ -953,7 +970,6 @@ Relazione annuale e conto annuale delle emittenti
 
 superano 1 milione di franchi devono presentare una relazione annuale.31
 2 La relazione annuale di un’emittente concessionaria deve contenere segnatamente
-
 le seguenti indicazioni:
 
 30
@@ -1021,6 +1037,7 @@ sponsorizzazione.
 3 La relazione annuale di un’emittente senza concessione deve segnatamente conte-
 
 nere le seguenti indicazioni:
+
 a.35 le informazioni di cui al capoverso 2 lettere a, b, f, g ed i;
 b.
 
@@ -1074,6 +1091,7 @@ contabilità separata secondo l’articolo 41 capoverso 2 LRTV.37
 6 Il conto economico e il bilancio devono essere allestiti secondo un piano contabile
 
 particolare.38
+
 7 La relazione annuale e il conto annuale devono essere presentati all’UFCOM entro
 
 la fine di aprile dell’anno successivo.
@@ -1087,7 +1105,6 @@ Obbligo di registrazione
 senza sponsorizzazione sono esentate dall’obbligo di registrazione. Il programma
 deve poter essere ricostruito mediante elenchi dei brani trasmessi.
 2 Su domanda dell’autorità di vigilanza, le emittenti di cui al capoverso 1 sono
-
 tenute a procurare e consegnare i titoli dei brani musicali trasmessi.
 3 La
 
@@ -1180,9 +1197,9 @@ suo consenso scritto.
 
 sari provvedimenti tecnici e organizzativi contro il trattamento abusivo dei dati da
 esso impiegati.
-3 L’UFCOM può trasmettere i dati di cui al capoverso 1 per lavori statistici e scienti-
 
-fici per quanto sia garantito che i destinatari rispettano la protezione dei dati.
+3 L’UFCOM può trasmettere i dati di cui al capoverso 1 per lavori statistici e scientifici per quanto sia garantito che i destinatari rispettano la protezione dei dati.
+
 Art. 32
 
 Pubblicazione dei risultati statistici
@@ -1196,7 +1213,6 @@ bili mediante una procedura di richiamo.
 dere qualsiasi identificazione di una persona fisica o giuridica, eccetto che i dati
 trattati siano stati resi accessibili al pubblico dall’UFCOM o dalla persona in questione oppure che essa vi acconsenta.
 3 L’utilizzazione o la riproduzione dei risultati statistici secondo il capoverso 1 è
-
 libera a condizione d’indicarne la fonte. L’UFCOM può prevedere eccezioni.
 
 41
@@ -1235,7 +1251,6 @@ Archivi di altre emittenti svizzere
 
 sioni di altre emittenti svizzere.
 2 Le trasmissioni, conservate in modo durevole con il sostegno dell’UFCOM, vanno
-
 rese accessibili al pubblico in forma idonea per un utilizzo privato e scientifico,
 rispettando i diritti di terzi.
 
@@ -1248,10 +1263,12 @@ Riscossione della tassa di concessione
 1 Sono considerate entrate lorde da pubblicità e sponsorizzazione tutti i proventi
 
 derivanti da pubblicità e sponsorizzazione che nel programma di un’emittente concessionaria sono incassati dalla stessa o da terzi.
+
 2 La tassa di concessione ammonta, per anno civile, a 0,5 per cento delle entrate
 
 lorde superiori a 500 000 franchi. Se la tassa è dovuta soltanto per una parte
 dell’anno, la franchigia è ridotta pro rata.
+
 3 La tassa è riscossa in funzione delle entrate lorde dell’anno civile precedente.
 4 Nei primi due anni d’esercizio dell’emittente, l’importo della tassa è calcolato in
 
@@ -1275,6 +1292,7 @@ Radiotelevisione. O
 cessato e per l’anno civile precedente è calcolata in base alle entrate lorde di questi
 due anni. Se l’importo riscosso fino alla cessazione dell’esercizio risulta eccessivo o
 insufficiente, si procede a un rimborso o alla riscossione della differenza.
+
 6 L’UFCOM verifica le entrate lorde notificate e stabilisce l’importo della tassa
 
 mediante decisione formale. Esso può affidare la verifica a periti esterni.
@@ -1301,10 +1319,10 @@ emittenti concessionarie che sono captati nella zona di copertura interessata. U
 simile programmazione deve in particolare tener conto delle minoranze linguistiche
 e culturali nella zona di copertura interessata.
 2 In una simile programmazione radiofonica la diffusione della pubblicità non è
+
 ammessa, ad eccezione dell’autopromozione che serve prevalentemente a consolidare il legame con il pubblico, compresi i riferimenti a partenariati ai sensi
 dell’articolo 22 capoverso 6. La concessione può prevedere la diffusione di pubblicità per le emittenti che forniscono un contributo particolare alla formazione di operatori dei media in una zona di copertura con meno di 75 000 abitanti di almeno
 15 anni d’età.
-
 Art. 3745
 
 44
@@ -1349,10 +1367,9 @@ b.
 per le altre emittenti radiofoniche e televisive: al massimo al 70 per cento dei
 loro costi d’esercizio.47
 
-2 Il
-
-DATEC riesamina di regola dopo cinque anni le partecipazioni al canone
+2 Il DATEC riesamina di regola dopo cinque anni le partecipazioni al canone
 dell’emittente e se del caso le fissa nuovamente.
+
 Art. 4048
 
 Amministrazione delle quote di partecipazione al canone da parte
@@ -1363,6 +1380,7 @@ della Confederazione
 
 conformemente all’articolo 68a capoverso 1 lettere b–e e g, nonché all’articolo 109a
 capoversi 1 e 2 LRTV sono esposti nel bilancio della Confederazione.
+
 2 L’UFCOM pubblica il provento e l’utilizzazione delle quote di partecipazione al
 
 canone secondo il capoverso 1.
@@ -1371,7 +1389,9 @@ Art. 41
 Obblighi del concessionario
 (art. 41 cpv. 1 LRTV)
 
-1 Le emittenti titolari di una concessione con partecipazione al canone devono allestire:
+1 Le emittenti titolari di una concessione con partecipazione al canone devono alle-
+
+stire:
 
 46
 47
@@ -1458,7 +1478,6 @@ trasmette alle cerchie interessate tutti i documenti rilevanti per la
 valutazione della candidatura. Il candidato può invocare un interesse privato preponderante e chiedere che determinate indicazioni non siano trasmesse. Al termine della
 procedura, il candidato ha la possibilità di esprimersi sulle osservazioni formulate
 dalle cerchie interessate.
-
 5 Se tra la pubblicazione del concorso pubblico e il rilascio della concessione inter-
 
 vengono cambiamenti straordinari, l’autorità concedente può adeguare, sospendere o
@@ -1478,11 +1497,13 @@ Concessioni per programmi di breve durata
 
 locali o regionali di breve durata diffusi via etere. Un programma può essere diffuso
 durante 30 giorni al massimo nell’arco di 60 giorni al massimo.
+
 2 Un’emittente riceve, per anno civile, al massimo una concessione di cui sopra.
 3 Le concessioni per i programmi di breve durata sono rilasciate su domanda e senza
 
 concorso pubblico, se il numero di emittenti interessate è prevedibilmente inferiore
 alle frequenze disponibili.
+
 4 Le concessioni per i programmi di breve durata possono essere rilasciate segnata-
 
 mente in occasione di un avvenimento importante nella zona di copertura per sostenere le attività di insegnamento e di formazione o nell’ambito di attività giovanili.
@@ -1652,10 +1673,12 @@ cui spese d’esercizio annue per la diffusione del programma e il trasporto del
 2 Il DATEC fissa le spese minime per utente in base alle quali l’emittente ha diritto a
 
 un contributo e le prestazioni computabili come spese.
+
 3 Il credito disponibile è ripartito tra le emittenti aventi diritto ai contributi in fun-
 
 zione delle spese per utente. Le spese d’esercizio dell’anno precedente per la diffusione del programma e il trasporto del segnale costituiscono la base di calcolo.52
 3bis Un contributo non deve tuttavia superare un quarto di queste spese d’esercizio.
+
 Se, a causa di questa restrizione, il credito non viene esaurito, la somma rimanente è
 ripartita, secondo il principio di cui al capoverso 3, tra le emittenti aventi diritto ai
 contributi le cui spese d’esercizio non sono ancora state coperte per un quarto.53
@@ -1670,6 +1693,7 @@ capoverso 3, per l’anno in questione l’emittente non ha diritto al contribut
 preventivo per l’anno di contributo, stimate sull’intero anno, costituiscono la base di
 calcolo. Se in base alle spese effettive il contributo versato è eccessivo o insufficiente, si procede a un rimborso o alla riscossione della differenza nell’ambito dei crediti
 disponibili.
+
 52
 53
 
@@ -1692,6 +1716,7 @@ Tecnologie di diffusione degne di promozione
 1 L’UFCOM può versare contributi per l’introduzione del «Terrestrial Digital Audio
 
 Broadcasting (T-DAB)».
+
 2 Il DATEC fissa previamente a partire da quando sono disponibili sufficienti possi-
 
 bilità di finanziamento alternative. A tale scopo tiene conto in particolare della
@@ -1707,6 +1732,7 @@ Genere e modalità dei contributi
 1 I contributi all’introduzione di nuove tecnologie di diffusione sono versati solo su
 
 domanda.
+
 2 Sono versati solo a emittenti svizzere.
 3 Il contributo ammonta al massimo all’80 per cento dei costi di diffusione del
 
@@ -1769,8 +1795,8 @@ diffondendo regolarmente contributi svizzeri o occupandosi regolarmente di
 temi svizzeri.
 
 2 I programmi esteri secondo il capoverso 1 e la zona in cui devono essere diffusi su
-
 linea sono elencati nell’allegato.
+
 Art. 53
 
 Numero massimo di programmi con diritto di accesso
@@ -1799,11 +1825,13 @@ Fornitori di servizi di telecomunicazione obbligati alla diffusione
 1 Sono obbligati alla diffusione i fornitori di servizi di telecomunicazione che dif-
 
 fondono programmi e raggiungono almeno 100 economie domestiche.
+
 1bis Il DATEC può abolire l’obbligo di diffusione analogica dei programmi televisivi
 
 secondo gli articoli 59 e 60 LRTV, se questi vengono diffusi in modalità digitale e
 vengono captati in modalità digitale da una maggioranza preponderante del pubblico. Esso può decidere l’esonero per tutti i programmi o solo per alcuni di essi ed
 estenderlo a tutto il Paese o solo a determinate regioni.58
+
 2 ...59
 3 ...60
 
@@ -1841,6 +1869,7 @@ zione tecnica diversa da quella dell’emittente, i programmi e i servizi abbina
 
 vizi che servono alla preparazione tecnica dei programmi, il DATEC può dichiarare
 tali norme obbligatorie se è necessario per garantire la pluralità delle opinioni.
+
 3 Il fornitore di servizi di telecomunicazione permette all’emittente di gestire le sue
 
 relazioni con la clientela. Essi disciplinano contrattualmente l’attuazione tecnica e
@@ -1886,7 +1915,6 @@ fissa l’inizio del periodo di riscossione in modo scaglionato.
 
 persona soggetta al canone può chiedere una fattura trimestrale per
 l’economia domestica cui appartiene.
-
 62
 63
 
@@ -1904,6 +1932,7 @@ Telecomunicazioni
 3 L’organo di riscossione emette la fattura nel primo mese del periodo di fattura-
 
 zione.
+
 4 Per la fatturazione l’organo di riscossione si basa sulla costituzione dell’economia
 
 domestica che gli è stata comunicata all’inizio del primo mese del periodo di riscossione del canone conformemente all’articolo 67 capoverso 3.
@@ -1915,9 +1944,11 @@ Esigibilità, ricupero, rimborso e prescrizione
 1 Il canone è esigibile 60 giorni dopo l’emissione di una fattura annuale e 30 giorni
 
 dopo l’emissione di una fattura trimestrale.
+
 2 Se l’organo di riscossione ha omesso di fatturare il canone o la fattura risulta
 
 errata, esso procede al ricupero o al rimborso dell’importo corrispondente.
+
 3 Il termine di prescrizione per il canone decorre a partire dall’esigibilità del canone
 
 ed è di cinque anni.
@@ -1948,9 +1979,8 @@ per l’avvio di un’esecuzione giustificata
 
 20.–
 
-2 Con ogni fattura l’organo di riscossione del canone informa le economie domesti-
+2 Con ogni fattura l’organo di riscossione del canone informa le economie domestiche di tipo privato e le collettività di questi emolumenti.
 
-che di tipo privato e le collettività di questi emolumenti.
 Art. 61
 
 Esenzione dal canone
@@ -1960,11 +1990,13 @@ Esenzione dal canone
 
 di tipo privato adempie ancora la condizione per l’esenzione dal canone conformemente all’articolo 69b capoverso 1 lettera a LRTV. Se tale condizione non è più
 adempiuta, l’organo di riscossione riscuote il canone a decorrere dal mese successivo alla data in cui è stato constatato il mancato adempimento.
+
 2 I componenti di un’economia domestica sono tenuti a informare immediatamente
 
 l’organo di riscossione se non è più adempiuta la condizione per l’esenzione
 dell’economia domestica dal canone conformemente all’articolo 69b capoverso 1
 lettera a LRTV.
+
 3 Sono esentati dall’obbligo di pagare il canone:
 
 a.
@@ -2010,6 +2042,7 @@ DATEC.
 2 Se viene istituito un tale organo, la sua designazione ufficiale è «Ufficio svizzero di
 
 riscossione del canone radiotelevisivo».
+
 3 Il DATEC e l’organo di riscossione disciplinano in un contratto i dettagli relativi al
 
 mandato di prestazioni e alla remunerazione dell’organo di riscossione del canone.
@@ -2023,6 +2056,7 @@ Presentazione dei conti e revisione
 contabile riconosciuta conformemente all’articolo 962a del diritto delle obbligazioni
 (CO)64 e all’ordinanza del 21 novembre 201265 sulle norme contabili riconosciute.
 2 L’organo di riscossione è tenuto a effettuare una revisione ordinaria.
+
 3 Esso redige una relazione sulla gestione conformemente all’articolo 958 capover-
 
 so 2 CO. Sono applicabili i requisiti supplementari conformemente all’articolo 961
@@ -2136,6 +2170,7 @@ rettifica di forniture di dati lacunose.
 
 zato o tramite i Comuni, i dati sulle economie domestiche di tipo privato e sulle
 collettività di tutte le persone registrate sul proprio territorio.
+
 4 I dati vanno forniti all’organo di riscossione mensilmente entro i primi tre giorni
 
 lavorativi di ogni mese. Ogni fornitura contiene solo le modifiche sopraggiunte dopo
@@ -2198,20 +2233,23 @@ Importo del canone
 1 La cifra d’affari annua minima che determina l’obbligo di pagare il canone per le
 
 imprese ammonta a 500 000 franchi.
+
 2 Il canone annuo per un’impresa ammonta, in base al livello di cifra d’affari, a:
 Cifra d’affari in franchi
-
-Canone in franchi
 
 a.
 
 Livello 1
+
+Canone in franchi
 
 da
 
 500 000 a
 
 999 999
+
+365
 
 b.
 
@@ -2265,25 +2303,19 @@ Livello 6
 
 Art. 67c
 
-365
-
 Gruppi di imprese assoggettati al canone
 (art. 70 LRTV)
 
 1 Sono considerate imprese ai sensi dell’articolo 70 capoverso 2 LRTV anche le
-
 imprese che si riuniscono esclusivamente per il versamento del canone per le imprese (gruppi di imprese assoggettati al canone). Il gruppo di imprese assoggettato al
 canone deve essere costituito da almeno 30 imprese.
 2 Per determinare la cifra d’affari complessiva di un gruppo di imprese assoggettato
-
 al canone sono sommate tutte le cifre d’affari dei suoi membri.
 3 Il gruppo di imprese assoggettato al canone sottostà all’obbligo di pagare il canone
-
 in vece dei suoi membri. La responsabilità solidale dei membri del gruppo è retta
 dall’articolo 15 capoverso 1 lettera c della legge del 12 giugno 200971 sull’IVA
 (LIVA) e dall’articolo 22 dell’ordinanza del 27 novembre 200972 sull’IVA (OIVA).
 4 L’articolo 13 LIVA e gli articoli 15–20 capoversi 1 e 2 OIVA si applicano per
-
 analogia alla costituzione, alle modifiche nella composizione del gruppo, allo scioglimento e alla rappresentanza del gruppo di imprese assoggettato al canone. Le
 domande di costituzione di un gruppo e di entrata in un gruppo, nonché le notifiche
 di uscita da un gruppo e di scioglimento dello stesso sono comunicate per scritto
@@ -2331,7 +2363,9 @@ Fatturazione
 (art. 70a LRTV)
 
 1 L’AFC invia mensilmente fatture elettroniche annuali alle imprese assoggettate al
+
 canone, la prima volta in febbraio e l’ultima volta in ottobre di un anno.
+
 2 Non appena l’AFC dispone di tutte le informazioni che le permettono di classificare un’impresa in una categoria tariffaria, nell’invio successivo essa fattura per via
 elettronica all’impresa l’importo complessivo del canone.
 3 Se ha omesso di fatturare il canone o la fattura risulta errata, l’AFC recupera o
@@ -2373,10 +2407,9 @@ RS 641.201
 33
 
 784.401
+a.
 
 Telecomunicazioni
-
-a.
 
 l’aumento o la diminuzione delle rettifiche di valore dei crediti (variazione
 del delcredere);
@@ -2542,6 +2575,7 @@ Fornitura del segnale per la sintesi
 
 prima diffusione o dei diritti d’esclusiva mettono senza indugio il segnale a disposizione di altre emittenti che ne fanno domanda per allestire una sintesi. La domanda
 deve essere presentata al più tardi 48 ore prima dell’avvenimento.
+
 2 L’emittente terza assume i costi causati dall’accesso al segnale. Questi costi com-
 
 prendono le spese per gli oneri tecnici e in materia di personale, nonché un indennizzo per i costi supplementari connessi alla concessione del diritto alla sintesi.
@@ -2551,7 +2585,6 @@ Libero accesso ad avvenimenti di grande importanza sociale
 (art. 73 cpv. 1 LRTV)
 
 1 Il libero accesso a un avvenimento di grande importanza sociale è assicurato se
-
 almeno l’80 per cento delle economie domestiche in ogni regione linguistica può
 captare la trasmissione senza spese supplementari.
 2 Gli avvenimenti di grande importanza sociale devono di norma essere accessibili al
@@ -2596,6 +2629,7 @@ no indicazioni sull’evoluzione della radiotelevisione nell’ambito dei progra
 della società, dell’economia e della tecnica e permettono quindi all’amministrazione
 e al settore di reagire a tali sviluppi.
 3 L’UFCOM decide dell’attribuzione dei contributi ai progetti di ricerca. I contributi
+
 sono di regola attribuiti sulla base di un concorso pubblico; l’UFCOM può fissare
 temi prioritari e determinare la quota massima di un contributo rispetto ai costi
 computabili di un progetto di ricerca.
@@ -2684,10 +2718,12 @@ Principio
 1 Gli emolumenti amministrativi riscossi secondo l’articolo 100 LRTV sono calco-
 
 lati in funzione del tempo impiegato.
+
 2 La tariffa oraria è di 210 franchi.77
 3 Per la determinazione della tassa di concessione è riscosso un emolumento ammi-
 
 nistrativo se con il suo comportamento l’emittente genera un onere straordinario.
+
 4 Per rilevare i dati di un’emittente sottoposta all’obbligo di notificazione e le modi-
 
 fiche della fattispecie secondo l’articolo 2, l’UFCOM riscuote un emolumento
@@ -2722,10 +2758,8 @@ Riduzione dell’emolumento amministrativo
 il rilascio, la modifica o la soppressione di una concessione relativa
 all’emittenza di un programma radiotelevisivo si applica una tariffa oraria ridotta, di
 84 franchi.78
+2 Possono beneficiare di una riduzione supplementare dell’emolumento amministrativo di cui al capoverso 1 e di una riduzione degli emolumenti relativi allo svolgimento di altre attività:
 
-2 Possono beneficiare di una riduzione supplementare dell’emolumento amministra-
-
-tivo di cui al capoverso 1 e di una riduzione degli emolumenti relativi allo svolgimento di altre attività:
 a.
 
 le emittenti cui è stata rilasciata una concessione per la diffusione di un programma senza pubblicità;
@@ -2802,6 +2836,7 @@ Importo disponibile
 1 Per gli scopi di utilizzazione di cui all’articolo 109a capoversi 1 e 2 LRTV sono a
 
 disposizione 45 milioni di franchi.
+
 2 L’UFCOM determina gli importi da destinare ai vari scopi conformemente agli
 
 articoli 84 e 85.
@@ -2810,9 +2845,7 @@ Art. 83
 Utilizzazione per la formazione e la formazione continua
 (art. 109a cpv. 1 lett. a LRTV)
 
-1 Su domanda, l’UFCOM sostiene la formazione e la formazione continua dei colla-
-
-boratori delle emittenti con partecipazione al canone. Sostiene formazioni e formazioni continue nell’ambito delle capacità e delle competenze giornalistiche, della
+1 Su domanda, l’UFCOM sostiene la formazione e la formazione continua dei collaboratori delle emittenti con partecipazione al canone. Sostiene formazioni e formazioni continue nell’ambito delle capacità e delle competenze giornalistiche, della
 gestione della redazione, della garanzia della qualità nonché in campo tecnico e
 tecnico–finanziario, purché esse contribuiscano all’adempimento del mandato di
 prestazioni.
@@ -2857,8 +2890,8 @@ e.
 l’organizzazione di seminari per la formazione continua, innanzitutto nel settore dei nuovi media, rivolti ai collaboratori delle emittenti con partecipazione al canone.
 
 3 Purché non siano coperti da altre prestazioni dell’ente pubblico, sono computabili
-
 segnatamente:
+
 a.
 
 i costi dei corsi per offerte ai sensi del capoverso 2 lettera a;
@@ -2930,7 +2963,10 @@ Data del passaggio
 1 Il nuovo canone radiotelevisivo subentrerà al canone di ricezione (cambiamento di
 
 sistema) il 1° gennaio 2019.87
-2 Fino al cambiamento di sistema, l’Ufficio svizzero di riscossione del canone radiotelevisivo (organo di riscossione attuale) riscuote il canone di ricezione conformemente al diritto previgente (art. 58–70 e 101 della LF del 24 marzo 200688 sulla
+
+2 Fino al cambiamento di sistema, l’Ufficio svizzero di riscossione del canone radio-
+
+televisivo (organo di riscossione attuale) riscuote il canone di ricezione conformemente al diritto previgente (art. 58–70 e 101 della LF del 24 marzo 200688 sulla
 radiotelevisione [LRTV 2006], nonché art. 57–67 previgenti89).
 3 Il canone radiotelevisivo è riscosso a partire dal cambiamento di sistema.
 
@@ -2965,15 +3001,15 @@ Prima fatturazione del canone per le economie domestiche di tipo
 privato e le collettività
 
 1 Nel primo anno di riscossione del canone, per le economie domestiche di tipo
+
 privato e le collettività è prevista una fatturazione scaglionata secondo l’articolo 58
 capoverso 1. L’organo di riscossione definisce periodi di riscossione del canone
 ridotti compresi tra uno e 11 mesi.
 2 Tutte le fatture di cui al capoverso 1 sono emesse nel primo mese del periodo di
-
 riscossione del canone e sono esigibili entro 30 giorni.
 3 Una parte delle economie domestiche di tipo privato e delle collettività riceve già
-
 una fattura su 12 mesi. L’esigibilità è disciplinata nell’articolo 59 capoverso 1.
+
 87
 88
 89
@@ -3004,6 +3040,7 @@ relativi a tutte le specificità.
 2 L’organo di riscossione conferma all’autorità competente per la fornitura di dati
 
 che quest’ultima è avvenuta conformemente alle prescrizioni legali e in modo tecnicamente ineccepibile o segnala eventuali mancanze riscontrate.
+
 3 Un contributo conformemente all’articolo 69g capoverso 4 LRTV ammonta al
 
 massimo a:
@@ -3093,9 +3130,10 @@ Fine del sistema del canone di ricezione
 al cambiamento di sistema, comprese le competenze, continueranno ad applicarsi gli
 articoli 68–70 e 101 capoverso 1 LRTV 200693 nonché gli articoli 57–67 previgenti94 della presente ordinanza, sempre che il presente articolo non disponga diversamente.
 2 Dopo il cambiamento di sistema, per un periodo limitato il DATEC può affidare la
-
 riscossione dei canoni di ricezione e i compiti a essa correlati all’organo di riscossione attuale o a un altro organo esterno.
-3 I crediti della Confederazione nei confronti delle persone e delle aziende assoggettate al canone, pendenti al momento del cambiamento di sistema, rimangono dovuti.
+3 I crediti della Confederazione nei confronti delle persone e delle aziende assogget-
+
+tate al canone, pendenti al momento del cambiamento di sistema, rimangono dovuti.
 4 Al termine dell’attività dell’organo di riscossione attuale o di un altro organo
 
 esterno di cui al capoverso 2, l’UFCOM assume tutti i compiti relativi alla riscossione del canone di ricezione. In deroga all’articolo 69 capoverso 5 LRTV 2006 le vie
@@ -3123,6 +3161,7 @@ Introduzione del canone per le imprese
 1 Se il cambiamento di sistema avviene nel corso del primo semestre di un anno
 
 civile, la classificazione nelle categorie tariffarie si basa sulla cifra d’affari complessiva del periodo fiscale dell’imposta sul valore aggiunto, conclusosi due anni prima.
+
 2 Nel primo anno, l’AFC fattura per via elettronica il canone nel primo mese dopo il
 
 cambiamento di sistema a tutte le imprese assoggettate al canone, per le quali sono
@@ -3154,15 +3193,16 @@ Domanda di esenzione dal canone
 (art 109c cpv. 1 LRTV)
 
 1 Una domanda di esenzione dal canone può essere presentata per scritto all’organo
-
 di riscossione in qualsiasi momento dopo il ricevimento della fattura.
 2 Ogni persona menzionata sulla fattura del canone può presentare una domanda.
 
 Quest’ultima vale per tutti i componenti dell’economia domestica in questione.
+
 3 L’organo di riscossione mette a disposizione un modulo di domanda. La domanda
 
 può essere presentata solo mediante tale modulo. L’UFCOM stabilisce il contenuto
 del modulo.
+
 4 Se la domanda è presentata entro 30 giorni dalla data della fattura annua o della
 
 prima fattura trimestrale di un periodo di riscossione del canone, in caso di accettazione della domanda l’esenzione si applica retroattivamente dall’inizio del periodo
@@ -3205,9 +3245,11 @@ Notifica di un apparecchio di ricezione
 1 Un apparecchio di ricezione di cui all’articolo 109c capoverso 4 LRTV deve essere
 
 notificato per scritto all’organo di riscossione.
+
 2 Ogni componente maggiorenne di un’economia domestica di tipo privato è respon-
 
 sabile della notifica.
+
 3 L’obbligo di pagare il canone decorre dal primo giorno del mese successivo alla
 
 predisposizione all’uso o alla messa in funzione di un apparecchio di ricezione.
@@ -3216,22 +3258,38 @@ predisposizione all’uso o alla messa in funzione di un apparecchio di ricezion
 di riscossione informa l’UFCOM delle nuove economie domestiche
 assoggettate al canone e dei relativi componenti.
 
+Capitolo 2a:96
+Disposizione transitoria relativa alla modifica del 25 ottobre 2017
+(art. 45 cpv. 1bis LRTV)
+
+Art. 96a
+1 Purché siano rispettate le condizioni di cui all’articolo 44 LRTV, le attuali conces-
+
+sioni con mandato di prestazioni (art. 38 e 43 LRTV) possono essere prorogate fino
+al 31 dicembre 2024, su richiesta dell’emittente.
+2 Alla data di scadenza della concessione, il DATEC può modificare le attuali con-
+
+cessioni o rifiutarne la proroga senza indennizzo, a condizione che ciò sia necessario
+a causa delle mutate condizioni di fatto o di diritto.
+
 Capitolo 3: Entrata in vigore
 (art. 114 cpv. 2 LRTV)
 
-Art. 9796
+Art. 9797
 La presente ordinanza entra in vigore il 1° aprile 2007.
 
 96
+97
 
 46
 
+Introdotto dal n. I dell’O del 25 ott. 2017, in vigore dal 1° dic. 2017 (RU 2017 5931).
 Originario art. 83.
 
 Radiotelevisione. O
 
 784.401
-Allegato 197
+Allegato 198
 (art. 38 lett. a)
 
 Emittenti radiofoniche con mandato di prestazioni e
@@ -3280,22 +3338,21 @@ impianti di trasmissione OUC e la misurazione della qualità
 della copertura
 
 1 L’Ufficio federale delle comunicazioni (UFCOM) attribuisce le frequenze OUC
-
 secondo il piano internazionale delle frequenze (Convenzione di Ginevra 84), le
 raccomandazioni determinanti dell’Unione internazionale delle telecomunicazioni
 (UIT) e le disposizioni svizzere. Nella coordinazione delle frequenze, per l’UFCOM
 sono determinanti gli articoli 4 e 5 della Convenzione di Ginevra 84.
 2 Per l’esercizio degli impianti di trasmissione OUC l’UFCOM tollera una deviazio-
 
-ne di frequenza massima di +/– 75 kHz con un tasso di deviazione massimo del 10
-per cento nella gamma tra i +/– 75 kHz e i +/– 85 kHz e una potenza di modulazione
-(potenza del segnale multiplex) massima di + 3 dBr. Stabilisce i dettagli della procedura di misurazione in una direttiva e verifica il rispetto di questi valori massimi da
-parte delle emittenti.
-97
+ne di frequenza massima di +/–75 kHz con un tasso di deviazione massimo del 10
+per cento nella gamma tra i +/–75 kHz e i +/–85 kHz e una potenza di modulazione
+(potenza del segnale multiplex) massima di +3 dBr. Per le misurazioni di questi
+
+98
 
 Introdotto dal n. II cpv. 1 dell’O del 4 lug. 2007 (RU 2007 3555). Aggiornato dai n. II
-delle O del 5 nov. 2014 (RU 2014 3849) e del 25 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 2151).
+delle O del 5 nov. 2014 (RU 2014 3849), del 25 mag. 2016 (RU 2016 2151) e del 25 ott.
+2017, in vigore dal 1° dic. 2017 (RU 2017 5931).
 
 47
 
@@ -3303,10 +3360,20 @@ delle O del 5 nov. 2014 (RU 2014 3849) e del 25 mag. 2016, in vigore dal 1° lug
 
 Telecomunicazioni
 
+parametri va applicata la raccomandazione UIT-R SM.1268-399 dell’Unione internazionale delle telecomunicazioni.
+2bis La deviazione di frequenza va misurata per una durata di almeno 20 minuti e il
+
+valore di picco va determinato in un intervallo di tempo di al massimo 10 secondi.
+Per la distribuzione cumulativa occorre applicare il metodo di misurazione 1E-5.
+
+2ter La potenza del segnale multiplex va misurata per una durata di almeno 20 minuti. La media del valore massimo viene determinata ogni secondo in un intervallo di
+tempo di 60 secondi. La misurazione avviene durante la diffusione di contenuti tipici
+di programma.
 3 La qualità della trasmissione è misurata con il sistema AO (registrazione automa-
 
 tica dell’analisi oggettiva). Le registrazioni AO sono effettuate per la ricezione
 mobile. Valgono anche per la ricezione stazionaria e quella portatile.
+
 4 L’UFCOM determina i parametri tecnici del sistema AO e la portata delle misura-
 
 zioni. Suddivide la qualità di ricezione in cinque livelli: molto buona, buona, sufficiente, insufficiente, molto insufficiente.
@@ -3325,6 +3392,7 @@ regionali in tutte le località con oltre 200 abitanti.
 
 quarta rete nel Cantone dei Grigioni in retoromancio sino a copertura di tutte le
 località con oltre 200 abitanti.
+
 3 Nelle sue regioni linguistiche la SSR garantisce la ricezione stazionaria, portatile e
 
 mobile di regola di qualità buona o sufficiente dei programmi destinati alle regioni
@@ -3340,6 +3408,17 @@ numero 4 garantiscono la ricezione stazionaria, portatile e mobile di regola di 
 buona o sufficiente. Nell’intera zona di copertura locale o regionale è garantita
 possibilmente su tutto il territorio una sufficiente qualità di copertura e ricezione.
 
+99
+
+48
+
+Il testo di questa raccomandazione è disponibile in francese o inglese all’indirizzo
+www.itu.int.
+
+784.401
+
+Radiotelevisione. O
+
 3.3
 
 Rinuncia alle frequenze OUC
@@ -3352,17 +3431,12 @@ interessata via etere terrestre tramite DAB+.
 
 verranno più attribuite per la diffusione di programmi radiofonici.
 
-48
-
-784.401
-
-Radiotelevisione. O
-
 4
 
-Zone di copertura per la diffusione nella banda OUC
+Zone di copertura per la diffusione via etere
 
-Alle emittenti radiofoniche con mandato di prestazioni vengono rilasciate concessioni per la diffusione nella banda OUC nelle seguenti zone di copertura:
+Sono rilasciate concessioni per la diffusione via etere a emittenti radiofoniche con
+mandato di prestazioni e partecipazione al canone nelle seguenti zone di copertura:
 1.
 
 Regione Ginevra
@@ -3381,13 +3455,13 @@ agglomerato Ginevra
 Regione Arco Lemanico
 Emittenti:
 4
-Concessione:
 con mandato di prestazioni
+Concessione:
 Zone di copertura: Cantone Ginevra e Vaud (senza distretti Pays-d’Enhaut e
 Aigle); distretto La Broye (FR); Comune Villeneuve
 (VD)
-Nucleo:
 agglomerati Ginevra, Losanna e Yverdon-les-Bains;
+Nucleo:
 circondario Vevey; Comuni Payerne e Villeneuve;
 autostrada A1 Nyon – Yverdon-les-Bains, autostrada A9
 Vevey – Vallorbe
@@ -3412,12 +3486,12 @@ autostrada A9 St-Maurice – Vevey
 Regione Basso Vallese
 Emittente:
 1
-Concessione:
 con mandato di prestazioni e partecipazione al canone
+Concessione:
 Zone di copertura: Basso Vallese tra Sierre e St-Maurice; autostrada A9
 Visp – Aigle
-Nucleo:
 agglomerati Sion e Sierre; Comuni Martigny, Orsières e
+Nucleo:
 Verbier; autostrada A9 Sion – Evionnaz
 
 5.
@@ -3425,10 +3499,18 @@ Verbier; autostrada A9 Sion – Evionnaz
 Regione Alto Vallese
 Emittente:
 1
+49
+
+784.401
+
 Concessione:
-con mandato di prestazioni e partecipazione al canone
-Zone di copertura: Alto Vallese fino a Sierre, autostrada A9 Salgesch – Sion
+Zone di copertura:
 Nucleo:
+
+Telecomunicazioni
+
+con mandato di prestazioni e partecipazione al canone
+Alto Vallese fino a Sierre, autostrada A9 Salgesch – Sion
 valle del Rodano da Fiesch a Salgesch; Comuni Stalden,
 Zermatt, Saas-Fee, Leukerbad
 
@@ -3437,35 +3519,25 @@ Zermatt, Saas-Fee, Leukerbad
 Regione Arco giurassiano
 Emittenti:
 2
-Concessione 1:
 con mandato di prestazioni e partecipazione al canone;
-
-49
-
-784.401
-Onere:
-
-Concessione 2:
-Zone di copertura:
-
-Nucleo 1:
-
-Nucleo 2:
-Nucleo 3:
-
-Telecomunicazioni
-
-la concessione obbliga l’emittente a fornire quotidianamente per i Cantoni Neuchâtel e Giura e per i circondari
+Concessione 1:
+la
+concessione obbliga l’emittente a fornire quotidianaOnere:
+mente per i Cantoni Neuchâtel e Giura e per i circondari
 del Cantone di Berna prestazioni informative che tengano conto delle rispettive caratteristiche politiche, economiche e culturali.
 con mandato di prestazioni
-Cantoni Neuchâtel e Giura; circondari La Neuveville,
+Concessione 2:
+Zone di copertura: Cantoni Neuchâtel e Giura; circondari La Neuveville,
 Courtelary, Moutier e Bienne (BE); agglomerato Yverdon; Comuni in riva al lago di Neuchâtel, Comuni sulla
 riva sinistra del lago di Bienne tra Bienne e La Neuveville
-agglomerato Neuchâtel; Comuni Le Locle e La-Chauxde-Fonds; Val-de-Travers e Val-de-Ruz, tratte LaChaux-de-Fonds – St.Imier, La-Chaux-de-Fonds – Les
+agglomerato Neuchâtel; Comuni Le Locle e La-ChauxNucleo 1:
+de-Fonds; Val-de-Travers e Val-de-Ruz, tratte LaChaux-de-Fonds – St.Imier, La-Chaux-de-Fonds – Les
 Bois
 Comuni Porrentruy e Delémont, autostrada A16 nel
+Nucleo 2:
 Cantone del Giura, tratte Delémont – La-Chaux-deFonds, Delémont – Moutier
-Comuni St-Imier, Tramelan, Tavannes e Moutier; autostrada A16 Moutier – Péry-Reuchenette; tratte Sonceboz
+Comuni St-Imier, Tramelan, Tavannes e Moutier; autoNucleo 3:
+strada A16 Moutier – Péry-Reuchenette; tratte Sonceboz
 – La Chaux-de-Fonds, Moutier –Delémont
 
 7.
@@ -3473,12 +3545,12 @@ Comuni St-Imier, Tramelan, Tavannes e Moutier; autostrada A16 Moutier – Péry-
 Regione Friburgo (programma in lingua francese)
 Emittente:
 1 (parte integrante di un programma bilingue)
-Concessione:
 con mandato di prestazioni e partecipazione al canone
+Concessione:
 Zone di copertura: circondari La Broye, La Sarine, La Glâne, La Veveyse,
 La Gruyère (FR), Payerne e Avenches (VD); agglomerato Friburgo; circondario See ad ovest della linea Muntelier – Barberêche
-Nucleo:
 agglomerato Friburgo, autostrada A12 Düdingen –
+Nucleo:
 Châtel-St-Denis
 
 8.
@@ -3486,12 +3558,19 @@ Châtel-St-Denis
 Regione Friburgo (programma in lingua tedesca)
 Emittente:
 1 (parte integrante di un programma bilingue)
-Concessione:
 con mandato di prestazioni e partecipazione al canone
+Concessione:
 Zone di copertura: circondari La Sarine, See e Sense; autostrada A 12
 Thörishaus – Berna-Forsthaus, autostrada A1 Kerzers –
 Berna-Forsthaus
+
+50
+
+Radiotelevisione. O
+
 Nucleo:
+
+784.401
 agglomerato Friburgo; Comuni Morat e Kerzers; autostrada A1 Morat – Berna-Brünnen, autostrada A12
 Friburgo – Thörishaus
 
@@ -3500,34 +3579,26 @@ Friburgo – Thörishaus
 Regione Biel/Bienne
 Emittente:
 1 (due programmi paralleli in lingua tedesca e francese)
-Concessione:
 con mandato di prestazioni e partecipazione al canone
-Zone di copertura: agglomerati Bienne e Grenchen; circondari Nidau,
-Büren, Aarberg (senza il Comune di Meikirch), La
-Neuveville e Erlach; Comuni Kerzers e Fräschels
-
-50
-
-Radiotelevisione. O
-
+Concessione:
+Zone di copertura: agglomerati Bienne e Grenchen; circondari Nidau, Büren, Aarberg (senza il Comune di Meikirch), La Neuveville e Erlach; Comuni Kerzers e Fräschels
+agglomerato Bienne; Comune Lyss; tratta Bienne – La
 Nucleo:
+Neuveville
+
 10.
 
 Regione Berna
 Emittenti:
 Concessione:
 Zone di copertura:
-
 Nucleo:
 
-784.401
-agglomerato Bienne; Comune Lyss; tratta Bienne – La
-Neuveville
 2
 con mandato di prestazioni
 circondari Berna, Fraubrunnen, Konolfingen, Seftigen,
 Schwarzenburg e Laupen; Comune Meikirch; autostrada
-A1 Berna – Koppigen, autostrada A6 Berna – ThunNord
+A1 Berna – Koppigen, autostrada A6 Berna – Thun-Nord
 agglomerato di Berna
 
 11.
@@ -3535,13 +3606,13 @@ agglomerato di Berna
 Regione città di Berna
 Emittente:
 1 (programma complementare senza scopo di lucro)
-Concessione:
 con mandato di prestazioni e partecipazione al canone
+Concessione:
 Zone di copertura: circondari Berna e Fraubrunnen; Comuni Meikirch,
 Frauenkappelen e Kehrsatz; autostrada A1 Berna –
 Koppigen, autostrada A6 Berna – Thun-Nord
-Nucleo:
 agglomerato Berna a nord-ovest sino a Münchenbuchsee
+Nucleo:
 e Schönbühl, a sud sino a Köniz/Kehrsatz
 
 12.
@@ -3549,13 +3620,13 @@ e Schönbühl, a sud sino a Köniz/Kehrsatz
 Regione Oberland bernese
 Emittente:
 1
-Concessione:
 con mandato di prestazioni e partecipazione al canone
+Concessione:
 Zone di copertura: circondari Thun, Niedersimmental, Obersimmental,
 Saanen, Frutigen, Interlaken e Oberhasli; autostrada A6
 Thun – Berna-Ostring, Gürbetal sino a Belp
-Nucleo:
 agglomerati Thun e Interlaken, Comuni sulle rive dei
+Nucleo:
 laghi di Thun e di Brienz; Comuni di Saanen, Gstaad,
 Schönried, Zweisimmen, Lenk, Adelboden, Frutigen,
 Kandersteg, Lauterbrunnen, Wengen, Mürren, Grindelwald e Meiringen
@@ -3565,35 +3636,39 @@ Kandersteg, Lauterbrunnen, Wengen, Mürren, Grindelwald e Meiringen
 Regione Emmental
 Emittente:
 1
-Concessione:
 con mandato di prestazioni e partecipazione al canone
-Zone di copertura: circondari Fraubrunnen, Burgdorf, Trachselwald, Konolfingen, Signau e Entlebuch; circondari Wangen e Aarwangen a sud della strada cantonale Herzogenbuchsee –
-Langenthal; parte sud del circondario di Willisau, delimitato dalla strada cantonale Huttwil – Ettiswil; Comune di
-Wolhusen; autostrada A6/A1 Thun-Nord – BernaWankdorf – Schönbühl nonché i Comuni che si trovano
-a est nel circondario di Berna
-Nucleo:
-circondari Entlebuch, Signau e Trachselwald; Comuni
-Rohrbach, Burgdorf e Oberburg; tratta Signau – Oberdiessbach
+Concessione:
 
 51
 
 784.401
 
+Zone di copertura:
+
+Nucleo:
+
 Telecomunicazioni
+
+circondari Fraubrunnen, Burgdorf, Trachselwald, Konolfingen, Signau e Entlebuch; circondari Wangen e Aarwangen a sud della strada cantonale Herzogenbuchsee –
+Langenthal; parte sud del circondario di Willisau, delimitato dalla strada cantonale Huttwil – Ettiswil; Comune di
+Wolhusen; autostrada A6/A1 Thun-Nord – BernaWankdorf – Schönbühl nonché i Comuni che si trovano a
+est nel circondario di Berna
+circondari Entlebuch, Signau e Trachselwald; Comuni
+Rohrbach, Burgdorf e Oberburg; tratta Signau – Oberdiessbach
 
 14.
 
 Regione Soletta/Olten
 Emittente:
 1
-Concessione:
 con mandato di prestazioni
+Concessione:
 Zone di copertura: Cantone di Soletta senza i circondari Thierstein e Dorneck; circondari Wangen a. A. e Büren (senza Comuni a
 sud ovest di Büren a. A.); circondari Aarwangen e Fraubrunnen a nord della linea Langenthal – Fraubrunnen;
 Comuni Aarau, Aarburg, Rothrist, Oftringen e Zofingen;
 autostrada A1 Berna-Wankdorf – Suhr
-Nucleo:
 zona pedemontana meridionale del Giura da Grenchen
+Nucleo:
 sino a Olten; Comuni Herzogenbuchsee, Langenthal,
 Aarburg, Rothrist, Oftringen e Zofingen; autostrada A1
 Oftringen – Rüdtligen
@@ -3606,6 +3681,10 @@ Concessione:
 Zone di copertura:
 Nucleo:
 
+16.
+
+52
+
 1
 con mandato di prestazioni
 Cantone Argovia; circondari Gösgen, Olten (SO) e
@@ -3616,19 +3695,21 @@ Olten-Zofingen (senza i Comuni a ovest della linea
 Trimbach – Rothrist); Comuni nella valle della Limmat
 da Neuenhof a Spreitenbach; autostrada A3 dalla biforcazione Birrfeld a Stein AG
 
-16.
-
 Regione Argovia centrale
 Emittente:
 1 (programma complementare senza scopo di lucro)
-Concessione:
 con mandato di prestazioni e partecipazione al canone
+Concessione:
 Zone di copertura: agglomerati Aarau, Lenzburg, Baden-Brugg e OltenZofingen (senza i Comuni a ovest della linea Trimbach –
 Rothrist); autostrada A1 Aarburg – Wettingen/Baden;
 tratta Lenzburg – Wohlen
-Nucleo:
-agglomerati Aarau, Lenzburg, Baden-Brugg e OltenZofingen (senza i Comuni a ovest della linea Trimbach –
+agglomerati Aarau, Lenzburg, Baden-Brugg e OltenNucleo:
+Zofingen (senza i Comuni a ovest della linea Trimbach –
 Rothrist); autostrada A1 da Aarburg – Wettingen/Baden
+
+784.401
+
+Radiotelevisione. O
 
 17.
 
@@ -3637,8 +3718,6 @@ Emittenti:
 Concessione:
 Zone di copertura:
 Nucleo:
-
-52
 
 2
 con mandato di prestazioni
@@ -3650,23 +3729,19 @@ Rheinfelden; Comuni Liestal, Sissach e Gelterkinden;
 autostrada A 2 Basilea sino alla galleria del Belchen
 compresa
 
-784.401
-
-Radiotelevisione. O
-
 18.
 
 Regione Basilea-città
 Emittente:
 1 (programma complementare senza scopo di lucro)
-Concessione:
 con mandato di prestazioni e partecipazione al canone
+Concessione:
 Zone di copertura: agglomerato Basilea, senza i Comuni a sud della linea
 Dornach – Liestal; senza i Comuni a est della linea
 Rheinfelden – Gelterkinden; autostrada A 2 Basilea sino
 alla galleria del Belchen compresa
-Nucleo:
 agglomerato Basilea, a sud sino ad Aesch, a sud-ovest
+Nucleo:
 sino a Liestal, a est sino a Kaiseraugst
 
 19.
@@ -3674,13 +3749,13 @@ sino a Liestal, a est sino a Kaiseraugst
 Regione occidentale della Svizzera centrale
 Emittente:
 1
-Concessione:
 con mandato di prestazioni
+Concessione:
 Zone di copertura: Cantoni Lucerna, Obvaldo e Nidvaldo e Zugo; agglomerato Svitto; circondari Küssnacht a. R. e Gersau (SZ);
 Comuni Arth, Lauerz e Steinerberg; autostrada A2
 Beckenried – Altdorf, tratta Brunnen – Altdorf
-Nucleo:
-Cantone di Zugo; agglomerati Lucerna e Svitto; autostrada A2 Dagmersellen – Altdorf; tratte Brunnen –
+Cantone di Zugo; agglomerati Lucerna e Svitto; autoNucleo:
+strada A2 Dagmersellen – Altdorf; tratte Brunnen –
 Altdorf, Hergiswil – Passo del Brünig, Stans – Sarnen,
 Stans – Engelberg
 
@@ -3692,24 +3767,34 @@ Concessione:
 Zone di copertura:
 Nucleo:
 
+21.
+
 1 (programma complementare senza scopo di lucro)
 con mandato di prestazioni e partecipazione al canone
 agglomerato di Lucerna; Cantone Obvaldo (senza Comune Lungern)
 agglomerato Lucerna
 
-21.
-
 Regione nord della Svizzera centrale
 Emittente:
 1
-Concessione:
 con mandato di prestazioni
-Zone di copertura: Cantoni Zugo e Nidvaldo e Svitto (senza circondari Höfe
+Concessione:
+
+53
+
+784.401
+
+Zone di copertura:
+
+Nucleo:
+
+Telecomunicazioni
+
+Cantoni Zugo e Nidvaldo e Svitto (senza circondari Höfe
 e March); circondari Lucerna, Willisau, Sursee, Hochdorf (LU), circondari Affoltern (ZH) e Muri (AG);
 Comune Engelberg; autostrada A2 Beckenried – Altdorf;
 tratte Brunnen –Altdorf, Hergiswil – Giswil, Stans –
 Sarnen, Sihlbrugg –Adliswil
-Nucleo:
 Cantone Zugo; circondari Lucerna, Hochdorf (LU),
 Affoltern (ZH), Küssnacht a. R, Einsiedeln (SZ); agglomerato Svitto; autostrada A2 Dagmersellen – Altdorf;
 tratte Brunnen – Altdorf, Hergiswil – Giswil, Stans –
@@ -3720,21 +3805,13 @@ Sarnen, Stans – Wolfenschiessen
 Regione sud della Svizzera centrale
 Emittente:
 1
-Concessione:
 con mandato di prestazioni
-
-53
-
-784.401
-Zone di copertura:
-Nucleo:
-
-Telecomunicazioni
-
-Cantoni Zugo, Svitto, Glarona, Uri, Nidvaldo e Obvaldo;
+Concessione:
+Zone di copertura: Cantoni Zugo, Svitto, Glarona, Uri, Nidvaldo e Obvaldo;
 circondari Lucerna, Sursee, Willisau e Hochdorf (LU),
 circondario elettorale See-Gaster (SG)
 Cantoni Zugo e Svitto; circondario Lucerna; Comune
+Nucleo:
 Glarona; autostrada A2 da Lucerna sino alla galleria del
 Gottardo compresa; tratte Brunnen – Altdorf, Hergiswil
 – Giswil, Stans – Sarnen, Stans – Wolfenschiessen,
@@ -3745,14 +3822,14 @@ Ziegelbrücke – Linthal, Schwanden – Elm
 Regione Zurigo-Glarona
 Emittenti:
 3
-Concessione:
 con mandato di prestazioni
+Concessione:
 Zone di copertura: Cantoni Zurigo e Glarona; circondari Höfe, March (SZ);
 circondario elettorale See-Gaster (SG); autostrada A1
 Zurigo – Neuenhof; Freiamt meridionale tra Bünzen e
 Auw
-Nucleo:
 circondari Zurigo, Dietikon, Horgen, Meilen, Uster e
+Nucleo:
 Pfäffikon; circondari Bülach e Dielsdorf a sud della linea
 Steinmaur – Neerach – Teufen; Comuni Winterthur,
 Rapperswil-Jona e Glarus, autostrada A3/A53 Wollerau
@@ -3764,11 +3841,6 @@ Regione Zurigo
 Emittenti:
 Concessione 1:
 Concessione 2
-Zone di copertura:
-
-Nucleo:
-
-25.
 
 54
 
@@ -3776,50 +3848,51 @@ Nucleo:
 con mandato di prestazioni
 programma complementare senza scopo di lucro con
 mandato di prestazioni e partecipazione al canone
+
+Radiotelevisione. O
+
+Zone di copertura:
+
+Nucleo:
+
+784.401
 circondari Zurigo, Dietikon, Dielsdorf (senza i Comuni a
 nord della linea Otelfingen – Steinmaur – Neerach),
 Bülach (senza i Comuni a nord di Hochfelden e Bülach
 ovvero a nord-ovest della linea Bülach – Winkel –
-Nürensdorf), Pfäffikon (solo i Comuni di Lindau e
-Effretikon-Illnau), Uster, Meilen (senza i Comuni a sudest di Meilen), Horgen (senza i Comuni a sud-est di
-Hirzel e Horgen) e Affoltern (senza i Comuni a sud della
-linea Affoltern – Aeugst); valle della Limmatt sino a
-Neuenhof; autostrada A1 Zurigo – Neuenhof
+Nürensdorf), Pfäffikon (solo i Comuni di Lindau e Effretikon-Illnau), Uster, Meilen (senza i Comuni a sud-est di
+Meilen), Horgen (senza i Comuni a sud-est di Hirzel e
+Horgen) e Affoltern (senza i Comuni a sud della linea
+Affoltern – Aeugst); valle della Limmatt sino a Neuenhof; autostrada A1 Zurigo – Neuenhof
 circondari Zurigo (nonché i Comuni circostanti fino a
 Rümlang, Kloten, Bassersdorf, Lindau, Effretikon compresi), Dietikon, Meilen (senza i Comuni a sud-est di
 Meilen), Horgen (senza i Comuni a sud-est di Hirzel e
 Horgen), Affoltern (senza i Comuni a sud della linea
 Affoltern – Aeugst); valle della Limmatt sino a Neuenhof
 
+25.
+
 Regione città di Zurigo
 Emittente:
 1 radio per i giovani
-Concessione:
 con mandato di prestazioni
+Concessione:
 Zone di copertura: Città di Zurigo, Limmattal tra Schlieren e Neuenhof
-
-784.401
-
-Radiotelevisione. O
+Città di Zurigo
+Nucleo:
 
 26.
 
-27.
-
-Nucleo:
-
-Città di Zurigo
-
 Regione Winterthur
 Emittente:
-Concessione:
-Zone di copertura:
-Nucleo:
-
 1 (programma complementare senza scopo di lucro)
 con mandato di prestazioni e partecipazione al canone
-circondario di Winterthur
+Concessione:
+Zone di copertura: circondario di Winterthur
 Città di Winterthur
+Nucleo:
+
+27.
 
 Regione Sciaffusa
 Emittente:
@@ -3827,6 +3900,7 @@ Concessione:
 Zone di copertura:
 
 Nucleo:
+28.
 
 1
 con mandato di prestazioni e partecipazione al canone
@@ -3836,33 +3910,37 @@ agglomerato Sciaffusa; circondario Diessenhofen; tratta
 Rheinklingen – Eschenz; autostrada A4 Sciaffusa –
 Winterthur-Wülflingen
 
-28.
-
 Regione città di Sciaffusa
 Emittente:
 1 (programma complementare senza scopo di lucro)
-Concessione:
 con mandato di prestazioni e partecipazione al canone
+Concessione:
 Zone di copertura: agglomerato di Sciaffusa
-Nucleo:
 città di Sciaffusa
+Nucleo:
+
+55
+
+784.401
+
+Telecomunicazioni
 
 29.
 
 Regione Svizzera orientale – zona Ovest
 Emittente
 1
-Concessione:
 con mandato di prestazioni
-Onere:
-la concessione obbliga l’emittente a fornire quotidianamente per ciascuna sua zona di copertura nei Cantoni
+Concessione:
+la concessione obbliga l’emittente a fornire quotidianaOnere:
+mente per ciascuna sua zona di copertura nei Cantoni
 Zurigo/Sciaffusa, Turgovia e S. Gallo prestazioni informa-tive che tengano conto delle rispettive caratteristiche
 politiche, economiche e culturali.
 Zone di copertura: Cantone Turgovia; circondari Winterthur, Bülach (senza
 Comuni a nord della linea Eglisau –Glattfelden), Andelfingen, Pfäffikon, Uster e Hinwil (ZH); circondari elettorali Toggenburg, S. Gallo, Wil, Rorschach e See-Gaster
 (SG); agglomerato Sciaffusa; città di Zurigo
-Nucleo:
 agglomerati Winterthur, Frauenfeld e Kreuzlingen;
+Nucleo:
 circondari Pfäffikon, Bülach (senza Comuni a nord della
 linea Eglisau –Glattfelden), Uster (ZH) e Münchwilen
 (TG); circondario elettorale Wil; Comuni Weinfelden,
@@ -3873,29 +3951,20 @@ Amriswil
 
 30.
 
-Regione Svizzera orientale – zona Est
+Regione Svizzera orientale zona Est
 Emittente:
 1
-55
-
-784.401
-Concessione:
-Onere:
-
-Zone di copertura:
-
-Nucleo:
-
-Telecomunicazioni
-
 con mandato di prestazioni
-la concessione obbliga l’emittente a fornire quotidianamente nella Valle del Reno prestazioni informative che
+Concessione:
+la concessione obbliga l’emittente a fornire quotidianaOnere:
+mente nella Valle del Reno prestazioni informative che
 tengano conto delle rispettive caratteristiche politiche,
 economiche e culturali.
-Cantone S. Gallo, Appenzello Interno e Appenzello
+Zone di copertura: Cantone S. Gallo, Appenzello Interno e Appenzello
 Esterno; circondari Arbon, Bischofszell (TG) e Landquart
 (GR); circondari Seewis e Schiers (GR); tratta Walenstadt
 – Weesen – Amden
+Nucleo:
 agglomerati S. Gallo e Arbon-Rorschach; circondari
 elettorali Sarganserland, Werdenberg e Rheintal; tratta S.
 Gallo – Appenzello; Comuni sulla riva sinistra del Lago
@@ -3906,24 +3975,30 @@ di Walen
 Regione della città di S. Gallo
 Emittente:
 1, programma complementare senza scopo di lucro
-Concessione:
 con mandato di prestazioni e partecipazione al canone
-Onere:
-la concessione obbliga l’emittente a fornire un particolare contributo alla formazione degli operatori dei
+Concessione:
+la concessione obbliga l’emittente a fornire un partiOnere:
+colare contributo alla formazione degli operatori dei
 media conformemente all’art. 36 cpv. 2 ORTV
 Zone di copertura: città di S. Gallo
-Nucleo:
 città di S. Gallo
+Nucleo:
+
+56
+
+Radiotelevisione. O
+
+784.401
 
 32.
 
 Regione Svizzera sud-est
 Emittente:
 1;
-Concessione:
 con mandato di prestazioni e partecipazione al canone
-Onere:
-a. la concessione obbliga l’emittente a fornire quotidianamente nei circondari Maloja, Bernina e Inn prestazioni informative che tengano conto delle rispettive
+Concessione:
+a. la concessione obbliga l’emittente a fornire quotidiaOnere:
+namente nei circondari Maloja, Bernina e Inn prestazioni informative che tengano conto delle rispettive
 caratteristiche politiche, economiche e culturali;
 b. la concessione obbliga l’emittente a diffondere una
 determinata quota minima delle trasmissioni in retoromancio e in italiano, e a collaborare con le organizzazioni culturali e linguistiche Lia Rumantscha e Pro
@@ -3931,8 +4006,8 @@ Grigioni Italiano
 Zone di copertura: Cantone Grigioni e Glarona (senza Comune di Bilten);
 autostrada A13 Landquart sino a Sargans, autostrada A3
 Sargans – Walenstadt – Lago di Walen
-Nucleo:
 agglomerati Coira e St. Moritz; Surselva da Disentis a
+Nucleo:
 Tamins; Hinterrheintal da Thusis a Tamins; Comuni
 Langwies, Arosa, Klosters, Davos, Lenzerheide, Zernez,
 Scuol, Tarasp, Samnaun, Poschiavo e Glarona; tratte
@@ -3943,32 +4018,24 @@ Ardez – Ramosch e Tschierv – Müstair
 Regione Sopraceneri
 Emittente:
 1
-Concessione:
 con mandato di prestazioni e partecipazione al canone
-
-56
-
-Radiotelevisione. O
-
-Zone di copertura:
-Nucleo:
-
-34.
-
-784.401
-Sopraceneri, circondari Lugano e Moesa (GR); autostrada A2 Lugano – Chiasso
+Concessione:
+Zone di copertura: Sopraceneri, circondari Lugano e Moesa (GR); autostrada A2 Lugano – Chiasso
 agglomerati Locarno e Bellinzona, Comuni in riva al
+Nucleo:
 Lago Maggiore sino al confine; autostrada A2 Airolo –
 Monte Ceneri
+
+34.
 
 Regione Sottoceneri
 Emittente:
 1
-Concessione:
 con mandato di prestazioni e partecipazione al canone
+Concessione:
 Zone di copertura: Sottoceneri; agglomerati Locarno e Bellinzona; autostrada A2 Airolo – Bellinzona
-Nucleo:
 agglomerati Lugano e Chiasso – Mendrisio; autostrada
+Nucleo:
 A2 Monte Ceneri – Chiasso
 
 57
@@ -3977,7 +4044,7 @@ A2 Monte Ceneri – Chiasso
 
 Telecomunicazioni
 
-Allegato 298
+Allegato 2100
 (art. 38 lett. b)
 
 Emittenti televisive regionali con partecipazione
@@ -3989,6 +4056,7 @@ Principi generali sulla diffusione
 1 I programmi delle emittenti televisive con partecipazione al canone sono diffusi su
 
 linea conformemente all’articolo 59 capoverso 1 lettera b LRTV. Nei casi espressamente previsti al numero 2, la diffusione avviene anche conformemente all’articolo 53 lettera b LRTV via etere in standard digitale DVB-T (Digital Video Broadcasting – Terrestrial).
+
 2e3…
 
 2
@@ -4011,8 +4079,8 @@ su linee e in digitale via etere
 Regione Vaud – Friburgo
 Zona di copertura: Cantoni Vaud e Friburgo; circondario Monthey (VS);
 Comune Céligny (GE)
-Oneri:
 la concessione obbliga l’emittente a fornire prestazioni
+Oneri:
 informative per il Cantone Friburgo, che tengano conto
 delle rispettive caratteristiche politiche, economiche e
 culturali.
@@ -4037,7 +4105,7 @@ Regione Arco giurassiano
 Zona di copertura: Cantoni Jura e Neuchâtel; circondari La Neuveville,
 Courtelary, Moutier (BE), Grandson e Yverdon (VD)
 
-98
+100
 
 Introdotto dal n. II cpv. 1 dell’O del 4 lug. 2007 (RU 2007 3555). Aggiornato dai n. II
 dell’O del 15 giu. 2012 (RU 2012 3667) e del 5 nov. 2014, in vigore dal 1° gen. 2015
@@ -4065,8 +4133,8 @@ Regione Biel/Bienne
 Zona di copertura: circondari Biel/Bienne, Nidau, Erlach, Aarberg, Büren,
 La Neuveville, Courtelary, Moutier (BE), Lac (FR);
 agglomerato Grenchen
-Oneri:
-la concessione obbliga l’emittente a fornire due programmi informativi per la zona di copertura, uno per la
+la concessione obbliga l’emittente a fornire due proOneri:
+grammi informativi per la zona di copertura, uno per la
 parte di lingua tedesca e uno per quella di lingua francese, che tengano conto delle rispettive caratteristiche
 politiche, economiche e culturali.
 
@@ -4096,8 +4164,8 @@ Uri; circondari Zofingen, Kulm, Muri (AG) e Affoltern
 
 Regione Zurigo-Svizzera nord orientale
 Zona di copertura: Cantoni Zurigo, Sciaffusa e Turgovia; circondario elettorale Wil (SG)
-Oneri:
 la concessione obbliga l’emittente a fornire prestazioni
+Oneri:
 informative per ognuno dei due Cantoni Sciaffusa e
 Turgovia, che tengano conto delle rispettive caratteristiche politiche, economiche e culturali.
 
@@ -4115,13 +4183,6 @@ Zona di copertura: Cantoni Grigioni e Glarona; circondari elettorali Sarganserla
 59
 
 784.401
-Oneri:
-
-13.
-
-60
-
-Telecomunicazioni
 
 Diffusione:
 
@@ -4138,11 +4199,19 @@ Diffusione:
 Cantone Ticino; circondario Moesa (GR)
 su linee e in digitale via etere
 
+Oneri:
+
+13.
+
+60
+
+Telecomunicazioni
+
 784.401
 
 Radiotelevisione. O
 
-Allegato 399
+Allegato 3101
 (art. 52 cpv. 2)
 
 Elenco dei programmi esteri che devono essere diffusi su linea
@@ -4178,7 +4247,7 @@ Rai Uno
 Nella lingua della rispettiva regione linguistica:
 –
 
-99
+101
 
 Euronews
 
