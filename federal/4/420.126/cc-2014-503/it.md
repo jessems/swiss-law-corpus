@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/503"
 title: "Ordinanza del 12 settembre 2014 sulle misure per la partecipazione della Svizzera ai programmi quadro dell'Unione europea nel settore della ricerca e dell'innovazione (OPQRI)"
 short: "OPQRI"
 lang: "it"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/503/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-503-20141001-it-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/503/20171201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-503-20171201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle misure per la partecipazione della Svizzera
 ai programmi quadro dell’Unione europea nel settore
 della ricerca e dell’innovazione
 (OPQRI)
-del 12 settembre 2014 (Stato 1° ottobre 2014)
+del 12 settembre 2014 (Stato 1° dicembre 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 29 capoverso 2 e 56 della legge federale del 14 dicembre 20121
@@ -107,23 +107,43 @@ verificare l’utilizzo dei contributi e valutare la partecipazione svizzera.
 Capitolo 2:
 Misure nell’ambito della partecipazione della Svizzera ai programmi
 quadro di ricerca dell’UE come Stato associato
-Art. 3
+Art. 32
 
 Informazione e consulenza
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI) può
-informare gli organi di ricerca, le organizzazioni e le imprese con sede in Svizzera
-sulle attività di cui all’articolo 1 capoverso 1 e fornire loro consulenza per l’elaborazione e la presentazione delle domande.
+1 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI) può
+
+concedere su richiesta sussidi a istituzioni e organizzazioni a scopo non lucrativo per
+le attività di informazione e di consulenza di cui all’articolo 29 capoverso 1 lettera f
+LPRI nel quadro delle attività di cui all’articolo 1 capoverso 1, nella misura in cui
+non svolge direttamente tali attività di informazione e di consulenza.
+2 Per i sussidi di cui al capoverso 1 stabilisce all’interno di decisioni o di contratti un
+
+importo massimo annuo nei limiti dei fondi disponibili. Tiene conto dei costi per il
+personale, le infrastrutture e il materiale legati alle attività di informazione e di
+consulenza, comprese le spese, nonché di altri flussi di capitali da parte di enti
+pubblici o di terzi.
+
+3 I sussidi sono concessi al massimo per quattro anni. È possibile rinnovare il sostegno di volta in volta per un periodo massimo di quattro anni. Prima di ogni proroga
+viene verificato il diritto al sostegno..
+
 Art. 4
 
 Rappresentanza degli interessi svizzeri
 
 La SEFRI nomina i delegati svizzeri e può avvalersi della collaborazione di esperti
 per rappresentare gli interessi svizzeri:
-
 2
 
 2
+
+Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° dic. 2017
+(RU 2017 6029).
+
+Misure per la partecipazione della Svizzera ai programmi quadro dell’UE
+nel settore della ricerca e dell’innovazione. O
+
+420.126
 
 a.
 
@@ -133,16 +153,9 @@ b.
 
 durante la partecipazione prevista o già avviata a programmi, iniziative, progetti e altre strutture, segnatamente imprese comuni secondo l’articolo 185 o
 187 del Trattato sul funzionamento dell’Unione europea (TFUE) nella sua
-versione del 1° dicembre 20092 o nell’ambito del programma Euratom.
-
-GU C 236 del 26.10.2012, p. 47
-
-Misure per la partecipazione della Svizzera ai programmi quadro dell’UE
-nel settore della ricerca e dell’innovazione. O
+versione del 1° dicembre 20093 o nell’ambito del programma Euratom.
 
 Art. 5
-
-420.126
 
 Sussidi per l’elaborazione di proposte di progetto
 
@@ -172,6 +185,7 @@ presentata dall’impresa interessata nell’ambito di una generazione di progra
 
 cento al massimo del capitale e dei diritti di voto, direttamente o indirettamente, da
 altre imprese, altri enti pubblici o altre corporazioni di diritto pubblico singolarmente o congiuntamente.
+
 3 Sono considerate PMI le imprese con al massimo 249 posti di lavoro a tempo
 
 pieno e con un fatturato annuo non superiore a 77,5 milioni di franchi o un bilancio
@@ -188,10 +202,18 @@ Sussidi per la partecipazione a iniziative, programmi e progetti
 capoverso 1 lettere b e c o della loro preparazione la SEFRI può concedere sussidi a:
 a.
 
+3
+
 centri di ricerca universitari, centri di ricerca extrauniversitari a scopo non
 lucrativo e altre istituzioni a scopo non lucrativo;
+GU C 236 del 26.10.2012, p. 47
 
+3
+
+420.126
 b.
+
+Promozione della ricerca e dell’innovazione
 
 imprese nell’ambito dell’articolo 29 capoverso 1 lettera e LPRI.
 
@@ -206,12 +228,6 @@ non possono essere finanziati tramite altre fonti; o
 b.
 
 presuppongono la concessione di sussidi statali ai partecipanti.
-
-3
-
-420.126
-
-Promozione della ricerca e dell’innovazione
 
 3 I sussidi sono concessi per le spese seguenti:
 
@@ -234,6 +250,7 @@ Verifica, valutazione e rapporto
 2 Si assicura che la partecipazione svizzera alle attività di cui all’articolo 1 capo-
 
 verso 1 sia valutata.
+
 3 Presenta periodicamente rapporto al Consiglio federale.
 
 Capitolo 3:
@@ -253,6 +270,13 @@ Altre misure
 
 Per le misure di cui all’articolo 2 lettere a, b ed e si applicano gli articoli 3, 4 e 7.
 
+4
+
+Misure per la partecipazione della Svizzera ai programmi quadro dell’UE
+nel settore della ricerca e dell’innovazione. O
+
+420.126
+
 Sezione 2:
 Sussidi per la partecipazione della Svizzera a progetti nell’ambito dei
 programmi quadro di ricerca dell’UE
@@ -264,12 +288,6 @@ Tipi di sussidi e requisiti
 
 ricerca extrauniversitari a scopo non lucrativo, altre istituzioni a scopo non lucrativo
 e imprese con sede in Svizzera sussidi per:
-
-4
-
-Misure per la partecipazione della Svizzera ai programmi quadro dell’UE
-nel settore della ricerca e dell’innovazione. O
-
 a.
 
 l’elaborazione di proposte di progetto;
@@ -277,8 +295,6 @@ l’elaborazione di proposte di progetto;
 b.
 
 il sostegno di progetti.
-
-420.126
 
 2 I sussidi per l’elaborazione di proposte di progetto sono disciplinati dall’articolo 5.
 3 I sussidi per il sostegno di progetti possono essere concessi a progetti che:
@@ -291,6 +307,22 @@ b.
 
 non sono finanziati in via eccezionale mediante i programmi quadro di
 ricerca dell’UE.
+
+3bis Per i progetti valutati positivamente dalla Commissione europea o da un ente di
+
+promozione incaricato dalla Commissione europea possono essere concessi sussidi
+anche senza un contratto ai sensi del capoverso 3 lettera a se:
+a.
+
+dopo la valutazione positiva lo status della Svizzera passa da Stato associato
+o parzialmente associato a Stato terzo e a causa di questo cambiamento un
+contratto ai sensi del capoverso 3 lettera a non è stipulato, oppure
+
+b.
+
+il contratto ai sensi del capoverso 3 lettera a perde la sua validità perché durante la partecipazione della Svizzera come Stato terzo un progetto in corso
+è trasferito a un’istituzione svizzera da uno Stato membro dell’UE o da uno
+Stato associato.4
 
 4 I sussidi ai partner di progetto svizzeri per il sostegno di progetti possono essere
 concessi soltanto se i costi di ricerca effettivi sono sostenuti in Svizzera. Sono fatti
@@ -312,7 +344,18 @@ Calcolo dei sussidi
 1 L’importo dei sussidi per l’elaborazione di proposte di progetto è disciplinato
 
 dall’articolo 5 capoverso 4.
+
 2 I sussidi per il sostegno di progetti possono essere concessi per:
+
+4
+
+Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° dic. 2017 (RU 2017 6029).
+
+5
+
+420.126
+
+Promozione della ricerca e dell’innovazione
 
 a.
 
@@ -332,9 +375,9 @@ costi indiretti di ricerca (overhead) per un importo massimo del 25 per cento
 dei costi diretti di progetto di cui alle lettere a e b.
 
 3 I sussidi di cui al capoverso 2 non superano i costi di promozione per i partecipanti
+
 svizzeri ai progetti previsti dal contratto con la Commissione europea o con un ente
 di promozione incaricato dalla Commissione europea considerando segnatamente:
-
 a.
 
 il tasso di rimborso stabilito nel contratto;
@@ -345,16 +388,8 @@ un’eventuale riduzione, da parte della Commissione europea o dell’ente di
 promozione incaricato dalla Commissione europea, del sussidio richiesto da
 tutti partner al momento della presentazione del progetto.
 
-4 Se le domande presentate o prevedibili superano i fondi disponibili, il Dipartimen-
-
-to federale dell’economia, della formazione e della ricerca definisce un ordine di
+4 Se le domande presentate o prevedibili superano i fondi disponibili, il Dipartimento federale dell’economia, della formazione e della ricerca definisce un ordine di
 priorità. Tale ordine si basa sui seguenti criteri:
-
-5
-
-420.126
-
-Promozione della ricerca e dell’innovazione
 
 a.
 
@@ -381,13 +416,27 @@ Presentazione delle domande e decisione
 1 Ogni istituzione inoltra tutte le domande di progetto nel proprio settore alla SEFRI
 
 mediante un servizio centralizzato interno.
+
 2 Informa regolarmente la SEFRI su tutte le proposte di progetto presentate alla
 
 Commissione europea o all’ente di promozione competente.
+
 3 La SEFRI può stabilire termini di inoltro delle domande. Li pubblica sul suo sito
 
-Internet3.
+Internet5.
+
 4 I sussidi sono concessi tramite decisioni o nell’ambito di contratti.
+
+5
+
+6
+
+www.sefri.admin.ch
+
+Misure per la partecipazione della Svizzera ai programmi quadro dell’UE
+nel settore della ricerca e dell’innovazione. O
+
+420.126
 
 Sezione 3:
 Sussidi per la partecipazione della Svizzera a iniziative, programmi e
@@ -402,14 +451,9 @@ e c possono essere concessi, su richiesta, a centri di ricerca universitari, cen
 ricerca extrauniversitari a scopo non lucrativo, altre istituzioni a scopo non lucrativo
 e imprese in presenza di un contratto tra l’istituzione richiedente e l’ente responsabile dell’attività.
 2 I sussidi per la partecipazione alle attività non disciplinate da un contratto ai sensi
-
 del capoverso 1 possono essere concessi, su richiesta, a centri di ricerca universitari,
 centri di ricerca extrauniversitari a scopo non lucrativo, altre istituzioni a scopo non
 lucrativo e imprese con sede in Svizzera se il progetto è stato valutato positivamente:
-
-3
-
-6
 
 a.
 
@@ -419,14 +463,7 @@ b.
 
 da un altro ente responsabile della valutazione dei progetti secondo il contratto tra la Svizzera e l’ente responsabile dell’attività.
 
-www.sefri.admin.ch
-
-Misure per la partecipazione della Svizzera ai programmi quadro dell’UE
-nel settore della ricerca e dell’innovazione. O
-
 Art. 14
-
-420.126
 
 Diritto ai sussidi e calcolo dei sussidi; decisione
 
@@ -457,7 +494,12 @@ capoverso 3.
 l’articolo 11 capoverso 4.
 6 I sussidi sono concessi tramite decisioni o nell’ambito di contratti.
 
+7
+
+420.126
 Art. 15
+
+Promozione della ricerca e dell’innovazione
 
 Sussidi agli enti responsabili di attività
 
@@ -472,17 +514,9 @@ Le domande di sussidi sono valutate secondo il diritto in base allo status di pa
 Capitolo 5: Competenza di concludere trattati internazionali
 Art. 17
 1 Ai fini della partecipazione svizzera a programmi, iniziative e progetti secondo
-
 l’articolo 1 capoverso 1 il Dipartimento competente è autorizzato a concludere tratti
-
-7
-
-420.126
-
-Promozione della ricerca e dell’innovazione
-
 internazionali di portata limitata ai sensi dell’articolo 7a capoverso 2 della legge del
-21 marzo 19974 sull’organizzazione del Governo e dell’Amministrazione.
+21 marzo 19976 sull’organizzazione del Governo e dell’Amministrazione.
 2 Può delegare tale competenza a un ufficio federale.
 
 Capitolo 6: Disposizioni finali
@@ -490,7 +524,7 @@ Art. 18
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 29 novembre 20135 sulle misure collaterali per la partecipazione
+L’ordinanza del 29 novembre 20137 sulle misure collaterali per la partecipazione
 della Svizzera ai programmi quadro di ricerca dell’Unione europea nel settore della
 ricerca e dell’innovazione è abrogata.
 Art. 19
@@ -499,8 +533,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2014.
 
-4
-5
+6
+7
 
 8
 
