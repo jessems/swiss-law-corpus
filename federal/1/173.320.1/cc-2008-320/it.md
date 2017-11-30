@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Regolamento del 17 aprile 2008 del Tribunale amministrativo federale (RTAF)"
 short: "RTAF"
 lang: "it"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20170901-it-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20171201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20171201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del Tribunale amministrativo federale
 173.320.1
 
 (RTAF)
-del 17 aprile 2008 (Stato 1° settembre 2017)
+del 17 aprile 2008 (Stato 1° dicembre 2017)
 
 Il Tribunale amministrativo federale,
 visto l’articolo 16 capoverso 1 lettera a della legge del 17 giugno 20051
@@ -949,6 +949,8 @@ conformemente all’articolo 31 capoverso 3, sempre che il presidente della
 corte non partecipi come ulteriore membro in virtù del regolamento della
 corte.
 
+3bis Il collegio giudicante può comprendere membri di corti diverse, in particolare se
+si tratta di statuire su quesiti concernenti ambiti giuridici comuni.20
 4 Le corti stabiliscono se e in che forma la composizione del collegio giudicante è
 
 resa nota alle parti.
@@ -977,7 +979,19 @@ care la motivazione della sentenza soltanto con il consenso di tutti i giudici i
 2 Se una sentenza è pronunciata nell’ambito di una deliberazione, la motivazione
 
 scritta è messa in circolazione per approvazione presso i membri del collegio giudicante. Il capoverso 1 si applica per analogia.
+
+20
+
+14
+
+Introdotto dal n. I della D del TAF del 19 set. 2017, in vigore dal 1° dic. 2017
+(RU 2017 5767).
+
+Tribunale amministrativo federale. R
+
 Art. 35
+
+173.320.1
 
 Firma delle sentenze e delle decisioni
 
@@ -988,12 +1002,6 @@ caso d’impedimento, firma un altro membro del collegio giudicante.
 
 statuito e dal cancelliere. In caso d’impedimento, firma un membro del Tribunale
 designato come sostituto dal giudice che ha statuito.
-14
-
-Tribunale amministrativo federale. R
-
-173.320.1
-
 3 Il giudice dell’istruzione firma le decisioni incidentali; è fatto salvo l’articolo 29
 
 capoverso 3. In caso d’impedimento, firma un membro del Tribunale designato
@@ -1020,29 +1028,21 @@ Art. 38
 
 Diritto previgente: abrogazione e modifica
 
-1 Il regolamento del Tribunale amministrativo federale dell’11 dicembre 200620 è
+1 Il regolamento del Tribunale amministrativo federale dell’11 dicembre 200621 è
 
 abrogato.
-2 …21
+2 …22
 
 Art. 39
 
 Disposizione transitoria dell’articolo 19
 
-L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 200222 sul Parlamento (disposizione transitoria dell’art. 40a) è vincolante fino al 31 dicembre 2008.
+L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 200223 sul Parlamento (disposizione transitoria dell’art. 40a) è vincolante fino al 31 dicembre 2008.
 Sono fatti salvi trasferimenti per motivi rilevanti secondo l’articolo 19 capoverso 3.
-Art. 40
 
-Disposizione transitoria dell’articolo 31
-
-È possibile derogare alla chiave di riparto di cui all’articolo 31 capoverso 3 per
-l’attribuzione delle cause che il Tribunale amministrativo federale riprende dalle
-commissioni federali di ricorso o d’arbitrato o dai servizi dei ricorsi dei dipartimenti
-federali conformemente all’articolo 53 capoverso 2 LTAF.
-
-20
 21
 22
+23
 
 [RU 2006 5287]
 La mod. può essere consultata alla RU 2008 2189.
@@ -1051,16 +1051,24 @@ RS 171.10
 15
 
 173.320.1
-Art. 41
+Art. 40
 
 Autorità giudiziarie federali
+
+Disposizione transitoria dell’articolo 31
+
+È possibile derogare alla chiave di riparto di cui all’articolo 31 capoverso 3 per
+l’attribuzione delle cause che il Tribunale amministrativo federale riprende dalle
+commissioni federali di ricorso o d’arbitrato o dai servizi dei ricorsi dei dipartimenti
+federali conformemente all’articolo 53 capoverso 2 LTAF.
+Art. 41
 
 Disposizioni transitorie degli articoli 32 e 35
 
 1 Ai procedimenti pendenti si applica il nuovo diritto.
 2 I collegi giudicanti costituiti secondo l’articolo 25 capoversi 1–3 del regolamento
 
-dell’11 dicembre 200623 del Tribunale amministrativo federale prima dell’entrata in
+dell’11 dicembre 200624 del Tribunale amministrativo federale prima dell’entrata in
 vigore del presente regolamento rimangono intatti.
 Art. 42
 
@@ -1068,7 +1076,7 @@ Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° giugno 2008.
 
-23
+24
 
 16
 
@@ -1078,7 +1086,7 @@ Il presente regolamento entra in vigore il 1° giugno 2008.
 
 Tribunale amministrativo federale. R
 
-Allegato24
+Allegato25
 (art. 23 cpv. 6)
 
 Ripartizione delle cause
@@ -1088,7 +1096,7 @@ Prima corte
 
 La prima corte giudica le cause in materia di:
 
-24
+25
 
 –
 
@@ -1493,7 +1501,7 @@ all’estero;
 
 –
 
-aiuto sociale giusta la legge federale del 26 settembre 201425 concernente
+aiuto sociale giusta la legge federale del 26 settembre 201426 concernente
 persone e istituzioni svizzere all’estero;
 
 –
@@ -1503,7 +1511,7 @@ soggiorno all’aeroporto (diritto degli stranieri);
 
 –
 
-divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 199726
+divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 199727
 sulle misure per la salvaguardia della sicurezza interna;
 
 –
@@ -1523,8 +1531,8 @@ corte).
 
 d’asilo.
 
-25
 26
+27
 
 20
 

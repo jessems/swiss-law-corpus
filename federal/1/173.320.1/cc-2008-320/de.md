@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Geschäftsreglement vom 17. April 2008 für das Bundesverwaltungsgericht (VGR)"
 short: "VGR"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20170901-de-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20171201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20171201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Bundesverwaltungsgericht
 173.320.1
 
 (VGR)
-Vom 17. April 2008 (Stand am 1. September 2017)
+Vom 17. April 2008 (Stand am 1. Dezember 2017)
 
 Das Bundesverwaltungsgericht (BVGer),
 gestützt auf Artikel 16 Absatz 1 Buchstabe a des Verwaltungsgerichtsgesetzes vom
@@ -727,9 +727,6 @@ Sozialversicherungen und Gesundheit haben.16
 4 Die vierte und die fünfte Abteilung behandeln Geschäfte, die ihren Schwerpunkt
 
 im Bereich des Asylrechts haben.17
-5 Die sechste Abteilung behandelt Geschäfte, die ihren Schwerpunkt im Bereich des
-
-Ausländer- und Bürgerrechts haben.18
 
 12
 13
@@ -737,7 +734,6 @@ Ausländer- und Bürgerrechts haben.18
 15
 16
 17
-18
 
 Fassung gemäss Ziff. I des Beschlusses des BVGer vom 18. März 2014, in Kraft seit
 1. April 2014 (AS 2014 695).
@@ -750,8 +746,6 @@ Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft se
 1. Juli 2016 (AS 2016 1373).
 Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit
 1. Juli 2016 (AS 2016 1373).
-Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit
-1. Juli 2016 (AS 2016 1373).
 
 11
 
@@ -759,6 +753,9 @@ Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft se
 
 Eidgenössische richterliche Behörden
 
+5 Die sechste Abteilung behandelt Geschäfte, die ihren Schwerpunkt im Bereich des
+
+Ausländer- und Bürgerrechts haben.18
 6 Im Einzelnen wird die Geschäftsverteilung im Anhang geregelt.19
 
 Art. 24
@@ -802,23 +799,26 @@ stellvertretende Kammerpräsidentin bestimmen.
 4 Für den Kammervorsitz gilt die gleiche Amtszeitbeschränkung wie für das Abtei-
 
 lungspräsidium (Art. 20 Abs. 3 VGG). Bei einer Wahl vom Kammer- ins Abteilungspräsidium wird die bisherige Amtsdauer als Kammerpräsident oder Kammerpräsidentin nicht angerechnet.
-5 Die Kammerpräsidenten und Kammerpräsidentinnen sind zuständig für:
-
-a.
-
+18
 19
 
 12
 
-die Zuteilung der Geschäfte an die Richter und Richterinnen nach Artikel 31
-Absatz 2;
-
+Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit
+1. Juli 2016 (AS 2016 1373).
 Eingefügt durch Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit
 1. Juli 2016 (AS 2016 1373).
 
 Geschäftsreglement für das BVGer
 
 173.320.1
+
+5 Die Kammerpräsidenten und Kammerpräsidentinnen sind zuständig für:
+
+a.
+
+die Zuteilung der Geschäfte an die Richter und Richterinnen nach Artikel 31
+Absatz 2;
 
 b.
 
@@ -979,6 +979,7 @@ c.
 soweit notwendig einem oder zwei weiteren Mitgliedern der Abteilung. Diese sind gemäss Artikel 31 Absatz 3 zu bestimmen, sofern nicht der Abteilungspräsident oder die Abteilungspräsidentin gemäss Abteilungsreglement
 als weiteres Mitglied mitwirkt.
 
+3bis Die Abteilungen können abteilungsübergreifende Spruchkörper bilden, insbesondere soweit die Rechtsfrage die jeweils gemeinsamen Rechtsgebiete betrifft.20
 4 Die Abteilungen regeln, ob und in welcher Form den Parteien die Zusammen-
 
 setzung des Spruchkörpers bekannt gegeben wird.
@@ -1000,7 +1001,18 @@ sie zum Spruchkörper gehört. In den übrigen Fällen liegt die Leitung beim In
 4 Im Anschluss an eine öffentliche Beratung teilt das Gericht das Urteilsdispositiv
 
 den Parteien sofort mit.
+
+20
+
+Eingefügt durch Ziff. I des Beschlusses des BVGer vom 19. Sept. 2017, in Kraft seit
+1. Dez. 2017 (AS 2017 5767).
+
+15
+
+173.320.1
 Art. 34
+
+Eidgenössische richterliche Behörden
 
 Genehmigung der Urteilsbegründung
 
@@ -1009,13 +1021,6 @@ Genehmigung der Urteilsbegründung
 dung nach Abschluss der Zirkulation nur geändert werden, wenn alle beteiligten
 Richter und Richterinnen einverstanden sind; vorbehalten bleiben redaktionelle
 Änderungen.
-
-15
-
-173.320.1
-
-Eidgenössische richterliche Behörden
-
 2 Wird ein Entscheid an einer Beratung gefällt, so wird die schriftliche Urteils-
 
 begründung bei den beteiligten Richtern und Richterinnen zur Genehmigung in
@@ -1053,34 +1058,28 @@ sagt; vorbehalten bleiben öffentliche Urteilsverkündungen, für welche die Ver
 nahmen innerhalb der Gerichtsgebäude zur Verfügung stehen. Für Aufnahmen
 ausserhalb der besonders bezeichneten Räume ist eine Bewilligung des Generalsekretariats erforderlich.
 
+16
+
+Geschäftsreglement für das BVGer
+
+173.320.1
+
 4. Kapitel: Schlussbestimmungen
 Art. 38
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Das Geschäftsreglement vom 11. Dezember 200620 für das Bundesverwaltungs-
+1 Das Geschäftsreglement vom 11. Dezember 200621 für das Bundesverwaltungs-
 
 gericht wird aufgehoben.
-2 ...21
-
-20
-21
-
-16
-
-[AS 2006 5287]
-Die Änderung kann unter AS 2008 2189 konsultiert werden.
-
-Geschäftsreglement für das BVGer
+2 …22
 
 Art. 39
-
-173.320.1
 
 Übergangsbestimmung zu Artikel 19
 
 Die Zuteilung der Richter und Richterinnen an die Abteilungen durch die Gerichtskommission gemäss Artikel 173 Ziffer 5 des Parlamentsgesetzes vom 13. Dezember
-200222 (Übergangsbestimmung zu Art. 40a) ist bis 31. Dezember 2008 verbindlich.
+200223 (Übergangsbestimmung zu Art. 40a) ist bis 31. Dezember 2008 verbindlich.
 Vorbehalten bleiben Umteilungen nach Artikel 19 Absatz 3.
 Art. 40
 
@@ -1095,16 +1094,20 @@ Art. 41
 1 Auf hängige Verfahren ist das neue Recht anwendbar.
 2 Spruchkörper, die vor Inkrafttreten dieses Reglements nach Artikel 25 Absätze 13
 
-des Geschäftsreglements vom 11. Dezember 200623 für das Bundesverwaltungsgericht bestimmt wurden, bleiben bestehen.
+des Geschäftsreglements vom 11. Dezember 200624 für das Bundesverwaltungsgericht bestimmt wurden, bleiben bestehen.
 Art. 42
 
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Juni 2008 in Kraft.
 
+21
 22
 23
+24
 
+[AS 2006 5287]
+Die Änderung kann unter AS 2008 2189 konsultiert werden.
 SR 171.10
 [AS 2006 5287]
 
@@ -1114,7 +1117,7 @@ SR 171.10
 
 Eidgenössische richterliche Behörden
 
-Anhang24
+Anhang25
 (Art. 23 Abs. 6)
 
 Geschäftsverteilung
@@ -1124,7 +1127,7 @@ Erste Abteilung
 
 Der ersten Abteilung werden Geschäfte der folgenden Rechtsgebiete zugeteilt:
 
-24
+25
 
 18
 
@@ -1526,7 +1529,7 @@ finanzielle Hilfe an vorübergehend im Ausland weilende Schweizer Staatsangehör
 
 –
 
-Sozialhilfe gemäss Auslandschweizergesetz vom 26. September 201425;
+Sozialhilfe gemäss Auslandschweizergesetz vom 26. September 201426;
 
 –
 
@@ -1535,7 +1538,7 @@ am Flughafen (Ausländerrecht);
 
 –
 
-Ausreisebeschränkung gemäss Bundesgesetz vom 21. März 199726 über
+Ausreisebeschränkung gemäss Bundesgesetz vom 21. März 199727 über
 Massnahmen zur Wahrung der inneren Sicherheit;
 
 –
@@ -1552,8 +1555,8 @@ Amts- oder Rechtshilfe, soweit sie Geschäfte der sechsten Abteilung betrifft.
 
 3 Der sechsten Abteilung können weitere asylrechtliche Geschäfte zugeteilt werden.
 
-25
 26
+27
 
 SR 195.1
 SR 120
