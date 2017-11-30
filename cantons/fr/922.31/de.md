@@ -3,182 +3,151 @@ jurisdiction: "FR"
 number: "922.31"
 title: "Verordnung über die Wildruhezone La Berra"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/31833/de"
+version: "2017-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.31/versions/5929/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6539"
-format: "pdf"
+format: "lexwork"
 ---
 
 922.31
-Verordnung
-vom 11. November 2013
 
-über die Wildruhezone La Berra
+Verordnung über die Wildruhezone La Berra
+
+vom 11.11.2013 (Fassung in Kraft getreten am 01.12.2017)
+
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 7 Abs. 4 des Bundesgesetzes vom 20. Juni 1986 über
-die Jagd und den Schutz wildlebender Säugetiere und Vögel und Artikel
-4bis der entsprechenden Ausführungsverordnung vom 29. Februar 1988;
-gestützt auf Artikel 10 Abs. 1 des Gesetzes vom 14. November 1996 über
-die Jagd sowie den Schutz wild lebender Säugetiere und Vögel und ihrer
-Lebensräume;
-auf Antrag der Direktion der Institutionen und der Land- und
-Forstwirtschaft,
+
+gestützt auf Artikel 7 Abs. 4 des Bundesgesetzes vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel und Artikel 4<sup>bis</sup> der entsprechenden Ausführungsverordnung vom 29. Februar 1988;
+
+gestützt auf Artikel 10 Abs. 1 des Gesetzes vom 14. November 1996 über die Jagd sowie den Schutz wild lebender Säugetiere und Vögel und ihrer Lebensräume;
+
+auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
 beschliesst:
-1. Allgemeine Bestimmungen
-Art. 1
-Zweck
-Die Wildruhezone hat zum Ziel, die wildlebenden Säugetiere und Vögel
-während der Winterperiode und der Aufzuchtzeit der jungen Wildtiere vor
-Störungen, insbesondere durch Freizeitaktivitäten, zu schützen.
-Art. 2
-Definition
-1 Als Wildruhezone La Berra gilt der auf der Karte in der Beilage 1
-eingetragene Perimeter.
-2 Die auf den Karten in den Beilagen 2 und 3 eingetragenen offiziellen
-Routennetze für Freizeitaktivitäten sind Bestandteil der Wildruhezone.
-2. Schutzmassnahmen
-Art. 3
 
-Pflicht, auf den offiziellen Routen zu bleiben
+# 1 Allgemeine Bestimmungen
 
-1 Vom 1. Dezember bis zum 30. Juni darf die Wildruhezone nur auf den
+###### Art. 1 Zweck
 
-offiziellen Routen betreten
-Fortbewegungsarten.
+<sup>1</sup> Die Wildruhezone hat zum Ziel, die wildlebenden Säugetiere und Vögel während der Winterperiode und der Aufzuchtzeit der jungen Wildtiere vor Störungen, insbesondere durch Freizeitaktivitäten, zu schützen.
 
-werden.
+###### Art. 2 Definition
 
-Diese
+<sup>1</sup> Als Wildruhezone La Berra gilt der auf der Karte im Anhang 1 eingetragener Perimeter.
 
-Pflicht
+<sup>2</sup> Die auf der Karte in der Beilage 1 eingetragenen erlaubten Routen für Freizeitaktivitäten sind Bestandteil der Wildruhezone. Die Bestimmungen über die offiziellen Freizeitwegnetze nach der Gesetzgebung über den Tourismus bleiben vorbehalten.
 
-gilt
+# 2 Schutzmassnahmen
 
-für
+###### Art. 3 Pflicht, auf den erlaubten Routen zu bleiben
 
-alle
+<sup>1</sup> Vom 1. Dezember bis 30. Juni darf die Wildruhezone nur auf den erlaubten Routen betreten werden; die auf der Karte angegebene zeitliche Beschränkung bleibt vorbehalten. Diese Pflicht gilt für alle Fortbewegungsarten.
 
-1
+<sup>2</sup> ...
 
-Wildruhezone La Berra – V
+###### Art. 4 Pflicht, Hunde an der Leine zu führen
 
-922.31
+<sup>1</sup> Vom 1. Dezember bis zum 30. Juni müssen Hunde innerhalb der Wildruhezone an der Leine geführt werden.
 
-2 Das offizielle Routennetz für Freizeitaktivitäten im Winter (Beilage 3)
+<sup>2</sup> Die weiteren diesbezüglichen Bestimmungen bleiben vorbehalten.
 
-betrifft ausschliesslich diejenigen Tätigkeiten, die bei schneebedecktem
-Boden ausgeübt werden, wie beispielsweise Skitouren oder
-Schneeschuhlaufen.
-Art. 4
-Pflicht, Hunde an der Leine zu führen
-1 Vom 1. Dezember bis zum 30. Juni müssen Hunde innerhalb der
-Wildruhezone an der Leine geführt werden.
-2 Die weiteren diesbezüglichen Bestimmungen bleiben vorbehalten.
+###### Art. 5 Durchführung von Sportanlässen, touristischen Anlässen oder von anderen gesellschaftlichen Veranstaltungen
 
-Art. 5
+<sup>1</sup> Wett- und Orientierungsläufe, Rad-, Pferde-, Ski- und Schneeschuhrennen sowie andere Feste und Sportanlässe mit mehr als 50 Teilnehmern, die ganz oder teilweise im Gebiet der Wildruhezone stattfinden, bedürfen für die Zeit vom 1. Dezember bis zum 30. Juni einer Bewilligung des Amts für Wald, Wild und Fischerei (das Amt).
 
-Durchführung von Sportanlässen, touristischen Anlässen
-oder von anderen gesellschaftlichen Veranstaltungen
-1 Wett- und Orientierungsläufe, Rad-, Pferde-, Ski- und Schneeschuhrennen
-sowie andere Feste und Sportanlässe mit mehr als 50 Teilnehmern, die ganz
-oder teilweise im Gebiet der Wildruhezone stattfinden, bedürfen für die
-Zeit vom 1. Dezember bis zum 30. Juni einer Bewilligung des Amts für
-Wald, Wild und Fischerei (das Amt).
-2 Derartige Anlässe können nur bewilligt werden, wenn sie auf den
-offiziellen Routen stattfinden und die Schutzziele der Wildruhezone nicht
-gefährden.
-Art. 6
-Motorisierter Verkehr
-Die Bestimmungen über den Verkehr auf landwirtschaftlichen Strassen und
-Forststrassen bleiben vorbehalten.
-3. Ausnahmen und Bewilligungen
-Art. 7
-Land-, Alp- und Waldbewirtschafter, Grundeigentümer
-Land-, Alp- und Waldbewirtschafter sowie Eigentümer, deren Grundstücke
-innerhalb des Perimeters liegen, sind den in der Wildruhezone geltenden
-Bestimmungen nicht unterstellt.
-Art. 8
-Jagdliche Massnahmen
-1 Im Falle von erheblichen Wildtierschäden auf den Alpen können
-Regulierungsmassnahmen getroffen werden.
-2
-Das Amt ist verantwortlich für die Organisation der
-Regulierungsmassnahmen. Es sorgt dafür, dass die durch diese
-Massnahmen entstehenden Störungen auf ein Minimum beschränkt werden.
+<sup>2</sup> Derartige Anlässe können nur bewilligt werden, wenn sie auf den erlaubten Routen stattfinden und die Schutzziele der Wildruhezone nicht gefährden.
 
-2
+###### Art. 6 Motorisierter Verkehr
 
-Wildruhezone La Berra – V
+<sup>1</sup> Die Bestimmungen über den Verkehr auf landwirtschaftlichen Strassen und Forststrassen bleiben vorbehalten.
 
-922.31
+# 3 Ausnahmen und Bewilligungen
 
-Art. 9
-Wissenschaftliche Studien
-Wissenschaftliche Studien, die zwischen dem 1. Dezember und dem 30.
-Juni innerhalb der Wildruhezone durchgeführt werden, bedürfen einer
-Bewilligung des Amts. Dieses legt die Bedingungen für die Durchführung
-der Studien fest.
-Art. 10
-Winterwanderweg
-Die für den Betrieb der Seilbahnen von La Berra zuständige Gesellschaft ist
-befugt, im Winter auf dem offiziellen Gratwanderweg zwischen der
-Bergstation der Sesselbahn und dem Chalet Cousimbert einen 5 m breiten
-Weg zu spuren.
-Art. 11
+###### Art. 7 Land-, Alp- und Waldbewirtschafter, Grundeigentümer
 
-Höhere Gewalt oder Naturkatastrophen
+<sup>1</sup> Land-, Alp- und Waldbewirtschafter sowie Eigentümer, deren Grundstücke innerhalb des Perimeters liegen, sind den in der Wildruhezone geltenden Bestimmungen nicht unterstellt.
 
-Bei Fällen höherer Gewalt oder bei Naturkatastrophen kann das Amt die in
-der Wildruhezone geltenden Bestimmungen aufheben.
-4. Straf- und Schlussbestimmungen
-Art. 12
+###### Art. 8 Jagdliche Massnahmen
 
-Widerhandlungen
+<sup>1</sup> Im Falle von erheblichen Wildtierschäden auf den Alpen können Regulierungsmassnahmen getroffen werden.
 
-1 Wer gegen eine der Pflichten nach den Artikeln 3 bis 5 verstösst, wird mit
+<sup>2</sup> Das Amt ist verantwortlich für die Organisation der Regulierungsmassnahmen. Es sorgt dafür, dass die durch diese Massnahmen entstehenden Störungen auf ein Minimum beschränkt werden.
 
-Busse gemäss Artikel 54 ff. des Gesetzes vom 14. November 1996 über die
-Jagd sowie den Schutz wild lebender Säugetiere und Vögel und ihrer
-Lebensräume bestraft.
-2 Die Anwendung der Strafbestimmungen, die in der Gesetzgebung über
-den Natur- und Landschaftsschutz, in der Gesetzgebung über den
-Strassenverkehr und in der Waldgesetzgebung vorgesehen sind, bleibt
-vorbehalten.
-Art. 13
+###### Art. 9 Wissenschaftliche Studien
 
-Inkrafttreten
+<sup>1</sup> Wissenschaftliche Studien, die zwischen dem 1. Dezember und dem 30. Juni innerhalb der Wildruhezone durchgeführt werden, bedürfen einer Bewilligung des Amts. Dieses legt die Bedingungen für die Durchführung der Studien fest.
 
-Diese Verordnung tritt am 1. Dezember 2013 in Kraft.
+###### Art. 10 Winterwanderweg
 
-3
+<sup>1</sup> Die für den Betrieb der Seilbahnen von La Berra zuständige Gesellschaft ist befugt, im Winter auf der Gratroute zwischen der Bergstation der Sesselbahn und dem Chalet Cousimbert einen 5 m breiten Weg zu spuren.
 
-Wildruhezone La Berra – V
+###### Art. 11 Höhere Gewalt oder Naturkatastrophen
 
-922.31
+<sup>1</sup> Bei Fällen höherer Gewalt oder bei Naturkatastrophen kann das Amt die in der Wildruhezone geltenden Bestimmungen aufheben.
 
-BEILAGE 1
+# 4 Straf- und Schlussbestimmungen
 
-Perimeter der Wildruhezone La Berra
+###### Art. 12 Widerhandlungen
 
-4
+<sup>1</sup> Wer gegen die Pflicht nach Artikel 5 verstösst, wird mit einer Busse gemäss Artikel 54 ff. JaG bestraft.
 
-Wildruhezone La Berra – V
+<sup>2</sup> Die Anwendung der Strafbestimmungen, die in der Gesetzgebung über den Natur- und Landschaftsschutz, in der Gesetzgebung über den Strassenverkehr und in der Waldgesetzgebung vorgesehen sind, bleibt vorbehalten.
 
-922.31
+###### Art. 12a Ordnungsbussen
 
-BEILAGE 2
+<sup>1</sup> Wer gegen eine der Pflichten nach den Artikeln 3 und 4 verstösst, wird mit einer Ordnungsbusse gemäss Artikel 54a ff. JaG bestraft.
 
-Offizielles Routennetz für Freizeitaktivitäten im Sommer
+###### Art. 12b Pauschalbetrag der Ordnungsbussen
 
-5
+<sup>1</sup> Es gelten die folgenden Pauschalbeträge für Ordnungsbussen:
 
-Wildruhezone La Berra – V
+| Nr. | Verstoss gegen | Pauschalbetrag |
+|---|---|---|
+| FR 401 | Pflicht, auf den erlaubten Routen zu bleiben (Art. 3) | Fr. 100 |
+| FR 402 | Pflicht, Hunde an der Leine zu führen (Art. 4 Abs. 1) | Fr. 150 |
 
-922.31
+###### Art. 13 Inkrafttreten
 
-BEILAGE 3
+<sup>1</sup> Diese Verordnung tritt am 1. Dezember 2013 in Kraft.
 
-Offizielles Routennetz für Freizeitaktivitäten im Winter
+2013_101
 
-6
+# ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
+
+- [Anhang 1: Perimeter der Wildruhezone La Berra und erlaubtes Routennetz für Freizeitaktivitäten (Art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/126)
+- [Anhang 2: ...](#)
+- [Anhang 3: ...](#)
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 11.11.2013 | Erlass | Grunderlass | 01.12.2013 | 2013_101 |
+| 18.03.2014 | Anhang 2 | Titel und Inhalt geändert | 01.04.2014 | 2014_027 |
+| 28.11.2017 | Art. 2 | geändert | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Art. 3 | geändert | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Art. 5 | geändert | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Art. 10 | geändert | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Art. 12 | geändert | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Art. 12a | eingefügt | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Art. 12b | eingefügt | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Anhang 1 | Inhalt geändert | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Anhang 2 | aufgehoben | 01.12.2017 | 2017_105 |
+| 28.11.2017 | Anhang 3 | aufgehoben | 01.12.2017 | 2017_105 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 11.11.2013 | 01.12.2013 | 2013_101 |
+| Art. 2 | geändert | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 3 | geändert | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 5 | geändert | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 10 | geändert | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 12 | geändert | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 12a | eingefügt | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 12b | eingefügt | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Anhang 1 | Inhalt geändert | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Anhang 2 | Titel und Inhalt geändert | 18.03.2014 | 01.04.2014 | 2014_027 |
+| Anhang 2 | aufgehoben | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Anhang 3 | aufgehoben | 28.11.2017 | 01.12.2017 | 2017_105 |
