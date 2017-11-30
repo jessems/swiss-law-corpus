@@ -4,8 +4,8 @@ sr: "420.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Verordnung vom 29. November 2013 zum Bundesgesetz über die Förderung der Forschung und der Innovation (Forschungs- und Innovationsförderungsverordnung, V-FIFG)"
 lang: "rm"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20170101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2013-814-20170101-rm-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20171201/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2013-814-20171201-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
