@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600"
 title: "Gesetz über die Steuerung der Finanzen und Leistungen"
 lang: "de"
-version: "2017-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/600/versions/3122/show_as_json"
+version: "2017-12-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/600/versions/3152/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Steuerung der Finanzen und Leistungen
 
 (FLG)
 
-vom 13.09.2010 (Stand 01.09.2017)
+vom 13.09.2010 (Stand 01.12.2017)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -74,28 +74,54 @@ beschliesst:
 
 ## 2.2 Finanzpolitische Steuerung
 
-###### § 5 Ziel und Gegenstand
+###### § 5 Ziele und Gegenstand \*
 
-<sup>1</sup> Die finanzpolitische Steuerung dient dem Erhalt des Eigenkapitals und der Vermeidung neuer Schulden.
+<sup>1</sup> Ziele der finanzpolitischen Steuerung sind der Erhalt des Eigenkapitals und tragbare Schulden. Damit sollen die langfristige Handlungsfähigkeit des Kantons und eine sichere Finanzierung der staatlichen Leistungen und Infrastrukturen gewährleistet werden. \*
 
-<sup>2</sup> Gegenstand der finanzpolitischen Steuerung sind die Erfolgsrechnung und die Geldflussrechnung. Das ausserordentliche Ergebnis nach § 37 Absatz 4 ist ausgenommen.
+<sup>2</sup> Gegenstand der finanzpolitischen Steuerung sind die Erfolgsrechnung und die Nettoschulden. Das ausserordentliche Ergebnis nach § 37 Absatz 4 ist ausgenommen. \*
 
-<sup>3</sup> Der Kantonsrat kann beschliessen, dass Investitionen für Infrastrukturprojekte, die mindestens 3⁄10 einer Einheit der Staatssteuern beanspruchen, den §§ 6 und 7 nicht unterliegen. Er fasst diesen Beschluss im Rahmen der Ausgabenbewilligung.
+<sup>3</sup> Die Nettoschulden sind das Fremdkapital ohne die passivierten Investitionsbeiträge abzüglich des Finanzvermögens. \*
 
-###### § 6 Mittelfristiger Ausgleich
+<sup>4</sup> Der Kantonsrat kann beschliessen, dass Investitionen für Infrastrukturprojekte, die mindestens 3/10 einer Einheit der Staatssteuern beanspruchen, dem § 6a nicht unterliegen. Er fasst diesen Beschluss im Rahmen der Ausgabenbewilligung. \*
 
-<sup>1</sup> Innert fünf Jahren sind auszugleichen:
+###### § 6 Ausgleich der Erfolgsrechnung (Schuldenbremse Erfolgsrechnung) \*
 
-- a. die Erfolgsrechnung,
-- b. der Geldzufluss aus der betrieblichen Tätigkeit und der Geldabfluss aus der Investitionstätigkeit in das Verwaltungsvermögen.
+<sup>1</sup> Die ordentlichen Ergebnisse der Erfolgsrechnung werden ab dem Jahr 2018 in einem statistischen Ausgleichskonto kumuliert. \*
 
-<sup>2</sup> Wird eine der Vorgaben zum mittelfristigen Ausgleich verletzt, leitet der Regierungsrat Massnahmen ein und integriert sie in den Aufgaben- und Finanzplan. Reichen diese nicht aus, um beide Vorgaben zum mittelfristigen Ausgleich zu erfüllen, beantragt der Regierungsrat für das Voranschlagsjahr eine Erhöhung des Steuerfusses.
+- a. \* …
+- b. \* …
 
-###### § 7 Jährliche Vorgaben
+<sup>2</sup> Für das statistische Ausgleichskonto wird per 1. Januar 2018 ein Ertragsüberschuss von 140 Millionen Franken als Anfangssaldo festgesetzt. \*
 
-<sup>1</sup> Der Voranschlag darf in der Erfolgsrechnung einen Aufwandüberschuss von höchstens 4 Prozent des Bruttoertrags einer Einheit der Staatssteuern aufweisen.
+<sup>3</sup> Das Ausgleichskonto darf keinen Aufwandüberschuss aufweisen. \*
 
-<sup>2</sup> Der budgetierte Geldzufluss aus der betrieblichen Tätigkeit muss mindestens 80 Prozent des budgetierten Geldabflusses aus der Investitionstätigkeit in das Verwaltungsvermögen betragen.
+###### § 6a \* Schuldengrenze (Schuldenbremse Nettoschulden)
+
+<sup>1</sup> Die Nettoschulden dürfen 90 Prozent des durchschnittlichen Bruttoertrages einer Einheit der Staatssteuern der vergangenen fünf Jahre nicht überschreiten.
+
+###### § 7 Auswirkung der Schuldenbremsen auf den Aufgaben- und Finanzplan \*
+
+<sup>1</sup> Zeichnet sich im Aufgaben- und Finanzplan eine Überschreitung der Schuldengrenze ab oder liegt der Ertragsüberschuss des Ausgleichskontos im letzten Planjahr unter 100 Millionen Franken, leitet der Regierungsrat Massnahmen ein und integriert sie in den nächsten Aufgaben- und Finanzplan. \*
+
+<sup>2</sup> … \*
+
+###### § 7a \* Auswirkung der Schuldenbremsen auf den Voranschlag
+
+<sup>1</sup> Im Voranschlag muss das Ausgleichskonto mindestens ausgeglichen sein und die Schuldengrenze eingehalten werden.
+
+<sup>2</sup> Ein Aufwandüberschuss in der Erfolgsrechnung darf im Voranschlag nur vorgesehen werden, wenn die Vorgaben von Absatz 1 eingehalten werden. Er darf höchstens 4 Prozent des Bruttoertrages einer Einheit der Staatssteuern betragen.
+
+###### § 7b \* Auswirkung der Schuldenbremsen auf die Jahresrechnung
+
+<sup>1</sup> In der Jahresrechnung ist nachzuweisen, dass das Ausgleichskonto keinen Aufwandüberschuss aufweist und die Schuldengrenze eingehalten ist.
+
+###### § 7c \* Verletzung der Schuldenbremsen in der Jahresrechnung
+
+<sup>1</sup> Sind bei Rechnungsabschluss die Vorgaben zum Ausgleichskonto oder zur Schuldengrenze verletzt, dürfen nur noch die für die ordentliche und wirtschaftliche Staatstätigkeit unerlässlichen Ausgaben getätigt werden.
+
+<sup>2</sup> Zudem hat der Regierungsrat unverzüglich Massnahmen einzuleiten, mit denen im nächsten Aufgaben- und Finanzplan sowohl für das Voranschlagsjahr als auch für die nachfolgenden Planjahre die Anforderungen der Schuldenbremsen erfüllt werden.
+
+<sup>3</sup> Die Beschränkung der Ausgaben auf die für die ordentliche und wirtschaftliche Staatstätigkeit unerlässlichen Ausgaben gilt so lange, bis ein vom Kantonsrat beschlossener Voranschlag mit gültig festgesetzten Einheiten der Staatssteuern vorliegt, der die Anforderungen der Schuldenbremsen einhält.
 
 ## 2.3 Aufgaben- und Finanzplan
 
@@ -142,7 +168,7 @@ beschliesst:
 
 <sup>2</sup> DieVoranschlagskredite der Erfolgsrechnung werden als Saldo des Aufwandes und des Ertrags festgesetzt (Globalbudget). Aufwand und Ertrag werden separat ausgewiesen.
 
-<sup>3</sup> Die Voranschlagskredite der Investitionsrechnung umfassen die Investitionsausgaben. Die Investitionseinnahmen werden separat ausgewiesen.
+<sup>3</sup> Die Voranschlagskredite der Investitionsrechnung werden als Saldo der Investitionsausgaben und der Investitionseinnahmen festgesetzt (Globalbudget). Die Investitionsausgaben und die Investitionseinnahmen werden separat ausgewiesen. \*
 
 ###### § 13 Verbindlichkeit der Voranschlagskredite
 
@@ -170,7 +196,7 @@ beschliesst:
 
 - a. wenn das Bundesrecht, ein kantonales Gesetz oder ein rechtskräftiger Entscheid eines Gerichtes eine Ausgabe unmittelbar vorschreiben oder eine andere unumgängliche Leistungspflicht besteht,
 - b. bei dringlichen Vorhaben aufgrund unvorhersehbarer Ereignisse, wenn der Aufschub für den Kanton nachteilige Folgen hätte,
-- c. für durchlaufende Beiträge,
+- c. \* …
 - d. für Abschreibungen und Wertberichtigungen nach § 47.
 
 <sup>2</sup> Die Kreditüberschreitung ist nur zulässig, wenn eine Kompensation innerhalb des bewilligten Voranschlagskredites unverhältnismässig wäre.
@@ -205,7 +231,7 @@ beschliesst:
 
 ###### § 19 Betriebliche Steuerung
 
-<sup>1</sup> Die Departemente, die Gerichte und die Staatskanzlei erstellen pro Aufgabenbereich eine mehrjährige, in der Regel vierjährige Leistungsplanung.
+<sup>1</sup> Die Departemente, die Gerichte und die Staatskanzlei erstellen pro Aufgabenbereich eine mehrjährige, in der Regel vierjährige Leistungsplanung. Diese ist im Rahmen des ersten Aufgaben- und Finanzplanes einer Legislatur zu erstellen. \*
 
 <sup>2</sup> Sie geben ihren Organisationseinheiten im Rahmen ihrer rechtlichen Zuständigkeiten einen betrieblichen Leistungsauftrag. Dieser konkretisiert die mehrjährige Leistungsplanung, den Aufgaben- und Finanzplan und den Voranschlag auf Stufe Leistungsgruppen und Leistungen.
 
@@ -263,6 +289,10 @@ Beteiligungsstrategie zur Genehmigung vor.
 <sup>1</sup> Der Regierungsrat bestimmt für jede Organisation, an der der Kanton beteiligt ist, eine Eignerstrategie.
 
 <sup>2</sup> Die Eignerstrategie enthält die unternehmerischen, wirtschaftlichen, politischen, ökologischen und sozialen Ziele des Kantons als Eigner sowie Vorgaben zur Führung, Kontrolle, Effizienz und Transparenz.
+
+<sup>3</sup> Die Eignerstrategie für die konsolidierten Einheiten gemäss § 42 enthält Vorgaben zur maximalen Verschuldung. \*
+
+<sup>4</sup> Bei Minderheitsbeteiligungen mit tiefem Risiko kann der Regierungsrat auf die Bestimmung einer Eignerstrategie verzichten. \*
 
 ###### § 20f \* Wahrung der Eignerinteressen
 
@@ -484,7 +514,7 @@ Genehmigung zu unterbreiten.
 - a. führt das für die Rechnungslegung angewandte Regelwerk samt Abweichungen auf,
 - b. fasst die Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze, zusammen,
 - c. bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten,
-- d. enthält einen Beteiligungsspiegel und einen Bericht über die Eventualverpflichtungen,
+- d. \* enthält einen Bericht über die Eventualverpflichtungen,
 - e. enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage des Kantons von Bedeutung sind.
 
 ## 4.3 Konsolidierte Rechnung
@@ -611,6 +641,14 @@ Genehmigung zu unterbreiten.
 
 <sup>2</sup> Der konsolidierte Aufgaben- und Finanzplan wird erstmals für die Planjahre 2014 bis 2017 erstellt.
 
+###### § 53a \* Übergangsbestimmung der Änderung vom 11. September 2017
+
+<sup>1</sup> Für die Berichterstattung in der Jahresrechnung 2017 bleiben die Bestimmungen dieses Gesetzes vor dem Inkrafttreten der Änderung vom 11. September 2017 anwendbar.
+
+###### § 53b \* Schuldenbremsen beim Voranschlag 2018
+
+<sup>1</sup> Zur Konsolidierung des Finanzhaushaltes des Kantons Luzern darf in Abweichung von § 7a Absatz 2 dieses Gesetzes im Voranschlag 2018 in der Erfolgsrechnung einmalig ein Aufwandüberschuss von höchstens 7 Prozent des Bruttoertrages einer Einheit der Staatssteuern vorgesehen werden. Die übrigen Bestimmungen dieses Gesetzes zu den Schuldenbremsen und deren Auswirkungen gelten unverändert.
+
 ###### § 54 Inkrafttreten
 
 <sup>1</sup> Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum[^18].
@@ -624,19 +662,45 @@ K 2010 2598 | G 2010 252
 | Erlass | 13.09.2010 | 01.01.2011 | Erstfassung | K 2010 2598 \| G 2010 252 |
 | § 4 Abs. 2, a. | 15.05.2017 | 01.09.2017 | geändert | G 2017-085 |
 | § 4 Abs. 2, c. | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
+| § 5 | 11.09.2017 | 01.12.2017 | Titel geändert | G 2017-100 |
+| § 5 Abs. 1 | 11.09.2017 | 01.12.2017 | geändert | G 2017-100 |
+| § 5 Abs. 2 | 11.09.2017 | 01.12.2017 | geändert | G 2017-100 |
+| § 5 Abs. 3 | 11.09.2017 | 01.12.2017 | geändert | G 2017-100 |
+| § 5 Abs. 4 | 11.09.2017 | 01.12.2017 | eingefügt | G 2017-100 |
+| § 6 | 11.09.2017 | 01.12.2017 | Titel geändert | G 2017-100 |
+| § 6 Abs. 1 | 11.09.2017 | 01.12.2017 | geändert | G 2017-100 |
+| § 6 Abs. 1, a. | 11.09.2017 | 01.12.2017 | aufgehoben | G 2017-100 |
+| § 6 Abs. 1, b. | 11.09.2017 | 01.12.2017 | aufgehoben | G 2017-100 |
+| § 6 Abs. 2 | 11.09.2017 | 01.12.2017 | geändert | G 2017-100 |
+| § 6 Abs. 3 | 11.09.2017 | 01.12.2017 | eingefügt | G 2017-100 |
+| § 6a | 11.09.2017 | 01.12.2017 | eingefügt | G 2017-100 |
+| § 7 | 11.09.2017 | 01.12.2017 | Titel geändert | G 2017-100 |
+| § 7 Abs. 1 | 11.09.2017 | 01.12.2017 | geändert | G 2017-100 |
+| § 7 Abs. 2 | 11.09.2017 | 01.12.2017 | aufgehoben | G 2017-100 |
+| § 7a | 11.09.2017 | 01.12.2017 | eingefügt | G 2017-100 |
+| § 7b | 11.09.2017 | 01.12.2017 | eingefügt | G 2017-100 |
+| § 7c | 11.09.2017 | 01.12.2017 | eingefügt | G 2017-100 |
+| § 12 Abs. 3 | 11.09.2017 | 01.12.2017 | geändert | G 2017-100 |
+| § 16 Abs. 1, c. | 11.09.2017 | 01.12.2017 | aufgehoben | G 2017-100 |
+| § 19 Abs. 1 | 11.09.2017 | 01.12.2017 | geändert | G 2017-100 |
 | Titel 2.7 | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
 | § 20a | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
 | § 20b | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
 | § 20c | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
 | § 20d | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
 | § 20e | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
+| § 20e Abs. 3 | 11.09.2017 | 01.12.2017 | eingefügt | G 2017-100 |
+| § 20e Abs. 4 | 11.09.2017 | 01.12.2017 | eingefügt | G 2017-100 |
 | § 20f | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
 | § 20g | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
 | § 20h | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
 | Titel 2.8 | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
 | § 20i | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
 | § 20j | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
+| § 41 Abs. 1, d. | 11.09.2017 | 01.12.2017 | geändert | G 2017-100 |
 | § 42 Abs. 1, f. | 10.12.2012 | 01.08.2013 | eingefügt | G 2013 133 |
+| § 53a | 11.09.2017 | 01.12.2017 | eingefügt | G 2017-100 |
+| § 53b | 11.09.2017 | 01.12.2017 | eingefügt | G 2017-100 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -658,6 +722,32 @@ K 2010 2598 | G 2010 252
 | 10.09.2012 | 01.01.2013 | § 20j | eingefügt | G 2012 247 |
 | 10.12.2012 | 01.08.2013 | § 42 Abs. 1, f. | eingefügt | G 2013 133 |
 | 15.05.2017 | 01.09.2017 | § 4 Abs. 2, a. | geändert | G 2017-085 |
+| 11.09.2017 | 01.12.2017 | § 5 | Titel geändert | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 5 Abs. 1 | geändert | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 5 Abs. 2 | geändert | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 5 Abs. 3 | geändert | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 5 Abs. 4 | eingefügt | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 6 | Titel geändert | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 6 Abs. 1 | geändert | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 6 Abs. 1, a. | aufgehoben | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 6 Abs. 1, b. | aufgehoben | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 6 Abs. 2 | geändert | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 6 Abs. 3 | eingefügt | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 6a | eingefügt | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 7 | Titel geändert | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 7 Abs. 1 | geändert | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 7 Abs. 2 | aufgehoben | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 7a | eingefügt | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 7b | eingefügt | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 7c | eingefügt | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 12 Abs. 3 | geändert | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 16 Abs. 1, c. | aufgehoben | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 19 Abs. 1 | geändert | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 20e Abs. 3 | eingefügt | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 20e Abs. 4 | eingefügt | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 41 Abs. 1, d. | geändert | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 53a | eingefügt | G 2017-100 |
+| 11.09.2017 | 01.12.2017 | § 53b | eingefügt | G 2017-100 |
 
 [^1]: KR 2010 1265
 [^2]: SRL Nr. 20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
