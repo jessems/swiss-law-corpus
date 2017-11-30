@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/928"
 title: "Ordonnance du 7 décembre 2007 sur les redevances et émoluments dans le domaine des télécommunications (OREDT)"
 short: "OREDT"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/928/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-928-20160101-fr-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/928/20171201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-928-20171201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ dans le domaine des télécommunications
 784.106
 
 (OREDT)
-du 7 décembre 2007 (Etat le 1er janvier 2016)
+du 7 décembre 2007 (Etat le 1er décembre 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 39, al. 5, 41, al. 1, 56, al. 4, et 62, al. 1, de la loi du 30 avril 1997
-sur les télécommunications (LTC)1,
+vu les art. 39, al. 5, 41, al. 1, 56, al. 4, et 62, al. 1, de la loi du 30 avril 1997 sur les
+télécommunications (LTC)1,
 arrête:
 
 Section 1
@@ -53,7 +53,6 @@ sur une base annuelle.
 indications fournies par les assujettis, l’autorité compétente peut les percevoir
 annuellement et rétroactivement.
 3 La personne assujettie fournit à l’autorité compétente les indications requises pour
-
 le calcul des redevances et émoluments dans les 30 jours qui suivent l’expiration de
 la période de perception. A défaut, l’autorité compétente détermine les redevances et
 émoluments sur la base d’une estimation.
@@ -76,16 +75,18 @@ Période déterminante pour le calcul des redevances et émoluments
 1 Les redevances et les émoluments sont dus à partir du premier jour du mois qui suit
 
 le jour où la cause de la perception des redevances et des émoluments a pris naissance.
+
 2 Elles sont dues jusqu’au dernier jour du mois où la cause de la perception des
 
 redevances et des émoluments a pris fin.
+
 3 Lorsqu’une modification des circonstances a des effets sur le montant des rede-
 
 vances et des émoluments, les nouvelles redevances et les nouveaux émoluments
 sont dus à partir du premier jour du mois qui suit la modification.
 4 Les émoluments perçus en relation avec des domaines Internet dont la gestion
-
 relève de la Confédération sont dus dès l’instant où le nom de domaine est attribué.3
+
 Art. 44
 
 Concessions de courte durée
@@ -124,16 +125,16 @@ avant le début de la validité de la concession.
 
 Art. 5
 
-Redevances et émoluments en cas d’utilisation illicite du spectre
-des fréquences sans concession ou en violation de la concession
+Redevances et émoluments en cas d’utilisation illicite du spectre des
+fréquences sans concession ou en violation de la concession
 
 1 Quiconque utilise le spectre des fréquences sans concession ou en violation de la
-
 concession attribuée doit payer les redevances et émoluments qui auraient été dus si
 le spectre des fréquences avait été utilisé de manière licite.
 2 Pour déterminer la période durant laquelle les redevances et émoluments sont dus,
 
 l’exploitation des installations de télécommunication est réputée cause de la perception des redevances et émoluments au sens de l’art. 3.
+
 3
 4
 
@@ -194,12 +195,12 @@ Liaisons par faisceau hertzien
 
 1 Sont réputés liaisons par faisceau hertzien:
 
+a.
+
 5
 6
 7
 8
-
-a.
 
 le trajet point-à-point entre un émetteur et un récepteur, indépendamment de
 l’emploi éventuel de répéteurs passifs;
@@ -231,10 +232,12 @@ Télécommunications
 
 hertzien se calcule en multipliant le prix de base pour les fréquences par les coefficients de gamme de fréquences, de largeur de bande et de catégorie de bande de
 fréquences.
+
 3 Le prix de base annuel pour les fréquences s’élève à 2 francs. Pour les liaisons
 
 transfrontalières où seul l’émetteur ou le récepteur est situé en Suisse, le prix de base
 pour les fréquences est inférieur de moitié.
+
 4 Le coefficient de gamme de fréquences se détermine comme suit:
 Gamme de fréquences
 
@@ -308,8 +311,8 @@ Gamme de fréquences
 
 Coefficient
 
-3,5GHz
-26GHz
+3,5 GHz
+26 GHz
 26 GHz et au-delà
 
 0,5
@@ -319,6 +322,7 @@ Coefficient
 4 Le coefficient de largeur de bande se calcule en divisant la largeur de bande attri-
 
 buée par 25 kHz et en arrondissant le résultat au nombre entier supérieur.
+
 5 Le coefficient de territoire pour les concessions nationales est de 42 000. Pour les
 
 concessions régionales, il se calcule en multipliant le coefficient de superficie et le
@@ -336,8 +340,7 @@ Nombre d’habitants dans la zone de concession au km2
 Coefficient d’attraction
 
 1
-–
-99
+– 99
 100 – 199
 200 – 399
 400 – 599
@@ -559,6 +562,7 @@ de territoire.
 
 attribuée dans la concession de radiocommunication qui n’est pas affectée à la
 diffusion de programmes de radio ou de télévision, divisée par 1 MHz.
+
 4 Le coefficient de territoire correspond au nombre de canaux attribués pour desser-
 
 vir une région prédéfinie11.
@@ -636,8 +640,9 @@ Art. 16
 
 Exonération
 
-1 Aucune redevance de concession de radiocommunication n’est perçue pour la
+1 Aucune
 
+redevance de concession de radiocommunication n’est perçue pour la
 diffusion de programmes de radio ou de télévision, conformément à l’art. 39, al. 1,
 LTC; sont par ailleurs exemptées les organisations et les personnes mentionnées à
 l’art. 39, al. 5, LTC.
@@ -664,11 +669,7 @@ Art. 17
 Abrogation du droit en vigueur
 
 L’ordonnance du 6 octobre 1997 sur les redevances dans le domaine des télécommunications16 est abrogée.
-Art. 18
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2008.
 12
 13
 14
@@ -680,16 +681,45 @@ Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1e
 (RO 2012 6583).
 Abrogé par le ch. I de l’O du 31 oct. 2012, avec effet au 1er janv. 2013 (RO 2012 6583).
 [RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2, 2006 5753
-annexe ch. 2. RO 2009 5631 art. 64]. Voir actuellement la loi du 20 mars 2009 sur le
+annexe ch. 2. RO 2009 5631 art. 64]. Voir actuellement la L du 20 mars 2009 sur le
 transport de voyageurs (RS 745.1).
 RS 748.0
-[RO 1997 2895, 1999 381 1695, 2000 1097 3030, 2002 152, 2003 4777,
-2005 3387, 2007 1047]
+[RO 1997 2895, 1999 381 1695, 2000 1097 3030, 2002 152, 2003 4777, 2005 3387,
+2007 1047]
 
 9
 
 784.106
+Art. 17a17
+
+Télécommunications
+
+Disposition transitoire concernant la modification
+du 25 octobre 2017
+
+1 Jusqu’à l’abandon de la diffusion analogique des programmes de radio, la rede-
+
+vance de concession de radiocommunication correspond à la redevance de concession selon l’art. 22 de la loi fédérale du 24 mars 2006 sur la radio et la télévision18
+qui a été perçue pour la dernière fois auprès du diffuseur concerné, mais au minimum à 10 000 francs.
+2 En cas de diminution importante de la zone de desserte, une réduction de la rede-
+
+vance de concession de radiocommunication peut être prévue.
+
+3 En cas de renonciation partielle à la concession de radiocommunication ou de
+
+révocation partielle de celle-ci, la redevance de concession de radiocommunication
+est réduite si, pour ces raisons, le nombre de personnes desservies diminue notablement.
+Art. 18
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2008.
+
+17
+18
 
 10
 
-Télécommunications
+Introduit par le ch. 2 de l’annexe à l’O du 25 oct. 2017, en vigueur depuis le 1er déc. 2017
+(RO 2017 5931).
+RS 784.40
