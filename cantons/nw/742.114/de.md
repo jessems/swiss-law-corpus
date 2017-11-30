@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.114"
 title: "Regierungsratsbeschluss betreffend die Spitalliste"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/64158/de"
+version: "2017-12-01"
+source: "https://www.lexfind.ch/tolv/64159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12271"
 format: "pdf"
 ---
@@ -13,27 +13,18 @@ format: "pdf"
 Regierungsratsbeschluss
 betreffend die Spitalliste
 (Spitalliste)
-vom 05. Juli 20161
+vom 31. Oktober 20171
 
-De r Regieru ngsr a t von Nidwal den,
-gestützt auf Art. 65 der Kantonsverfassung, in Ausführung von Art. 39
-des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung
+De r Reg ieru ngsr a t von N idw alden ,
+gestützt auf Art. 65 der Kantonsverfassung, in Ausführung von Art. 39 des
+Bundesgesetzes vom 18. März 1994 über die Krankenversicherung
 (KVG)2 sowie Art. 5 Ziff. 3 des Einführungsgesetzes vom 25. Oktober
 2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)3,
-b e sch li e s st:
+beschliess t:
 
-Stand: 1. Oktober 2016
+Stand: 1. Januar 2018
 
 1
-
-Universitätsspital Basel
-
-Inselspital Bern
-
-Basispaket Chirurgie und Innere Medizin
-Basispaket für elektive Leistungserbringer
-Dermatologie (inkl. Geschlechtskrankheiten)
-Dermatologische Onkologie
 
 DER1.2
 
@@ -46,13 +37,24 @@ Wundpatienten
 Hals- HNO1
 NasenOhren HNO1.1
 
-Kantonsspital Aarau
+Universitätsspital Zürich
+
+Universitätsspital Basel
+
+Inselspital Bern
+
+Hirslanden Klinik St. Anna Luzern
 
 Leistungsgruppen-Kürzel
 
 Derma- DER1
 tologie
 DER1.1
+
+Basispaket Chirurgie und Innere Medizin
+Basispaket für elektive Leistungserbringer
+Dermatologie (inkl. Geschlechtskrankheiten)
+Dermatologische Onkologie
 
 Kinderspital Luzern
 
@@ -86,7 +88,7 @@ Leistungsgruppen-Bezeichnung
 
 I.
 
-Hirslanden Klinik St. Anna Luzern
+Kantonsspital Aarau
 
 742.114
 
@@ -96,20 +98,22 @@ Hals-Nasen-Ohren (HNOChirurgie)
 Hals- und Gesichtschirurgie
 
 HNO1.1.1 Komplexe Halseingriffe (Interdisziplinäre Tumorchirurgie)
-HNO1.2 Erweiterte Nasenchirurgie mit
-Nebenhöhlen
+HNO1.2 Erweiterte Nasenchirurgie
+mit Nebenhöhlen
 HNO1.2.1 Erweiterte Nasenchirurgie,
-Nebenhöhlen mit Duraeröffnung
+Nebenhöhlen mit Duraeröffnung (Interdisziplinäre Schädelbasischirurgie)
 
-Stand: 1. Oktober 2016
+Stand: 1. Januar 2018
 
 2
+
+Universitätsspital Zürich
 
 Universitätsspital Basel
 
 Inselspital Bern
 
-Kantonsspital Aarau
+Hirslanden Klinik St. Anna Luzern
 
 Kinderspital Luzern
 
@@ -129,7 +133,7 @@ Leistungsgruppen-Kürzel
 
 Leistungsbereiche
 
-Hirslanden Klinik St. Anna Luzern
+Kantonsspital Aarau
 
 742.114
 
@@ -137,12 +141,13 @@ Spitalliste
 
 HNO1.3
 
-Mittelohrchirurgie (Tympanoplastik, Mastoidchirurgie,
-Osikuloplastik inkl. Stapesoperationen)
+Mittelohrchirurgie (Tympanoplastik, Mastoidchirurgie, Osikuloplastik inkl. Stapesoperationen)
 HNO1.3.1 Erweiterte Ohrchirurgie mit
 Innenohr und/oder Duraeröffnung
-HNO1.3.2 Cochlea Implantate (IVHSM4) Die Zuteilungsentscheide des HSM5
-Beschlussorgans sind massgebend.
+Die Zuteilungsentscheide des HSMHNO1.3.2 Cochlea Implantate
+Beschlussorgans5 bzw. der subsidiäre Leis(IVHSM4)
+tungsauftrag des Standortkantons6 sind
+massgebend.
 HNO2
 Schild- und Nebenschilddrüsenchirurgie
 KIE1
@@ -159,8 +164,6 @@ NEU2.1
 
 NEU3
 NEU3.1
-NEU4
-NEU4.1
 
 Kraniale Neurochirurgie
 Spezialisierte Neurochirurgie
@@ -168,22 +171,22 @@ Spinale Neurochirurgie
 Periphere Neurochirurgie
 Neurologie
 Sekundäre bösartige Neubildung des Nervensystems
-Primäre Neubildung des Zentralnervensystems (ohne Palliativpatienten)
+Primäre Neubildung des
+Zentralnervensystems (ohne
+Palliativpatienten)
 Zerebrovaskuläre Störungen
-Zerebrovaskuläre Störungen im Die Zuteilungsentscheide des HSM4
-5
-Beschlussorgans sind massgebend.
-Stroke Center (IVHSM )
-Epileptologie: KomplexDiagnostik
-Epileptologie: KomplexBehandlung
+Zerebrovaskuläre Störungen Die Zuteilungsentscheide des HSMim Stroke Center (IVHSM4) Beschlussorgans5 bzw. der subsidiäre Leistungsauftrag des Standortkantons6 sind
+massgebend.
 
-Stand: 1. Oktober 2016
+Stand: 1. Januar 2018
 
 3
 
-Ophtha AUG1
-lmoloAUG1.1
-gie
+NEU4.1
+NEU4.2
+
+Oph- AUG1
+thalmologie AUG1.1
 AUG1.2
 AUG1.3
 AUG1.4
@@ -192,18 +195,17 @@ Endo- END1
 krinologie
 Gastro- GAE1
 enterologie GAE1.1
-Visze- VIS1
-ralchirurgie VIS1.1
+VisVIS1
+zeralchirur- VIS1.1
+gie
 
-Prächirurgische Epilepsiedia4
-gnostik (IVHSM )
-Ophthalmologie
+Universitätsspital Zürich
 
 Universitätsspital Basel
 
 Inselspital Bern
 
-Kantonsspital Aarau
+Hirslanden Klinik St. Anna Luzern
 
 Kinderspital Luzern
 
@@ -213,9 +215,30 @@ Luzerner Kantonsspital, Sursee
 
 Luzerner Kantonsspital, Luzern
 
-Die Zuteilungsentscheide des HSM5
-Beschlussorgans sind massgebend.
+Geburtshaus Stans
 
+Kantonsspital Nidwalden
+
+Leistungsgruppen-Bezeichnung
+
+Leistungsgruppen-Kürzel
+
+Leistungsbereiche
+
+NEU4
+
+Kantonsspital Aarau
+
+742.114
+
+Spitalliste
+
+Epileptologie: Komplex-Diagnostik
+Epileptologie: Komplex-Behandlung
+Prächirurgische Epilepsiedi- Die Zuteilungsentscheide des HSMBeschlussorgans5 bzw. der subsidiäre Leisagnostik (IVHSM4)
+tungsauftrag des Standortkantons6 sind
+massgebend.
+Ophthalmologie
 Strabologie
 Orbita, Lider, Tränenwege
 Spezialisierte Vordersegmentchirurgie
@@ -226,83 +249,109 @@ Endokrinologie
 Gastroenterologie
 Spezialisierte Gastroenterologie
 Viszeralchirurgie
-4
+Pankreasresektion (IVHSM4) Die Zuteilungsentscheide des HSMBeschlussorgans5 bzw. der subsidiäre Leistungsauftrag des Standortkantons6 sind
+massgebend.
 
-Pankreasresektion (IVHSM )
-4
-
-VIS1.2
-
-Leberresektion (IVHSM )
-
-VIS1.3
-
-Oesophagusresektion
-4
-(IVHSM )
-Bariatrische Chirurgie
-
-VIS1.4
-
-Geburtshaus Stans
-
-Kantonsspital Nidwalden
-
-Leistungsgruppen-Bezeichnung
-
-Leistungsgruppen-Kürzel
-
-Leistungsbereiche
-
-NEU4.2
-
-Hirslanden Klinik St. Anna Luzern
-
-742.114
-
-Spitalliste
-
-Die Zuteilungsentscheide des HSM5
-Beschlussorgans sind massgebend.
-Die Zuteilungsentscheide des HSM5
-Beschlussorgans sind massgebend.
-Die Zuteilungsentscheide des HSM5
-Beschlussorgans sind massgebend.
-
-VIS1.4.1 Komplexe bariatrische Operati- Die Zuteilungsentscheide des HSM4
-5
-Beschlussorgans sind massgebend.
-onen (IVHSM )
-Die Zuteilungsentscheide des HSMVIS1.5
-Tiefe Rektumresektion
-4
-5
-Beschlussorgans sind massgebend.
-(IVHSM )
-Stand: 1. Oktober 2016
+Stand: 1. Januar 2018
 
 4
 
-HAE2
-HAE3
-
-HAE4
-HAE5
-Gefäs- GEF1
-se
-ANG1
-GEF2
-ANG2
-GEF3
-ANG3
-
-Herz
+Universitätsspital Zürich
 
 Universitätsspital Basel
 
 Inselspital Bern
 
+Hirslanden Klinik St. Anna Luzern
+
+Kinderspital Luzern
+
+Bariatrische Chirurgie
+
+Luzerner Kantonsspital, Wolhusen
+
+VIS1.4
+
+Luzerner Kantonsspital, Sursee
+
+Oesophaguschirurgie
+(IVHSM4)
+
+Luzerner Kantonsspital, Luzern
+
+VIS1.3
+
+Geburtshaus Stans
+
+Leistungsgruppen-Bezeichnung
+Leberresektion (IVHSM4)
+
+Kantonsspital Nidwalden
+
+Leistungsgruppen-Kürzel
+
+Leistungsbereiche
+
+VIS1.2
+
 Kantonsspital Aarau
+
+742.114
+
+Spitalliste
+
+Die Zuteilungsentscheide des HSMBeschlussorgans5 bzw. der subsidiäre Leistungsauftrag des Standortkantons6 sind
+massgebend.
+Die Zuteilungsentscheide des HSMBeschlussorgans5 bzw. der subsidiäre Leistungsauftrag des Standortkantons6 sind
+massgebend.
+
+VIS1.4.1 Komplexe bariatrische Ope- a)
+a)
+rationen (IVHSM4)
+Die Zuteilungsentscheide des HSMVIS1.5
+Tiefe Rektumresektion
+Beschlussorgans5 bzw. der subsidiäre Leis(IVHSM4)
+tungsauftrag des Standortkantons6 sind
+massgebend.
+Häma- HAE1
+Aggressive Lymphome und
+tologie
+akute Leukämien
+HAE1.1 Hoch-aggressive Lymphome
+und akute Leukämien mit kurativer Chemotherapie
+HAE2
+Indolente Lymphome und
+chronische Leukämien
+HAE3
+Myeloproliferative Erkrankungen und Myelodysplastische
+Syndrome
+HAE4
+Autologe Blutstammzelltransplantation
+
+Stand: 1. Januar 2018
+
+5
+
+Gefässe
+
+GEF1
+ANG1
+GEF2
+
+ANG2
+
+GEF3
+ANG3
+
+Herz
+
+Universitätsspital Zürich
+
+Universitätsspital Basel
+
+Inselspital Bern
+
+Hirslanden Klinik St. Anna Luzern
 
 Kinderspital Luzern
 
@@ -322,35 +371,24 @@ Leistungsgruppen-Kürzel
 
 Leistungsbereiche
 
-Häma- HAE1
-tologie
-HAE1.1
+HAE5
 
-Hirslanden Klinik St. Anna Luzern
+Kantonsspital Aarau
 
 742.114
 
 Spitalliste
 
-Aggressive Lymphome und
-akute Leukämien
-Hoch-aggressive Lymphome
-und akute Leukämien mit kurativer Chemotherapie
-Indolente Lymphome und
-chronische Leukämien
-Myeloproliferative Erkrankungen und Myelodysplastische
-Syndrome
-Autologe Blutstammzelltransplantation
-Allogene Blutstammzelltrans- Die Zuteilungsentscheide des HSM4
-5
-Beschlussorgans sind massgebend.
-plantation (IVHSM )
+Allogene Blutstammzelltrans- Die Zuteilungsentscheide des HSMBeschlussorgans5 bzw. der subsidiäre Leisplantation (IVHSM4)
+tungsauftrag des Standortkantons6 sind
+massgebend.
 Gefässchirurgie periphere
 Gefässe (arteriell)
 Interventionen periphere Gefässe (arteriell)
-Gefässchirurgie intraabdominale Gefässe (arteriell und venös)
-Interventionen intraabdominale
-Gefässe (arteriell und venös)
+Gefässchirurgie intraabdominale Gefässe (arteriell und
+venös)
+Interventionen intraabdominale Gefässe (arteriell und
+venös)
 Gefässchirurgie Carotis
 
 RAD1
@@ -367,16 +405,22 @@ HER1.1
 
 Herzchirurgie und Gefässeingriffe mit Herzlungenmaschine
 HER1.1.1 Koronarchirurgie (CABG)
+HER1.1.2 Komplexe kongenitale Herzchirurgie / Kardiologie
+HER1.1.3 Chirurgie und Interventionen
+an der thorakalen Aorta
+HER1.1.4 Offene Eingriffe an der Aortenklappe
 
-Stand: 1. Oktober 2016
+Stand: 1. Januar 2018
 
-5
+6
+
+Universitätsspital Zürich
 
 Universitätsspital Basel
 
 Inselspital Bern
 
-Kantonsspital Aarau
+Hirslanden Klinik St. Anna Luzern
 
 Kinderspital Luzern
 
@@ -396,18 +440,13 @@ Leistungsgruppen-Kürzel
 
 Leistungsbereiche
 
-Hirslanden Klinik St. Anna Luzern
+Kantonsspital Aarau
 
 742.114
 
 Spitalliste
 
-HER1.1.2 Komplexe kongenitale Herzchirurgie / Kardiologie
-HER1.1.3 Chirurgie und Interventionen an
-der thorakalen Aorta
-HER1.1.4 Offene Eingriffe an der Aortenklappe
-HER1.1.5 Offene Eingriffe an der
-Mitralklappe
+HER1.1.5 Offene Eingriffe an der Mitralklappe
 KAR1
 Kardiologie (inkl. Schrittmacher)
 KAR1.1 Interventionelle Kardiologie
@@ -415,36 +454,37 @@ KAR1.1 Interventionelle Kardiologie
 KAR1.1.1 Interventionelle Kardiologie
 (Spezialeingriffe)
 KAR1.2 Elektrophysiologie (Ablationen)
-KAR1.3
-Neph- NEP1
-rologie
-Urolo- URO1
-gie
-URO1.1
-
-Implantierbarer Cardioverter
+KAR1.3 Implantierbarer Cardioverter
 Defibrillator / CRT
-Nephrologie (Nierenversagen)
-
-Urologie ohne Schwerpunktstitel 'Operative Urologie'
-Urologie mit Schwerpunktstitel
-'Operative Urologie'
+NeNEP1
+Nephrologie (Nierenversaphrologen)
+gie
+Urolo- URO1
+Urologie ohne Schwergie
+punktstitel 'Operative Urologie'
+URO1.1 Urologie mit Schwerpunktstitel 'Operative Urologie'
 URO1.1.1 Radikale Prostatektomie
 URO1.1.2 Radikale Zystektomie
-URO1.1.3 Komplexe Chirurgie der Niere
-(Tumornephrektomie und
-Nierenteilsektion)
+URO1.1.3 Komplexe Chirurgie der
+Niere (Tumornephrektomie
+und Nierenteilsektion)
 URO1.1.4 Isolierte Adrenalektomie
+URO1.1.5 Plastische Rekonstruktion
+am pyeloureteralen Übergang
+URO1.1.6 Plastische Rekonstruktion
+der Urethra
 
-Stand: 1. Oktober 2016
+Stand: 1. Januar 2018
 
-6
+7
+
+Universitätsspital Zürich
 
 Universitätsspital Basel
 
 Inselspital Bern
 
-Kantonsspital Aarau
+Hirslanden Klinik St. Anna Luzern
 
 Kinderspital Luzern
 
@@ -464,63 +504,65 @@ Leistungsgruppen-Kürzel
 
 Leistungsbereiche
 
-Hirslanden Klinik St. Anna Luzern
+Kantonsspital Aarau
 
 742.114
 
 Spitalliste
 
-URO1.1.5 Plastische Rekonstruktion am
-pyeloureteralen Übergang
-URO1.1.6 Plastische Rekonstruktion der
-Urethra
-URO1.1.7 Implantation eines künstlichen
-Harnblasensphinkters
+URO1.1.7 Implantation eines künstlichen Harnblasensphinkters
 URO1.1.8 Perkutane Nephrostomie mit
 Desintegration von Steinmaterial
 Pneu- PNE1
 Pneumologie
 moloPNE1.1 Pneumologie mit spez. Beatgie
 mungstherapie
-PNE1.2 Abklärung zur oder Status nach
-Lungentransplantation
+PNE1.2 Abklärung zur oder Status
+nach Lungentransplantation
 PNE1.3 Cystische Fibrose
 PNE2
-ThoTHO1
-raxchirurgie THO1.1
+Thorax- THO1
+chirurTHO1.1
+gie
 
 THO1.2
-Trans- TPL1
-plantationen TPL2
-TPL3
 
 Polysomnographie
 Thoraxchirurgie
-Maligne Neoplasien des Atmungssystems (kurative Resektion durch Lobektomie und
-Pneumonektomie)
+Maligne Neoplasien des
+Atmungssystems (kurative
+Resektion durch Lobektomie
+und Pneumonektomie)
 Mediastinaleingriffe
-Die Zuteilungsentscheide des HSM5
-Beschlussorgans sind massgebend.
-Die Zuteilungsentscheide des HSM5
-Beschlussorgans sind massgebend.
-4
-Lebertransplantation (IVHSM ) Die Zuteilungsentscheide des HSM5
-Beschlussorgans sind massgebend.
+
+Trans- TPL1
+plantationen
 
 Herztransplantationen
-4
-(IVHSM )
+(IVHSM4)
+
+TPL2
+
 Lungentransplantation
-4
-(IVHSM )
+(IVHSM4)
 
-Stand: 1. Oktober 2016
+Stand: 1. Januar 2018
 
-7
+Die Zuteilungsentscheide des HSMBeschlussorgans5 bzw. der subsidiäre Leistungsauftrag des Standortkantons sind
+massgebend.
+Die Zuteilungsentscheide des HSMBeschlussorgans5 bzw. der subsidiäre Leistungsauftrag des Standortkantons6 sind
+massgebend.
+
+8
+
+TPL4
 
 TPL5
+
 TPL6
+
 TPL7
+
 Bewe- BEW1
 gungsapparat BEW2
 chirur- BEW3
@@ -528,14 +570,14 @@ gisch
 BEW4
 BEW5
 BEW6
-BEW7
-BEW8
+
+Universitätsspital Zürich
 
 Universitätsspital Basel
 
 Inselspital Bern
 
-Kantonsspital Aarau
+Hirslanden Klinik St. Anna Luzern
 
 Kinderspital Luzern
 
@@ -555,164 +597,130 @@ Leistungsgruppen-Kürzel
 
 Leistungsbereiche
 
-TPL4
+TPL3
 
-Hirslanden Klinik St. Anna Luzern
+Kantonsspital Aarau
 
 742.114
 
 Spitalliste
 
-Die Zuteilungsentscheide des HSM5
-Beschlussorgans sind massgebend.
-4
-Nierentransplantation (IVHSM ) Die Zuteilungsentscheide des HSM5
-Beschlussorgans sind massgebend.
-4
-Darmtransplantation (IVHSM ) Die Zuteilungsentscheide des HSM5
-Beschlussorgans sind massgebend.
-4
-Milztransplantation (IVHSM ) Die Zuteilungsentscheide des HSM5
-Beschlussorgans sind massgebend.
+Die Zuteilungsentscheide des HSMBeschlussorgans5 bzw. der subsidiäre Leistungsauftrag des Standortkantons6 sind
+massgebend.
+Die Zuteilungsentscheide des HSMPankreastransplantation
+Beschlussorgans5 bzw. der subsidiäre Leis(IVHSM4)
+tungsauftrag des Standortkantons6 sind
+massgebend.
+Die Zuteilungsentscheide des HSMNierentransplantation
+Beschlussorgans5 bzw. der subsidiäre Leis(IVHSM4)
+tungsauftrag des Standortkantons6 sind
+massgebend.
+Die Zuteilungsentscheide des HSMDarmtransplantation
+Beschlussorgans5 bzw. der subsidiäre Leis(IVHSM4)
+tungsauftrag des Standortkantons6 sind
+massgebend.
+Milztransplantation (IVHSM4) Die Zuteilungsentscheide des HSMBeschlussorgans5 bzw. der subsidiäre Leistungsauftrag des Standortkantons6 sind
+massgebend.
 Chirurgie Bewegungsapparat
-
-Pankreastransplantation
-4
-(IVHSM )
+Lebertransplantation
+(IVHSM4)
 
 Orthopädie
 Handchirurgie
-Arthroskopie der Schulter und
-des Ellbogens
+Arthroskopie der Schulter
+und des Ellbogens
 Arthroskopie des Knies
 Rekonstruktion obere Extremität
+
+Stand: 1. Januar 2018
+
+9
+
+BEW8
+
+Universitätsspital Zürich
+
+Universitätsspital Basel
+
+Inselspital Bern
+
+Hirslanden Klinik St. Anna Luzern
+
+Kinderspital Luzern
+
+Luzerner Kantonsspital, Wolhusen
+
+Luzerner Kantonsspital, Sursee
+
+Luzerner Kantonsspital, Luzern
+
+Geburtshaus Stans
+
+Kantonsspital Nidwalden
+
+Leistungsgruppen-Bezeichnung
+
+Leistungsgruppen-Kürzel
+
+Leistungsbereiche
+
+BEW7
+
+Kantonsspital Aarau
+
+742.114
+
+Spitalliste
+
 Rekonstruktion untere Extremität
 Wirbelsäulenchirurgie
 
-BEW8.1 Behandlungen von vaskulären Die Zuteilungsentscheide des HSM5
-Erkrankungen des zentralen
-Beschlussorgans sind massgebend.
-Nervensystems ohne die komplexen vaskulären Anomalien
-4
-(IVHSM )
+BEW8.1 Spezialisierte Wirbelsäulenchirurgie
 BEW9
 Tumore am Bewegungsapparat
-BEW10
-
-Plexuschirurgie
-
+BEW10 Plexuschirurgie
 BEW11
-
-Replantationen
-
-Stand: 1. Oktober 2016
-
-8
-
+Rheu- RHE1
+matoloRHE2
+gie
+Gynä- GYN1
+kologie
+GYN1.1
 GYN1.2
 GYN1.3
 GYN1.4
 GYN2
 PLC1
-GeGEBH
-burtshilfe
-6
-GEB1
+GEBH
 
-Universitätsspital Basel
-
-Inselspital Bern
-
-Kantonsspital Aarau
-
-Kinderspital Luzern
-
-Luzerner Kantonsspital, Wolhusen
-
-Luzerner Kantonsspital, Sursee
-
-Luzerner Kantonsspital, Luzern
-
-Geburtshaus Stans
-
-Kantonsspital Nidwalden
-
-Leistungsgruppen-Bezeichnung
-
-Leistungsgruppen-Kürzel
-
-Leistungsbereiche
-
-Rheu- RHE1
-matologie RHE2
-Gynä- GYN1
-kologie
-GYN1.1
-
-Hirslanden Klinik St. Anna Luzern
-
-742.114
-
-Spitalliste
-
+Replantationen
 Rheumatologie
 Interdisziplinäre Rheumatologie
 Gynäkologie
-Maligne Neoplasien der Vulva
-und Vagina
+Maligne Neoplasien der
+Vulva und Vagina
 Maligne Neoplasien der Zervix
 Maligne Neoplasien des Corpus uteri
-Maligne Neoplasien des Ovars
-Maligne Neoplasien der Mamma
+Maligne Neoplasien des
+Ovars
+Maligne Neoplasien der
+Mamma
 Eingriffe im Zusammenhang
 mit Transsexualität
-7
+Geburtshäuser (ab GA7 37
+0/7 SSW8)
 
-Geburtshäuser (ab GA 37 0/7
-8
-SSW )
-Grundversorgung Geburtshilfe
-7
+Stand: 1. Januar 2018
 
-8
+10
 
-9
-
-(ab GA 34 0/7 SSW und GG
-2000g)
-7
-
-GEB1.1
-
-Geburtshilfe (ab GA 32 0/7
-8
-9
-SSW und GG 1250g)
-GEB1.1.1 Spezialisierte Geburtshilfe
-Neu- NEOG
-geborene
-NEO1
-
-Grundversorgung Neugebore7
-ne Geburtshaus (ab GA 37 0/7
-8
-9
-SSW und GG 2000g)
-Grundversorgung Neugebore7
-8
-ne (ab GA 34 0/7 SSW und
-9
-GG 2000g)
-
-Stand: 1. Oktober 2016
-
-9
+Universitätsspital Zürich
 
 Universitätsspital Basel
 
 Inselspital Bern
 
-Kantonsspital Aarau
+Hirslanden Klinik St. Anna Luzern
 
 Kinderspital Luzern
 
@@ -732,132 +740,158 @@ Leistungsgruppen-Kürzel
 
 Leistungsbereiche
 
-Hirslanden Klinik St. Anna Luzern
+GeGEB19
+burtshilfe
+
+Kantonsspital Aarau
 
 742.114
 
 Spitalliste
 
-7
+Grundversorgung Geburtshilfe (ab GA7 34 0/7 SSW8
+und GG10 2000g)
 
-NEO1.1
+Geburtshilfe (ab GA7 32 0/7
+SSW8 und GG10 1250g)
+GEB1.1.1 Spezialisierte Geburtshilfe
+GEB1.1
 
-Neonatologie (ab GA 32 0/7
-8
-9
-SSW und GG 1250g)
-NEO1.1.1 Spezialisierte Neonatologie (ab
-7
-8
-9
-GA 28 0/7 SSW und GG
-1000g)
-NEO1.1.1 Hochspezialisierte Neonatolo7
-8
-.1
-gie (GA <28 0/7 SSW und
-9
-GG <1000g)
+Neuge- NEOG
+borene
+
+NEO1
+
+Grundversorgung Neugeborene Geburtshaus (ab GA7
+37 0/7 SSW8 und GG10
+2000g)
+Grundversorgung Neugeborene (ab GA7 34 0/7 SSW8
+und GG10 2000g)
+
+Neonatologie (ab GA7 32 0/7
+SSW8 und GG10 1250g)
+NEO1.1.1 Spezialisierte Neonatologie
+(ab GA7 28 0/7 SSW8 und
+GG10 1000g)
+NEO1.1.1 Hochspezialisierte Neonato.1
+logie (GA7 <28 0/7 SSW8
+und GG10<1000g)
 Radio- ONK1
 Onkologie
 OnkoRadio-Onkologie
 logie RAO1
-4
 RAO2
-Die Zuteilungsentscheide des HSMProtonentherapie (IVHSM )
-5
-Beschlussorgans sind massgebend.
-NUK1
-Nuklearmedizin
-Schwe- UNF1
-re
-Verlet- UNF1.1
-zungen
+Protonentherapie (IVHSM4) Die Zuteilungsentscheide des HSMBeschlussorgans5 bzw. der subsidiäre Leistungsauftrag des Standortkantons6 sind
+massgebend.
+NEO1.1
+
+Stand: 1. Januar 2018
+
+11
+
+Schwer UNF1
+e Verletzun- UNF1.1
+gen
 UNF2
-Quer- KINM6
+
+Quer- KINM9
 schnitts
-6
+9
 berei- KINC
 che
 KINB
 GER
 PAL
 
-Unfallchirurgie / -medizin
-4
-(IVHSM )
-Schädel-Hirn-Trauma
-4
-(IVHSM )
-Ausgedehnte Verbrennungen
-4
-(IVHSM )
-Kindermedizin
+2.
 
-Die Zuteilungsentscheide des HSM5
-Beschlussorgans sind massgebend.
-Die Zuteilungsentscheide des HSM5
-Beschlussorgans sind massgebend.
-Die Zuteilungsentscheide des HSM5
-Beschlussorgans sind massgebend.
+Universitätsspital Zürich
 
-Kinderchirurgie
-Basis-Kinderchirurgie
-Akutgeriatrie Kompetenzzentrum
-Palliative Care Kompetenzzentrum
+Universitätsspital Basel
 
-Stand: 1. Oktober 2016
+Inselspital Bern
 
-10
+Hirslanden Klinik St. Anna Luzern
+
+Kinderspital Luzern
+
+Luzerner Kantonsspital, Wolhusen
+
+Luzerner Kantonsspital, Sursee
+
+Luzerner Kantonsspital, Luzern
+
+Geburtshaus Stans
+
+Leistungsgruppen-Bezeichnung
+Nuklearmedizin
+
+Kantonsspital Nidwalden
+
+Leistungsgruppen-Kürzel
+
+Leistungsbereiche
+
+NUK1
+
+Kantonsspital Aarau
 
 742.114
 
 Spitalliste
 
-2.
+Unfallchirurgie / -medizin
+(Polytrauma)
+Spezialisierte Unfallchirurgie
+(Schädel-Hirn-Trauma)
+Ausgedehnte Verbrennun- Die Zuteilungsentscheide des HSMBeschlussorgans5 bzw. der subsidiäre Leisgen (IVHSM4)
+tungsauftrag des Standortkantons6 sind
+massgebend.
+Kindermedizin
+Kinderchirurgie
+Basis-Kinderchirurgie
+Akutgeriatrie Kompetenzzentrum
+Palliative Care Kompetenzzentrum
 
 Leistungsbeschränkungen
 
-Für das Geburtshaus Stans GmbH gilt folgende Leistungsbeschränkung:
-1
+1 Für das Geburtshaus Stans GmbH gilt folgende Leistungsbeschränkung:
 
 Leistungsbereich
 
-LeistungsgruppenKürzel
-Geburtshilfe GEB1
-
-LeistungsgruppenBezeichnung
-
-Einschränkung der Ausübung der Leistungsgruppe
+LeistungsLeistungsgruppen-Bezeich- Einschränkung der Ausgruppen-Kür- nung
+übung der Leistungsgruppe
+zel
 auf folgende Leistungen
-Grundversorgung Geburtshil- Psychische oder Verhaltensstö7
-8
-fe (ab GA 34 0/7 SSW und rungen im Wochenbett
-9
-GG 2000g)
+Geburtshilfe GEB1
+Grundversorgung Geburts- Psychische oder Verhaltensstöhilfe (ab GA7 34 0/7 SSW8 rungen im Wochenbett
+und GG10 2000g)
 
-Für das Kantonsspital Luzern gelten folgende Leistungsbeschränkungen:
-2
+Stand: 1. Januar 2018
+
+12
+
+742.114
+
+Spitalliste
+
+2 Für das Kantonsspital Luzern gelten folgende Leistungsbeschränkungen:
 
 Leistungsbereich
 Querschnittsbereich
-
-3.
 
 LeistungsgruppenKürzel
 KINM
 
 LeistungsgruppenBezeichnung
+Kindermedizin
 
 KINC
 
 Kinderchirurgie
 
-Kindermedizin
-
 Einschränkung der Ausübung
-der Leistungsgruppe auf
-folgende Leistungen
+der Leistungsgruppe auf folgende Leistungen
 Alle Leistungen der beauftragten
 Leistungsgruppen der NichtQuerschnittsbereiche, mit Ausschluss von HAE4 (Autologe
 Blutstammzelltransplantation).
@@ -870,27 +904,65 @@ KAR1.3 (Implantierbarer
 Cardioverter Defibrillator /
 CRT).
 
+3 Für das Kinderspital Luzern gelten folgende Leistungsbeschränkungen:
+
+Leistungsbereich
+Radio-Onkologie
+
+3.
+
+LeistungsgruppenKürzel
+RAO1
+
+LeistungsgruppenBezeichnung
+Radio-Onkologie
+
+NUK1
+
+Kinderchirurgie
+
+Einschränkung der Ausübung
+der Leistungsgruppe auf folgende Leistungen
+Die Prozeduren der Leistungsgruppe RAO1 können vom Kinderspital am Standort Luzern erbracht werden, sofern dabei die
+Infrastruktur des Erwachsenenspitals benutzt wird.
+Die Prozeduren der Leistungsgruppe NUK1 können vom Kinderspital am Standort Luzern erbracht werden, sofern dabei die
+Infrastruktur des Erwachsenenspitals benutzt wird.
+
 Vorbehalt
 
-Die kantonale Spitalliste steht im Bereich der hochspezialisierten
-Medizin unter dem Vorbehalt abweichender vollstreckbarer Zuteilungsentscheide5 gemäss IVHSM4.
-1
+1 Die kantonale Spitalliste steht im Bereich der hochspezialisierten Medizin unter dem Vorbehalt abweichender vollstreckbarer Zuteilungsentscheide5 gemäss IVHSM4.
+2 Für die IVHSM-Leistungsaufträge gelten spezifische Qualitätsauflagen.
 
-Für die IVHSM-Leistungsaufträge gelten spezifische Qualitätsauflagen.
-2
+Stand: 1. Januar 2018
 
-Stand: 1. Oktober 2016
-
-11
+13
 
 Leistungsaufträge
 
+Leistungsgruppe
+Erwachsenenpsychiatrie
 Kinder- und Jugendpsychiatrie
 
-Erwachsenenpsychiatrie
+Therapiezentrum Meggen
 
-Genaue LeistungsgruppenLeistungsgruppe
-Bezeichnung
+1.
+
+Luzerner Psychiatrie
+(lups)
+
+Psychiatrie
+
+Genaue Leistungsgruppen-Bezeichnung
+
+B.
+
+Privatklinik Meiringen
+AG
+
+742.114
+
+Spitalliste
+
 Allgemeine Psy- Grundversorgung mit Akutbechiatrie
 handlung
 Spezialangebote Stationäre Psychotherapie inkl.
@@ -899,53 +971,30 @@ Schwere Essstörungen
 Psychiatrische Rehabilitation
 Krisenintervention psychiatrischer Störungen bei Intelligenzminderung
 Psychische und Grundversorgung (vor allem
-VerhaltensstöEntzug, Krisenintervention)
-rungen infolge
-Entwöhnungstherapie
-Abhängigkeiten
+Verhaltensstörun- Entzug, Krisenintervention)
+gen infolge Ab- Entwöhnungstherapie
+hängigkeiten
 Alterspsychiatrie Grundversorgung
 Spezialisierte Langzeitbehandlung
-
-Privatklinik Meiringen
-AG
-
-1.
-
-Luzerner Psychia-trie
-(lups)
-
-Psychiatrie
-
-Kantonsspital Obwalden, Sarnen
-
-B.
-
-Therapiezentrum
-Meggen
-
-742.114
-
-Spitalliste
-
 Allgemeine Kin- Grundversorgung
 derpsychiatrie
 Allgemeine Ju- Grundversorgung
 gendpsychiatrie
 Spezialangebote Schwere Essstörungen
 Suchtbehandlungen
-
-Forensik
-
-Stand: 1. Oktober 2016
-
 Behandlung psychiatrischer
 Störungen bei kognitiver oder
 körperlicher Behinderung
+
+Forensik
+
+Stand: 1. Januar 2018
+
 Krisenintervention für Jugendliche und Erwachsene aus dem
 Strafvollzug und dem Vollzug
 strafrechtlicher Massnahmen
 
-12
+14
 
 Spitalliste
 
@@ -955,43 +1004,45 @@ Spitalliste
 
 Leistungsbeschränkung für die Luzerner Psychiatrie
 
-Der Leistungsauftrag für den Bereich der Forensik ist für die Luzerner
+1 Der Leistungsauftrag für den Bereich der Forensik ist für die Luzerner
 Psychiatrie (lups) beschränkt auf die Krisenintervention für Jugendliche
 und Erwachsene aus der Untersuchungshaft und dem Straf- und Massnahmenvollzug.
-1
+2 Es besteht kein Leistungsauftrag, wenn eine geschützte Station mit
+besonderem Sicherheitsstandard erforderlich ist (Gewaltbereitschaft und
+Fremdgefährdung durch die verurteilte Person).
+3 Die Luzerner Psychiatrie hat mit den Justiz- und Strafvollzugsbehörden zusammenzuarbeiten.
 
-Es besteht kein Leistungsauftrag, wenn eine geschützte Station mit
-besonderem Sicherheitsstandard erforderlich ist (Gewaltbereitschaft
-und Fremdgefährdung durch die verurteilte Person).
-2
+Stand: 1. Januar 2018
 
-Die Luzerner Psychiatrie hat mit den Justiz- und Strafvollzugsbehörden zusammenzuarbeiten.
-3
-
-Stand: 1. Oktober 2016
-
-13
-
-742.114
-
-Spitalliste
+15
 
 Rehaklinik Hasliberg BE
 
-Luzerner Höhenklinik Montana
-10
-und LUKS Luzern
+Leistungsaufträge
+Waldhotel Health & Medical Excellence
+
+1.
+
+LeistungsgruppenBezeichnung
 
 Rehabilitation
-Leistungsgruppen-Bezeichnung
 
 Leistungsbereiche
 
 C.
 
-Rehabilitation Muskuloskelettale Rehabilitation
-Erwachsene
-Neurologische Rehabilitation
+Luzerner Höhenklinik
+Montana und Luzerner
+Kantonsspital, Standorte
+Luzern und Wolhusen11
+
+742.114
+
+Spitalliste
+
+Rehabili- Muskuloskelettale Rehabilitation
+tation ErwachNeurologische Rehabilitation
+sene
 Rehabilitation Querschnittsgelähmter
 Kardiovaskuläre Rehabilitation
 Pulmonale Rehabilitation
@@ -999,14 +1050,22 @@ Internistisch-onkologische Rehabilitation
 Psychosomatisch-sozialmedizinische Rehabilitation
 Frührehabilitation
 
+2.
+
+Beschränkung des Leistungsauftrags für das Waldhotel
+Health & Medical Excellence
+
+Der Leistungsauftrag ist auf maximal 12 Rehabilitationsbetten beschränkt.
 volles Leistungsspektrum der jeweiligen Leistungsgruppe
 Leistungsangebot im Verbund mit Luzerner Kantonsspital
-Es bestehen Leistungseinschränkungen.
+es bestehen Leistungseinschränkungen
 kein Leistungsauftrag für die jeweilige Leistungsgruppe
+a)
+kantonaler Auftrag, da keine rechtskräftige Leistungszuteilung
+durch das HSM-Beschlussorgan vorliegt
+Stand: 1. Januar 2018
 
-Stand: 1. Oktober 2016
-
-14
+16
 
 Spitalliste
 
@@ -1016,12 +1075,13 @@ II.
 
 AUFHEBUNG DER BISHERIGEN SPITALLISTE
 
-Der Regierungsratsbeschluss vom 24. Januar 2012 betreffend die Spitalliste11 wird aufgehoben.
+Der Regierungsratsbeschluss vom 5. Juli 2016 betreffend die Spitalliste12
+wird aufgehoben.
 III.
 1
 
 INKRAFTTRETEN
-Dieser Beschluss tritt rückwirkend auf den 1. Juli 2016 in Kraft.
+Dieser Beschluss tritt am 1. Dezember 2017 in Kraft.
 
 Er ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung
 aufzunehmen.
@@ -1034,31 +1094,33 @@ RECHTSMITTELBELEHRUNG
 Dieser Beschluss kann binnen 30 Tagen nach erfolgter Veröffentlichung
 beim Bundesverwaltungsgericht angefochten werden (Art. 53 Abs. 1
 KVG2).
-_____________________
+____________________
 1
 
-A 2016, 1253
+A 2017, 1876
 SR 832.10
-3
 NG 742.1
 4
 Interkantonale Vereinbarung über die hochspezialisierte Medizin (IVHSM; NG 742.113)
 5
-HSM-Beschlussorgan gemäss Art. 3 IVHSM; Die IVHSM-Entscheide sind auf der Homepage des Gesundheitsdirektorenkonferenz (GDK) aufgeschaltet: http://www.gdkcds.ch/index.php?id=903.
+HSM-Beschlussorgan gemäss Art. 3 IVHSM; Die IVHSM-Entscheide sind auf der Homepage der Gesundheitsdirektorenkonferenz (GDK) aufgeschaltet: http://www.gdkcds.ch/index.php?id=903.
 6
-Leistungsbeschränkung gemäss Ziff. I.A.2
+Der Leistungsauftrag des Standortkantons ist bis zur Rechtskraft des Zuteilungsentscheids des HSM-Beschlussorgans massgebend.
 7
 Gestationsalter
 8
 Schwangerschaftswoche
 9
-Geburtsgewicht
+Leistungsbeschränkung gemäss Ziff. I.A.2
 10
-Die neurologische Frührehabilitation erfolgt am Luzerner Kantonsspital.
+Geburtsgewicht
 11
-A 2012, 147
+Die neurologische Frührehabilitation erfolgt am Luzerner Kantonsspital.
+12
+A 2016, 1253
 2
+3
 
-Stand: 1. Oktober 2016
+Stand: 1. Januar 2018
 
-15
+17
