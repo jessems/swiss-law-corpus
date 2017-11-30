@@ -1,322 +1,291 @@
 ---
 jurisdiction: "ZH"
 number: "415.621"
-title: "Verordnung über die Weiterbildungsstudiengänge Diploma of Advanced Studies in Arts Administration und Executive Master in Arts Administration an der Philosophischen und der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
+title: "Verordnung über die Weiterbildungsstudiengänge CAS, DAS und Executive Master in Arts Administration an der Philosophischen und der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/133243/de"
+version: "2017-12-01"
+source: "https://zh.odat.ch/cc/415.621-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23737"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Advanced Studies und Executive Master in Arts Administration
+Verordnung über die Weiterbildungsstudiengänge CAS, DAS und Executive Master in Arts Administration an der Philosophischen und der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich
 
-415.621
+(vom 2. Oktober 2017)[^1][^2]
 
-Verordnung
-über die Weiterbildungsstudiengänge Diploma
-of Advanced Studies in Arts Administration
-und Executive Master in Arts Administration
-an der Philosophischen und der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich
-(vom 14. Dezember 2009)1
 Der Universitätsrat beschliesst:
 
-I. Grundlagen
-§ 1. Die Trägerschaft der Weiterbildungsstudiengänge in Arts Trägerschaft
-Administration obliegt der Philosophischen und der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich, wobei die Philosophische Fakultät die Federführung übernimmt.
-§ 2. 1 Die Fakultäten verleihen gemeinsam folgende Abschlüsse Verliehene
-bzw. Titel als Ausweise über erfolgreich abgeschlossene Weiterbildungs- Abschlüsse
-und Titel
-studiengänge:
-a. Diploma of Advanced Studies der Universität Zürich in Arts
-Administration (DAS in Arts Administration),
-b. Executive Master der Universität Zürich in Arts Administration
-(EMAA).
-2 Die Erzielung mehrerer Abschlüsse bzw. Titel, welche auf denselben Kreditpunkten beruhen, ist nicht möglich. Beim Erwerb des Titels
-EMAA wird das zuvor ausgestellte DAS aberkannt. Allfällige bereits
-ausgestellte Urkunden werden eingezogen.
-§ 3. 1 Die Studiengänge stellen universitäre Weiterbildungen dar, Zielsetzung
-welche Kompetenzen für die Gesamtführung von Kulturbetrieben vermitteln. Sie verbinden akademische Lehre und Forschung mit unternehmerischer und künstlerischer Praxis.
-2 In ihren Kursen orientieren sie sich an folgenden Zielen:
-a. Wissenserweiterung, d. h. Vermittlung von neuen Kenntnissen zur
-Gesamtführung von Kulturbetrieben,
-b. Wissensvertiefung, d. h. Analyse des neuen Wissens aus der Sicht
-der praktischen Anwendung,
+# I. Grundlagen
 
-1. 4. 10 - 68
+###### § 1 Anwendungsbereich
 
-1
+Diese Verordnung regelt die Durchführung und die Organisation der Weiterbildungsstudiengänge CAS, DAS und Executive Master in Arts Administration an der Philosophischen und der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich. Der Leitende Ausschuss erlässt ausführende Bestimmungen.
 
-415.621
+###### § 2 Trägerschaft
 
-Advanced Studies und Executive Master in Arts Administration
+Die Trägerschaft obliegt der Philosophischen und der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich, wobei die Philosophische Fakultät die Federführung übernimmt.
 
-c. Wissensumsetzung, d. h. Behandlung von aktuellen Problemstellungen der Führungskräfte auf dem Gebiete des Managements und
-der Kunstvermittlung.
-Zulassung
+###### § 3 Verliehene Abschlüsse und Titel
 
-§ 4. 1 Die Weiterbildungsstudiengänge richten sich generell an
-Führungskräfte und an Personen, welche sich für Führungsaufgaben
-interessieren und die sich für ihre gegenwärtige oder künftige Tätigkeit profunde Kenntnisse in der Gesamtführung von Kulturbetrieben
-erarbeiten wollen.
-2 Die Teilnehmerinnen und Teilnehmer verfügen über einen Masterabschluss einer wissenschaftlichen oder künstlerischen Hochschule
-sowie Berufserfahrung. In Ausnahmefällen können Personen mit einem
-Bachelorabschluss einer wissenschaftlichen oder künstlerischen Hochschule sowie spezifischer Berufserfahrung oder mit einer gleichwertigen Qualifikation zugelassen werden.
-3 Ein Übertritt von einem in den anderen Studiengang ist in
-begründeten Fällen auf Antrag an den Leitenden Ausschuss möglich.
-Der Leitende Ausschuss kann den Übertritt von der Erfüllung zusätzlicher Auflagen oder Bedingungen abhängig machen.
-4 Pro Studiengang werden maximal 50 Studierende zugelassen.
+<sup>1</sup> Die Philosophische und die Wirtschaftswissenschaftliche Fakultät der Universität Zürich verleihen gemeinsam folgende Abschlüsse bzw. Titel als Ausweise über erfolgreich abgeschlossene Studiengänge:
 
-II. Organisation
-Fakultäten
+- a. Certificate of Advanced Studies UZH in Arts Administration (CAS UZH),
+- b. Diploma of Advanced Studies UZH in Arts Administration (DAS UZH),
+- c. Executive Master UZH in Arts Administration (EMAA UZH).
 
-§ 5. 1 Die Philosophische und die Wirtschaftswissenschaftliche
-Fakultät üben die Aufsicht über die Studiengänge gemeinsam aus.
-2 Die beiden Fakultäten ernennen die Mitglieder des Leitenden
-Ausschusses jeweils aus ihrer Fakultät und auf Vorschlag dieser weitere Mitglieder des Leitenden Ausschusses.
-3 Sie genehmigen die Wahl der Direktorin oder des Direktors.
-4 Die Fakultäten verleihen gemeinsam das DAS in Arts Administration sowie den Titel EMAA als Ausweise über erfolgreich abgeschlossene Weiterbildungsstudiengänge.
+<sup>2</sup> Die Erzielung mehrerer Abschlüsse bzw. Titel, welche auf denselben ECTS Credits beruhen, ist nicht möglich. Beim Erwerb eines DAS oder EMAA wird das zuvor ausgestellte Zertifikat oder Diplom ersetzt. Allfällige bereits ausgestellte Abschlussdokumente werden eingezogen.
 
-Leitender
-Ausschuss
+###### § 4 Zielsetzung
 
-§ 6. 1 Der Leitende Ausschuss besteht aus mindestens fünf bis
-zehn Mitgliedern sowie zusätzlich einer Präsidentin oder einem Präsidenten. Mindestens die Hälfte der Mitglieder sind ordentliche oder
-ausserordentliche Professorinnen oder Professoren der Universität
-Zürich. Dabei ist auf eine paritätische Vertretung der beiden Trägerfakultäten zu achten. Die übrigen Mitglieder sind Persönlichkeiten aus
-Wissenschaft, Wirtschaft und Politik; unter ihnen soll mindestens eine
-Vertreterin oder ein Vertreter der Förderer sein.
+<sup>1</sup> Die Studiengänge sind berufsbegleitende universitäre Weiterbildungen mit dem Ziel, Kompetenzen für die Leitung von Institutionen der Performing Arts zu vermitteln (Opernhäuser, Tanztheater, Schauspielhäuser, Theater der Freien Szene, Privattheater, Konzertsäle und Orchester usw.).
 
-2
+<sup>2</sup> Die Studiengänge verbinden akademische Lehre und Forschung mit der unternehmerischen und künstlerischen Praxis und fördern gleichzeitig fachliche, methodische und soziale Kompetenzen.
 
-Advanced Studies und Executive Master in Arts Administration
+###### § 5 Zulassung zum Studiengang
 
-415.621
+<sup>1</sup> Die Teilnehmenden verfügen über einen Hochschulabschluss auf Masterstufe sowie Berufserfahrung. In Ausnahmefällen können Personen mit einem Hochschulbachelor und spezifischer Berufserfahrung im Kulturbereich oder mit einer gleichwertigen Qualifikation zugelassen werden. Über die Gleichwertigkeit entscheidet der Leitende Ausschuss «sur dossier» und abschliessend. Er kann für Studienbewerberinnen und Studienbewerber, die ausnahmsweise zugelassen werden sollen, die Zulassung von einem erfolgreichen Aufnahmegespräch abhängig machen.
 
-2 Die Präsidentin oder der Präsident gehört einer der Trägerfakultäten an und wird vom Leitenden Ausschuss gewählt. Sie bzw. er hat
-bei Stimmengleichheit den Stichentscheid.
-3 Die Mitglieder sowie die Präsidentin oder der Präsident werden
-auf vier Jahre gewählt. Wiederwahl ist zulässig.
-4 Der Leitende Ausschuss ist für alle Bereiche zuständig, soweit
-diese nicht in die Zuständigkeit anderer Organe fallen.
-5 Er hat insbesondere folgende Aufgaben:
-a. Entscheid über die in einem Kurs zu berücksichtigenden Kultursparten, das Lehrprogramm, die zuzulassenden Teilnehmerinnen
-und Teilnehmer sowie über Anträge auf einen partiellen oder gänzlichen Erlass von Studiengeldern,
-b. Erlass einer Richtlinie, welche den partiellen oder gänzlichen Erlass
-von Studiengeldern regelt,
-c. Regelung der Qualitätssicherung, insbesondere durch die Festlegung
-von Zulassungsprinzipien, Aufnahmekriterien und Aufnahmeverfahren, Evaluationskriterien und zu erreichenden Prüfungsleistungen bzw. Anrechnungspunkten, durch die Genehmigung der Praktikumsplätze und der Praktikumsdauer,
-d. Entscheid über die im Ausnahmefalle mögliche Anerkennung anrechenbarer Berufserfahrungen im Rahmen der obligatorischen
-Praktika,
-e. Erlass einer Praktikumsrichtlinie,
-f. Genehmigung des Budgets, der Studiengelder, der Dozentenhonorare und der Jahresrechnung sowie Bewilligung von Ausgaben ausserhalb des Budgets,
-g. Entscheid über die Entgegennahme von Geldern aus der Wirtschaft, vorbehältlich der Bestimmungen des Finanzreglements der
-Universität Zürich2,
-h. Vorschläge an die beiden Trägerfakultäten für die Bestellung der
-Mitglieder des Leitenden Ausschusses und dessen Präsidium,
-i. Nomination der Direktorin oder des Direktors,
-k. Antrag an die beiden Trägerfakultäten zur Verleihung des DAS in
-Arts Administration sowie des EMAA.
+<sup>2</sup> Zu den Studiengängen werden insgesamt maximal 50 Studierende zugelassen, davon maximal 35 zum EMAA-Studiengang. Diese werden an der Philosophischen Fakultät der Universität Zürich immatrikuliert bzw. registriert.
 
-§ 7. 1 Die Direktorin oder der Direktor der Studiengänge ist ver- Direktorin
-antwortlich für deren operationelle Führung. Zusammen mit der Prä- oder Direktor
-sidentin oder dem Präsidenten des Leitenden Ausschusses vertritt sie
-oder er die Studiengänge nach aussen.
+<sup>3</sup> Die Studierenden legen sich zu Beginn auf einen Abschluss fest. Ein Übertritt in einen Studiengang mit einem anderen Abschluss ist auf Antrag an den Leitenden Ausschuss möglich, wenn die für den angestrebten Abschluss vorgegebenen Zulassungskriterien erfüllt sind. Der Leitende Ausschuss kann den Übertritt von der Erfüllung zusätzlicher Auflagen abhängig machen.
 
-1. 4. 10 - 68
+<sup>4</sup> Einzelne Module oder Teile davon können einem weiteren Personenkreis der universitären oder ausseruniversitären Öffentlichkeit zugänglich gemacht werden. Der Besuch einzelner Module führt nicht zu einem Abschluss.
 
-3
+<sup>5</sup> Es besteht kein Anspruch auf Zulassung.
 
-415.621
+# II. Organisation
 
-Advanced Studies und Executive Master in Arts Administration
+###### § 6 Fakultäten
 
-2 Die Direktorin oder der Direktor ist insbesondere verantwortlich
-für:
-a. die Pflege des Kontaktes mit den gegenwärtigen und künftigen
-Dozentinnen und Dozenten und Erteilung der erforderlichen
-Lehraufträge,
-b. die Planung und Entwicklung von Lehrkonzepten,
-c. die Förderung der Zusammenarbeit zwischen den Dozentinnen
-und Dozenten,
-d. die Anstellung und Führung der Mitarbeiterinnen und Mitarbeiter
-der Studiengänge,
-e. den Antrag an den Leitenden Ausschuss über die zuzulassenden
-Teilnehmerinnen und Teilnehmer,
-f. den Antrag an den Leitenden Ausschuss über die Praktikumsplätze, Praktikumsdauer sowie über Anrechnung von Berufserfahrungen im Rahmen der obligatorischen Praktika,
-g. die Bereitstellung und Zuteilung der Plätze für die Praktika,
-h. die Marktforschung und Ausarbeitung von Vorschlägen für Studienprogramme, Kursgelder und zur Qualitätssicherung,
-i. die Organisation und Führung des Kreditpunktesystems,
-k. die Betreuung der Diplom- und Masterarbeiten,
-l. die Antragstellung an den Leitenden Ausschuss zuhanden der beiden Trägerfakultäten auf Erteilung des DAS in Arts Administration sowie des Titels EMAA,
-m. die Erstellung des Budgets und der Rechnungen pro Jahr und Studiengang,
-n. die Erstellung eines jährlichen Rechenschaftsberichtes,
-o. die Evaluation der Kurstätigkeit,
-p. die Pflege des Kontaktes zu den Ehemaligen der Weiterbildung
-und der internationalen Kontakte auf dem Gebiete des EMAA.
+<sup>1</sup> Die Philosophische und die Wirtschaftswissenschaftliche Fakultät üben die Aufsicht über die Studiengänge aus. Die Studiengänge unterliegen den Qualitätsanforderungen der Universität Zürich.
 
-Lehrkörper
+<sup>2</sup> Die beiden Fakultäten wählen jeweils ihre Mitglieder des Leitenden Ausschusses aus ihren Reihen und auf deren Vorschlag die weiteren Mitglieder des Leitenden Ausschusses.
 
-§ 8. 1 Der Lehrkörper besteht aus Dozentinnen und Dozenten
-der Universität Zürich sowie aus beigezogenen Referentinnen und
-Referenten.
-2 Der Lehrkörper wird für seine Tätigkeit separat entschädigt.
-3 Für die Dozentinnen und Dozenten der Universität Zürich
-besteht weder ein Anspruch noch eine Verpflichtung zur Mitwirkung
-an der Weiterbildung.
-4 Die Mitwirkung der Dozentinnen und Dozenten der Universität
-Zürich wird nicht an deren Lehrverpflichtung angerechnet.
+<sup>3</sup> Die beiden Fakultäten verleihen gemeinsam die Abschlüsse «Certificate of Advanced Studies UZH in Arts Administration» und «Diploma of Advanced Studies UZH in Arts Administration» sowie den Titel «Executive Master UZH in Arts Administration».
 
-4
+###### § 7 Leitender Ausschuss
 
-Advanced Studies und Executive Master in Arts Administration
+<sup>1</sup> Der Leitende Ausschuss besteht aus sechs bis zwölf Mitgliedern sowie zusätzlich einer Präsidentin oder einem Präsidenten. Die Studiengangleitung nimmt an den Sitzungen mit beratender Stimme teil.
 
-415.621
+<sup>2</sup> Mindestens die Hälfte der Mitglieder sind wissenschaftlich an der Universität Zürich tätig, davon mindestens zwei als ordentliche oder ausserordentliche Professorinnen oder Professoren der Philosophischen Fakultät und mindestens zwei als ordentliche oder ausserordentliche Professorinnen oder Professoren der Wirtschaftswissenschaftlichen Fakultät, wobei auf eine paritätische Vertretung der beiden Trägerfakultäten zu achten ist. Hinzu kommt ein Mitglied aus dem Kreis der Absolventinnen und Absolventen des EMAA sowie im Falle der Förderung der Studiengänge durch Dritte eine Vertreterin oder ein Vertreter der Förderinnen und Förderer. Die übrigen Mitglieder sind anerkannte Fachleute aus Wissenschaft, Wirtschaft, Kultur und Politik.
 
-III. Studiengänge
-§ 9. 1 Die Studienleistungen werden gemäss dem europäischen Kreditpunktesystem
-Kreditpunktesystem (ECTS) bemessen.
-2 Kreditpunkte werden für bestandene Module und für die angenommene obligatorische Diplom- bzw. Masterarbeit einschliesslich
-ihrer Präsentation im Kolloquium sowie für die obligatorischen Praktika vergeben.
-3 Ein Kreditpunkt entspricht einer Arbeitsleistung von 30 Stunden.
-4 In Ausnahmefällen entscheidet der Leitende Ausschuss auf Antrag über die Anrechnung von maximal 10 Kreditpunkten aus einem
-äquivalenten in- oder ausländischen Programm.
-§ 10. 1 Ein Modul gilt dann als bestanden, wenn der zugehörige Leistungsnachweise über einLeistungsnachweis mit Erfolg erbracht worden ist.
-zelne Module
-2 Ein Leistungsnachweis besteht in der Regel aus einer Prüfung,
-einer schriftlichen Arbeit, einem mündlichen Vortrag oder einer Lernfortschrittsüberprüfung.
-3 Die jeweilige Form des Leistungsnachweises wird von der Direktorin oder dem Direktor in Absprache mit den jeweiligen Dozierenden
-des Moduls festgelegt.
-4 Über das Bestehen eines Leistungsnachweises entscheidet die
-jeweilige Dozentin bzw. der jeweilige Dozent des entsprechenden
-Moduls.
-5 Ein ungenügender Leistungsnachweis kann bis zum Ende des laufenden Studienjahres einmal wiederholt werden. Ansonsten gilt er als
-definitiv nicht bestanden.
-6 Für die Praktika erhalten die Studierenden jeweils ein Arbeitszeugnis. Ist dieses mindestens genügend, werden 5 Kreditpunkte vergeben. Ansonsten kann das Praktikum einmal wiederholt werden.
-§ 11. 1 Tritt vor Beginn oder während der Durchführung eines Abmeldung
-Leistungsnachweises ein zwingender, unvorhersehbarer und unabwend- von Leistungsbarer Verhinderungsgrund ein, ist der Direktorin oder dem Direktor nachweisen
-unverzüglich ein schriftliches, begründetes und mit einer entsprechenden Bestätigung (insbesondere ärztliches Zeugnis) versehenes Abmeldegesuch einzureichen. Im Zweifelsfall kann eine vertrauensärztliche Abklärung verlang werden.
-2 Wird das Abmeldegesuch von der Direktorin oder dem Direktor
-nicht bewilligt, gilt der Leistungsnachweis als nicht bestanden.
-3 Die verspätete Geltendmachung von Abmeldungsgründen, die
-sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
-1. 4. 10 - 68
+<sup>3</sup> Die Präsidentin oder der Präsident gehört einer der Trägerfakultäten an und wird vom Leitenden Ausschuss gewählt. Sie oder er beruft die Sitzungen des Leitenden Ausschusses ein und leitet diese. Sie oder er hat bei Stimmengleichheit den Stichentscheid.
 
-5
+<sup>4</sup> Die Mitglieder werden auf vier Jahre gewählt. Wiederwahl ist zulässig.
 
-415.621
+<sup>5</sup> Der Leitende Ausschuss hat insbesondere folgende Aufgaben:
 
-Advanced Studies und Executive Master in Arts Administration
+- a. strategische Ausrichtung und Weiterentwicklung des Programms,
+- b. Erstellung des Lehrplans und Zuordnung von ECTS Credits,
+- c. Entscheid über die wissenschaftliche Kooperation mit anderen Institutionen,
+- d. Ernennung der Studiengangleitung auf Antrag der Präsidentin bzw. des Präsidenten,
+- e. Regelung der Qualitätssicherung, insbesondere durch die Festlegung der Zulassungsprinzipien und Bestimmung der Evaluationskriterien,
+- f. Entscheid über die Zulassung von Studierenden auf Antrag der Studiengangleitung,
+- g. Entscheid über ein abzulegendes Aufnahmegespräch,
+- h. Entscheid über die Anrechnung von ECTS Credits aus äquivalenten Programmen von in- oder ausländischen universitären Hochschulen,
+- i. Entscheid über die Anerkennung von erbrachten Leistungsnachweisen,
+- j. Genehmigung des Budgets, der Studien- und Kursgebühren, der Dozierendenhonorare und der Rechnung sowie Bewilligung von Ausgaben ausserhalb des Budgets,
+- k. Entscheid über die Annahme von Geldern aus der Wirtschaft, vorbehältlich des Finanzreglements der Universität Zürich[^3],
+- l. Entscheid über die Annahme und die Vergabe von gestifteten Stipendien von privaten Institutionen unter Berücksichtigung der Leitlinien der Stipendiengeber,
+- m. Genehmigung des Rechenschaftsberichts,
+- n. Antrag an die Philosophische und die Wirtschaftswissenschaftliche Fakultät auf Verleihung der Abschlüsse «Certificate of Advanced Studies UZH in Arts Administration» und «Diploma of Advanced Studies UZH in Arts Administration» sowie des Titels «Executive Master UZH in Arts Administration».
 
-4 Bleibt eine Weiterbildungsstudierende oder ein Weiterbildungsstudierender einem Leistungsnachweis unabgemeldet fern, gilt dieser
-als nicht bestanden.
+<sup>6</sup> Der Leitende Ausschuss ist für alle Bereiche zuständig, soweit diese nicht in die Zuständigkeit anderer Organe fallen.
 
-Benotung
+###### § 8 Studiengangleitung
 
-§ 12. 1 Die Leistungsnachweise werden in der Regel mit den Noten 1 bis 6 bewertet. Halbe Noten sind zulässig. Noten unter 4 sind
-ungenügend.
-2 Lernfortschrittsüberprüfungen werden mit «bestanden» oder «nicht
-bestanden» bewertet.
+<sup>1</sup> Die Studiengangleitung ist für die operative Führung der Weiterbildungsstudiengänge verantwortlich. Zusammen mit der Präsidentin bzw. dem Präsidenten des Leitenden Ausschusses vertritt sie die Studiengänge nach aussen.
 
-Betrugshandlungen
+<sup>2</sup> Die Studiengangleitung ist insbesondere verantwortlich für:
 
-§ 13. 1 Bei Betrugshandlungen, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, sich während der Durchführung eines
-Leistungsnachweises unerlaubterweise unterhält, Arbeiten nicht selbstständig verfasst oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erwirkt hat, erklärt der Leitende Ausschuss den Leistungsnachweis oder die entsprechende Arbeit als nicht bestanden oder
-einen ausgestellten Ausweis als ungültig.
-2 Wurde aufgrund des ungültig erklärten Leistungsnachweises oder
-der nicht akzeptierten Diplom- bzw. Masterarbeit ein Diplom oder
-Titel gemäss § 2 verliehen, so wird dieser oder diese aufgrund eines
-Fakultätsbeschlusses aberkannt; allenfalls ausgestellte Urkunden werden eingezogen.
+- a. Organisation und Durchführung der Studiengänge,
+- b. Beratung der Studierenden in Bezug auf die Weiterbildungsstudiengänge und die damit verbundenen Studienleistungen,
+- c. Antrag an den Leitenden Ausschuss über die zuzulassenden Studierenden,
+- d. Abwicklung der Studierendenadministration,
+- e. Marktforschung und Ausarbeitung von Vorschlägen für Lehrkonzepte, Studienprogramme, Studiengelder und zur Qualitätssicherung,
+- f. Organisation und Führung des European Credit Transfer Systems (ECTS),
+- g. Wahl der Dozierenden und Erteilung der erforderlichen Aufträge in Absprache mit der Präsidentin bzw. dem Präsidenten des Leitenden Ausschusses,
+- h. Pflege des Kontaktes mit den gegenwärtigen und künftigen Dozierenden und Förderung der Zusammenarbeit zwischen den Dozierenden,
+- i. Evaluation der einzelnen Module sowie der gesamten Studiengänge,
+- j. Erstellung des Budgets und der Rechnungen pro Jahr und Durchgang sowie des Rechenschaftsberichtes,
+- k. Überwachung des Budgets und der Rechnung,
+- l. Anstellung und Führung der Mitarbeiterinnen und Mitarbeiter der Studiengänge,
+- m. Vorbereitung der Sitzungen des Leitenden Ausschusses,
+- n. Pflege des Kontaktes mit den Ehemaligen der Weiterbildung sowie mit den entsprechenden Verbänden.
 
-DAS in Arts
-Administration
+###### § 9 Lehrkörper
 
-§ 14. 1 Der DAS-Studiengang umfasst mindestens 50 Kurstage
-und dauert mindestens zwei Jahre. Im Programm werden die Pflichtmodule ausgewiesen.
-2 Das DAS in Arts Administration wird verliehen, wenn mindestens 20 Module besucht und 40 Kreditpunkte erworben sind, die Diplomarbeit angenommen und mit Erfolg im Kolloquium präsentiert
-worden ist sowie die Studienganggebühren vollumfänglich geleistet
-wurden.
-3 Die Schlussnote errechnet sich aus dem Durchschnitt der Prüfungsarbeiten der Pflichtmodule, des Kolloquiums sowie der im Verhältnis dazu gewichteten Diplomarbeit.
-4 Studierende, denen das Diplom nicht verliehen wird, erhalten
-einen Nachweis über die erbrachten Leistungen.
+<sup>1</sup> Der Lehrkörper besteht aus Dozierenden der Universität Zürich sowie aus beigezogenen Referentinnen und Referenten anderer Hochschulen und weiteren Fachpersonen aus dem Kultur- und Wirtschaftsbereich. Die Kernthemen werden vorwiegend von Dozierenden der Universität Zürich übernommen. Die Auswahl des Lehrkörpers gewährleistet die inhaltliche Verbindung mit der Forschung an der Universität Zürich.
 
-Executive
-Master der
-Universität
-Zürich in Arts
-Administration
+<sup>2</sup> Der Lehrkörper wird für seine Tätigkeit separat entschädigt.
 
-§ 15. 1 Der EMAA-Studiengang umfasst 80 bis 110 Kurstage sowie
-zwei Praktika und dauert 3 Jahre. Im Programm werden die Pflichtmodule ausgewiesen.
+<sup>3</sup> Für die Dozierenden der Universität Zürich besteht weder ein Anspruch auf noch eine Verpflichtung zur Mitwirkung an den Weiterbildungsstudiengängen.
 
-6
+# III. Module, ECTS Credits und Leistungsnachweise
 
-Advanced Studies und Executive Master in Arts Administration
+###### § 10 Module
 
-415.621
+Der Stoff gliedert sich in inhaltlich und zeitlich kohärente Module, die auf Deutsch oder Englisch angeboten werden. Die Ziele und die Inhalte der Module werden in der Ausschreibung der Studiengänge definiert. Der Leitende Ausschuss kann Teile der Weiterbildungsstudiengänge an in- oder ausländischen universitären Hochschulen durchführen lassen.
 
-2 Der Titel EMAA wird verliehen, wenn mindestens 75 Kreditpunkte erworben, die Praktika erfolgreich absolviert wurden und die
-Masterarbeit angenommen und mit Erfolg im Kolloquium präsentiert
-worden ist sowie die Studienganggebühren vollumfänglich geleistet
-wurden.
-3 Die Schlussnote errechnet sich aus dem Durchschnitt der Prüfungsarbeiten der Pflichtmodule, des Kolloquiums sowie der im Verhältnis dazu gewichteten Masterarbeit.
-4 Studierende, denen der Titel nicht verliehen wird, erhalten einen
-Nachweis über die erbrachten Leistungen.
+###### § 11 European Credit Transfer System
 
-§ 16. 1 Die Studierenden des DAS-Studienganges haben eine Dip- Diplom- oder
-lomarbeit zu verfassen. Diese umfasst 40 bis 60 Seiten und wird beno- Masterarbeit
-tet. Bei Gruppenarbeiten erhalten die Mitglieder der Gruppe die glei- und Kolloquium
-che Benotung.
-2 Die Studierenden des EMAA-Studienganges haben eine Masterarbeit zu verfassen, welche 60 bis 80 Seiten umfasst und benotet wird.
-Zur Masterarbeit wird zugelassen, wer mindestens 65 Kreditpunkte
-erzielt sowie ein Praktikum absolviert und das zweite Praktikum begonnen hat. Bei Gruppenarbeiten erhalten die Mitglieder der Gruppe die
-gleiche Benotung.
-3 Jede eingereichte Diplom- bzw. Masterarbeit wird entweder angenommen oder, falls sie ungenügend ist, zur einmaligen Verbesserung
-innerhalb von maximal zwei Monaten zurückgegeben. Eine wiederum
-als ungenügend qualifizierte Arbeit wird definitiv abgelehnt.
-4 Jede angenommene Diplom- bzw. Masterarbeit wird im Rahmen
-eines maximal eine Stunde dauernden Kolloquiums präsentiert. Im
-Falle einer Gruppenarbeit hat jedes Gruppenmitglied einzeln über
-seinen Anteil zu berichten. Das Kolloquium wird benotet.
-§ 17. 1 Die Studiengänge sind kostendeckend durchzuführen.
-Finanzen
-2 Die Kosten werden von den Studierenden und von Sponsoren
-getragen.
-3 Das Studiengeld für den DAS-Studiengang beträgt zwischen
-Fr. 20 000 und Fr. 45 000.
-4 Das Studiengeld für den EMAA-Studiengang beträgt zwischen
-Fr. 25 000 und Fr. 50 000. Die Gebühren können auf Antrag an den
-Leitenden Ausschuss ganz oder teilweise erlassen werden.
-5 Bei einem Übertritt von einem in den anderen Studiengang ist das
-jeweils für den neu gewählten Studiengang festgelegte Studiengeld
-massgebend.
+<sup>1</sup> Die Studienleistungen werden gemäss dem European Credit Transfer System (ECTS) bemessen.
 
-1. 4. 10 - 68
+<sup>2</sup> ECTS Credits werden für bestandene Module, für die Praktika, für die angenommene Abschlussarbeit sowie für das bestandene Abschlusskolloquium vergeben.
 
-7
+<sup>3</sup> Ein ECTS Credit entspricht einer Arbeitsleistung von rund 30 Stunden.
 
-415.621
+<sup>4</sup> Auf Antrag entscheidet der Leitende Ausschuss über die Anrechnung von maximal 2 ECTS Credits an den CAS, von maximal 4 ECTS Credits an den DAS und von maximal 10 ECTS Credits an den Executive Master aus einem äquivalenten in- oder ausländischen Programm. Eine über die pro Studiengang maximal vorgesehene Anzahl ECTS Credits hinausgehende Anrechnung ist ausgeschlossen.
 
-Advanced Studies und Executive Master in Arts Administration
+<sup>5</sup> Angerechnet werden nur ECTS Credits, jedoch keine Noten.
 
-6
+###### § 12 Leistungsnachweise
 
-Im Studiengeld sind die Prüfungsgebühren eingeschlossen.
-Die Rechnungsführung richtet sich nach dem Finanzreglement
-der Universität Zürich2.
-8 Nach Erhalt der Aufnahmebestätigung kann von einem Studiengang innerhalb von zehn Tagen ohne Kostenfolge zurückgetreten werden. Danach gelten die gesamten Studiengebühren als geschuldet. Bei
-einem späteren Rücktritt werden die Studiengebühren nicht zurückerstattet.
-7
+<sup>1</sup> Ein Modul gilt dann als bestanden, wenn der dazugehörige Leistungsnachweis mit Erfolg erbracht worden ist. Ein Leistungsnachweis kann insbesondere bestehen aus:
 
-IV. Schlussbestimmung
-§ 18. Diese Verordnung tritt am 1. Februar 2010 in Kraft.
+- a. mündlichen oder schriftlichen Prüfungen über den Stoff eines Moduls,
+- b. Referaten im Rahmen eines Moduls,
+- c. schriftlichen Arbeiten im Rahmen eines Moduls,
+- d. Falldokumentationen.
 
-Inkrafttreten
+<sup>2</sup> Die jeweilige Form des Leistungsnachweises wird von der Studiengangleitung in Absprache mit den zuständigen Dozierenden festgelegt.
 
-1
-2
+<sup>3</sup> Schriftliche Arbeiten sind zusätzlich in elektronischer Form einzureichen. Die Arbeit kann mit entsprechender Software auf unredliche Handlungen überprüft werden.
 
-8
+<sup>4</sup> Die Bewertung der Leistungsnachweise erfolgt durch die Dozierenden, welche die entsprechende Veranstaltung durchgeführt haben.
 
-OS 65, 63.
-LS 415.112.
+<sup>5</sup> Ein ungenügender Leistungsnachweis kann einmal am nächstmöglichen Termin, spätestens nach drei Monaten ab Kenntnis des Nichtbestehens, wiederholt werden. Andernfalls gilt er als definitiv nicht bestanden.
+
+###### § 13 Abmeldung
+
+<sup>1</sup> Tritt vor Beginn eines Leistungsnachweises ein zwingender, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, ist der Studiengangleitung unverzüglich ein schriftliches, begründetes und mit einer entsprechenden Bestätigung (insbesondere einem ärztlichen Zeugnis) versehenes Abmeldegesuch einzureichen.
+
+<sup>2</sup> Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während eines Leistungsnachweises ein, so ist dies der Examinatorin oder dem Examinator bzw. der Aufsicht mitzuteilen. Das Abmeldegesuch bzw. die schriftliche Mitteilung ist innerhalb von zwei Arbeitstagen zusammen mit den entsprechenden Bestätigungen (insbesondere einem ärztlichen Zeugnis) der Studiengangleitung einzureichen.
+
+<sup>3</sup> Im Zweifelsfall kann eine vertrauensärztliche Abklärung verlangt werden.
+
+<sup>4</sup> Die Geltendmachung von Abmeldungsgründen, die sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
+
+<sup>5</sup> Über die Genehmigung einer Abmeldung oder eines Abbruchs des Leistungsnachweises entscheidet die Studiengangleitung. Wird das Abmeldegesuch abgelehnt, gilt der Leistungsnachweis als nicht bestanden.
+
+<sup>6</sup> Bleibt eine Studentin oder ein Student der Erbringung eines Leistungsnachweises unabgemeldet fern, gilt dieser als nicht bestanden.
+
+###### § 14 Benotung
+
+<sup>1</sup> Die Leistungsnachweise sowie die Abschlussarbeit werden in der Regel mit den Noten 1 bis 6 bewertet. Halbe Noten sind zulässig. Noten unter 4 sind ungenügend. Nicht benotete Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» bewertet.
+
+<sup>2</sup> Es müssen mindestens 50% der ECTS Credits aus benoteten Modulen stammen.
+
+<sup>3</sup> Die Gesamtnote errechnet sich aus dem gewichteten Mittel aller Einzelnoten. Sie wird exakt berechnet und auf eine Kommastelle gerundet.
+
+###### § 15 Betrugshandlungen
+
+<sup>1</sup> Bei Betrugshandlungen, insbesondere wenn jemand unerlaubte Hilfsmittel mitbringt oder verwendet oder sich bei der Durchführung des Leistungsnachweises unerlaubterweise unterhält, ein Plagiat einreicht oder aufgrund von unrichtigen oder unvollständigen Angaben zugelassen wurde, erklärt der Leitende Ausschuss den Leistungsnachweis als nicht bestanden, die Zulassung als erschlichen oder einen allfällig ausgestellten Ausweis als ungültig.
+
+<sup>2</sup> Wurde die Zulassung als erschlichen erklärt, erfolgt per sofort ein Ausschluss aus dem Studiengang.
+
+<sup>3</sup> Wurde aufgrund des als nicht bestanden erklärten Leistungsnachweises oder aufgrund der erschlichenen Zulassung ein Abschluss oder ein Titel gemäss § 3 verliehen, so wird dieser aufgrund eines Beschlusses der beiden Fakultäten aberkannt; allfällig bereits ausgestellte Urkunden werden eingezogen.
+
+<sup>4</sup> Der Leitende Ausschuss beschliesst, ob ein Disziplinarverfahren beantragt werden soll.
+
+###### § 16 Rechtsmittel
+
+Die Studierenden erhalten nach jedem Leistungsnachweis eine Aufstellung über die bisher erworbenen ECTS Credits. Gegen die Aufstellung kann bezüglich der neu darin aufgeführten Leistungen innert einer Frist von 30 Tagen Einsprache beim Leitenden Ausschuss erhoben werden. Gegen den Entscheid des Leitenden Ausschusses ist ein Rekurs an die Rekurskommission der Zürcher Hochschulen innert 30 Tagen möglich.
+
+# IV. Studienabschlüsse
+
+###### § 17 Certificate of Advanced Studies UZH in Arts Administration (CAS UZH)
+
+<sup>1</sup> Der CAS-Studiengang umfasst 25 bis 30 Präsenztage und dauert in der Regel ein Semester. Es sind zwei Schwerpunktrichtungen möglich:
+
+- 1. Kultur und Organisation,
+- 2. Recht und Finanzen.
+
+<sup>2</sup> Der CAS-Abschluss wird verliehen, wenn mindestens 15 ECTS Credits erworben und die Studiengebühren vollumfänglich bezahlt wurden.
+
+<sup>3</sup> Studierende, denen das Zertifikat nicht verliehen wird, erhalten einen Nachweis über die erbrachten Leistungen.
+
+###### § 18 Diploma of Advanced Studies UZH in Arts Administration (DAS UZH)
+
+<sup>1</sup> Der DAS-Studiengang umfasst 40 bis 60 Präsenztage und dauert in der Regel drei Semester.
+
+<sup>2</sup> Der DAS-Abschluss wird verliehen, wenn mindestens 40 ECTS Credits erworben und die Studiengebühren vollumfänglich bezahlt wurden.
+
+<sup>3</sup> Studierende, denen das Diplom nicht verliehen wird, erhalten einen Nachweis über die erbrachten Leistungen oder gegebenenfalls ein Zertifikat.
+
+###### § 19 Executive Master UZH in Arts Administration (EMAA UZH)
+
+<sup>1</sup> Der EMAA-Studiengang umfasst 80 bis 110 Präsenztage und dauert in der Regel zwei Jahre.
+
+<sup>2</sup> Der EMAA-Titel wird verliehen, wenn mindestens 75 ECTS Credits erworben wurden, die Bestätigungen für die beiden Praktika vorliegen, die Abschlussarbeit angenommen und das Abschlusskolloquium mit Erfolg bestanden wurden sowie die Studiengebühren vollumfänglich bezahlt wurden.
+
+<sup>3</sup> Studierende, denen der Titel nicht verliehen wird, erhalten einen Nachweis über die erbrachten Leistungen oder gegebenenfalls ein Zertifikat oder ein Diplom.
+
+###### § 20 Praktika
+
+<sup>1</sup> Die Studierenden absolvieren je ein Praktikum von mindestens sechs Wochen Dauer im künstlerischen und im betriebswirtschaftlichen Bereich. Die Praktika ergeben je 5 ECTS Credits.
+
+<sup>2</sup> Der Leitende Ausschuss setzt Richtlinien für die Praktika fest.
+
+<sup>3</sup> Die beiden Praktika müssen schriftlich von der jeweiligen Praktikumsstelle bestätigt werden. Sie dürfen nicht vor Aufnahme des EMAA-Studiengangs absolviert werden.
+
+###### § 21 Abschlussarbeit und Abschlusskolloquium
+
+<sup>1</sup> Die Abschlussarbeit besteht in der Regel aus einer wissenschaftlichen Abhandlung zu einer Fragestellung aus den Themenbereichen des Studiengangs. Nach angenommener Abschlussarbeit absolvieren die Studierenden ein Abschlusskolloquium. Beides zusammen ergibt 10 ECTS Credits.
+
+<sup>2</sup> Die Abschlussarbeit wird entweder angenommen oder, falls sie ungenügend ist, zur einmaligen Verbesserung innerhalb von maximal drei Monaten zurückgegeben. Eine wiederum als ungenügend qualifizierte Arbeit wird definitiv abgelehnt. Das Abschlusskolloquium kann bei Nichtbestehen einmal innerhalb von drei Monaten wiederholt werden. Andernfalls gilt es als definitiv nicht bestanden.
+
+<sup>3</sup> Die Abschlussarbeit ist zusätzlich in elektronischer Form einzureichen. Die Arbeit kann mit entsprechender Software auf unredliche Handlungen überprüft werden.
+
+<sup>4</sup> Die Abschlussarbeit sowie das Abschlusskolloquium werden von einer Dozentin oder einem Dozenten betreut und bewertet.
+
+###### § 22 Diploma Supplement
+
+Zu jedem Abschluss wird ein Diploma Supplement (Diplomzusatz) in deutscher und englischer Sprache ausgestellt.
+
+# V. Finanzen
+
+###### § 23 Studiengebühren
+
+<sup>1</sup> Die Studiengänge sind kostendeckend durchzuführen. Der Leitende Ausschuss setzt zur Erreichung der Kostendeckung die minimal erforderliche Zahl der Studierenden fest.
+
+<sup>2</sup> Die Kosten werden von den Studierenden und den Teilnehmenden an einzelnen Modulen oder an Teilen davon sowie von allfälligen Sponsoren getragen.
+
+<sup>3</sup> Die Studiengebühren für den CAS-Studiengang betragen zwischen Fr. 8000 und Fr.12 000.
+
+<sup>4</sup> Die Studiengebühren für den DAS-Studiengang betragen zwischen Fr. 25 000 und Fr. 40 000.
+
+<sup>5</sup> Die Studiengebühren für den EMAA-Studiengang betragen zwischen Fr. 30 000 und Fr. 45 000.
+
+<sup>6</sup> Die Kursgebühren für die Teilnahme an einzelnen Modulen oder an Teilen davon werden vom Leitenden Ausschuss festgelegt.
+
+<sup>7</sup> Bei einem Wechsel des Weiterbildungsstudiengangs in einen umfangreicheren Studiengang sind die für den neu gewählten Studiengang festgelegten Studiengebühren massgebend. Bei einem Wechsel in einen weniger umfangreichen Studiengang werden keine Studiengebühren erstattet.
+
+<sup>8</sup> Die Studiengebühren können auf Antrag an den Leitenden Ausschuss ganz oder teilweise erlassen werden. Es besteht kein Anspruch auf Reduktion der Studiengebühren bei einer genehmigten Teildispensation aufgrund der Anrechnung von Studienleistungen aus einem äquivalenten Programm einer in- oder ausländischen universitären Hochschule oder bei einem freiwilligen Verzicht der Studentin bzw. des Studenten auf Leistungen des Studiengangs.
+
+<sup>9</sup> In den Studiengebühren sind mit Ausnahme der nicht während des Studiengangs abgegebenen Lehrmittel sowie der Reise- und Unterkunftskosten sämtliche Gebühren eingeschlossen.
+
+<sup>10</sup> Die Rechnungsführung richtet sich nach dem Finanzreglement der Universität Zürich[^3].
+
+###### § 24 Rücktritt
+
+<sup>1</sup> Nach Erhalt der Aufnahmebestätigung kann innerhalb von 10 Tagen ohne Kostenfolge vom Studiengang zurückgetreten werden. Danach gelten die gesamten Studiengebühren als geschuldet. Bei einem späteren Rücktritt werden die Studiengebühren nicht zurückerstattet. In Härtefällen entscheidet der Leitende Ausschuss.
+
+<sup>2</sup> Kursgebühren für den Besuch von einzelnen Modulen oder Teilen davon werden bei schriftlicher Abmeldung bis zum Ablauf der Bewerbungsfrist zurückerstattet. Bei Abmeldung nach diesem Datum verfällt der Anspruch auf Rückerstattung.
+
+# VI. Schluss- und Übergangsbestimmungen
+
+###### § 25 Aufhebung bisherigen Rechts
+
+Die Verordnung über die Weiterbildungsstudiengänge Diploma of Advanced Studies in Arts Administration und Executive Master in Arts Administration an der Philosophischen und der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 14. Dezember 2009 wird mit Inkrafttreten der vorliegenden Verordnung aufgehoben.
+
+###### § 26 Übergangsbestimmungen
+
+<sup>1</sup> Die vorliegende Verordnung gilt für alle Studierenden, die den Studiengang ab dem 1. September 2018 aufnehmen.
+
+<sup>2</sup> Die Verordnung über die Weiterbildungsstudiengänge Diploma of Advanced Studies in Arts Administration und Executive Master in Arts Administration an der Philosophischen und der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 14. Dezember 2009 gilt weiterhin für alle Studierenden, die ihr Studium vor dem 1. September 2018 aufgenommen haben.
+
+[^1]: OS 72, 637; Begründung siehe ABl 2017-10-13.
+[^2]: Inkrafttreten: 1. Dezember 2017.
+[^3]: LS 415.112.
