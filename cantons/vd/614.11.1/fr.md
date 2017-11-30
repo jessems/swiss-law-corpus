@@ -1,415 +1,173 @@
 ---
 jurisdiction: "VD"
 number: "614.11.1"
-title: "RÈGLEMENT sur le Contrôle cantonal des finances"
+title: "RÈGLEMENT d'application de la loi du 12 mars 2013 sur le Contrôle cantonal des finances"
 lang: "fr"
-version: "1999-06-02"
-source: "https://www.lexfind.ch/tolv/112049/fr"
+version: "2017-12-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/46f55d9e-8407-4c28-a856-9083c09fbd21/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20795"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 02.06.1999, entrée en vigueur le 02.06.1999 - Etat au 01.04.2004 (en vigueur)
-
 RÈGLEMENT
-sur le Contrôle cantonal des finances
-(RCCF R. CCF)
 
-614.11.1
+d'application de la loi du 12 mars 2013 sur le Contrôle cantonal des finances
 
-du 2 juin 1999
+(RLCCF)
+
+du 8 novembre 2017
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les articles 45 à 56 de la loi du 27 novembre 1972 sur les finances A
-vu le préavis du Département des finances
+vu l'article 166 de la Constitution du Canton de Vaud du 14 avril 2003[^1]
+
+vu la loi du 12 mars 2013 sur le Contrôle cantonal des finances (LCCF)[^2]
+
+vu le préavis du Département en charge de la présidence
+
 arrête
 
-Art. 1
-Statut
-1
-Le Contrôle cantonal des finances (ci-après: CCF) est un organe spécialisé de la surveillance financière de l'Etat.
-2
-Au sens de l'article 45, alinéa 1er de la loi du 27 novembre 1972 sur les finances A(ci-après: LFIN), le CCF est un service
-autonome et indépendant. Par autonomie et indépendance, on entend l'absence de lien hiérarchique avec l'exécutif et le
-législatif ainsi que la capacité pour le CCF d'agir sans directive ni contrainte concernant l'élaboration, la programmation ou
-la conduite des contrôles face au législatif, à l'exécutif ou à l'unité concernée.
-Art. 2
-Principes de contrôle
-1
-Conformément à l'article 46 LFIN A, le CCF exerce la surveillance financière de l'Etat en s'assurant du respect des
-principes de la légalité, de la régularité et de l'efficacité.
-2
-Il s'assure que les entités soumises à son contrôle en vertu de l'article 47 LFIN respectent les principes généralement
-admis en matière de comptabilité commerciale ou publique et que l'aide de l'Etat est utilisée conformément au but pour
-lequel elle a été allouée.
-3
-Une comptabilité peut être qualifiée de régulière lorsqu'elle est complète, véridique, claire, à jour, vérifiable
-ultérieurement, organisée systématiquement et de manière rationnelle.
-Art. 3
-1
-
-Conformément à l'article 9 LFIN A, il appartient en premier lieu aux départements et aux services de veiller, par des
-contrôles de gestion, à ce que leurs recettes et leurs dépenses répondent au principe de l'efficacité au sens de l'article 2
-LFIN.
-2
-Le CCF peut vérifier que les entités contrôlées utilisent leurs ressources conformément aux principes fixés par l'article 2
-LFIN.
-3
-Il s'assure que les contrôles de gestion sont réalisés par les départements. Le cas échéant, il peut intervenir directement
-dans une unité et signaler dans son rapport les lacunes éventuelles en matière de gestion.
-Art. 4
-Mode d'intervention
-1
-Le CCF n'intervient en principe pas sur la base d'une dénonciation. En cas de dénonciation, il informe toutefois le chef du
-département concerné.
-Art. 5
-Mandats d'organe de contrôle statutaire
-1
-Le CCF, ainsi que ses collaborateurs, ne peut accepter des mandats d'organe de contrôle statutaire des entités soumises à
-sa surveillance selon l'article 47 LFIN A.
-Art. 6
-Programme de travail
-1
-Le CCF élabore son programme de travail en toute autonomie et indépendance afin d'assurer, sur une période de quatre
-ans, au moins un contrôle de toutes les comptabilités de l'Etat.
-2
-Le programme ordinaire de contrôle est déterminé sur la base des risques. Il est établi pour une période débutant le 1er
-avril et se terminant le 31 mars de l'année suivante.
-3
-En ce qui concerne les institutions mentionnées à l'article 47, alinéa 2 LFIN A, le CCF détermine dans son programme de
-travail les secteurs prioritaires dans lesquels il veut mener des investigations.
-4
-Après avoir consulté le chancelier et les secrétaires généraux, le CCF transmet son programme de travail au Conseil d'Etat
-ainsi qu'aux présidents des commissions des finances et de gestion du Grand Conseil le 31 mars au plus tard. Le chapitre du
-programme de travail relatif à l'audit informatique est également adressé au président de la commission du système
-d'information.
-
-614.11.1
-
-R. CCF
-
-Art. 7
-Fréquence des contrôles
-1
-Les interventions du CCF peuvent avoir lieu en tout temps, selon une fréquence déterminée par le programme de travail.
-En outre, des contrôles à l'improviste peuvent être effectués.
-2
-A l'exception des contrôles à l'improviste, le responsable de l'entité contrôlée est averti à l'avance de la date prévue pour
-les contrôles.
-Art. 8
-Mode d'investigation
-1
-Conformément aux dispositions de l'article 50 LFIN A, les collaborateurs du CCF disposent de tout pouvoir
-d'investigation.
-2
-Leur pouvoir d'investigation est limité aux informations qui leur sont nécessaires dans le cadre de leurs missions.
-3
-Lorsque les informations auxquelles le CCF souhaite avoir accès et dont le contenu est nécessaire à l'exécution de ses
-tâches sont soumises à un secret autre que le secret de fonction, le CCF peut demander à l'autorité compétente de lever le
-secret portant sur ces informations.
-4
-Si l'entité sollicitée, en application de l'article 50, alinéa 2 LFIN ou de l'alinéa 2 du présent article, refuse de donner suite,
-le CCF informe le Conseil d'Etat et lorsqu'il le juge utile les présidents des commissions de gestion, des finances ou du
-système d'information. Le Conseil d'Etat prend alors toute mesure afin de permettre au CCF de mener sa mission.
-5
-Les membres du CCF sont tenus de garder le secret sur leurs constatations et observations ainsi que sur toutes les
-informations auxquelles ils ont accès dans le cadre de leurs contrôles. Le CCF s'assure de la mise en place d'un concept de
-sécurité pour les rapports et les papiers de travail.
-Art. 9
-Irrégularités
-1
-Lors de la découverte d'irrégularités qui ont un caractère pénal, au sens de l'article 51, alinéa 5 LFIN A, le CCF dispose de
-l'appui du Service de justice et législation Bpour l'appréciation des faits.
-2
-Les mesures d'urgence prises, au sens de l'article 51, alinéa 4 LFIN, peuvent notamment consister en un blocage des
-paiements, une suppression du droit à la signature, une mise en sécurité des données et des documents comptables et une
-confiscation des clés.
-Art. 10
-Mandats externes
-1
-Le CCF peut recourir à des spécialistes externes dans le cadre de contrôles exigeant des connaissances particulières ou
-nécessitant un effectif temporairement accru. Il choisit les mandataires compétents après avoir, en principe, procédé à un
-appel d'offres.
-2
-Les entités citées à l'article 47, alinéa 1er LFIN Aconsultent le CCF avant de confier des missions dans les domaines
-d'audit financier et informatique à des sociétés fiduciaires ou à des experts externes.
-3
-Un exemplaire des rapports établis par les experts ou fiduciaires externes est ensuite adressé au CCF.
-Art. 11
-1
-
-Procédure de contrôle
-a) Entretien
-
-Les contrôles débutent par un entretien avec:
-– le chef de service concerné ou la personne qu'il aura désignée pour les services de l'administration visés par l'article
-47, alinéa 1er, lettre b LFIN A, à l'exception du Tribunal cantonal et du Tribunal administratif,
-– le responsable de l'entité concernée ou la personne qu'il aura désignée pour les entités visées par les articles 47,
-alinéa 1er, lettre c et 47, alinéa 2 LFIN,
-– le chef d'office concerné pour l'ordre judiciaire,
-– le secrétaire général du tribunal pour le Tribunal administratif.
-
-Art. 12
-1
-
-Le CCF clôt son examen par un entretien avec les personnes mentionnées à l'article 11 du présent règlement. Il discute
-notamment des remarques formulées, des mesures correctives prises ou à prendre.
-Art. 13
-1
-
-b) Mise en consultation
-
-Le CCF met ensuite en consultation un projet de rapport auprès:
-– du chef de service concerné pour les entités visées par l'article 47, alinéa 1er, lettre b LFIN A, à l'exception du
-Tribunal cantonal et du Tribunal administratif,
-– du secrétaire général du département et du responsable de l'entité contrôlée pour les entités visées par l'article 47,
-alinéa 1er, lettre c LFIN,
-– du chef de l'office contrôlé pour l'ordre judiciaire, avec copie adressée au secrétaire général de l'ordre judiciaire,
-– du secrétaire général pour le Tribunal administratif,
-– du responsable de l'entité contrôlée pour les entités visées par l'article 47, alinéa 2 LFIN.
-2
-Les personnes consultées disposent d'un délai de 21 jours pour effectuer leurs remarques qui seront intégrées au rapport
-final.
-
-Contrôle des finances
-
-614.11.1
-
-3
-
-Exceptionnellement, lorsque les intérêts de l'Etat sont en jeu, notamment en cas d'urgence ou de malversation constatée, le
-projet de rapport peut ne pas être mis en circulation.
-Art. 14
-
-c) Transmission du rapport final
-
-1
-
-Le CCF établit ensuite un rapport final signé par son chef de service ou son remplaçant ainsi que par le chef de mandat
-concerné. Les réviseurs ayant effectué le travail sont mentionnés dans le corps du rapport.
-2
-Ce rapport est adressé:
-1. Lorsqu'il s'agit d'entités contrôlées en vertu de l'article 47, alinéa 1er LFIN A, à l'exception du Tribunal cantonal et
-du Tribunal administratif:
-– au président du Conseil d'Etat,
-– au chef du Département des finances,
-– au chef du département concerné (en deux exemplaires dont un destiné au chef du service concerné ou au
-responsable de l'entité contrôlée s'il s'agit d'une entité visée par l'article 47, alinéa 1er, lettre c LFIN),
-– aux présidents des commissions des finances et de gestion du Grand Conseil et si le rapport concerne le système
-d'information, au président de la commission du système d'information.
-2. Lorsqu'il s'agit des entités contrôlées en vertu de l'article 47, alinéa 2 LFIN:
-– au président du Conseil d'Etat,
-– au chef du Département des finances,
-– au chef du département dont dépend l'unité contrôlée,
-– au responsable de l'entité contrôlée,
-– aux présidents des commissions des finances et de gestion du Grand Conseil.
-3. Lorsqu'il s'agit du Tribunal cantonal ou du Tribunal administratif:
-– au président du Tribunal cantonal, en deux exemplaires, dont l'un est destiné au chef de l'office contrôlé,
-– au président du Tribunal administratif, en deux exemplaires, dont l'un est destiné au secrétaire général,
-– au président du Conseil d'Etat,
-– au chef du Département des finances,
-– au chef du Département des institutions et des relations extérieures,
-– aux présidents des commissions des finances et de gestion du Grand Conseil et si le rapport concerne le système
-d'information, au président de la commission du système d'information.
-3
-Les rapports qui font suite aux mandats spéciaux conformément à l'article 45 a LFIN sont distribués conformément à
-l'article 14 du présent règlement.
-Art. 15
-Suivi des observations
-1
-Une fois les rapports finals transmis, le CCF assure le suivi des observations adressées aux entités contrôlées
-conformément à l'article 51, alinéas 2 à 4 LFIN A.
-2
-Le délai fixé par le CCF au département concerné conformément à l'article 51, alinéa 2 LFIN pour répondre aux
-observations formulées et aux propositions émises doit tenir compte des ressources humaines disponibles, des capacités
-techniques et des besoins de formation de l'entité concernée.
-3
-Lorsque le contrôle a porté sur une entité visée par l'article 47, alinéa 2 LFIN, le Tribunal cantonal ou le Tribunal
-administratif, le CCF peut se faire confirmer son mandat par le Conseil d'Etat s'il veut faire usage de la possibilité conférée
-par l'article 51, alinéa 2, deuxième phrase LFIN.
-4
-Le CCF adresse trimestriellement aux présidents des commissions permanentes la liste des observations en suspens.
-Art. 16
-Rapport annuel d'activité
-1
-Le CCF transmet au Conseil d'Etat et au Grand Conseil un rapport résumant son activité correspondant au programme de
-travail écoulé jusqu'au 30 avril de l'année suivant le bouclement des comptes annuels.
-2
-Le rapport contient les informations suivantes:
-a. les renseignements sur la bonne marche du service;
-b. la liste des entités contrôlées;
-c. les conclusions générales sur les constatations faites, notamment sur d'éventuelles irrégularités observées, ainsi que
-les mesures correctives déjà prises ou à prendre;
-d. l'étendue des travaux relatifs à l'audit informatique;
-e. l'activité des mandataires externes.
-Art. 17
-Contrôle externe
-1
-Le Conseil d'Etat, sur proposition du Secrétariat général du Département des finances, nomme chaque année un organe de
-révision externe chargé de vérifier les comptes et la gestion du CCF. Ce mandat ne peut être confié qu'à un professionnel de
-la branche fiduciaire.
-2
-L'expert procède selon les articles 11 à 14 du présent règlement.
-
-614.11.1
-3
+# Chapitre I Disposition générale
 
-R. CCF
+###### Art. 1 But
 
-Le rapport de contrôle final est adressé au président du Conseil d'Etat, aux présidents des commissions de gestion et des
-finances du Grand Conseil ainsi qu'au chef du CCF.
-Art. 18
-Disposition finale
-1
-Le Département des finances est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
+<sup>1</sup> Le présent règlement précise et complète les dispositions de la loi sur le Contrôle cantonal des finances (ci-après : LCCF[^2] ).
 
-Tableau des modifications ( RCCF R. CCF )
+<sup>2</sup> Au surplus, le Contrôle cantonal des finances (ci-après : CCF) organise librement son activité selon les principes et normes professionnelles généralement admis en matière d'audit.
 
-614.11.1
+# Chapitre II Planification des audits
 
-en vigueur
-Etat au 01.04.2004
+###### Art. 2 Programme de travail[^3]
 
-Règlement sur le Contrôle cantonal des finances (RCCF R. CCF)
-du 02.06.1999
+<sup>1</sup> Le CCF élabore son programme de travail sur la base d'une analyse des risques.
 
-(RA/FAO 1999 341)
+<sup>2</sup> Le programme porte sur un exercice débutant le 1er janvier et se terminant le 31 décembre.
 
-ev le 02.06.1999
+<sup>3</sup> Le CCF peut compléter le programme en cours de période.
 
-(RA/FAO 1999 341)
+<sup>4</sup> Après avoir consulté le chancelier d'Etat et les secrétaires généraux des départements, le CCF transmet son programme en début d'exercice :
 
-Abrogé et remplacé par Règlement du 08.11.2017 d'application de la loi du 12 mars 2013 sur le Contrôle cantonal des finances (RSV 614.11.1)
+- a. au Conseil d'Etat ;
+- b. aux présidents des Commissions des finances et de gestion du Grand Conseil ;
+- c. au président de la Cour des comptes ;
+- d. au président du Tribunal cantonal et au président de la Commission de haute surveillance du Tribunal cantonal, seule la partie du programme de travail qui concerne le Tribunal cantonal leur étant transmise.
 
-614.11.1-99
-Art.
+###### Art. 3 Fréquence des contrôles
 
-acte
-abrogé le 08.11.2017
-Alinéa(s)
+<sup>1</sup> Les interventions du CCF ont lieu en tout temps, selon une fréquence déterminée par le programme de travail.
 
-(RA/FAO 17.11.2017)
+<sup>2</sup> Des contrôles peuvent en outre être effectués à l'improviste.
 
-En vigueur le
+<sup>3</sup> A l'exception des contrôles à l'improviste, le responsable de l'entité contrôlée est averti à l'avance de la date prévue pour les contrôles.
 
-ev le 01.12.2017
+###### Art. 4 Traitement des dénonciations[^4]
 
-Etat
+<sup>1</sup> Le CCF n'intervient en principe pas sur la base d'une dénonciation.
 
-(RA/FAO 17.11.2017)
+<sup>2</sup> En cas de dénonciation, il informe le chef du département concerné ou le président du Tribunal cantonal lorsque ce dernier est concerné.
 
-Tableau des commentaires (RCCF R. CCF)
+###### Art. 5 Mandat d'organe de révision
 
-614.11.1
-lien vers acte en vigueur
+<sup>1</sup> Ni le CCF, ni ses collaborateurs ne peuvent accepter des mandats d'organe de révision des entités entrant dans son champ de contrôle.
 
-Règlement sur le Contrôle cantonal des finances (RCCF R. CCF)
-du 02.06.1999
+# Chapitre III Déroulement des audits
 
-Préambule
-Comm. A :
+###### Art. 6 Entretien initial[^5]
 
-Art. 1
+<sup>1</sup> Les contrôles débutent par un entretien avec :
 
-lien vers article
+- a. le chef de service pour les services de l'administration visés à l'article 3, alinéa 1, lettres a et b LCCF[^2] ainsi que pour les offices et autres entités qui leur sont rattachés ;
+- b. le chef d'office pour les offices judiciaires visés à l'article 3, alinéa 1, lettres a et b LCCF ;
+- c. le responsable de l'entité pour les personnes morales visées à l'article 3, alinéa 1, lettres c et d LCCF ;
+- d. la personne physique concernée au sens de l'article 3, alinéa 1, lettre d LCCF.
 
-Comm. A :
+###### Art. 7 Entretien final
 
-Art. 2
+<sup>1</sup> Le CCF achève ses contrôles par un entretien avec la personne désignée selon l'article 6
 
-Art. 10
+<sup>2</sup> La discussion porte notamment sur les constats et recommandations résultant du contrôle.
 
-Comm. A :
+###### Art. 8 Mise en consultation du projet de rapport
 
-Actuellement loi du 20.09.2005 sur les finances (RSV 610.11)
+<sup>1</sup> Le CCF met en consultation un projet de rapport auprès de la personne désignée selon l'article 6.
 
-Comm. B :
+<sup>2</sup> Lorsque le projet de rapport concerne un office judiciaire, le CCF en adresse une copie au secrétaire général de l'ordre judiciaire.
 
-Actuellement Département du Territoire et de l'environnement
+<sup>3</sup> Les personnes consultées disposent en principe d'un délai de 21 jours pour effectuer leurs remarques. Le CCF peut prolonger ou réduire ce délai si nécessaire.
 
-lien vers article
+###### Art. 9 Etablissement du rapport final
 
-Actuellement loi du 20.09.2005 sur les finances (RSV 610.11)
+<sup>1</sup> Le CCF établit un rapport final, signé collectivement à deux par :
 
-lien vers article
+- a. d'une part, le chef du CCF, son remplaçant ou son adjoint concerné ;
+- b. d'autre part, le remplaçant du chef du CCF, l'adjoint concerné du chef du CCF ou le chef de mandat d'audit concerné.
 
-Comm. A :
+<sup>2</sup> Les collaborateurs du CCF qui ont participé à l'audit sont mentionnés dans le rapport ainsi que les mandataires externes.
 
-Art. 13
+###### Art. 10 Transmission du rapport final[^6]
 
-Actuellement loi du 20.09.2005 sur les finances (RSV 610.11)
+<sup>1</sup> Le CCF transmet le rapport final :
 
-lien vers article
+- a. Lorsqu'il s'agit d'entités contrôlées en vertu de l'article 3, alinéa 1, lettres a et b LCCF[^2] , à l'exception du Tribunal cantonal :
+  - aux présidents des Commissions des finances et de gestion du Grand Conseil ;
+  - au chef du département concerné (en deux exemplaires, dont un destiné au chef du service concerné) ;
+  - au chef du département en charge des finances ;
+  - au président du Conseil d'Etat ;
+  - au président de la Cour des comptes.
+- b. Lorsqu'il s'agit du Tribunal cantonal ou des tribunaux et autres offices qui lui sont rattachés :
+  - aux présidents des Commissions des finances et de gestion du Grand Conseil ;
+  - au président de la Commission de haute surveillance du Tribunal cantonal ;
+  - au président du Tribunal cantonal (en deux exemplaires, dont un destiné au chef de l'office judiciaire concerné) ;
+  - au chef du département en charge des finances ;
+  - au président du Conseil d'Etat ;
+  - au président de la Cour des comptes.
+- c. Lorsqu'il s'agit d'entités contrôlées en vertu de l'article 3, alinéa 1, lettres c et d LCCF :
+  - aux présidents des Commissions des finances et de gestion du Grand Conseil ;
+  - au responsable de l'entité contrôlée ou à la personne physique concernée ;
+  - au chef du département concerné (en deux exemplaires, dont un destiné au chef du service référent ou au chef du service de tutelle ; en cas de subvention indirecte, le chef de service peut transmettre une copie du rapport à l'entité chargée de distribuer la subvention) ;
+  - au chef du département en charge des finances ;
+  - au président du Conseil d'Etat ;
+  - au président de la Cour des comptes.
 
-Comm. A :
+###### Art. 11 Cas particuliers
 
-Art. 11
+<sup>1</sup> Le CCF transmet au Grand Conseil, par son président, le rapport relatif à l'audit des comptes annuels de l'Etat selon l'article 11 LCCF[^2] et le rapport annuel d'activité selon l'article 13 LCCF.
 
-Actuellement loi du 20.09.2005 sur les finances (RSV 610.11)
+<sup>2</sup> Le CCF transmet également les deux rapports mentionnés à l'alinéa 1 au Conseil d'Etat ainsi qu'à toutes les autorités et instances cantonales énumérées à l'article 17 LCCF.
 
-lien vers article
+<sup>3</sup> Lorsque l'entité contrôlée est le Secrétariat général du Grand Conseil, le CCF remet également son rapport final au président du Grand Conseil (en deux exemplaires, dont un destiné au secrétaire général du Grand Conseil), en sus des destinataires énumérés à l'article 17 LCCF.
 
-Comm. A :
+###### Art. 12 Obligations de renseigner et collaborer
 
-Art. 9
+<sup>1</sup> Lorsque des informations utiles à l'exécution de la mission du CCF sont soumises à un secret autre que le secret de fonction, le CCF peut demander à l'autorité compétente de lever le secret portant sur ces informations.
 
-Actuellement loi du 20.09.2005 sur les finances (RSV 610.11)
+<sup>2</sup> Si l'entité sollicitée refuse de donner suite, le CCF informe le Conseil d'Etat et, lorsqu'il le juge utile, les présidents des Commissions des finances, de gestion ou de haute surveillance du Tribunal cantonal. Le Conseil d'Etat prend alors toute mesure afin de permettre au CCF de mener à bien sa mission.
 
-lien vers article
+###### Art. 13 Irrégularités à caractère pénal
 
-Comm. A :
+<sup>1</sup> Avec l'appui du Service juridique et législatif, le CCF détermine les irrégularités devant être annoncées au Conseil d'Etat conformément à l'article 15, alinéa 2 LCCF[^2] .
 
-Art. 8
+###### Art. 14 Mandats externes
 
-Actuellement loi du 20.09.2005 sur les finances (RSV 610.11)
+<sup>1</sup> Les entités relevant de l'article 3, alinéa 1, lettre b LCCF[^2] consultent le CCF avant de confier des missions dans le domaine de l'audit comptable et financier à des entreprises de révision.
 
-lien vers article
+###### Art. 15 Conservation des rapports et de la documentation d'audit
 
-Comm. A :
+<sup>1</sup> Le CCF met en place un concept de sécurité pour la conservation des rapports et de la documentation d'audit.
 
-Art. 6
+# Chapitre IV Dispositions finales
 
-Actuellement loi du 20.09.2005 sur les finances (RSV 610.11)
+###### Art. 16 Abrogation
 
-lien vers article
+<sup>1</sup> Le règlement du 2 juin 1999 sur le Contrôle cantonal des finances est abrogé.
 
-Comm. A :
+###### Art. 17 Entrée en vigueur
 
-Art. 5
+<sup>1</sup> Le Département en charge de la présidence est chargé de l'exécution du présent règlement qui entre en vigueur le 1er décembre 2017.
 
-Actuellement loi du 20.09.2005 sur les finances (RSV 610.11)
-
-lien vers article
-
-Comm. A :
-
-Art. 3
-
-Actuellement loi du 20.09.2005 sur les finances (RSV 610.11)
-
-Actuellement loi du 20.09.2005 sur les finances (RSV 610.11)
-
-lien vers article
-
-Comm. A :
-
-Actuellement loi du 20.09.2005 sur les finances (RSV 610.11)
-
-en vigueur
-
-Art. 14
-
-lien vers article
-
-Comm. A :
-
-Art. 15
-
-Actuellement loi du 20.09.2005 sur les finances (RSV 610.11)
-
-lien vers article
-
-Comm. A :
-
-Actuellement loi du 20.09.2005 sur les finances (RSV 610.11)
+[^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^2]: Loi du 12.03.2013 sur le Contrôle cantonal des finances (BLV 614.11)
+[^3]: Historique: Modif. 1 du 24.05.2023 (Modification Al. 4; entrée en vigueur au 01.06.2023; Modification Al. 4, d; entrée en vigueur au 01.06.2023; Introduction Art. 4, Al. 3; entrée en vigueur au 01.06.2023; Introduction Art. 6, Al. 1, bbis; entrée en vigueur au 01.06.2023)
+[^4]: Historique: Modif. 1 du 24.05.2023 (Modification Al. 2; entrée en vigueur au 01.06.2023; Introduction Al. 3; entrée en vigueur au 01.06.2023; Introduction Art. 6, Al. 1, bbis; entrée en vigueur au 01.06.2023)
+[^5]: Historique: Modif. 1 du 24.05.2023 (Introduction Art. 4, Al. 3; entrée en vigueur au 01.06.2023; Introduction Al. 1, bbis; entrée en vigueur au 01.06.2023)
+[^6]: Historique: Modif. 1 du 24.05.2023 (Introduction Art. 4, Al. 3; entrée en vigueur au 01.06.2023; Introduction Art. 6, Al. 1, bbis; entrée en vigueur au 01.06.2023; Modification Al. 1, b; entrée en vigueur au 01.06.2023; Modification Al. 1, b, Tiret 2-4; entrée en vigueur au 01.06.2023)
