@@ -4,8 +4,8 @@ sr: "784.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187"
 title: "Fernmeldegesetz vom 30. April 1997 (FMG)"
 lang: "en"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20170901/en/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20170901-en-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20171201/en/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20171201-en-pdf-a.pdf"
 format: "pdf"
 ---
 
