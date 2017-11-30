@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20.01"
 title: "Règlement d’application de la loi sur les démolitions, transformations et rénovations de maisons d’habitation"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/172558/fr"
+version: "2017-12-01"
+source: "https://www.lexfind.ch/tolv/172559/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31153"
 format: "pdf"
 ---
@@ -20,7 +20,9 @@ Tableau historique
 du 29 avril 1996
 (Entrée en vigueur : 9 mai 1996)
 
-Le CONSEIL D’ÉTAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi), du 25 janvier 1996 (ci-après : la
+loi),(12)
 arrête :
 
 Chapitre I Transformations, changements d’affectations et démolitions
@@ -31,9 +33,9 @@ aspect, ses éléments constitutifs intérieurs ou extérieurs, son équipement.
 Art. 2 Distribution intérieure
 Les travaux de transformation modifiant la distribution intérieure d’un bâtiment sont ceux portant sur les éléments de maçonnerie, de charpente, de galandages ou de menuiserie
 intérieure du bâtiment et modifiant la typologie des appartements.
-Art. 3 (2) Ouverture de chantier
-En règle générale, l’exécution des travaux visés à l’article 3, alinéa 2, de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier 1996 (ci-après :
-la loi), nécessite une déclaration d’ouverture de chantier au sens de l’article 4 du règlement sur les chantiers, du 30 juillet 1958.
+Art. 3 (12) Ouverture de chantier
+En règle générale, l’exécution des travaux visés à l’article 3, alinéa 2, de la loi nécessite une déclaration d’ouverture de chantier au sens de l’article 4 du règlement sur les chantiers, du
+30 juillet 1958.
 Art. 4 Résidences meublées
 1 A l’exclusion des chambres meublées isolées, la résidence meublée est un logement qui est loué meublé à des fins commerciales dans une maison d’habitation.
 2 Les appartements meublés loués par un employeur au profit de ses employés ne sont pas assimilés à des résidences meublées dans la mesure où cette location n’implique pas de
@@ -91,7 +93,6 @@ Art. 7D (2) Décision
 A l’échéance du délai prévu à l’article 7C, le département peut ordonner au propriétaire de réaffecter en logements les locaux vides.
 
 Chapitre II Bonus conjoncturel à la rénovation
-
 Section 1 Commission d’attribution
 Art. 8 Composition de la commission
 1 La commission d’attribution est composée de 6 membres, 2 représentants de l'Etat et 4 représentant chacune des autres entités énoncées à l'article 19, alinéa 2, de la loi. (11)
@@ -144,6 +145,12 @@ Art. 12 Requête
 au département. (2)
 2 Le formulaire ad hoc a pour but notamment de localiser l’appartement mis en vente, de connaître son statut, la désignation du propriétaire, de l’acquéreur, du locataire éventuel, le
 descriptif de l’appartement et ses conditions de vente.
+Art. 12A(12) Exception
+1 En application de l'article 39, alinéa 4, lettre d, de la loi, les notaires peuvent attester qu’une aliénation immobilière porte sur un appartement individualisé qui a déjà fait par le passé
+l'objet d'une autorisation d'aliéner individualisée du département et requérir de ce fait l'inscription d'une mention au registre foncier.
+2 Une copie de l'autorisation délivrée par le passé doit impérativement accompagner l'attestation considérée.
+3 Dans ces circonstances, le dépôt de la requête visée à l'article 12 du présent règlement n'est pas nécessaire.
+4 L'existence préalable d'une mention inscrite au registre foncier en application de l'alinéa 1 vaut attestation.
 Art. 13 Pesée des intérêts
 1 Dans le cadre de l’examen de la requête en autorisation, le département procède à la pesée des intérêts publics et privés en présence.
 Acquisition par le locataire en place
@@ -154,11 +161,9 @@ Intérêt privé prépondérant
 
 3 L’intérêt privé est présumé l’emporter sur l’intérêt public lorsque le propriétaire doit vendre l’appartement pour l’un des motifs suivants :
 a) nécessité de liquider un régime matrimonial ou une succession;
-Conditions de l’autorisation
-
 b) nécessité de satisfaire aux exigences d’un plan de désendettement;
-c) prise d’un nouveau domicile en dehors du canton.
-Art. 14
+c) prise d’un nouveau domicile en dehors du canton. (12)
+Art. 14 Conditions de l’autorisation (12)
 1 L’autorisation d’aliéner délivrée par le département comporte la désignation exacte de l’appartement ainsi que celle du vendeur et de l’acquéreur, de même que le prix de vente
 convenu par eux.
 2 L’autorisation peut être subordonnée au relogement, à des conditions économiques et sociales satisfaisantes, du locataire de l’appartement.
@@ -171,8 +176,10 @@ en location, ont l’obligation de s’assurer préalablement de la délivrance 
 Art. 17(8) Registre foncier
 1 Toute réquisition à l'office du registre foncier et de la mensuration officielle (10) de constitution d’une copropriété par étages ou de mutation d’une part de copropriété par étages déjà
 existante portant sur un appartement jusque-là offert en location doit être communiquée sans délai par l'office du registre foncier et de la mensuration officielle(10) au département.
-2 Le conservateur du registre foncier (10) écarte toute réquisition d’inscription d’une aliénation d’une part de copropriété par étages portant sur un appartement qui n’est pas assortie
-d’une autorisation du département au sens de l’article 39 de la loi, ou d’une attestation du notaire établie conformément à l’article 11, alinéa 2, du présent règlement.
+
+2 Le conservateur du registre foncier écarte toute réquisition d’inscription d’une aliénation d’une part de copropriété par étages portant sur un appartement qui n’est pas assortie d’une
+autorisation du département au sens de l’article 39 de la loi, ou d’une attestation du notaire établie conformément à l'article 11, alinéa 2, ou à l'article 12A du présent règlement, ou
+encore d'une mention au sens de l'article 12A, alinéa 1, du présent règlement.(12)
 Art. 18(4) Emoluments
 Le département perçoit un émolument de 220 F à 1 100 F pour toute décision rendue en application de l'article 39 de la loi.
 
@@ -218,12 +225,14 @@ Entrée en vigueur
 30.04.2014
 15.05.2014
 25.06.2014
+15.11.2017
 
 03.09.2012
 05.06.2013
 01.06.2014
 15.05.2014
 02.07.2014
+01.12.2017
 
 Modifications :
 1. n. : 10/4 phr. 2; n.t. : 8/4
@@ -240,3 +249,5 @@ n.t. : 5/1, 8/1, 8/2, 8/3
 9. n.t. : 8/2
 10. n.t. : rectification selon 7C/1, B 2 05 (5/1, 17/1, 17/2)
 11. n.t. : 8/1
+12. n. : cons., 12A, 14 (note);
+n.t. : 3, 13/3, 17/2
