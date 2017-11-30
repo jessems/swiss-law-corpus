@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/928"
 title: "Ordinanza del 7 dicembre 2007 sulle tasse nel settore delle telecomunicazioni (OTST)"
 short: "OTST"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/928/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-928-20160101-it-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/928/20171201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-928-20171201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle tasse nel settore delle telecomunicazioni
 784.106
 
 (OTST)
-del 7 dicembre 2007 (Stato 1° gennaio 2016)
+del 7 dicembre 2007 (Stato 1° dicembre 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 39 capoverso 5, 41 capoverso 1, 56 capoverso 4 e 62 capoverso 1
@@ -65,18 +65,22 @@ Periodo determinante per il calcolo della tassa
 1 Il periodo determinante per il calcolo della tassa inizia il primo giorno del mese
 
 successivo al giorno in cui è intervenuto il motivo per cui sono riscosse le tasse.
+
 2 Termina l’ultimo giorno del mese in cui viene meno il motivo per cui sono riscosse
 
 le tasse.
+
 3 Se una modifica delle circostanze ha effetti sull’importo delle tasse, il nuovo
 
 importo è dovuto dal primo giorno del mese successivo alla modifica.
+
 4 Le tasse riscosse in relazione con i domini Internet la cui gestione è di competenza
 
 della Confederazione sono dovute dal momento in cui il nome di dominio è attribuito.3
-Concessioni di breve durata
 
 Art. 44
+
+Concessioni di breve durata
 
 1 Per le concessioni di una durata massima di 30 giorni sono dovute le seguenti tasse
 
@@ -99,6 +103,7 @@ per un periodo superiore a 20 giorni: la tassa calcolata per un mese.
 
 della concessione, al richiedente viene fatturata una tassa amministrativa unica a
 copertura delle spese per i lavori effettuati fino al momento del ritiro della domanda.
+
 3 Se la domanda di concessione di breve durata è ritirata dopo l’attribuzione della
 
 concessione, sono dovute:
@@ -121,9 +126,11 @@ concessione
 
 zione della concessione ottenuta è tenuto a pagare le tasse applicabili al rilascio della
 corrispondente concessione.
+
 2 Al fine di determinare il periodo di calcolo, l’esercizio di impianti di telecomuni-
 
 cazione è considerato motivo della riscossione delle tasse ai sensi dell’articolo 3.
+
 3
 4
 
@@ -217,6 +224,7 @@ Telecomunicazioni
 
 transfrontalieri in cui solo il trasmettitore o il ricevitore è situato in Svizzera, il
 prezzo di base della frequenza ammonta alla metà.
+
 4 Il coefficiente di gamma delle frequenze è determinato come segue:
 Gamma delle frequenze
 
@@ -247,7 +255,6 @@ da 45 fino a meno di 70 GHz
 0,006 .9
 
 5 Il coefficiente di larghezza di banda è calcolato dividendo la larghezza di banda
-
 attribuita per 25 kHz. Per gli impianti multicanale la larghezza di banda si ottiene
 sommando i singoli canali.
 6 Il coefficiente di categoria di banda delle frequenze è determinato come segue:
@@ -295,7 +302,9 @@ Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 201
 Tasse nel settore delle telecomunicazioni. O
 
 4 Il coefficiente di larghezza di banda è calcolato dividendo per 25 kHz la larghezza
+
 di banda attribuita e arrotondando il risultato al numero intero superiore.
+
 5 Il coefficiente di territorio per le concessioni nazionali è 42 000. Per le concessioni
 
 regionali è calcolato moltiplicando il coefficiente di superficie per il coefficiente di
@@ -315,32 +324,33 @@ Numero di abitanti nella zona di concessione per km2
 
 Coefficiente di attrattiva
 
-1– 99
-100– 199
-200– 399
-400– 599
-600– 799
-800– 999
-1000–1199
-1200–1399
-1400–1599
-1600–1799
-1800–1999
-2000–2199
-2200–2399
-2400–2599
-2600–2799
-2800–2999
-3000–3199
-3200–3399
-3400–3599
-3600–3799
-3800–3999
-4000–4199
-4200–4399
-4400–4599
-4600–4799
-4800–4999
+1
+– 99
+100 – 199
+200 – 399
+400 – 599
+600 – 799
+800 – 999
+1000 – 1199
+1200 – 1399
+1400 – 1599
+1600 – 1799
+1800 – 1999
+2000 – 2199
+2200 – 2399
+2400 – 2599
+2600 – 2799
+2800 – 2999
+3000 – 3199
+3200 – 3399
+3400 – 3599
+3600 – 3799
+3800 – 3999
+4000 – 4199
+4200 – 4399
+4400 – 4599
+4600 – 4799
+4800 – 4999
 superiore a 5000
 
 1,0
@@ -409,7 +419,6 @@ da 20 fino a meno di 30 GHz
 0,25
 
 5 Il coefficiente di larghezza di banda è calcolato dividendo la larghezza di banda
-
 attribuita per 25 kHz. Per gli impianti multicanale, la larghezza di banda determinante si ottiene sommando i singoli canali.
 6 Il coefficiente di territorio è determinato come segue:
 Orbita
@@ -451,7 +460,6 @@ da 40 GHz e oltre
 1,0
 
 4 Il coefficiente di larghezza di banda è calcolato dividendo la larghezza di banda
-
 attribuita per 25 kHz.
 5 Il coefficiente di classe delle frequenze è determinato come segue:
 
@@ -479,6 +487,7 @@ Radiocomunicazione mobile terrestre
 
 frequenze A è calcolata moltiplicando il prezzo di base della frequenza per i coefficienti di larghezza di banda e di territorio.
 2 Il prezzo di base della frequenza ammonta a 156 franchi all’anno.
+
 3 Il coefficiente di larghezza di banda è calcolato dividendo la larghezza di banda per
 
 12,5 kHz, arrotondato al numero intero superiore. Per gli impianti multicanale la
@@ -523,9 +532,7 @@ coefficienti di larghezza di banda e di territorio.
 
 attribuita nella concessione espressa in MHz, non utilizzata per la diffusione di
 programmi radiotelevisivi.
-4 Il coefficiente di territorio corrisponde al numero dei canali di frequenza attribuiti
 
-per la copertura di una regione geografica ben definita11.
 10
 
 Cfr. direttive del 2 mag. 2007 del CF concernenti l’utilizzazione di frequenze per la radio
@@ -534,17 +541,21 @@ e la televisione nelle bande VHF e UHF (Direttive VHF/UHF; FF 2007 3133).
 7
 
 784.106
-Art. 14
 
 Telecomunicazioni
+
+4 Il coefficiente di territorio corrisponde al numero dei canali di frequenza attribuiti
+per la copertura di una regione geografica ben definita11.
+
+Art. 14
 
 Radiocomunicazioni su onde corte e onde lunghe
 
 La tassa di concessione per le radiocomunicazioni su onde corte o onde lunghe è
 determinata in base alla larghezza di banda complessiva attribuita come segue:
-larghezza di banda complessiva
+Larghezza di banda complessiva
 
-tassa
+Tassa
 
 fino a 1 kHz
 da più di 1 kHz fino a 2 kHz
@@ -587,7 +598,10 @@ b.
 
 24 franchi per le radiocomunicazioni amatoriali;
 
-c.13 ...
+c.13
+
+...
+
 Art. 16
 
 Esenzione dalle tasse
@@ -633,6 +647,23 @@ Diritto previgente: abrogazione
 
 L’ordinanza del 6 ottobre 199716 sulle tasse nel settore delle telecomunicazioni è
 abrogata.
+Art. 17a17
+
+Disposizione transitoria della modifica del 25 ottobre 2017
+
+1 Fino all’abbandono della diffusione analogica di programmi radiofonici, la tassa di
+
+concessione di radiocomunicazione corrisponde all’ultima tassa di concessione
+secondo l’articolo 22 della legge federale del 24 marzo 200618 sulla radiotelevisione,
+riscossa presso la relativa emittente, e ammonta almeno a 10 000 franchi.
+2 In caso di forte riduzione della zona di diffusione, può essere prevista una riduzio-
+
+ne della tassa di concessione di radiocomunicazione.
+
+3 In caso di rinuncia parziale alla concessione di radiocomunicazione o di una sua
+
+revoca parziale, la relativa tassa viene ridotta qualora a causa di questi motivi il
+numero degli utenti diminuisca notevolmente.
 Art. 18
 
 Entrata in vigore
@@ -642,12 +673,17 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 14
 15
 16
+17
+18
 
-[RU 1993 3128, 1997 2452, 1998 2859, 2000 2877. RU 2009 5631 Art. 64]. Vedi ora la
+[RU 1993 3128, 1997 2452, 1998 2859, 2000 2877. RU 2009 5631 art. 64]. Vedi ora la
 LF del 20 mar. 2009 (RS 745.1).
 RS 748.0
 [RU 1997 2895, 1999 381 1695, 2000 1097 3030, 2002 152, 2003 4777, 2005 3387, 2007
 1047]
+Introdotto dal n. 2 dell’all. all’O del 25 ott. 2017, in vigore dal 1° dic. 2017
+(RU 2017 5931).
+RS 784.40
 
 9
 
