@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.211"
 title: "Wohnsitzprüfungsverordnung"
 lang: "de"
-version: "2015-12-01"
-source: "https://zh.odat.ch/cc/813.211-091.html"
+version: "2017-12-01"
+source: "https://zh.odat.ch/cc/813.211-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23280"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,10 +18,12 @@ Der Regierungsrat beschliesst:
 
 ###### § 1[^3] Zweck der Datenbank
 
-Der Kanton betreibt eine Datenbank, mit der die Gesundheitsdirektion für folgende Aufgaben die Wohnadresse einer Person feststellen kann:
+Der Kanton betreibt eine Datenbank, mit der folgende öffentliche Organe die Wohnadresse einer Person feststellen können:
 
-- a. Prüfung der Pflicht des Kantons zur Beteiligung an den Behandlungskosten gemäss der Sozialversicherungsgesetzgebung des Bundes,
-- b. Prüfung von Gesuchen um Befreiung vom Krankenversicherungsobligatorium gemäss § 5 Einführungsgesetz zum Krankenversicherungsgesetz vom 13. Juni 1999[^4].
+- a. die Gesundheitsdirektion
+  - 1. für die Prüfung der Pflicht des Kantons zur Beteiligung an den Behandlungskosten gemäss der Sozialversicherungsgesetzgebung des Bundes,
+  - 2. für die Prüfung von Gesuchen um Befreiung vom Krankenversicherungsobligatorium gemäss § 5 des Einführungsgesetzes zum Krankenversicherungsgesetz vom 13. Juni 1999[^4],
+- b. die Registerstelle gemäss § 2 des Krebsregistergesetzes vom 28. September 2015[^5] für die Prüfung und Ergänzung der im Krebsregister zu registrierenden Personalien von Personen, bei denen eine Krebserkrankung diagnostiziert wurde.
 
 ###### § 2 Datenbekanntgabe der Gemeinden
 
@@ -47,15 +49,15 @@ Der Kanton betreibt eine Datenbank, mit der die Gesundheitsdirektion für folgen
 
 ###### § 4 Datenbank – a. Verantwortung
 
-<sup>1</sup> Die Gesundheitsdirektion ist für die Datenbearbeitung verantwortlich.
+<sup>1</sup> Die Gesundheitsdirektion ist für die Datenbank verantwortlich.[^3]
 
 <sup>2</sup> Sie schliesst mit der Fachstelle Datenlogistik ZH des Amts für Raumentwicklung eine Leistungsvereinbarung über den Aufbau und den technischen Betrieb der Datenbank ab.
 
-###### § 5 b. Zugriff
+###### § 5[^3] b. Zugriff
 
-<sup>1</sup> Die Gesundheitsdirektion kann automatisierte Abfragen oder Einzelabfragen vornehmen.
+<sup>1</sup> Die Gesundheitsdirektion und die Registerstelle können automatisierte Abfragen und Einzelabfragen vornehmen. Die Registerstelle ist berechtigt, jährlich eine Liste mit den Daten der Datenbank zu erstellen.
 
-<sup>2</sup> Sie regelt die Zugriffsberechtigung.
+<sup>2</sup> Die Gesundheitsdirektion regelt die Zugriffsberechtigung.
 
 <sup>3</sup> Jeder Zugriff auf die Datenbank wird protokolliert.
 
@@ -65,5 +67,6 @@ Die Gesundheitsdirektion trägt die Kosten der für die Datenlieferung nach § 2
 
 [^1]: OS 69, 187; Begründung siehe ABl 2014-02-14.
 [^2]: Inkrafttreten: 1. Mai 2014.
-[^3]: Fassung gemäss RRB vom 2. September 2015 (OS 70, 403; ABl 2015-09-11). In Kraft seit 1. Dezember 2015.
+[^3]: Fassung gemäss RRB vom 6. September 2017 (OS 72, 519; ABl 2017-09-15). In Kraft seit 1. Dezember 2017.
 [^4]: LS 832.01.
+[^5]: LS 818.41.
