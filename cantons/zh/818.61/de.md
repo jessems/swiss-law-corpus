@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "818.61"
 title: "Bestattungsverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://zh.odat.ch/cc/818.61-091.html"
+version: "2017-12-01"
+source: "https://zh.odat.ch/cc/818.61-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22037"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -377,4 +377,4 @@ Mit Busse wird bestraft, wer
 [^1]: OS 70, 392; Begründung siehe ABl 2015-06-05.
 [^2]: Inkrafttreten: 1. Januar 2016 (ABl 2015-09-25).
 [^3]: SR 211.112.2.
-[^4]: Noch nicht in Kraft.
+[^4]: Inkrafttreten: 1. Dezember 2017 (OS 72, 450; ABl 2017-09-01).
