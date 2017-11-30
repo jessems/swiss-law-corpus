@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2017-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171130-de-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 30. November 2017)
+vom 18. November 2015 (Stand am 1. Dezember 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -261,7 +261,8 @@ vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697), vom 4. Jan. 2
 vom 24. März 2017 (AS 2017 1679), vom 29. Mai 2017 (AS 2017 3265), vom
 30. Mai 2017 (AS 2017 3269), vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017
 (AS 2017 3969), vom 16. Aug. 2017 (AS 2017 4039), vom 17. Okt. 2017
-(AS 2017 5247) und vom 28. Nov. 2017, in Kraft seit 30. Nov. 2017 (AS 2017 6511).
+(AS 2017 5247), vom 28. Nov. 2017 (AS 2017 6511) und vom 27. Nov. 2017, in Kraft
+seit 1. Dez. 2017 (AS 2017 6507).
 
 4
 
@@ -719,7 +720,7 @@ Entscheidung 2008/866/EG der Kommission vom 12. November 2008
 über Sofortmassnahmen zur Aussetzung der Einfuhr bestimmter
 Muscheln für den menschlichen Verzehr aus Peru, ABl. L 307 vom
 18.11.2008, S. 9; zuletzt geändert durch Durchführungsbeschluss (EU)
-2015/2022, ABl. L 295 vom 12.11.2015, S. 45.
+2017/1840, ABl. L 261 vom 11.10.2017, S. 24.
 
 51. Entscheidung
 2008/946/EG
@@ -989,15 +990,16 @@ Sendungen mit lebenden Tieren und tierischen Erzeugnissen aus
 Neuseeland in die Union sowie zur Aufhebung der Entscheidung
 2003/56/EG, Fassung gemäss ABl. L 277 vom 22.10.2015, S. 32.
 80. …
-81. Durchführungsverordnung
-(EU) 2016/6
+81. Durchführungsverordnung (EU)
+2016/6
 
 Durchführungsverordnung (EU) 2016/6 der Kommission vom
 5. Januar 2016 mit besonderen Bedingungen für die Einfuhr von
 Lebens- und Futtermitteln, deren Ursprung oder Herkunft Japan ist,
-nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung der
-Durchführungsverordnung (EU) Nr. 322/2014, Fassung gemäss
-ABl. L 3 vom 6.1.2016, S. 5.
+nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung
+der Durchführungsverordnung (EU) Nr. 322/2014, ABl. L 3 vom
+6.1.2016, S. 5; zuletzt geändert durch Durchführungsverordnung (EU)
+2017/2058, ABl. L 294 vom 11.11.2017, S. 29.
 
 82. Durchführungsverordnung (EU)
 2016/759

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2017-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171130-fr-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20171201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20171201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 30 novembre 2017)
+du 18 novembre 2015 (Etat le 1er décembre 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -267,8 +267,8 @@ du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
 (RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703),
 du 24 mars 2017 (RO 2017 1679), du 29 mai 2017 (RO 2017 3265), du 30 mai 2017
 (RO 2017 3269), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du
-16 août 2017 (RO 2017 4039) et du 17 oct. 2017 (RO 2017 5247) et du 28 nov. 2017, en
-vigueur depuis le 30 nov. 2017 (RO 2017 6511).
+16 août 2017 (RO 2017 4039), du 17 oct. 2017 (RO 2017 5247), du 28 nov. 2017
+(RO 2017 6511) et du 27 nov. 2017, en vigueur depuis le 1er déc. 2017 (RO 2017 6507).
 
 4
 
@@ -713,10 +713,11 @@ que les règles en matière de certification vétérinaire, JO L 226 du
 2008/866/CE
 
 Décision 2008/866/CE de la Commission du 12 novembre 2008
-concernant des mesures d’urgence suspendant l’importation de certains mollusques bivalves destinés à la consommation humaine en
+concernant des mesures d’urgence suspendant l’importation de
+certains mollusques bivalves destinés à la consommation humaine en
 provenance du Pérou, JO L 307 du 18.11.2008, p. 9; modifiée en
-dernier lieu par la décision d’exécution (UE) 2015/2022, JO L 295 du
-12.11.2015, p. 45.
+dernier lieu par la décision d’exécution (UE) 2017/1840, JO L 261 du
+11.10.2017, p. 24.
 
 51. Décision
 2008/946/CE
@@ -1007,7 +1008,8 @@ Règlement d’exécution (UE) 2016/6 de la Commission du
 denrées alimentaires et d’aliments pour animaux originaires ou en
 provenance du Japon à la suite de l’accident survenu à la centrale
 nucléaire de Fukushima, et abrogeant le règlement d’exécution (UE)
-no 322/2014, version du JO L 3 du 6.1.2016, p. 5.
+no 322/2014, JO L 3 du 6.1.2016, p. 5; modifié en dernier lieu par le
+règlement d’exécution (UE) 2017/2058 JO L 294 du 11.11.2017, p 29.
 
 82. Règlement
 d’exécution (UE)
