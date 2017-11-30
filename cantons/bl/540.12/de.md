@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "540.12"
 title: "Verordnung über den Fähigkeitsausweis und gleichwertige Nachweise zur Führung eines gastwirtschaftlichen Betriebes"
 lang: "de"
-version: "2013-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/540.12/versions/1948/show_as_json"
+version: "2017-12-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/540.12/versions/1961/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2215"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über den Fähigkeitsausweis und gleichwertige Nachweise zur Führung eines gastwirtschaftlichen Betriebes \*
 
-Vom 28.04.1998 (Stand 01.03.2013)
+Vom 28.04.1998 (Stand 01.12.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 19 des Gesetzes vom 26. Februar 1959[^1] über das Gastgewerbe und den Klein- und Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz),
+gestützt auf § 7 des Gastgewerbegesetzes vom 5. Juni 2003[^1],
 
 beschliesst:
 
@@ -44,7 +44,11 @@ beschliesst:
 
 ###### § 4
 
-<sup>1</sup> Der Regierungsrat setzt zur Durchführung der Prüfungen eine Wirteprüfungskommission ein. Diese besteht aus 5 Mitgliedern, davon je 1 Vertreterin oder 1 Vetreter der JPMD und des Kantonalen Laboratoriums. Die Kommission konstituiert sich selbst und zieht zu den Prüfungen erforderlichenfalls weitere Fachleute bei.
+<sup>1</sup> Der Regierungsrat setzt zur Durchführung der Prüfungen eine Wirteprüfungskommission ein. \*
+
+<sup>1<sup>bis</sup></sup> Diese besteht aus 5 Mitgliedern, davon je 1 Vertretung der Sicherheitsdirektion, des Amtes für Lebensmittelsicherheit und Veterinärwesen sowie der Geschäftsleitung des Ausbildungszentrums der Gastro Baselland. \*
+
+<sup>1<sup>ter</sup></sup> Die Kommission konstituiert sich selbst und zieht zu den Prüfungen erforderlichenfalls weitere Fachleute bei. \*
 
 <sup>2</sup> Mitglieder der Prüfungskommission haben in Ausstand zu treten, wenn Angestellte ihrer Betriebe geprüft werden, ferner bei der Prüfung der Ehegattin oder des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners, der faktischen Lebenspartnerin oder des faktischen Lebenspartners, der oder des Verlobten, der Verwandten und Verschwägerten in auf- und absteigender Linie wie auch in der Seitenlinie bis und mit dem 3. Grad sowie bei Personen, deren gesetzlicher Vertreter oder Bevollmächtigter sie sind. \*
 
@@ -109,6 +113,9 @@ GS 33.0121
 | 11.04.2006 | 01.05.2006 | § 6 Abs. 4 | aufgehoben | GS 35.923 |
 | 19.12.2006 | 01.01.2007 | § 4 Abs. 2 | geändert | GS 35.1105 |
 | 15.01.2013 | 01.03.2013 | § 1 Abs. 1, Bst. b. | geändert | wg. GS 38.12 |
+| 31.10.2017 | 01.12.2017 | § 4 Abs. 1 | geändert | GS 2017.059 |
+| 31.10.2017 | 01.12.2017 | § 4 Abs. 1<sup>bis</sup> | eingefügt | GS 2017.059 |
+| 31.10.2017 | 01.12.2017 | § 4 Abs. 1<sup>ter</sup> | eingefügt | GS 2017.059 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -119,6 +126,9 @@ GS 33.0121
 | § 1 | 11.04.2006 | 01.05.2006 | totalrevidiert | GS 35.923 |
 | § 1 Abs. 1, Bst. b. | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 2 | 11.04.2006 | 01.05.2006 | aufgehoben | GS 35.923 |
+| § 4 Abs. 1 | 31.10.2017 | 01.12.2017 | geändert | GS 2017.059 |
+| § 4 Abs. 1<sup>bis</sup> | 31.10.2017 | 01.12.2017 | eingefügt | GS 2017.059 |
+| § 4 Abs. 1<sup>ter</sup> | 31.10.2017 | 01.12.2017 | eingefügt | GS 2017.059 |
 | § 4 Abs. 2 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1105 |
 | § 5 Abs. 1 | 11.04.2006 | 01.05.2006 | geändert | GS 35.923 |
 | § 5 Abs. 3 | 18.01.2000 | 01.02.2000 | geändert | GS 33.1058 |
@@ -127,5 +137,5 @@ GS 33.0121
 | § 6 Abs. 3 | 11.04.2006 | 01.05.2006 | geändert | GS 35.923 |
 | § 6 Abs. 4 | 11.04.2006 | 01.05.2006 | aufgehoben | GS 35.923 |
 
-[^1]: GS 21.425, SGS 540
+[^1]: GS 34.1331, SGS 540
 [^2]: GS 24.455, SGS 540.12
