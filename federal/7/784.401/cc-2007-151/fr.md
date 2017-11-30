@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Ordonnance du 9 mars 2007 sur la radio et la télévision (ORTV)"
 short: "ORTV"
 lang: "fr"
-version: "2017-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20171101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20171101-fr-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20171201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20171201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la radio et la télévision
 784.401
 
 (ORTV)
-du 9 mars 2007 (Etat le 1er novembre 2017)
+du 9 mars 2007 (Etat le 1er décembre 2017)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 24 mars 2006 sur la radio et la télévision (LRTV)1,
@@ -131,6 +131,7 @@ la date de la mise en service de la diffusion du programme.
 
 tion d’annoncer ne porte que sur les indications mentionnées à l’al. 1, let. a à e.
 3 L’OFCOM peut publier les indications fournies.
+
 4 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
 communication (DETEC5) décide quelles modifications des éléments soumis à
@@ -175,9 +176,9 @@ Protection de la jeunesse
 
 émissions susceptibles de porter préjudice aux mineurs au moyen d’un signal acoustique ou d’un symbole optique visible pendant toute la durée des émissions en question.
 2 Les diffuseurs de télévision par abonnement doivent donner à leurs abonnés la
-
 possibilité, par des mesures techniques adéquates, d’empêcher les mineurs d’accéder
 à des émissions susceptibles de leur porter préjudice.
+
 Art. 5
 
 Proportion minimale d’œuvres européennes et de productions
@@ -202,13 +203,14 @@ datant de moins de cinq ans.
 2 Ne font pas partie du temps de transmission au sens de l’al. 1 les informations, les
 
 reportages sportifs, les jeux, la publicité et le journal à l’écran.
+
 3 Dans leur rapport annuel, les diffuseurs rendent compte à l’OFCOM des propor-
 
 tions atteintes ou des progrès réalisés par rapport à l’année précédente et, le cas
 échéant, des raisons pour lesquelles cette proportion n’a pas été atteinte ainsi que les
 mesures qui ont été prises ou sont prévues pour y parvenir.
-4 Si les informations ou les mesures prises pour atteindre les proportions requises se
 
+4 Si les informations ou les mesures prises pour atteindre les proportions requises se
 révèlent insuffisantes, l’autorité de surveillance prend des mesures selon l’art. 89,
 al. 1, LRTV.
 
@@ -242,6 +244,7 @@ d’antenne.7
 tions fournies pour encourager le cinéma. L’OFCOM décide, d’entente avec l’Office
 fédéral de la culture, du montant d’une éventuelle taxe visant à promouvoir le cinéma. L’ensemble des dépenses consenties durant l’exercice pour l’achat, la production ou la coproduction de longs métrages, de documentaires ou de films
 d’animation suisses sont déduites.
+
 3 L’affectation de la taxe visant à promouvoir le cinéma relève de l’art. 15, al. 2 et 3,
 
 de la loi fédérale du 14 décembre 2001 sur le cinéma8.
@@ -259,6 +262,7 @@ LRTV.
 2 La SSR doit diffuser quotidiennement dans chaque langue officielle au moins une
 
 émission d’information transcrite en langage des signes.
+
 3 La
 
 SSR doit diffuser annuellement dans chaque région linguistique au moins
@@ -267,6 +271,7 @@ SSR doit diffuser annuellement dans chaque région linguistique au moins
 4 Les contenus à sous-titrer et les autres prestations fournies par la SSR, ainsi que le
 
 calendrier d’application de ces mesures, sont fixés dans un accord conclu entre la
+
 6
 7
 8
@@ -289,11 +294,10 @@ Radio et télévision. O
 SSR et les associations de handicapés concernées. Si aucun accord n’est conclu dans
 les six mois suivant l’entrée en vigueur de la LRTV ou si celui-ci est résilié, le
 DETEC fixe les prestations que la SSR doit fournir.
-5 L’OFCOM examine tous les trois ans au moins la possibilité d’augmenter la pro-
-
-portion des émissions télévisées adaptées aux besoins des malentendants et des
+5 L’OFCOM examine tous les trois ans au moins la possibilité d’augmenter la proportion des émissions télévisées adaptées aux besoins des malentendants et des
 malvoyants. Si la réglementation en vigueur ne semble plus appropriée, le DETEC
 charge le Conseil fédéral de la modifier.
+
 Art. 8
 
 Adaptation des émissions pour les malentendants et les malvoyants
@@ -311,7 +315,6 @@ malentendants et les malvoyants si leurs charges d’exploitation annuelles n’
 les malentendants et les malvoyants ou s’ils diffusent un programme ayant une
 faible activité d’antenne.11
 3 Les diffuseurs de programmes de télévision régionaux titulaires d’une concession
-
 doivent sous-titrer au plus tard la deuxième diffusion de leur principale émission
 d’information ainsi que les rediffusions suivantes. Pour ceux qui diffusent leurs
 principales émissions d’information dans deux langues, cette disposition vaut pour
@@ -330,7 +333,6 @@ Obligation de diffuser
 SSR et tous les autres diffuseurs titulaires d’une concession en vertu de
 l’art. 38, al. 1, let. a ou de l’art. 43, al. 1, let. a, LRTV sont tenus de diffuser les
 informations suivantes:
-
 10
 11
 12
@@ -389,6 +391,7 @@ avis de séisme en vertu de l’OAL, en cas de danger naturel.
 3 L’organe qui ordonne la diffusion veille à ce que les diffuseurs soient informés en
 
 temps voulu et de manière complète.
+
 4 La diffusion a lieu:
 
 a.
@@ -471,7 +474,6 @@ coûts de production.
 
 entend par publicité clandestine la présentation à caractère publicitaire de
 marchandises, de services ou d’idées dans des émissions rédactionnelles, en particulier à titre onéreux.
-
 3 N’est pas considérée comme parrainage d’une émission la coproduction de celle-ci
 
 par des personnes physiques et morales ayant une activité dans le domaine de la
@@ -485,12 +487,14 @@ Identification de la publicité
 
 signal acoustique ou optique particulier. Dans le domaine de la télévision, il convient d’utiliser le terme «publicité».
 1bis A la télévision, le signal n’est pas obligatoire pour les spots publicitaires d’une
+
 durée de 10 secondes au maximum diffusés isolément selon l’art. 18, al. 1, s’ils sont
 désignés en permanence et de manière clairement identifiable au moyen du terme
 «publicité».17
 2 Les émissions publicitaires télévisées qui constituent une unité et durent plus de
 
 60 secondes doivent être désignées en permanence et de manière clairement identifiable par le terme «publicité».18
+
 3 Les émissions publicitaires radiophoniques qui constituent une unité et ne sont pas
 
 clairement identifiables comme telles ne doivent pas durer plus de 60 secondes.
@@ -588,9 +592,7 @@ Art. 15
 Publicité virtuelle
 (art. 9, al. 1, LRTV)
 
-1 La publicité virtuelle consiste à modifier le signal à transmettre de façon à rempla-
-
-cer des surfaces publicitaires placées sur le lieu de l’enregistrement par d’autres.
+1 La publicité virtuelle consiste à modifier le signal à transmettre de façon à remplacer des surfaces publicitaires placées sur le lieu de l’enregistrement par d’autres.
 2 La publicité virtuelle est autorisée aux conditions suivantes:
 
 a.
@@ -690,6 +692,7 @@ Insertion de publicité
 1 Les spots publicitaires peuvent être diffusés isolément entre les émissions et lors de
 
 la transmission d’événements sportifs.
+
 2 Par tranche programmée de 30 minutes au moins, la publicité peut interrompre les
 
 émissions suivantes:
@@ -709,15 +712,19 @@ les émissions d’information et les magazines d’actualité politique.
 3 Les émissions destinées aux enfants et les transmissions de services religieux ne
 
 doivent pas être interrompues par de la publicité.
+
 4 Aucune restriction ne s’applique aux autres émissions, notamment les séries, les
 
 feuilletons et les documentaires.
+
 5 Lors de la transmission de manifestations comprenant des interruptions, la publi-
 
 cité peut être diffusée pendant celles-ci, en plus de l’insertion prévue à l’al. 2.
+
 6 Dans les émissions composées de parties autonomes, l’insertion de publicité n’est
 
 autorisée qu’entre ces parties autonomes.
+
 7 Les diffuseurs de programmes de radio non concessionnaires et les diffuseurs de
 
 programmes de télévision non concessionnaires qui ne peuvent pas être captés à
@@ -743,6 +750,7 @@ Durée de la publicité
 1 Les spots publicitaires ne doivent pas dépasser douze minutes par heure d’hor-
 
 loge.21
+
 2 Les diffuseurs de programmes de radio non concessionnaires et les diffuseurs de
 
 programmes de télévision non concessionnaires qui ne peuvent pas être captés à
@@ -756,17 +764,16 @@ Mention du parrain
 
 exemple avec la mention du nom, du logo ou d’un autre symbole, des produits et des
 services du parrain.
-2 Chaque
 
-mention du parrain doit établir un rapport explicite entre celui-ci et
+2 Chaque mention du parrain doit établir un rapport explicite entre celui-ci et
 l’émission.
+3 La mention du parrain ne doit pas inciter directement à la conclusion d’actes juri-
 
-3 La mention du parrain ne doit pas inciter directement à la conclusion d’actes juridiques concernant des biens ou des services, en particulier en faisant la promotion de
+diques concernant des biens ou des services, en particulier en faisant la promotion de
 ces biens ou services.
-4 Pendant la diffusion d’une émission télévisée, il est possible de rappeler les rap-
-
-ports de parrainage de manière brève (incrustation). Une incrustation par parrain est
+4 Pendant la diffusion d’une émission télévisée, il est possible de rappeler les rapports de parrainage de manière brève (incrustation). Une incrustation par parrain est
 autorisée en l’espace de dix minutes. Les incrustations sont interdites dans les émissions pour enfants.
+
 Art. 2123
 
 Placement de produits
@@ -777,6 +784,7 @@ Placement de produits
 l’émission (placement de produits). Le placement de produits est soumis aux dispositions sur le parrainage, pour autant que le présent article ne prévoie aucune règle
 dérogatoire.
 2 Les placements de produits sont interdits dans les émissions destinées aux enfants,
+
 les documentaires et les émissions religieuses, à l’exception de biens ou de services
 de valeur négligeable fournis en particulier au titre d’aides matérielles à la production ou de prix et pour autant que le parrain mette ceux-ci à disposition gratuitement
 et sans rémunération supplémentaire.
@@ -838,7 +846,9 @@ les autres émissions:
 au moins.24
 
 1bis Les émissions destinées aux enfants et les transmissions de services religieux ne
+
 doivent pas être interrompues par de la publicité.25
+
 2 Dans les programmes télévisés de la SSR:
 
 a.26 les spots publicitaires et les formes publicitaires de longue durée ne doivent
@@ -856,6 +866,7 @@ doit pas excéder douze minutes par heure d’horloge.
 3 La publicité sur écran partagé et la publicité virtuelle sont interdites, excepté durant
 
 la transmission de manifestations sportives.
+
 4 La diffusion d’émissions de vente est interdite.
 
 24
@@ -878,6 +889,7 @@ Radio et télévision. O
 5 La SSR peut diffuser de l’autopromotion dans ses programmes de radio, pour
 
 autant que celle-ci serve principalement à fidéliser le public.
+
 6 Les références à des manifestations pour lesquelles la SSR a conclu un partenariat
 
 peuvent être diffusées en tant qu’autopromotion dans la mesure où elles servent
@@ -886,8 +898,8 @@ de financer le programme. Il y a partenariat lorsque, sur la base d’une collab
 instaurée entre le diffuseur et l’organisateur d’un événement public, le diffuseur
 s’engage à signaler l’événement dans son programme et qu’il bénéficie en contrepartie de facilités sur place et d’autres prestations apparentées.
 7 Dans les programmes de radio de la SSR, la mention du parrain ne doit contenir
-
 que des éléments servant à son identification.27
+
 Art. 23
 
 Publicité et parrainage dans les autres services journalistiques
@@ -952,11 +964,12 @@ annoncé lorsqu’il atteint une proportion d’au moins 5 % pour un diffuseur c
 2 Tout transfert doit également être annoncé lorsque la participation économique
 
 dominante du diffuseur s’en trouve modifiée.
+
 3 L’annonce doit être faite dans le délai d’un mois.
 4 Les diffuseurs non concessionnaires dont les charges d’exploitation s’élèvent au
-
 maximum à 1 million de francs par année sont exemptés de l’obligation
 d’annoncer.29
+
 Art. 25
 
 Obligation d’annoncer les participations importantes détenues par le
@@ -971,11 +984,12 @@ un tiers pour un diffuseur non concessionnaire.
 2 Toute modification des participations mentionnées à l’al. 1 doit également être
 
 annoncée.
+
 3 L’annonce doit être faite dans le délai d’un mois.
 4 Les diffuseurs non concessionnaires dont les charges d’exploitation s’élèvent au
-
 maximum à 1 million de francs par année sont exemptés de l’obligation
 d’annoncer.30
+
 Art. 26
 
 Obligation de renseigner
@@ -1113,7 +1127,6 @@ rapport de l’organe de révision. Le DETEC peut édicter des instructions pour
 présentation des comptes et la tenue de la comptabilité séparée selon l’art. 41, al. 2,
 LRTV.37
 6 Le compte de résultats et le bilan doivent être établis selon un plan comptable
-
 spécifique.38
 7 Le rapport et les comptes annuels doivent être remis à l’OFCOM avant la fin du
 
@@ -1127,9 +1140,11 @@ Obligation d’enregistrer
 
 parrainage sont exemptés de l’obligation d’enregistrer. Le programme doit pouvoir
 être reconstitué au moyen de listes des titres diffusés.
+
 2 Sur demande de l’autorité de surveillance, les diffuseurs visés à l’al. 1 sont tenus
 
 de fournir les titres des morceaux de musique diffusés.
+
 3 La durée d’enregistrement et de conservation des contributions dans les autres
 
 services journalistiques de la SSR est de:
@@ -1190,9 +1205,7 @@ Art. 30
 Collecte des données
 (art. 19 LRTV)
 
-1 Pour établir la statistique sur la radiodiffusion, l’OFCOM utilise les données ac-
-
-quises en application de la législation sur la radio et la télévision, notamment les
+1 Pour établir la statistique sur la radiodiffusion, l’OFCOM utilise les données acquises en application de la législation sur la radio et la télévision, notamment les
 informations découlant de l’obligation d’annoncer et celles contenues dans les
 rapports annuels selon l’art. 27, al. 2 et 3.
 2 L’OFCOM peut:
@@ -1207,7 +1220,6 @@ b.
 recourir aux données acquises par d’autres autorités et organisations en application du droit fédéral.
 
 3 Les diffuseurs sont tenus de transmettre à l’OFCOM, gratuitement et sous la forme
-
 demandée, les renseignements nécessaires à l’établissement de la statistique sur la
 radiodiffusion.
 
@@ -1255,7 +1267,9 @@ les rendre accessibles sur demande.
 d’identifier une personne physique ou morale, à moins que les données traitées aient
 été rendues publiques par l’OFCOM ou la personne concernée, ou que celle-ci y
 consente.
-3 L’utilisation ou la reproduction de résultats selon l’al. 1 est libre moyennant l’indication de la source. L’OFCOM peut prévoir des exceptions.
+3 L’utilisation ou la reproduction de résultats selon l’al. 1 est libre moyennant l’indi-
+
+cation de la source. L’OFCOM peut prévoir des exceptions.
 
 Section 6
 
@@ -1268,10 +1282,8 @@ Archives de la SSR
 
 1 La SSR assure la conservation durable de ses émissions.
 2 Elle rend ses archives accessibles au public sous une forme appropriée pour un
-
 usage privé ou scientifique, tout en respectant les droits de tiers.
 3 Pour les tâches mentionnées aux al. 1 et 2, la SSR collabore avec des institutions
-
 spécialisées dans le domaine du patrimoine audiovisuel afin de garantir que
 l’archivage et l’accès s’effectueront selon des normes techniquement reconnues.
 4 Les
@@ -1298,8 +1310,8 @@ Archives des autres diffuseurs suisses
 1 L’OFCOM peut soutenir des projets de conservation durable des émissions pro-
 
 duites par d’autres diffuseurs suisses.
-2 Les émissions qui ont été conservées durablement avec le soutien de l’OFCOM
 
+2 Les émissions qui ont été conservées durablement avec le soutien de l’OFCOM
 doivent être rendues accessibles au public sous une forme appropriée pour un usage
 privé ou scientifique, dans le respect des droits de tiers.
 
@@ -1321,10 +1333,8 @@ ou par des tiers grâce à la publicité et au parrainage.
 francs par année civile. Lorsque la redevance est perçue pour une partie de l’année
 seulement, la franchise est réduite pro rata temporis.
 3 La redevance est perçue en fonction des recettes brutes encaissées au cours de
-
 l’année civile précédente.
 4 Au cours des deux premières années d’exploitation, le montant de la redevance se
-
 calcule sur la base des recettes brutes inscrites au budget. Si, après examen des
 recettes effectivement encaissées pendant ces deux années, le montant de la redevance se révèle trop élevé ou trop bas, il est procédé au remboursement ou au recouvrement de la somme due.
 5 Lorsque la concession s’éteint, la redevance due pour l’année où le diffuseur a
@@ -1369,17 +1379,16 @@ Programmes de radio complémentaires sans but lucratif
 
 niveau thématique, culturel et musical des autres programmes de radio concessionnaires qui émettent dans la même zone de desserte. Il doit notamment prendre en
 considération les minorités linguistiques et culturelles vivant dans la zone de desserte.
-2 La
 
-diffusion de publicité n’est pas autorisée dans ce type de programme, à
+2 La diffusion de publicité n’est pas autorisée dans ce type de programme, à
 l’exception de l’autopromotion (y compris les références à des partenariats au sens
 de l’art. 22, al. 6), dans la mesure où celle-ci sert principalement à fidéliser le public.
 La concession peut prévoir la diffusion de publicité pour les diffuseurs qui, dans une
 zone de desserte comprenant moins de 75 000 habitants âgés de 15 ans ou plus,
 contribuent d’une manière significative à former des professionnels qui participent à
 l’élaboration des programmes.
-Art. 3745
 
+Art. 3745
 Art. 3846
 
 Zones de desserte
@@ -1528,12 +1537,14 @@ les critères d’adjudication.
 
 dossier. Si la candidature est incomplète ou si les données fournies sont insuffisantes, l’OFCOM peut, après avoir accordé un délai supplémentaire, renoncer à
 traiter le dossier.
+
 4 L’OFCOM transmet aux milieux intéressés tous les documents importants pour
 
 évaluer la candidature. Le candidat peut faire valoir un intérêt privé prépondérant
 pour demander que certaines informations ne soient pas transmises. Au terme de la
 procédure, celui-ci a la possibilité de prendre position sur les remarques formulées
 par les milieux intéressés.
+
 5 Si des modifications extraordinaires interviennent entre la publication de l’appel
 
 d’offres et l’octroi de la concession, l’autorité concédante peut adapter, suspendre ou
@@ -1566,8 +1577,10 @@ Radio et télévision. O
 3 Les concessions pour les programmes de courte durée sont octroyées sur demande
 
 et sans mise au concours s’il n’y a pas plus de diffuseurs intéressés que de fréquences disponibles.
-4 Ces concessions peuvent notamment être octroyées pour suivre un événement
 
+4 Ces
+
+concessions peuvent notamment être octroyées pour suivre un événement
 majeur qui se déroule dans la zone de desserte, soutenir des activités d’enseignement
 et de formation ou rendre compte d’activités réalisées avec des jeunes.
 
@@ -1582,6 +1595,7 @@ Qualité de diffusion suffisante
 1 Les programmes à accès garanti et les services associés définis à l’art. 46 de la
 
 présente ordonnance doivent être diffusés sans délai, de manière inaltérée et complète.
+
 2 Le DETEC réglemente les exigences techniques nécessaires à une diffusion de
 
 qualité suffisante des programmes à accès garanti et des services associés, qui doivent être diffusés, sur des réseaux hertziens terrestres (art. 55, al. 1, LRTV) et sur
@@ -1608,11 +1622,8 @@ c.
 
 le signal de commande pour les enregistrements analogiques ou numériques;
 
-d.50
-
-des services destinés aux personnes atteintes de déficiences sensorielles au
+d.50 des services destinés aux personnes atteintes de déficiences sensorielles au
 sens des art. 7, al. 3 et 4, et 24, al. 3, LRTV;
-
 e.
 
 pour la radio, des informations complémentaires associées au programme;
@@ -1665,6 +1676,7 @@ diffusion de programmes de radio et de télévision, ainsi que sur l’octroi de
 2 La Commission fédérale de la communication et les milieux intéressés sont consul-
 
 tés avant que des lignes directrices soient édictées.
+
 3 Les concessions de radiocommunication pour l’utilisation des fréquences évoquées
 
 à l’al. 1 ne peuvent être mises au concours ou octroyées que lorsque le DETEC a
@@ -1741,6 +1753,7 @@ Art. 49
 
 reçoivent une contribution selon l’art. 57, al. 1, LRTV, lorsque leurs coûts d’exploitation annuels pour la diffusion du programme et le transport du signal vers l’émetteur,
 calculés au prorata des personnes desservies, sont particulièrement élevés.
+
 2 Le DETEC détermine la dépense minimale par personne desservie donnant droit à
 
 une contribution ainsi que les prestations imputables en tant que coûts.
@@ -1750,6 +1763,7 @@ proportionnellement aux dépenses consenties par personne desservie. Le calcul s
 base sur les coûts d’exploitation liés à la diffusion et au transport du signal pour
 l’année précédente.52
 3bis Une contribution ne doit toutefois pas excéder un quart des coûts d’exploitation.
+
 Si, en raison de cette restriction, le crédit n’est pas distribué dans son intégralité, la
 somme restante est répartie selon le principe de l’al. 3 entre les ayants droit dont le
 quart des coûts d’exploitation n’est pas encore couvert par la contribution allouée.53
@@ -1806,13 +1820,10 @@ Types de contributions et calcul
 1 Les contributions pour l’introduction de nouvelles technologies de diffusion ne
 
 sont versées que sur demande.
+
 2 Elles sont versées uniquement à des diffuseurs suisses.
-3 Les contributions se montent au maximum à 80 % des coûts de diffusion du pro-
-
-gramme. Ne sont retenus que les coûts de diffusion adéquats par rapport à l’utilité.
-4 Si les moyens dont dispose l’OFCOM ne suffisent pas à satisfaire toutes les de-
-
-mandes qui remplissent les conditions, les contributions sont toutes réduites de
+3 Les contributions se montent au maximum à 80 % des coûts de diffusion du programme. Ne sont retenus que les coûts de diffusion adéquats par rapport à l’utilité.
+4 Si les moyens dont dispose l’OFCOM ne suffisent pas à satisfaire toutes les demandes qui remplissent les conditions, les contributions sont toutes réduites de
 manière proportionnelle l’année concernée. Le DETEC peut fixer un ordre de priorité.
 5 La loi du 5 octobre 1990 sur les subventions56 est applicable.
 
@@ -1828,6 +1839,7 @@ Programmes de diffuseurs étrangers
 1 Peuvent être considérés comme des programmes étrangers devant être diffusés sur
 
 des lignes au sens de l’art. 59, al. 2, LRTV, les programmes diffusés dans une
+
 54
 55
 56
@@ -1900,8 +1912,8 @@ Fournisseurs de services de télécommunication astreints
 1 Sont astreints à la diffusion tous les fournisseurs de services de télécommunication
 
 qui diffusent des programmes dans 100 ménages au moins.
-1bis Le DETEC peut lever l’obligation de diffuser des programmes de télévision en
 
+1bis Le DETEC peut lever l’obligation de diffuser des programmes de télévision en
 mode analogique selon les art. 59 et 60 LRTV pour autant que ces programmes
 soient diffusés en mode numérique et reçus en mode numérique par une large majorité du public. Il peut le faire pour tous les programmes ou pour certains programmes
 seulement, dans tout le pays ou dans certaines régions seulement.58
@@ -1946,7 +1958,6 @@ conçus pour le conditionnement des programmes ou à des interfaces ouvertes, le
 département peut déclarer ces normes obligatoires à condition que cette mesure soit
 nécessaire pour garantir la diversité des opinions.
 3 Le fournisseur de services de télécommunication permet au diffuseur de gérer ses
-
 relations avec la clientèle. Les fournisseurs et les diffuseurs règlent par contrat la
 mise en œuvre technique et commerciale de cette gestion. Le DETEC peut édicter
 des prescriptions techniques et administratives.
@@ -2012,7 +2023,6 @@ de perception prélève la redevance des ménages pour une période
 d’assujettissement d’une durée d’une année. Il fixe le début de la période d’assujettissement de manière échelonnée.
 
 2 Toute personne assujettie peut demander, pour le ménage auquel elle appartient,
-
 une facturation trimestrielle.
 3 L’organe de perception émet la facture le premier mois de la période de factura-
 
@@ -2029,13 +2039,13 @@ Exigibilité, recouvrement, remboursement et prescription
 1 La redevance est exigible 60 jours après l’émission d’une facture annuelle et
 
 30 jours après l’émission d’une facture trimestrielle.
-2 Lorsque l’organe de perception n’a pas facturé la redevance, ou qu’il apparaît que
 
+2 Lorsque l’organe de perception n’a pas facturé la redevance, ou qu’il apparaît que
 la facture n’est pas correcte, il procède au recouvrement ou au remboursement du
 montant en question.
 3 Le délai de prescription pour la redevance court à compter de l’exigibilité de la
-
 redevance et est de cinq ans.
+
 Art. 60
 
 Indemnités pour la facturation trimestrielle, les rappels et
@@ -2051,8 +2061,6 @@ a.
 pour chaque facture trimestrielle, un supplément pour la facturation
 sur papier
 
-2.–
-
 b.
 
 pour un rappel
@@ -2065,9 +2073,11 @@ pour une poursuite intentée à juste titre
 
 20.–
 
-2 L’organe de perception informe les ménages sur chaque facture de la perception de
+2.–
 
+2 L’organe de perception informe les ménages sur chaque facture de la perception de
 ces indemnités.
+
 Art. 61
 
 Exonération de l’assujettissement à la redevance
@@ -2090,6 +2100,7 @@ Télécommunications
 
 perception que la condition d’exonération du ménage selon l’art. 69b, al. 1, let. a,
 LRTV n’est plus remplie.
+
 3 Sont exonérés du paiement de la redevance:
 
 a.
@@ -2127,9 +2138,11 @@ Contrat avec l’organe de perception
 1 La délégation de la perception de la redevance des ménages à un organe extérieur à
 
 l’administration fédérale relève de la compétence du DETEC.
+
 2 Si un tel organe est mis en place, il porte la désignation officielle «Organe suisse
 
 de perception de la redevance de radio-télévision».
+
 3 Le DETEC et l’organe de perception règlent par contrat les modalités du mandat
 
 de prestations et la rémunération de l’organe de perception.
@@ -2159,6 +2172,7 @@ Radio et télévision. O
 3 Il établit un rapport de gestion conformément à l’art 958, al. 2, CO. Les exigences
 
 supplémentaires fixées à l’art. 961 CO sont applicables.
+
 4 L’art. 961d, al. 1, CO, ne s’applique pas à l’organe de perception.
 
 Art. 64
@@ -2167,10 +2181,10 @@ Rapports et surveillance
 (art. 69d, al. 2, LRTV)
 
 1 Dans les 30 jours suivant la fin du premier, du deuxième et du troisième trimestre,
-
 l’organe de perception présente à l’OFCOM un rapport intermédiaire, et, dans les
 30 jours suivant la fin du quatrième trimestre, un rapport d’activité contenant au
 moins les informations suivantes:
+
 a.
 
 le nombre de ménages privés et et de ménages collectifs assujettis;
@@ -2197,7 +2211,6 @@ le nombre de personnes employées par l’organe de perception.
 révision détaillé de l’organe de révision (art. 728b, al. 1, CO66) ainsi que le décompte de l’encaissement de la redevance au plus tard fin avril de l’année suivante.
 3 L’OFCOM approuve le décompte annuel de l’encaissement de la redevance.
 4 L’organe de perception permet à l’OFCOM de consulter gratuitement tous les
-
 documents dont l’office a besoin pour exercer sa surveillance. Il s’agit en particulier
 des documents relatifs à la tenue et à la présentation des comptes conformément à
 l’art. 63.
@@ -2252,10 +2265,12 @@ d’autres données selon l’art. 7 LHR, nécessaires à l’identification des
 forme informatique et de communication de la Confédération. L’OFCOM fixe dans
 une directive les caractères spécifiques des données sur la base du catalogue officiel
 (art. 4, al. 4, LHR) et détermine les normes applicables à la transmission des données et à la correction des données lacunaires.
+
 3 Chaque canton veille à ce que les données sur les ménages de toutes les personnes
 
 enregistrées sur son territoire soient transmises à l’organe de perception de manière
 centralisée ou par le biais des communes.
+
 4 Les données doivent être transmises à l’organe de perception mensuellement dans
 
 les trois premiers jours ouvrables du mois. Chaque transmission contient les données
@@ -2311,23 +2326,20 @@ RS 831.10
 Radio et télévision. O
 
 Chapitre 2
-
-Redevance des entreprises
-
 Art. 67b70
 
+Redevance des entreprises
 Montant de la redevance
 (art. 68a, al. 1, et 70 LRTV)
 
 1 Le chiffre d’affaires annuel minimum pour l’assujettissement d’une entreprise à la
-
 redevance s’élève à 500 000 francs.
 2 La redevance annuelle d’une entreprise s’élève par tranche de chiffre d’affaires à:
 chiffre d’affaires en francs
 
-redevance en francs
-
 a.
+
+redevance en francs
 
 Tranche 1
 
@@ -2336,6 +2348,8 @@ de
 500 000 à
 
 999 999
+
+365
 
 b.
 
@@ -2389,8 +2403,6 @@ Tranche 6
 
 Art. 67c
 
-365
-
 Groupes d’assujettissement
 (art. 70 LRTV)
 
@@ -2401,12 +2413,15 @@ doit comprendre au minimum 30 entreprises.
 2 L’établissement du chiffre d’affaires total d’un groupe d’assujettissement se fait en
 
 additionnant tous les chiffres d’affaires des membres du groupe.
+
 3 Le groupe d’assujettissement est soumis à la redevance à la place de ses membres.
 
 La responsabilité solidaire des membres du groupe est régie par les art. 15, al. 1,
 let. c, de la loi du 12 juin 2009 sur la TVA (LTVA)71 et 22 de l’ordonnance du
 27 novembre 2009 régissant la taxe sur la valeur ajoutée (OTVA)72.
-4 La constitution, les modifications dans la composition, la dissolution et la représentation des groupes d’assujettissement se fondent par analogie sur l’art. 13 LTVA
+4 La constitution, les modifications dans la composition, la dissolution et la représen-
+
+tation des groupes d’assujettissement se fondent par analogie sur l’art. 13 LTVA
 ainsi que sur les art. 15 à 20, al. 1 et 2, OTVA. Les demandes de constitution d’un
 groupe ou d’adhésion à un groupe ainsi que les annonces de démission ou de dissolution d’un groupe doivent être communiquées par écrit à l’Administration fédérale
 des contributions (AFC) au plus tard 15 jours après le début d’une année civile. Les
@@ -2428,9 +2443,9 @@ RS 641.201
 Télécommunications
 
 5 La participation à un groupe d’assujettissement présuppose que l’entreprise délie
+
 par écrit l’AFC du secret fiscal par rapport à la représentation du groupe, dans la
 mesure où cela est utile pour la perception et l’encaissement de la redevance.
-
 Art. 67d
 
 Regroupements des services autonomes de collectivités publiques
@@ -2439,9 +2454,11 @@ Regroupements des services autonomes de collectivités publiques
 1 Le regroupement des services autonomes d’une collectivité publique assujettis à la
 
 TVA est aussi considéré comme une entreprise au sens de l’art. 70, al. 2, LRTV.
+
 2 Les regroupements sont régis par l’art. 12, al. 1 et 2, LTVA73 ainsi que par
 
 l’art. 12, al. 1, OTVA74. L’art. 67c, al. 2, 4 et 5, est applicable par analogie.
+
 3 Le paiement de la redevance incombe à la collectivité publique dont relèvent les
 
 services concernés.
@@ -2454,6 +2471,7 @@ Facturation
 
 assujetties à la redevance, la première fois en février et la dernière fois en octobre
 d’une année.
+
 2 Dès que l’AFC dispose de toutes les informations lui permettant de classer une
 
 entreprise dans une catégorie tarifaire, elle facture à l’entreprise par voie électronique le montant entier de la redevance lors de la prochaine série d’envoi de factures.
@@ -2612,9 +2630,11 @@ Droit à l’extrait lors d’événements publics
 
 tion de trois minutes au maximum. La durée de l’extrait doit être adaptée à l’événement.
 2 Si un événement public composé de plusieurs parties dure un jour au maximum, le
+
 droit à l’extrait ne concerne pas toutes les parties de l’événement, mais uniquement
 l’ensemble. Lorsqu’un événement public dépasse 24 heures, le droit s’étend à un
 extrait par jour.
+
 3 L’extrait doit être diffusé après la fin de l’événement public ou de la partie auto-
 
 nome de celui-ci.
@@ -2657,9 +2677,7 @@ Radio et télévision. O
 
 unit l’événement à leur zone de desserte, ont un intérêt particulier à couvrir
 l’événement.
-4 En cas de refus, le diffuseur tiers peut demander à l’OFCOM de prendre des me-
-
-sures selon l’art. 72, al. 4, LRTV. Cette requête doit être déposée immédiatement
+4 En cas de refus, le diffuseur tiers peut demander à l’OFCOM de prendre des mesures selon l’art. 72, al. 4, LRTV. Cette requête doit être déposée immédiatement
 après le refus de l’accès.
 5 L’accès direct de diffuseurs tiers doit s’effectuer de manière à ne pas nuire au bon
 
@@ -2670,7 +2688,9 @@ Art. 70
 Mise à disposition du signal pour les extraits
 (art. 72, al. 3, let. b, LRTV)
 
-1 L’organisateur d’un événement public et le diffuseur titulaire des droits de diffusion primaire ou de droits d’exclusivité mettent immédiatement le signal à la disposition des diffuseurs tiers qui en font la demande pour produire un extrait. La demande doit être soumise au plus tard 48 heures avant l’événement.
+1 L’organisateur d’un événement public et le diffuseur titulaire des droits de diffu-
+
+sion primaire ou de droits d’exclusivité mettent immédiatement le signal à la disposition des diffuseurs tiers qui en font la demande pour produire un extrait. La demande doit être soumise au plus tard 48 heures avant l’événement.
 2 Les frais occasionnés pour l’accès au signal sont à la charge du diffuseur tiers. Ils
 
 comprennent les dépenses relatives à la technique et au personnel, ainsi qu’un dédommagement pour les frais supplémentaires découlant du droit à l’extrait.
@@ -2687,6 +2707,7 @@ lorsque, dans chaque région linguistique, au moins 80 % des ménages sont en me
 être accessibles au public en direct, que ce soit dans leur entier ou en partie. La
 transmission complète ou partielle en différé d’un événement suffit si elle sert
 l’intérêt du public.
+
 3 Si un diffuseur titulaire d’un contrat d’exclusivité pour la diffusion d’un événement
 
 ne peut garantir le libre accès, il doit mettre le signal de transmission à la disposition
@@ -2725,6 +2746,7 @@ de la télévision.
 résultats fournissent des indications sur l’évolution de la radio et de la télévision
 dans le domaine des programmes, de la société, de l’économie et de la technique, et
 permettent à l’administration et à la branche de réagir aux développements observés.
+
 3 L’OFCOM statue sur l’octroi de contributions aux projets de recherche. Les sub-
 
 ventions sont en règle générale attribuées sur la base d’un appel d’offres public.
@@ -2744,7 +2766,6 @@ qu’elle contrôle doivent remettre au DETEC jusqu’à la fin du mois d’avri
 l’année suivante un rapport annuel ainsi que les comptes annuels. Le règlement de la
 fondation en fixe le contenu et la présentation. La fondation et les entreprises qu’elle
 contrôle sont soumises à l’obligation de renseigner selon l’art. 17, al. 1, LRTV.
-
 2 Les principaux résultats que la fondation doit publier une fois par an, conformé-
 
 ment à l’art. 79, al. 1, LRTV, portent au moins:
@@ -2805,9 +2826,11 @@ Frais de procédure facturés par l’organe de médiation
 1 Les organes de médiation sont financés par la facturation visée à l’art. 93, al. 5,
 
 LRTV.
+
 2 Ils facturent les frais de procédure aux diffuseurs concernés en fonction du temps
 
 consacré.
+
 3 Le tarif à l’heure est de 230 francs.76
 
 Titre 7
@@ -2822,6 +2845,7 @@ Principe
 1 Les émoluments perçus selon l’art. 100 LRTV sont calculés en fonction du temps
 
 consacré.
+
 2 Le tarif à l’heure est de 210 francs.77
 
 76
@@ -2839,7 +2863,6 @@ Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er
 Télécommunications
 
 3 Un émolument est perçu pour la détermination de la redevance de concession
-
 lorsque le comportement du diffuseur génère une charge extraordinaire.
 4 L’OFCOM perçoit un émolument pour la saisie des données d’un diffuseur soumis
 
@@ -2931,6 +2954,7 @@ Montant à disposition
 1 Pour les affectations selon l’art. 109a, al. 1 et 2, LRTV, un montant de 45 millions
 
 de francs est à disposition.
+
 2 L’OFCOM fixe les montants à disposition pour les différentes affectations prévues
 
 aux art. 84 et 85.
@@ -2975,6 +2999,7 @@ les offres de formation et de perfectionnement dans le domaine des compétences 
 des capacités journalistiques, de la gestion de la rédaction et de l’assurance qualité
 ainsi que dans le domaine technique et financier, dans la mesure où la formation
 proposée contribue à l’exécution du mandat de prestations.
+
 2 Sont notamment soutenus:
 
 a.
@@ -3004,8 +3029,8 @@ l’organisation de séminaires de perfectionnement s’adressant aux collaborat
 lieu dans le domaine des nouveaux médias.
 
 3 Sont notamment imputables, pour autant qu’ils ne soient pas déjà financés par
-
 d’autres contributions publiques:
+
 a.
 
 les coûts des offres mentionnées à l’al. 2, let. a;
@@ -3105,6 +3130,7 @@ Télécommunications
 3 La nouvelle redevance de radio-télévision est perçue dès le changement de sys-
 
 tème.
+
 Art. 87
 
 Dernière facturation de la redevance de réception sur la base
@@ -3140,9 +3166,11 @@ Première facturation de la redevance des ménages
 
 ménages est mise en place conformément à l’art. 58, al. 1. L’organe de perception
 définit des périodes d’assujettissement plus courtes de un à onze mois.
+
 2 Toutes les factures visées à l’al. 1 sont émises le premier mois de la période
 
 d’assujettissement et payables dans les 30 jours.
+
 3 Une partie des ménages reçoit déjà une facture sur douze mois. L’échéance est
 
 régie par l’art. 59, al. 1.
@@ -3157,7 +3185,6 @@ l’organe de perception conformément à l’art. 67 au plus tard 18 mois aprè
 en vigueur de la présente disposition. La première transmission doit comprendre les
 données complètes relatives à chaque caractère.
 2 L’organe de perception confirme aux autorités chargées de fournir les données que
-
 celles-ci ont été transmises conformément aux prescriptions légales et de manière
 techniquement correcte, ou signale les éventuels manquements.
 3 La contribution visée à l’art. 69g, al. 4, LRTV est versée une seule fois et se monte
@@ -3248,6 +3275,7 @@ Abandon du système de la redevance de réception
 (art. 109b LRTV)
 
 1 Dès le changement de système, les art. 68 à 70 et 101, al. 1, LRTV 200693 ainsi
+
 que les anciens art. 57 à 6794 de la présente ordonnance continuent à s’appliquer aux
 
 91
@@ -3281,15 +3309,18 @@ perception de la redevance de réception. Par dérogation à l’art. 69, al. 5,
 2006, les voies de droit sont régies par les dispositions générales de la procédure
 fédérale, dès lors que l’OFCOM édicte des décisions.
 5 Après la cessation des activités de l’actuel organe de perception, le nouvel organe
+
 de perception reprend les actes de défaut de biens pour les redevances de réception
 impayées.
 6 Le délai de prescription des redevances de réception continue à être régi par
 
 l’ancien art. 61, al. 395.
+
 7 Les coûts de l’organe externe et de l’OFCOM pour les tâches visées aux al. 2 et 4
 
 sont couverts par le produit de la redevance de réception. Si ce montant n’y suffit
 pas, les coûts sont couverts par le produit de la redevance de radio-télévision.
+
 8 Si
 
 le produit de la redevance de réception est supérieur aux versements de
@@ -3333,8 +3364,8 @@ Radio et télévision. O
 2 Toute personne dont le nom apparaît sur la facture de la redevance peut déposer
 
 une demande. Celle-ci vaut pour tous les membres du ménage concerné.
-3 L’organe de perception met un formulaire à disposition. La demande ne peut être
 
+3 L’organe de perception met un formulaire à disposition. La demande ne peut être
 faite qu’au moyen de ce formulaire. L’OFCOM établit le contenu du formulaire.
 4 Si la demande est adressée dans les 30 jours à compter de la date d’émission de la
 
@@ -3370,38 +3401,53 @@ Annonce d’un moyen de réception
 1 Tout moyen de réception selon l’art. 109c, al. 4, LRTV, doit être annoncé par écrit
 
 à l’organe de perception.
+
 2 Chaque membre majeur d’un ménage privé est responsable de l’annonce.
 3 L’obligation de payer la redevance prend naissance le premier jour du mois qui suit
 
 le début de la mise en place ou de l’exploitation de l’appareil de réception.
 4 L’organe de perception informe l’OFCOM au sujet des ménages nouvellement
-
 assujettis et de leurs membres.
 
 47
 
 784.401
 
-Chapitre 3
-
 Télécommunications
+
+Chapitre 2a96
+Disposition transitoire concernant la modification du 25 octobre 2017
+(art. 45, al. 1bis, LRTV)
+
+Art. 96a
+1 Pour autant que les conditions énoncées à l’art. 44 LRTV soient remplies, les
+concessions actuelles qui sont assorties d’un mandat de prestations (art. 38 et 43
+LRTV) peuvent être prolongées jusqu’au 31 décembre 2024, sur demande du diffuseur.
+2 A la date d’échéance de la concession, le DETEC peut modifier les concessions ou
+refuser la prolongation sans indemnisation, pour autant qu’un changement des
+conditions de fait ou de droit l’exige.
+
+Chapitre 3
 
 Entrée en vigueur
 (art. 114, al. 2, LRTV)
 
-Art. 9796
+Art. 9797
 La présente ordonnance entre en vigueur le 1er avril 2007.
 
 96
+97
 
 48
 
+Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er déc. 2017
+(RO 2017 5931).
 Anciennement art. 83.
 
 Radio et télévision. O
 
 784.401
-Annexe 197
+Annexe 198
 (art. 38, let. a)
 
 Diffuseurs de programmes radiophoniques chargés d’un mandat
@@ -3459,14 +3505,14 @@ dispositions suisses en la matière. Pour la coordination des fréquences, l’O
 considère les art. 4 et 5 de la Convention de Genève 84 comme déterminants.
 2 Pour l’exploitation d’installations d’émetteurs OUC, l’OFCOM tolère une excur-
 
-sion maximale de fréquences de +/– 75 kHz avec une part maximale d’erreur de
-10 % dans la plage comprise entre +/– 75 kHz et +/– 85 kHz, et une puissance de
-modulation (puissance du signal multiplex) de + 3 dBr au maximum. Il fixe les
-97
+sion maximale de fréquences de +/–75 kHz avec une part maximale d’erreur de
+10 % dans la plage comprise entre +/–75 kHz et +/–85 kHz, et une puissance de
+modulation (puissance du signal multiplex) de +3 dBr au maximum. Pour mesurer
+98
 
 Introduite par le ch. II al. 1 de l’O du 4 juil. 2007 (RO 2007 3555, 2008 2419). Mise à
-jour selon le ch. II des O du 5 nov. 2014 (RO 2014 3849) et du 25 mai 2016, en vigueur
-depuis le 1er juil. 2016 (RO 2016 2151)..
+jour selon le ch. II des O du 5 nov. 2014 (RO 2014 3849), du 25 mai 2016
+(RO 2016 2151) et du 25 oct. 2017, en vigueur depuis le 1er déc. 2017 (RO 2017 5931).
 
 49
 
@@ -3474,11 +3520,20 @@ depuis le 1er juil. 2016 (RO 2016 2151)..
 
 Télécommunications
 
-modalités de la méthode de mesure dans une directive et vérifie que les diffuseurs
-respectent ces valeurs limites.
+ces paramètres, il convient d’appliquer la recommandation UIT-R SM.1268-399 de
+l’Union internationale des télécommunications.
+2bis La mesure s’effectue pendant un laps de temps d’au moins 20 minutes, la prise
+
+en compte des crêtes étant réalisée dans des créneaux de 10 secondes. Pour la répartition cumulative, la méthode de mesure 1E-5 doit être appliquée.
+
+2ter La puissance du signal multiplex est mesurée pendant un laps de temps d’au
+moins 20 minutes. La valeur maximale est calculée chaque seconde dans un créneau
+glissant d’une durée de 60 secondes. La mesure s’effectue pendant la diffusion de
+contenus de programme.
 3 La qualité de la réception est mesurée au moyen du système AO (enregistrement
 
 automatique de l’analyse objective). Les mesures AO sont effectuées pour la réception mobile. Elles valent également pour la réception fixe et portable.
+
 4 L’OFCOM définit les paramètres techniques du système AO et fixe la portée des
 
 mesures. Il détermine cinq niveaux de qualité de réception: très bonne, bonne, suffisante, mauvaise et très mauvaise.
@@ -3497,6 +3552,7 @@ régionales dans toute localité de plus de 200 habitants.
 2 Selon les possibilités techniques, la SSR garantit la diffusion de sa quatrième
 
 chaîne en rhéto-romanche dans le canton des Grisons, jusqu’à desservir toute localité de plus de 200 habitants.
+
 3 La SSR garantit dans les régions linguistiques en règle générale une qualité bonne
 
 ou suffisante pour la réception fixe, portable et mobile des programmes linguistiques
@@ -3513,6 +3569,17 @@ pour la réception fixe, portable et mobile. Dans l’ensemble de la zone de des
 locale ou régionale, ils émettent sur l’étendue la plus vaste possible moyennant une
 qualité de diffusion et de réception suffisante.
 
+99
+
+50
+
+Le texte de cette recommandation peut être consulté en français ou en anglais à l’adresse
+www.itu.int.
+
+784.401
+
+Radio et télévision. O
+
 3.3
 
 Abandon des fréquences OUC
@@ -3521,21 +3588,18 @@ Abandon des fréquences OUC
 
 couvrir sa zone de desserte au moyen de fréquences OUC dans la mesure où il
 couvre la zone concernée par voie hertzienne terrestre en DAB+.
+
 2 Lorsqu’un diffuseur renonce à utiliser des fréquences OUC, celles-ci ne sont plus
 
 allouées à la diffusion de programmes radiophoniques.
 
 4
 
-Zones de desserte pour la diffusion dans la bande OUC
+Zones de desserte pour la diffusion hertzienne terrestre
 
-Les concessions sont octroyées pour la diffusion dans la bande OUC à des diffuseurs
-de programmes radiophoniques bénéficiant d’un mandat de prestations dans les
-zones de desserte suivantes:
-50
-
-Radio et télévision. O
-
+Les concessions sont octroyées pour la diffusion hertzienne terrestre à des diffuseurs
+de programmes radiophoniques bénéficiant d’un mandat de prestations et d’une
+quote-part de la redevance dans les zones de desserte suivantes:
 1.
 
 Zone Genève
@@ -3543,8 +3607,6 @@ Diffuseurs:
 Concession:
 Zone de desserte:
 Zone centrale:
-
-784.401
 
 1 programme radiophonique complémentaire sans but
 lucratif
@@ -3580,17 +3642,6 @@ Zone Bas-Valais
 Diffuseurs:
 Concession:
 Zone de desserte:
-Zone centrale:
-
-5.
-
-Zone Haut-Valais
-Diffuseurs:
-Concession:
-Zone de desserte:
-Zone centrale:
-
-6.
 
 1
 Avec mandat de prestations et quote-part de la redevance
@@ -3602,6 +3653,22 @@ St-Maurice; autoroute A9 St-Maurice – Vevey
 Avec mandat de prestations et quote-part de la redevance
 Bas-Valais entre Sierre et St-Maurice; autoroute A9
 Visp – Aigle
+
+51
+
+784.401
+Zone centrale:
+
+5.
+
+Zone Haut-Valais
+Diffuseurs:
+Concession:
+Zone de desserte:
+Zone centrale:
+
+Télécommunications
+
 Commune de Martigny; agglomérations de Sion et de
 Sierre; communes d’Orsières et de Verbier; autoroute A9
 Sion – Evionnaz
@@ -3612,44 +3679,36 @@ Sion
 Vallée du Rhône de Fiesch à Salgesch; communes de
 Stalden, de Zermatt, de Saas-Fee et de Loèche-les-Bains
 
+6.
+
 Zone Arc Jurassien
 Diffuseurs:
 2
 Concession 1:
 Avec mandat de prestations et quote-part de la redevance.
-
-51
-
-784.401
 Obligation:
-
-Concession 2:
-Zone de desserte:
-
-Zone centrale 1:
-
-Zone centrale 2:
-Zone centrale 3:
-
-Télécommunications
-
 Conformément à sa concession, le diffuseur est tenu de
 fournir quotidiennement dans chacune des trois zones, à
 savoir le canton de Neuchâtel, le canton du Jura et les
 districts francophones du canton de Berne, des prestations qui correspondent aux particularités politiques,
 économiques et culturelles de ces régions.
+Concession 2:
 Avec mandat de prestations
+Zone de desserte:
 Cantons de Neuchâtel et du Jura; districts de La Neuveville, de Courtelary, de Moutier et de Bienne (BE);
 agglomération d’Yverdon-les-Bains; communes autour
 du lac de Neuchâtel, communes situées sur la rive
 gauche du lac de Bienne, entre Bienne et La Neuveville
+Zone centrale 1:
 Agglomération de Neuchâtel; communes du Locle et de
 La Chaux-de-Fonds; Val-de-Travers, Val-de-Ruz; axes
 La Chaux-de-Fonds – St-Imier et La Chaux-de-Fonds –
 Les Bois
+Zone centrale 2:
 Communes de Porrentruy et de Delémont; autoroute A16
 dans le canton de Jura; axes Delémont –
 La Chaux-de-Fonds et Delémont – Moutier
+Zone centrale 3:
 Communes de St-Imier, de Tramelan, de Tavannes et de
 Moutier; autoroute A16 Moutier – Péry-Reuchenette;
 axes Sonceboz – La Chaux-de-Fonds et Moutier –
@@ -3667,7 +3726,14 @@ Districts de La Broye, de La Sarine, de La Glâne, de
 La Veveyse, de La Gruyère (FR), de Payerne et
 d’Avenches (VD); agglomération de Fribourg; district du
 Lac à l’ouest de la ligne Muntelier – Barberêche
+
+52
+
+Radio et télévision. O
+
 Zone centrale:
+
+784.401
 Agglomération de Fribourg, autoroute A12 Düdingen –
 Châtel-St-Denis
 
@@ -3691,15 +3757,6 @@ Chiètres; autoroute A1 Morat – Berne-Brünnen, autoroute A12 Fribourg – Th�
 Zone Bienne
 Diffuseurs:
 Concession:
-
-52
-
-1 (deux programmes parallèles en langue allemande et
-en langue française)
-Avec mandat de prestations et quote-part de la redevance
-
-Radio et télévision. O
-
 Zone de desserte:
 
 Zone centrale:
@@ -3712,7 +3769,9 @@ Zone de desserte:
 
 Zone centrale:
 
-784.401
+1 (deux programmes parallèles en langue allemande et
+en langue française)
+Avec mandat de prestations et quote-part de la redevance
 Agglomérations de Bienne et de Granges; districts de
 Nidau, de Büren, d’Aarberg (sans la commune de
 Meikirch), de La Neuveville et de Cerlier; communes de
@@ -3750,27 +3809,6 @@ Diffuseurs:
 1
 Concession:
 Avec mandat de prestations et quote-part de la redevance
-Zone de desserte:
-Districts de Thoune, de Niedersimmental,
-d’Obersimmental, de Saanen, de Frutigen, d’Interlaken
-et d’Oberhasli; autoroute A6 Thoune – Berne-Ostring;
-Gürbetal jusqu’à Belp
-Zone centrale:
-Agglomérations de Thoune et d’Interlaken, communes
-autour des lacs de Thoune et de Brienz, communes de
-Saanen, de Gstaad, de Schönried, de Zweisimmen, de
-Lenk, d’Adelboden, de Frutigen, de Kandersteg, de
-Lauterbrunnen, de Wengen, de Mürren, de Grindelwald
-et de Meiringen
-
-13.
-
-Zone Emmental
-Diffuseurs:
-Concession:
-
-1
-Avec mandat de prestations et quote-part de la redevance
 
 53
 
@@ -3779,8 +3817,29 @@ Zone de desserte:
 
 Zone centrale:
 
+13.
+
+Zone Emmental
+Diffuseurs:
+Concession:
+Zone de desserte:
+
+Zone centrale:
+
 Télécommunications
 
+Districts de Thoune, de Niedersimmental,
+d’Obersimmental, de Saanen, de Frutigen, d’Interlaken
+et d’Oberhasli; autoroute A6 Thoune – Berne-Ostring;
+Gürbetal jusqu’à Belp
+Agglomérations de Thoune et d’Interlaken, communes
+autour des lacs de Thoune et de Brienz, communes de
+Saanen, de Gstaad, de Schönried, de Zweisimmen, de
+Lenk, d’Adelboden, de Frutigen, de Kandersteg, de
+Lauterbrunnen, de Wengen, de Mürren, de Grindelwald
+et de Meiringen
+1
+Avec mandat de prestations et quote-part de la redevance
 Districts de Fraubrunnen, de Berthoud, de Trachselwald,
 de Konolfingen, de Signau et d’Entlebuch; districts de
 Wangen et d’Aarwangen au sud de la route cantonale
@@ -3816,9 +3875,6 @@ Zone Argovie
 Diffuseurs:
 Concession:
 Zone de desserte:
-Zone centrale:
-
-16.
 
 54
 
@@ -3827,6 +3883,13 @@ Avec mandat de prestations
 Canton d’Argovie; districts de Gösgen, d’Olten (SO) et
 de Dietikon (ZH); région Zurich-Höngg/-Altstetten; axe
 Sursee – Zofingue
+
+Radio et télévision. O
+
+784.401
+
+Zone centrale:
+
 Agglomérations d’Aarau, de Lenzburg, de Wohlen et de
 Baden-Brugg, agglomération d’Olten-Zofingue sans les
 communes à l’ouest de la ligne Trimbach – Rothrist;
@@ -3834,18 +3897,23 @@ communes dans la vallée de la Limmat, de Neuenhof à
 Spreitenbach; autoroute A3 de l’intersection Birrfeld à
 Stein AG
 
+16.
+
 Zone Argovie centrale
 Diffuseurs:
 1 (programme radiophonique complémentaire sans but
 lucratif)
 Concession:
 Avec mandat de prestations et quote-part de la redevance
-
-Radio et télévision. O
-
 Zone de desserte:
-
+Agglomérations d’Aarau, de Lenzburg et de Baden-Brugg; agglomération d’Olten-Zofingue sans les
+communes à l’ouest de la ligne Trimbach – Rothrist;
+autoroute A1 Aarburg – Wettingen/Baden; axe Lenzburg
+– Wohlen
 Zone centrale:
+Agglomérations d’Aarau, de Lenzburg et de Baden-Brugg; agglomération d’Olten-Zofingue sans les
+communes à l’ouest de la ligne Trimbach – Rothrist;
+autoroute A1 de Aarburg à Wettingen/Baden
 
 17.
 
@@ -3863,15 +3931,8 @@ Concession:
 Zone de desserte
 
 Zone centrale:
+19.
 
-784.401
-Agglomérations d’Aarau, de Lenzburg et de Baden-Brugg; agglomération d’Olten-Zofingue sans les
-communes à l’ouest de la ligne Trimbach – Rothrist;
-autoroute A1 Aarburg – Wettingen/Baden; axe Lenzburg
-– Wohlen
-Agglomérations d’Aarau, de Lenzburg et de Baden-Brugg; agglomération d’Olten-Zofingue sans les
-communes à l’ouest de la ligne Trimbach – Rothrist;
-autoroute A1 de Aarburg à Wettingen/Baden
 2
 Avec mandat de prestations
 Cantons de Bâle-Ville et de Bâle-Campagne; districts de
@@ -3890,39 +3951,38 @@ de Belchen
 Agglomération de Bâle, au sud jusqu’à Aesch, au sud-est
 jusqu’à Liestal, à l’est jusqu’à Kaiseraugst
 
-19.
-
 Zone Suisse centrale ouest
 Diffuseurs:
 1
 Concession:
 Avec mandat de prestations
+
+55
+
+784.401
 Zone de desserte:
-Cantons de Lucerne, d’Obwald, de Nidwald et de Zoug;
-agglomération de Schwyz; districts de Küssnacht a. R. et
-de Gersau (SZ); communes d’Arth, de Lauerz et de
-Steinerberg; autoroute A2 Beckenried – Altdorf, axe
-Brunnen – Altdorf
+
 Zone centrale:
-Agglomérations de Lucerne et de Schwyz; canton de
-Zoug; autoroute A2 Dagmersellen – Altdorf; axes Brunnen – Altdorf, Hergiswil – Col du Brünig, Stans – Sarnen, Stans – Engelberg
 
 20.
 
 Zone Lucerne
 Diffuseurs:
-
-1 (programme radiophonique complémentaire sans but
-lucratif)
-55
-
-784.401
 Concession:
 Zone de desserte:
 Zone centrale:
 
 Télécommunications
 
+Cantons de Lucerne, d’Obwald, de Nidwald et de Zoug;
+agglomération de Schwyz; districts de Küssnacht a. R. et
+de Gersau (SZ); communes d’Arth, de Lauerz et de
+Steinerberg; autoroute A2 Beckenried – Altdorf, axe
+Brunnen – Altdorf
+Agglomérations de Lucerne et de Schwyz; canton de
+Zoug; autoroute A2 Dagmersellen – Altdorf; axes Brunnen – Altdorf, Hergiswil – Col du Brünig, Stans – Sarnen, Stans – Engelberg
+1 (programme radiophonique complémentaire sans but
+lucratif)
 Avec mandat de prestations et quote-part de la redevance
 Agglomération de Lucerne; canton d’Obwald
 (sans la commune de Lungern)
@@ -3965,6 +4025,12 @@ commune de Glaris; autoroute A2 de Lucerne au tunnel
 du Gotthard inclus; axes Brunnen – Altdorf, Hergiswil –
 Giswil, Stans – Sarnen, Stans – Wolfenschiessen, Ziegelbrücke – Linthal, Schwanden – Elm
 
+56
+
+Radio et télévision. O
+
+784.401
+
 23.
 
 Zone Zurich-Glaris
@@ -3984,10 +4050,6 @@ ligne Steinmaur – Neerach – Teufen; communes de
 Winterthour, Rapperswil-Jona et Glaris, autoroute
 A3/A53 Wollerau – Tuggen – Ziegelbrücke, axe Ziegelbrücke – Linthal
 
-56
-
-Radio et télévision. O
-
 24.
 
 Zone Zurich
@@ -3998,7 +4060,7 @@ Zone de desserte:
 
 Zone centrale:
 
-784.401
+25.
 
 2
 Avec mandat de prestations
@@ -4023,8 +4085,6 @@ Hirzel et Horgen) et Affoltern (sans les communes au
 sud de la ligne Affoltern – Aeugst); vallée de la Limmat
 jusqu’à Neuenhof
 
-25.
-
 Zone Ville de Zurich
 Diffuseurs:
 1 radio pour les jeunes
@@ -4035,6 +4095,10 @@ Ville de Zurich, vallée de la Limmat entre Schlieren et
 Neuenhof
 Zone centrale:
 Ville de Zurich
+
+57
+
+784.401
 
 26.
 
@@ -4051,6 +4115,10 @@ Diffuseurs:
 Concession:
 Zone de desserte:
 
+Zone centrale:
+
+Télécommunications
+
 1 (programme radiophonique complémentaire sans but
 lucratif)
 Avec mandat de prestations et quote-part de la redevance
@@ -4062,14 +4130,6 @@ Canton de Schaffhouse; districts de Diessenhofen (TG)
 et Andelfingen (ZH), axe Rheinklingen – Eschenz;
 autoroute A4 Schaffhouse – Winterthour-Wülflingen;
 communes au nord d’Eglisau
-
-57
-
-784.401
-Zone centrale:
-
-Télécommunications
-
 Agglomération de Schaffhouse; district de Diessenhofen;
 axe Rheinklingen – Eschenz; autoroute A4 Schaffhouse
 – Winterthour-Wülflingen
@@ -4107,7 +4167,15 @@ Glattfelden), Andelfingen, Pfäffikon, Uster et Hinwil
 (ZH); circonscriptions de Toggenburg, Saint-Gall, Wil,
 Rorschach et See-Gaster (SG); agglomération de
 Schaffhouse; ville de Zurich
+
+58
+
+Radio et télévision. O
+
+784.401
+
 Zone centrale:
+
 Agglomérations de Winterthour, Frauenfeld et Kreuzlingen; districts de Pfäffikon, Bülach (sans les communes
 au nord de la ligne Eglisau – Glattfelden) Uster (ZH) et
 Münchwilen (TG); circonscription Wil (SG); communes
@@ -4130,15 +4198,7 @@ Zone de desserte:
 Canton de Saint-Gall, demi-cantons d’Appenzell; districts d’Arbon, Bischofszell (TG) et Landquart (GR);
 cercles de Seewis et de Schiers; axe Walenstadt –
 Weesen – Amden
-
-58
-
-Radio et télévision. O
-
-784.401
-
 Zone centrale:
-
 Agglomérations de Saint-Gall et Arbon-Rorschach;
 circonscriptions de Sarganserland, Werdenberg et Rheintal; axe Saint-Gall – Appenzell; communes à la rive
 gauche du Walensee
@@ -4166,22 +4226,14 @@ Diffuseurs:
 1
 Concession:
 Avec mandat de prestations et quote-part de la redevance
+
+59
+
+784.401
 Obligation
-a. conformément à sa concession, le diffuseur est tenu
-de fournir quotidiennement dans les districts de Maloja, Bernina et Inn des prestations qui correspondent
-aux particularités politiques, économiques et culturelles de ces régions;
-b. conformément à sa concession, le diffuseur sera
-contraint de diffuser un minimum d’émissions en rhéto-romanche et italien et de collaborer avec les organisations culturelles et linguistiques Lia Rumantscha
-et Pro Grigioni Italiano
+
 Zone de desserte:
-Cantons des Grisons et de Glaris (sans commune Bilten);
-autoroute A13 Landquart – Sargans, autoroute A3 Sargans – Walenstadt – Walensee
 Zone centrale:
-Agglomérations de Coire et St. Moritz; régions Surselva
-de Disentis jusqu’à Tamins et Hinterrheintal de Thusis à
-Tamins; communes de Langwies, Arosa, Klosters, Davos, Lenzerheide, Zernez, Scuol, Tarasp, Samnaun,
-Poschiavo, Glarus; axes Ardez – Ramosch et Tschierv –
-Müstair
 
 33.
 
@@ -4190,17 +4242,6 @@ Diffuseurs:
 Concession:
 Zone de desserte:
 Zone centrale:
-
-1
-Avec mandat de prestations et quote-part de la redevance
-Sopraceneri, districts de Lugano et Moesa (GR), autoroute A2 Lugano – Chiasso
-Agglomérations de Locarno et Bellinzone, communes
-autour du Lac Majeur jusqu’à la frontière; autoroute A2
-Monte Ceneri – Airolo
-
-59
-
-784.401
 
 34.
 
@@ -4214,6 +4255,25 @@ Zone centrale:
 
 Télécommunications
 
+a. conformément à sa concession, le diffuseur est tenu
+de fournir quotidiennement dans les districts de Maloja, Bernina et Inn des prestations qui correspondent
+aux particularités politiques, économiques et culturelles de ces régions;
+b. conformément à sa concession, le diffuseur sera
+contraint de diffuser un minimum d’émissions en rhéto-romanche et italien et de collaborer avec les organisations culturelles et linguistiques Lia Rumantscha
+et Pro Grigioni Italiano
+Cantons des Grisons et de Glaris (sans commune Bilten);
+autoroute A13 Landquart – Sargans, autoroute A3 Sargans – Walenstadt – Walensee
+Agglomérations de Coire et St. Moritz; régions Surselva
+de Disentis jusqu’à Tamins et Hinterrheintal de Thusis à
+Tamins; communes de Langwies, Arosa, Klosters, Davos, Lenzerheide, Zernez, Scuol, Tarasp, Samnaun,
+Poschiavo, Glarus; axes Ardez – Ramosch et Tschierv –
+Müstair
+1
+Avec mandat de prestations et quote-part de la redevance
+Sopraceneri, districts de Lugano et Moesa (GR), autoroute A2 Lugano – Chiasso
+Agglomérations de Locarno et Bellinzone, communes
+autour du Lac Majeur jusqu’à la frontière; autoroute A2
+Monte Ceneri – Airolo
 1
 Avec mandat de prestations et quote-part de la redevance
 Sottoceneri; agglomérations de Locarno et Bellinzone,
@@ -4225,7 +4285,7 @@ A2 Monte Ceneri – Chiasso
 
 Radio et télévision. O
 
-Annexe 298
+Annexe 2100
 (art. 38, let. b)
 
 Diffuseurs régionaux de programmes de télévision bénéficiant
@@ -4271,7 +4331,7 @@ Zone de desserte:
 Diffusion:
 Obligations:
 
-98
+100
 
 Canton du Valais, district d’Aigle (VD)
 Sur des lignes et par voie hertzienne terrestre numérique
@@ -4399,7 +4459,7 @@ Sur des lignes et par voie hertzienne terrestre numérique
 
 Télécommunications
 
-Annexe 399
+Annexe 3101
 (art. 52, al. 2)
 
 Liste des programmes étrangers devant être diffusés
@@ -4436,7 +4496,7 @@ Rai Uno
 Dans la langue de la région linguistique correspondante:
 –
 
-99
+101
 
 64
 

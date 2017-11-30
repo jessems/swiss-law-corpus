@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Radio- und Fernsehverordnung vom 9. März 2007 (RTVV)"
 short: "RTVV"
 lang: "de"
-version: "2017-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20171101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20171101-de-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20171201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20171201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Radio- und Fernsehverordnung
 784.401
 
 (RTVV)
-vom 9. März 2007 (Stand am 1. November 2017)
+vom 9. März 2007 (Stand am 1. Dezember 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 24. März 20061 über Radio und Fernsehen
@@ -120,7 +120,6 @@ Personalbestand;
 
 k.4 Zeitpunkt der Aufnahme der Programmveranstaltung.
 2 Für die Veranstaltung eines Programms von einer Dauer von höchstens 30 Tagen
-
 beschränkt sich die Meldepflicht auf die Angaben nach Absatz 1 Buchstaben a–e.
 3 Das BAKOM kann die gemeldeten Angaben veröffentlichen.
 4 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
@@ -163,10 +162,9 @@ Jugendschutz
 
 Sendungen akustisch anzukündigen oder während ihrer gesamten Sendedauer mit
 optischen Mitteln zu kennzeichnen.
-2 Veranstalter von Abonnementsfernsehen müssen es ihren Abonnenten und Abon-
-
-nentinnen durch geeignete technische Vorkehrungen ermöglichen, Minderjährige am
+2 Veranstalter von Abonnementsfernsehen müssen es ihren Abonnenten und Abonnentinnen durch geeignete technische Vorkehrungen ermöglichen, Minderjährige am
 Zugang zu jugendgefährdenden Inhalten zu hindern.
+
 Art. 5
 
 Mindestanteile europäischer Werke und unabhängiger Produktionen
@@ -225,9 +223,11 @@ Sie strahlen kein Programm mit geringer Sendetätigkeit aus.7
 Filmförderung. Das BAKOM verfügt nach Rücksprache mit dem Bundesamt für
 Kultur die Höhe einer allfälligen Filmförderungsabgabe. Dabei werden sämtliche im
 Berichtsjahr geleisteten Ausgaben für den Ankauf, die Produktion oder die Koproduktion von schweizerischen Spiel-, Dokumentar- oder Animationsfilmen angerechnet.
+
 3 Die Verwendung der Filmförderungsabgabe richtet sich nach Artikel 15 Absatz 2
 
 und 3 des Filmgesetzes vom 14. Dezember 20018.
+
 Art. 7
 
 Behindertengerechte Aufbereitung von Fernsehsendungen
@@ -240,12 +240,15 @@ Anteil untertitelter Fernsehsendungen in ihrem redaktionellen Programm in jeder
 Sprachregion schrittweise auf einen Drittel der gesamten Sendezeit auszubauen.
 Diese Pflicht gilt auch für jene Fernsehveranstalter, die ihr Programm nach Artikel 25
 Absatz 4 RTVG in Zusammenarbeit mit der SRG ausstrahlen.
+
 2 Die SRG muss täglich in jeder Amtssprache mindestens eine Informationssendung
 
 ausstrahlen, die in Gebärdensprache aufbereitet ist.
+
 3 Die SRG muss pro Jahr in jeder Sprachregion mindestens 24 Fernsehsendungen
 
 ausstrahlen, die mit Audio-Beschreibung für Sehbehinderte aufbereitet sind.9
+
 4 Der Bereich der zu untertitelnden Inhalte und der Umfang der weiteren von der SRG
 
 zu erbringenden Leistungen sowie der Zeitplan für die Umsetzung werden in einer
@@ -288,17 +291,16 @@ ihr Programm nicht in Zusammenarbeit mit der SRG ausstrahlen, müssen den Hörod
 BAKOM befreit die Fernsehveranstalter von der Pflicht zur behindertengerechten Aufbereitung, wenn ihr jährlicher Betriebsaufwand weniger als 1 Million
 Franken beträgt, wenn ihr Programm für die behindertengerechte Aufbereitung nicht
 geeignet ist oder wenn sie ein Programm mit geringer Sendetätigkeit ausstrahlen.11
-
 3 Regionale Fernsehveranstalter mit Konzession müssen spätestens die Zweitaus-
 
 strahlung ihrer Hauptinformationssendung und die weiteren Wiederholungen untertiteln. Bei Veranstaltern mit Hauptinformationssendungen in zwei Sprachen gilt dies
 für beide Sprachen.12
 4 Das BAKOM legt den Höchstbetrag der Entschädigung aufgrund der zur Verfügung
+
 stehenden Mittel und der voraussichtlichen Höhe des anrechenbaren Aufwandes, der
 sich aus der Erfüllung der Verpflichtung nach Absatz 3 ergibt, für jeden Veranstalter
 im Voraus fest. Die definitive Abrechnung erfolgt, sobald der Veranstalter die
 Schlussabrechnung einreicht.13
-
 Art. 914
 
 Verbreitungspflichten
@@ -367,6 +369,7 @@ der gemäss AV für Warnungen und Erdbebenmeldungen zuständigen Fachstellen des
 3 Die anordnende Stelle sorgt dafür, dass die Veranstalter rechtzeitig und vollständig
 
 informiert werden.
+
 4 Die Verbreitung erfolgt:
 
 a.
@@ -433,10 +436,11 @@ kurze Spendenaufrufe für gemeinnützige Organisationen, sofern eine Gegenleistu
 2 Schleichwerbung ist die Darstellung werbenden Charakters von Waren, Dienst-
 
 leistungen oder Ideen in redaktionellen Sendungen, insbesondere gegen Entgelt.
-3 Nicht als Sponsoring einer Sendung gilt deren Koproduktion durch natürliche und
 
+3 Nicht als Sponsoring einer Sendung gilt deren Koproduktion durch natürliche und
 juristische Personen, die im Radio- oder Fernsehbereich oder in der Produktion
 audiovisueller Werke tätig sind.
+
 Art. 12
 
 Erkennbarkeit der Werbung
@@ -446,16 +450,19 @@ Erkennbarkeit der Werbung
 
 beziehungsweise optisches Erkennungssignal getrennt sein. Im Fernsehen ist dabei
 der Begriff «Werbung» zu verwenden.
-1bis Wird im Fernsehen ein Werbespot bis 10 Sekunden Länge nach Artikel 18
+1bis Wird
+
+im Fernsehen ein Werbespot bis 10 Sekunden Länge nach Artikel 18
 Absatz 1 einzeln ausgestrahlt, so kann ausnahmsweise auf ein Erkennungssignal
 verzichtet werden, wenn der Werbespot durchgehend und deutlich erkennbar mit dem
 Begriff «Werbung» gekennzeichnet ist.17
+
 2 In sich geschlossene Werbesendungen im Fernsehen, die länger als 60 Sekunden
 
 dauern, müssen durchgehend und deutlich erkennbar mit dem Begriff «Werbung»
 gekennzeichnet sein.18
-3 In sich geschlossene Werbesendungen am Radio, die nicht eindeutig als solche
 
+3 In sich geschlossene Werbesendungen am Radio, die nicht eindeutig als solche
 erkennbar sind, dürfen nicht länger als 60 Sekunden dauern.
 4 In der Werbung lokaler oder regionaler Radioveranstalter, deren Versorgungsgebiet
 
@@ -572,7 +579,6 @@ Am Anfang und am Ende der betreffenden Sendung muss darauf hingewiesen
 werden, dass die Sendung virtuelle Werbung enthält.
 
 3 Unzulässig ist die virtuelle Werbung in Nachrichtensendungen und Sendungen zum
-
 politischen Zeitgeschehen, in Kindersendungen sowie während der Übertragung von
 Gottesdiensten.
 4 Die Artikel 9 und 11 RTVG sind nicht anwendbar.
@@ -617,6 +623,7 @@ Der Alkoholgehalt darf nicht betont werden.
 2 Vor, während und nach Sendungen, die sich an Kinder oder Jugendliche richten,
 
 darf keine Werbung für alkoholische Getränke ausgestrahlt werden.
+
 3 Verkaufsangebote für alkoholische Getränke sind unzulässig.
 4 In Programmen, die einem Werbeverbot für alkoholische Getränke unterliegen, darf
 
@@ -650,6 +657,7 @@ Einfügung der Werbung
 1 Werbespots dürfen zwischen Sendungen und bei der Übertragung von Sportveran-
 
 staltungen einzeln gesendet werden.
+
 2 Folgende Sendungen dürfen für jeden programmierten Zeitraum von mindestens
 
 30 Minuten einmal mit Werbung unterbrochen werden:
@@ -668,15 +676,19 @@ Nachrichtensendungen und Sendungen zum politischen Zeitgeschehen.
 3 Kindersendungen und Übertragungen von Gottesdiensten dürfen nicht mit Werbung
 
 unterbrochen werden.
+
 4 Für alle anderen Sendungen, insbesondere für Serien, Reihen und Dokumentarfilme,
 
 gelten keine Einschränkungen.
+
 5 Bei der Übertragung von Anlässen, die Pausen enthalten, ist zusätzlich zu Absatz 2
 
 das Einfügen von Werbung in den Pausen erlaubt.
+
 6 In Sendungen, die aus eigenständigen Teilen bestehen, ist das Einfügen von Wer-
 
 bung nur zwischen diesen Teilen zulässig.
+
 7 Für nicht konzessionierte Radioprogramme sowie für nicht konzessionierte Fern-
 
 sehprogramme, die nicht im Ausland empfangen werden können, gelten keine
@@ -722,13 +734,14 @@ dere der Name, das Firmenemblem oder ein anderes Symbol, Produkte und Dienstleis
 2 Jede Sponsornennung muss einen eindeutigen Bezug zwischen Sponsor und Sen-
 
 dung herstellen.
+
 3 Die Sponsornennung darf nicht unmittelbar zum Abschluss von Rechtsgeschäften
 
 über Waren oder Dienstleistungen anregen, insbesondere nicht durch verkaufsfördernde Hinweise auf diese Waren oder Dienstleistungen.
 4 Während der Ausstrahlung einer Fernsehsendung darf in knapper Form an das
-
 Sponsoringverhältnis erinnert werden (Insert). Pro zehn Minuten Sendezeit ist ein
 Insert pro Sponsor zulässig. In Kindersendungen sind Inserts unzulässig.
+
 Art. 2123
 
 Produkteplatzierung
@@ -740,7 +753,6 @@ Sendung integriert werden (Produkteplatzierung). Die Produkteplatzierung unterli
 den Bestimmungen über das Sponsoring, soweit dieser Artikel keine abweichenden
 Regelungen aufstellt.
 2 Produkteplatzierungen sind nicht zulässig in Kindersendungen, Dokumentarfilmen
-
 und religiösen Sendungen, ausser der Sponsor stellt lediglich Waren oder Dienstleistungen von untergeordnetem Wert insbesondere als Produktionshilfen oder Preise
 kostenlos zur Verfügung und leistet kein zusätzliches Entgelt.
 3 Auf Produkteplatzierungen muss am Anfang und am Ende der Sendung sowie nach
@@ -795,7 +807,10 @@ andere Sendungen:
 2. während des übrigen Tages: für jeden programmierten Zeitraum von
 mindestens 30 Minuten einmal.24
 
-1bis Nicht mit Werbung unterbrochen werden dürfen Kindersendungen und Übertragungen von Gottesdiensten.25
+1bis Nicht mit Werbung unterbrochen werden dürfen Kindersendungen und Übertra-
+
+gungen von Gottesdiensten.25
+
 2 In den Fernsehprogrammen der SRG dürfen:
 
 a.26 Werbespots und länger dauernde Werbeformen zusammen höchstens
@@ -813,6 +828,7 @@ natürlichen vollen Stunde betragen.
 3 Werbung auf geteiltem Bildschirm und virtuelle Werbung sind unzulässig, ausser
 
 bei der Übertragung von Sportveranstaltungen.
+
 4 Die Ausstrahlung von Verkaufssendungen ist unzulässig.
 5 Die SRG darf in ihren Radioprogrammen Eigenwerbung ausstrahlen, sofern diese
 
@@ -886,8 +902,8 @@ Meldepflicht bei Änderungen von Beteiligungen am Veranstalter
 kapital oder von Stimmrechten eines konzessionierten Veranstalters im Umfang von
 mindestens 5 Prozent bzw. eines nicht konzessionierten Veranstalters im Umfang von
 mindestens einem Drittel.
-2 Meldepflichtig ist ausserdem jeder Übergang, durch den sich die wirtschaftliche
 
+2 Meldepflichtig ist ausserdem jeder Übergang, durch den sich die wirtschaftliche
 Beherrschung des Veranstalters ändert.
 3 Die Meldung hat innert eines Monats zu erfolgen.
 4 Ausgenommen von der Meldepflicht sind nicht konzessionierte Veranstalter mit
@@ -917,14 +933,15 @@ an anderen Unternehmen
 Beteiligung an einem anderen Unternehmen ist meldepflichtig, wenn ein
 konzessionierter Veranstalter mindestens 20 Prozent bzw. ein nicht konzessionierter
 Veranstalter mindestens einen Drittel des Aktien-, Stamm- oder Genossenschaftskapitals oder der Stimmrechte eines Unternehmens besitzt.
-
 2 Zu melden sind auch alle Veränderungen der nach Absatz 1 meldepflichtigen
 
 Beteiligungen.
+
 3 Die Meldung hat innert eines Monats zu erfolgen.
 4 Ausgenommen von der Meldepflicht sind nicht konzessionierte Veranstalter mit
 
 einem jährlichen Betriebsaufwand von höchstens 1 Million Franken.30
+
 Art. 26
 
 Auskunftspflicht
@@ -1017,10 +1034,9 @@ l.
 den Gesamtertrag sowie die Teilerträge in den Bereichen Werbung und
 Sponsoring.
 
-3 Der
-
-Jahresbericht eines nicht konzessionierten Veranstalters muss namentlich
+3 Der Jahresbericht eines nicht konzessionierten Veranstalters muss namentlich
 folgende Angaben enthalten:
+
 a.35 die Angaben nach Absatz 2 Buchstaben a, b, f, g und i;
 b.
 
@@ -1066,15 +1082,10 @@ Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
 
 Fernmeldeverkehr
 
-5 Alle
-
-konzessionierten Veranstalter haben eine Jahresrechnung, bestehend aus
+5 Alle konzessionierten Veranstalter haben eine Jahresrechnung, bestehend aus
 Erfolgsrechnung, Bilanz und Anhang, sowie den Bericht der Revisionsstelle einzureichen. Das UVEK kann Vorschriften für die Rechnungslegung sowie für die
 getrennte Buchführung nach Artikel 41 Absatz 2 RTVG erlassen.37
-
-6 Die Erfolgsrechnung und die Bilanz sind nach besonderem Kontenplan zu erstel-
-
-len.38
+6 Die Erfolgsrechnung und die Bilanz sind nach besonderem Kontenplan zu erstellen.38
 7 Jahresbericht und Jahresrechnung müssen bis Ende April des Folgejahres beim
 
 BAKOM eingereicht werden.
@@ -1083,9 +1094,7 @@ Art. 28
 Aufzeichnungspflicht
 (Art. 20 RTVG)
 
-1 Veranstalter mit einem unmoderierten Musikprogramm ohne Werbung und Spon-
-
-soring sind von der Aufzeichnungspflicht befreit. Das Programm muss mittels
+1 Veranstalter mit einem unmoderierten Musikprogramm ohne Werbung und Sponsoring sind von der Aufzeichnungspflicht befreit. Das Programm muss mittels
 Sendelisten rekonstruierbar sein.
 2 Die Veranstalter nach Absatz 1 sind verpflichtet, auf Verlangen der Aufsichts-
 
@@ -1110,7 +1119,6 @@ für die übrigen von der Redaktion gestalteten Beiträge: zwei Monate ab der
 Publikation.39
 
 4 Der Aufzeichnungs- und Aufbewahrungspflicht nach Absatz 3 unterliegen Beiträge,
-
 die unverändert mindestens 24 Stunden publiziert waren.40
 
 5. Abschnitt: Rundfunkstatistik
@@ -1146,7 +1154,6 @@ Beschaffung der Daten
 (Art. 19 RTVG)
 
 1 Für die Erstellung der Rundfunkstatistik verwendet das BAKOM die durch den
-
 Vollzug der Radio- und Fernsehgesetzgebung erlangten Daten, insbesondere die
 Angaben im Rahmen der Meldepflicht und in den Jahresberichten nach Artikel 27
 Absätze 2 und 3.
@@ -1161,8 +1168,8 @@ b.
 die von anderen Behörden und Organisationen durch den Vollzug von Bundesrecht erlangten Daten heranziehen.
 
 3 Die Veranstalter stellen dem BAKOM die zur Erstellung der Rundfunkstatistik
-
 erforderlichen Informationen in der gewünschten Form unentgeltlich zur Verfügung.
+
 Art. 31
 
 Verwendung der Daten
@@ -1173,6 +1180,7 @@ Verwendung der Daten
 Zwecken verwendet werden, es sei denn, es bestehe eine gesetzliche Grundlage oder
 der betroffene Veranstalter habe seine schriftliche Einwilligung gegeben.
 2 Um den Datenschutz und das Statistikgeheimnis zu wahren, trifft das BAKOM die
+
 notwendigen technischen und organisatorischen Massnahmen gegen die missbräuchliche Bearbeitung der von ihm verwendeten Daten.
 3 Das BAKOM kann die Daten nach Absatz 1 für statistische und wissenschaftliche
 
@@ -1189,9 +1197,7 @@ sind. Es kann sie durch ein Abrufverfahren zugänglich machen.
 2 Die Ergebnisse nach Absatz 1 müssen eine Form aufweisen, welche jede Identifizie-
 
 rung einer natürlichen oder juristischen Person ausschliesst, es sei denn, die bearbeiteten Daten seien vom BAKOM oder von der betroffenen Person selbst der Öffentlichkeit zugänglich gemacht worden oder die Person stimme der Veröffentlichung zu.
-3 Die Verwendung oder die Reproduktion von statistischen Ergebnissen nach Ab-
-
-satz 1 ist unter Quellenangabe gestattet. Das BAKOM kann Ausnahmen vorsehen.
+3 Die Verwendung oder die Reproduktion von statistischen Ergebnissen nach Absatz 1 ist unter Quellenangabe gestattet. Das BAKOM kann Ausnahmen vorsehen.
 
 41
 
@@ -1218,9 +1224,10 @@ Rechten Dritter.
 
 im Bereich des audiovisuellen Erbes zusammen, um sicherzustellen, dass die Archivierung nach fachlich anerkannten Standards vorgenommen wird und der Zugang
 nach solchen Standards gewährt wird.
-4 Der Aufwand der SRG wird beim Bedarf nach Artikel 68a Absatz 1 Buchstabe a
 
+4 Der Aufwand der SRG wird beim Bedarf nach Artikel 68a Absatz 1 Buchstabe a
 RTVG berücksichtigt.
+
 Art. 33a43
 
 Archive von anderen schweizerischen Programmveranstaltern
@@ -1229,6 +1236,7 @@ Archive von anderen schweizerischen Programmveranstaltern
 1 Das BAKOM kann Projekte im Bereich der dauerhaften Erhaltung von Sendungen
 
 anderer schweizerischer Programmveranstalter unterstützen.
+
 2 Sendungen, welche mit Unterstützung des BAKOM dauerhaft erhalten wurden, sind
 
 der Öffentlichkeit in geeigneter Form zur privaten und wissenschaftlichen Nutzung
@@ -1245,12 +1253,12 @@ Erhebung der Konzessionsabgabe
 Programm eines konzessionierten Veranstalters von diesem selbst oder von Dritten
 mit Werbung und Sponsoring erzielt werden.
 2 Die Konzessionsabgabe beträgt pro Kalenderjahr 0,5 Prozent der 500 000 Franken
-
 übersteigenden Bruttoeinnahmen. Ist die Abgabe lediglich für einen Teil des Jahres
 geschuldet, so wird der Freibetrag verhältnismässig gekürzt.
 3 Die Konzessionsabgabe wird auf Grund der im vorangegangenen Kalenderjahr
 
 erzielten Bruttoeinnahmen erhoben.
+
 4 In den ersten beiden Betriebsjahren des Veranstalters bemisst sich die Konzessi-
 
 onsabgabe nach den im Voranschlag budgetierten Bruttoeinnahmen. Erweist sich der
@@ -1351,8 +1359,8 @@ bei den übrigen Radioveranstaltern und den Fernsehveranstaltern: höchstens
 70 Prozent ihres Betriebsaufwands.48
 
 2 Das UVEK überprüft die Abgabenanteile der Veranstalter in der Regel nach fünf
-Jahren und legt sie gegebenenfalls neu fest.
 
+Jahren und legt sie gegebenenfalls neu fest.
 Art. 4049
 
 Verwaltung der Abgabenanteile durch den Bund
@@ -1362,9 +1370,10 @@ Verwaltung der Abgabenanteile durch den Bund
 
 Buchstaben b-e und g sowie Artikel 109a Absätze 1 und 2 RTVG werden in der
 Bilanz des Bundes ausgewiesen.
-2 Das BAKOM veröffentlicht den Ertrag und die Verwendung der Abgabenanteile
 
+2 Das BAKOM veröffentlicht den Ertrag und die Verwendung der Abgabenanteile
 nach Absatz 1.
+
 Art. 41
 
 Pflichten des Konzessionärs
@@ -1389,6 +1398,7 @@ beschreibt.
 
 Meinungs- und Angebotsvielfalt, dem Schutz der redaktionellen Unabhängigkeit oder
 der Sicherstellung der Erfüllung des Leistungsauftrags dienen. Namentlich kann es
+
 46
 47
 48
@@ -1486,6 +1496,7 @@ Ein Programm darf an höchstens 30 Tagen innerhalb eines Zeitraums von höchsten
 
 Gesuch hin erteilt, wenn voraussichtlich nicht mehr Veranstalter interessiert sind, als
 Frequenzen verfügbar sind.
+
 4 Solche Konzessionen können namentlich erteilt werden aus Anlass eines bedeuten-
 
 den Ereignisses im Versorgungsgebiet, zur Unterstützung der Unterrichts- und
@@ -1502,6 +1513,7 @@ Ausreichende Qualität der Verbreitung
 
 Programme und verbreitungspflichtige gekoppelte Dienste
 nach Artikel 46 dieser Verordnung müssen zeitverzugslos, unverändert und vollständig verbreitet werden.
+
 2 Das UVEK regelt die technischen Anforderungen an eine ausreichende Qualität der
 
 Verbreitung von zugangsberechtigten Programmen und von verbreitungspflichtigen
@@ -1531,11 +1543,12 @@ Steuersignal für die analoge oder digitale Aufnahmemöglichkeit;
 
 d.51 Dienste für Sinnesbehinderte im Sinne der Artikel 7 Absätze 3 und 4 und 24
 Absatz 3 RTVG;
-e.
 
 51
 
 22
+
+e.
 
 programmbegleitende Zusatzinformationen für Radio;
 
@@ -1556,6 +1569,7 @@ Radio- und Fernsehverordnung
 2 Verbreitet eine Fernmeldedienstanbieterin ein nicht zugangsberechtigtes Programm,
 
 so sind auch die damit gekoppelten Dienste für Sinnesbehinderte im Sinne der Artikel 7 Absatz 3 und 24 Absatz 3 RTVG zu verbreiten.
+
 3 Das UVEK kann technische Vorschriften erlassen und für bestimmte Technologien
 
 Ausnahmen von der Verbreitungspflicht für gekoppelte Dienste vorsehen.
@@ -1573,14 +1587,12 @@ Fernsehprogrammen
 dem nationalen Frequenzzuweisungsplan (Art. 25 Fernmeldegesetz vom 30. April
 199752) ganz oder teilweise für die Verbreitung von Radio- und Fernsehprogrammen
 vorgesehen sind, und für die Erteilung von Funkkonzessionen für solche Frequenzen.
-2 Vor dem Erlass der Richtlinien werden die Eidgenössische Kommunikationskom-
-
-mission und die interessierten Kreise angehört.
+2 Vor dem Erlass der Richtlinien werden die Eidgenössische Kommunikationskommission und die interessierten Kreise angehört.
 3 Funkkonzessionen für die Nutzung von Frequenzen nach Absatz 1 dürfen erst
-
 öffentlich ausgeschrieben bzw. erteilt werden, wenn das UVEK gestützt auf die
 Richtlinien nach Absatz 1 die Einzelheiten der konkreten Frequenznutzung festgelegt
 hat.
+
 Art. 48
 
 Kostenorientierte Entschädigung der Verbreitung
@@ -1656,11 +1668,14 @@ den versorgten Personen, ausserordentlich hoch ist.
 2 Das UVEK legt fest, ab welchem Aufwand je versorgte Person ein Veranstalter
 
 Anrecht auf einen Beitrag hat und welche Leistungen als Aufwand anrechenbar sind.
+
 3 Der verfügbare Kredit wird im Verhältnis zum Aufwand je versorgte Person auf die
 
 beitragsberechtigten Veranstalter aufgeteilt. Grundlage für die Berechnung bildet der
 Betriebsaufwand für die Verbreitung und die Signalzuführung des Vorjahrs.53
+
 3bis Ein Beitrag darf höchstens ein Viertel dieses Betriebsaufwands ausmachen. Wird
+
 aufgrund dieser Einschränkung nicht der ganze Kredit ausgeschöpft, so wird die
 verbleibende Summe nach dem Grundsatz von Absatz 3 auf diejenigen beitragsberechtigten Veranstalter aufgeteilt, deren Betriebsaufwand noch nicht zu einem
 Viertel gedeckt ist.54
@@ -1670,6 +1685,7 @@ Verfügung fest. Liefert der Veranstalter die erforderlichen Angaben im Rahmen d
 jährlichen Berichterstattung nicht fristgemäss (Art. 27 Abs. 7) oder nicht vollständig,
 so dass die Angaben bei der Berechnung der Beiträge nach Absatz 3 nicht berücksichtigt werden können, so hat der Veranstalter für das betreffende Jahr kein Anrecht auf
 einen Beitrag.
+
 5 In den ersten beiden Betriebsjahren eines Veranstalters bildet dessen budgetierter
 
 Aufwand für das Beitragsjahr, hochgerechnet auf ein ganzes Jahr, die Berechnungs53
@@ -1701,7 +1717,6 @@ Broadcasting (T-DAB)» ausrichten.
 2 Das
 
 UVEK legt vorgängig fest, ab wann ausreichende anderweitige Finanzierungsmöglichkeiten vorhanden sind. Dabei berücksichtigt es insbesondere die Verfügbarkeit von Empfangsgeräten und deren Nutzung.
-
 3 Beiträge für eine bestimmte Verbreitungsart können einem Veranstalter während
 
 höchstens zehn Jahren ausgerichtet werden.
@@ -1713,11 +1728,13 @@ Art und Bemessung der Förderleistungen
 1 Beiträge an die Einführung neuer Verbreitungstechnologien werden nur auf Gesuch
 
 hin ausgerichtet.
+
 2 Sie werden nur an schweizerische Programmveranstalter ausgerichtet.
 3 Die Förderleistung beträgt höchstens 80 Prozent der Kosten für die Verbreitung des
 
 Programms. Anrechenbar sind nur Verbreitungskosten, die im Verhältnis zum Nutzen
 angemessen sind.
+
 4 Reichen die verfügbaren Mittel des BAKOM nicht aus, um allen Gesuchen zu
 
 entsprechen, die die Voraussetzungen erfüllen, so werden alle Beiträge im betreffenden Jahr im gleichen Verhältnis gekürzt. Das UVEK kann eine Prioritätenordnung
@@ -1790,23 +1807,27 @@ b.
 
 für die digitale Verbreitung von Radioprogrammen: 50;
 
-c.58 …
+c.58
+
+…
+
 d.
-Art. 54
 
 für die digitale Verbreitung von Fernsehprogrammen: 30.
+
+Art. 54
+
 Zur Verbreitung verpflichtete Fernmeldedienstanbieterinnen
 (Art. 59 Abs. 4 RTVG)
 
-1 Zur Verbreitung verpflichtet sind programmverbreitende Fernmeldedienstanbiete-
-
-rinnen, die mindestens 100 Haushalte erreichen.
+1 Zur Verbreitung verpflichtet sind programmverbreitende Fernmeldedienstanbieterinnen, die mindestens 100 Haushalte erreichen.
 1bis Das UVEK kann die Pflicht zur analogen Verbreitung der Fernsehprogramme
 
 nach den Artikeln 59 und 60 RTVG aufheben, sofern diese digital verbreitet und von
 einer überwiegenden Mehrheit des Publikums digital empfangen werden. Es kann
 dies für alle oder für bestimmte Programme sowie für das ganze Land oder für
 bestimmte Gebiete tun.59
+
 2 …60
 3 …61
 
@@ -1842,6 +1863,7 @@ Offene Schnittstellen und technische Ausgestaltung
 als der Veranstalter, so sind die Programme und die daran gekoppelten Dienste so
 auszustrahlen, dass das Publikum sie in einer den Anforderungen von Artikel 45
 entsprechenden Qualität nutzen kann.
+
 2 Bestehen internationale Standards für Vorrichtungen oder Dienste, die der Auf-
 
 bereitung von Programmen dienen oder bezüglich offener Schnittstellen, kann das
@@ -1910,6 +1932,7 @@ abgabepflichtige Person kann für den Haushalt, dem sie angehört, Dreimonatsrec
 3 Die Erhebungsstelle stellt die Rechnung jeweils im ersten Monat der Rechnungs-
 
 periode zu.
+
 4 Für die Rechnungsstellung stützt sich die Erhebungsstelle auf die Haushaltbildung,
 
 welche der Erhebungsstelle zu Beginn des ersten Monats der Abgabeperiode nach
@@ -1920,15 +1943,15 @@ Fälligkeit, Nachforderung, Rückerstattung und Verjährung
 (Art. 69 Abs. 3 RTVG)
 
 1 Die Abgabe wird 60 Tage nach Stellung einer Jahresrechnung und 30 Tage nach
-
 Stellung einer Dreimonatsrechnung fällig.
 2 Hat die Erhebungsstelle die Abgabe nicht in Rechnung gestellt oder erweist sich die
 
 Rechnung als unrichtig, so fordert sie den betreffenden Betrag nach oder erstattet ihn
 zurück.
-3 Die Verjährungsfrist für die Abgabe beginnt mit der Fälligkeit der Abgabe und
 
+3 Die Verjährungsfrist für die Abgabe beginnt mit der Fälligkeit der Abgabe und
 beträgt fünf Jahre.
+
 Art. 60
 
 Gebühren für Dreimonatsrechnungen, Mahnung und Betreibung
@@ -1936,11 +1959,11 @@ Gebühren für Dreimonatsrechnungen, Mahnung und Betreibung
 
 1 Die Erhebungsstelle kann folgende Gebühren in Rechnung stellen:
 
-Franken
-
 a.
 
 für jede Dreimonatsrechnung einen Zuschlag für die Rechnungsstellung in Papierform
+
+Franken
 
 2.–
 
@@ -1977,7 +2000,6 @@ Radio- und Fernsehverordnung
 784.401
 
 2 Die Mitglieder eines Haushaltes sind verpflichtet, der Erhebungsstelle umgehend zu
-
 melden, dass die Voraussetzung für die Befreiung des Haushalts von der Abgabepflicht nach Artikel 69b Absatz 1 Buchstabe a RTVG nicht mehr gegeben ist.
 3 Von der Abgabepflicht befreit sind:
 
@@ -2014,7 +2036,6 @@ der Bundesverwaltung ist das UVEK zuständig.
 
 eine solche Stelle eingesetzt, so führt diese die offizielle Bezeichnung
 «Schweizerische Erhebungsstelle für die Radio- und Fernsehabgabe».
-
 3 Das UVEK und die Erhebungsstelle regeln die Einzelheiten des Leistungsauftrages
 
 und die Entschädigung der Erhebungsstelle in einem Vertrag.
@@ -2044,6 +2065,7 @@ Fernmeldeverkehr
 3 Sie erstellt einen Geschäftsbericht nach Artikel 958 Absatz 2 OR. Die zusätzlichen
 
 Anforderungen nach Artikel 961 OR sind anwendbar.
+
 4 Artikel 961d Absatz 1 OR ist für die Erhebungsstelle nicht anwendbar.
 
 Art. 64
@@ -2079,9 +2101,12 @@ Anzahl der beschäftigten Personen der Erhebungsstelle.
 
 Revisionsbericht der Revisionsstelle (Artikel 728b Absatz 1 OR67) und die Abrechnung über die Abgabe spätestens Ende April des Folgejahres ein.
 3 Das BAKOM genehmigt die jährliche Abrechnung über die Abgabe.
+
 4 Die Erhebungsstelle hat dem BAKOM unentgeltlich Einsicht in alle Akten zu
+
 gewähren, die das Amt im Rahmen seiner Aufsichtstätigkeit benötigt. Dazu gehören
 insbesondere die Buchführung und die Rechnungslegung nach Artikel 63.
+
 5 Das BAKOM kann bei der Erhebungsstelle vor Ort Nachprüfungen vornehmen, und
 
 es kann externe Sachverständige mit der Finanzprüfung beauftragen.
@@ -2129,9 +2154,7 @@ b.
 
 andere Daten nach Artikel 7 RHG, welche für die Identifizierung der abgabepflichtigen Personen und die Rechnungsstellung erforderlich sind.
 
-2 Die Lieferung erfolgt in strukturierter und standardisierter Form über die Informa-
-
-tik- und Kommunikationsplattform des Bundes. Das BAKOM legt in einer Weisung
+2 Die Lieferung erfolgt in strukturierter und standardisierter Form über die Informatik- und Kommunikationsplattform des Bundes. Das BAKOM legt in einer Weisung
 die spezifischen Datenmerkmale gemäss dem amtlichen Katalog (Art. 4 Abs. 4 RHG)
 fest und bezeichnet die anwendbaren Standards für die Datenlieferungen und für die
 Bereinigung von mangelhaften Datenlieferungen.
@@ -2201,6 +2224,7 @@ Höhe der Abgabe
 1 Der jährliche Mindestumsatz für die Abgabepflicht eines Unternehmens beträgt
 
 500 000 Franken.
+
 2 Die jährliche Abgabe eines Unternehmens beträgt je Umsatzstufe pro Jahr:
 Umsatz in Franken
 
@@ -2273,7 +2297,6 @@ sämtliche Umsätze der Gruppenmitglieder zusammengerechnet.
 die Mithaftung der Gruppenmitglieder gelten die Artikel 15 Absatz 1 Buchstabe c des
 Mehrwertsteuergesetzes vom 12. Juni 200972 (MWSTG) und 22 der Mehrwertsteuerverordnung vom 27. November 200973 (MWSTV).
 4 Die Bildung, Veränderungen im Bestand, die Auflösung und die Vertretung von
-
 Unternehmensabgabegruppen richten sich sinngemäss nach Artikel 13 MWSTG und
 Artikel 15–20 Absätze 1 und 2 MWSTV. Gesuche um die Bildung einer Gruppe und
 den Eintritt in eine Gruppe sowie Meldungen über den Austritt aus einer Gruppe und
@@ -2321,7 +2344,6 @@ Rechnungsstellung
 (Art. 70a RTVG)
 
 1 Die ESTV versendet monatlich elektronische Jahresrechnungen an abgabepflichtige
-
 Unternehmen, erstmals im Februar und letztmals im Oktober eines Jahres.
 2 Sobald der ESTV alle Informationen vorliegen, die ihr die Einstufung eines Un-
 
@@ -2477,7 +2499,6 @@ Ereignissen
 
 umfasst einen Beitrag von höchstens drei Minuten. Die Dauer der Kurzberichterstattung muss dem Ereignis angepasst sein.
 2 Erstreckt sich ein öffentliches Ereignis über höchstens einen Tag und besteht es aus
-
 mehreren Teilen, so bezieht sich der Anspruch auf Kurzberichterstattung nicht auf
 jeden Teil des Ereignisses, sondern auf seine Gesamtheit. Erstreckt sich ein öffentliches Ereignis über mehr als 24 Stunden, so besteht Anspruch auf eine tägliche
 Kurzberichterstattung.
@@ -2515,13 +2536,10 @@ Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
 Fernmeldeverkehr
 
 2 Der Organisator des öffentlichen Ereignisses und der über Erstverwertungs- oder
-
 Exklusivrechte verfügende Programmveranstalter entscheiden frühestmöglich und
 bei Ereignissen nach Absatz 1 Buchstabe a mindestens 5 Tage vor Ereignisbeginn
 über den Zugang.
-3 Falls nicht bereits vertragliche Abmachungen bestehen, wird jenen Drittveranstal-
-
-tern Vorrang eingeräumt, die eine möglichst umfassende Versorgung in der Schweiz
+3 Falls nicht bereits vertragliche Abmachungen bestehen, wird jenen Drittveranstaltern Vorrang eingeräumt, die eine möglichst umfassende Versorgung in der Schweiz
 gewährleisten oder die beispielsweise aufgrund ihres Leistungsauftrags oder eines
 engen Bezugs des Ereignisses zu ihrem Verbreitungsgebiet ein besonderes Interesse
 an der Berichterstattung über das Ereignis nachweisen.
@@ -2529,9 +2547,10 @@ an der Berichterstattung über das Ereignis nachweisen.
 
 men nach Artikel 72 Absatz 4 RTVG beantragen. Er hat dieses Gesuch unverzüglich
 nach der Verweigerung des Zugangs zu stellen.
-5 Der direkte Zugang von Drittveranstaltern muss so ausgeübt werden, dass die
 
+5 Der direkte Zugang von Drittveranstaltern muss so ausgeübt werden, dass die
 Durchführung des Ereignisses und die Ausübung der Exklusiv- und Erstverwertungsrechte möglichst nicht beeinträchtigt werden.
+
 Art. 70
 
 Signallieferung für die Kurzberichterstattung
@@ -2555,6 +2574,7 @@ gesellschaftlicher Bedeutung
 1 Der freie Zugang zu einem Ereignis von erheblicher gesellschaftlicher Bedeutung ist
 
 gewährleistet, wenn in jeder Sprachregion jeweils mindestens 80 Prozent der Haushalte die Übertragung ohne zusätzliche Ausgaben empfangen können.
+
 2 Ereignisse von erheblicher gesellschaftlicher Bedeutung sind dem Publikum in der
 
 Regel zeitgleich in Teil- oder Gesamtberichterstattung zugänglich zu machen. Eine
@@ -2591,6 +2611,7 @@ zu verwenden.
 
 gebnisse Hinweise auf programmliche, gesellschaftliche, wirtschaftliche und technische Entwicklungen bei Radio und Fernsehen liefern und es damit der Verwaltung
 und der Branche ermöglichen, auf diese Entwicklungen zu reagieren.
+
 3 Das BAKOM entscheidet über die Vergabe der Beiträge an Forschungsprojekte. Die
 
 Beiträge werden in der Regel auf Grund einer öffentlichen Ausschreibung vergeben;
@@ -2607,10 +2628,9 @@ Stiftung für Nutzungsforschung (Stiftung) sowie die von ihr beherrschten
 Unternehmen müssen dem UVEK bis Ende April des Folgejahres einen Jahresbericht
 sowie die Jahresrechnung einreichen. Das Reglement der Stiftung legt Inhalt und
 Darstellung der Berichterstattung fest. Die Stiftung und von ihr beherrschte Unternehmen unterliegen der Auskunftspflicht nach Artikel 17 Absatz 1 RTVG.
-
 2 Die von der Stiftung nach Artikel 79 Absatz 1 RTVG jährlich zu veröffentlichenden
-
 wichtigsten Ergebnisse umfassen mindestens:
+
 a.
 
 die Möglichkeiten zum Empfang von Radio- und Fernsehprogrammen und
@@ -2665,6 +2685,7 @@ Verfahrenskosten der Ombudsstellen
 1 Die Ombudsstellen finanzieren sich durch die Rechnungsstellung nach Artikel 93
 
 Absatz 5 RTVG.
+
 2 Sie
 
 stellen den betroffenen Programmveranstaltern die Verfahrenskosten nach
@@ -2693,19 +2714,18 @@ Grundsatz
 
 nach Artikel 100 RTVG erhobene Verwaltungsgebühr bemisst sich nach
 Zeitaufwand.
-
 2 Es gilt ein Stundenansatz von 210 Franken.78
 3 Für die Festlegung der Konzessionsabgabe wird eine Verwaltungsgebühr erhoben,
 
 wenn der Programmveranstalter durch sein Verhalten ausserordentlichen Aufwand
 verursacht.
+
 4 Für
 
 die Erfassung der Angaben eines meldepflichtigen Veranstalters und der
 Änderungen der meldepflichtigen Sachverhalte nach Artikel 2 erhebt das BAKOM
 eine Verwaltungsgebühr, wenn der Veranstalter durch sein Verhalten einen Aufwand
 verursacht, der die blosse Erfassung übersteigt.
-
 5 Für die Bearbeitung von Anfragen wird eine Verwaltungsgebühr erhoben, wenn die
 
 Anfrage einen ausserordentlichen Aufwand verursacht. Das BAKOM unterrichtet die
@@ -2720,8 +2740,8 @@ Reduktion der Verwaltungsgebühr
 tung eines Radio- oder Fernsehprogramms gilt ein reduzierter Stundensatz von
 84 Franken.79
 2 Die Verwaltungsgebühr nach Absatz 1 kann weiter reduziert und diejenige für die
-
 übrigen gebührenpflichtigen Tätigkeiten reduziert werden für:
+
 a.
 
 Programmveranstalter, welchen eine Konzession für die Ausstrahlung eines
@@ -2787,6 +2807,7 @@ Zur Verfügung stehender Betrag
 1 Für die Verwendungszwecke nach Artikel 109a Absätze 1 und 2 RTVG stehen
 
 45 Millionen Franken zur Verfügung.
+
 2 Das BAKOM legt die Beträge fest, die für die verschiedenen Zwecke nach Arti-
 
 kel 84 und 85 zur Verfügung stehen.
@@ -2799,7 +2820,7 @@ Verwendung für die Aus- und Weiterbildung
 
 beitenden von Veranstaltern mit Abgabenanteil. Unterstützt werden Aus- und Weiterbildungen im Bereich der journalistischen Fertigkeiten und Kompetenzen, des
 Redaktionsmanagements, der Qualitätssicherung sowie im technischen und finanztechnischen Bereich, sofern sie der Erfüllung des Leistungsauftrags dienen.
-2 Unterstützt werden insbesondere:
+
 81
 82
 83
@@ -2823,6 +2844,8 @@ Eingefügt durch Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 
 Radio- und Fernsehverordnung
 
 784.401
+
+2 Unterstützt werden insbesondere:
 
 a.
 
@@ -2897,15 +2920,17 @@ notwendig sind.
 2 Das UVEK bezeichnet die anrechenbaren Aufwendungen nach Absatz 1 Buch-
 
 stabe b.
-3 Es gelten die Bestimmungen nach Artikel 50 und 51, soweit dieser Artikel keine
 
-abweichenden Regeln vorsieht.
 41
 
 784.401
-Art. 85
 
 Fernmeldeverkehr
+
+3 Es gelten die Bestimmungen nach Artikel 50 und 51, soweit dieser Artikel keine
+abweichenden Regeln vorsieht.
+
+Art. 85
 
 Verwendung für digitale Fernsehproduktionsverfahren
 (Art. 109a Abs. 1 Bst. b RTVG)
@@ -2915,7 +2940,6 @@ Verwendung für digitale Fernsehproduktionsverfahren
 höchstens 80 Prozent ihrer anrechenbaren Aufwendungen.
 2 Das UVEK bestimmt die förderungswürdigen Fernsehproduktionsverfahren.
 3 Es gelten die Bestimmungen nach Artikel 50 und 51, soweit dieser Artikel keine
-
 abweichenden Regeln vorsieht.
 
 2. Abschnitt:
@@ -2929,10 +2953,12 @@ Zeitpunkt der Ablösung
 1 Die Ablösung der Empfangsgebühr durch die Radio- und Fernsehabgabe (Sys-
 
 temwechsel) erfolgt auf den 1. Januar 2019.88
+
 2 Bis zum Systemwechsel erhebt die Schweizerische Erhebungsstelle für Radio- und
 
 Fernsehempfangsgebühren (bisherige Gebührenerhebungsstelle) die Empfangsgebühr nach bisherigem Recht (Art. 58–70 und 101 Bundesgesetz vom 24. März 2006
 über Radio und Fernsehen [RTVG 2006]89 sowie bisherige Art. 57–6790).
+
 3 Die Abgabe für Radio und Fernsehen wird ab dem Systemwechsel erhoben.
 
 Art. 87
@@ -2948,6 +2974,8 @@ Systemwechsel die Gebühr für die jeweils verbleibende Zeit gemäss der bisheri
 Staffelung (Artikel 60a Absatz 291) in Rechnung.
 3 Für Rechnungsstellung und Fälligkeit gilt:
 
+a.
+
 88
 89
 90
@@ -2955,16 +2983,8 @@ Staffelung (Artikel 60a Absatz 291) in Rechnung.
 
 42
 
-a.
-
 Die Rechnungen der ersten Monatsstaffel werden am Anfang des Monats
 gestellt und innert 30 Tagen fällig;
-
-b.
-
-Die Rechnungen der letzten drei Monatsstaffeln werden alle am Ende des
-Vormonats des drittletzten Monats gestellt und Ende des drittletzten Monats
-fällig;
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Nov. 2017
 (AS 2017 5519).
@@ -2974,14 +2994,21 @@ AS 2010 5219
 
 Radio- und Fernsehverordnung
 
-c.
-
-Art. 88
-
 784.401
+
+b.
+
+Die Rechnungen der letzten drei Monatsstaffeln werden alle am Ende des
+Vormonats des drittletzten Monats gestellt und Ende des drittletzten Monats
+fällig;
+
+c.
 
 Die Rechnungen der übrigen Monatsstaffeln werden am Ende des Vormonats
 gestellt und Ende des Monats fällig.
+
+Art. 88
+
 Erste Rechnungsstellung der Haushaltabgabe
 
 1 Im ersten Jahr der Erhebung wird die gestaffelte Rechnungsstellung für die Haus-
@@ -2991,6 +3018,7 @@ Abgabeperioden zwischen einem und elf Monaten fest.
 2 Sämtliche Rechnungen nach Absatz 1 werden im ersten Monat der Abgabeperiode
 
 gestellt und werden innert 30 Tagen fällig.
+
 3 Ein Teil der Haushalte erhält bereits eine Rechnung über 12 Monate. Die Fälligkeit
 
 richtet sich nach Artikel 59 Absatz 1.
@@ -3000,12 +3028,10 @@ Datenlieferung der Gemeinden und Kantone
 (Art. 69g RTVG)
 
 1 Die Gemeinden und Kantone beginnen die monatlichen Datenlieferungen an die
-
 Erhebungsstelle nach Artikel 67 spätestens 18 Monate nach Inkrafttreten dieser
 Bestimmung. Die erste Lieferung muss den vollen Datenbestand zu allen Merkmalen
 umfassen.
 2 Die Erhebungsstelle bestätigt der datenliefernden Behörde, dass die Datenlieferung
-
 nach den gesetzlichen Vorgaben und technisch einwandfrei erfolgt ist, oder rügt die
 aufgetretenen Mängel.
 3 Ein Beitrag nach Artikel 69g Absatz 4 RTVG beträgt einmalig höchstens:
@@ -3056,7 +3082,7 @@ Datenübergabe zur Befreiung von der Abgabepflicht
 
 1 Die bisherige Gebührenerhebungsstelle stellt der neuen Erhebungsstelle spätestens
 
-18 Monate nach Inkrafttreten dieser Bestimmung die nachfolgenden Daten zu gebührenbefreiten Personen (bisheriger Art. 64 92 ) zur Verfügung, soweit die Daten
+18 Monate nach Inkrafttreten dieser Bestimmung die nachfolgenden Daten zu gebührenbefreiten Personen (bisheriger Art. 6492 ) zur Verfügung, soweit die Daten
 vorhanden sind:
 a.
 
@@ -3091,15 +3117,14 @@ Abschluss des Empfangsgebührensystems
 ereignet haben, einschliesslich der Zuständigkeiten, weiterhin die Artikel 68–70 und
 101 Absatz 1 RTVG 200694 sowie die bisherigen Artikel 57–6795 dieser Verordnung, soweit dieser Artikel keine abweichenden Regelungen vorsieht.
 2 Nach dem Systemwechsel kann das UVEK die bisherige Gebührenerhebungsstelle
-
 oder eine andere externe Stelle für einen begrenzten Zeitraum für die Erhebung der
 Empfangsgebühren und die damit verbundenen Aufgaben beauftragen.
 3 Die im Zeitpunkt des Systemwechsels offenen Forderungen des Bundes gegenüber
 
 gebührenpflichtigen Personen und Betrieben sind weiterhin geschuldet.
-4 Nach Beendigung der Tätigkeit der bisherigen Gebührenerhebungsstelle bezie-
+4 Nach
 
-hungsweise einer anderen externen Stelle nach Absatz 2 übernimmt das BAKOM
+Beendigung der Tätigkeit der bisherigen Gebührenerhebungsstelle beziehungsweise einer anderen externen Stelle nach Absatz 2 übernimmt das BAKOM
 sämtliche Aufgaben in Bezug auf die Erhebung der Empfangsgebühren. Der
 Rechtsweg richtet sich abweichend von Artikel 69 Absatz 5 RTVG 2006 nach den
 allgemeinen Bestimmungen über die Bundesrechtspflege, sofern das BAKOM
@@ -3107,6 +3132,7 @@ Verfügungen erlässt.
 5 Nach Beendigung der Tätigkeit der bisherigen Gebührenerhebungsstelle übernimmt
 
 die neue Erhebungsstelle die Verlustscheine für ausstehende Empfangsgebühren.
+
 6 Die Verjährungsfrist für die Empfangsgebühren richtet sich weiterhin nach dem
 
 bisherigen Artikel 61 Absatz 396.
@@ -3146,6 +3172,7 @@ Einführung der Unternehmensabgabe
 
 Einstufung in die Tarifkategorien gestützt auf den Gesamtumsatz der im Vorvorjahr
 beendeten Steuerperiode der Mehrwertsteuer.
+
 2 Im ersten Jahr stellt die ESTV die Abgabe sämtlichen abgabepflichtigen Unter-
 
 nehmen, zu deren Einstufung in eine Tarifkategorie die nötigen Informationen
@@ -3159,11 +3186,11 @@ Gesuch um Befreiung von der Abgabepflicht
 (Art 109c Abs. 1 RTVG)
 
 1 Ein Gesuch um Befreiung von der Abgabe kann nach Erhalt der Rechnung jederzeit
-
 schriftlich bei der Erhebungsstelle gestellt werden.
 2 Jede Person, die auf der Abgaberechnung aufgeführt ist, kann ein Gesuch stellen.
 
 Dieses gilt für alle Mitglieder des betreffenden Haushalts.
+
 3 Die Erhebungsstelle stellt ein Gesuchsformular zur Verfügung. Das Gesuch kann
 
 nur auf diesem Formular gestellt werden. Das BAKOM gibt den Inhalt des Formulars
@@ -3177,10 +3204,8 @@ Folgemonat bis zum Ablauf der betreffenden Abgabeperiode. Die Erhebungsstelle
 stellt den volljährigen Personen des Haushaltes eine schriftliche Bestätigung zu.
 5 Für die Behandlung des Gesuchs wird keine Gebühr erhoben.
 6 Die Erhebungsstelle informiert das BAKOM über die von der Abgabe befreiten
-
 Haushalte und deren Mitglieder.
 7 Wird ein Haushalt aufgelöst, so erlischt die Befreiung seiner bisherigen Mitglieder
-
 von der Abgabepflicht.
 
 45
@@ -3217,27 +3242,42 @@ stelle schriftlich zu melden.
 3 Die Abgabepflicht beginnt am ersten Tag des Monats, der dem Beginn des Bereit-
 
 stellens oder des Betriebs des Empfangsgerätes folgt.
+
 4 Die
 
 Erhebungsstelle informiert das BAKOM über die neu abgabepflichtigen
 Haushalte und deren Mitglieder.
 
+2a. Kapitel:97
+Übergangsbestimmung zur Änderung vom 25. Oktober 2017
+(Art. 45 Abs. 1bis RTVG)
+
+Art. 96a
+1 Sofern die Voraussetzungen nach Artikel 44 RTVG erfüllt sind, werden bisherige
+
+Konzessionen mit Leistungsauftrag (Art. 38 und 43 RTVG) auf Gesuch des Veranstalters bis 31. Dezember 2024 verlängert.
+2 Das UVEK kann die bisherigen Konzessionen auf den Zeitpunkt, in dem die ur-
+
+sprüngliche Konzession geendet hätte, entschädigungslos abändern oder die Verlängerung verweigern, sofern dies aufgrund von veränderten tatsächlichen oder
+rechtlichen Verhältnissen erforderlich ist.
+
 3. Kapitel: Inkrafttreten
 (Art. 114 Abs. 2 RTVG)
 
-Art. 9797
+Art. 9798
 Diese Verordnung tritt am 1. April 2007 in Kraft.
-
 97
+98
 
 46
 
+Eingefügt durch Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 5931).
 Ursprünglich: Art. 83
 
 Radio- und Fernsehverordnung
 
 784.401
-Anhang 198
+Anhang 199
 (Art. 38 Bst. a)
 
 Radioveranstalter mit Leistungsauftrag und Verbreitung im
@@ -3286,18 +3326,16 @@ UKW-Sendeanlagen und die Messung der Versorgungsqualität
 
 Bundesamt für Kommunikation (BAKOM) nimmt die UKW-Frequenzzuteilung gemäss dem internationalen Wellenplan (Genfer Abkommen 84), den massgebenden Empfehlungen der internationalen Fernmeldeunion (ITU) sowie schweizerischen Vorgaben vor. Bei der Frequenzkoordination sind für das BAKOM die
 Artikel 4 und 5 des Genfer Abkommens 84 massgebend.
-
 2 Das BAKOM toleriert beim Betrieb von UKW-Sendeanlagen einen maximalen
 
-Frequenzhub von +/– 75 kHz bei einem maximalen Hubanteil von 10 Prozent im
-Bereich zwischen +/– 75 kHz und +/– 85 kHz sowie eine Modulationsleistung
-(Multiplexleistung) von maximal + 3 dBr. Es legt die Einzelheiten des Messverfahrens in einer Richtlinie fest und überprüft, ob die Veranstalter diese Grenzwerte
-einhalten.
-98
+Frequenzhub von +/–75 kHz bei einem maximalen Hubanteil von 10 Prozent im
+Bereich zwischen +/–75 kHz und +/–85 kHz sowie eine Modulationsleistung (Mul-
+
+99
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 4. Juli 2007 (AS 2007 3555). Bereinigt gemäss
-Ziff. II der V vom 5. Nov. 2014 (AS 2014 3849) und vom 25. Mai 2016, in Kraft seit
-1. Juli 2016 (AS 2016 2151).
+Ziff. II der V vom 5. Nov. 2014 (AS 2014 3849), vom 25. Mai 2016 (AS 2016 2151) und
+vom 25. Okt. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 5931).
 
 47
 
@@ -3305,9 +3343,18 @@ Ziff. II der V vom 5. Nov. 2014 (AS 2014 3849) und vom 25. Mai 2016, in Kraft se
 
 Fernmeldeverkehr
 
+tiplexleistung) von maximal +3 dBr. Für die Messungen dieser Parameter ist die
+Empfehlung ITU-R SM.1268-3100 der Internationalen Fernmeldeunion anzuwenden.
+2bis Die Messzeit für den Frequenzhub beträgt minimal 20 Minuten, wobei für die
+Spitzenwert-Ermittlung je ein Messfenster von maximal 10 Sekunden angewendet
+wird. Für die kumulative Verteilung ist die Messmethode 1E-5 anzuwenden.
+2ter Die Messzeit für die Multiplexleistung beträgt minimal 20 Minuten. Der Maximalwert wird in einem gleitenden Messfenster jede Sekunde über 60 Sekunden
+gemittelt. Die Messung erfolgt während der Aussendung von programmtypischen
+Inhalten.
 3 Die Versorgungsqualität wird durch das OBB-System (automatische Registrierung
 
 der objektiven Beurteilung) gemessen. Die OBB-Messungen erfolgen für den mobilen Empfang. Sie gelten auch für den stationären und den portablen Empfang.
+
 4 Das BAKOM legt die technischen Parameter des OBB-Systems und den Umfang
 
 der Messungen fest. Es unterteilt die Empfangsqualität in fünf Stufen: sehr gut, gut,
@@ -3326,7 +3373,6 @@ ketten sowie, nach Massgabe der frequenztechnischen Möglichkeiten, auf ihren
 zweiten und dritten sprachregionalen Senderketten in allen Ortschaften mit über 200
 Einwohnerinnen und Einwohnern.
 2 Nach Massgabe der frequenztechnischen Möglichkeiten gewährleistet die SRG die
-
 Verbreitung auf ihrer vierten Senderkette im Kanton Graubünden in rätoromanischer
 Sprache bis zur Bedienung aller Ortschaften mit über 200 Einwohnerinnen und
 Einwohnern.
@@ -3343,8 +3389,18 @@ Veranstalter nach Ziffer 4 gewährleisten in der Kernzone ihrer lokalen oder reg
 Regel in guter oder genügender Qualität. Im gesamten lokalen oder regionalen
 Versorgungsgebiet ist möglichst flächendeckend eine genügende Versorgungs- und
 Empfangsqualität zu gewährleisten.
+100
+
+48
+
+Der Text dieser Empfehlungen kann auf Französisch oder Englisch unter www.itu.int
+eingesehen werden.
+
+Radio- und Fernsehverordnung
 
 3.3
+
+784.401
 
 Verzicht auf UKW-Frequenzen
 
@@ -3355,37 +3411,32 @@ sein Versorgungsgebiet mittels UKW-Frequenzen zu bedienen, in dem Masse entbinde
 
 diese nicht mehr für die Verbreitung von Radioprogrammen vergeben.
 
-48
-
-Radio- und Fernsehverordnung
-
 4
 
-784.401
+Versorgungsgebiete für die drahtlos-terrestrische Verbreitung
 
-Versorgungsgebiete für die Verbreitung im UKW-Band
-
-Konzessionen für die Verbreitung im UKW-Band werden an Radioveranstalter mit
-Leistungsauftrag in folgenden Versorgungsgebieten erteilt:
+Konzessionen für die drahtlos-terrestrische Verbreitung werden an Radioveranstalter
+mit Leistungsauftrag und Abgabenanteil in folgenden Versorgungsgebieten erteilt:
 1.
-
 Region Genf
 Veranstalter:
-1 komplementäres, nicht gewinnorientiertes Programm
 Konzession:
-mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Agglomeration Genf
+Versorgungsgebiet:
 Kernzone:
+
+1 komplementäres, nicht gewinnorientiertes Programm
+mit Leistungsauftrag und Abgabenanteil
+Agglomeration Genf
 Agglomeration Genf
 
-2.
-
 Region Arc Lémanique
+2.
 Veranstalter:
 4
 Konzession:
 mit Leistungsauftrag
-Versorgungsgebiet: Kantone Genf und Waadt (ohne Bezirke Pays-d’Enhaut
+Versorgungsgebiet:
+Kantone Genf und Waadt (ohne Bezirke Pays-d’Enhaut
 und Aigle); Bezirk La Broye (FR); Gemeinde Villeneuve
 (VD)
 Kernzone:
@@ -3393,61 +3444,56 @@ Agglomerationen Genf, Lausanne und
 Yverdon-les- Bains; Bezirk Vevey; Gemeinden Payerne
 und Villeneuve; Autobahnen A1 Nyon –
 Yverdons-les-Bains und A9 Vevey – Vallorbe
-
 3.
-
 Region Chablais
 Veranstalter:
 1
 Konzession:
 mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Bezirke Monthey, Aigle, Pays d’Enhaut und Vevey;
+Versorgungsgebiet:
+Bezirke Monthey, Aigle, Pays d’Enhaut und Vevey;
 Autobahn A9 Ardon – Lausanne-Belmont
 Kernzone:
 Agglomeration Monthey-Aigle; Gemeinde St-Maurice;
 Autobahn A9 St-Maurice – Vevey
-
 4.
-
 Region Unterwallis
 Veranstalter:
 1
 Konzession:
 mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Unterwallis zwischen Siders und St-Maurice; Autobahn
+Versorgungsgebiet:
+Unterwallis zwischen Siders und St-Maurice; Autobahn
 A9 Visp – Aigle
 Kernzone:
 Agglomerationen Sitten und Siders; Gemeinden
 Martigny, Orsières und Verbier; Autobahn A9 Sitten –
 Evionnaz
 
-5.
-
-Region Oberwallis
-Veranstalter:
-1
-Konzession:
-mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Oberwallis bis Siders, Autobahn A9 Salgesch – Sitten
-Kernzone:
-Rhonetal von Fiesch bis Salgesch; Gemeinden Stalden,
-Zermatt, Saas-Fee und Leukerbad
-
-6.
-
-Region Arc Jurassien
-Veranstalter:
-2
-Konzession 1:
-mit Leistungsauftrag und Abgabenanteil;
 49
 
 784.401
 
 Fernmeldeverkehr
 
+5.
+Region Oberwallis
+Veranstalter:
+1
+Konzession:
+mit Leistungsauftrag und Abgabenanteil
+Versorgungsgebiet:
+Oberwallis bis Siders, Autobahn A9 Salgesch – Sitten
+Kernzone:
+Rhonetal von Fiesch bis Salgesch; Gemeinden Stalden,
+Zermatt, Saas-Fee und Leukerbad
+Region Arc Jurassien
+6.
+Veranstalter:
+2
+Konzession 1:
+mit Leistungsauftrag und Abgabenanteil;
 Auflage:
-
 der Veranstalter wird konzessionsrechtlich verpflichtet,
 täglich für die drei Regionen Kanton Neuenburg, Kanton
 Jura sowie die Bezirke im Kanton Bern Informationsleistungen zu erbringen, die sich auf die politischen,
@@ -3455,7 +3501,8 @@ wirtschaftlichen und kulturellen Besonderheiten dieser
 Teilgebiete beziehen.
 Konzession 2:
 mit Leistungsauftrag
-Versorgungsgebiet: Kantone Neuenburg und Jura; Bezirke Neuenstadt,
+Versorgungsgebiet:
+Kantone Neuenburg und Jura; Bezirke Neuenstadt,
 Courtelary, Moutier und Biel (BE); Agglomeration
 Yverdon; Gemeinden rund um den Neuenburgersee,
 Gemeinden am linken Bielerseeufer zwischen Biel und
@@ -3473,91 +3520,90 @@ Gemeinden St-Imier, Tramelan, Tavannes und Moutier;
 Autobahn A16 Moutier – Péry-Reuchenette; Strecken
 Sonceboz – La Chaux-de-Fonds, Moutier – Delsberg
 7.
-
 Region Freiburg (französischsprachiges Programm)
 Veranstalter:
 1 (integrierter Bestandteil eines zweisprachigen Radios)
 Konzession:
 mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Bezirke La Broye, La Sarine, La Glâne, La Veveyse,
+Versorgungsgebiet:
+Bezirke La Broye, La Sarine, La Glâne, La Veveyse,
 La Gruyère (FR), Payerne und Avenches (VD);
 Agglomeration Freiburg; Bezirk See westlich der Linie
 Muntelier – Barberêche
 Kernzone:
 Agglomeration Freiburg, Autobahn A12 Düdingen
 –Châtel-St-Denis
-
-8.
-
 Region Freiburg (deutschsprachiges Programm)
+8.
 Veranstalter:
 1 (integraler Bestandteil eines zweisprachigen Radios)
 Konzession:
 mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Bezirke La Sarine, See und Sense; Autobahn A 12
-Thörishaus – Bern-Forsthaus, Autobahn A1 Kerzers –
-Bern-Forsthaus
-Kernzone:
-Agglomeration Freiburg; Gemeinden Murten und
-Kerzers; Autobahn A1 Murten – Bern-Brünnen, Autobahn A12 Freiburg – Thörishaus
-
-9.
-
-Region Biel
-Veranstalter:
-Konzession:
 
 50
 
-1 (zwei parallele Programme in deutscher und
-französischer Sprache)
-mit Leistungsauftrag und Abgabenanteil
-
 Radio- und Fernsehverordnung
+
+Versorgungsgebiet:
+Kernzone:
+
+9.
+Region Biel
+Veranstalter:
+Konzession:
+Versorgungsgebiet:
+Kernzone:
+10.
+Region Bern
+Veranstalter:
+Konzession:
+Versorgungsgebiet:
+
+Kernzone:
 
 784.401
 
-Versorgungsgebiet: Agglomerationen Biel und Grenchen; Bezirke Nidau,
+Bezirke La Sarine, See und Sense; Autobahn A 12
+Thörishaus – Bern-Forsthaus, Autobahn A1 Kerzers –
+Bern-Forsthaus
+Agglomeration Freiburg; Gemeinden Murten und
+Kerzers; Autobahn A1 Murten – Bern-Brünnen, Autobahn A12 Freiburg – Thörishaus
+1 (zwei parallele Programme in deutscher und
+französischer Sprache)
+mit Leistungsauftrag und Abgabenanteil
+Agglomerationen Biel und Grenchen; Bezirke Nidau,
 Büren, Aarberg (ohne Gemeinde Meikirch), Neuenstadt
 und Erlach; Gemeinden Kerzers und Fräschels
-Kernzone:
 Agglomeration Biel; Gemeinde Lyss; Strecke Biel –
 Neuenstadt
-10.
-
-Region Bern
-Veranstalter:
 2
-Konzession:
 mit Leistungsauftrag
-Versorgungsgebiet: Bezirke Bern, Fraubrunnen, Konolfingen, Seftigen,
+Bezirke Bern, Fraubrunnen, Konolfingen, Seftigen,
 Schwarzenburg und Laupen; Gemeinde Meikirch; Autobahn A1 Bern – Koppigen, Autobahn A6 Bern –
 Thun-Nord
-Kernzone:
 Agglomeration Bern
 
 11.
-
 Region Bern-Stadt
 Veranstalter:
 1 (komplementäres, nicht gewinnorientiertes Programm)
 Konzession:
 mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Bezirke Bern und Fraubrunnen; Gemeinden Meikirch,
+Versorgungsgebiet:
+Bezirke Bern und Fraubrunnen; Gemeinden Meikirch,
 Frauenkappelen und Kehrsatz; Autobahn A1 Bern –
 Koppigen, Autobahn A 6 Bern – Thun-Nord
 Kernzone:
 Agglomeration Bern nordöstlich bis Münchenbuchsee
 und Schönbühl, südlich bis Köniz/Kehrsatz
-
 12.
-
 Region Berner Oberland
 Veranstalter:
 1
 Konzession:
 mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Bezirke Thun, Niedersimmental, Obersimmental,
+Versorgungsgebiet:
+Bezirke Thun, Niedersimmental, Obersimmental,
 Saanen, Frutigen, Interlaken und Oberhasli; Autobahn A6
 Thun – Bern-Ostring, Gürbetal bis Belp
 Kernzone:
@@ -3567,57 +3613,55 @@ Gstaad, Schönried, Zweisimmen, Lenk, Adelboden,
 Frutigen, Kandersteg, Lauterbrunnen, Wengen, Mürren,
 Grindelwald und Meiringen
 
-13.
+51
 
+784.401
+
+Fernmeldeverkehr
+
+13.
 Region Emmental
 Veranstalter:
 1
 Konzession:
 mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Bezirke Fraubrunnen, Burgdorf, Trachselwald, Konolfingen, Signau und Entlebuch; Bezirke Wangen und Aarwangen südlich der Kantonsstrasse Herzogenbuchsee –
+Versorgungsgebiet:
+Bezirke Fraubrunnen, Burgdorf, Trachselwald, Konolfingen, Signau und Entlebuch; Bezirke Wangen und Aarwangen südlich der Kantonsstrasse Herzogenbuchsee –
 Langenthal; südlicher Teil des Bezirks Willisau, begrenzt
 durch die Kantonsstrasse Huttwil – Ettiswil; Gemeinde
 Wolhusen; Autobahn A6/A1 Thun-Nord –
 Bern-Wankdorf – Schönbühl sowie die östlich davon
 liegenden Gemeinden im Bezirk Bern
-
-51
-
-784.401
 Kernzone:
-
-Fernmeldeverkehr
-
 Bezirke Entlebuch, Signau und Trachselwald;
 Gemeinden Rohrbach, Burgdorf und Oberburg; Strecke
 Signau – Oberdiessbach
-
 14.
-
 Region Solothurn-Olten
 Veranstalter:
 1
 Konzession:
 mit Leistungsauftrag
-Versorgungsgebiet: Kanton Solothurn ohne Bezirke Thierstein und Dorneck;
+Versorgungsgebiet:
+Kanton Solothurn ohne Bezirke Thierstein und Dorneck;
 Bezirke Wangen a. A. und Büren (ohne Gemeinden südwestlich von Büren a. A.); Bezirke Aarwangen und
 Fraubrunnen nördlich der Linie Langenthal – Fraubrunnen; Gemeinden Aarau, Aarburg, Rothrist, Oftringen und
 Zofingen; Autobahn A1 Bern-Wankdorf – Suhr
 Kernzone:
 Jurasüdfuss von Grenchen bis Olten; Gemeinden
 Herzogenbuchsee, Langenthal, Aarburg, Rothrist, Oftringen und Zofingen; Autobahn A1 Oftringen – Rüdtligen
-
 15.
-
 Region Aargau
 Veranstalter:
-1
 Konzession:
+Versorgungsgebiet:
+Kernzone:
+
+1
 mit Leistungsauftrag
-Versorgungsgebiet: Kanton Aargau; Bezirke Gösgen, Olten (SO) und
+Kanton Aargau; Bezirke Gösgen, Olten (SO) und
 Dietikon (ZH); Raum Zürich-Höngg/Altstetten; Strecke
 Sursee – Zofingen
-Kernzone:
 Agglomerationen Aarau, Lenzburg, Wohlen, Baden
 –Brugg und Olten – Zofingen (ohne Gemeinden westlich
 der Linie Trimbach – Rothrist); Gemeinden im Limmattal
@@ -3625,119 +3669,119 @@ von Neuenhof bis Spreitenbach; Autobahn A3 von der
 Verzweigung Birrfeld bis Stein AG
 
 16.
-
 Region Aargau-Mitte
 Veranstalter:
 1 (komplementäres, nicht gewinnorientiertes Programm)
 Konzession:
 mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Agglomerationen Aarau, Lenzburg, Baden –Brugg und
+Versorgungsgebiet:
+Agglomerationen Aarau, Lenzburg, Baden –Brugg und
 Olten – Zofingen (ohne Gemeinden westlich der Linie
 Trimbach – Rothrist); Autobahn A1 Aarburg –
 Wettingen/Baden; Strecke Lenzburg – Wohlen
-Kernzone:
-Agglomerationen Aarau, Lenzburg, Baden – Brugg und
-Olten – Zofingen (ohne Gemeinden westlich der Linie
-Trimbach – Rothrist); Autobahn A1 Aarburg –
-Wettingen/Baden
-
-17.
-
-Region Basel
-Veranstalter:
-2
-Konzession:
-mit Leistungsauftrag
-Versorgungsgebiet: Kantone Basel-Stadt und Basel-Landschaft; Bezirke
-Dorneck, Thierstein (SO), Rheinfelden und Laufenburg
-(AG)
-
 52
 
 Radio- und Fernsehverordnung
 
 Kernzone:
 
+17.
+Region Basel
+Veranstalter:
+Konzession:
+Versorgungsgebiet:
+Kernzone:
+
 784.401
 
+Agglomerationen Aarau, Lenzburg, Baden – Brugg und
+Olten – Zofingen (ohne Gemeinden westlich der Linie
+Trimbach – Rothrist); Autobahn A1 Aarburg –
+Wettingen/Baden
+2
+mit Leistungsauftrag
+Kantone Basel-Stadt und Basel-Landschaft; Bezirke
+Dorneck, Thierstein (SO), Rheinfelden und Laufenburg
+(AG)
 Agglomeration Basel, südlich bis Aesch, östlich bis
 Rheinfelden; Gemeinden Liestal, Sissach und Gelterkinden; Autobahn A 2 Basel bis und mit Belchentunnel
 
 18.
-
 Region Basel-Stadt
 Veranstalter:
 1 (komplementäres, nicht gewinnorientiertes Programm)
 Konzession:
 mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet Agglomeration Basel ohne Gemeinden südlich der Linie
+Versorgungsgebiet
+Agglomeration Basel ohne Gemeinden südlich der Linie
 Dornach – Liestal; ohne Gemeinden östlich der Linie
 Rheinfelden – Gelterkinden; Autobahn A 2 Basel bis und
 mit Belchentunnel
 Kernzone:
 Agglomeration Basel, südlich bis Aesch, südöstlich bis
 Liestal, östlich bis Kaiseraugst
-
 19.
-
 Region Innerschweiz West
 Veranstalter:
 1
 Konzession:
 mit Leistungsauftrag
-Versorgungsgebiet: Kantone Luzern, Ob- und Nidwalden und Zug; Agglomeration Schwyz; Bezirke Küssnacht a. R. und Gersau
+Versorgungsgebiet:
+Kantone Luzern, Ob- und Nidwalden und Zug; Agglomeration Schwyz; Bezirke Küssnacht a. R. und Gersau
 (SZ); Gemeinden Arth, Lauerz und Steinerberg; Autobahn A2 Beckenried – Altdorf, Strecke Brunnen – Altdorf
 Kernzone:
 Kanton Zug; Agglomerationen Luzern und Schwyz;
 Autobahn A2 Dagmersellen – Altdorf; Strecken Brunnen
 – Altdorf, Hergiswil – Brünigpass, Stans – Sarnen, Stans
 – Engelberg
-
 20.
-
 Region Luzern
 Veranstalter:
-1 (komplementäres, nicht gewinnorientiertes Programm)
 Konzession:
-mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Agglomeration Luzern; Kanton Obwalden (ohne Gemeinde Lungern)
+Versorgungsgebiet:
 Kernzone:
+
+1 (komplementäres, nicht gewinnorientiertes Programm)
+mit Leistungsauftrag und Abgabenanteil
+Agglomeration Luzern; Kanton Obwalden (ohne Gemeinde Lungern)
 Agglomeration Luzern
 
 21.
-
 Region Innerschweiz Nord
 Veranstalter:
 1
 Konzession:
 mit Leistungsauftrag
-Versorgungsgebiet: Kantone Zug, Nidwalden und Schwyz (ohne Bezirke
+
+53
+
+784.401
+Versorgungsgebiet:
+
+Kernzone:
+
+Fernmeldeverkehr
+
+Kantone Zug, Nidwalden und Schwyz (ohne Bezirke
 Höfe und March); Ämter Luzern, Willisau, Sursee und
 Hochdorf (LU); Bezirke Affoltern (ZH) und Muri (AG);
 Gemeinde Engelberg; Autobahn A2 Beckenried –
 Altdorf; Strecken Brunnen – Altdorf, Hergiswil – Giswil,
 Stans – Sarnen, Sihlbrugg – Adliswil
-Kernzone:
 Kanton Zug; Ämter Luzern und Hochdorf; Bezirke
 Affoltern, Küssnacht a. R. und Einsiedeln;
 Agglomeration Schwyz; Autobahn A2 Dagmersellen –
 Altdorf; Strecken Brunnen – Altdorf, Hergiswil – Giswil,
 Stans – Sarnen, Stans – Wolfenschiessen
 
-53
-
-784.401
-
-Fernmeldeverkehr
-
 22.
-
 Region Innerschweiz Süd
 Veranstalter:
 1
 Konzession:
 mit Leistungsauftrag
-Versorgungsgebiet: Kantone Zug, Schwyz, Glarus, Uri; Nidwalden und
+Versorgungsgebiet:
+Kantone Zug, Schwyz, Glarus, Uri; Nidwalden und
 Obwalden; Ämter Luzern, Sursee, Willisau und Hochdorf
 (LU); Wahlkreis See-Gaster (SG)
 Kernzone:
@@ -3745,15 +3789,14 @@ Kantone Zug und Schwyz; Amt Luzern; Gemeinde
 Glarus; Autobahn A2 von Luzern bis und mit Gotthardtunnel; Strecken Brunnen – Altdorf, Hergiswil – Giswil,
 Stans – Sarnen, Stans – Wolfenschiessen, Ziegelbrücke –
 Linthal, Schwanden – Elm
-
 23.
-
 Region Zürich-Glarus
 Veranstalter:
 3
 Konzession:
 mit Leistungsauftrag
-Versorgungsgebiet: Kantone Zürich und Glarus; Bezirke Höfe und March
+Versorgungsgebiet:
+Kantone Zürich und Glarus; Bezirke Höfe und March
 (SZ); Wahlkreis See-Gaster; Autobahn A1 Zürich –
 Neuenhof; südliches Freiamt zwischen Bünzen und Auw
 Kernzone:
@@ -3763,19 +3806,28 @@ Steinmaur – Neerach – Teufen; Gemeinden
 Winterthur, Rapperswil-Jona und Glarus, Autobahn
 A3/A53 Wollerau – Tuggen – Ziegelbrücke, Strecke
 Ziegelbrücke – Linthal
-
 24.
-
 Region Zürich
 Veranstalter:
 Konzession 1:
 Konzession 2:
 
+54
+
 2
 mit Leistungsauftrag
 komplementäres, nicht gewinnorientiertes Programm mit
 Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Bezirke Zürich, Dietikon, Dielsdorf (ohne Gemeinden
+
+Radio- und Fernsehverordnung
+
+Versorgungsgebiet:
+
+Kernzone:
+
+784.401
+
+Bezirke Zürich, Dietikon, Dielsdorf (ohne Gemeinden
 nördlich der Linie Otelfingen – Steinmaur – Neerach),
 Bülach (ohne Gemeinden nördlich von Hochfelden und
 Bülach bzw. nordöstlich der Linie Bülach – Winkel –
@@ -3784,15 +3836,6 @@ Effretikon-Illnau), Uster, Meilen (ohne Gemeinden
 südöstlich von Meilen), Horgen (ohne Gemeinden südöstlich von Hirzel und Horgen) und Affoltern (ohne
 Gemeinden südlich der Linie Affoltern – Aeugst);
 Limmattal bis Neuenhof; Autobahn A1 Zürich – Neuenhof
-
-54
-
-Radio- und Fernsehverordnung
-
-Kernzone:
-
-784.401
-
 Bezirke Zürich (sowie die umliegenden Gemeinden
 begrenzt durch Rümlang, Kloten, Bassersdorf, Lindau,
 Effretikon), Dietikon, Meilen (ohne Gemeinden südöstlich von Meilen), Horgen (ohne Gemeinden südöstlich
@@ -3801,57 +3844,58 @@ südlich der Linie Affoltern – Aeugst); Limmattal bis
 Neuenhof
 
 25.
-
 Region Stadt Zürich
 Veranstalter:
 1 Jugendradio
 Konzession:
 mit Leistungsauftrag
-Versorgungsgebiet: Stadt Zürich, Limmattal zwischen Schlieren und Neuenhof
+Versorgungsgebiet:
+Stadt Zürich, Limmattal zwischen Schlieren und Neuenhof
 Kernzone:
 Stadt Zürich
-
-26.
-
 Region Winterthur
+26.
 Veranstalter
 1 (komplementäres, nicht gewinnorientiertes Programm)
 Konzession:
 mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Bezirk Winterthur
+Versorgungsgebiet:
+Bezirk Winterthur
 Kernzone:
 Stadt Winterthur
-
 27.
-
 Region Schaffhausen
 Veranstalter:
 1
 Konzession:
 mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Kanton Schaffhausen; Bezirke Diessenhofen (TG) und
+Versorgungsgebiet:
+Kanton Schaffhausen; Bezirke Diessenhofen (TG) und
 Andelfingen (ZH); Gemeinden nördlich von Eglisau;
 Strecke Rheinklingen – Eschenz; Autobahn A4 Andelfingen – Winterthur-Wülflingen
 Kernzone:
 Agglomeration Schaffhausen; Bezirk Diessenhofen;
 Strecke Rheinklingen – Eschenz; Autobahn A4 Schaffhausen – Winterthur-Wülflingen
-
 28.
-
 Region Stadt Schaffhausen
 Veranstalter
 1 (komplementäres, nicht gewinnorientiertes Programm)
 Konzession:
 mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Agglomeration Schaffhausen
+Versorgungsgebiet:
+Agglomeration Schaffhausen
 Kernzone:
 Stadt Schaffhausen
+55
+
+784.401
+
+Fernmeldeverkehr
 
 29.
-
 Region Ostschweiz West
-Veranstalter
 1
+Veranstalter
 Konzession:
 mit Leistungsauftrag
 Auflage:
@@ -3859,14 +3903,8 @@ der Veranstalter wird konzessionsrechtlich verpflichtet,
 täglich für die bedienten Regionen in den Kantonen Zürich/Schaffhausen, Thurgau sowie St. Gallen Informationsleistungen zu erbringen, die sich auf die politischen,
 wirtschaftlichen und kulturellen Besonderheiten dieser
 Teilgebiete beziehen.
-
-55
-
-784.401
-
-Fernmeldeverkehr
-
-Versorgungsgebiet: Kanton Thurgau; Bezirke Winterthur, Bülach (ohne
+Versorgungsgebiet:
+Kanton Thurgau; Bezirke Winterthur, Bülach (ohne
 Gemeinden nördlich der Linie Eglisau – Glattfelden),
 Andelfingen, Pfäffikon, Uster und Hinwil (ZH); Wahlkreise Toggenburg, St. Gallen, Wil, Rorschach,
 See-Gaster (SG); Agglomeration Schaffhausen; Stadt
@@ -3876,9 +3914,8 @@ Agglomerationen Winterthur, Frauenfeld und Kreuzlingen; Bezirke Pfäffikon, Bül
 Münchwilen (TG); Wahlkreis Wil (SG); Gemeinden
 Weinfelden, Amriswil, Bischofszell, Arbon und Romanshorn; Strecken Winterthur – Andelfingen, Frauenfeld – Kreuzlingen, Frauenfeld – Amriswil, Weinfelden –
 Kreuzlingen – Amriswil
-30.
-
 Region Ostschweiz Ost
+30.
 Veranstalter:
 1
 Konzession:
@@ -3887,7 +3924,8 @@ Auflage:
 der Veranstalter wird konzessionsrechtlich verpflichtet,
 täglich für das Rheintal Informationsleistungen zu erbringen, die sich auf die politischen, wirtschaftlichen und
 kulturellen Besonderheiten dieses Teilgebietes beziehen.
-Versorgungsgebiet: Kanton St. Gallen; Halbkantone Appenzell; Bezirke
+Versorgungsgebiet:
+Kanton St. Gallen; Halbkantone Appenzell; Bezirke
 Arbon, Bischofszell (TG) und Landquart (GR); Kreise
 Seewis und Schiers (GR); Strecke Walenstadt – Weesen –
 Amden
@@ -3896,9 +3934,7 @@ Agglomerationen St. Gallen und Arbon-Rorschach;
 Wahlkreise Sarganserland, Werdenberg und Rheintal;
 Strecke St. Gallen – Appenzell; Gemeinden am linken
 Ufer des Walensees
-
 31.
-
 Region Stadt St. Gallen
 Veranstalter:
 1 (komplementäres, nicht gewinnorientiertes Programm)
@@ -3907,33 +3943,33 @@ mit Leistungsauftrag und Abgabenanteil
 Auflage:
 der Veranstalter wird konzessionsrechtlich verpflichtet,
 einen besonderen Beitrag zur Ausbildung von Medienschaffenden nach Art. 33 Abs. 2 RTVV zu leisten.
-Versorgungsgebiet: Stadt St. Gallen
+Versorgungsgebiet:
+Stadt St. Gallen
+56
+
+Radio- und Fernsehverordnung
+
 Kernzone:
+
+784.401
+
 Stadt St. Gallen
 
 32.
-
 Region Südostschweiz
 Veranstalter:
 1
 Konzession:
 mit Leistungsauftrag und Abgabenanteil
-
-56
-
-Radio- und Fernsehverordnung
-
-784.401
-
 Auflagen:
-
 a. der Veranstalter wird konzessionsrechtlich verpflichtet, täglich für die Bezirke Maloja, Bernina und Inn
 Informationsleistungen zu erbringen, die sich auf die
 politischen, wirtschaftlichen und kulturellen Besonderheiten dieser Teilgebiete beziehen;
 b. der Veranstalter wird konzessionsrechtlich verpflichtet, einen bestimmten Mindestanteil von Sendungen in
 rätoromanischer und italienischer Sprache zu verbreiten sowie die Zusammenarbeit mit den sprachlichkulturellen Organisationen Lia Rumantscha und Pro
 Grigioni Italiano zu pflegen.
-Versorgungsgebiet: Kantone Graubünden und Glarus (ohne Gemeinde
+Versorgungsgebiet:
+Kantone Graubünden und Glarus (ohne Gemeinde
 Bilten); Autobahn A 13 Landquart – Sargans, Autobahn
 A3 Sargans – Walenstadt – Walensee
 Kernzone:
@@ -3943,27 +3979,26 @@ Lenzerheide, Zernez, Scuol, Tarasp, Samnaun, Poschiavo
 und Glarus; Strecken Ardez – Ramosch und Tschierv –
 Müstair
 33.
-
 Region Sopraceneri
 Veranstalter:
 1
 Konzession:
 mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Sopraceneri, Bezirke Lugano und Moesa (GR); Autobahn
+Versorgungsgebiet:
+Sopraceneri, Bezirke Lugano und Moesa (GR); Autobahn
 A2 Lugano – Chiasso
 Kernzone:
 Agglomerationen Locarno und Bellinzona; Gemeinden
 rund um den Lago Maggiore bis Landesgrenze; Autobahn
 A2 Airolo – Monte Ceneri
-
 34.
-
 Region Sottoceneri
 Veranstalter:
 1
 Konzession:
 mit Leistungsauftrag und Abgabenanteil
-Versorgungsgebiet: Sottoceneri; Agglomerationen Locarno und Bellinzona;
+Versorgungsgebiet:
+Sottoceneri; Agglomerationen Locarno und Bellinzona;
 Autobahn A2 Airolo – Bellinzona
 Kernzone:
 Agglomerationen Lugano und Chiasso-Mendrisio;
@@ -3975,7 +4010,7 @@ Autobahn A2 Monte Ceneri – Chiasso
 
 Fernmeldeverkehr
 
-Anhang 299
+Anhang 2101
 (Art. 38 Bst. b)
 
 Regionale Fernsehveranstalter mit Abgabenanteil;
@@ -3996,16 +4031,17 @@ Versorgungsgebiete
 
 Konzessionen werden an Fernsehveranstalter mit Abgabenanteil in folgenden Versorgungsgebieten erteilt:
 1.
-
 Region Genf
-Versorgungsgebiet: Kanton Genf, Bezirk Nyon (VD)
+Versorgungsgebiet:
 Verbreitung:
+
+Kanton Genf, Bezirk Nyon (VD)
 über Leitungen und digital drahtlos-terrestrisch
 
-2.
-
 Region Waadt – Freiburg
-Versorgungsgebiet: Kantone Waadt und Freiburg; Bezirk Monthey (VS);
+2.
+Versorgungsgebiet:
+Kantone Waadt und Freiburg; Bezirk Monthey (VS);
 Gemeinde Céligny (GE)
 Auflagen:
 Der Veranstalter wird konzessionsrechtlich verpflichtet,
@@ -4013,14 +4049,18 @@ für den Kanton Freiburg Informationsleistungen zu
 erbringen, die sich auf die politischen, wirtschaftlichen
 und kulturellen Besonderheiten dieses Teilgebietes
 beziehen.
-
 3.
-
 Region Wallis
-Versorgungsgebiet: Kanton Wallis, Bezirk Aigle (VD)
+Versorgungsgebiet:
 Verbreitung:
-über Leitungen und digital drahtlos-terrestrisch
 Auflagen:
+
+101
+
+58
+
+Kanton Wallis, Bezirk Aigle (VD)
+über Leitungen und digital drahtlos-terrestrisch
 Der Veranstalter wird konzessionsrechtlich verpflichtet,
 je für den deutsch- und den französischsprachigen Teil
 des Versorgungsgebietes Informationsleistungen zu erbringen, die sich auf die politischen, wirtschaftlichen und
@@ -4028,38 +4068,34 @@ kulturellen Besonderheiten des Teilgebietes beziehen.
 Die Programme sind im entsprechenden Teilgebiet zu
 produzieren.
 
-99
-
 Eingefügt durch Ziff. II Abs. 1 der V vom 4. Juli 2007 (AS 2007 3555). Bereinigt gemäss
 Ziff. II der V vom 15. Juni 2012 (AS 2012 3667), der V vom 5. Nov. 2014 (AS 2014 3849)
 und Ziff. I (Ersatz von Ausdrücken) der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016
 (AS 2016 2151).
-
-58
 
 Radio- und Fernsehverordnung
 
 784.401
 
 4.
-
 Region Arc Jurassien
-Versorgungsgebiet: Kantone Jura und Neuenburg; Bezirke La Neuveville,
+Versorgungsgebiet:
+Kantone Jura und Neuenburg; Bezirke La Neuveville,
 Courtelary, Moutier (BE), Grandson und Yverdon (VD)
-
 5.
-
 Region Bern
-Versorgungsgebiet: Kanton Bern (ohne Bezirke La Neuveville, Courtelary
+Versorgungsgebiet:
+
+Kanton Bern (ohne Bezirke La Neuveville, Courtelary
 und Moutier); Bezirke Solothurn, Lebern, Wasseramt;
 Bucheggberg (SO), See, Sense, Greyerz, Saane und
 La Broye (FR), Avenches und Payerne (VD);
 Amt Entlebuch (LU)
 
 6.
-
 Region Biel/Bienne
-Versorgungsgebiet: Bezirke Biel/Bienne, Nidau, Erlach, Aarberg, Büren,
+Versorgungsgebiet:
+Bezirke Biel/Bienne, Nidau, Erlach, Aarberg, Büren,
 La Neuveville, Courtelary, Moutier (BE), See (FR);
 Agglomeration Grenchen
 Auflagen:
@@ -4068,31 +4104,29 @@ je für den deutsch- und den französischsprachigen Teil
 des Versorgungsgebietes Informationsleistungen zu
 erbringen, welche sich auf die politischen, wirtschaftlichen und kulturellen Besonderheiten des Teilgebietes
 beziehen.
-
 7.
-
 Region Basel
-Versorgungsgebiet: Kantone Basel-Stadt und Basel-Landschaft; Bezirke
+Versorgungsgebiet:
+
+Kantone Basel-Stadt und Basel-Landschaft; Bezirke
 Rheinfelden und Laufenburg (AG), Thierstein und Dorneck (SO)
 
-8.
-
 Region Aargau – Solothurn
-Versorgungsgebiet: Kantone Aargau und Solothurn; Bezirke Wangen,
+8.
+Versorgungsgebiet:
+Kantone Aargau und Solothurn; Bezirke Wangen,
 Aarwangen (BE), Willisau, Sursee (LU), Dielsdorf und
 Dietikon (ZH)
-
-9.
-
 Region Innerschweiz
-Versorgungsgebiet: Kantone Luzern, Zug, Ob- und Nidwalden, Schwyz und
+9.
+Versorgungsgebiet:
+Kantone Luzern, Zug, Ob- und Nidwalden, Schwyz und
 Uri; Bezirke Zofingen, Kulm, Muri (AG) und Affoltern
 (ZH)
-
-10.
-
 Region Zürich-Nordostschweiz
-Versorgungsgebiet: Kantone Zürich, Schaffhausen und Thurgau; Wahlkreis
+10.
+Versorgungsgebiet:
+Kantone Zürich, Schaffhausen und Thurgau; Wahlkreis
 Wil (SG)
 Auflagen:
 Der Veranstalter wird konzessionsrechtlich verpflichtet,
@@ -4107,37 +4141,36 @@ Teilgebiete beziehen.
 Fernmeldeverkehr
 
 11.
-
 Region Ostschweiz
-Versorgungsgebiet: Kantone St. Gallen, Appenzell Ausserrhoden und
+Versorgungsgebiet:
+Kantone St. Gallen, Appenzell Ausserrhoden und
 Appenzell Innerrhoden; Bezirke Arbon und Bischofszell
 (TG)
-
 12.
-
 Region Südostschweiz
-Versorgungsgebiet: Kantone Graubünden und Glarus; Wahlkreise Sarganserland und Werdenberg (SG)
+Versorgungsgebiet:
+Kantone Graubünden und Glarus; Wahlkreise Sarganserland und Werdenberg (SG)
 Auflagen:
 Der Veranstalter wird konzessionsrechtlich verpflichtet,
 für den Kanton Glarus Informationsleistungen zu erbringen, die sich auf die politischen, wirtschaftlichen und
 kulturellen Besonderheiten dieses Teilgebietes beziehen.
 Verbreitung:
 über Leitungen und drahtlos-terrestrisch
-
 13.
-
 Region Tessin
-Versorgungsgebiet: Kanton Tessin; Bezirk Moesa (GR)
+Versorgungsgebiet:
 Verbreitung:
-über Leitungen und drahtlos-terrestrisch
 
 60
+
+Kanton Tessin; Bezirk Moesa (GR)
+über Leitungen und drahtlos-terrestrisch
 
 784.401
 
 Radio- und Fernsehverordnung
 
-Anhang 3100
+Anhang 3102
 (Art. 52 Abs. 2)
 
 Liste der über Leitungen zu verbreitenden
@@ -4174,7 +4207,7 @@ Rai Uno
 In der Sprache der jeweiligen Sprachregion:
 –
 
-100
+102
 
 Euronews
 
