@@ -4,8 +4,8 @@ sr: "747.224.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/467"
 title: "Verordnung des UVEK vom 11. Juni 2010 über die Inkraftsetzung der Verordnung über das Schiffspersonal auf dem Rhein"
 lang: "de"
-version: "2016-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20161201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20161201-de-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20171201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20171201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des UVEK
 
 747.224.121
 
-vom 11. Juni 2010 (Stand am 1. Dezember 2016)
+vom 11. Juni 2010 (Stand am 1. Dezember 2017)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -42,9 +42,14 @@ AS 2010 3403
 SR 747.201
 2
 Der Text dieser Verordnung wird nicht in der AS veröffentlicht (AS 2011 3655, 2012 703
-7155, 2013 743, 2015 367 2361 2363, 2016 525 2599). Er kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet unter
-www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Verordnung über das Schiffspersonal auf dem Rhein abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern
-(www.bundespublikationen.admin.ch) erhältlich.
+7155, 2013 743, 2015 367 2361 2363, 2016 525 2599, 2017 669 und 699). Er kann beim
+Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet
+unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften >
+Internationale Vereinbarungen > Verordnung über das Schiffspersonal auf dem Rhein
+oder www.ccr-zkr.org > Dokumente > ZKR Verordnungen > Verordnung über das
+Schiffspersonal auf dem Rhein (in deutscher und französischer Sprache) abgerufen
+werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern
+erhältlich.
 
 1
 
