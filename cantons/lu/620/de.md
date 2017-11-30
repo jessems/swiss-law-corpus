@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "620"
 title: "Steuergesetz"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/51878/de"
+version: "2017-12-01"
+source: "https://www.lexfind.ch/tolv/51880/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9796"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 620
 Steuergesetz
 (StG)
-vom 22. November 1999 (Stand 1. April 2017)
+vom 22. November 1999 (Stand 1. Dezember 2017)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999 1, *
@@ -60,8 +60,8 @@ und Kapital fest.
 
 3
 
-Der Beschluss des Kantonsrates, aufgrund dieses Gesetzes eine Staatssteuer von mehr
-als 1,60 Einheiten zu beziehen, unterliegt dem fakultativen Referendum nach § 24 Unterabsatz e der Kantonsverfassung4. *
+Der Beschluss des Kantonsrates über die Festsetzung der Einheiten der zu beziehenden
+Staatssteuern unterliegt dem fakultativen Referendum nach § 24 Absatz 1e der Kantonsverfassung4, wenn mehr als 1,6 Einheiten festgesetzt werden und sich der Steuerfuss gegenüber dem Vorjahr erhöht. *
 4
 
 Liegt nach Ablauf des Rechnungsjahres kein Beschluss zu den Steuereinheiten vor, gelten die letzten gültig festgesetzten Steuereinheiten.
@@ -113,7 +113,7 @@ Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 2
 den §§ 2, 40 und 70 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die
 Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
-SRL Nr. 1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 1
 
 Nr. 620
 
@@ -3050,7 +3050,8 @@ müssen eine Rechtsmittelbelehrung enthalten.
 
 Ist der Aufenthalt einer steuerpflichtigen Person unbekannt oder befindet sie sich im
 Ausland, ohne in der Schweiz eine Vertretung zu haben, kann ihr die Eröffnung einer
-Verfügung oder eines Entscheids durch Publikation im Kantonsblatt rechtswirksam angezeigt werden.
+Verfügung oder eines Entscheids durch Publikation im Kantonsblatt rechtswirksam
+angezeigt werden.
 
 1.5.2.5 Verjährung
 
@@ -4222,7 +4223,7 @@ Schuldbetreibung und Konkurs ist nicht zulässig.
 
 Löschung im Handelsregister
 Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die
-Dienststelle Steuern des Kantons der Dienststelle Handelsregister und Staatsarchiv 22 angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind. *
+Dienststelle Steuern des Kantons der Dienststelle Handelsregister und Staatsarchiv22 angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind. *
 1
 
 § 206
@@ -5153,6 +5154,7 @@ Erlass
 Ingress
 §2
 § 2 Abs. 3
+§ 2 Abs. 3
 § 7 Abs. 1
 § 7 Abs. 3
 § 16
@@ -5208,13 +5210,13 @@ Ingress
 § 65 Abs. 2
 § 70 Abs. 1, c.
 § 70 Abs. 1, k.
-§ 70 Abs. 1, n.
 
 Beschlussdatum
 22.11.1999
 28.04.2008
 11.09.2006
 28.04.2008
+11.09.2017
 19.03.2007
 19.03.2007
 11.09.2006
@@ -5269,7 +5271,6 @@ Beschlussdatum
 11.09.2006
 11.09.2006
 28.04.2008
-09.03.2009
 09.03.2009
 
 Inkrafttreten
@@ -5277,6 +5278,7 @@ Inkrafttreten
 01.08.2008
 01.01.2007
 01.08.2008
+01.12.2017
 01.01.2008
 01.01.2008
 01.01.2007
@@ -5331,7 +5333,6 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.08.2008
-01.01.2010
 01.01.2010
 
 Änderung
@@ -5340,6 +5341,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -5394,13 +5396,13 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
 
 Fundstelle G
 K 1999 3078 | G 2000 1
 G 2008 256
 G 2007 9
 G 2008 285
+G 2017-101
 G 2007 108
 G 2007 108
 G 2007 9
@@ -5456,10 +5458,10 @@ G 2007 9
 G 2007 9
 G 2008 294
 G 2009 321
-G 2009 321
 
 94
 Element
+§ 70 Abs. 1, n.
 § 70 Abs. 2
 § 70 Abs. 3
 § 73 Abs. 1, c.
@@ -5524,10 +5526,10 @@ Titel 1.5.5.2
 § 222 Abs. 3
 § 225 Abs. 1
 § 225 Abs. 3
-§ 226 Abs. 1
 
 Nr. 620
 Beschlussdatum
+09.03.2009
 28.04.2008
 28.04.2008
 11.09.2006
@@ -5592,9 +5594,9 @@ Beschlussdatum
 11.09.2006
 11.09.2006
 09.03.2009
-11.09.2006
 
 Inkrafttreten
+01.01.2010
 01.08.2008
 01.08.2008
 01.01.2006
@@ -5659,9 +5661,9 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2010
-01.01.2007
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -5726,9 +5728,9 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 
 Fundstelle G
+G 2009 321
 G 2008 294
 G 2008 294
 G 2007 9
@@ -5793,10 +5795,10 @@ G 2009 321
 G 2007 9
 G 2006 277
 G 2009 321
-G 2006 277
 
 Nr. 620
 Element
+§ 226 Abs. 1
 § 226 Abs. 3
 § 228 Abs. 1
 § 228 Abs. 2
@@ -5833,6 +5835,7 @@ Titel 4.6
 
 95
 Beschlussdatum
+11.09.2006
 09.03.2009
 10.05.2010
 11.09.2006
@@ -5868,6 +5871,7 @@ Beschlussdatum
 11.09.2006
 
 Inkrafttreten
+01.01.2007
 01.01.2010
 01.01.2011
 01.01.2007
@@ -5903,6 +5907,7 @@ Inkrafttreten
 01.01.2007
 
 Änderung
+geändert
 eingefügt
 geändert
 geändert
@@ -5938,6 +5943,7 @@ aufgehoben
 aufgehoben
 
 Fundstelle G
+G 2006 277
 G 2009 321
 G 2010 129
 G 2007 9
@@ -6659,6 +6665,7 @@ Beschlussdatum
 01.12.2014
 01.12.2014
 14.03.2017
+11.09.2017
 
 Nr. 620
 Inkrafttreten
@@ -6695,6 +6702,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.04.2017
+01.12.2017
 
 Element
 § 101 Abs. 1
@@ -6730,6 +6738,7 @@ Titel 3.3.6
 § 61
 § 150 Abs. 5
 § 205 Abs. 1
+§ 2 Abs. 3
 
 Änderung
 geändert
@@ -6762,6 +6771,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -6800,3 +6810,4 @@ G 2015 60
 G 2015 61
 G 2015 63
 G 2017-049
+G 2017-101
