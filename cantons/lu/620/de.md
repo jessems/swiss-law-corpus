@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "620"
 title: "Steuergesetz"
 lang: "de"
-version: "2017-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/620/versions/3042/show_as_json"
+version: "2017-12-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/620/versions/3153/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9796"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 (StG)
 
-vom 22.11.1999 (Stand 01.04.2017)
+vom 22.11.1999 (Stand 01.12.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -41,7 +41,7 @@ beschliesst:
 
 <sup>2</sup> Der Kantonsrat[^2] setzt jährlich im Anschluss an die Genehmigung des Voranschlags auf Antrag des Regierungsrates durch Kantonsratsbeschluss[^3] die zu beziehenden Staatssteuern in Einheiten oder Bruchteilen von Einheiten für Vermögen, Einkommen, Gewinn und Kapital fest.
 
-<sup>3</sup> Der Beschluss des Kantonsrates, aufgrund dieses Gesetzes eine Staatssteuer von mehr als 1,60 Einheiten zu beziehen, unterliegt dem fakultativen Referendum nach § 24 Unterabsatz e der Kantonsverfassung[^4]. \*
+<sup>3</sup> Der Beschluss des Kantonsrates über die Festsetzung der Einheiten der zu beziehenden Staatssteuern unterliegt dem fakultativen Referendum nach § 24 Absatz 1e der Kantonsverfassung[^4], wenn mehr als 1,6 Einheiten festgesetzt werden und sich der Steuerfuss gegenüber dem Vorjahr erhöht. \*
 
 <sup>4</sup> Liegt nach Ablauf des Rechnungsjahres kein Beschluss zu den Steuereinheiten vor, gelten die letzten gültig festgesetzten Steuereinheiten.
 
@@ -2506,6 +2506,7 @@ K 1999 3078 | G 2000 1
 | Ingress | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
 | § 2 | 11.09.2006 | 01.01.2007 | geändert | G 2007 9 |
 | § 2 Abs. 3 | 28.04.2008 | 01.08.2008 | geändert | G 2008 285 |
+| § 2 Abs. 3 | 11.09.2017 | 01.12.2017 | geändert | G 2017-101 |
 | § 7 Abs. 1 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 7 Abs. 3 | 19.03.2007 | 01.01.2008 | eingefügt | G 2007 108 |
 | § 16 | 11.09.2006 | 01.01.2007 | Titel geändert | G 2007 9 |
@@ -2823,11 +2824,12 @@ K 1999 3078 | G 2000 1
 | 01.12.2014 | 01.01.2016 | § 61 | geändert | G 2015 61 |
 | 01.12.2014 | 01.01.2016 | § 150 Abs. 5 | geändert | G 2015 63 |
 | 14.03.2017 | 01.04.2017 | § 205 Abs. 1 | geändert | G 2017-049 |
+| 11.09.2017 | 01.12.2017 | § 2 Abs. 3 | geändert | G 2017-101 |
 
 [^1]: GR 1999 405
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 2, 40 und 70 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 [^3]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
-[^4]: SRL Nr. 1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^4]: SRL Nr. 1
 [^5]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 [^6]: SR 642.14. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^7]: SRL Nr. 660
