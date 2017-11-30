@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/928"
 title: "Verordnung vom 7. Dezember 2007 über die Gebühren im Fernmeldebereich (Fernmeldegebührenverordnung, GebV-FMG)"
 short: "GebV-FMG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/928/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-928-20160101-de-pdf-a.pdf"
+version: "2017-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/928/20171201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-928-20171201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 784.106
 
 (Fernmeldegebührenverordnung, GebV-FMG)
-vom 7. Dezember 2007 (Stand am 1. Januar 2016)
+vom 7. Dezember 2007 (Stand am 1. Dezember 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 39 Absatz 5, 41 Absatz 1, 56 Absatz 4 und 62 Absatz 1
@@ -31,7 +31,6 @@ Verordnung regelt die Funkkonzessions- und Verwaltungsgebühren im
 Bereich des Fernmelderechts. Die Ansätze der Verwaltungsgebühren werden vom
 Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation
 geregelt.
-
 2 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
 
 mungen der Allgemeinen Gebührenverordnung vom 8. September 20042.
@@ -45,7 +44,6 @@ Erhebung wiederkehrender Gebühren
 
 Voraus.
 2 Sind für die Gebührenberechnung Angaben der Gebührenpflichtigen erforderlich,
-
 so kann sie die wiederkehrenden Gebühren jährlich im Nachhinein erheben.
 3 Die gebührenpflichtige Person muss der zuständigen Behörde die erforderlichen
 
@@ -71,12 +69,10 @@ Massgeblicher Zeitraum für die Gebührenberechnung
 1 Der für die Gebührenberechnung massgebliche Zeitraum beginnt am ersten Tag
 
 des Monats, der auf den Tag folgt, an dem der Grund der Gebührenerhebung vorliegt.
+
 2 Er endet am letzten Tag des Monats, in dem der Grund der Gebührenerhebung
-
 dahinfällt.
-3 Hat eine Änderung der tatsächlichen Verhältnisse Auswirkungen auf den Gebüh-
-
-renbetrag, so sind die neuen Gebühren ab dem ersten Tag des Monats geschuldet,
+3 Hat eine Änderung der tatsächlichen Verhältnisse Auswirkungen auf den Gebührenbetrag, so sind die neuen Gebühren ab dem ersten Tag des Monats geschuldet,
 der auf diese Änderung folgt.
 4 Die Gebühren, die in Zusammenhang mit den in den Zuständigkeitsbereich des
 
@@ -107,6 +103,7 @@ bei einer Dauer von mehr als 20 Tagen: die auf einen Monat berechnete Gebühr.
 2 Wird das Gesuch um eine Konzession von kurzer Dauer vor deren Erteilung zu-
 
 rückgezogen, so wird bei der gesuchstellenden Person eine einmalige Verwaltungsgebühr für die bis zum Rückzug des Gesuchs geleistete Arbeit erhoben.
+
 3 Im Fall eines Verzichtes einer bereits erteilten Konzession von kurzer Dauer sind
 
 geschuldet:
@@ -126,7 +123,6 @@ Nutzung des Frequenzspektrums ohne Konzession
 oder im Widerspruch zur Konzession
 
 1 Wer das Frequenzspektrum unrechtmässig ohne Konzession oder im Widerspruch
-
 zur Konzession nutzt, hat die Gebühren zu bezahlen, die für eine Konzessionierung
 angefallen wären.
 3
@@ -146,6 +142,7 @@ Fernmeldegebührenverordnung
 2 Für die Bestimmung des Berechnungszeitraums gilt als Grund der Gebührenerhe-
 
 bung im Sinn von Artikel 3 das Betreiben der Fernmeldeanlagen.
+
 3 Die Gebühren werden mit der Inbetriebnahme der Fernmeldeanlagen fällig.
 
 Art. 6
@@ -155,7 +152,7 @@ Ausnahmen von der Rückerstattung
 Die im Voraus erhobenen jährlichen und mehrjährigen Verwaltungsgebühren werden in folgenden Fällen nicht rückerstattet:5
 a.
 
-Widerruf von Adressierungselementen nach Artikel 11 Absatz 1 Buchstabe bd oder 24g der Verordnung vom 6. Oktober 19976 über die Adressierungselemente im Fernmeldebereich;
+Widerruf von Adressierungselementen nach Artikel 11 Absatz 1 Buchstabe b−d oder 24g der Verordnung vom 6. Oktober 19976 über die Adressierungselemente im Fernmeldebereich;
 
 b.
 
@@ -181,12 +178,12 @@ Richtfunk
 
 1 Als Richtfunkverbindung gilt:
 
+a.
+
 5
 6
 7
 8
-
-a.
 
 die Punkt-zu-Punkt-Strecke zwischen einem Sende- und einem Empfangsgerät, ungeachtet allfälliger passiver Umlenkungen;
 
@@ -214,15 +211,11 @@ Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
 Fernmeldeverkehr
 
 2 Die Funkkonzessionsgebühr für eine Richtfunkverbindung wird berechnet, indem
-
 der Frequenzgrundpreis mit den Faktoren für den Frequenzbereich, die Bandbreite
 und die Frequenzbandkategorie multipliziert wird.
-3 Der
-
-Frequenzgrundpreis beträgt jährlich 2 Franken. Für grenzüberschreitende
+3 Der Frequenzgrundpreis beträgt jährlich 2 Franken. Für grenzüberschreitende
 Verbindungen, bei denen nur ein Sende- oder Empfangsgerät in der Schweiz steht,
 beträgt er die Hälfte.
-
 4 Der Frequenzbereichsfaktor bestimmt sich wie folgt:
 Frequenzbereich
 
@@ -305,7 +298,6 @@ Bänder über 26 GHz
 
 Bandbreitefaktor berechnet sich, indem die zugeteilte Bandbreite durch
 25 kHz geteilt und das Ergebnis auf die nächste ganze Zahl aufgerundet wird.
-
 5 Der Raumfaktor beträgt für nationale Konzessionen 42 000. Für regionale Konzes-
 
 sionen berechnet er sich als Produkt von Flächenfaktor und Attraktivitätsfaktor:
@@ -328,26 +320,26 @@ Attraktivitätsfaktor
 400– 599
 600– 799
 800– 999
-1000–1199
-1200–1399
-1400–1599
-1600–1799
-1800–1999
-2000–2199
-2200–2399
-2400–2599
-2600–2799
-2800–2999
-3000–3199
-3200–3399
-3400–3599
-3600–3799
-3800–3999
-4000–4199
-4200–4399
-4400–4599
-4600–4799
-4800–4999
+1000– 1199
+1200– 1399
+1400– 1599
+1600– 1799
+1800– 1999
+2000– 2199
+2200– 2399
+2400– 2599
+2600– 2799
+2800– 2999
+3000– 3199
+3200– 3399
+3400– 3599
+3600– 3799
+3800– 3999
+4000– 4199
+4200– 4399
+4400– 4599
+4600– 4799
+4800– 4999
 5000 und grösser
 
 1,0
@@ -470,7 +462,6 @@ Fernmeldegebührenverordnung
 
 Bandbreitefaktor berechnet sich, indem die zugeteilte Bandbreite durch
 25 kHz geteilt wird.
-
 5 Der Frequenzklassenfaktor bestimmt sich wie folgt:
 
 a.
@@ -541,9 +532,7 @@ Vgl. VHF/UHF-Richtlinien des Bundesrates vom 2. Mai 2007 (BBl 2007 3441)
 
 Fernmeldeverkehr
 
-3 Der Bandbreitefaktor berechnet sich, indem derjenige Teil der in der Funkkonzes-
-
-sion zugeteilten Bandbreite, der nicht für die Verbreitung von Radio- und Fernsehprogrammen genutzt wird, durch 1 MHz geteilt wird.
+3 Der Bandbreitefaktor berechnet sich, indem derjenige Teil der in der Funkkonzession zugeteilten Bandbreite, der nicht für die Verbreitung von Radio- und Fernsehprogrammen genutzt wird, durch 1 MHz geteilt wird.
 4 Der Raumfaktor entspricht der Anzahl der zugeteilten Frequenzkanäle zur Versor-
 
 gung einer geografisch fest definierten Region11.
@@ -648,6 +637,23 @@ Aufhebung bisherigen Rechts
 
 Die Verordnung vom 6. Oktober 199716 über Gebühren im Fernmeldebereich wird
 aufgehoben.
+Art. 17a17
+
+Übergangsbestimmung zur Änderung vom 25. Oktober 2017
+
+1 Bis zur Aufgabe der analogen Verbreitung von Radioprogrammen entspricht die
+
+Funkkonzessionsgebühr der letztmals beim entsprechenden Veranstalter erhobenen
+Konzessionsabgabe nach Artikel 22 des Bundesgesetzes vom 24. März 200618 über
+Radio und Fernsehen; sie beträgt aber mindestens 10 000 Franken.
+2 Bei
+
+einer starken Reduktion des Verbreitungsgebiets kann eine Reduktion der
+Funkkonzessionsgebühr vorgesehen werden.
+3 Im Falle eines teilweisen Verzichts auf die Funkkonzession oder eines teilweisen
+
+Widerrufs der Funkkonzession wird die Funkkonzessionsgebühr reduziert, wenn
+sich dadurch die Anzahl versorgter Personen erheblich verringert.
 Art. 18
 
 Inkrafttreten
@@ -657,12 +663,17 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 14
 15
 16
+17
+18
 
 [AS 1993 3128, 1997 2452, 1998 2859, 2000 2877. AS 2009 5631 Art. 64]. Siehe heute:
 das BG vom 20. März 2009 (SR 745.1).
 SR 748.0
 [AS 1997 2895, 1999 381 1695, 2000 1097 3030, 2002 152, 2003 4777,
 2005 3387, 2007 1047]
+Eingefügt durch Anhang Ziff. 2 der V vom 25. Okt. 2017, in Kraft seit 1. Dez. 2017
+(AS 2017 5931).
+SR 784.40
 
 9
 
