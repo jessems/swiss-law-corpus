@@ -4,108 +4,74 @@ sr: "916.443.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/626"
 title: "Ordinanza dell'USAV del 4 novembre 2016 che istituisce provvedimenti per prevenire l'introduzione della malattia del dimagrimento cronico (Chronic wasting disease) da Norvegia, Svezia e Finlandia"
 lang: "it"
-version: "2016-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/626/20161105/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-626-20161105-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/626/20171202/it/xml/fedlex-data-admin-ch-eli-cc-2016-626-20171202-it-xml-2.xml"
+format: "akn"
 ---
 
 916.443.113
-Ordinanza dell’USAV
-che istituisce provvedimenti per prevenire l’introduzione
-della malattia del dimagrimento cronico (Chronic wasting
-disease) da Norvegia, Svezia e Finlandia
-del 4 novembre 2016 (Stato 5 novembre 2016)
+
+Ordinanza dell’USAV<br>che istituisce provvedimenti per prevenire l’introduzione della malattia del dimagrimento cronico (*Chronic wasting disease*) da Norvegia, Svezia e Finlandia
+
+del 4 novembre 2016 (Stato 2 dicembre 2017)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
-visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661 sulle
-epizoozie;
-visto l’articolo 5 capoverso 4 dell’ordinanza del 18 novembre 20152 concernente
-l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico
-con Stati membri dell’UE, Islanda e Norvegia,
+
+visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 1966[^1] sulle epizoozie;<br>visto l’articolo 5 capoverso 4 dell’ordinanza del 18 novembre 2015[^2] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Stati membri dell’UE, Islanda e Norvegia,
+
 ordina:
 
-Art. 1
+###### Art. 1 Scopo e oggetto
 
-Scopo e oggetto
+<sup>1</sup> La presente ordinanza ha lo scopo di prevenire l’introduzione della malattia del dimagrimento cronico (*Chronic wasting disease*) in Svizzera.
 
-1 La presente ordinanza ha lo scopo di prevenire l’introduzione della malattia del
+<sup>2</sup>
 
-dimagrimento cronico (Chronic wasting disease) in Svizzera.
-2 Essa disciplina l’importazione degli animali vivi della famiglia dei cervidi (Cervi-
+Essa disciplina l’importazione dei seguenti animali e delle seguenti sostanze provenienti da Norvegia, Svezia e Finlandia:
 
-dae) provenienti da Norvegia, Svezia e Finlandia.
-Art. 2
+- a. animali della famiglia dei cervidi (*Cervidae*);
+- b. richiami da caccia a base di urina derivata da cervidi.[^3]
 
-Importazione di animali vivi
+###### Art. 2 Importazione di animali vivi
 
 L’importazione di cervidi vivi provenienti dalle zone elencate nell’allegato è vietata.
-Art. 3
 
-Entrata in vigore
+###### Art. 2a[^4] Importazione di richiami da caccia a base di urina
+
+L’importazione di richiami da caccia a base di urina è vietata se l’urina deriva da cervidi provenienti dalle zone soggette a restrizioni indicate nell’allegato.
+
+###### Art. 3 Entrata in vigore
 
 La presente ordinanza entra in vigore il 5 novembre 2016.
 
-RU 2016 3719
-1
-RS 916.40
-2
-RS 916.443.11
-
-1
-
-916.443.113
-
-Produzione agricola
-
 Allegato
-(art. 2)
 
-Zone soggette a restrizioni
-1.
+(art. 2 e 2*a*)
 
-Finlandia
+# Zone soggette a restrizioni
 
-L'area situata tra la frontiera fra la Norvegia e la Finlandia e la recinzione per le
-renne fra la Norvegia e la Finlandia.
+## 1. Finlandia
 
-2.
+L'area situata tra la frontiera fra la Norvegia e la Finlandia e la recinzione per le renne fra la Norvegia e la Finlandia.
 
-Norvegia
+### 2. Norvegia
 
 Tutto il territorio della Norvegia.
 
-3.
-
-Svezia
+### 3. Svezia
 
 Le seguenti zone in Svezia:
-Contea
 
-Comuni
+| Contea | Comuni |
+|---|---|
+| Norrbotten | tutto il territorio |
+| Västerbotten | tutto il territorio |
+| Jämtland | tutto il territorio |
+| Västernorrland | tutto il territorio |
+| Dalarna | Älvdalen |
+| Gävleborg | Nordanstig, Hudiksvall e Söderhamn |
 
-Norrbotten
-
-tutto il territorio
-
-Västerbotten
-
-tutto il territorio
-
-Jämtland
-
-tutto il territorio
-
-Västernorrland
-
-tutto il territorio
-
-Dalarna
-
-Älvdalen
-
-Gävleborg
-
-Nordanstig, Hudiksvall e
-Söderhamn
-
-2
+[^1]: RS 916.40
+[^2]: RS 916.443.11
+[^3]: Nuovo testo giusta il n. I dell’O dell’USAV del 30 nov. 2017, in vigore dal 2 dic. 2017 (RU 2017 6519).
+[^4]: Introdotto dal n. I dell’O dell’USAV del 30 nov. 2017, in vigore dal 2 dic. 2017 (RU 2017 6519).
