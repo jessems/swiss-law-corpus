@@ -1,50 +1,104 @@
 ---
 jurisdiction: "AI"
 number: "656.010"
-title: "Grossratsbeschluss zur Festsetzung der Steuerparameter für das Jahr 2017"
+title: "Grossratsbeschluss zur Festsetzung der Steuerparameter für das Jahr 2018"
 lang: "de"
-version: "2016-12-05"
-source: "https://www.lexfind.ch/tolv/3853/de"
+version: "2017-12-04"
+source: "https://www.lexfind.ch/tolv/3857/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1129"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-1
+Kanton Appenzell Innerrhoden
 
 656.010
 
-Grossratsbeschluss
-zur Festsetzung der Steuerparameter für das Jahr 2017
-vom 5. Dezember 2016
-
-Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 3 Abs. 2 lit. a, Art. 38 Abs. 4, Art. 67 und Art. 75 Abs. 1 des Steuergesetzes vom 25. April 1999,
+Grossratsbeschluss zur Festsetzung der
+Steuerparameter für das Jahr 2018
+vom 4. Dezember 2017 (Stand 4. Dezember 2017)
+Der Grosse Rat des Kantons Appenzell I.Rh.,
+gestützt auf Art. 3 Abs. 2 lit. a, Art. 38 Abs. 4, Art. 67 und Art. 75 Abs. 1
+des Steuergesetzes vom 25. April 1999,
 beschliesst:
-
-I.
-
 Art. 1
-1.
+Der Steuerfuss für die Staatssteuer der natürlichen Personen für das Jahr
+2018 beträgt 96%.
+1
 
-Der Steuerfuss für die Staatssteuer der natürlichen Personen für das Jahr 2017
-beträgt 96%.
+Der Gewinnsteuersatz für die Staats-, Bezirks- und Gemeindesteuern der
+juristischen Personen für das Jahr 2018 beträgt 8%.
+2
 
-2.
+Der Kapitalsteuersatz für die Staats-, Bezirks- und Gemeindesteuern der
+Holding- und Verwaltungsgesellschaften für das Jahr 2018 beträgt 0.05
+Promille.
+3
 
-Der Gewinnsteuersatz für die Staats-, Bezirks- und Gemeindesteuern der juristischen Personen für das Jahr 2017 beträgt 8%.
+Der Kapitalsteuersatz für die Staats-, Bezirks- und Gemeindesteuern der
+übrigen juristischen Personen für das Jahr 2018 beträgt 0.5 Promille.
+4
 
-3.
+Der reduzierte Satz für die Besteuerung von Dividenden aus Kapitalgesellschaften bei qualifizierten Beteiligungen für das Jahr 2018 beträgt 40%.
+5
 
-Der Kapitalsteuersatz für die Staats-, Bezirks- und Gemeindesteuern der Holding- und Verwaltungsgesellschaften für das Jahr 2017 beträgt 0.05 Promille.
-
-4.
-
-Der Kapitalsteuersatz für die Staats-, Bezirks- und Gemeindesteuern der übrigen juristischen Personen für das Jahr 2017 beträgt 0.5 Promille.
-
-5.
-
-Der reduzierte Satz für die Besteuerung von Dividenden aus Kapitalgesellschaften bei qualifizierten Beteiligungen für das Jahr 2017 beträgt 40%.
-II.
+Art. 2
+1
 
 Dieser Beschluss tritt nach Annahme durch den Grossen Rat in Kraft.
+
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+656.010
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+04.12.2017
+
+04.12.2017
+
+Erlass
+
+Erstfassung
+
+-
+
+2
+
+656.010
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+04.12.2017
+
+04.12.2017
+
+Erstfassung
+
+-
+
+3
