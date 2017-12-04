@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Constitution de la République et canton de Genève, du 14 octobre 2012 (Cst.-GE)"
 short: "Cst-GE"
 lang: "fr"
-version: "2017-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20170612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20170612-fr-pdf-a.pdf"
+version: "2017-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20171205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20171205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de la République et canton de Genève
 131.234
 
 (Cst-GE)
-du 14 octobre 2012 (Etat le 12 juin 2017)1
+du 14 octobre 2012 (Etat le 5 décembre 2017)1
 
 Préambule
 Le peuple de Genève,
@@ -122,7 +122,7 @@ et de la préservation des ressources naturelles.
 
 2
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Art. 9
 
@@ -264,7 +264,7 @@ concernent.
 
 4
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Art. 22
 
@@ -398,7 +398,7 @@ accès à une activité économique privée et son libre exercice.
 
 6
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Art. 36
 
@@ -541,7 +541,7 @@ b)
 le refus d’une initiative sans contreprojet ou l’adoption d’un contreprojet
 pour autant que l’initiative ne soit pas retirée;
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 131.234
 
@@ -677,12 +677,16 @@ voix, mais au moins la majorité absolue des bulletins valables, y compris les b
 plus bref délai. La loi peut prévoir des exceptions.
 5 Si le nombre de candidatures est égal au nombre de sièges à pourvoir, l’élection est
 
-tacite. Cette règle ne s’applique pas au premier tour de l’élection du Conseil d’Etat,
-de la députation genevoise au Conseil des Etats et de l’exécutif communal.
+tacite. Cette règle ne s’applique pas au premier tour de l’élection du Conseil d’Etat
+et de la députation genevoise au Conseil des Etats.2
+
+2
 
 10
 
-République et canton de Genève.
+Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 22 oct. 2016. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 4, 2017 5481).
+
+République et canton de Genève. Constitution
 
 Chapitre III
 Art. 56
@@ -820,7 +824,7 @@ législative proposée à une augmentation d’impôt d’effet équivalent.
 ser ni un double refus, ni une double acceptation à l’alternative proposée.
 12
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Art. 67
 
@@ -966,7 +970,7 @@ n’est pas retirée.
 al. 1, let. b ou c, est soumise au corps électoral.
 14
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 131.234
 
@@ -1118,7 +1122,7 @@ position du Conseil d’Etat en qualité de membre de l’administration cantona
 
 16
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Art. 85
 
@@ -1253,7 +1257,7 @@ une couverture financière.
 
 18
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Art. 98
 
@@ -1390,7 +1394,7 @@ Conseil.
 
 20
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Art. 108
 
@@ -1526,7 +1530,7 @@ La publicité des audiences et des jugements est garantie. La loi prévoit les e
 
 22
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Art. 119
 
@@ -1669,7 +1673,7 @@ de gestion. Ces derniers sont soumis à l’approbation du Grand Conseil.
 
 24
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Art. 131
 
@@ -1811,7 +1815,7 @@ c)
 
 d’un maire et de deux adjoints dans les autres communes.
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 131.234
 
@@ -1948,7 +1952,7 @@ d’insertion.
 
 28
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Art. 150
 
@@ -2088,7 +2092,7 @@ Protection de la nature et du paysage
 
 30
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Art. 161
 
@@ -2233,7 +2237,7 @@ en matière hospitalière et ambulatoire, d’établissements médicaux, de soin
 
 32
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Art. 172
 
@@ -2371,7 +2375,7 @@ L’Etat assure la sécurité et l’ordre public.
 
 34
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Art. 184
 
@@ -2489,7 +2493,7 @@ transport public et de mobilité douce accompagnent les projets de constructions
 dédiés au logement, à l’emploi, au commerce et aux loisirs.
 3 L’Etat peut conclure des partenariats avec le secteur privé.
 
-Art. 192A2
+Art. 192A3
 
 Traversée du Lac
 
@@ -2505,14 +2509,14 @@ parallèlement au mode de financement prévu par la Confédération.
 Traversée du Lac pour aménager les rives avec les communes concernées, réduire
 les nuisances dans les zones urbanisées, renforcer l’efficacité des transports publics,
 favoriser la mobilité douce et créer de nouveaux espaces publics.
-2
+3
 
 36
 
 Accepté en votation populaire du 5 juin 2016, en vigueur depuis le 2 juil. 2016. Garantie
 de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 4, let. b, 1383).
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Section 9
 
@@ -2654,7 +2658,7 @@ seize semaines au moins en cas de maternité ou d’adoption.
 
 38
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Art. 206
 
@@ -2786,7 +2790,7 @@ travail adéquats.
 
 40
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Art. 217
 
@@ -2855,7 +2859,7 @@ Contrôle externe et révision
 
 Garantie et publication des constitutions cantonales
 
-2 La révision des comptes de l’Etat est assurée par la Cour des comptes.3
+2 La révision des comptes de l’Etat est assurée par la Cour des comptes.4
 
 Art. 223
 
@@ -2908,14 +2912,14 @@ Autorités
 leur mandat conformément à l’ancien droit.
 2 Leur renouvellement est régi par le nouveau droit.
 
-3
+4
 
 42
 
 Accepté en votation populaire du 28 fév. 2016, en vigueur depuis le 30 mars 2016.
 Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 4, let. a, 1383).
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 131.234
 
@@ -3064,7 +3068,7 @@ Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 
 131.234
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 Index des matières
 Les chiffres renvoient aux articles et divisions d’articles de la constitution
@@ -3287,7 +3291,7 @@ Députées/Députés
 
 46
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 131.234
 
@@ -3347,7 +3351,7 @@ Finances publiques 96 à 98, 108, 143, 152 à
 Fiscalité 155
 – Cour des comptes 52, 55, 129
 Force publique 184
-– exécutif communal 53, 55, 141
+– exécutif communal 53, 141
 Formation 152, 24, 193 à 199
 – Droit de vote 44, 45
 – Grand Conseil 52, 54, 81
@@ -3508,7 +3512,7 @@ Présidence
 
 48
 
-République et canton de Genève.
+République et canton de Genève. Constitution
 
 131.234
 
