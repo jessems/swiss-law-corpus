@@ -4,2189 +4,1687 @@ sr: "131.228"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga"
 title: "Costituzione del Cantone di Turgovia, del 16 marzo 1987"
 lang: "it"
-version: "2013-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga/20130311/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_873_833_773_fga-20130311-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga/20171205/it/xml/fedlex-data-admin-ch-eli-cc-1989-3_873_833_773_fga-20171205-it-xml-1.xml"
+format: "akn"
 ---
 
 131.228
 
-Traduzione1
+Traduzione*[^1]*
 
-Costituzione
-del Cantone di Turgovia
-del 16 marzo 1987 (Stato 11 marzo 2013)2
+Costituzione <br>del Cantone di Turgovia
 
-I. Statuto del Cantone
-§1
+del 16 marzo 1987 (Stato 5 dicembre 2017)[^2]
 
-Rapporti con la Confederazione e con gli altri Cantoni
+# I. Statuto del Cantone
 
-1 Il Cantone di Turgovia è un Cantone sovrano della Confederazione Svizzera.
-2 Esso sostiene la Confederazione nell’adempimento dei suoi compiti.
-3 Persegue la collaborazione con altri Cantoni e con le regioni estere vicine.
+###### § 1 Rapporti con la Confederazione e con gli altri Cantoni
 
-II. Principi legalitari
-A. Fondamenti
-§2
+<sup>1</sup> Il Cantone di Turgovia è un Cantone sovrano della Confederazione Svizzera.
 
-Esigenze poste all’operato statale
+<sup>2</sup> Esso sostiene la Confederazione nell’adempimento dei suoi compiti.
 
-1 Chiunque assuma compiti statali è tenuto a rispettare i principi legalitari della pre-
+<sup>3</sup> Persegue la collaborazione con altri Cantoni e con le regioni estere vicine.
 
-sente Costituzione.
-2 Qualsiasi attività statale deve avere una base legale, essere nell’interesse pubblico
+# II. Principi legalitari
 
-e proporzionata.
-§3
+## A. Fondamenti
 
-Uguaglianza giuridica
+###### § 2 Esigenze poste all’operato statale
+
+<sup>1</sup> Chiunque assuma compiti statali è tenuto a rispettare i principi legalitari della presente Costituzione.
+
+<sup>2</sup> Qualsiasi attività statale deve avere una base legale, essere nell’interesse pubblico e proporzionata.
+
+###### § 3 Uguaglianza giuridica
 
 L’uguaglianza dinanzi alla legge è garantita.
-§4
 
-Retroattività
+###### § 4 Retroattività
 
 Gli atti normativi retroattivi non devono comportare oneri supplementari per il singolo.
 
-Accettata nella votazione popolare del 4 dic. 1988, in vigore dal 1° gen. 1990. Garantita
-dall’AF il 4 dic. 1989 (FF 1989 III 1518 733).
-1
-Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della
-presente Raccolta.
-2
-La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il
-conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente
-dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi
-alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
+## B. Diritti fondamentali
 
-1
-
-131.228
-
-Costituzioni cantonali
-
-B. Diritti fondamentali
-§5
-
-Dignità umana
+###### § 5 Dignità umana
 
 Lo Stato rispetta e tutela la dignità e la libertà del singolo.
-§6
 
-Diritti di libertà
+###### § 6 Diritti di libertà
 
 I diritti di libertà sono garantiti, in particolare:
-1.
 
-la libertà personale;
+- 1. la libertà personale;
+- 2. la libertà e la protezione della sfera privata e segreta;
+- 3. la libertà di credo e di coscienza;
+- 4. la libertà d’informazione, di opinione e di stampa;
+- 5. la libertà di associazione e di riunione;
+- 6. la libertà dell’insegnamento e della ricerca scientifici nonché dell’attività artistica;
+- 7. la libera scelta della professione e il libero esercizio di un’attività economica;
+- 8. la libertà di domicilio.
 
-2.
+###### § 7 Garanzia della proprietà
 
-la libertà e la protezione della sfera privata e segreta;
+<sup>1</sup> La proprietà è garantita.
 
-3.
+<sup>2</sup> In caso di espropriazione o di equivalente restrizione della proprietà è dovuta piena indennità.
 
-la libertà di credo e di coscienza;
+###### § 8 Limiti
 
-4.
+<sup>1</sup> Le limitazioni dei diritti fondamentali richiedono una base legale e devono essere giustificate da un interesse pubblico preponderante.
 
-la libertà d’informazione, di opinione e di stampa;
+<sup>2</sup> I diritti fondamentali delle persone legate al Cantone da uno speciale rapporto di dipendenza possono inoltre essere limitati soltanto per quanto lo esiga lo scopo particolare di tale rapporto.
 
-5.
-
-la libertà di associazione e di riunione;
-
-6.
-
-la libertà dell’insegnamento e della ricerca scientifici nonché dell’attività artistica;
-
-7.
-
-la libera scelta della professione e il libero esercizio di un’attività economica;
-
-8.
-
-la libertà di domicilio.
-
-§7
-
-Garanzia della proprietà
-
-1 La proprietà è garantita.
-2 In caso di espropriazione o di equivalente restrizione della proprietà è dovuta piena
-
-indennità.
-§8
-
-Limiti
-
-1 Le limitazioni dei diritti fondamentali richiedono una base legale e devono essere
-
-giustificate da un interesse pubblico preponderante.
-2 I diritti fondamentali delle persone legate al Cantone da uno speciale rapporto di
-
-dipendenza possono inoltre essere limitati soltanto per quanto lo esiga lo scopo particolare di tale rapporto.
-§9
-
-Effetto orizzontale
+###### § 9 Effetto orizzontale
 
 I diritti fondamentali sono validi anche, per analogia, nei rapporti tra privati.
 
-2
+## C. Controllo del potere statale
 
-131.228
+###### § 10 Divisione dei poteri
 
-Turgovia
+L’organizzazione dello Stato e l’esercizio del potere statale poggiano sul principio della divisione dei poteri.
 
-C. Controllo del potere statale
-§ 10
+###### § 11 Pubblicità
 
-Divisione dei poteri
+<sup>1</sup> Gli atti normativi devono essere pubblicati.
 
-L’organizzazione dello Stato e l’esercizio del potere statale poggiano sul principio
-della divisione dei poteri.
-§ 11
+<sup>2</sup> Le autorità informano sulla loro attività.
 
-Pubblicità
+###### § 12 Diritto di petizione
 
-1 Gli atti normativi devono essere pubblicati.
-2 Le autorità informano sulla loro attività.
+Ognuno può rivolgere richieste o reclami alle autorità. Le autorità sono tenute a rispondere.
 
-§ 12
-
-Diritto di petizione
-
-Ognuno può rivolgere richieste o reclami alle autorità. Le autorità sono tenute a
-rispondere.
-§ 13
-
-Tutela giurisdizionale
+###### § 13 Tutela giurisdizionale
 
 Ognuno può esigere che i suoi diritti vengano tutelati.
-§ 14
 
-Garanzie procedurali
+###### § 14 Garanzie procedurali
 
-1 Nei procedimenti dinanzi alle autorità ognuno ha il diritto d’essere sentito e il di-
+<sup>1</sup> Nei procedimenti dinanzi alle autorità ognuno ha il diritto d’essere sentito e il diritto alla protezione della buona fede.
 
-ritto alla protezione della buona fede.
-2 Ognuno ha il diritto di prendere visione degli atti che lo concernono, per quanto
+<sup>2</sup> Ognuno ha il diritto di prendere visione degli atti che lo concernono, per quanto interessi pubblici o privati preponderanti non vi si oppongano.
 
-interessi pubblici o privati preponderanti non vi si oppongano.
-§ 15
-
-Segreto d’ufficio
+###### § 15 Segreto d’ufficio
 
 Nei rapporti con i privati e nel trattamento di dati personali, le autorità sono vincolate al segreto d’ufficio, nei limiti fissati dalla legge.
-§ 16
 
-Responsabilità
+###### § 16 Responsabilità
 
 Lo Stato risponde conformemente alla legge del danno causato dai suoi organi.
 
-III. Popolo e poteri dello Stato
-§ 17
+# III. Popolo e poteri dello Stato
 
-Principio
+###### § 17 Principio
 
 Qualsivoglia potere dello Stato emana dal Popolo.
 
-3
+###### § 18 Diritto di voto e eleggibilità
 
-131.228
-§ 18
+<sup>1</sup> Ogni cittadino svizzero residente nel Cantone ha diritto di voto se ha compiuto i 18 anni e non è interdetto per infermità o debolezza mentali.[^3] La legge disciplina l’esercizio del diritto di voto.
 
-Costituzioni cantonali
+<sup>2</sup> Chi ha diritto di voto è eleggibile a membro di un’autorità. La legge può prevedere condizioni tecniche di eleggibilità.
 
-Diritto di voto e eleggibilità
-
-1 Ogni cittadino svizzero residente nel Cantone ha diritto di voto se ha compiuto i 18
-
-anni e non è interdetto per infermità o debolezza mentali.3 La legge disciplina l’esercizio del diritto di voto.
-2 Chi ha diritto di voto è eleggibile a membro di un’autorità. La legge può prevedere
-condizioni tecniche di eleggibilità.
-
-§ 19
-
-Partecipazione degli stranieri
+###### § 19 Partecipazione degli stranieri
 
 Gli stranieri possono partecipare agli affari comunali a titolo consultivo, conformemente alla legge.
-§ 20
 
-Elezioni popolari
+###### § 20 Elezioni popolari
 
-1 Il Popolo elegge:
+<sup>1</sup>
 
-1.
+Il Popolo elegge:
 
-i membri del Gran Consiglio;
+- 1. i membri del Gran Consiglio;
+- 2. i membri del Consiglio di Stato;
+- 3. i deputati al Consiglio degli Stati;
+- 4. i presidenti, i membri e i membri supplenti dei tribunali distrettuali;
+- 5.[^4] …
+- 6.[^5] i giudici di pace.
 
-2.
+<sup>2</sup> La legge può prevedere altre elezioni popolari.
 
-i membri del Consiglio di Stato;
+<sup>3</sup>
 
-3.
+Il circondario elettorale è:
 
-i deputati al Consiglio degli Stati;
+- 1. il Distretto per i membri del Gran Consiglio;
+- 2. il Cantone per i membri del Consiglio di Stato e i deputati al Consiglio degli Stati;
+- 3. la circoscrizione amministrativa o giudiziaria negli altri casi.
 
-4.
+<sup>4</sup> Il Gran Consiglio è eletto secondo il sistema proporzionale. Tutte le altre elezioni si svolgono secondo il sistema maggioritario.
 
-i presidenti, i membri e i membri supplenti dei tribunali distrettuali;
-
-5.4 ...
-6.5 i giudici di pace.
-2 La legge può prevedere altre elezioni popolari.
-3 Il circondario elettorale è:
-
-1.
-
-il Distretto per i membri del Gran Consiglio;
-
-2.
-
-il Cantone per i membri del Consiglio di Stato e i deputati al Consiglio degli
-Stati;
-
-3.
-
-la circoscrizione amministrativa o giudiziaria negli altri casi.
-
-4 Il Gran Consiglio è eletto secondo il sistema proporzionale. Tutte le altre elezioni
-
-si svolgono secondo il sistema maggioritario.
-§ 21
-
-Principio maggioritario
+###### § 21 Principio maggioritario
 
 Nelle votazioni popolari, decide la maggioranza dei voti.
 
-3
-4
-5
+###### § 22 Votazione popolare in materia legislativa
 
-4
+Le leggi nonché i decreti del Gran Consiglio sui trattati internazionali e intercantonali sono sottoposti al voto del Popolo se 30 membri del Gran Consiglio si esprimono in tal senso o se 2000 aventi diritto di voto lo chiedono nei tre mesi dopo la pubblicazione.
 
-Accettato nella votazione popolare del 2 giu. 1991, in vigore dal 1° ago. 1991. Garanzia
-dell’AF del 9 ott. 1992 (FF 1992 VI 142 art. 1 n. 5, III 645).
-Abrogato nella votazione popolare del 29 nov. 2009, con effetto dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
-Accettato nella votazione popolare del 23 ott. 2011, in vigore dal 1° gen. 2012. Garanzia
-dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 4 2012 7005).
+###### § 23 Votazione popolare in materia finanziaria
 
-131.228
+<sup>1</sup> I decreti del Gran Consiglio che prevedano nuove spese uniche di oltre 3 000 000 di franchi o nuove spese annue ricorrenti di oltre 600 000 franchi sono sottoposti al voto del Popolo.
 
-Turgovia
+<sup>2</sup> I decreti del Gran Consiglio che prevedano nuove spese uniche di oltre 1 000 000 di franchi o nuove spese annue ricorrenti di oltre 200 000 franchi sono sottoposti al voto del Popolo se 2000 aventi diritto di voto lo chiedono nei tre mesi dopo la pubblicazione.
 
-§ 22
+<sup>3</sup> I decreti concernenti spese predeterminate che, quanto a destinazione e importanza, siano obbligatoriamente previste dal diritto federale o dalla legge non sottostanno al voto del Popolo.
 
-Votazione popolare in materia legislativa
+###### § 24 Votazione popolare concernente altre decisioni
 
-Le leggi nonché i decreti del Gran Consiglio sui trattati internazionali e intercantonali sono sottoposti al voto del Popolo se 30 membri del Gran Consiglio si esprimono in tal senso o se 2000 aventi diritto di voto lo chiedono nei tre mesi dopo la
-pubblicazione.
-§ 23
+<sup>1</sup> La legge può sottoporre a referendum facoltativo altre decisioni del Gran Consiglio.
 
-Votazione popolare in materia finanziaria
+<sup>2</sup> Il Gran Consiglio può, di moto proprio, sottoporre una sua decisione al voto del Popolo.
 
-1 I decreti del Gran Consiglio che prevedano nuove spese uniche di oltre 3 000 000
+###### § 25 Revoca
 
-di franchi o nuove spese annue ricorrenti di oltre 600 000 franchi sono sottoposti al
-voto del Popolo.
-2 I decreti del Gran Consiglio che prevedano nuove spese uniche di oltre 1 000 000
+<sup>1</sup> 20 000 aventi diritto di voto possono chiedere la revoca del Gran Consiglio o del Consiglio di Stato.
 
-di franchi o nuove spese annue ricorrenti di oltre 200 000 franchi sono sottoposti al
-voto del Popolo se 2000 aventi diritto di voto lo chiedono nei tre mesi dopo la pubblicazione.
-3 I decreti concernenti spese predeterminate che, quanto a destinazione e importanza,
+<sup>2</sup> Il termine per la raccolta delle firme è di tre mesi. La domanda dev’essere sottoposta al voto del Popolo entro un nuovo termine di tre mesi.
 
-siano obbligatoriamente previste dal diritto federale o dalla legge non sottostanno al
-voto del Popolo.
-§ 24
+<sup>3</sup> Se il Popolo decide la revoca, si procede a nuove elezioni nei tre mesi successivi.
 
-Votazione popolare concernente altre decisioni
+###### § 26 Iniziativa popolare
 
-1 La legge può sottoporre a referendum facoltativo altre decisioni del Gran Consi-
+<sup>1</sup> 4000 aventi diritto di voto possono chiedere l’emanazione, la modifica o l’abrogazione di disposizioni costituzionali o di legge.
 
-glio.
-2 Il Gran Consiglio può, di moto proprio, sottoporre una sua decisione al voto del
+<sup>2</sup> Il termine per la raccolta delle firme è di sei mesi.
 
-Popolo.
-§ 25
+<sup>3</sup> L’iniziativa può rivestire la forma di proposta generica o di progetto elaborato.
 
-Revoca
+<sup>4</sup> Un’iniziativa popolare può essere ritirata fintanto che non sia fissata la data della votazione. Ogni iniziativa popolare dev’essere provvista di una clausola di ritiro.
 
-1 20 000 aventi diritto di voto possono chiedere la revoca del Gran Consiglio o del
+###### § 27 Procedura in caso di iniziative popolari
 
-Consiglio di Stato.
-2 Il termine per la raccolta delle firme è di tre mesi. La domanda dev’essere sottopo-
+<sup>1</sup> Il Consiglio di Stato accerta la riuscita formale dell’iniziativa popolare.
 
-sta al voto del Popolo entro un nuovo termine di tre mesi.
-3 Se il Popolo decide la revoca, si procede a nuove elezioni nei tre mesi successivi.
+<sup>2</sup> Il Gran Consiglio si pronuncia sulla validità dell’iniziativa.
 
-§ 26
+<sup>3</sup> Il Gran Consiglio decide altresì se intende dare seguito all’iniziativa. Se la respinge, l’iniziativa dev’essere sottoposta al voto del Popolo.
 
-Iniziativa popolare
+<sup>4</sup> Se il Gran Consiglio contrappone un controprogetto all’iniziativa, gli aventi diritto di voto possono approvarli entrambi. Nella domanda risolutiva possono indicare a quale dei due danno la preferenza nel caso in cui entrambi risultino accettati.[^6]
 
-1 4000 aventi diritto di voto possono chiedere l’emanazione, la modifica o l’abroga-
+<sup>5</sup> …[^7]
 
-zione di disposizioni costituzionali o di legge.
-2 Il termine per la raccolta delle firme è di sei mesi.
-3 L’iniziativa può rivestire la forma di proposta generica o di progetto elaborato.
-4 Un’iniziativa popolare può essere ritirata fintanto che non sia fissata la data della
+###### § 28 Diritto di proposta nei confronti della Confederazione
 
-votazione. Ogni iniziativa popolare dev’essere provvista di una clausola di ritiro.
+Il diritto di proposta del Cantone nei confronti dell’Assemblea federale può essere esercitato mediante iniziativa popolare.
 
-5
+# IV. Autorità
 
-131.228
-§ 27
+## A. Principi organizzativi
 
-Costituzioni cantonali
+###### § 29 Incompatibilità
 
-Procedura in caso di iniziative popolari
+<sup>1</sup> Nessuno può far parte dell’autorità di vigilanza cui è direttamente subordinato.
 
-1 Il Consiglio di Stato accerta la riuscita formale dell’iniziativa popolare.
-2 Il Gran Consiglio si pronuncia sulla validità dell’iniziativa.
-3 Il Gran Consiglio decide altresì se intende dare seguito all’iniziativa. Se la respin-
+<sup>2</sup> I membri del Consiglio di Stato, il cancelliere dello Stato, i membri e i membri supplenti del Tribunale d’appello, del Tribunale amministrativo, del Tribunale dei provvedimenti coercitivi e delle commissioni di ricorso, nonché i collaboratori dei tribunali distrettuali, dei tribunali e delle amministrazioni del Cantone e dei suoi istituti di diritto pubblico che non sono eletti dal Popolo non possono far parte del Gran Consiglio.[^8]
 
-ge, l’iniziativa dev’essere sottoposta al voto del Popolo.
-4 Se il Gran Consiglio contrappone un controprogetto all’iniziativa, gli aventi diritto
+<sup>3</sup> I membri e i membri supplenti di un tribunale o di un’autorità comunale non possono far parte del Consiglio di Stato.
 
-di voto possono approvarli entrambi. Nella domanda risolutiva possono indicare a
-quale dei due danno la preferenza nel caso in cui entrambi risultino accettati.6
-5 ...7
+<sup>4</sup> Ulteriori incompatibilità sono disciplinate dalla legge.
 
-§ 28
+###### § 30[^9] Esclusione per parentela o affinità
 
-Diritto di proposta nei confronti della Confederazione
+<sup>1</sup>
 
-Il diritto di proposta del Cantone nei confronti dell’Assemblea federale può essere
-esercitato mediante iniziativa popolare.
+Non possono far parte simultaneamente della stessa autorità:
 
-IV. Autorità
-A. Principi organizzativi
-§ 29
+- 1. i coniugi;
+- 2. i genitori e i figli o i coniugi di questi ultimi;
+- 3. i fratelli e le sorelle e i loro coniugi.
 
-Incompatibilità
+<sup>2</sup> Sono assimilati ai coniugi i partner registrati o conviventi di fatto.
 
-1 Nessuno può far parte dell’autorità di vigilanza cui è direttamente subordinato.
-2 I membri del Consiglio di Stato, il cancelliere dello Stato, i membri e i membri
-supplenti del Tribunale d’appello, del Tribunale amministrativo, del Tribunale dei
-provvedimenti coercitivi e delle commissioni di ricorso, nonché i collaboratori dei
-tribunali distrettuali, dei tribunali e delle amministrazioni del Cantone e dei suoi
-istituti di diritto pubblico che non sono eletti dal Popolo non possono far parte del
-Gran Consiglio.8
-3 I membri e i membri supplenti di un tribunale o di un’autorità comunale non pos-
+<sup>3</sup> L’esclusione per parentela o affinità non si applica al Gran Consiglio e ai Parlamenti comunali.
 
-sono far parte del Consiglio di Stato.
-4 Ulteriori incompatibilità sono disciplinate dalla legge.
+<sup>4</sup> Ulteriori eccezioni all’esclusione per parentela o affinità sono disciplinate dalla legge.
 
-§ 309
-
-Esclusione per parentela o affinità
-
-1 Non possono far parte simultaneamente della stessa autorità:
-
-1.
-6
-7
-8
-9
-
-6
-
-i coniugi;
-
-Accettato nella votazione popolare del 13 feb. 2011, in vigore dal 1° mar. 2011. Garanzia
-dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 5, 2011 7145).
-Abrogato nella votazione popolare del 13 feb. 2011, in vigore dal 1° mar. 2011. Garanzia
-dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 5, 2011 7145).
-Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia
-dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
-Accettato nella votazione popolare dell’8 feb. 2009, in vigore dal 1° giu. 2009. Garanzia
-dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 2 5165).
-
-131.228
-
-Turgovia
-
-2.
-
-i genitori e i figli o i coniugi di questi ultimi;
-
-3.
-
-i fratelli e le sorelle e i loro coniugi.
-
-2 Sono assimilati ai coniugi i partner registrati o conviventi di fatto.
-3 L’esclusione per parentela o affinità non si applica al Gran Consiglio e ai Parla-
-
-menti comunali.
-4 Ulteriori eccezioni all’esclusione per parentela o affinità sono disciplinate dalla
-
-legge.
-§ 31
-
-Astensione obbligatoria
+###### § 31 Astensione obbligatoria
 
 I membri delle autorità sono tenuti ad astenersi nelle questioni in cui hanno un interesse diretto o un interesse indiretto considerevole.
-§ 3210
 
-Periodo amministrativo
+###### § 32[^10] Periodo amministrativo
 
-Il periodo amministrativo per persone e membri delle autorità eletti dal Popolo o dal
-Gran Consiglio o per i quali la legge prevede un’elezione limitata a un periodo siffatto è di quattro anni.
-§ 33
+Il periodo amministrativo per persone e membri delle autorità eletti dal Popolo o dal Gran Consiglio o per i quali la legge prevede un’elezione limitata a un periodo siffatto è di quattro anni.
 
-Capitale, luogo delle sedute, sede
+###### § 33 Capitale, luogo delle sedute, sede
 
-1 La capitale del Cantone è Frauenfeld.
-2 Il Gran Consiglio si riunisce d’estate a Frauenfeld e d’inverno a Weinfelden.
-3 La sede del Consiglio di Stato è a Frauenfeld.
-4 La sede dei tribunali cantonali è determinata dalla legge.
+<sup>1</sup> La capitale del Cantone è Frauenfeld.
 
-B. Gran Consiglio
-§ 34
+<sup>2</sup> Il Gran Consiglio si riunisce d’estate a Frauenfeld e d’inverno a Weinfelden.
 
-Membri, statuto
+<sup>3</sup> La sede del Consiglio di Stato è a Frauenfeld.
 
-1 Il Gran Consiglio si compone di 130 membri.
-2 Esso si dà un regolamento interno.
-3 I membri del Gran Consiglio esercitano il loro mandato liberamente. Non possono
+<sup>4</sup> La sede dei tribunali cantonali è determinata dalla legge.
 
-essere chiamati a rispondere in giudizio per quanto da loro dichiarato nel plenum o
-nelle commissioni.
-§ 35
+## B. Gran Consiglio
 
-Pubblicità
+###### § 34 Membri, statuto
+
+<sup>1</sup> Il Gran Consiglio si compone di 130 membri.
+
+<sup>2</sup> Esso si dà un regolamento interno.
+
+<sup>3</sup> I membri del Gran Consiglio esercitano il loro mandato liberamente. Non possono essere chiamati a rispondere in giudizio per quanto da loro dichiarato nel plenum o nelle commissioni.
+
+###### § 35 Pubblicità
 
 I dibattiti del Gran Consiglio sono pubblici.
 
-10
+###### § 36 Attività normativa
 
-Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia
-dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
+<sup>1</sup> Il Gran Consiglio emana sotto forma di legge tutte le norme di diritto fondamentali e importanti, segnatamente per quanto concerne i diritti e gli obblighi del singolo, l’organizzazione del Cantone e dei suoi enti e istituti, nonché la procedura dinanzi alle autorità. Le leggi sono oggetto di duplice lettura.
 
-7
+<sup>2</sup> II Gran Consiglio decide in materia di trattati internazionali e intercantonali, sempre che non ne sia competente il Consiglio di Stato. I trattati internazionali e intercantonali hanno efficacia di legge.
 
-131.228
-§ 36
+<sup>3</sup> Il Gran Consiglio può emanare ordinanze laddove la Costituzione gliene conferisca la facoltà.
 
-Costituzioni cantonali
+###### § 37 Vigilanza
 
-Attività normativa
+<sup>1</sup> Il Gran Consiglio esercita la vigilanza suprema nel Cantone.
 
-1 Il Gran Consiglio emana sotto forma di legge tutte le norme di diritto fondamentali
+<sup>2</sup> Esso approva annualmente i rendiconti del Consiglio di Stato e dei tribunali cantonali, nonché i rapporti di gestione degli istituti cantonali indipendenti.
 
-e importanti, segnatamente per quanto concerne i diritti e gli obblighi del singolo,
-l’organizzazione del Cantone e dei suoi enti e istituti, nonché la procedura dinanzi
-alle autorità. Le leggi sono oggetto di duplice lettura.
-2 II Gran Consiglio decide in materia di trattati internazionali e intercantonali, sem-
+###### § 38 Elezioni
 
-pre che non ne sia competente il Consiglio di Stato. I trattati internazionali e intercantonali hanno efficacia di legge.
-3 Il Gran Consiglio può emanare ordinanze laddove la Costituzione gliene conferisca
+<sup>1</sup> Il Gran Consiglio elegge il presidente e il vicepresidente del Consiglio di Stato per un anno. Il presidente uscente non è immediatamente rieleggibile.
 
-la facoltà.
-§ 37
+<sup>2</sup> Il Gran Consiglio elegge altresì il cancelliere dello Stato, i presidenti, i membri e i membri supplenti dei tribunali cantonali e il procuratore generale.[^11]
 
-Vigilanza
+###### § 39 Attribuzioni finanziarie
 
-1 Il Gran Consiglio esercita la vigilanza suprema nel Cantone.
-2 Esso approva annualmente i rendiconti del Consiglio di Stato e dei tribunali canto-
+<sup>1</sup> Il Gran Consiglio delibera il bilancio di previsione e il conto di Stato. Determina l’aliquota fiscale.
 
-nali, nonché i rapporti di gestione degli istituti cantonali indipendenti.
-§ 38
+<sup>2</sup> Esso decide circa l’assunzione di nuovi prestiti.
 
-Elezioni
+<sup>3</sup> Decide in materia di nuove spese, fermi restando i diritti del Popolo, nonché in materia di acquisto o alienazione di diritti reali su fondi, sempre che non ne sia competente il Consiglio di Stato.
 
-1 Il Gran Consiglio elegge il presidente e il vicepresidente del Consiglio di Stato per
+###### § 40 Altre attribuzioni
 
-un anno. Il presidente uscente non è immediatamente rieleggibile.
-2 Il Gran Consiglio elegge altresì il cancelliere dello Stato, i presidenti, i membri e i
+<sup>1</sup> Fermi restando i diritti del Popolo, il Gran Consiglio esercita i diritti di partecipazione che la Costituzione federale[^12] conferisce ai Cantoni.
 
-membri supplenti dei tribunali cantonali e il procuratore generale.11
-§ 39
+<sup>2</sup> Esso esprime il proprio parere sulle pianificazioni fondamentali del Cantone, sempre che la legge non ne preveda l’approvazione. In tal ambito, può conferire mandati al Consiglio di Stato.
 
-Attribuzioni finanziarie
+<sup>3</sup> Stabilisce le rimunerazioni, le rendite e le pensioni.
 
-1 Il Gran Consiglio delibera il bilancio di previsione e il conto di Stato. Determina
+<sup>4</sup> Stabilisce altresì gli emolumenti cantonali e quelli degli istituti cantonali, sempre che la legge non ne dichiari competenti il Consiglio di Stato o gli organi dell’istituto interessato.
 
-l’aliquota fiscale.
-2 Esso decide circa l’assunzione di nuovi prestiti.
-3 Decide in materia di nuove spese, fermi restando i diritti del Popolo, nonché in
+<sup>5</sup> Conferisce la cittadinanza cantonale.
 
-materia di acquisto o alienazione di diritti reali su fondi, sempre che non ne sia competente il Consiglio di Stato.
-§ 40
+<sup>6</sup> Esercita il diritto di grazia.
 
-Altre attribuzioni
+<sup>7</sup> La legge può conferirgli ulteriori attribuzioni.
 
-1 Fermi restando i diritti del Popolo, il Gran Consiglio esercita i diritti di partecipa-
+## C. Consiglio di Stato
 
-zione che la Costituzione federale12 conferisce ai Cantoni.
-2 Esso esprime il proprio parere sulle pianificazioni fondamentali del Cantone, sem-
+###### § 41 Membri, collegialità
 
-pre che la legge non ne preveda l’approvazione. In tal ambito, può conferire mandati
-al Consiglio di Stato.
-3 Stabilisce le rimunerazioni, le rendite e le pensioni.
-11
-12
+<sup>1</sup> Il Consiglio di Stato si compone di cinque membri.
 
-8
+<sup>2</sup> Esso agisce come autorità collegiale. Le sue decisioni richiedono la maggioranza di almeno tre dei suoi membri.
 
-Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia
-dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
-RS 101
+<sup>3</sup> Solo uno dei membri del Consiglio di Stato può essere simultaneamente membro dell’Assemblea federale.
 
-131.228
+###### § 42 Rapporti con il Gran Consiglio
 
-Turgovia
+<sup>1</sup> I membri del Consiglio di Stato partecipano con voto consultivo alle sedute del Gran Consiglio.
 
-4 Stabilisce altresì gli emolumenti cantonali e quelli degli istituti cantonali, sempre
+<sup>2</sup> Il Consiglio di Stato può fare proposte.
 
-che la legge non ne dichiari competenti il Consiglio di Stato o gli organi dell’istituto
-interessato.
-5 Conferisce la cittadinanza cantonale.
-6 Esercita il diritto di grazia.
-7 La legge può conferirgli ulteriori attribuzioni.
+<sup>3</sup> Esso sottopone al Gran Consiglio, su mandato di quest’ultimo o di moto proprio, disegni di atti normativi o di decisioni.
 
-C. Consiglio di Stato
-§ 41
+<sup>4</sup> I membri del Consiglio di Stato non possono essere chiamati a rispondere in giudizio per quanto da loro dichiarato in Gran Consiglio o nelle sue commissioni.
 
-Membri, collegialità
+###### § 43 Attività normativa
 
-1 Il Consiglio di Stato si compone di cinque membri.
-2 Esso agisce come autorità collegiale. Le sue decisioni richiedono la maggioranza
+<sup>1</sup> Il Consiglio di Stato emana le ordinanze necessarie all’esecuzione delle leggi della Confederazione e del Cantone o che per legge ha facoltà di emanare.
 
-di almeno tre dei suoi membri.
-3 Solo uno dei membri del Consiglio di Stato può essere simultaneamente membro
+<sup>2</sup> Esso conclude con la Confederazione, con i Cantoni o con gli Stati esteri gli accordi necessari all’esecuzione delle leggi o che per legge ha facoltà di concludere.
 
-dell’Assemblea federale.
-§ 42
+<sup>3</sup> Il contenuto e l’estensione della facoltà conferita al Consiglio di Stato devono essere determinati dalla legge.
 
-Rapporti con il Gran Consiglio
+###### § 44 Stato di necessità
 
-1 I membri del Consiglio di Stato partecipano con voto consultivo alle sedute del
+<sup>1</sup> In caso di estremo bisogno o di grave turbamento dell’ordine e della sicurezza pubblici, il Consiglio di Stato può derogare alla Costituzione e alla legge. Deve renderne conto senza indugio al Gran Consiglio.
 
-Gran Consiglio.
-2 Il Consiglio di Stato può fare proposte.
-3 Esso sottopone al Gran Consiglio, su mandato di quest’ultimo o di moto proprio,
+<sup>2</sup> Le misure disposte in stato di necessità permangono valide se il Gran Consiglio le approva. Decadono al più tardi un anno dopo.
 
-disegni di atti normativi o di decisioni.
-4 I membri del Consiglio di Stato non possono essere chiamati a rispondere in giudi-
+###### § 45 Attribuzioni finanziarie
 
-zio per quanto da loro dichiarato in Gran Consiglio o nelle sue commissioni.
-§ 43
+<sup>1</sup> Il Consiglio di Stato sottopone al Gran Consiglio il bilancio di previsione e tiene il conto di Stato. Amministra le finanze dello Stato.
 
-Attività normativa
+<sup>2</sup> Esso decide circa l’assunzione di crediti o prestiti e circa l’acquisto o l’alienazione di diritti reali su fondi sino a 500 000 franchi.
 
-1 Il Consiglio di Stato emana le ordinanze necessarie all’esecuzione delle leggi della
+<sup>3</sup> Decide altresì in materia di nuove spese uniche sino a 100 000 franchi e di nuove spese annue ricorrenti sino a 20 000 franchi.
 
-Confederazione e del Cantone o che per legge ha facoltà di emanare.
-2 Esso conclude con la Confederazione, con i Cantoni o con gli Stati esteri gli accor-
+###### § 46 Rappresentanza, direzione, vigilanza
 
-di necessari all’esecuzione delle leggi o che per legge ha facoltà di concludere.
-3 Il contenuto e l’estensione della facoltà conferita al Consiglio di Stato devono es-
+<sup>1</sup> Il Consiglio di Stato rappresenta il Cantone e dirige l’amministrazione. Provvede ad assicurare, nei limiti fissati dalla legge, un’organizzazione efficace ed economica nonché una procedura semplice.
 
-sere determinati dalla legge.
-§ 44
+<sup>2</sup> Esso vigila sui Comuni e sugli altri titolari di compiti statali, sempre che la legge non preveda altri organi di vigilanza.
 
-Stato di necessità
+<sup>3</sup> Nel pronunciare sui ricorsi amministrativi, esamina anche se gli atti normativi applicati nel caso di specie siano conformi alla Costituzione e alla legge.
 
-1 In caso di estremo bisogno o di grave turbamento dell’ordine e della sicurezza
+###### § 47 Struttura dell’amministrazione
 
-pubblici, il Consiglio di Stato può derogare alla Costituzione e alla legge. Deve renderne conto senza indugio al Gran Consiglio.
-2 Le misure disposte in stato di necessità permangono valide se il Gran Consiglio le
+<sup>1</sup> L’amministrazione comprende cinque dipartimenti e la Cancelleria dello Stato.
 
-approva. Decadono al più tardi un anno dopo.
-9
+<sup>2</sup> Ogni membro del Consiglio di Stato dirige un dipartimento.
 
-131.228
-§ 45
+<sup>3</sup> Il cancelliere dello Stato dirige la Cancelleria. Questa è a disposizione del Gran Consiglio e del Consiglio di Stato.
 
-Costituzioni cantonali
+<sup>4</sup> La legge può affidare compiti speciali a istituti o enti di diritto pubblico indipendenti o a privati.
 
-Attribuzioni finanziarie
+###### § 48 Delega dell’esecuzione
 
-1 Il Consiglio di Stato sottopone al Gran Consiglio il bilancio di previsione e tiene il
+<sup>1</sup> Per quanto la legge non disciplini espressamente la competenza esecutiva, il Consiglio di Stato può delegare certi affari, per disbrigo autonomo, ai dipartimenti, alla Cancelleria dello Stato o a servizi amministrativi subordinati.
 
-conto di Stato. Amministra le finanze dello Stato.
-2 Esso decide circa l’assunzione di crediti o prestiti e circa l’acquisto o l’alienazione
+<sup>2</sup> La subdelega non è ammessa.
 
-di diritti reali su fondi sino a 500 000 franchi.
-3 Decide altresì in materia di nuove spese uniche sino a 100 000 franchi e di nuove
+###### § 49[^13] Personale
 
-spese annue ricorrenti sino a 20 000 franchi.
-§ 46
+Il Consiglio di Stato disciplina i rapporti di servizio del personale dello Stato e del corpo docente, per quanto la presente Costituzione non preveda altrimenti.
 
-Rappresentanza, direzione, vigilanza
+###### § 50 Commissioni
 
-1 Il Consiglio di Stato rappresenta il Cantone e dirige l’amministrazione. Provvede
+<sup>1</sup> Mediante legge, ordinanza o decisione del Consiglio di Stato possono essere istituite commissioni incaricate di prestare consulenza al Consiglio di Stato o a singoli dipartimenti in questioni particolari.
 
-ad assicurare, nei limiti fissati dalla legge, un’organizzazione efficace ed economica
-nonché una procedura semplice.
-2 Esso vigila sui Comuni e sugli altri titolari di compiti statali, sempre che la legge
+<sup>2</sup> Tali commissioni non hanno competenze decisionali.
 
-non preveda altri organi di vigilanza.
-3 Nel pronunciare sui ricorsi amministrativi, esamina anche se gli atti normativi ap-
+<sup>3</sup> I loro membri possono essere designati per un periodo amministrativo o per un tempo limitato o illimitato.[^14]
 
-plicati nel caso di specie siano conformi alla Costituzione e alla legge.
-§ 47
+## D. Autorità giudiziarie
 
-Struttura dell’amministrazione
+###### § 51 Indipendenza
 
-1 L’amministrazione comprende cinque dipartimenti e la Cancelleria dello Stato.
-2 Ogni membro del Consiglio di Stato dirige un dipartimento.
-3 Il cancelliere dello Stato dirige la Cancelleria. Questa è a disposizione del Gran
+<sup>1</sup> Le autorità giudiziarie sottostanno al solo diritto e sono indipendenti nei loro giudizi.
 
-Consiglio e del Consiglio di Stato.
-4 La legge può affidare compiti speciali a istituti o enti di diritto pubblico indipen-
+<sup>2</sup> La legge disciplina l’organizzazione e la procedura. Determina le attribuzioni dei tribunali in materia di nomine e assunzioni nonché in materia normativa.[^15]
 
-denti o a privati.
-§ 48
+###### § 52 Giurisdizione civile
 
-Delega dell’esecuzione
+<sup>1</sup>
 
-1 Per quanto la legge non disciplini espressamente la competenza esecutiva, il Con-
+La giustizia civile è amministrata da:
 
-siglio di Stato può delegare certi affari, per disbrigo autonomo, ai dipartimenti, alla
-Cancelleria dello Stato o a servizi amministrativi subordinati.
-2 La subdelega non è ammessa.
+- 1.[^16] il Tribunale d’appello;
+- 2.[^17] i tribunali distrettuali;
+- 3. i giudici di pace.
 
-§ 4913
+<sup>2</sup> La legge può prevedere tribunali speciali.[^18]
 
-Personale
+###### § 53[^19] Giurisdizione penale
 
-Il Consiglio di Stato disciplina i rapporti di servizio del personale dello Stato e del
-corpo docente, per quanto la presente Costituzione non preveda altrimenti.
+<sup>1</sup>
 
-13
+Hanno attribuzioni giudiziarie nell’ambito del diritto processuale penale:
 
-10
+- [tab] 1. il Tribunale d’appello;
+- [tab] 2. i tribunali distrettuali;
+- [tab] 3. il Tribunale dei provvedimenti coercitivi;
+- [tab] 4. la Procura generale e i Pubblici ministeri;
+- [tab] 5. la Procura dei minorenni.
 
-Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia
-dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
+<sup>2</sup>
 
-131.228
+L’azione penale è esercitata da:
 
-Turgovia
+- 1. la polizia;
+- 2. la Procura generale e i Pubblici ministeri;
+- 3. la Procura dei minorenni.
 
-§ 50
+###### § 54 Giurisdizione amministrativa
 
-Commissioni
+Il Tribunale amministrativo amministra la giustizia amministrativa in ultima istanza nelle cause per cui la legge non preveda la competenza definitiva del Gran Consiglio, del Consiglio di Stato, di uno dei suoi dipartimenti o di un’altra autorità.
 
-1 Mediante legge, ordinanza o decisione del Consiglio di Stato possono essere isti-
+###### § 55 Vigilanza
 
-tuite commissioni incaricate di prestare consulenza al Consiglio di Stato o a singoli
-dipartimenti in questioni particolari.
-2 Tali commissioni non hanno competenze decisionali.
-3 I loro membri possono essere designati per un periodo amministrativo o per un
+<sup>1</sup> Il Tribunale d’appello esercita la vigilanza sulla giurisdizione civile e su quella penale; il Tribunale amministrativo, sulla giurisdizione amministrativa fuori dell’amministrazione.
 
-tempo limitato o illimitato.14
+<sup>2</sup> …[^20]
 
-D. Autorità giudiziarie
-§ 51
+# V. Territorio cantonale
 
-Indipendenza
+## A.[^21] Distretti
 
-1 Le autorità giudiziarie sottostanno al solo diritto e sono indipendenti nei loro giu-
+###### § 56[^22] Suddivisione del Cantone
 
-dizi.
-2 La legge disciplina l’organizzazione e la procedura. Determina le attribuzioni dei
+Il territorio cantonale è suddiviso in cinque Distretti. La legge determina l’estensione dei Distretti e i compiti delle autorità.
 
-tribunali in materia di nomine e assunzioni nonché in materia normativa.15
-§ 52
+## B. Comuni
 
-Giurisdizione civile
+###### § 57 Statuto, tipi, compiti
 
-1 La giustizia civile è amministrata da:
+<sup>1</sup> I Comuni sono enti di diritto pubblico autonomi.
 
-1.16 il Tribunale d’appello;
-2.17 i tribunali distrettuali;
-3.
+<sup>2</sup> I Comuni politici assumono i compiti locali per cui la legge non dichiari competenti altri enti collettivi. Essi sono depositari del diritto di cittadinanza.
 
-i giudici di pace.
+<sup>3</sup> I Comuni scolastici adempiono i compiti nel settore della pubblica educazione e della formazione. La legge ne disciplina lo statuto, l’organizzazione e il territorio operativo.
 
-2 La legge può prevedere tribunali speciali.18
+<sup>4</sup> I Comuni patriziali amministrano i beni patriziali.
 
-§ 5319
+###### § 58 Esistenza, territorio
 
-Giurisdizione penale
+<sup>1</sup> L’esistenza dei Comuni politici è garantita nei limiti fissati dalla presente Costituzione.
 
-1 Hanno attribuzioni giudiziarie nell’ambito del diritto processuale penale:
+<sup>2</sup> Le modifiche dell’effettivo dei Comuni politici richiedono l’assenso dei Comuni coinvolti e l’approvazione del Gran Consiglio.
 
-1. il Tribunale d’appello;
-2. i tribunali distrettuali;
-3. il Tribunale dei provvedimenti coercitivi;
-14
-15
-16
-17
-18
-19
+<sup>3</sup> Le modifiche del territorio dei Comuni politici richiedono l’assenso dei Comuni coinvolti e l’approvazione del Consiglio di Stato.
 
-Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia
-dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
-Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia
-dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
-Accettato nella votazione popolare del 28 nov. 1999, in vigore dal 1° nov. 2000. Garanzia
-dell’AF del 27 set. 2000 (FF 2000 4495 art. 1 n. 3 3123).
-Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia
-dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
-Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia
-dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
-Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia
-dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+<sup>4</sup> Il Gran Consiglio può, per pertinenti motivi, decidere modifiche dell’effettivo o del territorio dei Comuni politici se almeno la metà dei Comuni coinvolti vi acconsente.
 
-11
+###### § 59 Autonomia comunale
 
-131.228
+<sup>1</sup> I Comuni politici determinano liberamente la propria organizzazione nei limiti fissati dalla Costituzione e dalla legge.
 
-Costituzioni cantonali
+<sup>2</sup> Il regolamento comunale sottostà al voto del Popolo e richiede l’approvazione del Consiglio di Stato.
 
-4. la Procura generale e i Pubblici ministeri;
-5. la Procura dei minorenni.
-2 L’azione penale è esercitata da:
+<sup>3</sup> I Comuni designano le proprie autorità, disciplinano i rapporti di servizio del proprio personale, amministrano le proprie finanze e, nel proprio settore di competenza, adempiono i compiti in modo indipendente.[^23]
 
-1.
-
-la polizia;
-
-2.
-
-la Procura generale e i Pubblici ministeri;
-
-3.
-
-la Procura dei minorenni.
-
-§ 54
-
-Giurisdizione amministrativa
-
-Il Tribunale amministrativo amministra la giustizia amministrativa in ultima istanza
-nelle cause per cui la legge non preveda la competenza definitiva del Gran Consiglio, del Consiglio di Stato, di uno dei suoi dipartimenti o di un’altra autorità.
-§ 55
-
-Vigilanza
-
-1 Il Tribunale d’appello esercita la vigilanza sulla giurisdizione civile e su quella pe-
-
-nale; il Tribunale amministrativo, sulla giurisdizione amministrativa fuori dell’amministrazione.
-2 ...20
-
-V. Territorio cantonale
-A.21 Distretti
-§ 5622
-
-Suddivisione del Cantone
-
-Il territorio cantonale è suddiviso in cinque Distretti. La legge determina l’estensione
-dei Distretti e i compiti delle autorità.
-
-B. Comuni
-§ 57
-
-Statuto, tipi, compiti
-
-1 I Comuni sono enti di diritto pubblico autonomi.
-2 I Comuni politici assumono i compiti locali per cui la legge non dichiari competen-
-
-ti altri enti collettivi. Essi sono depositari del diritto di cittadinanza.
-
-20
-21
-22
-
-12
-
-Abrogato nella votazione popolare del 29 nov. 2009, con effetto dal 1° gen. 2011.
-Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
-Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia
-dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
-Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia
-dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
-
-131.228
-
-Turgovia
-
-3 I Comuni scolastici adempiono i compiti nel settore della pubblica educazione e
-
-della formazione. La legge ne disciplina lo statuto, l’organizzazione e il territorio
-operativo.
-4 I Comuni patriziali amministrano i beni patriziali.
-
-§ 58
-
-Esistenza, territorio
-
-1 L’esistenza dei Comuni politici è garantita nei limiti fissati dalla presente Costitu-
-
-zione.
-2 Le modifiche dell’effettivo dei Comuni politici richiedono l’assenso dei Comuni
-
-coinvolti e l’approvazione del Gran Consiglio.
-3 Le modifiche del territorio dei Comuni politici richiedono l’assenso dei Comuni
-
-coinvolti e l’approvazione del Consiglio di Stato.
-4 Il Gran Consiglio può, per pertinenti motivi, decidere modifiche dell’effettivo o del
-
-territorio dei Comuni politici se almeno la metà dei Comuni coinvolti vi acconsente.
-§ 59
-
-Autonomia comunale
-
-1 I Comuni politici determinano liberamente la propria organizzazione nei limiti
-
-fissati dalla Costituzione e dalla legge.
-2 Il regolamento comunale sottostà al voto del Popolo e richiede l’approvazione del
-
-Consiglio di Stato.
-3 I Comuni designano le proprie autorità, disciplinano i rapporti di servizio del pro-
-
-prio personale, amministrano le proprie finanze e, nel proprio settore di competenza,
-adempiono i compiti in modo indipendente.23
-§ 60
-
-Collaborazione
+###### § 60 Collaborazione
 
 Il Cantone promuove la collaborazione tra i Comuni.
-§ 61
 
-Consorzi
+###### § 61 Consorzi
 
-1 I Comuni e altri enti di diritto pubblico possono costituire consorzi per adempiere
+<sup>1</sup> I Comuni e altri enti di diritto pubblico possono costituire consorzi per adempiere determinati compiti.
 
-determinati compiti.
-2 Il Gran Consiglio può, per pertinenti motivi, obbligare i Comuni a costituire con-
+<sup>2</sup> Il Gran Consiglio può, per pertinenti motivi, obbligare i Comuni a costituire consorzi o ad aderirvi.
 
-sorzi o ad aderirvi.
-3 La legge determina il contenuto obbligatorio dello statuto consortile. Garantisce
+<sup>3</sup> La legge determina il contenuto obbligatorio dello statuto consortile. Garantisce agli aventi diritto di voto sufficienti diritti di partecipazione. Lo statuto consortile richiede l’approvazione del Consiglio di Stato.
 
-agli aventi diritto di voto sufficienti diritti di partecipazione. Lo statuto consortile
-richiede l’approvazione del Consiglio di Stato.
+# VI. Compiti dello Stato
 
-23
+## A. Principi
 
-Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia
-dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
+###### § 62 Scopo dello Stato
 
-13
+Lo Stato protegge la libertà e promuove il benessere del Popolo, della famiglia e del singolo.
 
-131.228
+###### § 63 Competenza
 
-Costituzioni cantonali
+<sup>1</sup> Il Cantone è tenuto ad assumere soltanto i compiti assegnatigli dal diritto federale o dalla presente Costituzione.
 
-VI. Compiti dello Stato
-A. Principi
-§ 62
+<sup>2</sup> Laddove la Costituzione assegni un compito al Cantone e ai Comuni, la responsabilità incombe anzitutto ai Comuni per quanto la legge non disponga altrimenti.
 
-Scopo dello Stato
+## B. Compiti
 
-Lo Stato protegge la libertà e promuove il benessere del Popolo, della famiglia e del
-singolo.
-§ 63
+### 1. Ordine pubblico
 
-Competenza
-
-1 Il Cantone è tenuto ad assumere soltanto i compiti assegnatigli dal diritto federale o
-
-dalla presente Costituzione.
-2 Laddove la Costituzione assegni un compito al Cantone e ai Comuni, la responsa-
-
-bilità incombe anzitutto ai Comuni per quanto la legge non disponga altrimenti.
-
-B. Compiti
-1. Ordine pubblico
-§ 64
-
-Garanzia
+###### § 64 Garanzia
 
 Il Cantone e i Comuni garantiscono l’ordine e la sicurezza pubblici.
 
-2. Sicurezza sociale e sanità
-§ 65
+### 2. Sicurezza sociale e sanità
 
-Sicurezza sociale
+###### § 65 Sicurezza sociale
 
-Il Cantone e i Comuni promuovono la sicurezza sociale. Possono gestire istituti di
-previdenza, di assistenza o di post-assistenza.
-§ 66
+Il Cantone e i Comuni promuovono la sicurezza sociale. Possono gestire istituti di previdenza, di assistenza o di post-assistenza.
 
-Aiuto umanitario
+###### § 66 Aiuto umanitario
 
-Il Cantone e i Comuni possono fornire prestazioni di aiuto umanitario dentro e fuori
-Cantone.
-§ 67
+Il Cantone e i Comuni possono fornire prestazioni di aiuto umanitario dentro e fuori Cantone.
 
-Lavoro, pace sociale
+###### § 67 Lavoro, pace sociale
 
-1 Il Cantone prende provvedimenti per prevenire la disoccupazione e provvede ad
+<sup>1</sup> Il Cantone prende provvedimenti per prevenire la disoccupazione e provvede ad attenuarne le conseguenze.
 
-attenuarne le conseguenze.
-2 Esso assicura l’orientamento professionale e il collocamento. Promuove la forma-
+<sup>2</sup> Esso assicura l’orientamento professionale e il collocamento. Promuove la formazione professionale continua e accorda sostegno alla riqualificazione professionale.
 
-zione professionale continua e accorda sostegno alla riqualificazione professionale.
-3 Può mediare tra le parti sociali.
+<sup>3</sup> Può mediare tra le parti sociali.
 
-14
+###### § 68 Sanità
 
-131.228
+<sup>1</sup> Il Cantone e i Comuni promuovono la salute della popolazione.
 
-Turgovia
+<sup>2</sup> Promuovono la pratica dello sport.
 
-§ 68
+<sup>3</sup> Il Cantone vigila sul settore sanitario e lo coordina. Provvede affinché vi sia un’assistenza medica sufficiente.
 
-Sanità
-
-1 Il Cantone e i Comuni promuovono la salute della popolazione.
-2 Promuovono la pratica dello sport.
-3 Il Cantone vigila sul settore sanitario e lo coordina. Provvede affinché vi sia un’as-
-
-sistenza medica sufficiente.
-§ 69
-
-Ospedali, case di cura, riabilitazione
+###### § 69 Ospedali, case di cura, riabilitazione
 
 Il Cantone e i Comuni gestiscono o promuovono istituti di cura per ammalati, anziani o invalidi. Promuovono la reintegrazione.
 
-3. Formazione e cultura
-§ 70
+### 3. Formazione e cultura
 
-Pubblica educazione
+###### § 70 Pubblica educazione
 
-1 Il
+<sup>1</sup> Il Cantone e i Comuni scolastici assistono i genitori nella formazione e nell’educazione dei figli.
 
-Cantone e i Comuni scolastici assistono i genitori nella formazione e
-nell’educazione dei figli.
+<sup>2</sup> La scuola di base è obbligatoria.
 
-2 La scuola di base è obbligatoria.
-3 Il Cantone vigila sull’intero settore della pubblica educazione.
+<sup>3</sup> Il Cantone vigila sull’intero settore della pubblica educazione.
 
-§ 71
+###### § 71 Scuole
 
-Scuole
+<sup>1</sup>
 
-1 Il Cantone e i Comuni scolastici gestiscono:
+Il Cantone e i Comuni scolastici gestiscono:
 
-1.
+- 1. le scuole materne;
+- 2. le scuole di base;
+- 3. le scuole professionali;
+- 4. le scuole secondarie superiori.
 
-le scuole materne;
+<sup>2</sup> La frequentazione delle scuole pubbliche è gratuita per gli abitanti del Cantone.
 
-2.
+<sup>3</sup> Il Cantone può sostenere scuole private o case di educazione. Il principio e l’esistenza della scuola pubblica devono essere salvaguardati.
 
-le scuole di base;
+###### § 72[^24] Scuole universitarie, scuole specializzate
 
-3.
+<sup>1</sup> Il Cantone provvede a garantire l’accesso alle università, alle scuole universitarie professionali, alle altre scuole accademiche, alle scuole specializzate superiori e alle scuole specializzate.
 
-le scuole professionali;
+<sup>2</sup> Esso può gestire o sostenere tali scuole.
 
-4.
-
-le scuole secondarie superiori.
-
-2 La frequentazione delle scuole pubbliche è gratuita per gli abitanti del Cantone.
-3 Il Cantone può sostenere scuole private o case di educazione. Il principio e l’esi-
-
-stenza della scuola pubblica devono essere salvaguardati.
-§ 7224
-
-Scuole universitarie, scuole specializzate
-
-1 Il Cantone provvede a garantire l’accesso alle università, alle scuole universitarie
-
-professionali, alle altre scuole accademiche, alle scuole specializzate superiori e alle
-scuole specializzate.
-2 Esso può gestire o sostenere tali scuole.
-
-24
-
-Accettato nella votazione popolare del 13 giu. 1999, in vigore dal 1° ott. 2001.Garanzia
-dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 6 990).
-
-15
-
-131.228
-§ 73
-
-Costituzioni cantonali
-
-Borse di studio
+###### § 73 Borse di studio
 
 Il Cantone accorda sussidi o prestiti di studio per il finanziamento della formazione.
-§ 74
 
-Educazione degli adulti
+###### § 74 Educazione degli adulti
 
 Il Cantone e i Comuni promuovono l’educazione degli adulti.
-§ 75
 
-Promozione della cultura
+###### § 75 Promozione della cultura
 
-1 Il Cantone e i Comuni promuovono la creazione culturale.
-2 Essi promuovono la conservazione dei beni culturali e possono gestire istituzioni a
+<sup>1</sup> Il Cantone e i Comuni promuovono la creazione culturale.
 
-fini culturali.
+<sup>2</sup> Essi promuovono la conservazione dei beni culturali e possono gestire istituzioni a fini culturali.
 
-4. Ambiente, assetto territoriale e trasporti
-§ 76
+### 4. Ambiente, assetto territoriale e trasporti
 
-Ambiente, protezione della natura e del paesaggio
+###### § 76 Ambiente, protezione della natura e del paesaggio
 
-1 Il Cantone e i Comuni proteggono l’essere umano e il suo ambiente naturale da
+<sup>1</sup> Il Cantone e i Comuni proteggono l’essere umano e il suo ambiente naturale da effetti nocivi o molesti.
 
-effetti nocivi o molesti.
-2 Essi s’impegnano nella conservazione dell'aspetto degli abitati e delle peculiarità
+<sup>2</sup> Essi s’impegnano nella conservazione dell'aspetto degli abitati e delle peculiarità del paesaggio.
 
-del paesaggio.
-3 Contrastano le misure che pregiudicano le condizioni e l’equilibrio naturali del
+<sup>3</sup> Contrastano le misure che pregiudicano le condizioni e l’equilibrio naturali del paesaggio lacustre e fluviale del Lago di Costanza, del Lago Inferiore e del Reno.
 
-paesaggio lacustre e fluviale del Lago di Costanza, del Lago Inferiore e del Reno.
-§ 77
+###### § 77[^25] Assetto territoriale, costruzioni
 
-Assetto territoriale, costruzioni
+<sup>1</sup> Il Cantone e i Comuni disciplinano un’utilizzazione e un’edificazione appropriata e parsimoniosa del suolo.
 
-1 Il Cantone e i Comuni disciplinano l’utilizzazione e l’edificazione del suolo.
-2 Essi possono prendere provvedimenti per promuovere la costruzione di abitazioni.
+<sup>2</sup> Provvedono affinché il comprensorio non insediativo venga conservato.
 
-§ 78
+<sup>3</sup> Prendono provvedimenti per uno sviluppo centripeto degli insediamenti qualitativamente elevato e per rafforzare il rinnovamento degli insediamenti.
 
-Cose pubbliche, corsi d’acqua, strade
+<sup>4</sup> Possono prendere provvedimenti per promuovere la costruzione di abitazioni.
+
+###### § 78 Cose pubbliche, corsi d’acqua, strade
 
 Il Cantone e i Comuni disciplinano l’utilizzazione e lo sfruttamento delle cose pubbliche, la manutenzione e la correzione dei corsi d’acqua nonché il settore stradale.
-§ 79
 
-Trasporti
+###### § 79 Trasporti
 
-1 Il Cantone e i Comuni provvedono affinché nel loro territorio vi sia una rete di vie
+<sup>1</sup> Il Cantone e i Comuni provvedono affinché nel loro territorio vi sia una rete di vie di comunicazione sufficiente.
 
-di comunicazione sufficiente.
-2 Essi promuovono i trasporti pubblici e possono gestire imprese di trasporto.
+<sup>2</sup> Essi promuovono i trasporti pubblici e possono gestire imprese di trasporto.
 
-16
+### 5. Economia
 
-131.228
+###### § 80 Promozione economica, polizia economica
 
-Turgovia
+<sup>1</sup> Il Cantone e i Comuni promuovono un sano sviluppo dell’economia turgoviese.
 
-5. Economia
-§ 80
+<sup>2</sup> Essi possono sottoporre l’esercizio delle attività economiche a norme di polizia per quanto l’ordine e la sicurezza pubblici lo richiedano.
 
-Promozione economica, polizia economica
+###### § 81 Agricoltura e silvicoltura
 
-1 Il Cantone e i Comuni promuovono un sano sviluppo dell’economia turgoviese.
-2 Essi possono sottoporre l’esercizio delle attività economiche a norme di polizia per
+<sup>1</sup> Il Cantone prende provvedimenti per promuovere l’agricoltura e la silvicoltura.
 
-quanto l’ordine e la sicurezza pubblici lo richiedano.
-§ 81
+<sup>2</sup> Esso può gestire aziende proprie.
 
-Agricoltura e silvicoltura
+###### § 82 Acqua, energia, promozione dell’efficienza energetica[^26]
 
-1 Il Cantone prende provvedimenti per promuovere l’agricoltura e la silvicoltura.
-2 Esso può gestire aziende proprie.
+<sup>1</sup> Il Cantone e i Comuni provvedono all’approvvigionamento idrico ed energetico. Incentivano le misure volte a un’utilizzazione parsimoniosa dell’acqua e dell’energia.
 
-§ 82
+<sup>2</sup> Essi possono gestire centrali di erogazione o di produzione.
 
-Acqua, energia, promozione dell’efficienza energetica25
+<sup>3</sup> Essi [il Cantone e i Comuni] promuovono misure volte all’utilizzazione di energie rinnovabili rispettose dell’ambiente e creano incentivi per l’utilizzazione parsimoniosa ed efficiente dell’energia nel Cantone.[^27]
 
-1 Il Cantone e i Comuni provvedono all’approvvigionamento idrico ed energetico.
-
-Incentivano le misure volte a un’utilizzazione parsimoniosa dell’acqua e dell’energia.
-2 Essi possono gestire centrali di erogazione o di produzione.
-3 Essi [il Cantone e i Comuni] promuovono misure volte all’utilizzazione di energie
-
-rinnovabili rispettose dell’ambiente e creano incentivi per l’utilizzazione parsimoniosa ed efficiente dell’energia nel Cantone.26
-§ 83
-
-Banca cantonale, assicurazione degli edifici
+###### § 83 Banca cantonale, assicurazione degli edifici
 
 Il Cantone dispone di una banca cantonale e di un istituto di assicurazione obbligatoria degli edifici.
 
-6. Regalìe
-§ 84
+### 6. Regalìe
 
-Contenuto
+###### § 84 Contenuto
 
-1 Il Cantone dispone del diritto esclusivo di sfruttare economicamente:
+<sup>1</sup>
 
-25
-26
+Il Cantone dispone del diritto esclusivo di sfruttare economicamente:
 
-1.
+- 1. la caccia;
+- 2. la pesca;
+- 3. le miniere e il deposito di sostanze nel sottosuolo;
+- 4. l’energia geotermica;
+- 5. il commercio del sale.
 
-la caccia;
+<sup>2</sup> Esso può concedere tale sfruttamento a terzi.
 
-2.
+<sup>3</sup> Rimangono salvi i diritti privati esistenti.
 
-la pesca;
+# VII. Ordinamento finanziario
 
-3.
+###### § 85 Sovranità fiscale
 
-le miniere e il deposito di sostanze nel sottosuolo;
+<sup>1</sup> Il Cantone riscuote imposte per poter adempiere i suoi compiti.
 
-4.
+<sup>2</sup> I Comuni politici e i Comuni scolastici hanno il diritto di riscuotere imposte sotto forma di supplementi alle imposte principali.
 
-l’energia geotermica;
+###### § 86 Imposte principali
 
-5.
+<sup>1</sup> Oggetto delle imposte principali sono il reddito e la sostanza delle persone fisiche, nonché gli utili e il capitale delle persone giuridiche.
 
-il commercio del sale.
+<sup>2</sup> È determinante segnatamente la capacità economica dei contribuenti.
 
-Accettato nella votazione popolare del 15 mag. 2011, in vigore dal 1° gen. 2012. Garanzia
-dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 4 2012 7005).
-Accettato nella votazione popolare del 15 mag. 2011, in vigore dal 1° gen. 2012. Garanzia
-dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 4 2012 7005).
-
-17
-
-131.228
-
-Costituzioni cantonali
-
-2 Esso può concedere tale sfruttamento a terzi.
-3 Rimangono salvi i diritti privati esistenti.
-
-VII. Ordinamento finanziario
-§ 85
-
-Sovranità fiscale
-
-1 Il Cantone riscuote imposte per poter adempiere i suoi compiti.
-2 I Comuni politici e i Comuni scolastici hanno il diritto di riscuotere imposte sotto
-
-forma di supplementi alle imposte principali.
-§ 86
-
-Imposte principali
-
-1 Oggetto delle imposte principali sono il reddito e la sostanza delle persone fisiche,
-
-nonché gli utili e il capitale delle persone giuridiche.
-2 È determinante segnatamente la capacità economica dei contribuenti.
-
-§ 87
-
-Imposte accessorie
+###### § 87 Imposte accessorie
 
 La legge disciplina le altre imposte.
-§ 88
 
-Ulteriori tributi
+###### § 88 Ulteriori tributi
 
-Il Cantone e i Comuni possono riscuotere ulteriori tributi per le prestazioni che
-forniscono direttamente al singolo.
-§ 89
+Il Cantone e i Comuni possono riscuotere ulteriori tributi per le prestazioni che forniscono direttamente al singolo.
 
-Finanze
+###### § 89 Finanze
 
-1 Il Cantone e i Comuni devono gestire le loro finanze in modo economo, economico
+<sup>1</sup> Il Cantone e i Comuni devono gestire le loro finanze in modo economo, economico e a medio termine equilibrato. La situazione economica dev’essere adeguatamente considerata.
 
-e a medio termine equilibrato. La situazione economica dev’essere adeguatamente
-considerata.
-2 Al bilancio di previsione e ai conti si applica il principio di pubblicità.
+<sup>2</sup> Al bilancio di previsione e ai conti si applica il principio di pubblicità.
 
-§ 90
+###### § 90 Perequazione finanziaria
 
-Perequazione finanziaria
+Mediante la perequazione finanziaria il Cantone promuove l’efficienza dei Comuni e persegue un onere fiscale equilibrato.
 
-Mediante la perequazione finanziaria il Cantone promuove l’efficienza dei Comuni e
-persegue un onere fiscale equilibrato.
+# VIII. Stato e Chiesa
 
-VIII. Stato e Chiesa
-§ 91
+###### § 91 Chiese nazionali
 
-Chiese nazionali
+Le comunità religiose evangelica riformata e cattolica romana sono Chiese nazionali riconosciute quali enti ecclesiastici di diritto pubblico.
 
-Le comunità religiose evangelica riformata e cattolica romana sono Chiese nazionali
-riconosciute quali enti ecclesiastici di diritto pubblico.
+###### § 92 Organizzazione
 
-18
+<sup>1</sup> Le Chiese nazionali sbrigano i loro affari interni in modo indipendente.
 
-131.228
+<sup>2</sup> Esse disciplinano le questioni concernenti gli ambiti statuale e ecclesiale in un atto normativo che dev’essere conforme ai principi democratici e legalitari. Tale atto è sottoposto agli aventi diritto di voto in seno alla Chiesa nazionale e richiede l’approvazione del Gran Consiglio.
 
-Turgovia
+<sup>3</sup> L’autorità suprema di ogni Chiesa nazionale è un parlamento. Esso emana lo Statuto ecclesiastico ed elegge gli organi esecutivi.
 
-§ 92
+###### § 93 Parrocchie
 
-Organizzazione
+<sup>1</sup> Le Chiese nazionali si suddividono in parrocchie dotate di propria personalità giuridica.
 
-1 Le Chiese nazionali sbrigano i loro affari interni in modo indipendente.
-2 Esse disciplinano le questioni concernenti gli ambiti statuale e ecclesiale in un atto
+<sup>2</sup> Le parrocchie possono riscuotere imposte, sotto forma di supplementi alle imposte principali, per l’adempimento dei compiti di culto al loro interno, all’interno delle Chiese nazionali o all’interno della comunità religiosa, nei limiti fissati dalla legislazione confessionale.
 
-normativo che dev’essere conforme ai principi democratici e legalitari. Tale atto è
-sottoposto agli aventi diritto di voto in seno alla Chiesa nazionale e richiede l’approvazione del Gran Consiglio.
-3 L’autorità suprema di ogni Chiesa nazionale è un parlamento. Esso emana lo Sta-
+# IX. Revisione della Costituzione
 
-tuto ecclesiastico ed elegge gli organi esecutivi.
-§ 93
+###### § 94 Revisione parziale, revisione totale
 
-Parrocchie
+<sup>1</sup> La presente Costituzione può essere riveduta in ogni tempo, parzialmente o totalmente.
 
-1 Le Chiese nazionali si suddividono in parrocchie dotate di propria personalità giu-
+<sup>2</sup> Una revisione parziale può concernere una sola disposizione o più disposizioni connesse tra loro.
 
-ridica.
-2 Le parrocchie possono riscuotere imposte, sotto forma di supplementi alle imposte
+###### § 95 Procedura
 
-principali, per l’adempimento dei compiti di culto al loro interno, all’interno delle
-Chiese nazionali o all’interno della comunità religiosa, nei limiti fissati dalla legislazione confessionale.
+<sup>1</sup> La revisione si svolge secondo la procedura legislativa.
 
-IX. Revisione della Costituzione
-§ 94
+<sup>2</sup> Essa sottostà al voto del Popolo.
 
-Revisione parziale, revisione totale
+# X. Disposizioni transitorie e finali
 
-1 La presente Costituzione può essere riveduta in ogni tempo, parzialmente o total-
+###### § 96 Ultrattività parziale del diritto anteriore
 
-mente.
-2 Una revisione parziale può concernere una sola disposizione o più disposizioni
+<sup>1</sup> Il diritto emanato prima dell’entrata in vigore della presente Costituzione continua ad applicarsi per quanto non sia contrario alla Costituzione medesima.
 
-connesse tra loro.
-§ 95
+<sup>2</sup> Il diritto emanato da un’autorità non più competente secondo la presente Costituzione o secondo una procedura non più prevista rimane applicabile fintanto che non sia modificato nelle forme prescritte dalla presente Costituzione.
 
-Procedura
+<sup>3</sup> I compiti che al momento dell’entrata in vigore della presente Costituzione il Cantone già assume in virtù di una legge non richiedono una base costituzionale fintanto che non vengano ampliati.
 
-1 La revisione si svolge secondo la procedura legislativa.
-2 Essa sottostà al voto del Popolo.
+###### § 97 Votazione popolare su progetti in corso
 
-X. Disposizioni transitorie e finali
-§ 96
+I testi normativi già adottati dal Gran Consiglio al momento dell’entrata in vigore della presente Costituzione sottostanno al voto del Popolo secondo il diritto anteriore.
 
-Ultrattività parziale del diritto anteriore
+###### § 98 Distretti, Comuni
 
-1 Il diritto emanato prima dell’entrata in vigore della presente Costituzione continua
+<sup>1</sup> I Consigli distrettuali sussistono sino alla fine del periodo amministrativo nel corso del quale la presente Costituzione entra in vigore. Sino all’emanazione della nuova regolamentazione legale, il Consiglio di Stato disciplina le competenze necessarie.
 
-ad applicarsi per quanto non sia contrario alla Costituzione medesima.
-2 Il diritto emanato da un’autorità non più competente secondo la presente Costitu-
+<sup>2</sup> I Comuni politici devono essere costituiti entro dieci anni dall’entrata in vigore della presente Costituzione. In seguito, la legge designa i Comuni politici la cui esistenza è garantita dalla presente Costituzione.
 
-zione o secondo una procedura non più prevista rimane applicabile fintanto che non
-sia modificato nelle forme prescritte dalla presente Costituzione.
+<sup>3</sup> Le nuove regolamentazioni previste dai capoversi 1 e 2 devono essere attuate entro 15 anni dall’entrata in vigore della presente Costituzione.
 
-19
+###### § 99[^28]
 
-131.228
+Il mandato dei giudici di pace, dei funzionari degli uffici di esecuzione, dei prefetti distrettuali, dei viceprefetti, dei giudici istruttori, del procuratore dei minorenni, dei procuratori pubblici e dei membri e membri supplenti dei tribunali distrettuali, della Camera d’accusa e del Tribunale d’appello in funzione al momento dell’entrata in vigore della presente legge termina con l’entrata in vigore del Codice di diritto processuale civile svizzero, del Codice di diritto processuale penale svizzero e della legge federale di diritto processuale minorile.
 
-Costituzioni cantonali
+###### § 100 Entrata in vigore
 
-3 I compiti che al momento dell’entrata in vigore della presente Costituzione il Can-
+<sup>1</sup> La presente Costituzione sostituisce la Costituzione del Cantone di Turgovia del 28 febbraio 1869.
 
-tone già assume in virtù di una legge non richiedono una base costituzionale fintanto
-che non vengano ampliati.
-§ 97
+<sup>2</sup> Essa entra in vigore alla data fissata dal Consiglio di Stato, accettata che sia dal Popolo e ottenuto il conferimento della garanzia da parte dell’Assemblea federale.
 
-Votazione popolare su progetti in corso
+# Indice delle materie
 
-I testi normativi già adottati dal Gran Consiglio al momento dell’entrata in vigore
-della presente Costituzione sottostanno al voto del Popolo secondo il diritto anteriore.
-§ 98
+I numeri indicano i **§**e parti di **§**della Costituzione
 
-Distretti, Comuni
+Abitazioni
 
-1 I Consigli distrettuali sussistono sino alla fine del periodo amministrativo nel corso
+- [tab] – provvedimenti per promuovere la costruzione di - 77
 
-del quale la presente Costituzione entra in vigore. Sino all’emanazione della nuova
-regolamentazione legale, il Consiglio di Stato disciplina le competenze necessarie.
-2 I Comuni politici devono essere costituiti entro dieci anni dall’entrata in vigore
-
-della presente Costituzione. In seguito, la legge designa i Comuni politici la cui esistenza è garantita dalla presente Costituzione.
-3 Le nuove regolamentazioni previste dai capoversi 1 e 2 devono essere attuate entro
-
-15 anni dall’entrata in vigore della presente Costituzione.
-§ 9927
-Il mandato dei giudici di pace, dei funzionari degli uffici di esecuzione, dei prefetti
-distrettuali, dei viceprefetti, dei giudici istruttori, del procuratore dei minorenni, dei
-procuratori pubblici e dei membri e membri supplenti dei tribunali distrettuali, della
-Camera d’accusa e del Tribunale d’appello in funzione al momento dell’entrata in
-vigore della presente legge termina con l’entrata in vigore del Codice di diritto
-processuale civile svizzero, del Codice di diritto processuale penale svizzero e della
-legge federale di diritto processuale minorile.
-§ 100
-
-Entrata in vigore
-
-1 La presente Costituzione sostituisce la Costituzione del Cantone di Turgovia del
-
-28 febbraio 1869.
-2 Essa entra in vigore alla data fissata dal Consiglio di Stato, accettata che sia dal Po-
-
-polo e ottenuto il conferimento della garanzia da parte dell’Assemblea federale.
-
-27
-
-20
-
-Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia
-dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
-
-131.228
-
-Turgovia
-
-Indice delle materie
-I numeri indicano i § e parti di § della Costituzione
 Amministrazione(i)
-– direzione dell’ 46
-– incompatibilità dei collaboratori delle
-29
-– struttura dell’ 47
-– vigilanza sulla giurisdizione amministrativa fuori dell’ 55
+
+- [tab] – direzione dell’ 46
+- [tab] – incompatibilità dei collaboratori delle 29
+- [tab] – struttura dell’ 47
+- [tab] – vigilanza sulla giurisdizione amministrativa fuori dell’ 55
+
 Associazione
-– libertà di 6
+
+- [tab] – libertà di 6
+
 Autorità 29ss
-– astensione obbligatoria 31
-– attività normativa 36
-– autonomia comunale 59
-– collegialità del Consiglio di Stato 41
-– compiti delle 56
-– diritto
-– alla protezione della buona fede 14
-– d’essere sentito 14
-– di petizione 12
-– voto ed eleggibilità 18
-– disposizioni
-– finali 96
-– transitorie 96
-– eleggibilità 18
-– esclusione per
-– affinità 30
-– parentela 30
-– giudiziarie 51ss
-– giurisdizione amministrativa 54
-– indipendenza delle 51
-– incompatibilità 29
-– informazione sulla 11
-– periodo amministrativo per
-– persone elette dal
-– Gran Consiglio 32
-– Popolo 32
-– membri delle autorità elette dal
-– Gran Consiglio 32
-– Popolo 32
-– segreto d’ufficio 15
-– suprema delle Chiesa 92
+
+- [tab] – astensione obbligatoria 31
+- [tab] – attività normativa 36
+- [tab] – autonomia comunale 59
+- [tab] – collegialità del Consiglio di Stato 41
+- [tab] – compiti delle 56
+- [tab] – diritto
+  - [tab] – alla protezione della buona fede 14
+  - [tab] – d’essere sentito 14
+  - [tab] – di petizione 12
+  - [tab] – voto ed eleggibilità 18
+- [tab] – disposizioni
+  - [tab] – finali 96
+  - [tab] – transitorie 96
+- [tab] – eleggibilità 18
+- [tab] – esclusione per
+  - [tab] – affinità 30
+  - [tab] – parentela 30
+- [tab] – giudiziarie 51ss
+  - [tab] – giurisdizione amministrativa 54
+  - [tab] – indipendenza delle 51
+- [tab] – incompatibilità 29
+- [tab] – informazione sulla 11
+- [tab] – periodo amministrativo per
+  - [tab] – persone elette dal
+  - – Gran Consiglio 32
+  - – Popolo 32
+  - [tab] – membri delle autorità elette dal
+  - – Gran Consiglio 32
+  - – Popolo 32
+- [tab] – segreto d’ufficio 15
+- [tab] – suprema delle Chiesa 92
+
 Banca cantonale 83
+
 Bilancio
-– attribuzioni finanziarie del Consiglio di
-Stato 45
-– delibera del Gran Consiglio sul 39
-– il Consiglio di Stato sottopone al Gran
-Consiglio il 45
-– pubblicità del bilancio di previsione 89
+
+- [tab] – attribuzioni finanziarie del Consiglio di Stato 45
+- [tab] – delibera del Gran Consiglio sul 39
+- [tab] – il Consiglio di Stato sottopone al Gran Consiglio il 45
+- [tab] – pubblicità del bilancio di previsione 89
+
 Cantone
-– agricoltura 81
-– aiuto umanitario 66
 
-– approvvigionamento
-– energetico 82
-– idrico 82
-– banca cantonale 83
-– borse di studio 73
-– case di educazione 71
-– collaborazione tra i Comuni 60
-– compiti del 63
-– corsi d’acqua 78
-– cose pubbliche 78
-– cultura 75
-– educazione 70
-– degli adulti 74
-– finanze 89
-– gestione delle 89
-– formazione 70
-– frequentazione delle scuole pubbliche
-71
-– garanzia
-– dell’ordine pubblico 64
-– della sicurezza pubblica 64
-– gestione di scuole
-– di base 71
-– materne 71
-– professionali 71
-– secondarie superiori 71
-– istituti di cura per
-– ammalati 69
-– anziani 69
-– invalidi 69
-– istituto di assicurazione obbligatoria
-degli edifici 83
-– lavoro 67
-– ordinanze necessarie all’esecuzione
-delle leggi del 43
-– pace sociale 67
-– perequazione finanziaria 90
-– pianificazioni fondamentali del 40
-– polizia economica 80
-– prevenzione della disoccupazione 67
-– promozione
-– della sicurezza sociale 65
-– economica 80
-– protezione dell’
-– ambiente naturale 76
-– essere umano 76
-– pubblica educazione 70
-– rappresentazione del 46
-– regalìe
-– caccia 84
-– commercio del sale 84
-– energia geotermica 84
-– pesca 84
+- [tab] – agricoltura 81
+- [tab] – aiuto umanitario 66
+- [tab] – approvvigionamento
+  - [tab] – energetico 82
+  - [tab] – idrico 82
+- [tab] – banca cantonale 83
+- [tab] – borse di studio 73
+- [tab] – case di educazione 71
+- [tab] – collaborazione tra i Comuni 60
+- [tab] – compiti del 63
+- [tab] – corsi d’acqua 78
+- [tab] – cose pubbliche 78
+- [tab] – cultura 75
+- [tab] – educazione 70
+  - [tab] – degli adulti 74
+- [tab] – finanze 89
+  - [tab] – gestione delle 89
+- [tab] – formazione 70
+- [tab] – frequentazione delle scuole pubbliche 71
+- [tab] – garanzia
+  - [tab] – dell’ordine pubblico 64
+  - [tab] – della sicurezza pubblica 64
+- [tab] – gestione di scuole
+  - [tab] – di base 71
+  - [tab] – materne 71
+  - [tab] – professionali 71
+  - [tab] – secondarie superiori 71
+- [tab] – istituti di cura per
+  - [tab] – ammalati 69
+  - [tab] – anziani 69
+  - [tab] – invalidi 69
+- [tab] – istituto di assicurazione obbligatoria degli edifici 83
+- [tab] – lavoro 67
+- [tab] – ordinanze necessarie all’esecuzione delle leggi del 43
+- [tab] – pace sociale 67
+- [tab] – perequazione finanziaria 90
+- [tab] – pianificazioni fondamentali del 40
+- [tab] – polizia economica 80
+- [tab] – prevenzione della disoccupazione 67
+- [tab] – promozione
+  - [tab] – della sicurezza sociale 65
+  - [tab] – economica 80
+- [tab] – protezione dell’
+  - [tab] – ambiente naturale 76
+  - [tab] – essere umano 76
+- [tab] – pubblica educazione 70
+- [tab] – rappresentazione del 46
+- [tab] – regalìe
+  - [tab] – caccia 84
+  - [tab] – commercio del sale 84
+  - [tab] – energia geotermica 84
+  - [tab] – pesca 84
+  - [tab] – miniere e deposito di sostanze nel sottosuolo 84
+- [tab] – reintegrazione 69
+- [tab] – riscossione di ulteriori tributi 88
+- [tab] – salute della popolazione 68
+- [tab] – scuole
+  - [tab] – specializzate 72
+  - [tab] – universitarie 72
+- [tab] – scuole private 71
+- [tab] – settore sanitario
+  - [tab] – coordinazione del 68
+  - [tab] – vigila sul 68
+- [tab] – silvicoltura 81
+- [tab] – sovranità fiscale 85
+- [tab] – strade 78
+- [tab] – suddivisione del 56
+- [tab] – suolo
+  - [tab] – edificazione del 77
+  - [tab] – utilizzazione 77
+- [tab] – trasporti 79
 
-21
-
-131.228
-– miniere e deposito di sostanze nel
-sottosuolo 84
-– reintegrazione 69
-– riscossione di ulteriori tributi 88
-– salute della popolazione 68
-– scuole
-– specializzate 72
-– universitarie 72
-– scuole private 71
-– settore sanitario
-– coordinazione del 68
-– vigila sul 68
-– silvicoltura 81
-– sovranità fiscale 85
-– strade 78
-– suddivisione del 56
-– suolo
-– edificazione del 77
-– utilizzazione 77
-– trasporti 79
 Chiesa(e) 91ss
-– comunità religiose
-– cattolica romana 91
-– evangelica riformata 91
-– nazionali 91
-– organizzazione delle 92
-– parrocchie 93
-– riconoscimento di 91
+
+- [tab] – comunità religiose
+  - [tab] – cattolica romana 91
+  - [tab] – evangelica riformata 91
+- [tab] – nazionali 91
+- [tab] – organizzazione delle 92
+- [tab] – parrocchie 93
+- [tab] – riconoscimento di 91
+
 Cittadinanza
-– conferimento della cittadinanza cantonale 40
-– diritto di 57
+
+- [tab] – conferimento della cittadinanza cantonale 40
+- [tab] – diritto di 57
+
 Commissione(i)
-– di ricorso 29
-– incaricate di prestare consulenza
-– a singoli dipartimenti in questioni
-particolari 50
-– al Consiglio di Stato in questioni
-particolari 50
-– incompatibilità 29
-– statuto dei membri del
-– Consiglio di Stato 42
-– Gran Consiglio 34
+
+- [tab] – di ricorso 29
+- [tab] – incaricate di prestare consulenza
+  - [tab] – a singoli dipartimenti in questioni particolari 50
+  - [tab] – al Consiglio di Stato in questioni particolari 50
+- [tab] – incompatibilità 29
+- [tab] – statuto dei membri del
+  - [tab] – Consiglio di Stato 42
+  - [tab] – Gran Consiglio 34
+
 Compiti
-– assunzione di compiti statali 2
-– autonomia comunale 59
-– costituzione di Consorzi per adempiere
-determinati 61
-– dei comuni 57, 59
-– del Cantone 63ss
-– ambiente 76ss
-– assetto territoriale 76ss
-– cultura 70ss
-– economia 80s
-– formazione 70ss
-– ordine pubblico 64
-– regalìe 84ss
-– sanità 65ss
 
-22
+- [tab] – assunzione di compiti statali 2
+- [tab] – autonomia comunale 59
+- [tab] – costituzione di Consorzi per adempiere determinati 61
+- [tab] – dei comuni 57, 59
+- [tab] – del Cantone 63ss
+  - [tab] – ambiente 76ss
+  - [tab] – assetto territoriale 76ss
+  - [tab] – cultura 70ss
+  - [tab] – economia 80s
+  - [tab] – formazione 70ss
+  - [tab] – ordine pubblico 64
+  - [tab] – regalìe 84ss
+  - [tab] – sanità 65ss
+  - [tab] – sicurezza sociale 65ss
+  - [tab] – trasporti 76ss
+- [tab] – del comuni scolastici 57
+- [tab] – delega di 47
+- [tab] – delle autorità 56
+- [tab] – dello Stato 62ss
+- [tab] – riscossione da parte
+  - [tab] – del Cantone di imposte 85
+  - [tab] – delle parrocchie possono riscuotere imposte 93
+- [tab] – sostegno del Cantone alla Confederazione nell’adempimento dei suoi 1
+- [tab] – vigilanza sui titolari di compiti statali 46
 
-Costituzioni cantonali
+Comprensorio
 
-– sicurezza sociale 65ss
-– trasporti 76ss
-– del comuni scolastici 57
-– delega di 47
-– delle autorità 56
-– dello Stato 62ss
-– riscossione da parte
-– del Cantone di imposte 85
-– delle parrocchie possono riscuotere
-imposte 93
-– sostegno del Cantone alla Confederazione nell’adempimento dei suoi 1
-– vigilanza sui titolari di compiti statali
-46
+- [tab] – non insediativo, conservazione 77
+
 Comune(i) 57ss
-– aiuto umanitario 66
-– ambiente 76
-– approvvigionamento
-– energetico 82
-– idrico 82
-– autonomia comunale 59
-– case di cura 69
-– chiese nazionali 91
-– collaborazione tra 60
-– compiti dei Comuni
-– patriziali 57
-– politici 57
-– scolastici 57
-– consorzi 61
-– corsi d’acqua 78
-– cose pubbliche 78
-– creazione culturale 75
-– diritto di riscuotere imposte 85
-– edificazione del suolo 77
-– educazione degli adulti 74
-– esclusione per
-– affinità ai Parlamenti comunali 30
-– parentela ai Parlamenti comunali 30
-– finanze 89
-– garantita dell’esistenza dei Comuni
-politici 58
-– garanzia
-– dell’ordine pubblico 64
-– della sicurezza pubblici 64
-– incompatibilità de
-– membri di
-– un tribunale 29
-– un’autorità comunale 29
-– membri supplenti
-– un tribunale 29
-– un’autorità comunale 29
-– modifiche
-– del territorio dei Comuni politici 58
-– dell’effettivo dei Comuni politici 58
-– ospedali 69
-– partecipazione degli stranieri agli affari
-del 19
-– perequazione finanziaria 90
-– politici 57
 
-Turgovia
+- [tab] – aiuto umanitario 66
+- [tab] – ambiente 76
+- [tab] – approvvigionamento
+  - [tab] – energetico 82
+  - [tab] – idrico 82
+- [tab] – autonomia comunale 59
+- [tab] – case di cura 69
+- [tab] – chiese nazionali 91
+- [tab] – collaborazione tra 60
+- [tab] – compiti dei Comuni
+  - [tab] – patriziali 57
+  - [tab] – politici 57
+  - [tab] – scolastici 57
+- [tab] – consorzi 61
+- [tab] – corsi d’acqua 78
+- [tab] – cose pubbliche 78
+- [tab] – creazione culturale 75
+- [tab] – diritto di riscuotere imposte 85
+- [tab] – edificazione del suolo 77
+- [tab] – educazione degli adulti 74
+- [tab] – esclusione per
+  - [tab] – affinità ai Parlamenti comunali 30
+  - [tab] – parentela ai Parlamenti comunali 30
+- [tab] – finanze 89
+- [tab] – garantita dell’esistenza dei Comuni politici 58
+- [tab] – garanzia
+  - [tab] – dell’ordine pubblico 64
+  - [tab] – della sicurezza pubblici 64
+- [tab] – incompatibilità de
+  - [tab] – membri di
+  - – un tribunale 29
+  - – un’autorità comunale 29
+  - [tab] – membri supplenti
+  - – un tribunale 29
+  - – un’autorità comunale 29
+- [tab] – modifiche
+  - [tab] – del territorio dei Comuni politici 58
+  - [tab] – dell’effettivo dei Comuni politici 58
+- [tab] – ospedali 69
+- [tab] – partecipazione degli stranieri agli affari del 19
+- [tab] – perequazione finanziaria 90
+- [tab] – politici 57
+- [tab] – polizia economica 80
+- [tab] – promozione economica 80
+- [tab] – protezione
+  - [tab] – della natura 76
+  - [tab] – del paesaggio 76
+- [tab] – pubblica educazione 70
+- [tab] – responsabilità 63
+- [tab] – riabilitazione 69
+- [tab] – riscossione di ulteriori tributi 88
+- [tab] – sanità 68
+- [tab] – scolastici 57
+- [tab] – scuole
+  - [tab] – di base 71
+  - [tab] – materne 71
+  - [tab] – professionali 71
+  - [tab] – secondarie superiori 71
+- [tab] – sicurezza sociale 65
+- [tab] – sovranità fiscale 85
+- [tab] – statuto dei 57
+- [tab] – strade 78
+- [tab] – tipi di 57
+  - [tab] – patriziali 57
+  - [tab] – politici 57
+  - [tab] – scolastici 57
+- [tab] – trasporti 79
+- [tab] – utilizzazione del suolo 77
+- [tab] – vie di comunicazione 79
+- [tab] – vigilanza del Consiglio di Stato sui 46
 
-– polizia economica 80
-– promozione economica 80
-– protezione
-– della natura 76
-– del paesaggio 76
-– pubblica educazione 70
-– responsabilità 63
-– riabilitazione 69
-– riscossione di ulteriori tributi 88
-– sanità 68
-– scolastici 57
-– scuole
-– di base 71
-– materne 71
-– professionali 71
-– secondarie superiori 71
-– sicurezza sociale 65
-– sovranità fiscale 85
-– statuto dei 57
-– strade 78
-– tipi di 57
-– patriziali 57
-– politici 57
-– scolastici 57
-– trasporti 79
-– utilizzazione del suolo 77
-– vie di comunicazione 79
-– vigilanza del Consiglio di Stato sui 46
 Comunità religiose
-– Chiese nazionali riconosciute 91
-– comunità religiose
-– cattolica romana 91
-– evangelica riformata 91
+
+- [tab] – Chiese nazionali riconosciute 91
+- [tab] – comunità religiose
+  - [tab] – cattolica romana 91
+  - [tab] – evangelica riformata 91
+
 Confederazione
-– attività normativa del Consiglio di Stato
-43
-– diritto di proposta nei confronti della 28
-– ordinanze necessarie all’esecuzione
-delle leggi della 43
-– rapporti con la 1
-–
-sostegno
-della
-Confederazione
-nell’adempimento dei suoi compiti 1
-– Turgovia è un Cantone sovrano della 1
+
+- [tab] – attività normativa del Consiglio di Stato 43
+- [tab] – diritto di proposta nei confronti della 28
+- [tab] – ordinanze necessarie all’esecuzione delle leggi della 43
+- [tab] – rapporti con la 1
+- [tab] – sostegno della Confederazione nell’adempimento dei suoi compiti 1
+- [tab] – Turgovia è un Cantone sovrano della 1
+
 Consiglio degli Stati
-– circondario elettorale per l’elezione dei
-deputati al
-– elezione dei deputati al 20
+
+- [tab] – circondario elettorale per l’elezione dei deputati al
+- [tab] – elezione dei deputati al 20
+
 Consiglio di Stato 41ss
-– approvazione annualmente dei rendiconti del 37
-– attività normativa del 43
-– attribuzioni finanziarie del 45
-– cancelleria 47
-– circondario elettorale per l’elezione dei
-membri del 20
-– collegialità del 41
-– delega dell’esecuzione 48
-– dipartimento 47
 
-131.228
-– direzione dell’amministrazione 46
-– elezione
-– del
-– presidente del 38
-– vicepresidente del 38
-– popolare dei membri del 20
-– giurisdizione amministrativa 54
-– incompatibilità per i membri del Consiglio di Stato 29
-– istituzione di commissioni incaricate di
-prestare consulenza in questioni particolari 50
-– membri del 41
-– modifiche del territorio dei Comuni
-politici 58
-– procedura in caso di iniziative popolari
-27
-– rapporti
-– del Consiglio di Stato, con il Gran
-Consiglio 42
-– di servizio del personale dello Stato
-49
-– rappresentazione del Cantone 46
-– regolamento comunale 59
-– revoca del 25
-– sede del 33
-– stato di necessità 44
-– statuto consortile 61
-– struttura dell’amministrazione 47
-– trattati
-– intercantonali 36
-– internazionali 36
+- [tab] – approvazione annualmente dei rendiconti del 37
+- [tab] – attività normativa del 43
+- [tab] – attribuzioni finanziarie del 45
+- [tab] – cancelleria 47
+- [tab] – circondario elettorale per l’elezione dei membri del 20
+- [tab] – collegialità del 41
+- [tab] – delega dell’esecuzione 48
+- [tab] – dipartimento 47
+- [tab] – direzione dell’amministrazione 46
+- [tab] – elezione
+  - [tab] – del
+  - – presidente del 38
+  - – vicepresidente del 38
+  - [tab] – popolare dei membri del 20
+- [tab] – giurisdizione amministrativa 54
+- [tab] – incompatibilità per i membri del Consiglio di Stato 29
+- [tab] – istituzione di commissioni incaricate di prestare consulenza in questioni particolari 50
+- [tab] – membri del 41
+- [tab] – modifiche del territorio dei Comuni politici 58
+- [tab] – procedura in caso di iniziative popolari 27
+- [tab] – rapporti
+  - [tab] – del Consiglio di Stato, con il Gran Consiglio 42
+  - [tab] – di servizio del personale dello Stato 49
+- [tab] – rappresentazione del Cantone 46
+- [tab] – regolamento comunale 59
+- [tab] – revoca del 25
+- [tab] – sede del 33
+- [tab] – stato di necessità 44
+- [tab] – statuto consortile 61
+- [tab] – struttura dell’amministrazione 47
+- [tab] – trattati
+  - [tab] – intercantonali 36
+  - [tab] – internazionali 36
+
 Consorzio
-– costituzione di 61
-– obbligo di partecipazione a 61
+
+- [tab] – costituzione di 61
+- [tab] – obbligo di partecipazione a 61
+
 Costituzione
-– attività normativa 36
-– autonomia comunale 59
-– cantonale 2, 36, 44, 46, 49, 58, 59, 63,
-94
-– compiti del Cantone 63
-– diritti di partecipazione 40
-– esigenze poste all’operato statale 2
-– federale 40
-– garanzia dell’esistenza dei Comuni
-politici 58
-– rapporti di servizio del
-– corpo docente 49
-– personale dello Stato 49
-– revisione della
-– ricorsi amministrativi 46
-– stato di necessità 44
+
+- [tab] – attività normativa 36
+- [tab] – autonomia comunale 59
+- [tab] – cantonale 2, 36, 44, 46, 49, 58, 59, 63, 94
+- [tab] – compiti del Cantone 63
+- [tab] – diritti di partecipazione 40
+- [tab] – esigenze poste all’operato statale 2
+- [tab] – federale 40
+- [tab] – garanzia dell’esistenza dei Comuni politici 58
+- [tab] – rapporti di servizio del
+  - [tab] – corpo docente 49
+  - [tab] – personale dello Stato 49
+- [tab] – revisione della
+- [tab] – ricorsi amministrativi 46
+- [tab] – stato di necessità 44
+
 Dignità umana
-– rispetto della 5
-– tutela della 5
+
+- [tab] – rispetto della 5
+- [tab] – tutela della 5
+
 Diritto(i)
-– attività normativa del Gran Consiglio
-36
 
-23
+- [tab] – attività normativa del Gran Consiglio 36
+- [tab] – attribuzioni finanziarie 39
+  - [tab] – del Consiglio di Stato 45
+- [tab] – Chiese nazionali 91
+- [tab] – competenza del Cantone 63
+- [tab] – comuni
+  - [tab] – compiti di 57
+  - [tab] – Statuto dei 57
+  - [tab] – tipi di 57
+- [tab] – costituzione di consorzi 61
+- [tab] – depositari del diritto di cittadinanza 57
+- [tab] – di
+  - [tab] – grazia 40
+  - [tab] – petizione 12
+  - [tab] – proposta nei confronti della Confederazione 28
+  - [tab] – voto 18
+- [tab] – di libertà
+  - [tab] – libero esercizio di un’attività economica 6
+  - [tab] – libertà d’informazione 6
+  - [tab] – libertà dell’attività artistica 6
+  - [tab] – libertà dell’insegnamento 6
+  - [tab] – libertà della ricerca scientifici 6
+  - [tab] – libertà della sfera
+  - – privata 6
+  - – segreta 6
+  - [tab] – libertà di associazione 6
+  - [tab] – libertà di coscienza 6
+  - [tab] – libertà di credo 6
+  - [tab] – libertà di domicilio 6
+  - [tab] – libertà di opinione 6
+  - [tab] – libertà di riunione 6
+  - [tab] – libertà di scelta della professione 6
+  - [tab] – libertà di stampa 6
+  - [tab] – libertà personale 6
+  - [tab] – protezione
+  - – privata 6
+  - – segreta 6
+- [tab] – di partecipazione 40
+- [tab] – effetto orizzontale dei diritti fondamentali 9
+- [tab] – eleggibilità 18
+- [tab] – esclusivo del Cantone di sfruttare economicamente
+  - [tab] – caccia 84 – commercio del sale 84
+  - [tab] – deposito di sostanze nel sottosuolo 84
+  - [tab] – energia geotermica 84
+  - [tab] – miniere 84
+  - [tab] – pesca 84
+- [tab] – fondamentali 5ss
+- [tab] – garanzie procedurali 14
+  - [tab] – alla protezione della buona fede 14
+  - [tab] – d’essere sentito 14
+  - [tab] – di prendere visione degli atti 14
+- [tab] – Giurisdizione penale 53
+- [tab] – incompatibilità 29
+- [tab] – indipendenza delle autorità giudiziarie 51
+- [tab] – iniziativa popolare 26
+- [tab] – limitazioni dei diritti fondamentali 8
+- [tab] – organizzazione delle Chiese nazionali 92
+- [tab] – procedura in caso di iniziative popolari 27
+- [tab] – richiesta di revoca 25
+- [tab] – sovranità fiscale 85
+- [tab] – struttura dell’amministrazione 47
+- [tab] – tutela giurisdizionale dei 13
+- [tab] – votazione popolare in materia legislativa 22
 
-131.228
-– attribuzioni finanziarie 39
-– del Consiglio di Stato 45
-– Chiese nazionali 91
-– competenza del Cantone 63
-– comuni
-– compiti di 57
-– Statuto dei 57
-– tipi di 57
-– costituzione di consorzi 61
-– depositari del diritto di cittadinanza 57
-– di
-– grazia 40
-– petizione 12
-– proposta nei confronti della Confederazione 28
-– voto 18
-– di libertà
-– libero esercizio di un’attività economica 6
-– libertà d’informazione 6
-– libertà dell’attività artistica 6
-– libertà dell’insegnamento 6
-– libertà della ricerca scientifici 6
-– libertà della sfera
-– privata 6
-– segreta 6
-– libertà di associazione 6
-– libertà di coscienza 6
-– libertà di credo 6
-– libertà di domicilio 6
-– libertà di opinione 6
-– libertà di riunione 6
-– libertà di scelta della professione 6
-– libertà di stampa 6
-– libertà personale 6
-– protezione
-– privata 6
-– segreta 6
-– di partecipazione 40
-– effetto orizzontale dei diritti fondamentali 9
-– eleggibilità 18
-– esclusivo del Cantone di sfruttare
-economicamente
-– caccia 84 – commercio del sale 84
-– deposito di sostanze nel sottosuolo
-84
-– energia geotermica 84
-– miniere 84
-– pesca 84
-– fondamentali 5ss
-– garanzie procedurali 14
-– alla protezione della buona fede 14
-– d’essere sentito 14
-– di prendere visione degli atti 14
-– Giurisdizione penale 53
-– incompatibilità 29
-– indipendenza delle autorità giudiziarie
-51
+**Disposizioni transitorie**96ss
 
-24
+**Divisione dei poteri**
 
-Costituzioni cantonali
+- [tab] – principio della 10
 
-– iniziativa popolare 26
-– limitazioni dei diritti fondamentali 8
-– organizzazione delle Chiese nazionali
-92
-– procedura in caso di iniziative popolari
-27
-– richiesta di revoca 25
-– sovranità fiscale 85
-– struttura dell’amministrazione 47
-– tutela giurisdizionale dei 13
-– votazione popolare in materia legislativa 22
-Disposizioni transitorie 96ss
-Divisione dei poteri
-– principio della 10
-Eleggibilità 18
+**Eleggibilità**18
+
 Elezioni
-– da parte del Gran Consiglio 3
-– cancelliere dello Stato 38
-– membri dei tribunali cantonali 38
-– membri supplenti dei tribunali cantonali 38
-– presidente del Consiglio di Stato 3
-– presidenti dei tribunali cantonali 38
-– procuratore generale 38
-– vicepresidente del Consiglio di Stato
-38
-– popolari dei
-– dei deputati al Consiglio degli Stati
-20
-– dei giudici di pace 20
-– dei membri dei tribunali distrettuali
-20
-– dei membri del Consiglio di Stato 20
-– dei membri del Gran Consiglio 20
-– dei membri supplenti dei tribunali
-distrettuali 20
-– dei presidenti dei tribunali distrettuali 20
-– revoca 25
-– sistema
-– maggioritario 20
-– proporzionale 20
+
+- [tab] – da parte del Gran Consiglio 3
+  - [tab] – cancelliere dello Stato 38
+  - [tab] – membri dei tribunali cantonali 38
+  - [tab] – membri supplenti dei tribunali cantonali 38
+  - [tab] – presidente del Consiglio di Stato 3
+  - [tab] – presidenti dei tribunali cantonali 38
+  - [tab] – procuratore generale 38
+  - [tab] – vicepresidente del Consiglio di Stato 38
+- [tab] – popolari dei
+  - [tab] – dei deputati al Consiglio degli Stati 20
+  - [tab] – dei giudici di pace 20
+  - [tab] – dei membri dei tribunali distrettuali 20
+  - [tab] – dei membri del Consiglio di Stato 20
+  - [tab] – dei membri del Gran Consiglio 20
+  - [tab] – dei membri supplenti dei tribunali distrettuali 20
+  - [tab] – dei presidenti dei tribunali distrettuali 20
+- [tab] – revoca 25
+- [tab] – sistema
+  - [tab] – maggioritario 20
+  - [tab] – proporzionale 20
+
 Energie
-– efficienza energetica 82
-– rinnovabili 82
-– rispettose dell’ambiente 82
-Espropriazione
-– garanzia della proprietà 7
-– piena indennità in caso di 7
+
+- [tab] – efficienza energetica 82
+- [tab] – rinnovabili 82
+- [tab] – rispettose dell’ambiente 82
+
+**Espropriazione**
+
+- [tab] – garanzia della proprietà 7
+- [tab] – piena indennità in caso di 7
+
 Giudice(i)
-– elezione, popolare, del giudici di pace
-20
-– giurisdizione civile 52
+
+- [tab] – elezione, popolare, del giudici di pace 20
+- [tab] – giurisdizione civile 52
+
 Garanzia
-– dell’ordine pubblico 64
 
-Turgovia
+- [tab] – dell’ordine pubblico 64
+- [tab] – della proprietà 7
+- [tab] – della sicurezza pubblica 64
 
-– della proprietà 7
-– della sicurezza pubblica 64
-Gran Consiglio 34ss
-– attività normativa del 36
-– attribuzioni finanziarie del 39
-– bilancio di previsione 45
-– Cancelleria 47
-– circondario elettorale per l’elezione dei
-membri del 20
-– consorzi 61
-– elezione da parte del Gran Consiglio
-– dei membri dei tribunali cantonali 38
-– dei membri supplenti dei tribunali
-cantonali 38
-– dei presidenti dei tribunali cantonali
-38
-– del cancelliere dello Stato 38
-– del presidente del 38
-– del procuratore generale 38
-– del vicepresidente del 38
-– elezione popolare
-– a sistema proporzionale 20
-– dei membri del 20
-– esclusione per
-– affinità 30
-– parentela 30
-– esercizio dei diritti di partecipazione 40
-– giurisdizione amministrativa 54
-– incompatibilità 29
-– luogo di riunione del 33
-– membri del 34
-– modifiche
-– del territorio dei Comuni politici 58
-– dell’effettivo dei Comuni politici 58
-– organizzazione delle Chiese nazionali
-92
-– periodo amministrativo 32
-– procedura in caso di iniziative popolari
-27
-– pubblicità dei dibattimenti al 35
-– rapporti dei membri del Consiglio con il
-Gran Consiglio 42
-– revoca del 25
-– stato di necessità 44
-– statuto dei membri del 34
-– vigilanza del 37
-– votazione popolare
-– decise dal Gran Consiglio 24
-– in altre materie 24
-– in materia
-– finanziaria 23
-– legislativa 22
-Imposta(e)
-– diritto di riscuotere 85
-– imposte
-– accessorie 87
-– principali
-– capitale delle persone giuridiche
-86
+**Gran Consiglio**34ss
 
-131.228
-– reddito delle persone fisiche 86
-– sostanza delle persone fisiche 86
-– utili delle persone giuridiche 86
-– riscossione, da parte
-– del Cantone, di 85
-– delle parrocchie, di 93
-– sovranità fiscale del Cantone 85
+- [tab] – attività normativa del 36
+- [tab] – attribuzioni finanziarie del 39
+- [tab] – bilancio di previsione 45
+- [tab] – Cancelleria 47
+- [tab] – circondario elettorale per l’elezione dei membri del 20
+- [tab] – consorzi 61
+- [tab] – elezione da parte del Gran Consiglio
+  - [tab] – dei membri dei tribunali cantonali 38
+  - [tab] – dei membri supplenti dei tribunali cantonali 38
+  - [tab] – dei presidenti dei tribunali cantonali 38
+  - [tab] – del cancelliere dello Stato 38
+  - [tab] – del presidente del 38
+  - [tab] – del procuratore generale 38
+  - [tab] – del vicepresidente del 38
+- [tab] – elezione popolare
+  - [tab] – a sistema proporzionale 20
+  - [tab] – dei membri del 20
+- [tab] – esclusione per
+  - [tab] – affinità 30
+  - [tab] – parentela 30
+- [tab] – esercizio dei diritti di partecipazione 40
+- [tab] – giurisdizione amministrativa 54
+- [tab] – incompatibilità 29
+- [tab] – luogo di riunione del 33
+- [tab] – membri del 34
+- [tab] – modifiche
+  - [tab] – del territorio dei Comuni politici 58
+  - [tab] – dell’effettivo dei Comuni politici 58
+- [tab] – organizzazione delle Chiese nazionali 92
+- [tab] – periodo amministrativo 32
+- [tab] – procedura in caso di iniziative popolari 27
+- [tab] – pubblicità dei dibattimenti al 35
+- [tab] – rapporti dei membri del Consiglio con il Gran Consiglio 42
+- [tab] – revoca del 25
+- [tab] – stato di necessità 44
+- [tab] – statuto dei membri del 34
+- [tab] – vigilanza del 37
+- [tab] – votazione popolare
+  - [tab] – decise dal Gran Consiglio 24
+  - [tab] – in altre materie 24
+  - [tab] – in materia
+  - – finanziaria 23
+  - – legislativa 22
+
+**Imposta(e)**
+
+- [tab] – diritto di riscuotere 85
+- [tab] – imposte
+  - [tab] – accessorie 87
+  - [tab] – principali
+  - – capitale delle persone giuridiche 86
+  - – reddito delle persone fisiche 86
+  - – sostanza delle persone fisiche 86
+  - – utili delle persone giuridiche 86
+- [tab] – riscossione, da parte
+  - [tab] – del Cantone, di 85
+  - [tab] – delle parrocchie, di 93
+- [tab] – sovranità fiscale del Cantone 85
+
 Indennità
-– garanzia della proprietà 7
-– in caso di
-– equivalente restrizione della proprietà 7
-– espropriazione della proprietà 7
+
+- [tab] – garanzia della proprietà 7
+- [tab] – in caso di
+  - [tab] – equivalente restrizione della proprietà 7
+  - [tab] – espropriazione della proprietà 7
+
 Iniziativa
-– diritto di proposta nei confronti della
-Confederazione
-– popolare 26
-– accertamento della riuscita dell’ 27
-– controprogetto 27
-– procedura in caso di 27
-– progetto elaborato 26
-– proposta generica 26
-– ritiro dell’ 26
-Interesse pubblico
-– astensione obbligatoria dei membri
-delle autorità 31
-– esigenze poste all’operato statale 2
-– garanzie procedurali 14
-– limitazioni dei diritti fondamentali 8
-Legge(i)
-– altre attribuzioni Gran Consiglio 40
-– attività normativa del
-– Consiglio di Stato 43
-– Gran Consiglio 36
-– autonomia comunale 59
-– commissioni 50
-– competenza del Cantone 63
-– compiti dei Comuni 57
-– comuni scolastici
-– organizzazione dei 57
-– statuto dei 57
-– territorio operativo dei 57
-– consorzi 61
-– delega di esecuzione 48
-– eleggibilità 18
-– elezioni popolari 20
-– esclusione per
-– affinità 30
-– parentela 30
-– esercizio del diritto di voto 18
-– giurisdizione
-– amministrativa 54
-– civile 52
-– imposte accessorie 87
-– incompatibilità 29
-– indipendenza delle autorità giudiziarie
-51
-– iniziativa popolare 26
 
-25
+- [tab] – diritto di proposta nei confronti della Confederazione
+- [tab] – popolare 26
+  - [tab] – accertamento della riuscita dell’ 27
+  - [tab] – controprogetto 27
+  - [tab] – procedura in caso di 27
+  - [tab] – progetto elaborato 26
+  - [tab] – proposta generica 26
+  - [tab] – ritiro dell’ 26
 
-131.228
-– partecipazione degli stranieri agli affari
-comunali 19
-– periodo amministrativo 32
-– responsabilità statale per danni causati
-dai suoi organi 16
-– sede dei tribunali cantonali 33
-– segreto d’ufficio 15
-– stato di necessità 44
-– struttura dell’amministrazione 47
-– suddivisione del Cantone 56
-– tribunali speciali 52
-– uguaglianza giuridica 3
-– vigilanza del Consiglio di Stato 46
-– votazione popolare
-– concernente altre decisioni 24
-– in materia
-– finanziaria 23
-– legislativa 22
-Libertà
-– libertà d’informazione 6
-– libertà del singolo 5
-– libertà dell’attività artistica 6
-– libertà dell’insegnamento 6
-– libertà della ricerca scientifici 6
-– libertà della sfera
-– privata 6
-– segreta 6
-– libertà di associazione 6
-– libertà di coscienza 6
-– libertà di credo 6
-– libertà di domicilio 6
-– libertà di opinione 6
-– libertà di riunione 6
-– libertà di scelta della professione 6
-– libertà di stampa 6
-– libertà personale 6
-– protezione
-– privata 6
-– segreta 6
-– protezione della 62
-Maggioritario
-– elezione del Gran Consiglio 20
-– principio maggioritario 21
-– sistema 20
+**Insediamenti**
+
+- [tab] – sviluppo centripeto degli - qualitativamente elevato 77
+
+**Interesse pubblico**
+
+- [tab] – astensione obbligatoria dei membri delle autorità 31
+- [tab] – esigenze poste all’operato statale 2
+- [tab] – garanzie procedurali 14
+- [tab] – limitazioni dei diritti fondamentali 8
+
+**Legge(i)**
+
+- [tab] – altre attribuzioni Gran Consiglio 40
+- [tab] – attività normativa del
+  - [tab] – Consiglio di Stato 43
+  - [tab] – Gran Consiglio 36
+- [tab] – autonomia comunale 59
+- [tab] – commissioni 50
+- [tab] – competenza del Cantone 63
+- [tab] – compiti dei Comuni 57
+- [tab] – comuni scolastici
+  - [tab] – organizzazione dei 57
+  - [tab] – statuto dei 57
+  - [tab] – territorio operativo dei 57
+- [tab] – consorzi 61
+- [tab] – delega di esecuzione 48
+- [tab] – eleggibilità 18
+- [tab] – elezioni popolari 20
+- [tab] – esclusione per
+  - [tab] – affinità 30
+  - [tab] – parentela 30
+- [tab] – esercizio del diritto di voto 18
+- [tab] – giurisdizione
+  - [tab] – amministrativa 54
+  - [tab] – civile 52
+- [tab] – imposte accessorie 87
+- [tab] – incompatibilità 29
+- [tab] – indipendenza delle autorità giudiziarie 51
+- [tab] – iniziativa popolare 26
+- [tab] – partecipazione degli stranieri agli affari comunali 19
+- [tab] – periodo amministrativo 32
+- [tab] – responsabilità statale per danni causati dai suoi organi 16
+- [tab] – sede dei tribunali cantonali 33
+- [tab] – segreto d’ufficio 15
+- [tab] – stato di necessità 44
+- [tab] – struttura dell’amministrazione 47
+- [tab] – suddivisione del Cantone 56
+- [tab] – tribunali speciali 52
+- [tab] – uguaglianza giuridica 3
+- [tab] – vigilanza del Consiglio di Stato 46
+- [tab] – votazione popolare
+  - [tab] – concernente altre decisioni 24
+  - [tab] – in materia
+  - – finanziaria 23
+  - – legislativa 22
+
+**Libertà**
+
+- [tab] – libertà d’informazione 6
+- [tab] – libertà del singolo 5
+- [tab] – libertà dell’attività artistica 6
+- [tab] – libertà dell’insegnamento 6
+- [tab] – libertà della ricerca scientifici 6
+- [tab] – libertà della sfera
+  - [tab] – privata 6
+  - [tab] – segreta 6
+- [tab] – libertà di associazione 6
+- [tab] – libertà di coscienza 6
+- [tab] – libertà di credo 6
+- [tab] – libertà di domicilio 6
+- [tab] – libertà di opinione 6
+- [tab] – libertà di riunione 6
+- [tab] – libertà di scelta della professione 6
+- [tab] – libertà di stampa 6
+- [tab] – libertà personale 6
+- [tab] – protezione
+  - [tab] – privata 6
+  - [tab] – segreta 6
+- [tab] – protezione della 62
+
+**Maggioritario**
+
+- [tab] – elezione del Gran Consiglio 20
+- [tab] – principio maggioritario 21
+- [tab] – sistema 20
+
 Nomine
-– indipendenza dei Tribunali in materia di
-51
-Ordinanza(e)
-– attività normativa del
-– Consiglio di Stato 43
-– Gran Consiglio 36
-– commissioni 50
-Ordine pubblico
-– attività economiche 80
-– garanzia dell’ 64
-– norme di polizia 80
-– ordine pubblico 64
-– turbamento dell’ 44
 
-26
+- [tab] – indipendenza dei Tribunali in materia di 51
 
-Costituzioni cantonali
+**Ordinanza(e)**
+
+- [tab] – attività normativa del
+  - [tab] – Consiglio di Stato 43
+  - [tab] – Gran Consiglio 36
+- [tab] – commissioni 50
+
+**Ordine pubblico**
+
+- [tab] – attività economiche 80
+- [tab] – garanzia dell’ 64
+- [tab] – norme di polizia 80
+- [tab] – ordine pubblico 64
+- [tab] – turbamento dell’ 44
 
 Organizzazione(i)
-– degli
-– enti del Cantone 36
-– istituti del Cantone 36
-– dei Comuni 59
-– dei Comuni scolastici 57
-– del Cantone 36
-– delle autorità giudiziarie 51
-– delle Chiese nazionali 92
-– dello Stato 10
-– divisione dei poteri 10
-– organizzazione
-– economica 46
-– efficace 46
+
+- [tab] – degli
+  - [tab] – enti del Cantone 36
+  - [tab] – istituti del Cantone 36
+- [tab] – dei Comuni 59
+- [tab] – dei Comuni scolastici 57
+- [tab] – del Cantone 36
+- [tab] – delle autorità giudiziarie 51
+- [tab] – delle Chiese nazionali 92
+- [tab] – dello Stato 10
+- [tab] – divisione dei poteri 10
+- [tab] – organizzazione
+  - [tab] – economica 46
+  - [tab] – efficace 46
+
 Pace
-– amministrazione dalla giustizia civile da
-parte del Giudici di 52
-– elezione dei Giudici di 20
-– pace sociale 67
+
+- [tab] – amministrazione dalla giustizia civile da parte del Giudici di 52
+- [tab] – elezione dei Giudici di 20
+- [tab] – pace sociale 67
+
 Periodo amministrativo
-– dei membri delle Commissioni 50
-– per
-– membri delle autorità eletti dal
-– Gran Consiglio 32
-– Popolo 32
-– persone delle autorità eletti dal
-– Gran Consiglio 32
-– Popolo 32
+
+- [tab] – dei membri delle Commissioni 50
+- [tab] – per
+  - [tab] – membri delle autorità eletti dal
+  - – Gran Consiglio 32
+  - – Popolo 32
+  - [tab] – persone delle autorità eletti dal
+  - – Gran Consiglio 32
+  - – Popolo 32
+
 Perequazione finanziaria 90
+
 Petizione
-– diritto di 12
+
+- [tab] – diritto di 12
+
 Popolo
-– altre attribuzioni del Gran Consiglio 40
-– attribuzioni finanziarie del Gran Consiglio 39
-– autonomia comunale 59
-– elezione da parte del popolo dei
-– dei deputati al Consiglio degli Stati
-20
-– dei giudici di pace 20
-– dei membri dei tribunali distrettuali
-20
-– dei membri del Consiglio di Stato 20
-– dei membri del Gran Consiglio 20
-– dei membri supplenti dei tribunali
-distrettuali 20
-– dei presidenti dei tribunali distrettuali 20
-– incompatibilità 29
-– periodo amministrativo 32
-– potere dello Stato emanante dal 17
-– procedura in caso di iniziative popolari
-27
-– revoca del
-– Consiglio di Stato 25
-– Gran Consiglio 25
-– scopo dello Stato 62
 
-Turgovia
+- [tab] – altre attribuzioni del Gran Consiglio 40
+- [tab] – attribuzioni finanziarie del Gran Consiglio 39
+- [tab] – autonomia comunale 59
+- [tab] – elezione da parte del popolo dei
+  - [tab] – dei deputati al Consiglio degli Stati 20
+  - [tab] – dei giudici di pace 20
+  - [tab] – dei membri dei tribunali distrettuali 20
+  - [tab] – dei membri del Consiglio di Stato 20
+  - [tab] – dei membri del Gran Consiglio 20
+  - [tab] – dei membri supplenti dei tribunali distrettuali 20
+  - [tab] – dei presidenti dei tribunali distrettuali 20
+- [tab] – incompatibilità 29
+- [tab] – periodo amministrativo 32
+- [tab] – potere dello Stato emanante dal 17
+- [tab] – procedura in caso di iniziative popolari 27
+- [tab] – revoca del
+  - [tab] – Consiglio di Stato 25
+  - [tab] – Gran Consiglio 25
+- [tab] – scopo dello Stato 62
+- [tab] – votazione popolare in
+  - [tab] – altre materie 24
+  - [tab] – materia
+  - – finanziaria 23
+  - – legislativa 22
 
-– votazione popolare in
-– altre materie 24
-– materia
-– finanziaria 23
-– legislativa 22
 Progetti
-– controprogetto all’iniziativa 27
-– forma dell’iniziativa 25
+
+- [tab] – controprogetto all’iniziativa 27
+- [tab] – forma dell’iniziativa 25
+
 Proposta generica
-– forma di una iniziativa 26
-Proporzionale
-– elezione del Gran Consiglio 20
-– sistema 20
+
+- [tab] – forma di una iniziativa 26
+
+**Proporzionale**
+
+- [tab] – elezione del Gran Consiglio 20
+- [tab] – sistema 20
+
 Proprietà
-– garanzia della 7
-– piena indennità in caso di
-– equivalente restrizione della 7
-– espropriazione della 7
+
+- [tab] – garanzia della 7
+- [tab] – piena indennità in caso di
+  - [tab] – equivalente restrizione della 7
+  - [tab] – espropriazione della 7
+
 Pubblicità
-– degli atti normativi 11
-– dei conti 89
-– dei dibattiti del Gran Consiglio 35
-– del bilancio di previsione 89
+
+- [tab] – degli atti normativi 11
+- [tab] – dei conti 89
+- [tab] – dei dibattiti del Gran Consiglio 35
+- [tab] – del bilancio di previsione 89
+
 Referendum
-– facoltativo 24
+
+- [tab] – facoltativo 24
+
 Responsabilità
-– competenza dei Comuni 63
-– dello stato per danno causato dai suoi
-organi 16
+
+- [tab] – competenza dei Comuni 63
+- [tab] – dello stato per danno causato dai suoi organi 16
+
 Revisione della Costituzione 94ss
-– parziale 94
-– totale 94
+
+- [tab] – parziale 94
+- [tab] – totale 94
+
+Rinnovamento
+
+- [tab] – degli insediamenti 77
+
 Scuola(e)
-– accademiche 72
-– di base 71
-– materne 71
-– obbligatorietà della scuola di base 70
-– private 71
-– professionali 71
-– secondarie superiori 71
-– sostegno cantonale a scuole private 71
-– specializzate 72
-– universitarie 72
+
+- [tab] – accademiche 72
+- [tab] – di base 71
+- [tab] – materne 71
+- [tab] – obbligatorietà della scuola di base 70
+- [tab] – private 71
+- [tab] – professionali 71
+- [tab] – secondarie superiori 71
+- [tab] – sostegno cantonale a scuole private 71
+- [tab] – specializzate 72
+- [tab] – universitarie 72
+
 Sede
-– dei tribunali cantonali 33
-– del Consiglio di Stato 33
-Sistema
-– maggioritario 20
-– proporzionale 20
-Stato
-– compiti dello 64ss
-– ambiente 76ss
-– assetto territoriale 76ss
-– cultura 70ss
-– economia 80ss
 
-131.228
-– formazione 70ss
-– ordine pubblico 64
-– regalìe 84
-– sicurezza
-– sanità 65ss
-– sociale 65ss
-– trasporti 76ss
-– delibera del conto di 39
-– di necessità 44
-– dignità umana 5
-– divisione dei poteri 10
-– e Chiesa 91ss
-– libertà del singolo 5
-– potere dello 17
-– poteri dello 17ss
-– rapporti di servizio del personale dello
-49
-– responsabilità dello 16
-– scopo dello 62
-– tenuta del conto di 45
+- [tab] – dei tribunali cantonali 33
+- [tab] – del Consiglio di Stato 33
+
+**Sistema**
+
+- [tab] – maggioritario 20
+- [tab] – proporzionale 20
+
+**Stato**
+
+- [tab] – compiti dello 64ss
+  - [tab] – ambiente 76ss
+  - [tab] – assetto territoriale 76ss
+  - [tab] – cultura 70ss
+  - [tab] – economia 80ss
+  - [tab] – formazione 70ss
+  - [tab] – ordine pubblico 64
+  - [tab] – regalìe 84
+  - [tab] – sicurezza
+  - – sanità 65ss
+  - – sociale 65ss
+  - [tab] – trasporti 76ss
+- [tab] – delibera del conto di 39
+- [tab] – di necessità 44
+- [tab] – dignità umana 5
+- [tab] – divisione dei poteri 10
+- [tab] – e Chiesa 91ss
+- [tab] – libertà del singolo 5
+- [tab] – potere dello 17
+- [tab] – poteri dello 17ss
+- [tab] – rapporti di servizio del personale dello 49
+- [tab] – responsabilità dello 16
+- [tab] – scopo dello 62
+- [tab] – tenuta del conto di 45
+
+Suolo
+
+- [tab] – edificazione appropriata e parsimoniosa 77
+
 Territorio
-– cantonale 56ss
-– Comuni 57ss
-– distretti 56
-– trasporti 79
+
+- [tab] – cantonale 56ss
+  - [tab] – Comuni 57ss
+  - [tab] – distretti 56
+- [tab] – trasporti 79
+
 Tribunale(i)
-– approvazione dei rendiconti dei tribunali cantonali 37
-– attribuzioni dei 51
-– elezione
-– dei membri dei 20
-– dei membri dei tribunali cantonali 38
-– dei membri supplenti dei 20
-– dei membri supplenti dei tribunali
-cantonali 38
-– dei presidenti dei 20
-– dei presidenti dei tribunali cantonali
-38
-– giustizia
-– amministrativa 54
-– civile
-– Tribunale amministrativo 54
-– Tribunale d’appello 52
-– tribunali distrettuali 52
-– tribunali speciali 52
-– penale
-– Tribunale d’appello 53
-– Tribunale dei provvedimenti coercitivi 53
-– tribunali distrettuali 53
-– incompatibilità 29
-– sede dei tribunali cantonali 33
-– vigilanza, del Tribunale
-– amministrativo 55
-– d’appello 55
+
+- [tab] – approvazione dei rendiconti dei tribunali cantonali 37
+- [tab] – attribuzioni dei 51
+- [tab] – elezione
+  - [tab] – dei membri dei 20
+  - [tab] – dei membri dei tribunali cantonali 38
+  - [tab] – dei membri supplenti dei 20
+  - [tab] – dei membri supplenti dei tribunali cantonali 38
+  - [tab] – dei presidenti dei 20
+  - [tab] – dei presidenti dei tribunali cantonali 38
+- [tab] – giustizia
+  - [tab] – amministrativa 54
+  - [tab] – civile
+  - – Tribunale amministrativo 54
+  - – Tribunale d’appello 52
+  - – tribunali distrettuali 52
+  - – tribunali speciali 52
+  - [tab] – penale
+  - – Tribunale d’appello 53
+  - – Tribunale dei provvedimenti coercitivi 53
+  - – tribunali distrettuali 53
+- [tab] – incompatibilità 29
+- [tab] – sede dei tribunali cantonali 33
+- [tab] – vigilanza, del Tribunale
+  - [tab] – amministrativo 55
+  - [tab] – d’appello 55
+
 Uguaglianza
-– dinanzi alla legge 3
-– giuridica 3
 
-27
-
-131.228
+- [tab] – dinanzi alla legge 3
+- [tab] – giuridica 3
 
 Vigilanza
-– del
-– Consiglio di Stato 46
-– Tribunale
-– d’appello 55
-– amministrativo 55
-– incompatibilità 29
-– suprema nel Cantone 37
+
+- [tab] – del
+  - [tab] – Consiglio di Stato 46
+  - [tab] – Tribunale
+  - – d’appello 55
+  - – amministrativo 55
+- [tab] – incompatibilità 29
+- [tab] – suprema nel Cantone 37
+
 Votazioni
-– popolare
-– concernente altre decisioni 24
-– in materia
-– finanziaria 23
-– legislativa 22
-– principio maggioritario 21
 
-28
+- [tab] – popolare
+  - [tab] – concernente altre decisioni 24
+  - [tab] – in materia
+  - – finanziaria 23
+  - – legislativa 22
+- [tab] – principio maggioritario 21
+- [tab] – termine di ritiro delle iniziative popolari 26
 
-Costituzioni cantonali
-
-– termine di ritiro delle iniziative popolari
-26
 Voto
-– autonomia comunale 59
-– consorzi 61
-– diritto di 18
-– iniziativa popolare 26
-– procedura in caso di iniziative popolari
-27
-– rapporti tra membri del Consiglio di
-Stato e Gran Consiglio 42
-– revoca 25
-– votazione popolare
-– concernente altre decisioni 24
-– in materia
-– finanziaria 23
-– legislativa 22
+
+- [tab] – autonomia comunale 59
+- [tab] – consorzi 61
+- [tab] – diritto di 18
+- [tab] – iniziativa popolare 26
+- [tab] – procedura in caso di iniziative popolari 27
+- [tab] – rapporti tra membri del Consiglio di Stato e Gran Consiglio 42
+- [tab] – revoca 25
+- [tab] – votazione popolare
+  - [tab] – concernente altre decisioni 24
+  - [tab] – in materia
+  - – finanziaria 23
+  - – legislativa 22
+- [tab]
+
+[^1]: Accettata nella votazione popolare del 4 dic. 1988, in vigore dal 1° gen. 1990. Garantita dall’AF il 4 dic. 1989 (FF 1989 III 1518 733). Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
+[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
+[^3]: Accettato nella votazione popolare del 2 giu. 1991, in vigore dal 1° ago. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 142 art. 1 n. 5, III 645).
+[^4]: Abrogato nella votazione popolare del 29 nov. 2009, con effetto dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^5]: Accettato nella votazione popolare del 23 ott. 2011, in vigore dal 1° gen. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 4 2012 7005).
+[^6]: Accettato nella votazione popolare del 13 feb. 2011, in vigore dal 1° mar. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 5, 2011 7145).
+[^7]: Abrogato nella votazione popolare del 13 feb. 2011, in vigore dal 1° mar. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 5, 2011 7145).
+[^8]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^9]: Accettato nella votazione popolare dell’8 feb. 2009, in vigore dal 1° giu. 2009. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 2 5165).
+[^10]: Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
+[^11]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^12]: RS 101
+[^13]: Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
+[^14]: Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
+[^15]: Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
+[^16]: Accettato nella votazione popolare del 28 nov. 1999, in vigore dal 1° nov. 2000. Garanzia dell’AF del 27 set. 2000 (FF 2000 4495 art. 1 n. 3 3123).
+[^17]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^18]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^19]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^20]: Abrogato nella votazione popolare del 29 nov. 2009, con effetto dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^21]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^22]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^23]: Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
+[^24]: Accettato nella votazione popolare del 13 giu. 1999, in vigore dal 1° ott. 2001.Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 6 990).
+[^25]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° apr. 2017. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 1, 2017 4997).
+[^26]: Accettato nella votazione popolare del 15 mag. 2011, in vigore dal 1° gen. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 4 2012 7005).
+[^27]: Accettato nella votazione popolare del 15 mag. 2011, in vigore dal 1° gen. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 4 2012 7005).
+[^28]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
