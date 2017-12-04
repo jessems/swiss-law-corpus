@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Costituzione della Repubblica e Cantone di Ginevra, del 14 ottobre 2012 (Cost.-GE)"
 short: "Cost.-GE"
 lang: "it"
-version: "2017-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20170612/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20170612-it-pdf-a.pdf"
+version: "2017-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20171205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20171205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ della Repubblica e Cantone di Ginevra
 131.234
 
 (Cost.-GE)
-del 14 ottobre 2012 (Stato 12 giugno 2017)1
+del 14 ottobre 2012 (Stato 5 dicembre 2017)1
 
 Preambolo
 Il Popolo di Ginevra,
@@ -66,7 +66,7 @@ alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubbl
 
 131.234
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 2 Le strutture e l’autorità dello Stato sono fondate sul principio della divisione dei
 
@@ -99,13 +99,16 @@ Art. 6
 Diritto di cittadinanza
 
 La legge disciplina l’acquisto e la perdita della cittadinanza ginevrina.
-
 Art. 7
+
 Stemma e motto
+
 1 Lo stemma della Repubblica e Cantone di Ginevra rappresenta la
+
 fusione dell’aquila nera con testa coronata su fondo giallo e della
-chiave d’oro su fondo rosso. Il cimiero rappresenta un sole che si leva
-sul bordo superiore e che riporta il trigramma IHS in lettere greche.
+chiave d’oro su fondo rosso. Il cimiero rappresenta un sole che si
+leva sul bordo superiore e che riporta il trigramma IHS in lettere
+greche.
 2 Il motto è «Post tenebras lux».
 
 Art. 8
@@ -127,9 +130,9 @@ alla responsabilità individuale.
 ta allo scopo prefissato.
 2
 
-131.234
+Cantone di Ginevra. Costituzione
 
-Ginevra
+131.234
 
 3 È esercitata in maniera trasparente, secondo i principi della buona fede, nel rispetto
 
@@ -196,7 +199,7 @@ di fatto, in particolare per quanto concerne la famiglia, la formazione e il lav
 131.234
 Art. 16
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Diritti dei disabili
 
@@ -261,9 +264,9 @@ Diritti dei fanciulli
 
 4
 
-131.234
+Cantone di Ginevra. Costituzione
 
-Ginevra
+131.234
 
 2 L’interesse preminente del fanciullo e il suo diritto di essere sentito sono garantiti
 
@@ -330,7 +333,7 @@ documenti ufficiali, a meno che interessi preponderanti non vi si oppongano.
 
 131.234
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 4 Ognuno ha il diritto a un’informazione sufficiente e pluralista che gli permetta di
 
@@ -396,9 +399,9 @@ causa della sua attività sindacale.
 
 6
 
-131.234
+Cantone di Ginevra. Costituzione
 
-Ginevra
+131.234
 
 4 I conflitti sono innanzitutto composti in via negoziale o conciliativa.
 
@@ -469,7 +472,7 @@ L’attuazione dei diritti fondamentali è valutata periodicamente in maniera in
 131.234
 Art. 43
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Limitazioni dei diritti fondamentali
 
@@ -538,11 +541,11 @@ d)
 l’accertamento da parte del Consiglio di Stato della riuscita formale di una
 domanda di referendum.
 
-131.234
-
-Ginevra
+Cantone di Ginevra. Costituzione
 
 Art. 47
+
+131.234
 
 Diritto di raccogliere firme
 
@@ -617,7 +620,7 @@ la Corte dei conti;
 131.234
 e)
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 la deputazione ginevrina al Consiglio degli Stati.
 
@@ -669,8 +672,8 @@ relativa.
 un’elezione complementare. La legge può prevedere eccezioni.
 5 Se il numero di candidature è uguale al numero di seggi da assegnare, l’elezione è
 
-tacita. Tale regola non si applica al primo turno dell’elezione del Consiglio di Stato,
-della deputazione ginevrina al Consiglio degli Stati e dell’Esecutivo comunale.
+tacita. Tale regola non si applica al primo turno dell’elezione del Consiglio di Stato e
+della deputazione ginevrina al Consiglio degli Stati.2
 
 Capitolo 3: Iniziativa popolare cantonale
 Art. 56
@@ -680,19 +683,24 @@ Iniziativa costituzionale
 1 Il quattro per cento dei titolari dei diritti politici può presentare al Gran Consiglio
 
 una proposta di revisione totale o parziale della Costituzione.
+2
+
+10
+
+Accettato in votazione popolare il 25 set. 2016, in vigore dal 22 ott. 2016. Garanzia
+dell’AF del 5 dic. 2017 (FF 2018 35 art. 4, 2017 4997).
+
+Cantone di Ginevra. Costituzione
+
+131.234
+
 2 La
 
 proposta può rivestire la forma di progetto elaborato (iniziativa elaborata)
 oppure una forma generica, da elaborare mediante una revisione della Costituzione
-
-10
-
-131.234
-
-Ginevra
-
 (iniziativa non elaborata). Un’iniziativa parzialmente elaborata è considerata come
 non elaborata.
+
 3 Dopo la sua pubblicazione, un’iniziativa costituzionale non può essere trasformata
 
 in iniziativa legislativa.
@@ -749,7 +757,7 @@ rato.
 131.234
 Art. 62
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Procedura e termini
 
@@ -817,11 +825,11 @@ un doppio rifiuto all’alternativa proposta.
 
 12
 
-131.234
-
-Ginevra
+Cantone di Ginevra. Costituzione
 
 Art. 67
+
+131.234
 
 Referendum facoltativo
 
@@ -886,7 +894,7 @@ Principi
 
 131.234
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 a)
 
@@ -963,9 +971,9 @@ elettorale.
 capoverso 1 lettera b o c è sottoposta al corpo elettorale.
 14
 
-131.234
+Cantone di Ginevra. Costituzione
 
-Ginevra
+131.234
 
 3 Il controprogetto che il Consiglio comunale oppone a un’iniziativa è sottoposto al
 
@@ -1031,7 +1039,7 @@ delibere dichiarate urgenti è escluso il referendum.
 
 131.234
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Titolo quarto: Autorità
 Capitolo 1: Gran Consiglio
@@ -1107,11 +1115,11 @@ della proposta o del parere del Consiglio di Stato in veste di membri dell’amm
 
 16
 
-131.234
-
-Ginevra
+Cantone di Ginevra. Costituzione
 
 Art. 85
+
+131.234
 
 Immunità
 
@@ -1178,7 +1186,7 @@ re la collaborazione attiva del potere esecutivo.
 
 131.234
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Sezione 4:
 
@@ -1240,11 +1248,11 @@ copertura finanziaria.
 
 18
 
-131.234
-
-Ginevra
+Cantone di Ginevra. Costituzione
 
 Art. 98
+
+131.234
 
 Alienazione di beni fondiari
 
@@ -1316,7 +1324,7 @@ ogni altra attività lucrativa.
 
 131.234
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 2 L’impresa appartenente a un consigliere di Stato o in cui un consigliere di Stato
 
@@ -1379,11 +1387,11 @@ dalla durara della legislatura.
 
 20
 
-131.234
-
-Ginevra
+Cantone di Ginevra. Costituzione
 
 Art. 108
+
+131.234
 
 Bilancio di previsione e rendiconto
 
@@ -1445,7 +1453,7 @@ approva. Altrimenti, decadono al più tardi un anno dopo.
 131.234
 Art. 114
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Cancelleria di Stato
 
@@ -1510,11 +1518,11 @@ divergenti.
 
 22
 
-131.234
-
-Ginevra
+Cantone di Ginevra. Costituzione
 
 Art. 120
+
+131.234
 
 Mediazione
 
@@ -1591,7 +1599,7 @@ della magistratura.
 
 131.234
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 2 La legge può affidare le funzioni di Consiglio superiore della magistratura a un
 
@@ -1652,9 +1660,9 @@ salvi il segreto fiscale e gli altri segreti istituiti dalla legge.
 
 24
 
-131.234
+Cantone di Ginevra. Costituzione
 
-Ginevra
+131.234
 
 2 La Corte dei conti può chiedere lo scioglimento dai segreti previsti dalla legge
 
@@ -1718,7 +1726,7 @@ esercitino le loro competenze conformemente a quanto stabilito dalla legge.
 
 131.234
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Sezione 2:
 
@@ -1792,9 +1800,7 @@ seguenti:
 
 26
 
-131.234
-
-Ginevra
+Cantone di Ginevra. Costituzione
 
 a)
 
@@ -1803,6 +1809,8 @@ stretto collaboratore dei membri dell’Esecutivo;
 b)
 
 quadro superiore dell’amministrazione comunale.
+
+131.234
 
 3 Il mandato di membro dell’Esecutivo comunale è incompatibile con una funzione
 
@@ -1867,7 +1875,7 @@ coordinando le proprie attività con la Confederazione.
 131.234
 Art. 147
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Accoglienza
 
@@ -1930,9 +1938,9 @@ lo.
 
 28
 
-131.234
+Cantone di Ginevra. Costituzione
 
-Ginevra
+131.234
 
 Capitolo 2: Finanze pubbliche
 Art. 152
@@ -2008,7 +2016,7 @@ gioranza dei membri del Gran Consiglio.
 
 131.234
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 3 Lo Stato verifica periodicamente l’efficacia, la necessità e la sostenibilità finanziaria delle prestazioni che fornisce e delle sovvenzioni che accorda. Rinuncia alle
 prestazioni e alle sovvenzioni che non dovessero soddisfare tali condizioni.
@@ -2067,9 +2075,7 @@ regolazione della fauna.
 
 30
 
-131.234
-
-Ginevra
+Cantone di Ginevra. Costituzione
 
 Sezione 2:
 
@@ -2078,6 +2084,8 @@ Pianificazione del territorio
 Art. 163
 
 Principi
+
+131.234
 
 1 Lo Stato si assicura che la pianificazione del territorio rispetti i principi di un
 
@@ -2149,7 +2157,7 @@ obiettivi è incoraggiata.
 131.234
 Art. 168
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Servizi industriali
 
@@ -2211,11 +2219,11 @@ globale ai pazienti.
 ché siano offerte prestazioni di qualità in un’ottica di efficienza.
 32
 
-131.234
-
-Ginevra
+Cantone di Ginevra. Costituzione
 
 Art. 173
+
+131.234
 
 Professioni del settore sanitario
 
@@ -2279,7 +2287,7 @@ esigenze primarie della popolazione.
 131.234
 Art. 179
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Costruzione di abitazioni
 
@@ -2344,9 +2352,7 @@ tal senso.
 
 34
 
-131.234
-
-Ginevra
+Cantone di Ginevra. Costituzione
 
 Sezione 7:
 
@@ -2355,6 +2361,8 @@ Economia
 Art. 185
 
 Principi
+
+131.234
 
 1 Lo Stato crea condizioni quadro favorevoli a un’economia libera, responsabile,
 
@@ -2419,7 +2427,7 @@ fluidità dei diversi mezzi di trasporto pubblici e privati.
 
 131.234
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 3 Garantisce la libertà individuale di scelta del modo di trasporto.
 4 Promuove la mobilità dolce.
@@ -2448,7 +2456,7 @@ trasporto pubblico e di mobilità dolce sono complementari ai progetti di costru
 di abitazioni e a quelli relativi all’impiego, al commercio e alle attività ricreative.
 3 Lo Stato può concludere accordi di partenariato con il settore privato.
 
-Art. 192A2
+Art. 192A3
 
 Trasversale lacustre
 
@@ -2473,7 +2481,7 @@ Principi
 1 Lo Stato organizza e finanzia un insegnamento pubblico, laico e di qualità.
 2 L’insegnamento pubblico ha come obiettivi principali:
 
-2
+3
 
 36
 
@@ -2488,11 +2496,11 @@ la promozione dei valori umanistici e della cultura scientifica;
 Accettato in votazione popolare il 5 giu. 2016, in vigore dal 2 lug. 2016. Garanzia dell’AF
 del 12 giu. 2017 (FF 2017 3803 art. 4 lett. b 1307).
 
-131.234
-
-Ginevra
+Cantone di Ginevra. Costituzione
 
 c)
+
+131.234
 
 lo sviluppo dello spirito civico e critico.
 
@@ -2557,7 +2565,7 @@ di custodia.
 
 131.234
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 3 Il Cantone è responsabile del controllo degli spazi di custodia diurna.
 
@@ -2623,11 +2631,11 @@ cultura.
 
 38
 
-131.234
-
-Ginevra
+Cantone di Ginevra. Costituzione
 
 Art. 208
+
+131.234
 
 Anziani
 
@@ -2660,7 +2668,9 @@ Associazioni e volontariato
 
 collettiva.
 2 Rispetta l’autonomia delle associazioni.
-3 Può stringere partenariati per attività di interesse generale.
+3
+
+Può stringere partenariati per attività di interesse generale.
 
 Sezione 12: Azione sociale
 Art. 212
@@ -2692,7 +2702,7 @@ zione con le istituzioni pubbliche e private.
 131.234
 Art. 214
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Ospizio generale
 
@@ -2759,11 +2769,11 @@ Attività ricreative e sport
 
 40
 
-131.234
-
-Ginevra
+Cantone di Ginevra. Costituzione
 
 Art. 220
+
+131.234
 
 Informazione
 
@@ -2795,7 +2805,7 @@ Art. 222
 Controllo esterno e revisione
 
 1 Il controllo esterno dello Stato è assicurato dalla Corte dei Conti.
-2 La revisione dei conti dello Stato è assicurata dalla Corte dei Conti.3
+2 La revisione dei conti dello Stato è assicurata dalla Corte dei Conti.4
 
 Art. 223
 
@@ -2815,7 +2825,7 @@ Entrata in vigore
 
 della presente Costituzione da parte del corpo elettorale.
 
-3
+4
 
 Accettato in votazione popolare il 28 feb. 2016, in vigore dal 30 mar. 2016. Garanzia
 dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. a 1307).
@@ -2825,7 +2835,7 @@ dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. a 1307).
 131.234
 Art. 225
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Abrogazione del diritto anteriore
 
@@ -2888,11 +2898,11 @@ ti di revisione della presente Costituzione.(a)
 
 42
 
-131.234
-
-Ginevra
+Cantone di Ginevra. Costituzione
 
 Art. 230
+
+131.234
 
 Disposizione transitoria degli articoli 65‒70 e 77‒79
 (Referendum)
@@ -2967,7 +2977,7 @@ eletti conformemente ai seguenti principi:
 
 131.234
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 a)
 
@@ -3015,7 +3025,7 @@ I verbali delle Commissioni dell’Assemblea costituente sono pubblici.
 
 131.234
 
-Ginevra
+Cantone di Ginevra. Costituzione
 
 Indice delle materie
 I numeri indicano gli art. e parti di art. della Costituzione
@@ -3070,8 +3080,8 @@ alle 50
 – immunità dei membri del 85
 – incompatibilità 103
 – indipendenza 104
-
 – organizzazione del 105ss
+
 – Consiglio superiore della magistratura 125ss
 – Corte costituzionale 124
 – Corte dei conti 128ss
@@ -3121,11 +3131,14 @@ Cantone
 – legali del 133
 – del 133
 – dello Stato 148
+– concertazione da parte del 135
 
 45
 
 131.234
-– concertazione da parte del 135
+
+Garanzia e pubblicazione delle Costituzioni cantonali
+
 – controllo degli spazi di custodia diurna
 201
 – diritto esclusivo del Cantone di sfruttare
@@ -3184,8 +3197,6 @@ di compiti pubblici 41
 
 46
 
-Costituzioni cantonali
-
 – ripartizione delle responsabilità finanziarie 143
 – servizio pubblico 150
 Comune(i) 132ss
@@ -3242,7 +3253,7 @@ del Gran Consiglio con il mandato al
 – presa di domicilio nel Cantone di 52
 – sistema maggioritario 55
 
-Ginevra
+Cantone di Ginevra. Costituzione
 
 Consiglio superiore della magistratura
 125ss
@@ -3364,6 +3375,9 @@ Diritto(i)
 47
 
 131.234
+
+Garanzia e pubblicazione delle Costituzioni cantonali
+
 – compiti dello Stato 148
 – congedo di almeno 16 settimane in caso
 di
@@ -3426,8 +3440,6 @@ Consiglio 91
 
 48
 
-Costituzioni cantonali
-
 – libertà di coscienza 25
 – libertà di espressione 26
 – libertà di manifestazione 32
@@ -3487,7 +3499,7 @@ degli Stati 52
 – Consiglio di Stato 102
 – Gran Consiglio 81, 102
 
-Ginevra
+Cantone di Ginevra. Costituzione
 
 – della Corte dei conti 129
 – dell’esecutivo comunale 141
@@ -3669,7 +3681,7 @@ Legge(i)
 
 50
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 – Consiglio superiore della magistratura
 – designazione del 125
@@ -3730,7 +3742,7 @@ Libertà
 – movimento 20
 – opinione 26
 
-Ginevra
+Cantone di Ginevra. Costituzione
 
 – riunione 32
 – economica 35
@@ -3848,6 +3860,9 @@ Pubblicità
 51
 
 131.234
+
+Garanzia e pubblicazione delle Costituzioni cantonali
+
 – delle
 – sedute dell’Assemblea costituente
 237
@@ -3907,8 +3922,6 @@ Stato
 
 52
 
-Costituzioni cantonali
-
 – ambiente 157ss
 – attività dell’amministrazione 108
 – autorità dello 2
@@ -3967,7 +3980,7 @@ sessi in seno alle autorità 50
 – responsabilità dello 12
 – risorse dello stato 154
 
-Ginevra
+Cantone di Ginevra. Costituzione
 
 – sanità 171ss
 – segreto d’ufficio 223
@@ -4037,4 +4050,4 @@ Voto
 
 54
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
