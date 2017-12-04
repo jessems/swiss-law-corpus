@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Verfassung der Republik und des Kantons Genf, vom 14. Oktober 2012 (KV-GE)"
 short: "KV-GE"
 lang: "de"
-version: "2017-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20170612/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20170612-de-pdf-a.pdf"
+version: "2017-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20171205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20171205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ der Republik und des Kantons Genf
 131.234
 
 (KV-GE)
-vom 14. Oktober 2012 (Stand am 12. Juni 2017)1
+vom 14. Oktober 2012 (Stand am 5. Dezember 2017)1
 
 Präambel
 Das Volk des Kantons Genf,
@@ -57,7 +57,7 @@ im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
 131.234
 Art. 2
 
-Kantonsverfassungen
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Ausübung der Souveränität
 
@@ -119,11 +119,11 @@ Frieden, die Sicherheit und die Bewahrung der natürlichen Ressourcen ein.
 
 2
 
-131.234
-
-Genf
+Republik und Kanton Genf. Verfassung
 
 Art. 9
+
+131.234
 
 Grundsätze staatlichen Handelns
 
@@ -187,7 +187,7 @@ Menschenwürde
 131.234
 Art. 15
 
-Kantonsverfassungen
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Rechtsgleichheit
 
@@ -246,11 +246,11 @@ Jede Person hat das Recht auf persönliche Freiheit, Sicherheit und Bewegungsfre
 
 4
 
-131.234
-
-Genf
+Republik und Kanton Genf. Verfassung
 
 Art. 21
+
+131.234
 
 Schutz der Privatsphäre
 
@@ -317,7 +317,7 @@ gänglichen Quellen zu beschaffen und zu verbreiten.
 
 131.234
 
-Kantonsverfassungen
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 3 Jede Person, die in guten Treuen und zum Schutz des öffentlichen Interesses dem
 
@@ -380,11 +380,11 @@ möglich Stellung dazu.
 
 6
 
-131.234
-
-Genf
+Republik und Kanton Genf. Verfassung
 
 Art. 34
+
+131.234
 
 Eigentumsgarantie
 
@@ -451,7 +451,7 @@ auf Beurteilung innert angemessener Frist.
 
 131.234
 
-Kantonsverfassungen
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 2 Das rechtliche Gehör ist gewährleistet.
 3 Jede Person, die nicht über die erforderlichen Mittel verfügt, hat Anspruch auf
@@ -505,11 +505,11 @@ rung des Stimmgeheimnisses.
 
 8
 
-131.234
-
-Genf
+Republik und Kanton Genf. Verfassung
 
 Art. 45
+
+131.234
 
 Gegenstand
 
@@ -581,7 +581,7 @@ Verfügung einer richterlichen Behörde entzogen werden.
 131.234
 Art. 49
 
-Kantonsverfassungen
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Vorbereitung auf das Bürgerrecht
 
@@ -658,11 +658,11 @@ b.
 
 die Gemeindeexekutive.
 
-131.234
-
-Genf
+Republik und Kanton Genf. Verfassung
 
 Art. 54
+
+131.234
 
 Proporzwahlverfahren
 
@@ -690,7 +690,7 @@ zungswahl durchgeführt. Das Gesetz kann Ausnahmen vorsehen.
 5 Entspricht die Anzahl der Kandidierenden der Anzahl zu besetzender Sitze, so
 
 erfolgt die Besetzung in stiller Wahl. Diese Regel gilt nicht für den ersten Wahlgang
-der Wahlen für den Staatsrat, die Genfer Deputation in den Ständerat und die Gemeindeexekutive.
+der Wahlen für den Staatsrat und die Genfer Deputation in den Ständerat.2
 
 3. Kapitel: Kantonale Volksinitiative
 Art. 56
@@ -718,17 +718,23 @@ Gesetzesinitiative
 
 schlag in all jenen Bereichen unterbreiten, die in die Kompetenz seiner Mitglieder
 fallen.
-2 Die Gesetzesinitiative kann als ausformulierte oder nicht ausformulierte Initiative
 
-eingereicht werden. Eine teilweise formulierte Initiative gilt als nicht ausformulierte
-Initiative.
+2
+
+Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 22. Okt. 2016.
+Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 4, 2017 5849).
 
 11
 
 131.234
-Art. 58
 
-Kantonsverfassungen
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
+2 Die Gesetzesinitiative kann als ausformulierte oder nicht ausformulierte Initiative
+
+eingereicht werden. Eine teilweise formulierte Initiative gilt als nicht ausformulierte
+Initiative.
+Art. 58
 
 Rückzugsklausel
 
@@ -776,6 +782,9 @@ Verfahren und Fristen
 1 Das Gesetz regelt das Verfahren so, dass vom Zeitpunkt des Zustandekommens der
 
 Initiative an folgende Fristen eingehalten werden:
+
+12
+
 a.
 
 höchstens 4 Monate für den Entscheid über die Gültigkeit der Initiative;
@@ -784,7 +793,11 @@ b.
 
 höchstens 12 Monate für die Abgabe einer Stellungnahme;
 
+Republik und Kanton Genf. Verfassung
+
 c.
+
+131.234
 
 höchstens 24 Monate für das gesamte Verfahren, wenn der Grosse Rat einer
 nicht ausformulierten Initiative zugestimmt hat oder sich entschieden hat,
@@ -793,13 +806,6 @@ einer Initiative einen Gegenvorschlag gegenüberzustellen.
 2 Diese Fristen sind zwingend. Im Falle einer Beschwerde werden sie bis zur Urteils-
 
 fällung unterbrochen.
-
-12
-
-131.234
-
-Genf
-
 Art. 63
 
 Volksabstimmung
@@ -847,7 +853,13 @@ werden.
 
 kann der vorgeschlagenen Alternative weder ein doppeltes Ja noch ein doppeltes
 Nein gegenüberstellen.
+
+13
+
+131.234
 Art. 67
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Fakultatives Referendum
 
@@ -858,13 +870,6 @@ den Stimmberechtigten zur Abstimmung unterbreitet, wenn drei Prozent der Stimmbe
 
 500 Stimmberechtigte das Referendum ergreifen, werden ebenfalls zur
 Abstimmung unterbreitet:
-
-13
-
-131.234
-
-Kantonsverfassungen
-
 a.
 
 die Gesetze, die eine neue Steuer oder die Änderung des bestehenden Steuersatzes oder Steuerobjekts betreffen;
@@ -909,14 +914,18 @@ ein Jahr nach seinem Inkrafttreten ausser Kraft, wenn es nicht innert dieser Fri
 den Stimmberechtigten angenommen wird. Das hinfällig gewordene Gesetz kann
 nicht im Dringlichkeitsverfahren erneuert werden.
 
+14
+
+Republik und Kanton Genf. Verfassung
+
+131.234
+
 5. Kapitel: Kommunale Volksinitiative
 Art. 71
 
 Grundsätze
 
 1 Vom Gemeinderat die Beratung eines bestimmten Gegenstands verlangen können:
-
-14
 
 a.
 
@@ -927,10 +936,6 @@ b.
 
 10 Prozent, aber mindestens 1000 der Stimmberechtigten in den Gemeinden
 mit 5000 bis 30 000 Stimmberechtigten;
-
-Genf
-
-131.234
 
 c.
 
@@ -986,7 +991,12 @@ höchstens 24 Monate für das gesamte Verfahren, wenn der Gemeinderat einer Init
 2 Diese Fristen sind zwingend. Im Falle einer Beschwerde werden sie bis zur Urteils-
 
 fällung unterbrochen.
+15
+
+131.234
 Art. 75
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Volksabstimmung
 
@@ -998,13 +1008,6 @@ Abstimmung unterbreitet, sofern sie nicht zurückgezogen wird.
 2 Eine Initiative, die nach Ablauf der Frist nach Artikel 74 Absatz 1 Buchstabe b
 
 oder c noch nicht behandelt worden ist, wird den Stimmberechtigten zur Abstimmung unterbreitet.
-
-15
-
-131.234
-
-Kantonsverfassungen
-
 3 Der Gegenvorschlag des Gemeinderats zu einer Initiative wird den Stimmberech-
 
 tigten zur Abstimmung unterbreitet, sofern die Initiative nicht zurückgezogen wird.
@@ -1060,17 +1063,17 @@ Dringlichkeitsklausel
 des Gemeinderats mit Zweidrittelmehrheit der abgegebenen Stimmen ohne die
 Stimmenthaltungen, aber mindestens der Mehrheit der Mitglieder dringlich erklärt
 werden.
+16
+
+Republik und Kanton Genf. Verfassung
+
+131.234
+
 2 Wird zu einem Beschluss betreffend ein Reglement oder eine allgemeinverbindli-
 
 che Verfügung das Referendum ergriffen, so tritt der Beschluss ein Jahr nach seinem
 Inkrafttreten ausser Kraft, wenn er nicht innert dieser Frist von den Stimmberechtigten angenommen wird. Der hinfällig gewordene Beschluss kann nicht im Dringlichkeitsverfahren erneuert werden. Gegen andere dringlich erklärte Beschlüsse kann
 kein Referendum ergriffen werden.
-
-16
-
-131.234
-
-Genf
 
 4. Titel: Behörden
 1. Kapitel: Grosser Rat
@@ -1129,7 +1132,12 @@ c.
 
 höheres Kader in der Kantonsverwaltung und in den selbstständigen öffentlich-rechtlichen Anstalten.
 
+17
+
+131.234
 Art. 84
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Unabhängigkeit
 
@@ -1141,12 +1149,7 @@ dungen zu Interessengruppen offen.
 stand teilzunehmen, bei dem sie in einem Interessenkonflikt stehen oder wenn sie als
 Mitglied der Kantonsverwaltung an der Ausarbeitung des Vorschlags oder der
 Stellungnahme des Staatsrats beteiligt waren.
-17
-
-131.234
 Art. 85
-
-Kantonsverfassungen
 
 Immunität
 
@@ -1188,7 +1191,14 @@ Beziehung zur Verwaltung
 
 Der Staatsrat vermittelt dem Grossen Rat die zur Wahrnehmung seiner Aufgaben
 sachdienlichen Auskünfte.
+
+18
+
+Republik und Kanton Genf. Verfassung
+
 Art. 90
+
+131.234
 
 Kommissionen
 
@@ -1204,12 +1214,6 @@ Erfüllung ihrer Aufgabe.
 4 Sie können Informationen beschaffen, Einsicht in Unterlagen nehmen, Untersu-
 
 chungen durchführen und die aktive Mitwirkung der vollziehenden Gewalt einfordern.
-
-18
-
-131.234
-
-Genf
 
 4. Abschnitt: Zuständigkeiten
 Art. 91
@@ -1251,7 +1255,12 @@ Art. 95
 Strafverfolgung
 
 Die Strafverfolgung der Mitglieder des Staatsrats, der Magistratspersonen der richterlichen Gewalt und der Mitglieder des Rechnungshofs wegen Straftaten in Ausübung ihres Amtes bedarf der vorgängigen Bewilligung durch den Grossen Rat.
+19
+
+131.234
 Art. 96
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Finanzen
 
@@ -1265,13 +1274,7 @@ Bei der Verabschiedung des Budgets darf der Grosse Rat die Gesamtsumme der
 Ausgaben, die im ihm unterbreiteten Entwurf aufgeführt sind, nicht überschreiten,
 ohne gleichzeitig für diese Überschreitung die entsprechende Deckung vorzusehen.
 Eine Anleihe gilt nicht als finanzielle Deckung.
-
-19
-
-131.234
 Art. 98
-
-Kantonsverfassungen
 
 Veräusserung von Liegenschaften
 
@@ -1317,6 +1320,12 @@ Vollziehende Gewalt
 
 Der Staatsrat übt die vollziehende Gewalt aus.
 
+20
+
+Republik und Kanton Genf. Verfassung
+
+131.234
+
 2. Abschnitt: Zusammensetzung
 Art. 102
 
@@ -1331,12 +1340,6 @@ Art. 103
 Unvereinbarkeit
 
 1 Das Mandat des Mitglieds des Staatsrats ist unvereinbar mit:
-
-20
-
-131.234
-
-Genf
 
 a.
 
@@ -1381,6 +1384,12 @@ auf den Vorschlag des Staatsrats folgenden Sitzung.
 Dieses Departement ist namentlich zuständig für die auswärtigen Beziehungen, die
 Beziehungen zum «Genève internationale» und die Kohärenz der Regierungstätigkeit.
 
+21
+
+131.234
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 4. Abschnitt: Zuständigkeiten
 Art. 107
 
@@ -1396,13 +1405,6 @@ Stand der Umsetzung der Legislaturplanung vor.
 4 Er kann die Planung während der Legislatur anpassen. Er unterrichtet den Grossen
 
 Rat darüber.
-
-21
-
-131.234
-
-Kantonsverfassungen
-
 5 Der Staatsrat stellt eine Betrachtung auf lange Sicht, über die Legislatur hinaus,
 
 sicher.
@@ -1437,7 +1439,14 @@ Vernehmlassung
 Die Gemeinden, die politischen Parteien und die repräsentativen Kreise werden bei
 der Vorbereitung von Gesetzeserlassen, wichtigen interkantonalen Verträgen und
 anderen Vorhaben von grosser Tragweite zur Stellungnahme eingeladen.
+
+22
+
+Republik und Kanton Genf. Verfassung
+
 Art. 111
+
+131.234
 
 Aussenpolitik
 
@@ -1454,13 +1463,6 @@ zu diesem Zweck ausschliesslich gesetzlich organisierte Truppen einsetzen.
 2 Er kann zu zivilen Zwecken die Unterstützung der Armee, anderer Stellen des
 
 Bundes oder anderer Kantone anfordern.
-
-22
-
-131.234
-
-Genf
-
 Art. 113
 
 Notstand
@@ -1500,6 +1502,12 @@ von Streitigkeiten zwischen der Verwaltung und den Bürgerinnen und Bürgern.
 
 verantwortliche Person für die Legislaturperiode.
 
+23
+
+131.234
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 3. Kapitel: Richterliche Gewalt
 1. Abschnitt: Grundsätze
 Art. 116
@@ -1526,12 +1534,7 @@ Unabhängigkeit
 1 Die Selbstständigkeit der richterlichen Gewalt ist gewährleistet.
 2 Die Magistratspersonen sind unabhängig.
 
-23
-
-131.234
 Art. 118
-
-Kantonsverfassungen
 
 Öffentlichkeit
 
@@ -1564,6 +1567,13 @@ Grundsätze
 1 Die Magistratspersonen der richterlichen Gewalt werden alle sechs Jahre nach dem
 
 Grundsatz des Majorzes gewählt.
+
+24
+
+Republik und Kanton Genf. Verfassung
+
+131.234
+
 2 Das Gesetz kann vorsehen, dass sie ausserhalb der Gesamterneuerungswahlen und
 
 der Errichtung neuer Gerichte vom Grossen Rat gewählt werden.
@@ -1587,14 +1597,8 @@ Zuständigkeiten
 Der Verfassungsgerichtshof:
 a.
 
-24
-
 überprüft auf Begehren die Übereinstimmung kantonaler Vorschriften mit
 dem übergeordneten Recht; das Gesetz legt die Beschwerdebefugnis fest;
-
-Genf
-
-131.234
 
 b.
 
@@ -1633,6 +1637,12 @@ Stellungnahme
 Vor jeder Wahl der richterlichen Gewalt beurteilt der Aufsichtsrat der Gerichte die
 Kompetenzen der Kandidatinnen und Kandidaten. Er gibt eine Stellungnahme ab.
 
+25
+
+131.234
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 4. Kapitel: Rechnungshof
 Art. 128
 
@@ -1657,12 +1667,7 @@ Art. 129
 Wahl
 
 Der Rechnungshof wird alle sechs Jahre nach dem Grundsatz des Majorzes gewählt.
-25
-
-131.234
 Art. 130
-
-Kantonsverfassungen
 
 Budget und Rechnungslegung
 
@@ -1693,7 +1698,13 @@ Status
 lichkeit.
 2 Ihre Autonomie ist in den Schranken von Verfassung und Gesetz gewährleistet.
 
+26
+
+Republik und Kanton Genf. Verfassung
+
 Art. 133
+
+131.234
 
 Aufgaben
 
@@ -1720,13 +1731,6 @@ Absprache
 2 Er richtet ab Beginn des Planungs- und Entscheidverfahrens ein Verfahren zur
 
 Absprache mit den Gemeinden ein.
-
-26
-
-131.234
-
-Genf
-
 Art. 136
 
 Zusammenarbeit unter Gemeinden
@@ -1761,6 +1765,12 @@ Verfahren
 1 Ein Zusammenschluss von Gemeinden kann von den Gemeindebehörden, in einer
 
 Volksinitiative oder vom Kanton vorgeschlagen werden.
+27
+
+131.234
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 2 Der
 
 Zusammenschluss, die Aufteilung und die Neueinteilung von Gemeinden
@@ -1786,12 +1796,6 @@ Gemeindeexekutive
 
 siert.
 2 Sie setzt sich zusammen aus:
-
-27
-
-131.234
-
-Kantonsverfassungen
 
 a.
 
@@ -1833,6 +1837,12 @@ höheres Kader in der Gemeindeverwaltung.
 
 meindeverwaltung unvereinbar. Das Gesetz regelt die weiteren Unvereinbarkeiten.
 
+28
+
+Republik und Kanton Genf. Verfassung
+
+131.234
+
 4. Abschnitt: Finanzen
 Art. 143
 
@@ -1855,12 +1865,6 @@ Grundsätze
 Kantonen und den angrenzenden Regionen zusammen. Sie unterstützt Initiativen der
 Gemeinden und Partnerschaften zwischen öffentlichen und privaten Akteuren.
 3 Die demokratischen Mitspracherechte sind gewährleistet.
-
-28
-
-131.234
-
-Genf
 
 Art. 145
 
@@ -1895,6 +1899,13 @@ Empfang
 1 Der Staat bietet günstige Voraussetzungen für den Empfang der Akteure der inter-
 
 nationalen Zusammenarbeit.
+
+29
+
+131.234
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 2 Er erleichtert die Entwicklung von Kompetenzzentren und fördert die Interaktion,
 
 die Forschung und die Bildung.
@@ -1919,13 +1930,7 @@ renz.
 
 Beamtinnen und Beamten fest und stützt sich auf ihre Selbstständigkeit und ihre
 Kompetenzen.
-
-29
-
-131.234
 Art. 149
-
-Kantonsverfassungen
 
 Sozialziele
 
@@ -1962,6 +1967,12 @@ seines Handelns.
 
 trolle sind.
 
+30
+
+Republik und Kanton Genf. Verfassung
+
+131.234
+
 2. Kapitel: Öffentliche Finanzen
 Art. 152
 
@@ -1989,8 +2000,6 @@ Mittelbeschaffung
 
 1 Der Staat beschafft seine Mittel namentlich aus:
 
-30
-
 a.
 
 Steuern und anderen Abgaben;
@@ -1998,10 +2007,6 @@ Steuern und anderen Abgaben;
 b.
 
 Erträgen aus dem Vermögen;
-
-131.234
-
-Genf
 
 c.
 
@@ -2036,6 +2041,13 @@ Schuldenbremse
 1 Der Staat hält die Verschuldung unter Kontrolle und in einem Rahmen, der die
 
 Interessen der künftigen Generationen nicht gefährdet.
+
+31
+
+131.234
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 2 Für die Genehmigung eines defizitären Budgets der laufenden Rechnung ist die
 
 Mehrheit der Mitglieder des Grossen Rates erforderlich.
@@ -2062,12 +2074,7 @@ Art. 158
 Klima
 
 Der Staat setzt Massnahmen zur Reduktion der Treibhausgase um.
-31
-
-131.234
 Art. 159
-
-Kantonsverfassungen
 
 Wasser
 
@@ -2093,7 +2100,14 @@ Industrieökologie
 2 Er verfolgt eine Politik der Verminderung des Abfalls an der Quelle, insbesondere
 
 des umweltschädlichsten Abfalls.
+
+32
+
+Republik und Kanton Genf. Verfassung
+
 Art. 162
+
+131.234
 
 Jagd
 
@@ -2126,13 +2140,6 @@ Art. 165
 Nachhaltige Quartiere
 
 Der Staat fördert die Gestaltung nachhaltiger Quartiere.
-
-32
-
-131.234
-
-Genf
-
 Art. 166
 
 Uferzugang
@@ -2167,6 +2174,12 @@ e.
 
 der Förderung der Forschung auf diesen Gebieten.
 
+33
+
+131.234
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 2 Die öffentlich-rechtlichen Körperschaften und Institutionen sind an die Ziele dieses
 
 Abschnitts gebunden, namentlich hinsichtlich ihrer Investitionen und bei der Ausübung ihrer Rechte als Gesellschafter.
@@ -2197,12 +2210,7 @@ Die kantonalen Behörden wenden sich mit allen ihnen zur Verfügung stehenden
 Mitteln und im Rahmen ihrer Kompetenzen gegen die Errichtung von Kernkraftwerken, von Lagerstätten für radioaktive Abfälle sowie von Wiederaufbereitungsanlagen auf dem Gebiet des Kantons und in seiner Nachbarschaft. Für Einrichtungen,
 die diesen Standortbedingungen nicht entsprechen, wird die Stellungnahme des
 Kantons durch den Grossen Rat in Form eines Gesetzes verabschiedet.
-33
-
-131.234
 Art. 170
-
-Kantonsverfassungen
 
 Untergrund und Erdwärme
 
@@ -2224,7 +2232,13 @@ und sozial-medizinischen Einrichtungen und der Pflegeeinrichtungen sowie der
 Hilfe und Pflege zu Hause.
 3 Die Patientenrechte sind gewährleistet.
 
+34
+
+Republik und Kanton Genf. Verfassung
+
 Art. 172
+
+131.234
 
 Förderung der Gesundheit
 
@@ -2259,13 +2273,6 @@ rung Dienstleistungen in den Bereichen Pflege, Lehre und Forschung an.
 2 Das Betriebsdefizit der öffentlich-rechtlichen medizinischen Einrichtungen wird
 
 durch eine jährlich im Staatsbudget auszuweisende Subvention gedeckt.
-
-34
-
-131.234
-
-Genf
-
 Art. 175
 
 Wahlfreiheit
@@ -2283,6 +2290,12 @@ Gefährliche Hunde
 
 Gefährliche Hunde oder Hunde, die sogenannten Kampfhunderassen angehören,
 sowie deren Kreuzungen sind im Kantonsgebiet verboten.
+
+35
+
+131.234
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 5. Abschnitt: Wohnungswesen
 Art. 178
@@ -2323,13 +2336,7 @@ Art. 180
 Zugang zu Wohneigentum
 
 Der Staat fördert den Zugang zu Wohneigentum.
-
-35
-
-131.234
 Art. 181
-
-Kantonsverfassungen
 
 Unterstützung der Gemeinden
 
@@ -2351,6 +2358,12 @@ zwecken leer stehen, wieder dem Wohnungsmarkt zuzuführen.
 3 Er ergreift geeignete Massnahmen, um Obdachlosigkeit zu verhindern, insbeson-
 
 dere in Fällen von Zwangsräumungen.
+
+36
+
+Republik und Kanton Genf. Verfassung
+
+131.234
 
 6. Abschnitt: Sicherheit
 Art. 183
@@ -2390,12 +2403,6 @@ Beschäftigung
 1 Der Staat verfolgt eine aktive Beschäftigungspolitik und trifft Massnahmen zur
 
 Vermeidung der Arbeitslosigkeit. Er fördert die berufliche Wiedereingliederung.
-36
-
-131.234
-
-Genf
-
 2 Er fördert den Dialog der Sozialpartner und den Abschluss von Gesamtarbeitsver-
 
 trägen.
@@ -2416,7 +2423,13 @@ Art. 188
 Konsumentenschutz
 
 Der Staat sorgt für die Information und den Schutz der Konsumentinnen und Konsumenten.
+
+37
+
+131.234
 Art. 189
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Kantonalbank
 
@@ -2454,13 +2467,7 @@ lich ist und ihren massgeblichen Bedarf abdeckt.
 4 Eine selbstständige öffentlich-rechtliche Anstalt führt die öffentlichen Verkehrsbe-
 
 triebe.
-
-37
-
-131.234
 Art. 192
-
-Kantonsverfassungen
 
 Infrastruktur
 
@@ -2472,7 +2479,13 @@ struktur auf lange Sicht und verwirklicht sie.
 der Planung und Verwirklichung der Verkehrswege, der Infrastruktur für den öffentlichen Verkehr und den Langsamverkehr einher.
 3 Der Staat kann Partnerschaften mit der Privatwirtschaft abschliessen.
 
-Art. 192A2
+38
+
+Republik und Kanton Genf. Verfassung
+
+Art. 192A3
+
+131.234
 
 Seequerung
 
@@ -2522,18 +2535,6 @@ Obligatorische Bildung
 2 Nach der obligatorischen Schule kann sie in Form von Unterricht oder in einem
 
 beruflichen Umfeld absolviert werden.
-
-2
-
-38
-
-Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 2. Juli 2016.
-Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. b 1499).
-
-131.234
-
-Genf
-
 Art. 195
 
 Zugang zu Bildung
@@ -2541,7 +2542,17 @@ Zugang zu Bildung
 1 Der Staat erleichtert den Zugang zur Bildung und fördert die Chancengleichheit.
 2 Er bekämpft den Illettrismus und den Analphabetismus.
 
+3
+
+Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 2. Juli 2016.
+Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. b 1499).
+
+39
+
+131.234
 Art. 196
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Hochschulunterricht
 
@@ -2589,13 +2600,7 @@ Tagesbetreuungsplätzen.
 3 Der Kanton ist für die Überwachung der Standorte der Tagesbetreuungsplätze
 
 verantwortlich.
-
-39
-
-131.234
 Art. 202
-
-Kantonsverfassungen
 
 Finanzierung
 
@@ -2605,7 +2610,14 @@ betreuungsstrukturen.
 2 Der Kanton, die Gemeinden und die Gemeindeverbände finanzieren deren Betrieb,
 
 nach Abzug der Elternbeteiligung und eventueller anderer Einnahmen.
+
+40
+
+Republik und Kanton Genf. Verfassung
+
 Art. 203
+
+131.234
 
 Partnerschaft
 
@@ -2654,12 +2666,6 @@ Wohnungswesen und Gesundheit.
 Kultur.
 3 Er regt sie an, Sport zu treiben.
 
-40
-
-131.234
-
-Genf
-
 Art. 208
 
 Ältere Personen
@@ -2669,7 +2675,13 @@ Art. 208
 
 chen der Pflege zu Hause, der sozial-medizinischen Einrichtungen, der Freizeit- und
 der Vereinsaktivitäten sowie der Freiwilligenarbeit.
+
+41
+
+131.234
 Art. 209
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Behinderte
 
@@ -2718,17 +2730,17 @@ die Mittel zur Deckung ihres Lebensbedarfs und ihrer persönlichen Bedürfnisse
 fehlen.
 2 Sie ist subsidiär gegenüber anderen eidgenössischen, kantonalen oder kommunalen
 Sozialleistungen und gegenüber denen der Sozialversicherungen.
-
-41
-
-131.234
-
-Kantonsverfassungen
-
 3 Der Staat arbeitet im Sozialwesen und in der Sozialhilfe mit den öffentlichen und
 
 privaten Institutionen zusammen.
+
+42
+
+Republik und Kanton Genf. Verfassung
+
 Art. 214
+
+131.234
 
 Hospice général
 
@@ -2787,13 +2799,12 @@ Verfügung gestellt werden. Das Gesetz kann Ausnahmen vorsehen.
 
 Der Staat verfügt darüber für offizielle Feiern.
 
-42
+43
 
 131.234
-
-Genf
-
 Art. 219
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Freizeit und Sport
 
@@ -2834,7 +2845,7 @@ Art. 222
 Externe Kontrolle und Revision
 
 1 Die externe Kontrolle des Staates wird vom Rechnungshof wahrgenommen.
-2 Die Revision der Staatsrechnung wird vom Rechnungshof wahrgenommen.3
+2 Die Revision der Staatsrechnung wird vom Rechnungshof wahrgenommen.4
 
 Art. 223
 
@@ -2843,16 +2854,16 @@ Amtsgeheimnis
 Artikel 131 gilt sinngemäss für die interne Kontrolle und Revision sowie für die
 Revision der Staatsrechnung.
 
-3
+4
+
+44
 
 Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 30. März 2016.
 Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. a 1499).
 
-43
+Republik und Kanton Genf. Verfassung
 
 131.234
-
-Kantonsverfassungen
 
 7. Titel: Schluss- und Übergangsbestimmungen
 1. Kapitel: Allgemeine Bestimmungen
@@ -2911,11 +2922,11 @@ zuständige richterliche Behörde die politischen Rechte gestützt auf Artikel 4
 entzogen worden sind, bleiben bis zu einer Verfügung einer richterlichen Behörde,
 aber längstens während drei Jahren ohne politische Rechte. Sie können sich jederzeit
 an die Behörde nach dem vorangehenden Absatz oder an die im Ausführungsgesetz
-44
+45
 
 131.234
 
-Genf
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 bestimmte richterliche Behörde wenden, die über den weiteren Entzug der politischen Rechte und gegebenenfalls dessen Umfang entscheiden wird.
 Art. 229
@@ -2982,12 +2993,13 @@ fest, wie viele Unterschriften für das Zustandekommen einer Initiative oder ein
 Referendumsbegehrens nach den Artikeln 56 Absatz 1, 57 Absatz 1, 67 Absatz 1,
 71 Absatz 1 und 77 Absatz 1 erforderlich sind.
 
-45
+46
 
-131.234
+Republik und Kanton Genf. Verfassung
+
 Art. 232
 
-Kantonsverfassungen
+131.234
 
 Übergangsbestimmung zu Art. 81 Abs. 2 und 102 Abs. 2
 (Zeitpunkt der kantonalen Wahlen)
@@ -3042,11 +3054,11 @@ Art. 237
 
 Die Protokolle der Kommissionen des Verfassungsrats sind öffentlich.
 
-46
+47
 
 131.234
 
-Genf
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Sachregister
 Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
@@ -3098,6 +3110,8 @@ Ausländer
 Auswärtige Beziehungen 92, 111, 1062,
 144–147
 
+48
+
 Autonomie
 – der Beamten 148
 – der Gemeinden 132
@@ -3147,9 +3161,8 @@ Diskriminierungsverbot 152
 Dringlichkeit
 – Dringlichkeitsklausel 70, 79
 
-47
+Republik und Kanton Genf. Verfassung
 
-131.234
 – Notstand 113
 Eidgenossenschaft
 – Bundesverfassung 1
@@ -3200,10 +3213,7 @@ Generationen
 – künftige - 13, 156
 – generationenübergreifende Durchmischung (Raumplanung) 163
 
-48
-
-Kantonsverfassungen
-
+131.234
 – generationenübergreifende Solidarität
 207
 Genf international 1063, 146, 147
@@ -3256,9 +3266,11 @@ Immunität 85, 95
 Industrielle Betriebe 168
 Information 11, 16, 26, 28, 114, 188, 220
 
+49
+
 131.234
 
-Genf
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Infrastrukturen 181, 192, 192A
 Initiative
@@ -3308,6 +3320,8 @@ Legislatur
 – Planung 107
 Liegenschaften, Veräusserung 98
 
+50
+
 Magistratspersonen der richterlichen
 Gewalt 52, 117, 122, 123, 125
 Majorzwahlverfahren 52, 55, 102, 122,
@@ -3353,9 +3367,7 @@ Berichte 107, 109, 121, 128, 130, 221
 Rechnung s. Budget
 Rechnungshof 128 à 131, 222
 
-49
-
-131.234
+Republik und Kanton Genf. Verfassung
 
 Rechte
 – politische Rechte 44–79
@@ -3411,12 +3423,10 @@ und Glauben 17
 – Verbot von Ausnahmegerichten 1162
 – Wahl des Verkehrsmittels 190
 Rechtspflege (unentgeltliche) 40
+
+131.234
+
 Rechtsstaat 1
-
-50
-
-Kantonsverfassungen
-
 Referendum
 – interkommunales - 136
 – kantonales - 45–48, 65–70
@@ -3466,7 +3476,11 @@ Staatsrat
 – Allgemeines 101–115
 – Allgemeines 101–115
 
-Genf
+51
+
+131.234
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 – Immunität und Unabhängigkeit 84, 95,
 104
@@ -3517,10 +3531,10 @@ Verfassung
 – Revision 56, 65, 91
 – Übergangsbestimmungen 224 ff.
 Verfassungsgerichtshof 124
+
+52
+
 Verfassungsrat 237
-
-131.234
-
 Verhältnismässigkeit 9, 43
 Verkehr
 – Freiheit der Wahl des Verkehrsmittels
@@ -3568,15 +3582,21 @@ Zensur Verbot 27
 Ziele
 – des Staats 2, 8
 – Sozialziele 149
+
+131.234
+
+Republik und Kanton Genf. Verfassung
+
 Zusammenarbeit
 – zwischen Behörden 2
 – unter Gemeinden 136
 
-51
-
-131.234
 – internationale - 146, 147
 
-52
+53
 
-Kantonsverfassungen
+131.234
+
+54
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
