@@ -4,8 +4,8 @@ sr: "131.232"
 eli: "https://fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga"
 title: "Costituzione del Cantone del Vallese, dell'8 marzo 1907"
 lang: "it"
-version: "2008-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga/20080612/it/pdf-a/fedlex-data-admin-ch-eli-cc-1907-5_611_1_1_fga-20080612-it-pdf-a.pdf"
+version: "2017-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga/20171205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1907-5_611_1_1_fga-20171205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 del Cantone del Vallese
-dell’8 marzo 1907 (Stato 12 giugno 2008)2
+dell’8 marzo 1907 (Stato 5 dicembre 2017)2
 
 In nome di Dio onnipotente!
 
@@ -24,9 +24,9 @@ Art. 1
 1 Il Vallese è una repubblica democratica, sovrana nei limiti della Costituzione fe-
 
 derale3 e incorporata come Cantone nella Confederazione Svizzera.
-2 La sovranità risiede nel Popolo. È esercitata direttamente dagli aventi diritto di voto
+2 La sovranità risiede nel Popolo. È esercitata direttamente dagli aventi diritto di
 
-e indirettamente dalle autorità costituite.
+voto e indirettamente dalle autorità costituite.
 Art. 24
 1 La libertà di coscienza, la libertà di credo e il libero esercizio del culto sono garan-
 
@@ -35,18 +35,19 @@ titi.
 
 completa indipendenza. Si organizzano e si amministrano autonomamente, nei limiti
 del diritto pubblico.
-3 Lo statuto di persona giuridica di diritto pubblico è riconosciuto alla Chiesa cattoli-
+3 Lo statuto di persona giuridica di diritto pubblico è riconosciuto alla Chiesa catto-
 
-ca romana e alla Chiesa evangelica riformata. Le altre confessioni sottostanno alle
+lica romana e alla Chiesa evangelica riformata. Le altre confessioni sottostanno alle
 norme del diritto privato; la legge può conferire loro uno statuto di diritto pubblico
 per tener conto dell’importanza che rivestono sul piano cantonale.
 4 Per quanto le parrocchie della Chiesa cattolica romana e quelle della Chiesa evan-
 
 gelica riformata non vi possano sovvenire da sé, le spese di culto delle Chiese locali
-
-Accettata nella votazione popolare del 12 mag. 1907 (Recueil des lois, décrets et arrêtés du
-canton du Valais, T., XXII 215 248 e Recueil systématique des lois de la République du Canton du Valais I n° 1). Garanzia dell’AF del 30 mar. 1908 (RU 24 553; FF 1907 VI 1 ediz.
-franc.).
+sono a carico dei Comuni politici, fatte salve le libertà di coscienza e di credo. Il
+Accettata nella votazione popolare del 12 mag. 1907, in vigore il 2 giu. 1907 (Recueil des lois,
+décrets et arrêtés du canton du Valais, T., XXII 215 248 e Recueil systématique des lois de la
+République du Canton du Valais I n° 1). Garanzia dell’AF del 30 mar. 1908 (RU 24 553; FF
+1907 VI 1 ediz. franc.).
 1
 Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. e
 nell’ediz. franc. della presente Raccolta.
@@ -54,20 +55,19 @@ nell’ediz. franc. della presente Raccolta.
 La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il
 conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente
 dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi
-alla data dell'ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
+alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
 3
 RS 101
 4
-Accettato nella votazione popolare del 17 mar. 1974 ed entrato in vigore simultaneamente
-al cpv. 4. Garanzia dell’AF del 12 dic. 1974 (FF 1974 II 1486 art. 1 n. 5 953).
+Accettato nella votazione popolare del 17 mar. 1974, in vigore simultaneamente al cpv. 4
+dal 1° ago. 1993. Garanzia dell’AF del 12 dic. 1974 (FF 1974 II 1486 art. 1 n. 5 953).
 
 1
 
 131.232
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
-sono a carico dei Comuni politici, fatte salve le libertà di coscienza e di credo. Il
 Cantone può accordare sussidi alle Chiese riconosciute quali enti di diritto pubblico.5
 5 La legge disciplina l’applicazione delle presenti disposizioni.
 
@@ -76,12 +76,12 @@ Art. 3a
 2 Non vi sono, in Vallese, privilegi di luogo, di nascita, di persone o di famiglie.
 a
 
-Nella presente Costituzione, qualsiasi designazione di persone, statuto o funzione si riferisce
-indifferentemente ad uomini e donne.6
+Nella presente Costituzione, qualsiasi designazione di persone, statuto o funzione si riferisce indifferentemente ad uomini e donne.6
 
 Art. 4
 1 La libertà individuale e l’inviolabilità del domicilio sono garantite.
 2 Nessuno può essere perseguito o arrestato e nessuna perquisizione domiciliare può
+
 essere eseguita se non nei casi previsti dalla legge e nelle forme da essa prescritte.
 3 Lo Stato è tenuto a indennizzare adeguatamente ogni persona vittima di un errore
 
@@ -107,12 +107,12 @@ libertà della stampa sono garantite. La legge ne reprime gli abusi.
 
 2
 
-Accettato nella votazione popolare del 10 giu. 1990 ed entrato in vigore il 1° ago. 1993.
-Garanzia dell’AF del 3 ott. 1991 (FF 1991 IV 186 art. 1 n. 7 II 1333).
-Accettato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
+Accettato nella votazione popolare del 10 giu. 1990, in vigore il 1° ago. 1993. Garanzia
+dell’AF del 3 ott. 1991 (FF 1991 IV 186 art. 1 n. 7 II 1333).
+Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
 
-Vallese
+Cantone del Vallese. Costituzione
 
 131.232
 
@@ -142,10 +142,11 @@ l’alta vigilanza dello Stato.
 3 La libertà d’insegnamento è garantita, fatte salve le disposizioni di legge concer-
 
 nenti la scuola primaria.
-Art. 13bis7
-1 Lo Stato deve fornire alla famiglia, comunità di base della società, la protezione e il
+Art. 13a7
+1 Lo Stato deve fornire alla famiglia, comunità di base della società, la protezione e
 
-sostegno di cui abbisogna affinché ciascuno dei suoi membri possa svilupparsi pienamente.
+il sostegno di cui abbisogna affinché ciascuno dei suoi membri possa svilupparsi
+pienamente.
 2 Esso esamina la legislazione quanto ai suoi effetti sulle condizioni di vita della fa-
 
 miglia e l’adatta in conseguenza.
@@ -155,26 +156,26 @@ volte ad assicurare la libertà del lavoro.
 
 7
 
-Accettato nella votazione popolare del 13 giu. 1999. Garanzia dell’AF del 14 giu. 2000
-(FF 2000 3232 art. 1 n. 7 990).
+Accettato nella votazione popolare del 13 giu. 1999, in vigore dal 1° gen. 2001. Garanzia
+dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 7 990).
 
 3
 
 131.232
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Art. 15
 Lo Stato promuove e sovvenziona, nei limiti delle sue risorse finanziarie:
-1.
+a.
 
 l’agricoltura, l’industria, il commercio e in genere tutti i settori dell’economia pubblica che interessino il Cantone;
 
-2.
+b.
 
 l’insegnamento professionale concernente il commercio, l’industria, l’agricoltura e le arti e mestieri;
 
-3.
+c.
 
 l’allevamento del bestiame, l’industria lattiera, la viticoltura, l’arboricoltura,
 l’economia alpestre, il miglioramento del suolo, la silvicoltura e i consorzi
@@ -189,11 +190,12 @@ Art. 17
 1 Lo Stato favorisce lo sviluppo della rete stradale e degli altri mezzi di comunica-
 
 zione.
-2 Esso contribuisce con sussidi all’arginatura del Rodano, nonché all’arginatura e alla
+2 Esso contribuisce con sussidi all’arginatura del Rodano, nonché all’arginatura e al-
 
-correzione di fiumi e torrenti.
+la correzione di fiumi e torrenti.
 Art. 18
-Lo Stato fonda o sostiene mediante sussidi istituti di educazione per l’infanzia sfortunata e altri enti assistenziali.
+Lo Stato fonda o sostiene mediante sussidi istituti di educazione per l’infanzia
+sfortunata e altri enti assistenziali.
 Art. 19
 1 Lo Stato favorisce e sovvenziona l’insediamento di ospedali, cliniche e infermerie
 
@@ -211,12 +213,12 @@ personalità giuridica rispondono verso i terzi degli atti dei loro agenti.
 
 4
 
-Accettato nella votazione popolare del 26 set. 1976 ed entrato in vigore il 1° gen. 1977.
-Garanzia dell’AF del 23 giu. 1977 (FF 1977 II 915 art. 1 n. 5 224).
+Accettato nella votazione popolare del 26 set. 1976, in vigore il 1° gen. 1977. Garanzia
+dell’AF del 23 giu. 1977 (FF 1977 II 915 art. 1 n. 5 224).
+
+Cantone del Vallese. Costituzione
 
 131.232
-
-Vallese
 
 2 L’agente risponde del danno diretto o indiretto che, nell’esercizio delle sue funzio-
 
@@ -265,23 +267,24 @@ oneri o un’insufficienza di finanziamento, l’ammortamento di tali disavanzi 
 
 Stato propone al Gran Consiglio le modifiche delle disposizioni di legge necessarie
 al rispetto di questo principio ed esulanti dalla sua competenza.
-4 Tali modifiche sono decise mediante decreto del Gran Consiglio nella stessa sessione in cui è approvato il bilancio di previsione.
+4 Tali modifiche sono decise mediante decreto del Gran Consiglio nella stessa ses-
 
+sione in cui è approvato il bilancio di previsione.
 9
 
 10
 
-Accettato nella votazione popolare del 26 dic. 1920 (T. XXVII 119; Bulletin Officiel du
-Canton du Valais, BO, 1921 10). Garanzia dell’AF del 17 feb. 1921 (RO 37 142; FF 1921
-I 143 ediz. franc.).
-Accettato nella votazione popolare del 22 set. 2002. Garanzia dell’AF del 24 set. 2003
-(FF 2003 5989 art. 1 n. 4 2908).
+Accettato nella votazione popolare del 26 dic. 1920, in vigore il 7 gen. 1921 (T. XXVII
+119; Bulletin Officiel du Canton du Valais, BO, 1921 10). Garanzia dell’AF del 17 feb.
+1921 (RO 37 142; FF 1921 I 143 ediz. franc.).
+Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° gen. 2005. Garanzia
+dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 4 2908).
 
 5
 
 131.232
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 5 La legislazione disciplina l’applicazione dei principi posti nel presente articolo.
 
@@ -293,6 +296,7 @@ Art. 26
 1 Il Cantone si suddivide in Distretti.
 2 I Distretti sono composti di Comuni.
 3 Sentiti gli interessati, il Gran Consiglio può modificare con una legge il numero e il
+
 perimetro dei Distretti e con un decreto il numero e il perimetro dei Comuni.
 4 Ne designa parimenti i capoluoghi.
 
@@ -304,7 +308,9 @@ del Tribunale cantonale.
 
 gano.
 3 Il decreto del 1° dicembre 1882 determina le prestazioni della capitale.
-4 Qualora si proceda alla creazione di istituti cantonali, si deve tener conto delle diverse parti del Cantone.
+4 Qualora si proceda alla creazione di istituti cantonali, si deve tener conto delle di-
+
+verse parti del Cantone.
 5 Il Comune che divenga sede di un istituto cantonale può essere tenuto a fornire
 
 prestazioni.
@@ -312,51 +318,56 @@ prestazioni.
 Titolo terzo: Status politico dei cittadini
 Art. 28
 1 Sono Vallesani:
-1. coloro che, per diritto di nascita, sono cittadini di un Comune del Cantone;
-2. i naturalizzati conformemente alla legislazione cantonale.11
-2–4 ...12
+
+a.
+
+coloro che, per diritto di nascita, sono cittadini di un Comune del Cantone;
+
+b.
+
+i naturalizzati conformemente alla legislazione cantonale.11
+
+2 a 4 …12
 
 11
 12
 
 6
 
-Accettato nella votazione popolare dell’11 mar. 2007. Garanzia dell’AF del 6 mar. 2008
-(FF 2008 2171 art. 1 n. 10, 2007 6913).
-Abrogati nella votazione popolare dell’11 mar. 2007. Garanzia dell’AF del 6 mar. 2008
-(FF 2008 2171 art. 1 n. 10, 2007 6913).
+Accettato nella votazione popolare dell’11 mar. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 10, 2007 6913).
+Abrogati nella votazione popolare dell’11 mar. 2007, con effetto dal 1° gen. 2008. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 10, 2007 6913).
+
+Cantone del Vallese. Costituzione
 
 131.232
-
-Vallese
 
 Art. 2913
 Qualsiasi cittadino del Cantone può acquistare la cittadinanza in altri Comuni politici, alle condizioni stabilite dalla legge.
 
 Titolo quarto: Esercizio dei diritti popolari
 Art. 3014
-1 Oltre alle competenze in materia di elezioni, votazioni e referendum obbligatorio in
+1 Oltre alle competenze in materia di elezioni, votazioni e referendum obbligatorio
 
-materia costituzionale, i cittadini dispongono dei diritti d’iniziativa e di referendum
-facoltativo.
+in materia costituzionale, i cittadini dispongono dei diritti d’iniziativa e di referendum facoltativo.
 2 La legge disciplina l’esercizio di tali diritti, nonché le procedure di consultazione e
+
 d’informazione dei cittadini.
 
-Capitolo I15: Diritto di referendum
+Capitolo I:15 Diritto di referendum
 Art. 31
 1 3000 cittadini attivi possono chiedere entro 90 giorni dalla pubblicazione ufficiale
 
 che siano sottoposti al voto del Popolo:
-1.
+a.
 
 le leggi e i decreti;
 
-2.
+b.
 
 i trattati intercantonali e internazionali e le convenzioni che includano norme
 di diritto;
 
-3.
+c.
 
 le decisioni del Gran Consiglio che comportino una spesa straordinaria unica
 superiore allo 0,75 per cento o una spesa ricorrente superiore allo 0,25 per
@@ -365,11 +376,11 @@ cento della spesa totale del conto di amministrazione e del conto degli investim
 2 Il referendum può anche essere chiesto dalla maggioranza del Gran Consiglio.
 3 Non sottostanno al voto del Popolo:
 
-1.
+a.
 
 le leggi d’applicazione (art. 42 cpv. 2);
 
-2.
+b.
 
 le spese ordinarie e le altre decisioni.
 
@@ -381,30 +392,33 @@ no le condizioni poste dalla Costituzione e dalla legge.
 14
 15
 
-Accettato nella votazione popolare dell’11 mar. 2007. Garanzia dell’AF del 6 mar. 2008
-(FF 2008 2171 art. 1 n. 10, 2007 6913).
-Accettato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
-Accettato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
+Accettato nella votazione popolare dell’11 mar. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 10, 2007 6913).
+Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
 
 7
 
 131.232
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Art. 32
-1 Le leggi, i trattati intercantonali e internazionali, le convenzioni o decisioni sottostanti a referendum non possono essere messi in vigore prima della scadenza del
+1 Le leggi, i trattati intercantonali e internazionali, le convenzioni o decisioni sotto-
+
+stanti a referendum non possono essere messi in vigore prima della scadenza del
 termine di referendum, né, se del caso, prima del voto del Popolo.
 2 I decreti sono messi immediatamente in vigore. Sono sottoposti al voto del Popolo
 nell’anno successivo a richiesta di 3000 cittadini attivi o della maggioranza del Gran
 Consiglio. Se non vengono ratificati, decadono e non possono essere rinnovati.
 
-Capitolo II16: Diritto d’iniziativa
+Capitolo II:16
+
+Diritto d’iniziativa
+
 Art. 33
 1 4000 cittadini attivi possono chiedere l’elaborazione, l’emanazione, la modifica o
-
 l’abrogazione di una legge, di un decreto o di qualsivoglia decisione sottostante a
 referendum, eccezion fatta per le leggi, i decreti e le decisioni votati dal Popolo da
 meno di quattro anni, le decisioni già eseguite e i decreti di validità inferiore a un
@@ -416,23 +430,23 @@ Questo termine può essere prorogato di un anno al massimo per decisione del Gra
 Consiglio.
 3 Il Gran Consiglio costata la nullità dell’iniziativa che:
 
-1.
+a.
 
 non rispetti il diritto federale o la presente Costituzione;
 
-2.
+b.
 
 concerna più di una materia;
 
-3.
+c.
 
 non rispetti l’unità della forma;
 
-4.
+d.
 
 sia inattuabile;
 
-5.
+e.
 
 non rientri nell’ambito degli atti che possono essere oggetto di un’iniziativa.
 
@@ -453,12 +467,12 @@ a richiesta di 3000 cittadini attivi o della maggioranza del Gran Consiglio.
 
 8
 
-Accettato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
+Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+
+Cantone del Vallese. Costituzione
 
 131.232
-
-Vallese
 
 3 Se non aderisce all’iniziativa, il Gran Consiglio la sottopone immutata al voto del
 
@@ -487,10 +501,10 @@ oppure in un atto legislativo o amministrativo; l’iniziativa concretata in un 
 legislativo o amministrativo è sottoposta al voto del Popolo soltanto a richiesta di
 3000 cittadini attivi o della maggioranza del Gran Consiglio.
 2 Se non approva l’iniziativa, il Gran Consiglio la sottopone immutata al voto del
+
 Popolo, con il proprio preavviso.
 3 Se è respinta dal Popolo, l’iniziativa è tolta dal ruolo.
 4 Se l’iniziativa è accettata dal Popolo, il Gran Consiglio è tenuto a darle seguito
-
 senza indugio.
 5 Nel redigere le disposizioni chieste dall’iniziativa generica, il Gran Consiglio è
 
@@ -499,17 +513,25 @@ tenuto a rispettare le intenzioni degli autori.
 Titolo quinto: Poteri pubblici
 Art. 36
 I poteri pubblici sono:
+a.
+
 il potere legislativo;
+
+b.
+
 il potere esecutivo e amministrativo;
+
+c.
+
 il potere giudiziario.
 
 9
 
 131.232
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
-Capitolo I17: Potere legislativo
+Capitolo I:17 Potere legislativo
 A. Attribuzioni
 Art. 37
 1 Il Gran Consiglio esercita il potere legislativo, fatti salvi i diritti del Popolo.
@@ -522,15 +544,15 @@ restando gli articoli 31–35 e 100–106.
 2 Esso approva i trattati internazionali e intercantonali e le convenzioni, fatte salve le
 
 competenze del Popolo e del Consiglio di Stato.
-3 Esercita i diritti riservati ai Cantoni dagli articoli 86, 89, 89bis e 93 della Costituzio-
+3 Esercita i diritti riservati ai Cantoni dagli articoli 86, 89, 89bis e 93 della Costitu-
 
-ne federale18 e risponde alle procedure di consultazione della Confederazione in
+zione federale18 e risponde alle procedure di consultazione della Confederazione in
 materia d’impianti nucleari.
 Art. 39
 1 Il Gran Consiglio pronuncia sulla validità delle elezioni dei suoi membri.
 2 Esso elegge il Tribunale cantonale, il presidente e il vicepresidente del medesimo,
 
-nonché il Ministero pubblico.
+nonché i membri dell’ufficio del Ministero pubblico.19
 Art. 40
 1 Il Gran Consiglio esercita l’alta vigilanza sulla gestione del Consiglio di Stato,
 
@@ -549,36 +571,40 @@ Il Gran Consiglio ha segnatamente le seguenti attribuzioni:
 17
 18
 
+19
+
 10
 
-1.
+Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+[CS 1 3; RO 1949 II 1614, 1977 807 2228 ediz. franc.]. Alle disp. menzionate corrispondono attualmente gli art. 45, 136, 140, 141, 151, 159, 160 e 165 della Cost. federale del
+18 apr. 1999 (RS 101).
+Accettato nella votazione popolare del 25 set. 2017, in vigore dal 1° feb. 2018. Garanzia
+dell’AF del 5 dic. 2017 (FF 2018 35 art. 3, 2017 4997).
 
-delibera il bilancio di previsione e approva i conti, che sono resi pubblici;
-
-2.
-
-partecipa alla pianificazione nella misura stabilita dalla legge;
-
-Accettato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
-[CS 1 3; RO 1949 II 1614, 1977 807 2228 ediz. franc.]. Alle disp. menzionate corrispondono attualmente gli art. 45, 136, 140, 141, 151, 159, 160 e 165 della Cost. federale del 18
-apr. 1999 (RS 101).
+Cantone del Vallese. Costituzione
 
 131.232
 
-Vallese
+a.
 
-3.
+delibera il bilancio di previsione e approva i conti, che sono resi pubblici;
+
+b.
+
+partecipa alla pianificazione nella misura stabilita dalla legge;
+
+c.
 
 decide le spese e autorizza le concessioni, le operazioni immobiliari, i prestiti, le fideiussioni e altre garanzie analoghe, salve le eccezioni previste dalla
 legge;
 
-4.
+d.
 
 stabilisce le retribuzioni dei magistrati, funzionari e impiegati dello Stato,
 fatte salve le eccezioni previste dalla legge;
 
-5.
+e.
 
 esercita il diritto di grazia.
 
@@ -607,37 +633,37 @@ del Gran Consiglio e delle commissioni parlamentari.
 Art. 44
 1 Il Gran Consiglio si riunisce di diritto:
 
-1.
+a.
 
 in sessione costitutiva, il quarto lunedì dopo il suo rinnovo integrale;
 
-2.19 in sessioni ordinarie, alle scadenze fissate dalla legge.
+b.20 in sessioni ordinarie, alle scadenze fissate dalla legge.
 2 Il Gran Consiglio si riunisce in sessioni straordinarie:
 
-1.
+a.
 
-19
+20
 
 quando lo decida nel singolo caso;
 
-2.
-
-su invito del Consiglio di Stato;
-
-3.
-
-quando 20 deputati lo chiedano indicando gli oggetti da trattare.
-
-Accettato nella votazione popolare del 24 set. 2000. Garanzia dell’AF dell’11 dic. 2001
-(FF 2001 5802 art. 1 n. 7 4365).
+Accettato nella votazione popolare del 24 set. 2000, in vigore dal 1° mag. 2002. Garanzia
+dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 7 4365).
 
 11
 
 131.232
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
-Art. 4520
+b.
+
+su invito del Consiglio di Stato;
+
+c.
+
+quando 20 deputati lo chiedano indicando gli oggetti da trattare.
+
+Art. 4521
 1 Il Gran Consiglio elegge per un anno il proprio presidente e due vicepresidenti.
 2 Esso dispone di un servizio parlamentare indipendente.
 
@@ -645,9 +671,7 @@ Art. 46
 1 Il Gran Consiglio designa commissioni, permanenti o non permanenti, incaricate di
 
 preparare le deliberazioni. Questa competenza può essere delegata all’Ufficio.
-2
-
-I deputati possono organizzarsi in gruppi politici di almeno cinque membri.
+2 I deputati possono organizzarsi in gruppi politici di almeno cinque membri.
 
 3 Per principio, i gruppi politici devono essere equamente rappresentati nelle com-
 
@@ -662,94 +686,93 @@ Art. 48
 1 Le sedute del Gran Consiglio sono pubbliche.
 2 Il Gran Consiglio può tuttavia decidere le porte chiuse se le circostanze lo esigano.
 
-Art. 4921
+Art. 4922
 1 I disegni di legge e di decreto sono oggetto di duplice lettura.
 2 Le decisioni sono oggetto di una sola lettura.
 3 Il Gran Consiglio può in tutti i casi decidere di procedere a una sola lettura o a una
-
 lettura supplementare.
 
 C. Diritti dei deputati
 Art. 50
 1 I deputati esercitano liberamente il loro mandato.
-2 Essi non possono essere perseguiti penalmente, senza l’autorizzazione del Gran
 
-Consiglio, per quanto da loro dichiarato nel plenum o in una commissione parlamentare.
-
-20
 21
+22
 
 12
 
-Accettato nella votazione popolare del 24 set. 2000. Garanzia dell’AF dell’11 dic. 2001
-(FF 2001 5802 art. 1 n. 7 4365).
-Accettato nella votazione popolare del 24 set. 2000. Garanzia dell’AF dell’11 dic. 2001
-(FF 2001 5802 art. 1 n. 7 4365).
+Accettato nella votazione popolare del 24 set. 2000, in vigore dal 1° mag. 2002. Garanzia
+dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 7 4365).
+Accettato nella votazione popolare del 24 set. 2000, in vigore dal 1° mag. 2002. Garanzia
+dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 7 4365).
 
-Vallese
+Cantone del Vallese. Costituzione
 
 131.232
 
-3 Salvo in caso di flagrante reato, non possono essere arrestati durante le sessioni
+2 Essi non possono essere perseguiti penalmente, senza l’autorizzazione del Gran
 
+Consiglio, per quanto da loro dichiarato nel plenum o in una commissione parlamentare.
+3 Salvo in caso di flagrante reato, non possono essere arrestati durante le sessioni
 senza l’autorizzazione del Gran Consiglio.
+
 Art. 51
 1 I diritti d’iniziativa, di mozione, di postulato, d’interpellanza, di risoluzione e di
 
 interrogazione scritta spettano ad ogni membro del Gran Consiglio.
 2 La legge definisce tali diritti e ne disciplina l’esercizio.
 
-Capitolo II: Potere esecutivo22
-A. Elezione23
-Art. 5224
+Capitolo II: Potere esecutivo23
+A. Elezione24
+Art. 5225
 1 Il potere esecutivo e amministrativo è affidato al Consiglio di Stato, composto di
 
 cinque membri.
 2 Un membro è scelto fra gli aventi diritto di voto degli attuali Distretti di Conches,
 
-Briga, Viège, Rarogne e Loèche; un secondo membro fra gli aventi diritto di voto dei
-Distretti di Sierre, Sion, Hérens e Conthey e un terzo fra gli aventi diritto di voto dei
-Distretti di Martigny, Entremont, St-Maurice e Monthey.
+Briga, Viège, Rarogne e Loèche; un secondo membro fra gli aventi diritto di voto
+dei Distretti di Sierre, Sion, Hérens e Conthey e un terzo fra gli aventi diritto di voto
+dei Distretti di Martigny, Entremont, St-Maurice e Monthey.
 3 Gli altri due consiglieri di Stato sono scelti nel corpo elettorale dell’intero Cantone.
 
 Tuttavia, in Consiglio di Stato non vi può essere più di un consigliere eletto fra gli
 aventi diritto di voto di uno stesso Distretto.
 4 I membri del Consiglio di Stato sono eletti direttamente dal Popolo lo stesso giorno
+
 i cui sono eletti i deputati al Gran Consiglio ed entrano in funzione il 1° maggio
 successivo. L’elezione si svolge secondo il sistema maggioritario. Il Consiglio di
 Stato si costituisce ogni anno da sé; il presidente uscente non è immediatamente rieleggibile.
-5 I seggi divenuti vacanti in Consiglio di Stato sono riassegnati entro 60 giorni, ec-
-
-cetto che il rinnovo integrale si svolga nei quattro mesi successivi.
+5 I seggi divenuti vacanti in Consiglio di Stato sono riassegnati entro 60 giorni, eccetto che il rinnovo integrale si svolga nei quattro mesi successivi.
 6 L’elezione dei membri del Consiglio di Stato si svolge a scrutinio di lista. Se non
 
 danno un esito definitivo il giorno fissato per le elezioni, le operazioni di voto sono
-riprese la seconda domenica successiva. In tal caso, il risultato del primo turno e
-l’avviso del secondo sono pubblicati immediatamente.25
-7 Si procede al secondo turno se al primo turno non è stata conseguita la maggioranza assoluta dei suffragi per tutti i seggi da assegnare. Al secondo turno risultano eletti
-22
+
 23
 24
 25
 
-Accettato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
-Accettato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
-Accettato nella votazione popolare del 26 dic. 1920 (T. XXVII 119; BO 1921 10). Garanzia dell’AF del 17 feb. 1921 (RO 37 142; FF 1921 I 143 ediz. franc.).
-Accettato nella votazione popolare del 21 gen. 1996. Garanzia dell’AF del 5 giu. 1997
-(FF 1997 III 811 art. 1 n. 5 I 1268).
+Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+Accettato nella votazione popolare del 26 dic. 1920, in vigore il 7 gen. 1921 (T. XXVII
+119; BO 1921 10). Garanzia dell’AF del 17 feb. 1921 (RO 37 142; FF 1921 I 143 ediz.
+franc.).
 
 13
 
 131.232
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
-i candidati che raccolgono il maggior numero di suffragi, anche se non ottengono la
-maggioranza assoluta. Tuttavia, se, al secondo turno, il numero di seggi da assegnare
-corrisponde a quello dei candidati proposti, questi sono proclamati eletti senza scrutinio. L’elezione tacita si applica anche al primo turno delle elezioni suppletive
-qualora vi sia un solo candidato e un solo seggio da assegnare.26
+riprese la seconda domenica successiva. In tal caso, il risultato del primo turno e
+l’avviso del secondo sono pubblicati immediatamente.26
+7 Si procede al secondo turno se al primo turno non è stata conseguita la maggioran-
+
+za assoluta dei suffragi per tutti i seggi da assegnare. Al secondo turno risultano
+eletti i candidati che raccolgono il maggior numero di suffragi, anche se non ottengono la maggioranza assoluta. Tuttavia, se, al secondo turno, il numero di seggi da
+assegnare corrisponde a quello dei candidati proposti, questi sono proclamati eletti
+senza scrutinio. L’elezione tacita si applica anche al primo turno delle elezioni suppletive qualora vi sia un solo candidato e un solo seggio da assegnare.27
 8 Se il numero dei candidati che hanno ottenuto la maggioranza assoluta supera quel-
 
 lo dei seggi da assegnare, risultano eletti i candidati che hanno ottenuto il maggior
@@ -759,11 +782,9 @@ numero di suffragi.
 assoluta, l’unico eletto risulta quello che ha raccolto il maggior numero di suffragi.
 10 In caso di parità di suffragi, decide la sorte.
 
-B.27 Organizzazione e attribuzioni
+B.28 Organizzazione e attribuzioni
 Art. 53
-1 Il Consiglio di Stato esercita il potere esecutivo e amministrativo e fruisce di qual-
-
-sivoglia competenza attribuitagli dalla Costituzione o dalla legge.
+1 Il Consiglio di Stato esercita il potere esecutivo e amministrativo e fruisce di qualsivoglia competenza attribuitagli dalla Costituzione o dalla legge.
 2 Esso agisce come autorità collegiale.
 3 Gli affari importanti permangono sempre di sua competenza.
 4 Il Consiglio di Stato ripartisce gli affari tra i dipartimenti, il cui numero e le cui
@@ -776,59 +797,62 @@ seguenti attribuzioni:
 
 26
 27
+28
 
 14
 
-1.
+a.
 
 presenta i disegni di disposizioni costituzionali, di leggi, di decreti o di decisioni;
 
-2.
+b.
 
 riferisce sulle iniziative popolari, sulle iniziative parlamentari, sulle mozioni,
 sui postulati e sulle risoluzioni dei deputati, e risponde alle loro interpellanze
 e interrogazioni;
 
-3.
+Accettato nella votazione popolare del 21 gen. 1996, in vigore dal 1° feb. 1997. Garanzia
+dell’AF del 5 giu. 1997 (FF 1997 III 811 art. 1 n. 5 I 1268).
+Accettato nella votazione popolare del 21 gen. 1996, in vigore dal 1° feb. 1997. Garanzia
+dell’AF del 5 giu. 1997 (FF 1997 III 811 art. 1 n. 5 I 1268).
+Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+
+Cantone del Vallese. Costituzione
+
+131.232
+
+c.
 
 sottopone al Gran Consiglio il progetto di bilancio di previsione, il conto di
 Stato e il rapporto di gestione;
 
-4.
+d.
 
 può fare proposte al Gran Consiglio;
 
-Accettato nella votazione popolare del 21 gen. 1996. Garanzia dell’AF del 5 giu. 1997
-(FF 1997 III 811 art. 1 n. 5 I 1268).
-Accettato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
-
-131.232
-
-Vallese
-
-5.
+e.
 
 sottopone al Gran Consiglio i progetti di trattati internazionali e intercantonali e di convenzioni che contengano norme di diritto o implichino spese di
 competenza parlamentare.
 
 Art. 55
 Il Consiglio di Stato esercita segnatamente le seguenti competenze amministrative:
-1.
+a.
 
 nomina il personale dello Stato, salve le eccezioni previste dalla legge;
 
-2.
+b.
 
 vigila sulle autorità inferiori e sugli enti e istituti di diritto pubblico;
 
-3.
+c.
 
 rappresenta lo Stato, conclude i trattati internazionali e intercantonali e le
 convenzioni di diritto pubblico, e risponde alle procedure di consultazione in
 cui sia interpellato il Cantone;
 
-4.
+d.
 
 dirige l’amministrazione e ne pianifica e coordina le attività.
 
@@ -845,8 +869,8 @@ Art. 57
 all’applicazione delle leggi e dei decreti cantonali.
 2 La legge può delegare al Consiglio di Stato la competenza di emanare ordinanze
 
-determinandone lo scopo e i principi informatori. La delega deve concernere un settore determinato. Le ordinanze possono essere subordinate all’approvazione del Gran
-Consiglio.
+determinandone lo scopo e i principi informatori. La delega deve concernere un settore determinato. Le ordinanze possono essere subordinate all’approvazione del
+Gran Consiglio.
 3 Il Consiglio di Stato sbriga gli altri affari sotto forma di decreto o di decisione.
 
 Art. 58
@@ -856,22 +880,23 @@ Gran Consiglio vi provveda da sé, e ne assicura l’applicazione.
 2 Per quanto concerne le disposizioni costituzionali direttamente applicabili, le mette
 
 immediatamente in vigore approvate che siano dall’Assemblea federale.
+
+15
+
+131.232
+
+Garanzia e pubblicazione delle Costituzioni cantonali
+
 Art. 59
 1 Il Governo ha, in ogni Distretto, un prefetto e un viceprefetto, che fungono da suoi
 
 rappresentanti.
 2 Le attribuzioni del prefetto sono determinate dalla legge.
 
-15
-
-131.232
-
-Costituzioni cantonali
-
 Capitolo III: Potere giudiziario
 Art. 60
 1 Il potere giudiziario è indipendente.
-2 e 3 ...28
+2 e 3 …29
 
 Art. 61
 Il Tribunale cantonale presenta annualmente al Gran Consiglio, per il tramite del
@@ -886,11 +911,9 @@ e per il Cantone, un Tribunale cantonale.
 Art. 63
 1 Il numero dei circondari, la composizione e la competenza dei tribunali, la nomina
 
-e il modo di retribuzione dei giudici, nonché l’incompatibilità tra funzioni giudiziarie
-e altre funzioni sono determinati dalla legge.
+e il modo di retribuzione dei giudici, nonché l’incompatibilità tra funzioni giudiziarie e altre funzioni sono determinati dalla legge.
 2 Non vi possono essere più di quattro tribunali circondariali.
 3 I giudici di circolo o comunali e i loro sostituti sono nominati dagli aventi diritto di
-
 voto del Circolo o del Comune.
 4 Per la formazione dei Circoli, si tiene conto della popolazione dei Comuni e della
 
@@ -899,22 +922,55 @@ loro situazione topografica.
 
 Art. 64
 In via legislativa possono essere istituiti un tribunale di commercio e uno o più tribunali di probiviri.
+
+29
+
+16
+
+Abrogati nella votazione popolare del 24 ott. 1993, con effetto dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+
+Cantone del Vallese. Costituzione
+
+131.232
+
 Art. 65
 1 Vi è un Tribunale del contenzioso amministrativo e una Corte incaricata di risolve-
 
 re i conflitti di competenza tra potere amministrativo e potere giudiziario.
 2 Questa Corte e questo Tribunale sono organizzati da leggi speciali.
 
-28
+Art. 65a30
+1 Il Consiglio della magistratura è un’autorità indipendente di vigilanza sul potere
 
-16
+giudiziario.
+2 Esso esercita le funzioni di vigilanza amministrativa e disciplinare sulle autorità
 
-Abrogati nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
+giudiziarie cantonali e i magistrati del Ministero pubblico. È fatta salva l’esclusiva
+competenza del Gran Consiglio di destituire i magistrati che ha eletto, per motivi
+gravi.
+3 Sottostà all’alta vigilanza del Gran Consiglio.
+4 Il Gran Consiglio nomina i membri del Consiglio della magistratura non designati
+per legge.
+5 La legge determina inoltre:
 
-Vallese
+a.
 
-131.232
+la composizione, la procedura di nomina e l’organizzazione del Consiglio
+della magistratura;
+
+b.
+
+i rimedi giuridici contro le decisioni del Consiglio della magistratura;
+
+c.
+
+i rapporti tra il Consiglio della magistratura e il Gran Consiglio, il Tribunale
+cantonale e il Ministero pubblico;
+
+d.
+
+la collaborazione del Consiglio della magistratura alla nomina dei giudici.
 
 Titolo sesto: Ordinamento dei Distretti e dei Comuni
 Capitolo I: Consiglio distrettuale
@@ -927,64 +983,70 @@ in ragione di un delegato ogni 300 abitanti.
 4 Ogni Comune ha un delegato, indipendentemente dal numero dei suoi abitanti.
 5 Il Consiglio distrettuale è presieduto dal prefetto del Distretto o dal suo vice.
 
+30
+
+Accettato nella votazione popolare del 25 set. 2017, in vigore dal 1° feb. 2018. Garanzia
+dell’AF del 5 dic. 2017 (FF 2018 35 art. 3, 2017 4997).
+
+17
+
+131.232
+
+Garanzia e pubblicazione delle Costituzioni cantonali
+
 Art. 67
-1 Il Consiglio distrettuale liquida i conti del Distretto e, fatto salvo il ricorso al Con-
+1 Il Consiglio distrettuale liquida i conti del Distretto e, fatto salvo il ricorso al
 
-siglio di Stato, ripartisce tra i Comuni gli oneri che gravano sul Distretto.
-2 Esso prende atto annualmente del rendiconto dell’amministrazione finanziaria dello
+Consiglio di Stato, ripartisce tra i Comuni gli oneri che gravano sul Distretto.
+2 Esso prende atto annualmente del rendiconto dell’amministrazione finanziaria del-
 
-Stato.
+lo Stato.
 3 Rappresenta il Distretto e provvede specialmente allo sviluppo economico e allo
 
 smercio dei prodotti agricoli locali.
 Art. 68
 La legge determina l’organizzazione e le altre attribuzioni del Consiglio distrettuale.
 
-Capitolo II: Ordinamento comunale
-A. Disposizioni generali29
-Art. 6930
+Capitolo II:31 Ordinamento comunale
+A. Disposizioni generali
+Art. 69
 I Comuni sono autonomi nei limiti fissati dalla Costituzione e dalle leggi. Sono competenti a svolgere i compiti locali e quelli che sono in grado di assumere da soli o associandosi con altri Comuni.
-Art. 7031
+Art. 70
 1 I Comuni fruiscono della loro autonomia nel rispetto del bene comune e dell’in-
 
 teresse degli altri enti di diritto pubblico.
-29
-30
-31
-
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-
-17
-
-131.232
-
-Costituzioni cantonali
-
 2 Essi adempiono i propri compiti e quelli assegnati loro dalla legge.
 3 Utilizzano giudiziosamente e amministrano con cura il patrimonio comunale.
 
-Art. 7132
-1 I Comuni possono associarsi per adempiere assieme certi compiti di pubblica utilità
+Art. 71
+1 I Comuni possono associarsi per adempiere assieme certi compiti di pubblica
 
-e possono costituire a tal fine associazioni di diritto pubblico provviste di personalità
-giuridica o collaborare in qualsiasi altro modo. La legge stabilisce i principi della
-collaborazione, della costituzione e del funzionamento delle associazioni intercomunali.
+utilità e possono costituire a tal fine associazioni di diritto pubblico provviste di
+personalità giuridica o collaborare in qualsiasi altro modo. La legge stabilisce i principi della collaborazione, della costituzione e del funzionamento delle associazioni
+intercomunali.
 2 Alle condizioni precisate dalla legge, il Consiglio di Stato può obbligare i Comuni
 
 a collaborare o ad associarsi.
-Art. 7233
+
+31
+
+18
+
+Accettato nella votazione popolare del 28 set. 1975, in vigore il 1° feb. 1981. Garanzia
+dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
+
+Cantone del Vallese. Costituzione
+
+131.232
+
+Art. 72
 1 In ogni Comune vi sono:
 
-1.
+a.
 
 un’Assemblea, composta dei cittadini aventi diritto di voto nel Comune;
 
-2.
+b.
 
 un Esecutivo, eletto dall’Assemblea.
 
@@ -993,153 +1055,126 @@ un Esecutivo, eletto dall’Assemblea.
 te.
 3 Per il resto, la legge fissa i principi dell’organizzazione dei Comuni.
 
-Art. 7334
-1 Nei Comuni con più di 700 abitanti, l’Assemblea può eleggere un Consiglio comu-
+Art. 73
+1 Nei Comuni con più di 700 abitanti, l’Assemblea può eleggere un Consiglio co-
 
-nale. La legge ne determina l’organizzazione e le competenze.
+munale. La legge ne determina l’organizzazione e le competenze.
 2 I cittadini hanno un diritto di referendum facoltativo contro le decisioni prese dal
 
 Consiglio comunale in luogo dell’Assemblea. La legge disciplina l’esercizio di questo diritto.
 3 Le presenti disposizioni non sono applicabili al Comune patriziale.
 
-Art. 7435
+Art. 74
 1 I Comuni hanno facoltà di introdurre il diritto d’iniziativa. Nei Comuni che preve-
 
 dono questo diritto, i cittadini possono indirizzare all’Esecutivo iniziative generiche
 vertenti sull’emanazione o sulla modifica di regolamenti di competenza dell’Assemblea.
-32
-33
-34
-35
-
-18
-
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-
-131.232
-
-Vallese
-
 2 La legge disciplina le modalità d’introduzione e di esercizio di tale diritto.
 
-Art. 7536
+Art. 75
 1 I Comuni sottostanno alla vigilanza del Consiglio di Stato, nei limiti fissati dal-
 
 l’articolo 69. La legge determina la natura di tale vigilanza, segnatamente in materia
 di gestione. Per quanto la Costituzione e le leggi non prevedano espressamente il
 contrario, il potere d’esame del Consiglio di Stato si restringe alla legalità.
-2 I regolamenti elaborati dai Comuni devono essere omologati dal Consiglio di Stato.
+2 I regolamenti elaborati dai Comuni devono essere omologati dal Consiglio di
+
+Stato.
 3 La legge può prevedere che importanti progetti dei Comuni siano sottoposti per
 
-omologazione o approvazione al Consiglio di Stato.37
+omologazione o approvazione al Consiglio di Stato.32
 4 La legge determina le modalità dell’omologazione.
 
-Art. 7638
+Art. 76
 Sono considerati Comuni:
-1.
+a.
+32
 
 i Comuni politici;
-
-2.
-
-i Comuni patriziali;
-
-3.
-
-...39
-
-B. Comuni politici40
-Art. 7741
-1 Il Comune politico è composto delle persone che risiedono sul territorio comunale.
-2 Fatto salvo l’articolo 26, il territorio dei Comuni politici è garantito.
-
-Art. 7842
-1 L’Assemblea comunale è composta dei cittadini aventi diritto di voto nel Comune.
-36
-37
-38
-39
-40
-41
-42
-
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-Accettato nella votazione popolare del 26 set. 2004. Garanzia dell’AF del 6 ott. 2005
-(FF 2005 5337 art. 1 n. 6 2579).
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-Abrogato nella votazione popolare del 10 giu. 1990. Garanzia dell’AF del 3 ott. 1991
-(FF 1991 IV 186 art. 1 n. 7 II 1333).
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
+Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° feb. 2006. Garanzia
+dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 6 2579).
 
 19
 
 131.232
+b.
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
+i Comuni patriziali;
+
+c.33 …
+
+B. Comuni politici
+Art. 77
+1 Il Comune politico è composto delle persone che risiedono sul territorio comunale.
+2 Fatto salvo l’articolo 26, il territorio dei Comuni politici è garantito.
+
+Art. 78
+1 L’Assemblea comunale è composta dei cittadini aventi diritto di voto nel Comune.
 2 Essa elegge il Municipio, composto di tre a quindici membri, il sindaco e il vice-
 
 sindaco, nonché, se del caso, il Consiglio comunale.
-3 Nei Comuni in cui non vi è un Consiglio comunale, l’Assemblea comunale delibera
+3 Nei Comuni in cui non vi è un Consiglio comunale, l’Assemblea comunale delibe-
 
-segnatamente in materia di:
-1.
+ra segnatamente in materia di:
+a.
 
 regolamenti comunali, salve le eccezioni previste dalla legge;
 
-2.
+b.
 
 progetti importanti di vendita, concessione di diritti reali limitati, permuta,
 locazione, alienazione di capitali, concessione e emissione di prestiti, fideiussioni, rilascio e trasferimento di concessioni idriche;
 
-3.
+c.
 
 nuove spese non vincolate il cui importo sia stabilito dalla legge;
 
-4.
+d.
 
-bilancio di previsione e conti.43
+bilancio di previsione e conti.34
 
-4 Negli altri Comuni, il Consiglio comunale sostituisce l’Assemblea comunale, di cui
-ha almeno le stesse competenze, salvo in materia elettorale.
+4 Negli altri Comuni, il Consiglio comunale sostituisce l’Assemblea comunale, di
+
+cui ha almeno le stesse competenze, salvo in materia elettorale.
 5 Nei due casi, la legge determina le altre competenze e disciplina l’esercizio di que-
 
 sti diritti.
-Art. 7944
+Art. 79
 1 Il Municipio ha le seguenti attribuzioni:
 
-1.
+33
+34
+
+20
+
+a.
 
 provvede all’amministrazione comunale;
 
-2.
+b.
 
 elabora e applica i regolamenti comunali;
 
-3.
+c.
 
 fa eseguire la legislazione cantonale;
 
-4.
+d.
 
 nomina i dipendenti comunali;
 
-5.45 elabora il progetto di bilancio di previsione.
-6.
+Abrogato nella votazione popolare del 10 giu. 1990, con effetto dal 1° ago. 1993. Garanzia dell’AF del 3 ott. 1991 (FF 1991 IV 186 art. 1 n. 7 II 1333).
+Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° feb. 2006. Garanzia
+dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 6 2579).
+
+Cantone del Vallese. Costituzione
+
+131.232
+
+e.35 elabora il progetto di bilancio di previsione.
+f.
 
 allestisce i conti.
 
@@ -1147,78 +1182,47 @@ allestisce i conti.
 
 funzioni.
 
-43
-44
-45
-
-20
-
-Accettato nella votazione popolare del 26 set. 2004. Garanzia dell’AF del 6 ott. 2005
-(FF 2005 5337 art. 1 n. 6 2579).
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-Accettato nella votazione popolare del 26 set. 2004. Garanzia dell’AF del 6 ott. 2005
-(FF 2005 5337 art. 1 n. 6 2579).
-
-Vallese
-
-131.232
-
-C. Comuni patriziali46
-Art. 8047
+C. Comuni patriziali
+Art. 80
 Il Comune patriziale è un ente di diritto pubblico incaricato di svolgere i compiti
 d’interesse pubblico attribuitigli dalla legge.
-Art. 8148
+Art. 81
 1 L’Assemblea patriziale è composta dei patrizi domiciliati sul territorio del Comune
+
 patriziale. La legge può estendere l’esercizio di certi diritti ai patrizi domiciliati nel
 Cantone.
-2 Sul piano patriziale, l’Assemblea patriziale ha le stesse competenze dell’Assemblea
+2 Sul piano patriziale, l’Assemblea patriziale ha le stesse competenze dell’Assem-
 
-comunale. Decide inoltre dell’ammissione di nuovi patrizi.
-Art. 8249
+blea comunale. Decide inoltre dell’ammissione di nuovi patrizi.
+Art. 82
 1 L’Assemblea patriziale ha il diritto di chiedere l’istituzione di un Consiglio pa-
 
 triziale separato. La domanda dev’essere presentata alla fine di un periodo amministrativo, secondo le prescrizioni della legge.
 2 Il Consiglio patriziale si compone di tre membri al minimo e di nove al massimo.
 
-D. ...
-Art. 8350
+D. …
+Art. 8336
 
-Titolo settimo:
-Modo di elezione, condizioni di eleggibilità, durata delle funzioni
-pubbliche
-Art. 8451
-1 Il Gran Consiglio si compone di 130 deputati e di altrettanti supplenti ripartiti fra i
+35
+36
 
-Distretti ed eletti direttamente dal Popolo.
-46
-47
-48
-49
-50
-51
-
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-Accettato nella votazione popolare del 28 set. 1975 ed entrato in vigore il 1° feb. 1981.
-Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-Abrogato nella votazione popolare del 10 giu. 1990. Garanzia dell’AF del 3 ott. 1991
-(FF 1991 IV 186 art. 1 n. 7 II 1333).
-Accettato nella votazione popolare del 9 giu. 1985, in vigore dal 1° gen. 1987.
-Garanzia dell’AF del 21 mar. 1986 (FF 1986 I 747 art. 1 n. 5 109).
+Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° feb. 2006. Garanzia
+dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 6 2579).
+Abrogato nella votazione popolare del 10 giu. 1990, con effetto dal 1° ago. 1993. Garanzia dell’AF del 3 ott. 1991 (FF 1991 IV 186 art. 1 n. 7 II 1333).
 
 21
 
 131.232
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
+Titolo settimo:
+Modo di elezione, condizioni di eleggibilità, durata delle funzioni
+pubbliche
+Art. 8437
+1 Il Gran Consiglio si compone di 130 deputati e di altrettanti supplenti ripartiti fra i
+Distretti ed eletti direttamente dal Popolo.
 2 Il Distretto di Rarogne, composto di due Semidistretti dotati ciascuno di propri
-
 organi e competenze, forma due circondari elettorali.
 3 Il modo di ripartizione dei seggi fra i Distretti e i Semidistretti è il seguente:
 
@@ -1232,8 +1236,8 @@ dopo questa ripartizione i seggi non sono ancora tutti assegnati, i seggi rimane
 di seggi attribuiti a ogni Distretto e Semidistretto.
 5 La votazione popolare si svolge nei Comuni.
 6 L’elezione avviene per Distretto e Semidistretto, secondo il sistema proporzionale.
-
 Il modo di applicazione di questo principio è determinato dalla legge.
+
 Art. 85
 1 Il Gran Consiglio, il Consiglio di Stato, i funzionari dell’ordine giudiziario, i Mu-
 
@@ -1241,42 +1245,42 @@ nicipi e i Consigli patriziali sono nominati per un quadriennio.
 2 Il presidente e il vicepresidente del Consiglio di Stato sono eletti d’anno in anno. Il
 
 presidente uscente non è immediatamente rieleggibile.
-Art. 85bis 52
+Art. 85a 38
 1 I deputati al Consiglio degli Stati sono eletti direttamente dal Popolo in occasione
 
 delle elezioni per il rinnovo ordinario del Consiglio nazionale. L’elezione si svolge
-secondo il sistema maggioritario nell’intero Cantone, unico circondario elettorale.53
+secondo il sistema maggioritario nell’intero Cantone, unico circondario elettorale.39
 2 L’elezione dei deputati al Consiglio degli Stati si svolge a scrutinio di lista. Se non
 
 danno un esito definitivo il giorno fissato per le elezioni, le operazioni di voto sono
-riprese la seconda domenica successiva. In tal caso, il risultato del primo turno e
-l’avviso del secondo sono pubblicati immediatamente.54
-3 Si procede al secondo turno se al primo turno non è stata conseguita la maggioranza assoluta dei suffragi per tutti i seggi da assegnare. Al secondo turno risultano eletti
-i candidati che raccolgono il maggior numero di suffragi, anche se non ottengono la
-maggioranza assoluta. Tuttavia, se, al secondo turno, il numero di seggi da assegnare
-corrisponde a quello dei candidati proposti, questi sono proclamati eletti senza scru-
 
-52
-53
+37
+38
 
-54
+39
 
 22
 
-Accettato nella votazione popolare del 26 dic. 1920 (T. XXVII 119; BO 1921 10).
-Garanzia dell’AF del 17 feb. 1921 (RO 37 142; FF 1921 I 143 ediz. franc.).
-Accettato nella votazione popolare dell’11 mar. 1934 ed entrato in vigore il 6 lug. 1934
-(T. XXXIV 76). Garanzia dell’AF del 22 giu. 1934 (RO 50 508; FF 1934 I 977 ediz.
+Accettato nella votazione popolare del 9 giu. 1985, in vigore dal 1° gen. 1987.
+Garanzia dell’AF del 21 mar. 1986 (FF 1986 I 747 art. 1 n. 5 109).
+Accettato nella votazione popolare del 26 dic. 1920, in vigore il 7 gen. 1921 (T. XXVII
+119; BO 1921 10). Garanzia dell’AF del 17 feb. 1921 (RO 37 142; FF 1921 I 143 ediz.
 franc.).
-Accettato nella votazione popolare del 21 gen. 1996. Garanzia dell’AF del 5 giu. 1997
-(FF 1997 III 811 art. 1 n. 5 I 1268).
+Accettato nella votazione popolare dell’11 mar. 1934, in vigore il 6 lug. 1934 (T. XXXIV
+76). Garanzia dell’AF del 22 giu. 1934 (RO 50 508; FF 1934 I 977 ediz. franc.).
 
-Vallese
+Cantone del Vallese. Costituzione
 
 131.232
 
-tinio. L’elezione tacita si applica anche al primo turno delle elezioni suppletive
-qualora vi sia un solo candidato e un solo seggio da assegnare.55
+riprese la seconda domenica successiva. In tal caso, il risultato del primo turno e
+l’avviso del secondo sono pubblicati immediatamente.40
+3 Si procede al secondo turno se al primo turno non è stata conseguita la maggioran-
+
+za assoluta dei suffragi per tutti i seggi da assegnare. Al secondo turno risultano
+eletti i candidati che raccolgono il maggior numero di suffragi, anche se non ottengono la maggioranza assoluta. Tuttavia, se, al secondo turno, il numero di seggi da
+assegnare corrisponde a quello dei candidati proposti, questi sono proclamati eletti
+senza scrutinio. L’elezione tacita si applica anche al primo turno delle elezioni suppletive qualora vi sia un solo candidato e un solo seggio da assegnare.41
 4 Se il numero dei candidati che hanno ottenuto la maggioranza assoluta supera quel-
 
 lo dei seggi da assegnare, risultano eletti i candidati che hanno ottenuto il maggior
@@ -1289,7 +1293,7 @@ Art. 86
 nica di marzo per ogni nuova legislatura.
 2 Il neoeletto Gran Consiglio entra in funzione all’apertura della sessione costitutiva.
 
-Art. 8756
+Art. 8742
 1 I membri del Consiglio comunale sono eletti dal corpo elettorale secondo il sistema
 
 proporzionale.
@@ -1297,170 +1301,165 @@ proporzionale.
 
 secondo il sistema proporzionale. Nei Comuni patriziali e nei Comuni politici in cui
 il numero dei residenti è inferiore a quello stabilito dalla legge, il corpo elettorale
-può, a maggioranza dei suoi membri, decidere un cambiamento del sistema elettorale
-alle condizioni stabilite dalla legge. Il sistema maggioritario è mantenuto nei Comuni
-patriziali e nei Comuni politici in cui esso vigeva all’entrata in vigore della presente
-riforma.
+può, a maggioranza dei suoi membri, decidere un cambiamento del sistema elettorale alle condizioni stabilite dalla legge. Il sistema maggioritario è mantenuto nei Comuni patriziali e nei Comuni politici in cui esso vigeva all’entrata in vigore della
+presente riforma.
 3 Il sindaco o presidente, il vicesindaco o vicepresidente, il giudice e il giudice so-
 
 stituto sono eletti dal corpo elettorale secondo il sistema maggioritario.
 4 La legge stabilisce le modalità di elezione e la data della votazione.
 
-Art. 8857
+Art. 8843
 1 I cittadini esercitano i diritti politici dall’età di 18 anni compiuti.
-2 Qualsiasi avente diritto di voto è eleggibile alle funzioni pubbliche.
+40
+41
+42
+43
 
-55
-56
-57
-
-Accettato nella votazione popolare del 21 gen. 1996. Garanzia dell’AF del 5 giu. 1997
-(FF 1997 III 811 art. 1 n. 5 I 1268).
-Accettato nella votazione popolare del 21 ott. 2007. Garanzia dell’AF del 12 giu. 2008
-(FF 2008 5085 art. 1 n. 3 1187).
-Accettato nella votazione popolare del 2 giu. 1991 ed entrato in vigore il 16 ago. 1991.
-Garanzia dell’AF del 3 ott. 1991 (FF 1991 IV 187 art. 1 n. 5, III 878).
+Accettato nella votazione popolare del 21 gen. 1996, in vigore dal 1° feb. 1997. Garanzia
+dell’AF del 5 giu. 1997 (FF 1997 III 811 art. 1 n. 5 I 1268).
+Accettato nella votazione popolare del 21 gen. 1996, in vigore dal 1° feb. 1997. Garanzia
+dell’AF del 5 giu. 1997 (FF 1997 III 811 art. 1 n. 5 I 1268).
+Accettato nella votazione popolare del 21 ott. 2007, in vigore dal 1° apr. 2008. Garanzia
+dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 3 1187).
+Accettato nella votazione popolare del 2 giu. 1991, in vigore il 16 ago. 1991. Garanzia
+dell’AF del 3 ott. 1991 (FF 1991 IV 187 art. 1 n. 5, III 878).
 
 23
 
 131.232
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
-Funzioni
-Art. 8958
-1 ...59
+2 Qualsiasi avente diritto di voto è eleggibile alle funzioni pubbliche.
+
+Art. 8944
+1 …45
 2 Il cittadino può votare in un solo Comune politico e patriziale.
 
-Art. 9060 61
+Art. 9046
 1 La legge disciplina le incompatibilità.
 2 Essa provvede segnatamente ad evitare che:
 
-1.
+a.
 
 un cittadino occupi simultaneamente funzioni che dipendano da più poteri
 pubblici;
 
-2.
+b.
 
 la stessa persona appartenga a due organi di cui uno sia subordinato all’altro;
 
-3.
+c.
 
 membri della stessa famiglia facciano parte di una stessa autorità;
 
-4.
+d.
 
 il cittadino investito di una funzione pubblica eserciti altre attività che pregiudicherebbero l’adempimento della stessa.
 
-3 Salvo eccezione prevista dalla legge, le incompatibilità sono applicabili ai supplenti
+3 Salvo eccezione prevista dalla legge, le incompatibilità sono applicabili ai supplen-
 
-e ai sostituti.
+ti e ai sostituti.
 4 La legge può prevedere altre eccezioni, segnatamente per l’ambito comunale.
 5 Non più di un membro del Consiglio di Stato può essere deputato alle Camere
 
 federali.
-Art. 9162
+Art. 9147
 Art. 92
 I casi di esclusione dal diritto di voto e dal diritto di eleggibilità sono determinati
 dalla legislazione federale e cantonale.
-Art. 93–9963
+Art. 93 a 9948
 
-58
-59
-60
-61
-62
-63
+44
+45
+46
+47
+48
 
 24
 
-Accettato nella votazione popolare del 10 giu. 1990 ed entrato in vigore il 1° ago. 1993.
-Garanzia dell’AF del 3 ott. 1991 (FF 1991 IV 186 art. 1 n. 7 II 1333).
-Abrogato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
-Abrogato nella votazione popolare del 26 dic. 1920 (T.XXVII 119; BO 1921 10).
-Garanzia dell’AF del 17 feb. 1921 (RO 37 142; FF 1921 I 143 ediz. franc.).
-Accettato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
-Abrogato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
-Abrogati nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
+Accettato nella votazione popolare del 10 giu. 1990, in vigore il 1° ago. 1993. Garanzia
+dell’AF del 3 ott. 1991 (FF 1991 IV 186 art. 1 n. 7 II 1333).
+Abrogato nella votazione popolare del 24 ott. 1993, con effetto dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+Abrogato nella votazione popolare del 24 ott. 1993, con effetto dal 1° giu. 1994.
+Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+Abrogati nella votazione popolare del 24 ott. 1993, con effetto dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+
+Cantone del Vallese. Costituzione
 
 131.232
 
-Vallese
-
-Titolo ottavo: Revisione della Costituzione64
-Art. 10065
+Titolo ottavo: Revisione della Costituzione49
+Art. 10050
 1 6000 cittadini attivi possono chiedere la revisione totale della Costituzione.
 2 Ogni iniziativa popolare dev’essere sottoposta al voto del Popolo nei tre anni dopo
 
 il deposito. Questo termine può essere prorogato di un anno al massimo per decisione del Gran Consiglio.
-1 Il Gran Consiglio costata la nullità dell’iniziativa che:
+3 Il Gran Consiglio costata la nullità dell’iniziativa che:
 
-1.
+a.
 
 sia contraria al diritto federale;
 
-2.
+b.
 
 concerna più materie;
 
-3.
+c.
 
 non rispetti l’unità della forma;
 
-4.
+d.
 
 nono rientri nell’ambito della Costituzione;
 
-5.
+e.
 
 sia inattuabile.
 
-Art. 10166
+Art. 10151
 1 L’iniziativa generica è sottoposta al voto del Popolo, con il preavviso del Gran
 
 Consiglio.
 2 Se il Popolo la respinge, essa è tolta dal ruolo.
 3 Se il Popolo l’accetta, il Gran Consiglio è tenuto a darle seguito senza indugio.
 4 Redigendo le disposizioni chieste dall’iniziativa generica, il Gran Consiglio è tenuto a rispettare le intenzioni degli autori.
-5 Il Popolo decide simultaneamente se, in caso di voto affermativo, la revisione totale
-debba essere elaborata dal Gran Consiglio o da una Costituente.
+5 Il Popolo decide simultaneamente se, in caso di voto affermativo, la revisione totale debba essere elaborata dal Gran Consiglio o da una Costituente.
 
-Art. 10267
+Art. 10252
 1 La revisione parziale della Costituzione può essere chiesta mediante un’iniziativa
 
 popolare presentata sotto forma di progetto elaborato.
-2 Il Gran Consiglio può raccomandarne il rifiuto o l’accettazione o anche contrappor-
+2 Il Gran Consiglio può raccomandarne il rifiuto o l’accettazione o anche contrap-
 
-le un controprogetto.
-3 Se elabora un controprogetto, il
+porle un controprogetto.
+3 Se elabora un controprogetto, il Gran Consiglio delibera nel corso di due sessioni
 
-Gran Consiglio delibera nel corso di due sessioni
 ordinarie. Può altresì decidere une lettura supplementare.
 
-64
-65
-66
-67
+49
+50
+51
+52
 
-Accettato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
-Accettato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
-Accettato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
-Accettato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
+Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
 
 25
 
 131.232
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 4 Se il Gran Consiglio adotta un controprogetto, i cittadini sono invitati a rispondere,
 
@@ -1486,7 +1485,7 @@ glio, essa è discussa nel corso di due sessioni ordinarie.
 3 Le elezioni alla Costituente avvengono sulla stessa base di quelle al Gran Consi-
 
 glio. Nessuna delle incompatibilità previste per quest’ultime è però loro applicabile.
-Art. 10468
+Art. 10453
 1 Il Gran Consiglio può procedere anche di moto proprio a una revisione della Costi-
 
 tuzione.
@@ -1508,30 +1507,29 @@ Art. 107
 domanda di revisione formulata mediante un’iniziativa popolare
 dev’essere indirizzata al Gran Consiglio.
 
-2 Le firme a sostegno della domanda sono raccolte per Comune e il diritto di voto dei
+2 Le firme a sostegno della domanda sono raccolte per Comune e il diritto di voto
+dei firmatari dev’essere attestato dal sindaco. Questi deve anche sincerarsi dell’autenticità delle firme che gli sembrano sospette.
 
-firmatari dev’essere attestato dal sindaco. Questi deve anche sincerarsi dell’autenticità delle firme che gli sembrano sospette.
-
-68
+53
 
 26
 
-Accettato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
+Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
 
-Vallese
+Cantone del Vallese. Costituzione
 
 131.232
 
-Titolo nono69:
+Titolo nono:54
 Disposizioni transitorie (diritti popolari e poteri pubblici,
 incompatibilità)
 Art. 108
-1 Gli atti adottati dal Gran Consiglio prima che siano messe in vigore le nuove dispo-
+1 Gli atti adottati dal Gran Consiglio prima che siano messe in vigore le nuove
 
-sizioni costituzionali sottostanno a referendum obbligatorio, conformemente al vecchio articolo 30 della Costituzione cantonale.
+disposizioni costituzionali sottostanno a referendum obbligatorio, conformemente al
+vecchio articolo 30 della Costituzione cantonale.
 2 Alle iniziative popolari depositate alla Cancelleria dello Stato prima di questa data
-
 si applicano i vecchi articoli 31–35 o 101–107 della Costituzione cantonale.
 3 Il Gran Consiglio è abilitato a modificare l’ordine e la numerazione dei vecchi ar-
 
@@ -1541,38 +1539,40 @@ I vecchi articoli 49, 50, 55, 56 e 57, 60 capoversi 2 e 3, 89 capoverso 1, 91 e 
 rimangono in vigore sino all’emanazione della legge prevista dal nuovo articolo 90
 capoverso 1. Tuttavia, sino a tale momento, il Gran Consiglio è, per quanto opportuno, abilitato a modificare l’ordine e la numerazione di tali articoli.
 
-69
+54
 
-Accettato nella votazione popolare del 24 ott. 1993. Garanzia dell’AF del 12 giu. 1995
-(FF 1995 III 537 art. 1 n. 5 I 804).
+Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
 
 27
 
 131.232
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Indice delle materie
 I numeri indicano gli articoli e parti d’articolo della Costituzione
+
 Amministrazione
 – annuale rendiconto dell’ 67
 – coordinazione dell’attività dell’ 55
 – del Comune 79
 – direzione dell’ 55
 – diritto di referendum 31
-– parità di trattamento tra le due lingue 12
+– parità di trattamento tra le due lingue
+12
 – pianificazione dell’attività dell’ 55
-– rapporto sui settori dell’amministrazione
-giudiziaria 61
+– rapporto sui settori dell’amministrazione giudiziaria 61
 – rendiconto di atto della 40
 – richiesta di referendum 31
 Arresto
 – base legale per 4
-– flagrante reato dei deputati Gran Consiglio
-50
+– flagrante reato dei deputati Gran
+Consiglio 50
 – indennizzo per arresto illegale 4
 Associazione(i)
-– intercomunali di diritto pubblico 21, 71
+– intercomunali di diritto pubblico 21,
+71
 – libertà di 10
 Autorità
 – alta vigilanza del Gran Consiglio sulle
@@ -1582,10 +1582,11 @@ autorità giudiziarie 40
 – destituzione di
 – funzionario 22
 – impiegato pubblico 22
+– di vigilanza sul potere giudiziario 65a
 – incompatibilità 90
 – luogo di riunione delle 27
-– rapporti del Gran Consiglio con le autorità
-giudiziarie 43
+– rapporti del Gran Consiglio con le
+autorità giudiziarie 43
 – revoca di
 – funzionario 22
 – impiegato pubblico 22
@@ -1593,23 +1594,22 @@ giudiziarie 43
 Bilancio
 – delibera
 – sul bilancio di previsione 41
-– nei Comuni, in materia di bilancio di
-previsione 78
+– nei Comuni, in materia di bilancio
+di previsione 78
 – di previsione 25
 – disavanzo di 25
-– elaborazione, nei Comuni, del progetto di
-79
+– elaborazione, nei Comuni, del progetto di 79
 – progetto di bilancio di previsione 54
-Cantone
-– acquisto della cittadinanza in altri Comuni
-politici 29
-– capitale del 27
-– consiglieri di Stato 52
 
 28
 
-– elezione dei deputati al Consiglio degli
-Stati 85bis
+Cantone
+– acquisto della cittadinanza in altri
+Comuni politici 29
+– capitale del 27
+– consiglieri di Stato 52
+– elezione dei deputati al Consiglio
+degli Stati 85a
 – forze
 – di polizia del 56
 – militari del 56
@@ -1619,14 +1619,13 @@ Svizzera del 1
 – istituti cantonali 27
 – ordine pubblico 56
 – patrizi domiciliati nel Cantone 81
-– promozione di tutti i settori dell’economia
-pubblica che interessino il 15
+– promozione di tutti i settori dell’economia pubblica che interessino il 15
 – società in cui il Cantone detiene una
 partecipazione preponderante 40
 – status politico dei cittadini del 28ss
 – suddivisione in Distretti del 25ss
-– sussidi alle Chiese riconosciute quali enti di
-diritto pubblico 2
+– sussidi alle Chiese riconosciute quali
+enti di diritto pubblico 2
 – sviluppo armonioso del 25
 – Tribunale cantonale 62
 – vallesani 28
@@ -1637,40 +1636,39 @@ Chiesa(e)
 – statuto di persona giuridica di diritto
 pubblico 2
 Cittadinanza
-– acquisto della cittadinanza in altri Comuni
-politici 29
+– acquisto della cittadinanza in altri
+Comuni politici 29
 Commissione(i)
 – commissioni del Gran Consiglio
 – non permanenti 46
 – permanenti 46
 – diritti dei deputati 50
-– partecipazione dei membri del Consiglio di
-Stato alle 43
+– partecipazione dei membri del Consiglio di Stato alle 43
 Compiti
 – adempimento comunale dei 70
 – affidamento di compiti dello Stato 40
-– associazioni comunali per adempimento di
-71
-– competenza comunale a svolgere compiti
-locali 69
+– associazioni comunali per adempimento di 71
+– competenza comunale a svolgere
+compiti locali 69
 – Comune patriziale 80
 – statali 33
+
+Cantone del Vallese. Costituzione
+
 Comune(i)
-– acquisto della cittadinanza in altri Comuni
-29
+– acquisto della cittadinanza in altri
+Comuni 29
 – amministrazione comunale 79
 – Assemblea 72
 – associazione di 71
-
-Vallese
-
 – associazione obbligatoria dei 71
 – associazioni intercomunali
 – collaborazione delle 71
 – costituzione delle 71
 – funzionamento delle 71
-– attestazione delle firme a sostegno della
-domanda della revisione della Costituzione 107
+– attestazione delle firme a sostegno
+della domanda della revisione della
+Costituzione 107
 – autonomia dei 69, 70
 – collaborazione obbligatoria dei 71
 – Comune patriziale 73
@@ -1679,7 +1677,8 @@ domanda della revisione della Costituzione 107
 – distretti 26
 – elezione dei
 – dipendenti comunali 79
-– membri del Consiglio comunale 87
+– membri del Consiglio comunale
+87
 – esecutivo del 72
 – formazione dei circoli 63
 – giudice 62
@@ -1687,24 +1686,25 @@ domanda della revisione della Costituzione 107
 – giudici
 – comunali 63
 – di circolo 63
-– il cittadino può votare in un solo Comune
+– il cittadino può votare in un solo
+Comune
 – patriziale 89
 – politico 89
 – importanti progetti dei 75
 – imposte dei 24
 – incompatibilità 89
 – modifica del perimetro dei 26
-– omologazione dei regolamenti elaborati dai
-75
+– omologazione dei regolamenti elaborati dai 75
 – ordinamento dei 69ss
 – organizzazione dei 72
 – regolamenti comunali 79
-– responsabilità verso i terzi degli atti dei
-loro agenti 21
+– responsabilità verso i terzi degli atti
+dei loro agenti 21
 – sede di istituto cantonale 27
 – sono
 – patriziali 76, 80ss
-– composizione dell’Assemblea patriziale 81
+– composizione dell’Assemblea
+patriziale 81
 – politici 76, 77ss
 – Assemblea comunale 78
 – Consiglio comunale 78
@@ -1713,46 +1713,53 @@ loro agenti 21
 – spese di culto delle Chiese locali 2
 – utilizzo del patrimonio del 70
 – vallesani 28
+
+131.232
 – vigilanza del Consiglio di Stato sui 75
 Comunità religiose
 – amministrazione 2
-– definizione indipendente della dottrina 2
-– organizzazione 2
-– organizzazione indipendente del loro culto
+– definizione indipendente della dottrina
 2
+– organizzazione 2
+– organizzazione indipendente del loro
+culto 2
 – statuto 2
-
-131.232
-
 Confederazione
 – incorporazione del Cantone nella 1
-– procedure di consultazione della Confederazione in materia d’impianti nucleari 38
+– procedure di consultazione della
+Confederazione in materia d’impianti
+nucleari 38
 Consiglio degli Stati
-– elezioni dei deputati al 85bis
+– elezioni dei deputati al 85a
+Consiglio della magistratura
+– elezioni del 65a
+– nomina del membri del 65a
 Consiglio di Stato
 – alta vigilanza del Gran Consiglio sulla
 gestione del 40
-– associazione obbligatoria di Comuni 71
-– collaborazione obbligatoria di Comuni 71
+– associazione obbligatoria di Comuni
+71
+– collaborazione obbligatoria di Comuni
+71
 – competenze amministrative 55
 – conclusione di
-– convenzioni di diritto pubblico 55
+– convenzioni di diritto pubblico
+55
 – trattati 55
 – internazionali 55
 – intercantonali 55
 – nomina il personale dello Stato 55
 – rappresentanza lo Stato 55
-– risposta alle procedure di consultazione
-in cui é interpellato il Cantone 55
+– risposta alle procedure di consultazione in cui é interpellato il Cantone 55
 – vigilanza
 – sugli enti di diritto pubblico 55
 – istituti di diritto pubblico 55
 – convenzioni 38
-– elezioni dei membri del Consiglio di Stato
-52
-– membro del Consiglio di Stato deputato
-alle Camere federali 90
-– messa mette in vigore di norme di diritto 58
+– elezioni dei membri del Consiglio di
+Stato 52
+– membro del Consiglio di Stato deputato alle Camere federali 90
+– messa mette in vigore di norme di
+diritto 58
 – ordine pubblico 56
 – organizzazione del 53
 – potere
@@ -1763,31 +1770,35 @@ alle Camere federali 90
 – rapporti
 – del Gran Consiglio con il 43
 – con il Gran Consiglio 54
+
+29
+
+131.232
+
+Garanzia e pubblicazione delle Costituzioni cantonali
+
 – rapporto su tutti i settori dell’amministrazione giudiziaria 61
 – regolamenti elaborati dai Comuni da
 omologarsi da parte del 75
 – regolamento d’applicazione di
 – decreti cantonali 57
 – leggi cantonali 57
-– riunione in sessioni straordinarie del Gran
-Consiglio 44
+– riunione in sessioni straordinarie del
+Gran Consiglio 44
 – sede del 27
 – seggi divenuti vacanti in 52
-– stabilimento del numero di seggi attribuiti a
-ogni
+– stabilimento del numero di seggi
+attribuiti a ogni
 – Distretto 84
 – Semidistretto 84
 – termine di legislatura del 85
 – trattati
 – internazionali 38
-
-29
-
-131.232
 – intercantonali 38
 – vigilanza sui Comuni da parte del 75
 Consiglio Nazionale
-– elezioni per il rinnovo ordinario del 85bis
+– elezioni per il rinnovo ordinario del
+85a
 Consorzi
 – agricoli 15
 Corpo elettorale
@@ -1807,29 +1818,31 @@ Costituente
 – Costituzione riveduta dalla 105
 – duplice lettura 103
 – elezioni alla 103
-– revisione della Costituzione elaborata da
-una 101
+– revisione della Costituzione elaborata
+da una 101
 Costituzione
-– cantonale 31, 33, 35, 37, 53, 69, 75, 100
+– cantonale 31, 33, 35, 37, 53, 69, 75,
+100
 – attribuzioni del Gran Consiglio 37
-– attuazione da parte del Gran Consiglio
-dell’iniziativa che rivesta la forma di
-proposta generica 35
+– attuazione da parte del Gran Consiglio dell’iniziativa che rivesta la
+forma di proposta generica 35
 – autonomia comunale 69
-– esercizio di competenza attribuite al
-Consiglio di Stato dalla 53
-– nullità delle domande di referendum per
-non adempimento delle condizioni poste dalla 31
-– nullità dell’iniziativa che non rispetta la
-Costituzione 33
+– esercizio di competenza attribuite
+al Consiglio di Stato dalla 53
+– nullità delle domande di referendum per non adempimento delle
+condizioni poste dalla 31
+
+30
+
+– nullità dell’iniziativa che non rispetta la Costituzione 33
 – revisione della Costituzione 100ss
-– vigilanza del Consiglio di Stato sui Comuni 75
+– vigilanza del Consiglio di Stato sui
+Comuni 75
 – disposizioni transitorie 108ss
 – federale 1, 38
 – Vallese quale Repubblica
 – democratica 1
-– esercizio, da parte del Gran Consiglio,
-dei diritti riservati ai Cantoni 38
+– esercizio, da parte del Gran Consiglio, dei diritti riservati ai Cantoni 38
 – sovrana 1
 – revisione della Costituzione 100ss
 Disposizioni transitorie 108ss
@@ -1837,25 +1850,25 @@ Durata
 – delle funzioni pubbliche 42
 – di validità illimitata 42
 – norme di diritto 42
-
-30
-
-Costituzioni cantonali
-
 Eleggibilità 84ss
 – alle funzioni pubbliche 88
 – esclusione dal diritto di eleggibilità 92
 – rieleggibilità del
-– presidente del Consiglio di Stato 52, 85
-– vicepresidente del Consiglio di Stato 85
+– presidente del Consiglio di Stato
+52, 85
+– vicepresidente del Consiglio di
+Stato 85
 Elezioni
-– competenze dei cittadini in materia di 30
-– dei deputati al Consiglio degli Stati 85bis
+– competenze dei cittadini in materia di
+30
+– dei deputati al Consiglio degli Stati
+85a
 – elezione
-– suppletiva 85bis
-– tacita 85bis
-–sistema maggioritario 85bis
-– dei membri del Consiglio comunale 87
+– suppletiva 85a
+– tacita 85a
+–sistema maggioritario 85a
+– dei membri del Consiglio comunale
+87
 – del Gran Consiglio 84, 86
 – del potere esecutivo 52
 – elezione
@@ -1864,14 +1877,19 @@ Elezioni
 – scrutinio di lista 52
 – sistema maggioritario 52
 – della Costituente 103
-– validità delle elezioni dei suoi membri del
-Gran Consiglio 39
+– validità delle elezioni dei suoi membri
+del Gran Consiglio 39
 Espropriazione
 – di terreni
 – comunali 6
 – patriziali 6
 – inviolabilità della proprietà 6
 – utilità pubblica 6
+
+131.232
+
+Cantone del Vallese. Costituzione
+
 Giudice(i)
 – in ogni
 – Comune 62
@@ -1889,9 +1907,11 @@ Gran Consiglio
 – attribuzioni del 37ss
 – altre garanzie 41
 – approvazione dei conti 41
-– autorizzazione delle concessioni 41
+– autorizzazione delle concessioni
+41
 – decisione sulle spese 41
-– delibera sul bilancio di previsione 41
+– delibera sul bilancio di previsione
+41
 – emanazione di norme di diritto 42
 – esercizio del diritto di grazia 41
 – esercizio del potere legislativo 37
@@ -1899,23 +1919,20 @@ Gran Consiglio
 – costituzionali 38
 – dei decreti 38
 – delle leggi 38
-
-Vallese
-
 – esercizio dell’alta vigilanza
-– sui rappresentanti dello Stato nelle
-società in cui il Cantone detenga una
-partecipazione preponderante 40
+– sui rappresentanti dello Stato
+nelle società in cui il Cantone detenga una partecipazione preponderante 40
 – sugli enti di diritto pubblico 40
-– sugli istituti autonomi di diritto pubblico 40
+– sugli istituti autonomi di diritto
+pubblico 40
 – sulle autorità giudiziarie 40
-– sulla gestione del Consiglio di Stato
-del Consiglio di Stato 40
-– pronuncia sulla validità delle elezioni
-dei suoi membri 39
+– sulla gestione del Consiglio di
+Stato del Consiglio di Stato 40
+– pronuncia sulla validità delle elezioni dei suoi membri 39
 – fideiussioni 41
 – operazioni immobiliari 41
-– partecipazione alla pianificazione 41
+– partecipazione alla pianificazione
+41
 – prestiti 41
 – stabilimento
 – delle retribuzioni dei
@@ -1928,8 +1945,23 @@ dei suoi membri 39
 – decisione 42
 – delega di emanazione di ordinanze 57
 – diritti dei deputati 50ss
-– arresto dei deputati durante la sessione
-50
+
+–
+–
+
+–
+–
+
+–
+
+–
+–
+
+–
+–
+–
+
+– arresto dei deputati durante la sessione 50
 – diritti
 – d’iniziativa 51
 – d’interpellanza 51
@@ -1938,31 +1970,30 @@ dei suoi membri 39
 – di postulato 51
 – di risoluzione 5
 – immunità 50
-– diritto d’iniziativa 33
-– disposizioni
+diritto d’iniziativa 33
+disposizioni
 – di legge necessarie al rispetto
 dell’equilibrio finanziario 25
 – transitorie 108ss
-– domanda d’iniziativa ed equilibrio finanziario 33
-– elezione dei
+domanda d’iniziativa ed equilibrio
+finanziario 33
+elezione dei
 – deputati al 84
 – membri del 52, 86
 – supplenti membri del 86
-– iniziativa
+iniziativa
 – accettata dal Popolo 35
 – alla quale
 – ha aderito il 34
-– il Gran Consiglio ha elaborato un
-controprogetto 34
+– il Gran Consiglio ha elaborato
+un controprogetto 34
 – non ha aderito il 34
 – in forma di proposta generica 35
 – non approva dal 35
-– modifica del
+modifica del
 – numero dei Distretti 26
-
-131.232
 – perimetro dei Distretti 26
-– organizzazione del 43ss
+organizzazione del 43ss
 – commissioni
 – non permanenti 46
 – permanenti 46
@@ -1972,28 +2003,36 @@ controprogetto 34
 – dei due vicepresidenti del 45
 – del presidente del 45
 – letture 49
-– partecipazione dei membri del Consiglio
-di Stato alle sedute del 43
+– partecipazione dei membri del
+Consiglio di Stato alle sedute del
+43
 – riunione di diritto del 44
 – ordinarie 44
 – straordinarie 44
 – pubblicità delle sedute del 48
-– periodo di nomina 85
-– poteri straordinari in caso di pericolo
+periodo di nomina 85
+poteri straordinari in caso di pericolo
 – grave 56
 – imminente 56
-– progetti di
+progetti di
 – convenzioni 54
 – trattati
 – intercantonali 54
 – internazionali 54
+
+31
+
+131.232
+
+Garanzia e pubblicazione delle Costituzioni cantonali
+
 – proposte del Consiglio di Stato al 54
-– rapporti del Consiglio di Stato con il 54
-– rapporto annuale del Tribunale cantonale al
-61
+– rapporti del Consiglio di Stato con il
+54
+– rapporto annuale del Tribunale
+cantonale al 61
 – referendum
-– contro decreti messi immediatamente in
-vigore 32
+– contro decreti messi immediatamente in vigore 32
 – facoltativo 31
 – revisione della Costituzione 100ss
 – sede del 27
@@ -2001,33 +2040,31 @@ vigore 32
 Imposta(e)
 – dei Comuni 24
 – dello Stato 24
-– Stato sopperisce alle proprie spese con 23
+– Stato sopperisce alle proprie spese con
+23
 Indennità
 – assenza di 6
 – in caso di violazione della proprietà 6
-– Stato sopperisce alle proprie spese con 23
+– Stato sopperisce alle proprie spese con
+23
 Iniziativa
 – adesione del Gran Consiglio a 34
-– costatazione da parte del Gran Consiglio
-della nullità dell’ 33
-– diritti, dei deputati al Gran Consiglio, a 51
+– costatazione da parte del Gran Consiglio della nullità dell’ 33
+– diritti, dei deputati al Gran Consiglio,
+a 51
 – diritto
 – dei cittadini di 30
 – di 33
 – disposizioni transitorie 108ss
-– elaborazione da parte del Gran Consiglio di
-un controprogetto a una 34
+– elaborazione da parte del Gran Consiglio di un controprogetto a una 34
 – equilibrio finanziario 33
-– introduzione del diritto comunale di 74
-
-31
-
-131.232
+– introduzione del diritto comunale di
+74
 – progetto elaborato 34
 – proposta generica 35
 – revisione della Costituzione 100
-– riferimento del Consiglio di Stato al Gran
-Consiglio, su 54
+– riferimento del Consiglio di Stato al
+Gran Consiglio, su 54
 Istruzione
 – alta vigilanza dello Stato su istruzione
 – primaria privata 13
@@ -2035,13 +2072,17 @@ Istruzione
 – direzione dello Stato dell’ istruzione
 – primaria privata 13
 – pubblica 13
-– obbligatorietà dell’istruzione primaria 13
+– obbligatorietà dell’istruzione primaria
+13
 Interesse
 – autonomia comunale 70
 – compiti d’interesse pubblico 80
+
+32
+
 Legge(i)
-– acquisto della cittadinanza in altri Comuni
-politici 29
+– acquisto della cittadinanza in altri
+Comuni politici 29
 – altre confessioni 2
 – associazioni intercomunali
 – funzionamento 71
@@ -2059,17 +2100,19 @@ politici 29
 – competenza dei tribunali 63
 – composizione 63
 – competenza
-– amministrative del Consiglio di Stato 55
+– amministrative del Consiglio di
+Stato 55
 – del
 – Consiglio di Stato 53
 – Gran Consiglio 37
 – in materia di
 – diritti
-– d’iniziativa 30
-– di referendum facoltativo 30
+–
+d’iniziativa 30
+–
+di referendum facoltativo 30
 – elezioni 30
-– referendum obbligatorio in materia
-costituzionale 30
+– referendum obbligatorio in materia costituzionale 30
 – votazioni 30
 – compiti dei Comuni 70
 – composizione dell’Assemblea patriziale 81
@@ -2081,13 +2124,8 @@ costituzionale 30
 – distrettuale
 – attribuzioni 68
 – organizzazione 68
-
-32
-
-Costituzioni cantonali
-
-– Corte incaricata di risolvere i conflitti di
-competenza tra potere
+– Corte incaricata di risolvere i conflitti
+di competenza tra potere
 – amministrativo 65
 – potere giudiziario 65
 – delibera dell’Assemblea comunale 78
@@ -2100,64 +2138,92 @@ competenza tra potere
 – di risoluzione 51
 – diritto
 – d’iniziativa 33
+
+Cantone del Vallese. Costituzione
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+
 – d’iniziativa comunale 74
 – di petizione 9
-– disposizioni transitorie 109
-– duplice lettura 49
-– elaborazione da parte del Gran Consiglio
-delle disposizioni di 38
-– elezione dei
+disposizioni transitorie 109
+duplice lettura 49
+elaborazione da parte del Gran Consiglio delle disposizioni di 38
+elezione dei
 – deputati al Gran Consiglio 84
-– membri del Consiglio comunale 87
-– espropriazione 6
-– giudici
+– membri del Consiglio comunale
+87
+espropriazione 6
+giudici
 – modo di retribuzione dei 63
 – nomina dei 63
-– imposte di
+imposte di
 – Comuni 24
 – Stato 24
-– in vigore per un tempo limitato 42
-– incompatibilità
+in vigore per un tempo limitato 42
+incompatibilità
 – dei funzioni 90
 – tra funzioni 63
-– indennizzazione
+indennizzazione
 – arresto illegale 4
 – per errore giudiziario 4
-– inviolabilità della proprietà 6
-– libero esercizio delle professioni liberali 10
-– libertà
+inviolabilità della proprietà 6
+libero esercizio delle professioni
+liberali 10
+libertà
 – d’industria 10
 – d’insegnamento 13
 – di associazione 10
 – di commercio 10
 – di domicilio 10
 – di riunione 10
-– di manifestare la propria opinione 8
-– modifica del
+– di manifestare la propria opinione
+8
+modifica del
 – numero dei Distretti 26
 – perimetro dei Distretti 26
-– modifiche delle disposizioni di legge
+modifiche delle disposizioni di legge
 necessarie al rispetto 25
-– norme di diritto sotto forma di 42
-– organizzazione
+norme di diritto sotto forma di 42
+organizzazione
 – dei Comuni 72
 – del Gran Consiglio 43
-– partecipazione
-– dei membri del Consiglio di Stato alle
-sedute
-
-Vallese
-
+partecipazione
+– dei membri del Consiglio di Stato
+alle sedute
 – del Gran Consiglio 43
 – delle commissioni parlamentari 43
 – finanziaria dello Stato 20
-– pianificazione 41
-– rapporti del
+pianificazione 41
+rapporti del
 – Gran Consiglio con
 – il Consiglio di Stato 43
 – le autorità giudiziarie 43
-– Consiglio di Stato, con il Gran Consiglio
-54
+– Consiglio di Stato, con il Gran
+Consiglio 54
+
+131.232
 – referendum facoltativo 31, 32
 – regolamento del Consiglio di Stato 57
 – responsabilità di
@@ -2166,8 +2232,7 @@ Vallese
 – richiesta dell’istituzione di un Consiglio patriziale separato 82
 – riunione in sessione del Gran Consiglio 44
 – statuto di diritto pubblico 2
-– Tribunale del contenzioso amministrativo
-65
+– Tribunale del contenzioso amministrativo 65
 – uguaglianza dinanzi alla 3
 – vigilanza sui Comuni 75
 Libertà
@@ -2184,10 +2249,11 @@ Libertà
 – manifestare la propria opinione 8
 – riunione 10
 – individuale 4
-– libero esercizio delle professioni liberali 10
+– libero esercizio delle professioni
+liberali 10
 Lingua(e)
-– che devono essere conosciute dai membri
-del Tribunale cantonale 62
+– che devono essere conosciute dai
+membri del Tribunale cantonale 62
 – francese 12
 – lingue nazionali 12
 – nazionali 62
@@ -2199,39 +2265,50 @@ Maggioritario
 – politici 87
 – elezione
 – dei
-– deputati al Consiglio degli Stati 85bis
-– membri del Consiglio di Stato 52
+– deputati al Consiglio degli Stati 85a
+– membri del Consiglio di Stato
+52
 – del
 – giudice 87
 – giudice sostituto 87
 – presidente 87
-
-131.232
 – sindaco 87
 – vicepresidente 87
 – vicesindaco 87
-– sistema 52, 85bis, 87
+– sistema 52, 85a, 87
+
+33
+
+131.232
+
+Garanzia e pubblicazione delle Costituzioni cantonali
+
+Magistrati
+– stabilimento della retribuzioni dei 41
+– destituzione dei 65a
 Municipio
 – attribuzioni del
 – allestimento dei conti 79
 – amministrazione comunale 79
-– elaborazione del progetto di bilancio di
-previsione 79
-– esecuzione della legislazione cantonale
-79
+– elaborazione del progetto di bilancio di previsione 79
+– esecuzione della legislazione cantonale 79
 – regolamenti comunali
 – applicazione di 79
 – elaborazione di 79
-– nomina dei dipendenti comunali 79
+– nomina dei dipendenti comunali
+79
 – elezione del 78, 87
-– nomina dei delegati al Consiglio distrettuale 66
+– nomina dei delegati al Consiglio
+distrettuale 66
 Nomine
 – dei
 – Consigli patriziali 85
 – delegati comunali al Consiglio distrettuale 66
 – dipendenti comunali 79
-– funzionari dell’ordine giudiziario 85
+– funzionari dell’ordine giudiziario
+85
 – giudici 63
+– membri del Consiglio della magistratura 65a
 – Municipi 85
 – del Consiglio distrettuale 66
 – del personale dello Stato 55
@@ -2252,7 +2329,11 @@ Organizzazione(i)
 – distrettuale 68
 – del Gran Consiglio 43ss
 Periodo amministrativo
-– richiesta d’istituzione di un Consiglio patriziale 82
+– richiesta d’istituzione di un Consiglio
+patriziale 82
+
+34
+
 Petizione
 – diritto di 9
 – garanzia del diritto di 9
@@ -2260,17 +2341,14 @@ Popolo
 – approvazione di
 – convenzioni 38
 – trattati
-
-33
-
-131.232
 – intercantonali 38
 – internazionali 38
 – diritto d’iniziativa 33, 34, 35
 – elezione dei
-– deputati al Consiglio degli Stati 85bis
+– deputati al Consiglio degli Stati 85a
 – membri dei Gran Consiglio 84
-– membri del Consiglio di Stato 52
+– membri del Consiglio di Stato
+52
 – potere legislativo 37
 – referendum facoltativo 31, 32
 – revisione della Costituzione 100ss
@@ -2279,7 +2357,8 @@ Progetto(i)
 – di bilancio di previsione 79
 – di convenzioni che
 – contengano norme di diritto 54
-– implichino spese di competenza parlamentare 54
+– implichino spese di competenza
+parlamentare 54
 – di trattati
 – intercantonali 54
 – internazionali 54
@@ -2287,28 +2366,35 @@ Progetto(i)
 – importanti
 – di vendita 78
 – progetti dei Comuni 75
-– presentazione del progetto di bilancio di
-previsione 25, 54
-– richiesta di revisione parziale della Costituzione 102
+– presentazione del progetto di bilancio
+di previsione 25, 54
+– richiesta di revisione parziale della
+Costituzione 102
 Proposta generica
 – forma di iniziativa 35
 Proporzionale
 – elezione dei membri del
 – Consiglio patriziale 87
 – Consiglio comunale 87
-– Gran Consiglio secondo il sistema 84
+– Gran Consiglio secondo il sistema
+84
 – Municipio 87
 – sistema 84, 87
 Proprietà
-– giusta indennità in caso di violazione della
-6
+– giusta indennità in caso di violazione
+della 6
 – inviolabilità della 6
 – utilità pubblica 6
 Pubblicità
 – delle sedute del Gran Consiglio 48
+
+Cantone del Vallese. Costituzione
+
 Referendum
-– competenze dei cittadini in materia di 30
-– diritti dei cittadini di referendum facoltativo 30
+– competenze dei cittadini in materia di
+30
+– diritti dei cittadini di referendum
+facoltativo 30
 – diritto di 31ss
 – facoltativo 31, 73
 – obbligatorio 32
@@ -2316,24 +2402,18 @@ Revisione della Costituzione 100ss
 Scuola(e)
 – gratuità delle scuole pubbliche 13
 – libertà d’insegnamento 13
-
-34
-
-Costituzioni cantonali
-
 Sede
 – del Gran Consiglio 27
 – di un istituto cantonale 27
 Sessione(i)
-– arresto dei deputati del Gran Consiglio
-durante le 50
+– arresto dei deputati del Gran Consiglio durante le 50
 – costitutiva del Gran Consiglio 44, 86
 – ordinarie del Gran Consiglio 44
 – straordinarie del Gran Consiglio 44
 Sistema
 – cambiamento del sistema elettorale 87
 – elezione
-– dei deputati al Consiglio degli Stati 85bis
+– dei deputati al Consiglio degli Stati 85a
 – dei membri del
 – Consiglio comunale 87
 – Consiglio di Stato 52
@@ -2346,21 +2426,26 @@ Sistema
 – del sindaco 87
 – del vicepresidente 87
 – del vicesindaco 87
-– maggioritario 52, 85bis, 87
+– maggioritario 52, 85a, 87
 – proporzionale 84, 87
 Stato
-– alta vigilanza sui rappresentanti dello 40
+– alta vigilanza sui rappresentanti dello
+40
 – assicurazione del bestiame 16
 – bilancio di previsione dello 25
 – conto di 54
 – delega dei compiti da parte dello 40
 – fondazione di
 – altri enti assistenziali 18
-– istituti di educazione per l’infanzia sfortunata 18
+– istituti di educazione per l’infanzia
+sfortunata 18
 – imposte dello 24
-– indennizzazione adeguata in caso di arresto
+– indennizzazione adeguata in caso di
+arresto
 – illegale 4
 – giudiziario 4
+
+131.232
 – insediamento di
 – cliniche 19
 – infermerie 19
@@ -2374,13 +2459,9 @@ Stato
 – direzione dello 13
 – nomina il personale dello 55
 – prescrizioni
-– concernenti la protezione dei lavoratori
-14
-– volte ad assicurare la libertà del lavoro
-14
-
-Vallese
-
+– concernenti la protezione dei lavoratori 14
+– volte ad assicurare la libertà del
+lavoro 14
 – promozione di
 – agricoltura 15
 – allevamento del bestiame 15
@@ -2398,13 +2479,13 @@ Vallese
 – commercio 15
 – industria 15
 – miglioramento del suolo 15
-– settori dell’economia pubblica che interessano il Cantone 15
+– settori dell’economia pubblica che
+interessano il Cantone 15
 – silvicoltura 15
 – viticoltura 15
-– protezione da parte dello 13bis
+– protezione da parte dello 13a
 – rappresentazione dello 55
-– rendiconto dell’amministrazione finanziaria
-dello 67
+– rendiconto dell’amministrazione finanziaria dello 67
 – responsabilità dello 21
 – rete stradale 17
 – retribuzioni degli impiegati dello 41
@@ -2417,10 +2498,17 @@ dello 67
 – redditi del patrimonio pubblico 23
 – sussidi federali 23
 – tasse fiscali 23
-– sostegno da parte dello 13bis
+– sostegno da parte dello 13a
 – sovvenzione di
 – agricoltura 15
 – allevamento del bestiame 15
+
+35
+
+131.232
+
+Garanzia e pubblicazione delle Costituzioni cantonali
+
 – arboricoltura 15
 – commercio 15
 – consorzi
@@ -2435,23 +2523,23 @@ dello 67
 – commercio 15
 – industria 15
 – miglioramento del suolo 15
-– settori dell’economia pubblica che interessano il Cantone 15
+– settori dell’economia pubblica che
+interessano il Cantone 15
 – silvicoltura 15
 – viticoltura 15
-
-131.232
 – sussidi
 – altri enti assistenziali 18
-– istituti di educazione per l’infanzia sfortunata 18
+– istituti di educazione per l’infanzia
+sfortunata 18
 Territorio
 – assemblea patriziale 81
 – Comune politico 77
-– garanzia del territorio dei Comuni politici
-77
+– garanzia del territorio dei Comuni
+politici 77
 Tribunale(i)
 – competenza dei 63
-– Corte incaricata di risolvere i conflitti di
-competenza tra potere
+– Corte incaricata di risolvere i conflitti
+di competenza tra potere
 – amministrativo 65
 – giudiziario 65
 – del contenzioso amministrativo 65
@@ -2462,28 +2550,35 @@ competenza tra potere
 – lingue nazionali 62
 – numero massimo dei Tribunali circondariali 63
 – potere giudiziario 60ss
-– rapporto annuale su tutti i settori dell’amministrazione giudiziaria 61
+– rapporto annuale su tutti i settori
+dell’amministrazione giudiziaria 61
 – sede del Tribunale cantonale 27
 – tribunale
 – cantonale 62
 – civile 62
 – correzionale 62
 – criminale 62
+
+36
+
 Vigilanza
 – alta vigilanza 13, 40
 – del
+– Consiglio della magistratura 65a
 – Consiglio di Stato 75
 – Gran Consiglio 40
 – istruzione
 – primaria privata 13
 – pubblica 13
 – sui Comuni 75
-– sui rappresentanti dello Stato nelle società
-in cui il Cantone detenga una partecipazione preponderante 40
+– sui rappresentanti dello Stato nelle
+società in cui il Cantone detenga una
+partecipazione preponderante 40
+– sul Consiglio della magistratura 65a
 – sulla gestione
 – degli enti 40
-– degli istituti autonomi di diritto pubblico
-40
+– degli istituti autonomi di diritto
+pubblico 40
 – del Consiglio di Stato 40
 – delle autorità giudiziarie 40
 Votazioni
@@ -2492,11 +2587,3 @@ Votazioni
 – nomina dei giudici
 – comunali 63
 – di circolo 63
-
-35
-
-131.232
-
-36
-
-Costituzioni cantonali
