@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convenzione del 20 maggio 1987 relativa ad un regime comune di transito (con appendici e Protocollo addizionale)"
 lang: "it"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20160501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20160501-it-pdf-a.pdf"
+version: "2017-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20171205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20171205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale l’8 ottobre 19872
 Strumento di ratificazione depositato dalla Svizzera il 28 ottobre 1987
 Entrata in vigore il 1° gennaio 1988
 
-(Stato 1° maggio 2016)
+(Stato 5 dicembre 2017)
 
 La Repubblica d’Austria, la Repubblica di Finlandia, la Repubblica d’Islanda,
 il Regno di Norvegia, il Regno di Svezia, la Confederazione Svizzera (in seguito
@@ -758,21 +758,24 @@ volontà di vincolare una merce al regime di transito comune;
 
 d)
 
-«documento di accompagnamento transito»:
-il documento stampato mediante procedimenti informatici per accompagnare
-le merci e basato sui dati della dichiarazione di transito;
-
 65
 
-Nuovo testo giusta l’art. 1 n. 2 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del
-28 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
+«documento di accompagnamento transito»:
+
+Nuovo testo giusta l’art. 1 n. 2 della Dec. n. 1/2006 del Comitato congiunto UE-AELS
+del 28 apr. 2016 (RU 2016 1951). Aggiornata dall’art. 1 n. 1 della Dec. n. 1/2017 del
+Comitato congiunto EU-EFTA del 5 dic. 2017, in vigore per la Svizzera dal 5 dic. 2017
+(RU 2018 303).
 
 15
 
 0.631.242.04
-e)
 
 Ordinamento generale delle dogane
+
+il documento stampato mediante procedimenti informatici per accompagnare
+le merci e basato sui dati della dichiarazione di transito;
+e)
 
 «dichiarante»:
 la persona che presenta una dichiarazione di transito a nome proprio ovvero
@@ -836,17 +839,21 @@ o)
 16
 
 «persona stabilita nel territorio doganale di una parte contraente»:
-– se si tratta di una persona fisica, qualsiasi persona che abbia la residenza abituale nel territorio doganale di tale parte contraente;
-– se si tratta di una persona giuridica o di un’associazione di persone,
-qualsiasi persona che abbia la propria sede legale, l’amministrazione
 
 Regime comune di transito. Conv.
 
+–
+–
+
+p)
+
 0.631.242.04
 
+se si tratta di una persona fisica, qualsiasi persona che abbia la residenza abituale nel territorio doganale di tale parte contraente;
+se si tratta di una persona giuridica o di un’associazione di persone,
+qualsiasi persona che abbia la propria sede legale, l’amministrazione
 centrale o una stabile organizzazione nel territorio doganale di tale parte
 contraente;
-p)
 
 «procedimenti informatici»:
 lo scambio elettronico di informazioni tra gli operatori economici e le autorità doganali, tra le autorità doganali e tra queste e altre agenzie o istituzioni
@@ -880,14 +887,14 @@ una struttura predefinita per la trasmissione elettronica di dati;
 t)
 
 «dati personali»:
+qualsiasi informazione concernente una persona identificata o identificabile;
 
 u)
 
 «infrastruttura di trasporto fissa»:
-
-qualsiasi informazione concernente una persona identificata o identificabile;
 i mezzi tecnici (ad esempio gasdotti, oleodotti e linee elettriche) utilizzati per
 il trasporto continuo di merci;
+
 v)
 
 «piano di continuità operativa»:
@@ -1032,7 +1039,7 @@ una garanzia isolata, relativa a una sola operazione; oppure
 b)
 
 una garanzia globale relativa a più operazioni in forma di un impegno assunto da un fideiussore ove si applichi una semplificazione di cui all’articolo 55,
-lettera a).
+paragrafo 1, lettera a).
 
 3. Le autorità doganali possono tuttavia rifiutare il tipo di garanzia proposto se
 questo è incompatibile con il corretto funzionamento del regime di transito comune.
@@ -1073,22 +1080,23 @@ Art. 13
 Esonero dalla garanzia
 
 1. Non è richiesta una garanzia nei seguenti casi:
+a)
 
 20
 
-a)
-
 merci trasportate per via aerea quando si utilizza il regime di transito basato
-su un manifesto elettronico per le merci trasportate per via aerea;
-
-b)
-
-merci trasportate sul Reno, sulle vie navigabili del Reno, sul Danubio o sulle
-vie navigabili del Danubio;
+su un manifesto elettronico per le merci trasportate per via aerea o il regime
+di transito basato su documento di trasporto elettronico come dichiarazione
+di transito per il trasporto aereo;
 
 Regime comune di transito. Conv.
 
+b)
+
 0.631.242.04
+
+merci trasportate sul Reno, sulle vie navigabili del Reno, sul Danubio o sulle
+vie navigabili del Danubio;
 
 c)
 
@@ -1102,7 +1110,8 @@ aerea.
 
 2. Nei casi di cui al paragrafo 1, lettera d), l’esonero dalla garanzia si applica unicamente alle autorizzazioni per l’utilizzo del regime di transito comune su supporto
 cartaceo per le merci trasportate per ferrovia o per via aerea concesse anteriormente
-al 1° maggio 2016.
+al 1° maggio 2016. Tale esonero si applica fino al 1° maggio 2019 oppure, per le
+autorizzazioni che hanno un periodo di validità limitato, fino alla fine di tale periodo, se quest’ultima data è anteriore.
 
 Capitolo V: Disposizioni varie
 Art. 14
@@ -1136,18 +1145,18 @@ Ufficio centrale
 I Paesi che hanno istituito un ufficio centrale incaricato della gestione e del monitoraggio del regime di transito comune, nonché del ricevimento e della trasmissione
 dei documenti inerenti a tale regime, ne informano la Commissione.
 La Commissione trasmette tali informazioni agli altri Paesi.
+
+21
+
+0.631.242.04
 Art. 17
+
+Ordinamento generale delle dogane
 
 Infrazioni e sanzioni
 
 I Paesi adottano le disposizioni necessarie per reprimere le infrazioni o le irregolarità
 e per sanzionarle in modo effettivo, proporzionato e dissuasivo.
-
-21
-
-0.631.242.04
-
-Ordinamento generale delle dogane
 
 Titolo II: Funzionamento del regime
 Capitolo I: Garanzia isolata
@@ -1193,7 +1202,14 @@ b)
 un codice di accesso associato al numero di riferimento della garanzia.
 
 Il titolare del regime non può modificare tale codice di accesso.
+
+22
+
+Regime comune di transito. Conv.
+
 Art. 21
+
+0.631.242.04
 
 Garanzia isolata a mezzo di certificati
 
@@ -1202,12 +1218,6 @@ certificati è fornito utilizzando il formulario di cui all’appendice III, all
 Tale impegno è conservato dall’ufficio doganale di garanzia per il suo periodo di
 validità.
 Si applica l’articolo 20, paragrafo 2 mutatis mutandis.
-22
-
-Regime comune di transito. Conv.
-
-0.631.242.04
-
 2. I certificati sono compilati da un fideiussore utilizzando il formulario di cui
 all’appendice III, allegato C3, e forniti alle persone che intendono essere i titolari del
 regime. Tali certificati sono validi in tutte le parti contraenti.
@@ -1248,12 +1258,6 @@ e cancellazione dell’impegno
 l’approvazione dell’impegno assunto dal fideiussore in qualsiasi momento. L’ufficio
 doganale di garanzia notifica la revoca al fideiussore e alla persona tenuta a fornire
 la garanzia.
-La revoca dell’approvazione del fideiussore o dell’impegno dello stesso prende
-effetto il sedicesimo giorno successivo alla data in cui la decisione in merito alla
-revoca perviene o si ritiene sia pervenuta al fideiussore.
-2. Il fideiussore può cancellare il proprio impegno in qualsiasi momento. Il fideiussore notifica la cancellazione all’ufficio doganale di garanzia.
-La cancellazione dell’impegno del fideiussore non concerne le merci che, al momento in cui la cancellazione prende effetto, sono già state vincolate e sono ancora
-vincolate a un regime di transito comune in virtù dell’impegno cancellato.
 
 23
 
@@ -1261,6 +1265,12 @@ vincolate a un regime di transito comune in virtù dell’impegno cancellato.
 
 Ordinamento generale delle dogane
 
+La revoca dell’approvazione del fideiussore o dell’impegno dello stesso prende
+effetto il sedicesimo giorno successivo alla data in cui la decisione in merito alla
+revoca perviene o si ritiene sia pervenuta al fideiussore.
+2. Il fideiussore può cancellare il proprio impegno in qualsiasi momento. Il fideiussore notifica la cancellazione all’ufficio doganale di garanzia.
+La cancellazione dell’impegno del fideiussore non concerne le merci che, al momento in cui la cancellazione prende effetto, sono già state vincolate e sono ancora
+vincolate a un regime di transito comune in virtù dell’impegno cancellato.
 La cancellazione dell’impegno da parte del fideiussore prende effetto il sedicesimo
 giorno successivo alla data in cui la cancellazione è comunicata dal fideiussore
 all’ufficio doganale di garanzia.
@@ -1299,25 +1309,32 @@ le navi componenti un unico convoglio.
 3. Qualora, ai fini del regime di transito comune, un unico mezzo di trasporto sia
 utilizzato per il carico di merci in più uffici doganali di partenza e per il loro scarico
 in più uffici doganali di destinazione, per ciascuna spedizione sono presentate dichiarazioni di transito separate.
+
+24
+
+Regime comune di transito. Conv.
+
 Art. 25
+
+0.631.242.04
 
 Dichiarazione di transito mediante procedimenti informatici
 
 Le indicazioni e la struttura dei dati della dichiarazione di transito sono definiti
 nell’appendice III, allegati A1, A2 e B6.
+A decorrere dalla data di introduzione dell’aggiornamento del nuovo sistema di
+transito elettronico («NCTS») di cui all’allegato della decisione di esecuzione (UE)
+2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di
+lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal
+codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), le indicazioni e la
+struttura dei dati della dichiarazione di transito definiti negli allegati A1 bis e B6 bis
+dell’appendice III si applicano.
 Art. 26
 
 Dichiarazioni di transito su supporto cartaceo
 
 1. L’autorità doganale accetta una dichiarazione di transito su supporto cartaceo nei
 seguenti casi:
-
-24
-
-Regime comune di transito. Conv.
-
-0.631.242.04
-
 a)
 
 se le merci sono trasportate da viaggiatori che non dispongono di un accesso
@@ -1351,6 +1368,16 @@ Dichiarazione di transito per i viaggiatori
 
 Nei casi di cui all’articolo 26, paragrafo 1, lettera a), il viaggiatore compila la dichiarazione di transito su supporto cartaceo conformemente agli articoli 5 e 6 e
 all’appendice III, allegato B6.
+A decorrere dalla data di aggiornamento del NCTS, di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi
+elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6),
+nei casi di cui all’articolo 26, paragrafo 1, lettera a) il viaggiatore redige la dichiara25
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+zione di transito su supporto cartaceo conformemente agli articoli 5 e 6 e all’allegato
+B6 bis dell’appendice III.
 Art. 28
 
 Spedizioni miste
@@ -1380,14 +1407,22 @@ c)
 
 il rispetto di tutti gli obblighi inerenti al vincolo delle merci al regime di
 transito comune indicate nella dichiarazione di transito.
-25
 
-0.631.242.04
+Art. 29bis
 
-Ordinamento generale delle dogane
+Presentazione di una dichiarazione di transito prima della
+presentazione delle merci
 
-Capitolo III: Formalità da espletare presso l’ufficio doganale di
-partenza
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui
+all’allegato della decisione di esecuzione (UE) 2016/578, della Commissione,
+dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e
+all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU
+L 99 del 15.4.2016, pag. 6), una dichiarazione di transito può essere presentata prima
+della presentazione prevista delle merci all’ufficio doganale di partenza. Se le merci
+non sono presentate entro 30 giorni dalla presentazione della dichiarazione di transito, si considera che detta dichiarazione non sia stata presentata.
+
+Capitolo III:
+Formalità da espletare presso l’ufficio doganale di partenza
 Art. 30
 
 Presentazione e accettazione di una dichiarazione di transito
@@ -1395,6 +1430,13 @@ Presentazione e accettazione di una dichiarazione di transito
 1. La dichiarazione di transito è presentata all’ufficio doganale di partenza.
 2. L’ufficio doganale di partenza accetta la dichiarazione di transito purché siano
 soddisfatte le seguenti condizioni:
+
+26
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
 a)
 
 la dichiarazione contiene tutti i dati necessari ai fini dell’applicazione del regime di transito comune secondo quanto specificato nell’appendice III,
@@ -1442,9 +1484,6 @@ Art. 32
 Invalidamento di una dichiarazione di transito
 
 1. Su richiesta del dichiarante, l’ufficio doganale di partenza invalida una dichiarazione di transito già accettata in uno dei seguenti casi:
-
-26
-
 a)
 
 se ha accertato che le merci saranno vincolate immediatamente a un altro regime doganale;
@@ -1453,10 +1492,6 @@ b)
 
 se ha accertato che, in seguito a circostanze particolari, non è più giustificato
 il vincolo delle merci al regime doganale per il quale sono state dichiarate.
-
-Regime comune di transito. Conv.
-
-0.631.242.04
 
 Tuttavia, se l’ufficio doganale di partenza ha informato il dichiarante che intende
 procedere alla visita delle merci, la richiesta di invalidare la dichiarazione doganale
@@ -1467,6 +1502,11 @@ a)
 
 merci in libera pratica in una parte contraente sono state erroneamente dichiarate per un regime di transito comune e la loro posizione doganale come
 merci in libera pratica nella stessa parte contraente è stata dimostrata in seguito;
+27
+
+0.631.242.04
+
+Ordinamento generale delle dogane
 
 b)
 
@@ -1523,11 +1563,6 @@ esaminare la dichiarazione e i documenti di accompagnamento;
 b)
 
 chiedere al dichiarante di fornire altri documenti;
-27
-
-0.631.242.04
-
-Ordinamento generale delle dogane
 
 c)
 
@@ -1542,7 +1577,14 @@ prelevare campioni per l’analisi o per un controllo approfondito delle merci.
 dall’ufficio doganale di partenza per tale scopo e durante l’orario ufficiale di apertura. Tuttavia le autorità doganali possono, su richiesta del dichiarante, procedere alla
 visita delle merci al di fuori dell’orario ufficiale di apertura o in qualsiasi altro
 luogo.
+
+28
+
+Regime comune di transito. Conv.
+
 Art. 36
+
+0.631.242.04
 
 Identificazione dei sigilli
 
@@ -1561,9 +1603,6 @@ Caratteristiche dei sigilli doganali
 
 1. I sigilli doganali presentano almeno le caratteristiche e le specifiche tecniche
 seguenti:
-
-28
-
 a)
 
 caratteristiche essenziali dei sigilli:
@@ -1586,10 +1625,6 @@ difficilmente riproducibili,
 iii) il materiale utilizzato deve essere tale da evitare rotture accidentali e
 impedire nel contempo la falsificazione o la riutilizzazione senza tracce.
 
-Regime comune di transito. Conv.
-
-0.631.242.04
-
 2. I sigilli certificati da un organismo competente conformemente alla norma internazionale ISO 17712:2013 «Container per il trasporto di merci – Sigilli meccanici»
 sono considerati conformi alle prescrizioni di cui al paragrafo 1.
 Per i trasporti effettuati in container si utilizzano, nella più ampia misura possibile,
@@ -1603,6 +1638,11 @@ transito comune o un’abbreviazione corrispondente;
 b)
 
 un codice di Paese, sotto forma di codice ISO-alfa-2 del Paese, che identifichi il Paese in cui il sigillo è stato apposto.
+29
+
+0.631.242.04
+
+Ordinamento generale delle dogane
 
 Le parti contraenti possono di comune accordo decidere di utilizzare caratteristiche
 di sicurezza e tecnologie comuni.
@@ -1611,7 +1651,9 @@ uso. La Commissione trasmette tali informazioni a tutti i Paesi.
 5. Qualora un sigillo debba essere rimosso per permettere un’ispezione doganale,
 l’autorità doganale provvede opportunamente a riapplicare un sigillo doganale con
 caratteristiche di sicurezza almeno equivalenti e indica le modalità di tale operazione, in particolare il nuovo numero di sigillo, sui documenti relativi al carico.
-6. I sigilli doganali conformi all’allegato II della presente appendice, quale modificata dalla decisione n. 1/2008, possono continuare a essere utilizzati fino a esaurimento delle scorte o fino al 1° maggio 2019, se questa data è anteriore.
+6. I sigilli doganali conformi all’allegato II dell’appendice I della convenzione,
+quale modificata dalla decisione n. 1/2008, possono continuare a essere utilizzati
+fino a esaurimento delle scorte o fino al 1° maggio 2019, se questa data è anteriore.
 Art. 39
 
 Misure di identificazione alternative alla sigillatura
@@ -1634,12 +1676,7 @@ b)
 
 le merci sono trasportate per ferrovia e sono applicate misure di identificazione a cura delle aziende ferroviarie.
 
-29
-
-0.631.242.04
 Art. 40
-
-Ordinamento generale delle dogane
 
 Svincolo delle merci per il regime di transito comune
 
@@ -1657,25 +1694,45 @@ b)
 a ciascun ufficio doganale di passaggio dichiarato.
 
 Tali indicazioni si basano sui dati, all’occorrenza rettificati, figuranti nella dichiarazione di transito.
+
+30
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
 3. L’ufficio doganale di partenza informa il titolare del regime in merito allo svincolo delle merci per il regime di transito comune.
 Art. 41
 
-Documento di accompagnamento transito
+Documento di accompagnamento transito ed elenco degli articoli
 
-1. L’ufficio doganale di partenza fornisce al dichiarante un documento di accompagnamento transito. Il documento di accompagnamento transito è redatto utilizzando
-il formulario di cui all’appendice III, allegato 3, e comprende le indicazioni di cui
-all’appendice III, allegato A4.
-2. Il documento di accompagnamento transito è integrato, ove del caso, da un elenco di articoli redatto utilizzando il formulario di cui all’appendice III, allegato A5, e
-comprende le indicazioni di cui all’appendice III, allegato A6. Tale elenco fa parte
-integrante del documento di accompagnamento transito.
+1. L’ufficio doganale di partenza fornisce al dichiarante un documento di accompagnamento transito. Il documento di accompagnamento transito è fornito usando il
+formulario di cui all’allegato A3 dell’appendice III e comprende i dati di cui
+all’allegato A4 dell’appendice III:
+2. Se necessario, il documento di accompagnamento transito è integrato da un
+elenco degli articoli stabiliti usando il formulario di cui all’allegato A5
+dell’appendice III e comprende i dati di cui all’allegato A6 dell’appendice III.
+L’elenco degli articoli fa parte integrante del documento di accompagnamento
+transito.
+3. A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui
+all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione,
+l’ufficio doganale di partenza fornisce al dichiarante un documento di accompagnamento transito integrato da un elenco degli articoli. Tale elenco fa parte integrante
+del documento di accompagnamento transito.
+Il documento di accompagnamento transito è redatto utilizzando il formulario di cui
+all’allegato A3 bis dell’appendice III e comprende i dati di cui all’allegato A4 bis
+dell’appendice III. L’elenco degli articoli è redatto utilizzando il formulario di cui
+all’allegato A5 bis dell’appendice III e comprende i dati di cui all’allegato A6 bis
+dell’appendice III.
+Il documento di accompagnamento transito e l’elenco degli articoli sono forniti in
+forma stampata.
 
 Capitolo IV: Formalità da espletare durante il trasporto
 Art. 42
 
 Presentazione del documento di accompagnamento transito
 
-Il documento di accompagnamento transito e altri documenti che accompagnano le
-merci sono esibiti a ogni richiesta delle autorità doganali.
+Il documento di accompagnamento transito con l’MRN della dichiarazione di transito e altri documenti che accompagnano le merci sono esibiti a ogni richiesta delle
+autorità doganali.
 Art. 43
 
 Presentazione di merci che circolano in regime di transito comune
@@ -1688,11 +1745,11 @@ sulla base delle indicazioni relative all’operazione di transito comune ricevu
 dall’ufficio doganale di partenza. Tale passaggio deve essere notificato dagli uffici
 doganali di passaggio all’ufficio doganale di partenza.
 
-30
-
-Regime comune di transito. Conv.
+31
 
 0.631.242.04
+
+Ordinamento generale delle dogane
 
 3. Gli uffici doganali di passaggio possono ispezionare le merci. Le eventuali ispezioni delle merci sono effettuate principalmente sulla base delle indicazioni relative
 all’operazione di transito comune fornite dall’ufficio doganale di partenza.
@@ -1741,29 +1798,82 @@ dell’articolo 24, paragrafo 2, è modificato.
 Se ritengono che l’operazione di transito comune possa proseguire, le autorità doganali nel cui territorio si trova il mezzo di trasporto, dopo aver adottato le misure
 eventualmente necessarie, vistano le annotazioni apportate dal trasportatore nel
 documento di accompagnamento transito.
-2. In caso di incidente di cui al paragrafo 1, lettera c), le autorità doganali non
-esigono la presentazione delle merci e del documento di accompagnamento transito
-con le necessarie annotazioni se le merci sono trasferite da un mezzo di trasporto
-non sigillato.
-3. In caso di incidente di cui al paragrafo 1, lettera f), il trasportatore può continuare
-l’operazione di transito, dopo aver apportato le necessarie annotazioni nel documento di accompagnamento transito, se una o più carrozze o vagoni ferroviari sono
-ritirati da un gruppo di carrozze o di vagoni ferroviari a causa di problemi tecnici.
-31
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui
+all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11
+aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e
+all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU
+L 99 del 15.4.2016, pag. 6), il trasportatore presenta, senza indebito ritardo dopo
+l’incidente, le merci e il documento di accompagnamento transito con l’MRN della
+dichiarazione di transito all’autorità doganale più vicina del paese sul cui territorio si
+trova il mezzo di trasporto nei casi di cui al primo comma, lettere da a) a f).
+
+32
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+Se ritengono che l’operazione di transito comune possa proseguire, le autorità doganali nel cui territorio si trova il mezzo di trasporto adottano le misure che ritengono
+necessarie e registrano le informazioni pertinenti relative agli incidenti di cui al
+primo comma del presente paragrafo nel sistema di transito elettronico di cui
+all’articolo 4.
+2. Il trasportatore non è obbligato a presentare le merci e il documento di accompagnamento transito con le necessarie annotazioni all’autorità doganale di cui al paragrafo 1 nei seguenti casi:
+a)
+
+incidenti di cui al paragrafo 1, lettera c), se le merci sono trasferite da un
+mezzo di trasporto non sigillato;
+
+b)
+
+incidenti di cui al paragrafo 1, lettera f), se una o più carrozze o vagoni ferroviari sono ritirati da un gruppo di carrozze o di vagoni ferroviari a causa di
+problemi tecnici;
+
+c)
+
+incidenti di cui al paragrafo 1, lettera f), se la motrice di un veicolo stradale
+viene sostituita senza che siano sostituiti i suoi rimorchi o semirimorchi.
+
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui
+all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11
+aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e
+all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU
+L 99 del 15.4.2016, pag. 6), il trasportatore non è obbligato a presentare le merci e il
+documento di accompagnamento transito con l’MRN della dichiarazione di transito
+all’autorità doganale di cui al paragrafo 1, a condizione che il titolare del regime o il
+trasportatore per conto del titolare del regime, fornisca le informazioni pertinenti
+relative all’incidente a tale autorità doganale nei casi seguenti:
+a)
+
+incidenti di cui al paragrafo 1, lettera c), se le merci sono trasferite da un
+mezzo di trasporto non sigillato;
+
+b)
+
+incidenti di cui al paragrafo 1, lettera f), se una o più carrozze o vagoni ferroviari sono ritirati da un gruppo di carrozze o di vagoni ferroviari a causa di
+problemi tecnici;
+
+c)
+
+incidenti di cui al paragrafo 1, lettera f), se la motrice di un veicolo stradale
+viene sostituita senza che siano sostituiti i suoi rimorchi o semirimorchi.
+
+3. Le pertinenti informazioni del documento di accompagnamento transito relative
+agli incidenti di cui al paragrafo 1 sono introdotte nel sistema di transito elettronico
+dalle autorità doganali dell’ufficio doganale di passaggio o dell’ufficio doganale di
+destinazione, a seconda del caso.
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui
+all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione,
+dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e
+all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU
+L 99 del 15.4.2016, pag. 6), le pertinenti informazioni relative agli incidenti di cui al
+paragrafo 1 sono introdotte nel sistema di transito elettronico dall’autorità doganale
+più vicina del paese sul cui territorio si trova il mezzo di trasporto.
+
+33
 
 0.631.242.04
 
 Ordinamento generale delle dogane
-
-4. In caso di incidente di cui al paragrafo 1, lettera f), se la motrice di un veicolo
-stradale viene sostituita senza che siano sostituiti i suoi rimorchi o semirimorchi,
-l’autorità doganale non esige la presentazione delle merci e del documento di
-accompagnamento transito con le necessarie annotazioni apportate.
-5. Nei casi di cui ai paragrafi 2, 3 e 4 il trasportatore è dispensato dalla presentazione delle merci e del documento di accompagnamento transito con le necessarie
-annotazioni apportate all’autorità doganale di cui al paragrafo 1.
-6. Le pertinenti informazioni del documento di accompagnamento transito relative
-agli incidenti di cui al paragrafo 1 sono introdotte nel sistema di transito elettronico
-dalle autorità doganali dell’ufficio doganale di passaggio o dell’ufficio doganale di
-destinazione, a seconda del caso.
 
 Capitolo V:
 Formalità da espletare presso l’ufficio doganale di destinazione
@@ -1796,9 +1906,10 @@ titolare del regime abbia rispettato il termine se egli stesso o il trasportator
 grado di dimostrare, con soddisfazione dell’ufficio doganale di destinazione, che il
 ritardo non gli è imputabile.
 3. L’ufficio doganale di destinazione conserva il documento di accompagnamento
-transito e il controllo delle merci è effettuato in generale sulla base delle indicazioni
-contenute nella dichiarazione di transito comune ricevuta dall’ufficio doganale di
-partenza.
+transito.
+L’ufficio doganale di destinazione effettua controlli doganali in generale sulla base
+delle indicazioni contenute nella dichiarazione di transito comune ricevuta
+dall’ufficio doganale di partenza.
 4. Se, alla conclusione del regime di transito comune, non è stata individuata alcuna
 irregolarità da parte dell’ufficio doganale di destinazione e il titolare del regime
 presenta il documento di accompagnamento transito, tale ufficio doganale vista il
@@ -1806,16 +1917,7 @@ suddetto documento su richiesta del titolare del regime al fine di fornire una p
 alternativa ai sensi dell’articolo 51, paragrafo 1. Il visto è costituito dal timbro
 dell’ufficio doganale suddetto, dalla firma del funzionario, dalla data e dal seguente
 testo:
-32
-
-Regime comune di transito. Conv.
-
-–
-
-0.631.242.04
-
-«Prova alternativa – 99202».
-
+– «Prova alternativa – 99202».
 5. Il regime di transito comune può essere concluso in un ufficio doganale diverso
 da quello indicato nella dichiarazione di transito. In tal caso l’ufficio doganale
 suddetto è considerato l’ufficio doganale di destinazione.
@@ -1825,6 +1927,14 @@ Ricevute
 
 1. Su richiesta della persona che presenta le merci all’ufficio doganale di destinazione, tale ufficio doganale vista una ricevuta che certifica la presentazione delle
 merci e del documento di accompagnamento transito presso tale ufficio doganale.
+La ricevuta contiene un riferimento all’MRN della dichiarazione di transito.
+
+34
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
 2. La ricevuta è redatta utilizzando il formulario di cui all’appendice III, allegato
 B10, ed è previamente compilata dall’interessato.
 3. La ricevuta non può servire come prova alternativa della conclusione del regime
@@ -1837,11 +1947,29 @@ del controllo
 1. L’ufficio doganale di destinazione informa l’ufficio doganale di partenza
 dell’arrivo delle merci il giorno in cui le merci e il documento di accompagnamento
 transito sono presentati in conformità dell’articolo 45, paragrafo 1.
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui
+all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11
+aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e
+all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU
+L 99 del 15.4.2016, pag. 6), l’ufficio doganale di destinazione notifica all’ufficio
+doganale di partenza l’arrivo delle merci il giorno in cui le merci e il documento di
+accompagnamento transito con l’MRN della dichiarazione di transito sono presentati
+in conformità all’articolo 45, paragrafo 1.
 2. Qualora l’operazione di transito comune si concluda presso un ufficio doganale
 diverso da quello indicato nella dichiarazione di transito, l’ufficio doganale considerato equivalente all’ufficio doganale di destinazione in conformità dell’articolo 45,
 paragrafo 5, notifica l’arrivo all’ufficio doganale di partenza il giorno in cui le merci
 e il documento di accompagnamento transito sono presentati in conformità
 dell’articolo 45, paragrafo 1.
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui
+all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11
+aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e
+all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU
+L 99 del 15.4.2016, pag. 6), se l’operazione di transito comune si è conclusa presso
+un ufficio doganale diverso da quello dichiarato nella dichiarazione di transito,
+l’ufficio doganale considerato ufficio doganale di destinazione a norma dell’articolo
+45, paragrafo 5, notifica l’arrivo all’ufficio doganale di partenza il giorno in cui le
+merci e il documento di accompagnamento transito con l’MRN della dichiarazione
+di transito sono presentati in conformità all’articolo 45, paragrafo 1.
 L’ufficio doganale di partenza notifica l’arrivo all’ufficio doganale di destinazione
 indicato nella dichiarazione di transito.
 3. La notifica di arrivo di cui ai paragrafi 1 e 2 non è considerata una prova che il
@@ -1851,15 +1979,23 @@ doganale di partenza entro il terzo giorno successivo al giorno in cui le merci 
 presentate all’ufficio doganale di destinazione o in un altro luogo a norma
 dell’articolo 45, paragrafo 1. In casi eccezionali detto termine può essere prorogato
 fino a un massimo di sei giorni.
-5. In deroga al paragrafo 4 del presente articolo, se le merci sono ricevute da un
-destinatario autorizzato di cui all’articolo 87, l’ufficio doganale di partenza è informato entro il sesto giorno successivo al giorno in cui le merci sono state consegnate
-al destinatario autorizzato.
 
-33
+35
 
 0.631.242.04
 
 Ordinamento generale delle dogane
+
+5. In deroga al paragrafo 4 del presente articolo, se le merci sono ricevute da un
+destinatario autorizzato di cui all’articolo 87, l’ufficio doganale di partenza è informato entro il sesto giorno successivo al giorno in cui le merci sono state consegnate
+al destinatario autorizzato.
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui
+all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11
+aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e
+all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU
+L 99 del 15.4.2016, pag. 6), quando le merci sono trasportate per ferrovia e una o più
+carrozze o vagoni ferroviari sono ritirati da un gruppo di carrozze o di vagoni ferroviari a causa di problemi tecnici, come previsto all’articolo 44, paragrafo 2, lettera b), l’ufficio doganale di partenza è informato entro il 12° giorno successivo al
+giorno in cui la prima parte delle merci è stata presentata.
 
 Capitolo VI: Formalità relative alla conclusione del regime
 Art. 48
@@ -1891,8 +2027,14 @@ qualora siano disponibili informazioni sufficienti nel luogo di destinazione,
 all’ufficio doganale di destinazione nei casi seguenti:
 a)
 
+36
+
 l’ufficio doganale di partenza non ha ricevuto la notifica di arrivo delle merci entro la scadenza del termine per la presentazione delle merci fissato in
 conformità dell’articolo 34;
+
+Regime comune di transito. Conv.
+
+0.631.242.04
 
 b)
 
@@ -1910,13 +2052,6 @@ del termine ivi indicato e le richieste di informazioni in conformità del parag
 lettera b), entro un termine di sette giorni dalla scadenza del termine di cui al paragrafo 1.
 Tuttavia, se prima della scadenza di tali termini l’autorità doganale del Paese di
 partenza viene informata che il regime di transito comune non si è concluso correttamente, o sospetta che tale sia il caso, essa trasmette la richiesta senza indugio.
-
-34
-
-Regime comune di transito. Conv.
-
-0.631.242.04
-
 4. Le risposte alle richieste presentate in conformità del paragrafo 2 sono trasmesse
 entro 28 giorni dalla data in cui la richiesta è stata inviata.
 5. Qualora, in seguito a una richiesta a norma del paragrafo 2, l’ufficio doganale di
@@ -1924,10 +2059,18 @@ destinazione non abbia fornito informazioni sufficienti per l’appuramento del 
 di transito comune, l’autorità doganale del Paese di partenza chiede al titolare del
 regime di fornire tali informazioni, al massimo entro 28 giorni dall’avvio della
 procedura di ricerca.
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui
+all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11
+aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e
+all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU
+L 99 del 15.4.2016, pag. 6), qualora, a seguito di una richiesta in conformità del
+paragrafo 2, l’ufficio doganale di destinazione non abbia fornito informazioni sufficienti per l’appuramento del regime di transito comune, l’autorità doganale del paese
+di partenza chiede al titolare del regime di fornire tali informazioni, al massimo
+entro 35 giorni dall’avvio della procedura di ricerca.
 Il titolare del regime risponde alla richiesta entro 28 giorni dalla data in cui essa è
 stata inviata.
 6. Se le informazioni fornite in risposta dal titolare del regime a norma del paragrafo
-4 non sono sufficienti per appurare il regime di transito comune, ma l’autorità doganale del Paese di partenza le ritiene sufficienti per continuare la procedura di ricerca,
+5 non sono sufficienti per appurare il regime di transito comune, ma l’autorità doganale del Paese di partenza le ritiene sufficienti per continuare la procedura di ricerca,
 tale autorità trasmette immediatamente una richiesta di informazioni supplementari
 all’ufficio doganale interessato.
 L’ufficio doganale in questione risponde alla richiesta entro 40 giorni dalla data in
@@ -1937,6 +2080,13 @@ che il regime di transito comune è stato concluso correttamente, l’autorità 
 del Paese di partenza appura tale regime e ne informa il titolare del regime della
 procedura di recupero e, se del caso, qualsiasi autorità doganale che abbia avviato il
 recupero.
+
+37
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
 8. Se nel corso di una procedura di ricerca di cui ai paragrafi da 1 a 6 risulta che il
 regime di transito comune non può essere appurato, l’autorità doganale del Paese di
 partenza stabilisce se è sorta un’obbligazione.
@@ -1963,13 +2113,7 @@ comunica all’autorità doganale del Paese di partenza se è competente per il 
 Se l’autorità doganale del Paese di partenza non ha ricevuto l’informazione entro
 28 giorni, essa riprende immediatamente la procedura di ricerca o dà avvio alla
 procedura di recupero.
-
-35
-
-0.631.242.04
 Art. 51
-
-Ordinamento generale delle dogane
 
 Prova alternativa della conclusione del regime di transito comune
 
@@ -1999,7 +2143,14 @@ dall’autorità doganale di tale Paese, che certifica che le merci sono conside
 2. In luogo dei documenti di cui al paragrafo 1 possono essere fornite come prova
 copie conformi dei medesimi certificate dall’organismo che ha vistato i documenti
 originali, dall’autorità del Paese terzo interessato o dall’autorità di un Paese.
+
+38
+
+Regime comune di transito. Conv.
+
 Art. 52
+
+0.631.242.04
 
 Verifica e assistenza amministrativa
 
@@ -2016,12 +2167,6 @@ all’autorità doganale competente per un controllo a posteriori delle informaz
 relative all’operazione di transito comune, si considera che le condizioni di cui
 all’articolo 48, paragrafo 2, per l’appuramento del regime di transito non siano
 soddisfatte fino a quando l’autenticità e l’esattezza dei dati non siano state confermate.
-
-36
-
-Regime comune di transito. Conv.
-
-0.631.242.04
 
 Capitolo VII:
 Regime di transito comune per il trasporto di merci mediante
@@ -2048,6 +2193,13 @@ per le merci trasportate.
 4. Ai fini dell’articolo 8, paragrafo 2, è considerato trasportatore il gestore
 dell’infrastruttura di trasporto fissa stabilito in un Paese attraverso il cui territorio le
 merci circolano a mezzo di infrastrutture di trasporto fisse.
+
+39
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
 5. Fatte salve le disposizioni del paragrafo 8, il regime di transito comune è considerato concluso quando è fatta opportuna iscrizione nelle scritture commerciali del
 destinatario o del gestore dell’infrastruttura di trasporto fissa attestante che le merci
 trasportate mediante infrastrutture di trasporto fisse:
@@ -2072,13 +2224,6 @@ l’attraversamento di tale territorio.
 7. Quando merci sono trasportate a mezzo di infrastrutture di trasporto fisse a partire da un Paese di transito comune dove il regime di transito comune non è utilizzato
 per il trasporto a mezzo di infrastrutture di trasporto fisse a destinazione di una parte
 contraente dove tale regime è utilizzato, il regime in questione è considerato avere
-
-37
-
-0.631.242.04
-
-Ordinamento generale delle dogane
-
 inizio nel momento in cui le merci entrano nel territorio di quest’ultima parte contraente.
 8. Quando merci sono trasportate a mezzo di infrastrutture di trasporto fisse a partire da una parte contraente dove il regime di transito comune è utilizzato per i trasporti a mezzo di infrastrutture di trasporto fisse a destinazione di un Paese di transito comune dove tale regime non è utilizzato, il regime in questione è considerato
 avere termine nel momento in cui le merci lasciano il territorio della parte contraente
@@ -2098,13 +2243,16 @@ Art. 55
 
 Tipi di semplificazioni del transito
 
-Su richiesta, le autorità doganali possono autorizzare una delle seguenti semplificazioni:
-
-38
-
+1. Su richiesta, le autorità doganali possono autorizzare una delle seguenti semplificazioni:
 a)
 
+40
+
 uso di una garanzia globale o esonero dalla garanzia;
+
+Regime comune di transito. Conv.
+
+0.631.242.04
 
 b)
 
@@ -2132,33 +2280,75 @@ uso del regime di transito comune su supporto cartaceo specifico per le merci tr
 
 g)
 
-applicazione di altre procedure semplificate basate sull’articolo 6 della Convenzione.
+applicazione di altre procedure semplificate basate sull’articolo 6 della Convenzione;
 
-Regime comune di transito. Conv.
+h)
 
-Art. 56
+regime di transito comune basato su un documento di trasporto elettronico
+come dichiarazione di transito per il trasporto aereo;
+
+i)
+
+uso di una dichiarazione doganale con requisiti ridotti in materia di dati per
+vincolare le merci al regime di transito comune.
+
+2. Le autorizzazioni a norma dell’articolo 1, lettera i), a utilizzare una dichiarazione
+doganale con requisiti ridotti in materia di dati per vincolare le merci al regime di
+transito comune sono concesse per:
+a)
+
+il trasporto ferroviario di merci;
+
+b)
+
+il trasporto di merci per via aerea se un documento di trasporto elettronico
+non è utilizzato come dichiarazione di transito.
+
+3. A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui
+all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione,
+dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e
+all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU
+L 99 del 15.4.2016, pag. 6), si applicano il regime di transito comune su supporto
+cartaceo per le merci trasportate per via aerea di cui al paragrafo 1, lettera e), e il
+regime di transito comune su supporto cartaceo specifico per le merci trasportate per
+ferrovia di cui al paragrafo 1, lettera f). Dopo tale data i suddetti regimi di transito
+comune non si applicano. Fino al 1° maggio 2018 il regime di transito comune
+basato su un manifesto elettronico per le merci trasportate per via aerea di cui al
+paragrafo 1, lettera e), si applica agli operatori economici che non hanno ancora
+potenziato i sistemi necessari per l’uso di un documento di trasporto elettronico
+come dichiarazione di transito per il trasporto aereo di cui al paragrafo 1, lettera h).
+Dopo tale data il regime di transito comune basato su un manifesto elettronico per le
+merci trasportate per via aerea di cui al paragrafo 1, lettera e), non si applica.
+
+41
 
 0.631.242.04
+
+Ordinamento generale delle dogane
+
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS, di cui
+all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione,
+dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e
+all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU
+L 99 del 15.4.2016, pag. 6), la semplificazione di cui al paragrafo 1, lettera i), non si
+applica.
+Art. 56
 
 Campo di applicazione territoriale delle autorizzazioni
 di semplificazioni
 
-1. Le semplificazioni di cui all’articolo 55, lettere b) e c), si applicano unicamente
-alle operazioni di transito comune che hanno inizio nella parte contraente in cui è
-concessa l’autorizzazione delle semplificazioni.
-2. La semplificazione di cui all’articolo 55, lettera d), si applica unicamente alle
-operazioni di transito comune che terminano nella parte contraente in cui è concessa
-l’autorizzazione della semplificazione.
-3. La semplificazione di cui all’articolo 55, lettera e), si applica unicamente nelle
-parti contraenti specificate nell’autorizzazione della semplificazione.
-4. La semplificazione di cui all’articolo 55, lettere a) e f), si applica in tutte le parti
-contraenti.
+1. Le semplificazioni di cui all’articolo 55, paragrafo 1, lettere b) e c), si applicano
+unicamente alle operazioni di transito comune che hanno inizio nella parte contraente in cui è concessa l’autorizzazione delle semplificazioni.
+2. La semplificazione di cui all’articolo 55, paragrafo 1, lettera d), si applica unicamente alle operazioni di transito comune che terminano nella parte contraente in cui
+è concessa l’autorizzazione della semplificazione.
+3. Le semplificazioni di cui all’articolo 55, paragrafo 1, lettere e) e h), si applicano
+unicamente nelle parti contraenti specificate nell’autorizzazione della semplificazione.
+4. Le semplificazioni di cui all’articolo 55, paragrafo 1, lettere a), f) e i), si applicano in tutte le parti contraenti.
 Art. 57
 
 Condizioni generali relative alle autorizzazioni di semplificazioni
 
-1. L’autorizzazione di cui all’articolo 55, lettera a), è concessa ai richiedenti che
-soddisfano le seguenti condizioni:
+1. L’autorizzazione di cui all’articolo 55, paragrafo 1, lettera a), è concessa ai richiedenti che soddisfano le seguenti condizioni:
 a)
 
 sono stabiliti nel territorio doganale di una parte contraente;
@@ -2174,7 +2364,85 @@ utilizzano regolarmente il regime di transito comune o dispongono degli
 standard pratici di competenza o delle qualifiche professionali direttamente
 connesse all’attività svolta.
 
-2. Le autorizzazioni di cui all’articolo 55, lettere b), c) e d), sono concesse ai richiedenti che soddisfano le seguenti condizioni:
+2. Le autorizzazioni di cui all’articolo 55, paragrafo 1, lettere b), c), d) e i), sono
+concesse ai richiedenti che soddisfano le seguenti condizioni:
+
+42
+
+a)
+
+sono stabiliti nel territorio doganale di una parte contraente;
+
+b)
+
+dichiarano che intendono utilizzare regolarmente il regime di transito comune;
+
+c)
+
+non hanno commesso violazioni gravi o ripetute della normativa doganale e
+fiscale, né reati gravi in relazione all’attività economica svolta;
+
+d)
+
+dimostrano un alto livello di controllo delle proprie operazioni e del flusso di
+merci, mediante un sistema di gestione delle scritture commerciali e, se del
+caso, di quelle relative ai trasporti, che consenta adeguati controlli doganali;
+
+Regime comune di transito. Conv.
+
+e)
+
+0.631.242.04
+
+dispongono degli standard pratici di competenza o delle qualifiche professionali direttamente connesse all’attività svolta.
+
+3. Le autorizzazioni di cui all’articolo 55, paragrafo 1, lettera e), sono concesse ai
+richiedenti che soddisfano le seguenti condizioni:
+a)
+
+nel caso del regime di transito comune su supporto cartaceo per merci
+trasportate per via aerea, il richiedente è una compagnia aerea ed è stabilito
+nel territorio doganale di una parte contraente;
+
+b)
+
+nel caso del regime di transito comune basato su un manifesto elettronico per
+le merci trasportate per via aerea, il richiedente è una compagnia aerea che
+opera un numero significativo di voli tra aeroporti situati nelle parti contraenti ed è stabilito nel territorio doganale di una parte contraente o vi ha la
+propria sede legale, l’amministrazione centrale o una stabile organizzazione;
+
+c)
+
+il richiedente utilizza regolarmente il regime di transito comune o l’autorità
+doganale competente sa che è in grado di adempiere agli obblighi previsti da
+tale regime;
+
+d)
+
+il richiedente non ha commesso infrazioni gravi o ripetute della legislazione
+doganale o fiscale.
+
+4. Le autorizzazioni di cui all’articolo 55, paragrafo 1, lettera f), sono concesse ai
+richiedenti che soddisfano le seguenti condizioni:
+a)
+
+sono aziende ferroviarie;
+
+b)
+
+sono stabiliti nel territorio doganale di una parte contraente;
+
+c)
+
+utilizzano regolarmente il regime di transito o l’autorità doganale competente sa che sono in grado di adempiere agli obblighi previsti da tale regime e
+
+d)
+
+non hanno commesso infrazioni gravi o ripetute della legislazione doganale
+o fiscale.
+
+5. Le autorizzazioni di cui all’articolo 55, paragrafo 1, lettera h), sono concesse ai
+richiedenti che soddisfano le seguenti condizioni:
 a)
 
 sono stabiliti nel territorio doganale di una parte contraente;
@@ -2196,60 +2464,26 @@ caso, di quelle relative ai trasporti, che consenta adeguati controlli doganali;
 
 e)
 
-dispongono degli standard pratici di competenza o delle qualifiche professionali direttamente connesse all’attività svolta.
+dispongono degli standard pratici di competenza o delle qualifiche professionali direttamente connesse all’attività svolta;
 
-3. Le autorizzazioni di cui all’articolo 55, lettera e), sono concesse ai richiedenti che
-soddisfano le seguenti condizioni:
-a)
+f)
 
-nel caso del regime di transito comune su supporto cartaceo per merci
-trasportate per via aerea, il richiedente è una compagnia aerea ed è stabilito
-nel territorio doganale di una parte contraente;
+operano un numero significativo di voli tra aeroporti situati nelle parti contraenti;
 
-39
+43
 
 0.631.242.04
+g)
 
 Ordinamento generale delle dogane
 
-b)
+dimostrano di essere in grado di garantire che le indicazioni del documento
+di trasporto elettronico sono disponibili presso l’ufficio doganale di partenza
+all’aeroporto di partenza e presso l’ufficio doganale di destinazione
+all’aeroporto di destinazione e che tali indicazioni sono le stesse presso
+l’ufficio doganale di partenza e l’ufficio doganale di destinazione.
 
-nel caso del regime di transito comune basato su un manifesto elettronico per
-le merci trasportate per via aerea, il richiedente è una compagnia aerea che
-opera un numero significativo di voli tra aeroporti situati nelle parti contraenti ed è stabilito nel territorio doganale di una parte contraente o vi ha la
-propria sede legale, l’amministrazione centrale o una stabile organizzazione;
-
-c)
-
-il richiedente utilizza regolarmente il regime di transito comune o l’autorità
-doganale competente sa che è in grado di adempiere agli obblighi previsti da
-tale regime;
-
-d)
-
-il richiedente non ha commesso infrazioni gravi o ripetute della legislazione
-doganale o fiscale.
-
-4. Le autorizzazioni di cui all’articolo 55, lettera f), sono concesse ai richiedenti che
-soddisfano le seguenti condizioni:
-a)
-
-sono aziende ferroviarie;
-
-b)
-
-sono stabiliti nel territorio doganale di una parte contraente;
-
-c)
-
-utilizzano regolarmente il regime di transito o l’autorità doganale competente sa che sono in grado di adempiere agli obblighi previsti da tale regime e
-
-d)
-
-non hanno commesso infrazioni gravi o ripetute della legislazione doganale
-o fiscale.
-
-5. Le autorizzazioni sono concesse solo a condizione che l’autorità doganale ritenga
+6. Le autorizzazioni sono concesse solo a condizione che l’autorità doganale ritenga
 di essere in grado di vigilare sul regime di transito comune e di effettuare controlli
 senza uno sforzo amministrativo sproporzionato rispetto alle necessità della persona
 interessata.
@@ -2275,13 +2509,6 @@ Responsabilità del richiedente
 
 La persona che richiede l’utilizzo delle semplificazioni è responsabile, in applicazione delle disposizioni in vigore nelle parti contraenti e fatta salva l’applicazione
 eventuale di disposizioni penali:
-
-40
-
-Regime comune di transito. Conv.
-
-0.631.242.04
-
 a)
 
 dell’esattezza e della completezza delle informazioni indicate nella domanda;
@@ -2295,17 +2522,29 @@ Art. 61
 
 Autorità doganali competenti per la concessione dell’autorizzazione
 
-1. Le domande di semplificazione di cui all’articolo 55, lettera c), sono presentate
-alle autorità doganali competenti per la concessione dell’autorizzazione nel Paese in
-cui le operazioni di transito comune devono avere inizio.
-2. Le domande di semplificazione di cui all’articolo 55, lettera d), sono presentate
-alle autorità doganali competenti per la concessione dell’autorizzazione nel Paese in
-cui le operazioni di transito comune devono concludersi.
-3. Le domande di semplificazione di cui all’articolo 55, lettere a), b), e) e f), sono
-presentate alle autorità doganali competenti per il luogo in cui la contabilità principale del richiedente a fini doganali è conservata o accessibile e in cui almeno una
-parte delle attività oggetto dell’autorizzazione devono essere svolte.
+1. Le domande di semplificazione di cui all’articolo 55, paragrafo 1, lettera c), sono
+presentate alle autorità doganali competenti per la concessione dell’autorizzazione
+nel Paese in cui le operazioni di transito comune devono avere inizio.
+2. Le domande di semplificazione di cui all’articolo 55, paragrafo 1, lettera d), sono
+presentate alle autorità doganali competenti per la concessione dell’autorizzazione
+nel Paese in cui le operazioni di transito comune devono concludersi.
+3. Le domande di semplificazione di cui all’articolo 55, paragrafo 1, lettere a), b),
+e), f), h) e i), sono presentate alle autorità doganali competenti per il luogo in cui la
+44
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+contabilità principale del richiedente a fini doganali è conservata o accessibile e in
+cui almeno una parte delle attività oggetto dell’autorizzazione devono essere svolte.
 La contabilità principale del richiedente riguarda le scritture e i documenti che
 permettono all’autorità doganale di rilasciare l’autorizzazione.
+4. Qualora uno speditore autorizzato di cui all’articolo 55, paragrafo 1, lettera c) o
+un richiedente che presenti la semplificazione di cui all’articolo 55, primo comma,
+lettera c), presenti altresì la semplificazione di cui all’articolo 55, primo comma,
+lettera b), tale domanda può essere presentata all’autorità doganale competente a
+prendere una decisione nel paese in cui le operazioni di transito comune dello speditore autorizzato devono avere inizio.
 Art. 62
 
 Accettazione e rifiuto delle domande e concessione
@@ -2332,12 +2571,6 @@ data.
 Salvo ove altrimenti disposto dalla normativa doganale, la validità dell’autorizzazione non è limitata nel tempo.
 2. L’autorizzazione prende effetto a decorrere da una data diversa dalla data in cui il
 richiedente la riceve o si ritiene l’abbia ricevuta nei seguenti casi:
-41
-
-0.631.242.04
-
-Ordinamento generale delle dogane
-
 a)
 
 se l’autorizzazione avrà ripercussioni positive per il richiedente e quest’ultimo ha chiesto una diversa data di decorrenza degli effetti, nel qual
@@ -2349,15 +2582,18 @@ b)
 se un’autorizzazione precedente è stata emanata con una limitazione di tempo e l’unico scopo dell’autorizzazione attuale è prorogarne la validità, nel
 qual caso l’autorizzazione prende effetto a decorrere dal giorno successivo
 alla data di scadenza del periodo di validità dell’autorizzazione precedente;
+45
 
+0.631.242.04
 c)
+
+Art. 65
+
+Ordinamento generale delle dogane
 
 se l’effetto dell’autorizzazione è subordinato all’espletamento di determinate
 formalità da parte del richiedente, nel qual caso l’autorizzazione prende effetto a decorrere dalla data in cui il richiedente riceve, o si ritiene abbia ricevuto, la comunicazione dell’autorità doganale competente attestante che tutte
 le formalità sono state espletate in modo soddisfacente.
-
-Art. 65
-
 Annullamento, revoca e modifica delle autorizzazioni
 
 1. Il titolare di un’autorizzazione è tenuto a informare le autorità doganali di ogni
@@ -2399,13 +2635,7 @@ l’autorizzazione iniziale ha preso effetto, se non altrimenti specificato nell
 6. La revoca o la modifica di un’autorizzazione ha effetto a decorrere dalla data in
 cui il richiedente la riceve o si ritiene l’abbia ricevuta. Tuttavia, in casi eccezionali e
 nella misura in cui gli interessi legittimi del titolare dell’autorizzazione lo esigano, le
-autorità doganali possono rinviarne l’applicabilità a una data ulteriore conformemen42
-
-Regime comune di transito. Conv.
-
-0.631.242.04
-
-te ai termini in vigore nelle parti contraenti. La data di decorrenza degli effetti è
+autorità doganali possono rinviarne l’applicabilità a una data ulteriore conformemente ai termini in vigore nelle parti contraenti. La data di decorrenza degli effetti è
 indicata nella decisione relativa alla revoca o alla modifica dell’autorizzazione.
 Art. 66
 
@@ -2415,7 +2645,13 @@ Riesame di un’autorizzazione
 riesame nei seguenti casi:
 a)
 
+46
+
 in caso di modifiche della pertinente normativa che incidono sull’autorizzazione;
+
+Regime comune di transito. Conv.
+
+0.631.242.04
 
 b)
 
@@ -2463,13 +2699,6 @@ periodo di tempo di cui tale autorità necessita per stabilire se le condizioni 
 l’annullamento, la revoca o la modifica sono soddisfatte.
 Tuttavia, se l’autorità doganale ritiene che il titolare dell’autorizzazione possa non
 soddisfare i criteri di cui all’articolo 57, paragrafo 1, lettera b), l’autorizzazione è
-
-43
-
-0.631.242.04
-
-Ordinamento generale delle dogane
-
 sospesa fino a quando non sia accertato se un’infrazione grave o infrazioni reiterate
 sono state commesse da una delle seguenti persone:
 a)
@@ -2486,7 +2715,15 @@ c)
 la persona responsabile delle questioni doganali nella società che è titolare
 dell’autorizzazione di cui trattasi.
 
-2. Nei casi di cui all’articolo 67, paragrafo 1, lettere b) e c), il periodo di sospensione stabilito dall’autorità doganale competente a concedere l’autorizzazione corrisponde al periodo di tempo comunicato dal titolare dell’autorizzazione in conformità
+2. Nei casi di cui all’articolo 67, paragrafo 1, lettere b) e c), il periodo di sospensione stabilito dall’autorità doganale competente a concedere l’autorizzazione corri-
+
+47
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+sponde al periodo di tempo comunicato dal titolare dell’autorizzazione in conformità
 dell’articolo 67, paragrafo 2. Il periodo di sospensione può, se del caso, essere
 ulteriormente prorogato su richiesta del titolare dell’autorizzazione.
 Il periodo di sospensione può essere ulteriormente prorogato del periodo di tempo di
@@ -2523,32 +2760,28 @@ sospensione cessa alla data dell’annullamento, della revoca o della modifica.
 
 2. L’autorità doganale competente per la concessione dell’autorizzazione informa il
 titolare della stessa della fine del periodo di sospensione.
-
-44
-
-Regime comune di transito. Conv.
-
 Art. 70
-
-0.631.242.04
-
-Validità di un’autorizzazione
-
-Le autorità doganali possono accettare le domande di concessione di autorizzazioni
-di cui all’articolo 55 e concedere le autorizzazioni prima del 1° maggio 2016. Tali
-autorizzazioni sono concesse conformemente alle condizioni di cui alla presente
-appendice e non sono valide prima del 1° maggio 2016.
+Abrogato
 Art. 71
 
 Riesame delle autorizzazioni già in vigore al 1° maggio 2016
 
-1. Le autorizzazioni concesse in base all’articolo 55, lettere a), b), d) ed e), della
-Convenzione, quale modificata dalla decisione n. 1/2008 del 16 giugno 200866, che
-sono valide al 1° maggio 2016 e non hanno un periodo di validità limitato sono
-riesaminate entro il 1° maggio 2019.
-2. Le autorizzazioni concesse in base all’articolo 55, lettere a), b), d) ed e), della
-Convenzione, quale modificata dalla decisione n. 1/2008, che sono valide al
-1° maggio 2016 restano valide con le seguenti modalità:
+1. Le autorizzazioni che sono state concesse in base all’articolo 44, paragrafo 1,
+lettere a), b), d) o e) dell’appendice I della convenzione, quale modificata dalla
+decisione n. 1/2008, o sono state concesse in base all’articolo 44, paragrafo 1, lettera
+f), punti i) o ii) qualora sia stata utilizzata la procedura semplificata di livello 1 e che
+sono valide al 1o maggio 2016 e che non hanno un periodo di validità limitato sono
+riesaminate entro il 1o maggio 2019.
+
+48
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+2. Le autorizzazioni concesse in base all’articolo 44, paragrafo 1, lettere a), b), d) ed
+e), dell’appendice I della convenzione, quale modificata dalla decisione n. 1/2008,
+che sono valide al 1° maggio 2016 restano valide con le seguenti modalità:
 a)
 
 per le autorizzazioni che hanno un periodo di validità limitato: fino alla fine
@@ -2561,10 +2794,6 @@ per tutte le altre autorizzazioni: fino al riesame dell’autorizzazione.
 3. Le decisioni successive al riesame revocano le autorizzazioni oggetto del riesame
 e, se del caso, concedono nuove autorizzazioni. Tali decisioni sono notificate senza
 indugio ai titolari delle autorizzazioni.
-4. In deroga al paragrafo 1), le autorizzazioni concesse sulla base dell’articolo 55,
-lettera f), punti i) e ii), della Convenzione, quale modificata dalla decisione n.
-1/2008, che sono valide al 1° maggio 2016 restano valide dopo tale data e non
-devono essere riesaminate.
 Art. 72
 
 Conservazione della documentazione da parte delle autorità doganali
@@ -2581,16 +2810,9 @@ Art. 73
 Validità dei sigilli già in uso al 1° maggio 2016
 
 I sigilli doganali di cui all’articolo 38 e i sigilli di un modello particolare di cui
-all’articolo 82 conformi all’allegato A2 della Convenzione, quale modificata dalla
-decisione n. 1/2008, possono continuare a essere utilizzati fino a esaurimento delle
-scorte o fino al 1° maggio 2019, se questa data è anteriore.
-66 RU 2009 1325
-
-45
-
-0.631.242.04
-
-Ordinamento generale delle dogane
+all’articolo 82 conformi all’allegato II dell’appendice I della Convenzione, quale
+modificata dalla decisione n. 1/2008, possono continuare a essere utilizzati fino a
+esaurimento delle scorte o fino al 1° maggio 2019, se questa data è anteriore.
 
 Capitolo II: Garanzia globale ed esonero dalla garanzia
 Art. 74
@@ -2607,6 +2829,13 @@ Ai fini di tale calcolo si tiene conto dei tassi più elevati dell’obbligazion
 a merci del medesimo tipo nel Paese dell’ufficio doganale di garanzia e le merci
 unionali trasportate nel quadro della Convenzione sono trattate come merci non
 unionali.
+
+49
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
 Qualora l’ufficio doganale di garanzia non disponga delle informazioni necessarie
 per determinare l’importo di riferimento, tale importo è fissato a 10 000 EUR per
 ciascuna operazione di transito.
@@ -2621,28 +2850,41 @@ necessario, aggiorna tale importo.
 diventare esigibile non superi l’importo di riferimento.
 Tale persona informa l’ufficio doganale di garanzia quando l’importo di riferimento
 non è più a un livello sufficiente a coprire le sue operazioni.
-6. Il monitoraggio dell’importo di riferimento a copertura dell’importo dell’obbligazione che può diventare esigibile con riguardo alle merci vincolate al regime di
+6. A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui
+all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11
+aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e
+all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU
+L 99 del 15.4.2016, pag. 6), le autorità doganali effettuano il monitoraggio della
+garanzia.
+Il monitoraggio dell’importo di riferimento a copertura dell’importo dell’obbligazione che può diventare esigibile con riguardo alle merci vincolate al regime di
 transito comune è garantito tramite il sistema elettronico di cui all’articolo 4, paragrafo 1, per ciascuna operazione di transito al momento del vincolo delle merci al
 regime di transito comune.
+7. Il monitoraggio della garanzia per le merci vincolate al regime di transito comune
+facendo ricorso alla semplificazione di cui all’articolo 55, paragrafo 1, lettera f),
+durante il periodo che intercorre tra la scadenza dell’esonero di cui all’articolo 13,
+paragrafo 2, e la data di introduzione dell’aggiornamento del NCTS di cui
+all’allegato della decisione di esecuzione (UE) 2016/578, è assicurato da audit
+regolari e appropriati.
 Art. 75
 
 Livello della garanzia globale
 
 1. Il titolare del regime può essere autorizzato a usare una garanzia globale di importo ridotto o a beneficiare di un esonero dalla garanzia.
 2. L’importo della garanzia globale può essere ridotto:
+a)
 
-46
+50
+
+al 50 per cento dell’importo di riferimento determinato a norma dell’articolo
+74, qualora siano soddisfatte le condizioni seguenti:
+i) il richiedente tiene un sistema contabile compatibile con i principi contabili generalmente accettati applicati nella parte contraente in cui è
+tenuta la contabilità, consente i controlli doganali mediante audit e con-
 
 Regime comune di transito. Conv.
 
 0.631.242.04
 
-a)
-
-al 50 per cento dell’importo di riferimento determinato a norma dell’articolo
-74, qualora siano soddisfatte le condizioni seguenti:
-i) il richiedente tiene un sistema contabile compatibile con i principi contabili generalmente accettati applicati nella parte contraente in cui è
-tenuta la contabilità, consente i controlli doganali mediante audit e conserva una documentazione cronologica dei dati che fornisce una pista di
+serva una documentazione cronologica dei dati che fornisce una pista di
 controllo dal momento dell’inserimento dei dati nel fascicolo,
 ii) il richiedente dispone di un’organizzazione amministrativa che corrisponde al tipo e alla dimensione dell’impresa e che è adatta alla gestione dei flussi di merci, e di un sistema di controllo interno che consente
 di prevenire, individuare e correggere gli errori e di prevenire e individuare le transazioni illegali o fraudolente,
@@ -2655,7 +2897,6 @@ ai propri obblighi e adempiere ai propri impegni tenuto conto del tipo e
 del volume di attività commerciale, incluso il fatto di non aver registrato un attivo netto negativo, salvo nei casi in cui questo può essere coperto,
 vi) il richiedente può dimostrare di possedere risorse finanziarie sufficienti
 per ottemperare ai propri obblighi per l’importo di riferimento non coperto dalla garanzia;
-
 b)
 
 al 30 per cento dell’importo di riferimento determinato a norma dell’articolo
@@ -2669,20 +2910,17 @@ l’istruzione di informare le autorità doganali ogniqualvolta incontrino
 difficoltà nell’ottemperare alle norme doganali e stabilisce procedure
 per informare le autorità doganali di tali difficoltà,
 iv) il richiedente non è oggetto di una procedura fallimentare,
-
-47
+v) nei tre anni precedenti la presentazione della domanda il richiedente ha
+ottemperato ai propri obblighi finanziari per quanto riguarda il pagamento di obbligazioni riscosse per o in relazione all’importazione o
+all’esportazione di merci,
+vi) il richiedente dimostra, sulla base delle scritture e delle informazioni
+disponibili per gli ultimi tre anni precedenti la presentazione della
+51
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
-v)
-
-nei tre anni precedenti la presentazione della domanda il richiedente ha
-ottemperato ai propri obblighi finanziari per quanto riguarda il pagamento di obbligazioni riscosse per o in relazione all’importazione o
-all’esportazione di merci,
-vi) il richiedente dimostra, sulla base delle scritture e delle informazioni
-disponibili per gli ultimi tre anni precedenti la presentazione della
 domanda, che dispone di sufficiente capacità finanziaria per ottemperare ai propri obblighi e adempiere ai propri impegni tenuto conto del
 tipo e del volume di attività commerciale, incluso il fatto di non aver
 registrato un attivo netto negativo, salvo nei casi in cui questo può essere coperto,
@@ -2690,7 +2928,7 @@ vii) il richiedente può dimostrare di possedere risorse finanziarie sufficienti
 per ottemperare ai propri obblighi per la parte dell’importo di riferimento non coperta dalla garanzia;
 c)
 
-48
+52
 
 allo 0 per cento dell’importo di riferimento determinato a norma dell’articolo
 74, qualora siano soddisfatte le condizioni seguenti:
@@ -2713,17 +2951,17 @@ vii) il richiedente provvede affinché i dipendenti responsabili abbiano
 l’istruzione di informare le autorità doganali ogniqualvolta incontrino
 difficoltà nell’ottemperare alle norme doganali e stabilisce procedure
 per informare le autorità doganali di tali difficoltà,
-
-Regime comune di transito. Conv.
-
-0.631.242.04
-
 viii) il richiedente dispone di misure adeguate di sicurezza per proteggere il
 proprio sistema informatico contro qualsiasi manipolazione non autorizzata e tutelare la propria documentazione,
 ix) il richiedente non è oggetto di una procedura fallimentare,
 x) nei tre anni precedenti la presentazione della domanda il richiedente ha
 ottemperato ai propri obblighi finanziari per quanto riguarda il pagamento di obbligazioni riscosse per o in relazione all’importazione o
 all’esportazione di merci,
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
 xi) il richiedente dimostra, sulla base delle scritture e delle informazioni
 disponibili per gli ultimi tre anni precedenti la presentazione della
 domanda, che dispone di sufficiente capacità finanziaria per ottemperare ai propri obblighi e adempiere ai propri impegni tenuto conto del tipo
@@ -2770,13 +3008,7 @@ Art. 78
 Atto costitutivo della garanzia
 
 1. La garanzia globale è fornita sotto forma di un impegno assunto da un fideiussore
-utilizzando il formulario di cui all’appendice III, allegato C4. La prova di tale impe49
-
-0.631.242.04
-
-Ordinamento generale delle dogane
-
-gno è conservata dall’ufficio doganale di garanzia per il periodo di validità della
+utilizzando il formulario di cui all’appendice III, allegato C4. La prova di tale impegno è conservata dall’ufficio doganale di garanzia per il periodo di validità della
 garanzia.
 2. L’articolo 20, paragrafo 2, e l’articolo 22 si applicano mutatis mutandis.
 Art. 79
@@ -2785,6 +3017,12 @@ Certificati di garanzia globale e di esonero dalla garanzia
 
 1. Sulla base dell’autorizzazione, l’ufficio doganale di garanzia rilascia al titolare
 del regime uno o più certificati di garanzia globale redatti utilizzando il formulario
+53
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
 di cui all’appendice III, allegato C5, o uno o più certificati di esonero dalla garanzia
 redatti utilizzando il formulario di cui all’appendice III, allegato C6, al fine di consentire al titolare del regime di fornire la prova di una garanzia globale o di un
 esonero dalla garanzia nell’ambito dell’articolo 26, paragrafo 1, lettera b).
@@ -2815,15 +3053,9 @@ Art. 81
 
 Autorizzazione per l’uso di sigilli di un modello particolare
 
-1. Sono concesse autorizzazioni a norma dell’articolo 55, lettera b), a utilizzare
-sigilli di un modello particolare su mezzi di trasporto, container o imballaggi utilizzati per il regime di transito comune se le autorità doganali approvano i sigilli indicati nella domanda di autorizzazione.
-
-50
-
-Regime comune di transito. Conv.
-
-0.631.242.04
-
+1. Sono concesse autorizzazioni a norma dell’articolo 55, paragrafo 1, lettera b), a
+utilizzare sigilli di un modello particolare su mezzi di trasporto, container o imballaggi utilizzati per il regime di transito comune se le autorità doganali approvano i
+sigilli indicati nella domanda di autorizzazione.
 2. L’autorità doganale accetta, nel contesto dell’autorizzazione, i sigilli di un modello particolare approvati dalle autorità doganali di un altro Paese a meno che non
 disponga di informazioni indicanti che il particolare sigillo non è adatto ai fini
 doganali.
@@ -2833,6 +3065,12 @@ Formalità per l’uso di sigilli di un modello particolare
 
 1. I sigilli di un modello particolare devono essere conformi ai requisiti di cui
 all’articolo 38, paragrafo 1.
+54
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
 I sigilli certificati da un organismo competente conformemente alla norma internazionale ISO 17712:2013 «Container per il trasporto di merci – Sigilli meccanici»
 sono considerati conformi a tali requisiti.
 Per i trasporti effettuati in container si utilizzano, nella più ampia misura possibile,
@@ -2840,7 +3078,7 @@ sigilli con caratteristiche di alta sicurezza.
 2. I sigilli di un modello particolare recano una delle seguenti indicazioni:
 a)
 
-il nome della persona autorizzata a usarli in conformità dell’articolo 55, lettera b);
+il nome della persona autorizzata a usarli in conformità dell’articolo 55, paragrafo 1, lettera b);
 
 b)
 
@@ -2850,8 +3088,10 @@ doganale del Paese di partenza è in grado di identificare la persona interessat
 3. Il titolare del regime indica il numero e i singoli identificatori dei sigilli di un
 modello particolare nella dichiarazione di transito e appone i sigilli al più tardi al
 momento dello svincolo delle merci per il regime di transito comune.
-4. I sigilli di un modello particolare conformi all’allegato II della presente appendice, quale modificata dalla decisione n. 1/2008, possono continuare a essere utilizzati
-fino a esaurimento delle scorte o fino al 1° maggio 2019, se questa data è anteriore.
+4. I sigilli di un modello particolare conformi all’allegato II dell’appendice I della
+convenzione, quale modificata dalla decisione n. 1/2008, possono continuare a
+essere utilizzati fino a esaurimento delle scorte o fino al 1° maggio 2019, se questa
+data è anteriore.
 Art. 83
 
 Vigilanza doganale per l’uso di sigilli di un modello particolare
@@ -2878,15 +3118,15 @@ d)
 
 sorveglia l’uso dei sigilli di un modello particolare da parte di persone autorizzate in conformità dell’articolo 81.
 
-51
+Se necessario, le parti contraenti possono di comune accordo stabilire un sistema di
+numerazione comune e definire l’uso di caratteristiche di sicurezza e tecnologie
+comuni.
+
+55
 
 0.631.242.04
 
 Ordinamento generale delle dogane
-
-Se necessario, le parti contraenti possono di comune accordo stabilire un sistema di
-numerazione comune e definire l’uso di caratteristiche di sicurezza e tecnologie
-comuni.
 
 Capitolo IV: Qualifica di speditore autorizzato
 Art. 84
@@ -2894,9 +3134,8 @@ Art. 84
 Autorizzazioni che conferiscono la qualifica di speditore autorizzato
 per il vincolo delle merci al regime di transito comune
 
-La qualifica di speditore autorizzato di cui all’articolo 55, lettera c), è concessa
-unicamente ai richiedenti che sono autorizzati a fornire una garanzia globale o a
-fruire di un esonero dalla garanzia di cui all’articolo 55, lettera a).
+La qualifica di speditore autorizzato di cui all’articolo 55, paragrafo 1, lettera c), è
+concessa unicamente ai richiedenti che sono autorizzati a fornire una garanzia globale o a fruire di un esonero dalla garanzia di cui all’articolo 55, paragrafo 1, lettera a).
 Art. 85
 
 Contenuto dell’autorizzazione per la qualifica di speditore
@@ -2938,18 +3177,16 @@ di uno speditore autorizzato
 1. Lo speditore autorizzato che intende vincolare delle merci al regime di transito
 comune presenta una dichiarazione di transito all’ufficio doganale di partenza. Lo
 speditore autorizzato non deve avviare l’operazione di transito comune prima della
-scadenza del termine specificato nell’autorizzazione di cui all’articolo 55, lettera c).
+scadenza del termine specificato nell’autorizzazione di cui all’articolo 55, paragrafo
+1, lettera c).
 2. Lo speditore autorizzato inserisce le seguenti informazioni nel sistema di transito
 elettronico:
+
+56
+
 a)
 
-52
-
 l’itinerario, se prescritto in conformità dell’articolo 33, paragrafo 2;
-
-Regime comune di transito. Conv.
-
-0.631.242.04
 
 b)
 
@@ -2959,9 +3196,19 @@ c)
 
 ove del caso, il numero e i singoli identificatori dei sigilli.
 
+Regime comune di transito. Conv.
+
+0.631.242.04
+
 3. Lo speditore autorizzato stampa un documento di accompagnamento transito solo
 dopo aver ricevuto la notifica dello svincolo delle merci per il regime di transito
 comune dall’ufficio doganale di partenza.
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui
+all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11
+aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e
+all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU
+L 99 del 15.4.2016, pag. 6), lo speditore autorizzato stampa un documento di accompagnamento transito, a condizione che abbia ricevuto la notifica dello svincolo
+delle merci per il regime di transito comune dall’ufficio doganale di partenza.
 
 Capitolo V: Qualifica di destinatario autorizzato
 Art. 87
@@ -2970,15 +3217,16 @@ Autorizzazioni che conferiscono la qualifica di destinatario
 autorizzato a ricevere merci che circolano in regime di transito
 comune
 
-La qualifica di destinatario autorizzato di cui all’articolo 55, lettera d), è concessa
-unicamente ai richiedenti che dichiarano che riceveranno regolarmente merci vincolate a un regime di transito comune.
+La qualifica di destinatario autorizzato di cui all’articolo 55, paragrafo 1, lettera d), è
+concessa unicamente ai richiedenti che dichiarano che riceveranno regolarmente
+merci vincolate a un regime di transito comune.
 Art. 88
 
 Formalità per le merci che circolano in regime di transito comune
 ricevute da un destinatario autorizzato
 
 1. Al momento dell’arrivo delle merci in un luogo precisato nell’autorizzazione di
-cui all’articolo 55, lettera d), il destinatario autorizzato è tenuto a:
+cui all’articolo 55, paragrafo 1, lettera d), il destinatario autorizzato è tenuto a:
 a)
 
 informare senza indugio l’ufficio doganale di destinazione dell’arrivo delle
@@ -3007,15 +3255,16 @@ nei locali del destinatario autorizzato, esso informa di tale arrivo l’ufficio
 di partenza.
 3. Se l’ufficio doganale di destinazione ha ricevuto i risultati dell’ispezione delle
 merci di cui al paragrafo 1, lettera d), esso invia i risultati del controllo all’ufficio
-doganale di partenza al massimo entro il sesto giorno successivo al giorno in cui le
-merci sono state consegnate al destinatario autorizzato.
 
-53
+57
 
 0.631.242.04
-Art. 89
 
 Ordinamento generale delle dogane
+
+doganale di partenza al massimo entro il sesto giorno successivo al giorno in cui le
+merci sono state consegnate al destinatario autorizzato.
+Art. 89
 
 Contenuto dell’autorizzazione
 
@@ -3050,12 +3299,18 @@ da un destinatario autorizzato
 
 1. Si considera che il titolare del regime abbia rispettato i propri obblighi e il regime
 di transito comune si considera concluso in conformità dell’articolo 48, paragrafo 1,
-quando le merci sono state presentate intatte al destinatario autorizzato come previsto all’articolo 55, lettera d), della presente appendice, nel luogo precisato nell’autorizzazione entro il termine fissato in conformità dell’articolo 34.
+quando le merci sono state presentate intatte al destinatario autorizzato come previsto all’articolo 55, paragrafo 1, lettera d), della presente appendice, nel luogo precisato nell’autorizzazione entro il termine fissato in conformità dell’articolo 34.
 2. Su richiesta del trasportatore, il destinatario autorizzato rilascia una ricevuta che
 certifica l’arrivo delle merci in un luogo specificato nell’autorizzazione di cui
-all’articolo 55, lettera d), e contiene un riferimento all’MRN dell’operazione di
-transito comune. La ricevuta è redatta utilizzando il formulario di cui all’appendice
-III, allegato B10.
+all’articolo 55, paragrafo 1, lettera d), e contiene un riferimento all’MRN
+dell’operazione di transito comune. La ricevuta è redatta utilizzando il formulario di
+cui all’appendice III, allegato B10.
+
+58
+
+Regime comune di transito. Conv.
+
+0.631.242.04
 
 Capitolo VI:
 Regime di transito comune su supporto cartaceo per le merci
@@ -3072,13 +3327,7 @@ trasportate per ferrovia
 La lettera di vettura CIM è considerata una dichiarazione di transito ai fini del regime di transito comune su supporto cartaceo per le merci trasportate per ferrovia a
 condizione che sia utilizzata per le operazioni di trasporto effettuate da aziende
 ferroviarie autorizzate che cooperano fra loro.
-54
-
-Regime comune di transito. Conv.
-
 Art. 92
-
-0.631.242.04
 
 Uffici contabili delle aziende ferroviarie autorizzate e controllo
 doganale
@@ -3113,6 +3362,12 @@ delle parti contraenti e le merci entrano in detto territorio doganale, qualsias
 altra azienda ferroviaria autorizzata stabilita in un Paese e a nome della quale
 la casella 58b è compilata da un’azienda ferroviaria di un Paese terzo.
 
+59
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
 2. Il titolare del regime si assume la responsabilità della dichiarazione implicita
 secondo la quale anche le aziende ferroviarie successive o sostitutive che partecipano all’operazione di transito comune su supporto cartaceo soddisfano i requisiti del
 regime di transito comune su supporto cartaceo per le merci trasportate per ferrovia.
@@ -3127,13 +3382,6 @@ dell’autorità doganale per eventuali obbligazioni.
 2. Fatti salvi gli obblighi del titolare del regime di cui all’articolo 8, anche le altre
 aziende ferroviarie autorizzate che prendono in consegna le merci durante l’operazione di trasporto e che sono indicate nella casella 57 della lettera di vettura CIM
 sono responsabili della corretta applicazione del regime di transito comune su supporto cartaceo per le merci trasportate per ferrovia.
-
-55
-
-0.631.242.04
-
-Ordinamento generale delle dogane
-
 3. Le aziende ferroviarie autorizzate, in cooperazione tra loro, gestiscono un sistema
 convenuto di comune accordo per verificare e indagare le irregolarità dei loro movimenti di merci e sono responsabili:
 a)
@@ -3171,6 +3419,12 @@ Art. 96
 Modifica del contratto di trasporto
 
 Se un contratto di trasporto è modificato in modo da far terminare:
+60
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
 a)
 
 all’interno del territorio doganale di una parte contraente un’operazione di
@@ -3184,12 +3438,6 @@ trasporto che doveva concludersi al suo interno,
 le aziende ferroviarie autorizzate possono procedere all’esecuzione del contratto
 modificato soltanto previo accordo dell’ufficio doganale di partenza.
 In tutti gli altri casi le aziende ferroviarie autorizzate possono procedere all’esecuzione del contratto modificato. Esse comunicano immediatamente all’ufficio doganale di partenza l’avvenuta modifica.
-
-56
-
-Regime comune di transito. Conv.
-
-0.631.242.04
 
 Sezione 2: Circolazione delle merci tra le parti contraenti
 Art. 97
@@ -3214,9 +3462,9 @@ Il codice «T2» o «T2F» è autenticato con il timbro dell’ufficio doganale 
 3. Fatti salvi i casi di cui al paragrafo 2, le merci che circolano tra due punti
 dell’Unione transitando nel territorio di uno o più Paesi di transito comune e le merci
 che circolano con partenza dall’Unione a destinazione di un Paese di transito comune sono vincolate, secondo le modalità stabilite da ciascuno Stato membro
-dell’Unione e per l’intero percorso dalla stazione di partenza a quella di arrivo, alla
-procedura T2 senza la necessità di presentare all’ufficio doganale di partenza la
-lettera di vettura CIM relativa a tali merci.
+dell’Unione europea e per l’intero percorso dalla stazione di partenza a quella di
+arrivo, alla procedura T2 senza la necessità di presentare all’ufficio doganale di
+partenza la lettera di vettura CIM relativa a tali merci.
 Nel caso di merci che circolano tra due punti dell’Unione transitando nel territorio di
 uno o più Paesi di transito comune non è necessario apporre le etichette di cui
 all’articolo 95.
@@ -3224,7 +3472,15 @@ all’articolo 95.
 della Convenzione, l’ufficio doganale di partenza indica nell’esemplare 3 della
 lettera di vettura CIM che le merci cui fa riferimento tale documento circolano sotto
 la procedura T2. A tal fine esso appone in maniera ben visibile nella casella riservata
-alla dogana il codice «T2» o «T2F», a seconda del caso, il timbro dell’ufficio doganale di partenza e la firma del funzionario competente. Per le merci che circolano
+alla dogana il codice «T2» o «T2F», a seconda del caso, il timbro dell’ufficio doga-
+
+61
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+nale di partenza e la firma del funzionario competente. Per le merci che circolano
 sotto la procedura T1 non è necessario apporre il codice «T1» sul detto documento.
 5. Tutti gli esemplari della lettera di vettura CIM sono restituiti alla persona interessata.
 6. Ciascun Paese di transito comune ha la facoltà di prevedere che le merci che
@@ -3232,13 +3488,6 @@ circolano vincolate alla procedura T1 possano essere trasportate sotto tale proc
 senza la necessità di presentare la lettera di vettura CIM all’ufficio doganale di
 partenza.
 7. Per quanto riguarda le merci di cui ai paragrafi 2, 3 e 5, l’ufficio doganale competente per la stazione di destinazione assume il ruolo di ufficio doganale di destinazione. Se tuttavia le merci sono immesse in libera pratica o vincolate a un altro
-
-57
-
-0.631.242.04
-
-Ordinamento generale delle dogane
-
 regime in una stazione intermedia, l’ufficio doganale competente per tale stazione
 assume il ruolo di ufficio doganale di destinazione.
 Art. 98
@@ -3281,6 +3530,12 @@ assume il ruolo di ufficio doganale di destinazione.
 3. Nel caso di cui all’articolo 97, paragrafo 3, non è necessario espletare alcuna
 formalità presso l’ufficio doganale di destinazione.
 
+62
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
 Sezione 3:
 Trasporto di merci a destinazione di o in provenienza da paesi terzi
 Art. 101
@@ -3293,13 +3548,7 @@ contraente e deve terminare in un Paese terzo, si applicano gli articoli 97 e 98
 merci in regime di transito comune su supporto cartaceo per le merci trasportate per
 ferrovia lasciano il territorio di una parte contraente assume il ruolo di ufficio doganale di destinazione.
 3. Non è necessario espletare alcuna formalità presso tale ufficio doganale.
-58
-
-Regime comune di transito. Conv.
-
 Art. 102
-
-0.631.242.04
 
 Trasporto di merci in provenienza da paesi terzi
 
@@ -3333,6 +3582,12 @@ paragrafo 1, sono considerate come circolanti sotto la procedura T1, a meno che 
 posizione doganale di merci unionali sia stabilita conformemente alle disposizioni
 dell’appendice II.
 
+63
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
 Sezione 4: Altre disposizioni
 Art. 105
 
@@ -3345,13 +3600,6 @@ riferisce oppure, se del caso, il numero del container contenente le merci.
 2. Per le operazioni di trasporto che hanno inizio all’interno del territorio delle parti
 contraenti e che riguardano allo stesso tempo merci che circolano sotto la procedura
 T1 e merci che circolano sotto la procedura T2, sono redatte distinte di carico separate.
-
-59
-
-0.631.242.04
-
-Ordinamento generale delle dogane
-
 I numeri d’ordine delle distinte di carico relative a ciascuno dei due tipi di merci
 sono indicati nella casella riservata alla descrizione delle merci nella lettera di vettura CIM.
 3. Le distinte di carico che accompagnano la lettera di vettura CIM costituiscono
@@ -3381,6 +3629,12 @@ siano accettate dalle aziende ferroviarie in una stazione ferroviaria e caricate
 vagoni, tali aziende ferroviarie assumono la responsabilità del pagamento
 dell’obbligazione in caso di infrazioni o irregolarità commesse durante il percorso
 ferroviario, nel caso in cui non esista una garanzia valida nel Paese in cui
+64
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
 l’infrazione o l’irregolarità è stata o si ritiene sia stata commessa e nella misura in
 cui risulti impossibile recuperare tali importi a carico del titolare del regime.
 Art. 107
@@ -3389,23 +3643,20 @@ Speditore autorizzato e destinatario autorizzato
 
 1. Quando la presentazione della lettera di vettura CIM come dichiarazione di
 transito e delle merci all’ufficio doganale di partenza non è richiesta per le merci che
-devono essere vincolate da uno speditore autorizzato di cui all’articolo 55, lettera c),
-al regime di transito comune su supporto cartaceo per le merci trasportate per ferrovia, l’ufficio doganale di partenza adotta le misure necessarie per assicurare che gli
-esemplari 1, 2 e 3 della lettera di vettura CIM rechino, a seconda del caso, il codice
-«T1», «T2» o «T2F».
-2. Quando le merci arrivano nel luogo di un destinatario autorizzato di cui all’articolo 55, lettera d), le autorità doganali possono prevedere che, in deroga all’arti60
-
-Regime comune di transito. Conv.
-
-0.631.242.04
-
-colo 88, gli esemplari 2 e 3 della lettera di vettura CIM siano consegnati direttamente dalle aziende ferroviarie autorizzate o dall’impresa di trasporto all’ufficio
-doganale di destinazione.
+devono essere vincolate da uno speditore autorizzato di cui all’articolo 55, paragrafo
+1, lettera c), al regime di transito comune su supporto cartaceo per le merci trasportate per ferrovia, l’ufficio doganale di partenza adotta le misure necessarie per assicurare che gli esemplari 1, 2 e 3 della lettera di vettura CIM rechino, a seconda del
+caso, il codice «T1», «T2» o «T2F».
+2. Quando le merci arrivano nel luogo di un destinatario autorizzato di cui
+all’articolo 55, paragrafo 1, lettera d), le autorità doganali possono prevedere che, in
+deroga all’articolo 88, gli esemplari 2 e 3 della lettera di vettura CIM siano consegnati direttamente dalle aziende ferroviarie autorizzate o dall’impresa di trasporto
+all’ufficio doganale di destinazione.
 
 Capitolo VII:
 Regime di transito comune su supporto cartaceo per le merci
-trasportate per via aerea e regime di transito comune basato
-su un manifesto elettronico per le merci trasportate per via aerea
+trasportate per via aerea, regime di transito comune basato su
+un manifesto elettronico per le merci trasportate per via aerea e regime
+di transito comune basato su documento di trasporto elettronico come
+dichiarazione di transito per il trasporto aereo
 Art. 108
 
 Manifesto come dichiarazione di transito ai fini dell’utilizzo
@@ -3415,18 +3666,24 @@ trasportate per via aerea
 1. Una compagnia aerea può essere autorizzata a utilizzare come dichiarazione di
 transito il manifesto delle merci il cui contenuto corrisponda al formulario di cui
 all’allegato 9, appendice 3, della Convenzione sull’aviazione civile internazionale,
-firmata a Chicago il 7 dicembre 194467.
-2. L’autorizzazione di cui all’articolo 55, lettera e), relativa al regime di transito
-comune su supporto cartaceo per merci trasportate per via aerea indica la forma del
-manifesto e gli aeroporti di partenza e di destinazione delle operazioni di transito
-comune. La compagnia aerea autorizzata per tale regime a norma dell’articolo 55,
-lettera e), invia una copia autenticata dell’autorizzazione alle autorità doganali
-competenti di ciascun aeroporto interessato.
+firmata a Chicago il 7 dicembre 194466.
+2. L’autorizzazione di cui all’articolo 55, paragrafo 1, lettera e), relativa al regime di
+transito comune su supporto cartaceo per merci trasportate per via aerea indica la
+forma del manifesto e gli aeroporti di partenza e di destinazione delle operazioni di
+transito comune. La compagnia aerea autorizzata per tale regime a norma
+dell’articolo 55, lettera e), invia una copia autenticata dell’autorizzazione alle autorità doganali competenti di ciascun aeroporto interessato.
 3. Se un’operazione di trasporto riguarda sia merci che circolano sotto la procedura
 T1 sia merci che circolano sotto la procedura T2 tra un territorio fiscale speciale e
 un’altra parte del territorio doganale dell’Unione che non sia un territorio fiscale
 speciale, tali merci sono elencate in manifesti distinti.
+66 RS 0.748.0
+
+65
+
+0.631.242.04
 Art. 109
+
+Ordinamento generale delle dogane
 
 Formalità che devono essere espletate dalla compagnia aerea
 
@@ -3457,14 +3714,6 @@ l’aeroporto di partenza e l’aeroporto di destinazione.
 
 2. Oltre alle informazioni di cui al paragrafo 1, per ogni spedizione la compagnia
 aerea specifica nel manifesto le seguenti informazioni:
-67 RS 0.748.0
-
-61
-
-0.631.242.04
-
-Ordinamento generale delle dogane
-
 a)
 
 il numero della lettera di vettura aerea;
@@ -3498,6 +3747,9 @@ di transito su supporto cartaceo per merci trasportate per via aerea
 sono stati loro presentati nel mese precedente e lo trasmettono alle autorità doganali
 di ciascun aeroporto di partenza.
 2. Tale elenco comprende per ciascun manifesto le informazioni seguenti:
+
+66
+
 a)
 
 il numero del manifesto;
@@ -3506,6 +3758,8 @@ b)
 
 il codice che lo identifica come dichiarazione di transito conformemente
 all’articolo 109, paragrafo 1, lettere a) e b);
+
+Regime comune di transito. Conv.
 
 c)
 
@@ -3519,32 +3773,35 @@ e)
 
 la data del volo.
 
-3. L’autorizzazione di cui all’articolo 55, lettera e), relativa al regime di transito
-comune su supporto cartaceo per merci trasportate per via aerea può anche prevedere
-che le compagnie aeree stesse possano trasmettere l’elenco di cui al paragrafo 1 del
-presente articolo alle autorità doganali competenti di ciascun aeroporto di partenza.
+0.631.242.04
+
+3. L’autorizzazione di cui all’articolo 55, paragrafo 1, lettera e), relativa al regime di
+transito comune su supporto cartaceo per merci trasportate per via aerea può anche
+prevedere che le compagnie aeree stesse possano trasmettere l’elenco di cui al paragrafo 1 del presente articolo alle autorità doganali competenti di ciascun aeroporto di
+partenza.
 4. In caso di constatazione di irregolarità rispetto alle informazioni contenute nei
 manifesti che figurano in tale elenco, le autorità doganali competenti dell’aeroporto
 di destinazione informano le autorità doganali competenti dell’aeroporto di partenza
 e l’autorità doganale competente che ha rilasciato l’autorizzazione, facendo riferimento in particolare alle lettere di vettura aerea relative alle merci che hanno dato
 luogo alle constatazioni.
-
-62
-
-Regime comune di transito. Conv.
-
 Art. 111
-
-0.631.242.04
 
 Manifesto elettronico come dichiarazione di transito ai fini
 dell’utilizzo del regime di transito comune per le merci trasportate
 per via aerea
 
-1. La compagnia aerea trasmette all’aeroporto di destinazione il manifesto redatto
+1. Una compagnia aerea può essere autorizzata ad utilizzare un manifesto elettronico come dichiarazione di transito ai fini dell’utilizzo del regime di transito comune
+per le merci trasportate per via aerea.
+2. Nel momento in cui accettano la domanda di autorizzazione, le autorità doganali
+competenti notificano tale domanda agli altri paesi sul cui territorio sono situati gli
+aeroporti di partenza e di destinazione collegati da sistemi elettronici che consentono
+lo scambio di informazioni.
+A condizione che ricevano alcuna obiezione entro 60 giorni, le autorità doganali
+competenti rilasciano l’autorizzazione.
+3. La compagnia aerea trasmette all’aeroporto di destinazione il manifesto redatto
 all’aeroporto di partenza utilizzando un sistema elettronico che consente lo scambio
 di informazioni.
-2. La compagnia aerea inserisce uno dei seguenti codici accanto ai pertinenti articoli
+4. La compagnia aerea inserisce uno dei seguenti codici accanto ai pertinenti articoli
 nel manifesto:
 a)
 
@@ -3552,15 +3809,22 @@ a)
 
 b)
 
-«T2» o «T2F», secondo il caso, se le merci circolano sotto la procedura T2
-nei casi in cui, conformemente alle disposizioni unionali, l’apposizione di
-tale codice è obbligatoria;
+il codice «T2» o «T2F», secondo il caso, se le merci circolano sotto la procedura T2 e qualora ai sensi delle disposizioni unionali, l’apposizione di tale
+codice è obbligatoria;
 
 c)
 
-«TD» per le merci che circolano già vincolate a un regime di transito. In tali
-casi la compagnia aerea indica anche il codice «TD» nella lettera di vettura
-aerea corrispondente, nonché un riferimento alla procedura utilizzata, il numero e la data della dichiarazione di transito o del documento di trasferimento e il nome dell’ufficio di emissione;
+«TD» per le merci che circolano già vincolate a un regime di transito; in tali
+casi la compagnia aerea indica il codice «TD» anche nella lettera di vettura
+aerea corrispondente, nonché un riferimento alla procedura, il numero e la
+data della dichiarazione di transito o del documento di trasferimento e il
+nome dell’ufficio di emissione;
+
+67
+
+0.631.242.04
+
+Ordinamento generale delle dogane
 
 d)
 
@@ -3569,31 +3833,118 @@ per le merci unionali non vincolate a un regime di transito;
 
 e)
 
-«X» per le merci unionali destinate all’esportazione che non sono vincolate a
-un regime di transito.
+«X» per le merci unionali la cui esportazione è stata conclusa e l’uscita confermata e che non sono vincolate a un regime di transito.
 
-3. Il manifesto riporta inoltre le informazioni di cui all’articolo 109, paragrafo 1,
+5. Il manifesto riporta inoltre le informazioni di cui all’articolo 109, paragrafo 1,
 lettere da c) a f), e paragrafo 2.
-4. Il regime di transito comune è considerato concluso quando il manifesto trasmesso mediante un sistema elettronico che consente lo scambio di informazioni è a
+6. Il regime di transito comune è considerato concluso quando il manifesto trasmesso mediante un sistema elettronico che consente lo scambio di informazioni è a
 disposizione delle autorità doganali competenti dell’aeroporto di destinazione e le
 merci sono state loro presentate.
-5. Le scritture tenute dalla compagnia aerea che consentono alle autorità doganali
+7. Le scritture tenute dalla compagnia aerea che consentono alle autorità doganali
 competenti di effettuare controlli efficaci contengono almeno le informazioni di cui
 ai paragrafi 2 e 3.
 Ove necessario, le autorità doganali competenti dell’aeroporto di destinazione trasmettono alle autorità doganali competenti dell’aeroporto di partenza, a fini di verifica, le informazioni pertinenti dei manifesti ricevuti tramite un sistema elettronico
 che consente lo scambio di informazioni.
-6. La compagnia aerea notifica alle autorità doganali competenti qualsiasi infrazione
+8. La compagnia aerea notifica alle autorità doganali competenti qualsiasi infrazione
 o irregolarità.
-7. Le autorità doganali competenti dell’aeroporto di destinazione notificano non
+9. Le autorità doganali competenti dell’aeroporto di destinazione notificano non
 appena possibile ogni infrazione o irregolarità alle autorità doganali competenti
 dell’aeroporto di partenza e all’autorità doganale competente che ha rilasciato
 l’autorizzazione.
+Art. 111bis
 
-63
+Consultazione preliminare all’autorizzazione di utilizzare
+un documento di trasporto elettronico come dichiarazione di transito
+per il trasporto aereo
+
+1. Dopo aver esaminato se le condizioni di cui all’articolo 57, paragrafo 4, per
+l’autorizzazione relativa all’uso di un documento di trasporto elettronico come
+dichiarazione di transito per il trasporto aereo di cui all’articolo 55, paragrafo 1,
+lettera h), sono soddisfatte, l’autorità doganale competente a concedere l’autorizzazione consulta l’autorità doganale presso gli aeroporti di partenza e di destinazione.
+Se, a seguito dell’esame di cui al primo comma, l’autorità doganale consultata
+stabilisce che il richiedente non soddisfa uno o più dei criteri e delle condizioni
+previsti per la concessione di tale autorizzazione, i risultati debitamente documentati
+e giustificati di tale esame sono trasmessi all’autorità doganale competente a concedere l’autorizzazione.
+2. Il termine per la consultazione è di 45 giorni a decorrere dalla data della comunicazione, da parte dell’autorità doganale competente a concedere l’autorizzazione,
+delle condizioni che devono essere esaminate dall’autorità consultata.
+3. Il termine stabilito per la consultazione a norma del paragrafo 2 può essere prorogato dall’autorità doganale competente a concedere l’autorizzazione in uno dei
+seguenti casi:
+68
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+a)
+
+se, a causa della natura degli esami da effettuare, l’autorità consultata necessita di più tempo;
+
+b)
+
+se il richiedente effettua adeguamenti al fine di assicurare il rispetto delle
+condizioni e dei criteri di cui al paragrafo 1 e ne informa l’autorità doganale
+competente a concedere l’autorizzazione, che a sua volta ne informa l’autorità doganale consultata.
+
+4. Se l’autorità doganale consultata non reagisce entro il termine stabilito per la
+consultazione a norma del paragrafo 2, le condizioni oggetto della consultazione
+sono considerate soddisfatte.
+5. La procedura di consultazione di cui ai paragrafi da 1 a 4 può essere altresì applicata ai fini del riesame e del monitoraggio.
+Art. 111ter
+
+Formalità per l’uso di un documento di trasporto elettronico come
+dichiarazione di transito per il trasporto aereo
+
+1. Le merci sono svincolate per il regime di transito comune quando le indicazioni
+del documento di trasporto elettronico sono state messe a disposizione dell’ufficio
+doganale di partenza all’aeroporto secondo le modalità definite nell’autorizzazione.
+2. Se le merci devono essere vincolate al regime di transito comune, il titolare del
+regime inserisce gli appositi codici accanto ai pertinenti articoli del documento di
+trasporto elettronico:
+a)
+
+«T1» – merci non aventi la posizione doganale di merci unionali che sono
+vincolate al regime di transito comune;
+
+b)
+
+«T2» – merci aventi la posizione doganale di merci unionali che sono vincolate al regime di transito comune;
+
+c)
+
+«T2F» – merci aventi la posizione doganale di merci unionali che sono trasferite da una parte del territorio doganale dell’Unione in cui non si applicano le disposizioni della direttiva 2006/112/CE del Consiglio67 o della direttiva 2008/118/CE del Consiglio68 a un paese di transito comune;
+
+d)
+
+«C» – merci unionali non vincolate ad un regime di transito;
+
+e)
+
+«TD» – merci già vincolate a un regime di transito;
+
+f)
+
+«X» – merci unionali la cui esportazione è stata conclusa e l’uscita confermata e che non sono vincolate a un regime di transito.
+
+3. Il regime di transito comune si conclude nel momento in cui le merci sono presentate all’ufficio doganale di destinazione all’aeroporto e le indicazioni del documento di trasporto elettronico sono state messe a disposizione di tale ufficio doganale secondo le modalità definite nell’autorizzazione.
+
+67
+68
+
+Direttiva 2006/112/CE del Consiglio, del 28 novembre 2006, relativa al sistema comune
+d’imposta sul valore aggiunto (GU L 347 dell’11.12.2006, pag. 1).
+Direttiva 2008/118/CE del Consiglio, del 16 dicembre 2008, relativa al regime generale
+delle accise e che abroga la direttiva 92/12/CEE (GU L 9 del 14.1.2009, pag. 12).
+
+69
 
 0.631.242.04
 
 Ordinamento generale delle dogane
+
+4. Il titolare del regime notifica immediatamente agli uffici doganali di partenza e di
+destinazione qualsiasi infrazione e irregolarità.
+5. Il regime di transito comune si considera appurato, a meno che le autorità doganali non siano state informate o abbiano stabilito che il regime non si è concluso
+correttamente.
 
 Titolo IV: Obbligazione e recupero
 Capitolo I: Obbligazione e debitore
@@ -3633,6 +3984,9 @@ delle autorità doganali.
 Le merci sono considerate irrimediabilmente perdute quando sono inutilizzabili da
 parte di qualsiasi persona.
 3. L’obbligazione sorge nel momento in cui:
+
+70
+
 a)
 
 le merci sono state sottratte al regime di transito comune o nel momento in
@@ -3644,14 +3998,15 @@ b)
 una dichiarazione doganale è stata accettata per il vincolo delle merci a un
 regime di transito comune qualora risulti a posteriori che una delle condizioni stabilite per il vincolo delle merci a tale regime non era realmente soddisfatta.
 
+Regime comune di transito. Conv.
+
 Art. 113
+
+0.631.242.04
 
 Identificazione del debitore
 
 1. Il debitore è uno dei seguenti:
-
-64
-
 a)
 
 la persona tenuta a osservare le condizioni stabilite per il vincolo delle merci
@@ -3663,10 +4018,6 @@ qualsiasi persona che sapeva o avrebbe dovuto ragionevolmente sapere che
 una condizione prevista dalla Convenzione non era stata rispettata e che ha
 agito per conto della persona tenuta a rispettare tale condizione, o che ha
 partecipato all’atto che ha dato luogo al mancato rispetto di tale condizione;
-
-Regime comune di transito. Conv.
-
-0.631.242.04
 
 c)
 
@@ -3711,8 +4062,12 @@ a)
 sette mesi a decorrere dalla data ultima in cui le merci avrebbero dovuto essere presentate all’ufficio doganale di destinazione, salvo nel caso in cui,
 prima della scadenza di tale termine, una richiesta di trasferire il recupero
 dell’obbligazione di cui all’articolo 50 sia stata inviata all’autorità competente del luogo in cui, in base alle prove ottenute dall’autorità doganale del Paese di partenza, si sono verificati i fatti che hanno fatto sorgere l’obbligazione, nel qual caso tale termine è prorogato al massimo di un mese;
+71
 
+0.631.242.04
 b)
+
+Ordinamento generale delle dogane
 
 un mese a decorrere dalla scadenza del termine di cui all’articolo 49, paragrafo 4, entro cui il titolare del regime è tenuto a rispondere alla richiesta di
 informazioni necessarie all’appuramento del regime, qualora all’autorità
@@ -3722,12 +4077,6 @@ e il titolare del regime non abbia fornito informazioni o abbia fornito informaz
 l’obbligazione sorge nel Paese da cui dipende l’ultimo ufficio doganale di passaggio
 che notifica l’attraversamento della frontiera all’ufficio doganale di partenza o, ove
 questo non sia possibile, nel Paese da cui dipende l’ufficio doganale di partenza.
-65
-
-0.631.242.04
-
-Ordinamento generale delle dogane
-
 3. Le autorità doganali di cui all’articolo 116, paragrafo 1, sono le autorità del Paese
 in cui l’obbligazione è sorta o si ritiene sia sorta conformemente al presente articolo.
 Art. 115
@@ -3769,6 +4118,12 @@ Azione nei confronti del fideiussore
 in cui l’importo dell’obbligazione può divenire esigibile.
 2. Se il regime di transito comune non è stato appurato, le autorità doganali del
 Paese di partenza notificano al fideiussore il mancato appuramento del regime entro
+72
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
 nove mesi dalla data prescritta per la presentazione delle merci all’ufficio doganale
 di destinazione.
 3. Se il regime di transito comune non è stato appurato, le autorità doganali determinate in conformità dell’articolo 114 notificano al fideiussore, entro tre anni a
@@ -3777,12 +4132,6 @@ essere tenuto al pagamento dell’obbligazione di cui risponde per l’operazion
 transito comune interessata. La notifica precisa l’MRN e la data della dichiarazione
 di transito, il nome dell’ufficio doganale di partenza, il nome del titolare del regime
 e l’importo in questione.
-66
-
-Regime comune di transito. Conv.
-
-0.631.242.04
-
 4. Il fideiussore è dispensato dai suoi obblighi se una delle notifiche di cui ai paragrafi 2 e 3 non è stata effettuata entro i termini previsti.
 5. Se una delle notifiche è stata inviata, il fideiussore viene informato dell’avvenuta
 riscossione dell’obbligazione o dell’appuramento del regime.
@@ -3798,13 +4147,13 @@ transito accettate dall’ufficio doganale di partenza nonché delle azioni intr
 confronti del debitore al fine della riscossione degli importi dovuti. Esse informano
 inoltre l’ufficio doganale di partenza della riscossione dei dazi e delle altre imposizioni per permettere all’ufficio doganale di appurare l’operazione di transito.
 
-67
+73
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
-Allegato I68
+Allegato I69
 
 Applicazione dell’articolo 77
 Divieto temporaneo di ricorrere alla garanzia globale di importo
@@ -3851,9 +4200,9 @@ secondo la procedura seguente.
 reciprocamente in merito alle constatazioni effettuate e valutano se le condizioni di cui ai punti 1.1 o 1.2 siano soddisfatte.
 2.2.
 
-68
+69
 
-68
+74
 
 Se le parti contraenti ritengono che tali condizioni siano soddisfatte, trasmettono al comitato congiunto un progetto di decisione per adozione mediante
 la procedura scritta di cui al punto 2.3.
@@ -3914,7 +4263,7 @@ o alla garanzia globale di importo ridotto per vincolare al regime di transito
 comune merci a cui si applica la decisione di divieto temporaneo se dimostra
 che non è sorta alcuna obbligazione per i tipi di merci in questione nel qua-
 
-69
+75
 
 0.631.242.04
 
@@ -3937,15 +4286,14 @@ Quando concedono una deroga, le autorità competenti appongono nella
 casella 8 del certificato di garanzia globale il testo seguente:
 «– UTILIZZAZIONE NON LIMITATA – 99209».
 
-70
+76
 
 Regime comune di transito. Conv.
 
 0.631.242.04
-Allegato II69
+Allegato II70
 
 Procedura di continuità operativa per il transito comune
-Parte I
 Capitolo I: Disposizioni generali
 1.
 
@@ -3968,13 +4316,36 @@ Dichiarazioni di transito
 La dichiarazione di transito utilizzata per la procedura di continuità operativa
 deve essere riconoscibile da tutte le parti interessate dall’operazione di transito al fine di evitare problemi all’ufficio doganale di passaggio, all’ufficio
 doganale di destinazione e al momento dell’arrivo presso il destinatario autorizzato. Pertanto l’utilizzazione dei documenti è limitata nel modo seguente:
-– un documento amministrativo unico (DAU) o
+– un documento amministrativo unico (DAU); o
 – un DAU stampato su carta normale dal sistema informatico
 dell’operatore economico, come previsto nell’appendice III, allegato
 B6, o
+a decorrere dalla data di introduzione dell’aggiornamento del NCTS di
+cui all’allegato della decisione di esecuzione (UE) 2016/578 della
+Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), un
+DAU stampato su carta normale dal sistema informatico dell’operatore
+economico, come previsto nell’appendice III, allegato B6 bis; o
 – un documento di accompagnamento transito (DAT), integrato, se
-necessario, dall’elenco degli articoli (EdA).
+necessario, dall’elenco degli articoli (EdA),
+a decorrere dalla data di introduzione dell’aggiornamento del NCTS di
+cui all’allegato della decisione di esecuzione (UE) 2016/578 della
+Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), un
 
+70
+
+Nuovo testo giusta l’art. 1 n. 2 della Dec. n. 1/2006 del Comitato congiunto UE-AELS
+del 28 apr. 2016 (RU 2016 1951). Aggiornato dall’art. 1 n. 2 della Dec. n. 1/2017 del
+Comitato congiunto EU-EFTA del 5 dic. 2017, in vigore per la Svizzera dal 5 dic. 2017
+(RU 2018 303).
+
+77
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+documento di accompagnamento transito (DAT) integrato dall’elenco
+degli articoli (EdA).
 2.2.
 
 La dichiarazione di transito può essere completata con uno o più formulari
@@ -3983,22 +4354,22 @@ della Convenzione relativa alla semplificazione delle formalità negli scambi
 di merci, firmata a Interlaken il 20 maggio 1987 («Convenzione DAU»). I
 formulari costituiscono parte integrante della dichiarazione. Distinte di carico conformi all’appendice III, allegato B5, e fornite utilizzando il modello di
 cui all’appendice III, allegato B4, possono essere utilizzate come parte descrittiva di una dichiarazione di transito scritta, di cui formano parte integrante, al posto dei formulari complementari.
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui
+all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione,
+dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale
+dell’Unione (GU L 99 del 15.4.2016, pag. 6), distinte di carico conformi
+all’appendice III, allegato B5 bis, e redatte utilizzando il modello che figura
+nell’appendice III, allegato B4 bis, possono essere utilizzate come parte descrittiva di una dichiarazione di transito scritta, di cui formano parte integrante, al posto dei formulari complementari.
 
 2.3.
 
 Ai fini dell’applicazione del punto 2.1 del presente allegato, la dichiarazione
 di transito è compilata conformemente all’appendice III, allegato B6.
-
-69
-
-Nuovo testo giusta l’art. 1 n. 2 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del
-28 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
-
-71
-
-0.631.242.04
-
-Ordinamento generale delle dogane
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui
+all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione,
+dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale
+dell’Unione (GU L 99 del 15.4.2016, pag. 6), ai fini dell’applicazione del
+punto 2.1 del presente allegato, la dichiarazione di transito è compilata conformemente all’appendice III, allegato B6 bis.
 
 Capitolo II: Modalità di applicazione
 3.
@@ -4012,16 +4383,37 @@ Le modalità di applicazione sono le seguenti:
 di partenza negli esemplari 1, 4 e 5 del DAU in conformità della Convenzione DAU, o in due esemplari del DAT, integrati, se necessario,
 dall’elenco degli articoli, in conformità dell’appendice III, allegati A3,
 A4, A5 e A6;
-– la dichiarazione di transito è registrata nella casella C con un sistema di
+a decorrere dalla data di introduzione dell’aggiornamento del NCTS di
+cui all’allegato della decisione di esecuzione (UE) 2016/578 della
+Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), la
+
+78
+
+Regime comune di transito. Conv.
+
+–
+–
+
+–
+
+–
+
+0.631.242.04
+
+dichiarazione di transito è compilata e presentata all’ufficio doganale di
+partenza negli esemplari 1, 4 e 5 del DAU in conformità della Convenzione DAU, o in due esemplari del DAT, integrati, se necessario,
+dall’elenco degli articoli, in conformità dell’appendice III, allegati
+A3 bis, A4 bis, A5 bis e A6 bis;
+la dichiarazione di transito è registrata nella casella C con un sistema di
 numerazione diverso da quello del sistema di transito elettronico;
-– la procedura di continuità operativa è indicata sugli esemplari della
+la procedura di continuità operativa è indicata sugli esemplari della
 dichiarazione di transito con uno dei timbri di cui all’appendice III,
 allegato B7, nella casella A del DAU o al posto dell’MRN e del codice
 a barre nel DAT;
-– lo speditore autorizzato rispetta tutti gli obblighi e le condizioni relativi
+lo speditore autorizzato rispetta tutti gli obblighi e le condizioni relativi
 alle diciture da riportare nella dichiarazione e all’uso del timbro speciale di cui ai punti 22-25 del presente allegato, utilizzando rispettivamente
 le caselle C e D;
-– la dichiarazione di transito viene vistata dall’ufficio doganale di partenza in caso di procedura normale o dallo speditore autorizzato nel caso in
+la dichiarazione di transito viene vistata dall’ufficio doganale di partenza in caso di procedura normale o dallo speditore autorizzato nel caso in
 cui si applichi l’appendice I, articolo 84.
 
 3.2.
@@ -4053,21 +4445,18 @@ elettronico
 In caso di indisponibilità del sistema informatico dello speditore autorizzato
 o della connessione elettronica tra tale sistema informatico e il sistema di
 transito elettronico, si applica la procedura seguente:
+– si applicano le disposizioni del punto 4 del presente allegato;
+– se lo speditore autorizzato effettua oltre il 2 annuo delle sue dichiarazioni con la procedura di continuità operativa, si procede a una revisio-
 
-72
-
-Regime comune di transito. Conv.
-
-–
-–
-
-6.
+79
 
 0.631.242.04
 
-si applicano le disposizioni del punto 4 del presente allegato;
-se lo speditore autorizzato effettua oltre il 2 annuo delle sue dichiarazioni con la procedura di continuità operativa, si procede a una revisione dell’autorizzazione per valutare se sussistano ancora le pertinenti
+Ordinamento generale delle dogane
+
+ne dell’autorizzazione per valutare se sussistano ancora le pertinenti
 condizioni.
+6.
 
 Registrazione dei dati da parte dell’autorità doganale
 Nei due casi di cui ai punti 4 e 5 del presente allegato l’autorità doganale
@@ -4112,17 +4501,18 @@ sugli esemplari della dichiarazione di transito.
 Il trasporto delle merci vincolate al regime di transito comune si effettua
 sotto la copertura degli esemplari 4 e 5 del DAU o sotto la copertura di un
 esemplare del DAT rilasciato al titolare del regime dall’ufficio doganale di
-73
-
-0.631.242.04
-
-Ordinamento generale delle dogane
-
 partenza. L’esemplare 1 del DAU e l’esemplare del DAT rimangono presso
 l’ufficio doganale di partenza.
+
 12.
 
 Ufficio doganale di passaggio
+
+80
+
+Regime comune di transito. Conv.
+
+0.631.242.04
 
 12.1.
 
@@ -4179,21 +4569,21 @@ L’autorità doganale competente della parte contraente di destinazione rinvia
 l’esemplare n. 5 del DAU all’autorità doganale della parte contraente di partenza senza indugio e comunque entro un termine massimo di 8 giorni dalla
 conclusione dell’operazione. Quando è utilizzato il DAT, viene rinviata, secondo le stesse condizioni dell’esemplare n. 5, una copia del DAT presentato.
 
-74
-
-Regime comune di transito. Conv.
-
 16.
-
-0.631.242.04
 
 Comunicazione al titolare del regime e prove alternative della conclusione
 del regime
+
+81
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
 Se allo scadere del termine di 30 giorni a decorrere dalla data di scadenza del
 termine di presentazione delle merci all’ufficio doganale di destinazione gli
 esemplari di cui al punto 15 del presente allegato non sono pervenuti
 all’autorità doganale della parte contraente di partenza, tale autorità ne informa il titolare del regime, invitandolo a dimostrare che il regime si è concluso correttamente.
-
 17.
 
 Procedura di ricerca
@@ -4245,21 +4635,50 @@ doganale di garanzia.
 
 Certificati di garanzia globale, certificati di esonero dalla garanzia e certificati di garanzia isolata
 
-75
-
-0.631.242.04
-
-Ordinamento generale delle dogane
-
 19.1.
 
 All’ufficio doganale di partenza deve essere presentata la documentazione
 seguente:
 – certificato di garanzia globale, conforme al formulario di cui all’appendice III, allegato C5;
-– certificati di esonero dalla garanzia, conformi al formulario di cui
+
+82
+
+Regime comune di transito. Conv.
+
+–
+–
+
+0.631.242.04
+
+certificati di esonero dalla garanzia, conformi al formulario di cui
 all’appendice III, allegato C6;
-– certificato di garanzia isolata, conforme al formulario di cui all’appendice III, allegato C3;
-– la dichiarazione di transito deve fare riferimento ai certificati.
+certificato di garanzia isolata, conforme al formulario di cui all’appendice III, allegato C3.
+
+19.2
+
+La dichiarazione di transito deve fare riferimento ai certificati.
+
+19.3
+
+La validità di un certificato di garanzia globale o di un certificato di esonero
+dalla garanzia è limitata a due anni. Tuttavia tale durata può essere prorogata
+dall’ufficio doganale di garanzia una sola volta per un periodo non superiore
+a due anni.
+
+19.4
+
+A decorrere dalla data in cui prendono effetto la revoca di un’autorizzazione
+a utilizzare una garanzia globale o la revoca e l’annullamento di un impegno
+assunto relativamente a una garanzia globale, i certificati emessi non possono più essere utilizzati per il vincolo di merci al regime di transito comune e
+sono restituiti senza indugio dal titolare del regime all’ufficio doganale di
+garanzia.
+
+19.5
+
+Ciascun paese trasmette alla Commissione informazioni sugli elementi
+identificativi dei certificati in corso di validità che non sono stati restituiti o
+che sono stati dichiarati rubati, perduti o falsificati. La Commissione ne dà di
+conseguenza notizia agli altri paesi.
 
 20.
 
@@ -4270,14 +4689,28 @@ Distinte di carico speciali
 L’autorità doganale può accettare la dichiarazione di transito integrata da
 distinte di carico che non rispondono a tutte le condizioni di cui
 all’appendice III, allegato B5.
+A decorrere dalla data di introduzione dell’aggiornamento del NCTS di cui
+all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione,
+dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale
+dell’Unione (GU L 99 del 15.4.2016, pag. 6), l’autorità doganale può accettare la dichiarazione di transito integrata da distinte di carico che non rispondono a tutte le condizioni di cui all’appendice III, allegato B5 bis.
 Tali distinte possono essere utilizzate unicamente:
 – se sono stilate da imprese le cui scritture sono basate su un sistema di
 trattamento elettronico dei dati;
 – se sono concepite e compilate in modo da poter essere utilizzate senza
 difficoltà dall’autorità doganale;
 – se citano, per ogni articolo, le informazioni richieste nell’appendice III,
-allegato B5.
+allegato B5;
+a decorrere dalla data di introduzione dell’aggiornamento del NCTS di
+cui all’allegato della decisione di esecuzione (UE) 2016/578 della
+Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), se
 
+83
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+citano, per ogni articolo, le informazioni richieste nell’appendice III, allegato B5 bis.
 20.2.
 
 Può inoltre essere autorizzato l’uso, come distinte di carico di cui al punto
@@ -4309,21 +4742,17 @@ transito sia:
 di partenza e della firma di un funzionario di detto ufficio; oppure
 – munita dallo speditore autorizzato dell’impronta di un timbro speciale
 approvato dall’autorità competente e conforme al modello che figura
-
-76
-
-Regime comune di transito. Conv.
-
-0.631.242.04
-
 nell’appendice III, allegato B9. L’impronta del timbro può essere prestampata sui formulari quando la stampa è affidata a una tipografia autorizzata a tal fine.
 Lo speditore autorizzato è tenuto a completare tale casella indicandovi la
 data della spedizione delle merci e ad attribuire alla dichiarazione di transito
 un numero conformemente alle norme previste a tal fine nell’autorizzazione.
+
 22.2.
-23.
 
 L’autorità doganale può richiedere l’uso di formulari recanti un segno distintivo che ne consenta l’identificazione.
+
+23.
+
 Speditore autorizzato – Misure di custodia del timbro.
 Lo speditore autorizzato è tenuto ad adottare tutte le misure necessarie per
 garantire la custodia dei timbri speciali o dei formulari recanti l’impronta del
@@ -4333,11 +4762,17 @@ del primo comma.
 
 23.1.
 
+84
+
 In caso di utilizzazione abusiva da parte di chiunque di formulari preventivamente muniti dell’impronta del timbro dell’ufficio doganale di partenza o
 recanti l’impronta di un timbro speciale, lo speditore autorizzato risponde,
 fatte salve le azioni penali, del pagamento dei dazi e delle altre imposizioni
-divenuti esigibili in un determinato Paese relativamente alle merci trasportate sotto la copertura di tali formulari, a meno che dimostri all’autorità doganale che l’ha autorizzato di aver adottato le misure di cui al punto 23.
 
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+divenuti esigibili in un determinato Paese relativamente alle merci trasportate sotto la copertura di tali formulari, a meno che dimostri all’autorità doganale che l’ha autorizzato di aver adottato le misure di cui al punto 23.
 24.
 
 Speditore autorizzato – Menzioni obbligatorie
@@ -4370,18 +4805,11 @@ Speditore autorizzato – Dispensa dalla firma.
 25.1.
 
 L’autorità doganale può dispensare lo speditore autorizzato dall’apposizione
-della firma sulle dichiarazioni di transito recanti l’impronta del timbro speciale di cui alla parte II, capitolo II, del presente allegato, e compilate mediante il sistema di trattamento elettronico dei dati. Questa dispensa può es-
-
-77
-
-0.631.242.04
-
-Ordinamento generale delle dogane
-
-sere concessa a condizione che lo speditore autorizzato abbia previamente
+della firma sulle dichiarazioni di transito recanti l’impronta del timbro speciale di cui alla parte II, capitolo II, del presente allegato, e compilate mediante il sistema di trattamento elettronico dei dati. Questa dispensa può essere concessa a condizione che lo speditore autorizzato abbia previamente
 presentato all’autorità doganale un impegno scritto con il quale riconosce di
 essere il titolare del regime per tutte le operazioni di transito effettuate sotto
 la copertura di dichiarazioni di transito recanti l’impronta del timbro speciale.
+
 25.2.
 
 Le dichiarazioni di transito compilate secondo le disposizioni del punto 25.1
@@ -4399,30 +4827,35 @@ Quando le merci arrivano in un luogo precisato nell’autorizzazione, il destina
 in merito a tale arrivo. Egli segnala la data di arrivo, lo stato dei sigilli eventualmente apposti nonché qualsiasi irregolarità negli esemplari n. 4 e n. 5 del
 DAU o nell’esemplare del DAT che hanno accompagnato le merci e li consegna all’ufficio doganale di destinazione conformemente alle norme previste nell’autorizzazione.
 
+85
+
+0.631.242.04
 26.2.
+
+86
+
+Ordinamento generale delle dogane
 
 L’ufficio doganale di destinazione appone sugli esemplari n. 4 e n. 5 del
 DAU o sull’esemplare del DAT le annotazioni previste al punto 13 del presente allegato.
 
-78
-
 Regime comune di transito. Conv.
 
 0.631.242.04
-Allegati III a V70
+Allegati III a V71
 
-70
+71
 
 Abrogati dall’art. 1 n. 2 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28
 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
-79
+87
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
-Appendice II71
+Appendice II72
 
 Posizione doganale di merci unionali e disposizioni relative
 all’euro
@@ -4464,13 +4897,14 @@ di un’altra parte contraente passando per un Paese terzo.
 3. Il presente titolo è applicabile alle spedizioni a mezzo posta (compresi i pacchi
 postali) inviate da un ufficio postale di una parte contraente a un ufficio postale di
 un’altra parte contraente.
-71
+72
 
-80
+88
 
 Nuovo testo giusta l’art. 1 n. 5 della Dec. 1/2008 del Comitato congiunto CE-AELS del
-16 giu. 2008 (RU 2009 1325). Aggiornata dall’art. 1 n. 3 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU
-2016 1951).
+16 giu. 2008 (RU 2009 1325). Aggiornata dagli art. 1 n. 3 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28 apr. 2016 (RU 2016 1951) e della Dec. n. 1/2017 del
+Comitato congiunto EU-EFTA del 5 dic. 2017, in vigore per la Svizzera dal 5 dic. 2017
+(RU 2018 303).
 
 Regime comune di transito. Conv.
 
@@ -4487,7 +4921,7 @@ se:
 –
 
 il trasporto delle merci è scortato da un documento di trasporto unico
-rilasciato in uno Stato membro;
+rilasciato in uno Stato membro dell’Unione europea;
 
 –
 
@@ -4537,14 +4971,13 @@ Definizione
 1. La prova della posizione doganale di merci unionali è fornita, alle condizioni
 indicate in seguito, mediante la presentazione di un documento T2L.
 
-81
+89
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
-2. Per documento T2L si intende ogni documento che reca la sigla «T2L» o
-«T2LF».
+2. Un documento T2L deve recare il codice «T2L» o «T2LF».
 Art. 6
 
 Formulario da utilizzare
@@ -4556,14 +4989,14 @@ parte integrante del documento T2L.
 3. Distinte di carico fornite secondo il modello che figura nell’allegato B4
 dell’appendice III possono essere utilizzate, in sostituzione dei formulari complementari, come parte descrittiva del documento T2L, di cui costituiscono parte integrante.
 4. I formulari di cui ai paragrafi da 1 a 3 sono compilati conformemente all’allegato
-B5 dell’appendice III. Essi sono stampati e compilati in una delle lingue ufficiali
+B5 bis dell’appendice III. Essi sono stampati e compilati in una delle lingue ufficiali
 delle parti contraenti accettate dalle autorità competenti.
 Art. 7
 
 Distinte di carico speciali
 
 1. Le autorità competenti possono autorizzare qualsiasi persona che risponda alle
-condizioni di cui all’articolo 45 dell’appendice I a utilizzare come distinte di carico
+condizioni di cui all’articolo 57 dell’appendice I a utilizzare come distinte di carico
 elenchi che non soddisfano tutte le condizioni indicate nell’appendice III.
 2. L’utilizzo di tali elenchi può essere autorizzato unicamente:
 a)
@@ -4577,24 +5010,24 @@ se sono concepiti e compilati in modo da poter essere utilizzati senza difficolt
 
 c)
 
-se citano, per ogni articolo, le informazioni richieste nell’allegato B5
+se citano, per ogni articolo, le informazioni richieste nell’allegato B5 bis
 dell’appendice III.
 
 3. Può essere anche autorizzato l’utilizzo come distinte di carico di cui al paragrafo
-1 di elenchi descrittivi forniti ai fini del compimento delle formalità di spedizione/esportazione, anche se questi elenchi sono forniti da imprese le cui scritture non
-sono basate su un sistema integrato di elaborazione elettronica o automatica dei dati.
+1 di elenchi descrittivi forniti ai fini del compimento delle formalità di spedizione/esportazione, anche se questi elenchi sono forniti da operatori economici le cui
+scritture non sono basate su un sistema integrato di elaborazione elettronica o automatica dei dati.
 Art. 8
 
-Rilascio di un T2L
+Rilascio di un documento T2L
 
-1. Fatto salvo l’articolo 19, il documento T2L è redatto in un unico esemplare.
+1. Fatto salvo l’articolo 19, il documento T2L è rilasciato in un unico esemplare.
 2. Il documento T2L e, se del caso, il o i formulari complementari o la o le distinte
 di carico utilizzati sono vistati dall’ufficio competente su richiesta dell’interessato. Il
 visto deve recare le seguenti menzioni che devono figurare, per quanto possibile,
 nella casella « C. Ufficio di partenza» di detti documenti:
 a)
 
-82
+90
 
 per il documento T2L, il nome e il timbro dell’ufficio competente, la firma
 di un funzionario di detto ufficio, la data del visto e un numero di registrazi-
@@ -4645,7 +5078,7 @@ esportazione, se tale dichiarazione è necessaria.
 trasporto che soddisfano le condizioni e le formalità di cui ai paragrafi da 2 a 5
 equivalgono al documento T2L.
 
-83
+91
 
 0.631.242.04
 
@@ -4715,14 +5148,9 @@ vistato, su richiesta della stessa, dalle autorità competenti. Il visto deve in
 nome e il timbro dell’ufficio competente, la firma di un funzionario di detto ufficio e
 la data del visto.
 Art. 11
+Abrogato
 
-Manifesto unico
-
-Quando si utilizza la procedura semplificata di transito comune prevista all’articolo
-112 dell’appendice I, la prova della posizione doganale di merci unionali è fornita
-dall’apposizione della sigla «C» (equivalente a «T2L») o della sigla «F» (equivalente a «T2LF») accanto agli articoli in questione del manifesto.
-
-84
+92
 
 Regime comune di transito. Conv.
 
@@ -4771,15 +5199,15 @@ Emittente autorizzato
 
 1. Le autorità competenti di ciascun Paese possono autorizzare qualsiasi persona, di
 seguito denominata «emittente autorizzato», che soddisfa le condizioni di cui
-all’articolo 45 dell’appendice I e che intende giustificare la posizione doganale di
-merci unionali tramite un documento T2L conformemente all’articolo 6 o tramite
-uno dei documenti previsti dagli articoli da 9 a 11, di seguito denominati «documenti
-commerciali», a utilizzare tali documenti senza doverli fare vistare dall’ufficio
-competente.
-2. Le disposizioni degli articoli da 46 a 51 dell’appendice I si applicano mutatis
-mutandis all’autorizzazione di cui al paragrafo 1.
+all’articolo 57, paragrafo 1, paragrafo 2, lettera d), e paragrafo 6, dell’appendice I e
+che intende giustificare la posizione doganale di merci unionali tramite un documento T2L conformemente all’articolo 6 o tramite uno dei documenti previsti dagli
+articoli da 9 a 11, di seguito denominati «documenti commerciali», a utilizzare tali
+documenti senza doverli fare vistare dall’ufficio competente.
+2. Le disposizioni degli articoli 59 e 60, dell’articolo 61, paragrafo 3, degli articoli
+da 62 a 69 e dell’articolo 72 dell’appendice I si applicano mutatis mutandis
+all’autorizzazione di cui al paragrafo 1.
 
-85
+93
 
 0.631.242.04
 Art. 15
@@ -4795,8 +5223,8 @@ l’ufficio incaricato della preautenticazione, a norma dell’articolo 16, para
 
 b)
 
-le circostanze in cui l’emittente autorizzato deve giustificare l’utilizzo dei
-suddetti formulari;
+le circostanze in cui l’emittente autorizzato giustifica l’utilizzo dei suddetti
+formulari;
 
 c)
 
@@ -4833,24 +5261,26 @@ dell’ufficio doganale di partenza o di un timbro speciale.
 Egli informa le autorità competenti delle misure di sicurezza applicate ai sensi del
 comma precedente.
 3. In caso di utilizzo abusivo da parte di chiunque di formulari recanti l’impronta
-preventivamente apposta del timbro dell’ufficio doganale di partenza o recanti
-l’impronta del timbro speciale, l’emittente autorizzato risponde, fatte salve le azioni
-penali, del pagamento dei dazi e delle altre imposizioni divenuti esigibili in un
-determinato Paese e relativi alle merci trasportate sotto la copertura di tali formulari,
-a meno che dimostri alle autorità competenti che lo hanno autorizzato di aver adottato le misure di cui al paragrafo 2.
+preventivamente apposta del timbro dell’autorità competente o recanti l’impronta del
+timbro speciale, l’emittente autorizzato risponde, fatte salve le azioni penali, del
+pagamento dei dazi e delle altre imposizioni divenuti esigibili in un determinato
+Paese e relativi alle merci trasportate sotto la copertura di tali formulari, a meno che
+dimostri alle autorità competenti che lo hanno autorizzato di aver adottato le misure
+di cui al paragrafo 2.
+
+94
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
 4. Al più tardi al momento della spedizione delle merci l’emittente autorizzato è
 tenuto a compilare il formulario e a firmarlo. Egli deve inoltre indicare nella casella
 «D. Controllo dell’ufficio di partenza» del documento T2L, o in un altro punto ben
 visibile del documento commerciale utilizzato, il nome dell’ufficio competente, la
 data di redazione del documento e la menzione seguente:
-86
-
-Regime comune di transito. Conv.
-
 –
 Art. 17
-
-0.631.242.04
 
 Emittente autorizzato.
 Dispensa dalla firma
@@ -4877,9 +5307,10 @@ della nave e, in ogni caso, prima dell’arrivo della nave al porto di destinazi
 di navigazione internazionali che:
 a)
 
-soddisfano le condizioni di cui all’articolo 45 dell’appendice I; tuttavia, in
-deroga all’articolo 45, paragrafo 1, lettera a), le compagnie marittime possono non essere stabilite in una parte contraente se vi dispongono di un ufficio
-regionale, e
+soddisfano le condizioni di cui all’articolo 57, paragrafo 1, all’articolo 57,
+paragrafo 2, lettera d), e all’articolo 57, paragrafo 6 dell’appendice I;
+tuttavia, in deroga all’articolo all’articolo 57, paragrafo 1, lettera a), le compagnie marittime possono non essere stabilite in una parte contraente se vi
+dispongono di un ufficio regionale, e
 
 b)
 
@@ -4892,18 +5323,18 @@ operano un numero significativo di viaggi tra i Paesi secondo itinerari riconosc
 
 3. Al ricevimento della domanda le autorità competenti del Paese nel quale la società di navigazione è stabilita notificano tale domanda agli altri Paesi sul territorio dei
 quali sono situati rispettivamente i porti di partenza e di destinazione previsti.
-Qualora non ricevano alcuna obiezione entro 45 giorni della data della notifica, le
-autorità competenti accordano la procedura semplificata di cui al paragrafo 4.
-Tale autorizzazione è valida nei Paesi interessati e si applica soltanto alle operazioni
-effettuate tra i porti previsti dalla suddetta autorizzazione.
-4. La semplificazione si applica come segue:
 
-87
+95
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
+Qualora non ricevano alcuna obiezione entro 45 giorni della data della notifica, le
+autorità competenti accordano la procedura semplificata di cui al paragrafo 4.
+Tale autorizzazione è valida nei Paesi interessati e si applica soltanto alle operazioni
+effettuate tra i porti previsti dalla suddetta autorizzazione.
+4. La semplificazione si applica come segue:
 a)
 
 il manifesto al porto di partenza viene trasmesso mediante un sistema di
@@ -4946,7 +5377,28 @@ di infrazione o irregolarità;
 
 le autorità competenti del porto di destinazione notificano non appena possibile ogni infrazione o irregolarità alle autorità competenti del porto di partenza, come pure all’autorità che ha rilasciato l’autorizzazione.
 
+Art. 18bis
+
+Manifesto doganale delle merci
+
+1. Le autorità competenti di ciascun paese possono autorizzare le società di navigazione a fornire la prova della posizione doganale di merci unionali sotto forma di un
+manifesto doganale delle merci relativo alle merci trasmesso mediante scambio
+elettronico di dati.
+2. L’autorizzazione di cui al paragrafo 1 è concessa esclusivamente alle società di
+navigazione che soddisfano i requisiti di cui all’appendice I, articolo 57, paragrafo 1,
+lettere a) e b), e paragrafo 2, lettera d).
+3. Gli emittenti autorizzati a stabilire la prova della posizione doganale di merci
+unionali per mezzo di un manifesto della società di navigazione di cui all’articolo 10
+possono rilasciare anche il manifesto doganale delle merci di cui al presente articolo.
+4. Il manifesto doganale delle merci comprende almeno le informazioni di cui
+all’articolo 10, paragrafo 2.
+96
+
+Regime comune di transito. Conv.
+
 Art. 19
+
+0.631.242.04
 
 Obbligo di fare una copia
 
@@ -4967,11 +5419,6 @@ Art. 21
 Le autorità competenti dei Paesi si prestano assistenza reciproca per il controllo
 dell’autenticità e dell’esattezza dei documenti, oltre che della regolarità delle modalità utilizzate, in virtù delle disposizioni del presente titolo, ai fini della prova della
 posizione doganale di merci unionali.
-88
-
-Regime comune di transito. Conv.
-
-0.631.242.04
 
 Titolo II: Disposizioni relative all’euro
 Art. 22
@@ -4984,17 +5431,17 @@ dopo il primo giorno lavorativo di ottobre. Qualora dopo il primo giorno lavorat
 del mese di ottobre non sia stato pubblicato un tasso, il tasso da applicare è quello
 dell’ultimo giorno, precedente tale data, per il quale un tasso è stato pubblicato.
 2. Il controvalore dell’euro da prendere in considerazione per l’applicazione del
-paragrafo 1 è quello applicabile alla data della registrazione della dichiarazione di
+paragrafo 1 è quello applicabile alla data dell’accettazione della dichiarazione di
 transito comune coperta dal o dai certificati di garanzia isolata, conformemente
-all’articolo 18, paragrafo 5 dell’appendice I.
+all’articolo 30, paragrafo 2 dell’appendice I.
 
-89
+97
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
-Appendice III72
+Appendice III73
 
 Dichiarazione di transito e formulari in caso di utilizzo di
 procedimenti informatici
@@ -5028,18 +5475,18 @@ Elenco degli articoli
 L’elenco degli articoli è fornito utilizzando il formulario che figura nell’allegato A5.
 Esso è redatto e utilizzato in conformità alle note esplicative di cui all’allegato A6.
 
-72
+73
 
-90
+98
 
-Nuovo testo giusta l’art. 1 n. 6 e 7 della Dec. n. 1/2008 del Comitato congiunto CEAELS del 16 giu. 2008 (RU 2009 1325). Aggiornata dagli art. 1 delle Dec. n. 3/2012 del
-Comitato congiunto del 26 giu. 2012 (RU 2013 81), n. 4/2012 del Comitato congiunto
-UE-AELS del 26 giu.2012 (RU 2013 827), n. 1/2013 del Comitato congiunto UE-AELS
-del 1° lug. 2013 (RU 2014 293), n. 2/2013 del Comitato misto UE-AELS del 7 nov. 2013
-(RU 2014 3495), n. 2/2015 del Comitato congiunto UE-AELS del 17 giu. 2015 (RU 2015
-5967), n. 4/2015 del Comitato congiunto UE-AELS del 26 nov. 2015 (RU 2016 535) e
-dall’art. 1 n. 4 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28 apr. 2016, in
-vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
+Nuovo testo giusta l’art. 1 n. 6 e 7 della Dec. n. 1/2008 del Comitato congiunto CE-AELS
+del 16 giu. 2008 (RU 2009 1325). Aggiornata dagli art. 1 delle Dec. n. 3/2012 del Comitato congiunto del 26 giu. 2012 (RU 2013 81), n. 4/2012 del Comitato congiunto UE-AELS
+del 26 giu.2012 (RU 2013 827), n. 1/2013 del Comitato congiunto UE-AELS del 1° lug.
+2013 (RU 2014 293), n. 2/2013 del Comitato misto UE-AELS del 7 nov. 2013 (RU 2014
+3495), n. 2/2015 del Comitato congiunto UE-AELS del 17 giu. 2015 (RU 2015 5967), n.
+4/2015 del Comitato congiunto UE-AELS del 26 nov. 2015 (RU 2016 535) e dall’art. 1 n.
+4 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28 apr. 2016, in vigore per
+la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 I formulari basati sui modelli di cui agli allegati C1, C2, C3, C4, C5 e C6 dell’appendice
 III possono continuare ad essere utilizzati, con i necessari adattamenti geografici e di
 elezione di domicilio o di indirizzo del mandatario, fino al 1° mag. 2016. (art. 2 n. 2 della
@@ -5094,7 +5541,7 @@ inoltre stampare le parole «TRANSITO UNIONALE» anziché «TRANSITO
 COMUNITARIO». Quando tali documenti sono presentati in un altro Paese contraente, la presenza di tale contrassegno o di tale indicazione non impedisce
 l’accettazione della dichiarazione.
 
-91
+99
 
 0.631.242.04
 
@@ -5149,7 +5596,7 @@ Certificato di garanzia globale o di esonero dalla garanzia
 garanzia, di seguito denominati «il certificato», sono conformi ai modelli figuranti
 negli allegati C5 e C6. Essi sono compilati in conformità alle istruzioni di cui
 all’allegato C7.
-92
+100
 
 Regime comune di transito. Conv.
 
@@ -5194,13 +5641,13 @@ essere approvata dall’autore e appositamente vistata dalle autorità competent
 contraenti e di non portare pregiudizio alla corretta applicazione della Convenzione,
 applicare ai formulari di cui al presente titolo misure particolari intese ad aumentarne la sicurezza.
 
-93
+101
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
-Allegato A173
+Allegato A174
 
 Note esplicative relative all’utilizzazione delle dichiarazioni di
 transito tramite scambio di messaggi informatici normalizzati
@@ -5228,11 +5675,6 @@ Il termine «numero» nella spiegazione relativa a un gruppo di dati indica il n
 di volte che il gruppo può essere ripetuto nella dichiarazione di transito.
 Il termine «tipo/lunghezza» nella spiegazione relativa a un attributo precisa le esigenze in materia di tipo e di lunghezza del dato. I codici relativi al tipo di dato sono i
 seguenti:
-
-73
-
-94
-
 a
 
 alfabetico
@@ -5244,6 +5686,10 @@ numerico
 an
 
 alfanumerico.
+
+74
+
+102
 
 Aggiornato dall’art. 1 n. 5 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28
 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
@@ -5307,7 +5753,7 @@ Ufficio doganale di passaggio
 Ufficio doganale di destinazione
 Operatore destinatario autorizzato
 Risultato del controllo
-95
+103
 
 0.631.242.04
 
@@ -5383,7 +5829,7 @@ attributi «Numero di colli» e «Numero di pezzi», maggiorata di un’unità p
 Paese di spedizione
 Tipo/lunghezza:
 
-96
+104
 
 a2
 
@@ -5445,7 +5891,7 @@ a2
 Il codice lingua di cui all’allegato A2 è utilizzato per definire la lingua (LNG) se
 viene utilizzato il campo per il testo libero.
 
-97
+105
 
 0.631.242.04
 
@@ -5505,7 +5951,7 @@ an ..27
 Indicare il tipo di mezzo di trasporto (autocarro, imbarcazione, carrozza ferroviaria,
 aeromobile), poi l’identità, precisando ad esempio il numero d’immatricolazione o la
 denominazione del mezzo attivo di trasporto (cioè il propulsore) del quale si presuppone l’uso al momento del passaggio della frontiera all’uscita della parte contraente
-98
+106
 
 0.631.242.04
 
@@ -5574,7 +6020,7 @@ Questo attributo non può essere utilizzato se viene utilizzato il gruppo di dat
 è facoltativa. Se l’attributo è utilizzato, occorre indicare con precisione, in forma
 codificata, il luogo in cui le merci possono essere esaminate. Gli attributi «Localiz-
 
-99
+107
 
 0.631.242.04
 
@@ -5640,7 +6086,7 @@ Tipo/lunghezza:
 a2
 
 Il codice lingua di cui all’allegato A2 è utilizzato per definire la lingua del documento di accompagnamento transito.
-100
+108
 
 Regime comune di transito. Conv.
 
@@ -5720,7 +6166,7 @@ Tipo/lunghezza:
 
 (casella 2)
 an ..35
-101
+109
 
 0.631.242.04
 
@@ -5794,7 +6240,7 @@ a2
 
 Il codice lingua di cui all’allegato A2 è utilizzato per definire la lingua del nome e
 dell’indirizzo (NAD LNG).
-102
+110
 
 0.631.242.04
 
@@ -5861,7 +6307,7 @@ delle merci. Da questo attributo devono risultare anche informazioni richieste d
 eventuali norme specifiche (accise, ecc.). In caso d’impiego di contenitori, nella
 casella vanno indicati anche i loro marchi d’identificazione.
 
-103
+111
 
 0.631.242.04
 
@@ -5923,7 +6369,7 @@ n ..11,3
 Indicare la massa netta, espressa in chilogrammi, delle merci descritte nell’attributo
 corrispondente. Si tratta della massa delle merci prive del loro imballaggio.
 
-104
+112
 
 0.631.242.04
 
@@ -6001,7 +6447,7 @@ Questo gruppo di dati è utilizzato quando sono dichiarati più destinatari e l�
 «Paese di destinazione» della parte «DESIGNAZIONE DELLE MERCI» contiene
 un «Paese» quale definito nella Convenzione relativa ad un regime comune di transito. Quando invece è dichiarato un solo destinatario, il gruppo di dati «OPERATORE
 
-105
+113
 
 0.631.242.04
 
@@ -6078,7 +6524,7 @@ Questo attributo deve essere utilizzato.
 COLLI
 Numero:
 
-106
+114
 
 (casella 31)
 99
@@ -6153,7 +6599,7 @@ Tipo/lunghezza:
 
 an ..6
 
-107
+115
 
 0.631.242.04
 
@@ -6225,7 +6671,7 @@ a2
 Il codice lingua di cui all’allegato A2 è utilizzato per definire la lingua (LNG) se
 viene utilizzato il campo per il testo libero.
 
-108
+116
 
 Regime comune di transito. Conv.
 
@@ -6302,7 +6748,7 @@ a2
 Il codice lingua di cui all’allegato A2 è utilizzato per definire la lingua (LNG) se è
 utilizzato il campo per il testo libero.
 
-109
+117
 
 0.631.242.04
 
@@ -6381,7 +6827,7 @@ an ..35
 Questo attributo è utilizzato se l’attributo «TIN» è utilizzato e se gli altri attributi di
 questo gruppo di dati non sono ancora noti al sistema.
 
-110
+118
 
 Regime comune di transito. Conv.
 
@@ -6458,7 +6904,7 @@ Tipo/lunghezza:
 (casella 53)
 
 an8
-111
+119
 
 0.631.242.04
 
@@ -6533,7 +6979,7 @@ Numero:
 Questo gruppo di dati è utilizzato.
 Marche dei suggelli
 Tipo/lunghezza:
-112
+120
 
 an ..20
 
@@ -6633,7 +7079,7 @@ A001017
 
 I campi 1 e 2 sono compilati come sopra indicato.
 
-113
+121
 
 0.631.242.04
 
@@ -6699,15 +7145,21 @@ Il codice Paese di cui all’allegato A2 deve essere utilizzato per indicare la 
 contraente. Il codice di uno Stato membro dell’Unione europea non può essere
 utilizzato.
 
-114
+122
 
 0.631.242.04
 
 Regime comune di transito. Conv.
 
-Allegato A274
+Allegato A275
 
 Codici supplementari per il sistema di transito elettronico
+Il presente allegato sarà soppresso a decorrere dalla data di introduzione
+dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE)
+2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di
+lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal
+codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
+
 1. Codici Paesi (CNT)
 Campo Contenuto
 
@@ -6756,6 +7208,20 @@ Aerosol
 Ampolla non protetta
 Ampolla protetta
 Anello
+75
+
+AE
+AM
+AP
+RG
+
+Aggiornato dagli art. 1 n. 5 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28
+apr. 2016 (RU 2016 1951) e della Dec. n. 1/2017 del Comitato congiunto EU-EFTA del 5
+dic. 2017, in vigore per la Svizzera dal 5 dic. 2017 (RU 2018 303).
+
+123
+
+0.631.242.04
 Assortimento («set»)
 Astuccio
 Atomizzatore
@@ -6763,26 +7229,6 @@ Attaccapanni
 Bacinella («pan»)
 Bagaglio
 Balla compressa
-74
-
-AE
-AM
-AP
-RG
-SX
-CV
-AT
-HN
-P2
-LE
-BL
-
-Aggiornato dall’art. 1 n. 5 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28
-apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
-
-115
-
-0.631.242.04
 Balla non compressa
 Bara
 Barattolo di latta
@@ -6823,18 +7269,18 @@ Bottiglia cilindrica protetta
 Bottiglia impagliata
 Bottiglione non protetto
 Bottiglione protetto
-Brocca («jug»)
-Brocca («pitcher»)
-Busta
-Canestro
-Capsula
-Carrello piatto
-Cartoncino («card»)
 
-116
+124
 
 Ordinamento generale delle dogane
 
+SX
+CV
+AT
+HN
+P2
+LE
+BL
 BN
 CJ
 TN
@@ -6875,18 +7321,16 @@ BQ
 WB
 CO
 CP
-JG
-PH
-EN
-BK
-AV
-FW
-CM
 
 Regime comune di transito. Conv.
 
-0.631.242.04
-
+Brocca («jug»)
+Brocca («pitcher»)
+Busta
+Canestro
+Capsula
+Carrello piatto
+Cartoncino («card»)
 Cartone
 Cartone per rinfuse
 Cartuccia
@@ -6927,14 +7371,15 @@ Cassetta («tray») di cartone, monostrato, senza coperchio
 Cassetta («tray») di legno, doppio strato, senza coperchio
 Cassetta («tray») di legno, monostrato, senza coperchio
 Cassetta («tray») di plastica, doppio strato, senza coperchio
-Cassetta («tray») di plastica, monostrato, senza coperchio
-Cassetta («tray») di polistirolo, monostrato, senza coperchio
-Cassetta («tray») rigida con coperchio, impilabile (CEN TS 14482:2002)
-Cassetta allungabile («nest»)
-Cassetta del latte
-Cassetta Eurobox CHEP (Commonwealth Handling Equipment Pool)
-Cassetta, rastrelliera per bottiglie
 
+0.631.242.04
+JG
+PH
+EN
+BK
+AV
+FW
+CM
 CT
 DK
 CQ
@@ -6975,20 +7420,27 @@ DV
 DX
 DT
 DW
-DS
-DU
-IL
-NS
-MC
-DH
-BC
 
-117
+125
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
+Cassetta («tray») di plastica, monostrato, senza coperchio
+DS
+Cassetta («tray») di polistirolo, monostrato, senza coperchio
+DU
+Cassetta («tray») rigida con coperchio, impilabile (CEN TS 14482:2002)
+IL
+NS
+Cassetta allungabile («nest»)
+Cassetta del latte
+MC
+Cassetta Eurobox CHEP (Commonwealth Handling Equipment Pool)
+DH
+Cassetta, rastrelliera per bottiglie
+BC
 Cassone («liftvan»)
 LV
 Cassone con coperchio
@@ -7060,6 +7512,13 @@ composito, con recipiente interno di plastica rigida
 ZL
 Contenitore di grandi dimensioni per rinfuse
 WA
+
+126
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
 Contenitore di grandi dimensioni per rinfuse, di acciaio
 WC
 Contenitore di grandi dimensioni per rinfuse, di acciaio, con riempimento e
@@ -7072,13 +7531,6 @@ svuotamento a pressione superiore a 10 kpa (0,1 bar)
 WH
 Contenitore di grandi dimensioni per rinfuse, di carta multifoglio
 ZA
-
-118
-
-Regime comune di transito. Conv.
-
-0.631.242.04
-
 Contenitore di grandi dimensioni per rinfuse, di carta multifoglio, resistente
 all’acqua
 ZC
@@ -7137,6 +7589,13 @@ WR
 Contenitore di grandi dimensioni per rinfuse, di plastica, senza rivestimento
 interno o rinforzo
 WN
+
+127
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
 Contenitore di grandi dimensioni per rinfuse, di tessuto plastico, con
 rivestimento interno
 WP
@@ -7153,51 +7612,89 @@ Contenitore flessibile («Flexibag»)
 FB
 Contenitore flessibile a sacco
 FX
+Contenitore gallone
+GL
+Contenitore isotermico
+EI
+Contenitore metallico
+ME
+Contenitore senza altra precisione
+CN
+Contenitore serbatoio generico
+TG
+Coppa
+CU
+Damigiana non protetta
+DJ
+Damigiana protetta
+DP
+Definizione comune
+ZZ
+Fascio («truss»)
+TS
+Fiala
+VI
+Flacone
+FL
+Fogli in pacchi/mazzi/fasci
+SZ
+Foglio
+ST
+Foglio protettivo («slipsheet»)
+SL
+Foglio, rivestimento di plastica
+SP
+Fusto
+DR
+Fusto di acciaio
+1A
+Fusto di acciaio con coperchio amovibile
+QB
+Fusto di acciaio con coperchio non amovibile
+QA
+Fusto di alluminio
+1B
+Fusto di alluminio con coperchio amovibile
+QD
+Fusto di alluminio con coperchio non amovibile
+QC
+Fusto di cartone
+1G
+Fusto di ferro
+DI
+Fusto di legno
+1W
+Fusto di legno compensato
+1D
+Fusto di plastica
+IH
+Fusto di plastica con coperchio amovibile
+QG
+Fusto di plastica con coperchio non amovibile
+QF
+Gabbia
+CG
+Gabbia («pen»)
+PF
+Gabbia Eurobox CHEP (Commonwealth Handling Equipment Pool)
+DG
+Gas alla rinfusa (a 1 031 mbar e a 15 °C)
+VG
+Gas liquefatto, alla rinfusa (a temperatura/pressione anormale)
+VQ
+Generatore aerosol
+DN
+Giara
+JR
+Imballaggio composito, recipiente di plastica
+6H
 
-119
+128
+
+Regime comune di transito. Conv.
 
 0.631.242.04
 
-Ordinamento generale delle dogane
-
-Contenitore gallone
-Contenitore isotermico
-Contenitore metallico
-Contenitore senza altra precisione
-Contenitore serbatoio generico
-Coppa
-Damigiana non protetta
-Damigiana protetta
-Definizione comune
-Fascio («truss»)
-Fiala
-Flacone
-Fogli in pacchi/mazzi/fasci
-Foglio
-Foglio protettivo («slipsheet»)
-Foglio, rivestimento di plastica
-Fusto
-Fusto di acciaio
-Fusto di acciaio con coperchio amovibile
-Fusto di acciaio con coperchio non amovibile
-Fusto di alluminio
-Fusto di alluminio con coperchio amovibile
-Fusto di alluminio con coperchio non amovibile
-Fusto di cartone
-Fusto di ferro
-Fusto di legno
-Fusto di legno compensato
-Fusto di plastica
-Fusto di plastica con coperchio amovibile
-Fusto di plastica con coperchio non amovibile
-Gabbia
-Gabbia («pen»)
-Gabbia Eurobox CHEP (Commonwealth Handling Equipment Pool)
-Gas alla rinfusa (a 1 031 mbar e a 15 °C)
-Gas liquefatto, alla rinfusa (a temperatura/pressione anormale)
-Generatore aerosol
-Giara
-Imballaggio composito, recipiente di plastica
 Imballaggio composito, recipiente di plastica con cassa esterna di alluminio
 Imballaggio composito, recipiente di plastica con cassa esterna di cartone
 Imballaggio composito, recipiente di plastica con cassa esterna di legno
@@ -7207,59 +7704,6 @@ rigida
 Imballaggio composito, recipiente di plastica con cassa esterna di acciaio
 Imballaggio composito, recipiente di plastica con cassa esterna di legno
 Imballaggio composito, recipiente di plastica con fusto esterno di alluminio
-
-120
-
-GL
-EI
-ME
-CN
-TG
-CU
-DJ
-DP
-ZZ
-TS
-VI
-FL
-SZ
-ST
-SL
-SP
-DR
-1A
-QB
-QA
-1B
-QD
-QC
-1G
-DI
-1W
-1D
-IH
-QG
-QF
-CG
-PF
-DG
-VG
-VQ
-DN
-JR
-6H
-YD
-YK
-YH
-YM
-YB
-YF
-YC
-
-Regime comune di transito. Conv.
-
-0.631.242.04
-
 Imballaggio composito, recipiente di plastica con fusto esterno di cartone
 Imballaggio composito, recipiente di plastica con fusto esterno di plastica
 Imballaggio composito, recipiente di plastica con fusto esterno di legno
@@ -7298,16 +7742,14 @@ Lamiera
 Lastra («plate»)
 Lastra («slab»)
 Lastre («plate») in pacchi/mazzi/fasci
-Libero (animale)
-Lingotti in pacchi/mazzi/fasci
-Lingotto
-Liquidi alla rinfusa
-Lotto
-Manicotto
-Mazzo
-Merce disimballata o non imballata
-Merce disimballata o non imballata in un’unica unità
 
+YD
+YK
+YH
+YM
+YB
+YF
+YC
 YJ
 YL
 YG
@@ -7342,19 +7784,19 @@ SM
 PG
 SB
 PY
-UC
-IZ
-IN
-VL
-LT
-SY
-BH
-NE
-NF
 
-121
+129
 
 0.631.242.04
+Libero (animale)
+Lingotti in pacchi/mazzi/fasci
+Lingotto
+Liquidi alla rinfusa
+Lotto
+Manicotto
+Mazzo
+Merce disimballata o non imballata
+Merce disimballata o non imballata in un’unica unità
 Merce disimballata o non imballata in varie unità
 Octabin
 Pacchetto
@@ -7393,20 +7835,20 @@ Pneumatico
 Rastrelliera, attaccapanni
 Recipiente con rivestimento di plastica
 Recipiente di carta
-Recipiente di cartone
-Recipiente di legno
-Recipiente di metallo
-Recipiente di plastica
-Recipiente di vetro
-Rete («NET»)
-Rete tubolare di materiale tessile
-Rete tubolare di plastica
-Roll
 
-122
+130
 
 Ordinamento generale delle dogane
 
+UC
+IZ
+IN
+VL
+LT
+SY
+BH
+NE
+NF
 NG
 OT
 PA
@@ -7445,18 +7887,18 @@ TE
 RJ
 MW
 AC
-AB
-AD
-MR
-PR
-GR
-NT
-NV
-NU
-CW
 
 Regime comune di transito. Conv.
 
+Recipiente di cartone
+Recipiente di legno
+Recipiente di metallo
+Recipiente di plastica
+Recipiente di vetro
+Rete («NET»)
+Rete tubolare di materiale tessile
+Rete tubolare di plastica
+Roll
 Rotolo («bolt»)
 Rotolo («roll»)
 Rottami metallici alla rinfusa
@@ -7495,17 +7937,17 @@ Senza oggetto
 Serbatoio cilindrico
 Serbatoio flessibile («flexitank»)
 Serbatoio rettangolare
-Skid
-Tanica cilindrica
-Tanica di acciaio
-Tanica di acciaio con coperchio amovibile
-Tanica di acciaio con coperchio non amovibile
-Tanica di plastica
-Tanica di plastica con coperchio amovibile
-Tanica di plastica con coperchio non amovibile
-Tanica rettangolare
 
 0.631.242.04
+AB
+AD
+MR
+PR
+GR
+NT
+NV
+NU
+CW
 BT
 RO
 VS
@@ -7544,22 +7986,22 @@ NA
 TY
 FE
 TK
-SI
-JY
-3A
-QL
-QK
-3H
-QN
-QM
-JC
 
-123
+131
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
+Skid
+Tanica cilindrica
+Tanica di acciaio
+Tanica di acciaio con coperchio amovibile
+Tanica di acciaio con coperchio non amovibile
+Tanica di plastica
+Tanica di plastica con coperchio amovibile
+Tanica di plastica con coperchio non amovibile
+Tanica rettangolare
 Tavola («plank»)
 Tavole («plank») in pacchi/mazzi/fasci
 Tavoletta
@@ -7584,6 +8026,15 @@ Veicolo
 Vergella
 Vergelle in pacchi/mazzi/fasci
 
+SI
+JY
+3A
+QL
+QK
+3H
+QN
+QM
+JC
 PN
 PZ
 T1
@@ -7614,67 +8065,62 @@ T2
 
 =
 
-Dichiarazione di transito concernente una procedura di transito
-comune relativa a merci unionali.
+Dichiarazione di transito concernente una procedura di transito comune relativa a merci unionali.
 
 T2F
 
 =
 
-Dichiarazione di transito concernente una procedura di transito
-comune relativa a merci unionali provenienti da o a destinazione di
-una parte del territorio doganale dell’Unione che non applica le
-norme IVA dell’Unione.
+Dichiarazione di transito concernente una procedura di transito comune relativa a merci unionali provenienti da o a destinazione di una
+parte del territorio doganale dell’Unione che non applica le norme IVA
+dell’Unione.
 
-T2CIM
-
-=
+T2CIM =
 
 Merci unionali trasportate sotto scorta di una lettera di vettura CIM
 
 T2TIR
 
-=
-
-Carattere comunitario delle merci trasportate sotto scorta di un
-carnet TIR.
-
-T2ATA
+Carattere comunitario delle merci trasportate sotto scorta di un carnet
+TIR.
 
 =
+
+T2ATA =
+132
 
 Merci unionali trasportate sotto scorta di un carnet ATA.
+
+Regime comune di transito. Conv.
+
+0.631.242.04
 
 T2L
 
 =
 
-Documento amministrativo unico comprovante la posizione doganale di merci unionali.
+Documento amministrativo unico comprovante la posizione doganale
+di merci unionali.
 
 T2LF
 
 =
 
-Documento amministrativo unico comprovante la posizione doganale di merci unionali negli scambi fra parti del territorio doganale
-dell’Unione che applicano le norme IVA dell’Unione e parti di tale
-territorio che non le applicano.
-
-124
-
-Regime comune di transito. Conv.
+Documento amministrativo unico comprovante la posizione doganale
+di merci unionali negli scambi fra parti del territorio doganale
+dell’Unione che applicano le norme IVA dell’Unione e parti di tale territorio che non le applicano.
 
 T1
-*……
 
 =
 
-0.631.242.04
+Dichiarazione di transito concernente una procedura di transito comune relativa a merci merci non unionali.
 
-Dichiarazione di transito concernente una procedura di transito
-comune relativa a merci merci non unionali.
+*……
+*
+
 ………………………………………………………………………
-
-* qualsiasi altro documento precedente (an..5)
+qualsiasi altro documento precedente (an..5)
 
 7. Codici dei documenti e dei certificati presentati
 (codici numerici estratti dai Repertori UN per l’interscambio elettronico di dati per
@@ -7707,15 +8153,6 @@ Dichiarazione delle merci per l’esportazione
 Certificato fitosanitario
 Certificato sanitario
 Certificato veterinario
-Certificato d’origine (termine generico)
-Dichiarazione d’origine
-Certificato di origine preferenziale
-Certificato di origine, modulo A (SPG)
-Licenza d’importazione
-Dichiarazione del carico (arrivo)
-Autorizzazione di embargo
-Modulo TIF
-Carnet TIR
 
 2
 3
@@ -7744,6 +8181,25 @@ Carnet TIR
 851
 852
 853
+133
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Certificato d’origine (termine generico)
+Dichiarazione d’origine
+Certificato di origine preferenziale
+Certificato di origine, modulo A (SPG)
+Licenza d’importazione
+Dichiarazione del carico (arrivo)
+Autorizzazione di embargo
+Modulo TIF
+Carnet TIR
+Certificato di circolazione delle merci EUR.1
+Carnet ATA
+Altri
+
 861
 862
 864
@@ -7753,16 +8209,6 @@ Carnet TIR
 941
 951
 952
-125
-
-0.631.242.04
-
-Ordinamento generale delle dogane
-
-Certificato di circolazione delle merci EUR.1
-Carnet ATA
-Altri
-
 954
 955
 ZZZ
@@ -7820,21 +8266,26 @@ DG0
 
 =
 
-Esportazione da un «Paese di transito comune» soggetta a restrizioni
-o esportazione dall’Unione soggetta a restrizioni
+Esportazione da un «Paese di transito comune» soggetta a restrizioni o
+esportazione dall’Unione soggetta a restrizioni
 
 DG1
 
 =
 
-Esportazione da un «Paese di transito comune» soggetta a dazi
-doganali o esportazione dall’Unione soggetta a dazi doganali
+Esportazione da un «Paese di transito comune» soggetta a dazi doganali o esportazione dall’Unione soggetta a dazi doganali
 
 DG2
 
 =
 
 Esportazione
+
+134
+
+0.631.242.04
+
+Regime comune di transito. Conv.
 
 Possono inoltre essere definiti codici menzioni speciali supplementari a livello
 nazionale.
@@ -7843,25 +8294,15 @@ nazionale.
 L’elenco dei codici da utilizzare è il seguente:
 Situazione
 
+Codice Altre indicazioni
+
 In caso di esonero dalla garanzia
 (articolo 53 dell’appendice I)
-
-126
-
-Codice Altre indicazioni
 
 0
 
 – numero del certificato di esonero
 dalla garanzia
-
-0.631.242.04
-
-Regime comune di transito. Conv.
-
-Situazione
-
-Codice Altre indicazioni
 
 In caso di garanzia globale
 
@@ -7905,8 +8346,8 @@ Conv.)
 
 7
 
-In caso di garanzia isolata del tipo
-di cui all’allegato I, punto 3,
+In caso di garanzia isolata del tipo di
+cui all’allegato I, punto 3,
 dell’appendice I
 
 9
@@ -7930,20 +8371,32 @@ Esempio
 
 1
 
-Identificatore del Paese al quale appartiene
-l’ufficio doganale (v. CNT)
-
 Alfabetico 2
 
 IT
 
-2
+Identificatore del Paese al quale appartiene
+l’ufficio doganale (v. CNT)
 
-Numero nazionale dell’ufficio doganale
+135
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Campo Contenuto
+
+Tipo di campo
+
+Esempio
+
+2
 
 Alfanumerico 6
 
 0830AB
+
+Numero nazionale dell’ufficio doganale
 
 Campo 1 come illustrato sopra.
 Il campo 2 deve essere compilato liberamente con un codice alfanumerico a sei
@@ -7951,11 +8404,12 @@ caratteri. I sei caratteri permettono alle amministrazioni nazionali, se necessa
 definire una gerarchia degli uffici doganali.
 Gli uffici doganali di destinazione figurano nell’elenco degli uffici competenti per le
 operazioni di transito comune (EUD sul sito EUROPA).
-127
+
+136
 
 0.631.242.04
 
-Ordinamento generale delle dogane
+Regime comune di transito. Conv.
 
 Allegato A3
 
@@ -8103,15 +8557,15 @@ Esemplare di rinvio trasmesso
 dopo registrazione con il
 Firma
 
-128
-
 Timbro
+
+137
 
 0.631.242.04
 
-Regime comune di transito. Conv.
+Ordinamento generale delle dogane
 
-Allegato A475
+Allegato A476
 
 Note esplicative ed elementi d’informazione (dati) del documento
 d’accompagnamento transito
@@ -8141,9 +8595,8 @@ transito (AA)
 
 2
 
-Identificatore del Paese di partenza Alfabetico 2
-del movimento (codice Paese ISO alfa
-2)
+Identificatore del Paese di partenza delAlfabetico 2
+movimento (codice Paese ISO alfa 2)
 
 IT
 
@@ -8173,16 +8626,17 @@ Nel campo 4 deve essere immessa una cifra di controllo per il MRN. Essa permette
 di individuare eventuali errori all’atto della registrazione del numero completo.
 L’MRN viene stampato anche sotto forma di codice a barre utilizzando il «codice
 128» standard, set di caratteri «B».
-75
+
+76
+
+138
 
 Aggiornato dall’art. 1 n. 5 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28
 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
-129
+Regime comune di transito. Conv.
 
 0.631.242.04
-
-Ordinamento generale delle dogane
 
 2. Casella 3:
 –
@@ -8249,11 +8703,11 @@ modo leggibile; in tal caso l’esemplare deve essere compilato a penna e in sta
 Il vettore può procedere al trasbordo soltanto dopo aver ottenuto l’autorizzazione
 delle autorità competenti del Paese in cui il trasbordo deve essere effettuato.
 
-130
-
-Regime comune di transito. Conv.
+139
 
 0.631.242.04
+
+Ordinamento generale delle dogane
 
 Se ritengono che l’operazione di transito comune possa proseguire normalmente, tali
 autorità, dopo aver adottato le misure eventualmente necessarie, vistano il documento d’accompagnamento transito.
@@ -8289,11 +8743,11 @@ vanno indicati in questa casella il numero di immatricolazione e la nazionalità
 nuova motrice. In tal caso l’attestazione di controllo delle autorità competenti non è
 necessaria.
 
-131
+140
 
 0.631.242.04
 
-Ordinamento generale delle dogane
+Regime comune di transito. Conv.
 
 Allegato A5
 
@@ -8367,8 +8821,6 @@ Massa netta
 Speditore/Esportatore
 (2)
 
-132
-
 Designazione
 delle merci
 (31.4)
@@ -8383,10 +8835,13 @@ autorizzazioni
 Destinatario
 (8)
 
-Regime comune di transito. Conv.
+141
 
 0.631.242.04
-Allegato A676
+
+Ordinamento generale delle dogane
+
+Allegato A677
 
 Note esplicative ed elementi d’informazione (dati) dell’elenco
 degli articoli
@@ -8395,9 +8850,6 @@ sempre stampato dal sistema informatico ed è allegato all’esemplare del docum
 d’accompagnamento transito.
 Le caselle dell’elenco degli articoli possono essere ingrandite in senso verticale.
 Devono essere stampati i seguenti dati:
-
-76
-
 1.
 
 nella casella di identificazione (angolo superiore sinistro):
@@ -8426,19 +8878,26 @@ b) Regime – se la posizione di tutte le merci comprese nella dichiarazione
 c) in caso di spedizione mista viene stampata la posizione effettiva delle
 merci, T1, T2 o T2F.
 
+77
+
+142
+
 Aggiornato dall’art. 1 n. 5 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28
 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
-133
+Regime comune di transito. Conv.
 
 0.631.242.04
-
-Ordinamento generale delle dogane
-
-Allegato B177
+Allegato B178
 
 Codici da utilizzare nei formulari per la compilazione delle
 dichiarazioni di transito
+Il presente allegato sarà soppresso a decorrere dalla data di introduzione
+dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE)
+2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di
+lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal
+codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
+
 A – Indicazioni relative alle diverse caselle
 Casella 19: Contenitore
 I codici da utilizzare sono i seguenti:
@@ -8465,16 +8924,7 @@ BG
 CH
 CY
 CZ
-DE
-DK
-EE
-ES
-FI
-FR
-GB
-77
-
-134
+78
 
 Austria
 Belgio
@@ -8482,18 +8932,20 @@ Bulgaria
 Svizzera
 Cipro
 Repubblica ceca
-Germania
-Danimarca
-Estonia
-Spagna
-Finlandia
-Francia
-Regno Unito
-Aggiornato dall’art. 1 n. 5 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28
-apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
+Aggiornato dagli art. 1 n. 5 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28
+apr. 2016 (RU 2016 1951) e della Dec. n. 1/2017 del Comitato congiunto EU-EFTA del 5
+dic. 2017, in vigore per la Svizzera dal 5 dic. 2017 (RU 2018 303).
 
-Regime comune di transito. Conv.
+143
 
+0.631.242.04
+DE
+DK
+EE
+ES
+FI
+FR
+GB
 GR
 HR
 HU
@@ -8503,7 +8955,7 @@ IT
 LT
 LU
 LV
-MK78
+MK79
 MT
 NL
 NO
@@ -8516,8 +8968,15 @@ SI
 SK
 TR
 
-0.631.242.04
+Ordinamento generale delle dogane
 
+Germania
+Danimarca
+Estonia
+Spagna
+Finlandia
+Francia
+Regno Unito
 Grecia
 Croazia
 Ungheria
@@ -8546,18 +9005,17 @@ Si utilizzano i codici previsti per la casella 51.
 B – Codici delle versioni linguistiche delle diciture
 V. allegato B6, Titolo III.
 
-78
+79
+
+144
 
 Codice provvisorio che non anticipa la denominazione definitiva del Paese, che verrà
 assegnata dopo la conclusione dei negoziati attualmente in corso presso le Nazioni Unite.
 
-135
+Regime comune di transito. Conv.
 
 0.631.242.04
-
-Ordinamento generale delle dogane
-
-Allegato B279
+Allegato B280
 
 Istruzioni per la compilazione dei formulari da utilizzare per
 comprovare la posizione doganale di merci unionali
@@ -8592,17 +9050,17 @@ di identificazione, potranno indicarlo i Paesi interessati (numero di identifica
 attribuito all’interessato dalle autorità competenti per fini fiscali, statistici o altri). In
 caso di collettame le parti contraenti possono prevedere che la menzione seguente:
 –
-79
-
-136
+80
 
 Vari – 99211
 Aggiornato dall’art. 1 n. 5 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28
 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
-Regime comune di transito. Conv.
+145
 
 0.631.242.04
+
+Ordinamento generale delle dogane
 
 sia indicata in tale casella e che l’elenco degli speditori sia accluso alla dichiarazione.
 Casella 3: Formulari
@@ -8642,11 +9100,11 @@ Indicare il numero d’ordine dell’articolo in questione rispetto al totale de
 dichiarati nel documento T2L e nei formulari complementari o nelle distinte di
 carico allegati, secondo quanto precisato nella nota relativa alla casella 5.
 
-137
+146
+
+Regime comune di transito. Conv.
 
 0.631.242.04
-
-Ordinamento generale delle dogane
 
 Se il documento T2L si riferisce a un solo articolo, le parti contraenti possono prevedere che non sia indicato nulla in questa casella, tenuto conto che nella casella 5
 figura la cifra «1».
@@ -8677,13 +9135,665 @@ deve figurare nel documento T2L. Se l’interessato è una persona giuridica, il
 C. Codici delle versioni linguistiche delle diciture
 V. allegato B6, Titolo III.
 
-138
+147
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Allegato B2 bis81
+
+Requisiti comuni in materia di dati per T2L/T2LF come prova
+della posizione doganale di merci unionali
+Il presente allegato si applica a decorrere dalla data di introduzione del sistema
+relativo alla prova della posizione unionale delle merci di cui all’allegato della
+decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che
+stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi
+elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
+
+Titolo I: Generalità
+1. I dati che devono essere forniti per il T2L/T2LF come prova della posizione
+doganale di merci unionali sono indicati nella tabella sui requisiti in materia di dati.
+L’applicazione delle disposizioni specifiche relative a ciascun dato, come da descrizione di cui all’appendice II, titolo I, lascia impregiudicato lo stato dei dati quale
+definito nelle tabelle dei requisiti in materia di dati.
+2. I simboli «A», «B» o «C» nella tabella seguente non hanno rilevanza sul fatto che
+taluni dati sono raccolti soltanto quanto le circostanze lo richiedono. Essi possono
+essere integrati dalle condizioni o dai chiarimenti elencati nelle note allegate ai
+requisiti in materia di dati.
+3. I formati, i codici e, se del caso, la struttura dei requisiti dei dati descritti nel
+presente allegato sono specificati all’allegato B3 bis.
+
+Titolo II: Simboli
+Simboli nelle caselle
+Simbolo Descrizione del simbolo
+
+A
+
+Obbligatorio: dato richiesto da ciascun paese
+
+B
+
+A discrezione del paese: dati che i paesi possono decidere se richiedere o no.
+
+C
+
+A discrezione dei dichiaranti: dati che i dichiaranti possono decidere di
+fornire ma che i paesi non possono esigere.
+
+X
+
+Dato richiesto a livello di articolo di una prova della posizione doganale di
+merci unionali. Le informazioni inserite a livello di articoli delle merci sono
+valide solo per gli articoli delle merci interessate.
+
+81
+
+148
+
+Introdotto dall’art. 1 n. 4 della Dec. n. 1/2017 del Comitato congiunto EU-EFTA del
+5 dic. 2017, in vigore per la Svizzera dal 5 dic. 2017 (RU 2018 303).
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+Simbolo Descrizione del simbolo
+
+Y
+
+Dato richiesto a livello di intestazione di una prova della posizione doganale
+di merci unionali. Le informazioni inserite a livello di intestazione sono
+valide per tutti gli articoli delle merci dichiarati.
+
+Ogni combinazione dei simboli «X» e «Y» indica che il dato di cui trattasi può
+essere fornito dal dichiarante a ognuno dei livelli interessati.
+
+Titolo III
+Sezione I: Tabella dei requisiti in materia di dati
+(Le note alla presente tabella sono inserite fra parentesi)
+Gruppo 1 – Informazioni del messaggio (inclusi i codici dei regimi)
+N. dato
+
+Casella n.
+
+Denominazione del dato
+
+T2L/T2LF
+
+1/3
+
+1/3
+
+Prova del tipo di posizione doganale
+
+A
+XY
+
+1/4
+
+3
+
+Formulari
+
+B
+(1)
+(2)
+Y
+
+1/5
+
+4
+
+Distinte di carico
+
+B
+(1)
+Y
+
+1/6
+
+32
+
+Numero di articoli
+
+A
+(2)
+X
+
+1/8
+
+54
+
+Firma/autenticazione
+
+A
+Y
+
+1/9
+
+5
+
+Numero totale di articoli
+
+B
+(1)
+Y
+
+Gruppo 2 – Riferimenti a messaggi, documenti, certificati e autorizzazioni
+N. dato
+
+Casella n.
+
+Denominazione del dato
+
+T2L/T2LF
+
+2/1
+
+40
+
+Dichiarazione semplificata/Documenti precedenti
+
+A
+XY
+
+2/2
+
+44
+
+Menzioni speciali
+
+A
+XY
+
+149
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+N. dato
+
+Casella n.
+
+Denominazione del dato
+
+T2L/T2LF
+
+2/3
+
+44
+
+Documenti presentati, certificati e autorizzazioni
+Riferimenti complementari
+
+A
+(7)
+XY
+
+LRN (Numero di riferimento locale)
+
+A
+S
+
+2/5
+
+Gruppo 3 – Parti
+N. dato
+
+Casella n.
+
+Denominazione del dato
+
+T2L/T2LF
+
+3/1
+
+2
+
+Esportatore
+
+A
+(13)
+(51)
+XY
+
+3/2
+
+2 (n.)
+
+N. di identificazione dell’esportatore
+
+A
+(52)
+XY
+
+3/20
+
+14 (n.)
+
+N. di identificazione del rappresentante
+
+A
+Y
+
+3/21
+
+14
+
+Codice di qualifica del rappresentante
+
+A
+Y
+
+Numero di identificazione della persona che chiede
+una prova della posizione doganale di merci unionali
+
+A
+Y
+
+3/43
+
+Gruppo 5 – Date/Ore/Periodi/Luoghi/Paesi/Regioni
+N. dato
+
+Casella n.
+
+Denominazione del dato
+
+T2L/T2LF
+
+5/4
+
+50, 54
+
+Data della dichiarazione
+
+B
+(1)
+Y
+
+5/5
+
+50, 54
+
+Luogo della dichiarazione
+
+B
+(1)
+Y
+
+Periodo di validità richiesto per la prova
+
+A
+Y
+
+5/28
+
+150
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+Gruppo 6 – Identificazione delle merci
+N. dato
+
+Casella n.
+
+Denominazione del dato
+
+T2L/T2LF
+
+6/1
+
+38
+
+Massa netta (kg)
+
+A
+(23)
+X
+
+6/5
+
+35
+
+Massa lorda (kg)
+
+A
+XY
+
+6/8
+
+31
+
+Descrizione delle merci
+
+A
+X
+
+6/9
+
+31
+
+Tipo di colli
+
+A
+X
+
+6/10
+
+31
+
+Numero di colli
+
+A
+X
+
+6/11
+
+31
+
+Marchi di spedizione
+
+A
+X
+
+6/14
+
+33(1)
+
+Codice delle merci – Codice della nomenclatura combi- A
+nata
+(23)
+X
+
+6/18
+
+6
+
+Totale dei colli
+
+B
+Y
+
+Gruppo 7 – Informazioni sui trasporti (modi, mezzi e apparecchiature)
+N. Dato
+
+Casella n.
+
+Denominazione del dato
+
+T2L/T2LF
+
+7/2
+
+19
+
+Container
+
+A
+Y
+
+7/10
+
+31
+
+Numero di identificazione del container
+
+A
+XY
+
+Sezione II: Note
+Numero
+della nota
+
+Descrizione della nota
+
+1.
+
+I paesi possono richiedere questo dato soltanto nel contesto di un regime
+basato su supporto cartaceo.
+
+2.
+
+Quando la dichiarazione su supporto cartaceo si riferisce a un solo
+articolo, i paesi possono prevedere che non venga indicato nulla in
+questa casella e venga apposta la cifra «1» nella casella n. 5.
+
+151
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Numero
+della nota
+
+Descrizione della nota
+
+7.
+
+I paesi possono dispensare il dichiarante da tale obbligo nella misura e
+nel caso in cui i sistemi di cui dispongono permettano di ricavare automaticamente e senza ambiguità tali informazioni dalle altre informazioni
+della dichiarazione.
+
+13.
+
+Per gli Stati membri dell’Unione europea questa informazione è obbligatoria solo nei casi in cui non è fornito il numero EORI nell’Unione o il
+numero di identificazione unico di un paese terzo riconosciuto
+dall’Unione. Se è fornito il numero EORI nell’Unione o il numero di
+identificazione unico di un paese terzo non è necessario fornire nome e
+indirizzo, a meno che non sia utilizzata una dichiarazione su supporto
+cartaceo.
+
+23.
+
+Deve essere compilato solamente se lo prevede una normativa dei paesi
+di transito comune.
+
+51.
+
+Per i paesi di transito comune questa informazione è obbligatoria.
+
+52.
+
+Per i paesi di transito comune questa informazione è obbligatoria. Fornire il numero EORI nell’Unione e il numero di identificazione
+dell’operatore in un paese di transito comune. Se il numero EORI non è
+stato concesso, indicare unicamente il numero di identificazione
+dell’operatore in un paese di transito comune.
+
+Titolo IV: Note in relazione ai requisiti in materia di dati
+Sezione I: Introduzione
+Le descrizioni e le note di cui al presente titolo si applicano ai dati di cui alla tabella
+dei requisiti in materia di dati del titolo III, capitolo 3, sezione I, del presente allegato.
+
+Sezione II: Requisiti in materia di dati
+1/3. Prova del tipo di posizione doganale
+Inserire il codice pertinente.
+1/4. Formulari
+Indicare il numero d’ordine del fascicolo rispetto al totale dei fascicoli utilizzati
+(formulari e formulari supplementari senza alcuna distinzione). Se ad esempio si
+presentano un formulario e due formulari complementari, numerare il formulario
+con le cifre «1/3», il primo formulario complementare con «2/3» ed il secondo
+formulario complementare con «3/3».
+
+152
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+Se la prova della posizione è compilata a partire da due fascicoli di quattro esemplari
+invece di un fascicolo di otto esemplari, questi due fascicoli sono ritenuti costituire
+un solo fascicolo per quanto concerne il numero di formulari.
+1/5. Distinte di carico
+Indicare, in cifre, il numero di distinte di carico eventualmente allegate o il numero
+di elenchi descrittivi di carattere commerciale autorizzati dall’autorità competente.
+1/6. Numero di articoli
+Numero dell’articolo in relazione al numero totale di articoli riportati nella prova
+della posizione doganale di merci unionali qualora vi sia più di un articolo.
+1/8. Firma/Autenticazione
+Firma o autenticazione della pertinente prova della posizione doganale di merci
+unionali.
+1/9. Numero totale di articoli
+Numero totale di articoli dichiarati nella prova della posizione doganale di merci
+unionali. L’articolo è definito come le merci in una prova della posizione doganale
+di merci unionali che hanno in comune tutti i dati con l’attributo «X» nella tabella
+relativa ai requisiti in materia di dati di cui al titolo III, capitolo 3, sezione I, del
+presente allegato.
+2/1. Dichiarazione semplificata/Documenti precedenti
+Se del caso, indicare il riferimento della dichiarazione doganale sulla base della
+quale è rilasciata la prova della posizione doganale dei beni dell’Unione.
+Se è fornito l’MRN della dichiarazione doganale per l’immissione in libera pratica e
+la prova della posizione doganale di merci unionali non riguarda tutti gli articoli
+delle merci riprese nella dichiarazione doganale, indicare in quest’ultima i rispettivi
+numeri degli articoli.
+2/2. Menzioni speciali
+Inserire il codice pertinente.
+2/3. Documenti presentati, certificati e autorizzazioni, riferimenti complementari
+a)
+
+Identificazione o numero di riferimento di documenti, certificati e autorizzazioni unionali o internazionali prodotti a supporto della prova della posizione
+e riferimenti complementari.
+Indicare, utilizzando i codici pertinenti, le informazioni richieste da regolamentazioni specifiche eventualmente applicabili e i riferimenti dei documenti presentati a sostegno della prova della posizione, oltre ai riferimenti complementari.
+
+153
+
+0.631.242.04
+b)
+
+Ordinamento generale delle dogane
+
+Identificazione o numero di riferimento di documenti, certificati e autorizzazioni nazionali prodotti a supporto della prova della posizione e riferimenti
+complementari.
+Se del caso, indicare il numero di autorizzazione dell’emittente autorizzato.
+
+2/5. LRN (Numero di riferimento locale)
+Va utilizzato il numero di riferimento locale (LRN). Esso è definito a livello nazionale ed assegnato dal dichiarante in accordo con le autorità competenti per identificare ogni singola prova di posizione.
+3/1. Esportatore
+Indicare cognome e nome o la ragione sociale e l’indirizzo della persona interessata.
+3/2 N. di identificazione dell’esportatore
+Per gli Stati membri dell’Unione europea: indicare il numero EORI.
+Per i paesi di transito comune: indicare il numero EORI nell’Unione e il numero di
+identificazione dell’operatore in un paese di transito comune. Se il numero EORI
+non è stato concesso, indicare unicamente il numero di identificazione dell’operatore
+in un paese di transito comune.
+3/20. N. di identificazione del rappresentante
+Questa informazione è richiesta se diversa dal dato 3/43. (N. di identificazione della
+persona che chiede una prova della posizione doganale di merci unionali).
+Per gli Stati membri dell’Unione europea: indicare il numero EORI.
+Per i paesi di transito comune: indicare il numero EORI nell’Unione e il numero di
+identificazione dell’operatore in un paese di transito comune. Se il numero EORI
+non è stato concesso, indicare unicamente il numero di identificazione dell’operatore
+in un paese di transito comune.
+3/21. Codice di qualifica del rappresentante
+Indicare il codice pertinente relativo alla qualifica del rappresentante.
+3/43. Numero di identificazione della persona che chiede una prova della posizione doganale di merci unionali
+Per gli Stati membri dell’Unione europea: indicare il numero EORI.
+Per i paesi di transito comune: indicare il numero EORI nell’Unione e il numero di
+identificazione dell’operatore in un paese di transito comune. Se il numero EORI
+non è stato concesso, indicare unicamente il numero di identificazione dell’operatore
+in un paese di transito comune.
+5/4. Data della dichiarazione
+Data in cui la rispettiva prova della posizione è stata rilasciata e, se del caso, firmata
+o comunque autenticata.
+
+154
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+5/5. Luogo della dichiarazione
+Luogo in cui è stata rilasciata la rispettiva prova della posizione.
+5/28. Periodo di validità richiesto per la prova
+Indicare il periodo di validità richiesto della prova della posizione doganale di merci
+unionali, espresso in giorni.
+6/1. Massa netta (kg)
+Indicare la massa netta, espressa in chilogrammi, per ciascun articolo di merce. Per
+massa netta si intende la massa delle merci senza alcun imballaggio.
+Quando una massa netta superiore a 1 kg comporta una frazione di unità (kg), si
+procede al seguente arrotondamento:
+–
+
+da 0,001 a 0,499: arrotondamento all’unità inferiore (kg),
+
+–
+
+da 0,5 a 0,999: arrotondamento all’unità superiore (kg).
+
+Una massa netta inferiore a un kg deve essere indicata come «0» seguito da un
+numero di decimali fino a 6, eliminando tutti gli «0» alla fine della quantità (ad
+esempio, 0,123 per un imballaggio di 123 grammi, 0,00304 per un imballaggio di
+3 grammi e 40 milligrammi o 0,000654 per un imballaggio di 654 milligrammi).
+6/5. Massa lorda (kg)
+La massa lorda è il peso delle merci compreso l’imballaggio ma escluso il materiale
+di trasporto.
+Se la massa lorda è superiore a 1 kg e comporta una frazione di unità (kg), si procede
+al seguente arrotondamento:
+–
+
+da 0,001 a 0,499: arrotondamento all’unità inferiore (kg),
+
+–
+
+da 0,5 a 0,999: arrotondamento all’unità superiore (kg).
+
+Una massa netta inferiore a un kg deve essere indicata come «0» seguito da un
+numero di decimali fino a 6, eliminando tutti gli «0» alla fine della quantità (ad
+esempio, 0,123 per un imballaggio di 123 grammi, 0,00304 per un imballaggio di
+3 grammi e 40 milligrammi o 0,000654 per un imballaggio di 654 milligrammi).
+Laddove possibile l’operatore economico può indicare tale peso a livello di articolo.
+6/8. Descrizione delle merci
+Inserire la descrizione commerciale abituale. Se deve essere fornito il codice delle
+merci, la descrizione deve essere sufficientemente precisa per consentire la classificazione delle merci.
+6/9. Tipo di colli
+Inserire il codice che specifica il tipo di colli.
+
+155
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+6/10. Numero di colli
+Numero totale di colli sulla base dell’unità di imballaggio esterna più piccola. Il
+numero di articoli singoli imballati in modo da non poter essere divisi senza prima
+aprire l’imballaggio, o numero di pezzi se le merci sono prive di imballaggio.
+Questo dato non deve essere fornito nel caso di merci alla rinfusa.
+6/11. Marchi di spedizione
+Descrizione libera dei marchi e dei numeri sulle unità di trasporto o sui colli.
+6/14. Codice delle merci – Codice della nomenclatura combinata
+Inserire il codice corrispondente alle merci, composto almeno dalle sei cifre del
+sistema armonizzato di designazione e di codificazione delle merci. Il codice delle
+merci può essere ampliato a otto cifre ad uso nazionale.
+7/2. Container
+Indicare la situazione presunta al passaggio della frontiera della parte contraente
+sulla base delle informazioni disponibili all’atto della presentazione della richiesta di
+prova, utilizzando il codice pertinente.
+7/10. Numero di identificazione del container
+Marchi (lettere e/o numeri) che identificano il container utilizzato per il trasporto.
+Per modi di trasporto diversi da quello aereo, il container è una cassa speciale per il
+trasporto di merci, rafforzata e sovrapponibile, che consente la movimentazione
+orizzontale o verticale.
+Nel trasporto aereo, il container è una cassa speciale per il trasporto di merci, rafforzata e che consente la movimentazione orizzontale o verticale.
+Ai fini del presente dato le casse mobili e i semirimorchi utilizzati per il trasporto
+stradale e ferroviario sono considerati container.
+Se del caso, per i container contemplati dalla norma ISO 6346, l’identificativo
+(prefisso) assegnato dall’Ufficio internazionale dei contenitori e del trasporto intermodale (Bureau international des containers – BIC) viene fornito in aggiunta al
+numero di identificazione del container.
+Per le casse mobili e i semirimorchi si utilizza il codice ILU (Intermodal Loading
+Units) quale introdotto dalla norma europea EN 13044.
+
+156
 
 0.631.242.04
 
 Regime comune di transito. Conv.
 
-Allegato B380
+Allegato B382
 
 Codici per compilazione dei formulari da utilizzare per
 comprovare la posizione doganale di merci unionali
@@ -8701,20 +9811,763 @@ indicare cominciando subito dopo la prima sottocasella).
 B. Codici delle versioni linguistiche delle diciture
 V. allegato B6, Titolo III.
 
-80
+82
 
 Aggiornato dall’art. 1 n. 5 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28
 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
-139
+157
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
+Allegato B3 bis83
+
+Formato e codici dei requisiti comuni in materia di dati
+per T2L/T2LF come prova della posizione doganale di merci
+unionali
+Il presente allegato si applica a decorrere dalla data di introduzione del sistema
+relativo alla prova della posizione unionale delle merci di cui all’allegato della
+decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che
+stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi
+elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
+
+Titolo I: Generalità
+1. I formati, i codici e, se del caso, la struttura dei dati compresi nel presente allegato si applicano in relazione ai requisiti in materia di dati per la prova della posizione
+doganale di merci unionali specificati nell’allegato B2 bis, titolo III.
+2. I formati, i codici e, se del caso, la struttura dei dati definiti nel presente allegato
+si applicano alla prova della posizione doganale di merci unionali su supporto cartaceo.
+3. Il titolo II del presente allegato comprende i formati relativi ai dati.
+4. Quando le informazioni contenute in una prova della posizione doganale di merci
+unionali di cui all’allegato B2 bis, titolo III, assumono la forma di codici, si applica
+l’elenco dei codici fornito nel titolo III del presente allegato.
+5. Il termine «tipo/lunghezza» nella spiegazione relativa a un attributo precisa le
+prescrizioni in materia di tipo e di lunghezza del dato. I codici relativi al tipo di dato
+sono i seguenti:
+a
+
+alfabetico
+
+n
+
+numerico
+
+an
+
+alfanumerico
+
+Il numero che segue il codice indica la lunghezza del dato autorizzata. Si applicano
+le seguenti convenzioni.
+I due puntini facoltativi prima dell’indicazione della lunghezza indicano che i dati
+non hanno una lunghezza fissa: in tal caso l’indicazione concerne il numero massimo di caratteri utilizzabile. Una virgola nella lunghezza del dato indica che
+l’attributo può contenere decimali, nel qual caso la cifra prima della virgola indica la
+lunghezza totale dell’attributo e la cifra che segue la virgola indica il numero massimo di decimali.
+
+83
+
+158
+
+Introdotto dall’art. 1 n. 4 della Dec. n. 1/2017 del Comitato congiunto EU-EFTA del
+5 dic. 2017, in vigore per la Svizzera dal 5 dic. 2017 (RU 2018 303).
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+Esempi di lunghezze e formati del campo:
+a1
+
+1 carattere alfabetico, lunghezza fissa
+
+n2
+
+2 caratteri numerici, lunghezza fissa
+
+an3
+
+3 caratteri alfanumerici, lunghezza fissa
+
+a..4
+
+fino a 4 caratteri alfabetici
+
+n..5
+
+fino a 5 caratteri numerici
+
+an..6
+
+fino a 6 caratteri alfanumerici
+
+n..7,2 fino a 7 caratteri numerici compresi al massimo 2 decimali, è ammessa la
+fluttuazione di un separatore.
+6. La cardinalità a livello di intestazione nella tabella di cui al titolo II del presente
+allegato indica il numero di volte in cui il dato può essere utilizzato a livello di
+intestazione in una prova della posizione doganale di merci unionali.
+7. La cardinalità a livello di articolo nella tabella di cui al titolo II del presente
+allegato indica il numero di volte in cui il dato può essere ripetuto in relazione
+all’articolo nella prova della posizione doganale di merci unionali in questione
+
+159
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Titolo II:
+Formati e cardinalità dei requisiti comuni in materia di dati per la prova della posizione doganale di merci unionali
+Numero d’ordine Denominazione del dato
+del dato
+
+Formato del dato (tipo/lunghezza)
+
+Elenco dei
+Cardinalità a
+codici nel titolo livello di
+III (S/N)
+intestazione
+
+Cardinalità a
+livello di
+articolo
+
+1/3
+
+Prova del tipo di posizione doganale
+
+an..5
+
+S
+
+1x
+
+1x
+
+1/4
+
+Formulari
+
+n..4
+
+N
+
+1x
+
+1/5
+
+Distinte di carico
+
+n..5
+
+N
+
+1x
+
+1/6
+
+Numero di articoli
+
+n..5
+
+N
+
+1/8
+
+Firma/autenticazione
+
+an..35
+
+N
+
+1x
+
+1/9
+
+Numero totale di articoli
+
+n..5
+
+N
+
+1x
+
+2/1
+
+Dichiarazione semplificata/
+Documenti precedenti
+
+Categoria di documento: a1 +
+Tipo di documento precedente:
+an..3 +
+Riferimento del documento precedente: an..35 +
+Identificatore degli articoli: n..5
+
+S
+
+9999x
+
+2/2
+
+Menzioni speciali
+
+Versione codificata (codici uniona- S
+li): n1 + an4
+O (codici nazionali): a1 + an4
+O descrizione con testo libero:
+an..512
+
+2/3
+
+Documenti presentati, certificati
+e autorizzazioni, riferimenti complementari
+
+Tipo di documento (codici uniona- S
+li): a1 + an3
+O (codici nazionali): n1 + an3 +
+Identificatore del documento: an..35
+
+160
+
+Note
+
+1x
+
+99x
+
+99x
+
+1x
+
+99x
+
+I codici sono ulteriormente specificati nel titolo III.
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Numero d’ordine Denominazione del dato
+del dato
+
+Formato del dato (tipo/lunghezza)
+
+Elenco dei
+Cardinalità a
+codici nel titolo livello di
+III (S/N)
+intestazione
+
+Cardinalità a
+livello di
+articolo
+
+Note
+
+Codice paese:
+i codici alfabetici per i paesi e i
+territori sono basati sugli attuali
+codici ISO alpha 2 (a2) nella
+misura in cui sono compatibili con
+i requisiti del regolamento (UE)
+n. 1106/2012 della Commissione,
+del 27 novembre 2012, che attua il
+regolamento (CE) n. 471/2009 del
+Parlamento europeo e del Consiglio, relativo alle statistiche
+comunitarie del commercio estero
+con i paesi terzi, per quanto
+riguarda l’aggiornamento della
+nomenclatura dei paesi e territori.
+La versione aggiornata della lista
+dei codici paese è pubblicata
+regolarmente tramite un regolamento della Commissione.
+In caso di collettame, se si utilizzano prove su supporto cartaceo, si
+può utilizzare il codice «00200»
+insieme a un elenco di esportatori
+conformemente alle note descritte
+per il dato 3/1 Esportatore
+nell’appendice III bis, allegato
+B2 bis, titolo III.
+
+2/5
+
+LRN (Numero di riferimento loca- an..22
+le)
+
+N
+
+1x
+
+3/1
+
+Esportatore
+
+Nome: an..70 +
+Via e numero: an..70 +
+Paese: a2 +
+Codice postale: an..9 +
+Città: an..35
+
+N
+
+1x
+
+1x
+
+3/2
+
+N. di identificazione
+dell’esportatore
+
+an..17
+
+N
+
+1x
+
+1x
+
+161
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Numero d’ordine Denominazione del dato
+del dato
+
+Formato del dato (tipo/lunghezza)
+
+Elenco dei
+Cardinalità a
+codici nel titolo livello di
+III (S/N)
+intestazione
+
+3/20
+
+N. di identificazione del rappresentante
+
+an..17
+
+N
+
+1x
+
+3/21
+
+Codice di qualifica del rappresentante
+
+n1
+
+S
+
+1x
+
+3/43
+
+Numero di identificazione della persona che chiede una prova
+della posizione doganale di merci
+unionali
+
+an..17
+
+N
+
+1x
+
+5/4
+
+Data della dichiarazione
+
+n8 (aaaammgg)
+
+N
+
+1x
+
+5/5
+
+Luogo della dichiarazione
+
+an..35
+
+N
+
+1x
+
+5/28
+
+Periodo richiesto di validità della prova
+
+n..3
+
+N
+
+1x
+
+6/1
+
+Massa netta (kg)
+
+n..16,6
+
+N
+
+Cardinalità a
+livello di
+articolo
+
+1x
+
+6/5
+
+Massa lorda (kg)
+
+n..16,6
+
+N
+
+6/8
+
+Descrizione delle merci
+
+an..512
+
+N
+
+1x
+
+6/9
+
+Tipo di colli
+
+an..2
+
+N
+
+99x
+
+6/10
+
+Numero di colli
+
+n..8
+
+N
+
+99x
+
+6/11
+
+Marchi di spedizione
+
+an..512
+
+N
+
+99x
+
+6/14
+
+Codice della merce – codice della nomenclatura combinata
+
+an..8
+
+N
+
+1x
+
+162
+
+Note
+
+1x
+
+1x
+
+L’elenco dei codici corrisponde
+alla versione più recente delle
+raccomandazioni UNECE 21.
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Numero d’ordine Denominazione del dato
+del dato
+
+Formato del dato (tipo/lunghezza)
+
+Elenco dei
+Cardinalità a
+codici nel titolo livello di
+III (S/N)
+intestazione
+
+6/18
+
+Totale dei colli
+
+n..8
+
+N
+
+1x
+
+7/2
+
+Container
+
+n1
+
+S
+
+1x
+
+7/10
+
+Numero di identificazione
+del container
+
+an..17
+
+N
+
+9999x
+
+163
+
+Cardinalità a
+livello di
+articolo
+
+9999x
+
+Note
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Titolo III:
+Codici relativi ai requisiti comuni in materia di dati per la prova
+della posizione doganale di merci unionali
+Il presente titolo contiene i codici da utilizzare per le prove standard su supporto
+cartaceo della posizione doganale di merci unionali.
+1/3. Prova del tipo di posizione doganale
+Codici da utilizzare nel contesto dei documenti T2L
+T2L
+
+Prova attestante la posizione doganale di merci unionali
+
+T2LF
+
+Prova attestante la posizione doganale delle merci unionali spedite verso,
+da o tra territori fiscali speciali
+
+T2LSM
+
+Prova attestante la posizione delle merci dirette a San Marino in applicazione dell’articolo 2 della decisione n. 4/92 del comitato di cooperazione
+CEE-San Marino del 22 dicembre 1992.
+
+2/1. Dichiarazione semplificata/Documenti precedenti
+Questo dato è costituito da codici alfanumerici.
+Ciascun codice si compone di tre elementi. Il primo elemento (an..3), rappresentato
+da una combinazione di cifre e/o lettere, indica la natura del documento. Il secondo
+elemento (an..35) rappresenta i dati del documento indispensabili per identificarlo,
+ovvero il suo numero di identificazione o altro riferimento riconoscibile. Il terzo
+elemento (an..5) è utilizzato per individuare a quale elemento del documento precedente è fatto riferimento.
+Se è presentata una dichiarazione doganale su supporto cartaceo, i tre elementi sono
+separati da un trattino (–).
+1. Il primo elemento (an..3):
+Scegliere l’abbreviazione del documento dall’elenco delle abbreviazioni dei documenti riportato di seguito.
+Elenco delle abbreviazioni dei documenti
+(Codici numerici estratti dai repertori UN per l’interscambio elettronico di dati per
+l’amministrazione, il commercio ed il trasporto, 2014b: elenco di codici per il dato
+1001, nome del documento/messaggio in codice).
+Elenco dei contenitori
+Bolla di consegna
+Distinta dei colli
+Fattura proforma
+Dichiarazione di custodia temporanea
+Dichiarazione sommaria di entrata
+Fattura commerciale
+Lettera di vettura emessa da uno spedizioniere
+Polizza di carico principale
+Polizza di carico
+164
+
+235
+270
+271
+325
+337
+355
+380
+703
+704
+705
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Polizza di carico emessa da uno spedizioniere
+Lettera di vettura ferroviaria
+Lettera di vettura stradale
+Lettera di vettura aerea
+Lettera di vettura aerea principale
+Bollettino di spedizione (pacchi postali)
+Documenti di trasporto multimodale/combinato
+Manifesto di carico
+Bordereau
+Dichiarazione di transito – Spedizioni miste (T)
+Dichiarazione di transito (T1)
+Dichiarazione di transito (T2)
+Dichiarazione di transito (T2F)
+Prova della posizione doganale di merci unionali T2L
+Prova della posizione doganale di merci unionali T2LF
+Carnet TIR
+Carnet ATA
+Riferimento/Data di iscrizione delle merci nelle scritture del dichiarante
+Bollettino d’informazione INF3
+Dichiarazione semplificata
+Dichiarazione MRN
+Manifesto di carico – procedura semplificata
+Altro
+
+714
+720
+730
+740
+741
+750
+760
+785
+787
+820
+821
+822
+T2F
+825
+T2G
+952
+955
+CLE
+IF3
+SDE
+MRN
+MNS
+ZZZ
+
+2. Il secondo elemento (an..35):
+Inserire il numero di identificazione del documento o altro riferimento riconoscibile.
+3. Il terzo elemento (an..5):
+Il numero di articolo delle merci interessate quale fornito nel dato 1/6. Numero di
+articolo nel precedente documento.
+2/2. Menzioni speciali
+Le menzioni speciali che riguardano l’ambito doganale sono codificate con un
+codice numerico a cinque cifre. Il codice viene inserito dopo la menzione considerata, a meno che la legislazione delle parti contraenti non preveda che il codice sostituisca il testo.
+Base giuridica
+
+Oggetto
+
+Menzioni speciali
+
+Codice
+
+Allegato B2 bis, titolo III Numerosi documenti e parti
+Allegato B2 bis, titolo III Identità tra dichiarante e speditore
+Allegato B2 bis, titolo III Identità tra dichiarante e esportatore
+Allegato B2 bis, titolo III Identità tra dichiarante e
+destinatario
+
+«Vari»
+«Speditore»
+«Esportatore»
+
+00200
+00300
+00400
+
+«Destinatario»
+
+00500
+
+165
+
+0.631.242.04
+
+Base giuridica
+
+Ordinamento generale delle dogane
+
+Oggetto
+
+Allegato B2 bis, titolo III Richiesta di prolungamento
+del periodo di validità della prova
+della posizione doganale di merci
+unionali
+
+Menzioni speciali
+
+Codice
+
+«Prolungamento
+40100
+del periodo di validità
+della prova della posizione doganale di merci
+unionali»
+
+2/3. Documenti presentati, certificati e autorizzazioni, riferimenti complementari
+a)
+
+I documenti, i certificati e le autorizzazioni internazionali o delle parti contraenti presentati a sostegno della prova della posizione doganale di merci
+unionali e i riferimenti complementari sono indicati utilizzando un codice
+definito nel titolo II seguito da un numero di identificazione o da un altro riferimento riconoscibile. L’elenco di documenti, certificati, autorizzazioni,
+dei riferimenti complementari e dei rispettivi codici figura nella base dati
+TARIC.
+
+b)
+
+I documenti, i certificati e le autorizzazioni nazionali presentati a sostegno
+della prova della posizione doganale di merci unionali e i riferimenti complementari sono indicati utilizzando un codice definito nel titolo II, eventualmente seguito da un numero di identificazione o da un altro riferimento
+riconoscibile. I quattro caratteri che formano il codice corrispondono alla
+nomenclatura propria di ciascun paese.
+
+3/2. Codice di qualifica del rappresentante
+Per designare la qualifica di rappresentante è necessario inserire uno dei seguenti
+codici (n1) prima del nome e dell’indirizzo completi:
+2
+
+Rappresentante – rappresentanza diretta (il rappresentante doganale agisce in
+nome e per conto di un’altra persona)
+
+3
+
+Rappresentante – rappresentanza indiretta (il rappresentante doganale agisce
+in nome proprio ma per conto di un’altra persona)
+
+Se è stampato su supporto cartaceo, il codice viene inserito tra parentesi quadre
+(es.: [2] o [3]).
+7/2. Container
+0
+
+Merci non trasportate in container
+
+1
+
+Merci trasportate in container.
+
+166
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
 Allegato B4
 
-Distinta di carico
 Distinta di carico
 
 Numero
@@ -8732,12 +10585,13 @@ all’amministrazione
 
 (firma)
 
-140
-
-Regime comune di transito. Conv.
+167
 
 0.631.242.04
-Allegato B581
+
+Ordinamento generale delle dogane
+
+Allegato B584
 
 Istruzioni relative alla distinta di carico
 Titolo I:
@@ -8790,18 +10644,18 @@ regime vi appone nella parte superiore la sigla «T1», «T2» o «T2F».
 
 1.2
 
-81
+84
+
+168
 
 Parte inferiore
 
 Aggiornato dall’art. 1 n. 5 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28
 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
-141
+Regime comune di transito. Conv.
 
 0.631.242.04
-
-Ordinamento generale delle dogane
 
 In questa parte del riquadro devono figurare gli elementi indicati nel paragrafo 4 del titolo III.
 
@@ -8858,11 +10712,11 @@ munita dello stesso numero di registrazione degli esemplari della dichiarazione 
 transito cui si riferisce. Questo numero deve essere apposto a mezzo di un timbro
 che rechi il nome dell’ufficio doganale di partenza oppure a mano. In quest’ultimo
 caso è necessario anche il timbro ufficiale di detto ufficio.
-142
-
-Regime comune di transito. Conv.
+169
 
 0.631.242.04
+
+Ordinamento generale delle dogane
 
 La firma di un funzionario dell’ufficio doganale di partenza è facoltativa.
 5. Quando a un formulario utilizzato per la procedura T1 o T2 sono allegate più
@@ -8872,13 +10726,12 @@ di carico» di detto formulario.
 6. Le disposizioni di cui ai paragrafi da 1 a 5 si applicano mutatis mutandis qualora
 la distinta di carico sia allegata a un documento T2L.
 
-143
+170
+
+Regime comune di transito. Conv.
 
 0.631.242.04
-
-Ordinamento generale delle dogane
-
-Allegato B682
+Allegato B685
 
 Istruzioni sull’impiego dei formulari per la compilazione delle
 dichiarazioni di transito
@@ -8906,6 +10759,9 @@ Informazioni da inserire nelle diverse caselle
 I. Formalità da espletare nel Paese di partenza
 Casella 1: Dichiarazione
 Devono figurare nella terza sottocasella le seguenti indicazioni:
+
+85
+
 1)
 
 merci destinate a circolare sotto la procedura T2:
@@ -8927,16 +10783,14 @@ T2F Merci aventi la posizione doganale di merci unionali che sono
 trasferite da una parte del territorio doganale dell’Unione in cui
 non si applicano le disposizioni della direttiva 2006/112/CE del
 
-82
-
-144
-
 Aggiornato dall’art. 1 n. 5 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28
 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
-Regime comune di transito. Conv.
+171
 
 0.631.242.04
+
+Ordinamento generale delle dogane
 
 Consiglio*, o della direttiva 2008/118/CE del Consiglio** e un Paese di
 transito comune.
@@ -8978,11 +10832,11 @@ Casella 6: Totale dei colli
 La compilazione di questa casella è facoltativa per le parti contraenti. Indicare il
 numero totale dei colli componenti la spedizione in oggetto.
 
-145
+172
+
+Regime comune di transito. Conv.
 
 0.631.242.04
-
-Ordinamento generale delle dogane
 
 Casella 8: Destinatario
 Indicare il cognome e nome o la ragione sociale e l’indirizzo completo della o delle
@@ -9020,11 +10874,11 @@ situazione presunta al passaggio della frontiera della parte contraente in cui �
 l’ufficio doganale di partenza quale risulta al momento del vincolo delle merci al
 regime di transito comune.
 
-146
-
-Regime comune di transito. Conv.
+173
 
 0.631.242.04
+
+Ordinamento generale delle dogane
 
 Casella 21: Identità e nazionalità del mezzo attivo di trasporto che attraversa la
 frontiera
@@ -9068,19 +10922,19 @@ se è necessario compilare la casella 33 «Codice delle merci», la denominazion
 essere espressa in termini sufficientemente precisi da permettere la classificazione
 delle merci. In questa casella devono essere annotate anche le informazioni richieste
 
-147
+174
+
+Regime comune di transito. Conv.
 
 0.631.242.04
-
-Ordinamento generale delle dogane
 
 da eventuali norme specifiche (accise, ecc.). In caso d’impiego di contenitori, nella
 casella vanno indicati anche i loro marchi d’identificazione.
 Casella 32: Numero dell’articolo
 Indicare il numero d’ordine dell’articolo in questione rispetto al numero totale degli
 articoli dichiarati nei formulari utilizzati, secondo quanto precisato nella nota relativa alla casella 5.
-Se la dichiarazione si riferisce a un solo articolo, le parti contraenti possono prevedere che non sia indicato nulla in questa casella, tenuto conto che nella casella 5 figura
-la cifra «1».
+Se la dichiarazione si riferisce a un solo articolo, le parti contraenti possono prevedere che non sia indicato nulla in questa casella, tenuto conto che nella casella 5
+figura la cifra «1».
 Casella 33: Codice delle merci
 Questa casella va completata se:
 –
@@ -9111,13 +10965,13 @@ corrispondenti. Qualora vadano indicati vari riferimenti, le parti contraenti po
 prevedere che la dicitura seguente:
 –
 
-148
-
 Vari – 99211
 
-Regime comune di transito. Conv.
+175
 
 0.631.242.04
+
+Ordinamento generale delle dogane
 
 figuri in tale casella e che l’elenco dei riferimenti in questione sia allegato alla
 dichiarazione di transito.
@@ -9133,9 +10987,9 @@ Casella 50: Titolare del regime e rappresentante autorizzato; luogo, data e firm
 Indicare cognome e nome o ragione sociale e indirizzo completo del titolare del
 regime e l’eventuale numero di identificazione attribuitogli dalle autorità competenti. Se del caso, indicare cognome, nome o ragione sociale del rappresentante autorizzato che firma per il titolare del regime.
 Fatte salve le eventuali disposizioni particolari relative all’uso del sistema di transito
-elettronico, l’originale della firma manoscritta della persona interessata deve figurare
-sull’esemplare che viene conservato all’ufficio doganale di partenza. Se l’interessato
-è una persona giuridica, il firmatario deve indicare, dopo la firma, il proprio cognome, nome e qualifica.
+elettronico, l’originale della firma manoscritta della persona interessata deve figurare sull’esemplare che viene conservato all’ufficio doganale di partenza. Se
+l’interessato è una persona giuridica, il firmatario deve indicare, dopo la firma, il
+proprio cognome, nome e qualifica.
 Casella 51: Uffici di passaggio previsti (e Paesi)
 Indicare l’ufficio doganale di entrata previsto in ogni parte contraente di cui si
 prevede di attraversare il territorio o, se il trasporto deve attraversare un territorio
@@ -9156,11 +11010,11 @@ Indicare l’ufficio doganale a cui le merci devono essere presentate per porre 
 all’operazione di transito. Gli uffici doganali di destinazione figurano nell’elenco
 degli uffici competenti per le operazioni di transito comune (EUD sul sito
 EUROPA).
-149
+176
+
+Regime comune di transito. Conv.
 
 0.631.242.04
-
-Ordinamento generale delle dogane
 
 Dopo il nome dell’ufficio indicare il codice del Paese interessato.
 
@@ -9196,14 +11050,16 @@ Inoltre, quando le merci sono state caricate su un semirimorchio e durante il tr
 merci), indicare in questa casella il numero di immatricolazione e la nazionalità del
 nuovo veicolo trainante. In tal caso il visto delle autorità competenti non è necessario.
 
-150
+177
 
 0.631.242.04
 
-Regime comune di transito. Conv.
-
 Titolo III:
+
+Ordinamento generale delle dogane
+
 Tabella delle versioni linguistiche e dei relativi codici
+
 Versioni linguistiche delle diciture
 
 Codici
@@ -9282,6 +11138,7 @@ LV
 LT
 HU
 MK
+MT
 
 Освободено
 Osvobození
@@ -9297,16 +11154,18 @@ Derīgs bez zīmoga
 Leista neplombuoti
 Mentesség
 Изземање
+Tneħħija
 
 Dispensa – 99201
 
-151
+178
 
 0.631.242.04
 
+Regime comune di transito. Conv.
+
 Versioni linguistiche delle diciture
 
-MT
 NL
 PL
 PT
@@ -9321,7 +11180,6 @@ IS
 NO
 TR
 
-Tneħħija
 Vrijstelling
 Zwolnienie
 Dispensa
@@ -9394,17 +11252,15 @@ Alternative proof
 Alternativt bevis
 Alternatif Kanıt
 
-152
-
-Ordinamento generale delle dogane
-
 Codici
 
 Prova alternativa – 99202
 
+179
+
 0.631.242.04
 
-Regime comune di transito. Conv.
+Ordinamento generale delle dogane
 
 Versioni linguistiche delle diciture
 
@@ -9482,10 +11338,11 @@ PT
 RO
 RS
 SL
-
-153
+180
 
 0.631.242.04
+
+Regime comune di transito. Conv.
 
 Versioni linguistiche delle diciture
 
@@ -9507,10 +11364,6 @@ EL
 ES
 FR
 HR
-
-154
-
-Ordinamento generale delle dogane
 
 Codici
 
@@ -9553,10 +11406,11 @@ Reglamento/Directiva/Decisión no …
 Sortie de ……… soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n° …
 Izlaz iz … podliježe ograničenjima ili
 pristojbama temeljem
+181
 
 0.631.242.04
 
-Regime comune di transito. Conv.
+Ordinamento generale delle dogane
 
 Versioni linguistiche delle diciture
 
@@ -9577,8 +11431,7 @@ SL
 SK
 FI
 SV
-
-Codici
+182
 
 Uredbe/Direktive/Odluke br…
 Uscita da ……… soggetta a restrizioni o
@@ -9613,9 +11466,12 @@ alebo platbám podľa nariadenia/smernice/rozhodnutia č …"
 direktiivin ./päätöksen N:o … mukaisia
 rajoituksia tai maksuja
 Utförsel från ……… underkastad
-155
+
+Codici
 
 0.631.242.04
+
+Regime comune di transito. Conv.
 
 Versioni linguistiche delle diciture
 
@@ -9653,10 +11509,6 @@ EN
 IS
 NO
 TR
-
-156
-
-Ordinamento generale delle dogane
 
 Codici
 
@@ -9705,11 +11557,13 @@ Autorisert avsender
 
 Speditore autorizzato – 99206
 
+183
+
 0.631.242.04
 
-Regime comune di transito. Conv.
-
 Versioni linguistiche delle diciture
+
+Ordinamento generale delle dogane
 
 Codici
 
@@ -9803,9 +11657,11 @@ HR
 IT
 LV
 
-157
+184
 
 0.631.242.04
+
+Regime comune di transito. Conv.
 
 Versioni linguistiche delle diciture
 
@@ -9841,9 +11697,6 @@ LT
 HU
 MK
 MT
-158
-
-Ordinamento generale delle dogane
 
 Codici
 
@@ -9894,12 +11747,13 @@ KORLÁTOZÁS ALÁ NEM ESŐ
 HASZNÁLAT
 УПОТРЕБА БЕЗ ОГРАНИЧУВАЊЕ
 UŻU MHUX RISTRETT
+185
 
 0.631.242.04
 
-Regime comune di transito. Conv.
-
 Versioni linguistiche delle diciture
+
+Ordinamento generale delle dogane
 
 Codici
 
@@ -10001,9 +11855,11 @@ Diverse
 
 Vari – 99211
 
-159
+186
 
 0.631.242.04
+
+Regime comune di transito. Conv.
 
 Versioni linguistiche delle diciture
 
@@ -10101,17 +11957,13 @@ A granel
 Vrac
 Расуто
 
-160
-
-Ordinamento generale delle dogane
-
 Codici
 
 Alla rinfusa – 99212
 
-0.631.242.04
+187
 
-Regime comune di transito. Conv.
+0.631.242.04
 
 Versioni linguistiche delle diciture
 
@@ -10191,17 +12043,19 @@ Sendandi
 Avsender
 Gönderici
 
+188
+
+Ordinamento generale delle dogane
+
 Codici
 
 Speditore – 99213
 
-161
-
-0.631.242.04
+Regime comune di transito. Conv.
 
 Titolo IV:
 
-Ordinamento generale delle dogane
+0.631.242.04
 
 Osservazioni relative ai formulari complementari
 
@@ -10239,13 +12093,13 @@ numero d’ordine e alla sigla dei diversi formulari complementari è apposto
 nella casella 31 «Colli e designazione delle merci» del formulario della
 dichiarazione di transito utilizzato.
 
-162
+189
 
 0.631.242.04
 
-Regime comune di transito. Conv.
+Ordinamento generale delle dogane
 
-Allegato B783
+Allegato B786
 
 Modelli di timbri utilizzati per la procedura di continuità
 operativa
@@ -10259,9 +12113,7 @@ AVVIATA IL ______________________
 
 (dimensioni: 26×59 mm)
 
-2.
-
-Timbro n. 2
+2. Timbro n. 2
 
 PROCEDURA DI CONTINUITÀ OPERATIVA
 TRANSITO UNIONALE/TRANSITO COMUNE
@@ -10271,18 +12123,18 @@ AVVIATA IL ______________________
 
 (dimensioni: 26×59 mm)
 
-83
+86
+
+190
 
 Nuovo testo giusta l’art. 1 n. 6 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del
 28 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
-163
-
 0.631.242.04
 
-Ordinamento generale delle dogane
+Regime comune di transito. Conv.
 
-Allegato B884
+Allegato B887
 
 TC 10 – Avviso di passaggio
 TC 10 – AVVISO DI PASSAGGIO
@@ -10312,18 +12164,18 @@ Data del passaggio
 
 Timbro ufficiale
 
-84
-
-164
+87
 
 Nuovo testo giusta l’art. 1 n. 6 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del
 28 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
+191
+
 0.631.242.04
 
-Regime comune di transito. Conv.
+Ordinamento generale delle dogane
 
-Allegato B985
+Allegato B988
 
 Modello di timbro speciale utilizzato da uno speditore
 autorizzato
@@ -10348,18 +12200,18 @@ autorizzato
 5. Speditore autorizzato
 6. Numero di autorizzazione
 
-85
+88
+
+192
 
 Nuovo testo giusta l’art. 1 n. 6 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del
 28 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
-165
-
 0.631.242.04
 
-Ordinamento generale delle dogane
+Regime comune di transito. Conv.
 
-Allegato B1086
+Allegato B1089
 
 TC 11 – RICEVUTA
 TC 11 – RICEVUTA
@@ -10382,42 +12234,43 @@ Fatto a ……………, il …………… (gg/mm/aa)
 
 un numero utilizzato nel BCP.
 
-86
-
-166
+89
 
 Nuovo testo giusta l’art. 1 n. 6 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del
 28 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
-Regime comune di transito. Conv.
-
-0.631.242.04
-Allegato B1187
-
-Etichetta
-(transito per ferrovia)
-
-87
-
-Aggiornato dall’art. 1 n. 5 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28
-apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
-
-167
+193
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
-Allegato C188
+Allegato B1190
+
+Etichetta
+(transito per ferrovia)
+
+90
+
+194
+
+Aggiornato dall’art. 1 n. 5 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del
+28 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+Allegato C191
 
 Impegno del fideiussore – Garanzia isolata
 I. Impegno del fideiussore
-1. Il(la) sottoscritto(a) (1)..............................................................................................
-residente a (2).................................................................................................................
+1. Il(la) sottoscritto(a) (1) .............................................................................................
+residente a (2) ................................................................................................................
 si costituisce fideiussore in solido, presso l’ufficio di garanzia di ................................
 a concorrenza di un importo massimo di .......................................................................
 nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica
-di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dalla Repubblica ellenica, dalla
+di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica
+federale di Germania, dalla Repubblica di Estonia, dalla Repubblica ellenica, dalla
 Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica francese, dall’Irlanda,
 dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia,
 dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla
@@ -10439,16 +12292,16 @@ Descrizione delle merci:
 .......................................................................................................................................
 2. Il(la) sottoscritto(a) si impegna a effettuare, alla prima richiesta scritta delle
 autorità competenti degli Stati di cui al paragrafo 1, il pagamento delle somme
-richieste senza poterlo differire oltre il termine di trenta giorni dalla data della ri88
-
-168
+richieste senza poterlo differire oltre il termine di trenta giorni dalla data della ri91
 
 Nuovo testo giusta l’art. 1 n. 6 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del
 28 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
-Regime comune di transito. Conv.
+195
 
 0.631.242.04
+
+Ordinamento generale delle dogane
 
 chiesta, a meno che il(la) sottoscritto(a) o ogni altra persona interessata non provi,
 prima della scadenza di tale termine, con soddisfazione delle autorità doganali, che il
@@ -10459,9 +12312,9 @@ Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per og
 ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della
 richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a
 effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione
-di tale termine supplementare e, in particolare gli interessi, devono essere calcolati in
-modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul
-mercato monetario o finanziario nazionale.
+di tale termine supplementare e, in particolare gli interessi, devono essere calcolati
+in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine
+sul mercato monetario o finanziario nazionale.
 3. Il presente impegno è valido a decorrere dal giorno in cui esso è accettato
 dall’ufficio di garanzia. Il(la) sottoscritto(a) è responsabile del pagamento
 dell’obbligazione sorta in occasione dell’operazione doganale coperta dal presente
@@ -10480,14 +12333,14 @@ Il(la) sottoscritto(a) riconosce la competenza del giudice dei luoghi in cui ha 
 domicilio.
 Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se indotto(a) a
 modificare uno o più domicili eletti, a informare preventivamente l’ufficio di garanzia.
-Fatto a ...................................................., il ...................................................................
-(Firma) (9) .....................................................................................................................
+Fatto a ................................................... , il ...................................................................
+(Firma) (9)......................................................................................................................
 
-169
+196
+
+Regime comune di transito. Conv.
 
 0.631.242.04
-
-Ordinamento generale delle dogane
 
 II. Accettazione dell’ufficio di garanzia
 Ufficio di garanzia di .....................................................................................................
@@ -10542,15 +12395,14 @@ presentata a norma dell’articolo 166 del regolamento (UE) n. 952/2013
 del Parlamento europeo e del Consiglio, del 9 ottobre 2013, che istituisce il codice doganale dell’Unione (GU UE L 269 del 10.10.2013,
 pag.1);
 
-170
+197
 
-Regime comune di transito. Conv.
-
+0.631.242.04
 j)
 k)
 l)
 
-0.631.242.04
+Ordinamento generale delle dogane
 
 immissione in libera pratica nell’ambito di una dichiarazione in dogana
 presentata a norma dell’articolo 182 del regolamento (UE) n. 952/2013;
@@ -10576,21 +12428,21 @@ l’importo in lettere.
 Deve essere compilato dall’ufficio in cui le merci sono state vincolate al
 regime o erano in custodia temporanea.
 
-171
+198
+
+Regime comune di transito. Conv.
 
 0.631.242.04
-
-Ordinamento generale delle dogane
-
-Allegato C289
+Allegato C292
 
 Impegno del fideiussore – Garanzia isolata a mezzo di certificati
 I. Impegno del fideiussore
-1. Il(la) sottoscritto(a) (1)..............................................................................................
-residente a (2).................................................................................................................
+1. Il(la) sottoscritto(a) (1) .............................................................................................
+residente a (2) ................................................................................................................
 si costituisce fideiussore in solido, presso l’ufficio di garanzia di ................................
 nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica
-di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dalla Repubblica ellenica, dalla
+di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica
+federale di Germania, dalla Repubblica di Estonia, dalla Repubblica ellenica, dalla
 Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica francese, dall’Irlanda,
 dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia,
 dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla
@@ -10612,20 +12464,20 @@ Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per og
 ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della
 richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a
 effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione
-di tale termine supplementare e, in particolare gli interessi, devono essere calcolati in
-modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul
-mercato monetario o finanziario nazionale.
+di tale termine supplementare e, in particolare gli interessi, devono essere calcolati
+in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine
+sul mercato monetario o finanziario nazionale.
 
-89
-
-172
+92
 
 Nuovo testo giusta l’art. 1 n. 6 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del
 28 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
+199
+
 0.631.242.04
 
-Regime comune di transito. Conv.
+Ordinamento generale delle dogane
 
 3. Il presente impegno è valido a decorrere dal giorno in cui esso è accettato
 dall’ufficio di garanzia. Il(la) sottoscritto(a) è responsabile del pagamento
@@ -10646,8 +12498,8 @@ Il(la) sottoscritto(a) riconosce la competenza del giudice dei luoghi in cui ha 
 domicilio.
 Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se indotto(a) a
 modificare uno o più domicili eletti, a informare preventivamente l’ufficio di garanzia.
-Fatto a ...................................................., il ...................................................................
-(Firma) (5) .....................................................................................................................
+Fatto a ................................................... , il ...................................................................
+(Firma) (5)......................................................................................................................
 
 II. Accettazione dell’ufficio di garanzia
 Ufficio di garanzia di .....................................................................................................
@@ -10655,11 +12507,11 @@ Impegno del fideiussore accettato il ...........................................
 .......................................................................................................................................
 (Timbro e firma)
 
-173
+200
+
+Regime comune di transito. Conv.
 
 0.631.242.04
-
-Ordinamento generale delle dogane
 
 (1)
 
@@ -10685,28 +12537,29 @@ sono competenti a conoscere delle vertenze inerenti alla presente garanzia.
 Il firmatario deve far precedere la propria firma dalla seguente menzione
 manoscritta: «Buono a titolo di garanzia».
 
-174
-
-Regime comune di transito. Conv.
+201
 
 0.631.242.04
-Allegato C390
+
+Ordinamento generale delle dogane
+
+Allegato C393
 
 Certificato di garanzia isolata
 (recto)
 
 (verso)
 
-90
+93
+
+202
 
 Nuovo testo giusta l’art. 1 n. 6 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del
 28 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
-175
+Regime comune di transito. Conv.
 
 0.631.242.04
-
-Ordinamento generale delle dogane
 
 Requisiti tecnici applicabili ai certificati
 Per il certificato di garanzia isolata è utilizzata una carta non contenente pasta meccanica, collata per scritture, del peso di almeno 55 g/m2. Essa deve avere un fondo
@@ -10717,65 +12570,65 @@ Il certificato di garanzia isolata è corredato di una dicitura che indichi il n
 l’indirizzo del tipografo o di una sigla che ne consenta l’identificazione e reca,
 inoltre, un numero di identificazione.
 
-176
-
-Regime comune di transito. Conv.
+203
 
 0.631.242.04
-Allegato C491
+
+Ordinamento generale delle dogane
+
+Allegato C494
 
 Impegno del fideiussore – Garanzia globale
 I. Impegno del fideiussore
-1. Il(la) sottoscritto(a) (1) .............................................................................................
-residente a (2) ................................................................................................................
+1. Il(la) sottoscritto(a) (1)..............................................................................................
+residente a (2).................................................................................................................
 si costituisce fideiussore in solido, presso l’ufficio di garanzia di ................................
 a concorrenza di un importo massimo di .......................................................................
 nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica
-di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica ellenica, dal Regno di Spagna, dalla Repubblica francese, dalla Repubblica di Croazia,
-dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia,
-dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla
-Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla
-Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno
-di Svezia, dal Regno Unito di Gran Bretagna e Irlanda del Nord) nonché nei confronti della Repubblica d’Islanda, dell’ex Repubblica iugoslava di Macedonia, del
-Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della
-Repubblica di Turchia (3), del Principato di Andorra e della Repubblica di San
-Marino (4), per tutte le somme di cui il soggetto che costituisce la presente garanzia
-(5): ……………… è o diventi debitore nei confronti di detti Paesi a titolo di dazi e
-altri diritti e tributi dovuti (6) che potrebbero sorgere o sono sorti con riguardo alle
-merci oggetto delle operazioni doganali descritte al punto 1bis e/o al punto 1ter.
+di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica
+federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica
+ellenica, dal Regno di Spagna, dalla Repubblica francese, dalla Repubblica di Croazia, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria,
+dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria,
+dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla
+Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia,
+dal Regno di Svezia, dal Regno Unito di Gran Bretagna e Irlanda del Nord) nonché
+nei confronti della Repubblica d’Islanda, dell’ex Repubblica iugoslava di Macedonia, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia (3), del Principato di Andorra e della Repubblica
+di San Marino (4), per tutte le somme di cui il soggetto che costituisce la presente
+garanzia (5): ……………… è o diventi debitore nei confronti di detti Paesi a titolo
+di dazi e altri diritti e tributi dovuti (6) che potrebbero sorgere o sono sorti con
+riguardo alle merci oggetto delle operazioni doganali descritte al punto 1bis e/o al
+punto 1ter.
 L’importo massimo della garanzia comprende un importo di .......................................
 a)
 
 che rappresenta il 100/50/30 per cento (7) della quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e altre spese che
 potrebbero sorgere, pari alla somma degli importi di cui al punto 1bis,
+e
 
 b)
 
 che rappresenta il 100/30 per cento (8) della quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e altre spese sorte,
 pari alla somma degli importi di cui al punto 1ter.
 
-e
-
 1bis. Gli importi che costituiscono la quota dell’importo di riferimento corrispondente a un importo di obbligazioni doganali e, ove del caso, altre spese che potrebbero sorgere sono i seguenti per ciascuna delle finalità di seguito elencate (9):
-
-91
-
 a)
 
+94
+
+204
+
 custodia temporanea – …;
-
-b)
-
-regime di transito unionale/regime di transito comune – …;
 
 Nuovo testo giusta l’art. 1 n. 6 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del
 28 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
-177
+Regime comune di transito. Conv.
 
 0.631.242.04
 
-Ordinamento generale delle dogane
+b)
+
+regime di transito unionale/regime di transito comune – …;
 
 c)
 
@@ -10797,7 +12650,8 @@ g)
 
 se diversa dalle precedenti, indicare il tipo di operazione – ….
 
-1ter. Gli importi che costituiscono la quota dell’importo di riferimento corrispondente a un importo di debiti doganali e, ove del caso, altre spese insorte sono i seguenti per ciascuna delle finalità di seguito elencate (10):
+1ter. Gli importi che costituiscono la quota dell’importo di riferimento corrispondente a un importo di debiti doganali e, ove del caso, altre spese insorte sono i
+seguenti per ciascuna delle finalità di seguito elencate (10):
 a)
 
 immissione in libera pratica nell’ambito di una normale dichiarazione in dogana senza dilazione di pagamento – …;
@@ -10844,14 +12698,15 @@ ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data 
 richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a
 effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione
 di tale termine supplementare e, in particolare, gli interessi, devono essere calcolati
-in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine
-sul mercato monetario o finanziario nazionale.
-178
+
+205
 
 0.631.242.04
 
-Regime comune di transito. Conv.
+Ordinamento generale delle dogane
 
+in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine
+sul mercato monetario o finanziario nazionale.
 Tale importo può essere diminuito delle somme già pagate in virtù del presente
 impegno soltanto quando il(la) sottoscritto(a) è invitato(a) a pagare un’obbligazione
 sorta in occasione di un’operazione doganale che ha avuto inizio anteriormente alla
@@ -10874,24 +12729,22 @@ Il(la) sottoscritto(a) riconosce la competenza del giudice dei luoghi in cui ha 
 domicilio.
 Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se indotto(a) a
 modificare uno o più domicili eletti, a informare preventivamente l’ufficio di garanzia.
-Fatto a ...................................................., il ...................................................................
-(Firma) (13) ...................................................................................................................
+Fatto a ................................................... , il ...................................................................
+(Firma) (13)....................................................................................................................
 
 II. Accettazione dell’ufficio di garanzia
 Ufficio di garanzia di .....................................................................................................
 Impegno del fideiussore accettato il ..............................................................................
 .......................................................................................................................................
 (Timbro e firma)
-
-179
-
-0.631.242.04
-
-Ordinamento generale delle dogane
-
 (1)
+206
 
 Cognome e nome o ragione sociale.
+
+Regime comune di transito. Conv.
+
+0.631.242.04
 
 (2)
 
@@ -10941,8 +12794,9 @@ regime di uso finale.
 (12)
 
 Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di
-uno di tali Paesi, il fideiussore designa, in questo Paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al punto 4, secondo e quarto comma, devono essere stipulati mutatis mutandis. I giudici del luogo di domicilio del fideiussore e dei mandatari sono
-competenti a conoscere delle vertenze inerenti alla presente garanzia.
+uno di tali Paesi, il fideiussore designa, in questo Paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al punto 4, secondo e quarto comma, devono essere stipulati mutatis
+mutandis. I giudici del luogo di domicilio del fideiussore e dei mandatari
+sono competenti a conoscere delle vertenze inerenti alla presente garanzia.
 
 (13)
 
@@ -10950,13 +12804,13 @@ Il firmatario deve far precedere la propria firma dalla seguente menzione
 manoscritta: «Buono a titolo di garanzia per l’importo di …», indicando
 l’importo in lettere.
 
-180
+207
 
 0.631.242.04
 
-Regime comune di transito. Conv.
+Ordinamento generale delle dogane
 
-Allegato C592
+Allegato C595
 
 TC31 CERTIFICATO DI GARANZIA GLOBALE
 Recto
@@ -10996,13 +12850,13 @@ Fatto
 
 Fatto
 
-a ....................... , il..............................
+a ....................... , il ..............................
 
-a ....................... , il .............................
-
-(luogo) ................. (data) ...................
+a ........................, il .............................
 
 (luogo) ................. (data) ...................
+
+(luogo) .................. (data) ...................
 
 (firma del funzionario e timbro dell’ufficio
 doganale di garanzia)
@@ -11012,16 +12866,16 @@ doganale di garanzia)
 
 (*) Solo per le operazioni di transito unionale
 
-92
+95
+
+208
 
 Nuovo testo giusta l’art. 1 n. 6 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del
 28 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
-181
-
 0.631.242.04
 
-Ordinamento generale delle dogane
+Regime comune di transito. Conv.
 
 Verso
 
@@ -11050,13 +12904,13 @@ del regime1
 Quando il titolare del regime è una persona giuridica, la firma nella casella 12 deve essere
 seguita dall’indicazione di cognome, nome e qualifica di chi firma.
 
-182
+209
 
 0.631.242.04
 
-Regime comune di transito. Conv.
+Ordinamento generale delle dogane
 
-Allegato C693
+Allegato C696
 
 TC33 – Certificato di esonero dalla garanzia
 Recto
@@ -11095,13 +12949,13 @@ Fatto
 
 Fatto
 
-a ....................... , il..............................
+a ....................... , il ..............................
 
-a ....................... , il .............................
-
-(luogo) ................. (data) ...................
+a ........................, il .............................
 
 (luogo) ................. (data) ...................
+
+(luogo) .................. (data) ...................
 
 (firma del funzionario e timbro dell’ufficio
 doganale di garanzia)
@@ -11111,56 +12965,57 @@ doganale di garanzia)
 
 (*) Solo per le operazioni di transito unionale
 
-Verso
-93
+96
+
+210
 
 Nuovo testo giusta l’art. 1 n. 6 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del
 28 apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
 
-183
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Verso9. Persone abilitate a firmare le dichiarazioni di transito unionale/comune per il titolare
+del regime
+
+10. Cognome,
+nome e facsimile
+della firma della
+persona abilitata
+
+*
+
+11. Firma
+del titolare
+del regime*
+
+10. Cognome,
+nome e facsimile
+della firma della
+persona abilitata
+
+11. Firma
+del titolare
+del regime*
+
+Quando il titolare del regime è una persona giuridica, la firma nella casella 11
+deve essere seguita dall’indicazione di cognome, nome e qualifica di chi firma.
+
+211
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
-9. Persone abilitate a firmare le dichiarazioni di transito unionale/comune per il
-titolare del regime
-10. Cognome,
-nome e facsimile
-della firma della
-persona abilitata
-
-11. Firma
-del titolare
-del regime*
-
-10. Cognome,
-nome e facsimile
-della firma della
-persona abilitata
-
-11. Firma
-del titolare
-del regime*
-
-*
-Quando il titolare del regime è una persona giuridica, la firma nella casella
-11 deve essere seguita dall’indicazione di cognome, nome e qualifica di chi firma.
-
-184
-
-Regime comune di transito. Conv.
-
-0.631.242.04
-Allegato C794
+Allegato C797
 
 Istruzioni relative ai certificati di garanzia globale e di esonero
 dalla garanzia
 1.
 
 Menzioni da apportare sul recto dei certificati
-Dopo il rilascio del certificato non può essere apportata alcuna modifica,
-aggiunta o soppressione alle menzioni figuranti nelle caselle da 1 a 8 del certificato di garanzia globale e nelle caselle da 1 a 7 del certificato di esonero
+Dopo il rilascio del certificato non può essere apportata alcuna modifica, aggiunta o soppressione alle menzioni figuranti nelle caselle da 1 a 8 del certificato di garanzia globale e nelle caselle da 1 a 7 del certificato di esonero
 dalla garanzia.
 
 1.1
@@ -11173,16 +13028,6 @@ casella 5 del certificato di esonero dalla garanzia il codice ISO ALFA 3 (ISO
 1.2
 
 Menzioni particolari
-
-1.2.1
-
-Qualora la garanzia globale non sia utilizzabile per delle merci comprese
-nell’elenco dell’allegato I dell’appendice I, nella casella 8 del certificato
-deve essere apposta la dicitura seguente:
-– Validità limitata – 99200.
-
-1.2.2
-
 Se il titolare del regime si è impegnato a presentare la dichiarazione di
 transito presso un unico ufficio doganale di partenza, la denominazione di
 detto ufficio doganale è apposta in lettere maiuscole nella casella 8 del certificato di garanzia globale o nella casella 7 del certificato di esonero dalla garanzia.
@@ -11207,17 +13052,6 @@ nome della persona autorizzata, seguiti dalla firma di detta persona. Il titolar
 autorizzata. Il titolare del regime ha il diritto di sbarrare le caselle che non
 intende utilizzare.
 
-94
-
-Aggiornato dall’art. 1 n. 5 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28
-apr. 2016, in vigore per la Svizzera dal 1° mag. 2016 (RU 2016 1951).
-
-185
-
-0.631.242.04
-
-Ordinamento generale delle dogane
-
 2.2
 
 Il titolare del regime può annullare in qualsiasi momento l’iscrizione del
@@ -11228,18 +13062,5036 @@ nome di una persona autorizzata, fatta sul verso del certificato.
 La persona che figura sul verso di un certificato presentato a un ufficio
 doganale di partenza è il rappresentante autorizzato del titolare del regime.
 
+97
+
+212
+
+Aggiornato dagli art. 1 n. 5 della Dec. n. 1/2006 del Comitato congiunto UE-AELS del 28
+apr. 2016 (RU 2016 1951) e della Dec. n. 1/2017 del Comitato congiunto EU-EFTA del 5
+dic. 2017, in vigore per la Svizzera dal 5 dic. 2017 (RU 2015 303).
+
+Regime comune di transito. Conv.
+
 3.
 
-Utilizzo del certificato in caso di deroga al divieto di ricorso
-alla garanzia globale
+0.631.242.04
+
+Utilizzo del certificato in caso di deroga al divieto di ricorso alla
+garanzia globale
 Le modalità e diciture figurano nell’allegato IV, punto 4, dell’appendice I.
 
-186
+213
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Appendice III bis98
+
+Dichiarazioni di transito, documenti di accompagnamento
+transito e altri documenti
+La presente appendice si applica a decorrere dalla data di introduzione
+dell’aggiornamento del NCTS di cui all’allegato della decisione di esecuzione (UE)
+2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di
+lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal
+codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
+Art. 1
+La presente appendice riprende le disposizioni, i formulari e i modelli necessari per
+compilare le dichiarazioni, il documento di accompagnamento transito e gli altri
+documenti utilizzati ai fini del regime di transito comune conformemente alle
+appendici I e II.
+
+Titolo I:
+Dichiarazione di transito e formulari in caso di utilizzo di procedimenti
+informatici
+Art. 2
+
+Dichiarazione di transito
+
+La dichiarazione di transito di cui all’articolo 25 dell’appendice I contiene i dati
+specificati nell’allegato B6 bis ed è redatta in conformità ai formati e utilizzando i
+codici di cui all’allegato A1 bis.
+Art. 3
+
+Documento di accompagnamento transito
+
+Il documento di accompagnamento transito è redatto utilizzando il modulo di cui
+all’allegato A3 bis. Esso è redatto e utilizzato in conformità alle note esplicative di
+cui all’allegato A4 bis.
+Art. 4
+
+Elenco degli articoli
+
+L’elenco degli articoli è redatto utilizzando il modulo di cui all’allegato A5 bis. Esso
+è redatto e utilizzato in conformità alle note esplicative di cui all’allegato A6 bis.
+
+98
+
+214
+
+Introdotta dall’art. 1 n. 6 della Dec. n. 1/2017 del Comitato congiunto EU-EFTA del
+5 dic. 2017, in vigore per la Svizzera dal 5 dic. 2017 (RU 2018 303).
 
 Regime comune di transito. Conv.
 
 0.631.242.04
-Appendice IV95
+
+Titolo II:
+Formulari utilizzati per compilare:
+– la prova della posizione doganale di merci unionali,
+– la dichiarazione di transito per i viaggiatori,
+– la procedura di continuità operativa per il transito
+Art. 5
+1. I formulari sui quali è redatto il documento che comprova la posizione doganale
+di merci unionali sono redatti utilizzando il formulario che figura nell’allegato I,
+appendici da 1 a 4, della convenzione DAU.
+2. I formulari sui quali è redatta la dichiarazione di transito quando si applica la
+procedura di continuità operativa per il transito o la dichiarazione di transito per i
+viaggiatori sono redatti utilizzando il formulario che figura nell’allegato I, appendice 1, della convenzione DAU.
+3. I dati annotati sui formulari devono risultare a ricalco:
+a)
+
+per le appendici 1 e 3, sugli esemplari di cui all’allegato II, appendice 1,
+della convenzione DAU;
+
+b)
+
+per le appendici 2 e 4, sugli esemplari di cui all’allegato II, appendice 2,
+della convenzione DAU.
+
+4. I formulari sono compilati ed utilizzati:
+a)
+
+come documento che comprova la posizione doganale di merci unionali, in
+conformità alla nota esplicativa di cui all’allegato B2;
+
+b)
+
+come dichiarazione di transito per la procedura di continuità operativa per il
+transito per i viaggiatori, in conformità alla nota esplicativa di cui
+all’allegato B6.
+
+In entrambi i casi è opportuno usare, se del caso, i codici di cui agli allegati A1 bis e
+B3.
+Art. 6
+1. I formulari sono stampati conformemente all’allegato II, articolo 2, della convenzione DAU.
+2. Nell’angolo superiore sinistro del formulario le parti contraenti possono stampare
+il proprio contrassegno di identificazione. Esse possono inoltre stampare le parole
+«TRANSITO COMUNE» invece delle parole «TRANSITO UNIONALE». I documenti che portano tale contrassegno o tale indicazione sono accettati quando sono
+presentati nel territorio di un’altra parte contraente.
+
+215
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Titolo III:
+Formulari diversi dal documento amministrativo unico
+e dal documento di accompagnamento transito
+Art. 7
+
+Distinte di carico
+
+1. I formulari su cui è redatta la distinta di carico sono redatti utilizzando il formulario di cui all’allegato B4. Essi sono compilati in conformità alla nota esplicativa di
+cui all’allegato B5.
+2. I formulari sono stampati su carta collata per scritture del peso di almeno 40
+gr/m2 e di resistenza tale da non presentare, ad un uso normale, alcuna lacerazione o
+sgualcitura. La scelta del colore della carta è lasciata agli interessati.
+3. Il formato dei formulari è di 210 × 297 mm, con una tolleranza massima di 5 mm
+in meno e di 8 mm in più nel senso della lunghezza.
+Art. 8
+
+Avviso di passaggio
+
+I formulari su cui è redatto l’avviso di passaggio nell’ambito dell’applicazione
+dell’articolo 21 dell’appendice I sono redatti utilizzando il formulario di cui all’allegato B8 della presente appendice.
+Art. 9
+
+Ricevute
+
+Le ricevute sono redatte utilizzando il formulario di cui all’allegato B10.
+Art. 10
+
+Garanzia isolata
+
+1. I formulari su cui è redatto il certificato di garanzia isolata sono conformi al
+modello figurante nell’allegato C3.
+2. I formulari sono stampati su carta non contenente pasta meccanica, collata per
+scritture, del peso di almeno 55 g/m2. Essi hanno un fondo arabescato di colore rosso
+che faccia apparire qualsiasi falsificazione operata con mezzi meccanici o chimici.
+La carta è di colore bianco.
+3. Il formato è di 148 × 105 mm.
+4. I formulari del certificato di garanzia isolata sono corredati di una dicitura indicante il nome e l’indirizzo del tipografo o di una sigla che ne consenta l’identificazione; essi recano inoltre un numero che li contraddistingua.
+5. La lingua da utilizzare per i certificati di garanzia isolata è indicata dalle autorità
+competenti del paese da cui dipende l’ufficio di garanzia.
+Art. 11
+
+Certificato di garanzia globale o di esonero dalla garanzia
+
+1. I formulari su cui è redatto il certificato di garanzia globale o di esonero dalla
+garanzia, di seguito denominati «certificati», sono conformi ai modelli figuranti
+negli allegati C5 e C6. Essi sono compilati in conformità alla nota esplicativa di cui
+all’allegato C7.
+216
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+2. I certificati sono stampati su carta di colore bianco, non contenente pasta meccanica, del peso di almeno 100 g/m2. Essi hanno sulle due facciate un fondo arabescato
+che faccia apparire qualsiasi falsificazione operata con mezzi meccanici o chimici.
+Tale fondo è:
+–
+
+di colore verde per i certificati di garanzia, e
+
+–
+
+di colore azzurro per i certificati di esonero dalla garanzia.
+
+3. Il formato del formulario è di 210 × 148 mm.
+4. È compito delle parti contraenti provvedere o far provvedere alla stampa dei
+formulari dei certificati. Ogni certificato reca un numero di serie che lo contraddistingue.
+Art. 12
+
+Disposizioni comuni al titolo III
+
+1. I formulari devono essere compilati a macchina oppure con un procedimento
+meccanografico o affine. I formulari di cui agli articoli 7 e 8 possono anche essere
+compilati a mano, in modo leggibile; in quest’ultimo caso devono essere compilati
+con inchiostro e in stampatello.
+2. I formulari sono redatti in una delle lingue ufficiali delle parti contraenti accettata
+dalle autorità competenti del paese di partenza. Questa disposizione non si applica ai
+certificati di garanzia isolata.
+3. Ove necessario, le autorità competenti di un altro paese in cui il formulario deve
+essere presentato possono chiederne la traduzione nella lingua ufficiale o in una
+delle lingue ufficiali di tale paese.
+4. La lingua da utilizzare per i certificati di garanzia globale o di esonero dalla
+garanzia è indicata dalle autorità competenti del paese da cui dipende l’ufficio di
+garanzia.
+5. I formulari non devono recare cancellature o alterazioni. Le eventuali modifiche
+sono apportate cancellando le indicazioni errate e aggiungendo, all’occorrenza, le
+indicazioni volute. Ogni modifica così operata deve essere siglata dall’autore e
+appositamente vistata dalle autorità competenti.
+6. Una parte contraente può, a condizione di ottenere l’accordo delle altre parti
+contraenti e di non portare pregiudizio alla corretta applicazione della convenzione,
+applicare ai formulari di cui al presente titolo misure particolari intese ad aumentarne la sicurezza.
+
+217
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Allegato A1 bis99
+
+Formati e codici dei requisiti comuni in materia di dati per
+le dichiarazioni di transito
+Il presente allegato si applica a decorrere dalla data di introduzione
+dell’aggiornamento del sistema NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici
+previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), ad eccezione dei dati connessi a un documento di trasporto elettronico come dichiarazione
+di transito di cui all’articolo 55, paragrafo 1, lettera h), dell’appendice I, che si
+applicheranno al più tardi a decorrere dal 1° maggio 2018.
+
+Titolo I: Generalità
+1. I formati, i codici e, se del caso, la struttura dei dati contenuti nel presente allegato si applicano in relazione ai requisiti in materia di dati per le dichiarazioni di
+transito, di cui all’allegato B6 bis.
+2. I formati, i codici e, se del caso, la struttura dei dati definiti nel presente allegato
+si applicano sia alle dichiarazioni di transito presentate utilizzando procedimenti
+informatici che alle dichiarazioni su supporto cartaceo.
+3. Il titolo II comprende i formati relativi ai dati.
+4. Quando le informazioni contenute in una dichiarazione di transito di cui
+all’allegato B6 bis della presente appendice assumono la forma di codici, si applica
+l’elenco dei codici di cui al titolo II.
+5. Il termine «tipo/lunghezza» nella spiegazione relativa ad un attributo precisa le
+prescrizioni in materia di tipo e di lunghezza del dato. I codici relativi al tipo di dato
+sono i seguenti:
+a
+
+alfabetico
+
+n
+
+numerico
+
+an
+
+alfanumerico.
+
+Il numero che segue il codice indica la lunghezza del dato autorizzata. Si applicano
+le seguenti convenzioni.
+I due puntini facoltativi prima dell’indicazione della lunghezza indicano che il dato
+non ha una lunghezza fissa: in tal caso l’indicazione concerne il numero massimo di
+caratteri utilizzabile. Una virgola nella lunghezza del dato indica che l’attributo può
+contenere decimali, nel qual caso la cifra prima della virgola indica la lunghezza
+totale dell’attributo e la cifra che segue la virgola indica il numero massimo di
+decimali.
+99
+
+218
+
+Introdotta dall’art. 1 n. 7 della Dec. n. 1/2017 del Comitato congiunto EU-EFTA del
+5 dic. 2017, in vigore per la Svizzera dal 5 dic. 2017 (RU 2018 303).
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+Esempi di lunghezze e formati del campo:
+a1
+
+1 carattere alfabetico, lunghezza fissa
+
+n2
+
+2 caratteri numerici, lunghezza fissa
+
+an3
+
+3 caratteri alfanumerici, lunghezza fissa
+
+a..4
+
+fino a 4 caratteri alfabetici
+
+n..5
+
+fino a 5 caratteri numerici
+
+an..6
+
+fino a 6 caratteri alfanumerici
+
+n..7,2 fino a 7 caratteri numerici compresi al massimo 2 decimali, è ammessa la
+fluttuazione di un separatore.
+6. La cardinalità a livello di intestazione nella tabella di cui al titolo II del presente
+allegato indica il numero di volte in cui il dato può essere utilizzato a livello di
+intestazione in una dichiarazione di transito.
+7. La cardinalità a livello di articolo nella tabella di cui al titolo II del presente
+allegato indica il numero di volte in cui il dato può essere ripetuto in relazione
+all’articolo in questione nella dichiarazione.
+8. I paesi possono utilizzare codici nazionali per i dati 1/11 Regime complementare,
+2/2 Menzioni speciali e 2/3 Documenti presentati, certificati e autorizzazioni, riferimenti complementari. I paesi comunicano alla Commissione l’elenco dei codici
+nazionali utilizzati per questi dati. La Commissione pubblica l’elenco di tali codici.
+
+219
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Titolo II: Formati e cardinalità dei requisiti comuni in materia di dati per le dichiarazioni di transito
+Numero d’ordine Nome/denominazione del dato
+del dato
+
+Formato del dato (tipo/lunghezza)
+
+Elenco dei
+Cardinalità a
+codici nel
+livello di
+titolo III (S/N) intestazione
+
+1/2
+
+Tipo di dichiarazione supplementare a1
+
+S
+
+1x
+
+1/3
+
+Dichiarazione di transito
+
+an..5
+
+S
+
+1x
+
+1/4
+
+Formulari
+
+n..4
+
+N
+
+1x
+
+1/5
+
+Distinte di carico
+
+n..5
+
+N
+
+1x
+
+1/6
+
+Numero di articolo
+
+n...5
+
+N
+
+1/8
+
+Firma/autenticazione
+
+an..35
+
+N
+
+1x
+
+1/9
+
+Numero totale di articoli
+
+n..5
+
+N
+
+1x
+
+2/1
+
+Dichiarazione semplificata/
+Documenti precedenti
+
+Tipo di documento precedente:
+an..3 +
+Riferimento del documento precedente: an..35 +
+Identificatore degli articoli: n..5
+
+S
+
+9999x
+
+2/2
+
+Menzioni speciali
+
+Versione codificata (codici uniona- S
+li): n1 + an4
+OR
+(codici nazionali): a1 + an4
+OR
+Descrizione con testo libero: an..512
+
+220
+
+Cardinalità
+a livello di
+articolo
+
+Note
+
+1x
+
+1x
+
+99x
+
+99x
+
+I codici sono ulteriormente specificati nel titolo III.
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Numero d’ordine Nome/denominazione del dato
+del dato
+
+Formato del dato (tipo/lunghezza)
+
+2/3
+
+Documenti presentati, certificati
+e autorizzazioni, riferimenti complementari
+
+Tipo di documento (codici uniona- S
+li): a1 + an3
+OR
+(codici nazionali): n1+an3+
+Identificativo del documento: an..35
+
+1x
+
+99x
+
+3/1
+
+Esportatore
+
+Nome: an..70 +
+Via e numero: an..70 +
+Paese: a2 +
+Codice postale: an..9 +
+Città: an..35
+
+N
+
+1x
+
+1x
+
+Codice paese:
+i codici alfabetici per i paesi e i
+territori sono basati sugli attuali
+codici ISO alpha 2 (a2)
+In caso di collettame, se si utilizzano dichiarazioni su carta, il
+codice «00200» può essere utilizzato insieme a un elenco degli
+esportatori conformemente alle
+note relative al dato 3/1 Esportatore nel titolo III dell’allegato B6 bis
+dell’appendice III bis.
+
+3/2
+
+Numero di identificazione
+dell’esportatore
+
+an..17
+
+N
+
+2x
+
+2x
+
+Per gli Stati membri dell’Unione
+europea, il numero EORI
+nell’Unione o il numero di identificazione unico di un paese terzo
+riconosciuto dall’Unione.
+Per i paesi di transito comune, il
+numero EORI nell’Unione (se
+rilasciato e in corso di validità al
+momento della presentazione della
+dichiarazione) e il numero di
+identificazione dell’operatore in un
+paese di transito comune.
+
+221
+
+Elenco dei
+Cardinalità a
+codici nel
+livello di
+titolo III (S/N) intestazione
+
+Cardinalità
+a livello di
+articolo
+
+Note
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Numero d’ordine Nome/denominazione del dato
+del dato
+
+Formato del dato (tipo/lunghezza)
+
+Elenco dei
+Cardinalità a
+codici nel
+livello di
+titolo III (S/N) intestazione
+
+Cardinalità
+a livello di
+articolo
+
+Note
+
+3/9
+
+Destinatario
+
+Nome: an..70 +
+Via e numero: an..70 +
+Paese: a2 +
+Codice postale: an..9 +
+Città: an..35
+
+N
+
+1x
+
+1x
+
+Si deve utilizzare il codice paese
+definito per il dato 3/1 Esportatore.
+In caso di collettame, se si utilizzano dichiarazioni su carta, il
+codice «00200» può essere utilizzato insieme a un elenco dei
+destinatari conformemente alle
+note relative al dato 3/9 Destinatario nel titolo III dell’allegato
+B6 bis dell’appendice III.
+
+3/10
+
+Numero di identificazione
+del destinatario
+
+an..17
+
+N
+
+2x
+
+2x
+
+Si deve utilizzare il numero di
+identificazione definito per il dato
+3/2 Numero di identificazione
+dell’esportatore.
+
+3/19
+
+Rappresentante
+
+Nome: an..70 +
+Via e numero: an..70 +
+Paese: a2 +
+Codice postale: an..9 +
+Città: an..35
+
+N
+
+1x
+
+Si deve utilizzare il codice paese
+definito per il dato 3/1 Esportatore.
+
+3/20
+
+Numero di identificazione
+del rappresentante
+
+an..17
+
+N
+
+2x
+
+Si deve utilizzare il numero di
+identificazione definito per il dato
+3/2 Numero di identificazione
+dell’esportatore.
+
+3/21
+
+Codice di qualifica del rappresentante
+
+n1
+
+S
+
+1x
+
+222
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Numero d’ordine Nome/denominazione del dato
+del dato
+
+Formato del dato (tipo/lunghezza)
+
+Elenco dei
+Cardinalità a
+codici nel
+livello di
+titolo III (S/N) intestazione
+
+3/22
+
+Titolare del regime di transito
+
+Nome: an..70 +
+Via e numero: an..70 +
+Paese: a2 +
+Codice postale: an..9 +
+Città: an..35
+
+N
+
+1x
+
+Si deve utilizzare il codice paese
+definito per il dato 3/1 Esportatore.
+
+3/23
+
+Numero di identificazione del
+titolare del regime di transito
+
+an..17
+
+N
+
+2x
+
+Si deve utilizzare il numero di
+identificazione definito per il dato
+3/2 Numero di identificazione
+dell’esportatore.
+
+3/37
+
+Numero di identificazione degli
+altri attori della catena di approvvigionamento
+
+Codice ruolo: a..3 +
+Identificativo: an..17
+
+S
+
+99x
+
+5/4
+
+Data della dichiarazione
+
+n8 (aaaammgg)
+
+N
+
+1x
+
+5/5
+
+Luogo della dichiarazione
+
+an..35
+
+N
+
+1x
+
+5/6
+
+Ufficio di destinazione (e paese)
+
+an8
+
+N
+
+1x
+
+La struttura dell’identificativo
+dell’ufficio doganale è definita nel
+titolo III.
+
+5/7
+
+Uffici di passaggio previsti
+(e paese)
+
+an8
+
+N
+
+9x
+
+L’identificativo dell’ufficio doganale deve seguire la struttura
+definita per il dato 5/6 Ufficio di
+destinazione (e paese).
+
+223
+
+Cardinalità
+a livello di
+articolo
+
+99x
+
+Note
+
+I codici ruolo degli altri attori della
+catena di approvvigionamento
+sono definiti nel titolo II.
+Si deve utilizzare il numero di
+identificazione definito per il dato
+3/2 Numero di identificazione
+dell’esportatore.
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Numero d’ordine Nome/denominazione del dato
+del dato
+
+Formato del dato (tipo/lunghezza)
+
+Elenco dei
+Cardinalità a
+codici nel
+livello di
+titolo III (S/N) intestazione
+
+5/8
+
+Codice del paese di destinazione
+
+a2
+
+N
+
+1x
+
+Si deve utilizzare il codice paese
+definito per il dato 3/1 Esportatore.
+
+5/21
+
+Luogo di carico
+
+In forma codificata: an..17
+OR
+Descrizione con testo libero: a2
+(codice paese) + an..35 (luogo)
+
+N
+
+1x
+
+Se il luogo di carico è codificato
+secondo il codice UN/LOCODE,
+le informazioni devono corrispondere al codice UN/LOCODE
+definito nel titolo III per il dato 5/6
+Ufficio di destinazione (e paese).
+Se il luogo di carico non è codificato secondo il codice
+UN/LOCODE, il paese in cui è
+situato il luogo di carico è identificato con il codice definito per il
+dato 3/1 Esportatore.
+
+5/23
+
+Ubicazione delle merci
+
+Paese: a2 +
+Tipo di ubicazione: a1 +
+Qualificatore dell’identificazione:
+a1 +
+In forma codificata:
+Identificazione dell’ubicazione:
+an..35 +
+Identificativo supplementare: n..3
+OR
+Descrizione con testo libero
+Via e numero: an..70 +
+Codice postale: an..9 +
+Città: an..35
+
+Y
+
+1x
+
+La struttura del codice è definita
+nel titolo III.
+
+6/1
+
+Massa netta (kg)
+
+n..16,6
+
+N
+
+6/5
+
+Massa lorda (kg)
+
+n..16,6
+
+N
+
+224
+
+Cardinalità
+a livello di
+articolo
+
+1x
+1x
+
+1x
+
+Note
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Numero d’ordine Nome/denominazione del dato
+del dato
+
+Formato del dato (tipo/lunghezza)
+
+Elenco dei
+Cardinalità a
+codici nel
+livello di
+titolo III (S/N) intestazione
+
+Cardinalità
+a livello di
+articolo
+
+6/8
+
+Descrizione delle merci
+
+an..512
+
+N
+
+1x
+
+6/9
+
+Tipo di colli
+
+N
+
+99x
+
+6/10
+
+Numero di colli
+
+n..8
+
+N
+
+99x
+
+6/11
+
+Marchi di spedizione
+
+an..512
+
+N
+
+99x
+
+6/13
+
+Codice CUS
+
+an8
+
+N
+
+1x
+
+6/14
+
+Codice delle merci – Codice della
+nomenclatura combinata
+
+an..8
+
+N
+
+1x
+
+6/18
+
+Totale dei colli
+
+n..8
+
+N
+
+225
+
+1x
+
+Note
+
+L’elenco dei codici corrisponde
+alla versione più recente delle
+raccomandazioni UNECE 21.
+
+Codice assegnato nell’ambito
+dell’inventario doganale europeo
+delle sostanze chimiche (ECICS).
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Numero d’ordine Nome/denominazione del dato
+del dato
+
+Formato del dato (tipo/lunghezza)
+
+7/1
+
+Luogo del trasbordo: Paese: a2 +
+N
+Tipo di ubicazione: a1 +
+Qualificatore dell’identificazione:
+a1 +
+In forma codificata:
+Identificazione dell’ubicazione:
+an..35 +
+Identificativo supplementare: n..3
+OR
+Descrizione con testo libero
+Via e numero: an..70 +
+Codice postale: an..9 +
+Città: an..35 +
+Identità del nuovo mezzo
+di trasporto
+Tipo di identificazione: n2 +
+Numero di identificazione: an..35 +
+Nazionalità del nuovo mezzo di
+trasporto: a2 +
+
+Trasbordo
+
+Elenco dei
+Cardinalità a
+codici nel
+livello di
+titolo III (S/N) intestazione
+
+1x
+
+Note
+
+Si deve utilizzare il codice paese
+definito per il dato 3/1 Esportatore.
+Il luogo del trasbordo deve seguire
+la struttura del dato 5/23 Ubicazione delle merci.
+L’identità del mezzo di trasporto
+deve seguire la struttura del dato
+7/7 Identità del mezzo di trasporto
+alla partenza.
+La nazionalità del mezzo di
+trasporto deve seguire la struttura
+del dato 7/8 Nazionalità del mezzo
+di trasporto alla partenza.
+
+Per l’indicatore che specifica se le
+merci sono containerizzate si
+devono utilizzare i codici previsti
+per il dato 7/2 Container nel titolo
+III.
+
+Indicatore che specifica se la spedizione è containerizzata o no: n1
+
+7/2
+
+Contenitori
+
+n1
+
+S
+
+7/4
+
+Modo di trasporto fino alla frontiera n1
+
+S
+
+226
+
+Cardinalità
+a livello di
+articolo
+
+1x
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Numero d’ordine Nome/denominazione del dato
+del dato
+
+Formato del dato (tipo/lunghezza)
+
+Elenco dei
+Cardinalità a
+codici nel
+livello di
+titolo III (S/N) intestazione
+
+Cardinalità
+a livello di
+articolo
+
+Note
+
+7/5
+
+Modo di trasporto interno
+
+n1
+
+N
+
+1x
+
+1x
+
+Devono essere utilizzati i codici
+previsti nel titolo III per il dato 7/4
+Modo di trasporto fino alla frontiera
+
+7/7
+
+Identità del mezzo di trasporto
+alla partenza
+
+Tipo di identifica-zione: n2 +
+Numero di identificazione: an..35
+
+S
+
+1x
+
+1x
+
+7/8
+
+Nazionalità del mezzo di trasporto
+alla partenza
+
+a2
+
+N
+
+1x
+
+1x
+
+7/10
+
+Numero di identificazione
+del container
+
+an..17
+
+N
+
+9999x
+
+9999x
+
+7/14
+
+Identità del mezzo di trasporto
+attivo che attraversa la frontiera
+
+Tipo di identificazione: n2 +
+Numero di identificazione: an..35
+
+N
+
+1x
+
+1x
+
+Per questo tipo di identificazione
+devono essere utilizzati i codici
+definiti per il dato 7/7 Identità del
+mezzo di trasporto alla partenza.
+
+7/15
+
+Nazionalità del mezzo di trasporto
+attivo che attraversa la frontiera
+
+a3
+
+N
+
+1x
+
+1x
+
+Si deve utilizzare il codice paese
+definito per il dato 3/1 Esportatore.
+
+7/18
+
+Numero del sigillo
+
+Numero di sigilli: n..4 +
+Identificativo del sigillo: an..20
+
+N
+
+1x
+9999x
+
+1x
+9999x
+
+7/19
+
+Altri incidenti durante il trasporto
+
+an..512
+
+N
+
+1x
+
+8/2
+
+Tipo di garanzia
+
+an1
+
+S
+
+9x
+
+227
+
+Si deve utilizzare il codice paese
+definito per il dato 3/1 Esportatore.
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Numero d’ordine Nome/denominazione del dato
+del dato
+
+Formato del dato (tipo/lunghezza)
+
+Elenco dei
+Cardinalità a
+codici nel
+livello di
+titolo III (S/N) intestazione
+
+8/3
+
+Riferimento della garanzia
+
+GRN: an..24 +
+Codice di accesso: an..4 +
+Codice valuta: a3 +
+Importo del debito: n..16,2 +
+Ufficio doganale di garanzia: an8
+
+N
+
+99x
+
+I codici valuta ISO alpha-3 (ISO
+4217) devono essere utilizzati per
+la valuta.
+L’identificativo dell’ufficio doganale deve seguire la struttura
+definita per il dato 5/6 Ufficio di
+destinazione (e paese).
+
+8/4
+
+Garanzia non valida in
+
+a2
+
+N
+
+99x
+
+Si deve utilizzare il codice paese
+definito per il dato 3/1 Esportatore.
+
+228
+
+Cardinalità
+a livello di
+articolo
+
+Note
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+Titolo III:
+Codici relativi ai requisiti comuni in materia di dati per una
+dichiarazione di transito
+Il presente titolo contiene i codici da utilizzare nelle dichiarazioni di transito standard in formato elettronico e su supporto cartaceo.
+1/2. Tipo di dichiarazione supplementare
+D
+
+per la presentazione di una dichiarazione di transito a norma dell’articolo 29 bis dell’appendice I della convenzione.
+
+1/3. Dichiarazione di transito
+Codici da utilizzare nel contesto del transito:
+T
+
+Spedizioni miste comprendenti merci che hanno la posizione doganale di
+merci unionali e che non hanno la posizione doganale di merci unionali vincolate al regime di transito comune.
+
+T1
+
+Merci non aventi la posizione doganale di merci unionali che sono vincolate
+al regime di transito comune.
+
+T2
+
+Merci aventi la posizione doganale di merci unionali che sono vincolate al
+regime di transito comune.
+
+T2F
+
+Merci aventi la posizione doganale di merci unionali che sono trasferite da
+una parte del territorio doganale dell’Unione in cui si applicano le disposizioni della direttiva 2006/112/CE del Consiglio100 o della direttiva
+2008/118/CE del Consiglio101 a un paese di transito comune.
+
+C
+
+Merci unionali non vincolate a un regime di transito comune nell’ambito
+dell’applicazione dell’articolo 55, paragrafo 1, lettera h), dell’appendice I.
+
+TD
+
+Merci già vincolate a un regime di transito nell’ambito dell’applicazione
+dell’articolo 55, paragrafo 1, lettera h), dell’appendice I.
+
+X
+
+Merci unionali destinate all’esportazione, non vincolate a un regime di
+transito nell’ambito dell’applicazione dell’articolo 55, paragrafo 1, lettera h),
+dell’appendice I.
+
+2/1. Dichiarazione semplificata/Documenti precedenti
+Questo dato è costituito da codici alfanumerici.
+Ciascun codice si compone di tre elementi. Il primo elemento (an..3), rappresentato
+da una combinazione di cifre e/o lettere, indica la natura del documento. Il secondo
+elemento (an..35) rappresenta i dati del documento indispensabili per identificarlo,
+ovvero il suo numero di identificazione o altro riferimento riconoscibile. Il terzo
+
+100
+
+Direttiva 2006/112/CE del Consiglio, del 28 novembre 2006, relativa al sistema comune
+d’imposta sul valore aggiunto (GU L 347 dell’11.12.2006, pag. 1).
+101 Direttiva 2008/118/CE del Consiglio, del 16 dicembre 2008, relativa al regime generale
+delle accise e che abroga la direttiva 92/12/CEE (GU L 9 del 14.1.2009, pag. 12).
+
+229
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+elemento (an.. 5) è utilizzato per individuare a quale elemento del documento precedente è fatto riferimento.
+Se è presentata una dichiarazione doganale su supporto cartaceo, i tre elementi sono
+separati da un trattino (–).
+1. Il primo elemento (an..3):
+Scegliere l’abbreviazione del documento dall’elenco delle abbreviazioni dei documenti riportato di seguito.
+Elenco delle abbreviazioni dei documenti
+(Codici numerici estratti dai repertori UN per l’interscambio elettronico di dati per
+l’amministrazione, il commercio ed il trasporto, 2014b: elenco di codici per il dato
+1001, nome del documento/messaggio in codice).
+Elenco dei contenitori
+Bolla di consegna
+Distinta dei colli
+Fattura proforma
+Dichiarazione di custodia temporanea
+Dichiarazione sommaria di entrata
+Fattura commerciale
+Lettera di vettura emessa da uno spedizioniere
+Polizza di carico principale
+Polizza di carico
+Polizza di carico emessa da uno spedizioniere
+Lettera di vettura ferroviaria
+Lettera di vettura stradale
+Lettera di vettura aerea
+Lettera di vettura aerea principale
+Bollettino di spedizione (pacchi postali)
+Documenti di trasporto multimodale/combinato
+Manifesto di carico
+Bordereau
+Dichiarazione di transito – Spedizioni miste (T)
+Dichiarazione di transito (T1)
+Dichiarazione di transito (T2)
+Dichiarazione di transito (T2F)
+Prova della posizione doganale di merci unionali T2L
+Prova della posizione doganale di merci unionali T2LF
+Carnet TIR
+Carnet ATA
+Riferimento/Data di iscrizione delle merci nelle scritture del dichiarante
+Bollettino d’informazione INF3
+Dichiarazione semplificata
+Dichiarazione MRN
+Manifesto di carico – procedura semplificata
+Altro
+
+230
+
+235
+270
+271
+325
+337
+355
+380
+703
+704
+705
+714
+720
+730
+740
+741
+750
+760
+785
+787
+820
+821
+822
+T2F
+825
+T2G
+952
+955
+CLE
+IF3
+SDE
+MRN
+MNS
+ZZZ
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+2. Il secondo elemento (an..35):
+Inserire il numero di identificazione del documento o altro riferimento riconoscibile.
+Se l’MRN è indicato come documento precedente, il numero di riferimento deve
+presentare la seguente struttura:
+Campo
+
+Contenuto
+
+Formato
+
+Esempi
+
+1
+
+Ultime due cifre dell’anno di accettazione
+formale della dichiarazione (AA)
+
+n2
+
+15
+
+2
+
+Identificativo del paese in cui è presentata la
+a2
+dichiarazione di transito (codice paese alpha 2)
+
+RO
+
+3
+
+Identificativo unico del messaggio per anno
+e per paese
+
+an12
+
+9876AB889012
+
+4
+
+Identificativo del regime
+
+a1
+
+B
+
+5
+
+Cifra di controllo
+
+an1
+
+5
+
+Campi 1 e 2 come illustrato sopra.
+Nel campo 3 deve figurare un identificativo del messaggio di cui trattasi. Le modalità di compilazione di tale campo sono stabilite dai singoli paesi; tuttavia ad ogni
+messaggio trattato nell’anno nel paese interessato deve essere attribuito un numero
+unico in relazione al regime in questione.
+I paesi che desiderino includere nell’MRN il numero di riferimento dell’ufficio
+doganale competente possono utilizzare sino ai primi 6 caratteri per rappresentarlo.
+Il campo 4 deve essere compilato con l’identificativo del regime stabilito nella
+tabella seguente.
+Nel campo 5 deve essere inserita una cifra di controllo per l’MRN. Questo campo
+permette di individuare eventuali errori nell’acquisizione dell’intero MRN.
+Codici da utilizzare nel campo 4 Identificativo del regime:
+Codice
+
+Regime
+
+A
+
+Solo esportazione
+
+B
+
+Dichiarazione sommaria di esportazione e di uscita
+
+C
+
+Solo dichiarazione sommaria di uscita
+
+D
+
+Notifica di riesportazione
+
+E
+
+Spedizione di merci concernente territori fiscali speciali
+
+J
+
+Solo dichiarazione di transito
+
+K
+
+Dichiarazione di transito e dichiarazione sommaria di uscita
+
+L
+
+Dichiarazione di transito e dichiarazione sommaria di entrata
+
+M
+
+Prova della posizione doganale di merci unionali
+231
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Codice
+
+Regime
+
+R
+
+Solo dichiarazione di importazione
+
+S
+
+Dichiarazione di importazione e dichiarazione sommaria di entrata
+
+T
+
+Solo dichiarazione sommaria di entrata
+
+U
+
+Dichiarazione di custodia temporanea
+
+W
+
+Dichiarazione di custodia temporanea e dichiarazione sommaria di entrata
+
+3. Il terzo elemento (an..5):
+Il numero di articolo delle merci interessate quale fornito nel dato 1/6. Numero di
+articolo nel precedente documento.
+Esempio:
+l’articolo interessato della dichiarazione era al 5° posto nel documento di transito T1
+(documento precedente) al quale l’ufficio di destinazione ha assegnato il numero
+«238544». Il codice corrispondente è pertanto «821-238544-5». («821» per la procedura di transito, «238544» per il numero di registrazione del documento (o l’MRN
+per le operazioni NCTS) e «5» per il numero dell’articolo).
+Se, in caso di dichiarazioni di transito su supporto cartaceo, occorre inserire più di
+un riferimento e i paesi prevedono l’utilizzo di informazioni codificate, si deve
+utilizzare il codice 00200 definito nel dato 2/2 Menzioni speciali.
+2/2. Menzioni speciali
+Le menzioni speciali che riguardano l’ambito doganale sono codificate con un
+codice numerico a cinque cifre. Il codice viene inserito dopo la menzione considerata, a meno che la legislazione delle parti contraenti non preveda che il codice sostituisca il testo.
+I codici «00200» e «00300» sono utilizzati solo per le dichiarazioni di transito su
+supporto cartaceo, se del caso.
+I codici «20100», «20200» e «20300» sono utilizzati per le dichiarazioni di transito
+su supporto cartaceo e in formato elettronico, se del caso.
+Base giuridica
+
+Menzioni speciali
+
+Codice
+
+Numerosi documenti e parti
+«Vari»
+Identità tra dichiarante e speditore «Speditore»
+Esportazione da una parte contraente o dall’Unione soggetta
+a restrizioni
+Articolo 18 della conven- Esportazione da una parte contrazione
+ente o dall’Unione soggetta a dazi
+Articolo 18 della conven- Esportazione
+«Esportazione»
+zione
+
+00200
+00300
+20100
+
+Allegato B6 bis, titolo III
+Allegato B6 bis, titolo III
+Articolo 18 della convenzione
+
+232
+
+Oggetto
+
+20200
+20300
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+2/3. Documenti presentati, certificati e autorizzazioni, riferimenti
+complementari
+a)
+
+I documenti, i certificati e le autorizzazioni internazionali da una parte contraente o da un paese terzo che sono presentati a sostegno della dichiara-
+
+zione di transito e i riferimenti complementari sono indicati utilizzando un
+codice definito nel titolo II seguito da un numero di identificazione o da un
+altro riferimento riconoscibile. L’elenco di documenti, certificati, autorizzazioni, dei riferimenti complementari e dei rispettivi codici figura nella base
+dati TARIC.
+b)
+
+I documenti, i certificati e le autorizzazioni nazionali presentati a sostegno
+della dichiarazione di transito e i riferimenti complementari sono indicati
+utilizzando un codice definito nel titolo II, eventualmente seguito da un
+numero di identificazione o da un altro riferimento riconoscibile. I quattro
+caratteri che formano il codice corrispondono alla nomenclatura propria di
+tale paese.
+
+3/1. Esportatore
+In caso di collettame, se si utilizzano dichiarazioni di transito su carta e i paesi
+prevedono l’uso di informazioni codificate, si deve utilizzare il codice 00200 definito nel dato 2/2 Menzioni speciali.
+3/2. Numero di identificazione dell’esportatore
+Per gli Stati membri dell’Unione europea, indicare il numero EORI nell’Unione o il
+numero di identificazione unico di un paese terzo riconosciuto dall’Unione.
+Per i paesi di transito comune, indicare: il numero EORI nell’Unione e il numero di
+identificazione dell’operatore in un paese di transito comune. Se il numero EORI
+non è stato attribuito, indicare solo il numero di identificazione dell’operatore in un
+paese di transito comune.
+3/9. Destinatario
+In caso di collettame, se si utilizzano dichiarazioni di transito su carta e i paesi
+prevedono l’uso di informazioni codificate, si deve utilizzare il codice 00200 definito nel dato 2/2 Menzioni speciali.
+3/10. Numero di identificazione del destinatario
+Per gli Stati membri dell’Unione europea, indicare il numero EORI nell’Unione o il
+numero di identificazione unico di un paese terzo riconosciuto dall’Unione.
+Per i paesi di transito comune, indicare: il numero EORI nell’Unione e il numero di
+identificazione dell’operatore in un paese di transito comune. Se il numero EORI
+non è stato attribuito, indicare solo il numero di identificazione dell’operatore in un
+paese di transito comune.
+
+233
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+3/20. Numero di identificazione del rappresentante
+Per gli Stati membri dell’Unione europea, indicare il numero EORI nell’Unione o il
+numero di identificazione unico di un paese terzo riconosciuto dall’Unione.
+Per i paesi di transito comune, indicare: il numero EORI nell’Unione e il numero di
+identificazione dell’operatore in un paese di transito comune. Se il numero EORI
+non è stato attribuito, indicare solo il numero di identificazione dell’operatore in un
+paese di transito comune.
+3/21. Codice di qualifica del rappresentante
+Per designare la qualifica di rappresentante è necessario inserire uno dei seguenti
+codici (n1) prima del nome e dell’indirizzo completi:
+2
+
+Rappresentante – rappresentanza diretta (il rappresentante doganale agisce in
+nome e per conto di un’altra persona)
+
+3
+
+Rappresentante – rappresentanza indiretta (il rappresentante doganale agisce
+in nome proprio ma per conto di un’altra persona)
+
+Se è stampato su supporto cartaceo, il codice viene inserito tra parentesi quadre
+(es.: [2] o [3]).
+3/22. Titolare del regime di transito
+Per gli Stati membri dell’Unione europea, indicare il numero EORI nell’Unione o il
+numero di identificazione unico di un paese terzo riconosciuto dall’Unione.
+Per i paesi di transito comune, indicare: il numero EORI nell’Unione e il numero di
+identificazione dell’operatore in un paese di transito comune. Se il numero EORI
+non è stato attribuito, indicare solo il numero di identificazione dell’operatore in un
+paese di transito comune.
+3/37. Numero di identificazione degli altri attori della catena di approvvigionamento
+Questo dato è costituito da due elementi:
+1. Codice ruolo
+Possono essere dichiarate le seguenti parti:
+Codice
+ruolo
+
+Parte
+
+Descrizione
+
+CS
+
+Consolidatore
+
+Spedizioniere che combina singole piccole spedizioni in
+un’unica spedizione più grande (in un processo di consolidamento) che è inviata a una controparte la quale ripete in modo speculare l’attività del consolidatore dividendo la spedizione consolidata nelle sue componenti originali
+
+MF
+
+Fabbricante
+
+Parte che fabbrica le merci
+
+FW
+
+Spedizioniere
+
+Parte che organizza la spedizione di merci
+
+WH
+
+Depositario
+
+Parte che si assume la responsabilità delle merci entrate in
+un deposito
+
+234
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+2. N. di identificazione della parte
+La struttura del numero corrisponde alla struttura specificata per il dato 3/2 N. di
+identificazione dell’esportatore.
+5/6. Ufficio di destinazione (e paese)
+I codici da utilizzare (an8) hanno la seguente struttura:
+–
+
+i primi due caratteri (a2) individuano il paese con il codice paese specificato
+per il numero di identificazione dell’esportatore;
+
+–
+
+i sei caratteri seguenti (an6) individuano l’ufficio del paese considerato. Si
+propone di adottare la struttura seguente:
+
+i primi tre caratteri (an3) rappresentano il codice UN/LOCODE102 del nome del
+luogo, seguiti da una suddivisione alfanumerica nazionale (an3). Se non si utilizza
+questa suddivisione, è opportuno inserire «000».
+Esempio: BEBRU000 si scompone come segue: BE = ISO 3166 per Belgio; BRU =
+codice UN/LOCODE del nome del luogo per Bruxelles; 000 se la suddivisione non
+viene utilizzata.
+5/23. Ubicazione delle merci
+Utilizzare i codici paesi ISO alpha 2 di cui al campo 1 del dato 3/1 Esportatore.
+Per il tipo di luogo, utilizzare i codici indicati di seguito:
+A
+
+Luogo designato
+
+B
+
+Luogo autorizzato
+
+C
+
+Luogo approvato
+
+D
+
+Altro
+
+Per l’identificazione del luogo utilizzare uno degli identificativi indicati di seguito:
+Qualificatore
+
+Identificativo
+
+Descrizione
+
+U
+
+UN/LOCODE
+
+Utilizzare i codici definiti nell’elenco di codici paese
+UN/LOCODE
+
+V
+
+Identificativo
+dell’ufficio doganale
+
+Utilizzare i codici specificati nel dato 5/6 Ufficio di destinazione e paese
+
+W
+
+Coordinate GPS
+
+Gradi decimali con numeri negativi per sud e ovest. Esempi: 44.424896°/8.774792° o 50.838068°/ 4.381508°
+
+102
+
+Raccomandazione 16 su UN/LOCODE – Code for ports and other locations.
+
+235
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Qualificatore
+
+Identificativo
+
+Descrizione
+
+X
+
+Il numero EORI
+nell’Unione o un
+numero di identificazione unico di un
+paese terzo riconosciuto dall’Unione
+o il numero di identificazione dell’operatore
+in un paese di transito
+comune
+
+Utilizzare il codice di identificazione specificato nella descrizione del dato 3/2 Numero di identificazione dell’esportatore.
+Se l’operatore economico dispone di più locali, il numero è
+completato con un identificativo unico per il sito in questione
+
+Y
+
+Numero di autorizzazione
+
+Indicare il numero di autorizzazione del luogo in questione,
+vale a dire l’autorizzazione per la qualifica di speditore
+autorizzato. Se l’autorizzazione riguarda più locali, il numero
+di autorizzazione è completato con un identificativo unico per
+il sito in questione
+
+Se il codice «X» o «Y» è utilizzato per l’identificazione del sito e vi sono numerosi
+siti associati al codice EORI o al numero di autorizzazione, si può utilizzare un
+identificativo supplementare per consentire l’identificazione univoca del sito.
+7/2. Container
+0
+
+Merci non trasportate in container
+
+1
+
+Merci trasportate in container
+
+7/4. Modo di trasporto fino alla frontiera
+I codici applicabili sono i seguenti:
+Codice
+
+Descrizione
+
+2
+
+Trasporto ferroviario
+
+3
+
+Trasporto su strada
+
+4
+
+Trasporto aereo
+
+5
+
+Spedizioni postali (modo di trasporto attivo sconosciuto)
+
+7
+
+Installazioni di trasporto fisse
+
+8
+
+Vie navigabili interne
+
+9
+
+Modo sconosciuto (propulsione propria)
+
+236
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+7/7. Identità del mezzo di trasporto alla partenza
+Identità del mezzo di trasporto alla partenza
+Codice
+
+Descrizione
+
+20
+
+Numero del vagone
+
+30
+
+Numero di immatricolazione del veicolo stradale
+
+40
+
+Numero del volo IATA
+
+41
+
+Numero di registrazione dell’aeromobile
+
+81
+
+Nome dell’imbarcazione utilizzata per la navigazione interna
+
+8/2. Tipo di garanzia
+Codici relativi ai tipi di garanzia
+I codici applicabili sono i seguenti:
+Descrizione
+
+Codice
+
+Esonero dalla garanzia (art. 75, par. 2, lett. c), dell’appendice I)
+
+0
+
+Garanzia globale (art. 75, par. 1, e par. 2, lett. a) e b), dell’appendice I)
+
+1
+
+Garanzia isolata in forma di impegno da parte di un fideiussore
+(art. 20 dell’appendice I)
+
+2
+
+Garanzia isolata in contanti (art. 19 dell’appendice I)
+
+3
+
+Garanzia isolata a mezzo di certificati (art. 21 dell’appendice I)
+
+4
+
+Esonero dalla garanzia per il percorso compreso fra l’ufficio doganale
+di partenza e l’ufficio doganale di transito (art. 10, par. 2, lett. b), della
+convenzione)
+
+7
+
+Garanzia isolata del tipo di cui all’allegato I, punto 3, dell’appendice I
+
+9
+
+Garanzia non richiesta per le merci trasportate mediante installazioni
+di trasporto fisse (art. 13, par. 1, lett. c), dell’appendice I)
+
+C
+
+Esonero dalla garanzia sulla base di una convenzione
+(art. 10, par. 2, lett. a), della convenzione)
+
+A
+
+Garanzia non richiesta per le merci vincolate al regime di transito comune
+a norma dell’articolo 13, paragrafo 1, lettera a), dell’appendice I
+
+H
+
+237
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Titolo IV
+Versioni linguistiche e relativi codici
+Versione linguistica
+
+Codici
+
+BG
+CS
+DA
+DE
+EE
+EL
+ES
+FR
+HR
+IT
+LV
+LT
+HU
+MK*
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
+Ограничена валидност
+Omezená platnost
+Begrænset gyldighed
+Beschränkte Geltung
+Piiratud kehtivus
+Περιορισμένη ισχύς
+Validez limitada
+Validité limitée
+Valjanost ograničena
+Validità limitata
+Ierobežots derīgums
+Galiojimas apribotas
+Korlátozott érvényű
+Ограничено важење
+Validità limitata
+Beperkte geldigheid
+Ograniczona ważność
+Validade limitada
+Validitate limitată
+Ограничена важност
+Omejena veljavnost
+Obmedzená platnosť
+Voimassa rajoitetusti
+Begränsad giltighet
+Limited validity
+Takmarkað gildissvið
+Begrenset gyldighet
+Sınırlı Geçerli
+
+Validità limitata – 99200
+
+BG
+CS
+DA
+DE
+EE
+EL
+ES
+FR
+HR
+IT
+LV
+LT
+HU
+MK*
+
+Освободено
+Osvobození
+Fritaget
+Befreiung
+Loobutud
+Απαλλαγή
+Dispensa
+Dispense
+Oslobođeno
+Dispensa
+Derīgs bez zīmoga
+Leista neplombuoti
+Mentesség
+Изземање
+
+Dispensa – 99201
+
+238
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Versione linguistica
+
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
+Tneħħija
+Vrijstelling
+Zwolnienie
+Dispensa
+Dispensă
+Ослобођење
+Opustitev
+Upustenie
+Vapautettu
+Befrielse
+Waiver
+Undanþegið
+Fritak
+Vazgeçme
+
+BG
+CS
+DA
+DE
+EE
+EL
+ES
+FR
+HR
+IT
+LV
+LT
+HU
+MK*
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
+Алтернативно доказателство
+Alternativní důkaz
+Alternativt bevis
+Alternativnachweis
+Alternatiivsed tõendid
+Εναλλακτική απόδειξη
+Prueba alternativa
+Preuve alternative
+Alternativni dokaz
+Prova alternativa
+Alternatīvs pierādījums
+Alternatyvusis įrodymas
+Alternatív igazolás
+Алтернативен доказ
+Prova alternattiva
+Alternatief bewijs
+Alternatywny dowód
+Prova alternativa
+Probă alternativă
+Алтернативни доказ
+Alternativno dokazilo
+Alternatívny dôkaz
+Vaihtoehtoinen todiste
+Alternativt bevis
+Alternative proof
+Önnur sönnun
+Alternativt bevis
+Alternatif Kanıt
+
+Codici
+
+Prova alternativa – 99202
+
+239
+
+0.631.242.04
+
+Versione linguistica
+
+BG
+CS
+DA
+DE
+EE
+EL
+ES
+FR
+HR
+IT
+LV
+LT
+HU
+MK*
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+
+240
+
+Ordinamento generale delle dogane
+
+Codici
+
+Различия: митническо учреждение, където Differenze: ufficio al quale
+sono state presentate le merci
+стоките са представени (наименование и
+…… (nome e paese) – 99203
+страна
+Nesrovnalosti: úřad, kterému bylo zboží předloženo … (název a země)
+Forskelle: det sted, hvor varerne blev frembudt … (navn og land)
+Unstimmigkeiten: Stelle, bei der die Gestellung erfolgte … (Name und Land)
+Erinevused: asutus, kuhu kaup esitati …
+(nimi ja riik)
+Διαφορές: εμπορεύματα προσκομισθέντα
+στο τελωνείο … (Όνομα και χώρα)
+Diferencias: mercancías presentadas en la
+oficina … (nombre y país)
+Différences: marchandises présentées au
+bureau … (nom et pays)
+Razlike:Carinarnica kojoj je roba podnesena
+… (naziv i zemlja)
+Differenze: ufficio al quale sono state presentate le merci … (nome e paese)
+Atšķirības: muitas iestāde, kurā preces tika
+uzrādītas (nosaukums un valsts)
+Skirtumai: įstaiga, kuriai pateiktos prekės
+(pavadinimas ir valstybė)
+Eltérések: hivatal, ahol az áruk bemutatása
+megtörtént … (név és ország)
+Разлики: Испостава каде стоките се ставени
+на увид … (назив и земја)
+Differenzi: uffiċċju fejn l-oġġetti kienu
+ppreżentati (isem u pajjiż)
+Verschillen: kantoor waar de goederen zijn
+aangebracht … (naam en land)
+Niezgodności: urząd, w którym przedstawiono
+towar … (nazwa i kraj)
+Diferenças: mercadorias apresentadas na
+estância … (nome e país)
+Diferenţe: mărfuri prezentate la biroul vamal
+… (nume şi ţara)
+Разлике: царински орган којем је предата
+роба … (назив и земља)
+Razlike: urad, pri katerem je bilo blago predloženo … (naziv in država)
+Rozdiely: úrad, ktorému bol tovar predložený
+… (názov a krajina)
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Versione linguistica
+
+FI
+SV
+EN
+IS
+NO
+TR
+BG
+CS
+DA
+DE
+EE
+EL
+ES
+FR
+HR
+IT
+LV
+
+Codici
+
+Muutos: toimipaikka, jossa tavarat esitetty …
+(nimi ja maa)
+Avvikelse: tullkontor där varorna anmäldes …
+(namn och land)
+Differenze: ufficio al quale sono state presentate le merci …. (nome e paese)
+Breying: tollstjóraskrifstofa þar sem vörum var
+framvísað … (nafn og land)
+Forskjell: det tollsted hvor varene ble fremlagt
+… (navn og land)
+Değişiklikler: Eşyanın sunulduğu idare …
+(adı ve ülkesi).
+Uscita da … soggetta a
+Излизането от … подлежи на
+restrizioni o ad imposizioni a
+ограничения или такси съгласно
+norma del(la) regolamento/
+Регламент/Директива/Решение № …,
+direttiva/decisione n. … –
+Výstup ze … podléhá omezením nebo
+dávkám podle nařízení/směrnice/rozhodnutí 99204
+č. …
+Udpassage fra … undergivet restriktioner
+eller afgifter i henhold til forordning/direktiv/afgørelse nr. …
+Ausgang aus … – gemäss Verordnung/Richtlinie/Beschluss Nr. … Beschränkungen oder Abgaben unterworfen.
+Väljumine … on aluseks piirangutele ja/või
+maksudele vastavalt määrusele/direktiivile/otsusele nr …
+Η έξοδος από … υποβάλλεται σε
+περιορισμούς ή σε επιβαρύνσεις από τον
+κανονισμό/την οδηγία/την απόφαση αριθ. …
+Salida de … sometida a restricciones o imposiciones en virtud del (de la) Reglamento/Directiva/Decisión no …
+Sortie de … soumise à des restrictions ou à des
+impositions par le règlement ou la directive/décision no …
+Izlaz iz … podliježe ograničenjima ili pristojbama temeljem Uredbe/Direktive/Odluke
+br …
+Uscita dal … soggetta a restrizioni o ad imposizioni a norma del(la) regolamento/direttiva/decisione n. …
+Izvešana no …, piemērojot ierobežojumus
+vai maksājumus saskaņā ar Regulu/ Direktīvu/Lēmumu Nr. …,
+241
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Versione linguistica
+
+LT
+HU
+MK*
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+
+242
+
+Išvežimui iš … taikomi apribojimai arba
+mokesčiai, nustatyti Reglamentu/Direktyva/Sprendimu Nr. …,
+A kilépés … területéről a … rendelet/irányelv/
+határozat szerinti korlátozás vagy teher megfizetésének kötelezettsége alá esik
+Излез од … предмет на ограничувања или
+давачки согласно Уредба/
+Директива/Решение № …
+Ħruġ mill-… suġġett għall restrizzjonijiet jew
+ħlasijiet taħt Regola/Direttiva/Deċiżjoni
+Nru …
+Bij uitgang uit de … zijn de beperkingen of
+heffingen van Verordening/Richtlijn/Besluit
+nr. … van toepassing.
+Wyprowadzenie z … podlega ograniczeniom
+lub opłatom zgodnie z rozporządzeniem/
+dyrektywą/decyzją nr …
+Saída da … sujeita a restrições ou a imposições pelo(a) Regulamento/Directiva/Decisão
+n. …
+Ieşire din … supusă restricţiilor sau impunerilor în temeiul Regulamentului/Directivei/
+Deciziei nr …
+Излаз из … подлеже ограничењима или
+дажбинама на основу Уредбе/
+Директиве/Одлуке бр …
+Iznos iz … zavezan omejitvam ali obveznim
+dajatvam na podlagi Uredbe/Direktive/
+Odločbe št. …
+Výstup z … podlieha obmedzeniam alebo
+platbám podľa nariadenia/smernice/
+rozhodnutia č. …
+… vientiin sovelletaan asetuksen/direktiivin/
+päätöksen N:o … mukaisia rajoituksia tai
+maksuja
+Utförsel från … underkastad restriktioner
+eller avgifter i enlighet med förordning/
+direktiv/beslut nr …
+Uscita da … soggetta a restrizioni o ad imposizioni a norma del(la) regolamento/direttiva/
+decisione n. …
+Útflutningur frá … háð takmörkunum eða
+gjöldum samkvæmt reglugerð/fyrirmælum/
+ákvörðun nr. …….
+
+Codici
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Versione linguistica
+
+NO
+TR
+
+Codici
+
+Utførsel fra … underlagt restriksjoner eller
+avgifter i henhold til forordning/direktiv/
+vedtak nr. …
+Eşyanın … ’dan çıkışı … No.lu Tüzük/Direktif / Karar kapsamında kısıtlamalara veya mali
+yükümlülüklere tabidir
+
+BG
+CS
+DA
+DE
+EE
+EL
+ES
+FR
+HR
+IT
+LV
+LT
+HU
+MK*
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
+Одобрен изпращач
+Schválený odesílatel
+Godkendt afsender
+Zugelassener Versender
+Volitatud kaubasaatja
+Εγκεκριμένος αποστολέας
+Expedidor autorizado
+Expéditeur agréé
+Ovlašteni pošiljatelj
+Speditore autorizzato
+Atzītais nosūtītājs
+Įgaliotas siuntėjas
+Engedélyezett feladó
+Овластен испраќач
+Awtorizzat li jibgħat
+Toegelaten afzender
+Upoważniony nadawca
+Expedidor autorizado
+Expeditor agreat
+Овлашћени пошиљалац
+Pooblaščeni pošiljatelj
+Schválený odosielateľ
+Valtuutettu lähettäjä
+Godkänd avsändare
+Authorised consignor
+Viðurkenndur sendandi
+Autorisert avsender
+İzinli Gönderici.
+
+Speditore autorizzato –
+99206
+
+BG
+CS
+DA
+DE
+EE
+EL
+ES
+FR
+HR
+IT
+
+Освободен от подпис
+Podpis se nevyžaduje
+Fritaget for underskrift
+Freistellung von der Unterschriftsleistung
+Allkirjanõudest loobutud
+Δεν απαιτείται υπογραφή
+Dispensa de firma
+Dispense de signature
+Oslobođeno potpisa
+Dispensa dalla firma
+
+Dispensa dalla firma – 99207
+
+243
+
+0.631.242.04
+
+Versione linguistica
+
+Ordinamento generale delle dogane
+
+Codici
+
+LV
+LT
+HU
+MK*
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
+Derīgs bez paraksta
+Leista nepasirašyti
+Aláírás alól mentesítve
+Изземање од потпис
+Firma mhux meħtieġa
+Van ondertekening vrijgesteld
+Zwolniony ze składania podpisu
+Dispensada a assinatura
+Dispensă de semnătură
+Ослобођено од потписа
+Opustitev podpisa
+Upustenie od podpisu
+Vapautettu allekirjoituksesta
+Befrielse från underskrift
+Signature waived
+Undanþegið undirskrift
+Fritatt for underskrift
+İmzadan Vazgeçme
+
+BG
+CS
+DA
+DE
+EE
+
+GARANZIA GLOBALE
+ЗАБРАНЕНО ОБЩО ОБЕЗПЕЧЕНИЕ
+VIETATA – 99208
+ZÁKAZ SOUBORNÉ JISTOTY
+FORBUD MOD SAMLET KAUTION
+GESAMTBÜRGSCHAFT UNTERSAGT
+ÜLDTAGATISE KASUTAMINE
+KEELATUD
+ΑΠΑΓΟΡΕΥΕΤΑΙ Η ΣΥΝΟΛΙΚΗ ΕΓΓΥΗΣΗ
+GARANTÍA GLOBAL PROHIBIDA
+GARANTIE GLOBALE INTERDITE
+ZABRANJENO ZAJEDNIČKO JAMSTVO
+GARANZIA GLOBALE VIETATA
+VISPĀRĒJS GALVOJUMS AIZLIEGTS
+NAUDOTI BENDRĄJĄ GARANTIJĄ
+UŽDRAUSTA
+ÖSSZKEZESSÉG TILALMA
+ЗАБРАНА ЗА УПОТРЕБА НА ОПШТА
+ГАРАНЦИЈА
+MHUX PERMESSA GARANZIJA
+KOMPRENSIVA
+DOORLOPENDE ZEKERHEID
+VERBODEN
+ZAKAZ KORZYSTANIA Z GWARANCJI
+GENERALNEJ
+GARANTIA GLOBAL PROIBIDA
+GARANŢIA GLOBALĂ INTERZISĂ
+ЗАБРАЊЕНО ЗАЈЕДНИЧКО
+ОБЕЗБЕЂЕЊЕ
+
+EL
+ES
+FR
+HR
+IT
+LV
+LT
+HU
+MK*
+MT
+NL
+PL
+PT
+RO
+RS
+
+244
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Versione linguistica
+
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
+Codici
+
+PREPOVEDANO SPLOŠNO
+ZAVAROVANJE
+ZÁKAZ CELKOVEJ ZÁRUKY
+YLEISVAKUUDEN KÄYTTÖ KIELLETTY
+SAMLAD SÄKERHET FÖRBJUDEN
+COMPREHENSIVE GUARANTEE
+PROHIBITED
+ALLSHERJARTRYGGING BÖNNUÐ
+FORBUD MOT BRUK AV
+UNIVERSALGARANTI
+KAPSAMLI TEMİNAT
+YASAKLANMIŞTIR.
+USO NON LIMITATO –
+99209
+
+MK*
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
+ИЗПОЛЗВАНЕ БЕЗ ОГРАНИЧЕНИЯ
+NEOMEZENÉ POUŽITÍ
+UBEGRÆNSET ANVENDELSE
+UNBESCHRÄNKTE VERWENDUNG
+PIIRAMATU KASUTAMINE
+ΑΠΕΡΙΟΡΙΣΤΗ ΧΡΗΣΗ
+UTILIZACIÓN NO LIMITADA
+UTILISATION NON LIMITÉE
+NEOGRANIČENA UPORABA
+UTILIZZAZIONE NON LIMITATA
+NEIEROBEŽOTS IZMANTOJUMS
+NEAPRIBOTAS NAUDOJIMAS
+KORLÁTOZÁS ALÁ NEM ESŐ
+HASZNÁLAT
+УПОТРЕБА БЕЗ ОГРАНИЧУВАЊЕ
+UŻU MHUX RISTRETT
+GEBRUIK ONBEPERKT
+NIEOGRANICZONE KORZYSTANIE
+UTILIZAÇÃO ILIMITADA
+UTILIZARE NELIMITATĂ
+НЕОГРАНИЧЕНА УПОТРЕБА
+NEOMEJENA UPORABA
+NEOBMEDZENÉ POUŽITIE
+KÄYTTÖÄ EI RAJOITETTU
+OBEGRÄNSAD ANVÄNDNING
+UNRESTRICTED USE
+ÓTAKMÖRKUÐ NOTKUN
+UBEGRENSET BRUK
+KISITLANMAMIŞ KULLANIM
+
+BG
+CS
+DA
+
+Издаден впоследствие
+Vystaveno dodatečně
+Udstedt efterfølgende
+
+Rilasciato a posteriori –
+99210
+
+BG
+CS
+DA
+DE
+EE
+ΕL
+ES
+FR
+HR
+IT
+LV
+LT
+HU
+
+245
+
+0.631.242.04
+
+Versione linguistica
+
+DE
+EE
+EL
+ES
+FR
+HR
+IT
+LV
+LT
+HU
+MK*
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
+Nachträglich ausgestellt
+Välja antud tagasiulatuvalt
+Εκδοθέν εκ των υστέρων
+Expedido a posteriori
+Délivré a posteriori
+Izdano naknadno
+Rilasciato a posteriori
+Izsniegts retrospektīvi
+Retrospektyvusis išdavimas
+Kiadva visszamenőleges hatállyal
+Дополнително издадено
+Maħruġ b’mod retrospettiv
+Achteraf afgegeven
+Wystawione retrospektywnie
+Emitido a posteriori
+Eliberat ulterior
+Накнадно издато
+Izdano naknadno
+Vyhotovené dodatočne
+Annettu jälkikäteen
+Utfärdat i efterhand
+Issued retroactively
+Útgefið eftir á
+Utstedt i etterhånd
+Sonradan Düzenlenmiştir
+
+BG
+CS
+DA
+DE
+EE
+EL
+ES
+FR
+HR
+IT
+LV
+LT
+HU
+MK*
+MT
+NL
+PL
+PT
+RO
+RS
+
+Разни
+Různí
+Diverse
+Verschiedene
+Erinevad
+Διάφορα
+Varios
+Divers
+Razni
+Vari
+Dažādi
+Įvairūs
+Többféle
+Различни
+Diversi
+Diversen
+Różne
+Diversos
+Diverse
+Разно
+
+246
+
+Ordinamento generale delle dogane
+
+Codici
+
+Vari – 99211
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Versione linguistica
+
+Codici
+
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
+Razno
+Rôzne
+Useita
+Flera
+Various
+Ýmis
+Diverse
+Çeşitli
+
+BG
+CS
+DA
+DE
+EE
+EL
+ES
+FR
+HR
+IT
+LV
+LT
+HU
+MK*
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
+Насипно
+Volnĕ loženo
+Alla rinfusa
+Unverpackte Waren
+Mahtkaup
+Χύμα
+A granel
+Vrac
+Rasuto
+Alla rinfusa
+Berams
+Nesupakuota
+Ömlesztett
+Рефус
+Bil-kwantitá
+Los gestort
+Luzem
+A granel
+Vrac
+Расуто
+Razsuto
+Voľne ložené
+Irtotavaraa
+Bulk
+Alla rinfusa
+Vara í lausu
+Alla rinfusa
+Dökme
+
+Alla rinfusa – 99212
+
+BG
+CS
+DA
+DE
+EE
+EL
+ES
+FR
+
+Изпращач
+Odesílatel
+Afsender
+Versender
+Saatja
+Αποστολέας
+Expedidor
+Expéditeur
+
+Speditore – 99213
+
+247
+
+0.631.242.04
+
+Versione linguistica
+
+HR
+IT
+LV
+LT
+HU
+MK*
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
+Ordinamento generale delle dogane
+
+Codici
+
+Pošiljatelj
+Speditore
+Nosūtītājs
+Siuntėjas
+Feladó
+Испраќач
+Min jikkonsenja
+Afzender
+Nadawca
+Expedidor
+Expeditor
+Пошиљалац
+Pošiljatelj
+Odosielateľ
+Lähettäjä
+Avsändare
+Consignor
+Sendandi
+Avsender
+Gönderici
+
+* Codice provvisorio che non pregiudica la denominazione definitiva del paese attribuita
+dopo la conclusione dei negoziati in corso presso le Nazioni Unite.
+».
+
+248
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+Allegato A3 bis103
+
+Documento di accompagnamento transito
+Il presente allegato si applica a decorrere dalla data di introduzione dell’aggiornamento del sistema NCTS di cui all’allegato della decisione di esecuzione (UE)
+2016/578 della Commissione, dell’11 aprile2016, che stabilisce il programma di
+lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal
+codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).»
+
+103
+
+Introdotto dall’art. 1 n. 7 della Dec. n. 1/2017 del Comitato congiunto EU-EFTA del
+5 dic. 2017, in vigore per la Svizzera dal 5 dic. 2017 (RU 2018 303).
+
+249
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Modello di documento di accompagnamento transito
+UNIONE EUROPEA
+Espor t at ore ( 3/ 1-3/ 2)
+
+T I P O D I C . ( 1/ 3 )
+
+MRN
+
+N.
+
+Formulari (1/ 4)
+
+001
+Art icoli (1/ 9)
+
+Dest inat ar io (3/ 9-3/ 10)
+
+N.
+
+Tot ale dei colli (6/ 18)
+
+Massa lorda (kg) (6/ 5)
+
+Numero di rif eriment o/ UCR (2/ 4)
+
+Esemp l ar e d i r i nvi o d a i nvi ar e al l ' uf f i ci o :
+
+Dichiarant e/ rappresent ant e (3/ 18-3/ 19-3/ 20- 3N.
+
+Alt ri incident i durant e il t rasport o
+
+VISTO DELLE AUTORITA COMPETENTI (G)
+
+Rapport o dei f at t i e delle misur e adot t at e (7/ 19)
+
+Ident it à e nazionalit à del mezzo di t rasport o alla part enza (7/ 7-7/ 8)
+
+Ident it à e nazionalit à del mezzo di t rasport o at t ivo che at t raversa la f ront iera (7/ 14-7/ 15)
+
+Modo di t rasp. f ino
+
+Cod p. dest in. ( Ubicazione delle merci (5/ 23)
+
+Luogo di carico (5/ 21)
+
+alla f ront iera (7/ 4)
+N. di ident if icazione degli at t ori supplement ar i della cat ena di approvvigionament o (3/ 37)
+
+Dichiarazione semplif icat a/ Document i precedent i ( 2/ 1)
+
+N. id. cont ainer (31/ 3)
+
+Tr asbor di (7/ 1)
+
+Luogo e paese:
+
+Luogo e paese:
+
+Ident it à e naz. nuovo mezzo t rasport o:
+
+Ident it à e naz. nuovo mezzo t rasport o:
+
+Ct r.
+
+Ct r.
+
+(1) Ident it à nuovo cont ainer :
+
+(1) Indicare 1se SI o 0 se NO.
+VISTO
+DELLE
+AUTORITA
+
+(1) Ident it à nuovo cont ainer:
+
+(1) Indicare 1se SI o 0 se NO.
+
+Nuovi sigilli: Numero:
+
+marche:
+
+Firma:
+
+Nuovi sigilli: Numero:
+Timbro:
+
+marche:
+
+Firma:
+
+Timbro:
+
+COMPETENTI (F)
+
+Dat i già regist rat i nel sist ema
+Tit olare del regime di t r ansit o (3/ 22-3/ 23)
+
+Dat i già regist rat i nel sist ema
+N.
+
+UFFICIO DI PARTENZA (C)
+
+Uf f ici di
+passaggio
+pr evist i (e paesi)
+( 5/ 7)
+
+Uf f icio di dest inazione (e paese) (5/ 6)
+
+Garanzia
+non valida per (8/ 2-8/ 3-8/ 4)
+CONTROLLO DELL'UFFICIO DI PARTENZA (D)
+
+CONTROLLO DELL' UFFICIO DI DESTINAZIONE (I)
+
+Risult at o:
+
+Dat a di arrivo:
+
+Esemplare di rinvio inviat o
+
+Sigilli appost i (7/ 18) : Numer o:
+
+Cont rollo dei sigilli:
+
+il
+
+Osser vazioni:
+
+N.
+
+mar che:
+Termine limit e (dat a):
+
+dopo iscr izione al
+
+Firma:
+
+250
+
+Timbro:
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Allegato A4 bis104
+
+Note e elementi di informazione (dati) del documento
+di accompagnamento transito
+Il presente allegato si applica a decorrere dalla data di introduzione dell’aggiornamento del sistema NCTS di cui all’allegato della decisione di esecuzione (UE)
+2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di
+lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal
+codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
+L’acronimo «BCP» (Business continuity plan – «piano di continuità operativa»)
+utilizzato in questo allegato riguarda situazioni in cui si applica la procedura di
+continuità operativa di cui all’articolo 26 dell’appendice I.
+La carta da utilizzare per il documento d’accompagnamento transito può essere di
+colore verde.
+Il documento di accompagnamento transito è stampato sulla base dei dati ricavati
+dalla dichiarazione di transito, eventualmente rettificata dal titolare del regime di
+transito e/o verificata dall’ufficio doganale di partenza, completati come segue:
+
+1. Casella MRN
+L’MRN deve essere stampato sulla prima pagina e su tutti gli elenchi di articoli,
+fatta eccezione per i casi in cui questi formulari sono utilizzati nel contesto del BCP,
+nel qual caso non viene assegnato un MRN.
+L’MRN viene stampato anche sotto forma di codice a barre utilizzando il «codice
+128» standard, set di caratteri «B».
+
+2. Casella formulari (1/4)
+–
+
+prima suddivisione: numero d’ordine del foglio stampato,
+
+–
+
+seconda suddivisione: numero totale di fogli stampati (compresi gli elenchi
+degli articoli),
+
+–
+
+non deve essere usata in presenza di un solo articolo.
+
+3. Nello spazio sotto la casella Numero di riferimento/UCR (2/4)
+Nome e indirizzo dell’ufficio doganale al quale trasmettere la copia del documento
+di accompagnamento transito qualora sia utilizzato il BCP.
+
+104
+
+Introdotto dall’art. 1 n. 7 della Dec. n. 1/2017 del Comitato congiunto EU-EFTA del
+5 dic. 2017, in vigore per la Svizzera dal 5 dic. 2017 (RU 2018 303).
+
+251
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+4. Casella Ufficio di partenza (C)
+–
+
+nome dell’ufficio doganale di partenza,
+
+–
+
+numero di riferimento dell’ufficio doganale di partenza,
+
+–
+
+data di accettazione della dichiarazione di transito,
+
+–
+
+nome e numero di autorizzazione dello speditore autorizzato (se del caso).
+
+5. Casella Controllo dell’ufficio di partenza (D)
+–
+
+risultati del controllo,
+
+–
+
+sigilli apposti o indicazione «– –» che identifica la «Dispensa – 99201»,
+
+–
+
+eventualmente, la dicitura «itinerario vincolante».
+
+Il documento di accompagnamento transito non può essere oggetto di alcuna modifica, aggiunta o soppressione, salvo indicazione contraria contenuta nella convenzione.
+
+6. Formalità in caso di incidenti durante la circolazione delle merci
+La seguente procedura è applicabile fino a quando il sistema NCTS consente alle
+autorità doganali di registrare tale informazione direttamente nel sistema.
+Tra il momento in cui le merci lasciano l’ufficio doganale di partenza e quello in cui
+arrivano all’ufficio doganale di destinazione può essere necessario aggiungere
+alcune menzioni sul documento di accompagnamento transito che accompagna le
+merci. Tali menzioni riguardano l’operazione di trasporto e sono annotate dal trasportatore responsabile del mezzo di trasporto su cui le merci sono caricate, man
+mano che si svolgono le operazioni. Le menzioni possono essere annotate a mano in
+modo leggibile; in tal caso, l’esemplare deve essere compilato a penna e in stampatello.
+Il trasportatore può procedere al trasbordo soltanto dopo aver ottenuto l’autorizzazione delle autorità doganali del paese in cui deve avvenire il trasbordo.
+Se ritengono che l’operazione di transito comune possa proseguire normalmente, tali
+autorità, dopo aver adottato le misure eventualmente necessarie, vistano il documento di accompagnamento transito.
+Le autorità doganali dell’ufficio doganale di transito o dell’ufficio doganale di
+destinazione, secondo il caso, sono tenute a inserire nel sistema i dati aggiunti sul
+documento di accompagnamento transito. I dati possono essere inseriti anche dal
+destinatario autorizzato.
+
+252
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+Tali menzioni si riferiscono alle caselle e alle attività seguenti:
+–
+
+Trasbordo: utilizzare la casella 7/1.
+
+Casella Trasbordo (7/1)
+Le prime tre righe della casella sono compilate dal trasportatore quando, durante
+l’operazione considerata, le merci vengono trasbordate da un mezzo di trasporto a un
+altro o da un contenitore a un altro.
+Tuttavia, nel caso di merci collocate in contenitori destinati a essere trasportati
+mediante veicoli stradali, le autorità doganali possono autorizzare il titolare del
+regime di transito a non compilare la casella 7/7-7/8 qualora la situazione logistica al
+punto di partenza impedisca di fornire l’identità e la nazionalità del mezzo di trasporto all’atto della compilazione della dichiarazione di transito e qualora esse siano
+in grado di garantire che le informazioni relative a tali mezzi di trasporto saranno
+inserite successivamente nella casella 7/1.
+–
+
+Altri incidenti: utilizzare la casella 7/19.
+
+Casella Altri incidenti durante il trasporto (7/19)
+La casella va compilata conformemente agli obblighi esistenti in materia di transito.
+Inoltre, se le merci sono caricate su un semirimorchio e durante il trasporto viene
+cambiata solo la motrice (senza che vi siano manipolazioni o trasbordi di merci),
+vanno indicati in questa casella il numero di immatricolazione e la nazionalità della
+nuova motrice. In tal caso, il visto delle autorità doganali non è necessario.
+
+253
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Allegato A5 bis105
+
+Elenco degli articoli
+Il presente allegato si applica a decorrere dalla data di introduzione
+dell’aggiornamento del sistema NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici
+previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).»
+Modello di elenco degli articoli
+
+105
+
+254
+
+Introdotto dall’art. 1 n. 7 della Dec. n. 1/2017 del Comitato congiunto EU-EFTA del
+5 dic. 2017, in vigore per la Svizzera dal 5 dic. 2017 (RU 2018 303).
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+MRN
+
+ELENCO DEGLI ARTICOLI TRANSITO
+
+For mular i ( 1/ 4)
+
+N. ar t ic ( 1/ 6)
+
+Numer o e t ipo di colli, mar chi di spedizione ( 6/ 9- 6/ 10- 6/ 11)
+
+Numer o di r if er iment o/ UCR ( 2/ 6)
+
+Menzioni speciali ( 2/ 2)
+
+N. di ident if icazione degli at t or i supplement ar i della cat ena di appr ovvigionament o ( 3/ 37)
+
+Document i pr esent at i/ Cer t if icat i ( 2/ 3)
+
+Espor t at or e ( 3/ 1- 3/ 2)
+
+Dest inat ar io ( 3/ 9- 3/ 10)
+
+Ident it à e nazionalit à del mezzo di t r aspor t o alla par t enza ( 7/ 7- 7/ 8)
+
+Codice delle mer ci ( 6/ 14)
+
+N. id. cont ainer ( 31/ 3)
+
+Ident it à e nazionalit à del mezzo di t r aspor t o at t ivo che at t r aver sa la f r ont ier a ( 7/ 14- 7/ 15)
+
+Dichiar azione semplif icat a/ Document i pr ecedent i ( 2/ 1)
+
+Descr izione delle mer ci - cod. CUS ( 6/ 8- 6/ 13)
+
+Cod.m.p.spese t r asp.( 4/ 2) Cod. p. dest in.( 5/ 8)
+
+Massa net t a ( kg) ( 6/ 1)
+
+Tipo dic. ( 1/ 3) Massa lor da ( kg) ( 6/ 5)
+
+255
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Allegato A6 bis106
+
+Note e elementi informativi (dati) dell’elenco degli articoli
+Il presente allegato si applica a decorrere dalla data di introduzione dell’aggiornamento del sistema NCTS di cui all’allegato della decisione di esecuzione (UE)
+2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di
+lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal
+codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
+L’acronimo «BCP» (Business continuity plan – «piano di continuità operativa»)
+utilizzato in questo allegato riguarda situazioni in cui si applica la procedura di
+continuità operativa di cui all’articolo 26 dell’appendice I.
+Le caselle dell’elenco degli articoli possono essere ingrandite in senso verticale.
+Oltre alle disposizioni delle note esplicative degli allegati A1 bis e B6 bis, i dati
+devono essere stampati come segue, se del caso utilizzando codici:
+1. Casella MRN – quale definita nell’allegato A3 bis. L’MRN deve essere stampato
+sulla prima pagina e su tutti gli elenchi di articoli, fatta eccezione per i casi in cui
+questi formulari sono utilizzati nel contesto del BCP, nel qual caso non viene assegnato un MRN.
+2. Nelle varie caselle, a livello di ciascun articolo, devono essere stampati i seguenti
+dati:
+a)
+
+Casella Tipo di dichiarazione (1/3) – se la posizione di tutte le merci comprese nella dichiarazione è la stessa, questa casella non è utilizzata; in caso
+di spedizione mista viene stampata la posizione effettiva delle merci, T1, T2
+o T2F.
+
+b)
+
+Casella formulari (1/4):
+– prima suddivisione: numero d’ordine del foglio stampato,
+– seconda suddivisione: numero totale di fogli stampati
+
+c)
+
+Casella articolo (1/6) – numero d’ordine dell’articolo corrente;
+
+d)
+
+Casella Codice metodo pagamento spese di trasporto(4/2) – inserire il codice
+del metodo di pagamento delle spese di trasporto.
+
+106
+
+256
+
+Introdotto dall’art. 1 n. 7 della Dec. n. 1/2017 del Comitato congiunto EU-EFTA del
+5 dic. 2017, in vigore per la Svizzera dal 5 dic. 2017 (RU 2018 303).
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+Allegato B5 bis107
+
+Nota esplicativa sull’uso della distinta di carico
+Salvo se diversamente specificato, il presente allegato si applica a decorrere dalla
+data di introduzione dell’aggiornamento del NCTS di cui all’allegato della decisione
+di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce
+il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6).
+
+Titolo I: Generalità
+1. Definizioni
+La distinta di carico di cui all’articolo 7 dell’appendice III è un documento conforme
+alle caratteristiche descritte nel presente allegato.
+
+2. Formulario della distinta di carico
+2.1
+
+Soltanto la parte anteriore del formulario può essere utilizzata come distinta
+di carico.
+
+2.2
+
+Le distinte di carico recano:
+a) l’intestazione «Distinta di carico»;
+b) un riquadro di 70 mm per 55 mm diviso in una parte superiore di
+70 mm per 15 mm e in una parte inferiore di 70 mm per 40 mm;
+c) nell’ordine seguente, colonne la cui intestazione è redatta come segue:
+– numero d’ordine,
+– marchi, numeri, quantità e natura dei colli; descrizione delle merci,
+– paese di spedizione/esportazione,
+– massa lorda in chilogrammi,
+– spazio riservato all’amministrazione.
+Gli interessati possono adattare la larghezza delle colonne alle loro necessità.
+Tuttavia la colonna intitolata «Spazio riservato all’amministrazione» deve
+avere una larghezza minima di 30 mm. Gli interessati possono inoltre disporre liberamente spazi diversi da quelli previsti alle lettere a), b) e c).
+
+2.3
+
+107
+
+Nello spazio immediatamente sottostante l’ultima iscrizione deve essere
+tracciata una linea orizzontale e gli spazi non utilizzati devono essere barrati
+in modo da rendere impossibili ulteriori aggiunte.
+
+Introdotto dall’art. 1 n. 7 della Dec. n. 1/2017 del Comitato congiunto EU-EFTA del
+5 dic. 2017, in vigore per la Svizzera dal 5 dic. 2017 (RU 2018 303).
+
+257
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Titolo II: Informazioni da inserire nelle diverse rubriche
+1. Riquadro
+1.1
+
+Parte superiore
+Quando la distinta di carico è allegata a una dichiarazione di transito, il
+titolare del regime di transito annota nella parte superiore la sigla «T1»,
+«T2» o «T2F».
+Quando la distinta di carico è allegata a un documento T2L, l’interessato
+annota nella parte superiore la sigla «T2L» o la sigla «T2LF».
+
+1.2
+
+Parte inferiore
+In questa parte del riquadro devono figurare gli elementi indicati nel paragrafo 4 del titolo III.
+
+2. Colonne
+2.1
+
+Numero d’ordine
+Ogni articolo indicato nella distinta di carico deve essere preceduto da un
+numero d’ordine.
+
+2.2
+
+Marchi, numeri, quantità e natura dei colli; descrizione delle merci
+Quando la distinta di carico è allegata a una dichiarazione di transito, le
+informazioni richieste sono fornite conformemente agli allegati B1 e B6 bis
+dell’appendice III. Nella distinta devono figurare le informazioni che nella
+dichiarazione di transito sono riportate nelle caselle 31 (Colli e descrizione
+delle merci), 44 (Menzioni speciali/documenti presentati/certificati e autorizzazioni) e, se del caso, nelle caselle 33 (Codice delle merci) e 38 (Massa
+netta).
+Se a un documento T2L è allegata una distinta di carico, le informazioni
+richieste devono essere riportate conformemente all’allegato B2 bis dell’appendice III bis.
+
+2.3
+
+Paese di spedizione/esportazione
+Indicare il nome del paese dal quale le merci sono spedite o esportate. Non
+utilizzare questa colonna se a un documento T2L è allegata una distinta di
+carico.
+
+2.4
+
+Massa lorda (kg)
+Indicare le menzioni riportate nella casella 35 del DAU (cfr. allegati B2 bis e
+B6 bis dell’appendice III).
+
+258
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+Titolo III: Uso delle distinte di carico
+1. Una dichiarazione di transito non può contenere sia una distinta di carico che uno
+o più formulari supplementari.
+2. In caso di utilizzo di distinte di carico, le caselle 15 (paese di spedizione/esportazione), 32 (numero di articolo), 33 (Codice delle merci), 35 (massa lorda
+[kg]) e, se del caso, 44 (Menzioni speciali, documenti presentati, certificati ed autorizzazioni) del formulario della dichiarazione di transito devono essere barrate e la
+casella 31 (Colli e descrizione delle merci) non può essere utilizzata per annotare i
+marchi, i numeri, la quantità e natura dei colli o la descrizione delle merci. Nella
+casella 31 (Colli e descrizione delle merci) del formulario di dichiarazione di transito utilizzato vanno riportati un riferimento al numero d’ordine e il simbolo delle
+varie distinte di carico.
+3. La distinta di carico è presentata nello stesso numero di esemplari della dichiarazione di transito cui si riferisce.
+4. All’atto della registrazione della dichiarazione di transito, la distinta di carico è
+munita dello stesso numero di registrazione degli esemplari della dichiarazione di
+transito cui si riferisce. Questo numero deve essere apposto mediante un timbro
+recante il nome dell’ufficio doganale di partenza oppure a mano. In quest’ultimo
+caso è necessario anche il timbro ufficiale di detto ufficio.
+La firma di un funzionario dell’ufficio doganale di partenza è facoltativa.
+5. Quando a un formulario utilizzato per il regime T1 o T2 sono allegate più distinte
+di carico, queste devono recare un numero d’ordine attribuito dal titolare del regime
+di transito; il numero delle distinte di carico allegate è indicato nella casella 4 (Distinte di carico) di detto formulario.
+6. Le disposizioni di cui ai paragrafi da 1 a 5 si applicano mutatis mutandis qualora
+la distinta di carico sia allegata a un documento T2L.
+
+259
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Allegato B6 bis108
+
+Requisiti comuni in materia di dati per una dichiarazione
+di transito
+Il presente allegato si applica a decorrere dalla data di introduzione
+dell’aggiornamento del sistema NCTS di cui all’allegato della decisione di esecuzione (UE) 2016/578 della Commissione, dell’11 aprile 2016, che stabilisce il programma di lavoro relativo allo sviluppo e all’utilizzazione dei sistemi elettronici
+previsti dal codice doganale dell’Unione (GU L 99 del 15.4.2016, pag. 6), ad eccezione delle disposizioni relative ai dati connessi a un documento di trasporto elettronico come dichiarazione di transito di cui all’articolo 55, paragrafo 1, lettera h),
+dell’appendice I, che si applicano al più tardi a decorrere dal 1° maggio 2018.
+
+Titolo I: Generalità
+1. I dati che possono essere forniti per ciascun regime di transito sono indicati nella
+tabella sui requisiti in materia di dati. L’applicazione delle disposizioni specifiche
+relative a ciascun dato, come da descrizione di cui al titolo III, lascia impregiudicato
+lo stato dei dati quale definito nelle tabelle dei requisiti in materia di dati.
+2. I dati si applicano sia alle dichiarazioni di transito presentate utilizzando procedimenti informatici che alle dichiarazioni su supporto cartaceo.
+3. Esistono tre tipi di dichiarazione di transito: dichiarazioni di transito standard,
+dichiarazioni di transito con requisiti ridotti in materia di dati e documenti di trasporto elettronico come dichiarazioni di transito. Le disposizioni che si applicano a tutte
+le situazioni in cui è richiesto il dato in questione sono riportate nella rubrica «Tutti i
+tipi di dichiarazioni di transito». Se i requisiti in materia di dati si riferiscono soltanto a uno o più tipi di dichiarazione di transito, l’intestazione appropriata è «dichiarazione di transito standard», «dichiarazione di transito standard e dichiarazione di
+transito con requisiti ridotti in materia di dati» o «documento di trasporto elettronico
+come dichiarazione di transito».
+4. I simboli «A», «B» o «C» nella tabella che segue non incidono sul fatto che
+taluni dati sono raccolti soltanto quando le circostanze lo richiedono. Essi possono
+essere integrati soltanto dalle condizioni o dai chiarimenti elencati nelle note allegate
+ai requisiti in materia di dati.
+5. I formati, i codici e, se del caso, la struttura dei requisiti in materia di dati descritti nel presente allegato sono specificati nell’allegato A1 bis.
+
+108
+
+260
+
+Introdotto dall’art. 1 n. 7 della Dec. n. 1/2017 del Comitato congiunto EU-EFTA del
+5 dic. 2017, in vigore per la Svizzera dal 5 dic. 2017 (RU 2018 303).
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Titolo II: Simboli
+Simboli nelle caselle
+Simbolo Descrizione del simbolo
+A
+
+Obbligatorio: dati richiesti da tutti i paesi
+
+B
+
+A discrezione del paese: dati che i singoli paesi possono decidere se
+richiedere o no.
+
+C
+
+A discrezione dei dichiaranti: dati che i dichiaranti possono fornire ma che
+i paesi non possono esigere.
+
+X
+
+Dato richiesto a livello di articoli della dichiarazione di transito. Le informazioni inserite a livello di articoli delle merci sono valide solo per gli articoli delle merci interessate.
+
+Y
+
+Dato richiesto a livello di intestazione della dichiarazione di transito. Le
+informazioni inserite a livello di intestazione sono valide per tutti gli articoli delle merci dichiarati.
+
+Ogni combinazione dei simboli «X» e «Y» indica che il dato di cui trattasi può
+essere fornito dal dichiarante a ognuno dei livelli interessati.
+
+Titolo III
+Sezione I: Tabella dei requisiti in materia di dati
+(le note alla presente tabella sono inserite fra parentesi)
+Gruppo 1 – Informazioni del messaggio (inclusi i codici dei regimi)
+Dato N.
+
+Denominazione del dato
+
+Casella n.
+
+Dichiarazione Dichiarazione Documento di
+di transito
+di transito
+trasporto eletstandard
+con requisiti
+tronico come
+ridotti in
+dichiarazione
+materia di dati di transito
+
+1/2
+
+Tipo di dichiarazione supplementare
+
+1/2
+
+A
+Y
+
+A
+Y
+
+1/3
+
+Tipo di dichiarazione di transito
+
+1/3
+
+A
+XY
+
+1/4
+
+Moduli
+
+3
+
+A
+XY
+B
+(1)
+(2)
+Y
+
+1/5
+
+Distinte di carico
+
+4
+
+B
+(1)
+Y
+
+B
+(1)
+Y
+
+1/6
+
+Numero di articolo
+
+32
+
+A
+(2)
+X
+
+A
+(2)
+X
+
+1/8
+
+Firma/Autenticazione
+
+54
+
+A
+
+A
+
+A
+XY
+
+B
+(1)
+(2)
+Y
+
+A
+
+261
+
+0.631.242.04
+
+Dato N.
+
+1/9
+
+Denominazione del dato
+
+Numero totale di articoli
+
+Ordinamento generale delle dogane
+
+Casella n.
+
+5
+
+Dichiarazione Dichiarazione Documento di
+di transito
+di transito
+trasporto eletstandard
+con requisiti
+tronico come
+ridotti in
+dichiarazione
+materia di dati di transito
+
+Y
+
+Y
+
+B
+(1)
+Y
+
+B
+(1)
+Y
+
+Y
+
+Gruppo 2 – Riferimenti a messaggi, documenti, certificati e autorizzazioni
+Dato N.
+
+Denominazione del dato
+
+Casella n.
+
+Dichiarazione Dichiarazione Documento di
+di transito
+di transito
+trasporto eletstandard
+con requisiti
+tronico come
+ridotti in
+dichiarazione
+materia di dati di transito
+
+2/1
+
+Dichiarazione semplificata/
+Documenti precedenti
+
+40
+
+A
+XY
+
+A
+XY
+
+A
+XY
+
+2/2
+
+Menzioni speciali
+
+44
+
+A
+XY
+
+A
+XY
+
+A
+X
+
+2/3
+
+Documenti presentati, certificati
+e autorizzazioni. Riferimenti
+complementari
+
+44
+
+A
+(7)
+XY
+
+A
+(7)
+XY
+
+A
+X
+
+Gruppo 3 – parti
+Dato N.
+
+Denominazione del dato
+
+Casella n.
+
+Dichiarazione Dichiarazione Documento di
+di transito
+di transito
+trasporto eletstandard
+con requisiti
+tronico come
+ridotti in
+dichiarazione
+materia di dati di transito
+
+3/1
+
+Esportatore
+
+2
+
+B
+XY
+
+3/2
+
+N. di identificazione dell’esportatore
+
+2 (n.)
+
+B
+XY
+
+3/9
+
+Destinatario
+
+8
+
+A
+(12)
+(51)
+XY
+
+A
+(12)
+(51)
+XY
+
+A
+(12)
+(51)
+XY
+
+3/10
+
+N. di identificazione del destinata- 8 (n.)
+rio
+
+B
+XY
+
+B
+XY
+
+B
+XY
+
+3/19
+
+Rappresentante
+
+14
+
+A
+(13)
+(51)
+Y
+
+A
+(13)
+Y
+
+A
+(13)
+Y
+
+3/20
+
+N. di identificazione del rappresentante
+
+14 (n.)
+
+A
+(52)
+
+A
+(52)
+
+A
+(52)
+
+262
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Dato N.
+
+Denominazione del dato
+
+Casella n.
+
+Dichiarazione Dichiarazione Documento di
+di transito
+di transito
+trasporto eletstandard
+con requisiti
+tronico come
+ridotti in
+dichiarazione
+materia di dati di transito
+
+Y
+
+Y
+
+Y
+
+3/21
+
+Codice di qualifica del rappresentante
+
+14
+
+A
+Y
+
+A
+Y
+
+A
+Y
+
+3/22
+
+Titolare del regime di transito
+
+50
+
+A
+(13)
+(51)
+Y
+
+A
+(13)
+Y
+
+A
+(13)
+Y
+
+3/23
+
+N. di identificazione del titolare
+del regime di transito
+
+50 (n.)
+
+A
+(52)
+Y
+
+A
+(52)
+Y
+
+A
+(52)
+Y
+
+3/37
+
+N. di identificazione degli altri
+44
+attori della catena di approvvigionamento
+
+C
+XY
+
+C
+XY
+
+C
+XY
+
+Gruppo 5 – Date/Ore/Periodi/Luoghi/Paesi/Regioni
+Dato N.
+
+Denominazione del dato
+
+Casella n.
+
+Dichiarazione Dichiarazione Documento di
+di transito
+di transito
+trasporto eletstandard
+con requisiti
+tronico come
+ridotti in
+dichiarazione
+materia di dati di transito
+
+5/4
+
+Data della dichiarazione
+
+50.54
+
+B
+(1)
+Y
+
+B
+(1)
+Y
+
+5/5
+
+Luogo della dichiarazione
+
+50.54
+
+B
+(1)
+Y
+
+B
+(1)
+Y
+
+5/6
+
+Ufficio di destinazione (e paese)
+
+53
+
+A
+Y
+
+A
+Y
+
+5/7
+
+Uffici di passaggio previsti
+(e paese)
+
+51
+
+A
+Y
+
+A
+Y
+
+5/8
+
+Codice del paese di destinazione
+
+17a
+
+A
+XY
+
+A
+XY
+
+A
+XY
+
+5/21
+
+Luogo di carico
+
+27
+
+B
+Y
+
+B
+Y
+
+B
+Y
+
+5/23
+
+Ubicazione delle merci
+
+30
+
+A
+Y
+(23)
+
+A
+Y
+(23)
+
+A
+Y
+
+263
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Gruppo 6 – Identificazione delle merci
+Dato N.
+
+Denominazione del dato
+
+Casella n.
+
+Dichiarazione Dichiarazione Documento di
+di transito
+di transito
+trasporto eletstandard
+con requisiti
+tronico come
+ridotti in
+dichiarazione
+materia di dati di transito
+
+6/1
+
+Massa netta (kg)
+
+38
+
+A
+(23)
+X
+
+6/5
+
+Massa lorda (kg)
+
+35
+
+A
+XY
+
+A
+XY
+
+A
+XY
+
+6/8
+
+Descrizione delle merci
+
+31
+
+A
+X
+
+A
+X
+
+A
+X
+
+6/9
+
+Tipo di colli
+
+31
+
+A
+X
+
+A
+X
+
+A
+X
+
+6/10
+
+Numero di colli
+
+31
+
+A
+X
+
+A
+X
+
+A
+X
+
+6/11
+
+Marchi di spedizione
+
+31
+
+A
+X
+
+A
+X
+
+A
+X
+
+6/13
+
+Codice CUS
+
+31
+
+C
+X
+
+C
+X
+
+C
+X
+
+6/14
+
+Codice delle merci – Codice della nomenclatura combinata
+
+33
+
+A
+(37)
+X
+
+A
+(37)
+X
+
+A
+(37)
+X
+
+6/18
+
+Totale dei colli
+
+6
+
+A
+Y
+
+A
+Y
+
+A
+Y
+
+Gruppo 7 – Informazioni sui trasporti (modi, mezzi e apparecchiature)
+Dato N.
+
+Denominazione del dato
+
+Casella n.
+
+Dichiarazione Dichiarazione Documento di
+di transito
+di transito
+trasporto eletstandard
+con requisiti
+tronico come
+ridotti in
+dichiarazione
+materia di dati di transito
+
+7/1
+
+Trasbordo
+
+55
+
+A
+(38)
+Y
+
+A
+(38)
+Y
+
+7/2
+
+Contenitori
+
+19
+
+A
+Y
+
+A
+Y
+
+7/4
+
+Modo di trasporto fino alla frontie- 25
+ra
+
+A
+(39)
+Y
+
+A
+(39)
+Y
+
+7/5
+
+Modo di trasporto interno
+
+26
+
+B
+(40)
+Y
+
+7/7
+
+Identità del mezzo di trasporto
+
+18(1)
+
+A
+(43)
+
+264
+
+A
+(43)
+
+A
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Dato N.
+
+Denominazione del dato
+
+Casella n.
+
+Dichiarazione Dichiarazione Documento di
+di transito
+di transito
+trasporto eletstandard
+con requisiti
+tronico come
+ridotti in
+dichiarazione
+materia di dati di transito
+
+alla partenza
+
+(44)
+(45)
+XY
+
+(44)
+(45)
+XY
+
+XY
+
+7/8
+
+Nazionalità del mezzo di trasporto 18(2)
+alla partenza
+
+A
+(46)
+(44)
+(45)
+XY
+
+7/10
+
+Numero di identificazione
+del container
+
+31
+
+A
+XY
+
+A
+XY
+
+A
+XY
+
+7/14
+
+Identità del mezzo di trasporto
+attivo che attraversa la frontiera
+
+21(1)
+
+B
+(46)
+XY
+
+7/15
+
+Nazionalità del mezzo di trasporto 21(2)
+attivo che attraversa la frontiera
+
+A
+(46)
+XY
+
+7/18
+
+Numero del sigillo
+
+D
+
+A
+Y
+
+A
+Y
+
+A
+Y
+
+7/19
+
+Altri incidenti durante il trasporto
+
+56
+
+A
+(38)
+Y
+
+A
+(38)
+Y
+
+Gruppo 8 – Altri dati (dati statistici, garanzie, dati relativi alle tariffe)
+Dato N.
+
+Denominazione del dato
+
+Casella n.
+
+Dichiarazione Dichiarazione Documento di
+di transito
+di transito
+trasporto eletstandard
+con requisiti
+tronico come
+ridotti in
+dichiarazione
+materia di dati di transito
+
+8/2
+
+Tipo di garanzia
+
+52
+
+A
+Y
+
+A
+Y
+
+8/3
+
+Riferimento della garanzia
+
+52
+
+A
+Y
+
+A
+Y
+
+8/4
+
+Garanzia non valida in
+
+52
+
+A
+Y
+
+A
+Y
+
+265
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Sezione II: Note
+Numero
+della nota
+
+Descrizione della nota
+
+1.
+
+I paesi membri possono richiedere questo dato soltanto nel contesto di regimi
+basati su supporto cartaceo.
+Quando la dichiarazione su supporto cartaceo si riferisce a un solo articolo, i paesi
+possono prevedere che non venga indicato nulla in questa casella e venga apposta
+la cifra «1» nella casella n. 5.
+I paesi possono dispensare il dichiarante da tale obbligo se i sistemi di cui dispongono consentono di ricavare automaticamente e senza ambiguità tale informazione dalle altre informazioni della dichiarazione.
+Per gli Stati membri dell’Unione europea questa informazione è obbligatoria solo
+nei casi in cui per la persona interessata non è fornito il numero EORI
+nell’Unione o il numero di identificazione unico di un paese terzo riconosciuto
+dall’Unione. Nei casi in cui è fornito il numero EORI o il numero di identificazione unico di un paese terzo riconosciuto dall’Unione non è necessario fornire
+nome e indirizzo.
+Per gli Stati membri dell’Unione europea questa informazione è obbligatoria solo
+nei casi in cui non è fornito il numero EORI nell’Unione o il numero di identificazione unico di un paese terzo riconosciuto dall’Unione. Nei casi in cui è fornito
+il numero EORI nell’Unione o il numero di identificazione unico di un paese
+terzo non è necessario fornire nome e indirizzo, a meno che non sia utilizzata una
+dichiarazione in formato cartaceo.
+Deve essere compilato solamente se lo prevede la legislazione delle parti contraenti.
+Questa suddivisione è compilata:
+– se la dichiarazione di transito è compilata dalla stessa persona contemporaneamente a, o a seguito di, una dichiarazione in dogana in cui figuri il codice
+delle merci, o
+– se lo prevede la legislazione delle parti contraenti.
+Questa informazione è fornita solo per dichiarazioni su supporto cartaceo.
+I paesi possono derogare a tale requisito per i modi di trasporto diversi dalla
+ferrovia.
+Questa informazione non deve essere fornita se le formalità di esportazione sono
+espletate al punto di uscita dal territorio doganale delle parti contraenti.
+Non utilizzare in caso di spedizione mediante installazioni fisse.
+Se le merci sono trasportate con unità di trasporto multimodale, quali container,
+casse mobili e semirimorchi, le autorità doganali possono autorizzare il titolare
+del regime di transito a non fornire questa informazione se la situazione logistica
+relativa al punto di partenza non permette di fornire l’identità e la nazionalità del
+mezzo di trasporto al momento in cui le merci sono svincolate per il transito, a
+condizione che le unità di trasporto multimodale rechino numeri unici e che tali
+numeri siano indicati nel dato 7/10 Numero di identificazione del container.
+Nei seguenti casi i paesi esonerano dall’obbligo di inserire tale informazione nella
+dichiarazione di transito presentata all’ufficio doganale di partenza in relazione ai
+mezzi di trasporto sui quali le merci sono caricate direttamente:
+– quando la situazione logistica non consente di fornire tale dato e il titolare del
+regime di transito ha lo status di AEOC nell’Unione o uno status analogo in
+un paese di transito comune, e
+– quando le pertinenti informazioni possono essere rintracciate se necessario
+dalle autorità doganali mediante le scritture del titolare del regime di transito.
+Non utilizzare in caso di spedizione mediante installazioni fisse o per ferrovia.
+
+2.
+7.
+12.
+
+13.
+
+23.
+37.
+
+38.
+39.
+40.
+43.
+44.
+
+45.
+
+46.
+
+266
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+Numero
+della nota
+
+Descrizione della nota
+
+51.
+52.
+
+Per i paesi di transito comune questa informazione è obbligatoria.
+Per i paesi di transito comune questa informazione è obbligatoria. Devono essere
+forniti il numero EORI nell’Unione e il numero di identificazione dell’operatore
+in un paese di transito comune. Se il numero EORI non è stato attribuito deve
+esser fornito solo il numero di identificazione dell’operatore in un paese di
+transito comune.
+Se un destinatario è situato in un paese terzo tale dato non è necessario.
+
+Titolo IV: Note in relazione ai requisiti in materia di dati
+Sezione I: Introduzione
+Le descrizioni e le note di cui al presente titolo si applicano ai dati indicati nella
+tabella dei requisiti in materia di dati di cui al titolo III, sezione I, del presente allegato.
+
+Sezione II: Requisiti in materia di dati
+1/2. Tipo di dichiarazione supplementare
+Dichiarazione di transito e dichiarazione di transito con requisiti ridotti in materia di
+dati
+Inserire il codice pertinente
+1/3. Dichiarazione di transito
+Tutti i tipi di dichiarazioni di transito
+Inserire il codice pertinente
+1/4. Formulari
+Tutti i tipi di dichiarazioni di transito
+In caso di uso di dichiarazioni su supporto cartaceo indicare il numero del fascicolo
+in relazione al numero complessivo di fascicoli utilizzati (formulari e formulari
+complementari). Se ad esempio si presentano un formulario e due formulari complementari, numerare il formulario con le cifre 1/3, il primo formulario complementare con 2/3 e il secondo formulario complementare con 3/3.
+1/5. Distinte di carico
+Dichiarazione di transito e dichiarazione di transito con requisiti ridotti in materia di
+dati
+In caso di uso di dichiarazioni su supporto cartaceo indicare, in cifre, il numero di
+distinte di carico eventualmente allegate o il numero di elenchi descrittivi di carattere commerciale autorizzati dall’autorità competente.
+
+267
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+1/6. Numero di articolo
+Dichiarazione di transito e dichiarazione di transito con requisiti ridotti in materia di
+dati
+Numero dell’articolo in relazione al numero totale di articoli contenuti nella dichiarazione di transito, qualora vi sia più di un articolo.
+1/8. Firma/Autenticazione
+Tutti i tipi di dichiarazioni di transito
+Firma o autenticazione della dichiarazione di transito.
+In caso di dichiarazioni su supporto cartaceo, la firma originale autografa della
+persona interessata è apposta sulla copia della dichiarazione che deve essere conservata dall’ufficio doganale di partenza, seguita da nome e cognome di tale persona.
+Se la persona interessata non è una persona fisica, il firmatario deve far seguire alla
+sua firma e al nome e cognome, la qualifica.
+1/9. Numero totale di articoli
+Dichiarazione di transito e dichiarazione di transito con requisiti ridotti in materia di
+dati
+Numero totale di articoli riportati nella dichiarazione di transito in questione. Gli
+articoli sono definiti come le merci menzionate in una dichiarazione che ha in comune tutti i dati contrassegnati da «X» nella tabella dei requisiti in materia di dati
+del titolo III, sezione I, del presente allegato.
+2/1. Dichiarazione semplificata/Documenti precedenti
+Tutti i tipi di dichiarazioni di transito
+Indicare il riferimento della custodia temporanea o del precedente regime doganale o
+del corrispondente documento doganale.
+Se, in caso di dichiarazioni di transito su supporto cartaceo, è necessario indicare più
+di un riferimento, i paesi possono disporre che in questa casella sia riportato il pertinente codice e che venga accluso alla dichiarazione di transito l’elenco dei riferimenti in questione.
+2/2. Menzioni speciali
+Tutti i tipi di dichiarazioni di transito
+Inserire il codice pertinente
+2/3. Documenti presentati, certificati e autorizzazioni, riferimenti complementari
+Tutti i tipi di dichiarazioni di transito
+Identificazione o numero di riferimento di documenti, certificati e autorizzazioni
+internazionali o di parti contraenti prodotti a supporto della dichiarazione e riferimenti aggiuntivi.
+
+268
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+Utilizzando i pertinenti codici, inserire le informazioni previste delle norme specifiche applicabili e i dati di riferimento dei documenti presentati a supporto della
+dichiarazione, nonché riferimenti aggiuntivi.
+Documento di trasporto elettronico come dichiarazione di transito
+Questo dato comprende il tipo e il riferimento del documento di trasporto utilizzato
+come dichiarazione di transito.
+Inoltre esso contiene il riferimento al rispettivo numero di autorizzazione del titolare
+del regime di transito. Questa informazione deve essere fornita nei casi in cui non sia
+possibile ricavarla in modo univoco da altri dati, quali il numero EORI del titolare
+dell’autorizzazione.
+3/1. Esportatore
+Dichiarazione di transito
+Indicare il cognome e nome o la ragione sociale e l’indirizzo completo dello speditore.
+In caso di collettame, se ci si avvale di dichiarazioni di transito su supporto cartaceo,
+i paesi possono disporre che venga utilizzato il pertinente codice e che sia accluso
+alla dichiarazione l’elenco degli speditori.
+3/2. Numero di identificazione dell’esportatore
+Dichiarazione di transito
+Inserire il numero EORI dello speditore o il numero di identificazione dell’operatore
+in un paese di transito comune.
+3/9. Destinatario
+Tutti i tipi di dichiarazioni di transito
+Indicare il cognome e nome o la ragione sociale e l’indirizzo completo del destinatario.
+Dichiarazione di transito e dichiarazione di transito con requisiti ridotti in materia di
+dati
+In caso di collettame, se sono utilizzate dichiarazioni di transito su supporto cartaceo, i paesi possono disporre che il pertinente codice sia inserito in questa casella e
+che sia accluso alla dichiarazione l’elenco dei destinatari.
+3/10. Numero di identificazione del destinatario
+Tutti i tipi di dichiarazioni di transito
+Inserire il numero EORI o il numero di identificazione dell’operatore in un paese di
+transito comune.
+3/19. Rappresentante
+Tutti i tipi di dichiarazioni di transito
+
+269
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Questa informazione è richiesta soltanto se è diversa dal dato 3/17 Dichiarante o, se
+del caso, dal dato 3/22 Titolare del regime di transito.
+3/20. Numero di identificazione del rappresentante
+Tutti i tipi di dichiarazioni di transito
+Questa informazione è richiesta soltanto se è diversa dal dato 3/18 Numero di identificazione del dichiarante o, se del caso, dal dato 3/23 Numero di identificazione del
+titolare del regime di transito.
+Inserire il numero EORI della persona interessata o il numero di identificazione
+dell’operatore in un paese di transito comune.
+3/21. Codice di qualifica del rappresentante
+Tutti i tipi di dichiarazioni di transito
+Inserire il codice pertinente relativo alla qualifica del rappresentante.
+3/22. Titolare del regime di transito
+Tutti i tipi di dichiarazioni di transito
+Indicare il nome completo (persona e società) e l’indirizzo del titolare del regime di
+transito. Se del caso, indicare il nome completo (persona o società) del rappresentante autorizzato che presenta la dichiarazione di transito per conto del titolare del
+regime.
+Qualora siano utilizzate dichiarazioni di transito su supporto cartaceo, la firma
+originale autografa della persona interessata deve essere apposta sulla copia della
+dichiarazione su supporto cartaceo che deve essere conservata dall’ufficio doganale
+di partenza.
+3/23. Numero di identificazione del titolare del regime di transito
+Tutti i tipi di dichiarazioni di transito
+Inserire il numero EORI del titolare del regime di transito o il numero di identificazione dell’operatore in un paese di transito comune.
+3/37. N. di identificazione degli altri attori della catena di approvvigionamento
+Tutti i tipi di dichiarazioni di transito
+Numero di identificazione unico assegnato a un operatore economico di un paese
+terzo nell’ambito di un programma di partenariato commerciale elaborato sulla base
+del Framework of Standards to Secure and Facilitate Global Trade (Quadro di
+norme per rendere sicuro e facilitare il commercio mondiale) dell’Organizzazione
+mondiale delle dogane, riconosciuto dall’Unione e da altre parti contraenti.
+L’identificativo della parte interessata è preceduto da un codice che ne specifica il
+ruolo nella catena di approvvigionamento.
+5/4. Data della dichiarazione
+Tutti i tipi di dichiarazioni di transito
+270
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+Data in cui la dichiarazione è stata rilasciata e, se del caso, firmata o comunque
+autenticata.
+5/5. Luogo della dichiarazione
+Tutti i tipi di dichiarazioni di transito
+Luogo in cui è stata rilasciata la dichiarazione su supporto cartaceo.
+5/6. Ufficio di destinazione (e paese)
+Tutti i tipi di dichiarazioni di transito
+Indicare, mediante il codice pertinente, il numero di riferimento dell’ufficio doganale in cui ha termine l’operazione di transito.
+5/7. Uffici di passaggio previsti (e paese)
+Tutti i tipi di dichiarazioni di transito
+Indicare il codice dell’ufficio doganale competente per il punto di entrata nel territorio di una parte contraente quando le merci circolano vincolate al regime di transito
+o l’ufficio doganale competente per il punto di uscita dal territorio di una parte
+contraente quando le merci lasciano tale territorio nel corso di un’operazione di
+transito effettuata attraversando una frontiera fra tale parte contraente e un paese
+terzo.
+Indicare, mediante il codice pertinente, il numero di riferimento degli uffici doganali
+interessati.
+5/8. Codice del paese di destinazione
+Tutti i tipi di dichiarazioni di transito
+Indicare, mediante il codice pertinente, l’ultimo paese di destinazione delle merci.
+Il paese di ultima destinazione conosciuta è definito come l’ultimo paese nel quale
+devono essere consegnate le merci quale è noto al momento dello svincolo
+nell’ambito del regime doganale.
+5/21. Luogo di carico
+Tutti i tipi di dichiarazioni di transito
+Indicare mediante il codice pertinente, se richiesto, il luogo in cui le merci devono
+essere caricate sul mezzo di trasporto attivo sul quale attraverseranno la frontiera
+della parte contraente.
+5/23. Ubicazione delle merci
+Dichiarazione di transito e dichiarazione di transito con requisiti ridotti in materia di
+dati
+Indicare, mediante il codice pertinente, il luogo in cui possono essere esaminate le
+merci. Il luogo deve essere indicato con precisione sufficiente da consentire
+all’ufficio doganale di effettuare il controllo fisico delle merci.
+
+271
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+6/1. Massa netta (kg)
+Dichiarazione di transito
+Indicare la massa netta, in chilogrammi, delle merci interessate dall’articolo pertinente della dichiarazione. Per massa netta si intende la massa delle merci senza
+alcun imballaggio.
+Quando una massa netta superiore a 1 kg comporta una frazione di unità (kg), si
+procede al seguente arrotondamento:
+–
+
+da 0,001 a 0,499: arrotondamento all’unità inferiore (kg),
+
+–
+
+da 0,5 a 0,999: arrotondamento all’unità superiore (kg).
+
+Una massa netta inferiore a un kg deve essere indicata come «0,» seguito da un
+numero di decimali fino a 6, eliminando tutti gli «0» alla fine della quantità (ad
+esempio, 0,123 per un imballaggio di 123 grammi, 0,00304 per un imballaggio di
+3 grammi e 40 milligrammi o 0,000654 per un imballaggio di 654 milligrammi).
+6/5. Massa lorda (kg)
+Tutti i tipi di dichiarazioni di transito
+La massa lorda è il peso delle merci compreso l’imballaggio ma escluso il materiale
+di trasporto.
+Se la massa lorda è superiore a 1 kg e comporta una frazione di unità (kg), si procede al seguente arrotondamento:
+–
+
+da 0,001 a 0,499: arrotondamento all’unità inferiore (kg),
+
+–
+
+da 0,5 a 0,999: arrotondamento all’unità superiore (kg).
+
+Una massa lorda inferiore a un kg deve essere indicata come «0,» seguito da un
+numero di decimali fino a 6, eliminando tutti gli «0» alla fine della quantità (ad
+esempio, 0,123 per un imballaggio di 123 grammi, 0,00304 per un imballaggio di
+3 grammi e 40 milligrammi o 0,000654 per un imballaggio di 654 milligrammi).
+Indicare la massa lorda, in chilogrammi, delle merci interessate dall’articolo pertinente.
+Se la dichiarazione comprende diversi articoli che riguardano merci imballate insieme in modo tale da rendere impossibile la determinazione della massa lorda delle
+merci facenti capo a un qualsiasi articolo, è sufficiente indicare la massa lorda totale
+a livello di intestazione.
+Quando una dichiarazione di transito su supporto cartaceo riguarda vari articoli di
+merci, è sufficiente indicare la massa lorda totale nella prima casella n. 35; le altre
+caselle n. 35 non vanno compilate.
+6/8. Descrizione delle merci
+Tutti i tipi di dichiarazioni di transito
+È la descrizione commerciale usuale delle merci in linguaggio chiaro, sufficientemente preciso da consentire alle autorità doganali di identificare le merci. Se deve
+
+272
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
+essere fornito il codice SA, la descrizione deve essere sufficientemente precisa per
+consentire la classificazione delle merci.
+6/13. Codice CUS
+Tutti i tipi di dichiarazioni di transito
+Il numero CUS (Customs Union and Statistics) è l’identificativo assegnato
+nell’ambito dell’inventario doganale europeo delle sostanze chimiche (ECICS) alle
+sostanze e ai preparati chimici.
+Il dichiarante può fornire volontariamente tale codice se non esiste una misura
+TARIC per le merci di cui trattasi, ovvero se il fatto di dichiarare questo codice
+comporta oneri minori rispetto a una descrizione testuale completa del prodotto.
+6/14. Codice delle merci – Codice della nomenclatura combinata
+Tutti i tipi di dichiarazioni di transito
+In questa suddivisione è inserito il codice composto da almeno sei cifre del sistema
+armonizzato di designazione e di codificazione delle merci. Il codice delle merci può
+essere ampliato a otto cifre ad uso nazionale.
+6/18. Totale dei colli
+Tutti i tipi di dichiarazioni di transito
+Indicare in cifre il numero totale di colli di cui si compone la spedizione in causa.
+6/20. Colli
+Tutti i tipi di dichiarazioni di transito
+Informazioni relative al tipo e al numero totale di colli sulla base dell’unità di imballaggio più piccola. Il numero totale di colli si riferisce al numero di articoli singoli
+imballati in modo da non poter essere divisi senza prima aprire l’imballaggio, o
+numero di pezzi se le merci sono prive di imballaggio.
+Nel caso di merci alla rinfusa non devono essere fornite informazioni sul numero
+totale di colli.
+Tali informazioni comprendono inoltre una descrizione libera dei marchi e dei
+numeri sulle unità di trasporto o sui colli.
+7/1. Trasbordo
+Dichiarazione di transito e dichiarazione di transito con requisiti ridotti in materia di
+dati
+Le prime tre righe di questa casella devono essere compilate dal trasportatore quando, durante l’operazione di transito, le merci in questione sono trasbordate da un
+mezzo di trasporto a un altro o da un contenitore a un altro.
+7/2. Container
+Dichiarazione di transito e dichiarazione di transito con requisiti ridotti in materia di
+dati
+273
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Indicare, mediante il codice pertinente, la situazione presunta al passaggio della
+frontiera della parte contraente sulla base delle informazioni disponibili al momento
+dell’espletamento delle formalità di transito.
+7/4. Modo di trasporto fino alla frontiera
+Dichiarazione di transito e dichiarazione di transito con requisiti ridotti in materia di
+dati
+Indicare, mediante il codice pertinente, il modo di trasporto corrispondente al mezzo
+di trasporto attivo col quale si presume che le merci usciranno dal territorio doganale
+della parte contraente.
+7/5. Modo di trasporto interno
+Dichiarazione di transito
+Indicare, mediante il codice pertinente, il modo di trasporto all’arrivo.
+7/7. Identità del mezzo di trasporto alla partenza
+Tutti i tipi di dichiarazioni di transito
+Indicare l’identità del mezzo di trasporto su cui le merci sono direttamente caricate
+al momento delle formalità di transito (o quella del mezzo che muove il tutto quando
+trattasi di vari mezzi di trasporto). Se ci si avvale di una motrice e di un rimorchio
+con numeri di immatricolazione differenti, indicare il numero d’immatricolazione
+sia della motrice che del rimorchio e la nazionalità della motrice.
+A seconda del mezzo di trasporto, per quanto concerne l’identità possono essere
+utilizzate le diciture seguenti:
+Mezzo di trasporto
+
+Metodo di identificazione
+
+Trasporto per vie navigabili interne
+Trasporto aereo
+
+Nome della nave
+Numero e data del volo. In mancanza del numero
+del volo, indicare il numero di immatricolazione
+dell’aeromobile.
+Numero di immatricolazione del veicolo
+Numero del vagone
+
+Trasporto su strada
+Trasporto ferroviario
+
+7/8. Nazionalità del mezzo di trasporto alla partenza
+Dichiarazione di transito
+Indicare, mediante il codice pertinente, la nazionalità del mezzo di trasporto (o
+quella del mezzo che muove il tutto quando trattasi di vari mezzi di trasporto) su cui
+le merci sono direttamente caricate al momento delle formalità di transito. Se sono
+utilizzati una motrice e un rimorchio di nazionalità differenti, indicare la nazionalità
+della motrice.
+Se le merci sono trasportate utilizzando una motrice e un rimorchio, indicare le
+rispettive nazionalità. Se non si conosce la nazionalità della motrice, indicare la
+nazionalità del rimorchio.
+
+274
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+7/10. Numero di identificazione del container
+Tutti i tipi di dichiarazioni di transito
+Marchi (lettere e/o numeri) che identificano il container utilizzato per il trasporto.
+Per modi di trasporto diversi da quello aereo, il container è una cassa speciale per il
+trasporto di merci, rafforzata e sovrapponibile, che consente la movimentazione
+orizzontale o verticale.
+Nel trasporto aereo, il container è una cassa speciale per il trasporto di merci, rafforzata, che consente la movimentazione orizzontale o verticale.
+Ai fini del presente dato le casse mobili e i semirimorchi utilizzati per il trasporto
+stradale e ferroviario sono considerati container.
+Se del caso, per i container contemplati dalla norma ISO 6346, l’identificativo
+(prefisso) assegnato dall’Ufficio internazionale dei contenitori e del trasporto intermodale (Bureau international des containers – BIC), è fornito in aggiunta al numero
+di identificazione del container.
+Per le casse mobili e i semirimorchi si utilizza il codice ILU (Intermodal Loading
+Units) quale introdotto dalla norma europea EN 13044.
+7/14. Identità del mezzo di trasporto attivo che attraversa la frontiera
+Dichiarazione di transito
+Indicare l’identità del mezzo di trasporto attivo che attraversa la frontiera della parte
+contraente.
+In caso di trasporto combinato o quando ci si avvale di vari mezzi di trasporto, il
+mezzo di trasporto attivo è quello che muove il tutto. Ad esempio, se si tratta di
+camion su nave, il mezzo di trasporto attivo è la nave. Se si tratta di motrice e rimorchio, il mezzo di trasporto attivo è la motrice.
+A seconda del mezzo di trasporto interessato, per quanto concerne l’identità possono
+essere utilizzate le diciture seguenti:
+Mezzo di trasporto
+
+Metodo di identificazione
+
+Vie navigabili interne
+Trasporto aereo
+
+Nome della nave
+Numero e data del volo. In mancanza del numero
+del volo, indicare il numero di immatricolazione
+dell’aeromobile.
+Numero di immatricolazione del veicolo
+Numero del vagone
+
+Trasporto su strada
+Trasporto ferroviario
+
+7/15. Nazionalità del mezzo di trasporto attivo che attraversa la frontiera
+Indicare, mediante il codice pertinente, la nazionalità del mezzo di trasporto attivo
+che attraversa la frontiera della parte contraente.
+In caso di trasporto combinato o quando ci si avvale di vari mezzi di trasporto, il
+mezzo di trasporto attivo è quello che muove il tutto.
+
+275
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Ad esempio, se si tratta di camion su nave, il mezzo di trasporto attivo è la nave. Se
+si tratta di motrice e rimorchio, il mezzo di trasporto attivo è la motrice.
+7/18. Numero del sigillo
+Tutti i tipi di dichiarazioni di transito
+Questa informazione è fornita qualora uno speditore autorizzato presenti una dichiarazione per la cui autorizzazione sia previsto l’uso di sigilli di tipo speciale o il
+titolare del regime di transito sia autorizzato a utilizzare sigilli di tipo speciale.
+7/19. Altri incidenti durante il trasporto
+Dichiarazione di transito e dichiarazione di transito con requisiti ridotti in materia di
+dati
+Casella da compilare conformemente agli obblighi esistenti nell’ambito del regime
+di transito comune.
+Inoltre, se le merci sono state caricate su un semirimorchio e durante il trasporto
+viene cambiata solo la motrice (senza che vi siano manipolazioni o trasbordi di
+merci), indicare in questa casella il numero di immatricolazione della nuova motrice.
+In tal caso, il visto dell’autorità competente non è necessario.
+8/2. Tipo di garanzia
+Dichiarazione di transito e dichiarazione di transito con requisiti ridotti in materia di
+dati
+Indicare, mediante il codice pertinente, il tipo di garanzia utilizzato per l’operazione
+di transito.
+8/3. Riferimento della garanzia
+Dichiarazione di transito e dichiarazione di transito con requisiti ridotti in materia di
+dati
+Indicare il numero di riferimento della garanzia e, se del caso, il codice di accesso e
+l’ufficio doganale di garanzia.
+8/4. Garanzia non valida in
+Dichiarazione di transito e dichiarazione di transito con requisiti ridotti in materia di
+dati
+Se una garanzia non è valida per una o più parti contraenti, aggiungere dopo la
+menzione «Non valida» «per i codici relativi alla o alle parti contraenti interessate.
+
+276
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+Appendice IV109
 
 Assistenza mutuale per la riscossione dei crediti
 Scopo
@@ -11265,7 +18117,7 @@ Campo di applicazione
 Art. 3
 La presente appendice si applica a:
 
-95
+109
 
 a)
 
@@ -11281,7 +18133,7 @@ Introdotta dall’Acc. del 22 nov. 1996, approvato dall’AF il 7 dic. 1995 (RU 
 1/2006 del Comitato congiunto UE-AELS del 28 apr. 2016, in vigore per la Svizzera dal
 1° mag. 2016 (RU 2016 1951).
 
-187
+277
 
 0.631.242.04
 
@@ -11311,7 +18163,8 @@ c)
 la cui comunicazione sarebbe tale da pregiudicare la sicurezza o l’ordine
 pubblico di detto paese.
 
-4. L’autorità adita informa l’autorità richiedente dei motivi che si oppongono al soddisfacimento della domanda di informazioni.
+4. L’autorità adita informa l’autorità richiedente dei motivi che si oppongono al
+soddisfacimento della domanda di informazioni.
 5. Le informazioni ottenute in conformità del presente articolo sono impiegate unicamente per gli scopi della presente Convenzione e ad esse viene riconosciuta dal
 paese ricevente la stessa protezione di cui beneficiano le informazioni dello stesso
 genere a norma delle leggi di detto paese. Tali informazioni possono essere impiegate per altri scopi soltanto con il consenso scritto dell’autorità competente che le
@@ -11331,7 +18184,7 @@ natura e l’oggetto dell’atto o della decisione da notificare e, se del caso,
 l’indirizzo del debitore, il credito cui si riferisce l’atto o la decisione ed ogni altra
 informazione utile.
 
-188
+278
 
 Regime comune di transito. Conv.
 
@@ -11351,10 +18204,11 @@ un titolo che ne permetta l’esecuzione.
 2. A tal fine, ogni credito che sia oggetto di una domanda di recupero è considerato
 credito del paese in cui ha sede l’autorità adita, fatta salva l’applicazione dell’articolo 12.
 Art. 7
-1. La domanda di recupero di un credito che l’autorità richiedente inoltra all’autorità
-adita deve essere accompagnata da un esemplare ufficiale o da una copia certificata
-conforme del titolo che ne permette l’esecuzione, emesso nel paese in cui ha sede
-l’autorità richiedente e, se del caso, dall’originale o da una copia certificata conforme di altri documenti necessari al recupero.
+1. La domanda di recupero di un credito che l’autorità richiedente inoltra
+all’autorità adita deve essere accompagnata da un esemplare ufficiale o da una copia
+certificata conforme del titolo che ne permette l’esecuzione, emesso nel paese in cui
+ha sede l’autorità richiedente e, se del caso, dall’originale o da una copia certificata
+conforme di altri documenti necessari al recupero.
 2. L’autorità richiedente può formulare una domanda di recupero soltanto:
 a)
 
@@ -11380,7 +18234,7 @@ secondo le norme di legge in vigore nel paese in cui essa ha sede, e conferma ch
 sono soddisfatte le condizioni di cui al paragrafo 2.
 5. L’autorità richiedente invia all’autorità adita, non appena ne sia a conoscenza,
 ogni informazione utile relativa al caso che ha motivato la domanda di recupero.
-189
+279
 
 0.631.242.04
 
@@ -11416,7 +18270,7 @@ Art. 12
 titolo che ne permette l’esecuzione, emesso nel paese in cui ha sede l’autorità richiedente, egli deve adire l’organo competente del paese in cui ha sede l’autorità richiedente, in conformità delle norme vigenti in quest’ultimo. Quest’azione deve essere
 notificata dall’autorità richiedente all’autorità adita. Essa può inoltre essere notificata dall’interessato all’autorità adita.
 
-190
+280
 
 Regime comune di transito. Conv.
 
@@ -11458,7 +18312,7 @@ ad accettare il recupero di un credito se ritiene che ciò può contravvenire
 all’ordine pubblico o ad altro interesse essenziale del paese nel quale ha sede
 l’autorità;
 
-191
+281
 
 0.631.242.04
 c)
@@ -11507,7 +18361,7 @@ I paesi interessati rinunciano da una parte e dall’altra a qualsiasi rimborso 
 spese risultanti dall’assistenza reciproca che essi si prestano in applicazione della
 presente appendice.
 
-192
+282
 
 Regime comune di transito. Conv.
 
@@ -11532,7 +18386,7 @@ extragiudiziari.
 Art. 24 a 26
 (La presente appendice non contiene gli articoli 24 a 26).
 
-193
+283
 
 0.631.242.04
 
@@ -11541,15 +18395,19 @@ Ordinamento generale delle dogane
 Allegato I
 
 Disposizioni d’applicazione
-Titolo I
+Titolo I:
+
 Campo di applicazione
+
 Art. 1
 1. Il presente allegato stabilisce le modalità pratiche per l’applicazione dell’appendice IV.
 2. Il presente allegato stabilisce inoltre le modalità pratiche per la conversione e il
 trasferimento delle somme recuperate.
 
-Titolo II
+Titolo II:
+
 Richieste di informazioni
+
 Art. 2
 1. La richiesta di informazioni di cui all’articolo 4 dell’appendice IV è redatta per
 iscritto utilizzando il formulario figurante all’allegato II. Essa reca il timbro ufficiale
@@ -11574,16 +18432,16 @@ Art. 4
 L’autorità adita accusa per iscritto (ed es.: mediante posta elettronica o telefax)
 ricevuta della domanda di informazioni entro il più breve termine e, in ogni caso, nei
 sette giorni successivi alla data di ricezione della domanda medesima.
+Art. 5
+1. L’autorità adita trasmette all’autorità richiedente le informazioni richieste man
+mano che le riceve.
 
-194
+284
 
 Regime comune di transito. Conv.
 
 0.631.242.04
 
-Art. 5
-1. L’autorità adita trasmette all’autorità richiedente le informazioni richieste man
-mano che le riceve.
 2. Se non è stato possibile ottenere la totalità o parte delle informazioni richieste
 entro termini ragionevoli, tenuto conto del caso specifico, l’autorità adita ne informa
 l’autorità richiedente, specificandone le ragioni.
@@ -11606,24 +18464,26 @@ L’autorità richiedente può in qualsiasi momento ritirare la domanda di infor
 che essa ha trasmesso all’autorità adita. La decisione di ritiro è comunicata per
 iscritto (ad es.: mediante posta elettronica o telefax) all’autorità adita.
 
-Titolo III
+Titolo III:
+
 Domanda di notifica
+
 Art. 8
 La domanda di notifica di cui all’articolo 5 dell’appendice IV è redatta per iscritto in
 duplice esemplare utilizzando il formulario figurante all’allegato III. Essa reca il
 timbro ufficiale dell’autorità richiedente ed è firmata da un agente dell’autorità
 stessa debitamente autorizzato a formulare tale domanda.
 Deve essere allegato alla domanda prevista dal comma precedente, in duplice esemplare, l’atto (o la decisione) di cui è chiesta la notifica.
+Art. 9
+La domanda di notifica può riguardare ogni persona fisica o giuridica che, in conformità delle disposizioni vigenti nel paese in cui ha sede l’autorità richiedente, deve
+avere conoscenza di un atto o di una decisione che la riguarda.
 
-195
+285
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
-Art. 9
-La domanda di notifica può riguardare ogni persona fisica o giuridica che, in conformità delle disposizioni vigenti nel paese in cui ha sede l’autorità richiedente, deve
-avere conoscenza di un atto o di una decisione che la riguarda.
 Art. 10
 1. Non appena ricevuta la domanda di notifica, l’autorità adita adotta le misure
 necessarie per procedere alla notifica stessa, in conformità delle norme vigenti nello
@@ -11632,7 +18492,7 @@ Stato membro in cui essa ha sede.
 non appena quest’ultima è stata effettuata. Tale informazione si effettua inviando
 all’autorità richiedente uno degli esemplari della sua domanda debitamente completata dell’attestato che figura a tergo.
 
-Titolo IV
+Titolo IV:
 Domanda di recupero e/o di adozione di provvedimenti cautelari
 Art. 11
 1. La domanda di recupero di un credito e/o di adozione di provvedimenti cautelari
@@ -11660,17 +18520,17 @@ disposizioni in vigore nel paese in cui l’autorità richiedente ha sede.
 2. Se necessario, l’autorità richiedente indica all’autorità adita i beni appartenenti
 alle persone di cui al paragrafo 1 che, per quanto risulta all’autorità richiedente, sono
 detenuti da una terza persona.
+Art. 13
+1. L’autorità richiedente indica gli importi del credito da recuperare tanto nella
+moneta del paese in cui essa ha sede quanto nella moneta del paese in cui ha sede
+l’autorità adita.
 
-196
+286
 
 Regime comune di transito. Conv.
 
 0.631.242.04
 
-Art. 13
-1. L’autorità richiedente indica gli importi del credito da recuperare tanto nella
-moneta del paese in cui essa ha sede quanto nella moneta del paese in cui ha sede
-l’autorità adita.
 2. Il tasso di cambio da utilizzare ai fini dell’applicazione del paragrafo 1 è l’ultimo
 corso di vendita registrato sul o sui mercati di cambio più rappresentativi del paese
 in cui l’autorità richiedente ha sede il giorno in cui la domanda è stata firmata.
@@ -11703,17 +18563,16 @@ senza oggetto in seguito al pagamento del credito, all’annullamento di quest�
 o per qualsiasi altro motivo, l’autorità richiedente ne informa immediatamente per
 iscritto (ad es.: mediante posta elettronica o telefax) l’autorità adita affinché
 quest’ultima possa interrompere l’azione intrapresa.
-
-197
+2. Se l’importo del credito oggetto della domanda di recupero e/o di adozione di
+provvedimenti cautelari risulta modificato per una qualunque ragione, l’autorità
+richiedente ne informa immediatamente per iscritto (ad es.: mediante posta elettronica o telefax) l’autorità adita.
+Se la modifica consiste in una riduzione dell’importo del credito, l’autorità adita prosegue l’azione intrapresa al fine del recupero o dell’adozione di provvedimenti
+287
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
-2. Se l’importo del credito oggetto della domanda di recupero e/o di adozione di
-provvedimenti cautelari risulta modificato per una qualunque ragione, l’autorità
-richiedente ne informa immediatamente per iscritto (ad es.: mediante posta elettronica o telefax) l’autorità adita.
-Se la modifica consiste in una riduzione dell’importo del credito, l’autorità adita prosegue l’azione intrapresa al fine del recupero o dell’adozione di provvedimenti
 cautelari, ma tale azione resta limitata alla somma che rimane da riscuotere. Se, nel
 momento in cui l’autorità adita è informata della diminuzione dell’importo del credito, il recupero dell’importo iniziale è già stato effettuato da essa senza che la procedura di trasferimento di cui all’articolo 18 sia stata iniziata, l’autorità adita rimborsa
 a colui che ne ha diritto l’importo riscosso in eccesso.
@@ -11734,26 +18593,28 @@ A prescindere dalle somme eventualmente riscosse dall’autorità adita per gli 
 recuperato in proporzione al recupero dell’importo espresso nella moneta nazionale
 del paese in cui ha sede l’autorità adita, in base al tasso di cambio di cui all’articolo 13, paragrafo 2.
 
-Titolo V
+Titolo V:
+
 Disposizioni generali e finali
+
 Art. 20
 1. L’autorità richiedente può formulare una domanda di assistenza per un solo o
 diversi crediti allorché questi siano a carico di una stessa persona.
+2. Le informazioni previste negli allegati II, III e IV possono essere fornite su
+documenti stabiliti su carta bianca con dei mezzi informatici che rispettino le condizioni di forma dei formulari ripresi negli allegati.
 
-198
+288
 
 Regime comune di transito. Conv.
 
 0.631.242.04
 
-2. Le informazioni previste negli allegati II, III e IV possono essere fornite su
-documenti stabiliti su carta bianca con dei mezzi informatici che rispettino le condizioni di forma dei formulari ripresi negli allegati.
 Art. 21
 Le informazioni e gli altri dati comunicati dall’autorità adita all’autorità richiedente
 sono redatti nella lingua ufficiale o in una delle lingue ufficiali del paese in cui ha
 sede l’autorità adita.
 
-199
+289
 
 0.631.242.04
 
@@ -11817,10 +18678,10 @@ Altre autorità adite
 1
 2
 
-200
+290
 
-Persona fisica o giuridica
-Cancellare la menzione inutile
+Persona fisica o giuridica.
+Cancellare la menzione inutile.
 
 0.631.242.04
 
@@ -11861,8 +18722,9 @@ indirizzo
 
 1
 
-{ noto
-presunto1
+noto
+{ presunto
+1
 
 b) Nome e indirizzo del debitore
 principale se diverso da quello
@@ -11871,8 +18733,8 @@ c) Altre informazioni
 
 Natura e
 oggetto
-dell’atto (o
-della
+dell’atto
+(o della
 decisione) da
 notificare
 
@@ -11896,53 +18758,51 @@ crediti
 1
 2
 
-Cancellare la menzione inutile
-Persona fisica o giuridica
+Cancellare la menzione inutile.
+Persona fisica o giuridica.
 
-201
+291
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
-Allegato III dell’Appendice IV
 (verso)
 Attestato di notifica
-Il sottoscritto funzionario attesta che l’atto/la decisione96 allegato(a) alla domanda che figura a
-tergo
+Il sottoscritto funzionario attesta che l’atto/la decisione110 allegato(a) alla domanda che figura
+a tergo
 – è stato(a) notificato(a) al destinatario previsto nella domanda in data
 .
-La notifica è stata effettuata secondo le seguenti modalità97:
+La notifica è stata effettuata secondo le seguenti modalità111:
 – non è stato(a) notificato(a) al destinatario di cui alla detta domanda per i seguenti
-motivi98:
+motivi112:
 
 (Data)
 (Firma)
 
 (Timbro ufficiale)
 
-96
-97
-98
-
-202
+110
+111
 
 Cancellare la menzione inutile.
 Indicare con precisione se la notifica è stata fatta personalmente al destinatario o secondo
 un’altra procedura.
-Cancellare la menzione inutile.
+112 Cancellare la menzione inutile.
+
+292
 
 0.631.242.04
 
 Regime comune di transito. Conv.
 
 Allegato IV dell’appendice IV
-(art. 6 –13 dell’appendice IV)
+(art. 6–13 dell’appendice IV)
 Convenzione del 20 maggio 1987
 relativa a un regime comune di transito
 (Designazione dell’autorità richiedente,
-indirizzo, numero di telefono, mediante
-posta elettronica, conti bancari, ecc.)
+indirizzo, numero di telefono, mediante posta
+elettronica, conti bancari, ecc.)
 (Luogo o data d’invio della domanda)
 (N. della pratica dell’autorità richiedente)
 
@@ -11965,17 +18825,16 @@ all’articolo 7 dell’appendice IV della Convenzione; le condizioni dell’art
 – l’adozione di provvedimenti cautelari, conformemente all’articolo 13 dell’appendice IV della
 Convenzione nei confronti della persona qui sotto indicata intestataria del credito o dei crediti
 oggetto dei titolo esecutivo qui allegato; allego alla presente una domanda motivata1:
-Informazioni relative alla persona
-interessata1
-
-Informazioni relative al credito
-Natura
-esatta del
-credito
+Informazioni relative alla
+persona interessata1
 
 1
 { noto
 presunto1
+
+Informazioni relative al credito
+Natura esatta
+del credito
 
 Importo espresso nella
 moneta del paese in
@@ -11986,10 +18845,6 @@ Importo espresso nella
 moneta del paese in
 cui ha sede l’autorità
 adita
-
-Altre informazioni
-
-Importo somma capitale dovuto1
 
 Data a decorrere
 dalla quale è
@@ -12015,53 +18870,58 @@ Beni del debitore
 detenuti da una
 terza persona
 
-a)
+Totale
+
+(Firma)
 
 Nome e
 indirizzo
 
 b)
 
-Totale
-
 Dettaglio dei documenti annessi
 
-1
 2
 3
+
+Altre informazioni
+
+Importo somma capitale dovuto1
+
+a)
+
+1
 
 Tasso di
 cambio
 utilizzato
 
-(Firma)
-
 (Timbro
 ufficiale)
 
-Cancellare la menzione inutile
-Persona fisica o giuridica
+Cancellare la menzione inutile.
+Persona fisica o giuridica.
 In caso di titolo esecutivo globale, indicare l’importo dei crediti di natura differente.
 
-203
+293
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
-Campo d’applicazione il 1° febbraio 201699
+Campo d’applicazione il 1° febbraio 2016113
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Islanda a
+Islandaa
 Macedonia
-Norvegia a
+Norvegiaa
 Serbia
-Svizzera a,
+Svizzeraa
 Turchia
-Unione europea b
+Unione europeab
 
 28 ottobre
 28 maggio
@@ -12070,6 +18930,9 @@ Unione europea b
 28 ottobre
 1° dicembre
 15 giugno
+
+a
+b
 
 Entrata in vigore
 
@@ -12097,17 +18960,15 @@ Entrata in vigore
 2012
 1988
 
-a
-b
-
 Stato partecipante dell’AELS.
 Membri dell’Unione europea: Austria, Belgio, Bulgaria, Cipro, Croazia, Danimarca,
-Estonia, Finlandia, Francia, Germania, Grecia, Irlanda, Italia, Lettonia, Lituania, Lussemburgo, Malta, Paesi Bassi, Polonia, Portogallo, Regno Unito, Repubblica ceca, Romania,
-Slovacchia, Slovenia, Spagna, Svezia, Ungheria.
+Estonia, Finlandia, Francia, Germania, Grecia, Irlanda, Italia, Lettonia, Lituania,
+Lussemburgo, Malta, Paesi Bassi, Polonia, Portogallo, Regno Unito, Repubblica ceca,
+Romania, Slovacchia, Slovenia, Spagna, Svezia, Ungheria.
 
-99
+113
+
+294
 
 RU 2016 549. Una versione aggiornata del campo d’applicazione è pubblicata sul sito
 Internet del DFAE (www.dfae.admin.ch/trattati).
-
-204
