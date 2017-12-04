@@ -5,550 +5,238 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834"
 title: "Accord européen du 15 novembre 1975 sur les grandes routes de trafic international (AGR) (avec annexes)"
 short: "AGR"
 lang: "fr"
-version: "2013-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20131206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20131206-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20171205/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20171205-fr-xml-2.xml"
+format: "akn"
 ---
 
 0.725.11
+
+RO **1988** 1834; FF **1987** III 173
+
 Texte original
 
-Accord européen
-sur les grandes routes de trafic international
-(AGR)
+Accord européen<br>sur les grandes routes de trafic international<br>(AGR)
+
 Conclu à Genève le 15 novembre 1975
-Approuvé par l’Assemblée fédérale le 1er mars 19881
+
+Approuvé par l’Assemblée fédérale le 1<sup>er</sup> mars 1988[^1]
+
 Instrument de ratification déposé par la Suisse le 5 août 1988
+
 Entré en vigueur pour la Suisse le 3 novembre 1988
 
-(Etat le 6 décembre 2013)
+(Etat le 5 décembre 2017)
 
 Les Parties contractantes,
-conscientes de la nécessité de faciliter et de développer en Europe le trafic routier
-international,
-considérant que, pour assurer et développer les relations entre pays européens, il importe de prévoir un plan coordonné de construction et d’aménagement de routes
-adaptées aux exigences du trafic international futur,
+
+conscientes de la nécessité de faciliter et de développer en Europe le trafic routier international,
+
+considérant que, pour assurer et développer les relations entre pays européens, il importe de prévoir un plan coordonné de construction et d’aménagement de routes adaptées aux exigences du trafic international futur,
+
 sont convenues de ce qui suit:
 
-Définition et adoption du réseau international «E»
-Art. 1
-Les Parties contractantes adoptent le projet de réseau routier dénommé ci-après «Réseau international ‹E›» et décrit à l’annexe I2 au présent Accord, à titre de plan coordonné de construction et d’aménagement de routes d’intérêt international qu’elles se
-proposent d’entreprendre dans le cadre de leurs programmes nationaux.
-Art. 2
-Le réseau international «E» est constitué d’un système quadrillé de routes repères
-d’orientation générale nord-sud et ouest-est; il comprend également des routes intermédiaires situées entre les routes repères et des routes d’embranchement, de rocade ou de liaison.
-RO 1988 1834; FF 1987 III 173
-1
-RO 1988 1833
-2
-Les annexes ainsi que les am. des annexes ne sont pas publiés au RO. Les textes en
-français et en anglais des annexes ainsi que des am. des annexes peuvent être consultés à
-l’adresse du site Internet de la Commission économique pour l’Europe des Nations Unies:
-www.unece.org/trans/main/sc1/sc1rep.html, ou obtenus à l’Office fédéral des routes,
-3003 Berne. Il n’existe pas de traduction allemande et italienne (voir RO 1992 811,
-1996 881, 2004 3983, 2008 3969, 2010 3591, 2014 3607).
+# Définition et adoption du réseau international «E»
 
-1
+###### Art. 1
 
-0.725.11
+Les Parties contractantes adoptent le projet de réseau routier dénommé ci‑après «Réseau international ‹E›» et décrit à l’annexe I<sup>[^2]</sup> au présent Accord, à titre de plan coordonné de construction et d’aménagement de routes d’intérêt international qu’elles se proposent d’entreprendre dans le cadre de leurs programmes nationaux.
 
-Routes et autres voies de transport et de communication
+###### Art. 2
 
-Construction et aménagement des routes du réseau international «E»
-Art. 3
-Les routes du réseau international «E» auquel se réfère l’article premier du présent
-Accord doivent être rendues conformes aux dispositions de l’annexe II au présent
-Accord.
+Le réseau international «E» est constitué d’un système quadrillé de routes repères d’orientation générale nord‑sud et ouest‑est; il comprend également des routes intermédiaires situées entre les routes repères et des routes d’embranchement, de rocade ou de liaison.
 
-Signalisation des routes du réseau international «E»
-Art. 4
-1. Les routes du réseau international «E» seront identifiées et signalées au moyen du
-signal décrit à l’annexe III au présent Accord.
-2. Tous les signaux utilisés pour désigner les routes E, qui ne sont pas conformes
-aux dispositions du présent Accord et ses annexes, seront enlevés dans les trois ans
-qui suivront la date à laquelle le présent Accord entrera en vigueur pour l’Etat concerné, en application de l’article 6.
-3. De nouveaux signaux conformes à celui qui est décrit dans l’annexe III au présent
-Accord seront mis en place sur toutes les routes du réseau international «E» dans les
-quatre ans qui suivront la date à laquelle le présent Accord entrera en vigueur pour
-l’Etat concerné, en application de l’article 6.
-4. Les dispositions du présent article ne sont pas sujettes aux limitations pouvant
-résulter des programmes nationaux mentionnés à l’article premier du présent Accord.
+# Construction et aménagement des routes du réseau international «E»
 
-Procédure pour la signature du présent Accord et pour devenir partie
-Art. 5
-1. Le présent Accord sera ouvert jusqu’au 31 décembre 1976 à la signature des Etats
-qui sont soit membres de la Commission économique pour l’Europe des Nations
-Unies, soit admis à la Commission à titre consultatif conformément au paragraphe 8
-du Mandat de cette Commission.
-2. Ces Etats pourront devenir parties au présent Accord par
-a)
+###### Art. 3
 
-signature sans réserve de ratification, acceptation ou approbation;
+Les routes du réseau international «E» auquel se réfère l’article premier du présent Accord doivent être rendues conformes aux dispositions de l’annexe II au présent Accord.
 
-b)
+# Signalisation des routes du réseau international «E»
 
-signature sous réserve de ratification, acceptation ou approbation, suivie de
-ratification, acceptation ou approbation; ou
+###### Art. 4
 
-c)
+<sup>1.</sup> Les routes du réseau international «E» seront identifiées et signalées au moyen du signal décrit à l’annexe III au présent Accord.
 
-adhésion.
+<sup>2.</sup> Tous les signaux utilisés pour désigner les routes E, qui ne sont pas conformes aux dispositions du présent Accord et ses annexes, seront enlevés dans les trois ans qui suivront la date à laquelle le présent Accord entrera en vigueur pour l’Etat concerné, en application de l’article 6.
 
-3. La ratification, l’acceptation, l’approbation ou l’adhésion s’effectueront par le
-dépôt d’un instrument en bonne et due forme auprès du Secrétaire général de
-l’Organisation des Nations Unies.
-2
+<sup>3.</sup> De nouveaux signaux conformes à celui qui est décrit dans l’annexe III au présent Accord seront mis en place sur toutes les routes du réseau international «E» dans les quatre ans qui suivront la date à laquelle le présent Accord entrera en vigueur pour l’Etat concerné, en application de l’article 6.
 
-Grandes routes de trafic international. Ac. européen
+<sup>4.</sup> Les dispositions du présent article ne sont pas sujettes aux limitations pouvant résulter des programmes nationaux mentionnés à l’article premier du présent Accord.
 
-0.725.11
+# Procédure pour la signature du présent Accord et pour devenir partie
 
-Entrée en vigueur du présent Accord
-Art. 6
-1. Le présent Accord entrera en vigueur 90 jours après la date à laquelle les gouvernements de huit Etats auront soit signé l’Accord sans réserve de ratification, acceptation ou approbation, soit déposé un instrument de ratification, acceptation, approbation ou adhésion, à condition qu’une ou plusieurs routes du réseau international
-«E» relient de façon ininterrompue les territoires d’au moins quatre des Etats ayant
-ainsi signé ou ayant déposé un tel instrument. Si cette condition n’est pas remplie,
-l’Accord entrera en vigueur 90 jours après la date soit de la signature sans réserve de
-ratification, acceptation ou approbation, soit du dépôt de l’instrument de ratification,
-d’acceptation, d’approbation ou d’adhésion qui permettra de satisfaire à ladite condition.
-2. Pour chaque Etat qui déposera son instrument de ratification, d’acceptation,
-d’approbation ou d’adhésion après la date à partir de laquelle court le délai de
-90 jours spécifié au paragraphe 1 du présent article, l’Accord entrera en vigueur
-90 jours après la date dudit dépôt.
-3. A son entrée en vigueur, le présent Accord abrogera et remplacera, dans les relations entre les Parties contractantes, la Déclaration sur la construction de grandes
-routes de trafic international, signée à Genève le 16 septembre 1950.
+###### Art. 5
 
-Procédure d’amendement du texte principal du présent Accord
-Art. 7
-1. Le texte principal du présent Accord pourra être amendé par l’une des procédures
-définies dans le présent article.
-2. a)
+<sup>1.</sup> Le présent Accord sera ouvert jusqu’au 31 décembre 1976 à la signature des Etats qui sont soit membres de la Commission économique pour l’Europe des Nations Unies, soit admis à la Commission à titre consultatif conformément au paragraphe 8 du Mandat de cette Commission.
 
-Sur la demande d’une Partie contractante, tout amendement proposé par
-cette Partie au texte principal du présent Accord sera examiné par le Groupe
-de travail des transports routiers de la Commission économique pour
-l’Europe (CEE).
+<sup>2.</sup> Ces Etats pourront devenir parties au présent Accord par
 
-b)
+- a) signature sans réserve de ratification, acceptation ou approbation;
+- b) signature sous réserve de ratification, acceptation ou approbation, suivie de ratification, acceptation ou approbation; ou
+- c) adhésion.
 
-S’il est adopté par une majorité des deux tiers des membres présents et votants, et si cette majorité comprend une majorité des deux tiers des Parties
-contractantes présentes et votantes, l’amendement sera communiqué pour
-acceptation à toutes les Parties contractantes par le Secrétaire général.
+<sup>3.</sup> La ratification, l’acceptation, l’approbation ou l’adhésion s’effectueront par le dépôt d’un instrument en bonne et due forme auprès du Secrétaire général de l’Organisation des Nations Unies.
 
-c)
+# Entrée en vigueur du présent Accord
 
-Si l’amendement est accepté par les deux tiers des Parties contractantes, le
-Secrétaire général le notifiera à toutes les Parties contractantes et
-l’amendement entrera en vigueur douze mois après la date de cette notification. L’amendement entrera en vigueur pour toutes les Parties contractantes à
-l’exception de celles qui, avant son entrée en vigueur, auront déclaré ne pas
-l’accepter.
+###### Art. 6
 
-3
+<sup>1.</sup> Le présent Accord entrera en vigueur 90 jours après la date à laquelle les gouvernements de huit Etats auront soit signé l’Accord sans réserve de ratification, acceptation ou approbation, soit déposé un instrument de ratification, acceptation, approbation ou adhésion, à condition qu’une ou plusieurs routes du réseau international «E» relient de façon ininterrompue les territoires d’au moins quatre des Etats ayant ainsi signé ou ayant déposé un tel instrument. Si cette condition n’est pas remplie, l’Accord entrera en vigueur 90 jours après la date soit de la signature sans réserve de ratification, acceptation ou approbation, soit du dépôt de l’instrument de ratification, d’acceptation, d’approbation ou d’adhésion qui permettra de satisfaire à ladite condition.
 
-0.725.11
+<sup>2.</sup> Pour chaque Etat qui déposera son instrument de ratification, d’acceptation, d’approbation ou d’adhésion après la date à partir de laquelle court le délai de 90 jours spécifié au paragraphe 1 du présent article, l’Accord entrera en vigueur 90 jours après la date dudit dépôt.
 
-Routes et autres voies de transport et de communication
+<sup>3.</sup> A son entrée en vigueur, le présent Accord abrogera et remplacera, dans les relations entre les Parties contractantes, la Déclaration sur la construction de grandes routes de trafic international, signée à Genève le 16 septembre 1950.
 
-3. Sur la demande d’un tiers au moins des Parties contractantes, une conférence, à
-laquelle seront invités les Etats visés à l’article 5, sera convoquée par le Secrétaire
-général. La procédure indiquée aux alinéas a) et b) du paragraphe 2 du présent article sera appliquée à l’égard de tout amendement soumis à l’examen d’une telle
-conférence.
+# Procédure d’amendement du texte principal du présent Accord
 
-Procédure d’amendement de l’annexe I au présent Accord
-Art. 8
-1. L’annexe I au présent Accord pourra être amendée par la procédure définie dans
-le présent article.
-2. Sur la demande d’une Partie contractante, tout amendement proposé par cette
-Partie à l’annexe I au présent Accord sera examiné par le Groupe de travail des
-transports routiers de la Commission économique pour l’Europe (CEE).
-3. S’il est adopté par la majorité des membres présents et votants, et si cette majorité
-comprend la majorité des Parties contractantes présentes et votantes, l’amendement
-sera communiqué par le Secrétaire général aux administrations compétentes des
-Parties contractantes directement intéressées. Sont considérées comme Parties contractantes directement intéressées:
-a)
+###### Art. 7
 
-dans le cas de l’insertion d’une nouvelle route internationale A, ou de la modification d’une route internationale A existante, toute Partie contractante
-dont le territoire est emprunté par la route en question;
+<sup>1.</sup> Le texte principal du présent Accord pourra être amendé par l’une des procédures définies dans le présent article.
 
-b)
+- 2. a) Sur la demande d’une Partie contractante, tout amendement proposé par cette Partie au texte principal du présent Accord sera examiné par le Groupe de travail des transports routiers de la Commission économique pour l’Europe (CEE).
+- b) S’il est adopté par une majorité des deux tiers des membres présents et votants, et si cette majorité comprend une majorité des deux tiers des Parties contractantes présentes et votantes, l’amendement sera communiqué pour acceptation à toutes les Parties contractantes par le Secrétaire général.
+- c) Si l’amendement est accepté par les deux tiers des Parties contractantes, le Secrétaire général le notifiera à toutes les Parties contractantes et l’amendement entrera en vigueur douze mois après la date de cette notification. L’amendement entrera en vigueur pour toutes les Parties contractantes à l’exception de celles qui, avant son entrée en vigueur, auront déclaré ne pas l’accepter.
 
-dans le cas de l’insertion d’une nouvelle route internationale B, ou de la modification d’une route internationale B existante, toute Partie contractante
-limitrophe du pays demandeur et dont le territoire est emprunté par la (ou
-les) route(s) internationale(s) A à laquelle (auxquelles) la route internationale
-B, nouvelle ou à modifier, est reliée. Seront également considérées comme
-limitrophes au sens du présent paragraphe deux Parties contractantes sur le
-territoire desquelles se trouvent les points terminaux d’une liaison maritime
-prévue par le tracé de la (ou des) route(s) internationale (s) A spécifiée(s)
-ci-dessus.
+<sup>3.</sup> Sur la demande d’un tiers au moins des Parties contractantes, une conférence, à laquelle seront invités les Etats visés à l’article 5, sera convoquée par le Secrétaire général. La procédure indiquée aux alinéas a) et b) du paragraphe 2 du présent article sera appliquée à l’égard de tout amendement soumis à l’examen d’une telle conférence.
 
-4. Toute proposition d’amendement qui aura été communiquée conformément aux
-dispositions du paragraphe 3 du présent article sera acceptée si, dans le délai de six
-mois suivant la date de cette communication, aucune des administrations compétentes des Parties contractantes directement intéressées ne notifie au Secrétaire général
-son objection à l’amendement. Si l’administration d’une Partie contractante déclare
-que son droit national l’oblige à subordonner son accord à l’obtention d’une autorisation spéciale ou à l’approbation d’un organe législatif, le consentement de cette
-administration à la modification de l’annexe I au présent Accord ne sera considéré
-comme donné, et la proposition d’amendement ne sera acceptée qu’au moment où
-ladite administration aura notifié au Secrétaire général que l’autorisation ou
-l’approbation requises ont été obtenues. Si cette notification n’est pas faite dans le
-délai de dix-huit mois suivant la date à laquelle la proposition d’amendement a été
+# Procédure d’amendement de l’annexe I au présent Accord
 
-4
+###### Art. 8
 
-Grandes routes de trafic international. Ac. européen
+<sup>1.</sup> L’annexe I au présent Accord pourra être amendée par la procédure définie dans le présent article.
 
-0.725.11
+<sup>2.</sup> Sur la demande d’une Partie contractante, tout amendement proposé par cette Partie à l’annexe I au présent Accord sera examiné par le Groupe de travail des transports routiers de la Commission économique pour l’Europe (CEE).
 
-communiquée à ladite administration, ou si, dans le délai de six mois spécifié ci-dessus, l’administration compétente d’une Partie contractante directement intéressée
-formule une objection contre l’amendement proposé, cet amendement ne sera pas
-accepté.
-5. Tout amendement accepté sera communiqué par le Secrétaire général à toutes les
-Parties contractantes et entrera en vigueur pour toutes les Parties contractantes trois
-mois après la date de cette communication.
+<sup>3.</sup>
 
-Procédure d’amendement des annexes II et III au présent Accord
-Art. 9
-1. Les annexes II et III au présent Accord pourront être amendées par la procédure
-définie dans le présent article.
-2. Sur la demande d’une Partie contractante, tout amendement proposé par cette
-Partie aux annexes II et III au présent Accord sera examiné par le Groupe de travail
-des transports routiers de la Commission économique pour l’Europe (CEE).
-3. S’il est adopté par la majorité des membres présents et votants et si cette majorité
-comprend la majorité des Parties contractantes présentes et votantes, cet amendement sera communiqué pour acceptation aux administrations compétentes de toutes
-les Parties contractantes par le Secrétaire général.
-4. Cet amendement sera accepté si, dans le délai de six mois suivant la date de cette
-communication, moins d’un tiers des administrations compétentes des Parties contractantes notifient au Secrétaire général leur objection à l’amendement.
-5. Tout amendement accepté sera communiqué par le Secrétaire général à toutes les
-Parties contractantes et entrera en vigueur trois mois après la date de cette communication pour toutes les Parties contractantes à l’exception de celles qui, dans le délai
-de six mois mentionné à l’art. 9.4, auront déclaré qu’elles n’acceptent pas tout ou
-partie de cet amendement.3
+S’il est adopté par la majorité des membres présents et votants, et si cette majorité comprend la majorité des Parties contractantes présentes et votantes, l’amendement sera communiqué par le Secrétaire général aux administrations compétentes des Parties contractantes directement intéressées. Sont considérées comme Parties contractantes directement intéressées:
 
-Notification de l’adresse de l’administration à laquelle
-doivent être communiquées les propositions d’amendement
-aux annexes au présent Accord
-Art. 10
-Chaque Etat, au moment où il signera, ratifiera, acceptera ou approuvera le présent
-Accord ou y adhérera, notifiera au Secrétaire général le nom et l’adresse de son administration à laquelle doivent être communiquées, conformément aux dispositions
-des articles 8 et 9 du présent Accord, les propositions d’amendement aux annexes à
-cet Accord.
-3
+- a) dans le cas de l’insertion d’une nouvelle route internationale A, ou de la modification d’une route internationale A existante, toute Partie contractante dont le territoire est emprunté par la route en question;
+- b) dans le cas de l’insertion d’une nouvelle route internationale B, ou de la modification d’une route internationale B existante, toute Partie contractante limitrophe du pays demandeur et dont le territoire est emprunté par la (ou les) route(s) internationale(s) A à laquelle (auxquelles) la route internationale B, nouvelle ou à modifier, est reliée. Seront également considérées comme limitrophes au sens du présent paragraphe deux Parties contractantes sur le territoire desquelles se trouvent les points terminaux d’une liaison maritime prévue par le tracé de la (ou des) route(s) internationale (s) A spécifiée(s) ci‑dessus.
 
-Nouvelle teneur selon l’Am. entré en vigueur le 15 janv. 2008 (RO 2008 3969).
+<sup>4.</sup> Toute proposition d’amendement qui aura été communiquée conformément aux dispositions du paragraphe 3 du présent article sera acceptée si, dans le délai de six mois suivant la date de cette communication, aucune des administrations compétentes des Parties contractantes directement intéressées ne notifie au Secrétaire général son objection à l’amendement. Si l’administration d’une Partie contractante déclare que son droit national l’oblige à subordonner son accord à l’obtention d’une autorisation spéciale ou à l’approbation d’un organe législatif, le consentement de cette administration à la modification de l’annexe I au présent Accord ne sera considéré comme donné, et la proposition d’amendement ne sera acceptée qu’au moment où ladite administration aura notifié au Secrétaire général que l’autorisation ou l’approbation requises ont été obtenues. Si cette notification n’est pas faite dans le délai de dix‑huit mois suivant la date à laquelle la proposition d’amendement a été communiquée à ladite administration, ou si, dans le délai de six mois spécifié ci-dessus, l’administration compétente d’une Partie contractante directement intéressée formule une objection contre l’amendement proposé, cet amendement ne sera pas accepté.
 
-5
+<sup>5.</sup> Tout amendement accepté sera communiqué par le Secrétaire général à toutes les Parties contractantes et entrera en vigueur pour toutes les Parties contractantes trois mois après la date de cette communication.
 
-0.725.11
+# Procédure d’amendement des annexes II et III au présent Accord
 
-Routes et autres voies de transport et de communication
+###### Art. 9
 
-Dénonciation de l’Accord et cessation de sa validité
-Art. 11
-Toute Partie contractante pourra dénoncer le présent Accord par notification écrite
-adressée au Secrétaire général. La dénonciation prendra effet un an après la date à
-laquelle le Secrétaire général en aura reçu notification.
-Art. 12
-Le présent Accord cessera d’être en vigueur si le nombre des Parties contractantes
-est inférieur à huit pendant une période quelconque de douze mois consécutifs.
+<sup>1.</sup> Les annexes II et III au présent Accord pourront être amendées par la procédure définie dans le présent article.
 
-Règlement de différends
-Art. 13
-1. Tout différend entre deux ou plusieurs Parties contractantes touchant l’interprétation ou l’application du présent Accord, que les Parties en litige n’auraient pas
-pu régler par vole de négociation ou d’autre manière, sera soumis à l’arbitrage si
-l’une quelconque des Parties contractantes en litige le demande et sera, en conséquence, renvoyé à un ou plusieurs arbitres choisis d’un commun accord par les Parties en litige. Si, dans les trois mois à dater de la demande d’arbitrage, les Parties en
-litige n’arrivent pas à s’entendre sur le choix d’un arbitre ou des arbitres, l’une quelconque de ces Parties pourra demander au Secrétaire général de l’Organisation des
-Nations Unies de désigner un arbitre unique devant lequel le différend sera renvoyé
-pour décision.
-2. La sentence de l’arbitre ou des arbitres désignés conformément au paragraphe 1
-du présent article sera obligatoire pour les Parties contractantes en litige.
+<sup>2.</sup> Sur la demande d’une Partie contractante, tout amendement proposé par cette Partie aux annexes II et III au présent Accord sera examiné par le Groupe de travail des transports routiers de la Commission économique pour l’Europe (CEE).
 
-Limites à l’application du présent Accord
-Art. 14
-Aucune disposition du présent Accord ne sera interprétée comme interdisant à une
-Partie contractante de prendre les mesures compatibles avec les dispositions de la
-Charte des Nations Unies4 et limitées aux exigences de la situation qu’elle estime
-nécessaires pour sa sécurité extérieure ou intérieure.
+<sup>3.</sup> S’il est adopté par la majorité des membres présents et votants et si cette majorité comprend la majorité des Parties contractantes présentes et votantes, cet amendement sera communiqué pour acceptation aux administrations compétentes de toutes les Parties contractantes par le Secrétaire général.
 
-4
+<sup>4.</sup> Cet amendement sera accepté si, dans le délai de six mois suivant la date de cette communication, moins d’un tiers des administrations compétentes des Parties contractantes notifient au Secrétaire général leur objection à l’amendement.
 
-6
+<sup>5.</sup> Tout amendement accepté sera communiqué par le Secrétaire général à toutes les Parties contractantes et entrera en vigueur trois mois après la date de cette communication pour toutes les Parties contractantes à l’exception de celles qui, dans le délai de six mois mentionné à l’art. 9.4, auront déclaré qu’elles n’acceptent pas tout ou partie de cet amendement.[^3]
 
-RS 0.120
+# Notification de l’adresse de l’administration à laquelle doivent être communiquées les propositions d’amendement aux annexes au présent Accord
 
-Grandes routes de trafic international. Ac. européen
+###### Art. 10
 
-0.725.11
+Chaque Etat, au moment où il signera, ratifiera, acceptera ou approuvera le présent Accord ou y adhérera, notifiera au Secrétaire général le nom et l’adresse de son administration à laquelle doivent être communiquées, conformément aux dispositions des articles 8 et 9 du présent Accord, les propositions d’amendement aux annexes à cet Accord.
 
-Déclaration relative à l’article 13 du présent Accord
-Art. 15
-Tout Etat pourra, au moment où il signera le présent Accord ou déposera son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer qu’il ne
-se considère pas lié par l’article 13 du présent Accord. Les autres Parties contractantes ne seront pas liées par l’article 13 vis-à-vis de l’une quelconque des Parties
-contractantes qui aura fait une telle déclaration.
+# Dénonciation de l’Accord et cessation de sa validité
 
-Notification aux Parties contractantes
-Art. 16
-Outre les déclarations, notifications et communications prévues aux articles 7, 8, 9 et
-15 du présent Accord, le Secrétaire général notifiera aux Parties contractantes et aux
-autres Etats visés à l’article 5:
-a)
+###### Art. 11
 
-les signatures, ratifications, acceptations, approbations et adhésions au titre
-de l’article 5,
+Toute Partie contractante pourra dénoncer le présent Accord par notification écrite adressée au Secrétaire général. La dénonciation prendra effet un an après la date à laquelle le Secrétaire général en aura reçu notification.
 
-b)
+###### Art. 12
 
-les dates d’entrée en vigueur du présent Accord en vertu de l’article 6;
+Le présent Accord cessera d’être en vigueur si le nombre des Parties contractantes est inférieur à huit pendant une période quelconque de douze mois consécutifs.
 
-c)
+# Règlement de différends
 
-la date d’entrée en vigueur des amendements au présent Accord conformément au paragraphe 2 c) de l’article 7, aux paragraphes 4 et 5 de l’article 8 et
-à l’article 9;
+###### Art. 13
 
-d)
+<sup>1.</sup> Tout différend entre deux ou plusieurs Parties contractantes touchant l’interprétation ou l’application du présent Accord, que les Parties en litige n’auraient pas pu régler par vole de négociation ou d’autre manière, sera soumis à l’arbitrage si l’une quelconque des Parties contractantes en litige le demande et sera, en conséquence, renvoyé à un ou plusieurs arbitres choisis d’un commun accord par les Parties en litige. Si, dans les trois mois à dater de la demande d’arbitrage, les Parties en litige n’arrivent pas à s’entendre sur le choix d’un arbitre ou des arbitres, l’une quelconque de ces Parties pourra demander au Secrétaire général de l’Organisation des Nations Unies de désigner un arbitre unique devant lequel le différend sera renvoyé pour décision.
 
-les dénonciations au titre de l’article 11,
+<sup>2.</sup> La sentence de l’arbitre ou des arbitres désignés conformément au paragraphe 1 du présent article sera obligatoire pour les Parties contractantes en litige.
 
-e)
+# Limites à l’application du présent Accord
 
-l’abrogation du présent Accord au titre de l’article 12.
+###### Art. 14
 
-Dépôt du texte du présent Accord auprès du Secrétaire général
-Art. 17
-Après le 31 décembre 1976, l’original du présent Accord sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en transmettra des copies
-certifiées conformes à tous les Etats visés à l’article 5 du présent Accord.
-En foi de quoi, les soussignés, à ce dûment autorisés, ont signé le présent Accord.
-Fait à Genève, le quinze novembre mil neuf cent soixante-quinze en un seul exemplaire, en langues anglaise, française et russe, les trois textes faisant également foi.
+Aucune disposition du présent Accord ne sera interprétée comme interdisant à une Partie contractante de prendre les mesures compatibles avec les dispositions de la Charte des Nations Unies[^4] et limitées aux exigences de la situation qu’elle estime nécessaires pour sa sécurité extérieure ou intérieure.
+
+# Déclaration relative à l’article 13 du présent Accord
+
+###### Art. 15
+
+Tout Etat pourra, au moment où il signera le présent Accord ou déposera son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer qu’il ne se considère pas lié par l’article 13 du présent Accord. Les autres Parties contractantes ne seront pas liées par l’article 13 vis‑à‑vis de l’une quelconque des Parties contractantes qui aura fait une telle déclaration.
+
+# Notification aux Parties contractantes
+
+###### Art. 16
+
+Outre les déclarations, notifications et communications prévues aux articles 7, 8, 9 et 15 du présent Accord, le Secrétaire général notifiera aux Parties contractantes et aux autres Etats visés à l’article 5:
+
+- a) les signatures, ratifications, acceptations, approbations et adhésions au titre de l’article 5,
+- b) les dates d’entrée en vigueur du présent Accord en vertu de l’article 6;
+- c) la date d’entrée en vigueur des amendements au présent Accord conformément au paragraphe 2 c) de l’article 7, aux paragraphes 4 et 5 de l’article 8 et à l’article 9;
+- d) les dénonciations au titre de l’article 11,
+- e) l’abrogation du présent Accord au titre de l’article 12.
+
+# Dépôt du texte du présent Accord auprès du Secrétaire général
+
+###### Art. 17
+
+Après le 31 décembre 1976, l’original du présent Accord sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en transmettra des copies certifiées conformes à tous les Etats visés à l’article 5 du présent Accord.
+
+*En foi de quoi,* les soussignés, à ce dûment autorisés, ont signé le présent Accord.
+
+Fait à Genève, le quinze novembre mil neuf cent soixante‑quinze en un seul exemplaire, en langues anglaise, française et russe, les trois textes faisant également foi.
+
 (Suivent les signatures)
 
-7
+Champ d’application le 27 mai 2009
 
-0.725.11
+| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+|---|---|---|---|---|
+| Albanie | 2 août | 2006 A | 1<sup>er</sup> octobre | 2006 |
+| Allemagne | 3 août | 1978 | 15 mars | 1983 |
+| Arménie | 9 juin | 2006 A | 7 septembre | 2006 |
+| Azerbaïdjan | 16 août | 1996 A | 14 novembre | 1996 |
+| Bélarus<sup>*</sup> | 17 décembre | 1982 A | 17 mars | 1983 |
+| Belgique | 15 avril | 1985 A | 14 juillet | 1985 |
+| Bosnie et Herzégovine | 1<sup>er</sup> septembre | 1993 S | 6 mars | 1992 |
+| Bulgarie | 17 novembre | 1977 | 15 mars | 1983 |
+| [tab]Croatie | 2 février | 1994 S | 8 octobre | 1991 |
+| Danemark | 2 novembre | 1987 A | 31 janvier | 1988 |
+| Finlande | 19 novembre | 1991 A | 17 février | 1992 |
+| France | 15 décembre | 1982 A | 15 mars | 1983 |
+| Géorgie | 30 août | 1995 A | 28 novembre | 1995 |
+| Grèce | 11 octobre | 1988 A | 9 janvier | 1989 |
+| Hongrie<sup>*</sup> | 1<sup>er</sup> septembre | 1978 A | 15 mars | 1983 |
+| Italie | 2 juillet | 1981 A | 15 mars | 1983 |
+| Kazakhstan | 17 juillet | 1995 A | 15 octobre | 1995 |
+| [tab]Lettonie | 12 juin | 1997 A | 10 septembre | 1997 |
+| Lituanie | 27 août | 1993 A | 25 novembre | 1993 |
+| Luxembourg | 20 novembre | 1981 | 15 mars | 1983 |
+| [tab]Macédoine | 20 décembre | 1999 S | 17 novembre | 1991 |
+| Moldova | 25 mai | 2006 A | 23 août | 2006 |
+| Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
+| Norvège | 14 septembre | 1992 A | 13 décembre | 1992 |
+| Pays-Bas<sup>*</sup> | 12 décembre | 1979 A | 15 mars | 1983 |
+| Pologne | 9 novembre | 1984 | 7 février | 1985 |
+| Portugal | 8 janvier | 1991 A | 8 avril | 1991 |
+| République tchèque<sup>*</sup> | 2 juin | 1993 S | 1<sup>er</sup> janvier | 1993 |
+| Roumanie<sup>*</sup> | 2 juillet | 1985 A | 30 septembre | 1985 |
+| Russie | 14 décembre | 1982 A | 15 mars | 1983 |
+| Serbie | 12 mars | 2001 S | 27 avril | 1992 |
+| Slovaquie<sup>*</sup> | 28 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
+| Slovénie | 6 juillet | 1992 S | 25 juin | 1991 |
+| Suède | 27 octobre | 1992 A | 25 janvier | 1993 |
+| Suisse | 5 août | 1988 | 3 novembre | 1988 |
+| Turquie | 16 octobre | 1992 A | 14 janvier | 1993 |
+| Ukraine<sup>*</sup> | 29 décembre | 1982 A | 29 mars | 1983 |
+| <sup>*</sup> Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l'adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit internationalpublic (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
-Routes et autres voies de transport et de communication
-
-Champ d’application le 27 mai 20095
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Entrée en vigueur
-
-Albanie
-Allemagne
-Arménie
-Azerbaïdjan
-Bélarus*
-Belgique
-Bosnie et Herzégovine
-Bulgarie
-Croatie
-Danemark
-Finlande
-France
-Géorgie
-Grèce
-Hongrie*
-Italie
-Kazakhstan
-Lettonie
-Lituanie
-Luxembourg
-Macédoine
-Moldova
-Monténégro
-Norvège
-Pays-Bas*
-Pologne
-Portugal
-République tchèque*
-Roumanie*
-Russie
-Serbie
-Slovaquie*
-Slovénie
-Suède
-Suisse
-Turquie
-Ukraine*
-
-2 août
-2006 A
-3 août
-1978
-9 juin
-2006 A
-16 août
-1996 A
-17 décembre 1982 A
-15 avril
-1985 A
-1er septembre 1993 S
-17 novembre 1977
-2 février
-1994 S
-2 novembre 1987 A
-19 novembre 1991 A
-15 décembre 1982 A
-30 août
-1995 A
-11 octobre
-1988 A
-1er septembre 1978 A
-2 juillet
-1981 A
-17 juillet
-1995 A
-12 juin
-1997 A
-27 août
-1993 A
-20 novembre 1981
-20 décembre 1999 S
-25 mai
-2006 A
-23 octobre
-2006 S
-14 septembre 1992 A
-12 décembre 1979 A
-9 novembre 1984
-8 janvier
-1991 A
-2 juin
-1993 S
-2 juillet
-1985 A
-14 décembre 1982 A
-12 mars
-2001 S
-28 mai
-1993 S
-6 juillet
-1992 S
-27 octobre
-1992 A
-5 août
-1988
-16 octobre
-1992 A
-29 décembre 1982 A
-
-1er octobre
-15 mars
-7 septembre
-14 novembre
-17 mars
-14 juillet
-6 mars
-15 mars
-8 octobre
-31 janvier
-17 février
-15 mars
-28 novembre
-9 janvier
-15 mars
-15 mars
-15 octobre
-10 septembre
-25 novembre
-15 mars
-17 novembre
-23 août
-3 juin
-13 décembre
-15 mars
-7 février
-8 avril
-1er janvier
-30 septembre
-15 mars
-27 avril
-1er janvier
-25 juin
-25 janvier
-3 novembre
-14 janvier
-29 mars
-
-*
-
-5
-
-8
-
-2006
-1983
-2006
-1996
-1983
-1985
-1992
-1983
-1991
-1988
-1992
-1983
-1995
-1989
-1983
-1983
-1995
-1997
-1993
-1983
-1991
-2006
-2006
-1992
-1983
-1985
-1991
-1993
-1985
-1983
-1992
-1993
-1991
-1993
-1988
-1993
-1983
-
-Réserves et déclarations, voir ci-après.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
-
-Grandes routes de trafic international. Ac. européen
-
-0.725.11
-
-Réserves et déclarations
-Bélarus
-Le Bélarus ne se considère pas comme lié par l’article 13 de l’accord.
-
-Hongrie
-Même réserve que le Bélarus.
-
-Pays-Bas
-L’accord est applicable au Royaume en Europe.
-
-République tchèque
-Même réserve que le Bélarus.
-
-Roumanie
-Même réserve que le Bélarus.
-
-Slovaquie
-Même réserve que le Bélarus.
-
-Ukraine
-Même réserve que le Bélarus.
-
-9
-
-0.725.11
-
-10
-
-Routes et autres voies de transport et de communication
+[^1]: RO 1988 1833
+[^2]: Les annexes ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la Commission économique pour l’Europe des Nations Unies: www.unece.org/trans/main/sc1/sc1rep.html, ou obtenus à l’Office fédéral des routes, 3003 Berne (RO 1992 811, 1996 881, 2004 3983, 2008 3969, 2010 3591, 2014 3607, 2018 543).
+[^3]: Nouvelle teneur selon l’Am. entré en vigueur le 15 janv. 2008 (RO 2008 3969).
+[^4]: RS 0.120
