@@ -4,14 +4,14 @@ sr: "0.747.363.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/454"
 title: "Convenzione internazionale del 18 maggio 2007 di Nairobi del 2007 sulla rimozione dei relitti (con all.)"
 lang: "it"
-version: "2017-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20170315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20170315-it-pdf-a.pdf"
+version: "2017-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20171206/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20171206-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.747.363.5
 
-Traduzione1
+Traduzione
 
 Convenzione internazionale di Nairobi del 2007
 sulla rimozione dei relitti
@@ -19,7 +19,7 @@ Conclusa a Nairobi il 18 maggio 2007
 Strumento di adesione depositato dalla Svizzera il 16 maggio 2016
 Entrata in vigore per la Svizzera il 16 agosto 2016
 
-(Stato 15 marzo 2017)
+(Stato 6 dicembre 2017)
 
 Gli Stati Parti contraenti della presente Convenzione,
 consapevoli del fatto che i relitti, se non rimossi, possono rappresentare un pericolo
@@ -32,7 +32,7 @@ riconoscendo i vantaggi che si possono ottenere attraverso l’uniformità dei r
 giuridici che disciplinano la responsabilità e gli obblighi per la rimozione dei relitti
 pericolosi;
 tenendo presente l’importanza della Convenzione delle Nazioni Unite sul diritto del
-mare, firmata a Montego Bay il 10 dicembre 19822, e del diritto consuetudinario
+mare, firmata a Montego Bay il 10 dicembre 19821, e del diritto consuetudinario
 internazionale del mare, e la conseguente necessità di attuare la presente Convenzione
 in conformità con tali disposizioni,
 hanno convenuto quanto segue:
@@ -53,8 +53,6 @@ a cuscino d’aria, i sommergibili, i natanti e le piattaforme galleggianti, tra
 
 RU 2016 2777
 1
-Dal testo originale francese.
-2
 RS 0.747.305.15
 
 1
@@ -198,9 +196,9 @@ Art. 4
 Esclusioni
 
 1. La presente Convenzione non si applica alle misure adottate ai sensi della Convenzione internazionale del 1969 sull’intervento in alto mare in caso di sinistri che
-causino o possano causare inquinamento da idrocarburi3, come modificata, o ai sensi
+causino o possano causare inquinamento da idrocarburi2, come modificata, o ai sensi
 del Protocollo del 1973 sull’intervento in alto mare in caso di inquinamento da
-sostanze diverse dagli idrocarburi4, come modificato.
+sostanze diverse dagli idrocarburi3, come modificato.
 2. La presente Convenzione non si applica alle navi da guerra o ad altra nave di
 proprietà di uno Stato o gestita da uno Stato e impiegata, al momento, solo per scopi
 governativi e non commerciali, a meno che tale Stato non decida altrimenti.
@@ -223,8 +221,8 @@ Fatto salvo il diritto nazionale dello Stato interessato, il proprietario regist
 persona, per la rimozione, per conto del proprietario, del relitto che si è determinato costituire un pericolo. Prima dell’inizio della rimozione, lo Stato
 interessato può fissare le condizioni per tale rimozione solo nella misura ne-
 
+2
 3
-4
 
 4
 
@@ -464,7 +462,7 @@ c)
 Governo o altra autorità responsabile della manutenzione dei segnali luminosi o di altri ausili alla navigazione nell’esercizio di tale funzione.
 
 2. Nessuna disposizione della presente Convenzione pregiudica il diritto del proprietario registrato di limitare la propria responsabilità sotto qualsiasi regime nazionale o internazionale applicabile, come la Convenzione del 1976 sulla limitazione
-della responsabilità in materia di rivendicazioni marittime5, come modificata.
+della responsabilità in materia di rivendicazioni marittime4, come modificata.
 3. Contro il proprietario registrato non può essere formulata alcuna rivendicazione
 per le spese di cui al paragrafo 1 in modo non conforme alle disposizioni della
 presente Convenzione. Questo non pregiudica i diritti e gli obblighi di uno Stato
@@ -482,15 +480,15 @@ Eccezioni alla responsabilità
 per i costi di cui all’articolo 10 paragrafo 1 se, e nella misura in cui, la responsabilità
 per tali costi fosse in contrasto con:
 
+4
 5
-6
 
 8
 
 a)
 
 la Convenzione internazionale del 1969 sulla responsabilità civile per i danni
-derivanti da inquinamento da idrocarburi6, come modificata;
+derivanti da inquinamento da idrocarburi5, come modificata;
 
 b)
 
@@ -513,7 +511,7 @@ d)
 0.747.363.5
 
 la Convenzione internazionale del 2001 sulla responsabilità civile per i danni
-derivanti dall’inquinamento determinato dal carburante delle navi7, come
+derivanti dall’inquinamento determinato dal carburante delle navi6, come
 modificata;
 
 a condizione che la convenzione pertinente sia applicabile e in vigore.
@@ -530,7 +528,7 @@ un’assicurazione o altra garanzia finanziaria, come la fideiussione di un isti
 bancario o similare, per coprire la sua responsabilità ai sensi della presente Convenzione per un importo pari ai limiti di responsabilità previsti dall’applicabile regime
 nazionale o internazionale, ma in ogni caso non superiore a un importo calcolato in
 conformità con l’articolo 6 1) b) della Convenzione del 1976 sulla limitazione della
-responsabilità in materia di rivendicazioni marittime8, come modificata.
+responsabilità in materia di rivendicazioni marittime7, come modificata.
 2. Dopo aver stabilito che sono stati rispettati i requisiti del paragrafo 1, a ogni nave
 con stazza lorda pari o superiore a 300 tonnellate deve essere rilasciato dall’autorità
 competente dello Stato di immatricolazione della nave un certificato attestante che è
@@ -540,8 +538,8 @@ uno Stato Parte contraente esso può essere rilasciato o convalidato dalla compe
 autorità di qualsiasi Stato Parte contraente. Questo certificato di assicurazione obbligatoria deve essere conforme al modello allegato alla presente Convenzione e deve
 contenere i seguenti dettagli:
 
+6
 7
-8
 
 a)
 
@@ -821,9 +819,9 @@ Stati che l’hanno firmata o che vi hanno aderito.
 
 3. Non appena la presente Convenzione entra in vigore, una copia certificata conforme del testo è trasmessa dal Segretario generale al Segretario generale
 dell’Organizzazione delle Nazioni Unite per la registrazione e la pubblicazione in
-conformità all’articolo 102 dello Statuto delle Nazioni Unite9.
+conformità all’articolo 102 dello Statuto delle Nazioni Unite8.
 
-9
+8
 
 14
 
@@ -926,7 +924,7 @@ indicata la sede di attività presso la quale è stata stipulata l’assicurazio
 
 Navigazione
 
-Campo d’applicazione il 15 marzo 201710
+Campo d’applicazione il 6 dicembre 20179
 Stati partecipanti
 
 Ratifica
@@ -940,6 +938,8 @@ Bulgaria*
 Cina* a
 Cipro*
 Congo (Kinshasa)
+Corea del Nord
+Croazia
 Danimarca*
 Finlandia*
 Francia*
@@ -959,23 +959,28 @@ Niue*
 Paesi Bassi* b
 Palau
 Panama*
+Portogallo
 Regno Unito*
 Cayman, Isole
 Gibilterra
 Isola di Man
 Romania
 Saint Kitts e Nevis
+Singapore
 Sudafrica
+Svezia*
 Svizzera
 
 27 aprile
 9 gennaio
 5 giugno
-9 gennaio
+17 gennaio
 8 febbraio
 11 novembre
 22 luglio
 19 maggio
+8 maggio
+11 luglio
 14 aprile
 27 ottobre
 4 febbraio
@@ -995,16 +1000,19 @@ Svizzera
 19 gennaio
 29 settembre
 18 agosto
+19 ottobre
 30 novembre
 7 febbraio
 16 aprile
 14 aprile
 20 settembre
 31 marzo
+8 giugno
 4 settembre
+3 novembre
 16 maggio
 
-10
+9
 
 18
 
@@ -1018,6 +1026,8 @@ Entrata in vigore
 2016 A
 2015 A
 2014 A
+2017 A
+2017 A
 2014
 2016 A
 2016
@@ -1037,23 +1047,28 @@ Entrata in vigore
 2016
 2011 A
 2015 A
+2017 A
 2012 A
 2017
 2015
 2015
 2016 A
 2016 A
+2017 A
 2015 A
+2017 A
 2016 A
 
 27 luglio
 14 aprile
 5 settembre
-9 aprile
+17 aprile
 14 aprile
 11 febbraio
 22 ottobre
 14 aprile
+8 agosto
+11 ottobre
 14 aprile
 27 gennaio
 4 maggio
@@ -1073,18 +1088,21 @@ Entrata in vigore
 19 aprile
 14 maggio
 18 novembre
+19 gennaio
 14 aprile
 7 luglio
 16 aprile
 14 aprile
 20 dicembre
 30 giugno
+8 settembre
 4 dicembre
+3 febbraio
 16 agosto
 
-RU 2016 2777 e 2017 2287.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE: (www.dfae.admin.ch/trattati).
+RU 2016 2777, 2017 2287 e 2018 29.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 2015
 2015
@@ -1094,6 +1112,8 @@ DFAE: (www.dfae.admin.ch/trattati).
 2017
 2015
 2015
+2017
+2017
 2015
 2017
 2016
@@ -1113,13 +1133,16 @@ DFAE: (www.dfae.admin.ch/trattati).
 2016
 2015
 2015
+2018
 2015
 2017
 2015
 2015
 2016
 2016
+2017
 2015
+2018
 2016
 
 Rimozione dei relitti. Conv. internazionale di Nairobi del 2007
@@ -1150,9 +1173,8 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 Le riserve e dichiarazione non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in inglese, può essere consultato sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org oppure ottenuto presso
-la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
+Il testo, in inglese, può essere consultato sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org oppure ottenuto presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Non si applica alle Regioni amministrative speciali (SAR) di Hong Kong e Macao.
 b Non si applica alla Parte europea dei Paesi Bassi.
 
