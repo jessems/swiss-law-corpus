@@ -4,8 +4,8 @@ sr: "0.747.363.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/454"
 title: "Convention internationale du 18 mai 2007 de Nairobi sur l'enlèvement des épaves, 2007 (avec annexe)"
 lang: "fr"
-version: "2017-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20170315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20170315-fr-pdf-a.pdf"
+version: "2017-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20171206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20171206-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclue à Nairobi le 18 mai 2007
 Instrument d’adhésion déposé par la Suisse le 16 mai 2016
 Entrée en vigueur pour la Suisse le 16 août 2016
 
-(Etat le 15 mars 2017)
+(Etat le 6 décembre 2017)
 
 Les Etats parties à la présente Convention,
 conscients du fait que les épaves, si elles ne sont pas enlevées, risquent de présenter
@@ -936,7 +936,7 @@ convient d’indiquer le lieu de l’établissement auprès duquel l’assurance
 
 Navigation
 
-Champ d’application le 15 mars 20179
+Champ d’application le 6 décembre 20179
 Etats parties
 
 Ratification
@@ -952,6 +952,8 @@ Bulgarie*
 Chine* a
 Chypre*
 Congo (Kinshasa)
+Corée (Nord)
+Croatie
 Danemark*
 Finlande*
 France*
@@ -970,12 +972,14 @@ Nioué*
 Palaos
 Panama*
 Pays-Bas* b
+Portugal
 Roumanie
 Royaume-Uni*
 Gibraltar
 Ile de Man
 Iles Cayman
 Saint-Kitts-et-Nevis
+Singapour
 Suisse
 
 4 septembre
@@ -983,11 +987,13 @@ Suisse
 20 juin
 9 janvier
 5 juin
-9 janvier
+17 janvier
 8 février
 11 novembre
 22 juillet
 19 mai
+8 mai
+11 juillet
 14 avril
 27 octobre
 4 février
@@ -1006,12 +1012,14 @@ Suisse
 29 septembre
 18 août
 19 janvier
+19 octobre
 20 septembre
 30 novembre
 16 avril
 14 avril
 7 février
 31 mars
+8 juin
 16 mai
 
 9
@@ -1025,11 +1033,13 @@ Entrée en vigueur
 2013
 2015 A
 2015 A
-2017
+2017 A
 2012 A
 2016 A
 2015 A
 2014 A
+2017 A
+2017 A
 2014
 2016 A
 2016
@@ -1048,12 +1058,14 @@ Entrée en vigueur
 2011 A
 2015 A
 2016
+2017 A
 2016 A
 2012 A
 2015
 2015
 2017
 2016 A
+2017 A
 2016 A
 
 4 décembre
@@ -1061,11 +1073,13 @@ Entrée en vigueur
 14 avril
 14 avril
 5 septembre
-9 avril
+17 avril
 14 avril
 11 février
 22 octobre
 14 avril
+8 août
+11 octobre
 14 avril
 27 janvier
 4 mai
@@ -1084,12 +1098,14 @@ Entrée en vigueur
 14 mai
 18 novembre
 19 avril
+19 janvier
 20 décembre
 14 avril
 16 avril
 14 avril
 7 juillet
 30 juin
+8 septembre
 16 août
 
 2015
@@ -1102,6 +1118,8 @@ Entrée en vigueur
 2017
 2015
 2015
+2017
+2017
 2015
 2017
 2016
@@ -1120,15 +1138,17 @@ Entrée en vigueur
 2015
 2015
 2016
+2018
 2016
 2015
 2015
 2015
 2017
 2016
+2017
 2016
 
-RO 2016 2777, 2017 2287.
+RO 2016 2777, 2017 2287, 2018 29.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1141,20 +1161,25 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Suède*
 Tonga
 Tuvalu
 
+3 novembre
 20 mars
 17 février
 
 Entrée en vigueur
 
+2017 A
 2015 A
 2015 A
 
+3 février
 20 juin
 17 mai
 
+2018
 2015
 2015
 

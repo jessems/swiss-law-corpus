@@ -4,14 +4,14 @@ sr: "0.747.363.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/454"
 title: "Internationales Übereinkommen vom 18. Mai 2007 von Nairobi von 2007 über die Beseitigung von Wracks (mit Anhang)"
 lang: "de"
-version: "2017-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20170315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20170315-de-pdf-a.pdf"
+version: "2017-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20171206/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20171206-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.747.363.5
 
-Übersetzung1
+Übersetzung
 
 Internationales Übereinkommen von Nairobi von 2007
 über die Beseitigung von Wracks
@@ -19,7 +19,7 @@ Abgeschlossen in Nairobi am 18. Mai 2007
 Beitrittsurkunde von der Schweiz hinterlegt am 16. Mai 2016
 In Kraft getreten für die Schweiz am 16. August 2016
 
-(Stand am 15. März 2017)
+(Stand am 6. Dezember 2017)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in dem Bewusstsein, dass Wracks, die nicht beseitigt werden, eine Gefahr für die
@@ -31,7 +31,7 @@ in Anbetracht dessen, dass sich viele Wracks im Hoheitsgebiet von Staaten einsch
 in Anerkennung der Vorteile, die sich durch die Einheitlichkeit der Rechtsordnungen
 bei der Zuständigkeit und Haftung für die Beseitigung von gefährlichen Wracks
 erzielen lassen,
-eingedenk der Bedeutung des in Montego Bay am 10. Dezember 19822 beschlossenen Seerechtsübereinkommens der Vereinten Nationen und des völkerrechtlichen
+eingedenk der Bedeutung des in Montego Bay am 10. Dezember 19821 beschlossenen Seerechtsübereinkommens der Vereinten Nationen und des völkerrechtlichen
 Seegewohnheitsrechts sowie der sich daraus ergebenden Notwendigkeit, dieses
 Übereinkommen im Einklang mit diesen Bestimmungen durchzuführen,
 sind wie folgt übereingekommen:
@@ -46,11 +46,9 @@ Bedeutung:
 mit dem Völkerrecht festgelegtes, jenseits des Küstenmeers dieses Staates gelegenes
 und an dieses angrenzendes Gebiet, das sich nicht weiter als 200 Seemeilen von den
 Basislinien erstreckt, von denen aus die Breite seines Küstenmeers gemessen wird.
-
+2. «Schiff» bedeutet ein seegängiges Wasserfahrzeug jeder Art und umfasst Tragflächenboote, Luftkissenfahrzeuge, Unterwassergerät, schwimmendes Gerät und
 AS 2016 2777
 1
-Übersetzung des französischen Originaltextes.
-2
 SR 0.747.305.15
 
 1
@@ -59,7 +57,6 @@ SR 0.747.305.15
 
 Schifffahrt
 
-2. «Schiff» bedeutet ein seegängiges Wasserfahrzeug jeder Art und umfasst Tragflächenboote, Luftkissenfahrzeuge, Unterwassergerät, schwimmendes Gerät und
 schwimmende Plattformen, ausgenommen diese Plattformen befinden sich zur
 Erforschung, Ausbeutung oder Gewinnung mineralischer Ressourcen des Meeresbodens vor Ort im Einsatz.
 3. «Seeunfall» bedeutet einen Schiffszusammenstoss, das Stranden oder einen
@@ -119,13 +116,14 @@ Einrichtungen vor der Küste und unter Wasser.
 «beseitigt» sind entsprechend auszulegen.
 8. «Eingetragener Eigentümer» bedeutet die Person oder Personen, in deren Namen
 das Schiff in das Schiffsregister eingetragen ist, oder, wenn keine Eintragung vorliegt, die Person oder Personen, denen das Schiff zum Zeitpunkt des Seeunfalls
+gehört. Jedoch bedeutet «eingetragener Eigentümer» in Fällen, in denen das Schiff
+
 2
 
 Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
 
 0.747.363.5
 
-gehört. Jedoch bedeutet «eingetragener Eigentümer» in Fällen, in denen das Schiff
 einem Staat gehört und von einer Gesellschaft betrieben wird, die in dem betreffenden Staat als Ausrüster des Schiffes eingetragen ist, diese Gesellschaft.
 9. «Betreiber des Schiffes» bedeutet den Eigentümer des Schiffes oder eine sonstige
 Organisation oder Person, wie zum Beispiel den Geschäftsführer oder den Bareboat
@@ -166,13 +164,13 @@ Geltungsbereich
 Wracks im Übereinkommensgebiet Anwendung.
 2. Ein Vertragsstaat kann vorbehaltlich des Artikels 4 Absatz 4 die Anwendung
 dieses Übereinkommens auf Wracks erstrecken, die sich in seinem Hoheitsgebiet
+einschliesslich des Küstenmeers befinden. In diesem Fall notifiziert er dies dem
 3
 
 0.747.363.5
 
 Schifffahrt
 
-einschliesslich des Küstenmeers befinden. In diesem Fall notifiziert er dies dem
 Generalsekretär zu dem Zeitpunkt, zu dem er seine Zustimmung ausdrückt, durch
 dieses Übereinkommen gebunden zu sein, oder zu jedem späteren Zeitpunkt. Hat ein
 Vertragsstaat notifiziert, dieses Übereinkommen auf in seinem Hoheitsgebiet einschliesslich des Küstenmeers befindliche Wracks anzuwenden, so lässt dies die
@@ -195,19 +193,23 @@ Ausschlüsse
 
 1. Dieses Übereinkommen findet keine Anwendung auf Massnahmen, die aufgrund
 des Internationalen Übereinkommens von 1969 über Massnahmen auf Hoher See bei
-Ölverschmutzungsunfällen3 in der jeweils geltenden Fassung oder des Protokolls
+Ölverschmutzungsunfällen2 in der jeweils geltenden Fassung oder des Protokolls
 von 1973 über Massnahmen auf Hoher See bei Fällen von Verschmutzung durch
-andere Stoffe als Öl4 in der jeweils geltenden Fassung ergriffen werden.
+andere Stoffe als Öl3 in der jeweils geltenden Fassung ergriffen werden.
 2. Dieses Übereinkommen findet keine Anwendung auf Kriegsschiffe oder sonstige
 Schiffe, die einem Staat gehören oder von ihm eingesetzt sind und die zum gegebenen Zeitpunkt im Staatsdienst ausschliesslich für andere als Handelszwecke genutzt
 werden, sofern dieser Staat nicht etwas anderes beschliesst.
 3. Beschliesst ein Vertragsstaat, dieses Übereinkommen auf seine Kriegsschiffe
 oder sonstige in Absatz 2 bezeichnete Schiffe anzuwenden, so hat er dies dem Generalsekretär unter Angabe der Bedingungen einer solchen Anwendung zu notifizieren.
+4. a)
 
+2
 3
-4
 
 4
+
+Hat ein Vertragsstaat eine Notifikation nach Artikel 3 Absatz 2 vorgenommen, so finden die folgenden Bestimmungen dieses Übereinkommens in
+seinem Hoheitsgebiet einschliesslich des Küstenmeers keine Anwendung:
 
 SR 0.814.289
 SR 0.814.289.1
@@ -216,14 +218,9 @@ Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
 
 0.747.363.5
 
-4. a)
-
-Hat ein Vertragsstaat eine Notifikation nach Artikel 3 Absatz 2 vorgenommen, so finden die folgenden Bestimmungen dieses Übereinkommens in
-seinem Hoheitsgebiet einschliesslich des Küstenmeers keine Anwendung:
 i) Artikel 2 Absatz 4;
 ii) Artikel 9 Absätze 1, 5, 7, 8, 9 und 10; und
 iii) Artikel 15.
-
 b)
 
 Artikel 9 Absatz 4 hat, soweit er auf das Hoheitsgebiet einschliesslich des
@@ -280,12 +277,6 @@ a)
 
 Typ, Grösse und Bauart des Wracks;
 
-5
-
-0.747.363.5
-
-Schifffahrt
-
 b)
 
 Wassertiefe in diesem Bereich;
@@ -294,7 +285,12 @@ c)
 
 Tidenhub und Strömungen in diesem Bereich;
 
+5
+
+0.747.363.5
 d)
+
+Schifffahrt
 
 besonders empfindliche Meeresgebiete, die nach den von der Organisation
 angenommenen Richtlinien bestimmt und gegebenenfalls festgelegt wurden,
@@ -363,16 +359,15 @@ Markierung von Wracks
 1. Stellt der betroffene Staat fest, dass von einem Wrack eine Gefahr ausgeht, so
 muss dieser Staat sicherstellen, dass alle angemessenen Schritte ergriffen werden,
 um das Wrack zu markieren.
-
+2. Bei der Markierung des Wracks sind alle praktisch möglichen Schritte zu ergreifen, um sicherzustellen, dass die Markierungen dem international anerkannten
+Schifffahrtszeichensystem entsprechen, das in dem Gebiet, in dem sich das Wrack
+befindet, verwendet wird.
 6
 
 Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
 
 0.747.363.5
 
-2. Bei der Markierung des Wracks sind alle praktisch möglichen Schritte zu ergreifen, um sicherzustellen, dass die Markierungen dem international anerkannten
-Schifffahrtszeichensystem entsprechen, das in dem Gebiet, in dem sich das Wrack
-befindet, verwendet wird.
 3. Der betroffene Staat gibt die Einzelheiten der Markierung des Wracks mit allen
 geeigneten Mitteln, einschliesslich der entsprechenden nautischen Veröffentlichungen, bekannt.
 Art. 9
@@ -416,14 +411,15 @@ b)
 unterrichtet den eingetragenen Eigentümer schriftlich von der von ihm gesetzten Frist und weist ihn darauf hin, dass er für den Fall, dass der eingetragene Eigentümer das Wrack nicht innerhalb dieser Frist beseitigt, das Wrack
 auf Kosten des eingetragenen Eigentümers beseitigen kann; und
 
+c)
+
+unterrichtet den eingetragenen Eigentümer schriftlich davon, dass er umgehend einzugreifen beabsichtigt, wenn die Gefahr ein besonders schwerwiegendes Ausmass annimmt.
+
 7
 
 0.747.363.5
-c)
 
 Schifffahrt
-
-unterrichtet den eingetragenen Eigentümer schriftlich davon, dass er umgehend einzugreifen beabsichtigt, wenn die Gefahr ein besonders schwerwiegendes Ausmass annimmt.
 
 7. Beseitigt der eingetragene Eigentümer das Wrack nicht innerhalb der nach Absatz 6 Buchstabe a gesetzten Frist oder ist es unmöglich, mit ihm Kontakt aufzunehmen, so kann der betroffene Staat das Wrack unter Berücksichtigung von Gesichtspunkten der Sicherheit und des Schutzes der Meeresumwelt mit den
 geeignetsten und schnellsten verfügbaren Mitteln beseitigen.
@@ -466,9 +462,12 @@ Lichtern oder sonstigen Navigationshilfen verantwortlichen Stelle in Wahrnehmung
 2. Dieses Übereinkommen berührt nicht das Recht des eingetragenen Eigentümers,
 die Haftung nach einem anwendbaren nationalen oder internationalen Regelwerk,
 wie etwa dem Übereinkommen von 1976 über die Beschränkung der Haftung für
-Seeforderungen5 in der jeweils geltenden Fassung, zu beschränken.
-
-5
+Seeforderungen4 in der jeweils geltenden Fassung, zu beschränken.
+3. Die in Absatz 1 genannten Kostenforderungen können gegen den eingetragenen
+Eigentümer nur nach diesem Übereinkommen geltend gemacht werden. Dies gilt
+unbeschadet der Rechte und Verpflichtungen eines Vertragsstaats, der nach Artikel 3
+Absatz 2 eine Notifikation in Bezug auf in seinem Hoheitsgebiet einschliesslich
+4
 
 8
 
@@ -478,10 +477,6 @@ Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
 
 0.747.363.5
 
-3. Die in Absatz 1 genannten Kostenforderungen können gegen den eingetragenen
-Eigentümer nur nach diesem Übereinkommen geltend gemacht werden. Dies gilt
-unbeschadet der Rechte und Verpflichtungen eines Vertragsstaats, der nach Artikel 3
-Absatz 2 eine Notifikation in Bezug auf in seinem Hoheitsgebiet einschliesslich
 seines Küstenmeers befindliche Wracks vorgenommen hat, die sich nicht auf die
 Lokalisierung, Markierung und Beseitigung nach diesem Übereinkommen bezieht.
 4. Dieser Artikel beeinträchtigt nicht ein Rückgriffsrecht gegen Dritte.
@@ -494,7 +489,7 @@ Artikel 10 Absatz 1 genannten Kosten, sofern und soweit die Haftung für solche
 Kosten im Widerspruch steht zu:
 a)
 
-dem Internationalen Übereinkommen von 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden6 in der jeweils geltenden Fassung;
+dem Internationalen Übereinkommen von 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden5 in der jeweils geltenden Fassung;
 
 b)
 
@@ -510,7 +505,7 @@ Schäden in der jeweils geltenden Fassung oder innerstaatlichen Rechtsvorschrift
 
 d)
 
-dem Internationalen Übereinkommen von 2001 über die zivilrechtliche Haftung für Bunkerölverschmutzungsschäden7 in der jeweils geltenden Fassung;
+dem Internationalen Übereinkommen von 2001 über die zivilrechtliche Haftung für Bunkerölverschmutzungsschäden6 in der jeweils geltenden Fassung;
 
 vorausgesetzt, das betreffende Übereinkommen ist anwendbar und in Kraft.
 2. Soweit Massnahmen nach diesem Übereinkommen als Bergung nach dem geltenden innerstaatlichen Recht oder einem internationalen Übereinkommen gelten,
@@ -525,11 +520,16 @@ Pflichtversicherung oder sonstige finanzielle Sicherheit
 und mehr, das die Flagge eines Vertragsstaats führt, hat eine Versicherung oder
 sonstige finanzielle Sicherheit, wie etwa die Bürgschaft einer Bank oder einer ähnlichen Einrichtung, aufrechtzuerhalten, um seine Haftung nach diesem Übereinkommen in Höhe eines Betrags abzudecken, der den Haftungsgrenzen nach den anwendbaren nationalen oder internationalen Beschränkungen entspricht, in keinem Fall
 jedoch einen nach Artikel 6 Absatz 1 Buchstabe b des Übereinkommens von 1976
+über die Beschränkung der Haftung für Seeforderungen7 in der jeweils geltenden
+Fassung errechneten Betrag übersteigt.
+
+5
 6
 7
 
 SR 0.814.291
 SR 0.814.294
+SR 0.747.331.53
 
 9
 
@@ -537,8 +537,6 @@ SR 0.814.294
 
 Schifffahrt
 
-über die Beschränkung der Haftung für Seeforderungen8 in der jeweils geltenden
-Fassung errechneten Betrag übersteigt.
 2. Nachdem die zuständige Behörde des Schiffsregisterstaats sich vergewissert hat,
 dass die Voraussetzungen des Absatzes 1 erfüllt sind, stellt sie für jedes Schiff mit
 einer Bruttoraumzahl von 300 und mehr eine Bescheinigung darüber aus, dass eine
@@ -593,22 +591,18 @@ iii) den Zeitpunkt, zu dem die Ermächtigung oder der Widerruf der Ermächtigung
 Eine erteilte Ermächtigung wird frühestens drei Monate nach dem Zeitpunkt
 wirksam, zu dem die diesbezügliche Notifikation an den Generalsekretär erfolgte.
 
-8
+c)
 
 10
 
-SR 0.747.331.53
+Die nach diesem Absatz zur Ausstellung von Bescheinigungen ermächtigte
+Einrichtung oder Organisation ist mindestens ermächtigt, die Bescheinigungen zu widerrufen, wenn die Bedingungen, unter denen sie ausgestellt wurden, nicht mehr aufrechterhalten werden. In allen Fällen meldet die Einrich-
 
 Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
 
-c)
-
 0.747.363.5
 
-Die nach diesem Absatz zur Ausstellung von Bescheinigungen ermächtigte
-Einrichtung oder Organisation ist mindestens ermächtigt, die Bescheinigungen zu widerrufen, wenn die Bedingungen, unter denen sie ausgestellt wurden, nicht mehr aufrechterhalten werden. In allen Fällen meldet die Einrichtung oder Organisation einen solchen Widerruf dem Staat, für den die
-Bescheinigung ausgestellt wurde.
-
+tung oder Organisation einen solchen Widerruf dem Staat, für den die Bescheinigung ausgestellt wurde.
 4. Die Bescheinigung wird in der oder den Amtssprachen des ausstellenden Staates
 abgefasst. Ist die verwendete Sprache weder Englisch noch Französisch noch Spanisch, so ist eine Übersetzung in eine dieser Sprachen beizufügen; auf die Amtssprache(n) kann verzichtet werden, wenn der betreffende Staat dies beschliesst.
 5. Die Bescheinigung wird an Bord des Schiffes mitgeführt; eine Durchschrift wird
@@ -638,16 +632,16 @@ eines Vertragsstaats eingetragen ist. Ein Vertragsstaat kann jederzeit den ausst
 der in der Bescheinigung genannte Versicherer oder Sicherheitsgeber finanziell nicht
 in der Lage ist, die Verpflichtungen aus diesem Übereinkommen zu erfüllen.
 10. Ein Entschädigungsanspruch für Kosten aus diesem Übereinkommen kann
-unmittelbar gegen den Versicherer oder eine andere Person, die finanzielle Sicher11
+unmittelbar gegen den Versicherer oder eine andere Person, die finanzielle Sicherheit für die Haftung des eingetragenen Eigentümers leistet, geltend gemacht werden.
+Hierbei kann der Beklagte die Einreden (mit Ausnahme des Konkurses oder der
+Liquidation des eingetragenen Eigentümers) geltend machen, die der eingetragene
+Eigentümer hätte erheben können, einschliesslich einer Haftungsbeschränkung nach
+11
 
 0.747.363.5
 
 Schifffahrt
 
-heit für die Haftung des eingetragenen Eigentümers leistet, geltend gemacht werden.
-Hierbei kann der Beklagte die Einreden (mit Ausnahme des Konkurses oder der
-Liquidation des eingetragenen Eigentümers) geltend machen, die der eingetragene
-Eigentümer hätte erheben können, einschliesslich einer Haftungsbeschränkung nach
 einem anwendbaren nationalen oder internationalen Regelwerk. Ausserdem kann der
 Beklagte, auch wenn der eingetragene Eigentümer nicht berechtigt ist, die Haftung
 zu beschränken, die Haftung auf einen Betrag beschränken, der dem Betrag der nach
@@ -683,17 +677,17 @@ Art. 13
 Ausschlussfristen
 
 Ansprüche auf Entschädigung der Kosten nach diesem Übereinkommen erlöschen,
-wenn nicht binnen drei Jahren nach Feststellung der Gefahr nach diesem Überein12
-
-Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
-
-0.747.363.5
-
-kommen Klage erhoben wird. Jedoch kann nach Ablauf von sechs Jahren nach dem
+wenn nicht binnen drei Jahren nach Feststellung der Gefahr nach diesem Übereinkommen Klage erhoben wird. Jedoch kann nach Ablauf von sechs Jahren nach dem
 Seeunfall, durch den das Wrack entstanden ist, nicht mehr Klage erhoben werden.
 Besteht der Seeunfall aus einer Reihe von Vorfällen, so beginnt die Sechsjahresfrist
 mit dem Zeitpunkt des ersten Vorfalls.
+12
+
+Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
+
 Art. 14
+
+0.747.363.5
 
 Änderungsbestimmungen
 
@@ -726,16 +720,17 @@ Nationen von 1982 genannten Mittel zur Beilegung von Streitigkeiten nach diesem
 Artikel zu wählen. Artikel 287 findet Anwendung auf eine derartige Erklärung
 sowie auf jede Streitigkeit, deren Partei dieser Staat ist und die nicht von einer
 gültigen Erklärung erfasst ist. Für die Zwecke des Vergleichs und des Schiedsverfahrens nach den Anlagen V und VII des Seerechtsübereinkommens der Vereinten
+Nationen von 1982 ist dieser Staat berechtigt, zur Beilegung von Streitigkeiten aus
+diesem Übereinkommen Schlichter und Schiedsrichter zu ernennen, die in die in
+Anlage V Artikel 2 beziehungsweise in Anlage VII Artikel 2 genannten Listen
+aufzunehmen sind.
+
 13
 
 0.747.363.5
 
 Schifffahrt
 
-Nationen von 1982 ist dieser Staat berechtigt, zur Beilegung von Streitigkeiten aus
-diesem Übereinkommen Schlichter und Schiedsrichter zu ernennen, die in die in
-Anlage V Artikel 2 beziehungsweise in Anlage VII Artikel 2 genannten Listen
-aufzunehmen sind.
 5. Eine nach den Absätzen 3 und 4 abgegebene Erklärung wird beim Generalsekretär hinterlegt, der den Vertragsstaaten hiervon Abschriften übermittelt.
 Art. 16
 
@@ -773,14 +768,7 @@ zehn Staaten entweder ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung 
 2. Für jeden Staat, der dieses Übereinkommen ratifiziert, annimmt, genehmigt oder
 ihm beitritt, nachdem die Voraussetzungen in Absatz 1 für das Inkrafttreten erfüllt
 sind, tritt es drei Monate nach dem Tag in Kraft, an dem dieser Staat die entsprechende Urkunde hinterlegt hat, jedoch nicht, bevor das Übereinkommen nach Absatz 1 in Kraft getreten ist.
-
-14
-
-Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
-
 Art. 19
-
-0.747.363.5
 
 Kündigung
 
@@ -789,6 +777,13 @@ eines Jahres nach dem Tag gekündigt werden, an dem es für den betreffenden Sta
 in Kraft getreten ist.
 2. Die Kündigung erfolgt durch Hinterlegung einer diesbezüglichen Urkunde beim
 Generalsekretär.
+
+14
+
+Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
+
+0.747.363.5
+
 3. Eine Kündigung wird nach Ablauf eines Jahres oder eines längeren in der Kündigungsurkunde genannten Zeitabschnitts nach Eingang der Urkunde beim Generalsekretär wirksam.
 Art. 20
 
@@ -814,7 +809,7 @@ oder ihm beigetreten sind, beglaubigte Abschriften dieses Übereinkommens.
 3. Sobald dieses Übereinkommen in Kraft tritt, übermittelt der Generalsekretär dem
 Generalsekretär der Vereinten Nationen eine beglaubigte Abschrift des Wortlauts
 des Übereinkommens zur Registrierung und Veröffentlichung nach Artikel 102 der
-Charta der Vereinten Nationen9.
+Charta der Vereinten Nationen8.
 Art. 21
 
 Sprachen
@@ -822,8 +817,11 @@ Sprachen
 Dieses Übereinkommen ist in einer Urschrift in arabischer, chinesischer, englischer,
 französischer, russischer und spanischer Sprache abgefasst, wobei jeder Wortlaut
 gleichermassen verbindlich ist.
+Geschehen zu Nairobi am 18. Mai 2007.
+Zu Urkund dessen haben die hierzu von ihren Regierungen gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
+(Es folgen die Unterschriften)
 
-9
+8
 
 SR 0.120
 
@@ -833,15 +831,6 @@ SR 0.120
 
 Schifffahrt
 
-Geschehen zu Nairobi am 18. Mai 2007.
-Zu Urkund dessen haben die hierzu von ihren Regierungen gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
-(Es folgen die Unterschriften)
-
-16
-
-Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
-
-0.747.363.5
 Anhang
 
 Bescheinigung über die Versicherung oder sonstige
@@ -863,36 +852,36 @@ Hauptgeschäftssitzes des eingetragenen Eigentümers
 
 Hiermit wird bescheinigt, dass für das vorgenannte Schiff eine Versicherungspolice oder
 sonstige finanzielle Sicherheit nach Massgabe des Artikels 12 des Internationalen Übereinkommens von Nairobi von 2007 über die Beseitigung von Wracks besteht.
-Art der Sicherheit: ........................................................................................................................
-Laufzeit der Sicherheit: ................................................................................................................
+Art der Sicherheit: .........................................................................................................................
+Laufzeit der Sicherheit: .................................................................................................................
 Name und Anschrift des (der) Versicherers (Versicherer) und/oder Sicherheitsgebers
 (Sicherheitsgeber)
-Name: ...........................................................................................................................................
+Name: ............................................................................................................................................
 Anschrift: ......................................................................................................................................
 Die Bescheinigung gilt bis: ...........................................................................................................
 Ausgestellt oder bestätigt von der Regierung: ..............................................................................
-.......................................................................................................................................................
+........................................................................................................................................................
 (vollständige Bezeichnung des Staates)
 oder
 Der folgende Wortlaut soll benutzt werden, wenn ein Vertragsstaat von Artikel 12 Absatz 3
 Gebrauch macht.
-Die vorliegende Bescheinigung wird durch Ermächtigung der Regierung: .................................
-.......................................................................................................................................................
+Die vorliegende Bescheinigung wird durch Ermächtigung der Regierung: ..................................
+........................................................................................................................................................
 (vollständige Bezeichnung des Staates)
-Ausgestellt von: ............................................................................................................................
+Ausgestellt von: .............................................................................................................................
 (Name der Einrichtung oder Organisation)
-In: ............................................................................
+In: ...........................................................................
 am: ......................................................
 (Ort)
 (Datum)
-.......................................................................................................................................................
+........................................................................................................................................................
 (Unterschrift und Amtsbezeichnung des ausstellenden oder bestätigenden Bediensteten)
 
-17
+16
+
+Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
 
 0.747.363.5
-
-Schifffahrt
 
 Erläuterungen
 1. Auf Wunsch kann die Bezeichnung des Staates einen Hinweis auf die zuständige
@@ -907,13 +896,13 @@ Sicherheit wirksam wird.
 enthalten. Gegebenenfalls ist der Geschäftssitz anzugeben, an dem die Versicherung
 oder sonstige Sicherheit abgeschlossen wurde.
 
-18
-
-Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
+17
 
 0.747.363.5
 
-Geltungsbereich am 15. März 201710
+Schifffahrt
+
+Geltungsbereich am 6. Dezember 20179
 Vertragsstaaten
 
 Ratifikation
@@ -937,6 +926,8 @@ Iran
 Jordanien
 Kenia*
 Kongo (Kinshasa)
+Korea (Nord-)
+Kroatien
 Liberia*
 Malaysia
 Malta*
@@ -947,8 +938,11 @@ Nigeria
 Niue*
 Palau
 Panama*
+Portugal
 Rumänien
+Schweden*
 Schweiz
+Singapur
 St. Kitts und Nevis
 Südafrika
 Tonga
@@ -956,7 +950,6 @@ Tuvalu
 Vereinigtes Königreich*
 Gibraltar
 Insel Man
-Kaimaninseln
 
 27. April
 2015 B
@@ -964,7 +957,7 @@ Kaimaninseln
 2015 B
 5. Juni
 2015 B
-9. Januar
+17. Januar
 2017 B
 8. Februar
 2012 B
@@ -987,6 +980,10 @@ Kaimaninseln
 2015 B
 19. Mai
 2014 B
+8. Mai
+2017 B
+11. Juli
+2017 B
 8. Januar
 2015 B
 28. November 2013 B
@@ -1005,9 +1002,14 @@ Kaimaninseln
 29. September 2011 B
 18. August
 2015 B
+19. Oktober
+2017 B
 20. September 2016 B
+3. November 2017 B
 16. Mai
 2016 B
+8. Juni
+2017 B
 31. März
 2016 B
 4. September 2015 B
@@ -1020,15 +1022,13 @@ Kaimaninseln
 2015
 14. April
 2015
-7. Februar
-2017
 
 27. Juli
 2015
 14. April
 2015
 5. September 2015
-9. April
+17. April
 2017
 14. April
 2015
@@ -1053,6 +1053,10 @@ Kaimaninseln
 2015
 14. April
 2015
+8. August
+2017
+11. Oktober
+2017
 14. April
 2015
 14. April
@@ -1072,9 +1076,14 @@ Kaimaninseln
 14. Mai
 2015
 18. November 2015
+19. Januar
+2018
 20. Dezember 2016
+3. Februar
+2018
 16. August
 2016
+8. September 2017
 30. Juni
 2016
 4. Dezember 2015
@@ -1088,35 +1097,38 @@ Kaimaninseln
 2015
 14. April
 2015
-7. Juli
-2017
 
-10
+9
 
-AS 2016 2777 und 2017 2287. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+18
 
-19
+AS 2016 2777, 2017 2287 und 2018 29. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA www.eda.admin.ch/vertraege).
 
-0.747.363.5
-
-Schifffahrt
+Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Kaimaninseln
 Zypern*
 
+7. Februar
 22. Juli
+
+0.747.363.5
 
 Inkrafttreten
 
+2017
 2015 B
 
+7. Juli
 22. Oktober
 
+2017
 2015
 
 * Vorbehalte und Erklärungen.
@@ -1128,4 +1140,10 @@ a Das Übereink. gilt nicht für die Besonderen Verwaltungsregionen (SAR) Hong K
 Macao.
 b Das Übereink. gilt nur für den europäischen Teil der Niederlande.
 
+19
+
+0.747.363.5
+
 20
+
+Schifffahrt
