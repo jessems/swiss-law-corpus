@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 11.01"
 title: "Règlement d'application de la loi sur les indemnités et les aides financières"
 lang: "fr"
-version: "2016-10-05"
-source: "https://www.lexfind.ch/tolv/178659/fr"
+version: "2017-12-06"
+source: "https://www.lexfind.ch/tolv/178661/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31727"
 format: "pdf"
 ---
@@ -149,13 +149,9 @@ Le département des finances émet un préavis sur les arrêtés du Conseil d'Et
 de gestion financière de l'Etat.
 
 Chapitre IV Référentiel comptable, contrôle des états
-Art. 17(5) Référentiel comptable
-1 Sous réserve des dispositions du règlement sur l'établissement des états financiers, du 10 décembre 2014, les entités qui reçoivent de l'Etat de Genève une subvention monétaire
-annuelle supérieure à 200 000 F présentent leurs états financiers conformément aux normes « Swiss GAAP RPC », complétées le cas échéant par les directives d'application édictées
-par l'Etat de Genève. Ces entités sont tenues d'appliquer l'intégralité de ces recommandations. Elles peuvent choisir de se conformer aux normes IPSAS moyennant l'accord du
-département concerné.
-2 Les entités qui reçoivent de l'Etat une subvention monétaire inférieure ou égale à 200 000 F peuvent néanmoins être tenues, sur demande du département concerné, de présenter
-leurs comptes en conformité avec les normes « Swiss GAAP RPC ».
+Art. 17(6) Référentiel comptable
+Les référentiels comptables applicables aux entités subventionnées sont déterminés par le règlement sur l'établissement des états financiers, du 10 décembre 2014, en particulier son
+article 4. Des directives d'application complémentaires peuvent être édictées, auxquelles les entités sont également tenues de se conformer.
 Art. 18 Révision et organe de révision
 1 Les entités qui reçoivent une subvention monétaire annuelle supérieure à 2 millions de francs font l’objet d’un contrôle ordinaire au sens des articles 728a et 728b du code des
 obligations, applicables par analogie à titre de droit cantonal supplétif.(5)
@@ -181,7 +177,6 @@ applicables.
 Art. 21 Restitution de subvention
 En cas d'abandon total ou partiel d'une prestation ou si les cibles fixées ne sont pas atteintes, la restitution de tout ou partie de la subvention peut être demandée par le département
 concerné, conformément à l'article 23 de la loi.
-
 Art. 22 Information sur les restitutions
 1 Le département des finances établit annuellement la liste des restitutions de subventions ou de résultats sur la base des informations communiquées par les départements.
 2 La liste ainsi établie est communiquée par le département des finances à la commission du Grand Conseil chargée des finances lors de l'examen des comptes annuels de l'Etat.
@@ -213,12 +208,14 @@ Entrée en vigueur
 28.05.2014
 20.08.2014
 28.09.2016
+29.11.2017
 
 19.12.2012
 01.01.2014
 01.06.2014
 27.08.2014
 05.10.2016
+06.12.2017
 
 Modifications :
 1. n.t. : 18/1, 18/2
@@ -226,3 +223,4 @@ Modifications :
 3. n.t. : 2°cons.
 4. n.t. : 1°cons., 1/2, 17/1
 5. n.t. : 17, 18/1, 18/2, 18/3
+6. n.t. : 17
