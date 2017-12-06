@@ -4,8 +4,8 @@ sr: "0.748.127.194.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/13"
 title: "Accordo del 2 maggio 2001 tra il Consiglio federale svizzero e il Governo della Repubblica dell'India concernente il traffico aereo di linea (con all.)"
 lang: "it"
-version: "2010-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20100630/it/xml/fedlex-data-admin-ch-eli-cc-2005-13-20100630-it-xml-1.xml"
+version: "2017-12-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20171207/it/xml/fedlex-data-admin-ch-eli-cc-2005-13-20171207-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Concluso il 2 maggio 2001
 
 Entrato in vigore mediante scambio di note l’11 gennaio 2002
 
-(Stato 30 giugno 2010)
+(Stato 7 dicembre 2017)
 
 Considerando che la Confederazione Svizzera <br>e <br>la Repubblica dell’India,
 
@@ -267,6 +267,12 @@ Linea 2
 |---|---|---|---|
 | Punti in India | – | Basilea | – |
 
+Linea 3 – Per la o le imprese designate dall’India
+
+| Punti di partenza: | Punti intermedi: | Punti di destinazione: | Punti oltre: |
+|---|---|---|---|
+| Punti in India | – | Qualsiasi punto in Svizzera | – |
+
 # Sezione II
 
 La o le imprese designate dalla Svizzera sono autorizzate a esercitare i servizi <br>convenuti sulle seguenti linee:
@@ -283,6 +289,12 @@ Linea 2
 |---|---|---|---|
 | Punti in Svizzera | – | Calcutta, Goa | Male |
 
+Linea 3 – Per la o le imprese designate dalla Svizzera
+
+| Punti di partenza: | Punti intermedi: | Punti di destinazione: | Punti oltre: |
+|---|---|---|---|
+| Punti in Svizzera | – | Mumbai, Nuova <br>Delhi, Calcutta, Chennai, Hyderabad, Bengalore | – |
+
 # Sezione III
 
 (a) Punti su ciascuna delle linee indicate possono, secondo quanto conviene alle imprese designate, non essere serviti in occasione di tutti i voli o di taluni di essi.
@@ -291,7 +303,7 @@ Linea 2
 
 (c) Quando è utilizzato tra due punti sulle tavole delle linee, il termine «O» significa che i due punti possono essere serviti, ma, non nel corso dello stesso volo.
 
-(d) Ciascuna impresa designata può servire punti non menzionati nelle sezioni I e II, a condizione che non siano esercitati diritti di traffico fra detti punti e il territorio dell’altra Parte. In un simile caso, l’impresa in questione informa le autorità aeronautiche interessate trenta giorni prima dell’inizio di queste operazioni.
+(d) Ciascuna impresa designata può servire punti intermedi e/o punti oltre non specificati nelle sezioni I e II, a condizione che non siano esercitati diritti di traffico in quinta libertà.
 
 [^1]: RS 0.748.0
 [^2]: Questo par. del testo originale francese è stato rettificato mediante scambio di note del 20 mar. 2003 e dell’11 ago. 2004. La mod. è entrata in vigore l’11 ago. 2004. Lo scambio di note non è pubblicato nella RU.
@@ -301,4 +313,4 @@ Linea 2
 [^6]: RS 0.748.710.31
 [^7]: v. nota 2 a piè di pagina.
 [^8]: v. nota 2 a piè di pagina.
-[^9]: [RU 1949 1612, 1987 581]
+[^9]: [RU 1949 1612; 1987 581]

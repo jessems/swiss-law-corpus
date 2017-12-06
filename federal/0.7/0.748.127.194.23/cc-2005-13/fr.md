@@ -4,8 +4,8 @@ sr: "0.748.127.194.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/13"
 title: "Accord du 2 mai 2001 entre le Conseil fédéral suisse et le Gouvernement de la République de l'Inde relatif au trafic aérien de lignes (avec annexe)"
 lang: "fr"
-version: "2010-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20100630/fr/xml/fedlex-data-admin-ch-eli-cc-2005-13-20100630-fr-xml-1.xml"
+version: "2017-12-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20171207/fr/xml/fedlex-data-admin-ch-eli-cc-2005-13-20171207-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Conclu le 2 mai 2001
 
 Entré en vigueur par échange de notes le 11 janvier 2002
 
-(Etat le 30 juin 2010)
+(Etat le 7 décembre 2017)
 
 La Confédération suisse <br>et <br>la République de l’Inde,
 
@@ -265,6 +265,12 @@ Route 2
 |---|---|---|---|
 | Points en Inde | – | Bâle | – |
 
+Route 3 – Pour les entreprises désignées par l’Inde
+
+| Points d’origine: | Points intermédiaires: | Points de destination: | Points au-delà: |
+|---|---|---|---|
+| Points en Inde | – | Tout point <br>en Suisse | – |
+
 # Section II
 
 La ou les entreprises désignées par la Suisse sont autorisées à exploiter les services convenus sur les routes suivantes:
@@ -281,6 +287,12 @@ Route 2
 |---|---|---|---|
 | Points en Suisse | – | Calcutta ou Goa | Male |
 
+Route 3 – Pour les entreprises désignées par la Suisse
+
+| Points d’origine: | Points intermédiaires: | Points de destination: | Points au-delà: |
+|---|---|---|---|
+| Points en Suisse | – | Mumbai, New Delhi, <br>Calcutta, Chennai, Hyderabad, Bengalore | – |
+
 # Section III
 
 (a) Des points sur chacune des routes spécifiées peuvent, à la convenance des entreprises désignées, ne pas être desservis lors de tous les vols ou de certains d’entre eux.
@@ -289,7 +301,7 @@ Route 2
 
 (c) Lorsqu’il est utilisé entre deux points sur les tableaux de route, le terme «OU» signifie que les deux points peuvent être desservis, mais pas au cours du même vol.
 
-(d) Chaque entreprise désignée peut desservir des points non mentionnés aux sections i et ii à condition qu’il ne soit pas exerce de droits de trafic entre ces points et le territoire de l’autre Partie contractante. Dans un tel cas, l’entreprise en question informe les autorités aéronautiques concernées trente jours avant le début de ces opérations.
+(d) Les entreprises désignées de chaque Partie Contractante peuvent desservir des points intermédiaires et/ou des points au-delà non mentionnés aux Sections I et II à condition qu’il ne soit pas exercé des droits de trafic de 5<sup>e</sup> liberté.
 
 [^1]: RS 0.748.0
 [^2]: Ce paragraphe du texte original français a été rectifié par échange de notes des 20 mars 2003/11 août 2004. La modification est entrée en vigueur le 11 août 2004. L’échange de notes n’est pas publié au RO.
@@ -299,4 +311,4 @@ Route 2
 [^6]: RS 0.748.710.31
 [^7]: Voir la note 2 de bas de page.
 [^8]: Voir la note 2 de bas de page.
-[^9]: [RO 1949 1682, 1987 581]
+[^9]: [RO 1949 1682; 1987 581]
