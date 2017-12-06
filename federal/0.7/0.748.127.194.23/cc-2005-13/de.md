@@ -4,8 +4,8 @@ sr: "0.748.127.194.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/13"
 title: "Abkommen vom 2. Mai 2001 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Indien über den Luftlinienverkehr (mit Anhang)"
 lang: "de"
-version: "2010-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20100630/de/xml/fedlex-data-admin-ch-eli-cc-2005-13-20100630-de-xml-1.xml"
+version: "2017-12-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20171207/de/xml/fedlex-data-admin-ch-eli-cc-2005-13-20171207-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 2. Mai 2001
 
 In Kraft getreten durch Notenaustausch am 11. Januar 2002
 
-(Stand am 30. Juni 2010)
+(Stand am 7. Dezember 2017)
 
 Da die Schweizerische Eidgenossenschaft <br>und <br>die Republik Indien
 
@@ -265,6 +265,12 @@ Route 2
 |---|---|---|---|
 | Punkte in Indien | – | Basel | – |
 
+Route 3 – Für die von Indien bezeichneten Unternehmen
+
+| Abflugpunkte | Zwischenlandepunkte | Anflugpunkte | Punkte darüber hinaus |
+|---|---|---|---|
+| Punkte in Indien | – | Alle Punkte <br>in der Schweiz | – |
+
 # Abschnitt II
 
 Das oder die von der Schweiz bezeichneten Unternehmen haben das Recht, die vereinbarten Linien auf folgenden Routen zu betreiben:
@@ -281,6 +287,12 @@ Route 2
 |---|---|---|---|
 | Punkte in der Schweiz | – | Calcutta oder Goa | Male |
 
+Route 3 – Für die von der Schweiz bezeichneten Unternehmen
+
+| Abflugpunkte | Zwischenlandepunkte | Anflugpunkte | Punkte darüber hinaus |
+|---|---|---|---|
+| Punkte in der Schweiz | – | Mumbai, New Delhi, <br>Kolkata, Chennai, <br>Hyderabad, <br>Bengaluru | – |
+
 # Abschnitt III
 
 (a) Punkte auf jeder der festgelegten Strecken können nach Belieben der bezeichneten Unternehmen auf allen oder einem Teil der Flüge ausgelassen werden.
@@ -289,7 +301,7 @@ Route 2
 
 (c) Der Begriff «oder» bedeutet für den Gebrauch zwischen zwei Punkten im Linienplan, dass beide Punkte bedient werden dürfen, aber nicht auf dem gleichen Flug.
 
-(d) Jedes bezeichnete Unternehmen kann nicht in Abschnitt I oder Abschnitt II aufgeführte Punkte unter der Bedingung bedienen, dass zwischen diesen Punkten und dem Gebiet der anderen Vertragspartei keine Verkehrsrechte ausgeübt werden. In diesem Fall informiert das betreffende Unternehmen die entsprechenden Zivilluftfahrtsbehörden spätestens dreissig Tage vor Beginn dieser Operationen.
+(d) Die in Abschnitt I oder Abschnitt II nicht genannten Zwischenlandepunkte und/oder Punkte darüber hinaus können von den bezeichneten Unternehmen jeder Vertragspartei bedient werden, jedoch ohne Verkehrsrechte in 5. Freiheit auszuüben.
 
 [^1]: SR 0.748.0
 [^2]: Dieser Abschnitt des französischen Originaltextes wurde durch Notenaustausch vom 20. März 2003 und 11. Aug. 2004 berichtigt. Die Änd. ist am 11. Aug. 2004 in Kraft getreten. Der Notenaustausch ist in der AS nicht veröffentlicht.
@@ -299,4 +311,4 @@ Route 2
 [^6]: SR 0.748.710.31
 [^7]: Siehe Fussnote 2.
 [^8]: Siehe Fussnote 2.
-[^9]: [AS 1949 1579, 1987 581]
+[^9]: [AS 1949 1579; 1987 581]
