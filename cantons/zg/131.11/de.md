@@ -1,19 +1,19 @@
 ---
 jurisdiction: "ZG"
 number: "131.11"
-title: "Kantonsratsbeschluss betreffend Anzahl Kantonsratsmandate für die einzelnen Gemeinden (Wahlen2014)"
+title: "Kantonsratsbeschluss betreffend Anzahl Kantonsratsmandate für die einzelnen Gemeinden (Wahlen 2018)"
 lang: "de"
-version: "2013-12-07"
-source: "https://bgs.zg.ch/api/de/texts_of_law/131.11/versions/1279/show_as_json"
+version: "2017-12-08"
+source: "https://bgs.zg.ch/api/de/texts_of_law/131.11/versions/1775/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20293"
 format: "lexwork"
 ---
 
 131.11
 
-Kantonsratsbeschluss betreffend Anzahl Kantonsratsmandate für die einzelnen Gemeinden (Wahlen 2014)
+Kantonsratsbeschluss betreffend Anzahl Kantonsratsmandate für die einzelnen Gemeinden (Wahlen 2018)
 
-Vom 28. November 2013 (Stand 7. Dezember 2013)
+Vom 30. November 2017 (Stand 8. Dezember 2017)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Für die im Jahr 2014 vorzunehmende Erneuerungswahl des Kantonsrates wählen die Einwohnergemeinden aufgrund der am 28. August 2013 vom Bundesamt für Statistik per 31. Dezember 2012 nachgeführten Bevölkerungsstatistik (ständige Wohnbevölkerung) auf je 1469 und für Restmandate auf je 734 und mehr Einwohnerinnen und Einwohner ein Mitglied in den Kantonsrat.
+<sup>1</sup> Für die im Jahr 2018 vorzunehmende Erneuerungswahl des Kantonsrats wählen die Einwohnergemeinden aufgrund der am 30. August 2017 vom Bundesamt für Statistik per 31. Dezember 2016 nachgeführten Bevölkerungsstatistik (ständige Wohnbevölkerung) auf je 1559 und für Restmandate auf je 780 und mehr Einwohnerinnen und Einwohner ein Mitglied in den Kantonsrat.
 
 <sup>2</sup> Jede Gemeinde erhält mindestens zwei Vertreterinnen bzw. Vertreter. Die Gemeinde Neuheim, die mit der Mandatszuteilung gemäss Abs. 1 nur ein Kantonsratsmandat erhalten würde, wählt dementsprechend zwei Mitglieder in den Kantonsrat.
 
@@ -33,31 +33,31 @@ beschliesst:
 
 | Gemeinde | Einwohnerinnen / Einwohner | Mitglieder | (bisher) |
 |---|---|---|---|
-| Zug | 27'537 | 19 | 19 |
-| Oberägeri | 5653 | 4 | 4 |
-| Unterägeri | 8280 | 6 | 6 |
-| Menzingen | 4335 | 3 | 3 |
-| Baar | 22'355 | 15 | 15 |
-| Cham | 15'020 | 10 | 10 |
-| Hünenberg | 8804 | 6 | 6 |
-| Steinhausen | 9213 | 6 | 6 |
-| Risch | 9779 | 7 | 6 |
-| Walchwil | 3593 | 2 | 3 |
-| Neuheim | 2006 | 2 | 2 |
-| Total | 116'575 | 80 | 80 |
+| Zug | 29'804 | 19 | 19 |
+| Oberägeri | 5994 | 4 | 4 |
+| Unterägeri | 8576 | 6 | 6 |
+| Menzingen | 4467 | 3 | 3 |
+| Baar | 24'129 | 15 | 15 |
+| Cham | 16'216 | 10 | 10 |
+| Hünenberg | 8827 | 6 | 6 |
+| Steinhausen | 9735 | 6 | 6 |
+| Risch | 10'355 | 7 | 7 |
+| Walchwil | 3626 | 2 | 2 |
+| Neuheim | 2219 | 2 | 2 |
+| Total | 123'948 | 80 | 80 |
 
-GS 2013/076
+GS 2017/073
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 28.11.2013 | 07.12.2013 | Erlass | Erstfassung | GS 2013/076 |
+| 30.11.2017 | 08.12.2017 | Erlass | Erstfassung | GS 2017/073 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 28.11.2013 | 07.12.2013 | Erstfassung | GS 2013/076 |
+| Erlass | 30.11.2017 | 08.12.2017 | Erstfassung | GS 2017/073 |
 
 [^1]: BGS 111.1
