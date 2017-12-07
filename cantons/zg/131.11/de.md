@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZG"
 number: "131.11"
-title: "Kantonsratsbeschluss betreffend Anzahl Kantonsratsmandate für die einzelnen Gemeinden (Wahlen2014)"
+title: "Kantonsratsbeschluss betreffend Anzahl Kantonsratsmandate für die einzelnen Gemeinden (Wahlen 2018)"
 lang: "de"
-version: "2013-12-07"
-source: "https://www.lexfind.ch/tolv/106989/de"
+version: "2017-12-08"
+source: "https://www.lexfind.ch/tolv/106995/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20293"
 format: "pdf"
 ---
@@ -15,18 +15,19 @@ Kanton Zug
 
 Kantonsratsbeschluss betreffend Anzahl
 Kantonsratsmandate für die einzelnen Gemeinden
-(Wahlen 2014)
-Vom 28. November 2013 (Stand 7. Dezember 2013)
+(Wahlen 2018)
+Vom 30. November 2017 (Stand 8. Dezember 2017)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 38 Abs. 3 der Kantonsverfassung1),
 beschliesst:
 § 1
 1
-Für die im Jahr 2014 vorzunehmende Erneuerungswahl des Kantonsrates
-wählen die Einwohnergemeinden aufgrund der am 28. August 2013 vom
-Bundesamt für Statistik per 31. Dezember 2012 nachgeführten Bevölkerungsstatistik (ständige Wohnbevölkerung) auf je 1469 und für Restmandate
-auf je 734 und mehr Einwohnerinnen und Einwohner ein Mitglied in den
+Für die im Jahr 2018 vorzunehmende Erneuerungswahl des Kantonsrats
+wählen die Einwohnergemeinden aufgrund der am 30. August 2017 vom
+Bundesamt für Statistik per 31. Dezember 2016 nachgeführten Bevölke­
+rungsstatistik (ständige Wohnbevölkerung) auf je 1559 und für Restmanda­
+te auf je 780 und mehr Einwohnerinnen und Einwohner ein Mitglied in den
 Kantonsrat.
 2
 Jede Gemeinde erhält mindestens zwei Vertreterinnen bzw. Vertreter. Die
@@ -35,7 +36,8 @@ Kantonsratsmandat erhalten würde, wählt dementsprechend zwei Mitglieder
 in den Kantonsrat.
 § 2
 1
-Demgemäss wählen die einzelnen Gemeinden folgende Anzahl Mitglieder:
+Demgemäss wählen die einzelnen Gemeinden folgende Anzahl Mitglie­
+der:
 Gemeinde
 
 Einwohnerinnen / Einwohner
@@ -46,7 +48,7 @@ Mitglieder
 
 Zug
 
-27'537
+29'804
 
 19
 
@@ -54,7 +56,7 @@ Zug
 
 Oberägeri
 
-5653
+5994
 
 4
 
@@ -62,7 +64,7 @@ Oberägeri
 
 Unterägeri
 
-8280
+8576
 
 6
 
@@ -72,7 +74,7 @@ Unterägeri
 
 BGS 111.1
 
-GS 2013/076
+GS 2017/073
 
 1
 
@@ -90,7 +92,7 @@ Mitglieder
 
 Menzingen
 
-4335
+4467
 
 3
 
@@ -98,7 +100,7 @@ Menzingen
 
 Baar
 
-22'355
+24'129
 
 15
 
@@ -106,7 +108,7 @@ Baar
 
 Cham
 
-15'020
+16'216
 
 10
 
@@ -114,7 +116,7 @@ Cham
 
 Hünenberg
 
-8804
+8827
 
 6
 
@@ -122,7 +124,7 @@ Hünenberg
 
 Steinhausen
 
-9213
+9735
 
 6
 
@@ -130,23 +132,23 @@ Steinhausen
 
 Risch
 
-9779
+10'355
 
 7
 
-6
+7
 
 Walchwil
 
-3593
+3626
 
 2
 
-3
+2
 
 Neuheim
 
-2006
+2219
 
 2
 
@@ -154,7 +156,7 @@ Neuheim
 
 Total
 
-116'575
+123'948
 
 80
 
@@ -162,12 +164,12 @@ Total
 
 131.11
 
-Änderungstabelle - Nach Beschluss
+Änderungstabelle ­ Nach Beschluss
 Beschluss
-28.11.2013
+30.11.2017
 
 Inkrafttreten
-07.12.2013
+08.12.2017
 
 Element
 Erlass
@@ -176,26 +178,26 @@ Erlass
 Erstfassung
 
 GS Fundstelle
-GS 2013/076
+GS 2017/073
 
 3
 
 131.11
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle ­ Nach Artikel
 Element
 Erlass
 
 4
 
 Beschluss
-28.11.2013
+30.11.2017
 
 Inkrafttreten
-07.12.2013
+08.12.2017
 
 Änderung
 Erstfassung
 
 GS Fundstelle
-GS 2013/076
+GS 2017/073
