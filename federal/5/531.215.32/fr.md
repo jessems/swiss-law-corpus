@@ -4,8 +4,8 @@ sr: "531.215.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/544"
 title: "Ordonnance du 12 août 2015 sur le bureau de notification pour les médicaments vitaux à usage humain"
 lang: "fr"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-544-20170601-fr-pdf-a.pdf"
+version: "2017-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20171211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-544-20171211-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ pour les médicaments vitaux à usage humain
 
 531.215.32
 
-du 12 août 2015 (Etat le 1er juin 2017)
+du 12 août 2015 (Etat le 11 décembre 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 57, al. 1, de la loi du 17 juin 2016 sur l’approvisionnement du pays1,2
@@ -316,101 +316,38 @@ La présente ordonnance entre en vigueur le 1er octobre 2015.
 
 Approvisionnement économique
 
-Annexe
+Annexe6
 (art. 3, al. 1)
 
 Liste des principes actifs
-Code ATC6
+Code ATC7
 
 Principe actif
 
-Remarque
-
-A12AA02
-B05XA05
+A07A
+A12CC02
+B02BD
 C01CA02
 C01CA24
 C07AB02
 C07AG01
 C08CA05
-G02CA
 H01AA02
 H01BB02
 H01BB03
-J01AA02
-J01CR02
-J01DD14
-J01DE01
-J01DF01
-J01FF01
-J01MA02
-J04AB02
-J04AC01
+J01
+J02
+J04A
+J05AB06
+J05AB14
 J05AD01
+J05AH02
 J06BB04
 J07
-
-calcium
-sulfate de magnésium
-isoprénaline
-adrénaline
-métoprolol
-labétalol
-nifédipine
-hexoprénaline
-tétracosactide
-oxytocine
-carbétocine
-doxycycline
-co-amoxicilline
-ceftibutène
-céfépime
-aztréonam
-clindamycine
-ciprofloxacine
-rifampicine
-isoniazide
-foscarnet
-immunoglobuline anti-hépatite B
-toutes les substances actives contenues
-dans les vaccins
-chlorambucil
-melphalan
-dacarbazine
-méthotrexate
-
-formes parentérales
-
 L01AA02
 L01AA03
 L01AX04
 L01BA01
-
-6
-
-6
-
-formes parentérales
-
-formes parentérales
-
-formes parentérales
-
-formes parentérales
-formes parentérales
-
-Les codes ATC (codes des principes actifs figurant dans le Anatomical Therapeutic
-Chemical Classification System) peuvent être consultés dans la version anglaise officielle
-sur le site du Collaborating Centre for Drug Statistics Methodology de l’Organisation
-mondiale de la santé (OMS), à l’adresse suivante: www.whocc.no > ATC/DDD Index.
-La répartition des produits suit l’attribution des Codes ATC de l’Institut suisse des produits thérapeutiques.
-
-Bureau de notification pour les médicaments vitaux à usage humain. O
-
-Code ATC
-
-Principe actif
-
 L01BB02
 L01BB03
 L01BB05
@@ -425,18 +362,34 @@ L01XA02
 L01XX01
 L01XX19
 L04AA04
+L04AA13
+L04AC02
 L04AB06
-L04AX01
-M03CA01
-N01AB07
-N01AX03
-N01AF03
-N01BB02
-N01BB03
-N01BB04
-N03AX18
-N05BA01
 
+anti-infectieux intestinaux
+sulfate de magnésium
+hémostatiques
+isoprénaline
+adrénaline
+métoprolol
+labétalol
+nifédipine
+tétracosactide
+oxytocine
+carbétocine
+antibiotiques à usage systémique
+antifongiques à usage systémique
+antituberculeux
+ganciclovir
+valganciclovir
+foscarnet
+oseltamivir
+immunoglobuline anti-hépatite B
+tous les principes actifs contenus dans vaccins
+chlorambucil
+melphalan
+dacarbazine
+méthotrexate
 mercaptopurine
 tioguanine
 fludarabine
@@ -450,42 +403,125 @@ cisplatine
 carboplatine
 amsacrine
 irinotécan
-immunoglobuline
+immunoglobuline anti-thymocytes (lapin)
+léflunomide
+basiliximab
 golimumab
-azathioprine
-dantrolène
-desflurane
-kétamine
-thiopental
-lidocaïne
-mépivacaïne
-prilocaïne
-lacosamide
-diazépam
 
-N05BA06
-S01JA01
-V03AB14
-V03AF03
-V08AB05
-V08CA02
+6
+7
 
-lorazépam
-fluorescéine
-protamine
-folinate de calcium / acide folinique
-iopromide
-acide gadotérique
-
-531.215.32
+6
 
 Remarque
 
 formes parentérales
 
+formes parentérales
+
+formes parentérales
+sauf J01Z
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 13 nov. 2017, en vigueur depuis le
+11 déc. 2017 (RO 2017 6661).
+Les codes ATC (codes des principes actifs figurant dans le Anatomical Therapeutic
+Chemical Classification System) peuvent être consultés dans la version anglaise officielle
+sur le site du Collaborating Centre for Drug Statistics Methodology de l’Organisation
+mondiale de la santé (OMS), à l’adresse suivante: www.whocc.no > ATC/DDD Index. La
+répartition des produits suit l’attribution des Codes ATC de l’Institut suisse des produits
+thérapeutiques.
+
+531.215.32
+
+Bureau de notification pour les médicaments vitaux à usage humain. O
+
+Code ATC
+
+Principe actif
+
+Remarque
+
+L04AX01
+M03AB01
+M03AC04
+M03AC09
+M03CA01
+N01AB07
+N01AF03
+N01AH
+N01AX03
+N01AX10
+N01BB02
+N01BB03
+N01BB04
+N02AA01
+N02AA03
+N02AA04
+N02AA05
+N02AA55
+N02AB02
+N02AB03
+N07BC02
+N03AX18
+N05BA01
+
+azathioprine
+suxaméthonium
+atracurium
+rocuronium
+dantrolène
+desflurane
+thiopental
+fentanyl et dérivés
+kétamine
+propofol
+lidocaïne
+mépivacaïne
+prilocaïne
+morphine
+hydromorphone
+nicomorphine
+oxycodone
+oxycodone avec naloxone
+péthidine
+fentanyl
+méthadone
+lacosamide
+diazépam
+
+formes orales
+
+N05BA06
+R03CC02
+R03CC05
+S01AD03
+S01JA01
+V03AB14
+V03AB35
+V03AF03
+V08AB05
+V08CA02
+
+lorazépam
+salbutamol
+hexoprénaline
+aciclovir
+fluorescéine
+protamine
+sugammadex
+folinate de calcium / acide folinique
+iopromide
+acide gadotérique
+
+formes parentérales
+formes parentérales
+
 formes parentérales et
 gouttes
 formes parentérales
+formes parentérales
+pommade ophtalmique
+collyre
 
 7
 
