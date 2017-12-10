@@ -4,8 +4,8 @@ sr: "531.215.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/544"
 title: "Ordinanza del 12 agosto 2015 sul centro di notifica per i medicamenti a uso umano d'importanza vitale"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-544-20170601-it-pdf-a.pdf"
+version: "2017-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20171211/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-544-20171211-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sul centro di notifica per i medicamenti a uso umano
 d’importanza vitale
-del 12 agosto 2015 (Stato 1° giugno 2017)
+del 12 agosto 2015 (Stato 11 dicembre 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 57 capoverso 1 della legge del 17 giugno 20161
@@ -327,102 +327,38 @@ La presente ordinanza entra in vigore il 1° ottobre 2015.
 
 Approvvigionamento economico
 
-Allegato
+Allegato7
 (art. 3 cpv. 1)
 
 Lista dei principi attivi
-Codice ATC7
+Codice ATC8
 
 Principio attivo
 
-Osservazioni
-
-A12AA02
-B05XA05
+A07A
+A12CC02
+B02BD
 C01CA02
 C01CA24
 C07AB02
 C07AG01
 C08CA05
-G02CA
 H01AA02
 H01BB02
 H01BB03
-J01AA02
-J01CR02
-J01DD14
-J01DE01
-J01DF01
-J01FF01
-J01MA02
-J04AB02
-J04AC01
+J01
+J02
+J04A
+J05AB06
+J05AB14
 J05AD01
+J05AH02
 J06BB04
 J07
-
-calcio
-magnesio solfato
-isoprenalina
-adrenalina
-metoprololo
-labetalolo
-nifedipina
-esoprenalina
-tetracosactide
-ossitocina
-carbetocina
-doxiciclina
-co-amoxicillina
-ceftibuten
-cefepima
-aztreonam
-clindamicina
-ciprofloxacina
-rifampicina
-isoniazide
-foscarnet
-immunoglobulina antiepatite B
-tutti i principi attivi contenuti nei
-vaccini
-clorambucile
-melfalan
-dacarbazina
-metotressato
-
-forma galenica parenterale
-
 L01AA02
 L01AA03
 L01AX04
 L01BA01
-
-7
-
-6
-
-forma galenica parenterale
-
-forma galenica parenterale
-
-forma galenica parenterale
-
-forma galenica parenterale
-forma galenica parenterale
-
-Il codice ATC (codice del principio attivo secondo l’«Anatomical Therapeutic Chemical
-Classification System») può essere consultato nella versione ufficiale inglese sul sito
-Internet del «Collaborating Centre for Drug Statistics Methodology» dell’Organizzazione
-mondiale della sanità (OMS): www.whocc.no > ATC/DDD Index.
-I prodotti sono catalogati secondo la classificazione ATC dell’Istituto svizzero per gli
-agenti terapeutici.
-
-Centro di notifica per i medicamenti a uso umano d’importanza vitale. O
-
-Codice ATC
-
-Principio attivo
-
 L01BB02
 L01BB03
 L01BB05
@@ -437,18 +373,35 @@ L01XA02
 L01XX01
 L01XX19
 L04AA04
+L04AA13
+L04AC02
 L04AB06
 L04AX01
-M03CA01
-N01AB07
-N01AX03
-N01AF03
-N01BB02
-N01BB03
-N01BB04
-N03AX18
-N05BA01
 
+antinfettivi intestinali
+magnesio solfato
+fattori della coagulazione del sangue
+isoprenalina
+adrenalina
+metoprololo
+labetalolo
+nifedipina
+tetracosactide
+ossitocina
+carbetocina
+antibiotici per uso sistemico
+antimicotici per uso sistemico
+medicamenti per il trattamento della tubercolosi
+ganciclovir
+valganciclovir
+foscarnet
+oseltamivir
+immunoglobulina antiepatite B
+tutti i principi attivi contenuti nei vaccini
+clorambucile
+melfalan
+decarbazina
+metotressato
 mercaptopurina
 tioguanina
 fludarabina
@@ -462,29 +415,104 @@ cisplatino
 carboplatino
 amsacrina
 irinotecan
-immunoglobulina
+Immunoglobulina antimonocitaria (coniglio)
+leflunomide
+basiliximab
 golimumab
 azatioprina
+
+7
+8
+
+6
+
+Osservazioni
+
+forma parenterale
+
+forma galenica parenterale
+
+forma galenica parenterale
+senza J01Z
+
+forma perorale
+
+Nuovo testo giusta il n. I dell’O del DEFR del 13 nov. 2017, in vigore dall'11 dic. 2017
+(RU 2017 6661).
+Il codice ATC (codice del principio attivo secondo l’«Anatomical Therapeutic Chemical
+Classification System») può essere consultato nella versione ufficiale inglese sul sito Internet del Collaborating Centre for Drug Statistics Methodology dell’Organizzazione
+mondiale della sanità (OMS): www.whocc.no > ATC/DDD Index. I prodotti sono catalogati secondo la classificazione ATC dell’Istituto svizzero per gli agenti terapeutici.
+
+Centro di notifica per i medicamenti a uso umano d’importanza vitale. O
+
+Codice ATC
+
+Principio attivo
+
+M03AB01
+M03AC04
+M03AC09
+M03CA01
+N01AB07
+N01AF03
+N01AH
+N01AX03
+N01AX10
+N01BB02
+N01BB03
+N01BB04
+N02AA01
+N02AA03
+N02AA04
+N02AA05
+N02AA55
+N02AB02
+N02AB03
+N07BC02
+N03AX18
+N05BA01
+
+suxamethonium
+atracurio
+rocuronio
 dantrolene
 desflurano
-ketamina
 tiopentale
+fentanile e derivati
+ketamina
+propofol
 lidocaina
 mepivacaina
 prilocaina
+morfina
+idromorfone
+nicomorfina
+ossicodone
+ossicodone e naloxone
+petidina
+fentanile
+metadone
 lacosamide
 diazepam
 
 N05BA06
+R03CC02
+R03CC05
+S01AD03
 S01JA01
 V03AB14
+V03AB35
 V03AF03
 V08AB05
 V08CA02
 
 lorazepam
+salbutamolo
+exoprenalina
+aciclovir
 fluorescina
 protamina
+sugammadex
 calcio folinato/acido folinico
 iopromide
 acido gadoterico
@@ -493,11 +521,15 @@ acido gadoterico
 
 Osservazioni
 
-forma galenica parenterale
+forma parenterale
+forma parenterale
 
 forma galenica parenterale
 e gocce
 forma galenica parenterale
+forma galenica parenterale
+pomata oftalmica
+collirio
 
 7
 

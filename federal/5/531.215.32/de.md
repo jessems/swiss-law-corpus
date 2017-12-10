@@ -4,15 +4,15 @@ sr: "531.215.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/544"
 title: "Verordnung vom 12. August 2015 über die Meldestelle für lebenswichtige Humanarzneimittel"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-544-20170601-de-pdf-a.pdf"
+version: "2017-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20171211/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-544-20171211-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 531.215.32
 Verordnung
 über die Meldestelle für lebenswichtige Humanarzneimittel
-vom 12. August 2015 (Stand am 1. Juni 2017)
+vom 12. August 2015 (Stand am 11. Dezember 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 57 Absatz 1 des Landesversorgungsgesetzes
@@ -320,98 +320,40 @@ Diese Verordnung tritt am 1. Oktober 2015 in Kraft.
 
 Wirtschaftliche Landesversorgung
 
-Anhang
+Anhang7
 (Art. 3 Abs. 1)
 
 Wirkstoffliste
-ATC-Code7
+ATC-Code8
 
 Wirkstoff
 
-A12AA02
-B05XA05
+A07A
+A12CC02
+B02BD
 C01CA02
 C01CA24
 C07AB02
 C07AG01
 C08CA05
-G02CA
 H01AA02
 H01BB02
 H01BB03
-J01AA02
-J01CR02
-J01DD14
-J01DE01
-J01DF01
-J01FF01
-J01MA02
-J04AB02
-J04AC01
+J01
+J02
+J04A
+J05AB06
+J05AB14
 J05AD01
+J05AH02
 J06BB04
 J07
-
-Calcium
-parenterale Formen
-Magnesiumsulfat
-Isoprenalin
-Adrenalin
-Metoprolol
-parenterale Formen
-Labetalol
-Nifedipin
-Hexoprenalin
-Tetracosactid
-Oxytocin
-parenterale Formen
-Carbetocin
-Doxycyclin
-Co-Amoxicillin
-parenterale Formen
-Ceftibuten
-Cefepim
-Aztreonam
-Clindamycin
-parenterale Formen
-Ciprofloxacin
-parenterale Formen
-Rifampicin
-Isoniazid
-Foscarnet
-Immunoglobulin Hepatitis B
-Alle in Impfstoffen enthaltenen aktiven
-Substanzen
-Chlorambucil
-Melphalan
-Dacarbazin
-Methotrexat
-Mercaptopurin
-Tioguanin
-
 L01AA02
 L01AA03
 L01AX04
 L01BA01
 L01BB02
 L01BB03
-7
-
-6
-
-Bemerkung
-
-Der ATC-Code (Code des Wirkstoffs im «Anatomical Therapeutic Chemical Classification System») kann in der offiziellen englischen Fassung auf der Website des «Collaborating Centre for Drug Statistics Methodology» der Weltgesundheitsorganisation (WHO)
-unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index. Die Zuteilung der Produkte folgt der ATC-Einteilung des Schweizerischen Heilmittelinstituts.
-
-531.215.32
-
-Meldestelle für lebenswichtige Humanarzneimittel. V
-
-ATC-Code
-
-Wirkstoff
-
 L01BB05
 L01BC01
 L01BC05
@@ -424,18 +366,38 @@ L01XA02
 L01XX01
 L01XX19
 L04AA04
+L04AA13
+L04AC02
 L04AB06
 L04AX01
-M03CA01
-N01AB07
-N01AX03
-N01AF03
-N01BB02
-N01BB03
-N01BB04
-N03AX18
-N05BA01
+M03AB01
 
+Intestinale Antiinfektiva
+Magnesiumsulfat
+Blutgerinnungsfaktoren
+Isoprenalin
+Adrenalin
+Metoprolol
+Labetalol
+Nifedipin
+Tetracosactid
+Oxytocin
+Carbetocin
+Antibiotika zur systemischen Anwendung
+Antimykotika zur systemischen Anwendung
+Medikamente zur Behandlung der Tuberkulose
+Ganciclovir
+Valganciclovir
+Foscarnet
+Oseltamivir
+Immunoglobulin Hepatitis B
+Alle in Impfstoffen enthaltenen Wirkstoffe
+Chlorambucil
+Melphalan
+Dacarbazin
+Methotrexat
+Mercaptopurin
+Tioguanin
 Fludarabin
 Cytarabin
 Gemcitabin
@@ -447,29 +409,106 @@ Cisplatin
 Carboplatin
 Amsacrin
 Irinotecan
-Immunoglobulin
+Antithymocytäres Immunglobulin (Kaninchen)
+Leflunomid
+Basiliximab
 Golimumab
 Azathioprin
+Suxamethonium
+
+7
+8
+
+6
+
+Bemerkung
+
+parenterale Formen
+
+parenterale Formen
+
+parenterale Formen
+ohne J01Z
+
+perorale Formen
+
+Fassung gemäss Ziff. I der V des WBF vom 13. Nov. 2017, in Kraft seit 11. Dez. 2017
+(AS 2017 6661).
+Der ATC-Code (Code des Wirkstoffs im «Anatomical Therapeutic Chemical Classification System») kann in der offiziellen englischen Fassung auf der Website des «Collaborating Centre for Drug Statistics Methodology» der Weltgesundheitsorganisation (WHO)
+unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index. Die Zuteilung der Produkte folgt der ATC-Einteilung des Schweizerischen Heilmittelinstituts.
+
+531.215.32
+
+Meldestelle für lebenswichtige Humanarzneimittel. V
+
+M03AC04
+
+Atracurium
+
+ATC-Code
+
+Wirkstoff
+
+M03AC09
+M03CA01
+N01AB07
+N01AF03
+N01AH
+N01AX03
+N01AX10
+N01BB02
+N01BB03
+N01BB04
+N02AA01
+N02AA03
+N02AA04
+N02AA05
+N02AA55
+N02AB02
+N02AB03
+N07BC02
+N03AX18
+N05BA01
+
+Rocuronium
 Dantrolen
 Desfluran
-Ketamin
 Thiopental
+Fentanyl und Derivate
+Ketamin
+Propofol
 Lidocain
 Mepivacain
 Prilocain
+Morphin
+Hydromorphon
+Nicomorphin
+Oxycodon
+Oxycodon und Naloxon
+Pethidin
+Fentanyl
+Methadon
 Lacosamid
 Diazepam
 
 N05BA06
+R03CC02
+R03CC05
+S01AD03
 S01JA01
 V03AB14
+V03AB35
 V03AF03
 V08AB05
 V08CA02
 
 Lorazepam
-Fluorescin
+Salbutamol
+Hexoprenalin
+Aciclovir
+Fluorescein
 Protamin
+Sugammadex
 Calciumfolinat/Folinsäure
 Iopromid
 Gadotersäure
@@ -477,10 +516,14 @@ Gadotersäure
 Bemerkung
 
 parenterale Formen
+parenterale Formen
 
 parenterale Formen und
 Tropfen
 parenterale Formen
+parenterale Formen
+Augensalbe
+Augentropfen
 
 7
 
