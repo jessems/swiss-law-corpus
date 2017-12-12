@@ -4,394 +4,170 @@ sr: "0.973.241.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/378"
 title: "Accordo quadro del 20 dicembre 2007 tra il Consiglio federale svizzero e il Governo dell'Ungheria concernente l'attuazione del programma di cooperazione tra la Svizzera e l'Ungheria destinato a ridurre le disparità economiche e sociali all'interno dell'Unione europea allargata (con Appendici)"
 lang: "it"
-version: "2016-09-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/378/20160902/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-378-20160902-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/378/20171213/it/xml/fedlex-data-admin-ch-eli-cc-2008-378-20171213-it-xml-7.xml"
+format: "akn"
 ---
 
-Traduzione1
-
 0.973.241.81
 
-Accordo quadro
-tra il Consiglio federale svizzero e il Governo dell’Ungheria
-concernente l’attuazione del programma di cooperazione
-tra la Svizzera e l’Ungheria destinato a ridurre le disparità economiche
-e sociali all’interno dell’Unione europea allargata
-Concluso il 20 dicembre 2007
-Entrato in vigore mediante scambio di note il 22 maggio 2008
+<sup></sup>RU **2008** 2725
 
-(Stato 2 settembre 2016)
+Traduzione
 
-Il Consiglio federale svizzero
-(in seguito denominato «Svizzera»)
-e
-il Governo dell’Ungheria
-(in seguito denominato «Ungheria»)
+Accordo quadro<br>tra il Consiglio federale svizzero e il Governo dell’Ungheria <br>concernente l’attuazione del programma di cooperazione tra <br>la Svizzera e l’Ungheria destinato a ridurre le disparità economiche <br>e sociali all’interno dell’Unione europea allargata
+
+Concluso il 20 dicembre 2007<br>Entrato in vigore mediante scambio di note il 22 maggio 2008
+
+(Stato 13 dicembre 2017)
+
+Il Consiglio federale svizzero<br>(in seguito denominato «Svizzera»)<br>e<br>il Governo dell’Ungheria<br>(in seguito denominato «Ungheria»)
+
 in seguito congiuntamente denominati «Parti»,
-consapevoli dell’importanza che l’allargamento dell’Unione europea riveste per la
-stabilità e la prosperità in Europa,
-a testimonianza della solidarietà della Svizzera nei confronti dell’Unione europea
-quanto agli sforzi compiuti da quest’ultima per ridurre le disparità economiche e
-sociali al suo interno,
-facendo assegnamento sul fruttuoso rapporto di collaborazione tra i due Paesi durante il processo di transizione che ha condotto l’Ungheria ad essere ammessa in seno
-all’Unione europea,
+
+consapevoli dell’importanza che l’allargamento dell’Unione europea riveste per la stabilità e la prosperità in Europa,
+
+a testimonianza della solidarietà della Svizzera nei confronti dell’Unione europea quanto agli sforzi compiuti da quest’ultima per ridurre le disparità economiche e sociali al suo interno,
+
+facendo assegnamento sul fruttuoso rapporto di collaborazione tra i due Paesi durante il processo di transizione che ha condotto l’Ungheria ad essere ammessa in seno all’Unione europea,
+
 avendo riguardo ai rapporti di amicizia che uniscono i due Paesi,
+
 desiderosi di rafforzare ulteriormente detti rapporti di amicizia e la proficua collaborazione tra i due Paesi,
+
 volendo favorire la crescita sociale ed economica in Ungheria,
-considerato che in un Memorandum d’intesa sottoscritto con l’Unione europea il
-27 febbraio 20062 (in seguito denominato «Memorandum d’intesa») il Consiglio
-federale ha espresso l’intenzione della Svizzera di stanziare un contributo di un
-importo sino a 1 000 000 000 di franchi (un miliardo di franchi) per ridurre le disparità economiche e sociali all’interno dell’Unione europea allargata,
+
+considerato che in un Memorandum d’intesa sottoscritto con l’Unione europea il 27 febbraio 2006[^1] (in seguito denominato «Memorandum d’intesa») il Consiglio federale ha espresso l’intenzione della Svizzera di stanziare un contributo di un importo sino a 1 000 000 000 di franchi (un miliardo di franchi) per ridurre le disparità economiche e sociali all’interno dell’Unione europea allargata,
+
 convengono quanto segue:
 
-RU 2008 2725
-1
-Dal testo originale inglese.
-2
-Non pubblicato nella RU.
+###### Art. 1 Definizioni
 
-1
+Ai fini del presente Accordo valgono, sempreché il contesto non richieda un’interpretazione diversa, le seguenti definizioni:
 
-0.973.241.81
-Art. 1
+- – «contributo»: contributo finanziario non rimborsabile concesso dalla Svizzera in virtù dell’Accordo;
+- – «progetto»: progetto o programma specifico o un’altra attività correlata nel quadro del presente Accordo. Un programma consiste in una serie di progetti accomunati da un tema comune o da obiettivi condivisi;
+- – «stanziamento»: assegnazione di un certo importo del contributo a un progetto approvato dalle Parti;
+- – «accordo di progetto»: accordo tra le Parti, e se necessario tra ulteriori parti contraenti, concernente la realizzazione di un progetto approvato dalle Parti;
+- – «Unità di coordinamento nazionale» (UCN): organismo ungherese incaricato del coordinamento del Programma di cooperazione svizzero-ungherese;
+- – «organismo intermediario»: qualsiasi ente pubblico o privato che agisce sotto la responsabilità dell’UCN o che adempie compiti per conto di quest’ultima nei riguardi di agenzie operative che realizzano progetti;
+- – «organismo esecutore»: qualsiasi autorità pubblica, società pubblica o privata oppure organizzazione riconosciuta dalle Parti e incaricata di realizzare un progetto specifico finanziato in virtù del presente Accordo;
+- – «accordo di attuazione»: accordo tra l’UCN e/o l’organismo intermediario e l’organismo esecutore per l’attuazione del progetto;
+- – «aiuto globale»: fondo costituito per uno scopo ben definito a sostegno di organizzazioni o istituzioni e che facilita un’amministrazione efficiente dal profilo dei costi, principalmente in programmi composti di numerosi piccoli progetti;
+- – «meccanismo di finanziamento della preparazione dei progetti»: dispositivo che fornisce sostegno finanziario per l’allestimento delle proposte di progetto finale;
+- – «fondo di assistenza tecnica»: fondo destinato a finanziare l’adempimento dei compiti svolti a titolo supplementare dalle autorità ungheresi ed esclusivamente ai fini della destinazione del contributo;
+- – «fondo borse di studio»: fondo destinato a finanziare le borse di studio a favore di studenti e ricercatori ungheresi ammessi a istituti superiori d’insegnamento e di ricerca in Svizzera.
 
-Aiuto finanziario a singoli paesi
+###### Art. 2 Scopi
 
-Definizioni
+<sup>1.</sup> Le Parti intendono promuovere la riduzione delle disparità economiche e sociali all’interno dell’Unione europea allargata mediante progetti convenuti di comune accordo tra le Parti e in linea con il Memorandum d’intesa e il Quadro concettuale per il Programma di cooperazione tra la Svizzera e l’Ungheria illustrato nell’Appendice 1[^2] del presente Accordo.
 
-Ai fini del presente Accordo valgono, sempreché il contesto non richieda
-un’interpretazione diversa, le seguenti definizioni:
-–
+<sup>2.</sup> Scopo del presente Accordo è di istituire un quadro di norme e procedure per la pianificazione e la realizzazione della cooperazione tra le Parti.
 
-«contributo»: contributo finanziario non rimborsabile concesso dalla Svizzera in virtù dell’Accordo;
+###### Art. 3 Entità del contributo
 
-–
+<sup>1.</sup> La Svizzera accetta di concedere all’Ungheria, in vista della riduzione delle disparità economiche e sociali all’interno dell’Unione europea allargata, un contributo non rimborsabile di un importo sino a 130,738 milioni di franchi svizzeri (centotrenta milioni e settecentotrentottomila franchi svizzeri) per un periodo di stanziamento di cinque anni e per un periodo di erogazione di dieci anni a decorrere dalla data di approvazione del contributo da parte del Parlamento svizzero, vale a dire dal 14 giugno 2007.
 
-«progetto»: progetto o programma specifico o un’altra attività correlata nel
-quadro del presente Accordo. Un programma consiste in una serie di progetti
-accomunati da un tema comune o da obiettivi condivisi;
+<sup>2.</sup> La Svizzera accetterà le proposte di progetto finale presentate per lo stanziamento di fondi conformemente al capitolo 2 dell’Appendice 2[^3] fino a due mesi prima della fine del periodo di stanziamento.
 
-–
+<sup>3.</sup> I fondi non stanziati durante il periodo di stanziamento non saranno più a disposizione per il Programma di cooperazione tra la Svizzera e l’Ungheria.
 
-«stanziamento»: assegnazione di un certo importo del contributo a un progetto approvato dalle Parti;
+###### Art. 4 Campo d’applicazione
 
-–
+Le disposizioni del presente Accordo si applicano ai progetti nazionali e transnazionali finanziati dalla Svizzera o da essa cofinanziati insieme ad altre istituzioni multilaterali e ad altri donatori, e realizzati da un organismo esecutore approvato di comune accordo dalle Parti.
 
-«accordo di progetto»: accordo tra le Parti, e se necessario tra ulteriori parti
-contraenti, concernente la realizzazione di un progetto approvato dalle Parti;
+###### Art. 5 Destinazione del contributo
 
-–
+<sup>1.</sup>
 
-«Unità di coordinamento nazionale» (UCN): organismo ungherese incaricato
-del coordinamento del Programma di cooperazione svizzero-ungherese;
+Il contributo deve essere destinato al finanziamento di progetti e può assumere una delle forme seguenti:
 
-–
+- a) sostegno finanziario, in particolare sovvenzioni, linee di credito, forme di garanzia, assunzione di partecipazioni, mutui e assistenza tecnica;
+- b) aiuti globali;
+- c) meccanismo di finanziamento della preparazione di progetti;
+- d) fondo di assistenza tecnica;
+- e) borse di studio.
 
-«organismo intermediario»: qualsiasi ente pubblico o privato che agisce sotto la responsabilità dell’UCN o che adempie compiti per conto di quest’ultima nei riguardi di agenzie operative che realizzano progetti;
+<sup>2.</sup> Il contributo deve essere impiegato conformemente agli scopi, ai principi, alle strategie e alle priorità geografiche e tematiche definiti nel Quadro concettuale figurante nell’Appendice 1.
 
-–
+<sup>3.</sup> Il 5 per cento del contributo è impiegato dalla Svizzera per coprire i costi amministrativi del presente Accordo. Essi comprendono, tra l’altro, le spese per il personale e i consulenti, l’infrastruttura amministrativa, le missioni, il monitoraggio e le valutazioni.
 
-«organismo esecutore»: qualsiasi autorità pubblica, società pubblica o privata oppure organizzazione riconosciuta dalle Parti e incaricata di realizzare un
-progetto specifico finanziato in virtù del presente Accordo;
+<sup>4.</sup> Il contributo, sotto forma di sovvenzione, non deve superare il 60 per cento del totale dei costi ammissibili del progetto, ad eccezione dei progetti che beneficiano di un finanziamento supplementare sotto forma di stanziamenti di bilancio concessi da autorità nazionali, regionali o locali; in tali casi, il contributo svizzero non deve superare l’85 per cento del totale dei costi ammissibili. I progetti di consolidamento istituzionale e di assistenza tecnica o realizzati da organizzazioni non governative e il sostegno finanziario concesso a beneficio del settore privato (linee di credito, garanzie, partecipazioni al capitale e al debito) possono essere finanziati integralmente con il contributo svizzero.
 
-–
+<sup>5.</sup> Le spese seguenti non sono ammissibili per la concessione di aiuti: le spese incorse prima della data di stanziamento secondo il Progetto, interessi su debiti, acquisto di terreni, spese di personale del Governo ungherese e tasse sul valore aggiunto recuperabili, come specificato nell’articolo 7 del presente Accordo.
 
-«accordo di attuazione»: accordo tra l’UCN e/o l’organismo intermediario e
-l’organismo esecutore per l’attuazione del progetto;
+###### Art. 6 Coordinamento e procedure
 
-–
+<sup>1.</sup> Per garantire che i progetti abbiano il massimo impatto possibile ed evitare doppioni e sovrapposizioni con progetti finanziati mediante fondi strutturali e/o di coesione o con fondi provenienti da qualsiasi altra fonte, le Parti assicurano un coordinamento efficace e si scambiano le informazioni necessarie a tal fine.
 
-«aiuto globale»: fondo costituito per uno scopo ben definito a sostegno di
-organizzazioni o istituzioni e che facilita un’amministrazione efficiente dal
-profilo dei costi, principalmente in programmi composti di numerosi piccoli
-progetti;
+<sup>2.</sup> Tutta la corrispondenza tra le Parti, rapporti e documentazione di progetto inclusi, deve essere redatta in lingua inglese.
 
-–
+<sup>3.</sup> In linea di massima, ogni progetto deve essere assoggettato a un accordo di progetto che definisca sia le condizioni della concessione degli aiuti, sia i ruoli e le responsabilità delle parti contraenti.
 
-«meccanismo di finanziamento della preparazione dei progetti»: dispositivo
-che fornisce sostegno finanziario per l’allestimento delle proposte di progetto finale;
+<sup>4.</sup> L’Ungheria è responsabile dell’individuazione dei progetti da finanziare con il contributo. La Svizzera può presentare proposte all’Ungheria per i progetti da finanziare, tra cui progetti di istituzioni multilaterali, nazionali o transnazionali. Le norme e procedure applicabili alla selezione e alla realizzazione dei progetti sono definite nell’Appendice 2 e, per quanto riguarda gli aiuti globali, il meccanismo di finanziamento per la preparazione di progetti, il fondo di assistenza tecnica e il fondo borse di studio, nell’Appendice 3[^4].
 
-–
+<sup>5.</sup> Tutti i progetti devono essere promossi dall’Ungheria e approvati dalla Svizzera. Le Parti attribuiscono grande importanza al monitoraggio, alla valutazione e all’audit dei progetti e del Programma di cooperazione tra la Svizzera e l’Ungheria conformemente a quanto previsto nell’Appendice 2. La Svizzera, o qualsiasi terza parte da essa delegata, ha il diritto di effettuare le visite, i monitoraggi, i controlli, gli audit e le valutazioni che ritiene opportuni riguardo a tutte le attività e procedure in rapporto con la realizzazione di progetti finanziati con il contributo. L’Ungheria è tenuta a fornire tutte le informazioni richieste o utili e a intraprendere o a fare intraprendere tutti i passi necessari per consentire la regolare attuazione di tali mandati.
 
-«fondo di assistenza tecnica»: fondo destinato a finanziare l’adempimento
-dei compiti svolti a titolo supplementare dalle autorità ungheresi ed esclusivamente ai fini della destinazione del contributo;
+<sup>6.</sup> All’entrata in vigore del presente Accordo, l’Ungheria aprirà un conto bancario separato presso il Tesoro di Stato ungherese sul quale saranno depositati i fondi provenienti dal contributo svizzero. I costi amministrativi della Svizzera di cui all’articolo 5 paragrafo 3 del presente Accordo non sono gestiti attraverso questo conto. Gli interessi netti accumulati sono comunicati annualmente alla Svizzera.
 
-–
+<sup>7.</sup> Le procedure di pagamento sono definite nel capitolo 4 dell’Appendice 2 del presente Accordo.
 
-«fondo borse di studio»: fondo destinato a finanziare le borse di studio a
-favore di studenti e ricercatori ungheresi ammessi a istituti superiori
-d’insegnamento e di ricerca in Svizzera.
+###### Art. 7 Imposta sul valore aggiunto e altre tasse o emolumenti
 
-Art. 2
+<sup>1.</sup> L’imposta sul valore aggiunto (IVA) deve essere considerata come spesa ammissibile soltanto se realmente e definitivamente a carico dell’organismo esecutore. L’IVA che sia in qualche modo recuperabile non deve essere considerata spesa ammissibile, nemmeno se non viene effettivamente recuperata dall’organismo esecutore o dal destinatario finale.
 
-Scopi
+<sup>2.</sup> Altri tributi, tasse o emolumenti, e in special modo le imposte dirette e i contributi a favore delle assicurazioni sociali su salari e compensi saranno considerati spesa ammissibile soltanto se realmente e definitivamente a carico dall’organismo esecutore.
 
-1. Le Parti intendono promuovere la riduzione delle disparità economiche e sociali
-all’interno dell’Unione europea allargata mediante progetti convenuti di comune
-accordo tra le Parti e in linea con il Memorandum d’intesa e il Quadro concettuale
+###### Art. 8 Incontri annuali e rapporti
 
-2
+<sup>1.</sup> Per garantire l’efficace attuazione del Programma di cooperazione tra la Svizzera e l’Ungheria, le Parti convengono di tenere incontri annuali. Il primo incontro deve aver luogo entro un anno dall’inizio dell’applicazione del presente Accordo.
 
-Attuazione del programma di cooperazione destinato
-a ridurre le disparità economiche e sociali all’interno dell’UE.
-Acc. quadro con l’Ungheria
+<sup>2.</sup> L’Ungheria organizza gli incontri in cooperazione con la Svizzera. Un mese prima dell’incontro l’UCN presenta un rapporto annuale. Il rapporto deve contenere segnatamente almeno gli oggetti elencati nell’Appendice 2.
 
-0.973.241.81
+<sup>3.</sup> Dopo l’ultimo pagamento secondo il presente Accordo, l’Ungheria presenta alla Svizzera un rapporto finale contenente una valutazione sulla realizzazione dello scopo del presente Accordo e un conto finanziario finale sull’impiego del contributo, basato sulle revisioni contabili dei progetti.
 
-per il Programma di cooperazione tra la Svizzera e l’Ungheria illustrato nell’Appendice 1 del presente Accordo.
-2. Scopo del presente Accordo è di istituire un quadro di norme e procedure per la
-pianificazione e la realizzazione della cooperazione tra le Parti.
-Art. 3
+###### Art. 9 Autorità competenti
 
-Entità del contributo
+<sup>1.</sup> L’Ungheria ha autorizzato il proprio Ente di sviluppo nazionale ad agire per suo conto come UCN ai fini del Programma di cooperazione tra la Svizzera e l’Ungheria. L’UCN si assume la responsabilità ultima per la gestione del contributo in Ungheria, ivi compresa la responsabilità per il controllo finanziario e l’audit.
 
-1. La Svizzera accetta di concedere all’Ungheria, in vista della riduzione delle
-disparità economiche e sociali all’interno dell’Unione europea allargata, un contributo non rimborsabile di un importo sino a 130,738 milioni di franchi svizzeri
-(centotrenta milioni e settecentotrentottomila franchi svizzeri) per un periodo di
-stanziamento di cinque anni e per un periodo di erogazione di dieci anni a decorrere
-dalla data di approvazione del contributo da parte del Parlamento svizzero, vale a
-dire dal 14 giugno 2007.
-2. La Svizzera accetterà le proposte di progetto finale presentate per lo stanziamento
-di fondi conformemente al capitolo 2 dell’Appendice 2 fino a due mesi prima della
-fine del periodo di stanziamento.
-3. I fondi non stanziati durante il periodo di stanziamento non saranno più a disposizione per il Programma di cooperazione tra la Svizzera e l’Ungheria.
-Art. 4
-
-Campo d’applicazione
-
-Le disposizioni del presente Accordo si applicano ai progetti nazionali e transnazionali finanziati dalla Svizzera o da essa cofinanziati insieme ad altre istituzioni multilaterali e ad altri donatori, e realizzati da un organismo esecutore approvato di
-comune accordo dalle Parti.
-Art. 5
-
-Destinazione del contributo
-
-1. Il contributo deve essere destinato al finanziamento di progetti e può assumere
-una delle forme seguenti:
-a)
-
-sostegno finanziario, in particolare sovvenzioni, linee di credito, forme di
-garanzia, assunzione di partecipazioni, mutui e assistenza tecnica;
-
-b)
-
-aiuti globali;
-
-c)
-
-meccanismo di finanziamento della preparazione di progetti;
-
-d)
-
-fondo di assistenza tecnica;
-
-e)
-
-borse di studio.
-
-2. Il contributo deve essere impiegato conformemente agli scopi, ai principi, alle
-strategie e alle priorità geografiche e tematiche definiti nel Quadro concettuale
-figurante nell’Appendice 1.
-3. Il 5 per cento del contributo è impiegato dalla Svizzera per coprire i costi amministrativi del presente Accordo. Essi comprendono, tra l’altro, le spese per il perso3
-
-0.973.241.81
-
-Aiuto finanziario a singoli paesi
-
-nale e i consulenti, l’infrastruttura amministrativa, le missioni, il monitoraggio e le
-valutazioni.
-4. Il contributo, sotto forma di sovvenzione, non deve superare il 60 per cento del
-totale dei costi ammissibili del progetto, ad eccezione dei progetti che beneficiano di
-un finanziamento supplementare sotto forma di stanziamenti di bilancio concessi da
-autorità nazionali, regionali o locali; in tali casi, il contributo svizzero non deve
-superare l’85 per cento del totale dei costi ammissibili. I progetti di consolidamento
-istituzionale e di assistenza tecnica o realizzati da organizzazioni non governative e
-il sostegno finanziario concesso a beneficio del settore privato (linee di credito,
-garanzie, partecipazioni al capitale e al debito) possono essere finanziati integralmente con il contributo svizzero.
-5. Le spese seguenti non sono ammissibili per la concessione di aiuti: le spese
-incorse prima della data di stanziamento secondo il Progetto, interessi su debiti,
-acquisto di terreni, spese di personale del Governo ungherese e tasse sul valore
-aggiunto recuperabili, come specificato nell’articolo 7 del presente Accordo.
-Art. 6
-
-Coordinamento e procedure
-
-1. Per garantire che i progetti abbiano il massimo impatto possibile ed evitare doppioni e sovrapposizioni con progetti finanziati mediante fondi strutturali e/o di
-coesione o con fondi provenienti da qualsiasi altra fonte, le Parti assicurano un
-coordinamento efficace e si scambiano le informazioni necessarie a tal fine.
-2. Tutta la corrispondenza tra le Parti, rapporti e documentazione di progetto inclusi, deve essere redatta in lingua inglese.
-3. In linea di massima, ogni progetto deve essere assoggettato a un accordo di
-progetto che definisca sia le condizioni della concessione degli aiuti, sia i ruoli e le
-responsabilità delle parti contraenti.
-4. L’Ungheria è responsabile dell’individuazione dei progetti da finanziare con il
-contributo. La Svizzera può presentare proposte all’Ungheria per i progetti da finanziare, tra cui progetti di istituzioni multilaterali, nazionali o transnazionali. Le norme
-e procedure applicabili alla selezione e alla realizzazione dei progetti sono definite
-nell’Appendice 2 e, per quanto riguarda gli aiuti globali, il meccanismo di finanziamento per la preparazione di progetti, il fondo di assistenza tecnica e il fondo borse
-di studio, nell’Appendice 3.
-5. Tutti i progetti devono essere promossi dall’Ungheria e approvati dalla Svizzera.
-Le Parti attribuiscono grande importanza al monitoraggio, alla valutazione e
-all’audit dei progetti e del Programma di cooperazione tra la Svizzera e l’Ungheria
-conformemente a quanto previsto nell’Appendice 2. La Svizzera, o qualsiasi terza
-parte da essa delegata, ha il diritto di effettuare le visite, i monitoraggi, i controlli, gli
-audit e le valutazioni che ritiene opportuni riguardo a tutte le attività e procedure in
-rapporto con la realizzazione di progetti finanziati con il contributo. L’Ungheria è
-tenuta a fornire tutte le informazioni richieste o utili e a intraprendere o a fare intraprendere tutti i passi necessari per consentire la regolare attuazione di tali mandati.
-6. All’entrata in vigore del presente Accordo, l’Ungheria aprirà un conto bancario
-separato presso il Tesoro di Stato ungherese sul quale saranno depositati i fondi
-4
-
-Attuazione del programma di cooperazione destinato
-a ridurre le disparità economiche e sociali all’interno dell’UE.
-Acc. quadro con l’Ungheria
-
-0.973.241.81
-
-provenienti dal contributo svizzero. I costi amministrativi della Svizzera di cui
-all’articolo 5 paragrafo 3 del presente Accordo non sono gestiti attraverso questo
-conto. Gli interessi netti accumulati sono comunicati annualmente alla Svizzera.
-7. Le procedure di pagamento sono definite nel capitolo 4 dell’Appendice 2 del
-presente Accordo.
-Art. 7
-
-Imposta sul valore aggiunto e altre tasse o emolumenti
-
-1. L’imposta sul valore aggiunto (IVA) deve essere considerata come spesa ammissibile soltanto se realmente e definitivamente a carico dell’organismo esecutore.
-L’IVA che sia in qualche modo recuperabile non deve essere considerata spesa
-ammissibile, nemmeno se non viene effettivamente recuperata dall’organismo
-esecutore o dal destinatario finale.
-2. Altri tributi, tasse o emolumenti, e in special modo le imposte dirette e i contributi a favore delle assicurazioni sociali su salari e compensi saranno considerati spesa
-ammissibile soltanto se realmente e definitivamente a carico dall’organismo esecutore.
-Art. 8
-
-Incontri annuali e rapporti
-
-1. Per garantire l’efficace attuazione del Programma di cooperazione tra la Svizzera
-e l’Ungheria, le Parti convengono di tenere incontri annuali. Il primo incontro deve
-aver luogo entro un anno dall’inizio dell’applicazione del presente Accordo.
-2. L’Ungheria organizza gli incontri in cooperazione con la Svizzera. Un mese
-prima dell’incontro l’UCN presenta un rapporto annuale. Il rapporto deve contenere
-segnatamente almeno gli oggetti elencati nell’Appendice 2.
-3. Dopo l’ultimo pagamento secondo il presente Accordo, l’Ungheria presenta alla
-Svizzera un rapporto finale contenente una valutazione sulla realizzazione dello
-scopo del presente Accordo e un conto finanziario finale sull’impiego del contributo,
-basato sulle revisioni contabili dei progetti.
-Art. 9
-
-Autorità competenti
-
-1. L’Ungheria ha autorizzato il Gabinetto del Primo ministro ad agire per suo conto
-come UCN ai fini del Programma di cooperazione tra la Svizzera e l’Ungheria.
-L’UCN si assume la responsabilità ultima per la gestione del contributo in Ungheria,
-ivi compresa la responsabilità per il controllo finanziario e l’audit.3
-2. La Svizzera ha autorizzato:
-–
-
-il Dipartimento federale degli affari esteri, rappresentato dalla Direzione
-svizzera dello sviluppo e della cooperazione (DSC);
-e
-
-3
-
-Nuovo testo giusta la mod. accettata mediante scambio di note dei 1° giu. e 20 lug. 2016,
-in vigore il 2 set. 2016 (RU 2016 2963).
-
-5
-
-0.973.241.81
-
-Aiuto finanziario a singoli paesi
-
-il Dipartimento federale dell’economia4, rappresentato dalla Segreteria di
-Stato dell’economia (SECO),
-
-–
-
-ad agire per suo conto ai fini dell’attuazione del Programma di cooperazione tra la
-Svizzera e l’Ungheria.
+<sup>2.</sup>
+
+La Svizzera ha autorizzato:
+
+- – il Dipartimento federale degli affari esteri, rappresentato dalla Direzione svizzera dello sviluppo e della cooperazione (DSC); e
+- – il Dipartimento federale dell’economia[^5], rappresentato dalla Segreteria di Stato dell’economia (SECO),
+
+ad agire per suo conto ai fini dell’attuazione del Programma di cooperazione tra la Svizzera e l’Ungheria.
+
 I progetti sono assegnati all’uno o all’altro ente secondo i rispettivi ambiti di competenza.
-3. L’Ambasciata svizzera funge da punto di contatto per le UCN per quanto riguarda l’informazione ufficiale sul contributo. Le autorità competenti possono mantenere
-contatti diretti per le comunicazioni correnti.
-4. Le Parti si riservano il diritto di modificare unilateralmente le autorità competenti
-o di decidere in merito alla riassegnazione dei compiti previa consultazione con la
-controparte.5
-Art. 10
 
-Comuni preoccupazioni
+<sup>3.</sup> L’Ambasciata svizzera funge da punto di contatto per le UCN per quanto riguarda l’informazione ufficiale sul contributo. Le autorità competenti possono mantenere contatti diretti per le comunicazioni correnti.
 
-Le Parti condividono una comune preoccupazione in materia di lotta contro la corruzione, la quale compromette il buon governo e il corretto impiego delle risorse
-necessarie allo sviluppo e inoltre mette in pericolo la libera e leale concorrenza
-basata sul prezzo e sulla qualità. Esse affermano dunque la loro volontà di unire gli
-sforzi per lottare contro la corruzione e dichiarano in particolare che ogni offerta,
-dono, pagamento, compenso o vantaggio di qualsiasi tipo, concesso direttamente o
-indirettamente a qualsivoglia persona in vista di farsi aggiudicare un mandato o un
-contratto nell’ambito del presente Accordo, sarà interpretato come atto illecito o
-pratica corrotta. Qualsiasi atto di tale natura potrà costituire ragione sufficiente a
-giustificare la disdetta o l’annullamento del presente Accordo, del pertinente accordo
-di progetto o dell’assegnazione del conseguente aiuto oppure ad adottare qualsiasi
-misura correttiva prevista dalla legge applicabile.
-Art. 11
+###### Art. 10 Comuni preoccupazioni
 
-Disposizioni finali
+Le Parti condividono una comune preoccupazione in materia di lotta contro la corruzione, la quale compromette il buon governo e il corretto impiego delle risorse necessarie allo sviluppo e inoltre mette in pericolo la libera e leale concorrenza basata sul prezzo e sulla qualità. Esse affermano dunque la loro volontà di unire gli sforzi per lottare contro la corruzione e dichiarano in particolare che ogni offerta, dono, pagamento, compenso o vantaggio di qualsiasi tipo, concesso direttamente o indirettamente a qualsivoglia persona in vista di farsi aggiudicare un mandato o un contratto nell’ambito del presente Accordo, sarà interpretato come atto illecito o pratica corrotta. Qualsiasi atto di tale natura potrà costituire ragione sufficiente a giustificare la disdetta o l’annullamento del presente Accordo, del pertinente accordo di progetto o dell’assegnazione del conseguente aiuto oppure ad adottare qualsiasi misura correttiva prevista dalla legge applicabile.
 
-1. Le Appendici 1, 2 e 3 costituiscono parte integrante del presente Accordo.
-2. Le controversie derivanti dall’applicazione del presente Accordo saranno risolte
-per via diplomatica.
-3. Le modifiche al presente Accordo devono rivestire la forma scritta ed essere
-adottate di reciproco accordo tra le Parti seguendo le loro rispettive procedure. Le
-modifiche alle Appendici 1, 2 e 3 devono rivestire la forma scritta ed essere adottate
-di reciproco accordo tra le autorità competenti ai sensi dell’articolo 9.
-4. Il presente Accordo può essere denunciato in ogni momento per scritto da una
-delle Parti con preavviso di sei mesi. In tal caso, le disposizioni dell’Accordo continueranno a essere applicabili agli accordi di progetto conclusi prima della denuncia
-4
-5
+###### Art. 11 Disposizioni finali
 
-6
+<sup>1.</sup> Le Appendici 1, 2 e 3 costituiscono parte integrante del presente Accordo.
 
-Ora: Dipartimento federale dell’economia, della formazione e della ricerca
-(RU 2012 3631).
-Introdotto dalla mod. accettata mediante scambio di note dei 1° giu. e 20 lug. 2016, in
-vigore il 2 set. 2016 (RU 2016 2963).
+<sup>2.</sup> Le controversie derivanti dall’applicazione del presente Accordo saranno risolte per via diplomatica.
 
-Attuazione del programma di cooperazione destinato
-a ridurre le disparità economiche e sociali all’interno dell’UE.
-Acc. quadro con l’Ungheria
+<sup>3.</sup> Le modifiche al presente Accordo devono rivestire la forma scritta ed essere adottate di reciproco accordo tra le Parti seguendo le loro rispettive procedure. Le modifiche alle Appendici 1, 2 e 3 devono rivestire la forma scritta ed essere adottate di reciproco accordo tra le autorità competenti ai sensi dell’articolo 9.
 
-0.973.241.81
+<sup>4.</sup> Il presente Accordo può essere denunciato in ogni momento per scritto da una delle Parti con preavviso di sei mesi. In tal caso, le disposizioni dell’Accordo continueranno a essere applicabili agli accordi di progetto conclusi prima della denuncia dell’Accordo. Le Parti decideranno di reciproco accordo in merito alle altre conseguenze della denuncia.
 
-dell’Accordo. Le Parti decideranno di reciproco accordo in merito alle altre conseguenze della denuncia.
-5. Il presente Accordo entra in vigore alla data della notifica, da parte di ambedue le
-Parti, dell’avvenuto completamento delle rispettive procedure di approvazione.
-L’Accordo copre un periodo di stanziamento di cinque anni e un periodo di erogazione di dieci anni. Si applica fino alla presentazione da parte dell’Ungheria del
-rapporto finale sul conseguimento degli scopi in essa previsti conformemente
-all’articolo 8 paragrafo 3. Il periodo di stanziamento inizia al momento stabilito
-dall’articolo 3 paragrafo 1. Qualora il periodo di stanziamento dovesse iniziare
-prima dell’entrata in vigore del presente Accordo, le Parti applicheranno l’Accordo a
-titolo provvisorio già à partire dalla data della firma.
+<sup>5.</sup> Il presente Accordo entra in vigore alla data della notifica, da parte di ambedue le Parti, dell’avvenuto completamento delle rispettive procedure di approvazione. L’Accordo copre un periodo di stanziamento di cinque anni e un periodo di erogazione di dieci anni. Si applica fino alla presentazione da parte dell’Ungheria del rapporto finale sul conseguimento degli scopi in essa previsti conformemente all’articolo 8 paragrafo 3. Il periodo di stanziamento inizia al momento stabilito dall’articolo 3 paragrafo 1. Qualora il periodo di stanziamento dovesse iniziare prima dell’entrata in vigore del presente Accordo, le Parti applicheranno l’Accordo a titolo provvisorio già à partire dalla data della firma.
+
 Fatto a Berna, il 20 dicembre 2007, in due esemplari originali in lingua inglese.
 
-Per il
-Consiglio federale svizzero:
+| Per il<br>Consiglio federale svizzero: Micheline Calmy-Rey<br>Doris Leuthard | Per il Governo<br>dell’Ungheria: Gordon Bajnai |
+|---|---|
 
-Per il Governo
-dell’Ungheria:
+Allegati 1 a 3
 
-Micheline Calmy-Rey
-Doris Leuthard
-
-Gordon Bajnai
-
-7
-
-0.973.241.81
-
-Aiuto finanziario a singoli paesi
-
-Appendici 1 a 36
-
-6
-
-8
-
-Le appendici non sono pubblicate nella RU. Sono consultabili al seguene indirizzo
-Internet: www.erweiterungsbeitrag.admin.ch/erweiterungsbeitrag/it/home/laender/
-ungarn1/bilaterales-rahmenabkommen-mit-ungarn.html.
+[^1]: Non pubblicato nella RU.
+[^2]: Non pubblicata nella RU.
+[^3]: Non pubblicata nella RU.
+[^4]: Non pubblicata nella RU.
+[^5]: Ora: Dipartimento federale dell’economia, della formazione e della ricerca (RU 2012 3631).
