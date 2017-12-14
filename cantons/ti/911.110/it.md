@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "911.110"
 title: "Regolamento sul diritto fondiario rurale e sull’affitto agricolo"
 lang: "it"
-version: "2007-06-08"
-source: "https://www.lexfind.ch/tolv/110913/it"
+version: "2017-12-15"
+source: "https://www.lexfind.ch/tolv/110919/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20676"
 format: "pdf"
 ---
 
-8.1.3.1.1
+911.110
+
 Regolamento
 sul diritto fondiario rurale e sull’affitto agricolo
 (del 22 maggio 2007)
@@ -63,9 +64,9 @@ b) il valore attribuito ai subalterni di ogni singolo fondo nella transazione;
 c) l’elenco, con il nome e l’indirizzo, dei titolari dei diritti di attribuzione, di prelazione e di
 compera previsti dalla LDFR o un’attestazione che non vi sono titolari dei menzionati diritti.
 Pubblico bando
-
 1
 
+911.110
 1Il pubblico bando, prescritto dall’art. 64 cpv. 1 lett. f) LDFR, ha una durata minima di
 Art. 5
 15 giorni ed è pubblicato sul Foglio ufficiale cantonale.
@@ -125,9 +126,9 @@ La Sezione può esigere che l’inoltro delle domande di autorizzazione avvenga 
 moduli ufficiali.
 TITOLO 2
 Affitto agricolo
-
 2
 
+911.110
 Capitolo primo
 Autorità competenti
 Sezione dell’agricoltura
@@ -184,12 +185,13 @@ Decisione di accertamento
 Decisione di accertamento
 Art. 19
 La parte che abbia un interesse degno di protezione può chiedere:
-a) alla Sezione di accertare l’ammontare del canone d’affitto;
-
 3
 
+911.110
+a)
 b)
 
+alla Sezione di accertare l’ammontare del canone d’affitto;
 alla Commissione dei fitti agricoli se la riduzione della durata d’affitto, l’affitto particella per
 particella e l’affitto complementare possono essere approvati.
 TITOLO 3
@@ -200,10 +202,10 @@ Tasse
 Tasse
 1Per gli accertamenti e le decisioni presi in applicazione della LDFR e della LAAgr
 Art. 20
-riguardanti il valore di reddito rispettivamente il canone d’affitto agricolo è fissata una tassa
-corrispondente all’1‰ del valore di reddito, ritenuto un minimo di fr. 50.-- e un massimo di fr.
-2000.--. Per ulteriori aggiornamenti è riscossa una tassa corrispondente all’1‰ della differenza tra
-il precedente valore di reddito e quello nuovo.
+riguardanti il valore di reddito rispettivamente il canone d’affitto agricolo la Sezione fissa una tassa
+corrispondente all’1%o del valore di reddito, ritenuto un minimo di fr. 50.- e un massimo di fr.
+2'000.-. Per ulteriori aggiornamenti la Sezione riscuote una tassa corrispondente all’1%o della
+differenza tra il precedente valore di reddito e quello nuovo.1
 2A copertura dei costi derivanti da ulteriori accertamenti e decisioni in base alle normative della
 LDFR e della relativa legge cantonale di applicazione valgono i seguenti importi:
 a) per le divisioni materiali e i frazionamenti ai sensi dell’art. fr. 50.-60 LDFR
@@ -214,8 +216,7 @@ fr. 60.-dell’art. 90 cpv. 1 lett. d) LDFR
 d) per le decisioni di approvazione del valore di reddito ai fr. 70.-sensi dell’art. 90 cpv. 1 lett. e) LDFR
 e) per le autorizzazioni all’acquisto di un’azienda agricola o fr. 80.-di un fondo agricolo ai sensi degli art. 61, 63, 64 e 65
 LDFR e per quelle concernenti il sorpasso del limite di
-1
-aggravio ai sensi dell’art. 90 cpv. 1 lett. c) LDFR
+aggravio ai sensi dell’art. 90 cpv. 1 lett. c) LDFR2
 3Per le decisioni di accertamento di cui all’art. 19 lett. b) è prelevata una tassa di fr. 50.--.
 Capitolo secondo
 Disposizioni transitorie e finali
@@ -226,15 +227,14 @@ fondiario rurale del 16 dicembre 1998 e il regolamento sull’affitto agricolo d
 Entrata in vigore
 Art. 22
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-2
-esecutivi ed entra immediatamente in vigore.
+esecutivi ed entra immediatamente in vigore.3
 
 Pubblicato nel BU 2007, 411.
 
+Cpv. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 453.
+Cpv. modificato dal R 5.6.2007; in vigore dal 8.6.2007 - BU 2007, 481.
+3 Entrata in vigore: 25 maggio 2007 - BU 2007, 411.
 1
 2
-
-Cpv. modificato dal R 5.6.2007; in vigore dal 8.6.2007 - BU 2007, 481.
-Entrata in vigore: 25 maggio 2007 - BU 2007, 411.
 
 4
