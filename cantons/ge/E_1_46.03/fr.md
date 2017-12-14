@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 46.03"
 title: "Règlement sur la mensuration officielle et les cadastres des restrictions de droit public à la propriété foncière, du sous-sol et 3D"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/171931/fr"
+version: "2017-12-15"
+source: "https://www.lexfind.ch/tolv/171933/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31087"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 950 et 954 du code civil suisse, du 10 décembre 1907;
 vu l'ordonnance fédérale sur le registre foncier, du 23 septembre 2011;
 vu l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992;
-vu l'ordonnance technique du DDPS sur la mensuration officielle, du 10 juin 1994;
+vu l'ordonnance technique du Département fédéral de la défense, de la protection de la population et des sports sur la mensuration officielle, du 10 juin 1994;
 vu l'ordonnance fédérale concernant les ingénieurs géomètres, du 21 mai 2008;
 vu la loi fédérale sur la géoinformation, du 5 octobre 2007;
 vu l'ordonnance fédérale sur la géoinformation, du 21 mai 2008;
@@ -73,7 +73,7 @@ fédérales en matière civile, du 11 octobre 2012.
 Chapitre II Mensuration officielle
 Section 1 Généralités
 Art. 4 Données de la mensuration officielle
-1 Les géodonnées de la mensuration officielle sont les données de référence du système d’information du territoire genevois (SITG).
+1 Les géodonnées de la mensuration officielle sont les données de référence du système d’information du territoire à Genève (SITG).
 2 Conformément à l'article 5 de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, elles servent également à l’établissement du plan du registre foncier, des
 états descriptifs des parcelles, du plan de base et du plan de ville.
 Art. 5 Planification et mise en œuvre
@@ -84,11 +84,11 @@ Art. 6 Système et cadre de référence planimétriques
 Le système et le cadre de référence planimétriques CH1903+/MN95 s’appliquent aux données de la mensuration officielle.
 Art. 7 Documentation
 La direction gère et conserve les documents nécessaires à l’établissement et à la mise à jour de la mensuration officielle au sens des articles 63 et 68 et suivants de l'ordonnance
-technique du DDPS sur la mensuration officielle, du 10 juin 1994, les collections de photographies aériennes prises sur tout ou partie du territoire cantonal, ainsi que d’autres
-documentations de base liées aux activités de la direction.
+technique du Département fédéral de la défense, de la protection de la population et des sports sur la mensuration officielle, du 10 juin 1994, les collections de photographies aériennes
+prises sur tout ou partie du territoire cantonal, ainsi que d’autres documentations de base liées aux activités de la direction.
 Art. 8 Archivage et historisation
 1 Les documents des anciennes mensurations sont archivés à la direction en vue de permettre les consultations nécessaires.
-2 L'archivage des données de la mensuration officielle est assuré, dans le cadre de la procédure en place pour les données du système d’information du territoire genevois, d'entente
+2 L'archivage des données de la mensuration officielle est assuré, dans le cadre de la procédure en place pour les données du système d’information du territoire à Genève, d'entente
 avec le service des Archives d'Etat de Genève.
 3 Les données de la mensuration officielle sont organisées afin de permettre leur historisation sous forme numérique selon les dispositions de l’article 13 de l'ordonnance fédérale sur
 la géoinformation, du 21 mai 2008.
@@ -232,8 +232,9 @@ Art. 32 Cas de rejet ou renvoi de dossier
 Les dossiers de mutation annexés à un acte déposé au registre foncier peuvent être renvoyés ou rejetés au sens de l'article 87 de l'ordonnance fédérale sur le registre foncier, du 23
 septembre 2011.
 Art. 33 Niveaux de tolérance
-1 Les niveaux de tolérance au sens de l’article 3 de l'ordonnance technique du DDPS sur la mensuration officielle, du 10 juin 1994, applicables sur le territoire genevois sont identiques
-aux niveaux de tolérance fédéraux, à l’exception des objets « bâtiments ordinaires, bâtiments souterrains et murs », pour lesquels la précision exigée est la même que celle des biensfonds.
+1 Les niveaux de tolérance au sens de l’article 3 de l'ordonnance technique du Département fédéral de la défense, de la protection de la population et des sports sur la mensuration
+officielle, du 10 juin 1994, applicables sur le territoire genevois sont identiques aux niveaux de tolérance fédéraux, à l’exception des objets « bâtiments ordinaires, bâtiments souterrains
+et murs », pour lesquels la précision exigée est la même que celle des biens-fonds.
 2 La délimitation des périmètres des niveaux de tolérance est déterminée périodiquement par la direction.
 Art. 34 Points fixes
 Tout problème relatif aux points fixes, au sens des articles 182 et 183 de la loi d'application du code civil suisse et d'autres lois fédérales en matière civile, du 11 octobre 2012, doit être
@@ -251,8 +252,9 @@ Art. 37 Publicité
 1 Toute personne a le droit de consulter les données et documents de la mensuration officielle et peut en obtenir des extraits,conformément aux articles 10 et suivants de la loi fédérale
 sur la géoinformation, du 5 octobre 2007.
 2 Le géomètre cantonal peut autoriser, en fixant des normes y relatives, l'accès direct du public aux informations de la base de données de la mensuration officielle.
-3 La consultation en ligne, l'extraction et le téléchargement des données de la mensuration officielle se fait via les outils géographiques du système d’information du territoire genevois
-et selon les principes définis dans la loi relative au système d’information du territoire à Genève, du 17 mars 2000, et la charte du système d’information du territoire genevois y relative.
+3 La consultation en ligne, l'extraction et le téléchargement des données de la mensuration officielle se fait via les outils géographiques du système d’information du territoire à Genève
+et selon les principes définis dans la loi relative au système d’information du territoire à Genève, du 17 mars 2000, et la charte du système d’information du territoire à Genève y
+relative.
 4 Demeurent réservées les dispositions applicables à la protection des données et au secret militaire.
 Art. 38 Extraits
 1 Sont des extraits de la mensuration officielle :
@@ -269,13 +271,13 @@ b) des copies du fichier « état descriptif » datées.
 4 Les extraits peuvent être délivrés sous forme électronique au sens de l'article 37 de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992.
 Art. 39 Etat descriptif et plan du registre foncier
 1 Le fichier de l'état descriptif ainsi que le plan du registre foncier sont conservés par la direction comme partie intégrante du registre foncier.
-2 Les surfaces mentionnées sur l'état descriptif ont une valeur indicative liée à la précision des mesures et peuvent être modifiées d'office lors de toute nouvelle mensuration de
 
+2 Les surfaces mentionnées sur l'état descriptif ont une valeur indicative liée à la précision des mesures et peuvent être modifiées d'office lors de toute nouvelle mensuration de
 l'immeuble, de numérisation des points limites ou lors de l'application d'une transformation mathématique.
 3 Les éléments du plan du registre foncier et du fichier des états descriptifs laissés par le droit fédéral à la compétence des cantons sont déterminés par les directives de la direction.
 Art. 40 Utilisation et exploitation
 Le géomètre cantonal peut autoriser, selon les principes définis dans la loi relative au système d’information du territoire à Genève, du 17 mars 2000, et la charte du système
-d’information du territoire genevois y relative, l'utilisation et l'exploitation par le public des informations de la base de données de la mensuration officielle.
+d’information du territoire à Genève y relative, l'utilisation et l'exploitation par le public des informations de la base de données de la mensuration officielle.
 Art. 41 Sécurité et sauvegarde des géodonnées
 1 La direction doit conserver les géodonnées de base de la mensuration officielle de façon à assurer le maintien de leur état et de leur qualité.
 2 Elle sauvegarde les géodonnées de base dans le respect de normes reconnues et conformément à l’état de la technique. Elle veille notamment au transfert périodique des données
@@ -353,8 +355,8 @@ propriété foncière a été certifiée par la direction. L’extrait est authe
 Art. 51 Emoluments
 L’extrait certifié conforme est délivré contre émolument, dont le montant est fixé par le règlement sur le tarif des émoluments du registre foncier et de la mensuration officielle, du 22 juin
 2011.
-Art. 52 Conditions géométriques
 
+Art. 52 Conditions géométriques
 1 Seuls les droites et les arcs de cercle sont autorisés comme éléments géométriques linéaires.
 2 Les données de la mensuration officielle servent de données de base pour construire les éléments géométriques des restrictions de droit public à la propriété foncière.
 3 Toutes transformations mathématiques et améliorations des données de la mensuration officielle sur lesquelles s’appuient des restrictions sont également appliquées d’office aux
@@ -367,7 +369,7 @@ Art. 53 Numérotation des restrictions
 Art. 54 Documentation
 Les services spécialisés gèrent et conservent toute la documentation nécessaire à l’établissement et à la mise à jour du cadastre des restrictions.
 Art. 55 Archivage et historisation
-1 L'archivage des données du cadastre des restrictions est assuré, dans le cadre de la procédure en place pour les données du système d’information du territoire genevois d'entente
+1 L'archivage des données du cadastre des restrictions est assuré, dans le cadre de la procédure en place pour les données du système d’information du territoire à Genève d'entente
 avec les Archives d’Etat de Genève.
 2 Les données du cadastre des restrictions sont organisées afin de permettre leur historisation sous forme numérique selon les dispositions de l’article 13 de l'ordonnance fédérale sur
 la géoinformation, du 21 mai 2008.
@@ -389,8 +391,8 @@ Chapitre V Cadastre 3D
 Art. 58 Modélisation tridimensionnelle numérique du territoire (3D)
 1 La direction est chargée d'acquérir, de gérer et de conserver les données nécessaires à l'établissement et à la mise à jour de la modélisation tridimensionnelle numérique du territoire
 (3D).
-2 Les données du territoire en 3D sont mises à disposition du public via le système d’information du territoire genevois selon les principes de la loi relative au système d’information du
-territoire à Genève, du 17 mars 2000, et la charte du système d’information du territoire genevois y relative.
+2 Les données du territoire en 3D sont mises à disposition du public via le système d’information du territoire à Genève selon les principes de la loi relative au système d’information du
+territoire à Genève, du 17 mars 2000, et la charte du système d’information du territoire à Genève y relative.
 3 La direction est chargée de promouvoir l'usage de la 3D.
 4 Les services de l'Etat sont encouragés à utiliser la 3D pour tous les projets liés à l'aménagement et à la gestion du territoire nécessitant une modélisation.
 5 Toute donnée créée ou modifiée dans ce cadre doit être transmise à la direction selon les formes prévues par ce dernier.
@@ -468,35 +470,29 @@ Office fédéral de l'aviation civile
 Cadastre des sites pollués
 
 art. 32c
-Loi fédérale sur la protection de
-l'environnement
+Loi fédérale sur la protection de l'environnement
 
 Canton – DETA – Service de géologie, sols et déchets
 
 Cadastre des sites pollués – domaine militaire
 
 art. 32 c
-Loi fédérale sur la protection de
-l'environnement
+Loi fédérale sur la protection de l'environnement
 
-Département fédéral de la défense, de la protection de la population et des
-sports
+Département fédéral de la défense, de la protection de la population et
+des sports
 
-Cadastre des sites pollués – domaine des aérodromes
-civils
+Cadastre des sites pollués – domaine des
+aérodromes civils
 
 art. 32c
-Loi fédérale sur la protection de
-l'environnement
+Loi fédérale sur la protection de l'environnement
 
 Office fédéral de l'aviation civile
 
-Cadastre des sites pollués – domaine des transports
+Cadastre des sites pollués – domaine des transports art. 32c
 publics
-
-art. 32c
-Loi fédérale sur la protection de
-l'environnement
+Loi fédérale sur la protection de l'environnement
 
 Office fédéral des transports
 
@@ -535,7 +531,15 @@ Degré de sensibilité au bruit
 art. 43
 Ordonnance sur la protection contre le bruit
 
-Canton – DETA – Service de l'air, du bruit et des rayonnements non ionisants
+Canton – DETA – Service de l'air, du bruit et des rayonnements non
+ionisants
+
+Zones réservées d'aménagement
+
+art. 13C
+Canton – DALE – Office de l'urbanisme (2)
+Loi d'application de la loi fédérale sur l'aménagement du
+territoire
 
 Office de l’urbanisme(1)
 Service du paysage et des forêts (1)
@@ -561,5 +565,10 @@ du sous-sol et 3D
 
 17.05.2016
 
+29.11.2017
+
+15.12.2017
+
 Modifications :
 1. n.t. : annexe (15 e et 16e lignes)
+2. n. : annexe (18 e ligne)
