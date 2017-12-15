@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordonnance de l'OSAV du 21 novembre 2016 instituant des mesures destinées à prévenir l'introduction en Suisse de l'influenza aviaire présente dans certains Etats membres de l'Union européenne"
 lang: "fr"
-version: "2017-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171130-fr-pdf-a.pdf"
+version: "2017-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171216-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 en Suisse de l’influenza aviaire présente dans certains Etats
 membres de l’Union européenne
-du 21 novembre 2016 (Etat le 30 novembre 2017)
+du 21 novembre 2016 (Etat le 16 décembre 2017)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -31,15 +31,16 @@ But et objet
 
 Suisse.
 2 Elle réglemente l’importation de volailles vivantes, de poussins d’un jour, d’œufs à
+
 couver, de viande de volaille et d’œufs de table en provenance de certains États
 membres de l’Union européenne (UE).3
-
 Art. 24
 
 Importation de volailles vivantes, de poussins d’un jour et d’œufs
 à couver: principe
 
 1 L’importation de volailles vivantes, de poussins d’un jour et d’œufs à couver en
+
 provenance des zones de protection, de surveillance et des autres zones réglementées
 figurant en annexe est interdite.
 2 L’importation de poussins d’un jour et d’œufs à couver est admise si les conditions
@@ -335,18 +336,18 @@ Décision d’exécution (UE) 2017/247 de la Commission du
 9 février 2017 concernant des mesures de protection motivées par
 l’apparition de foyers d’influenza aviaire hautement pathogène dans
 certains États membres, JO L 36 du 11.2.2017, p. 62; modifiée en
-dernier lieu par la décision d’exécution (UE) 2017/2175, JO L 306
-du 22.11.2017, p. 31.
+dernier lieu par la décision d’exécution (UE) 2017/2289, JO L 328
+du 12.12.2017, p. 126.
 
-Dans son annexe, la décision d’exécution (UE) 2017/247 liste les zones de protection, zones de surveillance et les autres zones réglementées comme suit:
+Dans son annexe, la décision d’exécution (UE) 2017/247 liste les zones de protection, les zones de surveillance et les autres zones réglementées comme suit:
 Partie A Zones de protection
 Partie B Zones de surveillance
 Partie C Autres zones réglementées.
 
 18
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 28 nov. 2017, en vigueur depuis le
-30 nov. 2017 (RO 2017 6509).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 14 déc. 2017, en vigueur depuis le
+16 déc. 2017 (RO 2017 7265).
 
 5
 
