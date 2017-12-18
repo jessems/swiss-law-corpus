@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/731"
 title: "Ordinanza del 14 ottobre 2015 sui requisiti per i motori di battelli nelle acque svizzere (OMBat)"
 short: "OMBat"
 lang: "it"
-version: "2016-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/731/20160215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-731-20160215-it-pdf-a.pdf"
+version: "2017-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/731/20171219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-731-20171219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nelle acque svizzere
 747.201.3
 
 (OMBat)
-del 14 ottobre 2015 (Stato 15 febbraio 2016)
+del 14 ottobre 2015 (Stato 19 dicembre 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 11, 12 e 56 capoverso 1 della legge federale del 3 ottobre 19751 sulla
@@ -75,6 +75,7 @@ RS 747.201
 3
 
 4
+
 5
 
 2
@@ -134,8 +135,12 @@ Regolamento (CE) n. 692/2008 della Commissione, del 18 luglio 2008, recante attu
 e modifica del regolamento (CE) n. 715/2007 del Parlamento europeo e del Consiglio relativo all’omologazione dei veicoli a motore riguardo alle emissioni dai veicoli passeggeri
 e commerciali leggeri (EUR 5 ed EUR 6) e all’ottenimento di informazioni per la riparazione e la manutenzione del veicolo, GU L 199 del 28.7.2008; modificato da ultimo dal
 regolamento (UE) n. 136/2014, GU L 43 del 13.2.2014, pag. 12.
-Questa norma può essere consultata o acquistata presso l’Associazione svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-Questa norma può essere consultata o acquistata presso l’Associazione svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+Questa norma può essere consultata gratuitamente od ottenuta a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
+Questa norma può essere consultata gratuitamente od ottenuta a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 
 Requisiti per i motori di battelli nelle acque svizzere. O
 
@@ -165,13 +170,6 @@ Documenti di prova e approvazioni
 
 servizio motori da utilizzare su battelli in Svizzera, deve presentare uno dei seguenti
 documenti di prova:
-
-6
-7
-
-8
-9
-
 a.
 
 una dichiarazione di conformità di cui all’articolo 15 paragrafi 1–4 della
@@ -192,11 +190,15 @@ una dichiarazione di conformità in base alla direttiva UE sulle imbarcazioni
 da diporto per i motori ad accensione per compressione destinati alla propulsione di battelli impiegati per il trasporto professionale e la cui potenza non
 rientra nel campo d’applicazione del capitolo 8a RIBR;
 
-d.
-
-una dichiarazione di conformità in base alla direttiva UE sulle imbarcazioni
+d.10 una dichiarazione di conformità in base alla direttiva UE sulle imbarcazioni
 da diporto per i motori ad accensione comandata destinati alla propulsione di
 battelli impiegati per il trasporto professionale.
+6
+7
+
+8
+9
+10
 
 RS 745.1
 Direttiva 2013/53/UE del Parlamento europeo e del Consiglio, del 20 novembre 2013,
@@ -204,6 +206,7 @@ relativa alle imbarcazioni da diporto e alle moto d’acqua e che abroga la dire
 94/25/CE, GU L 354 del 28.12.2013, pag. 90.
 RS 747.201.1
 RS 747.224.131. Non è pubblicato nella RU.
+La correzione del 19 dic. 2017 concerne soltanto il testo francese (RU 2017 7641).
 
 3
 
@@ -225,15 +228,15 @@ Equivalenza di altri documenti di prova
 nibile uno dei seguenti documenti di prova:
 a.
 
-un certificato di omologazione secondo la direttiva 97/68/CE10;
+un certificato di omologazione secondo la direttiva 97/68/CE11;
 
 b.
 
-un certificato di omologazione secondo il regolamento (CE) n. 595/200911;
+un certificato di omologazione secondo il regolamento (CE) n. 595/200912;
 
 c.
 
-una perizia di omologazione dei gas di scarico di cui all’allegato C del regolamento del 13 gennaio 197612 della Navigazione sul lago di Costanza.
+una perizia di omologazione dei gas di scarico di cui all’allegato C del regolamento del 13 gennaio 197613 della Navigazione sul lago di Costanza.
 
 2 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
 
@@ -256,11 +259,11 @@ se la validità di tale certificato cessa una volta eseguita la modifica previst
 3 Se è necessario il rilascio di una nuova dichiarazione di conformità o di un nuovo
 certificato di omologazione, l’utente informa l’autorità competente per il rilascio
 dell’autorizzazione di esercizio del battello interessato e presenta la nuova dichiarazione o il nuovo certificato.
-10
-
 11
 
 12
+
+13
 
 4
 
@@ -351,14 +354,14 @@ Navigazione
 a.
 
 un sistema per il quale è stato dimostrato, secondo il programma
-dell’UN/ECE sulla misurazione delle particelle13 (PMP) nei cicli rilevanti
-per i battelli di cui alla norma EN ISO 8178-4:199614 (Motori a pistone alternativi a combustione interna – misurazione di gas di scarico; Parte 4: Cicli
+dell’UN/ECE sulla misurazione delle particelle14 (PMP) nei cicli rilevanti
+per i battelli di cui alla norma EN ISO 8178-4:199615 (Motori a pistone alternativi a combustione interna – misurazione di gas di scarico; Parte 4: Cicli
 di prova per diverse applicazioni dei motori), che non viene superato il numero di particelle solide menzionato al capoverso 2;
 
 b.
 
 un sistema di filtri antiparticolato compreso tra quelli indicati nell’elenco dei
-filtri15 dell’Ufficio federale dell’ambiente;
+filtri16 dell’Ufficio federale dell’ambiente;
 
 c.
 
@@ -390,10 +393,11 @@ produzione sui motori. Il controllo serve ad accertare se i motori sono conformi
 dati sui quali si basa il rilascio della dichiarazione di conformità o del certificato di
 omologazione.
 
-13
-
 14
+
 15
+
+16
 
 6
 
@@ -401,7 +405,9 @@ Il programma può essere consultato gratuitamente alla pagina Internet della Uni
 Nations Economic Commission for Europe (UN/ECE) www.unece.org > Our work >
 Transport > Areas of work > Vehicle Regulations > Working parties and documents >
 Working party on pollution and energy (GRPE) > Informal groups > Particle Measurement Programme (PMP) > PMP Previous sessions > 22nd session.
-Questa norma può essere consultata o acquistata presso l’Associazione svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+Questa norma può essere consultata gratuitamente od ottenuta a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 L’elenco attuale dei filtri antiparticolato è disponibile gratuitamente sul sito Internet
 dell’Ufficio federale dell’ambiente alla pagina: www.bafu.admin.ch > Aria > Misure >
 Traffico ferroviario, navale & aereo > Prescrizioni sui gas di scarico > Elenco dei filtri
@@ -478,7 +484,7 @@ servizio tali motori.
 3 Per la misurazione del numero di particelle è consentito impiegare solo strumenti
 
 di misurazione per nanoparticelle dei motori a combustione. Questi strumenti
-devono adempiere i requisiti dell’ordinanza del 15 febbraio 200616 sugli strumenti di
+devono adempiere i requisiti dell’ordinanza del 15 febbraio 200617 sugli strumenti di
 misurazione e delle relative disposizioni esecutive del Dipartimento federale di
 giustizia e polizia.
 
@@ -489,7 +495,7 @@ Emolumenti dell’UFT
 
 Per l’esecuzione del controllo della produzione e per altri oneri ad esso connessi,
 l’UFT riscuote emolumenti. Questi ultimi sono fissati conformemente all’ordinanza
-del 25 novembre 199817 sugli emolumenti dell’UFT.
+del 25 novembre 199818 sugli emolumenti dell’UFT.
 Art. 17
 
 Disposizioni penali
@@ -497,8 +503,8 @@ Disposizioni penali
 Giusta l’articolo 48 della legge federale del 3 ottobre 1975 sulla navigazione interna,
 è punito con la multa:
 
-16
 17
+18
 
 8
 
@@ -556,7 +562,7 @@ scarico;
 
 b.
 
-ai fini dell’immatricolazione, tali motori siano stati considerati come masserizie di trasloco secondo l’allegato 5 dell’ordinanza del 13 dicembre 199318
+ai fini dell’immatricolazione, tali motori siano stati considerati come masserizie di trasloco secondo l’allegato 5 dell’ordinanza del 13 dicembre 199319
 sulle prescrizioni in materia di gas di scarico dei motori di battelli nelle acque svizzere; oppure
 
 c.
@@ -568,20 +574,20 @@ motori ad accensione comandata a due tempi.
 2 I motori importati o fabbricati in Svizzera prima del 31 dicembre 1994 possono
 
 continuare a essere messi in servizio. Sono esclusi da tale disposizione i motori ad
-accensione comandata a due tempi. 19
+accensione comandata a due tempi.20
 3 I motori che dispongono di una dichiarazione di conformità rilasciata in base alla
-direttiva 94/25/CE20 e che sono stati immessi in commercio o messi in servizio
+direttiva 94/25/CE21 e che sono stati immessi in commercio o messi in servizio
 nell’UE o in Svizzera prima del 18 gennaio 2017, possono continuare a essere messi
-a disposizione sul mercato o messi in servizio in Svizzera.21 Sono esclusi da tale
+a disposizione sul mercato o messi in servizio in Svizzera.22 Sono esclusi da tale
 disposizione i motori ad accensione comandata a due tempi che non rispettano i
 valori limite dei gas di scarico stabiliti nella direttiva summenzionata per i motori ad
 accensione comandata a quattro tempi.
 
-18
 19
 20
-
 21
+
+22
 
 [RU 1993 3333, 1997 558, 1999 754, 2006 4705, 2007 2313, 2008 301]
 La correzione del 26 gen. 2016 concerne soltanto il testo francese (RU 2016 381).
@@ -607,7 +613,7 @@ Art. 20
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 13 dicembre 199322 sulle prescrizioni in materia di gas di scarico
+L’ordinanza del 13 dicembre 199323 sulle prescrizioni in materia di gas di scarico
 dei motori di battelli nelle acque svizzere è abrogata.
 Art. 21
 
@@ -615,7 +621,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 febbraio 2016.
 
-22
+23
 
 10
 
