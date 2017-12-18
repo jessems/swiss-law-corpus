@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/731"
 title: "Ordonnance du 14 octobre 2015 sur les exigences applicables aux moteurs de bateaux dans les eaux suisses (Ordonnance sur les moteurs de bateaux, OMBat)"
 short: "OMBat"
 lang: "fr"
-version: "2016-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/731/20160215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-731-20160215-fr-pdf-a.pdf"
+version: "2017-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/731/20171219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-731-20171219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance
 sur les exigences applicables aux moteurs de bateaux
 dans les eaux suisses
 (Ordonnance sur les moteurs de bateaux, OMBat)
-du 14 octobre 2015 (Etat le 15 février 2016)
+du 14 octobre 2015 (Etat le 19 décembre 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 11, 12 et 56, al. 1, de la loi fédérale du 3 octobre 1975
-sur la navigation intérieure (LNI)1,
+vu les art. 11, 12 et 56, al. 1, de la loi fédérale du 3 octobre 1975 sur la navigation
+intérieure (LNI)1,
 arrête:
 
 Section 1
@@ -78,6 +78,7 @@ RS 747.201
 3
 
 4
+
 5
 
 2
@@ -87,8 +88,7 @@ Navigation
 e.
 
 moteur: le moteur prêt au montage auquel sont ajoutés en l’état opérationnel
-tous les équipements indispensables à son fonctionnement ou pouvant
-influencer les émissions;
+tous les équipements indispensables à son fonctionnement ou pouvant influencer les émissions;
 
 f.
 
@@ -135,14 +135,14 @@ véhicules, JO L 171 du 29.6.2007, p. 1; modifié en dernier lieu par le règlem
 no 45/2015, JO L 9 du 15.1.2015, p. 1.
 Règlement (CE) no 692/2008 de la Commission du 18 juillet 2008 portant application et
 modification du règlement (CE) no 715/2007 du Parlement européen et du Conseil du
-20 juin 2007 relatif à la réception des véhicules à moteur au regard des émissions des
-véhicules particuliers et utilitaires légers (Euro 5 et Euro 6) et aux informations sur la
-réparation et l’entretien des véhicules, JO L 199 du 28.7.2008; modifié en dernier lieu par
-le règlement (UE) no 136/2014, JO L 43 du 13.2.2014, p. 12.
-Cette norme peut être consultée et acquise auprès de l’Association suisse de normalisation
-(SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-Cette norme peut être consultée et acquise auprès de l’Association suisse de normalisation
-(SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+20 juin 2007 relatif à la réception des véhicules à moteur au regard des émissions des véhicules particuliers et utilitaires légers (Euro 5 et Euro 6) et aux informations sur la réparation et l’entretien des véhicules, JO L 199 du 28.7.2008; modifié en dernier lieu par le
+règlement (UE) no 136/2014, JO L 43 du 13.2.2014, p. 12.
+Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour,
+www.snv.ch.
+Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour,
+www.snv.ch.
 
 O sur les moteurs de bateaux
 
@@ -174,8 +174,7 @@ tion des moteurs en vue de leur utilisation sur des bateaux en Suisse doit être
 mesure de présenter l’un des certificats suivants:
 a.
 
-une déclaration de conformité telle que visée à l’art. 15, par. 1 à 4, de la
-directive 2013/53/UE7 pour les moteurs de propulsion des bateaux de plaisance et des bateaux de sport visés à l’art. 2, al. 1, let. a, ch. 14 et 15, de
+une déclaration de conformité telle que visée à l’art. 15, par. 1 à 4, de la directive 2013/53/UE7 pour les moteurs de propulsion des bateaux de plaisance et des bateaux de sport visés à l’art. 2, al. 1, let. a, ch. 14 et 15, de
 l’ordonnance du 8 novembre 1978 sur la navigation intérieure8;
 
 b.
@@ -192,13 +191,9 @@ pour les moteurs à allumage par compression de bateaux utilisés pour le
 transport professionnel et dont la puissance n’entre pas dans le champ
 d’application du chap. 8a RVBR.
 
-d.
-
-une déclaration de conformité telle que visée dans la directive 2013/353/UE
+d.10 une déclaration de conformité telle que visée dans la directive 2013/353/UE
 pour les moteurs à allumage commandé de bateaux utilisés pour le transport
-professionnel et dont la puissance n’entre pas dans le champ d’application
-du chap. 8a RVBR.
-
+professionnel.
 2 Les certificats énumérés à l’al. 1, let. a à d, sont également admissibles pour les
 moteurs des bateaux de l’armée, des corps des gardes-frontière, des autorités, de la
 
@@ -207,6 +202,7 @@ moteurs des bateaux de l’armée, des corps des gardes-frontière, des autorit�
 
 8
 9
+10
 
 RS 745.1
 Directive 2013/53/UE du Parlement européen et du Conseil du 20 novembre 2013 relative
@@ -214,6 +210,7 @@ aux bateaux de plaisance et aux véhicules nautiques à moteur et abrogeant la d
 94/25/CE, JO L 354 du 28.12.2013, p. 90.
 RS 747.201.1
 RS 747.224.131. Non publié dans le RO.
+Erratum publié le 19 déc. 2017 (RO 2017 7641).
 
 3
 
@@ -227,21 +224,20 @@ Art. 4
 
 Equivalence d’autres certificats
 
-1 Les
+1 Les exigences visées à l’art. 3 sont considérées comme remplies si, pour un mo-
 
-exigences visées à l’art. 3 sont considérées comme remplies si, pour un
-moteur, un des certificats suivants est présenté:
+teur, un des certificats suivants est présenté:
 a.
 
-une réception par type conformément à la directive 97/68/CE10;
+une réception par type conformément à la directive 97/68/CE11;
 
 b.
 
-une réception conformément au règlement (CE) no 595/200911;
+une réception conformément au règlement (CE) no 595/200912;
 
 c.
 
-un certificat d’expertise de type concernant les gaz d’échappement conformément à l’annexe C de l’ordonnance du 17 mars 1976 concernant la navigation sur le lac de Constance12.
+un certificat d’expertise de type concernant les gaz d’échappement conformément à l’annexe C de l’ordonnance du 17 mars 1976 concernant la navigation sur le lac de Constance13.
 
 2 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
@@ -267,11 +263,11 @@ nécessaire, l’exploitant du moteur en informe l’autorité compétente pour 
 l’autorisation d’exploiter le bateau concerné et lui présente la nouvelle déclaration
 ou réception.
 
-10
-
 11
 
 12
+
+13
 
 4
 
@@ -363,15 +359,14 @@ Navigation
 a.
 
 les systèmes pour lesquels il est attesté, conformément au programme de
-l’UN/ECE relatif à la mesure des particules13 dans les cycles déterminants
+l’UN/ECE relatif à la mesure des particules14 dans les cycles déterminants
 pour les bateaux visés par la norme EN ISO 8178-4 «Moteurs alternatifs à
 combustion interne – Mesurage des émissions de gaz d’échappement – Partie 4: Cycles d’essai en régime permanent pour différentes applications des
-moteurs»14, que le nombre de particules solides défini à l’al. 2 n’est pas
-dépassé;
+moteurs»15, que le nombre de particules solides défini à l’al. 2 n’est pas dépassé;
 
 b.
 
-les systèmes de filtres à particules conformément à la liste des filtres à particules15 de l’Office fédéral de l’environnement;
+les systèmes de filtres à particules conformément à la liste des filtres à particules16 de l’Office fédéral de l’environnement;
 
 c.
 
@@ -404,13 +399,12 @@ la réception par type.
 
 sitions sur lesquelles se fonde la déclaration de conformité ou la réception par type
 du moteur.
-3 Le constructeur sis en Suisse ou l’importateur est tenu de présenter les moteurs
-
-soumis au contrôle de la production ainsi que tous les documents nécessaires. Il
-13
 
 14
+
 15
+
+16
 
 6
 
@@ -418,8 +412,9 @@ Ce programme peut être consulté gratuitement sur le site Internet de l’Unite
 Economic Commission for Europe (UN/ECE) sous www.unece.org > Our work > Transport > Areas of work > Working parties and documents >> Working party on pollution
 and energy (GRPE) > Informal groups > Particle measurement programme (PMP) > PMP
 previsous sessions > 22nd session
-Cette norme peut être consultée et acquise auprès de l’Association suisse de normalisation
-(SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
+Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour,
+www.snv.ch
 La liste des filtres à particules peut être téléchargée gratuitement sous
 www.bafu.admin.ch > Thèmes > Air > Mesures > Trafic ferroviaire, navigation et aviation > Prescriptions sur les gaz d’échappement > Liste des filtres à particules
 
@@ -427,6 +422,9 @@ O sur les moteurs de bateaux
 
 747.201.3
 
+3 Le constructeur sis en Suisse ou l’importateur est tenu de présenter les moteurs
+
+soumis au contrôle de la production ainsi que tous les documents nécessaires. Il
 prend en charge l’ensemble des coûts jusqu’à la fin du contrôle de la production, en
 particulier ceux qui relèvent de l’examen technique, ainsi que les éventuelles dépenses administratives de l’OFT.
 Art. 12
@@ -478,7 +476,6 @@ Contrôle périodique des systèmes de filtre à particules
 ment à l’art. 9 doivent être soumis à intervalles réguliers à une mesure du nombre de
 particules. Les résultats des mesures ne doivent pas dépasser la valeur comparative
 de 2,5×105 particules/cm3.
-
 7
 
 747.201.3
@@ -492,7 +489,7 @@ L’exploitation des moteurs concernés n’est pas admise avant la réalisation
 mesures.
 3 Les mesures de particules ne se font qu’à l’aide d’instruments mesureurs de nano-
 
-particules des moteurs à combustion. Ces instruments doivent répondre aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure16 et de ses
+particules des moteurs à combustion. Ces instruments doivent répondre aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure17 et de ses
 dispositions d’exécution édictées par le Département fédéral de justice et police.
 
 Section 5
@@ -505,15 +502,15 @@ Emoluments de l’OFT
 
 L’OFT perçoit des émoluments pour le contrôle de la production et pour les travaux
 complémentaires y relatifs. Les émoluments sont fixés d’après l’ordonnance du
-25 novembre 1998 sur les émoluments de l’OFT17.
+25 novembre 1998 sur les émoluments de l’OFT18.
 Art. 17
 
 Dispositions pénales
 
 Est puni d’une amende conformément à l’art. 48 LNI quiconque:
 
-16
 17
+18
 
 8
 
@@ -533,8 +530,7 @@ visés à l’art. 14 sur les moteurs équipés du système «Onboard-Diagnose I
 
 b.
 
-modifie intentionnellement des moteurs homologués de manière qu’ils
-dépassent les valeurs admissibles pour les gaz d’échappement.
+modifie intentionnellement des moteurs homologués de manière qu’ils dépassent les valeurs admissibles pour les gaz d’échappement.
 
 RS 941.210
 RS 742.102
@@ -554,8 +550,7 @@ Dispositions d’exécution
 1 Le DETEC édicte les dispositions d’exécution de la présente ordonnance, notam-
 
 ment au sujet du déroulement et de la périodicité des contrôles subséquents des gaz
-d’échappement ainsi que des mesures du nombre de particules émises par les
-moteurs équipés de systèmes de filtres à particules. Dans des cas particuliers, il peut
+d’échappement ainsi que des mesures du nombre de particules émises par les moteurs équipés de systèmes de filtres à particules. Dans des cas particuliers, il peut
 autoriser des dérogations à certaines dispositions, lorsque le but visé est sauvegardé.
 2 Il édicte des directives sur l’exécution des dispositions relatives à l’équipement en
 
@@ -576,7 +571,7 @@ de la réception par type soient remplies;
 b.
 
 qu’ils aient été admis comme effets de déménagement conformément à
-l’annexe 5 de l’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses18;
+l’annexe 5 de l’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses19;
 
 c.
 
@@ -585,18 +580,18 @@ ou construits en Suisse avant le 1er juin 2007 et qu’il ne s’agisse pas de m
 
 2 Les moteurs introduits ou construits en Suisse avant le 31 décembre 1994 peuvent
 
-continuer à être exploités. Font exception les moteurs deux temps à allumage commandé.19
+continuer à être exploités. Font exception les moteurs deux temps à allumage commandé.20
 3 Les moteurs pour lesquels la déclaration de conformité a été établie sur la base de
-la directive 94/25/CE20 et qui ont été mis sur le marché ou en service dans l’UE ou
+la directive 94/25/CE21 et qui ont été mis sur le marché ou en service dans l’UE ou
 en Suisse avant le 18 janvier 2017 peuvent être mis à disposition sur le marché ou
-mis en service au-delà de cette date en Suisse.21 Sont exclus de la présente disposition les moteurs deux temps à allumage commandé qui ne respectent pas les valeurslimite de ladite directive concernant les gaz d’échappement des moteurs quatre
+mis en service au-delà de cette date en Suisse.22 Sont exclus de la présente disposition les moteurs deux temps à allumage commandé qui ne respectent pas les valeurslimite de ladite directive concernant les gaz d’échappement des moteurs quatre
 temps à allumage commandé.
 
-18
 19
 20
-
 21
+
+22
 
 [RO 1993 3333, 1997 558, 1999 754 annexe ch. 7, 2006 4705 ch. II 71, 2007 2313,
 2008 301]
@@ -624,14 +619,14 @@ Art. 20
 
 Abrogation d’un autre acte
 
-L’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses22 est abrogée.
+L’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses23 est abrogée.
 Art. 21
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 février 2016.
 
-22
+23
 
 10
 
