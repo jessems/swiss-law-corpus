@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/731"
 title: "Verordnung vom 14. Oktober 2015 über die Anforderungen an Schiffsmotoren auf schweizerischen Gewässern (VASm)"
 short: "VASm"
 lang: "de"
-version: "2016-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/731/20160215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-731-20160215-de-pdf-a.pdf"
+version: "2017-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/731/20171219/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-731-20171219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ auf schweizerischen Gewässern
 747.201.3
 
 (VASm)
-vom 14. Oktober 2015 (Stand am 15. Februar 2016)
+vom 14. Oktober 2015 (Stand am 19. Dezember 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 11, 12 und 56 Absatz 1 des Bundesgesetzes
@@ -78,8 +78,8 @@ SR 747.201
 3
 
 4
+
 5
-6
 
 2
 
@@ -124,7 +124,8 @@ oder ihrer eigenen Marke vermarktet;
 l.
 
 gewerbsmässiger Transport: Transport von Personen oder Gütern, bei dem
-die Voraussetzungen der Gewerbsmässigkeit nach Artikel 2 Absatz 1 Buchstabe b des Personenbeförderungsgesetzes vom 20. März 20096 und der dazugehörigen Ausführungsvorschriften sinngemäss erfüllt werden;
+die Voraussetzungen der Gewerbsmässigkeit nach Artikel 2 Absatz 1 Buch-
+
 Verordnung (EG) Nr. 715/2007 des europäischen Parlaments und des Rates vom
 20. Juni 2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen
 von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den
@@ -134,18 +135,21 @@ Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge, ABl. L 171 vom
 Verordnung (EG) Nr. 692/2008 der Kommission vom 18. Juli 2008 zur Durchführung
 und Änderung der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des
 Rates über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von
-leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den
-Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge, ABl. L 199 vom
+leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge, ABl. L 199 vom
 28.7.2008; zuletzt geändert durch die Verordnung (EU) Nr. 136/2014, ABl. L 43 vom
 13.2.2014, S. 12.
-Die Norm kann eingesehen und bezogen werden bei der Schweizerischen NormenVereinigung (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-Die Norm kann eingesehen und bezogen werden bei der Schweizerischen NormenVereinigung (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-SR 745.1
+Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
+Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 
 Anforderungen an Schiffsmotoren auf schweizerischen Gewässern. V
 
 747.201.3
 
+stabe b des Personenbeförderungsgesetzes vom 20. März 20096 und der dazugehörigen Ausführungsvorschriften sinngemäss erfüllt werden;
 m. Bereitstellung auf dem Markt: jede entgeltliche oder unentgeltliche Abgabe
 eines neuen oder gebrauchten Sportbootes oder Bauteiles zum Vertrieb oder
 zum Gebrauch in der Schweiz im Rahmen einer Geschäftstätigkeit;
@@ -180,28 +184,28 @@ eine Konformitätserklärung auf der Grundlage der EU-Sportboot-Richtlinie
 für Selbstzündungsmotoren, die in Schiffen für den gewerbsmässigen Transport eingesetzt werden und deren Leistung nicht in den Anwendungsbereich
 von Kapitel 8a RheinSchUO fallen;
 
-d.
-
-eine Konformitätserklärung auf der Grundlage der EU-Sportboot-Richtlinie
+d.10 eine Konformitätserklärung auf der Grundlage der EU-Sportboot-Richtlinie
 für Fremdzündungsmotoren, die in Schiffen für den gewerbsmässigen
 Transport eingesetzt werden.
-
 2 Für Motoren, die auf Schiffen der Armee, des Grenzwachtkorps, der Behörden, der
 
 Polizei oder der Rettungsorganisationen sowie auf Schiffen, die für Arbeitszwecke
 genutzt werden, zum Einsatz kommen, ist jeder der in Absatz 1 Buchstaben a–d
 genannten Nachweise zulässig.
-
+6
 7
 
 8
 9
+10
 
+SR 745.1
 Richtlinie 2013/53/EU des Europäischen Parlamentes und des Rates vom 20. November
 2013 über Sportboote und Wassermotorräder und zur Aufhebung der Richtlinie
 94/25/EG, ABl. L 354 vom 28.12.2013, S. 90.
 SR 747.201.1
 SR 747.224.131. In der AS nicht veröffentlicht.
+Die Berichtigung vom 19. Dez. 2017 betrifft nur den französischen Text (AS 2017 7641).
 
 3
 
@@ -217,15 +221,15 @@ Gleichwertigkeit anderer Nachweise
 der folgenden Nachweise vorliegt:
 a.
 
-eine Typengenehmigungen nach der Richtlinie 97/68/EG10;
+eine Typengenehmigungen nach der Richtlinie 97/68/EG11;
 
 b.
 
-eine Typengenehmigung nach der Verordnung (EG) Nr. 595/200911;
+eine Typengenehmigung nach der Verordnung (EG) Nr. 595/200912;
 
 c.
 
-eine Abgastypenprüfbescheinigungen nach der Anlage C der BodenseeSchifffahrts-Ordnung vom 13. Januar 197612.
+eine Abgastypenprüfbescheinigungen nach der Anlage C der BodenseeSchifffahrts-Ordnung vom 13. Januar 197613.
 
 2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
@@ -259,26 +263,24 @@ Verfahren und Formvorschriften
 und Typengenehmigungen werden von den Stellen
 ausgestellt, die in der zugrunde liegenden Vorschrift dazu ermächtigt werden.
 
-10
-
 11
 
 12
 
+13
+
 4
 
 Richtlinie 97/68/EG des Europäischen Parlaments und des Rates vom 16. Dezember 1997
-zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen zur
-Bekämpfung der Emission von gasförmigen Schadstoffen und luftverunreinigenden
-Partikeln aus Verbrennungsmotoren für mobile Maschinen und Geräte, ABl. L 59 vom
+zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen zur Bekämpfung der Emission von gasförmigen Schadstoffen und luftverunreinigenden Partikeln aus Verbrennungsmotoren für mobile Maschinen und Geräte, ABl. L 59 vom
 27.2.1998, S 1; zuletzt geändert durch die Richtlinie 2012/46/EU, ABl. L 353 vom
 21.12.2012 , S. 80.
-Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates vom 18. Juni
-2009 über die Typengenehmigung von Kraftfahrzeugen und Motoren hinsichtlich der
-Emissionen von schweren Nutzfahrzeugen (Euro VI) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Verordnung (EG) Nr. 715/2007
-und der Richtlinie 2007/46/EG sowie zur Aufhebung der Richtlinien 80/1269/EWG,
-2005/55/EG und 2005/78/EG, ABl. L 188 vom 18.7.2009, S. 1; zuletzt geändert durch die
-Verordnung (EU) Nr. 133/2014, ABl. L 47 vom 18.2.2014, S. 1.
+Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates vom
+18. Juni 2009 über die Typengenehmigung von Kraftfahrzeugen und Motoren hinsichtlich
+der Emissionen von schweren Nutzfahrzeugen (Euro VI) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Verordnung (EG) Nr.
+715/2007 und der Richtlinie 2007/46/EG sowie zur Aufhebung der Richtlinien
+80/1269/EWG, 2005/55/EG und 2005/78/EG, ABl. L 188 vom 18.7.2009, S. 1; zuletzt
+geändert durch die Verordnung (EU) Nr. 133/2014, ABl. L 47 vom 18.2.2014, S. 1.
 SR 747.223.1
 
 Anforderungen an Schiffsmotoren auf schweizerischen Gewässern. V
@@ -335,9 +337,9 @@ kelzahl von 1×1012 pro kWh nicht überschreiten.
 
 a.
 
-13
+14
 
-ein System, für das nach dem Programm der UN/ECE zur Partikelmessung13
+ein System, für das nach dem Programm der UN/ECE zur Partikelmessung14
 (PMP) in den für Schiffen relevanten Zyklen nach der Norm «EN ISO
 
 Das Programm kann bei der United Nations Economic Commission for Europe
@@ -352,13 +354,12 @@ on pollution and energy (GRPE) > Informal groups > Particle Measurement Programm
 
 Schifffahrt
 
-8178-4, 199614, Hubkolben-Verbrennungsmotoren – Abgasmessung –
-Teil 4: Prüfzyklen für verschiedene Motorverwendungen» der Nachweis
-erbracht wird, dass die in Absatz 2 genannte Anzahl der Feststoffpartikel
-nicht überschritten wird;
+8178-4, 199615, Hubkolben-Verbrennungsmotoren – Abgasmessung –
+Teil 4: Prüfzyklen für verschiedene Motorverwendungen» der Nachweis erbracht wird, dass die in Absatz 2 genannte Anzahl der Feststoffpartikel nicht
+überschritten wird;
 b.
 
-ein Partikelfilter-System gemäss der Partikelfilterliste15 des Bundesamts für
+ein Partikelfilter-System gemäss der Partikelfilterliste16 des Bundesamts für
 Umwelt;
 
 c.
@@ -399,12 +400,15 @@ Unterlagen zur Verfügung zu stellen. Sie oder er trägt sämtliche Kosten bis z
 Abschluss der Produktionsüberprüfung, insbesondere die der technischen Prüfung,
 und allfällige Kosten für den administrativen Aufwand des BAV.
 
-14
 15
+
+16
 
 6
 
-Die Norm kann eingesehen und bezogen werden bei der Schweizerischen NormenVereinigung (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 Die Partikelfilterliste kann beim Bundesamt für Umwelt kostenlos abgerufen werden
 unter www.bafu.admin.ch/partikelfilterliste
 
@@ -416,13 +420,10 @@ Art. 12
 
 Nicht bestandene Produktionsüberprüfung
 
-1 Ist
+1 Ist die Produktionsüberprüfung nicht bestanden, so dürfen die Motoren oder Mo-
 
-die Produktionsüberprüfung nicht bestanden, so dürfen die Motoren oder
-Motorfamilien, für die die Konformitätserklärung oder die Typengenehmigung
-ausgestellt wurde, im Geltungsbereich dieser Verordnung nicht mehr in Verkehr
-gebracht, auf dem Markt bereitgestellt, in Betrieb genommen oder betrieben werden.
-
+torfamilien, für die die Konformitätserklärung oder die Typengenehmigung ausgestellt wurde, im Geltungsbereich dieser Verordnung nicht mehr in Verkehr gebracht,
+auf dem Markt bereitgestellt, in Betrieb genommen oder betrieben werden.
 2 Das BAV informiert die zuständigen Behörden über entsprechende Feststellungen.
 
 4. Abschnitt: Periodische Wartung und Abgasnachuntersuchung
@@ -472,7 +473,7 @@ brennungsmotoren eingesetzt werden. Diese haben die Anforderungen der Messmit-
 
 Schifffahrt
 
-telverordnung vom 15. Februar 200616 und der entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements zu erfüllen.
+telverordnung vom 15. Februar 200617 und der entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements zu erfüllen.
 
 5. Abschnitt: Weitere Bestimmungen
 Art. 16
@@ -480,7 +481,7 @@ Art. 16
 Gebühren des BAV
 
 Für die Durchführung der Produktionsüberprüfung und für damit verbundene zusätzliche Aufwendungen erhebt das BAV Gebühren. Die Gebühren richten sich nach der
-Gebührenverordnung BAV vom 25. November 199817.
+Gebührenverordnung BAV vom 25. November 199818.
 Art. 17
 
 Strafbestimmungen
@@ -514,8 +515,8 @@ Ausführungsbestimmungen
 
 lich über die Durchführung der Abgasnachuntersuchung, die Messung der Partikelanzahl bei Motoren, die mit einem Partikelfiltersystem ausgerüstet sind, und deren
 Periodizität. Es kann in besonderen Fällen Ausnahmen von einzelnen Bestimmungen gestatten, wenn deren Zweck gewahrt bleibt.
-16
 17
+18
 
 8
 
@@ -542,7 +543,7 @@ die Bedingungen, die zur Erteilung der erforderlichen Konformitätserklärung od
 
 b.
 
-sie nach Anhang 5 der Verordnung vom 13. Dezember 199318 über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern als
+sie nach Anhang 5 der Verordnung vom 13. Dezember 199319 über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern als
 Übersiedlungsgut zugelassen waren; oder
 
 c.
@@ -552,12 +553,12 @@ Schweiz eingeführt oder hergestellt wurden und es sich nicht um ZweitaktFremdz�
 
 2 Motoren, die vor dem 31. Dezember 1994 in die Schweiz eingeführt oder vor
 
-diesem Datum in der Schweiz hergestellt wurden, dürfen weiterhin in Betrieb genommen werden. Davon ausgeschlossen sind Zweitakt-Fremdzündungsmotoren.19
+diesem Datum in der Schweiz hergestellt wurden, dürfen weiterhin in Betrieb genommen werden. Davon ausgeschlossen sind Zweitakt-Fremdzündungsmotoren.20
 3 Motoren, für die eine Konformitätserklärung auf der Grundlage der Richtlinie
 
-94/25/EG20 vorliegt und die vor dem 18. Januar 2017 in der EU oder in der Schweiz
+94/25/EG21 vorliegt und die vor dem 18. Januar 2017 in der EU oder in der Schweiz
 in Verkehr gebracht oder in Betrieb genommen werden, dürfen in der Schweiz
-weiterhin auf dem Markt bereitgestellt oder in Betrieb genommen werden.21 Davon
+weiterhin auf dem Markt bereitgestellt oder in Betrieb genommen werden.22 Davon
 ausgeschlossen sind Zweitakt-Fremdzündungsmotoren, die die Abgasgrenzwerte für
 Viertakt-Fremdzündungsmotoren der genannten Richtlinie nicht einhalten.
 4 Fremdzündungsmotoren für den Aussenbordantrieb mit einer Leistung von 15 kW
@@ -566,11 +567,11 @@ oder weniger, die von kleinen und mittleren Unternehmen hergestellt wurden und
 für die eine Konformitätserklärung auf der Grundlage der Richtlinie 94/25/EG
 vorliegt, dürfen in der Schweiz noch bis zum 18. Januar 2020 auf dem Markt bereitgestellt oder in Betrieb genommen werden. Davon ausgeschlossen sind ZweitaktFremdzündungsmotoren, die die Abgasgrenzwerte für Viertakt-Fremdzündungsmotoren nach der genannten Richtlinie nicht einhalten.
 
-18
 19
 20
-
 21
+
+22
 
 [AS 1993 3333, 1997 558, 1999 754 Anhang Ziff. 7, 2006 4705 Ziff. II 71, 2007 2313,
 2008 301]
@@ -589,14 +590,14 @@ Schifffahrt
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 13. Dezember 199322 über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern wird aufgehoben.
+Die Verordnung vom 13. Dezember 199323 über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern wird aufgehoben.
 Art. 21
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. Februar 2016 in Kraft.
 
-22
+23
 
 10
 
