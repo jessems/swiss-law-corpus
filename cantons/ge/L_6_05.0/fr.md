@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.0"
 title: "Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur les marchés publics"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/173480/fr"
+version: "2017-12-20"
+source: "https://www.lexfind.ch/tolv/173481/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31241"
 format: "pdf"
 ---
@@ -95,14 +95,17 @@ Entrée en vigueur
 18.09.2008
 01.01.2011
 23.01.2015
+31.08.2017
 
 01.01.2008
 01.01.2009
 01.01.2011
 21.03.2015
+20.12.2017
 
 Modifications :
 1. n. : 1/2, 3A; n.t. : 2, 3 (note), 4, 7; a. : 3/2
 2. n.t. : 3/3
 3. n.t. : rectification selon 7C/1, B 2 05 (3/1, 3/3, 3A)
 4. n.t. : cons.
+5. n.t. : 2, 3A, 5
