@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 05"
 title: "Loi sur le service de l’emploi et la location de services"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/172289/fr"
+version: "2017-12-20"
+source: "https://www.lexfind.ch/tolv/172291/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31129"
 format: "pdf"
 ---
@@ -155,7 +155,7 @@ Art. 27(7) Infractions au droit fédéral
 1 L'autorité compétente prononce l'amende prévue à l'article 39 de la loi fédérale.
 2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (9)
 Art. 28 Infractions au droit cantonal
-1 Tout contrevenant à la présente loi ou à ses dispositions d’exécution est passible d’une amende de 5 000 F au maximum.
+1 Tout contrevenant à la présente loi ou à ses dispositions d’exécution est passible d’une amende de 5 000 francs au maximum.
 2 Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie aux infractions commises dans la gestion d'une entreprise ou d'un
 établissement analogue.(7)
 3 L'autorité compétente prononce l'amende. (7)
@@ -207,6 +207,7 @@ Entrée en vigueur
 27.08.2009
 02.07.2010
 28.11.2010
+31.08.2017
 
 01.01.2000
 01.06.2002
@@ -216,6 +217,7 @@ Entrée en vigueur
 01.01.2011
 31.08.2010
 01.01.2011
+20.12.2017
 
 Modifications :
 1. a. : 8 (ATF 120 Ia 89)
@@ -235,3 +237,4 @@ n.t. : 1, 23-24
 9. n.t. : 27/2, 28/4
 10. n. : 16/2c; a. : 12/4
 11. a. : 9, 10
+12. n. : 16/2d
