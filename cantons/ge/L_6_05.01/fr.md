@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.01"
 title: "Règlement sur la passation des marchés publics"
 lang: "fr"
-version: "2017-07-05"
-source: "https://www.lexfind.ch/tolv/173400/fr"
+version: "2017-12-20"
+source: "https://www.lexfind.ch/tolv/173402/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31235"
 format: "pdf"
 ---
@@ -295,8 +295,7 @@ b) déclaration indiquant l'effectif de la main-d'œuvre permanente et le nombre
 c) extrait du registre des poursuites et faillites;
 d) pièces comptables;
 e) certificat de qualité.
-2 Pour les marchés de construction, les entreprises doivent justifier qu’elles disposent du nombre d’employés fixes nécessaires à la réalisation de la prestation en équivalence plein
-temps, le nombre d'employés annoncés aux assurances sociales faisant foi.(13)
+2 (13) [Décision de la chambre constitutionnelle de la Cour de justice du 2 octobre 2017 sur effet suspensif ACST/19/2017]
 3 Pour les marchés de construction, les entreprises doivent être actives depuis plus de 3 ans. (14)
 
 Chapitre IV Offres
@@ -329,28 +328,8 @@ A titre exceptionnel, sur requête de l’autorité adjudicatrice, le Conseil d�
 public prépondérant.
 9 La suspension des travaux dure jusqu’à ce que l’adjudicataire ait fait l’annonce du sous-traitant prévu à l’alinéa 1 et que les organes de contrôle des conditions de travail aient pu
 établir que le sous-traitant respecte les prescriptions en la matière.
-Art. 35A(13) Travail temporaire
-1 Sur les marchés de construction, le recours au travail temporaire est soumis aux règles prévues dans le présent article. Celles-ci s’appliquent à toute entreprise participant à
-l'exécution du marché.
-2 Selon le nombre d’employés fixes sur le chantier concerné, le nombre de travailleurs temporaires admissibles par entreprise exécutante est établi comme suit :
-a) de 1 à 4 employés fixes, 2 travailleurs temporaires;
-b) de 5 à 8 employés fixes, 3 travailleurs temporaires;
-c) de 9 à 12 employés fixes, 4 travailleurs temporaires;
-d) de 13 à 20 employés fixes, 5 travailleurs temporaires;
-e) dès 21 employés fixes, 20% de travailleurs temporaires, arrondi à l'unité supérieure.
-3 Exceptionnellement, ces plafonds peuvent être dépassés pendant la durée nécessaire à la réalisation des travaux pour les motifs ci-après :
-a) poste de spécialiste ne faisant pas partie de l’effectif standard de l’entreprise;
-b) travaux devant être exécutés impérativement pendant la période des vacances scolaires;
-c) circonstances imprévues non imputables à l’entreprise; dans ce cas, le dépassement du nombre de travailleurs temporaires ne peut excéder 100% du plafond autorisé.
-4 Les motifs de dérogation visés à l'alinéa 3 doivent faire l’objet d’une annonce formelle auprès de l’autorité adjudicatrice. Il est interdit de faire intervenir les travailleurs temporaires
-supplémentaires sur le chantier avant l’accomplissement de cette démarche.
-5 L’autorité adjudicatrice peut en tout temps procéder à l’examen de la licéité d’un dépassement des valeurs fixées à l’alinéa 2. Elle est tenue de procéder à cet examen sur demande
-des organes de contrôle des conditions de travail et de leur communiquer sa détermination.
-6 Lorsque l'entreprise refuse de collaborer à l'établissement des faits ou lorsque l’autorité adjudicatrice constate que les conditions d’une dérogation ne sont pas réunies, elle ordonne à
-l’entreprise concernée de retirer immédiatement du chantier les travailleurs temporaires excédentaires et prononce l’amende visée à l’article 2, alinéa 1, lettre c, de la loi autorisant le
-Conseil d’Etat à adhérer à l’accord intercantonal sur les marchés publics, du 12 juin 1997.
-7 Le montant de l’amende tient compte de l’importance du dépassement des valeurs fixées à l’alinéa 2 ainsi que des circonstances. Le défaut de l’annonce prévu à l’alinéa 4 constitue
-un facteur aggravant.
+Art. 35A(13)
+[Décision de la chambre constitutionnelle de la Cour de justice du 2 octobre 2017 sur effet suspensif ACST/19/2017]
 Art. 35B(13) Mise à disposition occasionnelle de travailleurs
 1 La mise à disposition occasionnelle de travailleurs au sens de l'article 27, alinéa 4, de l'ordonnance fédérale sur le service de l'emploi et la location de services, du 16 janvier 1991, est
 admise à condition que le personnel concerné ne provienne pas d'une entreprise ayant fait l'objet d'une sanction ou d'une mesure en vigueur visée à l'article 42, alinéa 1, lettre f, du
@@ -359,14 +338,9 @@ présent règlement.
 conditions de travail en usage publiée sur le site Internet de l'office cantonal de l'inspection et des relations du travail.
 3 En cas de violation de cette obligation, l'autorité adjudicatrice ordonne à l’entreprise concernée de retirer immédiatement du chantier les travailleurs mis à disposition et prononce
 l’amende visée à l’article 2, alinéa 1, lettre c, de la loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur les marchés publics, du 12 juin 1997.
-Art. 36(13) Entreprise générale
-1 Dans le cadre des marchés de construction adjugés à une entreprise générale, l’entrepreneur général se conforme aux exigences des articles 35, 35A et 35B et s’engage par écrit à
-exiger de ses prestataires qu’ils remplissent les conditions des articles 31 à 33.
-
-2 L’entrepreneur général doit s’assurer, au moment de la soumission et pendant toute la durée des travaux, que ses prestataires respectent les règles instituées aux articles 35, 35A et
-35B, notamment au moyen de contrôles réguliers.
-3 En cas de violation des articles 35, 35A ou 35B par un de ses prestataires, l’autorité adjudicatrice prononce à l’encontre de l’entreprise générale l’amende visée à l’article 2, alinéa 1,
-lettre c, de la loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur les marchés publics, du 12 juin 1997.
+Art. 36 Entreprise générale
+Dans le cadre des marchés de construction adjugés à une entreprise générale, l’entrepreneur général se conforme aux exigences de l’article 35 et s’engage par écrit à exiger de ses
+prestataires qu’ils remplissent les conditions des articles 31 à 33.
 Art. 37 Remise des offres
 1 Les offres sont rendues selon la forme requise par l'autorité adjudicatrice et parviennent, sous pli fermé, à l'adresse et pour la date et l'heure indiquées dans les documents d'appel
 d'offres. Elles sont datées et signées par le soumissionnaire ou, en cas d'offre commune, par chacun des membres du groupe.
@@ -384,6 +358,7 @@ appliqué.
 Art. 40 Explications
 1 L'autorité adjudicatrice peut demander aux soumissionnaires des explications relatives à leur aptitude et à leur offre.
 2 Les explications sont en principe fournies par écrit; si elles sont recueillies au cours d'une audition, un procès-verbal sera établi et signé par les personnes présentes.
+
 Art. 41 Offre anormalement basse
 En présence d'une offre paraissant anormalement basse, l'autorité adjudicatrice doit demander au soumissionnaire de justifier ses prix, selon la forme prévue à l'article 40, alinéa 2.
 Art. 42 Exclusion de la procédure
@@ -469,6 +444,7 @@ b) le type de procédure;
 c) l'objet et l'importance du marché;
 d) le nom et l'adresse de l'adjudicataire;
 e) le montant de l'adjudication ou le montant de l'offre la plus élevée et la plus basse dont il a été tenu compte dans la procédure d'adjudication;
+
 f) la date de l'adjudication. (7)
 3 Un tel avis est également publié pour les adjudications rendues de gré à gré sur la base de l'article 15, alinéa 3; l'autorité adjudicatrice indique alors le motif ayant justifié le choix de
 cette procédure et les voies de recours.
@@ -532,7 +508,6 @@ g) de 5 membres proposés par la Communauté genevoise d'action syndicale. (14)
 4 La commission fixe ses règles de fonctionnement conformément à la loi sur les commissions officielles, du 18 septembre 2009.
 5 Les membres visés à l’alinéa 2, lettres f et g, sont rémunérés. (14)
 Art. 59A(14) Compétences de la commission pour la surveillance des marchés publics
-
 1 La commission pour la surveillance des marchés publics instituée par l’article 16, alinéa 2, de la loi sur le service de l’emploi et la location de services, du 18 septembre 1992,
 coordonne les actions à entreprendre en cas de violation importante des conditions de travail ou de salaire par des entreprises exécutantes.
 2 Lorsqu’un cas soulève des aspects généraux, la commission pour la surveillance des marchés publics peut porter ses constats devant la commission consultative visée à l’article 59
@@ -549,10 +524,17 @@ l'envoi de l'invitation à soumissionner.
 
 ANNEXE 1a(3)
 Seuils en F (DTS) selon les dispositions de l’Accord OMC sur les marchés publics (AMP)
+
 Marchés de
 Autorités adjudicatrices
 
-Marchés de
+construction
+(valeur totale de l'ouvrage)
+
+8 700 000 F
+Cantons
+
+(5 000 000 DTS)
 
 Marchés de
 
@@ -564,18 +546,12 @@ services
 
 350 000 F
 
-construction
-(valeur totale de l'ouvrage)
-8 700 000 F
-
-Cantons
-
-(5 000 000 DTS)
-
 (200 000 DTS) (200 000 DTS)
 
 8 700 000 F
 Autorités et entreprises publiques dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications
+
+Marchés de
 
 700 000 F
 
@@ -611,14 +587,6 @@ services
 
 (240 000 €) (240 000 €)
 
-8 700 000 F
-
-700 000 F
-
-(6 000 000 €)
-
-(480 000 €) (480 000 €)
-
 construction
 
 Autorités adjudicatrices
@@ -627,14 +595,22 @@ Communes
 
 Entreprises privées ayant des droits spéciaux ou exclusifs dans les secteurs de l’eau, de l’énergie et du transport
 
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport ferroviaire et dans le secteur
+énergétique (approvisionnement en gaz et en chaleur)
+
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications 1
+
+8 700 000 F
+
 700 000 F
+
+(6 000 000 €)
+
+(480 000 €) (480 000 €)
 
 8 000 000 F
 
 640 000 F
-
-Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport ferroviaire et dans le secteur
-énergétique (approvisionnement en gaz et en chaleur)
 
 (5 000 000 €)
 
@@ -643,8 +619,6 @@ Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans l
 8 000 000 F
 
 960 000 F
-
-Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications 1
 
 (5 000 000 €)
 
@@ -728,10 +702,6 @@ n° de référence
 
 511
 
-640 000 F
-
-960 000 F
-
 2. Construction de bâtiments
 
 512
@@ -762,6 +732,13 @@ n° de référence
 
 ANNEXE 4
 Liste des marchés de services soumis aux traités internationaux
+
+700 000 F
+
+640 000 F
+
+960 000 F
+
 Classification centrale
 des produits (CPC)
 n° de référence
@@ -777,15 +754,16 @@ n° de référence
 Transports terrestres, y compris les transports d'argent et les services de courrier, à l'exclusion du trafic postal et du transport ferroviaire
 
 3. Transport aérien : transport de voyageurs et de marchandises, à l'exclusion des transports de courrier
-4.
 
-Transport de courrier par voie terrestre ou par avion (à l'exclusion du transport ferroviaire)
+73 (sauf 7321)
+
+4. Transport de courrier par voie terrestre ou par avion (à l'exclusion du transport ferroviaire)
+
+71235, 7321
 
 5. Télécommunications (à l'exclusion des services de téléphonie vocale, de télex, de radiotéléphonie, de radiomessagerie et de télécommunication par
 satellite)
 
-73 (sauf 7321)
-71235, 7321
 752 (sauf 7524, 7525,
 7526)
 
@@ -845,71 +823,113 @@ pour autant qu'ils ne concernent pas des projets de construction
 
 *à l'exclusion des services d'arbitrage et de conciliation
 
-RSG
+Date
+d'adoption
 
-Intitulé
-
-L 6 05.01
-
-R sur la passation des marchés publics
-
-Date d'adoption
-
-Entrée en vigueur
+Entrée en
+vigueur
 
 17.12.2007
 
 01.01.2008
 
+1. n. : 42/1f
+
 02.04.2008
-03.03.2010
-11.06.2010
-01.01.2011
-23.03.2011
-03.09.2012
-06.03.2013
-05.02.2014
 
 10.04.2008
+
+2. n.t. : 42/1f
+
+03.03.2010
+
 11.03.2010
+
+3. n.t. : annexe 1a, annexe 1b
+
+11.06.2010
+
 01.07.2010
+
+4. n.t. : rectification selon 7C/1, B 2 05 (46, 56/1, 56/2, 58/2)
+
 01.01.2011
+
+01.01.2011
+
+5. n.t. : 20
+
+23.03.2011
+
 31.03.2011
+
+6. n.t. : rectification selon 7C/1, B 2 05 (59/2)
+
 03.09.2012
+
+03.09.2012
+
+7. n. : cons., 7A; n.t. : 51, 52/1, 52/2; a. : 9/9
+
+06.03.2013
+
 13.03.2013
+
+8. n. : 20/6, 20/7, (d. : 35/2-4 >> 35/5-7) 35/2, 35/3, 35/4;
+n.t. : 20/1, 20/3, 35/1
+
+05.02.2014
+
 15.02.2014
+
+9. n.t. : rectification selon 7C/1, B 2 05
+(42/1f 2°, 59/2)
 
 15.02.2014
 
 15.02.2014
+
+10. n.t. : 59
 
 17.06.2015
-24.06.2015
-07.12.2016
 
 24.06.2015
+
+11. n.t. : 42/1f 3°
+
+24.06.2015
+
 01.07.2015
+
+12. n.t. : 13/a, 25, 30/2, 45, 47/2, 52/1, 52/2 phr. 1;
+a. : 51
+
+07.12.2016
+
 01.01.2017
+
+13. n. : 2/m, 35B;
+[Décision de la chambre constitutionnelle de la Cour de justice du 2 octobre 2017 sur effet suspensif
+(ad 33/2, 35A, 36) ACST/19/2017]
 
 28.06.2017
 
 05.07.2017
 
+14. n. : 3°cons., 4°cons., 20A, 24A, 33/3, 42/2f, (d. : 43/4 >> 43/5) 43/4, 58/3, 59A;
+n.t. : 7/1a, 7/3, 20, 21, 32/1b 2°, 35, 42/1f 2°, 43/1, 54, 56/2, 58/1, 59/5;
+a. : 59/2e (d. : 59/2f-h >> 59/2e-g)
+
+13.12.2017
+
+20.12.2017
+
+RSG
+
+L 6 05.01
+
+Intitulé
+
+R sur la passation des marchés publics
+
 Modifications :
-1. n. : 42/1f
-2. n.t. : 42/1f
-3. n.t. : annexe 1a, annexe 1b
-4. n.t. : rectification selon 7C/1, B 2 05 (46, 56/1, 56/2, 58/2)
-5. n.t. : 20
-6. n.t. : rectification selon 7C/1, B 2 05 (59/2)
-7. n. : cons., 7A; n.t. : 51, 52/1, 52/2; a. : 9/9
-8. n. : 20/6, 20/7, (d. : 35/2-4 >> 35/5-7) 35/2, 35/3, 35/4;
-n.t. : 20/1, 20/3, 35/1
-9. n.t. : rectification selon 7C/1, B 2 05
-(42/1f 2°, 59/2)
-10. n.t. : 59
-11. n.t. : 42/1f 3°
-12. n.t. : 13/a, 25, 30/2, 45, 47/2, 52/1, 52/2 phr. 1;
-a. : 51
-13. n. : 2/m, 33/2, 35A, 35B; n.t. : 36
-(Décision de la chambre constitutionnelle de la Cour de justice du 2 octobre 2017 sur effet suspensif ACST/19/2017)
