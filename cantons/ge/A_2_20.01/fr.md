@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/179779/fr"
+version: "2017-12-20"
+source: "https://www.lexfind.ch/tolv/179780/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -74,8 +74,8 @@ i) la commission paritaire de gestion des fonds communaux affectés à l'assaini
 j) la commission pour la protection des biens culturels en cas de conflit armé;
 k) la commission consultative sur le ramonage et les contrôles spécifiques des émanations de fumée;
 l) la commission consultative sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers;
-m) (34)
-n) la commission de l'équipement et du matériel des sapeurs-pompiers;
+m) la commission de l'équipement et du matériel des sapeurs-pompiers; (42)
+n) la commission pour la surveillance des marchés publics; (42)
 o) la commission tripartite pour l'économie;
 p) le conseil de surveillance du marché de l'emploi;
 q) la commission des mesures d'accompagnement;
@@ -411,12 +411,14 @@ Entrée en vigueur
 05.10.2016
 21.02.2017
 21.06.2017
+13.12.2017
 
 03.08.2016
 03.08.2016
 12.10.2016
 21.02.2017
 01.07.2017
+20.12.2017
 
 Modifications :
 1. n. : 7/k
@@ -465,3 +467,4 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 39. n.t. : 3/a
 40. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
 41. n.t. : 4/u; a. : 4/t, 4/v
+42. n. : (d. : 4/n >> 4/m) 4/n
