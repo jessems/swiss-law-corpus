@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 05.01"
 title: "Règlement d’exécution de la loi sur le service de l’emploi et la location de services"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/177367/fr"
+version: "2017-12-20"
+source: "https://www.lexfind.ch/tolv/177368/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31594"
 format: "pdf"
 ---
@@ -306,6 +306,7 @@ Entrée en vigueur
 10.03.2010
 06.04.2011
 15.05.2014
+13.12.2017
 
 14.02.2002
 01.06.2002
@@ -321,6 +322,7 @@ Entrée en vigueur
 01.06.2010
 14.04.2011
 15.05.2014
+20.12.2017
 
 Modifications et commentaire :
 a. l’annulation de l’art. 8 de la loi J 2 05,
@@ -348,3 +350,4 @@ n.t. : 2/2, 6, 7/2, 11-20, 31
 18. n.t. : 22/4; a. : 26
 19. n.t. : 31
 20. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+21. n. : 23A
