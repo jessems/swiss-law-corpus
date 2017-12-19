@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.70"
 title: "Règlement relatif à l’école de culture générale"
 lang: "fr"
-version: "2017-08-28"
-source: "https://www.lexfind.ch/tolv/175257/fr"
+version: "2017-12-20"
+source: "https://www.lexfind.ch/tolv/175258/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31404"
 format: "pdf"
 ---
@@ -657,3 +657,8 @@ n.t. : 1/3b, 5/3c, 10 (note), 10 phr. 1, 10/d, 11, 12, 14/1, 22 (note), 22/2a, 3
 Modifications :
 
 50/1, 50/2, 51/6, 55/1
+2. n.t. : 53
+
+13.12.2017
+
+20.12.2017
