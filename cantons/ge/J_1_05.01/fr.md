@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2017-04-22"
-source: "https://www.lexfind.ch/tolv/174509/fr"
+version: "2017-12-20"
+source: "https://www.lexfind.ch/tolv/174510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -824,6 +824,7 @@ a. : 9, 14, 38/3, 59/1j, 59/1q (d. : 59/1k-p >> 59/1j-o)
 20. n. : 1A; n.t. : 1 (note)
 21. n.t. : rectification selon 7C/1, B 2 05 (69B (note))
 22. n.t. : 12/8, 13/8
+23. n.t. : 69
 
 15.02.2006 23.02.2006
 30.05.2006 30.05.2006
@@ -849,3 +850,4 @@ a. : 9, 14, 38/3, 59/1j, 59/1q (d. : 59/1k-p >> 59/1j-o)
 27.07.2016 03.08.2016
 01.01.2017 01.01.2017
 12.04.2017 22.04.2017
+13.12.2017 20.12.2017
