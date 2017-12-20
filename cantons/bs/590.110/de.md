@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "590.110"
 title: "Verordnung zum Gesetz betreffend die Feuerwehr des Kantons Basel-Stadt"
 lang: "de"
-version: "2017-03-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/590.110/versions/4094/show_as_json"
+version: "2017-12-21"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/590.110/versions/4454/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2770"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz betreffend die Feuerwehr des Kantons Basel-Stadt
 
 (Feuerwehrverordnung, FWV)
 
-Vom 27. November 2012 (Stand 26. März 2017)
+Vom 27. November 2012 (Stand 21. Dezember 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -31,17 +31,17 @@ beschliesst:
 
 ###### § 2 Feuerwehr-Inspektorat
 
-<sup>1</sup> Das Feuerwehr-Inspektorat als Stabsstelle der Rettung Basel-Stadt übt die fachliche Aufsicht über die Feuerwehren aus. Es ist die zuständige Koordinationsstelle für die Belange der Feuerwehr im Kanton Basel-Stadt und vertritt auf seiner Stufe den Kanton in den entsprechenden Fachgremien.
+<sup>1</sup> Der Bereich Rettung des Justiz- und Sicherheitsdepartements ist die für die Belange des Feuerwehr-Inspektorats zuständige Stelle. \*
 
-<sup>2</sup> Es gibt die Rahmenbedingungen für die Einsatzstruktur vor und legt den Leistungsauftrag der Betriebsfeuerwehren fest.
+<sup>2</sup> … \*
 
-<sup>3</sup> Es ist für die kantonale Feuerwehrausbildung zuständig und verfügt insbesondere, nach welchen Grundlagen die kantonale Ausbildung erfolgt und welche Ausbildungskurse für Beförderungen notwendig sind.
+<sup>3</sup> … \*
 
-<sup>4</sup> Das Feuerwehr-Inspektorat überprüft anlässlich von regelmässig durchzuführenden Inspektionen die Einhaltung seiner Vorgaben sowie die Einsatzbereitschaft der Feuerwehren.
+<sup>4</sup> … \*
 
 ###### § 3 Ausbildung
 
-<sup>1</sup> Die Angehörigen der Feuerwehr sind verpflichtet, die vom Feuerwehr-Inspektorat vorgeschriebenen Ausbildungen zu absolvieren. Die Kurskosten für die kantonale Ausbildung gehen zu Lasten des Feuerwehr-Inspektorats. Allfällige Entschädigungen (Sold/Vergütungen) gehen zu Lasten der entsendenden Organisation.
+<sup>1</sup> Die Angehörigen der Feuerwehr sind verpflichtet, die vom Feuerwehr-Inspektorat vorgeschriebenen Ausbildungen zu absolvieren. Die Kurskosten für die kantonale Ausbildung gehen zu Lasten des Bereichs Rettung. Allfällige Entschädigungen (Sold/Vergütungen) gehen zu Lasten der entsendenden Organisation. \*
 
 <sup>2</sup> Für Angehörige von Berufsfeuerwehren gelten zudem die vom Bundesamt für Berufsbildung und Technologie BBT genehmigten einschlägigen Vorschriften.
 
@@ -73,7 +73,7 @@ beschliesst:
 
 <sup>1</sup> Die Angehörigen der Milizfeuerwehr werden für ihre Dienstleistungen gemäss nachstehenden Ansätzen besoldet:
 
-- a) \* bei Übungen, bei geplanten Einsätzen sowie bei Sitzungen, pro Stunde
+- a) \* bei Übungen, bei geplanten Einsätzen, bei Sitzungen sowie für Fourierdienstleistungen, pro Stunde
 - b) bei Ernstfalleinsätzen, pro Stunde
 - c) als Kursteilnehmerin oder Kursteilnehmer an kantonalen Kursen, pro Tag
 
@@ -88,7 +88,7 @@ beschliesst:
 - c) Kompaniekommandantin oder Kompaniekommandant
 - d) Kompaniekommandantin oder Kompaniekommandant Stellvertretung
 - e) Offizierin oder Offizier
-- f) Feldweibelin oder Feldweibel sowie Fourierin oder Fourier
+- f) \* Feldweibelin oder Feldweibel
 - g) Gruppenführerin oder Gruppenführer
 
 <sup>2</sup> Mit den Funktionsvergütungen werden sämtliche administrative Arbeiten inklusive Übungsvorbereitungen entschädigt.
@@ -109,7 +109,7 @@ beschliesst:
 
 ###### § 12 Versicherungen
 
-<sup>1</sup> Die Angehörigen der Milizfeuerwehr sind bei der Hilfskasse des Schweizerischen Feuerwehrverbandes gegen die Folgen von Unfall und Krankheit gemäss geltenden Statuten und der geltenden Leistungsübersicht versichert.
+<sup>1</sup> Die Angehörigen der Milizfeuerwehr sind bei der Hilfskasse des Schweizerischen Feuerwehrverbandes[^2] gegen die Folgen von Unfall und Krankheit gemäss geltenden Statuten und der geltenden Leistungsübersicht versichert.
 
 ###### § 13 Disziplinarmassnahmen
 
@@ -137,7 +137,7 @@ beschliesst:
 
 <sup>1</sup> Bei Beförderungen ist auf die Eignung der oder des Angehörigen der Betriebsfeuerwehr zu achten. Für die Beförderung wird die erfolgreiche Absolvierung der durch das Feuerwehr-Inspektorat vorgeschriebenen Ausbildungskurse vorausgesetzt.
 
-<sup>2</sup> Beförderungen bis zum Grade einer höheren Unteroffizierin oder eines höheren Unteroffiziers werden durch das Feuerwehr-Inspektorat bestätigt.
+<sup>2</sup> Beförderungen bis zum Grade einer höheren Unteroffizierin oder eines höheren Unteroffiziers werden durch die Bereichsleiterin oder den Bereichsleiter Rettung bestätigt. \*
 
 <sup>3</sup> Die Offizierinnen oder die Offiziere werden durch die Departementsvorsteherin oder den Departementsvorsteher bestätigt.
 
@@ -159,12 +159,29 @@ KB 01.12.2012
 |---|---|---|---|---|
 | 27.11.2012 | 01.01.2013 | Erlass | Erstfassung | KB 01.12.2012 |
 | 21.03.2017 | 26.03.2017 | § 8 Abs. 1, lit. a) | geändert | KB 25.03.2017 |
+| 12.12.2017 | 21.12.2017 | § 2 Abs. 1 | geändert | KB 16.12.2017 |
+| 12.12.2017 | 21.12.2017 | § 2 Abs. 2 | aufgehoben | KB 16.12.2017 |
+| 12.12.2017 | 21.12.2017 | § 2 Abs. 3 | aufgehoben | KB 16.12.2017 |
+| 12.12.2017 | 21.12.2017 | § 2 Abs. 4 | aufgehoben | KB 16.12.2017 |
+| 12.12.2017 | 21.12.2017 | § 3 Abs. 1 | geändert | KB 16.12.2017 |
+| 12.12.2017 | 21.12.2017 | § 8 Abs. 1, lit. a) | geändert | KB 16.12.2017 |
+| 12.12.2017 | 21.12.2017 | § 9 Abs. 1, lit. f) | geändert | KB 16.12.2017 |
+| 12.12.2017 | 21.12.2017 | § 16 Abs. 2 | geändert | KB 16.12.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.11.2012 | 01.01.2013 | Erstfassung | KB 01.12.2012 |
+| § 2 Abs. 1 | 12.12.2017 | 21.12.2017 | geändert | KB 16.12.2017 |
+| § 2 Abs. 2 | 12.12.2017 | 21.12.2017 | aufgehoben | KB 16.12.2017 |
+| § 2 Abs. 3 | 12.12.2017 | 21.12.2017 | aufgehoben | KB 16.12.2017 |
+| § 2 Abs. 4 | 12.12.2017 | 21.12.2017 | aufgehoben | KB 16.12.2017 |
+| § 3 Abs. 1 | 12.12.2017 | 21.12.2017 | geändert | KB 16.12.2017 |
 | § 8 Abs. 1, lit. a) | 21.03.2017 | 26.03.2017 | geändert | KB 25.03.2017 |
+| § 8 Abs. 1, lit. a) | 12.12.2017 | 21.12.2017 | geändert | KB 16.12.2017 |
+| § 9 Abs. 1, lit. f) | 12.12.2017 | 21.12.2017 | geändert | KB 16.12.2017 |
+| § 16 Abs. 2 | 12.12.2017 | 21.12.2017 | geändert | KB 16.12.2017 |
 
 [^1]: SG 590.100.
+[^2]: Abgelöst durch Versicherung Angehörige der Feuerwehr (AdF) per 1. 1. 2018.
