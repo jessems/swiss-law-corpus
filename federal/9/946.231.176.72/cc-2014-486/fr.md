@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2017-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20170926/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20170926-fr-pdf-a.pdf"
+version: "2017-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20171222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20171222-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 instituant des mesures visant à empêcher le
 contournement de sanctions internationales en lien
 avec la situation en Ukraine
-du 27 août 2014 (Etat le 26 septembre 2017)
+du 27 août 2014 (Etat le 22 décembre 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -1551,8 +1551,8 @@ restrictions sur les marchés monétaire et financier
 
 29
 
-Non publiée au RO (RO 2014 4059). Le texte de l’annexe peut être commandé au SECO,
-secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
+Cette annexe n’est pas publiée au RO (RO 2014 4059). Commande: SECO, secteur
+Sanctions, Holzikofenweg 36, 3003 Berne; téléchargement: www.seco.admin.ch >
 Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
 > Sanctions / Embargos.
 
@@ -1573,9 +1573,9 @@ mesures financières
 22
 
 Cette annexe n’est pas publiée au RO (2014 4059 4701, 2015 809 1015 3821, 2016 995
-3435 3881, 2017 1681 4037 5065). Le texte des annexes peut être commandé au SECO,
-secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
-Economie extérieure et Coopération économique > Relations économiques > Contrôles à
+3435 3881, 2017 1681 4037 5065 7657). Commande: SECO, secteur Sanctions,
+Holzikofenweg 36, 3003 Berne; téléchargement: www.seco.admin.ch > Economie
+extérieure et Coopération économique > Relations économiques > Contrôles à
 l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
 
 Mesures visant à empêcher le contournement de sanctions internationales
@@ -1592,8 +1592,8 @@ biens à double usage et les biens militaires spécifiques
 31
 
 Introduite par le ch. II al. 3 de l’O du 12 nov. 2014, en vigueur depuis le 1er nov. 2014.
-Non publiée au RO (RO 2014 4059). Le texte de l’annexe peut être commandé au SECO,
-secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
+Cette annexe n’est pas publiée au RO (RO 2014 4059). Commande: SECO, secteur
+Sanctions, Holzikofenweg 36, 3003 Berne; téléchargement: www.seco.admin.ch >
 Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
 > Sanctions / Embargos.
 
