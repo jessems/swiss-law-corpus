@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordinanza dell'USAV del 21 novembre 2016 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2017-12-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171216/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171216-it-pdf-a.pdf"
+version: "2017-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171222/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171222-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria da taluni Stati membri dell’Unione
 europea
-del 21 novembre 2016 (Stato 16 dicembre 2018)
+del 21 novembre 2016 (Stato 22 dicembre 2017)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -311,6 +311,7 @@ Stati membri colpiti
 
 Bulgaria
 Italia
+Paesi Bassi
 
 2
 
@@ -318,7 +319,7 @@ Zone di protezione, zone di sorveglianza e ulteriori zone
 di restrizione negli Stati membri dell’UE colpiti
 
 Gli Stati membri dell’Unione europea colpiti e le zone di protezione, le zone di
-sorveglianza e le ulteriori zone di restrizione sono istituite nella decisione di esecuzione seguente:
+sorveglianza e le ulteriori zone di restrizione sono istituite nelle decisioni di esecuzione seguenti:
 Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
@@ -332,8 +333,13 @@ influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 36
 dell’11.2.2017, pag. 62; modificata da ultimo dalla decisione di
 esecuzione (UE) 2017/2289, GU L 328 del 12.12.2017, pag. 126.
 
-L’allegato della decisione di esecuzione (UE) 2017/247 elenca le zone di protezione,
-le zone di sorveglianza e le ulteriori zone di restrizione come segue:
+Decisione di esecuzione Decisione di esecuzione (UE) 2017/2304 della Commissione, del
+(UE) 2017/2304
+12 dicembre 2017, relativa ad alcuni provvedimenti cautelari contro
+l’influenza aviaria ad alta patogenicità del sottotipo H5 nei Paesi
+Bassi, versione della GU L 329 del 13.12.2017, pag. 61.
+
+L’allegato della Decisione di esecuzione (UE) 2017/247 elenca le zone di protezione, le zone di sorveglianza e le ulteriori zone di restrizione come segue:
 Parte A
 
 zone di protezione
@@ -342,12 +348,23 @@ Parte B
 
 zone di sorveglianza
 
-Parte C ulteriori zone di restrizione.
+Parte C
+
+ulteriori zone di restrizione.
+
+L’allegato della Decisione di esecuzione (UE) 2017/2304 elenca le zone di protezione e le zone di sorveglianza come segue:
+Parte A
+
+zone di protezione
+
+Parte B
+
+zone di sorveglianza.
 
 18
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 14 dic. 2017, in vigore dal 16 dic. 2017
-(RU 2017 7265).
+Nuovo testo giusta il n. I dell’O dell’USAV del 19 dic. 2017, in vigore dal 22 dic. 2017
+(RU 2017 7655).
 
 5
 
