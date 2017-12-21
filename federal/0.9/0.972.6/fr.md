@@ -4,8 +4,8 @@ sr: "0.972.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/389"
 title: "Statuts du 29 juin 2015 de la Banque asiatique d'investissement dans les infrastructures (avec annexes)"
 lang: "fr"
-version: "2016-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20160425/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-389-20160425-fr-pdf-a.pdf"
+version: "2017-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20171222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-389-20171222-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvés par l’Assemblée fédérale le 18 décembre 20151
 Instrument de ratification déposé par la Suisse le 25 avril 2016
 Entrés en vigueur pour la Suisse le 25 avril 2016
 
-(Etat le 25 avril 2016)
+(Etat le 22 décembre 2017)
 
 Les pays au nom desquels est signé le présent Accord,
 considérant l’importance que revêt la coopération régionale pour soutenir la croissance et promouvoir le développement économique et social des économies d’Asie
@@ -1737,15 +1737,18 @@ circonscription à titre permanent ou sur une base tournante.
 
 Banque asiatique d’investissement dans les infrastructures. Statuts
 
-Champ d’application le 24 juin 20162
+Champ d’application le 22 décembre 20172
 Etats parties
 
 Ratification
+Adhésion (A)
 
+Afghanistan
 Allemagne*
 Arabie Saoudite
 Australie
 Autriche
+Azerbaïdjan
 Bangladesh
 Brunéi
 Cambodge
@@ -1753,18 +1756,26 @@ Chine
 Hong Kong
 Corée (Sud)
 Danemark
+Egypte
 Emirats arabes unis
+Ethiopie
+Fidji
 Finlande
 Géorgie
+Hongrie
 Inde
 Indonésie
+Iran
+Irlande
 Islande
 Israël
+Italie
 Jordanie
 Kazakhstan
 Kirghizistan
 Laos
 Luxembourg
+Malaisie
 Maldives
 Malte
 Mongolie
@@ -1772,20 +1783,13 @@ Myanmar
 Norvège
 Nouvelle-Zélande
 Népal
-Pakistan
-Pays-Bas*
-Royaume-Uni*
-Russie
-Singapour
-Suisse*
-Tadjikistan
-Turquie
-Vietnam*
 
+13 octobre
 21 décembre
 19 février
 10 novembre
 3 décembre
+24 juin
 22 mars
 12 octobre
 17 mai
@@ -1793,18 +1797,26 @@ Vietnam*
 2 décembre
 11 décembre
 15 janvier
+4 août
 15 janvier
+13 mai
+11 décembre
 7 janvier
 14 décembre
+16 juin
 11 janvier
 14 janvier
+16 janvier
+23 octobre
 4 mars
 15 janvier
+13 juillet
 25 décembre
 18 avril
 11 avril
 15 janvier
 8 décembre
+27 mars
 4 janvier
 7 janvier
 27 novembre
@@ -1812,64 +1824,58 @@ Vietnam*
 22 décembre
 7 décembre
 13 janvier
-22 décembre
-16 décembre
-3 décembre
-28 décembre
-10 septembre
-25 avril
-16 janvier
-15 janvier
-11 avril
 
 2
 
 Entrée en vigueur
 
+2017 A
 2015
 2016
 2015
 2015
 2016
-2015
-2016
-2015
-2015
-2015
-2016
-2016
 2016
 2015
 2016
-2016
-2016
-2016
-2015
-2016
-2016
-2016
-2015
-2016
-2016
-2015
-2015
-2015
-2015
-2016
-2015
-2015
 2015
 2015
 2015
 2016
 2016
 2016
+2017 A
+2017 A
+2016
+2015
+2017 A
+2016
+2016
+2017
+2017 A
+2016
+2016
+2016
+2015
+2016
+2016
+2016
+2015
+2017 A
+2016
+2016
+2015
+2015
+2015
+2015
 2016
 
+13 octobre
 25 décembre
 19 février
 25 décembre
 25 décembre
+24 juin
 22 mars
 25 décembre
 17 mai
@@ -1877,18 +1883,26 @@ Entrée en vigueur
 25 décembre
 25 décembre
 15 janvier
+4 août
 15 janvier
+13 mai
+11 décembre
 7 janvier
 25 décembre
+16 juin
 11 janvier
 14 janvier
+16 janvier
+23 octobre
 4 mars
 15 janvier
+13 juillet
 25 décembre
 18 avril
 11 avril
 15 janvier
 25 décembre
+27 mars
 4 janvier
 7 janvier
 25 décembre
@@ -1896,71 +1910,165 @@ Entrée en vigueur
 25 décembre
 25 décembre
 13 janvier
-25 décembre
-25 décembre
-25 décembre
-28 décembre
-25 décembre
-25 avril
-16 janvier
-15 janvier
-11 avril
 
+2017
 2015
 2016
 2015
 2015
 2016
-2015
-2016
-2015
-2015
-2015
-2016
-2016
 2016
 2015
 2016
-2016
-2016
-2016
-2015
-2016
-2016
-2016
-2015
-2016
-2016
-2015
-2015
-2015
-2015
-2016
-2015
-2015
 2015
 2015
 2015
 2016
 2016
 2016
+2017
+2017
+2016
+2015
+2017
+2016
+2016
+2017
+2017
+2016
+2016
+2016
+2015
+2016
+2016
+2016
+2015
+2017
+2016
+2016
+2015
+2015
+2015
+2015
 2016
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
+RO 2016 2391, 2018 35. Une version du champ d’application mise à jour est publiée sur
+le site web du DFAE (www.dfae.admin.ch/traites).
 
 33
 
 0.972.6
 
-Etats parties
-*
-
 Aide financière multilatérale
 
+Etats parties
+
 Ratification
+Adhésion (A)
+
+Oman
+Ouzbékistan
+Pakistan
+Pays-Bas*
+Philippines
+Pologne
+Portugal
+Qatar
+Royaume-Uni*
+Russie
+Singapour
+Sri Lanka
+Suède*
+Suisse*
+Tadjikistan
+Turquie
+Thaïlande*
+Timor-Leste
+Vietnam*
+
+21 juin
+30 novembre
+22 décembre
+16 décembre
+28 décembre
+15 juin
+8 février
+24 juin
+3 décembre
+28 décembre
+10 septembre
+22 juin
+23 juin
+25 avril
+16 janvier
+15 janvier
+20 juin
+22 novembre
+11 avril
+
+*
 
 Entrée en vigueur
+
+2016
+2016
+2015
+2015
+2016 A
+2016
+2017
+2016
+2015
+2015
+2015
+2016
+2016
+2016
+2016
+2016
+2016
+2017 A
+2016
+
+21 juin
+30 novembre
+25 décembre
+25 décembre
+28 décembre
+15 juin
+8 février
+24 juin
+25 décembre
+28 décembre
+25 décembre
+22 juin
+23 juin
+25 avril
+16 janvier
+15 janvier
+20 juin
+22 novembre
+11 avril
+
+2016
+2016
+2015
+2015
+2016
+2016
+2017
+2016
+2015
+2015
+2015
+2016
+2016
+2016
+2016
+2016
+2016
+2017
+2016
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au

@@ -4,23 +4,23 @@ sr: "0.972.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/389"
 title: "Übereinkommen vom 29. Juni 2015 Asiatische Infrastruktur-Investitionsbank (mit Anhängen)"
 lang: "de"
-version: "2016-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20160425/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-389-20160425-de-pdf-a.pdf"
+version: "2017-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20171222/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-389-20171222-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.972.6
 
-Übersetzung1
+Übersetzung
 
 Übereinkommen
 Asiatische Infrastruktur-Investitionsbank
 Abgeschlossen in Peking am 29. Juni 2015
-Von der Bundesversammlung genehmigt am 18. Dezember 20152
+Von der Bundesversammlung genehmigt am 18. Dezember 20151
 Ratifikationsurkunde von der Schweiz hinterlegt am 25. April 2016
 In Kraft getreten für die Schweiz am 25. April 2016
 
-(Stand am 25. April 2016)
+(Stand am 22. Dezember 2017)
 
 Die Staaten, in deren Namen dieses Übereinkommen unterzeichnet wird,
 eingedenk der Bedeutung der regionalen Zusammenarbeit für die Stützung des
@@ -47,10 +47,9 @@ Zweck
 
 (1) Zweck der Bank ist es, i) in Asien durch Investitionen in die Infrastruktur und
 andere produktive Wirtschaftsbereiche eine nachhaltige wirtschaftliche Entwicklung
+zu fördern, Wohlstand zu schaffen und die Infrastrukturanbindung zu verbessern
 AS 2016 2391; BBl 2015 7331
 1
-Übersetzung des französischen Originaltextes.
-2
 AS 2016 2389
 
 1
@@ -59,7 +58,6 @@ AS 2016 2389
 
 Multilaterale Finanzhilfe
 
-zu fördern, Wohlstand zu schaffen und die Infrastrukturanbindung zu verbessern
 sowie ii) durch eine enge Zusammenarbeit mit anderen multilateralen und bilateralen Entwicklungsinstitutionen regionale Kooperationen und Partnerschaften bei der
 Bewältigung schwieriger Entwicklungsaufgaben zu fördern.
 (2) Im Sinne dieses Übereinkommens umfassen die Ausdrücke «Asien» und «Region» die geografische Region und Zusammensetzung, die von den Vereinten Nationen als Asien und Ozeanien eingestuft wird, sofern der Gouverneursrat nichts anderes beschliesst.
@@ -105,6 +103,7 @@ der Asiatischen Entwicklungsbank, die nicht nach Artikel 58 Mitglieder werden,
 können zu Bedingungen, welche die Bank festsetzt, durch eine Abstimmung mit
 besonderer Mehrheit des Gouverneursrats nach Artikel 28 als Mitglieder der Bank
 aufgenommen werden.
+
 2
 
 Asiatische Infrastruktur-Investitionsbank. Übereink.
@@ -1793,13 +1792,17 @@ Stellvertretender Direktoren durch die Direktoren gelten vorbehaltlich des Grund
 
 Multilaterale Finanzhilfe
 
-Geltungsbereich am 24. Juni 20163
+Geltungsbereich am 22. Dezember 20172
 Vertragsstaaten
 
 Ratifikation
 
 Inkrafttreten
 
+Afghanistan
+Ägypten
+Aserbaidschan
+Äthiopien
 Australien
 Bangladesch
 Brunei
@@ -1807,19 +1810,25 @@ China
 Hongkong
 Deutschland*
 Dänemark
+Fidschi
 Finnland
 Georgien
 Indien
 Indonesien
+Iran
+Irland
 Island
 Israel
+Italien
 Jordanien
 Kambodscha
 Kasachstan
+Katar
 Kirgisistan
 Korea (Süd-)
 Laos
 Luxemburg
+Malaysia
 Malediven
 Malta
 Mongolei
@@ -1828,16 +1837,18 @@ Nepal
 Neuseeland
 Niederlande*
 Norwegen
+Oman
 Österreich
 Pakistan
-Russland
-Saudi-Arabien
-Schweiz*
-Singapur
-Tadschikistan
-Türkei
-Vereinigte Arabische Emirate
 
+13. Oktober
+2017 B
+4. August
+2016
+24. Juni
+2016
+13. Mai
+2017 B
 10. November 2015
 22. März
 2016
@@ -1848,6 +1859,7 @@ Vereinigte Arabische Emirate
 21. Dezember 2015
 15. Januar
 2016
+11. Dezember 2017 B
 7. Januar
 2016
 14. Dezember 2015
@@ -1855,14 +1867,22 @@ Vereinigte Arabische Emirate
 2016
 14. Januar
 2016
+16. Januar
+2017
+23. Oktober
+2017 B
 4. März
 2016
 15. Januar
+2016
+13. Juli
 2016
 25. Dezember 2015
 17. Mai
 2016
 18. April
+2016
+24. Juni
 2016
 11. April
 2016
@@ -1870,6 +1890,8 @@ Vereinigte Arabische Emirate
 15. Januar
 2016
 8. Dezember 2015
+27. März
+2017 B
 4. Januar
 2016
 7. Januar
@@ -1882,21 +1904,19 @@ Vereinigte Arabische Emirate
 7. Dezember 2015
 16. Dezember 2015
 22. Dezember 2015
+21. Juni
+2016
 3. Dezember 2015
 22. Dezember 2015
-28. Dezember 2015
-19. Februar
-2016
-25. April
-2016
-10. September 2015
-16. Januar
-2016
-15. Januar
-2016
-15. Januar
-2016
 
+13. Oktober
+2017
+4. August
+2016
+24. Juni
+2016
+13. Mai
+2017
 25. Dezember 2015
 22. März
 2016
@@ -1906,6 +1926,7 @@ Vereinigte Arabische Emirate
 25. Dezember 2015
 15. Januar
 2016
+11. Dezember 2017
 7. Januar
 2016
 25. Dezember 2015
@@ -1913,14 +1934,22 @@ Vereinigte Arabische Emirate
 2016
 14. Januar
 2016
+16. Januar
+2017
+23. Oktober
+2017
 4. März
 2016
 15. Januar
+2016
+13. Juli
 2016
 25. Dezember 2015
 17. Mai
 2016
 18. April
+2016
+24. Juni
 2016
 11. April
 2016
@@ -1928,6 +1957,8 @@ Vereinigte Arabische Emirate
 15. Januar
 2016
 25. Dezember 2015
+27. März
+2017
 4. Januar
 2016
 7. Januar
@@ -1939,27 +1970,17 @@ Vereinigte Arabische Emirate
 25. Dezember 2015
 25. Dezember 2015
 25. Dezember 2015
-25. Dezember 2015
-25. Dezember 2015
-28. Dezember 2015
-19. Februar
-2016
-25. April
+21. Juni
 2016
 25. Dezember 2015
-16. Januar
-2016
-15. Januar
-2016
-15. Januar
-2016
+25. Dezember 2015
 
-3
+2
 
 34
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+AS 2016 2391 und 2018 35. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.972.6
 
@@ -1971,21 +1992,91 @@ Ratifikation
 
 Inkrafttreten
 
+Philippinen
+Polen
+Portugal
+Russland
+Saudi-Arabien
+Schweden*
+Schweiz*
+Singapur
+Sri Lanka
+Tadschikistan
+Thailand*
+Timor-Leste
+Türkei
+Ungarn
+Usbekistan
+Vereinigte Arabische Emirate
 Vereinigtes Königreich*
 Vietnam*
 
+28. Dezember 2016 B
+15. Juni
+2016
+8. Februar
+2017
+28. Dezember 2015
+19. Februar
+2016
+23. Juni
+2016
+25. April
+2016
+10. September 2015
+22. Juni
+2016
+16. Januar
+2016
+20. Juni
+2016
+22. November 2017 B
+15. Januar
+2016
+16. Juni
+2017 B
+30. November 2016
+15. Januar
+2016
 3. Dezember 2015
 11. April
 2016
 
+28. Dezember 2016
+15. Juni
+2016
+8. Februar
+2017
+28. Dezember 2015
+19. Februar
+2016
+23. Juni
+2016
+25. April
+2016
+25. Dezember 2015
+22. Juni
+2016
+16. Januar
+2016
+20. Juni
+2016
+22. November 2017
+15. Januar
+2016
+16. Juni
+2017
+30. November 2016
+15. Januar
+2016
 25. Dezember 2015
 11. April
 2016
 
 * Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die englischen Texte können bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+jener der Schweiz. Die englischen Texte können bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalt
 Schweiz

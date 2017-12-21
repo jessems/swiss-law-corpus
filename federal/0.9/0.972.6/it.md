@@ -4,23 +4,23 @@ sr: "0.972.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/389"
 title: "Statuto del 29 giugno 2015 Banca asiatica d'investimento per le infrastrutture (con all.)"
 lang: "it"
-version: "2016-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20160425/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-389-20160425-it-pdf-a.pdf"
+version: "2017-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20171222/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-389-20171222-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.972.6
 
-Traduzione1
+Traduzione
 
 Statuto
 Banca asiatica d’investimento per le infrastrutture
 Concluso a Pechino il 29 giugno 2015
-Approvato dall’Assemblea federale il 18 dicembre 20152
+Approvato dall’Assemblea federale il 18 dicembre 20151
 Strumento di ratifica depositato dalla Svizzera il 25 aprile 2016
 Entrato in vigore per la Svizzera il 25 aprile 2016
 
-(Stato 25 aprile 2016)
+(Stato 22 dicembre 2017)
 
 Gli Stati a nome dei quali è firmato il presente Accordo,
 considerando l’importanza della cooperazione regionale per sostenere la crescita e
@@ -50,10 +50,9 @@ Scopo
 creare ricchezza e migliorare la connettività delle infrastrutture in Asia investendo
 nelle infrastrutture e in altri settori produttivi e ii) promuovere la cooperazione e il
 partenariato a livello regionale affrontando le sfide dello sviluppo in stretta collaborazione con altre istituzioni multilaterali e bilaterali di sviluppo.
+
 RU 2016 2391; FF 2015 6021
 1
-Dal testo originale francese.
-2
 RU 2016 2389
 
 1
@@ -1758,14 +1757,17 @@ della sua circoscrizione a titolo permanente o a rotazione.
 
 Aiuto finanziario multilaterale
 
-Campo d’applicazione il 24 giugno 20163
+Campo d’applicazione il 22 dicembre 20172
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
+Afghanistan
 Arabia Saudita
 Australia
 Austria
+Azerbaigian
 Bangladesh
 Brunei
 Cambogia
@@ -1773,37 +1775,37 @@ Cina
 Hong Kong
 Corea (Sud)
 Danimarca
+Egitto
 Emirati Arabi Uniti
+Etiopia
+Figi
+Filippine
 Finlandia
 Georgia
 Germania*
 Giordania
 India
 Indonesia
+Iran
+Irlanda
 Islanda
 Israele
+Italia
 Kazakstan
 Kirghizistan
 Laos
 Lussemburgo
+Malaysia
 Maldive
 Malta
 Mongolia
 Myanmar
-Nepal
-Norvegia
-Nuova Zelanda
-Paesi Bassi*
-Pakistan
-Regno Unito*
-Russia
-Singapore
-Svizzera*
-Tagikistan
 
+13 ottobre
 19 febbraio
 10 novembre
 3 dicembre
+24 giugno
 22 marzo
 12 ottobre
 17 maggio
@@ -1811,51 +1813,45 @@ Tagikistan
 2 dicembre
 11 dicembre
 15 gennaio
+4 agosto
 15 gennaio
+13 maggio
+11 dicembre
+28 dicembre
 7 gennaio
 14 dicembre
 21 dicembre
 25 dicembre
 11 gennaio
 14 gennaio
+16 gennaio
+23 ottobre
 4 marzo
 15 gennaio
+13 luglio
 18 aprile
 11 aprile
 15 gennaio
 8 dicembre
+27 marzo
 4 gennaio
 7 gennaio
 27 novembre
 1° luglio
-13 gennaio
-22 dicembre
-7 dicembre
-16 dicembre
-22 dicembre
-3 dicembre
-28 dicembre
-10 settembre
-25 aprile
-16 gennaio
 
-3
+2
 
 32
 
 Entrata in vigore
 
+2017 A
 2016
 2015
 2015
 2016
-2015
 2016
 2015
-2015
-2015
-2016
-2016
 2016
 2015
 2015
@@ -1863,29 +1859,35 @@ Entrata in vigore
 2016
 2016
 2016
+2017 A
+2017 A
+2016 A
 2016
-2016
-2016
-2016
-2015
-2016
-2016
-2015
-2015
-2016
-2015
-2015
-2015
-2015
 2015
 2015
 2015
 2016
 2016
+2017
+2017 A
+2016
+2016
+2016
+2016
+2016
+2016
+2015
+2017 A
+2016
+2016
+2015
+2015
 
+13 ottobre
 19 febbraio
 25 dicembre
 25 dicembre
+24 giugno
 22 marzo
 25 dicembre
 17 maggio
@@ -1893,48 +1895,43 @@ Entrata in vigore
 25 dicembre
 25 dicembre
 15 gennaio
+4 agosto
 15 gennaio
+13 maggio
+11 dicembre
+28 dicembre
 7 gennaio
 25 dicembre
 25 dicembre
 25 dicembre
 11 gennaio
 14 gennaio
+16 gennaio
+23 ottobre
 4 marzo
 15 gennaio
+13 luglio
 18 aprile
 11 aprile
 15 gennaio
 25 dicembre
+27 marzo
 4 gennaio
 7 gennaio
 25 dicembre
 25 dicembre
-13 gennaio
-25 dicembre
-25 dicembre
-25 dicembre
-25 dicembre
-25 dicembre
-28 dicembre
-25 dicembre
-25 aprile
-16 gennaio
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2016 2391 e 2018 35.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
+2017
 2016
 2015
 2015
 2016
-2015
 2016
 2015
-2015
-2015
-2016
-2016
 2016
 2015
 2015
@@ -1942,25 +1939,29 @@ DFAE (www.dfae.admin.ch/trattati).
 2016
 2016
 2016
+2017
+2017
 2016
 2016
-2016
-2016
-2015
-2016
-2016
-2015
-2015
-2016
-2015
-2015
-2015
-2015
 2015
 2015
 2015
 2016
 2016
+2017
+2017
+2016
+2016
+2016
+2016
+2016
+2016
+2015
+2017
+2016
+2016
+2015
+2015
 
 0.972.6
 
@@ -1969,28 +1970,128 @@ Banca asiatica d’investimento per le infrastrutture. Statuto
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
+Nepal
+Norvegia
+Nuova Zelanda
+Oman
+Paesi Bassi*
+Pakistan
+Polonia
+Portogallo
+Qatar
+Regno Unito*
+Russia
+Singapore
+Sri Lanka
+Svezia*
+Svizzera*
+Tagikistan
+Thailandia*
+Timor Est
 Turchia
+Ungheria
+Uzbekistan
 Vietnam*
 
+13 gennaio
+22 dicembre
+7 dicembre
+21 giugno
+16 dicembre
+22 dicembre
+15 giugno
+8 febbraio
+24 giugno
+3 dicembre
+28 dicembre
+10 settembre
+22 giugno
+23 giugno
+25 aprile
+16 gennaio
+20 giugno
+22 novembre
 15 gennaio
+16 giugno
+30 novembre
 11 aprile
 
 Entrata in vigore
 
 2016
+2015
+2015
+2016
+2015
+2015
+2016
+2017
+2016
+2015
+2015
+2015
+2016
+2016
+2016
+2016
+2016
+2017 A
+2016
+2017 A
+2016
 2016
 
+13 gennaio
+25 dicembre
+25 dicembre
+21 giugno
+25 dicembre
+25 dicembre
+15 giugno
+8 febbraio
+24 giugno
+25 dicembre
+28 dicembre
+25 dicembre
+22 giugno
+23 giugno
+25 aprile
+16 gennaio
+20 giugno
+22 novembre
 15 gennaio
+16 giugno
+30 novembre
 11 aprile
 
+2016
+2015
+2015
+2016
+2015
+2015
+2016
+2017
+2016
+2015
+2015
+2015
+2016
+2016
+2016
+2016
+2016
+2017
+2016
+2017
 2016
 2016
 
 * Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-I testi, in inglese, possono essere ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+I testi, in inglese, possono essere ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Riserva
 Svizzera
