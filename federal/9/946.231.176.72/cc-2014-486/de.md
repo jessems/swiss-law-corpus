@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Verordnung vom 27. August 2014 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2017-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20170926/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20170926-de-pdf-a.pdf"
+version: "2017-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20171222/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20171222-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen zur Vermeidung der Umgehung
 internationaler Sanktionen im Zusammenhang
 mit der Situation in der Ukraine
-vom 27. August 2014 (Stand am 26. September 2017)
+vom 27. August 2014 (Stand am 22. Dezember 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1
@@ -595,8 +595,7 @@ Kolbenmotoren mit Kompressionszündung (Diesel- oder Halbdieselmotoren)
 Teile, erkennbar als ausschliesslich oder hauptsächlich für Motoren
 der Nr. 8407 oder 8408 bestimmt
 Wasserturbinen, Wasserräder und Regler dazu
-Turbostrahltriebwerke, Turbopropellertriebwerke und andere
-Gasturbinen
+Turbostrahltriebwerke, Turbopropellertriebwerke und andere Gasturbinen
 Andere Motoren und Kraftmaschinen
 
 8207 13 00
@@ -767,8 +766,7 @@ Wirk-, Strick-, Nähwirk-, Gimpen-, Tüll-, Spitzen-, Stick-, Posamentier-, Flec
 Hilfsmaschinen und -apparate für Maschinen der Nr. 8444, 8445,
 8446 oder 8447 (z. B. Schaftmaschinen, Jacquardmaschinen, Kettund Schussfadenwächter, Webschützenwechsler); Teile und Zubehör, erkennbar als ausschliesslich oder überwiegend für Maschinen
 dieser Nummer oder der Nr. 8444, 8445, 8446 oder 8447 bestimmt
-(z. B. Spindeln, Spindelflügel, Kratzengarnituren, Webblätter,
-Nadelstäbe, Spinndüsen, Webschützen, Litzen, Webschäfte, Nadeln,
+(z. B. Spindeln, Spindelflügel, Kratzengarnituren, Webblätter, Nadelstäbe, Spinndüsen, Webschützen, Litzen, Webschäfte, Nadeln,
 Platinen, Haken)
 Maschinen und Apparate zum Herstellen oder Ausrüsten von Filz
 oder Vliesstoffen, am Stück oder geformt, einschliesslich Maschinen
@@ -1002,8 +1000,7 @@ Wechselstromerzeuger) und Lade- oder Rückstromschalter
 Elektrische Industrie- oder Laboratoriumsöfen, einschliesslich der
 mittels Induktion oder dielektrischer Erwärmung arbeitenden Öfen;
 andere Industrie- oder Laboratoriumsapparate zur thermischen
-Behandlung von Stoffen mittels Induktion oder dielektrischer
-Erwärmung
+Behandlung von Stoffen mittels Induktion oder dielektrischer Erwärmung
 Maschinen und Apparate zum Löten oder Schweissen (auch zum
 Schneiden geeignet), elektrisch (einschliesslich solche mit elektrisch
 beheizten Gasen) oder mit Laser-, Licht- oder anderen Photonenstrahlen, mit Ultraschall, mit Elektronenstrahlen, mit Magnetimpulsen oder mit Plasmastrahl arbeitend; elektrische Maschinen und
@@ -1280,11 +1277,9 @@ die sich die Finanzmassnahmen richten
 22
 
 Der Anhang wird in der AS nicht veröffentlicht (AS 2014 4059 4701, 2015 809 1015
-3821, 2016 995 3435 3881, 2017 1681 4037 5065). Der Text kann beim SECO, Ressort
-Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
-www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit >
-Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos >
-Sanktionsmassnahmen eingesehen werden.
+3821, 2016 995 3435 3881, 2017 1681 4037 5065 7657). Der Text kann beim SECO,
+Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
 
 Massnahmen zur Vermeidung der Umgehung internationaler
 Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
