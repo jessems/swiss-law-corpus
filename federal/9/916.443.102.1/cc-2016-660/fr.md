@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordonnance de l'OSAV du 21 novembre 2016 instituant des mesures destinées à prévenir l'introduction en Suisse de l'influenza aviaire présente dans certains Etats membres de l'Union européenne"
 lang: "fr"
-version: "2017-12-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171216-fr-pdf-a.pdf"
+version: "2017-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171222-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 en Suisse de l’influenza aviaire présente dans certains Etats
 membres de l’Union européenne
-du 21 novembre 2016 (Etat le 16 décembre 2017)
+du 21 novembre 2016 (Etat le 22 décembre 2017)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -312,19 +312,19 @@ Annexe18
 États membres et zones concernés
 1
 
-États membres concernés de l’UE
+États membres de l’UE concernés
 
 Bulgarie
 Italie
+Pays-Bas
 
 2
 
 Zones de protection, zones de surveillance et autres zones
 réglementées dans les États membres concernés
 
-Les États membres de l’Union Européenne concernés et les zones de protection, les
-zones de surveillance et les autres zones réglementées sont inscrits dans la décision
-d’exécution suivante:
+Les États membres de l’UE concernés et les zones de protection, les zones de surveillance et les autres zones réglementées sont inscrits dans les décisions
+d’exécution suivantes:
 Acte législatif de l’UE
 
 Titre et date de publication du texte législatif et de l’acte modificateur
@@ -339,15 +339,25 @@ certains États membres, JO L 36 du 11.2.2017, p. 62; modifiée en
 dernier lieu par la décision d’exécution (UE) 2017/2289, JO L 328
 du 12.12.2017, p. 126.
 
-Dans son annexe, la décision d’exécution (UE) 2017/247 liste les zones de protection, les zones de surveillance et les autres zones réglementées comme suit:
+Décision d’exécution
+(UE) 2017/2304
+
+Décision d’exécution (UE) 2017/2304 de la Commission du
+12 décembre 2017 concernant certaines mesures de protection provisoires motivées par la détection de l’influenza aviaire hautement
+pathogène de sous-type H5 aux Pays-Bas, version du JO L 329 du
+13.12.2017, p. 61.
+
+Dans son annexe, la décision d’exécution (UE) 2017/247 liste les zones de protection, zones de surveillance et les autres zones réglementées comme suit:
 Partie A Zones de protection
 Partie B Zones de surveillance
 Partie C Autres zones réglementées.
-
+Dans son annexe, la décision d’exécution (UE) 2017/2304 liste les zones de protection et les zones de surveillance comme suit:
+Partie A Zones de protection
+Partie B Zones de surveillance.
 18
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 14 déc. 2017, en vigueur depuis le
-16 déc. 2017 (RO 2017 7265).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 19 déc. 2017, en vigueur depuis le
+22 déc. 2017 (RO 2017 7655).
 
 5
 
