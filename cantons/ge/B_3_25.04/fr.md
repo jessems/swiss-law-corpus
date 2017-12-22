@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 25.04"
 title: "Règlement sur les cartes de légitimation attestant un pouvoir d’autorité"
 lang: "fr"
-version: "2017-04-15"
-source: "https://www.lexfind.ch/tolv/176916/fr"
+version: "2017-12-23"
+source: "https://www.lexfind.ch/tolv/176917/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31552"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ du 25 juillet 2012
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 287 du code pénal suisse, du 21 décembre 1937;
-vu la loi fédérale pour la protection des armoiries publiques et autres signes publics, du 5 juin 1931;
-vu l’article 125 de la constitution de la République et canton de Genève, du 24 mai 1847,
+vu la loi fédérale sur la protection des armoiries de la Suisse et des autres signes publics, du 21 juin 2013; (3)
+vu la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993, (3)
 arrête :
 Art. 1 But
 Le présent règlement définit la forme, les conditions de délivrance et les règles d’utilisation des cartes de légitimation attestant un pouvoir d’autorité, dans le but de garantir
@@ -44,21 +44,22 @@ b) au verso :
 1° l’indication que le titulaire de la carte de légitimation est habilité à exercer toutes les prérogatives attachées à sa fonction,
 2° l’indication précise et la signature de l’autorité ayant établi la carte de légitimation,
 3° la date d’établissement et la date d’expiration de validité de la carte de légitimation.
-Art. 4 Cartes de police
-Les cartes de police, de format vertical, comprennent :
+Art. 4 (3) Cartes de police
+Les cartes de police, de format horizontal, reprennent le graphisme unifié au niveau national des cartes de police et comprennent :
 a) au recto :
-1° le mot « Police » en caractères gras bien visibles,
-2° l’identité (nom, prénoms, date de naissance), le grade et la photographie du titulaire,
-3° les armoiries cantonales,
-4° une bande diagonale jaune et rouge,
-5° la signature du titulaire;
+1° les armoiries cantonales,
+2° le mot « Police », respectivement les mots « Police municipale », en caractères gras bien visibles,
+3° le grade, le matricule et la photographie du titulaire,
+4° pour les polices municipales, en supplément, l'indication de la commune,
+5° l’indication que le titulaire de la carte de police est habilité à exercer toutes les prérogatives attachées à sa fonction;
 b) au verso :
-1° l’indication que le titulaire de la carte de police est habilité à exercer toutes les prérogatives attachées à sa fonction,
+1° l'identité (nom, prénoms, date de naissance), la photographie et la signature du titulaire,
 2° l’indication précise et la signature de l’autorité ayant établi la carte de police,
-3° la date d’établissement et la date d’expiration de validité de la carte de police.
+3° la date d'établissement et la date d'expiration de validité de la carte de police,
+4° pour la police cantonale, le logo de la police cantonale.
 Art. 5 Durée de validité
 1 La carte devient caduque de plein droit dès que le titulaire n’occupe plus les fonctions pour lesquelles elle a été délivrée.
-2 La carte de légitimation ordinaire et la carte de police ont une durée de validité limitée à 4 ans.
+2 La carte de légitimation ordinaire a une durée de validité de 5 ans et la carte de police une durée de validité de 6 ans. (3)
 3 En dérogation à l'alinéa 2, les cartes délivrées aux magistrats du pouvoir judiciaire et à ceux de la Cour des comptes ont une durée de validité correspondant à celle de leur mandat
 électif.
 4 A l'échéance prévue aux alinéas 1 à 3, le titulaire doit restituer sa carte à l'autorité qui la lui a délivrée.
@@ -66,8 +67,8 @@ Art. 5 Durée de validité
 Art. 6 Conditions de délivrance
 Cartes de légitimation ordinaires
 
-1 Des cartes de légitimation attestant un pouvoir d’autorité ne peuvent être délivrées qu’aux députés, magistrats, membres de la fonction publique et délégataires de tâches publiques
-qui, dans l’exercice de leurs fonctions, doivent impérativement pouvoir attester qu’ils détiennent des pouvoirs d’autorité à l’égard de tiers.
+1 Des cartes de légitimation attestant un pouvoir d’autorité ne peuvent être délivrées qu’aux magistrats, membres de la fonction publique et délégataires de tâches publiques qui, dans
+l’exercice de leurs fonctions, doivent impérativement pouvoir attester qu’ils détiennent des pouvoirs d’autorité à l’égard de tiers.(3)
 2 Au sens du présent règlement, des pouvoirs d’autorité consistent en la compétence et le devoir d’exercer la force publique, de mener des enquêtes, d’effectuer des contrôles, de
 dresser des constats et de conduire des procédures auprès de tiers.
 Cartes de police
@@ -102,7 +103,6 @@ cartes.
 Autres documents
 
 8 La délivrance des autres documents visés à l’article 7 est de la compétence du département ou des autorités chargés du domaine concerné.
-
 Art. 11 Clause abrogatoire
 Le règlement sur les cartes de légitimation attestant un pouvoir d’autorité, du 25 mars 1998, est abrogé.
 Art. 12 Entrée en vigueur
@@ -112,6 +112,12 @@ Art. 13 Dispositions transitoires
 changement de fonction tel que prévu à l'article 5, alinéa 1.
 2 Lorsque le titulaire d'une carte de légitimation ordinaire reçoit, après l'entrée en vigueur du présent règlement, une carte de police, la première est caduque de plein droit dès la
 délivrance de la seconde.
+Modifications du 20 décembre 2017
+
+3 Les cartes de police délivrées avant la mise en œuvre des cartes de police au graphisme unifié au niveau national demeurent valables jusqu'à la distribution d'une nouvelle carte, et
+au plus tard au 31 décembre 2018.(3)
+4 La chancellerie d’Etat délivre des cartes de légitimation ordinaires aux députés jusqu’à la fin de la législature 2013-2018 conformément au présent règlement dans son ancienne
+teneur.(3)
 
 RSG
 
@@ -131,10 +137,14 @@ Entrée en vigueur
 
 15.05.2014
 15.04.2017
+20.12.2017
 
 15.05.2014
 15.04.2017
+23.12.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (10/6, 10/7)
 2. n.t. : rectification selon 7C/1, B 2 05 (6/3)
+3. n. : 13/3, 13/4;
+n.t. : 2°cons., 3°cons., 4, 5/2, 6/1
