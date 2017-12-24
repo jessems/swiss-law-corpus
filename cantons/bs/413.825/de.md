@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.825"
 title: "Reglement für die Maturaarbeit an den Gymnasien im Kanton Basel-Stadt"
 lang: "de"
-version: "2011-08-15"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/413.825/versions/3466/show_as_json"
+version: "2017-12-25"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/413.825/versions/4330/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3847"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement für die Maturaarbeit an den Gymnasien im Kanton Basel-Stadt
 
-Vom 11. Juli 2008 (Stand 15. August 2011)
+Vom 11. Juli 2008 (Stand 25. Dezember 2017)
 
 Das Erziehungsdepartement des Kantons Basel-Stadt,
 
@@ -95,11 +95,11 @@ beschliesst:
 
 ###### § 8
 
-<sup>1</sup> Zur Erstellung der Maturaarbeit stehen den Schülerinnen und Schülern zwei Jahreslektionen in der 5. Klasse zur Verfügung. Diese decken nicht ihren gesamten Arbeitsaufwand.
+<sup>1</sup> Zur Erstellung der Maturaarbeit stehen den Schülerinnen und Schülern zwei Jahreslektionen in der letzten Klasse zur Verfügung. Diese decken nicht ihren gesamten Arbeitsaufwand. \*
 
 ###### § 9 Umfang
 
-<sup>1</sup> Eine minimale oder maximale Seitenzahl für den schriftlichen Teil der Maturaarbeit wird nicht vorgegeben; die Arbeit muss aber in ihrem Umfang etwa dem Arbeitseinsatz für zwei Jahreslektionen in der 5. Klasse entsprechen.
+<sup>1</sup> Eine minimale oder maximale Seitenzahl für den schriftlichen Teil der Maturaarbeit wird nicht vorgegeben; die Arbeit muss aber in ihrem Umfang etwa dem Arbeitseinsatz für zwei Jahreslektionen in der letzten Klasse entsprechen. \*
 
 ###### § 10 Betreuung und Koreferat
 
@@ -156,6 +156,8 @@ KB 26.07.2008
 | 11.07.2008 | 11.08.2008 | Erlass | Erstfassung | KB 26.07.2008 |
 | 01.06.2011 | 15.08.2011 | § 7 Abs. 2 | eingefügt | - |
 | 01.06.2011 | 15.08.2011 | § 12 Abs. 2 | geändert | - |
+| 27.11.2017 | 25.12.2017 | § 8 Abs. 1 | geändert | KB 20.12.2017 |
+| 27.11.2017 | 25.12.2017 | § 9 Abs. 1 | geändert | KB 20.12.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -163,6 +165,8 @@ KB 26.07.2008
 |---|---|---|---|---|
 | Erlass | 11.07.2008 | 11.08.2008 | Erstfassung | KB 26.07.2008 |
 | § 7 Abs. 2 | 01.06.2011 | 15.08.2011 | eingefügt | - |
+| § 8 Abs. 1 | 27.11.2017 | 25.12.2017 | geändert | KB 20.12.2017 |
+| § 9 Abs. 1 | 27.11.2017 | 25.12.2017 | geändert | KB 20.12.2017 |
 | § 12 Abs. 2 | 01.06.2011 | 15.08.2011 | geändert | - |
 
 [^1]: SG 413.820.
