@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2017-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20171220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20171220-it-pdf-a.pdf"
+version: "2017-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20171230/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20171230-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per prevenire l’introduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 18 dicembre 2017 (Stato 20 dicembre 2017)
+del 18 dicembre 2017 (Stato 30 dicembre 2017)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -83,15 +83,17 @@ b.
 zone infette, zone di protezione e zone di sorveglianza stabilite secondo la
 direttiva 2002/60/CE5.
 
-Art. 3
+Art. 36
 
 Stati membri e zone interessati
 
-Gli stati membri e le zone interessati sono stabiliti nell’allegato.
+Gli Stati membri interessati sono stabiliti nell’allegato. Nell’allegato sono inoltre
+inseriti i rimandi agli atti normativi UE in cui sono stabilite le zone secondo
+l’articolo 2 lettera a.
 Art. 4
 
 Importazione dalle zone disciplinate nella decisione di esecuzione
-2014/709/UE6
+2014/709/UE7
 
 In deroga all’articolo 2 lettera a l’importazione di animali vivi e prodotti di origine
 animale dalle zone disciplinate nella decisione di esecuzione 2014/709/UE è ammessa se:
@@ -111,16 +113,14 @@ Importazione dalle zone infette
 
 In deroga all’articolo 2 lettera b l’importazione di prodotti di origine animale dalle
 zone infette ubicate al di fuori delle zone disciplinate nella decisione di esecuzione
-2014/709/UE7 è ammessa se i prodotti possono lasciare la zona infetta secondo la
-direttiva 2002/60/CE8 a fini di scambi intracomunitari.
+2014/709/UE8 è ammessa se i prodotti possono lasciare la zona infetta secondo la
+direttiva 2002/60/CE9 a fini di scambi intracomunitari.
 Art. 6
 
 Importazione dalle zone di protezione e dalle zone di sorveglianza
 
 In deroga all’articolo 2 lettera b l’importazione di prodotti di origine animale dalle
-zone di protezione e dalle zone di sorveglianza ubicate al di fuori delle zone disciplinate nella decisione di esecuzione 2014/709/UE9 è ammessa se i prodotti possono
-
-4
+zone di protezione e dalle zone di sorveglianza ubicate al di fuori delle zone disci4
 
 5
 
@@ -141,23 +141,24 @@ per la lotta contro la peste suina africana e recante modifica della direttiva 9
 per quanto riguarda la malattia di Teschen e la peste suina africana, GU L 192 del
 20.7.2002, pag. 27; modificata da ultimo dalla direttiva 2008/73/CE, GU L 219 del
 14.8.2008, pag. 40.
+Nuovo testo giusta il n. I dell’O dell’USAV del 28 dic. 2017, in vigore dal 30 dic. 2017
+(RU 2017 7793).
 Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
 Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
 Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
-Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
 
 Provvedimenti per prevenire l’introduzione della peste suina africana
 da taluni Stati membri dell’UE. O dell’USA
 
 916.443.107
 
-lasciare la zona di protezione oppure la zona di sorveglianza secondo la direttiva
-2002/60/CE10 a fini di scambi intracomunitari.
+plinate nella decisione di esecuzione 2014/709/UE10 è ammessa se i prodotti possono lasciare la zona di protezione oppure la zona di sorveglianza secondo la direttiva
+2002/60/CE11 a fini di scambi intracomunitari.
 Art. 7
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza dell’USAV del 21 ottobre 201411 che istituisce provvedimenti per
+L’ordinanza dell’USAV del 21 ottobre 201412 che istituisce provvedimenti per
 prevenire l’introduzione della peste suina africana da taluni Stati membri
 dell’Unione europea è abrogata.
 Art. 8
@@ -168,7 +169,9 @@ La presente ordinanza entra in vigore il 20 dicembre 2017.
 
 10
 11
+12
 
+Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
 Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
 [RU 2014 3355, 2016 7, 2017 5257]
 
@@ -178,7 +181,7 @@ Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
 
 Produzione agricola
 
-Allegato
+Allegato13
 (art. 3–6)
 
 Stati membri e zone interessati
@@ -192,13 +195,13 @@ Atto normativo di base UE
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
 con date di pubblicazione
 
-Decisione di esecuzione Decisione di esecuzione 2014/709/UE della Commissione, del
+Decisione di esecuzione Decisione di esecuzione 2014/709/UE della Commissione,
 2014/709/UE
-9 ottobre 2014, recante misure di protezione contro la peste suina
-africana in taluni Stati membri e che abroga la decisione di
-esecuzione 2014/178/UE della Commissione, GU L 295
-dell’11.10.2014, pag. 63; modificata da ultimo dalla decisione di
-esecuzione (UE) 2017/2267, GU L 324 dell’8.12.2017, pag. 57.
+del 9 ottobre 2014, recante misure di protezione contro la peste suina
+africana in taluni Stati membri e che abroga la decisione
+di esecuzione 2014/178/UE della Commissione, GU L 295
+dell’11.10.2014, pag. 63; modificata da ultimo dalla decisione
+di esecuzione (UE) 2017/2411, GU L 342 del 21.12.2017, pag. 17.
 
 Nell’allegato della decisione di esecuzione sopra citata, determinate zone negli Stati
 membri interessati sono suddivise in base al rischio di introduzione della peste suina
@@ -212,14 +215,9 @@ Parte II
 
 zona disciplinata in base alla popolazione di cinghiali infetta.
 
-Parte III
-
-zona disciplinata in base alle detenzioni di suini e alla popolazione di
+Parte III zona disciplinata in base alle detenzioni di suini e alla popolazione di
 cinghiali infette, in caso di situazione epidemiologica instabile.
-
-Parte IV
-
-zona disciplinata in base alle detenzioni di suini e alla popolazione di
+Parte IV zona disciplinata in base alle detenzioni di suini e alla popolazione di
 cinghiali infette, in caso di situazione endemica.
 
 Stati membri con zone figuranti nella parte I
@@ -231,7 +229,12 @@ Lituania
 Polonia
 Cechia
 
+13
+
 4
+
+Nuovo testo giusta il n. II dell’O dell’USAV del 28 dic. 2017, in vigore dal 30 dic. 2017
+(RU 2017 7793).
 
 Provvedimenti per prevenire l’introduzione della peste suina africana
 da taluni Stati membri dell’UE. O dell’USA
@@ -265,17 +268,19 @@ Italia
 Zone infette
 
 Non vi sono Stati membri dell’UE con zone infette secondo la direttiva
-2002/60/CE12 ubicate al di fuori delle zone di cui al numero 1.
+2002/60/CE14 ubicate al di fuori delle zone di cui al numero 1.
 
 3
 
 Zone di protezione e zone di sorveglianza
 
 Non vi sono Stati membri dell’UE con zone di protezione o zone di sorveglianza
-secondo la direttiva 2002/60/CE ubicate al di fuori delle zone di cui al numero 1.
+secondo la direttiva 2002/60/CE15 ubicate al di fuori delle zone di cui al numero 1.
 
-12
+14
+15
 
+Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
 Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
 
 5
