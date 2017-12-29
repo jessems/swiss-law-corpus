@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 lang: "de"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/62361/de"
+version: "2017-12-30"
+source: "https://www.lexfind.ch/tolv/184744/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11784"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Steuerung der Finanzen und
 Leistungen
 (FLV)
-vom 17. Dezember 2010 (Stand 1. September 2017)
+vom 17. Dezember 2010 (Stand 30. Dezember 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9 Absatz 1, 20f Absatz 2, 20h Absatz 3, 20i Absatz 5, 23 Absatz 2, 33
@@ -77,46 +77,49 @@ Die Ausgaben sind in der Reihenfolge ihrer Wichtigkeit und Dringlichkeit zu tät
 Bei Kostenüberwälzungen wird insbesondere auf die sozialen und wirtschaftlichen Verhältnisse Rücksicht genommen.
 
 2 Steuerung
-2.1 Finanzpolitische Steuerung
-§ 3
+2.0 Controlling *
+§ 2a *
 
-Schulden
-Schulden im Sinn von § 5 Absatz 1 des Gesetzes über die Steuerung der Finanzen und
-Leistungen vom 13. September 20102 (FLG; im Folgenden: Gesetz) sind die kurzfristigen und die langfristigen Finanzverbindlichkeiten ohne die passivierten Investitionsbeiträge.
+Controller-Gremium
+Das Controller-Gremium koordiniert Finanz- und Controllingangelegenheiten, einschliesslich Risiko- und Versicherungsmanagement, zwischen der Dienststelle Finanzen,
+den Departementen, der Staatskanzlei, dem Kantonsgericht und der Finanzkontrolle und
+pflegt den Fachaustausch über diese Themen.
 1
 
 2
 
-Die Schuldenziele werden im Legislaturprogramm unter Berücksichtigung allfälliger
-Ausnahmen von der finanzpolitischen Steuerung gemäss § 5 Absatz 3 des Gesetzes festgelegt.
+Es setzt sich aus einem Vertreter oder einer Vertreterin der Dienststelle Finanzen, den
+Departementscontrollerinnen und -controllern sowie je einem Vertreter oder einer Vertreterin der Staatskanzlei, des Kantonsgerichtes und der Finanzkontrolle zusammen.
+3
+
+Der Dienststelle Finanzen obliegt die Organisation und die Leitung des Controller-Gremiums sowie die Information der Konferenz der Departementssekretärinnen und -sekretäre über wichtige Themen.
+
+2.1 Finanzpolitische Steuerung
+§ 3
+1
+
+…*
+
+Schulden
+
+Nr. 600a
+
+3
+
+2
+
+Die Schuldenziele werden im Legislaturprogramm unter Berücksichtigung der Schuldengrenze gemäss § 6a Absatz 1 des Gesetzes über die Steuerung der Finanzen und
+Leistungen vom 13. September 20102 (FLG; im Folgenden: Gesetz) festgelegt. *
 
 § 4
 
 Ausgenommene Infrastrukturprojekte
-Bei Infrastrukturprojekten gemäss § 5 Absatz 3 des Gesetzes sind Beiträge Dritter ausgenommen (Nettoprinzip). Folgekosten werden nicht berücksichtigt.
+Bei Infrastrukturprojekten gemäss § 5 Absatz 4 des Gesetzes sind Beiträge Dritter ausgenommen (Nettoprinzip). Folgekosten werden nicht berücksichtigt. *
 1
 
-§ 5
+§ 5*
 
-Mittelfristiger Ausgleich
-Massgebend für den fünfjährigen Berechnungszeitraum für den mittelfristigen Rechnungsausgleich gemäss § 6 des Gesetzes sind
-a.
-der Voranschlagsentwurf (n),
-b.
-der für das laufende Jahr festgesetzte Voranschlag ( n–1),
-1
-
-2
-
-SRL Nr. 600 (G 2010 252). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 600a
-c.
-d.
-
-die Jahresrechnung des vorausgegangenen Jahres ( n–2),
-die Planrechnungen der zwei folgenden Jahre gemäss Aufgaben- und Finanzplan
-(n+1, n+2).
+…
 
 § 6
 
@@ -163,27 +166,31 @@ b.
 1 Öffentliche Ordnung und Sicherheit
 c.
 2 Bildung
-d.
-3 Kultur, Sport und Freizeit, Kirche
-e.
-4 Gesundheit
-f.
-5 Soziale Sicherheit
-g.
-6 Verkehr
-h.
-7 Umweltschutz und Raumordnung
-i.
-8 Volkswirtschaft
-k.
-9 Finanzen und Steuern
 1
 
-3
+2
+
+SRL Nr. 600
 
 4
 
 Nr. 600a
+
+d.
+e.
+f.
+g.
+h.
+i.
+k.
+
+3 Kultur, Sport und Freizeit, Kirche
+4 Gesundheit
+5 Soziale Sicherheit
+6 Verkehr
+7 Umweltschutz und Raumordnung
+8 Volkswirtschaft
+9 Finanzen und Steuern
 
 § 9
 
@@ -193,7 +200,8 @@ Der Regierungsrat ordnet den Hauptaufgaben insgesamt höchstens 50 Aufgabenberei
 
 2
 
-Die Darstellung der Aufgabenbereiche enthält insbesondere
+Die Darstellung der Aufgabenbereiche basiert auf der mehrjährigen Leistungsplanung
+und enthält insbesondere *
 a.
 den Bezug zum Legislaturprogramm,
 b.
@@ -227,10 +235,15 @@ Budgetierungsgrundsätze
 Die Grundsätze der Rechnungslegung gemäss § 32 des Gesetzes sind auch für die Budgetierung massgebend.
 1
 
+Nr. 600a
+
+5
+
 § 12
 
-Fehlende Festsetzung des Voranschlags
-Unerlässliche Ausgaben gemäss § 14 Absatz 2 des Gesetzes sind insbesondere
+Unerlässliche Ausgaben *
+Unerlässliche Ausgaben gemäss den §§ 7c Absatz 1 und 14 Absatz 2 des Gesetzes sind
+insbesondere *
 a.
 Personalausgaben für die bestehenden Anstellungen und für die Wiederbesetzung
 vakanter Stellen,
@@ -240,11 +253,7 @@ c.
 weitere Ausgaben, wenn ohne ihre Tätigung gegen den Grundsatz der wirtschaftlichen Haushaltführung oder den Grundsatz von Treu und Glauben verstossen würde.
 1
 
-Nr. 600a
-
 § 13
-
-5
 
 Ergänzter Voranschlag
 Der ergänzte Voranschlag enthält nebst dem vom Kantonsrat festgesetzten Voranschlag
@@ -280,14 +289,17 @@ beantragt.
 spätestens im Zeitpunkt des Nachtragskreditantrags.
 5
 
-Reicht ein Voranschlagskredit der Erfolgsrechnung nicht aus, weil Erträge tiefer als
-budgetiert ausfallen, ist kein Nachtragskredit erforderlich. *
+Reicht ein Voranschlagskredit nicht aus, weil Erträge oder Einnahmen tiefer als budgetiert ausfallen, ist kein Nachtragskredit erforderlich. *
 
 § 15
 1
 
 Bewilligte Kreditüberschreitung
 Die bewilligte Kreditüberschreitung erhöht den Voranschlagskredit nicht.
+
+6
+
+Nr. 600a
 
 2
 
@@ -306,10 +318,6 @@ Ausgabe einzuholen.
 4
 
 Zusammen mit der Kreditüberschreitung ist über die Ausgabenbewilligung zu beschliessen.
-
-6
-
-Nr. 600a
 
 § 16
 
@@ -343,6 +351,10 @@ Aufgaben- und Finanzplan.
 Die Jahresrechnung stellt die Rechnungswerte den Voranschlagskrediten, ergänzt um
 Nachtragskredite und Kreditübertragungen, gegenüber.
 
+Nr. 600a
+
+7
+
 2.5 Steuerung auf Verwaltungsebene
 2.5.1 Mehrjährige Leistungsplanung
 § 18
@@ -362,14 +374,9 @@ b.
 den Leistungen (Grundauftrag, Wirkungsmodell, Hauptziele, Indikatoren, statistische Messgrössen),
 c.
 den Massnahmen, den Projekten und den Programmvereinbarungen,
-1
-
-Nr. 600a
 d.
-
-7
-
 den Finanzen.
+1
 
 2.5.2 Betrieblicher Leistungsauftrag
 § 20
@@ -396,6 +403,10 @@ dem Gericht oder der Staatskanzlei mindestens einmal jährlich Bericht über die
 Das Finanzdepartement erlässt Weisungen zum Verfahren der internen Verrechnung
 und zu den intern zu verrechnenden, zentral erbrachten Lieferungen und Leistungen.
 
+8
+
+Nr. 600a
+
 2.5.4 Qualitätsmanagement
 § 22
 
@@ -410,10 +421,6 @@ Arbeitsabläufe und Dienstleistungen. Es gewährleistet die Sicherung und Weiter
 3
 
 Der Regierungsrat beschliesst auf Antrag des Finanzdepartementes die minimalen Anforderungen an das Qualitätsmanagement.
-
-8
-
-Nr. 600a
 
 § 23
 
@@ -455,6 +462,10 @@ Zuständigkeit geeignete Massnahmen und sorgen für deren Finanzierung. *
 
 Die Departemente stellen sicher, dass die ihnen zugeordneten verselbständigten Einheiten über ein geeignetes Risikomanagement verfügen.
 
+Nr. 600a
+
+9
+
 § 26
 
 Versicherungsverträge
@@ -472,10 +483,6 @@ der Selbstbehalt pro versichertes Ereignis beträgt mindestens 20 000 und maxima
 Zuständig für den Abschluss der Versicherungsverträge für die Organisationseinheiten
 im Finanzhaushalt des Kantons Luzern ist die Dienststelle Finanzen.
 1
-
-Nr. 600a
-
-9
 
 3
 
@@ -506,6 +513,10 @@ deren Wichtigkeit für den Kanton, nach dem Stellenwert der zu erfüllenden Aufg
 die Bevölkerung und nach dem politischen Interesse daran.
 1
 
+10
+
+Nr. 600a
+
 2
 
 Das Risiko einer Organisation, an welcher der Kanton beteiligt ist, ist nach § 24 Unterabsatz b zu bewerten. Der Regierungsrat bewertet das Risiko auf Antrag des Finanzdepartementes und weist die Risikobewertung im Beteiligungsspiegel aus.
@@ -528,19 +539,12 @@ Intensität der Steuerung
 Die Ausgestaltung der Steuerungsinstrumente gemäss den §§ 27c–e ist wie folgt abgestuft:
 a.
 bei Organisationen von grosser Bedeutung oder mit hohem Risiko detailliert,
-1
-
-10
-
-Nr. 600a
-
 b.
-
 bei Organisationen von mittlerer Bedeutung oder mit mittlerem Risiko standardisiert,
+c.
 bei Organisationen von geringer Bedeutung und mit tiefem Risiko punktuell nach
 Bedarf.
-
-c.
+1
 
 § 27c *
 
@@ -566,14 +570,18 @@ Das Finanzdepartement koordiniert die Erstellung des Berichts.
 
 § 27e *
 1
+2
 
 Eignerstrategie
 Die Eignerstrategie für jede Beteiligung wird mindestens alle vier Jahre überprüft.
 
-2
-
 Das fachlich zuständige Departement ist zuständig für den Entwurf, die regelmässige
 Überprüfung und den Antrag an den Regierungsrat für die Aktualisierung der Eignerstrategie. Es berücksichtigt dabei die Vorgaben des Finanzdepartementes bezüglich Mindestinhalt und Aufbau.
+
+Nr. 600a
+
+11
+
 3
 
 Das Finanzdepartement verfasst zu jedem Entwurf zu einer Eignerstrategie einen Mitbericht. Zu Entwürfen von Eignerstrategien für Organisationen, die dem Finanzdepartement zugeordnet sind, werden die Mitberichte vom Bau-, Umwelt und Wirtschaftsdepartement verfasst.
@@ -598,13 +606,7 @@ d.
 Unabhängigkeit,
 e.
 Sozialkompetenz und Integrität,
-
-Nr. 600a
-
-11
-
 f.
-
 Diversität der Mitglieder zur Begünstigung eines kritischen Gedankenaustausches
 im Interesse einer nachhaltig erfolgreichen Unternehmensführung.
 3
@@ -626,6 +628,10 @@ Kenntnis.
 Leistungsvereinbarung
 Bei Organisationen von grosser Bedeutung oder mit hohem Risiko verfasst das Finanzdepartement im Hinblick auf die Genehmigung durch den Regierungsrat einen Mitbericht zum Entwurf der Leistungsvereinbarung.
 1
+
+12
+
+Nr. 600a
 
 3 Ausgaben
 3.1 Allgemeines
@@ -655,11 +661,6 @@ eine einzige Ausgabenbewilligung einzuholen.
 2
 
 Freibestimmbare und gebundene Ausgaben für das gleiche Vorhaben werden in der Regel getrennt bewilligt.
-
-12
-
-Nr. 600a
-
 3
 
 Ist dasselbe Organ für freibestimmbare und gebundene Ausgaben zuständig, werden
@@ -678,6 +679,10 @@ Verordnung aktiviert werden müssen.
 2
 Der interne Aufwand für ein Vorhaben wird nicht in die Ausgabe eingerechnet, ausgenommen der aktivierbare Arbeitsaufwand von kantonalen Angestellten.
 1
+
+Nr. 600a
+
+13
 
 3.2 Ausgabenbewilligung
 § 31
@@ -713,20 +718,14 @@ b.
 gebundene Ausgaben unter 3 000 000 Franken,
 c.
 gebundene Ausgaben ab 3 000 000 Franken, sofern sie gestützt auf eine der in Anhang 2 aufgeführten Bestimmungen bewilligt werden.
-1
-
-Nr. 600a
-
-13
-
 2
-
 Die Dienststellen beschliessen über
 a. * freibestimmbare Ausgaben bis 150 000 Franken,
 b.
 gebundene Ausgaben bis 1 000 000 Franken.
 3
 Die Dienststelle Immobilien und die Dienststelle Verkehr und Infrastruktur können zusätzlich über freibestimmbare Ausgaben bis 500 000 Franken beschliessen.
+1
 
 § 33
 
@@ -751,6 +750,10 @@ Form der Ausgabenbewilligung
 Die Ausgaben der Departemente, der Staatskanzlei und der Dienststellen werden
 schriftlich durch die zuständige Stelle bewilligt. *
 1
+
+14
+
+Nr. 600a
 
 2
 
@@ -783,10 +786,6 @@ Verwendung von Krediten
 Die Zuständigkeit für den Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen, insbesondere für die Vergabe von Aufträgen an Dritte, richtet sich nach den
 Ausgabenkompetenzen für gebundene Ausgaben. *
 
-14
-
-Nr. 600a
-
 3.3 Sonder- und Zusatzkredit
 § 36
 
@@ -808,6 +807,10 @@ verpflichtet hat.
 Massgebliches Regelwerk
 Das anzuwendende Regelwerk gemäss § 33 Absatz 2 des Gesetzes sind die International Public Sector Accounting Standards (IPSAS).
 1
+
+Nr. 600a
+
+15
 
 2
 
@@ -832,10 +835,6 @@ dem Regierungsrat die nötigen Massnahmen.
 Vorräte und angefangene Arbeiten
 Vorräte sind zu Herstellkosten oder Anschaffungskosten zu bewerten. Wenn der Verkehrswert tiefer liegt, ist dieser einzusetzen.
 1
-
-Nr. 600a
-
-15
 
 2
 
@@ -864,6 +863,10 @@ Die Aktivierungsgrenze für Sachanlagen beträgt 50 000 Franken, für immateriel
 2
 
 Die Aktivierungsgrenze bezieht sich auf ein Anlagegut in Form einer funktionalen Einheit. Ausnahmen regelt das Finanzdepartement in Weisungen.
+
+16
+
+Nr. 600a
 
 § 42
 
@@ -896,10 +899,6 @@ Aktivdarlehen
 Werden mit Aktivdarlehen öffentliche Aufgaben erfüllt und erzielt der Empfänger oder
 die Empfängerin dabei Zinsersparnisse, wird der Zinsausfall als Transferaufwand verbucht.
 1
-
-16
-
-Nr. 600a
 
 § 45
 
@@ -934,6 +933,10 @@ die Neubewertung liegt beim Finanzdepartement.
 
 Bei der Übertragung werden allfällige Neubewertungsreserven erfolgswirksam realisiert.
 
+Nr. 600a
+
+17
+
 § 47
 
 Übertragung von Anlagen in das Finanzvermögen
@@ -963,10 +966,6 @@ Finanzdepartementes.
 4
 
 Das Finanzdepartement erlässt Weisungen zur Nutzungsdauer je Anlagekategorie.
-
-Nr. 600a
-
-17
 
 § 49
 
@@ -1000,6 +999,11 @@ wirtschaftlichen Nutzens.
 2
 
 Bei einer Unterdeckung besteht eine wirtschaftliche Verpflichtung, wenn die Bedingungen für die Bildung einer Rückstellung erfüllt sind.
+
+18
+
+Nr. 600a
+
 3
 
 Bei einer Überdeckung besteht ein wirtschaftlicher Nutzen, wenn es zulässig und beabsichtigt ist, diese zur Senkung der Arbeitgeberbeiträge einzusetzen oder ausserhalb von
@@ -1016,10 +1020,6 @@ der Mittel bedürfen grundsätzlich einer gesetzlichen Grundlage. Treuhänderisc
 
 Die Bestandesveränderungen von Fonds im Fremdkapital werden brutto über die Erfolgsrechnung verbucht. Die Bestandesveränderungen von Fonds im Eigenkapital sind
 Teil des Jahresergebnisses und werden anschliessend den Fondskonti zugeordnet.
-
-18
-
-Nr. 600a
 
 4.2.2 Erfolgsrechnung
 § 52
@@ -1044,7 +1044,13 @@ c.
 der Differenz zwischen den in der Jahresrechnung n–4 berücksichtigten Nachund Rückträgen für die Steuerperiode n–4 und den tatsächlichen Nach- und Rückträgen für die Steuerperiode n–4 in den Jahren n–3 bis n,
 d.
 den tatsächlichen Nach- und Rückträgen für Steuerperioden vor dem Jahr n–4.
+
+Nr. 600a
+
+19
+
 3
+
 Die gemäss Absatz 2b zu erwartenden Nach- und Rückträge für die Steuerperiode n ergeben sich aus dem Durchschnitt der tatsächlichen Nach- und Rückträge in den Jahren
 n–7 bis n. Die zu erwartenden Nach- und Rückträge sind tiefer anzusetzen, wenn das geschätzte Wachstum des nationalen Bruttoinlandprodukts im Jahr n mindestens 0,5 Prozentpunkte unter dem Durchschnitt der Jahre n–8 bis n–1 liegt. Ist infolge Änderungen
 des Steuergesetzes oder der Staatssteuereinheiten mit einer erheblichen Ab- oder Zunahme der Nach- und Rückträge zu rechnen, sind diese entsprechend anzupassen. *
@@ -1064,10 +1070,6 @@ in Betracht kommen. *
 Das Finanzdepartement entscheidet, ob die Voraussetzungen für eine Verbuchung im
 ausserordentlichen Ergebnis gegeben sind, und nimmt gegebenenfalls die Verbuchung
 als ausserordentlichen Aufwand oder Ertrag vor.
-
-Nr. 600a
-
-19
 
 4.2.3 Geldflussrechnung
 § 54
@@ -1093,17 +1095,23 @@ Zusätzliche Angaben
 Der Anhang der Jahresrechnung enthält nebst dem in den §§ 29 Absatz 3 und 41 Unterabsätze a–d des Gesetzes vorgeschriebenen Inhalt insbesondere folgende Angaben:
 a.
 einen Rückstellungsspiegel,
+1
+
+20
+
+Nr. 600a
+
 b.
-einen Anlagespiegel,
 c.
-eine Fondsrechnung,
 d.
+
+einen Anlagespiegel,
+eine Fondsrechnung,
 die finanziellen Zusicherungen, wenn sie bis zum Bilanzstichtag erfolgt sind und
 nach diesem zu Verpflichtungen führen,
 e.
 die Eventualforderungen,
-f.
-die Programmvereinbarungen mit dem Bund,
+f. * …
 g.
 die Anzahl Vollzeitstellen sowie die Zahl der Auszubildenden in einem Lehrverhältnis und der Praktikantinnen und Praktikanten.
 2
@@ -1114,7 +1122,6 @@ b.
 langfristige vertragliche Verpflichtungen,
 c.
 Zuschlagsverfügungen im Rahmen einer öffentlichen Beschaffung.
-1
 
 4.3 Konsolidierte Rechnung
 § 56
@@ -1123,21 +1130,14 @@ Inhalt des Anhangs
 Der Anhang zur konsolidierten Rechnung enthält mindestens
 a.
 die Bezeichnung des für die Rechnungslegung angewandten Regelwerkes und begründete Abweichungen,
-1
-
-20
-
-Nr. 600a
-
 b.
-
 eine Zusammenfassung der Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze,
+c.
 ein Faktenblatt je konsolidierte Einheit, mit Ausnahme der in der Jahresrechnung
 enthaltenen Einheiten,
-die Anzahl Vollzeitstellen sowie die Zahl der Auszubildenden in einem Lehrverhältnis und der Praktikantinnen und Praktikanten.
-
-c.
 d.
+die Anzahl Vollzeitstellen sowie die Zahl der Auszubildenden in einem Lehrverhältnis und der Praktikantinnen und Praktikanten.
+1
 
 § 57
 
@@ -1154,6 +1154,8 @@ Die zu konsolidierende Einheit liefert die Daten dem fachlich zuständigen Depar
 Die Anteile an der Luzerner Kantonalbank im Verwaltungsvermögen werden nach der
 Equity-Methode konsolidiert.
 
+Nr. 600a
+
 5 Schlussbestimmungen
 § 58
 1
@@ -1161,17 +1163,29 @@ Equity-Methode konsolidiert.
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
 
-Nr. 600a
-
 21
+
+22
+
+Nr. 600a
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
 Ingress
 § 1 Abs. 2
+Titel 2.0
+§ 2a
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 4 Abs. 1
+§5
 §8
+§ 9 Abs. 2
 § 10 Abs. 2
+§ 12
+§ 12 Abs. 1
+§ 14 Abs. 5
 § 14 Abs. 5
 § 20 Abs. 2
 § 24 Abs. 1, b.
@@ -1196,6 +1210,8 @@ Titel 2.6
 § 52 Abs. 2, bbis.
 § 52 Abs. 3
 § 53 Abs. 2
+§ 55 Abs. 1, f.
+Anhang 1
 Anhang 2
 Anhang 2
 
@@ -1203,9 +1219,19 @@ Beschlussdatum
 17.12.2010
 06.12.2012
 21.05.2013
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
 30.08.2011
+19.12.2017
 30.04.2013
+19.12.2017
+19.12.2017
 06.12.2012
+19.12.2017
 04.07.2017
 06.12.2012
 30.04.2013
@@ -1229,6 +1255,8 @@ Beschlussdatum
 15.12.2015
 15.12.2015
 30.04.2013
+19.12.2017
+19.12.2017
 21.05.2013
 27.11.2015
 
@@ -1236,9 +1264,19 @@ Inkrafttreten
 01.01.2011
 01.01.2013
 01.08.2013
+30.12.2017
+30.12.2017
+30.12.2017
+30.12.2017
+30.12.2017
+30.12.2017
 01.09.2011
+30.12.2017
 01.06.2013
+30.12.2017
+30.12.2017
 01.01.2013
+30.12.2017
 01.09.2017
 01.01.2013
 01.06.2013
@@ -1262,6 +1300,8 @@ Inkrafttreten
 31.12.2015
 31.12.2015
 01.06.2013
+30.12.2017
+30.12.2017
 01.08.2013
 01.01.2016
 
@@ -1269,32 +1309,44 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
 eingefügt
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
+aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -1302,9 +1354,19 @@ Fundstelle G
 G 2010 371
 G 2012 389
 G 2013 266
+G 2017-119
+G 2017-119
+G 2017-119
+G 2017-119
+G 2017-119
+G 2017-119
 G 2011 235
+G 2017-119
 G 2013 187
+G 2017-119
+G 2017-119
 G 2012 389
+G 2017-119
 G 2017-086
 G 2012 389
 G 2013 187
@@ -1328,12 +1390,14 @@ G 2015 369
 G 2015 369
 G 2015 369
 G 2013 187
+G 2017-119
+G 2017-119
 G 2013 266
 G 2015 348
 
-22
-
 Nr. 600a
+
+23
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1368,6 +1432,18 @@ Beschlussdatum
 04.07.2017
 04.07.2017
 04.07.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
 
 Inkrafttreten
 01.01.2011
@@ -1401,6 +1477,18 @@ Inkrafttreten
 01.09.2017
 01.09.2017
 01.09.2017
+30.12.2017
+30.12.2017
+30.12.2017
+30.12.2017
+30.12.2017
+30.12.2017
+30.12.2017
+30.12.2017
+30.12.2017
+30.12.2017
+30.12.2017
+30.12.2017
 
 Element
 Erlass
@@ -1434,6 +1522,18 @@ Anhang 2
 § 34 Abs. 1
 § 34 Abs. 2
 § 35 Abs. 2
+Titel 2.0
+§ 2a
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 4 Abs. 1
+§5
+§ 9 Abs. 2
+§ 12
+§ 12 Abs. 1
+§ 14 Abs. 5
+§ 55 Abs. 1, f.
+Anhang 1
 
 Änderung
 Erstfassung
@@ -1467,6 +1567,18 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+Inhalt geändert
 
 Fundstelle G
 G 2010 371
@@ -1500,59 +1612,74 @@ G 2017-086
 G 2017-086
 G 2017-086
 G 2017-086
+G 2017-119
+G 2017-119
+G 2017-119
+G 2017-119
+G 2017-119
+G 2017-119
+G 2017-119
+G 2017-119
+G 2017-119
+G 2017-119
+G 2017-119
+G 2017-119
 
 Nr. 600a-A1
 
 1
 Anhang 1
-(Stand 01.01.2011)
+(Stand 30.12.2017)
 
-Liste der massgeblichen Rechnungslegungsnormen
-und der Abweichungen davon (§ 37 Abs. 3)
-IPSAS 1, Darstellung des Abschlusses, Stand Dezember 2006
-IPSAS 2, Geldflussrechnung, Stand Mai 2000
-IPSAS 3, Bilanzierungs- und Bewertungsmethoden, Änderungen von Schätzungen und
-Fehler, Stand Dezember 2006
-IPSAS 4, Auswirkungen von Änderungen der Wechselkurse, Stand Dezember 2006
-IPSAS 6, Konsolidierte und Einzelabschlüsse, Stand Dezember 2006; Abweichung:
-der Konsolidierungskreis wird gemäss § 42 FLG festgelegt; allgemeine Abweichung:
-der Anhang der konsolidierten Rechnung enthält nicht alle von den IPSAS verlangten
-Offenlegungen.
-IPSAS 7, Anteile an assoziierten Einheiten, Stand Dezember 2006; Abweichung: die
-Bewertungsmethode für Organisationen, auf die ein wesentlicher Einfluss besteht, wird
-gemäss § 44 FLG festgelegt.
-IPSAS 8, Anteile an Joint Ventures, Stand Dezember 2006; Abweichung: die Bewertungsmethode für Organisationen, die gemeinschaftlich geführt werden, wird gemäss
-§ 44 FLG festgelegt.
-IPSAS 9, Erträge aus Transaktionen mit zurechenbarer Gegenleistung (Lieferungen und
-Leistungen), Stand Juli 2001
-IPSAS 10, Rechnungslegung in Hochinflationsländern, Stand Juli 2001
-IPSAS 11, Bau- und Fertigungsaufträge, Stand Juli 2001
-IPSAS 12, Vorräte, Stand Dezember 2006
-IPSAS 13, Leasingverhältnisse, Stand Dezember 2006
-IPSAS 14, Ereignisse nach dem Abschlussstichtag, Stand Dezember 2006
-IPSAS 15, Finanzinstrumente - Offenlegung und Darstellung, Stand Dezember 2001;
-Abweichung: der Anhang der Jahresrechnung enthält nicht alle von den IPSAS verlangten Offenlegungen.
-IPSAS 16, Als Finanzinvestition gehaltene Immobilien, Stand Dezember 2006; Abweichung: Änderungen des Verkehrswerts über dem Anschaffungswert werden erfolgsneutral verbucht.
+Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen
+davon (§ 37 Abs. 3)
+IPSAS 1, Darstellung des Abschlusses, Stand Januar 2017
+IPSAS 2, Geldflussrechnung, Stand April 2016
+IPSAS 3, Bilanzierungs- und Bewertungsmethoden, Änderungen von Schätzungen und Fehler, Stand April 2016; Abweichung: Fehler
+aus dem Restatement werden über das Eigenkapital korrigiert, übrige Fehler prospektiv.
+IPSAS 4, Auswirkungen von Änderungen der Wechselkurse, Stand April 2016
+IPSAS 9, Erträge aus Transaktionen mit zurechenbarer Gegenleistung (Lieferungen und Leistungen), Stand April 2016
+IPSAS 10, Rechnungslegung in Hochinflationsländern, Stand Januar 2017
+IPSAS 11, Bau- und Fertigungsaufträge, April 2016
+IPSAS 12, Vorräte, Stand April 2016
+IPSAS 13, Leasingverhältnisse, Stand April 2016
+IPSAS 14, Ereignisse nach dem Abschlussstichtag, Stand Januar 2017
+IPSAS 16, Als Finanzinvestition gehaltene Immobilien, Stand Januar 2017; Abweichung: Änderungen des Verkehrswerts über dem Anschaffungswert werden erfolgsneutral verbucht.
+IPSAS 17, Sachanlagen, Stand Januar 2017
+IPSAS 18, Segmentberichterstattung, Stand Januar 2017; Abweichung: die Segmentberichterstattung der Jahresrechnung enthält nicht alle von den IPSAS verlangten Informationen; es erfolgt keine konsolidierte Segmentberichterstattung.
+IPSAS 19, Rückstellungen, Eventualverbindlichkeiten und Eventualforderungen, Stand Januar 2017
+IPSAS 20, Angaben über Beziehungen zu nahestehenden Einheiten und Personen, Stand Juli 2016
+IPSAS 21, Wertminderung nicht zahlungsmittelgenerierender Vermögenswerte, Stand Januar 2017
+IPSAS 23, Erträge aus Transaktionen ohne zurechenbare Gegenleistung (Steuern und Transfers), Stand Januar 2017
+IPSAS 24, Darstellung von Budgetinformationen, Stand April 2016
+IPSAS 26, Wertminderung zahlungsmittelgenerierender Vermögenswerte, Stand April 2016
+IPSAS 27, Landwirtschaft, Stand Januar 2017
+IPSAS 28, Finanzinstrumente: Darstellung, Stand Juli 2016
+IPSAS 29, Finanzinstrumente: Erfassung und Bewertung, Stand Januar 2017; Abweichungen: Beteiligungen und Darlehen des
+Verwaltungsvermögens werden gemäss § 46 Abs. 2 FLG zum Anschaffungswert oder, wenn tiefer liegend, zum Verkehrswert bilanziert.
+Darlehen zu Vorzugskonditionen werden nicht diskontiert. Finanzielle Garantien werden nur als Verpflichtung bilanziert, wenn sie die
+Voraussetzungen für eine Rückstellung gemäss IPSAS 19 erfüllen.
+IPSAS 30, Finanzinstrumente: Angaben, Stand Juli 2016; Abweichung: der Anhang der Jahresrechnung enthält nicht alle von den IPSAS
+verlangten Offenlegungen.
+IPSAS 31, Immaterielle Vermögenswerte, Stand Januar 2017
+IPSAS 32, Dienstleistungskonzessionsvereinbarungen: Konzessionsgeber, Stand April 2016
+IPSAS 33, Erstmalige Anwendung der auf periodengerechter Abgrenzung basierenden IPSAS, Stand Januar 2017
+IPSAS 34, Einzelabschlüsse, Stand April 2016
+IPSAS 35, Konzernabschlüsse, Stand Januar 2017; Abweichung: der Konsolidierungskreis wird gemäss § 42 FLG festgelegt.
+IPSAS 36, Anteile an assoziierten Unternehmen und Joint Ventures, Stand Januar 2017; Abweichung: die Bewertungsmethode für
+Organisationen, auf die ein wesentlicher Einfluss besteht oder die gemeinschaftlich geführt werden, wird gemäss § 44 FLG Abs. 4
+festgelegt.
+IPSAS 37, Gemeinsame Vereinbarungen, Stand Januar 2017; Abweichung: die Bewertungsmethode für Organisationen, auf die ein
+wesentlicher Einfluss besteht oder die gemeinschaftlich geführt werden, wird gemäss § 44 FLG Abs. 4 festgelegt.
+IPSAS 38, Angaben zu Beteiligungen an anderen Unternehmen, Stand Januar 2017; allgemeine Abweichung: der Jahresbericht enthält
+nicht alle von den IPSAS verlangten Offenlegungen.
+IPSAS 39, Leistungen an Arbeitnehmer, Stand Juli 2016; Abweichung: Vorsorgeverpflichtungen werden gemäss FER 16 bilanziert.
 
 2
+IPSAS 40, Zusammenschlüsse im öffentlichen Sektor, Stand Januar 2017
+Swiss GAAP FER 16, Vorsorgeverpflichtungen
 
 Nr. 600a-A1
-
-IPSAS 17, Sachanlagen, Stand Dezember 2006
-IPSAS 18, Segmentberichterstattung, Stand Juni 2000; Abweichung: die Segmentberichterstattung der Jahresrechnung enthält nicht alle von den IPSAS verlangten Informationen; es erfolgt keine konsolidierte Segmentberichterstattung.
-IPSAS 19, Rückstellungen, Eventualverbindlichkeiten und Eventualforderungen, Stand
-Oktober 2002
-IPSAS 20, Angaben über Beziehungen zu nahestehenden Einheiten und Personen, Stand
-Oktober 2002
-IPSAS 21, Wertminderung nicht zahlungsmittelgenerierender Vermögenswerte, Stand
-Februar 2008
-IPSAS 23, Erträge aus Transaktionen ohne zurechenbare Gegenleistung (Steuern und
-Transfers), Stand Dezember 2006
-IPSAS 24, Darstellung von Budgetinformationen, Stand Dezember 2006
-IPSAS 25, Leistungen an Arbeitnehmer, Stand Februar 2008; Abweichung: Vorsorgeverpflichtungen werden gemäss FER 16 bilanziert.
-IPSAS 26, Wertminderung zahlungsmittelgenerierender Vermögenswerte, Stand
-Februar 2008
-Swiss GAAP FER 16, Vorsorgeverpflichtungen
 
 Nr. 600a-A2
 
