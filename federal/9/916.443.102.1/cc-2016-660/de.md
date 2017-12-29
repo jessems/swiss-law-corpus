@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Verordnung des BLV vom 21. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2017-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171222/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171222-de-pdf-a.pdf"
+version: "2017-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20171230/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20171230-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 21. November 2016 (Stand am 22. Dezember 2017)
+vom 21. November 2016 (Stand am 30. Dezember 2017)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -310,7 +310,7 @@ Schutzzonen, Überwachungszonen und weitere
 Restriktionsgebiete in den betroffenen Mitgliedstaaten der EU
 
 Die betroffenen Mitgliedstaaten der EU sowie die dort festgelegten Schutzzonen,
-Überwachungszonen und weiteren Restriktionsgebiete sind in den folgenden Durchführungsbeschlüssen festgelegt:
+Überwachungszonen und weiteren Restriktionsgebiete sind im folgenden Durchführungsbeschluss festgelegt:
 EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
@@ -320,13 +320,8 @@ Durchführungsbeschluss Durchführungsbeschluss (EU) 2017/247 der Kommission vom
 (EU) 2017/247
 9. Februar 2017 betreffend Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten
 Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2017/2289, ABl. L 328 vom
-12.12.2017, S. 126.
-Durchführungsbeschluss Durchführungsbeschluss (EU) 2017/2304 der Kommission vom
-(EU) 2017/2304
-12. Dezember 2017 betreffend bestimmte vorläufige Massnahmen
-zum Schutz vor der hochpathogenen Aviären Influenza des Subtyps H5 in den Niederlanden, Fassung gemäss ABl. L 329 vom
-13.12.2017, S. 61.
+durch Durchführungsbeschluss (EU) 2017/2412, ABl. L 342 vom
+21.12.2017, S. 29.
 
 Der Durchführungsbeschluss (EU) 2017/247 listet im Anhang die Schutzzonen,
 Überwachungszonen und weiteren Restriktionsgebiete folgendermassen auf:
@@ -342,20 +337,10 @@ Teil C
 
 Weitere Restriktionsgebiete.
 
-Der Durchführungsbeschluss (EU) 2017/2304 listet im Anhang die Schutzzonen und
-Überwachungszonen folgendermassen auf:
-Teil A
-
-Schutzzonen
-
-Teil B
-
-Überwachungszonen.
-
 18
 
-Fassung gemäss Ziff. I der V des BLV vom 19. Dez. 2017, in Kraft seit 22. Dez. 2017
-(AS 2017 7655).
+Fassung gemäss Ziff. I der V des BLV vom 28. Dez. 2017, in Kraft seit 30. Dez. 2017
+(AS 2017 7791).
 
 5
 
