@@ -1,0 +1,105 @@
+---
+jurisdiction: "AG"
+number: "615.210"
+title: "Dekret über den Finanzausgleich zwischen den Gemeinden"
+lang: "de"
+version: "2017-12-31"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/615.210/versions/3758/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/1803"
+format: "lexwork"
+---
+
+615.210
+
+Dekret<br>über den Finanzausgleich zwischen den Gemeinden
+
+(Finanzausgleichsdekret, FiAD)
+
+Vom 01.03.2016 (Stand 31.12.2017)
+
+Der Grosse Rat des Kantons Aargau,
+
+gestützt auf die §§ 6 Abs. 5, 7 Abs. 2, 8 Abs. 6, 9 Abs. 6, 10 Abs. 5, 17 Abs. 2 und 23 Abs. 3 des Gesetzes über den Finanzausgleich zwischen den Gemeinden (Finanzausgleichsgesetz, FiAG) vom 1. März 2016[^1],
+
+beschliesst:
+
+###### § 1 Steuerkraftausgleich
+
+<sup>1</sup> Der Beitrags- und Abgabensatz für den Steuerkraftausgleich gemäss § 6 Abs. 4 des FiAG beträgt 30 %.
+
+###### § 2 Mindestausstattung
+
+<sup>1</sup> Der Grenzwert für die Mindestausstattung gemäss § 7 Abs. 2 FiAG beträgt 84 %.
+
+###### § 3 Bildungslastenausgleich
+
+<sup>1</sup> Der Grundbetrag pro Einheit zur Ermittlung des Bildungslastenausgleichs gemäss § 8 Abs. 5 FiAG beträgt Fr. 2'500.–.
+
+###### § 4 Soziallastenausgleich
+
+<sup>1</sup> Der Grundbetrag pro Einheit zur Ermittlung des Soziallastenausgleichs gemäss § 9 Abs. 5 FiAG beträgt Fr. 7'000.–.
+
+###### § 5 Räumlich-struktureller Lastenausgleich
+
+<sup>1</sup> Der Grundbetrag pro Einheit zur Ermittlung des räumlich-strukturellen Lastenausgleichs gemäss § 10 Abs. 4 FiAG beträgt Fr. 950.–.
+
+###### § 6 Unterstützung von Gemeindezusammenschlüssen
+
+<sup>1</sup> Die Zusammenschlusspauschale gemäss § 17 Abs. 2 FiAG beträgt pro Gemeinde Fr. 400'000.–.
+
+<sup>2</sup> Gemeinden mit einer relativen Steuerkraft unter dem kantonalen Durchschnitt werden Zusammenschlussbeiträge gewährt. Die Höhe des Beitrags berechnet sich aus der Multiplikation des Faktors 3,5 mit dem Ergebnis der Multiplikation folgender Faktoren:
+
+- a) Differenz zwischen der durchschnittlichen relativen Steuerkraft aller Gemeinden und jener der betreffenden Gemeinde,
+- b) nach Grösse gewichtete Einwohnerzahl der betreffenden Gemeinde.
+
+<sup>3</sup> Für die Einwohnerzahl und die relative Steuerkraft gemäss Absatz 2 sind die Durchschnittswerte der letzten drei Jahre vor dem Gemeindezusammenschluss massgebend. Die resultierende Einwohnerzahl wird wie folgt berücksichtigt:
+
+- a) erste 500 Einwohnerinnen und Einwohner zu 100 %,
+- b) nächste 1'000 Einwohnerinnen und Einwohner zu 80 %,
+- c) nächste 1'500 Einwohnerinnen und Einwohner zu 50 %,
+- d) nächste 2'000 Einwohnerinnen und Einwohner zu 30 %,
+- e) weitere Einwohnerinnen und Einwohner zu 15 %.
+
+###### § 7 Wirkungsbericht
+
+<sup>1</sup> Der Wirkungsbericht gemäss § 23 FiAG umfasst insbesondere Aussagen zu folgenden Punkten:
+
+- a) Entwicklung der Unterschiede zwischen den Gemeinden bei Steuerkraft, Steuerbelastung und Ausgabenbelastung,
+- b) Wirkung der Finanzausgleichszahlungen auf die Unterschiede,
+- c) Entwicklung des Umfangs der Finanzausgleichsbeiträge, der Spezialfinanzierung Finanzausgleich und der einzelnen Finanzierungsquellen,
+- d) Angemessenheit der Höhe der festgelegten Steuerungsparameter und der Dotierung der Lastenausgleichsinstrumente,
+- e) Wirkung des Finanzausgleichs auf die Gemeindestrukturen,
+- f) Übersicht über die bewilligten und die abgelehnten Gesuche für Ergänzungsbeiträge sowie über die Wirkung der ausgerichteten Beiträge,
+- g) Bedarf für eine Anpassung der Rechtsgrundlagen.
+
+###### § 8 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat setzt dieses Dekret gleichzeitig mit dem FiAG in Kraft.
+
+Aarau, 1. März 2016
+
+Präsident des Grossen Rats
+
+Hardmeier
+
+Protokollführerin
+
+Ommerli
+
+Inkrafttreten: 31. Dezember 2017
+
+2017/9-04
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 01.03.2016 | 31.12.2017 | Erlass | Erstfassung | 2017/9-04 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.03.2016 | 31.12.2017 | Erstfassung | 2017/9-04 |
+
+[^1]: SAR 615.200
