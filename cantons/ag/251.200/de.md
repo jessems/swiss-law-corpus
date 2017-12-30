@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.200"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.200/versions/1510/show_as_json"
+version: "2017-12-31"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.200/versions/2478/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1522"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung
 
 (EG StPO)
 
-Vom 16.03.2010 (Stand 01.01.2013)
+Vom 16.03.2010 (Stand 31.12.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -419,7 +419,7 @@ beschliesst:
 
 ###### § 45 Geldstrafen, Bussen, Verfügung über eingezogene und verfallene Gegenstände
 
-<sup>1</sup> Die von den kantonalen Behörden verhängten Geldstrafen, Bussen, eingezogenen Gegenstände, verfallen erklärten Geschenke und anderen Zuwendungen fallen, vorbehältlich Art. 73 StGB und der Bestimmungen des Bundesgesetzes über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 2004[^5], gemäss Art. 374 StGB dem Kanton zu. Hat eine Gemeindebehörde Anzeige erstattet, fällt der Gemeinde die Hälfte der Busseneinnahmen aus Strafbefehlen zu. Die Abrechnung über den Gemeindeanteil erfolgt am Ende des Kalenderjahrs.
+<sup>1</sup> Die von den kantonalen Behörden verhängten Geldstrafen, Bussen, eingezogenen Gegenstände, verfallen erklärten Geschenke und anderen Zuwendungen fallen, vorbehältlich Art. 73 StGB und der Bestimmungen des Bundesgesetzes über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 2004[^5], gemäss Art. 374 StGB dem Kanton zu. \*
 
 <sup>2</sup> Eingezogene Gegenstände sind der Staatsanwaltschaft abzuliefern. Sie trifft die sachgemässen Verfügungen.
 
@@ -575,6 +575,7 @@ Inkrafttreten: 1. Januar 2011[^7]
 | 06.12.2011 | 01.01.2013 | § 13 Abs. 2 | aufgehoben | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 17 Abs. 2 | eingefügt | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 57a | eingefügt | 2012/5-02 |
+| 01.03.2016 | 31.12.2017 | § 45 Abs. 1 | geändert | 2017/9-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -591,6 +592,7 @@ Inkrafttreten: 1. Januar 2011[^7]
 | § 10 Abs. 1 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 13 Abs. 2 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 17 Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| § 45 Abs. 1 | 01.03.2016 | 31.12.2017 | geändert | 2017/9-02 |
 | § 57a | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
 
 [^1]: SR 312.0
