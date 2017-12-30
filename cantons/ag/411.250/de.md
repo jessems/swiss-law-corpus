@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.250"
 title: "Dekret über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.250/versions/2307/show_as_json"
+version: "2017-12-31"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.250/versions/2476/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Beteiligung der Gemeinden am Personalaufwand der Volksschule
 
 (Gemeindebeteiligungsdekret, GbD)
 
-Vom 22.02.2005 (Stand 01.01.2017)
+Vom 22.02.2005 (Stand 31.12.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -36,7 +36,7 @@ beschliesst:
 
 ###### § 2 Berechnung
 
-<sup>1</sup> Das zuständige Departement errechnet jährlich den für die Kostenverteilung massgebenden pauschalen Personalaufwand pro Vollzeitstelle in Bezug auf folgende Kategorien:﻿ \*
+<sup>1</sup> Das zuständige Departement errechnet jährlich den für die Kostenverteilung massgebenden pauschalen Personalaufwand pro Vollzeitstelle in Bezug auf folgende Kategorien: \*
 
 - a) Kindergarten;
 - b) Primarschule;
@@ -44,7 +44,8 @@ beschliesst:
 - d) \* …
 - e) \* …
 - f) \* schulische Heilpädagogik Kindergarten/ Primarstufe/ Einschulungsklasse;
-- g) \* Schulleitung.
+- g) \* Schulleitung,
+- h) \* Sprachheilunterricht.
 
 <sup>2</sup> Der Regierungsrat bestimmt, wie die übrigen Funktionen im Volksschulbereich gemäss Einreihungsplan des Dekrets über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen, LDLP) vom 24. August 2004[^2] den in Absatz 1 genannten Kategorien zuzuordnen sind. Er kann einzelne Funktionen oder den Personalaufwand für spezielle Massnahmen ganz aus den Berechnungen herausnehmen, wenn dies im Gesamtinteresse der Volksschule liegt.
 
@@ -115,6 +116,9 @@ i.V. Meier
 | 08.11.2011 | 01.08.2013 | § 2 Abs. 1, lit. f) | geändert | 2013/1-06 |
 | 06.12.2011 | 01.01.2013 | § 4 Abs. 2 | geändert | 2012/6-04 |
 | 12.11.2013 | 01.01.2014 | § 4 Abs. 2 | aufgehoben | 2013/7-30 |
+| 01.03.2016 | 31.12.2017 | § 2 Abs. 1 | geändert | 2017/9-03 |
+| 01.03.2016 | 31.12.2017 | § 2 Abs. 1, lit. g) | geändert | 2017/9-03 |
+| 01.03.2016 | 31.12.2017 | § 2 Abs. 1, lit. h) | eingefügt | 2017/9-03 |
 | 13.09.2016 | 01.01.2017 | § 1 Abs. 1, lit. c) | geändert | 2016/7-14 |
 
 # Änderungstabelle - Nach Paragraph
@@ -128,6 +132,7 @@ i.V. Meier
 | § 1 Abs. 1, lit. d) | 01.06.2010 | 01.01.2011 | geändert | 2010/5-10 |
 | § 2 Abs. 1 | 12.01.2010 | 01.01.2010 | geändert | 2010 S.26 |
 | § 2 Abs. 1 | 03.05.2011 | 01.08.2011 | geändert | 2011/3-24 |
+| § 2 Abs. 1 | 01.03.2016 | 31.12.2017 | geändert | 2017/9-03 |
 | § 2 Abs. 1, lit. c) | 03.05.2011 | 01.08.2011 | geändert | 2011/3-24 |
 | § 2 Abs. 1, lit. d) | 03.05.2011 | 01.08.2011 | aufgehoben | 2011/3-24 |
 | § 2 Abs. 1, lit. e) | 03.05.2011 | 01.08.2011 | aufgehoben | 2011/3-24 |
@@ -135,6 +140,8 @@ i.V. Meier
 | § 2 Abs. 1, lit. f) | 03.05.2011 | 01.08.2011 | geändert | 2011/3-24 |
 | § 2 Abs. 1, lit. f) | 08.11.2011 | 01.08.2013 | geändert | 2013/1-06 |
 | § 2 Abs. 1, lit. g) | 12.01.2010 | 01.01.2010 | eingefügt | 2010 S.26 |
+| § 2 Abs. 1, lit. g) | 01.03.2016 | 31.12.2017 | geändert | 2017/9-03 |
+| § 2 Abs. 1, lit. h) | 01.03.2016 | 31.12.2017 | eingefügt | 2017/9-03 |
 | § 3 Abs. 1 | 20.05.2008 | 01.01.2006 | aufgehoben | 2008 S.181 |
 | § 4 | 20.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 540 |
 | § 4 Abs. 1 | 12.01.2010 | 01.01.2010 | geändert | 2010 S.26 |
