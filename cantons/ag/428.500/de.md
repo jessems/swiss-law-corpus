@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.500"
 title: "Gesetz über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/4432/de"
+version: "2017-12-31"
+source: "https://www.lexfind.ch/tolv/4434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1249"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Einrichtungen für Menschen mit besonderen
 Betreuungsbedürfnissen (Betreuungsgesetz)
-Vom 2. Mai 2006 (Stand 1. Januar 2011)
+Vom 2. Mai 2006 (Stand 31. Dezember 2017)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 29 Abs. 3 und 4 sowie § 39 Abs. 3 der Kantonsverfassung,
@@ -33,6 +33,7 @@ Die Gestaltung des Angebots erfolgt auf der Grundlage einer kantonalen Gesamtpla
 Rechnung.
 § 2
 Geltungsbereich
+1
 Das Gesetz gilt für folgende Einrichtungen:
 a)
 Ambulatorien für besondere Förder- und Stützmassnahmen gemäss Schulgesetz vom 17. März 1981 1),
@@ -40,8 +41,6 @@ b)
 stationäre Sonderschulen und Tagessonderschulen einschliesslich Sonderkindergärten,
 c)
 stationäre Einrichtungen, die Kinder, Jugendliche und junge Erwachsene beherbergen,
-
-1
 
 1)
 
@@ -66,6 +65,7 @@ Der Regierungsrat kann die Einrichtungen näher umschreiben.
 Nicht unter dieses Gesetz fallen insbesondere Einrichtungen, die der Sozialhilfeund Präventions-, der Strafrechtspflege-, der Spital-, der Arbeitslosenversicherungsoder der Pflegegesetzgebung unterstehen.
 § 3
 Menschen mit besonderen Betreuungsbedürfnissen
+1
 Menschen mit besonderen Betreuungsbedürfnissen sind:
 a)
 Menschen mit Behinderungen
@@ -80,7 +80,6 @@ Als behindert gelten Menschen, die aufgrund von Beeinträchtigungen körperliche
 sprachlicher, sensorischer, geistiger, psychischer oder sozialer Art so stark benachteiligt sind, dass ihre Teilnahme an Bildung, Erwerbsleben oder Gesellschaft erschwert oder verunmöglicht ist.
 3
 Der Regierungsrat kann dazu nähere Bestimmungen erlassen.
-1
 
 2. Betriebsbewilligung, Anerkennung und Aufsicht
 2.1. Grundsatz
@@ -146,7 +145,6 @@ Einsatz von angemessen ausgebildetem Personal.
 428.500
 § 8
 Trägerschaft und Organisation
-1
 Träger der Einrichtungen sind Körperschaften oder Anstalten des öffentlichen oder
 privaten Rechts, deren Zweck gemeinnützig ist. Der Regierungsrat kann Ausnahmen
 vom Erfordernis einer Trägerschaft vorsehen.
@@ -155,28 +153,28 @@ Die Unabhängigkeit der Trägerschaft von der operativen Ebene der Einrichtung
 muss gewährleistet sein. Der Regierungsrat regelt die Einzelheiten.
 3
 Der Regierungsrat erlässt weitere Bestimmungen zur Organisation der Einrichtungen.
+1
+
 § 9
 Bau und Räumlichkeiten
+1
 Bau und Räumlichkeiten der Einrichtungen berücksichtigen die Bedürfnisse der
 Leistungsempfängerinnen und Leistungsempfänger und dienen einer zweckmässigen
 und wirtschaftlichen Betriebsführung.
-
-1
-
 § 10
 Entwicklung und Sicherung der Qualität
+1
 Die Einrichtungen verfügen über geeignete Instrumente zur Entwicklung und Sicherung der Qualität.
 2
 Der Regierungsrat erlässt die Ausführungsbestimmungen.
-1
-
 § 11
 Rechnungsführung und Jahresrechnung
-1
 Rechnungsführung und Erstellung der Jahresrechnung erfolgen nach den vom Regierungsrat festgelegten Vorgaben, welche insbesondere die allgemein anerkannten
 Grundsätze der kaufmännischen Buchführung berücksichtigen.
 2
 Buchführung und Jahresrechnung sind jeweils von einem unabhängigen und fachlich befähigten Kontrollorgan auf die Einhaltung von Gesetz und Statuten zu prüfen.
+1
+
 § 12
 Lehrpersonen und Sprachheilfachpersonen
 1
@@ -195,28 +193,30 @@ Der Regierungsrat legt fest, welche Angaben die Betriebsbewilligungs- und Anerke
 428.500
 § 14
 Änderung der Verhältnisse
-1
 Die Einrichtungen teilen dem zuständigen Departement beabsichtigte wesentliche
 Änderungen der Organisation oder der Tätigkeit, insbesondere die Erweiterung,
 Verlegung oder Einstellung des Betriebs, rechtzeitig mit.
 2
 Besondere Vorkommnisse, wie schwere Unfälle oder strafbare Handlungen beziehungsweise den Verdacht darauf, sind dem Departement unverzüglich zu melden.
+1
+
 § 15
 Aufsicht
-1
 Das zuständige Departement führt die Aufsicht über die Einrichtungen. Es überprüft regelmässig die Einhaltung der Betriebsbewilligungs- beziehungsweise der
 Anerkennungsvoraussetzungen. Bei Bedarf können externe Fachpersonen beigezogen werden.
 2
 Dem Departement sind auf Verlangen jederzeit Zutritt zu den Räumlichkeiten zu
 gewähren, die erforderlichen Auskünfte zu erteilen und Unterlagen zur Verfügung
 zu stellen.
+1
+
 § 16
 Entzug der Bewilligung; sofortige Schliessung
 1
 Die Betriebsbewilligung beziehungsweise die Anerkennung wird vom zuständigen
-Departement entzogen, wenn die in § 5 Abs. 1 und 2 beziehungsweise § 6 Abs. 1
-lit. b festgelegten Voraussetzungen nicht mehr erfüllt sind. Sie kann ebenfalls entzogen werden, wenn Auflagen und Bedingungen nicht eingehalten oder gesetzliche
-Bestimmungen verletzt wurden.
+Departement entzogen, wenn die in § 5 Abs. 1 und 2 beziehungsweise § 6 Abs. 1 lit.
+b festgelegten Voraussetzungen nicht mehr erfüllt sind. Sie kann ebenfalls entzogen
+werden, wenn Auflagen und Bedingungen nicht eingehalten oder gesetzliche Bestimmungen verletzt wurden.
 2
 Vor einem Entzug ergeht eine Verwarnung unter Ansetzung einer angemessenen
 Frist zur Behebung der festgestellten Mängel.
@@ -275,6 +275,7 @@ ab.
 
 § 20
 Rechtsschutz bei Leistungsverträgen
+1
 Können sich Departement und Einrichtung bei bestehendem Rahmenvertrag über
 Inhalt und Modalitäten des Leistungsvertrags nicht einigen, erlässt das Departement
 eine Verfügung, die von der Einrichtung mit Beschwerde an das Verwaltungsgericht
@@ -283,8 +284,6 @@ weitergezogen werden kann.
 Das Verwaltungsgericht entscheidet innert zwei Monaten. Eine Überprüfung des
 Ermessens des Departements ist ausgeschlossen. Der Entscheid des Verwaltungsgerichts ist abschliessend. Im Übrigen sind für das Verfahren sinngemäss die Bestimmungen des Dekrets über das Verfahren gemäss § 18 Spitalgesetz (VD-SpiG) vom
 2. Dezember 2003 1) anwendbar.
-1
-
 1)
 
 6
@@ -294,12 +293,13 @@ SAR 331.210
 428.500
 § 21
 Bauvorhaben
-1
 Bauvorhaben der anerkannten Einrichtungen bedürfen der Genehmigung durch das
 zuständige Departement. Die Genehmigung kann mit Auflagen und Bedingungen
 verbunden werden.
 2
 Der Regierungsrat regelt die Einzelheiten, insbesondere die grundsätzlich anrechenbaren Baukosten sowie die Voraussetzungen und das Verfahren der Genehmigung.
+1
+
 § 22
 Zusammenarbeit und Aufnahme
 Das zuständige Departement kann die anerkannten Einrichtungen zur Koordination
@@ -337,7 +337,6 @@ SR 311.0
 
 § 24
 Kostentragung von Kanton und Gemeinden
-1
 Kanton und Gemeinden tragen gemeinsam, soweit sie nicht von anderen Kostenpflichtigen zu decken sind:
 a)
 die in den Leistungsverträgen vereinbarten Kosten der anerkannten Einrichtungen,
@@ -345,16 +344,17 @@ b)
 die Kosten der kantonalen Einrichtungen,
 c)
 die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen,
-d)
-den Personalaufwand für die von den Gemeinden und Sprachheilverbänden
-angestellten Sprachheilfachpersonen.
+d) * …
 2
 Der Kanton vergütet den Einrichtungen die Kosten.
 3
 Der Kostenanteil der Gemeinden beträgt 40 %. Die Verteilung auf die einzelnen
 Gemeinden erfolgt nach Massgabe ihrer Einwohnerzahl durch den Kanton.
+1
+
 § 25
 Beiträge der Gemeinden
+1
 Die Aufenthaltsgemeinden der Kinder, Jugendlichen und jungen Erwachsenen in
 Tagessonderschulen leisten diesen Schulen eine vom Regierungsrat auf maximal
 Fr. 800.– pro Person und Monat festgesetzte Pauschale. Vorbehalten ist § 26.
@@ -368,8 +368,6 @@ Die maximalen Beiträge passen sich alle vier Jahre dem Landesindex der Konsumen
 4
 Der Regierungsrat kann zur Vermeidung von Benachteiligungen der Standortgemeinden Ausnahmen von der Beitragspflicht vorsehen sowie bei der Festsetzung der
 Beiträge die unterschiedlichen Kostenstrukturen der verschiedenen Angebote berücksichtigen.
-1
-
 § 26
 Schulgelder, Transportkosten
 1
@@ -378,9 +376,9 @@ und notwendigen Transportkosten nach Schulgesetz für den Besuch der öffentlich
 Schulen in der Standortgemeinde oder Region durch die Bewohnerinnen und Bewohner sowie die Beiträge der Gemeinden nach § 25 Abs. 1 beim Besuch von Tagessonderschulen.
 § 27
 Beiträge der Eltern
+1
 Die Eltern leisten den Tagessonderschulen für den Aufenthalt ihrer Kinder über
 Mittag eine vom Regierungsrat auf maximal Fr. 15.– pro Kind und Mittag festgesetzte Pauschale.
-1
 
 8
 
@@ -399,12 +397,10 @@ Eltern, die ihre Kinder ohne Zustimmung der zuständigen Zuweisungsbehörden
 platzieren, tragen die vollen Kosten. Kanton und Gemeinden sind zu keinen Leistungen verpflichtet.
 § 28
 Sonderschulen in medizinisch geleiteten Einrichtungen
-Für Sonderschulen in medizinisch geleiteten Einrichtungen werden von Gemeinden und Eltern keine Beiträge erhoben.
 1
-
+Für Sonderschulen in medizinisch geleiteten Einrichtungen werden von Gemeinden und Eltern keine Beiträge erhoben.
 § 29
 Beiträge der erwachsenen Menschen mit Behinderungen
-1
 Die erwachsenen Menschen mit Behinderungen in stationären Einrichtungen und
 Tagesstätten gemäss § 2 Abs. 1 lit. d leisten Beiträge an die Kosten der Einrichtungen.
 2
@@ -424,6 +420,8 @@ und IV an die Kosten für Hilfe, Pflege und Betreuung von Menschen mit Behinderu
 4
 Der Regierungsrat regelt die Einzelheiten, insbesondere die Zuständigkeiten und
 das Verfahren bei der Bemessung der Beiträge von Absatz 2.
+1
+
 § 30
 Beiträge der erwachsenen Menschen in familiären oder sozialen Notlagen
 1
@@ -453,11 +451,11 @@ Vorbehalten ist die Kostentragung nach der Gesetzgebung über die Hilfe an Opfer
 von Straftaten.
 § 31
 Rechtsschutz
+1
 Bei Streitigkeiten über den Bestand, die Höhe und die Bevorschussung von Beiträgen gemäss den §§ 25, 27, 29 und 30 sowie bei Zahlungsverzug erlässt das zuständige Departement auf Gesuch hin eine Verfügung. Davon ausgenommen sind die
 Fälle von § 27 Abs. 4.
 2
 Gegen Verfügungen des Departements kann beim Regierungsrat und gegen Entscheide des Regierungsrats beim Verwaltungsgericht Beschwerde erhoben werden.
-1
 
 6. Weitere Bestimmungen
 § 32
@@ -474,6 +472,7 @@ Für Zuweisungen in Einrichtungen gemäss § 2 Abs. 1 lit. c im Einverständnis 
 den Inhabern der elterlichen Sorge ist während des Kindergartens und der Volksschule die Schulpflege und in den übrigen Fällen der Gemeinderat der Wohnsitzgemeinde zuständig. Die Zuweisung setzt eine Abklärung bei einer Fachstelle voraus.
 § 33
 Verwendung des Vermögens beim Wegfall der Anerkennung
+1
 Soweit anerkannte Einrichtungen durch die Finanzierung gemäss den §§ 24 und 25
 sowie mit allfälligen Beiträgen des Bundes Vermögen gebildet haben, sind diese
 beim Wegfall der Anerkennung dem Kanton zu erstatten und von diesem für Zwecke im Geltungsbereich dieses Gesetzes zu verwenden. Vorbehalten sind allfällige
@@ -481,24 +480,20 @@ Rückerstattungsforderungen des Bundes.
 2
 Der Regierungsrat erlässt Vorschriften über die Dauer der Erstattungspflicht und
 des zu erstattenden Vermögens.
-1
-
 10
 
 428.500
 3
 
 Der Regierungsrat entscheidet nach Anhören der Trägerschaft über das zu erstattende Vermögen und dessen Verwendung.
-
 § 34
 Beiträge an Organisationen
+1
 Der Kanton kann gemeinnützige Organisationen, die Dienstleistungen zu Gunsten
 von Menschen mit Behinderungen erbringen, mit Beiträgen unterstützen.
 2
 Über die Beitragsleistungen entscheidet der Regierungsrat auf der Grundlage eines
 Leistungsvertrags.
-1
-
 § 35
 Überkantonale Zusammenarbeit
 1
@@ -508,15 +503,13 @@ Der Regierungsrat wird ermächtigt, interkantonale und internationale Verträge
 über die Unterbringung von Menschen mit besonderen Betreuungsbedürfnissen in
 geeigneten Einrichtungen abzuschliessen.
 § 36 * Verfahren und Rechtsschutz
+1
 Soweit dieses Gesetz keine besonderen Vorschriften enthält, gelten für das Verfahren und für den Rechtsschutz die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember
 2007 1).
-
-1
 
 7. Schluss- und Übergangsbestimmungen
 § 37
 Aufhebung bisherigen Rechts
-1
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a)
 das Gesetz über die Leistungen des Staates für das Volksschulwesen vom
@@ -525,6 +518,7 @@ b)
 das Gesetz über die Gewährung von Staatsbeiträgen an die anerkannten gemeinnützigen und öffentlichen aargauischen Erziehungsheime (Erziehungsheimgesetz) vom 6. Oktober 1964 3),
 c)
 das Sozialhilfegesetz vom 2. März 1982 4).
+1
 
 1)
 2)
@@ -553,6 +547,7 @@ Das Gesetz über die öffentliche Sozialhilfe und die soziale Prävention (Sozia
 Text im betreffenden Erlass eingefügt.
 § 39
 Übergangsrecht
+1
 Einrichtungen gemäss § 2 Abs. 1, die bereits vor Inkrafttreten dieses Gesetzes in
 Betrieb waren, haben innert 6 Monaten nach dessen Inkrafttreten ein Gesuch um
 Erteilung der Betriebsbewilligung oder der Anerkennung einzureichen. Beim Vorliegen wichtiger Gründe kann die Betriebsbewilligung oder die Anerkennung für
@@ -572,8 +567,6 @@ Jahr nach Inkrafttreten beim zuständigen Departement eingereicht sind.
 Baubeiträge des Kantons, welche Einrichtungen nach bisherigen Recht erhalten
 haben, sind dem Kanton nach Massgabe des bisherigen Rechts zurückzuerstatten,
 wenn die Anerkennung nicht beantragt, diese nicht erteilt wird oder nach der Erteilung wegfällt.
-1
-
 § 40 *
 1)
 
@@ -631,6 +624,7 @@ Beschluss
 26.06.2007
 04.12.2007
 16.03.2010
+01.03.2016
 
 14
 
@@ -641,6 +635,7 @@ Inkrafttreten
 01.01.2008
 01.01.2009
 01.01.2011
+31.12.2017
 
 Element
 § 6 Abs. 1, lit. b)
@@ -649,6 +644,7 @@ Element
 § 40
 § 36
 § 23 Abs. 3
+§ 24 Abs. 1, lit. d)
 
 Änderung
 geändert
@@ -657,6 +653,7 @@ geändert
 aufgehoben
 totalrevidiert
 geändert
+aufgehoben
 
 AGS Fundstelle
 AGS 2007 S. 333
@@ -665,6 +662,7 @@ AGS 2007 S. 333
 AGS 2007 S. 333
 AGS 2008 S. 366
 AGS 2010/5-3
+AGS 2017/9-2
 
 428.500
 
@@ -672,6 +670,7 @@ AGS 2010/5-3
 Element
 § 6 Abs. 1, lit. b)
 § 23 Abs. 3
+§ 24 Abs. 1, lit. d)
 § 29 Abs. 3
 § 30 Abs. 2
 § 36
@@ -680,6 +679,7 @@ Element
 Beschluss
 26.06.2007
 16.03.2010
+01.03.2016
 26.06.2007
 26.06.2007
 04.12.2007
@@ -688,6 +688,7 @@ Beschluss
 Inkrafttreten
 01.01.2008
 01.01.2011
+31.12.2017
 01.01.2008
 01.01.2008
 01.01.2009
@@ -696,6 +697,7 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 totalrevidiert
@@ -704,6 +706,7 @@ aufgehoben
 AGS Fundstelle
 AGS 2007 S. 333
 AGS 2010/5-3
+AGS 2017/9-2
 AGS 2007 S. 333
 AGS 2007 S. 333
 AGS 2008 S. 366
