@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.300"
 title: "Gesetz über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.300/versions/1756/show_as_json"
+version: "2017-12-31"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.300/versions/2480/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1677"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die wirkungsorientierte Steuerung von Aufgaben und Finanzen
 
 (GAF)
 
-Vom 05.06.2012 (Stand 01.08.2013)
+Vom 05.06.2012 (Stand 31.12.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -69,6 +69,16 @@ beschliesst:
 <sup>2</sup> Die Finanzierung erfolgt durch das für die Ausgestaltung der Aufgabe und deren Vollzug zuständige Gemeinwesen. Bei Verbundaufgaben wird die Finanzierung im Ausmass der Entscheid- und Vollzugskompetenz zwischen den Gemeinwesen aufgeteilt.
 
 <sup>3</sup> Aufgabenverschiebungen zwischen den Gemeinwesen erfolgen in der Regel unter Ausgleich der finanziellen Auswirkungen.
+
+<sup>4</sup> Der Ausgleich gemäss Absatz 3 kann namentlich erfolgen durch \*
+
+- a) Steuerfussabtausch,
+- b) Festlegung eines Kostenteilers bei der Finanzierung von Aufgaben,
+- c) direkte Ausgleichszahlungen.
+
+<sup>5</sup> Der Grosse Rat legt die Höhe der direkten Ausgleichszahlungen gemäss Absatz 4 lit. c durch Dekret fest. \*
+
+<sup>6</sup> Die Verteilung der Ausgleichszahlungen gemäss Absatz 5 auf die einzelnen Gemeinden erfolgt im Verhältnis zu ihrer Einwohnerzahl. \*
 
 ###### § 6 Voraussetzungen der Aufwandtätigung
 
@@ -565,11 +575,17 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 05.06.2012 | 01.08.2013 | Erlass | Erstfassung | 2013/1-09 |
+| 01.03.2016 | 31.12.2017 | § 5 Abs. 4 | eingefügt | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 5 Abs. 5 | eingefügt | 2017/9-02 |
+| 01.03.2016 | 31.12.2017 | § 5 Abs. 6 | eingefügt | 2017/9-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.06.2012 | 01.08.2013 | Erstfassung | 2013/1-09 |
+| § 5 Abs. 4 | 01.03.2016 | 31.12.2017 | eingefügt | 2017/9-02 |
+| § 5 Abs. 5 | 01.03.2016 | 31.12.2017 | eingefügt | 2017/9-02 |
+| § 5 Abs. 6 | 01.03.2016 | 31.12.2017 | eingefügt | 2017/9-02 |
 
 [^1]: SAR 612.100
