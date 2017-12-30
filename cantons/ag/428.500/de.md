@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.500"
 title: "Gesetz über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.500/versions/1329/show_as_json"
+version: "2017-12-31"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.500/versions/2479/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1249"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbedürf
 
 (Betreuungsgesetz)
 
-Vom 02.05.2006 (Stand 01.01.2011)
+Vom 02.05.2006 (Stand 31.12.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -225,7 +225,7 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 - a) die in den Leistungsverträgen vereinbarten Kosten der anerkannten Einrichtungen,
 - b) die Kosten der kantonalen Einrichtungen,
 - c) die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen,
-- d) den Personalaufwand für die von den Gemeinden und Sprachheilverbänden angestellten Sprachheilfachpersonen.
+- d) \* …
 
 <sup>2</sup> Der Kanton vergütet den Einrichtungen die Kosten.
 
@@ -395,6 +395,7 @@ Schmid
 | 26.06.2007 | 01.01.2008 | § 40 | aufgehoben | 2007 S. 333 |
 | 04.12.2007 | 01.01.2009 | § 36 | totalrevidiert | 2008 S. 366 |
 | 16.03.2010 | 01.01.2011 | § 23 Abs. 3 | geändert | 2010/5-03 |
+| 01.03.2016 | 31.12.2017 | § 24 Abs. 1, lit. d) | aufgehoben | 2017/9-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -403,6 +404,7 @@ Schmid
 | Erlass | 02.05.2006 | 01.01.2007 | Erstfassung | 2006 S. 119 |
 | § 6 Abs. 1, lit. b) | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 333 |
 | § 23 Abs. 3 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
+| § 24 Abs. 1, lit. d) | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
 | § 29 Abs. 3 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 333 |
 | § 30 Abs. 2 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 333 |
 | § 36 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 366 |
