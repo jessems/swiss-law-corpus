@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.703"
 title: "Verordnung über die Geschäftsführung und die Finanzkontrolle sowie die Leistungen der HES-SO Valais/Wallis"
 lang: "de"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/414.703/versions/1756/show_as_json"
+version: "2017-12-31"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.703/versions/2411/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19609"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Geschäftsführung und die Finanzkontrolle sowie die Leistungen der HES-SO Valais/Wallis
 
-vom 16.12.2014 (Stand 01.01.2015)
+vom 16.12.2014 (Stand 31.12.2017)
 
 Der Staatsrat des Kantons Wallis
 
@@ -116,7 +116,7 @@ verordnet:
 
 ###### Art. 10 Obergrenze
 
-<sup>1</sup> Die Äufnung des Reservefonds ist bis zu einer Obergrenze von 15 Prozent des Brutto-Betriebsaufwands zulässig. Über diese Grenze hinaus fällt ein allfälliger Gewinn dem Departement zu.
+<sup>1</sup> Die Äufnung des Reservefonds ist bis zu einer Obergrenze von 20 Prozent des Brutto-Betriebsaufwands zulässig. Über diese Grenze hinaus fällt ein allfälliger Gewinn dem Departement zu. \*
 
 ###### Art. 11 Transparenz
 
@@ -397,9 +397,11 @@ CSW BO/Abl. 52/2014
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 16.12.2014 | 01.01.2015 | Erlass | Erstfassung | BO/Abl. 52/2014 |
+| 28.02.2018 | 31.12.2017 | Art. 10 Abs. 1 | geändert | BO/Abl. 10/2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | BO/Abl. 52/2014 |
+| Art. 10 Abs. 1 | 28.02.2018 | 31.12.2017 | geändert | BO/Abl. 10/2018 |
