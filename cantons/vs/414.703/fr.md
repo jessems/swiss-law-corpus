@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.703"
 title: "Verordnung über die Geschäftsführung und die Finanzkontrolle sowie die Leistungen der HES-SO Valais/Wallis"
 lang: "fr"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/414.703/versions/1756/show_as_json"
+version: "2017-12-31"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.703/versions/2411/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19609"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>concernant la gestion et le contrôle financier et des prestations de la HES-SO Valais/Wallis
 
-du 16.12.2014 (état 01.01.2015)
+du 16.12.2014 (état 31.12.2017)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -116,7 +116,7 @@ ordonne:
 
 ###### Art. 10 Limite supérieure
 
-<sup>1</sup> L'alimentation du fonds de réserve est autorisée jusqu'à concurrence de quinze pour cent des charges brutes de fonctionnement. Au-delà de ce plafond, le bénéfice éventuel est restitué au département.
+<sup>1</sup> L'alimentation du fonds de réserve est autorisée jusqu'à concurrence de vingt pour cent des charges brutes de fonctionnement. Au-delà de ce plafond, le bénéfice éventuel est restitué au département. \*
 
 ###### Art. 11 Transparence
 
@@ -397,9 +397,11 @@ RCV BO/Abl. 52/2014
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 16.12.2014 | 01.01.2015 | Acte législatif | première version | BO/Abl. 52/2014 |
+| 28.02.2018 | 31.12.2017 | Art. 10 al. 1 | modifié | BO/Abl. 10/2018 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 16.12.2014 | 01.01.2015 | première version | BO/Abl. 52/2014 |
+| Art. 10 al. 1 | 28.02.2018 | 31.12.2017 | modifié | BO/Abl. 10/2018 |
