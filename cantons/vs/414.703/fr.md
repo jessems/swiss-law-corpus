@@ -3,895 +3,405 @@ jurisdiction: "VS"
 number: "414.703"
 title: "Verordnung über die Geschäftsführung und die Finanzkontrolle sowie die Leistungen der HES-SO Valais/Wallis"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/100523/fr"
+version: "2017-12-31"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.703/versions/2411/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19609"
-format: "pdf"
+format: "lexwork"
 ---
 
 414.703
 
-Ordonnance
-concernant la gestion et le contrôle financier
-et des prestations de la HES-SO Valais/Wallis
-du 16.12.2014 (état 01.01.2015)
+Ordonnance<br>concernant la gestion et le contrôle financier et des prestations de la HES-SO Valais/Wallis
+
+du 16.12.2014 (état 31.12.2017)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l'article 57 de la Constitution cantonale;
-vu la Convention intercantonale sur la Haute Ecole Spécialisée de Suisse
-occidentale du 26 mai 2011 (HES-SO);
+
+vu la Convention intercantonale sur la Haute Ecole Spécialisée de Suisse occidentale du 26 mai 2011 (HES-SO);
+
 vu la loi sur la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis du 16 novembre 2012;
+
 sur la proposition du Département de la formation et de la sécurité,
+
 ordonne:
 
-1 Généralités
-Art. 1
+# 1 Généralités
 
-Champ d'application
+###### Art. 1 Champ d'application
 
-La présente ordonnance précise et complète les dispositions de la loi sur
-la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis (ci-après:
-HES-SO Valais/Wallis) du 16 novembre 2012 dans les domaines concernant la gestion, le contrôle des finances et des prestations de la HES-SO
-Valais/Wallis.
-1
+<sup>1</sup> La présente ordonnance précise et complète les dispositions de la loi sur la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis (ci-après: HES-SO Valais/Wallis) du 16 novembre 2012 dans les domaines concernant la gestion, le contrôle des finances et des prestations de la HES-SO Valais/Wallis.
 
-2
+<sup>2</sup> La présente ordonnance règle:
 
-La présente ordonnance règle:
+- a) les compétences financières de la HES-SO Valais/Wallis et les modalités de la délégation;
+- b) la procédure relative aux rapports de controlling, aux reports de crédits/fonds de réserve;
+- c) les modalités des conditions locales particulières;
+- d) les modalités relatives aux infrastructures nécessaires aux missions de la HES-SO Valais/Wallis.
 
-a)
-b)
-c)
-d)
+###### Art. 2 Principes de la gestion financière
 
-les compétences financières de la HES-SO Valais/Wallis et les modalités de la délégation;
-la procédure relative aux rapports de controlling, aux reports de crédits/fonds de réserve;
-les modalités des conditions locales particulières;
-les modalités relatives aux infrastructures nécessaires aux missions
-de la HES-SO Valais/Wallis.
+<sup>1</sup> La gestion financière de la HES-SO Valais/Wallis est assurée par le système financier et comptable unifié au niveau de la HES-SO ainsi que par les procédures de gestion communes, transparentes, efficaces et efficientes.
 
-* Tableaux des modifications à la fin du document
+<sup>2</sup> La HES-SO Valais/Wallis se conforme au règlement sur les finances de la HES-SO.
 
-1
+<sup>3</sup> La gestion financière répond aux exigences de la légalité, de l'équilibre budgétaire, de l'emploi économique et judicieux des fonds ainsi que de l'urgence.
 
-414.703
-Art. 2
+<sup>4</sup> Lors de l'exécution d'un projet, d'une tâche ou lors de la réalisation d'une prestation, la solution économique la plus efficiente, compte tenu des objectifs visés, doit être choisie.
 
-Principes de la gestion financière
+###### Art. 3 Principes de la gestion des prestations
 
-La gestion financière de la HES-SO Valais/Wallis est assurée par le système financier et comptable unifié au niveau de la HES-SO ainsi que par
-les procédures de gestion communes, transparentes, efficaces et efficientes.
-1
+<sup>1</sup> Toutes les prestations fournies par la HES-SO Valais/Wallis doivent se fonder sur une base légale.
 
-La HES-SO Valais/Wallis se conforme au règlement sur les finances de la
-HES-SO.
-2
+<sup>2</sup> Conformément au principe de transparence, toutes les prestations de la HES-SO Valais/Wallis doivent être clairement identifiées et définies. Dans ce but, sont notamment décrits les effets et résultats attendus des prestations, ainsi que les ressources financières et humaines nécessaires à leur réalisation.
 
-La gestion financière répond aux exigences de la légalité, de l'équilibre
-budgétaire, de l'emploi économique et judicieux des fonds ainsi que de l'urgence.
-3
+<sup>3</sup> Le principe de qualité exige que les prestations répondent aux besoins et aux attentes légitimes de leurs destinataires, que leur réalisation soit planifiée, contrôlée et évaluée et que, en cas d'écart, des mesures d'amélioration soient mises en oeuvre.
 
-Lors de l'exécution d'un projet, d'une tâche ou lors de la réalisation d'une
-prestation, la solution économique la plus efficiente, compte tenu des objectifs visés, doit être choisie.
-4
+###### Art. 4 Controlling
 
-Art. 3
+<sup>1</sup> La HES-SO Valais/Wallis applique les méthodes de controlling définies par le rectorat de la HES-SO.
 
-Principes de la gestion des prestations
+<sup>2</sup> Dans ses relations avec le département en charge de la formation tertiaire (ci-après: le département), la HES-SO Valais/Wallis renseigne le service en charge de la formation tertiaire (ci-après: le service):
 
-Toutes les prestations fournies par la HES-SO Valais/Wallis doivent se
-fonder sur une base légale.
-1
+- a) sur le suivi de ses objectifs stratégiques et opérationnels, c'est-à-dire le suivi de la réalisation de ses objectifs, priorités et indicateurs ainsi que de l'utilisation des ressources financières et humaines;
+- b) en cas de déviation significative par rapport aux mandats de prestations conclu avec la HES-SO (objectifs, indicateurs, priorités, ressources humaines et financières) et l'informe des mesures correctives envisagées.
 
-Conformément au principe de transparence, toutes les prestations de la
-HES-SO Valais/Wallis doivent être clairement identifiées et définies. Dans
-ce but, sont notamment décrits les effets et résultats attendus des presta tions, ainsi que les ressources financières et humaines nécessaires à leur
-réalisation.
-2
+<sup>3</sup> Le controlling des contrats de prestations conclus avec l'Etat du Valais est effectué conformément à l'article 18 de la présente ordonnance.
 
-Le principe de qualité exige que les prestations répondent aux besoins et
-aux attentes légitimes de leurs destinataires, que leur réalisation soit planifiée, contrôlée et évaluée et que, en cas d'écart, des mesures d'amélioration soient mises en oeuvre.
-3
+# 2 Principes de la comptabilité
 
-Art. 4
+###### Art. 5 Principes de la comptabilité
 
-Controlling
+<sup>1</sup> La HES-SO Valais/Wallis se dote de la norme comptable de la HES-SO, reconnue par les cantons partenaires de la HES-SO.
 
-La HES-SO Valais/Wallis applique les méthodes de controlling définies par
-le rectorat de la HES-SO.
-1
+<sup>2</sup> La HES-SO Valais/Wallis tient une comptabilité analytique unifiée avec la HES-SO dont les modalités sont précisées dans un manuel de comptabilité analytique d'exploitation de la HES-SO.
 
-Dans ses relations avec le département en charge de la formation tertiaire
-(ci-après: le département), la HES-SO Valais/Wallis renseigne le service en
-charge de la formation tertiaire (ci-après: le service):
-2
+# 3 Mesures en cas de déficit
 
-a)
+###### Art. 6 Mesures en cas de déficit
 
-2
+<sup>1</sup> En cas d'exercice déficitaire, la HES-SO Valais/Wallis soumet au département pour approbation des mesures pour la couverture des pertes d'exploitation.
 
-sur le suivi de ses objectifs stratégiques et opérationnels, c'est-à-dire
-le suivi de la réalisation de ses objectifs, priorités et indicateurs ainsi
-que de l'utilisation des ressources financières et humaines;
+<sup>2</sup> Si les pertes reportées au bilan dépassent les trois pour cent du budget annuel d'exploitation, des mesures d'assainissement doivent être mises en oeuvre par la HES-SO Valais/Wallis dès l'année suivante. Ces mesures sont soumises au département pour approbation.
 
-414.703
-b)
+# 4 Fonds de réserve
 
-en cas de déviation significative par rapport aux mandats de presta tions conclu avec la HES-SO (objectifs, indicateurs, priorités, ressources humaines et financières) et l'informe des mesures correctives
-envisagées.
+###### Art. 7 Fonds de réserve
 
-Le controlling des contrats de prestations conclus avec l'Etat du Valais est
-effectué conformément à l'article 18 de la présente ordonnance.
-3
+<sup>1</sup> Les objectifs du fonds de réserve sont:
 
-2 Principes de la comptabilité
-Art. 5
+- a) le financement des projets de recherche de la HES-SO Valais/Wallis ainsi que des projets de recherche prioritaires d'intérêt cantonal;
+- b) la compensation des fluctuations des activités liées aux différentes missions, notamment à la formation de base, aux activités de recherche appliquée et de développement, aux prestations de services ainsi qu'aux activités de transferts de compétences et de technologie de la HES-SO Valais/Wallis.
 
-Principes de la comptabilité
+<sup>2</sup> Les montants prévisibles attribués et prélevés doivent être annoncés au budget de la HES-SO Valais/Wallis.
 
-La HES-SO Valais/Wallis se dote de la norme comptable de la HES-SO,
-reconnue par les cantons partenaires de la HES-SO.
-1
+<sup>3</sup> Un compte spécifique intitulé "fonds de réserve" figure au bilan dans les fonds propres de la HES-SO Valais/Wallis.
 
-La HES-SO Valais/Wallis tient une comptabilité analytique unifiée avec la
-HES-SO dont les modalités sont précisées dans un manuel de comptabilité
-analytique d'exploitation de la HES-SO.
-2
+<sup>4</sup> La création d'autres réserves ou provisions à caractère général n'est pas autorisée. Les fonds hors bilan ne sont pas autorisés.
 
-3 Mesures en cas de déficit
-Art. 6
+###### Art. 8 Alimentation du fonds de réserve
 
-Mesures en cas de déficit
+<sup>1</sup> Les excédents de recettes sont attribués au fonds de réserve.
 
-En cas d'exercice déficitaire, la HES-SO Valais/Wallis soumet au département pour approbation des mesures pour la couverture des pertes d'exploitation.
-1
+<sup>2</sup> Le fonds ne porte pas d'intérêts.
 
-Si les pertes reportées au bilan dépassent les trois pour cent du budget
-annuel d'exploitation, des mesures d'assainissement doivent être mises en
-oeuvre par la HES-SO Valais/Wallis dès l'année suivante. Ces mesures
-sont soumises au département pour approbation.
-2
+<sup>3</sup> Demeurent réservées d'autres sources de financement.
 
-4 Fonds de réserve
-Art. 7
-1
+###### Art. 9 Prélèvements sur le fonds de réserve
 
-Fonds de réserve
+<sup>1</sup> Les excédents de dépenses doivent être prélevés sur le fonds de réserve.
 
-Les objectifs du fonds de réserve sont:
+<sup>2</sup> Le financement de projets spécifiques ressortant des missions de la HES-SO Valais/Wallis ainsi que des projets prioritaires d'intérêt cantonal peut faire l'objet d'un prélèvement sur le fonds de réserve.
 
-a)
+###### Art. 10 Limite supérieure
 
-le financement des projets de recherche de la HES-SO Valais/Wallis
-ainsi que des projets de recherche prioritaires d'intérêt cantonal;
-3
+<sup>1</sup> L'alimentation du fonds de réserve est autorisée jusqu'à concurrence de vingt pour cent des charges brutes de fonctionnement. Au-delà de ce plafond, le bénéfice éventuel est restitué au département. \*
 
-414.703
-b)
+###### Art. 11 Transparence
 
-la compensation des fluctuations des activités liées aux différentes
-missions, notamment à la formation de base, aux activités de recherche appliquée et de développement, aux prestations de services
-ainsi qu'aux activités de transferts de compétences et de technologie
-de la HES-SO Valais/Wallis.
+<sup>1</sup> La situation financière du fonds de réserve fait l'objet d'une présentation détaillée dans les comptes annuels de la HES-SO Valais/Wallis. L'autorité de surveillance se réserve le droit de solliciter, en tout temps, un suivi financier du fonds de réserve.
 
-Les montants prévisibles attribués et prélevés doivent être annoncés au
-budget de la HES-SO Valais/Wallis.
-2
+<sup>2</sup> Les mouvements financiers effectués sur le fonds de réserve font l'objet d'une présentation distincte dans le compte de fonctionnement de la HES-SO Valais/Wallis.
 
-Un compte spécifique intitulé "fonds de réserve" figure au bilan dans les
-fonds propres de la HES-SO Valais/Wallis.
-3
+# 5 Contribution des communes sièges
 
-La création d'autres réserves ou provisions à caractère général n'est pas
-autorisée. Les fonds hors bilan ne sont pas autorisés.
-4
+###### Art. 12 Calcul et facturation des contributions communales
 
-Art. 8
+<sup>1</sup> En application de la loi fixant la localisation des écoles cantonales du degré tertiaire et la contribution des communes sièges du 11 novembre 1999 et des dispositions légales s'y rapportant, la HES-SO Valais/Wallis est responsable du calcul du montant de la contribution communale.
 
-Alimentation du fonds de réserve
+<sup>2</sup> Le montant de la contribution communale est communiqué par la HES-SO Valais/Wallis au service d'une part, et à la commune siège pour information d'autre part.
 
-1
+<sup>3</sup> La HES-SO Valais/Wallis facture à la commune siège les montants calculés selon l'alinéa 1 du présent article.
 
-Les excédents de recettes sont attribués au fonds de réserve.
+<sup>4</sup> Les contributions des communes sièges sont encaissées par la HES-SO Valais/Wallis et figurent au compte de fonctionnement et d'investissement de la HES-SO Valais/Wallis. Elles sont utilisées dans le cadre du financement des tâches spécifiques cantonales définies par le département en charge de la formation tertiaire dans le cadre des contrats de prestations conclus.
 
-2
+###### Art. 13 Voie de droit
 
-Le fonds ne porte pas d'intérêts.
+<sup>1</sup> La commune siège qui entend contester la facturation faite par la HES-SO Valais/Wallis peut déposer un recours auprès du Conseil d'Etat dans les trente jours à compter de la notification.
 
-3
+<sup>2</sup> La procédure de recours est réglée par la loi sur la procédure et la juridiction administratives du 6 octobre 1976 (LPJA).
 
-Demeurent réservées d'autres sources de financement.
+# 6 Principes et structure de la gestion par convention d'objectifs, par mandats et contrats de prestations
 
-Art. 9
-1
+###### Art. 14 Convention d'objectifs et mandat de prestations
 
-Prélèvements sur le fonds de réserve
+<sup>1</sup> Dans le cadre de l'élaboration de la convention d'objectifs quadriennale (ci-après: convention d'objectifs) conclue entre le comité gouvernemental de la HES-SO et le rectorat de la HES-SO, les propositions du département sont soumises au Conseil d'Etat conformément à l'article 5 de la Convention HES-SO du 26 mai 2011 et à l'article 24 de la loi sur la HES-SO Valais/Wallis du 16 novembre 2012.
 
-Les excédents de dépenses doivent être prélevés sur le fonds de réserve.
+<sup>2</sup> Le service participe à la préparation et au suivi de la convention d'objectifs.
 
-Le financement de projets spécifiques ressortant des missions de la HESSO Valais/Wallis ainsi que des projets prioritaires d'intérêt cantonal peut
-faire l'objet d'un prélèvement sur le fonds de réserve.
-2
+<sup>3</sup> La convention d'objectifs est déclinée en mandats de prestations entre le rectorat de la HES-SO, les responsables de domaines de la HES-SO et les directions générales des hautes écoles conformément à l'article 5 de la Convention HES-SO du 26 mai 2011.
 
-Art. 10
+###### Art. 15 Principes de la gestion par contrats de prestations
 
-Limite supérieure
+<sup>1</sup> Pour l'exécution des tâches supplémentaires attribuées par le Conseil d'Etat, des contrats de prestations sont conclus entre le département en charge du financement de la tâche et la HES-SO Valais/Wallis. Ces tâches supplémentaires font l'objet d'un financement additionnel.
 
-L'alimentation du fonds de réserve est autorisée jusqu'à concurrence de
-quinze pour cent des charges brutes de fonctionnement. Au-delà de ce plafond, le bénéfice éventuel est restitué au département.
-1
+<sup>2</sup> Les versements opérés par le canton à ce titre font l'objet d'un rapport du service au rectorat de la HES-SO, conformément à l'article 53 alinéa 3 lettre c de la Convention HES-SO. Ils sont annoncés au budget et sont mentionnés spécifiquement dans le mandat de prestations politique du service en charge du financement de la tâche et dans les comptes de la HES-SO Valais/Wallis.
 
-Art. 11
+<sup>3</sup> Demeurent réservés les éléments définis dans la convention d'objectifs conclue entre le Conseil d'Etat et la HES-SO.
 
-Transparence
+###### Art. 16 Contrats de prestations
 
-La situation financière du fonds de réserve fait l'objet d'une présentation
-détaillée dans les comptes annuels de la HES-SO Valais/Wallis. L'autorité
-de surveillance se réserve le droit de solliciter, en tout temps, un suivi financier du fonds de réserve.
-1
+<sup>1</sup> L'Etat du Valais et la HES-SO Valais/Wallis peuvent conclure des contrats de prestations notamment dans le cadre:
 
-4
+- a) du financement complémentaire de la HES-SO Valais/Wallis dans le cas où les produits tels que définis à l'article 53 alinéas 1 et 2 de la convention intercantonale sur la HES-SO ne couvrent pas les charges en raison des conditions locales particulières définies par le département;
+- b) du financement supplémentaire des domaines HES-SO pour les activités de recherche et d'autres missions relevant de la stratégie cantonale;
+- c) du financement des filières de formations non HES confiées à la HES-SO Valais/Wallis.
 
-414.703
-Les mouvements financiers effectués sur le fonds de réserve font l'objet
-d'une présentation distincte dans le compte de fonctionnement de la HESSO Valais/Wallis.
-2
+<sup>2</sup> Le département, par le service en charge du financement de la tâche, est compétent pour l'élaboration, le suivi et le controlling des contrats de prestations.
 
-5 Contribution des communes sièges
-Art. 12
+<sup>3</sup> Un contrat de prestations peut porter sur plusieurs années, sous réserve des décisions du Grand Conseil relatives au budget. Dans ce cas, seul le Conseil d'Etat est compétent pour la conclusion du contrat de prestations.
 
-Calcul et facturation des contributions communales
+<sup>4</sup> Si nécessaire, plusieurs contrats de prestations d'un même domaine d'activité peuvent s'inscrire dans une convention cadre qui définit le cadre général des relations entre l'Etat du Valais et la HES-SO Valais/Wallis pour ce domaine d'activité.
 
-En application de la loi fixant la localisation des écoles cantonales du degré tertiaire et la contribution des communes sièges du 11 novembre 1999
-et des dispositions légales s'y rapportant, la HES-SO Valais/Wallis est responsable du calcul du montant de la contribution communale.
-1
+###### Art. 17 Structure et contenu des contrats de prestations
 
-Le montant de la contribution communale est communiqué par la HES-SO
-Valais/Wallis au service d'une part, et à la commune siège pour information
-d'autre part.
-2
+<sup>1</sup> Le contenu des contrats de prestations conclus entre l'Etat du Valais et la HES-SO Valais/Wallis est conforme aux dispositions de la loi sur les subventions du13 novembre 1995 ainsi qu'aux directives du Conseil d'Etat relatives à la conclusion de mandats de prestations entre le canton et les institutions du 16 mai 2012.
 
-La HES-SO Valais/Wallis facture à la commune siège les montants calculés selon l'alinéa 1 du présent article.
-3
+<sup>2</sup> Dans le cas d'une résiliation d'un contrat de prestations concernant une activité de formation, les étudiants qui ont débuté leur cursus avant le terme du contrat doivent être en mesure de terminer leur formation.
 
-Les contributions des communes sièges sont encaissées par la HES-SO
-Valais/Wallis et figurent au compte de fonctionnement et d'investissement
-de la HES-SO Valais/Wallis. Elles sont utilisées dans le cadre du financement des tâches spécifiques cantonales définies par le département en
-charge de la formation tertiaire dans le cadre des contrats de prestations
-conclus.
-4
+###### Art. 18 Controlling des contrats de prestations
 
-Art. 13
+<sup>1</sup> Le controlling des contrats de prestations est effectué annuellement par le département par l'intermédiaire du service en charge du financement de la tâche.
 
-Voie de droit
+<sup>2</sup> Le rapport de controlling annuel fait le point sur l'état de réalisation des objectifs, priorités et indicateurs fixés.
 
-La commune siège qui entend contester la facturation faite par la HES-SO
-Valais/Wallis peut déposer un recours auprès du Conseil d'Etat dans les
-trente jours à compter de la notification.
-1
+<sup>3</sup> Le service en charge du financement de la tâche peut demander à la HES-SO Valais/Wallis un controlling intermédiaire des contrats de prestations.
 
-La procédure de recours est réglée par la loi sur la procédure et la juridiction administratives du 6 octobre 1976 (LPJA).
-2
+# 7 Planification intégrée pluriannuelle, budget, rapport de gestion et fonds de roulement
 
-5
+###### Art. 19 Plan financier - Compétence
 
-414.703
-6 Principes et structure de la gestion par convention
-d'objectifs, par mandats et contrats de prestations
-Art. 14
+<sup>1</sup> La HES-SO Valais/Wallis est responsable de l'élaboration d'une planification intégrée pluriannuelle portant en principe sur une période de quatre ans.
 
-Convention d'objectifs et mandat de prestations
+<sup>2</sup> La HES-SO Valais/Wallis transmet chaque année pour information au Conseil d'Etat par l'intermédiaire du département une planification intégrée pluriannuelle dans les délais définis par le département.
 
-Dans le cadre de l'élaboration de la convention d'objectifs quadriennale
-(ci-après: convention d'objectifs) conclue entre le comité gouvernemental
-de la HES-SO et le rectorat de la HES-SO, les propositions du département
-sont soumises au Conseil d'Etat conformément à l'article 5 de la Convention HES-SO du 26 mai 2011 et à l'article 24 de la loi sur la HES-SO
-Valais/Wallis du 16 novembre 2012.
-1
+<sup>3</sup> La première année de la planification intégrée pluriannuelle correspond au budget.
 
-Le service participe à la préparation et au suivi de la convention d'objectifs.
-2
+###### Art. 20 Contenu et structure du plan financier
 
-La convention d'objectifs est déclinée en mandats de prestations entre le
-rectorat de la HES-SO, les responsables de domaines de la HES-SO et les
-directions générales des hautes écoles conformément à l'article 5 de la
-Convention HES-SO du 26 mai 2011.
-3
+<sup>1</sup> La planification intégrée pluriannuelle donne une vue d'ensemble sur:
 
-Art. 15
+- a) les objectifs, les priorités et les critères de qualité et de performance à atteindre;
+- b) les charges et les revenus du compte de fonctionnement nécessaires à la réalisation des objectifs, priorités et critères fixés;
+- c) l'estimation des ressources humaines, des besoins financiers et des possibilités de financement;
+- d) l'inventaire des investissements et des participations aux investissements ordonnés selon leur priorité;
+- e) l'évolution de la fortune et de l'endettement.
 
-Principes de la gestion par contrats de prestations
+###### Art. 21 Budget, compétence
 
-Pour l'exécution des tâches supplémentaires attribuées par le Conseil
-d'Etat, des contrats de prestations sont conclus entre le département en
-charge du financement de la tâche et la HES-SO Valais/Wallis. Ces tâches
-supplémentaires font l'objet d'un financement additionnel.
-1
+<sup>1</sup> La HES-SO Valais/Wallis est responsable de l'élaboration de son budget.
 
-Les versements opérés par le canton à ce titre font l'objet d'un rapport du
-service au rectorat de la HES-SO, conformément à l'article 53 alinéa 3
-lettre c de la Convention HES-SO. Ils sont annoncés au budget et sont
-mentionnés spécifiquement dans le mandat de prestations politique du service en charge du financement de la tâche et dans les comptes de la HESSO Valais/Wallis.
-2
+<sup>2</sup> La HES-SO Valais/Wallis soumet chaque année pour information au département un budget détaillé accompagné d'une synthèse, conformément à l'article 22 de la présente ordonnance, dans les délais définis par le département.
 
-Demeurent réservés les éléments définis dans la convention d'objectifs
-conclue entre le Conseil d'Etat et la HES-SO.
-3
+<sup>3</sup> Le département approuve le budget de la HES-SO Valais/Wallis sous réserve de la décision du Grand Conseil relative au budget. L'approbation devient définitive lorsque le budget est approuvé par le Grand Conseil.
 
-6
+<sup>4</sup> Le département communique au Conseil d'Etat la synthèse du budget de la HES-SO Valais/Wallis pour information, conformément aux articles 25 et 26 de la loi sur la HES-SO Valais/Wallis.
 
-414.703
-Art. 16
+###### Art. 22 Contenu et structure du budget
 
-Contrats de prestations
+<sup>1</sup> Le budget est élaboré dans le respect des principes définis à l'article 2 de la présente ordonnance et sur la base de la planification intégrée pluriannuelle.
 
-L'Etat du Valais et la HES-SO Valais/Wallis peuvent conclure des contrats
-de prestations notamment dans le cadre:
-1
+<sup>2</sup> Il est décliné par domaine, selon la répartition en vigueur au niveau de la HES-SO. Les différentes missions, telles que définies à l'article 2 de la loi sur la HES-SO Valais/Wallis, sont présentées individuellement pour chaque domaine.
 
-a)
+###### Art. 23 Comptes, compétence
 
-b)
+<sup>1</sup> La HES-SO Valais/Wallis est responsable de son bouclement comptable et de l'établissement consolidé de ses comptes et de ses annexes.
 
-c)
+<sup>2</sup> L'annexe mentionne notamment les éléments suivants:
 
-du financement complémentaire de la HES-SO Valais/Wallis dans le
-cas où les produits tels que définis à l'article 53 alinéas 1 et 2 de la
-convention intercantonale sur la HES-SO ne couvrent pas les charges
-en raison des conditions locales particulières définies par le département;
-du financement supplémentaire des domaines HES-SO pour les activités de recherche et d'autres missions relevant de la stratégie canto nale;
-du financement des filières de formations non HES confiées à la
-HES-SO Valais/Wallis.
+- a) les cautionnements et autres garanties, de même que les gages constitués en faveur de tiers;
+- b) les règles régissant la présentation des comptes et les justifications des divergences à celles-ci;
+- c) les principes relatifs à la présentation des comptes, y compris les principes essentiels de l'établissement du bilan et de son évaluation (en particulier les méthodes et les taux d'amortissement);
+- d) l'état du capital propre;
+- e) le tableau des provisions;
+- f) le tableau des participations et des garanties;
+- g) le tableau des immobilisations;
+- h) des indications supplémentaires permettant d'apprécier l'état de la fortune, des finances et des revenus et les risques financiers (contrats de leasing, liste des crédits d'engagement, etc.).
 
-Le département, par le service en charge du financement de la tâche, est
-compétent pour l'élaboration, le suivi et le controlling des contrats de prestations.
-2
+<sup>3</sup> La HES-SO Valais/Wallis soumet chaque année au département ses comptes détaillés accompagnés d'une synthèse, conformément à l'article 24 de la présente ordonnance, dans les délais définis par le département.
 
-Un contrat de prestations peut porter sur plusieurs années, sous réserve
-des décisions du Grand Conseil relatives au budget. Dans ce cas, seul le
-Conseil d'Etat est compétent pour la conclusion du contrat de prestations.
-3
+<sup>4</sup> Le département communique au Conseil d'Etat la synthèse des comptes de la HES-SO Valais/Wallis pour information.
 
-Si nécessaire, plusieurs contrats de prestations d'un même domaine d'activité peuvent s'inscrire dans une convention cadre qui définit le cadre général des relations entre l'Etat du Valais et la HES-SO Valais/Wallis pour ce
-domaine d'activité.
-4
+###### Art. 24 Contenu et structure des comptes
 
-Art. 17
+<sup>1</sup> Les comptes sont établis dans le respect des principes définis à l'article 2 de la présente ordonnance.
 
-Structure et contenu des contrats de prestations
+<sup>2</sup> Ils sont déclinés par domaine, selon la répartition en vigueur au niveau de la HES-SO. Les différentes missions, telles que définies à l'article 2 de la loi sur la HES-SO Valais/Wallis, sont présentées individuellement pour chaque domaine
 
-Le contenu des contrats de prestations conclus entre l'Etat du Valais et la
-HES-SO Valais/Wallis est conforme aux dispositions de la loi sur les subventions du13 novembre 1995 ainsi qu'aux directives du Conseil d'Etat relatives à la conclusion de mandats de prestations entre le canton et les institutions du 16 mai 2012.
-1
+###### Art. 25 Rapport de gestion, compétence et contenu
 
-Dans le cas d'une résiliation d'un contrat de prestations concernant une
-activité de formation, les étudiants qui ont débuté leur cursus avant le
-terme du contrat doivent être en mesure de terminer leur formation.
-2
+<sup>1</sup> La HES-SO Valais/Wallis est responsable du rapport de gestion.
 
-7
+<sup>2</sup> La HES-SO Valais/Wallis soumet chaque année au département un rapport de gestion dans les délais définis par le département. Le département communique le rapport de gestion pour information au Conseil d'Etat.
 
-414.703
-Art. 18
+<sup>3</sup> Le contenu du rapport de gestion est défini à l'article 26 alinéa 5 lettre c de la loi sur la HES-SO Valais/Wallis.
 
-Controlling des contrats de prestations
+###### Art. 26 Liquidités
 
-Le controlling des contrats de prestations est effectué annuellement par le
-département par l'intermédiaire du service en charge du financement de la
-tâche.
-1
+<sup>1</sup> Le service verse à la HES-SO Valais/Wallis les forfaits étudiants HES-SO.
 
-Le rapport de controlling annuel fait le point sur l'état de réalisation des
-objectifs, priorités et indicateurs fixés.
-2
+<sup>2</sup> Les forfaits par étudiant sont déterminés par la HES-SO.
 
-Le service en charge du financement de la tâche peut demander à la
-HES-SO Valais/Wallis un controlling intermédiaire des contrats de prestations.
-3
+<sup>3</sup> Les financements qui ne sont pas liés aux forfaits HES-SO ou aux contrats de prestations, sont perçus directement par la HES-SO Valais/Wallis.
 
-7 Planification intégrée pluriannuelle, budget, rapport de
-gestion et fonds de roulement
-Art. 19
+<sup>4</sup> Les versements ou demandes d'acomptes adressés par la HES-SO au service déclenchent le versement à la HES-SO Valais/Wallis d'un acompte sur les forfaits. Le montant de l'acompte versé à la HES-SO Valais/Wallis est déterminé de telle sorte qu'il représente la même proportion par rapport au montant total annuel que le montant versé ou demandé par la HES-SO.
 
-Plan financier - Compétence
+<sup>5</sup> Le versement de l'acompte sur les forfaits est effectué par le service dans un délai de 30 jours à compter de la réception du versement de la HES-SO.
 
-La HES-SO Valais/Wallis est responsable de l'élaboration d'une planification intégrée pluriannuelle portant en principe sur une période de quatre
-ans.
-1
+<sup>6</sup> Les modalités de versement liées aux tâches supplémentaires sont traitées séparément dans chaque contrat de prestations.
 
-La HES-SO Valais/Wallis transmet chaque année pour information au
-Conseil d'Etat par l'intermédiaire du département une planification intégrée
-pluriannuelle dans les délais définis par le département.
-2
+<sup>7</sup> Tous les comptes de liquidités sont soumis à la signature collective à deux.
 
-La première année de la planification intégrée pluriannuelle correspond au
-budget.
-3
+###### Art. 27 Fonds de roulement
 
-Art. 20
-1
+<sup>1</sup> La HES-SO Valais/Wallis suit avec diligence l'évolution du fonds de roulement et établit régulièrement un budget de trésorerie qu'elle tient à la disposition du département.
 
-La planification intégrée pluriannuelle donne une vue d'ensemble sur:
+<sup>2</sup> La HES-SO Valais/Wallis informe régulièrement le département, au minimum deux fois par année, sur l'évolution du fonds de roulement.
 
-a)
-b)
-c)
-d)
-e)
+# 8 Compétences financières
 
-8
+###### Art. 28 Compétences financières
 
-Contenu et structure du plan financier
+<sup>1</sup> Le Conseil d'Etat approuve les compétences financières des organes de la HES-SO Valais/Wallis définies par la direction générale de la HES-SO Valais/Wallis.
 
-les objectifs, les priorités et les critères de qualité et de performance
-à atteindre;
-les charges et les revenus du compte de fonctionnement nécessaires
-à la réalisation des objectifs, priorités et critères fixés;
-l'estimation des ressources humaines, des besoins financiers et des
-possibilités de financement;
-l'inventaire des investissements et des participations aux investissements ordonnés selon leur priorité;
-l'évolution de la fortune et de l'endettement.
+<sup>2</sup> La délégation est formalisée par la direction générale de la HES-SO Valais/Wallis au moyen de directives qui définissent les compétences financières pour chaque niveau hiérarchique et qui précisent notamment les principes généraux de l'équilibre financier, de l'emploi économique et judicieux des fonds ainsi que de l'urgence. Ces directives sont soumises au Conseil d'Etat pour approbation.
 
-414.703
-Art. 21
-1
+<sup>3</sup> Demeurent réservés les investissements relatifs à de nouvelles constructions ou à des transformations. Les investissements annuels ne font pas l'objet de cette réserve.
 
-Budget, compétence
+<sup>4</sup> En cas de création d'une personne morale ou de participation à celle-ci, la HES-SO Valais/Wallis doit obtenir l'approbation du Conseil d'Etat. La participation au sens de la présente ordonnance désigne toute participation financière ou non financière de la HES-SO Valais/Wallis à une personne morale de droit privé ou de droit public. Est également considérée comme une participation, la participation de la HES-SO Valais/Wallis à la haute direction d'une personne morale, sans engagement financier.
 
-La HES-SO Valais/Wallis est responsable de l'élaboration de son budget.
+<sup>5</sup> Tout engagement hors-bilan est soumis à l'approbation de l'Etat du Valais.
 
-La HES-SO Valais/Wallis soumet chaque année pour information au département un budget détaillé accompagné d'une synthèse, conformément à
-l'article 22 de la présente ordonnance, dans les délais définis par le département.
-2
+<sup>6</sup> La HES-SO Valais/Wallis applique la législation sur les marchés publics.
 
-Le département approuve le budget de la HES-SO Valais/Wallis sous réserve de la décision du Grand Conseil relative au budget. L'approbation devient définitive lorsque le budget est approuvé par le Grand Conseil.
-3
+# 9 Surveillance et contrôle de la gestion financière
 
-Le département communique au Conseil d'Etat la synthèse du budget de
-la HES-SO Valais/Wallis pour information, conformément aux articles 25 et
-26 de la loi sur la HES-SO Valais/Wallis.
-4
+###### Art. 29 Surveillance et contrôle de la gestion financière
 
-Art. 22
+<sup>1</sup> La HES-SO Valais/Wallis est placée sous la haute surveillance du Conseil d'Etat, qui l'exerce par l'intermédiaire du département.
 
-Contenu et structure du budget
+<sup>2</sup> Le département confie au service les tâches de surveillance de la HES-SO Valais/Wallis.
 
-Le budget est élaboré dans le respect des principes définis à l'article 2 de
-la présente ordonnance et sur la base de la planification intégrée pluriannuelle.
-1
+<sup>3</sup> L'autorité de surveillance s'assure de l'exécution des dispositions relatives à la gestion financière de la HES-SO Valais/Wallis de manière conforme aux bases légales cantonales, ainsi qu'aux conventions d'objectifs avec la HES-SO et aux contrats de prestations conclus entre l'Etat du Valais et la HES-SO Valais/Wallis.
 
-Il est décliné par domaine, selon la répartition en vigueur au niveau de la
-HES-SO. Les différentes missions, telles que définies à l'article 2 de la loi
-sur la HES-SO Valais/Wallis, sont présentées individuellement pour chaque
-domaine.
-2
+<sup>4</sup> L'intervention de l'autorité de surveillance ne libère pas de leur responsabilité les organes de la HES-SO Valais/Wallis.
 
-Art. 23
+###### Art. 30 Relations de service
 
-Comptes, compétence
+<sup>1</sup> Dans l'exécution de son mandat, l'autorité de surveillance rapporte au chef du département, à l'intention du Conseil d'Etat, sur le résultat de ses travaux.
 
-La HES-SO Valais/Wallis est responsable de son bouclement comptable
-et de l'établissement consolidé de ses comptes et de ses annexes.
-1
+<sup>2</sup> Elle est soumise au secret de fonction.
 
-2
+###### Art. 31 Documentation et renseignements
 
-L'annexe mentionne notamment les éléments suivants:
+<sup>1</sup> La direction générale communique à l'autorité de surveillance toutes les dispositions d'application relatives à la gestion financière, notamment les règlements, directives ainsi que les décisions ayant un impact sur la gestion financière.
 
-a)
-b)
-c)
+<sup>2</sup> La direction générale ainsi que les entités soumises à son contrôle sont tenues de lui apporter l'aide nécessaire à l'exécution de sa mission. A cet effet, elles sont expressément déliées du secret de fonction.
 
-d)
-e)
-f)
+<sup>3</sup> L'autorité de surveillance peut faire appel à des experts lorsqu'un mandat de contrôle nécessite des connaissances particulières, notamment les services cantonaux en charge des finances.
 
-les cautionnements et autres garanties, de même que les gages
-constitués en faveur de tiers;
-les règles régissant la présentation des comptes et les justifications
-des divergences à celles-ci;
-les principes relatifs à la présentation des comptes, y compris les
-principes essentiels de l'établissement du bilan et de son évaluation
-(en particulier les méthodes et les taux d'amortissement);
-l'état du capital propre;
-le tableau des provisions;
-le tableau des participations et des garanties;
-9
+<sup>4</sup> La direction générale communique systématiquement à l'autorité de surveillance les rapports émis par l'organe de révision ainsi que les éventuels rapports d'audit interne.
 
-414.703
-g)
-h)
+# 10 Mise à disposition des infrastructures
 
-le tableau des immobilisations;
-des indications supplémentaires permettant d'apprécier l'état de la
-fortune, des finances et des revenus et les risques financiers
-(contrats de leasing, liste des crédits d'engagement, etc.).
+###### Art. 32 Mise à disposition des terrains et des bâtiments
 
-La HES-SO Valais/Wallis soumet chaque année au département ses
-comptes détaillés accompagnés d'une synthèse, conformément à l'article
-24 de la présente ordonnance, dans les délais définis par le département.
-3
+<sup>1</sup> Les terrains et les constructions nécessaires à l'activité de la HES-SO Valais/Wallis mis à disposition restent propriété du canton et font l'objet d'une rétribution financière.
 
-Le département communique au Conseil d'Etat la synthèse des comptes
-de la HES-SO Valais/Wallis pour information.
-4
+###### Art. 33 Transfert de propriété des équipements
 
-Art. 24
+<sup>1</sup> Le canton transfère à la HES-SO Valais/Wallis les équipements disponibles à la valeur comptable le jour de leur transfert.
 
-Contenu et structure des comptes
+<sup>2</sup> L'acquisition de nouveaux équipements est à la charge de la HES-SO Valais/Wallis dès l'entrée en vigueur de la présente ordonnance.
 
-Les comptes sont établis dans le respect des principes définis à l'article 2
-de la présente ordonnance.
-1
+###### Art. 34 Obligations de la HES-SO Valais/Wallis
 
-Ils sont déclinés par domaine, selon la répartition en vigueur au niveau de
-la HES-SO. Les différentes missions, telles que définies à l'article 2 de la loi
-sur la HES-SO Valais/Wallis, sont présentées individuellement pour chaque
-domaine
-2
+<sup>1</sup> La HES-SO Valais/Wallis gère, entretient, transforme et rénove les infrastructures mises à disposition par le canton. Dans ce cadre, elle supporte intégralement et exclusivement toutes les charges et les obligations incombant au propriétaire.
 
-Art. 25
-1
+<sup>2</sup> En principe, les projets d'études ainsi que les réalisations supérieures à 100'000 francs relatifs aux infrastructures immobilières concernant l'évaluation, la transformation, la rénovation et l'adaptation des infrastructures sont soumis préalablement au service en charge de l'entretien des bâtiments de l'Etat, puis au service en charge de la formation tertiaire pour approbation. Les modalités sont définies dans une convention ad hoc signée entre la HES-SO Valais/Wallis, le service en charge de l'entretien des bâtiments de l'Etat et le service en charge de la formation tertiaire.
 
-Rapport de gestion, compétence et contenu
+<sup>3</sup> La HES-SO Valais/Wallis contracte les assurances nécessaires notamment dans le cadre de la responsabilité civile.
 
-La HES-SO Valais/Wallis est responsable du rapport de gestion.
+<sup>4</sup> La HES-SO Valais/Wallis tient à la disposition du service en charge de l'entretien des bâtiments de l'Etat ainsi que du service en charge de la formation tertiaire l'inventaire des infrastructures mises à sa disposition.
 
-La HES-SO Valais/Wallis soumet chaque année au département un rapport de gestion dans les délais définis par le département. Le département
-communique le rapport de gestion pour information au Conseil d'Etat.
-2
+<sup>5</sup> La HES-SO Valais/Wallis tient à la disposition du service en charge de l'entretien des bâtiments de l'Etat ainsi que du service en charge de la formation tertiaire les documents relatifs à l'ensemble des travaux.
 
-Le contenu du rapport de gestion est défini à l'article 26 alinéa 5 lettre c
-de la loi sur la HES-SO Valais/Wallis.
-3
+###### Art. 35 Financement
 
-Art. 26
+<sup>1</sup> La HES-SO Valais/Wallis agit comme maître d'oeuvre pour tous les travaux entrepris sur les infrastructures mises à disposition. Elle finance l'intégralité des frais d'entretien, de transformation et de rénovation des infrastructures mises à disposition par le canton.
 
-Liquidités
+<sup>2</sup> Les charges relatives aux infrastructures, équipements lourds y compris, (entretien, loyers, amortissements, intérêts bancaires), sous déduction des recettes liées aux loyers, des contributions des communes sièges et de la HES-SO, respectivement de la Confédération font l'objet d'une subvention versée par le service. Les dépenses liées aux infrastructures et la subvention cantonale y relative font l'objet d'un accord préalable entre le service et la HES-SO Valais/Wallis.
 
-1
+# 11 Dispositions transitoires et finales
 
-Le service verse à la HES-SO Valais/Wallis les forfaits étudiants HES-SO.
+###### Art. 36 Liquidation du fond mandat
 
-2
+<sup>1</sup> Lors de la clôture des comptes de l'exercice 2014, le fonds spécial de financement "mandats" de la HES-SO Valais/Wallis sera scindé de la manière suivante:
 
-Les forfaits par étudiant sont déterminés par la HES-SO.
+- a) un montant de 3.5 millions de francs issu du fonds spécial de financement "mandats", tel que décidé par le Conseil d'Etat, figurera au bilan de clôture du service;
+- b) le solde sera affecté au bilan de clôture de la HES-SO Valais/Wallis dans le fonds spécial de financement "mandats".
 
-Les financements qui ne sont pas liés aux forfaits HES-SO ou aux
-contrats de prestations, sont perçus directement par la HES-SO
-Valais/Wallis.
-3
+<sup>2</sup> Lors de la clôture des comptes de l'exercice 2014, les obligations relatives au fonds spécial de financement "mandats" seront transférées à la HES-SO Valais/Wallis.
 
-10
+<sup>3</sup> Au bilan d'ouverture de l'exercice 2015, le montant inscrit dans le fonds spécial de financement "mandats" sera intégralement transféré sur le fonds de réserve tel que défini à l'article 7 alinéa 3 de la loi sur la HES-SO Valais/Wallis.
 
-414.703
-Les versements ou demandes d'acomptes adressés par la HES-SO au
-service déclenchent le versement à la HES-SO Valais/Wallis d'un acompte
-sur les forfaits. Le montant de l'acompte versé à la HES-SO Valais/Wallis
-est déterminé de telle sorte qu'il représente la même proportion par rapport
-au montant total annuel que le montant versé ou demandé par la HES-SO.
-4
+<sup>4</sup> La part des montants inscrits dans le fonds spécial de financement "mandats" dépassant au 31 décembre 2014 la limite de 4.7 millions de francs fixée par la décision du Conseil d'Etat du 26 janvier 2011, peut, et pour quatre ans, être prélevée par le département qui les affecte exclusivement à des missions de la HES-SO Valais-Wallis.
 
-Le versement de l'acompte sur les forfaits est effectué par le service dans
-un délai de 30 jours à compter de la réception du versement de la HES-SO.
-5
+<sup>5</sup> Lors de la clôture des comptes de l'exercice 2014, si le résultat net 2014 de la HEVs2 présente un excédent de recettes qui dépasse 1'782'000 francs (excédent de recettes de la HEVs2 budgétisé par le service), la part excédentaire est transférée au Fonds spécial de financement "mandats". Si le résultat net de la HEVs2 est inférieur à un excédent de recettes de 1'782'000 francs, la différence est prélevée sur le Fonds spécial de financement "mandats".
 
-Les modalités de versement liées aux tâches supplémentaires sont traitées séparément dans chaque contrat de prestations.
-6
+###### Art. 37 Bilan de reprise
 
-Tous les comptes de liquidités sont soumis à la signature collective à
-deux.
-7
+<sup>1</sup> La HES-SO Valais/Wallis reprend les actifs et passifs figurant au bilan du 31 décembre 2014 sur la base d'un inventaire détaillé et signé pour chaque poste, à l'exception des terrains et des bâtiments.
 
-Art. 27
+<sup>2</sup> Les stocks sont repris au maximum à leur prix d'acquisition. Si les prix d'acquisition sont supérieurs à la valeur vénale du bien, les diminutions de valeur économiquement nécessaires doivent être apportées avant la reprise par la HES-SO Valais/Wallis.
 
-Fonds de roulement
+<sup>3</sup> Le solde de la position "c/c Etat du Valais" ressortant du bilan de reprise de la HES-SO Valais/Wallis au 1<sup>er</sup> janvier 2015 devra être remboursé par la HES-SO Valais/Wallis sur une durée maximale de trois années.
 
-La HES-SO Valais/Wallis suit avec diligence l'évolution du fonds de roulement et établit régulièrement un budget de trésorerie qu'elle tient à la disposition du département.
-1
+###### Art. 38 Mise en oeuvre
 
-La HES-SO Valais/Wallis informe régulièrement le département, au minimum deux fois par année, sur l'évolution du fonds de roulement.
-2
+<sup>1</sup> Le département, par le service est chargé de l'application de la présente ordonnance. Il émet les directives utiles à ce sujet.
 
-8 Compétences financières
-Art. 28
+###### Art. 39 Abrogation
 
-Compétences financières
+<sup>1</sup> La présente ordonnance abroge les dispositions cantonales qui lui sont contraires.
 
-Le Conseil d'Etat approuve les compétences financières des organes de
-la HES-SO Valais/Wallis définies par la direction générale de la HES-SO
-Valais/Wallis.
-1
+###### Art. 40 Entrée en vigueur
 
-La délégation est formalisée par la direction générale de la HES-SO Valais/Wallis au moyen de directives qui définissent les compétences financières pour chaque niveau hiérarchique et qui précisent notamment les
-principes généraux de l'équilibre financier, de l'emploi économique et judicieux des fonds ainsi que de l'urgence. Ces directives sont soumises au
-Conseil d'Etat pour approbation.
-2
+<sup>1</sup> La présente ordonnance sera publiée au Bulletin officiel pour entrer en vigueur simultanément à la loi sur la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis du 16 novembre 2012.
 
-Demeurent réservés les investissements relatifs à de nouvelles constructions ou à des transformations. Les investissements annuels ne font pas
-l'objet de cette réserve.
-3
+RCV BO/Abl. 52/2014
 
-11
+# Tableau des modifications par date de décision
 
-414.703
-En cas de création d'une personne morale ou de participation à celle-ci, la
-HES-SO Valais/Wallis doit obtenir l'approbation du Conseil d'Etat. La participation au sens de la présente ordonnance désigne toute participation financière ou non financière de la HES-SO Valais/Wallis à une personne morale de droit privé ou de droit public. Est également considérée comme une
-participation, la participation de la HES-SO Valais/Wallis à la haute direction
-d'une personne morale, sans engagement financier.
-4
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 16.12.2014 | 01.01.2015 | Acte législatif | première version | BO/Abl. 52/2014 |
+| 28.02.2018 | 31.12.2017 | Art. 10 al. 1 | modifié | BO/Abl. 10/2018 |
 
-5
+# Tableau des modifications par disposition
 
-Tout engagement hors-bilan est soumis à l'approbation de l'Etat du Valais.
-
-6
-
-La HES-SO Valais/Wallis applique la législation sur les marchés publics.
-
-9 Surveillance et contrôle de la gestion financière
-Art. 29
-
-Surveillance et contrôle de la gestion financière
-
-La HES-SO Valais/Wallis est placée sous la haute surveillance du Conseil
-d'Etat, qui l'exerce par l'intermédiaire du département.
-1
-
-Le département confie au service les tâches de surveillance de la HESSO Valais/Wallis.
-2
-
-L'autorité de surveillance s'assure de l'exécution des dispositions relatives
-à la gestion financière de la HES-SO Valais/Wallis de manière conforme
-aux bases légales cantonales, ainsi qu'aux conventions d'objectifs avec la
-HES-SO et aux contrats de prestations conclus entre l'Etat du Valais et la
-HES-SO Valais/Wallis.
-3
-
-L'intervention de l'autorité de surveillance ne libère pas de leur responsabilité les organes de la HES-SO Valais/Wallis.
-4
-
-Art. 30
-
-Relations de service
-
-Dans l'exécution de son mandat, l'autorité de surveillance rapporte au
-chef du département, à l'intention du Conseil d'Etat, sur le résultat de ses
-travaux.
-1
-
-2
-
-12
-
-Elle est soumise au secret de fonction.
-
-414.703
-Art. 31
-
-Documentation et renseignements
-
-La direction générale communique à l'autorité de surveillance toutes les
-dispositions d'application relatives à la gestion financière, notamment les
-règlements, directives ainsi que les décisions ayant un impact sur la gestion financière.
-1
-
-La direction générale ainsi que les entités soumises à son contrôle sont
-tenues de lui apporter l'aide nécessaire à l'exécution de sa mission. A cet
-effet, elles sont expressément déliées du secret de fonction.
-2
-
-L'autorité de surveillance peut faire appel à des experts lorsqu'un mandat
-de contrôle nécessite des connaissances particulières, notamment les services cantonaux en charge des finances.
-3
-
-La direction générale communique systématiquement à l'autorité de surveillance les rapports émis par l'organe de révision ainsi que les éventuels
-rapports d'audit interne.
-4
-
-10 Mise à disposition des infrastructures
-Art. 32
-
-Mise à disposition des terrains et des bâtiments
-
-Les terrains et les constructions nécessaires à l'activité de la HES-SO Valais/Wallis mis à disposition restent propriété du canton et font l'objet d'une
-rétribution financière.
-1
-
-Art. 33
-
-Transfert de propriété des équipements
-
-Le canton transfère à la HES-SO Valais/Wallis les équipements disponibles à la valeur comptable le jour de leur transfert.
-1
-
-L'acquisition de nouveaux équipements est à la charge de la HES-SO Valais/Wallis dès l'entrée en vigueur de la présente ordonnance.
-2
-
-Art. 34
-
-Obligations de la HES-SO Valais/Wallis
-
-La HES-SO Valais/Wallis gère, entretient, transforme et rénove les infrastructures mises à disposition par le canton. Dans ce cadre, elle supporte
-intégralement et exclusivement toutes les charges et les obligations incombant au propriétaire.
-1
-
-13
-
-414.703
-En principe, les projets d'études ainsi que les réalisations supérieures à
-100'000 francs relatifs aux infrastructures immobilières concernant l'évaluation, la transformation, la rénovation et l'adaptation des infrastructures sont
-soumis préalablement au service en charge de l'entretien des bâtiments de
-l'Etat, puis au service en charge de la formation tertiaire pour approbation.
-Les modalités sont définies dans une convention ad hoc signée entre la
-HES-SO Valais/Wallis, le service en charge de l'entretien des bâtiments de
-l'Etat et le service en charge de la formation tertiaire.
-2
-
-La HES-SO Valais/Wallis contracte les assurances nécessaires notamment dans le cadre de la responsabilité civile.
-3
-
-La HES-SO Valais/Wallis tient à la disposition du service en charge de
-l'entretien des bâtiments de l'Etat ainsi que du service en charge de la formation tertiaire l'inventaire des infrastructures mises à sa disposition.
-4
-
-La HES-SO Valais/Wallis tient à la disposition du service en charge de
-l'entretien des bâtiments de l'Etat ainsi que du service en charge de la formation tertiaire les documents relatifs à l'ensemble des travaux.
-5
-
-Art. 35
-
-Financement
-
-La HES-SO Valais/Wallis agit comme maître d'oeuvre pour tous les travaux entrepris sur les infrastructures mises à disposition. Elle finance l'intégralité des frais d'entretien, de transformation et de rénovation des infrastructures mises à disposition par le canton.
-1
-
-Les charges relatives aux infrastructures, équipements lourds y compris,
-(entretien, loyers, amortissements, intérêts bancaires), sous déduction des
-recettes liées aux loyers, des contributions des communes sièges et de la
-HES-SO, respectivement de la Confédération font l'objet d'une subvention
-versée par le service. Les dépenses liées aux infrastructures et la subvention cantonale y relative font l'objet d'un accord préalable entre le service et
-la HES-SO Valais/Wallis.
-2
-
-14
-
-414.703
-11 Dispositions transitoires et finales
-Art. 36
-
-Liquidation du fond mandat
-
-Lors de la clôture des comptes de l'exercice 2014, le fonds spécial de financement "mandats" de la HES-SO Valais/Wallis sera scindé de la manière suivante:
-1
-
-a)
-
-b)
-
-un montant de 3.5 millions de francs issu du fonds spécial de financement "mandats", tel que décidé par le Conseil d'Etat, figurera au bilan
-de clôture du service;
-le solde sera affecté au bilan de clôture de la HES-SO Valais/Wallis
-dans le fonds spécial de financement "mandats".
-
-Lors de la clôture des comptes de l'exercice 2014, les obligations relatives
-au fonds spécial de financement "mandats" seront transférées à la HESSO Valais/Wallis.
-2
-
-Au bilan d'ouverture de l'exercice 2015, le montant inscrit dans le fonds
-spécial de financement "mandats" sera intégralement transféré sur le fonds
-de réserve tel que défini à l'article 7 alinéa 3 de la loi sur la HES-SO
-Valais/Wallis.
-3
-
-La part des montants inscrits dans le fonds spécial de financement "mandats" dépassant au 31 décembre 2014 la limite de 4.7 millions de francs
-fixée par la décision du Conseil d'Etat du 26 janvier 2011, peut, et pour
-quatre ans, être prélevée par le département qui les affecte exclusivement
-à des missions de la HES-SO Valais-Wallis.
-4
-
-Lors de la clôture des comptes de l'exercice 2014, si le résultat net 2014
-de la HEVs2 présente un excédent de recettes qui dépasse 1'782'000
-francs (excédent de recettes de la HEVs2 budgétisé par le service), la part
-excédentaire est transférée au Fonds spécial de financement "mandats". Si
-le résultat net de la HEVs2 est inférieur à un excédent de recettes de
-1'782'000 francs, la différence est prélevée sur le Fonds spécial de financement "mandats".
-5
-
-Art. 37
-
-Bilan de reprise
-
-La HES-SO Valais/Wallis reprend les actifs et passifs figurant au bilan du
-31 décembre 2014 sur la base d'un inventaire détaillé et signé pour chaque
-poste, à l'exception des terrains et des bâtiments.
-1
-
-15
-
-414.703
-Les stocks sont repris au maximum à leur prix d'acquisition. Si les prix
-d'acquisition sont supérieurs à la valeur vénale du bien, les diminutions de
-valeur économiquement nécessaires doivent être apportées avant la reprise par la HES-SO Valais/Wallis.
-2
-
-Le solde de la position "c/c Etat du Valais" ressortant du bilan de reprise
-de la HES-SO Valais/Wallis au 1er janvier 2015 devra être remboursé par la
-HES-SO Valais/Wallis sur une durée maximale de trois années.
-3
-
-Art. 38
-
-Mise en oeuvre
-
-Le département, par le service est chargé de l'application de la présente
-ordonnance. Il émet les directives utiles à ce sujet.
-1
-
-Art. 39
-
-Abrogation
-
-La présente ordonnance abroge les dispositions cantonales qui lui sont
-contraires.
-1
-
-Art. 40
-
-Entrée en vigueur
-
-La présente ordonnance sera publiée au Bulletin officiel pour entrer en vigueur simultanément à la loi sur la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis du 16 novembre 2012.
-1
-
-16
-
-414.703
-
-Tableau des modifications par date de décision
-Décision
-16.12.2014
-
-Entrée en
-vigueur
-01.01.2015
-
-Elément
-
-Modification
-
-Source publication
-
-Acte législatif
-
-première
-version
-
-BO/Abl. 52/2014
-
-17
-
-414.703
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-16.12.2014
-
-18
-
-Entrée en
-vigueur
-01.01.2015
-
-Modification
-
-Source publication
-
-première
-version
-
-BO/Abl. 52/2014
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 16.12.2014 | 01.01.2015 | première version | BO/Abl. 52/2014 |
+| Art. 10 al. 1 | 28.02.2018 | 31.12.2017 | modifié | BO/Abl. 10/2018 |
