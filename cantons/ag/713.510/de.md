@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.510"
 title: "Dekret über die Beiträge an die Raumplanung"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.510/versions/2197/show_as_json"
+version: "2017-12-31"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.510/versions/3794/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1018"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>über die Beiträge an die Raumplanung
 
-Vom 15.11.1994 (Stand 01.01.2016)
+Vom 15.11.1994 (Stand 31.12.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -46,7 +46,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton gewährt einen Beitrag von 5 % an die Erarbeitung des Kommunalen Gesamtplans Verkehr. \*
 
-<sup>2</sup> Er gewährt einen Beitrag von 50 % an die allgemeine Nutzungsplanung, wenn diese aufgrund eines beabsichtigten oder durchgeführten Gemeindezusammenschlusses neu erstellt wird. \*
+<sup>2</sup> … \*
 
 <sup>3</sup> Beitragsberechtigt sind die eigentlichen Planungskosten und die Nebenkosten, mit Einschluss der Kosten notwendiger Spezialisten.
 
@@ -101,6 +101,7 @@ Bd. 14 S. 701
 | 08.12.2015 | 01.01.2016 | § 2 | Titel geändert | 2015/6-34 |
 | 08.12.2015 | 01.01.2016 | § 2 Abs. 1 | geändert | 2015/6-34 |
 | 08.12.2015 | 01.01.2016 | § 4 Abs. 2<sup>bis</sup> | eingefügt | 2015/6-34 |
+| 01.03.2016 | 31.12.2017 | § 2 Abs. 2 | aufgehoben | 2017/9-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -113,6 +114,7 @@ Bd. 14 S. 701
 | § 2 | 08.12.2015 | 01.01.2016 | Titel geändert | 2015/6-34 |
 | § 2 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | 2015/6-34 |
 | § 2 Abs. 2 | 17.03.2009 | 01.01.2010 | geändert | 2009 S. 276 |
+| § 2 Abs. 2 | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-04 |
 | § 2a | 08.11.2011 | 26.12.2011 | eingefügt | 2011/6-20 |
 | § 3 Abs. 1 | 08.11.2011 | 26.12.2011 | geändert | 2011/6-20 |
 | § 4 Abs. 2<sup>bis</sup> | 08.12.2015 | 01.01.2016 | eingefügt | 2015/6-34 |
