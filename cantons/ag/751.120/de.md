@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "751.120"
 title: "Dekret über den Bau, den Unterhalt und die Kostenverteilung bei Kantonsstrassen"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/751.120/versions/1365/show_as_json"
+version: "2017-12-31"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/751.120/versions/2486/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/336"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über den Bau, den Unterhalt und die Kostenverteilung bei Kantonsstras
 
 (Kantonsstrassendekret)
 
-Vom 20.10.1971 (Stand 01.01.2008)
+Vom 20.10.1971 (Stand 31.12.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -169,7 +169,10 @@ beschliesst:
 
 <sup>1</sup> Der bauliche Unterhalt der Kantonsstrassen umfasst sämtliche Arbeiten zu deren Instandhaltung und die Ausbesserung von Schäden (§ 41 des Baugesetzes[^16]).
 
-<sup>2</sup> Für die Aufteilung der dadurch entstehenden Kosten gelten die Grundsätze der §§ 15 und 17 dieses Dekretes sowie § 44 des Baugesetzes[^17], mit Ausnahme der Sonderfälle gemäss § 21 dieses Dekretes.
+<sup>2</sup> Die Kosten des baulichen Unterhalts der Kantonsstrassen werden zwischen dem Kanton und den Gemeinden gemäss den §§ 15 und 17 sowie gemäss § 99 des Baugesetzes aufgeteilt, mit folgenden Ausnahmen: \*
+
+- a) \* Kosten für die Ausbesserung von Schäden, das heisst, Werkreparaturen im Gesamtumfang von weniger als Fr. 50'000.– im Einzelfall, trägt der Kanton allein,
+- b) \* Kosten für die in § 21 geregelten Sonderfälle tragen der Kanton oder die Gemeinden jeweils allein.
 
 <sup>3</sup> Der Regierungsrat kann die Beiträge von den Gemeinden pauschal erheben.
 
@@ -186,7 +189,7 @@ beschliesst:
 - a) Signale und Markierungen für Personenüber- und -unterführungen, sowie Fussgänger- und Parkstreifen,
 - b) Signale und Markierungen der Einmündungen von Gemeindestrassen in Kantonsstrassen (z.B. Stop, Vortritt usw.).
 
-<sup>3</sup> Vorbehalten bleibt die Belastung des Verursachers nach den §§ 24 und 44 Abs. 2 des Baugesetzes[^18].
+<sup>3</sup> Vorbehalten bleibt die Belastung des Verursachers nach den §§ 24 und 44 Abs. 2 des Baugesetzes[^17].
 
 ## 5.3. Betrieb
 
@@ -200,7 +203,7 @@ beschliesst:
 - d) die Überwachung und Wartung der Beleuchtungs- und Lichtsignalanlagen,
 - e) die Stromlieferung für Beleuchtung, Signale- und Lichtsignalanlagen.
 
-<sup>2</sup> Staat und Gemeinden tragen die Kosten für den Winterdienst der Kantonsstrassen nach Massgabe ihrer Unterhaltspflicht gemäss den §§ 42–46 des Baugesetzes[^19].
+<sup>2</sup> Staat und Gemeinden tragen die Kosten für den Winterdienst der Kantonsstrassen nach Massgabe ihrer Unterhaltspflicht gemäss den §§ 42–46 des Baugesetzes[^18].
 
 <sup>3</sup> Der Staat beteiligt sich nach den Grundsätzen von § 17 des Dekretes an den Kosten der Tagbeleuchtung von Tunnels auf Innerortsstrecken.
 
@@ -238,6 +241,9 @@ Bd. 8 S. 260
 |---|---|---|---|---|
 | 20.10.1971 | 21.10.1971 | Erlass | Erstfassung | Bd. 8 S. 260 |
 | 26.06.2007 | 01.01.2008 | § 16 Abs. 2 | geändert | 2007 S. 344 |
+| 01.03.2016 | 31.12.2017 | § 20 Abs. 2 | geändert | 2017/9-03 |
+| 01.03.2016 | 31.12.2017 | § 20 Abs. 2, lit. a) | eingefügt | 2017/9-03 |
+| 01.03.2016 | 31.12.2017 | § 20 Abs. 2, lit. b) | eingefügt | 2017/9-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -245,6 +251,9 @@ Bd. 8 S. 260
 |---|---|---|---|---|
 | Erlass | 20.10.1971 | 21.10.1971 | Erstfassung | Bd. 8 S. 260 |
 | § 16 Abs. 2 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 344 |
+| § 20 Abs. 2 | 01.03.2016 | 31.12.2017 | geändert | 2017/9-03 |
+| § 20 Abs. 2, lit. a) | 01.03.2016 | 31.12.2017 | eingefügt | 2017/9-03 |
+| § 20 Abs. 2, lit. b) | 01.03.2016 | 31.12.2017 | eingefügt | 2017/9-03 |
 
 [^1]: Heute: Gesetz über den Bau, den Unterhalt und die Finanzierung der National- und Kantonsstrassen sowie über den Vollzug des Strassenverkehrsrechtes (Strassenbaugesetz) vom 17. März 1969, in Kraft seit 29. Juni 1969 (SAR 751.100).
 [^2]: AGS Bd. 8 S. 125; heute: Gesetz über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993, in Kraft seit 1. April 1994 (SAR 713.100).
@@ -262,6 +271,5 @@ Bd. 8 S. 260
 [^14]: Heute: Departement Bau, Verkehr und Umwelt
 [^15]: Heute: § 90 BauG
 [^16]: Heute: § 97 BauG
-[^17]: Heute: § 99 BauG
-[^18]: Heute: §§ 90 und 99 Abs. 2 BauG
-[^19]: Heute: §§ 98 und 99 BauG
+[^17]: Heute: §§ 90 und 99 Abs. 2 BauG
+[^18]: Heute: §§ 98 und 99 BauG
