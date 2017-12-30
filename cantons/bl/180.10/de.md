@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180.10"
 title: "Verordnung über die Rechnungslegung der Einwohnergemeinden"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/11318/de"
+version: "2017-12-31"
+source: "https://www.lexfind.ch/tolv/11320/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2952"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Rechnungslegung der Einwohnergemeinden
 (Gemeinderechnungsverordnung)
-Vom 14. Februar 2012 (Stand 1. Januar 2015)
+Vom 14. Februar 2012 (Stand 31. Dezember 2017)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 19841) sowie
 auf die §§ 100 Absatz 4 und 165 Absatz 2 Satz 2 des Gesetzes vom 28. Mai
@@ -114,10 +114,9 @@ das Verwaltungsvermögen.
 
 GS 37.0836
 
-3
-
 180.10
 
+3
 Die Passiven umfassen:
 a.
 das Fremdkapital,
@@ -144,15 +143,10 @@ Finanzvermögens sind jährlich neu zu bewerten.
 Neubewertungen erfolgen zum Verkehrswert am Bilanzierungsstichtag.
 4
 Neubewertungen von Wertschriften erfolgen zum Steuerwert.
-§ 9
-Neubewertungsreserve, Verrechnung und Entnahme
-1
-Der Saldo der Neubewertungen der Sachwerte des Finanzvermögens ist erfolgsneutral mit der Neubewertungsreserve des Finanzvermögens zu verrechnen, sofern solches vorhanden ist oder gebildet werden kann. *
-2
-Zum Ausgleich eines allfälligen Bilanzfehlbetrags sind erfolgswirksame Entnahmen aus der Neubewertungsreserve des Finanzvermögens vorzunehmen.
-3
-Bei der Veräusserung eines Sachwertes des Finanzvermögens ist eine auf
-diesem gebildete Neubewertungsreserve aufzulösen. *
+§ 9*
+
+…
+
 § 10
 Verwaltungsvermögen
 1
@@ -163,6 +157,14 @@ Bewertung des Verwaltungsvermögens
 Die erstmalige Bewertung von Sachwerten im Verwaltungsvermögen erfolgt
 in der Höhe der Anschaffungs- oder der Herstellungskosten. Sind keine Kosten
 entstanden, erfolgt sie in der Höhe des Verkehrswerts zum Zeitpunkt des Zugangs.
+2
+Sachwerte des Verwaltungsvermögens, die durch die Nutzung einem Wertverzehr unterliegen, sind während ihrer kategorisierten Nutzungsdauer gemäss
+Anhang I linear abzuschreiben (kurz: planmässige Abschreibung). Darlehen
+und Beteiligungen sind analog dem Finanzvermögen zu bewerten.
+3
+Ergibt sich für einen Sachwert eine kürzere Nutzungsdauer als seine kategorisierte, ist er zusätzlich zur planmässigen Abschreibung ausserplanmässig
+abzuschreiben. Die Abschreibungen erfolgen linear während der verbleibenden
+Nutzungsdauer.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -172,17 +174,9 @@ GS 37.0836
 
 180.10
 
-Sachwerte des Verwaltungsvermögens, die durch die Nutzung einem Wertverzehr unterliegen, sind während ihrer kategorisierten Nutzungsdauer gemäss
-Anhang I linear abzuschreiben (kurz: planmässige Abschreibung). Darlehen
-und Beteiligungen sind analog dem Finanzvermögen zu bewerten.
-3
-Ergibt sich für einen Sachwert eine kürzere Nutzungsdauer als seine kategorisierte, ist er zusätzlich zur planmässigen Abschreibung ausserplanmässig
-abzuschreiben. Die Abschreibungen erfolgen linear während der verbleibenden
-Nutzungsdauer.
-4
 Die Abschreibung beginnt im Jahr nach der Nutzungszuführung des Sachwertes. Dies gilt in der Regel auch für Anlagen, die gebraucht erworben oder aus
 dem Finanzvermögen übertragen werden.
-2
+4
 
 § 12
 Übertragung ins andere Vermögen
@@ -216,10 +210,16 @@ b.
 den Fonds mit gemeindebestimmter Zweckbindung,
 c.
 dem Bilanzüberschuss bzw. dem Bilanzfehlbetrag,
-d.
-den Neubewertungsreserven des Finanzvermögens,
+d. * …
 e.
 den Vorfinanzierungen.
+§ 15
+Rechnungsabgrenzung
+1
+Aufwände und Erträge sowie Investitionsausgaben und -einnahmen sind in
+der Erfolgs- bzw. in der Investitionsrechnung zum Zeitpunkt des Leistungsbezugs bzw. der Leistungserbringung zu erfassen.
+2
+Die Steuererträge sind in ihrer mutmasslichen Höhe zu erfassen (Steuerabgrenzungsprinzip).
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -228,14 +228,6 @@ GS 37.0836
 5
 
 180.10
-
-§ 15
-Rechnungsabgrenzung
-1
-Aufwände und Erträge sowie Investitionsausgaben und -einnahmen sind in
-der Erfolgs- bzw. in der Investitionsrechnung zum Zeitpunkt des Leistungsbezugs bzw. der Leistungserbringung zu erfassen.
-2
-Die Steuererträge sind in ihrer mutmasslichen Höhe zu erfassen (Steuerabgrenzungsprinzip).
 
 3 Erfolgsrechnung
 § 16
@@ -266,15 +258,6 @@ werden können (kurz: Investitionsausgaben und -einnahmen). Vorbehalten
 bleibt § 20.
 2
 Die Investitionsausgaben und -einnahmen sind am Ende des Rechnungsjahres zu aktivieren bzw. zu passivieren.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0836
-
-6
-
-180.10
-
 § 20
 Verbuchung in der Erfolgsrechnung
 1
@@ -291,7 +274,16 @@ c.
 von Gemeinden mit bis zu 10'000 Einwohnerinnen und Einwohnern
 bis
 CHF 75'000;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+6
+
+180.10
+
 d.
+
 von Gemeinden mit mehr als 10'000 Einwohnerinnen und Einwohnern bis
 CHF 100'000.
 
@@ -330,14 +322,6 @@ b.
 die Ersatzabgaben für nicht erstellte Fahrzeugabstellplätze.
 3
 Die Gemeinden können durch Reglement weitere Fonds vorsehen. Deren mittel- oder unmittelbare Finanzierung durch Steuern ist unzulässig.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0836
-
-180.10
-
-7
-
 § 23
 Privatrechtliche Zweckbindungen
 1
@@ -348,7 +332,14 @@ Vorfinanzierung
 1
 Vorfinanzierungen sind zweckgebundene Mittel für besonders bezeichnete Investitionsvorhaben, die noch nicht beschlossen oder noch nicht abgeschlossen
 sind.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+7
+
+180.10
+
 Sie werden in der Jahresrechnung bestimmt und sind nur zulässig, wenn diese einen Ertragsüberschuss aufweist.
 3
 Wird das Investitionsvorhaben beschlossen, ist die Vorfinanzierung während
@@ -356,6 +347,7 @@ der Nutzungsdauer der Anlage linear aufzulösen.
 4
 Wird das Investitionsvorhaben nicht innert der folgenden 5 Rechnungsjahre
 seit der letztmaligen Einlage in die Vorfinanzierung beschlossen, ist diese auf zulösen. Die Auflösung erfolgt zugunsten der Erfolgsrechnung.
+2
 
 6 Budget
 § 25
@@ -388,17 +380,9 @@ e.
 den Zusammenzug der Investitionsrechnung nach Funktionen,
 f.
 den Zusammenzug der Investitionsrechnung nach Arten,
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0836
-
-8
-
-180.10
-
 g.
-
 die funktional gegliederte Detailinvestitionsrechnung.
+1bis
 Es enthält zudem: *
 a.
 die Auflistung der Investitionen ins Verwaltungsvermögen,
@@ -410,9 +394,16 @@ Budgets des Vorjahres und der letzten Jahresrechnung zu ergänzen.
 3
 Dem Budget sind beizulegen:
 a. * …
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+180.10
+
+8
 b.
+
 die Auflistung der Finanzkennzahlen.
-1bis
 
 § 27
 Ergebnisübersicht
@@ -452,17 +443,7 @@ d.
 der beschlossene Ausgabenbetrag;
 e.
 der kumulierte, getätigte Ausgabenbetrag am Ende des letzten abgeschlossenen Rechnungsjahres;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0836
-
-9
-
-180.10
-
 f.
-
 der verbleibende Ausgabenbetrag am Ende des letzten abgeschlossenen
 Rechnungsjahres;
 g.
@@ -478,10 +459,20 @@ b.
 die Bezeichnung der Ausgabe;
 c.
 der beabsichtigte Ausgabenbetrag;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+9
+
+180.10
+
 d.
-der beabsichtigte Ausgabenbetrag im Budgetjahr;
 e.
+
+der beabsichtigte Ausgabenbetrag im Budgetjahr;
 der beabsichtigte, verbleibende Ausgabenbetrag am Ende des Budgetjahres.
+
 § 29a * Auflistung der Investitionen ins Finanzvermögen
 1
 Die Auflistung der Investitionen ins Finanzvermögen umfasst die beschlossenen und die beabsichtigten Investitionen.
@@ -514,6 +505,12 @@ der Bericht der Rechnungsprüfungskommission.
 3
 Fristgerecht eingereichte Budgets, zu denen die Direktion den Gemeinden bis
 zum 31. März keinen Bericht erstattet hat, haben passiert.
+§ 33
+Verspäteter Beschluss des Budgets (§ 158 Absatz 1 GemG)
+1
+Unterlässt es die Gemeindeversammlung oder der Einwohnerrat, das Budget
+bis zum 31. Dezember zu beschliessen, so sind die zuständigen Gemeindebehörden ermächtigt, die für ihre Verwaltungstätigkeit unerlässlichen Ausgaben
+vorzunehmen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -522,13 +519,6 @@ GS 37.0836
 10
 
 180.10
-
-§ 33
-Verspäteter Beschluss des Budgets (§ 158 Absatz 1 GemG)
-1
-Unterlässt es die Gemeindeversammlung oder der Einwohnerrat, das Budget
-bis zum 31. Dezember zu beschliessen, so sind die zuständigen Gemeindebehörden ermächtigt, die für ihre Verwaltungstätigkeit unerlässlichen Ausgaben
-vorzunehmen.
 
 7 Jahresrechnung
 § 34
@@ -582,17 +572,8 @@ i.
 die Auflistung der Finanzkennzahlen,
 k.
 die Auflistung der Gemeindebeteiligungen,
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0836
-
-180.10
-
-11
 l.
-
 die Auflistung der interkommunalen Zusammenarbeit.
-
 § 35
 Ergebnisübersicht
 1
@@ -600,9 +581,18 @@ Die Ergebnisübersicht weist für die Erfolgsrechnung
 a.
 auf der 1. Stufe das operative Ergebnis aus; dieses umfasst das Ergebnis
 aus der betrieblichen Tätigkeit sowie dasjenige aus der Finanzierung;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+11
+
+180.10
+
 b.
-auf der 2. Stufe das ausserordentliche Ergebnis aus;
 c.
+
+auf der 2. Stufe das ausserordentliche Ergebnis aus;
 auf der 3. Stufe das Gesamtergebnis sowie die Veränderung des Bilanzüberschusses bzw. des Bilanzfehlbetrags aus.
 2
 Sie weist für die Investionsrechnung die Investitionsausgaben und die Investionseinnahmen des Verwaltungsvermögens sowie die daraus resultierenden
@@ -642,6 +632,15 @@ b.
 die Bezeichnung des Objekts sowie bei Grundstücken die Parzellennummer und die Fläche,
 c.
 das Jahr der erstmaligen Abschreibung,
+d.
+die kategorisierte Nutzungsdauer,
+e.
+gegebenenfalls den Zeitpunkt des Endes der verkürzten Nutzungsdauer
+sowie den Grund derselben,
+f.
+die Höhe der getätigten Investitionsausgabe,
+g.
+die nach Abzug der Investitionseinnahmen verbleibende Höhe der Investitionsausgabe,
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -650,14 +649,12 @@ GS 37.0836
 
 180.10
 
-d.
-e.
+h.
+i.
+k.
+l.
+m.
 
-die kategorisierte Nutzungsdauer,
-gegebenenfalls den Zeitpunkt des Endes der verkürzten Nutzungsdauer
-sowie den Grund derselben,
-die Höhe der getätigten Investitionsausgabe,
-die nach Abzug der Investitionseinnahmen verbleibende Höhe der Investitionsausgabe,
 den Wert zu Beginn des laufenden Jahres,
 die Höhe der Investionsausgaben im laufenden Jahr,
 die Höhe der Investitionseinnahmen im laufenden Jahr,
@@ -666,13 +663,6 @@ gegebenenfalls die ausserplanmässigen Abschreibungen im laufenden
 Jahr,
 den Wert am Ende des laufenden Jahres.
 
-f.
-g.
-h.
-i.
-k.
-l.
-m.
 n.
 
 § 41
@@ -712,6 +702,11 @@ Die Auflistung der Rückstellungen ist nach Konten gegliedert und enthält für
 jede Rückstellung:
 a.
 den Zweck der Rückstellung,
+b.
+die Begründung zur Rückstellung sowie zu deren allfälligen Veränderung,
+c.
+den Buchwert zu Jahresbeginn und zu Jahresende sowie dessen Veränderung.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -719,12 +714,6 @@ GS 37.0836
 13
 
 180.10
-
-b.
-c.
-
-die Begründung zur Rückstellung sowie zu deren allfälligen Veränderung,
-den Buchwert zu Jahresbeginn und zu Jahresende sowie dessen Veränderung.
 
 § 44
 Auflistung der Eventualverpflichtungen und -guthaben
@@ -772,6 +761,11 @@ Die Auflistung der Investitionen ins Finanzvermögen umfasst die beschlossenen s
 2
 Sie enthält die sinngemässen Angaben gemäss § 46 Absatz 2 ohne dessen
 Buchstabe a.
+§ 47
+Auflistung der Finanzkennzahlen
+1
+Die Auflistung der Finanzkennzahlen umfasst die vom Statistischen Amt
+(kurz: Amt) berechneten Finanzkennzahlen sowie die kantonalen Richtwerte.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -781,11 +775,6 @@ GS 37.0836
 
 180.10
 
-§ 47
-Auflistung der Finanzkennzahlen
-1
-Die Auflistung der Finanzkennzahlen umfasst die vom Statistischen Amt
-(kurz: Amt) berechneten Finanzkennzahlen sowie die kantonalen Richtwerte.
 § 48
 Auflistung der Gemeindebeteiligungen
 1
@@ -840,6 +829,13 @@ b.
 mitwirkende Gemeinden;
 c.
 Anteil der Gemeinde an der Institution;
+d.
+Zahlungen des letzten abgeschlossenen Rechnungsjahres zwischen der
+Gemeinde und der Institution;
+e.
+Haftungsumfang der Gemeinde;
+f.
+Namen der Vertreterinnen und Vertreter der Gemeinde in der Institution.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -848,16 +844,6 @@ GS 37.0836
 15
 
 180.10
-
-d.
-
-Zahlungen des letzten abgeschlossenen Rechnungsjahres zwischen der
-Gemeinde und der Institution;
-Haftungsumfang der Gemeinde;
-Namen der Vertreterinnen und Vertreter der Gemeinde in der Institution.
-
-e.
-f.
 
 § 50
 Bemerkungen des Gemeinderats (§ 164 Absatz 2 GemG)
@@ -899,15 +885,6 @@ d.
 die Befugnis des Gemeinderates, die Beträge der einzelnen Konten innerhalb des Globalbudgets zu verschieben oder auf das neue Rechnungsjahr zu übertragen;
 e.
 die Vornahme von Wirksamkeitsprüfungen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0836
-
-16
-
-180.10
-
 § 53
 Zuständigkeiten
 1
@@ -918,7 +895,14 @@ b.
 den Entwurf der zugehörigen Leistungsaufträge und Globalbudgets,
 c.
 die Vornahme der Wirksamkeitsprüfungen.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+16
+
+180.10
+
 Die Gemeindeversammlung oder der Einwohnerrat ist zuständig für:
 a.
 die Genehmigung der Produkte, der Produktegruppen und der Leistungsaufträge;
@@ -926,6 +910,8 @@ b.
 die Beschlussfassung über die Globalbudgets.
 3
 Durch Reglement können alle oder einzelne gemeinderätlichen Aufgaben gemäss Absatz 1 auf die Gemeindeversammlung oder den Einwohnerrat übertragen werden.
+2
+
 § 54
 Budget und Jahresrechnung
 1
@@ -954,6 +940,14 @@ Rechtmässigkeit;
 b.
 finanzpolitische Würdigung des Budgets sowie des Aufgaben- und Finanzplanes hinsichtlich der Tragbarkeit und der Erreichung eines auf die
 Dauer ausgeglichenen Finanzhaushalts.
+4
+Die Prüfung der Jahresrechnung umfasst namentlich folgende Aufgaben:
+a.
+Kontrolle der Jahresrechnung und seiner Beilagen hinsichtlich der Einhaltung der Rechnungslegungsgrundsätze sowie der Rechtmässigkeit;
+b.
+Prüfung der Dokumente, die mit der Rechnungsführung zusammenhängen.
+5
+Die Direktion erstellt eine Wegleitung für die Rechnungsprüfungskommissionen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -962,15 +956,6 @@ GS 37.0836
 17
 
 180.10
-
-Die Prüfung der Jahresrechnung umfasst namentlich folgende Aufgaben:
-a.
-Kontrolle der Jahresrechnung und seiner Beilagen hinsichtlich der Einhaltung der Rechnungslegungsgrundsätze sowie der Rechtmässigkeit;
-b.
-Prüfung der Dokumente, die mit der Rechnungsführung zusammenhängen.
-5
-Die Direktion erstellt eine Wegleitung für die Rechnungsprüfungskommissionen.
-4
 
 § 56
 Berichterstattung, Anzeige (§ 99 Absatz 2 GemG)
@@ -997,28 +982,26 @@ abzuschreiben.
 3
 Der Regierungsrat kann im Einzelfall und auf Gesuch hin Abschreibungssätze
 auf dem bestehenden Verwaltungsvermögen bewilligen, die von dieser Verordnung abweichen. Das Gesuch ist spätestens bis 30. Juni 2014 dem Amt einzureichen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0836
-
-18
-
-180.10
-
+4
 In der Jahresrechnung 2014 sind die Bilanzbereinigungen aufgrund der Neubewertung der Sach- und Finanzanlagen des Finanzvermögens sowie der
 Rückstellungen mittels der Schlussbilanz 2013 nach den alten Bewertungsgrundsätzen und die Eröffnungsbilanz 2014 nach den neuen Bewertungsgrundsätzen im Anhang im Detail aufzuführen. Die Eröffnungsbilanz 2014 und
 die provisorischen Auflistungen gemäss den §§ 40, 41 und 43 pro 2014 sind
 dem Amt bis am 31. Oktober 2014 einzureichen. *
 5
 Die Nachführung der Jahresrechnungen 2012 und 2013 für die §§ 26 Absatz 2 und § 34 Absatz 3 ist fakultativ.
-4
-
 § 57a * Ausfinanzierung der BLPK
 1
 Für die Ausfinanzierung der Basellandschaftlichen Pensionskasse sind per
 1. Januar 2014 Rückstellungen gemäss § 57 Absatz 1 Buchstabe b zu bilden.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+180.10
+
+18
+
 Resultiert dabei ein negativer Neubewertungssaldo, so ist dieser einem separaten Bilanzfehlbetragskonto zuzuweisen.
 3
 Die Gemeindeversammlung oder der Einwohnerrat kann bei der Genehmigung der Jahresrechnung 2014 beschliessen, den separaten Bilanzfehlbetrag
@@ -1031,6 +1014,11 @@ den Genehmigungen der Jahresrechnungen einen höheren Abschreibungssatz
 beschliessen.
 5
 Aufwertungsgewinne gemäss § 8 Absatz 2, die nach dem 1. Januar 2014 eintreten, sind mit dem separaten Bilanzfehlbetrag zu verrechnen.
+2
+
+§ 57b * Auflösung der Neubewertungsreserve
+1
+Die Neubewertungsreserve gemäss altrechtlichem § 9 ist im Rechnungsjahr 2017 erfolgswirksam aufzulösen.
 § 58
 Spätere Anwendung des neuen Rechts
 1
@@ -1042,9 +1030,29 @@ Auf den Zeitpunkt der Anwendung hin gilt § 57 sinngemäss.
 Änderung der Finanzausgleichsverordnung
 1
 Die Finanzausgleichsverordnung vom 15. Dezember 2009 1) wird wie folgt geändert: ...2)
+§ 60
 
-1) GS 36.1288, SGS 185.11
-2) Mit GS 37.836
+Änderung der Verordnung über Sprachentwicklung und Kommunikation
+1
+Die Verordnung vom 9. November 20043) über den Förderunterricht in
+Sprachentwicklung und Kommunikation wird wie folgt geändert: ... 4)
+§ 61
+Aufhebung bisherigen Rechts
+1
+Die Verordnung vom 24. November 19985) über den Finanzhaushalt und das
+Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) wird aufgehoben.
+
+1)
+2)
+3)
+4)
+5)
+
+GS 36.1288, SGS 185.11
+Mit GS 37.836
+GS 35.267, SGS 640.81
+Mit GS 37.836
+GS 33.414, SGS 180.10
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1054,26 +1062,11 @@ GS 37.0836
 
 180.10
 
-§ 60
-
-Änderung der Verordnung über Sprachentwicklung und Kommunikation
-1
-Die Verordnung vom 9. November 20041) über den Förderunterricht in
-Sprachentwicklung und Kommunikation wird wie folgt geändert: ... 2)
-§ 61
-Aufhebung bisherigen Rechts
-1
-Die Verordnung vom 24. November 19983) über den Finanzhaushalt und das
-Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) wird aufgehoben.
 § 62
 Inkrafttreten
 1
 § 4 Absatz 7 von § 59 sowie § 60 treten rückwirkend auf den 1. Januar 2012
 in Kraft. Die übrigen Bestimmungen treten am 1. Januar 2014 in Kraft.
-
-1) GS 35.267, SGS 640.81
-2) Mit GS 37.836
-3) GS 33.414, SGS 180.10
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1304,6 +1297,36 @@ geändert
 
 GS 2014.049
 
+28.11.2017
+
+31.12.2017
+
+§9
+
+aufgehoben
+
+GS 2017.067
+
+28.11.2017
+
+31.12.2017
+
+§ 14 Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2017.067
+
+28.11.2017
+
+31.12.2017
+
+§ 57b
+
+eingefügt
+
+GS 2017.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -1333,6 +1356,16 @@ Erstfassung
 
 GS 37.0836
 
+§9
+
+28.11.2017
+
+31.12.2017
+
+aufgehoben
+
+GS 2017.067
+
 § 9 Abs. 1
 
 20.05.2014
@@ -1352,6 +1385,16 @@ GS 2014.046
 eingefügt
 
 GS 2014.046
+
+§ 14 Abs. 1, lit. d.
+
+28.11.2017
+
+31.12.2017
+
+aufgehoben
+
+GS 2017.067
 
 § 25 Abs. 1
 
@@ -1532,6 +1575,16 @@ GS 2014.046
 eingefügt
 
 GS 2014.046
+
+§ 57b
+
+28.11.2017
+
+31.12.2017
+
+eingefügt
+
+GS 2017.067
 
 * Änderungstabellen am Schluss des Erlasses
 
