@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.11"
 title: "Steuergesetz"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/110256/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/110265/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20589"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 661.11
 
 Steuergesetz (StG)
-vom 21.05.2000 (Stand 01.04.2017)
+vom 21.05.2000 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 103 Absatz 1 und Artikel 113 Absätze 1 und 2 der
@@ -2687,6 +2687,10 @@ Die Vereine können aus ausserordentlichen Einkünften Rücklagen für bevorsteh
 
 Die kollektiven Kapitalanlagen mit direktem Grundbesitz unterliegen der
 Gewinnsteuer für den Ertrag aus direktem Grundbesitz. *
+Art. 94a * Ideelle Zwecke
+1
+Gewinne von juristischen Personen mit ideellen Zwecken werden nicht besteuert, sofern sie höchstens 20'000 Franken betragen und ausschliesslich und
+unwiderruflich diesen Zwecken gewidmet sind.
 
 3.2.2 Steuerberechnung
 Art. 95
@@ -8183,7 +8187,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
+01.01.2018
 01.01.2016
 
 Element
@@ -8230,8 +8234,8 @@ Art. 50 Abs. 1
 Art. 66 Abs. 1
 Art. 90 Abs. 1
 Art. 90 Abs. 1, e
+Art. 94a
 Art. 100 Abs. 2
-Art. 124 Abs. 1
 
 Änderung
 geändert
@@ -8316,7 +8320,7 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
+eingefügt
 geändert
 
 16-012
@@ -8338,8 +8342,10 @@ Beschluss
 09.09.2015
 09.09.2015
 09.09.2015
+09.09.2015
 
 Inkrafttreten
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -8368,6 +8374,7 @@ Inkrafttreten
 01.04.2017
 
 Element
+Art. 124 Abs. 1
 Art. 164 Abs. 2
 Art. 164 Abs. 3
 Art. 164 Abs. 4
@@ -8388,12 +8395,14 @@ Art. T6-1
 Änderung
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 geändert
 
 BAG-Fundstelle
+16-012
 16-012
 16-012
 16-012
@@ -9078,6 +9087,7 @@ Art. 90 Abs. 1, e
 Art. 91 Abs. 4
 Art. 94
 Art. 94 Abs. 4
+Art. 94a
 Art. 96
 Art. 97 Abs. 1
 Art. 97 Abs. 4
@@ -9086,7 +9096,6 @@ Art. 97 Abs. 4, b
 Art. 98 Abs. 3
 Art. 98 Abs. 3
 Art. 98 Abs. 5
-Art. 99 Abs. 3
 
 661.11
 Beschluss
@@ -9126,13 +9135,13 @@ Beschluss
 23.03.2010
 24.02.2008
 24.02.2008
+09.09.2015
 23.03.2010
 24.02.2008
 24.02.2008
 24.02.2008
 23.03.2010
 23.11.2004
-24.02.2008
 24.02.2008
 24.02.2008
 
@@ -9173,13 +9182,13 @@ Inkrafttreten
 01.01.2011
 01.01.2008
 01.01.2008
+01.01.2018
 01.01.2011
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2011
 01.01.2005
-01.01.2008
 01.01.2008
 01.01.2008
 
@@ -9220,6 +9229,7 @@ eingefügt
 geändert
 Titel geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -9228,7 +9238,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 
 BAG-Fundstelle
 13-77
@@ -9267,6 +9276,7 @@ BAG-Fundstelle
 10-113
 08-28
 08-28
+16-012
 10-113
 08-28
 08-28
@@ -9275,10 +9285,10 @@ BAG-Fundstelle
 05-27
 08-28
 08-28
-08-28
 
 661.11
 Element
+Art. 99 Abs. 3
 Art. 100 Abs. 2
 Art. 100 Abs. 2
 Art. 101
@@ -9323,10 +9333,10 @@ Art. 159 Abs. 2
 Art. 164 Abs. 2
 Art. 164 Abs. 3
 Art. 164 Abs. 4
-Art. 164 Abs. 5
 
 146
 Beschluss
+24.02.2008
 23.03.2010
 09.09.2015
 24.02.2008
@@ -9371,9 +9381,9 @@ Beschluss
 09.09.2015
 09.09.2015
 09.09.2015
-09.09.2015
 
 Inkrafttreten
+01.01.2008
 01.01.2011
 01.01.2016
 01.01.2008
@@ -9418,56 +9428,56 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
 
 Änderung
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 
 BAG-Fundstelle
+08-28
 10-113
 16-012
 08-28
@@ -9512,10 +9522,10 @@ BAG-Fundstelle
 16-012
 16-012
 16-012
-16-012
 
 147
 Element
+Art. 164 Abs. 5
 Art. 164 Abs. 6
 Art. 165 Abs. 1
 Art. 165 Abs. 5
@@ -9559,11 +9569,10 @@ Art. 228
 Art. 229 Abs. 1, a
 Art. 229 Abs. 1, b
 Art. 229 Abs. 1, c
-Art. 229 Abs. 1, c,
-1.
 
 661.11
 Beschluss
+09.09.2015
 09.09.2015
 08.09.2005
 10.04.2008
@@ -9607,9 +9616,9 @@ Beschluss
 26.03.2013
 26.03.2013
 26.03.2013
-26.03.2013
 
 Inkrafttreten
+01.01.2016
 01.01.2016
 01.01.2007
 01.01.2009
@@ -9653,9 +9662,9 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2017
 
 Änderung
+eingefügt
 eingefügt
 geändert
 geändert
@@ -9699,9 +9708,9 @@ aufgehoben
 geändert
 geändert
 geändert
-eingefügt
 
 BAG-Fundstelle
+16-012
 16-012
 06-39
 08-109
@@ -9745,10 +9754,11 @@ BAG-Fundstelle
 13-77
 13-77
 13-77
-13-77
 
 661.11
 Element
+Art. 229 Abs. 1, c,
+1.
 Art. 229 Abs. 1, c,
 1.
 Art. 229 Abs. 1, c,
@@ -9792,20 +9802,26 @@ Art. 259 Abs. 4, b
 Art. 259 Abs. 4, c
 Art. 259 Abs. 4, c
 Art. 261 Abs. 1
-Art. 261 Abs. 3
-Art. 264 Abs. 2, c
 
 148
 Beschluss
-09.09.2015
+26.03.2013
 
 Inkrafttreten
 01.01.2017
 
 Änderung
-geändert
+eingefügt
 
 BAG-Fundstelle
+13-77
+
+09.09.2015
+
+01.01.2017
+
+geändert
+
 16-012
 
 26.03.2013
@@ -9861,8 +9877,6 @@ geändert
 05.06.2005
 13.06.2013
 01.02.2012
-24.02.2008
-25.01.2006
 
 01.01.2017
 01.01.2017
@@ -9901,8 +9915,6 @@ geändert
 01.01.2006
 01.01.2014
 01.01.2013
-01.01.2008
-01.07.2006
 
 eingefügt
 geändert
@@ -9941,8 +9953,6 @@ geändert
 geändert
 aufgehoben
 geändert
-aufgehoben
-eingefügt
 
 13-77
 13-77
@@ -9981,11 +9991,11 @@ eingefügt
 05-106
 13-89
 12-47
-08-28
-06-74
 
 149
 Element
+Art. 261 Abs. 3
+Art. 264 Abs. 2, c
 Art. 265
 Art. 265a
 Art. 270
@@ -10006,6 +10016,8 @@ Art. T6-1
 
 661.11
 Beschluss
+24.02.2008
+25.01.2006
 22.01.2002
 09.06.2016
 16.06.2011
@@ -10025,6 +10037,8 @@ Beschluss
 24.05.2017
 
 Inkrafttreten
+01.01.2008
+01.07.2006
 01.01.2004
 01.04.2017
 01.01.2012
@@ -10046,6 +10060,8 @@ Inkrafttreten
 Änderung
 aufgehoben
 eingefügt
+aufgehoben
+eingefügt
 geändert
 geändert
 eingefügt
@@ -10063,6 +10079,8 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+08-28
+06-74
 03-8
 17-008
 11-116
