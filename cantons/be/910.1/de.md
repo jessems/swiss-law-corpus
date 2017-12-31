@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.1"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/101335/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/101343/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19751"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 910.1
 
 Kantonales Landwirtschaftsgesetz (KLwG)
-vom 16.06.1997 (Stand 01.01.2013)
+vom 16.06.1997 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 118 des Bundesgesetzes vom 3. Oktober 1951 über die
@@ -194,12 +194,13 @@ Der Kanton fördert den Aufbau und die Erhaltung gesunder Nutztierbestände.
 Der Regierungsrat kann im Rahmen seiner Finanzkompetenz mit anderen
 Kantonen, Institutionen und Organisationen Verträge abschliessen über
 a
-b
+b*
 
 die Organisation und den Unterhalt regionaler Dienste zur Gewährleistung
 einer qualitativ einwandfreien tierischen Produktion sowie
-eine tierseuchenpolizeilich einwandfreie Entsorgung gefährlicher tierischer
-Abfälle.
+eine tierseuchenpolizeilich einwandfreie Entsorgung von tierischen
+Nebenprodukten der Kategorie 1 gemäss der Verordnung des Bundesrates vom 25. Mai 2011 über die Entsorgung von tierischen Nebenprodukten
+(VTNP)1).
 
 Art. 12
 2. Tierseuchenkasse
@@ -209,21 +210,26 @@ a
 b*
 c
 d
-e
+
+1)
 
 die Leistung von Beiträgen an den Schaden, welcher durch anzeigepflichtige Seuchen und behördlich angeordnete Massnahmen zu deren Bekämpfung erwächst (Tierverluste und Bekämpfungskosten),
 die Ausgaben für die Beschaffung der Begleitdokumente,
 die Kosten für die gesamte Tierseuchenpolizei,
 die Kosten der Impfstoffe, Schutzimpfungen, Medikamente, Laboruntersuchungen, amtstierärztlichen Bestandesüberwachungen, Umgebungsuntersuchungen und Tiergesundheitsdienste sowie
-die Leistung von Beiträgen zur Erhaltung der zur Seuchenbekämpfung
-notwendigen Entsorgungsbetriebe.
+
+SR 916.441.22
 
 5
-2
 
 910.1
-Die Tierseuchenkasse wird geäufnet durch
 
+e
+
+die Leistung von Beiträgen zur Erhaltung der zur Seuchenbekämpfung
+notwendigen Entsorgungsbetriebe.
+2
+Die Tierseuchenkasse wird geäufnet durch
 a
 b*
 c*
@@ -882,6 +888,7 @@ Beschluss
 23.11.2011
 23.11.2011
 23.11.2011
+22.03.2017
 
 Inkrafttreten
 01.01.1998
@@ -916,6 +923,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2018
 
 Element
 Erlass
@@ -950,6 +958,7 @@ Art. 12 Abs. 3
 Art. 14
 Art. 36 Abs. 3
 Art. 38 Abs. 3
+Art. 11 Abs. 2, b
 
 Änderung
 Erstfassung
@@ -983,6 +992,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 BAG-Fundstelle
@@ -1018,6 +1028,7 @@ BAG-Fundstelle
 12-29
 12-29
 12-29
+17-049
 
 910.1
 
@@ -1027,6 +1038,7 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 4 Abs. 1
+Art. 11 Abs. 2, b
 Art. 12 Abs. 1, b
 Art. 12 Abs. 2, b
 Art. 12 Abs. 2, c
@@ -1061,6 +1073,7 @@ Art. 51 Abs. 2, c
 Beschluss
 16.06.1997
 14.06.2005
+22.03.2017
 23.11.2011
 23.11.2011
 23.11.2011
@@ -1095,6 +1108,7 @@ Beschluss
 Inkrafttreten
 01.01.1998
 01.01.2006
+01.01.2018
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1130,6 +1144,7 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1163,6 +1178,7 @@ aufgehoben
 BAG-Fundstelle
 97-126
 05-142
+17-049
 12-29
 12-29
 12-29
