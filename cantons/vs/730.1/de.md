@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/96942/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/244288/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19082"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Energiegesetz
 (kEnG)
-vom 15.01.2004 (Stand 01.07.2004)
+vom 15.01.2004 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen den Artikel 19 des Energiegesetzes des Bundes vom 26. Juni
@@ -48,8 +48,8 @@ Art. 2
 
 Gleichstellung
 
-Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts
-oder der Funktion in gleicher Weise für Mann oder Frau.
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder
+der Funktion in gleicher Weise für Mann oder Frau.
 1
 
 * Änderungstabellen am Schluss des Erlasses
@@ -115,15 +115,15 @@ Art. 6
 
 Begriffe
 
-Unter leitungsgebundener Energie wird die den Verbrauchern über ein
-Verteilnetz in Form von Elektrizität, Gas oder Fernwärme zugeführte Energie verstanden.
+Unter leitungsgebundener Energie wird die den Verbrauchern über ein Verteilnetz in Form von Elektrizität, Gas oder Fernwärme zugeführte Energie
+verstanden.
 1
 
 2
 
 730.1
-Als erneuerbare Energie im Sinne dieses Gesetzes gelten die Wasserkraft, die Energie aus Biomasse einschliesslich Holz, die Sonnenenergie,
-die geothermische Energie, die Umgebungswärme, sowie die Windenergie.
+Als erneuerbare Energie im Sinne dieses Gesetzes gelten die Wasserkraft,
+die Energie aus Biomasse einschliesslich Holz, die Sonnenenergie, die geothermische Energie, die Umgebungswärme, sowie die Windenergie.
 2
 
 2 Organisation
@@ -148,9 +148,9 @@ c)
 
 übt die Aufsicht über den Vollzug der Bestimmungen und der Normen
 hinsichtlich der rationellen Energienutzung aus;
-ist verantwortlich für den Vollzug der Fördermassnahmen, der Ausnahmen betreffend die rationelle Energienutzung, der Anschlussbedingungen für unabhängige Produzenten, der Prüfung der Unterlagen
-der mit fossilen Energien betriebenen Elektrizitätserzeugungsanlagen,
-sowie der Energiestatistik;
+ist verantwortlich für den Vollzug der Fördermassnahmen, der Ausnahmen betreffend die rationelle Energienutzung, der Anschlussbedingungen für unabhängige Produzenten, der Prüfung der Unterlagen der mit
+fossilen Energien betriebenen Elektrizitätserzeugungsanlagen, sowie
+der Energiestatistik;
 berät die Gemeinden, insbesondere bei der Energieplanung und in allen Energiefragen.
 
 Das Departement kann dazu Aufgaben an die zuständige Dienststelle delegieren.
@@ -184,9 +184,10 @@ Energieversorgungsgebiet Energiekonzepte erarbeiten.
 Die Gemeinden können im Verfahren der Nutzungsplanung Gebiete bezeichnen, in denen die Erschliessung durch einen bestimmten leitungsgebundenen Energieträger oder gemeinschaftliche Energieanlagen vorgesehen sind.
 3
 
-Die Gemeinden können den Eigentümern den Anschluss ihrer Gebäude
-an ein Netz oder an eine gemeinschaftliche Energieanlage vorschreiben,
-wenn die verteilte Energie vorwiegend aus erneuerbaren Energien oder Abwärme produziert wird.
+Die Gemeinden können den Eigentümern den Anschluss ihrer Gebäude an
+ein Netz oder an eine gemeinschaftliche Energieanlage vorschreiben, wenn
+die verteilte Energie vorwiegend aus erneuerbaren Energien oder Abwärme
+produziert wird.
 4
 
 Art. 11
@@ -212,21 +213,19 @@ Die Unternehmungen der öffentlichen Energieversorgung sind im Rahmen
 des Bundesrechts verpflichtet, die von unabhängigen Produzenten angebotene Überschussenergie abzunehmen und zu vergüten.
 1
 
-In Streitfällen setzt der Staatsrat die Anschlussbedingungen für unabhängige Produzenten fest. Er kann in Einzelfällen die Vergütung angemessen
-reduzieren, wenn zwischen Übernahmepreis und Produktionskosten ein offensichtliches Missverhältnis besteht.
+In Streitfällen setzt der Staatsrat die Anschlussbedingungen für unabhängige Produzenten fest. Er kann in Einzelfällen die Vergütung angemessen reduzieren, wenn zwischen Übernahmepreis und Produktionskosten ein offensichtliches Missverhältnis besteht.
 2
 
 Art. 13
 
 Mit fossilen Brennstoffen betriebenen Elektrizitätserzeugungsanlagen
 
-Vor dem Entscheid über den Neubau oder die Änderung bestehender
-Elektrizitätserzeugungsanlagen, die mit fossilen Brennstoffen betrieben und
-ortsfest sind, prüft das Departement, auf Grund einer vollständigen Studie
-des Gesuchstellers:
+Vor dem Entscheid über den Neubau oder die Änderung bestehender Elektrizitätserzeugungsanlagen, die mit fossilen Brennstoffen betrieben und ortsfest sind, prüft das Departement, auf Grund einer vollständigen Studie des
+Gesuchstellers:
 1
 
 a)
+
 4
 
 wie die erzeugte Abwärme sinnvoll genutzt werden kann;
@@ -246,10 +245,9 @@ Neue Bauten und Anlagen sowie damit zusammenhängende Ausstattungen und Ausrüst
 dass die Energie sparsam und rationell genutzt wird.
 1
 
-Die für neue Bauten und Anlagen erforderlichen Massnahmen sind auf
-jene Teile von bestehenden Bauten und Anlagen anwendbar, die durch
-einen Umbau oder durch eine bewilligungspflichtige Nutzungsänderung
-betroffen sind.
+Die für neue Bauten und Anlagen erforderlichen Massnahmen sind auf jene Teile von bestehenden Bauten und Anlagen anwendbar, die durch einen
+Umbau oder durch eine bewilligungspflichtige Nutzungsänderung betroffen
+sind.
 2
 
 Bei Auswechslung oder Änderung von bestehenden haustechnischen Anlagen, müssen für diese die neuen Anforderungen angewendet werden,
@@ -257,8 +255,8 @@ auch wenn diese Massnahmen baurechtlich nicht bewilligungspflichtig sind.
 3
 
 Der Staatsrat ordnet die technischen Einzelheiten, wobei er Normen von
-Fachorganisationen als verbindlich erklären kann. Er regelt insbesondere
-die Anforderungen an:
+Fachorganisationen als verbindlich erklären kann. Er regelt insbesondere die
+Anforderungen an:
 4
 
 a)
@@ -296,7 +294,8 @@ Art. 16
 
 Information und Beratung
 
-Das Departement fördert, in Zusammenarbeit mit den Gemeinden, Regionen, Berufsorganisationen und der Wirtschaft, die sachgerechte Information der Fachleute und der Bevölkerung in Energiefragen.
+Das Departement fördert, in Zusammenarbeit mit den Gemeinden, Regionen, Berufsorganisationen und der Wirtschaft, die sachgerechte Information
+der Fachleute und der Bevölkerung in Energiefragen.
 1
 
 Das Departement kann Beratungs- und Informationstätigkeiten in Energiefragen unterstützen.
@@ -317,16 +316,14 @@ Art. 18
 Forschung und Entwicklung
 
 Das Departement kann die Forschung und die Entwicklung im Bereich der
-rationellen Energienutzung, der Energiediversifikation sowie der Nutzung
-erneuerbarer Energien fördern.
+rationellen Energienutzung, der Energiediversifikation sowie der Nutzung erneuerbarer Energien fördern.
 1
 
 Das Departement kann Pilot- und Demonstrationsanlagen, Experimente,
 Analysen und Feldversuche unterstützen.
 2
 
-Das Departement arbeitet insbesondere mit der Fachhochschule Wallis
-zusammen.
+Das Departement arbeitet insbesondere mit der Fachhochschule Wallis zusammen.
 3
 
 Art. 19
@@ -367,21 +364,17 @@ Art. 20
 
 Qualitätsstandards im Gebäudebereich
 
-Für die Förderung bestimmter Qualitätskriterien im Gebäudebereich, insbesondere nach dem Minergie- Standard, werden folgende Anreize
-gewährt:
+Für die Förderung bestimmter Qualitätskriterien im Gebäudebereich, insbesondere nach dem Minergie Standard, werden folgende Anreize gewährt: *
 1
 
-a)
-
+a) * ein Bonus von zehn Prozent auf der im Bau- und Zonenreglement der
+Gemeinde vorgesehenen Geschossflächenziffer, wobei Letztere um
+maximal 0.10 erhöht werden darf;
 b)
-c)
-
-ein Bonus von 15 Prozent auf der im Bau- und Zonenreglement der
-Gemeinde vorgesehenen Ausnützungsziffer, wobei letztere um maximal 0.15 erhöht werden darf;
 die unentgeltliche Nutzung des Grundwassers zu thermischen
 Zwecken;
+c)
 die Befreiung von der verbrauchsabhängigen Heiz- und Warmwasserkostenabrechnung.
-
 Neubauten und bedeutende Renovationen im öffentlichen Interesse, die
 vom Kanton ausgeführt oder subventioniert werden, müssen bestimmten
 Qualitätskriterien, insbesondere dem Minergie-Standard, entsprechen.
@@ -407,13 +400,13 @@ Die im vorliegenden Gesetz und seinen Ausführungsbestimmungen vorgesehenen Bewi
 Die Gemeinde kann Private und private Organisationen für Vollzugsaufgaben beiziehen und ihnen namentlich Prüf-, Kontroll- und Überwachungsaufgaben übertragen.
 2
 
-7
-
-730.1
 Die zuständige Behörde lehnt eine Baubewilligung ab, wenn das Gesuch
 nicht den Grundsätzen des vorliegenden Gesetzes und dessen Verordnungen entspricht.
 3
 
+7
+
+730.1
 Der Kanton und die Gemeinden vereinfachen das Bewilligungsverfahren
 für die Installation von Sonnenkollektoren an bestehenden Bauten und Anlagen.
 4
@@ -422,7 +415,8 @@ Art. 22
 
 Kontrolle
 
-Das Departement kann jederzeit den Vollzug dieses Gesetzes kontrollieren und dazu Gebäude und Anlagen besichtigen; wenn nötig kann sie die
+Das Departement kann jederzeit den Vollzug dieses Gesetzes kontrollieren
+und dazu Gebäude und Anlagen besichtigen; wenn nötig kann sie die
 Gemeinde zum Handeln auffordern. Für die Finanzierung dieser Kontrollen
 werden Gebühren erhoben, soweit Mängel festgestellt wurden.
 1
@@ -437,12 +431,12 @@ werden.
 1
 
 Gegen die in einem Sonderverfahren erlassenen Verfügungen kann beim
-Staatsrat gemäss den Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege Verwaltungsbeschwerde
-(VVRG) eingereicht werden.
+Staatsrat gemäss den Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege Verwaltungsbeschwerde (VVRG)
+eingereicht werden.
 2
 
-Gegen die auf Beschwerde hin vom Staatsrat gefällten Entscheide, welche eine kommunale Verfügung aufheben oder abändern, können die
-Gemeinden beim Kantonsgericht Beschwerde einreichen.
+Gegen die auf Beschwerde hin vom Staatsrat gefällten Entscheide, welche
+eine kommunale Verfügung aufheben oder abändern, können die Gemeinden beim Kantonsgericht Beschwerde einreichen.
 3
 
 Art. 24
@@ -462,23 +456,22 @@ zuständigen Behörde zur Kenntnis gebracht wurde und sechs Jahre nach
 der Begehung der Zuwiderhandlung.
 3
 
-8
-
-730.1
 Art. 25
 
 Übergangsbestimmungen
 
 Dieses Gesetz ist nicht anwendbar auf Projekte, welche bei Inkrafttreten
-des Gesetzes schon einer Behörde zum Entscheid unterbreitet worden
-sind.
+des Gesetzes schon einer Behörde zum Entscheid unterbreitet worden sind.
 1
 
+8
+
+730.1
 Art. 26
 
 Aufhebung bisherigen Rechts und Inkrafttreten
 
-Mit dem Inkrafttreten des vorliegenden Gesetzes werden das Energiespargesetz vom 11. März 1987, das Reglement vom 4. März 1992, der Beschluss vom 2. Oktober 1992, das Reglement vom 4. November 1987, sowie das Dekret betreffend die Förderung des Minergie-Standards im Gebäudebereich vom 18. Mai 1999 aufgehoben.
+Mit dem Inkrafttreten des vorliegenden Gesetzes werden das Energiespargesetz vom 11. März 1987, das Reglement vom 4. März 1992, der Be schluss vom 2. Oktober 1992, das Reglement vom 4. November 1987, sowie das Dekret betreffend die Förderung des Minergie-Standards im Gebäudebereich vom 18. Mai 1999 aufgehoben.
 1
 
 2
@@ -496,39 +489,57 @@ Der Staatsrat bestimmt das Inkrafttreten des vorliegenden Gesetzes.
 Änderungstabelle - Nach Beschluss
 Beschluss
 15.01.2004
+15.12.2016
+15.12.2016
 
 10
 
 Inkrafttreten
 01.07.2004
+01.01.2018
+01.01.2018
 
 Element
 Erlass
+Art. 20 Abs. 1
+Art. 20 Abs. 1, a)
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 Quelle Publikation
-BO/Abl. 7/2004,
-26/2004
+BO/Abl. 7/2004, 26/2004
+BO/Abl. 1/2017, 31/2017
+BO/Abl. 1/2017, 31/2017
 
 730.1
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 20 Abs. 1
+Art. 20 Abs. 1, a)
 
 Beschluss
 15.01.2004
+15.12.2016
+15.12.2016
 
 Inkrafttreten
 01.07.2004
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 Quelle Publikation
-BO/Abl. 7/2004,
-26/2004
+BO/Abl. 7/2004, 26/2004
+BO/Abl. 1/2017, 31/2017
+BO/Abl. 1/2017, 31/2017
 
 11
