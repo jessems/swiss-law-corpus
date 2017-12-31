@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.200"
 title: "Gesetz über die Gemeinde- und Kirchensteuern"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/51172/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/51177/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9689"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.200
 
 Gesetz über die Gemeinde- und Kirchensteuern (GKStG)
-Vom 31. August 2006 (Stand 1. Januar 2017)
+Vom 31. August 2006 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 und Art. 94 der Kantonsverfassung2),
@@ -345,7 +345,10 @@ Kurtaxe
 1
 Die Gemeinde kann eine Kurtaxe erheben.
 2
-Steuerobjekt ist die Übernachtung, Steuersubjekt der übernachtende Gast.
+Steuerobjekt ist die Übernachtung, Steuersubjekt der übernachtende Gast. Dem
+übernachtenden Gast gleichgestellt sind Personen, die in der betreffenden Gemeinde
+unbeschränkt steuerpflichtig sind und dort über eine selbst genutzte Ferienliegenschaft verfügen, es sei denn, die Gemeinde leistet aus den Einkommens- und Vermögenssteuern der unbeschränkt steuerpflichtigen Personen einen wesentlichen Beitrag
+an die Tourismusentwicklung. *
 3
 Die Erträge aus der Kurtaxe müssen zur Finanzierung von touristischen Einrichtungen und Veranstaltungen verwendet werden. Sie dürfen nicht für die Finanzierung
 ordentlicher Gemeindeaufgaben eingesetzt werden.
@@ -367,6 +370,9 @@ für die Finanzierung ordentlicher Gemeindeaufgaben eingesetzt werden.
 Erhebung, Bezug und Verwendung der Tourismusförderungsabgabe können an eine
 kommunale oder regionale Tourismusorganisation delegiert werden. Für Einsprachen muss jedenfalls ein Gemeindeorgan bestimmt werden.
 
+7
+
+720.200
 3. Die Kirchensteuern
 Art. 24
 Kirchensteuern
@@ -374,12 +380,7 @@ Kirchensteuern
 Die Landeskirchen und ihre Kirchgemeinden können eine Einkommens- und Vermögenssteuer in Prozenten der einfachen Kantonssteuer erheben. Die Landeskirche
 beziehungsweise die Kirchgemeinde legt den Steuerfuss für das nachfolgende Jahr
 spätestens im Dezember fest.
-
-7
-
-720.200
 2
-
 Die Steuerpflicht richtet sich nach der Kirchenzugehörigkeit der einzelnen Steuerpflichtigen am Ende der Steuerperiode oder der Steuerpflicht und nach den Bestimmungen des kantonalen Steuergesetzes 1). In konfessionell gemischten Ehen sind die
 Gesamtfaktoren hälftig auf die beiden Ehegatten aufzuteilen.
 3
@@ -408,6 +409,15 @@ Die Veranlagung der Nach- und Strafsteuern betreffend Einkommens- und Vermögens
 5
 Wo die Veranlagung zusammen mit der Kantonssteuer erfolgt, werden die Nachund Strafsteuerverfahren zusammengelegt.
 
+1)
+2)
+
+8
+
+BR 720.000
+BR 720.000
+
+720.200
 5. Vollzug und Verfahren
 Art. 26
 Gesetzliche Grundlage
@@ -419,15 +429,6 @@ Zuständigkeiten in einem Gesetz im formellen Sinn.
 3
 Die Gesetze nach den Absätzen 1 und 2 sind von der Regierung mit konstitutiver
 Wirkung zu genehmigen.
-1)
-2)
-
-8
-
-BR 720.000
-BR 720.000
-
-720.200
 Art. 27
 
 Behörden
@@ -461,7 +462,12 @@ Entschädigung des Kantons
 Die Gemeinden entschädigen die Kantonale Steuerverwaltung für die Veranlagung
 der Grundstückgewinnsteuer mit einer Fallpauschale. Die Regierung legt deren
 Höhe fest.
+
+9
+
+720.200
 2
+
 Die Landeskirchen und Kirchgemeinden entschädigen die Kantonale Steuerverwaltung mit eins Prozent und die Gemeinde mit maximal zwei Prozent der bezogenen
 Steuern.
 3
@@ -476,11 +482,7 @@ Anpassung der Gesetzgebung
 Die Gemeinden, Landeskirchen und Kirchgemeinden passen ihre Gesetze an das
 kantonale Recht an und reichen die Totalrevision bis spätestens am 31. Juli 2008 der
 Regierung zur Genehmigung ein.
-9
-
-720.200
 2
-
 Ab dem 1. Januar 2009 finden die Bestimmungen dieses Gesetzes direkte Anwendung und derogieren abweichende Regelungen der Gemeinden, Landeskirchen und
 Kirchgemeinden.
 3
@@ -526,6 +528,7 @@ Beschluss
 31.08.2012
 13.01.2015
 02.02.2016
+05.12.2017
 
 Inkrafttreten
 01.01.2007
@@ -535,6 +538,7 @@ Inkrafttreten
 01.01.2013
 01.01.2016
 01.01.2017
+01.01.2018
 
 Element
 Erlass
@@ -544,6 +548,7 @@ Art. 9 Abs. 1, b)
 Art. 21 Abs. 4
 Art. 11 Abs. 1, d)
 Art. 11 Abs. 1, d)
+Art. 22 Abs. 2
 
 Änderung
 Erstfassung
@@ -553,10 +558,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2015-005
 2016-001
+2018-005
 
 11
 
@@ -571,6 +578,7 @@ Art. 9 Abs. 1, b)
 Art. 11 Abs. 1, d)
 Art. 11 Abs. 1, d)
 Art. 21 Abs. 4
+Art. 22 Abs. 2
 
 12
 
@@ -582,6 +590,7 @@ Beschluss
 13.01.2015
 02.02.2016
 31.08.2012
+05.12.2017
 
 Inkrafttreten
 01.01.2007
@@ -591,6 +600,7 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.01.2013
+01.01.2018
 
 Änderung
 Erstfassung
@@ -600,8 +610,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2015-005
 2016-001
--
+2018-005

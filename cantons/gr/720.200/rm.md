@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.200"
 title: "Gesetz über die Gemeinde- und Kirchensteuern"
 lang: "rm"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/51172/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/51177/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9689"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart las taglias communalas e davart las taglias
 da baselgia (LTCTB)
-dals 31-08-2006 (versiun dals 01-01-2017)
+dals 31-08-2006 (versiun dals 01-01-2018)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 e sin l'art. 94 da la constituziun chantunala 2),
@@ -402,7 +402,12 @@ Taxa da cura
 1
 La vischnanca po incassar ina taxa da cura.
 2
-L'object da taglia è la pernottaziun, il subject da taglia è il giast che pernottescha.
+L'object da taglia è la pernottaziun, il subject da taglia è il giast che pernottescha. Il
+medem status sco il giast che pernottescha han persunas ch'èn obligadas da pajar
+taglia illimitadamain en la vischnanca respectiva e che possedan là ina immobiglia
+da vacanzas ch'ellas dovran sezzas, nun che la vischnanca paja ina contribuziun
+essenziala al svilup turistic or da las taglias sin las entradas e sin la facultad da las
+persunas ch'èn obligadas da pajar taglia illimitadamain. *
 3
 Ils retgavs da la taxa da cura ston vegnir utilisads per finanziar indrizs turistics ed
 occurrenzas turisticas. Els na dastgan betg vegnir utilisads per finanziar incumbensas
@@ -411,13 +416,7 @@ communalas ordinarias.
 L'incassament e l'utilisaziun da la taxa da cura pon vegnir delegads ad
 in'organisaziun turistica communala u regiunala. Per protestas sto en mintga cas
 vegnir nominà in organ communal.
-Art. 23
-Taxa per promover il turissem
-1
-La vischnanca po incassar ina contribuziun per promover il turissem.
-2
-La contribuziun per promover il turissem vegn incassada da las persunas natiralas e
-giuridicas che lavuran sin il territori communal e che profiteschan dal turissem.
+
 2)
 
 DG 210.100
@@ -425,8 +424,14 @@ DG 210.100
 7
 
 720.200
+Art. 23
+Taxa per promover il turissem
+1
+La vischnanca po incassar ina contribuziun per promover il turissem.
+2
+La contribuziun per promover il turissem vegn incassada da las persunas natiralas e
+giuridicas che lavuran sin il territori communal e che profiteschan dal turissem.
 3
-
 Ils retgavs ston vegnir utilisads en l'interess da las persunas ch'èn obligadas da
 pajar taglia e spezialmain per in'elavuraziun effizienta dal martgà sco er per
 occurrenzas. Els na dastgan betg vegnir utilisads per finanziar incumbensas
@@ -463,6 +468,13 @@ Per giuditgar l'obligaziun subjectiva da pajar taglia è cumpetent il cumin-base
 6
 L'incassament da taglia è chaussa da la vischnanca.
 
+1)
+
+8
+
+DG 720.000
+
+720.200
 4. Taglias supplementaras e taglias penalas sco er multas
 disciplinaras
 Art. 25
@@ -474,17 +486,7 @@ la lescha chantunala da taglia 2).
 2
 Tar geners da taglia che las vischnancas taxeschan sezzas incasseschan ellas multas
 disciplinaras tenor las disposiziuns da la lescha chantunala da taglia.
-1)
-2)
-
-8
-
-DG 720.000
-DG 720.000
-
-720.200
 3
-
 La taxaziun e l'incassament èn chaussa da l'autoritad ch'è responsabla per
 l'execuziun dal gener da taglia correspundent.
 4
@@ -523,6 +525,14 @@ nominada ni sco autoritad da taxaziun ni sco autoritad da protesta.
 5
 La vischnanca nominescha in'autoritad per la decisiun davart il relasch da taglia e
 davart l'amortisaziun administrativa.
+
+2)
+
+DG 720.000
+
+9
+
+720.200
 Art. 28
 2. autoritads ecclesiasticas
 1
@@ -536,10 +546,6 @@ tar l'autoritad da taxaziun entaifer 30 dis dapi la consegna.
 2
 Cunter decisiuns da protesta e da recurs po la persuna ch'è obligada da pajar taglia
 far recurs en scrit tar la dretgira administrativa entaifer 30 dis dapi la consegna.
-
-9
-
-720.200
 Art. 30
 Indemnisaziun dal chantun
 1
@@ -572,8 +578,15 @@ sco er davart las taglias spezialas da las exclavas da duana ch'èn gia vegnidas
 approvadas da la regenza na ston betg pli vegnir revedidas ed approvadas.
 Art. 32
 
+1)
+
+10
+
 Midada dal dretg vertent1)
 
+Las midadas dal dretg vertent na vegnan betg inditgadas.
+
+720.200
 Art. 33
 Disposiziun transitorica
 1
@@ -588,22 +601,15 @@ Questa lescha è suttamessa al referendum facultativ 2).
 2
 Questa lescha entra en vigur il 1. da schaner 2007 e vegn applitgada – cun resalva
 da l'alinea 3 – per il 1. da schaner 2009.
-
-1)
-2)
-
-10
-
-Las midadas dal dretg vertent na vegnan betg inditgadas.
-Il termin da referendum è scadì ils 13 da december 2006. Entaifer quest termin n'èn vegnids
-inoltrads nagins referendums.
-
-720.200
 3
-
 La liberaziun dals conjugals sco er da las descendentas directas e dals descendents
 directs tenor l'artitgel 21 alineas 2 e 3 da la taglia sin l'ierta e sin donaziuns vala gia a
 partir dal 1. da schaner 2008 obligatoricamain per tut las vischnancas.
+
+2)
+
+Il termin da referendum è scadì ils 13 da december 2006. Entaifer quest termin n'èn vegnids
+inoltrads nagins referendums.
 
 11
 
@@ -618,6 +624,7 @@ Conclus
 31-08-2012
 13-01-2015
 02-02-2016
+05-12-2017
 
 12
 
@@ -629,6 +636,7 @@ Entrada en vigur
 01-01-2013
 01-01-2016
 01-01-2017
+01-01-2018
 
 Element
 relasch
@@ -638,6 +646,7 @@ Art. 9 al. 1, b)
 Art. 21 al. 4
 Art. 11 al. 1, d)
 Art. 11 al. 1, d)
+Art. 22 al. 2
 
 Modificaziun
 emprima versiun
@@ -647,10 +656,12 @@ midada
 midada
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2015-005
 2016-001
+2018-005
 
 720.200
 
@@ -663,6 +674,7 @@ Art. 9 al. 1, b)
 Art. 11 al. 1, d)
 Art. 11 al. 1, d)
 Art. 21 al. 4
+Art. 22 al. 2
 
 Conclus
 31-08-2006
@@ -672,6 +684,7 @@ Conclus
 13-01-2015
 02-02-2016
 31-08-2012
+05-12-2017
 
 Entrada en vigur
 01-01-2007
@@ -681,6 +694,7 @@ Entrada en vigur
 01-01-2016
 01-01-2017
 01-01-2013
+01-01-2018
 
 Modificaziun
 emprima versiun
@@ -690,10 +704,11 @@ midada
 midada
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2015-005
 2016-001
--
+2018-005
 
 13
