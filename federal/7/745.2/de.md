@@ -5,327 +5,173 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/565"
 title: "Bundesgesetz vom 18. Juni 2010 über die Sicherheitsorgane der Transportunternehmen im öffentlichen Verkehr (BGST)"
 short: "BGST"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-565-20160101-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2011-565-20180101-de-xml-2.xml"
+format: "akn"
 ---
 
 745.2
-Bundesgesetz
-über die Sicherheitsorgane der Transportunternehmen
-im öffentlichen Verkehr
+
+Bundesgesetz<br>über die Sicherheitsorgane der Transportunternehmen <br>im öffentlichen Verkehr
+
 (BGST)
-vom 18. Juni 2010 (Stand am 1. Januar 2016)
+
+vom 18. Juni 2010 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 57 Absatz 2, 87 und 92 der Bundesverfassung1,
-nach Einsicht in den Bericht der Kommission für Verkehr und Fernmeldewesen des
-Nationalrates vom 3. November 20092
-und in die Stellungnahme des Bundesrates vom 27. Januar 20103,
+
+gestützt auf die Artikel 57 Absatz 2, 87 und 92 der Bundesverfassung[^1], <br>nach Einsicht in den Bericht der Kommission für Verkehr und Fernmeldewesen des Nationalrates vom 3. November 2009[^2] <br>und in die Stellungnahme des Bundesrates vom 27. Januar 2010[^3],
+
 beschliesst:
 
-Art. 1
+###### Art. 1 Gegenstand und Geltungsbereich
 
-Gegenstand und Geltungsbereich
+<sup>1</sup> Dieses Gesetz regelt die Aufgaben und Befugnisse der Sicherheitsorgane der Transportunternehmen im öffentlichen Verkehr.
 
-1 Dieses
+<sup>2</sup>
 
-Gesetz regelt die Aufgaben und Befugnisse der Sicherheitsorgane der
-Transportunternehmen im öffentlichen Verkehr.
+Als Transportunternehmen im Sinne dieses Gesetzes gelten:
 
-2 Als Transportunternehmen im Sinne dieses Gesetzes gelten:
+- a. Eisenbahnunternehmen mit einer Konzession nach Artikel 5 oder einer Bewilligung nach Artikel 9 des Eisenbahngesetzes vom 20. Dezember 1957[^4];
+- b. Eisenbahn-, Seilbahn-, Trolleybus-, Autobus- und Schifffahrtsunternehmen mit einer Konzession nach Artikel 6 des Personenbeförderungsgesetzes vom 20. März 2009[^5].
 
-a.
+###### Art. 2 Sicherheitsorgane
 
-Eisenbahnunternehmen mit einer Konzession nach Artikel 5 oder einer
-Bewilligung nach Artikel 9 des Eisenbahngesetzes vom 20. Dezember 19574;
+<sup>1</sup> Soweit es zum Schutz der Reisenden, der Angestellten, der transportierten Güter, der Infrastruktur und der Fahrzeuge sowie zur Gewährleistung eines ordnungsgemässen Betriebs erforderlich ist, unterhalten die Transportunternehmen Sicherheitsorgane.
 
-b.
+<sup>2</sup> Es gibt zwei Arten von Sicherheitsorganen: den Sicherheitsdienst und die Transportpolizei.
 
-Eisenbahn-, Seilbahn-, Trolleybus-, Autobus- und Schifffahrtsunternehmen
-mit einer Konzession nach Artikel 6 des Personenbeförderungsgesetzes vom
-20. März 20095.
+<sup>3</sup>
 
-Art. 2
+Die Transportpolizei unterscheidet sich vom Sicherheitsdienst:
 
-Sicherheitsorgane
+- a. durch zusätzliche Aufgaben (Art. 3 Abs. 2);
+- b. durch zusätzliche Befugnisse (Art. 4 Abs. 2);
+- c. durch die amtliche Inpflichtnahme (Abs. 5); und
+- d. die Uniformtragpflicht (Abs. 6).
 
-1 Soweit es zum Schutz der Reisenden, der Angestellten, der transportierten Güter,
+<sup>4</sup> Die Transportunternehmen setzen die Sicherheitsorgane je nach Gefahrenlage ein.
 
-der Infrastruktur und der Fahrzeuge sowie zur Gewährleistung eines ordnungsgemässen Betriebs erforderlich ist, unterhalten die Transportunternehmen Sicherheitsorgane.
-2 Es gibt zwei Arten von Sicherheitsorganen: den Sicherheitsdienst und die Transportpolizei.
-3 Die Transportpolizei unterscheidet sich vom Sicherheitsdienst:
+<sup>5</sup> Das Personal der Transportpolizei ist amtlich in Pflicht zu nehmen.
 
-a.
+<sup>6</sup> Diensteinsätze der Transportpolizei erfolgen grundsätzlich in Uniform.
 
-durch zusätzliche Aufgaben (Art. 3 Abs. 2);
+<sup>7</sup> Der Bundesrat regelt die Aus- und Weiterbildung, Ausrüstung und Bewaffnung der Sicherheitsorgane.
 
-b.
+###### Art. 3 Aufgaben der Sicherheitsorgane
 
-durch zusätzliche Befugnisse (Art. 4 Abs. 2);
+<sup>1</sup>
 
-AS 2011 3961
-1
-SR 101
-2
-BBl 2010 891
-3
-BBl 2010 915
-4
-SR 742.101
-5
-SR 745.1
+Die Sicherheitsorgane:
 
-1
+- a. sorgen für die Beachtung der Transport- und Benützungsvorschriften; und
+- b. unterstützen die zuständigen Stellen bei der Verfolgung von Verstössen gegen Strafbestimmungen des Bundes, soweit sich diese Verstösse auf die Sicherheit der Reisenden, der Angestellten, der transportierten Güter, der Infrastruktur oder der Fahrzeuge oder auf den ordnungsgemässen Betrieb auswirken können.
 
-745.2
+<sup>2</sup> Die Transportpolizei unterstützt überdies in zweiter Priorität die zuständigen Stellen auf deren Ersuchen bei der Verfolgung von weiteren Verstössen gegen Strafbestimmungen des Bundes, soweit ihre Einsatzplanung dies zulässt.
 
-Personenbeförderung
+<sup>3</sup> Die Transportunternehmen mit einer Transportpolizei können im Auftrag des Bundesamtes für Polizei luftpolizeiliche Aufgaben übernehmen. In diesem Fall richtet sich der Einsatz des Personals nach den luftfahrtrechtlichen Vorschriften. Die Haftung richtet sich nach den Artikeln 1–18 des Verantwortlichkeitsgesetzes vom 14. März 1958[^6].[^7]
 
-c.
+###### Art. 4 Befugnisse der Sicherheitsorgane
 
-durch die amtliche Inpflichtnahme (Abs. 5); und
+<sup>1</sup>
 
-d.
+Der Sicherheitsdienst und die Transportpolizei können:
 
-die Uniformtragpflicht (Abs. 6).
+- a. Personen befragen und Ausweiskontrollen vornehmen;
+- b. Personen, die sich vorschriftswidrig verhalten, anhalten, kontrollieren und wegweisen;
+- c. von Personen, die sich vorschriftswidrig verhalten, eine Sicherheitsleistung verlangen.
 
-4 Die Transportunternehmen setzen die Sicherheitsorgane je nach Gefahrenlage ein.
-5 Das Personal der Transportpolizei ist amtlich in Pflicht zu nehmen.
-6 Diensteinsätze der Transportpolizei erfolgen grundsätzlich in Uniform.
-7 Der Bundesrat regelt die Aus- und Weiterbildung, Ausrüstung und Bewaffnung der
+<sup>2</sup>
 
-Sicherheitsorgane.
-Art. 3
+Die Transportpolizei kann überdies:
 
-Aufgaben der Sicherheitsorgane
+- a. angehaltene Personen vorläufig festnehmen;
+- b. Gegenstände beschlagnahmen.
 
-1 Die Sicherheitsorgane:
+<sup>3</sup> Beschlagnahmte Gegenstände und vorläufig festgenommene Personen sind möglichst rasch der Polizei zu übergeben.
 
-a.
+<sup>4</sup> Beansprucht eine Person die Transportleistung unrechtmässig, so ist die vorläufige Festnahme nur zulässig, wenn die Person sich nicht ausweisen kann und die verlangte Sicherheit nicht leistet.
 
-sorgen für die Beachtung der Transport- und Benützungsvorschriften; und
+<sup>5</sup> Polizeilicher Zwang darf nur ausgeübt werden, soweit dies für das Anhalten, die Kontrolle, die Wegweisung oder die vorläufige Festnahme erforderlich ist. Wird eine Person wegen Begehung eines Verbrechens oder Vergehens vorläufig festgenommen und der Polizei übergeben, so sind Handschellen oder Fesselungsbänder zulässig.
 
-b.
+<sup>6</sup> Soweit dieses Gesetz die Anwendung polizeilichen Zwangs oder polizeilicher Massnahmen vorsieht, ist das Zwangsanwendungsgesetz von 20. März 2008[^8] anwendbar.
 
-unterstützen die zuständigen Stellen bei der Verfolgung von Verstössen
-gegen Strafbestimmungen des Bundes, soweit sich diese Verstösse auf die
-Sicherheit der Reisenden, der Angestellten, der transportierten Güter, der
-Infrastruktur oder der Fahrzeuge oder auf den ordnungsgemässen Betrieb
-auswirken können.
+###### Art. 5 Organisation
 
-2 Die Transportpolizei unterstützt überdies in zweiter Priorität die zuständigen
-Stellen auf deren Ersuchen bei der Verfolgung von weiteren Verstössen gegen
-Strafbestimmungen des Bundes, soweit ihre Einsatzplanung dies zulässt.
+<sup>1</sup> Die Transportunternehmen können im Rahmen von Betriebsvereinbarungen gemeinsame Sicherheitsorgane einrichten.
 
-Art. 4
+<sup>2</sup> Ein Transportunternehmen mit einer Transportpolizei muss deren Leistungen einem anderen Transportunternehmen zu vergleichbaren Bedingungen anbieten. Bei Streitigkeiten über die Höhe der Entschädigung entscheidet das Bundesamt für Verkehr.
 
-Befugnisse der Sicherheitsorgane
+<sup>3</sup> Sie können mit Bewilligung des Bundesamts für Verkehr Aufgaben des Sicherheitsdienstes einer privaten Organisation übertragen, die ihren Sitz in der Schweiz hat und mehrheitlich in schweizerischem Besitz ist. Die Bewilligung wird erteilt, wenn die private Organisation für die Einhaltung der massgebenden Vorschriften Gewähr bietet. Die Transportunternehmen bleiben für die ordnungsgemässe Erfüllung der übertragenen Aufgaben verantwortlich.
 
-1 Der Sicherheitsdienst und die Transportpolizei können:
+###### Art. 6 Datenbearbeitung
 
-a.
+<sup>1</sup>
 
-Personen befragen und Ausweiskontrollen vornehmen;
+Die Sicherheitsorgane können zur Erfüllung ihrer Aufgaben folgende Daten bearbeiten:
 
-b.
+- a. Angaben zur Feststellung der Identität einer Person;
+- b. Angaben zu Verstössen einer Person gegen Vorschriften zum Schutz der Reisenden, der Angestellten, der transportierten Güter, der Infrastruktur und der Fahrzeuge sowie zur Gewährleistung eines ordnungsgemässen Betriebs der Transportunternehmen.
 
-Personen, die sich vorschriftswidrig verhalten, anhalten, kontrollieren und
-wegweisen;
+<sup>2</sup> Werden Aufgaben des Sicherheitsdienstes einer privaten Organisation nach Artikel 5 Absatz 3 übertragen, so sind die Datenbearbeitungssysteme physisch und logisch von den übrigen Datenbearbeitungssystemen der Organisation zu trennen.
 
-c.
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^9] über den Datenschutz, insbesondere die Artikel 16–25<sup>bis</sup> und 27.
 
-von Personen, die sich vorschriftswidrig verhalten, eine Sicherheitsleistung
-verlangen.
+###### Art. 7 Zusammenarbeit mit den Polizeibehörden
 
-2 Die Transportpolizei kann überdies:
+<sup>1</sup> Die Polizeibehörden können der Transportpolizei Personendaten bekanntgeben, wenn die Bekanntgabe im Interesse der betroffenen Person ist und diese der Bekanntgabe zugestimmt hat oder aus den Umständen auf ein Einverständnis geschlossen werden kann.
 
-a.
+<sup>2</sup> Sie können der Transportpolizei auch ohne Einverständnis der betroffenen Person Personendaten bekanntgeben, um eine schwere unmittelbare Gefahr abzuwenden.
 
-angehaltene Personen vorläufig festnehmen;
+<sup>2bis</sup> Die Polizeibehörden geben der Transportpolizei Personendaten bekannt, wenn die Person zur Angabe ihrer Identität verpflichtet war.[^10]
 
-b.
+<sup>3</sup> Sie teilen der Transportpolizei auf Anfrage mit, ob eine bestimmte Person der Polizei zuzuführen ist.
 
-Gegenstände beschlagnahmen.
+<sup>4</sup> Ersuchen sie die Sicherheitsorgane um Mitwirkung, so teilen sie ihnen alle dafür erforderlichen Informationen mit.
 
-3 Beschlagnahmte Gegenstände und vorläufig festgenommene Personen sind mög-
+<sup>5</sup> Die Sicherheitsorgane leiten den zuständigen Polizeibehörden von Bund und Kantonen alle Angaben weiter, die im Zusammenhang mit strafbaren Handlungen stehen.
 
-lichst rasch der Polizei zu übergeben.
-4 Beansprucht eine Person die Transportleistung unrechtmässig, so ist die vorläufige
+<sup>6</sup> Der Bundesrat regelt die Einzelheiten der Zusammenarbeit.
 
-Festnahme nur zulässig, wenn die Person sich nicht ausweisen kann und die verlangte Sicherheit nicht leistet.
-5 Polizeilicher Zwang darf nur ausgeübt werden, soweit dies für das Anhalten, die
-
-Kontrolle, die Wegweisung oder die vorläufige Festnahme erforderlich ist. Wird
-eine Person wegen Begehung eines Verbrechens oder Vergehens vorläufig fest-
-
-2
-
-Sicherheitsorgane der Transportunternehmen im öffentlichen Verkehr. BG
-
-745.2
-
-genommen und der Polizei übergeben, so sind Handschellen oder Fesselungsbänder
-zulässig.
-6 Soweit
-
-dieses Gesetz die Anwendung polizeilichen Zwangs oder polizeilicher
-Massnahmen vorsieht, ist das Zwangsanwendungsgesetz von 20. März 20086
-anwendbar.
-Art. 5
-
-Organisation
-
-1 Die
-
-Transportunternehmen können im Rahmen von Betriebsvereinbarungen
-gemeinsame Sicherheitsorgane einrichten.
-
-2 Ein
-
-Transportunternehmen mit einer Transportpolizei muss deren Leistungen
-einem anderen Transportunternehmen zu vergleichbaren Bedingungen anbieten. Bei
-Streitigkeiten über die Höhe der Entschädigung entscheidet das Bundesamt für
-Verkehr.
-
-3 Sie können mit Bewilligung des Bundesamts für Verkehr Aufgaben des Sicher-
-
-heitsdienstes einer privaten Organisation übertragen, die ihren Sitz in der Schweiz
-hat und mehrheitlich in schweizerischem Besitz ist. Die Bewilligung wird erteilt,
-wenn die private Organisation für die Einhaltung der massgebenden Vorschriften
-Gewähr bietet. Die Transportunternehmen bleiben für die ordnungsgemässe Erfüllung der übertragenen Aufgaben verantwortlich.
-Art. 6
-
-Datenbearbeitung
-
-1 Die Sicherheitsorgane können zur Erfüllung ihrer Aufgaben folgende Daten bear-
-
-beiten:
-a.
-
-Angaben zur Feststellung der Identität einer Person;
-
-b.
-
-Angaben zu Verstössen einer Person gegen Vorschriften zum Schutz der
-Reisenden, der Angestellten, der transportierten Güter, der Infrastruktur und
-der Fahrzeuge sowie zur Gewährleistung eines ordnungsgemässen Betriebs
-der Transportunternehmen.
-
-2 Werden Aufgaben des Sicherheitsdienstes einer privaten Organisation nach Arti-
-
-kel 5 Absatz 3 übertragen, so sind die Datenbearbeitungssysteme physisch und
-logisch von den übrigen Datenbearbeitungssystemen der Organisation zu trennen.
-3 Im Übrigen gelten die Bestimmungen des Bundesgesetzes vom 19. Juni 19927 über
-
-den Datenschutz, insbesondere die Artikel 16–25bis und 27.
-Art. 7
-
-Zusammenarbeit mit den Polizeibehörden
-
-1 Die Polizeibehörden können der Transportpolizei Personendaten bekanntgeben,
-
-wenn die Bekanntgabe im Interesse der betroffenen Person ist und diese der
-Bekanntgabe zugestimmt hat oder aus den Umständen auf ein Einverständnis
-geschlossen werden kann.
-6
-7
-
-SR 364
-SR 235.1
-
-3
-
-745.2
-
-Personenbeförderung
-
-2 Sie können der Transportpolizei auch ohne Einverständnis der betroffenen Person
-
-Personendaten bekanntgeben, um eine schwere unmittelbare Gefahr abzuwenden.
-2bis Die Polizeibehörden geben der Transportpolizei Personendaten bekannt, wenn
-
-die Person zur Angabe ihrer Identität verpflichtet war.8
-3 Sie teilen der Transportpolizei auf Anfrage mit, ob eine bestimmte Person der
-
-Polizei zuzuführen ist.
-4 Ersuchen sie die Sicherheitsorgane um Mitwirkung, so teilen sie ihnen alle dafür
-
-erforderlichen Informationen mit.
-5 Die
-
-Sicherheitsorgane leiten den zuständigen Polizeibehörden von Bund und
-Kantonen alle Angaben weiter, die im Zusammenhang mit strafbaren Handlungen
-stehen.
-
-6 Der Bundesrat regelt die Einzelheiten der Zusammenarbeit.
-
-Art. 8
-
-Aufsicht
+###### Art. 8 Aufsicht
 
 Aufsichtsbehörde über die Sicherheitsorgane ist das Bundesamt für Verkehr.
-Art. 9
 
-Ungehorsam
+###### Art. 9 Ungehorsam
 
-1 Wer
+<sup>1</sup> Wer Anordnungen einer erkennbar mit Sicherheitsaufgaben betrauten Person zuwiderhandelt, wird mit Busse bis 10 000 Franken bestraft.
 
-Anordnungen einer erkennbar mit Sicherheitsaufgaben betrauten Person
-zuwiderhandelt, wird mit Busse bis 10 000 Franken bestraft.
+<sup>2</sup> Die Verfolgung und Beurteilung solcher Verstösse ist Sache der Kantone.
 
-2 Die Verfolgung und Beurteilung solcher Verstösse ist Sache der Kantone.
+###### Art. 10 Verfolgung von Amtes wegen
 
-Art. 10
+Nach dem Strafgesetzbuch[^11] strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen Personen, die mit Sicherheitsaufgaben betraut sind, während deren Dienstausübung begangen werden.
 
-Verfolgung von Amtes wegen
+###### Art. 11 Aufhebung und Änderung bisherigen Rechts
 
-Nach dem Strafgesetzbuch9 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen Personen, die mit Sicherheitsaufgaben betraut sind, während
-deren Dienstausübung begangen werden.
-Art. 11
+<sup>1</sup> Das Bundesgesetz vom 18. Februar 1878[^12] betreffend Handhabung der Bahnpolizei wird aufgehoben.
 
-Aufhebung und Änderung bisherigen Rechts
+<sup>2</sup> …[^13]
 
-1 Das Bundesgesetz vom 18. Februar 187810 betreffend Handhabung der Bahnpoli-
+###### Art. 12 Referendum und Inkrafttreten
 
-zei wird aufgehoben.
-2 …11
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-8
-9
-10
-11
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-4
+Inkrafttreten: 1. Oktober 2011[^14]
 
-Eingefügt durch Anhang Ziff. 5 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
-(AS 2015 3205; BBl 2013 7185).
-SR 311.0
-[BS 7 27; AS 1958 335 Art. 96 Abs. 1 Ziff. 8 und Abs. 3, 1986 1974 Art. 53 Ziff. 5,
-2010 1881 Anhang 1 Ziff. II 23]
-Die Änderungen können unter AS 2011 3961 konsultiert werden.
-
-Sicherheitsorgane der Transportunternehmen im öffentlichen Verkehr. BG
-
-Art. 12
-
-745.2
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Inkrafttreten: 1. Oktober 201112
-
-12
-
-BRB vom 17. Aug. 2011
-
-5
-
-745.2
-
-6
-
-Personenbeförderung
+[^1]: SR 101
+[^2]: BBl 2010 891
+[^3]: BBl 2010 915
+[^4]: SR 742.101
+[^5]: SR 745.1
+[^6]: SR 170.32
+[^7]: Eingefügt durch Anhang Ziff. 3 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
+[^8]: SR 364
+[^9]: SR 235.1
+[^10]: Eingefügt durch Anhang Ziff. 5 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^11]: SR 311.0
+[^12]: [BS 7 27; AS 1958 335 Art. 96 Abs. 1 Ziff. 8 und Abs. 3, 1986 1974 Art. 53 Ziff. 5, 2010 1881 Anhang 1 Ziff. II 23]
+[^13]: Die Änderungen können unter AS 2011 3961 konsultiert werden.
+[^14]: BRB vom 17. Aug. 2011
