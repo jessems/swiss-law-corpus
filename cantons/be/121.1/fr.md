@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "121.1"
 title: "Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/129643/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/253345/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23067"
 format: "pdf"
 ---
@@ -16,527 +16,439 @@ format: "pdf"
 Loi
 sur le droit de cité cantonal et le droit de cité communal (Loi sur le droit
 de cité, LDC)
-du 09.09.1996 (état au 01.01.2013)
+du 13.06.2017 (état au 01.01.2018)
 
 Le Grand Conseil du canton de Berne,
-en application de l'article 7 de la Constitution cantonale 1),
-sur proposition du Conseil-exécutif,
+vu l'article 7 de la Constitution cantonale1) et les articles 12, alinéa 3 et 15, alinéa 1 de la loi fédérale du 20 juin 2014 sur la nationalité suisse (LN)2),
+sur proposition du Conseil-exécutif3),
 arrête:
 
 1 Dispositions générales
-Art. 1
-Champ d'application
+Art. 1 Objet
 1
 La présente loi règle l'acquisition et la perte du droit de cité cantonal et du
-droit de cité communal pour autant que la législation fédérale ne contienne pas
-de dispositions exhaustives.
-Art. 2
-Principes
+droit de cité communal des citoyens et citoyennes suisses ainsi que des ressortissants et ressortissantes étrangers, dans la mesure où la Confédération
+n'a pas édicté de dispositions exhaustives.
+Art. 2 Principes
 1
-Le droit de cité d'une commune municipale ou d'une commune mixte fonde le
-droit de cité cantonal. Celui-ci établit la nationalité suisse (art. 43, 1 er al. de la
-Constitution fédérale2)).
+Le droit de cité cantonal se fonde sur le droit de cité d'une commune municipale, d'une commune mixte ou d'une commune d'origine.
 2
 
-Le droit de cité communal détermine l'origine (art. 22, 1 er al. du Code civil
-suisse3)).
-3
-
-Le droit de bourgeoisie d'une commune bourgeoise inclut le droit de cité de la
-commune municipale correspondante.
-
-2 Acquisition et perte du droit de cité de par la loi
-Art. 3
-Perte du droit de cité par l'acquisition d'un autre droit de cité
+Le lieu d'origine au sens de l'article 22 du Code civil suisse du 10 décembre
+1907 (CC)4) est déterminé par le droit de cité d'une commune selon l'alinéa 1.
+Art. 3 Droit de cité suite à une fusion de communes
 1
-La personne qui est admise au droit de cité d'une nouvelle commune perd
-son ancien droit de cité.
-2
+Suite à une fusion de communes municipales ou mixtes, le droit de cité de la
+nouvelle commune est inscrit au registre de l'état civil.
 
 1)
-
-La modification du droit de cité est communiquée à la personne concernée. *
 
 RSB 101.1
-RS 101
+RS 141.0
 3)
+Rapport du 8 février 2017, Journal du Grand Conseil, session de juin 2017, Annexe 2014.POM.383
+4)
 RS 210
 * Tableaux des modifications à la fin du document
-97-23
+17-058
 2)
 
 121.1
 
 2
 
-3
-
-La personne concernée peut conserver son ancien droit de cité communal, si
-elle fait une déclaration correspondante dans un délai d’un mois à compter de
-la communication au sens de l’alinéa 1. *
-4
-
-Sauf déclaration, la perte de l'ancien droit de cité communal intervient lorsque
-l'acquisition du nouveau droit de cité entre en force. *
-Art. 4
-
-Perte du droit de cité par l'admission au droit de cité de l'un des
-parents
-1
-L'enfant mineur perd son ancien droit de cité communal s'il est intégré dans
-l'admission au droit de cité de l'un de ses parents. L'article 3, 2 e alinéa n'est
-pas applicable. *
 2
 
-Il ne perd pas son ancien droit de cité communal si ce dernier est également
-conservé par le parent.
-Art. 5
-Acquisition et perte du droit de bourgeoisie
+Les citoyens et citoyennes peuvent demander au service cantonal compétent,
+dans un délai d'un an après l'entrée en vigueur de la fusion, que le nom de la
+commune dissoute soit ajouté entre parenthèses.
+
+2 Acquisition et perte de par la loi
+Art. 4 Acquisition du droit de cité et perte du droit de bourgeoisie
 1
-La réintégration au sens du droit fédéral entraîne également la récupération
-de l'ancien droit de bourgeoisie.
+En acquérant le droit de bourgeoisie d'une commune bourgeoise, les citoyens
+et citoyennes suisses obtiennent le droit de cité de la commune municipale correspondante ou celui de la commune d'origine correspondante, pour autant
+que cette dernière ait existé avant l'entrée en vigueur de la présente loi.
 2
 
-La naturalisation facilitée au sens du droit fédéral entraîne l'acquisition du
-droit de bourgeoisie si la personne de qui il est obtenu est membre de la
-commune bourgeoise.
+La perte du droit de cité d'une commune municipale entraîne l'extinction du
+droit de bourgeoisie de la commune bourgeoise correspondante.
+Art. 5 Enfant trouvé
+1
+L'enfant mineur de filiation inconnue trouvé dans le canton acquiert le droit de
+cité de la commune municipale ou mixte dans laquelle il a été découvert.
+
+3 Acquisition par décision de l'autorité (naturalisation ordinaire)
+3.1 Citoyens et citoyennes suisses
+Art. 6 Conditions
+1
+Les citoyens et citoyennes suisses peuvent, sur demande, être admis au droit
+de cité communal d'une commune municipale ou mixte et au droit de bourgeoisie d'une commune bourgeoise et au droit de cité cantonal, s'ils attestent d'un
+lien étroit avec la commune en question.
+2
+
+Les communes peuvent fixer des conditions supplémentaires par voie de règlement.
+Art. 7 Procédure à l'échelon communal
+1
+La demande de naturalisation doit être déposée auprès de la commune municipale ou de la commune mixte. La demande d'admission au droit de bourgeoisie doit l'être auprès de la commune bourgeoise.
+2
+
+La commune examine si les conditions communales et cantonales sont remplies.
 3
 
-La perte du droit de cité de la commune municipale entraîne la perte du droit
-de bourgeoisie de la commune bourgeoise concernée.
-Art. 6
-Enfant trouvé
-1
-L'enfant de filiation inconnue trouvé dans le canton acquiert le droit de cité de
-la commune municipale ou de la commune mixte dans laquelle il a été trouvé.
-
-3 Acquisition et perte du droit de cité par décision de l'autorité
-3.1 Admission au droit de cité et naturalisation
-Art. 7 *
-Ressortissants et ressortissantes suisses
-1
-Les ressortissants et ressortissantes suisses qui mènent une vie réglée et
-jouissent d’une bonne réputation peuvent solliciter le droit de cité d’une
-commune municipale, d’une commune mixte ou le droit de bourgeoisie d’une
-commune bourgeoise s’ils y vivent depuis au moins deux ans sans interruption
-au moment où ils déposent leur demande ou s’ils peuvent prouver que des
-relations particulièrement étroites les unissent à la commune.
+Dans l'affirmative, elle rend un préavis favorable quant à l'octroi de son droit
+de cité ou de son droit de bourgeoisie et transmet la demande au service cantonal compétent pour la suite du traitement.
 
 3
 
 121.1
 
-Art. 8
-Ressortissants et ressortissantes étrangers
+Art. 8 Procédure à l'échelon cantonal
 1
-Les ressortissants et ressortissantes étrangers qui remplissent les conditions
-nécessaires à l'octroi de l'autorisation de naturalisation accordée par la
-Confédération peuvent solliciter le droit de cité d'une commune municipale ou
-d'une commune mixte s'ils y vivent depuis au moins deux ans sans interruption
-au moment où ils déposent leur demande.
+Le service cantonal compétent se borne à réaliser un examen formel de la
+demande.
 2
 
-Les jeunes ressortissants et ressortissantes étrangers qui ont accompli toute
-leur scolarité obligatoire ou la majeure partie de celle-ci selon le plan d'études
-suisse et qui déposent leur demande entre l'âge de 15 et de 25 ans peuvent
-solliciter le droit de cité de la commune dans laquelle ils vivent ou ont vécu
-deux ans sans interruption.
-3
-
-Dans des cas motivés, le canton peut autoriser l'octroi du droit de cité
-communal sans que les conditions de résidence soient remplies.
-Art. 9 *
-Couples
+Si les conditions sont remplies, il approuve la décision communale et octroie
+le droit de cité cantonal, pour autant que le citoyen ou la citoyenne suisse n'en
+soit pas déjà titulaire.
+Art. 9 Validité et délais
 1
-Les personnes qui sont mariées ou qui sont liées par un partenariat
-enregistré peuvent déposer une demande commune d'admission au droit de
-cité communal. *
+L'acquisition du droit de cité communal ou du droit de bourgeoisie ne devient
+effective que par l'approbation au sens de l'article 8, alinéa 2.
 2
 
-Ils sont en règle générale admis simultanément au droit de cité communal.
+La commune et le service cantonal compétent traitent la demande dans un
+délai raisonnable.
 
-Art. 10 *
-Mineurs
+3.2 Ressortissants et ressortissantes étrangers
+Art. 10 Principe
 1
-L'admission de l'un des parents au droit de cité communal s'étend en règle
-générale à l'enfant mineur.
+Les ressortissants et ressortissantes étrangers peuvent, sur demande, être
+admis au droit de cité communal d'une commune municipale ou mixte et au
+droit de cité cantonal s'ils remplissent les conditions d'octroi de l'autorisation fédérale de naturalisation ainsi que celles prévues à l'article 7 de la Constitution
+cantonale et par la législation cantonale sur le droit de cité.
 2
 
-La personne mineure âgée de plus de 16 ans ne peut faire l'objet d'une
-admission que si elle donne son consentement par écrit.
-Art. 11
-Droit de cité d'honneur
+Les communes sont libres d'édicter des conditions plus strictes par voie de
+règlement.
+Art. 11 Conditions formelles
 1
-La personne qui a rendu des services particuliers à la communauté peut se
-voir octroyer le droit de cité d'honneur si elle y consent. Si elle est de
-nationalité étrangère, elle doit remplir les conditions nécessaires à l'octroi de
-l'autorisation de naturalisation accordée par la Confédération.
+Les ressortissants et ressortissantes étrangers doivent, au moment du dépôt
+de leur demande, séjourner depuis au moins deux ans sans interruption au
+sens de l'article 33, alinéa 1 LN dans la commune auprès de laquelle ils requièrent la naturalisation (commune de naturalisation).
 2
 
-L'octroi du droit de cité d'honneur n'est pas lié à des conditions de résidence
-et n'a aucune influence sur les droits de cité dont dispose la personne
-concernée.
-3
+Ils doivent être titulaires d'une autorisation d'établissement.
 
-Le droit de cité d'honneur revient exclusivement à la personne à qui il est
-octroyé. Il produit toutefois les mêmes effets que le droit de cité acquis par la
-procédure ordinaire.
-
-121.1
-
-4
-
-Art. 12
-Droit de cité communal
+Art. 12 Conditions matérielles
+1 Intégration réussie
 1
-Le conseil communal de la commune municipale ou de la commune mixte
-accorde ou promet le droit de cité communal. *
-2
-
-Le droit de cité communal est promis aux personnes qui ne possèdent pas le
-droit de cité cantonal. L’acquisition prend effet lorsque le droit de cité cantonal
-est accordé. Si celui-ci est refusé et que la décision entre en force, la
-promesse du droit de cité communal devient caduque. *
-3
-
-La personne qui devient membre d'une commune bourgeoise par décision de
-l'organe compétent acquiert simultanément le droit de cité de la commune
-municipale correspondante. Le cas échéant, le droit de bourgeoisie est
-accordé sous réserve de l'octroi du droit de cité cantonal.
-Art. 13 *
-Droit de cité cantonal
-1
-Le Conseil-exécutif accorde le droit de cité cantonal. Il peut déléguer cette
-compétence à la Direction compétente par voie d’ordonnance.
-2
-
-Les personnes étrangères qui acquièrent le droit de cité cantonal acquièrent
-également la nationalité suisse.
-Art. 14
-Procédure
-1
-La demande d'admission au droit de cité doit être adressée à la commune
-municipale ou à la commune mixte. Les ressortissants et ressortissantes
-suisses peuvent également adresser leur demande à la commune bourgeoise.
-2
-
-La commune mène l’enquête nécessaire à l’examen de la demande
-d’admission au droit de cité. Les communes sont tenues de s’informer
-mutuellement. *
-3
-
-Après avoir promis le droit de cité communal, la commune transmet le dossier
-à la Direction compétente. Cette dernière procède le cas échéant à d’autres
-vérifications, puis soumet l’affaire au Conseil-exécutif pour octroi du droit de
-cité cantonal. Si l’acquisition de la nationalité suisse est liée à l’octroi du droit
-de cité cantonal, l’autorisation ou l’approbation nécessaire au vu du droit
-fédéral est demandée d’office. *
-4
-
-Si le Conseil-exécutif a délégué sa compétence conformément à l’article 13,
-alinéa 1, la Direction compétente octroie elle-même le droit de cité cantonal. *
-5
-
-Les décisions relatives au droit de cité sont notifiées sous forme de décisions
-administratives. *
-
-5
-
-121.1
-
-6
-
-Une limitation du nombre de demandes n’est pas admise, ni la suspension
-d’une demande, sans l’accord de la personne concernée. *
-7
-
-Le Conseil-exécutif fixe les modalités de détail par voie d'ordonnance. 1) *
-
-Art. 15
-Contributions
-1
-Pour l’octroi ou la promesse d’octroi du droit de cité communal, les
-communes municipales et les communes mixtes peuvent percevoir des
-émoluments ne dépassant pas la couverture des coûts. *
-2
-
-Les communes bourgeoises peuvent déterminer librement dans leur
-règlement le montant exigé pour l'octroi du droit de bourgeoisie.
-3
-
-Le canton fixe l’émolument cantonal par voie d’ordonnance. L’émolument est
-perçu à l’avance. *
-4
-
-Les jeunes ressortissants et ressortissantes étrangers qui déposent une
-demande selon l'article 8, 2e alinéa versent des émoluments réduits à la
-commune municipale ou à la commune mixte ainsi qu'au canton.
-5
-
-Les enfants mineurs qui sont admis au droit de cité en même temps que l'un
-des parents sont intégrés gratuitement dans la procédure. *
-Art. 16
-Droit à l'admission au droit de cité
-1
-Il n'existe aucun droit à l'admission au droit de cité.
-2
-
-Le droit fédéral est réservé.
-
-3.2 Libération du droit de cité
-Art. 17
-Conditions
-1
-Toute personne qui possède un autre droit de cité cantonal ou le droit de cité
-d'une autre commune bernoise est libérée gratuitement, sur requête, du droit
-de cité communal et le cas échéant du droit de cité cantonal.
-2
-
-La libération de la nationalité suisse est régie par les prescriptions fédérales.
-
-Art. 18 *
-Mineurs
-1
-La libération du droit de cité s'étend en règle générale à la personne mineure
-soumise à l'autorité parentale de la personne libérée.
-2
-
-La personne mineure âgée de plus de 16 ans ne peut être libérée du droit de
-cité que si elle donne son consentement par écrit.
-1)
-
-Ancien alinéa 5
-
-121.1
-
-6
-
-Art. 19
-Compétence
-1
-La décision de libérer une personne du droit de cité est rendue par la
-Direction de la police et des affaires militaires.
-2
-
-La personne qui ne veut être libérée que du droit de bourgeoisie adresse sa
-requête à la commune bourgeoise. Celle-ci statue de façon autonome.
-
-4 Compétences, procédure et voies de droit
-Art. 20
-Direction de la police et des affaires militaires
-1
-La Direction de la police et des affaires militaires est au surplus compétente
-dans les cas suivants:
+L'intégration est réussie si la personne étrangère
 a
-
-prise de position à l'égard de l'autorité fédérale concernant les
-réintégrations et les naturalisations facilitées (art. 25 et 32 LN 1));
 b
-détermination du droit de cité communal en cas de naturalisation facilitée
-(art. 29, 2e al. LN2));
+
+remplit les conditions prévues par le droit fédéral;
+s'est familiarisée avec les conditions de vie suisses et locales;
+
+121.1
+
+4
+
 c
-enquêtes effectuées sur mandat de l'autorité fédérale (art. 37 LN 3));
+
+n'a pas perçu de prestations d'aide sociale dans les dix ans qui précèdent
+le dépôt de sa demande ni pendant la procédure de naturalisation ou, le
+cas échéant, les a intégralement remboursées;
 d
-assentiment concernant l'annulation de la naturalisation ou de la
-réintégration (art. 41, 1er al. LN4)) ou annulation (art. 41, 2e al. LN5)) de la
-naturalisation ordinaire;
-e
-assentiment concernant le retrait de la nationalité suisse (art. 48 LN 6));
-f
-constatation du droit de cité en cas de doute sur le droit de cité communal
-ou le droit de cité cantonal d'une personne (art. 49, 1er al. LN7));
-g
-dépôt de recours contre les décisions rendues par les autorités
-administratives de la Confédération en matière de droit de cité (art. 51, 2 e
-al. LN8));
-h
-autorisations accordées en vertu des articles 7, 3e alinéa et 8, 3ealinéa.
+justifie de bonnes connaissances orales et écrites de la langue officielle
+de l'arrondissement administratif auquel appartient la commune de naturalisation, les communes restant libres d'admettre de telles connaissances
+de l'autre langue officielle par voie de règlement.
 2
-La Direction de la police et des affaires militaires peut associer les communes
-aux enquêtes menées pour vérifier si les conditions préalables à l'admission au
-droit de cité sont remplies ou pour régler d'autres questions relevant de ce
-domaine.
+La situation de personnes étrangères qui ne remplissent pas les conditions
+prévues à l'alinéa 1, lettres b à d ou ne sauraient les remplir que difficilement
+en raison d'un handicap, d'une maladie chronique ou d'autres motifs personnels importants doit être prise en considération de manière appropriée, dans
+des cas dûment justifiés.
+Art. 13 2 Test de naturalisation et attestation des connaissances linguistiques
+1
+Les communes s'assurent du respect des exigences visées à l'article 12, alinéa 1, lettres b et d au moyen d'un test. Elles peuvent déléguer cette tâche à
+des tiers.
+Art. 14 3 Respect de la sécurité et de l'ordre publics: absence d'actes de délinquance
+1
+Sur la base des prescriptions fédérales, la naturalisation est refusée aux personnes étrangères figurant dans le casier judiciaire informatisé VOSTRA.
+2
 
-1)
-2)
-3)
-4)
+Les peines et mesures fondées sur la loi fédérale du 20 juin 2003 régissant la
+condition pénale des mineurs (droit pénal des mineurs, DPMin)5) qui ne figurent
+pas au casier judiciaire informatisé VOSTRA doivent être prises en considération de manière appropriée.
+3
+
+Les condamnations prononcées à l'étranger sont prises en considération par
+analogie.
+Art. 15 Procédure à l'échelon communal
+1
+La demande de naturalisation doit être déposée auprès de la commune municipale ou de la commune mixte. Celle-ci examine si les conditions communales, cantonales et fédérales sont remplies.
+2
+
+Le service cantonal compétent informe la commune à sa demande si les
+conditions selon l'article 14, alinéa 1 sont remplies.
 5)
-6)
-7)
-8)
 
-RS 141.0
-RS 141.0
-RS 141.0
-RS 141.0
-RS 141.0
-RS 141.0
-RS 141.0
-RS 141.0
+RS 311.1
+
+5
+
+121.1
+
+3
+
+Si les conditions communales, cantonales et fédérales sont remplies, la commune rend un préavis favorable quant à l'octroi du droit de cité communal et
+transmet la demande au service cantonal compétent pour la suite du traitement.
+Art. 16 Procédure à l'échelon cantonal
+1
+Le service cantonal compétent examine si les conditions cantonales et fédérales de naturalisation sont remplies.
+2
+
+Dans l'affirmative, il rend un préavis favorable quant à l'octroi du droit de cité
+cantonal et requiert l'autorisation fédérale de naturalisation avant que la décision au sens de l'article 22, alinéa 3 soit rendue par l'autorité compétente.
+Art. 17 Validité et délais
+1
+En cas de refus du droit de cité cantonal ou de l'autorisation fédérale de naturalisation, le préavis sur le droit de cité communal devient caduc.
+2
+
+L'acquisition du droit de cité communal et, par conséquent, de la nationalité
+suisse ne devient effective que par l'octroi du droit de cité cantonal.
+3
+
+La commune et le service cantonal compétent traitent la demande dans un
+délai raisonnable.
+
+3.3 Droit de cité et droit de bourgeoisie d'honneur
+Art. 18
+1
+Les communes municipales, les communes mixtes et les communes bourgeoises peuvent octroyer le droit de cité ou le droit de bourgeoisie d'honneur à
+une personne ayant rendu des services particuliers à la collectivité.
+2
+
+Le droit de cité ou le droit de bourgeoisie d'honneur n'ont pas d'effets juridiques.
+
+3.4 Dispositions communes
+Art. 19 Absence de prétention au droit de cité ou au droit de bourgeoisie
+1
+Il n'existe pas de droit à l'octroi du droit de cité ou du droit de bourgeoisie.
+Art. 20 Dépôt de la demande
+1
+Les conjoints et les partenaires enregistrés peuvent déposer une demande individuelle ou commune.
+
+121.1
+
+6
+
+2
+
+Les enfants sont, en règle générale, inclus dans la demande déposée par
+leurs parents ou par l'un d'eux, à condition
+a
+b
+c
+
+d'être mineurs au moment du dépôt de la demande,
+de vivre avec les parents ou le parent ayant déposé la demande et
+d'avoir l'accord des personnes détenant l'autorité parentale.
+3
+Les personnes mineures ou sous curatelle dont la capacité d'exercice des
+droits civils est restreinte ne peuvent déposer une demande de naturalisation
+ou d'admission au droit de bourgeoisie autonome que par l'entremise de leur
+représentant légal ou représentante légale.
+4
+
+Dès l'âge de 16 ans, les enfants mineurs doivent en outre déclarer par écrit
+leur volonté d'acquérir le droit de cité ou le droit de bourgeoisie.
+Art. 21 Obligation de collaborer
+1
+La personne requérante produit les documents nécessaires à l'examen de sa
+demande et fournit des informations exhaustives et véridiques sur sa situation
+par rapport aux conditions légales.
+2
+
+Si sa situation change après le dépôt de sa demande, elle doit l'annoncer
+spontanément et immédiatement et produire les documents requis.
+Art. 22 Compétence
+1
+Le conseil communal de la commune municipale ou mixte rend le préavis
+quant à l'octroi du droit de cité communal.
+2
+
+Les communes bourgeoises désignent l'organe compétent en matière d'octroi
+du droit de bourgeoisie par voie de règlement.
+3
+
+Le Conseil-exécutif octroie le droit de cité cantonal. Il peut déléguer cette attribution à la Direction compétente.
+
+4 Perte par décision des autorités (libération)
+Art. 23 Compétence et conditions
+1
+Le service cantonal compétent statue sur les demandes de libération du droit
+de cité cantonal et du droit de cité communal.
+2
+
+La demande est admise si la personne requérante possède le droit de cité
+d'une autre commune ou qu'un préavis favorable quant à l'octroi de celui-ci lui
+a été rendu en cas de libération.
 
 7
 
 121.1
 
-Art. 21
-Procédure et voies de droit
+3
+
+La personne qui ne souhaite être libérée que du droit de bourgeoisie adresse
+sa demande à la commune bourgeoise. Cette dernière statue de façon autonome et en informe le service cantonal compétent.
+Art. 24 Dispositions de procédure
 1
-La procédure devant les autorités communales et les autorités cantonales et
-les voies de droit sont régies par la loi sur la procédure et la juridiction
-administratives.
+Les dispositions des articles 20 et 21 s'appliquent par analogie.
+
+5 Traitement de données, protection juridique et émoluments
+Art. 25 Traitement de données
+1
+Les services responsables de l'exécution de la présente loi peuvent, au cas
+par cas, traiter des données personnelles relatives aux requérants ou requérantes et aux personnes visées à l'article 12, alinéa 1, lettre e LN, y compris
+des données particulièrement dignes de protection, dans la mesure où celles-ci
+sont nécessaires à l'accomplissement des tâches qui leur incombent de par la
+loi.
 2
 
-La procédure au niveau communal est régie au surplus par la législation sur
-les communes.
+Ils s'échangent, au cas par cas, les données personnelles visées à l'alinéa 1,
+dans la mesure où les destinataires en ont besoin pour accomplir les tâches
+qui leur incombent de par la loi. Aux mêmes conditions, ils peuvent divulguer
+spontanément les données personnelles visées à l'alinéa 1 aux services de la
+Confédération et d'autres cantons responsables de l'exécution de la LN.
+3
 
-5 Authentification du droit de cité
-Art. 22
-Preuve de la promesse du droit de cité et acte d'admission
+A la demande motivée des services responsables de l'exécution de la présente loi, les autres autorités cantonales et communales sont tenues de leur divulguer gratuitement les données personnelles visées à l'alinéa 1, dans la mesure où ces informations sont nécessaires auxdits services pour accomplir les
+tâches qui leur incombent de par la loi.
+Art. 26 Preuve du droit de cité et du droit de bourgeoisie
 1
-Un extrait du procès-verbal de la décision rendue par l’organe communal
-compétent, ou la décision elle-même, suffit à attester la promesse du droit de
-cité accordée par la commune. *
+La preuve du droit de cité communal est établie sur la base des données saisies au registre de l'état civil. Le droit de cité cantonal et la nationalité suisse
+découlent du droit de cité communal qui a été établi.
 2
 
-La commune d'origine établit un acte attestant l'octroi du droit de cité ou du
-droit de bourgeoisie. L'acte ne peut pas être délivré avant l'octroi du droit de
-cité cantonal.
-Art. 23 *
-Preuve du droit de cité communal
-1
-L’existence du droit de cité communal est établie par les autorités de l’état
-civil selon les prescriptions fédérales. L’attestation qui fait foi est établie par les
-offices de l’état civil. Le droit de cité cantonal et la nationalité suisse découlent
-du droit de cité communal qui a été établi.
-2
+Avec le concours de la commune bourgeoise, le droit de bourgeoisie est mentionné dans le registre de l'état civil à des fins administratives. Afin de prouver
+le droit de bourgeoisie, les communes bourgeoises peuvent tenir leurs propres
+registres de personnes.
+3
 
-Pour remplir leurs tâches légales, les communes bourgeoises peuvent obtenir
-des renseignements auprès des offices de l’état civil. Elles sont en outre libres
-de tenir d’autres registres à leur propre usage.
-Art. 24 *
-Délivrance
-1
-L’acte d’origine est délivré sur demande par l’office de l’état civil compétent.
-Art. 25 *
-
-…
-
-Art. 26
-Perte de validité *
-1
-Si l’état civil, le nom ou le droit de cité d’une personne sont modifiés, l’acte
-d’origine perd sa validité. *
-2
-
-L'acte d'origine qui a perdu sa validité doit être détruit ou rendu inutilisable. Il
-en va de même pour l'acte d'origine d'une personne décédée ou déclarée
-absente par le juge.
+Les communes bourgeoises peuvent se procurer des informations auprès de
+l'office de l'état civil compétent en vue d'accomplir les tâches qui leur incombent de par la loi.
 
 121.1
-Art. 27 *
 
 8
-…
 
-6 Dispositions transitoires et finales
-Art. 28
-Droit applicable
+Art. 27 Protection juridique
 1
-Les procédures pendantes au moment de l'entrée en vigueur de la présente
-loi sont régies par le droit le plus favorable à la personne concernée.
+Le recours contre une décision relative au droit de cité ou au droit de bourgeoisie ne peut être formé que pour violation du droit.
+2
+
+Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)6) s'appliquent.
+Art. 28 Émoluments
+1
+Le canton et les communes municipales ou mixtes peuvent percevoir des
+émoluments n'excédant pas les frais engendrés par les activités administratives découlant de la présente loi.
+2
+
+Les communes bourgeoises peuvent déterminer librement, dans leur règlement, le montant exigé pour l'octroi du droit de bourgeoisie.
+3
+
+Les personnes mineures qui déposent une demande autonome acquittent un
+émolument réduit. Si elles sont comprises dans la demande de l'un de leurs
+parents, la procédure est gratuite pour elles.
+4
+
+Il est possible d'exiger que les émoluments soient payés d'avance.
+
+6 Dispositions d'exécution
 Art. 29
-Abrogation de textes législatifs
 1
-Les textes législatifs suivants sont abrogés:
-1.
-2.
+Le Conseil-exécutif édicte les dispositions nécessaires à l'exécution de la présente loi.
+2
 
-loi du 9 décembre 1917 sur l'organisation communale,
-décret du 10 décembre 1918 concernant l'admission à l'indigénat
-communal et cantonal et la libération des liens de cet indigénat.
+a
+b
+c
+d
+e
+f
 
-Art. 30
-Entrée en vigueur
-1
-Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
+6)
 
-Berne, 9 septembre 1996
-
-ACE n°364 du 12 février 1997:
-entrée en vigueur le 1er avril 1997
-
-Au nom du Grand Conseil,
-le président:Kaufmann
-le chancelier:Nuspliger
+Il règle en particulier
+les délais au sens de l'article 9, alinéa 2 et de l'article 17, alinéa 3;
+les exigences minimales en matière d'intégration au sens de l'article 12 et
+les preuves correspondantes;
+de quelle manière et dans quelle mesure la perception et le remboursement de prestations d'aide sociale visés à l'article 12, alinéa 1, lettre c
+doivent être pris en considération, notamment pour les familles;
+la teneur du test visé à l'article 13, la procédure qui s'y applique et les dispenses qui peuvent être accordées;
+les compétences en vertu de la présente loi et pour les autres tâches selon la LN;
+le droit de cité communal qui est octroyé à la personne naturalisée en vertu de l'article 22, alinéa 2 LN.
+RSB 155.21
 
 9
 
 121.1
 
+7 Dispositions transitoires et dispositions finales
+Art. 30 Demandes en cours
+1
+Les demandes déposées avant l'entrée en vigueur de la présente loi sont régies par les dispositions de l'ancien droit.
+2
+
+Les communes doivent achever le traitement des demandes visées à l'alinéa 1 dans un délai de deux ans suivant l'entrée en vigueur de la présente loi.
+3
+
+Le canton traite dans un délai d'un an les demandes que les communes lui
+ont transmises.
+Art. 31 Droit de cité en cas de fusion de communes
+1
+Les citoyens et citoyennes d'une commune municipale ou mixte qui s'est
+agrandie ou a été créée à la suite d'une fusion après le 1er janvier 2014
+peuvent, dans un délai d'un an suivant l'entrée en vigueur de la présente loi,
+demander que dans le registre de l'état civil, leur droit de cité soit inscrit conformément à l'article 3, alinéa 2.
+Art. 32 Abrogation d'un acte législatif
+1
+La loi du 9 septembre 1996 sur le droit de cité cantonal et le droit de cité communal (loi sur le droit de cité, LDC) (RSB 121.1) est abrogée.
+Art. 33 Entrée en vigueur
+1
+La présente loi entre en vigueur le 1er janvier 2018.
+
+Berne, le 13 juin 2017
+
+Au nom du Grand Conseil,
+la présidente: Zybach
+le secrétaire général: Trees
+
+121.1
+
+10
+
+Extrait du procès-verbal du Conseil-exécutif du 15 novembre 2017
+Le Conseil-exécutif constate que durant le délai référendaire il n’a pas été fait
+usage du droit de demander le vote populaire contre la loi sur le droit de cité
+cantonal et le droit de cité communal (loi sur le droit de cité, LDC).
+La loi doit être insérée dans le Recueil officiel des lois bernoises.
+Certifié exact
+Le chancelier: Auer
+
+11
+
+121.1
+
 Tableau des modifications par date de décision
 Décision
-09.09.1996
-08.09.2005
-08.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-01.02.2012
-01.02.2012
-01.02.2012
-01.02.2012
+13.06.2017
 
-Entrée en
-vigueur
-01.04.1997
-01.01.2007
-01.01.2007
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+Entrée en vigueur
+01.01.2018
 
 Elément
 
@@ -545,98 +457,14 @@ Modification
 Référence ROB
 
 Texte législatif
-Art. 9
-Art. 9 al. 1
-Art. 3 al. 2
-Art. 3 al. 3
-Art. 3 al. 4
-Art. 7
-Art. 12 al. 1
-Art. 12 al. 2
-Art. 13
-Art. 14 al. 2
-Art. 14 al. 3
-Art. 14 al. 4
-Art. 14 al. 5
-Art. 14 al. 6
-Art. 14 al. 7
-Art. 15 al. 1
-Art. 15 al. 3
-Art. 22 al. 1
-Art. 23
-Art. 24
-Art. 25
-Art. 26
-Art. 26 al. 1
-Art. 27
-Art. 4 al. 1
-Art. 10
-Art. 15 al. 5
-Art. 18
 
 première version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-titre modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
 
-97-23
-06-39
-06-39
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-12-47
-12-47
-12-47
-12-47
+17-058
 
 121.1
 
-10
+12
 
 Tableau des modifications par disposition
 Elément
@@ -644,157 +472,16 @@ Elément
 Décision
 
 Texte législatif
-Art. 3 al. 2
-Art. 3 al. 3
-Art. 3 al. 4
-Art. 4 al. 1
-Art. 7
-Art. 9
-Art. 9 al. 1
-Art. 10
-Art. 12 al. 1
-Art. 12 al. 2
-Art. 13
-Art. 14 al. 2
-Art. 14 al. 3
-Art. 14 al. 4
-Art. 14 al. 5
-Art. 14 al. 6
-Art. 14 al. 7
-Art. 15 al. 1
-Art. 15 al. 3
-Art. 15 al. 5
-Art. 18
-Art. 22 al. 1
-Art. 23
-Art. 24
-Art. 25
-Art. 26
-Art. 26 al. 1
-Art. 27
 
-09.09.1996
-25.09.2005
-25.09.2005
-25.09.2005
-01.02.2012
-25.09.2005
-08.09.2005
-08.09.2005
-01.02.2012
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-01.02.2012
-01.02.2012
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
-25.09.2005
+13.06.2017
 
-Entrée en
-vigueur
-01.04.1997
-01.06.2006
-01.06.2006
-01.06.2006
-01.01.2013
-01.06.2006
-01.01.2007
-01.01.2007
-01.01.2013
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.01.2013
-01.01.2013
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
-01.06.2006
+Entrée en vigueur
+01.01.2018
 
 Modification
 
 Référence ROB
 
 première version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-titre modifié
-modifié
-abrogé
 
-97-23
-05-114
-05-114
-05-114
-12-47
-05-114
-06-39
-06-39
-12-47
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-12-47
-12-47
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
-05-114
+17-058
