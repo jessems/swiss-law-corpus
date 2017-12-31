@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/21/4"
 title: "Verordnung über die wirtschaftliche Hilfe und den Zugang zum Arbeitsmarkt im Asyl- und Flüchtlingsbereich"
 lang: "de"
-version: "2016-10-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/21/4/versions/1904/show_as_json"
+version: "2018-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/21/4/versions/1997/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6915"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die wirtschaftliche Hilfe und den Zugang zum Arbeitsmarkt im As
 
 (Asyl- und Flüchtlingsverordnung, AFV)
 
-Vom 20.09.2016 (Stand 01.10.2016)
+Vom 20.09.2016 (Stand 01.01.2018)
 
 Der Regierungsrat,
 
@@ -129,7 +129,7 @@ erlässt:
 
 <sup>3</sup> Vorläufig aufgenommenen Personen kann eine Arbeitsbewilligung für alle Berufe und für maximal zwölf Monate erteilt werden. Um eine allfällige Verlängerung muss vor Ablauf der Bewilligung nachgesucht werden.
 
-<sup>4</sup> Bis zum 60. Monat seit der Einreise ist die Erteilung einer Arbeitsbewilligung von einer Einzelfallprüfung, der Arbeitsmarktlage und der Gewährleistung des Inländervorrangs abhängig zu machen. Es können damit Auflagen und Bedingungen verbunden werden, insbesondere hinsichtlich einer orts- und branchenüblichen Entlöhnung oder der Einhaltung anderer Arbeits- oder Anstellungsbedingungen.
+<sup>4</sup> Bis zum 60. Monat seit der Einreise ist die Erteilung einer Arbeitsbewilligung zusätzlich von einer Einzelfallprüfung und der Arbeitsmarktlage abhängig zu machen. Es können damit Auflagen und Bedingungen verbunden werden, insbesondere hinsichtlich einer orts- und branchenüblichen Entlöhnung oder der Einhaltung anderer Arbeits- oder Anstellungsbedingungen. \*
 
 ###### Art. 15 Erlöschen der Arbeitsbewilligung
 
@@ -187,12 +187,14 @@ SBE 2016 26
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 20.09.2016 | 01.10.2016 | Erlass | Erstfassung | SBE 2016 26 |
+| 19.12.2017 | 01.01.2018 | Art. 14 Abs. 4 | geändert | SBE 2017 36 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.09.2016 | 01.10.2016 | Erstfassung | SBE 2016 26 |
+| Art. 14 Abs. 4 | 19.12.2017 | 01.01.2018 | geändert | SBE 2017 36 |
 
 [^1]: SR 101
 [^2]: SR 142.31
