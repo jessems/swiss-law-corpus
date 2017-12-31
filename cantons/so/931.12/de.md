@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "931.12"
 title: "Waldverordnung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/76926/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/237859/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15429"
 format: "pdf"
 ---
 
 931.12
 Waldverordnung (WaVSO)
-Vom 14. November 1995 (Stand 1. August 2008)
+Vom 14. November 1995 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Waldgesetz des Kantons Solothurn vom 29. Januar 19951)
@@ -81,8 +81,7 @@ und Bezeichnung im Grundbuch unter Berücksichtigung von Artikel 13
 WaG, jede mit Waldbäumen oder Waldsträuchern bestockte Fläche, welche
 a)
 eine Mindestgrösse von 500 m² und
-b)*
-eine Mindestbreite von 12m aufweist.
+b)* eine Mindestbreite von 12m aufweist.
 2
 Bei einwachsenden Flächen muss zudem
 a)
@@ -174,7 +173,10 @@ c)
 Auslagen für die Anlage der Ersatzleistung;
 d)
 Kosten für den Schutz und die Pflege der Ersatzmassnahme.
-
+§ 13
+c) Ausgleichsabgabe (§ 5 WaG SO)
+1
+Die Ausgleichsabgabe bemisst sich nach Massgabe der durch die Rodungsbewilligung zu erwartenden Vorteile.
 1)
 
 BGS 711.15.
@@ -182,11 +184,6 @@ BGS 711.15.
 3
 
 931.12
-§ 13
-c) Ausgleichsabgabe (§ 5 WaG SO)
-1
-Die Ausgleichsabgabe bemisst sich nach Massgabe der durch die Rodungsbewilligung zu erwartenden Vorteile.
-2
 Als Bemessungskriterien werden insbesondere herangezogen:
 a)
 Zweck der Rodung;
@@ -198,6 +195,7 @@ d)
 Ausbeutungsmöglichkeiten von Kies, Stein, Ton etc.
 3
 Die Ausgleichsabgabe ist mit Erteilung der Schlagbewilligung geschuldet.
+2
 
 2.3. Schutz vor anderen Beeinträchtigungen
 § 14
@@ -236,15 +234,16 @@ Benutzung technischer Hilfsmittel geeignet sind, Pflanzen und Tiere übermässig
 Darunter fallen insbesondere:
 a)
 nationale und internationale Orientierungsläufe;
-b)*
-ähnliche Veranstaltungen mit mehr als 250 Teilnehmenden, sofern
+b)* ähnliche Veranstaltungen mit mehr als 250 Teilnehmenden, sofern
 sie nicht ausschliesslich auf Waldstrassen oder offiziellen Wanderwegen stattfinden;
 c)*
 radsportliche Veranstaltungen mit mehr als 100 Teilnehmenden.
 Vorbehalten bleibt die Verordnung über den Strassenverkehr vom 3.
 März 19781);
-d)*
-reitsportliche Veranstaltungen mit mehr als 25 Pferden;
+d)* reitsportliche Veranstaltungen mit mehr als 25 Pferden;
+e)
+Open-air-Veranstaltungen mit Gebrauch technischer Hilfsmittel.
+
 1)
 
 4
@@ -252,10 +251,6 @@ reitsportliche Veranstaltungen mit mehr als 25 Pferden;
 BGS 733.11.
 
 931.12
-e)
-
-Open-air-Veranstaltungen mit Gebrauch technischer Hilfsmittel.
-
 § 16
 
 b) Bewilligungsverfahren
@@ -325,7 +320,8 @@ wird, hat das Amt für Wald, Jagd und Fischerei von Amtes wegen oder auf
 Antrag der Waldeigentümer und Waldeigentümerinnen die Signalisation
 oder eine andere Massnahme anzuordnen.*
 2
-Die Anordnung einer Signalisation wird, nach Rücksprache mit den Waldeigentümern und den Einwohnergemeinden, im Publikationsorgan der Gemeinde veröffentlicht.
+Die Anordnung einer Signalisation wird, nach Rücksprache mit den Waldeigentümern und den Einwohnergemeinden, im Publikationsorgan der
+Gemeinde veröffentlicht.
 3
 Innert 10 Tagen seit Publikation kann gegen die Anordnung schriftlich
 und begründet Einsprache beim Departement erhoben werden.
@@ -355,8 +351,7 @@ b)
 Sport- und Lehrpfade;
 c)
 Waldfestplätze ohne ständige Einrichtungen;
-d)*
-offene Unterstände aus Holz von maximal 40 m² überdachter Fläche
+d)* offene Unterstände aus Holz von maximal 40 m² überdachter Fläche
 und ohne sanitäre Anlagen.
 3
 Die Zustimmung des Bau- und Justizdepartementes zur Erstellung solcher
@@ -435,6 +430,7 @@ Grundlagen für die forstliche Planung (§ 14 WaG SO)
 a) Inhalt
 1
 Die forstliche Planung hat im Sinne von Artikel 20 Absatz 2 WaG und unter Berücksichtigung der kantonalen Richtplanung zu erfolgen.
+
 7
 
 931.12
@@ -474,7 +470,8 @@ b) Wirkung; Verbindlichkeit
 Der Waldentwicklungsplan dient der Sicherstellung der öffentlichen Interessen am Wald und ist ein Führungsinstrument des Amtes für Wald,
 Jagd und Fischerei.*
 2
-Der Waldentwicklungsplan informiert die Öffentlichkeit über den Zustand und die Entwicklung des Waldes und steht jederzeit zur Einsicht offen. Er dient der Koordination aller mit Planungsaufgaben im Wald betrauten Behörden und privaten Organisationen.
+Der Waldentwicklungsplan informiert die Öffentlichkeit über den Zustand und die Entwicklung des Waldes und steht jederzeit zur Einsicht offen. Er dient der Koordination aller mit Planungsaufgaben im Wald
+betrauten Behörden und privaten Organisationen.
 3
 Der Waldentwicklungsplan ist für Behörden verbindlich.
 § 33
@@ -555,15 +552,15 @@ b) Zuständigkeit; Verfahren; Überwachung
 1
 Das Amt für Wald, Jagd und Fischerei ist für die Planung und Durchführung der Massnahmen zur Erhaltung und Förderung der biologischen Vielfalt im Wald zuständig. Es stellt die Koordination mit dem Bund und der
 kantonalen Fachstelle für Naturschutz sicher.*
-
+2
+Das Verfahren für die Schaffung von Waldreservaten richtet sich nach
+§§ 119 ff. PBG.
 9
 
 931.12
-Das Verfahren für die Schaffung von Waldreservaten richtet sich nach
-§§ 119 ff. PBG.
 3
+
 Das Erreichen der Ziele ist periodisch zu überprüfen.
-2
 
 3.3. Holznutzungen und Kahlschlagverbot
 § 43
@@ -603,6 +600,11 @@ der Teilung aufgrund der forstlichen Planung nichts entgegensteht.
 3
 Vorbehalten bleiben die Bestimmungen des Schweizerischen Zivilgesetzbuches1), der bundesrechtlichen und kantonalen Bestimmungen über Bodenverbesserungen2) sowie des Bundesgesetzes über das bäuerliche Bodenrecht3).
 
+4. Förderungsmassnahmen
+§ 46
+Grundsätze für Beiträge (§ 25 WaG SO)
+1
+Beiträge im Sinne von § 25 WaG SO sind entweder Finanzhilfen oder Abgeltungen.
 1)
 2)
 3)
@@ -614,12 +616,6 @@ SR 913ff.; BGS 923ff
 SR 211.412.11.
 
 931.12
-4. Förderungsmassnahmen
-§ 46
-Grundsätze für Beiträge (§ 25 WaG SO)
-1
-Beiträge im Sinne von § 25 WaG SO sind entweder Finanzhilfen oder Abgeltungen.
-2
 Beiträge werden nur ausgerichtet, wenn die gesetzlichen Bestimmungen
 und die forstlichen Planungen eingehalten werden.
 3
@@ -627,6 +623,8 @@ und die forstlichen Planungen eingehalten werden.
 4
 Bei Umgehung von § 40 Absatz 4 WaG SO können die Beiträge entsprechend dem Wert der Bargeldauszahlungen oder anderen unentgeltlichen
 Vorteilen gekürzt oder gänzlich gestrichen werden.
+2
+
 § 47
 a) Abgeltungen
 1
@@ -661,20 +659,21 @@ c) Massgebendes Nettoeigenkapital*
 Das Nettoeigenkapital umfasst die Bilanzpositionen Eigenkapital (Konto
 Nr. 239) und Spezialfinanzierungen (Konto Nr. 228) vermindert um den aktivierten Fehlbetrag (Konto Nr. 139) und die Vorschüsse für Spezialfinanzierungen (Konto Nr. 128). Vom massgebenden Nettoeigenkapital ausgenommen ist das Nettoeigenkapital der Spezialfinanzierung Wasserversorgung.*
 3
-Die Grundlagen für die Berechnung des Nettoeigenkapitals bildet die Gemeinderechnung eines Basisjahres. Das Basisjahr liegt drei Jahre hinter
+Die Grundlagen für die Berechnung des Nettoeigenkapitals bildet die
+Gemeinderechnung eines Basisjahres. Das Basisjahr liegt drei Jahre hinter
 dem Geltungsjahr.*
 4
 Das Nettoeigenkapital kann bereinigt werden um:
 a)
 Buchungen, die dem geltenden Rechnungsmodell widersprechen;
-11
-
-931.12
 b)
-
 Aufwendungen für Aufgaben, die nicht dem eigentlichen Tätigkeitsbereich der Bürgergemeinden entsprechen, sofern sie das Nettoeigenkapital vermindern.
 5
 Die Bürgergemeinden sind verpflichtet, alle notwendigen Daten zur Verfügung zu stellen.
+
+11
+
+931.12
 § 50
 
 Abstufung der Finanzhilfen an die Bürgergemeinden nach der
@@ -698,7 +697,8 @@ wirtschaftlichen Leistungsfähigkeit und Beitragshöhe (§§ 25 und
 26 Abs. 1 WaG SO)
 1
 Die wirtschaftliche Leistungsfähigkeit bemisst sich bei Finanzhilfen an
-Einheitsgemeinden nach dem Gemeindesteuerfuss. Es ist jeweils der Gemeindesteuerfuss für natürliche Personen des Vorjahres massgebend.
+Einheitsgemeinden nach dem Gemeindesteuerfuss. Es ist jeweils der
+Gemeindesteuerfuss für natürliche Personen des Vorjahres massgebend.
 2
 Der maximale Beitrag wird ausgerichtet, wenn die Einheitsgemeinde
 einen Gemeindesteuerfuss von 150 Prozent oder mehr aufweist.
@@ -721,12 +721,7 @@ a) Schutz vor Naturgefahren
 Der Kanton leistet Abgeltungen an die Kosten für:
 a)
 die Erstellung und Nachführung von Gefahrenkarten sowie die Erstellung von Gefahren- und Risikoanalysen;
-
-12
-
-931.12
 b)
-
 die Einrichtung und den Betrieb von Messstellen sowie den Aufbau
 von Frühwarnsystemen zur Sicherung von Siedlungen und Verkehrswegen;
 c)
@@ -735,9 +730,13 @@ und -anlagen sowie den Ersatz von früher bewilligten Schutzbauten
 und -anlagen;
 d)
 die Sicherung von Steinschlag-, Rutsch- und Erosionsgebieten;
+12
+
+931.12
 e)
-die Pflege des Schutzwaldes;
 f)
+
+die Pflege des Schutzwaldes;
 die Erstellung und Wiederherstellung von Erschliessungsanlagen soweit sie für den Schutz vor Naturgefahren erforderlich sind.
 2
 Die Höhe der Abgeltungen für Massnahmen gemäss Absatz 1 Buchstabe a
@@ -772,18 +771,14 @@ Der Kanton kann Finanzhilfen an folgende Massnahmen leisten:
 a)
 das Errichten und den Unterhalt von Waldreservaten und anderen
 ökologisch wertvollen Waldlebensräumen:
-b)
-die Erhaltung und Förderung standortheimischer und seltener
-Baum- und Straucharten;
+b)* die Erhaltung und Förderung von Baum- und Straucharten, die den
+Empfehlungen der forstlichen Standortkartierungen entsprechen,
+sowie zur Verhütung von Wildschaden an denselben;
 c)
 die Erhaltung und Förderung traditioneller Waldbewirtschaftungsformen;
 d)
 die Gewinnung von forstlichem Vermehrungsgut aus einheimischen,
 regionstypischen Provenienzen.
-
-13
-
-931.12
 § 55* e) Aus-, Weiter- und Fortbildung (§ 22 WaG SO)
 1
 Der Kanton sorgt:
@@ -795,7 +790,11 @@ für die obligatorische Ausbildung der in öffentlichen Forstbetrieben
 oder privaten Forstunternehmungen tätigen Waldarbeiter und
 Waldarbeiterinnen, die mit Holzerntearbeiten oder Arbeiten mit
 handgeführten Motorgeräten beauftragt werden;
+13
+
+931.12
 c)
+
 in Zusammenarbeit mit den Berufsverbänden sowie den forstlichen
 Organisationen und Institutionen für die Weiterbildung der Forstwarte und Forstwartinnen zu Forstwart-Vorarbeiter und ForstwartVorarbeiterinnen;
 d)
@@ -810,8 +809,7 @@ b)
 an die Fortbildung des Forstpersonals, der Waldeigentümer und
 Waldeigentümerinnen sowie Landwirte und Landwirtinnen insbesondere im Bereich der Arbeitssicherheit.
 3
-Das Amt für Wald, Jagd und Fischerei regelt die Einzelheiten und die
-Höhe der Beiträge in speziellen Weisungen.
+Das Amt für Wald, Jagd und Fischerei regelt die Einzelheiten und die Höhe der Beiträge in speziellen Weisungen.
 § 56* f) Darlehen
 1
 Darlehen (Investitionskredite) werden insbesondere gewährt:
@@ -837,14 +835,15 @@ Hiebsatz, die Privatwaldverhältnisse und die Bevölkerungszahl im Forstrevier.*
 Die Leistungen und Abgeltungen werden in einer Vereinbarung zwischen
 den Waldeigentümern und dem Kanton festgehalten. Die Revierförster legen jährlich in einem Bericht Rechenschaft ab über die Erfüllung der in
 § 30 Absatz 3 WaG so genannten Aufgaben.
-14
-
-931.12
 § 58* h) Technische Forstverwaltungen
 1
 In Forstbetrieben und Forstbetriebsgemeinschaften, die diplomierte Forstingenieure oder Forstingenieurinnen mit Wählbarkeitszeugnis als Betriebsleiter oder Betriebsleiterinnen anstellen, übernimmt der Kanton die Kosten
 für die gesetzlichen Aufgaben, die in der Regel das Amt für Wald, Jagd
 und Fischerei wahrnimmt.
+
+14
+
+931.12
 § 58bis* Grundsatz für die Beitragsausrichtung an die Waldpflege
 1
 Die Abstufung der Finanzhilfen für Massnahmen an die Waldpflege gemäss § 27 Absatz 2 WaG SO darf 50 Prozent der maximal möglichen Beitragsleistung nicht unterschreiten.
@@ -883,29 +882,28 @@ Erfassung und Koordination der verschiedenen Interessen am Wald
 über die forstlich Planung;
 c)
 Überwachung des Waldzustandes und Umsetzung der in der forstlichen Planung definierten Ziele, damit die Nachhaltigkeit aller Funktionen garantiert ist;
-
-15
-
-931.12
 d)
-e)
-f)
-
 Gewährleistung, dass der Wald als naturnahe Lebensgemeinschaft
 geschützt wird und die Pflege und Nutzung des Waldes naturnah
 und wirtschaftlich erfolgt;
+e)
 Beratung der Waldeigentümer, fachliche Anleitung der Revierförster
 und Förderung der Aus- Weiter- und Fortbildung des Forstpersonals;
+f)
 Sicherstellung einer angemessenen Information der Bevölkerung
 über den Zustand des Waldes, die Ziele der Waldbewirtschaftung
 und die angestrebte Waldentwicklung.
 
+15
+
+931.12
 § 60
 Staatswaldbetrieb
 1
 Der Regierungsrat legt die Ziele der Staatswaldbewirtschaftung fest.
 2
-Leiter des Staatswaldbetriebes ist der Kantonsoberförster oder die Kantonsoberförsterin.
+Leiter des Staatswaldbetriebes ist der Kantonsoberförster oder die
+Kantonsoberförsterin.
 § 61
 Forstreviere
 1
@@ -940,6 +938,15 @@ im Forstwesen vom 8. Mai 19587) ist aufgehoben.
 8
 Der Regierungsratsbeschluss vom 6. September 1988 betreffend den Verfahren und Zuständigkeiten für die Bewilligung von Bauten im Wald;
 Richtlinien zum Begriff der forstlichen Baute8) ist aufgehoben.
+§ 63
+Anpassungen alter Bestimmungen an neues Recht
+1
+Reglemente öffentlich-rechtlicher Waldeigentümer sind innert fünf
+Jahren seit Inkrafttreten dieser Verordnung dem neuen Recht anzupassen.
+2
+Betriebspläne öffentlich-rechtlicher Waldeigentümer sind innert
+fünfJahren seit Inkrafttretung dieser Verordnung nach neuem Recht auszugestalten.
+
 1)
 2)
 3)
@@ -961,12 +968,6 @@ GS 81, 50 (BGS 931.62 ).
 BGS 931.73.
 
 931.12
-§ 63
-Anpassungen alter Bestimmungen an neues Recht
-1
-Reglemente öffentlich-rechtlicher Waldeigentümer sind innert fünf Jahren seit Inkrafttreten dieser Verordnung dem neuen Recht anzupassen.
-2
-Betriebspläne öffentlich-rechtlicher Waldeigentümer sind innert fünfJahren seit Inkrafttretung dieser Verordnung nach neuem Recht auszugestalten.
 § 64
 Inkrafttreten
 1
@@ -980,7 +981,7 @@ Publiziert im Amtsblatt vom 19. April 1996.
 17
 
 931.12
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 23.04.1996
 23.04.1996
@@ -1252,16 +1253,19 @@ Element
 20.05.2008
 20.05.2008
 20.05.2008
+26.09.2017
 
 01.08.2008
 01.08.2008
 01.08.2008
 01.08.2008
+01.01.2018
 
 § 57 Abs. 1
 § 58
 § 58bis
 § 59
+§ 54 Abs. 1, b)
 
 Änderung
 geändert
@@ -1286,14 +1290,15 @@ geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
+geändert
 
 GS Fundstelle
--
+GS 2017, 46
 
 19
 
 931.12
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 §4
 §5
@@ -1521,6 +1526,7 @@ Inkrafttreten
 § 52
 § 53
 § 54
+§ 54 Abs. 1, b)
 § 55
 § 56
 § 57
@@ -1533,6 +1539,7 @@ Inkrafttreten
 20.05.2008
 20.05.2008
 20.05.2008
+26.09.2017
 20.05.2008
 20.05.2008
 20.05.2008
@@ -1545,6 +1552,7 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 01.08.2008
+01.01.2018
 01.08.2008
 01.08.2008
 01.08.2008
@@ -1587,6 +1595,7 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
+geändert
 totalrevidiert
 totalrevidiert
 Sachüberschrift
@@ -1601,6 +1610,7 @@ totalrevidiert
 totalrevidiert
 
 GS Fundstelle
+GS 2017, 46
 -
 
 21
