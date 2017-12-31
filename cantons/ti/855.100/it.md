@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "855.100"
 title: "Legge sulle indennità di perdita di guadagno in caso di adozione"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/131758/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/131764/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23448"
 format: "pdf"
 ---
 
-6.4.1.3
+855.100
+
 Legge
 sulle indennità di perdita di guadagno in caso di adozione
 (del 23 settembre 2015)
@@ -72,9 +73,13 @@ analogia.
 3In caso di adozione congiunta e qualora entrambi i genitori soddisfino le relative condizioni, è
 riconosciuta una sola indennità. I genitori si accordano su chi esercita il diritto all’indennità.
 
-II. Adozione del figlio del coniuge
-Art. 6
-Il diritto all’indennità è escluso in caso di adozione del figlio del coniuge.
+1
+
+855.100
+II. Adozione del figliastro1
+Art. 62
+Il diritto all’indennità è escluso in caso di adozione del figliastro ai sensi del Codice
+civile svizzero.
 III. Adozione di una persona maggiorenne
 Art. 7
 Il diritto all’indennità è escluso in caso di adozione di una persona maggiorenne.
@@ -126,12 +131,21 @@ sempreché siano necessarie per accertarne il diritto. Queste persone e questi s
 dare le informazioni.
 3Le disposizioni della LIPG in materia di indennità in caso di maternità concernenti l’obbligo di
 attestazione del datore di lavoro si applicano per analogia.
+
+1
+2
+
+2
+
+Nota marginale modificata dalla L 12.12.2017; in vigore dal 1.1.2018 - BU 2018, 50.
+Art. modificato dalla L 12.12.2017; in vigore dal 1.1.2018 - BU 2018, 50.
+
+855.100
 B. Fissazione dell’indennità
 Art. 14
 L’indennità è fissata dalla Cassa cantonale mediante procedura semplificata; le
 disposizioni della LIPG si applicano per analogia. L’interessato può esigere che sia emanata una
 decisione.
-
 C. Pagamento dell’indennità
 1L’indennità è pagata all’avente diritto o al datore di lavoro nella misura in cui versa un
 Art. 15
@@ -187,12 +201,15 @@ II. Versamento
 Art. 22
 Le casse di compensazione per gli assegni familiari versano al Fondo di
 compensazione i contributi incassati nei termini e secondo le modalità definite nel regolamento.
+
+3
+
+855.100
 D. Riserva di fluttuazione
 1La Cassa cantonale provvede all’equilibrio finanziario alimentando un’adeguata
 Art. 23
 riserva di fluttuazione.
 2Il Consiglio di Stato determina l’ammontare minimo e massimo della riserva di fluttuazione.
-
 Capitolo quinto
 Disposizioni applicabili
 A. Applicabilità della LPGA
@@ -234,3 +251,5 @@ Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore a dec
 2017.
 
 Pubblicata nel BU 2015, 501.
+
+4
