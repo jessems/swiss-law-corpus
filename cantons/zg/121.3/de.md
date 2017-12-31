@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "121.3"
 title: "Gesetz betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts"
 lang: "de"
-version: "2009-09-27"
-source: "https://bgs.zg.ch/api/de/texts_of_law/121.3/versions/699/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/121.3/versions/1709/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20610"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrech
 
 (Bürgerrechtsgesetz)
 
-Vom 3. September 1992 (Stand 27. September 2009)
+Vom 3. September 1992 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b der Kantonsverfassung,
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung, \*
 
 beschliesst:
 
@@ -119,7 +119,7 @@ beschliesst:
 
 <sup>1</sup> Die Bürgergemeinden haben ein Reglement zu erlassen, worin im Rahmen dieses Gesetzes die Voraussetzungen für die Erteilung des Gemeindebürgerrechts und die Grundsätze für die Bemessung sowie die Höhe der Gebühren festzulegen sind. \*
 
-<sup>2</sup> Das Reglement bedarf der Genehmigung des Regierungsrates.
+<sup>2</sup> Das Reglement bedarf der Genehmigung des Regierungsrates.[^3] \*
 
 ###### § 16 \* Zuständigkeit und Verfahren
 
@@ -217,17 +217,17 @@ beschliesst:
 
 ###### § 30 \* Beschwerderecht
 
-<sup>1</sup> Entscheide des Bürgerrates, des Regierungsrates und der Direktion des Innern können nach Massgabe des Verwaltungsrechtspflegegesetzes[^3] angefochten werden.
+<sup>1</sup> Entscheide des Bürgerrates, des Regierungsrates und der Direktion des Innern können nach Massgabe des Verwaltungsrechtspflegegesetzes[^4] angefochten werden.
 
 <sup>2</sup> Vor dem Regierungsrat kann nur wegen Rechtsverletzung Beschwerde geführt werden. Der Regierungsrat entscheidet kassatorisch.
 
-<sup>3</sup> Wo das Beschwerderecht gemäss Art. 51 des eidgenössischen Bürgerrechtsgesetzes[^4] den Gemeinden zusteht, ist der Bürgerrat derjenigen Bürgergemeinde zur Beschwerdeführung berechtigt, deren Bürgerrecht in Frage steht.
+<sup>3</sup> Wo das Beschwerderecht gemäss Art. 51 des eidgenössischen Bürgerrechtsgesetzes[^5] den Gemeinden zusteht, ist der Bürgerrat derjenigen Bürgergemeinde zur Beschwerdeführung berechtigt, deren Bürgerrecht in Frage steht.
 
 # 9. Übergangs- und Schlussbestimmungen
 
 ###### § 31 Aufhebung und Anwendung bisherigen Rechts
 
-<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wird das Gesetz betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts vom 27. Oktober 1965[^5] aufgehoben.
+<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wird das Gesetz betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts vom 27. Oktober 1965[^6] aufgehoben.
 
 <sup>2</sup> Auf hängige Bürgerrechtsgesuche findet das bisherige Recht Anwendung, wenn es für den Gesuchsteller günstiger ist und dem Bundesrecht nicht widerspricht.
 
@@ -259,16 +259,20 @@ GS 24, 129
 | 29.01.2009 | 27.09.2009 | § 20 | aufgehoben | GS 30, 87 |
 | 29.01.2009 | 27.09.2009 | § 21 | totalrevidiert | GS 30, 87 |
 | 29.01.2009 | 27.09.2009 | § 30 | totalrevidiert | GS 30, 87 |
+| 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 15 Abs. 2 | geändert | GS 2017/075 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.09.1992 | 01.01.1993 | Erstfassung | GS 24, 129 |
+| Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 13 | 29.01.2009 | 27.09.2009 | aufgehoben | GS 30, 87 |
 | § 14 | 29.01.2009 | 27.09.2009 | totalrevidiert | GS 30, 87 |
 | § 14<sup>bis</sup> | 29.01.2009 | 27.09.2009 | eingefügt | GS 30, 87 |
 | § 15 Abs. 1 | 29.01.2009 | 27.09.2009 | geändert | GS 30, 87 |
+| § 15 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 16 | 29.01.2009 | 27.09.2009 | totalrevidiert | GS 30, 87 |
 | § 17 Abs. 1 | 29.01.2009 | 27.09.2009 | geändert | GS 30, 87 |
 | § 17<sup>bis</sup> | 29.01.2009 | 27.09.2009 | eingefügt | GS 30, 87 |
@@ -281,6 +285,7 @@ GS 24, 129
 
 [^1]: SR 210
 [^2]: SR 141.0
-[^3]: BGS 162.1
-[^4]: SR 141.0
-[^5]: GS 19, 133
+[^3]: Delegation an die Direktion des Innern für die Genehmigung von gemeindlichen Einbürgerungsreglementen, sofern diese vorbehaltlos erfolgen können (§ 4 Abs. 1 Ziff. 13 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^4]: BGS 162.1
+[^5]: SR 141.0
+[^6]: GS 19, 133
