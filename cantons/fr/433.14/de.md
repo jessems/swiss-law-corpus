@@ -1,91 +1,112 @@
 ---
 jurisdiction: "FR"
 number: "433.14"
-title: "Verordnung über die Zulassungsbeschränkung an der Pädagogischen Hochschule Freiburg für das Schuljahr 2017/18"
+title: "Verordnung über die Zulassungsbeschränkung an der Pädagogischen Hochschule Freiburg für das Schuljahr 2018/19"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/32246/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/32250/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6616"
 format: "pdf"
 ---
 
 433.14
-Verordnung
-vom 28. November 2016
-
-über die Zulassungsbeschränkung an der Pädagogischen
-Hochschule Freiburg für das Schuljahr 2017/18
+Verordnung über die Zulassungsbeschränkung an der
+Pädagogischen Hochschule Freiburg für das Schuljahr
+2018/19
+vom 13.11.2017 (Fassung in Kraft getreten am 01.01.2018)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 21. Mai 2015 über die Pädagogische
-Hochschule Freiburg;
+gestützt auf das Gesetz vom 21. Mai 2015 über die Pädagogische Hochschule Freiburg;
 gestützt auf die Verordnung vom 19. Januar 2016 über die Aufnahme in die
 Grundausbildung der Pädagogischen Hochschule Freiburg;
 in Erwägung:
-Im Schuljahr 2016/17 beschränkte der Staatsrat die Zahl der Aufnahmen für
-beide Abteilungen auf 150 Studierende, nämlich 100 in der
-französischsprachigen und 50 in der deutschsprachigen Abteilung. Die
-Pädagogische Hochschule Freiburg (HEP-PH FR) kann eine Ausbildung
-von hohem Niveau nur dann anbieten, wenn ihre Aufnahmekapazität nicht
-überschritten wird. Diese richtet sich im Allgemeinen nach den verfügbaren
-Praktikumsplätzen in den Schulen, dem Betreuungsverhältnis für den
-Unterricht in Gruppen, dem Mentorat und der Praktikumsbetreuung sowie
-nach den verfügbaren Hörsälen.
+Im Schuljahr 2017/18 beschränkte der Staatsrat die Zahl der Aufnahmen für
+beide Abteilungen auf 150 Studierende, nämlich 100 in der französischsprachigen und 50 in der deutschsprachigen Abteilung. Die Pädagogische Hochschule Freiburg (HEP-PH FR) kann eine Ausbildung von hohem Niveau nur
+dann anbieten, wenn ihre Aufnahmekapazität nicht überschritten wird. Diese richtet sich im Allgemeinen nach den verfügbaren Praktikumsplätzen in
+den Schulen, dem Betreuungsverhältnis für den Unterricht in Gruppen, dem
+Mentorat und der Praktikumsbetreuung sowie nach den verfügbaren Hörsälen.
 Da sich die Aufnahmekapazität und das Betreuungsverhältnis gegenüber
-dem Vorjahr nicht geändert haben, wird die Aufnahmebeschränkung für
-das Schuljahr 2017/18 für beide sprachlichen Abteilungen beibehalten.
+dem Vorjahr nicht geändert haben, wird die Aufnahmebeschränkung für das
+Schuljahr 2018/19 für beide sprachlichen Abteilungen beibehalten.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
 Art. 1
 Geltungsbereich und Zweck
-1 Diese Verordnung gilt für die Aufnahme von Personen nach den Artikeln
-4 Abs. 1 Bst. a, d, e und f und 5 der Verordnung vom 19. Januar 2016 über
-die Aufnahme in die Grundausbildung der Pädagogischen Hochschule
-Freiburg.
-2 In ihr wird für das Schuljahr 2017/18 die Zulassungsbeschränkung zum
+1
+Diese Verordnung gilt für die Aufnahme von Personen nach den Artikeln 4
+Abs. 1 Bst. a, d, e und f und 5 der Verordnung vom 19. Januar 2016 über die
+Aufnahme in die Grundausbildung der Pädagogischen Hochschule Freiburg.
+2
+In ihr wird für das Schuljahr 2018/19 die Zulassungsbeschränkung zum
 Studium, die sich auf ein selektives Aufnahmeverfahren stützt, geregelt.
+
 1
 
 433.14
 Art. 2
-
 Aufnahmekapazität
-
+1
 Die maximale Aufnahmekapazität beträgt in der französischsprachigen
 Abteilung 100 Plätze und in der deutschsprachigen Abteilung 50 Plätze.
 Art. 3
-
 Selektionskriterien
-
-1 Übersteigt die Zahl der Personen, die ein Aufnahmegesuch eingereicht
-
-haben, die Aufnahmekapazität nach Artikel 2 dieser Verordnung, so wird
-eine Selektion der Aufnahmegesuche vorgenommen. Für den
-Aufnahmeentscheid sind dann massgebend:
-a) der Notendurchschnitt aus Erstsprache, Zweitsprache und Mathematik,
-wie er im Abschlusszeugnis, das zur Aufnahme berechtigt, aufgeführt
-ist;
-b) die Summe der Notenabweichungen von 4 nach unten für die drei
-genannten Fächer.
-2 Die Aufnahmekommission teilt den Kandidatinnen und Kandidaten den
-definitiven Entscheid über ihr Aufnahmegesuch bis zum 21. Juli 2017 mit.
+1
+Übersteigt die Zahl der Personen, die ein Aufnahmegesuch eingereicht haben, die Aufnahmekapazität nach Artikel 2 dieser Verordnung, so wird eine
+Selektion der Aufnahmegesuche vorgenommen. Für den Aufnahmeentscheid
+sind dann massgebend:
+a) der Notendurchschnitt aus Erstsprache, Zweitsprache und Mathematik
+im Abschlusszeugnis, das zur Aufnahme berechtigt;
+b) die Summe der Notenabweichungen von 4 nach unten für die drei genannten Fächer.
+2
+Die Aufnahmekommission teilt den Kandidatinnen und Kandidaten den
+definitiven Entscheid über ihr Aufnahmegesuch bis 20. Juli 2018 mit.
 Art. 4
-
 Organisation
-
+1
 Das Aufnahmeverfahren wird von der Aufnahmekommission gemäss der
 Verordnung über die Aufnahme in die Grundausbildung der Pädagogischen
 Hochschule Freiburg organisiert.
 Art. 5
-
 Aufhebung bisherigen Rechts
-
-Die Verordnung vom 19. Januar 2016 über die Aufnahmebeschränkung an
-der Pädagogischen Hochschule Freiburg für das Schuljahr 2016/17 (SGF
+1
+Die Verordnung vom 28. November 2016 über die Aufnahmebeschränkung
+an der Pädagogischen Hochschule Freiburg für das Schuljahr 2017/18 (SGF
 433.14) wird aufgehoben.
 Art. 6
 Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2017 in Kraft.
+1
+Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
 2
+
+433.14
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+13.11.2017
+
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2018
+2017_092
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Beschluss
+13.11.2017
+
+3
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2018
+2017_092
