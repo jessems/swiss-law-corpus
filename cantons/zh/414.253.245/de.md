@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.245"
 title: "Studienordnung für den Masterstudiengang in Pflege an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2010-06-01"
-source: "https://zh.odat.ch/cc/414.253.245-069.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/414.253.245-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23767"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -48,38 +48,32 @@ Einzelheiten zum Studiengang, insbesondere zum Zulassungsverfahren, zur Eignungs
 
 # B. Zulassung zum Studium
 
-###### § 5 Zulassungsbedingungen – a. Allgemein
+###### § 5[^3] Zulassungsbedingungen – a. Allgemein
 
-Zugelassen werden können Bewerberinnen und Bewerber mit einem Abschluss Bachelor in Pflege mit einer Note von mindestens 5 gemäss Schweizer Notensystem (6–1).
+Zum Masterstudium wird zugelassen, wer über einen Schweizer Bachelorabschluss in Pflege verfügt.
 
-###### § 6 b. Äquivalenzprüfung
+###### § 6[^3] b. Äquivalenzprüfung
 
-<sup>1</sup> Aufnahmen von Bewerberinnen und Bewerbern ohne Bachelorabschluss in Pflege gemäss § 5 können in einem Äquivalenzverfahren geprüft werden.
+<sup>1</sup> Aufnahmen von Bewerberinnen und Bewerbern ohne Schweizer Bachelorabschluss in Pflege gemäss § 5 und aller Bewerberinnen und Bewerber mit einem ausländischen Bachelorabschluss in Pflege können in einem Äquivalenzverfahren geprüft werden.
 
-<sup>2</sup> Bewerberinnen und Bewerber, die in einem Äquivalenzverfahren geprüft werden, müssen im Besitz eines anerkannten berufsbefähigenden Abschlusses als dipl. Pflegefachperson sein und zusätzlich eine im Umfang und Inhalt dem Bachelor in Pflege äquivalente Fortbildung auf Hochschulniveau erfolgreich abgeschlossen haben. Diese schliesst insbesondere wissenschaftliches Arbeiten, klinisches Assessment und Englischkenntnisse ein.
+<sup>2</sup> Bewerberinnen und Bewerber, die in einem Äquivalenzverfahren geprüft werden, müssen die Bewilligung zum Tragen des Fachhochschultitels gemäss Art. 7 der Verordnung des WBF über den nachträglichen Erwerb des Fachhochschultitels[^4] (NTE) vorlegen oder im Besitz eines vom Schweizerischen Roten Kreuz (SRK) anerkannten berufsbefähigenden Abschlusses als dipl. Pflegefachperson sein und zusätzlich eine im Umfang und Inhalt dem Bachelor in Pflege äquivalente Fortbildung auf Hochschulniveau erfolgreich abgeschlossen haben. Diese schliesst insbesondere wissenschaftliches Arbeiten, klinisches Assessment und Englischkenntnisse ein.
 
-###### § 7 c. Fachliche Aufnahmeprüfung
+###### § 7[^3] c. Aufnahmeprüfung fachliche Eignung
 
-<sup>1</sup> Alle Bewerberinnen und Bewerber müssen eine Aufnahmeprüfung zur fachlichen Eignung durchlaufen.
+<sup>1</sup> Alle Bewerberinnen und Bewerber mit einem Schweizer Bachelorabschluss in Pflege, deren Abschlussnote weniger als 5,0 gemäss Schweizer Notensystem (6–1) beträgt, sowie alle Bewerberinnen und Bewerber gemäss § 6 müssen eine Aufnahmeprüfung fachliche Eignung bestehen.
 
-<sup>2</sup> Die Aufnahmeprüfung zur fachlichen Eignung besteht aus der Prüfung des Aufnahmedossiers und einem individuellen Eignungsgespräch.
+<sup>2</sup> Die Aufnahmeprüfung fachliche Eignung besteht aus der Prüfung des Aufnahmedossiers und einem individuellen Eignungsgespräch.
 
 <sup>3</sup> Es werden die folgenden Fähigkeiten überprüft:
 
 - a. Fach- und Methodenkompetenzen,
 - b. Vertiefungsrelevante Kompetenzen.
 
-<sup>4</sup> Die Kompetenzen werden bewertet.
+<sup>4</sup> Die Kompetenzen werden bewertet. Bewerberinnen und Bewerber haben die Aufnahmeprüfung fachliche Eignung bestanden, wenn die Kriterien gemäss Abs. 3 lit. a und b erfüllt werden.
 
 <sup>5</sup> Details zu Inhalt, Bewertung und Ablauf der Aufnahmeprüfung zur fachlichen Eignung werden im Anhang festgelegt.
 
-###### § 8 d. Zulassung zum Studium
-
-<sup>1</sup> Die Zulassung zum Studium setzt eine erfolgreiche Aufnahmeprüfung zur fachlichen Eignung voraus.
-
-<sup>2</sup> Bewerberinnen und Bewerber haben die Aufnahmeprüfung zur fachlichen Eignung bestanden, wenn die Kriterien gemäss § 7 Abs. 3 lit. a und b erfüllt werden.
-
-<sup>3</sup> Die Nichtzulassung aufgrund beschränkter Studienplätze bleibt vorbehalten.
+###### § 8[^5]
 
 # C. Studium
 
@@ -148,5 +142,27 @@ Der Masterstudiengang wird mit dem Titel «Master of Science ZFH in Pflege» abg
 
 Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. Juni 2010 in Kraft.
 
+# Anhang[^6] zur Studienordnung für den Masterstudiengang in Pflege an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für den Masterstudiengang in Pflege an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
+Zürcher Hochschule für Angewandte Wissenschaften
+
+Ressort Lehre
+
+Gertrudstrasse 15
+
+Postfach
+
+8400 Winterthur
+
+bezogen oder unter (
+
+www.zhaw.ch ) eingesehen werden.
+
 [^1]: OS 65, 242. Vom Fachhochschulrat genehmigt am 20. April 2010.
 [^2]: LS 414.252.3.
+[^3]: Fassung gemäss B vom 24. Oktober 2017 (OS 73, 49; ABl 2017-11-17). In Kraft seit 1. Januar 2018.
+[^4]: SR 414.711.5.
+[^5]: Aufgehoben durch B vom 24. Oktober 2017 (OS 73, 49; ABl 2017-11-17). In Kraft seit 1. Januar 2018.
+[^6]: Eingefügt durch B vom 24. Oktober 2017 (OS 73, 49; ABl 2017-11-17). In Kraft seit 1. Januar 2018.
