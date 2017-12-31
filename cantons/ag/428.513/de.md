@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/4380/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/4383/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verordnung
 Jugendlichen mit Behinderungen, die Sonderschulung
 sowie die besonderen Förder- und Stützmassnahmen
 (V Sonderschulung)
-Vom 8. November 2006 (Stand 1. Januar 2017)
+Vom 8. November 2006 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 15 Abs. 6, 28 Abs. 5, 29 Abs. 4, 29a Abs. 1, 58 Abs. 3 sowie 91
@@ -107,8 +107,9 @@ Zuständigkeit und Verfahren
 Die Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen entscheidet über
 die integrative Schulung beziehungsweise deren Weiterführung.
 2
-Der Schulpsychologische Dienst führt mit Einverständnis der Inhaber der elterlichen Sorge die notwendigen Abklärungen durch, ermittelt den Bildungs- und Förderbedarf des Kinds oder Jugendlichen mittels standardisiertem Abklärungsverfahren, erstellt einen Fachbericht und gibt eine Empfehlung zur künftigen Schulung ab.
-Abklärungen anderer Fachstellen und Fachpersonen können mitberücksichtigt werden. *
+Der Schulpsychologische Dienst führt die notwendigen Abklärungen durch, ermittelt den Bildungs- und Förderbedarf des Kinds oder Jugendlichen mittels standardisiertem Abklärungsverfahren, erstellt einen Fachbericht und gibt eine Empfehlung
+zur künftigen Schulung ab. Abklärungen anderer Fachstellen und Fachpersonen
+können mitberücksichtigt werden. *
 3
 …*
 4
@@ -287,8 +288,9 @@ Kultur und Sport. *
 4
 Bei Platzierungen in Sonderkindergärten und Sonderschulen, die ohne Zustimmung der zuständigen Schulpflege erfolgen, entfällt jede Leistungspflicht von Kanton und Gemeinden.
 § 17 * Abklärungen
-Der Schulpsychologische Dienst führt mit Einverständnis der Inhaber der elterlichen Sorge die notwendigen Abklärungen durch, ermittelt den Bildungs- und Förderbedarf des Kinds oder Jugendlichen mittels standardisiertem Abklärungsverfahren, erstellt einen Fachbericht und gibt eine Empfehlung zur künftigen Schulung ab.
-Abklärungen anderer Fachstellen und Fachpersonen können mitberücksichtigt werden. *
+Der Schulpsychologische Dienst führt die notwendigen Abklärungen durch, ermittelt den Bildungs- und Förderbedarf des Kinds oder Jugendlichen mittels standardisiertem Abklärungsverfahren, erstellt einen Fachbericht und gibt eine Empfehlung
+zur künftigen Schulung ab. Abklärungen anderer Fachstellen und Fachpersonen
+können mitberücksichtigt werden. *
 2
 …*
 1
@@ -982,6 +984,8 @@ Beschluss
 26.10.2016
 26.10.2016
 26.10.2016
+03.05.2017
+03.05.2017
 
 Inkrafttreten
 01.08.2011
@@ -1011,6 +1015,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
 
 Element
 § 38 Abs. 4
@@ -1040,6 +1046,8 @@ Titel 6.
 § 6 Abs. 3bis
 § 37 Abs. 2
 § 37 Abs. 3
+§ 4 Abs. 2
+§ 17 Abs. 1
 
 Änderung
 geändert
@@ -1069,6 +1077,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2011/3-22
@@ -1098,6 +1108,8 @@ AGS 2016/7-32
 AGS 2016/7-32
 AGS 2016/7-32
 AGS 2016/7-32
+AGS 2017/8-3
+AGS 2017/8-3
 
 15
 
@@ -1113,6 +1125,7 @@ Ingress
 § 3 Abs. 1, lit. d)
 § 3 Abs. 1, lit. e)
 § 3 Abs. 1, lit. e)
+§ 4 Abs. 2
 § 4 Abs. 2
 § 4 Abs. 2
 § 4 Abs. 3
@@ -1152,6 +1165,7 @@ Ingress
 § 16 Abs. 3
 § 17
 § 17 Abs. 1
+§ 17 Abs. 1
 § 17 Abs. 2
 § 19 Abs. 1
 § 19 Abs. 1
@@ -1165,8 +1179,6 @@ Ingress
 § 26 Abs. 2
 § 27 Abs. 1
 § 28 Abs. 2
-§ 30 Abs. 1
-§ 30 Abs. 3
 
 16
 
@@ -1181,6 +1193,7 @@ Beschluss
 27.04.2011
 07.11.2007
 27.04.2011
+03.05.2017
 07.11.2007
 27.04.2011
 27.04.2011
@@ -1218,6 +1231,7 @@ Beschluss
 07.11.2007
 07.11.2007
 27.04.2011
+03.05.2017
 27.04.2011
 19.08.2009
 27.04.2011
@@ -1231,8 +1245,6 @@ Beschluss
 27.04.2011
 27.04.2011
 27.04.2011
-27.06.2012
-14.03.2007
 
 Inkrafttreten
 01.08.2013
@@ -1245,6 +1257,7 @@ Inkrafttreten
 01.08.2011
 01.01.2008
 01.08.2011
+01.01.2018
 01.01.2008
 01.08.2011
 01.08.2011
@@ -1282,6 +1295,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.08.2011
+01.01.2018
 01.08.2011
 01.08.2010
 01.08.2011
@@ -1295,13 +1309,12 @@ Inkrafttreten
 01.08.2012
 01.08.2011
 01.08.2011
-01.08.2013
-01.05.2007
 
 Änderung
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1346,12 +1359,11 @@ geändert
 geändert
 totalrevidiert
 geändert
-aufgehoben
-geändert
 geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1373,6 +1385,7 @@ AGS 2007 S. 475
 AGS 2011/3-22
 AGS 2007 S. 475
 AGS 2011/3-22
+AGS 2017/8-3
 AGS 2007 S. 475
 AGS 2011/3-22
 AGS 2011/3-22
@@ -1410,6 +1423,7 @@ AGS 2012/6-7
 AGS 2007 S. 475
 AGS 2007 S. 475
 AGS 2011/3-22
+AGS 2017/8-3
 AGS 2011/3-22
 AGS 2010 S. 55
 AGS 2011/3-22
@@ -1423,11 +1437,11 @@ AGS 2011/3-22
 AGS 2011/3-22
 AGS 2011/3-22
 AGS 2011/3-22
-AGS 2012/7-16
-AGS 2007 S. 29
 
 428.513
 Element
+§ 30 Abs. 1
+§ 30 Abs. 3
 § 30 Abs. 3
 § 30 Abs. 4
 § 30 Abs. 4
@@ -1457,6 +1471,8 @@ Titel 6.
 § 45
 
 Beschluss
+27.06.2012
+14.03.2007
 27.04.2011
 27.04.2011
 27.06.2012
@@ -1486,6 +1502,8 @@ Beschluss
 27.04.2011
 
 Inkrafttreten
+01.08.2013
+01.05.2007
 01.08.2011
 01.08.2011
 01.08.2013
@@ -1525,6 +1543,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1544,6 +1564,8 @@ aufgehoben
 aufgehoben
 
 AGS Fundstelle
+AGS 2012/7-16
+AGS 2007 S. 29
 AGS 2011/3-22
 AGS 2011/3-22
 AGS 2012/7-16
