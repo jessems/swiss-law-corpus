@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "451.1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "de"
-version: "2016-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/451.1/versions/1788/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/451.1/versions/2275/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18760"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Natur- und Heimatschutz
 
 (kNHG)
 
-vom 13.11.1998 (Stand 01.01.2016)
+vom 13.11.1998 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -132,6 +132,14 @@ verordnet:
 
 <sup>3</sup> Das Konzept ist zu veröffentlichen und regelmässig zu aktualisieren.
 
+###### Art. 7b \* Vernehmlassung von kantonalen Organen
+
+<sup>1</sup> Für Bauvorhaben, die Bauten und Anlagen betreffen, die in einem Inventar des Bundes oder des Kantons erfasst sind, überweist die Gemeinde das Dossier an das Kantonale Bausekretariat, das die betroffenen Dienststellen konsultiert.
+
+<sup>2</sup> Alle Bauvorhaben innerhalb einer archäologischen Zone, die Terrainveränderungen bewirken oder spätere Ausgrabungen verunmöglichen, müssen der mit dem archäologischen Erbe beauftragten Dienststelle zur Vormeinung zugestellt werden.
+
+<sup>3</sup> Objekte, deren Schutz nicht geregelt ist, können im Baubewilligungsverfahren besonderen Bedingungen unterworfen werden.
+
 ###### Art. 8 Inventar der Schutzobjekte
 
 <sup>1</sup> Die Objekte von nationaler Bedeutung sind in den Bundesinventaren aufgeführt. \*
@@ -148,9 +156,11 @@ verordnet:
 
 <sup>2</sup> Der Kanton bestimmt die Schutzobjekte von kantonaler Bedeutung. Der Staatsrat regelt das Verfahren in Anwendung von Artikel 3.
 
-<sup>3</sup> Die Gemeinden bestimmen die Schutzobjekte von kommunaler Bedeutung im Rahmen ihrer Raumplanung und gemäss der Baugesetzgebung. Sie koordinieren die Klassierung der Objekte, welche mehrere Gemeinden betreffen.
+<sup>3</sup> Die Gemeinden bestimmen die Schutzobjekte von kommunaler Bedeutung und ersuchen um deren Klassierung. Der Staatsrat bestimmt das Verfahren. Falls nötig koordinieren sie die Klassierung der Objekte, die mehrere Gemeinden betreffen. \*
 
 <sup>4</sup> Das Klassierungsdossier präzisiert die Gründe für die kantonale oder kommunale Bedeutung der Inventarobjekte, sowie die voraussichtlichen finanziellen Auswirkungen der Klassierung.
+
+<sup>4<sup>bis</sup></sup> Von der öffentlichen Auflage des Dossiers bis zum rechtskräftigen Klassierungsentscheid darf am Zustand des zu klassierenden Objektes keinerlei Veränderung vorgenommen werden. \*
 
 <sup>5</sup> Die Unterlagen der Inventare sind für die zur Klassierung vorgesehenen Objekte öffentlich zugänglich mit dem Beginn des Verfahrens der Klassierung.
 
@@ -174,7 +184,7 @@ verordnet:
 
 <sup>3</sup> Alle Änderungen und Bauvorhaben betreffend die vom Kanton geschützten Objekte und deren unmittelbaren Umgebung erfordern eine Begutachtung der kantonalen Fachstelle.
 
-<sup>4</sup> Die Gemeinden regeln den Schutz der Objekte kommunaler Bedeutung gemäss der Spezialgesetzgebung, insbesondere der Bau- und Raumplanungsgesetzgebung.
+<sup>4</sup> Die Gemeinden regeln den Schutz der Objekte kommunaler Bedeutung gemäss der Raumplanungsgesetzgebung. Nach Erhalt der Vormeinung der zuständigen Dienststelle können die schutzwürdigen Objekte ausnahmsweise von Fall zu Fall innerhalb der Bauzone unter Schutz gestellt werden. \*
 
 ###### Art. 13 Geschützte Tiere und Pflanzen
 
@@ -560,6 +570,10 @@ CSW BO/Abl. 5/1999, 39/2000
 | 16.05.2013 | 01.01.2014 | Art. 34a | eingefügt | BO/Abl. 36/2013, 52/2013 |
 | 16.05.2013 | 01.01.2014 | Art. 35 Abs. 1 | geändert | BO/Abl. 36/2013, 52/2013 |
 | 07.03.2016 | 01.01.2016 | Art. 21 Abs. 3 | geändert | BO/Abl. 15/2016 |
+| 15.12.2016 | 01.01.2018 | Art. 7b | eingefügt | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 9 Abs. 3 | geändert | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 9 Abs. 4<sup>bis</sup> | eingefügt | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 12 Abs. 4 | geändert | BO/Abl. 1/2017, 31/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -572,10 +586,14 @@ CSW BO/Abl. 5/1999, 39/2000
 | Art. 6 Abs. 2 | 14.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
 | Art. 6a | 14.09.2011 | 01.01.2012 | eingefügt | BO/Abl. 38/2011, 52/2011 |
 | Art. 7a | 14.09.2011 | 01.01.2012 | eingefügt | BO/Abl. 38/2011, 52/2011 |
+| Art. 7b | 15.12.2016 | 01.01.2018 | eingefügt | BO/Abl. 1/2017, 31/2017 |
 | Art. 8 Abs. 1 | 14.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
 | Art. 8 Abs. 1<sup>bis</sup> | 14.09.2011 | 01.01.2012 | eingefügt | BO/Abl. 38/2011, 52/2011 |
 | Art. 8 Abs. 1<sup>ter</sup> | 14.09.2011 | 01.01.2012 | eingefügt | BO/Abl. 38/2011, 52/2011 |
+| Art. 9 Abs. 3 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
+| Art. 9 Abs. 4<sup>bis</sup> | 15.12.2016 | 01.01.2018 | eingefügt | BO/Abl. 1/2017, 31/2017 |
 | Art. 9 Abs. 6 | 14.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
+| Art. 12 Abs. 4 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
 | Art. 16 Abs. 1 | 14.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
 | Art. 16 Abs. 2 | 14.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
 | Art. 17 | 14.09.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 38/2011, 52/2011 |
