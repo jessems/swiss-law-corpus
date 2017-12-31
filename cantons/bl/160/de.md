@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "160"
 title: "Gesetz über den Ombudsman"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/11709/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/213003/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3006"
 format: "pdf"
 ---
@@ -15,7 +15,8 @@ format: "pdf"
 
 Gesetz
 über den Ombudsman
-Vom 23. Juni 1988 (Stand 1. Januar 2011)
+Vom 23. Juni 1988 (Stand 1. Januar 2018)
+
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 88 und 89 der Verfassung des Kantons Basel-Landschaft
 vom 17. Mai 19841),
@@ -78,7 +79,7 @@ die Landeskirchen und die vom Kanton anerkannten Religionsgemeinschaften.
 § 3
 Wahl
 1
-Der Landrat wählt den Ombudsman und dessen Stellvertretung mit dem ab soluten Mehr seiner Mitglieder. Eine landrätliche Spezialkommission von
+Der Landrat wählt den Ombudsman und dessen Stellvertretung mit dem absoluten Mehr seiner Mitglieder. Eine landrätliche Spezialkommission von
 13 Mitgliedern bereitet die Wahl vor und stellt Antrag. *
 2
 Wählbar sind alle mündigen und stimmberechtigten Personen mit Schweizerbürgerrecht und Wohnsitz im Kanton Basel-Landschaft.
@@ -115,7 +116,36 @@ GS 29.704
 § 6
 Mitarbeiter
 1
-Der Ombudsman wählt seine Mitarbeiter im Rahmen des vom Landrat bewilligten Voranschlages. Sie arbeiten ausschliesslich nach seinen Weisungen.
+Der Ombudsman wählt seine Mitarbeiter im Rahmen des vom Landrat beschlossenen Budgetkredits. Sie arbeiten ausschliesslich nach seinen Weisungen. *
+§ 6a *
+Haushaltführung
+1
+Für die Haushaltführung des Ombudsman gilt die Finanzhaushaltgesetzgebung, soweit dieses Gesetz keine besonderen Vorschriften enthält.
+2
+Der Ombudsman:
+a.
+verfügt in eigener Kompetenz über die vom Landrat beschlossenen Budgetkredite;
+b.
+beschliesst in eigener Kompetenz über Kreditüberschreitungen und Kreditübertragungen;
+c.
+bewilligt in eigener Kompetenz die Ausgaben, für die nicht der Landrat
+zuständig ist;
+d.
+sorgt für ein zweckmässiges Controlling.
+3
+Nachtragskreditbegehren des Ombudsman werden dem Landrat unverändert
+unterbreitet.
+4
+Der Regierungsrat kann dem Landrat Antrag auf Änderung der Nachtragkreditbegehren des Ombudsman stellen.
+§ 6b *
+Aufgaben- und Finanzplan
+1
+Der Ombudsman erstellt seinen eigenen Aufgaben- und Finanzplan.
+2
+Der Regierungsrat übernimmt den Aufgaben- und Finanzplan des Ombudsman unverändert in denjenigen des Kantons.
+3
+Er kann dem Landrat Antrag auf Änderung des Aufgaben- und Finanzplans
+des Ombudsman stellen.
 § 7
 Ausstand und Stellvertretung
 1
@@ -126,6 +156,16 @@ entscheidet selbst über seinen Ausstand. *
 Treten der Ombudsman und dessen Stellvertretung in Ausstand, wählt der
 Landrat auf Antrag des Büros eine Stellvertreterin oder einen Stellvertreter. Für
 die Wahl ist das einfache Mehr der Stimmenden erforderlich. *
+
+1) GS 34.0161, SGS 170
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.704
+
+4
+
+160
 
 4 Verfahren
 § 8
@@ -152,17 +192,6 @@ a.
 der Ombudsman bei Einzelfallanliegen;
 b.
 der Landrat oder seine Kommission bei Anliegen genereller Art.
-
-1) GS 34.0161, SGS 170
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.704
-
-4
-
-160
-
 § 9
 Untersuchung
 1
@@ -181,13 +210,22 @@ Erledigung
 Der Ombudsman kann:
 a.
 dem Gesuchsteller für sein weiteres Verhalten Rat erteilen;
-*
-b.
-die Angelegenheit mit den Behörden besprechen und allenfalls Dritte zu
+b. * die Angelegenheit mit den Behörden besprechen und allenfalls Dritte zu
 Besprechungen beiladen;
 c.
 eine schriftliche Empfehlung zuhanden der beteiligten Behörden abgeben. Er stellt diese Empfehlung auch der vorgesetzten Behörde, dem Gesuchsteller und nach seinem Ermessen weiteren Behörden und Beteiligten zu.
+2) SR 312.0
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.704
+
+5
+
+160
+
 1 bis
+
 Gibt der Ombudsman einer Behörde eine Empfehlung ab, informiert diese
 den Ombudsman und allenfalls die Gesuchstellenden in der Regel innert 4 Wochen, welche Schlüsse sie daraus zieht. *
 2
@@ -211,16 +249,6 @@ Der Amtsbericht bedarf der Genehmigung durch den Landrat.
 4
 Der Ombudsman kann jederzeit dem Landrat, dem Regierungsrat, dem
 Kantonsgericht und den Gemeindebehörden Einzelberichte vorlegen. *
-2) SR 312.0
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.704
-
-160
-
-5
-
 § 13 *
 Anhörung
 1
@@ -237,21 +265,33 @@ Tatsachen, die ihn zur Verschwiegenheit verpflichten.
 Änderung des Gerichtsverfassungsgesetzes
 1
 Das Gesetz vom 30. Oktober 19411) betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ... 2)
+
+1) SGS 170, GS 18.672
+2) GS 29.707
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.704
+
+160
+
+6
+
 § 16
 Änderung der ZPO
 1
-Das Gesetz vom 21. September 19613) betreffend die Zivilprozessordnung
-(ZPO) wird wie folgt geändert: ... 4)
+Das Gesetz vom 21. September 1961 3) betreffend die Zivilprozessordnung
+(ZPO) wird wie folgt geändert: ...4)
 § 17
 Änderung der StPO
 1
 Das Gesetz vom 30. Oktober 19415) betreffend die Strafprozessordnung
-(StPO) wird wie folgt geändert: ... 6)
+(StPO) wird wie folgt geändert: ...6)
 § 18
 Änderung des Beamtengesetzes
 1
 Das Gesetz vom 5. Juni 1978 7) über den öffentlichen Dienst (Beamtengesetz)
-wird wie folgt geändert: ... 8)
+wird wie folgt geändert: ...8)
 
 G. Übergangsbestimmung
 § 19
@@ -259,8 +299,12 @@ Erste Amtsperiode
 1
 Die erste Amtsperiode des Ombudsman dauert bis zum 31. März 1990.
 
-1)
-2)
+H. Inkrafttreten
+§ 20
+Inkrafttreten
+1
+Dieses Gesetz tritt am 1. Januar 1989 in Kraft.
+
 3)
 4)
 5)
@@ -268,28 +312,12 @@ Die erste Amtsperiode des Ombudsman dauert bis zum 31. März 1990.
 7)
 8)
 
-SGS 170, GS 18.672
-GS 29.707
 SGS 221, GS 22.34
 GS 29.707
 SGS 251, GS 18.609
 GS 29.707
 SGS 150, GS 26.784
 GS 29.708
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.704
-
-6
-
-160
-
-H. Inkrafttreten
-§ 20
-Inkrafttreten
-1
-Dieses Gesetz tritt am 1. Januar 1989 in Kraft.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -450,6 +478,46 @@ geändert
 
 GS 37.98
 
+01.06.2017
+
+01.01.2018
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 6a
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 6b
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2017.063
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.704
@@ -518,6 +586,36 @@ GS 36.1129
 eingefügt
 
 GS 36.1129
+
+§ 6 Abs. 1
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
+§ 6a
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
+
+§ 6b
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
 
 § 7 Abs. 1
 
@@ -609,6 +707,16 @@ totalrevidiert
 
 GS 34.185
 
+Anhang 1
+
+01.06.2017
+
+01.01.2018
+
+Name und Inhalt geändert
+
+GS 2017.063
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.704
@@ -646,6 +754,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+01.06.2017
+
+2017.063
+
+01.01.2018
+
+LRV 2015-435
 
 12.03.2009
 
