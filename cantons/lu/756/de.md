@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "756"
 title: "Strassenverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/756/versions/2761/show_as_json"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/756/versions/3173/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11299"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Strassenverordnung \*
 
 (StrV)
 
-vom 19.01.1996 (Stand 01.01.2014)
+vom 19.01.1996 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -56,6 +56,11 @@ beschliesst:
 - g. bewilligt bei Kantonsstrassen Ausnahmen von den gesetzlichen Strassenabständen (§ 88 Abs. 1 des Strassengesetzes),
 - h. legt bei Kantonsstrassen Sichtzonen auf das angrenzende Land (§ 90 Abs. 4 des Strassengesetzes),
 - i . \* …
+
+<sup>5</sup> Die Dienststelle Umwelt und Energie \*
+
+- a. nimmt die im Einführungsgesetz zum Bundesgesetz über den Umweltschutz der Strassenverwaltungsbehörde übertragenen Aufgaben und Befugnisse für die Einhaltung der Vorschriften gegen den Lärm bei der Errichtung oder Änderung von Strassenverkehrsanlagen wahr (§ 18 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz, EGUSG, vom 30. März 1998[^6]),
+- b. führt die Sanierung bestehender Verkehrsanlagen durch und vollzieht die Schallschutzmassnahmen an bestehenden Gebäuden (§ 18 EGUSG).
 
 # 2 Strassenklassen \*
 
@@ -152,7 +157,7 @@ insgesamt jedoch höchstens 25 Prozent des Bezugswertes.
 
 ###### § 9 ... \*
 
-<sup>1</sup> Die interessierten Grundeigentümer haben sich zu einer Genossenschaft nach den §§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 (EGZGB)[^6] zusammenzuschliessen, soweit es für den Bau und Unterhalt einer Güterstrasse oder einer Privatstrasse erforderlich ist. Kommt ein freiwilliger Zusammenschluss nicht zustande, beschliesst die Gemeinde die Gründung einer Genossenschaft. \*
+<sup>1</sup> Die interessierten Grundeigentümer haben sich zu einer Genossenschaft nach den §§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 (EGZGB)[^7] zusammenzuschliessen, soweit es für den Bau und Unterhalt einer Güterstrasse oder einer Privatstrasse erforderlich ist. Kommt ein freiwilliger Zusammenschluss nicht zustande, beschliesst die Gemeinde die Gründung einer Genossenschaft. \*
 
 <sup>2</sup> Jedes beteiligte Grundstück ergibt eine Stimme. Sind mehrere beteiligte Grundstücke in einer Hand vereinigt, hat deren Eigentümer nur eine Stimme, sofern die Statuten nichts anderes vorsehen.
 
@@ -195,7 +200,7 @@ insgesamt jedoch höchstens 25 Prozent des Bezugswertes.
 
 ###### § 10b \* Koordination
 
-<sup>1</sup> Ist der Entscheid der Gemeinde nach § 66 Absatz 1 oder die Projektbewilligung nach § 71b Absatz 1 des Strassengesetzes mit weiteren Bewilligungen oder Verfügungen in der gleichen Sache zu koordinieren, finden die Vorschriften in § 65 der Planungs- und Bauverordnung vom 27. November 2001[^7] sinngemäss Anwendung.
+<sup>1</sup> Ist der Entscheid der Gemeinde nach § 66 Absatz 1 oder die Projektbewilligung nach § 71b Absatz 1 des Strassengesetzes mit weiteren Bewilligungen oder Verfügungen in der gleichen Sache zu koordinieren, finden die Vorschriften in § 65 der Planungs- und Bauverordnung vom 27. November 2001[^8] sinngemäss Anwendung.
 
 ###### § 10c \* Einsprachen
 
@@ -245,9 +250,9 @@ insgesamt jedoch höchstens 25 Prozent des Bezugswertes.
 
 ###### § 13b \* Bauliche Massnahmen innerhalb von Projektierungszonen
 
-<sup>1</sup> Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Projektierungszonen finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und Baugesetz vom 7. März 1989[^8], im Strassengesetz, im Weggesetz vom 23. Oktober 1990[^9] oder im Wasserbaugesetz vom 30. Januar 1979[^10] sinngemäss Anwendung. Gleiches gilt für die weiteren vom Bundesrat gestützt auf Artikel 15 Absatz 1 des Bundesgesetzes über die Nationalstrassen der Bewilligungspflicht unterstellten Verfügungen über das Grundeigentum.
+<sup>1</sup> Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Projektierungszonen finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und Baugesetz vom 7. März 1989[^9], im Strassengesetz, im Weggesetz vom 23. Oktober 1990[^10] oder im Wasserbaugesetz vom 30. Januar 1979[^11] sinngemäss Anwendung. Gleiches gilt für die weiteren vom Bundesrat gestützt auf Artikel 15 Absatz 1 des Bundesgesetzes über die Nationalstrassen der Bewilligungspflicht unterstellten Verfügungen über das Grundeigentum.
 
-<sup>2</sup> Bei widerrechtlichen baulichen Massnahmen innerhalb der Projektierungszonen sorgt die Behörde, die dafür nach den in Absatz 1 angeführten Erlassen jeweils zuständig ist, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^11] für die Wiederherstellung des rechtmässigen Zustandes.
+<sup>2</sup> Bei widerrechtlichen baulichen Massnahmen innerhalb der Projektierungszonen sorgt die Behörde, die dafür nach den in Absatz 1 angeführten Erlassen jeweils zuständig ist, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^12] für die Wiederherstellung des rechtmässigen Zustandes.
 
 ###### § 13c \* Generelle Projekte
 
@@ -265,7 +270,7 @@ insgesamt jedoch höchstens 25 Prozent des Bezugswertes.
 
 ###### § 13e \* Landerwerb
 
-<sup>1</sup> Das für den Bau der Nationalstrassen erforderliche Land ist freihändig zu erwerben, soweit eine Einigung über angemessene Erwerbsbedingungen erzielt werden kann. Die Dienststelle Immobilien[^12] arbeitet die Landerwerbsverträge aus und legt diese der zuständigen Behörde zum Beschluss vor.
+<sup>1</sup> Das für den Bau der Nationalstrassen erforderliche Land ist freihändig zu erwerben, soweit eine Einigung über angemessene Erwerbsbedingungen erzielt werden kann. Die Dienststelle Immobilien[^13] arbeitet die Landerwerbsverträge aus und legt diese der zuständigen Behörde zum Beschluss vor.
 
 <sup>2</sup> Verfügt der Regierungsrat die Durchführung eines Landumlegungsverfahrens (Art. 36 des Bundesgesetzes über die Nationalstrassen), finden in Ergänzung zu den bundesrechtlichen Vorschriften die §§ 86 ff. des Planungs- und Baugesetzes zur Landumlegung sinngemäss Anwendung. Die Dienststelle Verkehr und Infrastruktur nimmt die im Planungs- und Baugesetz der Gemeinde übertragenen Aufgaben und Befugnisse wahr. \*
 
@@ -289,10 +294,10 @@ insgesamt jedoch höchstens 25 Prozent des Bezugswertes.
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Verordnung über die Festlegung der Kantonsstrassen I. und II. Klasse und der Gemeindestrassen I. Klasse in der Stadt Luzern sowie die Staatsbeiträge an die Unterhaltskosten dieser Strassen vom 7. Juli 1987[^13],
-- b. Beschluss über die Neufestlegung des Netzes der Gemeindestrassen vom 12. Juni 1967[^14].
+- a. Verordnung über die Festlegung der Kantonsstrassen I. und II. Klasse und der Gemeindestrassen I. Klasse in der Stadt Luzern sowie die Staatsbeiträge an die Unterhaltskosten dieser Strassen vom 7. Juli 1987[^14],
+- b. Beschluss über die Neufestlegung des Netzes der Gemeindestrassen vom 12. Juni 1967[^15].
 
-###### § 15 Änderung von Erlassen[^15]
+###### § 15 Änderung von Erlassen[^16]
 
 ###### § 16 Inkrafttreten
 
@@ -312,6 +317,7 @@ K 1996 163 | G 1996 19
 | § 1 Abs. 1, b. | 30.11.2007 | 01.01.2008 | geändert | G 2007 415 |
 | § 1 Abs. 2, c . | 30.11.2007 | 01.01.2008 | aufgehoben | G 2007 415 |
 | § 1 Abs. 4, i . | 30.11.2007 | 01.01.2008 | aufgehoben | G 2007 415 |
+| § 1 Abs. 5 | 26.09.2017 | 01.01.2018 | eingefügt | G 2017-097 |
 | Titel 2 | 23.03.2004 | 01.04.2004 | geändert | G 2004 219 |
 | § 1a | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 219 |
 | § 1a Abs. 2 | 20.10.2009 | 01.01.2010 | geändert | G 2009 309 |
@@ -385,19 +391,21 @@ K 1996 163 | G 1996 19
 | 20.10.2009 | 01.01.2010 | § 1a Abs. 2 | geändert | G 2009 309 |
 | 20.10.2009 | 01.01.2010 | § 1a Abs. 3 | geändert | G 2009 309 |
 | 29.10.2013 | 01.01.2014 | § 5 Abs. 1, a. | geändert | G 2013 523 |
+| 26.09.2017 | 01.01.2018 | § 1 Abs. 5 | eingefügt | G 2017-097 |
 
 [^1]: SR 725.11
 [^2]: SRL Nr. 755
 [^3]: SRL Nr. 755. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^4]: SR 725.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^5]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde in den §§ 1 und 10a die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
-[^6]: SRL Nr. 200
-[^7]: SRL Nr. 736
-[^8]: SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^9]: SRL Nr. 758a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^10]: SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^11]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^12]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
-[^13]: G 1987 173 (SRL Nr. 756a)
-[^14]: V XVII 353 (SRL Nr. 757)
-[^15]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^6]: SRL Nr. 700
+[^7]: SRL Nr. 200
+[^8]: SRL Nr. 736
+[^9]: SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^10]: SRL Nr. 758a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^11]: SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^12]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^13]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
+[^14]: G 1987 173 (SRL Nr. 756a)
+[^15]: V XVII 353 (SRL Nr. 757)
+[^16]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
