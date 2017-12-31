@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/331/3"
 title: "Ausführungsbestimmungen über die Fischerei im Linthkanal"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/331/3/versions/932/show_as_json"
+version: "2018-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/331/3/versions/1962/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7143"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VI E/331/3
 
 Ausführungsbestimmungen über die Fischerei im Linthkanal
 
-Vom 14.06.2010 (Stand 01.01.2011)
+Vom 14.06.2010 (Stand 01.01.2018)
 
 Die Fischereikommission für den Zürichsee, Linthkanal und Walensee,
 
@@ -89,7 +89,7 @@ beschliesst:
 <sup>1</sup> Es gelten folgende Schonzeiten:
 
 - a. Forelle: 1. Oktober bis 31. Januar;
-- b. Äsche: 1. Februar bis 31. Mai;
+- b. \* Äsche: 1. Januar bis 31. Mai;
 - c. Felchen: 1. Dezember bis 31. Januar.
 
 ###### Art. 9 Schonmasse
@@ -97,7 +97,7 @@ beschliesst:
 <sup>1</sup> Die gefangenen Fische müssen von der Kopfspitze bis zum Ende der natürlich ausgebreiteten Schwanzflosse folgende Mindestmasse aufweisen:
 
 - a. Forelle: 32 cm;
-- b. Äsche: 32 cm;
+- b. \* Äsche: 35 cm;
 - c. Felchen: 25 cm.
 
 ###### Art. 10 Fangzeiten
@@ -179,11 +179,15 @@ SBE XI/8 497
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 14.06.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/8 497 |
+| 16.06.2017 | 01.01.2018 | Art. 8 Abs. 1, b. | geändert | SBE 2017 24 |
+| 16.06.2017 | 01.01.2018 | Art. 9 Abs. 1, b. | geändert | SBE 2017 24 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.06.2010 | 01.01.2011 | Erstfassung | SBE XI/8 497 |
+| Art. 8 Abs. 1, b. | 16.06.2017 | 01.01.2018 | geändert | SBE 2017 24 |
+| Art. 9 Abs. 1, b. | 16.06.2017 | 01.01.2018 | geändert | SBE 2017 24 |
 
 [^1]: GS VI E/331/1
