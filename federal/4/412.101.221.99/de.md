@@ -4,8 +4,8 @@ sr: "412.101.221.99"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/628"
 title: "Verordnung des SBFI vom 10. September 2013 über die berufliche Grundbildung Entwässerungspraktikerin/Entwässerungspraktiker mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/628/20140101/de/xml/fedlex-data-admin-ch-eli-cc-2013-628-20140101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/628/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2013-628-20180101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Entwässerungspraktikerin/Entwässerungspraktiker <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 10. September 2013 (Stand am 1. Januar 2014)
+vom 10. September 2013 (Stand am 1. Januar 2018)
 
 | 52505 | Entwässerungspraktikerin EBA/ Entwässerungspraktiker EBA Agente d’entretien en assainissement AFP/ Agent d’entretien en assainissement AFP Addetta allo smaltimento delle acque CFP/ Addetto allo smaltimento delle acque CFP |
 |---|---|
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO),
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1] (BBG), auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:*[^4]*
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -74,27 +74,17 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 5
+###### Art. 5[^5]
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup>
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-- a.
-  Arbeiten, die mit gesundheitsgefährdenden physikalischen Einwirkungen verbunden sind, namentlich:
-  - 1. Arbeiten bei extremer Hitze, Kälte oder erheblicher Nässe,
-  - 2. Arbeiten, die mit erheblichen Stössen, erheblichem Lärm oder Erschütterungen verbunden sind.
-- b. Arbeiten mit gesundheitsgefährdenden biologischen Agenzien, namentlich Mikroorganismen der Gruppen 3 und 4 nach der Verordnung vom 25. August 1999[^4] über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen;
-- c. Arbeiten mit gesundheitsgefährdenden chemischen Agenzien, die mit einem der folgenden R-Sätze nach der Chemikalienverordnung vom 18. Mai 2005[^5] versehen sind: R39, R42, R43, R40, R45, R46, R48, R60 und R61;
-- d. Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche sie wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können;
-- e. Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht;
-- f. Arbeiten unter Tag, unter Wasser, in gefährlichen Höhen, in engen Räumen oder bei Einsturzgefahr.
-
-<sup>4</sup> Voraussetzung ist eine den erhöhten Gefährdungen angepasste verstärkte Ausbildung, Anleitung und Überwachung; diese werden in Leistungszielen zu Arbeitssicherheit und Gesundheitsschutz im Bildungsplan festgelegt.
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -308,7 +298,7 @@ Sie hat folgende Aufgaben:
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: SR 822.115
-[^4]: SR 832.321
-[^5]: SR 813.11
+[^4]: Fassung gemäss Ziff. I 147 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 147 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^6]: SR 412.101.241
 [^7]: SR 412.101.241
