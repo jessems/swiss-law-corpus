@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "520.120"
 title: "Beschluss über die von der Dienststelle für zivile Sicherheit und Militär erhobenen Kosten und Gebühren"
 lang: "fr"
-version: "2014-01-31"
-source: "https://www.lexfind.ch/tolv/100332/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/100335/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19580"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Arrêté
 fixant les frais et émoluments perçus par le
 Service de la sécurité civile et militaire
-du 18.12.2013 (état 31.01.2014)
+du 18.12.2013 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 alinéa 3 de la Constitution cantonale;
@@ -73,24 +73,22 @@ Art. 2
 Tarif des frais d'intervention de la protection civile en faveur de
 la collectivité sur le plan cantonal
 
-Le tarif des frais d'intervention de la protection civile, en faveur de la collectivité et prestations en faveur de tiers (services d'ordre ou de circulation
-lors de manifestations privées, sportives ou autres) est arrêté comme suit:
+Le tarif des frais d'intervention de la protection civile en faveur de la collectivité et prestations en faveur de tiers (services d'ordre ou de circulation
+lors de manifestations privées, sportives ou autres) est arrêté comme
+suit: *
 1
 
 a)
-b)
-c)
-d)
-e)
-f)
 
 tarif journalier par participant pour les interventions sur le plan cantonal: 60 francs;
+b)
 tarif horaire par participant engagé (pose et retrait de signaux routiers): 15 francs;
-tarif kilométrique par véhicule léger: 2 francs;
-tarif kilométrique par véhicule tous-terrains: 3 francs;
+c) * tarif kilométrique par véhicule léger: 1 franc;
+d) * tarif kilométrique par véhicule tous-terrains: 1.5 franc;
+e)
 tarif kilométrique pour autre véhicule frais effectifs;
+f)
 frais d'établissement de décision: 250 francs.
-
 Les tarifs prévus ci-devant ne sont pas applicables aux communes municipales du canton.
 2
 
@@ -111,15 +109,15 @@ national sont supportés par la Confédération.
 
 2
 
+2
+
 Ces frais peuvent être calculés au forfait.
 
+520.120
 3
 
 Les autres frais sont supportés par le requérant.
 
-2
-
-520.120
 Art. 4
 1
 
@@ -174,13 +172,6 @@ Le présent arrêté entre en vigueur dès sa publication au Bulletin officiel.
 
 Tableau des modifications par date de décision
 Décision
-18.12.2013
-
-4
-
-Entrée en
-vigueur
-31.01.2014
 
 Elément
 
@@ -188,12 +179,39 @@ Modification
 
 Source publication
 
+18.12.2013
+
+Entrée en
+vigueur
+31.01.2014
+
 Acte législatif
+
+BO/Abl. 5/2014
+
+20.12.2017
+20.12.2017
+20.12.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+
+Art. 2 al. 1
+Art. 2 al. 1, c)
+Art. 2 al. 1, d)
 
 première
 version
+modifié
+modifié
+modifié
 
-BO/Abl. 5/2014
+4
+
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
 
 520.120
 
@@ -210,13 +228,31 @@ Entrée en
 vigueur
 31.01.2014
 
+Art. 2 al. 1
+Art. 2 al. 1, c)
+Art. 2 al. 1, d)
+
+20.12.2017
+20.12.2017
+20.12.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+
 Modification
 
 Source publication
 
 première
 version
+modifié
+modifié
+modifié
 
 BO/Abl. 5/2014
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
 
 5
