@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Bundesgesetz vom 20. Juni 2003 über das Jugendstrafrecht (Jugendstrafgesetz, JStG)"
 short: "JStG"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-551-20160701-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-551-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 311.1
 
 (Jugendstrafgesetz, JStG)
-vom 20. Juni 2003 (Stand am 1. Juli 2016)
+vom 20. Juni 2003 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 123 der Bundesverfassung1,
@@ -152,7 +152,7 @@ Verfahren gegen Jugendliche eingeleitet, bevor die nach Vollendung des 18. Alter
 2
 
 Eingefügt durch Ziff. I 2 des BG vom 26. Sept. 2014 über das Informationsrecht des
-Opfers in Kraft seit 1. Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
+Opfers, in Kraft seit 1. Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
 Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 (Unverjährbarkeit sexueller und
 pornografischer Straftaten an Kindern vor der Pubertät), in Kraft seit 1. Jan. 2013
 (AS 2012 5951; BBl 2011 5977).
@@ -475,7 +475,7 @@ des Zivilrechts übertragen, wenn dafür wichtige Gründe bestehen, namentlich w
 23
 24
 
-Fassung gemäss Anhang Ziff. 2 der BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Juli 2016 (AS 2016 1249; BBl 2012 4721).
+Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Juli 2016 (AS 2016 1249; BBl 2012 4721).
 Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und
 Kindesrecht; AS 2011 725) am 1. Jan. 2013: Kindesschutzmassnahmen.
 SR 311.0
@@ -680,22 +680,24 @@ Auf Gesuch des Jugendlichen kann die urteilende Behörde einen Freiheitsentzug b
 zu drei Monaten in eine persönliche Leistung von gleicher Dauer umwandeln, ausser
 wenn der Freiheitsentzug an Stelle nicht erbrachter persönlicher Leistungen ausgesprochen wurde. Die Umwandlung kann sofort für die ganze Dauer oder nachträglich für den Rest des Freiheitsentzuges angeordnet werden.
 Art. 27
-1 Der
 
 c. Vollzug
 
+1 Der
+
 Freiheitsentzug bis zu einem Jahr kann in Form der Halbgefangenschaft
 (Art. 77b StGB27) vollzogen werden. Der Freiheitsentzug bis zu einem Monat kann
-entweder tageweise (Art. 79 Abs. 2 StGB) oder in Form der Halbgefangenschaft
-vollzogen werden.
+auch tageweise vollzogen werden. Dabei wird die Strafe in mehrere Vollzugsabschnitte aufgeteilt, die auf Ruhe- oder Ferientage des Jugendlichen fallen.28
 
 26
 27
+28
 
 10
 
 SR 311.0
 SR 311.0
+Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
 
 Jugendstrafgesetz
 
@@ -715,7 +717,7 @@ bedarf und für sie zugänglich ist.
 5 Dauert der Freiheitsentzug länger als ein Monat, so begleitet eine geeignete, von
 
 der Einrichtung unabhängige Person den Jugendlichen und hilft ihm, seine Interessen wahrzunehmen.
-6 Für den Vollzug von Strafen können private Einrichtungen beigezogen werden.28
+6 Für den Vollzug von Strafen können private Einrichtungen beigezogen werden.29
 
 Art. 28
 
@@ -733,7 +735,7 @@ Vollzugsbehörde beabsichtigt, die bedingte Entlassung zu verweigern.
 3 Ist der Freiheitsentzug nach Artikel 25 Absatz 2 verhängt worden, so entscheidet
 
 die Vollzugsbehörde nach Anhörung einer Kommission nach Artikel 62d Absatz 2
-StGB29.
+StGB30.
 4 Wird die bedingte Entlassung verweigert, so hat die zuständige Behörde mindes-
 
 tens einmal halbjährlich neu zu prüfen, ob sie gewährt werden kann.
@@ -751,8 +753,8 @@ Vollzugsbehörde kann dem bedingt entlassenen Jugendlichen Weisungen
 erteilen. Diese betreffen insbesondere die Teilnahme an Freizeitveranstaltungen, die
 Wiedergutmachung des Schadens, den Besuch von Lokalen, das Führen eines Motorfahrzeuges oder die Abstinenz von Stoffen, die das Bewusstsein beeinträchtigen.
 
-28
 29
+30
 
 Eingefügt durch Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, in
 Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
@@ -797,7 +799,7 @@ die Verlängerung erst nach Ablauf der Probezeit, so beginnt sie am Tag der Anor
 4 Die Rückversetzung darf nicht mehr angeordnet werden, wenn seit dem Ablauf der
 
 Probezeit zwei Jahre vergangen sind.
-5 Ist für die Beurteilung der neuen Tat das StGB30 anwendbar, so wendet die urtei-
+5 Ist für die Beurteilung der neuen Tat das StGB31 anwendbar, so wendet die urtei-
 
 lende Behörde bezüglich des Widerrufs Artikel 89 StGB an.
 Art. 32
@@ -817,7 +819,7 @@ Freiheitsentzug nicht mehr vollzogen.
 urteilende Behörde, ob und wieweit der Freiheitsentzug noch zu vollziehen ist.
 Dabei ist die mit der Unterbringung verbundene Freiheitsbeschränkung anzurechnen.
 
-30
+31
 
 12
 
@@ -897,7 +899,7 @@ c.
 einem Jahr, wenn die Tat nach dem für Erwachsene anwendbaren Recht mit
 einer andern Strafe bedroht ist.
 
-2 Bei Straftaten nach den Artikeln 111–113, 122, 189–191, 195 und 196 StGB31, die
+2 Bei Straftaten nach den Artikeln 111–113, 122, 189–191, 195 und 196 StGB32, die
 
 sich gegen ein Kind unter 16 Jahren richten, dauert die Verfolgungsverjährung in
 jedem Fall mindestens bis zum vollendeten 25. Lebensjahr des Opfers. Dies gilt
@@ -922,12 +924,12 @@ zwei Jahren, wenn eine andere Strafe ausgesprochen wurde.
 wenn der verurteilte Jugendliche das 25. Altersjahr vollendet.
 
 5. Kapitel: …
-Art. 38–4332
+Art. 38–4333
 
 6. Kapitel: Schlussbestimmungen
 1. Abschnitt: Änderung bisherigen Rechts
 Art. 44
-…33
+…34
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 45
@@ -936,13 +938,13 @@ Kinder im Alter zwischen sieben und zehn Jahren
 
 1 Erziehungsmassnahmen, besondere Behandlungen und Disziplinarstrafen, die nach
 
-den bisherigen Artikeln 84, 85 oder 87 StGB34 gegenüber Kindern, die zur Tatzeit
+den bisherigen Artikeln 84, 85 oder 87 StGB35 gegenüber Kindern, die zur Tatzeit
 das 10. Altersjahr noch nicht vollendet hatten, angeordnet und nicht oder nur teil-
 
-31
 32
 33
 34
+35
 
 14
 
@@ -960,13 +962,13 @@ weise vollzogen wurden, werden nach dem Inkrafttreten dieses Gesetzes nicht mehr
 vollzogen.
 2 Liegen Anzeichen dafür vor, dass das Kind besondere Hilfe benötigt, so benach-
 
-richtigt die vollziehende Behörde die Vormundschaftsbehörde35 oder die durch das
+richtigt die vollziehende Behörde die Vormundschaftsbehörde36 oder die durch das
 kantonale Recht bezeichnete Fachstelle für Jugendhilfe.
 Art. 46
 
 Vollzug des Freiheitsentzugs
 
-1 Auf Jugendliche, die nach dem bisherigen Artikel 95 Ziffer 1 Absatz 1 StGB36 zu
+1 Auf Jugendliche, die nach dem bisherigen Artikel 95 Ziffer 1 Absatz 1 StGB37 zu
 
 einer Einschliessung verurteilt wurden, sind die folgenden Bestimmungen dieses
 Gesetzes anwendbar:
@@ -990,7 +992,7 @@ die Artikel 28–31 über die bedingte Entlassung.
 2 Bis die Kantone die notwendigen Einrichtungen zum Vollzug des Freiheitsent-
 
 zuges nach Artikel 27 dieses Gesetzes errichtet haben (Art. 48), bleibt der bisherige
-Artikel 95 Ziffer 3 Absatz 1 StGB37 anwendbar. Der Freiheitsentzug ist soweit als
+Artikel 95 Ziffer 3 Absatz 1 StGB38 anwendbar. Der Freiheitsentzug ist soweit als
 möglich nach Artikel 27 Absätze 2–4 dieses Gesetzes durchzuführen.
 Art. 47
 
@@ -1000,15 +1002,15 @@ Anordnung und Vollzug von Schutzmassnahmen
 
 Anwendung, wenn eine Tat vor Inkrafttreten dieses Gesetzes begangen oder beurteilt wurde. Schutzmassnahmen enden spätestens mit Vollendung des 20. Altersjahres des Jugendlichen, wenn sie wegen Taten angeordnet wurden, die der Jugendliche
 vor Vollendung seines 15. Altersjahres und vor Inkrafttreten dieses Gesetzes begangen hat.
-2 Besondere Behandlungen im Sinne der bisherigen Artikel 85 und 92 StGB38 wer-
+2 Besondere Behandlungen im Sinne der bisherigen Artikel 85 und 92 StGB39 wer-
 
 den als ambulante Behandlung (Art. 14) oder als Unterbringung (Art. 15) fortgesetzt. Sind die Voraussetzungen für diese Schutzmassnahmen nicht erfüllt, so
 benachrichtigt die Vollzugsbehörde die zuständige zivilrechtliche Behörde des Kantons.
 
-35
 36
 37
 38
+39
 
 Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und
 Kindesrecht; AS 2011 725) am 1. Jan. 2013: Kindesschutzbehörde.
@@ -1030,7 +1032,7 @@ Die Kantone errichten bis spätestens zehn Jahre nach Inkrafttreten dieses Geset
 die notwendigen Einrichtungen für den Vollzug der Unterbringung (Art. 15) und des
 Freiheitsentzugs (Art. 27).
 
-2a. Abschnitt:39
+2a. Abschnitt:40
 Übergangsbestimmung zur Änderung vom 19. Juni 2015
 Art. 48a
 Auf Jugendliche, gegenüber denen vor Inkrafttreten der Änderung vom 19. Juni
@@ -1040,21 +1042,21 @@ vom 19. Juni 2015 Anwendung.
 3. Abschnitt: Referendum und Inkrafttreten
 Art. 49
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es tritt gleichzeitig mit den Änderungen vom 13. Dezember 200240 des Straf-
+2 Es tritt gleichzeitig mit den Änderungen vom 13. Dezember 200241 des Straf-
 
-gesetzbuches und denjenigen vom 21. März 200341 des Militärstrafgesetzes in Kraft.
+gesetzbuches und denjenigen vom 21. März 200342 des Militärstrafgesetzes in Kraft.
 3 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200742
+Datum des Inkrafttretens: 1. Januar 200743
 
-39
 40
 41
 42
+43
 
 16
 
-Eingefügt durch Anhang Ziff. 2 der BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Juli 2016 (AS 2016 1249; BBl 2012 4721).
+Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Juli 2016 (AS 2016 1249; BBl 2012 4721).
 AS 2006 3459
 AS 2006 3389
 BRB vom 5. Juli 2006

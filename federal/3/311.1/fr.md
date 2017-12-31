@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Loi fédérale du 20 juin 2003 régissant la condition pénale des mineurs (Droit pénal des mineurs, DPMin)"
 short: "DPMin"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-551-20160701-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-551-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ régissant la condition pénale des mineurs
 311.1
 
 (Droit pénal des mineurs, DPMin)
-du 20 juin 2003 (Etat le 1er juillet 2016)
+du 20 juin 2003 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 123 de la Constitution1,
@@ -696,8 +696,8 @@ c. Exécution
 
 1 La privation de liberté qui ne dépasse pas un an peut être exécutée sous forme de
 
-semi-détention (art. 77b CP25). Celle qui ne dépasse pas un mois peut être exécutée
-sous forme de journées séparées (art. 79, al. 2, CP) ou sous forme de semi-détention.
+semi-détention (art. 77b CP25). Si la privation de liberté ne dépasse pas un mois, elle
+peut être exécutée sous forme de journées séparées. Dans ce cas, la peine est fractionnée en plusieurs périodes de détention et exécutée les jours de repos ou de vacances du mineur.26
 2 La privation de liberté est exécutée dans un établissement pour mineurs qui doit
 
 assurer à chaque mineur une prise en charge éducative adaptée à sa personnalité et,
@@ -711,25 +711,29 @@ en dehors de l’établissement ne peut être envisagée.
 4 Un traitement doit être prodigué au mineur pour autant que son état l’exige et qu’il
 
 y soit ouvert.
-5 Si la privation de liberté dure plus d’un mois, une personne dotée des compétences
-
-requises et indépendante de l’institution accompagne le mineur et l’aide à faire
-valoir ses intérêts.
-6 L’exécution des peines peut être confiée à des établissements privés. 26
 
 24
 25
+26
 
 10
 
 RS 311.0
 RS 311.0
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 juin 2015 (Réforme du droit des
+sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
 
 Droit pénal des mineurs
 
-Art. 28
-
 311.1
+
+5 Si la privation de liberté dure plus d’un mois, une personne dotée des compétences
+
+requises et indépendante de l’institution accompagne le mineur et l’aide à faire
+valoir ses intérêts.
+6 L’exécution des peines peut être confiée à des établissements privés. 27
+
+Art. 28
 
 Libération conditionnelle
 a. Octroi
@@ -746,7 +750,7 @@ personne chargée d’accompagner le mineur. Si elle a l’intention de refuser 
 3 Si la privation de liberté a été prononcée en vertu de l’art. 25, al. 2, l’autorité
 
 d’exécution statue après avoir entendu une commission constituée conformément à
-l’art. 62d, al. 2, CP27.
+l’art. 62d, al. 2, CP28.
 4 Si la libération conditionnelle a été refusée, l’autorité compétente doit réexaminer
 
 au moins une fois tous les six mois la possibilité de l’accorder.
@@ -775,20 +779,10 @@ c. Succès de la mise à l’épreuve
 
 Le mineur libéré conditionnellement est libéré définitivement s’il a subi la mise à
 l’épreuve avec succès.
-Art. 31
-
-d. Echec de la mise à l’épreuve
-
-1 Si, durant le délai d’épreuve, le mineur libéré conditionnellement commet un crime
-
-ou un délit ou s’il persiste, au mépris d’un avertissement formel, à violer les règles
-de conduite qui lui ont été imposées et qu’il y a lieu de craindre qu’il commette de
-nouvelles infractions, l’autorité qui connaît de la nouvelle infraction, ou l’autorité
-d’exécution s’il y a violation des règles de conduite, ordonne l’exécution de tout ou
-
-26
 
 27
+
+28
 
 Introduit par le ch. 1 de l’annexe à la Procédure pénale applicable aux mineurs du
 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
@@ -798,9 +792,18 @@ RS 311.0
 11
 
 311.1
+Art. 31
 
 Code pénal suisse
 
+d. Echec de la mise à l’épreuve
+
+1 Si, durant le délai d’épreuve, le mineur libéré conditionnellement commet un crime
+
+ou un délit ou s’il persiste, au mépris d’un avertissement formel, à violer les règles
+de conduite qui lui ont été imposées et qu’il y a lieu de craindre qu’il commette de
+nouvelles infractions, l’autorité qui connaît de la nouvelle infraction, ou l’autorité
+d’exécution s’il y a violation des règles de conduite, ordonne l’exécution de tout ou
 partie du solde de la peine (réintégration). L’exécution partielle ne peut être ordonnée qu’une fois.
 2 Si, en raison de la nouvelle infraction, les conditions d’une privation de liberté
 
@@ -819,7 +822,7 @@ Si la prolongation intervient après l’expiration du délai d’épreuve, elle
 ration du délai d’épreuve.
 5 Si une nouvelle infraction commise pendant la libération conditionnelle doit être
 
-jugée d’après le CP28, l’autorité de jugement applique l’art. 89 CP à la révocation.
+jugée d’après le CP29, l’autorité de jugement applique l’art. 89 CP à la révocation.
 Art. 32
 
 Concours entre une mesure de protection et une privation de liberté
@@ -842,14 +845,8 @@ avec une privation de liberté qui doit être exécutée en raison d’une révo
 d’une réintégration, l’autorité de jugement peut suspendre l’exécution de la privation
 de liberté. Si ces mesures de protection sont levées, les al. 2 et 3 s’appliquent par
 analogie.
-Art. 33
 
-Cumul
-
-La prestation personnelle visée à l’art. 23, al. 2, et la privation de liberté peuvent être
-cumulées avec l’amende.
-
-28
+29
 
 12
 
@@ -857,9 +854,15 @@ RS 311.0
 
 Droit pénal des mineurs
 
-Art. 34
+Art. 33
 
 311.1
+
+Cumul
+
+La prestation personnelle visée à l’art. 23, al. 2, et la privation de liberté peuvent être
+cumulées avec l’amende.
+Art. 34
 
 Peine d’ensemble
 
@@ -917,14 +920,11 @@ c.
 par un an si l’infraction est passible d’une autre peine en vertu du droit
 applicable aux adultes.
 
-2 En cas d’infractions prévues aux art. 111 à 113, 122, 189 à 191, 195 et 196 CP29
+2 En cas d’infractions prévues aux art. 111 à 113, 122, 189 à 191, 195 et 196 CP30
 
 dirigées contre un enfant de moins de 16 ans, la prescription de l’action pénale court
 en tout cas jusqu’au jour où la victime a 25 ans. Il en va de même lorsqu’elles sont
-commises avant l’entrée en vigueur de la présente loi si la prescription de l’action
-pénale n’est pas encore échue à cette date.
-
-29
+30
 
 RS 311.0. Actuellement «aux art. 111 à 113, 122, 182, 189 à 191 et 195».
 
@@ -934,6 +934,8 @@ RS 311.0. Actuellement «aux art. 111 à 113, 122, 182, 189 à 191 et 195».
 
 Code pénal suisse
 
+commises avant l’entrée en vigueur de la présente loi si la prescription de l’action
+pénale n’est pas encore échue à cette date.
 Art. 37
 
 Prescription de la peine
@@ -956,7 +958,7 @@ Chapitre 5
 
 …
 
-Art. 38 à 4330
+Art. 38 à 4331
 
 Chapitre 6
 Section 1
@@ -965,7 +967,7 @@ Dispositions finales
 Modification du droit en vigueur
 
 Art. 44
-…31
+…32
 
 Section 2
 
@@ -977,25 +979,19 @@ Enfants âgés de 7 à 10 ans
 
 1 Si les mesures éducatives, les traitements spéciaux et les punitions disciplinaires
 
-ordonnées en vertu des anciens art. 84, 85 et 87 CP32 à l’égard d’enfants qui avaient
+ordonnées en vertu des anciens art. 84, 85 et 87 CP33 à l’égard d’enfants qui avaient
 moins de dix ans le jour de l’infraction n’ont pas été exécutés ou ne l’ont été que
 partiellement, ils ne sont plus exécutés après l’entrée en vigueur de la présente loi.
 2 S’il apparaît que l’enfant a besoin d’une aide particulière, l’autorité d’exécution en
 
-informe l’autorité tutélaire33 ou le service d’aide à la jeunesse désigné par le droit
+informe l’autorité tutélaire34 ou le service d’aide à la jeunesse désigné par le droit
 cantonal.
-Art. 46
-
-Exécution de la privation de liberté
-
-1 Les dispositions ci-après s’appliquent au mineur condamné à la détention en vertu
-
-de l’ancien art. 95, ch. 1, al. 1, CP34:
-30
 
 31
+
 32
 33
+34
 
 14
 
@@ -1010,8 +1006,15 @@ l’enfant.
 
 Droit pénal des mineurs
 
+Art. 46
+
 311.1
 
+Exécution de la privation de liberté
+
+1 Les dispositions ci-après s’appliquent au mineur condamné à la détention en vertu
+
+de l’ancien art. 95, ch. 1, al. 1, CP35:
 a.
 
 art. 26, en ce qui concerne l’exécution de la privation de liberté sous forme
@@ -1030,7 +1033,7 @@ d.
 
 art. 28 à 31, en ce qui concerne la libération conditionnelle.
 
-2 L’ancien art. 95, ch. 3, al. 1, CP35 reste applicable jusqu’à ce que les cantons aient
+2 L’ancien art. 95, ch. 3, al. 1, CP36 reste applicable jusqu’à ce que les cantons aient
 
 mis en place les établissements destinés à l’exécution de la privation de liberté
 prévue à l’art. 27 de la présente loi (art. 48). La privation de liberté est exécutée dans
@@ -1045,7 +1048,7 @@ cables également aux actes commis ou jugés avant l’entrée en vigueur de la 
 loi. Les mesures de protection ordonnées pour des actes commis avant l’entrée en
 vigueur de la présente loi par des mineurs de moins de 15 ans prennent fin au plus
 tard lorsqu’ils atteignent l’âge de 20 ans.
-2 Les traitements spéciaux visés aux anciens art. 85 et 92 CP36 sont poursuivis sous
+2 Les traitements spéciaux visés aux anciens art. 85 et 92 CP37 sont poursuivis sous
 forme de traitement ambulatoire (art. 14) ou de placement (art. 15). Si les conditions
 d’application de ces mesures ne sont pas remplies, l’autorité d’exécution avise
 l’autorité civile compétente du canton.
@@ -1058,13 +1061,6 @@ Les cantons créent les établissements nécessaires à l’exécution du placem
 (art. 15) et de la privation de liberté (art. 27) au plus tard dix ans après l’entrée en
 vigueur de la présente loi.
 
-Section 2a37
-Disposition transitoire relative à la modification du 19 juin 2015
-Art. 48a
-L’art. 19, al. 2, dans sa version du 19 juin 2015, s’applique aux mineurs qui ont fait
-l’objet d’une mesure avant l’entrée en vigueur de la modification du 19 juin 2015.
-
-34
 35
 36
 37
@@ -1072,32 +1068,39 @@ l’objet d’une mesure avant l’entrée en vigueur de la modification du 19 j
 RO 1971 777
 RO 1971 777
 RO 1971 777
-Introduite par le ch. 2 de l’annexe à la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er juil. 2016 (RO 2016 1249; FF 2012 4385).
 
 15
 
 311.1
 
-Section 3
-
 Code pénal suisse
+
+Section 2a38
+Disposition transitoire relative à la modification du 19 juin 2015
+Art. 48a
+L’art. 19, al. 2, dans sa version du 19 juin 2015, s’applique aux mineurs qui ont fait
+l’objet d’une mesure avant l’entrée en vigueur de la modification du 19 juin 2015.
+
+Section 3
 
 Référendum et entrée en vigueur
 
 Art. 49
 1 La présente loi est sujette au référendum.
 2 Elle entre en vigueur en même temps que les modifications du 13 décembre 2002
-du code pénal38 et du 21 mars 2003 du code pénal militaire39.
+du code pénal39 et du 21 mars 2003 du code pénal militaire40.
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200740
+Date de l’entrée en vigueur: 1er janvier 200741
 
 38
 39
 40
+41
 
 16
 
+Introduite par le ch. 2 de l’annexe à la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er juil. 2016 (RO 2016 1249; FF 2012 4385).
 RO 2006 3459
 RO 2006 3389
 ACF du 5 juil. 2006
