@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.1/versions/2284/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.1/versions/2319/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15243"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Baugesetz
 
 (PBG)
 
-vom 05.07.2016 (Stand 01.10.2017)
+vom 05.07.2016 (Stand 01.01.2018)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -1118,7 +1118,7 @@ als Gesetz:[^2]
 - b) die Errichtung, den Betrieb und die Erhaltung von Naturpärken von nationaler Bedeutung nach Bundesrecht;
 - c) die Information der Öffentlichkeit über den Natur- und Landschaftsschutz.
 
-<sup>2</sup> Beiträge an Massnahmen zur Erhaltung, Pflege und Erforschung von Bau- und archäologischen Denkmälern sowie an die Erarbeitung von Grundlagen richten sich nach der Gesetzgebung über die Kulturförderung.
+<sup>2</sup> Beiträge an Massnahmen zur Bewahrung und Überlieferung von Bau- und archäologischen Denkmälern richten sich nach den Bestimmungen des Kulturerbegesetzes vom 15. August 2017[^14] und des Kulturförderungsgesetzes vom 15. August 2017[^15].\*
 
 <sup>3</sup> Die Beiträge werden mit Verfügung oder Leistungsvereinbarung festgesetzt.
 
@@ -1200,6 +1200,8 @@ als Gesetz:[^2]
 
 <sup>1</sup> Archäologische Arbeiten werden ausschliesslich durch die zuständige kantonale Stelle oder mit deren Zustimmung und unter deren Aufsicht ausgeführt.
 
+<sup>2</sup> Wer unbefugt archäologische Arbeiten ausführt, insbesondere an der Fundstelle Veränderungen vornimmt, entschädigt dem Kanton den durch die Sicherung der Fundstelle sowie die Bergung, Konservierung und die wissenschaftliche Untersuchung des archäologischen Denkmals verursachten Aufwand.\*
+
 ## (3.3) III. Natur und Landschaft
 
 ###### Art. 128 Schutzmassnahmen
@@ -1262,7 +1264,7 @@ als Gesetz:[^2]
 
 - a) Verfahren über Erlass und Änderung von Sondernutzungsplänen, die für Errichtung oder Änderung einer Baute oder einer Anlage erforderlich sind;
 - b) generelle Projekte bei landwirtschaftlichen Strukturverbesserungen;
-- c) Verfahren nach dem Enteignungsgesetz vom 31. Mai 1984[^14];
+- c) Verfahren nach dem Enteignungsgesetz vom 31. Mai 1984[^16];
 - d) Bewilligungsverfahren für Veranstaltungen nach der Einführungsgesetzgebung zur eidgenössischen Waldgesetzgebung sowie der eidgenössischen Strassenverkehrsgesetzgebung;
 - e) Verfahren über Änderung oder Erlass von Zonenplänen und Sondernutzungsplänen, die in Zusammenhang mit einem Rodungsverfahren nach der Einführungsgesetzgebung zur eidgenössischen Waldgesetzgebung stehen.
 
@@ -1309,7 +1311,7 @@ als Gesetz:[^2]
 - f) mobile Bauten und Anlagen wie Festhütten, Zelte, Verpflegungs- und Verkaufsstätten, Tribünen und dergleichen während höchstens drei Monaten je Kalenderjahr;
 - g) Unterhalt von Bauten und Anlagen sowie geringfügige Änderungen im Innern von bestehenden Gebäuden;
 - h) unbeleuchtete Aussenreklamen von insgesamt weniger als 2 m² Ansichtsflächen sowie vorübergehende Baureklamen;
-- i) Anlagen zur Gewinnung von Solarenergie nach den Bestimmungen des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^15].
+- i) Anlagen zur Gewinnung von Solarenergie nach den Bestimmungen des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^17].
 
 <sup>3</sup> Die Kombination mehrerer bewilligungsfreier Bauvorhaben ist in der Regel bewilligungspflichtig.
 
@@ -1427,7 +1429,7 @@ als Gesetz:[^2]
 
 ###### Art. 152 Gesetz über die Verwaltungsrechtspflege
 
-<sup>1</sup> Soweit dieser Erlass keine Vorschriften enthält, gelten für das Einspracheverfahren sachgemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^16] über den Rekurs.
+<sup>1</sup> Soweit dieser Erlass keine Vorschriften enthält, gelten für das Einspracheverfahren sachgemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^18] über den Rekurs.
 
 ###### Art. 153 Öffentlich-rechtliche Einsprache
 
@@ -1441,7 +1443,7 @@ als Gesetz:[^2]
 
 ###### Art. 154 Privatrechtliche Einsprachen im Baubewilligungsverfahren a) nach Art. 684 ZGB
 
-<sup>1</sup> Während der Auflagefrist kann schriftlich privatrechtliche Einsprache nach Art. 684 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^17] erhoben und geltend gemacht werden, dass das Bauvorhaben übermässige Einwirkungen auf fremdes Eigentum bewirke.
+<sup>1</sup> Während der Auflagefrist kann schriftlich privatrechtliche Einsprache nach Art. 684 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^19] erhoben und geltend gemacht werden, dass das Bauvorhaben übermässige Einwirkungen auf fremdes Eigentum bewirke.
 
 <sup>2</sup> Über die Einsprachen wird im öffentlich-rechtlichen Verfahren entschieden.
 
@@ -1467,7 +1469,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Über die öffentlich-rechtliche Einsprache wird gleichzeitig mit der Verfügung im Baubewilligungs- oder Unterschutzstellungsverfahren oder mit der Festsetzung eines Nutzungsplans entschieden.
 
-<sup>2</sup> Über die Einsprache nach Art. 684 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^18] wird in einer gesonderten Verfügung gleichzeitig mit dem Entscheid über die Baubewilligung entschieden.
+<sup>2</sup> Über die Einsprache nach Art. 684 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^20] wird in einer gesonderten Verfügung gleichzeitig mit dem Entscheid über die Baubewilligung entschieden.
 
 ## (4.4) IV. Vollzug und Strafen
 
@@ -1513,29 +1515,29 @@ als Gesetz:[^2]
 - a) ohne Bewilligung der zuständigen Behörde bewilligungspflichtige Bauten oder Anlagen erstellt, verändert, abbricht oder nutzt;
 - b) ohne Bewilligung der zuständigen Behörde von bewilligten Projekten abweicht oder Bedingungen und Auflagen von Baubewilligungen verletzt;
 - c) gegen Schutzverordnungen oder öffentlich-rechtliche Eigentumsbeschränkungen verstösst, die im Interesse des Natur- und Heimatschutzes erlassen oder verfügt wurden;
-- d) ohne Zustimmung der zuständigen kantonalen Stelle archäologische Arbeiten ausführt oder technische Hilfsmittel zum Absuchen des Untergrunds nach archäologischen Objekten verwendet;
+- d)\* ohne Zustimmung der zuständigen kantonalen Stelle archäologische Arbeiten ausführt.
 
 # (5.) E. Schlussbestimmungen
 
-###### Art. 163 [^19]
+###### Art. 163 [^21]
 
-###### Art. 164 [^20]
+###### Art. 164 [^22]
 
-###### Art. 165 [^21]
+###### Art. 165 [^23]
 
-###### Art. 166 [^22]
+###### Art. 166 [^24]
 
-###### Art. 167 [^23]
+###### Art. 167 [^25]
 
-###### Art. 168 [^24]
+###### Art. 168 [^26]
 
-###### Art. 169 [^25]
+###### Art. 169 [^27]
 
-###### Art. 170 [^26]
+###### Art. 170 [^28]
 
-###### Art. 171 [^27]
+###### Art. 171 [^29]
 
-###### Art. 172 [^28]
+###### Art. 172 [^30]
 
 ###### Art. 173 Übergangsbestimmungen a) Baubewilligungsverfahren
 
@@ -1545,7 +1547,7 @@ als Gesetz:[^2]
 
 ###### Art. 174 b) Planerlassverfahren
 
-<sup>1</sup> Auf Nutzungspläne, die bei Vollzugsbeginn dieses Erlasses nach Art. 29 des Gesetzes über die Raumplanung und das öffentliche Baurecht (Baugesetz) vom 6. Juni 1972[^29] bereits öffentlich aufgelegen haben, wird das bisherige Recht angewendet.
+<sup>1</sup> Auf Nutzungspläne, die bei Vollzugsbeginn dieses Erlasses nach Art. 29 des Gesetzes über die Raumplanung und das öffentliche Baurecht (Baugesetz) vom 6. Juni 1972[^31] bereits öffentlich aufgelegen haben, wird das bisherige Recht angewendet.
 
 ###### Art. 175 c) Rahmennutzungspläne
 
@@ -1566,7 +1568,7 @@ als Gesetz:[^2]
 
 <sup>3</sup> Nach Ablauf der Frist kann das zuständige Departement anstelle der politischen Gemeinde Schutzinventare erlassen. Die Bestimmungen über das Verfahren für den Erlass der kantonalen Sondernutzungspläne werden sachgemäss angewendet.
 
-###### Art. 177 [^30]
+###### Art. 177 [^32]
 
 nGS 2017-049
 
@@ -1575,12 +1577,18 @@ nGS 2017-049
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2017-049 | 05.07.2016 | 01.10.2017 |
+| Art. 117, Abs. 2 | geändert | 2017-059 | 15.08.2017 | 01.01.2018 |
+| Art. 127, Abs. 2 | eingefügt | 2017-059 | 15.08.2017 | 01.01.2018 |
+| Art. 162, Abs. 1, d) | geändert | 2017-059 | 15.08.2017 | 01.01.2018 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 05.07.2016 | 01.10.2017 | Erlass | Grunderlass | 2017-049 |
+| 15.08.2017 | 01.01.2018 | Art. 117, Abs. 2 | geändert | 2017-059 |
+| 15.08.2017 | 01.01.2018 | Art. 127, Abs. 2 | eingefügt | 2017-059 |
+| 15.08.2017 | 01.01.2018 | Art. 162, Abs. 1, d) | geändert | 2017-059 |
 
 [^1]: ABl 2015, 2399 ff.
 [^2]: Abgekürzt PBG. Vom Kantonsrat erlassen am 27. April 2016; nach unbenützter Referendumsfrist rechtsgültig geworden am 5.Juli 2016; in Vollzug ab 1. Oktober 2017.
@@ -1595,13 +1603,13 @@ nGS 2017-049
 [^11]: Art. 180 StG (Einsprache), Art. 194 ff. StG (Rekurs und Beschwerde), sGS 811.1.
 [^12]: Art. 836 ZGB, SR 210.
 [^13]: SR 151.3.
-[^14]: sGS 735.1.
-[^15]: SR 700.
-[^16]: sGS 951.1.
-[^17]: SR 210.
-[^18]: SR 210.
-[^19]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
-[^20]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
+[^14]: sGS 277.1.
+[^15]: sGS 275.1.
+[^16]: sGS 735.1.
+[^17]: SR 700.
+[^18]: sGS 951.1.
+[^19]: SR 210.
+[^20]: SR 210.
 [^21]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
 [^22]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
 [^23]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
@@ -1609,6 +1617,8 @@ nGS 2017-049
 [^25]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
 [^26]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
 [^27]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
-[^28]: Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
-[^29]: sGS 731.1.
-[^30]: Der Vollzugsbeginn wird nicht aufgeführt.
+[^28]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
+[^29]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
+[^30]: Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+[^31]: sGS 731.1.
+[^32]: Der Vollzugsbeginn wird nicht aufgeführt.
