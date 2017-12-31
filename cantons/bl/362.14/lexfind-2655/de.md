@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.14"
 title: "Verordnung über die Finanzierung von Pflegeleistungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/9530/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/9534/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2655"
 format: "pdf"
 ---
@@ -15,56 +15,41 @@ format: "pdf"
 
 Verordnung
 über die Finanzierung von Pflegeleistungen
-Vom 22. Februar 2011 (Stand 1. Januar 2016)
+Vom 22. Februar 2011 (Stand 1. Januar 2018)
+
 Der Regierungsrat des Kanton Basel-Landschaft,
-gestützt auf §§ 15c und 17b des Einführungsgesetzes vom 25. März 19961)
-zum Bundesgesetz über die Krankenversicherung (EG KVG),
+gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
+19841) und §§ 15bbis und 15c des Einführungsgesetzes vom 25. März 19962)
+zum Bundesgesetz über die Krankenversicherung (EG KVG), *
 beschliesst:
 § 1*
 Anrechenbare Normkosten für Alters- und Pflegeheime
 1
 Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen für Pflegeleistungen in Alters- und Pflegeheimen pro Tag:
-a. * in der Pflegebedarfsstufe 1
-CHF 22.75,
-b. * in der Pflegebedarfsstufe 2
-CHF 34.10,
-*
-c.
-in der Pflegebedarfsstufe 3
-CHF 56.85,
-d. * in der Pflegebedarfsstufe 4
-CHF 79.60,
-e. * in der Pflegebedarfsstufe 5
-CHF 102.35,
-f. * in der Pflegebedarfsstufe 6
-CHF 125.10,
-g. * in der Pflegebedarfsstufe 7
-CHF 147.85,
-h. * in der Pflegebedarfsstufe 8
-CHF 170.60,
-i. * in der Pflegebedarfsstufe 9
-CHF 193.35,
-*
-j.
-in der Pflegebedarfsstufe 10
-CHF 216.10,
-k. * in der Pflegebedarfsstufe 11
-CHF 238.85,
-l. * in der Pflegebedarfsstufe 12
-CHF 261.60.
+a. * in der Pflegebedarfsstufe 1 CHF 23.15,
+b. * in der Pflegebedarfsstufe 2 CHF 34.70,
+c. * in der Pflegebedarfsstufe 3 CHF 57.85,
+d. * in der Pflegebedarfsstufe 4 CHF 80.95,
+e. * in der Pflegebedarfsstufe 5 CHF 104.10,
+f. * in der Pflegebedarfsstufe 6 CHF 127.25,
+g. * in der Pflegebedarfsstufe 7 CHF 150.35,
+h. * in der Pflegebedarfsstufe 8 CHF 173.50,
+i. * in der Pflegebedarfsstufe 9 CHF 196.65,
+j. * in der Pflegebedarfsstufe 10 CHF 219.75,
+k. * in der Pflegebedarfsstufe 11 CHF 242.90,
+l. * in der Pflegebedarfsstufe 12 CHF 266.05.
 § 1bis *
 Erhöhter Pflegebedarf
 1
-Übersteigt der Pflegebedarf einer Bewohnerin oder eines Bewohners eines
-Alters- und Pflegeheims 241 Minuten pro Tag, wird dieser nach Aufwand mit
-CHF 68.25 pro Stunde abgegolten.
+Der Pflegebedarf einer Bewohnerin oder eines Bewohners eines Alters- und
+Pflegeheims, welcher 240 Minuten pro Tag übersteigt, wird nach Aufwand mit
+CHF 69.40 pro Stunde abgegolten. *
 2
-Die Gemeinde trägt die dadurch entstehenden Kosten, abzüglich des Beitrags
-des Krankenversicherers und der versicherten Person.
-3
-Der Pflegebedarf ist vorgängig durch das Amt für Gesundheit überprüfen zu
-lassen.
-1) GS 32.474, SGS 362
+Der Kanton trägt die dadurch entstehenden Kosten, abzüglich des Beitrags
+des Krankenversicherers und der versicherten Person. *
+
+1) GS 29.276, SGS 100
+2) GS 32.474, SGS 362
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -73,25 +58,31 @@ GS 37.0396
 362.14
 
 2
+3
 
-Die Gemeinden können vereinbaren, die dadurch entstehenden Kosten solidarisch zu tragen.
+Der Pflegebedarf ist vorgängig durch das Amt für Gesundheit überprüfen zu
+lassen.
 4
-
+…*
 § 1a *
 Anrechenbare Normkosten für ambulante Pflegeleistungen
 1
 Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen für ambulante Pflegeleistungen durch Spitex-Organisationen und Pflegefachpersonen in
 der 1. Stunde: *
-a. * für Massnahmen der Abklärung, Beratung und Koordination CHF 90.80,
+a. * für Massnahmen der Abklärung, Beratung und Koordination
+CHF 90.80,
 b. * für Massnahmen der Untersuchung und Behandlung
 CHF 85.40,
-c. * für Massnahmen der Grundpflege
+*
+c.
+für Massnahmen der Grundpflege
 CHF 75.60.
 2
 Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen für ambulante Pflegeleistungen durch Spitex-Organisationen und Pflegefachpersonen
 ab der 2. Stunde: *
 a.
-für Massnahmen der Abklärung, Beratung und Koordination CHF 82.80,
+für Massnahmen der Abklärung, Beratung und Koordination
+CHF 82.80,
 b.
 für Massnahmen der Untersuchung und Behandlung
 CHF 77.40,
@@ -359,6 +350,166 @@ eingefügt
 
 GS 2015.078
 
+20.03.2018
+
+01.01.2018
+
+Ingress
+
+geändert
+
+GS 2018.020
+
+20.03.2018
+
+01.01.2018
+
+§ 1bis Abs. 1
+
+geändert
+
+GS 2018.020
+
+20.03.2018
+
+01.01.2018
+
+§ 1bis Abs. 2
+
+geändert
+
+GS 2018.020
+
+20.03.2018
+
+01.01.2018
+
+§ 1bis Abs. 4
+
+aufgehoben
+
+GS 2018.020
+
+22.05.2018
+
+01.01.2018
+
+Ingress
+
+geändert
+
+GS 2018.035
+
+22.05.2018
+
+01.01.2018
+
+§ 1 Abs. 1, lit. a.
+
+geändert
+
+GS 2018.035
+
+22.05.2018
+
+01.01.2018
+
+§ 1 Abs. 1, lit. b.
+
+geändert
+
+GS 2018.035
+
+22.05.2018
+
+01.01.2018
+
+§ 1 Abs. 1, lit. c.
+
+geändert
+
+GS 2018.035
+
+22.05.2018
+
+01.01.2018
+
+§ 1 Abs. 1, lit. d.
+
+geändert
+
+GS 2018.035
+
+22.05.2018
+
+01.01.2018
+
+§ 1 Abs. 1, lit. e.
+
+geändert
+
+GS 2018.035
+
+22.05.2018
+
+01.01.2018
+
+§ 1 Abs. 1, lit. f.
+
+geändert
+
+GS 2018.035
+
+22.05.2018
+
+01.01.2018
+
+§ 1 Abs. 1, lit. g.
+
+geändert
+
+GS 2018.035
+
+22.05.2018
+
+01.01.2018
+
+§ 1 Abs. 1, lit. h.
+
+geändert
+
+GS 2018.035
+
+22.05.2018
+
+01.01.2018
+
+§ 1 Abs. 1, lit. i.
+
+geändert
+
+GS 2018.035
+
+22.05.2018
+
+01.01.2018
+
+§ 1 Abs. 1, lit. j.
+
+geändert
+
+GS 2018.035
+
+22.05.2018
+
+01.01.2018
+
+§ 1 Abs. 1, lit. k.
+
+geändert
+
+GS 2018.035
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0396
@@ -366,6 +517,43 @@ GS 37.0396
 362.14
 
 4
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+22.05.2018
+
+01.01.2018
+
+§ 1 Abs. 1, lit. l.
+
+geändert
+
+GS 2018.035
+
+22.05.2018
+
+01.01.2018
+
+§ 1bis Abs. 1
+
+geändert
+
+GS 2018.035
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0396
+
+362.14
+
+5
 
 Änderungstabelle - Nach Artikel
 Element
@@ -388,6 +576,26 @@ Erstfassung
 
 GS 37.0396
 
+Ingress
+
+20.03.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.020
+
+Ingress
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
+
 §1
 
 09.07.2013
@@ -408,6 +616,16 @@ geändert
 
 GS 2015.077
 
+§ 1 Abs. 1, lit. a.
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
+
 § 1 Abs. 1, lit. b.
 
 01.12.2015
@@ -417,6 +635,16 @@ GS 2015.077
 geändert
 
 GS 2015.077
+
+§ 1 Abs. 1, lit. b.
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
 
 § 1 Abs. 1, lit. c.
 
@@ -428,6 +656,16 @@ geändert
 
 GS 2015.077
 
+§ 1 Abs. 1, lit. c.
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
+
 § 1 Abs. 1, lit. d.
 
 01.12.2015
@@ -437,6 +675,16 @@ GS 2015.077
 geändert
 
 GS 2015.077
+
+§ 1 Abs. 1, lit. d.
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
 
 § 1 Abs. 1, lit. e.
 
@@ -448,6 +696,16 @@ geändert
 
 GS 2015.077
 
+§ 1 Abs. 1, lit. e.
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
+
 § 1 Abs. 1, lit. f.
 
 01.12.2015
@@ -457,6 +715,16 @@ GS 2015.077
 geändert
 
 GS 2015.077
+
+§ 1 Abs. 1, lit. f.
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
 
 § 1 Abs. 1, lit. g.
 
@@ -468,6 +736,16 @@ geändert
 
 GS 2015.077
 
+§ 1 Abs. 1, lit. g.
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
+
 § 1 Abs. 1, lit. h.
 
 01.12.2015
@@ -477,6 +755,16 @@ GS 2015.077
 geändert
 
 GS 2015.077
+
+§ 1 Abs. 1, lit. h.
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
 
 § 1 Abs. 1, lit. i.
 
@@ -488,6 +776,16 @@ geändert
 
 GS 2015.077
 
+§ 1 Abs. 1, lit. i.
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
+
 § 1 Abs. 1, lit. j.
 
 01.12.2015
@@ -497,6 +795,16 @@ GS 2015.077
 geändert
 
 GS 2015.077
+
+§ 1 Abs. 1, lit. j.
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
 
 § 1 Abs. 1, lit. k.
 
@@ -508,6 +816,16 @@ geändert
 
 GS 2015.077
 
+§ 1 Abs. 1, lit. k.
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
+
 § 1 Abs. 1, lit. l.
 
 01.12.2015
@@ -518,6 +836,16 @@ geändert
 
 GS 2015.077
 
+§ 1 Abs. 1, lit. l.
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
+
 § 1bis
 
 01.12.2015
@@ -527,6 +855,46 @@ GS 2015.077
 eingefügt
 
 GS 2015.077
+
+§ 1bis Abs. 1
+
+20.03.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.020
+
+§ 1bis Abs. 1
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
+
+§ 1bis Abs. 2
+
+20.03.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.020
+
+§ 1bis Abs. 4
+
+20.03.2018
+
+01.01.2018
+
+aufgehoben
+
+GS 2018.020
 
 § 1a
 
@@ -577,6 +945,23 @@ GS 2015.078
 geändert
 
 GS 2015.078
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0396
+
+362.14
+
+6
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 1a Abs. 2
 
