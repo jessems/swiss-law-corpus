@@ -4,8 +4,8 @@ sr: "832.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/836"
 title: "Ordinanza del DFI del 25 novembre 2015 sulle regioni di premio"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/836/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-836-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/836/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-836-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulle regioni di premio
 
 832.106
 
-del 25 novembre 2015 (Stato 1° gennaio 2017)
+del 25 novembre 2015 (Stato 1° gennaio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 61 capoverso 2bis della legge federale del 18 marzo 19941
@@ -35,8 +35,11 @@ b.
 
 il 10 per cento tra la regione 2 e la regione 3.
 
-Art. 3
-...2
+Art. 32
+Dopo un’aggregazione di Comuni, il territorio della regione di premio comprendente
+i Comuni precedenti l’aggregazione e definita nell’allegato rimane invariato fintanto
+che il Comune risultante dalla nuova aggregazione non è attribuito a una regione di
+premio definita nell’allegato.
 Art. 4
 La presente ordinanza entra in vigore il 1° gennaio 2016.
 
@@ -44,7 +47,8 @@ RU 2015 5099
 1
 RS 832.10
 2
-La mod. può essere consultata alla RU 2015 5099.
+Nuovo testo giusta il n. I dell’O del DFI del 20 set. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5529).
 
 1
 
@@ -53,7 +57,7 @@ La mod. può essere consultata alla RU 2015 5099.
 Assicurazione contro le malattie e gli infortuni
 
 Allegato3
-(art. 1)
+(art. 1 e 3)
 
 Regioni di premio
 A. Cantoni con un’unica regione di premio
@@ -67,8 +71,8 @@ Basilea Campagna
 
 2
 
-Nuovo testo giusta il n. I dell’O del DFI del 24 nov. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4349).
+Nuovo testo giusta il n. II dell’O del DFI del 20 set. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5529).
 
 832.106
 
@@ -674,13 +678,13 @@ Wilchingen
 
 Comuni
 
-Regione
-di premio
+Regione di
+premio
 
 Comuni
 
-Regione
-di premio
+Regione di
+premio
 
 Acquarossa
 Agno
@@ -726,13 +730,13 @@ Regioni di premio. O del DFI
 
 Comuni
 
-Regione
-di premio
+Regione di
+premio
 
 Comuni
 
-Regione
-di premio
+Regione di
+premio
 
 Bellinzona
 Biasca
@@ -749,7 +753,6 @@ Brusino Arsizio
 Cademario
 Cadempino
 Cadenazzo
-Camorino
 Campo (Vallemaggia)
 Canobbio
 Capriasca
@@ -759,76 +762,66 @@ Centovalli
 Cerentino
 Cevio
 Chiasso
-Claro
 Coldrerio
 Collina d’Oro
 Comano
 Corippo
-Cresciano
 Croglio
 Cugnasco-Gerra
 Cureglia
 Curio
 Dalpe
-
-1
-2
-1
-1
-2
-2
-2
-1
-2
-2
-1
-1
-1
-1
-1
-1
-2
-1
-1
-1
-1
-2
-2
-2
-1
-2
-1
-1
-1
-2
-2
-1
-2
-1
-1
-2
-
 Faido
 Frasco
 Gambarogno
+
+1
+2
+1
+1
+2
+2
+2
+1
+2
+2
+1
+1
+1
+1
+1
+2
+1
+1
+1
+1
+2
+2
+2
+1
+1
+1
+1
+2
+1
+2
+1
+1
+2
+2
+2
+1
+
 Giornico
-Giubiasco
-Gnosca
 Gordola
-Gorduno
 Grancia
 Gravesano
-Gresso
-Gudo
-Iragna
 Isone
-Isorno
 Lamone
 Lavertezzo
 Lavizzara
 Linescio
 Locarno
-Lodrino
 Losone
 Lugano
 Lumino
@@ -844,28 +837,28 @@ Mergoscia
 Mezzovico-Vira
 Miglieglia
 Minusio
+Monteceneri
+Monteggio
+Morbio Inferiore
+Morcote
+Muralto
+Muzzano
+Neggio
+Novaggio
+Novazzano
+Onsernone
+Origlio
 
 2
 2
 1
-2
-1
-2
-2
 1
 1
-1
-2
-1
-2
-1
-2
 1
 2
 2
 2
 1
-2
 1
 1
 1
@@ -880,6 +873,17 @@ Minusio
 2
 1
 1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+2
 1
 7
 
@@ -889,78 +893,49 @@ Assicurazione contro le malattie e gli infortuni
 
 Comuni
 
-Regione
-di premio
+Regione di
+premio
 
 Comuni
 
-Regione
-di premio
+Regione di
+premio
 
-Moleno
-Monte Carasso
-Monteceneri
-Monteggio
-Morbio Inferiore
-Morcote
-Mosogno
-Muralto
-Muzzano
-Neggio
-Novaggio
-Novazzano
-Onsernone
-Origlio
 Orselina
-Osogna
 Paradiso
 Personico
-Pianezzo
 Pollegio
 Ponte Capriasca
 Ponte Tresa
 Porza
 Prato (Leventina)
-Preonzo
-
-2
-1
-1
-1
-1
-1
-2
-1
-1
-1
-1
-1
-2
-1
-1
-2
-1
-2
-1
-2
-1
-1
-1
-2
-2
-
 Pura
 Quinto
 Riva San Vitale
+Riviera
 Ronco sopra Ascona
 Rovio
 Sant’Antonino
-Sant’Antonio
+
+1
+1
+2
+2
+1
+1
+1
+2
+1
+2
+1
+2
+1
+1
+1
+
 Savosa
-Sementina
 Serravalle
 Sessa
-Sobrio
 Sonogno
 Sorengo
 Stabio
@@ -968,7 +943,6 @@ Tenero-Contra
 Terre di Pedemonte
 Torricella-Taverne
 Vacallo
-Vergeletto
 Vernate
 Vezia
 Vico Morcote
@@ -977,15 +951,6 @@ Vogorno
 1
 2
 1
-1
-1
-1
-1
-1
-1
-2
-1
-2
 2
 1
 1
@@ -993,344 +958,20 @@ Vogorno
 2
 1
 1
-2
 1
 1
 1
 2
+
+Comuni
+
+Regione di
+premio
 
 Comuni
 
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
-Agarn
-Albinen
-Anniviers
-Arbaz
-Ardon
-Ausserberg
-Ayent
-
-2
-2
-2
-1
-1
-2
-1
-
-Bagnes
-Baltschieder
-Bellwald
-Bettmeralp
-Binn
-Bister
-Bitsch
-
-1
-2
-2
-2
-2
-2
-2
-
-Vallese
-
-8
-
-832.106
-
-Regioni di premio. O del DFI
-
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
-Blatten
-Blitzingen
-Bourg-Saint-Pierre
-Bovernier
-Brig-Glis
-Bürchen
-Chalais
-Chamoson
-Champéry
-Charrat
-Chermignon
-Chippis
-Collombey-Muraz
-Collonges
-Conthey
-Dorénaz
-Eggerberg
-Eischoll
-Eisten
-Embd
-Ergisch
-Ernen
-Evionnaz
-Evolène
-Ferden
-Fiesch
-Fieschertal
-Finhaut
-Fully
-Gampel-Bratsch
-Grächen
-Grafschaft
-Grengiols
-Grimisuat
-Grône
-Guttet-Feschel
-
-2
-2
-1
-1
-2
-2
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-2
-2
-2
-2
-2
-2
-1
-2
-2
-2
-2
-1
-1
-2
-2
-2
-2
-1
-1
-2
-
-Hérémence
-Icogne
-Inden
-Isérables
-Kippel
-Lalden
-Lax
-Lens
-Les Agettes
-Leuk
-Leukerbad
-Leytron
-Liddes
-Martigny
-Martigny-Combe
-Massongex
-Miège
-Mollens (VS)
-Montana
-Monthey
-Mont-Noble
-Mörel-Filet
-Münster-Geschinen
-Naters
-Nendaz
-Niedergesteln
-Niederwald
-Oberems
-Obergoms
-Orsières
-Port-Valais
-Randa
-Randogne
-Raron
-Reckingen-Gluringen
-Riddes
-
-2
-1
-2
-1
-2
-2
-2
-1
-2
-2
-2
-1
-1
-1
-1
-1
-1
-2
-1
-1
-2
-2
-2
-2
-1
-2
-2
-2
-2
-1
-1
-2
-1
-2
-2
-1
-9
-
-832.106
-
-Assicurazione contro le malattie e gli infortuni
-
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
-Ried-Brig
-Riederalp
-Saas-Almagell
-Saas-Balen
-Saas-Fee
-Saas-Grund
-Saillon
-Saint-Gingolph
-Saint-Léonard
-Saint-Martin (VS)
-Saint-Maurice
-Salgesch
-Salvan
-Savièse
-Saxon
-Sembrancher
-Sierre
-Simplon
-Sion
-St. Niklaus
-Stalden (VS)
-Staldenried
-Steg-Hohtenn
-Täsch
-
-2
-2
-2
-2
-2
-2
-1
-1
-1
-2
-1
-2
-1
-1
-1
-1
-1
-2
-1
-2
-2
-2
-2
-2
-
-Termen
-Törbel
-Trient
-Troistorrents
-Turtmann-Unterems
-Unterbäch
-Val-d’Illiez
-Varen
-Venthône
-Vernayaz
-Vérossaz
-Vétroz
-Vex
-Veyras
-Veysonnaz
-Vionnaz
-Visp
-Visperterminen
-Vollèges
-Vouvry
-Wiler (Lötschen)
-Zeneggen
-Zermatt
-Zwischbergen
-
-2
-2
-1
-1
-2
-2
-1
-2
-2
-1
-1
-1
-2
-1
-1
-1
-2
-2
-1
-1
-2
-2
-2
-2
-
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
+Regione di
+premio
 
 Aclens
 Agiez
@@ -1340,16 +981,6 @@ Apples
 Arnex-sur-Nyon
 Arnex-sur-Orbe
 Arzier-Le Muids
-
-1
-2
-2
-1
-1
-1
-2
-1
-
 Assens
 Aubonne
 Avenches
@@ -1358,35 +989,26 @@ Ballens
 Bassins
 Baulmes
 Bavois
-
-2
-1
-2
-2
-1
-1
-2
-2
-
-Vaud
-
-10
-
-832.106
-
-Regioni di premio. O del DFI
-
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
 Begnins
+
+1
+2
+2
+1
+1
+1
+2
+1
+2
+1
+2
+2
+1
+1
+2
+2
+1
+
 Belmont-sur-Lausanne
 Belmont-sur-Yverdon
 Bercher
@@ -1404,11 +1026,47 @@ Borex
 Bottens
 Bougy-Villars
 Boulens
+
+1
+2
+2
+1
+2
+2
+1
+2
+2
+1
+2
+1
+2
+1
+2
+1
+2
+
+Vaud
+
+8
+
+832.106
+
+Regioni di premio. O del DFI
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
 Bourg-en-Lavaux
 Bournens
 Boussens
 Bremblens
-Brenles
 Bretigny-sur-Morrens
 Bretonnières
 Buchillon
@@ -1419,47 +1077,8 @@ Burtigny
 Bussigny
 Bussy-Chardonney
 Bussy-sur-Moudon
-Carrouge (VD)
 Chamblon
 Champagne
-
-1
-1
-2
-2
-1
-2
-2
-1
-2
-2
-1
-2
-1
-2
-1
-2
-1
-2
-1
-2
-2
-1
-2
-2
-2
-1
-2
-1
-1
-1
-1
-1
-2
-2
-2
-2
-
 Champtauroz
 Champvent
 Chardonne
@@ -1472,7 +1091,6 @@ Chavannes-près-Renens
 Chavannes-sur-Moudon
 Chavornay
 Chêne-Pâquier
-Chesalles-sur-Moudon
 Cheseaux-Noréaz
 Cheseaux-sur-Lausanne
 Chéserex
@@ -1481,6 +1099,44 @@ Chevilly
 Chevroux
 Chexbres
 Chigny
+
+1
+2
+2
+1
+2
+2
+1
+2
+1
+1
+1
+1
+1
+2
+2
+2
+2
+2
+1
+2
+1
+1
+2
+2
+1
+2
+2
+2
+2
+1
+1
+2
+2
+2
+1
+1
+
 Clarmont
 Coinsins
 Commugny
@@ -1490,67 +1146,12 @@ Corbeyrier
 Corcelles-le-Jorat
 Corcelles-près-Concise
 Corcelles-près-Payerne
-Corcelles-sur-Chavornay
 Corseaux
 Corsier-sur-Vevey
 Cossonay
 Cottens (VD)
 Crans-près-Céligny
-
-2
-2
-1
-2
-1
-1
-2
-2
-1
-2
-2
-2
-2
-2
-1
-1
-2
-2
-2
-1
-1
-1
-1
-1
-2
-1
-2
-2
-2
-2
-2
-1
-1
-2
-2
-1
-11
-
-832.106
-
-Assicurazione contro le malattie e gli infortuni
-
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
 Crassier
-Cremin
 Crissier
 Cronay
 Croy
@@ -1572,65 +1173,75 @@ Echallens
 Echandens
 Echichens
 Eclépens
+
+1
+1
+1
+2
+1
+2
+2
+2
+2
+1
+1
+2
+2
+1
+1
+1
+2
+2
+2
+2
+2
+2
+2
+2
+2
+1
+1
+2
+2
+2
+1
+1
+2
+1
+1
+2
+9
+
+832.106
+
+Assicurazione contro le malattie e gli infortuni
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
 Ecublens (VD)
 Epalinges
 Ependes (VD)
 Essertes
 Essertines-sur-Rolle
 Essertines-sur-Yverdon
-Essert-Pittet
 Etagnières
 Etoy
 Eysins
 Faoug
 Féchy
-Ferlens (VD)
 Ferreyres
 Fey
-
-1
-2
-1
-2
-2
-2
-2
-2
-2
-2
-2
-2
-1
-1
-2
-2
-2
-1
-1
-2
-1
-1
-2
-1
-1
-2
-2
-1
-2
-2
-2
-1
-1
-2
-1
-2
-2
-2
-
 Fiez
 Fontaines-sur-Grandson
 Forel (Lavaux)
-Forel-sur-Lucens
 Founex
 Froideville
 Genolier
@@ -1652,6 +1263,47 @@ Henniez
 Hermenches
 Jongny
 Jorat-Menthue
+Jorat-Mézières
+
+1
+1
+2
+2
+1
+2
+2
+1
+1
+2
+1
+2
+2
+2
+2
+1
+1
+2
+1
+2
+1
+1
+1
+1
+1
+2
+2
+2
+2
+2
+2
+1
+2
+2
+2
+1
+2
+2
+
 Jouxtens-Mézery
 Juriens
 La Chaux (Cossonay)
@@ -1665,62 +1317,6 @@ Lausanne
 Lavey-Morcles
 Lavigny
 Le Chenit
-
-2
-2
-1
-2
-1
-2
-1
-2
-1
-1
-1
-1
-1
-2
-2
-2
-2
-2
-2
-1
-2
-2
-2
-1
-2
-1
-2
-2
-2
-1
-2
-1
-2
-2
-1
-2
-1
-2
-
-12
-
-832.106
-
-Regioni di premio. O del DFI
-
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
 Le Lieu
 Le Mont-sur-Lausanne
 Le Vaud
@@ -1743,10 +1339,65 @@ Mathod
 Mauborget
 Mauraz
 Mex (VD)
-Mézières (VD)
 Mies
 Missy
 Moiry
+
+1
+2
+2
+2
+1
+2
+1
+2
+2
+1
+2
+1
+2
+2
+1
+1
+2
+2
+2
+2
+1
+1
+2
+2
+1
+1
+2
+1
+1
+2
+1
+2
+2
+2
+2
+1
+2
+2
+
+10
+
+832.106
+
+Regioni di premio. O del DFI
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
 Mollens (VD)
 Molondin
 Montagny-près-Yverdon
@@ -1757,44 +1408,6 @@ Montilliez
 Mont-la-Ville
 Montpreveyres
 Montreux
-
-2
-1
-1
-2
-2
-2
-2
-1
-1
-2
-2
-1
-1
-2
-1
-1
-2
-1
-2
-2
-2
-2
-2
-1
-2
-2
-1
-2
-2
-2
-2
-1
-2
-2
-2
-1
-
 Montricher
 Mont-sur-Rolle
 Morges
@@ -1821,6 +1434,44 @@ Pampigny
 Paudex
 Payerne
 Penthalaz
+
+1
+2
+2
+2
+2
+1
+2
+2
+2
+1
+2
+1
+1
+2
+2
+2
+2
+2
+1
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+1
+2
+2
+
 Penthaz
 Penthéréaz
 Perroy
@@ -1831,59 +1482,6 @@ Prangins
 Premier
 Préverenges
 Prévonloup
-
-2
-1
-1
-2
-2
-2
-2
-2
-1
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-1
-2
-2
-2
-2
-1
-2
-2
-2
-1
-2
-1
-2
-13
-
-832.106
-
-Assicurazione contro le malattie e gli infortuni
-
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
 Prilly
 Provence
 Puidoux
@@ -1910,11 +1508,63 @@ Sainte-Croix
 Saint-George
 Saint-Légier-La Chiésaz
 Saint-Livres
+
+2
+2
+1
+2
+2
+2
+1
+2
+1
+2
+1
+2
+1
+1
+2
+1
+2
+1
+1
+2
+1
+2
+1
+1
+2
+2
+2
+2
+2
+2
+2
+1
+2
+1
+1
+1
+11
+
+832.106
+
+Assicurazione contro le malattie e gli infortuni
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
 Saint-Oyens
 Saint-Prex
 Saint-Saphorin (Lavaux)
 Saint-Sulpice (VD)
-Sarzens
 Saubraz
 Savigny
 Senarclens
@@ -1922,46 +1572,6 @@ Sergey
 Servion
 Sévery
 Signy-Avenex
-
-1
-2
-1
-1
-2
-1
-2
-1
-1
-2
-1
-2
-1
-1
-2
-2
-2
-2
-2
-2
-2
-1
-2
-1
-1
-1
-1
-1
-1
-1
-2
-1
-1
-2
-2
-2
-2
-1
-
 Suchy
 Sullens
 Suscévaz
@@ -1979,6 +1589,36 @@ Valbroye
 Valeyres-sous-Montagny
 Valeyres-sous-Rances
 Valeyres-sous-Ursins
+
+1
+1
+1
+1
+1
+1
+2
+2
+2
+2
+1
+2
+2
+2
+2
+1
+1
+2
+1
+1
+2
+2
+2
+2
+2
+2
+2
+2
+
 Vallorbe
 Vaulion
 Vaux-sur-Morges
@@ -2000,6 +1640,275 @@ Vufflens-le-Château
 Vugelles-La Mothe
 Vuiteboeuf
 Vulliens
+Vullierens
+Vully-les-Lacs
+Yens
+Yverdon-les-Bains
+Yvonand
+Yvorne
+
+2
+2
+1
+1
+1
+1
+2
+2
+2
+1
+1
+2
+2
+1
+2
+2
+2
+1
+2
+2
+2
+1
+2
+1
+2
+2
+2
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
+Agarn
+Albinen
+Anniviers
+Arbaz
+
+2
+2
+2
+1
+
+Ardon
+Ausserberg
+Ayent
+Bagnes
+
+1
+2
+1
+1
+
+Vallese
+
+12
+
+832.106
+
+Regioni di premio. O del DFI
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
+Baltschieder
+Bellwald
+Bettmeralp
+Binn
+Bister
+Bitsch
+Blatten
+Bourg-Saint-Pierre
+Bovernier
+Brig-Glis
+Bürchen
+Chalais
+Chamoson
+Champéry
+Charrat
+Chippis
+Collombey-Muraz
+Collonges
+Conthey
+Crans-Montana
+Dorénaz
+Eggerberg
+Eischoll
+Eisten
+Embd
+Ergisch
+Ernen
+Evionnaz
+Evolène
+Ferden
+Fiesch
+Fieschertal
+Finhaut
+Fully
+Gampel-Bratsch
+Goms
+
+2
+2
+2
+2
+2
+2
+2
+1
+1
+2
+2
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+2
+2
+2
+2
+2
+2
+1
+2
+2
+2
+2
+1
+1
+2
+2
+
+Grächen
+Grengiols
+Grimisuat
+Grône
+Guttet-Feschel
+Hérémence
+Icogne
+Inden
+Isérables
+Kippel
+Lalden
+Lax
+Lens
+Leuk
+Leukerbad
+Leytron
+Liddes
+Martigny
+Martigny-Combe
+Massongex
+Miège
+Monthey
+Mont-Noble
+Mörel-Filet
+Naters
+Nendaz
+Niedergesteln
+Oberems
+Obergoms
+Orsières
+Port-Valais
+Randa
+Raron
+Riddes
+Ried-Brig
+Riederalp
+
+2
+2
+1
+1
+2
+2
+1
+2
+1
+2
+2
+2
+1
+2
+2
+1
+1
+1
+1
+1
+1
+1
+2
+2
+2
+1
+2
+2
+2
+1
+1
+2
+2
+1
+2
+2
+13
+
+832.106
+
+Assicurazione contro le malattie e gli infortuni
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
+Saas-Almagell
+Saas-Balen
+Saas-Fee
+Saas-Grund
+Saillon
+Saint-Gingolph
+Saint-Léonard
+Saint-Martin (VS)
+Saint-Maurice
+Salgesch
+Salvan
+Savièse
+Saxon
+Sembrancher
+Sierre
+Simplon
+Sion
+St. Niklaus
+Stalden (VS)
+Staldenried
+Steg-Hohtenn
+Täsch
+Termen
 
 2
 2
@@ -2007,6 +1916,64 @@ Vulliens
 2
 1
 1
+1
+2
+1
+2
+1
+1
+1
+1
+1
+2
+1
+2
+2
+2
+2
+2
+2
+
+Törbel
+Trient
+Troistorrents
+Turtmann-Unterems
+Unterbäch
+Val-d’Illiez
+Varen
+Venthône
+Vernayaz
+Vérossaz
+Vétroz
+Vex
+Veyras
+Veysonnaz
+Vionnaz
+Visp
+Visperterminen
+Vollèges
+Vouvry
+Wiler (Lötschen)
+Zeneggen
+Zermatt
+Zwischbergen
+
+2
+1
+1
+2
+2
+1
+2
+2
+1
+1
+1
+2
+1
+1
+1
+2
 2
 1
 1
@@ -2014,30 +1981,53 @@ Vulliens
 2
 2
 2
+
+C. Cantoni con tre regioni di premio
+Berna
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
+Aarberg
+Aarwangen
+Adelboden
+Aefligen
+Aegerten
+Aeschi bei Spiez
+Affoltern im Emmental
+Alchenstorf
+
+2
+3
+3
+2
+2
+3
+3
+2
+
+Allmendingen
+Amsoldingen
+Arch
+Arni (BE)
+Attiswil
+Auswil
+Bannwil
+Bargen (BE)
+
 2
 2
 2
 2
-2
-2
-1
-1
-1
-1
-2
-2
-2
-1
-1
-2
-2
-1
-2
-2
-2
-1
-2
-2
+3
+3
+3
 2
 
 14
@@ -2048,58 +2038,14 @@ Regioni di premio. O del DFI
 
 Comuni
 
-Regione
-di premio
+Regione di
+premio
 
 Comuni
 
-Regione
-di premio
+Regione di
+premio
 
-Vullierens
-Vully-les-Lacs
-Yens
-
-1
-2
-1
-
-Yverdon-les-Bains
-Yvonand
-Yvorne
-
-2
-2
-2
-
-C. Cantoni con tre regioni di premio
-Berna
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
-Aarberg
-Aarwangen
-Adelboden
-Aefligen
-Aegerten
-Aeschi bei Spiez
-Affoltern im Emmental
-Alchenstorf
-Allmendingen
-Amsoldingen
-Arch
-Arni (BE)
-Attiswil
-Auswil
-Bannwil
-Bargen (BE)
 Bäriswil
 Bätterkinden
 Beatenberg
@@ -2110,34 +2056,6 @@ Berken
 Bern
 Bettenhausen
 Biel/Bienne
-
-2
-3
-3
-2
-2
-3
-3
-2
-2
-2
-2
-2
-3
-3
-3
-2
-2
-2
-3
-2
-2
-2
-3
-1
-3
-1
-
 Biglen
 Bleienbach
 Blumenstein
@@ -2166,6 +2084,16 @@ Cormoret
 Cortébert
 
 2
+2
+3
+2
+2
+2
+3
+1
+3
+1
+2
 3
 2
 1
@@ -2191,16 +2119,6 @@ Cortébert
 2
 2
 2
-15
-
-832.106
-
-Comuni
-
-Assicurazione contro le malattie e gli infortuni
-
-Regione
-di premio
 
 Court
 2
@@ -2263,8 +2181,6 @@ Gals
 2
 Gampelen
 2
-Gelterfingen
-2
 Gerzensee
 2
 Golaten
@@ -2275,15 +2191,23 @@ Graben
 3
 Grandval
 2
-Grindelwald
-3
-16
+15
+
+832.106
+
+Assicurazione contro le malattie e gli infortuni
 
 Comuni
 
-Regione
-di premio
+Regione di
+premio
 
+Comuni
+
+Regione di
+premio
+
+Grindelwald
 Grossaffoltern
 Grosshöchstetten
 Gsteig
@@ -2321,8 +2245,8 @@ Interlaken
 Ipsach
 Iseltwald
 Ittigen
-Jaberg
 
+3
 2
 2
 3
@@ -2360,22 +2284,8 @@ Jaberg
 2
 3
 1
-2
 
-832.106
-
-Regioni di premio. O del DFI
-
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
+Jaberg
 Jegenstorf
 Jens
 Kallnach
@@ -2412,45 +2322,63 @@ Leuzigen
 Ligerz
 Linden
 Lohnstorf
-
-2
-2
-2
-3
-3
-2
-2
-2
-2
-2
-2
-2
-2
-1
-1
-2
-2
-3
-2
-2
-2
-2
-2
-3
-3
-3
-2
-3
-3
-3
-2
-3
-2
-2
-2
-2
-
 Lotzwil
+
+2
+2
+2
+2
+3
+3
+2
+2
+2
+2
+2
+2
+2
+2
+1
+1
+2
+2
+3
+2
+2
+2
+2
+2
+3
+3
+3
+2
+3
+3
+3
+2
+3
+2
+2
+2
+2
+3
+
+16
+
+832.106
+
+Regioni di premio. O del DFI
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
 Loveresse
 Lüscherz
 Lütschental
@@ -2473,9 +2401,8 @@ Mörigen
 Mötschwil
 Moutier
 Mühleberg
-Mühledorf (BE)
 Mühlethurnen
-Münchenbuchse
+Münchenbuchsee
 Münchenwiler
 Münsingen
 Müntschemier
@@ -2486,8 +2413,9 @@ Niederbipp
 Niederhünigen
 Niedermuhlern
 Niederönz
+Niederried bei Interlaken
+Nods
 
-3
 2
 2
 3
@@ -2502,7 +2430,6 @@ Niederönz
 2
 3
 3
-2
 2
 2
 2
@@ -2523,25 +2450,9 @@ Niederönz
 2
 2
 3
-17
+3
+2
 
-832.106
-
-Assicurazione contro le malattie e gli infortuni
-
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
-Niederried bei Interlaken
-Nods
-Noflen
 Oberbalm
 Oberbipp
 Oberburg
@@ -2577,47 +2488,60 @@ Renan (BE)
 Reutigen
 Riggisberg
 Ringgenberg (BE)
-
-3
-2
-2
-1
-3
-2
-2
-2
-2
-2
-3
-3
-2
-2
-3
-3
-3
-2
-2
-2
-1
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-3
-3
-2
-3
-2
-3
-
 Roches (BE)
+
+1
+3
+2
+2
+2
+2
+2
+3
+3
+2
+2
+3
+3
+3
+2
+2
+2
+1
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+3
+3
+2
+3
+2
+3
+2
+17
+
+832.106
+
+Assicurazione contro le malattie e gli infortuni
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
 Roggwil (BE)
 Rohrbach
 Rohrbachgraben
@@ -2655,63 +2579,47 @@ Schwarzhäusern
 Schwendibach
 Seeberg
 Seedorf (BE)
-
-2
-3
-3
-3
-2
-3
-2
-3
-2
-2
-3
-2
-3
-2
-2
-2
-2
-3
-3
-2
-2
-2
-2
-2
-3
-3
-3
-2
-2
-2
-2
-2
-3
-2
-3
-2
-3
-2
-
-18
-
-832.106
-
-Regioni di premio. O del DFI
-
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
 Seehof
+
+3
+3
+3
+2
+3
+2
+3
+2
+2
+3
+2
+3
+2
+2
+2
+2
+3
+3
+2
+2
+2
+2
+2
+3
+3
+3
+2
+2
+2
+2
+2
+3
+2
+3
+2
+3
+2
+2
+
 Seftigen
 Signau
 Sigriswil
@@ -2727,7 +2635,6 @@ Stocken-Höfen
 Studen (BE)
 Sumiswald
 Sutz-Lattrigen
-Tägertschi
 Täuffelen
 Tavannes
 Teuffenthal (BE)
@@ -2747,8 +2654,11 @@ Uebeschi
 Uetendorf
 Unterlangenegg
 Unterseen
+Ursenbach
+Urtenen-Schönbühl
+Uttigen
+Utzenstorf
 
-2
 2
 3
 2
@@ -2768,7 +2678,6 @@ Unterseen
 2
 2
 2
-2
 3
 2
 3
@@ -2784,11 +2693,27 @@ Unterseen
 2
 2
 3
+3
+2
+2
+2
 
-Ursenbach
-Urtenen-Schönbühl
-Uttigen
-Utzenstorf
+18
+
+832.106
+
+Regioni di premio. O del DFI
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
 Valbirse
 Vechigen
 Villeret
@@ -2807,6 +2732,26 @@ Wengi
 Wichtrach
 Wiedlisbach
 Wiggiswil
+
+2
+1
+2
+2
+2
+2
+2
+3
+3
+2
+3
+3
+3
+2
+2
+2
+3
+2
+
 Wilderswil
 Wiler bei Utzenstorf
 Wileroltigen
@@ -2821,80 +2766,39 @@ Wynigen
 Wyssachen
 Zäziwil
 Zielebach
-
-3
-2
-2
-2
-2
-1
-2
-2
-2
-2
-2
-3
-3
-2
-3
-3
-3
-2
-2
-2
-3
-2
-3
-2
-2
-2
-3
-1
-3
-2
-2
-3
-2
-3
-2
-2
-19
-
-832.106
-
-Assicurazione contro le malattie e gli infortuni
-
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
 Zollikofen
 Zuzwil (BE)
-
-1
-2
-
 Zweisimmen
 Zwieselberg
 
 3
 2
+2
+2
+3
+1
+3
+2
+2
+3
+2
+3
+2
+2
+1
+2
+3
+2
 
 Comuni
 
-Regione
-di premio
+Regione di
+premio
 
 Comuni
 
-Regione
-di premio
+Regione di
+premio
 
 Albula/Alvra
 Andeer
@@ -2908,6 +2812,20 @@ Bregaglia
 Breil/Brigels
 Brusio
 Buseno
+
+3
+3
+3
+1
+3
+3
+2
+2
+2
+3
+2
+1
+
 Calanca
 Cama
 Castaneda
@@ -2920,44 +2838,44 @@ Conters im Prättigau
 Davos
 Disentis/Mustér
 Domat/Ems
+
+1
+1
+1
+3
+3
+2
+1
+1
+2
+2
+3
+2
+
+Grigioni
+
+19
+
+832.106
+
+Assicurazione contro le malattie e gli infortuni
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
 Domleschg
 Donat
 Falera
 Felsberg
 Ferrera
 Fideris
-
-3
-3
-3
-1
-3
-3
-2
-2
-2
-3
-2
-1
-1
-1
-1
-3
-3
-2
-1
-1
-2
-2
-3
-2
-3
-3
-3
-2
-3
-2
-
 Filisur
 Fläsch
 Flerden
@@ -2977,7 +2895,6 @@ La Punt-Chamues-ch
 Laax
 Landquart
 Lantsch/Lenz
-Leggia
 Lohn (GR)
 Lostallo
 Lumnezia
@@ -2988,60 +2905,49 @@ Maladers
 Malans
 Masein
 Mathon
-
-3
-2
-3
-2
-2
-3
-1
-2
-2
-3
-3
-2
-2
-2
-2
-2
-3
-2
-3
-1
-3
-1
-3
-2
-2
-2
-1
-2
-3
-3
-
-Grigioni
-
-20
-
-832.106
-
-Regioni di premio. O del DFI
-
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
 Medel (Lucmagn)
 Mesocco
-Mutten
 Nufenen
+
+3
+3
+3
+2
+3
+2
+3
+2
+3
+2
+2
+3
+1
+2
+2
+3
+3
+2
+2
+2
+2
+2
+3
+2
+3
+3
+1
+3
+2
+2
+2
+1
+2
+3
+3
+3
+1
+3
+
 Obersaxen Mundaun
 Pontresina
 Poschiavo
@@ -3065,35 +2971,6 @@ Scuol
 Seewis im Prättigau
 Sils im Domleschg
 Sils im Engadin/Segl
-
-3
-1
-3
-3
-3
-2
-2
-2
-3
-1
-3
-1
-3
-3
-2
-2
-1
-1
-2
-3
-2
-3
-3
-2
-2
-3
-2
-
 Silvaplana
 Soazza
 Splügen
@@ -3109,63 +2986,97 @@ Trun
 Tschappina
 Tschiertschen-Praden
 Tujetsch
+
+3
+2
+2
+2
+3
+1
+3
+1
+3
+3
+2
+2
+1
+1
+2
+3
+2
+3
+3
+2
+2
+3
+2
+2
+1
+3
+2
+3
+3
+3
+2
+3
+2
+2
+3
+3
+1
+3
+
+20
+
+832.106
+
+Regioni di premio. O del DFI
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
 Untervaz
 Urmein
 Val Müstair
 Vals
 Valsot
 Vaz/Obervaz
-Verdabbio
+
+2
+3
+2
+3
+2
+3
+
 Waltensburg/Vuorz
 Zernez
 Zillis-Reischen
 Zizers
 Zuoz
 
-2
-1
-3
-2
-3
-3
 3
 2
 3
 2
 2
-3
-3
-1
-3
-2
-3
-2
-3
-2
-3
-1
-3
-2
-3
-2
-2
-
-21
-
-832.106
-
-Assicurazione contro le malattie e gli infortuni
-
-Lucerna
-Comuni
-
-Regione
-di premio
 
 Comuni
 
-Regione
-di premio
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
 
 Adligenswil
 Aesch (LU)
@@ -3191,6 +3102,32 @@ Ermensee
 Eschenbach (LU)
 Escholzmatt-Marbach
 Ettiswil
+
+2
+3
+3
+3
+3
+3
+3
+3
+2
+3
+3
+3
+2
+3
+3
+1
+3
+2
+1
+3
+3
+3
+3
+3
+
 Fischbach
 Flühli
 Gettnau
@@ -3203,44 +3140,6 @@ Hasle (LU)
 Hergiswil bei Willisau
 Hildisrieden
 Hitzkirch
-
-2
-3
-3
-3
-3
-3
-3
-3
-2
-3
-3
-3
-2
-3
-3
-1
-3
-2
-1
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-
 Hochdorf
 Hohenrain
 Honau
@@ -3253,6 +3152,50 @@ Luzern
 Malters
 Mauensee
 Meggen
+
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+1
+3
+3
+1
+3
+1
+2
+3
+2
+
+Lucerna
+
+21
+
+832.106
+
+Assicurazione contro le malattie e gli infortuni
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
 Meierskappel
 Menznau
 Nebikon
@@ -3271,86 +3214,56 @@ Rothenburg
 Ruswil
 Schenkon
 Schlierbach
+
+2
+3
+3
+2
+2
+2
+3
+3
+3
+3
+3
+3
+3
+2
+2
+2
+2
+3
+
 Schongau
 Schötz
 Schüpfheim
 Schwarzenberg
 Sempach
 Sursee
-
-3
-3
-3
-1
-3
-3
-1
-3
-1
-2
-3
-2
-2
-3
-3
-2
-2
-2
-3
-3
-3
-3
-3
-3
-3
-2
-2
-2
-2
-3
-3
-3
-3
-3
-2
-2
-
-22
-
-832.106
-
-Regioni di premio. O del DFI
-
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
 Triengen
 Udligenswil
 Ufhusen
 Vitznau
 Wauwil
 Weggis
-
-3
-2
-3
-3
-3
-3
-
 Werthenstein
 Wikon
 Willisau
 Wolhusen
 Zell (LU)
 
+3
+3
+3
+3
+2
+2
+3
+2
+3
+3
+3
+3
 2
 3
 3
@@ -3359,13 +3272,13 @@ Zell (LU)
 
 Comuni
 
-Regione
-di premio
+Regione di
+premio
 
 Comuni
 
-Regione
-di premio
+Regione di
+premio
 
 Altstätten
 Amden
@@ -3381,6 +3294,22 @@ Bütschwil-Ganterschwil
 Degersheim
 Diepoldsau
 Ebnat-Kappel
+
+3
+2
+2
+2
+2
+3
+2
+2
+3
+2
+3
+3
+3
+3
+
 Eggersriet
 Eichberg
 Eschenbach (SG)
@@ -3391,36 +3320,44 @@ Gams
 Goldach
 Gommiswald
 Gossau (SG)
-
-3
-2
-2
-2
-2
-3
-2
-2
-3
-2
-3
-3
-3
-3
-2
-3
-2
-2
-2
-1
-3
-2
-2
-1
-
 Grabs
 Häggenschwil
 Hemberg
 Jonschwil
+
+2
+3
+2
+2
+2
+1
+3
+2
+2
+1
+3
+2
+3
+2
+
+San Gallo
+
+22
+
+832.106
+
+Regioni di premio. O del DFI
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
 Kaltbrunn
 Kirchberg (SG)
 Lichtensteig
@@ -3441,55 +3378,38 @@ Oberuzwil
 Pfäfers
 Quarten
 Rapperswil-Jona
-
-3
-2
-3
-2
-2
-2
-3
-3
-3
-2
-2
-3
-2
-3
-3
-1
-1
-1
-3
-3
-2
-2
-2
-2
-
-San Gallo
-
-23
-
-832.106
-
-Assicurazione contro le malattie e gli infortuni
-
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
 Rebstein
 Rheineck
 Rorschach
 Rorschacherberg
 Rüthi (SG)
+
+2
+2
+3
+3
+3
+2
+2
+3
+2
+3
+3
+1
+1
+1
+3
+3
+2
+2
+2
+2
+3
+2
+2
+2
+3
+
 Sargans
 Schänis
 Schmerikon
@@ -3500,23 +3420,6 @@ St. Margrethen
 Steinach
 Thal
 Tübach
-
-3
-2
-2
-2
-3
-2
-2
-2
-3
-2
-1
-2
-2
-2
-2
-
 Untereggen
 Uznach
 Uzwil
@@ -3535,6 +3438,16 @@ Zuzwil (SG)
 2
 2
 2
+3
+2
+1
+2
+2
+2
+2
+2
+2
+2
 2
 2
 2
@@ -3549,24 +3462,56 @@ Zuzwil (SG)
 
 Comuni
 
-Regione
-di premio
+Regione di
+premio
 
 Comuni
 
-Regione
-di premio
+Regione di
+premio
 
 Adlikon
 Adliswil
 Aesch (ZH)
 Aeugst am Albis
 Affoltern am Albis
+
+3
+2
+3
+3
+3
+
 Altikon
 Andelfingen
 Bachenbülach
 Bachs
 Bäretswil
+
+3
+3
+3
+3
+3
+
+Zurigo
+
+23
+
+832.106
+
+Assicurazione contro le malattie e gli infortuni
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
 Bassersdorf
 Bauma
 Benken (ZH)
@@ -3574,25 +3519,6 @@ Berg am Irchel
 Birmensdorf (ZH)
 Bonstetten
 Boppelsen
-
-3
-2
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-
 Brütten
 Bubikon
 Buch am Irchel
@@ -3610,43 +3536,6 @@ Dinhard
 Dorf
 Dübendorf
 Dürnten
-
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-2
-2
-3
-3
-2
-3
-
-Zurigo
-
-24
-
-832.106
-
-Regioni di premio. O del DFI
-
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
 Egg
 Eglisau
 Elgg
@@ -3661,6 +3550,46 @@ Fischenthal
 Flaach
 Flurlingen
 Freienstein-Teufen
+
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+2
+2
+3
+3
+2
+3
+2
+3
+3
+3
+3
+3
+2
+2
+3
+3
+3
+3
+3
+3
+
 Geroldswil
 Glattfelden
 Gossau (ZH)
@@ -3683,44 +3612,6 @@ Höri
 Humlikon
 Hüntwangen
 Hütten
-
-2
-3
-3
-3
-3
-3
-2
-2
-3
-3
-3
-3
-3
-3
-3
-3
-3
-2
-3
-3
-3
-3
-3
-2
-3
-3
-3
-3
-3
-3
-2
-2
-3
-3
-3
-3
-
 Hüttikon
 Illnau-Effretikon
 Kappel am Albis
@@ -3737,6 +3628,62 @@ Männedorf
 Marthalen
 Maschwanden
 Maur
+
+3
+3
+3
+2
+3
+3
+3
+3
+3
+2
+3
+3
+3
+3
+3
+3
+2
+2
+3
+3
+3
+3
+3
+3
+3
+2
+3
+2
+3
+2
+3
+3
+3
+3
+2
+3
+3
+2
+
+24
+
+832.106
+
+Regioni di premio. O del DFI
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
 Meilen
 Mettmenstetten
 Mönchaltorf
@@ -3757,59 +3704,6 @@ Oetwil am See
 Oetwil an der Limmat
 Opfikon
 Ossingen
-
-3
-3
-3
-2
-3
-2
-3
-2
-3
-3
-3
-3
-2
-3
-3
-2
-2
-3
-2
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-2
-3
-2
-3
-25
-
-832.106
-
-Assicurazione contro le malattie e gli infortuni
-
-Comuni
-
-Regione
-di premio
-
-Comuni
-
-Regione
-di premio
-
 Otelfingen
 Ottenbach
 Pfäffikon
@@ -3826,6 +3720,44 @@ Rümlang
 Rüschlikon
 Russikon
 Rüti (ZH)
+
+2
+3
+2
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+2
+3
+2
+3
+3
+3
+3
+3
+3
+3
+2
+3
+2
+3
+3
+3
+2
+3
+3
+3
+
 Schlatt (ZH)
 Schleinikon
 Schlieren
@@ -3841,39 +3773,6 @@ Steinmaur
 Thalheim an der Thur
 Thalwil
 Trüllikon
-
-3
-3
-3
-3
-3
-3
-2
-3
-2
-3
-3
-3
-2
-3
-3
-3
-3
-3
-2
-3
-3
-2
-3
-3
-3
-2
-3
-3
-3
-2
-3
-
 Truttikon
 Turbenthal
 Uetikon am See
@@ -3895,22 +3794,27 @@ Weiningen (ZH)
 Weisslingen
 Wettswil am Albis
 Wetzikon (ZH)
-Wiesendangen
-Wil (ZH)
-Wila
-Wildberg
-Winkel
-Winterthur
-Zell (ZH)
-Zollikon
-Zumikon
-Zürich
 
 3
 3
 2
 3
 3
+2
+3
+3
+3
+2
+3
+3
+3
+2
+3
+3
+3
+2
+3
+3
 3
 2
 2
@@ -3927,11 +3831,40 @@ Zürich
 3
 3
 3
+25
+
+832.106
+
+Assicurazione contro le malattie e gli infortuni
+
+Comuni
+
+Regione di
+premio
+
+Comuni
+
+Regione di
+premio
+
+Wiesendangen
+Wil (ZH)
+Wila
+Wildberg
+Winkel
+
 3
 3
 3
 3
 3
+
+Winterthur
+Zell (ZH)
+Zollikon
+Zumikon
+Zürich
+
 2
 3
 2
