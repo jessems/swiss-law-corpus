@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Verordnung vom 23. August 2017 über die Bearbeitung von Personendaten im Bundesamt für Zoll und Grenzsicherheit (Datenbearbeitungsverordnung für das BAZG, DBZV)"
 short: "DBZV"
 lang: "de"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20171001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-535-20171001-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-535-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in der Eidgenössischen Zollverwaltung
 631.061
 
 (Datenbearbeitungsverordnung für die EZV, DBZV)
-vom 23. August 2017 (Stand am 1. Oktober 2017)
+vom 23. August 2017 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 110 Absatz 3 und 112 Absatz 5 des Zollgesetzes
@@ -788,7 +788,7 @@ Adresse, Ort und Grösse der Mietobjekte sowie Miet- und Nebenkosten.
 
 Zollordnung im Allgemeinen
 
-Anhang 7
+Anhang 717
 
 Informationssystem «Perizoll»
 1. Zweck
@@ -838,7 +838,8 @@ Anzahl Schichttage.
 Datenbekanntgabe
 3.1
 
-Die Übernahme von Daten aus dem System «BV Plus» betreffend Organisationsmanagement, Personaladministration, Personalabrechnung, Personalzeitwirtschaft und Vergütungsmanagement ist zulässig.
+Die Übernahme von Daten aus dem System Informationssystem Personal
+und Datenmanagement «IPDM» betreffend Organisationsmanagement, Personaladministration, Personalabrechnung, Personalzeitwirtschaft und Vergütungsmanagement ist zulässig.
 
 3.2
 
@@ -847,7 +848,12 @@ Mitarbeiterinnen und Mitarbeiter der EZV dürfen dem EPA und dem DLZ
 Personal EFD zur monatlichen Auszahlung der Zulagen und Vergütungen
 bekanntgegeben werden.
 
+17
+
 16
+
+Bereinigt gemäss Anhang 8 Ziff. II 6 der V vom 22. Nov. 2017 über den Schutz von
+Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271).
 
 Datenbearbeitungsverordnung für die EZV
 
@@ -1112,7 +1118,7 @@ Informationssystem für den Datenaustausch mit China
 Ausführern
 1. Zweck
 Das Informationssystem dient als Arbeitsinstrument, um der Überwachungspflicht
-nach der Verordnung vom 23. Mai 201217 über das Ausstellen von Ursprungsnachweisen nachzukommen.
+nach der Verordnung vom 23. Mai 201218 über das Ausstellen von Ursprungsnachweisen nachzukommen.
 
 2. Inhalt
 Das Informationssystem kann folgende Daten enthalten:
@@ -1127,7 +1133,7 @@ Seriennummer und Hochladedatum der vom ermächtigten Ausführer hochgeladenen Ur
 angebrachte Beschreibung zur Ursprungserklärung, Daten zum Übermittlungsstatus sowie das vom ermächtigten Ausführer hochgeladene Papier mit
 der Ursprungserklärung.
 
-17
+18
 
 SR 946.32
 
@@ -1390,13 +1396,13 @@ Datum des Antrags;
 2.3
 
 Angaben über das Erfüllen der Bedingungen für die Zollbefreiung nach den
-Artikeln 19, 20 und 21 der Zollverordnung vom 1. November 200618;
+Artikeln 19, 20 und 21 der Zollverordnung vom 1. November 200619;
 
 2.4
 
 Dossiernummer.
 
-18
+19
 
 SR 631.01
 
@@ -2685,7 +2691,7 @@ Informationssystem für Verlagerungsverfahren
 Das Informationssystem dient der Kontrolle, ob Importeurinnen und Importeure, die
 im Inland steuerpflichtig sind, von der Eidgenössischen Steuerverwaltung eine
 Bewilligung für die Verlagerung der Entrichtung der Steuer auf der Einfuhr nach
-Artikel 63 des Mehrwertsteuergesetzes vom 12. Juni 200919 erhalten haben.
+Artikel 63 des Mehrwertsteuergesetzes vom 12. Juni 200920 erhalten haben.
 
 2. Inhalt
 Das Informationssystem kann folgende Daten enthalten:
@@ -2705,7 +2711,7 @@ Nummer, unter welcher die Bewilligungsinhaberinnen und Bewilligungsinhaber im In
 
 Datum der Ausstellung und Gültigkeitsdauer der Bewilligung.
 
-19
+20
 
 SR 641.20
 
@@ -2977,7 +2983,7 @@ Schweizerfranken Inlandumsatz erzielen;
 1.2
 
 Leistung von Amtshilfe gestützt auf Artikel 75a des Mehrwertsteuergesetzes
-vom 12. Juni 200920.
+vom 12. Juni 200921.
 
 2. Inhalt
 Das Informationssystem kann folgende Daten enthalten:
@@ -2998,7 +3004,7 @@ Höhe des erzielten Umsatzes;
 
 Zollstelle, welche die Meldung erstattet hat, und Datum der Meldung.
 
-20
+21
 
 SR 641.20
 
@@ -3036,8 +3042,8 @@ Angaben über bewilligte Lager und Mineralölsteuerwaren;
 2.3
 
 Angaben über Lagerung, Handel und Besteuerung der Waren, die dem
-Mineralölsteuergesetz vom 21. Juni 199621 und dem CO2-Gesetz vom
-23. Dezember 201122 unterliegen;
+Mineralölsteuergesetz vom 21. Juni 199622 und dem CO2-Gesetz vom
+23. Dezember 201123 unterliegen;
 
 2.4
 
@@ -3062,8 +3068,8 @@ die im jeweiligen Lager bewilligten Mineralölprodukte.
 4. Aufbewahrungsfrist
 Die Daten werden spätestens nach zehn Jahren ab der Erfassung vernichtet.
 
-21
 22
+23
 
 70
 
@@ -3354,7 +3360,7 @@ sowie über die Herstellerinnen und Hersteller beziehungsweise die Lieferantinne
 2.5
 
 Datum der Mitteilung der Nachweisnummer nach Artikel 19g Absatz 4 der
-Mineralölsteuerverordnung vom 20. November 199623;
+Mineralölsteuerverordnung vom 20. November 199624;
 
 2.6
 
@@ -3374,7 +3380,7 @@ Die EZV gibt die Daten regelmässig dem Bundesamt für Umwelt bekannt.
 4. Aufbewahrungsfrist
 Die Daten werden spätestens nach zehn Jahren ab der Erfassung vernichtet.
 
-23
+24
 
 76
 
@@ -3412,7 +3418,7 @@ Informationen über das Herstellungsverfahren und den Betrieb;
 
 2.5
 
-bei Gewährung einer Steuererleichterung nach Artikel 19b der Mineralölsteuerverordnung vom 20. November 199624:
+bei Gewährung einer Steuererleichterung nach Artikel 19b der Mineralölsteuerverordnung vom 20. November 199625:
 a. Nachweisnummer,
 b. Datum der Mitteilung der Nachweisnummer nach Artikel 19g Absatz 4
 der Mineralölsteuerverordnung,
@@ -3432,7 +3438,7 @@ Die EZV gibt die Daten regelmässig dem Bundesamt für Energie bekannt.
 4. Aufbewahrungsfrist
 Die Daten werden spätestens nach zehn Jahren ab der Erfassung vernichtet.
 
-24
+25
 
 SR 641.611
 
@@ -3487,7 +3493,7 @@ Die Informationssysteme dienen den folgenden Zwecken:
 1.1
 
 Registrierung und Kontrolle der Bewilligungen nach Artikel 21 Absatz 1bis
-der Verordnung vom 12. November 199725 über die Lenkungsabgabe auf
+der Verordnung vom 12. November 199726 über die Lenkungsabgabe auf
 flüchtigen organischen Verbindungen (VOCV);
 
 1.2
@@ -3513,7 +3519,7 @@ Nummer der Bewilligung;
 
 Datum der Ausstellung und Gültigkeitsdauer der Bewilligung sowie Bemerkungen zur Bewilligung.
 
-25
+26
 
 SR 814.018
 
@@ -3552,7 +3558,7 @@ Verwaltung der abgegebenen LSVA-Erfassungsgeräte;
 
 1.6
 
-bei einer Auskunftserteilung nach Artikel 36a der Schwerverkehrsabgabeverordnung vom 6. März 200026 (SVAV): Registrierung, Verwaltung und
+bei einer Auskunftserteilung nach Artikel 36a der Schwerverkehrsabgabeverordnung vom 6. März 200027 (SVAV): Registrierung, Verwaltung und
 Kontrolle der Personalien der solidarisch haftbaren Personen;
 
 1.7
@@ -3591,7 +3597,7 @@ fahrzeugbezogene Veranlagungen und Rechnungen;
 Personalien der Vertragspartei im Rahmen von Solidarhaftungsanfragen
 nach Artikel 36a SVAV.
 
-26
+27
 
 80
 
