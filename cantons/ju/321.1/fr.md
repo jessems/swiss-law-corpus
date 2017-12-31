@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "321.1"
 title: "Loi d'introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/48589/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/48590/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9166"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ du Code de procédure pénale suisse (LiCPP)
 du 16 juin 2010
 
 Le Parlement de la République et Canton du Jura,
-vu l'article 445 du Code de procédure pénale suisse du 5 octobre 2007 1),
+vu l'article 445 du Code de procédure pénale suisse du 5 octobre 20071),
 arrête :
 
 CHAPITRE PREMIER : Dispositions générales
@@ -119,7 +119,7 @@ ADN à partir de matériel biologique ayant un rapport avec l'infraction;
 7. ordonner la saisie des données signalétiques (art. 260 CPP);
 8. ordonner une observation jusqu'à un mois (art. 282 CPP);
 9. prononcer l'expulsion immédiate du logement commun en cas de crise
-conformément aux articles 28b, alinéa 4, du Code civil suisse 5) et 20a de
+conformément aux articles 28b, alinéa 4, du Code civil suisse5) et 20a de
 la loi d'introduction du Code civil suisse6).
 Audition de
 témoins
@@ -185,21 +185,36 @@ d) déposer une demande de révision.
 
 Tâches
 particulières
-confiées à des
-collaborateurs
+confiées aux
+greffiers
 
-Art. 15 1 Le Ministère public peut confier des tâches particulières à certains
-de ses collaborateurs (art. 142, al. 1, et 311, al. 1, CPP).
-2 Ceux-ci peuvent exécuter, sur délégation des procureurs, notamment :
+Art. 1520) 1 Sur délégation des procureurs et sous réserve de l’alinéa 2, les
+greffiers du Ministère public peuvent être chargés des actes suivants
+(art. 142, al. 1, et 311, al. 1, CPP) :
+a) dans les cas où le prévenu encourt une peine privative de liberté de six
+mois au plus ou une peine pécuniaire : les accords sur le for, les actes
+d'instruction, la suspension, le prononcé de l’ordonnance pénale ainsi que
+de l’ordonnance de classement, conjointement avec le procureur général
+ou seul dans les cas prévus à l’article 13, deuxième phrase, lettres b, c et
+d de la présente loi;
+b) les conciliations lorsque la procédure préliminaire porte exclusivement sur
+des infractions poursuivies sur plainte;
+c) les ordonnances de non-entrée en matière, conjointement avec le
+procureur général ou seul dans les cas prévus à l’article 13, deuxième
+phrase, lettres b, c et d de la présente loi;
+d) les actes d'instruction dans les procédures en cas d'opposition à une
+ordonnance pénale contraventionnelle;
+e) les actes d’instruction en matière d'entraide judiciaire internationale;
+f) les échanges de vue dans les procédures de fixation de for;
+g) les suspensions de procédure en application de l'article 314, alinéa 1,
+lettre a, du Code de procédure pénale suisse1);
+h) d'autres tâches similaires sur délégation expresse.
+2 Les greffiers ne sont pas habilités à :
 
-a) des auditions en matière d'entraide judiciaire intercantonale;
-b) des auditions et d'autres actes d'instruction en matière de procédure
-contraventionnelle;
-c) des auditions et d'autres actes d'instruction dans les procédures
-d'opposition aux ordonnances pénales;
-d) des perquisitions et visites domiciliaires en compagnie de la police;
-e) des auditions de témoins;
-f) des échanges de vues dans les procédures de fixation de for.
+a) ordonner des mesures de contrainte soumises à l'examen du juge des
+mesures de contrainte;
+b) engager l'accusation et la soutenir;
+c) exercer les compétences prévues à l'article 14 de la présente loi.
 Délégation de la
 compétence de
 décerner des
@@ -217,6 +232,11 @@ pas en concours avec des infractions d'autre nature.
 
 Les collaborateurs désignés à cet effet peuvent prononcer des amendes
 jusqu'à concurrence du montant fixé pour l'inscription au casier judiciaire.
+
+4
+
+321.1
+
 3 Ils sont également compétents pour statuer sur les dénonciations découlant
 
 du non-paiement des amendes d'ordre infligées par la police aux usagers de
@@ -235,10 +255,6 @@ oppositions
 Art. 17 1 Les ordonnances de classement sont prises conjointement par le
 collaborateur désigné et un procureur.
 2 Les oppositions aux ordonnances pénales sont traitées par un procureur.
-
-4
-
-321.1
 
 c) Transmission
 à un procureur
@@ -266,6 +282,16 @@ a) Juge pénal
 CPP)
 
 Art. 20 Le juge pénal connaît :
+a) des contraventions;
+b) des crimes et délits, à l'exception de ceux pour lesquels le Ministère public
+requiert une peine privative de liberté supérieure à deux ans, un
+internement au sens de l'article 64 du Code pénal suisse8), un traitement
+au sens de l'article 59, alinéa 3, du Code pénal suisse, ou une privation de
+liberté de plus de deux ans lors de la révocation d'un sursis.
+
+5
+
+321.1
 
 b) Tribunal pénal
 (art. 19, al. 2,
@@ -290,13 +316,6 @@ Art. 23 La Chambre pénale des recours connaît des recours dirigés contre
 des actes de procédure et contre des décisions non sujettes à appel rendues
 par :
 
-a) des contraventions;
-b) des crimes et délits, à l'exception de ceux pour lesquels le Ministère public
-requiert une peine privative de liberté supérieure à deux ans, un
-internement au sens de l'article 64 du Code pénal suisse8), un traitement
-au sens de l'article 59, alinéa 3, du Code pénal suisse, ou une privation de
-liberté de plus de deux ans lors de la révocation d'un sursis.
-
 a) des appels formés contre les jugements rendus par les tribunaux de
 première instance;
 b) des demandes de révision.
@@ -305,11 +324,8 @@ a) le juge pénal et le Tribunal pénal;
 b) le Ministère public et la police;
 c) le juge des mesures de contrainte dans les cas prévus par le Code de
 procédure pénale suisse1).
-5
-
-321.1
-
 CHAPITRE IV : Autres dispositions de procédure
+
 Information
 d'autorités
 administratives
@@ -340,6 +356,10 @@ b) les faits reprochés sont graves;
 c) la communication apparaît justifiée au vu du rapport entre, d'une part,
 l'importance du bien juridique que tend à protéger l'information et, d'autre
 part, les intérêts de la personne poursuivie.
+
+6
+
+321.1
 4 En outre, la communication en cours de procédure ne peut avoir lieu que si
 
 la prise de mesures urgentes à titre préventif entre en ligne de compte.
@@ -357,10 +377,6 @@ sont portés à la connaissance de l'autorité dans la mesure où ceux-ci sont
 nécessaires pour prendre des mesures visant à protéger l'intérêt public, en
 particulier des mesures provisoires.
 7 La procédure est réglée par Code de procédure administrative 9).
-
-6
-
-321.1
 
 Mesures visant à
 protéger les
@@ -393,20 +409,62 @@ jugement
 (art. 235, al. 5,
 CPP)
 
-Art. 27 1 Sous réserve de l'article 235, alinéas 2, 3 et 4, du Code de
-procédure pénale suisse1), les droits et obligations des prévenus en détention,
-leurs droits de recours ainsi que les mesures disciplinaires sont réglés aux
-articles 40, 42 et suivants et 57.
-2 Le Ministère public tient un état de tous les prévenus en détention provisoire
+Art. 2720) Sous réserve de l'article 235, alinéas 2, 3 et 4, du Code de
+procédure pénale suisse1), les droits et obligations des prévenus en détention
+dans les établissements du Canton ainsi que les mesures disciplinaires sont
+réglés conformément à la loi sur les établissements de détention 22).
 
-et de ceux qui ont commencé à exécuter une peine ou une mesure de
-manière anticipée; un relevé de cet état, avec d'éventuelles observations, est
-remis chaque mois à la Chambre pénale des recours.
-3
+Surveillance des
+mesures de
+substitution (art.
+237 CPP)
+a) Suivi par la
+probation
 
-Une fois par trimestre au moins, le Ministère public visite les prisons du
-Canton et contrôle les registres des arrestations provisoires. Il signale à la
-Chambre pénale des recours les lacunes ou les abus constatés.
+Art. 27a21) 1 A la demande du tribunal compétent, l’agent de probation assure
+le suivi des mesures de substitution au sens de l’article 237 du Code de
+procédure pénale suisse1). Sur demande de l’agent de probation, la direction
+de la procédure lui transmet le dossier pénal pour consultation.
+
+7
+
+321.1
+
+2 Sur demande de la direction de la procédure, l’agent de probation établit un
+
+rapport sur le suivi des mesures. Il informe celle-ci sans délai si le prévenu ne
+respecte pas les obligations qui lui ont été imposées.
+b) Utilisation
+d'appareils
+techniques
+
+Art. 27b21) 1 Le Gouvernement définit, par voie d’ordonnance, les modalités
+applicables lorsque le tribunal ordonne l’utilisation d’appareils techniques qui
+peuvent être fixés à la personne pour surveiller l’exécution des mesures de
+substitution.
+2
+
+Il désigne en particulier les autorités compétentes pour installer les
+appareils, recevoir les données et en prendre connaissance, ainsi que pour
+surveiller le déroulement de la mesure de substitution.
+3 La direction de la procédure peut en tout temps prendre connaissance des
+
+données relatives à l’utilisation des appareils.
+4 En cas de non-respect des conditions et des charges ou de sollicitation dans
+
+le cadre d’une enquête pénale en cours, elle est habilitée à transmettre ces
+données aux autorités de police et aux autorités judiciaires compétentes.
+Cette compétence peut être déléguée, par voie d’ordonnance, à l’organe
+chargé de la réception des données.
+5 En cas de fuite du prévenu, les données peuvent également être transmises
+
+aux autorités étrangères du lieu où se situe la personne.
+6
+
+Les données récoltées sont conservées douze mois après la fin de
+l’utilisation des appareils. Une autorité judiciaire peut demander l’extraction et
+l’enregistrement des données sur un support indépendant en vue de sa
+conservation dans le cadre d’une procédure pénale.
 Mort suspecte
 (art. 253, al. 4,
 CPP)
@@ -430,7 +488,7 @@ Tarif des frais
 
 Art. 30 Le tarif des frais est réglé par la législation spéciale.
 
-7
+8
 
 321.1
 
@@ -458,13 +516,11 @@ Article 10a, phrase introductive
 Article 20a, alinéa 1
 …10)
 
-8
+9
 
 321.1
 
-2 La loi sur l'introduction du Code pénal suisse
-
-du 9 novembre 197811) est
+2 La loi sur l'introduction du Code pénal suisse du 9 novembre 197811) est
 
 modifiée comme il suit :
 Articles 6, 23, 23a, 23b, 23c, 26, 26a, 26b, 27, 27a, 28, 29 et 29a
@@ -503,7 +559,7 @@ il suit :
 Article 16
 …10)
 
-9
+10
 
 321.1
 
@@ -549,13 +605,24 @@ RSJU 181.1
 15) 1er janvier 2011
 16) Nouvelle teneur selon le ch. XIIl de la loi du 23 mai 2012 portant modification des actes
 législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
-l'enfant et de l'adulte, en vigueur depuis le 1 er janvier 2013
-17) Abrogé(e)(s) par l'article 46 de la loi du 2 octobre 2013 sur l'exécution des peines et
+l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
+2)
+
+11
+
+321.1
+
+17)
+
+Abrogé(e)(s) par l'article 46 de la loi du 2 octobre 2013 sur l'exécution des peines et
 mesures, en vigueur depuis le 1er janvier 2014 (RSJU 341.1)
 18) Abrogé(s) par l'article 87 de la loi du 2 octobre 2013 sur les établissements de détention,
 en vigueur depuis le 1er mai 2014 (RSJU 342.1)
 19) Nouvelle teneur selon le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars
 2016
-2)
+20) Nouvelle teneur selon le ch. I de la loi du 27 septembre 2017, en vigueur depuis le
+1er janvier 2018
+21) Introduit par le ch. I de la loi du 27 septembre 2017, en vigueur depuis le 1er janvier 2018
+22) RSJU 342.1
 
-10
+12
