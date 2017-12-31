@@ -4,27 +4,25 @@ sr: "412.101.220.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/630"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> octobre 2014 sur la formation professionnelle initiale de réalisatrice publicitaire/réalisateur publicitaire avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/630/20150101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-630-20150101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/630/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-630-20180101-fr-xml-1.xml"
 format: "akn"
 ---
 
 412.101.220.26
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>réalisatrice publicitaire/réalisateur publicitaire <br>avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale de réalisatrice publicitaire/réalisateur publicitaire avec certificat fédéral de capacité (CFC)**[^1]***
 
-du 1<sup>er</sup> octobre 2014 (Etat le 1<sup>er</sup> janvier 2015)
+du 1<sup>er</sup> octobre 2014 (Etat le 1<sup>er</sup> janvier 2018)
 
-| 53108 | Réalisatrice publicitaire CFC/Réalisateur publicitaire CFC |
+| 53108 | Réalisatrice publicitaire CFC/Réalisateur publicitaire CFC Gestalterin Werbetechnik EFZ/Gestalter Werbetechnik EFZ Operatrice pubblicitaria AFC/Operatore pubblicitario AFC |
 |---|---|
-|  | Gestalterin Werbetechnik EFZ/Gestalter Werbetechnik EFZ |
-|  | Operatrice pubblicitaria AFC/Operatore pubblicitario AFC |
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),<br>en accord avec le Secrétariat d’Etat à l’économie (SECO),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^1],<br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^2],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^3]
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet et durée
 
@@ -87,32 +85,21 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 - f. civilité;
 - g. résistance physique et psychique.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7
+###### Art. 7[^6]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> Les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup>
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants:
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
-- a.
-  les travaux exposant les jeunes à des agents chimiques dangereux pour la santé signalés par une phrase R conformément à l’ordonnance du 18 mai 2005 sur les produits chimiques[^4]:
-  - 1. substances pouvant entraîner une sensibilisation par inhalation (désignées par «S» dans la liste «Valeurs limites d’exposition aux postes de travail»; R42),
-  - 2. substances pouvant entraîner une sensibilisation par contact avec la peau (désignées par «S» dans la liste «Valeurs limites d’exposition aux postes de travail»; R43),
-  - 3. substances pouvant altérer la fertilité (R60),
-  - 4. substances pouvant entraîner pendant la grossesse des effets néfastes pour l’enfant (R61);
-- b. les travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accidents dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir.
-- c. les travaux qui s’effectuent sous terre, à des hauteurs dangereuses ou dans des espaces confinés.
-
-<sup>5</sup> Cette dérogation, qui s’applique à une occupation selon l’al. 4, présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques élevés; ces dispositions particulières sont définies dans le plan de formation sous la forme de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
-
-# Section 4 Parts assumées par les différents lieux de formation <br>et langue d’enseignement
+# Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
 ###### Art. 8 Parts assumées par les différents lieux de formation
 
@@ -145,18 +132,13 @@ Le plan de formation:
 - c. désigne l’organe responsable des cours interentreprises et définit l’organisation des cours ainsi que leur répartition sur la durée de la formation professionnelle initiale;
 - d. établit un rapport direct entre les compétences opérationnelles et la procédure de qualification et décrit les modalités de cette dernière.
 
-<sup>3</sup>
-
-Le plan de formation est assorti:
-
-- a. de la liste des documents relatifs à la mise en œuvre de la formation professionnelle initiale avec indication des titres, des dates et des organes de diffusion;
-- b. des mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^7]
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
-# Section 6 Exigences minimales posées aux formateurs et nombre maximal <br>de personnes en formation dans l’entreprise
+# Section 6 Exigences minimales posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
 ###### Art. 12 Exigences minimales posées aux formateurs
 
@@ -197,7 +179,7 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 <sup>4</sup> Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 16 Dossier des prestations relatives à la formation <br>à la pratique professionnelle
+###### Art. 16 Dossier des prestations relatives à la formation à la pratique professionnelle
 
 <sup>1</sup> A la fin de chaque semestre, le formateur documente, sous la forme de contrôles de compétence, les prestations de la personne en formation.
 
@@ -227,7 +209,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites aux art. 4 à 6 ont été acquises.
 
-###### Art. 20 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 20 Etendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -235,7 +217,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 24 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 7 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou un examen écrit et un examen oral. Si un examen oral est organisé, il dure 1 heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 - [tab] <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
 ###### Art. 21 Conditions de réussite, calcul et pondération des notes
@@ -336,7 +318,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 26 Abrogation du droit en vigueur
 
-<sup>1</sup> L’ordonnance du SEFRI du 20 décembre 2005 sur la formation professionnelle initiale de réalisateur publicitaire avec certificat fédéral de capacité (CFC)[^7] est abrogée.
+<sup>1</sup> L’ordonnance du SEFRI du 20 décembre 2005 sur la formation professionnelle initiale de réalisateur publicitaire avec certificat fédéral de capacité (CFC)[^10] est abrogée.
 
 <sup>2</sup> L’approbation du plan de formation de réalisateur publicitaire CFC du 20 décembre 2005 est révoquée.
 
@@ -352,10 +334,13 @@ Elle est notamment chargée des tâches suivantes:
 
 <sup>2</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 18 à 24) entrent en vigueur le 1<sup>er</sup> janvier 2019.
 
-[^1]: RS 412.10
-[^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 813.11
-[^5]: RS 412.101.241
-[^6]: RS 412.101.241
-[^7]: RS 2006 581
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 18 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 18 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Nouvelle teneur selon le ch. III 4 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^8]: RS 412.101.241
+[^9]: RS 412.101.241
+[^10]: RS 2006 581
