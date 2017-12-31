@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.8"
 title: "Gesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "fr"
-version: "2017-03-15"
-source: "https://lex.vs.ch/api/fr/texts_of_law/721.8/versions/2115/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/721.8/versions/3377/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'utilisation des forces hydrauliques
 
 (LcFH)
 
-du 28.03.1990 (état 15.03.2017)
+du 28.03.1990 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -202,7 +202,7 @@ ordonne:
 
 <sup>1</sup> Le Conseil d'Etat approuve l'octroi, le renouvellement ou le transfert d'une concession de forces hydrauliques communales s'il correspond à l'intérêt public des communes, des groupements de communes et du canton.
 
-<sup>2</sup> En particulier, un approvisionnement sûr en eau potable doit être sauvegardé. L'approbation est refusée si le projet d'utilisation de la concession est contraire à l'intérêt public ou à l'utilisation rationnelle du cours d'eau.
+<sup>2</sup> En particulier, un approvisionnement sûr en eau potable doit être sauvegardé.
 
 <sup>3</sup> L’approbation est refusée si le projet d’utilisation de la concession est contraire à l’intérêt public, en particulier aux buts de la présente loi ou à l’utilisation rationnelle du cours d’eau. \*
 
@@ -718,9 +718,13 @@ Ces montants peuvent être augmentés de façon appropriée, si les opérations 
 
 <sup>1</sup> … \*
 
+<sup>1<sup>bis</sup></sup> Le dix pour cent de toutes les redevances et de l'impôt spécial sur les forces hydrauliques perçus par l'Etat est versé à un fonds spécial, rémunéré selon les conditions usuelles et géré par le département compétent. \*
+
 <sup>2</sup> Ce fonds est affecté à l’achat ou au rachat d’aménagements hydroélectriques ou à l’acquisition de droits de participation dans des sociétés exploitant de tels aménagements. \*
 
 <sup>3</sup> Ce fonds peut aussi être affecté à la réalisation des buts imposés à FMV par l’article 2 de la loi sur les Forces Motrices Valaisannes sous forme de contributions financières, de contributions à fonds perdu, de prêts sans intérêts ou de prêts à d‘autres conditions favorables. \*
+
+<sup>3<sup>bis</sup></sup> Jusqu'en 2035, ce fonds peut aussi être affecté au financement des aides financières et des mesures d’encouragement prévues dans la loi cantonale sur l’énergie, pour autant que le solde du fonds soit de 150 millions de francs.
 
 <sup>4</sup> Lorsque les ressources ordinaires du fonds ne sont pas suffisantes pour répondre aux besoins de FMV, le Conseil d’Etat peut octroyer au fonds des avances sous forme de prêts.
 
@@ -739,6 +743,8 @@ Ces montants peuvent être augmentés de façon appropriée, si les opérations 
 <sup>1</sup> Le canton perçoit de toute entreprise utilisant des forces hydrauliques, dès la mise en service de l'usine, un impôt spécial sur les forces hydrauliques égal à 60 pour cent du taux maximum prévu dans la loi fédérale sur l'utilisation des forces hydrauliques.
 
 <sup>2</sup> … \*
+
+<sup>2<sup>bis</sup></sup> Le quinze pour cent de l'impôt spécial brut revenant au canton est versé chaque année dans un fonds de financement destiné à l'augmentation du capital social des Forces motrices valaisannes (FMV). Ce fonds est à disposition du canton et des communes qui pourront l'utiliser proportionnellement à leurs droits dans la société organisée selon la présente loi. \*
 
 <sup>3</sup> Ce fonds de financement est exempté de tous impôts et est géré par le département compétent.
 
@@ -1062,6 +1068,8 @@ RCV RO/AGS 1990 f 11, 172 | d 11, 180
 | 10.11.2016 | 15.03.2017 | Art. 70a | introduit | BO/Abl. 49/2016, 12/2017 |
 | 10.11.2016 | 15.03.2017 | Art. 99 al. 1 | modifié | BO/Abl. 49/2016, 12/2017 |
 | 10.11.2016 | 15.03.2017 | Art. 102 al. 4 | modifié | BO/Abl. 49/2016, 12/2017 |
+| 10.11.2016 | 01.01.2018 | Art. 70 al. 1<sup>bis</sup> | introduit | BO/Abl. 49/2016, 34/2017 |
+| 10.11.2016 | 01.01.2018 | Art. 71 al. 2<sup>bis</sup> | introduit | BO/Abl. 49/2016, 34/2017 |
 
 # Tableau des modifications par disposition
 
@@ -1127,10 +1135,12 @@ RCV RO/AGS 1990 f 11, 172 | d 11, 180
 | Art. 69 | 15.09.2011 | 01.01.2012 | révisé totalement | BO/Abl. 38/2011 |
 | Art. 70 | 10.11.2016 | 15.03.2017 | révisé totalement | BO/Abl. 49/2016, 12/2017 |
 | Art. 70 al. 1 | 12.03.2014 | 01.01.2015 | abrogé | BO/Abl. 15/2014 |
+| Art. 70 al. 1<sup>bis</sup> | 10.11.2016 | 01.01.2018 | introduit | BO/Abl. 49/2016, 34/2017 |
 | Art. 70 al. 2 | 15.12.2004 | 01.06.2005 | modifié | BO/Abl. 2/2005 |
 | Art. 70 al. 3 | 15.12.2004 | 01.06.2005 | modifié | BO/Abl. 2/2005 |
 | Art. 70a | 10.11.2016 | 15.03.2017 | introduit | BO/Abl. 49/2016, 12/2017 |
 | Art. 71 al. 2 | 12.03.2014 | 01.01.2015 | abrogé | BO/Abl. 15/2014 |
+| Art. 71 al. 2<sup>bis</sup> | 10.11.2016 | 01.01.2018 | introduit | BO/Abl. 49/2016, 34/2017 |
 | Art. 71 al. 4 | 15.12.2004 | 01.06.2005 | modifié | BO/Abl. 2/2005 |
 | Art. 87 | 15.12.2004 | 01.06.2005 | abrogé | BO/Abl. 2/2005 |
 | Art. 88 | 15.12.2004 | 01.06.2005 | abrogé | BO/Abl. 2/2005 |
