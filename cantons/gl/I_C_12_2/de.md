@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I C/12/2"
 title: "Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20C/12/2/versions/686/show_as_json"
+version: "2018-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20C/12/2/versions/1979/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7117"
 format: "lexwork"
 ---
@@ -13,383 +13,235 @@ I C/12/2
 
 Gesetz über das Kantons- und Gemeindebürgerrecht
 
-(Bürgerrechtsgesetz)
+(Kantonales Bürgerrechtsgesetz, KBüG)
 
-Vom 02.05.1993 (Stand 01.01.2013)
+Vom 01.05.2016 (Stand 01.01.2018)
 
-(Erlassen von der Landsgemeinde am 2. Mai 1993)
+Die Landsgemeinde,
+
+gestützt auf Artikel 69 Absatz 1 der Kantonsverfassung[^1],
+
+erlässt:
 
 # 1. Allgemeine Bestimmungen
 
 ###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Dieses Gesetz regelt Erwerb und Verlust des Kantons- und Gemeindebürgerrechts, soweit der Bund keine Regelung getroffen hat.
+<sup>1</sup> Dieses Gesetz regelt den Erwerb und Verlust des Kantons- und Gemeindebürgerrechts.
 
-###### Art. 2 Begriff
+<sup>2</sup> Wo das kantonale Recht keine Regelung vorsieht, gilt sinngemäss das Bundesrecht.
 
-<sup>1</sup> Die Begriffe Schweizer Bürger, Kantonsbürger, Bürger, Ausländer, Bewerber, Ehepartner und Personen in eingetragener Partnerschaft usw. umfassen jeweilen die Angehörigen beider Geschlechter. \*
+###### Art. 2 Kantons- und Gemeindebürgerrecht
 
-<sup>2–3</sup> … \*
+<sup>1</sup> Das Kantonsbürgerrecht beruht auf dem Bürgerrecht einer Gemeinde des Kantons Glarus und vermittelt das Schweizer Bürgerrecht.
 
-###### Art. 3 Inhalt des Kantonsbürgerrechts
+<sup>2</sup> Das Kantonsbürgerrecht und das Gemeindebürgerrecht bedingen einander gegenseitig.
 
-<sup>1</sup> Das Kantonsbürgerrecht begründet alle Rechte und Pflichten eines Bürgers des Bundes, des Kantons und der Gemeinde.
+<sup>3</sup> Das Gemeindebürgerrecht bestimmt insbesondere den Heimatort einer Person im Sinne des Schweizerischen Zivilgesetzbuches[^2].
 
-###### Art. 4 Verhältnis von Kantons- und Gemeindebürgerrecht
+###### Art. 3 Minderjährige Kinder
 
-<sup>1</sup> Das Kantonsbürgerrecht ist mit dem Gemeindebürgerrecht untrennbar verbunden. \*
+<sup>1</sup> Minderjährige Kinder können nach Massgabe des Bundesrechts eingebürgert und aus dem Kantons- oder Gemeindebürgerrecht entlassen werden.
 
-<sup>2</sup> Der Erwerb des Gemeindebürgerrechts bildet die Voraussetzung für die Verleihung des Kantonsbürgerrechts.
+<sup>2</sup> Widersetzt sich ein Inhaber der elterlichen Sorge dem Einbezug in die Einbürgerung oder in die Entlassung eines minderjährigen Kindes aus dem Bürgerrecht, hat der andere Elternteil die Angelegenheit der Kindes- und Erwachsenenschutzbehörde vorzulegen.
 
-<sup>3</sup> Das Gemeindebürgerrecht wird mit dem Erwerb des Kantonsbürgerrechts rechtswirksam.
+###### Art. 4 Unter Beistandschaft stehende Personen
 
-<sup>4</sup> Besitzt der Bewerber bereits das Kantonsbürgerrecht, so wird das Bürgerrecht mit dessen Verleihung durch den Gemeinderat rechtswirksam.
+<sup>1</sup> Unter Beistandschaft stehende Personen können eingebürgert und aus dem Kantons- oder Gemeindebürgerrecht entlassen werden.
 
-###### Art. 5 \* …
+<sup>2</sup> Bei unter umfassender Beistandschaft stehenden Personen bedarf das Gesuch der Zustimmung des gesetzlichen Vertreters oder der gesetzlichen Vertreterin.
 
-###### Art. 6 Zuständigkeit
+###### Art. 5 Ehegatten und Personen in eingetragener Partnerschaft
 
-<sup>1</sup> Der Regierungsrat bezeichnet ein Departement als kantonale Behörde im Sinne des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts.[^1] \*
+<sup>1</sup> Jeder Ehegatte und jede Person in eingetragener Partnerschaft ist berechtigt, das Gesuch um Einbürgerung oder Entlassung aus dem Bürgerrecht selbstständig zu stellen.
 
-# 2. Bürgerrechte \*
+# 2. Erwerb des Bürgerrechts von Gesetzes wegen
 
-###### Art. 7 \* Verleihung des Gemeindebürgerrechts
+###### Art. 6 Findelkind
 
-<sup>1</sup> Die Gemeinde verleiht grundsätzlich das Gemeindebürgerrecht.
+<sup>1</sup> Findelkinder erhalten das Bürgerrecht der Gemeinde, in welcher sie gefunden worden sind.
 
-###### Art. 8 Nachweis des Kantons- und Gemeindebürgerrechts
+# 3. Erwerb des Bürgerrechts durch behördlichen Beschluss
 
-<sup>1</sup> Als Beweis für den Besitz des Kantons- und Gemeindebürgerrechts gelten die Eintragungen im Familienregister.
+## 3.1. Einbürgerung von Schweizer Staatsangehörigen
 
-<sup>2</sup> Der im Ausland wohnende Gemeindebürger ist verpflichtet, Änderungen des Zivilstandes unverzüglich dem kantonalen Zivilstandsamt mitzuteilen.
+###### Art. 7 Einbürgerungsvoraussetzungen
 
-# 3. Erwerb von Gesetzes wegen
+<sup>1</sup> Schweizer Bürgerinnen und Bürger haben Anspruch auf die Aufnahme in das Gemeinde- und Kantonsbürgerrecht, wenn sie bei der Einreichung des Gesuchs in geordneten Verhältnissen leben und gesamthaft während fünf Jahren im Kanton gewohnt haben, wovon die letzten drei Jahre ohne Unterbruch in der Gemeinde, in der das Bürgerrecht beantragt wird.
 
-###### Art. 9 Erwerbsgründe
+## 3.2. Einbürgerung von ausländischen Staatsangehörigen
 
-<sup>1</sup> Den Erwerb des Kantons- und Gemeindebürgerrechts durch Abstammung und Standesänderung ordnet das Bundesrecht. Soweit das Bundesrecht keine abschliessenden Regelungen enthält, richtet sich der Erwerb des Kantons- und Gemeindebürgerrechts nach diesem Gesetz.
+###### Art. 8 Einbürgerungsvoraussetzungen
 
-<sup>2</sup> Der Erwerb des Gemeindebürgerrechts wird nur rechtswirksam, wenn auch das Kantonsbürgerrecht erworben wird.
+<sup>1</sup> Um Aufnahme in das Gemeinde- und Kantonsbürgerrecht kann ersuchen, wer zur Einbürgerung geeignet und erfolgreich integriert ist. Es besteht kein Anspruch auf Einbürgerung.
 
-###### Art. 10 \* Mehrere Gemeinden \*
+<sup>2</sup> Die Eignung und Integration sind insbesondere gegeben, wenn die Gesuch stellende Person:
 
-<sup>1</sup> Lässt sich den Vorschriften des Bundesgesetzes nicht entnehmen, in welcher Gemeinde die Einbürgerung zu erfolgen hat, oder können sich die beteiligten Gemeinden unter sich oder mit dem Bewerber nicht einigen, so entscheidet darüber das zuständige Departement.
+- a. die Voraussetzungen für die Erteilung der Einbürgerungsbewilligung des Bundes erfüllt, insbesondere bei der Gesuchstellung eine Niederlassungsbewilligung besitzt;
+- b. mit den Lebensgewohnheiten im Kanton vertraut und in die Gesellschaft eingegliedert ist;
+- c. die mit dem Bürgerrecht verbundenen Rechte und Pflichten kennt;
+- d. über ausreichende Kenntnisse der deutschen Sprache zur Ausübung der politischen Rechte sowie zur Verständigung mit den Behörden und der einheimischen Bevölkerung verfügt;
+- e. die Rechtsordnung, insbesondere Verfassung und Gesetze, beachtet;
+- f. den Lebensunterhalt für sich und die im gleichen Haushalt lebenden Familienangehörigen, für die sie zu sorgen hat, aus eigenen Mitteln zu bestreiten vermag;
+- g. bei der Einreichung des Gesuchs gesamthaft während fünf Jahren im Kanton gewohnt hat, wovon die letzten drei Jahre ohne Unterbruch in der Gemeinde, in der das Bürgerrecht beantragt wird.
 
-<sup>2</sup> … \*
+<sup>3</sup> Für die Aufnahme ins Gemeindebürgerrecht können die Gemeinden weitere sachliche Eignungs- und Integrationskriterien vorsehen.
 
-###### Art. 11 Findelkinder
+<sup>4</sup> Die Einbürgerungsbehörden können Nachweise oder Bescheinigungen über die Integrationsbemühungen verlangen, namentlich einen Ausweis über die bestandene Prüfung eines Integrations- oder Einbürgerungskurses.
 
-<sup>1</sup> Findelkinder erhalten das Bürgerrecht derjenigen Gemeinde, in welcher sie gefunden werden, und damit gleichzeitig das Kantonsbürgerrecht, sofern nicht nachträglich ein anderes Bürgerrecht durch Abstammung ermittelt wird.
+## 3.3. Ehrenbürgerrecht
 
-# 4. Erwerb durch Einbürgerung
+###### Art. 9 Voraussetzung und Wirkungen
 
-## 4.1. Aufnahme von Schweizer Bürgern
+<sup>1</sup> Einer Person, die sich um das Gemeinwesen besonders verdient gemacht hat, kann mit ihrem Einverständnis das Gemeinde- und das Kantonsbürgerrecht ehrenhalber verliehen werden.
 
-###### Art. 12 Ordentliche Aufnahme \*
+<sup>2</sup> Die Verleihung des Ehrenbürgerrechts ist an keine weiteren Voraussetzungen des kantonalen Rechts gebunden.
 
-<sup>1</sup> Schweizer Bürger können um Aufnahme in das Gemeindebürgerrecht nachsuchen, wenn sie als Schweizer Bürger die letzten drei Jahre im Kanton und die letzten zwei Jahre in der betreffenden Gemeinde Wohnsitz hatten.
+<sup>3</sup> Das Ehrenbürgerrecht steht ausschliesslich der Person zu, der es verliehen wird. Es hat die gleiche Wirkung wie das im ordentlichen Verfahren erworbene Bürgerrecht.
 
-<sup>2</sup> Bei Kantonsbürgern genügt der zweijährige Wohnsitz vor Einreichung des Gesuches in der Gemeinde.
+<sup>4</sup> Für ausländische Personen bleiben die bundesrechtlichen Vorschriften vorbehalten.
 
-###### Art. 13 Verfahren
+# 4. Verlust des Bürgerrechts
 
-<sup>1</sup> Der Gemeinderat entscheidet über das Einbürgerungsgesuch. Die Gemeindeordnung kann eine besondere Kommission im Sinne von Artikel 7 Absatz 1 Buchstabe d des Gemeindegesetzes hierfür als zuständig erklären. \*
+###### Art. 10 Entlassung aus dem Bürgerrecht
 
-<sup>2</sup> Wird dem Gesuch zugestimmt, so ist es, sofern der Bewerber nicht bereits Kantonsbürger ist, dem Regierungsrat zur Genehmigung zu unterbreiten.
+<sup>1</sup> Über die Gesuche von Kantonsbürgerinnen und Kantonsbürgern um Entlassung aus dem Schweizer Bürgerrecht entscheidet die zuständige kantonale Behörde. Sie stellt die Entlassungsurkunde aus.
 
-<sup>3</sup> Das Gemeindebürgerrecht wird mit der Verleihung des Kantonsbürgerrechts durch den Regierungsrat rechtskräftig.
+<sup>2</sup> Wer unter Beibehaltung oder Zusicherung eines anderen Kantonsbürgerrechts auf das glarnerische Bürgerrecht und auf die damit verbundenen Gemeindebürgerrechte verzichten will, hat sein Gesuch um Entlassung an die für den Entscheid zuständige kantonale Behörde zu richten.
 
-<sup>4</sup> Wird während des Verfahrens der Wohnsitz ausserhalb des Kantons verlegt, so wird es gegenstandslos.
+<sup>3</sup> Über die Gesuche um Entlassung aus dem Gemeindebürgerrecht entscheidet die von der Gemeinde für zuständig erklärte Behörde, soweit die Gesuch stellende Person das Bürgerrecht einer anderen glarnerischen Gemeinde besitzt oder ihr zugesichert ist.
 
-###### Art. 14 Anspruch auf Bürgerrechtsaufnahme \*
+###### Art. 11 Nichtigerklärung
 
-<sup>1</sup> Ein Schweizer Bürger hat Anspruch auf Aufnahme ins Gemeindebürgerrecht, sofern er während mindestens zehn Jahren im Kanton wohnhaft war, davon die letzten fünf Jahre vor der Bewerbung in der betreffenden Gemeinde. \*
+<sup>1</sup> Über die Nichtigkeit der ordentlichen Einbürgerung ausländischer Personen nach Massgabe des Bundesrechts entscheidet die zuständige kantonale Behörde.
 
-<sup>2</sup> Für die Frist von zehn Jahren wird die Zeit, während welcher der Bewerber zwischen seinem vollendeten 10. und 20. Altersjahr im Kanton gelebt hat, doppelt gerechnet.
+<sup>2</sup> Die für das Einbürgerungsverfahren entrichtete Gebühr wird nicht zurückerstattet.
 
-<sup>3</sup> Der Gemeinderat entscheidet über das Gesuch. Heisst er das Gesuch gut, so hat er es, sofern der Bewerber nicht bereits Kantonsbürger ist, dem Regierungsrat zur Genehmigung zu unterbreiten.
+# 5. Datenbearbeitung und Amtshilfe
 
-<sup>4</sup> Das Gemeindebürgerrecht wird mit der Verleihung des Kantonsbürgerrechts durch den Regierungsrat rechtswirksam.
+###### Art. 12 Bearbeitung von Personendaten
 
-<sup>5</sup> Besitzt der Bewerber bereits das Kantonsbürgerrecht, so wird das Gemeindebürgerrecht mit dessen Verleihung durch den Gemeinderat rechtswirksam.
+<sup>1</sup> Die Einbürgerungsbehörden von Kanton und Gemeinden sind berechtigt, die zur Erfüllung ihrer Aufgaben nach diesem Gesetz und dem Bundesrecht notwendigen Personendaten zu bearbeiten, einschliesslich Persönlichkeitsprofilen und besonders schützenswerten Personendaten.
 
-###### Art. 15 \* Ehegatten und Personen in eingetragener Partnerschaft
+<sup>2</sup> Sie dürfen zu diesem Zweck bei den sachlich zuständigen Behörden sowie bei vertrauenswürdigen Dritten die notwendigen Auskünfte einholen über:
 
-<sup>1</sup> Das Gesuch um Einbürgerung kann von jedem Ehegatten und jeder Person in eingetragener Partnerschaft selbstständig gestellt werden.
+- a. administrative und strafrechtliche Verfolgungen und Sanktionen;
+- b. gewichtige Einträge in der Geschäftsdatenbank der Polizei;
+- c. Betreibungs- und Konkursverfahren;
+- d. Steuerausstände;
+- e. Massnahmen der Sozialhilfe und der Arbeitslosenversicherung;
+- f. Erfüllung von familienrechtlichen Unterhaltspflichten;
+- g. Gesundheitszustand;
+- h. politische Tätigkeiten;
+- i. Vorkommnisse am Arbeitsplatz;
+- j. Vorkommnisse in der Schule betreffend schulpflichtige Kinder;
+- k. weltanschauliche und religiöse Ansichten.
 
-<sup>2</sup> Stellen Ehegatten oder Personen in eingetragener Partnerschaft gemeinsam das Gesuch um Einbürgerung und erfüllt nur ein Teil die Voraussetzungen, genügt für den andern Teil eine Wohnsitzdauer in der Gemeinde von einem Jahr; im Falle der Einbürgerung ohne Einkaufstaxe genügen zwei Jahre.
+###### Art. 13 Amtshilfe
 
-###### Art. 16 Kinder
+<sup>1</sup> Kantonale und kommunale Verwaltungsstellen und Behörden sind im Einzelfall auf begründetes und schriftliches Gesuch hin verpflichtet, den mit dem Vollzug dieses Gesetzes betrauten Einbürgerungsbehörden von Kanton und Gemeinden die Informationen und Daten, welche diese zur Erfüllung der gesetzlichen Aufgabe benötigen, zur Verfügung zu stellen.
 
-<sup>1</sup> Die unter elterlicher Gewalt des Bewerbers stehenden Kinder werden in die Einbürgerung einbezogen. Der Einbezug erfolgt nicht, wenn sich der andere Inhaber der elterlichen Gewalt widersetzt.
+# 6. Zuständigkeiten und Kompetenzen
 
-<sup>2</sup> Nach dem zurückgelegten 16. Altersjahr können Kinder selbstständig eingebürgert werden.
+###### Art. 14 Zuständige kantonale Behörden
 
-###### Art. 17 Minderjährige oder unter umfassender Beistandschaft Stehende \*
+<sup>1</sup> Der Regierungsrat erteilt das Kantonsbürgerrecht.
 
-<sup>1</sup> Bei minderjährigen oder unter umfassender Beistandschaft Stehenden ist das Gesuch um selbstständige Einbürgerung vom gesetzlichen Vertreter zu stellen. \*
+<sup>2</sup> Er bezeichnet das für das Einbürgerungswesen und für die Aufsicht über die kommunalen Einbürgerungsbehörden zuständige Departement.
 
-<sup>2</sup> Haben die Bewerber das 16. Altersjahr vollendet und sind sie urteilsfähig, ist das Gesuch von ihnen mitzuunterzeichnen.
+<sup>3</sup> Er kann einzelne Vollzugsaufgaben an nachgeordnete Verwaltungsbehörden zur selbstständigen Erledigung übertragen.
 
-<sup>3</sup> Bei unter umfassender Beistandschaft Stehenden ist die Zustimmung der KESB nicht erforderlich. \*
+###### Art. 15 Zuständige Gemeindebehörden
 
-###### Art. 18 Aktenprüfung
+<sup>1</sup> Die Gemeinden erlassen die notwendigen Bestimmungen über die Zuständigkeiten ihrer Behörden und das Verfahren in der Gemeinde.
 
-<sup>1</sup> Der Gemeinderat prüft, ob die Voraussetzungen für die Erteilung des Gemeindebürgerrechts erfüllt sind.
+<sup>2</sup> Sie können den Gemeinderat oder eine besondere Kommission mit der Vorbereitung, der Zusicherung, der Erteilung oder dem Entzug des Gemeindebürgerrechts betrauen.
 
-<sup>2</sup> Begehren, die den gesetzlichen Erfordernissen nicht genügen, werden an den Gesuchsteller zurückgewiesen.
+# 7. Verfahren und Gebühren
 
-###### Art. 19 Mehrfache Bürgerrechte
+###### Art. 16 Gesuch um Einbürgerung
 
-<sup>1</sup> Bewerber, welche nach Erwerb des neuen Bürgerrechts mehr als drei Bürgerrechte besitzen würden, haben vor der Einbürgerung der zuständigen Behörde schriftlich zu erklären, auf welche Bürgerrechte sie verzichten.
+<sup>1</sup> Der ausländische Staatsangehörige hat sein Gesuch zusammen mit sämtlichen Unterlagen bei der Wohnsitzgemeinde einzureichen.
 
-## 4.2. Aufnahme von Ausländern
+<sup>2</sup> Die Gemeinde übermittelt das vollständige Gesuch an die zuständige kantonale Behörde zur Vorprüfung.
 
-###### Art. 20 Voraussetzungen \*
+###### Art. 17 Vorprüfung
 
-<sup>1</sup> Um Aufnahme in das Gemeinde- und Kantonsbürgerrecht nachsuchen kann, wer zur Einbürgerung geeignet und integriert ist. \*
+<sup>1</sup> Die zuständige kantonale Behörde führt eine Vorprüfung betreffend die Einbürgerungsvoraussetzungen durch.
 
-<sup>2</sup> Eignung und Integration sind insbesondere gegeben, wenn die Gesuch stellende ausländische Person: \*
+<sup>2</sup> Sie holt dazu die von Behörden und Dritten erforderlichen Auskünfte und Informationen ein.
 
-- a) im Besitz der eidgenössischen Einbürgerungsbewilligung ist;
-- b) mit den Lebensgewohnheiten, Sitten und Gebräuchen im Kanton vertraut und in die Gesellschaft eingegliedert ist; die Einbürgerungsbehörde kann Nachweise oder Bescheinigungen über die Integrationsbemühungen verlangen, namentlich einen Ausweis über die bestandene Prüfung eines Integrations- oder Einbürgerungskurses;
-- c) über ausreichende Kenntnisse der deutschen Sprache zur Verständigung mit den Behörden und der einheimischen Bevölkerung verfügt; der Regierungsrat kann dazu ausführende Bestimmungen erlassen;
-- d) die Rechtsordnung, insbesondere Verfassung und Gesetze, beachtet;
-- e) den Lebensunterhalt für sich und die im gleichen Haushalt lebenden Familienangehörigen, für die sie zu sorgen hat, aus eigenen Mitteln zu bestreiten vermag;
-- f) bei der Einreichung des Gesuches gesamthaft während sechs Jahren im Kanton gewohnt hat, wovon die letzten drei Jahre ohne Unterbruch in der Gemeinde, in der das Bürgerrecht beantragt wird.
+<sup>3</sup> Ist das Gesuch unvollständig, so fordert sie die Gesuch stellende Person unter Androhung von Säumnisfolgen auf, die fehlenden Unterlagen oder Bestätigungen einzureichen.
 
-<sup>3</sup> Für minderjährige oder unter umfassender Beistandschaft Stehende gelten die Bestimmungen in den Artikeln 16 und 17 analog. \*
+<sup>4</sup> Das Ergebnis der Vorprüfung übermittelt sie an die zuständige Gemeindebehörde.
 
-###### Art. 21 Verfahren
+###### Art. 18 Erteilung Gemeindebürgerrecht
 
-<sup>1</sup> Das Gesuch um Einbürgerung ist bei der Gemeindekanzlei der Wohnsitzgemeinde einzureichen. \*
+<sup>1</sup> Die zuständige Gemeindebehörde entscheidet auf der Grundlage des Ergebnisses der kantonalen Vorprüfung sowie gestützt auf ihre eigenen Abklärungen über die Erteilung des Gemeindebürgerrechts.
 
-<sup>2</sup> Der Gemeinderat prüft, ob die rechtlichen Voraussetzungen erfüllt sind, hört die Gesuch stellende Person an und entscheidet über das Einbürgerungsgesuch. Die Gemeindeordnung kann eine besondere Kommission im Sinne von Artikel 7 Absatz 1 Buchstabe d des Gemeindegesetzes[^2] hierfür als zuständig erklären. \*
+<sup>2</sup> Sie kann vorgängig namentlich ein Einbürgerungsgespräch durchführen.
 
-<sup>3</sup> Über die Erteilung des Kantonsbürgerrechts entscheidet der Regierungsrat. Mit der Erteilung des Kantonsbürgerrechts wird das Gemeindebürgerrecht rechtswirksam. \*
+<sup>3</sup> Erteilt sie das Gemeindebürgerrecht, so übermittelt sie ihren Entscheid zusammen mit dem Gesuch an die zuständige kantonale Behörde.
 
-<sup>4</sup> Das Verfahren wird gegenstandslos, wenn die Gesuch stellende Person ihren Wohnsitz vor der Einbürgerung ausserhalb des Kantons verlegt. \*
+<sup>4</sup> Verweigert sie die Erteilung des Gemeindebürgerrechts, so erlässt sie eine anfechtbare Verfügung.
 
-<sup>5</sup> … \*
+###### Art. 19 Erteilung Kantonsbürgerrecht
 
-###### Art. 22 \* …
+<sup>1</sup> Kommt die zuständige kantonale Behörde zum Schluss, dass auch das Kantonsbürgerrecht erteilt werden kann, so übermittelt sie das Gesuch an den Bund zur Erteilung der Einbürgerungsbewilligung.
 
-# 5. Ehrenbürgerrecht
+<sup>2</sup> Das Gemeindebürgerrecht und das Schweizer Bürgerrecht werden erst mit Erteilung des Kantonsbürgerrechts erworben.
 
-###### Art. 23 Zuständigkeit
+<sup>3</sup> Verweigert die zuständige kantonale Behörde die Erteilung des Kantonsbürgerrechts, so erlässt sie eine anfechtbare Verfügung.
 
-<sup>1</sup> Das Ehrenbürgerrecht wird durch den Gemeinderat verliehen. \*
+<sup>4</sup> Mit der Verweigerung entfällt das bereits erteilte Gemeindebürgerrecht.
 
-###### Art. 24 Verfahren
+###### Art. 20 Einbürgerung Schweizer Staatsangehöriger sowie Ehrenbürgerrecht
 
-<sup>1</sup> Die Verleihung des Ehrenbürgerrechts an Nicht-Kantonsbürger bedarf der vorherigen Genehmigung durch den Regierungsrat; für Ausländer ist zudem die Bewilligung der zuständigen Bundesbehörde erforderlich.
+<sup>1</sup> Für die Einbürgerung von Schweizer Staatsangehörigen sowie für die Verleihung des Ehrenbürgerrechts gelten die vorstehenden Bestimmungen sinngemäss.
 
-<sup>2</sup> Die Verleihung des Ehrenbürgerrechts kann auch erfolgen, wenn die Wohnsitzvoraussetzungen dieses Gesetzes nicht erfüllt sind.
+<sup>2</sup> Verlegt ein Schweizer Staatsangehöriger seinen Wohnsitz während des laufenden Verfahrens in einen anderen Kanton, so ist sein Gesuch als gegenstandslos abzuschreiben.
 
-<sup>3</sup> Es werden weder vom Kanton noch von der Gemeinde Gebühren erhoben. \*
+###### Art. 21 Feststellungsverfahren
 
-###### Art. 25 Wirkung
+<sup>1</sup> Wenn fraglich oder strittig ist, ob eine Person das Schweizer oder das Bürgerrecht des Kantons besitzt, so entscheidet darüber die zuständige kantonale Behörde.
 
-<sup>1</sup> Das Ehrenbürgerrecht steht ausschliesslich der Person zu, der es verliehen wird.
+###### Art. 22 Gebühren, Kostenvorschuss
 
-<sup>2</sup> Die Verleihung des Ehrenbürgerrechts ohne Erteilung des Kantons- und Gemeindebürgerrechts hat nicht die Wirkung einer Einbürgerung.
+<sup>1</sup> Der Kanton und die Gemeinden erheben für ihren Aufwand und ihre Entscheide Gebühren, welche die Verfahrenskosten decken und besorgen das Inkasso.
 
-###### Art. 26 Ausländer
+<sup>2</sup> Die Erteilung des Ehrenbürgerrechts erfolgt kostenlos.
 
-<sup>1</sup> Für Ausländer bleiben die Bestimmungen in Artikel 16 des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts vorbehalten.
+<sup>3</sup> Kanton und Gemeinden dürfen angemessene Kostenvorschüsse verlangen.
 
-# 6. Verlust des Bürgerrechts
+<sup>4</sup> Die Einbürgerungsgebühr ist spätestens vor der Erteilung des Kantonsbürgerrechts bei der Staatskasse zu hinterlegen.
 
-###### Art. 27 Entlassung aus dem Schweizer Bürgerrecht
+<sup>5</sup> Der Regierungsrat legt die maximalen Ansätze der Gebühren für den Kanton und die Gemeinden fest.
 
-<sup>1</sup> Über die Entlassung aus dem Schweizer Bürgerrecht entscheidet das zuständige Departement. \*
+# 8. Rechtsschutz
 
-<sup>2</sup> Die Entlassung kann von jedem Ehegatten und von jeder Person in eingetragener Partnerschaft selbstständig beantragt werden. \*
+###### Art. 23 Rechtsmittel
 
-<sup>3</sup> Die minderjährigen Kinder werden in die Entlassung miteinbezogen. Nach vollendetem 16. Altersjahr ist bei urteilsfähigen Kindern deren Zustimmung erforderlich. \*
+<sup>1</sup> Gegen Entscheide der kommunalen Einbürgerungsbehörden kann beim Regierungsrat innert 30 Tagen Beschwerde erhoben werden.
 
-<sup>4</sup> Nach dem zurückgelegten 16. Altersjahr können Kinder selbstständig aus dem Schweizer Bürgerrecht entlassen werden.
+# 9. Übergangs- und Schlussbestimmungen
 
-###### Art. 28 Entlassung aus dem Kantonsbürgerrecht
+###### Art. 24 Anwendbares Recht
 
-<sup>1</sup> Über die Entlassung aus dem Kantonsbürgerrecht entscheidet das zuständige Departement. \*
+<sup>1</sup> Bei Inkrafttreten dieses Gesetzes bereits eingereichte Einbürgerungsgesuche werden nach dem bisherigen Recht behandelt.
 
-<sup>2</sup> Die Entlassung kann von jedem Ehegatten und von jeder Person in eingetragener Partnerschaft selbstständig beantragt werden. \*
-
-<sup>3</sup> Die Entlassung wird bewilligt, wenn der Gesuchsteller im Kanton keinen Wohnsitz hat und ein anderes Bürgerrecht besitzt oder für den Fall der Entlassung die Zusicherung für den Erwerb erhalten hat.
-
-<sup>4</sup> Mit dem Verzicht auf das Kantonsbürgerrecht fallen auch die glarnerischen Bürgerrechte dahin.
-
-<sup>5</sup> Die minderjährigen Kinder werden in die Entlassung miteinbezogen. Nach vollendetem 16. Altersjahr ist bei urteilsfähigen Kindern deren Zustimmung erforderlich. \*
-
-<sup>6</sup> Nach dem zurückgelegten 16. Altersjahr können Kinder selbstständig aus dem Kantonsbürgerrecht entlassen werden.
-
-###### Art. 29 Entlassung aus dem Gemeindebürgerrecht
-
-<sup>1</sup> Der Gemeinderat entscheidet über Gesuche um Entlassung aus dem Gemeindebürgerrecht.
-
-<sup>2</sup> Die Entlassung kann von jedem Ehegatten und von jeder Person in eingetragener Partnerschaft selbstständig beantragt werden. \*
-
-<sup>3</sup> Die Entlassung wird bewilligt, wenn der Gesuchsteller noch ein weiteres glarnerisches Gemeindebürgerrecht besitzt.
-
-<sup>4</sup> Die minderjährigen Kinder werden in die Entlassung miteinbezogen. Nach vollendetem 16. Altersjahr ist bei urteilsfähigen Kindern deren Zustimmung erforderlich. \*
-
-<sup>5</sup> Nach dem zurückgelegten 16. Altersjahr können Kinder selbstständig aus dem Gemeindebürgerrecht entlassen werden.
-
-# 7. Schluss- und Übergangsbestimmungen
-
-###### Art. 30 Behandlungsgebühren \*
-
-<sup>1</sup> Für die Aufnahme in das Bürgerrecht des Kantons und der Gemeinde ist eine Behandlungsgebühr zu entrichten; dasselbe gilt für die Entlassung aus dem Bürgerrecht. \*
-
-<sup>2</sup> Der Landrat setzt die Höhe dieser Gebühren in einen Tarif[^3] fest und ordnet deren Verteilung auf Kanton und Gemeinden.
-
-<sup>3</sup> Die Gemeinde legt die maximalen Ansätze des Gemeindeanteils fest, unter Vorbehalt der Genehmigung durch den Regierungsrat. Über den Gemeindeanteil kann die Gemeinde frei verfügen. \*
-
-###### Art. 31 Rechtsschutz
-
-<sup>1</sup> Gegen Entscheide des Gemeinderates und anderer kommunaler Einbürgerungsbehörden kann beim Regierungsrat Beschwerde erhoben werden. \*
-
-<sup>2</sup> Im Übrigen richtet sich der Rechtsschutz nach dem Gemeindegesetz und dem Verwaltungsrechtspflegegesetz[^4]. \*
-
-<sup>3</sup> … \*
-
-###### Art. 32 Vollzug
-
-<sup>1</sup> Der Regierungsrat wird mit dem Vollzug dieses Gesetzes beauftragt.
-
-###### Art. 33 Aufhebung bisherigen Rechts
-
-<sup>1</sup> Das Gesetz vom 11. Mai 1975 über das Kantons- und Gemeindebürgerrecht (Bürgerrechtsgesetz) wird aufgehoben.
-
-###### Art. 34 Inkrafttreten
-
-<sup>1</sup> Der Regierungsrat legt das Inkrafttreten fest.
-
-<sup>2</sup> Einbürgerungsgesuche, die vor dem Inkrafttreten dieses Gesetzes eingegangen sind, unterliegen dem für den Gesuchsteller günstigeren Recht.
-
-Datum des Inkrafttretens: 1. Januar 1994[^5]
-
-SBE V/5 286
+SBE 2017 28
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| 02.05.1993 | 01.01.1994 | Erlass | Erstfassung | SBE V/5 286 |
-| 01.05.2005 | 01.07.2005 | Art. 13 Abs. 1 | geändert | SBE IX/4 212 |
-| 01.05.2005 | 01.07.2005 | Art. 21 Abs. 2 | geändert | SBE IX/4 212 |
-| 01.05.2005 | 01.07.2005 | Art. 21 Abs. 3 | geändert | SBE IX/4 212 |
-| 07.05.2006 | 01.01.2007 | Art. 2 Abs. 1 | geändert | SBE X/1 1 |
-| 07.05.2006 | 01.01.2007 | Art. 15 | totalrevidiert | SBE X/1 1 |
-| 07.05.2006 | 01.01.2007 | Art. 27 Abs. 2 | geändert | SBE X/1 1 |
-| 07.05.2006 | 01.01.2007 | Art. 28 Abs. 2 | geändert | SBE X/1 1 |
-| 07.05.2006 | 01.01.2007 | Art. 29 Abs. 2 | geändert | SBE X/1 1 |
-| 07.05.2006 | 07.05.2006 | Art. 6 Abs. 1 | geändert | SBE X/1 19 |
-| 07.05.2006 | 07.05.2006 | Art. 10 | totalrevidiert | SBE X/1 19 |
-| 07.05.2006 | 07.05.2006 | Art. 27 Abs. 1 | geändert | SBE X/1 19 |
-| 07.05.2006 | 07.05.2006 | Art. 28 Abs. 1 | geändert | SBE X/1 19 |
-| 07.05.2006 | 07.05.2006 | Art. 31 Abs. 1 | geändert | SBE X/1 19 |
-| 07.05.2006 | 07.05.2006 | Art. 31 Abs. 2 | geändert | SBE X/1 19 |
-| 07.05.2006 | 07.05.2006 | Art. 31 Abs. 3 | aufgehoben | SBE X/1 19 |
-| 04.05.2008 | 01.01.2011 | Art. 2 Abs. 2 | aufgehoben | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 2 Abs. 3 | aufgehoben | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 4 Abs. 1 | geändert | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 5 | aufgehoben | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Titel 2. | geändert | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 7 | totalrevidiert | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 10 | Sachüberschrift geänd. | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 10 Abs. 2 | aufgehoben | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 12 | Sachüberschrift geänd. | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 14 | Sachüberschrift geänd. | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 14 Abs. 1 | geändert | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 20 | Sachüberschrift geänd. | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 22 Abs. 1 | geändert | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 22 Abs. 3 | geändert | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 23 Abs. 1 | geändert | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 24 Abs. 3 | geändert | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 30 | Sachüberschrift geänd. | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 30 Abs. 1 | geändert | SBE X/7 508 |
-| 04.05.2008 | 01.01.2011 | Art. 30 Abs. 3 | eingefügt | SBE X/7 508 |
-| 02.05.2010 | 01.01.2011 | Art. 13 Abs. 1 | geändert | SBE XI/5 327 |
-| 02.05.2010 | 01.01.2011 | Art. 20 | Sachüberschrift geänd. | SBE XI/5 327 |
-| 02.05.2010 | 01.01.2011 | Art. 20 Abs. 1 | geändert | SBE XI/5 327 |
-| 02.05.2010 | 01.01.2011 | Art. 20 Abs. 2 | geändert | SBE XI/5 327 |
-| 02.05.2010 | 01.01.2011 | Art. 21 Abs. 1 | geändert | SBE XI/5 327 |
-| 02.05.2010 | 01.01.2011 | Art. 21 Abs. 2 | geändert | SBE XI/5 327 |
-| 02.05.2010 | 01.01.2011 | Art. 21 Abs. 3 | geändert | SBE XI/5 327 |
-| 02.05.2010 | 01.01.2011 | Art. 21 Abs. 4 | geändert | SBE XI/5 327 |
-| 02.05.2010 | 01.01.2011 | Art. 21 Abs. 5 | aufgehoben | SBE XI/5 327 |
-| 02.05.2010 | 01.01.2011 | Art. 22 | aufgehoben | SBE XI/5 327 |
-| 02.05.2010 | 01.01.2011 | Art. 23 Abs. 1 | geändert | SBE XI/5 327 |
-| 06.05.2012 | 01.01.2013 | Art. 17 | Sachüberschrift geänd. | SBE XII/4 282 |
-| 06.05.2012 | 01.01.2013 | Art. 17 Abs. 1 | geändert | SBE XII/4 282 |
-| 06.05.2012 | 01.01.2013 | Art. 17 Abs. 3 | geändert | SBE XII/4 282 |
-| 06.05.2012 | 01.01.2013 | Art. 20 Abs. 3 | geändert | SBE XII/4 282 |
-| 06.05.2012 | 01.01.2013 | Art. 27 Abs. 3 | geändert | SBE XII/4 282 |
-| 06.05.2012 | 01.01.2013 | Art. 28 Abs. 5 | geändert | SBE XII/4 282 |
-| 06.05.2012 | 01.01.2013 | Art. 29 Abs. 4 | geändert | SBE XII/4 282 |
+| 01.05.2016 | 01.01.2018 | Erlass | Erstfassung | SBE 2017 28 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| Erlass | 02.05.1993 | 01.01.1994 | Erstfassung | SBE V/5 286 |
-| Art. 2 Abs. 1 | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 1 |
-| Art. 2 Abs. 2 | 04.05.2008 | 01.01.2011 | aufgehoben | SBE X/7 508 |
-| Art. 2 Abs. 3 | 04.05.2008 | 01.01.2011 | aufgehoben | SBE X/7 508 |
-| Art. 4 Abs. 1 | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 508 |
-| Art. 5 | 04.05.2008 | 01.01.2011 | aufgehoben | SBE X/7 508 |
-| Art. 6 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 19 |
-| Titel 2. | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 508 |
-| Art. 7 | 04.05.2008 | 01.01.2011 | totalrevidiert | SBE X/7 508 |
-| Art. 10 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 19 |
-| Art. 10 | 04.05.2008 | 01.01.2011 | Sachüberschrift geänd. | SBE X/7 508 |
-| Art. 10 Abs. 2 | 04.05.2008 | 01.01.2011 | aufgehoben | SBE X/7 508 |
-| Art. 12 | 04.05.2008 | 01.01.2011 | Sachüberschrift geänd. | SBE X/7 508 |
-| Art. 13 Abs. 1 | 01.05.2005 | 01.07.2005 | geändert | SBE IX/4 212 |
-| Art. 13 Abs. 1 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 327 |
-| Art. 14 | 04.05.2008 | 01.01.2011 | Sachüberschrift geänd. | SBE X/7 508 |
-| Art. 14 Abs. 1 | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 508 |
-| Art. 15 | 07.05.2006 | 01.01.2007 | totalrevidiert | SBE X/1 1 |
-| Art. 17 | 06.05.2012 | 01.01.2013 | Sachüberschrift geänd. | SBE XII/4 282 |
-| Art. 17 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
-| Art. 17 Abs. 3 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
-| Art. 20 | 04.05.2008 | 01.01.2011 | Sachüberschrift geänd. | SBE X/7 508 |
-| Art. 20 | 02.05.2010 | 01.01.2011 | Sachüberschrift geänd. | SBE XI/5 327 |
-| Art. 20 Abs. 1 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 327 |
-| Art. 20 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 327 |
-| Art. 20 Abs. 3 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
-| Art. 21 Abs. 1 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 327 |
-| Art. 21 Abs. 2 | 01.05.2005 | 01.07.2005 | geändert | SBE IX/4 212 |
-| Art. 21 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 327 |
-| Art. 21 Abs. 3 | 01.05.2005 | 01.07.2005 | geändert | SBE IX/4 212 |
-| Art. 21 Abs. 3 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 327 |
-| Art. 21 Abs. 4 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 327 |
-| Art. 21 Abs. 5 | 02.05.2010 | 01.01.2011 | aufgehoben | SBE XI/5 327 |
-| Art. 22 | 02.05.2010 | 01.01.2011 | aufgehoben | SBE XI/5 327 |
-| Art. 22 Abs. 1 | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 508 |
-| Art. 22 Abs. 3 | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 508 |
-| Art. 23 Abs. 1 | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 508 |
-| Art. 23 Abs. 1 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 327 |
-| Art. 24 Abs. 3 | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 508 |
-| Art. 27 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 19 |
-| Art. 27 Abs. 2 | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 1 |
-| Art. 27 Abs. 3 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
-| Art. 28 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 19 |
-| Art. 28 Abs. 2 | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 1 |
-| Art. 28 Abs. 5 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
-| Art. 29 Abs. 2 | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 1 |
-| Art. 29 Abs. 4 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
-| Art. 30 | 04.05.2008 | 01.01.2011 | Sachüberschrift geänd. | SBE X/7 508 |
-| Art. 30 Abs. 1 | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 508 |
-| Art. 30 Abs. 3 | 04.05.2008 | 01.01.2011 | eingefügt | SBE X/7 508 |
-| Art. 31 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 19 |
-| Art. 31 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 19 |
-| Art. 31 Abs. 3 | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 19 |
+| Erlass | 01.05.2016 | 01.01.2018 | Erstfassung | SBE 2017 28 |
 
-[^1]: Zuständig ist das Departement Sicherheit und Justiz (Regierungs- und Verwaltungsorganisationsverordnung, GS II A/3/3, Anhang I Ziff. 6 Bst. m)
-[^2]: GS II E/2
-[^3]: GS I C/12/3
-[^4]: GS III G/1
-[^5]: B des RR 15. November 1993
+[^1]: GS I A/1/1
+[^2]: SR 210
