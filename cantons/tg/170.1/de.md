@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "170.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.1/versions/1497/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.1/versions/1890/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18365"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gesetz über die Verwaltungsrechtspflege
 
-vom 23.02.1981 (Stand 01.10.2014)
+(VRG)
+
+vom 23.02.1981 (Stand 01.01.2018)
 
 # 1. Abschnitt: Geltungsbereich und Begriffe
 
@@ -477,6 +479,8 @@ vom 23.02.1981 (Stand 01.10.2014)
 
 <sup>2</sup> Personalrechtliche Entscheide des Regierungsrates und des Obergerichtes im Sinne von § 42 Absatz 1 können mit Beschwerde beim Verwaltungsgericht angefochten werden. § 42 Absatz 2 ist analog anwendbar.
 
+<sup>3</sup> Entscheide des Grossen Rates im Bereich der Bürgerrechtsgesetzgebung können mit Beschwerde beim Verwaltungsgericht angefochten werden. \*
+
 ###### § 55 \* Regierungsrat
 
 <sup>1</sup> Soweit nicht das Bundesrecht die Beschwerde an das Bundesverwaltungsgericht oder eine andere Bundesbehörde vorsieht, können beim Regierungsrat mit Beschwerde angefochten werden: \*
@@ -496,7 +500,7 @@ vom 23.02.1981 (Stand 01.10.2014)
 
 ###### § 55a \* Unzulässigkeit der Beschwerde
 
-<sup>1</sup> Die Beschwerde an das Verwaltungsgericht oder den Regierungsrat ist unzulässig in Fällen, in denen der Grosse Rat entscheidet.
+<sup>1</sup> Die Beschwerde an das Verwaltungsgericht oder den Regierungsrat ist grundsätzlich unzulässig in Fällen, in denen der Grosse Rat entscheidet. \*
 
 ### 3.3.2. Das Verfahren
 
@@ -875,11 +879,13 @@ ABl. 41/1981
 | § 54 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
 | § 54 Abs. 1 | 30.06.2004 | 01.01.2005 | geändert | ABl. 26/2004 |
 | § 54 Abs. 1 | 21.03.2007 | 01.01.2008 | geändert | ABl. 13/2007 |
+| § 54 Abs. 3 | 06.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
 | § 55 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
 | § 55 Abs. 1 | 20.12.2000 | 01.06.2004 | geändert | ABl. 1/2001 |
 | § 55 Abs. 1 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
 | § 55 Abs. 1, 1. | 12.02.2014 | 01.08.2014 | geändert | ABl. 8/2014 |
 | § 55a | 10.09.2008 | 01.01.2009 | eingefügt | ABl. 38/2008 |
+| § 55a Abs. 1 | 06.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
 | § 56 Abs. 3 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
 | § 57 Abs. 1 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
 | § 57 Abs. 2 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
