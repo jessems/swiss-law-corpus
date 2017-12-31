@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111.7"
 title: "Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen"
 lang: "de"
-version: "2007-08-01"
-source: "https://zh.odat.ch/cc/415.111.7-058.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/415.111.7-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22967"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,7 +20,7 @@ Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Ho
 
 <sup>1</sup> Die Rekurskommission besteht aus sieben nebenamtlichen Mitgliedern.
 
-<sup>2</sup> Der Universitätsrat wählt die Mitglieder sowie die Präsidentin oder den Präsidenten und die Vizepräsidentin oder den Vizepräsidenten auf eine Amtsdauer von vier Jahren. Wiederwahl ist höchstens zweimal möglich.
+<sup>2</sup> Der Universitätsrat wählt die Mitglieder sowie die Präsidentin oder den Präsidenten und die Vizepräsidentin oder den Vizepräsidenten auf eine Amtsdauer von vier Jahren. Wiederwahl ist möglich.[^4]
 
 <sup>3</sup> Die Mitglieder der Rekurskommission dürfen nicht in anderer Stellung für die Zürcher Hochschulen tätig sein.[^1]
 
@@ -48,7 +48,7 @@ Der Sitz der Rekurskommission befindet sich beim Universitätsrat.
 
 ###### § 5[^1] Grundsatz
 
-<sup>1</sup> Das Verfahren der Rekurskommission richtet sich nach den Vorschriften des 2. Abschnitts des Verwaltungsrechtspflegegesetzes[^4].
+<sup>1</sup> Das Verfahren der Rekurskommission richtet sich nach den Vorschriften des 2. Abschnitts des Verwaltungsrechtspflegegesetzes[^5].
 
 <sup>2</sup> Angefochtene Verfügungen über das Ergebnis von Prüfungen und Promotionen werden auf Rechtsverletzungen und Verletzungen von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 
@@ -62,7 +62,7 @@ Die Rekurskommission der Zürcher Hochschulen entscheidet über Rekurse gegen En
 
 Die Rekurskommission der Zürcher Hochschulen entscheidet über Rekurse gegen Entscheide der Organe staatlicher Hochschulen der Zürcher Fachhochschule sowie gegen letztinstanzliche Entscheide über Diplomprüfungen nichtstaatlicher Schulen aus dem Fachhochschulbereich und letztinstanzliche Entscheide über Prüfungen am Institut Unterstrass an der Pädagogischen Hochschule Zürich.
 
-###### § 7a[^5] Zuständigkeit ausserhalb des Fachhochschulbereichs
+###### § 7a[^6] Zuständigkeit ausserhalb des Fachhochschulbereichs
 
 Die Rekurskommission der Zürcher Hochschulen entscheidet ausserhalb des Fachhochschulbereichs über Rekurse gegen Entscheide der Organe der Zürcher Hochschule der Künste (ZHdK) in den Bereichen Tanz und gestalterisches Propädeutikum.
 
@@ -120,24 +120,25 @@ Die Referentin oder der Referent stellt der Kommission Antrag über die Entschei
 
 ###### § 15[^1] Verfahrenskosten
 
-<sup>1</sup> Zu den Verfahrenskosten gehören die Spruchgebühr sowie die Schreibgebühren, Barauslagen und Zustellungskosten gemäss § 7 der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^6].
+<sup>1</sup> Zu den Verfahrenskosten gehören die Spruchgebühr sowie die Schreibgebühren, Barauslagen und Zustellungskosten gemäss § 7 der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^7].
 
 <sup>2</sup> Die Spruchgebühr beträgt je nach dem Zeitaufwand sowie der finanziellen und rechtlichen Tragweite, die dem Entscheid im Einzelfall zukommt, Fr. 200 bis Fr. 1000.
 
 <sup>3</sup> In besonders aufwendigen Verfahren kann die Spruchgebühr unter Angabe der Gründe bis auf das Doppelte des in Abs. 2 vorgesehenen Höchstansatzes erhöht werden.
 
-## V. Übergangsbestimmungen[^7]
+## V. Übergangsbestimmungen[^8]
 
-###### § 16[^7] Übergangsbestimmung
+###### § 16[^8] Übergangsbestimmung
 
 <sup>1</sup> Der Rechtsmittelweg richtet sich nach neuem Recht. Rekurse aus dem Fachhochschulbereich, welche am 31. Dezember 2003 bei den Schulräten oder der Schulrekurskommission hängig sind, werden von der Rekurskommission der Zürcher Hochschulen erledigt.
 
-<sup>2</sup> Am 31. Juli 2007 an der Hochschule Musik und Theater Zürich und der Hochschule für Gestaltung und Kunst Zürich hängige Rekurse in den Bereichen Tanz und gestalterisches Propädeutikum des Personals gegen Anordnungen der designierten Hochschulleitung ZHdK sowie der Studierenden sind der Rekurskommission der Zürcher Hochschulen zu überweisen.[^5]
+<sup>2</sup> Am 31. Juli 2007 an der Hochschule Musik und Theater Zürich und der Hochschule für Gestaltung und Kunst Zürich hängige Rekurse in den Bereichen Tanz und gestalterisches Propädeutikum des Personals gegen Anordnungen der designierten Hochschulleitung ZHdK sowie der Studierenden sind der Rekurskommission der Zürcher Hochschulen zu überweisen.[^6]
 
 [^1]: Fassung gemäss URB vom 17. Dezember 2003 (OS 59, 13). In Kraft seit 1. Januar 2004.
 [^2]: OS 54, 742.
 [^3]: Vom Universitätsrat erlassen.
-[^4]: LS 175.2.
-[^5]: Eingefügt durch URB vom 20. August 2007 (OS 62, 322). In Kraft seit 1. August 2007.
-[^6]: LS 682.
-[^7]: Eingefügt durch URB vom 17. Dezember 2003 (OS 59, 13). In Kraft seit 1. Januar 2004.
+[^4]: Fassung gemäss URB vom 6. November 2017 (OS 73, 60; ABl 2017-11-17). In Kraft seit 1. Januar 2018.
+[^5]: LS 175.2.
+[^6]: Eingefügt durch URB vom 20. August 2007 (OS 62, 322). In Kraft seit 1. August 2007.
+[^7]: LS 682.
+[^8]: Eingefügt durch URB vom 17. Dezember 2003 (OS 59, 13). In Kraft seit 1. Januar 2004.
