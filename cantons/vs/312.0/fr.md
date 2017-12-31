@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "fr"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/1423/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/2367/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application du code de procédure pénale suisse
 
 (LACPP)
 
-du 11.02.2009 (état 01.01.2013)
+du 11.02.2009 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -272,8 +272,10 @@ ordonne:
 
 <sup>2</sup> Toutefois, seul l'officier de service du commandement de la police cantonale est compétent pour:
 
-- a) autoriser la prolongation de l'arrestation provisoire de plus de trois heures consécutive à une contravention;
+- a) \* autoriser la prolongation de l'arrestation provisoire, de plus de trois heures, consécutive à une contravention de droit fédéral ou cantonal, sous réserve de l'alinéa 3;
 - b) ordonner l'observation dans les lieux publics.
+
+<sup>3</sup> Le chef de la police municipale ou son remplaçant désigné, ou encore, à défaut d'organisation hiérarchisée, l'officier de service du commandement de la police cantonale, peut autoriser la prolongation de l'arrestation provisoire, de plus de trois heures, consécutive à une contravention de droit communal ou encore à une contravention de droit fédéral ou cantonal de la compétence matérielle du tribunal de police selon la législation spéciale. \*
 
 ###### Art. 28 Participation du public aux recherches - Récompense
 
@@ -283,13 +285,17 @@ ordonne:
 
 ###### Art. 29 Détention a) Détention provisoire et détention pour des motifs de sûreté
 
-<sup>1</sup> La direction des établissements de détention du canton du Valais peut placer le prévenu en détention dans un hôpital ou une clinique psychiatrique si des raisons médicales l'exigent. Elle en informe, le cas échéant, la direction de la procédure.
+<sup>1</sup> Le service dont relève l'application des peines et mesures (ci-après: service) assure la détention provisoire et la détention pour des motifs de sûreté des prévenus en les plaçant dans les établissements de détention avant jugement du canton ou dans un établissement approprié d'un autre canton. \*
 
-<sup>2</sup> Les droits et les obligations des personnes placées en détention, leurs droits de recours, les mesures disciplinaires ainsi que la surveillance des établissements de détention sont réglés par la législation spéciale du siège de l'institution.
+<sup>2</sup> Il peut placer le prévenu en détention dans un hôpital ou une clinique psychiatrique si des raisons médicales l'exigent. Il en informe, le cas échéant, la direction de la procédure. \*
+
+<sup>3</sup> Les droits et les obligations des personnes placées en détention, leurs droits de recours, les mesures disciplinaires ainsi que la surveillance des établissements de détention sont réglés par la législation spéciale du siège de l'institution. \*
+
+<sup>4</sup> Le Conseil d'Etat arrête dans une ordonnance les dispositions traitant du régime juridique de la détention avant jugement dans les établissements du canton et des frais de détention. \*
 
 ###### Art. 30 b) Exécution anticipée des peines et mesures
 
-<sup>1</sup> Lorsque la direction de la procédure autorise le prévenu à commencer de manière anticipée l'exécution d'une peine privative de liberté ou d'une mesure, la direction des établissements de détention établit le plan d'exécution dans un délai de 60 jours dès la décision.
+<sup>1</sup> Lorsque la direction de la procédure autorise le prévenu à commencer de manière anticipée l'exécution d'une peine privative de liberté ou d'une mesure, le service fait établir le plan d'exécution dans un délai de 60 jours dès la décision. \*
 
 ###### Art. 31 c) Mesures de substitution
 
@@ -314,6 +320,10 @@ ordonne:
 ###### Art. 34 Mesures de surveillance secrète
 
 <sup>1</sup> Le tribunal des mesures de contrainte dirige le tri des informations recueillies lors de la surveillance secrète des personnes tenues d'observer le secret professionnel, dans le but de protéger ce secret.
+
+###### Art. 34a \* Surveillance discrète et contrôle ciblé
+
+<sup>1</sup> En vue d’une poursuite pénale, la police peut, aux conditions prévues aux articles 33 et 34 de l'ordonnance fédérale N-SIS, signaler dans le système d'information de Schengen des personnes et des objets aux fins de surveillance discrète ou de contrôle ciblé.
 
 # 6 Procédure préliminaire
 
@@ -461,6 +471,14 @@ RCV BO/Abl. 13/2009, 26/2010
 | 13.09.2012 | 01.01.2013 | Art. 38 al. 2 | modifié | BO/Abl. 39/2012, 52/2012 |
 | 13.09.2012 | 01.01.2013 | Art. 38 al. 2, a) | modifié | BO/Abl. 39/2012, 52/2012 |
 | 13.09.2012 | 01.01.2013 | Art. 38 al. 2, b) | modifié | BO/Abl. 39/2012, 52/2012 |
+| 12.05.2016 | 01.01.2018 | Art. 29 al. 1 | modifié | BO/Abl. 24/2016, 40/2017 |
+| 12.05.2016 | 01.01.2018 | Art. 29 al. 2 | modifié | BO/Abl. 24/2016, 40/2017 |
+| 12.05.2016 | 01.01.2018 | Art. 29 al. 3 | introduit | BO/Abl. 24/2016, 40/2017 |
+| 12.05.2016 | 01.01.2018 | Art. 29 al. 4 | introduit | BO/Abl. 24/2016, 40/2017 |
+| 12.05.2016 | 01.01.2018 | Art. 30 al. 1 | modifié | BO/Abl. 24/2016, 40/2017 |
+| 11.11.2016 | 01.01.2018 | Art. 27 al. 2, a) | modifié | BO/Abl. 49/2016, 49/2017 |
+| 11.11.2016 | 01.01.2018 | Art. 27 al. 3 | introduit | BO/Abl. 49/2016, 49/2017 |
+| 11.11.2016 | 01.01.2018 | Art. 34a | introduit | BO/Abl. 49/2016, 49/2017 |
 
 # Tableau des modifications par disposition
 
@@ -471,6 +489,14 @@ RCV BO/Abl. 13/2009, 26/2010
 | Art. 2 al. 2 | 13.09.2012 | 01.01.2013 | abrogé | BO/Abl. 39/2012, 52/2012 |
 | Titre 2.3 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
 | Art. 11 | 13.09.2012 | 01.01.2013 | révisé totalement | BO/Abl. 39/2012, 52/2012 |
+| Art. 27 al. 2, a) | 11.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 49/2017 |
+| Art. 27 al. 3 | 11.11.2016 | 01.01.2018 | introduit | BO/Abl. 49/2016, 49/2017 |
+| Art. 29 al. 1 | 12.05.2016 | 01.01.2018 | modifié | BO/Abl. 24/2016, 40/2017 |
+| Art. 29 al. 2 | 12.05.2016 | 01.01.2018 | modifié | BO/Abl. 24/2016, 40/2017 |
+| Art. 29 al. 3 | 12.05.2016 | 01.01.2018 | introduit | BO/Abl. 24/2016, 40/2017 |
+| Art. 29 al. 4 | 12.05.2016 | 01.01.2018 | introduit | BO/Abl. 24/2016, 40/2017 |
+| Art. 30 al. 1 | 12.05.2016 | 01.01.2018 | modifié | BO/Abl. 24/2016, 40/2017 |
+| Art. 34a | 11.11.2016 | 01.01.2018 | introduit | BO/Abl. 49/2016, 49/2017 |
 | Art. 38 al. 2 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
 | Art. 38 al. 2, a) | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
 | Art. 38 al. 2, b) | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
