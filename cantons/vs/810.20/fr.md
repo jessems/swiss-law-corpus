@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "810.20"
 title: "Verordnung über die Spitalplanung und Spitalfinanzierung"
 lang: "fr"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/810.20/versions/1100/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/810.20/versions/2388/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19531"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur la planification et le financement hospitaliers
 
-du 01.10.2014 (état 01.01.2015)
+du 01.10.2014 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -198,6 +198,16 @@ ordonne:
 
 <sup>2</sup> Le département précise, par voie de directives, les modalités des mesures d'accompagnement.
 
+###### Art. 20a \* Promotion de la prise en charge ambulatoire
+
+<sup>1</sup> Le Conseil d'Etat établit une liste de prestations dont la dispensation en mode ambulatoire est en principe plus efficace, adaptée et économique qu'en mode stationnaire.
+
+<sup>2</sup> Le canton participe aux traitements mentionnés dans la liste de l'alinéa 1 et qui sont dispensés en mode stationnaire uniquement en cas de situations justifiées.
+
+<sup>3</sup> Pour une participation du canton, une requête doit être adressée par le médecin traitant ou hospitalier au canton au moyen du formulaire officiel.
+
+<sup>4</sup> Le département édicte les directives relatives à la procédure de garantie de paiement.
+
 # 4 Financement LAMal - Volume total de rémunération du canton et budget global
 
 ###### Art. 21 Volume total de rémunération du canton
@@ -303,9 +313,11 @@ RCV BO/Abl. 41/2014, 43/2014
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 01.10.2014 | 01.01.2015 | Acte législatif | première version | BO/Abl. 41/2014, 43/2014 |
+| 22.11.2017 | 01.01.2018 | Art. 20a | introduit | BO/Abl. 48/2017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 01.10.2014 | 01.01.2015 | première version | BO/Abl. 41/2014, 43/2014 |
+| Art. 20a | 22.11.2017 | 01.01.2018 | introduit | BO/Abl. 48/2017 |
