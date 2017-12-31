@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "935.12"
 title: "Verordnung zum Gastgewerbegesetz"
 lang: "de"
-version: "2010-05-01"
-source: "https://zh.odat.ch/cc/935.12-068.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/935.12-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21826"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -86,19 +86,17 @@ Die für die Nutzung vorgesehenen Räumlichkeiten und Flächen ergeben sich aus 
 
 <sup>2</sup> Die Bewilligung erlischt mit der dauernden Aufgabe oder dem Untergang des Betriebs.
 
-###### § 11 Amtsblatt
+###### § 11[^4]
 
-Die Gemeinden melden die notwendigen Angaben für die Zustellung des Amtsblattes dem mit der Herausgabe beauftragten Verlag.
+# D. Schutz vor Passivrauchen[^5]
 
-# D. Schutz vor Passivrauchen[^4]
-
-###### § 12[^5]
+###### § 12[^6]
 
 <sup>1</sup> Die Bestimmungen über das Rauchen in Innenräumen gelten für alle Betriebe gemäss § 2 Abs. 1 lit. a und § 3 lit. a, c, e und f des Gastgewerbegesetzes vom 1. Dezember 1996[^2].
 
 <sup>2</sup> Raucherbetriebe sind unzulässig.
 
-# E. Klein- und Mittelverkauf von alkoholhaltigen Getränken[^5]
+# E. Klein- und Mittelverkauf von alkoholhaltigen Getränken[^6]
 
 ###### § 13 Klein- oder Mittelverkaufspatent
 
@@ -111,7 +109,7 @@ Die Gemeinden melden die notwendigen Angaben für die Zustellung des Amtsblattes
 
 <sup>3</sup> Dem Gesuch für vorübergehend bestehende Betriebe sind keine Unterlagen beizufügen.
 
-# F. Patentabgaben auf gebrannten Wassern[^5]
+# F. Patentabgaben auf gebrannten Wassern[^6]
 
 ###### § 14 Einschätzung
 
@@ -136,7 +134,7 @@ Die Gemeinden melden die notwendigen Angaben für die Zustellung des Amtsblattes
 
 Die Abgabe wird mit der Festsetzung oder mit dem Beginn einer Abgabeperiode fällig. Sie ist innert 30 Tagen zu bezahlen. Bei Verzug wird eine Nachfrist von 20 Tagen angesetzt. Danach verliert das Patent seine Gültigkeit.
 
-# G. Schlussbestimmungen[^5]
+# G. Schlussbestimmungen[^6]
 
 ###### § 17 Rechtsmittel
 
@@ -149,5 +147,6 @@ Diese Verordnung tritt am 1. Januar 1998 in Kraft. Auf den gleichen Zeitpunkt wi
 [^1]: OS 54, 149.
 [^2]: LS 935.11.
 [^3]: LS 822.4.
-[^4]: Eingefügt durch RRB vom 23. Dezember 2009 (OS 65, 20; ABl 2010, 1). In Kraft seit 1. Mai 2010.
-[^5]: Fassung gemäss RRB vom 23. Dezember 2009 (OS 65, 20; ABl 2010, 1). In Kraft seit 1. Mai 2010.
+[^4]: Aufgehoben durch RRB vom 22. November 2017 (OS 73, 61; ABl 2017-12-01). In Kraft seit 1. Januar 2018.
+[^5]: Eingefügt durch RRB vom 23. Dezember 2009 (OS 65, 20; ABl 2010, 1). In Kraft seit 1. Mai 2010.
+[^6]: Fassung gemäss RRB vom 23. Dezember 2009 (OS 65, 20; ABl 2010, 1). In Kraft seit 1. Mai 2010.
