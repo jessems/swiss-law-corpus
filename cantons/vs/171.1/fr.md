@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "fr"
-version: "2017-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2287/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2288/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'organisation des Conseils et les rapports entre les pouvoirs
 
 (LOCRP)
 
-du 28.03.1996 (état 01.05.2017)
+du 28.03.1996 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -935,7 +935,7 @@ ordonne:
 
 <sup>2</sup> En cas de contestation, le Grand Conseil tranche.
 
-<sup>3</sup> Les impacts financiers des interventions parlementaires sont évalués dès que possible par le Conseil d'Etat, au plus tard lors du traitement, et doivent être accompagnés d'un tableau actualisé présentant les incidences financières (coût et financement) de l'ensemble des motions et postulats acceptés par le Grand Conseil depuis le 1<sup>er</sup> mai 2013. \*
+<sup>3</sup> Les impacts financiers des interventions parlementaires sont évalués dès que possible par le Conseil d'Etat, au plus tard lors du traitement, et doivent être accompagnés d'un tableau actualisé présentant les incidences financières (coût et financement) de l'ensemble des motions et postulats acceptés par le Grand Conseil. \*
 
 ###### Art. 106 Urgence
 
@@ -1401,6 +1401,7 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | 11.09.2014 | 01.05.2017 | Art. 13 al. 5 | introduit | BO/Abl. 40/2014, 22/2017 |
 | 11.09.2014 | 01.05.2017 | Art. 13a | introduit | BO/Abl. 40/2014, 22/2017 |
 | 11.09.2014 | 01.05.2017 | Art. 13b | introduit | BO/Abl. 40/2014, 22/2017 |
+| 10.11.2016 | 01.01.2018 | Art. 105 al. 3 | modifié | BO/Abl. 49/2016, 34/2017 |
 
 # Tableau des modifications par disposition
 
@@ -1498,6 +1499,7 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 103 al. 5 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 45/2008, 8/2009 |
 | Art. 105 | 12.03.2014 | 01.01.2015 | titre modifié | BO/Abl. 15/2014 |
 | Art. 105 al. 3 | 12.03.2014 | 01.01.2015 | modifié | BO/Abl. 15/2014 |
+| Art. 105 al. 3 | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
 | Art. 106 al. 3 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 45/2008, 8/2009 |
 | Art. 110 al. 1 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 45/2008, 8/2009 |
 | Art. 113 al. 3 | 28.06.2001 | 01.05.2002 | modifié | BO/Abl. 33/2001 |
