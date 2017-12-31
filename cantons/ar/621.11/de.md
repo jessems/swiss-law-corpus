@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.11"
 title: "Steuergesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/7482/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/7485/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2059"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 621.11
 
 Steuergesetz
-vom 21. Mai 2000 (Stand 1. Januar 2015)
+vom 21. Mai 2000 (Stand 1. Januar 2018)
 
 Die Stimmberechtigten von Appenzell Ausserrhoden,
 gestützt auf Art. 72 Abs. 1 des Bundesgesetzes vom 14. Dezember 1990
@@ -837,8 +837,9 @@ oder Obhut persönlich betreuen oder betreuten. Die Kosten sind in der
 laufenden oder den zwei folgenden Steuerperioden von den Erwerbseinkünften dieser Person in Abzug zu bringen.
 2
 
-Für die Berufskosten gemäss Abs. 1 lit. a–c legt der Regierungsrat Pauschalansätze fest; im Falle von Abs. 1 lit. c steht der steuerpflichtigen Person
-der Nachweis höherer Kosten offen. *
+Für die Berufskosten gemäss Abs. 1 lit. a–c legt der Regierungsrat
+Pauschalansätze fest; im Falle von Abs. 1 lit. c steht der steuerpflichtigen
+Person der Nachweis höherer Kosten offen. *
 Art. 30
 
 3. Selbständige Erwerbstätigkeit
@@ -3172,7 +3173,8 @@ Bei Erwerb aus Eigentumswechsel mit Steueraufschub ist der Erwerbspreis bei der 
 massgebend.
 2
 
-Bei Ersatzbeschaffungen im Sinne von Art. 124 lit. d–f wird der wieder angelegte nicht besteuerte Gewinn von den Anlagekosten abgezogen.
+Bei Ersatzbeschaffungen im Sinne von Art. 124 lit. d–f wird der wieder
+angelegte nicht besteuerte Gewinn von den Anlagekosten abgezogen.
 3
 
 Liegt die massgebende Handänderung mehr als 20 Jahre zurück, so darf
@@ -4893,11 +4895,13 @@ Zins ein gesetzliches Pfandrecht am Grundstück, das allen anderen Pfandrechten 
 auch auf Pfändung betrieben werden.
 2
 
-Das Pfandrecht erlöscht, wenn es nicht innerhalb von sechs Monaten seit
+Das Pfandrecht erlischt, wenn es nicht innerhalb von sechs Monaten seit
 Rechtskraft der Veranlagungsverfügung, spätestens aber drei Jahre seit der
 Eintragung der Handänderung im Grundbuch eingetragen wird. Erfordert die
 Handänderung keine Eintragung im Grundbuch, ist die Feststellung durch
-die zuständige Steuerbehörde massgebend.
+die zuständige Steuerbehörde massgebend. Vorbehalten bleibt der Schutz
+gutgläubiger Dritter gemäss Art. 836 Abs. 2 ZGB für Pfandrechte im Betrag
+von über 1'000 Franken. *
 3
 
 Das Pfandrechtsverfahren wird mit Erlass der Pfandrechtsverfügung eingeleitet.
@@ -4919,14 +4923,7 @@ I. Voraussetzungen
 
 Ist bei einer steuerpflichtigen Person eine Notlage entstanden oder würde
 die Bezahlung der Steuer, eines Zinses oder einer Busse wegen Übertretung für sie eine grosse Härte bedeuten, so kann die Kantonale Steuerverwaltung die geschuldeten Beträge teilweise oder ganz erlassen sowie stunden.
-Art. 223
 
-II. Verfahren
-1. Entscheid
-
-1
-
-Der Entscheid ist der steuerpflichtigen Person und der Gemeinde mitzuteilen.
 3)
 
 SR 281.1
@@ -4934,9 +4931,16 @@ SR 281.1
 87
 
 621.11
+Art. 223
 
 Ausserrhodische Gesetzessammlung
 
+II. Verfahren
+1. Entscheid
+
+1
+
+Der Entscheid ist der steuerpflichtigen Person und der Gemeinde mitzuteilen.
 Art. 224 * 2. Einsprache und Beschwerde *
 1
 
@@ -4983,30 +4987,29 @@ III. Steuerpflicht, Verfahren, Steuerbezug und Organisation
 Die Bestimmungen zur Staatssteuer über die Steuerpflicht, das Verfahren,
 den Bezug, die Sicherung und den Erlass gelten unter Vorbehalt der nachfolgenden Bestimmungen für die Gemeindesteuern sinngemäss.
 Art. 228
+1
 
 2. Bezugs- und Veranlagungsbehörde
 
-1
-
 Der Gemeinderat bezeichnet die Bezugs- und die Veranlagungsbehörden
 für die Steuern, welche von der Gemeinde erhoben werden.
-2. Einkommens- und Vermögenssteuern
-Art. 229
-1
-
 88
 
+Ausserrhodische Gesetzessammlung
+
+2. Einkommens- und Vermögenssteuern
+Art. 229
+
+621.11
 (2.2.)
 
 I. Steuererhebung und Steuerbezug
 
+1
+
 Die Steuererhebung erfolgt aufgrund der Veranlagung der Staatssteuer.
 
-Ausserrhodische Gesetzessammlung
-
 2
-
-621.11
 
 Der Bezug erfolgt durch die Kantonale Steuerverwaltung.
 
@@ -5044,20 +5047,19 @@ Art. 232
 
 Die Kantonale Steuerverwaltung ermittelt die Ausscheidungsgrundlagen
 gestützt auf die Veranlagung der Staatssteuer.
+
+89
+
+621.11
 Art. 233
+
+Ausserrhodische Gesetzessammlung
 
 4. Einsprache und Beschwerde
 
 1
 
 Gegen die Festsetzung der Ausscheidungsgrundlagen können die steuerpflichtige Person und die beteiligten Gemeinden Einsprache und Beschwerde erheben.
-
-89
-
-621.11
-
-Ausserrhodische Gesetzessammlung
-
 3. Handänderungssteuer
 Art. 234
 
@@ -5112,23 +5114,29 @@ Fehlt ein Kaufpreis oder liegt er unter dem amtlichen Verkehrswert zum
 Zeitpunkt des Erwerbs, so ist dieser massgebend. Bei Erwerb von land- und
 forstwirtschaftlichen Grundstücken durch eine selbstbewirtschaftende Person ist in diesem Fall der Ertragswert massgebend. Die Steuerbehörde und
 die steuerpflichtige Person können eine Neuschätzung verlangen.
-3
-
-Bei Erwerb von land- und forstwirtschaftlich genutzten Grundstücken zum
-Ertragswert ist dieser massgebend, sofern der Kaufpreis darunter liegt.
-
 90
 
 Ausserrhodische Gesetzessammlung
 
+621.11
+
+3
+
+Bei Erwerb von land- und forstwirtschaftlich genutzten Grundstücken zum
+Ertragswert ist dieser massgebend, sofern der Kaufpreis darunter liegt.
 Art. 237
 1
 
+Von der Handänderungssteuer sind befreit:
+
+a)
 b)
 
 c)
 d)
 e)
+
+2
 
 Handänderungen von Grundstücken, die unmittelbar öffentlichen
 Zwecken dienten oder zu dienen bestimmt sind;
@@ -5150,14 +5158,6 @@ b)
 
 Steuerbefreiung
 
-Von der Handänderungssteuer sind befreit:
-
-a)
-
-2
-
-621.11
-
 Handänderungen an einem zum Anlagevermögen gehörenden Grundstück, soweit der Erlös innert angemessener Frist zum Erwerb eines
 neuen oder zur Verbesserung eines eigenen betriebsnotwendigen
 Ersatzgrundstücks im Kanton verwendet wird;
@@ -5170,22 +5170,23 @@ Die erwerbende Person ist von der Handänderungssteuer befreit bei:
 
 a)
 
-b)
-
 Handänderungen beim Erwerb eines neuen betriebsnotwendigen
 Ersatzgrundstücks im Kanton, soweit der eingesetzte Erlös aus der
 Veräusserung eines Grundstücks des Anlagevermögens stammt und
 innert angemessener Frist erfolgt;
-Handänderungen beim Erwerb eines selbstbewirtschafteten land- oder
-forstwirtschaftlichen Ersatzgrundstücks, soweit der eingesetzte Erlös
-aus der Veräusserung eines selbstbewirtschafteten land- oder forstwirtschaftlichen Grundstücks im Kanton stammt und innert angemessener Frist erfolgt.
 
 91
 
 621.11
-Art. 238
+b)
 
 Ausserrhodische Gesetzessammlung
+
+Handänderungen beim Erwerb eines selbstbewirtschafteten land- oder
+forstwirtschaftlichen Ersatzgrundstücks, soweit der eingesetzte Erlös
+aus der Veräusserung eines selbstbewirtschafteten land- oder forstwirtschaftlichen Grundstücks im Kanton stammt und innert angemessener Frist erfolgt.
+
+Art. 238
 
 Steuerberechnung
 
@@ -5206,11 +5207,13 @@ Der Gemeinde steht für die Handänderungssteuer zuzüglich Zins ein gesetzliche
 Pfändung betrieben werden.
 2
 
-Das Pfandrecht erlöscht, wenn es nicht innerhalb von sechs Monaten seit
+Das Pfandrecht erlischt, wenn es nicht innerhalb von sechs Monaten seit
 Rechtskraft der Veranlagungsverfügung, spätestens aber drei Jahre seit der
 Eintragung der Handänderung im Grundbuch eingetragen wird. Erfordert die
 Handänderung keine Eintragung im Grundbuch, ist die Feststellung durch
-die zuständige Steuerbehörde massgebend.
+die zuständige Steuerbehörde massgebend. Vorbehalten bleibt der Schutz
+gutgläubiger Dritter gemäss Art. 836 Abs. 2 ZGB für Pfandrechte im Betrag
+von über 1'000 Franken. *
 3
 
 Das Pfandrechtsverfahren wird mit Erlass der Pfandrechtsverfügung eingeleitet.
@@ -5222,15 +5225,11 @@ Obergericht mit schriftlicher Beschwerde angefochten werden. Die Beschwerde hat 
 
 Die Einzelheiten des Pfandrechtsverfahrens werden durch Verordnung geregelt.
 Art. 240
+1
 
 Einsprache und Beschwerde
 
-1
-
 Gegen die Veranlagungsverfügung kann beim Gemeinderat Einsprache erhoben werden.
-2
-
-Gegen den Entscheid des Gemeinderates kann Beschwerde beim Obergericht erhoben werden.
 
 92
 
@@ -5238,11 +5237,13 @@ Ausserrhodische Gesetzessammlung
 
 621.11
 
+2
+
+Gegen den Entscheid des Gemeinderates kann Beschwerde beim Obergericht erhoben werden.
 4. Steuern von öffentlich-rechtlichen Körperschaften
+Art. 241
 
 (2.4.)
-
-Art. 241
 
 Veranlagung, Bezug, Zugehörigkeit
 
@@ -5281,11 +5282,6 @@ Wer als steuerpflichtige Person vorsätzlich oder fahrlässig bewirkt, dass
 eine Veranlagung zu Unrecht unterbleibt, oder dass eine rechtskräftige Veranlagung unvollständig ist, wer als zum Steuerabzug an der Quelle verpflichtete Person vorsätzlich oder fahrlässig einen Steuerabzug nicht oder nicht
 vollständig vornimmt, wer als steuerpflichtige Person oder als zum Steuerabzug an der Quelle verpflichtete Person vorsätzlich oder fahrlässig eine unrechtmässige Rückerstattung oder einen ungerechtfertigten Erlass erwirkt,
 wird mit Busse bestraft.
-2
-
-Die Busse beträgt in der Regel das Einfache der hinterzogenen Steuer. Sie
-kann bei leichtem Verschulden bis auf einen Drittel ermässigt, bei schwerem
-Verschulden bis auf das Dreifache erhöht werden.
 
 93
 
@@ -5293,6 +5289,11 @@ Verschulden bis auf das Dreifache erhöht werden.
 
 Ausserrhodische Gesetzessammlung
 
+2
+
+Die Busse beträgt in der Regel das Einfache der hinterzogenen Steuer. Sie
+kann bei leichtem Verschulden bis auf einen Drittel ermässigt, bei schwerem
+Verschulden bis auf das Dreifache erhöht werden.
 3
 
 Zeigt sich die steuerpflichtige Person erstmals an, so wird von einer Strafverfolgung abgesehen, wenn *
@@ -5339,20 +5340,22 @@ Betrag der hinterzogenen Steuer.
 
 Zeigt sich eine Person nach Abs. 1 erstmals an und sind die Voraussetzungen nach Art. 243 Abs. 3 lit. a und b erfüllt, so wird von einer Strafverfolgung
 abgesehen. Die Solidarhaftung entfällt. *
-Art. 246
-1
 
-4. Verheimlichen oder Beiseiteschaffen von Nachlasswerten im
-Inventarverfahren
-
-Wer Nachlasswerte, zu deren Bekanntgabe er im Inventarverfahren verpflichtet ist, verheimlicht oder beiseite schafft in der Absicht, sie der Inventaraufnahme zu entziehen, wer zu einer solchen Handlung anstiftet, dazu Hilfe
-leistet oder eine solche Tat begünstigt, wird ohne Rücksicht auf die Strafbarkeit der steuerpflichtigen Person mit Busse bestraft. *
 94
 
 Ausserrhodische Gesetzessammlung
 
+Art. 246
+
 621.11
 
+4. Verheimlichen oder Beiseiteschaffen von Nachlasswerten im
+Inventarverfahren
+
+1
+
+Wer Nachlasswerte, zu deren Bekanntgabe er im Inventarverfahren verpflichtet ist, verheimlicht oder beiseite schafft in der Absicht, sie der Inventaraufnahme zu entziehen, wer zu einer solchen Handlung anstiftet, dazu Hilfe
+leistet oder eine solche Tat begünstigt, wird ohne Rücksicht auf die Strafbarkeit der steuerpflichtigen Person mit Busse bestraft. *
 2
 
 Die Busse beträgt bis zu Fr. 10 000.–, in schweren Fällen oder im Rückfall
@@ -5393,6 +5396,13 @@ III. Juristische Personen
 1
 
 Werden mit Wirkung für eine juristische Person Verfahrenspflichten verletzt, Steuern hinterzogen oder Steuern zu hinterziehen versucht, wird die juristische Person gebüsst.
+
+95
+
+621.11
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Werden im Geschäftsbereich einer juristischen Person Teilnahmehandlungen (Anstiftung, Gehilfenschaft, Mitwirkung) an Steuerhinterziehungen Dritter begangen, ist Art. 245 auf die juristische Person anwendbar.
@@ -5404,12 +5414,6 @@ bleibt vorbehalten.
 
 Bei Körperschaften und Anstalten des ausländischen Rechts und bei ausländischen Personengesamtheiten ohne juristische Persönlichkeit gelten die
 Abs. 1 bis 3 sinngemäss.
-95
-
-621.11
-
-Ausserrhodische Gesetzessammlung
-
 Art. 249a * 2. Selbstanzeige juristischer Personen
 1
 
@@ -5442,18 +5446,6 @@ juristische Person für die vor der Absorption oder Abspaltung begangenen Steuer
 
 Die straflose Selbstanzeige muss von den Organen oder Vertretern der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese
 Organe oder Vertreter wird abgesehen. Die Solidarhaftung entfällt.
-4
-
-Zeigt ein ausgeschiedenes Organmitglied oder ein ausgeschiedener Vertreter der juristischen Person diese wegen Steuerhinterziehung erstmals an
-und ist die Steuerhinterziehung keiner Steuerbehörde bekannt, so wird von
-einer Strafverfolgung der juristischen Person, sämtlicher aktueller und ausgeschiedener Mitglieder der Organe und sämtlicher aktueller und ausgeschiedener Vertreter abgesehen. Ihre Solidarhaftung entfällt.
-5
-
-Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen nach Abs. 1 auf einen Fünftel der hinterzogenen Steuer ermässigt.
-6
-
-Nach Beendigung der Steuerpflicht einer juristischen Person in der
-Schweiz kann keine Selbstanzeige mehr eingereicht werden.
 
 1)
 2)
@@ -5467,10 +5459,23 @@ Art. 29 lit. b FusG
 
 Ausserrhodische Gesetzessammlung
 
+621.11
+
+4
+
+Zeigt ein ausgeschiedenes Organmitglied oder ein ausgeschiedener Vertreter der juristischen Person diese wegen Steuerhinterziehung erstmals an
+und ist die Steuerhinterziehung keiner Steuerbehörde bekannt, so wird von
+einer Strafverfolgung der juristischen Person, sämtlicher aktueller und ausgeschiedener Mitglieder der Organe und sämtlicher aktueller und ausgeschiedener Vertreter abgesehen. Ihre Solidarhaftung entfällt.
+5
+
+Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen nach Abs. 1 auf einen Fünftel der hinterzogenen Steuer ermässigt.
+6
+
+Nach Beendigung der Steuerpflicht einer juristischen Person in der
+Schweiz kann keine Selbstanzeige mehr eingereicht werden.
 2. Strafverfahren
 Art. 250
 
-621.11
 (3.2.)
 
 I. Verfahren vor den Steuerbehörden
@@ -5500,7 +5505,13 @@ den Bussenbetrag. Es wird auf die Möglichkeit der Einsprache sowie die Folgen d
 3
 
 Die steuerpflichtige Person kann gegen die Bussenverfügung innert 30 Tagen bei der verfügenden Behörde schriftlich Einsprache erheben.
+
+97
+
+621.11
 Art. 252
+
+Ausserrhodische Gesetzessammlung
 
 3. Untersuchung und Strafverfügung
 a) Eröffnung der Untersuchung
@@ -5521,11 +5532,6 @@ Art. 253
 b) Verteidigung
 
 Die angeschuldigte Person kann sich jederzeit verteidigen lassen.
-97
-
-621.11
-
-Ausserrhodische Gesetzessammlung
 
 2
 
@@ -5543,14 +5549,20 @@ c) Übersetzung
 
 Kann die angeschuldigte Person dem Strafverfahren wegen Steuerhinterziehung nicht folgen, weil sie die deutsche Sprache nicht versteht, wird, soweit nötig, eine Person beigezogen, die übersetzt.
 Art. 255
+1
 
 d) Protokollierung
 
-1
-
 Über die wesentlichen Verhandlungen und die Verfügungen werden fortlaufend Protokolle geführt, welche über Inhalt, Ort und Zeit der Handlungen und
 die Namen der anwesenden Personen Auskunft geben.
+
+98
+
+Ausserrhodische Gesetzessammlung
+
 Art. 256
+
+621.11
 
 e) Untersuchung
 
@@ -5570,14 +5582,7 @@ Die angeschuldigte Person kann in die Akten Einsicht nehmen, sobald dies
 ohne Gefährdung des Untersuchungszwecks möglich ist. Im übrigen gelten
 die im ordentlichen Veranlagungsverfahren anwendbaren Bestimmungen
 über die Verfahrensrechte der steuerpflichtigen Person und die Mitwirkungspflichten von Drittpersonen und Amtsstellen sinngemäss.
-
-98
-
-Ausserrhodische Gesetzessammlung
-
 Art. 257
-
-621.11
 
 f) Zeugeneinvernahme
 
@@ -5609,19 +5614,28 @@ die Rechtskosten und Entschädigungen in der Zivil- und Strafrechtspflege2).
 
 Die Strafverfügung ist zu begründen.
 
+1)
+
+Strafprozessordnung (StPO; SR 312.0)
+bGS 233.3
+
+2)
+
+99
+
+621.11
 Art. 260
 1
+
+Ausserrhodische Gesetzessammlung
+
+4. Strafverfolgungsverjährung
 
 Die Strafverfolgung verjährt:
 
 a)
 
 b)
-
-1)
-2)
-
-4. Strafverfolgungsverjährung
 
 bei Verletzung von Verfahrenspflichten zwei Jahre und bei versuchter
 Steuerhinterziehung vier Jahre nach dem rechtskräftigen Abschluss
@@ -5630,15 +5644,6 @@ bei vollendeter Steuerhinterziehung zehn Jahre nach dem Ablauf der
 Steuerperiode, für die die steuerpflichtige Person nicht oder unvollständig veranlagt wurde oder der Steuerabzug an der Quelle nicht gesetzmässig erfolgte, oder zehn Jahre nach Ablauf des Kalenderjahrs,
 in dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde oder Vermögenswerte im Inventarverfahren
 verheimlicht oder beiseite geschafft wurden.
-
-Strafprozessordnung (StPO; SR 312.0)
-bGS 233.3
-
-99
-
-621.11
-
-Ausserrhodische Gesetzessammlung
 
 2
 
@@ -5670,7 +5675,14 @@ zurückgezogen werden.
 
 Wird innert Frist ein Begehren um gerichtliche Beurteilung nicht gestellt
 oder wird es zurückgezogen, steht die Strafverfügung oder die Einstellungsverfügung einem rechtskräftigen Urteil gleich.
+
+100
+
+Ausserrhodische Gesetzessammlung
+
 Art. 262
+
+621.11
 
 b) Überweisung der Akten
 
@@ -5681,25 +5693,19 @@ an das Obergericht überwiesen.
 Art. 263
 1
 
+c) Anklage
+
 Als Anklage gilt:
 
 a)
 b)
-
-100
-
-c) Anklage
 
 die Strafverfügung;
 das Begehren, wenn es von der Gemeinde gestellt und damit bei einer
 Einstellungsverfügung eine Bestrafung oder bei einer Strafverfügung
 eine höhere Strafe beantragt wird.
 
-Ausserrhodische Gesetzessammlung
-
 Art. 264
-
-621.11
 
 d) Vorbereitung der Hauptverhandlung
 
@@ -5734,7 +5740,13 @@ um gerichtliche Beurteilung angenommen.
 War die angeschuldigte Person unverschuldet verhindert, an der Hauptverhandlung teilzunehmen, kann sie beim Obergericht innert 30 Tagen seit
 Wegfall des Hindernisses erneut das Begehren um gerichtliche Beurteilung
 stellen.
+
+101
+
+621.11
 Art. 267
+
+Ausserrhodische Gesetzessammlung
 
 g) Bezug und Verteilung
 
@@ -5755,12 +5767,6 @@ h) Ergänzende Bestimmungen
 1
 
 Soweit die vorstehenden Bestimmungen nichts anderes vorschreiben, gelten die Bestimmungen über das Verfahren bei Veranlagung für die Staatssteuern sinngemäss.
-101
-
-621.11
-
-Ausserrhodische Gesetzessammlung
-
 3. Steuervergehen
 Art. 269
 
@@ -5783,13 +5789,26 @@ Liegt eine Selbstanzeige nach Art. 243 Abs. 3 oder Art. 249a Abs. 1 wegen
 Steuerhinterziehung vor, so wird von einer Strafverfolgung wegen allen
 anderen Straftaten abgesehen, die zum Zweck der Steuerhinterziehung begangen wurden. Diese Bestimmung ist auch in den Fällen nach den Art.
 245 Abs. 4 und Art. 249a Abs. 3 und 4 anwendbar. *
+
+1)
+2)
+
+102
+
+Art. 40 f. StGB (SR 311.0)
+Art. 34 ff. StGB (SR 311.0)
+
+Ausserrhodische Gesetzessammlung
+
 Art. 270
+
+621.11
 
 Veruntreuung von Quellensteuern
 
 1
 
-Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu seinem oder eines andern Nutzen verwendet, wird mit einer Freiheitsstrafe3) bis zu drei Jahren oder einer Geldstrafe4) bestraft. *
+Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu seinem oder eines andern Nutzen verwendet, wird mit einer Freiheitsstrafe1) bis zu drei Jahren oder einer Geldstrafe2) bestraft. *
 2
 
 Werden Quellensteuern im Geschäftsbereich einer juristischen Person, eines Personenunternehmens, einer Körperschaft oder Anstalt des öffentlichen Rechts veruntreut, ist Abs. 1 auf die Personen anwendbar, die für sie
@@ -5801,30 +5820,13 @@ vor, so wird auch von einer Strafverfolgung wegen allen anderen Straftaten
 abgesehen, die zum Zweck der Veruntreuung von Quellensteuern begangen
 wurden. Diese Bestimmung ist auch in den Fällen nach Art. 245 Abs. 4 und
 Art. 249a Abs. 3 und 4 anwendbar. *
-
-1)
-
-Art. 40 f. StGB (SR 311.0)
-Art. 34 ff. StGB (SR 311.0)
-3)
-Art. 40 f. StGB (SR 311.0)
-4)
-Art. 34 ff. StGB (SR 311.0)
-2)
-
-102
-
-Ausserrhodische Gesetzessammlung
-
 Art. 271
-
-621.11
 
 Verfahren
 
 1
 
-Das Verfahren richtet sich nach der Schweizerischen Strafprozessordnung1). *
+Das Verfahren richtet sich nach der Schweizerischen Strafprozessordnung3). *
 Art. 272
 
 Verjährung der Strafverfolgung
@@ -5848,17 +5850,33 @@ Art. 273
 
 I. Änderung bisherigen Rechts
 
-Änderung des Einführungsgesetzes zum ZGB2):
+Änderung des Einführungsgesetzes zum ZGB4):
+
+1)
+
+Art. 40 f. StGB (SR 311.0)
+Art. 34 ff. StGB (SR 311.0)
+3)
+Strafprozessordnung (StPO; SR 312.0)
+4)
+bGS 211.1
+2)
+
+103
+
+621.11
+
+Ausserrhodische Gesetzessammlung
 
 Die Änderung wurde im Erlass eingefügt.
 2
 
-Änderung des Gesetzes über die Staatsstrassen3):
+Änderung des Gesetzes über die Staatsstrassen1):
 
 Die Änderung wurde im Erlass eingefügt.
 3
 
-Ergänzung der Verordnung über den Feuerschutz4):
+Ergänzung der Verordnung über den Feuerschutz2):
 
 Die Änderung wurde im Erlass eingefügt.
 Art. 274
@@ -5867,35 +5885,14 @@ II. Aufhebung bisherigen Rechts
 
 1
 
-Das Gesetz vom 27. April 1958 über die direkten Steuern5) und das Gesetz
-vom 28. April 1996 über die Handänderungssteuern6) werden aufgehoben.
-
-1)
-
-Strafprozessordnung (StPO; SR 312.0)
-bGS 211.1
-bGS 731.11
-4)
-bGS 861.1
-5)
-bGS 621.11 (lf. Nr. 404)
-6)
-bGS 622.1
-2)
-3)
-
-103
-
-621.11
-
-Ausserrhodische Gesetzessammlung
-
+Das Gesetz vom 27. April 1958 über die direkten Steuern3) und das Gesetz
+vom 28. April 1996 über die Handänderungssteuern4) werden aufgehoben.
 2
 
 Die Verordnung vom 27. November 1958 zum Gesetz über die direkten
-Steuern1), die Verordnung vom 20. Februar 1995 über die Durchführung des
-Bundesgesetzes über die direkte Bundessteuer2) und die Verordnung vom
-20. März 1967 zum Bundesgesetz über die Verrechnungssteuer3) werden
+Steuern5), die Verordnung vom 20. Februar 1995 über die Durchführung des
+Bundesgesetzes über die direkte Bundessteuer6) und die Verordnung vom
+20. März 1967 zum Bundesgesetz über die Verrechnungssteuer7) werden
 aufgehoben.
 Art. 275
 
@@ -5904,16 +5901,41 @@ III. Übergangsrecht
 
 1
 
-Renten aufgrund des Bundesgesetzes über die Unfallversicherung4) für
+Renten aufgrund des Bundesgesetzes über die Unfallversicherung8) für
 Nichtberufsunfälle, welche vor dem 1. Januar 1987 eingetreten sind, und
 Leistungen aus beruflicher Vorsorge, die vor dem 1. Januar 1987 zu laufen
 begannen oder fällig wurden sowie Leistungen aus beruflicher Vorsorge, die
 vor dem 1. Januar 2002 zu laufen beginnen oder fällig werden und auf einem Vorsorgeverhältnis beruhen, das am 31. Dezember 1984 bereits bestanden hat, werden zu 60 Prozent besteuert, wenn die Leistungen, auf denen der Anspruch der steuerpflichtigen Person beruht, ausschliesslich von
 dieser erbracht worden sind. Sind diese Leistungen nur teilweise, mindestens aber zu 20 Prozent von der steuerpflichtigen Person erbracht worden,
 so ist die Rente zu 80 Prozent steuerbar.
+1)
+
+bGS 731.11
+bGS 861.1
+3)
+bGS 621.11 (lf. Nr. 404)
+4)
+bGS 622.1
+5)
+bGS 622.111
+6)
+bGS 625.11
+7)
+bGS 622.21
+8)
+UVG (SR 832.20)
+2)
+
+104
+
+Ausserrhodische Gesetzessammlung
+
+621.11
+
 2
 
-Den Leistungen der steuerpflichtigen Person sind die Leistungen von Angehörigen gleichgestellt; dasselbe gilt für Leistungen von Drittpersonen,
+Den Leistungen der steuerpflichtigen Person sind die Leistungen von
+Angehörigen gleichgestellt; dasselbe gilt für Leistungen von Drittpersonen,
 wenn die steuerpflichtige Person den Versicherungsanspruch durch Erbgang, Vermächtnis oder Schenkung erworben hat.
 Art. 276
 
@@ -5922,24 +5944,7 @@ Art. 276
 1
 
 Beiträge der Versicherten für den Einkauf von Beitragsjahren sind abziehbar, wenn die Altersleistungen nach dem 31. Dezember 2001 zu laufen beginnen oder fällig werden.
-
-1)
-
-bGS 622.111
-bGS 625.11
-3)
-bGS 622.21
-4)
-UVG (SR 832.20)
-2)
-
-104
-
-Ausserrhodische Gesetzessammlung
-
 Art. 277
-
-621.11
 
 3. Lebensversicherungen
 
@@ -5972,6 +5977,12 @@ ausserordentlichen Einkünfte unmittelbar zusammenhängen, können abgezogen wer
 Als ausserordentliche Einkünfte gelten insbesondere Kapitalleistungen,
 aperiodische Vermögenserträge, Lotteriegewinne, ausserordentliche Erträge
 aus selbständiger Erwerbstätigkeit, die Ausgabe von Gratisaktien, Gratispartizipationsscheinen, Gratisnennwerterhöhungen, Gratisstammeinlagenerhöhungen und Gratisanteilscheinerhöhungen.
+105
+
+621.11
+
+Ausserrhodische Gesetzessammlung
+
 3
 
 Der Steueranspruch entsteht mit Beginn der Steuerperiode 2001. Ausgleichszinsen gemäss Art. 206 werden nicht berechnet. Sozialabzüge werden nicht gewährt.
@@ -5984,13 +5995,6 @@ c) Steuerberechnung
 Die Jahressteuer gemäss Art. 279 berechnet sich nach Art. 39, wenigstens
 zum Satz eines Einkommens von Fr. 40 000.–. Ausserordentliche Einkünfte
 unter Fr. 2 000.– werden nicht besteuert.
-
-105
-
-621.11
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Die ausserordentlichen Erträge aus Gewinnanteilen aus Beteiligungen an
@@ -6014,31 +6018,32 @@ a)
 b)
 c)
 
+2
+
 Unterhaltskosten für Liegenschaften, soweit diese jährlich den Pauschalabzug übersteigen;
 Beiträge der Versicherten an Einrichtungen der beruflichen Vorsorge
 für den Einkauf von Beitragsjahren;
 Krankheits-, Unfall-, Invaliditäts-, Weiterbildungs- und Umschulungskosten soweit diese die bereits berücksichtigten Aufwendungen übersteigen.
 
-2
-
 Bereits rechtskräftige Veranlagungen werden zugunsten der steuerpflichtigen Person revidiert. Gegen die Revision der Veranlagung oder deren Abweisung kann die steuerpflichtige Person Einsprache erheben. Zu viel bezahlte Steuerbeträge werden zinslos zurückerstattet.
+
+106
+
+Ausserrhodische Gesetzessammlung
+
 Art. 282
-1
+
+621.11
 
 5. Beteiligungen an Gesellschaften mit Sitz im Kanton
+
+1
 
 Am 1. Januar 2001 bestehende Beteiligungen des Privatvermögens von
 mindestens 20 Prozent am Grund- oder Stammkapital oder einem steuerlichen Verkehrswert von mehr als Fr. 1 000 000.– einer Kapitalgesellschaft
 oder Genossenschaft mit Sitz im Kanton Appenzell Ausserrhoden können
 von steuerpflichtigen Personen mit Wohnsitz am 1. Januar 2001 im Kanton
 in der Steuererklärung für das Steuerjahr 2001 zum Geschäftsvermögen erklärt werden.
-
-106
-
-Ausserrhodische Gesetzessammlung
-
-621.11
-
 2
 
 Auf diesen Beteiligungen können vom Einkommenssteuerwert gemäss
@@ -6069,7 +6074,13 @@ Art. 21 Abs. 2 wird nicht angewendet.
 
 Die Einkommenssteuerwerte und die Endwerte im Sinne von Abs. 3 und 4
 werden bei der Veranlagung der beteiligten steuerpflichtigen natürlichen Personen für das Steuerjahr 2001 in einer anfechtbaren Verfügung, gegen welche Einsprache und Beschwerde erhoben werden kann, festgelegt.
+
+107
+
+621.11
 Art. 283
+
+Ausserrhodische Gesetzessammlung
 
 6. Kapitalgewinne bei gemischten Beteiligungsgesellschaften
 
@@ -6083,13 +6094,6 @@ werden.
 
 Für Beteiligungen, die vor dem 1. Januar 1997 im Besitz der Kapitalgesellschaft oder Genossenschaft waren, gelten die Gewinnsteuerwerte zu Beginn
 des Geschäftsjahres, das im Kalenderjahr 1997 endet, als Gestehungskosten.
-
-107
-
-621.11
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung
@@ -6103,14 +6107,20 @@ BeteiIigungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem
 Beteiligungen beizulegen, für die eine unbesteuerte Reserve im Sinne dieses Artikels besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve
 steuerneutral aufgelöst.
 Art. 284
+1
 
 7. Handänderungssteuer
 
-1
-
 Handänderungssteuern werden unter Berücksichtigung dieses Gesetzes
 erhoben, wenn die Handänderung nach dem 1. Januar 2001 vollzogen wird.
+
+108
+
+Ausserrhodische Gesetzessammlung
+
 Art. 285
+
+621.11
 
 8. Organisatorische Bestimmungen
 
@@ -6124,7 +6134,6 @@ c)
 d)
 e)
 f)
-2
 
 zur Führung des Steuerregisters;
 zur Eröffnung der provisorischen und definitiven Veranlagungsverfügungen;
@@ -6134,14 +6143,9 @@ für die Akteneinsicht auf der Gemeinde während der Einsprachefrist;
 als Bezugsbehörde;
 für die Erteilung von Auskünften aus dem Steuerregister.
 
+2
+
 Die Gemeinden wirken nach den Weisungen der Kantonalen Steuerverwaltung bei der Datenübernahme durch Letztere mit.
-
-108
-
-Ausserrhodische Gesetzessammlung
-
-621.11
-
 3
 
 Sie sind für eine ordnungsgemässe Archivierung der bis 31. Dezember
@@ -6162,7 +6166,13 @@ Art. 285b * 10. Vereinfachung der Nachbesteuerung in Erbfällen
 1
 
 Auf Erbgänge, die vor dem 1. Januar 2010 eröffnet wurden, sind die Bestimmungen über die Nachsteuer nach bisherigem Recht anwendbar.
+
+109
+
+621.11
 Art. 286
+
+Ausserrhodische Gesetzessammlung
 
 IV. Vollzugsbestimmungen *
 
@@ -6181,15 +6191,15 @@ Bundes erforderlichen Vorschriften.
 Art. 287
 1
 
+110
+
 V. Inkrafttreten
 
 Das Gesetz tritt am 1. Januar 2001 in Kraft.
 
-109
+Ausserrhodische Gesetzessammlung
 
 621.11
-
-Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -6392,8 +6402,6 @@ Art. 39 Abs. 4
 
 eingefügt
 
-110
-
 Lf. Nr. / Abl.
 915 / 2005, S. 162
 915 / 2005, S. 162
@@ -6444,6 +6452,10 @@ Lf. Nr. / Abl.
 855
 991 / 2007, S. 451, 829,
 855
+
+111
+
+621.11
 
 Ausserrhodische Gesetzessammlung
 
@@ -6667,7 +6679,8 @@ Art. 97 Abs. 1
 
 geändert
 
-621.11
+112
+
 Lf. Nr. / Abl.
 991 / 2007, S. 451, 829,
 855
@@ -6723,10 +6736,6 @@ Lf. Nr. / Abl.
 855
 991 / 2007, S. 451, 829,
 855
-
-111
-
-621.11
 
 Ausserrhodische Gesetzessammlung
 
@@ -6954,8 +6963,7 @@ totalrevidiert
 aufgehoben
 geändert
 
-112
-
+621.11
 Lf. Nr. / Abl.
 991 / 2007, S. 451, 829,
 855
@@ -7012,8 +7020,9 @@ Lf. Nr. / Abl.
 1122 / 2009, S. 1212
 1122 / 2009, S. 1212
 
-Ausserrhodische Gesetzessammlung
+113
 
+621.11
 Beschluss
 14.09.2009
 14.09.2009
@@ -7069,6 +7078,10 @@ Beschluss
 29.10.2012
 29.10.2012
 29.10.2012
+
+114
+
+Ausserrhodische Gesetzessammlung
 
 Inkrafttreten
 01.01.2010
@@ -7238,7 +7251,6 @@ Titel geändert
 geändert
 geändert
 
-621.11
 Lf. Nr. / Abl.
 1122 / 2009, S. 1212
 1122 / 2009, S. 1212
@@ -7295,9 +7307,8 @@ Lf. Nr. / Abl.
 1238 / 2012 S. 1298
 1238 / 2012 S. 1298
 
-113
+Ausserrhodische Gesetzessammlung
 
-621.11
 Beschluss
 29.10.2012
 29.10.2012
@@ -7322,10 +7333,8 @@ Beschluss
 16.06.2014
 16.06.2014
 16.06.2014
-
-114
-
-Ausserrhodische Gesetzessammlung
+20.03.2017
+20.03.2017
 
 Inkrafttreten
 01.01.2013
@@ -7351,6 +7360,8 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2018
+01.01.2018
 
 Element
 Art. 39a Abs. 3
@@ -7376,6 +7387,8 @@ Art. 90 Abs. 1, a)
 Art. 90 Abs. 1, b)
 Art. 208
 Art. 208 Abs. 3
+Art. 221 Abs. 2
+Art. 239 Abs. 2
 
 Änderung
 geändert
@@ -7401,7 +7414,10 @@ geändert
 geändert
 Titel geändert
 aufgehoben
+geändert
+geändert
 
+621.11
 Lf. Nr. / Abl.
 1238 / 2012 S. 1298
 1238 / 2012 S. 1298
@@ -7426,10 +7442,14 @@ Lf. Nr. / Abl.
 1266 / 2014, S. 688
 1266 / 2014, S. 688
 1266 / 2014, S. 688
+1334 / 2017, S. 325
+1334 / 2017, S. 325
 
-Ausserrhodische Gesetzessammlung
+115
 
 621.11
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
@@ -7636,6 +7656,8 @@ geändert
 geändert
 eingefügt
 
+116
+
 Lf. Nr. / Abl.
 991 / 2007, S. 451, 829,
 855
@@ -7686,10 +7708,6 @@ Lf. Nr. / Abl.
 1122 / 2009, S. 1212
 1122 / 2009, S. 1212
 1238 / 2012 S. 1298
-
-115
-
-621.11
 
 Ausserrhodische Gesetzessammlung
 
@@ -7917,8 +7935,7 @@ Art. 64 Abs. 4
 
 eingefügt
 
-116
-
+621.11
 Lf. Nr. / Abl.
 1238 / 2012 S. 1298
 915 / 2005, S. 162
@@ -7974,6 +7991,10 @@ Lf. Nr. / Abl.
 991 / 2007, S. 451, 829,
 855
 915 / 2005, S. 162
+
+117
+
+621.11
 
 Ausserrhodische Gesetzessammlung
 
@@ -8197,7 +8218,8 @@ geändert
 geändert
 geändert
 
-621.11
+118
+
 Lf. Nr. / Abl.
 1122 / 2009, S. 1212
 991 / 2007, S. 451, 829,
@@ -8253,10 +8275,6 @@ Lf. Nr. / Abl.
 1266 / 2014, S. 688
 991 / 2007, S. 451, 829,
 855
-
-117
-
-621.11
 
 Ausserrhodische Gesetzessammlung
 
@@ -8421,6 +8439,7 @@ Art. 208 Abs. 3
 Art. 210 Abs. 1
 Art. 217
 Art. 220
+Art. 221 Abs. 2
 Art. 224
 
 14.09.2009
@@ -8436,6 +8455,7 @@ Art. 224
 14.09.2009
 14.09.2009
 20.06.2005
+20.03.2017
 21.10.2007
 
 01.01.2010
@@ -8451,6 +8471,7 @@ Art. 224
 01.01.2010
 01.01.2010
 01.09.2005
+01.01.2018
 01.01.2008
 
 Titel geändert
@@ -8466,26 +8487,22 @@ aufgehoben
 geändert
 totalrevidiert
 totalrevidiert
+geändert
 totalrevidiert
 
 Art. 224
-Art. 243 Abs. 3
-Art. 243 Abs. 4
+Art. 239 Abs. 2
 
 14.09.2009
-14.09.2009
-14.09.2009
+20.03.2017
 
 01.01.2010
-01.01.2010
-01.01.2010
+01.01.2018
 
 Titel geändert
 geändert
-eingefügt
 
-118
-
+621.11
 Lf. Nr. / Abl.
 1122 / 2009, S. 1212
 991 / 2007, S. 451, 829,
@@ -8536,15 +8553,21 @@ Lf. Nr. / Abl.
 1122 / 2009, S. 1212
 1122 / 2009, S. 1212
 915 / 2005, S. 162
+1334 / 2017, S. 325
 991 / 2007, S. 451, 829,
 855
 1122 / 2009, S. 1212
-1122 / 2009, S. 1212
-1122 / 2009, S. 1212
+1334 / 2017, S. 325
+
+119
+
+621.11
 
 Ausserrhodische Gesetzessammlung
 
 Element
+Art. 243 Abs. 3
+Art. 243 Abs. 4
 Art. 245 Abs. 4
 Art. 246 Abs. 1
 Art. 246 Abs. 4
@@ -8554,15 +8577,21 @@ Beschluss
 14.09.2009
 14.09.2009
 14.09.2009
+14.09.2009
+14.09.2009
 21.10.2007
 
 Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.01.2010
+01.01.2010
 01.01.2008
 
 Änderung
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -8644,11 +8673,14 @@ Art. 286
 eingefügt
 Titel geändert
 
-621.11
+120
+
 Lf. Nr. / Abl.
 1122 / 2009, S. 1212
 1122 / 2009, S. 1212
 1122 / 2009, S. 1212
+1122 / 2009, S. 1212
+1122 / 2009, S. 1212
 991 / 2007, S. 451, 829,
 855
 1122 / 2009, S. 1212
@@ -8669,5 +8701,3 @@ Lf. Nr. / Abl.
 855
 1122 / 2009, S. 1212
 1122 / 2009, S. 1212
-
-119
