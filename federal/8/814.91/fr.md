@@ -5,1070 +5,497 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Loi fédérale du 21 mars 2003 sur l'application du génie génétique au domaine non humain (Loi sur le génie génétique, LGG)"
 short: "LGG"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20170101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-705-20180101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur l’application du génie génétique
-au domaine non humain
-
 814.91
+
+Loi fédérale<br>sur l’application du génie génétique au domaine non humain
 
 (Loi sur le génie génétique, LGG)
-du 21 mars 2003 (Etat le 1er janvier 2017)
+
+du 21 mars 2003 (Etat le 1<sup>er</sup> janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 74, al. 1, 118, al. 2, let. a, et 120, al. 2, de la Constitution1,
-vu la Convention du 5 juin 1992 sur la diversité biologique2,
-vu le Protocole de Cartagena du 29 janvier 2000 sur la prévention des risques
-biotechnologiques relatif à la convention sur la diversité biologique3,
-vu le message du 1er mars 2000 du Conseil fédéral4,
-vu le rapport du 30 avril 2001 de la Commission de la science, de l’éducation et
-de la culture du Conseil des Etats5,6
+
+vu les art. 74, al. 1, 104, al. 2 et 3, let. b, 118, al. 2, let. a, et 120, al. 2, de la Constitution[^1],[^2]<br>vu la Convention du 5 juin 1992 sur la diversité biologique[^3],<br>vu le Protocole de Cartagena du 29 janvier 2000 sur la prévention des risques biotechnologiques relatif à la convention sur la diversité biologique[^4],<br>vu le message du 1<sup>er</sup> mars 2000 du Conseil fédéral[^5],<br>vu le rapport du 30 avril 2001 de la Commission de la science, de l’éducation et de la culture du Conseil des Etats[^6],[^7]
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 But
 
-Art. 1
+<sup>1</sup>
 
-But
+La présente loi a pour but:
 
-1 La présente loi a pour but:
+- a. de protéger l’être humain, les animaux et l’environnement contre les abus en matière de génie génétique;
+- b. de veiller à ce que les applications du génie génétique servent l’être humain, les animaux et l’environnement.
 
-a.
+<sup>2</sup>
 
-de protéger l’être humain, les animaux et l’environnement contre les abus en
-matière de génie génétique;
+Elle vise plus particulièrement:
 
-b.
+- a. à protéger la santé et la sécurité de l’être humain, des animaux et de l’environnement;
+- b. à conserver à long terme la diversité biologique et la fertilité du sol;
+- c. à garantir l’intégrité des organismes vivants;
+- d. à permettre le libre choix des consommateurs;
+- e. à empêcher la fraude sur les produits;
+- f. à encourager l’information du public;
+- g. à tenir compte de l’importance de la recherche scientifique dans le domaine du génie génétique pour l’être humain, les animaux et l’environnement.
 
-de veiller à ce que les applications du génie génétique servent l’être humain,
-les animaux et l’environnement.
+###### Art. 2 Principe de précaution et principe de causalité
 
-2 Elle vise plus particulièrement:
+<sup>1</sup> Par mesure de précaution, les dangers et les atteintes liés aux organismes génétiquement modifiés sont limités le plus tôt possible.
 
-a.
+<sup>2</sup> Les mesures prises en application de la présente loi sont à la charge de celui qui en est la cause.
 
-à protéger la santé et la sécurité de l’être humain, des animaux et de
-l’environnement;
+###### Art. 3 Champ d’application
 
-b.
+<sup>1</sup> La présente loi s’applique à l’utilisation d’animaux, de végétaux et d’autres organismes génétiquement modifiés ainsi qu’à l’utilisation de leurs métabolites et de leurs déchets.
 
-à conserver à long terme la diversité biologique et la fertilité du sol;
+<sup>2</sup> Pour les produits issus d’organismes génétiquement modifiés, seules les règles concernant la désignation et l’information (art. 17 et 18) sont applicables.
 
-c.
+###### Art. 4 Réserve concernant d’autres lois
 
-à garantir l’intégrité des organismes vivants;
+Les prescriptions plus sévères prévues par d’autres lois fédérales et visant à protéger l’être humain, les animaux et l’environnement contre les dangers ou atteintes liés aux organismes génétiquement modifiés sont réservées.
 
-d.
+###### Art. 5 Définitions
 
-à permettre le libre choix des consommateurs;
+<sup>1</sup> Par organisme, on entend toute entité biologique, cellulaire ou non, capable de se reproduire ou de transférer du matériel génétique. Les mélanges, objets ou produits qui contiennent de telles entités sont assimilés aux organismes.
 
-e.
+<sup>2</sup> Par organisme génétiquement modifié, on entend tout organisme dont le matériel génétique a subi une modification qui ne se produit pas naturellement, ni par multiplication ni par recombinaison naturelle.
 
-à empêcher la fraude sur les produits;
+<sup>3</sup> Par atteinte, on entend tout effet nuisible ou incommodant exercé par les organismes génétiquement modifiés sur l’être humain, sur les animaux ou sur l’environnement.
 
-f.
+<sup>4</sup> Par utilisation, on entend toute opération impliquant des organismes, notamment leur production, leur dissémination expérimentale, leur mise en circulation, leur importation, leur exportation, leur détention, leur emploi, leur entreposage, leur transport et leur élimination.
 
-à encourager l’information du public;
+<sup>5</sup> Par mise en circulation, on entend toute remise d’organismes à un tiers sur le territoire national, en particulier la vente, l’échange, le don, la location, le prêt et l’envoi pour examen ainsi que l’importation; n’est pas considérée comme une mise en circulation la remise en vue de disséminations expérimentales et d’activités en milieu confiné.
 
-RO 2003 4803
-1
-RS 101
-2
-RS 0.451.43
-3
-RS 0.451.431
-4
-FF 2000 2283
-5
-BO de l’Ass. féd., Annexes, CE, Session d’été 2001, p. 22.
-6
-Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
-1er août 2010 (RO 2010 3233; FF 2009 4887).
+<sup>6</sup> Par installation, on entend tout bâtiment, toute voie de communication ou toute autre installation fixe, ainsi que toute modification de terrain. Les outils, machines, véhicules, bateaux et aéronefs sont assimilés aux installations.
 
-1
+# Chapitre 2 Utilisation des organismes génétiquement modifiés
 
-814.91
-g.
+## Section 1 Principes généraux
 
-Protection de l’équilibre écologique
+###### Art. 6 Protection de l’être humain, des animaux, de l’environnement et de la diversité biologique
 
-à tenir compte de l’importance de la recherche scientifique dans le domaine
-du génie génétique pour l’être humain, les animaux et l’environnement.
+<sup>1</sup>
 
-Art. 2
+Quiconque utilise des organismes génétiquement modifiés doit veiller à ce que ces organismes, leurs métabolites et leurs déchets:
 
-Principe de précaution et principe de causalité
+- a. ne puissent mettre en danger l’être humain, les animaux ou l’environnement;
+- b. ne portent pas atteinte à la diversité biologique ni à l’utilisation durable de ses éléments.
 
-1 Par mesure de précaution, les dangers et les atteintes liés aux organismes généti-
+<sup>2</sup>
 
-quement modifiés sont limités le plus tôt possible.
-2 Les mesures prises en application de la présente loi sont à la charge de celui qui en
+La dissémination expérimentale d’organismes génétiquement modifiés est autorisée à condition que:
 
-est la cause.
-Art. 3
+- a. les résultats recherchés ne puissent être obtenus par des essais réalisés en milieu confiné;
+- b. la dissémination apporte également une contribution à l’étude de la biosécurité des organismes génétiquement modifiés;
+- c. ces organismes ne contiennent pas de gènes introduits par génie génétique qui induisent une résistance aux antibiotiques utilisés en médecine humaine et vétérinaire;
+- d. d’après les connaissances scientifiques les plus récentes, la propagation de ces organismes et de leurs nouvelles propriétés dans l’environnement soit exclue et que les principes visés à l’al. 1 ne puissent être violés d’aucune autre manière.
 
-Champ d’application
+<sup>3</sup>
 
-1 La présente loi s’applique à l’utilisation d’animaux, de végétaux et d’autres orga-
+La mise en circulation d’organismes génétiquement modifiés destinés à être utilisés dans l’environnement n’est autorisée que si ces organismes ne contiennent pas de gènes introduits par génie génétique qui induisent une résistance aux antibiotiques utilisés en médecine humaine et vétérinaire et si des essais en milieu confiné et des disséminations expérimentales ont établi que ces organismes:
 
-nismes génétiquement modifiés ainsi qu’à l’utilisation de leurs métabolites et de
-leurs déchets.
-2 Pour les produits issus d’organismes génétiquement modifiés, seules les règles
+- a. ne portent pas atteinte à une population d’organismes protégés ou importants pour l’écosystème concerné;
+- b. ne provoquent pas la disparition non voulue d’une espèce d’organismes;
+- c. ne perturbent pas gravement ou à long terme l’équilibre des composantes de l’environnement;
+- d. ne portent pas atteinte, gravement ou à long terme, à des fonctions importantes de l’écosystème concerné, en particulier à la fertilité du sol;
+- e. ne se propagent pas ni ne propagent leurs propriétés de manière indésirable;
+- f. ne contreviennent pas d’une autre manière aux principes visés à l’al. 1.
 
-concernant la désignation et l’information (art. 17 et 18) sont applicables.
-Art. 4
+<sup>4</sup> Les dangers et les atteintes sont évalués tant isolément que collectivement et dans leurs effets cumulés; il est également tenu compte des relations avec d’autres dangers et atteintes non liés aux organismes génétiquement modifiés.
 
-Réserve concernant d’autres lois
+###### Art. 7 Protection d’une production exempte d’organismes génétiquement modifiés ainsi que du libre choix des consommateurs
 
-Les prescriptions plus sévères prévues par d’autres lois fédérales et visant à protéger
-l’être humain, les animaux et l’environnement contre les dangers ou atteintes liés
-aux organismes génétiquement modifiés sont réservées.
-Art. 5
+Quiconque utilise des organismes génétiquement modifiés doit veiller à ce que ces organismes, leurs métabolites et leurs déchets ne portent pas atteinte à une production exempte d’organismes génétiquement modifiés ni au libre choix des consommateurs.
 
-Définitions
+###### Art. 8 Respect de l’intégrité des organismes vivants
 
-1 Par organisme, on entend toute entité biologique, cellulaire ou non, capable de se
+<sup>1</sup> L’intégrité des organismes vivants doit être respectée dans toute modification du patrimoine génétique d’un animal ou d’un végétal. Elle n’est pas respectée, notamment lorsque cette modification porte gravement atteinte à des propriétés, des fonctions ou des mœurs caractéristiques d’une espèce sans que des intérêts dignes de protection prépondérants le justifient. Dans l’appréciation de cette atteinte, il est tenu compte de la différence entre les animaux et les végétaux.
 
-reproduire ou de transférer du matériel génétique. Les mélanges, objets ou produits
-qui contiennent de telles entités sont assimilés aux organismes.
-2 Par organisme génétiquement modifié, on entend tout organisme dont le matériel
-génétique a subi une modification qui ne se produit pas naturellement, ni par multiplication ni par recombinaison naturelle.
-3 Par atteinte, on entend tout effet nuisible ou incommodant exercé par les organis-
+<sup>2</sup>
 
-mes génétiquement modifiés sur l’être humain, sur les animaux ou sur l’environnement.
-4 Par utilisation, on entend toute opération impliquant des organismes, notamment
+Pour juger si l’intégrité des organismes vivants est respectée, on évalue dans chaque cas le degré de l’atteinte portée aux animaux et aux végétaux par rapport à l’importance des intérêts dignes de protection qui s’y opposent. Par intérêts dignes de protection, on entend notamment:
 
-leur production, leur dissémination expérimentale, leur mise en circulation, leur
-importation, leur exportation, leur détention, leur emploi, leur entreposage, leur
-transport et leur élimination.
-5 Par mise en circulation, on entend toute remise d’organismes à un tiers sur le terri-
+- a. la santé de l’être humain et des animaux;
+- b. la garantie d’une alimentation suffisante;
+- c. la réduction des atteintes à l’environnement;
+- d. la conservation et l’amélioration des conditions écologiques;
+- e. un bénéfice notable pour la société, sur le plan économique, social ou écologique;
+- f. l’accroissement des connaissances.
 
-toire national, en particulier la vente, l’échange, le don, la location, le prêt et l’envoi
-pour examen ainsi que l’importation; n’est pas considérée comme une mise en circulation la remise en vue de disséminations expérimentales et d’activités en milieu confiné.
+<sup>3</sup> Le Conseil fédéral définit les conditions dans lesquelles, à titre exceptionnel, il est possible de modifier le patrimoine génétique d’un animal ou d’un végétal sans pesée des intérêts.
 
-2
+###### Art. 9 Modification du patrimoine génétique des vertébrés
 
-L sur le génie génétique
+La production et la mise en circulation de vertébrés génétiquement modifiés n’est autorisée qu’à des fins scientifiques, thérapeutiques ou de diagnostic médical ou vétérinaire.
 
-814.91
+###### Art. 10 Activités en milieu confiné
 
-6 Par installation, on entend tout bâtiment, toute voie de communication ou toute
+<sup>1</sup> Quiconque utilise des organismes génétiquement modifiés qu’il n’a le droit ni de disséminer dans l’environnement à titre expérimental (art. 11), ni de mettre en circulation (art. 12), est tenu de prendre toutes les mesures de confinement nécessaires, notamment en raison du danger que les organismes concernés présentent pour l’être humain, les animaux et l’environnement.
 
-autre installation fixe, ainsi que toute modification de terrain. Les outils, machines,
-véhicules, bateaux et aéronefs sont assimilés aux installations.
+<sup>2</sup> Le Conseil fédéral soumet à notification ou à autorisation les activités en milieu confiné.
 
-Chapitre 2
-Section 1
+###### Art. 11 Disséminations expérimentales
 
-Utilisation des organismes génétiquement modifiés
-Principes généraux
+<sup>1</sup> Toute dissémination expérimentale d’organismes génétiquement modifiés dont la mise en circulation (art. 12) est interdite est soumise à l’autorisation de la Confédération.
 
-Art. 6
+<sup>2</sup>
 
-Protection de l’être humain, des animaux, de l’environnement et
-de la diversité biologique
+Le Conseil fédéral fixe les conditions et la procédure. Il arrête notamment les modalités relatives à:
 
-1 Quiconque utilise des organismes génétiquement modifiés doit veiller à ce que ces
+- a. l’audition d’experts;
+- b. la couverture financière des mesures nécessaires pour identifier ou prévenir les dangers et les atteintes éventuels ou pour y remédier;
+- c. l’information du public.
 
-organismes, leurs métabolites et leurs déchets:
-a.
+###### Art. 12 Mise en circulation
 
-ne puissent mettre en danger l’être humain, les animaux ou l’environnement;
+<sup>1</sup> Toute mise en circulation d’organismes génétiquement modifiés est soumise à l’autorisation de la Confédération.
 
-b.
+<sup>2</sup> Le Conseil fédéral fixe les conditions et la procédure ainsi que les modalités relatives à l’information du public.
 
-ne portent pas atteinte à la diversité biologique ni à l’utilisation durable de
-ses éléments.
+###### Art. 12a[^8] Procédure d’opposition
 
-2 La dissémination expérimentale d’organismes génétiquement modifiés est auto-
+<sup>1</sup> Les demandes d’autorisation portant sur la dissémination expérimentale d’organismes génétiquement modifiés et sur la mise en circulation d’organismes génétiquement modifiés destinés à être utilisés dans l’environnement sont publiées dans la Feuille fédérale par l’autorité qui délivre l’autorisation et sont mises à l’enquête publique pendant 30 jours.
 
-risée à condition que:
-a.
+<sup>2</sup> Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^9] peut faire opposition auprès de l’autorité qui délivre l’autorisation pendant le délai de mise à l’enquête. Toute personne qui n’a pas fait opposition est exclue de la suite de la procédure.
 
-les résultats recherchés ne puissent être obtenus par des essais réalisés en
-milieu confiné;
+###### Art. 13 Réexamen des autorisations
 
-b.
+<sup>1</sup> Toute autorisation délivrée fait régulièrement l’objet d’un réexamen destiné à vérifier si elle peut être maintenue.
 
-la dissémination apporte également une contribution à l’étude de la biosécurité des organismes génétiquement modifiés;
+<sup>2</sup> Le titulaire d’une autorisation est tenu d’informer aussitôt l’autorité ayant délivré l’autorisation de tout élément nouveau susceptible d’entraîner une réévaluation des dangers ou des atteintes liés au projet.
 
-c.
+###### Art. 14 Dérogations au régime de la notification et de l’autorisation; autocontrôle
 
-ces organismes ne contiennent pas de gènes introduits par génie génétique
-qui induisent une résistance aux antibiotiques utilisés en médecine humaine
-et vétérinaire;
+<sup>1</sup> Le Conseil fédéral peut prévoir une notification ou une autorisation simplifiée ou une dérogation au régime de la notification ou de l’autorisation pour certains organismes génétiquement modifiés si, compte tenu de l’expérience acquise ou des connaissances scientifiques les plus récentes, il est avéré que toute violation des principes visés aux art. 6 à 9 est exclue.
 
-d.
+<sup>2</sup> Dans la mesure où une activité en milieu confiné ou la mise en circulation de certains organismes génétiquement modifiés ne sont pas soumises au régime de l’autorisation, la personne ou l’entreprise responsables s’assurent par elles-mêmes que les principes visés aux art. 6 à 9 sont respectés. Le Conseil fédéral règle les modalités et l’étendue de cet autocontrôle, ainsi que sa vérification.
 
-d’après les connaissances scientifiques les plus récentes, la propagation de
-ces organismes et de leurs nouvelles propriétés dans l’environnement soit
-exclue et que les principes visés à l’al. 1 ne puissent être violés d’aucune
-autre manière.
+## Section 2 Dispositions spécifiques
 
-3 La mise en circulation d’organismes génétiquement modifiés destinés à être utili-
+###### Art. 15 Information de l’acquéreur
 
-sés dans l’environnement n’est autorisée que si ces organismes ne contiennent pas
-de gènes introduits par génie génétique qui induisent une résistance aux antibiotiques utilisés en médecine humaine et vétérinaire et si des essais en milieu confiné et
-des disséminations expérimentales ont établi que ces organismes:
-a.
+<sup>1</sup>
 
-ne portent pas atteinte à une population d’organismes protégés ou importants
-pour l’écosystème concerné;
+Quiconque met en circulation des organismes génétiquement modifiés est tenu:
 
-b.
+- a. d’informer l’acquéreur de celles de leurs propriétés qui sont déterminantes pour l’application des principes visés aux art. 6 à 9;
+- b. de communiquer à l’acquéreur toutes instructions propres à garantir que, si ces organismes sont utilisés conformément à leur destination, les principes visés aux art. 6 à 9 ne seront pas violés.
 
-ne provoquent pas la disparition non voulue d’une espèce d’organismes;
+<sup>2</sup> L’acquéreur est tenu d’observer les instructions du fabricant et de l’importateur.
 
-c.
+<sup>3</sup> La remise à une exploitation agricole ou forestière[^10] d’organismes génétiquement modifiés devant être désignés comme tels est soumise à l’autorisation écrite du propriétaire de l’exploitation.
 
-ne perturbent pas gravement ou à long terme l’équilibre des composantes de
-l’environnement;
+###### Art. 16 Séparation des flux des produits
 
-d.
+<sup>1</sup> Quiconque utilise des organismes génétiquement modifiés doit prendre les précautions qui conviennent afin d’éviter tout mélange indésirable avec des organismes n’ayant subi aucune modification génétique.
 
-ne portent pas atteinte, gravement ou à long terme, à des fonctions importantes de l’écosystème concerné, en particulier à la fertilité du sol;
+<sup>2</sup> Le Conseil fédéral édicte des dispositions sur la séparation des flux des produits et sur les mesures à prendre en vue de prévenir les risques de contamination. Il tient compte des recommandations supranationales et des relations commerciales avec l’étranger.
 
-3
+###### Art. 17 Désignation
 
-814.91
+<sup>1</sup> Quiconque met en circulation des organismes génétiquement modifiés est tenu de les désigner comme tels afin de garantir le libre choix des consommateurs au sens de l’art. 7 et d’empêcher la fraude sur les produits. La désignation doit comporter la mention «génétiquement modifié». Le Conseil fédéral règle les modalités.
 
-Protection de l’équilibre écologique
+<sup>2</sup> Le Conseil fédéral fixe des seuils applicables aux mélanges, aux objets et aux produits contenant, indépendamment de la volonté du fabricant ou de l’importateur, des traces d’organismes génétiquement modifiés, et en dessous desquels la désignation n’est pas nécessaire.
 
-e.
+<sup>3</sup> Pour que la présence de traces d’organismes génétiquement modifiés puisse être réputée involontaire, la personne soumise à l’obligation de désigner doit prouver qu’elle a procédé soigneusement au contrôle et au recensement des flux des produits.
 
-ne se propagent pas ni ne propagent leurs propriétés de manière indésirable;
+<sup>4</sup> Le Conseil fédéral réglemente la désignation des produits, notamment celle des denrées alimentaires et des additifs issus d’organismes génétiquement modifiés.
 
-f.
+<sup>5</sup> Il arrête les modalités selon lesquelles les organismes non génétiquement modifiés peuvent être désignés comme tels lorsqu’ils sont mis en circulation. Il édicte aussi des prescriptions sur la protection contre l’utilisation abusive de cette désignation.
 
-ne contreviennent pas d’une autre manière aux principes visés à l’al. 1.
+<sup>6</sup> Lorsqu’il édicte les dispositions prévues dans le présent article, le Conseil fédéral tient compte des recommandations supranationales et des relations commerciales avec l’étranger.
 
-4 Les dangers et les atteintes sont évalués tant isolément que collectivement et dans
+###### Art. 18 Accès du public aux dossiers et information
 
-leurs effets cumulés; il est également tenu compte des relations avec d’autres dangers et atteintes non liés aux organismes génétiquement modifiés.
-Art. 7
+<sup>1</sup> L’accès aux informations contenues dans les documents officiels relatifs à l’utilisation d’organismes génétiquement modifiés ou de produits qui en sont issus est régi par l’art. 10*g* de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement[^11].[^12]
 
-Protection d’une production exempte d’organismes génétiquement
-modifiés ainsi que du libre choix des consommateurs
+<sup>2</sup> Après avoir consulté les personnes concernées, les autorités peuvent publier les informations acquises lors de l’exécution de la présente loi (art. 24, al. 1) ainsi que les résultats de relevés et de contrôles, s’ils sont d’intérêt général. Elles peuvent communiquer ces informations à une autorité étrangère ou à une organisation internationale dans la mesure où une loi fédérale ou un accord international le prévoit. Le secret de fabrication et le secret d’affaires sont protégés.
 
-Quiconque utilise des organismes génétiquement modifiés doit veiller à ce que ces
-organismes, leurs métabolites et leurs déchets ne portent pas atteinte à une production exempte d’organismes génétiquement modifiés ni au libre choix des consommateurs.
-Art. 8
+###### Art. 19 Autres prescriptions du Conseil fédéral
 
-Respect de l’intégrité des organismes vivants
+<sup>1</sup> Le Conseil fédéral édicte des prescriptions supplémentaires sur l’utilisation des organismes génétiquement modifiés, de leurs métabolites et de leurs déchets si, en raison de leurs propriétés, des modalités de leur utilisation ou des quantités utilisées, les principes visés aux art. 6 à 9 risquent d’être violés.
 
-1 L’intégrité des organismes vivants doit être respectée dans toute modification du
+<sup>2</sup>
 
-patrimoine génétique d’un animal ou d’un végétal. Elle n’est pas respectée, notamment lorsque cette modification porte gravement atteinte à des propriétés, des fonctions ou des mœurs caractéristiques d’une espèce sans que des intérêts dignes de
-protection prépondérants le justifient. Dans l’appréciation de cette atteinte, il est tenu
-compte de la différence entre les animaux et les végétaux.
-2 Pour juger si l’intégrité des organismes vivants est respectée, on évalue dans cha-
+Il peut notamment:
 
-que cas le degré de l’atteinte portée aux animaux et aux végétaux par rapport à
-l’importance des intérêts dignes de protection qui s’y opposent. Par intérêts dignes
-de protection, on entend notamment:
-a.
+- a. réglementer leur transport ainsi que leur importation, leur exportation et leur transit;
+- b. soumettre l’utilisation de certains organismes génétiquement modifiés à une autorisation spéciale, la restreindre ou l’interdire;
+- c. prescrire des mesures visant à lutter contre certains organismes génétiquement modifiés ou à prévenir leur apparition;
+- d. prescrire des mesures visant à empêcher toute atteinte à la diversité biologique et à l’utilisation durable de ses éléments;
+- e. lier l’utilisation de certains organismes génétiquement modifiés à des études à long terme;
+- f. prévoir des auditions publiques dans le cadre des procédures d’autorisation.
 
-la santé de l’être humain et des animaux;
+# Chapitre 3 Exécution
 
-b.
+###### Art. 20 Compétences en matière d’exécution
 
-la garantie d’une alimentation suffisante;
+<sup>1</sup> La Confédération exécute la présente loi. Le Conseil fédéral édicte les dispositions d’exécution.
 
-c.
+<sup>2</sup> Le Conseil fédéral peut déléguer certaines tâches d’exécution découlant de la présente loi aux cantons, dans la mesure où elles ne leur sont pas déjà attribuées en vertu d’autres lois fédérales régissant notamment l’utilisation des objets et produits.
 
-la réduction des atteintes à l’environnement;
+<sup>3</sup> Le Conseil fédéral peut également confier certaines tâches d’exécution à des organisations ou à des personnes morales de droit public ou privé.
 
-d.
+<sup>4</sup> Les frais résultant des mesures prises par les autorités pour prévenir un danger ou une atteinte imminents, pour en déterminer l’existence ou pour y remédier sont mis à la charge de la personne qui en est la cause.
 
-la conservation et l’amélioration des conditions écologiques;
+###### Art. 21 Coordination de l’exécution
 
-e.
+<sup>1</sup> L’autorité fédérale qui exécute des prescriptions relatives aux organismes génétiquement modifiés en vertu d’une autre loi fédérale ou d’une convention internationale est également chargée d’assurer dans ce cadre l’exécution de la présente loi. Les autorités fédérales prennent leurs décisions avec l’accord des autres services fédéraux concernés et, quand le droit fédéral le prévoit, après avoir consulté les cantons concernés.
 
-un bénéfice notable pour la société, sur le plan économique, social ou écologique;
+<sup>2</sup> Si l’utilisation d’organismes génétiquement modifiés est soumise non seulement à une procédure fédérale de notification ou d’autorisation, mais aussi à une procédure cantonale de planification et d’autorisation, le Conseil fédéral désigne un service qui assure la coordination de ces procédures.
 
-f.
+###### Art. 22 Commission fédérale d’experts pour la sécurité biologique
 
-l’accroissement des connaissances.
+<sup>1</sup> Le Conseil fédéral nomme une Commission fédérale d’experts pour la sécurité biologique, qui comprend des spécialistes issus des différents milieux intéressés. Les milieux liés à la protection et à l’utilisation y sont représentés de manière équitable.
 
-3 Le Conseil fédéral définit les conditions dans lesquelles, à titre exceptionnel, il est
+<sup>2</sup> La commission d’experts conseille le Conseil fédéral lorsqu’il élabore des prescriptions touchant la sécurité biologique; elle conseille également les autorités chargées de l’exécution. Elle est consultée pour toute demande d’autorisation. Elle peut émettre des recommandations concernant ces demandes; dans les cas importants et fondés, elle peut faire procéder au préalable à des expertises et à des enquêtes.
 
-possible de modifier le patrimoine génétique d’un animal ou d’un végétal sans pesée
-des intérêts.
-Art. 9
+<sup>3</sup> Elle collabore avec d’autres commissions fédérales et cantonales qui traitent de questions relevant de la biotechnologie.
 
-Modification du patrimoine génétique des vertébrés
+<sup>4</sup> Elle engage le débat public sur ces questions. Elle présente périodiquement un rapport au Conseil fédéral sur ses activités.
 
-La production et la mise en circulation de vertébrés génétiquement modifiés n’est
-autorisée qu’à des fins scientifiques, thérapeutiques ou de diagnostic médical ou
-vétérinaire.
+###### Art. 23 Commission fédérale d’éthique pour la biotechnologie dans le domaine non humain
 
-4
+<sup>1</sup> Le Conseil fédéral nomme une Commission fédérale d’éthique pour la biotechnologie dans le domaine non humain. Elle se compose de personnes n’appartenant pas à l’administration publique, spécialistes de l’éthique ou représentants d’autres disciplines possédant des connaissances scientifiques ou pratiques dans le domaine de l’éthique. Plusieurs courants doivent être représentés au sein de la commission.
 
-L sur le génie génétique
+<sup>2</sup> La commission suit et évalue sous l’angle de l’éthique l’évolution et les applications de la biotechnologie, et se prononce sur les aspects éthiques de leurs implications scientifiques et sociales.
 
-Art. 10
+<sup>3</sup>
 
-814.91
+Elle conseille:
 
-Activités en milieu confiné
+- a. le Conseil fédéral lorsqu’il élabore des prescriptions;
+- b. les autorités fédérales et cantonales chargées de l’exécution; elle se prononce notamment sur les demandes d’autorisation ou les projets de recherche à caractère fondamental ou exemplaire; à cet effet, elle peut consulter les dossiers, demander des renseignements et prendre l’avis d’autres spécialistes.
 
-1 Quiconque utilise des organismes génétiquement modifiés qu’il n’a le droit ni de
+<sup>4</sup> Elle collabore avec d’autres commissions fédérales et cantonales qui traitent de questions relevant de la biotechnologie.
 
-disséminer dans l’environnement à titre expérimental (art. 11), ni de mettre en circulation (art. 12), est tenu de prendre toutes les mesures de confinement nécessaires,
-notamment en raison du danger que les organismes concernés présentent pour l’être
-humain, les animaux et l’environnement.
-2 Le Conseil fédéral soumet à notification ou à autorisation les activités en milieu
-confiné.
+<sup>5</sup> Elle engage le débat public sur les questions d’éthique liées à la biotechnologie. Elle présente périodiquement un rapport au Conseil fédéral sur ses activités.
 
-Art. 11
+###### Art. 24 Obligation d’informer; confidentialité
 
-Disséminations expérimentales
+<sup>1</sup> Toute personne est tenue de fournir aux autorités les informations nécessaires à l’exécution de la présente loi et, s’il le faut, de procéder à des enquêtes ou de ne pas s’y opposer.
 
-1 Toute dissémination expérimentale d’organismes génétiquement modifiés dont la
+<sup>2</sup> Le Conseil fédéral peut ordonner que des relevés soient établis sur la nature, la quantité et l’évaluation des organismes génétiquement modifiés, que ces relevés soient conservés et qu’ils soient communiqués aux autorités qui en font la demande.
 
-mise en circulation (art. 12) est interdite est soumise à l’autorisation de la Confédération.
-2 Le Conseil fédéral fixe les conditions et la procédure. Il arrête notamment les
+<sup>3</sup> La Confédération procède à des enquêtes sur l’utilisation d’organismes génétiquement modifiés. Le Conseil fédéral décide quelles données concernant les organismes génétiquement modifiés et recueillies en vertu d’autres lois fédérales doivent être mises à la disposition de l’autorité fédérale qui mène l’enquête.
 
-modalités relatives à:
-a.
+<sup>4</sup> Toute donnée dont la divulgation risque de porter atteinte à un intérêt digne de protection, telle qu’une donnée concernant un secret d’affaires ou de fabrication, doit être traitée de manière confidentielle.
 
-l’audition d’experts;
+###### Art. 24a[^13] Monitoring environnemental
 
-b.
+<sup>1</sup> La Confédération veille à mettre en place et à utiliser un système de monitoring destiné à déceler les disséminations indésirables d’organismes génétiquement modifiés et à reconnaître suffisamment tôt les éventuels effets des organismes génétiquement modifiés et de leur matériel génétique transgénique sur l’environnement et la diversité biologique.
 
-la couverture financière des mesures nécessaires pour identifier ou prévenir
-les dangers et les atteintes éventuels ou pour y remédier;
+<sup>2</sup> Les cantons communiquent à la Confédération les informations et les données disponibles qui sont importantes pour le monitoring environnemental.
 
-c.
+###### Art. 25 Emoluments
 
-l’information du public.
+Le Conseil fédéral fixe le montant des émoluments perçus par les autorités fédérales pour l’exécution de la présente loi, et peut déterminer le cadre tarifaire des émoluments cantonaux. Il peut prévoir des dérogations.
 
-Art. 12
+###### Art. 26 Encouragement de la recherche, du débat public et de la formation
 
-Mise en circulation
+<sup>1</sup> La Confédération peut commander et soutenir des travaux de recherche et des évaluations des choix technologiques.
 
-1 Toute mise en circulation d’organismes génétiquement modifiés est soumise à
+<sup>2</sup> Elle s’attache à étendre les connaissances de la population et encourage le débat public sur le recours à la biotechnologie, ainsi que sur les chances et les risques qui y sont liés.
 
-l’autorisation de la Confédération.
-2 Le Conseil fédéral fixe les conditions et la procédure ainsi que les modalités relati-
+<sup>3</sup> Elle peut encourager la formation et la formation continue des personnes chargées d’assumer des tâches relevant de la présente loi.[^14]
 
-ves à l’information du public.
-Art. 12a7
+# Chapitre 4 Voies de droit
 
-Procédure d’opposition
+###### Art. 27[^15] Procédure de recours
 
-1 Les demandes d’autorisation portant sur la dissémination expérimentale d’orga-
+La procédure de recours est régie par les dispositions générales de la procédure fédérale.
 
-nismes génétiquement modifiés et sur la mise en circulation d’organismes génétiquement modifiés destinés à être utilisés dans l’environnement sont publiées dans la
-Feuille fédérale par l’autorité qui délivre l’autorisation et sont mises à l’enquête
-publique pendant 30 jours.
-2 Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur
+###### Art. 28 Droit de recours des organisations
 
-la procédure administrative8 peut faire opposition auprès de l’autorité qui délivre
-l’autorisation pendant le délai de mise à l’enquête. Toute personne qui n’a pas fait
-opposition est exclue de la suite de la procédure.
+<sup>1</sup> Pour autant qu’elles aient été fondées dix ans au moins avant l’introduction du recours, les organisations nationales de protection de l’environnement ont le droit de recourir contre les autorisations délivrées par les autorités pour la mise en circulation d’organismes génétiquement modifiés destinés à être utilisés dans l’environnement.
 
-7
-8
+<sup>2</sup> Le Conseil fédéral désigne les organisations habilitées à recourir.
 
-Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010
-(RO 2010 3233; FF 2009 4887).
-RS 172.021
+###### Art. 29 Droit de recours des autorités
 
-5
+<sup>1</sup> L’Office fédéral de l’environnement[^16] est habilité à user des moyens de recours prévus par le droit cantonal et le droit fédéral contre les décisions prises par les autorités cantonales en application de la présente loi et de ses actes d’exécution.
 
-814.91
+<sup>2</sup> Les cantons ont le même droit de recours lorsque des atteintes émanant d’un canton voisin affectent leur territoire.
 
-Protection de l’équilibre écologique
+# Chapitre 5 Responsabilité civile
 
-Art. 13
+###### Art. 30 Principes
 
-Réexamen des autorisations
+<sup>1</sup> Toute personne soumise au régime de la notification ou de l’autorisation qui utilise des organismes génétiquement modifiés en milieu confiné, qui dissémine de tels organismes dans l’environnement à titre expérimental ou qui les met sans autorisation en circulation, répond des dommages causés par cette utilisation et dus à la modification du matériel génétique de ces organismes.
 
-1 Toute autorisation délivrée fait régulièrement l’objet d’un réexamen destiné à véri-
+<sup>2</sup>
 
-fier si elle peut être maintenue.
-2 Le titulaire d’une autorisation est tenu d’informer aussitôt l’autorité ayant délivré
+Si la mise en circulation autorisée d’organismes génétiquement modifiés cause aux exploitants agricoles ou forestiers ou aux consommateurs des produits de ces exploitants un dommage dû à la modification du matériel génétique de ces organismes, le titulaire de l’autorisation est seul à répondre du dommage si ces organismes:
 
-l’autorisation de tout élément nouveau susceptible d’entraîner une réévaluation des
-dangers ou des atteintes liés au projet.
-Art. 14
+- a. sont contenus dans des moyens de production[^17] de l’agriculture ou de l’économie forestière[^18];
+- b. sont issus de ces moyens de production.
 
-Dérogations au régime de la notification et de l’autorisation;
-autocontrôle
+<sup>3</sup> Dans les cas visés à l’al. 2, l’action récursoire contre les personnes ayant utilisé ces organismes de manière inadéquate ou ayant contribué de toute autre manière à la réalisation ou à l’aggravation du dommage est réservée.
 
-1 Le Conseil fédéral peut prévoir une notification ou une autorisation simplifiée ou
+<sup>4</sup> Si le dommage est causé par la mise en circulation autorisée de tout autre organisme génétiquement modifié et qu’il est dû à la modification du matériel génétique de cet organisme, le titulaire de l’autorisation en répond, pour autant que l’organisme soit défectueux. Il répond également des défauts que l’état des connaissances scientifiques et de la technique n’a pas permis de détecter au moment de la mise en circulation de l’organisme concerné.
 
-une dérogation au régime de la notification ou de l’autorisation pour certains organismes génétiquement modifiés si, compte tenu de l’expérience acquise ou des
-connaissances scientifiques les plus récentes, il est avéré que toute violation des
-principes visés aux art. 6 à 9 est exclue.
-2 Dans la mesure où une activité en milieu confiné ou la mise en circulation de cer-
+<sup>5</sup>
 
-tains organismes génétiquement modifiés ne sont pas soumises au régime de
-l’autorisation, la personne ou l’entreprise responsables s’assurent par elles-mêmes
-que les principes visés aux art. 6 à 9 sont respectés. Le Conseil fédéral règle les
-modalités et l’étendue de cet autocontrôle, ainsi que sa vérification.
+Un organisme génétiquement modifié est considéré comme défectueux lorsqu’il n’offre pas la sécurité que l’on est en droit d’attendre compte tenu des circonstances; il y a lieu notamment de prendre en compte:
 
-Section 2
+- a. la manière dont il est présenté au public;
+- b. l’utilisation qu’on est raisonnablement en droit d’attendre;
+- c. la date de sa mise en circulation.
 
-Dispositions spécifiques
+<sup>6</sup> Un produit composé d’organismes génétiquement modifiés ne peut être considéré comme défectueux du seul fait qu’un produit meilleur a été mis en circulation ultérieurement.
 
-Art. 15
+<sup>7</sup>
 
-Information de l’acquéreur
+Le dommage causé doit être dû:
 
-1 Quiconque met en circulation des organismes génétiquement modifiés est tenu:
+- a. aux nouvelles propriétés des organismes;
+- b. à la reproduction ou à la modification des organismes, ou
+- c. au transfert du matériel génétique modifié de ces organismes.
 
-a.
+<sup>8</sup> Celui qui apporte la preuve que le dommage est dû à la force majeure ou à une faute grave du lésé ou d’un tiers est déchargé de sa responsabilité.
 
-d’informer l’acquéreur de celles de leurs propriétés qui sont déterminantes
-pour l’application des principes visés aux art. 6 à 9;
+<sup>9</sup> Les art. 42 à 47 et 49 à 53 du code des obligations[^19] sont applicables.
 
-b.
+<sup>10</sup> La Confédération, les cantons et les communes sont également responsables aux termes des al. 1 à 9.
 
-de communiquer à l’acquéreur toutes instructions propres à garantir que, si
-ces organismes sont utilisés conformément à leur destination, les principes
-visés aux art. 6 à 9 ne seront pas violés.
+###### Art. 31 Dommages causés à l’environnement
 
-2 L’acquéreur est tenu d’observer les instructions du fabricant et de l’importateur.
-3 La remise à une exploitation agricole ou forestière9 d’organismes génétiquement
-modifiés devant être désignés comme tels est soumise à l’autorisation écrite du propriétaire de l’exploitation.
+<sup>1</sup> Celui qui répond de l’utilisation d’organismes génétiquement modifiés doit également rembourser les frais des mesures nécessaires et adéquates prises pour remettre en état les composantes de l’environnement détruites ou détériorées, ou pour les remplacer par un équivalent.
 
-9
+<sup>2</sup> Lorsque les composantes de l’environnement détruites ou détériorées ne font pas l’objet d’un droit réel ou que l’ayant droit ne prend pas les mesures commandées par les circonstances, le droit à réparation revient à la collectivité publique compétente.
 
-6
+###### Art. 32 Prescription
 
-Nouvelle expression selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
-1er août 2010 (RO 2010 3233; FF 2009 4887). Il a été tenu compte de cette modification
-dans tout le présent texte.
+<sup>1</sup>
 
-L sur le génie génétique
+Les actions en réparation du dommage se prescrivent par trois ans à compter du jour où le lésé a eu connaissance du dommage et de l’identité de la personne légalement responsable, mais au plus par 30 ans à compter du jour où:
 
-Art. 16
+- a. l’événement dommageable s’est produit ou a cessé de se produire dans l’entreprise ou l’installation ou
+- b. les organismes génétiquement modifiés ont été mis en circulation.
 
-814.91
+<sup>2</sup> L’action récursoire se prescrit également selon l’al. 1. Le délai de trois ans court à partir du jour où la réparation a été complètement exécutée et où l’identité de la personne civilement coresponsable est connue.
 
-Séparation des flux des produits
+###### Art. 33 Allégement de la preuve
 
-1 Quiconque utilise des organismes génétiquement modifiés doit prendre les précau-
+<sup>1</sup> La preuve du rapport de causalité incombe à la personne qui demande réparation.
 
-tions qui conviennent afin d’éviter tout mélange indésirable avec des organismes
-n’ayant subi aucune modification génétique.
-2 Le Conseil fédéral édicte des dispositions sur la séparation des flux des produits et
+<sup>2</sup> Si cette preuve ne peut être établie avec certitude ou si on ne peut raisonnablement en exiger l’administration par la personne à qui elle incombe, le juge peut se contenter d’une vraisemblance convaincante. Le juge peut d’office faire constater les faits.
 
-sur les mesures à prendre en vue de prévenir les risques de contamination. Il tient
-compte des recommandations supranationales et des relations commerciales avec
-l’étranger.
-Art. 17
-
-Désignation
-
-1 Quiconque met en circulation des organismes génétiquement modifiés est tenu de
-
-les désigner comme tels afin de garantir le libre choix des consommateurs au sens de
-l’art. 7 et d’empêcher la fraude sur les produits. La désignation doit comporter la
-mention «génétiquement modifié». Le Conseil fédéral règle les modalités.
-2 Le Conseil fédéral fixe des seuils applicables aux mélanges, aux objets et aux pro-
-
-duits contenant, indépendamment de la volonté du fabricant ou de l’importateur, des
-traces d’organismes génétiquement modifiés, et en dessous desquels la désignation
-n’est pas nécessaire.
-3 Pour que la présence de traces d’organismes génétiquement modifiés puisse être
-
-réputée involontaire, la personne soumise à l’obligation de désigner doit prouver
-qu’elle a procédé soigneusement au contrôle et au recensement des flux des produits.
-4 Le Conseil fédéral réglemente la désignation des produits, notamment celle des
-
-denrées alimentaires et des additifs issus d’organismes génétiquement modifiés.
-5 Il arrête les modalités selon lesquelles les organismes non génétiquement modifiés
-
-peuvent être désignés comme tels lorsqu’ils sont mis en circulation. Il édicte aussi
-des prescriptions sur la protection contre l’utilisation abusive de cette désignation.
-6 Lorsqu’il édicte les dispositions prévues dans le présent article, le Conseil fédéral
-
-tient compte des recommandations supranationales et des relations commerciales
-avec l’étranger.
-Art. 18
-
-Accès du public aux dossiers et information
-
-1 L’accès aux informations contenues dans les documents officiels relatifs à l’utili-
-
-sation d’organismes génétiquement modifiés ou de produits qui en sont issus est régi
-par l’art. 10g de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement10.11
-2 Après avoir consulté les personnes concernées, les autorités peuvent publier les
-
-informations acquises lors de l’exécution de la présente loi (art. 24, al. 1) ainsi que
-les résultats de relevés et de contrôles, s’ils sont d’intérêt général. Elles peuvent
-communiquer ces informations à une autorité étrangère ou à une organisation inter10
-11
-
-RS 814.01
-Nouvelle teneur selon l’art. 2 ch. 3 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), en vigueur
-depuis le 1er juin 2014 (RO 2014 1021; FF 2012 4027).
-
-7
-
-814.91
-
-Protection de l’équilibre écologique
-
-nationale dans la mesure où une loi fédérale ou un accord international le prévoit. Le
-secret de fabrication et le secret d’affaires sont protégés.
-Art. 19
-
-Autres prescriptions du Conseil fédéral
-
-1 Le Conseil fédéral édicte des prescriptions supplémentaires sur l’utilisation des
-
-organismes génétiquement modifiés, de leurs métabolites et de leurs déchets si, en
-raison de leurs propriétés, des modalités de leur utilisation ou des quantités utilisées,
-les principes visés aux art. 6 à 9 risquent d’être violés.
-2 Il peut notamment:
-
-a.
-
-réglementer leur transport ainsi que leur importation, leur exportation et leur
-transit;
-
-b.
-
-soumettre l’utilisation de certains organismes génétiquement modifiés à une
-autorisation spéciale, la restreindre ou l’interdire;
-
-c.
-
-prescrire des mesures visant à lutter contre certains organismes génétiquement modifiés ou à prévenir leur apparition;
-
-d.
-
-prescrire des mesures visant à empêcher toute atteinte à la diversité biologique et à l’utilisation durable de ses éléments;
-
-e.
-
-lier l’utilisation de certains organismes génétiquement modifiés à des études
-à long terme;
-
-f.
-
-prévoir des auditions publiques dans le cadre des procédures d’autorisation.
-
-Chapitre 3
-
-Exécution
-
-Art. 20
-
-Compétences en matière d’exécution
-
-1 La Confédération exécute la présente loi. Le Conseil fédéral édicte les dispositions
-
-d’exécution.
-2 Le Conseil fédéral peut déléguer certaines tâches d’exécution découlant de la pré-
-
-sente loi aux cantons, dans la mesure où elles ne leur sont pas déjà attribuées en
-vertu d’autres lois fédérales régissant notamment l’utilisation des objets et produits.
-3 Le Conseil fédéral peut également confier certaines tâches d’exécution à des orga-
-
-nisations ou à des personnes morales de droit public ou privé.
-4 Les frais résultant des mesures prises par les autorités pour prévenir un danger ou
-
-une atteinte imminents, pour en déterminer l’existence ou pour y remédier sont mis à
-la charge de la personne qui en est la cause.
-Art. 21
-
-Coordination de l’exécution
-
-1 L’autorité fédérale qui exécute des prescriptions relatives aux organismes généti-
-
-quement modifiés en vertu d’une autre loi fédérale ou d’une convention internationale est également chargée d’assurer dans ce cadre l’exécution de la présente loi.
-Les autorités fédérales prennent leurs décisions avec l’accord des autres services
-8
-
-L sur le génie génétique
-
-814.91
-
-fédéraux concernés et, quand le droit fédéral le prévoit, après avoir consulté les cantons concernés.
-2 Si l’utilisation d’organismes génétiquement modifiés est soumise non seulement à
-
-une procédure fédérale de notification ou d’autorisation, mais aussi à une procédure
-cantonale de planification et d’autorisation, le Conseil fédéral désigne un service qui
-assure la coordination de ces procédures.
-Art. 22
-
-Commission fédérale d’experts pour la sécurité biologique
-
-1 Le Conseil fédéral nomme une Commission fédérale d’experts pour la sécurité
-
-biologique, qui comprend des spécialistes issus des différents milieux intéressés. Les
-milieux liés à la protection et à l’utilisation y sont représentés de manière équitable.
-2 La commission d’experts conseille le Conseil fédéral lorsqu’il élabore des pres-
-
-criptions touchant la sécurité biologique; elle conseille également les autorités chargées de l’exécution. Elle est consultée pour toute demande d’autorisation. Elle peut
-émettre des recommandations concernant ces demandes; dans les cas importants et
-fondés, elle peut faire procéder au préalable à des expertises et à des enquêtes.
-3 Elle collabore avec d’autres commissions fédérales et cantonales qui traitent de
-
-questions relevant de la biotechnologie.
-4 Elle engage le débat public sur ces questions. Elle présente périodiquement un rap-
-
-port au Conseil fédéral sur ses activités.
-Art. 23
-
-Commission fédérale d’éthique pour la biotechnologie dans le
-domaine non humain
-
-1 Le Conseil fédéral nomme une Commission fédérale d’éthique pour la biotechno-
-
-logie dans le domaine non humain. Elle se compose de personnes n’appartenant pas
-à l’administration publique, spécialistes de l’éthique ou représentants d’autres disciplines possédant des connaissances scientifiques ou pratiques dans le domaine de
-l’éthique. Plusieurs courants doivent être représentés au sein de la commission.
-2 La commission suit et évalue sous l’angle de l’éthique l’évolution et les applica-
-
-tions de la biotechnologie, et se prononce sur les aspects éthiques de leurs implications scientifiques et sociales.
-3 Elle conseille:
-
-a.
-
-le Conseil fédéral lorsqu’il élabore des prescriptions;
-
-b.
-
-les autorités fédérales et cantonales chargées de l’exécution; elle se prononce
-notamment sur les demandes d’autorisation ou les projets de recherche à
-caractère fondamental ou exemplaire; à cet effet, elle peut consulter les dossiers, demander des renseignements et prendre l’avis d’autres spécialistes.
-
-4 Elle collabore avec d’autres commissions fédérales et cantonales qui traitent de
-
-questions relevant de la biotechnologie.
-5 Elle engage le débat public sur les questions d’éthique liées à la biotechnologie.
-
-Elle présente périodiquement un rapport au Conseil fédéral sur ses activités.
-
-9
-
-814.91
-Art. 24
-
-Protection de l’équilibre écologique
-
-Obligation d’informer; confidentialité
-
-1 Toute personne est tenue de fournir aux autorités les informations nécessaires à
-
-l’exécution de la présente loi et, s’il le faut, de procéder à des enquêtes ou de ne pas
-s’y opposer.
-2 Le Conseil fédéral peut ordonner que des relevés soient établis sur la nature, la
-quantité et l’évaluation des organismes génétiquement modifiés, que ces relevés
-soient conservés et qu’ils soient communiqués aux autorités qui en font la demande.
-3 La Confédération procède à des enquêtes sur l’utilisation d’organismes génétique-
-
-ment modifiés. Le Conseil fédéral décide quelles données concernant les organismes
-génétiquement modifiés et recueillies en vertu d’autres lois fédérales doivent être
-mises à la disposition de l’autorité fédérale qui mène l’enquête.
-4 Toute donnée dont la divulgation risque de porter atteinte à un intérêt digne de
-
-protection, telle qu’une donnée concernant un secret d’affaires ou de fabrication,
-doit être traitée de manière confidentielle.
-Art. 25
-
-Emoluments
-
-Le Conseil fédéral fixe le montant des émoluments perçus par les autorités fédérales
-pour l’exécution de la présente loi, et peut déterminer le cadre tarifaire des émoluments cantonaux. Il peut prévoir des dérogations.
-Art. 26
-
-Encouragement de la recherche, du débat public et de la formation
-
-1 La Confédération peut commander et soutenir des travaux de recherche et des
-
-évaluations des choix technologiques.
-2 Elle s’attache à étendre les connaissances de la population et encourage le débat
-
-public sur le recours à la biotechnologie, ainsi que sur les chances et les risques qui y
-sont liés.
-3 Elle peut encourager la formation et la formation continue des personnes chargées
-
-d’assumer des tâches relevant de la présente loi.12
-
-Chapitre 4
-
-Voies de droit
-
-Art. 2713
-
-Procédure de recours
-
-La procédure de recours est régie par les dispositions générales de la procédure
-fédérale.
-
-12
-13
-
-10
-
-Nouvelle teneur selon le ch. 33 de l’annexe à la LF du 20 juin 2014 sur la formation
-continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
-Nouvelle teneur selon le ch. 93 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-
-L sur le génie génétique
-
-Art. 28
-
-814.91
-
-Droit de recours des organisations
-
-1 Pour autant qu’elles aient été fondées dix ans au moins avant l’introduction du
-
-recours, les organisations nationales de protection de l’environnement ont le droit de
-recourir contre les autorisations délivrées par les autorités pour la mise en circulation
-d’organismes génétiquement modifiés destinés à être utilisés dans l’environnement.
-2 Le Conseil fédéral désigne les organisations habilitées à recourir.
-
-Art. 29
-
-Droit de recours des autorités
-
-1 L’Office fédéral de l’environnement14 est habilité à user des moyens de recours
-
-prévus par le droit cantonal et le droit fédéral contre les décisions prises par les
-autorités cantonales en application de la présente loi et de ses actes d’exécution.
-2 Les cantons ont le même droit de recours lorsque des atteintes émanant d’un can-
-
-ton voisin affectent leur territoire.
-
-Chapitre 5
-
-Responsabilité civile
-
-Art. 30
-
-Principes
-
-1 Toute personne soumise au régime de la notification ou de l’autorisation qui utilise
-
-des organismes génétiquement modifiés en milieu confiné, qui dissémine de tels
-organismes dans l’environnement à titre expérimental ou qui les met sans autorisation en circulation, répond des dommages causés par cette utilisation et dus à la
-modification du matériel génétique de ces organismes.
-2 Si la mise en circulation autorisée d’organismes génétiquement modifiés cause aux
-
-exploitants agricoles ou forestiers ou aux consommateurs des produits de ces
-exploitants un dommage dû à la modification du matériel génétique de ces organismes, le titulaire de l’autorisation est seul à répondre du dommage si ces organismes:
-a.
-
-sont contenus dans des moyens de production15 de l’agriculture ou de
-l’économie forestière16;
-
-b.
-
-sont issus de ces moyens de production.
-
-3 Dans les cas visés à l’al. 2, l’action récursoire contre les personnes ayant utilisé ces
-
-organismes de manière inadéquate ou ayant contribué de toute autre manière à la
-réalisation ou à l’aggravation du dommage est réservée.
-
-14
-15
-
-16
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-Nouvelle expression selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
-1er août 2010 (RO 2010 3233; FF 2009 4887). Il a été tenu compte de cette modification
-dans tout le présent texte.
-Nouvelle expression selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
-1er août 2010 (RO 2010 3233; FF 2009 4887).
-
-11
-
-814.91
-
-Protection de l’équilibre écologique
-
-4 Si le dommage est causé par la mise en circulation autorisée de tout autre orga-
-
-nisme génétiquement modifié et qu’il est dû à la modification du matériel génétique
-de cet organisme, le titulaire de l’autorisation en répond, pour autant que
-l’organisme soit défectueux. Il répond également des défauts que l’état des connaissances scientifiques et de la technique n’a pas permis de détecter au moment de la
-mise en circulation de l’organisme concerné.
-5 Un organisme génétiquement modifié est considéré comme défectueux lorsqu’il
-
-n’offre pas la sécurité que l’on est en droit d’attendre compte tenu des circonstances;
-il y a lieu notamment de prendre en compte:
-a.
-
-la manière dont il est présenté au public;
-
-b.
-
-l’utilisation qu’on est raisonnablement en droit d’attendre;
-
-c.
-
-la date de sa mise en circulation.
-
-6 Un produit composé d’organismes génétiquement modifiés ne peut être considéré
-
-comme défectueux du seul fait qu’un produit meilleur a été mis en circulation ultérieurement.
-7 Le dommage causé doit être dû:
-
-a.
-
-aux nouvelles propriétés des organismes;
-
-b.
-
-à la reproduction ou à la modification des organismes, ou
-
-c.
-
-au transfert du matériel génétique modifié de ces organismes.
-
-8 Celui qui apporte la preuve que le dommage est dû à la force majeure ou à une
-
-faute grave du lésé ou d’un tiers est déchargé de sa responsabilité.
-9 Les art. 42 à 47 et 49 à 53 du code des obligations17 sont applicables.
-10 La Confédération, les cantons et les communes sont également responsables aux
-termes des al. 1 à 9.
-
-Art. 31
-
-Dommages causés à l’environnement
-
-1 Celui qui répond de l’utilisation d’organismes génétiquement modifiés doit égale-
-
-ment rembourser les frais des mesures nécessaires et adéquates prises pour remettre
-en état les composantes de l’environnement détruites ou détériorées, ou pour les
-remplacer par un équivalent.
-2 Lorsque les composantes de l’environnement détruites ou détériorées ne font pas
-
-l’objet d’un droit réel ou que l’ayant droit ne prend pas les mesures commandées par
-les circonstances, le droit à réparation revient à la collectivité publique compétente.
-Art. 32
-
-Prescription
-
-1 Les actions en réparation du dommage se prescrivent par trois ans à compter du
-
-jour où le lésé a eu connaissance du dommage et de l’identité de la personne légalement responsable, mais au plus par 30 ans à compter du jour où:
-
-17
-
-12
-
-RS 220
-
-L sur le génie génétique
-
-814.91
-
-a.
-
-l’événement dommageable s’est produit ou a cessé de se produire dans
-l’entreprise ou l’installation ou
-
-b.
-
-les organismes génétiquement modifiés ont été mis en circulation.
-
-2 L’action récursoire se prescrit également selon l’al. 1. Le délai de trois ans court à
-
-partir du jour où la réparation a été complètement exécutée et où l’identité de la personne civilement coresponsable est connue.
-Art. 33
-
-Allégement de la preuve
-
-1 La preuve du rapport de causalité incombe à la personne qui demande réparation.
-2 Si cette preuve ne peut être établie avec certitude ou si on ne peut raisonnablement
-
-en exiger l’administration par la personne à qui elle incombe, le juge peut se contenter d’une vraisemblance convaincante. Le juge peut d’office faire constater les faits.
-Art. 34
-
-Garantie
+###### Art. 34 Garantie
 
 Pour protéger les personnes lésées, le Conseil fédéral peut:
-a.
 
-prescrire que les personnes soumises au régime de la notification ou de
-l’autorisation fournissent des garanties, sous la forme d’une assurance ou
-d’une autre manière, pour couvrir leur responsabilité civile;
+- a. prescrire que les personnes soumises au régime de la notification ou de l’autorisation fournissent des garanties, sous la forme d’une assurance ou d’une autre manière, pour couvrir leur responsabilité civile;
+- b. fixer l’étendue et la durée de cette garantie ou déléguer cette tâche à l’autorité, qui statue cas par cas;
+- c. obliger le garant à notifier à l’autorité d’exécution l’existence, la suspension et la cessation de la garantie;
+- d. prévoir que la garantie ne sera suspendue ou ne cessera que 60 jours après la réception de la notification.
 
-b.
+# Chapitre 6 Dispositions pénales et mesures administratives[^20]
 
-fixer l’étendue et la durée de cette garantie ou déléguer cette tâche à
-l’autorité, qui statue cas par cas;
+###### Art. 35 Dispositions pénales[^21]
 
-c.
+<sup>1</sup>
 
-obliger le garant à notifier à l’autorité d’exécution l’existence, la suspension
-et la cessation de la garantie;
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire celui qui, intentionnellement:[^22]
 
-d.
+- a. utilise des organismes génétiquement modifiés d’une manière qui contrevient aux principes visés aux art. 6 à 9;
+- b. utilise des organismes génétiquement modifiés sans prendre toutes les mesures de confinement nécessaires ou exerce une activité en milieu confiné sans l’avoir notifiée ou sans être titulaire d’une autorisation (art. 10);
+- c. sans autorisation, dissémine à titre expérimental des organismes génétiquement modifiés dans l’environnement ou met de tels organismes en circulation (art. 11, al. 1, et 12, al. 1);
+- d. met en circulation des organismes génétiquement modifiés sans fournir à l’acquéreur les informations et instructions nécessaires (art. 15, al. 1);
+- e. utilise des organismes génétiquement modifiés d’une manière qui contrevient aux instructions (art. 15, al. 2);
+- f. contrevient à des dispositions sur la séparation des flux des produits et sur les mesures à prendre en vue de prévenir les risques de contamination (art. 16);
+- g. met en circulation des organismes génétiquement modifiés sans les désigner comme tels (art. 17, al. 1);
+- h. contrevient aux prescriptions sur la désignation des produits issus d’organismes génétiquement modifiés (art. 17, al. 4);
+- i. met en circulation des organismes génétiquement modifiés en les désignant comme non génétiquement modifiés (art. 17, al. 5);
+- j. contrevient à des prescriptions spécifiques concernant l’utilisation d’organismes génétiquement modifiés (art. 19).
 
-prévoir que la garantie ne sera suspendue ou ne cessera que 60 jours après la
-réception de la notification.
+<sup>2</sup> … [^23]
 
-Chapitre 6
+<sup>3</sup> Si l’auteur de l’infraction agit par négligence, la peine est une peine pécuniaire de 180 jours-amende au plus. [^24]
 
-Dispositions pénales
+###### Art. 35a[^25] Mesures administratives
 
-Art. 35
-1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
+Toute violation de la présente loi, de ses dispositions d’exécution ou des décisions qui en découlent peut donner lieu aux mesures administratives suivantes:
 
-niaire celui qui, intentionnellement:18
+- a. l’interdiction d’activités;
+- b. le retrait d’autorisations;
+- c. l’exécution par substitution aux frais du contrevenant;
+- d. le séquestre;
+- e. la confiscation et la destruction;
+- f. l’astreinte à payer une somme pouvant aller jusqu’à 10 000 francs ou jusqu’au montant de la recette brute des produits mis illégalement en circulation.
 
-18
+# Chapitre 7 Dispositions finales
 
-a.
-
-utilise des organismes génétiquement modifiés d’une manière qui contrevient aux principes visés aux art. 6 à 9;
-
-b.
-
-utilise des organismes génétiquement modifiés sans prendre toutes les mesures de confinement nécessaires ou exerce une activité en milieu confiné sans
-l’avoir notifiée ou sans être titulaire d’une autorisation (art. 10);
-
-c.
-
-sans autorisation, dissémine à titre expérimental des organismes génétiquement modifiés dans l’environnement ou met de tels organismes en circulation (art. 11, al. 1, et 12, al. 1);
-Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
-1er août 2010 (RO 2010 3233; FF 2009 4887).
-
-13
-
-814.91
-
-Protection de l’équilibre écologique
-
-d.
-
-met en circulation des organismes génétiquement modifiés sans fournir à
-l’acquéreur les informations et instructions nécessaires (art. 15, al. 1);
-
-e.
-
-utilise des organismes génétiquement modifiés d’une manière qui contrevient aux instructions (art. 15, al. 2);
-
-f.
-
-contrevient à des dispositions sur la séparation des flux des produits et sur
-les mesures à prendre en vue de prévenir les risques de contamination
-(art. 16);
-
-g.
-
-met en circulation des organismes génétiquement modifiés sans les désigner
-comme tels (art. 17, al. 1);
-
-h.
-
-contrevient aux prescriptions sur la désignation des produits issus
-d’organismes génétiquement modifiés (art. 17, al. 4);
-
-i.
-
-met en circulation des organismes génétiquement modifiés en les désignant
-comme non génétiquement modifiés (art. 17, al. 5);
-
-j.
-
-contrevient à des prescriptions spécifiques concernant l’utilisation
-d’organismes génétiquement modifiés (art. 19).
-
-2 … 19
-3 Si l’auteur de l’infraction agit par négligence, la peine est une peine pécuniaire de
-
-180 jours-amende au plus. 20
-
-Chapitre 7
-
-Dispositions finales
-
-Art. 36
-
-Modification du droit en vigueur
+###### Art. 36 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
-Art. 37
 
-Délai de transition pour l’utilisation de gènes de résistance
-aux antibiotiques
+###### Art. 37 Délai de transition pour l’utilisation de gènes de résistance aux antibiotiques
 
-L’utilisation, dans le cadre de disséminations expérimentales, de gènes qui induisent
-une résistance aux antibiotiques utilisés en médecine humaine ou vétérinaire est
-autorisée jusqu’au 31 décembre 2008.
-Art. 37a21
+L’utilisation, dans le cadre de disséminations expérimentales, de gènes qui induisent une résistance aux antibiotiques utilisés en médecine humaine ou vétérinaire est autorisée jusqu’au 31 décembre 2008.
 
-Délai de transition pour la mise en circulation d’organismes
-génétiquement modifiés
+###### Art. 37a[^26] Délai transitoire pour la mise en circulation d’organismes génétiquement modifiés
 
-Aucune autorisation ne peut être délivrée pour la période allant jusqu’au 31 décembre 2017 pour la mise en circulation, à des fins agricoles, horticoles ou fores19
-20
-21
+Aucune autorisation ne peut être délivrée pour la période allant jusqu’au 31 décembre 2021 pour la mise en circulation, à des fins agricoles, horticoles ou forestières, de plantes et de parties de plantes génétiquement modifiées, de semences et d’autre matériel végétal de multiplication génétiquement modifiés, ou d’animaux génétiquement modifiés.
 
-14
+###### Art. 38 Référendum et entrée en vigueur
 
-Abrogé par le ch. I de la LF du 19 mars 2010, avec effet au 1er août 2010 (RO 2010 3233;
-FF 2009 4887).
-Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
-1er août 2010 (RO 2010 3233; FF 2009 4887).
-Introduit par le ch. I de la LF du 19 mars 2010 (RO 2010 3233; FF 2009 4887). Nouvelle
-teneur selon le ch. 7 de l’annexe à la LF du 22 mars 2013, en vigueur depuis le
-1er nov. 2013 (RO 2013 3463; FF 2012 1857).
+<sup>1</sup> La présente loi est sujette au référendum.
 
-L sur le génie génétique
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-814.91
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2004[^27]
 
-tières, de plantes et de parties de plantes génétiquement modifiées, de semences et
-d’autre matériel végétal de multiplication génétiquement modifiés ou d’animaux
-génétiquement modifiés. D’ici à cette date, le Conseil fédéral édicte les dispositions
-d’exécution nécessaires.
-Art. 38
+Annexe ch. 4, art. 54 al. 2, 2<sup>e</sup> phrase: 1<sup>er</sup> août 2005[^28]
 
-Référendum et entrée en vigueur
+Annexe ch. 3, art. 7*a*, 7*c* et 29, ch. 1, let. a<sup>bis</sup> et a<sup>quater</sup>: 2 mai 2006[^29]
 
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er janvier 200422
-Annexe ch. 4, art. 54 al. 2, 2e phrase: 1er août 200523
-Annexe ch. 3, art. 7a, 7c et 29, ch. 1, let. abis et aquater: 2 mai 200624
 Les autres art.: ultérieurement
 
-22
-23
-24
-
-ACF du 19 nov. 2003
-RO 2005 2601 2293
-RO 2006 1425
-
-15
-
-814.91
-
-Protection de l’équilibre écologique
-
 Annexe
+
 (art. 36)
 
-Modification du droit en vigueur
-…25
+# Modification du droit en vigueur
 
-25
+…[^30]
 
-16
-
-Les mod. peuvent être consultées au RO 2003 4803.
+[^1]: RS 101
+[^2]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6667; FF 2016 6301).
+[^3]: RS 0.451.43
+[^4]: RS 0.451.431
+[^5]: FF 2000 2283
+[^6]: BO de l’Ass. féd., Annexes, CE, Session d’été 2001, p. 22.
+[^7]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
+[^8]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
+[^9]: RS 172.021
+[^10]: Nouvelle expression selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887). Il a été tenu compte de cette mod. dans tout le texte.
+[^11]: RS 814.01
+[^12]: Nouvelle teneur selon l’art. 2 ch. 3 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), en vigueur depuis le 1er juin 2014 (RO 2014 1021; FF 2012 4027).
+[^13]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6667; FF 2016 6301).
+[^14]: Nouvelle teneur selon le ch. 33 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
+[^15]: Nouvelle teneur selon le ch. 93 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^16]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^17]: Nouvelle expression selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887). Il a été tenu compte de cette mod. dans tout le texte.
+[^18]: Nouvelle expression selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
+[^19]: RS 220
+[^20]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6667; FF 2016 6301).
+[^21]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6667; FF 2016 6301).
+[^22]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
+[^23]: Abrogé par le ch. I de la LF du 19 mars 2010, avec effet au 1er août 2010 (RO 2010 3233; FF 2009 4887).
+[^24]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
+[^25]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6667; FF 2016 6301).
+[^26]: Introduit par le ch. I de la LF du 19 mars 2010 (RO 2010 3233; FF 2009 4887). Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6667; FF 2016 6301).
+[^27]: ACF du 19 nov. 2003
+[^28]: RO 2005 2601 2293
+[^29]: RO 2006 1425
+[^30]: Les mod. peuvent être consultées au RO 2003 4803.
