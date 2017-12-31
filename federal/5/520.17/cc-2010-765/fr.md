@@ -4,8 +4,8 @@ sr: "520.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/765"
 title: "Ordonnance du 20 octobre 2010 sur l'organisation des interventions en cas d'événement ABC et d'événement naturel (Ordonnance sur les interventions ABCN)"
 lang: "fr"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20150201-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,19 +16,19 @@ en cas d’événement ABC et d’événement naturel
 520.17
 
 (Ordonnance sur les interventions ABCN)
-du 20 octobre 2010 (Etat le 1er février 2015)
+du 20 octobre 2010 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
-vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection
-de la population et sur la protection civile1,
+vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection de la
+population et sur la protection civile1,
 vu l’art. 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et l’administration
 militaire2,
-vu les art. 19, al. 1 et 3, 20, al. 2, et 47, al. 1, de la loi du 22 mars 1991
-sur la radioprotection3,
+vu les art. 19, al. 1 et 3, 20, al. 2, et 47, al. 1, de la loi du 22 mars 1991 sur la
+radioprotection3,
 vu l’art. 38, al. 1, de la loi du 18 décembre 1970 sur les épidémies4,
 vu l’art. 53, al. 1, de la loi du 1er juillet 1966 sur les épizooties5,
-vu les art. 10, al. 2, et 29, al. 1, de la loi du 7 octobre 1983 sur la protection
-de l’environnement6,
+vu les art. 10, al. 2, et 29, al. 1, de la loi du 7 octobre 1983 sur la protection de
+l’environnement6,
 arrête:
 
 Section 1
@@ -54,9 +54,6 @@ Organisation
 1 Un état-major fédéral (EMF ABCN) est mis en place pour la collaboration lors
 
 d’événements ABCN et la coordination des interventions.
-2 L’EMF ABCN dispose d’un comité et d’un service d’état-major permanent (ser-
-
-vice d’état-major ABCN).
 RO 2010 5395
 1
 RS 520.1
@@ -65,7 +62,10 @@ RS 510.10
 3
 RS 814.50
 4
-RS 818.101
+[RO 1974 1071, 1985 1992, 1991 362 ch. II 405, 1997 1155 annexe ch. 5, 2000 1891
+ch. III 2, 2001 2790 anenxe ch. 6, 2003 4803 annexe ch. 7, 2004 4763 annexe ch. II 3,
+2005 2293, 2006 2197 4137, 2008 3437 ch. II 34, 2012 7281. RO 2015 1435 art. 85
+ch. 1]. Voir actuellement la LF du 28 sept. 2012 sur les épidémies (RS 818.101).
 5
 RS 916.40
 6
@@ -77,6 +77,9 @@ RS 814.01
 
 Protection de la population et protection civile
 
+2 L’EMF ABCN dispose d’un comité et d’un service d’état-major permanent (ser-
+
+vice d’état-major ABCN).
 Art. 3
 
 Collaboration
@@ -156,26 +159,26 @@ l.
 le directeur général des douanes (DGD);
 
 m. le directeur de l’Office fédéral de l’agriculture (OFAG);
-n.
-
 7
 
 8
 
 2
 
-le délégué à l’approvisionnement économique du pays (AEP);
-
 La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Cet Etat-major a été entretemps dissout.
 
 O sur les interventions ABCN
 
-o.
-
 520.17
+
+n.
+
+le délégué à l’approvisionnement économique du pays (AEP);
+
+o.
 
 le président de l’organe directeur de la Coordination des transports en cas
 d’événement (CTE);
@@ -233,12 +236,10 @@ b.
 il coordonne la planification préventive visant à maîtriser des événements
 ABCN;
 
-c.
-
-il coordonne les formations à la maîtrise d’événements ABCN et contrôle la
-disponibilité opérationnelle par des exercices réguliers.
-
+c.9 il contrôle la disponibilité opérationnelle par des exercices réguliers.
 2 En cas d’événement, il assume également les tâches suivantes:
+
+9
 
 a.
 
@@ -266,6 +267,14 @@ il coordonne l’assistance technique fournie aux cantons par les offices fédé
 f.
 
 il coordonne l’engagement des ressources supplémentaires requises.
+Nouvelle teneur selon le ch. 3 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection,
+en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
+
+3
+
+520.17
+
+Protection de la population et protection civile
 
 3 Pour accomplir ces tâches, l’EMF ABCN dispose notamment des moyens suivants:
 
@@ -273,11 +282,6 @@ a.
 
 des installations de conduite et d’alarme et des technologies d’information et
 de communication;
-3
-
-520.17
-
-Protection de la population et protection civile
 
 b.
 
@@ -354,7 +358,14 @@ lution, de la composition, de la convocation et du licenciement de l’EMF ABCN.
 4 Si, par manque de temps, le comité n’est pas en mesure de prendre une décision, le
 
 directeur de l’OFPP prend une décision provisoire.
+
+4
+
+O sur les interventions ABCN
+
 Art. 8
+
+520.17
 
 Service d’état-major ABCN de l’EMF ABCN
 
@@ -362,12 +373,6 @@ Service d’état-major ABCN de l’EMF ABCN
 
 (CENAL), rattachée à l’OFPP.
 2 Ses tâches sont les suivantes:
-
-4
-
-O sur les interventions ABCN
-
-520.17
 
 a.
 
@@ -430,7 +435,13 @@ fédérale. Celle-ci peut recourir à des spécialistes appartenant en particuli
 offices représentés dans l’EMF ABCN.
 3 L’information de la population est convenue et coordonnée avec les cantons.
 
-Section 2a9
+5
+
+520.17
+
+Protection de la population et protection civile
+
+Section 2a10
 Présentation électronique de la situation pour la protection
 de la population
 Art. 9a
@@ -438,18 +449,7 @@ Art. 9a
 Organe responsable
 
 L’OFPP exploite le système d’information « Présentation électronique de la situation pour la protection de la population » (PES Protection de la population).
-
-9
-
-Introduite par le ch. 3 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
-1er fév. 2015 (RO 2015 195).
-
-5
-
-520.17
 Art. 9b
-
-Protection de la population et protection civile
 
 Données saisies dans la PES Protection de la population
 
@@ -493,9 +493,20 @@ Conservation des données
 Les données personnelles de la PES Protection de la population sont conservées
 pendant dix ans au plus.
 
+10
+
+6
+
+Introduite par le ch. 3 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+1er fév. 2015 (RO 2015 195).
+
+O sur les interventions ABCN
+
+520.17
+
 Section 3
-Dispositions particulières applicables aux événements entraînant
-une augmentation de la radioactivité
+Dispositions particulières applicables aux événements entraînant une
+augmentation de la radioactivité
 Art. 10
 
 Intervention
@@ -510,13 +521,6 @@ Tâches
 
 radioactivité, de proposer au Conseil fédéral, par l’intermédiaire du département
 compétent, les mesures qui s’imposent.
-
-6
-
-O sur les interventions ABCN
-
-520.17
-
 2 Dans ce contexte, les tâches de l’OFPP sont les suivantes:
 
 a.
@@ -526,11 +530,9 @@ intervenir et ordonne des mesures immédiates pour protéger la population en
 cas de danger imminent. Pour cela, il s’appuie sur le concept des mesures à
 prendre en fonction des doses (CMD) figurant à l’annexe 1;
 
-b.
-
-il se procure les données et les informations lui permettant de faire le point
-de la situation radiologique et en assure l’évaluation;
-
+b.11 il se procure les données et les informations lui permettant de faire le point
+de la situation radiologique et en assure l’évaluation en vue d’ordonner des
+mesures de protection durant la phase aiguë;
 c.
 
 il alerte les autorités de la Confédération et des cantons et les laboratoires
@@ -553,6 +555,9 @@ Moyens
 
 En cas d’événement, l’EMF ABCN dispose notamment des services et des moyens
 suivants:
+
+11
+
 a.
 
 MétéoSuisse pour les calculs de diffusion, les données météorologiques
@@ -566,6 +571,15 @@ c.
 
 les éléments d’intervention du DDPS.
 
+Nouvelle teneur selon le ch. 3 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection,
+en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
+
+7
+
+520.17
+
+Protection de la population et protection civile
+
 Section 4
 Dispositions particulières applicables aux sinistres d’origine biologique
 Art. 13
@@ -574,7 +588,7 @@ Intervention
 
 En cas d’événement, l’EMF ABCN peut se charger de la coordination à la demande
 du Département fédéral de l'intérieur, du Département fédéral de l'économie, de la
-formation et de la recherche10 ou du Département fédéral de l'environnement, des
+formation et de la recherche12 ou du Département fédéral de l'environnement, des
 transports, de l'énergie et de la communication.
 Art. 14
 
@@ -584,18 +598,8 @@ Les offices fédéraux suivants gèrent un centre national d’assistance et d�
 et une ligne d’information d’urgence destinée à la population du pays:
 a.
 
-10
-
 l’OFSP, en cas d’événement impliquant des organismes pathogènes pour
 l’être humain;
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-
-7
-
-520.17
-
-Protection de la population et protection civile
 
 b.
 
@@ -635,7 +639,19 @@ Intervention
 
 En cas d’événement, l’EMF ABCN peut, en accord avec les cantons concernés, se
 charger de la coordination et, au besoin, également de la conduite.
+
+12
+
+8
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+
+O sur les interventions ABCN
+
 Art. 17
+
+520.17
 
 Tâches
 
@@ -663,9 +679,6 @@ Moyens
 
 Pour accomplir leurs tâches, les cantons disposent notamment des services et des
 moyens suivants:
-
-8
-
 a.
 
 l’OFPP, en cas d’événement impliquant des toxiques chimiques de combat
@@ -674,10 +687,6 @@ l’OFPP, en cas d’événement impliquant des toxiques chimiques de combat
 b.
 
 les éléments d’intervention du DDPS.
-
-O sur les interventions ABCN
-
-520.17
 
 Section 6
 Dispositions particulières applicables aux événements naturels
@@ -708,6 +717,12 @@ a.
 
 l’Etat-major spécialisé «Dangers naturels»;
 
+9
+
+520.17
+
+Protection de la population et protection civile
+
 b.
 
 les services spécialisés de la Confédération (OFEV, MétéoSuisse, WSL,
@@ -737,13 +752,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2011.
 
-9
+10
 
 520.17
 
-Protection de la population et protection civile
+O sur les interventions ABCN
 
-Annexe 1
+Annexe 113
 (art. 11, al. 2, let. a)
 
 Concept des mesures à prendre en fonction des doses
@@ -776,7 +791,7 @@ Parmi les principaux facteurs de décision, il faut relever notamment:
 
 4.
 
-10
+13
 
 Pour chacune des mesures de protection entrant principalement en ligne de
 compte, un seuil de dose est prévu. Si la dose prévisible est supérieure à la
@@ -784,16 +799,25 @@ dose seuil, la mesure de protection prévue doit être prise dans la mesure où
 cela est possible et raisonnable. On tiendra compte à cet égard des facteurs
 de décision visés au ch. 3.
 
+Mise à jour selon le ch. 3 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection, en
+vigueur depuis le 1er janv. 2018 (RO 2017 4261).
+
+11
+
 520.17
-
-O sur les interventions ABCN
-
 5.
+
+Protection de la population et protection civile
 
 Les doses seuils sont:
 Mesure de protection
 
 Dose*
+
+Dose seuil
+
+Temps
+d’intégration
 
 Séjour dans la maison pour les enfants,
 adolescents et femmes enceintes
@@ -827,23 +851,13 @@ Hthy, inh, iod
 
 2 jours
 
-*
-
-E
-Hthy, inh, iod
-
-Dose seuil
-
-Temps
-d’intégration
-
-dose effective due à l’irradiation externe et à l’inhalation à l’air
-libre
-dose à la thyroïde due à l’inhalation d’iode radioactif
+*E
+dose effective due à l’irradiation externe et à l’inhalation à l’air libre
+Hthy, inh, iod dose à la thyroïde due à l’inhalation d’iode radioactif
 Par dose, il faut entendre dans tous les cas la dose prévisible
-susceptible d’être atteinte dans les deux jours suivant l’événement
-par exposition ou incorporation sans la mesure de protection
-entrant en ligne de compte.
+susceptible d’être atteinte dans les deux jours suivant l’événement par
+exposition ou incorporation sans la mesure de protection entrant en
+ligne de compte.
 
 6.
 
@@ -859,33 +873,32 @@ ainsi que dans celles qui sont situées dans la direction du vent jusqu’à la
 frontière nationale et jusqu’à l’arc alpin. Les autres mesures relèvent de la
 législation sur les denrées alimentaires.
 
-8.
+12
 
-Au cours de la phase aiguë, l’OFPP est responsable du calcul, du bilan et de
-la vérification des doses reçues par la population. Dans tous les autres cas,
-cette responsabilité incombe à l’OFSP.
-
-11
+O sur les interventions ABCN
 
 520.17
-
-Protection de la population et protection civile
-
 Annexe 2
 (art. 22)
 
 Abrogation et modification du droit en vigueur
 I
 L’ordonnance du 17 octobre 2007 relative à l’organisation d’intervention en cas
-d’augmentation de la radioactivité11 est abrogée.
+d’augmentation de la radioactivité14 est abrogée.
 II
 Les ordonnances ci-après sont modifiées comme suit:
-...12
+...15
 
-11
-12
-
-12
+14
+15
 
 [RO 2007 4943, 2008 5747 annexe ch. 11].
 Les mod. peuvent être consultées au RO 2010 5395.
+
+13
+
+520.17
+
+14
+
+Protection de la population et protection civile

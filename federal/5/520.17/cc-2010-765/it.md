@@ -4,8 +4,8 @@ sr: "520.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/765"
 title: "Ordinanza del 20 ottobre 2010 sull'organizzazione di interventi in caso di eventi NBC e di catastrofi naturali (Ordinanza sugli interventi NBCN)"
 lang: "it"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20150201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20150201-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di eventi NBC e di catastrofi naturali
 520.17
 
 (Ordinanza sugli interventi NBCN)
-del 20 ottobre 2010 (Stato 1° febbraio 2015)
+del 20 ottobre 2010 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021 sulla
@@ -50,9 +50,6 @@ Organizzazione
 1 Per la collaborazione in caso di eventi NBCN e il coordinamento degli interventi è
 
 istituito uno stato maggiore federale (SMF NBCN).
-2 Lo SMF NBCN dispone di un comitato e di un organo di stato maggiore perma-
-
-nente (organo di stato maggiore NBCN).
 
 RU 2010 5395
 1
@@ -62,7 +59,10 @@ RS 510.10
 3
 RS 814.50
 4
-RS 818.101
+[RU 1974 1071, 1985 1992, 1991 362 n. II 405, 1997 1155 all. n. 5, 2000 1891 n. III 2,
+2001 2790 all. n. 6, 2003 4803 all. n. 7, 2004 4763 all. n. II 3, 2005 2293, 2006 2197
+4137, 2008 3437 n. II 34, 2012 7281. RU 2015 1435 art. 85 n. 1]. Vedi ora la LF del 28
+set. 2012 sulla lotta contro le malattie trasmissibili dell’essere umano (RS 818.101).
 5
 RS 916.40
 6
@@ -71,9 +71,13 @@ RS 814.01
 1
 
 520.17
-Art. 3
 
 Protezione della popolazione e protezione civile
+
+2 Lo SMF NBCN dispone di un comitato e di un organo di stato maggiore perma-
+
+nente (organo di stato maggiore NBCN).
+Art. 3
 
 Collaborazione
 
@@ -148,24 +152,24 @@ l.
 il direttore generale delle dogane (DGD);
 
 m. il direttore dell’Ufficio federale dell’agricoltura (UFAG);
-n.
-
 7
 
 8
 
 2
 
-il delegato all’approvvigionamento economico del Paese (AEP);
-
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
 con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
 Questo Stato maggiore è stato nel frattempo soppresso.
 
 O sugli interventi NBCN
 
 520.17
+
+n.
+
+il delegato all’approvvigionamento economico del Paese (AEP);
 
 o.
 
@@ -225,11 +229,7 @@ b.
 
 coordina la pianificazione preventiva per far fronte a eventi NBCN;
 
-c.
-
-coordina l’istruzione in vista della gestione di eventi NBCN e verifica la
-prontezza operativa mediante esercitazioni regolari.
-
+c.9 verifica la prontezza operativa mediante esercitazioni regolari.
 2 In caso di evento assume inoltre i compiti seguenti:
 
 a.
@@ -260,16 +260,22 @@ coordina l’impiego delle ulteriori risorse necessarie.
 3 Per l’adempimento di questi compiti lo SMF NBCN dispone segnatamente dei
 
 mezzi seguenti:
-a.
 
-installazioni di condotta e d’allarme nonché tecnologie dell’informazione e
-della comunicazione;
+9
+
+Nuovo testo giusta il n. 3 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in
+vigore dal 1° gen. 2018 (RU 2017 4261).
 
 3
 
 520.17
 
 Protezione della popolazione e protezione civile
+
+a.
+
+installazioni di condotta e d’allarme nonché tecnologie dell’informazione e
+della comunicazione;
 
 b.
 
@@ -348,21 +354,20 @@ SMF NBCN.
 
 primo momento decide il direttore dell’UFPP.
 Art. 8
+1 L’organo
 
 Organo di stato maggiore NBCN dello SMF NBCN
 
-1 L’organo
-
 di stato maggiore NBCN viene istituito dalla Centrale nazionale
 d’allarme (CENAL) dell’UFPP.
-
-2 Esso ha i compiti seguenti:
 
 4
 
 O sugli interventi NBCN
 
 520.17
+
+2 Esso ha i compiti seguenti:
 
 a.
 
@@ -429,16 +434,15 @@ seno allo SMF NBCN.
 
 toni.
 
-Sezione 2a:9
-Presentazione elettronica della situazione per la protezione
-della popolazione
+Sezione 2a:10
+Presentazione elettronica della situazione per la protezione della
+popolazione
 Art. 9a
 
 Organo responsabile
 
 L’UFPP gestisce il sistema d’informazione «presentazione elettronica della situazione per la protezione della popolazione» (PES per la protezione della popolazione).
-
-9
+10
 
 Introdotta dal n. 3 dell’all. all’O del 17 dic. 2014, in vigore dal 1° feb. 2015
 (RU 2015 195).
@@ -515,18 +519,15 @@ compito di proporre al Consiglio federale, per il tramite del dipartimento compe
 
 O sugli interventi NBCN
 
-520.17
-
 a.
+
+520.17
 
 adotta le misure necessarie fino al momento in cui diventa operativo lo
 SMF NBCN e in caso di pericolo imminente ordina i provvedimenti immediati volti a proteggere la popolazione. Al riguardo, si basa sulla strategia dei
 provvedimenti in funzione delle dosi (SPD) secondo l’allegato 1;
 
-b.
-
-procura i dati e le informazioni necessari per allestire un quadro della situazione radiologica e ne assicura la valutazione;
-
+b.11 procura i dati e le informazioni necessari per allestire un quadro della situazione radiologica e ne assicura la valutazione per ordinare misure di protezione nella fase acuta;
 c.
 
 allerta le autorità federali e cantonali nonché laboratori specializzati scelti;
@@ -566,7 +567,7 @@ Art. 13
 
 Impiego
 
-In caso di evento, su richiesta del Dipartimento federale dell'interno, del Dipartimento federale dell’economia, della formazione e della ricerca10 o del Dipartimento
+In caso di evento, su richiesta del Dipartimento federale dell'interno, del Dipartimento federale dell’economia, della formazione e della ricerca12 o del Dipartimento
 federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni, lo
 SMF NBCN può assumere il coordinamento.
 Art. 14
@@ -575,7 +576,8 @@ Compiti
 
 I seguenti uffici federali gestiscono un centro nazionale di assistenza e d’informazione e una hotline nazionale per la popolazione:
 
-10
+11
+12
 
 a.
 
@@ -585,24 +587,29 @@ b.
 
 l’USAV, in caso di evento con organismi patogeni per gli animali;
 
-c.
-
-l’UFAG, in caso di evento con organismi nocivi per i vegetali utilizzati
-nell’agricoltura;
-
+Nuovo testo giusta il n. 3 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in
+vigore dal 1° gen. 2018 (RU 2017 4261).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
 dal 1° gen. 2013.
 
 7
 
 520.17
-d.
-Art. 15
 
 Protezione della popolazione e protezione civile
 
+c.
+
+l’UFAG, in caso di evento con organismi nocivi per i vegetali utilizzati
+nell’agricoltura;
+
+d.
+
 l’UFAM, in caso di evento con altri organismi.
+
+Art. 15
+
 Mezzi
 
 Per svolgere i loro compiti, i Cantoni hanno in particolare a disposizione i servizi e i
@@ -651,6 +658,9 @@ Mezzi
 
 Per svolgere i loro compiti, i Cantoni hanno in particolare a disposizione i servizi e i
 mezzi seguenti:
+
+8
+
 a.
 
 l’UFPP, in caso di evento con impiego di aggressivi chimici (laboratorio di
@@ -660,6 +670,10 @@ b.
 
 gli elementi d’intervento del DDPS.
 
+O sugli interventi NBCN
+
+520.17
+
 Sezione 6: Disposizioni particolari per le catastrofi naturali
 Art. 19
 
@@ -667,13 +681,7 @@ Impiego
 
 In caso di evento lo SMF NBCN può, d’intesa con i Cantoni interessati, assumere il
 coordinamento e, eventualmente, la direzione.
-8
-
-O sugli interventi NBCN
-
 Art. 20
-
-520.17
 
 Compiti
 
@@ -725,7 +733,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2011.
 
 Protezione della popolazione e protezione civile
 
-Allegato 1
+Allegato 113
 (art. 11 cpv. 2a)
 
 Strategia dei provvedimenti in funzione delle dosi
@@ -754,11 +762,16 @@ Altri fattori decisionali importanti sono in particolare:
 
 4.
 
-10
-
 Per ognuna delle principali misure di protezione previste è stabilita una dose
 soglia. Se la dose prevedibile è superiore a tale soglia, occorre disporre, per
 quanto possibile e ragionevole, la corrispondente misura di protezione, tenendo conto dei fattori decisionali di cui al numero 3.
+
+13
+
+Aggiornato dal n. 3 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in vigore dal
+1° gen. 2018 (RU 2017 4261).
+
+10
 
 520.17
 
@@ -771,13 +784,15 @@ Misura di protezione
 
 Dose*
 
-Permanenza in casa per bambini,
-ragazzi e gestanti
-Permanenza protetta
-(in casa, in cantina o nel rifugio)
+Permanenza in casa per bambini, ragazzi e E
+gestanti
+Permanenza protetta (in casa, in cantina o E
+nel rifugio)
+E
 Evacuazione preventiva o permanenza
 protetta
 Assunzione di pastiglie allo iodio
+Htir, inal, I
 *
 
 Dose soglia
@@ -785,25 +800,17 @@ Dose soglia
 Tempo di
 integrazione
 
-E
-
 1 mSv
 
 2 giorni
-
-E
 
 10 mSv
 
 2 giorni
 
-E
-
 100 mSv
 
 2 giorni
-
-Htir, inal, I
 
 50 mSv
 
@@ -831,11 +838,6 @@ cui sono state adottate misure secondo il numero 5 come pure per le zone
 che si trovano nella direzione del vento fino al confine di Stato o fino alla
 cresta alpina. Le altre misure si basano sulla legislazione in materia di derrate alimentari.
 
-8.
-
-Nella fase acuta l’UFPP è responsabile del calcolo, del bilancio e della
-verifica delle dosi assorbite dalla popolazione. Per tutti gli altri casi la responsabilità incombe all’UFSP.
-
 11
 
 520.17
@@ -847,14 +849,14 @@ Allegato 2
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 17 ottobre 200711 concernente l’organizzazione d’intervento in caso
+L’ordinanza del 17 ottobre 200714 concernente l’organizzazione d’intervento in caso
 di aumento della radioattività è abrogata.
 II
 Le ordinanze qui appresso sono modificate come segue:
-…12
+…15
 
-11
-12
+14
+15
 
 12
 
