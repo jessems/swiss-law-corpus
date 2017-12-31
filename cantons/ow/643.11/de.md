@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "643.11"
 title: "Verordnung zum Allgemeinen Gebührengesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/643.11/versions/1114/show_as_json"
+version: "2018-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/643.11/versions/1728/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13530"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung<br>zum Allgemeinen Gebührengesetz
 
-vom 21.04.2005 (Stand 01.01.2017)
+(VAGG)
+
+vom 21.04.2005 (Stand 01.01.2018)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -54,7 +56,7 @@ beschliesst:
 
 <sup>1</sup> Für die Staatskanzlei gelten folgende Gebührenansätze (Beträge in Fr.):
 
-- 1. Ausfertigung einer Bürgerrechtsurkunde
+- 1. \* …
 - 2. Beglaubigung für das Ausland oder Ausstellung einer Apostille
 - 3. Rechtskraftbescheinigung
 
@@ -106,7 +108,8 @@ Ursprüngliche Fundstelle: OGS 2005, 30
 geändert durch:
 
 - das Gesetz über die Justizreform vom 21. Mai 2010, inKraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 19., OGS 2010, 41),
-- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44),
+- Nachtrag zum Bürgerrechtsgesetz vom 31. Mai 2017 (OGS 2017, 32), Botschaft und Vorlage des Regierungsrats vom 10. Januar 2017, Kantonsratssitzungen vom 24. März und 31. Mai 2017 (22.17.01), Berichtigung (Referendumsfrist) vom 14. Juni 2017 (OGS 2017, 37), in Kraft seit 1. Januar 2018
 
 OGS 2005, 30
 
@@ -117,6 +120,7 @@ OGS 2005, 30
 | 21.04.2005 | 01.07.2005 | Erlass | Erstfassung | OGS 2005, 30 |
 | 21.05.2010 | 01.01.2011 | Art. 1 Abs. 1, b. | geändert | OGS 2010, 33 |
 | 19.05.2016 | 01.01.2017 | Art. 3 Abs. 2 | eingefügt | OGS 2016, 35 |
+| 31.05.2017 | 01.01.2018 | Art. 5 Abs. 1, 1. | aufgehoben | OGS 2017, 32 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -125,6 +129,7 @@ OGS 2005, 30
 | Erlass | 21.04.2005 | 01.07.2005 | Erstfassung | OGS 2005, 30 |
 | Art. 1 Abs. 1, b. | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 3 Abs. 2 | 19.05.2016 | 01.01.2017 | eingefügt | OGS 2016, 35 |
+| Art. 5 Abs. 1, 1. | 31.05.2017 | 01.01.2018 | aufgehoben | OGS 2017, 32 |
 
 [^1]: GDB 643.1
 [^2]: GDB 133.21
