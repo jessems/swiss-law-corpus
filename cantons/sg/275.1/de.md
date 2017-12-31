@@ -3,174 +3,316 @@ jurisdiction: "SG"
 number: "275.1"
 title: "Kulturförderungsgesetz"
 lang: "de"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/76638/de"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/275.1/versions/2337/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15340"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gesetzessammlung des Kantons St.Gallen
 
 275.1
 
 Kulturförderungsgesetz
-vom 9. November 1995 (Stand 1. Juli 1996)
 
-Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft der Regierung vom 10. Januar 19951 Kenntnis genommen
-und
+(KFG)
+
+vom 15.08.2017 (Stand 01.01.2018)
+
+Der Kantonsrat des Kantons St.Gallen
+
+hat von der Botschaft der Regierung vom 20. Dezember 2016[^1] Kenntnis genommen und
+
 erlässt
-als Gesetz:2
-Art. 1
 
-Grundsatz
+in Ausführung von Art. 11 der Kantonsverfassung vom 10. Juni 2001[^2]
 
-1
+als Gesetz:[^3]
 
-Der Staat fördert das kulturelle Leben in seiner Vielfalt.
+# (1.) I. Allgemeine Bestimmungen
 
-2
+###### Art. 1 Gegenstand
 
-Er achtet die Freiheit der Kulturschaffenden.
+<sup>1</sup> Dieser Erlass regelt:
 
-Art. 2
+- a) die Aufgabenteilung und die allgemeinen Grundsätze von Kanton und politischen Gemeinden im Bereich der Kulturförderung;
+- b) die Kulturförderung durch den Kanton in den Bereichen Kulturschaffen, Kulturpflege und kulturelle Teilhabe.
 
-Staatsbeiträge
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen zur Kulturförderung nach der besonderen Gesetzgebung, insbesondere dem Kulturerbegesetz vom 15. August 2017[^4].
 
-Der Staat kann im Rahmen der für kulturelle Zwecke zur Verfügung stehenden
-Mittel Beiträge leisten an:
-a) kulturelles Schaffen;
-b) Erhaltung und Pflege schützenswerter Kulturgüter;
-c) Verbreitung und Vermittlung kultureller Werte;
-d) Erforschung von Geschichte und Kultur;
-e) grenzüberschreitenden kulturellen Austausch.
-1
+###### Art. 2 Allgemeine Grundsätze
 
-2
+<sup>1</sup> Kanton und politische Gemeinden achten bei der Kulturförderung die Freiheit und Unabhängigkeit kulturellen Schaffens und berücksichtigen die kulturellen Interessen der Bevölkerung.
 
-Ein Rechtsanspruch auf einen Staatsbeitrag besteht nicht.
+<sup>2</sup> Es besteht kein Rechtsanspruch auf Förderung durch Kanton und politische Gemeinden im Einzelfall.
 
-Staatsbeiträge werden finanziert aus Mitteln:
-1. des Lotteriefondes;
-2. des allgemeinen Staatshaushaltes.
-3
+###### Art. 3 Zuständigkeiten a) Grundsatz
 
-1
-2
+<sup>1</sup> Kulturförderung ist Aufgabe von Kanton und politischen Gemeinden.
 
-ABl 1995, 357.
-Vom Grossen Rat erlassen am 28. September 1995; nach unbenützter Referendumsfrist
-rechtsgültig geworden am 9. November 1995; in Vollzug ab 1. Juli 1996.
+<sup>2</sup> Die Zuständigkeiten richten sich nach den folgenden Bedeutungen:
 
-nGS 31–58
+- a) lokale Bedeutung: kulturelle Aktivitäten mit Bedeutung für die Standortgemeinde;
+- b) regionale Bedeutung: kulturelle Aktivitäten mit Bedeutung für eine Region und deren politische Gemeinden;
+- c) kantonale Bedeutung: kulturelle Aktivitäten mit Bedeutung für mehrere Regionen, den ganzen Kanton oder über den Kanton hinaus.
 
-275.1
-Art. 3
+###### Art. 4 b) Aufgaben des Kantons
 
-Voraussetzungen
-a) Beziehung zum Kanton
+<sup>1</sup> Der Kanton fördert kulturelle Aktivitäten von regionaler oder kantonaler Bedeutung.
 
-Staatsbeiträge an Kulturschaffende, Werke oder Kulturstätten setzen eine Beziehung zum Kanton voraus.
-1
+###### Art. 5 c) Aufgaben der politischen Gemeinde
 
-Kulturschaffende haben eine Beziehung zum Kanton, wenn sie:
-a) seit wenigstens einem Jahr im Kanton wohnen und hauptsächlich im Kanton
-tätig sind;
-b) nicht oder weniger als ein Jahr im Kanton wohnen, jedoch einen wesentlichen
-Lebensabschnitt im Kanton verbracht oder einen bedeutenden Teil ihres Werkes im Kanton geschaffen haben.
-2
+<sup>1</sup> Die politische Gemeinde:
 
-Werke oder Kulturstätten haben eine Beziehung zum Kanton, wenn sie sich innerhalb des Kantons befinden und:
-1. grösseren Teilen der st.gallischen Bevölkerung zugänglich sind;
-2. das kulturelle Angebot im Kanton wesentlich erweitern.
-3
+- a) fördert kulturelle Aktivitäten von lokaler Bedeutung;
+- b) kann sich an der Förderung kultureller Aktivitäten von regionaler oder kantonaler Bedeutung beteiligen.
 
-Art. 4
+<sup>2</sup> Die zuständigen Gemeindebehörden entscheiden im Rahmen der gesetzlichen Vorgaben frei über die Art und Weise der Aufgabenerfüllung.
 
-b) Kulturförderung ausserhalb des Kantons
+###### Art. 6 d) regionale Zusammenarbeit
 
-Staatsbeiträge an Kulturschaffende, Werke oder Kulturstätten ausserhalb des
-Kantons können ausgerichtet werden, wenn:
-a) sie von gesamtschweizerischer Bedeutung sind;
-b) sie im Interesse der kulturellen Darstellung des Kantons liegen;
-c) Kantonseinwohner daraus einen Nutzen ziehen.
-1
+<sup>1</sup> Die politischen Gemeinden können zur gemeinsamen Förderung kultureller Aktivitäten in regionalen Förderorganisationen zusammenarbeiten.
 
-Art. 5
+<sup>2</sup> Die beteiligten politischen Gemeinden übertragen der regionalen Förderorganisation mit Leistungsvereinbarung den Vollzug von Förderaufgaben. Zuständig sind die Räte der betroffenen politischen Gemeinden.
 
-c) Eigenleistungen und Drittbeiträge
+<sup>3</sup> Regionale Förderorganisationen können im Rahmen der ihnen übertragenen Aufgaben Verfügungen erlassen.
 
-Staatsbeiträge können abhängig gemacht werden von:
-a) angemessenen Eigenleistungen des Gesuchstellers;
-b) Leistungen beteiligter Gemeinden;
-c) Leistungen interessierter Dritter.
-1
+<sup>4</sup> Der Kanton, ausserkantonale Gemeinwesen, öffentlich-rechtliche Körperschaften und private Förderakteure können sich mit Zustimmung der regionalen Förderorganisation an dieser beteiligen.
 
-Art. 6
+# (2.) II. Kulturförderung des Kantons
 
-Ausnahmen
+## (2.1.) 1. Allgemeines
 
-Staatsbeiträge werden nicht ausgerichtet, wenn:
-a) Kulturschaffende, Werke oder Kulturstätten vom Staat auf andere Weise gefördert werden können;
-b) kulturelles Schaffen sowie Verbreitung und Vermittlung kultureller Werte vorwiegend auf das Gebiet einzelner Gemeinden bezogen sind;
-c) Kulturstätten oder Veranstaltungen hauptsächlich gewinnorientiert sind.
-1
+###### Art. 7 Ziele
 
-Art. 7
+<sup>1</sup> Die Kulturförderung des Kantons hat zum Ziel:
 
-Höhe
+- a) ein vielfältiges Kulturschaffen und Kulturangebot im Kanton und seinen Regionen zu fördern;
+- b) die Bewahrung und Überlieferung des kulturellen Erbes zu unterstützen;
+- c) die Teilhabe aller Bevölkerungsgruppen am kulturellen Leben zu erleichtern;
+- d) den kulturellen Austausch innerhalb des Kantons und nach aussen zu fördern;
+- e) die kulturelle Entwicklung im Kanton und seine Attraktivität zu fördern;
+- f) gute Rahmenbedingungen für kulturelle Aktivitäten zu schaffen.
 
-Die Höhe der Staatsbeiträge wird bemessen nach:
-a) Finanzkraft des Gesuchstellers;
-1
+###### Art. 8 Kulturpolitische Grundsätze
 
-2
+<sup>1</sup> Der Kanton achtet bei der Erfüllung seiner Aufgaben ehrenamtlich erbrachte kulturelle Aktivitäten.
 
-275.1
-b) Bedeutung und Ausstrahlung des Werkes oder der Kulturstätte;
-c) Höhe der Gesamtkosten. Der Staatsbeitrag übersteigt in der Regel die Hälfte
-der Gesamtkosten nicht.
-Art. 8
-1
+<sup>2</sup> Er setzt sich für eine angemessene Verteilung kultureller Aktivitäten im Kanton ein und berücksichtigt regionale und gesellschaftliche Gegebenheiten.
 
-3
+<sup>3</sup> Er stellt eine wirksame, wirtschaftliche und transparente Aufgabenerfüllung sicher.
 
-Vollzugsbeginn
+###### Art. 9 Zusammenarbeit
 
-Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes. 3
+<sup>1</sup> Der Kanton kann zur Erfüllung seiner Aufgaben mit dem Bund, anderen Kantonen, den Gemeinden sowie weiteren öffentlich-rechtlichen und privaten Kulturakteuren im In- und Ausland zusammenarbeiten.
 
-1. Juli 1996.
+###### Art. 10 Übertragung von Aufgaben
 
-3
+<sup>1</sup> Der Kanton kann einzelne seiner Aufgaben nach diesem Erlass an Organisationen mit kantonaler Beteiligung, regionale Förderorganisationen oder Dritte übertragen.
 
-275.1
+<sup>2</sup> Die beauftragten Organisationen oder Dritten erfüllen die ihnen übertragenen Aufgaben nach den Vorgaben dieses Erlasses.
 
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
+<sup>3</sup> Die zuständige Stelle des Kantons schliesst mit beauftragten Organisationen oder Dritten eine Leistungsvereinbarung ab.
 
-Änderungstyp
-Grunderlass
+###### Art. 11 Kulturförderstrategie
 
-nGS-Fundstelle
-31–58
+<sup>1</sup> Die Regierung unterbreitet dem Kantonsrat alle acht Jahre einen Bericht zur Strategie der kantonalen Kulturförderung nach diesem Erlass und der besonderen Gesetzgebung zur Genehmigung.
 
-Erlassdatum Vollzugsbeginn
-09.11.1995
-01.07.1996
+<sup>2</sup> Die politischen Gemeinden und die interessierten Kreise werden vorgängig zur Vernehmlassung eingeladen.
 
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
-09.11.1995
-01.07.1996
+## (2.2.) 2. Fördermassnahmen
 
-4
+### (2.2.1.) a) Förderadressaten, Förderbereiche und Förderinstrumente
 
-Bestimmung
-Erlass
+###### Art. 12 Förderadressaten
 
-Änderungstyp
-Grunderlass
+<sup>1</sup> Der Kanton unterstützt:
 
-nGS-Fundstelle
-31–58
+- a) Kulturschaffende;
+- b) kulturelle Projekte;
+- c) kulturelle Institutionen und Organisationen;
+- d) kantonale Kulturstandorte.
+
+###### Art. 13 Förderbereiche a) allgemein
+
+<sup>1</sup> Der Kanton fördert Kultur in all ihren Ausdrucksformen.
+
+<sup>2</sup> Er unterstützt insbesondere folgende kulturelle Aktivitäten:
+
+- a) Schaffen von Kultur;
+- b) Pflege von Kulturgütern;
+- c) Erforschung, Verbreitung und Vermittlung von Kultur und Geschichte;
+- d) kulturellen Austausch und kulturelle Zusammenarbeit.
+
+###### Art. 14 b) kulturelle Teilhabe
+
+<sup>1</sup> Der Kanton fördert Bestrebungen, der Bevölkerung den Zugang zu kulturellem Erbe und kulturellen Aktivitäten sowie die aktive Mitgestaltung des kulturellen Lebens zu erleichtern.
+
+<sup>2</sup> Er setzt sich insbesondere für die kulturelle Teilhabe von Kindern und Jugendlichen sowie von Menschen mit Behinderung ein.
+
+###### Art. 15 c) Weltkulturerbe
+
+<sup>1</sup> Der Kanton fördert:
+
+- a) die Vermittlung und öffentliche Zugänglichkeit des UNESCO-Weltkulturerbes Stiftsbezirk St.Gallen und der zu ihm gehörenden unbeweglichen und beweglichen Kulturgüter;
+- b) die Vermittlung der prähistorischen Pfahlbauten, die zum UNESCO-Weltkulturerbe gehören.
+
+###### Art. 16 Förderinstrumente
+
+<sup>1</sup> Der Kanton fördert Kultur insbesondere durch:
+
+- a) Ausrichtung von Kantonsbeiträgen;
+- b) Unterstützung von kantonalen Kulturstandorten;
+- c) Beratung, Vernetzung sowie Vermittlung und Präsentation;
+- d) Auszeichnung von besonderen künstlerischen Leistungen und kulturellen Verdiensten;
+- e) Erwerb von künstlerischen und kulturellen Werken.
+
+###### Art. 17 Voraussetzungen und Kriterien a) allgemein
+
+<sup>1</sup> Fördermassnahmen des Kantons setzen voraus, dass kulturelle Aktivitäten:
+
+- a) einen Bezug zum Kanton St.Gallen aufweisen;
+- b) von regionaler oder kantonaler Bedeutung sind;
+- c) sich durch Qualität auszeichnen.
+
+###### Art. 18 b) für bestimmte Förderinstrumente
+
+<sup>1</sup> Fördermassnahmen des Kantons nach Art. 16 Bst. a bis c dieses Erlasses setzen zusätzlich voraus, dass:
+
+- a) die Förderadressaten angemessene Eigenleistungen erbringen;
+- b) die Angebote oder Leistungen der kulturellen Institutionen und Organisationen sowie kantonalen Kulturstandorte und die Ergebnisse der kulturellen Projekte öffentlich zugänglich sind;
+- c) die kulturellen Projekte, Institutionen und Organisationen sowie kantonalen Kulturstandorte nicht hauptsächlich gewinnorientiert sind.
+
+### (2.2.2.) b) Kantonsbeiträge
+
+###### Art. 19 Beitragsarten
+
+<sup>1</sup> Der Kanton kann im Rahmen der bewilligten Kredite Kantonsbeiträge ausrichten, insbesondere:
+
+- a) zur Förderung von Kulturschaffenden;
+- b) für kulturelle Projekte;
+- c) an den Betrieb von kulturellen Institutionen und Organisationen;
+- d) an Investitionen für kulturelle Institutionen und Organisationen.
+
+<sup>2</sup> Kantonsbeiträge werden in der Regel als nicht rückzahlbare Geldleistungen oder Defizitgarantien gewährt.
+
+###### Art. 20 Beteiligung Dritter
+
+<sup>1</sup> Die Ausrichtung eines Kantonsbeitrags setzt in der Regel eine angemessene Beteiligung an der Finanzierung voraus von:
+
+- a) politischen Gemeinden und weiteren Dritten bei kulturellen Aktivitäten von regionaler Bedeutung;
+- b) Dritten bei kulturellen Aktivitäten von kantonaler Bedeutung.
+
+<sup>2</sup> Der Kanton kann unabhängig von einer Beteiligung Dritter Kantonsbeiträge ausrichten:
+
+- a) zur Förderung von Kulturschaffenden;
+- b) an kulturelle Organisationen von kantonaler Bedeutung.
+
+###### Art. 21 Bemessung der Beitragshöhe
+
+<sup>1</sup> Bei der Bemessung der Höhe von Kantonsbeiträgen werden berücksichtigt:
+
+- a) die Finanzkraft der Gesuchstellenden;
+- b) die Bedeutung der kulturellen Institutionen, Organisationen oder Projekte;
+- c) die Höhe der Gesamtkosten.
+
+<sup>2</sup> Der Kantonsbeitrag übersteigt in der Regel die Hälfte der Gesamtkosten nicht.
+
+###### Art. 22 Ausrichtung a) Verfahren
+
+<sup>1</sup> Der Beschluss über die Ausrichtung von Kantonsbeiträgen erfolgt gestützt auf Gesuche, Ausschreibungen oder Wettbewerbe.
+
+###### Art. 23 b) Form
+
+<sup>1</sup> Die Zusicherung und Ausrichtung von Kantonsbeiträgen erfolgt durch Verfügung der zuständigen Stelle des Kantons oder durch Leistungsvereinbarung.
+
+<sup>2</sup> Die zuständige Stelle des Kantons schliesst mit den beteiligten Parteien eine Leistungsvereinbarung ab, wenn:
+
+- a) die Beitragsberechtigten zu besonderen Leistungen verpflichtet werden oder
+- b) mehrjährige oder jährlich wiederkehrende Beiträge ausgerichtet werden oder
+- c) Dritte an der Finanzierung beteiligt sind.
+
+###### Art. 24 c) Bedingungen und Auflagen; Widerruf
+
+<sup>1</sup> Die Ausrichtung von Kantonsbeiträgen kann von Bedingungen abhängig gemacht oder mit Auflagen versehen werden, insbesondere zur:
+
+- a) Bekanntmachung der Unterstützung durch den Kanton;
+- b) Erbringung von kulturellen Leistungen;
+- c) Vorlage von Projekt- und Jahresberichten.
+
+<sup>2</sup> Kantonsbeiträge können ganz oder teilweise widerrufen werden, wenn die kulturellen Aktivitäten, für die sie gewährt wurden, nicht oder nur teilweise verwirklicht wurden oder wenn eine Bedingung oder Auflage nicht erfüllt wurde.
+
+###### Art. 25 Ergänzendes Recht
+
+<sup>1</sup> Die Regierung erlässt durch Verordnung Bestimmungen über:
+
+- a) die für die Bemessung der Kantonsbeiträge anrechenbaren Kosten;
+- b) die Zuständigkeit zur Zusicherung und Ausrichtung von Kantonsbeiträgen;
+- c) das Verfahren zur Ausrichtung von Kantonsbeiträgen.
+
+<sup>2</sup> Sie kann durch Verordnung weitere für die Ausrichtung von Kantonsbeiträgen massgebende Voraussetzungen festlegen.
+
+### (2.2.3.) c) Unterstützung von kantonalen Kulturstandorten
+
+###### Art. 26 Bestand
+
+<sup>1</sup> Der Kanton unterstützt folgende kantonale Kulturstandorte:
+
+- a) Schloss Werdenberg;
+- b) Altes Bad Pfäfers;
+- c) Kunst(Zeug)Haus Rapperswil-Jona;
+- d) Lokremise St.Gallen;
+- e) Konzert und Theater St.Gallen.
+
+<sup>2</sup> Die Unterstützung von Konzert und Theater St.Gallen als kantonaler Kulturstandort richtet sich nach dem Gesetz über Beiträge an die Genossenschaft Konzert und Theater St.Gallen vom 27. September 2009[^5].
+
+<sup>3</sup> Der Kantonsrat kann weitere kantonale Kulturstandorte bestimmen. Dabei achtet er auf eine angemessene Verteilung im Kanton.
+
+###### Art. 27 Fördermassnahmen a) Vereinbarung
+
+<sup>1</sup> Das zuständige Departement und die Trägerschaft des kantonalen Kulturstandorts regeln durch Vereinbarung die Fördermassnahmen des Kantons und die Leistungen des kantonalen Kulturstandorts.
+
+###### Art. 28 b) Infrastruktur
+
+<sup>1</sup> Der Kanton unterstützt die Infrastruktur kantonaler Kulturstandorte durch:
+
+- a) Ausrichtung von Kantonsbeiträgen an Investitionen oder
+- b) Bereitstellung, Instandsetzung und Erneuerung sowie Veränderung von in seinem Eigentum stehenden Immobilien.
+
+###### Art. 29 c) Betrieb
+
+<sup>1</sup> Der Kanton unterstützt den Betrieb kantonaler Kulturstandorte durch:
+
+- a) Ausrichtung von wiederkehrenden Kantonsbeiträgen an den Betrieb;
+- b) Einsitznahme von Personen aus der Staatsverwaltung oder von durch den Kanton mandatierten Privatpersonen in das strategische Leitungsorgan der Trägerschaft des kantonalen Kulturstandorts.
+
+<sup>2</sup> Er kann kantonale Kulturstandorte ausserdem durch Beratung unterstützen, wenn der Kulturstandort sich in der Phase des Aufbaus befindet oder reorganisiert wird.
+
+<sup>3</sup> Bei der Ausrichtung von Kantonsbeiträgen werden die Bestimmungen nach Art. 19 bis 25 dieses Erlasses sachgemäss angewendet.
+
+# (3.) III. Finanzierung
+
+###### Art. 30 Mittel
+
+<sup>1</sup> Der Kanton finanziert die ihm aufgrund dieses Erlasses entstehenden Aufwendungen aus Mitteln:
+
+- a) des Lotteriefonds;
+- b) des allgemeinen Staatshaushalts.
+
+nGS 2017-058
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2017-058 | 15.08.2017 | 01.01.2018 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 15.08.2017 | 01.01.2018 | Erlass | Grunderlass | 2017-058 |
+
+[^1]: ABl 2017, 164 ff.
+[^2]: sGS 111.1.
+[^3]: Abgekürzt KFG. Vom Kantonsrat erlassen am 13. Juni 2017; nach unbenützter Referendumsfrist rechtsgültig geworden am 15. August 2017; in Vollzug ab 1. Januar 2018.
+[^4]: sGS 277.1.
+[^5]: sGS 273.1.
