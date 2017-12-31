@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.200"
 title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.200/versions/4133/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.200/versions/4313/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Strassenverkehr
 
 (Strassenverkehrsverordnung, StVO)
 
-Vom 17. Mai 2011 (Stand 1. Mai 2017)
+Vom 17. Mai 2011 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -187,10 +187,10 @@ Bewilligungen, Bestätigungen und Bescheinigungen im Zusammenhang mit der Zulass
 
 <sup>2</sup> *B. Fahrzeugausweise*
 
-- 1. Alle Fahrzeugkategorien
-- 2. a) Ersatzfahrzeugausweise
+- 1. \* Alle Fahrzeugkategorien
+- 2. a) \* Ersatzfahrzeugausweise
 - 2. b) generelle Ersatzfahrzeugausweise
-- 3. Tagesausweise (ohne Versicherungsprämie)
+- 3. \* Tagesausweise (ohne Versicherungsprämie)
 - 4. Kaution für Tagesschilder
 - 5. Duplikate und Ersatzausweise
 - 6. Nachträge, Ergänzungen und Verlängerungen
@@ -545,6 +545,9 @@ KB 25.05.2011
 | 25.04.2017 | 01.05.2017 | § 21 Abs. 5, lit. 4. | geändert | KB 29.04.2017 |
 | 25.04.2017 | 01.05.2017 | § 23 Abs. 1, Tabelle, "a) um Erteilung der Kollektivfahrzeugausweise (Händlerschilder)" | umbenannt | KB 29.04.2017 |
 | 25.04.2017 | 01.05.2017 | § 23 Abs. 1, Tabelle, "b) ..." | aufgehoben | KB 29.04.2017 |
+| 28.11.2017 | 01.01.2018 | § 21 Abs. 2, lit. 1. | geändert | KB 13.12.2017 |
+| 28.11.2017 | 01.01.2018 | § 21 Abs. 2, lit. 2. a) | geändert | KB 13.12.2017 |
+| 28.11.2017 | 01.01.2018 | § 21 Abs. 2, lit. 3. | geändert | KB 13.12.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -571,6 +574,9 @@ KB 25.05.2011
 | Titel III. | 25.10.2016 | 30.10.2016 | aufgehoben | KB 29.10.2016 |
 | § 19 | 25.10.2016 | 30.10.2016 | aufgehoben | KB 29.10.2016 |
 | § 20 | 25.10.2016 | 30.10.2016 | aufgehoben | KB 29.10.2016 |
+| § 21 Abs. 2, lit. 1. | 28.11.2017 | 01.01.2018 | geändert | KB 13.12.2017 |
+| § 21 Abs. 2, lit. 2. a) | 28.11.2017 | 01.01.2018 | geändert | KB 13.12.2017 |
+| § 21 Abs. 2, lit. 3. | 28.11.2017 | 01.01.2018 | geändert | KB 13.12.2017 |
 | § 21 Abs. 2, lit. 11. | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
 | § 21 Abs. 5, lit. 4. | 25.04.2017 | 01.05.2017 | geändert | KB 29.04.2017 |
 | § 21 Abs. 6 | 25.10.2016 | 30.10.2016 | geändert | KB 29.10.2016 |
