@@ -3,25 +3,26 @@ jurisdiction: "TI"
 number: "941.110"
 title: "Regolamento della legge sul turismo"
 lang: "it"
-version: "2017-07-14"
-source: "https://www.lexfind.ch/tolv/121405/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/121412/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21945"
 format: "pdf"
 ---
 
-7.5.1.1.1
+941.110
+
 Regolamento
-della legge sul turismo (RLTur)
+della legge sul turismo
+(RLTur)
 (del 17 dicembre 2014)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge sul turismo del 25 giugno 2014 (LTur),
+
 Capitolo primo
 Competenze
-
 Competenze USE (art. 13 lett. d, f LTur)
-1
-Art. 1
+Art. 11
 I seguenti compiti sono delegati all’Ufficio per lo sviluppo economico (USE):
 a) stanziare annualmente il contributo all’Agenzia turistica ticinese SA (ATT) in base al piano
 strategico e finanziario quadriennale, aggiornato annualmente;
@@ -33,8 +34,7 @@ d) decidere la restituzione degli aiuti finanziari di cui alla lett. c);
 e) emanare la direttiva sui contenuti minimi del rapporto dell’organo di controllo esterno delle
 Organizzazioni turistiche regionali (OTR).
 Competenze UAC (art. 13 lett. d, f e art. 36 LTur)
-2
-Art. 2
+Art. 22
 I seguenti compiti sono delegati all’Ufficio dell’amministrazione e del controlling (UAC):
 a) versare il contributo all’ATT, di regola in sei rate annue;
 b) eseguire le operazioni di gestione relative al versamento e, in caso di mutui, al rimborso dei
@@ -44,33 +44,37 @@ d) monitorare e, se necessario, istruire le pratiche per la restituzione dei sus
 sensi dell’art. 34 LTur;
 e) comminare ai sensi dell’art. 36 LTur le sanzioni previste per infrazioni agli art. 20, 21 cpv. 3, 5
 e 6 e art. 23 LTur, dopo l’istruzione delle procedure da parte delle OTR.
-Competenze SPA (art. 13 lett. i LTur)
-Art. 3
-La Sezione polizia amministrativa (SPA) è l’autorità competente per il prelevamento e il
-riversamento alle OTR della tassa di promozione negli esercizi di cui all’art. 6 cpv. 1 lett. b e c
-della legge sugli esercizi alberghieri e sulla ristorazione del 1° giugno 2010.
+Competenze Dipartimento delle istituzioni
+(art. 13 lett. i LTur)3
+Art. 34
+Il Dipartimento delle istituzioni, Polizia cantonale, Servizi generali, Servizio
+autorizzazioni, commercio e giochi, è l’autorità competente per il prelevamento e il riversamento
+alle OTR della tassa di promozione negli esercizi di cui all’art. 6 cpv. 1 lett. b e c della legge sugli
+esercizi alberghieri e sulla ristorazione del 1° giugno 2010.
 Competenze SF (art. 13 lett. j LTur)
 1La Sezione delle finanze (SF) è l’autorità competente per il riversamento all’ATT della
 Art. 4
 quota parte della tassa cantonale sulle case da gioco, pari allo 0.9% del prodotto lordo.
 2Il versamento è effettuato quattro volte all’anno sulla base dei dati finanziari intimati al Cantone
-3
-dalla Commissione federale delle case da gioco.
+dalla Commissione federale delle case da gioco.5
 Competenze OTR (art. 36 LTur)
 Art. 5
 Le OTR sono le autorità competenti per l’istruzione delle procedure contravvenzionali
 previste per infrazioni agli art. 20, 21 cpv. 3, 5 e 6 e art. 23 LTur.
-Capitolo secondo
-Organizzazione
+Art. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 212.
+Art. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 212.
+3 Nota marginale modificata dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442.
+4 Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442.
+5 Cpv. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 90.
+1
+2
 
 1
 
-Art. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 212.
-Art. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 212.
-3
-Cpv. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 90.
-2
+941.110
 
+Capitolo secondo
+Organizzazione
 Azionisti ATT (art. 7 cpv. 3 LTur)
 Art. 6
 Le tre associazioni di categoria che possono detenere azioni dell’ATT sono
@@ -125,16 +129,19 @@ b) incassare la tassa di soggiorno presso l’ospite e riversarne l’importo al
 modalità definite dalle OTR.
 Importo annuale fisso obbligatorio
 (art. 21 cpv. 5 LTur)
+
+2
+
+941.110
 1Nella fissazione dell’importo annuale fisso della tassa di soggiorno, le OTR applicano
 Art. 13
 criteri uniformi d’imposizione nel loro comprensorio o in zone particolari dello stesso, tenuto conto
 delle condizioni di cui all’art. 21 cpv. 5 LTur.
 2Il proprietario e l’ospite di appartamenti e di case di vacanze sottoposti all’importo annuale fisso
 sono tenuti a versare la tassa all’OTR entro il 30 aprile dell’anno di tassazione.
-
 3I proprietari di appartamenti o case di vacanza sono tenuti a permettere alle persone designate
-
 dalle OTR di procedere con eventuali controlli riguardanti il numero dei posti letto.
+
 Tassa di promozione (art. 14 cpv. 2 lett. l LTur)
 Art. 14
 Le OTR sono tenute a riversare almeno trimestralmente all’ATT il 20% della tassa di
@@ -188,11 +195,14 @@ Garanzia di restituzione (art. 32 LTur)
 1I beneficiari di mutui agevolati sono tenuti a trasmettere all’UAC un titolo al portatore,
 Art. 21
 a garanzia esclusiva del rimborso del mutuo concesso.
+3
+
+941.110
 2Di regola, questo titolo, che potrà essere iscritto a registro fondiario, deve essere coperto dal
+
 valore di reddito del progetto sussidiato.
 Capitolo sesto
 Disposizioni finali
-
 Abrogazione
 Art. 22
 
@@ -204,3 +214,5 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e deg
 esecutivi ed entra in vigore il 1° gennaio 2015.
 
 Pubblicato nel BU 2014, 558.
+
+4
