@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10"
 title: "Loi sur la procédure administrative"
 lang: "fr"
-version: "2014-06-14"
-source: "https://www.lexfind.ch/tolv/174048/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/174049/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31296"
 format: "pdf"
 ---
@@ -512,8 +512,8 @@ tentative de conciliation, sauf si le recourant déclare d’emblée y renoncer.
 l’instruction du recours qu’il soit procédé à une telle tentative.
 3 La conciliation est tentée par le Tribunal administratif de première instance, à qui le dossier est transmis sans délai à cet effet.
 4 Le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et de 2 juges assesseurs, un homme et une femme, de formation juridique. En
-dérogation à l’article 6, alinéa 1, lettre f, de la loi sur l’organisation judiciaire, du 26 septembre 2010, les juges assesseurs peuvent être pris parmi les conciliateurs-assesseurs institués
-par l’article 7 de la loi sur le Tribunal des prud’hommes, du 11 février 2010.
+dérogation à l’article 6, alinéa 1, lettre f, de la loi sur l’organisation judiciaire, du 26 septembre 2010, les juges assesseurs peuvent être pris parmi les juges conciliateurs-assesseurs, au
+sens de la loi sur le Tribunal des prud’hommes, du 11 février 2010.(27)
 5 Les parties comparaissent en personne. Le Tribunal administratif de première instance s’efforce de les amener à un accord. Il peut proposer toute solution propre à régler le litige. La
 procédure est confidentielle.
 6 Lorsque la tentative de conciliation aboutit, le Tribunal administratif de première instance consigne l’accord dans un procès-verbal, lequel est soumis à sa signature et à celle des
@@ -789,6 +789,10 @@ vigueur
 16.11.2013
 14.06.2014
 
+25.11.2016
+
+01.01.2018
+
 Modifications :
 1. a. : 62 (ATF non publié)
 2. a. : 33
@@ -828,3 +832,4 @@ a. : 21A, 63, 89H/5
 25. n. : 63; n.t. : 51/4 phr. 2; a. : 17A
 26. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b, 57/d, 62/1d, 65/4, ( d. : 66/2 >> 66/3) 66/2;
 n.t. : 60/1b, 62/3, 65/3
+27. n.t. : 65B/4
