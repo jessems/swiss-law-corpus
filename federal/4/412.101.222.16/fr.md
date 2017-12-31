@@ -4,8 +4,8 @@ sr: "412.101.222.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/23"
 title: "Ordonnance du SEFRI du 8 décembre 2014 sur la formation professionnelle initiale de dessinatrice en construction microtechnique/dessinateur en construction microtechnique avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/23/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-23-20150201-fr-pdf-a-1.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/23/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-23-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Ordonnance du SEFRI
 412.101.222.16
 
 sur la formation professionnelle initiale
-Dessinatrice en construction microtechnique/
-Dessinateur en construction microtechnique
-avec certificat fédéral de capacité (CFC)
-du 8 décembre 2014 (Etat le 1er février 2015)
+de dessinatrice en construction microtechnique/
+dessinateur en construction microtechnique
+avec certificat fédéral de capacité (CFC)*
+du 8 décembre 2014 (Etat le 1er janvier 2018)
 
 65018
 
@@ -26,22 +26,19 @@ Dessinateur en construction microtechnique CFC
 Mikrozeichnerin EFZ/Mikrozeichner EFZ
 Disegnatrice in microtecnica AFC/
 Disegnatore in microtecnica AFC
+Etampes/moules
+Prototype
 
 65022
 65023
 
-Etampes/moules
-Prototype
-
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
-en accord avec le Secrétariat d’Etat à l’économie (SECO),
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation
-professionnelle (LFPr)1,
-vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation
-professionnelle (OFPr)2,
-vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection
-des jeunes travailleurs (OLT 5)3,
-arrête:
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle1,
+vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle
+(OFPr)2,
+vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes
+travailleurs (OLT 5)3,
+arrête:4
 
 Section 1
 
@@ -61,12 +58,16 @@ ils maîtrisent les logiciels informatiques leur permettant de réaliser des pla
 techniques en deux dimensions et des conceptions de pièces en trois dimensions pour les ateliers de microtechnique et les demandes spécifiques;
 
 RO 2015 185
+* Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
 RS 412.10
 2
 RS 412.101
 3
 RS 822.115
+4
+Nouvelle teneur selon le ch. I 160 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
 1
 
@@ -149,8 +150,9 @@ domaines de compétences opérationnelles suivants:
 
 2
 
-Formation professionnelle initiale Dessinatrice/Dessinateur
-en construction microtechnique avec CFC. O du SEFRI
+Formation professionnelle initiale de dessinatrice en construction
+microtechnique/dessinateur en construction microtechnique
+avec CFC. O du SEFRI
 
 412.101.222.16
 
@@ -195,19 +197,20 @@ opérationnelles dans les domaines de compétences opérationnelles a–e, à l�
 de l’enseignement des connaissances professionnelles de la compétence opérationnelle c.3, qui s’effectue en fonction de l’orientation.
 
 Section 3
-Sécurité au travail, protection de la santé et protection
-de l’environnement
-Art. 5
+Sécurité au travail, protection de la santé et
+protection de l’environnement
+Art. 55
 1 Dès le début de la formation, les prestataires de la formation remettent et expli-
 
 quent aux personnes en formation les directives et les recommandations en matière
 de sécurité au travail, de protection de la santé et de protection de l’environnement,
 en particulier celles relatives à la communication des dangers (symboles de danger,
 pictogrammes, signes d’interdiction) dans ces trois domaines.
-2 Les directives et les recommandations précitées font partie intégrante de la forma-
 
-tion dispensée dans tous les lieux de formation et elles sont prises en considération
-dans les procédures de qualification.
+5
+
+Nouvelle teneur selon le ch. II 160 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
 3
 
@@ -215,31 +218,25 @@ dans les procédures de qualification.
 
 Formation professionnelle
 
-3 Les personnes en formation acquièrent, sur tous les lieux de formation, des con-
+2 Les directives et les recommandations précitées font partie intégrante de la forma-
 
-naissances en matière de développement durable, notamment en ce qui concerne
-l’équilibre entre les intérêts sociétaux, écologiques et économiques.
-4 En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en
+tion dispensée dans tous les lieux de formation et elles sont prises en considération
+dans les procédures de qualification.
+3 Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de
+formation, des connaissances en matière de développement durable, notamment en
+ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+4 En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4,
 
-formation, en fonction de leur niveau de connaissance, aux travaux exposant les
-jeunes à des agents chimiques dangereux, et aux travaux qui s’effectuent avec des
-machines, des équipements et des outils présentant des risques d’accidents dont on
-peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou
-de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les
-prévenir.
-5 Cette dérogation, qui s’applique à une occupation selon l’al. 4, présuppose que les
-
-personnes en formation soient formées, encadrées et surveillées en fonction des
-risques élevés; ces dispositions particulières sont définies dans le plan de formation
-en tant que mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur
+niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
 Section 4
-Etendue de la formation dans les différents lieux de formation et langue
-d’enseignement
+Etendue de la formation dans les différents lieux de formation et
+langue d’enseignement
 Art. 6
 
-Formation à la pratique professionnelle dans l’entreprise
-et dans d’autres lieux de formation comparables
+Formation à la pratique professionnelle dans l’entreprise et dans
+d’autres lieux de formation comparables
 
 La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de
 la formation professionnelle initiale, en moyenne à raison de 3 à 4 jours par semaine.
@@ -254,6 +251,10 @@ périodes d’enseignement. Celles-ci sont réparties selon le tableau suivant:
 
 Enseignement
 
+1re année 2e année 3e année 4e année
+
+Total
+
 a. Connaissances professionnelles
 – Réalisation d’usinages,
 Application des directives de sécurité au
@@ -262,10 +263,6 @@ l’environnement
 – Réalisation de plans
 – Conception de produits simples
 – Gestion des processus
-Total
-
-1re année 2e année 3e année 4e année
-
 Total
 
 240
@@ -322,34 +319,39 @@ Total des périodes d’enseignement
 
 360 1800
 
-4
-
 200
 
 480
 200
-
-Formation professionnelle initiale Dessinatrice/Dessinateur
-en construction microtechnique avec CFC. O du SEFRI
-
-412.101.222.16
 
 2 De légères divergences par rapport au nombre prescrit de périodes d’enseignement
 
 par année d’apprentissage au sein d’un domaine de compétences opérationnelles
 sont possibles, en accord avec les autorités cantonales et les organisations du monde
 du travail compétentes.
+
+4
+
+Formation professionnelle initiale de dessinatrice en construction
+microtechnique/dessinateur en construction microtechnique
+avec CFC. O du SEFRI
+
+412.101.222.16
+
 3 L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du
+
 27 avril 2006 concernant les conditions minimales relatives à la culture générale
-dans la formation professionnelle initiale4.
+dans la formation professionnelle initiale6.
 4 La
 
 langue d’enseignement est en règle générale la langue nationale du lieu
 d’implantation de l’école.
+
 5 L’enseignement
 
 bilingue est recommandé dans la langue nationale du lieu
 d’implantation de l’école et dans une autre langue nationale ou en anglais.
+
 6 Les cantons peuvent admettre d’autres langues d’enseignement.
 
 Art. 8
@@ -370,12 +372,9 @@ Plan de formation
 
 Art. 9
 1 Un plan de formation, élaboré par l’organisation du monde du travail compétente
-
 et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la
 présente ordonnance.
 2 Le plan de formation:
-
-4
 
 a.
 
@@ -391,24 +390,22 @@ détaille les contenus de la formation initiale et les dispositions en matière 
 sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et
 acquises dans chaque lieu de formation.
 
+3 Le plan de formation est assorti de la liste des instruments servant à promouvoir la
+
+qualité de la formation professionnelle initiale avec indication des sources.7
+
+6
+7
+
 RS 412.101.241
+Nouvelle teneur selon le ch. III 31 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
 5
 
 412.101.222.16
 
 Formation professionnelle
-
-3 Le plan de formation est assorti de:
-
-a.
-
-la liste des instruments servant à promouvoir la qualité de la formation
-professionnelle initiale avec indication des organes de diffusion;
-
-b.
-
-les mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 Section 6
 Exigences minimales posées aux formateurs et nombre maximal
@@ -460,14 +457,6 @@ occupés chacun au moins à 60 %.
 3 Sont réputés professionnels les titulaires d’un certificat fédéral de capacité ou
 
 d’une qualification équivalente dans le domaine de la personne en formation.
-
-6
-
-Formation professionnelle initiale Dessinatrice/Dessinateur
-en construction microtechnique avec CFC. O du SEFRI
-
-412.101.222.16
-
 4 Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une
 
 seconde personne peut commencer sa formation si la première entame sa dernière
@@ -476,6 +465,14 @@ année de formation professionnelle initiale.
 
 formé depuis plusieurs années des personnes avec grand succès à dépasser le
 nombre maximal de personnes en formation.
+
+6
+
+Formation professionnelle initiale de dessinatrice en construction
+microtechnique/dessinateur en construction microtechnique
+avec CFC. O du SEFRI
+
+412.101.222.16
 
 Section 7
 Dossier de formation, rapport de formation et dossier des prestations
@@ -504,9 +501,9 @@ permettant d’atteindre les objectifs de la formation et fixent des délais en 
 
 mention de ses conclusions dans le prochain rapport de formation.
 4 Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de
+
 réussite de la personne en formation sont compromises, le formateur le signale par
 écrit aux parties contractantes et à l’autorité cantonale.
-
 Art. 14
 
 Dossier des prestations fournies à l’école professionnelle
@@ -514,13 +511,7 @@ Dossier des prestations fournies à l’école professionnelle
 Les écoles professionnelles documentent les prestations de la personne en formation
 relatives aux domaines de compétences opérationnelles enseignés et à la culture
 générale, et établissent un bulletin à son intention au terme de chaque semestre.
-
-7
-
-412.101.222.16
 Art. 15
-
-Formation professionnelle
 
 Dossier des prestations fournies durant le cours interentreprises
 
@@ -528,8 +519,16 @@ Dossier des prestations fournies durant le cours interentreprises
 
 sonne en formation sous la forme d’un contrôle de compétence effectué après le
 cours interentreprises.
-2 Le contrôle de compétence est sanctionné par une note. Celle-ci est prise en
+2 Le
+
+contrôle de compétence est sanctionné par une note. Celle-ci est prise en
 compte pour le calcul de la note d’expérience selon l’art. 19, al. 3.
+
+7
+
+412.101.222.16
+
+Formation professionnelle
 
 Section 8
 
@@ -564,35 +563,24 @@ Objet
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 Art. 18
 
-Etendue et organisation de la procédure de qualification
-avec examen final
+Etendue et organisation de la procédure de qualification avec
+examen final
 
 1 La procédure de qualification avec examen final porte sur les compétences opéra-
 
 tionnelles dans les domaines de qualification ci-après selon les modalités suivantes:
 a.
 
-8
-
 examen partiel sous la forme d’un travail pratique prescrit (TPP) d’une durée
 de 8 heures. Ce domaine de qualification est évalué vers la fin de la deuxième année de formation. L’examen partiel porte sur une série de compétences opérationnelles de base. Le dossier de formation et les documents
 relatifs au cours interentreprises peuvent être utilisés comme aides. Ce
 domaine de qualification porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
-
-412.101.222.16
-
-Formation professionnelle initiale Dessinatrice/Dessinateur
-en construction microtechnique avec CFC. O du SEFRI
 
 Point
 Domaine de compétences opérationnelles
 d’appréciation
 
 1.
-
-Pondération
-
-40 %
 
 Réalisation d’usinages
 Application des directives de sécurité au travail,
@@ -603,16 +591,28 @@ Réalisation de plans
 
 b.
 
+8
+
+Pondération
+
+40 %
+
 60 %
 
 travail pratique sous la forme d’un travail pratique individuel (TPI) d’une
 durée de 40 à 80 heures. Ce domaine de qualification est évalué vers la fin
 de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de
 l’art et en fonction des besoins et de la situation. Le dossier de formation et
+
+412.101.222.16
+
+Formation professionnelle initiale de dessinatrice en construction
+microtechnique/dessinateur en construction microtechnique
+avec CFC. O du SEFRI
+
 les documents relatifs au cours interentreprises peuvent être utilisés comme
 aides. Ce domaine de qualification porte dans la mesure du possible sur tous
 les domaines de compétences opérationnelles et englobe les points d’appréciation ci-après assortis des pondérations suivantes:
-
 Point
 Domaine de compétences opérationnelles
 d’appréciation
@@ -621,6 +621,8 @@ d’appréciation
 2.
 3.
 4.
+
+Pondération
 
 Exécution et résultat du travail
 Documentation
@@ -639,9 +641,8 @@ porte sur les domaines de compétences opérationnelles ci-après assortis des
 pondérations suivantes selon les formes d’examen ci-dessous:
 
 Point
-d’appréciation
-
 Domaine de compétences opérationnelles
+d’appréciation
 
 1.
 
@@ -656,7 +657,7 @@ Gestion des processus
 3.
 4.
 
-Pondération
+d.
 
 Durée et forme d’examen
 
@@ -684,26 +685,20 @@ forme
 30 %
 20 %
 
-9
-
-412.101.222.16
-d.
-
-Formation professionnelle
-
 culture générale. Ce domaine de qualification est régi par l’ordonnance du
 SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la
-culture générale dans la formation professionnelle initiale5.
+culture générale dans la formation professionnelle initiale8.
 
 2 Dans chaque domaine de qualification, les prestations sont évaluées par au moins
 
 deux experts aux examens.
-
 Art. 19
 
 Conditions de réussite, calcul et pondération des notes
 
 1 La procédure de qualification avec examen final est réussie si:
+
+8
 
 a.
 
@@ -718,14 +713,21 @@ la note du domaine de qualification «travail pratique» est supérieure ou
 c.
 
 la note globale est supérieure ou égale à 4.
+RS 412.101.241
+
+9
+
+412.101.222.16
+
+Formation professionnelle
 
 2 La note globale correspond à la moyenne, arrondie à la première décimale, des
 
 notes pondérées des domaines de qualification de l’examen final et de la note
 d’expérience pondérée.
 3 La note d’expérience correspond à la moyenne, arrondie à la première décimale,
-des notes concernant:
 
+des notes concernant:
 a.
 
 l’enseignement des connaissances professionnelles;
@@ -768,18 +770,6 @@ Répétitions
 
 1 La répétition de la procédure de qualification est régie par l’art. 33 OFPr.
 2 Si un domaine de qualification doit être répété, il doit l’être dans sa globalité.
-
-5
-
-10
-
-RS 412.101.241
-
-Formation professionnelle initiale Dessinatrice/Dessinateur
-en construction microtechnique avec CFC. O du SEFRI
-
-412.101.222.16
-
 3 Le domaine de qualification «examen partiel» doit être répété au plus tard lors de
 
 l’examen final.
@@ -790,10 +780,10 @@ compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissa
 professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont
 prises en compte pour le calcul de la note d’expérience.
 5 Pour les personnes qui répètent l’examen final et qui ne suivent plus le cours
+
 interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent
 à nouveau le cours interentreprises, seules les nouvelles notes sont prises en compte
 pour le calcul de la note d’expérience.
-
 Art. 21
 
 Cas particulier
@@ -802,6 +792,15 @@ Cas particulier
 
 tion professionnelle initiale réglementée et subi l’examen final régi par la présente
 ordonnance, il n’y a pas de note d’expérience.
+
+10
+
+Formation professionnelle initiale de dessinatrice en construction
+microtechnique/dessinateur en construction microtechnique
+avec CFC. O du SEFRI
+
+412.101.222.16
+
 2 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
 
 a.
@@ -833,8 +832,8 @@ de capacité (CFC).
 en construction microtechnique CFC/dessinateur en construction microtechnique
 CFC».
 3 Si le CFC a été obtenu par le biais de la procédure de qualification avec examen
-final, le bulletin de notes mentionne:
 
+final, le bulletin de notes mentionne:
 a.
 
 la note globale;
@@ -847,20 +846,14 @@ l’orientation choisie.
 
 c.
 
-11
-
-412.101.222.16
-
-Formation professionnelle
-
 Section 10
 
 Développement de la qualité et organisation
 
 Art. 23
 
-Commission suisse pour le développement de la profession
-et la qualité de la formation des dessinateurs en construction
+Commission suisse pour le développement de la profession et la
+qualité de la formation des dessinateurs en construction
 microtechnique CFC
 
 1 La Commission suisse pour le développement de la profession et la qualité de la
@@ -886,6 +879,13 @@ au moins un représentant de la Confédération et au moins un représentant
 des cantons.
 
 2 Les régions linguistiques sont représentées équitablement.
+
+11
+
+412.101.222.16
+
+Formation professionnelle
+
 3 Les orientations doivent être représentées.
 4 La commission s’auto-constitue.
 5 Elle est notamment chargée des tâches suivantes:
@@ -924,14 +924,6 @@ Organe responsable et organisation du cours interentreprises
 1 La Convention patronale de l’industrie horlogère suisse (CP) est l’organe respon-
 
 sable du cours interentreprises.
-
-12
-
-Formation professionnelle initiale Dessinatrice/Dessinateur
-en construction microtechnique avec CFC. O du SEFRI
-
-412.101.222.16
-
 2 Le canton peut, en concertation avec les organisations du monde du travail compé-
 
 tentes, confier l’organisation du cours interentreprises à une autre institution,
@@ -951,19 +943,33 @@ Abrogation du droit en vigueur
 
 1 Sont abrogés:
 
+9
+10
+
+12
+
 a.
 
 le règlement du 30 janvier 2002 concernant l’apprentissage et l’examen de
-fin d’apprentissage de dessinateur-constructeur en microtechnique6;
+fin d’apprentissage de dessinateur-constructeur en microtechnique9;
 
 b.
 
 le programme d’enseignement professionnel du 30 janvier 2002 pour les
-dessinateurs-constructeurs en microtechnique7.
+dessinateurs-constructeurs en microtechnique10.
+
+FF 2002 4351
+FF 2002 4351
+
+Formation professionnelle initiale de dessinatrice en construction
+microtechnique/dessinateur en construction microtechnique
+avec CFC. O du SEFRI
+
+412.101.222.16
 
 2 L’approbation du règlement du 30 janvier 2002 concernant les cours d’introduction
-pour les dessinateurs-constructeurs en microtechnique est révoquée.
 
+pour les dessinateurs-constructeurs en microtechnique est révoquée.
 Art. 26
 
 Dispositions transitoires
@@ -987,12 +993,6 @@ al. 2 et 3 étant réservées.
 (art. 16 à 22), à l’exception des dispositions régissant l’examen partiel, entrent en
 vigueur le 1er janvier 2019.
 3 Les dispositions relatives à l’examen partiel entrent en vigueur le 1er janvier 2017.
-
-6
-7
-
-FF 2002 4351
-FF 2002 4351
 
 13
 

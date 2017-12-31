@@ -4,8 +4,8 @@ sr: "412.101.222.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/23"
 title: "Verordnung des SBFI vom 8. Dezember 2014 über die berufliche Grundbildung Mikrozeichnerin/Mikrozeichner mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/23/20150201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-23-20150201-de-pdf-a-1.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/23/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-23-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des SBFI
 über die berufliche Grundbildung
 Mikrozeichnerin/Mikrozeichner
 mit eidgenössischem Fähigkeitszeugnis (EFZ)
-vom 8. Dezember 2014 (Stand am 1. Februar 2015)
+vom 8. Dezember 2014 (Stand am 1. Januar 2018)
 
 65018
 
@@ -31,12 +31,11 @@ Stanzwerkzeuge/Giessformen
 Prototypen
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO),
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021 (BBG),
-auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV) und
-auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September 20073
-(ArGV 5),
-verordnet:
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
+auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
+und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
+vom 28. September 20073 (ArGV 5),
+verordnet:4
 
 1. Abschnitt: Gegenstand, Fachrichtungen und Dauer
 Art. 1
@@ -65,16 +64,20 @@ SR 412.10
 SR 412.101
 3
 SR 822.115
+4
+Fassung gemäss Ziff. I 160 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
 1
 
 412.101.222.16
-c.
 
 Berufsbildung
 
-Sie führen ihre Aufgaben innerhalb einer Gruppe selbstständig aus. Sie
-achten stets darauf, dass ihre Arbeit den Fertigungsnormen entspricht.
+c.
+
+Sie führen ihre Aufgaben innerhalb einer Gruppe selbstständig aus. Sie achten stets darauf, dass ihre Arbeit den Fertigungsnormen entspricht.
 
 d.
 
@@ -83,12 +86,11 @@ Sie verfügen über Grundkompetenzen der Projektleitung und -präsentation.
 e.
 
 Sie sorgen bei der Erledigung ihrer Arbeiten für eine optimale Anwendung
-der geltenden Normen im Bereich Gesundheit, Arbeitssicherheit und
-Umweltschutz.
+der geltenden Normen im Bereich Gesundheit, Arbeitssicherheit und Umweltschutz.
 
 2 Innerhalb des Berufs der Mikrozeichnerin und des Mikrozeichners auf Stufe EFZ
-
 gibt es die folgenden Fachrichtungen:
+
 a.
 
 Stanzwerkzeuge/Giessformen;
@@ -98,8 +100,8 @@ b.
 Prototypen.
 
 3 Die Fachrichtung wird vor Beginn der beruflichen Grundbildung im Lehrvertrag
-
 festgehalten.
+
 Art. 2
 
 Dauer und Beginn
@@ -120,7 +122,6 @@ Handlungskompetenzen, gruppiert nach Handlungskompetenzbereichen, festgelegt.
 2 Die
 
 Handlungskompetenzen umfassen Fach-, Methoden-, Sozial- und Selbstkompetenzen.
-
 3 Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte zusammen. Sie
 
 koordinieren die Inhalte der Ausbildung und der Qualifikationsverfahren.
@@ -179,24 +180,28 @@ chen für alle Lernenden verbindlich. Ausgenommen ist der berufliche Unterricht 
 der Handlungskompetenz c.3; hier erfolgt die Ausbildung entsprechend der Fachrichtung.
 
 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
-Art. 5
+Art. 55
 1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
 
 dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
 und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie
 ihnen.
 2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
+
 den Qualifikationsverfahren berücksichtigt.
 3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
 
 insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
-wirtschaftlichen Interessen vermittelt.
-4 In
+wirtschaftlichen Interessen, vermittelt.
+4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
 
-Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand herangezogen werden für Arbeiten mit gesundheitsgefährdenden chemischen Agenzien sowie für Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind und von denen
-anzunehmen ist, dass Jugendliche sie wegen mangelnden Sicherheitsbewusstseins
-oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht
-abwenden können.
+Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
+werden.
+5
+
+Fassung gemäss Ziff. II 160 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
 3
 
@@ -206,8 +211,8 @@ Berufsbildung
 
 5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
 
-chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden.
-Diese besonderen Vorkehrungen werden im Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
+diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 4. Abschnitt:
 Umfang der Bildung an den einzelnen Lernorten und
@@ -232,7 +237,19 @@ Unterricht
 
 2. Lehrjahr
 
-3. Lehrjahr
+3. Lehrjahr 4. Lehrjahr
+
+Total
+
+a. Berufskenntnisse
+1. Vornehmen von Fertigungsarbeiten,
+Anwenden der Richtlinien bezüglich
+Arbeitssicherheit, Gesundheits- und
+Umweltschutz
+2. Erstellen von Plänen
+3. Entwickeln von einfachen Produkten
+4. Verwalten von Prozessen
+Total
 
 240
 
@@ -288,36 +305,20 @@ Total Lektionen
 
 360 1800
 
-a. Berufskenntnisse
-1. Vornehmen von Fertigungsarbeiten,
-Anwenden der Richtlinien bezüglich
-Arbeitssicherheit, Gesundheits- und
-Umweltschutz
-2. Erstellen von Plänen
-3. Entwickeln von einfachen Produkten
-4. Verwalten von Prozessen
-Total
-
-4. Lehrjahr
-
-Total
-
 200
 
 480
 200
 
-2 Geringfügige Abweichungen von der vorgegebenen Anzahl Lektionen pro Lehr-
-
-jahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den
-zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
+2 Geringfügige Abweichungen von der vorgegebenen Anzahl Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt
+möglich.
 3 Für
 
 den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom
-27. April 20064 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+27. April 20066 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 4 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
-4
+6
 
 4
 
@@ -361,20 +362,18 @@ Er enthält das Qualifikationsprofil; dieses besteht aus:
 
 b.
 
-Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und
-bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt
+Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt
 und gelernt werden.
 
-3 Dem Bildungsplan angefügt sind:
+3 Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der
 
-a.
+Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.7
 
-das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen
-Grundbildung mit Angabe der Bezugsquelle;
+7
 
-b.
-
-die begleitenden Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes.
+Fassung gemäss Ziff. III 31 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
 5
 
@@ -403,9 +402,7 @@ gelernte Mikrozeichnerin oder gelernter Mikrozeichner mit mindestens
 
 c.
 
-eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den
-notwendigen Berufskenntnissen im Bereich der Mikrozeichnerin und des
-Mikrozeichners EFZ und mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
+eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Mikrozeichnerin und des Mikrozeichners EFZ und mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 
 d.
 
@@ -414,8 +411,7 @@ beruflicher Praxis im Lehrgebiet;
 
 e.
 
-einschlägiger Hochschulabschluss mit mindestens 3 Jahren beruflicher
-Praxis im Lehrgebiet.
+einschlägiger Hochschulabschluss mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet.
 
 Art. 11
 
@@ -435,6 +431,7 @@ sches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.
 
 lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
 5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
+
 Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
 6
@@ -467,15 +464,14 @@ sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen �
 die Leistungen in der Berufsfachschule und im überbetrieblichen Kurs. Sie oder er
 bespricht den Bildungsbericht mit der lernenden Person.
 2 Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren
-
 wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen.
 Sie halten die getroffenen Entscheide und Massnahmen schriftlich fest.
 3 Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten
-Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
-4 Werden die Ziele der vereinbarten Massnahmen nicht erreicht oder ist der Ausbil-
 
-dungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den
+Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
+4 Werden die Ziele der vereinbarten Massnahmen nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den
 Vertragsparteien und der kantonalen Behörde schriftlich mit.
+
 Art. 14
 
 Leistungsdokumentation in der Berufsfachschule
@@ -490,6 +486,7 @@ Leistungsdokumentation im überbetrieblichen Kurs
 
 Anbieter des überbetrieblichen Kurses dokumentieren die Leistungen der
 Lernenden in Form eines Kompetenznachweises für den überbetrieblichen Kurs.
+
 2 Der Kompetenznachweis wird in einer Note ausgedrückt. Diese fliesst ein in die
 
 Berechnung der Erfahrungsnote nach Artikel 19 Absatz 3.
@@ -534,12 +531,12 @@ Art. 18
 Umfang und Durchführung des Qualifikationsverfahrens
 mit Abschlussprüfung
 
-1 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
+1 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompe-
 
+tenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
 a.
 
-Teilprüfung in Form einer vorgegebenen praktischen Arbeit (VPA), im
-Umfang von 8 Stunden. Dieser Qualifikationsbereich wird gegen Ende des
+Teilprüfung in Form einer vorgegebenen praktischen Arbeit (VPA), im Umfang von 8 Stunden. Dieser Qualifikationsbereich wird gegen Ende des
 zweiten Bildungsjahres geprüft. Geprüft werden grundlegende Handlungskompetenzen. Die Lerndokumentation und die Unterlagen des überbetrieblichen Kurses dürfen als Hilfsmittel verwendet werden. Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche mit den
 nachstehenden Gewichtungen:
 
@@ -578,8 +575,7 @@ des überbetrieblichen Kurses dürfen als Hilfsmittel verwendet werden.
 Berufliche Grundbildung Mikrozeichnerin/
 Mikrozeichner mit EFZ. V des SBFI
 
-Der Qualifikationsbereich beinhaltet möglichst alle Handlungskompetenzbereiche und umfasst die folgenden Positionen mit den nachstehenden
-Gewichtungen:
+Der Qualifikationsbereich beinhaltet möglichst alle Handlungskompetenzbereiche und umfasst die folgenden Positionen mit den nachstehenden Gewichtungen:
 Position
 
 Handlungskompetenzbereich
@@ -650,7 +646,7 @@ schriftlich
 30 %
 20 %
 
-Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20065 über die Mindestvorschriften für die
+Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20068 über die Mindestvorschriften für die
 Allgemeinbildung in der beruflichen Grundbildung.
 
 2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
@@ -661,8 +657,6 @@ Art. 19
 Bestehen, Notenberechnung, Notengewichtung
 
 1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
-
-5
 
 a.
 
@@ -678,6 +672,12 @@ c.
 
 die Gesamtnote mindestens 4 beträgt.
 
+2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
+
+gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und
+der gewichteten Erfahrungsnote.
+8
+
 SR 412.101.241
 
 9
@@ -686,10 +686,6 @@ SR 412.101.241
 
 Berufsbildung
 
-2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
-
-gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und
-der gewichteten Erfahrungsnote.
 3 Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
 
 der Noten für:
@@ -707,10 +703,9 @@ halbe Note gerundete Mittel aus der Summe der 8 Semesterzeugnisnoten.
 5 Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note
 
 gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
-6 Für
+6 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
 
-die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt
-gewichtet:
+tet:
 a.
 
 Teilprüfung: 15 %;
@@ -737,7 +732,6 @@ Wiederholungen
 
 1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
 2 Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit
-
 zu wiederholen.
 3 Der Qualifikationsbereich Teilprüfung muss spätestens mit der Abschlussprüfung
 
@@ -748,9 +742,9 @@ kenntnissen wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird d
 Unterricht in den Berufskenntnissen während mindestens 2 Semestern wiederholt, so
 zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 5 Wird die Abschlussprüfung ohne erneuten Besuch des überbetrieblichen Kurses
-
 wiederholt, so wird die bisherige Note beibehalten. Wird der überbetriebliche Kurs
 wiederholt, so zählt für die Berechnung der Erfahrungsnote nur die neue Note.
+
 Art. 21
 
 Spezialfall
@@ -758,21 +752,17 @@ Spezialfall
 1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
 
 Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+2 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+a.
 
 10
 
+Teilprüfung: 20 %;
+
 Berufliche Grundbildung Mikrozeichnerin/
 Mikrozeichner mit EFZ. V des SBFI
-
-412.101.222.16
-
-2 Für
-
-die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt
-gewichtet:
-a.
-
-Teilprüfung: 20 %;
 
 b.
 
@@ -786,9 +776,13 @@ d.
 
 Allgemeinbildung: 20 %.
 
+412.101.222.16
+
 9. Abschnitt: Ausweise und Titel
 Art. 22
-1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis (EFZ).
+1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössi-
+
+sche Fähigkeitszeugnis (EFZ).
 2 Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Mikrozeich-
 
 nerin EFZ» oder «Mikrozeichner EFZ» zu führen.
@@ -838,21 +832,18 @@ Kantone.
 2 Die Sprachregionen müssen gebührend vertreten sein.
 3 Die Fachrichtungen müssen gebührend vertreten sein.
 4 Die Kommission konstituiert sich selbst.
+5 Sie hat insbesondere folgende Aufgaben:
 
+a.
+
+Sie überprüft die Bildungsverordnung und den Bildungsplan laufend, mindestens aber alle fünf Jahre, auf wirtschaftliche, technologische, ökologische
 11
 
 412.101.222.16
 
 Berufsbildung
 
-5 Sie hat insbesondere folgende Aufgaben:
-
-a.
-
-Sie überprüft die Bildungsverordnung und den Bildungsplan laufend, mindestens aber alle fünf Jahre, auf wirtschaftliche, technologische, ökologische
-und didaktische Entwicklungen. Dabei berücksichtigt sie allfällige neue
-organisatorische Aspekte der beruflichen Grundbildung.
-
+und didaktische Entwicklungen. Dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
 b.
 
 Sie ersucht die zuständige Organisation der Arbeitswelt, dem SBFI Änderungen der Verordnung zu beantragen, sofern die beobachteten Entwicklungen eine Änderung der Verordnung erfordern.
@@ -882,7 +873,6 @@ Uhrenindustrie (CP).
 kung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft
 übertragen, namentlich wenn die Qualität oder die Durchführung des überbetrieblichen Kurses nicht mehr gewährleistet ist.
 3 Die Kantone regeln mit der Trägerschaft die Organisation und Durchführung des
-
 überbetrieblichen Kurses.
 4 Die zuständigen Behörden der Kantone haben jederzeit Zutritt zum Kurs.
 
@@ -893,32 +883,32 @@ Aufhebung anderer Erlasse
 
 1 Es werden aufgehoben:
 
-6
-7
-
-12
-
 a.
 
-das Reglement vom 30. Januar 20026 über die Ausbildung und die Lehrabschlussprüfung der Mikrozeichnerin oder des Mikrozeichners;
+das Reglement vom 30. Januar 20029 über die Ausbildung und die Lehrabschlussprüfung der Mikrozeichnerin oder des Mikrozeichners;
 
 b.
 
-der Lehrplan vom 30. Januar 20027 für den beruflichen Unterricht der
-Mikrozeichnerin oder des Mikrozeichners.
-
-BBl 2002 4351
-BBl 2002 4351
-
-Berufliche Grundbildung Mikrozeichnerin/
-Mikrozeichner mit EFZ. V des SBFI
-
-412.101.222.16
+der Lehrplan vom 30. Januar 200210 für den beruflichen Unterricht der Mikrozeichnerin oder des Mikrozeichners.
 
 2 Die Genehmigung des Reglements vom 30. Januar 2002 über die Einführungskurse
 
 für Mikrozeichnerin oder Mikrozeichner wird widerrufen.
+
+9
+10
+
+12
+
+BBl 2002 4676
+BBl 2002 4676
+
+Berufliche Grundbildung Mikrozeichnerin/
+Mikrozeichner mit EFZ. V des SBFI
+
 Art. 26
+
+412.101.222.16
 
 Übergangsbestimmungen
 
@@ -926,6 +916,7 @@ Art. 26
 
 die ihre Bildung als Mikrozeichnerin oder Mikrozeichner vor dem
 1. Februar 2015 begonnen haben, schliessen sie nach bisherigem Recht ab.
+
 2 Wer das Qualifikationsverfahren mit Abschlussprüfung für Mikrozeichnerin oder
 
 Mikrozeichner bis zum 31. Dezember 2020 wiederholt, kann verlangen, nach altem
