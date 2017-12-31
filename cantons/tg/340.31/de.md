@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "340.31"
 title: "Verordnung des Regierungsrates über den Justizvollzug"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/340.31/versions/1212/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/340.31/versions/1614/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17940"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über den Justizvollzug
 
-(Justizvollzugsverordnung)
+(Justizvollzugsverordnung; JVV)
 
-vom 12.12.2006 (Stand 01.01.2016)
+vom 12.12.2006 (Stand 01.01.2018)
 
 # 1. Geltungsbereich, Behörden und Einrichtungen
 
@@ -39,6 +39,8 @@ vom 12.12.2006 (Stand 01.01.2016)
 
 <sup>3</sup> Es verkehrt mit den privaten Institutionen, welche Strafen und Massnahmen vollziehen. \*
 
+<sup>4</sup> Bei Bedarf kann es in Straf- oder Massnahmenvollzugsfällen und bei eingewiesenen Personen die Fachstelle Gefahrenabwehr und Bedrohungsmanagement (GABM) der Kantonspolizei beiziehen. \*
+
 ###### § 4 Vollzugs- und Bewährungsdienste \*
 
 <sup>1</sup> Die Vollzugs- und Bewährungsdienste \*
@@ -52,7 +54,12 @@ vom 12.12.2006 (Stand 01.01.2016)
 - 5. \* befassen sich mit der Sanierung der finanziellen Verhältnisse der Betreuten;
 - 6. \* klären auf Verlangen von Gerichten und Vollzugsbehörden die soziale Situation ab und erstatten Bericht;
 - 7. \* können freiwillige Helferinnen und Helfer einsetzen;
-- 8. \* können bei Bedarf Lernprogramme und Kurse anbieten.
+- 8. \* können bei Bedarf Lernprogramme und Kurse anbieten;
+- 9. \* sind Vollzugsstelle für die elektronische Überwachung (electronic Monitoring).
+
+###### § 4a \* Migrationsamt
+
+<sup>1</sup> Landesverweisungen nach Artikel 66a ff. StGB werden durch das Migrationsamt vollzogen. Dem Migrationsamt obliegen die in diesem Zusammenhang anfallenden Aufgaben und Entscheide.
 
 ###### § 5 Jugendanwaltschaft
 
@@ -186,7 +193,7 @@ vom 12.12.2006 (Stand 01.01.2016)
 
 <sup>1</sup> Entweichungen von inhaftierten Personen sind dem Polizeikommando zur Fahndung und Zuführung zu melden. Dem Departement und der einweisenden Behörde ist Bericht zu erstatten. \*
 
-## 2.2. Arbeits- und Wohnexternat
+## 2.2. Arbeits- und Wohnexternat, elektronische Überwachung \*
 
 ###### § 22 Grundsatz
 
@@ -296,6 +303,49 @@ vom 12.12.2006 (Stand 01.01.2016)
 
 <sup>2</sup> Ein Gesuch um Reduktion oder Erlass des Kostenbeitrags hat die eingewiesene Person bei den Vollzugs- und Bewährungsdiensten einzureichen. \*
 
+###### § 35a \* Elektronische Überwachung anstelle des Arbeitsexternats oder des Arbeits- und Wohnexternats
+
+<sup>1</sup> Anstelle des Arbeitsexternats oder des Arbeits- und Wohnexternats können die Vollzugs- und Bewährungsdienste auf Gesuch der eingewiesenen Person für die Dauer von drei bis zwölf Monaten die elektronische Überwachung anordnen, wenn:
+
+- 1. nicht zu erwarten ist, dass die eingewiesene Person flieht oder weitere Straftaten begeht;
+- 2. eine Arbeit oder eine anerkannte Ausbildung mit einem Beschäftigungsumfang von mindestens 20 Stunden pro Woche durch eine schriftliche Bestätigung der Arbeits- oder Ausbildungsstätte gesichert ist. Haus-, Erziehungsarbeit oder Arbeitsloseneinsatzprogramme sind gleichgestellt;
+- 3. die eingewiesene Person über eine geeignete, dauerhafte Unterkunft verfügt und diese die elektronische Datenübertragung des Überwachungsgerätes mittels Festnetzanschluss oder Mobilfunkempfang zulässt;
+- 4. die Zustimmung der in derselben Wohnung lebenden erwachsenen Personen vorliegt. Diese Zustimmung muss zugleich das Einverständnis beinhalten, dass der zuständigen Vollzugsbehörde während der Dauer des Vollzugs jederzeit auch ohne Voranmeldung Zutritt gewährt wird;
+- 5. die eingewiesene Person dem Vollzugs- und Wochenplan während des Vollzugs zustimmt und ihr Einverständnis erklärt, dass der zuständigen Vollzugsbehörde jederzeit auch ohne Voranmeldung Zutritt zur Unterkunft gewährt wird;
+- 6. die eingewiesene Person die Lebenshaltungs- und Mietkosten bezahlen kann und den Nachweis für eine Privathaftpflichtversicherung erbringt;
+- 7. keine beruflichen, familiären oder anderen wichtigen Gründe vorliegen, die gegen eine elektronische Überwachung sprechen;
+- 8. die nötige Betreuung und Überwachung im Wohnkanton sichergestellt werden kann.
+
+<sup>2</sup> Ein direkter Übertritt aus dem offenen Vollzug ist nur ausnahmsweise möglich, wenn:
+
+- 1. sich die eingewiesene Person bei der Gesuchseinreichung über einen bestehenden, stabilen Empfangsraum ausweisen kann;
+- 2. hinreichende Gewähr besteht, dass sie auch ohne das zusätzliche Übungsfeld des Arbeitsexternats den erhöhten Anforderungen gewachsen ist und mit den zusätzlichen Freiheiten verantwortungsbewusst umgehen kann.
+
+<sup>3</sup> Während der elektronischen Überwachung wohnt die eingewiesene Person in einer Unterkunft ausserhalb der Vollzugseinrichtung. Pro Arbeitstag stehen ihr maximal 14 Stunden ausserhalb der Unterkunft zur Verfügung, namentlich für:
+
+- 1. Arbeit, Beschäftigung, Ausbildung und Freizeit (eingeschlossen Sport und andere Aktivitäten);
+- 2. Einkäufe, Arztbesuche, Behördengänge;
+- 3. Teilnahme an Einzel- und Gruppentherapien.
+
+An arbeits- oder ausbildungsfreien Tagen, namentlich an Samstagen, Sonntagen und Feiertagen, können der eingewiesenen Person maximal 48 Stunden freie Zeit gewährt werden.
+
+<sup>4</sup> Die Bewährungs- und Vollzugsdienste können der eingewiesenen Person Weisungen erteilen. Diese sind schriftlich anzuordnen und zu begründen.
+
+<sup>5</sup> Hält die eingewiesene Person ihre Pflichten gemäss Bewilligung oder Vollzugsplan nicht ein, brechen die Bewährungs- und Vollzugsdienste die elektronische Überwachung nach vorausgegangener Ermahnung ab und entscheiden, in welchem Regime der Vollzug weitergeführt wird. Bei leichtem Verschulden kann auf den Abbruch verzichtet werden und stattdessen die freie Zeit der eingewiesenen Person eingeschränkt oder zusätzliche Auflagen gemacht werden. Auf eine vorangehende Ermahnung kann bei schweren oder wiederholten leichten Verstössen verzichtet werden, insbesondere wenn die eingewiesene Person:
+
+- 1. die Zeit ausserhalb der Unterkunft missbraucht;
+- 2. den Vollzugs- beziehungsweise Wochenplan missachtet;
+- 3. Drogen besitzt, konsumiert oder weitergibt;
+- 4. gegen eine allfällige Auflage, namentlich zur Absolvierung einer Therapie oder zur Alkoholabstinenz, verstösst;
+- 5. die Überwachungsgeräte manipuliert oder zu manipulieren versucht;
+- 6. die Bezahlung des Vorschusses oder der Kostenbeteiligung verweigert.
+
+Wird gegen die eingewiesene Person eine Strafuntersuchung eingeleitet, kann die elektronische Überwachung abgebrochen werden.
+
+<sup>6</sup> Das Disziplinarwesen nach den Bestimmungen des Abschnittes 7 dieser Verordnung ist sinngemäss anwendbar.
+
+<sup>7</sup> Die eingewiesene Person entrichtet einen Kostenbeitrag an die Vollzugskosten und stellt diesen mit regelmässigen Vorschüssen sicher. Die Höhe der Kostenbeteiligung und der Barvorschüsse werden von den Vollzugs- und Bewährungsdiensten festgelegt. Die Vollzugs- und Bewährungsdienste können den Kostenbeitrag ganz oder teilweise erlassen, wenn die eingewiesene Person darum ersucht und ihre Notlage nachweist, insbesondere wenn die Erfüllung gesetzlicher Unterhalts- oder Unterstützungspflichten beeinträchtigt würde.
+
 ## 2.3. Bedingte Entlassung
 
 ###### § 36 Probezeit
@@ -318,7 +368,7 @@ vom 12.12.2006 (Stand 01.01.2016)
 
 ###### § 39 Einleitung des Verfahrens
 
-<sup>1</sup> Die bedingte Entlassung wird auf Gesuch der rechtskräftig verurteilten Person oder von Amtes wegen geprüft. Die Vollzugseinrichtung reicht einen Führungsbericht ein und gibt Empfehlungen ab. \*
+<sup>1</sup> Die bedingte Entlassung wird auf Gesuch der rechtskräftig verurteilten Person oder von Amtes wegen geprüft. Die Vollzugseinrichtung reicht einen Führungsbericht ein und gibt Empfehlungen ab. Im Vollzug durch elektronische Überwachung tritt anstelle des Berichts der Vollzugseinrichtung der Bericht der für den Vollzug mittels elektronischer Überwachung zuständigen Behörde und bei der gemeinnützigen Arbeit das Stundenkontrollblatt des Einsatzbetriebs. \*
 
 <sup>2</sup> Wird die Anordnung der Bewährungshilfe oder die Erteilung von Weisungen beantragt oder für den Entscheid vorgesehen oder hat die für die Bewährungshilfe zuständige Stelle die verurteilte Person bereits betreut, unterbreiten die Vollzugseinrichtung oder die Vollzugs- und Bewährungsdienste Gesuch und Bericht der für die Bewährungshilfe beziehungsweise die Weisungskontrolle des Vollzugskantons zuständigen Stelle zur Vernehmlassung. An Stelle einer Vernehmlassung kann auch ein Bericht eingeholt werden. \*
 
@@ -346,15 +396,31 @@ vom 12.12.2006 (Stand 01.01.2016)
 
 ###### § 44 Grundsatz
 
-<sup>1</sup> Die Vollzugs- und Bewährungsdienste bestimmen Art und Form der zu leistenden gemeinnützigen Arbeit. Die mit der gemeinnützigen Arbeit verbundene Belastung muss mit jener anderer Strafen insgesamt vergleichbar sein. \*
+<sup>1</sup> Freiheitsstrafen, Bussen und Geldstrafen können auf Gesuch der verurteilten Person in der Form der gemeinnützigen Arbeit vollzogen werden, wenn: \*
 
-<sup>2</sup> Die Vollzugs- und Bewährungsdienste bestimmen den Zeitraum, innerhalb welchem die verurteilte Person die gemeinnützige Arbeit zu leisten hat. Sie können die gemeinnützige Arbeit mit Auflagen und Bedingungen verbinden. \*
+- 1. \* keine Fluchtgefahr besteht;
+- 2. \* nicht zu erwarten ist, dass die verurteilte Person weitere Straftaten begeht;
+- 3. \* die verurteilte Person ein Aufenthaltsrecht in der Schweiz hat;
+- 4. \* keine Landesverweisung gemäss Artikel 66a ff. StGB[^9] besteht;
+- 5. \* die verurteilte Person Gewähr bietet, dass die Rahmenbedingungen der Vollzugsbehörde und des Einsatzbetriebes eingehalten werden;
+- 6. \* die verurteilte Person einwilligt, die Straftatbestände, welche der Verurteilung zu Grunde liegen, an den Einsatzbetrieb bekanntzugeben.
 
-<sup>3</sup> Die verurteilte Person trägt die persönlichen Aufwendungen zur Erbringung der gemeinnützigen Arbeit, wie namentlich die Auslagen für Arbeitsweg und Verpflegung.
+<sup>2</sup> Die Zulassung setzt voraus, dass die ausgefällte Strafe oder die Gesamtdauer der gemeinsam zu vollziehenden Strafen \*
+
+- 1. \* nicht mehr als sechs Monate beträgt; angerechnete Untersuchungs- oder Sicherheitshaft wird bei der Berechnung nicht berücksichtigt (Bruttoprinzip), oder
+- 2. \* mehr als sechs Monate beträgt, unter Berücksichtigung der angerechneten Untersuchungs- oder Sicherheitshaft jedoch nicht mehr als sechs Monate zu vollziehen sind (Nettoprinzip).
+
+Bei teilbedingten Strafen ist die Gesamtdauer der Strafe (bedingter und unbedingter Teil) massgeblich.
+
+<sup>3</sup> Gemeinnützige Arbeit ist nicht mehr möglich, wenn die Busse oder Geldstrafe nicht bezahlt und der Vollzug der Ersatzfreiheitsstrafe angeordnet wurde. \*
+
+<sup>4</sup> Vier Stunden gemeinnütziger Arbeit entsprechen einem Tag Freiheitsstrafe, einem Tagessatz Geldstrafe oder einem Tag Ersatzfreiheitsstrafe bei Bussen. \*
+
+<sup>5</sup> Die verurteilte Person leistet pro Woche in der Regel mindestens acht Stunden gemeinnützige Arbeit. Sie trägt die persönlichen Aufwendungen zur Erbringung der gemeinnützigen Arbeit selber, namentlich die Auslagen für Arbeitsweg und Verpflegung. \*
 
 ###### § 45 Verfahren
 
-<sup>1</sup> Das Verhältnis zwischen den Vollzugs- und Bewährungsdiensten, der verurteilten Person und der arbeitgebenden Institution wird in der Regel in einer Vereinbarung festgelegt. Diese enthält: \*
+<sup>1</sup> Die verurteilte Person hat innert der von der zuständigen Behörde gesetzten Frist ein Gesuch um Bewilligung der gemeinnützigen Arbeit einzureichen. Verurteilte Personen mit ausländischer Staatsangehörigkeit reichen zusätzlich einen Nachweis über ihr Aufenthaltsrecht in der Schweiz ein. Das Verhältnis zwischen den Vollzugs- und Bewährungsdiensten, der verurteilten Person und der arbeitgebenden Institution wird in der Regel in einer Vereinbarung festgelegt. Diese enthält: \*
 
 - 1. Name der verurteilten Person;
 - 2. Name der arbeitgebenden Institution;
@@ -372,9 +438,13 @@ vom 12.12.2006 (Stand 01.01.2016)
 
 <sup>1</sup> Die Vollzugs- und Bewährungsdienste überwachen die Ausführung der gemeinnützigen Arbeit. Sie können Kontrollen am Arbeitsplatz durchführen. \*
 
+<sup>2</sup> Auf Anordnung durch die Vollzugs- und Bewährungsdienste hat die verurteilte Person an regelmässig stattfindenden Vollzugsgesprächen teilzunehmen. \*
+
 ###### § 48 Informationspflicht
 
 <sup>1</sup> Die arbeitgebende Institution informiert die Vollzugs- und Bewährungsdienste über jegliche Verletzung der Arbeitspflicht oder über Vorkommnisse, die die verurteilte Person während der Erfüllung ihrer Aufgaben verursacht oder erleidet. \*
+
+<sup>2</sup> Die arbeitgebende Institution ist verpflichtet, die von der verurteilten Person erbrachte Arbeitsleistung auf einem Stundenkontrollblatt zu protokollieren. \*
 
 ###### § 49 Haftung
 
@@ -384,64 +454,169 @@ vom 12.12.2006 (Stand 01.01.2016)
 
 ###### § 50 Abbruch der gemeinnützigen Arbeit
 
-<sup>1</sup> Die gemeinnützige Arbeit wird abgebrochen, wenn die verurteilte Person:
+<sup>1</sup> Die gemeinnützige Arbeit wird nach vorausgegangener Ermahnung abgebrochen, wenn die verurteilte Person die festgelegten Bedingungen und Auflagen nicht einhält oder die gemeinnützige Arbeit nicht innerhalb der gesetzten Frist leistet. Auf eine vorangehende Ermahnung kann bei Dringlichkeit oder aus wichtigen Gründen verzichtet werden, namentlich wenn \*
 
-- 1. auf die Weiterführung der gemeinnützigen Arbeit verzichtet;
-- 2. den Einsatzplan der Institution trotz Mahnung nicht einhält;
-- 3. die gemeinnützige Arbeit trotz Mahnung nicht entsprechend den Abmachungen oder Auflagen leistet.
+- 1. \* der ordnungsgemässe Betrieb des Einsatzbetriebes gefährdet ist, oder
+- 2. \* aufgrund des Verhaltens der verurteilten Person ein ordentlicher Abschluss der gemeinnützigen Arbeit nicht erwartet werden kann.
+- 3. \* …
 
-<sup>2</sup> Zuständig für die Erteilung von Mahnungen sind die Vollzugs- und Bewährungsdienste. \*
+Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der Vollzug der gemeinnützigen Arbeit unterbrochen oder abgebrochen werden.
 
-<sup>3</sup> Sie beantragen dem zuständigen Gericht die Umwandlung in eine Geld- oder Freiheitsstrafe beziehungsweise die Vollstreckung der Busse. \*
+<sup>2</sup> Zuständig für die Erteilung von Ermahnungen sind die Vollzugs- und Bewährungsdienste. \*
+
+<sup>3</sup> Das Hinzukommen einer Ersatzfreiheitsstrafe für eine Busse oder Geldstrafe während des laufenden Vollzugs der gemeinnützigen Arbeit hat in der Regel deren Abbruch zur Folge. Sind die persönlichen Voraussetzungen der verurteilten Person für die bewilligte, laufende Vollzugsform der gemeinnützigen Arbeit nicht mehr erfüllt oder verzichtet die verurteilte Person auf die besondere Vollzugsform, wird der Vollzug der gemeinnützigen Arbeit abgebrochen. \*
+
+<sup>4</sup> Bei einem Abbruch der gemeinnützigen Arbeit erfolgt die Weiterverbüssung der Strafe im offenen oder geschlossenen Normalvollzug oder – sofern die Voraussetzungen erfüllt sind – in Form der Halbgefangenschaft. Bei freiwilligem Verzicht ist Halbgefangenschaft grundsätzlich ausgeschlossen. Bussen und Geldstrafen werden vollstreckt. \*
+
+<sup>5</sup> Bei mehreren zu vollziehenden Strafen wird die geleistete gemeinnützige Arbeit anteilsmässig an die Freiheitsstrafe angerechnet. Von dieser Regel kann abgewichen werden, wenn der Eintritt der Verjährung droht. Die Anrechnung erfolgt dann bei denjenigen Bussen, Geldstrafen oder Freiheitsstrafen, die zuerst verjähren. \*
 
 ## 3.2. Halbgefangenschaft
 
 ###### § 51 Grundsatz
 
-<sup>1</sup> Freiheitsstrafen bis zu einer Gesamtdauer von einem Jahr werden in Form der Halbgefangenschaft vollzogen, wenn:
+<sup>1</sup> Freiheitsstrafen können in Form der Halbgefangenschaft vollzogen werden, wenn: \*
 
 - 1. keine Fluchtgefahr besteht;
-- 2. keine Gefahr besteht, dass die verurteilte Person weitere Straftaten begeht;
-- 3. die verurteilte Person ein Anwesenheitsrecht in der Schweiz hat;
-- 4. die verurteilte Person während der Strafverbüssung ihrer bisherigen Arbeit oder einer anerkannten Ausbildung mit einem Beschäftigungsgrad von wenigstens 50 Prozent nachgehen kann. Haus- und Erziehungsarbeit sowie Arbeitsloseneinsatzprogramme sind gleichgestellt;
-- 5. die verurteilte Person Gewähr bietet, dass sie die Rahmenbedingungen der Halbgefangenschaft und die Hausordnung der Vollzugseinrichtung einhält.
+- 2. \* nicht zu erwarten ist, dass die verurteilte Person weitere Straftaten begeht;
+- 3. \* die verurteilte Person ein Aufenthaltsrecht in der Schweiz und das Recht hat, einer Arbeit nachzugehen oder eine Ausbildung absolvieren zu dürfen;
+- 4. \* die verurteilte Person während der Strafverbüssung ihrer bisherigen Arbeit oder einer anerkannten Ausbildung mit einem Beschäftigungsumfang von mindestens 20 Stunden pro Woche nachgehen kann. Haus- und Erziehungsarbeit sowie Arbeitsloseneinsatzprogramme sind gleichgestellt.
+- 5. \* die verurteilte Person Gewähr bietet, dass sie die Rahmenbedingungen der Halbgefangenschaft und die Hausordnung der Vollzugseinrichtung einhält;
+- 6. \* keine Landesverweisung gemäss Artikel 66a ff. StGB[^10] besteht;
+- 7. \* dem Vollzug in dieser Form keine betrieblichen Gründe entgegenstehen.
 
-<sup>2</sup> Für die Zulassung ist die Dauer der vom Gericht ausgesprochenen Gesamtstrafe massgebend. Untersuchungs- und Sicherheitshaft sowie die im vorzeitigen Strafvollzug oder wegen Anrechung von Massnahmenvollzug entstandene Strafzeit werden nicht abgezogen; vorbehalten bleiben Reststrafen im Sinne von Artikel 79 Absatz 1 StGB[^9] von weniger als sechs Monaten. Verschiedene Freiheitsstrafen werden gemeinsam vollzogen und deren Dauer zusammengerechnet.
+<sup>2</sup> Die Zulassung setzt voraus, dass die ausgefällte Strafe oder die Gesamtdauer der gemeinsam zu vollziehenden Strafen \*
 
-<sup>3</sup> Die verurteilte Person setzt die bisherige Arbeit oder die begonnene Ausbildung während des Vollzugs fort und verbringt die Ruhe- und Freizeit in der Anstalt.
+- 1. \* nicht mehr als zwölf Monate beträgt; angerechnete Untersuchungs- oder Sicherheitshaft wird bei der Berechnung nicht berücksichtigt (Bruttoprinzip), oder
+- 2. \* mehr als zwölf Monate beträgt, unter Berücksichtigung der angerechneten Untersuchungs- oder Sicherheitshaft jedoch nicht mehr als sechs Monate zu vollziehen sind (Nettoprinzip).
+
+Bei teilbedingten Strafen ist der unbedingte Teil massgeblich.
+
+<sup>3</sup> Die verurteilte Person setzt die bisherige Arbeit oder die begonnene Ausbildung während des Vollzugs fort und verbringt die Ruhe- und Freizeit in der Vollzugseinrichtung. \*
 
 ###### § 52 Verfahren
 
-<sup>1</sup> Die verurteilte Person hat innert der von den Vollzugs- und Bewährungsdiensten gesetzten Frist ein Gesuch um Bewilligung der Halbgefangenschaft sowie eine Bestätigung des Arbeitgebers, einen Ausweis für eine selbständige Erwerbstätigkeit oder eine Ausbildungsbescheinigung jeweils mit Angabe von Arbeitsort oder Ausbildungsstätte und Arbeits- oder Unterrichtszeiten einzureichen. \*
+<sup>1</sup> Die verurteilte Person hat innert der von den Vollzugs- und Bewährungsdiensten gesetzten Frist ein Gesuch um Bewilligung der Halbgefangenschaft sowie eine Bestätigung des Arbeitgebers oder den Arbeitsvertrag sowie eine aktuelle Lohnabrechnung, einen Nachweis über die selbständige Erwerbstätigkeit oder eine Ausbildungsbescheinigung jeweils mit Angabe von Arbeitsort oder Ausbildungsstätte und Arbeits- oder Unterrichtszeiten einzureichen. Verurteilte Personen mit ausländischer Staatsangehörigkeit reichen zusätzlich einen Nachweis über ihr Aufenthaltsrecht in der Schweiz und ihre Berechtigung für eine Ausbildung oder zur Ausübung einer Erwerbstätigkeit ein, wenn sich diese aus dem Aufenthaltstitel nicht eindeutig ergibt. \*
 
 <sup>2</sup> Die Vollzugs- und Bewährungsdienste entscheiden über den Abschluss einer Vollzugsvereinbarung beziehungsweise über die Bewilligung der Halbgefangenschaft. Die Bewilligung kann unter Bedingungen und Auflagen erteilt werden. \*
 
 <sup>3</sup> Die Vollzugs- und Bewährungsdienste legen den Termin des Strafantritts fest und bestimmen den Vollzugsort. Dabei nehmen sie auf den Wohn- und Arbeits- oder Ausbildungsort der verurteilten Person Rücksicht. \*
 
-###### § 53 Kostgeld
+###### § 53 Vollzugskosten \*
 
-<sup>1</sup> Die verurteilte Person behält ihren Arbeitserwerb. Sie entrichtet ein Kostgeld und stellt dieses mit regelmässigen Barvorschüssen sicher.
+<sup>1</sup> Die verurteilte Person behält ihren Arbeitserwerb. Sie entrichtet einen Kostenbeitrag an die Vollzugskosten und stellt diesen mit regelmässigen Vorschüssen sicher. \*
 
-<sup>2</sup> Die Höhe der Barvorschüsse werden von den Vollzugs- und Bewährungsdiensten festgelegt. \*
+<sup>2</sup> Die Höhe der Kostenbeteiligung und der Vorschüsse werden von den Vollzugs- und Bewährungsdiensten festgelegt. \*
 
 <sup>3</sup> Die Vollzugs- und Bewährungsdienste können den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person darum ersucht und ihre Notlage nachweist, insbesondere wenn die Erfüllung gesetzlicher Unterhalts- oder Unterstützungspflichten beeinträchtigt würde. \*
 
 ###### § 54 Unterbringung
 
-<sup>1</sup> Die Vollzugseinrichtung erstellt zusammen mit der verurteilten Person den Vollzugsplan. Er enthält insbesondere die auf die Arbeitszeit abgestimmte Aus- und Einrückungszeit.
+<sup>1</sup> Die Vollzugseinrichtung erstellt zusammen mit der verurteilten Person den Vollzugsplan. Er enthält insbesondere die auf die Arbeitszeit abgestimmte Aus- und Einrückungszeit. Pro Arbeitstag steht der verurteilten Person ausserhalb der Vollzugseinrichtung ein Zeitfenster von maximal 14 Stunden zur Verfügung für Arbeit, Beschäftigung, Ausbildung, Verpflegung, Einkäufe, Arztbesuche, Behördengänge sowie Teilnahme an Einzel- und Gruppentherapien ausserhalb der Vollzugseinrichtung. Pro Woche hat die verurteilte Person wenigstens einen Tag in der Vollzugseinrichtung zu verbringen. Die weitere Vollzugsplanung richtet sich nach den Richtlinien der Ostschweizer Strafvollzugskommission für die Vollzugsplanung. \*
 
 <sup>2</sup> Im Übrigen richtet sich der Vollzug nach der Hausordnung der Vollzugseinrichtung.
 
+<sup>3</sup> Urlaub und Ausgang werden gemäss den Richtlinien der Ostschweizer Strafvollzugskommission für die besonderen Vollzugsformen und den Richtlinien über die Ausgangs- und Urlaubsgewährung bewilligt. \*
+
+<sup>4</sup> Die Vollzugs- und Bewährungsdienste können beim Arbeitgeber und bei den Verantwortlichen der Ausbildungsstätte oder des Arbeitsloseneinsatzprogrammes jederzeit Informationen über die Tätigkeit der verurteilten Person einholen. \*
+
 ###### § 55 Abbruch
 
-<sup>1</sup> Die Halbgefangenschaft wird abgebrochen und die Strafe ist im Normalvollzug zu verbüssen, wenn die verurteilte Person:
+<sup>1</sup> Die Halbgefangenschaft wird nach vorausgegangener Ermahnung abgebrochen, wenn die verurteilte Person ihre Pflichten gemäss Bewilligung oder Vollzugsplan nicht einhält. Bei leichtem Verschulden kann auf den Abbruch verzichtet und die verurteilte Person stattdessen ermahnt werden. Vorbehalten bleibt die Anordnung von Disziplinarmassnahmen durch die Vollzugseinrichtung. \*
 
-- 1. die Voraussetzungen nach § 51 bei Strafantritt oder während des Strafvollzugs nicht mehr erfüllt, insbesondere, wenn sie die Zeit ausserhalb der Vollzugseinrichtung missbraucht, nicht oder trotz Ermahnung verspätet einrückt, in alkoholisiertem Zustand oder unter Drogeneinfluss einrückt oder in der Vollzugseinrichtung Alkohol oder Drogen besitzt, konsumiert oder weitergibt;
-- 2. die Leistung des Barvorschusses oder die Zahlung des Kostgeldes verweigert.
+<sup>2</sup> Auf eine vorangehende Mahnung kann bei schweren oder wiederholten leichten Verstössen verzichtet werden, insbesondere wenn die verurteilte Person: \*
 
-<sup>2</sup> Bei leichtem Verschulden kann von einem Widerruf der Bewilligung Umgang genommen werden. Ebenso kann von einem Widerruf Umgang genommen werden, wenn die verurteilte Person nach unverschuldetem Verlust der Beschäftigung während des Strafvollzugs innerhalb von vierzehn Tagen eine andere geeignete Einsatzmöglichkeit findet, sofern die Betreuung und Überwachung während der Beschäftigungslosigkeit gewährleistet sind.
+- 1. \* die Zeit ausserhalb der Vollzugseinrichtung missbraucht;
+- 2. \* die Ein- und Ausrückungszeiten missachtet;
+- 3. \* Drogen besitzt, konsumiert oder weitergibt;
+- 4. \* gegen eine allfällige Auflage, namentlich zur Absolvierung einer Therapie oder zur Einhaltung einer Abstinenz, verstösst;
+- 5. \* die Bezahlung des Vorschusses oder der Kostenbeteiligung verweigert.
 
-<sup>3</sup> Disziplinarmassnahmen bleiben vorbehalten. Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der Vollzug der Halbgefangenschaft unterbrochen und bei einer Verurteilung abgebrochen werden.
+<sup>3</sup> Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der Vollzug der Halbgefangenschaft unterbrochen oder abgebrochen werden. \*
+
+<sup>4</sup> Bei einem unverschuldeten teilweisen oder ganzen Verlust der Arbeit, Ausbildung oder Beschäftigung kann von einem Abbruch der Halbgefangenschaft abgesehen werden, sofern die verurteilte Person innerhalb von 14 Tagen eine andere geeignete Tätigkeit findet sowie in dieser Übergangszeit deren Betreuung und Überwachung sichergestellt sind. \*
+
+<sup>5</sup> Bei einem Abbruch der Halbgefangenschaft erfolgt die Weiterverbüssung der Strafe im offenen oder geschlossenen Normalvollzug. \*
+
+## 3.3. Elektronische Überwachung \*
+
+###### § 55a \* Grundsatz
+
+<sup>1</sup> Freiheitsstrafen oder Ersatzfreiheitsstrafen können in Form der elektronischen Überwachung vollzogen werden, wenn:
+
+- 1. keine Fluchtgefahr besteht;
+- 2. zu erwarten ist, dass die verurteilte Person keine weiteren Straftaten begeht;
+- 3. die verurteilte Person ein Aufenthaltsrecht in der Schweiz und das Recht hat, einer Arbeit nachzugehen oder eine Ausbildung absolvieren zu dürfen;
+- 4. keine Landesverweisung gemäss Artikel 66a ff. StGB[^11] besteht;
+- 5. die verurteilte Person während der Strafverbüssung ihrer bisherigen Arbeit oder einer anerkannten Ausbildung mit einem Beschäftigungsumfang von mindestens 20 Stunden pro Woche nachgehen kann. Haus- und Erziehungsarbeit sowie Arbeitsloseneinsatzprogramme sind gleichgestellt. Der verurteilten Person kann auch eine Arbeit mit einem Beschäftigungsumfang von mindestens 20 Stunden pro Woche zugewiesen werden, wobei kein Anspruch auf eine solche Zuweisung besteht;
+- 6. die verurteilte Person Gewähr bietet, dass die Vollzugsbedingungen eingehalten werden;
+- 7. die verurteilte Person über eine geeignete, dauerhafte Unterkunft verfügt. Als Unterkunft kann auch ein Wohnheim oder eine ähnliche, auf eine dauerhafte Unterbringung ausgerichtete Wohnform in Frage kommen, sofern sie für den Vollzug durch elektronische Überwachung geeignet ist und die Zustimmung der Institutionsleitung vorliegt. Diese Zustimmung beinhaltet zugleich das Einverständnis, dass der zuständigen Vollzugsbehörde während der Dauer des Vollzugs jederzeit auch ohne Voranmeldung Zutritt gewährt wird;
+- 8. die dauerhafte Unterkunft die elektronische Datenübertragung des Überwachungsgeräts mittels Festnetzanschluss oder Mobilfunkempfang zulässt;
+- 9. die in derselben Wohnung lebenden erwachsenen Personen zustimmen. Diese Zustimmung beinhaltet zugleich das Einverständnis, dass der zuständigen Vollzugsbehörde während der Dauer des Vollzugs jederzeit auch ohne Voranmeldung Zutritt gewährt wird;
+- 10. die verurteilte Person dem Vollzugs- und Wochenplan zustimmt;
+- 11. die verurteilte Person den Nachweis einer Privathaftpflichtversicherung erbringt;
+- 12. keine beruflichen, familiären oder anderen wichtigen Gründe, die gegen einen Vollzug durch elektronische Überwachung sprechen, vorliegen, insbesondere bei einer Verurteilung wegen Straftatbeständen im Rahmen von häuslicher Gewalt oder bei Sexualdelikten gegen ein Kind, wenn Kinder mit der verurteilten Person im gleichen Haushalt leben.
+
+<sup>2</sup> Die Zulassung setzt voraus, dass die ausgefällte Strafe oder die Gesamtdauer der gemeinsam zu vollziehenden Strafen nicht weniger als 20 Tage und nicht mehr als zwölf Monate beträgt. Angerechnete Untersuchungs- oder Sicherheitshaft wird bei der Berechnung nicht berücksichtigt (Bruttoprinzip). Bei teilbedingten Strafen ist die Gesamtdauer der Strafe (bedingter oder unbedingter Teil) massgeblich.
+
+###### § 55b \* Verfahren
+
+<sup>1</sup> Die verurteilte Person hat innert der von den Vollzugs- und Bewährungsdiensten gesetzten Frist ein Gesuch um Bewilligung der elektronischen Überwachung mit folgenden Unterlagen einzureichen:
+
+- 1. eine Bestätigung des Arbeitgebers oder den Arbeitsvertrag sowie eine aktuelle Lohnabrechnung, einen Nachweis über die selbständige Erwerbstätigkeit oder eine Ausbildungsbescheinigung jeweils mit Angabe von Arbeitsort oder Ausbildungsstätte und Arbeits- oder Unterrichtszeiten;
+- 2. einen Nachweis über das Aufenthaltsrecht in der Schweiz und die Berechtigung für eine Ausbildung oder zur Ausübung einer Erwerbstätigkeit, wenn sich diese aus dem Aufenthaltstitel nicht eindeutig ergibt, sofern die verurteilte Person eine ausländische Staatsangehörigkeit aufweist;
+- 3. den Nachweis über eine dauerhafte Unterkunft (Mietvertrag, Wohnsitzbestätigung etc.);
+- 4. den Nachweis über einen Mobil- oder Festnetzanschluss und die in den letzten zwei Monaten bezahlten Telefonkosten;
+- 5. die Zustimmung aller erwachsenen Personen, die im gleichen Haushalt leben (Formular), zur Durchführung der elektronischen Überwachung und deren Einverständnis, dass der zuständigen Vollzugsbehörde während der Dauer des Vollzugs jederzeit auch ohne Voranmeldung Zutritt zu allen bewohnten Räumlichkeiten gewährt wird;
+- 6. den Nachweis einer Privathaftpflichtversicherung.
+
+###### § 55c \* Vollzug
+
+<sup>1</sup> Der Vollzugsplan regelt insbesondere:
+
+- 1. die psychosoziale Beratung und Betreuung der verurteilten Person während des Vollzugs;
+- 2. das Wochenprogramm, das in Zusammenarbeit mit der verurteilten Person aufgrund der Arbeits- beziehungsweise Ausbildungszeiten sowie weiterer Verpflichtungen festgelegt wird. Pro Arbeitstag stehen der verurteilten Person maximal 14 Stunden ausserhalb der Unterkunft zur Verfügung, namentlich für Arbeit, Beschäftigung, Ausbildung und Freizeit (eingeschlossen Sport und andere Aktivitäten), Einkäufe, Arztbesuche, Behördengänge und Teilnahme an Einzel- und Gruppentherapien.
+
+<sup>2</sup> An arbeits- oder ausbildungsfreien Tagen, namentlich an Samstagen, Sonntagen und Feiertagen, kann der verurteilten Person pro Tag maximal folgende freie Zeit eingeräumt werden:
+
+| Vollzugsdauer | Anzahl Stunden |
+|---|---|
+| 1. und 2. Monat: | je 3 Stunden. |
+| 3. und 4. Monat: | je 4 Stunden. Stattdessen kann ein Mal pro Vollzugsmonat an einem Wochenende 24 Stunden[^12] freie Zeit gewährt werden. |
+| 5. und 6. Monat: | je 6 Stunden. Stattdessen kann ein Mal pro Vollzugsmonat an einem Wochenende 24 Stunden[^13] freie Zeit gewährt werden. |
+| Ab 7. Monat: | je 8 Stunden. Stattdessen kann ein Mal pro Vollzugsmonat an einem Wochenende 36 Stunden[^14] freie Zeit gewährt werden. |
+
+<sup>3</sup> Im Übrigen richtet sich die Vollzugsplanung nach den Richtlinien der Ostschweizer Strafvollzugskommission für die Vollzugsplanung.
+
+<sup>4</sup> Die Bewährungs- und Vollzugsdienste können der verurteilten Person im Rahmen des Bewilligungsentscheides und während des Vollzugs Weisungen erteilen. Diese sind schriftlich anzuordnen und zu begründen.
+
+<sup>5</sup> Die Vollzugs- und Bewährungsdienste können beim Arbeitgeber und bei den Verantwortlichen der Ausbildungsstätte oder des Arbeitsloseneinsatzprogrammes jederzeit Informationen über die Tätigkeit der verurteilten Person einholen.
+
+<sup>6</sup> Das Disziplinarwesen des Abschnittes 7 dieser Verordnung ist sinngemäss anwendbar.
+
+###### § 55d \* Vollzugskosten
+
+<sup>1</sup> Die verurteilte Person entrichtet einen Kostenbeitrag an die Vollzugskosten und stellt diesen mit regelmässigen Vorschüssen sicher. Die Höhe der Kostenbeteiligung und der Vorschüsse werden von den Vollzugs- und Bewährungsdiensten festgelegt.
+
+<sup>2</sup> Die Vollzugs- und Bewährungsdienste können den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person darum ersucht und ihre Notlage nachweist, insbesondere wenn die Erfüllung gesetzlicher Unterhalts- oder Unterstützungspflichten beeinträchtigt würde.
+
+###### § 55e \* Abbruch
+
+<sup>1</sup> Die elektronische Überwachung wird nach vorausgegangener Ermahnung abgebrochen, wenn die verurteilte Person ihre Pflichten gemäss Bewilligung oder Vollzugsplan nicht einhält. Bei leichtem Verschulden kann auf den Abbruch verzichtet und stattdessen die der verurteilten Person eingeräumte freie Zeit eingeschränkt werden.
+
+<sup>2</sup> Auf eine vorangehende Mahnung kann bei schweren oder wiederholten leichten Verstössen verzichtet werden, insbesondere wenn die verurteilte Person:
+
+- 1. die Zeit ausserhalb der Unterkunft missbraucht;
+- 2. den Wochenplan missachtet;
+- 3. Drogen besitzt, konsumiert oder weitergibt;
+- 4. gegen eine allfällige Auflage, namentlich zur Absolvierung einer Therapie oder zur Einhaltung einer Abstinenz, verstösst;
+- 5. die Überwachungsgeräte manipuliert oder zu manipulieren versucht:
+- 6. die Bezahlung des Vorschusses oder der Kostenbeteiligung verweigert.
+
+<sup>3</sup> Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der Vollzug der elektronischen Überwachung unterbrochen oder abgebrochen werden.
+
+<sup>4</sup> Bei einem unverschuldeten teilweisen oder ganzen Verlust der Arbeit, Ausbildung oder Beschäftigung kann von einem Abbruch der elektronischen Überwachung abgesehen werden, sofern die verurteilte Person innerhalb von 14 Tagen eine andere geeignete Tätigkeit findet sowie in dieser Übergangszeit deren Betreuung und Überwachung sichergestellt sind.
+
+<sup>5</sup> Bei einem Abbruch der elektronischen Überwachung erfolgt die Weiterverbüssung der Strafe im offenen oder geschlossenen Normalvollzug oder – sofern die Voraussetzungen erfüllt sind – in Form der Halbgefangenschaft. Bei freiwilligem Verzicht ist Halbgefangenschaft grundsätzlich ausgeschlossen.
 
 # 4. Durchführung des Vollzugs
 
@@ -463,7 +638,7 @@ vom 12.12.2006 (Stand 01.01.2016)
 
 <sup>2</sup> Wenn keine andere Massnahme zur Verfügung steht, die weniger einschneidend ist, dürfen medizinische Massnahmen ohne Zustimmung oder gegen den Willen der betroffenen Person durchgeführt werden:
 
-- 1. im Rahmen einer strafrechtlichen Massnahme gestützt auf Artikel 59 – 61, 63 oder 64 StGB[^10], oder
+- 1. im Rahmen einer strafrechtlichen Massnahme gestützt auf Artikel 59 – 61, 63 oder 64 StGB[^15], oder
 - 2. falls eine Notfallsituation vorliegt, in der die betroffene Person bezüglich ihrer Behandlungsbedürftigkeit nicht urteilsfähig ist und ohne Behandlung das Leben oder die körperliche Integrität von sich selbst oder von Dritten ernsthaft gefährdet.
 
 <sup>3</sup> Ist keine Gefahr in Verzug, wird die betroffene Person über die geplante Massnahme aufgeklärt.
@@ -476,7 +651,7 @@ vom 12.12.2006 (Stand 01.01.2016)
 
 <sup>3</sup> Wenn die verurteilte Person unterschriftlich bestätigt, dass sie medizinische Zwangsmassnahmen, namentlich eine zwangsweise künstliche Ernährung auch bei Verlust des Bewusstseins ablehnt, wird dieser Wunsch respektiert, so lange von einer freien Willensbestimmung und Urteilsfähigkeit ausgegangen werden kann.
 
-<sup>4</sup> Trotz der geäusserten Verweigerung der Nahrungsaufnahme werden der verurteilten Person dreimal täglich die Mahlzeiten angeboten und der jederzeitige Zugang zu Getränken sichergestellt. Zudem gilt § 15 Absatz 2 der Verordnung des Regierungsrates über die Rechtsstellung der Patienten und Patientinnen[^11] sinngemäss.
+<sup>4</sup> Trotz der geäusserten Verweigerung der Nahrungsaufnahme werden der verurteilten Person dreimal täglich die Mahlzeiten angeboten und der jederzeitige Zugang zu Getränken sichergestellt. Zudem gilt § 15 Absatz 2 der Verordnung des Regierungsrates über die Rechtsstellung der Patienten und Patientinnen[^16] sinngemäss.
 
 ###### § 58 Kontrollen
 
@@ -501,6 +676,15 @@ vom 12.12.2006 (Stand 01.01.2016)
 <sup>1</sup> Wertsachen einer Person, die sich auf der Flucht befindet, werden fünf Jahre nach der Flucht, die übrigen Effekten ein Jahr nach der Flucht zu ihren Gunsten verwertet oder vernichtet, wenn eine Verwertung nicht möglich ist.
 
 <sup>2</sup> Zehn Jahre nach der Flucht wird die Gutschrift dem Fonds der Gefangenen- und Entlassenenhilfe überwiesen.
+
+###### § 61a \* Anwendung unmittelbaren Zwangs
+
+<sup>1</sup> Physischer oder anderer unmittelbar wirksamer Zwang darf gegenüber eingewiesenen Personen angewendet werden:
+
+- 1. um Personal, eingewiesene Personen oder andere mit der Vollzugseinrichtung in Beziehung stehende Personen vor einer erheblichen Gefahr zu schützen;
+- 2. um die Flucht von eingewiesenen Personen zu verhindern oder um flüchtige Personen wieder zu ergreifen.
+
+<sup>2</sup> Unmittelbar wirksamer Zwang darf in einer Vollzugseinrichtung oder in deren Umfeld ferner angewendet werden, um die betriebliche Sicherheit oder Ordnung aufrecht zu erhalten oder wieder herzustellen.
 
 ## 4.2. Arbeit und Entgelt
 
@@ -576,7 +760,7 @@ vom 12.12.2006 (Stand 01.01.2016)
 
 <sup>1</sup> Die Einweisungsbehörde entscheidet über die Bewilligung von Ausgang und Urlaub. Sie kann diese Kompetenz an die Vollzugseinrichtung delegieren.
 
-<sup>2</sup> Einer eingewiesenen Person im vorzeitigen Straf- und Massnahmenvollzug kann Ausgang und Urlaub nur bewilligt werden, wenn die zuständige Verfahrensleitung gemäss Artikel 236 StPO[^12] zustimmt beziehungsweise keinen Einspruch erhebt. \*
+<sup>2</sup> Einer eingewiesenen Person im vorzeitigen Straf- und Massnahmenvollzug kann Ausgang und Urlaub nur bewilligt werden, wenn die zuständige Verfahrensleitung gemäss Artikel 236 StPO[^17] zustimmt beziehungsweise keinen Einspruch erhebt. \*
 
 <sup>3</sup> Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden. Insbesondere können eine Begleitung während des Ausgangs und Urlaubs angeordnet oder die Einhaltung eines Urlaubsprogramms verlangt werden. Die Vollzugseinrichtung überprüft die von der eingewiesenen Person angegebene Urlaubsadresse.
 
@@ -719,7 +903,7 @@ vom 12.12.2006 (Stand 01.01.2016)
 
 ###### § 90 Strafkompetenzen
 
-<sup>1</sup> Die Leiterinnen und Leiter des Amtes für Justizvollzug, seiner Abteilungen und Betriebe sowie die von ihnen bestimmten Personen können sämtliche Disziplinarstrafen, die Leiterinnen und Leiter der regionalen Untersuchungsgefängnisse können Disziplinarstrafen gemäss § 22 Ziffer 1 – 4 EG StGB[^13] anordnen. \*
+<sup>1</sup> Die Leiterinnen und Leiter des Amtes für Justizvollzug, seiner Abteilungen und Betriebe sowie die von ihnen bestimmten Personen können sämtliche Disziplinarstrafen, die Leiterinnen und Leiter der regionalen Untersuchungsgefängnisse können Disziplinarstrafen gemäss § 22 Ziffer 1 – 4 EG StGB[^18] anordnen. \*
 
 ###### § 91 Arrest
 
@@ -781,7 +965,7 @@ vom 12.12.2006 (Stand 01.01.2016)
 
 ###### § 100 Finanzielle Mittel
 
-<sup>1</sup> Zur Sicherung der finanziellen Verhältnisse und zur Ausrichtung von Überbrückungsbeiträgen können die Vollzugs- und Bewährungsdienste zinslose Darlehen gemäss den Bestimmungen des Schweizerischen Obligationenrechts (OR)[^14] gewähren. \*
+<sup>1</sup> Zur Sicherung der finanziellen Verhältnisse und zur Ausrichtung von Überbrückungsbeiträgen können die Vollzugs- und Bewährungsdienste zinslose Darlehen gemäss den Bestimmungen des Schweizerischen Obligationenrechts (OR)[^19] gewähren. \*
 
 <sup>2</sup> Über die Ausrichtung solcher Darlehen von über Fr. 1 000.– entscheidet das Amt für Justizvollzug. \*
 
@@ -828,6 +1012,7 @@ ABl. 51/2006
 | § 3 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 3 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 3 Abs. 3 | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 3 Abs. 4 | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
 | § 4 | 08.12.2015 | 01.01.2016 | Titel geändert | ABl. 50/2015 |
 | § 4 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 4 Abs. 1, 1. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
@@ -840,6 +1025,9 @@ ABl. 51/2006
 | § 4 Abs. 1, 6. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 4 Abs. 1, 7. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 4 Abs. 1, 8. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 4 Abs. 1, 8. | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 4 Abs. 1, 9. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 4a | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
 | § 5 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 6 | 08.12.2015 | 01.01.2016 | Titel geändert | ABl. 50/2015 |
 | § 6 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
@@ -889,6 +1077,7 @@ ABl. 51/2006
 | § 18 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 20 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 21 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| Titel 2.2. | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
 | § 22 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 24 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 24 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
@@ -897,31 +1086,94 @@ ABl. 51/2006
 | § 34 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 35 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 35 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 35a | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
 | § 39 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 39 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
 | § 39 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 40 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 42 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 42 Abs. 2 | 21.09.2010 | 01.01.2011 | geändert | ABl. 38/2010 |
 | § 42 Abs. 2 | 08.12.2015 | 01.01.2016 | aufgehoben | ABl. 50/2015 |
 | § 44 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 44 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 44 Abs. 1, 1. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 44 Abs. 1, 2. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 44 Abs. 1, 3. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 44 Abs. 1, 4. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 44 Abs. 1, 5. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 44 Abs. 1, 6. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
 | § 44 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 44 Abs. 2 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 44 Abs. 2, 1. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 44 Abs. 2, 2. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 44 Abs. 3 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 44 Abs. 4 | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 44 Abs. 5 | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
 | § 45 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 45 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
 | § 45 Abs. 1, 5. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 45 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 47 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 47 Abs. 2 | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
 | § 48 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 48 Abs. 2 | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 50 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 50 Abs. 1, 1. | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 50 Abs. 1, 2. | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 50 Abs. 1, 3. | 12.12.2017 | 01.01.2018 | aufgehoben | ABl. 50/2017 |
 | § 50 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 50 Abs. 2 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
 | § 50 Abs. 3 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 50 Abs. 3 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 50 Abs. 4 | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 50 Abs. 5 | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 51 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 51 Abs. 1, 2. | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 51 Abs. 1, 3. | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 51 Abs. 1, 4. | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 51 Abs. 1, 5. | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 51 Abs. 1, 6. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 51 Abs. 1, 7. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 51 Abs. 2 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 51 Abs. 2, 1. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 51 Abs. 2, 2. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 51 Abs. 3 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
 | § 52 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 52 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
 | § 52 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 52 Abs. 3 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 53 | 12.12.2017 | 01.01.2018 | Titel geändert | ABl. 50/2017 |
+| § 53 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
 | § 53 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 53 Abs. 2 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
 | § 53 Abs. 3 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 54 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 54 Abs. 3 | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 54 Abs. 4 | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 55 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 55 Abs. 1, 1. | 12.12.2017 | 01.01.2018 | aufgehoben | ABl. 50/2017 |
+| § 55 Abs. 1, 2. | 12.12.2017 | 01.01.2018 | aufgehoben | ABl. 50/2017 |
+| § 55 Abs. 2 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 55 Abs. 2, 1. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 55 Abs. 2, 2. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 55 Abs. 2, 3. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 55 Abs. 2, 4. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 55 Abs. 2, 5. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 55 Abs. 3 | 12.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
+| § 55 Abs. 4 | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 55 Abs. 5 | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| Titel 3.3. | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 55a | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 55b | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 55c | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 55d | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
+| § 55e | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
 | § 56 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 57 | 08.12.2015 | 01.01.2016 | Titel geändert | ABl. 50/2015 |
 | § 57 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 57a | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
 | § 57b | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 61a | 12.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
 | § 62 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 66 Abs. 2 | 04.12.2012 | 01.01.2013 | geändert | ABl. 49/2012 |
 | § 66 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
@@ -959,7 +1211,12 @@ ABl. 51/2006
 [^8]: SR 311.0
 [^9]: SR 311.0
 [^10]: SR 311.0
-[^11]: 811.314
-[^12]: SR 312.0
-[^13]: 311.1
-[^14]: SR 220
+[^11]: SR 311.0
+[^12]: Diese Zeitdauer gilt ununterbrochen und kann nicht auf mehrere Wochenenden aufgeteilt werden.
+[^13]: Diese Zeitdauer gilt ununterbrochen und kann nicht auf mehrere Wochenenden aufgeteilt werden.
+[^14]: Diese Zeitdauer gilt ununterbrochen und kann nicht auf mehrere Wochenenden aufgeteilt werden.
+[^15]: SR 311.0
+[^16]: 811.314
+[^17]: SR 312.0
+[^18]: 311.1
+[^19]: SR 220
