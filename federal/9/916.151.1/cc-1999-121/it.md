@@ -4,8 +4,8 @@ sr: "916.151.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/121"
 title: "Ordinanza del DEFR del 7 dicembre 1998 concernente il materiale di moltiplicazione di specie campicole, foraggere e orticole (Ordinanza del DEFR sul materiale di moltiplicazione di piante campicole e foraggere)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/121/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-121-20130101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/121/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-121-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ campicole, delle piante foraggere e degli ortaggi1
 916.151.1
 
 (Ordinanza del DEFR sulle sementi e i tuberi-seme)
-del 7 dicembre 1998 (Stato 1° gennaio 2013)
+del 7 dicembre 1998 (Stato 1° gennaio 2018)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)2,
 visti gli articoli 4, 10 capoverso 3, 11 capoverso 2, 12 capoversi 2 e 3, 13,
@@ -42,13 +42,19 @@ a.
 una varietà a impollinazione libera è una varietà sufficientemente omogenea
 e stabile;
 
+b.
+
+una linea inbred è una linea sufficientemente omogenea e stabile ottenuta sia
+per autofecondazione artificiale accompagnata da selezione durante più
+generazioni successive, sia con operazioni equivalenti;
+
 RU 1999 781
 1
 Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2763).
 2
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
 con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 3
 RS 916.151
@@ -66,13 +72,7 @@ Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1°
 
 916.151.1
 
-Agricoltura
-
-b.
-
-una linea inbred è una linea sufficientemente omogenea e stabile ottenuta sia
-per autofecondazione artificiale accompagnata da selezione durante più
-generazioni successive, sia con operazioni equivalenti;
+Produzione agricola
 
 c.
 
@@ -121,11 +121,15 @@ presentano fra loro differenze morfologiche o fisiologiche.9
 
 piante foraggere un ecotipo, oppure un’altra varietà a cui non si applicano le esigenze poste per l’ammissione nel catalogo delle varietà secondo la sezione 3. Sono
 eccettuate le varietà geneticamente modificate.10
+8 Una varietà monoica di canapa è una pianta che presenta i due sessi sullo stesso
+
+individuo, ma in apparati distinti.11
 
 7
 8
 9
 10
+11
 
 2
 
@@ -137,14 +141,13 @@ Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° 
 (RU 2010 2763).
 Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2763).
+Introdotto dal n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000
+(RU 2000 513).
 
 O del DEFR sulle sementi e tuberi-seme
 
 916.151.1
 
-8 Una varietà monoica di canapa è una pianta che presenta i due sessi sullo stesso
-
-individuo, ma in apparati distinti.11
 9 Una varietà dioica di canapa è una pianta che presenta i due sessi su individui
 
 distinti, gli uni maschili e gli altri femminili.12
@@ -165,12 +168,11 @@ varietà geneticamente modificate.18
 
 Art. 3
 
-Sementi di prebase di cereali, di piante oleaginose e da fibra,
-di piante foraggere e di barbabietole19
+Sementi di prebase di cereali, di piante oleaginose e da fibra, di
+piante foraggere e di barbabietole19
 
 Per sementi di prebase si intendono le sementi di moltiplicazione:
 
-11
 12
 13
 14
@@ -188,8 +190,15 @@ b.
 
 prodotte sotto la responsabilità del costitutore secondo le regole della selezione per la conservazione relative alla varietà;
 
-Introdotto dal n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000
-(RU 2000 513).
+c.
+
+che rispondono, fatte salve le disposizioni dell’articolo 24 capoverso 6, alle
+condizioni previste negli allegati 3 e 4 per le sementi di base;
+
+d.
+
+prodotte e certificate in senso lato (s.l.) secondo le disposizioni della presente ordinanza.
+
 Introdotto dal n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000
 (RU 2000 513).
 Introdotto dal n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000
@@ -210,19 +219,9 @@ Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1°
 3
 
 916.151.1
-
-Agricoltura
-
-c.
-
-che rispondono, fatte salve le disposizioni dell’articolo 24 capoverso 6, alle
-condizioni previste negli allegati 3 e 4 per le sementi di base;
-
-d.
-
-prodotte e certificate in senso lato (s.l.) secondo le disposizioni della presente ordinanza.
-
 Art. 4
+
+Produzione agricola
 
 Sementi di base di cereali, di piante oleaginose e da fibra, di piante
 foraggere, di barbabietole e di ortaggi20
@@ -258,14 +257,6 @@ foraggio, la veccia e l’erba medica;
 b.23 sementi certificate di prima riproduzione per le varietà dei generi e delle
 specie di piante foraggere, eccetto il lupino, il pisello da foraggio, la veccia e
 l’erba medica, nonché per le varietà di ravizzone, senape bruna, colza, canapa dioica, girasole, senape bianca e barbabietole;
-
-20
-21
-22
-23
-
-4
-
 c.
 
 sementi certificate per gli ibridi di avena, orzo, segale, frumento, spelta e triticale;
@@ -280,31 +271,42 @@ e.
 sementi di ibridi semplici o di ibridi «Top Cross» per le sementi di linee
 inbred di granturco, sorgo e erba del Sudan;
 
-Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2763).
-Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2763).
-Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000
-(RU 2000 513).
-Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000
-(RU 2000 513).
-
-O del DEFR sulle sementi e tuberi-seme
-
 f.
-
-916.151.1
 
 ibridi doppi, di ibridi a tre vie o di ibridi «Top Cross» per le sementi di moltiplicazione di ibridi semplici di granturco, sorgo e erba del Sudan;
 
 g.24 sementi di ibridi semplici per le sementi di linee inbred di girasole;
+
+20
+21
+22
+23
+24
+
+4
+
+Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2763).
+Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2763).
+Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000
+(RU 2000 513).
+Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000
+(RU 2000 513).
+Introdotta dal n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000
+(RU 2000 513).
+
+O del DEFR sulle sementi e tuberi-seme
+
+916.151.1
+
 h.25 sementi di ibridi a tre vie o di ibridi doppi per le sementi di ibridi semplici di
 girasole;
 i.26 sementi certificate per gli ortaggi.
 Art. 5
 
-Sementi certificate di cereali, di piante oleaginose e da fibra,
-di piante foraggere, di barbabietole e di ortaggi27
+Sementi certificate di cereali, di piante oleaginose e da fibra, di
+piante foraggere, di barbabietole e di ortaggi27
 
 1 Per sementi certificate di scagliola eccetto i suoi ibridi, segale, sorgo, erba del
 
@@ -332,7 +334,6 @@ prodotte e certificate (s.l.) secondo le disposizioni della presente ordinanza.
 ticale, eccetto i loro ibridi, nonché di lupino, pisello da foraggio, veccia, erba medica, canapa monoica, lino tessile, lino oleaginoso e soia si intendono le sementi di
 moltiplicazione:30
 
-24
 25
 26
 27
@@ -354,8 +355,11 @@ c.
 
 che rispondono alle condizioni previste negli allegati 3 e 4 per le sementi
 certificate di prima riproduzione;
-Introdotta dal n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000
-(RU 2000 513).
+
+d.
+
+prodotte e certificate (s.l.) secondo le disposizioni della presente ordinanza.
+
 Introdotta dal n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000
 (RU 2000 513).
 Introdotta dal n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010
@@ -372,11 +376,8 @@ Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1°
 5
 
 916.151.1
-d.
 
-Agricoltura
-
-prodotte e certificate (s.l.) secondo le disposizioni della presente ordinanza.
+Produzione agricola
 
 3 Per sementi certificate di seconda riproduzione di avena, orzo, frumento, spelta e
 
@@ -453,6 +454,7 @@ a.
 
 derivanti direttamente da materiale iniziale o, secondo un numero definito di
 generazioni, da tuberi-seme di prebase;
+
 Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000
 (RU 2000 513).
 Abrogato dal n. I dell’O del DEFR del 2 mag. 2005, con effetto dal 10 mag. 2005
@@ -462,9 +464,9 @@ Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1°
 Introdotto dal n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2763).
 
-O del DEFR sulle sementi e tuberi-seme
-
 916.151.1
+
+O del DEFR sulle sementi e tuberi-seme
 
 b.
 
@@ -493,11 +495,13 @@ a.
 
 prima generazione:
 
+F1
+
 b.
 
-seconda generazione: F2
+seconda generazione:
 
-F1
+F2
 
 c.
 
@@ -550,11 +554,13 @@ a.
 
 prima generazione:
 
+S
+
 b.
 
-seconda generazione: SE1
+seconda generazione:
 
-S
+SE1
 
 c.
 
@@ -579,7 +585,7 @@ E
 916.151.1
 Art. 9
 
-Agricoltura
+Produzione agricola
 
 Tuberi-seme certificati di patate
 
@@ -724,7 +730,7 @@ Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 200
 
 916.151.1
 
-Agricoltura
+Produzione agricola
 
 3 Su domanda, l’Ufficio federale può accettare per la certificazione un lotto compo-
 
@@ -773,7 +779,6 @@ adempiono le condizioni di cui all’articolo 5 capoverso 1 lettere a e b
 dell’ordinanza del 7 dicembre 1998 sulle sementi;43
 
 c.44 per l’ammissione di varietà di ortaggi.
-
 42
 43
 44
@@ -871,7 +876,7 @@ Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 200
 
 916.151.1
 
-Agricoltura
+Produzione agricola
 
 3 Se dopo aver ammesso una varietà nel catalogo delle varietà emerge che vi è un
 
@@ -1015,7 +1020,7 @@ Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° 
 
 916.151.1
 
-Agricoltura
+Produzione agricola
 
 b.
 
@@ -1175,7 +1180,7 @@ Abrogato dal n. I dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 20
 
 916.151.1
 
-Agricoltura
+Produzione agricola
 
 5 L’Ufficio federale può, sulla base dei risultati dell’analisi di un campione, certifi-
 
@@ -1296,7 +1301,7 @@ singolo caso, le esigenze che devono essere soddisfatte dalle sementi o dai tube
 
 Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005
 (RU 2005 1945).
-Vedi nota all’art. 20 lett. a
+Vedi nota all’art. 20 lett. a.
 Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2763).
 Introdotto dal n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010
@@ -1306,7 +1311,7 @@ Introdotto dal n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 20
 
 916.151.1
 
-Agricoltura
+Produzione agricola
 
 5 L’Ufficio federale può autorizzare la commercializzazione di piccole quantità di
 
@@ -1459,7 +1464,7 @@ Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 200
 
 916.151.1
 
-Agricoltura
+Produzione agricola
 
 e.
 
@@ -1596,7 +1601,7 @@ certificate» e indichi in quale misura le esigenze non sono soddisfatte.
 916.151.1
 Art. 35a71
 
-Agricoltura
+Produzione agricola
 
 Miscugli di sementi
 
@@ -1660,24 +1665,23 @@ Produzione, ammissione delle parcelle e imballaggio
 1 I lotti prodotti direttamente da tuberi-seme importati sono designati come segue,
 
 sempreché siano soddisfatte le esigenze previste negli allegati 3 e 4:
-Tuberi-seme importati:
 71
 
 22
-
-Lotti prodotti:
 
 Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005
 (RU 2005 1945).
 
 O del DEFR sulle sementi e tuberi-seme
 
+Tuberi-seme importati:
 Classe S
 Classe SE
 Classe E
 
 916.151.1
 
+Lotti prodotti:
 Classe SE1
 Classe SE2
 Classe A .72
@@ -1731,9 +1735,7 @@ riconosciuto.
 5 Un lotto che non soddisfa le esigenze stabilite ai numeri 1 e 2.1 dell’allegato 4
 
 capitolo B può essere controllato un’altra volta dopo una cernita supplementare.
-6 Un lotto di tuberi-seme che non soddisfa le esigenze stabilite per la classe annun-
 
-ciata può essere certificato in una classe inferiore se le relative esigenze sono soddisfatte.
 72
 73
 
@@ -1746,8 +1748,11 @@ Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° 
 
 916.151.1
 
-Agricoltura
+Produzione agricola
 
+6 Un lotto di tuberi-seme che non soddisfa le esigenze stabilite per la classe annun-
+
+ciata può essere certificato in una classe inferiore se le relative esigenze sono soddisfatte.
 7 Per le patate da semina che sono state ottenute mediante moltiplicazione in vitro e
 
 che non sono conformi alla maggior parte delle esigenze della presente ordinanza,
@@ -1801,7 +1806,6 @@ pisello da foraggio e il lupino.
 3 L’Ufficio federale può respingere una domanda di ammissione se le indicazioni
 
 mostrano che per uno dei caratteri osservati la varietà raggiunge il valore eliminatorio previsto nell’allegato 2.
-
 74
 75
 76
@@ -1895,7 +1899,7 @@ Abrogato dal n. I dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 20
 
 916.151.1
 
-Agricoltura
+Produzione agricola
 
 Art. 4380
 Art. 44
@@ -2023,7 +2027,7 @@ Introdotta dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 200
 
 916.151.1
 
-Agricoltura
+Produzione agricola
 
 a.
 
@@ -2056,16 +2060,9 @@ gli esami sono stati eseguiti in condizioni agronomiche e climatiche definite an
 mostrano che la varietà non soddisfa manifestamente le esigenze previste nell’allegato 2.
 
 Art. 4894
-Art. 49 ...
+Art. 49
+Abrogato
 
-Capitolo 3: Disposizioni finali
-Art. 50
-
-Esecuzione
-
-1 L’Ufficio federale è preposto all’esecuzione della presente ordinanza e può emana-
-
-re le necessarie disposizioni d’esecuzione.
 91
 92
 93
@@ -2086,6 +2083,14 @@ O del DEFR sulle sementi e tuberi-seme
 
 916.151.1
 
+Capitolo 3: Disposizioni finali
+Art. 50
+
+Esecuzione
+
+1 L’Ufficio federale è preposto all’esecuzione della presente ordinanza e può emana-
+
+re le necessarie disposizioni d’esecuzione.
 2 ...95
 
 Art. 50a96
@@ -2128,7 +2133,7 @@ dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2763).
 
 916.151.1
 
-Agricoltura
+Produzione agricola
 
 Allegato 1101
 (art. 1, 13, 46)
@@ -2137,9 +2142,7 @@ Lista dei generi e delle specie
 Capitolo A: Generi e specie per i quali può venir allestito un catalogo
 delle varietà
 1
-
 Cereali
-
 Avena nuda L.
 Avena sativa L.
 Avena strigosa Schreb.
@@ -2162,11 +2165,9 @@ Sorghum sudanense (Piper) Stapf
 Patate
 
 3
-
-Piante foraggere
-
 3.1
 
+Piante foraggere
 Graminacee
 
 Agrostis canina L.
@@ -2175,7 +2176,9 @@ Sibth.)
 Agrostis gigantea Roth
 Agrostis stolonifera L.
 Alopecurus pratensis L.
-
+Arrhenatherum elatius (L.)
+P. Beauv. ex J. Presl et C. Presl
+Bromus catharticus Vahl
 101
 
 30
@@ -2204,6 +2207,8 @@ Agrostide tenue
 Agrostide gigantea e bianca
 Agrostide stolonifera
 Coda di volpe
+Avena altissima
+Bromo compresso
 
 Aggiornato dai n. II delle O del DEFR del 22 dic. 1999 (RU 2000 513), del 2 mag. 2005
 (RU 2005 1945) e del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
@@ -2212,9 +2217,6 @@ Aggiornato dai n. II delle O del DEFR del 22 dic. 1999 (RU 2000 513), del 2 mag.
 
 O del DEFR sulle sementi e tuberi-seme
 
-Arrhenatherum elatius (L.)
-P. Beauv. ex J. Presl et C. Presl
-Bromus catharticus Vahl
 Bromus sitchensis Trin.
 Cynodon dactylon (L.) Pers.
 Dactylis glomerata L.
@@ -2241,10 +2243,9 @@ x Festulolium
 Asch et Graebn.
 x Festulolium braunii
 (K. Richt.) A. Camus
+
 3.2
 
-Avena altissima
-Bromo compresso
 Bromo di Sitka
 Erba capriola
 Erba mazzolina
@@ -2289,6 +2290,9 @@ Trifolium alexandrinum L.
 Trifolium hybridum L.
 Trifolium incarnatum L.
 Trifolium pratense L.
+Trifolium repens L.
+Trifolium resupinatum L.
+Trigonella foenum-graecum L.
 
 Sulla comune
 Ginestrino comune
@@ -2304,24 +2308,21 @@ Trifoglio alessandrino
 Trifoglio ibrido
 Trifoglio incarnato
 Trifoglio pratense (violetto)
+Trifoglio bianco
+Trifoglio persico
+Fieno greco
 31
 
 916.151.1
-
-Agricoltura
-
-Trifolium repens L.
-Trifolium resupinatum L.
-Trigonella foenum-graecum L.
 Vicia faba L. (partim)
 Vicia pannonica Crantz
 Vicia sativa L.
 Vicia villosa Roth
+
 3.3
 
-Trifoglio bianco
-Trifoglio persico
-Fieno greco
+Produzione agricola
+
 Favetta
 Veccia pannonica
 Veccia di Narbonne
@@ -2338,11 +2339,6 @@ Raphanus sativus L. var. oleiformis Pers.
 
 4
 
-5
-
-Facelia
-Rafano oleifero
-
 Senape bruna
 Navoni
 Senape nera
@@ -2356,10 +2352,6 @@ Lino tessile, lino oleaginoso
 Papavero
 Senape bianca
 
-Barbabietole
-
-Beta vulgaris L.
-
 Barbabietola da zucchero,
 barbabietola da foraggio
 
@@ -2371,7 +2363,19 @@ Allium cepa L.
 Allium fistulosum L.
 Allium porrum L.
 Allium sativum L.
+Allium schoenoprasum L.
+Anthriscus cerefolium (L.) Hoffm.
+Apium graveolens L.
 32
+
+Facelia
+Rafano oleifero
+
+Barbabietole
+
+Beta vulgaris L.
+
+6
 
 Cavolo da foraggio
 
@@ -2390,24 +2394,24 @@ Linum usitatissimum L.
 Papaver somniferum L.
 Sinapis alba L.
 
-6
+5
 
 Navoni, navoni rutabaga
 
-Cipolla
-anche di tipo lungo (echalion)
+Cipolla anche di tipo lungo
+(echalion)
 Scalogno
 Cipolletta
 Porro
 Aglio
+Erba cipollina
+Cerfoglio
+Sedano
 
 916.151.1
 
 O del DEFR sulle sementi e tuberi-seme
 
-Allium schoenoprasum L.
-Anthriscus cerefolium (L.) Hoffm.
-Apium graveolens L.
 Asparagus officinalis L.
 Beta vulgaris L.
 Brassica oleracea L.
@@ -2433,9 +2437,9 @@ Phaseolus coccineus L.
 Phaseolus vulgaris L.
 Pisum sativum L. (partim)
 
-Erba cipollina
-Cerfoglio
-Sedano
+Raphanus sativus L.
+Rheum rhabarbarum L.
+
 Sedano rapa
 Asparago
 Bietola da orto
@@ -2479,11 +2483,12 @@ Pisello
 Pisello a grano rugoso
 Pisello rotondo
 Taccola
+Ravanello
+Ramolaccio
+Rabarbaro
 33
 
 916.151.1
-Raphanus sativus L.
-Rheum rhabarbarum L.
 Scorzonera hispanica L.
 Solanum melongena L.
 Spinacia oleracea L.
@@ -2493,11 +2498,8 @@ Zea mays L. (partim)
 
 34
 
-Agricoltura
+Produzione agricola
 
-Ravanello
-Ramolaccio
-Rabarbaro
 Scorzonera
 Melanzana
 Spinaci
@@ -2517,13 +2519,9 @@ Esigenze concernenti il valore agronomico e di utilizzazione
 Capitolo A:
 Esigenze concernenti il valore agronomico e di utilizzazione dei cereali
 1
-
 In generale
-
 1.1
-
 Esigenze concernenti il valore agronomico e di utilizzazione
-
 Il valore agronomico e di utilizzazione è giudicato sufficiente se:
 a)
 
@@ -2570,12 +2568,15 @@ per le prove ufficiali.
 
 Nel caso del granturco, un indice di < 1 è considerato valore eliminatorio per le
 prove preliminari.
+
 1.4
 
 Calcolo del valore globale di una varietà
 
 Il valore globale di una varietà è il risultato dell’esame ufficiale. Dev’essere superiore al valore globale minimo affinché la varietà sia ammessa nel catalogo delle
 varietà.
+Il valore globale di una varietà determinante per l’ammissione nel catalogo delle
+varietà è calcolato in base alla media dei risultati dei due anni di prove ufficiali.
 102
 
 Aggiornato dai n. II delle O del DEFR del 22 dic. 1999 (RU 2000 513), del 2 mag. 2005
@@ -2586,14 +2587,9 @@ Aggiornato dai n. II delle O del DEFR del 22 dic. 1999 (RU 2000 513), del 2 mag.
 
 916.151.1
 
-Agricoltura
+Produzione agricola
 
-Il valore globale di una varietà determinante per l’ammissione nel catalogo delle
-varietà è calcolato in base alla media dei risultati dei due anni di prove ufficiali.
-1.4.1
-
-Avena, orzo, segale, grano tenero, spelta e triticale
-
+1.4.1 Avena, orzo, segale, grano tenero, spelta e triticale
 Il valore globale di una varietà corrisponde al rendimento relativo (rendimento della
 varietà testata espresso in per cento rispetto al rendimento della media delle varietà
 standard) corretto in funzione dei valori bonus o malus ottenuti.
@@ -2604,22 +2600,30 @@ considerazione. Il valore dei bonus è determinato per singola specie.
 Un malus è sottratto dal rendimento relativo se la varietà presenta una differenza
 rispetto alla media delle varietà standard o se supera determinati valori limite. Le
 differenze necessarie e i valori limite sono definiti per ogni carattere tenuto in considerazione. Il valore dei malus è determinato per singola specie.
-1.4.2
 
-Granturco
-
+1.4.2 Granturco
 Il calcolo del valore globale si effettua sulla base del calcolo di un indice totale. Le
 formule di calcolo dell’indice totale nonché i caratteri necessari per questo calcolo
 sono illustrati al numero 2.7 del presente capitolo.
+
 1.5
+
 Valori globali minimi per l’ammissione nel catalogo delle varietà
+
 Avena:
-103
 Orzo:
-103
 Segale:
-103
 Frumento:
+
+Spelta:
+Triticale:
+Granturco:
+
+1.6
+
+103
+103
+103
 di ottima qualità panificabile
 95
 di buona qualità panificabile
@@ -2630,14 +2634,11 @@ di qualità panificabile debole o da foraggio
 120
 per la fabbricazione di biscotti
 110
-Spelta:
 spelta pura o incrocio spelta-frumento
 103
-Triticale:
 103
-Granturco: Per l’ammissione di una varietà di granturco nel catalogo delle varietà,
+Per l’ammissione di una varietà di granturco nel catalogo delle varietà,
 l’indice totale deve raggiungere almeno il valore 0.
-1.6
 
 Qualità tecnologica del frumento (grano tenero)
 
@@ -2661,14 +2662,14 @@ frumento di buona qualità panificabile, il frumento che ottiene più di
 
 frumento di qualità panificabile da mediocre a debole, il frumento che ottiene fra 80 e 110 punti;
 
-916.151.1
-
-O del DEFR sulle sementi e tuberi-seme
-
 –
 
 frumento di qualità panificabile debole e frumento da foraggio, il frumento
 che ottiene meno di 80 punti.
+
+916.151.1
+
+O del DEFR sulle sementi e tuberi-seme
 
 Il frumento è considerato frumento per la fabbricazione di biscotti se per la maggior
 parte dei caratteri specifici della varietà i valori d’analisi sono compresi fra i valori
@@ -2721,27 +2722,28 @@ cm2
 
 1
 
+2
+
 x10–4J
 mm
 mm
 
 Unità Brabender
 
-2
-
-Caratteri osservati, valori eliminatori, valori dei
-bonus/malus, calcolo dell’indice totale
+Caratteri osservati, valori eliminatori, valori dei bonus/malus,
+calcolo dell’indice totale
 
 Abbreviazioni:
-vs
-= valore assoluto
-MS = materia secca
-PCS = peso di 100 spighe
-PE = peso per ettolitro
-PMG = peso di 1000 grani
-
 MP
 = mal del piede
+MS
+= materia secca
+PCS
+= peso di 100 spighe
+PE
+= peso per ettolitro
+PMG
+= peso di 1000 grani
 rdt
 = rendimento
 rel.
@@ -2749,20 +2751,22 @@ rel.
 S. nodorum = Septoria nodorum
 std
 = rispetto alle varietà standard
+vs
+= valore assoluto
 
 37
 
 916.151.1
+
 2.1
 
-Agricoltura
+Produzione agricola
 
 Avena
 
 Caratteri osservati
 
-Valori
-eliminatori
+Valori eliminatori
 
 unità
 
@@ -2802,8 +2806,8 @@ nota (1-9)
 Differenze necessarie
 per l’ottenimento di un
 bonus o di un malus
-rispetto alla media
-delle varietà standard
+rispetto alla media delle
+varietà standard
 
  5 (vs)
 
@@ -2843,11 +2847,11 @@ nota (1-9)
 Altre osservazioni
 Altezza della pianta
 cm
-g
 PMG
+g
 Colore della granella
-Fibra grezza
 g/MS
+Fibra grezza
 Sfalcio verde:
 – Rdt. in semine pure % MS
 – Rdt. in miscuglio % MS
@@ -2858,8 +2862,7 @@ Orzo
 
 Caratteri osservati
 
-Valori
-eliminatori
+Valori eliminatori
 
 unità
 
@@ -2873,6 +2876,7 @@ PE (2 ranghi)
 Mal bianco
 Elmintosporiosi
 Rincosporiosi
+Proteina (6 ranghi)
 
 38
 
@@ -2901,12 +2905,13 @@ kg
 nota (1–9)
 nota (1–9)
 nota (1–9)
+%
 
 Differenze necessarie
 per l’ottenimento di un
 bonus o di un malus
-rispetto alla media
-delle varietà standard
+rispetto alla media delle
+varietà standard
 
  5 (vs)
 
@@ -2924,12 +2929,14 @@ delle varietà standard
 > 6 (vs)
  6 (vs)
  6 (vs)
+ 9 (vs)
 
  63 (vs)
  64 (vs)
 ≥ 6 (vs)
  6 (vs)
  6 (vs)
+ 9 (vs)
 
  +1
  +1
@@ -2949,11 +2956,9 @@ O del DEFR sulle sementi e tuberi-seme
 
 Caratteri osservati
 
-Proteina (6 ranghi)
 Proteina (2 ranghi)
 
-Valori
-eliminatori
+Valori eliminatori
 
 unità
 
@@ -2966,12 +2971,9 @@ per le prove
 d’omologazione
 
 %
-%
 
  9 (vs)
- 9 (vs)
 
- 9 (vs)
  9 (vs)
 
 Caratteri circostanziali
@@ -2988,13 +2990,11 @@ Virosi
 Fibra grezza
 1
 
-2.3
-
 Differenze necessarie
 per l’ottenimento di un
 bonus o di un malus
-rispetto alla media
-delle varietà standard
+rispetto alla media delle
+varietà standard
 bonus
 (+1)
 
@@ -3020,12 +3020,13 @@ g/MS
 Se non è possibile osservare separatamente l’almintosporiosi, la rincosporiosi e il mal
 bianco, questo carattere diventa un carattere principale.
 
+2.3
+
 Segale
 
 Caratteri osservati
 
-Valori
-eliminatori
+Valori eliminatori
 
 unità
 
@@ -3106,28 +3107,28 @@ unità
 Differenze necessarie
 per l’ottenimento di un
 bonus o di un malus
-rispetto alla media
-delle varietà standard
+rispetto alla media delle
+varietà standard
 
 cm
 g
 spighe
-colpite
-per ara
+colpite per
+ara
 
 39
 
 916.151.1
+
 2.4
 
-Agricoltura
+Produzione agricola
 
 Frumento (grano tenero)
 
 Caratteri osservati
 
-Valori
-eliminatori
+Valori eliminatori
 
 unità
 
@@ -3156,41 +3157,8 @@ malus
 
 
 
-2 (std)
-5 (std)
-
  –1(std)  +1(std)
  –2(std)  +3(std)
-
- 72 (vs)
- 6 (vs)
- 6 (vs)
- 6 (vs)
-
- 72 (vs)
- 6 (vs)
- 6 (vs)
- 6 (vs)
-> 25 (std) e
-> 125 (vs)
- 40 (std) e
- 125 (vs)
-> 25(std)
-> 7 (vs)
- 20 (vs)
- 10 (vs)
-non
-panificabile
-
- +1(std)  –2(std)
- 3(vs)  4,5(vs)
- 3(vs)  4,5(vs)
- 3(vs)  4,5(vs)
- –15
- +15
-(std)
-(std)
-–10(std) +20(std)
 
 in q/ha
 
@@ -3241,22 +3209,38 @@ PMG
 Alternanza
 MP
 
-Differenze necessarie
-per l’ottenimento di un
-bonus o di un malus
-rispetto alla media
-delle varietà standard
+Differenze necessarie per
+l’ottenimento di un bonus
+o di un malus rispetto alla
+media delle varietà
+standard
 
+2 (std)
+5 (std)
+
+ 72 (vs)
+ 6 (vs)
+ 6 (vs)
+ 6 (vs)
+
+ 72 (vs)
+ 6 (vs)
+ 6 (vs)
+ 6 (vs)
+> 25 (std) e
+> 125 (vs)
+ 40 (std) e
+ 125 (vs)
+> 25(std)
 > 8 (vs)
+> 7 (vs)
+ 20 (vs)
  20 (vs)
  10 (vs)
-non
-panificabile
+ 10 (vs)
+non panificabile non panificabile
 
- 7 (vs)
-
-–15(std) +15(std)
-< 4 (vs) > 6 (vs)
+–10(std) +20(std)
 
 
 
@@ -3278,16 +3262,25 @@ panificabile
 
  7 (vs)
 
+ +1(std)  –2(std)
+ 3(vs)  4,5(vs)
+ 3(vs)  4,5(vs)
+ 3(vs)  4,5(vs)
+–15 (std) +15 (std)
+
+–15(std) +15(std)
+< 4 (vs) > 6 (vs)
+
+ 7 (vs)
+
 cm
 g
 nota
 nota (1–9)
 
 Osservazioni:
-1
-caratteri non tenuti in considerazione per il frumento da foraggio
-2
-carattere non tenuto in considerazione per il frumento per la fabbricazione di biscotti
+1 caratteri non tenuti in considerazione per il frumento da foraggio.
+2 carattere non tenuto in considerazione per il frumento per la fabbricazione di biscotti.
 
 40
 
@@ -3301,8 +3294,7 @@ Spelta
 
 Caratteri osservati
 
-Valori
-eliminatori
+Valori eliminatori
 
 unità
 
@@ -3311,40 +3303,6 @@ Rdt. granella
 (15 % H2O)
 Allettamento
 Precocità
-
-valori considerati
-per le prove
-preliminari
-
-Differenze necessarie
-per l’ottenimento di un
-bonus o di un malus
-rispetto alla media
-delle varietà standard
-valori considerati
-per le prove
-d’omologazione
-
-bonus
-(+1)
-
-malus
-(–1)
-
- –5 (rdt std)
-
-in q/ha
- 6 (vs)
-
- 2 (std)
- 5 (std)
-
- –1
- –2
-
- +1
- +3
-
 PE
 PCS (Peso di 100
 spighette)
@@ -3352,12 +3310,25 @@ Mal bianco
 Ruggine gialla
 Ruggine bruna
 S. nodorum foglia
+S. nodorum spiga
+Tipo di grano
+Rottura della rachide
+Parte di grani nudi
+
+valori considerati
+per le prove
+preliminari
 
 nota (1–9)
-spigatura
-std ± giorni
-kg
-g
+nota (1–9)
+nota (1–9)
+indice
+
+ –1
+ –2
+
+ +1
+ +3
 
  36 (vs)
  8 (vs)
@@ -3369,34 +3340,9 @@ g
 
  –2
 
-nota (1–9)
-nota (1–9)
-nota (1–9)
-indice
-
  6 (vs)
 > 6 (vs)
  6 (vs)
-
- –1
- –1
- –1
- –15
-
- +1
- +1
- +1
- +15
-
-S. nodorum spiga
-Tipo di grano
-Rottura della rachide
-Parte di grani nudi
-
-indice
-nota (1–9)
-nota (1–9)
-nota (1‒9)
 
  6 (vs)
  5 (vs)
@@ -3414,11 +3360,21 @@ nota (1‒9)
  –3 (std)
 > 7 (vs)
 
+ –1
+ –1
+ –1
+ –15
+
+ +1
+ +1
+ +1
+ +15
+
  –15
 
  +15
 
-1
+ 1
 
 1
 
@@ -3436,17 +3392,24 @@ Proteina
 
 %
 
- 20 (vs)
- 45 (vs)
-< 14 (vs)
-
 Fusariosi spiga
 
 nota (1‒9)
 
 > 8 (vs)
 
-Test Zeleny
+Altre osservazioni
+Altezza della pianta
+
+malus
+(–1)
+
+ 2 (std)
+ 5 (std)
+
+ 20 (vs)
+ 45 (vs)
+< 14 (vs)
 
 Caratteri circostanziali
 Danni dell’inverno
@@ -3454,8 +3417,37 @@ nota (1–9)
 Septoria nodorum
 nota (1–9)
 Lunghezza della spiga cm
-Altre osservazioni
-Altezza della pianta
+
+bonus
+(+1)
+
+ 6 (vs)
+
+indice
+nota (1–9)
+nota (1–9)
+nota (1‒9)
+
+Test Zeleny
+
+valori considerati
+per le prove
+d’omologazione
+
+ –5 (rdt std)
+
+in q/ha
+nota (1–9)
+spigatura
+std ± giorni
+kg
+g
+
+Differenze necessarie per
+l’ottenimento di un bonus
+o di un malus rispetto alla
+media delle varietà
+standard
 
  7 (vs)
 
@@ -3464,16 +3456,16 @@ cm
 41
 
 916.151.1
+
 2.6
 
-Agricoltura
+Produzione agricola
 
 Triticale
 
 Caratteri osservati
 
-Valori
-eliminatori
+Valori eliminatori
 
 unità
 
@@ -3482,88 +3474,16 @@ Rdt. Granella
 (15 % H2O)
 Allettamento
 Precocità
-
-valori considerati
-per le prove
-preliminari
-
-Differenze necessarie
-per l’ottenimento di un
-bonus o di un malus
-rispetto alla media
-delle varietà standard
-valori considerati
-per le prove
-d’omologazione
-
-bonus
-(+1)
-
-malus
-(–1)
-
- –5 (rdt std)
-
-in q/ha
- 5 (vs)
-
- 2 (std)
- 5 (std)
-
- –1
- –2
-
- +1
- +3
-
 PE
 Proteina
-
-nota (1–9)
-spigatura
-std ± giorni
-kg
-%
-
- 62 (vs)
-
- 62 (vs)
-
- –2
- –1 (std)
-
 Ruggine gialla
 Ruggine bruna
 S. nodorum foglia
-
-nota (1–9)
-nota (1–9)
-indice
-
-> 6 (vs)
- 6 (vs)
-
 S. nodorum spiga
 Fusariosi spiga
 
 indice
 nota (1–9)
-
-> 8 (vs)
-
- 5 (vs)
- 6 (vs)
-> 25 (std) e
-> 125 (vs)
- 25 (std)
-> 7 (vs)
-
- +1
- +1
-(std)
- –1
- –1
- –15
 
 Caratteri circostanziali
 nota (1–9)
@@ -3574,14 +3494,33 @@ nota (1–9)
 (triticale autunnale)
 Mal bianco
 nota (1–9)
-
-> 3 (vs)
-
 Septoria nodorum
-
 nota (1–9)
 
- 7 (vs)
+valori considerati
+per le prove
+d’omologazione
+
+bonus
+(+1)
+
+malus
+(–1)
+
+ +1
+ +3
+
+ –5 (rdt std)
+
+in q/ha
+nota (1–9)
+spigatura
+std ± giorni
+kg
+%
+nota (1–9)
+nota (1–9)
+indice
 
 Altre osservazioni
 Altezza della pianta
@@ -3589,16 +3528,52 @@ PMG
 MP
 Fusariosi dei cereali
 
-cm
-g
-nota (1–9)
-nota (1–9)
+valori considerati
+per le prove
+preliminari
 
-42
+Differenze necessarie per
+l’ottenimento di un bonus
+o di un malus rispetto alla
+media delle varietà
+standard
+
+ 5 (vs)
+
+ 2 (std)
+ 5 (std)
+
+ –1
+ –2
+
+ 62 (vs)
+
+ 62 (vs)
+
+> 6 (vs)
+ 6 (vs)
+
+ 5 (vs)
+ 6 (vs)
+> 25 (std) e
+> 125 (vs)
+ 25 (std)
+> 7 (vs)
 
  +1
+ –2
+ +1 (std)  –1 (std)
+ –1
+ +1
+ –1
  +1
+ –15
  +15
+
+> 8 (vs)
+
+> 3 (vs)
+ 7 (vs)
 
  –15
  +15
@@ -3618,32 +3593,19 @@ nota (1–9)
 
 > 3 (vs)
 
- –1 (vs)  +4.5
-(vs)
+ –1 (vs)  +4.5(vs)
 
-916.151.1
-
-O del DEFR sulle sementi e tuberi-seme
+cm
+g
+nota (1–9)
+nota (1–9)
 
 2.7
-
 Granturco
-
-2.7.1
-
-Caratteri osservati per il granturco
-Granturco
-da granella
-
-Granturco
-da insilamento
-
-x
-x
-x
-
-x
-x
+2.7.1 Caratteri osservati per il granturco
+Granturco da Granturco da
+granella
+insilamento
 
 Caratteri principali
 Numero delle piante presenti
@@ -3652,11 +3614,29 @@ Rendimento granella (15 % H2O)
 Rendimento in materia secca (MS) dell’intera pianta
 Contenuto in materia secca della granella al raccolto
 Contenuto in materia secca della pianta intera al raccolto
-Contenuto in materia organica digeribile (MOD) (g/kg MS)
+42
 
 x
 x
 x
+
+x
+x
+x
+
+x
+x
+
+916.151.1
+
+O del DEFR sulle sementi e tuberi-seme
+
+Granturco da Granturco da
+granella
+insilamento
+
+Contenuto in materia organica digeribile (MOD) (g/kg MS)
+
 x
 
 Caratteri circostanziali
@@ -3713,74 +3693,92 @@ x
 x
 x
 
-43
-
-916.151.1
-2.7.2
-
-Agricoltura
-
-Calcolo dell’indice totale del granturco da granella
-
+2.7.2 Calcolo dell’indice totale del granturco da granella
 Caratteri considerati
 per il calcolo degli indici
 
-Valore
+Risultato Valore
+Fattore di Formula di calcolo degli indici
+della
 medio
-delle due
+ponderavarietà in delle due zione
+esame
 migliori
 varietà
 standard
 
-Fattore di
-ponderazione
-
 Indice rendimento (A)
-Rendimento in q/ha di granella a1
-al 15 % H2O
+Rendimento in q/ha di granella al 15 a1
+% H2O
 
 a2
 
 1,0
 
- a12
-
 Indice precocità (B)
 Contenuto in materia secca
 della granella al raccolto (%)
-
-b1
 
 b2
 
 2,5
 
-(b1  b2)  2,5 = B
-
-c1
+(b1 – b2) x 2,5 = B
 
 c2
 
 0,25
 
-(c2  c1)  0,25
-
-c3
+(c2 – c1) x 0,25
 
 c4
 
 0,75
 
-+ (c4  c3)  0,75
-
-c5
++ (c4 – c3) x 0,75
 
 c6
 
 0,75
 
-+ (c6  c5)  0,75
-= C
++ (c6 – c5) x 0,75 = C
+
+b1
+
+Indice resistenza all’allettamento (C)
+Allettamento durante
+c1
+la vegetazione (%)
+Allettamento
+c3
+al raccolto (%)
+Stroncamento dello stocco al raccoltoc5
+(%)
+
+{
+
+(a1  a 2 ) x 100
+} x 1,0  A
+a2
+
+43
+
+916.151.1
+
+Produzione agricola
+
+Caratteri considerati
+per il calcolo degli indici
+
+Risultato Valore
+Fattore di Formula di calcolo degli indici
+della
+medio
+ponderavarietà in delle due zione
+esame
+migliori
+varietà
+standard
 
 Indice malattie (D)
 Attacchi da fusariosi (%)
@@ -3795,9 +3793,8 @@ d4
 0,25
 0,25
 
-(d2  d1)  0,25
-+ (d4  d3)  0,25
-= D
+(d2 – d1) x 0,25
++ (d4 – d3) x 0,25 = D
 
 Indice sviluppo giovanile (E)
 Sviluppo giovanile (nota *)
@@ -3808,99 +3805,55 @@ e2
 
 0,5
 
-Indice resistenza
-all’allettamento (C)
-Allettamento durante
-la vegetazione (%)
-Allettamento
-al raccolto (%)
-Stroncamento dello stocco al
-raccolto (%)
-
-Risultato
-della
-varietà
-in esame
+(e2 – e1) x 0,5 = E
 
 Indice totale per il granturco da granella = A + B + C + D + E
-*
-nota 1 = molto buona, nota 9 = molto scadente
+* nota 1 = molto buona, nota 9 = molto scadente
 
-44
-
-Formula di calcolo
-degli indici
-
-(a  a2)  100 1,0=A
-}
-
-(e2  e1)  0,5 = E
-
-916.151.1
-
-O del DEFR sulle sementi e tuberi-seme
-
-2.7.3
-
-Calcolo dell’indice totale del granturco da insilamento
-
+2.7.3 Calcolo dell’indice totale del granturco da insilamento
 Caratteri considerati
 per il calcolo degli indici
 
-Indice valore economico (A)
-Rendimento in materia secca
-della pianta (q/ha)
-Contenuto in MOD
-(g/kg MS)
-Indice precocità (B)
-Contenuto in materia secca
-dell’intera pianta (%)
-
 Risultato
-della
-varietà
+Valore medio Fattore di
+Formula di calcolo degli indici
+della varietà delle due
+ponderazione
 in esame
-
-Valore
-medio
-delle due
 migliori
 varietà
 standard
 
-Fattore di
-ponderazione
-
-a1
+Indice valore economico (A)
+Rendimento in materia secca a1
+della pianta (q/ha)
+Contenuto in MOD
+a3
+(g/kg MS)
 
 a2
 
 0,5
 
-(a1  a2)  0,5
-
-a3
+(a1 – a2) x 0,5
 
 a4
 
 0,4
 
-+ (a3  a4)  0,4
-= A
-
-b1
++ (a3 – a4) x 0,4 = A
 
 b2
 
 1,25
 
-(b1  b2)  1,25 = B
+(b1 – b2) x 1,25 = B
 
 c2
 
 0,25
 
-(c2  c1)  0,25
+(c2 – c1) x 0,25
 
 c4
 c6
@@ -3908,26 +3861,8 @@ c6
 0,75
 0,75
 
-+ (c4  c3)  0,75
-+ (c6  c5)  0,75
-= C
-
-Indice resistenza all’allettamento
-(C)
-c1
-Allettamento durante la
-vegetazione (%)
-Allettamento al raccolto (%)
-c3
-c5
-Stroncamento dello stocco al
-raccolto (%)
-
-Formula di calcolo
-degli indici
-
-Indice malattie (D)
-Attacchi da carbone (%)
++ (c4 – c3) x 0,75
++ (c6 – c5) x 0,75 = C
 
 d1
 
@@ -3935,10 +3870,7 @@ d2
 
 0,25
 
-(d2  d1)  0,25 = D
-
-Indice sviluppo giovanile (E)
-Sviluppo giovanile (nota *)
+(d2 – d1) x 0,25 = D
 
 e1
 
@@ -3946,17 +3878,35 @@ e2
 
 0,5
 
-(e2  e1)  0,5 = E
+(e2 – e1) x 0,5 = E
+
+Indice precocità (B)
+
+Contenuto in materia secca
+dell’intera pianta (%)
+
+b1
+
+Indice resistenza all’allettamento (C)
+Allettamento durante la
+c1
+vegetazione (%)
+Allettamento al raccolto (%) c3
+Stroncamento dello stocco al c5
+raccolto (%)
+Indice malattie (D)
+Attacchi da carbone (%)
+Indice sviluppo giovanile (E)
+Sviluppo giovanile (nota *)
 
 Indice totale per il granturco da insilamento = A + B + C + D + E
-*
-nota 1 = molto buona, nota 9 = molto scadente
+* nota 1 = molto buona, nota 9 = molto scadente
 
-45
+44
+
+O del DEFR sulle sementi e tuberi-seme
 
 916.151.1
-
-Agricoltura
 
 Capitolo B:
 Esigenze concernenti il valore agronomico e di utilizzazione delle patate
@@ -4020,13 +3970,13 @@ dei tuberi, colore della polpa e della buccia, lunghezza degli stoloni, numero
 di tuberi per pianta, tipo culinario, gruppo di maturità; questi caratteri non
 vengono tenuti in considerazione per il calcolo del valore globale.
 
-46
-
-O del DEFR sulle sementi e tuberi-seme
-
-2
+45
 
 916.151.1
+
+Produzione agricola
+
+2
 
 Condizioni relative alle domande d’ammissione
 
@@ -4046,8 +3996,8 @@ Il valore globale minimo è fissato come segue:
 
 3
 
-Condizioni per l’ammissione di una varietà nel catalogo
-delle varietà
+Condizioni per l’ammissione di una varietà nel catalogo delle
+varietà
 
 A.
 
@@ -4061,16 +4011,16 @@ Il valore globale minimo è fissato come segue:
 1. 105 per le varietà destinate alla trasformazione industriale;
 2. 120 per le varietà destinate al consumo.
 
-47
+46
 
 916.151.1
 
+O del DEFR sulle sementi e tuberi-seme
+
 4
 
-Agricoltura
-
-Valori eliminatori e formula di calcolo del valore specifico
-per carattere considerato
+Valori eliminatori e formula di calcolo del valore specifico per
+carattere considerato
 
 Caratteri
 
@@ -4088,7 +4038,9 @@ b–a
 Esame ufficiale
 
 Valore
-Coeffieliminatorio ciente
+Coefficiente Valore
+eliminatorio
+eliminatorio
 
 1.0
 
@@ -4113,13 +4065,12 @@ Peronospora delle foglie (nota)
 c–a
 3.0
 3.0
-Virosi – mosaico (Y) (%)
+Virosi
+– mosaico (Y) (%)
 c–a
 1.0
 1.0
-– accartocciamento
-delle foglie (R) (%)
-c–a
+– accartocciamento delle foglie (R) (%) c–a
 1.0
 1.0
 Erwinia (%)
@@ -4153,10 +4104,11 @@ c–a
 1.0
 > 3.0
 1.0
+Rhizoctonia
+– pustola
 c–a
 0.1
 0.1
-Rhizoctonia – pustola
 – deformante
 c–a
 1.0
@@ -4177,28 +4129,28 @@ c–a
 0.25
 0.25
 Difetti della polpa
+Maculatura ferruginea (% e indice)
 c–a
 1.0
 > 5.0
 1.0
-Maculatura ferruginea (% e indice)
-Maculatura grigia (% e indice)
 c–a
 1.0
 > 6.0
 1.0
+Maculatura grigia (% e indice)
 Cuore incavato e cuore nero (% e indice) c–a
 1.0
 > 5.0
 1.0
+Maculatura azzurra o nera (nota)
 c–a
 0.0
 1.0
-Maculatura azzurra o nera (nota)
 c–a
+1.0
+1.0
 Annerimento dopo la cottura
-1.0
-1.0
 ([nota + indice + % indice
  30]/3)
 Idoneità alla trasformazione
@@ -4209,37 +4161,20 @@ Amido (%)
  13; > 17
 Nota per le varietà destinate alla
 fabbricazione di patatine chips:
-– idoneità alla fabbricazione di
-a–d
+– idoneità alla fabbricazione di patatine a–d
 10.0
 10.0
-patatine chips
-– idoneità alla fabbricazione di
-a–d
+chips
+– idoneità alla fabbricazione di patate a–d
 0.5
 0.5
-patate fritte
+fritte
 Nota per le varietà destinate alla
 fabbricazione di patate fritte:
-– idoneità alla fabbricazione di
-a–d
+– idoneità alla fabbricazione di patatine a–d
 0.5
 0.5
-patatine chips
-– idoneità alla fabbricazione di
-a–d
-10.0
-10.0
-patate fritte
-Caratteri complementari (nota)
-c–a
-1.0
-1.0
-
-48
-
-Valore
-eliminatorio
+chips
 
  6.0
 >
@@ -4261,23 +4196,47 @@ eliminatorio
  15
  13; > 17
 
-O del DEFR sulle sementi e tuberi-seme
+47
 
 916.151.1
 
+Caratteri
+
+Produzione agricola
+
+Formula Prova preliminare
+Coefficiente
+
+– idoneità alla fabbricazione di patate a–d
+fritte
+c–a
+Caratteri complementari (nota)
+
+Esame ufficiale
+
+Valore
+Coefficiente Valore
+eliminatorio
+eliminatorio
+
+10.0
+
+10.0
+
+1.0
+
+1.0
+
 Capitolo C:
-Esigenze concernenti il valore agronomico e di utilizzazione delle
-piante foraggere
+Esigenze concernenti il valore agronomico e di utilizzazione delle piante
+foraggere
 1
-
 In generale
-
 1.1
-
 Procedura d’esame
-
 Viene effettuata una prova preliminare soltanto per la favetta, il pisello da foraggio e
 il lupino.
+
 1.2
 
 Caratteri osservati
@@ -4315,27 +4274,22 @@ b.
 
 per le prove ufficiali.
 
-1.3.1
-
-Graminacee, leguminose e altre specie
-
+1.3.1 Graminacee, leguminose e altre specie
 Il valore eliminatorio considerato durante le prove ufficiali per ogni carattere
 importante osservato è fissato a - 1,5 punti rispetto alla media dei risultati delle
 varietà standard.
 Per il trifoglio bianco il tenore in acido cianidrico è un valore eliminatorio se è superiore a quello della varietà di riferimento designata dall’Ufficio federale.
-1.3.2
+48
 
-Favetta, pisello da foraggio e lupino
+916.151.1
 
+O del DEFR sulle sementi e tuberi-seme
+
+1.3.2 Favetta, pisello da foraggio e lupino
 I valori eliminatori considerati durante le prove preliminari sono fissati nella tabella
 2 del presente capitolo.
 
-49
-
-916.151.1
 1.4
-
-Agricoltura
 
 Valore globale
 
@@ -4343,31 +4297,23 @@ Il valore globale è il risultato dell’esame preliminare e dell’esame uffici
 Dev’essere superiore al valore globale minimo affinché la domanda di ammissione
 sia approvata o la varietà sia ammessa nel catalogo delle varietà.
 Il valore globale è calcolato sulla base della media dei risultati delle prove.
-1.4.1
 
-Graminacee, leguminose e altre specie
-
+1.4.1 Graminacee, leguminose e altre specie
 Il valore globale di ogni specie è calcolato applicando la formula seguente:
 X = (somma delle note per i caratteri osservati secondo la priorità A) x 2
-Y = (somma delle note per i caratteri osservati secondo la priorità B)
+Y =. (somma delle note per i caratteri osservati secondo la priorità B)
 Z = numero di note
 Il valore globale della varietà è calcolato applicando la formula: (X + Y)/Z
-1.4.2
 
-Favetta, pisello da foraggio e lupino
-
+1.4.2 Favetta, pisello da foraggio e lupino
 Il valore globale di una varietà corrisponde al rendimento relativo (rendimento della
 varietà testata espresso in per cento rispetto al rendimento medio della varietà standard) corretto in funzione dei valori bonus e malus ottenuti.
 I bonus e i malus sono correzioni sotto forma di punti aggiunti o sottratti, calcolati
 secondo la differenza rispetto alla media dei valori della varietà standard.
+
 1.5
-
 Caratteri osservati e valutazione
-
-1.5.1
-
-Graminacee, leguminose e altre specie da granella
-
+1.5.1 Graminacee, leguminose e altre specie da granella
 a.
 
 I caratteri osservati considerati per il calcolo del valore globale di ogni specie nonché la loro priorità sono fissati nella tabella 1 del presente capitolo.
@@ -4379,6 +4325,9 @@ La scala delle note è graduata da 1 a 9: 1 è la nota migliore, 9 la peggiore.
 c.
 
 Le note vengono attribuite in base ai sistemi di valutazione seguenti:
+
+Note
+
 1. Secondo l’analisi statistica:
 Valore rispetto alla media della prova
 (o degli standard)
@@ -4386,12 +4335,7 @@ Differenza positiva:
 
 Uguale alla media degli standard:
 Differenza negativa:
-
 ppds = più piccola differenza significativa
-
-50
-
-Note
 
 > ppds (p = 0,01)
 > ppds (p = 0,05)
@@ -4413,23 +4357,17 @@ Note
 7
 8
 9
+49
 
 916.151.1
 
-O del DEFR sulle sementi e tuberi-seme
+Produzione agricola
 
 2. Secondo la valutazione:
 Nota Valore alla levata
 Facoltà di ricaccio
 Resistenza alle malattie1
 
-1.5.2
-
-Forza di concorrenza
-(100 - parte in %) della
-varietà / 10 = indice di
-concorrenza
-
 1
 2
 3
@@ -4439,6 +4377,12 @@ concorrenza
 7
 8
 9
+1
+
+Forza di concorrenza
+(100 - parte in %) della
+varietà / 10 = indice di
+concorrenza
 
 ottimo
 (100–90 %) = 10/10 =
@@ -4453,14 +4397,15 @@ da scarso a molto scarso
 molto scarso
 (100–10 %) = 90/10 =
 
-1
-
-valutazione secondo i sintomi delle malattie
-
 Costituzione
 della foglia
 
-1
+Persistenza
+Lacune in %
+della copertura
+del suolo
+
+1 molto fine
 2
 3
 4
@@ -4468,14 +4413,10 @@ della foglia
 6
 7
 8
-9
+9 molto
+grossolana
 
-Persistenza
-Lacune in %
-della copertura
-del suolo
-
-molto fine 0 bis 10
+0 fino a 10
 20
 30
 40
@@ -4483,22 +4424,19 @@ molto fine 0 bis 10
 60
 70
 80
-90 bis 100
-molto
-grossolana
+90 fino a 100
 
-Favetta, pisello da foraggio e lupino
+valutazione secondo i sintomi delle malattie
 
+1.5.2 Favetta, pisello da foraggio e lupino
 I caratteri osservati considerati per il calcolo del valore globale nonché i bonus e i
 malus sono fissati nella tabella 2 del presente capitolo.
 
 2
-
-Condizioni relative alle domande d’ammissione e
-all’ammissione di una varietà nel catalogo delle varietà
-
 2.1
 
+Condizioni relative alle domande d’ammissione e all’ammissione
+di una varietà nel catalogo delle varietà
 Graminacee, leguminose a seme piccolo e altre specie
 
 Una varietà è ammessa nel catalogo delle varietà se:
@@ -4512,15 +4450,10 @@ il suo valore globale è almeno di 0,2 punti superiore alla media dei valori
 globali delle varietà standard.
 
 2.2
-
 Favetta, pisello da foraggio e lupino
-
-2.2.1
-
-Una domanda d’ammissione è approvata se i risultati dell’esame
-preliminare o del fascicolo d’ammissione nel catalogo delle varietà di
-un Paese estero mostrano che:
-
+2.2.1 Una domanda d’ammissione è approvata se i risultati dell’esame
+preliminare o del fascicolo d’ammissione nel catalogo delle
+varietà di un Paese estero mostrano che:
 a.
 
 per ogni carattere osservato non è stato raggiunto il valore eliminatorio;
@@ -4529,9 +4462,9 @@ b.
 
 è stato raggiunto il valore globale minimo di 100.
 
-2.2.2
+2.2.2 Una varietà è ammessa nel catalogo delle varietà se:
 
-Una varietà è ammessa nel catalogo delle varietà se:
+50
 
 a.
 
@@ -4543,14 +4476,11 @@ b.
 varietà testata è superiore di 5 punti al valore globale della varietà standard
 più scadente.
 
-51
-
 916.151.1
 
-Agricoltura
+O del DFE sulle sementi e tuberi-seme
 
 Tabella 1
-
 Specie
 
 Rendimento
@@ -4562,20 +4492,6 @@ le/facoltà
 di
 ricaccio
 
-Scleroti- Malattie
-niosi/
-delle
-sverna- foglie
-mento
-/ruggine
-
-Fusariosi Avvizdelle
-zimenti
-nevi/
-svernamento
-
-Antracnosi
-
 1!
 
 2!
@@ -4583,16 +4499,6 @@ Antracnosi
 2!
 
 2!
-
-2!
-
-2?
-
-2?
-
-2?
-
-2?
 
 Erba medica
 A
@@ -4632,26 +4538,19 @@ topo)
 A
 Coda di volpe
 Bromo da foraggio A
-
+Avena altissima
 B
+Avena bionda
 B
-
-A
-A
-
-B
-B
-
-B
-A/B
-
-B
-A
 
 B
 B
 
 A
+A
+
+B
+B
 
 B
 B
@@ -4672,15 +4571,6 @@ A
 A
 A
 A/B
-
-A
-B
-B
-
-A
-B
-B
-A
 
 B
 B
@@ -4766,25 +4656,76 @@ B
 
 B
 B
-
-A
-A
-
-B
-A
-
 B
 B
 
 A
+A
+A
+A
+
+B
+A
+B
+A
+
+B
+B
+B
+B
+
+A
+B
+B
 B
 
 B
 B
+A
+A
 
-52
+51
 
 Resistenza alle malattie
+Scleroti- Malattie
+niosi/
+delle
+sverna- foglie
+mento
+/ruggine
+
+Fusariosi Avvizdelle
+zimenti
+nevi/
+svernamento
+
+2!
+
+2?
+
+2?
+
+2?
+
+B
+A/B
+
+B
+A
+
+B
+B
+
+A
+B
+B
+
+A
+B
+B
+A
+
+Antracnosi
 
 Digeribilità
 (MOD)
@@ -4793,11 +4734,15 @@ Contenuto in
 materia
 secca
 
+1!
+
+2?
+
 2?
 
 1!
 
-1!
+A
 
 A
 A
@@ -4855,11 +4800,13 @@ B
 A
 A
 B
-
 B
 B
 
 B
+B
+
+B
 A
 B
 
@@ -4871,26 +4818,17 @@ A
 A
 B
 B
+A
 
 A
 
 916.151.1
 
-O del DFE sulle sementi e tuberi-seme
+Produzione agricola
 
 Specie
 
-Avena altissima
-Avena bionda
 Agrostide bianca
-A =
-B =
-1 =
-2 =
-! =
-? =
-
-53
 
 Rendimento
 
@@ -4934,39 +4872,27 @@ Antracnosi
 2?
 
 B
-B
-B
 
-B
-B
 B
 
 A
-A
+
 A
 
 B
-A
-A
 
-B
-B
-B
-
-B
-B
 B
 
 A
-A
-A
 
-Priorità A: caratteri importanti
-Priorità B: caratteri secondari
-secondo l’analisi della varianza
-secondo la valutazione
-deve essere osservato
-deve essere osservato se le condizioni lo permettono
+A = Priorità A: caratteri importanti
+B = Priorità B: caratteri secondari
+1 = secondo l’analisi della varianza
+2 = secondo la valutazione
+! = deve essere osservato
+? = deve essere osservato se le condizioni lo permettono
+
+52
 
 Resistenza alle malattie
 
@@ -4983,8 +4909,6 @@ secca
 
 1!
 
-B
-B
 B
 
 Costituzione
@@ -5011,25 +4935,35 @@ cianidrico
 2!
 
 A
-A
 
 916.151.1
 
-Agricoltura
+O del DFE sulle sementi e tuberi-seme
 
 Tabella 2
 
 Favetta, pisello da foraggio e lupino
 Caratteri
 
+Formula
+
+Unità
+
 Caratteri principali
 Rendimento in granella
+(a/b)*100
 (13 % H2O)
 Peso di mille grani:
 – pisello da foraggio e
+b–a
 lupino azzurro
-– favetta e lupino bianco
+– favetta e lupino bianco b– a
+ a  100 
 Tenore proteico
+  100
+
+
+
 Idoneità al taglio (altezza
 delle piante al raccolto)
 Stato sanitario
@@ -5037,33 +4971,15 @@ Danni dell’inverno pisello
 autunnale (riduzione della
 coltura)
 
-Formula
-
-Unità
-
-(a/b)*100
+b
 
 %
-
-b–a
-
-g
-
-b– a
-
-g
-%
-
- a  100 
-
-  100
- b 
 
 Valori eliminatori
 
 Differenze necessarie
-rispetto alla media
-dello standard per
+rispetto alla media dello
+standard per
 l’ottenimento di un bonus
 o di un malus
 
@@ -5089,7 +5005,13 @@ Malus (–1)
 
 < 95
 
+g
+g
+%
+
 < –10
+
+
 
 b–a
 
@@ -5116,11 +5038,11 @@ Fattori antinutrizionali favetta: 10 punti di bonus per le varietà senza tannin
 a: risultato della varietà in esame
 b: media dei risultati delle varietà standard
 
-54
-
-O del DFE sulle sementi e tuberi-seme
+53
 
 916.151.1
+
+Produzione agricola
 
 Capitolo D:
 Esigenze concernenti il valore agronomico e di utilizzazione delle piante
@@ -5131,6 +5053,7 @@ In generale
 
 L’esame distingue fra colture di semi oleaginosi di colza autunnale, colza primaverile, girasole e lino, colture di soia, sovesci di senape bruna, senape bianca e ravizzone
 nonché colture di canapa.
+
 1.1
 
 Caratteri osservati
@@ -5169,6 +5092,7 @@ b.
 per le prove ufficiali.
 
 Sono indicati nelle tabelle 1, 2, 3 e 4 del presente capitolo.
+
 1.3
 
 Valore globale di una varietà
@@ -5177,6 +5101,7 @@ Il valore globale di una varietà è il risultato dell’esame ufficiale.
 Il valore globale di una varietà è calcolato applicando le formule indicate nelle
 tabelle 1, 2, 3 e 4 del presente capitolo, in base alla media dei risultati dei due anni di
 prove ufficiali.
+
 1.4
 
 Caratteri osservati e valutazione
@@ -5184,22 +5109,20 @@ Caratteri osservati e valutazione
 I caratteri osservati considerati per il calcolo del valore globale di una varietà sono
 indicati nelle tabelle 1, 2, 3 e 4 del presente capitolo.
 
-55
+54
+
+O del DFE sulle sementi e tuberi-seme
+
+2
+2.1
 
 916.151.1
 
-Agricoltura
-
-2
-
 Condizioni relative alle domande d’ammissione e all’ammissione
 di una varietà nel catalogo delle varietà
-
-2.1
-
 Una domanda d’ammissione è approvata se i risultati dell’esame
-preliminare o del fascicolo d’ammissione nel catalogo delle varietà
-di un Paese estero mostrano che:
+preliminare o del fascicolo d’ammissione nel catalogo delle
+varietà di un Paese estero mostrano che:
 
 a.
 
@@ -5210,8 +5133,6 @@ b.
 è stato raggiunto il valore globale minimo di 100.
 
 2.2
-
-56
 
 Una varietà è ammessa nel catalogo delle varietà se:
 
@@ -5225,9 +5146,11 @@ b.
 varietà testata è superiore di 5 punti al valore globale della varietà standard
 più scadente che presenta caratteristiche agronomiche analoghe.
 
+55
+
 916.151.1
 
-O del DFE sulle sementi e tuberi-seme
+Produzione agricola
 
 Tabella 1
 Colza autunnale, colza primaverile, girasole e lino oleaginoso
@@ -5239,20 +5162,47 @@ Precocità fino a maturazione (B)
 Contenuto in olio (C)
 Tenore in glucosinolati (semi interi)1
 Tenore in acido erucico1
+
+Calcolo
+
+(a/b)*100
+b–a
+a–b
+
+Unità
+
+%
+% (H2O)
+%
+molg-1
+%
+
 Caratteri circostanziali
+b–a
 Allettamento precoce (D)
-Tolleranza alla Sclerotinia
-sclerotiorum (E)
+Tolleranza alla Sclerotinia sclerotiorum (E) b–a
 Tolleranza alla Phoma lingam (F)
+b–a
+b–a
 Stato sanitario al raccolto (G)2
+
+nota (1–9)
+nota (1–9)
+nota (1–9)
+nota (1–9)
+
 Altre osservazioni
 Precocità alla fioritura
 Vigore a fine autunno3
 Vigore a fine inverno3
 
-Calcolo
+nota (1–9)
+nota (1–9)
+nota (1–9)
 
-Unità
+b–a
+b–a
+b–a
 
 Valori eliminatori
 Prove
@@ -5269,42 +5219,6 @@ ufficiali
 > 20
 > 2
 
-(a/b)*100
-b–a
-a–b
-
-%
-% (H2O)
-%
-molg-1
-%
-
-b–a
-b–a
-
-nota (1–9)
-nota (1–9)
-
-< –3
-< –3
-
-b–a
-b–a
-
-nota (1–9)
-nota (1–9)
-
-< –3
-< –3
-
-b–a
-b–a
-b–a
-
-nota (1–9)
-nota (1–9)
-nota (1–9)
-
 < –3
 > 20
 > 2
@@ -5314,19 +5228,21 @@ b: media dei risultati delle varietà standard
 Valore globale per la colza autunnale = A + B + C + D + E + F
 Valore globale per la colza primaverile = A + B + C + D
 Valore globale per il girasole e il lino oleaginoso = A + B + C + D + G
-1
-Concerne unicamente la colza
-2
-Concerne unicamente il girasole e il lino oleaginoso
-3
-Concerne unicamente le colture svernanti
+1 Concerne unicamente la colza
+2 Concerne unicamente il girasole e il lino oleaginoso
+3 Concerne unicamente le colture svernanti
 Nota: 1 = molto buona, 3 = buona, 5 = sufficiente, 7 = scadente, 9 = molto scadente
 
-57
+56
+
+< –3
+< –3
+< –3
+< –3
 
 916.151.1
 
-Agricoltura
+O del DFE sulle sementi e tuberi-seme
 
 Tabella 2
 Soia
@@ -5370,7 +5286,8 @@ Contenuto in olio
 
 < 90 %
 
-e–d
+Caratteri circostanziali
+Allettamento alla maturazione e–d
 
 nota (1–9)
 
@@ -5386,15 +5303,10 @@ e–d
 
 cm
 
-Caratteri circostanziali
-Allettamento alla
-maturazione
 Stato sanitario (per carattere
 osservato)
 Altre osservazioni
 Altezza vegetazione
-a:
-b:
 
 1 punto/
 % in più
@@ -5405,8 +5317,8 @@ unità positiva
 1 punto/
 unità positiva
 
-rendimento relativo della varietà in esame
-rendimento relativo di riferimento calcolato secondo b = mx + c:
+a: rendimento relativo della varietà in esame
+b: rendimento relativo di riferimento calcolato secondo b = mx + c:
 m = rendimento per grado supplementare x giorno (calcolato sulla base delle varietà
 standard)
 x = numero di gradi x giorni di vegetazione della varietà in esame
@@ -5417,19 +5329,19 @@ Risultati arrotondati all’unità
 Nota: 1 = molto buona, 3 = buona, 5 = sufficiente, 7 = scadente, 9 = molto scadente
 Valore globale = rendimento in granella + punto(i) bonus
 
-58
+57
 
 916.151.1
 
-O del DFE sulle sementi e tuberi-seme
+Produzione agricola
 
 Tabella 3
 Senape bruna, senape bianca e ravizzone
 Caratteri
 
 Caratteri principali
-Copertura del suolo alla fine
-del periodo di vegetazione (A)
+Copertura del suolo alla fine del
+periodo di vegetazione (A)
 Resistenza all’inverno
 (varietà svernanti) (B)
 Sensibilità all’inverno
@@ -5467,7 +5379,8 @@ nota (1–9)
 
 Caratteri circostanziali
 Allettamento (C)
-Forza di concorrenza all’inerbimento (D)
+Forza di concorrenza all’inerbimento
+(D)
 
 b–a
 b–a
@@ -5480,7 +5393,7 @@ nota (1–9)
 
 Altre osservazioni
 Stato sanitario (per carattere
-osservato)
+mosservato)
 
 b–a
 
@@ -5491,13 +5404,13 @@ b: media dei risultati delle varietà standard
 Valore globale = 100 + A + B + C + D
 Nota: 1 = molto buona, 3 = buona, 5 = sufficiente, 7 = scadente, 9 = molto scadente
 
-59
+Tabella 4
+58
 
 916.151.1
 
-Agricoltura
+O del DFE sulle sementi e tuberi-seme
 
-Tabella 4
 Canapa
 Caratteri
 
@@ -5524,24 +5437,23 @@ nota (1–9)
 Nota: 1 = molto buona, 3 = buona, 5 = sufficiente, 7 = scadente, 9 = molto scadente
 CBD = Cannabidiol
 
-60
-
-O del DFE sulle sementi e tuberi-seme
+59
 
 916.151.1
 
+Produzione agricola
+
 Capitolo E:
-Esigenze concernenti il valore agronomico e di utilizzazione
-della barbabietola da zucchero e della barbabietola da foraggio
+Esigenze concernenti il valore agronomico e di utilizzazione della
+barbabietola da zucchero e della barbabietola da foraggio
 1
-
-In generale
-
 1.1
 
+In generale
 Procedura d’esame
 
 L’esame distingue fra barbabietole da zucchero che tollerano la rizomania, barbabietole da zucchero sensibili alla rizomania e barbabietole da foraggio.
+
 1.2
 
 Caratteri osservati
@@ -5570,6 +5482,7 @@ Valori eliminatori
 Affinché la domanda di ammissione di una varietà sia approvata o l’ammissione di
 una varietà nel catalogo sia accettata, il risultato dell’osservazione di un carattere
 non deve raggiungere il valore eliminatorio relativo a tale carattere.
+
 1.4
 
 Valore globale della varietà
@@ -5578,6 +5491,7 @@ Il valore globale di una varietà è il risultato dell’esame ufficiale.
 Il valore globale di una varietà è calcolato applicando le formule indicate nelle
 tabelle 1 e 2 del presente capitolo, in base alla media dei risultati dei due anni di
 prove ufficiali.
+
 1.5
 
 Caratteri osservati e valutazione
@@ -5585,19 +5499,17 @@ Caratteri osservati e valutazione
 I caratteri osservati considerati per il calcolo del valore globale di una varietà sono
 indicati nelle tabelle 1 e 2 del presente capitolo.
 
-61
+60
+
+O del DFE sulle sementi e tuberi-seme
+
+2
+2.1
 
 916.151.1
 
-Agricoltura
-
-2
-
 Condizioni relative alle domande d’ammissione e all’ammissione
 di una varietà nel catalogo delle varietà
-
-2.1
-
 Una domanda d’ammissione è approvata se i risultati degli esami
 effettuati all’estero mostrano che:
 
@@ -5611,8 +5523,6 @@ b.
 
 2.2
 
-62
-
 Una varietà è ammessa nel catalogo delle varietà se:
 
 a.
@@ -5625,9 +5535,11 @@ b.
 varietà testata è superiore di 5 punti al valore globale della varietà standard
 più scadente che presenta caratteristiche agronomiche analoghe.
 
+61
+
 916.151.1
 
-O del DFE sulle sementi e tuberi-seme
+Produzione agricola
 
 Tabella 1
 Barbabietole
@@ -5640,59 +5552,39 @@ Unità
 
 Valori eliminato- Valori del bonus
 ri
-Prove
-ufficiali
+Prove ufficiali
 
 Caratteri principali
-Rendimento in zucchero
-raffinato
+Rendimento in zucchero raffinato
 Rendimento in radici
 Contenuto in zucchero
 Perdita di raffinazione
 Tara terra
 Levata
+
+(a/b)*100
+a–b
+a–b
+a–b
+a–b
+a–b
+
+%1
+%1
+%2
+%2
+%1
+%1
+
+< 95 %
+< 90 %
+< 95 %
+
 Caratteri circostanziali
 Tolleranza alla cercosporiosi
 Tolleranza al mal bianco
 Prefiorita
 Bigerme
-Altre osservazioni
-Tasso d’estrazione
-K
-Na
-Am-N
-Altri caratteri agronomici
-(per carattere osservato)
-
-1 punto per livello
-di differenza
-
-(a/b)*100
-
-%1
-
-< 95 %
-
-a–b
-a–b
-a–b
-a–b
-a–b
-
-%1
-%2
-%2
-%1
-%1
-
-< 90 %
-< 95 %
-
-1%
-0,5 %
-–0,5 %
-–5 %
-2%
 
 b–a
 b–a
@@ -5709,9 +5601,6 @@ nota (1–9)
 > 1%
 > 5%
 
-1
-1
-
 a–b
 a–b
 a–b
@@ -5724,23 +5613,37 @@ b–a
 %2
 nota (1–9)
 
-a:
-b:
+Altre osservazioni
+Tasso d’estrazione
+K
+Na
+Am-N
+Altri caratteri agronomici
+(per carattere osservato)
 
-risultato della varietà in esame
-media dei risultati delle varietà standard
-Risultati arrotondati all’unità
-Risultati arrotondati a 1/10 dell’unità
+1 punto per livello di
+differenza
+
+1%
+0,5 %
+–0,5 %
+–5 %
+2%
+1
+1
+
+a: risultato della varietà in esame
+b: media dei risultati delle varietà standard
+1 Risultati arrotondati all’unità
+2 Risultati arrotondati a 1/10 dell’unità
 Nota: 1 = molto buona, 3 = buona, 5 = sufficiente, 7 = scadente, 9 = molto scadente
 Valore globale = rendimento in zucchero raffinato + punto(i) bonus
-1
-2
 
-63
+62
 
 916.151.1
 
-Agricoltura
+O del DFE sulle sementi e tuberi-seme
 
 Tabella 2
 B. Barbabietole da foraggio
@@ -5796,8 +5699,8 @@ eliminatori
 
 Differenza
 necessaria per
-l’ottenimento
-del bonus
+l’ottenimento del
+bonus
 
 Prove
 ufficiali
@@ -5818,11 +5721,11 @@ Risultati arrotondati all’unità
 Nota: 1 = molto buona, 3 = buona, 5 = sufficiente, 7 = scadente, 9 = molto scadente
 Valore globale = rendimento in sostanza secca + punto(i) bonus
 
-64
+63
 
 916.151.1
 
-O del DFE sulle sementi e tuberi-seme
+Produzione agricola
 
 Allegato 3103
 (art. 3–5, 7–10, 23 e 38)
@@ -5854,6 +5757,8 @@ Sono valutati i seguenti criteri:
 
 103
 
+64
+
 –
 
 stato generale,
@@ -5882,13 +5787,11 @@ Aggiornato dai n. II delle O del DEFR del 22 dic. 1999 (RU 2000 513), del 2 mag.
 (RU 2005 1945), del 2 nov. 2006 (RU 2006 5179) e del 7 giu. 2010, in vigore dal 1° lug.
 2010 (RU 2010 2763).
 
-65
-
 916.151.1
 
-2.1
+O del DFE sulle sementi e tuberi-seme
 
-Agricoltura
+2.1
 
 Stato generale
 
@@ -5937,31 +5840,24 @@ La proporzione delle piante non conformi alla varietà non deve superare le
 seguenti percentuali:
 Per cento
 
-1.
-
-2.
-
-b.
-
-66
-
-Produzione di sementi
-di base:
-
-linea inbred
-
+1. produzione di sementi di base: linea inbred
 ibrido semplice
 varietà ad impollinazione libera
-produzione di sementi certi- componenti di varietà ibride
-ficate:
+2. produzione di sementi
+certificate:
+
+componenti di varietà ibride
 – linea inbred
 – ibrido semplice
 – varietà ad impollinazione libera
-varietà a impollinazione libera
+– varietà a impollinazione libera
+
+b.
 
 0,1
 0,1
 0,5
+
 0,2
 0,2
 1,0
@@ -5969,15 +5865,13 @@ varietà a impollinazione libera
 
 Per la produzione di ibridi, durante il periodo di fecondazione devono essere
 adempiute le norme seguenti:
-
-O del DFE sulle sementi e tuberi-seme
-
-1.
-
-2.
-3.
+65
 
 916.151.1
+
+Produzione agricola
+
+1.
 
 le piante del componente maschile sono disponibili in quantità sufficiente ed emettono abbastanza polline durante il periodo in cui le piante
 del componente femminile presentano stimme ricettive (sincronizzazione).
@@ -5987,6 +5881,9 @@ stimme ricettive, la percentuale di piante di questo componente che
 emettono polline non deve superare:
 – 1 per cento per un’ispezione in campo;
 – 2 per cento per l’insieme delle ispezioni in campo.
+
+2.
+3.
 
 c.
 
@@ -6009,6 +5906,9 @@ lo 0,1 %; la percentuale di pannocchie contenente grani che non rispondono
 ai caratteri tipici della varietà non deve superare lo 0,2 %.
 
 Ibridi di segale e segale ad impollinazione libera
+
+66
+
 a.
 
 Il numero di piante non conformi alla varietà non deve superare:
@@ -6030,11 +5930,9 @@ d.
 Le sementi certificate di segale ibrida sono prodotte mescolando un componente femminile maschio-sterile con un componente maschile che ristabilisce la fertilità maschile. La proporzione dei componenti maschili che fanno
 parte del miscuglio è specifica della varietà e non deve superare la proporzione indicata dal costitutore.
 
-67
-
 916.151.1
 
-Agricoltura
+O del DFE sulle sementi e tuberi-seme
 
 Triticale
 Le varietà autogame di triticale devono presentare la seguente purezza varietale
@@ -6106,19 +6004,18 @@ Sementi di base di segale ibrida
 1000
 600
 
-68
+Sementi certificate di segale ibrida
+
+500
+67
 
 916.151.1
 
-O del DFE sulle sementi e tuberi-seme
+Produzione agricola
 
 Coltura
 
 Distanza minima (in m)
-
-Sementi certificate di segale ibrida
-
-500
 
 Segale (varietà ad impollinazione libera)
 – per la produzione di sementi di base
@@ -6149,6 +6046,7 @@ fioritura.
 Per quanto riguarda l’avena, l’orzo, la spelta e il grano tenero, le particelle vicine
 destinate alla coltura di varietà differenti devono essere nettamente e chiaramente
 separate.
+
 2.4
 
 Specie di cereali estranee
@@ -6176,11 +6074,11 @@ In casi giustificati (condizioni meteorologiche particolari, peculiarità region
 metodi di coltivazione speciali), il valore summenzionato può essere superato del
 100 % al massimo.
 
-69
+68
+
+O del DFE sulle sementi e tuberi-seme
 
 916.151.1
-
-Agricoltura
 
 Avena selvatica
 Le colture d’avena che presentano avena selvatica non sono accettate (tolleranza=0).
@@ -6188,6 +6086,7 @@ Anche le colture d’avena che hanno subito un’epurazione di piante di avena s
 Per le altre specie, il numero di pannocchie di avena selvatica presenti in una coltura
 non deve essere superiore a 5 per 10 000 m2 (= 1 ha).
 Le colture che presentano avena selvatica non possono essere accettate per la produzione delle sementi di moltiplicazione.
+
 2.6
 
 Malattie trasmissibili tramite le sementi
@@ -6224,7 +6123,6 @@ con le sementi da coltivare. La superficie di moltiplicazione deve essere suffic
 
 Capitolo B: Esigenze poste alle colture di tuberi-seme di patate
 1
-
 Condizioni relative alla superficie coltiva
 1.1 La superficie coltiva è esente da:
 a. Globodera rostochiensis (Wollweber): nematodo dorato della patata;
@@ -6233,11 +6131,11 @@ c. Ditylenchus destructor Thorne: anguillulosi della patata.
 1.2 Rispetto a colture vicine indesiderate devono essere mantenute le seguenti
 distanze d’isolamento:
 
-70
+69
 
 916.151.1
 
-O del DFE sulle sementi e tuberi-seme
+Produzione agricola
 
 Coltura iscritta
 per la produzione di
@@ -6245,22 +6143,21 @@ per la produzione di
 Tuberi-seme di prebase
 Tuberi-seme di base
 Tuberi-seme certificati
-a
+1
 
-Distanze minime d’isolamento da rispettare rispetto a una coltura
-per la produzione di
+Distanze minime d’isolamento da rispettare rispetto a una
+coltura per la produzione di
 Tuberi-seme
 certificati1
 
-Patate da tavola
-con meno del 10 %
-di piante colpite
-da virosi1
+Patate da tavola con
+meno del 10 %
+di piante colpite da
+virosi1
 
-Patate da tavola
-con più del 10 %
-di piante colpite
-da virosia
+Patate da tavola con più
+del 10 % di piante
+colpite da virosia
 
 100 m
 6m
@@ -6310,25 +6207,28 @@ conformità delle direttive dell’Ufficio federale entro i termini fissati da q
 Il campo deve risultare privo di steli e fogliame fino all’epoca del raccolto.
 
 4
-4.1
 
 Condizioni relative alle colture
+
+4.1
+
 La coltura è esente da:
 a. Synchytrium endobioticum (Schilbersky) Percival: rogna nera della
 patata;
 b. Clavibacter michiganensis spp. sepedonicus (Spieck. e Kotth.) Skapt. e
 Burkh: marciume anulare della patata;
-71
+c. Pseudomonas solanacearum (Smith) Smith: batteriosi della patata;
+
+70
 
 916.151.1
-c.
+
+O del DFE sulle sementi e tuberi-seme
+
 d.
 e.
 4.2
 
-Agricoltura
-
-Pseudomonas solanacearum (Smith) Smith: batteriosi della patata;
 Micoplasma di Stolbur: stolbur;
 tomato spotted wilt virus: bronzatura del pomodoro.
 
@@ -6354,8 +6254,6 @@ Certificato
 4
 
 4.3
-
-72
 
 Classe
 
@@ -6383,7 +6281,7 @@ Piante
 estranee3
 (in %)
 Imbrunimento
-del-lo stelo
+dello stelo
 e avvizzimento della patata
 
 0
@@ -6463,8 +6361,8 @@ coltura4
 Sintomi osservati delle virosi riconoscibili
 Sono considerati imbrunimento dello stelo e avvizzimento della patata le malattie
 provocate da batteri e funghi (Erwinia spp., Verticillium spp.)
-Sono considerate piante estranee quelle che non corrispondono al tipo di varietà
-e i ricacci di colture precedenti
+Sono considerate piante estranee quelle che non corrispondono al tipo di varietà e i
+ricacci di colture precedenti
 Ai fini dell’attribuzione di tale nota sono considerati la presenza di malerbe e lo
 sviluppo della coltura (regolarità)
 Le colture sono valutate in base alla seguente scala:
@@ -6477,17 +6375,17 @@ Le colture sono valutate in base alla seguente scala:
 Le colture possono essere rifiutate se non è possibile procedere a una valutazione affidabile delle malattie a causa, ad esempio, di una vegetazione troppo rigogliosa (eccessiva concimazione azotata organica o anorganica),
 rispettivamente della grandine, del gelo o di deformazioni delle foglie provocate dall’impiego di erbicidi o di altri preparati chimici.
 
-O del DFE sulle sementi e tuberi-seme
+71
 
 916.151.1
 
+Produzione agricola
+
 Capitolo C:
-Ispezione in campo ed esigenze poste alle colture
-di sementi di piante foraggere
+Ispezione in campo ed esigenze poste alle colture di sementi di piante
+foraggere
 1
-
 Precedenti colturali
-
 La superficie di moltiplicazione non può avere precedenti colturali non conciliabili
 con le sementi da coltivare. La superficie di moltiplicazione deve essere sufficientemente libera da piante cresciute dai precedenti colturali.
 Sulle particelle dev’essere rispettato il numero minimo di anni senza coltura della
@@ -6524,6 +6422,9 @@ valutazione corretta.
 Valutazione e limiti di tolleranza
 
 Sono valutati i seguenti criteri:
+
+72
+
 a.
 
 stato generale,
@@ -6544,13 +6445,11 @@ e.
 
 malattie trasmissibili tramite le sementi.
 
-73
-
 916.151.1
 
-4.1
+O del DFE sulle sementi e tuberi-seme
 
-Agricoltura
+4.1
 
 Stato generale
 
@@ -6594,10 +6493,8 @@ per ara (100 m2)
 Particelle di produzione di:
 Specie
 
-sementi di prebase
-e di base
-
-sementi certificate di
+sementi di prebase e sementi certificate di
+di base
 prima riproduzione
 
 Lolium e Festulolium spp.
@@ -6624,11 +6521,11 @@ Leguminose (tranne Pisum e Vicia spp.)
 
 10
 
-74
+73
 
 916.151.1
 
-O del DFE sulle sementi e tuberi-seme
+Produzione agricola
 
 Purezza varietale
 Specie
@@ -6664,11 +6561,11 @@ Numero massimo di piante generative recanti semi
 per m2
 Specie
 
-Sementi di prebase e
-di base
+Sementi di prebase e di
+base
 
-Sementi certificate
-di prima riproduzione
+Sementi certificate di
+prima riproduzione
 
 Leguminose
 Graminacee
@@ -6683,10 +6580,7 @@ Graminacee
 
 Distanza d’isolamento
 
-4.3.1
-
-Le distanze d’isolamento fra la coltura e le fonti vicine di pollini che possono determinare un’impollinazione estranea indesiderabile sono le seguenti:
-
+4.3.1 Le distanze d’isolamento fra la coltura e le fonti vicine di pollini che possono determinare un’impollinazione estranea indesiderabile sono le seguenti:
 Specie
 
 Particelle di produzione di:
@@ -6731,19 +6625,17 @@ Brassica e Phacelia spp.
 Queste distanze non devono essere osservate se esiste una protezione sufficiente
 contro qualsiasi impollinazione estranea indesiderabile (p. es. bosco, siepe, fioritura
 differita).
-4.3.2
+4.3.2 Le colture per la produzione di sementi di specie autogame (Pisum sativum,
+Vicia faba) o delle varietà di Poa pratensis ammesse come apomittiche monoclonali
+devono essere chiaramente separate da qualsiasi altra coltura.
 
-Le colture per la produzione di sementi di specie autogame (Pisum sativum,
-Vicia faba) o delle varietà di Poa pratensis ammesse come apomittiche
-monoclonali devono essere chiaramente separate da qualsiasi altra coltura.
-
-75
+74
 
 916.151.1
 
-4.4
+O del DFE sulle sementi e tuberi-seme
 
-Agricoltura
+4.4
 
 Altre specie indesiderabili
 Numero massimo di piante tollerato
@@ -6753,8 +6645,9 @@ Specie
 
 Altre specie indesiderabili
 
-sementi di prebase
-e di base
+sementi di prebase e sementi certificate di
+di base
+prima riproduzione
 
 Trifolium spp.
 
@@ -6772,9 +6665,6 @@ Lolium spp. o
 altri Lolium spp.
 x Festulolium spp.
 Graminacee
-
-sementi certificate
-di prima riproduzione
 
 20 per ara
 0
@@ -6806,29 +6696,26 @@ e Raphanus spp.
 
 (*) tranne: Trifolium repens nel Trifolium pratense
 (**) tranne: spica venti (Apera spicaventi) per tutte le specie; specie di poa (Poa spp.) per tutte
-le specie tranne le altre specie di poa; Phleum spp. per tutte le specie, tranne le altre
-specie di Phleum spp.
+le specie tranne le altre specie di poa; Phleum spp. per tutte le specie, tranne le altre specie
+di Phleum spp.
 
 4.5
 
 Malattie trasmissibili attraverso le sementi
-Proporzione massima di piante attaccate
+Malattie
 
 Pisum spp.
 
-76
+virosi
+fusariosi (Fusarium
+oxysporum )
 
-Malattie
-
+Proporzione massima di piante attaccate
 Sementi di prebase e di
 base
 
 Sementi certificate di
 prima riproduzione
-
-virosi
-fusariosi (Fusarium
-oxysporum )
 
 5%
 0%
@@ -6836,20 +6723,21 @@ oxysporum )
 10 %
 0%
 
-O del DFE sulle sementi e tuberi-seme
-
-916.151.1
-
 Capitolo D:
-Ispezione in campo ed esigenze poste alle colture di sementi
-di piante oleaginose e da fibra
+Ispezione in campo ed esigenze poste alle colture di sementi di piante
+oleaginose e da fibra
 1
-
 Precedenti colturali
-
 I precedenti colturali del campo non devono essere incompatibili con la produzione
 di sementi della specie e della varietà coltivata. Il campo di produzione deve essere
 sufficientemente esente da piante provenienti dalle colture precedenti.
+
+75
+
+916.151.1
+
+Produzione agricola
+
 Gli ibridi di colza devono essere coltivati su un terreno sul quale non siano state
 coltivate crucifere negli ultimi cinque anni.
 
@@ -6900,14 +6788,11 @@ Le colture sono valutate in base alla seguente scala:
 Se una nota è inferiore a 5, la particella è respinta.
 Le colture destinate alla produzione di sementi devono essere sane e sviluppate normalmente. La presenza di uno o più difetti enumerati qui appresso può pregiudicare
 la valutazione di altri caratteri (p. es. la purezza varietale).
-77
-
-916.151.1
-
-Agricoltura
-
 L’attribuzione della nota considera la possibilità di valutare correttamente le colture
 e le cure prestate alla coltura. Sono valutati i seguenti criteri:
+
+76
+
 a.
 
 irregolarità;
@@ -6915,6 +6800,8 @@ irregolarità;
 b.
 
 presenza di malerbe;
+
+O del DFE sulle sementi e tuberi-seme
 
 c.
 
@@ -6925,6 +6812,8 @@ d.
 allettamento.
 
 3.2
+
+916.151.1
 
 Identità e purezza varietali
 
@@ -6944,8 +6833,14 @@ Brassica juncea, Brassica nigra, Cannabis sativa, Carthamus tinctorius e Carum
 carvi diversi dagli ibridi
 il numero delle piante della coltura riconoscibili come manifestamente non conformi
 alla varietà non può superare:
-– 1 per 30 m2 per le sementi di base,
-– 1 per 10 m2 per le sementi certificate.
+–
+
+1 per 30 m2 per le sementi di base,
+
+–
+
+1 per 10 m2 per le sementi certificate.
+
 Ibridi di Helianthus annuus
 La percentuale in numero di piante riconoscibili come manifestamente non conformi
 alla linea inbred o al componente non può superare:
@@ -6954,35 +6849,30 @@ alla linea inbred o al componente non può superare:
 a. per la produzione di sementi di base:
 1. linee inbred
 2. ibridi semplici
-– componente maschile, piante che emettono polline, allorché
-il 2 per cento o più dei componenti femminili presenta stigmi
-ricettivi
+– componente maschile, piante che emettono polline, allorché il 2 per
+cento o più dei componenti femminili presenta stigmi ricettivi
+– componente femminile
+b. per la produzione di sementi certificate:
+– componente maschile, piante che emettono polline, allorché il 5 per
+cento o più dei componenti femminili presenta stigmi ricettivi
 – componente femminile
 
-78
-
 0,2
-
 0,2
 0,5
-
-O del DFE sulle sementi e tuberi-seme
-
-916.151.1
-
-%
-
-b. per la produzione di sementi certificate:
-– componente maschile, piante che emettono polline, allorché
-il 5 per cento o più dei componenti femminili presenta stigmi
-ricettivi
-– componente femminile
 
 0,5
 1,0
 
 Per la produzione di sementi di varietà ibride, devono essere rispettate le ulteriori
 seguenti condizioni:
+
+77
+
+916.151.1
+
+Produzione agricola
+
 a.
 
 le piante del componente maschile emettono polline sufficiente durante la
@@ -7016,13 +6906,15 @@ a. per la produzione di sementi di base:
 2. ibridi semplici
 – componente maschile
 – componente femminile
-b. per la produzione di sementi certificate:
-– componente maschile
-– componente femminile
 
 0,1
 0,1
 0,2
+
+b. per la produzione di sementi certificate:
+– componente maschile
+– componente femminile
+
 0,3
 1,0
 
@@ -7031,13 +6923,7 @@ sementi di base e il 98 per cento per la produzione di sementi certificate. Il l
 della maschiosterilità deve essere valutato attraverso il controllo dell’assenza di
 antere fertili nei fiori.
 
-79
-
-916.151.1
-
 3.3
-
-Agricoltura
 
 Distanza d’isolamento
 
@@ -7053,34 +6939,46 @@ canapa monoica; Carthamus tinctorius; Carum carvi; Sinapis alba:
 400 m
 – per la produzione di sementi certificate
 200 m
+
+78
+
+O del DFE sulle sementi e tuberi-seme
+
+Coltura
+
+916.151.1
+
+Distanza minima
+
 Brassica napus:
-– per la produzione di sementi di base di varietà diverse
-dagli ibridi
+– per la produzione di sementi di base di varietà diverse dagli ibridi
 – per la produzione di sementi di base di ibridi
-– per la produzione di sementi certificate di varietà diverse
-dagli ibridi
+– per la produzione di sementi certificate di varietà diverse dagli
+ibridi
 – per la produzione di sementi certificate di ibridi
+
+100 m
+300 m
+
 Cannabis sativa, canapa monoica:
 – per la produzione di sementi di base
 – per la produzione di sementi certificate
-Helianthus annuus:
-– per la produzione di sementi di base di ibridi
-– per la produzione di sementi di base di varietà diverse
-dagli ibridi
-– per la produzione di sementi certificate
+
+5000 m
+1000 m
 
 200 m
 500 m
-100 m
-300 m
-5000 m
-1000 m
-1500 m
-750 m
-500 m
 
+Helianthus annuus:
+– per la produzione di sementi di base di ibridi
+1500 m
+– per la produzione di sementi di base di varietà diverse dagli ibridi 750 m
+– per la produzione di sementi certificate
+500 m
 Queste distanze possono non essere osservate se esiste una protezione sufficiente
 contro qualsiasi impollinazione estranea indesiderabile.
+
 3.4
 
 Malattie trasmissibili attraverso le sementi
@@ -7088,12 +6986,6 @@ Malattie trasmissibili attraverso le sementi
 La presenza di organismi nocivi che riducono il valore di utilizzazione delle sementi
 è tollerata soltanto nella misura più limitata possibile. Nel caso della Glycine max.
 s’intendono in particolare gli organismi Pseudomonas syringae pv. glycinea, Diaporthe phaseolorum var. caulivora e var. sojae, Phialophora gregata e Phytophthora megasperma f.sp. glycinea.
-
-80
-
-O del DFE sulle sementi e tuberi-seme
-
-916.151.1
 
 Capitolo E:
 Ispezione in campo ed esigenze poste alle colture di ortaggi
@@ -7116,9 +7008,18 @@ varietali, nonché dello stato sanitario.
 4.
 
 Le distanze minime fra colture vicine che possano determinare un’impollinazione estranea indesiderabile sono le seguenti:
-A. Beta vulgaris
-1. Rispetto a qualsiasi fonte di polline del
-genere Beta non compresa sotto
+
+79
+
+916.151.1
+
+Produzione agricola
+
+A.
+
+Beta vulgaris
+1. Rispetto a qualsiasi fonte di polline del genere Beta
+non compresa sotto
 1000 metri,
 2. Rispetto a fonti di polline di varietà della stessa
 sottospecie appartenente a un gruppo diverso di
@@ -7127,74 +7028,61 @@ varietà:
 1000 metri,
 – per le sementi certificate
 600 metri,
-3.
-
-B.
-
-C.
-
-Rispetto a fonti di polline di varietà della stessa
-sottospecie appartenente allo stesso gruppo di
-varietà:
+3. Rispetto a fonti di polline di varietà della stessa
+sottospecie appartenente allo stesso gruppo di varietà:
 – per le sementi di base
 600 metri,
 – per le sementi certificate
 300 metri.
 I gruppi di varietà di cui ai punti 2 e 3 sono stabiliti secondo la procedura di cui all’articolo 46 paragrafo 2.
 Specie di Brassica
-1. Rispetto a fonti di polline estraneo che può provocare una notevole degradazione delle varietà delle
-specie di Brassica:
-–
-per le sementi di base
+1. Rispetto a fonti di polline estraneo che può provocare
+una notevole degradazione delle varietà delle specie di
+Brassica:
+– per le sementi di base
 1000 metri,
-–
-per le sementi certificate
+– per le sementi certificate
 600 metri,
 2. Rispetto ad altre fonti di polline estraneo che può
 incrociarsi con varietà delle specie di Brassica:
-–
-per le sementi di base
+– per le sementi di base
 500 metri,
-–
-per le sementi certificate
+– per le sementi certificate
 300 metri.
 Cicoria industriale
-1. Rispetto ad altre specie dello stesso genere o
-1000 metri,
-sottospecie
+1. Rispetto ad altre specie dello stesso genere o sottospe- 1000 metri,
+cie
 2. Rispetto ad altre varietà di cicoria industriale:
 – per le sementi di base
 600 metri,
 – per le sementi certificate
 300 metri.
-81
-
-916.151.1
-D.
-
-Agricoltura
-
 Altre specie
-1. Rispetto a fonti di polline estraneo che può provocare una notevole degradazione di varietà di altre
-specie risultanti da impollinazione incrociata:
+1. Rispetto a fonti di polline estraneo che può provocare
+una notevole degradazione di varietà di altre specie
+risultanti da impollinazione incrociata:
 – per le sementi di base
+500 metri,
 – per le sementi certificate
+300 metri,
 2. Rispetto ad altre fonti di polline estraneo che può
 incrociarsi con varietà di altre specie risultanti da
 impollinazione incrociata:
 – per le sementi di base
+300 metri,
 – per le sementi certificate
-
-500 metri,
-300 metri,
-
-300 metri,
 100 metri.
+
+B.
+
+C.
+
+D.
 
 Queste distanze non devono essere osservate se esiste una protezione sufficiente contro qualsiasi impollinazione estranea indesiderabile.
 5.
 
-82
+80
 
 La presenza di malattie e di organismi nocivi che riducono il valore di utilizzazione delle sementi è tollerata soltanto nella misura più limitata possibile.
 
@@ -7205,14 +7093,12 @@ O del DFE sulle sementi e tuberi-seme
 Allegato 4104
 (art. 3–10, 20, 24, 29, 35, 38, 39 e 42)
 
-Campionatura, peso dei lotti ed esigenze poste
-alle sementi e ai tuberi-seme
+Campionatura, peso dei lotti ed esigenze poste alle sementi e ai
+tuberi-seme
 Capitolo A:
 Campionatura, peso dei lotti ed esigenze poste alle sementi di cereali
 1
-
 Peso dei lotti e dei campioni
-
 I pesi dei lotti e dei campioni figurano nella tabella qui di seguito.
 È consentita una tolleranza del 5 per cento sul peso massimo dei lotti.
 Specie
@@ -7279,19 +7165,19 @@ altre specie
 500
 
 Aggiornato dai n. II delle O del DEFR del 22 dic. 1999 (RU 2000 513), del 2 mag. 2005
-(RU 2005 1945) e del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+(RU 2005 1945), del 7 giu. 2010 (RU 2010 2763) e dal n. I dell’O del DEFR del 18 ott.
+2017, in vigore dal 1° gen. 2018 (RU 2017 6417).
 
-83
+81
 
 916.151.1
 
-Agricoltura
+Produzione agricola
 
 2
+2.1
 
 Esigenze poste alle sementi
-
-2.1
 
 Identità e purezza varietali
 Riguardo all’identità e alla purezza varietali, le sementi devono essere conformi alle esigenze previste nell’allegato 3. L’esame avviene di
@@ -7351,8 +7237,8 @@ Avena8, orzo8, grano tenero, grano duro,
 spelta
 sementi di base
 85
-sementi certificate, 1a e 2a riprod.
 85
+sementi certificate, 1a e 2a riprod.
 
 99
 98
@@ -7368,24 +7254,46 @@ sementi certificate, 1a e 2a riprod.
 
 Scagliola
 sementi di base
+sementi certificate
 
+75
+75
+
+98
 98
 
 15
+15
 
 4
+10
 
 17
+5
 
-84
+Riso
+sementi di base
+sementi certificate, 1a riprod.
 
-75
+80
+80
+
+98
+98
+
+82
+
+1
+3
 
 3
 7
 
-0
+1
+3
 
+0
+0
 1
 3
 
@@ -7405,23 +7313,10 @@ Numero massimo di semi di altre specie per 500 g3
 
 totale
 
-sementi certificate
-
-75
-
-98
-
-Riso
-sementi di base
-sementi certificate, 1a riprod.
 sementi certificate, 2a riprod.
 
 80
-80
-80
 
-98
-98
 98
 
 Segale
@@ -7466,15 +7361,19 @@ sementi certificate, 1a e 2a riprod.
 4
 10
 
-85
+Granturco
 
-15
+905
+
+98
+
+14
+
+0
 
 grani rossi
 di Oryza
 sativa
-
-10
 
 altre specie altre
 di cereali
@@ -7489,10 +7388,6 @@ ludoviciana,
 Lolium
 temulentum6
 
-5
-
-0
-
 Raphanus
 Sclerozio Panicum
 raphanistrum, della
@@ -7503,12 +7398,8 @@ cornuta
 Galium aparine,
 Vicia spp.
 
-1
-3
 5
 
-1
-3
 3
 17
 7
@@ -7540,9 +7431,23 @@ Vicia spp.
 1
 3
 
+Note:
+1
+Per i campioni non cerniti non viene analizzata la purezza.
+2 ...
+3 Per i campioni non cerniti vengono tollerati complessivamente 30 semi di Raphanus raphanistrum, Agrostemma githago, Gallium aparine, Vicia spp.
+Per la scagliola il numero massimo di semi di altre specie si riferisce a un peso dei campioni pari a 200 g.
+4 La tolleranza è di 4 scleroti o frammenti nella segale ibrida. La presenza di 5 scleroti o frammenti di scleroti in un campione del peso prescritto è considerata
+conforme alle norme se un secondo campione dello stesso peso non contiene più di 4 scleroti o frammenti di scleroti.
+5 Per i campioni non cerniti, la facoltà germinativa minima è del 95 %.
+6 Un seme di Avena fatua, A. sterilis, A. ludoviciana o Lolium temulentum in un campione di peso fisso non è considerato come impurezza se un secondo campione
+dello stesso peso non presenta semi di queste specie.
+
+83
+
 916.151.1
 
-Agricoltura
+Produzione agricola
 
 Specie e categoria
 
@@ -7556,13 +7461,13 @@ Numero massimo di semi di altre specie per 500 g3
 
 totale
 
-Granturco
+7
 
-905
+8
 
-98
+9
 
-14
+84
 
 grani rossi
 di Oryza
@@ -7591,44 +7496,19 @@ cornuta
 Galium aparine,
 Vicia spp.
 
-0
-
-Note:
-1
-Per i campioni non cerniti non viene analizzata la purezza.
-2
-…
-3
-Per i campioni non cerniti vengono tollerati complessivamente 30 semi di Raphanus raphanistrum, Agrostemma githago, Gallium aparine, Vicia spp.
-Per la scagliola il numero massimo di semi di altre specie si riferisce a un peso dei campioni pari a 200 g.
-4
-La tolleranza è di 4 scleroti o frammenti nella segale ibrida. La presenza di 5 scleroti o frammenti di scleroti in un campione del peso prescritto è considerata
-conforme alle norme se un secondo campione dello stesso peso non contiene più di 4 scleroti o frammenti di scleroti.
-5
-Per i campioni non cerniti, la facoltà germinativa minima è del 95 %.
-6
-Un seme di Avena fatua, A. sterilis, A. ludoviciana o Lolium temulentum in un campione di peso fisso non è considerato come impurezza se un secondo
-campione dello stesso peso non presenta semi di queste specie.
-7
 Un secondo seme non è considerato come impurezza se un secondo campione dello stesso peso non presenta semi di altre specie di cereali.
-8
 Per le varietà della specie Avena sativa, ufficialmente classificate come «avena nuda», e per le varietà della specie Hordeum vulgare, ufficialmente classificate
 come «orzo nudo», la facoltà germinativa minima viene fissata al 75 % delle sementi pure. L’etichetta ufficiale deve quindi riportare la dicitura «Facoltà
 germinativa minima 75 %».
-9
 Il tenore di acqua viene appurato soltanto se all’atto della campionatura o dell’esame della qualità sorge il dubbio che sia stato superato il valore massimo.
-
-86
-
-O del DFE sulle sementi e tuberi-seme
 
 916.151.1
 
+O del DFE sulle sementi e tuberi-seme
+
 Capitolo B: Esigenze concernenti i lotti di tuberi-seme di patate
 1
-
 Norme relative al calibro
-
 1.1
 
 Il calibro minimo dei tuberi-seme dev’essere tale da non consentire il passaggio attraverso un setaccio con maglie quadrate di:
@@ -7655,17 +7535,12 @@ calibro inferiore a quello minimo, né più del 3 per cento del peso di tuberise
 2
 
 Qualità dei lotti di tuberi-seme di patate
-
-2.1
-
-Sono applicati i seguenti limiti di tolleranza:
+2.1 Sono applicati i seguenti limiti di tolleranza:
 a. terra e sostanze estranee
 2 % del peso
-b. marciume asciutto o umido, sempreché non sia
-1 % del peso
-causato da Synchytrium endobioticum, Clavibacter
-michiganense spp. sepedonicus o Pseudomonas
-solanacearum.
+b. marciume asciutto o umido, sempreché non sia causato 1 % del peso
+da Synchytrium endobioticum, Clavibacter michiganense
+spp. sepedonicus o Pseudomonas solanacearum.
 c. difetti esteriori (ad esempio: tuberi deformi o
 3 % del peso
 danneggiati)
@@ -7675,18 +7550,12 @@ superficie di oltre un terzo
 e. tolleranza totale per le lettere da b) a d)
 6 % del peso
 f. i lotti di tuberi-seme di prebase e di base non devono contenere oltre
-l’1 per cento del peso di terra e sostanze estranee né oltre lo
-0,5 per cento del peso di tuberi colpiti da marciume asciutto o umido.
-
-2.2
-
-I tuberi-seme di patate sono esenti da Globodera rostochiensis, Synchytrium
+l’1 per cento del peso di terra e sostanze estranee né oltre lo 0,5 per cento
+del peso di tuberi colpiti da marciume asciutto o umido.
+2.2 I tuberi-seme di patate sono esenti da Globodera rostochiensis, Synchytrium
 endobioticum, Clavibacter michiganense spp. Sepedonicus e Pseudomonas
 solanacearum.
 
-87
-
-916.151.1
 2.3
 
 All’atto del controllo in laboratorio di un campione ufficiale, non devono
@@ -7697,6 +7566,35 @@ Categoria
 Materiale iniziale
 Prebase
 Prebase
+
+Classe
+
+F0
+F1
+F2
+
+Tuberi (in %) colpiti da
+gravi virosi4
+
+leggere virosi4 Erwinia spp.
+
+0
+0
+0
+
+0
+0
+0
+
+0
+0
+0
+85
+
+916.151.1
+
+Categoria
+
 Prebase
 Prebase
 Base
@@ -7710,15 +7608,10 @@ Certificato
 3
 4
 
-88
-
-Agricoltura
+Produzione agricola
 
 Classe
 
-F0
-F1
-F2
 F3
 F4
 S
@@ -7731,36 +7624,25 @@ A
 Tuberi (in %) colpiti da
 gravi virosi4
 
-leggere virosi4
+leggere virosi4 Erwinia spp.
 
-Erwinia spp.
-
-0
-0
-0
 0
 0,5
 0,5
-1
-1
-1
-21,3
+1,1
+1,1
+1,1
+21, 3
 10
 
 0
-0
-0
-0
 0,5
-12
+1,12
 32
 32
 32
-42,3
+42, 3
 
-0
-0
-0
 0
 0
 
@@ -7775,17 +7657,11 @@ Per le piante delle classi F0, F1, F2, F3 e F4 i controlli concernono le virosi 
 – virus X della patata (PVX)
 – virus Y della patata (PVY)
 
-916.151.1
-
-O del DFE sulle sementi e tuberi-seme
-
 Capitolo C:
-Campionatura, peso dei lotti ed esigenze poste alle sementi
-di piante foraggere
+Campionatura, peso dei lotti ed esigenze poste alle sementi di piante
+foraggere
 1
-
 Peso dei lotti e dei campioni
-
 I pesi dei lotti e dei campioni figurano nella tabella qui di seguito.
 È consentita una tolleranza del 5 per cento sul peso massimo dei lotti.
 Specie
@@ -7827,6 +7703,71 @@ Arrhenatherum elatius
 Bromus catharticus
 Bromus sitchensis
 Cynodon dactylon
+86
+
+10
+10
+10
+10
+10
+10
+10
+10
+10
+
+50
+50
+50
+50
+100
+200
+200
+200
+50
+
+5
+5
+5
+5
+30
+80
+200
+200
+5
+
+916.151.1
+
+O del DFE sulle sementi e tuberi-seme
+
+Specie
+
+Peso massimo
+di un lotto
+
+Peso minimo
+di un campione
+da prelevare da
+un lotto
+
+(t)
+
+(g)
+
+Peso minimo
+dei campioni per la
+determinazione
+del numero massimo
+di altre specie
+(g)
+
+1
+
+2
+
+3
+
+4
+
 Dactylis glomerata
 Festuca arundinacea
 Festuca filiformis
@@ -7868,25 +7809,7 @@ Trisetum flavescens
 10
 10
 10
-10
-10
-10
-10
-10
-10
-10
-10
-10
 
-50
-50
-50
-50
-100
-200
-200
-200
-50
 100
 100
 100
@@ -7908,15 +7831,6 @@ Trisetum flavescens
 50
 50
 
-5
-5
-5
-5
-30
-80
-200
-200
-5
 30
 50
 30
@@ -7937,41 +7851,6 @@ Trisetum flavescens
 5
 5
 5
-
-89
-
-916.151.1
-
-Specie
-
-Agricoltura
-
-Peso massimo
-di un lotto
-
-Peso minimo
-di un campione
-da prelevare da
-un lotto
-
-(t)
-
-(g)
-
-Peso minimo
-dei campioni per la
-determinazione
-del numero massimo
-di altre specie
-(g)
-
-1
-
-2
-
-3
-
-4
 
 Fabaceae (Leguminosae)
 Hedysarum coronarium -frutto
@@ -7993,10 +7872,6 @@ Trifolium pratense
 Trifolium repens
 Trifolium resupinatum
 Trigonella foenum-graecum
-Vicia faba
-Vicia pannonica
-Vicia sativa
-Vicia villosa
 
 10
 10
@@ -8017,10 +7892,6 @@ Vicia villosa
 10
 10
 10
-25
-20
-25
-20
 
 1000
 400
@@ -8041,10 +7912,6 @@ Vicia villosa
 200
 200
 500
-1000
-1000
-1000
-1000
 
 300
 120
@@ -8065,6 +7932,52 @@ Vicia villosa
 20
 20
 450
+
+87
+
+916.151.1
+
+Produzione agricola
+
+Specie
+
+Peso massimo
+di un lotto
+
+(t)
+
+(g)
+
+Peso minimo
+dei campioni per la
+determinazione
+del numero massimo
+di altre specie
+(g)
+
+1
+
+2
+
+3
+
+4
+
+Vicia faba
+Vicia pannonica
+Vicia sativa
+Vicia villosa
+
+25
+20
+25
+20
+
+1000
+1000
+1000
+1000
+
 1000
 1000
 1000
@@ -8088,38 +8001,36 @@ Raphanus sativus var. oleiformis
 40
 300
 
+Peso minimo
+di un campione
+da prelevare da
+un lotto
+
 Altre specie
-
-90
-
-O del DFE sulle sementi e tuberi-seme
 
 2
 
-916.151.1
-
-Termini di ricezione dei campioni ufficiali delle sementi
-di moltiplicazione
+Termini di ricezione dei campioni ufficiali delle sementi di
+moltiplicazione
 
 I campioni di sementi di moltiplicazione devono essere forniti al servizio competente entro il 15 settembre.
 I campioni prelevati dai lotti di moltiplicazione importati devono essere forniti
 muniti di un’etichetta ufficiale o corredati del certificato allestito dall’ente di certificazione del Paese d’origine.
 
-91
+88
 
 916.151.1
 
-Agricoltura
+O del DFE sulle sementi e tuberi-seme
 
 3
 
 Esigenze poste alle sementi
-Le sementi devono adempiere le norme e le condizioni seguenti:
 
+Le sementi devono adempiere le norme e le condizioni seguenti:
 3.1
 
-Le sementi devono presentare identità e purezza varietali. La purezza varietale minima viene esaminata di norma mediante ispezioni in
-campo secondo le disposizioni dell’allegato 3.
+Le sementi devono presentare identità e purezza varietali. La purezza varietale minima viene esaminata di norma mediante ispezioni in campo secondo le disposizioni dell’allegato 3.
 
 3.2
 
@@ -8153,8 +8064,9 @@ Bromus sitchensis
 Cynodon dactylon
 Dactylis glomerata
 Festuca arundinacea
+Festuca filiformis
 
-92
+89
 
 75
 80
@@ -8167,12 +8079,13 @@ Festuca arundinacea
 70
 80
 80
+75
 
-Purezza Tenore
 Numero massimo di semi di altre specie in un campione in %
+Purezza Tenore
 varietale di acqua del peso
-specifica (in %)
 3*)
+specifica (in %)
 (in %)
 
 90
@@ -8186,7 +8099,9 @@ specifica (in %)
 90
 90
 95
+85
 
+13
 13
 13
 13
@@ -8221,6 +8136,7 @@ myosuroides
 2.0
 1.5
 1.5
+2.0
 
 1.0
 1.0
@@ -8233,6 +8149,7 @@ myosuroides
 1.0
 1.0
 1.0
+1.0
 
 0.3
 0.3
@@ -8245,7 +8162,9 @@ myosuroides
 0.3
 0.3
 0.5
+0.5
 
+0.3
 0.3
 0.3
 0.3
@@ -8289,7 +8208,9 @@ spp.
 0
 0
 0
+0
 
+0
 0
 0
 0
@@ -8311,6 +8232,7 @@ spp.
 10
 10
 2
+5
 5
 5
 
@@ -8333,14 +8255,28 @@ prima riproduzione
 12
 12
 12
+12
 
 916.151.1
 
-O del DFE sulle sementi e tuberi-seme
+Produzione agricola
 
 Specie
 
-Festuca filiformis
+Facoltà
+germinativa
+(in %)
+
+Tenore
+massimo
+di semi
+duri
+(in %)
+
+1*)
+
+2*)
+
 Festuca ovina
 Festuca pratensis
 Festuca rubra
@@ -8358,34 +8294,10 @@ Poa palustris
 Poa pratensis
 Poa trivialis
 Trisetum flavescens
-Fabaceae (Leguminosae)
-Hedysarum coronarium
-Lotus corniculatus.
-Lupinus albus
-Lupinus angustifolius
-
-93
-
-75
-
-75
-
-Facoltà
-germinativa
-(in %)
-
-Tenore
-massimo
-di semi
-duri
-(in %)
-
-1*)
-
-2*)
 
 75
 80
+75
 75
 75
 75
@@ -8400,21 +8312,33 @@ duri
 75
 75
 70
+
+Fabaceae (Leguminosae)
+Hedysarum coronarium
+Lotus corniculatus.
+Lupinus albus
+Lupinus angustifolius
+Lupinus luteus
+
 75
 75
 80
 75
+80
+
+90
 
 30
 40
 20
 20
+20
 
-Purezza Tenore
 Numero massimo di semi di altre specie in un campione in %
+Purezza Tenore
 varietale di acqua del peso
-specifica (in %)
 3*)
+specifica (in %)
 (in %)
 
 totale
@@ -8436,7 +8360,6 @@ myosuroides
 0.5
 0.5
 0.5
-0.5
 0.3
 0.3
 0.3
@@ -8447,7 +8370,6 @@ myosuroides
 0.3
 0.3
 
-85
 85
 95
 90
@@ -8483,9 +8405,7 @@ myosuroides
 13
 13
 13
-13
 
-2.0
 2.0
 1.5
 1.5
@@ -8521,13 +8441,14 @@ myosuroides
 1.0
 1.0
 1.0
-1.0
 
 95
 95
 98
 98
+98
 
+11
 11
 11
 11
@@ -8537,29 +8458,30 @@ myosuroides
 1.8
 0.5
 0.5
+0.5
 
 1.0
 1.0
 0.3
 0.3
-
-Raphanus Sinapis
-raphani- arvensis
-strum
+0.3
 
 Numero massimo di semi di
 altre specie in un campione
 secondo la cifra 1, colonna 4
 (Totale per colonna)
 
-Cuscuta
-spp.
-
 Avena
 fatua
 4*)
 
-0.3
+Cuscuta
+spp.
+
+Rumex
+spp.
+5*)
+
 0.3
 0.3
 0.3
@@ -8595,25 +8517,7 @@ fatua
 0
 0
 0
-0
 
-0.3
-0.3
-0.3
-0.3
-
-0
-0
-0
-0
-
-0
-
-0
-
-0
-0
-0
 0
 0
 0
@@ -8633,8 +8537,30 @@ fatua
 0
 
 5
-
 5
+5
+
+0.3
+0.3
+0.3
+0.3
+0.3
+
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+
+Raphanus Sinapis
+raphani- arvensis
+strum
 
 Legenda *)
 *) = vedasi
@@ -8644,13 +8570,6 @@ alla sementi
 certificate di
 prima riproduzione
 
-Rumex
-spp.
-5*)
-
-5
-5
-5
 5
 5
 5
@@ -8664,15 +8583,8 @@ spp.
 2
 2
 2
-5
-10
-5
-5
 
 12
-
-12
-
 12
 12
 12
@@ -8689,18 +8601,27 @@ spp.
 6,12
 6,12
 9,11,12
+
+5
+10
+5
+5
+5
+
 12
 7,13,14
 8,15,16
 8,15,16
+8,15,16
+
+5
 
 916.151.1
 
-Agricoltura
+O del DFE sulle sementi e tuberi-seme
 
 Specie
 
-Lupinus luteus
 Medicago lupulina
 Medicago sativa
 Medicago x varia
@@ -8724,7 +8645,7 @@ Brassica oleracea convar.
 acephala
 Phacelia tanacetifolia
 
-94
+91
 
 Facoltà
 germinativa
@@ -8743,7 +8664,6 @@ duri
 80
 80
 80
-80
 75
 80
 80
@@ -8759,13 +8679,12 @@ duri
 85
 
 20
-20
 40
 40
 20
 
-Purezza Tenore
 Numero massimo di semi di altre specie in un campione in %
+Purezza Tenore
 varietale di acqua del peso
 3*)
 specifica (in %)
@@ -8818,7 +8737,6 @@ spp.
 0
 0
 0
-0
 
 0
 0
@@ -8836,9 +8754,7 @@ spp.
 0
 0
 0
-0
 
-5
 10
 10
 10
@@ -8856,12 +8772,10 @@ spp.
 5
 5
 
-8,15,16
 13,14
 13,14
 13,14
 
-98
 97
 97
 97
@@ -8883,7 +8797,6 @@ spp.
 11
 11
 11
-11
 15
 11
 11
@@ -8897,7 +8810,6 @@ spp.
 15
 15
 
-0.5
 1.5
 1.5
 1.5
@@ -8915,7 +8827,6 @@ spp.
 1.0
 1.0
 
-0.3
 1.0
 1.0
 1.0
@@ -9018,7 +8929,6 @@ spp.
 0.3
 0.3
 0.3
-0.3
 
 Legenda *)
 *) = vedasi
@@ -9042,14 +8952,14 @@ prima riproduzione
 
 916.151.1
 
-O del DFE sulle sementi e tuberi-seme
+Produzione agricola
 
 Specie
 
 Raphanus sativus var.
 oleiformis
 
-95
+92
 
 Facoltà
 germinativa
@@ -9067,11 +8977,11 @@ duri
 
 80
 
-Purezza Tenore
 Numero massimo di semi di altre specie in un campione in %
+Purezza Tenore
 varietale di acqua del peso
-specifica (in %)
 3*)
+specifica (in %)
 (in %)
 
 97
@@ -9131,7 +9041,10 @@ alla sementi
 certificate di
 prima riproduzione
 
+O del DFE sulle sementi e tuberi-seme
+
 916.151.1
+
 Legenda delle norme relative alle sementi certificate di prima riproduzione
 1 Tutti i semi freschi e sani non germinati in seguito a trattamento preliminare devono
 essere considerati come plantule normali.
@@ -9172,11 +9085,11 @@ non deve superare il 2,5 per cento.
 17 Il tenore di acqua viene appurato soltanto se all’atto della campionatura o dell’esame di
 qualità sorge il dubbio che sia stato superato il valore massimo.
 
-96
+93
 
 916.151.1
 
-O del DFE sulle sementi e tuberi-seme
+Produzione agricola
 
 3.3
 
@@ -9205,9 +9118,8 @@ x Festulolium
 Lolium multiflorum
 Lolium perenne
 Lolium x boucheanum
-Phalaris aquatica
 
-97
+94
 
 Facoltà
 germinativa
@@ -9235,126 +9147,88 @@ duri
 80
 80
 75
-80
-75
-75
 75
 80
 75
+75
+75
+75
+80
 75
 
-Purezza Tenore
 Numero massimo di semi di
+Purezza Tenore
 varietale di acqua altre specie in un campione
-specifica (in %)
 in % del peso
+specifica (in %)
 (in %)
 
+90
+90
+90
+90
+75
+90
+97
+97
+90
+90
+95
+85
+85
+95
+90
+85
+96
+96
+96
+96
+
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.4
+0.4
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+
 Numero massimo di semi di altre specie in un campione secondo
-la cifra 1, colonna 4
-3*)
+la cifra 1, colonna 4 3*)
 (Totale per colonna)
-
-una sola
-specie
-
-75
-
-75
-
-90
-90
-90
-90
-75
-90
-97
-97
-90
-90
-95
-85
-95
-90
-96
-96
-96
-96
-96
-
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-85
-13
-13
-13
-85
-13
-13
-13
-13
-13
-
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.4
-0.4
-0.3
-0.3
-0.3
-13
-0.3
-0.3
-0.3
-13
-0.3
-0.3
-0.3
-0.3
-0.3
-
-0.3
-
-0.3
-
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-
-2
-
-2
 
 Legenda *)
 *) = vedasi il
@@ -9364,6 +9238,9 @@ alle sementi
 di prebase e
 di base
 
+una sola
+specie
+
 Rumex
 spp.
 5*)
@@ -9371,7 +9248,8 @@ spp.
 Agropy- AlopeMeliloron
 curus
 tus spp.
-repens myosuroides
+repens
+myosuroides
 
 Avena
 fatua
@@ -9380,6 +9258,27 @@ fatua
 Cuscuta
 spp.
 
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+
 1
 1
 1
@@ -9391,85 +9290,7 @@ spp.
 1
 2
 2
-
-1
-1
-1
-1
-5
-5
-5
-5
-1
-5
-5
-
-1
-1
-1
-1
-5
-5
-5
-5
-1
-5
-5
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-5
-5
-5
-
-0
-0
-0
-
-0
-0
-0
-
-5
-5
-5
-5
-5
-
-0
-0
-0
-0
-0
-
-0
-0
-0
-0
-0
-
+2
 2
 2
 2
@@ -9479,26 +9300,89 @@ spp.
 2
 2
 
+1
+1
+1
+1
+5
+5
+5
+5
+1
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
 5
 
-5
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
 
-5
-5
-5
-5
-5
-5
-5
-5
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
 
+0
+0
+0
+
+0
+0
+0
+
+0
+0
+0
+0
+
+0
+0
+0
+0
+
+1
+1
+1
+1
 5
-
 5
-
-6
-
-6
+5
+5
+1
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
 
 6
 6,10
@@ -9514,10 +9398,12 @@ spp.
 6
 6
 6
+6
+6
 
 916.151.1
 
-Agricoltura
+O del DFE sulle sementi e tuberi-seme
 
 Specie
 
@@ -9535,6 +9421,7 @@ duri
 
 2*)
 
+Phalaris aquatica
 Phleum bertolonii
 Phleum pratense
 Poa annua
@@ -9544,6 +9431,7 @@ Poa pratensis
 Poa trivialis
 Trisetum flavescens
 
+75
 80
 80
 75
@@ -9567,7 +9455,6 @@ Pisum sativum
 Trifolium alexandrinum
 Trifolium hybridum
 Trifolium incarnatum
-Trifolium pratense
 
 75
 75
@@ -9582,9 +9469,8 @@ Trifolium pratense
 80
 80
 75
-80
 
-98
+95
 
 30
 40
@@ -9598,18 +9484,16 @@ Trifolium pratense
 20
 20
 20
-20
 
-Purezza Tenore
 Numero massimo di semi di
+Purezza Tenore
 varietale di acqua altre specie in un campione
 in % del peso
 specifica (in %)
 (in %)
 
 Numero massimo di semi di altre specie in un campione secondo
-la cifra 1, colonna 4
-3*)
+la cifra 1, colonna 4 3*)
 (Totale per colonna)
 
 Legenda *)
@@ -9630,7 +9514,8 @@ spp.
 Agropy- AlopeMeliloron
 curus
 tus spp.
-repens myosuroides
+repens
+myosuroides
 
 Avena
 fatua
@@ -9639,6 +9524,7 @@ fatua
 Cuscuta
 spp.
 
+5
 1
 1
 1
@@ -9656,21 +9542,8 @@ spp.
 0
 0
 0
-
-0
-0
-0
-0
-0
-0
-0
 0
 
-0
-0
-0
-0
-0
 0
 0
 0
@@ -9694,8 +9567,22 @@ spp.
 0
 0
 0
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
 0
 
+96
 96
 96
 85
@@ -9713,6 +9600,7 @@ spp.
 13
 13
 13
+13
 
 0.3
 0.3
@@ -9722,7 +9610,9 @@ spp.
 0.3
 0.3
 0.3
+0.3
 
+20
 20
 20
 20
@@ -9734,6 +9624,7 @@ spp.
 
 2
 2
+2
 1
 1
 1
@@ -9751,7 +9642,6 @@ spp.
 97
 95
 98
-97
 97
 97
 97
@@ -9769,7 +9659,6 @@ spp.
 11
 11
 11
-11
 
 0.3
 0.3
@@ -9784,9 +9673,7 @@ spp.
 0.3
 0.3
 0.3
-0.3
 
-20
 20
 20
 20
@@ -9814,8 +9701,8 @@ spp.
 3
 3
 3
-5
 
+5
 1
 1
 1
@@ -9824,7 +9711,6 @@ spp.
 1
 1
 1
-0
 0
 0
 0
@@ -9856,14 +9742,14 @@ spp.
 9,12
 9,12
 9,12
-9,12
 
 916.151.1
 
-O del DFE sulle sementi e tuberi-seme
+Produzione agricola
 
 Specie
 
+Trifolium pratense
 Trifolium repens
 Trifolium resupinatum
 Trigonella foenum-graecum
@@ -9880,7 +9766,7 @@ Phacelia tanacetifolia
 Raphanus sativus var.
 oleiformis
 
-99
+96
 
 Facoltà
 germinativa
@@ -9900,23 +9786,24 @@ duri
 80
 80
 80
+80
 85
 85
 85
 
+20
 40
 20
 
-Purezza Tenore
 Numero massimo di semi di
+Purezza Tenore
 varietale di acqua altre specie in un campione
-specifica (in %)
 in % del peso
+specifica (in %)
 (in %)
 
 Numero massimo di semi di altre specie in un campione secondo
-la cifra 1, colonna 4
-3*)
+la cifra 1, colonna 4 3*)
 (Totale per colonna)
 
 una sola
@@ -9929,7 +9816,8 @@ spp.
 Agropy- AlopeMeliloron
 curus
 tus spp.
-repens myosuroides
+repens
+myosuroides
 
 Avena
 fatua
@@ -9945,15 +9833,18 @@ spp.
 0
 0
 0
-
-0
-0
-0
-0
-0
-0
 0
 
+0
+0
+0
+0
+0
+0
+0
+0
+
+97
 97
 97
 95
@@ -9965,6 +9856,7 @@ spp.
 11
 11
 11
+11
 15
 15
 15
@@ -9977,6 +9869,7 @@ spp.
 0.3
 0.3
 0.3
+0.3
 
 20
 20
@@ -9985,7 +9878,9 @@ spp.
 20
 20
 20
+20
 
+5
 5
 3
 2
@@ -10061,6 +9956,7 @@ spp.
 0
 0
 0
+0
 
 Legenda *)
 *) = vedasi il
@@ -10072,10 +9968,11 @@ di base
 
 9,12
 9,12
+9,12
+
+O del DFE sulle sementi e tuberi-seme
 
 916.151.1
-
-Agricoltura
 
 Legenda delle norme relative alle sementi di prebase e di base
 1 Tutti i semi freschi e sani non germinati in seguito a trattamento preliminare devono
@@ -10107,11 +10004,11 @@ spp. è il doppio del peso prescritto.
 14 Il tenore di acqua viene appurato soltanto se all’atto della campionatura o dell’esame di
 qualità sorge il dubbio che sia stato superato il valore massimo.
 
-100
+97
 
 916.151.1
 
-O del DFE sulle sementi e tuberi-seme
+Produzione agricola
 
 3.4
 
@@ -10133,7 +10030,7 @@ Cynodon dactylon
 Phalaris aquatica
 Poa annua
 
-101
+98
 
 (in %)
 
@@ -10151,14 +10048,13 @@ Hedysarum coronarium
 Onobrychis viciifolia
 75
 Trigonella foenum-graecum 80
-Vicia faba
 80
+Vicia faba
 Vicia pannonica
 85
 
-Purezza Tenore di Numero massimo di semi di altre specie in un campione in % del peso
+Purezza Tenore di Numero massimo di semi di altre specie in un campione in % del peso 3*)
 varietale acqua
-3*)
 specifica
 
 30
@@ -10166,11 +10062,11 @@ specifica
 5
 20
 
-Legenda *)
 Numero massimo di semi di
+Legenda *)
 *)
-altre specie in un campione
 = vedasi il
+altre specie in un campione
 secondo il numero 1 colonna 4 commento
 nella legenda
 (Totale per colonna)
@@ -10182,12 +10078,11 @@ totale
 una sola
 specie
 
-Agropyron
-repens
-
-Alopecu- Melilotus Raphanus Sinapis
+Agropy- Alopecu- Melilotus Raphanus Sinapis
+ron
 rus myo- spp.
 raphani- arvensis
+repens
 suroides
 strum
 
@@ -10201,10 +10096,6 @@ spp.
 Rumex
 spp.
 5*)
-
-0.3
-0.3
-0.3
 
 0.3
 0.3
@@ -10286,6 +10177,9 @@ spp.
 1.3
 1.5
 
+0.3
+0.3
+0.3
 1.0
 0.3
 0.3
@@ -10295,9 +10189,9 @@ spp.
 11
 11
 
-916.151.1
+O del DFE sulle sementi e tuberi-seme
 
-Agricoltura
+916.151.1
 
 Legenda delle norme relative alle sementi commerciali
 1 Tutti i semi freschi e sani non germinati in seguito a trattamento preliminare devono
@@ -10325,25 +10219,22 @@ essere considerata come impurezza se un secondo campione di peso doppio di quell
 stabilito è esente da semi di Cuscuta spp.
 11 Per le specie di Vicia un contenuto massimo totale pari al 6 per cento in peso di sementi di Vicia pannonica e Vicia vilosa o di specie coltivate affini ad un’altra specie corrispondente non deve essere considerato come impurezza.
 
-102
+99
 
 916.151.1
 
-O del DFE sulle sementi e tuberi-seme
+Produzione agricola
 
 Capitolo D:
-Campionatura, peso dei lotti ed esigenze poste alle sementi
-di piante oleaginose e da fibra
+Campionatura, peso dei lotti ed esigenze poste alle sementi di piante
+oleaginose e da fibra
 1
-
 Peso dei lotti e dei campioni
-
 I pesi dei lotti e dei campioni figurano nella tabella qui di seguito.
 È consentita una tolleranza del 5 per cento sul peso massimo dei lotti.
 Specie
 
-Peso massimo dei lotti
-(t)
+Peso massimo dei lotti (t)
 
 Peso minimo dei
 campioni
@@ -10416,19 +10307,15 @@ Glycine max.
 1000
 
 2
-
-Esigenze poste alle sementi
-
 2.1
-
-Purezza varietale
-
 Specie
 
+Esigenze poste alle sementi
+Purezza varietale
 Purezza varietale minima (%)
-Sementi di prebase Sementi certificate
+Sementi di prebase Sementi certificate di
 e di base
-di prima riproduzione
+prima riproduzione
 
 Brassica napus1,2, Brassica rapa2 99,9
 Brassica napus1,3, Brassica rapa3, 99,7
@@ -10450,23 +10337,24 @@ Gycine max
 98
 99
 
-Sementi certificate
-di seconda riproduzione e sementi
-commerciali
-
-98
-97,5
-
 eccetto gli ibridi
 eccetto le varietà esclusivamente a scopo foraggero
 varietà esclusivamente a scopo foraggero
 eccetto le varietà ibride, comprese le rispettive parti integranti
 
-103
+100
+
+Sementi certificate di
+seconda riproduzione
+e sementi
+commerciali
+
+98
+97,5
+
+O del DFE sulle sementi e tuberi-seme
 
 916.151.1
-
-Agricoltura
 
 La purezza varietale minima è controllata principalmente all’atto di ispezioni ufficiali in campo effettuate alle condizioni stabilite nell’allegato 3.
 Nel caso di ibridi di Brassica napus, ottenuti attraverso la maschiosterilità, le sementi devono adempiere le seguenti esigenze e norme:
@@ -10497,8 +10385,6 @@ d.
 
 2.2
 
-104
-
 Le norme relative alla purezza varietale minima di cui alla lettera b di
 sementi certificate di ibridi devono essere ufficialmente controllate mediante
 il prelievo di un numero adeguato di campioni. A tal fine possono essere
@@ -10506,9 +10392,11 @@ impiegati idonei metodi biochimici.
 Facoltà germinativa, tenore di acqua, purezza specifica e contenuto di semi
 di altre specie di piante:
 
-O del DFE sulle sementi e i tuberi-seme
+101
 
 916.151.1
+
+Produzione agricola
 
 Sementi di base e sementi certificate
 Specie e categoria
@@ -10730,6 +10618,9 @@ Glycine max.
 
 0 (c)
 
+Le presenti norme sono applicabili anche alle sementi commerciali.
+102
+
 9
 
 10
@@ -10745,17 +10636,14 @@ Glycine max.
 4
 
 2
-2
-
-2
 5
 
-Le presenti norme sono applicabili anche alle sementi commerciali.
-105
+2
+2
 
 916.151.1
 
-Agricoltura
+O del DFE sulle sementi e tuberi-seme
 
 Legenda delle norme relative alle sementi di base e alle sementi certificate
 a. Il tenore massimo di sementi di cui alla colonna 5 si riferisce anche alle specie menzionate nelle colonne 6 a 11.
@@ -10825,11 +10713,11 @@ tessile non deve superare l’uno per cento.
 b. La determinazione del numero di scleroti o di frazioni di scleroti di Sclerotinia sclerotiorum è necessaria soltanto se vi sono dubbi in merito al rispetto delle condizioni di
 cui alla colonna 4.
 
-106
-
-O del DFE sulle sementi e tuberi-seme
+103
 
 916.151.1
+
+Produzione agricola
 
 Norme particolari o altre condizioni relative a Glycine max.
 1.
@@ -10848,28 +10736,24 @@ Il contenuto di semi contaminati da Diaporthe phaseolorum non deve superare il 1
 
 Il peso di impurezze innocue, determinato secondo i metodi d’analisi internazionali in uso, non deve superare lo 0,3 per cento.
 
-107
+104
 
 916.151.1
 
-Agricoltura
+O del DFE sulle sementi e tuberi-seme
 
 Capitolo E:
-Campionatura, peso dei lotti ed esigenze poste alle sementi
-di barbabietole
+Campionatura, peso dei lotti ed esigenze poste alle sementi di
+barbabietole
 1
-
 Peso dei lotti e dei campioni
-
 I pesi dei lotti e dei campioni figurano nella tabella qui di seguito. È ammessa una
 tolleranza del 5 per cento sul peso massimo dei lotti.
 Specie
 
-Peso massimo di un lotto
-(t)
+Peso massimo di un lotto (t)
 
-Peso minimo di un campione
-(g)
+Peso minimo di un campione (g)
 
 Beta vulgaris
 
@@ -10900,10 +10784,6 @@ Tasso massimo
 d’umidità
 (in % del peso) 1
 
-80
-75
-73
-
 97
 97
 97
@@ -10912,19 +10792,13 @@ d’umidità
 15
 15
 
-68
-
 97
 
 15
 
-73
-
 97
 
 15
-
-68
 
 97
 
@@ -10932,33 +10806,36 @@ d’umidità
 
 Barbabietole da zucchero
 – Sementi monogermi
+80
 – Sementi di precisione
-– Sementi plurigermi di varietà
-con una quota di diploidi superiore
-all’85 %
+75
+– Sementi plurigermi di varietà con una 73
+quota di diploidi superiore all’85 %
 – Altre sementi
+68
 Barbabietole da foraggio
-– Sementi plurigermi di varietà
-con una quota di diploidi superiore
-all’85%, sementi monogermi,
-sementi di precisione
+– Sementi plurigermi di varietà con una 73
+quota di diploidi superiore all’85%,
+sementi monogermi, sementi di
+precisione
 – Altre sementi
+68
 1
 
 Esclusi gli antiparassitari granulati, le sostanze di rivestimento o altri additivi solidi.
 
 Il peso di semi di altre piante non deve superare lo 0,3 per cento.
 
-108
-
-O del DFE sulle sementi e tuberi-seme
-
-3
+105
 
 916.151.1
 
-Esigenze supplementari poste alle sementi monogermi
-e alle sementi di precisione
+3
+
+Produzione agricola
+
+Esigenze supplementari poste alle sementi monogermi e alle
+sementi di precisione
 a.
 
 Sementi monogermi:
@@ -10991,33 +10868,25 @@ sementi trasformate, parzialmente decorticate (lucidate o frantumate), ma
 non ancora rivestite. È fatto salvo l’esame ufficiale della purezza analitica
 minima delle sementi rivestite.
 
-109
+106
 
 916.151.1
 
-Agricoltura
+O del DFE sulle sementi e tuberi-seme
 
 Capitolo F:
 Campionatura, peso dei lotti ed esigenze poste alle sementi di ortaggi
 1
-
 Peso dei lotti e dei campioni
-
-1. Peso massimo di un lotto
-a.
-
-Sementi di Phaseolus occineus, Phaseolus vulgaris,
+1.
+Peso massimo di un lotto
+a. Sementi di Phaseolus occineus, Phaseolus vulgaris,
 Pisum sativum e Vicia faba
-
-b.
-
-Sementi di dimensioni uguali o superiori a quelle delle
+b. Sementi di dimensioni uguali o superiori a quelle delle
 cariossidi di grano, escluse quelle di Phaseolus occineus,
 Phaseolus vulgaris, Pisum sativum e Vicia faba
-Sementi di dimensioni inferiori a quelle delle cariossidi di
+c. Sementi di dimensioni inferiori a quelle delle cariossidi di
 grano
-
-c.
 
 30 tonnellate
 20 tonnellate
@@ -11025,6 +10894,7 @@ c.
 
 Il peso massimo di un lotto non può eccedere di oltre il 5 per cento il peso
 massimo prescritto.
+
 2.
 
 Peso minimo di un campione
@@ -11059,7 +10929,6 @@ Lactuca sativa
 Lycopersicon esculentum
 Petroselinum crispum
 Phaseolus coccineus
-110
 
 Peso (g)
 
@@ -11090,10 +10959,15 @@ Peso (g)
 20
 10
 1000
+107
 
 916.151.1
 
-O del DFE sulle sementi e tuberi-seme
+Produzione agricola
+
+Specie
+
+Peso (g)
 
 Phaseolus vulgaris
 Pisum sativum
@@ -11137,6 +11011,9 @@ La presenza di malattie e di organismi nocivi che riducono il valore di utilizza
 
 Le sementi devono inoltre essere conformi alle seguenti esigenze:
 a. Norme
+
+108
+
 Specie
 
 Purezza
@@ -11203,54 +11080,34 @@ beet)
 
 0,5
 
+Brassica oleracea (cavolfiore)
+Brassica oleracea (altre sottospecie)
+Brassica rapa (cavolo cinese)
+Brassica rapa (rapa primaverile, rapa
+
+1
+1
+1
+1
+
 70 (glomeruli)
 70
 75
 75
 80
 
-Brassica oleracea (cavolfiore)
-Brassica oleracea (altre sottospecie)
-Brassica rapa (cavolo cinese)
-Brassica rapa (rapa primaverile, rapa
-autunnale)
-
 97
 97
 97
 97
-
-1
-1
-1
-1
-
-111
 
 916.151.1
 
-Agricoltura
+O del DFE sulle sementi e tuberi-seme
 
 Specie
 
-Purezza
-minima
-specifica
-(in % del
-peso)
-
-Tenore
-massimo di
-semi di altre
-specie di
-piante (in %
-del peso)
-
-Facoltà germinativa minima
-(in % di
-glomeruli o di
-sementi pure)
-
+autunnale)
 Capsicum annuum
 Cichorium intybus (partim): cicoria di
 tipo Witloof, cicoria di tipo italiano
@@ -11280,6 +11137,24 @@ Spinacia oleracea
 Valerianella locusta
 Vicia faba
 Zea mays
+
+Purezza
+minima
+specifica
+(in % del
+peso)
+
+Tenore
+massimo di
+semi di altre
+specie di
+piante (in %
+del peso)
+
+Facoltà germinativa minima
+(in % di
+glomeruli o di
+sementi pure)
 
 97
 
@@ -11374,16 +11249,25 @@ dicitura «Facoltà germinativa minima 80 %».
 
 b)
 
-112
-
 Esigenze supplementari
 i) Le sementi di leguminose non devono essere contaminate dagli insetti vivi sotto specificati:
 Acanthoscelides obtectus Sag.
 Bruchus affinis Froel.
 Bruchus atomarius L.
+
+109
+
+916.151.1
+
+Produzione agricola
+
+ii)
+
+110
+
 Bruchus pisorum L.
 Bruchus rufimanus Boh.
-ii) Le sementi non devono essere contaminate da Acarina vivi.
+Le sementi non devono essere contaminate da Acarina vivi.
 
 916.151.1
 
@@ -11396,9 +11280,10 @@ Etichettatura
 Capitolo A: Etichettatura delle sementi di cereali
 1. La dimensione minima dell’etichetta è di 110 mm × 67 mm.
 2. L’etichetta deve fornire le seguenti indicazioni:
-a.
 
 105
+
+a.
 
 per tutte le categorie salvo i miscugli di sementi:
 1. numero dell’etichetta,
@@ -11427,35 +11312,47 @@ prelievo del campione,
 delle sementi delle categorie «sementi certificate» o «sementi di prima
 generazione».
 
-Aggiornato dai n. II delle O del DEFR del 22 dic. 1999 (RU 2000 513) del 2 mag. 2005
-(RU 2005 1945) e del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-
-113
-
-916.151.1
 b.
-
-114
-
-Agricoltura
 
 per i miscugli di sementi:
 1. miscuglio (specie e varietà),
-2. servizio di certificazione e Paese («CH» o «Svizzera»),
-3. numero di riferimento del lotto,
-4. mese e anno della chiusura indicati con la dicitura: «chiuso il ... (mese e
+
+Aggiornato dai n. II delle O del DEFR del 22 dic. 1999 (RU 2000 513) del 2 mag. 2005
+(RU 2005 1945) e del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+
+111
+
+916.151.1
+
+Produzione agricola
+
+2.
+3.
+4.
+
+servizio di certificazione e Paese («CH» o «Svizzera»),
+numero di riferimento del lotto,
+mese e anno della chiusura indicati con la dicitura: «chiuso il ... (mese e
 anno)»,
-5. specie, varietà, categoria, Paese di produzione e proporzione e percentuale di peso di ciascun componente,
-6. numero dell’etichetta,
-7. peso netto o lordo (compresa l’indicazione corrispondente) o numero di
+specie, varietà, categoria, Paese di produzione e proporzione e percentuale di peso di ciascun componente,
+numero dell’etichetta,
+peso netto o lordo (compresa l’indicazione corrispondente) o numero di
 semi,
-8. natura dell’additivo e sua proporzione in peso in caso di utilizzazione di
+natura dell’additivo e sua proporzione in peso in caso di utilizzazione di
 antiparassitari granulati, di sostanze di rivestimento delle sementi o di
 altri additivi solidi,
-9. per le sementi provenienti da stock precedenti, la dicitura «rianalizzate
+per le sementi provenienti da stock precedenti, la dicitura «rianalizzate
 il … (mese e anno)» può completare il testo dell’etichetta. A tale proposito può essere utilizzata una vignetta autoadesiva ufficiale che viene
 incollata sull’etichetta originale. Tale vignetta deve indicare la data del
 prelievo del campione.
+
+5.
+6.
+7.
+8.
+9.
+
+112
 
 O del DFE sulle sementi e tuberi-seme
 
@@ -11502,24 +11399,15 @@ categoria e classe,
 calibro,
 
 10. peso netto dichiarato.
+
 B. Dimensioni
 La dimensione minima dell’etichetta è di 110 mm × 67 mm.
 
-115
-
-916.151.1
-
-Agricoltura
-
 Capitolo C: Etichettatura delle sementi di piante foraggere
 1.
-
 Etichette ufficiali
-
 1.1
-
 Indicazioni prescritte
-
 a.
 
 Per le sementi di prebase, le sementi di base e le sementi certificate:
@@ -11537,6 +11425,13 @@ per la decisione relativa alla certificazione indicati con la dicitura
 9. Paese di produzione,
 10. peso netto o lordo (compresa l’indicazione corrispondente) o numero
 dichiarato di semi puri,
+
+113
+
+916.151.1
+
+Produzione agricola
+
 11. natura dell’additivo e sua proporzione in peso in caso di utilizzazione di
 antiparassitari granulati, di sostanze di rivestimento delle sementi o di
 altri additivi solidi,
@@ -11552,7 +11447,6 @@ delle sementi delle categorie «sementi certificate» o «sementi di prima
 generazione»,
 15. per le sementi di varietà di graminacee che non hanno subito un esame
 del valore agronomico e di utilizzazione giusta l’articolo 15 capoverso 2 lettera a «non destinate ad essere utilizzate come piante foraggere».
-
 b.
 
 Per le sementi commerciali:
@@ -11560,18 +11454,8 @@ Per le sementi commerciali:
 2. iscrizione «Normativa CE»,
 3. «Sementi commerciali (non certificate per la varietà)»
 4. servizio di certificazione e Paese,
-
-116
-
-O del DFE sulle sementi e tuberi-seme
-
-916.151.1
-
-5.
-6.
-
-numero di riferimento del lotto,
-mese e anno della chiusura indicati con la dicitura «chiuso il ... (mese e
+5. numero di riferimento del lotto,
+6. mese e anno della chiusura indicati con la dicitura «chiuso il ... (mese e
 anno)” oppure mese e anno dell’ultimo prelievo ufficiale di campioni
 per la decisione relativa all’ammissione come sementi commerciali
 indicati con la dicitura «campione prelevato il ... (mese e anno)”,
@@ -11586,44 +11470,55 @@ altri additivi solidi,
 il … (mese e anno)» può completare il testo dell’etichetta. A tale proposito può essere utilizzata una vignetta autoadesiva ufficiale che viene
 incollata sull’etichetta originale. Tale vignetta deve indicare la data del
 prelievo del campione.
-c.
 
-1.2
+c.
 
 Per i miscugli di sementi:
 1. «Miscuglio di sementi per ... (utilizzazione prevista)»,
 2. servizio che ha proceduto alla chiusura e Paese,
-3. numero di riferimento,
-4. mese e anno della chiusura indicati con la dicitura «chiuso il ... (mese e
+
+114
+
+O del DFE sulle sementi e tuberi-seme
+
+3.
+4.
+5.
+
+6.
+7.
+8.
+
+1.2
+
+916.151.1
+
+numero di riferimento,
+mese e anno della chiusura indicati con la dicitura «chiuso il ... (mese e
 anno)»,
-5. proporzione in peso di ciascuna delle componenti indicate secondo la
+proporzione in peso di ciascuna delle componenti indicate secondo la
 specie e, se necessario, secondo le varietà; la menzione della
 denominazione del miscuglio è sufficiente se la proporzione in peso è
 resa nota per iscritto all’acquirente o se è ufficialmente depositata,
-6. peso netto o lordo (compresa l’indicazione corrispondente) o numero di
+peso netto o lordo (compresa l’indicazione corrispondente) o numero di
 semi,
-7. natura dell’additivo e sua proporzione in peso in caso di utilizzazione di
+natura dell’additivo e sua proporzione in peso in caso di utilizzazione di
 antiparassitari granulati, di sostanze di rivestimento delle sementi o di
 altri additivi solidi,
-8. per i miscugli di sementi provenienti da stock precedenti, la dicitura
+per i miscugli di sementi provenienti da stock precedenti, la dicitura
 «rianalizzate il … (mese e anno)» può completare il testo dell’etichetta.
 A tale proposito può essere utilizzata una vignetta autoadesiva ufficiale
 che viene incollata sull’etichetta originale. Tale vignetta deve indicare
 la data del prelievo del campione.
+
 Dimensioni minime
 
 110 mm x 67 mm
 
-117
-
-916.151.1
-
 2.
 
-Agricoltura
-
-Etichette del fornitore o scritta sull’imballaggio
-(piccolo imballaggio CE)
+Etichette del fornitore o scritta sull’imballaggio (piccolo
+imballaggio CE)
 
 Indicazioni prescritte
 a.
@@ -11643,9 +11538,15 @@ di identificare il lotto certificato,
 10. in caso di indicazione del peso e di utilizzazione di antiparassitari granulati, di sostanze di rivestimento delle sementi o di altri additivi solidi,
 l’indicazione della natura dell’additivo e il rapporto approssimativo tra
 il peso di semi puri e il peso totale,
+
+115
+
+916.151.1
+
+Produzione agricola
+
 11. per le sementi di varietà di graminacee che non hanno subito un esame
 del valore agronomico e di utilizzazione giusta l’articolo 15 capoverso 2 lettera a «non destinate ad essere utilizzate come piante foraggere».
-
 b.
 
 Per le sementi commerciali:
@@ -11669,54 +11570,34 @@ Per i miscugli di sementi:
 1. «Piccolo imballaggio CE A» o «Piccolo imballaggio CE B»,
 2. nome e indirizzo del fornitore responsabile del contrassegno o suo
 segno di identificazione,
-
-118
-
-O del DFE sulle sementi e tuberi-seme
-
-3.
-
-4.
-5.
-6.
-7.
-8.
-
-9.
-
-916.151.1
-
-Per i piccoli imballaggi CE B:
+3. Per i piccoli imballaggi CE B:
 – numero d’ordine attribuito ufficialmente;
 – servizio che ha attribuito il numero d’ordine e nome del Paese o
 sigla;
 – numero di riferimento quando il numero d’ordine ufficiale non
 consente di identificare i lotti utilizzati.
-Per i piccoli imballaggi CE A:
+4. Per i piccoli imballaggi CE A:
 – numero di riferimento, che consente di risalire ai lotti utilizzati;
 – Paese.
-...
-«Miscugli di sementi per ... (utilizzazione prevista)»
-peso netto o lordo o numero di semi puri,
-in caso di indicazione del peso e di utilizzazione di antiparassitari granulati, di sostanze di rivestimento delle sementi o di altri additivi solidi,
+5. ...
+6. «Miscugli di sementi per ... (utilizzazione prevista)»
+7. peso netto o lordo o numero di semi puri,
+8. in caso di indicazione del peso e di utilizzazione di antiparassitari granulati, di sostanze di rivestimento delle sementi o di altri additivi solidi,
 l’indicazione della natura dell’additivo e il rapporto approssimativo tra
 il peso di semi puri e il peso totale,
-proporzione in peso delle diverse componenti indicate secondo le specie e, se necessario, secondo le varietà o la menzione della denominazione del miscuglio, se la proporzione in peso può essere comunicata
+9. proporzione in peso delle diverse componenti indicate secondo le specie e, se necessario, secondo le varietà o la menzione della denominazione del miscuglio, se la proporzione in peso può essere comunicata
 all’acquirente su sua richiesta e se è ufficialmente depositata.
 
-119
+116
+
+O del DFE sulle sementi e tuberi-seme
 
 916.151.1
 
-Agricoltura
-
 Capitolo D: Etichettatura delle sementi di piante oleaginose e da fibra
 1
-
 Indicazioni prescritte
 a.
-
-120
 
 Per le sementi di base e le sementi certificate:
 1. numero dell’etichetta,
@@ -11753,9 +11634,11 @@ o femminile), con la dicitura «componente»,
 – per le sementi certificate:
 designazione della varietà cui appartengono le sementi, con la dicitura «ibrido»,
 
-O del DFE sulle sementi e tuberi-seme
+117
 
 916.151.1
+
+Produzione agricola
 
 13. per le sementi provenienti da stock precedenti, la dicitura «rianalizzate
 il … (mese e anno)» può completare il testo dell’etichetta. A tale proposito può essere utilizzata una vignetta autoadesiva ufficiale che viene
@@ -11796,21 +11679,17 @@ prelievo del campione analizzato per la ricertificazione.
 Dimensioni minime
 110 mm  67 mm.
 
-121
+118
+
+O del DFE sulle sementi e tuberi-seme
 
 916.151.1
 
-Agricoltura
-
 Capitolo E: Etichettatura delle sementi di barbabietole
 1
-
 Etichetta ufficiale
-
 1.1
-
 Indicazioni prescritte
-
 1.
 
 numero dell’etichetta,
@@ -11863,18 +11742,19 @@ additivi solidi,
 essere utilizzata una vignetta autoadesiva ufficiale che viene incollata
 sull’etichetta originale. Tale vignetta deve indicare la data del prelievo del
 campione.
+
 1.2
 
 Dimensioni minime
 110 mm  67 mm
 
-122
+119
 
-O del DFE sulle sementi e tuberi-seme
+916.151.1
 
 2
 
-916.151.1
+Produzione agricola
 
 Etichetta del fornitore o scritta sull’imballaggio
 (piccolo imballaggio CE)
@@ -11926,26 +11806,36 @@ additivi solidi,
 Capitolo F: Etichettatura delle sementi di ortaggi
 A. Etichetta ufficiale per le sementi di base e le sementi certificate
 I.
-
 Indicazioni prescritte
-1. normativa CE,
-2. servizio di certificazione e Stato membro o sigla degli stessi,
-3. mese e anno della chiusura, indicati con la dicitura «chiuso il … (mese
+1.
+2.
+3.
+
+4.
+5.
+6.
+7.
+8.
+9.
+120
+
+normativa CE,
+servizio di certificazione e Stato membro o sigla degli stessi,
+mese e anno della chiusura, indicati con la dicitura «chiuso il … (mese
 e anno) oppure mese e anno dell’ultimo prelievo ufficiale di campioni
 per la decisione relativa alla certificazione, indicati con l’espressione
 «campione prelevato il …» (mese e anno),
-4. numero di riferimento del lotto,
-5. specie, indicata almeno in caratteri latini con la sua denominazione botanica, che può essere riportata in forma abbreviata e senza i nomi degli
+numero di riferimento del lotto,
+specie, indicata almeno in caratteri latini con la sua denominazione botanica, che può essere riportata in forma abbreviata e senza i nomi degli
 autori o con il suo nome comune, o con entrambi,
-6. varietà, indicata almeno in caratteri latini,
-7. categoria,
-8. Paese di produzione,
-9. peso netto o lordo dichiarato o numero dichiarato di semi puri,
-123
+varietà, indicata almeno in caratteri latini,
+categoria,
+Paese di produzione,
+peso netto o lordo dichiarato o numero dichiarato di semi puri,
+
+O del DFE sulle sementi e tuberi-seme
 
 916.151.1
-
-Agricoltura
 
 10. in caso di indicazione del peso e di impiego di antiparassitari granulati,
 di sostanze di rivestimento o di altri additivi solidi, indicazione della
@@ -11963,6 +11853,7 @@ alla sua funzione (maschio o femmina) e corredato del termine
 – per le sementi certificate:
 il nome della varietà cui appartengono le sementi certificate, corredato del termine «ibrido»,
 12. in caso di rianalisi, per lo meno della facoltà germinativa, può essere inserita l’indicazione: «rianalizzato il … (mese, anno)».
+
 II.
 
 Dimensioni minime
@@ -11971,45 +11862,52 @@ Dimensioni minime
 B. Etichetta del fornitore o diciture sull’imballaggio per le sementi
 standard
 I.
-
-124
-
 Indicazioni prescritte
-1. normativa CE,
-2. nome e indirizzo del responsabile dell’apposizione delle etichette o suo
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
+normativa CE,
+nome e indirizzo del responsabile dell’apposizione delle etichette o suo
 marchio d’identificazione,
-3. campagna della chiusura o dell’ultimo esame della facoltà germinativa.
+campagna della chiusura o dell’ultimo esame della facoltà germinativa.
 Può essere indicata la fine della campagna,
-4. specie, indicata almeno in caratteri latini,
-5. varietà, indicata almeno in caratteri latini,
-6. categoria,
-7. numero di riferimento dato dal responsabile dell’apposizione delle etichette,
-8. peso netto o lordo dichiarato o numero dichiarato di semi puri,
-9. in caso di indicazione del peso e di impiego di antiparassitari granulati,
+specie, indicata almeno in caratteri latini,
+varietà, indicata almeno in caratteri latini,
+categoria,
+numero di riferimento dato dal responsabile dell’apposizione delle etichette,
+peso netto o lordo dichiarato o numero dichiarato di semi puri,
+in caso di indicazione del peso e di impiego di antiparassitari granulati,
 di sostanze di rivestimento o di altri additivi solidi, indicazione della
 natura dell’additivo e rapporto approssimativo fra il peso di semi puri e
 il peso totale.
-
-O del DFE sulle sementi e tuberi-seme
-
-II.
+121
 
 916.151.1
+
+II.
 
 Dimensioni minime dell’etichetta
 110 mm × 67 mm
 
-125
+122
+
+Produzione agricola
+
+O del DFE sulle sementi e tuberi-seme
 
 916.151.1
-
-Agricoltura
-
 Allegato 6
 (art. 40)
 
-Condizioni poste alle colture che discendono direttamente
-da tuberi-seme di patate (controllo delle colture)
+Condizioni poste alle colture che discendono direttamente da
+tuberi-seme di patate (controllo delle colture)
 1
 
 Identità varietale
@@ -12033,4 +11931,10 @@ semplici decolorazioni del fogliame che non ne implicano la deformazione.
 
 Nella valutazione di cui al punto 1 di una varietà affetta da una virosi cronica non vengono tenuti in considerazione i sintomi lievi causati dal virus considerato.
 
-126
+123
+
+916.151.1
+
+124
+
+Produzione agricola
