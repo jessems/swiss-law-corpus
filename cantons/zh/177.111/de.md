@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/119853/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/119868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Mitarbeiterbeurteilung.
 3 Das Obergericht und das Verwaltungsgericht erlassen für ihre
 Bereiche entsprechende Richtlinien.36
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 1
 
@@ -128,7 +128,7 @@ stellungsbehörde oder die von ihr bezeichnete Stelle.
 in geschlechtsneutraler Form. Sie enthält gegebenenfalls Hinweise auf
 die Eignung der Stelle für Teilzeitbeschäftigung und für den beruflichen Wiedereinstieg.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 3
 
@@ -215,7 +215,7 @@ b. die Stelle aus organisatorischen oder wirtschaftlichen Gründen durch den
 Kanton42
 aufgehoben wird und eine andere, zumutbare Stelle nicht angeboten werden kann oder abgelehnt wird,
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 5
 
@@ -353,7 +353,7 @@ ab 60
 insbesondere Unterstützungspflichten der Angestellten, ihre Arbeitsmarktchancen, ihre finanziellen Verhältnisse und die Umstände des
 Stellenverlusts.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 7
 
@@ -428,7 +428,7 @@ ist, bezahlt er angemessenen Ersatz der den Angestellten erwachsenden Kosten, we
 zur Rückerstattung der Kosten verpflichtet werden.
 4 Diese Bestimmungen sind auch nach der Beendigung des Arbeitsverhältnisses anwendbar.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 9
 
@@ -511,7 +511,7 @@ insbesondere folgende Personendaten bearbeitet werden:
 a. Name, Adresse, Telefonnummer, Geburtsdatum und Zivilstand,
 b. Staatsangehörigkeit, Bürgerort und Niederlassungsstatus ausländischer Staatsangehöriger,
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 11
 
@@ -602,7 +602,7 @@ Funktionen der Rechtspflege.
 2 Das Personalamt ordnet die Funktionen den Funktionsbereichen
 
 zu.
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 13
 
@@ -697,7 +697,7 @@ letzten Sonntag ausgerichtet.
 3 Bei Eintritt am ersten Arbeitstag eines Monats wird der Lohn vom
 ersten Kalendertag dieses Monats an, bei Austritt am letzten Arbeitstag eines Monats bis zum letzten Kalendertag dieses Monats ausgerichtet.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 15
 
@@ -793,7 +793,7 @@ Monate vor Fälligkeit erklären, ob die Auszahlung gewünscht wird.
 C. 13. Monatslohn
 § 50. Der 13. Monatslohn wird jeweils im Dezember ausgerichtet. Auszahlung
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 17
 
@@ -887,7 +887,7 @@ kommen durch Lohnkürzung oder durch Anrechnung der Taggelder Unfall
 unter die Mindesthöhe gemäss dem massgebenden Bundesrecht und
 dem kantonalen Einführungsrecht fällt.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 19
 
@@ -982,7 +982,7 @@ an die Mittagsverpflegung, insbesondere an Lunch-Checks und die
 Vergünstigungen in Personalrestaurants.
 4 Wenn es im dienstlichen Interesse liegt, können Angestellte Drittpersonen einladen. Es werden die Gesamtkosten vergütet.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 21
 
@@ -1087,7 +1087,7 @@ d. vom Beginn des Kalenderjahres an, in dem sie das
 60. Altersjahr vollenden
 6 Wochen
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 23
 
@@ -1171,7 +1171,7 @@ bzw. dem Ehegatten auch für die Lebenspartnerin oder den Lebenspartner und die 
 2 Zur Familie gemäss Abs. 3 werden diejenigen Personen gezählt,
 die zueinander in einem Verhältnis nach Abs. 1 stehen.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 25
 
@@ -1334,7 +1334,7 @@ eingeschlossen obligatorische Dienstleistungen.
 Zeit gewährt, jedoch höchstens zehn Arbeitstage pro Kalenderjahr.
 2 Für Sitzungen mit der Verwaltung wird die notwendige Zeit gewährt, für die Teilnahme als Delegierte oder Delegierter an gesamtschweizerischen Tagungen der betreffenden Organisation die notwendige Zeit, jedoch höchstens drei Arbeitstage pro Kalenderjahr.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 27
 
@@ -1435,7 +1435,7 @@ ihren Urlaub bereits zwei Wochen vor der Niederkunft angetreten oder
 war sie die letzten zwei Wochen vor der Niederkunft wegen schwangerschaftsbedingter Beschwerden abwesend, wird diese Zeit an den
 Mutterschaftsurlaub angerechnet.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 29
 
@@ -1534,7 +1534,7 @@ a. Mitarbeitende ihre Hauptbeschäftigung bei einem oder mehreren
 anderen Arbeitgebern ausüben oder
 b. die Lohnfortzahlung eingestellt wurde.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 31
 
@@ -1626,7 +1626,7 @@ e. die Durchführung einer vertrauensärztlichen Untersuchung verweigert oder ve
 Personalamt oder das zuständige oberste kantonale Gericht die Höhe
 der Lohnfortzahlung fest.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 33
 
@@ -1716,7 +1716,7 @@ die nicht der Vorsorgeeinrichtung angehörten, sowie in anderen Sonderfällen we
 dem Personalamt und vom zuständigen obersten kantonalen Gericht
 festgelegt.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 35
 
@@ -1807,7 +1807,7 @@ festgesetzt.
 Sonntage fallen, werden nicht nachgewährt. Die gleiche Regelung gilt
 sinngemäss für Ämter, in denen am Samstag oder Sonntag voll oder
 teilweise gearbeitet wird.
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 37
 
@@ -1902,7 +1902,7 @@ werden.
 Gründen möglich, gilt Arbeitsleistung gemäss Abs. 1 und 2 nicht als
 Überzeit.
 4 Als Überzeit gilt in jedem Fall die durch die Vorgesetzten angeordnete Beanspruchung an dienstfreien Tagen.
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 39
 
@@ -1993,7 +1993,7 @@ unfreiwilligen Arbeitsverhinderungen zusammen mit dem Lohn weiter ausgerichtet.
 dazu ermächtigten Ämter, Gerichte und das Notariatsinspektorat können bei besondern dienstlichen Verhältnissen für Angestellte Pikettdienst anordnen.
 2 Pikettdienst ist entweder Präsenzzeit am Arbeitsort oder Bereitschaft ausserhalb desselben.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 41
 
@@ -2077,7 +2077,7 @@ Arbeitszeugnis
 3 Im Übrigen bestimmen die Direktionen oder die von ihnen ermächtigten Ämter die Zuständigkeiten. Mit dem Ausstellen von Arbeitszeugnissen können insbesondere die Personaldienste beauftragt werden.
 4 Für das Personal der Rechtspflege bestimmen die obersten kantonalen Gerichte die Zuständigkeiten.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 43
 
@@ -2158,7 +2158,7 @@ jederzeit angeordnet werden:
 a. zur Prüfung der Arbeitsfähigkeit oder
 b. zur Durchführung eines Case Managements.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 45
 
@@ -2247,7 +2247,7 @@ h. sorgt für die angemessene Information und Instruktion der Dienststellen und 
 leistet Öffentlichkeitsarbeit,
 a.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 47
 
@@ -2331,7 +2331,7 @@ vom Amt für Landschaft und Natur festgelegte Entschädigung ausgerichtet.
 Bei Akkordarbeit darf die Arbeitszeit 50 Stunden in der Woche und
 2184 Stunden im Jahrestotal nicht überschreiten.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 49
 
@@ -2428,7 +2428,7 @@ von Lernenden der Rechtspflege erfolgt durch die obersten kantonalen Gerichte, d
 4 Der Lehrvertrag untersteht dem öffentlichen Recht, vorbehältlich
 der zwingenden Bestimmungen des Schweizerischen Obligationenrechts8.
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 51
 
@@ -2545,7 +2545,7 @@ In Kraft seit 1. Januar 2009.
 seit 1. Januar 2010.
 9
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 53
 
@@ -2575,6 +2575,10 @@ In Kraft seit 1. März 2017.
 42 Fassung gemäss RRB vom 23. November 2016 (OS 72, 32; ABl 2016-12-09).
 In Kraft seit 1. März 2017.
 43 Aufgehoben durch RRB vom 23. November 2016 (OS 72, 32; ABl 2016-1209). In Kraft seit 1. März 2017.
+44 Fassung gemäss RRB vom 4. Oktober 2017 (OS 72, 574; ABl 2017-10-20). In
+Kraft seit 1. Januar 2018.
+45 Fassung gemäss RRB vom 1. November 2017 (OS 73, 16; ABl 2017-11-10). In
+Kraft seit 1. Januar 2018.
 
 54
 
@@ -2618,7 +2622,7 @@ Technische/r Angestellte/r
 Tierpflegergehilfe/-gehilfin
 Waldarbeiter/in
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 55
 
@@ -2671,9 +2675,11 @@ Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
-Klasse 933
+Klasse 933, 44
+Bibliothekar/in
 Chauffeur/Chauffeuse
 Dokumentalist/in
+Fachfrau/Fachmann Betreuung
 Fachfrau/-mann Gesundheit
 Fachfrau/-mann Information und Dokumentation
 Gärtner/in
@@ -2685,6 +2691,7 @@ Koch/Köchin
 Laborant/in
 Landwirtschaftliche/r Angestellte/r
 Magaziner/in
+Medizinische/r Praxisassistent/in
 Medizinisch-Technische/r Angestellte/r
 Notariatssekretär/in
 Pflegeassistent/in
@@ -2697,11 +2704,12 @@ Verwaltungssekretär/in
 Waldarbeiter/in
 Wasserbauarbeiter/in
 Weibel/in
-Klasse 1033
+Klasse 1033, 44
 Bibliothekar/in
 Chauffeur/Chauffeuse
 Dokumentalist/in
 Equipenchef/in
+Fachfrau/Fachmann Betreuung
 Fachfrau/-mann Gesundheit
 Fachfrau/-mann Information und Dokumentation
 Forstwart/in
@@ -2710,11 +2718,7 @@ Handwerker/in
 Hauswart/in
 Hauswirtschaftliche/r Equipenchef/in
 Informatiker/in
-Koch/Köchin
-Laborant/in
-Landwirtschaftliche/r Angestellte/r
-Magazinchef/in
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 57
 
@@ -2722,6 +2726,11 @@ Magazinchef/in
 
 Vollzugsverordnung zum Personalgesetz (VVO)
 
+Koch/Köchin
+Laborant/in
+Landwirtschaftliche/r Angestellte/r
+Magazinchef/in
+Medizinische/r Praxisassistent/in
 Medizinisch-Technische/r Assistent/in
 Notariatssekretär/in
 Pflegeassistent/in
@@ -2734,11 +2743,12 @@ Tierpfleger/in
 Verwaltungssekretär/in
 Wasserbauarbeiter/in
 Weibel/in
-Klasse 1133
+Klasse 1133, 44
 Bibliothekar/in
 Chauffeur/Chauffeuse mbA
 Dokumentalist/in
 Equipenchef/in
+Fachfrau/Fachmann Betreuung mbA
 Fachfrau/-mann Gesundheit mbA
 Fachfrau/-mann Information und Dokumentation
 Forstwart/in
@@ -2751,6 +2761,7 @@ Koch/Köchin
 Laborant/in
 Landwirtschaftliche/r Angestellte/r mbA
 Magazinchef/in
+Medizinische/r Praxisassistent/in mbA
 Medizinisch-Technische/r Assistent/in
 Notariatssekretär/in
 Personalassistent/in
@@ -2758,22 +2769,22 @@ Portier mbA
 Strassenwärter/in mbA
 Technische/r Assistent/in
 Therapieassistent/in
-Tierpfleger/in
-Verwaltungssekretär/in
-Weibel/in
-
 58
 
 Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
-Klasse 1233
+Tierpfleger/in
+Verwaltungssekretär/in
+Weibel/in
+Klasse 1233, 44
 Aufseher/in
 Bibliothekar/in
 Chauffeur/Chauffeuse mbA
 Dokumentalist/in
 Equipenchef/in
+Fachfrau/Fachmann Betreuung mbA
 Fachfrau/-mann Gesundheit mbA
 Fachfrau/-mann Information und Dokumentation
 Forstwart/in mbA
@@ -2788,6 +2799,7 @@ Laborant/in
 Laborant/in mbA
 Landwirtschaftliche/r Angestellte/r mbA
 Magazinchef/in
+Medizinische/r Praxisassistent/in mbA
 Medizinisch-Technische/r Assistent/in
 Notariatssekretär/in
 Personalassistent/in
@@ -2800,18 +2812,12 @@ Tierpfleger/in
 Verwaltungssekretär/in
 Vorarbeiter/in
 Weibel/in
-Klasse 1333
+Klasse 1333, 44
+Abteilungstierpfleger/in
 Aspirant des Polizeikorps
 Aufseher/in
 Bibliothekar/in mbA
-Chauffeur/Chauffeuse mbA
-Diplomierte/r Pflegefachfrau/-mann Diplomniveau I
-Dokumentalist/in mbA
-Fachfrau/-mann Gesundheit mbA
-Forstwart/in mbA
-Gruppenchef/in
-Handwerkermeister/in
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 59
 
@@ -2819,6 +2825,14 @@ Handwerkermeister/in
 
 Vollzugsverordnung zum Personalgesetz (VVO)
 
+Chauffeur/Chauffeuse mbA
+Diplomierte/r Pflegefachfrau/-mann Diplomniveau I
+Dokumentalist/in mbA
+Fachfrau/Fachmann Betreuung mbA
+Fachfrau/-mann Gesundheit mbA
+Forstwart/in mbA
+Gruppenchef/in
+Handwerkermeister/in
 Hausmeister/in
 Hauswirtschaftliche/r Betriebsleiter/in
 Informatiker/in mbA
@@ -2842,7 +2856,8 @@ Therapeut/in
 Verwaltungsassistent/in
 Verwaltungssekretär/in mbA
 Vorarbeiter/in
-Klasse 1433
+Klasse 1433, 44
+Abteilungstierpfleger/in
 Aktivierungsfachfrau/-mann HF
 Arbeitsagoge/-agogin
 Aufseher/in mbA
@@ -2853,7 +2868,13 @@ Diplomierte/r Pflegefachfrau/-mann Diplomniveau I mbA
 Dokumentalist/in mbA
 Fachfrau/-mann für medizinisch-technische Radiologie HF
 Fachfrau/-mann Operationstechnik HF
-Förster/in
+60
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
+177.111
+
+Förster/in HF
 Gefreiter des Polizeikorps
 Gruppenchef/in
 Handwerkermeister/in
@@ -2862,12 +2883,6 @@ Hauswirtschaftliche/r Betriebsleiter/in
 Hebamme
 Informatiker/in mbA
 Instruktor/in des Zivilschutzes
-60
-
-Vollzugsverordnung zum Personalgesetz (VVO)
-
-177.111
-
 Koch/Köchin mbA
 Laborant/in mbA
 Landwirtschaftliche/r Betriebsleiter/in
@@ -2891,7 +2906,7 @@ Therapeut/in mbA
 Verwaltungsassistent/in
 Verwaltungssekretär/in mbA
 Vorarbeiter/in
-Klasse 1533, 36
+Klasse 1533, 36, 44
 Aktivierungsfachfrau/-mann HF
 Arbeitsagoge/-agogin
 Aufseher/in mbA
@@ -2902,16 +2917,7 @@ Bibliothekar/in mbA
 Biomedizinische/r Analytiker/in HF
 Dokumentalist/in mbA
 Fachfrau/-mann für medizinisch-technische Radiologie HF
-Fachfrau/-mann Operationstechnik HF
-Fischereiaufseher/in
-Förster/in
-Gruppenchef/in
-Handwerkermeister/in
-Hauswirtschaftliche/r Betriebsleiter/in
-Hebamme
-Hebamme mbA
-Informatiker/in mbA
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 61
 
@@ -2919,6 +2925,15 @@ Informatiker/in mbA
 
 Vollzugsverordnung zum Personalgesetz (VVO)
 
+Fachfrau/-mann Operationstechnik HF
+Fischereiaufseher/in
+Förster/in HF
+Gruppenchef/in
+Handwerkermeister/in
+Hauswirtschaftliche/r Betriebsleiter/in
+Hebamme
+Hebamme mbA
+Informatiker/in mbA
 Instruktor/in des Zivilschutzes
 Koch/Köchin mbA
 Korporal des Polizeikorps
@@ -2933,7 +2948,7 @@ Notariatsassistent/in
 Notariatssekretär/in mbA
 Oberaufseher/in
 Obergärtner/in
-Oberpfleger/in am Tierspital
+Obertierpfleger/in
 Orthoptist/in HF
 Personalberater/in RAV
 Personalfachverantwortliche/r
@@ -2946,13 +2961,19 @@ Techniker/in
 Therapeut/in mbA
 Verwaltungsassistent/in
 Verwaltungssekretär/in mbA
-Klasse 1633, 34, 39
+Klasse 1633, 34, 39, 44
 Adjunkt/in
 Aktivierungsfachfrau/-mann HF mbA
 Architekt/in
 Assistenzstaatsanwalt/-anwältin
 Ausbildner/in
 Berufsberater/in
+62
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
+177.111
+
 Bewegungs- und Tanztherapeut/in HF mbA
 Biomedizinische/r Analytiker/in HF mbA
 Controller/in
@@ -2960,14 +2981,9 @@ Ergotherapeut/in FH
 Ernährungsberater/in FH
 Fachfrau/-mann für medizinisch-technische Radiologie HF mbA
 Fachfrau/-mann Operationstechnik HF mbA
+Förster/in HF mbA
 Hauswirtschaftliche/r Betriebsleiter/in mbA
 Hebamme mbA
-62
-
-Vollzugsverordnung zum Personalgesetz (VVO)
-
-177.111
-
 Hebamme/Geburtshelfer FH
 Informatikspezialist/in
 Informations- und Dokumentationsspezialist/in
@@ -2985,7 +3001,7 @@ Medizinisch-Technische/r Assistent/in mbA
 Notariatsassistent/in
 Notariatssekretär/in mbA
 Oberaufseher/in
-Oberpfleger/in am Tierspital
+Obertierpfleger/in
 Organisator/in
 Orthoptist/in HF mbA
 Personalberater/in RAV
@@ -3003,6 +3019,14 @@ Sektorleiter/in
 Sozialarbeiter/in
 Sozialpädagoge/-pädagogin FH
 Sozialpädagoge/-pädagogin HF mbA
+1. 4. 18 - 100
+
+63
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
 Steuerkommissär/in
 Stv. Jugendanwalt/-anwältin
 Stv. Staatsanwalt/-anwältin
@@ -3013,15 +3037,7 @@ Verwaltungssekretär/in mbA
 Wachtmeister des Polizeikorps
 Werkstattchef/in
 Wissenschaftliche/r Mitarbeiter/in
-1. 4. 17 - 96
-
-63
-
-177.111
-
-Vollzugsverordnung zum Personalgesetz (VVO)
-
-Klasse 1733, 36, 39
+Klasse 1733, 36, 39, 44
 Adjunkt/in
 Aktivierungsfachfrau/-mann HF mbA
 Architekt/in
@@ -3032,6 +3048,7 @@ Bewegungs- und Tanztherapeut/in HF mbA
 Controller/in
 Ergotherapeut/in FH mbA
 Ernährungsberater/in FH mbA
+Förster/in HF mbA
 Gefängnisverwalter/in
 Gerichtsschreiber/in an einem Bezirksgericht
 Hauswirtschaftliche/r Betriebsleiter/in mbA
@@ -3043,6 +3060,7 @@ Inspektor/in
 Instruktor/in des Zivilschutzes
 Juristische/r Sekretär/in
 Küchenchef/in
+Leitende/r Medizinisch-Technische/r Assistent/in
 Leiter/in Abteilung/Bereich Pflege
 Leiter/in Biomedizinische Analytik
 Leiter/in Gebärabteilung
@@ -3052,6 +3070,12 @@ Leiter/in Operationstechnik
 Leiter/in Therapie
 Logopäde/-pädin
 Notariatsassistent/in
+64
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
+177.111
+
 Oberaufseher/in
 Organisator/in
 Orthoptist/in HF mbA
@@ -3065,14 +3089,7 @@ Rechnungssekretär/in
 Revisor/in
 Sektorleiter/in
 Sozialarbeiter/in
-64
-
-Vollzugsverordnung zum Personalgesetz (VVO)
-
-177.111
-
 Sozialpädagoge/-pädagogin FH mbA
-Sozialpädagoge/-pädagogin HF mbA
 Steuerkommissär/in
 Stv. Jugendanwalt/-anwältin
 Stv. Staatsanwalt/-anwältin
@@ -3081,7 +3098,7 @@ Wachtmeister mbA des Polizeikorps
 Werkstattchef/in
 Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mitarbeiter/in
-Klasse 1833, 36, 39
+Klasse 1833, 36, 39, 44
 Abteilungschef/in
 Adjunkt/in
 Architekt/in
@@ -3102,7 +3119,16 @@ Informations- und Dokumentationsspezialist/in
 Ingenieur/in
 Inspektor/in
 Juristische/r Sekretär/in
+1. 4. 18 - 100
+
+65
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
 Küchenchef/in
+Leitende/r Medizinisch-Technische/r Assistent/in
 Leiter/in Abteilung/Bereich Pflege
 Leiter/in Biomedizinische Analytik
 Leiter/in Gebärabteilung
@@ -3114,14 +3140,6 @@ Logopäde/-pädin
 Notariatsassistent/in
 Notar/-Stellvertreter/in
 Organisator/in
-1. 4. 17 - 96
-
-65
-
-177.111
-
-Vollzugsverordnung zum Personalgesetz (VVO)
-
 Personalbereichsleiter/in
 Pflegeexperte/-in
 Physiotherapeut/in FH mbA
@@ -3138,7 +3156,7 @@ Stv. Staatsanwalt/-anwältin
 Werkstattchef/in
 Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mitarbeiter/in
-Klasse 1933, 36, 39
+Klasse 1933, 36, 39, 44
 Abteilungschef/in
 Adjunkt/in
 Architekt/in
@@ -3152,6 +3170,12 @@ Controller/in
 Feldweibel mbA des Polizeikorps
 Gefängnisverwalter/in
 Gerichtsschreiber/in an einem Bezirksgericht
+66
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
+177.111
+
 Gerichtsschreiber/in an einem obersten kantonalen Gericht
 Gerichtsschreiber/in an einem Rekursgericht
 Informatikspezialist/in
@@ -3159,18 +3183,13 @@ Informations- und Dokumentationsspezialist/in
 Ingenieur/in
 Inspektor/in
 Juristische/r Sekretär/in
+Leitende/r Medizinisch-Technische/r Assistent/in
 Leiter/in Abteilung/Bereich Pflege
 Leiter/in Biomedizinische Analytik
 Leiter/in Gebärabteilung
 Leiter/in Labor
 Leiter/in medizinisch-technische Radiologie
 Leiter/in Operationstechnik
-66
-
-Vollzugsverordnung zum Personalgesetz (VVO)
-
-177.111
-
 Leiter/in Therapie
 Logopäde/-pädin
 Notar/-Stellvertreter/in
@@ -3183,12 +3202,13 @@ Psychologe/-login
 Revisor/in
 Sektorleiter/in
 Sozialarbeiter/in mbA
+Sozialpädagogin/Sozialpädagoge FH mbA
 Steuerkommissär/in
 Stv. Jugendanwalt/-anwältin
 Stv. Staatsanwalt/-anwältin
 Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mitarbeiter/in
-Klasse 2033, 36, 39
+Klasse 2033, 36, 39, 44
 Abteilungschef/in
 Adjutant des Polizeikorps
 Adjunkt/in
@@ -3199,6 +3219,14 @@ Berufsberater/in mbA
 Bezirksratsschreiber/in
 Chef/in des Rechnungswesens
 Controller/in
+1. 4. 18 - 100
+
+67
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
 Gerichtsschreiber/in an einem obersten kantonalen Gericht
 Gerichtsschreiber/in an einem Rekursgericht
 Habilitierte/r Oberassistent/in
@@ -3208,20 +3236,13 @@ Informations- und Dokumentationsspezialist/in
 Ingenieur/in
 Juristische/r Sekretär/in
 Leitende/r Bezirksgerichtsschreiber/in
+Leitende/r Medizinisch-Technische/r Assistent/in
 Leiter/in Abteilung/Bereich Pflege
 Leiter/in biomedizinische Analytik
 Leiter/in des Pflegedienstes
 Leiter/in Gebärabteilung
 Leiter/in Labor
 Leiter/in medizinisch-technische Radiologie
-1. 4. 17 - 96
-
-67
-
-177.111
-
-Vollzugsverordnung zum Personalgesetz (VVO)
-
 Leiter/in Therapie
 Notar/-Stellvertreter/in
 Oberassistent/in
@@ -3238,7 +3259,7 @@ Stv. Jugendanwalt/-anwältin
 Stv. Staatsanwalt/-anwältin
 Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mitarbeiter/in
-Klasse 2133, 36
+Klasse 2133, 36, 44
 Abteilungschef/in
 Adjunkt/in mbA
 Architekt/in mbA
@@ -3249,10 +3270,17 @@ Controller/in mbA
 Gerichtsschreiber/in mbA an einem obersten kantonalen Gericht
 Gerichtsschreiber/in mbA an einem Rekursgericht
 Habilitierte/r Oberassistent/in
+68
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
+177.111
+
 Informatikspezialist/in mbA
 Informations- und Dokumentationsspezialist/in mbA
 Ingenieur/in mbA
 Juristische/r Sekretär/in mbA
+Kreisforstmeister/in
 Leitende/r Bezirksgerichtsschreiber/in
 Leitende/r Gerichtsschreiber/in Verwaltungsgericht
 Leitende/r Psychologe/-login
@@ -3265,12 +3293,6 @@ Leiter/in medizinisch-technische Radiologie
 Leiter/in Therapie
 Leutnant des Polizeikorps
 Notar/in-Stellvertreter/in
-68
-
-Vollzugsverordnung zum Personalgesetz (VVO)
-
-177.111
-
 Oberarzt/-ärztin
 Oberassistent/in
 Personalbereichsleiter/in
@@ -3280,7 +3302,7 @@ Steuerkommissär/in mbA
 Wissenschaftliche/r Abteilungsleiter/in
 Wissenschaftliche/r Bibliothekar/in mbA
 Wissenschaftliche/r Mitarbeiter/in mbA
-Klasse 2233, 36
+Klasse 2233, 36, 44
 Abteilungschef/in
 Adjunkt/in mbA
 Architekt/in mbA
@@ -3293,11 +3315,18 @@ Habilitierte/r Oberassistent/in
 Informatikspezialist/in mbA
 Informations- und Dokumentationsspezialist/in mbA
 Ingenieur/in mbA
-Jugendsekretär/in
 Juristische/r Sekretär/in mbA
 Kreisforstmeister/in
 Leitende/r Bezirksgerichtsschreiber/in
 Leitende/r Gerichtsschreiber/in Verwaltungsgericht
+1. 4. 18 - 100
+
+69
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
 Leitende/r Psychologe/-login
 Leiter/in des Pflegedienstes
 Notar/in
@@ -3311,16 +3340,7 @@ Steuerkommissär/in mbA
 Wissenschaftliche/r Abteilungsleiter/in
 Wissenschaftliche/r Bibliothekar/in mbA
 Wissenschaftliche/r Mitarbeiter/in mbA
-
-1. 4. 17 - 96
-
-69
-
-177.111
-
-Vollzugsverordnung zum Personalgesetz (VVO)
-
-Klasse 2333, 36, 39
+Klasse 2333, 36, 39, 44
 Abteilungschef/in
 Adjunkt/in mbA
 Architekt/in mbA
@@ -3331,7 +3351,6 @@ Gerichtsschreiber/in mbA an einem obersten kantonalen Gericht
 Informatikspezialist/in mbA
 Informations- und Dokumentationsspezialist/in mbA
 Ingenieur/in mbA
-Jugendsekretär/in
 Juristische/r Sekretär/in mbA
 Leitende/r Gerichtsschreiber/in an einem Rekursgericht
 Leitende/r Gerichtsschreiber/in Verwaltungsgericht
@@ -3349,6 +3368,13 @@ Amtschef/in
 Bezirksrichter/in
 Chef/in Fach- und Rechtsdienst
 Chefrevisor/in
+
+70
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
+177.111
+
 Chefsteuerkommissär/in
 Erste/r Leitende/r Gerichtsschreiber/in am Bezirksgericht Zürich
 Hauptabteilungschef/in
@@ -3363,12 +3389,6 @@ Richter/in am Steuerrekursgericht
 Staatsanwalt/-anwältin
 Statthalter/in
 Stellvertretende/r Kanzleichef/in des Baurekursgerichts
-70
-
-Vollzugsverordnung zum Personalgesetz (VVO)
-
-177.111
-
 Klasse 2533, 36, 39
 Amtschef/in
 Bezirksrichter/in
@@ -3396,6 +3416,15 @@ Kanzleichef/in des Baurekursgerichts
 Leitende/r Arzt/Ärztin
 Leitende/r Staatsanwalt/-anwältin
 Major des Polizeikorps
+
+1. 4. 18 - 100
+
+71
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
 Oberjugendanwalt/-anwältin
 Sonderstaatsanwalt/-anwältin
 Stellvertreter/in des/der Generalsekretärs/-sekretärin
@@ -3410,15 +3439,6 @@ Präsident/in eines Bezirksgerichts
 Präsident/in des Steuerrekursgerichts
 Stellvertreter/in des/der Staatsschreibers/-schreiberin
 Verwaltungsdirektor/in
-
-1. 4. 17 - 96
-
-71
-
-177.111
-
-Vollzugsverordnung zum Personalgesetz (VVO)
-
 Klasse 28
 Amtschef/in
 Chefarzt/-ärztin
@@ -3434,7 +3454,7 @@ Staatsschreiber/in
 
 72
 
-1. 4. 17 - 96
+1. 4. 18 - 100
 
 Lohnstufe 29
 Lohnstufe 28
@@ -3470,406 +3490,406 @@ Anlaufstufe 2
 
 Lohnklasse
 
-66 169
-65 507
-64 844
-64 181
-63 518
-62 854
-62 189
-61 527
-60 864
-60 201
-59 537
-58 874
-58 210
-57 436
-56 661
-55 887
-55 114
-54 339
-53 562
-52 790
-52 016
-51 243
-50 468
-49 694
-48 920
-48 146
-47 371
-46 599
-45 826
-44 226
-42 621
+66 500
+65 835
+65 168
+64 502
+63 836
+63 168
+62 500
+61 835
+61 168
+60 502
+59 835
+59 168
+58 501
+57 723
+56 944
+56 166
+55 390
+54 611
+53 830
+53 054
+52 276
+51 499
+50 720
+49 942
+49 165
+48 387
+47 608
+46 832
+46 055
+44 447
+42 834
 
 1
 
-67 048
-66 374
-65 700
-65 030
-64 358
-63 686
-63 013
-62 340
-61 668
-60 995
-60 322
-59 650
-58 977
-58 193
-57 408
-56 624
-55 838
-55 055
-54 271
-53 485
-52 699
-51 915
-51 129
-50 346
-49 563
-48 778
-47 994
-47 210
-46 425
-44 823
-43 199
+67 383
+66 706
+66 029
+65 355
+64 680
+64 004
+63 328
+62 652
+61 976
+61 300
+60 624
+59 948
+59 272
+58 484
+57 695
+56 907
+56 117
+55 330
+54 542
+53 752
+52 963
+52 175
+51 385
+50 598
+49 811
+49 022
+48 234
+47 446
+46 657
+45 047
+43 415
 
 2
 
 Beträge der Lohnklassen
 
-Anhang 2:37
+Anhang 2:45
 3
-68 159
-67 475
-66 789
-66 105
-65 420
-64 737
-64 053
-63 370
-62 688
-62 003
-61 318
-60 635
-59 950
-59 152
-58 354
-57 556
-56 759
-55 962
-55 163
-54 364
-53 564
-52 769
-51 972
-51 173
-50 375
-49 579
-48 781
-47 983
-47 184
-45 585
-43 932
+68 500
+67 812
+67 123
+66 436
+65 747
+65 061
+64 373
+63 687
+63 001
+62 313
+61 625
+60 938
+60 250
+59 448
+58 646
+57 844
+57 043
+56 242
+55 439
+54 636
+53 832
+53 033
+52 232
+51 429
+50 627
+49 827
+49 025
+48 223
+47 420
+45 813
+44 152
 
 4
-69 527
-68 831
-68 135
-67 437
-66 737
-66 041
-65 342
-64 644
-63 944
-63 246
-62 547
-61 851
-61 154
-60 340
-59 525
-58 711
-57 895
-57 081
-56 266
-55 451
-54 636
-53 822
-53 009
-52 195
-51 382
-50 567
-49 752
-48 938
-48 123
-46 493
-44 836
+69 875
+69 175
+68 476
+67 774
+67 071
+66 371
+65 669
+64 967
+64 264
+63 562
+62 860
+62 160
+61 460
+60 642
+59 823
+59 005
+58 184
+57 366
+56 547
+55 728
+54 909
+54 091
+53 274
+52 456
+51 639
+50 820
+50 001
+49 183
+48 364
+46 725
+45 060
 
 5
-71 186
-70 473
-69 758
-69 041
-68 325
-67 611
-66 898
-66 183
-65 469
-64 753
-64 037
-63 321
-62 606
-61 774
-60 940
-60 106
-59 270
-58 438
-57 604
-56 770
-55 935
-55 101
-54 266
-53 431
-52 596
-51 762
-50 927
-50 093
-49 259
-47 591
-45 923
+71 542
+70 825
+70 107
+69 386
+68 667
+67 949
+67 232
+66 514
+65 796
+65 077
+64 357
+63 638
+62 919
+62 083
+61 245
+60 407
+59 566
+58 730
+57 892
+57 054
+56 215
+55 377
+54 537
+53 698
+52 859
+52 021
+51 182
+50 343
+49 505
+47 829
+46 153
 
 6
-73 161
-72 427
-71 692
-70 956
-70 219
-69 484
-68 748
-68 013
-67 279
-66 544
-65 808
-65 074
-64 338
-63 480
-62 621
-61 763
-60 905
-60 048
-59 189
-58 332
-57 474
-56 618
-55 760
-54 902
-54 044
-53 184
-52 324
-51 467
-50 611
-48 896
-47 180
+73 527
+72 789
+72 050
+71 311
+70 570
+69 831
+69 092
+68 353
+67 615
+66 877
+66 137
+65 399
+64 660
+63 797
+62 934
+62 072
+61 210
+60 348
+59 485
+58 624
+57 761
+56 901
+56 039
+55 177
+54 314
+53 450
+52 586
+51 724
+50 864
+49 140
+47 416
 
 7
-75 479
-74 720
-73 961
-73 201
-72 441
-71 683
-70 924
-70 165
-69 406
-68 648
-67 889
-67 130
-66 370
-65 484
-64 596
-63 712
-62 827
-61 939
-61 053
-60 168
-59 284
-58 399
-57 512
-56 628
-55 741
-54 855
-53 970
-53 083
-52 196
-50 427
-48 655
+75 856
+75 094
+74 331
+73 567
+72 803
+72 041
+71 279
+70 516
+69 753
+68 991
+68 228
+67 466
+66 702
+65 811
+64 919
+64 031
+63 141
+62 249
+61 358
+60 469
+59 580
+58 691
+57 800
+56 911
+56 020
+55 129
+54 240
+53 348
+52 457
+50 679
+48 898
 
 8
-78 166
-77 380
-76 594
-75 808
-75 020
-74 233
-73 446
-72 661
-71 875
-71 087
-70 298
-69 512
-68 726
-67 809
-66 892
-65 973
-65 056
-64 137
-63 219
-62 301
-61 384
-60 466
-59 546
-58 630
-57 713
-56 795
-55 876
-54 960
-54 043
-52 205
-50 367
+78 557
+77 767
+76 977
+76 187
+75 395
+74 604
+73 813
+73 024
+72 234
+71 442
+70 649
+69 860
+69 070
+68 148
+67 226
+66 303
+65 381
+64 458
+63 535
+62 613
+61 691
+60 768
+59 844
+58 923
+58 002
+57 079
+56 155
+55 235
+54 313
+52 466
+50 619
 
 9
-81 261
-80 441
-79 622
-78 805
-77 987
-77 168
-76 348
-75 530
-74 711
-73 894
-73 075
-72 256
-71 437
-70 482
-69 526
-68 571
-67 616
-66 662
-65 708
-64 753
-63 798
-62 843
-61 887
-60 933
-59 980
-59 026
-58 070
-57 115
-56 160
-54 249
-52 338
+81 667
+80 843
+80 020
+79 199
+78 377
+77 554
+76 730
+75 908
+75 085
+74 263
+73 440
+72 617
+71 794
+70 834
+69 874
+68 914
+67 954
+66 995
+66 037
+65 077
+64 117
+63 157
+62 196
+61 238
+60 280
+59 321
+58 360
+57 401
+56 441
+54 520
+52 600
 
 10
-84 785
-83 932
-83 076
-82 222
-81 366
-80 513
-79 658
-78 804
-77 949
-77 094
-76 238
-75 383
-74 529
-73 532
-72 535
-71 538
-70 541
-69 543
-68 545
-67 549
-66 552
-65 555
-64 557
-63 559
-62 561
-61 564
-60 566
-59 569
-58 571
-56 579
-54 583
+85 209
+84 352
+83 491
+82 633
+81 773
+80 916
+80 056
+79 198
+78 339
+77 479
+76 619
+75 760
+74 902
+73 900
+72 898
+71 896
+70 894
+69 891
+68 888
+67 887
+66 885
+65 883
+64 880
+63 877
+62 874
+61 872
+60 869
+59 867
+58 864
+56 862
+54 856
 
 11
-88 777
-87 881
-86 985
-86 089
-85 195
-84 299
-83 404
-82 508
-81 612
-80 717
-79 821
-78 926
-78 029
-76 984
-75 939
-74 894
-73 848
-72 804
-71 760
-70 713
-69 667
-68 623
-67 580
-66 535
-65 489
-64 443
-63 396
-62 352
-61 307
-59 217
-57 125
+89 221
+88 320
+87 420
+86 519
+85 621
+84 721
+83 821
+82 921
+82 020
+81 121
+80 220
+79 321
+78 419
+77 369
+76 319
+75 268
+74 217
+73 168
+72 119
+71 067
+70 015
+68 966
+67 918
+66 868
+65 816
+64 765
+63 713
+62 664
+61 614
+59 513
+57 411
 
 12
-93 271
-92 328
-91 385
-90 443
-89 501
-88 561
-87 618
-86 676
-85 735
-84 792
-83 849
-82 907
-81 965
-80 866
-79 767
-78 669
-77 571
-76 471
-75 371
-74 273
-73 174
-72 077
-70 977
-69 879
-68 779
-67 680
-66 581
-65 483
-64 383
-62 185
-59 988
+93 737
+92 790
+91 842
+90 895
+89 949
+89 004
+88 056
+87 109
+86 164
+85 216
+84 268
+83 322
+82 375
+81 270
+80 166
+79 062
+77 959
+76 853
+75 748
+74 644
+73 540
+72 437
+71 332
+70 228
+69 123
+68 018
+66 914
+65 810
+64 705
+62 496
+60 288
 
 13
 
@@ -3877,37 +3897,37 @@ Anhang 2:37
 
 15
 
-97 497 103 086 109 276
-96 901 102 036 108 161
-96 305 100 985 107 046
-95 311 99 933 105 932
-94 316 98 882 104 819
-93 322 97 831 103 704
-92 328 96 779 102 587
-91 334 96 125 101 473
-90 340 95 471 100 358
-89 348 94 421 99 245
-88 355 93 371 98 132
-87 363 92 320 97 017
-86 371 91 270 95 900
-85 212 90 043 94 998
-84 052 88 816 94 094
-82 893 87 591 92 795
-81 733 86 365 91 494
-80 575 85 139 90 194
-79 415 83 912 88 893
-78 255 82 686 87 593
-77 095 81 459 86 291
-75 937 80 234 84 993
-74 778 79 008 83 693
-73 619 77 782 82 394
-72 462 76 556 81 093
-71 302 75 330 79 792
-70 142 74 104 78 491
-68 982 72 878 77 192
-67 823 71 651 75 893
-65 504 69 199 73 290
-63 185 66 746 70 690
+97 984 103 601 109 822
+97 386 102 546 108 702
+96 787 101 490 107 581
+95 788 100 433 106 462
+94 788 99 376 105 343
+93 789 98 320 104 223
+92 790 97 263 103 100
+91 791 96 606 101 980
+90 792 95 948 100 860
+89 795 94 893 99 741
+88 797 93 838 98 623
+87 800 92 782 97 502
+86 803 91 726 96 380
+85 638 90 493 95 473
+84 472 89 260 94 564
+83 307 88 029 93 259
+82 142 86 797 91 951
+80 978 85 565 90 645
+79 812 84 332 89 337
+78 646 83 099 88 031
+77 480 81 866 86 722
+76 317 80 635 85 418
+75 152 79 403 84 111
+73 987 78 171 82 806
+72 824 76 939 81 498
+71 659 75 707 80 191
+70 493 74 475 78 883
+69 327 73 242 77 578
+68 162 72 009 76 272
+65 832 69 545 73 656
+63 501 67 080 71 043
 
 Vollzugsverordnung zum Personalgesetz (VVO)
 
@@ -3975,37 +3995,37 @@ Lohnklasse
 
 29
 
-115 310 122 809 131 022 139 980 149 730 160 302 171 743 184 094 197 390 211 679 227 001 243 402
-114 126 121 548 129 676 138 543 148 191 158 656 169 980 182 202 195 362 209 505 224 671 240 903
-112 940 120 285 128 329 137 106 146 652 157 010 168 215 180 311 193 334 207 331 222 339 238 402 255 564
-112 152 119 024 126 983 135 668 145 113 155 362 166 449 178 419 191 306 205 157 220 008 235 902 252 884
-111 363 117 763 125 635 134 228 143 573 153 714 164 684 176 526 189 278 202 981 217 676 233 401 250 203 268 122
-110 180 116 502 124 290 132 790 142 037 152 069 162 922 174 636 187 251 200 807 215 342 230 900 247 522 265 250
-108 995 115 239 122 946 131 351 140 498 150 421 161 158 172 744 185 223 198 632 213 008 228 399 244 841 262 377
-107 811 113 977 121 599 129 913 138 960 148 774 159 393 170 853 183 195 196 457 210 677 225 898 242 162 259 503
-106 625 112 715 120 252 128 474 137 422 147 127 157 628 168 963 181 167 194 282 208 347 223 397 239 481 256 630
-105 442 111 850 118 906 127 037 135 884 145 481 155 864 167 070 179 139 192 108 206 014 220 897 236 800 253 757
-104 257 110 984 117 559 125 600 134 346 143 834 154 101 165 179 177 110 189 932 203 680 218 397 234 119 250 885
-103 073 109 725 116 214 124 162 132 808 142 186 152 335 163 287 175 083 187 758 201 349 215 897 231 438 248 013
-101 887 108 464 114 868 122 723 131 270 140 538 150 570 161 396 173 055 185 583 199 017 213 397 228 757 245 142
-100 505 106 991 113 695 121 044 129 475 138 619 148 512 159 190 170 689 183 047 196 297 210 477 225 631 241 791
-99 123 105 519 112 522 119 366 127 680 136 697 146 453 156 982 168 322 180 508 193 575 207 559 222 502 238 439
-97 741 104 048 110 951 117 689 125 885 134 775 144 393 154 777 165 957 177 970 190 855 204 641 219 375 235 088
-96 359 102 574 109 380 116 010 124 089 132 852 142 334 152 571 163 591 175 432 188 134 201 724 216 248 231 735
-95 375 101 102 107 810 114 333 122 294 130 932 140 276 150 365 161 225 172 896 185 413 198 808 213 118 228 383
-94 389 99 629 106 240 112 655 120 499 129 011 138 218 148 157 158 858 170 359 182 693 195 891 209 990 225 032
-93 007 98 157 104 669 111 375 118 705 127 089 136 160 145 950 156 494 167 821 179 971 192 973 206 864 221 681
-91 624 96 687 103 097 110 095 116 911 125 169 134 103 143 744 154 128 165 284 177 250 190 056 203 737 218 329
-90 243 95 613 101 527 108 417 115 117 123 247 132 045 141 537 151 761 162 748 174 527 187 138 200 610 214 978
-88 861 94 536 99 956 106 739 113 322 121 325 129 986 139 331 149 394 160 211 171 805 184 220 197 483 211 625
-87 478 93 066 98 387 105 061 111 925 119 403 127 926 137 124 147 029 157 673 169 084 181 304 194 354 208 273
-86 094 91 595 96 818 103 382 110 527 117 482 125 866 134 918 144 664 155 137 166 364 178 387 191 226 204 922
-84 713 90 121 95 644 101 705 108 732 115 562 123 807 132 711 142 297 152 598 163 644 175 468 188 100 201 571
-83 332 88 648 94 469 100 028 106 936 113 641 121 749 130 504 139 930 150 060 160 925 172 550 184 972 198 220
-81 950 87 177 92 898 98 350 105 143 112 117 119 691 128 298 137 565 147 523 158 204 169 632 181 845 194 869
-80 568 85 705 91 327 96 672 103 350 110 590 117 633 126 091 135 201 144 987 155 483 166 713 178 718 191 516
-77 802 82 760 88 185 94 109 99 758 106 749 113 517 121 678 130 467 139 911 150 040 160 880 172 461 184 814
-75 038 79 815 85 047 90 754 96 168 102 905 110 193 117 265 125 735 134 837 144 596 155 043 166 208 178 111
+115 887 123 423 131 677 140 680 150 479 161 104 172 602 185 014 198 377 212 737 228 136 244 619
+114 697 122 156 130 324 139 236 148 932 159 449 170 830 183 113 196 339 210 553 225 794 242 108
+113 505 120 886 128 971 137 792 147 385 157 795 169 056 181 213 194 301 208 368 223 451 239 594 256 842
+112 713 119 619 127 618 136 346 145 839 156 139 167 281 179 311 192 263 206 183 221 108 237 082 254 148
+111 920 118 352 126 263 134 899 144 291 154 483 165 507 177 409 190 224 203 996 218 764 234 568 251 454 269 463
+110 731 117 085 124 911 133 454 142 747 152 829 163 737 175 509 188 187 201 811 216 419 232 055 248 760 266 576
+109 540 115 815 123 561 132 008 141 200 151 173 161 964 173 608 186 149 199 625 214 073 229 541 246 065 263 689
+108 350 114 547 122 207 130 563 139 655 149 518 160 190 171 707 184 111 197 439 211 730 227 027 243 373 260 801
+107 158 113 279 120 853 129 116 138 109 147 863 158 416 169 808 182 073 195 253 209 389 224 514 240 678 257 913
+105 969 112 409 119 501 127 672 136 563 146 208 156 643 167 905 180 035 193 069 207 044 222 001 237 984 255 026
+104 778 111 539 118 147 126 228 135 018 144 553 154 872 166 005 177 996 190 882 204 698 219 489 235 290 252 139
+103 588 110 274 116 795 124 783 133 472 142 897 153 097 164 103 175 958 188 697 202 356 216 976 232 595 249 253
+102 396 109 006 115 442 123 337 131 926 141 241 151 323 162 203 173 920 186 511 200 012 214 464 229 901 246 368
+101 008 107 526 114 263 121 649 130 122 139 312 149 255 159 986 171 542 183 962 197 278 211 529 226 759 243 000
+99 619 106 047 113 085 119 963 128 318 137 380 147 185 157 767 169 164 181 411 194 543 208 597 223 615 239 631
+98 230 104 568 111 506 118 277 126 514 135 449 145 115 155 551 166 787 178 860 191 809 205 664 220 472 236 263
+96 841 103 087 109 927 116 590 124 709 133 516 143 046 153 334 164 409 176 309 189 075 202 733 217 329 232 894
+95 852 101 608 108 349 114 905 122 905 131 587 140 977 151 117 162 031 173 760 186 340 199 802 214 184 229 525
+94 861 100 127 106 771 113 218 121 102 129 656 138 909 148 898 159 652 171 211 183 606 196 870 211 040 226 157
+93 472 98 648 105 192 111 932 119 299 127 724 136 841 146 680 157 276 168 660 180 871 193 938 207 898 222 789
+92 082 97 170 103 612 110 645 117 496 125 795 134 774 144 463 154 899 166 110 178 136 191 006 204 756 219 421
+90 694 96 091 102 035 108 959 115 693 123 863 132 705 142 245 152 520 163 562 175 400 188 074 201 613 216 053
+89 305 95 009 100 456 107 273 113 889 121 932 130 636 140 028 150 141 161 012 172 664 185 141 198 470 212 683
+87 915 93 531 98 879 105 586 112 485 120 000 128 566 137 810 147 764 158 461 169 929 182 211 195 326 209 314
+86 524 92 053 97 302 103 899 111 080 118 069 126 495 135 593 145 387 155 913 167 196 179 279 192 182 205 947
+85 137 90 572 96 122 102 214 109 276 116 140 124 426 133 375 143 008 153 361 164 462 176 345 189 041 202 579
+83 749 89 091 94 941 100 528 107 471 114 209 122 358 131 157 140 630 150 810 161 730 173 413 185 897 199 211
+82 360 87 613 93 362 98 842 105 669 112 678 120 289 128 939 138 253 148 261 158 995 170 480 182 754 195 843
+80 971 86 134 91 784 97 155 103 867 111 143 118 221 126 721 135 877 145 712 156 260 167 547 179 612 192 474
+78 191 83 174 88 626 94 580 100 257 107 283 114 085 122 286 131 119 140 611 150 790 161 684 173 323 185 738
+75 413 80 214 85 472 91 208 96 649 103 420 110 744 117 851 126 364 135 511 145 319 155 818 167 039 179 002
 
 16
 
