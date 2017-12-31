@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "711.11"
 title: "Verordnung über den Gewässerschutz"
 lang: "de"
-version: "2013-08-01"
-source: "https://zh.odat.ch/cc/711.11-082.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/711.11-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22082"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -428,11 +428,11 @@ An die Kosten der Förderung der beruflichen Aus- und Weiterbildung der mit der 
 
 und des Einführungsgesetzes zum Gewässerschutzgesetz[^3] bleiben vorbehalten.
 
-###### § 69[^9] Gebühren
+###### § 69[^20] Gebühren
 
-Für Bewilligungen und Kontrollen aufgrund dieser Verordnung werden Staatsgebühren nach Massgabe der Gebührenordnung zum Vollzug des Umweltrechts vom 3. November 1993[^20] und Schreibgebühren nach Massgabe der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^21]
+Für Bewilligungen und Kontrollen aufgrund dieser Verordnung werden Staatsgebühren nach Massgabe der Gebührenverordnung zum Vollzug des Umweltrechts vom 3. November 1993[^21] und Schreibgebühren nach Massgabe der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^22]
 
-bzw. der Verordnung über die Gebühren der Gemeindebehörden vom 8. Dezember 1966[^22] erhoben.
+und der Gebührenordnung der Gemeinden erhoben.
 
 ###### § 70 Inkrafttreten
 
@@ -465,9 +465,10 @@ Alle im Zeitpunkt des Inkrafttretens der Änderung vom 12. Dezember 2007 bestehe
 [^17]: Aufgehoben durch RRB vom 1. Februar 2006 (OS 61, 66). In Kraft seit 1. März 2006.
 [^18]: Aufgehoben durch RRB vom 28. August 1991 (OS 51, 742). In Kraft seit 1. Januar 1991.
 [^19]: SR 311.0.
-[^20]: LS 710.2.
-[^21]: LS 682.
-[^22]: LS 681.
+[^20]: Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 320; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^21]: LS 710.2.
+[^22]: LS 682.
 [^23]: Vom Bundesrat genehmigt am 5. Juni 1975.
 [^24]: In Kraft seit 1. Juli 1975.
-[^25]: Eingefügt durch RRB vom 24. August 2011 (OS 66, 987; ABl 2011, 2320). In Kraft seit 1. Januar 2012.
+[^25]: Obsolet.
+[^26]: Eingefügt durch RRB vom 24. August 2011 (OS 66, 987; ABl 2011, 2320). In Kraft seit 1. Januar 2012.
