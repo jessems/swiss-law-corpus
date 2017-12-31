@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.32"
 title: "Verordnung über die Anhörung der Gemeinden"
 lang: "de"
-version: "2006-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.32/versions/2073/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.32/versions/2093/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3186"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Anhörung der Gemeinden
 
-Vom 15.07.2003 (Stand 01.07.2006)
+Vom 15.07.2003 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 7a des Gesetzes vom 6. Juni 1983[^1] über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz),
+gestützt auf § 2 Absatz 2 des Gesetzes vom 28. Mai 1970[^1] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz), \*
 
 beschliesst:
 
@@ -101,12 +101,14 @@ GS 34.1111
 | 21.12.2004 | 01.01.2005 | § 7 | totalrevidiert | GS 35.438 |
 | 20.12.2005 | 01.01.2006 | § 6a | eingefügt | GS 35.825 |
 | 16.05.2006 | 01.07.2006 | § 1 Abs. 2 | eingefügt | GS 35.932 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.07.2003 | 01.08.2003 | Erstfassung | GS 34.1111 |
+| Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 | § 1 Abs. 2 | 16.05.2006 | 01.07.2006 | eingefügt | GS 35.932 |
 | § 3 Abs. 1 | 21.12.2004 | 01.01.2005 | eingefügt | GS 35.438 |
 | § 4 Abs. 2 | 21.12.2004 | 01.01.2005 | geändert | GS 35.438 |
@@ -114,7 +116,7 @@ GS 34.1111
 | § 6a | 20.12.2005 | 01.01.2006 | eingefügt | GS 35.825 |
 | § 7 | 21.12.2004 | 01.01.2005 | totalrevidiert | GS 35.438 |
 
-[^1]: GS 28.436, SGS 140
+[^1]: GS 24.293, SGS 180
 [^2]: GS 29.276, SGS 100
 [^3]: GS 35.929, SGS 140.31
 [^4]: GS 28.436, SGS 140
