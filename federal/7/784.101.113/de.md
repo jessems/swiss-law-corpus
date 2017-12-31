@@ -4,26 +4,26 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2017-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20171101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20171101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 784.101.113
 Verordnung des BAKOM
 über Fernmeldedienste und Adressierungselemente1
-vom 9. Dezember 1997 (Stand am 1. November 2017)
+vom 9. Dezember 1997 (Stand am 1. Januar 2018)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf Artikel 28 des Fernmeldegesetzes vom 30. April 19972,
-auf die Artikel 7 Absatz 4, 15 Absatz 3, 16 Absatz 3, 17 Absatz 5, 21 Absatz 2,
+auf die Artikel 7 Absatz 4, 15 Absatz 3, 16 Absatz 5, 17 Absatz 5, 21 Absatz 2,
 30 Absatz 3, 31 Absatz 5, 96 Absatz 2 und 105 Absatz 1 der Verordnung vom
 9. März 20073 über Fernmeldedienste,
 auf die Artikel 2 Absatz 1, 13m Absatz 2, 18, 20 Absatz 3, 24a Absatz 1, 24b,
-24e Absatz 3, 24h Absatz 1, 31a und 52 Absatz 1 der Verordnung vom
+24e Absatz 3, 24h Absatz 1, 31a Absatz 4 und 52 Absatz 1 der Verordnung vom
 6. Oktober 19974 über die Adressierungselemente im Fernmeldebereich,
 sowie auf die Artikel 9 Absatz 3, 24 Absätze 3 und 4, 25 Absatz 1 Buchstabe a
-und 60 Absatz 1 der Verordnung vom 5. November 20145 über die InternetDomains,6
+sowie 60 Absatz 1 der Verordnung vom 5. November 20145 über die InternetDomains,6
 verordnet:
 
 Art. 1
@@ -46,8 +46,8 @@ SR 784.104
 5
 SR 784.104.2
 6
-Fassung gemäss Ziff. I der V des BAKOM vom 14. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4353).
+Fassung gemäss Ziff. I der V des BAKOM vom 12. Dez. 2016, in Kraft seit 1. Jan. 2018
+(AS 2017 19).
 
 1
 
@@ -58,10 +58,11 @@ Fernmeldeverkehr
 Anhang 17
 (Art. 1)
 
-Technische und administrative Vorschriften
-zu den Fernmeldediensten8
+Technische und administrative Vorschriften zu den
+Fernmeldediensten8
 
 7
+
 8
 
 2
@@ -74,7 +75,7 @@ Kundinnen und Kunden des öffentlichen Telefondienstes (Ausgabe 6)
 2.
 
 Technische und administrative Vorschriften betreffend die Dienstqualität der
-Grundversorgung (Ausgabe 7)
+Grundversorgung (Ausgabe 8)
 
 3.
 
@@ -94,7 +95,7 @@ Veröffentlichung von Schnittstellen für den Zugang zu Fernmeldenetzen
 6.
 
 Technische und administrative Vorschriften betreffend die Eigenschaften
-von Schnittstellen der Grundversorgung (Ausgabe 5)
+von Schnittstellen der Grundversorgung (Ausgabe 6)
 
 7.
 
@@ -106,11 +107,13 @@ anrufenden Anschlusses (Ausgabe 2)
 Technische und administrative Vorschriften betreffend die Meldung von
 Netzstörungen (Ausgabe 1)
 
-Bereinigt gemäss Ziff. II der V des BAKOM vom 14. Nov. 2014 (AS 2014 4353) und
-vom 25. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4631).
-Der Text der technischen und administrativen Vorschriften wird in der AS nicht publiziert. Er kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501
-Biel bezogen oder im Internet unter www.bakom.admin.ch > Das BAKOM > Rechtliche
-Grundlagen > Vollzugspraxis > Telekommunikation abgerufen werden.
+Bereinigt gemäss Ziff. II der V des BAKOM vom 14. Nov. 2014 (AS 2014 4353), vom
+25. Nov. 2016 (AS 2016 4631) und vom 12. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS
+2017 19).
+Der Text der technischen und administrativen Vorschriften wird in der AS nicht
+publiziert. Er kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach,
+2501 Biel bezogen oder im Internet unter www.bakom.admin.ch > Das BAKOM >
+Rechtliche Grundlagen > Vollzugspraxis > Telekommunikation abgerufen werden.
 
 Fernmeldedienste und Adressierungselemente. V des BAKOM
 
@@ -182,7 +185,8 @@ der V des BAKOM vom 14. Aug. 2015 (AS 2015 2769), Ziff. II der V des BAKOM vom
 25. Nov. 2016 (AS 2016 4631) und Ziff. I der V des BAKOM vom 15. Sept. 2017, in
 Kraft seit 1. Nov. 2017 (AS 2017 5223).
 Der Text der nationalen Nummerierungspläne und technischen und administrativen
-Vorschriften wird in der AS nicht publiziert. Er kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen oder im Internet unter
+Vorschriften wird in der AS nicht publiziert. Er kann beim Bundesamt für
+Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen oder im Internet unter
 www.bakom.admin.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis >
 Telekommunikation abgerufen werden.
 Von der Eidgenössischen Kommunikationskommission genehmigt am 29. Okt. 2009.

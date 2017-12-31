@@ -4,28 +4,25 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2017-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20171101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20171101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza
-dell’UFCOM sui servizi di telecomunicazione
-e gli elementi d’indirizzo1
-
 784.101.113
-
-del 9 dicembre 1997 (Stato 1° novembre 2017)
+Ordinanza dell’UFCOM
+sui servizi di telecomunicazione e gli elementi d’indirizzo1
+del 9 dicembre 1997 (Stato 1° gennaio 2018)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 28 della legge del 30 aprile 19972 sulle telecomunicazioni;
-visti gli articoli 7 capoverso 4, 15 capoverso 3, 16 capoverso 3, 17 capoverso 5,
+visti gli articoli 7 capoverso 4, 15 capoverso 3, 16 capoverso 5, 17 capoverso 5,
 21 capoverso 2, 30 capoverso 3, 31 capoverso 5, 96 capoverso 2 e 105 capoverso 1
 dell’ordinanza del 9 marzo 20073 sui servizi di telecomunicazione;
 visti gli articoli 2 capoverso 1, 13m capoverso 2, 18, 20 capoverso 3,
-24a capoverso 1, 24b, 24e capoverso 3, 24h capoverso 1, 31a e 52 capoverso 1
-dell’ordinanza del 6 ottobre 19974 concernente gli elementi d’indirizzo nel settore
-delle telecomunicazioni;
+24a capoverso 1, 24b, 24e capoverso 3, 24h capoverso 1, 31a capoverso 4 e 52
+capoverso 1 dell’ordinanza del 6 ottobre 19974 concernente gli elementi d’indirizzo
+nel settore delle telecomunicazioni;
 visti gli articoli 9 capoverso 3, 24 capoversi 3 e 4, 25 capoverso 1 lettera a e
 60 capoverso 1 dell’ordinanza del 5 novembre 20145 sui domini Internet,6
 ordina:
@@ -50,8 +47,8 @@ RS 784.104
 5
 RS 784.104.2
 6
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 14 nov. 2014, in vigore dal
-1° gen. 2015 (RU 2014 4353).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 12 dic. 2016, in vigore dal
+1° gen. 2018 (RU 2017 19).
 
 1
 
@@ -77,7 +74,7 @@ servizio telefonico pubblico (6a edizione)
 
 2.
 
-Prescrizioni tecniche e amministrative relative alla qualità del servizio universale (7a edizione)
+Prescrizioni tecniche e amministrative relative alla qualità del servizio universale (8a edizione)
 
 3.
 
@@ -96,7 +93,7 @@ pubblicazione delle interfacce per l’accesso alle reti di telecomunicazione
 6.
 
 Prescrizioni tecniche e amministrative relative alle proprietà delle interfacce
-del servizio universale (5a edizione)
+del servizio universale (6a edizione)
 
 7.
 
@@ -107,8 +104,8 @@ chiamante (2a edizione)
 
 Prescrizioni tecniche e amministrative relative alla segnalazione di interferenze sulle reti (1a edizione)
 
-Aggiornato dal n. II delle O dell’UFCOM del 14 nov. 2014 (RU 2014 4353) e del 25 nov.
-2016, in vigore dal 1° gen. 2017 (RU 2016 4631).
+Aggiornato dai n. II delle O dell’UFCOM del 14 nov. 2014 (RU 2014 4353), del 25 nov.
+2016 (RU 2016 4631) e del 12 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 19).
 Il testo delle prescrizioni tecniche e amministrative non è pubblicato nella RU. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o consultabile
 all’indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi
 d’esecuzione > Telecomunicazione.
@@ -186,8 +183,7 @@ dell’O dell’UFCOM del 14 ago. 2015 (RU 2015 2769), dal n. II dell’O dell�
 dal 1° nov. 2017 (RU 2017 5223).
 Il testo dei piani di numerazione e delle prescrizioni tecniche e amministrative non è
 pubblicato nella RU. Può essere ottenuto presso l’UFCOM, rue de l’Avenir 44, casella
-postale, 2501 Bienne o consultato all’indirizzo www.ufcom.admin.ch > L’UFCOM >
-Basi legali > Prassi d’esecuzione > Telecomunicazione.
+postale, 2501 Bienne o consultato all’indirizzo www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Telecomunicazione.
 Approvato dalla ComCom il 29 ott. 2009.
 Approvato dalla ComCom il 28 feb. 2007.
 Approvato dalla ComCom il 9 dic. 1997.
