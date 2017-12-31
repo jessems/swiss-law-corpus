@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20170701-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla geoinformazione
 510.620
 
 (OGI)
-del 21 maggio 2008 (Stato 1° gennaio 2017)
+del 21 maggio 2008 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2, 5, 6, 9 capoverso 2, 12 capoverso 2,
@@ -849,18 +849,17 @@ Campo di applicazione della sezione
 1 La presente sezione si applica a tutte le decisioni e a tutti i servizi per i quali sono
 
 riscossi emolumenti conformemente alla presente ordinanza.
-2 La presente sezione non si applica allo scambio tra autorità ai sensi dell’articolo 14
+2 La presente sezione non si applica allo scambio tra autorità né all’utilizzazione da
 
-LGI né all’utilizzazione da parte di autorità nel quadro del rispettivo mandato legale.
-È fatto salvo l’articolo 41.
-Art. 43a9
+parte di autorità nel quadro del rispettivo mandato legale se sussiste un disciplinamento contrattuale ai sensi dell’articolo 14 capoverso 3 LGI. È fatto salvo l’articolo 41.9
+Art. 43a10
 
 Applicabilità dell’ordinanza generale sugli emolumenti
 
 Nella misura in cui la presente ordinanza non preveda disciplinamenti speciali, sono
-applicabili le disposizioni dell’ordinanza generale dell’8 settembre 200410 sugli
+applicabili le disposizioni dell’ordinanza generale dell’8 settembre 200411 sugli
 emolumenti.
-Art. 4411
+Art. 4412
 
 Calcolo dell’emolumento
 
@@ -900,18 +899,19 @@ ceduti nell’ambito dell’utilizzazione commerciale.
 3 Chi utilizza geodati di base a scopi commerciali è tenuto al pagamento dell’emo-
 
 lumento di base per l’utilizzazione commerciale indipendentemente dal fatto che i
-geodati di base impiegati siano stati ottenuti presso l’Ufficio federale competente o
-presso terzi.
 
 8
 9
 10
 11
+12
 
 12
 
 Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6189).
+Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6653).
 Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 RS 172.041.1
 Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
@@ -921,11 +921,13 @@ Geoinformazione. O
 
 510.620
 
+geodati di base impiegati siano stati ottenuti presso l’Ufficio federale competente o
+presso terzi.
 4 Chi è titolare di un’autorizzazione all’utilizzazione commerciale e non presenta un
 
 prodotto finale entro 12 mesi o entro un termine più lungo convenuto per contratto è
 tenuto al pagamento dell’emolumento di base conformemente al capoverso 2 lettera a.
-Art. 4512
+Art. 4513
 
 Sconti
 
@@ -956,7 +958,7 @@ alla cifra d’affari.
 
 sconto. Possono essere cumulati, tranne in presenza di diversi sconti in base a diversi
 generi particolari di utilizzazione.
-Art. 45a13
+Art. 45a14
 
 Sconti in caso di utilizzazione per uso privato
 
@@ -966,7 +968,7 @@ sità della loro utilizzazione per uso privato o in seguito a una loro trasforma
 concesso uno sconto.
 2 Per gli abbonati è applicato un fattore di sconto particolare.
 
-Art. 45b14
+Art. 45b15
 
 Sconti in caso di utilizzazione commerciale
 
@@ -978,9 +980,9 @@ a una loro trasformazione, è concesso uno sconto.
 
 fattori di sconto indicati qui di seguito. L’utente:
 
-12
 13
 14
+15
 
 a.
 
@@ -995,11 +997,6 @@ nel quadro del proprio mandato di formazione: 0,5;
 c.
 
 utilizza i dati esclusivamente per rivenderli: da 0,5 a 0,7;
-
-d.
-
-utilizza i dati in mezzi didattici: 0,5;
-
 Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6189).
 Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
@@ -1008,13 +1005,18 @@ Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2
 13
 
 510.620
-e.
 
 Organizzazione e amministrazione militare
 
+d.
+
+utilizza i dati in mezzi didattici: 0,5;
+
+e.
+
 utilizza i dati per trasmetterli ad abbonati: 0,3.
 
-Art. 45c15
+Art. 45c16
 
 Sconti in base alla quantità e alla cifra d’affari
 
@@ -1037,7 +1039,7 @@ al numero di transazioni.
 base alla cifra d’affari per anno civile.
 3 Gli sconti giusta il capoverso 1 lettere a e c non possono essere cumulati.
 
-Art. 45d16
+Art. 45d17
 
 Costi di approntamento fissi
 
@@ -1052,7 +1054,7 @@ b.
 approntamento in rete (online) in forma digitale: 30 franchi al massimo per
 ogni ordinazione pervenuta o 3000 franchi al massimo l’anno per ogni collegamento.
 
-Art. 45e17
+Art. 45e18
 
 Costi di approntamento variabili
 
@@ -1078,16 +1080,15 @@ del Dipartimento.
 3 Con gli abbonati e con gli utenti commerciali può essere convenuto per contratto
 
 un emolumento forfettario per un numero determinato o illimitato di unità di informazione o di utilizzazioni di un geoservizio.
-Art. 45f18
+Art. 45f19
 
 Costi di trasporto
 
 1 Le spese di porto sono fatturate conformemente alle tariffe della Posta svizzera.
-
-15
 16
 17
 18
+19
 
 14
 
@@ -1104,7 +1105,7 @@ Geoinformazione. O
 
 trasporto ha luogo da parte di altri fornitori di servizi di trasporto, sono fatturati i
 costi di trasporto effettivi.
-Art. 4619
+Art. 4620
 
 Emolumenti forfettari
 
@@ -1163,7 +1164,7 @@ i costi di trasporto conformemente all’articolo 45f.
 
 3 Le rimanenti disposizioni degli articoli 44–45f non sono applicabili.
 
-Art. 46a20
+Art. 46a21
 
 Tariffe degli emolumenti
 
@@ -1178,8 +1179,8 @@ Esenzione dagli emolumenti
 
 federazione, fatta eccezione per i costi di approntamento e di distribuzione:
 
-19
 20
+21
 
 a.
 
@@ -1213,7 +1214,7 @@ subiscono una profonda trasformazione e la loro esportazione è dimostrata; o
 
 b.
 
-subiscono una profonda trasformazione all’estero e sono ivi distribuiti.21
+subiscono una profonda trasformazione all’estero e sono ivi distribuiti.22
 
 2 Nei casi di cui al capoverso 1 può essere riscosso un emolumento se le domande di
 
@@ -1235,7 +1236,7 @@ Organo di coordinamento
 1 Per il coordinamento nel settore della geoinformazione della Confederazione è
 
 istituito un organo di coordinamento ai sensi dell’articolo 55 della legge del
-21 marzo 199722 sull’organizzazione del Governo e dell’Amministrazione.
+21 marzo 199723 sull’organizzazione del Governo e dell’Amministrazione.
 2 L’organo di coordinamento ha i compiti seguenti:
 
 a.
@@ -1272,8 +1273,8 @@ Identificatore
 
 A tutti i geodati di base è attribuito un identificatore numerico univoco. L’identificatore è stabilito nell’allegato 1.
 
-21
 22
+23
 
 16
 
@@ -1333,15 +1334,15 @@ Disposizioni transitorie
 di cinque anni dall’entrata in vigore della presente ordinanza. Se la presente ordinanza rimanda a norme e ad altri criteri tecnici non ancora esistenti al momento
 della sua entrata in vigore, il termine transitorio è valevole a partire dal momento in
 cui dette norme e direttive sono comunicate ai Cantoni.
-1bis Per i geodati di base che rappresentano restrizioni di diritto pubblico della proprietà si applicano gli articoli 25–30 dell’ordinanza del 2 settembre 200923 sul
-Catasto delle restrizioni di diritto pubblico della proprietà.24
+1bis Per i geodati di base che rappresentano restrizioni di diritto pubblico della proprietà si applicano gli articoli 25–30 dell’ordinanza del 2 settembre 200924 sul
+Catasto delle restrizioni di diritto pubblico della proprietà.25
 2 Per
 
 il passaggio del sistema e del quadro di riferimento planimetrici da
 CH1903/MN03 a CH1903+/MN95 sono stabiliti i seguenti termini transitori:
 
-23
 24
+25
 
 RS 510.622.4
 Introdotto dal n. 2 dell’all. all’O del 2 set. 2009 sul Catasto delle restrizioni di diritto
@@ -1364,7 +1365,7 @@ per il passaggio nell’ambito dei rimanenti geodati di base: entro il 31 dicemb
 
 3 L’articolo 4 capoverso 1 lettera a sarà abrogato il 1° gennaio 2021.
 
-Art. 53a25
+Art. 53a26
 
 Disposizioni transitorie della modifica del 18 novembre 2009
 
@@ -1381,7 +1382,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2008.
 
-25
+26
 
 18
 
@@ -1391,7 +1392,7 @@ Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2
 
 Geoinformazione. O
 
-Allegato 126
+Allegato 127
 (art. 1 cpv. 2)
 
 Servizio
@@ -1479,7 +1480,7 @@ A
 Dati della navigazione
 aerea
 
-26
+27
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -1501,9 +1502,9 @@ del 23 ott. 2013 sui sistemi d’informazione nel campo dell’agricoltura (RU 2
 dal n. II 2 dell’all. all’O del 29 ott. 2014 sulla protezione dei beni culturali in caso di
 conflitti armati, catastrofi e situazioni d’emergenza (RU 2014 3555), dal n. III dell’O del
 28 ott. 2015 (RU 2015 4581), dal n. 1 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti (RU 2015
-5699), dal n. II 1 dell’all. all’O del 17 ago. 2016 (RU 2016 3215) e dal n. II 2 dell’all. 2
-all’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1°
-lug. 2017 (RU 2017 3459).
+5699), dal n. II 1 dell’all. all’O del 17 ago. 2016 (RU 2016 3215), dal n. II 2 dell’all. 2
+all’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni (RU 2017 3459)
+e dal n. II dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6653).
 
 19
 
@@ -1573,11 +1574,10 @@ X
 
 10
 
-Censimenti federali delle
-aziende
-
+Censimenti delle aziende
 RS 431.012.1
-allegato
+e statistica strutturale delle allegato
+imprese
 
 UST
 
@@ -1842,9 +1842,9 @@ X
 24
 
 Inventario federale degli
-abitati meritevoli di
-protezione d’importanza
-nazionale (OIAMP)
+insediamenti svizzeri da
+proteggere di importanza
+nazionale ISOS
 
 RS 451.12
 art. 1 segg.
@@ -2095,8 +2095,9 @@ X
 
 A
 
-Foto satellitari
-(misurazione nazionale)
+36
+
+Foto satellitari (misurazione nazionale)
 
 RS 510.62
 art. 22 segg.
@@ -2108,8 +2109,6 @@ swisstopo
 X
 
 A
-
-X
 
 37
 
@@ -2189,7 +2188,6 @@ X
 41
 
 Carte nazionali
-1:25 000–1:1 mio.
 
 RS 510.62
 art. 22 segg.
@@ -2219,8 +2217,6 @@ Livello di autorizzazione
 all'accesso
 
 Geoinformazione. O
-
-36
 
 23
 
@@ -2680,13 +2676,14 @@ Inventario dell’approvvigionamento con acqua
 potabile in situazioni di
 emergenza
 
-RS 531.32
-art. 8
+RS 531.32 art. 8
+RS 814.20
+art. 58
 
 Cantoni
 [UFAM]
 
-C
+B
 
 66
 
@@ -2709,13 +2706,10 @@ X
 67
 
 Superfici per l’avvicendamento delle colture
-conformemente al Piano
-settoriale delle superfici
-per l’avvicendamento
-delle colture
 
-RS 700 art. 6
-cpv. 2 lett. a
+RS 700
+art. 6 cpv. 2 lett.
+a
 RS 700.1
 art. 26 segg.
 RS 700.1
@@ -2749,10 +2743,9 @@ all'accesso
 
 Organizzazione e amministrazione militare
 
-RS 700
-art. 6 segg.
-RS 700.1
-art. 4 segg.
+510.620
+
+Geoinformazione. O
 
 Cantoni
 [ARE]
@@ -2763,25 +2756,37 @@ Piano settoriale dei
 trasporti, parte
 Infrastruttura ferroviaria
 
-RS 700 art. 13
+RS 742.101
+art. 18 cpv. 5
+RS 742.104
+art. 8bis
 RS 700.1
 art. 14 segg.
-RS 742.104
 
 UFT
 [ARE]
 
 A
 
-Piano settoriale dei
-trasporti, parte Strade
+X
 
-RS 700 art. 13
+71
+
+Piano settoriale dei
+trasporti, parte
+Infrastruttura Strade
+
+RS 700.1
+art. 14 segg.
 
 USTRA
 [ARE]
 
 A
+
+X
+
+72
 
 Piani di utilizzazione
 (cantonali/comunali)
@@ -2792,28 +2797,17 @@ art. 14, 26
 Cantoni
 [ARE]
 
-Stato dell’urbanizzazione
-
-RS 700 art. 19
-RS 700.1
-art. 31 seg.
-
-Zone di pianificazione
-Agricoltura (dati di base)
-
-69
-
-X
-
-71
-
-72
-
 A
 
 X
 
 73
+
+Stato dell’urbanizzazione
+
+RS 700 art. 19
+RS 700.1
+art. 31 seg.
 
 Cantoni
 [ARE]
@@ -2823,6 +2817,8 @@ A
 X
 
 74
+
+Zone di pianificazione
 
 RS 700
 art. 27
@@ -2836,6 +2832,8 @@ X
 
 76
 
+Agricoltura (dati di base)
+
 RS 700.1
 art. 14
 
@@ -2847,10 +2845,9 @@ X
 
 77
 
-Piano settoriale di depositi RS 700.1
-in strati geologici profondi art. 14 segg.
-RS 732.11
-art. 5
+Piano settoriale di depositi RS 732.11 art. 5
+in strati geologici profondi RS 700.1
+art. 14 segg.
 
 UFE
 [ARE]
@@ -2876,9 +2873,9 @@ X
 
 79
 
-Protezione e sicurezza
-contro le piene (dati di
-base)
+Protezione contro le piene
+(rilevamenti di interesse
+nazionale)
 
 RS 721.100
 art. 13
@@ -2889,34 +2886,14 @@ UFAM
 
 A
 
-80
-
-Protezione e sicurezza
-contro le piene (ulteriori
-rilevamenti)
-
-RS 721.100
-art. 14
-RS 721.100.1
-art. 27
-RS 721.80
-art. 29a
-
-Cantoni
-[UFAM]
-
-A
-
-81
-
-UFE
-
-A
-
-Compendio degli impianti
-idroelettrici (WASTA)
-
 X
+
+Identificatore
+
+RS 700
+art. 6 segg.
+RS 700.1
+art. 4 segg.
 
 Servizio di telecaricamento
 
@@ -2942,15 +2919,9 @@ Geodati di riferimento
 
 Denominazione
 
-Identificatore
+69
 
-510.620
-
-Geoinformazione. O
-
-X
-
-82
+80
 
 27
 
@@ -2958,13 +2929,24 @@ X
 
 Organizzazione e amministrazione militare
 
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
+Cantoni
+[UFAM]
+
+A
+
+Compendio degli impianti
+idroelettrici (WASTA)
+
+RS 721.80
+art. 29a
+
+UFE
+
+A
+
+X
+
+82
 
 Zone tutelate dall’OIFI
 
@@ -2972,6 +2954,12 @@ RS 721.821
 art. 5
 
 UFE
+
+A
+
+X
+
+85
 
 Strade nazionali
 
@@ -2982,22 +2970,43 @@ allegato
 
 USTRA
 
-Zone di progettazione
-riservate per le strade
-nazionali
-Determinazione degli
-allineamenti per le strade
-nazionali
+A
+
+X
+
+86
+
+Zone riservate per le
+strade nazionali
 
 RS 725.11
 art. 14
 
 USTRA
 
+X
+
+A
+
+X
+
+87
+
+Allineamenti per le strade
+nazionali
+
 RS 725.11
 art. 22
 
 USTRA
+
+X
+
+A
+
+X
+
+88
 
 Rete delle strade
 principali
@@ -3031,25 +3040,6 @@ impianti
 
 B
 
-92
-
-Piano generale degli
-impianti elettrici
-
-RS 734.0
-art. 3, 16
-RS 734.25
-art. 14
-
-Gestori
-degli
-impianti
-[UFE]
-
-B
-
-93
-
 Piano settoriale degli
 elettrodotti
 
@@ -3072,8 +3062,88 @@ USTRA
 
 B
 
-Zone di progettazione per
-gli impianti ferroviari
+28
+
+X
+
+X
+
+Identificatore
+
+RS 721.100
+art. 14
+RS 721.100.1
+art. 24, 27 cpv. 1
+lett. a, d ed f
+RS 921.0 art. 36
+RS 921.01
+art. 15 cpv. 1
+lett. a, art. 16
+cpv. 1
+
+Servizio di telecaricamento
+
+Protezione contro le
+catastrofi naturali (ulteriori rilevamenti)
+
+Livello di autorizzazione
+all'accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+81
+
+A
+
+90
+
+X
+
+91
+92
+
+X
+
+94
+
+95
+
+510.620
+
+Base giuridica
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Livello di autorizzazione
+all'accesso
+
+Servizio di telecaricamento
+
+Identificatore
+
+Zone riservate per gli
+impianti ferroviari
 
 RS 742.101
 art. 18n
@@ -3088,8 +3158,8 @@ X
 
 96
 
-Linee di costruzione per
-gli impianti ferroviari
+Allineamenti per gli
+impianti ferroviari
 
 RS 742.101
 art. 18q
@@ -3104,90 +3174,12 @@ X
 
 97
 
-28
-
-Livello di autorizzazione
-all'accesso
-
-Servizio di telecaricamento
-
-Identificatore
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-A
-
-X
-
-85
-
-A
-
-X
-
-86
-
-X
-
-A
-
-X
-
-87
-
-X
-
-A
-
-X
-
-88
-
-X
-
-X
-
-A
-
-90
-
-X
-
-X
-
-91
-
-94
-
-95
-
-510.620
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Servizio di telecaricamento
-
-Identificatore
-
 Rete ferroviaria e stazioni
 per i trasporti pubblici
 
 RS 510.625
 art. 28
-RS 742.12027
+RS 742.12028
 art.4
 RS 745.1 art. 13
 cpv. 2
@@ -3233,6 +3225,8 @@ trasporti, parte Navigazione
 
 RS 747.219.1
 art. 5
+RS 700.1
+art. 14 segg.
 
 UFT
 [ARE]
@@ -3249,13 +3243,8 @@ trasporti, parte Aviazione
 dell’infrastruttura
 aeronautica)
 
-RS 748.0
-art. 8 cpv. 3,
-36c cpv. 2,
-37 cpv. 5, 40a
 RS 748.131.1
-art. 3a, 25, 27d,
-54
+art. 3a
 RS 700.1
 art. 14 segg.
 
@@ -3268,13 +3257,11 @@ X
 
 102
 
-Zone di progettazione per
-gli impianti aeroportuali
+Zone riservate per gli
+impianti aeroportuali
 
 RS 748.0
 art. 37n–37p
-RS 748.131.1
-art. 27h
 
 UFAC
 
@@ -3286,8 +3273,8 @@ X
 
 103
 
-Linee di costruzione per
-gli impianti aeroportuali
+Allineamenti per gli
+impianti aeroportuali
 
 RS 748.0
 art. 37q–37s
@@ -3304,6 +3291,7 @@ X
 
 Catasto delle superfici di
 limitazione degli ostacoli
+degli aeroporti civili
 
 RS 748.131.1
 art. 62
@@ -3326,19 +3314,14 @@ A
 
 107
 
-27
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
+28
 
 Geodati di riferimento
 
 Denominazione
 
-Livello di autorizzazione
-all'accesso
+Catasto delle restrizioni di
+diritto pubblico della proprietà
 
 Geoinformazione. O
 
@@ -3393,8 +3376,7 @@ A
 
 111
 
-Raccolta di dati
-dell’Ufficio federale
+Raccolta di dati nazionale
 concernente l’ordinanza
 sulla protezione contro gli
 incidenti rilevanti
@@ -3402,7 +3384,7 @@ incidenti rilevanti
 RS 814.01
 art. 10
 RS 814.012
-art. 17
+art. 16, 17
 
 UFAM
 
@@ -3416,7 +3398,7 @@ Catasto dei rischi
 RS 814.01
 art. 10
 RS 814.012
-art. 16
+art. 13, 16, 17
 
 Cantoni
 [UFAM]
@@ -3432,7 +3414,7 @@ RS 814.01 art.
 RS 814.600
 art. 4, 6
 
-Cantone
+Cantoni
 [UFAM]
 
 A
@@ -3484,7 +3466,7 @@ Identificatore
 
 RS 748.0 art. 42
 RS 748.131.1
-art. 71–73
+art. 72
 
 Servizio di telecaricamento
 
@@ -3676,6 +3658,8 @@ UFT
 
 A
 
+126
+
 Geodati di riferimento
 
 Denominazione
@@ -3686,10 +3670,6 @@ diritto pubblico della proprietà
 Geoinformazione. O
 
 120
-
-X
-
-126
 
 31
 
@@ -3745,7 +3725,7 @@ X
 
 Pianificazione comunale
 dello smaltimento delle
-acque di scarico
+acque di scarico PGS
 
 RS 814.20 art. 7
 RS 814.201
@@ -3876,10 +3856,9 @@ X
 
 135
 
-RS 814.20
-art. 58
-RS 721.100
-art. 14
+510.620
+
+Geoinformazione. O
 
 Cantoni
 [UFAM]
@@ -3908,9 +3887,7 @@ Cantoni
 
 B
 
-Inventario delle falde
-freatiche e degli impianti
-adibiti all’approvvigionamento idrico
+Falde freatiche
 
 RS 814.20
 art. 58
@@ -3938,9 +3915,9 @@ A
 Affioramenti, captazioni e
 impianti di ravvenamento
 della falda freatica
-Catasto dei rumori –
-strade nazionali
 
+RS 814.20
+art. 58
 RS 814.201
 art. 30
 
@@ -3948,6 +3925,9 @@ Cantoni
 [UFAM]
 
 A
+
+Catasto dei rumori –
+strade nazionali
 
 RS 814.41
 art. 37, 45
@@ -3958,6 +3938,8 @@ USTRA
 [UFAM]
 
 A
+
+142
 
 Catasto dei rumori –
 aerodromi militari
@@ -3972,6 +3954,8 @@ DDPS
 
 A
 
+143
+
 Catasto dei rumori –
 strade principali e altre
 strade
@@ -3985,6 +3969,15 @@ Cantoni
 [UFAM]
 
 A
+
+144
+
+Identificatore
+
+RS 814.20
+art. 58
+RS 721.100
+art. 14
 
 Servizio di telecaricamento
 
@@ -4011,12 +4004,6 @@ Geodati di riferimento
 
 Denominazione
 
-Identificatore
-
-510.620
-
-Geoinformazione. O
-
 136
 
 X
@@ -4028,19 +4015,11 @@ X
 X
 
 139
-
 140
 
 X
 
 141
-142
-
-X
-
-143
-
-144
 
 33
 
@@ -4201,11 +4180,11 @@ all’obbligo di notifica
 RS 916.401
 art. 65
 
-USAV28
+USAV29
 
 A
 
-28
+29
 
 34
 
@@ -4236,13 +4215,13 @@ Servizio di telecaricamento
 
 Identificatore
 
-Margine statico delle
-foreste
+Margini statici della
+foresta
 
-RS 921.0 art. 10
-cpv. 2, 13
-RS 921.01 art.
-12a
+RS 921.0
+art. 10 cpv. 2, 13
+RS 921.01
+art. 12a
 
 Cantoni
 [UFAM]
@@ -4255,11 +4234,10 @@ X
 
 157
 
-Linee di distanza dalle
-foreste
+Linee di distanza dalla
+foresta
 
-RS 921.0
-art. 17
+RS 921.0 art. 17
 
 Cantoni
 [UFAM]
@@ -4354,14 +4332,15 @@ B
 
 Carte dei pericoli
 
-RS 921.0
-art. 36
+RS 921.0 art. 36
 RS 721.100
 art. 6
 RS 921.01
-art. 15 segg.
+art. 15 cpv. 1
+lett. c
 RS 721.100.1
-art. 21, 27
+art. 21, 27 cpv. 1
+lett. c
 
 Cantoni
 [UFAM]
@@ -4486,20 +4465,6 @@ X
 
 174
 
-Strutture della rete
-POLYCOM
-
-RS 520.19
-art. 4
-
-UFPP
-
-C
-
-X
-
-175
-
 Catasto dei rumori –
 aerodromi civili
 
@@ -4535,18 +4500,20 @@ A
 
 Identificatore
 
-RS 921.0
-art. 36
+RS 921.0 art. 36
 RS 721.100
 art. 6
 RS 921.01
-art. 15 segg.
+art. 15 cpv. 1
+lett. b
 RS 721.100.1
-art. 21, 27
+art. 21, 27 cpv. 1
+lett. b
 
 Servizio di telecaricamento
 
 Catasto dei pericoli
+(Catasto degli eventi)
 
 Livello di autorizzazione
 all'accesso
@@ -4590,8 +4557,9 @@ misure di emergenza nei
 dintorni degli impianti
 nucleari
 
-RS 732.2
-art. 1 segg.
+RS 732.33
+art. 3–5,
+Allegato 2
 
 IFSN
 
@@ -4622,7 +4590,7 @@ Atlante statistico della
 Svizzera
 
 RS 510.62
-art. 22
+art. 22 segg.
 RS 510.626
 art. 23
 
@@ -4834,7 +4802,7 @@ art. 2, 3 al. 2, 22,
 federale
 24
 RS 721.101.1
-art. 2929
+art. 2930
 
 UFE
 
@@ -4846,7 +4814,7 @@ X
 
 Impianti di accumulazione RS 721.101
 sottoposti a vigilanza
-art. 2, 23, 2430
+art. 2, 23, 2431
 cantonale
 
 Cantoni
@@ -4871,13 +4839,13 @@ X
 
 195
 
-29
 30
+31
 
 38
 
 RS 922.01
-art. 4bis
+art. 4ter
 
 Identificatore
 
@@ -4975,7 +4943,391 @@ all'accesso
 
 Geoinformazione. O
 
+Piano settoriale Asilo
+
+RS 142.31
+art. 95a segg.
+RS 700.1
+art. 14 segg.
+
+SEM
+[ARE]
+
+A
+
+X
+
+198
+
+Restrizioni di utilizzazione in caso di suoli contaminati
+
+RS 814.01
+art. 34 cpv. 2
+RS 814.12
+art. 9 cpv. 2 e
+art. 10 cpv. 1
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+199
+
+Carte nazionali per attività RS 922.01
+sulla neve
+art. 4ter cpv. 4
+
+swisstopo
+[UFAM]
+
+A
+
+X
+
+200
+
+Catasto delle superfici di
+limitazione degli ostacoli
+aerodromi militari
+
+RS 510.10
+art. 126
+
+DDPS
+
+A
+
+Inventario delle abitazioni
+e quota di abitazioni
+secondarie
+
+RS 702.1
+art. 2 cpv. 4
+
+ARE
+
+A
+
+Collegamento in ponte
+radio
+
+RS 784.10
+art. 24f, art. 25
+cpv. 1
+
+UFCOM
+
+A
+
+203
+
+Raccolta di dati relativa
+all’ordinanza sulla protezione contro gli incidenti
+rilevanti nel settore delle
+strade nazionali
+
+RS 814.01
+art. 10
+RS 814.012
+art. 16, 17
+
+USTRA
+[UFAM]
+
+B
+
+204
+
+Raccolta di dati relativa
+all’ordinanza sulla protezione contro gli incidenti
+rilevanti nel settore degli
+impianti ferroviari
+
+RS 814.01
+art. 10
+RS 814.012
+art. 16, 17
+
+UFT
+[UFAM]
+
+B
+
+205
+
+201
+
+X
+
+202
+
 39
+
+510.620
+
+Organizzazione e amministrazione militare
+
+UFE
+[UFAM]
+
+B
+
+206
+
+Raccolta di dati relativa
+all’ordinanza sulla protezione contro gli incidenti
+rilevanti nel settore delle
+opere militari
+
+RS 814.01 art.
+10
+RS 814.012
+art. 16, 17
+
+DDPS
+[UFAM]
+
+B
+
+207
+
+Raccolta di dati concernente l’ordinanza sulla
+protezione contro gli
+incidenti rilevanti nel
+settore delle opere militari
+protette ai sensi della
+legge federale concernente
+la protezione delle opere
+militari
+
+RS 510.518
+art. 1
+RS 814.01 art.
+10
+RS 814.012
+art. 16, 17
+
+DDPS
+[UFAM]
+
+C
+
+208
+
+Raccolta di dati concernente l’ordinanza sulla
+protezione contro gli
+incidenti rilevanti nel
+settore degli aeroporti
+civili
+
+RS 814.01 art.
+10
+RS 814.012
+art. 16, 17
+
+UFAC
+[UFAM]
+
+B
+
+209
+
+Posizione e settori contigui ai sensi dell’ordinanza
+sulla protezione contro gli
+incidenti rilevanti (rilevamenti dei Cantoni)
+
+RS 814.01 art.
+10
+RS 814.012
+art. 13
+
+Cantoni
+[UFAM]
+
+A
+
+210
+
+Posizione e settori contigui ai sensi dell’ordinanza
+sulla protezione contro gli
+incidenti rilevanti nel
+settore delle strade nazionali
+
+RS 814.01 art.
+10
+RS 814.012
+art. 20
+
+USTRA
+[UFAM]
+
+A
+
+211
+
+40
+
+Identificatore
+
+RS 814.01 art.
+10
+RS 814.012
+art. 16, 17
+
+Servizio di telecaricamento
+
+Raccolta di dati relativa
+all’ordinanza sulla protezione contro gli incidenti
+rilevanti nel settore degli
+impianti di trasporto in
+condotta
+
+Livello di autorizzazione
+all'accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+510.620
+
+Geoinformazione. O
+
+UFT
+[UFAM]
+
+A
+
+212
+
+Posizione e settori contigui ai sensi dell’ordinanza
+sulla protezione contro gli
+incidenti rilevanti nel
+settore degli impianti di
+trasporto in condotta
+
+RS 814.01 art.
+10
+RS 814.012
+art. 20
+
+UFE
+[UFAM]
+
+A
+
+213
+
+Posizione e settori contigui ai sensi dell’ordinanza
+sulla protezione contro gli
+incidenti rilevanti nel
+settore delle opere militari
+
+RS 814.01
+art. 10
+RS 814.012
+art. 20
+
+DDPS
+[UFAM]
+
+A
+
+214
+
+Posizione e settori contigui ai sensi dell’ordinanza
+sulla protezione contro gli
+incidenti rilevanti nel
+settore delle opere militari
+protette ai sensi della
+legge federale concernente
+la protezione delle opere
+militari
+
+RS 510.518
+art. 1
+RS 814.01 art.
+10
+RS 814.012
+art. 20
+
+DDPS
+[UFAM]
+
+C
+
+215
+
+Posizione e settori contigui ai sensi dell’ordinanza
+sulla protezione contro gli
+incidenti rilevanti nel
+settore degli aeroporti
+civili
+
+RS 814.01 art.
+10
+RS 814.012
+art. 20
+
+UFAC
+[UFAM]
+
+A
+
+216
+
+Identificatore
+
+RS 814.01 art.
+10
+RS 814.012
+art. 20
+
+Servizio di telecaricamento
+
+Posizione e settori contigui ai sensi dell’ordinanza
+sulla protezione contro gli
+incidenti rilevanti nel
+settore degli impianti
+ferroviari
+
+Livello di autorizzazione
+all'accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+41
 
 510.620
 
@@ -4985,10 +5337,10 @@ Allegato 2
 (art. 52)
 
 Modifica del diritto vigente
-…31
+…32
 
-31
+32
 
-40
+42
 
 Le mod. possono essere consultate alla RU 2008 2809.
