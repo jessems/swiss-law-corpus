@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "rm"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/40969/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/40972/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha introductiva tar la lescha federala
 davart il traffic sin via (ORtLItLTV)
-dals 08-12-2008 (versiun dals 01-01-2017)
+dals 08-12-2008 (versiun dals 01-01-2018)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 8 da december 2008
@@ -27,25 +27,11 @@ responsadas ord vista da la tecnica da traffic e da construcziun areguard las me
 ed areguard ils pais dals vehichels. Ella fixescha ils geners da vehichels che na
 dastgan betg circular u che dastgan circular mo temporarmain sin tscherts trajects da
 vias.
-Art. 2
-Departament
-1
-Il departament da giustia, segirezza e sanadad è l'autoritad cumpetenta per:
-a)
-la permissiun da tut las occurrenzas da sport a motor e da las occurrenzas da
-ciclissem d'impurtanza surregiunala en il senn da l'artitgel 52 da la lescha
-federala davart il traffic sin via 2);
-b)
-l'ordinaziun da tut las limitaziuns da sveltezza tenor l'artitgel 32 da la lescha
-federala davart il traffic sin via sin tut las vias dal territori chantunal.
-Art. 3
-Uffizi per il traffic sin via
-1
-L'uffizi per il traffic sin via:
-a)
-exequescha – uschenavant ch'i n'è betg reglà explicitamain insatge auter –
-quai che croda tenor la legislaziun federala en la cumpetenza dal chantun u
-d'ina autoritad;
+2
+Ella ordinescha limitaziuns da sveltezza tenor l'artitgel 32 da la lescha federala
+davart il traffic sin via 2) en connex cun projects chantunals da sanaziun cunter la
+canera sin tut las vias dal territori chantunal. *
+
 1)
 2)
 
@@ -57,8 +43,26 @@ CS 741.01
 1
 
 870.110
+Art. 2
+Departament
+1
+Il departament da giustia, segirezza e sanadad è l'autoritad cumpetenta per: *
+a)
+la permissiun da tut las occurrenzas da sport a motor e da las occurrenzas da
+ciclissem d'impurtanza surregiunala en il senn da l'artitgel 52 da la lescha
+federala davart il traffic sin via 1);
+b) * l'ordinaziun da tut las limitaziuns da sveltezza tenor l'artitgel 32 da la lescha
+federala davart il traffic sin via sin tut las vias dal territori chantunal, che na
+tutgan betg en la cumpetenza da la regenza.
+Art. 3
+Uffizi per il traffic sin via
+1
+L'uffizi per il traffic sin via:
+a)
+exequescha – uschenavant ch'i n'è betg reglà explicitamain insatge auter –
+quai che croda tenor la legislaziun federala en la cumpetenza dal chantun u
+d'ina autoritad;
 b)
-
 è cumpetent per imponer e per incassar las taglias da traffic e la taxa sin il
 traffic da camiuns pesants;
 c)
@@ -72,7 +76,7 @@ Polizia chantunala
 1
 La polizia chantunala è l'autoritad chantunala per:
 a)
-la regulaziun dal traffic en il senn da l'artitgel 6 alinea 1 LItLTV1) sco er la
+la regulaziun dal traffic en il senn da l'artitgel 6 alinea 1 LItLTV2) sco er la
 signalisaziun da las vias chantunalas en il senn da l'artitgel 7 alinea 3 LItLTV,
 uschenavant ch'i n'è betg cumpetenta in'autra autoritad;
 b)
@@ -90,15 +94,30 @@ a)
 la permissiun d'occurrenzas da ciclissem d'impurtanza regiunala;
 b)
 la surveglianza da la signalisaziun sin via – en il senn da l'artitgel 105 da
-l'ordinaziun davart la signalisaziun da las vias (OSV) 2) – sco er la surveglianza
+l'ordinaziun davart la signalisaziun da las vias (OSV) 3) – sco er la surveglianza
 da las marcaziuns;
+
+1)
+2)
+3)
+
+2
+
+CS 741.01
+DG 870.100
+CS 741.21
+
+870.110
 c)
+
+d)
+
 l'ordinaziun da marcaziuns spezialas cun caracter da prescripziun, en spezial
 lingias da segirezza, sdrivlas melnas, plazzas da parcar, barrieras e barricadas
 sin tut ils trajects da via entaifer ed ordaifer il vitg en il senn da
 l'artitgel 101 alinea 2 OSV;
-d)
 il consentiment per amplas da traffic entaifer ed ordaifer il vitg.
+
 Art. 5
 2. permissiuns excepziunalas
 1
@@ -114,16 +133,6 @@ c)
 da la ladezza maximala dad autocars en il traffic da lingia;
 d)
 per pudair charrar cun rauba privlusa sin trajects serrads.
-
-1)
-2)
-
-2
-
-DG 870.100
-CS 741.21
-
-870.110
 Art. 6
 
 3. temp da lavur e da paus da las manischunzas e dals manischunzs
@@ -153,7 +162,17 @@ Departament da finanzas e vischnancas
 1
 Il departament da finanzas e vischnancas fa in'assicuranza da responsabladad
 collectiva per ils vehichels cun attests d'in di sco er per velos e per velos a motor.
+1)
+2)
+3)
 
+CS 822.221
+CS 822.222
+CS 741.621
+
+3
+
+870.110
 2. Viadis uffizials
 Art. 10
 Execuziun d'incumbensas publicas
@@ -166,17 +185,6 @@ territori chantunal ed en il terren sin agen ristg.
 Il medem vala per vehichels a motor da tut gener che vegnan duvrads dal chantun u
 da las vischnancas per acziuns d'agid en il rom da la gestiun d'eveniments.
 
-1)
-2)
-3)
-
-CS 822.221
-CS 822.222
-CS 741.621
-
-3
-
-870.110
 3. Taglias da traffic
 Art. 11
 Modus da pajament
@@ -215,6 +223,10 @@ curta da l'immatriculaziun dal vehichel per in 365avel per di.
 4
 En cas d'ina midada dal vehichel vegn il di da la transcripziun mess a quint al nov
 vehichel.
+
+4
+
+870.110
 Art. 14
 Restituziun
 1
@@ -231,9 +243,6 @@ suenter il di da l'annullaziun dals documents dal vehichel.
 Sch'ils numers d'immatriculaziun vegnan deponids per posta, è il bul postal decisiv.
 Sche quel è illegibel, vala il di avant il di che l'uffizi per il traffic sin via ha survegnì
 ils numers d'immatriculaziun.
-4
-
-870.110
 Art. 15
 Reducziun d'uffizi
 1
@@ -272,6 +281,9 @@ Il relasch e la reducziun valan a partir da l'entrada da la dumonda. Las taglias
 traffic ch'èn gia vegnidas pajadas vegnan restituidas mo per l'onn current ed
 applitgond l'artitgel 13 alinea 3 confurm al senn.
 
+5
+
+870.110
 4. Numers d'immatriculaziun per vehichels a motor e per chars
 annexs
 Art. 17
@@ -286,11 +298,7 @@ Posts d'emissiun per vignettas e per numers d'immatriculaziun
 Il post d'emissiun per vignettas da velo da l'assicuranza da responsabladad
 collectiva chantunala è l'uffizi per il traffic sin via. El po delegar questa incumbensa
 a terzas persunas.
-5
-
-870.110
 2
-
 Ils posts d'emissiun per numers d'immatriculaziun da velos a motor èn las
 vischnancas. L'uffizi per il traffic sin via las metta a disposiziun ils numers
 d'immatriculaziun.
@@ -321,7 +329,17 @@ Procedura da multas disciplinaras
 Multas disciplinaras dastgan vegnir incassadas da la vischnanca autorisada mo,
 sch'ils fatgs èn giuridicamain e realmain clers e sche la persuna fallibla è d'accord
 che la multa vegnia incassada directamain.
+1)
+2)
+
+6
+
+DG 870.100
+DG 350.100
+
+870.110
 2
+
 Per incassar multas al lieu surdat la polizia chantunala a las vischnancas
 autorisadas quittanzas per multas disciplinaras e formulars cun termin da
 ponderaziun tenor las prescripziuns dal dretg federal.
@@ -333,15 +351,6 @@ Sche las premissas per ina multa disciplinara n'èn betg ademplidas, sto la
 vischnanca denunziar la cuntravenziun a la procura publica, e quai sur la polizia
 chantunala. L'incassament da prestaziuns da garanzia sa drizza tenor il dretg federal.
 
-1)
-2)
-
-6
-
-DG 870.100
-DG 350.100
-
-870.110
 7. Disposiziuns finalas
 Art. 21
 Entrada en vigur
@@ -369,6 +378,9 @@ Conclus
 09-09-2014
 27-09-2016
 27-09-2016
+19-12-2017
+19-12-2017
+19-12-2017
 
 8
 
@@ -383,6 +395,9 @@ Entrada en vigur
 01-10-2014
 01-01-2017
 01-01-2017
+01-01-2018
+01-01-2018
+01-01-2018
 
 Element
 relasch
@@ -395,6 +410,9 @@ Art. 15 al. 1, b)
 Art. 16 al. 1, b)
 Art. 15 al. 1, a)
 Art. 15 al. 1, b)
+Art. 1 al. 2
+Art. 2 al. 1
+Art. 2 al. 1, b)
 
 Modificaziun
 emprima versiun
@@ -407,6 +425,9 @@ midada
 midada
 midada
 midada
+integraziun
+midada
+midada
 
 Publicaziun en la CUL
 2010, 4817
@@ -414,12 +435,18 @@ Publicaziun en la CUL
 2010, 4817
 2016-022
 2016-022
+2017-048
+2017-048
+2017-048
 
 870.110
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 2
+Art. 2 al. 1
+Art. 2 al. 1, b)
 Art. 3 al. 1, d)
 Art. 14 al. 1
 Art. 15 al. 1, a)
@@ -432,6 +459,9 @@ Art. 20
 
 Conclus
 08-12-2008
+19-12-2017
+19-12-2017
+19-12-2017
 21-12-2010
 09-09-2014
 09-09-2014
@@ -444,6 +474,9 @@ Conclus
 
 Entrada en vigur
 01-01-2009
+01-01-2018
+01-01-2018
+01-01-2018
 01-01-2011
 01-01-2015
 01-01-2015
@@ -456,6 +489,9 @@ Entrada en vigur
 
 Modificaziun
 emprima versiun
+integraziun
+midada
+midada
 aboliziun
 midada
 midada
@@ -467,6 +503,9 @@ midada
 revisiun totala
 
 Publicaziun en la CUL
+2017-048
+2017-048
+2017-048
 2010, 4817
 2016-022
 2016-022

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/40969/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/40972/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza della legge d'applicazione della legge federale
 sulla circolazione stradale (OLALCStr)
-del 8 dicembre 2008 (stato 1 gennaio 2017)
+del 8 dicembre 2008 (stato 1 gennaio 2018)
 
 emanata dal Governo l'8 dicembre 2008
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -25,30 +25,26 @@ Governo
 Il Governo fissa per le strade cantonali i limiti massimi di dimensioni e peso dei
 veicoli a motore ammissibili sulle stesse dal punto di vista della circolazione ed edilizio. Esso determina le categorie di veicoli non ammessi a circolare o ammessi a
 circolare solo temporaneamente su certi tratti stradali.
+2
+Esso dispone limitazioni di velocità conformemente all'articolo 32 della legge federale sulla circolazione stradale2) in relazione a progetti cantonali di risanamento fonico su tutte le strade del territorio cantonale. *
 Art. 2
 Dipartimento
 1
-Il Dipartimento di giustizia, sicurezza e sanità è l'autorità competente per:
+Il Dipartimento di giustizia, sicurezza e sanità è l'autorità competente per: *
 a)
 l'autorizzazione di tutte le manifestazioni sportive con veicoli a motore e di
 quelle ciclistiche di importanza sovraregionale ai sensi dell'articolo 52 della
-legge federale sulla circolazione stradale 2);
-b)
-la disposizione di tutte le limitazioni di velocità su tutte le strade del territorio
-cantonale conformemente all'articolo 32 della legge federale sulla circolazione
-stradale.
-Art. 3
-Ufficio della circolazione
-1
-L'Ufficio della circolazione:
-a)
-per quanto non esplicitamente disciplinato altrimenti, attua quanto rientra nella competenza del Cantone o di un'autorità conformemente alla legislazione
-federale;
+legge federale sulla circolazione stradale 3);
+b) * la disposizione di tutte le limitazioni di velocità conformemente all'articolo 32
+della legge federale sulla circolazione stradale su tutte le strade del territorio
+cantonale che non rientrano nel settore di competenza del Governo.
 
 1)
 2)
+3)
 
 CSC 110.100
+RS 741.01
 RS 741.01
 
 * Tabelle con le modifiche in fondo all'atto normativo
@@ -56,8 +52,14 @@ RS 741.01
 1
 
 870.110
+Art. 3
+Ufficio della circolazione
+1
+L'Ufficio della circolazione:
+a)
+per quanto non esplicitamente disciplinato altrimenti, attua quanto rientra nella competenza del Cantone o di un'autorità conformemente alla legislazione
+federale;
 b)
-
 si occupa della tassazione e dell'incasso delle imposte di circolazione e della
 tassa sul traffico pesante;
 c)
@@ -104,11 +106,6 @@ al divieto di circolare la domenica e di notte;
 b)
 alla larghezza massima su determinati tratti stradali e al divieto di circolazione
 per rimorchi;
-c)
-alla larghezza massima per autobus nel traffico di linea;
-d)
-alla circolazione su tratti bloccati con merci pericolose.
-
 1)
 2)
 
@@ -118,6 +115,12 @@ CSC 870.100
 RS 741.21
 
 870.110
+c)
+d)
+
+alla larghezza massima per autobus nel traffico di linea;
+alla circolazione su tratti bloccati con merci pericolose.
+
 Art. 6
 
 3. Durata del lavoro e del riposo dei conducenti professionali di veicoli a motore
@@ -327,6 +330,9 @@ Decisione
 09.09.2014
 27.09.2016
 27.09.2016
+19.12.2017
+19.12.2017
+19.12.2017
 
 Entrata in vigore
 01.01.2009
@@ -339,6 +345,9 @@ Entrata in vigore
 01.10.2014
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
 
 Elemento
 atto normativo
@@ -351,6 +360,9 @@ Art. 15 cpv. 1, b)
 Art. 16 cpv. 1, b)
 Art. 15 cpv. 1, a)
 Art. 15 cpv. 1, b)
+Art. 1 cpv. 2
+Art. 2 cpv. 1
+Art. 2 cpv. 1, b)
 
 Cambiamento
 prima versione
@@ -363,6 +375,9 @@ modifica
 modifica
 modifica
 modifica
+introduzione
+modifica
+modifica
 
 Rimando AGS
 2010, 4817
@@ -370,6 +385,9 @@ Rimando AGS
 2010, 4817
 2016-022
 2016-022
+2017-048
+2017-048
+2017-048
 
 7
 
@@ -378,6 +396,9 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 2
+Art. 2 cpv. 1
+Art. 2 cpv. 1, b)
 Art. 3 cpv. 1, d)
 Art. 14 cpv. 1
 Art. 15 cpv. 1, a)
@@ -392,6 +413,9 @@ Art. 20
 
 Decisione
 08.12.2008
+19.12.2017
+19.12.2017
+19.12.2017
 21.12.2010
 09.09.2014
 09.09.2014
@@ -404,6 +428,9 @@ Decisione
 
 Entrata in vigore
 01.01.2009
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2011
 01.01.2015
 01.01.2015
@@ -416,6 +443,9 @@ Entrata in vigore
 
 Cambiamento
 prima versione
+introduzione
+modifica
+modifica
 abrogazione
 modifica
 modifica
@@ -427,6 +457,9 @@ modifica
 revisione totale
 
 Rimando AGS
+2017-048
+2017-048
+2017-048
 2010, 4817
 2016-022
 2016-022

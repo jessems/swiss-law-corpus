@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/40969/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/40972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Einführungsgesetz zum Bundesgesetz
 über den Strassenverkehr (RVzEGzSVG)
-Vom 8. Dezember 2008 (Stand 1. Januar 2017)
+Vom 8. Dezember 2008 (Stand 1. Januar 2018)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 8. Dezember 2008
@@ -25,22 +25,9 @@ Regierung
 Die Regierung legt für die Kantonsstrassen die verkehrs- und bautechnisch verantwortbaren Höchstgrenzen hinsichtlich Masse und Gewichte der Motorfahrzeuge fest.
 Sie bestimmt die Fahrzeugarten, die auf gewissen Strassenstrecken nicht oder nur
 zeitweise verkehren dürfen.
-Art. 2
-Departement
-1
-Das Departement für Justiz, Sicherheit und Gesundheit ist zuständige Behörde für
-die
-a)
-Bewilligung von allen motorsportlichen Veranstaltungen und von radsportlichen Veranstaltungen überregionaler Bedeutung im Sinne von Artikel 52
-Strassenverkehrsgesetz 2);
-b)
-Anordnung von sämtlichen Geschwindigkeitsbeschränkungen gemäss Artikel 32 Strassenverkehrsgesetz auf allen Strassen des Kantonsgebietes.
-Art. 3
-Strassenverkehrsamt
-1
-Das Strassenverkehrsamt:
-a)
-vollzieht, soweit nicht ausdrücklich anders geregelt, was gemäss Bundesgesetzgebung in die Zuständigkeit des Kantons oder einer Behörde fällt;
+2
+Sie ordnet Geschwindigkeitsbeschränkungen gemäss Artikel 32 Strassenverkehrsgesetz2) im Zusammenhang mit kantonalen Lärmsanierungsprojekten auf allen
+Strassen des Kantonsgebiets an. *
 
 1)
 2)
@@ -53,8 +40,23 @@ SR 741.01
 1
 
 870.110
+Art. 2
+Departement
+1
+Das Departement für Justiz, Sicherheit und Gesundheit ist zuständige Behörde für
+die: *
+a)
+Bewilligung von allen motorsportlichen Veranstaltungen und von radsportlichen Veranstaltungen überregionaler Bedeutung im Sinne von Artikel 52
+Strassenverkehrsgesetz 1);
+b) * Anordnung von sämtlichen Geschwindigkeitsbeschränkungen gemäss Artikel 32 Strassenverkehrsgesetz auf allen Strassen des Kantonsgebietes, welche
+nicht in die Zuständigkeit der Regierung fallen.
+Art. 3
+Strassenverkehrsamt
+1
+Das Strassenverkehrsamt:
+a)
+vollzieht, soweit nicht ausdrücklich anders geregelt, was gemäss Bundesgesetzgebung in die Zuständigkeit des Kantons oder einer Behörde fällt;
 b)
-
 sorgt für die Veranlagung und das Inkasso der Verkehrssteuern und der
 Schwerverkehrsabgabe;
 c)
@@ -67,7 +69,7 @@ Kantonspolizei
 1
 Die Kantonspolizei ist kantonale Behörde für die:
 a)
-Regelung des Verkehrs im Sinne von Artikel 6 Absatz 1 EGzSVG1) sowie Signalisation der Kantonsstrassen im Sinne von Artikel 7 Absatz 3 EGzSVG,
+Regelung des Verkehrs im Sinne von Artikel 6 Absatz 1 EGzSVG2) sowie Signalisation der Kantonsstrassen im Sinne von Artikel 7 Absatz 3 EGzSVG,
 soweit nicht eine andere Behörde zuständig ist;
 b)
 Zustimmung zu weiteren Signalen und Markierungen im Sinne von Artikel 7 Absatz 1 EGzSVG;
@@ -82,12 +84,27 @@ Sie ist im Weiteren zuständig für die:
 a)
 Bewilligung von radsportlichen Veranstaltungen regionaler Bedeutung;
 b)
-Aufsicht über die Strassensignalisation im Sinne von Artikel 105 der Signalisationsverordnung2) sowie der Markierungen;
+Aufsicht über die Strassensignalisation im Sinne von Artikel 105 der Signalisationsverordnung3) sowie der Markierungen;
+
+1)
+2)
+3)
+
+2
+
+SR 741.01
+BR 870.100
+SR 741.21
+
+870.110
 c)
+
+d)
+
 Anordnung von besonderen Markierungen mit Vorschriftscharakter, namentlich Sicherheitslinien, Fussgängerstreifen, Parkfelder, Barrieren und
 Abschrankungen auf allen Inner- und Ausserortsstrecken im Sinne von Artikel 101 Absatz 2 SSV;
-d)
 Zustimmung zu Lichtsignalanlagen inner- oder ausserorts.
+
 Art. 5
 2. Ausnahmebewilligungen
 1
@@ -101,16 +118,6 @@ c)
 von der Höchstbreite für Gesellschaftswagen im Linienverkehr;
 d)
 für das Befahren gesperrter Strecken mit gefährlichen Gütern.
-
-1)
-2)
-
-2
-
-BR 870.100
-SR 741.21
-
-870.110
 Art. 6
 3. Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer
 1
@@ -135,16 +142,6 @@ Departement für Finanzen und Gemeinden
 Das Departement für Finanzen und Gemeinden schliesst eine Kollektivhaftpflichtversicherung für die mit Tagesausweisen versehenen Fahrzeuge sowie für Fahrräder
 und Motorfahrräder ab.
 
-2. Dienstliche Fahrten
-Art. 10
-Erfüllung öffentlicher Aufgaben
-1
-Dienstliche Fahrten der Polizei, der Rettungsorganisationen, der Feuerwehr, der
-Ölwehr, des Strassenunterhalts, der Jagd- und Fischereiaufsichtsorgane, des Forstdienstes sowie der Justizorgane sind auf allen Strassen des Kantonsgebietes und im
-Gelände auf eigene Gefahr gestattet.
-2
-Das Gleiche gilt für Motorfahrzeuge jeglicher Art, welche im Rahmen einer Ereignisbewältigung vom Kanton oder den Gemeinden zur Hilfeleistung eingesetzt werden.
-
 1)
 2)
 3)
@@ -156,6 +153,16 @@ SR 741.621
 3
 
 870.110
+2. Dienstliche Fahrten
+Art. 10
+Erfüllung öffentlicher Aufgaben
+1
+Dienstliche Fahrten der Polizei, der Rettungsorganisationen, der Feuerwehr, der
+Ölwehr, des Strassenunterhalts, der Jagd- und Fischereiaufsichtsorgane, des Forstdienstes sowie der Justizorgane sind auf allen Strassen des Kantonsgebietes und im
+Gelände auf eigene Gefahr gestattet.
+2
+Das Gleiche gilt für Motorfahrzeuge jeglicher Art, welche im Rahmen einer Ereignisbewältigung vom Kanton oder den Gemeinden zur Hilfeleistung eingesetzt werden.
+
 3. Verkehrssteuern
 Art. 11
 Zahlungsmodus
@@ -189,6 +196,10 @@ Ende des Kalenderjahres berechnet.
 Sie beträgt 100 Prozent für 365 Tage und reduziert sich bei kürzerer Immatrikulati onsdauer des Fahrzeugs um ein Dreihundertfünfundsechzigstel pro Tag.
 4
 Bei Fahrzeugwechsel wird der Tag der Umschreibung dem neuen Fahrzeug belastet.
+
+4
+
+870.110
 Art. 14
 Rückvergütung
 1
@@ -200,10 +211,6 @@ des Fahrzeugausweises folgenden Tag.
 3
 Werden die Kontrollschilder durch Postzustellung hinterlegt, ist der Poststempel
 massgebend. Ist dieser unleserlich, gilt der der Empfangnahme durch das Strassenverkehrsamt vorangehende Tag.
-
-4
-
-870.110
 Art. 15
 Ermässigung von Amtes wegen
 1
@@ -238,6 +245,9 @@ Linienverkehr eingesetzt werden.
 2
 Erlass und Ermässigung gelten ab Gesuchseingang. Bereits bezahlte Verkehrssteuern werden nur für das laufende Jahr und in sinngemässer Anwendung von Artikel 13 Absatz 3 erstattet.
 
+5
+
+870.110
 4. Kontrollschilder für Motorfahrzeuge und Anhänger
 Art. 17
 Kontrollschilderübertragung
@@ -252,11 +262,7 @@ Ausgabestelle für Fahrradvignetten zur kantonalen Kollektiv-Haftpflichtversiche
 2
 Ausgabestellen für Motorfahrrad-Kontrollschilder sind die Gemeinden. Das
 Strassenverkehrsamt stellt ihnen die Kontrollschilder zur Verfügung.
-5
-
-870.110
 3
-
 Die Gemeinden haben über die eingezogenen Gebühren und Prämien jeweils bis
 15. November abzurechnen. Sie führen über die abgegebenen Kontrollschilder und
 Mutationen Verzeichnisse und halten diese dem Strassenverkehrsamt zur Verfügung.
@@ -286,7 +292,17 @@ den bundesrechtlichen Vorgaben ab.
 3
 Mit der Ermächtigung legt das Department insbesondere die Regelung hinsichtlich
 Inkasso und administrativem Ablauf fest.
+1)
+2)
+
+6
+
+BR 870.100
+BR 350.100
+
+870.110
 4
+
 Sind die Voraussetzungen für eine Ordnungsbusse nicht erfüllt, hat die Gemeinde
 die Widerhandlung der Staatsanwaltschaft über die Kantonspolizei anzuzeigen. Die
 Erhebung von Sicherheitsleistungen richtet sich nach dem Bundesrecht.
@@ -295,17 +311,13 @@ Erhebung von Sicherheitsleistungen richtet sich nach dem Bundesrecht.
 Art. 21
 Inkraftsetzung
 1
-Diese Verordnung tritt auf den 1. Januar 2009 in Kraft. Sie ersetzt die regierungsrätliche Vollziehungsverordnung vom 24. Oktober 19773).
+Diese Verordnung tritt auf den 1. Januar 2009 in Kraft. Sie ersetzt die regierungsrätliche Vollziehungsverordnung vom 24. Oktober 19771).
 
 1)
-2)
-3)
 
-6
-
-BR 870.100
-BR 350.100
 AGS 1977, 209 und Änderungen gemäss Register Amtliche Gesetzessammlung
+
+7
 
 870.110
 
@@ -321,6 +333,11 @@ Beschluss
 09.09.2014
 27.09.2016
 27.09.2016
+19.12.2017
+19.12.2017
+19.12.2017
+
+8
 
 Inkrafttreten
 01.01.2009
@@ -333,6 +350,9 @@ Inkrafttreten
 01.10.2014
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -345,6 +365,9 @@ Art. 15 Abs. 1, b)
 Art. 16 Abs. 1, b)
 Art. 15 Abs. 1, a)
 Art. 15 Abs. 1, b)
+Art. 1 Abs. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1, b)
 
 Änderung
 Erstfassung
@@ -357,6 +380,9 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
 
 AGS Fundstelle
 2010, 4817
@@ -364,14 +390,18 @@ AGS Fundstelle
 2010, 4817
 2016-022
 2016-022
-
-7
+2017-048
+2017-048
+2017-048
 
 870.110
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1, b)
 Art. 3 Abs. 1, d)
 Art. 14 Abs. 1
 Art. 15 Abs. 1, a)
@@ -382,10 +412,11 @@ Art. 16 Abs. 1, b)
 Art. 19 Abs. 3
 Art. 20
 
-8
-
 Beschluss
 08.12.2008
+19.12.2017
+19.12.2017
+19.12.2017
 21.12.2010
 09.09.2014
 09.09.2014
@@ -398,6 +429,9 @@ Beschluss
 
 Inkrafttreten
 01.01.2009
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2011
 01.01.2015
 01.01.2015
@@ -410,6 +444,9 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -421,8 +458,13 @@ geändert
 totalrevidiert
 
 AGS Fundstelle
+2017-048
+2017-048
+2017-048
 2010, 4817
 2016-022
 2016-022
 2010, 4817
 2010, 4817
+
+9
