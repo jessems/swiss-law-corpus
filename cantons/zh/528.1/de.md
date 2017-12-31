@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "528.1"
 title: "Verordnung über den ABC-Schutz"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/131602/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/131607/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23420"
 format: "pdf"
 ---
@@ -20,12 +20,11 @@ Der Regierungsrat,
 gestützt auf Art. 6 des Bundesgesetzes über den Bevölkerungsschutz
 und den Zivilschutz vom 4. Oktober 20028, Art. 36 und 42 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 19839, Art. 45 des
 Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 199111,
-Art. 21 des Strahlenschutzgesetzes vom 22. März 199112, Art. 1 und
-11 ff. des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 18. Dezember 197016, Art. 3 des Tierseuchengesetzes vom 1. Juli 196617, § 161 des Gemeindegesetzes vom
-6. Juni 19262, §§ 29 Abs. 2 und 57 des Einführungsgesetzes zum Gewässerschutzgesetz vom 8. Dezember 19743, § 36 Abs. 1 des Gesetzes über
+Art. 21 des Strahlenschutzgesetzes vom 22. März 199112, das Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen vom 28. September 201216, Art. 3 des Tierseuchengesetzes vom
+1. Juli 196617, §§ 29 Abs. 2 und 57 des Einführungsgesetzes zum Gewässerschutzgesetz vom 8. Dezember 19743, § 36 Abs. 1 des Gesetzes über
 die Feuerpolizei und das Feuerwehrwesen vom 24. September 19786
 sowie § 2 Abs. 2 des Gesetzes über die Gebäudeversicherung vom
-2. März 19757,
+2. März 19757,20
 beschliesst1:
 
 A. Allgemeine Bestimmungen
@@ -42,11 +41,10 @@ ABC-Schutz
 Massnahmen zur Vorbereitung von Einsätzen bei und zur Bewältigung von A-, B- oder C-Ereignissen;
 b.19 A-Ereignis
 Ereignis mit tatsächlicher oder vermeintlicher Freisetzung von
-radioaktiven Stoffen oder radioaktiver Strahlung, dessen Auswirkungen durch die direkt Betroffenen nicht bewältigt werden
-können;
+radioaktiven Stoffen oder radioaktiver Strahlung, dessen Auswirkungen durch die direkt Betroffenen nicht bewältigt werden können;
 a.
 
-1. 7. 09 - 65
+1. 1. 18 - 99
 
 1
 
@@ -75,8 +73,7 @@ Partnerorganisationen
 die Partnerorganisationen im Sinne von Art. 3 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 20028 sowie das Veterinärwesen;
 Einsatzkräfte
 Personal und Angehörige der Partnerorganisationen, Fachleute,
-insbesondere B-Fachberatende, Chemiefachberatende und Angehörige des Gewässerschutzpiketts des Amtes für Abfall, Wasser,
-Energie und Luft (AWEL);
+insbesondere B-Fachberatende, Chemiefachberatende und Angehörige des Gewässerschutzpiketts des Amtes für Abfall, Wasser, Energie und Luft (AWEL);
 Messorganisation
 geführter und koordinierter Einsatz aller eigenen und zugewiesenen Mess- und Analysemittel zur Erfassung der Gefährdungslage
 im Kanton.
@@ -86,8 +83,9 @@ zum Schutz der
 Bevölkerung in
 den Gemeinden
 
-§ 3. Die Gemeinden treffen im Sinne von § 74 Abs. 1 des Gemeindegesetzes2 Massnahmen zum Schutz der Bevölkerung bei A-, Bund C-Ereignissen. Dazu gehört insbesondere die Planung der Aufnahme, des Schutzes und der Betreuung von Personen aus betroffenen
-oder gefährdeten Gebieten.
+§ 3.20 Die Gemeinden treffen im Sinne von § 3 Abs. 2 des Polizeiorganisationsgesetzes vom 29. November 20042 Massnahmen zum Schutz
+der Bevölkerung bei A-, B- und C-Ereignissen. Dazu gehört insbesondere die Planung der Aufnahme, des Schutzes und der Betreuung von
+Personen aus betroffenen oder gefährdeten Gebieten.
 
 Zusammenarbeit
 
@@ -128,8 +126,7 @@ Schadenplatz.
 4 Bei B-Ereignissen mit tatsächlicher Freisetzung von gentechnisch
 veränderten oder pathogenen Organismen bewahren die Partnerorganisationen die nach Abs. 2 und 3 erhobenen Daten während 30 Jahren
 auf. Bei A- und C-Ereignissen gilt diese Aufbewahrungspflicht, wenn
-auf Grund der freigesetzten Stoffe oder Strahlung mit Spätschäden
-gerechnet werden muss. In den übrigen Fällen gilt eine Aufbewahrungspflicht von zehn Jahren.
+aufgrund der freigesetzten Stoffe oder Strahlung mit Spätschäden gerechnet werden muss. In den übrigen Fällen gilt eine Aufbewahrungspflicht von zehn Jahren.
 § 6. 1 Die Partnerorganisationen bestimmen und beschaffen die Ausrüstung
 und Material
 materielle Ausrüstung ihrer Organisation für den ABC-Schutz.
@@ -141,7 +138,7 @@ Schutzmaterial zur Verfügung.
 Abs. 3 beim AMZ beantragen. Das AMZ stellt die Materialverteilung
 sicher.
 
-1. 7. 09 - 65
+1. 1. 18 - 99
 
 3
 
@@ -150,8 +147,7 @@ sicher.
 Verordnung über den ABC-Schutz
 
 6 Die Partnerorganisationen können mit Privaten Verträge über
-die Bereitstellung von Mannschaften, Maschinen, Transportfahrzeugen
-und Material für den jederzeitigen Einsatz bei A-, B- oder C-Ereignissen abschliessen.
+die Bereitstellung von Mannschaften, Maschinen, Transportfahrzeugen und Material für den jederzeitigen Einsatz bei A-, B- oder CEreignissen abschliessen.
 
 Ausbildung
 
@@ -192,8 +188,8 @@ der Gebäudeversicherungsanstalt
 
 § 12. 1 Die Gebäudeversicherungsanstalt (GVZ) stellt sicher, dass
 die Feuerwehr die ihr zugewiesenen Aufgaben im Bereich des ABCSchutzes erfüllen kann.
-2 Sie bestimmt je nach Bedarf Gemeinden mit grösseren Feuerwehren oder Berufsfeuerwehren als Stützpunkte für den ABC-Schutz
-und erstattet diesen die Kosten in der Höhe ihrer ungedeckten Aufwendungen für den ABC-Schutz.
+2 Sie bestimmt je nach Bedarf Gemeinden mit grösseren Feuerwehren oder Berufsfeuerwehren als Stützpunkte für den ABC-Schutz und
+erstattet diesen die Kosten in der Höhe ihrer ungedeckten Aufwendungen für den ABC-Schutz.
 3 Die GVZ führt eine zentrale Inkassostelle für die von den Verursacherinnen und Verursachern von A-, B- oder C-Ereignissen zu
 tragenden Kosten. Sie erlässt eine Verfügung über den Kostenersatz.19
 4 Die GVZ führt für die finanzielle Abwicklung der ABC-SchutzLeistungen eine eigene Kostenstelle.
@@ -224,15 +220,12 @@ f. die beigezogenen Dritten für den Einsatz und die Sanierung entstanden sind.
 a. den Unterhalt und Betrieb der Stützpunkte im Bereich des ABCSchutzes,
 b. die altersbedingte Erneuerung der für den ABC-Schutz erforderlichen Anlagen, Fahrzeuge, Maschinen, Ausrüstungen und Materialien,
 c. die Ausbildung der Einsatzkräfte im ABC-Schutz.
-4 Die GVZ und das AWEL erlassen einen Tarif über die zu
-verrechnenden Kosten.
+4 Die GVZ und das AWEL erlassen einen Tarif über die zu verrechnenden Kosten.
 
 § 14. 1 Für die Erfüllung der Aufgaben gemäss § 12 schliesst die Finanzierung
 Baudirektion mit der GVZ Leistungsvereinbarungen ab und richtet der Leistungen
 ihr für deren Erfüllung jährlich einen pauschalierten Staatsbeitrag aus. der GVZ
-2 Der Staatsbeitrag wird im Voraus auf der Grundlage eines
-Budgets der GVZ für die ungedeckten Kosten des ABC-Schutzes im
-folgenden Jahr festgelegt. Er bemisst sich nach den Grundsätzen einer
+2 Der Staatsbeitrag wird im Voraus auf der Grundlage eines Budgets der GVZ für die ungedeckten Kosten des ABC-Schutzes im folgenden Jahr festgelegt. Er bemisst sich nach den Grundsätzen einer
 wirksamen, wirtschaftlichen und sparsamen Leistungserbringung.
 3 Die GVZ leistet einen Eigenanteil nach Massgabe des Anteils
 von ABC-Ereignissen bei oder im Zusammenhang mit Gebäuden oder
@@ -245,7 +238,7 @@ ternehmen sowie öffentlichrechtlichen Körperschaften und Anstalten über die B
 Vereinbarungen über die künftige Beanspruchung von ABC-Schutz- spruchung
 ABC-Schutzleistungen abschliessen.
 leistungen
-1. 7. 09 - 65
+1. 1. 18 - 99
 
 5
 
@@ -331,8 +324,8 @@ Mitteln des Betriebes.
 C. B-Schutz
 § 23. 1 Der B-Schutz ist Aufgabe des Kantons.
 Zuständigkeit
-2 Das AWEL bildet die kantonale Fachstelle im Sinne der Frei- des Kantons
-setzungsverordnung vom 25. August 199914 und der Einschliessungsverordnung vom 25. August 199915.
+2 Das AWEL bildet die kantonale Fachstelle im Sinne der Freiset- des Kantons
+zungsverordnung vom 25. August 199914 und der Einschliessungsverordnung vom 25. August 199915.
 § 24. Die Einsatzkräfte für die Bewältigung von B-Ereignissen Einsatzkräfte
 für die Bewälwerden gebildet aus:
 tigung von
@@ -348,15 +341,14 @@ bewältigen B-Ereignisse in dem ihnen von der GVZ zugewiese- Betriebsfeuerwehren
 nen Einsatzgebiet,
 b. führen Dekontaminations- und Inaktivierungsmassnahmen durch,
 c.18 bewahren die aktuelle Betriebs-Einsatzdokumentation B gemäss
-§ 31 Abs. 1 und die Einsatzplanung der Betriebe gemäss § 31
-Abs. 3 auf und nehmen diese Dokumente an den Schadenplatz
-mit,
+§ 31 Abs. 1 und die Einsatzplanung der Betriebe gemäss § 31 Abs. 3
+auf und nehmen diese Dokumente an den Schadenplatz mit,
 d. stellen den Transport der B-Fachberatenden an den Einsatzort
 sicher,
 e. entnehmen Proben und transportieren diese zum Labor.
 a.
 
-1. 7. 09 - 65
+1. 1. 18 - 99
 
 7
 
@@ -395,8 +387,8 @@ beraten die weiteren Einsatzkräfte bei der Bewältigung von B-Ereignissen. Bei 
 Aufgaben
 der Kantonsapotheke
 
-§ 28. Die Kantonsapotheke sorgt für die vorsorgliche Lagerhaltung von Dekontaminations- und Desinfektionsmitteln sowie von
-Heilmitteln für Prophylaxe und Therapie.
+§ 28. Die Kantonsapotheke sorgt für die vorsorgliche Lagerhaltung
+von Dekontaminations- und Desinfektionsmitteln sowie von Heilmitteln für Prophylaxe und Therapie.
 
 Aufgaben
 der Universität
@@ -430,16 +422,13 @@ b. die Arbeits- und Aufbewahrungsorte,
 c. die erforderlichen Schutzmassnahmen zur Sicherheit der Einsatzkräfte,
 d. die Massnahmen zur Inaktivierung der Organismen.
 3 Bei Tätigkeiten der Klasse 3 und höher gemäss Art. 7 der Einschliessungsverordnung sind die nach der Störfallverordnung vom
-27. Februar 199110 erforderlichen Massnahmen zu treffen. Die Betriebsinhaberinnen und Betriebsinhaber erstellen zusammen mit der
-Feuerwehr und dem AWEL insbesondere eine Einsatzplanung im
-Sinne von Anhang 3.2 lit. d Störfallverordnung. Die Einsatzplanung
-gibt zudem im Sinne von Abs. 2 lit. c Auskunft über die erforderlichen
-Schutzmassnahmen zur Sicherheit der Einsatzkräfte.
+27. Februar 199110 erforderlichen Massnahmen zu treffen. Die Betriebsinhaberinnen und Betriebsinhaber erstellen zusammen mit der Feuerwehr und dem AWEL insbesondere eine Einsatzplanung im Sinne von
+Anhang 3.2 lit. d Störfallverordnung. Die Einsatzplanung gibt zudem
+im Sinne von Abs. 2 lit. c Auskunft über die erforderlichen Schutzmassnahmen zur Sicherheit der Einsatzkräfte.
 4 Die Betriebsinhaberinnen und Betriebsinhaber reichen die Betriebs-Einsatzdokumentation B und die Einsatzplanung dem AWEL
 ein und sorgen für die dauernde Aktualität und Richtigkeit der Angaben.
-5 Sie unterstützen die Einsatzkräfte bei der Einsatzvorbereitung
-und im Einsatz mit den personellen und materiellen Mitteln des
-Betriebes.
+5 Sie unterstützen die Einsatzkräfte bei der Einsatzvorbereitung und
+im Einsatz mit den personellen und materiellen Mitteln des Betriebes.
 
 D. C-Schutz
 § 32. Der C-Schutz ist Aufgabe des Kantons.
@@ -455,10 +444,10 @@ wehren,
 b. der kantonalen Seepolizei und der Wasserschutzpolizei der Stadt
 Zürich,
 c. den Chemiefachberatenden und dem Gewässerschutzpikett des
-AWEL sowie den Gewässerschutzfachstellen in den Städten Zürich
-und Winterthur,
+AWEL sowie den Gewässerschutzfachstellen in den Städten Zürich und Winterthur,
 d. weiteren nach Bedarf beigezogenen Stellen.
-1. 7. 09 - 65
+
+1. 1. 18 - 99
 
 9
 
@@ -472,8 +461,7 @@ Berufs- und
 Betriebsfeuerwehren
 
 § 34. Die Stützpunkt-, Berufs- und Betriebsfeuerwehren bereiten
-Einsätze für die Bewältigung von C-Ereignissen vor und bewältigen
-C-Ereignisse in dem ihnen von der GVZ zugewiesenen Einsatzgebiet.
+Einsätze für die Bewältigung von C-Ereignissen vor und bewältigen CEreignisse in dem ihnen von der GVZ zugewiesenen Einsatzgebiet.
 
 Aufgaben auf
 schiffbaren
@@ -544,12 +532,10 @@ Untersuchung anderer Schadstoffe sicher.
 § 40. 1 Die Gemeinden rüsten ihre Feuerwehr für Sofortmassnah- Aufgaben
 men bei C-Ereignissen bis zum Eintreffen der Stützpunktfeuerwehr der Gemeinden
 aus. Die GVZ und das AWEL bestimmen Art und Umfang der Ausrüstung.
-2 Die Gemeinden stellen ihrer Ortsfeuerwehr und der für ihr
-Gebiet zuständigen Stützpunkt- oder Berufsfeuerwehr die zur Bewältigung von C-Ereignissen notwendigen Unterlagen, insbesondere
-Kanalisationsübersichtspläne, kostenlos zu und aktualisieren diese jährlich.
+2 Die Gemeinden stellen ihrer Ortsfeuerwehr und der für ihr Gebiet zuständigen Stützpunkt- oder Berufsfeuerwehr die zur Bewältigung von C-Ereignissen notwendigen Unterlagen, insbesondere Kanalisationsübersichtspläne, kostenlos zu und aktualisieren diese jährlich.
 § 41. 1 Grössere öffentliche oder private Betriebe, bei denen ein Aufgaben
-erhöhtes Risiko eines C-Ereignisses besteht, organisieren eine Betriebs- der Betriebe
-feuerwehr und rüsten diese mit chemiewehrtauglichem, betriebsspezifischem Material aus. Die GVZ bestimmt diese Betriebe.
+erhöhtes Risiko eines C-Ereignisses besteht, organisieren eine Be- der Betriebe
+triebsfeuerwehr und rüsten diese mit chemiewehrtauglichem, betriebsspezifischem Material aus. Die GVZ bestimmt diese Betriebe.
 2 Die Inhaberinnen und Inhaber von Betrieben im Geltungsbereich der Störfallverordnung vom 27. Februar 199110 erstellen eine
 Einsatzplanung für die Bewältigung von C-Ereignissen.
 3 Sie reichen die Einsatzplanung der Feuerwehr ein (zuständige
@@ -558,7 +544,7 @@ Stützpunkt- und Ortsfeuerwehr) und sorgen für die dauernde Aktualität und Ric
 Einsatzkräfte bei der Einsatzvorbereitung und im Einsatz mit den
 personellen und materiellen Mitteln des Betriebes.
 
-1. 7. 09 - 65
+1. 1. 18 - 99
 
 11
 
@@ -572,7 +558,7 @@ E. Inkrafttreten
 1
 
 OS 62, 73; Begründung siehe ABl 2007, 380.
-LS 131.1.
+LS 551.1.
 3 LS 711.1.
 4 LS 711.11.
 5 LS 817.1.
@@ -591,6 +577,8 @@ LS 131.1.
 18 Fassung gemäss Berichtigung vom 28. März 2007 (OS 62, 95).
 19 Fassung gemäss RRB vom 22. April 2009 (OS 64, 193; ABl 2009, 642). In Kraft
 seit 1. Juni 2009.
+20 Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 315; ABl 2016-07-15). In Kraft
+seit 1. Januar 2018.
 2
 
 12
