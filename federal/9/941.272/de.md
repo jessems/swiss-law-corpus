@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/832"
 title: "Verordnung vom 21. November 2012 über das Eidgenössische Institut für Metrologie (EIMV)"
 short: "EIMV"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-832-20130701-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-832-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,19 +16,21 @@ Verordnung
 941.272
 
 (EIMV)
-vom 21. November 2012 (Stand am 1. Juli 2013)
+vom 21. November 2012 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 Absatz 3, 3 Absätze 4 und 5, 4 Absatz 2, 7, 9 Absatz 2
 und 12 Absatz 1 des Bundesgesetzes vom 17. Juni 20111 über das Eidgenössische
 Institut für Metrologie (EIMG),
 verordnet:
+
 Art. 1
 
 Firma und Sitz
 
-1 Das Eidgenössische Institut für Metrologie (METAS) wird im Handelsregister
+1 Das
 
+Eidgenössische Institut für Metrologie (METAS) wird im Handelsregister
 unter folgender Bezeichnung eingetragen:
 Eidgenössisches Institut für Metrologie METAS
 Institut fédéral de métrologie METAS
@@ -43,11 +45,12 @@ Vertretung in internationalen Organisationen und Vereinigungen
 1 Das METAS vertritt die Schweiz an der Generalkonferenz für Mass und Gewicht
 
 nach dem Vertrag vom 20. Mai 18752 betreffend die Errichtung eines internationalen Mass- und Gewichtsbüros (Metervertrag).
+
 2 Es vertritt die Schweiz im Komitee der Internationalen Organisation für das gesetz-
 
 liche Messwesen nach dem Übereinkommen vom 12. Oktober 19553 zur Errichtung
 einer internationalen Organisation für das gesetzliche Messwesen.
-Art. 3
+Art. 34
 
 Gegen Abgeltung übertragene Aufgaben
 
@@ -65,17 +68,34 @@ SR 941.27
 SR 0.941.291
 3
 SR 0.941.290
+4
+Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5877).
 
 1
 
 941.272
-b.
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Es betreibt für die Eidgenössische Alkoholverwaltung ein Labor für Alkoholanalysen.
+b.
 
-2 Die Zusammenarbeit wird in einem öffentlich-rechtlichen Vertrag geregelt.
+Es erbringt wissenschaftlich-technische Dienstleistungen für die Eidgenössische Zollverwaltung; insbesondere führt es chemische Analysen durch.
+
+c.
+
+Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt
+für Lebensmittelsicherheit und Veterinärwesen; insbesondere ist es unter
+Vorbehalt der Artikel 56 und 57 Absatz 4 der Verordnung vom 16. Dezember 20165 über den Vollzug der Lebensmittelgesetzgebung als nationales
+Referenzlaboratorium nach Artikel 43 des Lebensmittelgesetzes vom
+20. Juni 20146 tätig.
+
+d.
+
+Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt
+für Gesundheit; insbesondere führt es chemische Analysen durch.
+
+2 Die Zusammenarbeit wird in öffentlich-rechtlichen Verträgen geregelt.
 
 Art. 4
 
@@ -85,12 +105,13 @@ Designierte Institute
 
 Artikel 3 Absatz 2 Buchstaben a–d EIMG Personen des öffentlichen oder privaten
 Rechts (designierte Institute) beiziehen.
+
 2 Das designierte Institut muss Gewähr für eine einwandfreie Erfüllung seiner Auf-
 
 gaben bieten. Für Aufgaben nach Artikel 3 Absatz 2 Buchstaben a und b EIMG
 muss es insbesondere die Anforderungen des «Arrangement de reconnaissance
 mutuelle des étalons nationaux de mesure et des certificats d’étalonnage et de mesurage émis par les laboratoires nationaux de métrologie» vom 14. Oktober 1999,
-revidiert im Oktober 20034, erfüllen.
+revidiert im Oktober 20037, erfüllen.
 3 Das METAS schliesst mit dem designierten Institut einen öffentlich-rechtlichen
 
 Vertrag ab, der insbesondere folgende Punkte regelt:
@@ -120,6 +141,12 @@ Entschädigung der Mitglieder des Institutsrats
 
 1 Die Mitglieder des Institutsrats werden wie folgt entschädigt:
 
+5
+6
+7
+
+2
+
 a.
 
 Sitzungstaggeld der Präsidentin oder des Präsidenten: 2750 Franken;
@@ -128,10 +155,20 @@ b.
 
 Sitzungstaggeld der übrigen Mitglieder: 2200 Franken.
 
+SR 817.042
+SR 817.0
+Der Text des Arrangements kann auf Französisch und Englisch eingesehen werden beim
+Eidgenössischen Institut für Metrologie, Lindenweg 50, 3003 Bern-Wabern oder unter
+www.bipm.org/fr/cipm-mra/.
+
+Eidgenössisches Institut für Metrologie. V
+
+941.272
+
 2 Das Sitzungstaggeld schliesst den Aufwand für die Sitzungsvorbereitung ein.
 3 Der Ersatz von Auslagen richtet sich nach den entsprechenden Bestimmungen für
-
 das Bundespersonal.
+
 Art. 6
 
 Arbeitsverhältnis der Direktorin oder des Direktors
@@ -140,23 +177,11 @@ Arbeitsverhältnis der Direktorin oder des Direktors
 
 Wegfall der gedeihlichen Zusammenarbeit mit der Vorsteherin oder dem Vorsteher
 des Eidgenössischen Justiz- und Polizeidepartements als Grund für eine ordentliche
-
-4
-
-2
-
-Der Text des Arrangements kann auf Französisch und Englisch eingesehen werden beim
-Eidgenössischen Institut für Metrologie, Lindenweg 50, 3003 Bern-Wabern oder unter
-www.bipm.org/fr/cipm-mra/.
-
-Verordnung über das Eidgenössische Institut für Metrologie
-
-941.272
-
-Kündigung wegen Wegfalls einer gesetzlichen oder vertraglichen Anstellungsbedingung im Sinn des Bundespersonalgesetzes vom 24. März 20005 (BPG) fest.
+Kündigung wegen Wegfalls einer gesetzlichen oder vertraglichen Anstellungsbedingung im Sinn des Bundespersonalgesetzes vom 24. März 20008 (BPG) fest.
 2 Bei Kündigung nach Absatz 1 hat die Direktorin oder der Direktor Anspruch auf
 
 eine Entschädigung in der Höhe eines Jahreslohns.
+
 3 Keine Entschädigung erhält die Direktorin oder der Direktor, wenn sie oder er:
 
 a.
@@ -177,13 +202,12 @@ Arbeitsverhältnisses mit dem METAS bei einem Arbeitgeber nach Artikel 3 BPG
 angestellt, so muss die Entschädigung entsprechend der in dieses Jahr fallenden
 Anzahl Anstellungsmonate beim neuen Arbeitgeber dem METAS anteilsmässig
 zurückerstattet werden.
-Art. 6a6
+Art. 6a9
 
 Befristete Arbeitsverhältnisse
 
-Mit Mitarbeitenden in Projekten, die mit zeitlich befristeten Mitteln finanziert
-werden, darf ein befristetes Arbeitsverhältnis für eine Vertragsdauer von längstens
-fünf Jahren geschlossen werden.
+Mit Mitarbeitenden in Projekten, die mit zeitlich befristeten Mitteln finanziert werden, darf ein befristetes Arbeitsverhältnis für eine Vertragsdauer von längstens fünf
+Jahren geschlossen werden.
 Art. 7
 
 Änderung bisherigen Rechts
@@ -200,9 +224,8 @@ Art. 9
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
-
-5
-6
+8
+9
 
 SR 172.220.1
 Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Juli 2013
@@ -219,9 +242,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…7
+…10
 
-7
+10
 
 4
 
