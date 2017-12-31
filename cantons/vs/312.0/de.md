@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/1423/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/2367/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung
 
 (EGStPO)
 
-vom 11.02.2009 (Stand 01.01.2013)
+vom 11.02.2009 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -272,8 +272,10 @@ verordnet:
 
 <sup>2</sup> Allerdings ist ausschliesslich der Dienstoffizier des Kommandos der Kantonspolizei zuständig für:
 
-- a) die Anordnung einer Verlängerung der Untersuchungshaft aufgrund einer Übertretung von mehr als drei Stunden;
+- a) \* die Anordnung einer Verlängerung der Untersuchungshaft von mehr als drei Stunden aufgrund einer Übertretung von Bundes- oder kantonalem Recht, unter Vorbehalt von Absatz 3;
 - b) die Anordnung der Observation an öffentlichen Orten.
+
+<sup>3</sup> Der Chef der Gemeindepolizei oder dessen bezeichneter Stellvertreter oder zudem, bei fehlender hierarchischer Organisation, der Dienstoffizier des Kommandos der Kantonspolizei kann im Falle einer Übertretung von Gemeinderecht oder auch im Falle einer Übertretung von Bundes- oder kantonalem Recht die Verlängerung der vorsorglichen Untersuchungshaft von mehr als drei Stunden anordnen, wenn die materielle Zuständigkeit des Polizeigerichts laut Spezialgesetzgebung gegeben ist. \*
 
 ###### Art. 28 Mithilfe der Öffentlichkeit bei der Fahndung - Belohnung
 
@@ -283,13 +285,17 @@ verordnet:
 
 ###### Art. 29 Haft a) Untersuchungshaft und Sicherheitshaft
 
-<sup>1</sup> Wenn es medizinisch notwendig ist, kann die Direktion der Walliser Strafanstalten den inhaftierten Beschuldigten in einem Spital oder in einer psychiatrischen Klinik unterbringen. Gegebenenfalls informiert sie die Verfahrensleitung.
+<sup>1</sup> Die für den Straf- und Massnahmenvollzug zuständige Dienststelle (nachstehend: Dienststelle) stellt die Untersuchungshaft und Sicherheitshaft von Beschuldigten sicher, indem sie diese in den Untersuchungsgefängnissen des Kantons oder in einer entsprechenden Anstalt ausserhalb des Kantons unterbringt. \*
 
-<sup>2</sup> Die Rechte und Pflichten der Inhaftierten, ihre Beschwerdemöglichkeiten, die Disziplinarmittel sowie die Aufsicht über die Haftanstalten werden durch die Spezialgesetzgebung am Ort der Institution geregelt.
+<sup>2</sup> Wenn es medizinisch notwendig ist, kann sie den inhaftierten Beschuldigten in einem Spital oder in einer psychiatrischen Klinik unterbringen. Gegebenenfalls informiert sie die Verfahrensleitung. \*
+
+<sup>3</sup> Die Rechte und Pflichten der Inhaftierten, ihre Beschwerdemöglichkeiten, die Disziplinarmittel sowie die Aufsicht über die Haftanstalten werden durch die Spezialgesetzgebung am Ort der Institution geregelt. \*
+
+<sup>4</sup> Der Staatsrat erlässt in einer Verordnung die Bestimmungen zur Rechtsordnung in der Untersuchungshaft in den Anstalten des Kantons und zu den Kosten der Untersuchungshaft. \*
 
 ###### Art. 30 b) Vorzeitiger Straf- und Massnahmenvollzug
 
-<sup>1</sup> Wenn die Verfahrensleitung dem Beschuldigten den vorzeitigen Straf- oder Massnahmenvollzug bewilligt, erstellt die Direktion der Strafanstalten den Vollzugsplan innert einer Frist von 60 Tagen seit Bewilligungsentscheid.
+<sup>1</sup> Wenn die Verfahrensleitung dem Beschuldigten den vorzeitigen Straf- oder Massnahmenvollzug bewilligt, lässt die Dienststelle den Vollzugsplan innert einer Frist von 60 Tagen seit Bewilligungsentscheid erstellen. \*
 
 ###### Art. 31 c) Ersatzmassnahmen
 
@@ -314,6 +320,10 @@ verordnet:
 ###### Art. 34 Geheime Überwachungsmassnahmen
 
 <sup>1</sup> Die durch die geheime Überwachung von Berufsgeheimnisträgern gewonnenen Informationen, werden, um dieses Berufsgeheimnis zu schützen, unter der Leitung des Zwangsmassnahmengerichts aussortiert.
+
+###### Art. 34a \* Verdeckte Überwachung und gezielte Kontrolle
+
+<sup>1</sup> Im Hinblick auf eine allfällige Strafverfolgung kann die Polizei unter den Bedingungen der Artikel 33 und 34 der Bundesverordnung N-SIS im Schengener Informationssystem Personen und Objekte zum Zweck der verdeckten Registrierung oder der gezielten Kontrolle ausschreiben.
 
 # 6 Vorverfahren
 
@@ -461,6 +471,14 @@ CSW BO/Abl. 13/2009, 26/2010
 | 13.09.2012 | 01.01.2013 | Art. 38 Abs. 2 | geändert | BO/Abl. 39/2012, 52/2012 |
 | 13.09.2012 | 01.01.2013 | Art. 38 Abs. 2, a) | geändert | BO/Abl. 39/2012, 52/2012 |
 | 13.09.2012 | 01.01.2013 | Art. 38 Abs. 2, b) | geändert | BO/Abl. 39/2012, 52/2012 |
+| 12.05.2016 | 01.01.2018 | Art. 29 Abs. 1 | geändert | BO/Abl. 24/2016, 40/2017 |
+| 12.05.2016 | 01.01.2018 | Art. 29 Abs. 2 | geändert | BO/Abl. 24/2016, 40/2017 |
+| 12.05.2016 | 01.01.2018 | Art. 29 Abs. 3 | eingefügt | BO/Abl. 24/2016, 40/2017 |
+| 12.05.2016 | 01.01.2018 | Art. 29 Abs. 4 | eingefügt | BO/Abl. 24/2016, 40/2017 |
+| 12.05.2016 | 01.01.2018 | Art. 30 Abs. 1 | geändert | BO/Abl. 24/2016, 40/2017 |
+| 11.11.2016 | 01.01.2018 | Art. 27 Abs. 2, a) | geändert | BO/Abl. 49/2016, 49/2017 |
+| 11.11.2016 | 01.01.2018 | Art. 27 Abs. 3 | eingefügt | BO/Abl. 49/2016, 49/2017 |
+| 11.11.2016 | 01.01.2018 | Art. 34a | eingefügt | BO/Abl. 49/2016, 49/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -471,6 +489,14 @@ CSW BO/Abl. 13/2009, 26/2010
 | Art. 2 Abs. 2 | 13.09.2012 | 01.01.2013 | aufgehoben | BO/Abl. 39/2012, 52/2012 |
 | Titel 2.3 | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 52/2012 |
 | Art. 11 | 13.09.2012 | 01.01.2013 | totalrevidiert | BO/Abl. 39/2012, 52/2012 |
+| Art. 27 Abs. 2, a) | 11.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 49/2017 |
+| Art. 27 Abs. 3 | 11.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 49/2017 |
+| Art. 29 Abs. 1 | 12.05.2016 | 01.01.2018 | geändert | BO/Abl. 24/2016, 40/2017 |
+| Art. 29 Abs. 2 | 12.05.2016 | 01.01.2018 | geändert | BO/Abl. 24/2016, 40/2017 |
+| Art. 29 Abs. 3 | 12.05.2016 | 01.01.2018 | eingefügt | BO/Abl. 24/2016, 40/2017 |
+| Art. 29 Abs. 4 | 12.05.2016 | 01.01.2018 | eingefügt | BO/Abl. 24/2016, 40/2017 |
+| Art. 30 Abs. 1 | 12.05.2016 | 01.01.2018 | geändert | BO/Abl. 24/2016, 40/2017 |
+| Art. 34a | 11.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 49/2017 |
 | Art. 38 Abs. 2 | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 52/2012 |
 | Art. 38 Abs. 2, a) | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 52/2012 |
 | Art. 38 Abs. 2, b) | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 52/2012 |
