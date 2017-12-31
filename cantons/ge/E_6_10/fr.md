@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 10"
 title: "Loi sur la profession d’avocat"
 lang: "fr"
-version: "2017-01-09"
-source: "https://www.lexfind.ch/tolv/174828/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/174829/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31362"
 format: "pdf"
 ---
@@ -48,8 +48,8 @@ droits civils et qui est titulaire du certificat de fin d’apprentissage de cle
 mentionne pour chacun d’eux le nom de son employeur.
 Art. 7 Incompatibilités
 L’exercice de la profession d’avocat est incompatible avec :
-a) la fonction de magistrat du pouvoir judiciaire, à l’exception de celle de juge prud’homme, de juge à la Cour d’appel du pouvoir judiciaire, de juge assesseur et de juge
-suppléant;(6)
+a) la fonction de magistrat du pouvoir judiciaire, à l’exception de celle de juge prud’homme, de juge conciliateur et de juge conciliateur-assesseur du Tribunal des prud’hommes,
+de juge à la Cour d’appel du pouvoir judiciaire, de juge assesseur et de juge suppléant;(14)
 b) les fonctions de notaire et d’huissier judiciaire;
 c) toute activité professionnelle contraire à la dignité du barreau.
 Art. 8 (6) Nomination d’office
@@ -369,7 +369,7 @@ l’Ecole d’avocature. Cette commission sera dissoute de plein droit lorsqu’
 officielles, du 18 septembre 2009, des magistrats du pouvoir judiciaire peuvent siéger au sein de la commission d’examens; en application de l’article 16, alinéa 1, in fine, de la loi sur
 les commissions officielles, du 18 septembre 2009, les magistrats du pouvoir judiciaire ne sont pas rémunérés, sauf pour la préparation et la correction des examens écrits. (2)
 
-Liste des infractions devant être considérées comme graves au sens de l’article 8A (14)
+Liste des infractions devant être considérées comme graves au sens de l’article 8A (15)
 1. CP, art. 111 (meurtre)
 2. CP, art. 112 (assassinat)
 3. CP, art. 113 (meurtre passionnel)
@@ -541,10 +541,12 @@ Entrée en vigueur
 
 15.05.2014
 15.10.2015
+25.11.2016
 09.01.2017
 
 15.05.2014
 19.12.2015
+01.01.2018
 09.01.2017
 
 Modifications :
@@ -566,4 +568,5 @@ a. : 33/2, 38, 41
 n.t. : 41A
 12. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2)
 13. n.t. : 16/1
-14. n.t. : liste des infractions
+14. n.t. : 7/a
+15. n.t. : liste des infractions
