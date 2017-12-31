@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "740.110"
 title: "Dekret über die Gebühren im Geoinformationsbereich"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/740.110/versions/1239/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/740.110/versions/2453/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1552"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>über die Gebühren im Geoinformationsbereich
 
-Vom 24.05.2011 (Stand 01.01.2012)
+Vom 24.05.2011 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -40,7 +40,7 @@ beschliesst:
 
 <sup>1</sup> Die Gebühr besteht aus einer Pauschale von Fr. 100.– pro Bestellung.
 
-<sup>2</sup> Die Gebühr für den direkten Zugriff auf die Daten wird in einem öffentlich-rechtlichen Vertrag geregelt.
+<sup>2</sup> … \*
 
 <sup>3</sup> Für Aufwendungen durch die Abgabestelle, die über die Entgegennahme der Datenbestellung und die Aufklärung über die Qualität hinausgehen, wird eine Gebühr von Fr. 100.– pro Stunde erhoben.
 
@@ -48,7 +48,7 @@ beschliesst:
 
 ###### § 4 Grundsatz
 
-<sup>1</sup> Die Gebühr setzt sich zusammen aus einem Anteil für die Bearbeitung sowie im Bedarfsfall für die Beglaubigung und zusätzliche Aufwendungen.
+<sup>1</sup> Die von den Nachführungsgeometerinnen und Nachführungsgeometern zu erhebende Gebühr setzt sich zusammen aus einem Anteil für die Bearbeitung sowie im Bedarfsfall für die Beglaubigung und zusätzliche Aufwendungen. \*
 
 ###### § 5 Bearbeitungsanteil
 
@@ -68,7 +68,15 @@ beschliesst:
 
 ###### § 8 Direkter Zugriff
 
-<sup>1</sup> Die Gebühr für den direkten Zugriff auf die Daten der amtlichen Vermessung wird in einem öffentlich-rechtlichen Vertrag geregelt.
+<sup>1</sup> … \*
+
+## 3<sup>bis</sup>. Gebühren für die Nutzung von Daten aus dem Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen \*
+
+###### § 8a \* Beglaubigung und Auszug
+
+<sup>1</sup> Die Gebühr für die Beglaubigung von Auszügen aus dem Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen entspricht der bundesrechtlich geregelten Gebühr für die Beglaubigung eines analogen Auszugs der amtlichen Vermessung.
+
+<sup>2</sup> Die von den Nachführungsgeometerinnen und Nachführungsgeometern zu erhebende Gebühr für die Abgabe von Auszügen aus dem Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen beträgt pro Bestellung und Grundstück pauschal Fr. 30.– sowie für jedes weitere Exemplar desselben Auszugs Fr. 5.–.
 
 # 4. Verwaltungsgebühren
 
@@ -120,12 +128,22 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 24.05.2011 | 01.01.2012 | Erlass | Erstfassung | 2011/6-10 |
+| 08.11.2016 | 01.01.2018 | § 3 Abs. 2 | aufgehoben | 2017/8-01 |
+| 08.11.2016 | 01.01.2018 | § 4 Abs. 1 | geändert | 2017/8-01 |
+| 08.11.2016 | 01.01.2018 | § 8 Abs. 1 | aufgehoben | 2017/8-01 |
+| 08.11.2016 | 01.01.2018 | Titel 3<sup>bis</sup>. | eingefügt | 2017/8-01 |
+| 08.11.2016 | 01.01.2018 | § 8a | eingefügt | 2017/8-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.05.2011 | 01.01.2012 | Erstfassung | 2011/6-10 |
+| § 3 Abs. 2 | 08.11.2016 | 01.01.2018 | aufgehoben | 2017/8-01 |
+| § 4 Abs. 1 | 08.11.2016 | 01.01.2018 | geändert | 2017/8-01 |
+| § 8 Abs. 1 | 08.11.2016 | 01.01.2018 | aufgehoben | 2017/8-01 |
+| Titel 3<sup>bis</sup>. | 08.11.2016 | 01.01.2018 | eingefügt | 2017/8-01 |
+| § 8a | 08.11.2016 | 01.01.2018 | eingefügt | 2017/8-01 |
 
 [^1]: SAR 740.100
 [^2]: SR 510.62
