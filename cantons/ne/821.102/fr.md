@@ -1,27 +1,27 @@
 ---
 jurisdiction: "NE"
 number: "821.102"
-title: "Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2017"
+title: "Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2018"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/54759/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/54760/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10298"
 format: "pdf"
 ---
 
 821.102
-16
+14
 novembre
-2016
+2017
 
 Arrêté
 fixant les normes de classification et le montant des
-subsides en matière d'assurance-maladie obligatoire des
-soins pour l'année 2017
+subsides en matière d’assurance-maladie obligatoire des
+soins pour l’année 2018
 
 État au
 er
-1 janvier 2017
+1 janvier 2018
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941) ;
@@ -34,7 +34,7 @@ vu la loi sur l'harmonisation et la coordination des prestations sociales
 (LHaCoPS), du 23 février 20055) ;
 vu le règlement d’exécution de la LHaCoPS (RELHaCoPS), du 18 décembre
 20136) ;
-sur la proposition du conseiller d’État , chef du Département de l'économie et
+sur la proposition du conseiller d'État, chef du Département de l'économie et
 de l'action sociale,
 arrête :
 
@@ -43,8 +43,8 @@ Article premier Les personnes soumises à l'assurance-maladie obligatoire,
 annuelle ; données affiliées auprès d’un assureur autorisé au sens de la législation fédérale, sont
 de référence
 
-classifiées dans le courant de l'année 2017 sur la base des données
-disponibles résultant de leur taxation fiscale 2016.
+classifiées dans le courant de l'année 2018 sur la base des données
+disponibles résultant de leur taxation fiscale 2017.
 
 Cercle des
 bénéficiaires
@@ -57,7 +57,7 @@ pour le paiement de leurs primes, au sens des articles 9 et 10.
 2
 
 Les limites de revenu déterminant par enfant mineur à charge sont identiques
-à l’année 2016 soit :
+à l’année 2017 soit :
 –
 –
 –
@@ -66,14 +66,14 @@ Les limites de revenu déterminant par enfant mineur à charge sont identiques
 –
 
 10'240 francs pour le premier enfant ;
-9'000 francs pour le second ;
+9'000 francs pour second ;
 8'600 francs pour le troisième ;
 7'000 francs pour le quatrième ;
 6'000 francs pour le cinquième ;
 5'000 francs dès le sixième.
 o
 
-FO 2016 N 47
+FO 2017 N 46
 1)
 RS 832.10
 2)
@@ -151,11 +151,11 @@ formation
 initiale
 
 Art. 7 1Par formation initiale, on entend le cycle fondant l'obligation d'entretien
-des parents au sens de l'article 277 du code civil suisse7), dans la mesure où la
+des parents au sens de l'article 277 du code civil suisse, dans la mesure où la
 formation entreprise permet d'accéder au marché du travail.
 2
 
-Est considéré notamment comme formation initiale :
+Est considérée notamment comme formation initiale :
 
 a) la fréquentation d'une école reconnue, sur la base d'un programme d'au
 moins 20 heures d'enseignement hebdomadaires ou tout programme
@@ -165,17 +165,13 @@ professionnelle ;
 c) le programme universitaire complet s'il est suivi régulièrement ;
 d) tous les programmes d'études définies par les Hautes écoles spécialisées
 (HES).
-7)
-
-2
-
-RS 210
-
-821.102
 3
 
 Les cas de rigueur sont réservés.
 
+2
+
+821.102
 Catégories de
 classification
 
@@ -196,73 +192,49 @@ Classifications
 Revenu déterminant
 
 Classification 1
-
+Classification 2
+Classification 3
+Classification 4
+Classification 5
 b) couples
 
-égal ou inf. à Fr. 25'900.–
-
-Classification 2
-
-sup. à Fr. 25'901.–
-
-égal ou inf. à Fr. 28'900.–
-
-Classification 3
-
-sup. à Fr. 28'901.–
-
-égal ou inf. à Fr. 31'800.–
-
-Classification 4
-
-sup. à Fr. 31'801.–
-
-égal ou inf. à Fr. 35'700.–
-
-Classification 5
-
-sup. à Fr. 35'701.–
-
-égal ou inf. à Fr. 38'300.–
-
 Art. 10 Les personnes mariées, en partenariat enregistré ou vivant avec un
-partenaire au sens de l'article 3, alinéa 1, lettre d de la loi sur l'harmonisation et
-la coordination des prestations sociales (LHaCoPS) sont classifiées, selon leur
-revenu déterminant, dans les classifications suivantes :
+partenaire au sens de l'article 3, alinéa 1, lettre d, de la loi sur l'harmonisation
+et la coordination des prestations sociales (LHaCoPS) sont classifiées, selon
+leur revenu déterminant, dans les classifications suivantes :
 Classifications
 
 Revenu déterminant
 
 Classification 1
-
+Classification 2
+Classification 3
+Classification 4
+Classification 5
 c) classification
 OSL
 
-égal ou inf. à Fr. 38'700.–
+égal ou inf. à Fr. 25'900.–
+égal ou inf. à Fr. 28'900.–
+égal ou inf. à Fr. 31'800.–
+égal ou inf. à Fr. 35'700.–
+égal ou inf. à Fr. 38'300.–
 
-Classification 2
+sup. à Fr. 25'901.–
+sup. à Fr. 28'901.–
+sup. à Fr. 31'801.–
+sup. à Fr. 35'701.–
+
+égal ou inf. à Fr. 38'700.–
+égal ou inf. à Fr. 43'200.–
+égal ou inf. à Fr. 47'700.–
+égal ou inf. à Fr. 53'600.–
+égal ou inf. à Fr. 57'400.–
 
 sup. à Fr. 38'701.–
-
-égal ou inf. à Fr. 43'200.–
-
-Classification 3
-
 sup. à Fr. 43'201.–
-
-égal ou inf. à Fr. 47'700.–
-
-Classification 4
-
 sup. à Fr. 47'701.–
-
-égal ou inf. à Fr. 53'600.–
-
-Classification 5
-
 sup. à Fr. 53'601.–
-
-égal ou inf. à Fr. 57'400.–
 
 Art. 11 Les enfants et les jeunes adultes en formation initiale sont classifiés
 dans la classification "OSL" pour autant que le revenu déterminant de l'unité
@@ -270,15 +242,16 @@ dans la classification "OSL" pour autant que le revenu déterminant de l'unité
 suivantes :
 a) un parent seul avec
 Nombre
+Limites de revenu
 d'enfant(s)
+déterminant
 et/ou
 Jeune(s)
 adulte(s) en
 formation
+de Fr.
+à Fr.
 initiale
-
-Limites de revenu
-déterminant
 
 Subside
 pour enfant
@@ -287,10 +260,6 @@ Subside pour
 jeune adulte
 en formation
 initiale
-
-de Fr.
-
-à Fr.
 
 Fr.
 
@@ -302,9 +271,9 @@ Fr.
 
 54'540.–
 
-65.–
+70.–
 
-265.–
+270.–
 
 2
 
@@ -312,22 +281,19 @@ Fr.
 
 63'540.–
 
-65.–
+70.–
 
-265.–
+270.–
 
-3
-
-821.102
 3
 
 66'141.–
 
 72'140.–
 
-65.–
+70.–
 
-265.–
+270.–
 
 4
 
@@ -335,9 +301,9 @@ Fr.
 
 79'140.–
 
-65.–
+70.–
 
-265.–
+270.–
 
 5
 
@@ -345,9 +311,9 @@ Fr.
 
 85'140.–
 
-65.–
+70.–
 
-265.–
+270.–
 
 6
 
@@ -355,19 +321,22 @@ Fr.
 
 90'140.–
 
-65.–
+70.–
 
-265.–
+270.–
 
+3
+
+821.102
 7
 
 89'141.–
 
 95'140.–
 
-65.–
+70.–
 
-265.–
+270.–
 
 8
 
@@ -375,9 +344,9 @@ Fr.
 
 100'140.–
 
-65.–
+70.–
 
-265.–
+270.–
 
 9
 
@@ -385,9 +354,9 @@ Fr.
 
 105'140.–
 
-65.–
+70.–
 
-265.–
+270.–
 
 Subside
 pour enfant
@@ -397,29 +366,25 @@ jeune adulte
 en formation
 initiale
 
+Fr.
+
+Fr.
+
 b) un couple avec
-
-Montants des
-subsides
-
 Nombre
+Limites de revenu
 d'enfant(s)
+déterminant
 et/ou
 Jeune(s)
 adulte(s) en
 formation
+de Fr.
+à Fr.
 initiale
 
-Limites de revenu
-déterminant
-
-de Fr.
-
-à Fr.
-
-Fr.
-
-Fr.
+Montants des
+subsides
 
 1
 
@@ -427,9 +392,9 @@ Fr.
 
 73'640.–
 
-65.–
+70.–
 
-265.–
+270.–
 
 2
 
@@ -437,9 +402,9 @@ Fr.
 
 82'640.–
 
-65.–
+70.–
 
-265.–
+270.–
 
 3
 
@@ -447,9 +412,9 @@ Fr.
 
 91'240.–
 
-65.–
+70.–
 
-265.–
+270.–
 
 4
 
@@ -457,9 +422,9 @@ Fr.
 
 98'240.–
 
-65.–
+70.–
 
-265.–
+270.–
 
 5
 
@@ -467,9 +432,9 @@ Fr.
 
 104'240.–
 
-65.–
+70.–
 
-265.–
+270.–
 
 6
 
@@ -477,9 +442,9 @@ Fr.
 
 109'240.–
 
-65.–
+70.–
 
-265.–
+270.–
 
 7
 
@@ -487,9 +452,9 @@ Fr.
 
 114'240.–
 
-65.–
+70.–
 
-265.–
+270.–
 
 8
 
@@ -497,9 +462,9 @@ Fr.
 
 119'240.–
 
-65.–
+70.–
 
-265.–
+270.–
 
 9
 
@@ -507,12 +472,13 @@ Fr.
 
 124'240.–
 
-65.–
+70.–
 
-265.–
+270.–
 
 Art. 12 1Les montants maximums des subsides, par classification, pour la
-franchise annuelle au sens de l'article 103, alinéa 1 OAMal, sont les suivants :
+franchise annuelle au sens de l'article 103, alinéa 1, OAMal7), sont les
+suivants :
 
 Classification
 
@@ -524,16 +490,16 @@ Classification
 OSL
 Aide sociale
 PC AVS/AI
-
-4
+2
 
 Jeunes
 adultes
-Enfants
 en
-(jusqu'à formation
-18 ans)
+Enfants
+formation
+(jusqu'à
 initiale
+18 ans)
 (de 19 à
 25 ans)
 
@@ -566,50 +532,54 @@ Fr.
 65.–
 65.–
 65.–
-65.–
-100.–
-110.–
+70.–
+105.–
+109.–
 
-265.–
-265.–
-265.–
-265.–
-265.–
-265.–
-440.–
-461.–
+270.–
+270.–
+270.–
+270.–
+270.–
+270.–
+464.–
+478.–
 
 300.–
 215.–
 130.–
 65.–
 32.–
--.440.–
-461.–
+-.464.–
+478.–
 
-265.–
-265.–
-265.–
-265.–
-265.–
-265.–
-440.–
-484.–
+270.–
+270.–
+270.–
+270.–
+270.–
+270.–
+465.–
+503.–
 
 340.–
 240.–
 150.–
 79.–
 37.–
--.440.–
-484.–
-
-821.102
-2
+-.465.–
+503.–
 
 Les montants prévus à l'alinéa 1 sont diminués dans la même mesure que les
 réductions accordées par les assureurs en cas de formes particulières
 d'assurances au sens de l'article 62 LAMal.
+7)
+
+4
+
+RS 832.102
+
+821.102
 3
 
 Les primes des assurés bénéficiaires de l'aide sociale matérielle, dépassant le
@@ -626,7 +596,7 @@ a) classification
 annuelle
 
 Art. 13 1Le revenu déterminant se fonde sur les données disponibles
-résultant de la taxation fiscale 2016 et se compose :
+résultant de la taxation fiscale 2017 et se compose :
 a) du revenu effectif tel qu'il ressort du chiffre 5.5 (colonne revenu) de la
 déclaration fiscale, à l'exclusion de la valeur locative privée (chiffre 4.1), et
 sous seules déductions des cotisations AVS/AI/APG/AC versées par des
@@ -635,9 +605,9 @@ liées au revenu d'une activité dépendante principale (chiffre 6.4), des frais
 pour activité dépendante accessoire (chiffre 6.5) et des pensions
 alimentaires versées au conjoint divorcé et/ou pour enfants (chiffre 6.10).
 Les alinéas 3, 4 et 5 du présent article sont réservés ;
-b) du trente pourcent de la fortune effective selon le chiffre 6.15 (colonne
+b) du trente pourcent de la fortune effective selon le chiffre 6.16 (colonne
 fortune) après déduction de 4'000 francs pour une personne seule, 8'000
-francs pour un couple et 2'000 francs par enfant mineur à charge, mais par
+francs pour un couple et 2'000 francs par enfant mineur à charge, mais, par
 unité économique de référence, au maximum 10'000 francs.
 2
 
@@ -669,11 +639,12 @@ b) les prestations selon la loi fédérale sur les prestations complémentaires 
 l'AVS et à l'AI et les prestations sociales au sens de la loi sur
 l'harmonisation et la coordination des prestations sociales (LHaCoPS), du
 23 février 2005 ;
-c) du trente pourcent de la fortune effective selon le chiffre 6.15 (colonne
-fortune) après déduction de 4'000 francs pour une personne seule, 8'000
+c) du trente pourcent de la fortune effective selon le chiffre 6.16 (colonne
+fortune) après déduction de 4'000 francs pour une personne seule, 8’000
 francs pour un couple et 2'000 francs par enfant mineur à charge, mais, par
 unité économique de référence, au maximum 10'000 francs. La fortune est
 prise en compte en principe à son état au 1er janvier de l'année courante.
+
 5
 
 821.102
@@ -702,45 +673,45 @@ adultes
 
 Art. 16 1Les assurés majeurs, célibataires, veufs, divorcés ou séparés, âgés
 de moins de 25 ans, sans enfant à charge, ainsi que les assurés dont le
-revenu effectif au sens de l’article 13, alinéa 1, lettre a est inférieur à 15'000
+revenu effectif au sens de l’article 13, alinéa 1, lettre a, est inférieur à 15'000
 francs pour une personne seule, 20'000 francs pour un couple, sont classifiés
 dans le groupe des personnes non bénéficiaires.
 2
 
 S’ils entendent néanmoins bénéficier de subsides, compte tenu de leur
 situation personnelle ou familiale, ils peuvent demander une révision de leur
-classification selon la procédure prévue à l’article 23.
+classification selon la procédure prévue à l’article 22.
 3
 
-La limite fixée à l'alinéa 1 est augmentée de 3’000 francs par enfant mineur à
+La limite fixée à l'alinéa 1 est augmentée de 3'000 francs par enfant mineur à
 charge.
 Dates d'effet de la
 classification
 
-Art. 17 1Lorsque la déclaration fiscale 2016 a été déposée par l'assuré dans
+Art. 17 1Lorsque la déclaration fiscale 2017 a été déposée par l'assuré dans
 le délai ordinaire prescrit par le service des contributions, la classification
-prend effet au 1er janvier 2017 si elle est en sa faveur, au 1er du mois suivant si
+prend effet au 1er janvier 2018 si elle est en sa faveur, au 1er du mois suivant si
 elle est en sa défaveur.
 2
 
 Lorsqu'un délai supplémentaire a été accordé par le service des contributions
-pour le dépôt de la déclaration fiscale 2016, la classification prend effet au 1er
-janvier 2017 si elle est en faveur de l'assuré, au 1er avril 2017 si elle est en sa
+pour le dépôt de la déclaration fiscale 2017, la classification prend effet au 1er
+janvier 2018 si elle est en faveur de l'assuré, au 1er avril 2018 si elle est en sa
 défaveur.
 3
 
-Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2016 dans
+Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2017 dans
 le délai ordinaire imparti par le service des contributions sans avoir obtenu de
 ce service un délai supplémentaire, il est classifié d'office dans la catégorie des
-personnes non bénéficiaires avec effet au 1er avril 2017. L'assuré peut
+personnes non bénéficiaires avec effet au 1er avril 2018. L'assuré peut
 demander à bénéficier d'une classification intermédiaire au sens de l'article 18,
 alinéa 3 LILAMal.
 4
 
-Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2016 dans
+Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2017 dans
 le délai supplémentaire accordé par le service des contributions, il est classifié
-d'office dans la classification des personnes non bénéficiaires avec effet au 1er
-avril 2017. L'assuré peut demander à bénéficier d'une classification
+d'office dans la classification des personnes non bénéficiaires avec effet au 1 er
+avril 2018. L'assuré peut demander à bénéficier d'une classification
 intermédiaire au sens de l'article 18, alinéa 3 LILAMal.
 Dates d'effet de la
 classification des
@@ -750,35 +721,38 @@ indépendante
 
 6
 
-Art. 18 La date d'effet du subside prend effet au 1er janvier 2017 et se termine
-le 31 décembre 2017.
+Art. 18 La date d'effet du subside prend effet au 1er janvier 2018 et se termine
+le 31 décembre 2018.
 
 821.102
-Communication de Art. 19 L'office cantonal de l’assurance-maladie (ci-après : OCAM)
+Communication de Art. 19 L'office
+cantonal de l’assurance-maladie (ci-après : OCAM)
 la classification
-communique aux assurés de condition indépendante au sens fiscal leur
+communique
+aux
+assurés de condition indépendante au sens fiscal leur
 annuelle
-éventuelle qualité de bénéficiaires potentiels, dès que les données
+éventuelle qualité de bénéficiaires potentiels dès que les données
 a) assurés
-indépendants déterminantes résultant de leur taxation fiscale 2016 sont établies.
+indépendants déterminantes résultant de leur taxation fiscale 2017 sont établies.
 b) autres assurés
 
 Art. 20 1L'OCAM communique aux assurés bénéficiaires leur classification
-dès que les données déterminantes résultant de leur taxation fiscale 2016 sont
+dès que les données déterminantes résultant de leur taxation fiscale 2017 sont
 établies.
 2
 
-Une liste de mutations est adressée à l’assureur conventionné.
+L’article 31 RALILAMal est réservé.
 
 Comparaison et
 restitution de
 subside
 
 Art. 21 1L'OCAM procède, sur la base des données de la taxation définitive
-2016 rendue par le service des contributions dès l'année 2017, à une
+2017 rendue par le service des contributions dès l'année 2018, à une
 comparaison entre le droit au subside fondé sur la classification résultant des
-données de la déclaration fiscale remplie en 2016 (déclaration 2015) et le droit
-résultant des données de la taxation définitive valable pour l'année 2017.
+données de la déclaration fiscale remplie en 2017 (déclaration 2016) et le droit
+résultant des données de la taxation définitive valable pour l'année 2018.
 2
 
 Lorsque la différence de revenu déterminant résultant de la comparaison
@@ -787,8 +761,8 @@ Dérogation aux
 critères fiscaux
 
 Art. 22 Lors d'une révision de classification, l'OCAM peut déroger aux critères
-fiscaux, ainsi qu’aux critères figurant dans le RELHaCoPS, lorsque leur
-application conduirait à une classification manifestement inéquitable.
+fiscaux, ainsi qu’à ceux du RELHaCoPS, lorsque leur application conduirait à
+une classification manifestement inéquitable.
 
 Formule
 
@@ -801,8 +775,8 @@ pièces justificatives utiles.
 Abrogation
 
 Art. 24 L'arrêté fixant les normes de classification et le montant des subsides
-en matière d'assurance-maladie obligatoire des soins pour l'année 2016, du 11
-novembre 20158), est abrogé.
+en matière d'assurance-maladie obligatoire des soins pour l'année 2017, du 16
+novembre 2016, est abrogé8).
 
 Entrée en vigueur
 et publication
@@ -811,15 +785,16 @@ Art. 25
 
 1
 
-Le présent arrêté entre en vigueur avec effet au 1er janvier 2017.
+Le présent arrêté entre en vigueur avec effet au 1er janvier 2018.
 
 2
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation.
 
 8)
 
-FO 2015 N° 45
+o
+
+FO 2016 N 47
 
 7
