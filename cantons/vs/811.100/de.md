@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.100"
 title: "Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe"
 lang: "de"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/2074/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/2383/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19419"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Ausübung und Beaufsichtigung der Gesundheitsberufe
 
-vom 18.03.2009 (Stand 01.01.2014)
+vom 18.03.2009 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -356,63 +356,21 @@ verordnet:
 
 <sup>1</sup> Im Übrigen verfährt die Kommission nach den Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 (VVRG).
 
-## 3.3 Mediator
+## 3.3 … \*
 
-###### Art. 42 Prinzip und Zweck der Mediation
+###### Art. 42 \* …
 
-<sup>1</sup> Falls der Patient mit einer Gesundheitsfachperson eine Auseinandersetzung wegen der Rechte hat, die ihm das Gesetz gewährt, kann er sich an einen Mediator wenden.
+###### Art. 43 \* …
 
-<sup>2</sup> Der Zweck der Mediation besteht in der Wiederherstellung des Dialogs zwischen den Beteiligten und in der Hilfe bei der Suche nach einer Einigung.
+###### Art. 44 \* …
 
-<sup>3</sup> Die Unabhängigkeit und Unparteilichkeit des Mediators und seines Stellvertreters sind gewährleistet. Der eine und der andere müssen von sich aus oder auf Begehren einer Partei in den Ausstand treten, wenn ein Grund besteht, an ihrer Unparteilichkeit zu zweifeln.
+###### Art. 45 \* …
 
-###### Art. 43 Kompetenzen des Mediators
+###### Art. 46 \* …
 
-<sup>1</sup> In jeder Sprachregion werden vom Staatsrat ein Mediator und ein Stellvertreter für eine Dauer von vier Jahren ernannt.
+###### Art. 47 \* …
 
-<sup>2</sup> Der Mediator und sein Stellvertreter müssen eine spezifische Ausbildung auf dem Gebiet der Mediation absolviert haben und über die Erfahrungen und die menschlichen Qualitäten verfügen, die für die Durchführung der Mediation notwendig sind.
-
-<sup>3</sup> Der Mediator ist zuständig, um jegliche Auseinandersetzung wegen der Verletzung der Patientenrechte zu behandeln, unter Ausschluss der Beschwerden, die lediglich den Betrag der Honorare betreffen.
-
-###### Art. 44 Geheimhaltungspflicht
-
-<sup>1</sup> Der Mediator und sein Stellvertreter sind zur Geheimhaltung über alles verpflichtet, was sich im Laufe einer Mediation ereignet.
-
-<sup>2</sup> Sie können nicht dazu aufgerufen werden, über den Inhalt der Mediation vor einer anderen Behörde Zeugnis abzulegen oder Auskünfte zu erteilen.
-
-<sup>3</sup> Desgleichen können sich die Parteien, die mit der Mediation einverstanden waren, vor einer anderen Behörde nicht darauf berufen, was während der Mediation gesagt wurde.
-
-###### Art. 45 Auslösung der Mediation
-
-<sup>1</sup> Der Patient kann sich schriftlich an den Mediator wenden, um eine Mediation zu beantragen.
-
-<sup>2</sup> Der Brief kann in seinem Namen und mit seiner Zustimmung durch seine Angehörigen verfasst werden. Falls sich der Patient im Spital aufhält, kann er für diesen Schritt die Hilfe des Personals der Anstalt oder Institution beanspruchen.
-
-<sup>3</sup> Ist der Patient verstorben, können seine Angehörigen aufgrund einer Auseinandersetzung, die sie in Verbindung mit diesem Tod mit einer Gesundheitsfachperson haben, eine Mediation beantragen.
-
-###### Art. 46 Verlauf der Mediation
-
-<sup>1</sup> Der Mediator, der von einem Patient angegangen wurde, lädt zunächst jede Partei zu einer individuellen und vertraulichen Sitzung ein.
-
-<sup>2</sup> Sind beide Parteien mit der Weiterführung der Mediation einverstanden, lädt sie der Mediator gemeinsam ein und hilft ihnen dabei, eine allseits annehmbare Lösung für ihre Auseinandersetzung zu finden.
-
-<sup>3</sup> Die Parteien erscheinen persönlich. Sie können nicht von einem Rechtsvertreter unterstützt werden, können sich jedoch von einem Angehörigen begleiten lassen.
-
-<sup>4</sup> Nötigenfalls kann der Mediator mit der Zustimmung beider Parteien die Patientendossiers einsehen, um die Fakten zu klären.
-
-<sup>5</sup> Es steht jeder Partei frei, die Mediation zu einem beliebigen Zeitpunkt abzubrechen.
-
-###### Art. 47 Abschluss der Mediation
-
-<sup>1</sup> Wenn die Parteien zu einer Einigung gelangen, unterzeichnen sie ein Protokoll, das dies bestätigt.
-
-<sup>2</sup> Gelingt es dem Mediator nicht, die Auseinandersetzung zu lösen, übergibt er den Parteien ein Dokument, welches das Misslingen der Mediation festhält und den Patienten über die Möglichkeit informiert, an die Aufsichtskommission oder an andere Instanzen zu gelangen.
-
-###### Art. 48 Entgelt für den Mediator
-
-<sup>1</sup> Das Departement legt die Modalitäten des Entgelts für den Mediator und seinen Stellvertreter näher fest.
-
-<sup>2</sup> Die Mediation ist für beide Parteien unentgeltlich.
+###### Art. 48 \* …
 
 # 4 Übergangs- und Schlussbestimmungen
 
@@ -420,7 +378,17 @@ verordnet:
 
 <sup>1</sup> Die Leistungen, die das Departement oder die Aufsichtskommission, ihre Subkommissionen und der(die) Mediator(en) in Anwendung der vorliegenden Verordnung erbringen, insbesondere für die Erteilung von Bewilligungen und für andere Verfügungen, für Inspektionen und Kontrollen, sowie die Kosten und Auslagen, die durch ein Verfahren verursacht wurden, können Gegenstand einer Gebühr bilden, dessen Betrag vom Staatsrat auf dem Weg eines Beschlusses festgelegt wird, unter Vorbehalt von Absatz 2.
 
-<sup>2</sup> Die Fälle, die von der Aufsichtskommission bezüglich allfälliger Verletzungen von Patientenrechten untersucht werden, sind grundsätzlich unentgeltlich.
+<sup>2</sup> Die Fälle, die von der Aufsichtskommission bezüglich allfälliger Verletzungen von Patientenrechten untersucht werden, sind für die Patienten grundsätzlich unentgeltlich, vorbehalten bleibt leichtfertiges oder mutwilliges Verhalten. \*
+
+<sup>3</sup> Für Gesundheitsfachpersonen wird die erhobene Gebühr für die von der Kommission erteilten Entscheide nach Umfang und Schweregrad der Rechtssachen festgesetzt: \*
+
+- a) bis zu 500 Franken für einfache Rechtssachen;
+- b) 500 bis 1'000 Franken für gewöhnliche Rechtssachen;
+- c) 1'000 bis 2'000 Franken für komplexe Rechtssachen.
+
+Die Kosten der Expertise werden der Gebühr hinzugefügt.
+
+<sup>4</sup> Wenn keine Verletzung der Berufspflichten vorliegt, wird keine Gebühr erhoben. \*
 
 ###### Art. 50 Aufhebungsbestimmungen
 
@@ -454,6 +422,17 @@ CSW BO/Abl. 18/2009
 | 18.12.2013 | 01.01.2014 | Art. 27 Abs. 1 | geändert | BO/Abl. 52/2013 |
 | 18.12.2013 | 01.01.2014 | Art. 27 Abs. 2 | geändert | BO/Abl. 52/2013 |
 | 18.12.2013 | 01.01.2014 | Art. 27 Abs. 3 | geändert | BO/Abl. 52/2013 |
+| 23.08.2017 | 01.01.2018 | Titel 3.3 | aufgehoben | BO/Abl. 47/2017 |
+| 23.08.2017 | 01.01.2018 | Art. 42 | aufgehoben | BO/Abl. 47/2017 |
+| 23.08.2017 | 01.01.2018 | Art. 43 | aufgehoben | BO/Abl. 47/2017 |
+| 23.08.2017 | 01.01.2018 | Art. 44 | aufgehoben | BO/Abl. 47/2017 |
+| 23.08.2017 | 01.01.2018 | Art. 45 | aufgehoben | BO/Abl. 47/2017 |
+| 23.08.2017 | 01.01.2018 | Art. 46 | aufgehoben | BO/Abl. 47/2017 |
+| 23.08.2017 | 01.01.2018 | Art. 47 | aufgehoben | BO/Abl. 47/2017 |
+| 23.08.2017 | 01.01.2018 | Art. 48 | aufgehoben | BO/Abl. 47/2017 |
+| 25.10.2017 | 01.01.2018 | Art. 49 Abs. 2 | geändert | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.01.2018 | Art. 49 Abs. 3 | eingefügt | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.01.2018 | Art. 49 Abs. 4 | eingefügt | BO/Abl. 44/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -471,3 +450,14 @@ CSW BO/Abl. 18/2009
 | Art. 27 Abs. 1 | 18.12.2013 | 01.01.2014 | geändert | BO/Abl. 52/2013 |
 | Art. 27 Abs. 2 | 18.12.2013 | 01.01.2014 | geändert | BO/Abl. 52/2013 |
 | Art. 27 Abs. 3 | 18.12.2013 | 01.01.2014 | geändert | BO/Abl. 52/2013 |
+| Titel 3.3 | 23.08.2017 | 01.01.2018 | aufgehoben | BO/Abl. 47/2017 |
+| Art. 42 | 23.08.2017 | 01.01.2018 | aufgehoben | BO/Abl. 47/2017 |
+| Art. 43 | 23.08.2017 | 01.01.2018 | aufgehoben | BO/Abl. 47/2017 |
+| Art. 44 | 23.08.2017 | 01.01.2018 | aufgehoben | BO/Abl. 47/2017 |
+| Art. 45 | 23.08.2017 | 01.01.2018 | aufgehoben | BO/Abl. 47/2017 |
+| Art. 46 | 23.08.2017 | 01.01.2018 | aufgehoben | BO/Abl. 47/2017 |
+| Art. 47 | 23.08.2017 | 01.01.2018 | aufgehoben | BO/Abl. 47/2017 |
+| Art. 48 | 23.08.2017 | 01.01.2018 | aufgehoben | BO/Abl. 47/2017 |
+| Art. 49 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | BO/Abl. 44/2017 |
+| Art. 49 Abs. 3 | 25.10.2017 | 01.01.2018 | eingefügt | BO/Abl. 44/2017 |
+| Art. 49 Abs. 4 | 25.10.2017 | 01.01.2018 | eingefügt | BO/Abl. 44/2017 |

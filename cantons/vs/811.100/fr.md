@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.100"
 title: "Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe"
 lang: "fr"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/2074/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/2383/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19419"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur l'exercice des professions de la santé et leur surveillance
 
-du 18.03.2009 (état 01.01.2014)
+du 18.03.2009 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -356,63 +356,21 @@ ordonne:
 
 <sup>1</sup> Pour le surplus, la commission procède conformément aux dispositions de la loi sur la procédure et la juridiction administratives du 6 octobre 1976 (LPJA).
 
-## 3.3 Médiateur
+## 3.3 … \*
 
-###### Art. 42 Principe et but de la médiation
+###### Art. 42 \* …
 
-<sup>1</sup> Le patient ayant un différend avec un professionnel de la santé au sujet du respect des droits qui lui sont reconnus par la loi peut s’adresser à un médiateur.
+###### Art. 43 \* …
 
-<sup>2</sup> Le but de la médiation consiste à restaurer le dialogue entre les intéressés et à les aider à trouver une solution à leur différend.
+###### Art. 44 \* …
 
-<sup>3</sup> L’indépendance et l’impartialité du médiateur et de son suppléant sont garanties. L’un et l’autre doivent se récuser, spontanément ou sur demande d’une partie, s’il existe une raison de douter de leur impartialité.
+###### Art. 45 \* …
 
-###### Art. 43 Compétences du médiateur
+###### Art. 46 \* …
 
-<sup>1</sup> Un médiateur ainsi qu’un suppléant sont nommés par le Conseil d’Etat dans chaque région linguistique pour quatre ans.
+###### Art. 47 \* …
 
-<sup>2</sup> Le médiateur et son suppléant doivent avoir suivi une formation spécifique en matière de médiation et disposer de l'expérience et des qualités humaines nécessaires à l'exercice de la médiation.
-
-<sup>3</sup> Le médiateur est compétent pour traiter tout différend relatif à une violation des droits reconnus aux patients, à l'exclusion des plaintes concernant uniquement le montant des honoraires.
-
-###### Art. 44 Devoir de confidentialité
-
-<sup>1</sup> Le médiateur et son suppléant sont tenus à la confidentialité sur tout ce qui se passe au cours d’une médiation.
-
-<sup>2</sup> Ils ne peuvent pas être appelés à témoigner ou à fournir des renseignements sur le contenu de la médiation devant une autre autorité.
-
-<sup>3</sup> De même, les parties qui ont accepté la médiation ne peuvent pas se prévaloir devant une autre autorité de ce qui a été dit durant la médiation.
-
-###### Art. 45 Initiation de la médiation
-
-<sup>1</sup> Le patient peut s’adresser au médiateur par écrit pour solliciter une médiation.
-
-<sup>2</sup> La lettre peut être rédigée en son nom et avec son accord par ses proches. Si le patient est hospitalisé, il peut demander l’aide du personnel de l’établissement ou de l’institution dans cette démarche.
-
-<sup>3</sup> En cas de décès du patient, ses proches peuvent solliciter une médiation pour un différend qui les opposerait à un professionnel de la santé en lien avec ce décès.
-
-###### Art. 46 Déroulement de la médiation
-
-<sup>1</sup> Le médiateur qui a été saisi par un patient convoque d’abord chaque partie à une séance individuelle et confidentielle.
-
-<sup>2</sup> Si les deux parties acceptent de poursuivre la médiation, le médiateur les convoque ensemble et les aide à trouver une solution mutuellement acceptable à leur différend.
-
-<sup>3</sup> Les parties se présentent personnellement. Elles ne peuvent pas être assistées par un mandataire, mais peuvent se faire accompagner d’un proche.
-
-<sup>4</sup> Au besoin, le médiateur peut, avec le consentement des deux parties, consulter les dossiers du patient pour clarifier les faits.
-
-<sup>5</sup> Chaque partie reste libre d’interrompre la médiation en tout temps.
-
-###### Art. 47 Aboutissement de la médiation
-
-<sup>1</sup> Si les parties parviennent à un accord, elles signent un protocole qui en atteste.
-
-<sup>2</sup> Lorsque le médiateur ne parvient pas à résoudre le différend, il remet aux parties un document constatant l’échec de la médiation et informe le patient de la possibilité de saisir la commission de surveillance ou d’autres instances.
-
-###### Art. 48 Indemnisation du médiateur
-
-<sup>1</sup> Le département précise les modalités d’indemnisation du médiateur et de son suppléant.
-
-<sup>2</sup> La médiation est gratuite pour les deux parties.
+###### Art. 48 \* …
 
 # 4 Dispositions transitoires et finales
 
@@ -420,7 +378,17 @@ ordonne:
 
 <sup>1</sup> Les prestations que le département ou que la commission de surveillance, ses sous-commissions et le(s) médiateur(s) fournissent en application de la présente ordonnance, notamment pour la délivrance d’autorisations et autres décisions, pour des inspections et des contrôles ainsi que les frais occasionnés par une procédure et les dépens peuvent faire l’objet d’un émolument dont le montant est fixé par le Conseil d’Etat par voie d'arrêté sous réserve de l’alinéa 2.
 
-<sup>2</sup> Les causes instruites par la commission de surveillance concernant d'éventuelles violations des droits des patients sont en principe gratuites.
+<sup>2</sup> Les causes instruites par la commission de surveillance concernant d'éventuelles violations des droits des patients sont gratuites pour les patients, sous réserve de témérité ou de légèreté. \*
+
+<sup>3</sup> Pour les professionnels de la santé, l'émolument perçu pour les décisions rendues sur instruction de la commission est fixé en fonction de l'ampleur et de la difficulté des causes: \*
+
+- a) jusqu'à 500 francs pour les causes simples;
+- b) 500 à 1'000 francs pour les causes ordinaires;
+- c) 1'000 à 2'000 francs pour les causes complexes.
+
+Les frais d'expertises s'ajoutent à l'émolument.
+
+<sup>4</sup> Aucun émolument n'est perçu lorsqu'aucune violation des devoirs professionnels n'est retenue. \*
 
 ###### Art. 50 Dispositions abrogatoires
 
@@ -454,6 +422,17 @@ RCV BO/Abl. 18/2009
 | 18.12.2013 | 01.01.2014 | Art. 27 al. 1 | modifié | BO/Abl. 52/2013 |
 | 18.12.2013 | 01.01.2014 | Art. 27 al. 2 | modifié | BO/Abl. 52/2013 |
 | 18.12.2013 | 01.01.2014 | Art. 27 al. 3 | modifié | BO/Abl. 52/2013 |
+| 23.08.2017 | 01.01.2018 | Titre 3.3 | abrogé | BO/Abl. 47/2017 |
+| 23.08.2017 | 01.01.2018 | Art. 42 | abrogé | BO/Abl. 47/2017 |
+| 23.08.2017 | 01.01.2018 | Art. 43 | abrogé | BO/Abl. 47/2017 |
+| 23.08.2017 | 01.01.2018 | Art. 44 | abrogé | BO/Abl. 47/2017 |
+| 23.08.2017 | 01.01.2018 | Art. 45 | abrogé | BO/Abl. 47/2017 |
+| 23.08.2017 | 01.01.2018 | Art. 46 | abrogé | BO/Abl. 47/2017 |
+| 23.08.2017 | 01.01.2018 | Art. 47 | abrogé | BO/Abl. 47/2017 |
+| 23.08.2017 | 01.01.2018 | Art. 48 | abrogé | BO/Abl. 47/2017 |
+| 25.10.2017 | 01.01.2018 | Art. 49 al. 2 | modifié | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.01.2018 | Art. 49 al. 3 | introduit | BO/Abl. 44/2017 |
+| 25.10.2017 | 01.01.2018 | Art. 49 al. 4 | introduit | BO/Abl. 44/2017 |
 
 # Tableau des modifications par disposition
 
@@ -471,3 +450,14 @@ RCV BO/Abl. 18/2009
 | Art. 27 al. 1 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
 | Art. 27 al. 2 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
 | Art. 27 al. 3 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
+| Titre 3.3 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
+| Art. 42 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
+| Art. 43 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
+| Art. 44 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
+| Art. 45 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
+| Art. 46 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
+| Art. 47 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
+| Art. 48 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
+| Art. 49 al. 2 | 25.10.2017 | 01.01.2018 | modifié | BO/Abl. 44/2017 |
+| Art. 49 al. 3 | 25.10.2017 | 01.01.2018 | introduit | BO/Abl. 44/2017 |
+| Art. 49 al. 4 | 25.10.2017 | 01.01.2018 | introduit | BO/Abl. 44/2017 |
