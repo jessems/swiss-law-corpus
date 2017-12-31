@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.14"
 title: "Reglement über die Höhere Fachschule für Wirtschaft"
 lang: "de"
-version: "2014-04-18"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.14/versions/1306/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.14/versions/1768/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20076"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Reglement<br>über die Höhere Fachschule für Wirtschaft
 
 (Reglement HFW)
 
-Vom 7. Oktober 2011 (Stand 18. April 2014)
+Vom 7. Oktober 2011 (Stand 1. Januar 2018)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
-gestützt auf § 2 Abs. 1 Bst. f des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^1] und § 6 Bst. c der Delegationsverordnung vom 23. November 1999[^2],
+gestützt auf § 2 Abs. 1 Bst. f des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^1] und § 6 Abs. 1 Ziff. 3 der Delegationsverordnung (DelV) vom 28. November 2017[^2], \*
 
 erlässt folgendes Reglement:
 
@@ -332,12 +332,14 @@ GS 31, 259
 |---|---|---|---|---|
 | 07.10.2011 | 15.10.2011 | Erlass | Erstfassung | GS 31, 259 |
 | 14.04.2014 | 18.04.2014 | § 30 Abs. 1 | geändert | GS 2014/012 |
+| 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/076 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.10.2011 | 15.10.2011 | Erstfassung | GS 31, 259 |
+| Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/076 |
 | § 30 Abs. 1 | 14.04.2014 | 18.04.2014 | geändert | GS 2014/012 |
 
 [^1]: BGS 413.11
