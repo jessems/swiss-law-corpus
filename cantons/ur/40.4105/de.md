@@ -3,31 +3,31 @@ jurisdiction: "UR"
 number: "40.4105"
 title: "GEWÄSSERNUTZUNGSVERORDNUNG"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/89774/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/89778/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18107"
 format: "pdf"
 ---
 
 40.4105
 GEWÄSSERNUTZUNGSVERORDNUNG (GNV)
-(vom 11. November 1992; Stand am 1. Januar 2015)
+(vom 11. November 1992; Stand am 1. Januar 2018)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 47 des Gewässernutzungsgesetzes 1 ,
+gestützt auf Artikel 47 des Gewässernutzungsgesetzes1,
 beschliesst:
 1. Abschnitt:
 
 Zweck und Gegenstand
 
 Artikel 1
-Verordnung führt das Gewässernutzungsgesetz 2 näher aus und
+1 Diese Verordnung führt das Gewässernutzungsgesetz näher aus und
+
 ergänzt es, soweit es die Nutzung der öffentlichen Kantonsgewässer und
 des öffentlichen Grundwassers regelt.
 2 Für öffentliche Korporationsgewässer und private Gewässer gilt diese
-Verordnung nur, wo das ausdrücklich vorgesehen ist.
-1 Diese
 
+Verordnung nur, wo das ausdrücklich vorgesehen ist.
 2. Abschnitt:
 
 Das Konzessionsverfahren
@@ -38,91 +38,105 @@ Konzessionsgesuch
 
 1 Der Bewerber, der ein öffentliches Kantonsgewässer oder ein öffentliches
 
-Grundwasser über den Gemeingebrauch hinaus nutzen will, hat dem Regierungsrat ein Konzessionsgesuch mit allen erforderlichen Angaben und genügender Anzahl einzureichen.
+Grundwasser über den Gemeingebrauch hinaus nutzen will, hat dem Regierungsrat ein Konzessionsgesuch mit allen erforderlichen Angaben und
+genügender Anzahl einzureichen.
 2 Das Gesuch muss insbesondere Angaben enthalten über:
-a) die Person des Gesuchstellers;
-b) den Zweck der beantragten Konzession:
-c) die Beschreibung und die Pläne der geplanten Anlagen, Bauten und Einrichtungen;
-d) den Betrieb der Anlage.
-3 Konzessionsgesuche zur Nutzung der Wasserkraft oder zur Pumpspeicherung müssen zudem Angaben enthalten über:
-a) den künftigen Werkeigentümer und Betreiber der Wasserkraftanlagen;
-___________
-1
-2
 
-RB 40.4101
+a) die Person des Gesuchstellers;
+b) den Zweck der beantragten Konzession;
+c) die Beschreibung und die Pläne der geplanten Anlagen, Bauten und
+Einrichtungen;
+d) den Betrieb der Anlage.
+
+1
+
 RB 40.4101
 
 1
 
 40.4105
+3 Konzessionsgesuche zur Nutzung der Wasserkraft oder zur Pumpspeiche-
+
+rung müssen zudem Angaben enthalten über:
+a) den künftigen Werkeigentümer und Betreiber der Wasserkraftanlagen;
 b) die Bezeichnung der zu nutzenden Gewässerstrecke mit Angaben über
-das Gefälle, die Wassermenge, die zu gewinnende Kraft, die Restwassermenge, die Art der Ausnützung und die Zweckbestimmung der erzeugten Energie;
+das Gefälle, die Wassermenge, die zu gewinnende Kraft, die Restwassermenge, die Art der Ausnützung und die Zweckbestimmung der
+erzeugten Energie;
 c) den Ausweis über die Finanzierung der Anlage;
 d) den Abschluss einer genügenden Haftpflichtversicherung.
-4 Konzessionsgesuche zur Wasser- oder Wärmeentnahme aus dem
-Grundwasser oder aus einem Oberflächengewässer müssen zudem Angaben enthalten über:
-a) das Gewässer, das genutzt werden will (wie Parzellennummer und Situationsplan, Koordinaten der vorgesehenen Standorte des Entnahmeund des Rückgabebauwerkes);
+
+4 Konzessionsgesuche zur Wasser- oder Wärmeentnahme aus dem Grund-
+
+wasser oder aus einem Oberflächengewässer müssen zudem Angaben
+enthalten über:
+a) das Gewässer, das genutzt werden will (wie Parzellennummer und
+Situationsplan, Koordinaten der vorgesehenen Standorte des Entnahmeund des Rückgabebauwerkes);
 b) bei Wärmepumpen die maximale Leistung am Verdampfer, den Verwendungszweck der entzogenen Wärme, die Gebäudeart, die Energiekennzahl des Gebäudes und die Anzahl der betroffenen Wohnungen;
 c) bei Wasserentnahmen die maximale und die jährliche Entnahmemenge,
 die Art der Wasserfassung sowie die Ableitung des Wassers und die
 vorgesehene Art der Bohrung.
 5 Der Regierungsrat kann weitere Angaben und Unterlagen verlangen.
-Artikel 2a 3
+
+Artikel 2a2
 
 Formelle Prüfung der Gesuchunterlagen
 
-1 Stellt
+1 Stellt der Regierungsrat formelle Mängel fest, weist er das Gesuch zur
 
-der Regierungsrat formelle Mängel fest, weist er das Gesuch zur
 Verbesserung zurück. Er setzt eine angemessene Frist mit dem Hinweis,
 dass das Gesuch als zurückgezogen gilt, wenn es nicht innert Frist bei ihm
 wieder eingereicht wird.
 2 Er tritt auf ein wieder eingereichtes, formell nach wie vor mangelhaftes
+
 Gesuch nicht ein.
-Artikel 2b 4
+Artikel 2b3
 
 Vorentscheid
 
-1 Der Regierungsrat kann zu wichtigen konzessionsrechtlichen Fragen ei-
+1 Der Regierungsrat kann zu wichtigen konzessionsrechtlichen Fragen
 
-nen Vorentscheid treffen, wenn er für die Erteilung der Konzession zuständig ist. Andernfalls unterbreitet er die Fragen mit seinem Bericht und Antrag
-dem Landrat.
-2 Ein Vorentscheid ist für die darin behandelten Fragen verbindlich. Vorbehalten bleibt in jedem Fall die Einhaltung der gesetzlichen und insbesondere
-der umweltrechtlichen und energiewirtschaftlichen Rahmenbedingungen,
-die im ordentlichen Verfahren zu klären sind.
-___________
+einen Vorentscheid treffen, wenn er für die Erteilung der Konzession
+
+Eingefügt durch LRB vom 19. November 2014; in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 28. November 2014).
 3
-
 Eingefügt durch LRB vom 19. November 2014; in Kraft gesetzt auf den 1. Januar 2015
 (AB vom 28. November 2014).
-4
-Eingefügt durch LRB vom 19. November 2014; in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 28. November 2014).
+2
 
 2
 
 40.4105
-Artikel 2c 5
+zuständig ist. Andernfalls unterbreitet er die Fragen mit seinem Bericht und
+Antrag dem Landrat.
+2 Ein Vorentscheid ist für die darin behandelten Fragen verbindlich. Vorbe-
+
+halten bleibt in jedem Fall die Einhaltung der gesetzlichen und insbesondere
+der umweltrechtlichen und energiewirtschaftlichen Rahmenbedingungen,
+die im ordentlichen Verfahren zu klären sind.
+Artikel 2c4
 
 Konkurrenzsituation bei Konzessionsgesuchen zur Nutzung
 der Wasserkraft oder zur Pumpspeicherung
 a) Veröffentlichung des Gesuchseingangs
 
-1 Der Eingang eines Gesuchs für die Erteilung und Erneuerung einer Kon-
+1 Der Eingang eines Gesuchs für die Erteilung und Erneuerung einer
 
-zession zur Nutzung der Wasserkraft oder zur Pumpspeicherung, auf das
-eingetreten werden kann, wird veröffentlicht.
+Konzession zur Nutzung der Wasserkraft oder zur Pumpspeicherung, auf
+das eingetreten werden kann, wird veröffentlicht.
 2 Die Veröffentlichung enthält insbesondere:
+
 a) die betroffene Gewässerstrecke;
-b) den Hinweis, dass weitere Konzessionsgesuche für die gleiche Gewässerstrecke innert einer Frist von 180 Tagen bei der zuständigen Direktion 6 eingereicht werden können;
+b) den Hinweis, dass weitere Konzessionsgesuche für die gleiche Gewässerstrecke innert einer Frist von 180 Tagen bei der zuständigen Direktion5 eingereicht werden können;
 c) die einzureichenden Angaben und Unterlagen;
 d) den Hinweis, dass auf konkurrierende Konzessionsgesuche, die nicht
-innert der Frist von 180 Tagen mit den bezeichneten Angaben und Unterlagen eingereicht werden, nicht eingetreten wird.
+innert der Frist von 180 Tagen mit den bezeichneten Angaben und
+Unterlagen eingereicht werden, nicht eingetreten wird.
 3 Wer ein verspätetes Gesuch einreicht, verwirkt jeden Anspruch auf weitere
+
 Amtshandlungen. Für fristgerecht, aber unvollständig eingereichte Gesuche
 bleibt das Verfahren nach Artikel 2a vorbehalten.
-Artikel 2d 7
+Artikel 2d6
 
 b) Vereinigung der Verfahren
 
@@ -130,49 +144,78 @@ b) Vereinigung der Verfahren
 
 rende Konzessionsgesuche ein, auf die eingetreten werden kann, werden
 die Verfahren vereinigt.
-2 Die zuständige Direktion 8 verlangt von jeder Bewerberin oder jedem Bewerber einen anteilsmässigen Kostenvorschuss in der Höhe der für den
-Konkurrenzentscheid zu erwartenden Gebühren und Barauslagen. Bei Konzessionserteilung wird er nicht an die Konzessionsgebühren angerechnet.
-3 Wird der Kostenvorschuss nicht innert der gesetzten Frist geleistet, verwirkt die Bewerberin oder der Bewerber jeden Anspruch auf weitere Amtshandlungen.
-Artikel 2e 9
+2 Die zuständige Direktion7 verlangt von jeder Bewerberin oder jedem
 
-c) Konkurrenzentscheid
+Bewerber einen anteilsmässigen Kostenvorschuss in der Höhe der für den
+Konkurrenzentscheid zu erwartenden Gebühren und Barauslagen. Bei
 
-1 Der Vorzug gebührt der Bewerberin oder dem Bewerber, deren oder des-
-
-sen Vorhaben dem öffentlichen Wohl in grösserem Masse dient oder, falls
-mehrere Vorhaben dem öffentlichen Wohl gleichermassen dienen, der Be___________
+Eingefügt durch LRB vom 19. November 2014; in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 28. November 2014).
 5
-
-Eingefügt durch LRB vom 19. November 2014; in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 28. November 2014).
+Baudirektion; siehe Organisationsreglement (RB 2.3322).
 6
-Baudirektion; siehe Organisationsreglement (RB 2.3322).
+Eingefügt durch LRB vom 19. November 2014; in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 28. November 2014).
 7
-Eingefügt durch LRB vom 19. November 2014; in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 28. November 2014).
-8
 Baudirektion; siehe Organisationsreglement (RB 2.3322).
-9
-Eingefügt durch LRB vom 19. November 2014; in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 28. November 2014).
+4
 
 3
 
 40.4105
-werberin oder dem Bewerber, durch deren oder dessen Vorhaben für die
+Konzessionserteilung wird er nicht an die Konzessionsgebühren
+angerechnet.
+3 Wird der Kostenvorschuss nicht innert der gesetzten Frist geleistet,
+
+verwirkt die Bewerberin oder der Bewerber jeden Anspruch auf weitere
+Amtshandlungen.
+Artikel 2e8
+
+c) Konkurrenzentscheid
+
+1 Der Vorzug gebührt der Bewerberin oder dem Bewerber, deren oder
+
+dessen Vorhaben dem öffentlichen Wohl in grösserem Masse dient oder,
+falls mehrere Vorhaben dem öffentlichen Wohl gleichermassen dienen, der
+Bewerberin oder dem Bewerber, durch deren oder dessen Vorhaben für die
 wirtschaftliche Ausnutzung des Gewässers am besten gesorgt ist.
 2 Für die Bestimmung des öffentlichen Wohls sind die Auswirkungen des
-Vorhabens auf die nachhaltige Entwicklung in den vier Dimensionen Umwelt, Wirtschaft, Gesellschaft und Beteiligung der öffentlichen Hand massgebend.
+
+Vorhabens auf die nachhaltige Entwicklung in den vier Dimensionen
+Umwelt, Wirtschaft, Gesellschaft und Beteiligung der öffentlichen Hand
+massgebend.
+
 3 Die wirtschaftliche Ausnutzung des Gewässers bestimmt sich anhand der
+
 Aspekte der Stromproduktion (GWh/a), der bedarfsgerechten Energieerzeugung (Anteil Winter- oder Spitzenstrom in GWh/a), der Energieeffizienz
 (kWh/m Restwasserstrecke) und der spezifischen Wertschöpfung (Quotient
 aus Marktpreis in Rp./kWh und Gestehungskosten in Rp./kWh).
-4 Projektänderungen werden bis zum Konkurrenzentscheid nicht berücksichtigt.
-5 Der Regierungsrat entscheidet nach Anhörung der landrätlichen Baukommission darüber, welcher Bewerberin oder welchem Bewerber der Vorzug
-gegeben wird. Im gleichen Entscheid werden die übrigen Gesuche abgewiesen. Erweisen sich Vorhaben als gleichwertig, so entscheidet der Landrat, wenn er für die Erteilung der Konzession zuständig ist.
-6 Das Konzessionsverfahren wird nach dem Konkurrenzentscheid fortgesetzt, es sei denn, das Verwaltungsgericht habe einer dagegen eingereichten Verwaltungsgerichtsbeschwerde die aufschiebende Wirkung erteilt.
+4 Projektänderungen werden bis zum Konkurrenzentscheid nicht berück-
+
+sichtigt.
+
+5 Der Regierungsrat entscheidet nach Anhörung der landrätlichen Baukom-
+
+mission darüber, welcher Bewerberin oder welchem Bewerber der Vorzug
+gegeben wird. Im gleichen Entscheid werden die übrigen Gesuche
+abgewiesen. Erweisen sich Vorhaben als gleichwertig, so entscheidet der
+Landrat, wenn er für die Erteilung der Konzession zuständig ist.
+6 Das Konzessionsverfahren wird nach dem Konkurrenzentscheid fortge-
+
+setzt, es sei denn, das Verwaltungsgericht habe einer dagegen
+eingereichten Verwaltungsgerichtsbeschwerde die aufschiebende Wirkung
+erteilt.
 7 Die Argumente für den Konkurrenzentscheid sind im Konzessionsantrag
+
 an den Landrat umfassend darzulegen.
+
+Eingefügt durch LRB vom 19. November 2014; in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 28. November 2014).
+8
+
+4
+
+40.4105
 Artikel 3
 
 Auflage- und Einspracheverfahren
@@ -181,10 +224,15 @@ Auflage- und Einspracheverfahren
 
 der betroffenen Gemeinde auf und veröffentlicht die Auflage im Amtsblatt
 mit dem Hinweis, dass dagegen innert dreissig Tagen bei der entscheidenden Behörde Einsprache erhoben werden kann.
-2 Privatrechtliche Einsprachen entscheidet der zuständige Landgerichtspräsident. Er kann den Einsprecher auf den ordentlichen Klageweg verweisen,
+
+2 Privatrechtliche Einsprachen entscheidet der zuständige Landgerichtsprä-
+
+sident. Er kann den Einsprecher auf den ordentlichen Klageweg verweisen,
 wenn dessen Ansprüche nicht klar ausgewiesen sind.
+
 3 Öffentlich-rechtliche Einsprachen entscheidet der Regierungsrat nach den
-Bestimmungen der Organisationsverordnung 10 .
+
+Bestimmungen der Organisationsverordnung9.
 Artikel 4
 
 Entscheid und Konzessionsurkunde
@@ -193,26 +241,20 @@ Entscheid und Konzessionsurkunde
 
 über das Konzessionsgesuch, wenn er hiefür zuständig ist. Andernfalls leitet
 er es mit seinem Bericht und Antrag dem Landrat weiter.
-2 Ist die Konzession rechtsgültig erteilt, erhält der Konzessionär eine Konzessionsurkunde, die Art und Umfang des Nutzungsrechtes, die Pflichten
-des Konzessionärs und die verfügten Auflagen und Bedingungen enthält.
-___________
-10
+2 Ist die Konzession rechtsgültig erteilt, erhält der Konzessionär eine
 
-4
-
-RB 2.3321
-
-40.4105
-Ein Konzessionsvertrag, der von der Konzessionsbehörde genehmigt worden ist, gilt als Konzessionsurkunde.
+Konzessionsurkunde, die Art und Umfang des Nutzungsrechtes, die
+Pflichten des Konzessionärs und die verfügten Auflagen und Bedingungen
+enthält. Ein Konzessionsvertrag, der von der Konzessionsbehörde genehmigt worden ist, gilt als Konzessionsurkunde.
 Artikel 5
 
 Vereinfachtes Verfahren
 
-1 Der Regierungsrat kann für kleinere Konzessionen, die er erteilt, ein ver-
+1 Der Regierungsrat kann für kleinere Konzessionen, die er erteilt, ein
 
-einfachtes Verfahren anordnen, wenn dadurch keine Privatrechtsansprüche
-beeinträchtigt werden.
+vereinfachtes Verfahren anordnen, wenn dadurch keine Privatrechtsansprüche beeinträchtigt werden.
 2 Auf das Auflage- und Einspracheverfahren kann er jedoch nur verzichten,
+
 wenn mit Sicherheit feststeht, dass keine Interessen einspracheberechtigter
 Dritter verletzt werden oder wenn diesen schriftlich Gelegenheit eingeräumt
 wird, Einsprache zu erheben.
@@ -222,6 +264,14 @@ Bewilligungsverfahren
 
 Artikel 6
 Die Bestimmungen über das Konzessionsverfahren sind auf das Bewilligungsverfahren sinngemäss anzuwenden.
+
+9
+
+RB 2.3321
+
+5
+
+40.4105
 4. Abschnitt:
 
 Bau und Betrieb der Anlagen
@@ -230,46 +280,107 @@ Artikel 7
 
 Bauausführung
 
-1 Die Bauten, Anlagen und weiteren Einrichtungen sind nach den genehmig-
+1 Die Bauten, Anlagen und weiteren Einrichtungen sind nach den geneh-
 
-ten Plänen und nach den in der Konzessionsurkunde enthaltenen Bedingungen und Auflagen zu erstellen. Die bereinigten Ausführungspläne sind
-ein Jahr nach der Inbetriebnahme des Werkes der zuständigen Direktion 11
+migten Plänen und nach den in der Konzessionsurkunde enthaltenen Bedingungen und Auflagen zu erstellen. Die bereinigten Ausführungspläne sind
+ein Jahr nach der Inbetriebnahme des Werkes der zuständigen Direktion 10
 abzugeben.
 2 Jede Änderung der konzessionierten Bauten, Anlagen und Einrichtungen
+
 bedarf der Bewilligung des Regierungsrates. Bei wesentlichen Änderungen
 ist ein neues Konzessionsverfahren durchzuführen.
-3 Bewilligungen nach besonderen Vorschriften, insbesondere die Baubewilligung, bleiben vorbehalten.
+3 Bewilligungen nach besonderen Vorschriften, insbesondere die Baubewilli-
+
+gung, bleiben vorbehalten.
 Artikel 8
 
 Aufsicht
 
-1 Die zuständige Direktion 12 beaufsichtigt den Bau der Anlagen, soweit die
+1 Die zuständige Direktion11 beaufsichtigt den Bau der Anlagen, soweit die
 
 Konzession betroffen ist.
+
 2 Sie wacht darüber, dass der verleihungsgemässe Zustand während der
+
 Dauer des Betriebes aufrechterhalten wird. Die Anlagen müssen dauernd
 den Vorschriften des Bundes und des Kantons entsprechen.
-___________
-11
-12
+3 Der Konzessionär hat der zuständigen Direktion 12 die zur Kontrolle
 
-Baudirektion, siehe Organisationsreglement (RB 2.3322).
-Baudirektion, siehe Organisationsreglement (RB 2.3322).
-
-5
-
-40.4105
-3 Der Konzessionär hat der zuständigen Direktion 13
-
-die zur Kontrolle notwendigen Angaben, wie Messergebnisse und dergleichen, zu liefern.
-
+notwendigen Angaben, wie Messergebnisse und dergleichen, zu liefern.
 Artikel 9
 
 Besondere Massnahmen
 
-Die zuständige Direktion 14 kann jederzeit die erforderlichen Massnahmen
+Die zuständige Direktion13 kann jederzeit die erforderlichen Massnahmen
 anordnen, um erhebliche Schäden oder Gefährdungen zu verhüten oder zu
 beseitigen, die mit dem Betrieb der Anlagen zusammenhängen.
+
+Baudirektion, siehe Organisationsreglement (RB 2.3322).
+Baudirektion, siehe Organisationsreglement (RB 2.3322).
+Baudirektion, siehe Organisationsreglement (RB 2.3322).
+13
+Baudirektion, siehe Organisationsreglement (RB 2.3322).
+10
+11
+12
+
+6
+
+40.4105
+4a. Abschnitt:14 Verfahren der Restwertanerkennung
+Artikel 9a
+
+Gesuch
+
+1 Der Konzessionär, der im Hinblick auf den Heimfall für eine Modernisie-
+
+rungs- oder Erweiterungsinvestition eine Restwertanerkennung erreichen
+will, hat der zuständigen Direktion15 ein schriftliches Gesuch um Restwertanerkennung mit allen erforderlichen Angaben einzureichen.
+2 Das Gesuch muss insbesondere enthalten:
+
+a) ausführliche Projektunterlagen der geplanten Modernisierungs- oder
+Erweiterungsinvestitionen;
+b) vollständige Liste der Anlagenteile inklusive der Baukosten; aufgeteilt in
+anrechenbare und nicht anrechenbare Investitionen, der branchenüblichen Abschreibedauer und des Restwerts; Kostengenauigkeit gemäss
+Projektstand;
+c) falls eine Bereinigung des Geldwerts vorgesehen ist, sind zusätzlich der
+Kostenindex und der Rechenmodus aufzuführen.
+3 Der Konzessionsgeber kann weitere Angaben und Unterlagen verlangen.
+
+Artikel 9b
+
+Zuständigkeit
+
+Die Konzessionsbehörde ist zuständig, die Restwertvereinbarung mit dem
+Konzessionär abzuschliessen und die entsprechenden finanziellen
+Verpflichtungen einzugehen.
+Artikel 9c
+
+Anrechenbarkeit
+
+1 Die materielle Anrechenbarkeit von Modernisierungs- oder Erweiterungsin-
+
+vestitionen richtet sich nach der bundesrechtlichen Heimfallsordnung,
+soweit die Wasserrechtskonzession nichts anderes vorsieht.
+
+2 Die effektiv anrechenbaren Investitionen ergeben sich anhand der detail-
+
+lierten Bauabrechnung nach Inbetriebnahme der Anlage.
+
+3 Übersteigen die tatsächlichen Kosten die anerkannten Restwerte, so sind
+
+für die vollständige Anerkennung die Mehrkosten zu begründen und erneut
+vorzulegen.
+
+Eingefügt durch LRB vom 6. September 2017, in Kraft gesetzt auf den 1. Januar 2018
+(AB vom 15. September 2017).
+15
+Baudirektion, siehe Organisationsreglement (RB 2.3322).
+14
+
+7
+
+40.4105
 5. Abschnitt:
 
 Schlussbestimmungen
@@ -281,40 +392,34 @@ Vollzug
 1 Der Regierungsrat vollzieht diese Verordnung.
 2 Im Rahmen des Organisationsrechts kann der Regierungsrat Befugnisse,
 
-die ihm diese Verordnung überträgt, im Einzelfall oder allgemein der zuständigen Direktion 15 übertragen.
+die ihm diese Verordnung überträgt, im Einzelfall oder allgemein der zuständigen Direktion16 übertragen.
 Artikel 11
 
 Aufhebung bisherigen Rechts
 
 Die kantonale Vollziehungsverordnung zum Bundesgesetz über die Nutzbarmachung der Wasserkraft wird aufgehoben.
 Artikel 12
-...
 
 Änderung bisherigen Rechts
 
-16
+...
+
+17
 
 Artikel 13
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt 17 .
-
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt 18.
 Im Namen des Landrates
 Der Präsident: Dr. Hansheiri Inderkum
 Der Kanzleidirektor: Dr. Peter Huber
 
-___________
-13
-
 Baudirektion, siehe Organisationsreglement (RB 2.3322).
-Baudirektion, siehe Organisationsreglement (RB 2.3322).
-15
-Baudirektion, siehe Organisationsreglement (RB 2.3322).
+Die Änderung wurde in den betreffenden Erlass eingefügt.
+18
+Vom Regierungsrat in Kraft gesetzt auf den 1. April 1993.
 16
-Die Änderung wurde in den betreffenden Erlass eingefügt
 17
-Vom Regierungsrat in Kraft gesetzt auf den 1. April 1993
-14
 
-6
+8
