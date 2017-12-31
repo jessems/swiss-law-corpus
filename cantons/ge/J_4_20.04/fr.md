@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 20.04"
 title: "Règlement relatif au remboursement des frais de maladie et des frais résultant de l'invalidité en matière de prestations complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/180072/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/180073/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31907"
 format: "pdf"
 ---
@@ -81,15 +81,15 @@ b) le coût des soins répercutés sur le bénéficiaire en application de l’a
 Art. 9 Assurance avec franchise à option
 Si une personne opte pour une assurance avec une franchise plus élevée au sens de l’article 93 de l’ordonnance sur l’assurance-maladie, la participation aux coûts remboursée s’élève
 à 1 000 F par année au maximum.
-Art. 10 Frais de traitement dentaire
-1 Les frais de traitement dentaire sont remboursés dans la mesure où il s’agit d’un traitement simple, économique et adéquat. Les alinéas 3 et 4 sont réservés.
-2 Le tarif de l’assurance-accidents, de l’assurance militaire et de l’assurance-invalidité (tarif AA/AM/AI) est déterminant pour le remboursement des honoraires des prestations dentaires
-et pour le remboursement des travaux de technique dentaire.
-3 Si le coût d’un traitement dentaire (frais de laboratoire de technique dentaire inclus) risque, selon toute vraisemblance, de dépasser 3 000 F, un devis doit être adressé au service
-avant le début du traitement.
-4 Si le coût d’un traitement dentaire s’est élevé à plus de 3 000 F sans approbation préalable du devis, le montant maximal du remboursement se limite en principe à ce montant. Il peut
+Art. 10(3) Frais de traitement dentaire
+1 Les frais de traitement dentaire sont remboursés par le service dans la mesure où il s’agit d’un traitement simple, économique et adéquat. Les alinéas 2 à 6 sont réservés.
+2 Les honoraires des prestations dentaires et des travaux de technique dentaire sont remboursés par le service sur la base du catalogue de prestations reconnu par les assurances
+AA/AM/AI et à une valeur fixe du point arrêtée à 85 centimes, soit 85% du tarif dentaire AA/AM/AI. Les frais de traitement dentaire qui ne sont pas pris en charge par le service ne
+peuvent être répercutés sur le bénéficiaire des prestations complémentaires à l’AVS et à l’AI.
+3 Si le coût d’un traitement dentaire (frais de laboratoire de technique dentaire inclus) dépasse 1 500 F, un devis doit être adressé au service avant le début du traitement.
+4 Si le coût d’un traitement dentaire s’est élevé à plus de 1 500 F sans approbation préalable du devis, le montant maximal du remboursement se limite en principe à ce montant. Il peut
 exceptionnellement dépasser ce montant si le bénéficiaire démontre a posteriori que le remboursement sollicité correspond à un traitement simple, économique et adéquat.
-5 Les devis et factures à présenter doivent être conformes aux positions tarifaires du tarif AA/AM/AI.
+5 Les devis et factures à présenter doivent être conformes aux prescriptions de l’alinéa 2.
 6 Les frais inhérents à l’établissement du devis sont imputés au montant destiné au remboursement des frais de maladie et d’invalidité.
 Art. 11 Frais pour produits diététiques
 Les frais supplémentaires dûment établis, occasionnés par un régime alimentaire prescrit par un médecin et indispensable à la survie de la personne concernée, sont considérés
@@ -178,6 +178,12 @@ Chapitre IV Dispositions finales et transitoires
 Art. 22 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2011.
 
+Art. 23(3) Dispositions transitoires
+Modification du 13 décembre 2017
+
+Le remboursement des frais de traitement dentaire pour les traitements dont les devis ont été préalablement approuvés par le service, mais qui n’ont pas encore été effectués ni
+facturés avant l’entrée en vigueur de la présente modification s’effectue d’après l’ancien droit.
+
 RSG
 
 Intitulé
@@ -200,12 +206,15 @@ vigueur
 27.06.2012
 01.11.2012
 25.06.2014
+13.12.2017
 
 01.11.2012
 01.11.2012
 02.07.2014
+01.01.2018
 
 Modifications et commentaire :
 1. n.t. : 5°cons.
 a. changement de la référence du règlement (anc. J 7 10.05)
 2. n.t. : 1/3, 17/2
+3. n. : 23; n.t. : 10
