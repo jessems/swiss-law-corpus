@@ -3,403 +3,193 @@ jurisdiction: "GR"
 number: "494.300"
 title: "Gesetz über die Förderung der Kultur"
 lang: "rm"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/46229/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/263131/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8648"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-494.300
+Lescha davart la promoziun da la cultura (LPC)
 
-Lescha per promover la cultura (LPC)
-dals 28-09-1997 (versiun dals 01-12-2012)
+dals 15-02-2017 (versiun dals 01-01-2018)
 
-acceptada dal pievel ils 28 da settember 19971)
+Il cussegl grond dal chantun Grischun[^1],
 
-1. Disposiziuns generalas
-Art. 1
-Intent
-1
-Il chantun e las vischnancas promovan en il rom da lur cumpetenza la vita culturala
-dal Grischun.
-2
-Il chantun resguarda en quest connex la varietad culturala e linguistica da las
-differentas regiuns e da las gruppas da populaziun.
-Art. 2
-Princips da la promoziun chantunala da la cultura
-1
-Il chantun po sustegnair cun contribuziuns unicas vischnancas, autras corporaziuns
-da dretg public, instituziuns e persunas privatas en lur stentas per promover la lavur
-culturala, l'intermediaziun da la cultura sco er la perscrutaziun e la tgira da l'ierta
-culturala. *
-2
-En il rom dals credits deliberads paja el contribuziuns periodicas annualas a las
-instituziuns culturalas elegidas.
-3
-El maina atgnas instituziuns culturalas.
-4
-El sustegna las stentas interchantunalas ed internaziunalas per la collavuraziun
-culturala e promova il barat cultural.
-5
-Instituziuns, occurrenzas e projects che han oravant tut la finamira da rendita, na
-survegnan naginas contribuziuns.
-6
-Cumpareglià cun prestaziuns da persunas privatas, d'instituziuns, da vischnancas e
-d'autras corporaziuns da dretg public è la promoziun chantunala da la cultura
-subsidiara.
+sa basond sin l'art. 90 e sin l'art. 31 al. 1 da la constituziun chantunala[^2],
 
-1)
+suenter avair gì invista da la missiva da la regenza dals 17 d'october 2016[^3],
 
-M dals 17 da december 1996, 681; PCG 1996/97, 765
+concluda:
 
-* tabellas da las modificaziuns a la fin dal relasch
+# 1. Disposiziuns generalas
 
-1
+###### Art. 1 Object ed intent
 
-494.300
-Art. 3
-Secturs da la promoziun chantunala da la cultura
-1
-La promoziun chantunala da la cultura s'extenda en spezial sin:
-a)
-ils secturs dals arts sco la musica ed il chant, la litteratura, il teater, il saut, l'art
-applitgà e figurativ, l'architectura ed il film;
-b)
-ils secturs da la cultura laica e populara;
-c) * …
-d)
-la perscrutaziun scientifica dal spazi cultural e da viver dal Grischun.
-Art. 4
-Libertad da la lavur culturala
-1
-Il chantun resguarda la libertad e l'independenza da la lavur e da la vita culturala.
+<sup>1</sup> Questa lescha regla la promoziun, l'intermediaziun e la perscrutaziun da la cultura.
 
-2. Instituziuns culturalas
-Art. 5
-Instituziuns chantunalas
-1
-Il chantun maina la biblioteca chantunala dal Grischun, l'archiv dal stadi dal
-chantun Grischun ed il museum da la natira dal Grischun.
-2
-Il chantun porta ils custs per la construcziun e per il manaschi dal museum retic e
-dal museum d'art dal Grischun e sa participescha en il rom da las relaziuns giuridicas
-existentas a las collecziuns da quels.
-3
-En il rom da las cumpetenzas finanzialas po el construir, surpigliar u sa participar
-ad ulteriuras instituziuns culturalas, sche quai è en l'interess public.
-Art. 6
-Instituziuns cun dretg da contribuziun
-1
-Il chantun po sustegnair instituziuns publicas e privatas e federaziuns da tetg
-chantunalas en ils secturs da la cultura sco er da la perscrutaziun da la cultura cun
-contribuziuns periodicas annualas, sche quellas adempleschan ina incumbensa
-chantunala impurtanta u sch'ellas han ina muntada surregiunala. La concessiun da
-contribuziuns po vegnir fatga dependenta da l'observaziun d'incaricas da
-prestaziun. *
-2
-Il cussegl grond fixescha las contribuziuns en il rom dal preventiv.
+<sup>2</sup> Ella ha l'intent da promover la lavur culturala, la participaziun a la cultura, l'educaziun musicala ordaifer la scola ed ils fatgs da museum e da biblioteca sco er da garantir cundiziuns generalas correspundentas.
 
-3. Scolas da chant e da musica
-Art. 7
-Contribuziuns annualas a scolas da chant e da musica
-1
-Il chantun promova scolas da chant e da musica cun contribuziuns periodicas
-annualas per uffants e per giuvens creschids fin la cumplenida dal 20avel onn da
-vegliadetgna.
+###### Art. 2 Finamiras
 
-2
+<sup>1</sup> Las finamiras da questa lescha èn:
 
-494.300
-Art. 8
-Dretg da contribuziun
-1
-Il dretg da contribuziun han scolas da chant e da musica che:
-a)
-vegnan manadas da vischnancas, d'autras corporaziuns da dretg public u per
-incumbensa da quellas d'instituziuns d'utilitad publica e
-b)
-fan part da l'associaziun da las scolas da chant e da musica dal Grischun.
-2
-L'associaziun da las scolas da chant e da musica dal Grischun procura per il
-giudicament professiunal da las singulas scolas tenor directivas che ston vegnir
-approvadas da la regenza.
-Art. 9
-Autezza da la contribuziun
-1
-Las scolas da chant e da musica survegnan ina contribuziun chantunala annuala da
-20 fin 25 pertschient dals custs imputabels. Quella importa maximalmain dus terzs
-da las contribuziuns da las vischnancas u d'autras corporaziuns da dretg public ch'èn
-participadas ad ina scola.
-2
-Ils custs imputabels vegnan calculads dal dumber total da las unitads d'instrucziun
-per onn. La tariffa da contribuziun per unitad d'instrucziun vegn calculada confurm a
-las tariffas da salarisaziun per persunas d'instrucziun primaras tenor l'ordinaziun
-chantunala davart la salarisaziun da las persunas d'instrucziun 1) plus ina part
-procentuala als custs accessoris.
-Art. 10
-Execuziun
-1
-La regenza regla en in'ordinaziun executiva speziala particularmain ils suandants
-puncts:
-a)
-la contribuziun chantunala per unitad d'instrucziun;
-b)
-la durada da las unitads d'instrucziun imputablas;
-c)
-la limitaziun da l'instrucziun individuala imputabla;
-d)
-la pussaivladad da pajaments a quint en la dimensiun da 80 pertschient da la
-contribuziun da l'onn precedent;
-e)
-las modalitads da rendaquint e da pajament sur l'associaziun da las scolas da
-chant e da musica.
+- a) da promover la diversitad culturala e linguistica en l'entir chantun;
+- b) da sustegnair la cultura d'amatur e la cultura populara sco er la lavur culturala professiunala en las differentas spartas;
+- c) da laschar sa participar e prender part tut las gruppas da la populaziun a la vita culturala;
+- d) da sustegnair la perscrutaziun, l'intermediaziun e la tgira dal patrimoni cultural e da la cultura contemporana;
+- e) da facilitar il barat cultural;
+- f) da garantir l'attractivitad culturala dal chantun.
 
-4. Mesiras da promoziun
-Art. 11
+###### Art. 3 Collavuraziun e cumpetenza
 
-Projects degns da vegnir promovids
-1. princip
-1
-Il chantun po pajar contribuziuns unicas a projects culturals sco er a la publicaziun
-ed a la reproducziun d'ovras culturalas e scientificas.
-2
-Il giudicament da la dignitad da promoziun sa drizza en spezial tenor:
-a)
-la qualitad dal project;
-1)
+<sup>1</sup> Il chantun, las regiuns e las vischnancas promovan cuminaivlamain la vita culturala en il rom da lur cumpetenza.
 
-DG 421.080
+###### Art. 4 Libertad ed independenza
 
-3
+<sup>1</sup> Il chantun, las regiuns e las vischnancas respectan la libertad e l'independenza da la lavur e da la vita culturala.
 
-494.300
-b)
-c)
+###### Art. 5 Concept per promover la cultura
 
-l'impurtanza da quel per il Grischun;
-l'accessibladad per uschè bleras ed uschè differentas gruppas da la populaziun
-sco pussaivel.
-3
-Las contribuziuns vegnan calculadas tenor las pussaivladads finanzialas e tenor las
-atgnas prestaziuns da la petenta u dal petent e pon vegnir fatgas dependentas da
-contribuziuns da las vischnancas u da la regiun.
-4
-Contribuziuns ad occurrenzas culturalas vegnan prestadas en furma da garanzias da
-deficit.
-Art. 12
-2. secturs spezials da promoziun
-1
-…*
-2
-Per promover la lavur culturala professiunala po il chantun organisar concurrenzas
-per surdar stipendis libers ed incumbensas da realisar ovras e prender mesiras
-intenziunadas en il sectur dals arts. *
-3
-El po sustegnair projects scientifics per perscrutar il spazi cultural e da viver dal
-Grischun.
-Art. 13
-3. cultura da giuventetgna
-1
-Il chantun po promover projects ed occurrenzas en il sectur da la cultura da
-giuventetgna.
-Art. 14
-4. programs prioritars
-1
-En collavuraziun cun organisaziuns da tetg chantunalas culturalas po il chantun
-pajar contribuziuns a programs prioritars per meglierar sistematicamain e
-qualitativamain la lavur culturala e l'intermediaziun da la cultura.
-Art. 15
-5. premis
-1
-Per prestaziuns excellentas culturalas e scientificas po la regenza surdar il premi
-grischun da cultura.
-2
-Ella surdat annualmain premis da renconuschientscha e da promoziun.
-3
-L'autezza dals premis vegn fixada da la regenza.
-Art. 16
-6. curs professiunals culturals
-1
-Sin dumonda da las organisaziuns da tetg chantunalas culturalas po il chantun
-sustegnair curs professiunals, en spezial per ils secturs dal teater, da la musica e dal
-chant, dals fatgs da biblioteca e da museum, cun contribuziuns fin 50 pertschient
-dals custs imputabels.
+<sup>1</sup> Sin dumonda da la regenza relascha il cussegl grond mintga 4 onns in concept cumplessiv davart la promoziun da la cultura en il chantun.
 
-4
+# 2. Instituziuns culturalas chantunalas
 
-494.300
-Art. 17
-7. acquisiziuns da medias per bibliotecas
-1
-Il chantun po pajar contribuziuns fin 40 pertschient dals custs ad acquisiziuns da
-medias da las bibliotecas publicas senza finamira da rendita.
+###### Art. 6 Museums chantunals
 
-5. Cumissiun per promover la cultura
-Art. 18
-Cumposiziun
-1
-La regenza elegia ina cumissiun consultativa per promover la cultura che sa
-cumpona da persunas dal fatg da differents secturs da l'art e da la scienza che
-appartegnan tenor pussaivladad a differents circuls linguistics e culturals.
+<sup>1</sup> Il chantun maina il museum da la natira dal Grischun, il museum retic ed il museum d'art dal Grischun e sa participescha – en il rom da las relaziuns giuridicas existentas – a las collecziuns da quels.
 
-6. Finanziaziun
-Art. 19 *
-Meds ordinaris
-1
-En il rom dal budget fixescha il cussegl grond annualmain ils credits or dals meds
-finanzials ordinaris.
-Art. 20
-Meds da la lottaria naziunala
-1
-Per mesiras da promoziun betg periodicas – che n'èn betg suttamessas ad
-in'obligaziun legala – stattan a disposiziun meds da la lottaria naziunala tenor
-l'artitgel 34bis alinea 2 da la lescha davart las finanzas1).
-2
-Or da quels meds po la regenza fixar ils credits generals annuals per ils singuls
-secturs da promoziun.
-Art. 21
-Dretg legal
-1
-Per il pajament da las contribuziuns n'exista da princip nagin dretg legal.
-Excepziuns furman ils artitgels 7 fin 10 (scolas da chant e da musica) e
-l'artitgel 12 alinea 1 (secturs spezials da promoziun).
-Art. 22
-Pretensiuns, cundiziuns
-1
-Il chantun po:
-a)
-cumbinar contribuziuns cun cundiziuns e las far dependentas da l'observaziun
-da termins e da pretensiuns;
-b)
-far depender contribuziuns da prestaziuns commensuradas da las retschavidras
-e dals retschaviders da contribuziuns;
-c)
-pretender pled e fatg da las retschavidras e dals retschaviders da contribuziuns
-davart l'utilisaziun dals meds, davart lur applicaziun spargnusa e davart ils
-effects cuntanschids.
-1)
+###### Art. 7 Ulteriuras instituziuns chantunalas
 
-art. 15 en la nova LFC, DG 710.100
+<sup>1</sup> Il chantun maina la biblioteca chantunala dal Grischun e l'archiv dal stadi dal Grischun.
 
-5
+<sup>2</sup> En il rom da las cumpetenzas finanzialas po el installar u surpigliar ulteriuras instituziuns culturalas ubain sa participar a quellas, sche quai è en l'interess public.
 
-494.300
-Art. 23
-Refusa, restituziun
-1
-En dumondas inoltradas cun retard na vegn betg entrà.
-2
-Sche cundiziuns u pretensiuns na vegnan betg ademplidas, po vegnir refusà il
-pajament da contribuziuns u i po vegnir pretendida la restituziun cumplaina u
-parziala da contribuziuns gia retratgas.
+# 3. Promoziun chantunala da la cultura
 
-7. Disposiziuns finalas
-Art. 24
-Execuziun
-1
-La regenza regla l'execuziun da questa lescha.
-Art. 25
+###### Art. 8 Secturs da promoziun
 
-Midada da relaschs1)
+<sup>1</sup> La promoziun da la cultura cumpiglia en spezial:
 
-Art. 26
-Entrada en vigur
-1
-Questa lescha vegn messa en vigur 2) da la regenza suenter ch'ella è vegnida
-acceptada dal pievel.
+- a) ils secturs dals arts sco la musica ed il chant, la litteratura, il teater, il saut, l'art applitgà e figurativ, la cultura architectonica, la concepziun ed il design sco er la fotografia ed il film e projects interdisciplinars;
+- b) la lavur culturala professiunala;
+- c) ils secturs da la cultura d'amatur e da la cultura populara;
+- d) la perscrutaziun scientifica sco er l'intermediaziun dal spazi cultural e da viver dal Grischun.
 
-1)
-2)
+###### Art. 9 Premissas generalas
 
-6
+<sup>1</sup> Il chantun promova la lavur culturala en il Grischun u tala che ha ina relaziun speziala cun il Grischun.
 
-Las midadas dal dretg vertent na vegnan betg inditgadas.
-messa en vigur cun CR dals 12 da schaner 1998 retroactivamain per il 1. da schaner 1998
+<sup>2</sup> La promoziun chantunala da la cultura è per regla subsidiara envers pajaments da contribuziuns da persunas privatas, d'instituziuns, da corporaziuns da dretg public, da vischnancas e da regiuns. Las parts che survegnan contribuziuns furneschan atgnas prestaziuns pretendiblas.
 
-494.300
+<sup>3</sup> Il chantun na sustegna betg projects u instituziuns culturalas che lavuran en emprima lingia cun finamiras da rendita u che n'èn betg accessiblas al public.
+
+###### Art. 10 Criteris
+
+<sup>1</sup> Il chantun promova la lavur culturala tenor criteris da qualitad. Supplementarmain resguarda el particularmain:
+
+- a) l'impurtanza da quella per il Grischun;
+- b) l'accessibladad per uschè bleras persunas sco pussaivel per sa participar activamain u per avair part passivamain.
+
+###### Art. 11 Contribuziuns unicas e cumpras
+
+<sup>1</sup> Il chantun po pajar contribuziuns unicas a projects u cumprar ovras.
+
+###### Art. 12 Contribuziuns periodicas e cunvegnas da prestaziun
+
+<sup>1</sup> Il chantun paja contribuziuns periodicas annualas a tschertas instituziuns culturalas d'impurtanza surregiunala.
+
+<sup>2</sup> Per quest intent vegnan per regla fatgas cunvegnas da prestaziun.
+
+###### Art. 13 Programs d'accent e curs professiunals culturals
+
+<sup>1</sup> Il chantun po pajar contribuziuns a programs d'accent per meglierar la lavur culturala e l'intermediaziun da la cultura.
+
+<sup>2</sup> El po sustegnair curs professiunals d'organisaziuns da tetg culturalas chantunalas cun contribuziuns fin a 50 pertschient dals custs imputabels, en spezial per ils secturs dal teater, da la musica e dal chant, dals fatgs da biblioteca, d'archiv da cultura e da museum.
+
+###### Art. 14 Projects scientifics
+
+<sup>1</sup> Il chantun sustegna projects scientifics per perscrutar e per intermediar il spazi cultural e da viver dal Grischun.
+
+# 4. Concurrenzas e premis
+
+###### Art. 15 Concurrenzas
+
+<sup>1</sup> Per promover la lavur culturala professiunala organisescha il chantun concurrenzas per surdar stipendis u contribuziuns ad ovras.
+
+###### Art. 16 Premis
+
+<sup>1</sup> Per prestaziuns excellentas culturalas u scientificas surdat la regenza mintga onn il premi grischun da cultura.
+
+<sup>2</sup> Ella surdat mintga onn premis da renconuschientscha e da promoziun.
+
+<sup>3</sup> Ella fixescha l'autezza dals premis.
+
+# 5. Promoziun da la cultura tras las vischnancas
+
+###### Art. 17 Cumpetenza
+
+<sup>1</sup> Las vischnancas u lur mandatarias mainan scolas da chant e da musica.
+
+<sup>2</sup> Ellas segireschan bains culturals d'impurtanza regiunala e rendan quels accessibels en ina moda e maniera adattada.
+
+<sup>3</sup> Ellas promovan ina purschida adequata da bibliotecas e da mediatecas.
+
+###### Art. 18 Prescripziuns per scolas da chant e da musica
+
+<sup>1</sup> La regenza fa prescripziuns per la gestiun e per la qualitad da las scolas da chant e da musica. Il giudicament da las singulas scolas po vegnir delegà a terzas persunas.
+
+<sup>2</sup> La salarisaziun minimala ed il dumber da las unitads d'instrucziun per in pensum cumplain sa drizzan tenor las prescripziuns per persunas d'instrucziun en la scola primara da la lescha da scola.
+
+###### Art. 19 Contribuziuns a scolas da chant e da musica
+
+<sup>1</sup> Il dretg da survegnir contribuziuns han scolas da chant e da musica che vegnan manadas da las vischnancas u da lur mandatarias.
+
+<sup>2</sup> La contribuziun chantunala a las vischnancas importa 30 pertschient dals custs imputabels per uffants e per giuvens creschids fin ch'els han cumplenì il 20avel onn da vegliadetgna. Las contribuziuns dals geniturs sa drizzan tenor la situaziun economica dals geniturs u d'autras persunas cun obligaziuns da mantegniment.
+
+<sup>3</sup> Ils custs imputabels per unitads d'instrucziun che han il dretg da survegnir contribuziuns vegnan calculads tenor la media da la tariffa da salarisaziun d'ina persuna d'instrucziun da la scola primara plus in supplement procentual per ils custs accessorics.
+
+###### Art. 20 Contribuziuns per acquisiziuns da medias
+
+<sup>1</sup> Il chantun po pajar contribuziuns fin a 40 pertschient dals custs ad acquisiziuns da medias da bibliotecas publicas e da mediatecas che n'han betg ina finamira da rendita.
+
+###### Art. 21 Contribuziuns ad instituziuns culturalas regiunalas
+
+<sup>1</sup> Ad instituziuns culturalas regiunalas, en spezial a museums, a posts per la promoziun da la cultura ed ad archivs da cultura regiunals, paja il chantun contribuziuns.
+
+<sup>2</sup> Cun resalva da disposiziuns divergentas importan las contribuziuns maximalmain 25 pertschient dals custs imputabels.
+
+# 6. Cumissiun da cultura
+
+###### Art. 22 Cumposiziun
+
+<sup>1</sup> La regenza elegia ina cumissiun da cultura consultativa che sa cumpona da spezialistas e spezialists da differents secturs da la cultura e da la scienza e che appartegnan als differents circuls linguistics.
+
+# 7. Finanziaziun
+
+###### Art. 23 Finanziaziun da la promoziun chantunala da la cultura
+
+<sup>1</sup> En il rom dal preventiv fixescha il cussegl grond mintga onn ils credits or dals meds publics generals.
+
+<sup>2</sup> Per mesiras da promoziun betg periodicas che na suttastattan betg ad in'obligaziun legala e ch'èn limitadas en quai che concerna il temp stattan a disposiziun – tenor la lescha da finanzas – meds finanzials da la finanziaziun speziala "lottaria naziunala".
+
+<sup>3</sup> I n'exista da princip nagin dretg legal ch'i vegnian pajadas contribuziuns. Excepziuns furman ils artitgels 19 e 20.
+
+###### Art. 24 Lavur culturala d'uffants e da giuvenils
+
+<sup>1</sup> Per promover projects ed occurrenzas en il sectur da la lavur culturala d'uffants e da giuvenils sco er per promover l'access d'uffants e da giuvenils a la cultura vegnan budgetads meds finanzials separads.
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-28-09-1997
-19-10-2006
-19-10-2006
-19-10-2006
-19-10-2006
-19-10-2006
-19-10-2011
 
-Entrada en vigur
-01-01-1998
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-12-2012
-
-Element
-relasch
-Art. 2 al. 1
-Art. 3 al. 1, c)
-Art. 6 al. 1
-Art. 12 al. 1
-Art. 12 al. 2
-Art. 19
-
-Modificaziun
-emprima versiun
-midada
-aboliziun
-midada
-aboliziun
-midada
-revisiun totala
-
-Publicaziun en la CUL
--
-
-7
-
-494.300
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 15-02-2017 | 01-01-2018 | relasch | emprima versiun | 2017-041 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 2 al. 1
-Art. 3 al. 1, c)
-Art. 6 al. 1
-Art. 12 al. 1
-Art. 12 al. 2
-Art. 19
 
-8
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 15-02-2017 | 01-01-2018 | emprima versiun | 2017-041 |
 
-Conclus
-28-09-1997
-19-10-2006
-19-10-2006
-19-10-2006
-19-10-2006
-19-10-2006
-19-10-2011
-
-Entrada en vigur
-01-01-1998
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-12-2012
-
-Modificaziun
-emprima versiun
-midada
-aboliziun
-midada
-aboliziun
-midada
-revisiun totala
-
-Publicaziun en la CUL
--
+[^1]: PCG 2016/2017, 677
+[^2]: DG 110.100
+[^3]: pagina 621

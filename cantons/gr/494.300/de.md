@@ -3,366 +3,193 @@ jurisdiction: "GR"
 number: "494.300"
 title: "Gesetz über die Förderung der Kultur"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/46229/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/263131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8648"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-494.300
+Gesetz über die Förderung der Kultur (Kulturförderungsgesetz, KFG)
 
-Gesetz über die Förderung der Kultur
-(Kulturförderungsgesetz, KFG)
-Vom 28. September 1997 (Stand 1. Dezember 2012)
+Vom 15. Februar 2017 (Stand 1. Januar 2018)
 
-Vom Volke angenommen am 28. September 19971)
+Der Grosse Rat des Kantons Graubünden[^1],
 
-1. Allgemeine Bestimmungen
-Art. 1
-Zweck
-1
-Kanton und Gemeinden fördern im Rahmen ihrer Zuständigkeit das kulturelle
-Leben Graubündens.
-2
-Der Kanton berücksichtigt dabei die kulturelle und sprachliche Vielfalt der verschiedenen Regionen und Bevölkerungsgruppen.
-Art. 2
-Grundsätze der staatlichen Kulturförderung
-1
-Der Kanton kann Gemeinden, andere öffentlichrechtliche Körperschaften, Institutionen und Private in ihren Bestrebungen um die Förderung des kulturellen Schaffens, der Kulturvermittlung sowie der Erforschung und Pflege des kulturellen Erbes
-mit einmaligen Beiträgen unterstützen. *
-2
-Er leistet im Rahmen der bewilligten Kredite jährlich wiederkehrende Beiträge an
-ausgewählte kulturelle Institutionen.
-3
-Er führt eigene kulturelle Einrichtungen.
-4
-Er unterstützt die interkantonalen und grenzüberschreitenden Bestrebungen zur
-kulturellen Zusammenarbeit und fördert den Kulturaustausch.
-5
-Institutionen, Veranstaltungen und Projekte, die hauptsächlich gewinnorientiert
-sind, erhalten keine Beiträge.
-6
-Die kantonale Kulturförderung ist gegenüber Leistungen von Privaten, Institutionen, Gemeinden und anderen öffentlich-rechtlichen Körperschaften subsidiär.
+gestützt auf Art. 90 und Art. 31 Abs. 1 der Kantonsverfassung[^2],
 
-1)
+nach Einsicht in die Botschaft der Regierung vom 17. Oktober 2016[^3],
 
-B vom 17. Dezember 1996, 681; GRP 1996/97, 765
+beschliesst:
 
-* Änderungstabellen am Schluss des Erlasses
+# 1. Allgemeine Bestimmungen
 
-1
+###### Art. 1 Gegenstand und Zweck
 
-494.300
-Art. 3
-Bereiche der staatlichen Kulturförderung
-1
-Die staatliche Kulturförderung erstreckt sich insbesondere auf:
-a)
-die Bereiche der Künste wie Musik und Gesang, Literatur, Theater, Tanz, angewandte und bildende Kunst, Architektur und Film;
-b)
-die Bereiche der Laien- und Volkskultur;
-c) * …
-d)
-die wissenschaftliche Erforschung des Kultur- und Lebensraums Graubünden.
-Art. 4
-Freiheit des kulturellen Schaffens
-1
-Der Kanton achtet die Freiheit und Unabhängigkeit des kulturellen Schaffens und
-Lebens.
+<sup>1</sup> Dieses Gesetz regelt die Förderung, die Vermittlung und die Erforschung der Kultur.
 
-2. Kulturelle Institutionen
-Art. 5
-Kantonale Institutionen
-1
-Der Kanton führt die Kantonsbibliothek Graubünden, das Staatsarchiv Graubünden
-und das Bündner Natur-Museum.
-2
-Der Kanton trägt die Kosten für den Bau und Betrieb des Rätischen Museums und
-des Bündner Kunstmuseums und beteiligt sich im Rahmen der bestehenden Rechtsverhältnisse an deren Sammlungen.
-3
-Er kann im Rahmen der Finanzkompetenzen weitere kulturelle Institutionen errichten, übernehmen oder sich an ihnen beteiligen, wenn dies im öffentlichen Interesse
-liegt.
-Art. 6
-Beitragsberechtigte Institutionen
-1
-Der Kanton kann öffentliche und private Institutionen und kantonale Dachverbände
-in den Bereichen Kultur sowie Kulturforschung mit jährlich wiederkehrenden Beiträgen unterstützen, falls diese eine wichtige kantonale Aufgabe erfüllen oder ihnen
-überregionale Bedeutung zukommt. Die Beitragsgewährung kann von der Einhaltung von Leistungsaufträgen abhängig gemacht werden. *
-2
-Der Grosse Rat bestimmt die Beiträge im Rahmen des Voranschlages.
+<sup>2</sup> Es bezweckt, das kulturelle Schaffen, die Teilhabe an der Kultur, die ausserschulische Musikerziehung und das Museums- und Bibliothekswesen zu fördern sowie entsprechende Rahmenbedingungen zu gewährleisten.
 
-3. Sing- und Musikschulen
-Art. 7
-Jahresbeiträge an Sing- und Musikschulen
-1
-Der Kanton fördert Sing- und Musikschulen mit jährlich wiederkehrenden Beiträgen für Kinder und junge Erwachsene bis zum vollendeten 20. Altersjahr.
+###### Art. 2 Ziele
 
-2
+<sup>1</sup> Dieses Gesetz hat zum Ziel:
 
-494.300
-Art. 8
-Beitragsberechtigung
-1
-Beitragsberechtigt sind Sing- und Musikschulen, die:
-a)
-von Gemeinden, anderen öffentlich-rechtlichen Körperschaften oder in deren
-Auftrag von gemeinnützigen Institutionen geführt werden und
-b)
-dem Verband Sing- und Musikschulen Graubünden angeschlossen sind.
-2
-Der Verband Sing- und Musikschulen Graubünden sorgt für die fachliche Beurteilung der einzelnen Schulen nach Richtlinien, die von der Regierung genehmigt werden müssen.
-Art. 9
-Beitragshöhe
-1
-Die Sing- und Musikschulen erhalten einen jährlichen Kantonsbeitrag von 20 bis
-25 Prozent der anrechenbaren Aufwendungen, wobei dieser höchstens zwei Drittel
-der Beiträge der an einer Schule beteiligten Gemeinden oder anderen öffentlich-rechtlichen Körperschaften beträgt.
-2
-Die anrechenbaren Kosten bemessen sich aus der Gesamtzahl der Unterrichtseinheiten pro Jahr. Der Beitragssatz je Unterrichtseinheit errechnet sich nach den Besoldungsansätzen für Primarlehrkräfte gemäss kantonaler Lehrerbesoldungsverordnung1) zuzüglich einem prozentualen Nebenkostenanteil.
-Art. 10
-Vollzug
-1
-Die Regierung regelt in einer besonderen Vollziehungsverordnung insbesondere
-folgende Punkte:
-a)
-den Kantonsbeitrag je Unterrichtseinheit;
-b)
-die Dauer der anrechenbaren Unterrichtseinheiten;
-c)
-die Begrenzung des anrechenbaren Einzelunterrichts;
-d)
-die Möglichkeit von Akontozahlungen im Umfang von 80 Prozent des Beitrages des Vorjahres;
-e)
-die Abrechnungs- und Auszahlungsmodalitäten über den Verband Sing- und
-Musikschulen.
+- a) die kulturelle und sprachliche Vielfalt im ganzen Kanton zu fördern;
+- b) Amateur- und Volkskultur sowie professionelles Kulturschaffen in den verschiedenen Sparten zu unterstützen;
+- c) alle Bevölkerungsgruppen am kulturellen Leben teilnehmen und teilhaben zu lassen;
+- d) die Erforschung, Vermittlung und Pflege des kulturellen Erbes und der zeitgenössischen Kultur zu unterstützen;
+- e) den kulturellen Austausch zu erleichtern;
+- f) die kulturelle Attraktivität des Kantons zu gewährleisten.
 
-4. Förderungsmassnahmen
-Art. 11
+###### Art. 3 Zusammenarbeit und Zuständigkeit
 
-Förderungswürdige Projekte
-1. Grundsatz
-1
-Der Kanton kann einmalige Beiträge an kulturelle Projekte sowie an die Veröffentlichung und Wiedergabe kultureller und wissenschaftlicher Werke leisten.
-2
-Die Beurteilung der Förderungswürdigkeit richtet sich insbesondere nach:
-a)
-der Qualität des Projektes;
-b)
-dessen Bedeutung für Graubünden;
-1)
+<sup>1</sup> Kanton, Regionen und Gemeinden fördern im Rahmen ihrer Zuständigkeit das kulturelle Leben gemeinsam.
 
-BR 421.080
+###### Art. 4 Freiheit und Unabhängigkeit
 
-3
+<sup>1</sup> Kanton, Regionen und Gemeinden achten die Freiheit und Unabhängigkeit des kulturellen Schaffens und Lebens.
 
-494.300
-c)
+###### Art. 5 Kulturförderungskonzept
 
-der Zugänglichkeit für möglichst viele und verschiedene Bevölkerungsgruppen.
-3
-Die Beiträge bemessen sich nach den finanziellen Möglichkeiten und Eigenleistun gen der Gesuchsteller und können von Beiträgen der Gemeinden oder aus der Region abhängig gemacht werden.
-4
-Beiträge an kulturelle Veranstaltungen werden in Form von Defizitgarantien geleistet.
-Art. 12
-2. Besondere Förderungsbereiche
-1
-…*
-2
-Der Kanton kann zur Förderung des professionellen Kulturschaffens Wettbewerbe
-zur Vergabe von freien Stipendien und Werkaufträgen veranstalten und gezielte
-Massnahmen im Bereich der Künste treffen. *
-3
-Er kann wissenschaftliche Projekte zur Erforschung des Kultur- und Lebensraums
-Graubünden unterstützen.
-Art. 13
-3. Jugendkultur
-1
-Der Kanton kann Projekte und Veranstaltungen im Bereich der Jugendkultur fördern.
-Art. 14
-4. Schwerpunktprogramme
-1
-Der Kanton kann in Zusammenarbeit mit kantonalen kulturellen Dachorganisationen Beiträge an Schwerpunktprogramme zur gezielten, qualitativen Verbesserung
-des kulturellen Schaffens und der Kulturvermittlung ausrichten.
-Art. 15
-5. Preise
-1
-Die Regierung kann für hervorragende kulturelle und wissenschaftliche Leistungen
-den Bündner Kulturpreis verleihen.
-2
-Sie verleiht jährlich Anerkennungs- und Förderungspreise.
-3
-Die Höhe der Preise wird von der Regierung festgelegt.
-Art. 16
-6. Kulturelle Fachkurse
-1
-Der Kanton kann auf Antrag der kantonalen kulturellen Dachorganisationen Fachkurse, insbesondere für die Bereiche Theater, Musik und Gesang, Bibliotheks- und
-Museumswesen, mit Beiträgen bis zu 50 Prozent der anrechenbaren Kosten unterstützen.
-Art. 17
-7. Medienanschaffungen für Bibliotheken
-1
-Der Kanton kann an Medienanschaffungen der öffentlichen, nicht gewinnorientierten Bibliotheken Beiträge bis zu 40 Prozent der Kosten ausrichten.
-4
+<sup>1</sup> Der Grosse Rat beschliesst auf Antrag der Regierung alle vier Jahre ein umfassendes Konzept zur Förderung der Kultur im Kanton.
 
-494.300
-5. Kulturförderungskommission
-Art. 18
-Zusammensetzung
-1
-Die Regierung wählt eine beratende Kulturförderungskommission von Fachleuten
-verschiedener Kunstbereiche und der Wissenschaft, welche nach Möglichkeit verschiedenen Sprach- und Kulturkreisen angehören.
+# 2. Kantonale kulturelle Institutionen
 
-6. Finanzierung
-Art. 19 *
-Ordentliche Mittel
-1
-Der Grosse Rat setzt jährlich im Rahmen des Budgets die Kredite aus ordentlichen
-Mitteln fest.
-Art. 20
-Landeslotteriemittel
-1
-Für nicht wiederkehrende Förderungsmassnahmen, die keiner gesetzlichen Verpflichtung unterliegen, stehen Landeslotteriemittel gemäss Artikel 34bis Absatz 2 Finanzhaushaltsgesetz1) zur Verfügung.
-2
-Die Regierung kann aus diesen Mitteln für die einzelnen Förderungsbereiche jährliche Rahmenkredite festlegen.
-Art. 21
-Rechtsanspruch
-1
-Auf die Ausrichtung von Beiträgen besteht grundsätzlich kein Rechtsanspruch.
-Ausnahmen bilden die Artikel 7 bis 10 (Sing- und Musikschulen) und Artikel 12 Absatz 1 (Besondere Förderungsbereiche).
-Art. 22
-Auflagen, Bedingungen
-1
-Der Kanton kann:
-a)
-Beiträge an Bedingungen knüpfen und von der Einhaltung von Fristen und
-Auflagen abhängig machen;
-b)
-Beiträge von angemessenen Leistungen der Beitragsempfänger abhängig machen;
-c)
-von den Beitragsempfängern Rechenschaft über die Verwendung der Mittel,
-über deren sparsamen Einsatz und über die erzielten Wirkungen verlangen.
-Art. 23
-Verweigerung, Rückerstattung
-1
-Auf verspätet eingereichte Gesuche wird nicht eingetreten.
+###### Art. 6 Kantonale Museen
 
-1)
+<sup>1</sup> Der Kanton führt das Bündner Naturmuseum, das Rätische Museum und das Bündner Kunstmuseum und beteiligt sich im Rahmen der bestehenden Rechtsverhältnisse an deren Sammlungen.
 
-Im neuen FHG Art. 15, BR 710.100
+###### Art. 7 Weitere kantonale Institutionen
 
-5
+<sup>1</sup> Der Kanton führt die Kantonsbibliothek Graubünden und das Staatsarchiv Graubünden.
 
-494.300
-2
+<sup>2</sup> Er kann im Rahmen der Finanzkompetenzen weitere kulturelle Institutionen errichten, übernehmen oder sich an ihnen beteiligen, wenn dies im öffentlichen Interesse liegt.
 
-Wenn Bedingungen oder Auflagen nicht eingehalten werden, kann die Ausrichtung
-von Beiträgen verweigert oder die volle oder teilweise Rückerstattung bereits bezogener Beiträge verlangt werden.
+# 3. Kantonale Kulturförderung
 
-7. Schlussbestimmungen
-Art. 24
-Schlussbestimmungen
-1
-Die Regierung regelt den Vollzug dieses Gesetzes.
-Art. 25
+###### Art. 8 Förderbereiche
 
-Änderung von Erlassen1)
+<sup>1</sup> Die Kulturförderung erstreckt sich insbesondere auf:
 
-Art. 26
-Inkrafttreten
-1
-Dieses Gesetz wird nach Annahme durch das Volk von der Regierung in Kraft 2) gesetzt.
+- a) die Bereiche der Künste wie Musik und Gesang, Literatur, Theater, Tanz, angewandte und bildende Kunst, Baukultur, Gestaltung und Design sowie Fotografie und Film und bereichsübergreifende Projekte;
+- b) das professionelle Kulturschaffen;
+- c) die Bereiche der Amateur- und Volkskultur;
+- d) die wissenschaftliche Erforschung sowie die Vermittlung des Kultur- und Lebensraums Graubünden.
 
-1)
-2)
+###### Art. 9 Allgemeine Voraussetzungen
 
-6
+<sup>1</sup> Der Kanton fördert das kulturelle Schaffen in Graubünden oder solches mit besonderem Bezug zum Kanton.
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Mit RB vom 12. Januar 1998 rückwirkend auf den 1. Januar 1998 in Kraft gesetzt.
+<sup>2</sup> Die kantonale Kulturförderung ist gegenüber Beitragsleistungen von Privaten, Institutionen, öffentlich-rechtlichen Körperschaften, Gemeinden und Regionen in der Regel subsidiär. Die Beitragsempfangenden erbringen zumutbare Eigenleistungen.
 
-494.300
+<sup>3</sup> Der Kanton unterstützt keine Projekte oder Kulturinstitutionen, die hauptsächlich gewinnorientiert oder nicht öffentlich zugänglich sind.
+
+###### Art. 10 Kriterien
+
+<sup>1</sup> Der Kanton fördert das kulturelle Schaffen nach qualitätsbezogenen Kriterien. Zusätzlich berücksichtigt er insbesondere:
+
+- a) dessen Bedeutung für Graubünden;
+- b) die Zugänglichkeit für eine aktive Teilnahme und passive Teilhabe möglichst vieler Personen.
+
+###### Art. 11 Einmalige Beiträge und Ankäufe
+
+<sup>1</sup> Der Kanton kann einmalige Beiträge an Projekte leisten oder Werke ankaufen.
+
+###### Art. 12 Wiederkehrende Beiträge und Leistungsvereinbarungen
+
+<sup>1</sup> Der Kanton entrichtet jährlich wiederkehrende Beiträge an ausgewählte kulturelle Institutionen von überregionaler Bedeutung.
+
+<sup>2</sup> Dazu werden in der Regel Leistungsvereinbarungen abgeschlossen.
+
+###### Art. 13 Schwerpunktprogramme und kulturelle Fachkurse
+
+<sup>1</sup> Der Kanton kann Beiträge an Schwerpunktprogramme zur Verbesserung des kulturellen Schaffens und der Kulturvermittlung ausrichten.
+
+<sup>2</sup> Er kann Fachkurse von kantonalen kulturellen Dachorganisationen, insbesondere für die Bereiche Theater, Musik und Gesang, Bibliotheks-, Kulturarchiv- und Museumswesen, mit Beiträgen bis zu 50 Prozent der anrechenbaren Aufwendungen unterstützen.
+
+###### Art. 14 Wissenschaftliche Projekte
+
+<sup>1</sup> Der Kanton unterstützt wissenschaftliche Projekte zur Erforschung und Vermittlung des Kultur- und Lebensraums Graubünden.
+
+# 4. Wettbewerbe und Preise
+
+###### Art. 15 Wettbewerbe
+
+<sup>1</sup> Der Kanton veranstaltet zur Förderung des professionellen Kulturschaffens Wettbewerbe zur Vergabe von Stipendien oder Werkbeiträgen.
+
+###### Art. 16 Preise
+
+<sup>1</sup> Die Regierung verleiht für hervorragende kulturelle oder wissenschaftliche Leistungen jährlich den Bündner Kulturpreis.
+
+<sup>2</sup> Sie verleiht jährlich Anerkennungs- und Förderungspreise.
+
+<sup>3</sup> Sie legt die Höhe der Preise fest.
+
+# 5. Kulturförderung durch die Gemeinden
+
+###### Art. 17 Zuständigkeit
+
+<sup>1</sup> Die Gemeinden oder von ihnen Beauftragte führen Sing- und Musikschulen.
+
+<sup>2</sup> Sie sichern Kulturgut von regionaler Bedeutung und machen dieses in geeigneter Weise zugänglich.
+
+<sup>3</sup> Sie fördern ein angemessenes Angebot an Bibliotheken und Mediatheken.
+
+###### Art. 18 Vorgaben für Sing- und Musikschulen
+
+<sup>1</sup> Die Regierung macht Vorgaben zu Betrieb und Qualität der Sing- und Musikschulen. Die Beurteilung der einzelnen Schulen kann an Dritte delegiert werden.
+
+<sup>2</sup> Die Mindestjahresbesoldung und die Anzahl Unterrichtseinheiten für ein Vollpensum richten sich nach den Vorgaben für Primarlehrpersonen gemäss Schulgesetz.
+
+###### Art. 19 Beiträge an Sing- und Musikschulen
+
+<sup>1</sup> Beitragsberechtigt sind Sing- und Musikschulen, die durch Gemeinden oder durch die von ihnen Beauftragten geführt werden.
+
+<sup>2</sup> Der Kantonsbeitrag an die Gemeinden beträgt 30 Prozent der anrechenbaren Aufwendungen für Kinder und junge Erwachsene bis zum vollendeten 20. Altersjahr. Die Elternbeiträge richten sich nach der wirtschaftlichen Situation der Eltern oder anderer Unterhaltsverpflichteter.
+
+<sup>3</sup> Die anrechenbaren Aufwendungen für beitragsberechtigte Unterrichtseinheiten werden nach dem durchschnittlichen Besoldungsansatz einer Primarlehrperson zuzüglich eines prozentualen Zuschlags für Nebenkosten berechnet.
+
+###### Art. 20 Beiträge an Medienanschaffungen
+
+<sup>1</sup> Der Kanton kann an Medienanschaffungen der öffentlichen, nicht gewinnorientierten Bibliotheken und Mediatheken Beiträge bis zu 40 Prozent der Kosten ausrichten.
+
+###### Art. 21 Beiträge an regionale Kulturinstitutionen
+
+<sup>1</sup> Der Kanton richtet an regionale Kulturinstitutionen, insbesondere an regionale Museen, Kulturförderungsstellen und Kulturarchive Beiträge aus.
+
+<sup>2</sup> Die Beiträge belaufen sich vorbehältlich abweichender Bestimmungen auf maximal 25 Prozent der anrechenbaren Aufwendungen.
+
+# 6. Kulturkommission
+
+###### Art. 22 Zusammensetzung
+
+<sup>1</sup> Die Regierung wählt eine beratende Kulturkommission von Fachleuten verschiedener Kulturbereiche und der Wissenschaft, welche den verschiedenen Sprachregionen angehören.
+
+# 7. Finanzierung
+
+###### Art. 23 Finanzierung der kantonalen Kulturförderung
+
+<sup>1</sup> Der Grosse Rat setzt jährlich im Rahmen des Budgets die Kredite aus allgemeinen Staatsmitteln fest.
+
+<sup>2</sup> Für nicht wiederkehrende Förderungsmassnahmen, die keiner gesetzlichen Verpflichtung unterliegen und zeitlich begrenzt sind, stehen Mittel aus der Spezialfinanzierung Landeslotterie gemäss Finanzhaushaltsgesetz zur Verfügung.
+
+<sup>3</sup> Auf die Ausrichtung von Beiträgen besteht grundsätzlich kein Rechtsanspruch. Ausnahmen bilden die Artikel 19 und 20.
+
+###### Art. 24 Kinder- und Jugendkulturschaffen
+
+<sup>1</sup> Zur Förderung von Projekten und Veranstaltungen im Bereich des Kinder- und Jugendkulturschaffens sowie zur Förderung des Zugangs von Kindern und Jugendlichen zu Kultur werden gesonderte Mittel budgetiert.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-28.09.1997
-19.10.2006
-19.10.2006
-19.10.2006
-19.10.2006
-19.10.2006
-19.10.2011
 
-Inkrafttreten
-01.01.1998
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.12.2012
-
-Element
-Erlass
-Art. 2 Abs. 1
-Art. 3 Abs. 1, c)
-Art. 6 Abs. 1
-Art. 12 Abs. 1
-Art. 12 Abs. 2
-Art. 19
-
-Änderung
-Erstfassung
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-totalrevidiert
-
-AGS Fundstelle
--
-
-7
-
-494.300
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 15.02.2017 | 01.01.2018 | Erlass | Erstfassung | 2017-041 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 2 Abs. 1
-Art. 3 Abs. 1, c)
-Art. 6 Abs. 1
-Art. 12 Abs. 1
-Art. 12 Abs. 2
-Art. 19
 
-8
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.02.2017 | 01.01.2018 | Erstfassung | 2017-041 |
 
-Beschluss
-28.09.1997
-19.10.2006
-19.10.2006
-19.10.2006
-19.10.2006
-19.10.2006
-19.10.2011
-
-Inkrafttreten
-01.01.1998
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.12.2012
-
-Änderung
-Erstfassung
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-totalrevidiert
-
-AGS Fundstelle
--
+[^1]: GRP 2016/2017, 677
+[^2]: BR 110.100
+[^3]: Seite 621
