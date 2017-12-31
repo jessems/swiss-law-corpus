@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "rm"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/44000/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/44006/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.000
 
 Lescha da polizia dal chantun Grischun (LPol)
-dals 20-10-2004 (versiun dals 01-01-2017)
+dals 20-10-2004 (versiun dals 01-01-2018)
 
 Il cussegl grond dal chantun Grischun,
 sa basond sin l'art. 79 da la constituziun chantunala1), suenter avair gì invista da la
@@ -714,12 +714,51 @@ Procedura da multas disciplinaras
 1
 Cuntravenziuns cunter ils artitgels 36c, 36g, 36h e 36j pon vegnir chastiads da las
 vischnancas en la procedura da multas disciplinaras.
+Art. 36l *
+
+Cultivaziun da chonv
+1. obligaziun d'annunzia
+1
+Persunas che cultiveschan diesch e dapli plantas da chonv ston annunziar quai a la
+polizia chantunala. Questa annunzia sto vegnir fatga avant che las plantas cultivadas
+han cuntanschì in'autezza da 10 centimeters, mesirà dal cumenzament da la ragisch
+fin al piz da la planta.
+2
+L'annunzia sto cumpigliar las suandantas indicaziuns u ils suandants documents:
+a)
+la spezia che vegn plantada;
+b)
+la derivanza da la semenza;
+c)
+il lieu precis e la grondezza precisa da la surfatscha da la plantaziun;
+d)
+las producentas ed ils producents responsabels;
+e)
+l'intent previs da l'utilisaziun.
+Art. 36m *
+2. destrucziun
+1
+Plantas da chonv che n'èn betg vegnidas annunziadas e che han ina concentraziun
+da THC da passa 1 pertschient pon vegnir destruidas immediatamain sin custs da la
+persuna che las cultivescha.
+Art. 36n *
+3. multa
+1
+Persunas che n'adempleschan betg l'obligaziun d'annunzia tenor l'artitgel 36l,
+vegnan chastiadas cun ina multa fin 10 000 francs.
 
 11. Disposiziuns finalas *
 Art. 37
 
-Midada dal dretg vertent2)
+1)
 
+Midada dal dretg vertent1)
+
+Las midadas dal dretg vertent na vegnan betg inditgadas.
+
+13
+
+613.000
 Art. 38
 Disposiziun transitorica
 1
@@ -729,24 +768,22 @@ polizia communala.
 Art. 39
 Disposiziuns executivas
 1
-La regenza relascha las disposiziuns executivas 3) necessarias.
+La regenza relascha las disposiziuns executivas 2) necessarias.
 Art. 40
 Referendum ed entrada en vigur
 1
 Questa lescha è suttamessa al referendum facultativ.
 2
-La regenza fixescha il termin da l'entrada en vigur 4) da questa lescha.
+La regenza fixescha il termin da l'entrada en vigur 3) da questa lescha.
 
 2)
 3)
-4)
 
-Las midadas dal dretg vertent na vegnan betg inditgadas.
+14
+
 DG 613.100
 Il termin da referendum è scadì ils 26 da schaner 2005 senza ch'el saja vegnì duvrà; messa
 en vigur cun CR dals 21 da zercladur 2005 per il 1. da fanadur 2005.
-
-13
 
 613.000
 
@@ -776,8 +813,9 @@ Conclus
 02-02-2016
 02-02-2016
 02-02-2016
-
-14
+02-09-2016
+02-09-2016
+02-09-2016
 
 Entrada en vigur
 01-07-2005
@@ -804,6 +842,9 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-01-2017
+01-01-2018
+01-01-2018
+01-01-2018
 
 Element
 relasch
@@ -830,6 +871,9 @@ Art. 16 al. 1, b)
 Art. 16 al. 1
 Art. 16 al. 1, b)
 Art. 16 al. 2
+Art. 36l
+Art. 36m
+Art. 36n
 
 Modificaziun
 emprima versiun
@@ -856,6 +900,9 @@ midada
 midada
 midada
 midada
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2010, 2491
@@ -878,6 +925,11 @@ Publicaziun en la CUL
 2016-001
 2016-001
 2016-001
+2017-023
+2017-023
+2017-023
+
+15
 
 613.000
 
@@ -906,7 +958,12 @@ Art. 36h
 Art. 36i
 Art. 36j
 Art. 36k
+Art. 36l
+Art. 36m
+Art. 36n
 Titel 11.
+
+16
 
 Conclus
 20-10-2004
@@ -932,6 +989,9 @@ Conclus
 16-06-2010
 16-06-2010
 16-06-2010
+02-09-2016
+02-09-2016
+02-09-2016
 16-06-2010
 
 Entrada en vigur
@@ -958,6 +1018,9 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2011
+01-01-2018
+01-01-2018
+01-01-2018
 01-01-2011
 
 Modificaziun
@@ -973,6 +1036,9 @@ midada
 midada
 midada
 midada
+integraziun
+integraziun
+integraziun
 integraziun
 integraziun
 integraziun
@@ -1006,6 +1072,7 @@ Publicaziun en la CUL
 2010, 2407
 2010, 2407
 2010, 2407
+2017-023
+2017-023
+2017-023
 2010, 2407
-
-15
