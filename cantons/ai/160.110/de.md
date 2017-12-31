@@ -1,0 +1,122 @@
+---
+jurisdiction: "AI"
+number: "160.110"
+title: "Verordnung über das Initiativverfahren"
+lang: "de"
+version: "2018-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/160.110/versions/1638/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/1668"
+format: "lexwork"
+---
+
+160.110
+
+Verordnung über das Initiativverfahren
+
+(VIV)
+
+vom 23.10.2017 (Stand 01.01.2018)
+
+Der Grosse Rat des Kantons Appenzell I. Rh.,
+
+gestützt auf Art. 7<sup>bis</sup> Abs. 7 der Kantonsverfassung vom 24. Wintermonat 1872,
+
+beschliesst:
+
+###### Art. 1 Einreichung der Initiative
+
+<sup>1</sup> Initiativen sind während der üblichen Bürozeiten bei der Ratskanzlei einzugeben.
+
+<sup>2</sup> Die Ratskanzlei bestätigt den Empfang der Initiativen.
+
+<sup>3</sup> Die Initiative muss eine schriftliche Begründung enthalten und darf nicht an Bedingungen geknüpft sein.
+
+<sup>4</sup> Sind Initiativen nicht vollständig, sind Unterschriften ungültig oder fehlt eine Begründung, informiert die Ratskanzlei die Initianten und Initiantinnen und gibt ihnen die Gelegenheit für eine Ergänzung.
+
+###### Art. 2 Ansprechperson
+
+<sup>1</sup> Ist eine Initiative durch mehrere Personen unterzeichnet, gilt der oder die Erstunterzeichnende als Ansprechperson, es sei denn, die Initiantinnen und Initianten haben gegenüber der Ratskanzlei schriftlich eine andere Person als zuständig bezeichnet.
+
+<sup>2</sup> Mitteilungen und Postzustellungen werden im Regelfall nur an die Ansprechperson vorgenommen und seitens der Ratskanzlei nur von dieser entgegengenommen.
+
+###### Art. 3 Stellung der Initiantinnen und Initianten
+
+<sup>1</sup> Die Initiantinnen und Initianten haben keinen Anspruch darauf, ihr Anliegen unmittelbar vor dem Büro, der Standeskommission oder dem Grossen Rat zu vertreten.
+
+<sup>2</sup> Sie erhalten die Anträge und Botschaften, welche dem Grossen Rat zugestellt werden.
+
+<sup>3</sup> Das Büro des Grossen Rates entscheidet darüber, ob allfällige nachträgliche schriftliche Eingaben dem Grossen Rat weitergeleitet werden.
+
+###### Art. 4 Formelle Prüfung
+
+<sup>1</sup> Das Büro des Grossen Rates prüft, ob die Initiative gültig ist, und stellt dem Grossen Rat entsprechend Antrag.
+
+<sup>2</sup> Der Antrag mit der Empfehlung enthält den Initiativtext samt Begründung.
+
+<sup>3</sup> Das Büro kann die Begründung zur Nachbesserung zurückweisen, wenn sie ehrverletzende, wahrheitswidrige, irreführende oder zu lange Äusserungen enthält. Geht innert gesetzter Frist keine Nachbesserung ein, kann das Büro die Begründung direkt ändern. Offenkundige Fehler und Schreibfehler werden ohne weiteres geändert.
+
+###### Art. 5 Inhaltliche Prüfung
+
+<sup>1</sup> Die Standeskommission prüft die Initiative inhaltlich.
+
+<sup>2</sup> Sie stellt dem Grossen Rat Antrag zum Inhalt und zum Vorgehen.
+
+<sup>3</sup> Sie kann dem Grossen Rat einen Gegenvorschlag zur Initiative unterbreiten.
+
+###### Art. 6 Prüfung durch den Grossen Rat
+
+<sup>1</sup> Der Grosse Rat beschliesst zuerst über die Gültigkeit der Initiative und berät sie dann inhaltlich.
+
+<sup>2</sup> Ist die Initiative nur teilweise gültig, ist aber gleichzeitig davon auszugehen, dass sich mit dem gültigen Teil der Zweck der Initiative erfüllen lässt, ist die Initiative mit Bezug auf den gültigen Teil inhaltlich zu behandeln.
+
+<sup>3</sup> Ist davon auszugehen, dass sich mit dem gültigen Teil allein der Zweck der Initiative nicht erfüllen lässt oder lässt sich eine teilweise ungültige Initiative nicht sachlich in mehrere Vorlagen trennen, ist die Initiative gesamthaft als ungültig zu behandeln.
+
+###### Art. 7 Regelungsstufe
+
+<sup>1</sup> Bei einer als allgemeine Anregung gefassten Initiative entscheidet der Grosse Rat darüber, ob die Regelung ganz oder teilweise in die Verfassung genommen wird oder in ein Gesetz.
+
+<sup>2</sup> Betrifft eine als allgemeine Anregung gefasste Initiative sowohl die Verfassungs- als auch die Gesetzesebene, kann der Grosse Rat die Landsgemeinde zuerst über die erforderliche Verfassungsvorlage abstimmen lassen und die Gesetzes- sowie allfällige Verordnungsvorlagen erst nach der Verfassungsabstimmung ausarbeiten.
+
+<sup>3</sup> Mit einer ausformulierten Initiative kann nur die Änderung einer Regelungsstufe verlangt werden. Sind aufgrund dieser Änderung Anpassungen auf einer tieferen Regelungsstufe nötig, ist dafür das ordentliche Gesetzgebungsorgan zuständig.
+
+###### Art. 8 Gegenvorschlag
+
+<sup>1</sup> Der Grosse Rat kann einen Gegenvorschlag machen.
+
+<sup>2</sup> Der Gegenvorschlag muss in der gleichen Form an die Landsgemeinde gehen wie die Initiative, das heisst als allgemeine Anregung oder als ausformulierter Vorschlag.
+
+<sup>3</sup> Der Landsgemeinde darf nur ein Gegenvorschlag überwiesen werden.
+
+###### Art. 9 Rückzug
+
+<sup>1</sup> Lehnt der Grosse Rat eine Initiative ab, kann sie bis zum Beschluss des Grossen Rates über die Geschäftsordnung der Landsgemeinde zurückgezogen werden. Heisst er sie gut, ist ein Rückzug mit der Verabschiedung der Initiative zu Handen der Landsgemeinde nicht mehr möglich.
+
+<sup>2</sup> Der Rückzug ist schriftlich vorzunehmen. Ein bedingter oder teilweiser Rückzug ist nicht möglich.
+
+<sup>3</sup> Rückzugsberechtigt sind nur Personen, die zum Zeitpunkt des Rückzugs stimmberechtigt sind. Haben bis zum Zeitpunkt, bis zu dem eine Initiative zurückgezogen werden kann, alle Unterzeichnenden das Stimmrecht verloren, wird die Initiative abgeschrieben.
+
+<sup>4</sup> Mehrere Unterzeichnende einer Initiative können die Rückzugsberechtigung schriftlich vereinbaren. Fehlt eine solche Vereinbarung oder ist sie ungültig, kann die Initiative nur durch schriftliche Erklärung aller dannzumal stimmberechtigten Initiantinnen und Initianten vorgenommen werden.
+
+###### Art. 10 Landsgemeindemandat
+
+<sup>1</sup> Die Argumente der Initiantinnen und Initianten werden im Landsgemeindemandat angemessen berücksichtigt.
+
+<sup>2</sup> Lange Begründungen können zusammenfassend wiedergegeben werden.
+
+###### Art. 11 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2018 in Kraft.
+
+cGS -
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 23.10.2017 | 01.01.2018 | Erlass | Erstfassung | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 23.10.2017 | 01.01.2018 | Erstfassung | - |
