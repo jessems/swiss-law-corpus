@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Ordinanza del 7 novembre 2001 concernente gli impianti elettrici a bassa tensione (Ordinanza sugli impianti a bassa tensione, OIBT)"
 short: "OIBT"
 lang: "it"
-version: "2016-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20160420/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20160420-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,11 @@ concernente gli impianti elettrici a bassa tensione
 734.27
 
 (Ordinanza sugli impianti a bassa tensione, OIBT)
-del 7 novembre 2001 (Stato 20 aprile 2016)
+del 7 novembre 2001 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
-visti gli articoli 3 e 55 numero 3 della legge del 24 giugno 19021
-sugli impianti elettrici (LIE);
-visto l’articolo 4 della legge federale del 4 ottobre 19742 a sostegno
-di provvedimenti per migliorare le finanze federali,
+visti gli articoli 3 e 55 capoverso 3 della legge del 24 giugno 19021
+sugli impianti elettrici (LIE),2
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -35,11 +33,8 @@ Oggetto e campo d’applicazione
 bassa tensione (impianti elettrici) e il controllo di questi impianti.
 2 Essa si applica agli impianti elettrici:
 
-a.
-
-alimentati con una tensione massima pari a 1000 V, corrente alternata,
-oppure a 1500 V, corrente continua;
-
+a.3 alimentati a corrente forte ma che funzionano con una tensione massima pari
+a 1000 V a corrente alternata oppure a 1500 V a corrente continua;
 b.
 
 alimentati con le tensioni di cui alla lettera a, ma che funzionano ad alta tensione (impianti ai raggi X, al neon, di ionizzazione, verniciatura elettrostatica, siepi elettriche ecc.).
@@ -52,22 +47,23 @@ ordinanza. Se, tuttavia, detti impianti possono mettere in pericolo persone o co
 presente ordinanza trova applicazione in tutta la sua estensione.
 4 Se singole disposizioni della presente ordinanza possono essere rispettate solo con
 
-grande difficoltà o ostacolano l’evoluzione tecnica, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento) oppure in
-casi meno importanti l’Ispettorato federale degli impianti a corrente forte (Ispettorato) possono autorizzare deroghe dietro richiesta motivata.
+grande difficoltà o ostacolano l’evoluzione tecnica, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC4) oppure in casi
+meno importanti l’Ispettorato federale degli impianti a corrente forte (Ispettorato)
+possono autorizzare deroghe dietro richiesta motivata.
 5 La presente ordinanza non si applica:
-
-a.
-
-agli impianti elettrici secondo l’articolo 42 capoverso 1 dell’ordinanza del
-23 novembre 19833 sulle ferrovie;
 
 RU 2002 128
 1
 RS 734.0
 2
-RS 611.010
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
 3
-RS 742.141.1
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+4
+Nuova espr. giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981). Di detta mod. é tenuto conto in tutto il presente testo.
 
 1
 
@@ -75,14 +71,19 @@ RS 742.141.1
 
 Impianti elettrici
 
+a.
+
+agli impianti elettrici secondo l’articolo 42 capoverso 1 dell’ordinanza del
+23 novembre 19835 sulle ferrovie;
+
 b.
 
 agli impianti elettrici degli impianti a fune secondo l’ordinanza del
-21 dicembre 20064 sugli impianti a fune;
+21 dicembre 20066 sugli impianti a fune;
 
 c.
 
-all’illuminazione di strade e piazze pubbliche.5
+all’illuminazione di strade e piazze pubbliche.7
 
 Art. 2
 
@@ -90,20 +91,22 @@ Definizioni
 
 1 Sono considerati impianti elettrici:
 
-a.
+a.8 gli impianti domestici secondo l’articolo 14 LIE;
+b.9 gli impianti alimentati da un impianto domestico in stretto rapporto di spazio
+con lo stesso e situati su un terreno di cui il detentore dell’impianto domestico di alimentazione ha il diritto di disporre, come pure le condutture di collegamento tra gli impianti domestici che attraversano terreni pubblici o privati;
 
-gli impianti interni secondo l’articolo 14 LIE;
+5
+6
+7
+8
+9
+10
 
-b.
-
-gli impianti alimentati da un impianto interno in stretto rapporto di spazio
-con lo stesso e situati su un terreno di cui il detentore dell’impianto interno
-di alimentazione ha il diritto di disporre, come pure le condutture di collegamento tra gli impianti interni che attraversano terreni pubblici o privati;
+2
 
 c.
 
-gli impianti per la produzione in proprio, con o senza raccordo alla rete di
-distribuzione a bassa tensione;
+gli impianti di produzione di energia10, con o senza raccordo alla rete di distribuzione a bassa tensione;
 
 d.
 
@@ -134,6 +137,21 @@ h.
 
 gli impianti elettrici dei battelli.
 
+RS 742.141.1
+RS 743.011
+Nuovo testo giusta il n. II 3 dell’annesso 2 all’O del 16 nov. 2011, in vigore dal
+1° lug. 2012 (RU 2011 6233).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Nuova espr. giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981). Di detta mod. é tenuto conto in tutto il presente testo.
+
+O sugli impianti a bassa tensione
+
+734.27
+
 2 Il punto di distinzione tra la linea di raccordo della rete di distribuzione a bassa
 
 tensione e l’impianto elettrico è costituito dai morsetti d’ingresso del ruttore di
@@ -141,33 +159,19 @@ sovraintensità.
 3 I gestori di rete sono imprese di diritto privato o pubblico che gestiscono una rete
 
 di distribuzione di elettricità per la fornitura ai consumatori finali.
-
-4
-5
-
-2
-
-RS 743.011
-Nuovo testo giusta il n. II 3 dell’annesso 2 all’O del 16 nov. 2011, in vigore dal
-1° lug. 2012 (RU 2011 6233).
-
-O sugli impianti a bassa tensione
-
 Art. 3
-
-734.27
 
 Esigenze di base in materia di sicurezza
 
-1 Gli impianti elettrici devono essere costruiti, modificati, mantenuti in esercizio e
+1 Gli impianti elettrici devono essere realizzati, modificati, mantenuti e controllati
 
-controllati secondo le regole riconosciute della tecnica. Essi non devono mettere in
-pericolo persone e cose se sono usati o esercitati correttamente, e, per quanto possibile, anche se è prevedibile che le regole a questo proposito non siano rispettate
-nonché nei casi di perturbazioni prevedibili.
-2 Per regole riconosciute della tecnica si intendono in particolare le norme della CEI6
+secondo le regole riconosciute della tecnica. Non devono mettere in pericolo persone, cose o animali in caso di utilizzo o esercizio conforme alle disposizioni e, per
+quanto possibile, anche in caso di prevedibile utilizzo o esercizio non conforme
+nonché in caso di perturbazioni prevedibili.11
+2 Per regole riconosciute della tecnica si intendono in particolare le norme della
 
-e del CENELEC7. In mancanza di norme armonizzate a livello internazionale si
-applicano le norme svizzere8.
+CEI12 e del CENELEC13. In mancanza di norme armonizzate a livello internazionale
+si applicano le norme svizzere14.
 3 Se non esistono norme tecniche specifiche, si prendono in considerazione le norme
 
 applicabili per analogia o eventuali istruzioni tecniche.
@@ -188,23 +192,21 @@ altri impianti elettrici o da materiali elettrici.
 3 Per
 
 la compatibilità elettromagnetica di materiali incorporati o raccordati agli
-impianti si applicano le disposizioni dell’ordinanza del 25 novembre 20159 sulla
-compatibilità elettromagnetica10.11
+impianti si applicano le disposizioni dell’ordinanza del 25 novembre 201515 sulla
+compatibilità elettromagnetica16.17
 
-4 Per la protezione dalle radiazioni non ionizzanti vigono le disposizioni dell’ordinanza del 23 dicembre 199912 sulla protezione dalle radiazioni non ionizzanti.
-5 Se, nonostante l’osservanza delle regole riconosciute della tecnica, si manifestano
-
-interferenze intollerabili ed eliminabili solo con grande dispendio, gli interessati
-cercano di accordarsi. Se non pervengono a un accordo, decide il Dipartimento, previa consultazione degli organi di controllo interessati (art. 21 LIE).
-
-6
-7
-8
-9
-10
+4 Per la protezione dalle radiazioni non ionizzanti vigono le disposizioni dell’ordinanza del 23 dicembre 199918 sulla protezione dalle radiazioni non ionizzanti.
 11
 12
+13
+14
+15
+16
+17
+18
 
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
 International Elettronical Commission (Commissione elettrotecnica internazionale).
 Comité Européen de Normalisation ELECtrotechnique (Comitato europeo di
 normalizzazione elettrotecnica).
@@ -219,9 +221,15 @@ RS 814.710
 3
 
 734.27
-Art. 5
 
 Impianti elettrici
+
+5 Se, nonostante l’osservanza delle regole riconosciute della tecnica, si manifestano
+
+interferenze intollerabili ed eliminabili solo con grande dispendio, gli interessati
+cercano di accordarsi. Se non pervengono a un accordo, decide il DATEC, previa
+consultazione degli organi di controllo interessati (art. 21 LIE).
+Art. 5
 
 Doveri del proprietario di un impianto elettrico
 
@@ -247,103 +255,86 @@ in modo stabile oppure interrompe, modifica o ripara tali raccordi deve avere
 un’autorizzazione d’installazione dell’Ispettorato.
 
 Sezione 2: Autorizzazione generale d’installazione
-Art. 7
+Art. 719
 
 Autorizzazione per le persone fisiche
 
-Le persone fisiche che eseguono sotto propria responsabilità lavori d’installazione
-ottengono l’autorizzazione generale d’installazione, a condizione che siano del
-mestiere e che offrano la garanzia di rispettare le prescrizioni della presente ordinanza.
-Art. 8
+Le persone fisiche che eseguono lavori d’installazione sotto la propria responsabilità
+ottengono l’autorizzazione generale d’installazione se:
 
-Persone del mestiere
-
-1 Persona del mestiere è chi:
+19
 
 4
 
 a.
 
-ha superato l’esame nelle materie professionali dell’esame superiore (esame
-di maestria) nella professione di installatore elettricista;
+sono del mestiere;
 
 b.
 
-ha concluso un tirocinio di montatore o disegnatore elettricista e studi di
-elettrotecnica in una Scuola universitaria professionale (SUP) o ha ottenuto
-un diploma equivalente in un altro istituto d’insegnamento (Scuola tecnica
-superiore [STS]) e ha superato un esame pratico;
-
-O sugli impianti a bassa tensione
-
-734.27
+il loro livello di formazione corrisponde allo stato della tecnica più recente
+ed è assicurata la loro formazione continua; e
 
 c.
 
-ha concluso un tirocinio di montatore o disegnatore elettricista e studi di
-elettrotecnica in una Scuola dei tecnici ST o ottenuto un diploma equivalente
-in un altro istituto d’insegnamento e può inoltre certificare lo svolgimento di
-un’attività pratica sotto la sorveglianza di una persona competente nel settore dell’installazione per un periodo di tre anni e ha superato un esame pratico;
+offrono la garanzia di rispettare le prescrizioni della presente ordinanza.
 
-d.
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
 
-ha concluso un tirocinio in una professione affine a quella di montatore o
-disegnatore elettricista o ha conseguito la maturità e concluso studi di elettrotecnica in un Politecnico federale, una Scuola universitaria professionale
-o una Scuola dei tecnici oppure ha ottenuto un diploma equivalente in un
-altro istituto d’insegnamento e può inoltre certificare lo svolgimento di
-un’attività pratica sotto la sorveglianza di una persona competente nel settore dell’installazione per un periodo di cinque anni e ha superato un esame
-pratico;
+O sugli impianti a bassa tensione
 
-e.
-
-ha ottenuto il diploma all’esame superiore di maestro in una professione
-affine a quella di installatore elettricista e può inoltre certificare lo svolgimento di un’attività pratica sotto la sorveglianza di una persona competente
-nel settore dell’installazione per un periodo di cinque anni e ha superato un
-esame pratico; o
-
-f.13 ha superato un esame equivalente all’esame superiore di maestro installatore
-elettricista in un Paese membro del CENELEC con garanzia di reciprocità e
-può certificare lo svolgimento in Svizzera di un’attività pratica sotto la sorveglianza di una persona competente nel settore dell’installazione per un periodo di tre anni. L’Ispettorato decide nei casi di dubbio; esso può esigere un
-esame.
-2 I particolari dell’esame pratico sono disciplinati dalla Commissione degli esami
-
-professionali e di maestria USIE14/UCS15 con la partecipazione della Segreteria di
-Stato per la formazione, la ricerca e l’innovazione16. Diverse materie d’esame possono essere definite in base alla formazione precedente, mentre i settori delle norme,
-delle tecniche di misurazione e dei controlli degli impianti devono essere esaminati
-in ogni caso.
-3 L’Ispettorato decide circa l’equivalenza di una formazione e riguardo alle profes-
-
-sioni affini a quelle di montatore o disegnatore elettricista.17
-
-13
-
-14
-15
-16
-
-17
-
-Nuovo testo giusta il n. 1 dell’all. 2 all’O del 26 giu. 2013 sull’obbligo di dichiarazione e
-sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2421).
-Unione svizzera degli installatori elettricisti.
-Unione delle centrali svizzere di elettricità.
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
-dal 1° gen. 2013.
-Nuovo testo giusta il n. 1 dell’all. 2 all’O del 26 giu. 2013 sull’obbligo di dichiarazione e
-sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2421).
-
-5
+Art. 820
 
 734.27
 
-Impianti elettrici
+Persone del mestiere nel settore dell’installazione
 
-Art. 9
+1 Persona del mestiere è chi ha superato l’esame professionale superiore (esame di
+
+maestria) quale esperto in installazioni e sicurezza elettriche.
+2 È inoltre persona del mestiere anche chi può dimostrare di avere svolto un’attività
+
+pratica nel settore dell’installazione sotto la sorveglianza di una persona del mestiere
+per un periodo di tre anni, ha superato un esame pratico e:
+a.
+
+è titolare di un un attestato federale di capacità quale installatore elettricista
+AFC e un diploma di una scuola universitaria professionale (SUP) in tecnologia energetica / elettrotecnica (Bachelor o Master of science SUP) o di un
+diploma di una scuola specializzata superiore (SSS) oppure di un diploma
+equivalente;
+
+b.
+
+è titolare di un attestato federale di capacità in una professione affine a quella di installatore elettricista AFC o ha conseguito la maturità ed è titolare di
+un diploma di un Politecnico federale o di una SUP in tecnologia energetica/
+elettrotecnica (Bachelor o Master of science SUP) o di un diploma di una
+SSS oppure di un diploma equivalente; o
+
+c.
+
+è titolare di un diploma federale (esame professionale superiore, EPS) in una
+professione affine a quella di esperto in installazioni e sicurezza elettriche.
+
+3 Il DATEC stabilisce i particolari dell’esame pratico in collaborazione con le usuali
+
+organizzazioni del mondo del lavoro del settore. Devono essere in ogni caso valutate
+le competenze rilevanti ai fini della sicurezza conformemente all’esame professionale quale elettricista capo progetto in installazione e sicurezza e all’esame professionale superiore quale esperto in installazioni e sicurezza elettriche.
+4 L’Ispettorato
+
+decide circa l’equivalenza delle qualifiche professionali estere e
+riguardo alle professioni affini a quelle di installatore elettricista AFC, applicando
+per analogia le disposizioni dell’ordinanza del 19 novembre 200321 sulla formazione
+professionale.
+Art. 922
 
 Autorizzazione per le imprese
 
-1 Ottengono l’autorizzazione generale d’installazione le imprese che:
+1 Le imprese ottengono l’autorizzazione generale d’installazione se:
+
+20
+21
+22
 
 a.
 
@@ -353,15 +344,34 @@ esercitare con efficacia la sorveglianza tecnica sui lavori d’installazione
 
 b.
 
-offrono la garanzia di rispettare le prescrizioni della presente ordinanza.
+il livello di formazione della persona del mestiere e delle persone menzionate nell’autorizzazione di installazione corrisponde allo stato della tecnica più
+recente e la loro formazione continua è assicurata;
 
-2 Queste condizioni si applicano anche alle succursali gestite in modo autonomo.
+c.
+
+offrono la garanzia di rispettare le prescrizioni della presente ordinanza.
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+RS 412.101
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+
+5
+
+734.27
+
+Impianti elettrici
+
+2 Le succursali delle imprese di cui al capoverso 1 non necessitano di una propria
+
+autorizzazione generale d’installazione. Come l’impresa stessa, devono tuttavia
+soddisfare i requisiti di cui al capoverso 1.
 3 Se un’impresa occupa il responsabile tecnico a tempo parziale, l’autorizzazione
 
 generale d’installazione è accordata solo se:
 a.
 
-il suo tasso di occupazione è di almeno il 20 per cento;
+il suo tasso di occupazione è di almeno il 40 per cento;
 
 b.
 
@@ -369,58 +379,110 @@ l’onere di lavoro corrisponde al tasso di occupazione; e
 
 c.
 
-il responsabile in questione non si occupa complessivamente di più di tre
+il responsabile in questione non si occupa complessivamente di più di due
 imprese.
 
-Art. 10
+Art. 1023
 
 Organizzazione dell’impresa
 
-1 Le imprese devono occupare a tempo pieno almeno una persona del mestiere inca-
+1 Le imprese devono occupare almeno un responsabile tecnico a tempo pieno ogni
 
-ricata della sorveglianza tecnica per 20 controllori di impianti elettrici/capo montatori, montatori elettricisti, elettricisti di montaggio, apprendisti o ausiliari occupati
-nel settore dell’installazione.
-2 Questa condizione si applica anche alle succursali gestite in modo autonomo.
-3 L’esecuzione dei lavori d’installazione deve essere affidata solo a collaboratori
+20 persone occupate nell’installazione.
+2 Nelle imprese che occupano più di 20 persone nell’installazione, ad ogni responsa-
 
-che:
-a.18 possiedono un attestato federale di capacità di montatore elettricista o un diploma equivalente; l’Ispettorato decide circa l’equivalenza; o
+bile tecnico occupato a tempo pieno possono essere sottoposte al massimo tre persone autorizzate a eseguire il controllo secondo l’articolo 27 capoverso 1, ciascuna
+delle quali a sua volta può sorvegliare al massimo altre 10 persone.
+3 Le succursali devono soddisfare i requisiti di cui al capoverso 1 come l’impresa
+
+stessa. Possono organizzarsi conformemente al capoverso 2.
+Art. 10a24
+
+Esecuzione di lavori d’installazione da parte di personale
+dell’impresa stessa
+
+1 Le imprese possono affidare l’esecuzione di lavori d’installazione solamente a
+
+dipendenti che:
+a.
+
+sono titolari di un attestato federale di capacità quale installatore elettricista
+AFC o di un diploma equivalente; o
+
 b.
 
-possiedono un attestato federale di capacità di elettricisti di montaggio.
+sono titolari di un attestato federale di capacità quale elettricista di montaggio AFC o di un diploma equivalente.
 
-4 Gli impianti elettrici possono essere messi in servizio solo sotto la sorveglianza di
+2 Le persone del mestiere e le persone secondo il capoverso 1 lettera a possono
 
-persone competenti o di collaboratori secondo il capoverso 3 lettera a.
-5 Gli apprendisti e gli ausiliari possono eseguire lavori d’installazione solo sotto la
+effettuare la prima messa in servizio di impianti elettrici.
+3 Le persone secondo il capoverso 1 lettera b possono effettuare la prima messa in
 
-direzione e la sorveglianza di persone competenti o di collaboratori secondo il capoverso 3.
-6 Le persone del mestiere e i collaboratori secondo il capoverso 3 possono sorve-
+servizio solamente degli impianti elettrici che rientrano nella loro formazione. Possono effettuare la prima messa in servizio di altri impianti elettrici solamente sotto la
+sorveglianza di una persona del mestiere o di una persona secondo il capoverso 1
+lettera a.
+4 Gli apprendisti e gli ausiliari possono eseguire lavori d’installazione solo sotto la
 
-gliare al massimo cinque apprendisti o ausiliari.
-7 Il responsabile tecnico vigila affinché i lavori d’installazione siano regolarmente
-
-controllati.
-
-18
+direzione e la sorveglianza di persone del mestiere o di persone secondo il capoverso
+1.
+23
+24
 
 6
 
-Nuovo testo giusta il n. 1 dell’all. 2 all’O del 26 giu. 2013 sull’obbligo di dichiarazione e
-sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2421).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 
 O sugli impianti a bassa tensione
 
-Art. 11
-
 734.27
+
+5 Le persone del mestiere e le persone secondo il capoverso 1 possono sorvegliare al
+
+massimo cinque apprendisti o ausiliari.
+6 Le persone del mestiere e le persone autorizzate a eseguire il controllo secondo
+
+l’articolo 10 capoverso 2 vigilano affinché i lavori d’installazione siano controllati
+conformemente all’articolo 24.
+7 L’Ispettorato decide circa l’equivalenza dei diplomi.
+
+Art. 10b25
+
+Affidamento dei lavori ad altre imprese e a persone singole
+
+1 Le imprese titolari di un’autorizzazione d’installazione secondo l’articolo 9 posso-
+
+no affidare l’esecuzione di lavori d’installazione:
+a.
+
+ad altre imprese che soddisfano i criteri di cui all’articolo 9;
+
+b.
+
+a persone singole, se per l’esecuzione dei lavori di installazione sono integrate nell’impresa come persone dell’impresa stessa secondo le prescrizioni
+degli articoli 10 e 10a.
+
+2 L’impresa
+
+che ha affidato i lavori resta in ogni caso responsabile dei lavori
+d’installazione eseguiti da imprese o persone secondo il capoverso 1 e dell’esecuzione del controllo finale secondo l’articolo 24 capoverso 2.
+
+3 Le persone del mestiere e le persone autorizzate a eseguire il controllo secondo
+
+l’articolo 10 capoverso 2 dell’impresa che ha affidato i lavori fanno in modo che i
+lavori di installazione eseguiti da imprese o persone di cui al capoverso 1 siano
+controllati regolarmente.
+Art. 11
 
 Autorizzazione sostitutiva
 
 1 Se un’impresa non occupa temporaneamente una persona del mestiere, l’Ispetto-
 
-rato può rilasciare un’autorizzazione sostitutiva se l’impresa occupa almeno un controllore elettricista / capo montatore o una persona che soddisfi le condizioni poste
-agli elettricisti di fabbrica (art. 13). Tale persona deve essere menzionata nell’autorizzazione sostitutiva.
+rato può rilasciarle un’autorizzazione sostitutiva se l’impresa occupa almeno una
+persona autorizzata al controllo o una persona che soddisfa le condizioni per il
+rilascio di un’autorizzazione per lavori a impianti propri all’impresa (art. 13). Tale
+persona deve essere menzionata nell’autorizzazione sostitutiva.26
 2 L’autorizzazione sostitutiva è valida sei mesi; essa può essere prorogata al mas-
 
 simo di sei mesi.
@@ -429,7 +491,20 @@ simo di sei mesi.
 torato controlla particolarmente i suoi lavori d’installazione. Le spese sono a carico
 del titolare dell’autorizzazione sostitutiva.
 
-Sezione 3: Autorizzazione d’installazione limitata
+25
+26
+
+Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+
+7
+
+734.27
+
+Impianti elettrici
+
+Sezione 3:27 Autorizzazione d’installazione limitata
 Art. 12
 
 Tipi
@@ -438,138 +513,185 @@ Tipi
 
 a.
 
-per lavori d’installazione all’interno di un’impresa (art. 13);
+per lavori a impianti propri all’impresa (art. 13);
 
 b.
 
-per i lavori d’installazione di impianti speciali (art. 14);
+per i lavori d’installazione su impianti speciali (art. 14);
 
 c.
 
 per il raccordo di materiali elettrici (art. 15).
 
-2 Le autorizzazioni limitate ai sensi del capoverso 1 lettere b e c non possono essere
+2 Un’impresa
 
-cumulate.
+può essere contemporaneamente titolare di diverse autorizzazioni
+limitate secondo il capoverso 1 lettere b e c, se le persone menzionate in tali autorizzazioni non sono le stesse.
 Art. 13
 
-Autorizzazione per lavori d’installazione all’interno di un’impresa
+Autorizzazione per lavori a impianti propri all’impresa
 
-1 L’autorizzazione per lavori d’installazione all’interno di un’impresa viene rila-
+1 L’autorizzazione per lavori a impianti propri all’impresa è rilasciata a un’impresa
 
-sciata alle imprese che impiegano, per l’esecuzione di tali lavori, propri dipendenti
-(elettricisti di fabbrica) i quali:
+che impiega, per l’esecuzione di tali lavori, propri dipendenti (elettricisti di fabbrica)
+i quali:
 a.
 
-sono titolari dell’attestato federale di capacità di montatore elettricista e possono inoltre certificare lo svolgimento di un’attività pratica nel settore
-dell’installazione elettrica per un periodo di almeno tre anni sotto la sorveglianza di una persona del mestiere;
+sono titolari di un attestato federale di capacità quali installatore elettricista
+AFC e possono inoltre dimostrare di aver svolto un’attività pratica nel settore dell’installazione elettrica per un periodo di almeno tre anni sotto la sorveglianza di una persona del mestiere;
 
 b.
 
-sono titolari dell’attestato federale di capacità in una professione affine a
-quella di montatore o disegnatore elettricista o di un diploma equivalente e
-possono inoltre certificare lo svolgimento di un’attività pratica nel settore
-dell’installazione elettrica per un periodo di almeno cinque anni sotto la sorveglianza di una persona del mestiere; o
+sono titolari di un attestato federale di capacità in una professione affine a
+quella di installatore elettricista AFC o di un diploma equivalente e possono
+inoltre dimostrare di aver svolto un’attività pratica nel settore dell’installazione elettrica per un periodo di almeno cinque anni sotto la sorveglianza
+di una persona del mestiere; o
 
 c.
 
-hanno superato l’esame di elettricista di fabbrica.
+hanno superato un esame organizzato dall’Ispettorato.
 
-2 L’Ispettorato decide in merito alle professioni affini a quelle di montatore o dise-
+2 L’Ispettorato decide in merito alle professioni affini a quella di installatore elettri-
 
-gnatore elettricista e all’equivalenza del diploma secondo il capoverso 1 lettera b.
-3 L’autorizzazione conferisce il diritto di eseguire i seguenti lavori d’installazione
+cista AFC e all’equivalenza del diploma secondo il capoverso 1 lettera b.
+3 L’autorizzazione conferisce il diritto di eseguire i seguenti lavori a impianti propri
 
-all’interno dell’impresa:
-7
-
-734.27
-
-Impianti elettrici
-
+all’impresa:
 a.
 
 lavori di manutenzione ed eliminazione delle perturbazioni;
 
 b.
 
-modifica dell’impianto a valle del ruttore di sovraintensità di consumatori o
-di un’utenza;
+modifica dell’impianto a valle del ruttore di sovraintensità di un’utenza o del
+ruttore differenziale di protezione per circuiti terminali;
 
 c.
 
-sui cantieri, tutti i lavori d’installazione a valle del distributore principale.
+lavori d’installazione a valle del punto di separazione dalla rete nel caso di
+impianti temporanei come quelli di cantieri, mercati, circhi e aziende di spettacolo.
 
-4 Il titolare dell’autorizzazione provvede affinché sia sempre garantita l’assistenza
+4 Il titolare dell’autorizzazione provvede affinché:
 
-tecnica professionale dei dipendenti impiegati nell’azienda da parte di un servizio
-d’ispezione accreditato.
-Art. 14
+27
 
-Autorizzazione per installazioni speciali
-
-1 Un’autorizzazione per lavori d’installazione a impianti la cui esecuzione richiede
-
-conoscenze particolari (ad es. montacarichi, nastri trasportatori, impianti di allarme,
-insegne luminose, battelli) è concessa a un’impresa che affida l’esecuzione di tali
-lavori a propri dipendenti, i quali:
-a.
-
-adempiono le condizioni poste agli elettricisti di fabbrica (art. 13 cpv. 1) e
-possono dimostrare di aver svolto, sotto la sorveglianza di una persona del
-mestiere o di una persona che ha superato il relativo esame dell’Ispettorato,
-tre anni di attività pratica su queste installazioni; o
-
-b.
-
-possono dimostrare di aver svolto, sotto la sorveglianza di una persona del
-mestiere o di una persona che ha superato il relativo esame dell’Ispettorato,
-tre anni di attività pratica su tali installazioni e hanno superato essi stessi
-questo esame.
-
-2 L’autorizzazione dà il diritto di eseguire i lavori d’installazione in essa menzionati.
-
-Art. 15
-
-Autorizzazione di raccordo
-
-1 L’autorizzazione è concessa a un’impresa che affida l’esecuzione dei lavori a pro-
-
-pri dipendenti, i quali soddisfano le condizioni poste agli elettricisti di fabbrica
-(art. 13 cpv. 1).
-2 L’autorizzazione concede il diritto di raccordare e sostituire materiali elettrici fissi
-
-allacciati stabilmente.
-3 In casi speciali, l’Ispettorato può rilasciare l’autorizzazione di raccordo a imprese
-
-che non soddisfano pienamente le condizioni richieste per l’autorizzazione. L’autorizzazione è rilasciata a condizione che i dipendenti impiegati per svolgere i lavori
-superino un esame organizzato dall’Ispettorato.
-
-Sezione 4: Lavori d’installazione senza autorizzazione
-Art. 16
-1 Non hanno bisogno di un’autorizzazione d’installazione le persone del mestiere
-
-secondo l’articolo 8, i controllori di impianti elettrici / capo montatori e i montatori
-elettricisti titolari dell’attestato federale di capacità, i quali eseguono lavori d’installazione nei locali da loro abitati e nei locali annessi di loro proprietà.
 8
+
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
 
 O sugli impianti a bassa tensione
 
 734.27
 
-2 Non è inoltre necessaria un’autorizzazione d’installazione per:
-
 a.
 
-i lavori d’installazione eseguiti in locali abitati personalmente e nei locali
-annessi, in circuiti monofase per lampade e prese di corrente preceduti da
-ruttori di sovraintensità, e protetti da ruttore differenziale con un’intensità
-nominale di funzionamento non superiore a 30 mA;
+la formazione dei dipendenti dell’impresa menzionati nell’autorizzazione
+corrisponda allo stato della tecnica più recente;
 
 b.
 
-il montaggio e lo smontaggio di fonti luminose, con i relativi interruttori, nei
-locali abitati personalmente e nei locali annessi.
+le persone di cui alla lettera a portino a termine la necessaria formazione
+continua; e
+
+c.
+
+sia garantita senza interruzioni l’assistenza tecnica professionale delle persone di cui alla lettera a da parte di un servizio d’ispezione accreditato.
+
+Art. 14
+
+Autorizzazione per lavori d’installazione su impianti speciali
+
+1 Un’autorizzazione per lavori d’installazione su impianti la cui esecuzione richiede
+
+conoscenze specifiche, in particolare su impianti di allarme, montacarichi, nastri
+trasportatori, insegne luminose, impianti fotovoltaici, impianti di batterie fissi,
+gruppi statici di continuità e battelli, è concessa a un’impresa che affida l’esecuzione
+di tali lavori a propri dipendenti, i quali:
+a.
+
+soddisfano le condizioni per il rilascio di un’autorizzazione per lavori su impianti propri all’impresa (art. 13 cpv. 1) e dimostrano di aver svolto, sotto la
+sorveglianza di una persona del mestiere o di una persona che ha superato il
+relativo esame dell’Ispettorato, tre anni di attività pratica su tali impianti; o
+
+b.
+
+hanno superato un esame organizzato dall’Ispettorato e dimostrano di aver
+svolto, sotto la sorveglianza di una persona del mestiere o di una persona che
+ha superato anch’essa il relativo esame dell’Ispettorato, tre anni di attività
+pratica su tali impianti.
+
+2 L’autorizzazione concede il diritto di eseguire i lavori d’installazione in essa men-
+
+zionati.
+3 L’articolo 13 capoverso 4 lettere a e b si applica per analogia.
+4 I dipendenti dell’impresa non menzionati nell’autorizzazione possono eseguire
+lavori di manutenzione e riparazione ad impianti di allarme, montacarichi, nastri
+trasportatori e battelli se hanno seguito un corso riconosciuto dall’Ispettorato per
+simili lavori su relativi impianti, comprendente almeno 40 lezioni di sicurezza
+elettrica, nell’impresa o presso un centro di formazione riconosciuto. I lavori devono
+concludersi con un controllo dei lavori eseguiti. Il risultato di questo controllo deve
+essere documentato.28
+
+Art. 15
+
+Autorizzazione di raccordo
+
+1 L’autorizzazione di raccordo è concessa a un’impresa che affida l’esecuzione dei
+
+lavori a propri dipendenti, i quali:
+a.
+
+soddisfano le condizioni per il rilascio di un’autorizzazione per lavori su impianti propri all’impresa (art. 13 cpv. 1); o
+
+b.
+
+hanno superato un esame organizzato dall’Ispettorato.
+
+2 Tale autorizzazione concede il diritto di raccordare e sostituire i materiali elettrici
+
+allacciati stabilmente o da allacciare stabilmente in essa menzionati.
+28
+
+Correzione del 31 ott. 2017 (RU 2017 5761).
+
+9
+
+734.27
+
+Impianti elettrici
+
+3 L’articolo 13 capoverso 4 lettere a e b si applica per analogia.
+4I
+
+dipendenti dell’impresa non menzionati nell’autorizzazione possono eseguire
+lavori di manutenzione e riparazione a componenti rilevanti per il funzionamento e
+collegati direttamente a una centralina di comando a valle di un interruttore generale,
+di impianti sanitari, di riscaldamento, di refrigerazione, di ventilazione e di climatizzazione, se hanno seguito, all’interno dell’impresa o presso un centro di formazione
+riconosciuto, un corso riconosciuto dall’Ispettorato per lavori di questo tipo sugli
+impianti in questione, comprendente almeno 40 lezioni sulla sicurezza elettrica. I
+lavori devono concludersi con un controllo dei lavori eseguiti. Il risultato di questo
+controllo deve essere documentato.29
+
+Sezione 4: Lavori d’installazione senza autorizzazione
+Art. 16
+1 Non necessitano di un’autorizzazione d’installazione le persone del mestiere se-
+
+condo l’articolo 8, le persone autorizzate a eseguire il controllo secondo l’articolo 27
+e gli installatori elettricisti AFC che eseguono lavori d’installazione nei locali da
+loro abitati o di loro proprietà e nei locali a questi annessi.30
+2 Non necessitano inoltre di un’autorizzazione d’installazione le persone che:
+
+a.
+
+installano singole prese di corrente e singoli interruttori in impianti esistenti
+situati in locali da loro abitati e nei locali annessi, in circuiti terminali monofase a valle di ruttori di sovraintensità e protetti da ruttore differenziale con
+un’intensità nominale di funzionamento non superiore a 30 mA;
+
+b.
+
+montano e smontano fonti luminose, con i relativi interruttori, in locali da
+loro abitati e nei locali annessi.31
 
 3 Gli impianti elettrici di cui ai capoversi 1 e 2 lettera a devono essere controllati dal
 
@@ -585,12 +707,25 @@ Contenuto dell’autorizzazione d’installazione
 
 a.
 
+29
+30
+31
+
+10
+
 il titolare dell’autorizzazione;
 
-b.
+La correzione del 28 dic. 2017 concerne soltanto il testo francese (RU 2017 7785).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
 
-il responsabile tecnico e il suo grado di occupazione; e
+O sugli impianti a bassa tensione
 
+734.27
+
+b.32 il responsabile tecnico e il suo tasso di occupazione nonché le persone autorizzate a eseguire il controllo secondo l’articolo 10 capoverso 2; e
 c.
 
 le altre persone del mestiere che hanno il diritto di firma nei confronti dei
@@ -609,7 +744,8 @@ dell’autorizzazione; e
 
 c.
 
-il tipo e l’estensione dei lavori d’installazione autorizzati e l’organo di controllo.
+il tipo e l’estensione dei lavori d’installazione autorizzati ed eventualmente i
+materiali e gli impianti per i quali l’autorizzazione è valida.33
 
 3 Le autorizzazioni per i lavori d’installazione interni all’impresa indicano inoltre il
 
@@ -626,13 +762,6 @@ Svizzera.
 persona che possiede le conoscenze professionali per il rilascio dell’autorizzazione
 lascia l’impresa, l’autorizzazione d’installazione non è più valida per questa
 impresa.
-
-9
-
-734.27
-
-Impianti elettrici
-
 Art. 19
 
 Modifica e revoca dell’autorizzazione d’installazione
@@ -650,7 +779,7 @@ b.
 
 nonostante diffida, il titolare dell’autorizzazione o il suo personale infrangono gravemente la presente ordinanza.
 
-3 L’Ispettorato può rendere pubblica la revoca di un’autorizzazione d’installazione.
+3 L’Ispettorato rende pubblica la revoca di un’autorizzazione d’installazione.34
 
 Art. 20
 
@@ -659,6 +788,23 @@ Registro delle autorizzazioni d’installazione
 1 L’Ispettorato tiene un registro delle autorizzazioni d’installazione; questo registro è
 
 pubblico.
+32
+33
+34
+
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+
+11
+
+734.27
+
+Impianti elettrici
+
 2 Le autorizzazioni d’installazione revocate devono essere cancellate senza indugio
 
 dal registro.
@@ -669,7 +815,9 @@ Esami
 1 L’Ispettorato organizza gli esami necessari per ottenere le autorizzazioni limitate
 
 d’installazione (art. 13 cpv. 1 lett. c, 14 cpv. 1 lett. b e 15 cpv. 3).
-2 Il Dipartimento disciplina le condizioni d’esame.
+2 Il DATEC disciplina le condizioni d’esame in collaborazione con le organizzazioni
+
+del mondo del lavoro.35
 
 Capitolo 3: Esecuzione dei lavori d’installazione
 Art. 22
@@ -701,64 +849,115 @@ e.
 
 schermata dalle parti vicine rimaste sotto tensione.
 
-2 Solo i montatori elettricisti con attestato federale di capacità, o persone con forma-
+2 Possono lavorare agli impianti elettrici sotto tensione solo gli installatori elettricisti
 
-zione equivalente, possono lavorare agli impianti elettrici sotto tensione. Essi devono essere specialmente istruiti ed equipaggiati per tali lavori secondo le più recenti
-conoscenze in materia.
+AFC o persone con formazione equivalente. Devono essere specialmente istruiti ed
+equipaggiati per tali lavori secondo le più recenti conoscenze in materia.36
 3 Per i lavori agli impianti elettrici sotto tensione, devono sempre essere impiegate
 
 due persone. Una di esse è designata quale responsabile.
-10
+Art. 2337
+
+Obbligo di notifica in caso di autorizzazione generale d’installazione
+
+1I
+
+titolari di un’autorizzazione generale d’installazione o di un’autorizzazione
+sostitutiva devono notificare al gestore della rete a bassa tensione che alimenta
+l’impianto elettrico tutti i lavori effettuati sull’impianto, prima della loro esecuzione.
+
+2 La notifica non è necessaria se:
+
+a.
+
+35
+36
+37
+
+12
+
+i lavori d’installazione durano meno di quattro ore (piccole installazioni); e
+
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
 
 O sugli impianti a bassa tensione
 
-Art. 23
+b.
 
 734.27
 
-Obbligo di notificazione in caso di autorizzazione generale
-d’installazione
+i lavori comportano una variazione della potenza complessivamente inferiore a 3,6 kVA.
 
-1 La persona menzionata nell’autorizzazione generale d’installazione o nell’autoriz-
+Art. 2438
 
-zazione sostitutiva deve annunciare al gestore della rete che alimenta l’impianto,
-mediante notificazione, i lavori effettuati sull’impianto, prima della loro esecuzione.
-Se la potenza di allacciamento degli impianti è inferiore complessivamente a
-3,6 kVA, i lavori d’installazione possono essere eseguiti senza avviso d’installazione
-al gestore della rete. Il rapporto di sicurezza deve essere allestito in ogni caso.
-2 Dopo il controllo finale, il proprietario notifica al gestore della rete la conclusione
+Prima verifica durante la realizzazione e controllo finale interno
+all’impresa
 
-dei lavori d’installazione consegnandogli il rapporto di sicurezza.
-Art. 24
+1 Prima della messa in servizio di un impianto elettrico o di sue parti deve essere
 
-Prima verifica e controllo finale interno all’impresa
+effettuata una prima verifica durante la realizzazione. Questa prima verifica deve
+essere messa a verbale.
+2 Prima della consegna di un impianto elettrico al proprietario deve essere effettuato
 
-1 Una prima verifica è effettuata prima della messa in servizio, parallelamente alla
+un controllo finale. Questo controllo finale è effettuato:
+a.
 
-costruzione d’impianti o di parti d’impianti elettrici.
-2 Prima della consegna al proprietario, una persona del mestiere secondo l’articolo 8
+da una persona del mestiere secondo l’articolo 8 o da una persona autorizzata al controllo secondo l’articolo 27 capoverso 1; oppure
 
-o un controllore elettricista / capo montatore deve effettuare un controllo finale e
-raccogliere i risultati in un rapporto di sicurezza.
-3 Per gli impianti elettrici alla cui realizzazione hanno collaborato diverse imprese,
+b.
 
-ognuna con un responsabile tecnico, il controllo finale deve essere effettuato o
-sovrinteso dalla persona designata responsabile di tutto l’impianto dal proprietario
-dello stesso. Questa persona deve anche allestire e firmare il rapporto di sicurezza.
-Art. 25
+nel caso di un impianto elettrico alla cui realizzazione hanno collaborato diverse imprese, ognuna con un responsabile tecnico: dalla persona designata
+come responsabile di tutto l’impianto dal proprietario dello stesso.
 
-Obbligo di notificazione in caso di autorizzazioni
-d’installazione limitate
+3 Per consegna si intende il momento a partire dal quale l’impianto o sue parti sono
+
+utilizzati in maniera conforme alla destinazione.
+4 Le persone che effettuano il controllo finale devono indicare i risultati di questo
+
+controllo in un rapporto di sicurezza (art. 37).
+5 Il rapporto di sicurezza deve essere consegnato al proprietario dell’impianto dal
+
+titolare dell’autorizzazione generale d’installazione o dell’autorizzazione sostitutiva.
+Per i lavori secondo l’articolo 23 capoverso 2 lettera a è sufficiente il verbale della
+prima verifica.
+6 Dopo il controllo finale, il proprietario notifica al gestore della rete la conclusione
+
+dei lavori d’installazione e gli consegna il rapporto di sicurezza.
+Art. 2539
+
+Obbligo di notifica in caso di autorizzazioni d’installazione limitate
 
 1 I lavori d’installazione eseguiti nell’ambito di un’autorizzazione d’installazione
 
-limitata devono essere notificati, prima di essere intrapresi, al gestore della rete che
-alimenta l’impianto.
-2 Le persone menzionate in un’autorizzazione limitata effettuano i controlli finali
+limitata devono essere notificati, prima di essere intrapresi, al gestore della rete di
+distribuzione a bassa tensione che alimenta l’impianto elettrico.
+2 Le persone menzionate nell’autorizzazione limitata effettuano una prima verifica o
 
-secondo le indicazioni dell’Ispettorato e conservano, all’attenzione degli organi di
-controllo, i protocolli firmati.
-3 Invece di un rapporto di sicurezza, allestiscono un elenco dei lavori eseguiti.
+un controllo dei lavori eseguiti e redigono un verbale in merito. Lo firmano e lo
+conservano per gli organi di controllo.
+3 Redigono un elenco dei lavori eseguiti.
+4 Il titolare di un’autorizzazione d’installazione limitata consegna al proprietario
+
+dell’impianto, per i lavori secondo il capoverso 1, il verbale della prima verifica o il
+verbale del controllo dei lavori eseguiti.
+38
+39
+
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+
+13
+
+734.27
+
+Impianti elettrici
 
 Capitolo 4: Controllo degli impianti
 Sezione 1: Obbligo di autorizzazione
@@ -779,12 +978,8 @@ i servizi d’ispezione accreditati;
 c.
 
 i gestori di rete;
-11
 
-734.27
 d.
-
-Impianti elettrici
 
 l’Ispettorato.
 
@@ -809,22 +1004,25 @@ devono tenere una contabilità separata.
 4 L’accreditamento
 
 dei servizi d’ispezione è retto dall’ordinanza del 17 giugno
-199619 sull’accreditamento e sulla designazione. Il Dipartimento può stabilire i
-requisiti tecnici dell’accreditamento; a tale scopo sente l’Ispettorato e le organizzazioni professionali.
-Art. 27
+199640 sull’accreditamento e sulla designazione. Il DATEC può stabilire i requisiti
+tecnici dell’accreditamento; a tale scopo sente l’Ispettorato e le organizzazioni
+professionali.
+Art. 2741
 
 Autorizzazione di controllo
 
-1 L’autorizzazione di controllo è accordata a una persona fisica se:
+1 L’autorizzazione di controllo è accordata a una persona che effettua sotto la pro-
 
+pria responsabilità controlli di impianti se:
 a.
 
-è del mestiere (art. 8) o ha superato l’esame professionale di controllore elettricista/capo montatore;
+è del mestiere (art. 8) o ha superato l’esame professionale quale elettricista
+capo progetto in installazione e sicurezza;
 
 b.
 
-il suo livello di formazione corrisponde allo stato attuale della tecnica e la
-formazione continua è garantita;
+il suo livello di formazione corrisponde allo stato della tecnica più recente ed
+è assicurata la sua formazione continua;
 
 c.
 
@@ -832,42 +1030,48 @@ le direttive di lavoro interne relative alle attività di controllo sono aggiorn
 
 d.
 
-apparecchi di misurazione e di controllo adeguati e calibrati sono a disposizione.
+dispone di apparecchi di misurazione e di controllo adeguati e calibrati.
 
-2 L’autorizzazione di controllo è concessa a una persona giuridica se:
+2 L’autorizzazione di controllo è accordata a un’impresa se:
+
+40
+41
+
+14
+
+RS 946.512
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+
+O sugli impianti a bassa tensione
+
+734.27
 
 a.
 
-fa eseguire i controlli da persone del mestiere (art. 8) o che hanno superato
-l’esame professionale di controllore elettricista / capo montatore;
+per i controlli impiega una persona che dispone di una formazione secondo il
+capoverso 1 (persona autorizzata ad eseguire il controllo);
 
 b.
 
-il livello di formazione professionale del personale di controllo corrisponde
-allo stato attuale della tecnica e la formazione continua è garantita;
+il livello di formazione della persona autorizzata ad eseguire il controllo corrisponde allo stato della tecnica più recente ed è assicurata la sua formazione
+continua;
 
 c.
 
 le direttive di lavoro interne relative alle attività di controllo sono aggiornate
-e accessibili al personale incaricato del controllo;
+e accessibili alle persone autorizzate ad eseguire il controllo;
 
 d.
 
-apparecchi di misurazione e di controllo adeguati e calibrati sono a disposizione.
+sono a disposizione gli apparecchi di misurazione e di controllo adeguati e
+calibrati.
 
 3 L’autorizzazione è illimitata e non è trasferibile. È valida in tutta la Svizzera.
+4 Nell’autorizzazione sono menzionate le persone autorizzate a eseguire il controllo
 
-19
-
-12
-
-RS 946.512
-
-O sugli impianti a bassa tensione
-
+degli impianti.
 Art. 28
-
-734.27
 
 Modifica, revoca ed estinzione dell’autorizzazione di controllo
 
@@ -886,9 +1090,9 @@ nonostante diffida, il titolare dell’autorizzazione o il suo personale infrang
 
 3 L’autorizzazione
 
-di controllo accordata a un’impresa si estingue quando quest’ultima non impiega più personale che dispone delle conoscenze tecniche richieste.
+di controllo accordata a un’impresa si estingue quando quest’ultima non impiega più personale che dispone delle conoscenze tecniche richieste.42
 
-4 L’Ispettorato può rendere pubblica la revoca di un’autorizzazione di controllo.
+4 L’Ispettorato rende pubblica la revoca di un’autorizzazione di controllo.43
 
 Art. 29
 
@@ -906,6 +1110,21 @@ Requisiti dei gestori di rete e dell’Ispettorato
 
 I requisiti dell’articolo 27 capoverso 2 sono applicabili per analogia al personale di
 controllo e all’equipaggiamento dei gestori di rete e dell’Ispettorato.
+
+42
+43
+
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+
+15
+
+734.27
+
+Impianti elettrici
+
 Art. 31
 
 Indipendenza dei controlli
@@ -915,51 +1134,51 @@ un impianto non può effettuare né il controllo di collaudo previsto dall’art
 capoverso 3 né il controllo periodico né i controlli saltuari.
 
 Sezione 2: Competenze e compiti degli organi di controllo
-Art. 32
+Art. 3244
 
 Controlli tecnici
 
 1 Gli organi di controllo indipendenti e i servizi d’ispezione accreditati effettuano
 
-controlli tecnici di impianti elettrici su mandato dei proprietari e allestiscono i relativi rapporti di sicurezza.
+controlli tecnici di impianti elettrici su mandato dei proprietari e redigono i relativi
+rapporti di sicurezza.
 2 Le attività secondo il capoverso 1 devono essere effettuate solo da servizi d’ispe-
 
 zione accreditati per:
 a.
 
 gli impianti elettrici che presentano un rischio potenziale particolare
-(impianti speciali);
+(impianti speciali, n. 1 dell’allegato);
 
 b.
 
-gli impianti elettrici i cui proprietari sono titolari di un’autorizzazione limitata (art. 12 cpv. 1).
+impianti elettrici i cui proprietari sono titolari di un’autorizzazione limitata
+(art. 12 cpv. 1).
 
-13
+3 I proprietari di impianti secondo il capoverso 2 notificano all’Ispettorato i mandati
+che hanno conferito.
+4 Le competenze di controllo degli impianti elettrici e i periodi di controllo sono
 
-734.27
-
-Impianti elettrici
-
-3 I proprietari di impianti ai sensi del capoverso 2 annunciano all’Ispettorato i mandati che hanno conferito. Possono anche affidare all’Ispettorato il controllo di questi
-impianti.
-4 Le competenze di controllo degli impianti elettrici sono stabilite nell’allegato.
-
-Art. 33
+stabiliti nell’allegato.
+Art. 3345
 
 Compiti dei gestori di rete
 
-1 I gestori di rete si procurano i rapporti di sicurezza relativi agli impianti elettrici
+1 I gestori di rete si assicurano che siano depositati i rapporti di sicurezza relativi agli
 
-alimentati dalle loro reti di distribuzione a bassa tensione e agli impianti per i quali
-questi rapporti non devono essere consegnati all’Ispettorato conformemente all’articolo 34 capoverso 3.
-2 Verificano saltuariamente la correttezza dei rapporti di sicurezza e ordinano, se del
+impianti elettrici alimentati dalle loro reti di distribuzione a bassa tensione, nella
+misura in cui questo compito non spetti all’Ispettorato conformemente all’articolo
+34 capoverso 3.
+2 Verificano con controlli a campione la correttezza dei rapporti di sicurezza e, se
 
-caso, le misure necessarie per eliminare le lacune. Informano l’Ispettorato se constatano che i titolari di autorizzazioni d’installazione contravvengono in modo grave
-ai loro obblighi.
-3 Conservano i rapporti di sicurezza fino al termine del controllo periodico seguente,
-
-tuttavia almeno per cinque anni.
+del caso, ordinano le misure necessarie per eliminare le lacune.
+3 Conservano i rapporti di sicurezza fino al termine del controllo periodico seguente.
 4 Tengono un registro degli impianti elettrici che alimentano; questo registro indica:
+
+44
+45
+
+16
 
 a.
 
@@ -971,11 +1190,18 @@ la periodicità dei controlli;
 
 c.
 
-ogni controllo (tipo, data, personale incaricato del controllo, risultato);
+ogni controllo effettuato (tipo, data, personale incaricato e risultato);
 
 d.
 
-le eventuali prescrizioni conformemente all’articolo 38;
+le eventuali prescrizioni secondo l’articolo 38;
+
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+
+O sugli impianti a bassa tensione
 
 e.
 
@@ -983,35 +1209,34 @@ il nome dell’installatore;
 
 f.
 
-eventuali prescrizioni concernenti l’eliminazione dei difetti.
+eventuali prescrizioni concernenti l’eliminazione delle lacune.
 
-5 Informano l’Ispettorato se constatano che i titolari di autorizzazioni di controllo
+734.27
 
-contravvengono in modo grave ai loro obblighi.
+5 Informano l’Ispettorato se constatano che i titolari di autorizzazioni d’installazione
+
+o di autorizzazioni di controllo contravvengono gravemente ai loro obblighi oppure
+se sono effettuati senza autorizzazione lavori d’installazione o controlli di impianti.
 Art. 34
 
 Compiti dell’Ispettorato
 
-1 L’Ispettorato controlla e sostiene gli altri organi di controllo e i titolari di un’au-
+1 L’Ispettorato vigila sugli altri organi di controllo e sui titolari di un’autorizzazione
 
-torizzazione sostitutiva nell’esecuzione della sorveglianza sul controllo degli
-impianti; può ordinare i provvedimenti necessari al riguardo.
-2 Controlla gli impianti elettrici conformemente all’articolo 32 capoverso 2 se il
+generale d’installazione nonché di un’autorizzazione sostitutiva. Assiste gli altri
+organi di controllo nell’esecuzione della sorveglianza sul controllo degli impianti e
+può ordinare i provvedimenti necessari al riguardo.46
+2 Controlla gli impianti elettrici che non sono controllati né da un organo di controllo
 
-proprietario non ha incaricato un servizio d’ispezione accreditato.
+indipendente né da un servizio d’ispezione accreditato.47
 3 Se i controlli tecnici degli impianti elettrici ai sensi dell’articolo 32 capoverso 2
-
 sono stati affidati a servizi d’ispezione accreditati, l’Ispettorato si procura i rapporti
 di sicurezza e ne esamina saltuariamente la correttezza. L’articolo 33 capoversi 3 e 4
 si applica per analogia.
+3bis Può attribuire al proprietario di un impianto, dietro sua richiesta, l’incarico di
+tenere e sorvegliare un elenco dei rapporti di sicurezza depositati.48
 4 Nei casi controversi, l’Ispettorato decide se un impianto soddisfa le prescrizioni
 della presente ordinanza.
-
-14
-
-O sugli impianti a bassa tensione
-
-734.27
 
 Sezione 3: Rapporto di sicurezza
 Art. 35
@@ -1021,19 +1246,47 @@ Rapporto di ripresa dell’impianto
 1 Il proprietario che riprende dal realizzatore un impianto elettrico con un periodo di
 
 controllo di 20 anni conformemente all’allegato deve presentare al gestore della rete
-che alimenta l’impianto un rapporto di sicurezza ai sensi dell’articolo 37, secondo il
-quale l’impianto corrisponde alle prescrizioni della presente ordinanza e alle regole
-della tecnica ed è stato controllato secondo l’articolo 24.
-2 Se si tratta di un impianto per la produzione in proprio ai sensi dell’articolo 2
+che alimenta l’impianto un rapporto di sicurezza secondo l’articolo 37 che dimostri
+che l’impianto:
+a.
 
-capoverso 1 lettera c non collegato a una rete di distribuzione a bassa tensione per
+è conforme alle prescrizioni della presente ordinanza e alle regole della tecnica;
+
+b.
+
+è stato controllato secondo l’articolo 24.49
+
+2 Se si tratta di un impianto di produzione di energia ai sensi dell’articolo 2 capover-
+
+so 1 lettera c non collegato a una rete di distribuzione a bassa tensione per
+46
+47
+48
+49
+
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+
+17
+
+734.27
+
+Impianti elettrici
+
 l’alimentazione di un impianto fisso, il proprietario consegna il rapporto di sicurezza
 all’Ispettorato al momento della messa in servizio.
-3 Il proprietario che riprende dal realizzatore un impianto con un periodo di controllo
+3 Il proprietario che riprende dal realizzatore un impianto di produzione di energia
 
-inferiore a 20 anni conformemente all’allegato fa eseguire un collaudo entro sei mesi
-da parte di un organo di controllo indipendente o di un servizio d’ispezione accreditato e consegna entro questo termine il rapporto di sicurezza al gestore della rete e,
-per gli impianti di cui all’articolo 32 capoverso 2, all’Ispettorato.
+secondo l’articolo 2 capoverso 1 lettera c collegato a una rete di distribuzione a
+bassa tensione o un impianto con un periodo di controllo inferiore a 20 anni conformemente all’allegato fa eseguire un collaudo entro sei mesi da parte di un organo di
+controllo indipendente o di un servizio d’ispezione accreditato. Entro questo termine
+consegna il rapporto di sicurezza al gestore della rete o, per gli impianti di cui
+all’articolo 32 capoverso 2, all’Ispettorato.50
 Art. 36
 
 Rapporti periodici
@@ -1045,14 +1298,20 @@ un rapporto di sicurezza conformemente all’articolo 37 prima della fine del pe
 di controllo.
 2 L’Ispettorato invita per scritto, almeno sei mesi prima della scadenza del periodo di
 
-controllo, i proprietari di impianti speciali (allegato n. 1), i titolari di un’autorizzazione d’installazione limitata (art. 12 cpv. 1) e i proprietari di impianti per la
-produzione in proprio conformemente all’articolo 35 capoverso 2 a presentare il
-rapporto di sicurezza.
+controllo, i proprietari di impianti speciali secondo il numero 1 dell’allegato e i
+proprietari di impianti di produzione di energia secondo l’articolo 35 capoverso 2 a
+presentare il rapporto di sicurezza.51
 3 Questo termine può essere prorogato di un anno al massimo dopo la scadenza del
 
 periodo di controllo stabilito. Se, dopo due diffide, il rapporto di sicurezza non è
 stato presentato entro il termine stabilito, il gestore della rete affida all’Ispettorato
 l’esecuzione dei controlli periodici.
+3bis L’Ispettorato invita per scritto i titolari di un’autorizzazione per lavori a impianti
+
+propri all’impresa secondo l’articolo 13 a fornire l’attestazione del servizio di ispezione accreditato al quale si sono rivolti almeno sei mesi prima della scadenza di
+ogni terzo periodo di controllo; i titolari di un’autorizzazione limitata secondo gli
+articoli 14 e 15 sono invitati a fornire questa attestazione prima della scadenza di
+ogni periodo di controllo.52
 4 La periodicità dei controlli per i diversi impianti è stabilita nell’allegato. In casi
 eccezionali, l’Ispettorato può autorizzare deroghe a questi controlli periodici.
 
@@ -1064,12 +1323,25 @@ Requisiti del rapporto di sicurezza
 
 a.
 
+50
+51
+52
+
+18
+
 indirizzo dell’impianto e del proprietario;
 
-b.
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 
-descrizione dell’impianto incluse le sue eventuali particolarità;
+O sugli impianti a bassa tensione
 
+734.27
+
+b.53 descrizione dell’impianto incluse le norme applicate e le sue eventuali particolarità;
 c.
 
 periodicità del controllo;
@@ -1077,11 +1349,6 @@ periodicità del controllo;
 d.
 
 nome e indirizzo dell’installatore;
-15
-
-734.27
-
-Impianti elettrici
 
 e.
 
@@ -1093,12 +1360,20 @@ nome e indirizzo del titolare dell’autorizzazione di controllo e risultato del
 controllo dopo il collaudo ai sensi dell’articolo 35 capoverso 3 e dopo un
 controllo periodico ai sensi dell’articolo 36.
 
-2 Il rapporto di sicurezza è firmato dalla persona che ha eseguito il controllo, dal
+2 Il rapporto di sicurezza deve essere è firmato:
 
-titolare dell’autorizzazione d’installazione e, se del caso, dal titolare dell’autorizzazione di controllo.
-3 Il Dipartimento stabilisce il contenuto tecnico del rapporto di sicurezza. Sente al
+a.
 
-riguardo l’Ispettorato e le organizzazioni professionali.
+dalle persone che hanno eseguito il controllo; e
+
+b.
+
+da una delle persone autorizzate ad eseguire il controllo menzionate
+nell’autorizzazione d’installazione.54
+
+3 Il DATEC stabilisce il contenuto tecnico del rapporto di sicurezza. Sente al riguar-
+
+do l’Ispettorato e le organizzazioni professionali.
 Art. 38
 
 Rapporti di sicurezza insufficienti
@@ -1129,6 +1404,20 @@ Eliminazione dei difetti
 1 I difetti che possono costituire pericolo per le persone o le cose devono essere eli-
 
 minati immediatamente. In caso di pericolo imminente e grave, l’organo di controllo
+53
+54
+
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+
+19
+
+734.27
+
+Impianti elettrici
+
 ordina l’interruzione immediata dell’alimentazione delle parti dell’impianto pericolose per persone o cose.
 2 I gestori di rete o l’Ispettorato fissano un termine adeguato per l’eliminazione dei
 
@@ -1137,28 +1426,38 @@ controlli saltuari.
 3 Se i difetti non sono eliminati o i provvedimenti ordinati non sono eseguiti entro il
 
 termine fissato, il gestore della rete ne affida l’esecuzione all’Ispettorato.
-4 L’Ispettorato deve informare altri organi interessati, in particolare i vigili del fuoco
+3bis L’Ispettorato fissa un ulteriore termine per l’eliminazione dei difetti. Se tale
 
-cantonali, sui difetti degli impianti e sul rifiuto del proprietario dell’impianto di eliminarli.
+termine trascorre senza che i difetti siano stati eliminati, l’Ispettorato può ordinare a
+terzi di eliminare i difetti a spese del proprietario dell’impianto o interrompere o far
+interrompere l’alimentazione della parte dell’impianto interessato, nella misura in
+cui essa non serva a garantire il fabbisogno immediato d’emergenza.55
+4 Può informare altri organi interessati, in particolare le autorità cantonali competenti
 
-16
+in materia di protezione contro gli incendi o la competente assicurazione immobiliare, sui difetti degli impianti elettrici e sul rifiuto del proprietario dell’impianto di
+eliminarli.56
 
-O sugli impianti a bassa tensione
-
-734.27
-
-Capitolo 5: Tasse, rimedi giuridici, disposizioni penali
+Capitolo 5: Tasse, disposizioni penali57
 Art. 41
 
 Tasse
 
 Per l’attività di controllo e per le decisioni secondo la presente ordinanza, l’Ispettorato preleva tasse conformemente agli articoli 9 e 10 dell’ordinanza del 7 dicembre
-199220 sull’Ispettorato federale degli impianti a corrente forte.
-Art. 42
+199258 sull’Ispettorato federale degli impianti a corrente forte.
+Art. 4259
 
 Disposizioni penali
 
-È punito secondo l’articolo 55 numero 3 LIE chiunque, intenzionalmente o per negligenza:
+È punito secondo l’articolo 55 capoverso 3 LIE chiunque:
+
+55
+56
+57
+58
+59
+
+20
+
 a.
 
 esegue lavori d’installazione senza la necessaria autorizzazione (art. 6);
@@ -1169,21 +1468,52 @@ esegue controlli senza la necessaria autorizzazione (art. 26 cpv. 2);
 
 c.
 
-contravviene agli obblighi connessi con l’autorizzazione, in particolare non
-esegue o esegue in modo manifestamente scorretto i controlli o consegna al
-proprietario impianti elettrici con difetti pericolosi.
+contravviene agli obblighi connessi con l’autorizzazione, in particolare:
+1. contravviene alle disposizioni concernenti l’organizzazione dell’impresa (art. 10 e 10a),
+2. non rispetta le disposizioni concernenti l’affidamento dei lavori ad altre
+imprese e a persone singole (art. 10b),
+
+Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+RS 734.24
+Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+
+O sugli impianti a bassa tensione
+
+3.
+4.
+5.
+6.
+7.
+
+734.27
+
+notifica o conclude con un rapporto di sicurezza il lavoro eseguito da
+persone che non sono state integrate nell’impresa conformemente agli
+articoli 10 e 10a o da persone di altre imprese,
+non redige o non redige entro il termine previsto il rapporto di sicurezza
+o non lo consegna entro il termine previsto al proprietario dell’impianto
+(art. 24),
+non esegue o esegue in modo gravemente scorretto i controlli (art. 24 e
+25),
+viola il principio dell’indipendenza dei controlli (art. 31), o
+consegna al proprietario impianti elettrici con difetti pericolosi (art. 3).
 
 Capitolo 6: Disposizioni finali
 Art. 43
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 6 settembre 198921 concernente gli impianti elettrici a bassa tensione è abrogata.
+L’ordinanza del 6 settembre 198960 concernente gli impianti elettrici a bassa tensione è abrogata.
 Art. 44
 
 Disposizioni transitorie
 
-1 e 2 …22
+1 e 2 …61
 3 Gli attestati di competenza rilasciati secondo il diritto anteriore rimangono validi.
 4 Il titolare, secondo il diritto anteriore, di un’autorizzazione per eseguire controlli di
 
@@ -1193,22 +1523,6 @@ però sino a due anni dopo l’entrata in vigore della presente ordinanza.
 controllo entro due anni dall’entrata in vigore della presente ordinanza.
 6 I periodi di controllo fissati in base al diritto anteriore sono mantenuti. Se il controllo di un impianto richiesto dal diritto anteriore non ha ancora avuto luogo al
 momento dell’entrata in vigore della presente ordinanza, deve essere eseguito secondo le prescrizioni procedurali anteriori:
-
-20
-21
-22
-
-RS 734.24
-[RU 1989 1834, 1990 924, 1992 2499 art. 15 n. 1, 1997 1008 all. n. 3, 1998 54 all. n. 4,
-1999 704 n. II 20, 2000 762 n. I 4]
-Abrogati dal n. IV 24 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-
-17
-
-734.27
-
-Impianti elettrici
 
 a.
 
@@ -1222,167 +1536,330 @@ per gli impianti con un periodo di controllo di meno di 20 anni entro due anni.
 
 secondo il capoverso 6 che non sono stati eseguiti entro i termini impartiti per il
 periodo transitorio.
+
+60
+61
+
+[RU 1989 1834, 1990 924, 1992 2499 art. 15 n. 1, 1997 1008 all. n. 3, 1998 54 all. n. 4,
+1999 704 n. II 20, 2000 762 n. I 4]
+Abrogati dal n. IV 24 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+
+21
+
+734.27
+
+Impianti elettrici
+
 8 I gestori di rete che non rispondono ai requisiti di cui all’articolo 26 capoverso 3
 
 possono assumere i compiti di un organo di controllo indipendente o di un servizio
 d’ispezione accreditato per sei mesi al massimo dall’entrata in vigore della presente
 ordinanza.
+Art. 44a62
+
+Disposizioni transitorie della modifica del 23 agosto 2017
+
+1 I riconoscimenti della qualità di persona del mestiere o dell’autorizzazione di
+
+controllo rilasciati prima dell’entrata in vigore della modifica del 23 agosto 2017 o
+rilasciati in base ai regolamenti dell’Unione svizzera degli installatori elettricisti
+(USIE) sullo svolgimento degli esami professionali del 28 maggio 2003 o degli
+esami professionali superiori nella professione di installatore elettricista e telematica
+e del 14 dicembre 2009 rimangono validi.
+2 Le imprese che hanno ricevuto un’autorizzazione d’installazione prima dell’entrata
+
+in vigore della modifica del 23 agosto 2017 devono adeguare l’organizzazione
+dell’impresa alle esigenze di cui all’articolo 9 entro tre anni dall’entrata in vigore di
+tale modifica.
+3 Le persone titolari di un attestato federale di capacità quale elettricista di montag-
+
+gio AFC o di un diploma equivalente, che hanno iniziato la loro formazione professionale di base prima del 2015, possono mettere in servizio impianti secondo
+l’articolo 10a capoverso 3 solamente se dimostrano di aver svolto un’attività pratica
+sotto la sorveglianza di una persona del mestiere per un periodo di un anno e di
+disporre di una formazione supplementare definita dall’USIE che li autorizza a
+eseguire la prima verifica.
 Art. 45
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-18
-
-734.27
-
-O sugli impianti a bassa tensione
-
-Allegato23
-
-(art. 32 cpv. 4)
-
-Periodicità dei controlli
-1.
-
-23
-
-Impianti elettrici che sottostanno al controllo da parte di un servizio d’ispezione accreditato o dell’Ispettorato (impianti speciali, art. 32 cpv. 2)
-a. Sottostanno a un controllo annuale:
-1. gli impianti elettrici degli impianti di trasporto in condotta sottoposti a vigilanza federale;
-2. gli impianti elettrici dei depositi di munizioni e di carburanti sotterranei classificati come militari;
-3. gli impianti elettrici dei depositi di carburanti;
-4. gli impianti elettrici situati nelle zone 0 e 20 nonché 1 e 21 di protezione contro le esplosioni, definite secondo i principi dell’Istituto
-nazionale svizzero di assicurazione contro gli infortuni (INSAI),
-esclusi i distributori di benzina e le officine per la riparazione di
-veicoli;
-5. gli impianti elettrici nei locali utilizzati a scopo sanitario delle
-categorie 3 e 4;
-6. gli impianti elettrici nei locali in cui vengono prodotti, lavorati o
-depositati esplosivi o materiale pirotecnico;
-7. gli impianti elettrici nelle miniere;
-8. gli impianti elettrici costruiti, modificati o riparati da titolari di
-un’autorizzazione per lavori d’installazione interni a un’impresa
-(art. 13).
-b. Sottostanno a un controllo ogni cinque anni:
-1. gli impianti elettrici delle strade nazionali di 1a e 2a classe;
-2. gli impianti elettrici delle installazioni e delle costruzioni militari
-classificate che non sottostanno al controllo secondo la lettera a;
-3. gli impianti elettrici delle ferrovie e delle altre imprese di trasporto
-a concessione, in quanto non specificatamente destinati all’esercizio, che sono raccordati al distributore elettrico della ferrovia o
-dell’impresa, anche se questo non è alimentato direttamente
-dall’impresa ferroviaria o di trasporto. Si tratta d’impianti con
-separazione dei potenziali, d’installazioni esterne e di binari, di
-gallerie, officine e impianti di lavaggio;
-4. gli impianti elettrici costruiti, modificati o riparati dal titolare di
-un’autorizzazione per lavori d’installazione su impianti speciali
-(art. 14) o per il raccordo di materiali elettrici (art. 15).
-c. Sottostanno al controllo ogni dieci anni:
-
-Aggiornato dal n. 3 dell’all. all’O del 9 ott. 2013, in vigore dal 1° dic. 2013
-(RU 2013 3509).
-
-19
-
-734.27
-
-Impianti elettrici
-
-1.
-2.
-3.
-4.
-
-2.
-
-20
-
-gli impianti elettrici nelle costruzioni della protezione civile con
-impianti di produzione in proprio o protette contro le influenze del
-NEMP (Nuclear ElectroMagnetical Pulse);
-gli impianti elettrici dei battelli adibiti al trasporto commerciale di
-persone o merci;
-gli impianti ad alta tensione alimentati da impianti elettrici, come i
-filtri, i laboratori di prova e i generatori di ozono, escluse le illuminazioni al neon e gli impianti ai raggi X non sanitari;
-gli impianti elettrici delle ferrovie e delle altre imprese di trasporto
-a concessione, in quanto non specificatamente destinati all’esercizio, che sono raccordati al distributore elettrico della ferrovia o
-dell’impresa, anche se questo non è alimentato direttamente
-dall’impresa ferroviaria o di trasporto e che non sono controllati
-secondo la lettera b numero 3.
-
-Impianti elettrici che sottostanno al controllo da parte di un organo di controllo indipendente dal realizzatore dell’impianto:
-a. Sottostanno a un controllo annuale gli impianti elettrici nei cantieri e
-mercati.
-b. Sottostanno a un controllo ogni cinque anni:
-1. gli impianti elettrici nei palcoscenici dei teatri;
-2. gli impianti elettrici nelle zone 2 e 22 di protezione contro le
-esplosioni, definite secondo i principi dell’INSAI, esclusi quelli
-nei garage e garage sotterranei negli edifici abitativi;
-3. gli impianti elettrici nei locali in cui sono sottoposti all’azione di
-agenti corrosivi;
-4. gli impianti elettrici nei distributori di benzina e nelle officine per
-la riparazione di veicoli;
-5. gli impianti elettrici nei locali utilizzati a scopo sanitario della
-categoria 2;
-6. gli impianti elettrici nelle costruzioni sotterranee, quali gallerie e
-caverne;
-7. gli impianti elettrici nei locali adibiti ad attività industriali o di
-artigianato industriale;
-8. gli impianti elettrici nei laboratori e locali di prova di aziende
-industriali ed artigianali, scuole ecc.;
-9. gli impianti elettrici negli edifici e locali destinati ad accogliere
-molte persone, quali grandi magazzini, teatri, cinema, sale da ballo, alberghi e ostelli, asili, ospizi, ospedali, caserme;
-10. gli impianti elettrici nelle aree di campeggio e nelle zone di attracco per imbarcazioni.
-c. Sottostanno a un controllo ogni dieci anni:
-1. gli impianti elettrici nei locali umidi adibiti ad attività artigianali;
-2. gli impianti elettrici nei locali utilizzati a scopo sanitario della
-categoria 1;
-3. gli impianti elettrici nei locali con pericolo d’incendio, adibiti ad
-attività artigianali;
-
-O sugli impianti a bassa tensione
-
-734.27
-
-4.
-5.
-6.
-7.
-8.
-9.
-
-d.
-
-gli impianti elettrici nelle officine artigianali;
-gli impianti elettrici negli edifici adibiti a uffici;
-gli impianti elettrici nelle chiese;
-gli impianti elettrici negli arsenali;
-gli impianti elettrici nelle aziende agricole;
-gli impianti elettrici nelle costruzioni della protezione civile che
-non sottostanno al controllo secondo il numero 1 lettera c;
-10. gli impianti elettrici sulle imbarcazioni sportive e da diporto;
-11. gli impianti elettrici alimentati da impianti per la produzione in
-proprio secondo l’articolo 2 capoverso 1 lettera c, senza raccordo
-alla rete di distribuzione a bassa tensione.
-Tutti gli altri impianti elettrici sottostanno al controllo ogni 20 anni.
-
-3.
-
-Gli impianti elettrici con un periodo di controllo di dieci o 20 anni devono
-inoltre essere controllati ad ogni trasferimento di proprietà dopo cinque anni
-dall’ultimo controllo.
-
-4.
-
-Gli impianti di produzione in proprio con o senza un collegamento ad una
-rete di distribuzione a bassa tensione sottostanno agli stessi controlli periodici delle installazioni degli impianti elettrici degli oggetti ai quali l’impianto è
-collegato.
-
-21
-
-734.27
+62
 
 22
 
+Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+
+O sugli impianti a bassa tensione
+
+734.27
+
+Allegato63
+(art. 5 cpv. 2, 17 cpv. 2 lett. d, 32 cpv. 2 lett. a e 4, 35 cpv. 1 e 3, 36 cpv. 2 e 4)
+
+Controlli periodici
+1
+
+Impianti elettrici che sottostanno al controllo da parte di un
+servizio d’ispezione accreditato (impianti speciali, art. 32 cpv. 2)
+
+1.1
+
+Sottostanno a un controllo annuale:
+
+1.1.1
+
+gli impianti elettrici degli impianti di trasporto in condotta sottoposti a
+vigilanza federale;
+
+1.1.2
+
+gli impianti elettrici dei depositi di munizioni e di carburanti sotterranei
+classificati come militari;
+
+1.1.3
+
+gli impianti elettrici nei locali utilizzati a scopo sanitario del gruppo 2;
+
+1.1.4
+
+gli impianti elettrici nei locali in cui vengono prodotti, lavorati o depositati
+esplosivi o materiale pirotecnico;
+
+1.1.5
+
+gli impianti elettrici nelle miniere;
+
+1.1.6
+
+gli impianti elettrici realizzati, modificati o riparati da titolari di un’autorizzazione per lavori a impianti propri all’impresa (art. 13).
+
+1.2
+
+Sottostanno al controllo ogni tre anni gli impianti elettrici situati nelle zone 0
+e 20 nonché 1 e 21 di protezione contro le esplosioni, definite secondo i
+principi dell’Istituto nazionale svizzero di assicurazione contro gli infortuni
+(SUVA), esclusi gli impianti di rifornimento di carburante e le officine per la
+riparazione di veicoli.
+
+1.3
+
+Sottostanno al controllo ogni cinque anni:
+
+1.3.1
+
+gli impianti elettrici delle strade nazionali di 1a e 2a classe che risultano
+critici in relazione alla sicurezza della circolazione e dell’esercizio;
+
+1.3.2
+
+gli impianti elettrici delle installazioni e delle costruzioni militari classificate
+che non sottostanno al controllo secondo il numero 1.1;
+
+1.3.3
+
+gli impianti elettrici situati nelle zone 2 e 22 di protezione contro le esplosioni dei depositi di carburante, definite secondo i principi della SUVA;
+
+1.3.4
+
+gli impianti elettrici delle ferrovie e delle altre imprese di trasporto a concessione non specifici della ferrovia ma necessari per l’esercizio, che sono collegati al sistema di linee di ritorno delle ferrovie o delle imprese di trasporto,
+anche se non sono alimentati dalle ferrovie o delle imprese di trasporto stesse, in particolare impianti di gallerie, officine e impianti di lavaggio;
+
+1.3.5
+
+gli impianti elettrici realizzati, modificati o riparati dal titolare di un’autorizzazione limitata secondo gli articoli 14 e 15;
+
+63
+
+Nuovo testo giusta il n. II dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018
+(RU 2017 4981).
+
+23
+
+734.27
+
 Impianti elettrici
+
+1.3.6
+
+gli impianti elettrici nei locali utilizzati a scopo sanitario del gruppo 1, fatta
+eccezione per i locali per massaggi, visite, trattamento, fisioterapia o gli studi dentistici situati al di fuori di cliniche;
+
+1.3.7
+
+gli impianti elettrici di impianti per la telefonia mobile situati su tralicci
+dell’alta tensione, inclusi i dispositivi di messa a terra, alimentati dalla rete
+di approvvigionamento elettrico generale.
+
+1.4
+
+Sottostanno al controllo ogni dieci anni:
+
+1.4.1
+
+gli impianti elettrici nelle costruzioni della protezione civile che sono dotati
+di impianti di produzione di energia o che sono protetti contro le influenze
+del NEMP (Nuclear Electromagnetical Pulse);
+
+1.4.2
+
+gli impianti elettrici dei battelli adibiti al trasporto commerciale di persone o
+merci;
+
+1.4.3
+
+gli impianti ad alta tensione alimentati da impianti elettrici, come filtri,
+laboratori di prova e generatori di ozono, escluse le illuminazioni al neon e
+gli impianti ai raggi X non sanitari;
+
+1.4.4
+
+gli impianti elettrici delle ferrovie e delle altre imprese di trasporto a concessione non specifici della ferrovia ma necessari per l’esercizio, che sono collegati al sistema di linee di ritorno delle ferrovie o delle imprese di trasporto,
+anche se non sono alimentati dalle ferrovie o delle imprese di trasporto stesse e che non sono controllati secondo il numero 1.3.4.
+
+2
+
+Impianti elettrici che sottostanno al controllo da parte di un
+organo di controllo indipendente dal realizzatore dell’impianto
+
+2.1
+
+Sottostanno a un controllo annuale gli impianti elettrici nei cantieri e nei
+mercati.
+
+2.2
+
+Sottostanno al controllo ogni tre anni gli impianti elettrici negli impianti di
+rifornimento di carburante e nelle officine per la riparazione di veicoli situati
+nelle zone 0 e 20 nonché 1 e 21 di protezione contro le esplosioni, definite
+secondo i principi della SUVA, nonché gli impianti elettrici situati nelle zone 2 e 22 di protezione contro le esplosioni.
+
+2.3
+
+Sottostanno al controllo ogni cinque anni:
+
+2.3.1
+
+gli impianti elettrici nei palchi dei teatri;
+
+2.3.2
+
+gli impianti elettrici nei locali in cui sono esposti all’azione di agenti corrosivi;
+
+2.3.3
+
+gli impianti elettrici delle stazioni di ricarica per la mobilità elettrica negli
+spazi pubblici;
+
+2.3.4
+
+gli impianti elettrici nei locali utilizzati a scopo sanitario dei gruppi 0 e 1,
+non controllati secondo il numero 1.3.6;
+
+2.3.5
+
+gli impianti elettrici nelle costruzioni sotterranee, quali gallerie e caverne;
+
+24
+
+O sugli impianti a bassa tensione
+
+734.27
+
+2.3.6
+
+gli impianti elettrici nei locali adibiti ad attività industriali o di artigianato
+industriale;
+
+2.3.7
+
+gli impianti elettrici nei laboratori e locali di prova di aziende industriali ed
+artigianali, scuole ecc.;
+
+2.3.8
+
+gli impianti elettrici negli edifici e locali destinati ad accogliere molte persone, quali grandi magazzini e negozi per il fai da te con una superficie di vendita superiore a 1200 m2, teatri, cinema, padiglioni espositivi, sale da ballo,
+alberghi e ostelli, pensioni, case vacanza, case per anziani e case di cura, istituti per bambini, ospedali, caserme, scuole, università e simili;
+
+2.3.9
+
+gli impianti elettrici in piccoli esercizi di ristorazione come osterie, bar, takeaway e simili con una superficie di vendita inferiore a 1200 m2 per al massimo 300 persone;
+
+2.3.10 gli impianti elettrici nelle aree di campeggio e nelle zone di attracco per
+imbarcazioni;
+2.3.11 gli impianti elettrici o loro parti con messa al neutro secondo lo schema III,
+nella misura in cui non siano stati adeguati allo stato attuale della tecnica.
+2.4
+
+Sottostanno al controllo ogni dieci anni:
+
+2.4.1
+
+gli impianti elettrici nei locali umidi adibiti ad attività artigianali;
+
+2.4.2
+
+gli impianti elettrici nei locali con pericolo d’incendio, adibiti ad attività
+artigianali;
+
+2.4.3
+
+gli impianti elettrici nelle officine artigianali;
+
+2.4.4
+
+gli impianti elettrici nei locali adibiti alla vendita che non sottostanno ai
+controlli di cui al numero 2.3.8 né a quelli di cui al numero 2.3.9;
+
+2.4.5
+
+gli impianti elettrici negli edifici adibiti a uffici;
+
+2.4.6
+
+gli impianti elettrici nelle chiese;
+
+2.4.7
+
+gli impianti elettrici negli arsenali;
+
+2.4.8
+
+gli impianti elettrici nelle aziende agricole;
+
+2.4.9
+
+gli impianti elettrici nelle costruzioni della protezione civile che non sottostanno al controllo secondo il numero 1.4.1;
+
+2.4.10 gli impianti elettrici sulle imbarcazioni da diporto;
+2.4.11 gli impianti di produzione di energia secondo l’articolo 2 capoverso 1 lettera c, senza collegamento alla rete di distribuzione a bassa tensione;
+2.4.12 gli impianti elettrici delle strade nazionali di 1a e 2a classe che non sono
+controllati secondo il numero 1.3.1;
+2.4.13 gli impianti elettrici di impianti per la telefonia mobile situati su edifici,
+alimentati dalla rete di approvvigionamento elettrico generale.
+2.5
+
+Tutti gli altri impianti elettrici sottostanno al controllo ogni 20 anni.
+
+25
+
+734.27
+3
+
+Impianti elettrici
+
+Impianti elettrici con un periodo di controllo di 10 o 20 anni
+Gli impianti elettrici con un periodo di controllo di 10 o 20 anni devono
+essere inoltre controllati ad ogni trasferimento di proprietà dopo cinque anni
+dall’ultimo controllo.
+
+4
+
+Impianti di produzione di energia secondo l’articolo 2
+Gli impianti di produzione di energia con o senza un collegamento a una rete
+di distribuzione a bassa tensione sottostanno agli stessi controlli periodici
+delle installazioni degli impianti elettrici degli oggetti ai quali tali impianti
+sono collegati.
+
+26

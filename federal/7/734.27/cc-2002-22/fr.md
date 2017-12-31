@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Ordonnance du 7 novembre 2001 sur les installations électriques à basse tension (Ordonnance sur les installations à basse tension, OIBT)"
 short: "OIBT"
 lang: "fr"
-version: "2016-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20160420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20160420-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,11 @@ sur les installations électriques à basse tension
 734.27
 
 (Ordonnance sur les installations à basse tension, OIBT)
-du 7 novembre 2001 (Etat le 20 avril 2016)
+du 7 novembre 2001 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
-vu les art. 3 et 55, ch. 3, de la loi du 24 juin 1902 sur les installations électriques
-(LIE)1,
-vu l’art. 4 de la loi fédérale du 4 octobre 1974 instituant des mesures destinées
-à améliorer les finances fédérales2,
+vu les art. 3 et 55, al. 3, de la loi du 24 juin 1902 sur les installations électriques
+(LIE)1,2
 arrête:
 
 Chapitre 1
@@ -61,14 +59,19 @@ choses.
 
 les à respecter ou si elles entravent le développement technique, le Département
 fédéral de l’environnement, des transports, de l’énergie et de la communication
-(département) ou, dans des cas de moindre importance, l’Inspection fédérale des installations à courant fort (l’Inspection) peut, sur demande motivée, autoriser des
+(DETEC3) ou, dans des cas de moindre importance, l’Inspection fédérale des installations à courant fort (l’Inspection) peut, sur demande motivée, autoriser des
 dérogations.
+5 La présente ordonnance n’est pas applicable:
 
 RO 2002 128
 1
 RS 734.0
 2
-RS 611.010
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+3
+Nouvelle expression selon le ch. I de l’O du 23 août 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 4981). Il a été tenu compte de cette mod. dans tout le texte.
 
 1
 
@@ -76,21 +79,19 @@ RS 611.010
 
 Installations électriques
 
-5 La présente ordonnance n’est pas applicable:
-
 a.
 
 aux installations électriques visées à l’art. 42, al. 1, de l’ordonnance du
-23 novembre 1983 sur les chemins de fer3;
+23 novembre 1983 sur les chemins de fer4;
 
 b.
 
 aux installations électriques des installations à câbles selon l’ordonnance du
-21 décembre 2006 sur les installations à câbles4;
+21 décembre 2006 sur les installations à câbles5;
 
 c.
 
-à l’éclairage des routes et des places publiques.5
+à l’éclairage des routes et des places publiques.6
 
 Art. 2
 
@@ -98,9 +99,10 @@ Définitions
 
 1 Par installations électriques, on entend:
 
-3
 4
 5
+6
+7
 
 2
 
@@ -117,8 +119,8 @@ privés;
 
 c.
 
-les installations autoproductrices, qu’elles soient reliées ou non au réseau de
-distribution à basse tension;
+les installations de production d’énergie7, qu’elles soient reliées ou non au
+réseau de distribution à basse tension;
 
 d.
 
@@ -156,6 +158,8 @@ RS 742.141.1
 RS 743.011
 Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le
 1er juil. 2012 (RO 2011 6233).
+Nouvelle expression selon le ch. I de l’O du 23 août 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 4981). Il a été tenu compte de cette mod. dans tout le texte.
 
 O sur les installations à basse tension
 
@@ -175,12 +179,10 @@ Exigences fondamentales concernant la sécurité
 1 Les installations électriques doivent être établies, modifiées, entretenues et con-
 
 trôlées selon les règles techniques reconnues. Elles ne doivent mettre en danger ni
-les personnes ni les choses lorsque leur exploitation et leur utilisation sont correctes
-et si possible, lorsque les règles à ce sujet sont enfreintes de manière prévisible, ou
-encore en cas de dérangement prévisible.
+les personnes, ni les choses, ni les animaux lorsque leur exploitation et leur utilisation sont correctes mais aussi, autant que possible, dans les cas prévisibles d’exploitation ou d’utilisation incorrectes ou de dérangement.8
 2 Sont notamment réputées règles techniques reconnues les normes internationales
 
-harmonisées de la CEI6 et du CENELEC7. A défaut, les normes suisses8 s’appliquent.
+harmonisées de la CEI9 et du CENELEC10. A défaut, les normes suisses11 s’appliquent.
 3 S’il n’existe pas de normes techniques spécifiques, on utilisera les normes applicables par analogie ou les directives techniques éventuelles.
 
 Art. 4
@@ -198,20 +200,23 @@ que leur utilisation correcte ne soit pas perturbée exagérément par d’autre
 3 Pour la compatibilité électromagnétique de matériels incorporés ou raccordés aux
 
 installations électriques, les dispositions de l’ordonnance du 25 novembre 2015 sur
-la compatibilité électromagnétique9 sont applicables.10
+la compatibilité électromagnétique12 sont applicables.13
 4 Pour
 
 la protection contre le rayonnement non ionisant, les dispositions de
 l’ordonnance du 23 décembre 1999 sur la protection contre le rayonnement non
-ionisant11 sont applicables.
+ionisant14 sont applicables.
 
-6
-7
 8
 9
 10
 11
+12
+13
+14
 
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
 International Electrotechnical Commission
 Comité Européen de Normalisation Electrotechnique
 La liste des normes ainsi que leurs textes sont disponibles auprès de l’Association suisse
@@ -231,7 +236,7 @@ Installations électriques
 5 S’il se produit, malgré le respect des règles techniques reconnues, des interférences
 
 inadmissibles ne pouvant être éliminées qu’à grands frais, les intéressés cherchent à
-s’entendre. S’ils n’y parviennent pas, le département tranche après avoir consulté les
+s’entendre. S’ils n’y parviennent pas, le DETEC tranche après avoir consulté les
 organes de contrôle compétents (art. 21 LIE).
 Art. 5
 
@@ -269,88 +274,99 @@ Section 2
 
 Autorisation générale d’installer
 
-Art. 7
+Art. 715
 
 Autorisation accordée à des personnes physiques
 
 L’autorisation générale est accordée aux personnes physiques exécutant des travaux
-d’installation sous leur propre responsabilité, à condition qu’elles soient du métier et
-offrent toute garantie qu’elles se conformeront aux prescriptions de la présente
-ordonnance.
-Art. 8
+d’installation sous leur propre responsabilité, à condition:
 
-Personnes du métier
-
-1 Est du métier la personne qui:
+15
 
 4
 
-O sur les installations à basse tension
-
-734.27
-
 a.
 
-a réussi les épreuves portant sur les branches professionnelles de l’examen
-professionnel supérieur (examen de maîtrise) dans la profession d’installateur électricien;
+qu’elles soient du métier;
 
 b.
 
-a achevé un apprentissage de monteur ou de dessinateur électricien et
-accompli des études d’électrotechnique sanctionnées par un diplôme d’une
-haute école spécialisée (HES) ou obtenu un diplôme équivalent dans une
-autre institution (école technique supérieure [ETS]), et réussi un examen pratique;
+que leur niveau de formation corresponde à l’état le plus récent de la technique et que leur formation continue soit assurée, et
+
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+
+O sur les installations à basse tension
 
 c.
 
-a achevé un apprentissage de monteur ou de dessinateur électricien et
-accompli des études d’électrotechnique sanctionnées par un diplôme d’une
-école technique (ET), ou obtenu un diplôme équivalent dans une autre institution et qui peut en outre justifier de trois ans de pratique dans les travaux
-d’installation sous la surveillance d’une personne du métier, et a réussi un
-examen pratique;
+734.27
 
-d.
+qu’elles offrent toute garantie qu’elles se conformeront aux prescriptions de
+la présente ordonnance.
 
-a achevé un apprentissage dans une profession apparentée à celle de monteur
-ou de dessinateur électricien, ou obtenu une maturité et achevé des études
-d’électrotechnique dans une école polytechnique fédérale, une haute école
-spécialisée ou une école technique, ou obtenu un diplôme équivalent dans
-une autre institution et qui peut en outre justifier de cinq ans de pratique
-dans les travaux d’installation sous la surveillance d’une personne du métier,
-et a réussi un examen pratique;
+Art. 816
 
-e.
+Personnes du métier dans le domaine de l’installation
 
-est titulaire d’un diplôme sanctionnant l’examen professionnel supérieur
-dans une profession apparentée à celle d’installateur électricien diplômé et
-qui peut en outre justifier de cinq ans de pratique dans les travaux
-d’installation sous la surveillance d’une personne du métier, et a réussi un
-examen pratique;
+1 Est du métier une personne qui a réussi l’examen professionnel supérieur (examen
 
-f.12 a réussi un examen comparable à l’examen professionnel supérieur d’installateur électricien dans un pays affilié au CENELEC acceptant la réciprocité
-et peut justifier d’au moins trois ans d’activité pratique en Suisse dans les
-travaux d’installation sous la surveillance d’une personne du métier. En cas
-de doute, l’Inspection rend une décision; elle peut ordonner un examen.
-2 Les détails de l’examen pratique sont réglés par la Commission des examens pro-
+de maîtrise) d’expert en installation et sécurité électriques.
+2 Est également du métier la personne qui peut justifier de trois ans de pratique dans
 
-fessionnels et de maîtrise USIE13/AES14 avec la participation du Secrétariat d'Etat à
-la formation, à la recherche et à l’innovation (SEFRI)15. Différents sujets d’examen
-peuvent être définis en fonction de la formation préalable; les branches des normes,
-12
+les travaux d’installation sous la surveillance d’une personne du métier, a réussi un
+examen pratique et remplit une des conditions suivantes:
+a.
 
-13
-14
-15
+elle a obtenu un certificat fédéral de capacité d’«installateur-électricien
+CFC» et un diplôme en technique de l’énergie ou en électrotechnique d’une
+haute école spécialisée (HES) (bachelor ou master of science HES), ou un
+diplôme d’une école supérieure (ES) ou un diplôme équivalent;
 
-Nouvelle teneur selon le ch. 1 de l’annexe 2 à l’O du 26 juin 2013 sur l’obligation des
-prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des
-professions réglementées et sur la vérification de ces qualifications, en vigueur depuis le
-1er sept. 2013 (RO 2013 2421).
-Union suisse des installateurs-électriciens
-Association des entreprises électriques suisses
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
-été tenu compte de cette mod. dans tout le texte.
+b.
+
+elle a obtenu un certificat fédéral de capacité dans une profession apparentée
+à celle d’installateur-électricien CFC ou une maturité et un diplôme en technique de l’énergie ou en électrotechnique d’une école polytechnique fédérale
+ou d’une haute école spécialisée (HES) (bachelor ou master of science
+HES), un diplôme d’une école supérieure (ES) ou un diplôme équivalent;
+
+c.
+
+elle est titulaire d’un diplôme fédéral (examen professionnel supérieur, EPS)
+dans une profession apparentée à celle d’un expert en installation et sécurité
+électrique.
+
+3 Les détails de l’examen pratique sont réglés par le DETEC en collaboration avec
+
+les organisations du monde du travail (Ortra) de la branche. Les compétences en
+matière de sécurité correspondant à l’examen professionnel d’électricien chef de
+projet en installation et sécurité et l’examen professionnel supérieur d’expert en
+installation et sécurité électrique font toujours l’objet d’un examen.
+4 L’Inspection statue sur les équivalences de qualifications professionnelles étran-
+
+gères et sur les professions apparentées à celle d’installateur-électricien CFC en
+appliquant par analogie l’ordonnance du 19 novembre 2003 sur la formation professionnelle17.
+Art. 918
+
+Autorisation accordée à des entreprises
+
+1 L’autorisation générale d’installer est accordée aux entreprises qui remplissent les
+
+conditions suivantes:
+a.
+
+16
+17
+18
+
+elles occupent une personne du métier, intégrée de telle sorte qu’elle puisse
+surveiller efficacement les travaux d’installation (responsable technique);
+
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+RS 412.101
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
 
 5
 
@@ -358,91 +374,131 @@ l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 
 
 Installations électriques
 
-des techniques de mesure et du contrôle des installations font toujours l’objet d’un
-examen.
-3 L’Inspection statue sur les équivalences entre formations et sur les professions
-
-apparentées à celle de monteur ou de dessinateur-électricien.16
-Art. 9
-
-Autorisation accordée à des entreprises
-
-1 L’autorisation générale d’installer est accordée aux entreprises qui:
-
-a.
-
-occupent une personne du métier, intégrée de telle sorte qu’elle puisse surveiller efficacement les travaux d’installation (responsable technique);
-
 b.
 
-offrent toute garantie qu’elles se conformeront aux prescriptions de la présente ordonnance.
-
-2 Ces conditions s’appliquent également aux succursales autonomes.
-3 Lorsqu’une entreprise emploie le responsable technique à temps partiel, l’autori-
-
-sation générale d’installer est accordée seulement:
-a.
-
-si le taux d’occupation du responsable est d’au moins 20 %;
-
-b.
-
-si la charge de travail correspond au taux d’occupation; et
+elles garantissent que les personnes du métier et les personnes citées dans
+l’autorisation d’installer disposent d’un niveau de formation correspondant à
+l’état le plus récent de la technique et suivent des cours de formation continue;
 
 c.
 
-si le responsable occupe cette fonction dans trois entreprises, au plus.
+elles garantissent que ces personnes se conformeront aux prescriptions de la
+présente ordonnance.
 
-Art. 10
+2 Les succursales d’entreprises visées à l’al. 1 n’ont pas besoin de disposer de leur
+
+propre autorisation générale d’installer. Comme l’entreprise, elles doivent toutefois
+respecter les exigences de l’al. 1.
+3 Lorsqu’une entreprise emploie le responsable technique à temps partiel, l’autori-
+
+sation générale d’installer n’est accordée que si les conditions suivantes sont réunies:
+a.
+
+le taux d’occupation du responsable est d’au moins 40 %;
+
+b.
+
+la charge de travail correspond au taux d’occupation;
+
+c.
+
+le responsable occupe cette fonction dans deux entreprises au plus.
+
+Art. 1019
 
 Organisation de l’entreprise
 
-1 Les entreprises doivent affecter à la surveillance technique au moins une personne
+1 Les entreprises doivent affecter à la surveillance technique au moins un respon-
 
-du métier à plein temps pour 20 contrôleurs/chefs monteurs-électriciens, monteursélectriciens, électriciens de montage, apprentis ou auxiliaires occupés à des travaux
-d’installations.
-2 Cette condition s’applique également aux succursales autonomes.
-3 L’exécution de travaux d’installation ne doit être confiée qu’aux collaborateurs:
+sable technique à plein temps pour 20 personnes occupées à des travaux d’installation.
+2 Si une entreprise occupe plus de 20 personnes à des travaux d’installation, un
 
-a.17 qui possèdent un certificat fédéral de capacité de monteur électricien ou un
-diplôme équivalent; l’Inspection se prononce sur l’équivalence de la formation; ou
+responsable technique à plein temps peut superviser au maximum trois personnes
+habilitées au sens de l’art. 27, al. 1, à effectuer les contrôles d’installations et travaillant à plein temps; ces personnes peuvent à leur tour surveiller 10 personnes au
+maximum chacune.
+3 A l’instar de l’entreprise, les succursales sont tenues de respecter les exigences
+
+visées à l’al. 1. Elles peuvent s’organiser conformément à l’al. 2.
+Art. 10a20
+
+Exécution de travaux d’installation par l’entreprise elle-même
+
+1 Les entreprises ne peuvent confier l’exécution des travaux d’installation qu’à des
+
+membres du personnel:
+a.
+
+titulaires d’un certificat fédéral de capacité d’«installateur-électricien CFC»
+ou d’un diplôme équivalent, ou
+
 b.
 
-qui possèdent un certificat fédéral de capacité d’électricien de montage.
+titulaires d’un certificat fédéral de capacité d’«électricien de montage CFC»
+ou d’un diplôme équivalent.
 
-4 Les installations électriques ne peuvent être mises en service que sous la sur-
+2 Les personnes du métier ainsi que les collaborateurs visés à l’al. 1, let. a, peuvent
 
-veillance de personnes du métier ou de collaborateurs selon de l’al. 3, let. a.
+effectuer la mise en service initiale des installations électriques.
 
-16
-
-17
+19
+20
 
 6
 
-Nouvelle teneur selon le ch. 1 de l’annexe 2 à l’O du 26 juin 2013 sur l’obligation des
-prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des
-professions réglementées et sur la vérification de ces qualifications, en vigueur depuis le
-1er sept. 2013 (RO 2013 2421).
-Nouvelle teneur selon le ch. 1 de l’annexe 2 à l’O du 26 juin 2013 sur l’obligation des
-prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des
-professions réglementées et sur la vérification de ces qualifications, en vigueur depuis le
-1er sept. 2013 (RO 2013 2421).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
 
 O sur les installations à basse tension
 
 734.27
 
-5 Les apprentis et les auxiliaires ne peuvent exécuter des travaux d’installation que
+3 Les personnes visées à l’al. 1, let. b, peuvent uniquement effectuer la mise en
 
-sous la direction et la surveillance de personnes du métier ou de collaborateurs selon
-l’al. 3.
-6 Les personnes du métier et les collaborateurs au sens de l’al. 3 peuvent surveiller
+service initiale des installations électriques rentrant dans le cadre de leur formation.
+Elles peuvent effectuer la mise en service initiale des autres installations électriques
+uniquement sous la surveillance d’une personne du métier ou d’une personne visée à
+l’al. 1, let. a.
+4 Les apprentis et les auxiliaires ne peuvent exécuter des travaux d’installation que
 
-jusqu’à cinq apprentis ou auxiliaires au plus.
-7 Le responsable technique veille à ce que les travaux d’installation soient contrôlés
+sous la direction et la surveillance de personnes du métier ou de collaborateurs visés
+à l’al. 1.
+5 Les responsables techniques et les collaborateurs au sens de l’al. 1 peuvent surveil-
 
-régulièrement.
+ler jusqu’à cinq apprentis ou auxiliaires au plus.
+6 Les personnes du métier et les personnes autorisées à contrôler visées à l’art. 10,
+
+al. 2, veillent à ce que les travaux d’installation soient contrôlés conformément à
+l’art. 24.
+7 L’Inspection statue sur l’équivalence des diplômes de formation.
+
+Art. 10b21
+
+Recours à d’autres entreprises ou à des particuliers
+
+1 Les entreprises disposant d’une autorisation d’installer au sens de l’art. 9 peuvent
+
+avoir recours, pour l’exécution de travaux d’installation:
+a.
+
+à d’autres entreprises, si ces dernières satisfont aux exigences visées à
+l’art. 9;
+
+b.
+
+à des particuliers, si elles les intègrent, pour les travaux d’installation, à
+l’organisation de l’entreprise au même titre que des membres du personnel
+selon les dispositions des art. 10 et 10a.
+
+2 La responsabilité des travaux d’installation effectués par des entreprises ou des
+
+particuliers visés à l’al. 1 et de l’exécution du contrôle final visé à l’art. 24, al. 2,
+demeurent dans tous les cas du ressort de l’entreprise sous-traitante.
+3 Les personnes du métier et les personnes autorisées à contrôler visés à l’art. 10,
+
+al. 2, de l’entreprise sous-traitante veillent à ce que les travaux d’installation soient
+contrôlés régulièrement par l’entreprise ou par les personnes visées à l’al. 1.
 Art. 11
 
 Autorisation temporaire
@@ -451,7 +507,22 @@ Autorisation temporaire
 
 une entreprise n’emploie momentanément aucune personne du métier,
 l’Inspection peut lui accorder une autorisation temporaire si elle emploie au moins
-un contrôleur/chef monteur-électricien ou une personne remplissant les mêmes conditions que les électriciens d’exploitation (art. 13). L’autorisation temporaire mentionnera cette personne.
+une personne autorisée à contrôler ou une personne remplissant les conditions requises pour l’octroi d’une autorisation pour des travaux effectués sur des installations propres à l’entreprise (art. 13). L’autorisation temporaire mentionnera cette
+personne.22
+
+21
+22
+
+Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+
+7
+
+734.27
+
+Installations électriques
 
 2 L’autorisation temporaire est valable six mois; elle peut être prolongée de six mois
 
@@ -461,7 +532,7 @@ au plus.
 au bénéfice d’une autorisation temporaire. Les frais sont à la charge du titulaire de
 l’autorisation.
 
-Section 3
+Section 323
 
 Autorisations d’installer limitées
 
@@ -473,7 +544,8 @@ Types d’autorisation
 
 a.
 
-pour des travaux d’installation à l’intérieur de l’entreprise (art. 13);
+pour des travaux effectués sur des installations propres à l’entreprise
+(art. 13);
 
 b.
 
@@ -483,125 +555,193 @@ c.
 
 pour le raccordement de matériels électriques (art. 15).
 
-2 Les autorisations limitées, selon l’al. 1, let. b et c, ne peuvent pas être cumulées.
+2 Les entreprises ne peuvent être simultanément titulaires d’autorisations limitées
 
+visées à l’al. 1, let. b et c, que si les personnes mentionnées sur l’autorisation ne sont
+pas les mêmes.
 Art. 13
 
-Travaux d’installation à l’intérieur de l’entreprise
+Travaux effectués sur des installations propres à l’entreprise
 
-1 L’autorisation est accordée pour les travaux d’installation effectués à l’intérieur
+1 L’autorisation est accordée à une entreprise pour les travaux effectués sur des
 
-d’une entreprise si les membres du personnel (électriciens d’exploitation) chargés
-desdits travaux:
+installations propres si les membres du personnel (électriciens d’exploitation) chargés d’exécuter ces travaux remplissent une des conditions suivantes:
 a.
 
-possèdent le certificat fédéral de capacité de monteur-électricien et peuvent
-justifier d’une activité pratique d’au moins trois ans dans le domaine des installations électriques, sous la surveillance d’une personne du métier;
+ils sont titulaires d’un certificat fédéral de capacité d’«installateur-électricien
+CFC» et peuvent justifier d’une activité pratique d’au moins trois ans dans le
+domaine des installations électriques, sous la surveillance d’une personne du
+métier;
 
 b.
 
-possèdent le certificat fédéral de capacité d’une profession apparentée à celle
-de monteur-électricien ou de dessinateur-électricien ou un diplôme équivalent et peuvent justifier d’une activité pratique d’au moins cinq ans dans le
+ils sont titulaires d’un certificat fédéral de capacité d’une profession apparentée à celle d’installateur-électricien CFC ou d’un diplôme équivalent et
+peuvent justifier d’une activité pratique d’au moins cinq ans dans le domaine
+des installations électriques, sous la surveillance d’une personne du métier;
 
-7
+c.
+
+ils ont réussi un examen organisé par l’Inspection.
+
+2 L’Inspection statue sur les professions apparentées à celle d’installateur-électricien
+
+CFC et sur l’équivalence des diplômes visés à l’al. 1, let. b.
+3 L’autorisation permet d’exécuter les travaux suivants sur des installations propres à
+
+l’entreprise:
+a.
+
+23
+
+8
+
+les travaux d’entretien et la suppression de perturbations;
+
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+
+O sur les installations à basse tension
+
+734.27
+
+b.
+
+la modification d’installations en aval d’un coupe-surintensité d’abonné ou
+de dispositifs de protection contre les surtensions pour les circuits finaux;
+
+c.
+
+les travaux d’installation effectués en aval des points de sectionnement sur
+des installations temporaires comme celles que l’on trouve sur les chantiers,
+les marchés, dans les cirques ou les foires.
+
+4 Le titulaire de l’autorisation fait en sorte que:
+
+a.
+
+la formation des membres du personnel mentionnés dans l’autorisation correspond à l’état le plus récent de la technique;
+
+b.
+
+les personnes visées à la let. a suivent les cours de formation continue requis,
+et que
+
+c.
+
+le suivi technique en cours d’emploi des personnes visées à la let. a par un
+organisme d’inspection accrédité soit assuré sans interruption.
+
+Art. 14
+
+Travaux effectués sur des installations spéciales
+
+1 L’autorisation pour l’exécution de travaux sur des installations nécessitant des
+
+connaissances spéciales, notamment sur les dispositifs d’alarme, les monte-charges,
+les bandes transporteuses, les enseignes lumineuses, les installations photovoltaïques, les installations d’accumulateurs fixes, les systèmes d’alimentation en
+électricité sans coupure et les bateaux, est accordée à une entreprise si les membres
+du personnel chargés d’exécuter les travaux:
+a.
+
+remplissent les conditions requises pour l’octroi d’une autorisation
+d’effectuer des travaux sur des installations propres à l’entreprise (art. 13,
+al. 1) et peuvent justifier d’une activité pratique de trois ans sur de telles installations, sous la surveillance d’une personne du métier ou d’une personne
+ayant réussi l’examen correspondant de l’Inspection, ou
+
+b.
+
+ont réussi un examen organisé par l’Inspection et peuvent justifier d’une activité pratique de trois ans sur de telles installations, sous la surveillance
+d’une personne du métier ou d’une personne ayant elle aussi réussi l’examen
+correspondant de l’Inspection.
+
+2 L’autorisation permet d’exécuter les travaux sur les installations qu’elle décrit.
+3 L’art. 13, al. 4, let. a et b, s’applique par analogie.
+4 Les membres du personnel qui ne sont pas mentionnés dans l’autorisation sont
+
+autorisés à effectuer des travaux de maintenance et de réparation sur des dispositifs
+d’alarme, des monte-charges, des bandes transporteuses et des bateaux s’ils ont
+suivi, au sein de l’entreprise ou d’un centre de formation agréé, un cours sur la
+sécurité électrique reconnu par l’Inspection de 40 leçons au minimum sur des travaux de ce type effectué sur les installations concernées. Les travaux de ce type se
+terminent par un contrôle. Ce contrôle doit être documenté.24
+
+24
+
+Erratum du 31 oct. 2017 (RO 2017 5761).
+
+9
 
 734.27
 
 Installations électriques
 
-domaine des installations électriques, sous la surveillance d’une personne du
-métier; ou
-c.
-
-ont réussi l’examen d’électricien d’exploitation.
-
-2 L’Inspection statue sur les professions apparentées à celle de monteur-électricien
-
-ou de dessinateur-électricien et sur l’équivalence des diplômes selon de l’al. 1, let. b.
-3 L’autorisation permet d’exécuter les travaux suivants à l’intérieur de l’entreprise:
-
-a.
-
-les travaux d’entretien et la suppression de perturbations;
-
-b.
-
-la modification d’installations en aval de coupe-surintensités divisionnaires
-ou de coupe-surintensités de récepteurs;
-
-c.
-
-sur les chantiers, tous les travaux d’installation en aval du tableau principal.
-
-4 Le titulaire de l’autorisation fait en sorte que le suivi technique en emploi du per-
-
-sonnel par un organisme d’inspection accrédité soit assuré sans interruption.
-Art. 14
-
-Travaux sur des installations spéciales
-
-1 L’autorisation pour l’exécution de travaux sur des installations nécessitant des
-
-connaissances spéciales (p. ex. monte-charges, bandes transporteuses, installations
-d’alarme, enseignes lumineuses, bateaux) est accordée à une entreprise si les membres du personnel chargés desdits travaux:
-a.
-
-remplissent les mêmes conditions que les électriciens d’exploitation (art. 13,
-al. 1) et peuvent justifier d’une activité pratique de trois ans sur de telles installations, sous la surveillance d’une personne du métier ou d’une personne
-ayant réussi l’examen correspondant de l’Inspection; ou
-
-b.
-
-peuvent justifier d’une activité pratique de trois ans sur de telles installations, sous la surveillance d’une personne du métier ou d’une personne ayant
-réussi l’examen correspondant de l’Inspection, et ont réussi elles-mêmes cet
-examen.
-
-2 L’autorisation permet d’exécuter les travaux installations qu’elle décrit.
-
 Art. 15
 
 Autorisation de raccordement
 
-1 L’autorisation est accordée à une entreprise qui confie l’exécution des travaux à
+1 L’autorisation de raccordement est accordée à une entreprise si les membres du
 
-des personnes remplissant les mêmes conditions que les électriciens d’exploitation
-(art. 13, al. 1).
-2 Elle donne le droit de raccorder et de remplacer des matériels électriques raccordés
-à demeure.
-3 L’Inspection peut, dans des cas particuliers, accorder des autorisations de raccordement à des entreprises qui ne répondent pas entièrement aux conditions requises.
-L’autorisation est octroyée à condition que les membres du personnel prévus pour
-accomplir les travaux réussissent un examen organisé par l’Inspection.
+personnel chargés d’exécuter les travaux:
+a.
 
-8
+remplissent les conditions requises pour l’octroi d’une autorisation
+d’effectuer des travaux sur des installations propres à l’entreprise (art. 13,
+al. 1), ou
 
-O sur les installations à basse tension
+b.
+
+ont réussi un examen organisé par l’Inspection.
+
+2 Cette autorisation donne le droit de raccorder ou de remplacer les matériels élec-
+
+triques raccordés à demeure, ou destinés à l’être, dûment mentionnés.
+3 L’art. 13, al. 4, let. a et b, s’applique par analogie.
+4 Les membres du personnel qui ne sont pas mentionnés dans l’autorisation sont
+
+autorisés à effectuer des travaux de maintenance et de réparation sur des éléments
+essentiels du fonctionnement d’installations des domaines sanitaire, du chauffage, de
+la réfrigération, de la ventilation et de la climatisation qui sont directement raccordés
+aux commandes de l’installation en aval d’un interrupteur principal, s’ils ont suivi,
+au sein de l’entreprise ou d’un centre de formation agréé, un cours sur la sécurité
+électrique reconnu par l’Inspection de 40 leçons au minimum sur des travaux de ce
+type effectué sur les installations concernées. Les travaux de ce type se terminent par
+un contrôle. Ce contrôle doit être documenté.25
 
 Section 4
-
-734.27
 
 Travaux d’installation sans autorisation
 
 Art. 16
-1 Ne doivent pas demander d’autorisation les personnes du métier selon l’art. 8, les
+1 Ne doivent pas demander d’autorisation les personnes du métier visées à l’art. 8,
 
-contrôleurs/chefs monteurs-électriciens ainsi que les monteurs électriciens possédant
-un certificat fédéral de capacité, pour l’exécution d’installations dans les locaux
-d’habitation et les locaux annexes qu’ils habitent ou dont ils sont propriétaires.
+les personnes autorisées à contrôler visées à l’art. 27, al. 1, ainsi que les installateurs-électriciens CFC, pour les travaux d’installation dans les locaux d’habitation et
+les locaux annexes qu’ils habitent ou dont ils sont propriétaires.26
 2 L’autorisation n’est en outre pas nécessaire pour:
+
+25
+26
+27
+
+10
 
 a.
 
-les travaux d’installation effectués dans le logement occupé en propre ou les
-locaux annexes à celui-ci sur des circuits monophasés pour luminaires et
-pour prises précédés d’un coupe-surintensité divisionnaire, à condition que
-les installations soient protégées par un disjoncteur à courant différentielrésiduel de 30 mA au maximum;
+l’installation de prises et d’interrupteurs effectuée sur des équipements existants dans le logement occupé en propre ou les locaux annexes à celui-ci sur
+des circuits terminaux monophasés précédés d’un coupe-surintensité divisionnaire, à condition que les installations soient protégées par un disjoncteur à courant différentiel-résiduel de 30 mA au maximum;
 
 b.
 
 le raccordement ou le débranchement des luminaires ou le remplacement des
-interrupteurs dans le logement occupé en propre ou les locaux annexes à
-celui-ci.
+interrupteurs dans le logement occupé en propre ou les locaux annexes à celui-ci.27
+
+Erratum du 28 déc. 2017 (RO 2017 7785).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+
+O sur les installations à basse tension
+
+734.27
 
 3 Les installations électriques selon les al. 1 et 2, let. a, doivent être contrôlées par le
 
@@ -622,9 +762,10 @@ a.
 
 le titulaire de l’autorisation;
 
-b.
+b.28
 
-le responsable technique et son taux d’occupation; et
+le responsable technique et son taux d’occupation ainsi que les personnes
+autorisées à contrôler visées à l’art. 10, al. 2, et
 
 c.
 
@@ -640,24 +781,17 @@ le titulaire de l’autorisation;
 b.
 
 la personne qui possède les connaissances professionnelles requises pour
-l’autorisation; et
+l’autorisation, et
 
 c.
 
-la nature et l’ampleur des travaux d’installation autorisés ainsi que l’organe
-de contrôle.
+la nature et l’ampleur des travaux d’installation autorisés ainsi que, le cas
+échéant, les équipements et les installations auxquels se rapporte l’autorisation.29
 
 3 Les autorisations pour les travaux d’installation à l’intérieur de l’entreprise indi-
 
 quent en outre l’organisme d’inspection accrédité qui assure le suivi technique selon
 l’art. 13, al. 4.
-
-9
-
-734.27
-
-Installations électriques
-
 Art. 18
 
 Validité de l’autorisation d’installer
@@ -678,6 +812,20 @@ Modification et révocation de l’autorisation d’installer
 une modification de l’autorisation d’installer.
 2 L’autorisation d’installer est révoquée si:
 
+28
+29
+
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+
+11
+
+734.27
+
+Installations électriques
+
 a.
 
 les conditions d’octroi ne sont plus remplies;
@@ -687,7 +835,7 @@ b.
 malgré un avertissement, le titulaire de l’autorisation ou son personnel
 enfreignent gravement la présente ordonnance.
 
-3 L’Inspection peut rendre publique la révocation d’une autorisation d’installer.
+3 L’Inspection rend publique la révocation d’une autorisation d’installer.30
 
 Art. 20
 
@@ -704,7 +852,7 @@ Examens
 1 L’Inspection organise des examens prescrits pour l’obtention des autorisations
 
 d’installer limitées (art. 13, al. 1, let. c, 14, al. 1, let. b et 15, al. 3).
-2 Le département règle les exigences de l’examen.
+2 Le DETEC règle les exigences de l’examen en collaboration avec les Ortra.31
 
 Chapitre 3
 
@@ -717,9 +865,6 @@ Sécurité au travail
 1 En règle générale, les travaux sur des installations électriques ne doivent être
 
 effectués que lorsqu’elles sont hors tension. A cet effet, les opérations suivantes doivent être exécutées sur la partie de l’installation concernée:
-
-10
-
 a.
 
 déclencher;
@@ -741,45 +886,82 @@ e.
 
 protéger des parties voisines restées sous tension.
 
-O sur les installations à basse tension
-
-734.27
-
 2 Sont seuls autorisés à travailler sur des installations électriques sous tension les
 
-monteurs électriciens titulaires d’un certificat fédéral de capacité ou les personnes
-justifiant d’une formation équivalente. Ils doivent être spécialement instruits et
-équipés selon les connaissances les plus récentes pour l’exécution de tels travaux.
+installateurs-électriciens CFC ou les personnes justifiant d’une formation équivalente. Ils doivent être spécialement instruits et équipés selon les connaissances les
+plus récentes pour l’exécution de tels travaux.32
 3 Les travaux sur des installations électriques sous tension doivent être effectués par
 deux personnes. L’une d’elles sera désignée comme responsable.
 
-Art. 23
+30
+31
+32
 
-Obligation en cas d’autorisation générale d’installer
+12
 
-1 Les personnes mentionnées dans l’autorisation d’installer, générale ou temporaire,
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
 
-ont l’obligation de remettre un avis d’installation, à l’exploitant de réseau qui alimente l’installation électrique en énergie avant le début des travaux. C’est inutile si
-la puissance totale nécessaire à l’alimentation des installations exécutées est inférieure à 3,6 kVA. Le rapport de sécurité doit être établi dans tous les cas.
-2 Après le contrôle final, le propriétaire annonce à l’exploitant de réseau la fin des
+O sur les installations à basse tension
 
-travaux en lui remettant le rapport de sécurité.
-Art. 24
+Art. 2333
+
+734.27
+
+Obligation d’annoncer en cas d’autorisation générale d’installer
+
+1 Les titulaires d’une autorisation d’installer, générale ou temporaire, ont l’obligation
+
+d’annoncer tous les travaux d’installation au gestionnaire du réseau à basse tension
+qui alimente l’installation électrique en énergie avant que ceux-ci ne débutent.
+2 Cette annonce n’est pas nécessaire si les travaux d’installation:
+
+a.
+
+durent moins de quatre heures (petites installations), et
+
+b.
+
+entraînent une modification globale de la puissance inférieure à 3,6 kVA.
+
+Art. 2434
 
 Première vérification et contrôle final propre à l’entreprise
 
-1 Une première vérification doit être effectuée avant la mise en service, parallèle-
+1 Une première vérification doit être effectuée avant la mise en service d’une instal-
 
-ment à la construction d’installations ou de parties d’installations électriques.
-2 Avant la remise au propriétaire, un contrôle final propre à l’entreprise doit être
+lation électrique ou de parties de l’installation électrique, parallèlement à la construction. Cette première vérification doit être consignée dans un procès-verbal.
+2 Un contrôle final propre à l’entreprise doit être effectué avant la remise d’une
+installation électrique au propriétaire. Le contrôle final est effectué:
 
-exécuté par une personne du métier selon l’art. 8 ou par un contrôleur/chef monteurélectricien, et les résultats sont consignés dans un rapport de sécurité.
-3 Si plusieurs entreprises ayant chacune son responsable technique, ont travaillé sur
+a.
 
-une installation électrique, le contrôle final propre à l’entreprise doit être fait ou
-supervisé par la personne désignée par le propriétaire comme étant responsable de
-l’ensemble de l’installation. Cette personne établit et signe le rapport de sécurité.
-Art. 25
+par une personne du métier visée à l’art. 8 ou par une personne autorisée à
+contrôler visée à l’art. 27, al.1, ou
+
+b.
+
+par la personne désignée par le propriétaire comme étant responsable de
+l’ensemble de l’installation dans le cas d’une installation à laquelle plusieurs
+entreprises ayant chacune leur propre responsable technique ont collaboré.
+
+3 Est considéré comme date de remise le moment à partir duquel une partie ou la
+
+totalité de l’installation électrique est utilisée conformément à sa destination.
+4 Les personnes qui effectuent le contrôle final doivent consigner les résultats de
+
+celui-ci dans un rapport de sécurité (art. 37).
+5 Le rapport de sécurité doit être remis au propriétaire par le titulaire de l’auto-
+
+risation d’installer générale ou temporaire. Le procès-verbal de la première vérification suffit pour les travaux visés à l’art. 23, al. 2, let. a.
+6 A l’issue du contrôle final, le propriétaire de l’installation annonce au gestionnaire
+
+de réseau la fin des travaux d’installation et lui transmet le rapport de sécurité.
+Art. 2535
 
 Obligation d’annonce en cas d’autorisation limitée
 
@@ -787,19 +969,31 @@ Obligation d’annonce en cas d’autorisation limitée
 
 doivent être annoncés, avant leur exécution, à l’exploitant du réseau qui alimente
 l’installation en énergie.
-2 Les
+2 Les personnes mentionnées dans l’autorisation limitée effectuent une première
 
-personnes mentionnées dans l’autorisation limitée effectuent les contrôles
-finals conformément aux directives de l’Inspection et conservent, à l’attention des
-organes de contrôle, les rapports signés.
+vérification ou un contrôle des travaux effectués et en consignent les résultats dans
+33
+34
+35
 
-3 Elles dressent une liste des travaux effectués en lieu et place du rapport de sécurité.
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
 
-11
+13
 
 734.27
 
 Installations électriques
+
+un procès-verbal. Elles signent ce document et le conservent à l’attention des organes de contrôle.
+3 Elles dressent une liste des travaux effectués.
+4 Le titulaire d’une autorisation d’installer limitée remet au propriétaire, pour les
+travaux visés à l’al. 1, le procès-verbal de la première vérification ou du contrôle des
+travaux effectués.
 
 Chapitre 4
 Section 1
@@ -849,22 +1043,38 @@ tenue pour le contrôle technique.
 
 4 L’accréditation des organismes d’inspection est régie par l’ordonnance du 17 juin
 
-1996 sur l’accréditation et la désignation18. Le département peut fixer les exigences
+1996 sur l’accréditation et la désignation36. Le DETEC peut fixer les exigences
 techniques relatives à l’accréditation; il consulte à cet effet l’Inspection et les organisations professionnelles.
-Art. 27
+Art. 2737
 
 Autorisation de contrôler
 
-1 L’autorisation de contrôler est accordée à une personne physique si:
+1 L’autorisation de contrôler est accordée à une personne effectuant des contrôles
+
+d’installations sous sa propre responsabilité si les conditions suivantes sont réunies:
+
+36
+37
+
+14
+
+RS 946.512
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+
+O sur les installations à basse tension
+
+734.27
 
 a.
 
-elle est du métier (art. 8) ou a passé l’examen professionnel de contrôleur/chef monteur-électricien;
+la personne est du métier (art. 8) ou a réussi l’examen professionnel
+d’électricien chef de projet en installation et sécurité;
 
 b.
 
-son niveau de formation professionnelle correspond à l’état le plus récent de
-la technique et le perfectionnement est assuré;
+son niveau de formation correspond à l’état le plus récent de la technique et
+sa formation continue est assurée;
 
 c.
 
@@ -872,32 +1082,25 @@ les directives internes concernant les contrôles sont à jour;
 
 d.
 
-les appareils de mesure et de contrôle appropriés et calibrés sont à disposition.
+la personne dispose d’appareils de mesure et de contrôle appropriés et calibrés.
 
-2 L’autorisation de contrôler est accordée à une personne morale si:
+2 L’autorisation de contrôler est accordée à une entreprise si les conditions suivantes
 
+sont réunies:
 a.
 
-18
-
-12
-
-elle fait faire les contrôles par des personnes du métier (art. 8) ou qui ont
-réussi l’examen professionnel de contrôleur/chef monteur-électricien;
-RS 946.512
-
-O sur les installations à basse tension
-
-734.27
+l’entreprise affecte au contrôle une personne titulaire d’une formation visée
+à l’al. 1, let. a (personne autorisée à contrôler);
 
 b.
 
-le niveau de la formation professionnelle du personnel de contrôle correspond à l’état le plus récent de la technique et le perfectionnement est assuré;
+la personne autorisée à contrôler dispose d’un niveau de formation correspondant à l’état le plus récent de la technique et sa formation continue est
+assurée;
 
 c.
 
-les directives internes concernant les contrôles sont à jour et accessibles au
-personnel;
+les directives internes concernant les contrôles sont à jour et accessibles aux
+personnes autorisées à contrôler;
 
 d.
 
@@ -906,6 +1109,9 @@ les appareils de mesure et de contrôle appropriés et calibrés sont à disposi
 3 L’autorisation est illimitée dans le temps et intransmissible. Elle est valable dans
 
 toute la Suisse.
+4 Les personnes habilitées à effectuer les contrôles d’installations doivent être men-
+
+tionnées dans l’autorisation.
 Art. 28
 
 Modification, révocation et extinction de l’autorisation de contrôler
@@ -926,9 +1132,23 @@ malgré un avertissement, le titulaire ou son personnel, enfreignent gravement l
 3 L’autorisation
 
 de contrôler accordée à une entreprise s’éteint lorsque celle-ci
-n’emploie plus de personnel disposant des connaissances techniques exigées.
+n’emploie plus de personnel disposant des connaissances techniques exigées.38
 
-4 L’Inspection peut rendre publique la révocation d’une autorisation de contrôler.
+4 L’Inspection rend publique la révocation d’une autorisation de contrôler.39
+
+38
+39
+
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+
+15
+
+734.27
+
+Installations électriques
 
 Art. 29
 
@@ -952,57 +1172,69 @@ Celui qui a participé à la conception, à l’exécution, à la modification o
 en état d’une installation ne peut pas effectuer le contrôle de réception prévu à
 l’art. 35, al. 3, ni le contrôle périodique, ni des contrôles sporadiques.
 
-13
-
-734.27
-
-Installations électriques
-
 Section 2
 
 Compétences et tâches des organes de contrôle
 
-Art. 32
+Art. 3240
 
 Contrôles techniques
 
 1 Les organes de contrôle indépendants et les organismes d’inspection accrédités
 
-effectuent des contrôles techniques sur mandat des propriétaires d’installation électriques et établissent les rapports de sécurité correspondants.
-2 Les activités prévues à l’al. 1 doivent être exécutées uniquement par des organismes d’inspection accrédités pour:
+effectuent des contrôles techniques sur mandat des propriétaires d’installations
+électriques et établissent les rapports de sécurité correspondants.
+2 Les activités prévues à l’al. 1 doivent être exécutées uniquement par des organis-
 
+mes d’inspection accrédités pour les installations électriques:
 a.
 
-les installations électriques présentant un risque potentiel particulier (installations spéciales);
+qui présentent un risque potentiel particulier (installations spéciales, annexe,
+ch. 1);
 
 b.
 
-les installations électriques dont les propriétaires sont titulaires d’une autorisation limitée (art. 12, al. 1).
+dont les propriétaires sont titulaires d’une autorisation limitée (art. 12, al. 1).
 
 3 Les propriétaires d’installations selon l’al. 2 annoncent à l’Inspection les mandats
-qu’ils ont confiés. Ils peuvent également déléguer le contrôle des installations à
-l’Inspection.
-4 Les compétences en matière de contrôle des installations électriques sont définies
-dans l’annexe.
 
-Art. 33
+qu’ils ont confiés.
+4 Les compétences en matière de contrôle des installations électriques et les périodes
+
+de contrôle sont définies dans l’annexe.
+Art. 3341
 
 Tâches des exploitants de réseaux
 
-1 Les exploitants de réseaux se procurent les rapports de sécurité concernant les ins-
+1 Les gestionnaires de réseau veillent à ce que les rapports de sécurité concernant les
 
-tallations électriques alimentées par leurs réseaux à basse tension et lorsque ces rapports ne doivent pas être remis à l’Inspection selon l’art. 34, al. 3.
+installations électriques alimentées par leurs réseaux à basse tension soient déposés,
+pour autant que cette tâche de surveillance ne relève pas de la compétence de
+l’Inspection conformément à l’art. 34, al. 3.
+
+40
+41
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+
+O sur les installations à basse tension
+
+734.27
+
 2 Ils vérifient sporadiquement l’exactitude des rapports de sécurité et ordonnent, le
 
-cas échéant, les mesures nécessaires pour remédier aux insuffisances constatées. Ils
-informent l’Inspection s’ils constatent que les titulaires d’autorisations d’installer
-contreviennent gravement à leurs obligations.
+cas échéant, les mesures nécessaires pour remédier aux insuffisances constatées.
 3 Ils conservent les rapports de sécurité jusqu’au terme du contrôle périodique sui-
 
-vant, mais pendant cinq ans au moins.
-4 Ils tiennent un registre des installations électriques qu’ils alimentent qui doit indi-
+vant.
+4 Ils tiennent un registre des installations électriques qu’ils alimentent; ce registre
 
-quer:
+doit indiquer:
 a.
 
 l’emplacement et le propriétaire de l’installation;
@@ -1017,7 +1249,7 @@ les détails des contrôles (nature, date, personnel chargé du contrôle, résu
 
 d.
 
-prescriptions éventuelles selon l’art. 38;
+d’éventuelles prescriptions selon l’art. 38;
 
 e.
 
@@ -1027,33 +1259,49 @@ f.
 
 d’éventuelles prescriptions concernant l’élimination des insuffisances.
 
-5 Ils informent l’Inspection s’ils constatent que les titulaires d’autorisations de con-
+5 Ils
 
-trôler contreviennent gravement à leurs obligations.
-
-14
-
-O sur les installations à basse tension
-
+informent l’Inspection s’ils constatent que les titulaires d’autorisations
+d’installer ou de contrôler contreviennent gravement à leurs obligations ou que des
+travaux d’installation ou des contrôles d’installations ont été effectués sans autorisation.
 Art. 34
-
-734.27
 
 Tâches de l’Inspection
 
-1 L’Inspection supervise et assiste les autres organes de contrôle et les exploitants de
+1 L’Inspection supervise les autres organes de contrôle, les titulaires d’une autorisa-
 
-réseaux19 dans la surveillance du contrôle des installations et peut ordonner des
-mesures nécessaires à cet effet.
-2 Elle contrôle les installations électriques selon l’art. 32, al. 2, si le propriétaire n’a
+tion d’installer générale ou temporaire. Elle assiste les autres organes de contrôle
+dans la surveillance du contrôle des installations et peut ordonner des mesures
+nécessaires à cet effet.42
+2 Elle contrôle les installations électriques qui ne sont contrôlées ni par un organe de
 
-pas mandaté un organisme d’inspection accrédité.
+contrôle indépendant ni par un organisme d’inspection accrédité.43
 3 Si les contrôles techniques des installations électriques selon l’art. 32, al. 2, ont été
 
 confiés à des organismes d’inspection accrédités, l’Inspection se procure les rapports
 de sécurité et en vérifié ponctuellement l’exactitude. L’art. 33, al. 3 et 4, s’applique
 par analogie.
+3bis L’Inspection peut confier au titulaire d’une autorisation d’installer, sur demande
+de celui-ci, la gestion et la surveillance d’une liste des rapports de sécurité devant
+être déposés.44
 4 En cas de litige, l’Inspection décide si une installation est conforme aux prescriptions de la présente ordonnance.
+
+42
+43
+44
+
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+
+17
+
+734.27
+
+Installations électriques
 
 Section 3
 
@@ -1063,20 +1311,34 @@ Art. 35
 
 Rapport lors de la prise en charge de l’installation
 
-1 Lorsque le propriétaire reprend du constructeur une installation, dont la période de
+1 Lorsque le propriétaire reprend du constructeur une installation dont la période de
 
-contrôle selon l’annexe est de 20 ans, il doit présenter à l’exploitant du réseau qui lui
-fournit l’énergie un rapport de sécurité selon l’art. 37, qui établit que l’installation
-est conforme aux prescriptions de la présente ordonnance et aux règles de la technique, et qu’elle a été contrôlée selon l’art 24.
-2 S’il s’agit d’une installation autoproductrice au sens de l’art. 2, al. 1, let. c, non
+contrôle selon l’annexe est de 20 ans, il doit présenter au gestionnaire du réseau qui
+lui fournit l’énergie un rapport de sécurité selon l’art. 37 qui établit que l’installation
+remplit les conditions suivantes:
+a.
 
-connectée à un réseau de distribution à basse tension pour l’injection dans une installation fixe, le propriétaire remet le rapport de sécurité à l’Inspection lors de la
+elle est conforme aux prescriptions de la présente ordonnance et aux règles
+de la technique;
+
+b.
+
+elle a été contrôlée selon l’art 24.45
+
+2 S’il s’agit d’une installation de production d’énergie au sens de l’art. 2, al. 1, let. c,
+
+non connectée à un réseau de distribution à basse tension pour l’injection dans une
+installation fixe, le propriétaire remet le rapport de sécurité à l’Inspection lors de la
 mise en service.
-3 Le propriétaire d’une installation dont la période de contrôle selon l’annexe est
+3 Lorsque
 
-inférieure à 20 ans fait faire, dans les six mois à compter de la réception de
-l’installation, un contrôle de réception par un organisme indépendant de l’installateur ou par un organisme d’inspection accrédité, et remet dans le même délai le rapport de sécurité à l’exploitant ou, dans le cas d’installations selon l’art. 32, al. 2, à
-l’Inspection.
+le propriétaire reprend du constructeur une installation de production
+d’énergie au sens de l’art. 2, al. 1, let c, connectée à un réseau de distribution à basse
+tension ou une installation électrique dont la période de contrôle selon l’annexe est
+inférieure à 20 ans, il fait faire, dans les six mois à compter de la réception de
+l’installation, un contrôle de réception par un organisme indépendant de l’installateur ou par un organisme d’inspection accrédité. Il remet dans le même délai le rapport de sécurité au gestionnaire de réseau ou, dans le cas d’installations selon
+l’art. 32, al. 2, à l’Inspection.46
+
 Art. 36
 
 Rapports périodiques
@@ -1084,30 +1346,39 @@ Rapports périodiques
 1 Six mois au moins avant l’expiration d’une période de contrôle, les exploitants de
 
 réseaux invitent par écrit les propriétaires des installations qu’ils alimentent à présenter un rapport de sécurité selon l’art. 37 avant la fin de la période de contrôle.
-
-19
-
-Lire: «... les autres organes de contrôle et les titulaires d’une autorisation temporaire»,
-conformément aux versions allemande et italienne, qui ont la teneur suivante:
-«... die übrigen Kontrollorgane und die Inhaber einer Ersatzbewilligung» et
-«... gli altri organi di controllo e i titolari di un’autorizzazione».
-
-15
-
-734.27
-
-Installations électriques
-
 2 Six mois au moins avant l’expiration de la période de contrôle, l’Inspection invite
 
-par écrit les propriétaires d’installations spéciales (annexe, ch. 1) et les titulaires
-d’une autorisation d’installer limitée (art. 12, al. 1) ainsi que les propriétaires
-d’installations autoproductrices selon l’art. 35, al. 2, à présenter le rapport de sécurité.
+par écrit les propriétaires d’installations spéciales visées à l’annexe, ch. 1, ainsi que
+les propriétaires d’installations de production d’énergie visées à l’art. 35, al. 2, à
+présenter le rapport de sécurité.47
 3 Le délai peut être prorogé d’une année, au plus, après l’expiration de la période de
 
 contrôle fixée. Si le rapport de sécurité n’est pas présenté dans le délai malgré deux
 rappels, l’exploitant de réseau confie l’exécution du contrôle périodique à
 l’Inspection.
+3bis L’Inspection invite par écrit les titulaires d’une autorisation pour des travaux
+effectués sur des installations propres à l’entreprise visés à l’art. 13 à fournir une
+45
+46
+47
+
+18
+
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+
+O sur les installations à basse tension
+
+734.27
+
+attestation de l’organisme d’inspection accrédité choisi par leurs soins au moins six
+mois avant l’expiration de chaque troisième période de contrôle; les titulaires d’une
+autorisation d’installer limitée visée aux art. 14 et 15 doivent fournir cette attestation
+avant l’expiration de chaque période de contrôle.48
 4 La
 
 périodicité des contrôles pour les différentes installations est réglée dans
@@ -1122,9 +1393,9 @@ a.
 
 l’emplacement de l’installation et l’adresse du propriétaire;
 
-b.
+b.49
 
-la description de l’installation et ses particularités éventuelles;
+la description de l’installation, y compris les normes appliquées et les particularités éventuelles;
 
 c.
 
@@ -1144,12 +1415,20 @@ le nom et l’adresse du titulaire de l’autorisation de contrôler et les rés
 du contrôle après un contrôle de réception selon l’art. 35, al. 3, et du contrôle
 périodique selon de l’art. 36.
 
-2 Le rapport de sécurité est signé par la personne qui a effectué le contrôle, par le
+2 Le rapport de sécurité doit être signé:
 
-titulaire de l’autorisation d’installer et, le cas échéant, par le titulaire de l’auto-risation de contrôler.
-3 Le département fixe le contenu technique du rapport de sécurité. Il consulte au
+a.
 
-préalable l’Inspection et les organisations professionnelles.
+par les personnes qui ont effectué le contrôle, et
+
+b.
+
+par une des personnes autorisées à contrôler dont le nom est mentionné dans
+l’autorisation d’installer.50
+
+3 Le DETEC fixe le contenu technique du rapport de sécurité. Il consulte au préa-
+
+lable l’Inspection et les organisations professionnelles.
 Art. 38
 
 Rapports de sécurité insuffisants
@@ -1161,9 +1440,22 @@ festement inexacts et ordonnent les mesures qui s’imposent.
 
 mentation technique.
 
-16
+48
+49
+50
 
-O sur les installations à basse tension
+Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+
+19
+
+734.27
+
+Installations électriques
 
 Section 4
 
@@ -1172,8 +1464,6 @@ Contrôles sporadiques et élimination des défauts
 Art. 39
 
 Contrôles ponctuels
-
-734.27
 
 1 L’Inspection et les exploitants de réseaux contrôlent sporadiquement les installa-
 
@@ -1200,50 +1490,73 @@ contrôles sporadiques.
 3 Si les défauts ne sont pas éliminés ou si les mesures ordonnées ne sont pas prises
 
 dans le délai fixé, l’exploitant de réseau fait appel à l’Inspection.
-4 L’Inspection peut informer d’autres organes intéressés, notamment la police canto-
+3bis L’Inspection accorde un délai supplémentaire pour l’élimination des défauts. Si
 
-nale du feu, des défauts des installations et du refus du propriétaire de l’installation
-de les éliminer.
+ce délai arrive à échéance sans que les défauts ne soient éliminés, l’Inspection peut
+ordonner l’élimination des défauts par des tiers aux frais du propriétaire de l’installation, interrompre, ou faire interrompre, l’approvisionnement en électricité des
+éléments de l’installation concernés pour autant que ces éléments ne servent pas
+directement en cas d’urgence.51
+4 L’Inspection peut informer d’autres organes intéressés, notamment les autorités de
 
-Chapitre 5
+prévention des incendies ou la compagnie auprès de laquelle le bâtiment est assuré,
+des défauts des installations et du refus du propriétaire de l’installation de les éliminer.52
 
-Emoluments, voies de droit, dispositions pénales
+51
+52
 
+20
+
+Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+
+O sur les installations à basse tension
+
+734.27
+
+Chapitre 553 Emoluments et dispositions pénales
 Art. 41
 
 Emoluments
 
 L’Inspection perçoit des émoluments pour les contrôles et les décisions prises en
 vertu de la présente ordonnance selon les art. 9 et 10 de l’ordonnance du 7 décembre
-1992 sur l’Inspection fédérale des installations à courant fort20.
-Art. 42
+1992 sur l’Inspection fédérale des installations à courant fort54.
+Art. 4255
 
 Dispositions pénales
 
-Sera puni selon l’art. 55, ch. 3, LIE celui qui intentionnellement ou par négligence
-aura:
-
-20
-
+Est puni selon l’art. 55, al. 3, LIE quiconque:
 a.
 
-exécuté des travaux d’installation sans posséder l’autorisation requise
+exécute des travaux d’installation sans posséder l’autorisation requise
 (art. 6);
 
 b.
 
-exécuté des contrôles sans posséder l’autorisation requise (art. 26, al. 2);
+exécute des contrôles sans posséder l’autorisation requise (art. 26, al. 2);
 
-RS 734.24
-
-17
-
-734.27
 c.
 
-Installations électriques
-
-contrevenu aux obligations découlant d’une autorisation, notamment en négligeant d’effectuer les contrôles prescrits ou en les effectuant de façon gravement incorrecte ou en remettant au propriétaire des installations électriques qui présentent des défauts dangereux.
+contrevient aux obligations découlant d’une autorisation, notamment:
+1. en ne respectant pas les prescriptions concernant l’organisation de
+l’entreprise (art. 10 et 10a),
+2. en ne respectant pas les prescriptions concernant le recours à d’autres
+entreprises et à des particuliers (art. 10b),
+3. en annonçant des travaux à réaliser par des personnes qui ne sont pas
+intégrées dans l’entreprise conformément aux art. 10 et 10a ou ceux à
+réaliser par d’autres entreprises et en achevant de tels travaux par la
+délivrance consécutive d’un rapport de sécurité,
+4. en négligeant d’élaborer le rapport de sécurité ou en négligeant de le
+faire dans les délais requis ou en négligeant de remettre le rapport au
+propriétaire de l’installation dans les délais requis (art. 24),
+5. en négligeant d’effectuer les contrôles prescrits ou en les effectuant de
+façon gravement incorrecte (art. 24 et 25),
+6. en ne respectant pas l’obligation d’indépendance des contrôles (art. 31),
+ou
+7. en remettant au propriétaire des installations électriques qui présentent
+des défauts dangereux (art. 3).
 
 Chapitre 6
 
@@ -1253,13 +1566,29 @@ Art. 43
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 6 septembre 1989 sur les installations électriques à basse tension21
+L’ordonnance du 6 septembre 1989 sur les installations électriques à basse tension56
 est abrogée.
+53
+54
+55
+
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+RS 734.24
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
+
+21
+
+734.27
+
+Installations électriques
+
 Art. 44
 
 Dispositions transitoires
 
-1 et 2 …22
+1 et 2 …57
 3 Les attestations de personnes du métier délivrées restent valables.
 4 Les personnes habilitées à contrôler des installations selon l’ancien droit peuvent
 
@@ -1290,185 +1619,343 @@ impartis.
 peuvent assumer les tâches d’un organe de contrôle indépendant ou d’un organisme
 d’inspection accrédité pendant six mois au plus, à compter de l’entrée en vigueur de
 la présente ordonnance.
+Art. 44a58
 
-21
+Dispositions transitoires relatives à la modification du 23 août 2017
+
+1 Les attestations de la qualité de personne du métier et les autorisations à contrôler
+
+délivrées avant l’entrée en vigueur de la modification du 23 août 2017 ou sur la base
+des règlements de l’Union suisse des installateurs-électriciens (USIE) du 28 mai
+2003 concernant le déroulement des examens professionnels et des examens professionnels supérieurs dans les métiers de l’installation électrique et de la télématique
+ou sur le déroulement de l’examen pratique du 14 décembre 2009 restent valables.
+2 Les entreprises ayant obtenu une autorisation d’installer avant l’entrée en vigueur
+
+de la modification du 23 août 2017 sont tenues d’adapter leur organisation aux
+dispositions de l’art. 9 dans un délai de trois ans à compter de l’entrée en vigueur des
+présentes modifications.
+
+56
+57
+58
+
 22
-
-18
 
 [RO 1989 1834, 1992 2499 art. 15 ch. 1, 1997 1008 annexe ch. 3, 1998 54 annexe ch. 4,
 1999 704 ch. II 20, 2000 762 ch. I 4]
 Abrogés par le ch. IV 24 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+Introduit par le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
 
 O sur les installations à basse tension
 
-Art. 45
-
 734.27
+
+3 Les personnes titulaires d’un certificat fédéral de capacité d’«électricien de mon-
+
+tage CFC» ou d’un diplôme équivalent ayant débuté leur formation professionnelle
+de base avant 2015 ne peuvent mettre en service des installations électriques selon
+l’art. 10a, al. 2, que si elles peuvent justifier d’une année de pratique sous la surveillance d’une personne du métier et d’une formation complémentaire définie par
+l’USEI qui les habilite à procéder à la première vérification.
+Art. 45
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-19
+23
 
 734.27
 
 Installations électriques
 
-Annexe23
-(art. 32, al. 4)
+Annexe59
+(art. 5, al. 2, 17, al. 2, let. d, 32, al. 2, let. a, et 4, 35, al. 1 et 3, 36, al. 2, 3bis et 4)
 
-Périodicité des contrôles
-1.
+Contrôles périodiques
+1
 
-Installations électriques soumises au contrôle d’un organisme d’inspection
-accrédité ou de l’Inspection (installations spéciales, art. 32, al. 2):
-a. Sont soumises au contrôle annuel:
-1.
+Installations électriques soumises au contrôle d’un organisme
+d’inspection accrédité (installations spéciales, art. 32, al. 2)
 
-b.
+1.1
 
-les installations électriques des installations de transport par conduites soumises à la surveillance de la Confédération,
-2. les installations électriques des ouvrages de munitions et des
-dépôts de carburants militaires classifiés,
-3. les installations électriques des dépôts de carburants,
-4. les installations électriques situées dans les zones de protection
-contre les explosions 0, 20, 1 et 21 définies la Caisse nationale
-suisse d’assurance en cas d’accidents (SUVA), à l’exception des
-installations des stations-service et des ateliers de réparation de
-véhicules,
-5. les installations électriques des locaux à affectation médicale des
-catégories 3 et 4,
-6. les installations électriques des locaux où sont fabriqués, traités ou
-entreposés des explosifs ou des produits pyrotechniques,
-7. les installations électriques des mines,
-8. les installations électriques construites, modifiées ou remises en
-état par le titulaire d’une autorisation d’installer à l’intérieur d’une
-entreprise (art. 13);
+Sont soumises au contrôle annuel:
+
+1.1.1
+
+les installations électriques des installations de transport par conduites soumises à la surveillance de la Confédération;
+
+1.1.2
+
+les installations électriques des ouvrages de munitions et des dépôts de
+carburants militaires classifiés;
+
+1.1.3
+
+les installations électriques des locaux à affectation médicale du groupe 2;
+
+1.1.4
+
+les installations électriques des locaux où sont fabriqués, traités ou entreposés des explosifs ou des produits pyrotechniques;
+
+1.1.5
+
+les installations électriques des mines;
+
+1.1.6
+
+les installations électriques construites, modifiées ou remises en état par le
+titulaire d’une autorisation d’effectuer des travaux sur des installations
+propres à l’entreprise (art. 13).
+
+1.2
+
+Sont soumises au contrôle tous les trois ans les installations électriques
+situées dans les zones de protection contre les explosions 0 et 20 ainsi que 1
+et 21 définies par la Caisse nationale suisse d’assurance en cas d’accidents
+(SUVA), à l’exception des stations-service et des ateliers de réparation de
+véhicules.
+
+1.3
+
 Sont soumises au contrôle tous les cinq ans:
-1.
-2.
-3.
 
-4.
+1.3.1
 
-23
+les installations électriques des routes nationales de 1re et de 2e classe déterminantes pour la sécurité du trafic et la sécurité d’exploitation;
 
-20
+1.3.2
 
-les installations électriques des routes nationales de 1re et de
-2e classe,
-les installations électriques des ouvrages et des bâtiments et installations militaires classifiés qui ne sont pas soumises au contrôle
-selon la let. a,
-les installations électriques qui ne sont pas spécifiquement ferroviaires des chemins de fer et des autres entreprises de transport
-concessionnaires reliées au système de mise à la terre du chemin
-de fer ou de l’entreprise de transport, même si elles ne sont pas
-alimentées par le chemin de fer ou l’entreprise en question. Il
-s’agit d’installations avec séparation des réseaux de terre, d’installations extérieures et de voies ferrées, d’ateliers et d’installations
-de lavage,
-les installations électriques construites, modifiées ou remises en
-état par le titulaire d’une autorisation de travailler sur des installa-
+les installations électriques des ouvrages et des bâtiments et installations
+militaires classifiés qui ne sont pas soumises au contrôle selon le ch. 1.1;
 
-Mise à jour selon le ch. 3 de l’annexe à l’O du 9 oct. 2013, en vigueur depuis le
-1er déc. 2013 (RO 2013 3509).
+1.3.3
+
+les installations électriques des dépôts de carburants situées dans les zones
+de protection contre les explosions 2 et 22 définies par SUVA;
+
+1.3.4
+
+les installations électriques servant à l’exploitation ferroviaire qui ne sont
+pas spécifiques au rail des chemins de fer et des autres entreprises de transport concessionnaires reliées au système de mise à la terre du chemin de fer
+ou de l’entreprise de transport, même si elles ne sont pas alimentées par le
+chemin de fer ou l’entreprise en question, à savoir les installations dans des
+tunnels ou des ateliers et les installations de lavage;
+
+59
+
+24
+
+Nouvelle teneur selon le ch. II de l’O du 23 août 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 4981).
 
 O sur les installations à basse tension
 
-c.
-
 734.27
 
-tions spéciales (art. 14) ou d’une autorisation de raccordement
-(art. 15);
+1.3.5
+
+les installations électriques construites, modifiées ou remises en état par le
+titulaire d’une autorisation limitée conformément aux art. 14 et 15;
+
+1.3.6
+
+les installations électriques des locaux à affectation médicale du groupe I, à
+l’exception des salles de massage, d’examen ou de traitement, des locaux de
+physiothérapie et des cabinets dentaires situés en dehors des cliniques;
+
+1.3.7
+
+les installations électriques de téléphonie mobile situées sur des mâts à haute
+tension, y c. les systèmes de mise à terre, alimentées par le système
+d’approvisionnement général.
+
+1.4
+
 Sont soumises au contrôle tous les dix ans:
-1.
 
-les installations électriques des constructions de la protection civile
-équipées de leur propre génératrice ou protégées des effets de
-l’impulsion électromagnétique nucléaire (NEMP),
-2. les installations électriques des bateaux destinés au transport
-commercial de personnes ou de marchandises,
-3. les installations à haute tension alimentées par des installations
-électriques, telles que les filtres, les sites d’essai et les générateurs
-d’ozone, à l’exception des éclairages au néon et des installations à
-rayons X à usage non médical,
-4.24 les installations électriques qui ne sont pas spécifiquement ferroviaires des chemins de fer et des autres entreprises de transport
-concessionnaires reliées au système de mise à la terre du chemin
-de fer ou de l’entreprise de transport, même si elles ne sont pas
-alimentées par le chemin de fer ou l’entreprise en question et pour
-autant qu’elles ne soient pas soumises au contrôle selon la let. b,
-ch. 3.
-2.
+1.4.1
 
-24
+les installations électriques des constructions de la protection civile équipées
+des installations de production d’énergie ou protégées des effets de
+l’impulsion électromagnétique nucléaire (IEMN);
+
+1.4.2
+
+les installations électriques des bateaux destinés au transport commercial de
+personnes ou de marchandises;
+
+1.4.3
+
+les installations à haute tension alimentées par des installations électriques,
+telles que les filtres, les sites d’essai et les générateurs d’ozone, à l’exception
+des éclairages au néon et des installations à rayons X à usage non médical;
+
+1.4.4
+
+les installations électriques servant à l’exploitation ferroviaire qui ne sont
+pas spécifiques au rail des chemins de fer et des autres entreprises de transport concessionnaires reliées au système de mise à la terre du chemin de fer
+ou de l’entreprise de transport, même si elles ne sont pas alimentées par le
+chemin de fer ou l’entreprise en question et pour autant qu’elles ne soient
+pas soumises au contrôle selon le ch. 1.3.4.
+
+2
+
+Installations électriques soumises au contrôle d’un organe
+indépendant du constructeur de l’installation
+
+2.1
+
+Sont soumises au contrôle annuel les installations électriques des chantiers et
+des marchés.
+
+2.2
+
+Sont soumises au contrôle tous les trois ans, les installations électriques des
+stations-service et des ateliers de réparation de véhicules situées dans les
+zones de protection contre les explosions 0 et 20 ainsi que 1 et 21 définies
+par la CNA ainsi que les installations situées dans les zones de protection
+contre les explosions 2 et 22.
+
+2.3
+
+Sont soumises au contrôle tous les cinq ans:
+
+2.3.1
+
+les installations électriques des scènes de théâtre;
+
+2.3.2
+
+les installations électriques exposées à des substances corrosives;
+
+2.3.3
+
+les installations électriques des stations de recharge de véhicules électriques
+situées sur l’espace public;
+
 25
-
-Installations électriques soumises au contrôle d’un organe indépendant du
-constructeur de l’installation:
-a. Sont soumises au contrôle annuel les installations électriques des chantiers et des marchés.
-b. Sont soumises au contrôle tous les cinq ans:
-1. les installations électriques des scènes de théâtre,
-2. les installations électriques se trouvant dans des zones de protection contre les explosions 2 et 22 définies par la Caisse nationale
-suisse d’assurance en cas d’accidents (SUVA), à l’exception des
-installations des garages et des garages souterrains d’immeubles
-d’habitation,
-3. les installations électriques exposées à des substances corrosives,
-4. les installations électriques des stations-service et des ateliers de
-réparation de véhicules,
-5.25 les installations électriques des locaux à affectation médicale de la
-catégorie 2,
-6. les installations électriques des ouvrages souterrains, tels que les
-tunnels et les cavernes,
-7. les installations électriques des locaux industriel et commerciaux,
-8. les installations électriques des laboratoires ou des locaux d’essai
-industriels, commerciaux, scolaires etc.,
-9. les installations électriques des bâtiments et des locaux destinés à
-accueillir un grand nombre de personnes, tels que les grands
-
-RO 2004 2145
-RO 2004 2145
-
-21
 
 734.27
 
 Installations électriques
 
-c.
+2.3.4
 
-d.
+les installations électriques des locaux à affectation médicale des groupes
+0 et 1 qui ne sont pas contrôlées selon le ch. 1.3.6;
 
-22
+2.3.5
 
-magasins, les théâtres, les cinémas, les dancings, les hôtels et les
-auberges, les asiles, les garderies, les hôpitaux, les casernes,
-10. les installations électriques des terrains de camping et des ports de
-plaisance.
-Sont soumises au contrôle tous les dix ans:
-1. les installations électriques des locaux humides à usage commercial,
-2. les installations électriques des locaux à affectation médicale de la
-catégorie 1,
-3. les installations électriques des locaux humides à usage commercial qui présentent un danger d’incendie,
-4. les installations électriques des ateliers commerciaux,
-5. les installations électriques des immeubles de bureaux,
-6. les installations électriques des églises,
-7. les installations électriques des arsenaux,
-8. les installations électriques des exploitations agricoles,
-9. les installations électriques des constructions de la protection civile
-qui ne sont pas soumises au contrôle selon le ch. 1, let. c,
-10. les installations électriques des bateaux de sport et de plaisance,
-11. les installations électriques alimentées par des installations autoproductrices selon l’art. 2, al. 1, let. c, non reliées à un réseau de
-distribution à basse tension.
-Toutes les autres installations électriques sont soumises au contrôle tous
-les 20 ans.
+les installations électriques des ouvrages souterrains, tels que les tunnels et
+les cavernes;
 
-3.
+2.3.6
 
+les installations électriques des locaux industriels et commerciaux;
+
+2.3.7
+
+les installations électriques des laboratoires ou des locaux d’essai industriels,
+commerciaux, scolaires etc.;
+
+2.3.8
+
+les installations électriques des locaux destinés à accueillir un grand nombre
+de personnes, tels que les grands magasins ou les centres de bricolage d’une
+surface de vente supérieure à 1200 m2, les théâtres, les cinémas, les halles
+d’exposition, les dancings, les hôtels et les auberges, les pensions, les centres
+de vacances, les maisons pour personnes âgées et les établissements médicosociaux, les garderies, les hôpitaux, les casernes, les établissements scolaires, les hautes écoles ainsi que les établissements analogues;
+
+2.3.9
+
+les installations électriques des petites entreprises de restauration telles que
+bistros, cafés, take-away et établissements analogues avec une surface de
+vente inférieure à 1200 m2 et pouvant accueillir 300 personnes au maximum;
+
+2.3.10 les installations électriques des terrains de camping et des ports de plaisance;
+2.3.11 les installations électriques ou les éléments d’installations avec mise au
+neutre selon le schéma III, pour autant qu’elles ne soient pas adaptées à
+l’état le plus récent de la technique.
+2.4
+
+Sont soumises au contrôle tous les dix ans les installations électriques:
+
+2.4.1
+
+des locaux humides à usage commercial;
+
+2.4.2
+
+des locaux à usage commercial qui présentent un danger d’incendie;
+
+2.4.3
+
+des ateliers commerciaux;
+
+2.4.4
+
+des locaux de vente qui ne sont soumis ni au contrôle visé au ch. 2.3.8 ni à
+celui visé au ch. 2.3.9;
+
+2.4.5
+
+des immeubles de bureaux;
+
+2.4.6
+
+des églises;
+
+2.4.7
+
+des arsenaux;
+
+2.4.8
+
+des exploitations agricoles;
+
+2.4.9
+
+des constructions de la protection civile qui ne sont pas soumises au contrôle
+visé au ch. 1.4.1;
+
+2.4.10 des bateaux de plaisance;
+2.4.11 alimentées par des installations de production d’énergie selon l’art. 2, al. 1,
+let. c, non reliées à un réseau de distribution à basse tension;
+2.4.12 des routes nationales de 1re et de 2e classe qui ne sont pas soumises au contrôle selon le ch. 1.3.1;
+
+26
+
+O sur les installations à basse tension
+
+734.27
+
+2.4.13 des installations de téléphonie mobile situées sur des bâtiments, alimentées
+par le système d’approvisionnement général.
+2.5
+
+Toutes les autres installations électriques sont soumises au contrôle tous les
+20 ans.
+
+3
+
+Installations électriques soumises au contrôle tous
+les 10 ou 20 ans
 Les installations électriques soumises au contrôle tous les 10 ou 20 ans doivent en outre être contrôlées après tout changement de propriétaire, si le dernier contrôle effectué date de cinq ans.
 
-4.
+4
 
-Les installations autoproductrices reliées ou non à un réseau de distribution à
-basse tension sont soumises à la même périodicité de contrôle que les installations électriques de l’objet auxquelles l’installation est raccordée.
+Installations de production d’énergie
+Les installations de production d’énergie reliées ou non à un réseau de
+distribution à basse tension sont soumises à la même périodicité de contrôle
+que les installations électriques de l’objet auxquelles l’installation est raccordée.
+
+27
+
+734.27
+
+28
+
+Installations électriques
