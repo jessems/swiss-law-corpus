@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "221.200"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2015-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.200/versions/2126/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.200/versions/2500/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1510"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Zivilprozessordnung
 
 (EG ZPO)
 
-Vom 23.03.2010 (Stand 01.07.2015)
+Vom 23.03.2010 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -147,7 +147,7 @@ beschliesst:
 
 ###### § 15a \* Verwaltungsgericht; Kollegialgericht
 
-<sup>1</sup> Das Verwaltungsgericht entscheidet als einzige kantonale Instanz über Beschwerden gemäss § 67q Abs. 1 EG ZGB.
+<sup>1</sup> Das Verwaltungsgericht entscheidet als einzige kantonale Instanz über Beschwerden gemäss § 59 Abs. 1 EG ZGB. \*
 
 ###### § 15b \* Einzelrichterin oder Einzelrichter
 
@@ -323,6 +323,7 @@ Inkrafttreten: 1. Januar 2011[^16]
 | 02.06.2015 | 01.07.2015 | § 13 Abs. 1, lit. a) | geändert | 2015/3-20 |
 | 02.06.2015 | 01.07.2015 | § 13 Abs. 1, lit. b) | geändert | 2015/3-20 |
 | 02.06.2015 | 01.07.2015 | § 16 Abs. 2, lit. k) | geändert | 2015/3-19 |
+| 27.06.2017 | 01.01.2018 | § 15a Abs. 1 | geändert | 2017/9-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -347,6 +348,7 @@ Inkrafttreten: 1. Januar 2011[^16]
 | § 13 Abs. 1, lit. a) | 02.06.2015 | 01.07.2015 | geändert | 2015/3-20 |
 | § 13 Abs. 1, lit. b) | 02.06.2015 | 01.07.2015 | geändert | 2015/3-20 |
 | § 15a | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| § 15a Abs. 1 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-09 |
 | § 15b | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
 | § 16 Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 16 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
