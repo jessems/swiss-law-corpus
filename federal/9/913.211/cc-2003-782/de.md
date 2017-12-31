@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/782"
 title: "Verordnung des BLW vom 26. November 2003 über Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft (IBLV)"
 short: "IBLV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20160101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,14 @@ Verordnung des BLW
 über Investitionshilfen und soziale Begleitmassnahmen
 in der Landwirtschaft
 (IBLV)
-vom 26. November 2003 (Stand am 1. Januar 2016)
+vom 26. November 2003 (Stand am 1. Januar 2018)
 
 Das Bundesamt für Landwirtschaft (BLW),
-gestützt auf die Artikel 3 Absatz 2, 3a Absatz 2, 10 Absatz 1, 16a Absatz 3, 19
-Absatz 4, 19e Absatz 3, 39 Absatz 1 Buchstabe e, 43 Absatz 5, 46 Absatz 5, 51
-Absatz 2 und 60 Absatz 2 der Strukturverbesserungsverordnung vom
-7. Dezember 19981 (SVV)
-und die Artikel 2 Absatz 2, 3 Absatz 2, 15 Absatz 2, 24 Absatz 1 der Verordnung
+gestützt auf die Artikel 3 Absatz 3, 3a Absatz 2, 10 Absatz 1, 16a Absatz 3,
+18 Absatz 3, 19 Absätze 4 und 8, 19e Absatz 3, 39 Absatz 1 Buchstabe e,
+43 Absatz 5, 46 Absatz 5, 51 Absätze 2 und 6 sowie 60 Absatz 2
+der Strukturverbesserungsverordnung vom 7. Dezember 19981 (SVV)
+und die Artikel 2 Absatz 2, 3 Absatz 2, 15 Absatz 2 und 24 Absatz 1 der Verordnung
 vom 26. November 20032 über die sozialen Begleitmassnahmen in der
 Landwirtschaft (SBMV),3
 verordnet:
@@ -65,8 +65,8 @@ SR 913.1
 2
 SR 914.11
 3
-Fassung gemäss Ziff. I der V des BLW vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3919).
+Fassung gemäss Ziff. I der V des BLW vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6411).
 
 1
 
@@ -97,21 +97,16 @@ Zonen.
 2 Landwirtschaftliche Nutzflächen von traditionellen Stufenbetrieben, die mehr als
 
 15 km vom Betriebszentrum entfernt liegen, können nur in Gebieten mit herkömmlich-traditioneller Stufenwirtschaft berücksichtigt werden.5
-Art. 5
+Art. 56
 
-Abstufung der Investitionshilfen
+Abstufung der Investitionshilfen und der Beiträge für bauliche
+Massnahmen und Einrichtungen zur Verwirklichung ökologischer
+Ziele
 
 Die Abstufung der pauschalen Investitionshilfen für die Starthilfe, für Wohnhäuser,
-für Ökonomiegebäude für Raufutter verzehrende Tiere, für Alpgebäude und für
-Ökonomiegebäude für Schweine und Geflügel ist in Anhang 4 festgelegt.
-Art. 66
-
-Maximale Investitionshilfe für Ökonomiegebäude
-
-1 Der maximale Beitrag für Ökonomiegebäude pro Betrieb ist in Anhang 4 Ziffer III
-
-festgelegt.
-2 Für Investitionskredite gilt der Höchstbetrag nach Artikel 47 Absatz 1 SVV.
+für Ökonomiegebäude für raufutterverzehrende Tiere, für Alpgebäude und für
+Ökonomiegebäude für Schweine und Geflügel sowie der Beiträge für die baulichen
+Massnahmen zur Verwirklichung ökologischer Ziele ist in Anhang 4 festgelegt.
 
 4
 5
@@ -123,14 +118,22 @@ Fassung gemäss Ziff. I der V des BLW vom 14. Nov. 2007, in Kraft seit 1. Jan. 2
 (AS 2007 6201).
 Eingefügt durch Ziff. I der V des BLW vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3919).
-Fassung gemäss Ziff. I der V des BLW vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6201).
+Fassung gemäss Ziff. I der V des BLW vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6411).
 
 Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft.
 V des BLW
 
+Art. 67
+
 913.211
 
+Maximale Investitionshilfe für Ökonomiegebäude
+
+1 Der maximale Beitrag für Ökonomiegebäude pro Betrieb ist in Anhang 4 Ziffer III
+
+festgelegt.
+2 Für Investitionskredite gilt der Höchstbetrag nach Artikel 47 Absatz 1 SVV.
 3 Für gemeinschaftliche Bauten (Betriebs- und Betriebszweiggemeinschaften und
 
 ähnliche Gemeinschaften) gilt je beteiligter Betrieb die Summe der Höchstbeträge
@@ -152,8 +155,8 @@ b.
 die Gemeinschaft mindestens über einen Arbeitsbedarf an SAK nach Artikel
 3 SVV verfügt;
 
-c.7 jeder Teilhaber und jede Teilhaberin einen Betrieb bewirtschaftet, der die
-Voraussetzungen nach den Artikeln 3 und 4 sowie 12–34 der Direktzahlungsverordnung vom 23. Oktober 20138 erfüllt;
+c.8 jeder Teilhaber und jede Teilhaberin einen Betrieb bewirtschaftet, der die
+Voraussetzungen nach den Artikeln 3 und 4 sowie 12–34 der Direktzahlungsverordnung vom 23. Oktober 20139 erfüllt;
 d.
 
 ein Zusammenarbeitsvertrag abgeschlossen wird, dessen Mindestdauer bei
@@ -166,11 +169,17 @@ e.
 bei einem allfälligen Austritt aus der Gemeinschaft vor Ablauf der Frist nach
 Buchstabe d das im anrechenbaren Raumprogramm nach Artikel 10 SVV
 berücksichtigte Land und die Produktionsrechte den verbleibenden Partnern
-oder Partnerinnen überlassen wird.9
+oder Partnerinnen überlassen wird.10
 
 2 Die Überlassung von Land und Produktionsrechten nach Absatz 1 Buchstabe e
 
 entfällt, wenn:
+
+7
+8
+9
+10
+
 a.
 
 die verbleibende Fläche grösser ist als die im anrechenbaren Raumprogramm berücksichtigte Fläche;
@@ -184,21 +193,11 @@ c.
 
 die Investitionshilfen anteilsmässig zurückbezahlt werden.
 
-3 Wurden gestützt auf Artikel 6 Absatz 2 erhöhte Investitionshilfen ausgerichtet und
-
-wurde die einzelbetriebliche Unterstützung nach Artikel 6 Absatz 1 überschritten, so
-müssen bei einem vorzeitigen Austritt eines Partners oder einer Partnerin die Investitionshilfen anteilsmässig zurückbezahlt werden.10
-
-7
-8
-9
-10
-
+Fassung gemäss Ziff. I der V des BLW vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6201).
 Fassung gemäss Ziff. I der V des BLW vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4531).
 SR 910.13
-Fassung gemäss Ziff. I der V des BLW vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6201).
 Fassung gemäss Ziff. I der V des BLW vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6201).
 
@@ -208,7 +207,12 @@ Fassung gemäss Ziff. I der V des BLW vom 14. Nov. 2007, in Kraft seit 1. Jan. 2
 
 Landwirtschaftliche Strukturverbesserungen
 
-3a. Abschnitt:11
+3 Wurden gestützt auf Artikel 6 Absatz 2 erhöhte Investitionshilfen ausgerichtet und
+
+wurde die einzelbetriebliche Unterstützung nach Artikel 6 Absatz 1 überschritten, so
+müssen bei einem vorzeitigen Austritt eines Partners oder einer Partnerin die Investitionshilfen anteilsmässig zurückbezahlt werden.11
+
+3a. Abschnitt:12
 Gemeinschaftliche Initiativen von Produzenten und Produzentinnen
 Art. 7a
 
@@ -256,14 +260,13 @@ nachzuweisen.
 
 einzureichen. Es muss einen Bericht über die Zielerreichung enthalten.
 
-4. Abschnitt: Rückerstattung bei gewinnbringender Veräusserung
-Art. 8
-Sofern keine höheren Gestehungskosten ausgewiesen werden, sind die Anrechnungswerte für die Gewinnberechnung nach Anhang 5 massgebend.
-
 11
+12
 
 4
 
+Fassung gemäss Ziff. I der V des BLW vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6201).
 Eingefügt durch Ziff. I der V des BLW vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3919).
 
@@ -271,6 +274,10 @@ Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft.
 V des BLW
 
 913.211
+
+4. Abschnitt: Rückerstattung bei gewinnbringender Veräusserung
+Art. 8
+Sofern keine höheren Gestehungskosten ausgewiesen werden, sind die Anrechnungswerte für die Gewinnberechnung nach Anhang 5 massgebend.
 
 5. Abschnitt:
 Voraussetzungen für erhöhte Ansätze bei Investitionskrediten
@@ -323,31 +330,31 @@ tens sechs Monate danach, so werden während der Umschulungszeit die ungekürzte
 
 spätestens zwei Jahre danach, so werden während der Umschulungszeit 15 Prozent
 der ungekürzten Lebenskostenbeiträge ausgerichtet.
-3 Erfolgt die vollständige Betriebsaufgabe zwischen sechs Monaten nach Beginn der
-
-Umschulung und dem Umschulungsende, so werden bis zum Zeitpunkt der Betriebsaufgabe 15 Prozent der Lebenskostenbeiträge ausgerichtet. Ab dem Monat,
-welcher der Betriebsaufgabe folgt, werden die ungekürzten Lebenskostenbeiträge
-ausgerichtet.
-
 5
 
 913.211
 
 Landwirtschaftliche Strukturverbesserungen
 
+3 Erfolgt die vollständige Betriebsaufgabe zwischen sechs Monaten nach Beginn der
+
+Umschulung und dem Umschulungsende, so werden bis zum Zeitpunkt der Betriebsaufgabe 15 Prozent der Lebenskostenbeiträge ausgerichtet. Ab dem Monat,
+welcher der Betriebsaufgabe folgt, werden die ungekürzten Lebenskostenbeiträge
+ausgerichtet.
+
 7. Abschnitt: Schlussbestimmungen
 Art. 12
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des BLW vom 7. Dezember 199812 über die Abstufung der pauschalen Ansätze für Investitionshilfen wird aufgehoben.
+Die Verordnung des BLW vom 7. Dezember 199813 über die Abstufung der pauschalen Ansätze für Investitionshilfen wird aufgehoben.
 Art. 13
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-12
+13
 
 6
 
@@ -358,12 +365,12 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft.
 V des BLW
 
-Anhang 113
+Anhang 114
 (Art. 1)
 
 Berechnung der Standardarbeitskräfte (SAK)
 1. Für die Berechnung des Umfangs an Standardarbeitskräften je Betrieb gelten die
-Faktoren nach Artikel 3 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199814.
+Faktoren nach Artikel 3 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199815.
 2. Ergänzend zu Ziffer 1 gelten folgende Faktoren:
 a.
 
@@ -457,8 +464,8 @@ anrechenbar.
 entsprechend die Etagenflächen summiert.
 5. Auf Sömmerungsbetrieben können eigene und fremde Tiere nach Ziffer 2 Buchstaben a und b nur dann angerechnet werden, wenn der zum Betrieb gehörende
 Sömmerungsbetrieb auf eigene Rechnung und Gefahr bewirtschaftet wird.
-13
 14
+15
 
 Fassung gemäss Ziff. II Abs. 1 der V des BLW vom 28. Okt. 2015, in Kraft seit
 1. Jan. 2016 (AS 2015 4531).
@@ -671,9 +678,9 @@ Punkte
 
 Total Punkte (maximale Punktzahl = 39)
 Minimal notwendige Punktzahl für die Unterstützung eines Betriebes nach
-Artikel 80 Absatz 2 und 89 Absatz 2 LwG15
+Artikel 80 Absatz 2 und 89 Absatz 2 LwG16
 
-15
+16
 
 26
 
@@ -685,7 +692,7 @@ SR 910.1
 
 Landwirtschaftliche Strukturverbesserungen
 
-Anhang 316
+Anhang 317
 (Art. 3)
 
 Beitragsberechtigte Kosten für die
@@ -735,7 +742,7 @@ Grosse technische Schwierigkeiten liegen vor, wenn mindestens drei der folgenden
 Kriterien erfüllt sind:
 –
 
-16
+17
 
 10
 
@@ -766,10 +773,12 @@ V des BLW
 
 913.211
 
-Anhang 417
+Anhang 418
 (Art. 5 und 6 Abs. 1)
 
-Abstufung der pauschalen Ansätze für Investitionshilfen
+Abstufung der pauschalen Ansätze für Investitionshilfen und für
+bauliche Massnahmen und Einrichtungen zur Verwirklichung
+ökologischer Ziele
 I. Investitionskredite für die Starthilfe
 Standardarbeitskräfte (SAK)
 
@@ -814,20 +823,20 @@ Pauschalen in Franken
 270 000
 
 Die SAK werden nach Artikel 3 der Landwirtschaftlichen Begriffsverordnung vom
-7. Dezember 199818 sowie nach Anhang 1 berechnet.
+7. Dezember 199819 sowie nach Anhang 1 berechnet.
 Eine Starthilfe unter 1,0 SAK wird nur in Gebieten nach Artikel 3a Absatz 1 SVV
 gewährt.
 Bei einer Übernahme eines Betriebes innerhalb einer anerkannten Betriebs- oder
 Betriebszweiggemeinschaft berechnet sich die Starthilfe im Verhältnis der Beteiligung des Betriebes an der Gemeinschaft.
 
-17
-
 18
 
+19
+
 Fassung gemäss Ziff. II der V des BLW vom 14. Nov. 2007 (AS 2007 6201). Bereinigt
-gemäss Ziff. I Abs. 2 der V des BLW vom 25. Mai 2011 (AS 2011 2391) und II Abs. 2
-der V des BLW vom 23. Okt. 2013 (AS 2013 3919) und vom 28. Okt. 2015, in Kraft seit
-1. Jan. 2016 (AS 2015 4531).
+gemäss Ziff. I Abs. 2 der V des BLW vom 25. Mai 2011 (AS 2011 2391), Ziff. II Abs. 2
+der V des BLW vom 23. Okt. 2013 (AS 2013 3919), vom 28. Okt. 2015 (AS 2015 4531)
+und Ziff. II der V des BLW vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6411).
 SR 910.91
 
 11
@@ -869,9 +878,8 @@ Bergzone I
 
 Bergzonen II–IV
 
-Maximaler Beitrag je Betrieb für den Neubau von Ökonomiegebäuden und den Bau
-einzelner Elemente:
-Ökonomiegebäude ohne BTS – Stall
+Maximaler Beitrag je Betrieb für den Neu- und Umbau von Ökonomiegebäuden:
+Maximale Grundpauschale ohne BTS – Stall
 
 Betrieb
 
@@ -879,7 +887,8 @@ Betrieb
 
 172 500
 
-Ökonomiegebäude mit BTS – Stall
+Maximale Grundpauschale
+mit BTS – Stall
 
 Betrieb
 
@@ -887,39 +896,15 @@ Betrieb
 
 192 500
 
-Neubau Ökonomiegebäude oder gleichwertiger Umbau
-Neubau
-
-Sockelbetrag
-
 7 500
 
 10 000
 
-Neubau ohne BTS – Stall
-
-GVE
-
-1 850
-
-3 250
-
-Neubau mit BTS – Stall
-
-GVE
-
-2 100
-
-3 650
+Neu- und Umbau je Element:
+Stall
 
 Sockelbetrag
 
-5 000
-
-7 000
-
-Bau einzelner Elemente
-Stall
 Stall ohne BTS
 
 GVE
@@ -980,81 +965,121 @@ Bergzone I
 
 Bergzonen II–IV
 
-Neubau Ökonomiegebäude oder gleichwertiger Umbau
-Neubau
-Neubau BTS
+Maximaler Investitionskredit je Betrieb und GVE für den Neu- und Umbau
+von Ökonomiegebäuden:
+Gebäude mit Stall ohne BTS
 
-GVE
 GVE
 
 8 000
+
+5 000
+
+5 000
+
+Gebäude mit Stall
+mit BTS
+
+GVE
+
 9 000
 
-5 000
 5 660
 
-5 000
 5 660
 
+Neu- und Umbau von Ökonomiegebäuden je Element:
+Stall ohne BTS
+
 GVE
+
+5 000
+
+3 300
+
+3 300
+
+Stall mit BTS
+
 GVE
+
+6 000
+
+3 960
+
+3 960
+
+Heu- und Siloraum
+
 m3
+
+90
+
+50
+
+50
+
+Hofdüngeranlage
+
 m3
+
+110
+
+75
+
+75
+
+Remise
+
 m2
 
-5 000
-6 000
-90
-110
 190
 
-3 300
-3 960
-50
-75
 115
 
-3 300
-3 960
-50
-75
 115
-
-Bau einzelner Elemente
-Stall
-Stall BTS
-Heu- und Siloraum
-Hofdüngeranlage
-Remise
 
 3. Gemeinsame Bestimmungen für Beiträge und Investitionskredite
 a.
 
-Beim Bau einzelner Elemente und bei Umbauten darf die Summe der Teilbeträge nicht höher sein als die Pauschale für den Neubau eines Ökonomiegebäudes.
+Beim Bau einzelner Elemente und bei Umbauten darf die Summe der Teilbeträge nicht höher sein als der maximale Betrag für Ökonomiegebäude je
+Betrieb.
 
 b.
 
-Der Sockelbetrag wird nur beim Neubau von Ökonomiegebäuden oder beim
-Bau des Elementes Stall ausgerichtet.
+Der Sockelbetrag wird nur beim Bau des Elementes Stall ausgerichtet. Bei
+Umbauten wird der Sockelbetrag anteilsmässig reduziert.
 
 c.
 
-Für nicht gemolkene Tiere oder Tiere ausserhalb der Rindergattung wird die
-Unterstützung nach dem Bau einzelner Elemente berechnet.
+Remisen werden auch bei Betrieben ohne raufutterverzehrende Tiere unterstützt.
 
 d.
 
-Remisen werden auch bei Betrieben ohne Raufutter verzehrende Tiere unterstützt.
+Bei einer erneuten Unterstützung gleicher Bauten oder Bauteile wird eine
+Kürzung aufgrund der weiter verwendbaren Bausubstanz vorgenommen
+(Art. 19 Abs. 5 und Art. 46 Abs. 6 SVV). Im Minimum wird die Restanz des
+Investitionskredites für diese Massnahmen und der Bundesbeitrag pro rata
+temporis nach Artikel 37 Absatz 6 Buchstabe b SVV von der maximal möglichen Investitionshilfe abgezogen.
 
 e.
 
-Bei einer erneuten Unterstützung gleicher Bauten oder Bauteile ist eine Kürzung aufgrund der weiter verwendbaren Bausubstanz vorzunehmen (Art. 19
-Abs. 5 und Art. 46 Abs. 6 SVV). Im Minimum ist die Restanz des Investitionskredites für diese Massnahmen und der Bundesbeitrag pro rata temporis
-nach Artikel 37 Absatz 6 Buchstabe b SVV von der maximal möglichen Investitionshilfe abzuziehen.
+Ställe für Kaninchen werden mit den gleichen Ansätzen wie Ökonomiegebäude für raufutterverzehrende Tiere unterstützt.
 
-f.
+IV. Investitionshilfen für Alpgebäude
+Element, Gebäudeteil, Einheit
 
-Ställe für Kaninchen werden mit den gleichen Ansätzen wie Ökonomiegebäude für Raufutter verzehrende Tiere unterstützt.
+Höchstbetrag je GVE (Summe der Elemente)
+
+Bundesbeitrag
+in Franken
+
+2 600
+
+Investitionskredit
+in Franken
+
+6 000
 
 13
 
@@ -1062,7 +1087,6 @@ Ställe für Kaninchen werden mit den gleichen Ansätzen wie Ökonomiegebäude f
 
 Landwirtschaftliche Strukturverbesserungen
 
-IV. Investitionshilfen für Alpgebäude
 Element, Gebäudeteil, Einheit
 
 Bundesbeitrag
@@ -1071,66 +1095,63 @@ in Franken
 Investitionskredit
 in Franken
 
-Höchstbetrag je GVE
-(Summe der Elemente)
+Alphütte (Wohnteil); Jungvieh und bis 59 GVE (gemolkene Tiere)
 
-2 600
+25 300
 
-5 000
+66 000
 
-Alphütte (Wohnteil); Jungvieh und bis 59 Kühe
+Alphütte (Wohnteil); ab 60 GVE (gemolkene Tiere)
 
-21 100
+38 000
 
-55 000
-
-Alphütte (Wohnteil); ab 60 Kühe
-
-31 650
-
-80 000
+96 000
 
 Räume und Einrichtungen für die Käsefabrikation
-und -lagerung pro Milchkuh
+und -lagerung pro GVE (gemolkene Tiere)
 
-640
+770
 
-1 750
+2 100
 
 Stall, inklusive Hofdüngeranlage pro GVE
 
-640
+770
 
-2 000
+2 400
 
 Schweinestall, inklusive Hofdüngeranlage
 pro Mastschweineplatz (MSP)
 
-190
+230
 
-450
+540
 
 1. Melkplatz und mobiler Melkstand anstelle Stallbau pro Milchkuh
 
-240
+290
 
-800
+960
 
 Ab 2. Melkplatz anstelle Stallbau pro Milchkuh
 
-70
+90
 
-200
+240
 
 Gemeinsame Bestimmungen für Beiträge und Investitionskredite
 a.
 
-Für die Unterstützung von Räumen und Einrichtungen für die Käsefabrikation und -lagerung müssen pro Milchkuh mindestens 900 kg Milchlieferrecht
-langfristig gesichert sein.
+Für die Unterstützung von Räumen und Einrichtungen für die Käsefabrikation und -lagerung müssen pro GVE (gemolkene Tiere) mindestens 900 kg
+Milch verarbeitet werden.
 
 b.
 
-Pro Milchkuh wird höchstens ein Mastschweineplatz unterstützt.
+Pro GVE (gemolkene Tiere) wird höchstens ein Mastschweineplatz unterstützt.
+
+c.
+
+Eine GVE Milchziegen oder Milchschafe ist den Milchkühen gleichgestellt.
 
 V. Investitionskredite für Ökonomiegebäude
 für Schweine und Geflügel
@@ -1188,7 +1209,46 @@ GVE
 Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft.
 V des BLW
 
-Anhang 519
+VI. Beiträge für bauliche Massnahmen und Einrichtungen
+zur Verwirklichung ökologischer Ziele
+1. Minderung der Ammoniakemissionen
+Massnahme
+
+Bundesbeitrag in Franken
+
+Laufgänge mit Quergefälle und Harnsammelrinne pro GVE
+
+120
+
+Erhöhte Fressstände pro GVE
+
+70
+
+Die technischen Anforderungen an die bauliche Ausführung und an den Betrieb der
+Anlagen sind gemäss der gültigen Empfehlung der Forschungsanstalt Agroscope
+umzusetzen.
+
+2. Verhinderung punktueller Einträge von Pflanzenschutzmitteln
+Massnahme
+
+Bundesbeitrag in Prozent
+
+Füll- und Waschplatz von Spritz- und Sprühgeräten
+
+25
+
+Die Erfüllung der technischen Anforderungen muss durch die kantonale Fachstelle
+für Pflanzenschutz oder Gewässerschutz geprüft werden.
+Die beitragsberechtigten Kosten werden gestützt auf das wirtschaftlich günstigste
+Angebot festgelegt.
+
+15
+
+913.211
+
+Landwirtschaftliche Strukturverbesserungen
+
+Anhang 520
 (Art. 8)
 
 Rückerstattung bei der gewinnbringenden Veräusserung
@@ -1229,16 +1289,17 @@ Artikel 7 SVV)
 
 Für ganze landwirtschaftliche Gewerbe gilt der zweieinhalbfache Ertragswert.
 
-19
+20
+
+16
 
 Fassung gemäss Ziff. II Abs. 1 der V des BLW vom 23. Okt. 2013, in Kraft seit
 1. Jan. 2014 (AS 2013 3919).
 
-15
+Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft.
+V des BLW
 
 913.211
-
-Landwirtschaftliche Strukturverbesserungen
 
 Anhang 6
 (Art. 10)
@@ -1281,8 +1342,14 @@ mittlere Bestossung der beteiligten Betriebe.
 
 Anschluss
 
-16
-
 Wasser- und Elektrizitätsversorgungen im Berggebiet:
 Anzahl Anschlüsse, welche der Dimensionierung
 zu Grunde liegt.
+
+17
+
+913.211
+
+18
+
+Landwirtschaftliche Strukturverbesserungen
