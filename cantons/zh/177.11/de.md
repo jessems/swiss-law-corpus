@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://zh.odat.ch/cc/177.11-097.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/177.11-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -325,7 +325,7 @@ Den in §§ 34, 35, 38 und 39 dieser Verordnung genannten Behördenmitgliedern s
 
 <sup>3</sup> Der Regierungsrat und die obersten kantonalen Gerichte regeln für ihren Zuständigkeitsbereich die Taggelder und Vergütungen weiterer nebenamtlich beschäftigter Behördenmitglieder sowie die Vergütung für andere nebenamtlich ausgeübte Funktionen.
 
-## D. Teuerungszulagen, Reallohnerhöhung[^8], Familienzulagen[^15]
+## D. Teuerungszulagen, Reallohnerhöhung[^8] , Familienzulagen[^15]
 
 ### 1. Teuerungszulagen
 
@@ -439,41 +439,41 @@ Die Direktionen erlassen für die Personalausschüsse in ihrem Bereich soweit er
 
 Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss dem bisherigen § 47 der Vollzugsverordnung zum Personalgesetz, die im Zeitpunkt des Inkrafttretens dieser Verordnungsänderung bereits entstanden, bleiben bestehen.
 
-# Anhang[^4]
+# Anhang[^20]
 
-# Mindest- und Höchstbeträge der Lohnklassen
+## Mindest- und Höchstbeträge der Lohnklassen
 
 | Lohnklasse | Minimum (LS 1) | Maximum (LS 29) |
 |---|---|---|
-| 1 | 45 826 | 66 169 |
-| 2 | 46 425 | 67 048 |
-| 3 | 47 184 | 68 159 |
-| 4 | 48 123 | 69 527 |
-| 5 | 49 259 | 71 186 |
-| 6 | 50 611 | 73 161 |
-| 7 | 52 196 | 75 479 |
-| 8 | 54 043 | 78 166 |
-| 9 | 56 160 | 81 261 |
-| 10 | 58 571 | 84 785 |
-| 11 | 61 307 | 88 777 |
-| 12 | 64 383 | 93 271 |
-| 13 | 67 823 | 97 497 |
-| 14 | 71 651 | 103 086 |
-| 15 | 75 893 | 109 276 |
-| 16 | 80 568 | 115 310 |
-| 17 | 85 705 | 122 809 |
-| 18 | 91 327 | 131 022 |
-| 19 | 96 672 | 139 980 |
-| 20 | 103 350 | 149 730 |
-| 21 | 110 590 | 160 302 |
-| 22 | 117 633 | 171 743 |
-| 23 | 126 091 | 184 094 |
-| 24 | 135 201 | 197 390 |
-| 25 | 144 987 | 211 679 |
-| 26 | 155 483 | 227 001 |
-| 27 | 166 713 | 243 402 |
-| 28 | 178 718 | 255 564 \* |
-| 29 | 191 516 | 268 122 \*\* |
+| 1 | 46 055 | 66 500 |
+| 2 | 46 657 | 67 383 |
+| 3 | 47 420 | 68 500 |
+| 4 | 48 364 | 69 875 |
+| 5 | 49 505 | 71 542 |
+| 6 | 50 864 | 73 527 |
+| 7 | 52 457 | 75 856 |
+| 8 | 54 313 | 78 557 |
+| 9 | 56 441 | 81 667 |
+| 10 | 58 864 | 85 209 |
+| 11 | 61 614 | 89 221 |
+| 12 | 64 705 | 93 737 |
+| 13 | 68 162 | 97 984 |
+| 14 | 72 009 | 103 601 |
+| 15 | 76 272 | 109 822 |
+| 16 | 80 971 | 115 887 |
+| 17 | 86 134 | 123 423 |
+| 18 | 91 784 | 131 677 |
+| 19 | 97 155 | 140 680 |
+| 20 | 103 867 | 150 479 |
+| 21 | 111 143 | 161 104 |
+| 22 | 118 221 | 172 602 |
+| 23 | 126 721 | 185 014 |
+| 24 | 135 877 | 198 377 |
+| 25 | 145 712 | 212 737 |
+| 26 | 156 260 | 228 136 |
+| 27 | 167 547 | 244 619 |
+| 28 | 179 612 | 256 842 \* |
+| 29 | 192 474 | 269 463 \*\* |
 
 \* In Lohnklasse 28 entspricht das Maximum der LS 27.
 
@@ -498,6 +498,7 @@ Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss 
 [^17]: LS 836.1, LS 836.11.
 [^18]: SR 822.14.
 [^19]: Genehmigt am 22. März 1999.
-[^20]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
-[^21]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
-[^22]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^20]: Fassung gemäss RRB vom 1. November 2017 (OS 73, 16; ABl 2017-11-10). In Kraft seit 1. Januar 2018.
+[^21]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
+[^22]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
+[^23]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
