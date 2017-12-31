@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50857/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/50858/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart l'organisaziun da la regenza e da
 l'administraziun (OORA)
-dals 24-10-2006 (versiun dals 01-01-2016)
+dals 24-10-2006 (versiun dals 01-01-2018)
 
 sa basond sin l'art. 49 da la constituziun chantunala 1) e sin l'art. 24 da la lescha davart
 l'organisaziun da la regenza e da l'administraziun 2)
@@ -231,21 +231,26 @@ Tabella da las modificaziuns - tenor conclus
 Conclus
 24-10-2006
 30-06-2015
+26-09-2017
 
 Entrada en vigur
 01-01-2007
 01-01-2016
+01-01-2018
 
 Element
 relasch
+Agiunta 1
 Agiunta 1
 
 Modificaziun
 emprima versiun
 midada dal cuntegn
+midada dal cuntegn
 
 Publicaziun en la CUL
 2015-021
+2017-035
 
 5
 
@@ -255,29 +260,34 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Agiunta 1
+Agiunta 1
 
 6
 
 Conclus
 24-10-2006
 30-06-2015
+26-09-2017
 
 Entrada en vigur
 01-01-2007
 01-01-2016
+01-01-2018
 
 Modificaziun
 emprima versiun
 midada dal cuntegn
+midada dal cuntegn
 
 Publicaziun en la CUL
 2015-021
+2017-035
 
 170.310-A1
 
 Agiunta 1: Champs d'incumbensa e structuraziun dals
 departaments (art. 10 ed 11)
-(versiun dals 01-01-2016)
+(versiun dals 01-01-2018)
 
 1.
 
@@ -464,6 +474,7 @@ museums chantunals
 a) natira e cuntrada
 b) ecologia
 c) aua ed aua persa
+
 4
 
 170.310-A1
@@ -491,7 +502,7 @@ f) taglias
 – giurisdicziun gratuita (posiziun avant la concessiun sco er obligaziun da
 restituziun en proceduras administrativas, civilas e penalas)
 g) informatica
-h) stimaziuns
+h) valitaziuns
 
 1.4.2. Vischnancas
 a) surveglianza da las vischnancas
@@ -626,6 +637,7 @@ g) uffizi da sanadad
 h) procura publica
 i) autoritads per la protecziun d'uffants e da creschids
 Al departament da giustia, segirezza e sanadad èn attribuids:
+
 7
 
 170.310-A1
@@ -654,7 +666,7 @@ DEPARTAMENT DA FINANZAS E VISCHNANCAS
 
 Il departament da finanzas e vischnancas è structurà sco suonda:
 a) secretariat dal departament
-b) uffizi da stimaziun
+b) uffizi per la valitaziun d'immobiglias
 c) administraziun da finanzas
 d) uffizi da persunal
 e) administraziun da taglia

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50857/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/50858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Regierungs- und Verwaltungsorganisationsverordnung
 (RVOV)
-Vom 24. Oktober 2006 (Stand 1. Januar 2016)
+Vom 24. Oktober 2006 (Stand 1. Januar 2018)
 
 Gestützt auf Art. 49 der Kantonsverfassung1) und Art. 24 des Regierungs- und Verwaltungsorganisationsgesetzes2)
 von der Regierung erlassen am 24. Oktober 2006
@@ -204,21 +204,26 @@ BR 170.300
 Beschluss
 24.10.2006
 30.06.2015
+26.09.2017
 
 Inkrafttreten
 01.01.2007
 01.01.2016
+01.01.2018
 
 Element
 Erlass
+Anhang 1
 Anhang 1
 
 Änderung
 Erstfassung
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2015-021
+2017-035
 
 5
 
@@ -228,29 +233,34 @@ AGS Fundstelle
 Element
 Erlass
 Anhang 1
+Anhang 1
 
 6
 
 Beschluss
 24.10.2006
 30.06.2015
+26.09.2017
 
 Inkrafttreten
 01.01.2007
 01.01.2016
+01.01.2018
 
 Änderung
 Erstfassung
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2015-021
+2017-035
 
 170.310-A1
 
 Anhang 1: Aufgabenbereiche und Gliederung der
 Departemente (Art. 10 und 11)
-(Stand 1. Januar 2016)
+(Stand 1. Januar 2018)
 
 1. Aufgabenbereiche der Departemente und der Standeskanzlei
 
@@ -435,6 +445,7 @@ b)
 c)
 d)
 e)
+
 4
 
 Natur und Landschaft
@@ -464,7 +475,7 @@ f) Steuern
 – Gemeindesteuern
 – Unentgeltliche Rechtspflege (Stellungnahme vor Erteilung sowie Verpflichtung zur Rückforderung in verwaltungs-, zivil- und strafrechtlichen Verfahren)
 g) Informatik
-h) Schätzungen
+h) Bewertungen
 
 1.4.2. Gemeinden
 a) Gemeindeaufsicht
@@ -599,6 +610,7 @@ h) Staatsanwaltschaft
 i) Kindes- und Erwachsenenschutzbehörden
 Dem Departement für Justiz, Sicherheit und Gesundheit sind zugewiesen:
 a) Psychiatrische Dienste Graubünden
+
 7
 
 170.310-A1
@@ -627,7 +639,7 @@ DEPARTEMENT FÜR FINANZEN UND GEMEINDEN
 
 Das Departement für Finanzen und Gemeinden gliedert sich wie folgt:
 a) Departementssekretariat
-b) Amt für Schätzungswesen
+b) Amt für Immobilienbewertungen
 c) Finanzverwaltung
 d) Personalamt
 e) Steuerverwaltung
@@ -637,6 +649,7 @@ h) Finanzkontrolle
 Dem Departement für Finanzen und Gemeinden sind zugewiesen:
 a) Pensionskasse Graubünden 1
 b) Graubündner Kantonalbank2
+
 1
 2
 
