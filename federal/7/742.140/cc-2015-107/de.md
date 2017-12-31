@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/107"
 title: "Bundesgesetz vom 21. Juni 2013 über den Fonds zur Finanzierung der Eisenbahninfrastruktur (Bahninfrastrukturfondsgesetz, BIFG)"
 short: "BIFG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/107/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-107-20160101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/107/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-107-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Eisenbahninfrastruktur1
 742.140
 
 (Bahninfrastrukturfondsgesetz, BIFG)
-vom 21. Juni 2013 (Stand am 1. Januar 2016)
+vom 21. Juni 2013 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 87a der Bundesverfassung2,
@@ -147,8 +147,7 @@ Art. 6
 
 Verpflichtungskredite
 
-Die Verpflichtungskredite für Ausbauschritte richten sich nach Artikel 58 des
-Eisenbahngesetzes vom 20. Dezember 19576.
+Die Verpflichtungskredite für Ausbauschritte richten sich nach Artikel 58 des Eisenbahngesetzes vom 20. Dezember 19576.
 Art. 7
 
 Verschuldung, Reserve und Verzinsung
@@ -156,7 +155,7 @@ Verschuldung, Reserve und Verzinsung
 1 Der Bahninfrastrukturfonds darf sich nicht über die Bevorschussung hinaus ver-
 
 schulden.
-2 Er bildet eine angemessene Reserve.
+2 Er bildet ab dem 1. Januar 2020 eine angemessene Reserve.7
 3 Guthaben werden nicht verzinst.
 
 Art. 8
@@ -173,14 +172,14 @@ Art. 9
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung der Bundesversammlung vom 9. Oktober 19987 über das Reglement des Fonds für die Eisenbahngrossprojekte wird aufgehoben.
+Die Verordnung der Bundesversammlung vom 9. Oktober 19988 über das Reglement des Fonds für die Eisenbahngrossprojekte wird aufgehoben.
 Art. 10
 
 Auflösung des Fonds für die Eisenbahngrossprojekte
 
 1 Der Bahninfrastrukturfonds übernimmt mit dem Inkrafttreten des Bundesbeschlus-
 
-ses vom 20. Juni 20138 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur alle Aktiven und Passiven des Fonds für die Eisenbahngrossprojekte.
+ses vom 20. Juni 20139 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur alle Aktiven und Passiven des Fonds für die Eisenbahngrossprojekte.
 2 Gleichzeitig übernimmt er die Darlehen, die zulasten des ordentlichen Bundes-
 
 haushalts für Investitionen in die Eisenbahninfrastruktur gewährt worden sind.
@@ -194,28 +193,42 @@ Bahninfrastrukturfonds bis zur vollständigen Tilgung der Bevorschussung für de
 Verzinsung und Rückzahlung mindestens 50 Prozent der Einlagen nach Artikel 87a
 Absatz 2 Buchstabe a sowie die Einlagen nach Artikel 196 Ziffer 3 Absatz 2 der
 Bundesverfassung verwendet.
+2 Auf der Bevorschussung werden marktkonforme Zinsen erhoben. Die Eidgenössi-
 
+sche Finanzverwaltung legt die Einzelheiten fest.
 6
 7
 8
+9
 
 SR 742.101
+Fassung gemäss Ziff. I 7 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
 [AS 1999 775, 2005 2517, 2009 1169, 2010 5017]
 AS 2015 645
 
 3
 
 742.140
+Art. 1210
 
 Eisenbahnen
 
-2 Auf der Bevorschussung werden marktkonforme Zinsen erhoben. Die Eidgenössi-
+Übergangsbestimmung zur Änderung vom 17. März 2017
 
-sche Finanzverwaltung legt die Einzelheiten fest.
-Datum des Inkrafttretens: 1. Januar 20169
+1 In Abweichung von Artikel 7 Absatz 1 können dem Bahninfrastrukturfonds bis
 
-9
+Ende 2020 Vorschüsse zulasten der Bilanz des Bundes im Gesamtbetrag von höchstens 150 Millionen Franken gewährt werden.
+2 Auf
+
+den gewährten Vorschüssen werden marktkonforme Zinsen erhoben. Die
+Eidgenössische Finanzverwaltung regelt die Einzelheiten.
+
+Datum des Inkrafttretens: 1. Januar 201611
+
+10
+11
 
 4
 
+Eingefügt durch Ziff. I 7 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
 BRB vom 2. Juni 2014 (BBl 2014 4113)
