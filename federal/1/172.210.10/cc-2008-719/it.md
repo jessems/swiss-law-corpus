@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Ordinanza del 29 ottobre 2008 sull'organizzazione della Cancelleria federale (OrgCaF)"
 short: "OrgCaF"
 lang: "it"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20160801-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione della Cancelleria federale
 172.210.10
 
 (OrgCaF)
-del 29 ottobre 2008 (Stato 1° agosto 2016)
+del 29 ottobre 2008 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 47 capoverso 2 della legge del 21 marzo 19971 sull’organizzazione
@@ -33,10 +33,12 @@ Obiettivi e funzioni principali
 1 La Cancelleria federale è lo stato maggiore del Governo e funge da tramite tra il
 
 Governo, l’Amministrazione, l’Assemblea federale e il pubblico.
+
 2 La Cancelleria federale si adopera presso il Consiglio federale e i dipartimenti
 
 affinché la prassi decisionale del Governo sia coerente e improntata a lungo termine
 e affinché il principio della collegialità sia rispettato.
+
 3 La Cancelleria federale esercita le funzioni di cui agli articoli 30 e 32–34 LOGA,
 
 in particolare le seguenti funzioni principali:
@@ -115,6 +117,7 @@ Prestazioni linguistiche
 1 La Cancelleria federale si impegna a favore del plurilinguismo nell’Amministra-
 
 zione federale e si adopera per la parità delle lingue ufficiali.
+
 2 Nelle lingue ufficiali, la Cancelleria federale assicura la qualità dei testi destinati
 
 alla pubblicazione e di altri testi importanti.
@@ -201,10 +204,12 @@ e-mail delle persone che ricoprono le principali funzioni in seno all’Amminist
 2 Nell’ambito della pubblicazione elettronica dell’Annuario federale, la Cancelleria
 
 federale permette l’accesso in linea ai dati di altre persone soltanto se risulta opportuno e necessario tenuto conto della funzione svolta da queste ultime.
+
 3 La Cancelleria federale può pubblicare organigrammi e altri elenchi o delegarne la
 
 pubblicazione ad altre unità amministrative.
 4 ...6
+
 5 La Cancelleria federale permette a persone esterne all’Amministrazione l’accesso
 
 in linea ai dati personali degli impiegati dell’Amministrazione federale che fungono
@@ -233,6 +238,7 @@ Banca dati EXE-BRC
 1 A fini di gestione, controllo e coordinamento degli affari del Consiglio federale, la
 
 Cancelleria federale gestisce la banca dati EXE-BRC.
+
 2 La
 
 banca dati EXE-BRC contiene, per ciascun affare del Consiglio federale,
@@ -250,43 +256,64 @@ dati.
 
 3 Su proposta della Cancelleria federale, la Conferenza dei segretari generali stabili-
 
-sce quante persone di ciascun dipartimento e della Cancelleria federale abbiano
-accesso a EXE-BRC mediante procedura di richiamo.
-4 La
+sce quante persone abbiano accesso a EXE-BRC mediante procedura di richiamo:
+a.
 
-Cancelleria federale accorda, per quanto opportuno e necessario, i diritti
-d’accesso alla banca dati EXE-BRC alle persone dell’Amministrazione federale
-incaricate di coordinare e garantire la qualità degli affari del Consiglio federale.
-Art. 6
+in ciascun dipartimento e nella Cancelleria federale;
 
-Pubblicazione della giurisprudenza delle autorità amministrative
-della Confederazione nonché di studi, valutazioni e rapporti esterni8
+b.
 
-1 In collaborazione con i servizi interessati, la Cancelleria federale pubblica i testi
-concernenti il diritto federale di importanza fondamentale per la giurisprudenza delle
-autorità amministrative e d’interesse generale per il pubblico e che emanano segnatamente dal Consiglio federale, dai dipartimenti o dalla Cancelleria federale oppure
-da un’altra unità dell’Amministrazione federale (Giurisprudenza delle autorità
-amministrative della Confederazione, GAAC). Pubblica regolarmente la GAAC in
-forma elettronica.
-2 La Cancelleria federale offre una piattaforma centralizzata per la pubblicazione di
+nella Delegazione delle finanze e nella Delegazione delle Commissioni della
+gestione delle Camere federali;
 
-studi, valutazioni e rapporti realizzati fuori dell’Amministrazione. Con la pubblicazione sono in particolare fornite indicazioni relative al servizio mandante, al mandatario, alle spese e al bilancio gravato. La pubblicazione avviene in modo decentralizzato e compete ai dipartimenti e agli uffici federali.9
+c.
+
+presso l’Incaricato federale della protezione dei dati e della trasparenza;
+
+d.
+
+nel Controllo federale delle finanze.8
+
+4 La Cancelleria federale accorda i diritti d’accesso alle persone che ne necessitano
+
+per svolgere i loro compiti e secondo l’estensione necessaria.9
+Art. 610
+
+Pubblicazione di studi, valutazioni e rapporti esterni
+
+1 La Cancelleria federale offre in Internet una piattaforma sulla quale è possibile
+
+pubblicare studi, valutazioni e rapporti realizzati al di fuori dell’Amministrazione11.
+
+2 Con la pubblicazione sono fornite indicazioni relative in particolare al servizio
+
+mandante, al mandatario, alle spese e al bilancio gravato.
+
+3 La pubblicazione avviene in modo decentralizzato per il tramite dei dipartimenti e
+
+degli uffici federali.
 
 7
 8
 9
+10
+11
 
 4
 
 Introdotto dal n. I dell’O del 17 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2311).
-Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6177).
-Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6177).
+Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5765).
+Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5765).
+Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5765).
+Consultabile all’indirizzo: www.admin.ch > Documentazione > Studi, rapporti e
+valutazioni dell’Amministrazione federale.
 
 Organizzazione della Cancelleria federale. O
 
-Art. 6a10
+Art. 6a12
 
 172.210.10
 
@@ -304,13 +331,13 @@ Altre competenze in materia di informazione e comunicazione
 1 La Cancelleria federale sostiene i dipartimenti e gli uffici federali che ne fanno
 
 richiesta nell’esercizio dei loro compiti in materia di comunicazione.
+
 2 La Cancelleria federale cura l’uniformità dell’identità visiva dell’Amministrazione
 
 federale.
-3 Essa gestisce il Centro media di Palazzo federale.
-4 In collaborazione con i Servizi del Parlamento, la Cancelleria federale gestisce il
 
-Forum politico Käfigturm.
+3 Essa gestisce il Centro media di Palazzo federale.
+4 ...13
 5 La
 
 Cancelleria federale rappresenta gli interessi dei dipartimenti in seno alla
@@ -330,8 +357,8 @@ diritto pubblico nell’interesse dell’intero Paese;
 b.
 
 apposizione della postilla conformemente all’articolo 2 della Convenzione
-internazionale dell’Aia del 5 ottobre 196111 che sopprime la legalizzazione
-degli atti pubblici esteri e al decreto federale del 27 aprile 197212 che approva detta Convenzione.
+internazionale dell’Aia del 5 ottobre 196114 che sopprime la legalizzazione
+degli atti pubblici esteri e al decreto federale del 27 aprile 197215 che approva detta Convenzione.
 
 Art. 9
 
@@ -340,16 +367,19 @@ Situazioni particolari o straordinarie
 1 La Cancelleria federale assicura la formazione dell’Amministrazione federale in
 
 materia di gestione delle crisi.
+
 1bis In situazioni particolari o straordinarie che concernono più di un dipartimento la
 
 Cancelleria federale consiglia e assiste i dipartimenti sotto il profilo logistico e
-metodologico.13
-10
-11
+metodologico.16
 12
 13
+14
+15
+16
 
 Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6177).
+Abrogato dal n. I dell’O dell’11 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 5765).
 RS 0.172.030.4
 RU 1973 348
 Introdotto dal n. 2 dell’all. all’O del 29 nov. 2013 sull’organizzazione del Consiglio
@@ -364,6 +394,7 @@ Consiglio federale e Amministrazione federale
 2 Alla Cancelleria federale compete l’organizzazione dell’allarme dei membri del
 
 Consiglio federale e del cancelliere della Confederazione in caso di evento grave.
+
 3 La Cancelleria federale provvede, unitamente al Dipartimento federale della difesa,
 
 della protezione della popolazione e dello sport, a mantenere l’efficienza operativa
@@ -384,7 +415,7 @@ Art. 11
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 5 maggio 199914 sull’organizzazione della Cancelleria federale è
+L’ordinanza del 5 maggio 199917 sull’organizzazione della Cancelleria federale è
 abrogata.
 Art. 12
 
@@ -397,7 +428,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1 gennaio 2009.
 
-14
+17
 
 6
 
@@ -410,9 +441,9 @@ Allegato
 (art. 12)
 
 Modifica del diritto vigente
-…15
+…18
 
-15
+18
 
 Le mod. possono essere consultate alla RU 2008 5153.
 

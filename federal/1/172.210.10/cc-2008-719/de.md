@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Organisationsverordnung vom 29. Oktober 2008 für die Bundeskanzlei (OV-BK)"
 short: "OV-BK"
 lang: "de"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20160801-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für die Bundeskanzlei
 172.210.10
 
 (OV-BK)
-vom 29. Oktober 2008 (Stand am 1. August 2016)
+vom 29. Oktober 2008 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 47 Absatz 2 des Regierungs- und
@@ -33,12 +33,13 @@ Ziele und Kernfunktionen
 1 Die Bundeskanzlei ist die Stabsstelle der Regierung und hat die Funktion eines
 
 Scharniers zwischen Regierung, Verwaltung, Bundesversammlung und Öffentlichkeit.
+
 2 Sie wirkt bei Bundesrat und Departementen auf eine kohärente und langfristig
 
 orientierte Entscheidpraxis der Regierung und auf die Wahrung des Kollegialprinzipes hin.
-3 Sie nimmt die Funktionen nach den Artikeln 30 und 32–34 RVOG wahr, nament-
 
-lich die folgenden Kernfunktionen:
+3 Sie nimmt die Funktionen nach den Artikeln 30 und 32–34 RVOG wahr, namentlich die folgenden Kernfunktionen:
+
 a.
 
 Sie unterstützt den Bundesrat und den Bundespräsidenten oder die Bundespräsidentin in ihrer Regierungsfunktion und sorgt für optimale Verfahren zur
@@ -114,6 +115,7 @@ Sprachdienstleistungen
 1 Die Bundeskanzlei setzt sich für die Mehrsprachigkeit in der Bundesverwaltung
 
 ein und achtet auf die Gleichbehandlung der Amtssprachen.
+
 2 Sie sorgt für die Qualität der zur Veröffentlichung bestimmten Texte und weiterer
 
 wichtiger Texte in den Amtssprachen.
@@ -209,6 +211,7 @@ fentlichung andern Verwaltungseinheiten übertragen.
 
 jenigen Angestellten der Bundesverwaltung, die als Ansprechpersonen gegenüber
 Dritten gelten, in dem Umfang, in dem diese Funktion es erfordert.
+
 6 Sie kann auf Anregung der betroffenen Person weitere mit deren Funktion unmit-
 
 telbar zusammenhängende Personendaten online zugänglich machen. Die betroffene
@@ -231,6 +234,7 @@ Geschäftsdatenbank EXE-BRC
 1 Die Bundeskanzlei betreibt für die Verwaltung, die Kontrolle und die Koordination
 
 der Bundesratsgeschäfte die Geschäftsdatenbank EXE-BRC.
+
 2 EXE-BRC enthält zu den einzelnen Bundesratsgeschäften Angaben und Doku-
 
 mente sowie folgende Personendaten:
@@ -245,53 +249,68 @@ die Spezialgesetzgebung es erlaubt, diese Daten zu bearbeiten.
 
 3 Die Generalsekretärenkonferenz entscheidet auf Antrag der Bundeskanzlei dar-
 
-über, wie viele Personen pro Departement und Bundeskanzlei über ein Abrufverfahren Zugriff auf EXE-BRC haben.
-4 Die Bundeskanzlei erteilt den mit der Koordination und der Qualitätssicherung von
+über, wie viele Personen über ein Abrufverfahren Zugriff auf EXE-BRC haben:
+a.
 
-Bundesratsgeschäften betrauten Personen der Bundesverwaltung die Zugriffsberechtigungen auf EXE-BRC, soweit dies zweckmässig und notwendig ist.
-Art. 6
+in jedem Departement und in der Bundeskanzlei;
 
-Veröffentlichung der Verwaltungspraxis der Bundesbehörden und
-von externen Studien, Evaluationen und Berichten8
+b.
 
-1 Die Bundeskanzlei veröffentlicht in Zusammenarbeit mit den betroffenen Stellen
+in der Finanz- und in der Geschäftsprüfungsdelegation der eidgenössischen
+Räte;
 
-Texte über das Bundesrecht, die für die Verwaltungspraxis von grundsätzlicher
-Bedeutung und für die Öffentlichkeit von Interesse sind und die namentlich vom
-Bundesrat, von den Departementen oder der Bundeskanzlei oder von einer anderen
-Einheit der Bundesverwaltung ausgehen (Verwaltungspraxis der Bundesbehörden,
-VPB). Sie veröffentlicht die VPB periodisch in elektronischer Form.
-2 Sie bietet an zentraler Stelle eine Plattform an, auf der bundesverwaltungsextern
+c.
 
-erstellte Studien, Evaluationen und Berichte veröffentlicht werden können. Die
-Veröffentlichung erfolgt zusammen mit Angaben insbesondere über die auftraggebende Stelle, die Auftragnehmerin oder den Auftragnehmer, die Kosten und das
-belastete Budget. Sie erfolgt dezentral durch die Departemente und Bundesämter.9
-Art. 6a10
+beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten;
 
-Elektronisches Behördenportal
+d.
 
-Die Bundeskanzlei kann der Öffentlichkeit auf elektronischem Weg das Informationsangebot und die Dienstleistungen von Behörden des Bundes, der Kantone und
-der Gemeinden sowie von weiteren Organisationen, die staatliche Aufgaben wahr7
+in der Eidgenössischen Finanzkontrolle.8
+
+4 Die Bundeskanzlei erteilt die Zugriffsrechte denjenigen Personen, die diese für die
+
+Erfüllung ihrer Aufgaben benötigen, und in dem Umfang, in dem sie diese Rechte
+benötigen.9
+Art. 610
+
+Veröffentlichung von externen Studien, Evaluationen und Berichten
+
+1 Die Bundeskanzlei bietet im Internet eine Plattform an, auf der bundesverwal-
+
+tungsextern erstellte Studien, Evaluationen und Berichte veröffentlicht werden
+können.11
+2 Die Veröffentlichung erfolgt zusammen mit Angaben insbesondere über die auftraggebende Stelle, die Auftragnehmerin oder den Auftragnehmer, die Kosten und
+das belastete Budget.
+3 Sie erfolgt dezentral durch die Departemente und die Bundesämter.
+
+7
 8
 9
 10
+11
 
 4
 
 Eingefügt durch Ziff. I der V vom 17. Juni 2016, in Kraft seit 1. Aug. 2016
 (AS 2016 2311).
-Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6177).
-Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6177).
-Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6177).
+Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5765).
+Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5765).
+Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5765).
+Abrufbar unter www.admin.ch > Dokumentation > Studien.
 
 Organisationsverordnung für die Bundeskanzlei
 
+Art. 6a12
+
 172.210.10
 
-nehmen, erschliessen. Die Zusammenarbeit zwischen Bund und Kantonen und die
+Elektronisches Behördenportal
+
+Die Bundeskanzlei kann der Öffentlichkeit auf elektronischem Weg das Informationsangebot und die Dienstleistungen von Behörden des Bundes, der Kantone und
+der Gemeinden sowie von weiteren Organisationen, die staatliche Aufgaben wahrnehmen, erschliessen. Die Zusammenarbeit zwischen Bund und Kantonen und die
 finanzielle Beteiligung der Kantone werden mit öffentlich-rechtlichen Vereinbarungen geregelt.
 Art. 7
 
@@ -305,7 +324,7 @@ Wunsch bei der Wahrnehmung ihrer Kommunikationsaufgaben.
 
 zuständig.
 3 Sie betreibt das Medienzentrum Bundeshaus.
-4 Sie betreibt zusammen mit den Parlamentsdiensten das Politforum Käfigturm.
+4 …13
 5 Sie vertritt die Interessen der Departemente bei der Parlamentsbibliothek.
 
 Art. 8
@@ -323,9 +342,9 @@ Staatskanzleien und der Organisationen, die öffentliche Aufgaben im Interesse d
 b.
 
 die Ausstellung der Apostille nach Artikel 2 des Haager Übereinkommens
-vom 5. Oktober 196111 zur Befreiung ausländischer öffentlicher Urkunden
+vom 5. Oktober 196114 zur Befreiung ausländischer öffentlicher Urkunden
 von der Beglaubigung und nach dem Bundesbeschlusses vom 27. April
-197212 betreffend die Genehmigung des genannten Übereinkommens.
+197215 betreffend die Genehmigung des genannten Übereinkommens.
 
 Art. 9
 
@@ -334,31 +353,38 @@ Besondere und ausserordentliche Lagen
 1 Die Bundeskanzlei sorgt für die Krisenmanagementausbildung der Bundesverwal-
 
 tung.
-1bis In überdepartementalen besonderen oder ausserordentlichen Lagen berät und
 
-unterstützt sie die Departemente in logistischer und methodischer Hinsicht.13
-2 Sie organisiert die Alarmierung der Mitglieder des Bundesrates sowie der Bundes-
-
-kanzlerin oder des Bundeskanzlers im Ereignisfall.
-3 Sie
-
-sorgt zusammen mit dem Eidgenössischen Departement für Verteidigung,
-Bevölkerungsschutz und Sport für die Aufrechterhaltung der Betriebsbereitschaft
-der geschützten Anlagen des Bundes.
-11
 12
 13
+14
+15
 
+Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6177).
+Aufgehoben durch Ziff. I der V vom 11. Okt. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 5765).
 SR 0.172.030.4
 AS 1973 347
-Eingefügt durch Anhang Ziff. 2 der Organisationsverordnung vom 29. Nov. 2013 für den
-Bundesrat, in Kraft seit 1. Jan. 2014 (AS 2013 4561).
 
 5
 
 172.210.10
 
 Bundesrat und Bundesverwaltung
+
+1bis In
+
+überdepartementalen besonderen oder ausserordentlichen Lagen berät und
+unterstützt sie die Departemente in logistischer und methodischer Hinsicht.16
+2 Sie organisiert die Alarmierung der Mitglieder des Bundesrates sowie der Bundes-
+
+kanzlerin oder des Bundeskanzlers im Ereignisfall.
+
+3 Sie
+
+sorgt zusammen mit dem Eidgenössischen Departement für Verteidigung,
+Bevölkerungsschutz und Sport für die Aufrechterhaltung der Betriebsbereitschaft
+der geschützten Anlagen des Bundes.
 
 3. Abschnitt:
 Verwaltungseinheit der dezentralen Bundesverwaltung
@@ -375,7 +401,7 @@ Art. 11
 
 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 5. Mai 199914 für die Bundeskanzlei wird aufgehoben.
+Die Organisationsverordnung vom 5. Mai 199917 für die Bundeskanzlei wird aufgehoben.
 Art. 12
 
 Änderung bisherigen Rechts
@@ -387,10 +413,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-14
+16
+17
 
 6
 
+Eingefügt durch Anhang Ziff. 2 der Organisationsverordnung vom 29. Nov. 2013 für den
+Bundesrat, in Kraft seit 1. Jan. 2014 (AS 2013 4561).
 [AS 1999 1757, 2002 2827 Ziff. III, 2004 4521, 2007 349 4477 Ziff. IV 7]
 
 Organisationsverordnung für die Bundeskanzlei
@@ -400,9 +429,9 @@ Anhang
 (Art. 12)
 
 Änderung bisherigen Rechts
-…15
+…18
 
-15
+18
 
 Die Änderungen können unter AS 2008 5153 konsultiert werden.
 
