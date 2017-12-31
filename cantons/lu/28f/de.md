@@ -3,139 +3,96 @@ jurisdiction: "LU"
 number: "28f"
 title: "Verordnung über die Gemeindefinanzstatistik"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/62116/de"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/28f/versions/3155/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11740"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 28f
-Verordnung
-über die Gemeindefinanzstatistik
-vom 3. März 2009 (Stand 1. April 2009)
+28f
+
+Verordnung<br>über die Gemeindefinanzstatistik
+
+vom 03.03.2009 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 13 Absatz 1 und 16 des Statistikgesetzes vom 13. Februar 2006 1 und
-auf § 92 des Gemeindegesetzes vom 4. Mai 20042,
-auf Antrag des Finanzdepartementes,
+
+gestützt auf die §§ 13 Absatz 1 und 16 des Statistikgesetzes vom 13. Februar 2006[^1] und auf die §§ 47 Absatz 2 und 70 des Gesetzes über den Finanzhaushalt der Gemeinden vom 20. Juni 2016[^2],
+
+auf Antrag des Finanzdepartementes, \*
+
 beschliesst:
 
-§ 1
+###### § 1 Zweck und Bezeichnung der Erhebung
 
-Zweck und Bezeichnung der Erhebung
-Der Kanton Luzern führt eine Gemeindefinanzstatistik. Diese gibt über den Finanzhaushalt der Gemeinden des Kantons Luzern Auskunft.
-1
+<sup>1</sup> Der Kanton Luzern führt eine Gemeindefinanzstatistik. Diese gibt über den Finanzhaushalt der Gemeinden des Kantons Luzern Auskunft.
 
-2
+<sup>2</sup> Die Gemeindefinanzstatistik erfüllt die Anforderungen der schweizerischen Finanzstatistik.
 
-Die Gemeindefinanzstatistik erfüllt die Anforderungen der schweizerischen Finanzstatistik.
+###### § 2 Erhebungsgegenstand
 
-§ 2
+<sup>1</sup> Die Gemeindefinanzstatistik umfasst die Erfolgsrechnung, die Investitionsrechnung und die Bilanz aus der Jahresrechnung sowie die Erfolgsrechnung und die Investitionsrechnung aus dem Budget der Einwohnergemeinden des Kantons Luzern. \*
 
-Erhebungsgegenstand
-Die Gemeindefinanzstatistik umfasst die laufende Rechnung, die Investitionsrechnung
-und die Bestandesrechnung der Einwohnergemeinden des Kantons Luzern.
-1
+<sup>2</sup> Die Saldi der einzelnen Sachkonten unterteilt nach der funktionalen Gliederung bilden die Grundlage der Gemeindefinanzstatistik. Die Gliederung der Sachkonten und der Funktionen richtet sich nach den Vorgaben des harmonisierten Rechnungslegungsmodells 2 (HRM2) und den Weisungen der kantonalen Finanzaufsicht gemäss § 47 Absatz 2 des Gesetzes über den Finanzhaushalt der Gemeinden[^3]. \*
 
-2
+###### § 3 Befragte
 
-Die Jahresendsaldi der einzelnen Konten der Gemeinderechnung bilden die Grundlage
-der Gemeindefinanzstatistik. Es gelten die Bestimmungen des harmonisierten Rechnungsmodells, das die Gliederung der Konten nach Funktionen und Arten vorgibt.
+<sup>1</sup> Befragt werden die Einwohnergemeinden des Kantons Luzern.
 
-§ 3
-1
+<sup>2</sup> Die Befragten sind zur Auskunft verpflichtet.
 
-Befragte
-Befragt werden die Einwohnergemeinden des Kantons Luzern.
+<sup>3</sup> Sie übermitteln dem Erhebungsorgan gemäss § 4 die angeforderten Daten elektronisch.
 
-2
+###### § 4 Erhebungsorgan
 
-Die Befragten sind zur Auskunft verpflichtet.
+<sup>1</sup> Die Lustat Statistik Luzern führt die Erhebung für die Gemeindefinanzstatistik durch. \*
 
-3
+<sup>2</sup> Sie definiert die methodischen und technischen Spezifikationen sowie den Ablauf und die Termine der Erhebung und der Datenübermittlung koordiniert mit der Eidgenössischen Finanzverwaltung. \*
 
-Sie übermitteln dem Erhebungsorgan gemäss § 4 die angeforderten Daten elektronisch.
+###### § 5 Periodizität
 
-1
-2
+<sup>1</sup> Die Erhebung zur Jahresrechnung und die Erhebung zum Budget werden jährlich durchgeführt. \*
 
-*
+###### § 6 Kosten
 
-SRL Nr. 28a
-SRL Nr. 150
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+<sup>1</sup> Die Befragten tragen die bei ihnen entstehenden Kosten für die Durchführung der angeordneten Erhebungen und für die Datenübermittlung über die definierten Schnittstellen.
+
+###### § 6a \* Übergangsbestimmung zur Änderung vom 27. Juni 2017
+
+<sup>1</sup> Für die Erhebung aus einer noch nach dem harmonisierten Rechnungsmodell 1 (HRM1) geführten Finanzbuchhaltung sind die Bestimmungen dieser Verordnung in der Fassung vor der Änderung vom 27. Juni 2017 anwendbar.
+
+###### § 7 Inkrafttreten
+
+<sup>1</sup> Die Verordnung tritt am 1. April 2009 in Kraft. Sie ist zu veröffentlichen.
 
 G 2009 65
 
-2
+# Änderungstabelle - nach Paragraf
 
-Nr. 28f
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 03.03.2009 | 01.04.2009 | Erstfassung | G 2009 65 |
+| Ingress | 27.06.2017 | 01.01.2018 | geändert | G 2017-079 |
+| § 2 Abs. 1 | 27.06.2017 | 01.01.2018 | geändert | G 2017-079 |
+| § 2 Abs. 2 | 27.06.2017 | 01.01.2018 | geändert | G 2017-079 |
+| § 4 Abs. 1 | 27.06.2017 | 01.01.2018 | geändert | G 2017-079 |
+| § 4 Abs. 2 | 27.06.2017 | 01.01.2018 | geändert | G 2017-079 |
+| § 5 Abs. 1 | 27.06.2017 | 01.01.2018 | geändert | G 2017-079 |
+| § 6a | 27.06.2017 | 01.01.2018 | eingefügt | G 2017-079 |
 
-§ 4
-1
+# Änderungstabelle - nach Beschlussdatum
 
-Erhebungsorgan
-Die zentrale Statistikstelle führt die Erhebung für die Gemeindefinanzstatistik durch.
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 03.03.2009 | 01.04.2009 | Erlass | Erstfassung | G 2009 65 |
+| 27.06.2017 | 01.01.2018 | Ingress | geändert | G 2017-079 |
+| 27.06.2017 | 01.01.2018 | § 2 Abs. 1 | geändert | G 2017-079 |
+| 27.06.2017 | 01.01.2018 | § 2 Abs. 2 | geändert | G 2017-079 |
+| 27.06.2017 | 01.01.2018 | § 4 Abs. 1 | geändert | G 2017-079 |
+| 27.06.2017 | 01.01.2018 | § 4 Abs. 2 | geändert | G 2017-079 |
+| 27.06.2017 | 01.01.2018 | § 5 Abs. 1 | geändert | G 2017-079 |
+| 27.06.2017 | 01.01.2018 | § 6a | eingefügt | G 2017-079 |
 
-2
-
-Sie definiert die methodischen und technischen Spezifikationen der Erhebung und der
-Datenübermittlung koordiniert mit der Eidgenössischen Finanzverwaltung.
-
-§ 5
-1
-
-Periodizität
-Die Erhebung wird jährlich durchgeführt.
-
-§ 6
-
-Kosten
-Die Befragten tragen die bei ihnen entstehenden Kosten für die Durchführung der angeordneten Erhebungen und für die Datenübermittlung über die definierten Schnittstellen.
-1
-
-§ 7
-1
-
-Inkrafttreten
-Die Verordnung tritt am 1. April 2009 in Kraft. Sie ist zu veröffentlichen.
-
-Nr. 28f
-
-3
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-03.03.2009
-
-Inkrafttreten
-01.04.2009
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2009 65
-
-4
-
-Nr. 28f
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-03.03.2009
-
-Inkrafttreten
-01.04.2009
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2009 65
+[^1]: SRL Nr. 28a
+[^2]: SRL Nr. 160 (G 2016 173)
+[^3]: SRL Nr. 160
