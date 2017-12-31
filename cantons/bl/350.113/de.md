@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.113"
 title: "Reglement für die Gebäudeeinschätzung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/9693/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/227232/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2713"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 350.113
 
 Reglement für die Gebäudeeinschätzung
-Vom 2. Dezember 1988 (Stand 1. Januar 2011)
+Vom 2. Dezember 1988 (Stand 1. Januar 2018)
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung
 (BGV),
 gestützt auf § 6 Absatz 3 Buchstabe k des Sachversicherungsgesetzes vom
@@ -31,8 +31,7 @@ Die Direktion wird ermächtigt, ergänzende Einschätzungsrichtlinien zu erlasse
 § 2
 Begriffe
 1
-Als «Neuwert» gilt die Kostensumme, die für die Neuerstellung des Gebäudes
-in gleicher Art, gleicher Grösse und gleichem Ausbau erforderlich ist.
+Als «Neuwert» gilt die Kostensumme, die für die Neuerstellung des Gebäu des in gleicher Art, gleicher Grösse und gleichem Ausbau erforderlich ist.
 2
 Als «Zeitwert» gilt der Neuwert abzüglich der Wertverminderung, die seit der
 Erstellung zufolge Alters, Abnutzung oder aus andern Gründen eingetreten ist.
@@ -72,8 +71,8 @@ Basis versichert.
 § 5
 Teile und Einrichtungen
 1
-Das «Merkblatt zur Abgrenzung Gebäude-/Fahrhabeversicherung» beschreibt
-diejenigen Teile und Einrichtungen, die mit dem Gebäude versichert sind.
+Das «Merkblatt zur Abgrenzung Gebäude-/Fahrhabeversicherung» beschreibt diejenigen Teile und Einrichtungen, die mit dem Gebäude versichert
+sind.
 2
 Es bildet als Anhang 1 einen integrierenden Bestandteil dieses Reglementes.
 
@@ -95,7 +94,7 @@ Finanzierung ab Baubeginn.
 § 7
 Ausschluss von der Neuwertversicherung
 1
-Wenn der Zeitwert eines Gebäudes nicht mindestens 50% des Neuwertes erreicht, kann es die Direktion nur zum Zeitwert oder mit einer festen Versiche rungssumme versichern.
+Wenn der Zeitwert eines Gebäudes nicht mindestens 50% des Neuwertes er reicht, kann es die Direktion nur zum Zeitwert oder mit einer festen Versicherungssumme versichern.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -149,13 +148,12 @@ Das «Merkblatt zur Volumenberechnung» bildet als Anhang 2 einen integrierenden
 § 11 *
 Gebäudeklassierung und Risiken
 1
-Der Schätzer ordnet das Gebäude der entsprechenden Gebäudeklasse gemäss den §§ 5, 6 und 7 des Reglementes zum Sachversicherungsesetz 1) zu.
+Der Schätzer ordnet das Gebäude der entsprechenden Gebäudeklasse gemäss den §§ 5, 6 und 7 des Reglementes zum Sachversicherungsesetz 3) zu.
 2
 Wenn das Gebäude aufgrund der Nutzung besonderen Risiken ausgesetzt
 ist, so vermerkt dies der Schätzer auf dem Einschätzungsprotokoll. Allfällige
-Zuschläge zu Versicherungsprämien und Brandschutzabgaben werden von der
-Verwaltung festgelegt.
-1) GS 29.723, SGS 350.111
+Zuschläge zu Versicherungsprämien und Präventions- und Interventionsbeiträgen werden von der Verwaltung festgelegt. *
+3) GS 29.723, SGS 350.111
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -173,8 +171,8 @@ Gebäudebewertung
 1
 Die Bewertung erfolgt auf der Preisbasis 1939 = Index 100 Punkte.
 2
-Zur Ermittlung der Einzelwerte gemäss Raumprogramm wird das Gebäudevolumen mit entsprechendem Einheitspreis pro Kubikmeter bewertet und auf die
-nächsten CHF 100 auf- oder abgerundet.
+Zur Ermittlung der Einzelwerte gemäss Raumprogramm wird das Gebäudevolumen mit entsprechendem Einheitspreis pro Kubikmeter bewertet und auf
+die nächsten CHF 100 auf- oder abgerundet.
 3
 Die Summe aller Einzelwerte ergibt den Neuwert, Basis 1939 = Index 100
 Punkte.
@@ -191,7 +189,7 @@ Bestandteil dieses Reglementes.
 § 14
 Ausschluss und Deckungsvorbehalt
 1
-Kann ein Gebäude oder ein Gebäudeteil wegen seiner Konstruktion oder seines Zustandes überhaupt nicht oder gegen bestimmte Gefahren nicht versichert werden, so vermerkt dies der Schätzer auf dem Einschätzungsprotokoll.
+Kann ein Gebäude oder ein Gebäudeteil wegen seiner Konstruktion oder sei nes Zustandes überhaupt nicht oder gegen bestimmte Gefahren nicht versichert werden, so vermerkt dies der Schätzer auf dem Einschätzungsprotokoll.
 2
 Die Direktion verfügt gestützt auf diese Angaben einen entsprechenden Ausschluss oder Deckungsvorbehalt.
 3
@@ -202,33 +200,34 @@ Baubeginn und Bauvollendung
 1
 Sind wesentliche Bauarbeiten erfolgt, werden bei der Schätzung Monat und
 Jahr des Baubeginns und der Bezugsbereitschaft ins Einschätzungsprotokoll
-eingetragen. Die Verwaltung berechnet aufgrund dieser Daten die Versicherungsprämien und Brandschutzabgaben für die Bauzeit.
+eingetragen. Die Verwaltung berechnet aufgrund dieser Daten die Versicherungsprämien und Präventions- und Interventionsbeiträge für die Bauzeit. *
 § 16
 Investitionsmehrwerte
 1
 Werden Investitionsmehrwerte festgestellt, so hat der Schätzer diese auf einem besonderen Formular auszuscheiden.
-2
-Die BGV teilt der Gemeinde die Investitionsmehrwerte mit.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.755
 
-5
-
 350.113
+
+5
+2
+
+Die BGV teilt der Gemeinde die Investitionsmehrwerte mit.
 
 5 Schlussbestimmungen
 § 17
 Aufhebung bisherigen Rechts
 1
-Die Weisungen für die Gebäudeeinschätzung vom 30. Oktober 1968 1) werden
+Die Weisungen für die Gebäudeeinschätzung vom 30. Oktober 1968 4) werden
 aufgehoben.
 § 18
 Inkrafttreten
 1
 Dieses Reglement tritt am 1. Januar 1989 in Kraft.
 
-1) GS 23.734
+4) GS 23.734
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -279,6 +278,26 @@ totalrevidiert
 
 GS 37.464
 
+20.09.2017
+
+01.01.2018
+
+§ 11 Abs. 2
+
+geändert
+
+GS 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 15 Abs. 1
+
+geändert
+
+GS 2017.090
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.755
@@ -318,6 +337,16 @@ totalrevidiert
 
 GS 37.464
 
+§ 11 Abs. 2
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.090
+
 § 15
 
 08.02.2011
@@ -327,6 +356,16 @@ GS 37.464
 totalrevidiert
 
 GS 37.464
+
+§ 15 Abs. 1
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.090
 
 * Änderungstabellen am Schluss des Erlasses
 
