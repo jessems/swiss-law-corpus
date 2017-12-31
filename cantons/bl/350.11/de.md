@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.11"
 title: "Verordnung zum Sachversicherungsgesetz"
 lang: "de"
-version: "2011-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/350.11/versions/1882/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/350.11/versions/1896/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2721"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Sachversicherungsgesetz \*
 
-Vom 01.12.1981 (Stand 01.04.2011)
+Vom 01.12.1981 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -189,7 +189,12 @@ beschliesst:
 
 ###### § 23 Besonders grosse Schadengefahr
 
-<sup>1</sup> Als besonders gross ist die Schadengefahr (G § 39) zu betrachten, wenn wesentliche feuerpolizeiliche Vorschriften missachtet worden sind oder aus anderen Gründen eine besonders grosse Brand- und Explosionsgefahr besteht.
+<sup>1</sup> Als besonders gross ist die Schadengefahr (G § 39) zu betrachten, wenn: \*
+
+- a. \* geltende Vorschriften missachtet worden sind,
+- b. \* angeordnete Schutzmassnahmen gegen Brandschäden oder Schäden durch gravitative Naturgefahren nicht oder nicht vollständig umgesetzt worden sind,
+- c. \* das Ausmass oder die Häufigkeit eines möglichen Brand- oder Elementarschadens besonders hoch ist oder
+- d. \* aus anderen Gründen eine besonders grosse Brand- und Explosionsgefahr besteht.
 
 ###### § 24 Schadenminderungskosten
 
@@ -231,6 +236,11 @@ GS 27.847
 | 28.01.2003 | 01.01.2003 | § 25 | aufgehoben | GS 34.822 |
 | 19.12.2006 | 01.01.2007 | § 17 Abs. 2 | geändert | GS 35.1105 |
 | 01.03.2011 | 01.04.2011 | § 8 | aufgehoben | GS 37.412 |
+| 29.08.2017 | 01.01.2018 | § 23 Abs. 1 | geändert | GS 2017.045 |
+| 29.08.2017 | 01.01.2018 | § 23 Abs. 1, Bst. a. | eingefügt | GS 2017.045 |
+| 29.08.2017 | 01.01.2018 | § 23 Abs. 1, Bst. b. | eingefügt | GS 2017.045 |
+| 29.08.2017 | 01.01.2018 | § 23 Abs. 1, Bst. c. | eingefügt | GS 2017.045 |
+| 29.08.2017 | 01.01.2018 | § 23 Abs. 1, Bst. d. | eingefügt | GS 2017.045 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -242,6 +252,11 @@ GS 27.847
 | § 17 Abs. 2 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1105 |
 | § 20 Abs. 1 | 05.03.2002 | 01.01.2002 | geändert | GS 34.442 |
 | § 20 Abs. 2, Bst. c. | 05.03.2002 | 01.01.2002 | geändert | GS 34.442 |
+| § 23 Abs. 1 | 29.08.2017 | 01.01.2018 | geändert | GS 2017.045 |
+| § 23 Abs. 1, Bst. a. | 29.08.2017 | 01.01.2018 | eingefügt | GS 2017.045 |
+| § 23 Abs. 1, Bst. b. | 29.08.2017 | 01.01.2018 | eingefügt | GS 2017.045 |
+| § 23 Abs. 1, Bst. c. | 29.08.2017 | 01.01.2018 | eingefügt | GS 2017.045 |
+| § 23 Abs. 1, Bst. d. | 29.08.2017 | 01.01.2018 | eingefügt | GS 2017.045 |
 | § 25 | 28.01.2003 | 01.01.2003 | aufgehoben | GS 34.822 |
 
 [^1]: GS 27.690, SGS 350
