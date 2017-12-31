@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "232.3"
 title: "Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2017-03-01"
-source: "https://zh.odat.ch/cc/232.3-096.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/232.3-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23896"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -49,7 +49,7 @@ Dieses Gesetz regelt die Umsetzung der Bestimmungen des ZGB[^5] über den Kindes
 
 ###### § 3[^6] Zusammenarbeit unter den Gemeinden
 
-<sup>1</sup> Schaffen mehrere Gemeinden mittels Anschlussvertrag eine gemeinsame KESB, ist für den Entscheid über diesen Vertrag die Gemeindevorsteherschaft zuständig. Bei anderen Formen der interkommunalen Zusammenarbeit richtet sich die Zuständigkeit nach dem Gemeindegesetz[^7].
+<sup>1</sup> Schaffen mehrere Gemeinden mittels Anschlussvertrag eine gemeinsame KESB, ist für den Entscheid über diesen Vertrag der Gemeindevorstand[^7] zuständig. Bei anderen Formen der interkommunalen Zusammenarbeit richtet sich die Zuständigkeit nach dem Gemeindegesetz[^8].
 
 <sup>2</sup> Zu regeln sind insbesondere:
 
@@ -97,8 +97,8 @@ Die Pensen der Mitglieder der KESB betragen mindestens
 
 <sup>1</sup> Folgende Organe ernennen die Präsidentin oder den Präsidenten sowie die übrigen Mitglieder und die Ersatzmitglieder der KESB
 
-- a. die Gemeindevorsteherschaft, wenn eine Gemeinde einen Kreis bildet,
-- b. die Gemeindevorsteherschaft der Sitzgemeinde bei einem Anschlussvertrag,
+- a. der Gemeindevorstand[^7], wenn eine Gemeinde einen Kreis bildet,
+- b. der Gemeindevorstand[^7] der Sitzgemeinde bei einem Anschlussvertrag,
 - c. das Exekutivorgan des Zweckverbandes oder der anderen interkommunalen Zusammenschlüsse.
 
 <sup>2</sup> Sie regeln die Arbeitsverhältnisse der Mitglieder und Ersatzmitglieder.
@@ -174,7 +174,7 @@ Die Beiständinnen und Beistände unterstehen fachlich der Aufsicht der KESB. Di
 
 ###### § 19 Massnahmekosten
 
-Die Kostentragung bei Massnahmen, welche die KESB oder eine Ärztin oder ein Arzt gemäss § 27 angeordnet hat, richtet sich nach Art. 276, 289, 293, 328 und 329 ZGB sowie nach den Bestimmungen des Sozialhilfegesetzes vom 14. Juni 1981[^8]. Weitere Bestimmungen in anderen Gesetzen bleiben vorbehalten.
+Die Kostentragung bei Massnahmen, welche die KESB oder eine Ärztin oder ein Arzt gemäss § 27 angeordnet hat, richtet sich nach Art. 276, 289, 293, 328 und 329 ZGB sowie nach den Bestimmungen des Sozialhilfegesetzes vom 14. Juni 1981[^9]. Weitere Bestimmungen in anderen Gesetzen bleiben vorbehalten.
 
 ## B. Volljährige Personen
 
@@ -215,7 +215,7 @@ Die Kostentragung bei Massnahmen, welche die KESB oder eine Ärztin oder ein Arz
 
 <sup>2</sup> § 17 Abs. 2 und 3 gelten sinngemäss.
 
-<sup>3</sup> Ordnet die KESB die Aufnahme eines amtlichen Nachlassinventars nach § 125 EG ZGB[^9] an, entfällt die Pflicht zur Aufnahme eines privaten Inventars.
+<sup>3</sup> Ordnet die KESB die Aufnahme eines amtlichen Nachlassinventars nach § 125 EG ZGB[^10] an, entfällt die Pflicht zur Aufnahme eines privaten Inventars.
 
 ###### § 24 Entschädigung und Spesenersatz
 
@@ -223,14 +223,14 @@ Die Kostentragung bei Massnahmen, welche die KESB oder eine Ärztin oder ein Arz
 
 <sup>2</sup> Für Berufsbeiständinnen und Berufsbeistände richtet sich
 
-- a. die Entschädigung nach dem Kinder- und Jugendhilfegesetz vom 14. März 2011 (KJHG)[^10],
+- a. die Entschädigung nach dem Kinder- und Jugendhilfegesetz vom 14. März 2011 (KJHG)[^11],
 - b. der Spesenersatz nach § 21 Abs. 2 lit. b.
 
 <sup>3</sup> Bei erheblichem Kindesvermögen kann die Entschädigung auch für Berufsbeiständinnen und Berufsbeistände nach § 21 festgesetzt werden.
 
 ###### § 25 Kostentragung
 
-<sup>1</sup> Die Kostentragung für die Führung von Beistandschaften durch private Mandatsträgerinnen und Mandatsträger und durch Berufsbeiständinnen und Berufsbeistände richtet sich nach dem KJHG[^10].
+<sup>1</sup> Die Kostentragung für die Führung von Beistandschaften durch private Mandatsträgerinnen und Mandatsträger und durch Berufsbeiständinnen und Berufsbeistände richtet sich nach dem KJHG[^11].
 
 <sup>2</sup> Bei erheblichem Kindesvermögen können die Entschädigung und der Spesenersatz diesem belastet werden.
 
@@ -303,23 +303,23 @@ Entscheide über die Unterbringung freiwillig Eingetretener gemäss Art. 427 Abs
 
 <sup>2</sup> Die Einrichtung meldet der KESB unverzüglich die Aufnahme von ärztlich untergebrachten Minderjährigen.
 
-###### § 35a[^11] Entschädigung der Ärzte bei Anordnungen gemäss § 31 lit. b – a. Im Allgemeinen
+###### § 35a[^12] Entschädigung der Ärzte bei Anordnungen gemäss § 31 lit. b – a. Im Allgemeinen
 
 <sup>1</sup> Die KESB trägt die Kosten der Fachärztin oder des Facharztes gemäss § 31 lit. b.
 
-<sup>2</sup> Der Regierungsrat legt in einer Verordnung[^12] eine Stundenpauschale und Zuschläge für Nacht-, Wochenend- und Feiertagseinsätze fest. Wegkosten werden nach dem kantonalen Personalrecht entschädigt.
+<sup>2</sup> Der Regierungsrat legt in einer Verordnung[^13] eine Stundenpauschale und Zuschläge für Nacht-, Wochenend- und Feiertagseinsätze fest. Wegkosten werden nach dem kantonalen Personalrecht entschädigt.
 
-###### § 35b[^11] b. Entbindung vom Amts- und Berufsgeheimnis
+###### § 35b[^12] b. Entbindung vom Amts- und Berufsgeheimnis
 
 Die Ärztin oder der Arzt ist im Zusammenhang mit dem Forderungsübergang an die KESB vom Amts- und Berufsgeheimnis entbunden.
 
-###### § 35c[^11] c. Entschädigungspflichtige KESB
+###### § 35c[^12] c. Entschädigungspflichtige KESB
 
 <sup>1</sup> Entschädigungspflichtig ist die KESB am zivilrechtlichen Wohnsitz der betroffenen Person.
 
 <sup>2</sup> Hat eine betroffene Person Wohnsitz ausserhalb des Kantons Zürich und ist kein ausserkantonales Gemeinwesen zahlungspflichtig, ist die KESB am Aufenthaltsort gemäss Art. 442 Abs. 2 ZGB[^5] entschädigungspflichtig.
 
-###### § 35d[^11] d. Forderungsübergang
+###### § 35d[^12] d. Forderungsübergang
 
 <sup>1</sup> Entschädigt die KESB Leistungen gestützt auf § 35 a, geht die Forderung der Ärztin oder des Arztes auf sie über.
 
@@ -377,9 +377,9 @@ Vor der Entlassung einer fürsorgerisch untergebrachten Person trifft die Einric
 
 <sup>1</sup> Das Verfahren vor der KESB und den gerichtlichen Beschwerdeinstanzen richtet sich nach den Bestimmungen des ZGB und dieses Gesetzes.
 
-<sup>2</sup> Enthalten diese Gesetze keine Bestimmungen, gelten für die Verfahren vor den gerichtlichen Beschwerdeinstanzen die Bestimmungen des GOG[^13]. Für die Verfahren vor der KESB gelten diese Bestimmungen sinngemäss.
+<sup>2</sup> Enthalten diese Gesetze keine Bestimmungen, gelten für die Verfahren vor den gerichtlichen Beschwerdeinstanzen die Bestimmungen des GOG[^14]. Für die Verfahren vor der KESB gelten diese Bestimmungen sinngemäss.
 
-<sup>3</sup> Subsidiär gelten für alle Verfahren die Bestimmungen der ZPO[^14] sinngemäss.
+<sup>3</sup> Subsidiär gelten für alle Verfahren die Bestimmungen der ZPO[^15] sinngemäss.
 
 ###### § 41 Sitz der KESB gemäss Art. 25 Abs. 2 und Art. 26 ZGB
 
@@ -405,17 +405,17 @@ Das Verfahren ist nicht öffentlich.
 
 <sup>2</sup> Zur Anordnung vorsorglicher Massnahmen ist bei besonderer Dringlichkeit (Art. 445 Abs. 2 ZGB) auch jedes Mitglied der KESB zuständig.
 
-###### § 45[^15] b. Einzelzuständigkeit
+###### § 45[^16] b. Einzelzuständigkeit
 
 <sup>1</sup> Ein Mitglied der KESB entscheidet über die
 
 - a. Gewährung der Vollstreckungshilfe, soweit das kantonale Recht keine andere Behörde für zuständig erklärt (Art. 131 Abs. 1 und 290 ZGB),
 - b. Antragstellung auf Neuregelung der elterlichen Sorge beim Scheidungs- oder Trennungsgericht (Art. 134 Abs. 1 ZGB),
 - c. Genehmigung von Unterhaltsverträgen (Art. 134 Abs. 3 und Art. 287 Abs. 1 ZGB) sowie Neuregelung der elterlichen Sorge, der Obhut, des persönlichen Verkehrs oder der Betreuungsanteile (Art. 134 Abs. 3 und Art. 298 d ZGB) bei Einigkeit der Eltern,
-- d. Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 Bst. b ZPO[^14]),
+- d. Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 Bst. b ZPO[^15]),
 - e. Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 265 a Abs. 2 ZGB),
 - f. Entgegennahme der gemeinsamen Erklärung betreffend gemeinsame elterliche Sorge (Art. 298 a Abs. 4 ZGB) und Regelung des persönlichen Verkehrs und des Unterhaltes bei Einigkeit der Eltern (Art. 273 Abs. 3 und Art. 287 Abs. 1 ZGB),
-- g. Regelung der Anrechnung der Erziehungsgutschriften bei gemeinsamer elterlicher Sorge geschiedener oder nicht miteinander verheirateter Eltern aufgrund einer Erklärung der Eltern an das Zivilstandsamt oder an die KESB, wenn die Eltern keine Vereinbarung einreichen (Art. 52 f <sup>bis</sup> Abs. 3 der Verordnung vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung[^16]),
+- g. Regelung der Anrechnung der Erziehungsgutschriften bei gemeinsamer elterlicher Sorge geschiedener oder nicht miteinander verheirateter Eltern aufgrund einer Erklärung der Eltern an das Zivilstandsamt oder an die KESB, wenn die Eltern keine Vereinbarung einreichen (Art. 52 f <sup>bis</sup> Abs. 3 der Verordnung vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung[^17]),
 - h. Aufforderung an die Eltern zu einer Mediation (Art. 314 Abs. 2 ZGB),
 - i. Erteilung der Bewilligung zur Aufnahme eines Pflegekindes und Ausübung der Pflegekinderaufsicht, soweit keine andere Behörde zuständig ist (Art. 316 Abs. 1 ZGB),
 - j. Anordnung der Inventaraufnahme oder der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und 322 Abs. 2 ZGB) sowie Entgegennahme des Kindesvermögensinventars nach dem Tod eines Elternteils (Art. 318 Abs. 2 ZGB),
@@ -432,7 +432,7 @@ Das Verfahren ist nicht öffentlich.
 - u. Auskunftserteilung über das Vorliegen und die Wirkungen einer Massnahme des Erwachsenenschutzes (Art. 451 Abs. 2 ZGB),
 - v. Antragstellung auf Anordnung eines Inventars (Art. 553 Abs. 1 Ziff. 3 ZGB),
 - w. Stellung eines Strafantrages (Art. 30 Abs. 2 StGB),
-- x. Entscheide in Vermögensangelegenheiten gemäss der Verordnung vom 4. Juli 2012 über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft[^17].
+- x. Entscheide in Vermögensangelegenheiten gemäss der Verordnung vom 4. Juli 2012 über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft[^18].
 
 <sup>2</sup> Im Zusammenhang mit einem hängigen Verfahren kann das Kollegium aus zureichenden Gründen über Geschäfte gemäss Abs. 1 entscheiden.
 
@@ -523,15 +523,15 @@ Im Verfahren vor der KESB findet in der Regel keine mündliche Verhandlung statt
 - a. die Art der Beistandschaft,
 - b. die Aufgaben der Beiständin oder des Beistands.
 
-<sup>2</sup> Im Übrigen richtet sich der Inhalt des Entscheids sinngemäss nach Art. 238 ZPO[^14].
+<sup>2</sup> Im Übrigen richtet sich der Inhalt des Entscheids sinngemäss nach Art. 238 ZPO[^15].
 
 ###### § 59 Eröffnung des Entscheids
 
-<sup>1</sup> Die KESB stellt den am Verfahren beteiligten Personen den Entscheid mit schriftlicher Begründung zu. Sie kann auf eine schriftliche Begründung verzichten, wenn den Begehren der am Verfahren beteiligten Personen vollständig entsprochen wird. Art. 239 Abs. 2 ZPO[^14] bleibt vorbehalten.
+<sup>1</sup> Die KESB stellt den am Verfahren beteiligten Personen den Entscheid mit schriftlicher Begründung zu. Sie kann auf eine schriftliche Begründung verzichten, wenn den Begehren der am Verfahren beteiligten Personen vollständig entsprochen wird. Art. 239 Abs. 2 ZPO[^15] bleibt vorbehalten.
 
 <sup>2</sup> Entscheide über Kinderbelange werden auch dem Kind, welches das 14. Altersjahr vollendet hat, zugestellt.
 
-<sup>3</sup> In den Fällen gemäss Art. 141 Abs. 1 Bst. a–c ZPO[^14] kann anstelle der vollständigen öffentlichen Bekanntmachung nur bekannt gemacht werden, bei welcher Amtsstelle die Anordnung innert welcher Frist bezogen werden kann.
+<sup>3</sup> In den Fällen gemäss Art. 141 Abs. 1 Bst. a–c ZPO[^15] kann anstelle der vollständigen öffentlichen Bekanntmachung nur bekannt gemacht werden, bei welcher Amtsstelle die Anordnung innert welcher Frist bezogen werden kann.
 
 <sup>4</sup> Führt die KESB eine mündliche Verhandlung durch, kann sie den Entscheid zunächst mündlich eröffnen.
 
@@ -573,11 +573,11 @@ Für die Aufbewahrung von Akten abgeschlossener Verfahren gelten folgende Friste
 - a. die Bezirksratspräsidentin oder der Bezirksratspräsident bei Entscheiden, die ein einzelnes Mitglied der KESB getroffen hat,
 - b. der Bezirksrat in den übrigen Fällen; er entscheidet in Dreierbesetzung.
 
-<sup>2</sup> Vorbehalten bleiben die vom Einzelgericht gemäss § 30 GOG[^13] zu beurteilenden Beschwerden betreffend fürsorgerische Unterbringung.
+<sup>2</sup> Vorbehalten bleiben die vom Einzelgericht gemäss § 30 GOG[^14] zu beurteilenden Beschwerden betreffend fürsorgerische Unterbringung.
 
 ###### § 64 Zuständigkeit in zweiter Instanz
 
-Für Beschwerden gegen Entscheide des Bezirksrates und des Einzelgerichts gemäss § 30 GOG[^13] ist das Obergericht zuständig.
+Für Beschwerden gegen Entscheide des Bezirksrates und des Einzelgerichts gemäss § 30 GOG[^14] ist das Obergericht zuständig.
 
 ###### § 65 Untersuchungsgrundsatz
 
@@ -591,7 +591,7 @@ Art. 446 Abs. 1 ZGB gilt vor den Beschwerdeinstanzen sinngemäss.
 
 ###### § 67 Antragsrecht
 
-Neue Anträge sind gemäss Art. 317 Abs. 2 ZPO[^14] zulässig.
+Neue Anträge sind gemäss Art. 317 Abs. 2 ZPO[^15] zulässig.
 
 ###### § 68 Vernehmlassung der Vorinstanz und Wiedererwägung
 
@@ -627,7 +627,7 @@ Auf das Beschwerdeverfahren sind § 44 Abs. 2 und § 60 Abs. 1 sinngemäss anwen
 
 <sup>2</sup> Der Regierungsrat regelt die Beschränkung der Zahl der Zugriffsberechtigten, den Schutz des Zugriffs und sorgt für dessen Protokollierung.
 
-###### § 74a[^18] Amtliche Meldepflichten
+###### § 74a[^19] Amtliche Meldepflichten
 
 Die Kindes- und Erwachsenenschutzbehörden melden Regelungen betreffend die elterliche Sorge über minderjährige Personen unentgeltlich der Gemeinde, in der diese Personen als niedergelassen gemeldet sind. Die Meldung umfasst Namen und Adressen der sorgeberechtigten Personen.
 
@@ -648,7 +648,7 @@ Die KESB ist Hinterlegungsort für Vorsorgeaufträge (Art. 361 Abs. 3 ZGB).
 
 ###### § 77[^6] Zusammenarbeit unter Gemeinden
 
-Bis Ende 2012 ist die Gemeindevorsteherschaft zuständig für
+Bis Ende 2012 ist der Gemeindevorstand[^7] zuständig für
 
 - a. die Vereinbarung der interkommunalen Zusammenarbeit gemäss § 3 Abs. 1 Satz 2,
 - b. die Erweiterung bestehender Zweckverbandsstatuten um den Zweck der Schaffung einer gemeinsamen KESB.
@@ -671,7 +671,7 @@ Gemeinden und Bezirksräte bewahren die Akten vormundschaftlicher Verfahren, in 
 
 ###### § 81 Elektronische Übermittlung
 
-Die KESB stellen die elektronische Übermittlung von Eingaben gemäss Art. 130 ZPO[^14] innert fünf Jahren ab Inkrafttreten dieses Gesetzes sicher.
+Die KESB stellen die elektronische Übermittlung von Eingaben gemäss Art. 130 ZPO[^15] innert fünf Jahren ab Inkrafttreten dieses Gesetzes sicher.
 
 ###### § 82 Änderung des bisherigen Rechts
 
@@ -679,22 +679,22 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 # Anhang[^2]
 
-- 1. Gemeindegesetz (GG) vom 6. Juni 1926 ( LS 131.1 ): . . .[^19]
-- 2. Gesetz über die politischen Rechte (GPR) vom 1. September 2003 ( LS 161 ): . . .[^19]
-- 3. Haftungsgesetz vom 14. September 1969 ( LS 170.1 ): . . .[^19]
-- 4. [^6] Verwaltungsrechtspflegegesetz (VRG) vom 24. Mai 1959 ( LS 175.2 ): . . .[^19]
-- 5. Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess (GOG) vom 10. Mai 2010 ( LS 211.1 ): . . .[^19]
-- 6. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911 ( LS 230 ): . . .[^19]
-- 7. Gewaltschutzgesetz (GSG) vom 19. Juni 2006 ( LS 351 ): . . .[^19]
-- 8. Polizeigesetz (PolG) vom 23. April 2007 ( LS 550.1 ): . . .[^19]
-- 9. Steuergesetz (StG) vom 8. Juni 1997 ( LS 631.1 ): . . .[^19]
-- 10. Patientinnen- und Patientengesetz vom 5. April 2004 ( LS 813.13 ): . . .[^19]
-- 11. Gesetz über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung (Zusatzleistungs-gesetz; ZLG) vom 7. Februar 1971 ( LS 831.3 ): . . .[^19]
-- 12. Sozialhilfegesetz (SHG) vom 14. Juni 1981 ( LS 851.1 ): . . .[^19]
-- 13. Kinder- und Jugendhilfegesetz (KJHG) vom 14. März 2011 ( LS 852.1 ): . . .[^19]
-- 14. Jugendhilfegesetz vom 14. Juni 1981: . . .[^19]
-- 15. Gesetz über Jagd und Vogelschutz vom 12. Mai 1929 ( LS 922.1 ): . . .[^19]
-- 16. Gesetz über die Fischerei vom 5. Dezember 1976 ( LS 923.1 ): . . .[^19]
+- 1. Gemeindegesetz (GG) vom 6. Juni 1926 ( LS 131.1 ): . . .[^20]
+- 2. Gesetz über die politischen Rechte (GPR) vom 1. September 2003 ( LS 161 ): . . .[^20]
+- 3. Haftungsgesetz vom 14. September 1969 ( LS 170.1 ): . . .[^20]
+- 4. [^6] Verwaltungsrechtspflegegesetz (VRG) vom 24. Mai 1959 ( LS 175.2 ): . . .[^20]
+- 5. Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess (GOG) vom 10. Mai 2010 ( LS 211.1 ): . . .[^20]
+- 6. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911 ( LS 230 ): . . .[^20]
+- 7. Gewaltschutzgesetz (GSG) vom 19. Juni 2006 ( LS 351 ): . . .[^20]
+- 8. Polizeigesetz (PolG) vom 23. April 2007 ( LS 550.1 ): . . .[^20]
+- 9. Steuergesetz (StG) vom 8. Juni 1997 ( LS 631.1 ): . . .[^20]
+- 10. Patientinnen- und Patientengesetz vom 5. April 2004 ( LS 813.13 ): . . .[^20]
+- 11. Gesetz über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung (Zusatzleistungs-gesetz; ZLG) vom 7. Februar 1971 ( LS 831.3 ): . . .[^20]
+- 12. Sozialhilfegesetz (SHG) vom 14. Juni 1981 ( LS 851.1 ): . . .[^20]
+- 13. Kinder- und Jugendhilfegesetz (KJHG) vom 14. März 2011 ( LS 852.1 ): . . .[^20]
+- 14. Jugendhilfegesetz vom 14. Juni 1981: . . .[^20]
+- 15. Gesetz über Jagd und Vogelschutz vom 12. Mai 1929 ( LS 922.1 ): . . .[^20]
+- 16. Gesetz über die Fischerei vom 5. Dezember 1976 ( LS 923.1 ): . . .[^20]
 
 [^1]: OS 67, 443.
 [^2]: Inkrafttreten: 1. Januar 2013.
@@ -702,16 +702,17 @@ Das bisherige Recht wird gemäss Anhang geändert.
 [^4]: ABl 2012, 544.
 [^5]: SR 210.
 [^6]: Inkrafttreten: 26. September 2012.
-[^7]: LS 131.1.
-[^8]: LS 851.1.
-[^9]: LS 230.
-[^10]: LS 852.1.
-[^11]: Eingefügt durch G vom 25. April 2016 (OS 72, 13; ABl 2014-05-30). In Kraft seit 1. März 2017.
-[^12]: LS 232.351.
-[^13]: LS 211.1.
-[^14]: SR 272.
-[^15]: Fassung gemäss G vom 25. April 2016 (OS 72, 13; ABl 2014-05-30). In Kraft seit 1. März 2017.
-[^16]: SR 831.101.
-[^17]: SR 211.223.11.
-[^18]: Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016. § 74 wird auf den 1. Januar 2021 aufgehoben.
-[^19]: Text siehe OS 67, 443.
+[^7]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^8]: LS 131.1.
+[^9]: LS 851.1.
+[^10]: LS 230.
+[^11]: LS 852.1.
+[^12]: Eingefügt durch G vom 25. April 2016 (OS 72, 13; ABl 2014-05-30). In Kraft seit 1. März 2017.
+[^13]: LS 232.351.
+[^14]: LS 211.1.
+[^15]: SR 272.
+[^16]: Fassung gemäss G vom 25. April 2016 (OS 72, 13; ABl 2014-05-30). In Kraft seit 1. März 2017.
+[^17]: SR 831.101.
+[^18]: SR 211.223.11.
+[^19]: Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016. § 74 wird auf den 1. Januar 2021 aufgehoben.
+[^20]: Text siehe OS 67, 443.
