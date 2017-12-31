@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "371.1"
-title: "Kinderzulagengesetz"
+title: "Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/78825/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/78826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15835"
 format: "pdf"
 ---
@@ -13,1041 +13,402 @@ Gesetzessammlung des Kantons St.Gallen
 
 371.1
 
-Kinderzulagengesetz
-vom 11. April 1996 (Stand 1. Januar 2013)
+Einführungsgesetz
+zur Bundesgesetzgebung über die Familienzulagen
+vom 27. Juni 2017 (Stand 1. Januar 2018)
 
-Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft der Regierung vom 28. März 19951 Kenntnis genommen und
+Der Kantonsrat des Kantons St.Gallen
+hat von der Botschaft der Regierung vom 27. September 20161 Kenntnis genommen und
 erlässt
 als Gesetz:2
 
-I. Allgemeine Bestimmungen
-Art. 1*
-
-…
-
-Art. 2*
-
-…
-
-Art. 3*
-
-…
-
-Art. 4*
-
-…
-
-Art. 5*
-
-…
-
-Art. 6*
-
-…
-
-Art. 7*
-
-…
-
-Art. 8*
-
-…
-
-Art. 9*
-
-…
-
-Art. 10*
-
-…
-
-1
-2
+I. Allgemeine Bestimmung
+Art. 1
 
 (1.)
 
-ABl 1995, 1054.
-Abgekürzt KZG. nGS 31–123. Vom Grossen Rat erlassen am 21. Februar 1996; nach unbenützter Referendumsfrist rechtsgültig geworden am 11. April 1996; in Vollzug ab 1. Januar
-1997.
+Geltungsbereich
 
-nGS 44–47
+Dieser Erlass enthält Ausführungsbestimmungen zur Bundesgesetzgebung über
+die Familienzulagen3.
+1
+
+Soweit dieser Erlass keine Regelung enthält, werden sachgemäss angewendet:
+a) das Bundesgesetz über die Familienzulagen vom 24. März 20064;
+b) das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts
+vom 6. Oktober 20005, soweit das Bundesrecht die Anwendbarkeit nicht ausschliesst;
+c) das Bundesgesetz über die Alters- und Hinterlassenenversicherung vom
+20. Dezember 19466.
+2
+
+Die Zulagenordnung für landwirtschaftliche Arbeitnehmerinnen und Arbeitnehmer sowie selbständigerwerbende Landwirtinnen und Landwirte richtet sich nach
+dem Bundesgesetz über die Familienzulagen in der Landwirtschaft vom 20. Juni
+19527.
+3
+
+1
+2
+3
+4
+5
+6
+7
+
+ABl 2016, 2945 ff.
+Abgekürzt EG-FamZG. Vom Kantonsrat erlassen am 25. April 2017; nach unbenützter Referendumsfrist rechtsgültig geworden am 27. Juni 2017; in Vollzug ab 1. Januar 2018.
+SR 836.
+SR 836.2.
+SR 830.1.
+SR 831.10.
+SR 836.1.
+
+nGS 2017-063
 
 371.1
-Art. 11*
 
-…
-
-Art. 12*
-
-…
-
-Art. 13*
-
-…
-
-Art. 14*
-
-…
-
-II. Zulagenordnungen
-1. Arbeitnehmer
-Art. 15*
+II. Zulagenordnung für Erwerbstätige in nichtlandwirtschaftlichen
+Berufen
+1. Organisation
+Art. 2
 
 (2.)
 (2.1.)
 
-Anschluss an eine ausserkantonale Kasse
+Durchführungsorgane
 
-Der Anschluss einer Zweigniederlassung an eine ausserkantonale Familienausgleichskasse bedarf der Bewilligung der Sozialversicherungsanstalt des Kantons
+Durchführungsorgane sind:
+a) die beruflichen und zwischenberuflichen Familienausgleichskassen, soweit sie
+als Durchführungsorgane anerkannt sind;
+b) die von den AHV-Ausgleichskassen geführten Familienausgleichskassen;
+c) die kantonale Familienausgleichskasse.
+1
+
+Art. 3
+
+Berufliche und zwischenberufliche Familienausgleichskassen
+
+Das zuständige Departement anerkennt eine berufliche oder zwischenberufliche
+Familienausgleichskasse als Durchführungsorgan, wenn sie schriftlich erklärt, den
+ordnungsgemässen Vollzug der Familienzulagengesetzgebung sicherzustellen, und
+wenn sie:
+a) von einem oder mehreren Verbänden geführt wird, die zusammen wenigstens
+800 Erwerbstätige in nichtlandwirtschaftlichen Berufen im Kanton erfassen;
+b) von einem oder mehreren Verbänden, deren Tätigkeit sich auf das Gebiet
+mehrerer Kantone erstreckt, geführt wird und insgesamt wenigstens 2'000 Erwerbstätige in nichtlandwirtschaftlichen Berufen erfasst;
+c) von mehreren privaten oder mehreren öffentlichen Betrieben geführt wird,
+die zusammen wenigstens 800 Erwerbstätige in nichtlandwirtschaftlichen
+Berufen beschäftigen.
+1
+
+Es entzieht die Anerkennung auf Gesuch der Familienausgleichskasse oder wenn:
+a) der ordnungsgemässe Vollzug der Familienzulagengesetzgebung nicht mehr
+sichergestellt ist;
+b) die Zahl der Erwerbstätigen während mehr als zwei Jahren unter jener nach
+Abs. 1 Bst. a bis c dieser Bestimmung liegt.
+2
+
+Art. 4
+
+AHV-Ausgleichskassen
+
+AHV-Ausgleichskassen, die eine Familienausgleichskasse führen, melden dem
+zuständigen Departement ihre Tätigkeit als Durchführungsorgan im Kanton
 St.Gallen.
 1
 
-Die Bewilligung wird erteilt, wenn die Abrechnung der in einer Zweigniederlassung beschäftigten Arbeitnehmer über die Familienausgleichskasse erfolgt, bei
-welcher der Hauptsitz angeschlossen ist, und die Leistungen denjenigen nach
-st.gallischer Zulagenordnung entsprechen.
-2
-
-Art. 16*
-
-…
-
-Art. 17*
-
-…
-
-2. Selbständigerwerbende ausserhalb der Landwirtschaf
-Art. 18*
-
-…
-
-Art. 19*
-
-…
-
-Art. 20*
-
-…
-
-3. Landwirte und landwirtschafliche Arbeitnehmer
-Art. 21*
-
-…
-
-Art. 22*
-
-…
-
-2
-
-(2.2.)
-
-(2.3.)
-
-371.1
-Art. 23*
-
-…
-
-Art. 24*
-
-…
-
-Art. 25*
-
-…
-
-III. Organisation
-Art. 26*
-
-(3.)
-
-Durchführungsstellen
-
-Durchführungsstellen sind:
-a) für die Zulagenordnung für Erwerbstätige in nichtlandwirtschaftlichen Berufen die nach Bundesrecht zugelassenen Familienausgleichskassen;
-b) …
-c) für die Zulagenordnung für Landwirte und landwirtschaftliche Arbeitnehmer
-die kantonale Familienausgleichskasse;
-d) für die Zulagenordnung für Nichterwerbstätige die kantonale Familienausgleichskasse.
-1
-
-Art. 27*
-
-Verbands- und Betriebsfamilienausgleichskassen
-
-Das zuständige Departement anerkennt eine Verbands- oder Betriebsfamilienausgleichskasse nach Art. 14 Bst. a des eidgenössischen Familienzulagengesetzes
-vom 24. März 20063 als Durchführungsstelle, wenn sie schriftlich erklärt, für einen
-ordnungsgemässen Vollzug der Kinderzulagengesetzgebung zu sorgen und wenn
-sie:
-a) von einem oder mehreren Verbänden geführt wird, die zusam men wenigstens
-800 Erwerbstätige in nichtlandwirtschaftlichen Berufen im Kanton erfassen;
-b) von einem oder mehreren Verbänden, deren Tätigkeit sich auf das Gebiet
-mehrerer Kantone erstreckt, geführt wird und insgesamt wenigstens 2000 Erwerbstätige in nichtlandwirtschaftlichen Berufen erfasst;
-c) von mehreren privaten oder mehreren öffentlichen Betrieben geführt wird,
-die zusammen wenigstens 800 Arbeitnehmer be schäftigen.
-1
-
-Das zuständige Departement entzieht die Anerkennung:
-1. auf Gesuch der Verbands- oder Betriebsfamilienausgleichskasse;
-2. wenn der ordnungsgemässe Vollzug der Kinderzulagengesetzgebung nicht
-mehr sichergestellt ist.
-2
-
-3
-
-SR 836.2.
-
-3
-
-371.1
-Art. 28*
-
-Kassenzugehörigkeit
-
-Den Verbandsfamilienausgleichskassen gehören die Arbeitgeber und Selbständigerwerbenden an, die Mitglieder eines Gründerverbandes sind. Arbeitgeber und
-Selbständigerwerbende, die mehreren Gründerverbänden angehören, bestimmen,
-welcher Verbandsfamilienausgleichskasse sie sich anschliessen.
-1
-
-Der kantonalen Familienausgleichskasse treten die Arbeitgeber und Selbständigerwerbenden bei, die keiner anerkannten Verbandsfamilienausgleichskasse angehören und keine eigene Betriebsfamilienausgleichskasse führen.
-2
-
-Die kantonale Familienausgleichskasse kontrolliert die Kassenzugehörigkeit der
-Arbeitgeber und Selbständigerwerbenden.
-3
-
-Art. 29*
+Art. 5
 
 Kantonale Familienausgleichskasse
 a) Stellung
 
-Die kantonale Familienausgleichskasse ist eine öffentlichrechtliche Anstalt mit
-eigener Rechtspersönlichkeit und Sitz in St.Gallen.
+Die kantonale Familienausgleichskasse ist eine selbständige öffentlich-rechtliche
+Anstalt mit eigener Rechtspersönlichkeit und Sitz in St.Gallen.
 1
 
-Sie wird von der Sozialversicherungsanstalt des Kantons St.Gallen geführt und
-vergütet dieser die Verwaltungskosten.
 2
 
-Art. 30*
+371.1
+Sie wird von der kantonalen AHV-Ausgleichskasse geführt und vergütet dieser
+die Verwaltungskosten.
+2
+
+Art. 6
 
 b) Organisation
 
-Die Organe der Sozialversicherungsanstalt des Kantons St.Gallen handeln als Organe der kantonalen Familienausgleichskasse. Soweit dieses Gesetz keine Vorschriften enthält, werden die Bestimmungen des Einführungsgesetzes zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung 4 sachgemäss angewendet.
+Die Organe der Sozialversicherungsanstalt des Kantons St.Gallen handeln als Organe der kantonalen Familienausgleichskasse. Soweit dieser Erlass keine Vorschriften enthält, werden die Bestimmungen des Einführungsgesetzes zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung vom
+13. Januar 19948 sachgemäss angewendet.
 1
 
 Der Geschäftsleitung obliegt die unmittelbare Führung der kantonalen Familienausgleichskasse.
 2
 
 Die Verwaltungskommission:
-a) beschliesst Voranschlag und Jahresrechnung. Diese bedürfen der Genehmigung der Regierung;
-b) bestimmt die Einlagen in die Zulagenreserve;
+a) beschliesst Budget und Jahresrechnung;
+b) bestimmt die Einlagen in die Schwankungsreserve;
 c) genehmigt den Jahresbericht.
 3
 
-Art. 31*
-4
-
-4
-
-sGS 350.1.
-
-…
-
-371.1
-Art. 32*
-
-b) Auszahlung der Zulagen
-
-Zulagen zahlen aus:
-a) die Durchführungsstellen der Zulagenordnung für Erwerbstätige in nichtlandwirtschaftlichen Berufen:
-1. an Arbeitnehmer, soweit sie die Auszahlung nicht an die Arbeitgeber
-übertragen;
-2. an Selbständigerwerbende ausserhalb der Landwirtschaft;
-b) die kantonale Familienausgleichskasse an Landwirte und landwirtschaftliche
-Arbeitnehmer sowie an Nichterwerbstätige.
-1
-
-IV. Finanzierung
-1. Erwerbstätige in nichtlandwirtschaflichen Berufen*
-Art. 33*
-
-(4.)
-(4.1.)
-
-Beiträge
-
-Die Arbeitgeber und Selbständigerwerbenden entrichten Beiträge zur Finanzierung des Mittelbedarfs der Durchführungsstelle. Die Beiträge werden den Arbeitnehmern nicht belastet.
-1
-
-Der Mittelbedarf ergibt sich aus:
-a) Zulagenzahlungen;
-b) Verwaltungskosten der Durchführungsstelle;
-c) Einlagen in die vom zuständigen Organ der Durchführungsstelle festzulegende Zulagenreserve;
-d) Abgabe zum Ausgleich der Lasten.
-2
-
-3
-
-…
-
-Für Arbeitgeber und Selbständigerwerbende können abweichende Beitragssätze
-festgelegt werden.
-4
-
-Art. 34*
-
-Lastenausgleich für Zulagen an Arbeitnehmende und Selbständigerwerbende
-a) Ausgleichsabgabe
-
-Die Durchführungsstellen der Zulagenordnung für Erwerbstätige in nichtlandwirtschaftlichen Berufen entrichten eine jährliche Abgabe zum Ausgleich der Lasten für Zulagen sowohl an Arbeitnehmende als auch an Selbständigerwerbende.
-Dabei wird ein eigenständiger Lastenausgleich sowohl für die Arbeitnehmenden
-als auch die Selbständigerwerbenden errichtet.
-1
-
-5
-
-371.1
-Das zuständige Departement 5 setzt die Höhe der Ausgleichsabgabe fest. Sie übersteigt 0,3 Prozent der nach Art. 16 des Bundesgesetzes über die Familienzulagen
-vom 24. März 20066 beitragspflichtigen Einkommen nicht.
-2
-
-Art. 35*
-
-b) Ausgleichsbeitrag
-
-Durchführungsstellen der Zulagenordnung für Erwerbstätige in nichtlandwirtschaftlichen Berufen, die eine Mehrbelastung aus den Zulagen für Arbeitnehmende oder für Selbständigerwerbende aufweisen, erhalten einen jährlichen Ausgleichsbeitrag.
-1
-
-Als Mehrbelastung gelten die Aufwendungen der Durchführungsstelle für die gesetzlichen Mindestzulagen, soweit sie den Durchschnitt aller Durchführungsstellen
-um 10 Prozent der nach Art. 16 des Bundesgesetzes über die Familienzulagen vom
-24. März 20067 beitragspflichtigen Einkommen übersteigen.
-2
-
-Ausgleichsbeiträge werden an Durchführungsstellen ausgerichtet, deren Vermögen nicht über dem Beitrag der jährlichen Zulagenzahlungen liegt. Der Ausgleichsbeitrag ist nicht höher als die Mehrbelastung.
-3
-
-Art. 36*
-
-c) Durchführung
-
-Die Sozialversicherungsanstalt erhebt die Ausgleichsabgaben und richtet die Ausgleichsbeiträge gestützt auf die Zahlen des Vorjahres aus.
-1
-
-Deckt der Ertrag aus der Ausgleichsabgabe die Mehrbelastung nicht, wird er unter die beitragsberechtigten Durchführungsstellen im Verhältnis ihrer Mehrbelastung aufgeteilt.
-2
-
-Art. 37*
-
-…
-
-Selbständigerwerbende ausserhalb der Landwirtschaf
-Art. 38*
-
-…
-
-Art. 39*
-
-…
-
-3. Landwirte und landwirtschafliche Arbeitnehmer
-Art. 40*
-
-5
-6
-7
-
-6
-
-…
-
-Departement des Innern.
-SR 831.1.
-SR 836.2.
-
-(4. 2.)
-
-(4.3.)
-
-371.1
-Art. 41*
-
-…
-
-V. Aufsicht und Verfahren
-Art. 42*
-
-(5.)
+Art. 7
 
 Aufsicht
 
-Das zuständige Departement beaufsichtigt die Verbands- und Betriebsfamilienausgleichskassen, die als Durchführungsstellen anerkannt sind, sowie die im
-Kanton tätigen von AHV-Ausgleichskassen geführten Familienausgleichskassen.
-Es erlässt die erforderlichen Weisungen.
+Das zuständige Departement beaufsichtigt die als Durchführungsorgane anerkannten beruflichen und zwischenberuflichen sowie die von AHV-Ausgleichskassen geführten Familienausgleichskassen. Es erlässt die erforderlichen Weisungen.
 1
 
-Die Verbands- und Betriebsfamilienausgleichskassen sowie die im Kanton tätigen
-von AHV-Ausgleichskassen geführten Familienausgleichskassen:
-a) reichen jährlich Jahresrechnung, Jahresbericht sowie Bericht der Kontrollstelle
-ein;
+Die Familienausgleichskassen:
+a) reichen jährlich Jahresrechnung und Jahresbericht sowie Bericht der Kontrollstelle ein;
 b) legen auf Verlangen weitere Unterlagen vor;
 c) gewähren Einsicht in Akten.
 2
 
-Art. 43*
+2. Kassenzugehörigkeit
+Art. 8
 
-Auskunfts- und Meldepflicht
+(2.2.)
 
-Wer Zulagen beansprucht oder bezieht oder als Arbeitgeber der Zulagenordnung
-für Arbeitnehmer unterstellt ist:
-a) erteilt den Durchführungsstellen über die massgebenden Verhältnisse wahrheitsgetreu und vollständig Auskunft;
-b) meldet den Durchführungsstellen Tatsachen, die den Anspruch auf Zulagen
-oder deren Berechnung verändern.
+Grundsatz
+
+Die Zugehörigkeit zu einer Familienausgleichskasse richtet sich grundsätzlich
+nach der bereits bestehenden Mitgliedschaft bei einer AHV-Ausgleichskasse.
 1
 
-Die von den AHV-Ausgleichskassen geführten Familienausgleichskassen, die im
-Kanton St.Gallen tätig sein wollen, melden sich beim Departement des Innern an.
+Führt die jeweilige AHV-Ausgleichskasse keine eigene Familienausgleichskasse
+im Kanton und sind Arbeitgebende oder Selbständigerwerbende Mitglied eines
+Verbands, der eine Familienausgleichskasse nach Art. 3 dieses Erlasses führt,
+schliessen sie sich dieser an.
 2
 
-Art. 44
+3
 
-Schweigepflicht
+8
 
-Die für die Durchführung dieses Gesetzes zuständigen Organe sind zur Verschwiegenheit verpflichtet.
-1
+In allen anderen Fällen ist die kantonale Familienausgleichskasse zuständig.
+sGS 350.1.
 
-Art. 45*
-
-…
-
-Art. 46*
-
-…
-
-7
+3
 
 371.1
-Art. 47*
+Die kantonale Familienausgleichskasse kontrolliert die Kassenzugehörigkeit von
+Arbeitgebenden und Selbständigerwerbenden.
+4
 
-Ergänzendes Recht
+Art. 9
 
-Soweit dieses Gesetz keine Regelung enthält, werden die Bestimmungen der Bundesgesetzgebung über die Familienzulagen, über die Alters- und Hinterlassenenversicherung und über den allgemeinen Teil des Sozialversicherungsrechts sachgemäss angewendet.
+Anschluss an eine ausserkantonale Familienausgleichskasse
+
+Der Anschluss einer Zweigniederlassung an eine ausserkantonale Familienausgleichskasse bedarf der Bewilligung der kantonalen Familienausgleichskasse.
 1
 
-VI. Schlussbestimmungen
-Art. 48*
+Die Bewilligung wird erteilt, wenn:
+a) die Leistungen denjenigen der st.gallischen Zulagenordnung entsprechen;
+b) die Abrechnung der in einer Zweigniederlassung beschäftigten Arbeitnehmerinnen und Arbeitnehmer über die Familienausgleichskasse erfolgt, bei welcher der Hauptsitz angeschlossen ist.
+2
 
-…
+Art. 10
 
-Art. 49
+Auszahlung der Zulagen
 
-Vollzugsvorschriften
-
-(6.)
-
-Die Regierung erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.
+Die Zulagen werden ausbezahlt:
+a) den Arbeitnehmerinnen und Arbeitnehmern durch die Arbeitgeberin oder
+den Arbeitgeber, soweit nicht die Familienausgleichskasse die Auszahlung besorgt;
+b) den Selbständigerwerbenden durch die Familienausgleichskasse.
 1
 
-Art. 50
+Art. 11
 
-8
+Abrechnungsstellen
 
-Art. 51
+Die kantonale Familienausgleichskasse kann den AHV-Ausgleichskassen, die
+keine Familienausgleichskasse im Kanton führen, auf Gesuch hin die Erhebung der
+Beiträge sowie die Feststellung des Anspruchs auf Familienzulagen übertragen.
+1
 
-9
+3. Finanzierung
+Art. 12
 
-Art. 52
+(2.3.)
 
-Aufhebung bisherigen Rechts
+Beitragspflicht
+
+Arbeitgebende und Selbständigerwerbende entrichten Beiträge zur Finanzierung
+des Mittelbedarfs der Familienausgleichskasse. Die Beiträge werden den Arbeitnehmerinnen und Arbeitnehmern nicht belastet.
+1
+
+Der Mittelbedarf ergibt sich aus:
+a) den Zulagenzahlungen;
+b) den Verwaltungskosten;
+c) den Einlagen in die Schwankungsreserve;
+d) der Ausgleichsabgabe.
+2
+
+Die Familienausgleichskasse legt für die angeschlossenen Beitragspflichtigen
+einen einheitlichen Beitragssatz fest. Für Selbständigerwerbende kann ein abweichender Beitragssatz bestimmt werden.
+3
+
+4
+
+371.1
+Art. 13
+
+Lastenausgleich
+a) Grundsatz
+
+Für den Ausgleich der Lasten der Familienausgleichskassen aus den Zulagenzahlungen bestehen:
+a) der Lastenausgleich für Zulagen an Arbeitnehmerinnen und Arbeitnehmer;
+b) der Lastenausgleich für Zulagen an Selbständigerwerbende.
+1
+
+Ausgleichsbeitrag und Ausgleichsabgabe werden für jeden Lastenausgleich gesondert ermittelt.
+2
+
+Art. 14
+
+b) Ausgleichsbeitrag
+
+Die Familienausgleichskassen, die eine Mehrbelastung aus den Zulagenzahlungen
+an Arbeitnehmerinnen und Arbeitnehmer oder an Selbständigerwerbende aufweisen, erhalten einen jährlichen Ausgleichsbeitrag.
+1
+
+Als Mehrbelastung gelten die gewichteten Aufwendungen für die gesetzlichen
+Mindestzulagen, soweit sie die gewichteten durchschnittlichen Aufwendungen aller Familienausgleichskassen um wenigstens 10 Prozent übersteigen. Die Gewichtung wird jeweils gestützt auf die nach Art. 16 des Bundesgesetzes über die Familienzulagen vom 24. März 20069 beitragspflichtigen Einkommen vorgenommen.
+2
+
+Der Ausgleichsbeitrag wird ausgerichtet, wenn das Vermögen der Familienausgleichskasse nicht über dem Betrag der jährlichen Zulagenzahlungen liegt. Der
+Ausgleichsbeitrag ist nicht höher als die Mehrbelastung.
+3
+
+Art. 15
+
+c) Ausgleichsabgabe
 
 1
 
-Das Kinderzulagengesetz vom 20. Juni 197510 wird aufgehoben.
+Die Familienausgleichskassen entrichten eine jährliche Ausgleichsabgabe.
 
-Art. 53
+2
+
+Das zuständige Departement setzt die Höhe der Ausgleichsabgabe fest.
+
+Die Ausgleichsabgabe übersteigt 0,3 Prozent der nach Art. 16 des Bundesgesetzes
+über die Familienzulagen vom 24. März 2006 10 beitragspflichtigen Einkommen
+nicht.
+3
+
+Art. 16
+
+d) Vollzug
+
+Die vom zuständigen Departement bezeichnete Stelle erhebt die Ausgleichsabgaben und richtet die Ausgleichsbeiträge gestützt auf die Zahlen des Vorjahres aus.
 1
 
-Vollzugsbeginn
-
-Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
-
-Übergangsbestimmung des VI. Nachtrags vom 27. November 201211
-II.
-1. Die kantonale Familienausgleichskasse übernimmt am 1. Januar 2013 die Familienausgleichskasse für Selbständigerwerbende. Sie tritt in sämtliche Rechtsverhältnisse der Familienausgleichskasse für Selbständigerwerbende ein.
-2. Die Reserven der Familienausgleichskasse für Selbständigerwerbende werden
-am 31. Dezember 2012 übertragen:
-a) zu einem Fünftel an die kantonale Familienausgleichskasse zur Deckung der bis
-am 31. Dezember 2012 begründeten Ansprüche von Selbständigerwerbenden;
-b) zu vier Fünfteln im Verhältnis der durchschnittlichen Beitragszahlen der
-8
 9
 10
-11
 
-8
+SR 836.2.
+SR 836.2.
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 28–65 (sGS 371.1).
-nGS 48–35.
+5
 
 371.1
-Jahre 2011 und 2012 an die Durchführungsstellen der Zulagenordnung für Erwerbstätige ausserhalb der Landwirtschaft.
-Der nach Deckung der Ansprüche nach Abs. 1 Bst. a dieser Bestimmung verbleibende Anteil der Reserven wird am 31. Dezember 2017 im Verhältnis nach Abs. 1
-Bst. b dieser Bestimmung an die Durchführungsstellen der Zulagenordnung für
-Erwerbstätige ausserhalb der Landwirtschaft übertragen.
+Deckt der Ertrag aus den Ausgleichsabgaben die Summe aller Mehrbelastungen
+nicht, wird er unter die beitragsberechtigten Familienausgleichskassen im Verhältnis ihrer Mehrbelastung aufgeteilt und wird der Ausgleichsbeitrag entsprechend
+gekürzt.
+2
 
-9
+III. Zulagenordnung für Nichterwerbstätige
+Art. 17
+
+(3)
+
+Durchführung
+
+Die Durchführung der Zulagenordnung für Nichterwerbstätige richtet sich nach
+Art. 19 und 20 des Bundesgesetzes über die Familienzulagen vom 24. März 200611.
+1
+
+Die kantonale Familienausgleichskasse ist Durchführungsorgan. Sie besorgt die
+Auszahlung der Zulagen.
+2
+
+IV. Schlussbestimmungen
+Art. 18
+
+(4.)
+
+Übergangsbestimmungen
+a) bestehende Familienausgleichskassen
+
+Die als Durchführungsstellen nach dem Kinderzulagengesetz vom 11. April 1996
+anerkannten und bei Vollzugsbeginn dieses Erlasses tätigen Verbands- und
+Betriebsfamilienausgleichskassen gelten als anerkannte Durchführungsorgane
+nach Art. 2 Bst. a und Art. 3 dieses Erlasses.
+1
+
+Die bei Vollzugsbeginn dieses Erlasses von AHV-Ausgleichskassen geführten Familienausgleichskassen gelten als gemeldete Durchführungsorgane nach Art. 4
+dieses Erlasses.
+2
+
+Art. 19
+
+b) Anschluss an ausserkantonale Familienausgleichskassen
+
+Die vor Vollzugsbeginn dieses Erlasses nach Art. 15 des Kinderzulagengesetzes
+vom 11. April 1996 erteilte Bewilligung zum Anschluss einer Zweigniederlassung
+an eine ausserkantonale Familienausgleichskasse gilt als Bewilligung nach Art. 9
+dieses Erlasses.
+1
+
+11
+
+6
+
+SR 836.2.
+
+371.1
+Art. 20
+
+c) Übernahme der Familienausgleichskasse für Selbständigerwerbende
+
+Abschnitt II des VI. Nachtrags zum Kinderzulagengesetz vom 27. November
+201212 betreffend die Übernahme der Familienausgleichskasse für Selbständigerwerbende durch die kantonale Familienausgleichskasse bleibt bis am 1. Januar
+2018 in Vollzug.
+1
+
+12
+
+nGS 48–35.
+
+7
 
 371.1
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Art. 9
-Art. 10
-Art. 11
-Art. 12
-Art. 13
-Art. 14
-Art. 15
-Art. 16
-Art. 17
-Art. 18
-Art. 19
-Art. 20
-Art. 21
-Art. 22
-Art. 23
-Art. 24
-Art. 25
-Art. 26
-Art. 26
-Art. 27
-Art. 28
-Art. 29
-Art. 30
-Art. 31
-Art. 32
-Gliederungstitel 4.1.
-Art. 33
-Art. 34
-Art. 35
-Art. 36
-
-10
 
 Änderungstyp
 Grunderlass
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
-44–47
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-48–35
-44–4
-48–35
-48–35
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44-46
-48–35
-48–35
-48–35
-48–35
-48–35
-44–46
-48–35
-48-35
-48–35
-48–35
-48–35
-37-89
+2017-063
 
-Erlassdatum
-11.04.1996
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-27.11.2012
-20.01.2009
-27.11.2012
-27.11.2012
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-20.01.2009
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-07.11.2002
-
-Vollzugsbeginn
-01.01.1997
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
-keine Angabe
-01.01.2013
-01.01.2013
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-keine Angabe
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-keine Angabe
-
-371.1
-Bestimmung
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-Art. 42
-Art. 43
-Art. 45
-Art. 46
-Art. 47
-Art. 48
-
-Änderungstyp
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-
-nGS-Fundstelle
-44–46
-48–35
-48–35
-44–46
-44–46
-48–35
-44–46
-44–46
-44–46
-44–46
-44–46
-
-Erlassdatum
-20.01.2009
-27.11.2012
-27.11.2012
-20.01.2009
-20.01.2009
-27.11.2012
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Änderungstyp
-Grunderlass
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-
-nGS-Fundstelle
-44–47
-37-89
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–4
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44-46
-44–46
-44–46
+Erlassdatum Vollzugsbeginn
+27.06.2017
+01.01.2018
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-11.04.1996
-07.11.2002
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
+Erlassdatum Vollzugsbeginn
+27.06.2017
+01.01.2018
 
-Vollzugsbeginn
-01.01.1997
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+8
 
 Bestimmung
 Erlass
-Art. 36
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Art. 9
-Art. 10
-Art. 11
-Art. 12
-Art. 13
-Art. 14
-Art. 15
-Art. 17
-Art. 20
-Art. 21
-Art. 22
-Art. 23
-Art. 24
-Art. 25
-Art. 26
-Art. 31
-Art. 37
-
-11
-
-371.1
-Erlassdatum
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-20.01.2009
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-
-12
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-keine Angabe
-keine Angabe
-01.01.2013
-
-Bestimmung
-Art. 40
-Art. 41
-Art. 43
-Art. 45
-Art. 46
-Art. 47
-Art. 48
-Art. 16
-Art. 18
-Art. 19
-Art. 26
-Art. 27
-Art. 28
-Art. 29
-Art. 30
-Art. 32
-Gliederungstitel 4.1.
-Art. 33
-Art. 34
-Art. 35
-Art. 38
-Art. 39
-Art. 42
 
 Änderungstyp
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
+Grunderlass
 
 nGS-Fundstelle
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-44–46
-48–35
-48–35
-48–35
-48–35
-48–35
-48–35
-48–35
-48–35
-48–35
-48-35
-48–35
-48–35
-48–35
-48–35
-48–35
-48–35
+2017-063
