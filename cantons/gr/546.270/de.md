@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/44463/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/44469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsbestimmungen zum kantonalen
 Unterstützungsgesetz * (ABzUG)
-Vom 8. November 2005 (Stand 1. Januar 2017)
+Vom 8. November 2005 (Stand 1. Januar 2018)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) und Art. 18 des kantonalen Unterstützungsgesetzes2)
 von der Regierung erlassen am 8. November 2005
@@ -328,8 +328,9 @@ und Zivilrecht leben;
 b)
 vorübergehende Betreuung und Unterbringung von anerkannten Flüchtlingen
 im Rahmen des Resettlements des Bundes;
-c)
-Wohnungsvermittlung für anerkannte und vorläufig aufgenommene Flüchtlinge.
+c) * Wohnungsvermittlung für anerkannte und vorläufig aufgenommene Flüchtlinge;
+d) * Finanzierung von Reisekosten bei Integrationsmassnahmen für anerkannte
+und vorläufig aufgenommene Flüchtlinge.
 Art. 12d *
 Periodische Prüfung
 1
@@ -340,10 +341,15 @@ Art. 13
 Schluss- und Übergangsbestimmung *
 1
 Diese Ausführungsbestimmungen treten am 1. Januar 2006 in Kraft.
-2
-Laufende Unterstützungsfälle sind ab 1. April 2016 nach den ab 1. Januar 2016 geltenden Bestimmungen abzuwickeln. *
 
 6
+
+546.270
+2
+
+Laufende Unterstützungsfälle sind ab 1. April 2016 nach den ab 1. Januar 2016 geltenden Bestimmungen abzuwickeln. *
+
+7
 
 546.270
 
@@ -413,6 +419,8 @@ Inkrafttreten
 24.01.2017
 24.01.2017
 24.01.2017
+06.02.2018
+06.02.2018
 
 01.01.2016
 01.01.2016
@@ -431,6 +439,10 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
+
+8
 
 Element
 Erlass
@@ -474,6 +486,8 @@ Art. 12a
 Art. 12b
 Art. 12c
 Art. 12d
+Art. 12c Abs. 1, c)
+Art. 12c Abs. 1, d)
 
 Änderung
 Erstfassung
@@ -525,6 +539,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
 
 2015-048
 2015-048
@@ -543,8 +559,8 @@ eingefügt
 2017-001
 2017-001
 2017-001
-
-7
+2018-001
+2018-001
 
 546.270
 
@@ -588,11 +604,11 @@ Titel 2.
 Art. 12a
 Art. 12b
 Art. 12c
+Art. 12c Abs. 1, c)
+Art. 12c Abs. 1, d)
 Art. 12d
 Art. 13
 Art. 13 Abs. 2
-
-8
 
 Beschluss
 08.11.2005
@@ -663,6 +679,8 @@ eingefügt
 24.01.2017
 24.01.2017
 24.01.2017
+06.02.2018
+06.02.2018
 24.01.2017
 15.12.2015
 15.12.2015
@@ -694,6 +712,8 @@ eingefügt
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
 01.01.2017
 01.01.2016
 01.01.2016
@@ -725,6 +745,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
 eingefügt
 Titel geändert
 geändert
@@ -743,6 +765,10 @@ geändert
 2017-001
 2017-001
 2017-001
+2018-001
+2018-001
 2017-001
 2015-048
 2015-048
+
+9
