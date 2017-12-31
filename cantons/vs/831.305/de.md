@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.305"
 title: "Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/831.305/versions/2139/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/831.305/versions/2425/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19389"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Vergütung von Krankheits- und Behinderungskosten bei den
 
 (RKEL)
 
-vom 27.02.2008 (Stand 01.01.2014)
+vom 27.02.2008 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -120,6 +120,12 @@ beschliesst:
 
 <sup>2</sup> Die Begrenzung der Kosten für den Aufenthalt in einem Heim oder Spital laut Artikel 5 Absatz 3 AGELG gilt sinngemäss auch für den vorübergehenden Aufenthalt in einem Kurzaufenthaltsbett.
 
+###### Art. 12b \* Kosten bei Aufenthalt in einem Wartebett in Alters- und Pflegeheimen (APH)
+
+<sup>1</sup> Die Kosten für den Aufenthalt in einem vom Kanton bewilligten Wartebett in einem APH werden, nach Abzug eines angemessenen Betrages für den Lebensunterhalt, vergütet.
+
+<sup>2</sup> Die Begrenzung der Kosten für den Aufenthalt in einem Heim oder Spital laut Artikel 5 Absatz 3 AGELG gilt sinngemäss auch für den Aufenthalt in einem Wartebett eines APH.
+
 ###### Art. 13 \* Kosten für Erholungskuren
 
 <sup>1</sup> Kosten für ärztlich verordnete Erholungskuren werden nach Abzug eines angemessenen Betrages für den Lebensunterhalt vergütet, wenn:
@@ -131,26 +137,26 @@ beschliesst:
 
 ###### Art. 14 Kosten für Hilfe, Pflege und Betreuung zu Hause
 
-<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung, die infolge Alter, Invalidität, Unfall oder Krankheit notwendig ist und von öffentlichen oder gemeinnützigen Trägern erbracht wird, werden vergütet.
+<sup>1</sup> Vergütet werden Kosten für Hilfe, Pflege und Betreuung, die infolge Alter, Invalidität, Unfall oder Krankheit notwendig ist und von den vom Kanton anerkannten Institutionen erbracht wird. \*
 
 <sup>2</sup> Bei einem nach den Einkommens- oder Vermögensverhältnissen abgestuften Tarif wird nur der tiefste Tarif angerechnet.
 
 <sup>3</sup> Die Kosten für durch Dritte geleistete Hilfe, Pflege und Betreuung können nur auf der Basis einer ausführlichen Bescheinigung des Arztes vergütet werden. \*
 
-<sup>4</sup> Kosten für Leistungen privater Träger werden vergütet, soweit sie den Kosten öffentlicher oder gemeinnütziger Träger entsprechen.
+<sup>4</sup> Kosten für Leistungen privater Träger werden vergütet, soweit sie den Kosten einer vom Kanton anerkannten Institution entsprechen. \*
 
 <sup>5</sup> Zu Hause wohnenden Bezügern einer Hilflosenentschädigung werden ausgewiesene Kosten für die notwendige Hilfe und Betreuung im Haushalt bis höchstens 4'800 Franken pro Kalenderjahr vergütet, wenn die Hilfe von einer Person erbracht wird, welche: \*
 
 - a) \* nicht im gleichen Haushalt lebt, oder
-- b) \* nicht über eine anerkannte Spitex-Organisation eingesetzt wird.
+- b) \* nicht von einer vom Kanton anerkannten Institution eingesetzt wird.
 
 <sup>6</sup> Bei einer Vergütung nach Absatz 5 werden Kosten bis höchstens 25 Franken pro Stunde berücksichtigt.
 
 ###### Art. 15 Kosten für direkt angestelltes Pflegepersonal
 
-<sup>1</sup> Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezügern einer Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit nur für den Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitex-Organisation im Sinne von Artikel 51 KVV erbracht werden kann.
+<sup>1</sup> Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezügern einer Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit nur für den Teil der Pflege und Betreuung vergütet, der nicht durch eine vom Kanton anerkannte Institution im Sinne von Artikel 51 KVV erbracht werden kann. \*
 
-<sup>2</sup> Eine vom Kanton bezeichnete Stelle legt die Pflege und Betreuung, die im konkreten Fall nicht von einer anerkannten Spitex-Organisation erbracht werden kann, und das Anforderungsprofil der anzustellenden Person fest. Wird die zuständige Stelle nicht beigezogen oder werden deren Vorgaben nicht eingehalten, so werden die Kosten nicht vergütet.
+<sup>2</sup> Eine vom Kanton bezeichnete Stelle legt die Pflege und Betreuung, die im konkreten Fall nicht von einer vom Kanton anerkannten Institution erbracht werden kann, und das Anforderungsprofil der anzustellenden Person fest. Wird die zuständige Stelle nicht beigezogen oder werden deren Vorgaben nicht eingehalten, so werden die Kosten nicht vergütet. \*
 
 <sup>3</sup> Kosten nach Absatz 1 werden nur vergütet, wenn die pflegende Person: \*
 
@@ -176,7 +182,7 @@ beschliesst:
 
 - a) sich die Rentnerin oder der Rentner halbtags, das heisst zwischen zwei und fünf Stunden pro Tag dort aufhält;
 - b) sich die Rentnerin oder der Rentner den ganzen Tag, das heisst mehr als fünf Stunden pro Tag dort aufhält; und
-- c) die Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten Träger betrieben wird.
+- c) \* die Tagesstruktur von einer vom Kanton anerkannten Institution betrieben wird.
 
 <sup>2</sup> Für IV-Rentnerinnen und -Rentner werden Kosten bis höchstens 45 Franken pro Tag bei einem ganztätigen Aufenthalt und höchstens 15 Franken bei einem halbtätigen Aufenthalt in der Tagesstruktur angerechnet.
 
@@ -341,7 +347,7 @@ beschliesst:
 
 <sup>2</sup> Anpassungen der Wohnung:
 
-- a) Treppenlift: Berücksichtigt werden nur die Kosten für das Material und die Montage eines Treppenlifts, sofern es der behinderten Person infolge der Behinderung nicht mehr möglich ist, die Treppe zu benutzten;
+- a) \* Treppenlift: Berücksichtigt werden nur die Kosten für das Material und die Montage eines Treppenlifts, sofern es der behinderten Person infolge der Behinderung nicht mehr möglich ist, die Treppe zu benutzten. Eine Kostenübernahme für diese Wohnungsanpassung darf nur erfolgen, sofern nicht bereits ein elektrischer Treppensteiger vorhanden ist oder Kosten für einen elektrischen Treppensteiger, in den letzten 5 Jahren, im Rahmen der Ergänzungsleistungen vergütet wurden;
 - b) Handlauf: Berücksichtigt werden nur die Kosten für das Material und die Montage des Handlaufs;
 - c) Dusche: Berücksichtigt werden nur die Kosten für das Material und die Montage einer Dusche, sofern damit eine vorhandene Badewanne ersetzt wird und die Badewanne von der behinderten Person infolge der Behinderung nicht mehr genutzt werden konnte.
 
@@ -355,7 +361,8 @@ beschliesst:
 - f) Telealarm (Miete oder Kauf);
 - g) Bettbogen;
 - h) Lichtsignalanlage für Schwerhörige;
-- i) Lagerungskissen.
+- i) \* Lagerungskissen;
+- j) \* Elektrischer Treppensteiger: Eine Kostenübernahme für dieses Hilfsmittel darf nur erfolgen, sofern nicht bereits ein Treppenlift vorhanden ist oder Kosten für einen Treppenlift bereits früher im Rahmen der Ergänzungsleistungen vergütet wurden.
 
 CSW BO/Abl. 15/2008
 
@@ -402,6 +409,16 @@ CSW BO/Abl. 15/2008
 | 30.10.2013 | 01.01.2014 | Art. 23 | totalrevidiert | BO/Abl. 45/2013 |
 | 30.10.2013 | 01.01.2014 | Art. 24 | totalrevidiert | BO/Abl. 45/2013 |
 | 30.10.2013 | 01.01.2014 | Art. 25 | totalrevidiert | BO/Abl. 45/2013 |
+| 20.12.2017 | 01.01.2018 | Art. 14 Abs. 1 | geändert | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. 14 Abs. 4 | geändert | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. 14 Abs. 5, b) | geändert | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. 15 Abs. 1 | geändert | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. 15 Abs. 2 | geändert | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. 17 Abs. 1, c) | geändert | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A2-1 Abs. 2, a) | geändert | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A2-1 Abs. 3, i) | geändert | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A2-1 Abs. 3, j) | eingefügt | BO/Abl. 52/2017 |
+| 11.04.2018 | 01.01.2018 | Art. 12b | eingefügt | BO/Abl. 16/2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -419,11 +436,17 @@ CSW BO/Abl. 15/2008
 | Art. 11 Abs. 1 | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
 | Art. 12 Abs. 1 | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
 | Art. 12a | 30.10.2013 | 01.01.2014 | eingefügt | BO/Abl. 45/2013 |
+| Art. 12b | 11.04.2018 | 01.01.2018 | eingefügt | BO/Abl. 16/2018 |
 | Art. 13 | 30.10.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 45/2013 |
+| Art. 14 Abs. 1 | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. 14 Abs. 3 | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
+| Art. 14 Abs. 4 | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. 14 Abs. 5 | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
 | Art. 14 Abs. 5, a) | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
 | Art. 14 Abs. 5, b) | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
+| Art. 14 Abs. 5, b) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
+| Art. 15 Abs. 1 | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
+| Art. 15 Abs. 2 | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. 15 Abs. 3 | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
 | Art. 15 Abs. 3, a) | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
 | Art. 15 Abs. 3, b) | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
@@ -435,6 +458,7 @@ CSW BO/Abl. 15/2008
 | Art. 16 Abs. 2 | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
 | Art. 16 Abs. 3 | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
 | Art. 17 | 30.10.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 45/2013 |
+| Art. 17 Abs. 1, c) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. 17a | 30.10.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 45/2013 |
 | Art. 18 Abs. 3 | 30.10.2013 | 01.01.2014 | aufgehoben | BO/Abl. 45/2013 |
 | Art. 18a | 30.10.2013 | 01.01.2014 | eingefügt | BO/Abl. 45/2013 |
@@ -446,3 +470,6 @@ CSW BO/Abl. 15/2008
 | Art. 23 | 30.10.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 45/2013 |
 | Art. 24 | 30.10.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 45/2013 |
 | Art. 25 | 30.10.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 45/2013 |
+| Art. A2-1 Abs. 2, a) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
+| Art. A2-1 Abs. 3, i) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
+| Art. A2-1 Abs. 3, j) | 20.12.2017 | 01.01.2018 | eingefügt | BO/Abl. 52/2017 |

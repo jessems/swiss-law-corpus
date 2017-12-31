@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.305"
 title: "Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "fr"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/831.305/versions/2139/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/831.305/versions/2425/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19389"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>relatif au remboursement des frais de maladie et des frais résult
 
 (RMPC)
 
-du 27.02.2008 (état 01.01.2014)
+du 27.02.2008 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -120,6 +120,12 @@ arrête:
 
 <sup>2</sup> La limitation des coûts lors de séjours dans un home ou dans un hôpital prévue à l'article 5 alinéa 3 LALPC s'applique par analogie aussi en cas de placement temporaire dans des lits de court séjour.
 
+###### Art. 12b \* Frais de séjour en lit d'attente en établissements médico-sociaux (EMS)
+
+<sup>1</sup> Les frais pour le séjour dans un lit d’attente en EMS reconnu par le canton sont remboursés sous déduction d'un montant approprié pour l'entretien.
+
+<sup>2</sup> La limitation des coûts lors de séjours en home ou dans un hôpital prévue à l'article 5 alinéa 3 LALPC s'applique par analogie aussi en cas de placement dans un lit d'attente en EMS.
+
 ###### Art. 13 \* Frais se rapportant à des cures
 
 <sup>1</sup> Les frais afférents à des cures prescrites par le médecin sont remboursés, après déduction d'un montant approprié pour les frais d'entretien:
@@ -131,26 +137,26 @@ arrête:
 
 ###### Art. 14 Frais d'aide, de soins et de tâches d'assistance à domicile
 
-<sup>1</sup> Les frais d'aide, de soins et de tâches d'assistance rendus nécessaires en raison de l'âge, de l'invalidité, d'un accident ou de la maladie et dispensés par des services publics ou reconnus d'utilité publique sont remboursés.
+<sup>1</sup> Les frais d'aide, de soins et de tâches d'assistance rendus nécessaires en raison de l'âge, de l'invalidité, d'un accident ou de la maladie et dispensés par les institutions reconnues par le canton sont remboursés. \*
 
 <sup>2</sup> En présence d'un tarif échelonné selon les conditions de revenu et de fortune, seul le tarif le plus bas est pris en compte.
 
 <sup>3</sup> Les prestations d'aide, de soins et d'assistance fournies par des tiers peuvent être remboursées seulement sur la base d'un certificat médical détaillé. \*
 
-<sup>4</sup> Les frais d'aide ainsi que les frais découlant de soins et de tâches d'assistance dispensés par des institutions privées sont remboursés dans la mesure où ils correspondent aux frais encourus dans un établissement public ou reconnu d'utilité publique.
+<sup>4</sup> Les frais d'aide ainsi que les frais découlant de soins et de tâches d'assistance dispensés par des institutions privées sont remboursés dans la mesure où ils correspondent aux frais encourus dans une institution reconnue par le canton. \*
 
 <sup>5</sup> Pour les personnes vivant à domicile au bénéfice d'une allocation pour impotent, les frais, dûment établis, inhérents à l'aide nécessaire ainsi qu'aux tâches d'assistance apportées dans la tenue du ménage sont remboursés jusqu'à concurrence de 4'800 francs par année civile au plus si les prestations considérées sont fournies par une personne: \*
 
 - a) \* ne vivant pas dans le même ménage, ou
-- b) \* engagée par une organisation Spitex non reconnue.
+- b) \* qui n'est pas engagée par une institution reconnue par le canton.
 
 <sup>6</sup> Lors d'un remboursement au sens de l'alinéa 5, les frais facturés peuvent être pris en compte jusqu'à concurrence de 25 francs l'heure au maximum.
 
 ###### Art. 15 Frais pour le personnel soignant engagé directement
 
-<sup>1</sup> Les frais pour le personnel soignant engagé directement ne sont remboursés aux bénéficiaires d'une allocation pour impotent de degré moyen ou grave vivant à domicile que jusqu'à concurrence des frais pour des soins et des tâches d'assistance qui ne peuvent être assumés par une organisation Spitex reconnue au sens de l'article 51 OAMal.
+<sup>1</sup> Les frais pour le personnel soignant engagé directement ne sont remboursés aux bénéficiaires d'une allocation pour impotent de degré moyen ou grave vivant à domicile que jusqu'à concurrence des frais pour des soins et des tâches d'assistance qui ne peuvent être assumés par une institution reconnue par le canton au sens de l'article 51 OAMal. \*
 
-<sup>2</sup> Le service de l'action sociale est l'organe compétent désigné par le canton pour déterminer la part des soins et des tâches d'assistance qui ne peut, dans un cas concret, être assumée par une organisation Spitex reconnue, ainsi que le profil de la personne à engager. Si l'organe compétent n'est pas consulté ou si ses directives ne sont pas respectées, les frais ne sont pas remboursés.
+<sup>2</sup> Le service de l'action sociale est l'organe compétent désigné par le canton pour déterminer la part des soins et des tâches d'assistance qui ne peut, dans un cas concret, être assumée par une institution reconnue par le canton, ainsi que le profil de la personne à engager. Si l'organe compétent n'est pas consulté ou si ses directives ne sont pas respectées, les frais ne sont pas remboursés. \*
 
 <sup>3</sup> Les frais selon l'alinéa 1 sont remboursés uniquement si la personne soignante: \*
 
@@ -176,7 +182,7 @@ arrête:
 
 - a) si la personne rentière y séjourne une demi-journée, soit de deux à cinq heures par jour;
 - b) si la personne rentière y séjourne une journée complète, soit plus de cinq heures par jour, et
-- c) si la structure de jour relève d'une institution publique ou d'une institution privée reconnue d'utilité publique.
+- c) \* si la structure de jour relève d'une institution reconnue par le canton.
 
 <sup>2</sup> Pour les personnes rentières AI, les frais pris en compte sont limités à 45 francs au plus par journée complète passée dans la structure de jour et à 15 francs au plus pour la demi-journée.
 
@@ -341,7 +347,7 @@ arrête:
 
 <sup>2</sup> Adaptations d'appartement:
 
-- a) lift d’escalier: seuls sont pris en compte les frais pour le matériel et le montage d'un lift d'escalier, dans la mesure où la personne, suite à son handicap, n'est pas en mesure d'utiliser l'escalier;
+- a) \* lift d'escalier: seuls sont pris en compte les frais pour le matériel et le montage d'un lift d'escalier, dans la mesure où la personne suite, à son handicap, n'est pas en mesure d'utiliser l'escalier. Ces frais pour l'adaptation d'un appartement peuvent être remboursés seulement s'il n'y a pas un monte-escaliers électrique disponible et si aucun frais n'a été payé pour un monte-escaliers électrique dans le cadre des prestations complémentaires, dans le 5 dernières années;
 - b) main courante: seuls sont pris en compte les frais pour le matériel et pour le montage de la main courante;
 - c) douche: seuls sont pris en compte les frais pour le matériel et le montage d'une douche, dans la mesure où la baignoire existante est remplacée et qu'elle ne peut plus être utilisée par la personne suite à son handicap.
 
@@ -355,7 +361,8 @@ arrête:
 - f) téléalarm (location ou achat);
 - g) soulève drap;
 - h) voyant lumineux pour malentendants;
-- i) coussin ergonomique;
+- i) \* coussin ergonomique;
+- j) \* monte-escalier électrique: les frais pour ce moyen auxiliaire peuvent être remboursés seulement s'il n'y a pas un lift d'escalier déjà installé et si aucun frais n'a été payé pour un lift d'escaliers dans le cadre des prestations complémentaires.
 
 RCV BO/Abl. 15/2008
 
@@ -402,6 +409,16 @@ RCV BO/Abl. 15/2008
 | 30.10.2013 | 01.01.2014 | Art. 23 | révisé totalement | BO/Abl. 45/2013 |
 | 30.10.2013 | 01.01.2014 | Art. 24 | révisé totalement | BO/Abl. 45/2013 |
 | 30.10.2013 | 01.01.2014 | Art. 25 | révisé totalement | BO/Abl. 45/2013 |
+| 20.12.2017 | 01.01.2018 | Art. 14 al. 1 | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. 14 al. 4 | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. 14 al. 5, b) | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. 15 al. 1 | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. 15 al. 2 | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. 17 al. 1, c) | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A2-1 al. 2, a) | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A2-1 al. 3, i) | modifié | BO/Abl. 52/2017 |
+| 20.12.2017 | 01.01.2018 | Art. A2-1 al. 3, j) | introduit | BO/Abl. 52/2017 |
+| 11.04.2018 | 01.01.2018 | Art. 12b | introduit | BO/Abl. 16/2018 |
 
 # Tableau des modifications par disposition
 
@@ -419,11 +436,17 @@ RCV BO/Abl. 15/2008
 | Art. 11 al. 1 | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
 | Art. 12 al. 1 | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
 | Art. 12a | 30.10.2013 | 01.01.2014 | introduit | BO/Abl. 45/2013 |
+| Art. 12b | 11.04.2018 | 01.01.2018 | introduit | BO/Abl. 16/2018 |
 | Art. 13 | 30.10.2013 | 01.01.2014 | révisé totalement | BO/Abl. 45/2013 |
+| Art. 14 al. 1 | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
 | Art. 14 al. 3 | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
+| Art. 14 al. 4 | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
 | Art. 14 al. 5 | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
 | Art. 14 al. 5, a) | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
 | Art. 14 al. 5, b) | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
+| Art. 14 al. 5, b) | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. 15 al. 1 | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. 15 al. 2 | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
 | Art. 15 al. 3 | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
 | Art. 15 al. 3, a) | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
 | Art. 15 al. 3, b) | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
@@ -435,6 +458,7 @@ RCV BO/Abl. 15/2008
 | Art. 16 al. 2 | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
 | Art. 16 al. 3 | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
 | Art. 17 | 30.10.2013 | 01.01.2014 | révisé totalement | BO/Abl. 45/2013 |
+| Art. 17 al. 1, c) | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
 | Art. 17a | 30.10.2013 | 01.01.2014 | révisé totalement | BO/Abl. 45/2013 |
 | Art. 18 al. 3 | 30.10.2013 | 01.01.2014 | abrogé | BO/Abl. 45/2013 |
 | Art. 18a | 30.10.2013 | 01.01.2014 | introduit | BO/Abl. 45/2013 |
@@ -446,3 +470,6 @@ RCV BO/Abl. 15/2008
 | Art. 23 | 30.10.2013 | 01.01.2014 | révisé totalement | BO/Abl. 45/2013 |
 | Art. 24 | 30.10.2013 | 01.01.2014 | révisé totalement | BO/Abl. 45/2013 |
 | Art. 25 | 30.10.2013 | 01.01.2014 | révisé totalement | BO/Abl. 45/2013 |
+| Art. A2-1 al. 2, a) | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. A2-1 al. 3, i) | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. A2-1 al. 3, j) | 20.12.2017 | 01.01.2018 | introduit | BO/Abl. 52/2017 |
