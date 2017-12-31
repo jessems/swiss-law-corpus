@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/642"
 title: "Verordnung vom 20. September 2013 über die Humanforschung mit Ausnahme der klinischen Versuche (Humanforschungsverordnung, HFV)"
 short: "HFV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-642-20140101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-642-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der klinischen Versuche
 810.301
 
 (Humanforschungsverordnung, HFV)
-vom 20. September 2013 (Stand am 1. Januar 2014)
+vom 20. September 2013 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Humanforschungsgesetz vom 30. September 20111 (HFG),
@@ -53,12 +53,16 @@ Verantwortlichkeiten von Projektleitung und Sponsor
 
 schungsprojekts in der Schweiz sowie für den Schutz der teilnehmenden Personen
 vor Ort.
-2 Sie
+2 Sie ist zudem verantwortlich für die Veranlassung des Forschungsprojekts, na-
 
-ist zudem verantwortlich für die Veranlassung des Forschungsprojekts,
-namentlich für dessen Einleitung, Management und Finanzierung in der Schweiz,
+mentlich für dessen Einleitung, Management und Finanzierung in der Schweiz,
 sofern keine andere Person oder Institution mit Sitz oder Vertretung in der Schweiz
 die Verantwortung hierfür übernimmt (Sponsor).
+Art. 4
+
+Fachliche Qualifikation
+
+1 Die Projektleitung eines Forschungsprojekts muss:
 
 AS 2013 3381
 1
@@ -69,13 +73,8 @@ SR 810.305
 1
 
 810.301
-Art. 4
 
 Medizin und Menschenwürde
-
-Fachliche Qualifikation
-
-1 Die Projektleitung eines Forschungsprojekts muss:
 
 a.
 
@@ -84,8 +83,7 @@ sein, der sie zum betreffenden Forschungsprojekt spezifisch qualifiziert;
 
 b.
 
-die in Bezug auf die Durchführung des betreffenden Forschungsprojekts
-erforderliche Ausbildung und Erfahrung aufweisen;
+die in Bezug auf die Durchführung des betreffenden Forschungsprojekts erforderliche Ausbildung und Erfahrung aufweisen;
 
 c.
 
@@ -120,8 +118,6 @@ alle zur Gewährleistung der Rückverfolgbarkeit massgeblichen Bearbeitungsvorg�
 
 2 Wer biologisches Material für die Forschung aufbewahrt, muss namentlich:
 
-2
-
 a.
 
 die in Absatz 1 genannten Grundsätze sinngemäss beachten;
@@ -133,10 +129,6 @@ die technischen Anforderungen für die sachgerechte Aufbewahrung des biologische
 c.
 
 die erforderlichen Ressourcen für die Aufbewahrung bereitstellen.
-
-810.301
-
-Humanforschungsverordnung
 
 2. Kapitel:
 Forschung mit Personen, die mit Massnahmen zur Entnahme
@@ -151,14 +143,19 @@ Als Forschungsprojekt nach diesem Kapitel gilt jedes Vorhaben, bei dem einer
 Person biologisches Material entnommen wird oder von einer Person gesundheitsbezogene Personendaten erhoben werden, um:
 a.
 
+2
+
 eine wissenschaftliche Fragestellung zu beantworten; oder
+
+810.301
+
+Humanforschungsverordnung
 
 b.
 
-das biologische Material beziehungsweise die gesundheitsbezogenen Personendaten zu Forschungszwecken weiterzuverwenden.
-
 Art. 7
 
+das biologische Material beziehungsweise die gesundheitsbezogenen Personendaten zu Forschungszwecken weiterzuverwenden.
 Kategorisierung
 
 1 Ein Forschungsprojekt entspricht der Kategorie A, wenn die vorgesehenen Mass-
@@ -199,18 +196,13 @@ Untersuchungen mit Medizinprodukten mit Konformitätskennzeichen ohne
 Kontrastmittel beziehungsweise mit zugelassenen Arzneimitteln, die ionisierende Strahlen aussenden können, sofern die effektive Dosis unter 5 mSv
 pro Forschungsprojekt und teilnehmender Person liegt.
 
+Art. 8
+
 ohne
 
 Kontrastmittel,
 
 Ultraschalluntersu-
-
-3
-
-810.301
-Art. 8
-
-Medizin und Menschenwürde
 
 Aufklärung
 
@@ -238,6 +230,11 @@ e.
 
 ihr Recht, über die ihre Gesundheit betreffenden Ergebnisse informiert zu
 werden, sowie ihr Recht, auf diese Information zu verzichten oder eine Person zu bestimmen, die diese Entscheidung für sie treffen soll;
+3
+
+810.301
+
+Medizin und Menschenwürde
 
 f.
 
@@ -289,13 +286,6 @@ die Abweichung von der Schriftlichkeit im Gesuch an die zuständige Ethikkommiss
 2 Die Aufklärung und Einwilligung können im Einzelfall in anderer als der Schrift-
 
 form erfolgen, wenn:
-
-4
-
-Humanforschungsverordnung
-
-810.301
-
 a.
 
 die betroffene Person aus körperlichen oder kognitiven Gründen nicht lesen
@@ -303,15 +293,15 @@ oder nicht schreiben kann; und
 
 b.
 
-die Projektleitung den Nachweis für die Aufklärung und Einwilligung
-namentlich durch schriftliche Bestätigung von Zeugen oder durch Aufzeichnung einer mündlichen Einwilligung erbringt.
+die Projektleitung den Nachweis für die Aufklärung und Einwilligung namentlich durch schriftliche Bestätigung von Zeugen oder durch Aufzeichnung einer mündlichen Einwilligung erbringt.
 
 3 Von der Schriftform der Aufklärung kann im Einzelfall abgewichen werden, wenn:
 
+4
+
 a.
 
-sich diese aufgrund der Sprachkenntnisse der betroffenen Person nur mit
-unverhältnismässigem Aufwand umsetzen lässt; und
+sich diese aufgrund der Sprachkenntnisse der betroffenen Person nur mit unverhältnismässigem Aufwand umsetzen lässt; und
 
 b.
 
@@ -319,7 +309,11 @@ zur mündlichen Aufklärung eine unabhängige qualifizierte Übersetzerin oder
 ein unabhängiger qualifizierter Übersetzer beigezogen wird und diese oder
 dieser die erfolgte Aufklärung schriftlich bestätigt.
 
+Humanforschungsverordnung
+
 Art. 10
+
+810.301
 
 Folgen des Widerrufs
 
@@ -333,8 +327,7 @@ Anonymisierung des biologischen Materials und der Personendaten kann
 unterbleiben, wenn:
 a.
 
-die betroffene Person bei ihrem Widerruf ausdrücklich darauf verzichtet;
-oder
+die betroffene Person bei ihrem Widerruf ausdrücklich darauf verzichtet; oder
 
 b.
 
@@ -356,26 +349,15 @@ Ausnahmen von der Haftpflicht
 
 Von der Haftpflicht gemäss Artikel 19 Absatz 1 HFG wird befreit, wer beweist, dass
 der Schaden:
-
-3
-
 a.
 
 nur geringfügig und vorübergehend ist; und
 
 b.
 
-nicht über ein nach dem Stand der Wissenschaft zu erwartendes Mass
-hinausgeht.
+nicht über ein nach dem Stand der Wissenschaft zu erwartendes Mass hinausgeht.
 
-SR 810.305
-
-5
-
-810.301
 Art. 13
-
-Medizin und Menschenwürde
 
 Sicherstellung
 
@@ -391,6 +373,18 @@ des Forschungsprojekts eintreten.
 4 Im Übrigen sind die Artikel 11, 13 Absatz 1 und 14 KlinV4 sinngemäss anwend-
 
 bar.
+
+3
+4
+
+SR 810.305
+SR 810.305
+
+5
+
+810.301
+
+Medizin und Menschenwürde
 
 2. Abschnitt: Bewilligungsverfahren
 Art. 14
@@ -410,8 +404,6 @@ Prüfbereiche
 
 Die zuständige Ethikkommission überprüft:
 
-4
-
 6
 
 a.
@@ -429,22 +421,12 @@ das Forschungsprojekt in Bezug auf:
 2. das Verhältnis zwischen den voraussichtlichen Risiken und Belastungen sowie dem erwarteten Nutzen (Art. 12 Abs. 2 HFG),
 3. die Vorkehren zur Minimierung der Risiken und Belastungen der teilnehmenden Personen sowie die zu ihrem Schutz und ihrer Nachsorge
 getroffenen Massnahmen (Art. 15 HFG), einschliesslich der Schutzvorkehren im Umgang mit den Personendaten,
-4. die Notwendigkeit des Einbezugs von Personen, insbesondere von
-besonders verletzbaren Personen (Art. 11 HFG),
+4. die Notwendigkeit des Einbezugs von Personen, insbesondere von besonders verletzbaren Personen (Art. 11 HFG),
 5. die Kriterien zur Auswahl der zur Teilnahme vorgesehenen Personen,
 6. den vorgesehenen Ablauf zur Aufklärung und zur Einholung der Einwilligung, einschliesslich der Angemessenheit der Bedenkfrist,
-SR 810.305
-
-Humanforschungsverordnung
-
-7.
-8.
-
-810.301
-
-die Angemessenheit der Entschädigung der teilnehmenden Personen
+7. die Angemessenheit der Entschädigung der teilnehmenden Personen
 und die Einhaltung des Kommerzialisierungsverbots (Art. 9 HFG),
-die Einhaltung der Vorgaben zur wissenschaftlichen Integrität;
+8. die Einhaltung der Vorgaben zur wissenschaftlichen Integrität;
 
 d.
 
@@ -456,10 +438,14 @@ e.
 bei Forschungsprojekten der Kategorie B die Sicherstellung des Rechts auf
 Entschädigung im Schadensfall (Art. 20 HFG);
 
-f.
+Humanforschungsverordnung
 
-bei Untersuchungen mit Strahlenquellen zusätzlich die Einhaltung der Strahlenschutzgesetzgebung sowie die Dosisabschätzung, sofern keine Stellungnahme des Bundesamtes für Gesundheit (BAG) gemäss Artikel 19 Absatz 2
-vorliegt;
+810.301
+
+bei Untersuchungen mit Strahlungsquellen5 zusätzlich die Einhaltung der
+Strahlenschutzgesetzgebung sowie die Dosisabschätzung, sofern keine Stellungnahme des Bundesamtes für Gesundheit (BAG) gemäss Artikel 19 Absatz 2 vorliegt;
+
+f.
 
 g.
 
@@ -497,8 +483,7 @@ Eingang des Gesuchs und teilt ihr formale Mängel in den Gesuchsunterlagen mit.
 formal korrekten Gesuchsunterlagen.
 3 Verlangt
 
-die Ethikkommission zusätzliche Informationen nach Artikel 14
-Absatz 2, so steht die Frist bis zu deren Eingang still.
+die Ethikkommission zusätzliche Informationen nach Artikel 14 Absatz 2, so steht die Frist bis zu deren Eingang still.
 Art. 17
 
 Multizentrische Forschungsprojekte
@@ -514,17 +499,22 @@ gang des Gesuchs und teilt ihr gleichzeitig mit, ob die eingereichten Gesuchsunt
 lagen nach Anhang 2 in der nötigen Anzahl den für die weiteren Durchführungsorte
 zuständigen Ethikkommissionen (beteiligte Ethikkommissionen) ein. Diese prüfen
 die lokalen Voraussetzungen und teilen ihre Bewertung der Leitkommission innerhalb von 15 Tagen mit.
-7
-
-810.301
-
-Medizin und Menschenwürde
-
 4 Die Leitkommission entscheidet innerhalb von 45 Tagen nach der Bestätigung des
 
 Eingangs des formal korrekten Gesuchs. Sie teilt den Entscheid den beteiligten
 Ethikkommissionen mit.
+
+5
+
+Ausdruck gemäss Anhang 11 Ziff. 5 der Strahlenschutzverordnung vom 26. April 2017,
+in Kraft seit 1. Jan. 2018 (AS 2017 4261). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+7
+
+810.301
 Art. 18
+
+Medizin und Menschenwürde
 
 Änderungen
 
@@ -572,19 +562,20 @@ multizentrischen Forschungsprojekten ist Artikel 17 sinngemäss anwendbar.
 
 Art. 19
 
-Verfahren bei Untersuchungen mit Strahlenquellen
+Verfahren bei Untersuchungen mit Strahlungsquellen
 
-1 Bei Untersuchungen mit Strahlenquellen reicht die Projektleitung der zuständigen
+1 Bei Untersuchungen mit Strahlungsquellen reicht die Projektleitung der zuständi-
 
-Ethikkommission zusätzlich die Dokumente nach Anhang 2 Ziffer 2 ein. Das
+gen Ethikkommission zusätzlich die Dokumente nach Anhang 2 Ziffer 2 ein. Das
 Bewilligungsverfahren richtet sich unter Vorbehalt der folgenden Absätze nach den
 Artikeln 14–18.
-2 Die
+2 Die Projektleitung reicht zusätzlich dem BAG die Gesuchsunterlagen nach An-
 
-Projektleitung reicht zusätzlich dem BAG die Gesuchsunterlagen nach
-Anhang 2 Ziffer 3 unter gleichzeitiger Mitteilung an die Ethikkommission ein, wenn
+hang 2 Ziffer 3 unter gleichzeitiger Mitteilung an die Ethikkommission ein, wenn
 die effektive Dosis unter Berücksichtigung des Unsicherheitsfaktors pro Person über
 5 mSv pro Jahr liegt und:
+
+6
 
 8
 
@@ -597,13 +588,16 @@ b.
 
 ein Radiopharmazeutikum zur Anwendung kommt, das in der Schweiz zugelassen ist und es sich nicht um eine nuklearmedizinische Routineuntersuchungen handelt; oder
 
-Humanforschungsverordnung
-
 c.
 
-810.301
+eine andere radioaktive Quelle6 zur Anwendung kommt.
 
-eine andere offene oder geschlossene radioaktive Strahlenquelle zur Anwendung kommt.
+Ausdruck gemäss Anhang 11 Ziff. 5 der Strahlenschutzverordnung vom 26. April 2017,
+in Kraft seit 1. Jan. 2018 (AS 2017 4261). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+Humanforschungsverordnung
+
+810.301
 
 3 Das BAG nimmt zuhanden der Ethikkommission Stellung zur Einhaltung der
 Strahlenschutzgesetzgebung sowie zur Dosisabschätzung.
@@ -665,41 +659,55 @@ zwischen dem Ereignis und der Erhebung gesundheitsbezogener Personendaten oder
 der Entnahme biologischen Materials. Gleichzeitig legt sie Vorschläge für das
 weitere Vorgehen vor.
 
+5 Tritt bei einer Untersuchung mit einer Strahlungsquelle, zu der das BAG nach Arti-
+
+kel 19 Stellung genommen hat, ein schwerwiegendes Ereignis auf, so muss dieses
+innerhalb von 7 Tagen zusätzlich dem BAG gemeldet werden.
+
 9
 
 810.301
 
 Medizin und Menschenwürde
 
-5 Tritt bei einer Untersuchung mit einer Strahlenquelle, zu der das BAG nach Arti-
+6 Die Ethikkommission entscheidet innerhalb von 30 Tagen nach Eingang des Be-
 
-kel 19 Stellung genommen hat, ein schwerwiegendes Ereignis auf, so muss dieses
-innerhalb von 7 Tagen zusätzlich dem BAG gemeldet werden.
-6 Die Ethikkommission entscheidet innerhalb von 30 Tagen nach Eingang des
-Berichts über die Fortführung des Forschungsprojekts.
-
+richts über die Fortführung des Forschungsprojekts.
 Art. 22
 
 Meldung bei Abschluss und Abbruch des Forschungsprojekts
 
 Die Projektleitung meldet der Ethikkommission den Abbruch oder Abschluss des
 Forschungsprojekts innerhalb von 90 Tagen.
-Art. 23
+Art. 237
 
-Berichterstattung bei Untersuchungen mit Strahlenquellen
+Überprüfung, Meldung und Berichterstattung bei der Anwendung
+von Strahlungsquellen
 
-1 Die Projektleitung übermittelt dem BAG innerhalb eines Jahres nach Abschluss
+1 Die Projektleitung überprüft bei Untersuchungen mit Strahlungsquellen die Einhal-
 
-oder Abbruch eines Forschungsprojekts, das Untersuchungen mit offenen oder
-geschlossenen radioaktiven Strahlenquellen beinhaltete, einen Schlussbericht mit
-allen für den Strahlenschutz relevanten Angaben, insbesondere einer retrospektiven
-Dosisabschätzung.
-2 Von
+tung des Dosisrichtwerts nach Artikel 45 der Strahlenschutzverordnung vom
+26. April 20178.
+2 Sie
 
-dieser Berichterstattungspflicht sind nuklearmedizinische Routineuntersuchungen mit zugelassenen Radiopharmazeutika ausgenommen.
+meldet eine Überschreitung des zulässigen Dosisrichtwertes innerhalb von
+sieben Arbeitstagen nach Bekanntwerden der zuständigen Ethikkommission.
 
-3 Das BAG kann im Rahmen der Stellungnahme nach Artikel 19 oder auf Gesuch
-hin weitere Ausnahmen von der Berichterstattungspflicht vorsehen.
+3 Die zuständige Ethikkommission kann zur Beurteilung der Dosisberechnung oder
+
+der Dosisabschätzung sowie zur Bestimmung der weiteren Massnahmen die fachliche Beratung des BAG einholen.
+4 Die Projektleitung übermittelt dem BAG innerhalb eines Jahres nach Abschluss
+
+oder Abbruch eines Forschungsprojekts, das Untersuchungen mit radioaktiven
+Quellen beinhaltete, einen Schlussbericht mit allen für den Strahlenschutz relevanten
+Angaben, insbesondere einer retrospektiven Dosisabschätzung der teilnehmenden
+Personen.
+5 Keine Berichterstattungspflicht nach Absatz 4 besteht bei nuklearmedizinischen
+
+Routineuntersuchungen mit zugelassenen Radiopharmazeutika.
+6 Das BAG kann im Rahmen der Stellungnahme nach Artikel 19 oder auf Gesuch
+
+hin weitere Ausnahmen von der Berichterstattungspflicht nach Absatz 4 vorsehen.
 
 3. Kapitel:
 Weiterverwendung biologischen Materials und gesundheitsbezogener
@@ -711,12 +719,22 @@ Weiterverwendung
 
 Als Weiterverwendung biologischen Materials und gesundheitsbezogener Personendaten gilt jeder Umgang zu Forschungszwecken mit bereits entnommenem biologischem Material beziehungsweise mit bereits erhobenen Daten, insbesondere:
 
+7
+8
+
 10
+
+Fassung gemäss Anhang 11 Ziff. 5 der Strahlenschutzverordnung vom 26. April 2017, in
+Kraft seit 1. Jan. 2018 (AS 2017 4261).
+SR 814.501
+
+Humanforschungsverordnung
+
+810.301
 
 a.
 
-das Beschaffen, Zusammenführen oder Sammeln biologischen Materials
-oder gesundheitsbezogener Personendaten;
+das Beschaffen, Zusammenführen oder Sammeln biologischen Materials oder gesundheitsbezogener Personendaten;
 
 b.
 
@@ -730,11 +748,7 @@ d.
 
 das Zugänglichmachen, Bereitstellen oder Übermitteln biologischen Materials oder gesundheitsbezogener Personendaten.
 
-Humanforschungsverordnung
-
 Art. 25
-
-810.301
 
 Anonymisierung
 
@@ -766,8 +780,7 @@ Verschlüsseltes biologisches Material und verschlüsselte gesundheitsbezogene
 Personendaten dürfen nur entschlüsselt werden, wenn:
 a.
 
-die Entschlüsselung zur Abwendung einer unmittelbaren Gefahr für die
-Gesundheit der betroffenen Person notwendig ist;
+die Entschlüsselung zur Abwendung einer unmittelbaren Gefahr für die Gesundheit der betroffenen Person notwendig ist;
 
 b.
 
@@ -777,6 +790,12 @@ c.
 
 die Entschlüsselung zur Gewährleistung der Rechte der betroffenen Person,
 namentlich des Widerrufs, notwendig ist.
+
+11
+
+810.301
+
+Medizin und Menschenwürde
 
 2. Abschnitt: Aufklärung, Einwilligung und Information
 Art. 28
@@ -801,12 +820,6 @@ c.
 die Konsequenzen, die ein Widerruf der Einwilligung für das bis zu diesem
 Zeitpunkt verwendete biologische Material und die bis zu diesem Zeitpunkt
 verwendeten Personendaten hat;
-
-11
-
-810.301
-
-Medizin und Menschenwürde
 
 d.
 
@@ -843,6 +856,8 @@ in verschlüsselter Form
 
 1 Die betroffene Person muss schriftlich oder mündlich aufgeklärt werden über:
 
+12
+
 a.
 
 die beabsichtigte Weiterverwendung des verschlüsselten biologischen Materials und der verschlüsselten genetischen Personendaten zu Forschungszwecken;
@@ -856,7 +871,11 @@ c.
 
 die Massnahmen zum Schutz des biologischen Materials und der Personendaten, namentlich die Verwaltung des Schlüssels;
 
+Humanforschungsverordnung
+
 d.
+
+810.301
 
 die Möglichkeit der Weitergabe des biologischen Materials und der genetischen Personendaten zu Forschungszwecken an Dritte.
 
@@ -869,9 +888,6 @@ Information über die beabsichtigte Anonymisierung biologischen
 Materials und genetischer Personendaten zu Forschungszwecken
 
 Die betroffene Person muss schriftlich oder mündlich informiert werden über:
-
-12
-
 a.
 
 die beabsichtigte Anonymisierung des biologischen Materials und der genetischen Personendaten zu Forschungszwecken;
@@ -882,14 +898,9 @@ ihr Widerspruchsrecht;
 
 c.
 
-die Konsequenzen der Anonymisierung bezüglich die ihre Gesundheit
-betreffenden Ergebnisse;
-
-Humanforschungsverordnung
+die Konsequenzen der Anonymisierung bezüglich die ihre Gesundheit betreffenden Ergebnisse;
 
 d.
-
-810.301
 
 die Möglichkeit der Weitergabe des biologischen Materials und der Daten zu
 Forschungszwecken an Dritte.
@@ -944,6 +955,12 @@ b.
 
 ihr Widerspruchsrecht;
 
+13
+
+810.301
+
+Medizin und Menschenwürde
+
 c.
 
 die Massnahmen zum Schutz der Personendaten, namentlich die Verwaltung
@@ -964,12 +981,7 @@ Forschungsprojekt
 Als Forschungsprojekt nach diesem Abschnitt gilt jedes Vorhaben, bei dem bereits
 entnommenes biologisches Material oder bereits erhobene gesundheitsbezogene
 Personendaten für die Beantwortung einer wissenschaftlichen Fragestellung weiterverwendet werden.
-13
-
-810.301
 Art. 34
-
-Medizin und Menschenwürde
 
 Prüfbereiche
 
@@ -986,8 +998,7 @@ die Erfüllung der Voraussetzungen nach den Artikeln 32 und 33 HFG;
 c.
 
 bei Forschungsprojekten mit verschlüsseltem biologischem Material und
-verschlüsselten gesundheitsbezogenen Personendaten die korrekte und
-sichere Verschlüsselung;
+verschlüsselten gesundheitsbezogenen Personendaten die korrekte und sichere Verschlüsselung;
 
 d.
 
@@ -1011,6 +1022,9 @@ Art. 35
 Anwendbare Bestimmungen
 
 Sinngemäss anwendbar sind:
+
+14
+
 a.
 
 für die Einreichung des Gesuchs Artikel 14;
@@ -1023,7 +1037,11 @@ c.
 
 bei multizentrischen Forschungsprojekten Artikel 17.
 
+Humanforschungsverordnung
+
 Art. 36
+
+810.301
 
 Meldepflichten
 
@@ -1046,9 +1064,6 @@ Art. 37
 Prüfbereiche
 
 Die Ethikkommission überprüft:
-
-14
-
 a.
 
 die Vollständigkeit des Gesuchs;
@@ -1056,10 +1071,6 @@ die Vollständigkeit des Gesuchs;
 b.
 
 die Gründe nach Artikel 34 Buchstaben a und b HFG;
-
-Humanforschungsverordnung
-
-810.301
 
 c.
 
@@ -1109,6 +1120,12 @@ Art. 39
 Bewilligung
 
 Die Bewilligung enthält mindestens folgende Angaben:
+15
+
+810.301
+
+Medizin und Menschenwürde
+
 a.
 
 den Zweck, zu dem das biologische Material und die gesundheitsbezogenen
@@ -1139,12 +1156,6 @@ genannten Angaben vorgängig melden.
 2 Sie muss der Ethikkommission den Abschluss oder Abbruch der Sammlung inner-
 
 halb von 90 Tagen melden.
-
-15
-
-810.301
-
-Medizin und Menschenwürde
 
 4. Kapitel: Forschung an verstorbenen Personen
 Art. 41
@@ -1189,6 +1200,9 @@ Art. 42
 Anwendbare Bestimmungen
 
 Sinngemäss anwendbar sind:
+
+16
+
 a.
 
 für die Einreichung des Gesuchs Artikel 14;
@@ -1201,7 +1215,11 @@ c.
 
 bei multizentrischen Forschungsprojekten das Verfahren nach Artikel 17.
 
+Humanforschungsverordnung
+
 Art. 43
+
+810.301
 
 Meldungen
 
@@ -1231,12 +1249,6 @@ Aufklärung und Einwilligung
 1 Bei Forschungsprojekten an Embryonen und Föten aus Schwangerschaftsabbrü-
 
 chen und Spontanaborten einschliesslich Totgeburten müssen die schwangere Frau
-16
-
-Humanforschungsverordnung
-
-810.301
-
 beziehungsweise das betroffene Paar schriftlich und mündlich aufgeklärt werden
 über:
 a.
@@ -1288,8 +1300,12 @@ und 4 HFG;
 e.
 
 die Einhaltung des Kommerzialisierungsverbots (Art. 9 HFG);
+17
 
+810.301
 f.
+
+Medizin und Menschenwürde
 
 die Einhaltung der Vorgaben zur Aufbewahrung des biologischen Materials
 oder der gesundheitsbezogenen Personendaten;
@@ -1324,12 +1340,6 @@ d.
 
 für die Meldepflichten Artikel 36.
 
-17
-
-810.301
-
-Medizin und Menschenwürde
-
 6. Kapitel: Schlussbestimmungen
 Art. 47
 
@@ -1350,8 +1360,12 @@ wurden, gelten als Forschungsprojekte der Kategorie B.
 richten sich die Haftungs-, Sicherstellungs- und Meldepflichten nach neuem Recht.
 3 Die Ethikkommission trifft den Entscheid nach Absatz 2 im vereinfachten Verfah-
 
-ren nach Artikel 6 der Organisationsverordnung HFG vom 20. September 20135.
+ren nach Artikel 6 der Organisationsverordnung HFG vom 20. September 20139.
 4 Die Bestimmungen dieser Verordnung sind anwendbar:
+
+9
+
+18
 
 a.
 
@@ -1361,6 +1375,12 @@ dem 2. Kapitel;
 b.
 
 auf die Meldungen zu Forschungsprojekten nach den Kapiteln 3–5.
+
+SR 810.308
+
+Humanforschungsverordnung
+
+810.301
 
 5 Die zuständige Ethikkommission entscheidet über Gesuche für nach bisherigem
 
@@ -1373,21 +1393,21 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
-5
-
-18
-
-SR 810.308
-
-Humanforschungsverordnung
+19
 
 810.301
+
+Medizin und Menschenwürde
+
 Anhang 1
 (Art. 13)
 
 Deckungssummen der Sicherstellung
 Die Deckungssumme für Forschungsprojekte mit Personen der Kategorie B beträgt
 mindestens:
+
+20
+
 a.
 
 pro Person: 250 000 Franken;
@@ -1400,12 +1420,9 @@ c.
 
 für das gesamte Forschungsprojekt: 3 Millionen Franken.
 
-19
+Humanforschungsverordnung
 
 810.301
-
-Medizin und Menschenwürde
-
 Anhang 2
 (Art. 14, 17, 18, 19)
 
@@ -1413,8 +1430,9 @@ Gesuchsunterlagen für das Verfahren
 bei der zuständigen Ethikkommission
 1
 
-Gesuchsunterlagen für Forschungsprojekte mit Personen, die mit der
-Entnahme biologischen Materials oder der Erhebung gesundheitsbezogener Personendaten verbunden sind
+Gesuchsunterlagen für Forschungsprojekte mit Personen, die
+mit der Entnahme biologischen Materials oder der Erhebung
+gesundheitsbezogener Personendaten verbunden sind
 
 1.1
 
@@ -1465,33 +1483,33 @@ namentlich bezüglich der Finanzierung des Forschungsprojekts, der Vergütung de
 
 2
 
-Zusätzliche Gesuchsunterlagen für Forschungsprojekte, welche Untersuchungen mit Strahlenquellen umfassen
+Zusätzliche Gesuchsunterlagen für Forschungsprojekte, welche
+Untersuchungen mit Strahlungsquellen umfassen
 
 2.1
 
-Angaben zu wesentlichen Strahlenschutzaspekten, insbesondere eine
-Berechnung beziehungsweise Abschätzung der effektiven Strahlendosis, der
+Angaben zu wesentlichen Strahlenschutzaspekten, insbesondere eine Berechnung beziehungsweise Abschätzung der effektiven Strahlendosis, der
 Organdosen und allfälliger Tumordosen;
 
 2.2
 
-die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 19916.
+die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 199110.
 
-6
-
-20
+10
 
 SR 814.50
 
-Humanforschungsverordnung
+21
 
 810.301
 
+Medizin und Menschenwürde
+
 3
 
-Zusätzliche Gesuchsunterlagen für Forschungsprojekte, welche Untersuchungen mit offenen oder geschlossenen radioaktiven Strahlenquellen
-umfassen und eine Stellungnahme des BAG nach Artikel 19 Absatz 2
-erfordern
+Zusätzliche Gesuchsunterlagen für Forschungsprojekte, welche
+Untersuchungen mit radioaktiven Quellen umfassen und eine
+Stellungnahme des BAG nach Artikel 19 Absatz 2 erfordern
 
 3.1
 
@@ -1513,13 +1531,13 @@ die Namen der für die Anwendung des Radiopharmazeutikums am Menschen verantwort
 
 3.5
 
-Angaben gemäss Formular des BAG für Forschungsprojekte mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen7.
+Angaben gemäss Formular des BAG für Forschungsprojekte mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen11.
 
 4
 
-Gesuchsunterlagen für Forschungsprojekte, bei denen biologisches
-Material oder gesundheitsbezogene Personendaten weiterverwendet
-werden
+Gesuchsunterlagen für Forschungsprojekte, bei denen
+biologisches Material oder gesundheitsbezogene Personendaten
+weiterverwendet werden
 
 4.1
 
@@ -1554,16 +1572,16 @@ der entsprechenden fachlichen Kenntnisse;
 
 Angaben über die vorhandenen Infrastrukturen am Durchführungsort;
 
-7
+11
+
+22
 
 Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz,
 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Themen > Strahlung, Radioaktivität und Schall abgerufen werden.
 
-21
+Humanforschungsverordnung
 
 810.301
-
-Medizin und Menschenwürde
 
 4.8
 
@@ -1572,9 +1590,9 @@ Entnahme des biologischen Materials oder die Erhebung der gesundheitsbezogenen P
 
 5
 
-Gesuchsunterlagen für die Weiterverwendung biologischen Materials
-oder gesundheitsbezogener Personendaten bei fehlender Einwilligung
-und Information nach Artikel 34 HFG
+Gesuchsunterlagen für die Weiterverwendung biologischen
+Materials oder gesundheitsbezogener Personendaten bei
+fehlender Einwilligung und Information nach Artikel 34 HFG
 
 5.1
 
@@ -1635,7 +1653,8 @@ Angaben über die vorhandenen Infrastrukturen am Durchführungsort.
 
 6
 
-Gesuchsunterlagen für Forschungsprojekte an verstorbenen Personen
+Gesuchsunterlagen für Forschungsprojekte an verstorbenen
+Personen
 
 6.1
 
@@ -1645,6 +1664,12 @@ der Landessprache des Durchführungsortes;
 6.2
 
 Forschungsplan;
+
+23
+
+810.301
+
+Medizin und Menschenwürde
 
 6.3
 
@@ -1656,13 +1681,7 @@ gemäss Artikel 36 HFG;
 Nachweis über die Einhaltung der vorgängigen Todesfeststellung nach
 Artikel 37 Absatz 1 HFG;
 
-22
-
-Humanforschungsverordnung
-
 6.5
-
-810.301
 
 bei Forschungsprojekten an verstorbenen Personen, die künstlich beatmet
 werden: die Begründung, warum solche Personen in das Forschungsprojekt
@@ -1694,9 +1713,9 @@ Vereinbarungen zwischen der Projektleitung und Dritten, namentlich bezüglich de
 
 7
 
-Gesuchsunterlagen für Forschungsprojekte an Embryonen und Föten
-aus Schwangerschaftsabbrüchen und Spontanaborten einschliesslich
-Totgeburten
+Gesuchsunterlagen für Forschungsprojekte an Embryonen und
+Föten aus Schwangerschaftsabbrüchen und Spontanaborten
+einschliesslich Totgeburten
 
 7.1
 
@@ -1732,7 +1751,13 @@ Unterlagen zu allfälligen Vergütungen;
 
 Nachweis über den sicheren Umgang mit biologischem Material und Personendaten, namentlich über dessen oder deren Aufbewahrung;
 
+24
+
+Humanforschungsverordnung
+
 7.9
+
+810.301
 
 Lebenslauf der Projektleitung einschliesslich des Nachweises von deren
 Kenntnissen und Erfahrungen sowie eine Auflistung der weiteren am Forschungsprojekt beteiligten Personen, einschliesslich ihrer Funktionen und
@@ -1742,19 +1767,14 @@ der entsprechenden fachlichen Kenntnisse;
 
 Angaben über die am Durchführungsort vorhandenen Infrastrukturen;
 
-23
-
-810.301
-
-Medizin und Menschenwürde
-
 7.11
 
 Vereinbarungen zwischen der Projektleitung und Dritten, namentlich bezüglich der Finanzierung des Forschungsprojekts, der Vergütung der Projektleitung sowie bezüglich der Publikation.
 
 8
 
-Gesuchsunterlagen für die beteiligten Ethikkommissionen bei multizentrischen Forschungsprojekten
+Gesuchsunterlagen für die beteiligten Ethikkommissionen bei
+multizentrischen Forschungsprojekten
 
 8.1
 
@@ -1795,4 +1815,10 @@ Vereinbarungen zwischen dem Sponsor und der am jeweiligen Durchführungsort vera
 bei Forschungsprojekten mit Personen der Kategorie B: der Versicherungsnachweis oder ein anderer Nachweis der Sicherstellung für allfällige Schäden am jeweiligen Durchführungsort einschliesslich der diesbezüglichen
 Vereinbarungen zwischen Sponsor und der am Durchführungsort verantwortlichen Person.
 
-24
+25
+
+810.301
+
+26
+
+Medizin und Menschenwürde

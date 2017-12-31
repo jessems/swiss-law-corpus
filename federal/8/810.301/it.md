@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/642"
 title: "Ordinanza del 20 settembre 2013 concernente i progetti di ricerca sull'essere umano ad eccezione delle sperimentazioni cliniche (Ordinanza sulla ricerca umana, ORUm)"
 short: "ORUm"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-642-20140101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-642-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente i progetti di ricerca sull’essere umano ad
 eccezione delle sperimentazioni cliniche
 (Ordinanza sulla ricerca umana, ORUm)
-del 20 settembre 2013 (Stato 1° gennaio 2014)
+del 20 settembre 2013 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 vista la legge del 30 settembre 20111 sulla ricerca umana (LRUm),
@@ -149,7 +149,7 @@ b.
 
 riutilizzare il materiale biologico o i dati sanitari personali a scopo di ricerca.
 
-Ordinanza sulla ricerca umana
+O sulla ricerca umana
 
 Art. 7
 
@@ -243,9 +243,9 @@ ulteriori informazioni necessarie alla persona interessata per decidere.
 
 Medicina e dignità umana
 
-2 Se si prevede una riutilizzazione a scopo di ricerca del materiale biologico preleva-
+2 Se si prevede una riutilizzazione a scopo di ricerca del materiale biologico prele-
 
-to o dei dati sanitari personali raccolti, la persona interessata deve inoltre essere
+vato o dei dati sanitari personali raccolti, la persona interessata deve inoltre essere
 informata sui contenuti di cui agli articoli 28–32.
 3 L’informazione può aver luogo a tappe. Può inoltre avvenire in forme diverse da
 quella testuale.
@@ -318,7 +318,7 @@ b.
 all’inizio del progetto di ricerca si constata che un’anonimizzazione non è
 possibile e la persona interessata, dopo essere stata sufficientemente informata di tale circostanza, ha acconsentito a parteciparvi.
 
-Ordinanza sulla ricerca umana
+O sulla ricerca umana
 
 810.301
 
@@ -391,6 +391,8 @@ Ambiti di verifica
 
 La commissione d’etica competente verifica:
 
+5
+
 6
 
 a.
@@ -429,8 +431,9 @@ per i progetti di ricerca della categoria B, la garanzia del diritto a un indenn
 
 f.
 
-negli esami con sorgenti radioattive, inoltre, il rispetto della legislazione sulla radioprotezione e la stima delle dosi, qualora non vi sia un parere
-dell’Ufficio federale della sanità pubblica (UFSP) conformemente all’articolo 19 capoverso 2.
+negli esami con sorgenti di radiazioni5, inoltre, il rispetto della legislazione
+sulla radioprotezione e la stima delle dosi, qualora non vi sia un parere
+dell’Ufficio federale della sanità pubblica (UFSP) conformemente all’articolo 19 capoverso 2;
 
 g.
 
@@ -449,16 +452,19 @@ j.
 il finanziamento del progetto di ricerca nonché gli accordi tra il promotore,
 terzi e la direzione del progetto per quanto concerne l’assegnazione di compiti, la retribuzione e la pubblicazione;
 
+Nuova espr. giusta il n. 5 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in
+vigore dal 1° gen. 2018 (RU 2017 4261). Di detta mod. é tenuto conto in tutto il presente
+testo.
+
+O sulla ricerca umana
+
 k
-
-altri ambiti, ove necessario per valutare la protezione delle persone partecipanti.
-
-Ordinanza sulla ricerca umana
 
 Art. 16
 
 810.301
 
+altri ambiti, ove necessario per valutare la protezione delle persone partecipanti.
 Procedura e termini
 
 1 La commissione d’etica conferma alla direzione del progetto il ricevimento della
@@ -474,9 +480,9 @@ Art. 17
 
 Progetti di ricerca multicentrici
 
-1 La direzione del progetto presenta la domanda per un progetto di ricerca multi-
+1 La direzione del progetto presenta la domanda per un progetto di ricerca mul-
 
-centrico secondo l’articolo 47 capoverso 2 LRUm alla commissione direttiva.
+ticentrico secondo l’articolo 47 capoverso 2 LRUm alla commissione direttiva.
 2 La commissione direttiva conferma alla direzione del progetto il ricevimento della
 
 domanda entro sette giorni e al contempo le comunica se la documentazione presentata è formalmente corretta.
@@ -514,6 +520,11 @@ b.
 le modifiche del piano di ricerca che concernono l’obiettivo o la questione
 centrale del progetto di ricerca, sempre che si tratti di un progetto di ricerca
 della categoria B;
+7
+
+810.301
+
+Medicina e dignità umana
 
 c.
 
@@ -523,11 +534,6 @@ ricerca in un ulteriore luogo; oppure
 d.
 
 il cambiamento della direzione del progetto o del promotore.
-7
-
-810.301
-
-Medicina e dignità umana
 
 4 La commissione d’etica decide delle modifiche essenziali entro 30 giorni. L’arti-
 
@@ -537,12 +543,12 @@ colo 16 si applica per analogia.
 modifiche essenziali a progetti di ricerca multicentrici autorizzati.
 Art. 19
 
-Procedura per gli esami con sorgenti radioattive
+Procedura per gli esami con sorgenti di radiazioni
 
-1 Per gli esami con sorgenti radioattive, la direzione del progetto presenta alla com-
+1 Per gli esami con sorgenti di radiazioni, la direzione del progetto presenta alla
 
-missione d’etica competente anche i documenti di cui all’allegato 2 numero 2. La
-procedura di autorizzazione è retta dagli articoli 14–18, fatti salvi i capoversi qui
+commissione d’etica competente anche i documenti di cui all’allegato 2 numero 2.
+La procedura di autorizzazione è retta dagli articoli 14–18, fatti salvi i capoversi qui
 appresso.
 2 La
 
@@ -561,7 +567,7 @@ esame di routine di medicina nucleare; oppure
 
 c.
 
-viene utilizzata un’altra sorgente radioattiva sigillata o non sigillata.
+viene utilizzata un’altra sorgente radioattiva6.
 
 3 L’UFSP formula un parere all’attenzione della commissione d’etica in merito al
 
@@ -577,7 +583,6 @@ b.
 l’UFSP non ha presentato obiezioni al progetto di ricerca.
 
 5 In tal caso, la commissione d’etica decide entro 45 giorni dal ricevimento della
-
 documentazione formalmente corretta. Essa comunica la sua decisione all’UFSP.
 
 Sezione 3: Notifiche e rapporto
@@ -589,20 +594,25 @@ Se durante lo svolgimento di un progetto di ricerca devono essere adottate senza
 indugio misure di sicurezza e tutela, la direzione del progetto notifica entro sette
 giorni alla commissione d’etica tali misure e le circostanze per cui si sono rese
 necessarie.
+6
+
+8
+
+Nuova espr. giusta il n. 5 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in
+vigore dal 1° gen. 2018 (RU 2017 4261). Di detta mod. é tenuto conto in tutto il presente
+testo.
+
+O sulla ricerca umana
+
 Art. 21
+
+810.301
 
 Eventi gravi
 
 1 Se durante l’esecuzione del progetto di ricerca sopraggiunge un evento grave per le
 
 persone che vi partecipano, il progetto di ricerca deve essere interrotto.
-
-8
-
-Ordinanza sulla ricerca umana
-
-810.301
-
 2 È considerato grave qualsiasi evento avverso per il quale non si può escludere che
 
 sia imputabile al prelievo di materiale biologico o alla raccolta di dati sanitari personali e che:
@@ -626,41 +636,60 @@ occorre indicare nel protocollo della sperimentazione o su richiesta della commi
 sette giorni. Inoltre le riferisce sul nesso tra l’evento e la raccolta di dati sanitari
 personali o il prelievo di materiale biologico. Nel contempo formula proposte
 sull’ulteriore modo di procedere.
-5 Se un evento grave sopraggiunge nel contesto di un esame con una sorgente radio-
+5 Se un evento grave sopraggiunge nel contesto di un esame con una sorgenti di
 
-attiva in merito al quale l’UFSP ha formulato il proprio parere conformemente
+radiazioni in merito al quale l’UFSP ha formulato il proprio parere conformemente
 all’articolo 19, tale evento è notificato anch’esso all’UFSP entro sette giorni.
 6 La commissione d’etica decide sul seguito del progetto di ricerca entro 30 giorni
 
 dal ricevimento del rapporto.
 Art. 22
 
-Notifica alla conclusione e in caso di interruzione del progetto
-di ricerca
+Notifica alla conclusione e in caso di interruzione del progetto di
+ricerca
 
 La direzione del progetto notifica alla commissione d’etica, entro 90 giorni, l’interruzione o la conclusione del progetto di ricerca.
-Art. 23
+Art. 237
 
-Rapporto per esami con sorgenti radioattive
+Verifica, notifica e rapporto in caso di impiego di sorgenti
+di radiazioni
 
-1 Entro
+1 Nel caso di esami con sorgenti di radiazioni, la direzione del progetto verifica il
 
-un anno dalla conclusione o dall’interruzione di un progetto di ricerca
-comprendente esami con sorgenti radioattive sigillate o non sigillate, la direzione del
-progetto trasmette all’UFSP un rapporto finale contenente tutte le indicazioni rilevanti ai fini della radioprotezione, in particolare una stima retrospettiva delle dosi.
+rispetto dei vincoli di dose di cui all’articolo 45 dell’ordinanza sulla radioprotezione
+del 26 aprile 20178.
+2 Notifica alla commissione d’etica competente il superamento del vincolo di dose
 
-2 Non sussiste alcun obbligo di fare rapporto nel caso di esami di routine di medicina
+ammesso entro sette giorni lavorativi dal momento in cui ne ha conoscenza.
+3 La
 
-nucleare con radiofarmaci omologati.
-3 Nell’ambito del parere di cui all’articolo 19 o su domanda, l’UFSP può prevedere
+commissione d’etica competente può richiedere la consulenza tecnica
+dell’UFSP per valutare il calcolo o la stima della dose nonché per definire ulteriori
+misure.
 
-ulteriori deroghe all’obbligo di fare rapporto.
+7
+8
+
+Nuovo testo giusta il n. 5 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in
+vigore dal 1° gen. 2018 (RU 2017 4261).
+RS 814.501
 
 9
 
 810.301
 
 Medicina e dignità umana
+
+4 Entro un anno dalla conclusione o dall’interruzione di un progetto di ricerca com-
+
+prendente esami con sorgenti radioattive, la direzione del progetto trasmette
+all’UFSP un rapporto finale contenente tutte le indicazioni rilevanti ai fini della radioprotezione, in particolare una stima retrospettiva delle dosi per le persone partecipanti.
+5 Non sussiste alcun obbligo di fare rapporto secondo il capoverso 4 nel caso di
+
+esami di routine di medicina nucleare con radiofarmaci omologati.
+6 Nell’ambito del parere di cui all’articolo 19 o su domanda, l’UFSP può prevedere
+
+ulteriori deroghe dall’obbligo di fare rapporto di cui al capoverso 4.
 
 Capitolo 3:
 Riutilizzazione a scopo di ricerca di materiale biologico e di dati
@@ -696,7 +725,8 @@ Anonimizzazione
 1 Per l’anonimizzazione di materiale biologico e di dati sanitari personali, tutte le
 
 indicazioni che, combinate, permettono di ristabilire senza un onere eccessivo
-l’identità di una persona devono essere rese irreversibilmente irriconoscibili o cancellate.
+l’identità di una persona devono essere rese irreversibilmente irriconoscibili o
+cancellate.
 2 In particolare devono essere resi irreversibilmente irriconoscibili o cancellati il
 
 nome, l’indirizzo, la data di nascita e i numeri d’identificazione univoci.
@@ -709,6 +739,13 @@ Codificazione
 codificati ai sensi degli articoli 32 capoverso 2 e 33 capoverso 2 LRUm se sono
 qualificati come anonimizzati nell’ottica di una persona che non ha accesso al
 codice.
+
+10
+
+O sulla ricerca umana
+
+810.301
+
 2 Il codice deve essere conservato da una persona designata nella domanda che non
 
 partecipa al progetto di ricerca, separatamente dalla raccolta di materiale o di dati e
@@ -719,9 +756,6 @@ Condizioni di decodificazione
 
 Il materiale biologico codificato e i dati sanitari personali codificati possono essere
 decodificati soltanto se:
-
-10
-
 a.
 
 la decodificazione è necessaria per evitare un pericolo incombente per la
@@ -731,11 +765,7 @@ b.
 
 vi è una base legale per la decodificazione; o
 
-Ordinanza sulla ricerca umana
-
 c.
-
-810.301
 
 la decodificazione è necessaria per tutelare i diritti della persona interessata,
 segnatamente la revoca.
@@ -743,9 +773,9 @@ segnatamente la revoca.
 Sezione 2: Informazione e consenso
 Art. 28
 
-Informazione e consenso per la riutilizzazione in forma
-non codificata di materiale biologico e di dati personali genetici per
-un progetto di ricerca
+Informazione e consenso per la riutilizzazione in forma non
+codificata di materiale biologico e di dati personali genetici per un
+progetto di ricerca
 
 1 La persona interessata deve essere informata, oralmente e per scritto, circa:
 
@@ -787,10 +817,16 @@ ulteriori informazioni necessarie alla persona interessata per decidere.
 3 Il consenso deve essere dato per scritto.
 4 Le deroghe alla forma scritta sono rette per analogia dall’articolo 9.
 
+11
+
+810.301
+
+Medicina e dignità umana
+
 Art. 29
 
-Informazione e consenso per la riutilizzazione in forma codificata
-di materiale biologico e di dati genetici personali a scopo di ricerca
+Informazione e consenso per la riutilizzazione in forma codificata di
+materiale biologico e di dati genetici personali a scopo di ricerca
 
 1 La persona interessata deve essere informata, oralmente e per scritto, circa:
 
@@ -811,12 +847,6 @@ d.
 
 la possibilità di trasmettere a terzi il materiale biologico e i dati personali
 genetici a scopo di ricerca.
-
-11
-
-810.301
-
-Medicina e dignità umana
 
 2 Il
 
@@ -878,15 +908,19 @@ la possibilità di trasmettere a terzi i dati personali a scopo di ricerca.
 2 Il consenso deve essere dato per scritto; le deroghe sono rette per analogia dall’arti-
 
 colo 9.
+
+12
+
+O sulla ricerca umana
+
 Art. 32
+
+810.301
 
 Informazione sulla prevista riutilizzazione in forma codificata di dati
 sanitari personali non genetici a scopo di ricerca
 
 La persona interessata deve essere informata, oralmente o per scritto, circa:
-
-12
-
 a.
 
 la prevista riutilizzazione a scopo di ricerca dei dati sanitari personali non
@@ -904,10 +938,6 @@ del codice;
 d.
 
 la possibilità di trasmettere a terzi i dati personali a scopo di ricerca.
-
-Ordinanza sulla ricerca umana
-
-810.301
 
 Sezione 3:
 Procedura di autorizzazione e obblighi di notifica per i progetti di
@@ -964,33 +994,28 @@ per la presentazione della domanda, l’articolo 14;
 b.
 
 per la procedura e i termini, l’articolo 16;
+13
 
+810.301
 c.
-
-per i progetti di ricerca multicentrici, l’articolo 17.
-
 Art. 36
 
+Medicina e dignità umana
+
+per i progetti di ricerca multicentrici, l’articolo 17.
 Obblighi di notifica
 
-1 La direzione del progetto notifica previamente alla commissione d’etica un cambi-
+1 La direzione del progetto notifica previamente alla commissione d’etica un cam-
 
-amento della direzione del progetto.
+biamento della direzione del progetto.
 2 Essa notifica alla commissione d’etica, entro 90 giorni, la conclusione o l’inter-
 
 ruzione del progetto di ricerca.
 
-13
-
-810.301
-
-Medicina e dignità umana
-
 Sezione 4:
-Procedura di autorizzazione e obblighi di notifica per
-la riutilizzazione di materiale biologico e di dati sanitari personali per
-la ricerca in caso di assenza di consenso e d’informazione secondo
-l’articolo 34 LRUm
+Procedura di autorizzazione e obblighi di notifica per la riutilizzazione
+di materiale biologico e di dati sanitari personali per la ricerca in caso
+di assenza di consenso e d’informazione secondo l’articolo 34 LRUm
 Art. 37
 
 Ambiti di verifica
@@ -1051,8 +1076,11 @@ Art. 39
 Autorizzazione
 
 L’autorizzazione contiene almeno le indicazioni seguenti:
-
 14
+
+O sulla ricerca umana
+
+810.301
 
 a.
 
@@ -1069,16 +1097,13 @@ c.
 la cerchia delle persone autorizzate a trasmettere il materiale biologico e i
 dati personali;
 
-Ordinanza sulla ricerca umana
-
 d.
-
-Art. 40
-
-810.301
 
 la cerchia delle persone autorizzate a ricevere il materiale biologico e i dati
 personali.
+
+Art. 40
+
 Notifiche
 
 1 La direzione del progetto notifica previamente alla commissione d’etica le modifi-
@@ -1141,7 +1166,12 @@ c.
 
 per i progetti di ricerca multicentrici, la procedura di cui all’articolo 17.
 
+15
+
+810.301
 Art. 43
+
+Medicina e dignità umana
 
 Notifiche
 
@@ -1155,12 +1185,6 @@ il cambiamento della direzione del progetto;
 b.
 
 per i progetti di ricerca su persone decedute sottoposte a respirazione artificiale, le modifiche essenziali del piano di ricerca.
-
-15
-
-810.301
-
-Medicina e dignità umana
 
 2 Essa notifica alla commissione d’etica, entro 90 giorni, la conclusione o l’inter-
 
@@ -1195,9 +1219,9 @@ d.
 l’impiego dell’embrione o del feto dopo la conclusione della ricerca.
 
 2 L’informazione può aver luogo anche in forme diverse da quella testuale.
-3 Il consenso deve essere dato per scritto. Le conseguenze di una revoca sono dis-
+3 Il consenso deve essere dato per scritto. Le conseguenze di una revoca sono discip-
 
-ciplinate nell’articolo 10;
+linate nell’articolo 10;
 4 Le deroghe alla forma scritta sono rette per analogia dall’articolo 9.
 
 Art. 45
@@ -1233,6 +1257,10 @@ f.
 
 il rispetto delle prescrizioni relative alla conservazione del materiale biologico o dei dati sanitari personali;
 
+O sulla ricerca umana
+
+810.301
+
 g.
 
 la qualifica professionale della direzione del progetto e degli altri ricercatori;
@@ -1241,11 +1269,7 @@ h.
 
 altri ambiti, ove necessario per valutare la protezione delle persone interessate.
 
-Ordinanza sulla ricerca umana
-
 Art. 46
-
-810.301
 
 Disposizioni applicabili
 
@@ -1286,7 +1310,7 @@ considerati progetti di ricerca della categoria B.
 responsabilità, garanzia e notifica sono retti dal nuovo diritto.
 3 La commissione d’etica prende la decisione di cui al capoverso 2 secondo la pro-
 
-cedura semplificata prevista all’articolo 6 dell’ordinanza del 20 settembre 20135
+cedura semplificata prevista all’articolo 6 dell’ordinanza del 20 settembre 20139
 sull’organizzazione relativa alla LRUm.
 4 Le disposizioni della presente ordinanza si applicano:
 
@@ -1303,7 +1327,7 @@ alle notifiche relative ai progetti di ricerca secondo i capitoli 3–5.
 di ricerca non soggetti all’obbligo di autorizzazione secondo il diritto previgente ai
 sensi dell’articolo 67 capoverso 2 LRUm entro sei mesi dalla conferma del ricevimento della documentazione formalmente corretta.
 
-5
+9
 
 RS 810.308
 
@@ -1320,7 +1344,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2014.
 
 18
 
-Ordinanza sulla ricerca umana
+O sulla ricerca umana
 
 810.301
 Allegato 1
@@ -1349,11 +1373,13 @@ Medicina e dignità umana
 Allegato 2
 (art. 14, 17, 18, 19)
 
-Documentazione richiesta per la procedura presso
-la commissione d’etica competente
+Documentazione richiesta per la procedura presso la
+commissione d’etica competente
 1
 
-Documenti richiesti per i progetti di ricerca con persone che comportano il prelievo di materiale biologico o la raccolta di dati sanitari personali
+Documenti richiesti per i progetti di ricerca con persone che
+comportano il prelievo di materiale biologico o la raccolta di dati
+sanitari personali
 
 1.1
 
@@ -1405,8 +1431,8 @@ quanto concerne il finanziamento del progetto di ricerca, la retribuzione della 
 
 2
 
-Ulteriori documenti per progetti di ricerca comprendenti esami con
-sorgenti radioattive
+Ulteriori documenti per progetti di ricerca comprendenti esami
+con sorgenti di radiazioni
 
 2.1
 
@@ -1417,23 +1443,23 @@ e delle dosi tumorali;
 2.2
 
 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo
-19916 sulla radioprotezione.
+199110 sulla radioprotezione.
 
-6
+10
 
 20
 
 RS 814.50
 
-Ordinanza sulla ricerca umana
+O sulla ricerca umana
 
 810.301
 
 3
 
-Ulteriori documenti per progetti di ricerca che comprendono esami con
-sorgenti radioattive sigillate o non sigillate e richiedono un parere
-dell’UFSP conformemente all’articolo 19 capoverso 2
+Ulteriori documenti per progetti di ricerca che comprendono
+esami con sorgente radioattiva e richiedono un parere dell’UFSP
+conformemente all’articolo 19 capoverso 2
 
 3.1
 
@@ -1458,12 +1484,12 @@ sull’essere umano e indicazioni sulle loro qualifiche specifiche;
 3.5
 
 indicazioni conformemente al modulo dell’UFSP per progetti di ricerca con
-radiofarmaci o con sostanze contrassegnate come radioattive7.
+radiofarmaci o con sostanze contrassegnate come radioattive11.
 
 4
 
-Documenti richiesti per i progetti di ricerca per i quali sono riutilizzati
-materiale biologico o dati sanitari personali
+Documenti richiesti per i progetti di ricerca per i quali sono
+riutilizzati materiale biologico o dati sanitari personali
 
 4.1
 
@@ -1507,7 +1533,7 @@ progetto;
 eventuali autorizzazioni delle commissioni d’etica in Svizzera per il prelievo
 di materiale biologico o per la raccolta di dati sanitari personali.
 
-7
+11
 
 Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, Divisione
 radioprotezione, 3003 Berna, oppure scaricato dal sito www.bag.admin.ch > Temi >
@@ -1521,9 +1547,9 @@ Medicina e dignità umana
 
 5
 
-Documenti richiesti per la riutilizzazione di materiale biologico o di dati
-sanitari personali in caso di assenza di consenso e di informazione
-secondo l’articolo 34 LRUm
+Documenti richiesti per la riutilizzazione di materiale biologico o
+di dati sanitari personali in caso di assenza di consenso e di
+informazione secondo l’articolo 34 LRUm
 
 5.1
 
@@ -1605,16 +1631,16 @@ attestato relativo al rispetto dei requisiti in materia di consenso conformement
 attestato relativo al rispetto dell’accertamento preliminare del decesso
 secondo l’articolo 37 capoverso 1 LRUm;
 
+22
+
+O sulla ricerca umana
+
+810.301
+
 6.5
 
 per i progetti di ricerca su persone decedute sottoposte a respirazione artificiale: motivo del coinvolgimento di tali persone nel progetto di ricerca e
 prova dell’indipendenza delle persone che hanno accertato il decesso;
-
-22
-
-Ordinanza sulla ricerca umana
-
-810.301
 
 6.6
 
@@ -1642,8 +1668,9 @@ accordi tra la direzione del progetto e terzi, segnatamente per quanto concerne 
 
 7
 
-Documenti richiesti per i progetti di ricerca su embrioni e feti provenienti da interruzioni di gravidanza e aborti spontanei, compresi i nati
-morti
+Documenti richiesti per i progetti di ricerca su embrioni e feti
+provenienti da interruzioni di gravidanza e aborti spontanei,
+compresi i nati morti
 
 7.1
 
@@ -1687,6 +1714,12 @@ curriculum vitae della direzione del progetto, con l’attestato delle sue conos
 progetto di ricerca, comprese le loro funzioni e le corrispondenti conoscenze
 professionali;
 
+23
+
+810.301
+
+Medicina e dignità umana
+
 7.10
 
 indicazioni relative alle infrastrutture esistenti nel luogo di svolgimento del
@@ -1695,16 +1728,11 @@ progetto;
 7.11
 
 accordi tra la direzione del progetto e terzi, segnatamente per quanto concerne il finanziamento del progetto di ricerca, la sua remunerazione e la pubblicazione.
-23
-
-810.301
-
-Medicina e dignità umana
 
 8
 
-Documenti da fornire alle commissioni d’etica interessate in caso di
-progetti di ricerca multicentrici
+Documenti da fornire alle commissioni d’etica interessate in caso
+di progetti di ricerca multicentrici
 
 8.1
 

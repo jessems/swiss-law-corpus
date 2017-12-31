@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/642"
 title: "Ordonnance du 20 septembre 2013 relative à la recherche sur l'être humain à l'exception des essais cliniques (Ordonnance relative à la recherche sur l'être humain, ORH)"
 short: "ORH"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-642-20140101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-642-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 relative à la recherche sur l’être humain à l’exception
 des essais cliniques
 (Ordonnance relative à la recherche sur l’être humain, ORH)
-du 20 septembre 2013 (Etat le 1er janvier 2014)
+du 20 septembre 2013 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu la loi du 30 septembre 2011 relative à la recherche sur l’être humain (LRH)1,
@@ -33,7 +33,7 @@ La présente ordonnance règle:
 a.
 
 les exigences fixées pour la réalisation de projets de recherche sur l’être
-humain à l’exception des essais cliniques; et
+humain à l’exception des essais cliniques, et
 
 b.
 
@@ -51,14 +51,19 @@ Art. 3
 
 Responsabilités de la direction du projet et du promoteur
 
-1 La direction du projet est responsable de la réalisation pratique du projet de recher-
+1 La direction du projet est responsable de la réalisation pratique du projet de re-
 
-che en Suisse et de la protection des personnes participant au projet de recherche au
-lieu de réalisation.
+cherche en Suisse et de la protection des personnes participant au projet de recherche
+au lieu de réalisation.
 2 Elle est en outre responsable de l’initiative du projet de recherche, notamment du
 
 lancement, de la gestion et du financement en Suisse, dans la mesure où aucune
 autre personne ou institution sise en Suisse n’en assume la responsabilité (promoteur).
+Art. 4
+
+Qualifications professionnelles
+
+1 La direction d’un projet de recherche doit:
 
 RO 2013 3381
 1
@@ -69,13 +74,8 @@ RS 810.305
 1
 
 810.301
-Art. 4
 
 Médecine et dignité humaine
-
-Qualifications professionnelles
-
-1 La direction d’un projet de recherche doit:
 
 a.
 
@@ -97,12 +97,12 @@ un projet de recherche ou être en mesure de les garantir par le biais d’un ex
 connaissances et de l’expérience professionnelles nécessaires à l’activité concernée.
 Art. 5
 
-Conservation de données personnelles liées à la santé
-et de matériel biologique
+Conservation de données personnelles liées à la santé et de matériel
+biologique
 
-1 Quiconque conserve des données personnelles liées à la santé à des fins de recher-
+1 Quiconque conserve des données personnelles liées à la santé à des fins de re-
 
-che doit garantir leur protection par le biais de mesures opérationnelles et organisationnelles appropriées, notamment:
+cherche doit garantir leur protection par le biais de mesures opérationnelles et organisationnelles appropriées, notamment:
 a.
 
 permettre l’emploi des données personnelles liées à la santé aux seules personnes qui en ont besoin pour accomplir leurs tâches;
@@ -119,9 +119,6 @@ garantir la traçabilité.
 2 Quiconque conserve du matériel biologique à des fins de recherche doit notam-
 
 ment:
-
-2
-
 a.
 
 respecter les principes au sens de l’al. 1;
@@ -135,13 +132,9 @@ c.
 
 mettre à disposition les ressources nécessaires à la conservation.
 
-Ordonnance relative à la recherche sur l’être humain
-
-810.301
-
 Chapitre 2
-Recherche sur des personnes en lien avec des mesures
-de prélèvement de matériel biologique ou de collecte de données
+Recherche sur des personnes en lien avec des mesures de
+prélèvement de matériel biologique ou de collecte de données
 personnelles liées à la santé
 Section 1
 Dispositions générales
@@ -152,16 +145,20 @@ Projet de recherche
 Est réputé être un projet de recherche en vertu du présent chapitre tout projet pour
 lequel du matériel biologique est prélevé sur une personne ou des données personnelles liées à sa santé sont collectées dans le but:
 a.
+2
 
 de répondre à une problématique scientifique; ou
 
-b.
+O relative à la recherche sur l’être humain
 
-de réutiliser le matériel biologique ou les données liées à la santé à des fins
-de recherche.
+b.
 
 Art. 7
 
+810.301
+
+de réutiliser le matériel biologique ou les données liées à la santé à des fins
+de recherche.
 Classification
 
 1 Un projet de recherche est de catégorie A lorsque les risques et les contraintes
@@ -173,8 +170,10 @@ de données personnelles sont minimaux.
 inhérents aux mesures prévues sont plus que minimaux.
 3 Les risques et les contraintes inhérents au prélèvement de matériel biologique ou à
 
-la collecte de données personnelles liées à la santé sont minimaux lorsque les mesures, dans leur intensité et leur qualité, n’ont que des répercussions minimes et temporaires sur la santé de la personne participant au projet, compte tenu de la vulnérabilité de la personne participant au projet et des circonstances concrètes. Peuvent
-notamment présenter des risques et contraintes minimaux:
+la collecte de données personnelles liées à la santé sont minimaux lorsque les mesures, dans leur intensité et leur qualité, n’ont que des répercussions minimes et
+temporaires sur la santé de la personne participant au projet, compte tenu de la
+vulnérabilité de la personne participant au projet et des circonstances concrètes.
+Peuvent notamment présenter des risques et contraintes minimaux:
 a.
 
 les questionnaires et les observations;
@@ -204,12 +203,7 @@ susceptibles d’émettre des rayonnements ionisants, dans la mesure où la
 dose effective est inférieure à 5 mSv par projet de recherche et par personne
 examinée.
 
-3
-
-810.301
 Art. 8
-
-Médecine et dignité humaine
 
 Information
 
@@ -234,6 +228,11 @@ d.
 
 le droit qu’elle a de recevoir en tout temps des renseignements sur d’autres
 questions;
+3
+
+810.301
+
+Médecine et dignité humaine
 
 e.
 
@@ -289,13 +288,6 @@ la commission d’éthique de la recherche (commission d’éthique) compétente
 2 Dans le cas d’espèce, l’information et le consentement peuvent avoir lieu sous une
 
 forme autre que la forme écrite:
-
-4
-
-Ordonnance relative à la recherche sur l’être humain
-
-810.301
-
 a.
 
 lorsque, pour des raisons corporelles ou cognitives, la personne concernée ne
@@ -303,12 +295,13 @@ peut pas lire ou écrire; et
 
 b.
 
-lorsque la direction du projet apporte la preuve de l’information et du
-consentement, notamment par le biais d’une attestation écrite de témoins ou
-de l’enregistrement du consentement donné verbalement.
+lorsque la direction du projet apporte la preuve de l’information et du consentement, notamment par le biais d’une attestation écrite de témoins ou de
+l’enregistrement du consentement donné verbalement.
 
 3 Dans le cas d’espèce, l’information peut être donnée sous une autre forme que la
 forme écrite:
+
+4
 
 a.
 
@@ -320,7 +313,11 @@ b.
 lorsque, pour l’information verbale, un traducteur indépendant et qualifié est
 consulté et que celui-ci confirme par écrit que l’information a eu lieu.
 
+O relative à la recherche sur l’être humain
+
 Art. 10
+
+810.301
 
 Conséquences de la révocation
 
@@ -354,9 +351,6 @@ Exceptions à la responsabilité
 
 Est libéré de la responsabilité au sens de l’art. 19, al. 1, LRH celui qui prouve que le
 dommage:
-
-3
-
 a.
 
 n’a que des effets minimaux sur la santé et est temporaire; et
@@ -365,14 +359,7 @@ b.
 
 ne dépasse pas l’ampleur qui est à prévoir en fonction de l’état de la science.
 
-RS 810.305
-
-5
-
-810.301
 Art. 13
-
-Médecine et dignité humaine
 
 Garantie
 
@@ -386,6 +373,18 @@ réglés dans l’annexe 1.
 
 fin du projet de recherche.
 4 Au surplus, les art. 11, 13, al. 1, et 14 OClin4 sont applicables par analogie.
+
+3
+4
+
+RS 810.305
+RS 810.305
+
+5
+
+810.301
+
+Médecine et dignité humaine
 
 Section 2
 
@@ -408,8 +407,6 @@ Art. 15
 Domaines de vérification
 
 La commission d’éthique compétente vérifie:
-
-4
 
 6
 
@@ -435,26 +432,14 @@ les mesures de protection relatives au traitement des données personnelles,
 4. à la nécessité d’inclure des personnes, notamment celles qui sont particulièrement vulnérables (art. 11 LRH),
 5. aux critères de sélection des personnes prévues pour participer au projet
 de recherche,
-
-RS 810.305
-
-Ordonnance relative à la recherche sur l’être humain
-
-6.
-7.
-8.
-
-810.301
-
-au déroulement prévu de l’information et de l’obtention du consentement, y compris la fixation d’un temps de réflexion approprié,
-à une rémunération équitable des personnes participant au projet de recherche et au respect de l’interdiction de commercialiser (art. 9 LRH),
+6. au déroulement prévu de l’information et de l’obtention du consentement, y compris la fixation d’un temps de réflexion approprié,
+7. à une rémunération équitable des personnes participant au projet de recherche et au respect de l’interdiction de commercialiser (art. 9 LRH),
 et
-au respect des prescriptions relatives à l’intégrité scientifique;
+8. au respect des prescriptions relatives à l’intégrité scientifique;
 
 d.
 
-l’intégralité des documents relatifs au recrutement, à l’information et au
-consentement ainsi que leur intelligibilité, notamment pour ce qui a trait à
+l’intégralité des documents relatifs au recrutement, à l’information et au consentement ainsi que leur intelligibilité, notamment pour ce qui a trait à
 l’intégration éventuelle de personnes particulièrement vulnérables;
 
 e.
@@ -462,10 +447,15 @@ e.
 pour les projets de recherche de catégorie B, la garantie du droit à
 l’indemnisation en cas de dommages (art. 20 LRH);
 
+O relative à la recherche sur l’être humain
+
+810.301
+
 f.
 
-en outre, pour les examens à l’aide de sources de rayonnements, la conformité à la législation sur la radioprotection ainsi que l’estimation de la dose
-sauf si un avis de l’Office fédéral de la santé publique (OFSP) doit être sollicité en application de l’art. 19, al. 2;
+en outre, pour les examens à l’aide de sources de rayonnement5, la conformité à la législation sur la radioprotection ainsi que l’estimation de la dose sauf
+si un avis de l’Office fédéral de la santé publique (OFSP) doit être sollicité
+en application de l’art. 19, al. 2;
 
 g
 
@@ -498,8 +488,7 @@ Procédure et délais
 
 1 La commission d’éthique confirme la réception de la demande à la direction du
 
-projet dans les sept jours et lui indique les éléments du dossier qui ne sont pas
-conformes aux exigences formelles.
+projet dans les sept jours et lui indique les éléments du dossier qui ne sont pas conformes aux exigences formelles.
 2 Elle rend une décision dans les 30 jours à compter de l’attestation de la réception
 
 du dossier conforme aux exigences formelles.
@@ -513,13 +502,6 @@ Projets de recherche multicentriques
 1 La direction du projet dépose la demande pour un projet de recherche multicen-
 
 trique au sens de l’art. 47, al. 2, LRH auprès de la commission directrice.
-
-7
-
-810.301
-
-Médecine et dignité humaine
-
 2 La commission directrice confirme la réception de la demande à la direction du
 
 projet dans les sept jours en lui indiquant si le dossier est conforme aux exigences
@@ -528,6 +510,18 @@ formelles.
 
 ments requis au sens de l’annexe 2 en nombre suffisant aux commissions d’éthiques
 compétentes pour les différents lieux de réalisation du projet de recherche (commissions d’éthique concernées). Celles-ci examinent si les exigences locales sont remplies et transmettent leur avis à la commission directrice dans les quinze jours.
+
+5
+
+Nouvelle expression selon le ch. 5 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261). Il a été tenu compte de cette
+mod. dans tout le texte.
+
+7
+
+810.301
+
+Médecine et dignité humaine
+
 4 La commission directrice rend une décision dans les 45 jours à compter de la
 
 confirmation de réception du dossier de demande conforme aux exigences formelles.
@@ -549,7 +543,8 @@ l’informe sur les raisons de la modification.
 
 a.
 
-les modifications qui ont une influence sur la sécurité et la santé des personnes participant au projet de recherche ainsi que sur leurs droits et leurs obligations;
+les modifications qui ont une influence sur la sécurité et la santé des personnes participant au projet de recherche ainsi que sur leurs droits et leurs
+obligations;
 
 b.
 
@@ -572,26 +567,22 @@ les 30 jours. L’art. 16 est applicable par analogie.
 cations essentielles apportées à un projet de recherche multicentrique autorisé.
 Art. 19
 
-Procédure applicable aux examens à l’aide de sources
-de rayonnements
+Procédure applicable aux examens à l’aide de sources de
+rayonnement
 
-1 Pour les examens à l’aide de sources de rayonnements, la direction du projet four-
+1 Pour les examens à l’aide de sources de rayonnement, la direction du projet fournit
 
-nit à la commission d’éthique compétente les documents supplémentaires requis au
-sens de l’annexe 2, ch. 2. La procédure d’autorisation est régie par les art. 14 à 18,
-sous réserve des alinéas qui suivent.
-
-8
-
-Ordonnance relative à la recherche sur l’être humain
-
-810.301
-
+à la commission d’éthique compétente les documents supplémentaires requis au sens
+de l’annexe 2, ch. 2. La procédure d’autorisation est régie par les art. 14 à 18, sous
+réserve des alinéas qui suivent.
 2 La direction du projet fournit de plus à l’OFSP les documents de la demande requis
 
 au sens de l’annexe 2, ch. 3, et il en avise parallèlement la commission d’éthique,
 lorsque la dose effective est supérieure à 5 mSv par personne et par an, compte tenu
 du facteur d’incertitude, et:
+
+8
+
 a.
 
 qu’un produit radiopharmaceutique non autorisé en Suisse est utilisé;
@@ -599,11 +590,15 @@ qu’un produit radiopharmaceutique non autorisé en Suisse est utilisé;
 b.
 
 qu’un produit radiopharmaceutique autorisé en Suisse est utilisé et qu’il ne
-s’agit pas d’un examen de routine de médecine nucléaire; ou
+s’agit pas d’un examen de routine de médecine nucléaire, ou
+
+O relative à la recherche sur l’être humain
+
+810.301
+
+qu’une autre source radioactive6.
 
 c.
-
-qu’une autre source radioactive scellée ou non scellée est utilisée.
 
 3 L’OFSP émet un avis à l’intention de la commission d’éthique sur le respect de la
 
@@ -662,6 +657,16 @@ met la vie en danger ou entraîne un décès.
 
 au projet de recherche, d’autres événements doivent être désignés comme graves par
 le protocole de recherche ou à la demande de la commission d’éthique compétente.
+4 La direction du projet annonce à la commission d’éthique les événements graves
+
+dans les sept jours. Elle établit en outre, à l’intention de cette dernière, un rapport sur
+le lien entre l’événement grave annoncé et la collecte de données personnelles liées à
+la santé ou le prélèvement de matériel biologique. En même temps, elle présente des
+propositions sur la suite à donner.
+6
+
+Nouvelle expression selon le ch. 5 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261). Il a été tenu compte de cette
+mod. dans tout le texte.
 
 9
 
@@ -669,15 +674,9 @@ le protocole de recherche ou à la demande de la commission d’éthique compét
 
 Médecine et dignité humaine
 
-4 La direction du projet annonce à la commission d’éthique les événements graves
-
-dans les sept jours. Elle établit en outre, à l’intention de cette dernière, un rapport sur
-le lien entre l’événement grave annoncé et la collecte de données personnelles liées à
-la santé ou le prélèvement de matériel biologique. En même temps, elle présente des
-propositions sur la suite à donner.
 5 Si un événement grave se produit au cours d’un examen à l’aide d’une source de
 
-rayonnements pour lequel l’OFSP a rendu un avis selon l’art. 19, cet événement doit
+rayonnement pour lequel l’OFSP a rendu un avis selon l’art. 19, cet événement doit
 en outre être annoncé à l’OFSP dans les sept jours.
 6 La commission d’éthique rend sa décision sur la poursuite du projet de recherche
 
@@ -688,24 +687,52 @@ Annonce de la fin ou de l’arrêt du projet de recherche
 
 La direction du projet annonce à la commission d’éthique la fin ou l’arrêt du projet
 de recherche dans les 90 jours.
-Art. 23
+Art. 237
 
-Rapport sur les examens avec des sources de rayonnements
+Contrôle, annonce et rapport sur les examens à l’aide de sources de
+rayonnement
 
-1 La direction du projet transmet à l’OFSP dans l’année suivant la fin ou l’arrêt d’un
+1 Lors d’examens avec des sources de rayonnement, la direction du projet contrôle le
 
-projet de recherche qui comportait des examens avec des sources radioactives scellées ou non scellées un rapport final avec toutes les indications pertinentes sur la
-radioprotection, en particulier une estimation a posteriori de la dose.
-2 Aucun rapport au sens de l’al. 1 n’est exigé pour les examens de routine de méde-
+respect de la contrainte de dose visée à l’art. 45 de l’ordonnance du 26 avril 2017 sur
+la radioprotection8.
+2 Elle annonce un dépassement de la contrainte de dose dans un délai de sept jours
+
+ouvrables suivant la constatation de l’événement à la commission d’éthique.
+3 La
+
+commission d’éthique peut solliciter l’expertise technique de l’OFSP pour
+l’appréciation du calcul ou de l’estimation des doses ainsi que la détermination des
+mesures à prendre.
+
+4 La direction du projet transmet à l’OFSP dans l’année suivant la fin ou l’arrêt d’un
+
+projet de recherche qui comportait des examens avec des sources radioactives un
+rapport final avec toutes les indications pertinentes sur la radioprotection, en particulier une estimation a posteriori de la dose.
+5 Aucun rapport au sens de l’al. 4 n’est exigé pour les examens de routine de méde-
 
 cine nucléaire avec des produits radiopharmaceutiques autorisés.
-3 Dans le cadre de son avis au sens de l’art. 19 ou sur demande, l’OFSP peut prévoir
+6 Dans le cadre de son avis au sens de l’art. 19 ou sur demande, l’OFSP peut prévoir
 
-d’autres exceptions à l’obligation d’établir un rapport.
+d’autres exceptions à l’obligation d’établir un rapport visé à l’al. 4.
+
+7
+8
+
+10
+
+Nouvelle teneur selon le ch. 5 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection,
+en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
+
+RS 814.501
+
+O relative à la recherche sur l’être humain
+
+810.301
 
 Chapitre 3
-Réutilisation pour la recherche avec du matériel biologique et
-des données personnelles liées à la santé
+Réutilisation pour la recherche avec du matériel biologique et des
+données personnelles liées à la santé
 Section 1
 Dispositions générales
 Art. 24
@@ -715,9 +742,6 @@ Réutilisation
 Toute opération effectuée à des fins de recherche avec du matériel biologique déjà
 prélevé ou des données déjà collectées est considéré comme une réutilisation de
 matériel biologique ou de données personnelles liées à la santé, en particulier:
-
-10
-
 a.
 
 le fait de se procurer, de regrouper ou de collecter du matériel biologique ou
@@ -731,11 +755,7 @@ c.
 
 la conservation ou la saisie dans des biobanques ou des banques de données;
 
-Ordonnance relative à la recherche sur l’être humain
-
 d.
-
-810.301
 
 le fait de rendre accessibles, de mettre à disposition ou de communiquer du
 matériel biologique ou des données personnelles liées à la santé.
@@ -778,7 +798,12 @@ b.
 
 une base légale pour le décodage existe; ou que
 
+11
+
+810.301
 c.
+
+Médecine et dignité humaine
 
 le décodage est nécessaire pour garantir les droits de la personne concernée,
 notamment le droit de révocation.
@@ -789,9 +814,9 @@ Consentement éclairé et information
 
 Art. 28
 
-Consentement éclairé pour la réutilisation de matériel biologique
-et de données personnelles génétiques pour un projet de recherche
-sous une forme non codée
+Consentement éclairé pour la réutilisation de matériel biologique et
+de données personnelles génétiques pour un projet de recherche sous
+une forme non codée
 
 1 Les informations suivantes doivent être fournies à la personne concernée par écrit
 
@@ -804,12 +829,6 @@ b.
 
 le droit qu’elle a en tout temps de refuser de participer au projet de recherche
 ou de révoquer son consentement sans avoir à justifier sa décision;
-
-11
-
-810.301
-
-Médecine et dignité humaine
 
 c.
 
@@ -843,13 +862,16 @@ d’autres éléments nécessaires pour qu’elle puisse prendre sa décision.
 
 Art. 29
 
-Consentement éclairé pour la réutilisation de matériel biologique
-et de données personnelles génétiques à des fins de recherche sous
-une forme codée
+Consentement éclairé pour la réutilisation de matériel biologique et
+de données personnelles génétiques à des fins de recherche sous une
+forme codée
 
 1 Les informations suivantes doivent être fournies à la personne concernée par écrit
 
 ou par oral:
+
+12
+
 a.
 
 la réutilisation envisagée du matériel biologique codé et des données personnelles génétiques codées à des fins de recherche;
@@ -857,6 +879,10 @@ la réutilisation envisagée du matériel biologique codé et des données perso
 b.
 
 le droit qu’elle a, en tout temps, de refuser de participer au projet de recherche ou de révoquer son consentement sans avoir à justifier sa décision;
+
+O relative à la recherche sur l’être humain
+
+810.301
 
 c.
 
@@ -877,9 +903,6 @@ des données personnelles génétiques à des fins de recherche
 
 Les informations suivantes doivent être fournies à la personne concernée par écrit ou
 par oral:
-
-12
-
 a.
 
 l’anonymisation envisagée du matériel biologique et des données personnelles génétiques à des fins de recherche;
@@ -887,10 +910,6 @@ l’anonymisation envisagée du matériel biologique et des données personnelle
 b.
 
 le droit qu’elle a de s’y opposer;
-
-Ordonnance relative à la recherche sur l’être humain
-
-810.301
 
 c.
 
@@ -904,8 +923,8 @@ la possibilité de transmettre du matériel biologique et des données à des ti
 Art. 31
 
 Consentement éclairé pour la réutilisation de données personnelles
-non génétiques liées à la santé à des fins de recherche sous
-une forme non codée
+non génétiques liées à la santé à des fins de recherche sous une
+forme non codée
 
 1 Les informations suivantes doivent être fournies à la personne concernée par écrit
 
@@ -939,11 +958,17 @@ par analogie aux exceptions.
 Art. 32
 
 Information sur la réutilisation envisagée de données personnelles
-non génétiques liées à la santé à des fins de recherche sous
-une forme codée
+non génétiques liées à la santé à des fins de recherche sous une
+forme codée
 
 Les informations suivantes doivent être fournies à la personne concernée par écrit ou
 par oral:
+13
+
+810.301
+
+Médecine et dignité humaine
+
 a.
 
 la réutilisation envisagée des données personnelles non génétiques codées
@@ -962,16 +987,10 @@ d.
 la possibilité de transmettre des données personnelles à des tiers à des fins de
 recherche.
 
-13
-
-810.301
-
-Médecine et dignité humaine
-
 Section 3
-Procédure d’autorisation et obligations d’annoncer pour
-les projets de recherche avec du matériel biologique et des données
-personnelles liées à la santé
+Procédure d’autorisation et obligations d’annoncer pour les projets
+de recherche avec du matériel biologique et des données personnelles
+liées à la santé
 Art. 33
 
 Projet de recherche
@@ -1023,8 +1042,11 @@ Dispositions applicables
 
 Les dispositions suivantes sont applicables par analogie:
 a.
+14
 
 pour le dépôt de la demande, l’art. 14;
+
+O relative à la recherche sur l’être humain
 
 b.
 
@@ -1036,6 +1058,8 @@ pour les projets de recherche multicentriques, l’art. 17.
 
 Art. 36
 
+810.301
+
 Obligations d’annoncer
 
 1 La direction du projet annonce au préalable à la commission d’éthique un change-
@@ -1044,12 +1068,6 @@ ment de direction du projet.
 2 Elle annonce la fin ou l’arrêt du projet de recherche à la commission d’éthique
 
 dans les 90 jours.
-
-14
-
-Ordonnance relative à la recherche sur l’être humain
-
-810.301
 
 Section 4
 Procédure d’autorisation et obligations d’annoncer pour la réutilisation
@@ -1112,8 +1130,12 @@ c.
 
 pour la réutilisation ou la collecte de matériel biologique ou de données personnelles liées à la santé selon un protocole de recherche uniforme, mais
 dans différents cantons, la procédure selon l’art. 17.
+15
 
+810.301
 Art. 39
+
+Médecine et dignité humaine
 
 Autorisation
 
@@ -1132,12 +1154,8 @@ c.
 
 le cercle des personnes habilitées à transmettre le matériel biologique et les
 données personnelles liées à la santé;
-15
 
-810.301
 d.
-
-Médecine et dignité humaine
 
 le cercle des personnes habilitées à recevoir le matériel biologique et les
 données personnelles.
@@ -1199,6 +1217,9 @@ Art. 42
 Dispositions applicables
 
 Les dispositions suivantes sont applicables par analogie:
+
+16
+
 a.
 
 pour le dépôt de la demande, l’art. 14;
@@ -1207,20 +1228,19 @@ b.
 
 pour la procédure et les délais, l’art. 16;
 
+O relative à la recherche sur l’être humain
+
 c.
-
-pour les projets de recherche multicentriques, la procédure selon l’art. 17.
-
 Art. 43
 
+810.301
+
+pour les projets de recherche multicentriques, la procédure selon l’art. 17.
 Annonces
 
 1 La direction du projet doit annoncer au préalable à la commission d’éthique les
 
 modifications suivantes apportées au projet de recherche:
-
-16
-
 a.
 
 le changement de direction du projet;
@@ -1228,10 +1248,6 @@ le changement de direction du projet;
 b.
 
 pour les projets de recherche sur des personnes décédées placées sous respiration artificielle, toute modification essentielle du plan de recherche.
-
-Ordonnance relative à la recherche sur l’être humain
-
-810.301
 
 2 Elle annonce la fin ou l’arrêt du projet de recherche à la commission d’éthique
 
@@ -1246,7 +1262,7 @@ Consentement éclairé
 
 1 Pour les projets de recherche sur des embryons et des foetus issus d’interruptions
 
-de grossesse et d’avortements spontanés, y compris des enfants morts-nés, les
+de grossesse et d’avortements spontanés, y compris des enfants mort-nés, les
 informations suivantes sont fournies par écrit et par oral à la femme enceinte, respectivement au couple concerné:
 a.
 
@@ -1288,6 +1304,12 @@ c.
 
 la conformité avec les exigences relatives à l’information et au consentement;
 
+17
+
+810.301
+
+Médecine et dignité humaine
+
 d.
 
 pour les projets de recherche sur des embryons et des fœtus issus
@@ -1311,12 +1333,8 @@ chercheurs;
 h.
 
 d’autres domaines dans la mesure où cela est nécessaire pour évaluer la protection de la femme enceinte ou du couple concerné.
-17
 
-810.301
 Art. 46
-
-Médecine et dignité humaine
 
 Dispositions applicables
 
@@ -1364,8 +1382,18 @@ nouveau droit.
 3 La commission d’éthique rend sa décision selon l’al. 2 en procédure simplifiée
 
 selon l’art. 6 de l’ordonnance d’organisation concernant la LRH du 20 septembre
-20135.
+20139.
 4 Les dispositions de la présente ordonnance sont applicables:
+
+9
+
+18
+
+RS 810.308
+
+O relative à la recherche sur l’être humain
+
+810.301
 
 a.
 
@@ -1388,21 +1416,21 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2014.
 
-5
-
-18
-
-RS 810.308
-
-Ordonnance relative à la recherche sur l’être humain
+19
 
 810.301
+
+Médecine et dignité humaine
+
 Annexe 1
 (art. 13)
 
 Montant de couverture
 Le montant de couverture pour les projets de recherche sur des personnes relevant de
 la catégorie B est d’au moins:
+
+20
+
 a.
 
 250 000 francs par personne;
@@ -1415,12 +1443,9 @@ c.
 
 3 millions de francs pour l’ensemble du projet de recherche.
 
-19
+O relative à la recherche sur l’être humain
 
 810.301
-
-Médecine et dignité humaine
-
 Annexe 2
 (art. 14, 17, 18 et 19)
 
@@ -1428,9 +1453,9 @@ Documents requis pour la procédure auprès de la commission
 d’éthique compétente
 1
 
-Documents requis pour les projets de recherche sur des personnes en
-lien avec le prélèvement de matériel biologique et la collecte de données
-personnelles liées à la santé
+Documents requis pour les projets de recherche sur des
+personnes en lien avec le prélèvement de matériel biologique et la
+collecte de données personnelles liées à la santé
 
 1.1
 
@@ -1465,9 +1490,8 @@ des données personnelles, notamment leur conservation;
 
 1.8
 
-curriculum vitæ de la direction du projet incluant l’attestation de ses
-connaissances et de son expérience, ainsi qu’une liste des autres personnes
-qui accomplissent le projet de recherche, avec leurs fonctions ainsi que leurs
+curriculum vitæ de la direction du projet incluant l’attestation de ses connaissances et de son expérience, ainsi qu’une liste des autres personnes qui
+accomplissent le projet de recherche, avec leurs fonctions ainsi que leurs
 connaissances professionnelles en la matière;
 
 1.9
@@ -1483,7 +1507,8 @@ la direction du projet et la publication.
 
 2
 
-Documents supplémentaires requis pour les projets de recherche comportant des examens à l’aide de sources de rayonnements
+Documents supplémentaires requis pour les projets de recherche
+comportant des examens à l’aide de sources de rayonnement
 
 2.1
 
@@ -1491,25 +1516,22 @@ Données sur les aspects essentiels de la radioprotection, en particulier un
 calcul ou une estimation de la dose effective de rayonnement, des doses
 délivrées aux organes et des éventuelles doses tumorales;
 
-2.2
-
-les autorisations nécessaires en vertu de l’art. 28 de la loi du 22 mars 1991
-sur la radioprotection6.
-
-6
-
-20
-
-RS 814.50
-
-Ordonnance relative à la recherche sur l’être humain
+21
 
 810.301
 
+Médecine et dignité humaine
+
+2.2
+
+les autorisations nécessaires en vertu de l’art. 28 de la loi du 22 mars 1991
+sur la radioprotection10.
+
 3
 
-Documents supplémentaires requis pour les projets de recherche comportant des examens à l’aide de sources radioactives scellées ou non
-scellées et nécessitant un avis de l’OFSP selon l’art. 19, al. 2
+Documents supplémentaires requis pour les projets de recherche
+comportant des examens à l’aide de sources radioactives et
+nécessitant un avis de l’OFSP selon l’art. 19, al. 2
 
 3.1
 
@@ -1533,11 +1555,13 @@ le nom des personnes responsables de l’utilisation du produit radiopharmaceuti
 3.5
 
 les données selon le formulaire de l’OFSP pour les projets de recherche de
-produits radiopharmaceutiques ou de substances radiomarquées7.
+produits radiopharmaceutiques ou de substances radiomarquées11.
 
 4
 
-Documents requis pour les projets de recherche portant sur la réutilisation de matériel biologique et de données personnelles liées à la santé
+Documents requis pour les projets de recherche portant sur la
+réutilisation de matériel biologique et de données personnelles
+liées à la santé
 
 4.1
 
@@ -1550,8 +1574,8 @@ description de la problématique scientifique;
 
 4.3
 
-documentation de l’origine du matériel biologique et des données personnelles liées à la santé ainsi que du respect des conditions relatives au consentement éclairé et à l’information sur le droit d’opposition au sens des art. 32 et
-33 LRH;
+documentation de l’origine du matériel biologique et des données personnelles liées à la santé ainsi que du respect des conditions relatives au consentement éclairé et à l’information sur le droit d’opposition au sens des art. 32
+et 33 LRH;
 
 4.4
 
@@ -1564,29 +1588,30 @@ de leur codage;
 documentation concernant la sécurité du traitement du matériel biologique et
 des données personnelles, notamment leur conservation;
 
+10
+11
+
+22
+
+RS 814.50
+Ce formulaire peut être obtenu auprès de l’Office fédéral de la santé publique, Division de
+la radioprotection, 3003 Berne, ou consulté sur le site de l’office à l’adresse suivante:
+www.bag.admin.ch > Thèmes > Rayonnement, radioactivité et son.
+
+O relative à la recherche sur l’être humain
+
+810.301
+
 4.6
 
-curriculum vitæ de la direction du projet incluant l’attestation de ses
-connaissances et de son expérience, ainsi qu’une liste des autres personnes
-qui accomplissent le projet de recherche, avec leurs fonctions ainsi que leurs
+curriculum vitæ de la direction du projet incluant l’attestation de ses connaissances et de son expérience, ainsi qu’une liste des autres personnes qui
+accomplissent le projet de recherche, avec leurs fonctions ainsi que leurs
 connaissances professionnelles en la matière;
 
 4.7
 
 indications relatives aux infrastructures disponibles au lieu de réalisation du
 projet de recherche;
-
-7
-
-Ce formulaire peut être obtenu auprès de l’Office fédéral de la santé publique, Division de
-la radioprotection, 3003 Berne, ou consulté sur le site de l’office à l’adresse suivante:
-www.bag.admin.ch > Thèmes > Rayonnement, radioactivité et son.
-
-21
-
-810.301
-
-Médecine et dignité humaine
 
 4.8
 
@@ -1595,9 +1620,9 @@ pour le prélèvement du matériel biologique ou la collecte des données person
 
 5
 
-Documents requis pour la réutilisation de matériel biologique et de
-données personnelles liées à la santé en cas de défaut de consentement et
-d’information au sens de l’art. 34 LRH
+Documents requis pour la réutilisation de matériel biologique et
+de données personnelles liées à la santé en cas de défaut de
+consentement et d’information au sens de l’art. 34 LRH
 
 5.1
 
@@ -1648,9 +1673,8 @@ indications relatives à la durée de conservation;
 
 5.11
 
-curriculum vitæ de la direction du projet incluant l’attestation de ses
-connaissances et de son expérience, ainsi qu’une liste des autres personnes
-qui accomplissent le projet de recherche, avec leurs fonctions ainsi que leurs
+curriculum vitæ de la direction du projet incluant l’attestation de ses connaissances et de son expérience, ainsi qu’une liste des autres personnes qui
+accomplissent le projet de recherche, avec leurs fonctions ainsi que leurs
 connaissances professionnelles en la matière;
 
 5.12
@@ -1658,10 +1682,16 @@ connaissances professionnelles en la matière;
 indications relatives aux infrastructures disponibles au lieu de réalisation du
 projet de recherche.
 
+23
+
+810.301
+
+Médecine et dignité humaine
+
 6
 
-Documents requis pour les projets de recherche sur des personnes
-décédées
+Documents requis pour les projets de recherche sur des
+personnes décédées
 
 6.1
 
@@ -1681,12 +1711,6 @@ l’art. 36 LRH;
 
 preuve du constat préalable du décès au sens de l’art. 37, al. 1, LRH;
 
-22
-
-Ordonnance relative à la recherche sur l’être humain
-
-810.301
-
 6.5
 
 pour les projets de recherche sur des personnes décédées placées sous respiration artificielle, la justification de la raison pour laquelle il faut inclure ces
@@ -1704,9 +1728,8 @@ des données personnelles, notamment leur conservation;
 
 6.8
 
-curriculum vitæ de la direction du projet incluant l’attestation de ses
-connaissances et de son expérience, ainsi qu’une liste des autres personnes
-qui accomplissent le projet de recherche, avec leurs fonctions ainsi que leurs
+curriculum vitæ de la direction du projet incluant l’attestation de ses connaissances et de son expérience, ainsi qu’une liste des autres personnes qui
+accomplissent le projet de recherche, avec leurs fonctions ainsi que leurs
 connaissances professionnelles en la matière;
 
 6.9
@@ -1716,14 +1739,14 @@ projet de recherche;
 
 6.10
 
-accords entre la direction du projet et des tiers, notamment en ce qui concerne le financement du projet de recherche, la rémunération de la direction du
-projet et la publication.
+accords entre la direction du projet et des tiers, notamment en ce qui concerne le financement du projet de recherche, la rémunération de la direction
+du projet et la publication.
 
 7
 
-Documents requis pour les projets de recherche sur des embryons et des
-fœtus issus d’interruptions de grossesse et d’avortements spontanés, y
-compris des enfants mort-nés
+Documents requis pour les projets de recherche sur des
+embryons et des fœtus issus d’interruptions de grossesse et
+d’avortements spontanés, y compris des enfants mort-nés
 
 7.1
 
@@ -1749,6 +1772,12 @@ relatives au consentement au sens des art. 39, al. 1, ou 40, al. 1, LRH;
 description des mesures prévues pour garantir le respect du constat préalable
 du décès au sens des art. 39, al. 3, respectivement l’art. 40, al. 2, LRH;
 
+24
+
+O relative à la recherche sur l’être humain
+
+810.301
+
 7.6
 
 pour les projets de recherche sur des embryons et des fœtus issus d’interruptions de grossesse, l’attestation du respect des conditions visées à l’art. 39,
@@ -1765,20 +1794,14 @@ des données personnelles, notamment leur conservation;
 
 7.9
 
-curriculum vitæ de la direction du projet incluant l’attestation de ses
-connaissances et de son expérience, ainsi qu’une liste des autres personnes
-qui accomplissent le projet de recherche, avec leurs fonctions ainsi que leurs
+curriculum vitæ de la direction du projet incluant l’attestation de ses connaissances et de son expérience, ainsi qu’une liste des autres personnes qui
+accomplissent le projet de recherche, avec leurs fonctions ainsi que leurs
 connaissances professionnelles en la matière;
 
 7.10
 
 indications relatives aux infrastructures disponibles au lieu de réalisation du
 projet de recherche;
-23
-
-810.301
-
-Médecine et dignité humaine
 
 7.11
 
@@ -1787,8 +1810,8 @@ concerne le financement du projet de recherche, la rémunération de la directio
 
 8
 
-Documents à fournir aux commissions d’éthique concernées pour les
-projets de recherche multicentriques
+Documents à fournir aux commissions d’éthique concernées
+pour les projets de recherche multicentriques
 
 8.1
 
@@ -1829,12 +1852,16 @@ lieu de réalisation concerné du projet de recherche;
 
 accords entre le promoteur et la personne responsable du projet de recherche
 au lieu de réalisation concerné, notamment en ce qui concerne sa rémunération;
+25
 
+810.301
 8.8
+
+26
+
+Médecine et dignité humaine
 
 pour les projets de recherche sur des personnes relevant de la catégorie B, le
 certificat d’assurance ou autre attestation de garantie d’éventuels dommages
 survenus au lieu de réalisation concerné, y compris les accords y relatifs
 entre le promoteur et la personne responsable au lieu de réalisation.
-
-24

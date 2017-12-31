@@ -4,8 +4,8 @@ sr: "810.301"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/642"
 title: "Verordnung vom 20. September 2013 über die Humanforschung mit Ausnahme der klinischen Versuche (Humanforschungsverordnung, HFV)"
 lang: "en"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20140101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2013-642-20140101-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2013-642-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,9 @@ English is not an official language of the Swiss Confederation. This translation
 provided for information purposes only and has no legal force.
 
 Ordinance
-on Human Research with the Exception of
-Clinical Trials
+on Human Research with the Exception of Clinical Trials
 (Human Research Ordinance, HRO)
-of 20 September 2013 (Status as of 1 January 2014)
+of 20 September 2013 (Status as of 1 January 2018)
 
 The Swiss Federal Council,
 on the basis of the Human Research Act of 30 September 20111 (HRA),
@@ -53,10 +52,12 @@ Responsibilities of project leader and sponsor
 1 The project leader is responsible for the conduct of the research project in Switzer-
 
 land and for protection of the participants at the research site.
+
 2 The project leader is also responsible for organising the research project, and in
 
 particular for the initiation, management and financing of the project in Switzerland,
 provided that no other person or institution headquartered or represented in Switzerland takes responsibility for this (sponsor).
+
 AS 2013 3381
 1
 SR 810.30
@@ -90,12 +91,11 @@ be conversant with the legal requirements for research projects or be able to
 ensure compliance by calling in appropriate expertise.
 
 2 The other persons conducting the research project must have the professional
-
 knowledge and experience appropriate to the activities in question.
+
 Art. 5
 
-Storage of health-related personal data
-and biological material
+Storage of health-related personal data and biological material
 
 1 Any person who stores health-related personal data for research must take appro-
 
@@ -163,8 +163,8 @@ Categorisation
 1 A research project comes under Category A if the planned measures for sampling
 
 biological material or collecting personal data entail only minimal risks and burdens.
-2 A research project comes under Category B if the planned measures entail more
 
+2 A research project comes under Category B if the planned measures entail more
 than only minimal risks and burdens.
 3 Sampling
 
@@ -252,8 +252,8 @@ Medicine and Human Dignity
 
 sampled or the health-related personal data collected, the persons concerned must
 also receive information on the points specified in Articles 2832.
-3 The information may be provided in stages. It may be additionally presented in a
 
+3 The information may be provided in stages. It may be additionally presented in a
 non-textual form.
 4 Appropriate measures must be taken to ensure that the persons concerned have
 
@@ -293,8 +293,8 @@ b.
 the project leader furnishes proof of the provision of information and consent, specifically by means of written confirmation by witnesses, or by a recording of verbal consent.
 
 3 In individual cases, the requirement to provide information in written form may be
-waived if:
 
+waived if:
 a.
 
 this could only be implemented with disproportionate effort, given the language skills of the person concerned; and
@@ -311,9 +311,11 @@ Consequences of revocation of consent
 1 If consent is revoked, the biological material and health-related personal data of the
 
 person concerned must be anonymised after data evaluation has been completed.
+
 2 Anonymisation of the biological material and personal data may be dispensed with
 
 if:
+
 a.
 
 4
@@ -363,7 +365,6 @@ Coverage
 
 specified in Article 20 HRA.
 2 For Category B research projects, the policy value shall be set in accordance with
-
 Annex 1.
 3 The liability coverage must cover damage occurring up to 10 years after the com-
 
@@ -383,11 +384,12 @@ Application
 1 The project leader shall submit the application documents specified in Annex 2 to
 
 the responsible ethics committee for review.
+
 2 The ethics committee may request additional information.
 3 The sponsor may submit the application instead of the project leader. In this case,
-
 the sponsor assumes the obligations of the project leader as specified in Articles 17–
 23. The application documents must be co-signed by the project leader.
+
 3
 4
 
@@ -404,6 +406,8 @@ Medicine and Human Dignity
 Review areas
 
 The responsible ethics committee shall review:
+
+5
 
 6
 
@@ -440,10 +444,9 @@ for Category B research projects: the guaranteeing of the right to compensation 
 
 f.
 
-for investigations involving radiation sources: additionally, compliance with
-radiological protection legislation and the dose estimation, in cases where an
-opinion does not have to be sought from the Federal Office of Public Health
-(FOPH) in accordance with Article 19 paragraph 2;
+for investigations involving radiation sources5: additionally, compliance
+with radiological protection legislation and the dose estimation, in cases
+where an opinion does not have to be sought from the Federal Office of Public Health (FOPH) in accordance with Article 19 paragraph 2;
 
 g.
 
@@ -466,6 +469,10 @@ k.
 
 other areas, where this is necessary to assess the protection of participants.
 
+Term in accordance with Annex 11 No 5 of the Radiation Protection Ordinance of
+26 Apr. 2017, in force since 1 Jan. 2018 (AS 2017 4261). This modification has been
+made throughout the text.
+
 Human Research Act
 
 Art. 16
@@ -477,9 +484,11 @@ Procedure and deadlines
 1 The ethics committee shall acknowledge receipt of the application within 7 days
 
 and notify the project leader of any formal deficiencies in the application documents.
+
 2 It shall reach a decision within 30 days after acknowledgement of receipt of the
 
 formally correct application documents.
+
 3 If the ethics committee requests additional information in accordance with Arti-
 
 cle 14 paragraph 2, the clock shall be stopped until this information has been received.
@@ -490,9 +499,11 @@ Multicentre research projects
 1 The project leader shall submit the application for a multicentre research project to
 
 the lead committee in accordance with Article 47 paragraph 2 HRA.
+
 2 The lead committee shall acknowledge receipt of the application within 7 days and
 
 at the same time notify the project leader whether the application documents submitted are formally in order.
+
 3 At the request of the lead committee, the project leader shall submit the required
 
 number of copies of the application documents specified in Annex 2 to the ethics
@@ -538,6 +549,7 @@ a change of project leader or sponsor.
 4 The ethics committee shall reach a decision on significant changes within 30 days.
 
 Article 16 applies mutatis mutandis.
+
 7
 
 810.301
@@ -555,6 +567,7 @@ Procedure for investigations involving radiation sources
 
 additionally submit to the responsible ethics committee the documents specified in
 Annex 2 number 2. Subject to the provisions of the following paragraphs, the authorisation procedure is governed by Articles 14–18.
+
 2 The project leader shall additionally submit to the FOPH the application docu-
 
 ments specified in Annex 2 number 3, informing the ethics committee at the same
@@ -571,7 +584,7 @@ intervention in question is not a routine nuclear medicine examination; or
 
 c.
 
-some other unsealed or sealed radioactive source is used.
+some other radioactive source6 is used.
 
 3 The FOPH shall deliver an opinion for the ethics committee on compliance with
 
@@ -609,17 +622,23 @@ Serious events
 1 If, in the course of a research project, serious events occur in participants, the
 
 research project must be interrupted.
-2 A serious event is defined as any adverse event where it cannot be excluded that
 
-the event is attributable to the sampling of biological material or the collection of
-health-related personal data, and which:
+6
 
 8
+
+Term in accordance with Annex 11 No 5 of the Radiation Protection Ordinance of
+26 Apr. 2017, in force since 1 Jan. 2018 (AS 2017 4261). This modification has been
+made throughout the text.
 
 Human Research Act
 
 810.301
 
+2 A serious event is defined as any adverse event where it cannot be excluded that
+
+the event is attributable to the sampling of biological material or the collection of
+health-related personal data, and which:
 a.
 
 requires inpatient treatment not envisaged in the protocol or extends a current hospital stay;
@@ -637,6 +656,7 @@ is life-threatening or results in death.
 to be designated as serious in the protocol or at the request of the responsible ethics
 committee.
 4 The project leader shall notify the ethics committee of a serious event within
+
 7 days. In addition, the project leader shall report to the committee on the connection
 between the event and the collection of health-related personal data or the sampling
 of biological material. At the same time, he or she shall submit proposals concerning
@@ -653,27 +673,48 @@ Art. 22
 Notification upon completion or discontinuation of a research project
 
 The project leader shall notify the ethics committee of the discontinuation or completion of a research project within 90 days.
-Art. 23
+Art. 237
 
-Reporting on investigations involving radiation sources
+Assessment, notification and reporting on the use of radiation
+sources
 
-1 Within a year of completing or discontinuing a research project which included
+1 In the case of investigations using radiation sources, the project leader shall assess
 
-investigations involving unsealed or sealed radioactive sources, the project leader
-shall submit to the FOPH a final report including all information of relevance for
-radiological protection, and in particular a retrospective dose estimation.
-2 Routine nuclear medicine examinations involving authorised radiopharmaceuticals
+compliance with the dose guidance value under Article 45 of the Radiological Protection Ordinance of 26 April 20178.
 
-are exempt from these reporting requirements.
-3 Within the framework of the opinion delivered in accordance with Article 19, or on
+2 He or she shall give notify the competent ethics committee if the permitted dose
 
-request, the FOPH may specify further exemptions from the reporting requirements.
+guidance value within seven working days of the information coming to light.
+
+3 The competent ethics committee may obtain technical advice from the FOPH in
+
+order to assess the dose calculation or the dose estimate and to decide what further
+measures are required.
+4 Within a year of completing or discontinuing a research project which included
+
+investigations involving radioactive sources, the project leader shall submit to the
+
+7
+8
+
+Amended by Annex 11 No 5 of the Radiation Protection Ordinance of 26 Apr. 2017, in
+force since 1 Jan. 2018 (AS 2017 4261).
+SR 814.501
 
 9
 
 810.301
 
 Medicine and Human Dignity
+
+FOPH a final report including all information of relevance for radiological protection, and in particular a retrospective dose estimation by the participants.
+5 Routine nuclear medicine examinations involving authorised radiopharmaceuticals
+
+are exempt from the reporting requirement under paragraph 4.
+
+6 Within the framework of the opinion delivered in accordance with Article 19, or on
+
+request, the FOPH may specify further exemptions from the reporting requirements.
 
 Chapter 3
 Further Use of Biological Material and Health-related Personal Data
@@ -724,6 +765,7 @@ Anonymisation
 
 items which, when combined, would enable the data subject to be identified without
 disproportionate effort, must be irreversibly masked or deleted.
+
 2 In particular, the name, address, date of birth and unique identification numbers
 
 must be masked or deleted.
@@ -736,18 +778,21 @@ Coding
 coded in accordance with Article 32 paragraph 2 and Article 33 paragraph 2 HRA if,
 from the perspective of a person who lacks access to the key, they are to be characterised as anonymised.
 2 The key must be stored separately from the material or data collection and in
-
 accordance with the principles of Article 5 paragraph 1, by a person to be designated
 in the application who is not involved in the research project.
+
+10
+
+Human Research Act
+
 Art. 27
+
+810.301
 
 Conditions for breaking the code
 
 For coded biological material and coded health-related personal data, the code may
 only be broken if:
-
-10
-
 a.
 
 breaking the code is necessary to avert an immediate risk to the health of the
@@ -757,11 +802,7 @@ b.
 
 a legal basis exists for breaking the code; or
 
-Human Research Act
-
 c.
-
-810.301
 
 breaking the code is necessary to guarantee the rights of the person concerned, and in particular the right to revoke consent.
 
@@ -833,6 +874,11 @@ b.
 
 their right to withhold or to revoke their consent at any time without giving
 reasons;
+11
+
+810.301
+
+Medicine and Human Dignity
 
 c.
 
@@ -846,12 +892,7 @@ passed on to third parties for research purposes.
 2 Consent must be given in writing; the exceptions are governed by Article 9 mutatis
 
 mutandis.
-11
-
-810.301
 Art. 30
-
-Medicine and Human Dignity
 
 Information on the proposed anonymisation of biological material
 and genetic personal data for research purposes
@@ -878,9 +919,8 @@ parties for research purposes.
 
 Art. 31
 
-Informed consent for further use of
-non-genetic health-related personal data
-in uncoded form for research purposes
+Informed consent for further use of non-genetic health-related
+personal data in uncoded form for research purposes
 
 1 The persons concerned must receive written or oral information on:
 
@@ -912,9 +952,7 @@ the possibility of the personal data being passed on to third parties for resear
 mutandis.
 Art. 32
 
-Information on the proposed further use of
-non-genetic health-related personal data
-in coded form for research purposes
+Information on the proposed further use of non-genetic healthrelated personal data in coded form for research purposes
 
 The persons concerned must receive written or oral information on:
 
@@ -929,6 +967,10 @@ b.
 
 their right to dissent;
 
+Human Research Act
+
+810.301
+
 c.
 
 measures to protect the personal data, and in particular management of the
@@ -937,10 +979,6 @@ key;
 d.
 
 the possibility of the personal data being passed on to third parties for research purposes.
-
-Human Research Act
-
-810.301
 
 Section 3
 Authorisation Procedure and Notification Requirements for
@@ -985,9 +1023,8 @@ f.
 other areas, where this is necessary to assess the protection of the persons
 concerned.
 
-2 In this process, it shall take into account existing authorisations from ethics com-
+2 In this process, it shall take into account existing authorisations from ethics committees with regard to the biological material or the health-related personal data.
 
-mittees with regard to the biological material or the health-related personal data.
 Art. 35
 
 Applicable provisions
@@ -1012,15 +1049,16 @@ Notification requirements
 1 The project leader shall notify the ethics committee of a change of project leader in
 
 advance.
-2 The project leader shall notify the ethics committee of the completion or discontin-
-
-uation of the research project within 90 days.
 
 13
 
 810.301
 
 Medicine and Human Dignity
+
+2 The project leader shall notify the ethics committee of the completion or discontin-
+
+uation of the research project within 90 days.
 
 Section 4
 Authorisation Procedure and Notification Requirements for further
@@ -1099,16 +1137,16 @@ b.
 the designation of the biological material and health-related personal data
 covered by the authorisation;
 
+Human Research Act
+
+810.301
+
 c.
 
 the group of persons entitled to pass on the biological material and the
 health-related personal data;
 
-Human Research Act
-
 d.
-
-810.301
 
 the group of persons entitled to receive the biological material and the personal data.
 
@@ -1119,6 +1157,7 @@ Notifications
 1 The project leader must notify the ethics committee in advance of any changes to
 
 the information given in the authorisation.
+
 2 The project leader must notify the ethics committee of the completion or discon-
 
 tinuation of the collection process within 90 days.
@@ -1191,28 +1230,27 @@ a.
 
 change of project leader;
 
-b.
-
-for research projects involving deceased persons undergoing artificial respiration: significant changes to the protocol.
-
 15
 
 810.301
+b.
 
 Medicine and Human Dignity
+
+for research projects involving deceased persons undergoing artificial respiration: significant changes to the protocol.
 
 2 The project leader shall notify the ethics committee of the completion or discontin-
 
 uation of the research project within 90 days.
 
 Chapter 5
-Research involving Embryos and Fetuses from Induced Abortions and
+Research involving Embryos and Foetuses from Induced Abortions and
 from Spontaneous Abortions including Stillbirths
 Art. 44
 
 Informed consent
 
-1 For research projects involving embryos and fetuses from induced abortions and
+1 For research projects involving embryos and foetuses from induced abortions and
 
 from spontaneous abortions including stillbirths, the pregnant woman or the couple
 concerned must receive written and oral information on:
@@ -1246,6 +1284,8 @@ Review areas
 The ethics committee shall review:
 a.
 
+16
+
 the completeness of the application;
 
 b.
@@ -1258,9 +1298,8 @@ compliance with the requirements for informed consent;
 
 d.
 
-for research projects involving embryos and fetuses from induced abortions:
-compliance with the requirements specified in Article 39 paragraphs 1, 2 and
-4 HRA;
+for research projects involving embryos and foetuses from induced abortions: compliance with the requirements specified in Article 39 paragraphs 1,
+2 and 4 HRA;
 
 e.
 
@@ -1279,15 +1318,15 @@ h.
 other areas, where this is necessary to assess the protection of the pregnant
 woman or the couple concerned.
 
+Human Research Act
+
 Art. 46
+
+810.301
 
 Applicable provisions
 
 The following provisions apply mutatis mutandis:
-16
-
-Human Research Act
-
 a.
 
 for the submission of the application: Article 14;
@@ -1295,8 +1334,6 @@ for the submission of the application: Article 14;
 b.
 
 for the procedure and deadlines: Article 16;
-
-810.301
 
 c.
 
@@ -1326,12 +1363,11 @@ Transitional provisions
 
 1 January 2014 are considered to be Category B research projects.
 2 On request, the authority which authorised the research project before 1 January
-
 2014 may assign the research project to Category A. In this case, the liability, coverage and notification requirements are governed by the new law.
 3 The ethics committee shall make the decision specified in paragraph 2 according to
 
 the simplified procedure specified in Article 6 of the HRA Organisation Ordinance
-of 20 September 20135.
+of 20 September 20139.
 4 The provisions of this Ordinance are applicable:
 
 a.
@@ -1352,7 +1388,7 @@ Commencement
 
 This Ordinance comes into force on 1 January 2014.
 
-5
+9
 
 SR 810.308
 
@@ -1368,10 +1404,9 @@ Annex 1
 Policy values for liability coverage
 For Category B research projects involving persons, the policy value shall be at
 least:
+a.
 
 18
-
-a.
 
 per person: 250 000 Swiss francs;
 
@@ -1387,7 +1422,7 @@ Human Research Act
 
 810.301
 Annex 2
-(Art. 14, 17, 18, 19)
+(Art. 14, 17–19)
 
 Application documents to be submitted to the responsible ethics
 committee for the procedure
@@ -1459,9 +1494,9 @@ doses;
 2.2
 
 the licences required under Article 28 of the Radiological Protection Act of
-22 March 19916.
+22 March 199110.
 
-6
+10
 
 SR 814.50
 
@@ -1474,9 +1509,9 @@ Medicine and Human Dignity
 3
 
 Additional application documents for research projects which
-include investigations involving unsealed or sealed radioactive
-sources and require an opinion from the FOPH in accordance
-with Article 19 paragraph 2
+include investigations involving radioactive sources and require
+an opinion from the FOPH in accordance with Article 19
+paragraph 2
 
 3.1
 
@@ -1501,7 +1536,7 @@ in humans and details of their professional qualifications;
 3.5
 
 information specified in the FOPH form for research projects involving
-radiopharmaceuticals or radiolabelled compounds7.
+radiopharmaceuticals or radiolabelled compounds11.
 
 4
 
@@ -1549,7 +1584,7 @@ any authorisations granted by ethics committees in Switzerland for the
 sampling of biological material or the collection of health-related personal
 data.
 
-7
+11
 
 20
 
@@ -1688,7 +1723,7 @@ leader and publication.
 7
 
 Application documents for research projects involving embryos
-and fetuses from induced abortions and from spontaneous
+and foetuses from induced abortions and from spontaneous
 abortions including stillbirths
 
 7.1
@@ -1717,8 +1752,7 @@ determination of death specified in Article 39 paragraph 3 or Article 40 paragra
 
 7.6
 
-for research projects involving embryos and fetuses from induced abortions:
-proof of compliance with the requirements specified in Article 39 paragraphs 2 and 4 HRA;
+for research projects involving embryos and foetuses from induced abortions: proof of compliance with the requirements specified in Article 39 paragraphs 2 and 4 HRA;
 
 7.7
 
@@ -1767,7 +1801,7 @@ protocol;
 
 8.3
 
-for research projects involving persons or research projects involving embryos and fetuses from induced abortions and from spontaneous abortions
+for research projects involving persons or research projects involving embryos and foetuses from induced abortions and from spontaneous abortions
 including stillbirths: information sheet and informed consent form, and recruitment documents, in particular the wording of announcements or advertisements, used at the research site in question;
 
 8.4
