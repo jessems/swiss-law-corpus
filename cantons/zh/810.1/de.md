@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2015-09-01"
-source: "https://zh.odat.ch/cc/810.1-090.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/810.1-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22315"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -179,13 +179,99 @@ Ausrüstung, Einrichtung und Räumlichkeiten müssen den Anforderungen an eine s
 
 Die Bekanntmachung der Berufstätigkeit und Werbung müssen sachlich sein und dürfen nicht zu Täuschungen Anlass geben. Dies gilt auch für nach diesem Gesetz bewilligungsfreie Heiltätigkeiten.
 
-###### § 17 Notfalldienst und Beistand
+### C. Notfalldienst[^5]
 
-<sup>1</sup> Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte sowie Apothekerinnen und Apotheker sind verpflichtet, Notfalldienst und in dringenden Fällen Beistand zu leisten.
+###### § 17[^6] Grundsatz
 
-<sup>2</sup> Der Kanton und die Gemeinden sorgen für eine zweckmässige Organisation der Notfalldienste, wo solche nicht bestehen. Bei Organisationen privater Berufsverbände können sie die Mitwirkung für Nichtmitglieder verbindlich erklären.
+<sup>1</sup> Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte sowie Apothekerinnen und Apotheker sind verpflichtet,
 
-### C. Besondere Aufgaben
+- a. in dringenden Fällen Beistand zu leisten,
+- b. in einer Notfalldienstorganisation nach §§ 17 a oder 17 b mitzuwirken.
+
+<sup>2</sup> Von der Pflicht gemäss Abs. 1 lit. b sind ausgenommen:
+
+- a. Bezirksärztinnen und -ärzte,
+- b. Legalinspektorinnen und -inspektoren gemäss Art. 253 Abs. 1 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^7],
+- c. andere Berufsangehörige, wenn sie in einer stationären oder ambulanten Institution mit 24-Stunden-Notfallversorgung und Versorgungsaufträgen des Kantons oder von Gemeinden tätig sind und
+  - 1. hauptberuflich dort tätig sind oder
+  - 2. als Belegärztinnen und -ärzte in der öffentlich zugänglichen Notfallstation mitwirken.
+
+<sup>3</sup> Die Pflichten gelten für selbstständig und unselbstständig Tätige.
+
+###### § 17a[^5] Notfalldienst – a. Organisation durch die Standesorganisationen
+
+<sup>1</sup> Die Standesorganisationen der Berufsgruppen gemäss § 17 Abs. 1 organisieren die zweckmässige Leistung des Notfalldienstes. Bestehen bei einer Berufsgruppe mehrere Standesorganisationen, bezeichnet der Regierungsrat die zuständige Organisation.
+
+<sup>2</sup> Die Direktion stellt den Standesorganisationen die Angaben zu den Notfalldienstpflichtigen zur Verfügung.
+
+<sup>3</sup> Die Standesorganisationen erlassen Notfalldienstreglemente. Diese gelten auch für Mitglieder der Berufsgruppe, die nicht Mitglieder der Standesorganisation sind. Die Reglemente bedürfen der Genehmigung durch die Direktion.
+
+###### § 17b[^5] b. Organisation durch die Direktion
+
+Kommt die Organisation des Notfalldienstes durch eine Standesorganisation nicht zustande, übernimmt die Direktion die Organisation. Sie kann diese Aufgabe ganz oder teilweise den Gemeinden oder Dritten übertragen.
+
+###### § 17c[^5] c. Kostentragung
+
+<sup>1</sup> Die Standesorganisationen, der Kanton und die Gemeinden tragen die ihnen für die Organisation entstehenden Kosten, soweit diese nicht durch Ersatzabgaben gemäss §§ 17 d und 17 e gedeckt werden.
+
+<sup>2</sup> Beauftragt der Kanton Dritte mit der Organisation, vergütet er diesen die vollen Kosten einer wirtschaftlichen Leistungserbringung, soweit die Kosten nicht durch die Ersatzabgaben nach §§ 17 d und 17 e gedeckt werden.
+
+###### § 17d[^5] d. Erhebung der Ersatzabgabe und des Sockelbeitrags
+
+<sup>1</sup> Wer verpflichtet ist, in einer Notfalldienstorganisation mitzuwirken, und aus objektiven Gründen keinen Notfalldienst leisten kann oder für die Notfalldienstorganisation nicht benötigt wird, leistet eine zweckgebundene Ersatzabgabe.
+
+<sup>2</sup> Die Standesorganisation kann in ihrem Notfalldienstreglement Berufsangehörige gemäss § 17, die Notfalldienst leisten, verpflichten, einen Sockelbeitrag zur Finanzierung der Organisationskosten von höchstens 20% der Ersatzabgabe zu leisten.
+
+<sup>3</sup> Die Standesorganisation erhebt die Ersatzabgabe und den allfälligen Sockelbeitrag. Sie kann in ihrem Notfalldienstreglement vorsehen, dass die Ersatzabgabe und der Sockelbeitrag pro Betrieb erhoben werden. Werden sie pro Betrieb erhoben, ist der Grösse des Betriebs Rechnung zu tragen.
+
+<sup>4</sup> In den Fällen von § 17 b erheben die Ersatzabgabe der Kanton, die Gemeinden oder die vom Kanton beauftragten Dritten.
+
+###### § 17e[^5] e. Höhe der Ersatzabgabe
+
+<sup>1</sup> Die Ersatzabgabe beträgt Fr. 5000 pro Kalenderjahr.
+
+<sup>2</sup> Sie kann rückwirkend auf 2,5% des für die Berechnung der AHV-Beiträge massgebenden Einkommens aus ärztlicher, zahnärztlicher oder pharmazeutischer Tätigkeit gekürzt werden, wenn dieses rechtskräftig feststeht und weniger als Fr. 200 000 im Jahr beträgt.
+
+<sup>3</sup> Die Stellen gemäss § 17 d Abs. 3 und 4 senken die Ersatzabgabe gemäss Abs. 1 und 2, wenn sie zur Deckung ihrer Organisationskosten nicht die vollen Ersatzabgaben benötigen. Vorbehalten bleibt die Bildung von angemessenen Reserven.
+
+###### § 17f[^5] f. Verwendung der Ersatzabgabe und des Sockelbeitrags
+
+<sup>1</sup> Die Ersatzabgaben und die Sockelbeiträge werden von der erhebenden Stelle für die Erfüllung folgender Aufgaben verwendet:
+
+- a. Erstellen der Dienstpläne,
+- b. Administrativverkehr mit den Notfalldienstpflichtigen,
+- c. Kalkulation und Inkasso der Ersatzabgaben,
+- d. weitere organisatorische Aufgaben.
+
+<sup>2</sup> Sie können überdies verwendet werden für Beiträge an:
+
+- a. trotz Mahnung unbezahlt gebliebene Rechnungen für Notfalldienstleistungen,
+- b. durch Tarife nicht oder ungenügend gedeckte Leistungen im Rahmen der Notfalldienste.
+
+###### § 17g[^5] g. Aufsicht und Instanzenzug
+
+<sup>1</sup> Die Direktion beaufsichtigt die Organisation und die Durchführung des Notfalldienstes. Die durchführenden Stellen erstatten der Direktion jährlich über ihre Tätigkeit Bericht.
+
+<sup>2</sup> Entscheide der Standesorganisation und Entscheide von Dritten gemäss § 17 b sind mit Rekurs bei der Direktion anfechtbar. Entscheidet die Gemeinde, richtet sich der Rechtsmittelweg nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^8].
+
+###### § 17h[^5] Triagestelle
+
+<sup>1</sup> Die Direktion betreibt eine für das ganze Kantonsgebiet zuständige, jederzeit erreichbare Triagestelle zur Koordination der Notfalldienste und Patientenvermittlung.
+
+<sup>2</sup> Die Triagestelle
+
+- a. verfügt über eine Betriebsbewilligung nach §§ 35 und 36,
+- b. unterhält eine kantonsweit einheitliche Notfallrufnummer,
+- c. vermittelt Patientinnen und Patienten an die örtlich und fachlich zuständigen Notfalldienstleistenden oder im Bedarfsfall an andere medizinische Leistungserbringer,
+- d. legt Regeln zur einheitlichen Gestaltung der Dienstpläne der Standesorganisationen fest.
+
+<sup>3</sup> Die Direktion kann eine Standesorganisation oder Dritte mit dem Betrieb der Triagestelle beauftragen. Sie entschädigt ihnen die vollen Kosten einer wirtschaftlichen Leistungserbringung.
+
+<sup>4</sup> Die Gemeinden tragen 50% der dem Kanton gemäss Abs. 1–3 entstehenden Kosten. Die Direktion berechnet den Anteil der Gemeinden nach der Einwohnerzahl.
+
+<sup>5</sup> Die Triagestelle veröffentlicht ihren Jahresbericht. Sie weist darin die Anzahl der Anrufe auf die Notfallrufnummer aus.
+
+### D.[^6] Besondere Aufgaben
 
 ###### § 18 Aufsicht
 
@@ -205,9 +291,9 @@ Die Direktion beaufsichtigt Personen, die Tätigkeiten nach § 3 ausüben.
 
 <sup>2</sup> Für die Begutachtung werden kostendeckende Gebühren erhoben und den Parteien in dem Umfang auferlegt, als das Ergebnis der Begutachtung zu ihren Ungunsten ausfällt. Bei vorzeitigem Abbruch des Verfahrens durch eine Partei werden die Kosten in der Regel derjenigen Partei auferlegt, welche den Abbruch veranlasst hat.
 
-###### § 20a[^5] Schulen für nichtärztliches Gesundheitspersonal
+###### § 20a[^9] Schulen für nichtärztliches Gesundheitspersonal
 
-<sup>1</sup> An Schulen, die nichtärztliches Gesundheitspersonal ausbilden, können Staatsbeiträge nach Massgabe des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008[^6] ausgerichtet werden. Sie können von der für das Bildungswesen zuständigen Direktion des Regierungsrates mit zusätzlichen Subventionen unterstützt werden, sofern sie eine ausreichende Ausbildung gewährleisten und einem Bedürfnis des Kantons dienen.
+<sup>1</sup> An Schulen, die nichtärztliches Gesundheitspersonal ausbilden, können Staatsbeiträge nach Massgabe des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008[^10] ausgerichtet werden. Sie können von der für das Bildungswesen zuständigen Direktion des Regierungsrates mit zusätzlichen Subventionen unterstützt werden, sofern sie eine ausreichende Ausbildung gewährleisten und einem Bedürfnis des Kantons dienen.
 
 <sup>2</sup> Zusätzliche Subventionen können unter den gleichen Voraussetzungen auch an Schulen ausgerichtet werden, die eine Vorschulung für einen Fachberuf dieser Art anbieten.
 
@@ -235,7 +321,7 @@ Die Direktion sorgt für die regelmässige Information der Bevölkerung über de
 
 ###### § 25 Medizinalberufe nach Bundesrecht
 
-<sup>1</sup> Die Bewilligung der selbstständigen Ausübung von universitären Medizinalberufen gemäss Art. 2 des Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe[^7] und des Psychotherapieberufes gemäss Bundesgesetz vom 18. März 2011 über die Psychologieberufe[^8] richtet sich nach Bundesrecht. Gleiches gilt für die Berufspflichten.[^4]
+<sup>1</sup> Die Bewilligung der selbstständigen Ausübung von universitären Medizinalberufen gemäss Art. 2 des Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe[^11] und des Psychotherapieberufes gemäss Bundesgesetz vom 18. März 2011 über die Psychologieberufe[^12] richtet sich nach Bundesrecht. Gleiches gilt für die Berufspflichten.[^4]
 
 <sup>2</sup> Ohne Bewilligung zur selbstständigen Berufsausübung berechtigt sind die Professorinnen und Professoren der Universität Zürich mit einem Lehrauftrag für klinische Fächer im Rahmen ihrer Anstellung.
 
@@ -243,7 +329,7 @@ Die Direktion sorgt für die regelmässige Information der Bevölkerung über de
 
 <sup>4</sup> Für die Tierärztinnen und Tierärzte gelten § 15 Abs. 1, 2, 3 lit. a und 4 sowie die §§ 20–22 nicht. Wo die allgemeinen Bestimmungen gelten, werden sie sinngemäss angewendet.
 
-###### § 25a[^5][^9] Privatapotheken
+###### § 25a[^9][^13] Privatapotheken
 
 Zur Führung einer ärztlichen Privatapotheke ist eine Bewilligung der Direktion erforderlich. Die Bewilligung wird praxisberechtigten Ärztinnen und Ärzten sowie ambulanten gemeinnützigen Instituten erteilt. Die Inhaberinnen und Inhaber von ärztlichen Privatapotheken dürfen Arzneimittel nur an Patientinnen und Patienten abgeben, die bei ihnen in Behandlung stehen. Die Abgabe hat unter ärztlicher Aufsicht und Verantwortung zu erfolgen.
 
@@ -251,7 +337,7 @@ Zur Führung einer ärztlichen Privatapotheke ist eine Bewilligung der Direktion
 
 Die Bewilligung zur selbstständigen Tätigkeit als Drogistin oder Drogist setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder der Gesuchsteller über ein eidgenössisches oder eidgenössisch anerkanntes ausländisches Drogistendiplom verfügt.
 
-§§ 27–29.[^10]
+§§ 27–29.[^14]
 
 ###### § 30 Hebammen
 
@@ -295,14 +381,14 @@ Die Voraussetzungen für die Bewilligung zur Ausübung der weiteren nach § 3 be
 <sup>2</sup> Bewilligungen werden nur für folgende Institutionen erteilt:
 
 - a. Spitäler,
-- b. Altersheime, Alters- und Pflegeheime sowie Pflegeheime, einschliesslich Pflegezentren, Pflegewohnungen, Sterbehospize und andere stationäre Pflegeeinrichtungen im Sinne des KVG[^11],
+- b. Altersheime, Alters- und Pflegeheime sowie Pflegeheime, einschliesslich Pflegezentren, Pflegewohnungen, Sterbehospize und andere stationäre Pflegeeinrichtungen im Sinne des KVG[^15],
 - c. Institutionen der spitalexternen Kranken- und Gesundheitspflege (Spitex),
 - d. Polikliniken,
 - e. [^4] ambulante ärztliche, zahnärztliche und chiropraktische Institutionen,
 - f. Krankentransport- und Rettungsunternehmen,
 - g. Detail- und Versandhandelsbetriebe für Arzneimittel,
 - h. tierärztliche Gesundheitsdienste,
-- i. Institutionen, die nach dem Bundesgesetz über die Krankenversicherung[^11] oder nach dem Bundesgesetz über Arzneimittel und Medizinprodukte[^12] bewilligungspflichtig sind.
+- i. Institutionen, die nach dem Bundesgesetz über die Krankenversicherung[^15] oder nach dem Bundesgesetz über Arzneimittel und Medizinprodukte[^16] bewilligungspflichtig sind.
 
 <sup>3</sup> Der Regierungsrat kann Bestimmungen über die Höchstzahl von Mitarbeiterinnen und Mitarbeitern erlassen, die von ambulanten ärztlichen Institutionen beschäftigt werden dürfen.
 
@@ -329,21 +415,21 @@ Die Voraussetzungen für die Bewilligung zur Ausübung der weiteren nach § 3 be
 
 <sup>1</sup> Die Institutionen des Gesundheitswesens leisten in dringenden Fällen Beistand. Bei Katastrophen oder anderen aussergewöhnlichen Ereignissen können sie zur Einsatzleistung nach § 23 verpflichtet werden.
 
-<sup>2</sup> Spitäler oder Geburtshäuser mit kantonalem Leistungsauftrag nehmen Personen auf, die einer stationären Behandlung bedürfen. Die Direktion kann ihnen nach Voranzeige Patientinnen und Patienten zuweisen, die andernorts nicht untergebracht werden können oder deren Zustand eine Verlegung als geboten erscheinen lässt.[^13]
+<sup>2</sup> Spitäler oder Geburtshäuser mit kantonalem Leistungsauftrag nehmen Personen auf, die einer stationären Behandlung bedürfen. Die Direktion kann ihnen nach Voranzeige Patientinnen und Patienten zuweisen, die andernorts nicht untergebracht werden können oder deren Zustand eine Verlegung als geboten erscheinen lässt.[^17]
 
 <sup>3</sup> Über die Pflichtleistungen nach Massgabe der Sozialversicherungsgesetzgebung des Bundes hinaus besteht kein Recht auf Inanspruchnahme von medizinischen Leistungen. Bei Nichtpflichtleistungen gilt die Beistandspflicht der Institutionen solange und im Umfang, als es nach den Umständen zumutbar ist. Der Regierungsrat kann in einer Verordnung den kantonalen Spitälern die Vornahme von solchen Nichtpflichtleistungen untersagen, deren Kosten die durchschnittlichen Untersuchungs-, Diagnose-, Therapie- und Pflegekosten in einem für das Gemeinwesen untragbaren Ausmass übersteigen. Die Spitäler der hochspezialisierten Versorgung und die Universität werden angehört.
 
 ###### § 39 Patientendokumentation
 
-In den Institutionen des Gesundheitswesens werden Patientendokumentationen gemäss § 13 geführt. Für Institutionen im Geltungsbereich des Patientinnen- und Patientengesetzes[^14] gelten die entsprechenden Vorschriften jenes Gesetzes.
+In den Institutionen des Gesundheitswesens werden Patientendokumentationen gemäss § 13 geführt. Für Institutionen im Geltungsbereich des Patientinnen- und Patientengesetzes[^18] gelten die entsprechenden Vorschriften jenes Gesetzes.
 
 ###### § 40 Weitere Verpflichtungen
 
 Von den allgemeinen Bestimmungen über die Berufe im Gesundheitswesen werden die §§ 12, 15 und 16 sinngemäss angewendet.
 
-## 2. Abschnitt: Spitalplanung[^15]
+## 2. Abschnitt: Spitalplanung[^19]
 
-§§ 41–43.[^16]
+§§ 41–43.[^20]
 
 ## 3. Abschnitt: Krankentransport- und Rettungswesen
 
@@ -398,7 +484,7 @@ Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetzgebung �
 
 <sup>6</sup> Die Abgabe von Alkohol an Personen unter 16 Jahren oder von gebrannten Wassern an Personen unter 18 Jahren ist auch dann verboten, wenn sie kostenlos erfolgt. Vom Verbot ausgenommen ist die Abgabe durch Inhaber der elterlichen Sorge.
 
-<sup>7</sup> Kanton und Gemeinden können die Einhaltung der Abs. 5 und 6 kontrollieren, indem sie Personen, die das erforderliche Mindestalter noch nicht erreicht haben, mit dem Abschluss von Scheingeschäften betrauen.[^17]
+<sup>7</sup> Kanton und Gemeinden können die Einhaltung der Abs. 5 und 6 kontrollieren, indem sie Personen, die das erforderliche Mindestalter noch nicht erreicht haben, mit dem Abschluss von Scheingeschäften betrauen.[^21]
 
 <sup>8</sup> Der Kanton sorgt zusammen mit den Gemeinden für ein Netz von Suchtpräventionsstellen. Er unterstützt Therapieangebote sowie Massnahmen Dritter zur Prävention, Therapie und Schadensminderung.
 
@@ -470,7 +556,7 @@ Die Gemeinden stellen auf den Friedhöfen genügend Grabplätze für Erd- und Ur
 
 ## 1. Abschnitt: Vollzug
 
-###### § 58[^18] Ausführungsbestimmungen
+###### § 58[^22] Ausführungsbestimmungen
 
 Die Verordnung des Regierungsrates betreffend Nichtpflichtleistungen gemäss § 38 Abs. 3 ist dem Kantonsrat zur Genehmigung vorzulegen.
 
@@ -539,7 +625,7 @@ Tabakautomaten, die der Regelung von § 48 Abs. 5 widersprechen, sind spätesten
 
 ## 4. Abschnitt: Aufhebung bisherigen Rechts und Übergangsrecht
 
-###### § 64[^13] Aufhebung
+###### § 64[^17] Aufhebung
 
 Das Gesetz über das Gesundheitswesen vom 4. November 1962 wird aufgehoben.
 
@@ -549,7 +635,7 @@ Bis zur Schaffung eidgenössisch anerkannter Diplome der Komplementärmedizin ka
 
 ###### § 66 Medizinalberufe nach Bundesrecht – a. Im Allgemeinen
 
-Bis zum Inkrafttreten des Bundesgesetzes über die universitären Medizinalberufe (MedBG)[^7] gelten an Stelle von § 25 dieses Gesetzes die nachstehenden Zulassungsregeln.
+Bis zum Inkrafttreten des Bundesgesetzes über die universitären Medizinalberufe (MedBG)[^11] gelten an Stelle von § 25 dieses Gesetzes die nachstehenden Zulassungsregeln.
 
 ###### § 67 b. Ärztinnen und Ärzte
 
@@ -592,25 +678,29 @@ Die Bewilligung zur selbstständigen Tätigkeit als Apothekerin oder Apotheker s
 Die Bewilligung zur selbstständigen chiropraktorischen Tätigkeit setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder der Gesuchsteller:
 
 - 1. über ein von der Schweizerischen Gesundheitsdirektorenkonferenz ausgestelltes oder ein von ihr anerkanntes ausländisches Diplom verfügt und
-- 2. die Weiterbildung nachweist, die gemäss Bundesgesetz über die Krankenversicherung[^11] erforderlich ist, um Leistungen zulasten der obligatorischen Krankenpflegeversicherung erbringen zu können.
+- 2. die Weiterbildung nachweist, die gemäss Bundesgesetz über die Krankenversicherung[^15] erforderlich ist, um Leistungen zulasten der obligatorischen Krankenpflegeversicherung erbringen zu können.
 
 [^1]: OS 63, 204. Inkrafttreten: 1. Juli 2008 (OS 63, 224).
 [^2]: ABl 2005, 121.
 [^3]: SR 0.142.112.681.
 [^4]: Fassung gemäss G vom 24. November 2014 (OS 70, 259; ABl 2014-03-14). In Kraft seit 1. September 2015.
-[^5]: Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
-[^6]: LS 413.31.
-[^7]: SR 811.11.
-[^8]: SR 935.81.
-[^9]: Fassung gemäss Änderung vom 30. November 2008 (OS 66, 652; ABl 2007, 2060). In Kraft seit 1. Mai 2012 (gemäss Urteil des Verwaltungsgerichts VB.2011.00722 vom 17. Januar 2012).
-[^10]: Aufgehoben durch G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
-[^11]: SR 832.10.
-[^12]: SR 812.21.
-[^13]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
-[^14]: LS 813.13.
-[^15]: Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010, 918). In Kraft seit 1. Januar 2011.
-[^16]: Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
-[^17]: Eingefügt durch G vom 27. Juni 2011 (OS 66, 850; ABl 2010, 2385). In Kraft seit 1. Januar 2012.
-[^18]: Fassung gemäss G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
-[^19]: Fassung gemäss G vom 1. Oktober 2007 (OS 62, 570; ABl 2007, 915).
-[^20]: Eingefügt durch G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
+[^5]: Eingefügt durch G vom 19. Dezember 2017 (OS 73, 1; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^6]: Fassung gemäss G vom 19. Dezember 2017 (OS 73, 1; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^7]: SR 312.0.
+[^8]: LS 175.2.
+[^9]: Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+[^10]: LS 413.31.
+[^11]: SR 811.11.
+[^12]: SR 935.81.
+[^13]: Fassung gemäss Änderung vom 30. November 2008 (OS 66, 652; ABl 2007, 2060). In Kraft seit 1. Mai 2012 (gemäss Urteil des Verwaltungsgerichts VB.2011.00722 vom 17. Januar 2012).
+[^14]: Aufgehoben durch G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
+[^15]: SR 832.10.
+[^16]: SR 812.21.
+[^17]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+[^18]: LS 813.13.
+[^19]: Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010, 918). In Kraft seit 1. Januar 2011.
+[^20]: Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+[^21]: Eingefügt durch G vom 27. Juni 2011 (OS 66, 850; ABl 2010, 2385). In Kraft seit 1. Januar 2012.
+[^22]: Fassung gemäss G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
+[^23]: Fassung gemäss G vom 1. Oktober 2007 (OS 62, 570; ABl 2007, 915).
+[^24]: Eingefügt durch G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
