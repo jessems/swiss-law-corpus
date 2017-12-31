@@ -3,299 +3,126 @@ jurisdiction: "LU"
 number: "91"
 title: "Verordnung über Vergütungen im Bildungswesen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/57423/de"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/91/versions/3187/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10867"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 91
-Verordnung
-über Vergütungen im Bildungswesen
-vom 4. Dezember 2001 (Stand 1. Januar 2017)
+91
+
+Verordnung<br>über Vergütungen im Bildungswesen
+
+vom 04.12.2001 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 1 Absatz 3 und 38 Absatz 1 des Personalgesetzes vom 26. Juni 2001 1,
-auf Antrag des Bildungsdepartementes, *
+
+gestützt auf die §§ 1 Absatz 3 und 38 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^1],
+
+auf Antrag des Bildungsdepartementes, \*
+
 beschliesst:
 
-1 Geltungsbereich
-§ 1*
-1
+# 1 Geltungsbereich
 
-Die Verordnung regelt die Vergütungen an die Mitglieder des Universitätsrates und des
-Rates der pädagogischen Hochschule (PH-Rat) sowie die Entschädigungen bei Diplomund Zertifikatsprüfungen und für Expertentätigkeit.
+###### § 1 \*
 
-2 Vergütungen
-§ 2*
+<sup>1</sup> Die Verordnung regelt die Vergütungen an die Mitglieder des Universitätsrates und des Rates der pädagogischen Hochschule (PH-Rat) sowie die Entschädigungen bei Diplom- und Zertifikatsprüfungen und für Expertentätigkeit.
 
-…
+# 2 Vergütungen
 
-§ 3*
+###### § 2 \* …
 
-Universitätsrat und PH-Rat
-Die Mitglieder des Universitätsrates und des PH-Rates werden pro Kalenderjahr pauschal mit 5000 Franken inklusive Spesen entschädigt.
-1
+###### § 3 \* Universitätsrat und PH-Rat
 
-§ 4*
-1
+<sup>1</sup> Die Mitglieder des Universitätsrates und des PH-Rates werden pro Kalenderjahr pauschal mit 5000 Franken inklusive Spesen entschädigt.
 
-*
+###### § 4 \* …
 
-…
+###### § 5 \* Diplomprüfungen, Expertentätigkeit
 
-SRL Nr. 51
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+<sup>1</sup> Im Zusammenhang mit Diplom- und Zertifikatsprüfungen sowie Expertentätigkeit werden folgende Vergütungen ausgerichtet:
+
+- a. Expertinnen und Experten: pro Stunde Fr. 50.–
+- a.<sup>bis</sup> \* Expertinnen und Experten für die Sekundarstufe II sowie Betriebsexpertinnen und -experten: pro Stunde Fr. 45.--
+- b. Examinatorinnen und Examinatoren, Korrektorinnen und Korrektoren: pro Stunde Fr. 40.–
+
+<sup>2</sup> … \*
+
+<sup>3</sup> ... \*
+
+<sup>4</sup> Mitglieder der Schulleitung und Lehrpersonen im Haupt- oder Vollamt beziehen für ihre Mitarbeit an Aufnahme-, Diplom- und anderen Prüfungen ihrer Schule keine Vergütungen.
+
+###### § 6 Spesenersatz
+
+<sup>1</sup> Der Spesenersatz richtet sich nach der Besoldungsverordnung für das Staatspersonal[^2].
+
+###### § 7 \* Abrechnung
+
+<sup>1</sup> Die Vergütungen sind dem Bildungs- und Kulturdepartement semesterweise in Rechnung zu stellen. Prüfungsentschädigungen nach § 5 sind nach Abschluss der Prüfung und nach Überweisung der Prüfungs- und Diplomgebühren geltend zu machen.
+
+<sup>2</sup> Alle Guthaben aus zu vergütenden Tätigkeiten sind spätestens bis zum 20. Dezember des laufenden Jahres abzurechnen.
+
+# 3 … \*
+
+###### § 8 \* …
+
+###### § 9 \* …
+
+# 4 Schlussbestimmungen
+
+###### § 10 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung über Vergütungen im Erziehungswesen vom 9. Mai 1986[^3] wird aufgehoben.
+
+###### § 11 Inkrafttreten
+
+<sup>1</sup> Die Verordnung tritt rückwirkend auf den 1. Dezember 2000 in Kraft. Sie ist zu veröffentlichen.
 
 G 2001 422
 
-2
+# Änderungstabelle - nach Paragraf
 
-Nr. 91
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 04.12.2001 | 01.12.2000 | Erstfassung | G 2001 422 |
+| Ingress | 16.12.2003 | 01.01.2004 | geändert | G 2003 408 |
+| § 1 | 02.07.2013 | 01.08.2013 | geändert | G 2013 293 |
+| § 2 | 01.10.2010 | 01.01.2011 | aufgehoben | G 2010 240 |
+| § 3 | 02.07.2013 | 01.08.2013 | geändert | G 2013 293 |
+| § 4 | 04.12.2012 | 01.01.2013 | aufgehoben | G 2012 347 |
+| § 5 | 16.12.2003 | 01.01.2004 | geändert | G 2003 408 |
+| § 5 Abs. 1, a.<sup>bis</sup> | 28.11.2017 | 01.01.2018 | eingefügt | G 2017-109 |
+| § 5 Abs. 2 | 03.04.2012 | 01.02.2012 | geändert | G 2012 97 |
+| § 5 Abs. 2 | 20.12.2016 | 01.01.2017 | geändert | G 2016-69 |
+| § 5 Abs. 2 | 28.11.2017 | 01.01.2018 | aufgehoben | G 2017-109 |
+| § 5 Abs. 3 | 17.01.2012 | 01.02.2012 | aufgehoben | G 2012 6 |
+| § 7 | 04.12.2012 | 01.01.2013 | geändert | G 2012 347 |
+| Titel 3 | 16.12.2003 | 01.01.2004 | aufgehoben | G 2003 408 |
+| § 8 | 16.12.2003 | 01.01.2004 | aufgehoben | G 2003 408 |
+| § 9 | 16.12.2003 | 01.01.2004 | aufgehoben | G 2003 408 |
 
-§ 5*
+# Änderungstabelle - nach Beschlussdatum
 
-Diplomprüfungen, Expertentätigkeit
-Im Zusammenhang mit Diplom- und Zertifikatsprüfungen sowie Expertentätigkeit werden folgende Vergütungen ausgerichtet:
-a.
-Expertinnen und Experten: pro Stunde Fr. 50.–
-b.
-Examinatorinnen und Examinatoren, Korrektorinnen und Korrektoren: pro Stunde
-Fr. 40.–
-2
-In der beruflichen Grundbildung beträgt der Stundenansatz für Expertentätigkeiten im
-Zusammenhang mit dem betrieblichen Qualifikationsverfahren sowie für Betriebsexpertinnen und -experten 45 Franken. *
-1
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 04.12.2001 | 01.12.2000 | Erlass | Erstfassung | G 2001 422 |
+| 16.12.2003 | 01.01.2004 | Ingress | geändert | G 2003 408 |
+| 16.12.2003 | 01.01.2004 | § 5 | geändert | G 2003 408 |
+| 16.12.2003 | 01.01.2004 | Titel 3 | aufgehoben | G 2003 408 |
+| 16.12.2003 | 01.01.2004 | § 8 | aufgehoben | G 2003 408 |
+| 16.12.2003 | 01.01.2004 | § 9 | aufgehoben | G 2003 408 |
+| 01.10.2010 | 01.01.2011 | § 2 | aufgehoben | G 2010 240 |
+| 17.01.2012 | 01.02.2012 | § 5 Abs. 3 | aufgehoben | G 2012 6 |
+| 03.04.2012 | 01.02.2012 | § 5 Abs. 2 | geändert | G 2012 97 |
+| 04.12.2012 | 01.01.2013 | § 4 | aufgehoben | G 2012 347 |
+| 04.12.2012 | 01.01.2013 | § 7 | geändert | G 2012 347 |
+| 02.07.2013 | 01.08.2013 | § 1 | geändert | G 2013 293 |
+| 02.07.2013 | 01.08.2013 | § 3 | geändert | G 2013 293 |
+| 20.12.2016 | 01.01.2017 | § 5 Abs. 2 | geändert | G 2016-69 |
+| 28.11.2017 | 01.01.2018 | § 5 Abs. 1, a.<sup>bis</sup> | eingefügt | G 2017-109 |
+| 28.11.2017 | 01.01.2018 | § 5 Abs. 2 | aufgehoben | G 2017-109 |
 
-3
-
-... *
-
-4
-
-Mitglieder der Schulleitung und Lehrpersonen im Haupt- oder Vollamt beziehen für
-ihre Mitarbeit an Aufnahme-, Diplom- und anderen Prüfungen ihrer Schule keine Vergütungen.
-
-§ 6
-1
-
-Spesenersatz
-
-Der Spesenersatz richtet sich nach der Besoldungsverordnung für das Staatspersonal 2.
-
-§ 7*
-
-Abrechnung
-Die Vergütungen sind dem Bildungs- und Kulturdepartement semesterweise in Rechnung zu stellen. Prüfungsentschädigungen nach § 5 sind nach Abschluss der Prüfung
-und nach Überweisung der Prüfungs- und Diplomgebühren geltend zu machen.
-1
-
-2
-
-Alle Guthaben aus zu vergütenden Tätigkeiten sind spätestens bis zum 20. Dezember
-des laufenden Jahres abzurechnen.
-
-3…*
-§ 8*
-
-…
-
-§ 9*
-
-…
-
-2
-
-SRL Nr. 73a
-
-Nr. 91
-
-3
-
-4 Schlussbestimmungen
-§ 10
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung über Vergütungen im Erziehungswesen vom 9. Mai 1986 3 wird aufgehoben.
-1
-
-§ 11
-
-Inkrafttreten
-Die Verordnung tritt rückwirkend auf den 1. Dezember 2000 in Kraft. Sie ist zu veröffentlichen.
-1
-
-3
-
-G 1986 56 (SRL Nr. 91)
-
-4
-
-Nr. 91
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-Ingress
-§1
-§2
-§3
-§4
-§5
-§ 5 Abs. 2
-§ 5 Abs. 2
-§ 5 Abs. 3
-§7
-Titel 3
-§8
-§9
-
-Beschlussdatum
-04.12.2001
-16.12.2003
-02.07.2013
-01.10.2010
-02.07.2013
-04.12.2012
-16.12.2003
-03.04.2012
-20.12.2016
-17.01.2012
-04.12.2012
-16.12.2003
-16.12.2003
-16.12.2003
-
-Inkrafttreten
-01.12.2000
-01.01.2004
-01.08.2013
-01.01.2011
-01.08.2013
-01.01.2013
-01.01.2004
-01.02.2012
-01.01.2017
-01.02.2012
-01.01.2013
-01.01.2004
-01.01.2004
-01.01.2004
-
-Änderung
-Erstfassung
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-
-Fundstelle G
-G 2001 422
-G 2003 408
-G 2013 293
-G 2010 240
-G 2013 293
-G 2012 347
-G 2003 408
-G 2012 97
-G 2016-69
-G 2012 6
-G 2012 347
-G 2003 408
-G 2003 408
-G 2003 408
-
-Nr. 91
-
-5
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-04.12.2001
-16.12.2003
-16.12.2003
-16.12.2003
-16.12.2003
-16.12.2003
-01.10.2010
-17.01.2012
-03.04.2012
-04.12.2012
-04.12.2012
-02.07.2013
-02.07.2013
-20.12.2016
-
-Inkrafttreten
-01.12.2000
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2011
-01.02.2012
-01.02.2012
-01.01.2013
-01.01.2013
-01.08.2013
-01.08.2013
-01.01.2017
-
-Element
-Erlass
-Ingress
-§5
-Titel 3
-§8
-§9
-§2
-§ 5 Abs. 3
-§ 5 Abs. 2
-§4
-§7
-§1
-§3
-§ 5 Abs. 2
-
-Änderung
-Erstfassung
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-
-Fundstelle G
-G 2001 422
-G 2003 408
-G 2003 408
-G 2003 408
-G 2003 408
-G 2003 408
-G 2010 240
-G 2012 6
-G 2012 97
-G 2012 347
-G 2012 347
-G 2013 293
-G 2013 293
-G 2016-69
+[^1]: SRL Nr. 51
+[^2]: SRL Nr. 73a
+[^3]: G 1986 56 (SRL Nr. 91)
