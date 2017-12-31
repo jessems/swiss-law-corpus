@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/44000/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/44006/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.000
 
 Legge sulla polizia del Cantone dei Grigioni (LPol)
-del 20 ottobre 2004 (stato 1 gennaio 2017)
+del 20 ottobre 2004 (stato 1 gennaio 2018)
 
 Il Gran Consiglio del Cantone dei Grigioni,
 visto l'art. 79 della Costituzione cantonale1), visto il messaggio del Governo del
@@ -618,7 +618,20 @@ Procedura di multa disciplinare
 1
 Infrazioni agli articoli 36c, 36g, 36h e 36j possono essere sanzionate dai comuni
 nella procedura di multa disciplinare.
+Art. 36l *
 
+Coltivazione di canapa
+1. Obbligo di notifica
+1
+Le persone che coltivano dieci e più piante di canapa devono notificarlo alla Polizia cantonale. La notifica deve avvenire prima che le piante coltivate abbiano raggiunto un'altezza di dieci centimetri, misurata dall'inserzione delle radici alla punta.
+2
+La notifica deve includere le seguenti indicazioni e la seguente documentazione:
+a)
+la varietà coltivata;
+b)
+la provenienza della semente;
+c)
+il luogo preciso e le dimensioni esatte della superficie coltivata;
 1)
 
 12
@@ -626,6 +639,22 @@ nella procedura di multa disciplinare.
 RS 311.0
 
 613.000
+d)
+e)
+
+i produttori responsabili;
+lo scopo di utilizzo previsto.
+
+Art. 36m *
+2. Distruzione
+1
+Le piantagioni di canapa non notificate o il cui tenore di THC è superiore all'uno
+per cento possono essere distrutte immediatamente a spese del coltivatore.
+Art. 36n *
+3. Multa
+1
+Le persone che non danno seguito all'obbligo di notifica conformemente all'articolo 36l sono punite con la multa fino a 10 000 franchi.
+
 11. Disposizioni finali *
 Art. 37
 
@@ -687,6 +716,9 @@ Decisione
 02.02.2016
 02.02.2016
 02.02.2016
+02.09.2016
+02.09.2016
+02.09.2016
 
 14
 
@@ -715,6 +747,9 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
 
 Elemento
 atto normativo
@@ -741,6 +776,9 @@ Art. 16 cpv. 1, b)
 Art. 16 cpv. 1
 Art. 16 cpv. 1, b)
 Art. 16 cpv. 2
+Art. 36l
+Art. 36m
+Art. 36n
 
 Cambiamento
 prima versione
@@ -767,6 +805,9 @@ modifica
 modifica
 modifica
 modifica
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2010, 2491
@@ -789,6 +830,9 @@ Rimando AGS
 2016-001
 2016-001
 2016-001
+2017-023
+2017-023
+2017-023
 
 613.000
 
@@ -817,6 +861,9 @@ Art. 36h
 Art. 36i
 Art. 36j
 Art. 36k
+Art. 36l
+Art. 36m
+Art. 36n
 Titolo 11.
 
 Decisione
@@ -843,6 +890,9 @@ Decisione
 16.06.2010
 16.06.2010
 16.06.2010
+02.09.2016
+02.09.2016
+02.09.2016
 16.06.2010
 
 Entrata in vigore
@@ -869,6 +919,9 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2011
 
 Cambiamento
@@ -884,6 +937,9 @@ modifica
 modifica
 modifica
 modifica
+introduzione
+introduzione
+introduzione
 introduzione
 introduzione
 introduzione
@@ -917,6 +973,9 @@ Rimando AGS
 2010, 2407
 2010, 2407
 2010, 2407
+2017-023
+2017-023
+2017-023
 2010, 2407
 
 15

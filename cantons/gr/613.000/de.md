@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/44000/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/44006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.000
 
 Polizeigesetz des Kantons Graubünden (PolG)
-Vom 20. Oktober 2004 (Stand 1. Januar 2017)
+Vom 20. Oktober 2004 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Graubünden,
 gestützt auf Art. 79 der Kantonsverfassung1),
@@ -636,12 +636,49 @@ Art. 36k *
 Ordnungsbussenverfahren
 1
 Verstösse gegen Artikel 36c, 36g, 36h und 36j können von den Gemeinden im Ordnungsbussenverfahren geahndet werden.
+Art. 36l *
+
+Hanfanbau
+1. Meldepflicht
+1
+Personen, die zehn und mehr Hanfpflanzen anbauen, haben dies der Kantonspolizei
+zu melden. Die Meldung hat zu erfolgen, bevor die angebauten Pflanzen eine Höhe
+von zehn Zentimeter, berechnet vom Wurzelansatz bis zur Pflanzenspitze, erreicht
+haben.
+2
+Die Meldung hat folgende Angaben beziehungsweise Unterlagen zu umfassen:
+a)
+die anzubauende Sorte;
+b)
+die Herkunft des Saatgutes;
+c)
+die genaue Örtlichkeit und Grösse der Anbaufläche;
+d)
+die verantwortlichen Produzenten;
+e)
+den vorgesehenen Verwendungszweck.
+Art. 36m *
+2. Vernichtung
+1
+Hanfpflanzungen, die nicht gemeldet wurden oder deren THC-Gehalt über ein Prozent beträgt, können sofort auf Kosten der anbauenden Person vernichtet werden.
+Art. 36n *
+3. Busse
+1
+Personen, die der Meldepflicht gemäss Artikel 36l nicht nachkommen, werden mit
+einer Busse bis zu 10 000 Franken bestraft.
 
 11. Schlussbestimmungen *
 Art. 37
 
+1)
+
 Änderung bisherigen Rechts1)
 
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+13
+
+613.000
 Art. 38
 Übergangsbestimmung
 1
@@ -658,16 +695,14 @@ Dieses Gesetz untersteht dem fakultativen Referendum.
 2
 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 3) dieses Gesetzes.
 
-1)
 2)
 3)
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
+14
+
 BR 613.100
 Die Referendumsfrist ist am 26. Januar 2005 unbenutzt abgelaufen; Mit RB vom 21. Juni
 2005 auf den 1. Juli 2005 in Kraft gesetzt.
-
-13
 
 613.000
 
@@ -697,8 +732,9 @@ Beschluss
 02.02.2016
 02.02.2016
 02.02.2016
-
-14
+02.09.2016
+02.09.2016
+02.09.2016
 
 Inkrafttreten
 01.07.2005
@@ -725,6 +761,9 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -751,6 +790,9 @@ Art. 16 Abs. 1, b)
 Art. 16 Abs. 1
 Art. 16 Abs. 1, b)
 Art. 16 Abs. 2
+Art. 36l
+Art. 36m
+Art. 36n
 
 Änderung
 Erstfassung
@@ -777,6 +819,9 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2010, 2491
@@ -799,6 +844,11 @@ AGS Fundstelle
 2016-001
 2016-001
 2016-001
+2017-023
+2017-023
+2017-023
+
+15
 
 613.000
 
@@ -827,7 +877,12 @@ Art. 36h
 Art. 36i
 Art. 36j
 Art. 36k
+Art. 36l
+Art. 36m
+Art. 36n
 Titel 11.
+
+16
 
 Beschluss
 20.10.2004
@@ -853,6 +908,9 @@ Beschluss
 16.06.2010
 16.06.2010
 16.06.2010
+02.09.2016
+02.09.2016
+02.09.2016
 16.06.2010
 
 Inkrafttreten
@@ -879,6 +937,9 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2011
 
 Änderung
@@ -894,6 +955,9 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -927,6 +991,7 @@ AGS Fundstelle
 2010, 2407
 2010, 2407
 2010, 2407
+2017-023
+2017-023
+2017-023
 2010, 2407
-
-15
