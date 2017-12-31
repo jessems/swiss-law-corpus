@@ -4,8 +4,8 @@ sr: "951.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/413"
 title: "Ordinanza del 12 giugno 2015 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/413/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-413-20160101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/413/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-413-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sugli aiuti finanziari alle organizzazioni
 che concedono fideiussioni alle piccole e medie imprese
-del 12 giugno 2015 (Stato 1° gennaio 2016)
+del 12 giugno 2015 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 12 capoverso 1 della legge federale del 6 ottobre 20061
@@ -73,8 +73,8 @@ Istituti di credito
 Sezione 2: Regole della promozione e della fideiussione
 Art. 3
 
-Organizzazioni che beneficiano della promozione e scopo
-della fideiussione
+Organizzazioni che beneficiano della promozione e scopo della
+fideiussione
 
 1 La Confederazione promuove le organizzazioni che, tramite fideiussione solidale
 
@@ -114,14 +114,14 @@ tura di altre prestazioni da parte loro.
 4 Le
 
 prestazioni dell’Assicurazione svizzera contro i rischi delle esportazioni
-(ASRE), della Switzerland Global Enterprise (S-GE) e della Commissione per la
-tecnologia e l’innovazione (CTI) non comportano un doppio sovvenzionamento di
-cui al capoverso 2 lettera a numero 2.
+(ASRE), della Switzerland Global Enterprise (S-GE) e dell’Agenzia svizzera per la
+promozione dell’innovazione (Innosuisse) non comportano un doppio sovvenzionamento di cui al capoverso 2 lettera a numero 2.6
 
 2
 3
 4
 5
+6
 
 2
 
@@ -129,6 +129,8 @@ RS 220
 RS 910.1
 RS 901.2
 RS 935.12
+Nuovo testo giusta il n. 5 dell’all. all’O del 15 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6607).
 
 Aiuti finanziari alle organizzazioni che concedono fideiussioni
 alle piccole e medie imprese. O
@@ -160,7 +162,7 @@ Garanzie e partecipazione al rischio
 creditrice.
 2 L’organizzazione può esigere ulteriori garanzie dal beneficiario conformemente
 
-all’articolo 506 CO6.
+all’articolo 506 CO7.
 3 I beneficiari delle fideiussioni devono partecipare equamente alle spese di conces-
 
 sione e di sorveglianza delle fideiussioni nonché al rischio.
@@ -191,7 +193,7 @@ Convenzione
 DEFR stipula con l’organizzazione riconosciuta una convenzione di diritto
 pubblico sugli aiuti finanziari.
 
-6
+7
 
 RS 220
 
@@ -251,7 +253,7 @@ ammortamenti versati;
 b.
 
 eventuali interessi, commissioni bancarie e altre spese comprovabili secondo
-l’articolo 499 CO7.
+l’articolo 499 CO8.
 
 2 La perdita da fideiussioni di cui al capoverso 1 non può superare l’importo mas-
 
@@ -271,7 +273,7 @@ rischio.
 
 obiettivi previsti all’articolo 10 capoverso 2 lettera b.
 
-7
+8
 
 4
 
@@ -360,7 +362,7 @@ da fideiussioni.
 
 2 Esse devono far esaminare i loro conti annuali da un organo di revisione che soddi-
 
-sfi i requisiti dell’ordinanza del 22 agosto 20078 sui revisori.
+sfi i requisiti dell’ordinanza del 22 agosto 20079 sui revisori.
 Art. 18
 
 Sorveglianza
@@ -377,7 +379,7 @@ Art. 19
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 28 febbraio 20079 sugli aiuti finanziari alle organizzazioni che
+L’ordinanza del 28 febbraio 200710 sugli aiuti finanziari alle organizzazioni che
 concedono fideiussioni alle piccole e medie imprese è abrogata.
 Art. 20
 
@@ -385,18 +387,18 @@ Disposizioni transitorie
 
 1 Le fideiussioni concesse prima dell’entrata in vigore della presente ordinanza sono
 
-ancora rette dalle disposizioni dell’ordinanza del 15 ottobre 199810 concernente
+ancora rette dalle disposizioni dell’ordinanza del 15 ottobre 199811 concernente
 l’assunzione delle perdite su fideiussioni con rischio elevato o dell’ordinanza del
-28 febbraio 200711 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese.
+28 febbraio 200712 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese.
 2 Le decisioni relative ai riconoscimenti basate sull’ordinanza del 28 febbraio 2007
 
 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e
 medie imprese rimangono valide.
 
-8
 9
 10
 11
+12
 
 6
 

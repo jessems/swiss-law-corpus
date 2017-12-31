@@ -4,8 +4,8 @@ sr: "951.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/413"
 title: "Ordonnance du 12 juin 2015 sur les aides financières aux organisations de cautionnement en faveur des PME"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/413/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-413-20160101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/413/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-413-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ moyennes entreprises
 
 951.251
 
-du 12 juin 2015 (Etat le 1er janvier 2016)
+du 12 juin 2015 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 12, al. 1, de la loi fédérale du 6 octobre 2006 sur les aides financières aux
@@ -124,14 +124,15 @@ d’autres prestations de l’organisation.
 
 4 Les prestations de l’assurance suisse contre les risques à l’exportation (ASRE), de
 
-Switzerland Global Enterprise (S-GE) et de la Commission pour la technologie et
-l’innovation (CTI) ne donnent pas lieu à un double subventionnement tel que visé à
-l’al. 2, let. a, ch. 2.
+Switzerland Global Enterprise (S-GE) et de l’Agence suisse pour l’encouragement
+de l’innovation (Innosuisse) ne donnent pas lieu à un double subventionnement tel
+que visé à l’al. 2, let. a, ch. 2.6
 
 2
 3
 4
 5
+6
 
 2
 
@@ -139,6 +140,8 @@ RS 220
 RS 910.1
 RS 901.2
 RS 935.12
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 15 nov. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 6607).
 
 Aides financières aux organisations de cautionnement en faveur
 des petites et moyennes entreprises. O
@@ -171,7 +174,7 @@ Garanties et participation aux risques
 ties à la banque créancière.
 2 L’organisation peut exiger de la personne bénéficiaire qu’elle fournisse des garan-
 
-ties supplémentaires conformément à l’art. 506 CO6.
+ties supplémentaires conformément à l’art. 506 CO7.
 3 Les bénéficiaires doivent participer de manière équitable aux risques ainsi qu’aux
 
 frais d’octroi et de surveillance des cautionnements.
@@ -205,7 +208,7 @@ Convention
 
 les aides financières.
 
-6
+7
 
 RS 220
 
@@ -264,7 +267,7 @@ des amortissements versés; et
 
 b.
 
-les intérêts éventuels, les frais bancaires et les autres frais, moyennant présentation de justificatifs, au sens de l’art. 499 CO7.
+les intérêts éventuels, les frais bancaires et les autres frais, moyennant présentation de justificatifs, au sens de l’art. 499 CO8.
 
 2 La couverture des pertes prévue à l’al. 1 ne peut excéder le montant maximum
 
@@ -288,7 +291,7 @@ Décompte
 organisations transmettent au Secrétariat d’État à l’économie (SECO) le
 décompte ainsi que les pièces dont il a besoin pour déterminer le montant des contributions aux pertes et aux frais administratifs.
 
-7
+8
 
 4
 
@@ -377,7 +380,7 @@ cautionnements.
 2 Elles doivent soumettre leurs comptes annuels au contrôle d’un organe de révision
 
 répondant aux exigences de l’ordonnance du 22 août 2007 sur la surveillance de la
-révision8.
+révision9.
 Art. 18
 
 Surveillance
@@ -398,7 +401,7 @@ Art. 19
 Abrogation d’un autre acte
 
 L’ordonnance du 28 février 2007 sur les aides financières aux organisations de
-cautionnement en faveur des petites et moyennes entreprises9 est abrogée.
+cautionnement en faveur des petites et moyennes entreprises10 est abrogée.
 Art. 20
 
 Dispositions transitoires
@@ -407,16 +410,16 @@ Dispositions transitoires
 
 continuent d’être régis par les dispositions de l’ordonnance du 15 octobre 1998
 concernant le remboursement des pertes sur cautionnements comportant des risques
-élevés10 ou de l’ordonnance du 28 février 2007 sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises11.
+élevés11 ou de l’ordonnance du 28 février 2007 sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises12.
 2 Les décisions de reconnaissance prises en vertu de l’ordonnance du 28 février 2007
 
 sur les aides financières aux organisations de cautionnement en faveur des petites et
 moyennes entreprises restent applicables.
 
-8
 9
 10
 11
+12
 
 6
 
