@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "901"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/14083/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/14085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3393"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 901
 
 Gesundheitsgesetz (GesG)
-Vom 21. Februar 2008 (Stand 1. Januar 2016)
+Vom 21. Februar 2008 (Stand 1. Januar 2018)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Absatz 1, § 110 und § 111 der Kantonsverfassung vom
 17. Mai 19841),
@@ -384,34 +384,47 @@ bei Einwilligung der oder des Berechtigten;
 b.
 mit schriftlicher Bewilligung der Direktion als Aufsichtsbehörde im Sinne
 des Artikels 321 Ziffer 2 StGB;
+*
 c.
-bei der Verfolgung ihrer wirtschaftlichen Interessen bei unbezahlten
-Rechnungen aus ihren Behandlungen gegenüber den gesetzlich vorgesehenen Instanzen;
+zur Durchsetzung von Forderungen aus dem Behandlungsverhältnis gegenüber den gesetzlich vorgesehenen Instanzen;
 d.
 gegenüber der Strafverfolgungsbehörde in Bezug auf Wahrnehmungen,
 die auf ein verübtes oder drohendes Verbrechen oder Vergehen gegen
 Leib und Leben, die öffentliche Gesundheit oder die sexuelle Integrität
 schliessen lassen.
+e. * zur Verteidigung in zivil- und strafrechtlichen Verfahren sowie in Verfahren medizinischer Staatshaftung;
+f. * gegenüber der bei medizinischen Massnahmen vertretungsberechtigten
+Person gemäss Art. 378 ZGB1);
+*
+g.
+gegenüber den in § 45 Abs. 2 und 3 erwähnten Bezugs- und Fachpersonen während der jeweiligen Behandlungsdauer;
+
+1) SR 210
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+901
+
+9
+h. *
+
+gegenüber der für das Bedrohungsmanagement zuständigen Stelle
+betreffend Personen mit einer erhöhten, gegen andere Personen gerichteten Gewaltbereitschaft, wenn Gewalt konkret angedroht oder in anderer
+Weise in Aussicht gestellt worden ist und die physische, psychische oder
+sexuelle Integrität anderer Personen schwer beeinträchtigen würde.
+
 § 23
 Meldepflicht
 1
 Die Ärztinnen und Ärzte sowie Chiropraktorinnen und Chiropraktoren melden
 aussergewöhnliche Todesfälle und schwere Körperverletzungen unverzüglich
 der zuständigen Strafverfolgungsbehörde.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-9
-
-901
-
+2
 Von der Meldung darf im Interesse des Behandlungsauftrages abgesehen
 werden, wenn keine Gefahr für Dritte besteht. Ist das Opfer minderjährig, ist
 auf jeden Fall die zuständige Kindesschutzbehörde zu verständigen. *
-2
-
 § 24
 Patientendokumentation
 1
@@ -437,18 +450,6 @@ die Infrastruktur erlassen.
 Werbung
 1
 Werbung für medizinische und pflegerische Dienstleistungen darf nicht irreführend oder aufdringlich sein. Dies gilt auch für Dienstleistungen, die nach diesem Gesetz nicht bewilligungspflichtig sind.
-2
-Der Regierungsrat kann Ausführungsbestimmungen erlassen. Er kann dabei
-insbesondere die Verwendung von Diplomen, Weiterbildungstiteln und Schwerpunkttätigkeiten in der Werbung regeln.
-§ 27
-Notfälle, Notfalldienst
-1
-Die Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Tierärztinnen und
-Tierärzte sowie Apothekerinnen und Apotheker sind verpflichtet, in Notfällen
-Hilfe zu leisten.
-2
-Sie sorgen innerhalb ihrer Berufsorganisation für eine zweckmässige Organisation des ambulanten Notfalldienstes. Die Direktion regelt den Notfalldienst,
-wenn dieser nicht anderweitig sichergestellt ist.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -458,6 +459,20 @@ GS 36.0808
 
 901
 
+Der Regierungsrat kann Ausführungsbestimmungen erlassen. Er kann dabei
+insbesondere die Verwendung von Diplomen, Weiterbildungstiteln und Schwerpunkttätigkeiten in der Werbung regeln.
+2
+
+§ 27
+Notfälle, Notfalldienst
+1
+Die Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Tierärztinnen und
+Tierärzte sowie Apothekerinnen und Apotheker sind verpflichtet, in Notfällen
+Hilfe zu leisten.
+2
+Sie sorgen innerhalb ihrer Berufsorganisation für eine zweckmässige Organisation des ambulanten Notfalldienstes. Die Direktion regelt den Notfalldienst,
+wenn dieser nicht anderweitig sichergestellt ist.
+3
 Der Kanton kann sich im Rahmen einer Leistungsvereinbarung zwischen der
 Direktion und der zuständigen Berufsorganisation an der Organisation des Notfalldienstes beteiligen.
 4
@@ -467,8 +482,6 @@ nicht angehören. *
 5
 Die Berufsorganisation erlässt ein Reglement über den Notfalldienst und
 reicht dieses der Direktion zur Genehmigung ein. *
-3
-
 § 27a * Ersatzabgabe
 1
 Die Berufsorganisation kann von Personen, die keinen Notfalldienst leisten,
@@ -489,6 +502,14 @@ Verrichtungen vorzunehmen.
 Der Regierungsrat legt die Tarife für solche Verrichtungen kostendeckend
 fest. Er orientiert sich dabei soweit möglich an den Sozialversicherungstarifen.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+11
+
+901
+
 3.6 Fachliche Bewilligungsvoraussetzungen
 § 29
 Universitäre Medizinalberufe
@@ -498,14 +519,6 @@ oder Arzt, Chiropraktorin oder Chiropraktor, Zahnärztin oder Zahnarzt, Tierärz
 und, wo vom Bundesrecht gefordert, einen eidgenössischen oder eidgenössisch anerkannten Weiterbildungstitel verfügen.
 2
 Der Regierungsrat kann für eine unselbständige Tätigkeit weniger hohe Anforderungen festlegen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-11
-
-901
-
 § 30
 
 Weitere Leistungserbringer in der obligatorischen Krankenpflegeversicherung
@@ -528,6 +541,15 @@ Die Bewilligung zur selbständigen psychotherapeutischen Tätigkeit in eigenerer
 Die praktische psychotherapeutische Tätigkeit im Rahmen eines akkreditierten Weiterbildungsgangs gemäss Bundesgesetzgebung über die Psychologieberufe, ist ohne Bewilligung zulässig unter der persönlichen Verantwortung und
 fachlichen Aufsicht einer Ärztin, eines Arztes, einer Psychotherapeutin oder eines Psychotherapeuten. Diese Fachperson muss von ihrer Ausbildung her in
 der Lage sein, die Aufsicht auszuüben.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+12
+
+901
+
 § 33 *
 Komplementärmedizin
 1
@@ -552,14 +574,7 @@ Physiotherapie bei Tieren;
 i.
 andere komplementärmedizinische Methoden, die nicht ausschliesslich
 der Hebung des Wohlbefindens dienen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-12
-
-901
-
+2
 Die Bewilligung zur selbständigen komplementärmedizinischen Tätigkeit wird
 an Personen erteilt, die einen eidgenössisch oder gesamtschweizerisch anerkannten komplementärmedizinischen Ausbildungsabschluss nachweisen können.
 3
@@ -574,17 +589,25 @@ Tätigkeit in einem universitären Medizinalberuf, als Pflegefachfrau oder
 Pflegefachmann oder als Physiotherapeutin oder Physiotherapeut erfüllen
 sowie eine ausreichende theoretische und praktische Ausbildung in der
 entsprechenden komplementärmedizinischen Fachrichtung absolviert haben.
-2
-
 § 34
 Augenoptikerinnen und -optiker
 1
 Die Bewilligung zur selbständigen Tätigkeit als Augenoptikerin oder Augenoptiker mit umfassenden Befugnissen wird Personen erteilt, welche die höhere
 Fachprüfung (eidg. dipl. Augenoptiker) bestanden oder ein Fachhochschulstudium (Optometristin oder Optometrist FH) absolviert haben.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+13
+
+901
+
 Die Bewilligung zur selbständigen Tätigkeit als Augenoptikerin oder Augenoptiker mit eingeschränkten Befugnissen wird Personen erteilt, die über das eidgenössische Fähigkeitszeugnis für gelernte Augenoptiker verfügen und eine 4jährige Berufspraxis nach dem Lehrabschluss nachweisen.
 3
 Der Regierungsrat regelt die Befugnisse im Einzelnen und kann Bestimmungen über die Berufsausübung erlassen.
+2
+
 § 35
 Weitere gesamtschweizerisch anerkannte Gesundheitsberufe
 1
@@ -594,13 +617,6 @@ oder ein gesamtschweizerisch anerkanntes Diplom verfügen.
 2
 Der Regierungsrat kann für einzelne Berufe die fachlichen Voraussetzungen
 für die Erteilung der Bewilligung näher regeln und Bestimmungen über die Berufsausübung und Befugnisse erlassen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-13
-
-901
 
 4 Institutionen im Gesundheitsbereich
 § 36 *
@@ -620,11 +636,19 @@ oder pflegerische Leistungen nicht im Namen einer Inhaberin oder eines Inhabers 
 Betriebsbewilligung der Direktion.
 2
 Ausgenommen sind:
-a.
-Spitäler und Heime der Spital- und Pflegheimliste;
+a. * Spitäler;
+a.bis * Institutionen, welche über eine Betriebsbewilligung nach dem Altersbetreuungs- und Pflegegesetz verfügen;
 b.
 Institutionen, welche über eine Betriebsbewilligung einer Bundesbehörde
 verfügen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+14
+
+901
+
 § 38
 Voraussetzungen
 1
@@ -643,21 +667,10 @@ für eine Bewilligung zur selbständigen Tätigkeit nach diesem Gesetz erfüllen
 welche das Tätigkeitsgebiet der Institution abdeckt;
 3
 Die Bewilligung wird unter folgenden besonderen fachlichen Voraussetzungen erteilt:
-a.
-an Organisationen der spitalexternen Krankenpflege (Spitex), wenn sie
-die Voraussetzungen erfüllen, um Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung zu erbringen;
+a. * …
 b.
 an Geburtshäuser, wenn sie die Voraussetzungen erfüllen, um Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung zu erbringen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-14
-
-901
-
 c.
-
 an medizinischen Laboratorien und Blutspendedienste, wenn sie die Voraussetzungen erfüllen, um Leistungen zu Lasten der obligatorischen
 Krankenpflegeversicherung zu erbringen, soweit das Bundesrecht nicht
 etwas anderes vorsieht;
@@ -680,8 +693,17 @@ Elementare Rechte
 1
 Jede Patientin und jeder Patient hat Anspruch auf Achtung ihrer oder seiner
 Würde.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+15
+
+901
+
 Jede Patientin und jeder Patient hat das Recht auf Information und Selbstbestimmung bezüglich medizinischer und pflegerischer Massnahmen.
+2
+
 § 40a * Information
 1
 Die Patientinnen und Patienten bzw. ihre gesetzlichen Vertreter und die
@@ -701,20 +723,11 @@ die beabsichtigten vorbeugenden, diagnostischen oder therapeutischen
 Massnahmen sowie deren Risiken, Vor- und Nachteile und Kosten;
 c.
 allfällige Alternativen zu den beabsichtigten Massnahmen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-15
-
-901
-
+3
 Ist eine vorherige Aufklärung infolge zeitlicher Dringlichkeit nicht möglich, ist
 sie so bald als möglich nachzuholen.
 4
 Eine Aufklärung unterbleibt insoweit, als urteilsfähige Patientinnen oder Patienten sich dagegen aussprechen. Sie bestätigen dies mit ihrer Unterschrift.
-3
-
 § 42
 Einwilligung, urteilsfähige Personen
 1
@@ -732,6 +745,15 @@ Die Zustimmung zum ordentlichen klinischen Unterricht am Krankenbett wird
 vermutet.
 3
 Für Forschungsvorhaben an Menschen und an Verstorbenen ist die Zustimmung der Ethikkommission einzuholen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+16
+
+901
+
 § 43b * Obduktionen
 1
 Eine Obduktion kann durchgeführt werden, wenn die verstorbene Person vor
@@ -750,15 +772,6 @@ Die Besucher haben den Willen der Patientin oder des Patienten zu beachten
 und auf den Spital- oder Heimbetrieb Rücksicht zu nehmen.
 3
 Das Besuchsrecht kann aus medizinischen oder betrieblichen Gründen eingeschränkt werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-16
-
-901
-
 § 44
 Patientendokumentation, Einsicht und Herausgabe
 1
@@ -786,22 +799,6 @@ im Rahmen eines aufsichtsrechtlichen Verfahrens gegen die Inhaberin
 oder den Inhaber einer Berufsausübungs- oder Betriebsbewilligung;
 b.
 wenn Massnahmen zur Bekämpfung von übertragbaren Krankheiten geprüft werden müssen.
-§ 45
-Auskünfte
-1
-Auskünfte an Dritte über Patientinnen und Patienten dürfen nur mit deren ausdrücklichen Zustimmung erteilt werden.
-2
-Sofern aus den Umständen nicht auf einen Geheimhaltungswillen der Patientin oder des Patienten geschlossen werden muss, wird die Zustimmung vermutet für:
-a.
-Auskünfte an Bezugspersonen;
-b.
-medizinisch notwendige Auskünfte an die zuweisenden und nachbehandelnden Ärztinnen und Ärzte sowie an andere Fachpersonen, welche die
-Behandlung und Betreuung unmittelbar übernehmen.
-3
-Wurden von der Patientin oder vom Patienten keine Personen bezeichnet,
-gelten als Bezugspersonen in 1. Linie die Lebenspartnerin oder der Lebenspartner sowie in 2. Linie die nächsten Verwandten.
-4
-Vorbehalten bleiben gesetzliche Auskunftspflichten und -rechte sowie Auskünfte aufgrund einer Entbindung vom Berufsgeheimnis durch die Aufsichtsbehörde.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -811,6 +808,22 @@ GS 36.0808
 
 901
 
+§ 45
+Auskünfte
+1
+Auskünfte an Dritte über Patientinnen und Patienten dürfen nur mit deren ausdrücklicher Zustimmung erteilt werden. *
+2
+Sofern aus den Umständen nicht auf einen Geheimhaltungswillen der Patientin oder des Patienten geschlossen werden muss, wird die Zustimmung vermutet für:
+a.
+Auskünfte an Bezugspersonen;
+b.
+medizinisch notwendige Auskünfte an die zuweisenden und nachbehandelnden Ärztinnen und Ärzte sowie an andere Fachpersonen, welche die
+Behandlung und Betreuung unmittelbar übernehmen.
+3
+Wurden von der Patientin oder vom Patienten keine Personen bezeichnet,
+gelten als Bezugspersonen die Personen gemäss Art. 378 Absatz 1 ZGB1). *
+4
+Vorbehalten bleiben gesetzliche Auskunftspflichten und -rechte sowie Auskünfte aufgrund einer Entbindung vom Berufsgeheimnis durch die Aufsichtsbehörde.
 § 46
 Pflichten der Patientinnen und Patienten
 1
@@ -830,6 +843,16 @@ Veterinärmedizin
 1
 Im Bereich der Veterinärmedizin werden die Rechte der Tiere im Verhältnis
 zu den behandelnden Fachpersonen durch ihre Halterinnen und Halter ausgeübt.
+
+1) SR 210
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+18
+
+901
 
 6 Heilmittel
 § 48
@@ -853,14 +876,6 @@ für weitere Tätigkeiten, für welche das Bundesrecht eine kantonale Bewilligun
 2
 Vorbehalten bleibt die Zuständigkeit des eidgenössische Heilmittelinstituts
 oder anderer Bundesbehörden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-18
-
-901
-
 § 50
 Voraussetzungen
 1
@@ -882,24 +897,6 @@ Kontrollen
 1
 Die Direktion führt periodisch und bei Bedarf Inspektionen der im Heilmittelbereich tätigen Betriebe durch, soweit der Kanton hierfür zuständig ist. Sie kann
 hierzu externe Fachleute beiziehen.
-2
-Der Regierungsrat kann den Beitritt zu einem regionalen Heilmittelinspektorat
-beschliessen.
-3
-Die zuständigen Kontrollorgane haben jederzeit Zutritt zu den bewilligten
-Betrieben und haben Einsicht zu Daten und Informationen, die sie zur Wahrnehmung ihrer Aufsichtspflicht benötigen. Sie können entschädigungslos Proben entnehmen.
-§ 52
-Sanktionen
-1
-Die Direktion kann vorschriftswidrige, fehlerhaft hergestellte, verdorbene, unrechtmässig angepriesene oder zur unrechtmässigen Abgabe bestimmte Heilmittel sowie die dazugehörenden Packungen und Behälter oder zu deren Herstellung verwendete Ausgangsstoffe oder Einrichtungen ersatzlos beschlagnahmen und einem legalen Zweck zuführen oder vernichten.
-§ 53
-Bewilligungsentzug
-1
-Die Bewilligungen können entzogen werden, wenn die Voraussetzungen für
-ihre Erteilung nicht mehr vorliegen.
-2
-Der Entzug kann für die ganze oder einen Teil der Tätigkeit und auf bestimm te oder unbestimmte Zeit erfolgen.
-
 1) SR 812.21
 2) SR 812.21
 
@@ -911,6 +908,24 @@ GS 36.0808
 
 901
 
+Der Regierungsrat kann den Beitritt zu einem regionalen Heilmittelinspektorat
+beschliessen.
+3
+Die zuständigen Kontrollorgane haben jederzeit Zutritt zu den bewilligten
+Betrieben und haben Einsicht zu Daten und Informationen, die sie zur Wahrnehmung ihrer Aufsichtspflicht benötigen. Sie können entschädigungslos Proben entnehmen.
+2
+
+§ 52
+Sanktionen
+1
+Die Direktion kann vorschriftswidrige, fehlerhaft hergestellte, verdorbene, unrechtmässig angepriesene oder zur unrechtmässigen Abgabe bestimmte Heilmittel sowie die dazugehörenden Packungen und Behälter oder zu deren Herstellung verwendete Ausgangsstoffe oder Einrichtungen ersatzlos beschlagnahmen und einem legalen Zweck zuführen oder vernichten.
+§ 53
+Bewilligungsentzug
+1
+Die Bewilligungen können entzogen werden, wenn die Voraussetzungen für
+ihre Erteilung nicht mehr vorliegen.
+2
+Der Entzug kann für die ganze oder einen Teil der Tätigkeit und auf bestimm te oder unbestimmte Zeit erfolgen.
 § 54
 Heilmittelabgabe im ambulanten Bereich
 1
@@ -931,9 +946,19 @@ Heilmittelabgabe in Spitälern, Kliniken und Heimen
 Die Apotheken der öffentlichen und privaten Spitäler, Kliniken und Heime sind
 durch eine Apothekerin oder einen Apotheker mit Berufsausübungsbewilligung
 zu führen.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+20
+
+901
+
 Niedergelassenen Ärztinnen und Ärzten, Belegärztinnen und Belegärzten sowie konsiliarisch tätigen Ärztinnen und Ärzten ist die direkte Abgabe von Heilmitteln an die stationären Patientinnen und Patienten in Spitälern, Kliniken und
 Heimen untersagt. Der Regierungsrat kann Ausnahmen vorsehen.
+2
+
 § 56
 Ausführungsbestimmungen
 1
@@ -951,17 +976,9 @@ Die mit öffentlichen Gesundheitsaufgaben betrauten Privaten stehen unter
 staatlicher Aufsicht.
 2
 Für sie gelten hinsichtlich Melde- und Schweigepflicht und Haftung die gleichen Bestimmungen wie für die Mitarbeitenden des Kantons oder der Gemeinden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-20
-
-901
-
+3
 Der Staat hat ihnen gegenüber ein Rückgriffsrecht. Zur Deckung ihrer Haftung
 haben die Privaten eine Haftpflichtversicherung abzuschliessen.
-3
 
 7.2 Gesundheitsförderung und Prävention
 § 58
@@ -976,7 +993,14 @@ sie unterstützt die Menschen darin, für sich selbst und für andere zu sorgen 
 c.
 sie fördert Massnahmen, die Kindern und Jugendlichen ein gesundes
 Aufwachsen ermöglichen und die Eltern in ihrer Erziehungsaufgabe begleiten.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+21
+
+901
+
 Der Kanton erfüllt diese Aufgaben durch:
 a.
 Information, Beratung und Begleitung von Behörden, privaten Organisationen und Fachleuten sowie durch Information der Bevölkerung;
@@ -988,6 +1012,8 @@ Bereitstellung von niederschwelligen Angeboten der Kinder-, Jugend- und
 Elternhilfe;
 d.
 Koordination und Vernetzung der Aktivitäten im Bereich Gesundheitsförderung und Prävention im Kanton.
+2
+
 § 59
 Aufgaben der Gemeinden
 1
@@ -1001,18 +1027,9 @@ Mütter- und Väterberatung
 Die Mütter- und Väterberatung bietet Müttern und Vätern eine niederschwellige Beratung zu Fragen der gesunden körperlichen, emotionalen, seelischen
 und geistigen Entwicklung ihres Kindes in den ersten Lebensjahren und stärkt
 sie dabei in ihrer Aufgabe als Mutter und Vater.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-21
-
-901
-
+2
 Die Gemeinden sorgen für die Mütter- und Väterberatung und stellen dazu
 qualifiziertes Personal ein. Sie können diese Aufgabe an eine geeignete Institution übertragen. Der Regierungsrat regelt die Einzelheiten.
-2
 
 7.3 Bekämpfung übertragbarer Krankheiten des Menschen
 § 61
@@ -1025,9 +1042,19 @@ Zwangsabsonderung
 Personen, die eine übertragbare Krankheit weiterverbreiten können, dürfen
 nötigenfalls gegen ihren Willen von der Kantonsärztin oder vom Kantonsarzt
 zur Absonderung in einer geeigneten Einrichtung untergebracht oder dort zurückbehalten werden.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+22
+
+901
+
 Die Vorschriften über die gerichtliche Beurteilung und das Verfahren bei für sorgerischer Unterbringung gelten sinngemäss, ausgenommen diejenigen über
 die Begutachtung.
+2
+
 § 63
 Massnahmekosten, Erwerbsausfall, Untersuchungskosten
 1
@@ -1047,15 +1074,6 @@ Der Kanton fördert die vom Bund empfohlenen Impfungen.
 2
 Der Regierungsrat kann Impfungen für obligatorisch erklären, soweit dies vom
 Bundesrecht vorgesehen ist.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-22
-
-901
-
 § 65
 Erregerfördernde Betriebe und Anlagen
 1
@@ -1076,6 +1094,15 @@ deren Dokumentation. Sie haben Gesundheitsgefährdungen unverzüglich den
 zuständigen Behörden zu melden.
 4
 Sie tragen die Kosten der Analysen unabhängig vom Resultat.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+23
+
+901
+
 § 67
 Badewasserqualität
 1
@@ -1099,22 +1126,12 @@ Alkoholtherapien
 Der Kanton bietet ambulante Therapien für alkoholkranke Personen an. Dies
 umfasst Frühkontakte zu alkoholkranken oder -gefährdeten Personen sowie
 Beratung, Begleitung und Stützung alkoholkranker Personen und ihrer Bezugspersonen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-23
-
-901
-
+2
 Er bietet alkoholkranken Personen, die sich einer stationären Therapie unterziehen, sowie ihren Bezugspersonen Beratung, Begleitung und Stützung an.
 3
 Der Kanton kann diese Aufgaben aussenstehenden Fachstellen übertragen.
 Die Personen dieser Fachstellen unterstehen der Schweigepflicht nach diesem
 Gesetz.
-2
-
 § 70
 Drogentherapien
 1
@@ -1129,6 +1146,15 @@ Kantonsbeiträge an gemeinnützige, im Gesundheitsbereich tätige Institutionen
 1
 Der Kanton kann gemeinnützigen Institutionen, die sich auf kantonaler oder
 interkantonaler Ebene mit dem Gesundheitswesen befassen, Beiträge leisten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+24
+
+901
+
 § 72
 Rettungstransporte
 1
@@ -1150,18 +1176,9 @@ Der Transport von auf öffentlichem Grund Verstorbenen und von Leichen, die
 gerichtsmedizinisch zu untersuchen sind, erfolgt durch die gemäss § 72 mit
 den Rettungstransporten betrauten Institutionen oder durch private Institutionen, die dazu mit einer Leistungsvereinbarung durch die Direktion beauftragt
 werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-24
-
-901
-
+2
 Der Regierungsrat erlässt Ausführungsbestimmungen und unterteilt den
 Kanton in Einsatzgebiete.
-2
-
 § 75
 Pilzkontrollkurse
 1
@@ -1180,8 +1197,18 @@ Die Hebammen dürfen für geleistete Bereitschaftsdienste gemäss Abs. 1 und
 Der Kanton ist nur leistungspflichtig, soweit die Leistung nicht durch die obli gatorische Krankenversicherung abgegolten wird.
 5
 Der Regierungsrat bestimmt nach Anhörung der Hebammen die Höhe der Inkonvenienzentschädigung.
+1) Nummerierung gemäss Beschluss Nr. 424 der Geschäftsleitung des Landrates vom 26. Januar 2017 geändert von § 79a
+auf § 75a, siehe S. 3 von GS 2017.015.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+901
+
+25
 7.6 Katastrophen und Notlagen
+
 § 76
 Planung
 1
@@ -1195,38 +1222,12 @@ Die Direktion stellt die Koordination mit den Behörden des Bundes, der Nachbark
 Kantonale Führungsstäbe
 1
 In Katastrophen und Notlagen vollziehen die Gesundheitsbehörden die Weisungen der kantonalen Führungsstäbe.
-1) Nummerierung gemäss Beschluss Nr. 424 der Geschäftsleitung des Landrates vom 26. Januar 2017 geändert von § 79a
-auf § 75a, siehe S. 3 von GS 2017.015.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-25
-
-901
 
 7.7 Besondere Aufgaben der Gemeinden
-§ 79
-Spitex
-1
-Die Gemeinden stellen die Koordination und das Angebot der spitalexternen
-Haus- und Krankenpflege (Spitex) sicher. Sie tragen die daraus entstehenden
-Kosten nach Abzug der Beiträge Dritter und eines angemessenen Anteils der
-Leistungsbezüger.
-2
-Das Spitex-Angebot umfasst mindestens die Leistungen, welche durch die
-Sozialversicherungen als Pflichtleistungen vergütet werden, die erforderlichen
-Hauswirtschaftsleistungen, die Betreuungsangebote, die Mahlzeitendienste sowie die Tages- und Nachtangebote.
-3
-Der Regierungsrat erlässt unter Mitwirkung der Gemeinden die erforderlichen
-Standards für eine kantonsweit einheitliche Qualitätssicherung. Er kann diesbezüglich bereits bestehende Qualitätsstandards von Fachorganisationen als verbindlich erklären.
-4
-Die Gemeinden vollziehen die Übergangsbestimmung zu Art. 101bis gemäss
-Ziffer 24 des Bundesgesetzes vom 6. Oktober 20061) über die Schaffung und
-die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der
-Aufgabenteilung zwischen Bund und Kantonen (NFA) und tragen die daraus
-entstehenden Kosten.
+§ 79 *
+
+…
+
 § 80
 Lokale Gesundheitspolizei
 1
@@ -1242,16 +1243,6 @@ Kommunale Pilzkontrolle
 Die Gemeinden betreiben einzeln oder gemeinsam eine Pilzkontrollstelle für
 individuell gesammelte Pilze.
 
-8 Schlussbestimmungen
-§ 82
-Strafbestimmungen
-1
-Mit Busse wird bestraft, wer:
-a.
-eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im
-Besitz der entsprechenden Bewilligung zu sein;
-1) Bbl 2006 8341
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
@@ -1259,8 +1250,16 @@ GS 36.0808
 901
 
 26
-b.
+8 Schlussbestimmungen
 
+§ 82
+Strafbestimmungen
+1
+Mit Busse wird bestraft, wer:
+a.
+eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im
+Besitz der entsprechenden Bewilligung zu sein;
+b.
 eine nach diesem Gesetz anzeigepflichtige Tätigkeit ausübt, ohne die entsprechende Anzeige vorzunehmen;
 c.
 diesem Gesetz oder den auf ihm beruhenden Erlassen in anderer Weise
@@ -1286,6 +1285,13 @@ das Interesse des Gesundheitsschutzes nicht entgegensteht.
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+901
+
+27
 § 85a *
 
 Übergangsbestimmung betreffend psychologische Psychotherapie zur Änderung vom 25. April 2013 des Gesundheitsgesetzes
@@ -1295,36 +1301,26 @@ vom 25. April 2013 eine psychotherapeutische Tätigkeit ohne Bewilligung gestüt
 Tätigkeit einzustellen oder dafür eine Bewilligung nach diesem Gesetz zu beantragen, sofern nicht § 32 Absatz 2 anwendbar ist. Eine Bestätigung der Direktion, wonach eine solche Tätigkeit ausgeübt werden darf, gilt nicht als
 kantonale Berufsausübungsbewilligung, die ihre Gültigkeit gemäss Art. 49 Absatz 3 des Bundesgesetzes über die Psychologieberufe nach dem Inkrafttreten
 dieses Gesetzes behält.
-1) GS 26.597, SGS 917
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-901
-
-27
 § 86
 Änderung des Spitalgesetzes
 1
-Das Spitalgesetz vom 24. Juni 19761) wird wie folgt geändert: ... 2)
-
+Das Spitalgesetz vom 24. Juni 19762) wird wie folgt geändert: ... 3)
 § 87
 Änderung des Umweltschutzgesetzes
 1
-Das Umweltschutzgesetz vom 27. Februar 19913) wird wie folgt geändert: ... 4)
+Das Umweltschutzgesetz vom 27. Februar 19914) wird wie folgt geändert: ... 5)
 § 88
 Aufhebung bisherigen Rechts
 1
 Aufgehoben werden:
 a.
-das Gesundheitsgesetz vom 10. Dezember 19735);
+das Gesundheitsgesetz vom 10. Dezember 19736);
 b.
-das Epidemiendekret vom 3. Juni 19836).
+das Epidemiendekret vom 3. Juni 19837).
 § 89
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 7).
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 8).
 
 1)
 2)
@@ -1333,7 +1329,9 @@ Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 7).
 5)
 6)
 7)
+8)
 
+GS 26.597, SGS 917
 GS 26.187, SGS 930
 GS 36.831
 GS 30.787, SGS 780
@@ -1651,6 +1649,96 @@ Inhalt geändert
 
 GS 2017.015
 
+28.09.2017
+
+01.01.2018
+
+§ 22 Abs. 2, lit. c.
+
+geändert
+
+GS 2017.072
+
+28.09.2017
+
+01.01.2018
+
+§ 22 Abs. 2, lit. e.
+
+eingefügt
+
+GS 2017.072
+
+28.09.2017
+
+01.01.2018
+
+§ 22 Abs. 2, lit. f.
+
+eingefügt
+
+GS 2017.072
+
+28.09.2017
+
+01.01.2018
+
+§ 22 Abs. 2, lit. g.
+
+eingefügt
+
+GS 2017.072
+
+28.09.2017
+
+01.01.2018
+
+§ 22 Abs. 2, lit. h.
+
+eingefügt
+
+GS 2017.072
+
+28.09.2017
+
+01.01.2018
+
+§ 45 Abs. 1
+
+geändert
+
+GS 2017.072
+
+28.09.2017
+
+01.01.2018
+
+§ 45 Abs. 3
+
+geändert
+
+GS 2017.072
+
+28.09.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.072
+
+16.11.2017
+
+01.01.2018
+
+§ 37 Abs. 2, lit. a.
+
+geändert
+
+GS 2018.005
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
@@ -1658,6 +1746,63 @@ GS 36.0808
 901
 
 29
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+16.11.2017
+
+01.01.2018
+
+§ 37 Abs. 2, lit. a.bis
+
+eingefügt
+
+GS 2018.005
+
+16.11.2017
+
+01.01.2018
+
+§ 38 Abs. 3, lit. a.
+
+aufgehoben
+
+GS 2018.005
+
+16.11.2017
+
+01.01.2018
+
+§ 79
+
+aufgehoben
+
+GS 2018.005
+
+16.11.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2018.005
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+901
+
+30
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1709,6 +1854,56 @@ GS 38.231
 geändert
 
 wg. GS 37.893
+
+§ 22 Abs. 2, lit. c.
+
+28.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.072
+
+§ 22 Abs. 2, lit. e.
+
+28.09.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.072
+
+§ 22 Abs. 2, lit. f.
+
+28.09.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.072
+
+§ 22 Abs. 2, lit. g.
+
+28.09.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.072
+
+§ 22 Abs. 2, lit. h.
+
+28.09.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.072
 
 § 23 Abs. 2
 
@@ -1780,6 +1975,36 @@ totalrevidiert
 
 GS 37.876
 
+§ 37 Abs. 2, lit. a.
+
+16.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2018.005
+
+§ 37 Abs. 2, lit. a.bis
+
+16.11.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2018.005
+
+§ 38 Abs. 3, lit. a.
+
+16.11.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2018.005
+
 § 40a
 
 17.11.2011
@@ -1830,6 +2055,26 @@ eingefügt
 
 GS 37.876
 
+§ 45 Abs. 1
+
+28.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.072
+
+§ 45 Abs. 3
+
+28.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.072
+
 § 46a
 
 17.11.2011
@@ -1869,6 +2114,16 @@ GS 2014.045
 eingefügt
 
 GS 2017.015
+
+§ 79
+
+16.11.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2018.005
 
 § 80 Abs. 1
 
@@ -1940,28 +2195,64 @@ eingefügt
 
 GS 38.231
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+901
+
+31
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Anhang 1
 
 16.01.2014
 
 01.01.2015
 
-Name und Inhalt geän-
+Name und Inhalt geändert
 
 GS 2014.045
 
-dert
 Anhang 1
 
 01.12.2016
 
 01.01.2016
 
-* Änderungstabellen am Schluss des Erlasses
-
 Inhalt geändert
 
 GS 2017.015
+
+Anhang 1
+
+28.09.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.072
+
+Anhang 1
+
+16.11.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2018.005
+
+* Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
 
@@ -1994,6 +2285,22 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+16.11.2017
+
+2018.005
+
+01.01.2018
+
+LRV 2017-139
+
+28.09.2017
+
+2017.072
+
+01.01.2018
+
+LRV 2016-324
 
 01.12.2016
 
