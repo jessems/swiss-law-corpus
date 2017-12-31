@@ -1,1905 +1,1338 @@
 ---
 jurisdiction: "GR"
 number: "500.000"
-title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
+title: "Gesetz zum Schutz der Gesundheit im Kanton Graubünden"
 lang: "rm"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/45932/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/45939/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
 
 500.000
 
-Lescha davart ils fatgs da sanadad dal chantun Grischun
-(lescha da sanadad)
-dals 02-12-1984 (versiun dals 01-01-2017)
+Lescha davart la protecziun da la sanadad en il chantun
+Grischun (lescha da sanadad)
+dals 02-09-2016 (versiun dals 01-01-2018)
 
-acceptada dal pievel ils 2 da december 19841)
+Il cussegl grond dal chantun Grischun1),
+sa basond sin ils art. 87 e 31 al. 1 da la constituziun chantunala2),
+suenter avair gì invista da la missiva da la regenza dals 17 da matg 2016 3),
+concluda:
 
-1. En general
+1. Disposiziuns generalas
 Art. 1
-Champ d'applicaziun ed intent
+Intent ed object
 1
-Questa lescha regla ils fatgs da sanadad publics ed ha l'intent da proteger,
-mantegnair e promover la sanadad da la populaziun.
-Art. 1a *
-Egualitad da las schlattainas
-1
-Las indicaziuns davart las persunas, davart las funcziuns e davart las professiuns en
-questa lescha sa refereschan ad omaduas schlattainas, uschenavant ch'i na resulta
-nagut auter or dal senn da questa lescha.
-Art. 2
-Atgna responsabladad
-1
-Ils fatgs da sanadad publics na distgargian betg il singul burgais da l'atgna
-responsabladad per sia sanadad.
-Art. 3
-Princips da tractament
-1
-La visita medicinala ed il tractament da pazients ston sa drizzar tenor ils princips
-renconuschids da la scienza, da l'etica e da la rentabilitad.
-
-2. Organisaziun e cumpetenza
-Art. 4 *
-
+Questa lescha ha l'intent da proteger e da promover la sanadad da la populaziun
+cun mesiras da la polizia da sanadad sco er cun mesiras da la promoziun da la
+sanadad e da la prevenziun.
+2
+Per quest intent regla ella en spezial:
+a)
+las cumpetenzas e las incumbensas dal chantun e da las vischnancas;
+b)
+las mesiras per la promoziun da la sanadad e per la prevenziun;
+c)
+las activitads ed ils manaschis dal sectur da sanadad che dovran ina
+permissiun;
+d)
+las activitads dal sectur da sanadad che n'èn betg admissiblas senza
+permissiun;
+e)
+ils dretgs e las obligaziuns da las persunas spezialisadas e dals manaschis dal
+sectur da sanadad;
+f)
+il servetsch d'urgenza da las medias e dals medis sco er da las dentistas e dals
+dentists;
+g)
+ils dretgs e las obligaziuns da las pazientas e dals pazients;
+h)
+il cumbat cunter malsognas transmissiblas da l'uman;
 1)
+2)
+3)
 
-…
-
-M dals 12 da settember 1983, 143; PCG 1983/84, 368, emprima lectura e PCG 1984/85, 6,
-segunda lectura
+PCG 2016/2017, 47
+DG 110.100
+pagina 109
 
 * tabellas da las modificaziuns a la fin dal relasch
 
 1
 
 500.000
-Art. 5
+i)
+j)
 
-Chantun
-1. regenza
+ils fatgs da sepultura;
+las mesiras da la polizia da sanadad e la giurisdicziun.
+
+Art. 2
+Atgna responsabladad
 1
-La regenza exequescha la surveglianza dals fatgs da sanadad publics. *
-2
-…*
-3
-En il rom da sias cumpetenzas po la regenza far cunvegnas da dretg administrativ
-cun auters chantuns.
-Art. 6 *
-2. departament
+Mintga abitanta ed abitant è responsabel per ina moda da viver che promova la
+sanadad. Il sectur da sanadad public na distgargia betg da questa responsabladad.
+Art. 3
+Princips da tractament
 1
-Il departament cumpetent exequescha ils relaschs sin il champ dals fatgs da
-sanadad e prenda las mesiras e disposiziuns necessarias da la polizia sanitara, sche
-quellas incumbensas n'èn betg delegadas expressivamain ad autras autoritads u ad
-auters uffizis.
-2
-…
-3
-…
-Art. 6a *
-3. uffizi
+La visita medicinala ed il tractament da pazientas e pazients ston sa drizzar tenor ils
+princips renconuschids da la scienza, da l'etica, da la rentabilitad e dal tractament
+egual.
+Art. 4
+Noziuns
 1
-L'uffizi cumpetent:
-a) * surveglia ospitals, chasas da parturir e bogns da cura, las purschidas
-staziunaras per la tgira ed assistenza da pazients da lunga durada e da persunas
-attempadas, las instituziuns da la tgira ed assistenza a chasa, ils instituts
-medicinals, ils laboratoris sco er persunas che lavuran en professiuns dal
-sectur da sanadad;
-b)
-conceda e retira las permissiuns da la polizia sanitara;
-c)
-dispona la confiscaziun e la destrucziun da products, d'objects, d'elements, da
-plantas, d'apparats u da substanzas che donnegeschan la sanadad;
-d)
-dispona la serrada e la liquidaziun da praticas u da manaschis;
-e)
-maina las proceduras penalas da la polizia sanitara;
-f) * po communitgar las datas ch'èn necessarias per proteger la sanadad publica als
-posts ch'èn incumbensads da manar ils registers naziunals davart las persunas
-che pratitgeschan ina professiun en il sectur da la sanadad;
-g) * decretescha la retratga da la permissiun da manar in'apoteca privata
-respectivamain da l'autorisaziun da consegnar medicaments tenor
-l'artitgel 36 alinea 3.
-Art. 7 *
-4. cumissiuns
-1
-Per tractar dumondas dals fatgs da sanadad po la regenza numnar cumissiuns.
-2
-…
-3
-…
-Art. 8 *
-
-2
-
-…
-
-500.000
-Art. 9
-5. medis uffizials *
-1
-Ils medis uffizials e lur substituts vegnan elegids da la regenza per 4 onns en uffizi
-secundar. Els èn ils organs da surveglianza e d'execuziun dal departament
-concernent la polizia sanitara ed adempleschan las incumbensas medicinalgiudizialas ed autras incumbensas dal medi uffizial. *
-2
-Mintga medi che pratitgescha en il chantun po vegnir obligà da surpigliar
-incumbensas uffizialas, sche enconuschientschas spezialas fan da basegn u sch'il
-medi uffizial respectivamain ses substitut ha prendì recusaziun u na stat betg a
-disposiziun. *
-3
-La regenza regla tras ordinaziun ils dretgs e las obligaziuns dals medis uffizials. *
-Art. 10 *
-
-…
-
-Art. 11 *
-
-…
-
-Art. 12
-Vischnancas e lur incumbensas
-1
-Las vischnancas èn cumpetentas per la tgira da la sanadad publica e per la polizia
-sanitara locala sco er per incumbensas che vegnan delegadas ad ellas tras leschas
-federalas e chantunalas.
-2
-Ellas surveglian spezialmain l'igiena da l'ambient e d'abitar, prendan mesiras cunter
-facturs che pericliteschan e donnegeschan en general la sanadad, procuran per ils
-fatgs da santeri e da sepultura e procuran per purschidas staziunaras per la tgira e
-l'assistenza da pazientas e pazients stabels e da persunas attempadas, per la tgira ed
-assistenza a chasa, per il servetsch medical e dentistic da scola. *
-3
-Las vischnancas pon delegar questas incumbensas er ad instituziuns adattadas
-publicas u privatas sco er a persunas privatas u las schliar en il rom da corporaziuns
-da vischnancas.
-
-3. Promoziun da la sanadad e prevenziun *
-Art. 13
-
-Cumpetenza
-1. chantun
-1
-En il sectur da la promoziun da la sanadad e da la prevenziun è il chantun
-cumpetent per: *
+En il senn da questa lescha chapeschan ins sut:
 a)
-incumbensas intercommunalas;
+sanadad: stadi dal bainesser fisic e psichic;
 b)
-il sustegn professiunal da las vischnancas;
-c) * coordinar las activitads da las vischnancas;
-d) * cussegliar gratuitamain las mammas ed ils babs en dumondas da la tgira e da
-l'assistenza da poppins e d'uffants pitschens.
-2
-El po surdar singulas incumbensas a terzas persunas. *
+persuna spezialisada dal sectur da sanadad: persuna che pratitgescha da
+professiun in'activitad medicinala, da tgira, terapeutica u preventiva en in
+contact direct cun pazientas e pazients e che posseda la scolaziun necessaria;
+c)
+titulara u titular d'ina permissiun: persuna che ha ina permissiun per pratitgar
+sia professiun sco er proprietaria u proprietari ubain instituziun responsabla
+che ha ina permissiun da manaschi;
+d)
+pazienta u pazient: persuna malsauna, persuna che dovra tgira u persuna sauna
+che fa diever da servetschs d'ina persuna spezialisada u d'in manaschi dal
+sectur da sanadad;
+e)
+persuna d'agid: persuna che po survegnir enconuschientscha da datas
+persunalas cun exequir sia activitad tar ina persuna spezialisada u en in
+manaschi dal sectur da sanadad;
+f)
+confamigliaras e confamigliars: consortas e consorts, partenarias e partenaris
+da vita, persunas parentadas e quinadas en lingia directa, spusas e spus,
+fragliuns e lur consortas e consorts u lur partenarias e partenaris da vita,
+fragliuns da las consortas e dals consorts u da las partenarias e dals partenaris
+da vita, geniturs adoptivs, fragliuns adoptivs, uffants adoptivs, geniturs da
+tgira ed uffants confidads sco er persunas che vivan en la medema chasada.
 
+2. Cumpetenzas
+Art. 5
+Chantun
+1
+Il chantun è cumpetent per:
+a)
+promover la sanadad e la prevenziun, uschenavant ch'el vegn designà sco
+cumpetent per quai en questa lescha;
+b)
+cussegliar mammas e babs;
+2
+
+500.000
+c)
+
+survegliar ils manaschis che dovran ina permissiun e las persunas
+spezialisadas dal sectur da sanadad;
+d)
+conceder e retrair permissiuns da la polizia da sanadad;
+e)
+exequir proceduras disciplinaras e penalas;
+f)
+ordinar mesiras da la polizia da sanadad;
+g)
+communitgar las datas ch'èn necessarias per la protecziun da la sanadad
+publica a posts ch'èn incumbensads da manar ils registers naziunals davart
+persunas che pratitgeschan in'activitad che dovra ina permissiun u davart
+manaschis;
+h)
+exequir la lescha federala davart il cumbat cunter malsognas transmissiblas da
+l'uman (lescha d'epidemias).
+2
+Per ademplir sias incumbensas ha il chantun il dretg da prender invista dal register
+central da persunas.
+Art. 6
+Vischnancas
+1
+Las vischnancas èn cumpetentas per proteger la sanadad da la populaziun, nun che
+questa incumbensa saja vegnida transferida al chantun.
+2
+En spezial èn ellas cumpetentas per:
+a)
+la promoziun da la sanadad e la prevenziun;
+b)
+la polizia locala da sanadad;
+c)
+realisar proceduras penalas;
+d)
+ordinar mesiras cunter facturs che pericliteschan e donnegeschan la sanadad
+da lur populaziun;
+e)
+survegliar l'igiena da l'ambient e l'igiena d'abitar;
+f)
+il servetsch medical e dentistic da scola;
+g)
+prevegnir e cumbatter cunter malsognas transmissiblas da l'uman;
+h)
+ils fatgs da sepultura.
+3
+Tar occurrenzas cun ina ristga pli gronda per il corp e la vita da las participantas e
+dals participants u da las aspectaturas e dals aspectaturs ston las vischnancas
+procurar ch'i vegnia preparà e realisà in concept respectiv per il servetsch da sanitad.
+
+3. Promoziun da la sanadad e prevenziun
+Art. 7
+Cumpetenza
+1
+Il chantun è cumpetent per:
+a)
+programs e campagnas en tut il chantun;
+b)
+incumbensas intercommunalas;
+c)
+il sustegn professiunal da las vischnancas;
+d)
+cussegliar gratuitamain las mammas ed ils babs respectivamain las persunas
+cun la pussanza dals geniturs en dumondas da la tgira da poppins e d'uffants
+pitschens;
+e)
+coordinar las activitads da las vischnancas.
 3
 
 500.000
-3
+2
 
-Il chantun po conceder contribuziuns: *
+El po conceder contribuziuns:
 a)
 a projects per la promoziun da la sanadad e per la prevenziun;
 b)
-per la retschertga da la basa concernent il stadi da sanadad da la populaziun;
+per la retschertga da datas da basa concernent il stadi da sanadad da la
+populaziun;
 c)
-ad instituziuns che prestan ina contribuziun impurtanta a la promoziun da la
-sanadad ed a la prevenziun da la populaziun.
-Art. 14 *
-2. vischnancas
+ad organisaziuns che prestan ina contribuziun impurtanta a favur da la
+promoziun da la sanadad ed a favur da la prevenziun da la populaziun.
+Art. 8
+Tubac
 1
-Las vischnancas èn spezialmain cumpetentas per:
-a)
-la promoziun da la sanadad e la prevenziun da lur populaziun;
-b)
-l'infurmaziun da la populaziun davart modas da viver e davart cundiziuns da
-viver che promovan lur sanadad.
-Art. 15
-Alcohol e tubac
-1
-Igl è scumandà da far reclama per products d'alcohol cun in volumen d'alcohol da
-passa 20 pertschient sco er per tubac e per products da tubac: *
+Igl è scumandà da far reclama per tubac e per products da tubac:
 a)
 sin, sur u per lung da vias e da plazzas publicas;
 b)
-sin fund privat, dal qual ins ha invista da vias e da plazzas publicas;
+sin fund privat, al qual ins ha invista da vias e da plazzas publicas;
 c)
-tar u en edifizis publics ch'èn en possess da corporaziuns da dretg public u
+davant u en edifizis publics ch'èn en possess da corporaziuns da dretg public u
 d'instituts autonoms.
 2
-Tubac e products da tubac na dastgan betg: *
+Tubac e products da tubac na dastgan betg:
 a)
 vegnir vendids a persunas sut 16 onns;
 b)
 vegnir dads a persunas sut 16 onns per intents da reclama;
 c)
-vegnir vendids tras automats ch'èn accessibels a mintgin.
+vegnir vendids en automats ch'èn accessibels publicamain.
 3
-Las vischnancas procuran che las restricziuns da far reclama per alcohol e per
-products da tubac sco er las restricziuns da dar e da vender tubac e products da tubac
-vegnian observadas. *
-Art. 15a *
-Protecziun da nunfimaders
+Las vischnancas procuran che las restricziuns da far reclama per products da tubac
+sco er che las restricziuns da dar e da vender tubac e products da tubac vegnian
+observadas.
+Art. 9
+Protecziun da las nunfimadras e dals nunfimaders
 1
-Igl è scumandà da fimar:
-a)
-en localitads serradas ch'èn accessiblas al public, sche quai na vegn betg fatg
-en localitads accessoricas separadas ch'èn marcadas correspundentamain per
-fimaders;
-b)
-a l'intern ed a l'extern d'areals da scola e d'implants da sport da scola sco er da
-lieus da scuntrada e da tgira per uffants e per giuvenils.
+A l'intern ed a l'extern d'areals da scola e d'implants da sport da scola sco er da
+lieus da scuntrada e da tgira per uffants e per giuvenils èsi scumandà da fimar.
 2
-Las vischnancas pon abolir il scumond da fimar tenor l'alinea 1 litera b per
-arranschaments e per occurrenzas che sa drizzan per gronda part a persunas
-creschidas ed – en cas da stabiliments da scola che han sulettamain ina purschida da
-furmaziun postobligatorica – en lieus definids a l'extern dal stabiliment da scola. *
+Las vischnancas pon abolir il scumond da fimar tenor l'alinea 1 per arranschaments
+e per occurrenzas che sa drizzan per gronda part a persunas creschidas ed – en cas da
+stabiliments da scola che han sulettamain ina purschida da furmaziun
+postobligatorica – en lieus definids a l'extern dal stabiliment da scola.
+3
+Manaschis per fimadras e fimaders tenor l'artitgel 3 da la lescha federala davart la
+protecziun cunter il fimar passiv1) n'èn betg admess.
+
+4. Permissiuns da la polizia da sanadad
+4.1. DISPOSIZIUNS GENERALAS
+Art. 10
+Concessiun da la permissiun
+1
+Las permissiuns vegnan concedidas da l'uffizi cumpetent (uffizi).
+
+1)
 
 4
+
+CS 818.31
 
 500.000
-Art. 15b *
-Cultivaziun da chonv
-1
-La cultivaziun da spezias da chonv ch'èn destinadas al consum sco narcotics è
-scumandada.
 2
-Per cas motivads po la regenza prevair excepziuns.
 
-4. Indrizs per la tgira da la sanadad
-Art. 16
-Ospitals, chasas da parturir e bogns da cura *
+Ellas pon vegnir suttamessas a restricziuns concernent la professiun, la durada u il
+lieu ubain a cundiziuns, uschenavant che quai è necessari per garantir per il chantun
+in provediment medicinal d'ina auta qualitad che tegna quint dal basegn regiunal en
+moda equilibrada.
+Art. 11
+Surveglianza
 1
-Sco ospitals, chasas da parturir e bogns da cura valan tut las instituziuns che stattan
-sut la direcziun d'in medi e che servan a recepir, a visitar, a tractar ed a tgirar
-persunas malsaunas u blessadas u a gidar tar pagliolancas. *
+L'uffizi surveglia che las premissas per la permissiun sco er che las obligaziuns da
+las persunas spezialisadas e dals manaschis dal sectur da sanadad vegnian
+observadas. El fa controllas e prenda las mesiras necessarias.
 2
-…*
-Art. 17 *
-
-…
-
-Art. 18 *
-
-…
-
-Art. 19 *
-Pazients en cas urgents
-1
-Ils ospitals èn obligads d'acceptar di e notg persunas malsaunas u blessadas er
-senza enviament tras il medi.
-Art. 19bis *
-
-…
-
-Art. 20
-Dretgs dals pazients
-1
-Ils pazients han il dretg da tractament medicinal e da tgira. Il dretg da protecziun da
-lur persunalitad è garantì.
-2
-Els han il dretg da vegnir infurmads en moda adattada ed adequata dal medi che als
-tracta davart il stadi da lur malsogna, davart l'impurtanza terapeutica da las mesiras
-previsas e davart las perspectivas da guariziun.
+Per las controllas ordinarias vegn fatg giu in termin. Per la controlla sto vegnir
+concedì l'access a las localitads, a las installaziuns ed a las registraziuns ed i ston er
+vegnir dadas las infurmaziuns necessarias a l'uffizi u a terzas persunas ch'èn
+incumbensadas dad el.
 3
-Els han il dretg d'ina pastoraziun commensurada en l'ospital. *
-4
-Umans malsauns che na po betg pli vegnir guarids ed umans muribunds han il
-dretg d'ina tgira e d'ina assistenza commensurada. *
-Art. 21
-Obducziun
+En cas d'in suspect che las premissas per la permissiun na sajan posteriuramain
+betg vegnidas ademplidas sco er en cas che las obligaziuns da la professiun u dal
+manaschi u las prescripziuns da la legislaziun respectiva da la confederaziun u dal
+chantun sajan vegnidas violadas, sto la persuna che vegn suspectada ubain il
+manaschi che vegn suspectà conceder l'access a las localitads, a las installaziuns ed a
+las registraziuns da tut temp e senza annunzia a l'uffizi u a terzas persunas ch'èn
+incumbensadas dad el. L'uffizi po sequestrar actas u objects.
+Art. 12
+Privaziun da la permissiun
 1
-Vi da pazients ch'èn morts en in ospital u en ina clinica po vegnir fatga
-in'obducziun. L'obducziun na vegn betg fatga, sch'il pazient u a sia plazza ils
-confamigliars ils pli stretgs han protestà encunter quai.
+La permissiun vegn retratga, sche:
+a)
+las premissas per la permissiun n'èn betg pli ademplidas;
+b)
+i vegnan constatads posteriuramain fatgs, tenor ils quals ina permissiun avess
+stuì vegnir refusada.
 
+4.2. PROFESSIUNS DA SANADAD
+Art. 13
+Activitads che dovran ina permissiun
+1
+Activitads che vegnan exequidas en l'atgna responsabladad professiunala e che
+signifitgan ina ristga uschè gronda per la sanadad publica, ch'ellas ston vegnir
+controlladas dal stadi, dovran ina permissiun.
+2
+Ina permissiun dovri particularmain per activitads da las suandantas professiuns:
+a)
+media / medi;
+b)
+apotecra / apotecher;
+c)
+dentista / dentist;
+d)
+chiropraticra / chiropraticher;
+e)
+igienicra da dents / igienicher da dents;
+f)
+droghista / droghist;
+g)
+spendrera / spendrer;
 5
 
 500.000
-2
-
-Resalvadas restan las ordinaziuns spezialas dal departament e dal medi chantunal
-en cas da suspect d'ina malsogna transmissibla sco er l'obducziun tenor las
-prescripziuns da la procedura penala1) e da sias disposiziuns accessoricas.
-Art. 22 *
-
-…
-
-Art. 22a *
-Instanza independenta per transplantaziuns
-1
-Il derschader singul da la dretgira regiunala giuditgescha, sch'igl è admissibel da
-prelevar tessids regenerabels e cellas regenerablas da persunas che n'èn betg ablas da
-giuditgar u ch'èn minorennas. *
-2
-Per la procedura valan las disposiziuns dal cudesch da procedura civila davart la
-procedura summarica2). *
-Art. 23 *
-
-Ospitalisaziun da persunas cun ina malsogna psichica
-1. entrada facultativa
-1
-L'entrada facultativa en in ospital psichiatric basegna in attestat dal medi ed il
-consentiment en scrit dal pazient.
-Art. 24
-2. enviament u retenziun cunter la veglia da la persuna pertutgada
-1
-Encunter lur veglia dastgan vegnir enviadas e retegnidas persunas cun ina
-malsogna psichica mo tenor las disposiziuns davart la collocaziun per motivs
-d'assistenza. *
-2
-Resalvadas restan las prescripziuns dal cudesch penal 3) e la procedura penala sco er
-lur disposiziuns accessoricas.
-Art. 25
-Obligaziun da dumandar ina permissiun *
-1
-Il manaschi d'ospitals, da chasas da parturir e da bogns da cura basegna ina
-permissiun. *
-2
-La permissiun vegn concedida, sche la direcziun ed ils collavuraturs pon prestar ils
-mussaments necessaris da lur qualificaziun, sch'ils indrizs necessaris èn avant maun
-e sch'i vegn garantì in manaschi irreproschabel durant il temp d'avertura.
+h)
+ergoterapeuta / ergoterapeut;
+i)
+cussegliadra da nutriment / cussegliader da nutriment;
+j)
+logopeda / logoped;
+k)
+massadra medicinala / massader medicinal;
+l)
+tgirunza / tgirunz;
+m) fisioterapeuta / fisioterapeut;
+n)
+podologa / podolog;
+o)
+psicoterapeuta / psicoterapeut;
+p)
+osteopata / osteopat;
+q)
+optometrista / optometrist;
+r)
+naturopata / naturopat.
 3
-Sche questas premissas n'èn betg pli ademplidas, vegn la permissiun retratga
-suenter ch'in avertiment è vegnì fatg.
-Art. 26 *
+Logopedas e logopeds dovran ina permissiun, uschenavant ch'ellas ed els
+furneschan prestaziuns sin donn e cust da l'assicuranza obligatorica da malsauns.
+4
+Per proteger la sanadad publica po la regenza suttametter a l'obligaziun da
+dumandar ina permissiun ulteriuras professiuns dal sectur da sanadad cun activitads
+circumscrittas cleramain e cun in agen profil professiunal.
+Art. 14
+Activitads betg admissiblas senza permissiun
+1
+A persunas che pratitgeschan en il sectur da sanadad activitads che na dovran betg
+ina permissiun èsi scumandà particularmain:
+a)
+da diagnostitgar u da tractar malsognas, blessuras u auters disturbis da la
+sanadad;
+b)
+da tgirar persunas malsaunas u blessadas u persunas che pateschan d'in auter
+disturbi da la sanadad. Exceptà da quai è la tgira da confamigliaras e
+confamigliars sco er da proximas e da proxims;
+c)
+da far assistenzas al part;
+d)
+da prelevar sang e da far injecziuns u d'applitgar autras praticas che pon avair
+per consequenza blessuras corporalas u perditas da sang;
+e)
+d'applitgar, da dar, da recumandar u da scriver in recept per medicaments che
+basegnan in recept e per medicaments che basegnan ina cussegliaziun
+spezialisada en cas da persunas ch'èn en tractament tar ellas;
+f)
+d'emetter expertisas uffizialas, attestats uffizials ed attestaziuns uffizialas;
+g)
+da far manipulaziuns vi da la spina dorsala;
+h)
+da far manipulaziuns vi dals dents u en la bucca;
+i)
+da far psicoterapias cun discurs.
+2
+Persunas spezialisadas dal sectur da sanadad èn obligadas da trametter persunas
+cun in stadi, che pretenda in scleriment u in tractament medical, tar ina media u in
+medi che la persuna en tractament tscherna sezza.
+3
+La regenza po excluder singulas activitads dal scumond tenor l'alinea 1, sche quai è
+cumpatibel cun la protecziun da la sanadad.
+
+6
+
+500.000
+Art. 15
+Premissas per la permissiun
+1
+La permissiun per pratitgar la professiun en l'atgna responsabladad professiunala
+vegn concedida a la persuna petenta, sch'ella:
+a)
+posseda in diplom federal u in diplom renconuschì en tut la Svizra, in diplom
+ester renconuschì da la confederaziun, in attestat federal da qualificaziun, in
+certificat da qualificaziun renconuschì en tut la Svizra u in certificat
+professiunal federal;
+b)
+è fidada e porscha – tant dal puntg da vista fisic sco er psichic – la garanzia da
+pratitgar la professiun en moda irreproschabla;
+c)
+ha las enconuschientschas necessarias d'ina lingua uffiziala dal chantun.
+2
+Per conceder permissiuns per las professiuns ch'èn regladas en la legislaziun
+federala davart las professiuns medicalas universitaras, davart las professiuns
+psicologicas e davart las professiuns da sanadad èn decisivas las premissas da
+permissiun ch'èn cuntegnidas en quests relaschs.
+Art. 16
+Scadenza da la permissiun
+1
+La permissiun scada, sche la titulara u il titular:
+a)
+na cumenza betg a pratitgar la professiun en il chantun Grischun entaifer 6
+mais dapi che la permissiun è vegnida concedida;
+b)
+renunzia en scrit da pratitgar la professiun;
+c)
+smetta da pratitgar la professiun en il chantun Grischun;
+d)
+cumplenescha il 70. onn da vegliadetgna, nun che la media uffiziala u il medi
+uffizial cumprovia ch'i na dettia nagins motivs fisics u psichics cunter il
+pratitgar la professiun. La cumprova sto vegnir furnida mintga 2 onns.
+
+4.3. MANASCHIS DAL SECTUR DA SANADAD
+Art. 17
+Obligaziun da dumandar ina permissiun
+1
+Ina permissiun da manaschi è necessaria per las suandantas furmas da manaschi:
+a)
+ospitals e clinicas cun ina purschida staziunara;
+b)
+chasas da parturir cun ina purschida staziunara;
+c)
+chasas da tgira, gruppas da tgira, abitaziuns da tgira, ospizis per persunas
+muribundas ed ulteriuras purschidas da tgira staziunaras;
+d)
+structuras da di e da notg per persunas che basegnan tgira ed assistenza;
+e)
+servetschs da la tgira ed assistenza a chasa;
+f)
+transport commerzial da persunas malsaunas e disgraziadas.
+2
+La regenza po suttametter ulteriuras furmas da manaschi a l'obligaziun da
+dumandar ina permissiun.
+Art. 18
+Durada da la permissiun
+1
+La permissiun vegn concedida da l'uffizi per maximalmain 10 onns.
+7
+
+500.000
+Art. 19
+
+Premissas per la permissiun
+1. premissas generalas
+1
+La permissiun da manaschi vegn concedida a la proprietaria u al proprietari ubain a
+l'instituziun responsabla, sche:
+a)
+la designaziun d'ina persuna che maina il manaschi è avant maun;
+b)
+il manaschi ha ina infrastructura che correspunda a las prestaziuns purschidas
+ed a las directivas da la regenza e vegn manà correspundentamain;
+c)
+il manaschi ademplescha en moda qualitativa e quantitativa las prescripziuns
+da la regenza areguard il persunal (qualitad da la structura);
+d)
+i vegn cumprovà ch'i saja avant maun in sistem per garantir la qualitad ch'è
+renconuschì da l'uffizi;
+e)
+i vegn cumprovà ch'ina assicuranza da responsabladad saja vegnida fatga a
+norma dal gener e da la dimensiun da las ristgas u che autras segirezzas
+equivalentas sajan avant maun.
+2
+Il num da la persuna che maina il manaschi sto vegnir inditgà en la permissiun.
+Sche la persuna che maina il manaschi mida, sto vegnir adattada la permissiun da
+manaschi.
+3
+La regenza po excluder singulas furmas da manaschi d'ademplir las premissas da
+l'alinea 1 litera d.
+Art. 20
+2. premissas supplementaras per ospitals e per clinicas
+1
+La permissiun da manaschi vegn concedida a la proprietaria u al proprietari ubain a
+l'instituziun ch'è responsabla per in ospital u per ina clinica, sche – ultra da quai:
+a)
+la designaziun da las persunas ch'èn responsablas per ils secturs medicinals
+respectivs e da la persuna ch'è responsabla per il sectur da la tgira è avant
+maun. Questas persunas ston avair la permissiun correspundenta per pratitgar
+la professiun. Sche la persuna responsabla mida, sto quai vegnir communitgà
+a l'uffizi;
+b)
+il manaschi fa part d'in sistem che vegn designà da la regenza per annunziar
+sbagls en moda anonima.
+Art. 21
+3. premissa supplementara per chasas da parturir
+1
+La permissiun da manaschi vegn concedida a la proprietaria u al proprietari ubain a
+l'instituziun ch'è responsabla per ina chasa da parturir, sche la designaziun da la
+persuna ch'è responsabla per las activitads da l'assistenza al part è avant maun.
+Questa persuna sto avair la permissiun correspundenta per pratitgar la professiun.
+Sche la persuna responsabla mida, sto quai vegnir communitgà a l'uffizi.
+
+8
+
+500.000
+Art. 22
+4. premissas supplementaras per chasas da tgira
+1
+La permissiun da manaschi vegn concedida a la proprietaria u al proprietari ubain a
+l'instituziun ch'è responsabla per ina chasa da tgira, sche:
+a)
+la designaziun da la persuna ch'è responsabla per il sectur da la tgira è avant
+maun. Questa persuna sto avair la permissiun correspundenta per pratitgar la
+professiun. Sche la persuna responsabla mida, sto quai vegnir communitgà a
+l'uffizi;
+b)
+la tgira e l'assistenza da las abitantas e dals abitants èn garantidas er, sche la
+dependenza da la tgira crescha;
+Art. 23
+
+5. premissa supplementara per servetschs da la tgira ed assistenza a
+chasa
+1
+La permissiun da manaschi vegn concedida a la proprietaria u al proprietari ubain a
+l'instituziun ch'è responsabla per in servetsch da la tgira ed assistenza a chasa, sche
+la designaziun da la persuna ch'è responsabla per il sectur da la tgira è avant maun.
+Questa persuna sto avair la permissiun correspundenta per pratitgar la professiun.
+Sche la persuna responsabla mida, sto quai vegnir communitgà a l'uffizi.
+Art. 24
+
+6. premissas supplementaras per il transport commerzial da persunas
+malsaunas e disgraziadas
+1
+La permissiun da manaschi per il transport commerzial da persunas malsaunas e
+disgraziadas vegn concedida a la proprietaria u al proprietari ubain a l'instituziun
+ch'è responsabla per l'interpresa da transport, sche – ultra da quai:
+a)
+la designaziun d'ina persuna ch'è responsabla per ils fatgs medicinals e che ha
+la permissiun per pratitgar sco media u sco medi è avant maun. Sche la
+persuna responsabla mida, sto quai vegnir communitgà a l'uffizi;
+b)
+la libra tscherna da la media u dal medi e da l'ospital è garantida.
+2
+Manaschis che transportan commerzialmain persunas malsaunas u disgraziadas, da
+las qualas las funcziuns vitalas n'èn betg periclitadas, na ston betg ademplir la
+premissa da l'alinea 1 litera a.
+Art. 25
+Scadenza da la permissiun
+1
+La permissiun scada:
+a)
+sch'il manaschi na cumenza betg cun sia activitad operativa entaifer 6 mais
+dapi che la permissiun è vegnida concedida;
+b)
+sch'il manaschi vegn serrà.
+Art. 26
+Stop da recepziun
+1
+En cas che las prescripziuns da la regenza areguard las localitads, la gestiun u il
+persunal na vegnan betg ademplidas po l'uffizi decretar envers purschidas
+staziunaras in stop da recepziun empè da la privaziun da la permissiun.
+9
+
+500.000
+5. Obligaziuns da las persunas spezialisadas e dals manaschis dal
+sectur da sanadad
+5.1. OBLIGAZIUNS GENERALAS
+Art. 27
+
+Observaziun dals dretgs e dals interess da las pazientas e dals
+pazients
+1
+Las persunas spezialisadas ed ils manaschis dal sectur da sanadad èn obligads
+d'observar ils dretgs ed ils interess da las pazientas e dals pazients.
+2
+Las titularas ed ils titulars d'ina permissiun ston exequir ils tractaments
+independentamain d'avantatgs finanzials.
+Art. 28
+Scleriment da las pazientas e dals pazients
+1
+Las pazientas ed ils pazients ed – uschenavant che quai è necessari – er las
+persunas che han tenor las disposiziuns dal cudesch civil svizzer davart la protecziun
+da creschids il dretg da represchentanza ston vegnir sclerids da las persunas ch'èn
+responsablas per il tractament u da las persunas spezialisadas dal sectur da sanadad,
+ch'èn incumbensadas da talas cun quest tractament, ad ura, en moda adequata e
+chapaivla.
+2
+Il scleriment cumpiglia particularmain:
+a)
+ils dretgs e las obligaziuns da las pazientas e dals pazients;
+b)
+il stadi da sanadad e la diagnosa da la malsogna;
+c)
+las mesiras preventivas, diagnosticas e terapeuticas intenziunadas sco er lur
+ristgas, lur avantatgs, lur dischavantatgs e lur custs;
+d)
+eventualas alternativas tar las mesiras intenziunadas;
+e)
+l'andament ed il resultat dal tractament.
+3
+Il scleriment sto vegnir fatg cun il resguard duì, sch'i sto vegnir temì ch'el
+engrevgeschia sproporziunadamain las pazientas ed ils pazients u influenzeschia en
+moda disfavuraivla l'andament da la malsogna.
+4
+Sch'in scleriment na po betg vegnir fatg avant il tractament pervia d'ina urgenza
+temporara, sto el vegnir prendì suenter uschè spert sco pussaivel.
+Art. 29
+Documentaziun da la pazienta u dal pazient
+1
+Da mintga pazienta u pazient sto vegnir fatga ina documentaziun che vegn
+actualisada permanentamain. Las persunas che han procurà u che han fatg las
+notizias ston esser identifitgablas directamain.
+2
+La documentaziun da la pazienta u dal pazient po vegnir manada en scrit sin palpiri
+u en furma electronica.
+3
+La documentaziun sto vegnir tegnida en salv durant almain 10 onns suenter che
+l'ultim tractament è vegnì terminà, nun ch'ella vegnia surdada anticipadamain a la
+pazienta u al pazient.
+10
+
+500.000
+4
+
+La titulara u il titular da la permissiun procura che la documentaziun restia
+accessibla per las pazientas ed ils pazients cun observar il secret professiunal, e quai
+er suenter la mort da la titulara u dal titular respectivamain suenter ch'ella u el ha
+smess la professiun ubain suenter ch'il manaschi è vegnì serrà.
+5
+Sch'ina titulara u in titular da la permissiun mora u sch'il manaschi vegn serrà, po la
+documentaziun vegnir surdada cunter ina taxa a l'uffizi per la tegnair en salv. La taxa
+sto vegnir pajada tras l'ierta da la persuna defuncta u tras il manaschi.
+6
+La taxa per tegnair en salv ina documentaziun importa en cas da:
+a)
+persunas spezialisadas dal sectur da sanadad:
+maximalmain 5000 francs;
+b)
+manaschis:
+maximalmain 50 000 francs.
+Art. 30
+Infurmaziuns a terzas persunas
+1
+Las datas persunalas dastgan vegnir dadas vinavant a terzas persunas mo cun il
+consentiment da las pazientas e dals pazients.
+Art. 31
+Tractament da persunas che n'èn betg ablas da giuditgar
+1
+Las relaziuns cun pazientas e pazients che n'èn betg abels da giuditgar sa drizza
+tenor las disposiziuns respectivas dal cudesch civil svizzer 1).
+Art. 32
+Obducziun
+1
+In'obducziun dastga vegnir fatga, sch'il consentiment da la persuna defuncta è
+avant maun u sche las persunas che han il dretg da represchentanza tenor il cudesch
+civil svizzer2) approveschan in'obducziun en num da la persuna defuncta.
+2
+Resalvada resta l'ordinaziun d'ina autoritad en cas d'in suspect ch'i sa tractia d'ina
+malsogna transmissibla da l'uman sco er l'obducziun tenor las prescripziuns dal
+cudesch da procedura penala3) e da ses relaschs accessorics.
+Art. 33
+Annunzia e reclama
+1
+L'annunzia da furnir prestaziuns tras persunas spezialisadas dal sectur da sanadad e
+tras manaschis e la reclama per quai ston esser objectivas e na dastgan ni manar en
+errur ni esser mulestusas. I na dastgan vegnir fatgas naginas empermischuns da
+guariziun.
+2
+I dastgan vegnir duvrads mo las designaziuns professiunalas ed ils titels ch'èn
+renconuschids dal dretg federal.
 
 1)
 2)
 3)
 
-6
-
+CS 210
+CS 210
 CS 312.0
-CS 272
-CS 311.0
-
-…
-
-500.000
-Art. 27
-Laboratoris publics
-1
-En cas da basegn po il chantun installar e manar laboratoris. *
-2
-El po sa participar a tals instituts u sustegnair l'institut e la gestiun cun
-contribuziuns.
-Art. 28
-Instituts privats
-1
-L'indriz e la gestiun da laboratoris privats sco er d'instituts medicinals basegnan ina
-permissiun. *
-2
-La permissiun vegn concedida, sche la direcziun ed ils collavuraturs pon prestar ils
-mussaments necessaris da lur qualificaziun, sch'ils indrizs necessaris èn avant maun
-e sch'ina gestiun irreproschabla vegn garantida.
-3
-Sche questas premissas n'èn betg pli ademplidas, vegn la permissiun retratga
-suenter ch'in avertiment è vegnì fatg.
-
-5. Purschidas per la tgira staziunara e l'assistenza da pazients
-stabels e da persunas attempadas sco er per la tgira e l'assistenza
-a chasa *
-Art. 28a *
-Obligaziun da dumandar ina permissiun
-1
-Purschidas per la tgira ed assistenza da persunas attempadas e da persunas che
-basegnan tgira basegnan ina permissiun. La regenza po fixar excepziuns.
-Art. 28b *
-Premissas per conceder permissiuns, retratga da la permissiun
-1
-La permissiun vegn concedida, sche
-a)
-las pretensiuns ad ina tgira ed assistenza suffizienta e professiunalmain
-qualifitgada èn ademplidas en reguard al spazi, al manaschi ed al persunal;
-b)
-la tgira ed assistenza è garantida tar purschidas staziunaras er tar in basegn da
-tgira creschent;
-c)
-la purschida da prestaziuns correspunda a las directivas da qualitad dal
-chantun;
-d)
-chasas d'attempads e da tgira han ina persuna da mediaziun;
-e)
-las relaziuns finanzialas vegnan cumprovadas e controlladas d'in post da
-revisiun independent.
-2
-La permissiun sto vegnir limitada.
-3
-La permissiun vegn retratga, sche las premissas n'èn betg pli ademplidas u sche las
-tariffas maximalas fixadas dal chantun vegnan surpassadas tar purschidas
-staziunaras.
-4
-L'instanza da permissiun po controllar da tut temp che las premissas per la
-permissiun sajan ademplidas.
-
-7
-
-500.000
-Art. 28c *
-Renovar la permissiun
-1
-La renovaziun da la permissiun po vegnir fatga dependenta da cundiziuns.
-Art. 28d *
-Registraziuns
-1
-Las persunas ch'èn responsablas per la tgira ed assistenza ston far registraziuns che
-cuntegnan ils puncts essenzials davart la tgira ed assistenza, e quai da mintga
-persuna che dovra tgira. Las registraziuns ston vegnir conservadas durant almain
-10 onns.
-
-6. Professiuns dals fatgs da sanadad *
-6.1. EN GENERAL *
-Art. 29 *
-Obligaziun da dumandar ina permissiun
-1
-Il tractament da malsognas, da blessuras, d'impediments u d'ulteriurs disturbis da la
-sanadad tenor la medischina classica sin agen quint u – en l'atgna responsabladad da
-spezialist – sin quint d'ina autra persuna basegna ina permissiun per pratitgar la
-professiun.
-2
-A l'obligaziun da dumandar ina permissiun èn suttamessas activitads da las
-suandantas professiuns:
-a)
-media;
-b)
-apotecra;
-c)
-dentista;
-d)
-chiropraticanta;
-e)
-opticra;
-f)
-igienicra da dents;
-g)
-droghista;
-h)
-dunna da part;
-i)
-ergoterapeuta;
-k)
-cussegliadra da nutriment;
-l)
-logopeda;
-m) massadra medicinala;
-n)
-tgirunza;
-o)
-fisioterapeuta;
-p)
-podologa;
-q)
-psicoterapeuta.
-3
-Per proteger la sanadad publica po la regenza suttametter a l'obligaziun da
-dumandar ina permissiun ulteriuras activitads da la medischina classica u autras
-professiuns dals fatgs da sanadad cun activitads circumscrittas cleramain e cun in
-agen profil professiunal.
-
-8
-
-500.000
-Art. 29a *
-Activitads medicinalas alternativas
-1
-Per pratitgar l'omeopatia, la medischina chinaisa tradiziunala e la medischina
-europeica natirala basegni ina permissiun da naturopata.
-2
-La permissiun da pratitgar la professiun vegn concedida a persunas:
-a)
-che pon cumprovar ina registraziun tar in post designà da la regenza ed activ
-en l'entira Svizra che surdat in label da qualitad per la scolaziun;
-b)
-che han reussì l'examen chantunal premess tenor il dretg vertent per
-naturopats; u
-c)
-che han acquirì in diplom renconuschì da la confederaziun.
-Art. 29b *
-Substituziun
-1
-La substituziun cun responsabladad professiunala d'ina persuna che posseda ina
-permissiun per pratitgar la professiun basegna ina permissiun.
-2
-La permissiun vegn concedida, sche la substituziun ademplescha las premissas per
-la permissiun tenor l'artitgel 30 alinea 1. La permissiun po vegnir limitada.
-Art. 30 *
-Premissas per la permissiun
-1
-La permissiun per pratitgar la professiun vegn concedida, sche la persuna petenta:
-a)
-posseda in diplom federal correspundent, in diplom renconuschì da la
-confederaziun u en tut la Svizra ubain in attest da qualificaziun correspundent;
-b)
-è abla d'agir tenor il dretg civil;
-c)
-ha fatg in'assicuranza da responsabladad professiunala suffizienta,
-uschenavant che l'activitad pretenda quai;
-d)
-n'ha commess nagin act chastiabel che pertutga l'execuziun da la professiun; e
-e)
-na suffrescha betg d'ina menda fisica u psichica che disturba en moda gravanta
-da pratitgar la professiun.
-2
-Per garantir il provediment da la populaziun pon excepziunalmain er vegnir
-admessas persunas cun in auter diplom equivalent u cun in auter attest da
-qualificaziun equivalent per pratitgar la professiun. Ulteriuras admissiuns sa drizzan
-tenor la legislaziun federala. Las admissiuns pon vegnir limitadas sco er cumbinadas
-cun cundiziuns e cun pretensiuns.
-Art. 30a *
-Scadenza da la permissiun
-1
-La permissiun per pratitgar la professiun scada:
-a)
-cun la perdita da l'abilitad d'agir tenor il dretg civil;
-b)
-cun renunziar en scrit da pratitgar la professiun;
-c)
-cun cumplenir il 70avel onn da vegliadetgna.
-2
-La permissiun na scada betg cun la cumplenida dal 70avel onn da vegliadetgna,
-sche la persuna pertutgada cumprova sin basa d'in attestat dal medi uffizial d'esser
-abla – tant fisicamain sco er psichicamain – da pudair pratitgar vinavant la
-professiun. La cumprova sto mintgamai vegnir inoltrada mintga 2 onns. *
-
-9
-
-500.000
-Art. 31
-Refusa, retratga
-1
-La permissiun per pratitgar la professiun po vegnir refusada u retratga, sche:
-a) * ina violaziun d'in causal penal ch'è relevant per pratitgar la professiun è
-vegnida constatada giudizialmain;
-b)
-grevas cuntravenziuns cunter questa lescha e cunter ils decrets che sa basan
-sin ella èn avant maun;
-c)
-la permissiun da pratitgar è vegnida retratga en in auter chantun;
-d)
-mancanzas spiertalas ed impediments corporals èn avant maun che n'èn betg
-cumpatibels cun l'execuziun da la professiun.
-2
-La retratga po vegnir fatga per l'entira activitad professiunala u per ina part da tala
-e per in temp limità u illimità.
-3
-Sch'igl exista in suspect motivà ch'i saja avant maun in motiv per retrair la
-permissiun per pratitgar la professiun tenor l'alinea 1, po la permissiun vegnir
-retratga preventivamain per proteger il corp e la vita. *
-Art. 32 *
-Restricziuns da las activitads che na basegnan nagina permissiun
-1
-A persunas che pratitgeschan in'activitad che n'è betg suttamessa a l'obligaziun da
-dumandar ina permissiun èsi scumandà:
-a)
-da prelevar sang e da far injecziuns u d'applitgar autras praticas che pon avair
-per consequenza blessuras corporalas u perditas da sang;
-b)
-d'applitgar substanzas u meds fisicals che pericliteschan evidentamain la
-sanadad;
-c)
-da far tractaments tenor la medischina classica sco er intervenziuns
-chirurgicas e d'assistenza al part;
-d)
-da tractar malsognas transmissiblas, inclusiv las malsognas sexualas, u da
-favurisar la derasaziun da questas malsognas;
-e)
-da far manipulaziuns vi da la spina dorsala;
-f)
-d'applitgar medicaments da las categorias da consegna A fin C tar persunas
-che sa chattan en lur tractament;
-g)
-da consegnar medicaments da las categorias da consegna A fin D;
-h)
-da recumandar medicaments da las categorias da consegna A fin C;
-i)
-da dar recepts;
-k)
-d'emetter expertisas uffizialas, attestats uffizials ed attestaziuns uffizialas.
-2
-Ellas èn obligadas da consultar in medi, sch'il stadi da la persuna che sto vegnir
-tractada basegna in scleriment u in tractament medicinal.
-3
-Per proteger la sanadad publica en cas d'ina cuntravenziun cunter ils alineas 1 e 2 u
-en cas da sbagls professiunals gravants po l'uffizi pronunziar in scumond da pratitgar
-la professiun envers persunas che pratitgeschan ina professiun che na basegna
-nagina permissiun tenor questa lescha.
-
-10
-
-500.000
-6.2. CUMPETENZAS ED OBLIGAZIUNS *
-Art. 33 *
-Obligaziuns professiunalas
-1
-Ils titulars d'ina permissiun per pratitgar la professiun ston – pratitgond lur
-professiun:
-a)
-sa drizzar tenor las reglas renconuschidas da l'art sco er tenor ils princips da la
-scienza, da l'etica e da la rentabilitad;
-b)
-observar ils dretgs dals pazients;
-c)
-sa restrenscher al champ d'activitad ch'è circumscrit en las directivas da
-scolaziun ed en las directivas respectivas da perfecziunament;
-d)
-communitgar immediatamain al medi chantunal eveniments extraordinaris sin
-il champ dals fatgs da sanadad;
-e)
-communitgar immediatamain a la polizia tut ils mortoris betg natirals.
-2
-Els dastgan manar mo ina pratica u in manaschi il medem mument. Cun il
-consentiment da l'uffizi èsi admissibel da manar ina segunda pratica u in segund
-manaschi, sch'igl è garantì ch'igl è avert mo ina pratica respectivamain mo in
-manaschi il medem mument u sche las premissas persunalas e professiunalas en
-ademplidas per manar la segunda pratica.
-3
-Ils titulars d'ina permissiun per pratitgar la professiun che pratitgeschan lur
-professiun en ina relaziun economica dependenta, ston garantir ch'els na vegnian
-betg impedids en lur decisiun davart dumondas professiunalas.
-Art. 33a *
-
-Delegar activitads a persunas ch'èn suttamessas en quai che reguarda
-la professiun
-1
-Persunas che han ina permissiun per pratitgar la professiun dastgan delegar a
-persunas ch'èn suttamessas ad ellas en quai che reguarda la professiun mo quellas
-activitads, per las qualas ellas sezzas èn autorisadas da las pratitgar e las qualas ellas
-na ston betg pratitgar persunalmain.
-2
-Ellas èn responsablas che las persunas ch'èn suttamessas ad ellas en quai che
-reguarda la professiun sajan ablas da pratitgar quellas activitads delegadas.
-Art. 34 *
-Agid professiunal, servetsch d'urgenza
-1
-Tut ils medis, apotechers e dentists che lavuran en il chantun èn obligads da prestar
-agid professiunal en cas urgents.
-2
-Els èn obligads da sa participar ad in servetsch d'urgenza regiunal e da procurar per
-ina substituziun correspundenta en cas d'ina absenza pli lunga.
-3
-Ils ospitals publics pon vegnir integrads en il servetsch d'urgenza medicinal
-regiunal. *
 
 11
 
 500.000
-Art. 35 *
-Secret professiunal
+Art. 34
+Obligaziuns envers l'autoritad da surveglianza
 1
-Las persunas ch'èn admessas per pratitgar lur professiun e lur persunas auxiliaras
-èn suttamessas al secret professiunal. Ellas na dastgan revelar nagin secret ch'è vegnì
-confidà ad ellas en consequenza da lur professiun u ch'ellas han observà cun
-pratitgar tala.
+Las titularas ed ils titulars d'ina permissiun sco er las persunas spezialisadas dal
+sectur da sanadad ston conceder a l'uffizi u a terzas persunas incumbensadas dad el
+l'access a las localitads, a las installaziuns ed a las registraziuns sco er dar las
+infurmaziuns necessarias, sch'i vegn fatga ina controlla ordinaria.
 2
-Ellas èn liberadas tras lescha dal secret professiunal: *
-a)
-uschenavant ch'i sa tracta da far valair pretensiuns da la relaziun da
-tractament; u
-b) * sch'ellas communitgeschan a las autoritads cumpetentas observaziuns che
-permettan da concluder ch'i sa tractia d'in crim u d'in delict cunter il corp e la
-vita, cunter la sanadad publica u cunter l'integritad sexuala u che laschan
-parair ch'ina mesira da protecziun da l'uffant u da creschids saja inditgada.
-3
-Medias e medis èn ultra da quai liberads tras lescha dal secret professiunal,
-sch'ellas e sch'els surdattan a las autoritads penalas in attestat u in rapport per sclerir
-la dumonda, sch'in causal penal è avant maun. *
-4
-L'uffizi è cumpetent per la liberaziun dal secret professiunal, uschenavant ch'il
-pazient n'ha betg dà sez la liberaziun dal secret professiunal. *
-Art. 36 *
-Apotecas privatas
+En cas d'in suspect che las premissas per la permissiun na sajan posteriuramain
+betg vegnidas ademplidas sco er en cas che las obligaziuns da la professiun e dal
+manaschi u las prescripziuns da la legislaziun respectiva da la confederaziun u dal
+chantun sajan vegnidas violadas, ston ellas ed els conceder l'access a las localitads, a
+las installaziuns ed a las registraziuns da tut temp e senza annunzia a l'uffizi u a
+terzas persunas ch'èn incumbensadas dad el sco er dar las infurmaziuns necessarias.
+Art. 35
+Engaschament da collavuraturas e collavuraturs
 1
-Cun la permissiun da l'uffizi pon medis manar in'apoteca privata. *
-2
-La permissiun vegn concedida a medis, sche la pratica vegn exequida en ina
-vischnanca senza apoteca publica che garantescha in provediment permanent da la
-populaziun e sch'igl exista la garanzia ch'ils medicaments vegnian depositads e
-consegnads en moda e maniera cumpetenta. La vendita libra u la furniziun da
-revendiders n'è betg permessa.
-3
-Ils medis che n'han nagina permissiun per manar in'apoteca privata èn autorisads:
+Las titularas ed ils titulars d'ina permissiun na dastgan betg engaschar persunas
+spezialisadas dal sectur da sanadad che pratitgeschan in'activitad che dovra ina
+permissiun, sche:
 a)
-d'applitgar medicaments durant la consultaziun;
+ellas n'adempleschan betg las premissas per la permissiun tenor l'artitgel 15;
 b)
-da consegnar per mintga diagnosa suenter la consultaziun l'unitad originala la
-pli pitschna d'in medicament.
-Art. 37 *
-Reclama
-1
-Persunas che pratitgeschan ina professiun che basegna ina permissiun dastgan far
-reclama, uschenavant ch'ellas possedan las permissiuns ch'èn necessarias per
-pratitgar la professiun. La reclama sto sa clamar sin il num dal titular da la
-permissiun.
+ellas èn vegnidas privadas da la permissiun per pratitgar la professiun en in
+chantun u en in auter pajais;
+c)
+igl è vegnì pronunzià envers ellas in scumond da pratitgar la professiun.
 2
-La reclama sto sa restrenscher al champ d'activitad specific da la professiun, sto
-esser objectiva e na dastga betg esser importuna. Latiers dastgan vegnir duvrads mo
-las designaziuns da las professiuns ed ils titels ch'èn cuntegnids en las leschas
-respectivas.
+Exceptads èn engaschaments che duran fin ch'in diplom federal renconuschì, in
+diplom renconuschì en tut la Svizra ubain in titel federal da furmaziun
+supplementara è cuntanschì u fin ch'in diplom ester u in titel ester da furmaziun
+supplementara ha survegnì la renconuschientscha federala.
+Art. 36
+Obligaziuns d'annunzia
+1
+Independentamain dal secret professiunal èn las persunas spezialisadas ed ils
+manaschis dal sectur da sanadad obligads:
+a)
+d'annunziar immediatamain a la media chantunala u al medi chantunal
+percepziuns che laschan supponer ina derasaziun da malsognas privlusas
+transmissiblas da l'uman;
+b)
+d'annunziar a la polizia immediatamain tut ils mortoris betg natirals e
+nunclers.
+2
+Persunas spezialisadas dal sectur da sanadad engaschadas pon far l'annunzia tenor
+l'alinea 1 er al manaschi.
 
 12
 
 500.000
-Art. 38 *
-Registraziuns
+5.2. PERSUNAS SPEZIALISADAS DAL SECTUR DA
+SANADAD
+Art. 37
+Obligaziuns professiunalas
 1
-Il titular da la permissiun sco er las persunas ch'èn suttamessas ad el en quai che
-reguarda la professiun ston far annotaziuns davart lur activitad professiunala.
-Quellas cuntegnan indicaziuns davart la persuna tractada sco er las datas essenzialas
-concernent la durada ed il gener dal tractament.
+Las titularas ed ils titulars d'ina permissiun èn obligads:
+a)
+da pratitgar lur professiun cun quità ed en moda conscienziusa e da respectar
+ils cunfins da las cumpetenzas ch'ellas ed els èn s'acquistads en il rom da la
+scolaziun, da la furmaziun supplementara e dal perfecziunament specifics per
+la professiun;
+b)
+d'approfundar, d'amplifitgar e da meglierar per vita duranta lur
+enconuschientschas, lur abilitads e lur inschign tras perfecziunaments;
+c)
+da procurar che las persunas che suttastattan ad ellas ed ad els en quai che
+reguarda la professiun pratitgeschian lur professiun cun quità ed en moda
+conscienziusa, respectian ils cunfins da lur cumpetenzas, sajan ablas da
+pratitgar las activitads delegadas ad ellas ed approfundeschian,
+amplifitgeschian e megliereschian lur enconuschientschas, lur abilitads e lur
+inschigns professiunals tras perfecziunaments che correspundan a lur champ
+d'activitad;
+d)
+da far in'assicuranza da responsabladad professiunala a norma dal gener e da
+la dimensiun da las ristgas.
 2
-Las annotaziuns ston vegnir conservadas durant almain 10 onns.
-Art. 39 *
-Tractament da pazients che basegnan sustegn
-1
-Medis e dentists èn obligads da tractar pazients che basegnan sustegn. Cun
-excepziun d'in cas d'urgenza ston els – avant che cumenzar cun il tractament –
-dumandar ina garanzia per ils custs tar la vischnanca ch'è cumpetenta per il sustegn.
-Senza ina garanzia per ils custs n'è la vischnanca ch'è cumpetenta per il sustegn betg
-obligada da surpigliar ils custs.
-Art. 40 *
-
-…
-
-Art. 41 *
-
-…
-
-Art. 42 *
-
-…
-
-Art. 43 *
-
-…
-
-Art. 44
+Las persunas spezialisadas dal sectur da sanadad che pratitgeschan lur professiun
+en ina moda subordinada en quai che reguarda la professiun ston ademplir las
+obligaziuns professiunalas tenor l'alinea 1 literas a e b.
+3
+Las obligaziuns professiunalas da las professiuns ch'èn regladas en la legislaziun
+federala davart las professiuns medicalas universitaras, davart las professiuns
+psicologicas e davart las professiuns da sanadad sa drizzan tenor las disposiziuns
+ch'èn cuntegnidas en quests relaschs.
+4
+La regenza fixescha la durada e la dimensiun dal perfecziunament specific per la
+professiun.
+5
+Ella po surdar la controlla davart la frequentaziun dal perfecziunament prescrit
+mintgamai a l'organisaziun professiunala respectiva.
+6
+Medias e medis sco er dentistas e dentists èn obligads da tractar pazientas e
+pazients che basegnan sustegn. Cun excepziun d'in cas d'urgenza ston ellas ed els –
+avant che cumenzar cun il tractament – dumandar ina garanzia per ils custs tar la
+vischnanca ch'è cumpetenta per il sustegn. Senza ina garanzia per ils custs n'è la
+vischnanca ch'è cumpetenta per il sustegn betg obligada da surpigliar ils custs.
+Art. 38
 Servetsch d'urgenza
 1
-En vischnancas senza medis che dispenseschan sezs èn las apotecas publicas
-obligadas da mantegnair di e notg in servetsch permanent d'urgenza per garantir in
-provediment farmaceutic da la populaziun.
-2
-Apotecas che sa chattan en stretga vischinanza pon – cun l'approvaziun da l'uffizi –
-far ensemen il servetsch d'urgenza. *
-Art. 45 *
-
-…
-
-Art. 46 *
-
-…
-
-Art. 47 *
-
-…
-
-Art. 48 *
-
-…
-
+Medias e medis sco er dentistas e dentists che adempleschan las premissas per
+obtegnair la permissiun per pratitgar la professiun e che pratitgeschan en il chantun
+èn obligads da sa participar al servetsch d'urgenza regiunal da l'organisaziun
+professiunala chantunala tenor las reglas da quella.
 13
 
 500.000
-7. Giurisdicziun e taxas *
-Art. 49 *
-Disposiziuns penalas
-1
-Cuntravenziuns fatgas intenziunadamain u per negligientscha cunter questa lescha
-u cunter ils relaschs e cunter las disposiziuns che sa basan sin ella vegnan chastiadas
-– uschenavant che disposiziuns penalas spezialas n'èn betg applitgablas – cun ina
-multa da fin 20 000 francs.
 2
-Persunas che ageschan da professiun u repetidamain vegnan chastiadas cun ina
-multa da fin 100 000 francs.
-3
-Cuntravenziuns cunter l'artitgel 15a vegnan chastiadas da la vischnanca cun ina
-multa fin 1000 francs, en cas da repetiziun fin 5000 francs. Ellas pon vegnir
-chastiads en la procedura da multas disciplinaras tenor il dretg chantunal. *
-4
-En cas levs po vegnir pronunzià in avertiment. *
-Art. 50 *
-Confiscaziun, serrada d'in manaschi *
-1
-Sche la sanadad publica è periclitada, pon vegnir confiscads products, objects,
-elements, plantas, apparats u substanzas che donnegeschan la sanadad. La restituziun
-vegn disponida, uschespert ch'i n'exista nagin privel pli. Sch'i sto vegnir fatg quint
-cun in privel permanent, vegn disponida l'utilisaziun u la destrucziun dals products,
-dals objects, dals elements, da las plantas, dals apparats u da las substanzas ch'èn
-vegnids confiscads.
-2
-Tar cuntravenziuns cunter l'artitgel 15b alinea 1 vegni decretà che las plantas
-cultivadas vegnian destruidas. *
-3
-Sche la sanadad publica vegn periclitada tras la gestiun da praticas e da manaschis,
-po vegnir disponida lur serrada. La reavertura da praticas respectivamain da
-manaschis vegn disponida, cur ch'il privel è eliminà. Sch'i sto vegnir fatg quint cun
-in privel permanent, vegn disponida la liquidaziun da la pratica respectivamain dal
-manaschi. *
-4
-Ils custs da l'utilisaziun, da la destrucziun u da la liquidaziun porta il possessur. Il
-custs pon vegnir deducids dal retgav da l'utilisaziun u da la liquidaziun. *
-Art. 50a *
 
-Restricziun da l'autodispensaziun
-1. obligaziun da conceder l'invista
+Exceptads èn medias e medis che lavuran principalmain en in ospital public e che
+prestan servetsch d'urgenza en quest ospital.
+3
+Tgi che fa servetsch d'urgenza sto tscherner ses lieu da dimora durant quest temp
+uschia, ch'el po entrar en servetsch d'urgenza a curta vista.
+Art. 39
+Secret professiunal
 1
-Sch'i dat in suspect motivà ch'i vegnia cuntrafatg cunter la restricziun da
-l'autorisaziun da consegnar medicaments, ston ils medis permetter als organs da la
-polizia sanitara da prender invista dals quints dals furniturs da medicaments, dals
-quints da medicaments a las assicuranzas e dal rapport medicinal.
+Il persunal spezialisà dal sectur da sanadad e lur persunas d'agid suttastattan al
+secret professiunal. Els na dastgan revelar nagin secret ch'è vegnì confidà ad els en
+consequenza da lur professiun u ch'els han observà cun pratitgar tala.
+2
+Els èn liberads tras lescha dal secret professiunal:
+a)
+uschenavant ch'i sa tracta da far valair pretensiuns da la relaziun da
+tractament;
+b)
+sch'els communitgeschan a las autoritads cumpetentas observaziuns che
+permettan da concluder ch'i sa tractia d'in crim u d'in delict cunter las normas
+penalas pertutgant il corp e la vita, cunter la sanadad publica u cunter
+l'integritad sexuala, ch'i saja avant maun ina sfalsificaziun da documents
+relevanta per la polizia da sanadad u che laschan parair ch'ina mesira da
+protecziun d'uffants u da creschids saja inditgada;
+c)
+sch'els annunzian a l'autoritad da surveglianza observaziuns che permettan da
+concluder che las premissas per la permissiun d'autras persunas spezialisadas
+dal sectur da sanadad u da manaschis manchian, ch'igl haja dà cuntravenziuns
+cunter las obligaziuns da la professiun respectivamain dal manaschi e ch'ils
+dretgs da las pazientas e dals pazients na sajan betg vegnids observads d'autras
+persunas spezialisadas dal sectur da sanadad u d'auters manaschis;
+d)
+sch'ellas vegnan interrogadas da las autoritads da persecuziun penala sco
+persunas che dattan infurmaziuns, sco perditgas u sco persunas inculpadas.
+3
+Medias e medis èn ultra da quai liberads tras lescha dal secret professiunal,
+sch'ellas ed els surdattan a las autoritads penalas in attestat, in rapport, in'expertisa
+davart la persuna inculpada u in rapport medical da la persuna inculpada per sclerir
+la dumonda, sch'in causal penal è avant maun.
+4
+L'uffizi è cumpetent per decretar la liberaziun dal secret professiunal, uschenavant
+che la pazienta u il pazient n'ha betg disponì sez la liberaziun dal secret professiunal.
+
+5.3. MANASCHIS DAL SECTUR DA SANADAD
+Art. 40
+Obligaziun da quità e da protecziun
+1
+Ils manaschis dal sectur da sanadad èn obligads da prender las mesiras
+supportablas e raschunaivlas per realisar l'obligaziun da quità e da protecziun ch'els
+han envers las pazientas ed ils pazients.
 
 14
 
 500.000
-Art. 50b *
-2. retratga da la permissiun da consegnar medicaments
+Art. 41
+Obligaziun da recepir e da tractar pazientas e pazients
 1
-En cas da cuntravenziuns intenziunadas u per negligientscha cunter la restricziun
-da consegna da l'artitgel 36 alinea 3 litera b u en cas che la permissiun da prender
-invista dals documents tenor l'artitgel 50a na vegn betg concedida, pon ils medis
-pertutgads vegnir privads da l'autorisaziun da consegnar medicaments per ina durada
-dad 1 fin 5 onns.
-Art. 51 *
-Meds legals
-1
-En fatgs administrativs sa drizza il recurs tenor las disposiziuns da la lescha davart
-la giurisdicziun administrativa.
+Ils ospitals publics èn obligads da recepir e da tractar di e notg persunas malsaunas
+u disgraziadas er senza enviament tras la media u il medi.
 2
-Tar confiscaziuns ed en cas che manaschis vegnan serrads tenor l'artitgel 50
-importa il termin per meds legals 10 dis. *
+En cas da pazientas e pazients che na sustegnan betg il tractament en il rom da lur
+pussaivladads u che n'observan betg l'urden da chasa da l'ospital, po l'ospital sistir il
+tractament.
 3
-En chaussas penalas sa drizza la procedura tenor las disposiziuns davart la
-procedura penala davant autoritads administrativas.
-Art. 52 *
-
-…
-
-8. Disposiziuns finalas *
-Art. 53
-Entrada en vigur
+Il tractament na dastga betg vegnir sistì en in mument inopportun u en cas d'in
+plazzament per motivs da provediment.
+Art. 42
+Numer da telefon dal post da coordinaziun central
 1
-La regenza fixescha il termin da l'entrada en vigur 1).
-2
-…*
-Art. 54
-Disposiziuns transitoricas
+Ils ospitals e las clinicas ston publitgar il numer da telefon dal post da coordinaziun
+central per il transport da persunas malsaunas e disgraziadas almain en la medema
+grondezza sco lur agen numer d'urgenza.
+
+6. Servetsch d'urgenza
+Art. 43
+Organisaziun
 1
-Las permissiuns concedidas sin basa da la lescha davart l'organisaziun da l'igiena
-dals 6 da settember 19532) avant che questa lescha è entrada en vigur restan
-valaivlas.
+Las organisaziuns professiunalas chantunalas da las medias e dals medis
+respectivamain da las dentistas e dals dentists ston organisar il servetsch d'urgenza
+uschia, ch'el tegna quint da la structura geografica dal chantun, e reglar ils dretgs e
+las obligaziuns da las medias e dals medis respectivamain da las dentistas e dals
+dentists che resultan dal servetsch d'urgenza.
 2
-…*
+L'organisaziun dal servetsch d'urgenza regiunal ed ils dretgs e las obligaziuns da las
+medias e dals medis respectivamain da las dentistas e dals dentists che resultan en il
+rom dal servetsch d'urgenza ston vegnir reglads da las organisaziuns professiunalas
+chantunalas en enclegientscha cun il departament.
 3
-…*
+La regenza po concluder cun las organisaziuns professiunalas chantunalas
+cunvegnas da prestaziun davart il servetsch d'urgenza.
 4
-…*
-Art. 55 *
+Ils ospitals publics pon vegnir integrads en il servetsch d'urgenza medicinal
+regiunal.
+Art. 44
+Taxa da cumpensaziun
+1
+Per motivs plausibels pon las organisaziuns professiunalas chantunalas deliberar
+ina persuna medicala dal tuttafatg u per part da far il servetsch d'urgenza regiunal
+medicinal u dentistic. En in tal cas sto la persuna medicala s'obligar da pajar
+annualmain ina taxa da cumpensaziun dad 1,5 fin 3,0 pertschient da las entradas
+suttamessas a la AVS, maximalmain però 10 000 francs.
+2
+Las taxas da cumpensaziun van al fond da servetsch d'urgenza da l'organisaziun
+professiunala respectiva e ston vegnir duvradas per finanziar l'organisaziun e la
+realisaziun dal servetsch d'urgenza e la cumpensaziun da las persunas medicalas che
+prestan servetsch d'urgenza.
+15
+
+500.000
+3
+
+Cunter las decisiuns da las organisaziuns professiunalas chantunalas da deliberar
+ina persuna medicala dal tuttafatg u per part da far il servetsch d'urgenza regiunal
+medicinal u dentistic poi vegnir fatg recurs tar l'uffizi tenor la lescha davart la
+giurisdicziun administrativa.
+Art. 45
+Numer d'urgenza
+1
+Per lur numers d'urgenza na dastgan las medias ed ils medis sco er las dentistas ed
+ils dentists betg duvrar numers da servetschs cun valur agiuntada.
+
+7. Dretgs ed obligaziuns da las pazientas e dals pazients
+7.1. DRETGS
+Art. 46
+Autodeterminaziun
+1
+Las pazientas ed ils pazients han il dretg che lur libertad persunala e lur dignitad
+vegnian respectadas. Ellas ed els han il dretg da vegnir infurmads e da decider sezs
+davart las mesiras medicinalas, terapeuticas e da tgira.
+Art. 47
+Scleriment
+1
+Las pazientas ed ils pazients han il dretg da scleriment tenor l'artitgel 29.
+Art. 48
+Invista e consegna
+1
+Las pazientas ed ils pazients han il dretg da prender gratuitamain invista da la
+documentaziun che pertutga lur persuna, da pretender ina copia en scrit u en furma
+electronica u da survegnir l'original cunter ina decleranza en scrit da renunziar a
+l'obligaziun da tegnair en salv questa documentaziun tenor l'artitgel 29 alinea 3.
+2
+La titulara u il titular da la permissiun po restrenscher il dretg da prender invista u
+da consegnar la documentaziun, sche terzas persunas han interess predominants e
+degns da vegnir protegids.
+Art. 49
+Assistenza spirituala
+1
+Las pazientas ed ils pazients sco er las abitantas ed ils abitants da las chasas da
+tgira han il dretg d'ina pastoraziun commensurada tras las baselgias renconuschidas
+dal chantun.
+2
+Suenter avair infurmà ordavant la pazienta u il pazient respectivamain l'abitanta u
+l'abitant d'ina chasa da tgira e sin dumonda da las persunas che fan la pastoraziun
+han ils ospitals, las clinicas e las chasas da tgira il dretg da dar a questas persunas il
+num e l'adressa da las commembras e dals commembers da lur cuminanza religiusa,
+sche la pazienta u il pazient respectivamain l'abitanta u l'abitant d'ina chasa da tgira
+n'ha betg refusà questa communicaziun da las datas.
+16
+
+500.000
+Art. 50
+Tractament palliativ
+1
+Umans incurablamain malsauns ed umans muribunds han il dretg d'ina tgira
+cumplessiva tenor ils princips da la medischina palliativa, da la tgira palliativa e da
+l'accumpagnament palliativ.
+
+17
+
+500.000
+7.2. OBLIGAZIUNS
+Art. 51
+Cooperaziun
+1
+Tar lur tractament e tar lur tgira ston las pazientas ed ils pazients sustegnair las
+persunas spezialisadas dal sectur da sanadad en il rom da lur pussaivladad.
+2
+Ellas ed els ston dar a las persunas spezialisadas dal sectur da sanadad las
+infurmaziuns davart lur stadi da sanadad ch'èn necessarias per la diagnosa e per il
+tractament e ston observar lur ordinaziuns.
+3
+Ellas ed els ston prender resguard da las autras pazientas e dals auters pazients sco
+er da las persunas spezialisadas dal sectur da sanadad e ston observar l'urden da
+chasa dal manaschi.
+
+8. Prevenziun e cumbat cunter malsognas transmissiblas da
+l'uman
+Art. 52
+Vaccinaziuns preventivas publicas
+1
+Las vischnancas ston far vaccinaziuns preventivas publicas cunter las malsognas
+transmissiblas da l'uman designadas dal chantun.
+2
+Il chantun furnescha e paja il vaccin, nun che la finanziaziun vegnia surpigliada da
+la confederaziun u da l'assicuranza obligatorica per la tgira da persunas malsaunas.
+3
+El po conceder contribuziuns als custs da vaccinaziuns preventivas publicas,
+organisadas sin basa facultativa cunter malsognas transmissiblas da l'uman.
+Art. 53
+Obligatori da vaccinar
+1
+La regenza po declerar sco obligatoricas vaccinaziuns tenor l'artitgel 22 da la
+lescha federala davart il cumbat cunter malsognas transmissiblas da l'uman 1).
+Art. 54
+Obligaziun da cooperar
+1
+Il chantun po obligar manaschis sco er persunas spezialisadas dal sectur da sanadad
+da cooperar tar la prevenziun e tar il cumbat cunter malsognas transmissiblas da
+l'uman.
+2
+El po surpigliar ils custs e las perditas d'entradas che l'obligaziun da cooperar
+chaschuna als manaschis sco er a las persunas spezialisadas dal sectur da sanadad.
 
 1)
 
-2)
+18
 
-…
+CS 818.101
 
-La regenza ha mess en vigur la lescha – cun excepziun da la part VI «Autras professiuns
-dals fatgs da sanadad» – per il 1. da schaner 1985; questa part è vegnida messa en vigur il 1.
-da fanadur 1986.
-vDG 787
+500.000
+9. Fatgs da sepultura
+Art. 55
+Termin da spetga
+1
+Sutterradas e cremaziuns dastgan succeder il pli baud suenter ch'ina media u in
+medi che ha il dretg da pratitgar la professiun en Svizra ha constatà la mort. I sto
+vegnir garantì che la bara vegnia sfradentada fin a la sepultura.
+2
+L'attestaziun da mort emessa da la media u dal medi vala sco permissiun da
+sepultura. Resalvads restan cas d'ina sepultura urgenta per motivs da la polizia da
+sanadad.
+Art. 56
+Paus da la fossa, exhumaziun
+1
+Il paus da la fossa importa per persunas defunctas sutterradas almain 20 onns. Sche
+la decumposiziun da la bara dura pli ditg pervia da cundiziuns da terren inadattadas,
+importa quest termin almain 25 onns.
+2
+Sin dumonda motivada da las confamigliaras e dals confamigliars po la vischnanca
+permetter in'exhumaziun anticipada.
 
-15
+10. Giurisdicziun
+Art. 57
+Procedura disciplinara
+1
+Envers persunas spezialisadas dal sectur da sanadad ordinescha l'uffizi mesiras
+disciplinaras en cas che:
+a)
+ina cuntravenziun è vegnida fatga cunter las restricziuns u cunter las
+cundiziuns ch'èn colliadas cun la permissiun (art. 10 al. 2);
+b)
+ils dretgs ed ils interess da las pazientas e dals pazients èn vegnids violads
+(art. 27);
+c)
+il scleriment da las pazientas e dals pazients manca (art. 28);
+d)
+la documentaziun da la pazienta u dal pazient manca u è incumpletta (art. 29);
+e)
+ellas han transmess datas persunalas a terzas persunas senza il consentiment
+da la pazienta u dal pazient (art. 30);
+f)
+las prescripziuns d'annunzia e da reclama èn vegnidas violadas (art. 33);
+g)
+las obligaziuns professiunalas èn vegnidas violadas (art. 37 al. 1 e 2);
+h)
+la participaziun al servetsch d'urgenza regiunal n'ha betg gì lieu (art. 38);
+i)
+ellas han revelà in secret ch'è vegnì confidà ad ellas en consequenza da lur
+professiun u ch'ellas han percepì cun pratitgar tala (art. 39 al. 1).
+2
+Las professiuns regladas en la legislaziun federala davart las professiuns medicalas
+universitaras, davart las professiuns psicologicas e davart las professiuns da sanadad
+èn suttamessas a las proceduras disciplinaras ch'èn cuntegnidas en questa.
+
+19
+
+500.000
+Art. 58
+Mesiras disciplinaras
+1
+L'uffizi po ordinar las suandantas mesiras disciplinaras:
+a)
+avertiment;
+b)
+reprimanda;
+c)
+multa fin 20 000 francs;
+d)
+scumond da pratitgar la professiun per il pli ditg 6 onns (scumond da durada
+limitada);
+e)
+scumond definitiv da pratitgar la professiun per tut il spectrum d'activitad u
+per ina part da tal.
+2
+Supplementarmain al scumond da pratitgar la professiun po el pronunziar ina
+multa.
+Art. 59
+Mesiras preventivas
+1
+Sch'igl exista in suspect motivà che la sanadad da pazientas e pazients saja
+periclitada, po l'uffizi, durant ina procedura disciplinara:
+a)
+restrenscher, suttametter a cundiziuns u scumandar da pratitgar la professiun;
+b)
+pronunziar in scumond envers persunas che pratitgeschan en lur
+responsabladad professiunala in'activitad che dovra ina permissiun, da
+pratitgar activitads en il sectur da sanadad.
+Art. 60
+Surannaziun
+1
+La persecuziun disciplinara surannescha 2 onns suenter che l'uffizi ha survegnì
+enconuschientscha dal cas contestà.
+2
+Il termin vegn interrut da mintga act d'inquisiziun u processual che pertutga il cas
+contestà.
+3
+La persecuziun disciplinara surannescha en mintga cas 10 onns suenter il cas
+contestabel.
+4
+Sche la violaziun da las obligaziuns professiunalas è in act chastiabel, vala il
+termin da surannaziun pli lung ch'è previs dal dretg penal.
+5
+Sch'i vegn fatga ina procedura disciplinara cunter ina persuna spezialisada dal
+sectur da sanadad, po l'uffizi – cun giuditgar la periclitaziun da la sanadad publica
+che deriva da questa persuna – resguardar er fatgs, dals quals la persecuziun è
+surannada.
+Art. 61
+Scumond da pratitgar la professiun
+1
+Envers las persunas spezialisadas dal sectur da sanadad che pratitgeschan en lur
+responsabladad professiunala in'activitad che dovra ina permissiun sco er envers
+persunas che pratitgeschan in'activitad che n'è betg admissibla senza permissiun
+pronunzia l'uffizi in scumond da pratitgar activitads en il sectur da sanadad, sche:
+a)
+ellas han fatg sbagls professiunals gravants;
+b)
+ellas pericliteschan cun lur activitad la sanadad da lur pazientas e pazients;
+20
+
+500.000
+c)
+d)
+
+la permissiun per pratitgar la professiun è vegnida retratga ad ellas en in
+chantun u en in auter pajais; u
+in scumond da pratitgar la professiun è vegnì pronunzià envers ellas en in
+chantun u en in auter pajais.
+
+Art. 62
+Serrada d'ina pratica u d'in manaschi
+1
+Sch'ina pratica u in manaschi periclitescha la sanadad publica, po l'uffizi decretar
+sia serrada.
+2
+Ils custs da la serrada vegnan adossads a la titulara u al titular da la permissiun,
+subsidiarmain a la proprietaria u al proprietari da la pratica u dal manaschi.
+Art. 63
+Publicaziun
+1
+La concessiun, la restricziun, la privaziun u l'extincziun d'ina permissiun, la serrada
+da praticas e da manaschis, ils scumonds da pratitgar la professiun sco er ils
+scumonds da pratitgar mintga activitad en il sectur da sanadad pon vegnir
+publitgads.
+Art. 64
+
+Disposiziuns penalas
+1. chantun
+1
+L'uffizi chastia surpassaments da la legislaziun federala davart las professiuns
+medicalas universitaras, davart las professiuns psicologicas e davart las professiuns
+da sanadad e davart las malsognas transmissiblas da l'uman.
+2
+El chastia persunas cun ina multa fin 20 000 francs en cas da cuntravenziuns
+cunter:
+a)
+il pratitgar e l'annunziar in'activitad che dovra ina permissiun senza avair ina
+permissiun per pratitgar questa professiun (art. 13);
+b)
+il scumond da pratitgar in'activitad che n'è betg admessa senza permissiun
+(art. 14 al. 1).
+3
+El chastia persunas spezialisadas dal sectur da sanadad cun ina multa fin 20 000
+francs en cas da cuntravenziuns cunter:
+a)
+l'obligaziun da trametter la persuna tractada tar ina media u in medi (art. 14 al.
+2);
+b)
+l'obligaziun da dumandar il consentiment per l'obducziun (art. 32);
+c)
+l'obligaziun da cooperar tar l'adempliment da la surveglianza tras l'uffizi (art.
+34);
+d)
+las prescripziuns concernent l'engaschament da collavuraturas e collavuraturs
+(art. 35);
+e)
+lur obligaziuns d'annunzia (art. 36);
+f)
+l'obligaziun da tractar persunas che basegnan sustegn (art. 37 al. 6);
+g)
+il scumond da duvrar numers da servetschs cun valur agiuntada per lur numers
+d'urgenza (art. 45);
+
+21
+
+500.000
+h)
+
+l'obligaziun da cooperar tar la prevenziun e tar il cumbat cunter malsognas
+transmissiblas da l'uman (art. 54).
+4
+El chastia manaschis dal sectur da sanadad cun ina multa fin 50 000 francs en cas
+da cuntravenziuns cunter:
+a)
+l'obligaziun da dumandar ina permissiun da manaschi (art. 17);
+b)
+l'obligaziun d'observar il stop da recepziun decretà (art. 26);
+c)
+l'obligaziun d'observar ils dretgs ed ils interess da las pazientas e dals pazients
+(art. 27);
+d)
+l'obligaziun da sclerir las pazientas ed ils pazients (art. 28);
+e)
+l'obligaziun da far ina documentaziun da la pazienta u dal pazient (art. 29);
+f)
+l'obligaziun da dumandar il consentiment da la pazienta u dal pazient avant
+che dar vinavant datas persunalas a terzas persunas (art. 30);
+g)
+l'obligaziun da dumandar il consentiment per in'obducziun (art. 32);
+h)
+las prescripziuns d'annunzia e da reclama (art. 33);
+i)
+l'obligaziun da cooperar tar l'adempliment da la surveglianza tras l'uffizi (art.
+34);
+j)
+l'obligaziun d'observar las prescripziuns concernent l'engaschament da
+collavuraturas e collavuraturs (art. 35);
+k)
+lur obligaziuns d'annunzia (art. 36);
+l)
+l'obligaziun da quità e da protecziun (art. 40);
+m) l'obligaziun da recepir di e notg persunas malsaunas e disgraziadas (art. 41);
+n)
+l'obligaziun da publitgar il numer da telefon dal post da coordinaziun central
+(art. 42);
+o)
+l'obligaziun da cooperar tar la prevenziun e tar il cumbat cunter malsognas
+transmissiblas da l'uman (art. 54).
+5
+Sch'i vegn – exercitond in'activitad en il rom da l'intent dal manaschi – commessa
+ina cuntravenziun cunter la disposiziun da questa lescha en in manaschi e sche
+questa cuntravenziun na po betg vegnir attribuida ad ina tscherta persuna natirala,
+vegn la cuntravenziun attribuida a la persuna che maina il manaschi.
+Art. 65
+2. vischnancas
+1
+Las vischnancas chastian cuntravenziuns cunter las suandantas disposiziuns:
+a)
+il tubac (art. 8 al. 1 e 2);
+b)
+la gestiun d'in local da fimar (art. 9 al. 3);
+c)
+ils fatgs da sepultura (art. 55 e 56).
+2
+Cuntravenziuns cunter ils artitgels 8 e 9 sco er cunter las disposiziuns davart ils
+fatgs da sepultura (art. 55 e 56) vegnan chastiadas cun ina multa fin 20 000 francs.
+Art. 66
+Dispitas or da la relaziun da tractament
+1
+Dispitas da dretg da facultad che resultan d'in tractament tranter las pazientas ed ils
+pazients ed ils manaschis dal sectur da sanadad vegnan giuditgadas da la dretgira
+civila.
+
+22
+
+500.000
+Art. 67
+Prelevaziun da tessids e da cellas
+1
+En cas da persunas che n'èn betg ablas da giuditgar u ch'èn minorennas decida –
+sco instanza independenta – la presidenta u il president da la dretgira regiunala al
+domicil da questas persunas, sch'igl è admissibel da prelevar tessids regenerabels e
+cellas regenerablas da questas persunas.
+2
+Per la procedura tenor l'alinea 1 valan las disposiziuns dal cudesch da procedura
+civila svizzer1) davart la procedura summarica.
+
+11. Disposiziuns finalas
+Art. 68
+Permissiuns existentas
+1
+Las permissiuns per pratitgar la professiun per naturopatas e naturopats en ils
+secturs spezials da la naturopatia europeica tradiziunala, da la medischina chinaisa
+tradiziunala u da l'omeopatia ch'èn vegnidas concedidas avant l'entrada en vigur da
+questa lescha valan vinavant en il rom da la permissiun concedida.
+2
+Las permissiuns per ospitals publics e per clinicas publicas ch'èn vegnidas
+concedidas avant l'entrada en vigur da questa lescha restan valaivlas durant 10 onns
+a partir da lur data d'emissiun.
+Art. 69
+Proceduras pendentas
+1
+Per proceduras disciplinaras e penalas ch'èn pendentas, cur che questa lescha entra
+en vigur, vegn applitgà il dretg vertent.
+
+1)
+
+CS 272
+
+23
 
 500.000
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
-02-12-1984
-04-03-2001
-04-03-2001
-04-03-2001
-04-03-2001
-04-03-2001
-04-03-2001
-22-09-2002
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
+02-09-2016
 
-16
+24
 
 Entrada en vigur
-01-01-1985
-01-01-2002
-01-01-2002
-01-01-2002
-01-01-2002
-01-01-2002
-01-01-2002
-01-01-2003
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
+01-01-2018
 
 Element
 relasch
-Art. 12 al. 2
-Art. 19bis
-Titel 5.
-Art. 28b
-Art. 28c
-Art. 28d
-Art. 27 al. 1
-Art. 1a
-Art. 4
-Art. 5 al. 1
-Art. 5 al. 2
-Art. 6
-Art. 6a
-Art. 7
-Art. 8
-Art. 9
-Art. 10
-Art. 11
-Titel 3.
-Art. 13 al. 1
-Art. 13 al. 2
-Art. 13 al. 3
-Art. 14
-Art. 15 al. 1
-Art. 15 al. 2
-Art. 15 al. 3
-Art. 15a
-Art. 16 al. 2
-Art. 28 al. 1
-Art. 28a
-Titel 6.
-Titel 6.1.
-Art. 29
-Art. 29a
-Art. 29b
-Art. 30
-Art. 30a
-Art. 31 al. 1, a)
-Art. 31 al. 3
-Art. 32
-Titel 6.2.
-Art. 33
-Art. 33a
-Art. 34
-Art. 35
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 42
-Art. 43
-Art. 45
-Art. 46
-Art. 47
-Art. 48
-Titel 7.
-Art. 49
-Art. 50
-Art. 52
-Titel 8.
 
 Modificaziun
 emprima versiun
-midada
-aboliziun
-integraziun
-integraziun
-integraziun
-integraziun
-midada
-integraziun
-aboliziun
-midada
-aboliziun
-revisiun totala
-integraziun
-revisiun totala
-aboliziun
-midada dal titel
-aboliziun
-aboliziun
-midada
-midada
-integraziun
-integraziun
-revisiun totala
-midada
-midada
-integraziun
-integraziun
-aboliziun
-midada
-revisiun totala
-midada
-integraziun
-revisiun totala
-integraziun
-integraziun
-revisiun totala
-integraziun
-midada
-integraziun
-revisiun totala
-integraziun
-revisiun totala
-integraziun
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-midada
-revisiun totala
-revisiun totala
-aboliziun
-midada
 
 Publicaziun en la CUL
--
-
-500.000
-Conclus
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-25-04-2006
-25-04-2006
-19-04-2007
-19-04-2007
-19-04-2007
-19-04-2007
-19-04-2007
-19-04-2007
-19-04-2007
-19-04-2007
-19-04-2007
-19-04-2007
-19-04-2007
-19-04-2007
-19-04-2007
-10-06-2010
-10-06-2010
-16-06-2010
-16-06-2010
-16-06-2010
-16-06-2010
-16-06-2010
-16-06-2010
-27-08-2010
-27-08-2010
-16-06-2011
-16-06-2011
-16-06-2011
-07-12-2011
-07-12-2011
-07-12-2011
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-31-08-2012
-18-11-2014
-18-11-2014
-18-11-2014
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-20-10-2015
-20-10-2015
-
-Entrada en vigur
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-01-2007
-01-01-2007
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2012
-01-01-2012
-01-01-2012
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2017
-01-01-2017
-
-Element
-Art. 53 al. 2
-Art. 54 al. 2
-Art. 54 al. 3
-Art. 54 al. 4
-Art. 55
-Art. 6a al. 1, f)
-Art. 51 al. 2
-Art. 6a al. 1, g)
-Art. 15b
-Art. 22
-Art. 22a
-Art. 25
-Art. 36
-Art. 44 al. 2
-Art. 50
-Art. 50 al. 2
-Art. 50 al. 3
-Art. 50 al. 4
-Art. 50a
-Art. 50b
-Art. 49 al. 3
-Art. 49 al. 4
-Art. 15a al. 2
-Art. 22a al. 2
-Art. 35 al. 2
-Art. 35 al. 3
-Art. 35 al. 4
-Art. 51
-Art. 36 al. 1
-Art. 41
-Art. 20 al. 3
-Art. 20 al. 4
-Art. 34 al. 3
-Art. 22a al. 1
-Art. 24 al. 1
-Art. 35 al. 2, b)
-Art. 6a al. 1, a)
-Art. 16
-Art. 16 al. 1
-Art. 17
-Art. 18
-Art. 19
-Art. 23
-Art. 25 al. 1
-Art. 26
-Art. 12 al. 2
-Art. 13 al. 1, c)
-Art. 13 al. 1, d)
-Art. 9
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 30a al. 2
-Art. 9 al. 3
-Art. 22a al. 1
-
-Modificaziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-midada
-midada
-integraziun
-integraziun
-aboliziun
-integraziun
-midada dal titel
-revisiun totala
-integraziun
-midada dal titel
-midada
-midada
-integraziun
-integraziun
-integraziun
-midada
-integraziun
-midada
-midada
-midada
-midada
-integraziun
-revisiun totala
-midada
-aboliziun
-integraziun
-integraziun
-integraziun
-midada
-midada
-midada
-midada
-midada dal titel
-midada
-aboliziun
-aboliziun
-revisiun totala
-revisiun totala
-midada
-aboliziun
-midada
-midada
-integraziun
-midada dal titel
-midada
-midada
-midada
-midada
-midada
-
-Publicaziun en la CUL
-2006, 1799
-2010, 2405
-2010, 2405
-2010, 2405
-2010, 2491
-2010, 2405
-2010, 2405
-2010, 2405
-2010, 2405
-2014-031
-2014-031
-2014-031
-2015-005
-2015-005
-2015-005
-2015-005
-2016-001
-2016-001
-
-17
+2017-023
 
 500.000
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
-Art. 1a
-Art. 4
-Art. 5 al. 1
-Art. 5 al. 2
-Art. 6
-Art. 6a
-Art. 6a al. 1, a)
-Art. 6a al. 1, f)
-Art. 6a al. 1, g)
-Art. 7
-Art. 8
-Art. 9
-Art. 9
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 9 al. 3
-Art. 10
-Art. 11
-Art. 12 al. 2
-Art. 12 al. 2
-Titel 3.
-Art. 13 al. 1
-Art. 13 al. 1, c)
-Art. 13 al. 1, d)
-Art. 13 al. 2
-Art. 13 al. 3
-Art. 14
-Art. 15 al. 1
-Art. 15 al. 2
-Art. 15 al. 3
-Art. 15a
-Art. 15a al. 2
-Art. 15b
-Art. 16
-Art. 16 al. 1
-Art. 16 al. 2
-Art. 17
-Art. 18
-Art. 19
-Art. 19bis
-Art. 20 al. 3
-Art. 20 al. 4
-Art. 22
-Art. 22a
-Art. 22a al. 1
-Art. 22a al. 1
-Art. 22a al. 2
-Art. 23
-Art. 24 al. 1
-Art. 25
-Art. 25 al. 1
-Art. 26
-Art. 27 al. 1
-Art. 28 al. 1
-Titel 5.
-Art. 28a
-Art. 28b
-Art. 28c
-Art. 28d
-Titel 6.
-
-18
 
 Conclus
-02-12-1984
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-31-08-2012
-25-04-2006
-19-04-2007
-19-10-2005
-19-10-2005
-19-10-2005
-13-01-2015
-13-01-2015
-13-01-2015
-20-10-2015
-19-10-2005
-19-10-2005
-04-03-2001
-18-11-2014
-19-10-2005
-19-10-2005
-18-11-2014
-18-11-2014
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-16-06-2010
-19-04-2007
-31-08-2012
-31-08-2012
-19-10-2005
-31-08-2012
-31-08-2012
-31-08-2012
-04-03-2001
-16-06-2011
-16-06-2011
-19-04-2007
-19-04-2007
-07-12-2011
-20-10-2015
-16-06-2010
-31-08-2012
-07-12-2011
-19-04-2007
-31-08-2012
-31-08-2012
-22-09-2002
-19-10-2005
-04-03-2001
-19-10-2005
-04-03-2001
-04-03-2001
-04-03-2001
-19-10-2005
+02-09-2016
 
 Entrada en vigur
-01-01-1985
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-01-2013
-01-01-2007
-01-03-2008
-01-04-2006
-01-04-2006
-01-04-2006
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2017
-01-04-2006
-01-04-2006
-01-01-2002
-01-01-2016
-01-04-2006
-01-04-2006
-01-01-2016
-01-01-2016
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-01-2011
-01-03-2008
-01-01-2013
-01-01-2013
-01-04-2006
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2002
-01-01-2012
-01-01-2012
-01-03-2008
-01-03-2008
-01-01-2013
-01-01-2017
-01-01-2011
-01-01-2013
-01-01-2013
-01-03-2008
-01-01-2013
-01-01-2013
-01-01-2003
-01-04-2006
-01-01-2002
-01-04-2006
-01-01-2002
-01-01-2002
-01-01-2002
-01-04-2006
+01-01-2018
 
 Modificaziun
 emprima versiun
-integraziun
-aboliziun
-midada
-aboliziun
-revisiun totala
-integraziun
-midada
-midada
-integraziun
-revisiun totala
-aboliziun
-midada dal titel
-midada dal titel
-midada
-midada
-midada
-aboliziun
-aboliziun
-midada
-midada
-midada
-midada
-midada
-integraziun
-integraziun
-integraziun
-revisiun totala
-midada
-midada
-integraziun
-integraziun
-midada
-integraziun
-midada dal titel
-midada
-aboliziun
-aboliziun
-aboliziun
-revisiun totala
-aboliziun
-integraziun
-integraziun
-aboliziun
-integraziun
-midada
-midada
-midada
-revisiun totala
-midada
-midada dal titel
-midada
-aboliziun
-midada
-midada
-integraziun
-revisiun totala
-integraziun
-integraziun
-integraziun
-midada
 
 Publicaziun en la CUL
-2006, 1799
-2015-005
-2015-005
-2015-005
-2016-001
-2014-031
-2014-031
-2014-031
-2010, 2405
-2016-001
-2010, 2491
--
+2017-023
 
-500.000
-Element
-Titel 6.1.
-Art. 29
-Art. 29a
-Art. 29b
-Art. 30
-Art. 30a
-Art. 30a al. 2
-Art. 31 al. 1, a)
-Art. 31 al. 3
-Art. 32
-Titel 6.2.
-Art. 33
-Art. 33a
-Art. 34
-Art. 34 al. 3
-Art. 35
-Art. 35 al. 2
-Art. 35 al. 2, b)
-Art. 35 al. 3
-Art. 35 al. 4
-Art. 36
-Art. 36 al. 1
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-Art. 42
-Art. 43
-Art. 44 al. 2
-Art. 45
-Art. 46
-Art. 47
-Art. 48
-Titel 7.
-Art. 49
-Art. 49 al. 3
-Art. 49 al. 4
-Art. 50
-Art. 50
-Art. 50 al. 2
-Art. 50 al. 3
-Art. 50 al. 4
-Art. 50a
-Art. 50b
-Art. 51
-Art. 51 al. 2
-Art. 52
-Titel 8.
-Art. 53 al. 2
-Art. 54 al. 2
-Art. 54 al. 3
-Art. 54 al. 4
-Art. 55
-
-Conclus
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-13-01-2015
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-16-06-2011
-19-10-2005
-16-06-2010
-07-12-2011
-16-06-2010
-16-06-2010
-19-04-2007
-27-08-2010
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-27-08-2010
-19-10-2005
-19-10-2005
-19-04-2007
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-10-06-2010
-10-06-2010
-19-10-2005
-19-04-2007
-19-04-2007
-19-04-2007
-19-04-2007
-19-04-2007
-19-04-2007
-16-06-2010
-25-04-2006
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-
-Entrada en vigur
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-01-2016
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-01-2012
-01-04-2006
-01-01-2011
-01-01-2013
-01-01-2011
-01-01-2011
-01-03-2008
-01-01-2011
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-01-2011
-01-04-2006
-01-04-2006
-01-03-2008
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-01-2011
-01-01-2011
-01-04-2006
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-03-2008
-01-01-2011
-01-01-2007
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-
-Modificaziun
-integraziun
-revisiun totala
-integraziun
-integraziun
-revisiun totala
-integraziun
-midada
-midada
-integraziun
-revisiun totala
-integraziun
-revisiun totala
-integraziun
-revisiun totala
-integraziun
-revisiun totala
-midada
-midada
-midada
-integraziun
-revisiun totala
-midada
-revisiun totala
-revisiun totala
-revisiun totala
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-integraziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-midada
-revisiun totala
-midada
-integraziun
-revisiun totala
-midada dal titel
-midada
-midada
-integraziun
-integraziun
-integraziun
-revisiun totala
-midada
-aboliziun
-midada
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-
-Publicaziun en la CUL
-2015-005
-2010, 2405
-2010, 2405
-2010, 2405
-2010, 2405
-2010, 2405
-2010, 2405
--
-
-19
+25
