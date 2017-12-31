@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "112.11"
 title: "Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/112.11/versions/4356/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/112.11/versions/4758/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15849"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Kantons- und Gemeindebürgerrecht
 
 (Bürgerrechtsgesetz)
 
-Vom 06.06.1993 (Stand 01.01.2015)
+Vom 06.06.1993 (Stand 01.01.2018)
 
 Der Kantonsrat von Solothurn
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### § 3 Grundsatz
 
-<sup>1</sup> Erwerb und Verlust des Kantons- und des Gemeindebürgerrechtes von Gesetzes wegen richten sich nach dem eidgenössischen Bürgerrechtsgesetz vom 29. September 1952 (BüG)[^3], nach dem Schweizerischen Zivilgesetzbuch und nach diesem Gesetz.
+<sup>1</sup> Erwerb und Verlust des Kantons- und des Gemeindebürgerrechtes von Gesetzes wegen richten sich nach dem eidgenössischen Bürgerrechtsgesetz vom 20. Juni 2014 (BüG)[^3], nach dem Schweizerischen Zivilgesetzbuch[^4] und nach diesem Gesetz.\*
 
 ###### § 4 Findelkind
 
@@ -71,7 +71,7 @@ beschliesst:
 
 ###### § 8 Minderjährige und Personen unter umfassender Beistandschaft\*
 
-<sup>1</sup> Minderjährige Personen von mehr als 16 Jahren und Personen unter umfassender Beistandschaft können, mit Einwilligung der gesetzlichen Vertretung, selbständig ein Gesuch um Einbürgerung stellen. Die Voraussetzungen richten sich nach Artikel 34 f. des Bürgerrechtsgesetzes[^4].\*
+<sup>1</sup> Minderjährige Personen von mehr als 16 Jahren und Personen unter umfassender Beistandschaft können, mit Einwilligung der gesetzlichen Vertretung, selbständig ein Gesuch um Einbürgerung stellen.\*
 
 <sup>2</sup> Wenn wichtige Gründe vorliegen, werden Gesuche auch für Unmündige unter 16 Jahren entgegengenommen.
 
@@ -109,13 +109,18 @@ beschliesst:
 
 ###### § 14 Aufnahmevoraussetzungen a) Wohnsitzerfordernis
 
-<sup>1</sup> Ausländische Staatsangehörige können ein Gesuch um Aufnahme in das Kantonsbürgerrecht stellen, wenn sie sechs Jahre im Kanton Wohnsitz hatten, wovon drei Jahre unmittelbar vor der Gesuchstellung.
+<sup>1</sup> Ausländische Staatsangehörige können ein Gesuch um Aufnahme in das Kantonsbürgerrecht stellen, wenn sie mindestens vier Jahre im Kanton Wohnsitz hatten, wovon zwei Jahre unmittelbar vor der Gesuchstellung.\*
 
-<sup>2</sup> Für die Frist von sechs Jahren wird die Zeit, während welcher der Bewerber oder die Bewerberin zwischen dem vollendeten 10. und 20. Altersjahr im Kanton gelebt hat, doppelt gerechnet.
+<sup>2</sup> Für die Frist von vier Jahren wird die Zeit, während welcher der Bewerber oder die Bewerberin zwischen dem vollendeten 8. und 18. Altersjahr im Kanton gelebt hat, doppelt gerechnet.\*
 
-<sup>3</sup> Stellen ausländische Ehegatten sowie durch eingetragene Partnerschaft verbundene Personen ein Gesuch um gemeinsame Einbürgerung und erfüllt der eine die Erfordernisse von Absatz 1 oder 2, so genügt für den andern ein Wohnsitz von insgesamt drei Jahren während der Ehe beziehungsweise eingetragenen Partnerschaft im Kanton, wovon ein Jahr unmittelbar vor der Gesuchstellung. Dies gilt auch für ausländische Gesuchsteller und Gesuchstellerinnen, deren Ehegatte oder deren eingetragener Partner oder eingetragene Partnerin das Schweizer Bürgerrecht bereits besitzt.\*
+<sup>3</sup> Ist der Bewerber oder die Bewerberin eine eingetragene Partnerschaft mit einem Schweizer Bürger oder einer Schweizer Bürgerin eingegangen, so muss sie oder er bei der Gesuchstellung nachweisen, dass er oder sie:\*
 
-<sup>4</sup> Diese Fristen werden nicht unterbrochen, wenn der Bewerber oder die Bewerberin den Wohnsitz für nicht mehr als ein Jahr zur Ausbildung, zur Ausübung des Berufes oder zur Erholung vorübergehend aufgibt.
+- a)\* insgesamt während zwei Jahren im Kanton Solothurn Wohnsitz hatte, wovon mindestens ein Jahr vor der Gesuchstellung; und
+- b)\* seit drei Jahren mit dieser Person in eingetragener Partnerschaft lebt.
+
+<sup>3<sup>bis</sup></sup> Die kürzere Frist nach Absatz 3 Buchstabe a gilt auch für den Fall, dass einer der beiden Partner oder eine der beiden Partnerinnen das Schweizer Bürgerrecht nach der Eintragung der Partnerschaft durch eine Wiedereinbürgerung oder durch eine erleichterte Einbürgerung aufgrund der Abstammung von einem schweizerischen Elternteil erwirbt.\*
+
+<sup>4</sup> Der Wohnsitz in der Schweiz gilt bei der Abreise ins Ausland als aufgegeben, wenn der Ausländer oder die Ausländerin sich bei der zuständigen Behörde abmeldet oder während mehr als sechs Monaten tatsächlich im Ausland lebt. Der Aufenthalt im Ausland oder in einem anderen Kanton für höchstens ein Jahr im Auftrag des Arbeitgebers oder zu Aus- oder Weiterbildungszwecken mit der Absicht auf Rückkehr unterbricht den Wohnsitz jedoch nicht.\*
 
 ###### § 15 b) weitere Voraussetzungen
 
@@ -126,7 +131,11 @@ beschliesst:
 - c) ihren finanziellen Verpflichtungen nachkommen;
 - d) genügende Sprachkenntnisse zur Verständigung mit Behörden, Mitbürgerinnen und Mitbürgern besitzen;
 - e) die mit dem Bürgerrecht verbundenen Rechte und Pflichten kennen und verstehen;
-- f) mit den örtlichen Lebensgewohnheiten vertraut sind.
+- f)\* mit den örtlichen Lebensgewohnheiten vertraut sind und über eine Niederlassungsbewilligung verfügen;
+- g)\* am Wirtschaftsleben oder am Erwerb von Bildung teilnehmen; und
+- h)\* die Integration des Ehemannes oder der Ehefrau, des eingetragenen Partners oder der eingetragenen Partnerin oder der minderjährigen Kinder unter elterlicher Sorge unterstützen und fördern.
+
+<sup>2</sup> Der Situation von Personen, welche die Kriterien gemäss Absatz 1 Buchstaben d, e und g aufgrund einer Behinderung oder Krankheit oder anderen gewichtigen Umständen nicht oder nur unter erschwerten Bedingungen erfüllen können, ist angemessen Rechnung zu tragen.\*
 
 ###### § 15<sup>bis</sup>\* Staatsbürgerliche Kurse
 
@@ -241,6 +250,14 @@ beschliesst:
 
 <sup>3</sup> Beschlüsse des Regierungsrates können innert 10 Tagen mit Beschwerde beim Verwaltungsgericht angefochten werden. Die Überprüfungsbefugnis des Verwaltungsgerichtes gegenüber Beschlüssen des Regierungsrates beschränkt sich auf die Überprüfung von Rechtswidrigkeit und Willkür.
 
+###### § 28<sup>quinquies</sup>\* Aufnahme der Stimmberechtigten
+
+<sup>1</sup> Die Einwohnergemeinden nehmen die Neubürger und Neubürgerinnen sowie die in das Stimm- und Wahlrecht eintretenden Jungbürger und Jungbürgerinnen mit einem Gelöbnis als Stimmberechtigte auf.
+
+<sup>2</sup> Sie können dafür einen besonderen Anlass vorsehen.
+
+<sup>3</sup> Die Teilnahme an der Gelöbnisabnahme oder am besonderen Anlass ist freiwillig.
+
 # 7. Übergangs- und Schlussbestimmungen\*
 
 ###### § 29 Übergangsrecht
@@ -273,6 +290,10 @@ beschliesst:
 
 <sup>1</sup> Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
 
+###### § 34\* Übergangsbestimmung zur Teilrevision vom 10. Mai 2017
+
+<sup>1</sup> Vor dem Inkrafttreten dieses Gesetzes eingereichte Gesuche werden bis zum Entscheid über das Gesuch nach den Bestimmungen des bisherigen Rechts behandelt.
+
 Inkrafttreten am 1. Januar 1994.
 
 GS 92, 776
@@ -301,17 +322,45 @@ GS 92, 776
 | 04.11.2014 | 01.01.2015 | § 27 Abs. 1 | geändert | GS 2014, 55 |
 | 04.11.2014 | 01.01.2015 | § 27 Abs. 2 | eingefügt | GS 2014, 55 |
 | 04.11.2014 | 01.01.2015 | § 27 Abs. 3 | eingefügt | GS 2014, 55 |
+| 10.05.2017 | 01.01.2018 | § 3 Abs. 1 | geändert | GS 2017, 24 |
+| 10.05.2017 | 01.01.2018 | § 8 Abs. 1 | geändert | GS 2017, 24 |
+| 10.05.2017 | 01.01.2018 | § 14 Abs. 1 | geändert | GS 2017, 24 |
+| 10.05.2017 | 01.01.2018 | § 14 Abs. 2 | geändert | GS 2017, 24 |
+| 10.05.2017 | 01.01.2018 | § 14 Abs. 3 | geändert | GS 2017, 24 |
+| 10.05.2017 | 01.01.2018 | § 14 Abs. 3, a) | eingefügt | GS 2017, 24 |
+| 10.05.2017 | 01.01.2018 | § 14 Abs. 3, b) | eingefügt | GS 2017, 24 |
+| 10.05.2017 | 01.01.2018 | § 14 Abs. 3<sup>bis</sup> | eingefügt | GS 2017, 24 |
+| 10.05.2017 | 01.01.2018 | § 14 Abs. 4 | geändert | GS 2017, 24 |
+| 10.05.2017 | 01.01.2018 | § 15 Abs. 1, f) | geändert | GS 2017, 24 |
+| 10.05.2017 | 01.01.2018 | § 15 Abs. 1, g) | eingefügt | GS 2017, 24 |
+| 10.05.2017 | 01.01.2018 | § 15 Abs. 1, h) | eingefügt | GS 2017, 24 |
+| 10.05.2017 | 01.01.2018 | § 15 Abs. 2 | eingefügt | GS 2017, 24 |
+| 10.05.2017 | 01.01.2018 | § 28<sup>quinquies</sup> | eingefügt | GS 2017, 24 |
+| 10.05.2017 | 01.01.2018 | § 34 | eingefügt | GS 2017, 24 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.06.1993 | 01.01.1994 | Erstfassung | GS 92, 776 |
+| § 3 Abs. 1 | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 24 |
 | Titel 3. | 24.09.2006 | 01.01.2006 | geändert | - |
 | § 7 | 28.06.2006 | 01.01.2006 | totalrevidiert | - |
 | § 8 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
 | § 8 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 8 Abs. 1 | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 24 |
+| § 14 Abs. 1 | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 24 |
+| § 14 Abs. 2 | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 24 |
 | § 14 Abs. 3 | 28.06.2006 | 01.01.2006 | geändert | - |
+| § 14 Abs. 3 | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 24 |
+| § 14 Abs. 3, a) | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 24 |
+| § 14 Abs. 3, b) | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 24 |
+| § 14 Abs. 3<sup>bis</sup> | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 24 |
+| § 14 Abs. 4 | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 24 |
+| § 15 Abs. 1, f) | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 24 |
+| § 15 Abs. 1, g) | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 24 |
+| § 15 Abs. 1, h) | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 24 |
+| § 15 Abs. 2 | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 24 |
 | § 15<sup>bis</sup> | 03.09.2008 | 01.01.2009 | totalrevidiert | - |
 | § 23 | 24.09.2006 | 01.01.2006 | aufgehoben | - |
 | § 26 | 28.06.2006 | 01.01.2006 | totalrevidiert | - |
@@ -323,14 +372,16 @@ GS 92, 776
 | § 28<sup>bis</sup> | 04.11.2009 | 01.03.2010 | eingefügt | - |
 | § 28<sup>ter</sup> | 04.11.2009 | 01.03.2010 | eingefügt | - |
 | § 28<sup>quater</sup> | 04.11.2009 | 01.03.2010 | eingefügt | - |
+| § 28<sup>quinquies</sup> | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 24 |
 | Titel 7. | 04.11.2009 | 01.03.2010 | geändert | - |
 | § 32 | 24.09.2006 | 01.01.2006 | eingefügt | - |
 | § 33 | 24.09.2006 | 01.01.2006 | eingefügt | - |
+| § 34 | 10.05.2017 | 01.01.2018 | eingefügt | GS 2017, 24 |
 
 [^1]: BGS 111.1.
 [^2]: SR 210.
 [^3]: SR 141.0.
-[^4]: BGS 112.11.
+[^4]: SR 210.
 [^5]: BGS 114.1.
 [^6]: GS 81, 195.
 [^7]: GS 79, 186.
