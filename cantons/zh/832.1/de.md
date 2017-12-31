@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "832.1"
 title: "Verordnung zum EG KVG"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/127179/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/127184/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22723"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ b. die Gesundheitsdirektion bei Personen gemäss Art. 6 a Abs. 1
 Bst. b und c KVG (Bezügerinnen und Bezüger von Leistungen der
 Arbeitslosenversicherung oder von Renten).
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 1
 
@@ -145,7 +145,7 @@ Wohnsitzstaat der anspruchsberechtigten Person angepasst. Im Ausland erzieltes w
 2 Das quellensteuerpflichtige Einkommen von Versicherten mit
 Wohnsitz in der EU, in Island oder in Norwegen gilt als quellensteuerpflichtiges Einkommen ihrer nicht erwerbstätigen Familienangehörigen.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 3
 
@@ -237,7 +237,7 @@ Beginn des Monats, ab dem die Person die Krankenversicherungsprämien der neuen 
 3 Erhöht sich der Prämienverbilligungsbeitrag gemäss Abs. 2 um
 weniger als Fr. 200 pro Antrag, erfolgt keine Anpassung.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 5
 
@@ -278,10 +278,9 @@ der Prämienübernahmen
 
 § 23. 1 Die Gemeinde erstellt jährlich bis Ende Februar eine Abrechnung über die Prämienübernahmen gemäss § 18 EG KVG und die
 Forderungsübernahme gemäss § 20 dieser Verordnung.
-2 Sie lässt die Abrechnung in sinngemässer Anwendung der §§ 34–
-35 a der Verordnung über den Gemeindehaushalt vom 26. September
-19843 finanztechnisch prüfen. Sie reicht der Gesundheitsdirektion den
-Prüfungsbericht bis Ende Mai ein.
+2 Sie lässt die Abrechnung in sinngemässer Anwendung von §§ 142–
+150 des Gemeindegesetzes vom 20. April 20153 finanztechnisch prüfen.
+§ 145 Abs. 3 findet dabei keine Anwendung. Sie reicht der Gesundheitsdirektion den Prüfungsbericht bis Ende Mai ein.10
 3 Erfolgen die Abrechnung und die Berichterstattung nicht fristgerecht oder entsprechen sie nicht den Anforderungen des Kantons
 und des Bundes, kann der Kanton die Rückvergütung kürzen oder verweigern.
 
@@ -327,7 +326,7 @@ der SVA einzureichen.
 
 OS 68, 478; Begründung siehe ABl 2013-11-22.
 Inkrafttreten: 1. Januar 2014.
-3 LS 133.1.
+3 LS 131.1.
 4 LS 631.1.
 5 LS 832.01.
 6 SR 281.1.
@@ -335,8 +334,10 @@ Inkrafttreten: 1. Januar 2014.
 8 SR 832.102.
 9 Eingefügt durch RRB vom 28. September 2016 (OS 71, 469; ABl 2016-10-07).
 In Kraft seit 1. Januar 2017.
+10 Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 322; ABl 2016-07-15). In Kraft
+seit 1. Januar 2018.
 2
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 7
