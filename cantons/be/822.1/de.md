@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "822.1"
 title: "Gesetz über die Abfälle"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/104509/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/104515/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20048"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Abfälle (Abfallgesetz, AbfG)
-vom 18.06.2003 (Stand 01.07.2008)
+vom 18.06.2003 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 36 Absatz 2 der Kantonsverfassung 1), gestützt auf Artikel 36 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz
@@ -47,15 +47,19 @@ Leistungen des Kantons
 Der Kanton erbringt insbesondere folgende Leistungen:
 a
 b
-c
-
-1)
 
 Gewährleistung und Kontrolle des rechtmässigen Umganges mit Abfällen,
 Beschaffung der Grundlagen für die Planung, Steuerung und den Vollzug
 der Abfallbewirtschaftung,
+c
 Erhebung und Untersuchung der belasteten Standorte sowie Sanierung
 der Altlasten.
+2
+Er setzt sich insbesondere ein für *
+a
+1)
+
+die Gewinnung und Verwendung von Sekundärrohstoffen,
 
 BSG 101.1
 SR 814.01
@@ -64,8 +68,11 @@ SR 814.01
 2)
 
 822.1
+b
 
 2
+
+die Bekämpfung des Litterings.
 
 Art. 4
 Leistungsvereinbarungen und Leistungsverträge des Kantons
@@ -129,15 +136,16 @@ die Abfälle, deren Inhaberinnen oder Inhaber nicht ermittelt werden können ode
 2
 Sie erfüllen diese Entsorgungspflicht, indem sie insbesondere
 a
-b
-c
+b*
+c*
+d*
 
 für den Sammeldienst zu den Entsorgungsanlagen sorgen,
 vorschreiben, dass verwertbare Anteile von Siedlungsabfällen wie Glas,
-Papier, Karton, Metalle und Textilien so weit wie möglich getrennt gesammelt und verwertet werden,
-für die Verwertung von kompostierbaren Abfällen sorgen, sofern diese
-nicht durch die Inhaberinnen oder Inhaber in Garten, Hof oder Quartier
-verwertet werden können.
+Papier, Karton, Metalle, Grünabfälle und Textilien so weit wie möglich getrennt gesammelt und stofflich verwertet werden,
+…
+allein oder gemeinsam mit anderen Gemeinden eine Sammelstelle für getrennt gesammelte Abfälle betreiben oder durch ein privates Unternehmen
+betreiben lassen.
 
 Art. 11
 Entsorgungspflicht des Kantons
@@ -163,37 +171,44 @@ Art. 13
 Entsorgung von Sonderabfällen aus Haushalt und Kleingewerbe
 1
 Der Kanton bezeichnet Rücknahmestellen für kleine Mengen von Sonderabfällen aus dem Haushalt und sorgt für die Entsorgung dieser Abfälle.
-2
-
-Die Gemeinden fördern die Entsorgung kleiner Mengen von Sonderabfällen
-aus Haushalt und Kleingewerbe, indem sie für solche Abfälle regelmässig
-Sammlungen durchführen oder Sammelstellen betreiben.
 
 822.1
 
 4
 
+2
+
+Die Gemeinden fördern die Entsorgung kleiner Mengen von Sonderabfällen
+aus Haushalt und Kleingewerbe, indem sie für solche Abfälle regelmässig
+Sammlungen durchführen oder Sammelstellen betreiben.
 Art. 14
 Bauabfälle
 1
-Wer Bau- und Abbrucharbeiten durchführt, muss die Bauabfälle auf der Baustelle oder, soweit dies betrieblich nicht möglich ist, in einer geeigneten Anlage
-trennen und vorschriftsgemäss entsorgen. Die Entsorgungsnachweise sind
-während drei Jahren aufzubewahren.
+Wer Bauarbeiten durchführt, muss die Bauabfälle vorschriftsgemäss trennen
+und entsorgen. Die Entsorgungsnachweise sind während drei Jahren aufzubewahren. *
 2
 
-Grössere Bau- und Abbrucharbeiten sowie Bau- und Abbrucharbeiten auf belasteten Standorten dürfen erst durchgeführt werden, wenn die Bewilligungsbehörde die Deklaration der Entsorgungswege genehmigt hat.
+Folgende Bauarbeiten dürfen erst durchgeführt werden, wenn die Bewilligungsbehörde das Entsorgungskonzept genehmigt hat: *
+a*
+b*
+c*
+
+grössere Bauarbeiten,
+Bauarbeiten, bei denen Bauabfälle mit umwelt- oder gesundheitsgefährdenden Stoffen zu erwarten sind,
+Bauarbeiten auf belasteten Standorten.
+
 Art. 15
-Tierische Abfälle
+Tierische Nebenprodukte *
 1
-Für tierische Abfälle gelten die Bestimmungen der Verordnung des Bundesrates vom 23. Juni 2004 über die Entsorgung von tierischen Nebenprodukten
-(VTNP1)) und der kantonalen Tierseuchengesetzgebung. *
+Für tierische Nebenprodukte gelten die Bestimmungen der Verordnung des
+Bundesrates vom 25. Mai 2011 über die Entsorgung von tierischen Nebenprodukten (VTNP)1) und der kantonalen Tierseuchengesetzgebung. *
 2
 
-Tierische Abfälle sind entweder den Sammelstellen der Gemeinden oder den
-vom Kanton bezeichneten Entsorgungsbetrieben abzugeben.
+Tierische Nebenprodukte sind entweder den Sammelstellen der Gemeinden
+oder den vom Kanton bezeichneten Entsorgungsbetrieben abzugeben. *
 3
 
-Die Gemeinden betreiben Sammelstellen für tierische Abfälle.
+Die Gemeinden betreiben Sammelstellen für tierische Nebenprodukte. *
 
 Art. 16
 Ausgediente Sachen
@@ -207,6 +222,14 @@ Diese Pflicht obliegt der Gemeinde, wenn die Inhaberinnen oder Inhaber dieser Sa
 Die Absätze 1 und 2 gelten nicht für Abfallanlagen und Betriebe, die über eine
 Bewilligung zur Lagerung solcher Sachen verfügen.
 
+1)
+
+SR 916.441.22
+
+5
+
+822.1
+
 2.4 Abfallanlagen
 Art. 17
 Kantonale Betriebsbewilligung
@@ -217,14 +240,8 @@ Stationäre und mobile Abfallanlagen benötigen eine kantonale Betriebsbewilligu
 Der Kanton erteilt die Betriebsbewilligung, wenn die Gewähr besteht, dass die
 Abfälle umweltverträglich entsorgt werden. Die gesuchstellende Person muss
 über die erforderlichen Anlagen und Fachleute verfügen.
-1)
-
-SR 916.441.22
-
-5
 3
 
-822.1
 Er legt in der Bewilligung insbesondere fest
 
 a
@@ -241,14 +258,14 @@ Er erteilt die Bewilligung für höchstens fünf Jahre.
 Art. 18
 Ausnahmen
 1
-Keine kantonale Betriebsbewilligung benötigen Abfallanlagen,
-a
+Keine kantonale Betriebsbewilligung benötigen *
+a*
 
-die eine Betriebsbewilligung nach der Umweltschutzgesetzgebung des
-Bundes erfordern oder
-b
-die wegen der Menge, der Art oder der Entsorgung der Abfälle die Umwelt
-kaum belasten.
+Abfallanlagen, die eine Betriebsbewilligung nach der Umweltschutzgesetzgebung des Bundes erfordern,
+b * Abfallanlagen, die wegen der Menge, der Art oder der Entsorgung der Abfälle die Umwelt kaum belasten,
+c * Betriebe, die ihre eigenen explosiven Produktionsrückstände gemäss dem
+Bundesgesetz vom 25. März 1977 über explosionsgefährliche Stoffe
+(Sprengstoffgesetz, SprstG)1) vernichten.
 2
 Der Regierungsrat bestimmt die bewilligungsfreien Abfallanlagen nach Absatz
 1 Buchstabe b.
@@ -262,6 +279,22 @@ bedürfen, holt die Bewilligungsbehörde einen Fachbericht des Kantons ein.
 
 Die Gesuchstellerin oder der Gesuchsteller hat mit den Gesuchsunterlagen in
 der Regel eine Voruntersuchung einzureichen.
+1)
+
+SR 941.41
+
+822.1
+
+6
+
+3a Schiessanlagen *
+Art. 19a *
+1
+Schiessanlagen, die nicht einem überwiegend gewerblichen Zweck dienen,
+werden nach dem 31. Dezember 2020 gesperrt, wenn sie nicht mit einem Kugelfangsystem ausgestattet sind, das dem Stand der Technik entspricht.
+2
+
+Ausgenommen sind Schiessanlagen, die die Voraussetzungen für Bundesbeiträge nach Artikel 32e USG1) erfüllen.
 
 4 Finanzierung
 Art. 20
@@ -277,21 +310,50 @@ Herrenlose Abfälle
 1
 Können die Inhaberinnen oder Inhaber der Abfälle nicht ermittelt werden oder
 sind sie zahlungsunfähig, trägt das Gemeinwesen, welchem der Vollzug in Bezug auf diese Abfälle obliegt, die Kosten der Entsorgung.
+Art. 22
+Tierische Nebenprodukte *
+1
+Die Kosten, die dem Kanton für die Entsorgung von tierischen Nebenprodukten entstehen, werden den Sammelstellen der Gemeinden im Verhältnis zu den
+jährlichen Abfallmengen auferlegt, die aus dem Einzugsgebiet der Sammelstellen den Entsorgungsbetrieben abgegeben werden. *
+Art. 23
+
+Belastete Standorte
+1. Ausfallkosten *
+1
+Der Kanton trägt die Kosten für die Untersuchung, Überwachung und Sanierung belasteter Standorte, wenn die Verursacherinnen und Verursacher nicht
+ermittelt werden können oder zahlungsunfähig sind. *
+Art. 23a * 2. Übermässige finanzielle Belastung
+1
+Der Kanton trägt die Kosten für die Untersuchung, Überwachung und Sanierung von Gemeindedeponien, soweit diese Kosten die Gemeinde finanziell
+übermässig belasten.
+
+1)
+
+SR 814.01
+
+7
+2
 
 822.1
+Gemeindedeponien im Sinne von Absatz 1 sind Standorte,
 
-6
+a
 
-Art. 22
-Tierische Abfälle
+auf denen zu einem wesentlichen Teil Siedlungsabfälle abgelagert worden
+sind und
+b
+auf die seit dem 1. Februar 2001 keine Abfälle mehr gelangt sind.
+3
+Der Regierungsrat regelt durch Verordnung, in welchen Fällen die Kosten die
+Gemeinde finanziell übermässig belasten. Er definiert dazu einen Schwellenwert, der insbesondere die Bevölkerungszahl und die Steuerkraft berücksichtigt.
+Art. 23b * 3. Gesetzliches Grundpfandrecht
 1
-Die Kosten, die dem Kanton für die Entsorgung der tierischen Abfälle entstehen, werden den Sammelstellen der Gemeinden im Verhältnis zu den jährlichen Abfallmengen auferlegt, die aus dem Einzugsgebiet der Sammelstellen
-den Entsorgungsbetrieben abgegeben werden.
-Art. 23
-Belastete Standorte
-1
-Der Kanton trägt die Kosten für die Untersuchung von belasteten Standorten
-und für die Sanierung von Altlasten, wenn die Verursacherinnen oder Verursacher nicht ermittelt werden können oder zahlungsunfähig sind.
+Für Forderungen, die dem Kanton aus der Untersuchung, Überwachung und
+Sanierung eines belasteten Standorts gegenüber den Eigentümerinnen
+und Eigentümern des betroffenen Grundstücks entstehen, besteht zu seinen
+Gunsten ein gesetzliches Grundpfandrecht im Sinne von Artikel 109 Absatz 1
+Buchstabe h des Gesetzes vom 28. Mai 1911 betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches (EG ZGB)1).
 Art. 24
 Sicherheitsleistung
 1
@@ -314,25 +376,29 @@ Die Sicherheitsleistung darf die voraussichtlichen Entsorgungskosten nicht
 Art. 25
 Abfallabgabe
 1
-Die Betreiberinnen und Betreiber von Anlagen zur Verbrennung von Siedlungsabfällen und von Reaktordeponien bezahlen dem Kanton eine Abfallabgabe.
+Die Betreiberinnen und Betreiber von Anlagen zur Behandlung von Siedlungsabfällen und von Deponien des Typs E bezahlen dem Kanton eine Abfallabgabe. *
+
+1)
+
+BSG 211.1
+
+822.1
+
+8
+
 2
 
-Die Abfallabgabe beträgt fünf Franken pro Tonne angelieferter Abfälle. *
-
+Die Abfallabgabe beträgt mindestens fünf Franken und höchstens zehn Franken pro Tonne angelieferter Abfälle. Der Regierungsrat bestimmt die Höhe
+durch Verordnung. *
 3
 
-Sie ist auch geschuldet, wenn die Inhaberinnen oder Inhaber die Abfälle in
-Anlagen entsorgen, die sich nicht im Kanton Bern befinden. Der Kanton vereinbart soweit notwendig mit den Betreiberinnen oder Betreibern dieser Anlagen,
-dass sie die Abfallabgabe direkt beziehen.
+Die Abfallabgabe ist auch geschuldet, wenn die Inhaberinnen und Inhaber die
+Abfälle in Anlagen entsorgen, die sich nicht im Kanton Bern befinden. Der
+Kanton vereinbart soweit notwendig mit den Betreiberinnen und Betreibern dieser Anlagen, dass sie die Abfallabgabe direkt beziehen. *
 4
 
 Die Abgabepflichtigen stellen dem Kanton die nötigen Unterlagen und Beweismittel zur Verfügung, die zur Überprüfung der Angaben erforderlich sind.
 Der Kanton ist berechtigt, Kontrollen durchzuführen.
-
-7
-
-822.1
-
 5
 
 Der Regierungsrat kann Vorschriften erlassen oder Verträge abschliessen mit
@@ -347,29 +413,40 @@ Der Abfallfonds ist eine vom Kanton geführte Spezialfinanzierung.
 
 3
 
-Der Bestand des Abfallfonds beträgt höchstens fünf Millionen Franken. *
+…*
 
 4
 
-Die Mittel des Abfallfonds sind zu verzinsen und die Zinsen sind dem Abfallfonds gutzuschreiben.
+Die Mittel des Abfallfonds sind zu verzinsen, und die Zinsen sind dem Abfallfonds gutzuschreiben. *
 Art. 27
 Verwendung der Mittel aus dem Abfallfonds
 1
 Mit den Mitteln aus dem Abfallfonds werden finanziert:
 a
+b*
+c
+d*
+e*
 
 Untersuchungen, Planungen und Informationsmassnahmen des Kantons
 auf dem Gebiet der Abfallentsorgung, soweit sie der umweltgerechten
 Entsorgung und der Verminderung der Abfallmenge dienen,
-b
-die Kosten des Kantons für die Entsorgung der Abfälle nach Artikel 11
-Buchstabe b, Artikel 13 Absatz 1 und Artikel 21,
-c
+die Kosten des Kantons für die Entsorgung der Abfälle nach Artikel 11 Absatz 1 Buchstabe b, Artikel 13 Absatz 1 und Artikel 21 Absatz 1,
 die Kosten des Kantons, die für die Verwaltung des Abfallfonds, den
 Vollzug der Vorschriften über die belasteten Standorte, die Abfallplanung,
 -koordination und -erhebung entstehen,
-d
-die Untersuchung von belasteten Standorten und die Sanierung von Altlasten, wenn die Verursacherinnen oder Verursacher nicht ermittelt werden können oder zahlungsunfähig sind.
+die Untersuchung, Überwachung und Sanierung belasteter Standorte,
+wenn die Verursacherinnen und Verursacher nicht ermittelt werden können oder zahlungsunfähig sind,
+die Untersuchung, Überwachung und Sanierung von Gemeindedeponien,
+soweit diese Kosten die Gemeinde finanziell übermässig belasten,
+
+9
+
+822.1
+
+f*
+
+die Kosten des Kantons für die Unterstützung der Gemeinden bei der Planung gemeinsamer Sammelstellen für getrennt gesammelte Abfälle.
 2
 Aus dem Abfallfonds finanziert wird zudem die Mehrwertsteuer, die auf der
 Abfallabgabe erhoben und von den Abgabepflichtigen geschuldet wird.
@@ -380,10 +457,6 @@ Die Gemeinden finanzieren ihre Aufgaben mit Gebühren.
 2
 
 Die Ausgestaltung der Gebühren erfolgt nach den Grundsätzen des USG.
-
-822.1
-
-8
 
 5 Vollzug
 5.1 Zuständigkeiten
@@ -398,15 +471,13 @@ Kanton obliegt.
 Sie vollziehen insbesondere die Vorschriften über
 
 a
-b
-c
-d
-e
-
 die Siedlungsabfälle (Art. 10)
+b
 kleine Mengen von Sonderabfällen (Art. 13 Abs. 2),
+c
 die Bauabfälle (Art. 14),
-die tierischen Abfälle (Art. 15),
+d * die tierischen Nebenprodukte (Art. 15),
+e
 die ausgedienten Sachen (Art. 16).
 3
 Sie treffen die erforderlichen Massnahmen, sofern nicht der Kanton dafür zuständig ist.
@@ -425,14 +496,19 @@ Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion vollzieht dieses
 Sie vollzieht insbesondere die Vorschriften über
 
 a*
+
+den Verkehr mit Abfällen mit Ausnahme der herrenlosen Sonderabfälle,
+die nicht aus Betrieben stammen (Art. 11 Bst. b), und der kleinen Mengen
+von Sonderabfällen, welche die Gemeinden entsorgen (Art. 13 Abs. 2),
+
+822.1
 b
 c
 d
 e
 
-den Verkehr mit Abfällen mit Ausnahme der herrenlosen Sonderabfälle,
-die nicht aus Betrieben stammen (Art. 11 Bst. b), und der kleinen Mengen
-von Sonderabfällen, welche die Gemeinden entsorgen (Art. 13 Abs. 2),
+10
+
 die Abfallanlagen,
 die belasteten Standorte,
 die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte,
@@ -443,11 +519,6 @@ Art. 31
 1
 Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion beaufsichtigt
 den Vollzug dieses Gesetzes durch die Gemeinden.
-
-9
-
-822.1
-
 2
 
 Vernachlässigt eine Gemeinde trotz Mahnung ihre Vollzugspflichten und werden dadurch öffentliche Interessen gefährdet, so kann an ihrer Stelle der
@@ -481,6 +552,15 @@ Herstellung des rechtmässigen Zustandes
 1
 Stellt die Behörde eine Missachtung einer vollstreckbaren Verfügung oder
 eine andere Rechtswidrigkeit fest, verfügt sie die Schaffung oder Wiederherstellung des rechtmässigen Zustandes.
+
+1)
+
+BSG 155.21
+
+11
+
+822.1
+
 Art. 35
 
 Übertragung von kantonalen Aufgaben an Private und Institutionen
@@ -488,19 +568,13 @@ Art. 35
 Der Kanton kann durch öffentlich-rechtlichen Vertrag seine Aufgaben an Private und Institutionen ausserhalb der Verwaltung übertragen.
 2
 
-a
+Er kann insbesondere übertragen
+
+a*
 b
 
-1)
-
-Er kann insbesondere übertragen
-die Entsorgung tierischer Abfälle an geeignete Entsorgungsbetriebe,
+die Entsorgung von tierischen Nebenprodukten an geeignete Entsorgungsbetriebe,
 das Einziehen der Abfallabgabe nach Artikel 25 durch Anlagebetreiberinnen oder Anlagebetreiber ausserhalb des Kantons.
-BSG 155.21
-
-822.1
-
-10
 
 Art. 36
 Verordnung des Regierungsrates
@@ -513,8 +587,7 @@ die Entsorgung von Sonderabfällen aus Haushalt und Kleingewerbe (Art.
 13 Abs. 1 und 2),
 b
 die Entsorgung von Bauabfällen (Art. 14),
-c
-die Entsorgung von tierischen Abfällen (Art. 15 und 22),
+c * die Entsorgung von tierischen Nebenprodukten (Art. 15 und 22),
 d
 die Entsorgung von ausgedienten Sachen (Art. 16),
 e
@@ -526,7 +599,7 @@ die Sicherheitsleistung (Art. 24),
 h
 die Abfallabgabe und den Abfallfonds (Art. 25 und 26).
 2
-Der Regierungsrat kann diese Befugnisse an die zuständige Direktion übertragen.
+Er kann diese Befugnisse an die zuständige Direktion übertragen. *
 
 5.3 Strafbestimmungen
 Art. 37
@@ -534,37 +607,38 @@ Straftatbestände
 1
 Wenn die Widerhandlung nicht einen Straftatbestand des Bundesrechts erfüllt, wird mit Busse bis 40'000 Franken bestraft, wer vorsätzlich
 a
-b
-
-c
-d
-e
-f
-g
 
 Abfälle ausserhalb von Abfallanlagen oder Sammelstellen zurücklässt,
 wegwirft oder ablagert,
+a1 * Abfälle aus Haushalten oder Betrieben in öffentlichen Abfallbehältern des
+Kantons entsorgt,
+b
 Abfälle, die für den Bestand, den Betrieb oder die Umweltauswirkungen
 von Kanalisationen, Abwasser- oder Abfallanlagen schädlich sind und die
 in diesen Anlagen nicht angenommen werden dürfen, in diese Anlagen
 abgibt,
-dauernde Brandplätze errichtet oder betreibt und dadurch übermässige
-Immissionen entstehen lässt,
-den Entsorgungsnachweis nach Artikel 14 nicht während der vorgeschriebenen Zeit aufbewahrt,
-eine ausgediente Sache nach Artikel 16 nicht innert der vorgeschriebenen
-Zeit entsorgt,
-Abfallanlagen, die einer Betriebsbewilligung bedürfen, ohne Bewilligung
-betreibt (Art. 17 und 18),
-dem Kanton die zur Erhebung der Abfallabgabe notwendigen Angaben
-über die Abfallmengen nicht oder in unzutreffender Weise vermittelt (Art.
-25 Abs. 4),
-
-11
 
 822.1
 
-h
+12
 
+c
+
+dauernde Brandplätze errichtet oder betreibt und dadurch übermässige
+Immissionen entstehen lässt,
+d
+den Entsorgungsnachweis nach Artikel 14 nicht während der vorgeschriebenen Zeit aufbewahrt,
+e
+eine ausgediente Sache nach Artikel 16 nicht innert der vorgeschriebenen
+Zeit entsorgt,
+f
+Abfallanlagen, die einer Betriebsbewilligung bedürfen, ohne Bewilligung
+betreibt (Art. 17 und 18),
+g
+dem Kanton die zur Erhebung der Abfallabgabe notwendigen Angaben
+über die Abfallmengen nicht oder in unzutreffender Weise vermittelt (Art.
+25 Abs. 4),
+h
 gestützt auf dieses Gesetz und seine Ausführungsvorschriften erlassene
 und vollstreckbare Verfügungen, deren Auflagen oder Bedingungen nicht
 einhält.
@@ -596,6 +670,16 @@ Art. 40
 Änderung eines Erlasses
 1
 Das Gesetz vom 16. November 1989 zur Reinhaltung der Luft (Lufthygiene gesetz2)) wird wie folgt geändert:
+1)
+2)
+
+SR 313.0
+BSG 823.1
+
+13
+
+822.1
+
 Art. 41
 Aufhebung von Erlassen
 1
@@ -611,16 +695,8 @@ Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-1)
-2)
-
-SR 313.0
-BSG 823.1
-
-822.1
 Bern, 18. Juni 2003
 
-12
 Im Namen des Grossen Rates
 Der Präsident: Rychiger
 Der Vizestaatsschreiber: Krähenbühl
@@ -629,9 +705,9 @@ RRB Nr. 421 vom 11. Februar 2004:
 Inkraftsetzung auf den 1. Juni 2004
 Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 1. Oktober 2003
 
-13
-
 822.1
+
+14
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -641,6 +717,42 @@ Beschluss
 03.09.2007
 03.09.2007
 03.09.2007
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
 
 Inkrafttreten
 01.06.2004
@@ -649,6 +761,42 @@ Inkrafttreten
 01.07.2008
 01.07.2008
 01.07.2008
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -657,12 +805,84 @@ Art. 17 Abs. 1
 Art. 25 Abs. 2
 Art. 26 Abs. 3
 Art. 30 Abs. 2, a
+Art. 3 Abs. 2
+Art. 10 Abs. 2, b
+Art. 10 Abs. 2, c
+Art. 10 Abs. 2, d
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 2, a
+Art. 14 Abs. 2, b
+Art. 14 Abs. 2, c
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 18 Abs. 1
+Art. 18 Abs. 1, a
+Art. 18 Abs. 1, b
+Art. 18 Abs. 1, c
+Titel 3a
+Art. 19a
+Art. 22
+Art. 22 Abs. 1
+Art. 23
+Art. 23 Abs. 1
+Art. 23a
+Art. 23b
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 25 Abs. 3
+Art. 26 Abs. 3
+Art. 26 Abs. 4
+Art. 27 Abs. 1, b
+Art. 27 Abs. 1, d
+Art. 27 Abs. 1, e
+Art. 27 Abs. 1, f
+Art. 29 Abs. 2, d
+Art. 35 Abs. 2, a
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 
@@ -673,48 +893,318 @@ BAG-Fundstelle
 08-50
 08-50
 08-50
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+
+15
+Beschluss
+22.03.2017
+22.03.2017
+22.03.2017
+
+822.1
+Inkrafttreten
+01.01.2018
+01.01.2018
+01.01.2018
+
+Element
+Art. 36 Abs. 1, c
+Art. 36 Abs. 2
+Art. 37 Abs. 1, a1
+
+Änderung
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+17-049
+17-049
+17-049
 
 822.1
 
-14
+16
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3 Abs. 2
+Art. 10 Abs. 2, b
+Art. 10 Abs. 2, c
+Art. 10 Abs. 2, d
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 2, a
+Art. 14 Abs. 2, b
+Art. 14 Abs. 2, c
+Art. 15
 Art. 15 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
 Art. 17 Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 1, a
+Art. 18 Abs. 1, b
+Art. 18 Abs. 1, c
+Titel 3a
+Art. 19a
+Art. 22
+Art. 22 Abs. 1
+Art. 23
+Art. 23 Abs. 1
+Art. 23a
+Art. 23b
+Art. 25 Abs. 1
 Art. 25 Abs. 2
+Art. 25 Abs. 2
+Art. 25 Abs. 3
 Art. 26 Abs. 3
+Art. 26 Abs. 3
+Art. 26 Abs. 4
+Art. 27 Abs. 1, b
+Art. 27 Abs. 1, d
+Art. 27 Abs. 1, e
+Art. 27 Abs. 1, f
+Art. 29 Abs. 2, d
 Art. 30 Abs. 2, a
+Art. 35 Abs. 2, a
 
 Beschluss
 18.06.2003
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
 03.09.2007
+22.03.2017
+22.03.2017
+22.03.2017
 03.09.2007
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
 03.09.2007
+22.03.2017
+22.03.2017
 03.09.2007
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
 03.09.2007
+22.03.2017
 
 Inkrafttreten
 01.06.2004
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.07.2008
+01.01.2018
+01.01.2018
+01.01.2018
 01.07.2008
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.07.2008
+01.01.2018
+01.01.2018
 01.07.2008
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.07.2008
+01.01.2018
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+aufgehoben
+eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
 
 BAG-Fundstelle
 04-14
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
 08-50
+17-049
+17-049
+17-049
 08-50
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
 08-50
+17-049
+17-049
 08-50
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
+17-049
 08-50
+17-049
+
+17
+Element
+Art. 36 Abs. 1, c
+Art. 36 Abs. 2
+Art. 37 Abs. 1, a1
+
+822.1
+Beschluss
+22.03.2017
+22.03.2017
+22.03.2017
+
+Inkrafttreten
+01.01.2018
+01.01.2018
+01.01.2018
+
+Änderung
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+17-049
+17-049
+17-049
