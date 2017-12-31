@@ -4,8 +4,8 @@ sr: "412.101.222.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/592"
 title: "Ordinanza della SEFRI del 6 agosto 2015 sulla formazione professionale di base Costruttrice nautica/Costruttore nautico con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/592/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2015-592-20160101-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/592/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2015-592-20180101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Costruttrice nautica/Costruttore nautico <br>con attestato federale di capacità (AFC)
 
-del 6 agosto 2015 (Stato 1° gennaio 2016)
+del 6 agosto 2015 (Stato 1° gennaio 2018)
 
 | 30405 | Costruttrice nautica AFC/Costruttore nautico AFC Bootbauerin EFZ/Bootbauer EFZ Constructrice de bateaux CFC/Constructeur de bateaux CFC |
 |---|---|
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con la Segreteria di Stato dell’economia (SECO),
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^1] sulla formazione professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione <br>professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla <br>protezione dei giovani lavoratori (OLL 5);
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:*[^4]*
 
 # Sezione 1: Oggetto e durata
 
@@ -97,29 +97,21 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 5
+###### Art. 5[^5]
 
-<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi) in questi tre settori.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup>
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
-In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività qui di seguito elencate:
-
-- a. lavori che espongono i giovani a effetti fisici pericolosi per la salute, segnatamente lavori che implicano una forte esposizione al rumore o urti e vibrazioni;
-- b. lavori che espongono i giovani ad agenti chimici pericolosi per la salute (sostanze), contrassegnati con una delle seguenti frasi R secondo l’ordinanza del 18 maggio 2005<sup>[^4]</sup> sui prodotti chimici: R39, R40, R42, R43, R45, R46, R48, R60 e R61;
-- c. lavori con macchine, equipaggiamenti o attrezzi che presentano rischi di infortuni che presumibilmente i giovani, per mancanza di sicurezza o per scarsa esperienza o formazione, non possono riconoscere o evitare;
-- d. lavori che comportano un notevole pericolo d’incendio, di esplosione o d’infortunio;
-- e. lavori che si effettuano ad altezze pericolose.
-
-<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone vengano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate nel piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Durata della formazione in ciascun luogo di formazione e lingua d’insegnamento
 
-###### Art. 6 Formazione professionale pratica in azienda e in luoghi <br>di formazione equivalenti
+###### Art. 6 Formazione professionale pratica in azienda e in luoghi di formazione equivalenti
 
 La formazione professionale pratica in azienda comprende in media quattro giorni alla settimana per tutta la durata della formazione professionale di base.
 
@@ -142,7 +134,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorni
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>4</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
 
@@ -209,14 +201,9 @@ Il piano di formazione:
   - 3. il livello richiesto per la professione;
 - b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione.
 
-<sup>3</sup>
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^7]
 
-Al piano di formazione sono allegati:
-
-- a. l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione;
-- b. le misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
-
-# Sezione 6: Requisiti minimi per i formatori e numero massimo di persone <br>in formazione in azienda
+# Sezione 6: Requisiti minimi per i formatori e numero massimo di persone in formazione in azienda
 
 ###### Art. 11 Requisiti professionali minimi richiesti ai formatori
 
@@ -283,7 +270,7 @@ Le scuole professionali documentano le prestazioni delle persone in formazione n
 
 Nelle procedure di qualificazione occorre dimostrare di aver acquisito le competenze operative di cui all’articolo 4.
 
-###### Art. 18 Durata e svolgimento della procedura di qualificazione <br>con esame finale
+###### Art. 18 Durata e svolgimento della procedura di qualificazione con esame finale
 
 <sup>1</sup>
 
@@ -310,7 +297,7 @@ Nella procedura di qualificazione con esame finale vengono esaminate, nel modo i
 | 5 | Esecuzione di interventi di progettazione, controllo e manutenzione | 90 min. |  | 20 % |
 | 6 | Campi di competenze operative 1-5 combinati (colloquio professionale) |  | 45 min. | 20 % |
 
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -415,8 +402,8 @@ Essa svolge in particolare i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 15 novembre 2001[^7] concernente il tirocinio e l’esame finale di tirocinio Costruttore nautico/Costruttrice nautica;
-- b. il programma del 15 novembre 2001[^8] per l’insegnamento professionale Costruttore nautico/Costruttrice nautica.
+- a. il regolamento del 15 novembre 2001[^9] concernente il tirocinio e l’esame finale di tirocinio Costruttore nautico/Costruttrice nautica;
+- b. il programma del 15 novembre 2001[^10] per l’insegnamento professionale Costruttore nautico/Costruttrice nautica.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 1° ottobre 2003 concernente i corsi d’introduzione per costruttori nautici.
 
@@ -435,8 +422,10 @@ Sono abrogati:
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 822.115
-[^4]: RS 813.11
-[^5]: RS 412.101.241
+[^4]: Nuovo testo giusta il n. I 163 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta il n. II 163 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^6]: RS 412.101.241
-[^7]: FF 2002 975
-[^8]: FF 2002 975
+[^7]: Nuovo testo giusta il n. III 34 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^8]: RS 412.101.241
+[^9]: FF 2002 975
+[^10]: FF 2002 975
