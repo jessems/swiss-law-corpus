@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/11/4"
 title: "Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben"
 lang: "de"
-version: "2015-10-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/4/versions/1812/show_as_json"
+version: "2018-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/4/versions/1983/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7028"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VII D/11/4
 
 Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben \*
 
-Vom 16.12.1985 (Stand 01.10.2015)
+Vom 16.12.1985 (Stand 01.01.2018)
 
 Der Regierungsrat,
 
@@ -26,6 +26,8 @@ beschliesst:
 ###### Art. 1a \* Strassenverkehrs- und Schifffahrtsamt
 
 <sup>1</sup> Das Strassenverkehrs- und Schifffahrtsamt (Amt) ist die kantonale Strassenverkehrsbehörde.
+
+<sup>2</sup> Bei Ausnahmen für das Befahren von Waldstrassen bleiben die Zuständigkeiten gemäss Artikel 11 des Einführungsgesetzes zum Bundesgesetz über den Wald vorbehalten. \*
 
 ###### Art. 1b \* Kantonspolizei als Ausnahmebewilligungsbehörde
 
@@ -227,6 +229,7 @@ SBE II/10 468
 | 21.03.2006 | 07.05.2006 | Art. 28 Abs. 1 | geändert | SBE IX/7 376 |
 | 21.03.2006 | 07.05.2006 | Titel 6. | eingefügt | SBE IX/7 376 |
 | 21.03.2006 | 07.05.2006 | Art. 29 Abs. 1 | geändert | SBE IX/7 376 |
+| 03.05.2015 | 01.01.2018 | Art. 1a Abs. 2 | eingefügt | SBE 2017 32 |
 | 15.09.2015 | 01.10.2015 | Titel 5a. | eingefügt | SBE 2015 39 |
 | 15.09.2015 | 01.10.2015 | Art. 28a | eingefügt | SBE 2015 39 |
 
@@ -238,6 +241,7 @@ SBE II/10 468
 | Erlasstitel | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 376 |
 | Titel 1. | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 376 |
 | Art. 1a | 21.03.2006 | 07.05.2006 | eingefügt | SBE IX/7 376 |
+| Art. 1a Abs. 2 | 03.05.2015 | 01.01.2018 | eingefügt | SBE 2017 32 |
 | Art. 1b | 21.03.2006 | 07.05.2006 | eingefügt | SBE IX/7 376 |
 | Titel 2. | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 376 |
 | Art. 10 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 376 |
