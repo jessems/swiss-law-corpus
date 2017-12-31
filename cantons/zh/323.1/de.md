@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "323.1"
 title: "Verordnung über die Gebühren, Auslagen und Entschädigungen der Strafverfolgungsbehörden"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/323.1-075.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/323.1-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21918"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,9 +16,7 @@ Verordnung über die Gebühren, Auslagen und Entschädigungen der Strafverfolgun
 
 Der Regierungsrat,
 
-gestützt auf § 63 Abs. 1 des Gemeindegesetzes vom 6. Juni 1926 (GG)[^3], § 199 Abs. 2 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010 (GOG)[^4]
-
-und Art. 424 der Strafprozessordnung vom 5. Oktober 2007 (StPO)[^5][^6]
+gestützt auf § 199 Abs. 2 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010 (GOG)[^3] und Art. 424 der Strafprozessordnung vom 5. Oktober 2007 (StPO)[^4][^5]
 
 beschliesst:
 
@@ -31,7 +29,7 @@ Diese Verordnung gilt für folgende Strafverfolgungsbehörden:
 - a. Staatsanwaltschaften und Oberstaatsanwaltschaft,
 - b. Jugendanwaltschaften und Oberjugendanwaltschaft,
 - c. Statthalterämter,
-- d. [^7] Übertretungsstrafbehörden der Gemeinden.
+- d. [^6] Übertretungsstrafbehörden der Gemeinden.
 
 # B. Gebühren
 
@@ -62,8 +60,8 @@ Sieht diese Verordnung nichts Abweichendes vor, beträgt die Gebühr für Entsch
   - 1. Übertretungen Fr. 80 bis 1 500
   - 2. Verbrechen und Vergehen Fr. 150 bis 20 000
 - c. die Nichtanhandnahme einer Untersuchung Fr. 50 bis 5 000
-- d. mit einer Anklageerhebung oder einem Antrag gemäss Art. 374 StPO[^5] abgeschlossene Untersuchungen Fr. 300 bis 30 000
-- e. selbstständige Einziehungsverfahren nach Art. 376–378 StPO[^5] Fr. 50 bis 15 000
+- d. mit einer Anklageerhebung oder einem Antrag gemäss Art. 374 StPO[^4] abgeschlossene Untersuchungen Fr. 300 bis 30 000
+- e. selbstständige Einziehungsverfahren nach Art. 376–378 StPO[^4] Fr. 50 bis 15 000
 
 <sup>2</sup> Die Staatsanwaltschaften setzen die Gebühr nach Abs. 1 lit. d zuhanden des Gerichts fest.
 
@@ -80,13 +78,13 @@ Sieht diese Verordnung nichts Abweichendes vor, beträgt die Gebühr für Entsch
 - c. die Nichtanhandnahme einer Untersuchung Fr. 30 bis 300
 - d. mit einer Anklageerhebung abgeschlossene Untersuchungen gegen Jugendliche wegen Straftaten, die sie
   - 1. vor dem vollendeten 15. Altersjahr begangen haben Fr. 50 bis 1 600
-- 2. nach dem vollendeten 15. Altersjahr begangen haben Fr. 100 bis 3 000
+  - 2. nach dem vollendeten 15. Altersjahr begangen haben Fr. 100 bis 3 000
 
 <sup>2</sup> Wird die beschuldigte Person auch wegen Straftaten verfolgt, die sie nach Vollendung des 18. Altersjahrs verübt haben soll, richtet sich die Gebühr nach § 4.
 
 <sup>3</sup> Die Jugendanwaltschaften setzen die Gebühr nach Abs. 1 lit. d und Abs. 2 in Verbindung mit § 4 Abs. 1 lit. d zuhanden des Gerichts fest.
 
-###### § 6[^6] Gebühren der Übertretungsstrafbehörden
+###### § 6[^7] Gebühren der Übertretungsstrafbehörden
 
 <sup>1</sup> Die Gebühren der Übertretungsstrafbehörden gemäss § 1 lit. c und d betragen für:
 
@@ -125,7 +123,7 @@ Sieht diese Verordnung nichts Abweichendes vor, beträgt die Gebühr für Entsch
 
 <sup>1</sup> Die Auslagen für Vorladungen, die Telekommunikation sowie die Ausfertigung und Zustellung von Entscheiden sind in den Gebühren enthalten.
 
-<sup>2</sup> Andere Auslagen gemäss Art. 422 Abs. 2 StPO[^5], auch diejenigen der Polizei, werden unter Vorbehalt von § 7 gesondert verrechnet. Die Strafverfolgungsbehörden reichen dem Gericht mit der Anklageerhebung eine Aufstellung ihrer Auslagen ein.
+<sup>2</sup> Andere Auslagen gemäss Art. 422 Abs. 2 StPO[^4], auch diejenigen der Polizei, werden unter Vorbehalt von § 7 gesondert verrechnet. Die Strafverfolgungsbehörden reichen dem Gericht mit der Anklageerhebung eine Aufstellung ihrer Auslagen ein.
 
 ###### § 10 Zeugen und Auskunftspersonen
 
@@ -147,7 +145,7 @@ Sieht diese Verordnung nichts Abweichendes vor, beträgt die Gebühr für Entsch
 
 ###### § 12
 
-<sup>1</sup> Die von den Strafverfolgungsbehörden gemäss § 1 lit. a und b auferlegten Gebühren und Auslagen sowie die von ihnen verfügten Ordnungsbussen nach der Strafprozessordnung[^5] und der Jugendstrafprozessordnung[^10] vom 20. März 2009 werden von der zentralen Inkassostelle am Obergericht bezogen.
+<sup>1</sup> Die von den Strafverfolgungsbehörden gemäss § 1 lit. a und b auferlegten Gebühren und Auslagen sowie die von ihnen verfügten Ordnungsbussen nach der Strafprozessordnung[^4] und der Jugendstrafprozessordnung[^10] vom 20. März 2009 werden von der zentralen Inkassostelle am Obergericht bezogen.
 
 <sup>2</sup> Die Verordnung des Obergerichts über das Rechnungswesen der Bezirksgerichte und des Obergerichts sowie über das zentrale Inkasso vom 9. April 2003[^11] gilt analog. Die gemäss § 5 der Verordnung zuständige Stelle entscheidet auch über Gesuche um nachträglichen Erlass der durch die Strafverfolgungsbehörden auferlegten Kosten.
 
@@ -165,13 +163,15 @@ Zur einheitlichen Bemessung der Gebühren erlässt die Direktion der Justiz und 
 
 [^1]: OS 65, 906; Begründung siehe ABl 2010, 2630.
 [^2]: Inkrafttreten: 1. Januar 2011.
-[^3]: LS 131.1.
-[^4]: LS 211.1.
-[^5]: SR 312.0.
-[^6]: Fassung gemäss RRB vom 21. September 2011 (OS 66, 819; ABl 2011, 2772). In Kraft seit 1. Januar 2012.
-[^7]: Eingefügt durch RRB vom 21. September 2011 (OS 66, 819; ABl 2011, 2772). In Kraft seit 1. Januar 2012.
+[^3]: LS 211.1.
+[^4]: SR 312.0.
+[^5]: Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 314; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^6]: Eingefügt durch RRB vom 21. September 2011 (OS 66, 819; ABl 2011, 2772). In Kraft seit 1. Januar 2012.
+[^7]: Fassung gemäss RRB vom 21. September 2011 (OS 66, 819; ABl 2011, 2772). In Kraft seit 1. Januar 2012.
 [^8]: LS 170.41.
 [^9]: LS 211.12.
 [^10]: SR 312.1.
 [^11]: LS 211.14.
 [^12]: Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 499; ABl 2011, 1810). In Kraft seit 1. Januar 2012.
+[^13]: LS 131.1.
+[^14]: Fassung gemäss RRB vom 21. September 2011 (OS 66, 819; ABl 2011, 2772). In Kraft seit 1. Januar 2012.
