@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "451.100"
 title: "Verordnung über den Natur- und Heimatschutz"
 lang: "de"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/451.100/versions/1790/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/451.100/versions/2349/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19263"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Natur- und Heimatschutz
 
 (kNHV)
 
-vom 20.09.2000 (Stand 01.01.2012)
+vom 20.09.2000 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -100,7 +100,9 @@ verordnet:
 
 <sup>2</sup> Die fachlich zuständige Dienststelle erarbeitet in ihrem Fachbereich, aber in Abstimmung mit den anderen Fachbereichen, Richtlinien betreffend die Erstellung der Inventare sowie betreffend die Zusammenarbeit mit den eidgenössischen, kantonalen und kommunalen Instanzen. In den Richtlinien werden insbesondere die Aufgabenteilung, die Finanzierung von Gutachten sowie die Verwendung der Daten behandelt. \*
 
-<sup>3</sup> Die Inventare können bei der fachlich zuständigen Dienststelle eingesehen werden. \*
+<sup>3</sup> Die Inventare der Objekte von kantonaler Bedeutung können bei der fachlich zuständigen Dienststelle eingesehen werden. \*
+
+<sup>4</sup> Die Inventare der Objekte von kommunaler Bedeutung können bei der betreffenden Gemeinde eingesehen werden. \*
 
 ## 3.2 Klassierungsverfahren
 
@@ -132,11 +134,27 @@ verordnet:
 
 ### 3.2.3 Objekte von kommunaler Bedeutung
 
-###### Art. 13 Behandlung der Einsprachen
+###### Art. 13 Verfahren und öffentliche Auflage \*
 
-<sup>1</sup> Das Klassierungsverfahren für Objekte von kommunaler Bedeutung ist durch Artikel 12 und folgende der Bauverordnung geregelt.
+<sup>1</sup> Nach Stellungnahme der fachlich zuständigen Dienststelle erarbeitet die Gemeinde einen Entwurf der Klassierung der inventarisierten Objekte von kommunaler Bedeutung. \*
 
-<sup>2</sup> Die Gemeinden arbeiten bezüglich der Klassierung der zu schützenden Objekte von kommunaler Bedeutung mit den fachlich zuständigen Dienststellen zusammen. \*
+<sup>2</sup> Sobald die Stellungnahme der Dienststelle vorliegt, wird der Entwurf des Klassierungsentscheides durch die Gemeinde während 30 Tagen öffentlich aufgelegt. \*
+
+<sup>3</sup> Ausreichend begründete Einsprachen können dem Gemeinderat innert einer Frist von 30 Tagen ab Bekanntgabe im Amtsblatt eingereicht werden. \*
+
+###### Art. 13a \* Einsprachebehandlung
+
+<sup>1</sup> Liegen Einsprachen vor, so kann der Gemeinderat die Beteiligten zu einer Einspracheverhandlung vorladen.
+
+<sup>2</sup> Der Gemeinderat entscheidet über die Einsprachen. Er bereinigt gegebenenfalls die Inventare und die dazu gehörigen Vorschriften.
+
+<sup>3</sup> Die Einspracheentscheide des Gemeinderats können innert 30 Tagen seit ihrer Eröffnung Gegenstand einer Beschwerde an den Staatsrat bilden.
+
+###### Art. 13b \* Klassierung
+
+<sup>1</sup> Die Gemeinde überweist die Inventare und die dazugehörigen Vorschriften zusammen mit ihrem in Kraft getretenen Entscheid, den Einspracheakten sowie einem erläuternden Bericht der fachlich zuständigen Dienststelle zur Genehmigung durch den Staatsrat.
+
+<sup>2</sup> Die Inventare und die dazugehörigen Vorschriften sind nach Eintritt der Rechtskraft des Genehmigungsentscheids des Staatsrats allgemein verbindlich und stellen insofern die endgültige Entscheidung über die Klassierung dar. Der Genehmigungsentscheid des Staatsrats wird im Amtsblatt veröffentlicht.
 
 ## 3.3 Regelung der Schutzmassnahmen
 
@@ -619,6 +637,14 @@ CSW RO/AGS 2000 f 150, 294 | d 152, 295
 | 21.12.2011 | 01.01.2012 | Art. 40 Abs. 3 | geändert | BO/Abl. 52/2011 |
 | 21.12.2011 | 01.01.2012 | Titel A4 | eingefügt | BO/Abl. 52/2011 |
 | 21.12.2011 | 01.01.2012 | Art. A4-1 | eingefügt | BO/Abl. 52/2011 |
+| 22.03.2017 | 01.01.2018 | Art. 8 Abs. 3 | geändert | BO/Abl. 31/2017 |
+| 22.03.2017 | 01.01.2018 | Art. 8 Abs. 4 | eingefügt | BO/Abl. 31/2017 |
+| 22.03.2017 | 01.01.2018 | Art. 13 | Titel geändert | BO/Abl. 31/2017 |
+| 22.03.2017 | 01.01.2018 | Art. 13 Abs. 1 | geändert | BO/Abl. 31/2017 |
+| 22.03.2017 | 01.01.2018 | Art. 13 Abs. 2 | geändert | BO/Abl. 31/2017 |
+| 22.03.2017 | 01.01.2018 | Art. 13 Abs. 3 | eingefügt | BO/Abl. 31/2017 |
+| 22.03.2017 | 01.01.2018 | Art. 13a | eingefügt | BO/Abl. 31/2017 |
+| 22.03.2017 | 01.01.2018 | Art. 13b | eingefügt | BO/Abl. 31/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -640,10 +666,18 @@ CSW RO/AGS 2000 f 150, 294 | d 152, 295
 | Art. 7 | 21.12.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 52/2011 |
 | Art. 8 Abs. 2 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
 | Art. 8 Abs. 3 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
+| Art. 8 Abs. 3 | 22.03.2017 | 01.01.2018 | geändert | BO/Abl. 31/2017 |
+| Art. 8 Abs. 4 | 22.03.2017 | 01.01.2018 | eingefügt | BO/Abl. 31/2017 |
 | Art. 9 | 21.12.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 52/2011 |
 | Art. 11 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
 | Art. 12 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
+| Art. 13 | 22.03.2017 | 01.01.2018 | Titel geändert | BO/Abl. 31/2017 |
+| Art. 13 Abs. 1 | 22.03.2017 | 01.01.2018 | geändert | BO/Abl. 31/2017 |
 | Art. 13 Abs. 2 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
+| Art. 13 Abs. 2 | 22.03.2017 | 01.01.2018 | geändert | BO/Abl. 31/2017 |
+| Art. 13 Abs. 3 | 22.03.2017 | 01.01.2018 | eingefügt | BO/Abl. 31/2017 |
+| Art. 13a | 22.03.2017 | 01.01.2018 | eingefügt | BO/Abl. 31/2017 |
+| Art. 13b | 22.03.2017 | 01.01.2018 | eingefügt | BO/Abl. 31/2017 |
 | Art. 14 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
 | Art. 16 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
 | Art. 17 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "451.100"
 title: "Verordnung über den Natur- und Heimatschutz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/451.100/versions/1790/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/451.100/versions/2349/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19263"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur la protection de la nature, du paysage et des sites
 
 (OcPN)
 
-du 20.09.2000 (état 01.01.2012)
+du 20.09.2000 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -100,7 +100,9 @@ ordonne:
 
 <sup>2</sup> Le service compétent en la matière élabore, dans son domaine spécifique, tout en veillant à les harmoniser, des directives portant sur les modalités d'établissement des inventaires et sur la collaboration avec les organes fédéraux, cantonaux et communaux, notamment quant à la répartition des tâches, aux frais d'expertise ainsi qu'à l'utilisation des données récoltées. \*
 
-<sup>3</sup> Les inventaires peuvent être consultés auprès du service compétent en la matière. \*
+<sup>3</sup> Les inventaires des objets d'importance cantonale peuvent être consultés auprès du Service compétent en la matière. \*
+
+<sup>4</sup> Les inventaires des objets d'importance communale peuvent être consultés auprès de la commune concernée. \*
 
 ## 3.2 Procédure de classement
 
@@ -132,11 +134,27 @@ ordonne:
 
 ### 3.2.3 Objets d'importance communale
 
-###### Art. 13 Traitement des oppositions
+###### Art. 13 Procédure et enquête publique \*
 
-<sup>1</sup> La procédure de classement des objets d'importance communale est réglée par les articles 12 et suivants de l'ordonnance sur les constructions.
+<sup>1</sup> La commune établit, en collaboration avec le service compétent en la matière, un projet de classement des objets inventoriés retenus comme étant d'importance communale. \*
 
-<sup>2</sup> Les communes collaborent avec le service compétent en la matière pour le classement des objets à protéger d'importance communale. \*
+<sup>2</sup> Après avoir obtenu le préavis du service compétent en la matière, la commune met le projet de classement à l'enquête publique pendant 30 jours. \*
+
+<sup>3</sup> Les oppositions dûment motivées doivent être adressées au Conseil municipal dans un délai de 30 jours dès la publication dans le Bulletin officiel. \*
+
+###### Art. 13a \* Traitement des oppositions
+
+<sup>1</sup> En cas d’opposition, le Conseil municipal peut inviter les parties à une séance de conciliation.
+
+<sup>2</sup> Le Conseil municipal statue sur les oppositions. Il adapte si nécessaire les inventaires et les prescriptions y relatives.
+
+<sup>3</sup> La décision du Conseil municipal peut faire l'objet d'un recours au Conseil d'Etat dans les 30 jours dès sa notification.
+
+###### Art. 13b \* Classement
+
+<sup>1</sup> La commune transmet les inventaires et les prescriptions y relatives, sa décision entrée en force et le dossier d'opposition, ainsi qu'un rapport explicatif au service compétent en la matière pour approbation du Conseil d'Etat.
+
+<sup>2</sup> Les inventaires et les prescriptions y relatives lient les autorités et les particuliers dès l’entrée en force de la décision d'approbation du Conseil d'Etat, qui vaut décision finale de classement. La décision d'approbation du Conseil d'Etat est publiée au Bulletin officiel.
 
 ## 3.3 Réglementation des mesures de protection
 
@@ -619,6 +637,14 @@ RCV RO/AGS 2000 f 150, 294 | d 152, 295
 | 21.12.2011 | 01.01.2012 | Art. 40 al. 3 | modifié | BO/Abl. 52/2011 |
 | 21.12.2011 | 01.01.2012 | Titre A4 | introduit | BO/Abl. 52/2011 |
 | 21.12.2011 | 01.01.2012 | Art. A4-1 | introduit | BO/Abl. 52/2011 |
+| 22.03.2017 | 01.01.2018 | Art. 8 al. 3 | modifié | BO/Abl. 31/2017 |
+| 22.03.2017 | 01.01.2018 | Art. 8 al. 4 | introduit | BO/Abl. 31/2017 |
+| 22.03.2017 | 01.01.2018 | Art. 13 | titre modifié | BO/Abl. 31/2017 |
+| 22.03.2017 | 01.01.2018 | Art. 13 al. 1 | modifié | BO/Abl. 31/2017 |
+| 22.03.2017 | 01.01.2018 | Art. 13 al. 2 | modifié | BO/Abl. 31/2017 |
+| 22.03.2017 | 01.01.2018 | Art. 13 al. 3 | introduit | BO/Abl. 31/2017 |
+| 22.03.2017 | 01.01.2018 | Art. 13a | introduit | BO/Abl. 31/2017 |
+| 22.03.2017 | 01.01.2018 | Art. 13b | introduit | BO/Abl. 31/2017 |
 
 # Tableau des modifications par disposition
 
@@ -640,10 +666,18 @@ RCV RO/AGS 2000 f 150, 294 | d 152, 295
 | Art. 7 | 21.12.2011 | 01.01.2012 | révisé totalement | BO/Abl. 52/2011 |
 | Art. 8 al. 2 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
 | Art. 8 al. 3 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
+| Art. 8 al. 3 | 22.03.2017 | 01.01.2018 | modifié | BO/Abl. 31/2017 |
+| Art. 8 al. 4 | 22.03.2017 | 01.01.2018 | introduit | BO/Abl. 31/2017 |
 | Art. 9 | 21.12.2011 | 01.01.2012 | révisé totalement | BO/Abl. 52/2011 |
 | Art. 11 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
 | Art. 12 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
+| Art. 13 | 22.03.2017 | 01.01.2018 | titre modifié | BO/Abl. 31/2017 |
+| Art. 13 al. 1 | 22.03.2017 | 01.01.2018 | modifié | BO/Abl. 31/2017 |
 | Art. 13 al. 2 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
+| Art. 13 al. 2 | 22.03.2017 | 01.01.2018 | modifié | BO/Abl. 31/2017 |
+| Art. 13 al. 3 | 22.03.2017 | 01.01.2018 | introduit | BO/Abl. 31/2017 |
+| Art. 13a | 22.03.2017 | 01.01.2018 | introduit | BO/Abl. 31/2017 |
+| Art. 13b | 22.03.2017 | 01.01.2018 | introduit | BO/Abl. 31/2017 |
 | Art. 14 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
 | Art. 16 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
 | Art. 17 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
