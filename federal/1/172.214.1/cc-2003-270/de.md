@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Organisationsverordnung vom 7. März 2003 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (OV-VBS)"
 short: "OV-VBS"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20170901-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verteidigung, Bevölkerungsschutz und Sport
 172.214.1
 
 (OV-VBS)
-vom 7. März 2003 (Stand am 1. September 2017)
+vom 7. März 2003 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absätze 2 und 3 sowie 47 Absatz 2 des Regierungs- und
@@ -147,7 +147,7 @@ a.
 
 Es unterstützt den Departementschef oder die Departementschefin als Mitglied des Bundesrates und bei der Leitung des VBS.
 
-b.9 Es ist betraut mit der Strategie sowie mit der internen Revision.
+b.9 Es ist betraut mit der Strategie.
 bbis.10 Es initiiert, plant, koordiniert und kontrolliert die Departementsgeschäfte
 und begleitet insbesondere die wichtigen departementsübergreifenden Geschäfte.
 c.
@@ -159,6 +159,7 @@ des VBS.
 
 cbis.11 Es unterstützt den Departementschef oder die Departementschefin in der
 Gestaltung und Umsetzung der Sicherheits- und Verteidigungspolitik.
+cter.12 Es nimmt die Aufsicht über die militärische Cyberabwehr wahr und erstattet dem Bundesrat Bericht.
 d.
 
 Es stellt die strategische Steuerung der Ressourcen sicher.
@@ -167,20 +168,14 @@ e.
 
 Es sorgt für die Informations- und Dokumentationsbeschaffung, die Informationsplanung und die Kommunikation.
 
-f.12 Es führt das Bibliotheks-, Dokumentations- und Archivwesen im VBS und
+f.13 Es führt das Bibliotheks-, Dokumentations- und Archivwesen im VBS und
 in der Armee.
 g.
 
 Es sorgt für die Rechtsetzung, Rechtsanwendung und Rechtsberatung.
 
-h.13 …
-Art. 5a14
+h.14 …
 
-Führung der Bibliotheken der Bundesverwaltung
-
-1 Das Generalsekretariat führt koordinierend die Bibliotheken der Bundesverwal-
-
-tung.
 9
 10
 11
@@ -188,40 +183,46 @@ tung.
 13
 14
 
-Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5965).
+Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6549).
 Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5965).
 Eingefügt durch Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Juli 2009
 (AS 2009 3131).
+Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6549).
 Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6405).
 Eingefügt durch Ziff. I der V vom 12. Dez. 2008 (AS 2008 6405). Aufgehoben durch
 Ziff. I der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5965).
-Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6405).
 
 3
 
 172.214.1
+Art. 5a15
 
 Bundesrat und Bundesverwaltung
 
+Führung der Bibliotheken der Bundesverwaltung
+
+1 Das Generalsekretariat führt koordinierend die Bibliotheken der Bundesverwal-
+
+tung.
 2 Es sorgt für die Zusammenarbeit innerhalb der Bundesverwaltung im Bereich der
 
 Sicherung und Bereitstellung von Informationen und Dokumentationen.
-Art. 5b15
+Art. 5b16
 
 Sicherheitsmanagement
 
 1 Das Generalsekretariat leitet das Sicherheitsmanagement des VBS und der Armee
 
 sowie den Katastrophenschutz im Sinne von Artikel 10 des Umweltschutzgesetzes
-vom 7. Oktober 198316. Es erlässt Weisungen und Richtlinien in diesen Bereichen.
-2 Es nimmt die ihm in der Verordnung vom 14. Dezember 199817 über die Militä-
+vom 7. Oktober 198317. Es erlässt Weisungen und Richtlinien in diesen Bereichen.
+2 Es nimmt die ihm in der Verordnung vom 14. Dezember 199818 über die Militä-
 
 rische Sicherheit zugewiesenen Aufgaben wahr.
-Art. 618
+Art. 619
 
 Administrativ zugeordnete Stellen
 
@@ -238,11 +239,13 @@ c.
 
 die Fachstelle für Personensicherheitsprüfungen im VBS;
 
-d.19 die unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten.
-Art. 6a20
+d.20
 
-2. Abschnitt: …
-Art. 721
+die unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten;
+
+e.21 die Interne Revision VBS;
+f.22 die Geschäftsstelle Delegierter Sicherheitsverbund Schweiz.
+Art. 6a23
 
 15
 16
@@ -251,9 +254,13 @@ Art. 721
 19
 20
 21
+22
+23
 
 4
 
+Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6405).
 Eingefügt durch Ziff. II der V vom 13. Sept. 2013 (AS 2013 3209). Fassung gemäss
 Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1785).
 SR 814.01
@@ -261,24 +268,29 @@ SR 513.61
 Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1785).
 Eingefügt durch Anhang Ziff. 3 der V vom 16. Aug. 2017 über die Aufsicht über die
 nachrichtendienstlichen Tätigkeiten, in Kraft seit 1. Sept. 2017 (AS 2017 4231).
+Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6549).
+Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6549).
 Eingefügt durch Ziff. I der V vom 12. Dez. 2008 (AS 2008 6405). Aufgehoben durch
 Ziff. I der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5965).
-Aufgehoben durch Ziff. I der V vom 24. Juni 2009, mit Wirkung seit 1. Juli 2009
-(AS 2009 3131).
 
 Organisationsverordnung für das VBS
 
 172.214.1
 
-3. Abschnitt:22 Ziviler Nachrichtendienst
-Art. 823
+2. Abschnitt: …
+Art. 724
+
+3. Abschnitt:25 Ziviler Nachrichtendienst
+Art. 826
 
 Nachrichtendienst des Bundes
 
 1 Der Nachrichtendienst des Bundes (NDB) erfüllt die Aufgaben nach Artikel 1 des
 
-Bundesgesetzes vom 3. Oktober 200824 über die Zuständigkeiten im Bereich des
-zivilen Nachrichtendienstes und nach der Verordnung vom 4. Dezember 200925 über
+Bundesgesetzes vom 3. Oktober 200827 über die Zuständigkeiten im Bereich des
+zivilen Nachrichtendienstes und nach der Verordnung vom 4. Dezember 200928 über
 den Nachrichtendienst des Bundes.
 2 Der NDB stellt entsprechend den gesetzlichen Bestimmungen und den Vorgaben
 
@@ -305,6 +317,12 @@ Kantone und ist für den nachrichtendienstlichen Verbund Schweiz verantwortlich.
 
 4 Er nimmt zur Verfolgung dieser Ziele die folgenden Funktionen wahr:
 
+24
+25
+26
+27
+28
+
 a.
 
 Er beschafft sicherheitspolitisch bedeutsame Informationen über das Ausland.
@@ -321,23 +339,8 @@ d.
 
 Er führt die Zentralstellen Atom und Kriegsmaterial und die Informationsstelle Güterkontrolle.
 
-e.
-
-Er führt das nachrichtendienstliche Lage- und Analysezentrum der Meldeund Analysestelle zur Informationssicherung MELANI.
-
-f.
-
-Er sorgt für die Darstellung der Sicherheitslage sowie, bei interkantonalen,
-nationalen und internationalen Ereignissen, für die Darstellung des nachrichtendienstlichen Lagebildes.
-
-5 Er ist als Bundesamt dem Departementschef oder der Departementschefin unter-
-
-stellt.
-22
-23
-24
-25
-
+Aufgehoben durch Ziff. I der V vom 24. Juni 2009, mit Wirkung seit 1. Juli 2009
+(AS 2009 3131).
 Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6401).
 Fassung gemäss Anhang 4 Ziff. II 10 der V vom 4. Dez. 2009 über den Nachrichtendienst
@@ -354,7 +357,19 @@ Nachrichtendienst des Bundes (SR 121.1).
 
 Bundesrat und Bundesverwaltung
 
-Art. 8a26
+e.
+
+Er führt das nachrichtendienstliche Lage- und Analysezentrum der Meldeund Analysestelle zur Informationssicherung MELANI.
+
+f.
+
+Er sorgt für die Darstellung der Sicherheitslage sowie, bei interkantonalen,
+nationalen und internationalen Ereignissen, für die Darstellung des nachrichtendienstlichen Lagebildes.
+
+5 Er ist als Bundesamt dem Departementschef oder der Departementschefin unter-
+
+stellt.
+Art. 8a29
 
 4. Abschnitt: Oberauditorat
 Art. 9
@@ -397,20 +412,27 @@ Ziele und Funktionen
 
 a.
 
+29
+
+6
+
 Sie stellt die Bereitschaft der Armee sicher im Hinblick auf:
 1. Raumsicherung und Verteidigung,
 2. Prävention und Bewältigung existenzieller Gefahren,
-3. Friedensförderung.
+Aufgehoben durch Anhang 4 Ziff. II 10 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, mit Wirkung seit 1. Jan. 2010 (AS 2009 6937).
 
+Organisationsverordnung für das VBS
+
+3.
 b.
+
+172.214.1
+
+Friedensförderung.
 
 Sie stellt die Weiterentwicklung der Armee im Hinblick auf zukünftige Anforderungen sicher.
 
 3 Zur Verfolgung dieser Ziele nimmt sie folgende Funktionen wahr:
-
-26
-
-6
 
 a.
 
@@ -419,12 +441,6 @@ Sie beurteilt die armeerelevante Lage.
 b.
 
 Sie stellt eine lagegerechte Grundbereitschaft der Armee sicher.
-
-Aufgehoben durch Anhang 4 Ziff. II 10 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, mit Wirkung seit 1. Jan. 2010 (AS 2009 6937).
-
-Organisationsverordnung für das VBS
-
-172.214.1
 
 c.
 
@@ -442,60 +458,46 @@ f.
 
 Sie erteilt Aufträge an die Gruppe armasuisse.
 
-Art. 11
+Art. 1130
 
 Unterstellte Verwaltungseinheiten und ihre Funktionen
 
 Der Gruppe Verteidigung sind mit folgenden Funktionen unterstellt:
-a.27 Armeestab:
+
+30
+
+a.
+
+Armeestab:
 1. Er unterstützt den Chef der Armee in der Führung der Gruppe Verteidigung.
-2. Er erarbeitet die strategische und militärische Gesamtplanung, die Militärdoktrin sowie die Grundlagen für die Entwicklung der Gruppe Verteidigung und der Armee.
-3.28 …
-b.29 …
+2. Er steuert die Umsetzung der Vorgaben des Vorstehers oder der Vorsteherin des VBS in der Gruppe Verteidigung im Auftrag des Chefs der
+Armee.
+3. Er führt die Streitkräfte- und Unternehmensentwicklung sowie die Rüstungsplanung und steuert die Ressourcen der Gruppe Verteidigung.
+
+b.
+
+Kommando Operationen:
+1. Es bereitet die Einsätze und Operationen der Armee nach den Vorgaben
+des Chefs der Armee vor.
+2. Es stellt die Einsatzbereitschaft der Armee sicher.
+3. Es ist verantwortlich für den militärischen Nachrichtendienst.
+
 c.
 
-Führungsstab der Armee:
-1. Er ist verantwortlich für die Steuerung der Bereitschaft und die Planung
-der Einsätze der Armee.
-2. Er unterstützt den Chef der Armee bei der Führung der Einsätze der
-Armee.
+Logistikbasis der Armee:
+1. Sie erbringt logistische und sanitätsdienstliche Leistungen für die Ausbildung.
+2. Sie unterstützt die Einsätze der Armee mit logistischen und sanitätsdienstlichen Leistungen.
+3. Sie erbringt logistische und sanitätsdienstliche Leistungen zugunsten
+Dritter.
 
 d.
 
-Höhere Kaderausbildung der Armee:
-Sie ist verantwortlich für die Aus- und Weiterbildung des Berufsmilitärs und
-der Milizoffiziere.
+Führungsunterstützungsbasis:
+1. Sie plant und betreibt die Informations- und Kommunikationstechnik
+zugunsten der Armee in der Ausbildung, bei Übungen und in Einsätzen.
 
-e.
-
-Heer:
-Es stellt die Grund- und Einsatzbereitschaft der unterstellten Formationen sicher.
-
-f.
-
-Luftwaffe:
-Sie stellt die Grund- und Einsatzbereitschaft der unterstellten Formationen
-sicher.
-
-g.
-
-Logistikbasis der Armee:
-Sie erfüllt Querschnittsaufgaben des Heeres und der Luftwaffe und unterstützt diese in der Ausbildung und im Einsatz.
-
-h.30 Führungsunterstützungsbasis:
-27
-28
-29
-30
-
-Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Juli 2009
-(AS 2009 3131).
-Eingefügt durch Ziff. I der V vom 3. Dez. 2010 (AS 2010 5965). Aufgehoben durch
-Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1785).
-Aufgehoben durch Ziff. I der V vom 24. Juni 2009, mit Wirkung seit 1. Juli 2009
-(AS 2009 3131).
-Eingefügt durch Ziff. I der V vom 10. Dez. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5257).
+Fassung gemäss Anhang 2 Ziff. II 2 der V vom 29. März 2017 über die Strukturen der
+Armee, in Kraft seit 1. Jan. 2018 (AS 2017 2307).
 
 7
 
@@ -503,9 +505,32 @@ Eingefügt durch Ziff. I der V vom 10. Dez. 2004, in Kraft seit 1. Jan. 2005
 
 Bundesrat und Bundesverwaltung
 
-Sie erbringt in den Bereichen Informations- und Kommunikationstechnologie (IKT), Führungsinfrastruktur, Führungsmethoden, elektronische Kriegführung, Kryptologie und Botschaftsfunk Leistungen für die gesamtheitliche
-Führungsunterstützung der Armee und die technische Unterstützung des nationalen Krisenmanagements sowie im IKT-Bereich Grundleistungen zu
-Gunsten der Verwaltung im VBS.
+2
+
+Sie plant und betreibt die Informations- und Kommunikationstechnik
+zugunsten der Landesregierung und des nationalen Krisenmanagements.
+Sie stellt die Bereitschaft der Infrastrukturen und der Truppen zur Aufrechterhaltung der Führungsfähigkeit der Armee sicher.
+Sie erbringt informations- und kommunikationstechnische Leistungen
+für Teile der Bundesverwaltung und für Dritte.
+Sie erbringt zur Gewährleistung einer gesamtheitlichen Führungsunterstützung der Armee und zur technischen Unterstützung des nationalen
+Krisenmanagements Leistungen zugunsten der Führungsinfrastruktur,
+der Führungsmethoden, der Informationssicherheit und der elektronischen Kriegführung sowie Leistungen hinsichtlich von Wirkungen im
+Cyber-Raum.
+
+3.
+4.
+5.
+
+e.
+
+Kommando Ausbildung:
+1. Es ist verantwortlich für die militärische Grundausbildung in den ihm
+unterstellten Lehrverbänden, in den Kompetenzzentren und in der Höheren Kaderausbildung in der Armee.
+2. Es erlässt die Ausbildungsvorgaben für die militärische Grundausbildung in der Armee.
+3. Es ist verantwortlich für die Einsatz- und Laufbahnsteuerung sowie für
+die Ausbildung der Berufsoffiziere und Berufsunteroffiziere der Armee.
+4. Es erlässt Vorgaben für die Militärdienstpflichtigen im Bereich Personelles der Armee.
+
 Art. 11a31
 Art. 11b32
 
@@ -529,6 +554,20 @@ tuts.
 
 Stabsoffiziere sowie weiterer Personen, soweit eine solche Beurteilung vorgeschrieben oder vorgesehen ist.
 
+31
+32
+
+8
+
+Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257). Aufgehoben durch
+Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1785).
+Eingefügt durch Anhang 2 Ziff. 1 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6493).
+
+Organisationsverordnung für das VBS
+
+172.214.1
+
 6. Abschnitt:33 Bundesamt für Rüstung
 Art. 12
 
@@ -545,27 +584,8 @@ Waffensysteme, Informatiksysteme und Material sicher.
 gemäss der Verordnung vom 24. Oktober 201234 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung (Org-VöB) folgende Aufgaben:
 a.
 
-31
-32
-33
-34
-
-8
-
 Sie unterstützt die Armee und das VBS bei der Planung von Systemen und
 Material.
-
-Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257). Aufgehoben durch
-Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1785).
-Eingefügt durch Anhang 2 Ziff. 1 der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6493).
-Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
-(AS 2015 423).
-SR 172.056.15
-
-Organisationsverordnung für das VBS
-
-172.214.1
 
 b.
 
@@ -610,6 +630,18 @@ Sie testet und beurteilt die Einsatz-, Funktions- und Wirkungsfähigkeit sowie d
 
 des Bau- und Liegenschaftsorgans gemäss der Verordnung vom 5. Dezember 200835
 über das Immobilienmanagement und die Logistik des Bundes wahr.
+33
+34
+
+Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 423).
+SR 172.056.15
+
+9
+
+172.214.1
+
+Bundesrat und Bundesverwaltung
 
 6a. Abschnitt: Bundesamt für Landestopografie36
 Art. 1337
@@ -621,24 +653,6 @@ für die Beschreibung, Darstellung und Archivierung von raumbezogenen Geodaten
 2 Zur Verfolgung der Ziele gemäss dem Geoinformationsgesetz vom 5. Oktober
 
 200738 (GeoIG) nimmt das swisstopo insbesondere folgende Aufgaben wahr:
-35
-36
-37
-38
-
-SR 172.010.21
-Eingefügt durch Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
-(AS 2015 423).
-Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
-(AS 2015 423).
-SR 510.62
-
-9
-
-172.214.1
-
-Bundesrat und Bundesverwaltung
-
 a.
 
 Es führt eine moderne, dreidimensionale Landesvermessung in erforderlicher Aktualität und Qualität durch.
@@ -683,6 +697,25 @@ Art. 14
 
 Bundesamt für Bevölkerungsschutz verfolgt entsprechend den politischen
 Vorgaben folgende Ziele:
+
+35
+36
+37
+38
+
+10
+
+SR 172.010.21
+Eingefügt durch Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 423).
+Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 423).
+SR 510.62
+
+Organisationsverordnung für das VBS
+
+172.214.1
+
 a.
 
 Es trägt in Zusammenarbeit mit den Kantonen und Gemeinden zu einem umfassenden Schutz der Bevölkerung, ihrer Lebensgrundlagen und der Kulturgüter vor den Auswirkungen von Katastrophen, Notlagen und bewaffneten Konflikten bei.
@@ -695,9 +728,6 @@ bei.
 2 Zur Verfolgung dieser Ziele nimmt das Bundesamt für Bevölkerungsschutz fol-
 
 gende Funktionen wahr:
-
-10
-
 a.
 
 Es erkennt Bedrohungen und Gefahren für die Bevölkerung, ihrer Lebensgrundlagen und die Kulturgüter, entwickelt Strategien und Technologien zu
@@ -710,10 +740,6 @@ Ereignissen wie namentlich bei erhöhter Radioaktivität, bei Störfällen mit
 chemischen Stoffen oder Organismen oder bei Überflutungen und bildet mit
 der Nationalen Alarmzentrale den Kern einer zentralen Einsatzorganisation
 auf Stufe des Bundes.
-
-Organisationsverordnung für das VBS
-
-172.214.1
 
 c.
 
@@ -739,6 +765,17 @@ de Aufgaben wahr:
 
 39
 40
+
+Fassung gemäss Ziff. I der V vom 10. Dez. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5257).
+Fassung gemäss Art. 82 Ziff. 2 der Sportförderungsverordnung vom 23. Mai 2012, in
+Kraft seit 1. Okt. 2012 (AS 2012 3967).
+
+11
+
+172.214.1
+
+Bundesrat und Bundesverwaltung
 
 a.
 
@@ -766,17 +803,6 @@ f.
 
 Es unterstützt die Planung und den Bau von Sportanlagen von nationaler
 Bedeutung.
-
-Fassung gemäss Ziff. I der V vom 10. Dez. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5257).
-Fassung gemäss Art. 82 Ziff. 2 der Sportförderungsverordnung vom 23. Mai 2012, in
-Kraft seit 1. Okt. 2012 (AS 2012 3967).
-
-11
-
-172.214.1
-
-Bundesrat und Bundesverwaltung
 
 g.
 
@@ -824,13 +850,6 @@ Aufhebung und Änderung bisherigen Rechts
 
 Departement für Verteidigung, Bevölkerungsschutz und Sport wird aufgehoben.
 2 Die Änderung bisherigen Rechts findet sich im Anhang.
-
-Art. 18
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-
 41
 
 12
@@ -839,7 +858,20 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
 Organisationsverordnung für das VBS
 
+Art. 18
+
 172.214.1
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2004 in Kraft.
+
+13
+
+172.214.1
+
+Bundesrat und Bundesverwaltung
+
 Anhang
 (Art. 17 Abs. 2)
 
@@ -848,12 +880,6 @@ Anhang
 
 42
 
-Die Änderung kann unter AS 2003 1808 konsultiert werden.
-
-13
-
-172.214.1
-
 14
 
-Bundesrat und Bundesverwaltung
+Die Änderung kann unter AS 2003 1808 konsultiert werden.
