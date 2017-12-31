@@ -4,8 +4,8 @@ sr: "951.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/413"
 title: "Verordnung vom 12. Juni 2015 über die Finanzhilfen an Bürgschaftsorganisationen für KMU"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/413/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-413-20160101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/413/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-413-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bürgschaftsorganisationen
 
 951.251
 
-vom 12. Juni 2015 (Stand am 1. Januar 2016)
+vom 12. Juni 2015 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 12 Absatz 1 des Bundesgesetzes vom 6. Oktober 20061
@@ -99,8 +99,7 @@ die gesuchstellende juristische oder natürliche Person:
 2. für das gleiche Vorhaben nicht bereits eine Bürgschaft gemäss dem
 Bundesgesetz vom 25. Juni 19764 über die Gewährung von Bürgschaften und Zinskostenbeiträgen im Berggebiet und im weiteren ländlichen
 Raum, ein Darlehen der Schweizerischen Gesellschaft für Hotelkredit
-(SGH) gemäss dem Bundesgesetz vom 20. Juni 20035 über die Förderung der Beherbergungswirtschaft oder andere Finanzhilfen oder
-Abgeltungen des Bundes in Anspruch nimmt,
+(SGH) gemäss dem Bundesgesetz vom 20. Juni 20035 über die Förderung der Beherbergungswirtschaft oder andere Finanzhilfen oder Abgeltungen des Bundes in Anspruch nimmt,
 3. bestätigt, dass mit der beantragten Bürgschaft, einschliesslich allfälliger
 bestehender Bürgschaften und Bürgschaften anderer anerkannter Organisationen, der insgesamt zu verbürgende Betrag von 500 000 Franken
 nicht überstiegen wird;
@@ -116,13 +115,14 @@ weiterer Leistungen der Organisation abhängig machen.
 
 4 Leistungen der Schweizerischen Exportrisikoversicherung (SERV), der Switzer-
 
-land Global Enterprise (S-GE) und der Kommission für Technologie und Innovation
-(KTI) führen nicht zu einer Doppelsubventionierung nach Absatz 2 Buchstabe a Ziffer 2.
+land Global Enterprise (S-GE) und der Schweizerischen Agentur für Innovationsförderung (Innosuisse) führen nicht zu einer Doppelsubventionierung nach Absatz 2
+Buchstabe a Ziffer 2.6
 
 2
 3
 4
 5
+6
 
 2
 
@@ -130,6 +130,8 @@ SR 220
 SR 910.1
 SR 901.2
 SR 935.12
+Fassung gemäss Anhang Ziff. 5 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6607).
 
 Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen. V
 
@@ -160,7 +162,7 @@ Sicherheiten und Risikobeteiligung
 als möglich Sicherheiten bereit.
 2 Die Organisation kann von der bürgschaftsnehmenden Person zusätzliche Sicher-
 
-stellungen gemäss Artikel 506 OR6 verlangen.
+stellungen gemäss Artikel 506 OR7 verlangen.
 3 Bürgschaftsnehmerinnen und Bürgschaftsnehmer werden in angemessener Weise
 
 an den Kosten der Bürgschaftsgewährung und -überwachung sowie am Risiko
@@ -191,7 +193,7 @@ Vertrag
 1 Das WBF schliesst mit einer anerkannten Organisation einen öffentlich-rechtlichen
 
 Vertrag über die Finanzhilfen ab.
-6
+7
 
 SR 220
 
@@ -249,7 +251,7 @@ der im Bürgschaftsvertrag angegebene verbürgte Kredit abzüglich der geleistet
 b.
 
 allfällige Zinsen, Bankgebühren und weitere nachweisbare Kosten gemäss
-Artikel 499 OR7.
+Artikel 499 OR8.
 
 2 Der Bürgschaftsverlust gemäss Absatz 1 darf den Höchstbetrag des Bürgschafts-
 
@@ -275,7 +277,7 @@ Abrechnung
 Abrechnung sowie die Unterlagen, die dieses zur Festlegung des Verlust- und des
 Verwaltungskostenbeitrags benötigt.
 
-7
+8
 
 4
 
@@ -356,7 +358,7 @@ zu erstatten.
 
 2 Sie müssen ihre Jahresrechnung durch eine Revisionsstelle prüfen lassen, welche
 
-die Anforderungen nach der Revisionsaufsichtsverordnung vom 22. August 20078
+die Anforderungen nach der Revisionsaufsichtsverordnung vom 22. August 20079
 erfüllt.
 Art. 18
 
@@ -374,16 +376,15 @@ Art. 19
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 28. Februar 20079 über die Finanzhilfen an gewerbeorientierte
-Bürgschaftsorganisationen wird aufgehoben.
+Die Verordnung vom 28. Februar 200710 über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen wird aufgehoben.
 Art. 20
 
 Übergangsbestimmungen
 
 1 Bürgschaften, die vor dem Inkrafttreten dieser Verordnung gewährt wurden, wer-
 
-den weiterhin auf der Basis der Verordnung vom 15. Oktober 199810 betreffend die
-Übernahme von Verlusten bei Bürgschaften mit erhöhtem Risiko oder der Verordnung vom 28. Februar 200711 über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen behandelt.
+den weiterhin auf der Basis der Verordnung vom 15. Oktober 199811 betreffend die
+Übernahme von Verlusten bei Bürgschaften mit erhöhtem Risiko oder der Verordnung vom 28. Februar 200712 über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen behandelt.
 2 Entscheide
 
 über die Anerkennungen, die gestützt auf die Verordnung vom
@@ -394,10 +395,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-8
 9
 10
 11
+12
 
 6
 
