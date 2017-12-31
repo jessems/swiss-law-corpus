@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "171.1"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2016-12-10"
-source: "https://www.lexfind.ch/tolv/113763/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/113767/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20976"
 format: "pdf"
 ---
@@ -14,9 +14,10 @@ Kanton Zug
 171.1
 
 Gesetz
-über die Organisation und die Verwaltung der Gemeinden
-(Gemeindegesetz)
-Vom 4. September 1980 (Stand 10. Dezember 2016)
+über die Organisation und die Verwaltung der
+Gemeinden *
+(Gemeindegesetz, GG)
+Vom 4. September 1980 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Abs. 1 Bst. b und § 76 der Kantonsverfassung1), *
@@ -35,9 +36,9 @@ d) die Korporationsgemeinden.
 § 2
 Aufgaben
 1
-Gemeindeaufgaben können alle dem Wohl der Gemeinde dienenden An­
-gelegenheiten sein, die nicht ausschliesslich Aufgaben des Bundes oder des
-Kantons sind.
+Gemeindeaufgaben können alle dem Wohl der Gemeinde dienenden
+Angelegenheiten sein, die nicht ausschliesslich Aufgaben des Bundes oder
+des Kantons sind.
 § 3
 Autonomie
 1
@@ -390,8 +391,8 @@ durch Gemeindebeschluss festgelegt.
 § 20 *
 Budget
 1
-Die Gemeinden haben das genehmigte Budget der Direktion des Innern
-einzureichen.
+Die Gemeinden haben das genehmigte Budget der Finanzdirektion einzu­
+reichen. *
 2
 Nach zweimaliger Rückweisung des Budgets entscheidet der Regierungs­
 rat über die Genehmigung.
@@ -408,8 +409,8 @@ den Steuerfuss verlangt, verlängert sich die Frist bis zu deren Durchführung.
 § 22 *
 Jahresrechnung
 1
-Die Gemeinden haben die genehmigte Jahresrechnung der Direktion des
-Innern einzureichen.
+Die Gemeinden haben die genehmigte Jahresrechnung der Finanzdirektion
+einzureichen. *
 2
 Bei Rückweisung der Jahresrechnung hat der Gemeinderat die Rechnung
 mit einem Ergänzungsbericht der Rechnungsprüfungskommission innert
@@ -435,6 +436,8 @@ gefährdet werden.
 3
 Bei Korporationsgemeinden kann der Regierungsrat nur eingreifen, wenn
 die Erhaltung des Korporationsgutes gefährdet ist.
+4
+Die Finanzdirektion übt die Finanzaufsicht aus. *
 § 24 *
 
 …
@@ -477,12 +480,14 @@ Zuständigkeit zur Aufsicht
 1
 Die Aufsicht des Kantons über die Gemeinden steht dem Regierungsrat
 zu.
-2
-Die Direktion des Innern übt die Aufsicht aus, sofern keine andere Direkti­
-on zuständig ist.
+
 9
 
 171.1
+2
+
+Die Direktion des Innern übt die Aufsicht aus, sofern keine andere Direkti­
+on zuständig ist.
 § 34
 Auskunftspflicht der Gemeinden
 1
@@ -492,7 +497,7 @@ langten Auskünfte zu erteilen.
 Beistandspflicht der Aufsichtsbehörden
 1
 Benötigt der Gemeinderat als Vollzugsbehörde Weisungen oder Beistand,
-hat er sich an die Aufsichtsbehörde zu wenden.
+hat er sich an die Aufsichtsbehörde zu wenden.1) *
 2
 Auf Verlangen des Gemeinderates kann die Aufsichtsbehörde an Sitzun­
 gen einer Gemeindebehörde teilnehmen oder sich vertreten lassen.
@@ -524,6 +529,16 @@ Vorschrift willkürlich oder unverhältnismässig ist.
 3
 Ausführungsbestimmungen zu genehmigten Reglementen bedürfen keiner
 Genehmigung.
+
+1)
+
+10
+
+Delegation an die Direktion des Innern für die Beistandspflicht gegenüber den Gemeinden
+(§ 4 Abs. 1 Ziff. 1 der Delegationsverordnung (DelV) vom 28. November 2017, BGS
+153.3).
+
+171.1
 § 37
 Aufsichtsrechtliches Einschreiten; Voraussetzungen *
 1
@@ -531,12 +546,7 @@ Stellt die Aufsichtsbehörde einen Missstand in der Gemeindeverwaltung
 oder eine Vernachlässigung öffentlicher Aufgaben fest, stehen dem Regie­
 rungsrat die in den §§ 37a – 39 genannten aufsichtsrechtlichen Mittel zur
 Verfügung. *
-
-10
-
-171.1
 2
-
 Ein Missstand in der Gemeindeverwaltung oder die Vernachlässigung öf­
 fentlicher Aufgaben liegt namentlich bei der Verletzung von klarem materi­
 ellem Recht, der Missachtung wesentlicher Verfahrensgrundsätze oder der
@@ -560,7 +570,7 @@ Massnahmen der Aufsichtsbehörde
 1
 Der Regierungsrat kann nach fruchtloser Mahnung oder nach Abschluss
 der Untersuchung, in dringenden oder offenkundigen Fällen ohne Verzug,
-die folgenden Massnahmen treffen:
+die folgenden Massnahmen treffen:1) *
 1. * Aufhebung von Beschlüssen, Entscheiden oder Wahlen der Gemein­
 deorgane;
 2.
@@ -573,19 +583,24 @@ Suspendierung von Gemeindeorganen im Amt;
 in besonders schweren Fällen Übertragung der Gemeindeverwaltung
 an einen Sachwalter.
 2
-Die zuständige Direktion kann vorsorgliche Massnahmen im Rahmen von
-Abs. 1 treffen, sofern sofort gehandelt werden muss und der Entscheid des
-Regierungsrats nicht abgewartet werden kann. Das Geschäft ist unverzüg­
-lich dem Regierungsrat zum Entscheid zu unterbreiten. *
-3
 …*
-4
-Die Kosten der Untersuchung und der angeordneten Massnahmen hat die
-Gemeinde zu tragen, die hiefür Anlass gegeben hat.
+1)
+
+Delegation an die zuständige Direktion für vorsorgliche Massnahmen im Rahmen von
+Abs. 1, sofern sofort gehandelt werden muss und der Entscheid des Regierungsrats nicht ab­
+gewartet werden kann. Das Geschäft ist unverzüglich dem Regierungsrat zum Entscheid zu
+unterbreiten (§ 3 Abs. 1 Ziff. 3 der Delegationsverordnung (DelV) vom 28. November
+2017, BGS 153.3).
 
 11
 
 171.1
+…*
+Die Kosten der Untersuchung und der angeordneten Massnahmen hat die
+Gemeinde zu tragen, die hiefür Anlass gegeben hat.
+3
+4
+
 1.6. Gemeinsame Erfüllung von Aufgaben
 1.6.1. Allgemeine Bestimmungen
 § 40
@@ -652,7 +667,7 @@ Der Zweckverband wird durch Vereinbarung zwischen den beteiligten
 Gemeinden und durch Genehmigung der Verbandsordnung begründet.
 2
 Die Vereinbarung und die Verbandsordnung bedürfen der Genehmigung
-des Regierungsrates.
+des Regierungsrates.1) *
 § 46
 Verbandsordnung
 1
@@ -678,14 +693,24 @@ parteien;
 Verfahren bei Auflösung des Verbandes;
 9.
 Verfahren zur Änderung der Verbandsordnung.
-2
-Eine Änderung des Verbandszweckes oder der Zusammensetzung der Ver­
-bandsorgane bedarf der Zustimmung aller Vertragsparteien. Entsprechende
-Beschlüsse bedürfen der Genehmigung des Regierungsrates.
+
+1)
+
+Delegation an diejenige Direktion, in deren Fachbereich das Geschäft schwergewichtsmäs­
+sig fällt für die Genehmigung von Vereinbarung und Verbandsordnung von Zweckverbän­
+den. Sofern die Direktion erwägt, ganz oder teilweise nicht zu genehmigen oder die Geneh­
+migung mit Auflagen zu verbinden, ist das Geschäft dem Regierungsrat zum Entscheid vor­
+zulegen (§ 3 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom 28. November 2017,
+BGS 153.3).
 
 13
 
 171.1
+2
+
+Eine Änderung des Verbandszweckes oder der Zusammensetzung der Ver­
+bandsorgane bedarf der Zustimmung aller Vertragsparteien. Entsprechende
+Beschlüsse bedürfen der Genehmigung des Regierungsrates.
 § 47
 Mittelbeschaffung und Haushalt
 1
@@ -729,12 +754,7 @@ Können sich der Zweckverband und die zwangsweise angeschlossene
 Gemeinde über die Teilung der finanziellen Lasten oder die Zusammenset­
 zung und die Wahl der Organe nicht einigen, entscheidet das Verwaltungs­
 gericht unter Berücksichtigung der bisherigen Verbandsordnung.
-§ 51
-Beschränkung des Austrittes
-1
-Eine Gemeinde kann aus dem Zweckverband austreten, wenn dies die Er­
-füllung der Verbandsaufgabe nicht übermässig erschwert. Im Streitfalle ent­
-scheidet das Verwaltungsgericht als einzige Instanz.
+
 1)
 
 14
@@ -742,8 +762,13 @@ scheidet das Verwaltungsgericht als einzige Instanz.
 BGS 162.1
 
 171.1
+§ 51
+Beschränkung des Austrittes
+1
+Eine Gemeinde kann aus dem Zweckverband austreten, wenn dies die Er­
+füllung der Verbandsaufgabe nicht übermässig erschwert. Im Streitfalle ent­
+scheidet das Verwaltungsgericht als einzige Instanz.
 2
-
 Eine austretende Gemeinde hat keinen Anspruch auf das Vermögen des
 Verbandes. Die durch den Austritt einer Gemeinde dem Verband entstehen­
 den Kosten gehen zulasten der austretenden Gemeinde.
@@ -1581,20 +1606,20 @@ Bericht. Sie stellt der Gemeindeversammlung Antrag auf Genehmigung
 oder Rückweisung der Rechnung, der (Global­) Budgets und der Leistungs­
 aufträge. Der Bericht hält allfällige Mängel der Rechnungsführung sowie
 eine gesetzwidrige Verwendung öffentlicher Mittel fest und ist umgehend in
-Kopie der Direktion des Innern zuzustellen. Sind der Rechnungsprüfungs­
-kommission zusätzliche Aufgaben gemäss § 94 Abs. 3 übertragen worden,
-so ist auch darüber zu berichten. *
+Kopie der Finanzdirektion zuzustellen. Sind der Rechnungsprüfungskom­
+mission zusätzliche Aufgaben gemäss § 94 Abs. 3 übertragen worden, so ist
+auch darüber zu berichten. *
 2
 Stellt die Rechnungsprüfungskommission bei der Prüfung der Rechnungs­
 führung Fehler oder Ordnungswidrigkeiten fest, teilt sie das dem Gemeinde­
 rat mit. Sie gibt dem betreffenden Gemeindeorgan Gelegenheit zur Behe­
-bung des Mangels, bevor sie der Gemeindeversammlung und der Direktion
-des Innern Bericht erstattet. *
+bung des Mangels, bevor sie der Gemeindeversammlung und der Finanzdi­
+rektion Bericht erstattet. *
 3
 Stellt die Rechnungsprüfungskommission erhebliche Pflichtverletzungen,
 Missstände oder strafbare Handlungen fest oder besteht ein entsprechender
-Verdacht, erstattet sie dem Gemeinderat und der Direktion des Innern un­
-verzüglich Bericht. *
+Verdacht, erstattet sie dem Gemeinderat und der Finanzdirektion unverzüg­
+lich Bericht. *
 
 2.2.8. Kommissionen
 § 97
@@ -3022,6 +3047,17 @@ Beschluss
 29.09.2016
 29.09.2016
 29.09.2016
+06.07.2017
+06.07.2017
+06.07.2017
+06.07.2017
+06.07.2017
+06.07.2017
+28.11.2017
+28.11.2017
+28.11.2017
+28.11.2017
+28.11.2017
 
 48
 
@@ -3039,6 +3075,17 @@ Inkrafttreten
 10.12.2016
 10.12.2016
 10.12.2016
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 § 101 Abs. 1, 2.
@@ -3054,6 +3101,17 @@ Ingress
 § 69 Abs. 1, 1a.
 § 106 Abs. 1
 § 106 Abs. 2
+§ 20 Abs. 1
+§ 22 Abs. 1
+§ 23 Abs. 4
+§ 96 Abs. 1
+§ 96 Abs. 2
+§ 96 Abs. 3
+Erlasstitel
+§ 35 Abs. 1
+§ 39 Abs. 1
+§ 39 Abs. 2
+§ 45 Abs. 2
 
 Änderung
 geändert
@@ -3067,6 +3125,17 @@ geändert
 aufgehoben
 geändert
 eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 
@@ -3084,12 +3153,24 @@ GS 2016/048
 GS 2016/048
 GS 2016/048
 GS 2016/048
+GS 2017/036
+GS 2017/036
+GS 2017/036
+GS 2017/036
+GS 2017/036
+GS 2017/036
+GS 2017/075
+GS 2017/075
+GS 2017/075
+GS 2017/075
+GS 2017/075
 
 171.1
 
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+Erlasstitel
 Ingress
 § 3 Abs. 2
 §5
@@ -3124,10 +3205,10 @@ Ingress
 § 17 Abs. 2
 § 17bis
 § 18 Abs. 2
-Titel 1.3a.
 
 Beschluss
 04.09.1980
+28.11.2017
 29.09.2016
 23.05.2013
 28.09.2006
@@ -3162,10 +3243,10 @@ Beschluss
 23.05.2013
 28.09.2006
 23.05.2013
-23.05.2013
 
 Inkrafttreten
 01.01.1982
+01.01.2018
 10.12.2016
 03.08.2013
 16.12.2006
@@ -3200,10 +3281,10 @@ Inkrafttreten
 03.08.2013
 16.12.2006
 03.08.2013
-03.08.2013
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 totalrevidiert
@@ -3238,10 +3319,10 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
 
 GS Fundstelle
 GS 22, 95
+GS 2017/075
 GS 2016/048
 GS 2013/042
 GS 28, 903
@@ -3276,18 +3357,21 @@ GS 28, 904
 GS 2013/042
 GS 28, 904
 GS 2013/042
-GS 2013/042
 
 49
 
 171.1
 Element
+Titel 1.3a.
 § 18a
 § 19
 § 20
+§ 20 Abs. 1
 § 21
 § 22
+§ 22 Abs. 1
 § 23
+§ 23 Abs. 4
 § 24
 § 25
 § 26
@@ -3297,6 +3381,7 @@ Element
 § 30
 § 31
 § 32
+§ 35 Abs. 1
 § 36 Abs. 1
 § 36 Abs. 1
 § 36 Abs. 1, 1.
@@ -3309,10 +3394,182 @@ Element
 § 37 Abs. 1
 § 37 Abs. 2
 § 37a
+§ 39 Abs. 1
 § 39 Abs. 1, 1.
 § 39 Abs. 1, 3.
 § 39 Abs. 2
+§ 39 Abs. 2
 § 39 Abs. 3
+§ 45 Abs. 2
+
+50
+
+Beschluss
+23.05.2013
+23.05.2013
+31.08.2006
+31.08.2006
+06.07.2017
+31.08.2006
+31.08.2006
+06.07.2017
+31.08.2006
+06.07.2017
+31.08.2006
+31.08.2006
+31.08.2006
+31.08.2006
+31.08.2006
+31.08.2006
+31.08.2006
+31.08.2006
+31.08.2006
+28.11.2017
+23.11.1999
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+28.11.2017
+23.05.2013
+23.05.2013
+23.11.1999
+28.11.2017
+23.05.2013
+28.11.2017
+
+Inkrafttreten
+03.08.2013
+03.08.2013
+01.01.2007
+01.01.2007
+01.01.2018
+01.01.2007
+01.01.2007
+01.01.2018
+01.01.2007
+01.01.2018
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2018
+01.01.2000
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+01.01.2018
+03.08.2013
+03.08.2013
+01.01.2000
+01.01.2018
+03.08.2013
+01.01.2018
+
+Änderung
+eingefügt
+eingefügt
+totalrevidiert
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+totalrevidiert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+
+GS Fundstelle
+GS 2013/042
+GS 2013/042
+GS 28, 819
+GS 28, 819
+GS 2017/036
+GS 28, 819
+GS 28, 819
+GS 2017/036
+GS 28, 819
+GS 2017/036
+GS 28, 819
+GS 28, 819
+GS 28, 819
+GS 28, 819
+GS 28, 819
+GS 28, 819
+GS 28, 819
+GS 28, 819
+GS 28, 819
+GS 2017/075
+GS 26, 471
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2017/075
+GS 2013/042
+GS 2013/042
+GS 26, 471
+GS 2017/075
+GS 2013/042
+GS 2017/075
+
+171.1
+Element
 § 49
 § 49 Abs. 1
 § 57 Abs. 2
@@ -3321,175 +3578,6 @@ Element
 § 57a
 § 57b
 § 57c
-
-50
-
-Beschluss
-23.05.2013
-31.08.2006
-31.08.2006
-31.08.2006
-31.08.2006
-31.08.2006
-31.08.2006
-31.08.2006
-31.08.2006
-31.08.2006
-31.08.2006
-31.08.2006
-31.08.2006
-31.08.2006
-31.08.2006
-23.11.1999
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.11.1999
-23.05.2013
-23.05.2013
-23.05.2013
-30.10.2008
-30.10.2008
-30.08.2001
-30.10.2008
-30.10.2008
-30.10.2008
-
-Inkrafttreten
-03.08.2013
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2000
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-01.01.2000
-03.08.2013
-03.08.2013
-03.08.2013
-01.01.2009
-01.01.2009
-17.11.2001
-01.01.2009
-01.01.2009
-01.01.2009
-
-Änderung
-eingefügt
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 2013/042
-GS 28, 819
-GS 28, 819
-GS 28, 819
-GS 28, 819
-GS 28, 819
-GS 28, 819
-GS 28, 819
-GS 28, 819
-GS 28, 819
-GS 28, 819
-GS 28, 819
-GS 28, 819
-GS 28, 819
-GS 28, 819
-GS 26, 471
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 26, 471
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 30, 31
-GS 30, 31
-GS 27, 203
-GS 30, 31
-GS 30, 31
-GS 30, 31
-
-171.1
-Element
 § 57d
 § 57d Abs. 1
 § 57e
@@ -3521,16 +3609,16 @@ Element
 § 66 Abs. 5
 § 67
 § 69 Abs. 1, 1.
-§ 69 Abs. 1, 1a.
-§ 69 Abs. 1, 4.
-§ 69 Abs. 1, 10a.
-§ 72 Abs. 1
-§ 72 Abs. 3
-§ 75 Abs. 3
-§ 76 Abs. 2
-§ 77 Abs. 3
 
 Beschluss
+23.05.2013
+23.05.2013
+30.10.2008
+30.10.2008
+30.08.2001
+30.10.2008
+30.10.2008
+30.10.2008
 30.10.2008
 23.05.2013
 30.10.2008
@@ -3562,16 +3650,16 @@ Beschluss
 23.05.2013
 28.09.2006
 23.05.2013
-29.09.2016
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
 
 Inkrafttreten
+03.08.2013
+03.08.2013
+01.01.2009
+01.01.2009
+17.11.2001
+01.01.2009
+01.01.2009
+01.01.2009
 01.01.2009
 01.10.2013
 01.01.2009
@@ -3603,16 +3691,16 @@ Inkrafttreten
 03.08.2013
 16.12.2006
 03.08.2013
-10.12.2016
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
 
 Änderung
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+totalrevidiert
+eingefügt
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -3644,16 +3732,16 @@ geändert
 geändert
 totalrevidiert
 aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
 
 GS Fundstelle
+GS 2013/042
+GS 2013/042
+GS 30, 31
+GS 30, 31
+GS 27, 203
+GS 30, 31
+GS 30, 31
+GS 30, 31
 GS 30, 31
 GS 2013/052
 GS 30, 31
@@ -3685,19 +3773,19 @@ GS 28, 904
 GS 2013/042
 GS 28, 904
 GS 2013/042
-GS 2016/048
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
 
 51
 
 171.1
 Element
+§ 69 Abs. 1, 1a.
+§ 69 Abs. 1, 4.
+§ 69 Abs. 1, 10a.
+§ 72 Abs. 1
+§ 72 Abs. 3
+§ 75 Abs. 3
+§ 76 Abs. 2
+§ 77 Abs. 3
 § 80 Abs. 5
 § 81 Abs. 2
 § 81 Abs. 2
@@ -3729,18 +3817,18 @@ Element
 § 94 Abs. 2
 § 94 Abs. 3
 § 94 Abs. 4
-§ 96 Abs. 1
-§ 96 Abs. 2
-§ 96 Abs. 3
-§ 97 Abs. 1
-Titel 2.2.9.
-§ 99 Abs. 1
-§ 100
-§ 101
 
 52
 
 Beschluss
+29.09.2016
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
 27.04.1989
 26.11.1992
 23.05.2013
@@ -3772,16 +3860,16 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
 
 Inkrafttreten
+10.12.2016
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
 27.04.1989
 26.11.1992
 03.08.2013
@@ -3813,18 +3901,18 @@ Inkrafttreten
 03.08.2013
 03.08.2013
 03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
-03.08.2013
 
 Änderung
 eingefügt
 geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
 geändert
 eingefügt
 geändert
@@ -3854,16 +3942,16 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
 
 GS Fundstelle
+GS 2016/048
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
 GS 23, 309
 GS 24, 211
 GS 2013/042
@@ -3895,17 +3983,20 @@ GS 2013/042
 GS 2013/042
 GS 2013/042
 GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
-GS 2013/042
 
 171.1
 Element
+§ 96 Abs. 1
+§ 96 Abs. 1
+§ 96 Abs. 2
+§ 96 Abs. 2
+§ 96 Abs. 3
+§ 96 Abs. 3
+§ 97 Abs. 1
+Titel 2.2.9.
+§ 99 Abs. 1
+§ 100
+§ 101
 § 101 Abs. 1, 2.
 § 106 Abs. 1
 § 106 Abs. 2
@@ -3922,6 +4013,17 @@ Element
 
 Beschluss
 23.05.2013
+06.07.2017
+23.05.2013
+06.07.2017
+23.05.2013
+06.07.2017
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
 29.09.2016
 29.09.2016
 23.05.2013
@@ -3936,6 +4038,17 @@ Beschluss
 23.05.2013
 
 Inkrafttreten
+03.08.2013
+01.01.2018
+03.08.2013
+01.01.2018
+03.08.2013
+01.01.2018
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
 03.08.2013
 10.12.2016
 10.12.2016
@@ -3952,6 +4065,17 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -3966,6 +4090,17 @@ geändert
 geändert
 
 GS Fundstelle
+GS 2013/042
+GS 2017/036
+GS 2013/042
+GS 2017/036
+GS 2013/042
+GS 2017/036
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
 GS 2013/042
 GS 2016/048
 GS 2016/048
