@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.41"
 title: "Verordnung über die Information und den Datenschutz"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/132421/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/132430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23589"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ tisch umstrittene Fragen betreffen oder die betreffenden Geschäfte
 Gegenstand späterer Rechtsstreitigkeiten bilden können. Über die
 Informationstätigkeit nach erfolgter Beschlussfassung ist im Einzelfall
 zu entscheiden.
-1. 10. 08 - 62
+1. 1. 18 - 99
 
 1
 
@@ -87,7 +87,7 @@ Informationsbeständen
 
 § 6. Das Verzeichnis der Informationsbestände nach § 14 Abs. 4
 IDG enthält insbesondere Angaben über das Ordnungssystem, das
-eine Übersicht über den Aufgabenbereiche des öffentlichen Organs
+eine Übersicht über die Aufgabenbereiche des öffentlichen Organs
 vermittelt (Registraturplan), und über alle systematisch erschliessbaren
 Datensammlungen.
 
@@ -123,9 +123,9 @@ erfordern ein schriftliches Gesuch beim nach § 1 zuständigen Organ. Gesuch
 Datum ihrer Entstehung und ihre Urheberschaft.
 3 Kann das öffentliche Organ nicht mit vertretbarem Aufwand feststellen, welche Information verlangt wird, kann es von der Gesuchstellerin oder dem Gesuchsteller eine Präzisierung verlangen. Es weist
 sie oder ihn auf die Folgen einer ausbleibenden Präzisierung hin.
-4 Macht die Gesuchstellerin oder der Gesuchsteller nicht innert
-zehn Tagen die für die Feststellung der verlangten Informationen
-zusätzlich erforderlichen Angaben, gilt das Gesuch als zurückgezogen.
+4 Macht die Gesuchstellerin oder der Gesuchsteller nicht innert zehn
+Tagen die für die Feststellung der verlangten Informationen zusätzlich
+erforderlichen Angaben, gilt das Gesuch als zurückgezogen.
 § 9. 1 Das öffentliche Organ, an das sich das Gesuch richtet, Behandlung
 behandelt dieses selbst, soweit keine andere Stelle für zuständig erklärt
 worden ist.
@@ -143,7 +143,7 @@ durch Einsichtnahme beim öffentlichen Organ oder durch Zustellung
 von Kopien.
 3 Er kann auf elektronischem Weg gewährt werden, wenn die verlangte Information keine Personendaten enthält oder die Personendaten vor unbefugtem Zugriff Dritter ausreichend geschützt sind.
 
-1. 10. 08 - 62
+1. 1. 18 - 99
 
 3
 
@@ -155,8 +155,8 @@ b. Einsichtnahme beim
 öffentlichen
 Organ
 
-§ 11. 1 Die Einsichtnahme findet bei dem öffentlichen Organ
-statt, das für die Behandlung des Gesuchs zuständig ist.
+§ 11. 1 Die Einsichtnahme findet bei dem öffentlichen Organ statt,
+das für die Behandlung des Gesuchs zuständig ist.
 2 Das Organ kann sich auf die Vorlage von Kopien beschränken,
 insbesondere wenn Informationen anonymisiert werden müssen.
 3 Es kann die Identität der Gesuchstellerin oder des Gesuchstellers
@@ -222,12 +222,12 @@ verantwortliche Organ überweisen.
 bearbeiten, überweist es das Gesuch an diesen zur Behandlung, sofern
 es diesen vertraglich zur Auskunftserteilung verpflichtet hat und die
 Auskunft nicht selbst erteilen kann.
-§ 18. 1 Die Auskunft wird in der Regel schriftlich in der Form Form und Umeines Ausdrucks oder einer Fotokopie erteilt. Sie kann auf andere fang der Ausgeeignete Weise oder, mit Zustimmung der gesuchstellenden Person, kunftserteilung
-mündlich erteilt werden.
-2 Sie kann mit Zustimmung der gesuchstellenden Person auf elektronischem Weg erteilt werden, wenn die Übermittlung vor dem Zugriff unberechtigter Dritter ausreichend geschützt ist.
+§ 18. 1 Die Auskunft wird in der Regel schriftlich in der Form eines Form und UmAusdrucks oder einer Fotokopie erteilt. Sie kann auf andere geeignete fang der AusWeise oder, mit Zustimmung der gesuchstellenden Person, mündlich kunftserteilung
+erteilt werden.
+2 Sie kann mit Zustimmung der gesuchstellenden Person auf elektronischem Weg erteilt werden, wenn die Übermittlung vor dem Zugriff
+unberechtigter Dritter ausreichend geschützt ist.
 3 Die Auskunft umfasst:
-a. die Informationen, die über die gesuchstellende Person in den
-Informationsbeständen des öffentlichen Organs vorhanden sind,
+a. die Informationen, die über die gesuchstellende Person in den Informationsbeständen des öffentlichen Organs vorhanden sind,
 b. die Rechtsgrundlage und den Zweck der Datenbearbeitung, die an
 der Datenbearbeitung beteiligten Organe und die regelmässigen
 Informationsempfängerinnen und -empfänger.
@@ -238,7 +238,7 @@ Verwandtschaft sowie im Zeitpunkt des Versterbens bestehende Ehe,
 eingetragene Partnerschaft und eheähnliche Lebensgemeinschaft mit
 der verstorbenen Person begründen ein Interesse.
 
-1. 10. 08 - 62
+1. 1. 18 - 99
 
 5
 
@@ -278,13 +278,13 @@ oder anerkannte Selbstregulierungsbestimmungen im Empfängerstaat
 einen angemessenen Schutz der übermittelten Daten gewährleisten.
 Das öffentliche Organ kann hierfür auf die Liste der oder des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten gemäss
 Art. 7 der Verordnung vom 14. Juni 1993 zum Bundesgesetz über den
-Datenschutz6 abstellen.
+Datenschutz5 abstellen.
 2 Erfolgt die grenzüberschreitende Übermittlung von Personendaten gestützt auf § 19 lit. c IDG, ist die oder der Beauftragte für den
 Datenschutz über die vereinbarten Sicherheitsvorkehrungen vorab zu
 informieren.
-3 Die grenzüberschreitende Übermittlung von Personendaten
-kann im Einzelfall auch gestützt auf die Einwilligung der betroffenen
-Person erfolgen.
+3 Die grenzüberschreitende Übermittlung von Personendaten kann
+im Einzelfall auch gestützt auf die Einwilligung der betroffenen Person
+erfolgen.
 
 Elektronische
 Veröffentlichungen
@@ -298,8 +298,8 @@ Verordnung über die Information und den Datenschutz (IDV)
 
 170.41
 
-§ 24. 1 Besondere Risiken im Sinne von § 10 IDG liegen bei Voraussetzuneinem Vorhaben zur Bearbeitung von Personendaten insbesondere gen der Vorabkontrolle
-dann vor, wenn es
+§ 24. 1 Besondere Risiken im Sinne von § 10 IDG liegen bei einem VoraussetzunVorhaben zur Bearbeitung von Personendaten insbesondere dann vor, gen der Vorabkontrolle
+wenn es
 a. ein Abrufverfahren vorsieht,
 b. die Sammlung einer Vielzahl besonderer Personendaten betrifft,
 c. mit dem Einsatz neuer Technologien verbunden ist,
@@ -330,8 +330,9 @@ e. die zum Schutz der Informationen vorzukehrenden Massnahmen,
 f. die Kontrolle der Auftragserfüllung,
 g. die bei Pflichtverletzung vorgesehenen Sanktionen,
 h. die Vertragsdauer und die Voraussetzungen der Vertragsauflösung.
-3 Die vorgesetzte Stelle genehmigt Aufträge für das Bearbeiten besonderer Personendaten.
-1. 10. 08 - 62
+3 Die vorgesetzte Stelle genehmigt Aufträge für das Bearbeiten
+besonderer Personendaten.
+1. 1. 18 - 99
 
 7
 
@@ -342,10 +343,10 @@ Verordnung über die Information und den Datenschutz (IDV)
 
 § 26. 1 Prüfungs- und Bewertungsstellen gemäss § 13 IDG sind
 die aufgrund der Verordnung über die Datenschutzzertifizierung vom
-28. September 2007 (VDSZ)7 akkreditierten Zertifizierungsstellen. Die
-Bestimmungen der VDSZ7 über Gegenstand und Verfahren gelten
+28. September 2007 (VDSZ)6 akkreditierten Zertifizierungsstellen. Die
+Bestimmungen der VDSZ6 über Gegenstand und Verfahren gelten
 sinngemäss.
-2 Die Aufgaben des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten gemäss Art. 9 und 10 VDSZ7 werden soweit erforderlich durch die Beauftragte oder den Beauftragten für den Datenschutz wahrgenommen.
+2 Die Aufgaben des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten gemäss Art. 9 und 10 VDSZ6 werden soweit erforderlich durch die Beauftragte oder den Beauftragten für den Datenschutz wahrgenommen.
 
 5. Abschnitt: Organisatorische Bestimmungen
 Verantwortung
@@ -364,8 +365,7 @@ Amtes wegen und auf Gesuch,
 b. fördert die Information und die Weiterbildung der Mitarbeitenden
 im Bereich des IDG.
 2 Die Koordinationsstelle arbeitet bei der Erfüllung ihrer Aufgaben mit der oder dem Beauftragten für den Datenschutz zusammen.
-3 Für den Verkehr mit der Koordinationsstelle bezeichnen die
-Direktionen je eine zentrale Ansprechperson.
+3 Für den Verkehr mit der Koordinationsstelle bezeichnen die Direktionen je eine zentrale Ansprechperson.
 
 Verkehr mit
 der oder dem
@@ -385,8 +385,8 @@ Verordnung über die Information und den Datenschutz (IDV)
 
 170.41
 
-§ 30. 1 Die Einheiten der kantonalen Verwaltung teilen der BerichtStaatskanzlei auf dem Dienstweg jährlich zuhanden des Geschäfts- erstattung
-berichtes mit:
+§ 30. 1 Die Einheiten der kantonalen Verwaltung teilen der Staats- Berichtkanzlei auf dem Dienstweg jährlich zuhanden des Geschäftsberichtes erstattung
+mit:
 a. die Anzahl der im Berichtsjahr schriftlich eingereichten Gesuche
 um Informationszugang,
 b. die Anzahl der angenommenen und der ganz oder teilweise abgelehnten schriftlichen Gesuche,
@@ -406,10 +406,10 @@ zentralen Ansprechperson der zuständigen Direktion und der Koordinationsstelle 
 3 Der Verkehr mit den übrigen öffentlichen Organen richtet sich
 nach den von diesen getroffenen organisatorischen Regelungen.
 § 33. Will das öffentliche Organ einer Empfehlung der oder des Empfehlungen
-Beauftragten für den Datenschutz nicht folgen, erlässt es innert
-60 Tagen nach deren Empfang eine begründete Verfügung.
+Beauftragten für den Datenschutz nicht folgen, erlässt es innert 60 Tagen
+nach deren Empfang eine begründete Verfügung.
 
-1. 10. 08 - 62
+1. 1. 18 - 99
 
 9
 
@@ -426,8 +426,8 @@ bei Rekursen
 Gebühren
 
 § 35. 1 Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Gebührenordnung für die
-Verwaltungsbehörden vom 30. Juni 19665 und die Verordnung über die
-Gebühren der Gemeindebehörden vom 8. Dezember 19664.
+Verwaltungsbehörden vom 30. Juni 19664 und der Gebührenordnung
+der Gemeinden.7
 2 Die Gebühren für die Gewährung des Informationszugangs richten sich nach dem Anhang zu dieser Verordnung.
 3 Das öffentliche Organ verzichtet auf die Erhebung von Gebühren, wenn die Kosten der Gebührenerhebung den Gebührenbetrag
 übersteigen. Gebühren unter Fr. 50 werden nicht erhoben.
@@ -470,13 +470,14 @@ Inkrafttreten
 OS 63, 319; Begründung siehe ABl 2008, 916.
 LS 170.4.
 3 LS 172.11.
-4 LS 681.
-5 LS 682.
-6 SR 235.11.
-7 SR 235.13.
+4 LS 682.
+5 SR 235.11.
+6 SR 235.13.
+7 Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 311; ABl 2016-07-15). In Kraft
+seit 1. Januar 2018.
 2
 
-1. 10. 08 - 62
+1. 1. 18 - 99
 
 11
 
