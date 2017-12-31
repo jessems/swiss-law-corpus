@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.18"
 title: "Beschluss des Kantonsrates über die Festsetzung der Entschädigung für die Mitglieder des Regierungsrates"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/125309/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/125312/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22457"
 format: "pdf"
 ---
@@ -24,12 +24,12 @@ I. a. Der Jahreslohn der Mitglieder des Regierungsrates beträgt
 125% des höchsten Lohnes gemäss Klasse 29 der Vollzugsverordnung zum Personalgesetz4. Der Lohnanspruch beginnt mit dem Amtsantritt und endet mit dem Ausscheiden
 aus dem Amt. Vorbehalten bleiben die Bestimmungen des
 Personalrechts über den Lohnnachgenuss im Todesfall.
-b. Die Regierungspräsidentin oder der Regierungspräsident
-erhält eine Zulage von Fr. 23 314, die Vizepräsidentin oder
-der Vizepräsident eine solche von Fr. 11 657.
-c. Für besondere mit dem Amt verbundene Auslagen wird
+b.5 Die Regierungspräsidentin oder der Regierungspräsident
+erhält eine Zulage von Fr. 23 432, die Vizepräsidentin oder
+der Vizepräsident eine solche von Fr. 11 716.
+c.5 Für besondere mit dem Amt verbundene Auslagen wird
 den Mitgliedern des Regierungsrates eine feste jährliche
-Entschädigung von Fr. 12 000 ausgerichtet.
+Entschädigung von Fr. 12 060 ausgerichtet.
 d. Die Zulagen gemäss Ziff. I lit. b und die Spesenvergütungen gemäss Ziff. I lit. c werden im gleichen Masse der Teuerung angepasst wie die Löhne des Staatspersonals.
 II. Entschädigungen, namentlich Honorare, Sitzungsgelder und
 Pauschalspesen, die den Mitgliedern des Regierungsrates in ihrer Eigenschaft als Vertreterinnen und Vertreter des Kantons in Organisationen des öffentlichen und privaten Rechts zukommen, fallen in die
@@ -40,7 +40,7 @@ b. die Ausrichtung von Familienzulagen,
 c. die Rechte und Pflichten bei Elternschaft, Krankheit und Unfall,
 d. den Rechtsschutz.
 
-1. 1. 16 - 91
+1. 4. 18 - 100
 
 1
 
@@ -57,6 +57,8 @@ OS 70, 374.
 ABl 2015-09-18.
 3 LS 172.1.
 4 LS 177.111.
+5 Fassung gemäss RRB vom 1. November 2017 (OS 73, 15; ABl 2017-11-10). In
+Kraft seit 1. Januar 2018.
 2
 
 2
