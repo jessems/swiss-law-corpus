@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2015-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/180/versions/1886/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/180/versions/2059/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2956"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Verwaltung der Gemeinden
 
 (Gemeindegesetz)
 
-Vom 28.05.1970 (Stand 01.07.2015)
+Vom 28.05.1970 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -29,9 +29,11 @@ beschliesst:[^2]
 
 <sup>1</sup> Gemeinden im Sinne dieses Gesetzes sind die Einwohnergemeinden, die Bürgergemeinden und die Burgergemeinden.
 
-###### § 2 Gemeindeautonomie
+###### § 2 Gemeindeautonomie, Anhörung der Gemeinden \*
 
 <sup>1</sup> Die Gemeinden ordnen ihre Angelegenheiten im Rahmen von Verfassung und Gesetz selbständig.
+
+<sup>2</sup> Der Regierungsrat sorgt für die rechtzeitige und geeignete Anhörung der Gemeinden, wenn sie durch beabsichtigte Erlasse und Beschlüsse betroffen sind. \*
 
 ###### § 3 Aufsicht des Kantons
 
@@ -85,9 +87,9 @@ beschliesst:[^2]
 
 ###### § 9 Unvereinbarkeit
 
-<sup>1</sup> Nicht in die Gemeindebehörden und die Kontrollorgane wählbar sind die Mitglieder des Regierungsrates und die Mitglieder des Kantonsgerichts sowie die Gemeindeangestellten mit Ausnahme der Lehrkräfte. Vorbehalten sind die besonderen, für die einzelnen Gemeindebehörden geltenden Unvereinbarkeiten. \*
+<sup>1</sup> Die Mitglieder des Regierungsrats und des Kantonsgerichts sowie die Gemeindeangestellten dürfen nicht den Gemeindebehörden und den Kontrollorganen angehören. Lehrkräfte an Gemeinde- oder an Kreisschulen dürfen nicht den Behörden und Kontrollorganen der Gemeinde bzw. der beteiligten Gemeinden angehören, ausser die Gemeindeordnung sieht die Vereinbarkeit vor. Vorbehalten sind die besonderen, für die einzelnen Gemeindebehörden geltenden Unvereinbarkeiten und Vereinbarkeiten. \*
 
-<sup>2</sup> In die Behörden, deren Zuständigkeit sich auf bestimmte Einzelaufgaben der Gemeinde beschränkt (§§ 91–97), in den Einwohnerrat und in die Hilfsorgane sind die Gemeindeangestellten wählbar. In den Gemeinderat sind nebenbeschäftigte Gemeindeangestellte mit Bewilligung des Regierungsrats wählbar. \*
+<sup>2</sup> Die Gemeindeangestellten dürfen dem Einwohnerrat sowie den kollegial zusammengesetzten Hilfsorganen (§§ 104 bis 106) angehören. Nebenbeschäftigte Gemeindeangestellte dürfen mit Bewilligung des Regierungsrats dem Gemeinderat angehören. \*
 
 <sup>3</sup> Der Regierungsrat bezeichnet die Funktionen in der kantonalen Verwaltung, die mit der Mitgliedschaft in bestimmten Gemeindebehörden und Kontrollorganen unvereinbar sind. \*
 
@@ -109,13 +111,13 @@ beschliesst:[^2]
 
 <sup>1</sup> Für die folgenden Behörden beginnen die Amtsperioden zu folgenden Zeitpunkten:
 
-- a. für die Gemeinderäte, die Gemeindepräsidien, die Einwohnerräte und die Gemeindekommissionen am 1. Juli der Jahre 2004, 2008 usw.;
+- a. \* für die Gemeinderäte, die Gemeindepräsidien, die Gemeindeversammlungspräsidien, die Einwohnerräte und die Gemeindekommissionen am 1. Juli der Jahre 2004, 2008 usw.;
 - b. für die Schulräte am 1. August der Jahre 2004, 2008 usw.;
 - c. für die Sozialhilfebehörde am 1. Januar der Jahre 2005, 2009 usw.
 
-<sup>2</sup> Für die Behörden und Organe gemäss den §§ 95, 97, 98, 101, 104 Absatz 1 und 106 beginnen die Amtsperioden am 1. Juli der Jahre 2004, 2008 usw. \*
+<sup>2</sup> Für die Behörden und Organe gemäss den §§ 95, 98, 101, 104 Absatz 1 und 106 beginnen die Amtsperioden am 1. Juli der Jahre 2004, 2008 usw. \*
 
-<sup>3</sup> Die Gemeinden können durch Reglement vorsehen, dass
+<sup>3</sup> Die Gemeinden können durch Reglement vorsehen, dass:
 
 - a. die Amtsperioden aller oder einzelner der Behörden und Organe gemäss Absatz 2 am 1. Januar der Jahre 2005, 2009 usw. beginnen;
 - b. die Amtsperiode der einzelnen Sitze in der Rechnungsprüfungskommission zu unterschiedlichen Zeitpunkten beginnt.
@@ -136,11 +138,11 @@ beschliesst:[^2]
 
 <sup>1</sup> Unter Vorbehalt besonderer gesetzlicher Bestimmungen untersteht jede Gemeindebehörde in disziplinarrechtlicher Hinsicht einer Aufsichtsinstanz.
 
-<sup>2</sup> Die Aufsichtsinstanz überprüft die Amtsführung einzelner Behördemitglieder oder des Gesamtkollegiums, wenn diese Gegenstand einer Beschwerde bildet oder wenn auf Grund eigener Wahrnehmungen Zweifel an der ordnungsgemässen Amtsführung entstehen.
+<sup>2</sup> Die Aufsichtsinstanz überprüft die Amtsführung einzelner Behördemitglieder oder des Gesamtkollegiums, wenn diese Gegenstand einer Beschwerde bildet oder wenn aufgrund eigener Wahrnehmungen Zweifel an der ordnungsgemässen Amtsführung entstehen.
 
 <sup>3</sup> Liegt eine Pflichtverletzung vor, so verhängt die Aufsichtsinstanz je nach dem Verschulden die gebotenen Disziplinarmassnahmen. Ein Disziplinarverfahren kann auch angehoben werden, wenn das Behördemitglied wegen eines Verbrechens oder schweren Vergehens des Amtes unwürdig geworden ist.
 
-<sup>4</sup> Disziplinarmassnahmen sind
+<sup>4</sup> Disziplinarmassnahmen sind:
 
 - 1. Verweis,
 - 2. \* Geldbusse bis CHF 1'000,
@@ -307,11 +309,11 @@ beschliesst:[^2]
 
 ###### § 34b \* Gemeinsame Behörden
 
-<sup>1</sup> Mehrere Gemeinden können durch Vertrag anstelle der eigenen Behörde gemäss den §§ 91, 92, 95 oder 97 eine gemeinsame Behörde einsetzen. \*
+<sup>1</sup> Mehrere Gemeinden können durch Vertrag anstelle der eigenen Behörde gemäss den §§ 91, 92 oder 95 eine gemeinsame Behörde einsetzen. \*
 
 <sup>2</sup> Eine gemeinsame Behörde kann nur mit basellandschaftlichen Gemeinden eingesetzt werden.
 
-<sup>3</sup> Die gemeinsame Behörde übt dieselben Aufgaben und Befugnisse aus wie die vormals gemeindegeigenen und untersteht denselben Bestimmungen.
+<sup>3</sup> Die gemeinsame Behörde übt dieselben Aufgaben und Befugnisse aus wie die vormals gemeindeeigenen und untersteht denselben Bestimmungen.
 
 ###### § 34b<sup>bis</sup> \* Kindes- und Erwachsenenschutzbehörde
 
@@ -331,11 +333,11 @@ beschliesst:[^2]
 
 <sup>3</sup> Können sich die Einwohnergemeinden nicht einigen, regelt der Regierungsrat die Verhältnisse.
 
-<sup>4</sup> Mitglieder der Spruchkörper und Mitarbeitende der Kindes- und Erwachsenenschutzbehörde
+<sup>4</sup> Mitglieder der Spruchkörper und Mitarbeitende der Kindes- und Erwachsenenschutzbehörde:
 
 - a. dürfen nicht gleichzeitig Mitglied oder Mitarbeitende des Kantonsgerichts, ihrer Aufsichtsbehörde, des Kantonalen Sozialamtes, der Sozialhilfebehörden oder Ärztin oder Arzt der Kantonalen Psychiatrischen Dienste sein und dürfen keine Beistandschaften und Vormundschaften führen, die in ihren Zuständigkeitsbereich fallen;
-- b. unterstehen der Verschwiegenheitspflicht gemäss Artikel 451 Absatz 1 ZGB;
-- c. unterstehen nicht den §§ 21, 22, 30, 31 Absatz 1, 32 und 32a.
+- b. unterstehen der Verschwiegenheitspflicht gemäss Art. 451 Absatz 1 ZGB;
+- c. \* unterstehen nicht den §§ 21, 30, 31 Absatz 1, 32 und 32a.
 
 <sup>5</sup> Mitarbeitende der kommunalen Sozialdienste dürfen in der Regel in Fällen, in denen sie von der Kindes- und Erwachsenenschutzbehörde mit Abklärungen im Sinne von § 62 Absatz 3 Gesetz über die Einführung des Zivilgesetzbuches[^8] beauftragt wurden, nicht als Mandatsträger bzw. Mandatsträgerin ernannt werden.
 
@@ -367,7 +369,7 @@ beschliesst:[^2]
 
 <sup>3</sup> Die Statuten können weitere Organe vorsehen. In diesem Fall bezeichnen die Statuten deren Aufgaben sowie dasjenige Organ, das den Zweckverband vertritt.
 
-###### § 34f \* Verordnungkompetenz
+###### § 34f \* Verordnungskompetenz
 
 <sup>1</sup> In den Statuten kann der Zweckverband ermächtigt werden, ausführende Verordnungen zu bestimmten Sachgebieten zu erlassen.
 
@@ -402,6 +404,10 @@ beschliesst:[^2]
 ###### § 34l \* Geltung für Anstalten
 
 <sup>1</sup> Für die Anstalten gelten die Bestimmungen über die Zweckverbände sinngemäss.
+
+###### § 34m \* Publikation der Erlasse
+
+<sup>1</sup> Die Zweckverbände und Anstalten publizieren ihre geltenden Erlasse auf den Internetseiten ihrer angeschlossenen Gemeinden.
 
 # 3 Die Einwohnergemeinden
 
@@ -509,7 +515,7 @@ beschliesst:[^2]
 
 <sup>1</sup> 2 oder mehrere Einwohnergemeinden können sich durch Vertrag zu einer neuen Einwohnergemeinde zusammenschliessen.
 
-<sup>2</sup> Auf den Zeitpunkt des Zusammenschlusses hin
+<sup>2</sup> Auf den Zeitpunkt des Zusammenschlusses hin:
 
 - a. enden die Amtsperioden der bisherigen Behörden und beginnen diejenigen der neuen Behörden für den Rest der laufenden Amtsperioden,
 - b. sind die Rechte und Pflichten aus bisherigem Zusammenwirken gemäss § 34 Absatz 1 aufgehoben,
@@ -556,14 +562,14 @@ beschliesst:[^2]
 
 ###### § 41 Wohlfahrtspflege
 
-<sup>1</sup> Die Wohlfahrtspflege umfasst die Erstellung und den Unterhalt der dem Gemeinwohl dienenden baulichen Anlagen, die Unterstützung und Betreuung der wirtschaftlich Schwachen und Gefährdeten sowie die übrigen Massnahmen, die geeignet sind, den Zustand der Bevölkerung in geistiger, sittlicher, gesundheitlicher und wirtschaftlicher Beziehung zu heben. Dazu gehören unter Vorbehalt des Bundesrechts und des kantonalen Rechts insbesondere
+<sup>1</sup> Die Wohlfahrtspflege umfasst die Erstellung und den Unterhalt der dem Gemeinwohl dienenden baulichen Anlagen, die Unterstützung und Betreuung der wirtschaftlich Schwachen und Gefährdeten sowie die übrigen Massnahmen, die geeignet sind, den Zustand der Bevölkerung in geistiger, sittlicher, gesundheitlicher und wirtschaftlicher Beziehung zu heben. Dazu gehören unter Vorbehalt des Bundesrechts und des kantonalen Rechts insbesondere:
 
-- 1. das Schulwesen
-- 2. das Fürsorgewesen
-- 3. das Strassenwesen
-- 4. das Gesundheitswesen
-- 5. die Kehrichtbeseitigung
-- 6. die Wasserversorgung
+- 1. das Schulwesen,
+- 2. das Fürsorgewesen,
+- 3. das Strassenwesen,
+- 4. das Gesundheitswesen,
+- 5. die Kehrichtbeseitigung,
+- 6. die Wasserversorgung,
 - 7. die Abwasserbeseitigung.
 
 ###### § 42 Öffentliche Ordnung, Ordnungsbussen und Gemeindepolizei \*
@@ -597,15 +603,15 @@ beschliesst:[^2]
 - a. \* einen Patrouillendienst mit den Kompetenzen gemäss den Absätzen 3 und 4 betreiben,
 - b. \* den öffentlichen Raum nach Massgabe der Polizeigesetzgebung mit Videokameras überwachen.
 
-<sup>3</sup> Die Personen, die mit der Wahrung der öffentlichen Ordnung betraut sind, \*
+<sup>3</sup> Die Personen, die mit der Wahrung der öffentlichen Ordnung betraut sind: \*
 
 - a. \* fordern auf, ermahnen, vermitteln, schlichten und regeln;
 - b. \* sind befugt, Privatgrundstücke zu betreten;
-- c. \* sind befugt, die Bekanntgabe der Identität störender Personen zu verlangen und im Weigerungsfalle die Straffolgen von Artikel 292 des Strafgesetzbuches[^10] anzudrohen;
+- c. \* sind befugt, die Bekanntgabe der Identität störender Personen zu verlangen und im Weigerungsfalle die Straffolgen von Art. 292 des Strafgesetzbuches[^10] anzudrohen;
 - d. \* können gegen störende Personen, deren Verhalten als strafbar erscheint, Strafanzeige bei der kantonalen Strafverfolgungsbehörde oder beim Gemeinderat einreichen;
 - e. \* können uniformiert werden; die Uniform muss sich deutlich von derjenigen der Polizei Basel-Landschaft unterscheiden;
 - f. \* können aus den in § 41 Absatz 1 Buchstaben a und b Polizeigesetz[^11] umschriebenen Gründen zum Selbst- und Drittschutz mit folgenden Waffen und Geräten ausgestattet werden:
-  -  Schlagstöcke (Artikel 4 Absatz 1 Buchstabe d Waffengesetz[^12]);
+  -  Schlagstöcke (Art. 4 Absatz 1 Buchstabe d Waffengesetz[^12]);
   -  Geräte, die nicht unter das Waffengesetz fallen (Pfefferspray usw.).
 
 <sup>4</sup> Besteht eine Gemeindepolizei, so verfügt diese für die Wahrung der öffentlichen Ordnung über die gemeindepolizeilichen Mittel und Kompetenzen gemäss Polizeigesetz . \*
@@ -638,7 +644,7 @@ beschliesst:[^2]
 - b. \* Ersatzfreiheitsstrafen von maximal 50 Tagen für den Fall der Nichtbezahlung der Busse;
 - c. \* gemeinnützige Arbeit bis 200 Stunden anstelle der ausgesprochenen Busse, sofern der oder die Betroffene zustimmt.
 
-<sup>2</sup> Bei Übertretungen durch Jugendliche sind die Artikel 21-24 Jugendstrafgesetz[^13] sinngemäss anwendbar, wobei \*
+<sup>2</sup> Bei Übertretungen durch Jugendliche sind die Art. 21 bis 24 Jugendstrafgesetz[^13] sinngemäss anwendbar, wobei: \*
 
 - a. \* die maximale Bussenhöhe CHF 500 und
 - b. \* die maximale,persönliche Leistung 5 Tage beträgt.
@@ -647,11 +653,18 @@ beschliesst:[^2]
 
 <sup>4</sup> Bei der Bemessung der Strafen und der Umrechnung von Bussen in Ersatzfreiheitsstrafen oder in gemeinnützige Arbeit sind die persönlichen und wirtschaftlichen Verhältnisse sowie das Verschulden zu berücksichtigen; in der Regel entsprechen CHF 100 Busse 1 Tag Ersatzfreiheitsstrafe oder 4 Stunden gemeinnütziger Arbeit. \*
 
-###### § 46b \* Publikation der Gemeindeerlasse
+###### § 46b \* Publikation \*
 
-<sup>1</sup> Die Gemeinden und die Zweckverbände publizieren ihre Erlasse in geeigneter Weise.
+<sup>1</sup> Die Gemeinden führen oder bezeichnen ein amtliches Publikationsorgan in Papierform. Sie publizieren darin: \*
 
-<sup>2</sup> Das Gemeindereglement bzw. die Statuten regeln die Einzelheiten.
+- a. \* die Einladungen zu den Gemeindeversammlungen oder zu den Einwohnerratssitzungen;
+- b. \* die Beschlüsse der Gemeindeversammlung oder des Einwohnerrats oder den Hinweis, wo die Beschlüsse eingesehen werden können;
+- c. \* Veröffentlichungen gemäss der Gesetzgebung über die politischen Rechte.
+
+<sup>2</sup> Sie führen eine Internetseite. Sie publizieren darauf dauernd: \*
+
+- a. \* die Gemeindeerlasse;
+- b. \* die Verträge mit reglementswesentlichem Inhalt.
 
 ## 3.3 Die Organisation der Einwohnergemeinde
 
@@ -695,6 +708,14 @@ beschliesst:[^2]
 
 <sup>2</sup> Durch Gemeindereglement können der Gemeindeversammlung weitere Befugnisse eingeräumt werden, soweit sie nicht aufgrund der Gesetzgebung ausdrücklich einem anderen Gemeindeorgan zustehen. \*
 
+###### § 47a \* Initiativrecht
+
+<sup>1</sup> Die Einwohnergemeinden können durch die Gemeindeordnung das Initiativrecht einführen.
+
+<sup>2</sup> Für die Initiativen bei eingeführtem Initiativrecht gelten die §§ 122 und 123 mit Ausnahme von § 122 Absatz 2<sup>bis</sup>.
+
+<sup>3</sup> Zuständig anstelle des Einwohnerrats ist die Gemeindeversammlung.
+
 ###### § 48 \* Obligatorisches Referendum
 
 <sup>1</sup> Nach dem Beschluss der Gemeindeversammlung unterliegen der Urnenabstimmung:
@@ -709,29 +730,66 @@ beschliesst:[^2]
 
 ###### § 49 \* Fakultatives Referendum
 
-<sup>1</sup> Ein Beschluss der Gemeindeversammlung wird der Urnenabstimmung unterstellt, wenn dies 10% der Stimmberechtigten verlangen. Bei mehr als 5000 Stimmberechtigten genügen 500 Unterschriften.
+<sup>1</sup> Ein Beschluss der Gemeindeversammlung wird der Urnenabstimmung unterstellt, wenn dies 10% der Stimmberechtigten verlangen. Bei mehr als 5'000 Stimmberechtigten genügen 500 Unterschriften.
 
 <sup>2</sup> Das Begehren ist innert 30 Tagen seit der Beschlussfassung einzureichen.
 
 <sup>3</sup> Vom Referendum sind ausgenommen:
 
-- a. \* Beschlüsse über Voranschlag, Nachtragskredite zum Budget, Rechnung und Steuerfuss;
+- a. \* Beschlüsse über Budget, Nachtragskredite zum Budget, Rechnung und Steuerfuss;
 - b. Wahlen;
 - c. Gemeindebegehren gemäss § 49 Absatz 1 der Kantonsverfassung[^15];
 - d. Ablehnungsbeschlüsse;
 - e. Verfahrensbeschlüsse (Protokollgenehmigung, Behandlungsreihenfolge, Eintreten, Rückweisung, Kenntnisnahme, Erheblicherklärung und dgl.).
 
-###### § 49a \* Initiative auf Einführung der ausserordentlichen Gemeindeorganisation
+###### § 49a \* Initiative auf Einführung des Initiativrechts sowie auf Einführung der ausserordentlichen Gemeindeorganisation (Einführungsinitiative) \*
 
-<sup>1</sup> 10% der Stimmberechtigten können das nichtformulierte Begehren auf Einführung der ausserordentlichen Gemeindeorganisation stellen. Bei mehr als 5000 Stimmberechtigten genügen 500 Unterschriften.
+<sup>1</sup> 10% der Stimmberechtigten können das formulierte oder nicht formulierte Begehren stellen (Einführungsinitiative) auf Einführung: \*
 
-<sup>2</sup> Die Einzelheiten der Initiative richten sich nach den §§ 122 Absatz 4 und 123. Zuständig anstelle des Einwohnerrates ist die Gemeindeversammlung.
+- a. \* des Initiativrechts;
+- b. \* der ausserordentlichen Gemeindeorganisation.
 
-<sup>3</sup> Bei der Behandlung des Initiativbegehrens findet keine Erheblicherklärung (§ 68 Absatz 4) statt.
+<sup>2</sup> Bei mehr als 5'000 Stimmberechtigten genügen 500 Unterschriften. \*
 
-###### § 49b \* Initiative auf Gründung einer Bürgergemeinde
+<sup>3</sup> Das formulierte Begehren enthält einen ausgearbeiteten Vorschlag zur Änderung der Gemeindeordnung. \*
 
-<sup>1</sup> 50 handlungsfähige Bürger und Bürgerinnen oder 100 Stimmberechtigte der Einwohnergemeinde können dem Gemeinderat das Begehren stellen, die Urnenabstimmung über die Gründung einer Bürgergemeinde durchzuführen. \*
+<sup>4</sup> Mit dem nicht formulierten Begehren wird der Gemeindeversammlung beantragt, die Gemeindeordnung im Sinne des Begehrens zu ändern. \*
+
+###### § 49b \* Verfahren \*
+
+<sup>1</sup> Der Gemeinderat erstattet der Gemeindeversammlung zu einer gültig zustandegekommenen Einführungsinitiative innert eines halben Jahres seit Einreichung Bericht und stellt Antrag. \*
+
+<sup>2</sup> Die Gemeindeversammlung erklärt eine unmögliche oder offensichtlich rechtswidrige Einführungsinitiative für ungültig. \*
+
+<sup>3</sup> Sie kann für die Urnenabstimmung eine Empfehlung zur Annahme oder zur Ablehnung der Einführungsinitiative abgeben. \*
+
+###### § 49c \* Gegenvorschlag
+
+<sup>1</sup> Die Gemeindeversammlung kann die Beratung der Einführungsinitiative ausstellen und den Gemeinderat beauftragen, ihr innert eines halben Jahres einen Gegenvorschlag zur Einführungsinitiative zur Beschlussfassung zu unterbreiten.
+
+<sup>2</sup> Der Gegenvorschlag muss formuliert sein und enthält einen ausgearbeiteten Vorschlag zur Änderung der Gemeindeordnung.
+
+<sup>3</sup> Der Gemeinderat kann auch von sich aus der Gemeindeversammlung einen Gegenvorschlag zur Einführungsinitiative zur Beschlussfassung unterbreiten.
+
+###### § 49d \* Urnenabstimmung
+
+<sup>1</sup> Die Urnenabstimmung über eine Einführungsinitiative und gegebenenfalls über den Gegenvorschlag hat innert 1½ Jahren seit Einreichung der Einführungsinitiative zu erfolgen.
+
+<sup>2</sup> Hat das Volk einer nicht formulierten Einführungsinitiative Folge gegeben, so hat die Gemeindeversammlung innert 1 Jahr im Sinne des Begehrens zu beschliessen.
+
+###### § 49e \* Inkrafttreten
+
+<sup>1</sup> Der Gemeinderat bestimmt:
+
+- a. das Inkrafttreten einer angenommenen formulierten Einführungsinitiative;
+- b. das Inkrafttreten eines angenommenen Gegenvorschlags;
+- c. das Inkrafttreten einer Gemeindeordnungsänderung, die eine angenommene nicht formulierte Einführungsinitiative umsetzt.
+
+<sup>2</sup> Dabei hat § 45 Absatz 2 keine Geltung.
+
+###### § 49f \* Initiative auf Gründung einer Bürgergemeinde
+
+<sup>1</sup> 50 handlungsfähige Bürger und Bürgerinnen oder 100 Stimmberechtigte der Einwohnergemeinde können dem Gemeinderat das Begehren stellen, die Urnenabstimmung über die Gründung einer Bürgergemeinde durchzuführen.
 
 <sup>2</sup> Der Gemeinderat kann die Urnenabstimmung auch von sich aus durchführen.
 
@@ -781,21 +839,27 @@ beschliesst:[^2]
 
 <sup>3</sup> Die verlangte Gemeindeversammlung ist innerhalb eines halben Jahres durchzuführen. Sie ist so anzusetzen, dass der Zweck des Geschäfts nicht vereitelt wird.
 
-###### § 55 \* Öffentliche Bekanntmachung
+###### § 54a \* Vorbereitung
 
-<sup>1</sup> Zu jeder Gemeindeversammlung ist mindestens 10 Tage vorher in der durch Gemeindereglement vorgesehenen Form einzuladen.
+<sup>1</sup> Der Gemeinderat bereitet die Geschäfte der Gemeindeversammlung vor und erstellt ein Verzeichnis über die an der Versammlung zu behandelnden Geschäfte («Geschäftsverzeichnis»).
 
-###### § 56 Vorbereitung; Orientierung der Stimmberechtigten
+<sup>2</sup> Er stellt zu jedem Geschäft Antrag.
 
-<sup>1</sup> Der Gemeinderat bereitet die Geschäfte der Gemeindeversammlung vor und stellt zu jedem Gegenstand Antrag. Durch Gemeindereglement wird bestimmt, wie die Anträge des Gemeinderates den Stimmberechtigten bekanntzugeben sind. \*
+###### § 55 \* Einladung \*
 
-###### § 57 Geschäftsverzeichnis
+<sup>1</sup> Die Einladung zur Gemeindeversammlung muss mindestens 10 Kalendertage vorher publiziert sein. \*
 
-<sup>1</sup> Über die an der Versammlung zu behandelnden Geschäfte stellt der Gemeinderat ein Verzeichnis auf. Dieses ist den Stimmberechtigten gleichzeitig mit der Einladung zur Gemeindeversammlung bekanntzugeben.
+<sup>2</sup> Sie umfasst das Geschäftsverzeichnis und gibt die Stelle an, wo zugehörige Unterlagen eingesehen werden können. \*
 
-<sup>2</sup> Ergibt sich nach der Zustellung der Einladung, dass weitere Geschäfte von der Gemeindeversammlung zu behandeln sind, so kann der Gemeinderat ausnahmsweise Nachträge zum Geschäftsverzeichnis unterbreiten. Diese müssen spätestens 4 Tage vor der Versammlung im Besitze der Stimmberechtigten sein.
+###### § 56 \* …
 
-<sup>3</sup> Über Gegenstände, die nicht in der vorgeschriebenen Form angezeigt worden sind, dürfen keine Beschlüsse gefasst werden.
+###### § 57 Beschlussverbot \*
+
+<sup>1</sup> Über Geschäfte, die nicht gemäss § 55 publiziert worden sind, dürfen keine Beschlüsse gefasst werden. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
 
 ###### § 58 Versammlungsleitung
 
@@ -839,7 +903,7 @@ beschliesst:[^2]
 
 ###### § 63 Eintretensdebatte
 
-<sup>1</sup> Es steht jedem bzw. jeder Stimmberechtigten frei, einen Antrag auf Nichteintreten zu stellen. \*
+<sup>1</sup> Es steht jedem bzw. jeder Stimmberechtigten frei, einen Antrag auf Nicht-Eintreten zu stellen. Vorbehalten bleibt § 68 Absatz 4<sup>bis</sup>. \*
 
 <sup>2</sup> Wird von dieser Möglichkeit Gebrauch gemacht, so wird zunächst über das Eintreten diskutiert und abgestimmt.
 
@@ -851,7 +915,7 @@ beschliesst:[^2]
 
 ###### § 65 Anträge zur Vorlage
 
-<sup>1</sup> Jeder bzw. jede Stimmberechtigte hat das Recht, zu der in Beratung stehenden Vorlage Anträge auf inhaltliche Änderung, auf Rückweisung an den Gemeinderat oder auf Überweisung an eine Kommission zu stellen. \*
+<sup>1</sup> Jede bzw. jeder Stimmberechtigte hat das Recht, zu der in Beratung stehenden Vorlage Anträge auf inhaltliche Änderung, auf Rückweisung an den Gemeinderat oder auf Überweisung an eine Kommission zu stellen. Vorbehalten bleibt § 68 Absatz 4<sup>bis</sup>. \*
 
 <sup>1<sup>bis</sup></sup> Rückkommensanträge nach erfolgter Schlussabstimmung sind unzulässig. \*
 
@@ -903,6 +967,8 @@ beschliesst:[^2]
 
 <sup>4</sup> Der Gemeinderat arbeitet eine Vorlage über die Anträge aus. Er kann auch vorerst auf eine Vorlage verzichten und die Anträge an der folgenden Gemeindeversammlung zur Erheblicherklärung unterbreiten. \*
 
+<sup>4<sup>bis</sup></sup> Beim Geschäft über die Erheblicherklärung sind Anträge auf Nicht-Eintreten, auf Verschieben, auf Rückweisung an den Gemeinderat oder auf Überweisung an eine Kommission unzulässig. \*
+
 <sup>5</sup> Er unterbreitet die Vorlage über die Anträge oder über die erheblich erklärten Anträge innerhalb eines halben Jahres der Gemeindeversammlung zur Beschlussfassung. Die Vorlage ist so rechtzeitig zu unterbreiten, dass ihr Zweck nicht vereitelt wird. \*
 
 <sup>6</sup> Er kann zu jedem Antrag einen Gegenvorschlag unterbreiten. \*
@@ -937,7 +1003,7 @@ beschliesst:[^2]
 
 ###### § 70a \* Rechtsetzung
 
-<sup>1</sup> Der Gemeinderat ist befugt zum Erlass von
+<sup>1</sup> Der Gemeinderat ist befugt zum Erlass von:
 
 - a. Verordnungen zu Gemeindereglementen;
 - b. Benützungs- und Gebührenverordnungen für Gebäude, Anlagen und Einrichtungen der Einwohnergemeinde.
@@ -956,17 +1022,17 @@ beschliesst:[^2]
 
 <sup>5</sup> Die Bestimmungen des Ordnungsbussenverfahrens bleiben vorbehalten. \*
 
-###### § 71 Prozessführung
+###### § 71 Rechtsverfahren \*
 
-<sup>1</sup> Der Gemeinderat ist zuständig für die Führung von Prozessen und für die Erhebung von Rechtsmitteln. \*
+<sup>1</sup> Der Gemeinderat entscheidet über die Anhebung von Rechtsverfahren, die Ergreifung von Rechtsmitteln sowie den Abschluss von Rechtsvergleichen. \*
 
 <sup>2</sup> ... \*
 
 ###### § 72 Besondere Vollzugsaufgaben
 
-<sup>1</sup> Als vollziehender Behörde obliegen dem Gemeinderat insbesondere
+<sup>1</sup> Als vollziehender Behörde obliegen dem Gemeinderat insbesondere:
 
-- 1. der Vollzug der Gemeindereglemente und der Gemeindeversammlungsbeschlüsse
+- 1. der Vollzug der Gemeindereglemente und der Gemeindeversammlungsbeschlüsse,
 - 2. \* die Handhabung der öffentlichen Ordnung auf dem gesamten Gemeindegebiet, ausgenommen Nationalstrassen und Hochleistungsstrassen,
 - 3. die Aufsicht über das gesamte Gemeindepersonal.
 
@@ -984,7 +1050,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Der Gemeinderat regelt seinen Geschäftsgang in einer Verordnung.
 
-<sup>2</sup> Er kann Geschäftsbereiche ausscheiden sowie seinen Mitgliedern und der Verwaltung eine beschränkte Ausgabenkompetenz einräumen.
+<sup>2</sup> Er kann Geschäftsbereiche ausscheiden sowie seinen Mitgliedern und der Verwaltung eine beschränkte Ausgabenzuständigkeit einräumen. \*
 
 ###### § 77 \* Kompetenzübertragung
 
@@ -1024,7 +1090,7 @@ beschliesst:[^2]
 
 <sup>6</sup> Bei Strafverfahren gegen Jugendliche sind die Grundsätze von Art. 4 JStPO zu beachten. \*
 
-<sup>7</sup> Bestimmt dieses Gesetz nichts anderes, sind sowohl für Erwachsene als auch für Jugendliche die Vorschriften betreffend das Übertretungsstrafverfahren (Artikel 357 StPO[^17]) sinngemäss anwendbar. \*
+<sup>7</sup> Bestimmt dieses Gesetz nichts anderes, sind sowohl für Erwachsene als auch für Jugendliche die Vorschriften betreffend das Übertretungsstrafverfahren (Art. 357 StPO[^17]) sinngemäss anwendbar. \*
 
 ###### § 81a \* Bussenanerkennungsverfahren
 
@@ -1042,7 +1108,7 @@ beschliesst:[^2]
 
 <sup>2</sup> Für den Vollzug von Ersatzfreiheitsstrafen beauftragt der Gemeinderat die Vollzugsbehörde gemäss Strafvollzugsgesetz[^18], wobei die Vollzugskosten zu Lasten der Gemeinde gehen.
 
-<sup>3</sup> Den Vollzug von gemeinnütziger Arbeit kann die Gemeinde
+<sup>3</sup> Den Vollzug von gemeinnütziger Arbeit kann die Gemeinde:
 
 - a. selbst vornehmen oder
 - b. der Vollzugsbehörde gemäss Strafvollzugsgesetz auf Kosten der Gemeinde übertragen.
@@ -1064,15 +1130,15 @@ beschliesst:[^2]
 
 ###### § 82 \* Einsprache, gerichtliche Beurteilung, Berufung \*
 
-<sup>1</sup> Gegen den Strafbefehl des Gemeinderats (§ 46a und § 83a) kann innert 10 Tagen seit Zustellung Einsprache beim Gemeinderat erhoben werden; dieser entscheidet unter sinngemässer Anwendung der Artikel 354 ff. StPO[^21], ob er: \*
+<sup>1</sup> Gegen den Strafbefehl des Gemeinderats (§ 46a und § 83a) kann innert 10 Tagen seit Zustellung Einsprache beim Gemeinderat erhoben werden; dieser entscheidet unter sinngemässer Anwendung der Art. 354 ff. StPO[^21], ob er: \*
 
 - a. \* am Strafbefehl festhält und die Akten an das Strafgerichtspräsidium oder Jugendgerichtspräsidium überweist;
 - b. \* das Verfahren einstellt;
 - c. \* einen neuen Strafbefehl erlässt.
 
-<sup>2</sup> Das Strafgerichtspräsidium oder Jugendgerichtspräsidium entscheidet als erstinstanzliches Gericht im Sinne von Artikel 355 ff. StPO. \*
+<sup>2</sup> Das Strafgerichtspräsidium oder Jugendgerichtspräsidium entscheidet als erstinstanzliches Gericht im Sinne von Art. 355 ff. StPO. \*
 
-<sup>3</sup> Berufungsgericht gegen den Entscheid des Strafgerichtspräsidiums oder Jugendgerichtspräsidiums ist die Dreierkammer des Kantonsgerichts (Abteilung Strafrecht), wobei die Artikel 398 ff. StPO sinngemäss anwendbar sind. \*
+<sup>3</sup> Berufungsgericht gegen den Entscheid des Strafgerichtspräsidiums oder Jugendgerichtspräsidiums ist die Dreierkammer des Kantonsgerichts (Abteilung Strafrecht), wobei die Art. 398 ff. StPO sinngemäss anwendbar sind. \*
 
 ###### § 83 \* Ersatzfreiheitsstrafen \*
 
@@ -1123,7 +1189,7 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 ###### § 87 \* Stellvertretung
 
-<sup>1</sup> Der Gemeinderat wählt aus seiner Mitte für jede Amtsperiode einen Vizepräsidenten oder eine Vizepräsidentin. Dem Vizepräsidium obliegt die Stellvertretung des Gemeindepräsidiums mit dessen sämtlichen Befugnissen für die Dauer der Stellvertretung.
+<sup>1</sup> Der Gemeinderat wählt aus seiner Mitte eine Vizepräsidentin oder einen Vizepräsidenten. \*
 
 #### 3.3.1.4 Die Gemeindekommission
 
@@ -1191,13 +1257,13 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 <sup>2</sup> Die Gemeindeordnung bestimmt die Zahl der Mitglieder sowie das Wahlorgan. Der Gemeinderat sowie die Behörden gemäss den §§ 91 - 95 sind als Wahlorgan unzulässig. \*
 
-<sup>3</sup> Die Mitglieder des Gemeinderats sowie der Behörden gemäss den §§ 91 - 95 dürfen der Rechnungsprüfungskommission nicht angehören. \*
+<sup>3</sup> Die Mitglieder des Gemeinderats sowie der Behörden gemäss den §§ 91 bis 95 dürfen der Rechnungsprüfungskommission nicht angehören. \*
 
 <sup>4</sup> Aufsichtsinstanz über die Rechnungsprüfungskommission ist der Regierungsrat. \*
 
 ###### § 99 Aufgaben
 
-<sup>1</sup> Die Rechnungsprüfungskommission \*
+<sup>1</sup> Die Rechnungsprüfungskommission: \*
 
 - a. prüft die Rechnungslegung der Einwohnergemeinde;
 - b. prüft die Rechnungslegung der interkommunalen Amtsstellen, Kommissionen und Behörden, an denen die Gemeinde beteiligt ist;
@@ -1226,9 +1292,9 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 <sup>1</sup> Die Einwohnergemeinde bestellt eine Geschäftsprüfungskommission. \*
 
-<sup>2</sup> Die Gemeindeordnung bestimmt die Zahl der Mitglieder sowie das Wahlorgan. Der Gemeinderat sowie die Behörden gemäss den §§ 91 - 95 sind als Wahlorgan unzulässig. \*
+<sup>2</sup> Die Gemeindeordnung bestimmt die Zahl der Mitglieder sowie das Wahlorgan. Der Gemeinderat sowie die Behörden gemäss den §§ 91 bis 95 sind als Wahlorgan unzulässig. \*
 
-<sup>3</sup> Die Mitglieder des Gemeinderats sowie der Behörden gemäss den §§ 91 - 95 dürfen der Geschäftsprüfungskommission nicht angehören. \*
+<sup>3</sup> Die Mitglieder des Gemeinderats sowie der Behörden gemäss den §§ 91 bis 95 dürfen der Geschäftsprüfungskommission nicht angehören. \*
 
 <sup>4</sup> Aufsichtsinstanz über die Geschäftsprüfungskommission ist der Regierungsrat. \*
 
@@ -1236,7 +1302,7 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 <sup>1</sup> Die Geschäftsprüfungskommission führt für die Gemeindeversammlung die Oberaufsicht über alle Gemeindebehörden und Verwaltungszweige durch.
 
-<sup>2</sup> Sie
+<sup>2</sup> Sie:
 
 - a. prüft die Tätigkeit aller Gemeindebehörden sowie der Gemeindeangestellten;
 - b. prüft die Tätigkeit der interkommunalen Amtsstellen, Kommissionen und Behörden, an denen die Gemeinde beteiligt ist, sowie die Tätigkeit derer Angestellten;
@@ -1261,7 +1327,7 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 ###### § 103a \* Zusammenlegung
 
-<sup>1</sup> Die Gemeindeordnung kann vorsehen, dass
+<sup>1</sup> Die Gemeindeordnung kann vorsehen, dass:
 
 - a. die Rechnungsprüfungskommission die Aufgaben der Geschäftsprüfungskommission wahrnimmt,
 - b. ein Ausschuss der Gemeindekommission die Aufgaben der Rechnungsprüfungskommission wahrnimmt,
@@ -1361,34 +1427,32 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 <sup>2</sup> Wahlen sind in der Regel geheim. Das Geschäftsreglement kann offene Wahlen vorsehen. \*
 
-###### § 119 Öffentliche Bekanntmachung
-
-<sup>1</sup> Die Beschlüsse des Einwohnerrates sind gemäss Gemeindereglement öffentlich bekanntzumachen. \*
+###### § 119 \* …
 
 ###### § 120 Obligatorisches Referendum
 
 <sup>1</sup> Beschlüsse des Einwohnerrates unterliegen nach Massgabe von § 48 der Urnenabstimmung. \*
 
-<sup>2</sup> Die Gemeindeordnung kann weitere Beschlüsse des Einwohnerrates dem obligatorischen Referendum unterstellen.
+<sup>2</sup> Die Gemeindeordnung kann weitere Beschlüsse des Einwohnerrates dem obligatorischen Referendum unterstellen. Ausgenommen sind diejenigen gemäss § 121 Absatz 4. \*
 
 ###### § 121 \* Fakultatives Referendum
 
 <sup>1</sup> Ein Beschluss des Einwohnerrates wird der Urnenabstimmung unterstellt, wenn dies verlangt wird von:
 
 - a. 1/3 der anwesenden Mitglieder des Einwohnerrates (Behördenreferendum);
-- b. 10% der Stimmberechtigten; bei mehr als 5000 Stimmberechtigten genügen 500 Unterschriften.
+- b. 10% der Stimmberechtigten; bei mehr als 5'000 Stimmberechtigten genügen 500 Unterschriften.
 
-<sup>1<sup>bis</sup></sup> Die Gemeinden können durch die Gemeindeordnung den Prozentsatz gemäss Absatz 1 Buchstabe b bis auf 3% herabsetzen. \*
+<sup>1<sup>bis</sup></sup> Das Begehren gemäss Absatz 1 Buchstabe a ist sofort zu beschliessen. Ein Widerruf des Beschlusses ist unzulässig. \*
 
-<sup>2</sup> Das Behördenreferendum ist sofort zu ergreifen. Dabei haben die Vorschriften des Gesetzes vom 7. September 1981[^24] über die politischen Rechte keine Geltung.
+<sup>2</sup> Die Gemeinden können durch die Gemeindeordnung den Prozentsatz gemäss Absatz 1 Buchstabe b bis auf 3% herabsetzen. \*
 
-<sup>3</sup> Das Begehren gemäss Absatz 1 Buchstabe b ist innert 30 Tagen nach der Veröffentlichung einzureichen.
+<sup>3</sup> Das Begehren gemäss Absatz 1 Buchstabe b ist innert 30 Tagen seit der Publikation einzureichen. \*
 
 <sup>4</sup> Vom Referendum sind ausgenommen:
 
-- a. Beschlüsse über Voranschlag, Nachtragskredite zum Voranschlag, Rechnung und Steuerfuss;
+- a. \* Beschlüsse über Budget, Nachtragskredite zum Budget, Rechnung und Steuerfuss;
 - b. Wahlen;
-- c. Gemeindebegehren gemäss § 49 Absatz 1 der Kantonsverfassung[^25];
+- c. Gemeindebegehren gemäss § 49 Absatz 1 der Kantonsverfassung[^24];
 - d. Beschlüsse, die sich aus der Oberaufsicht über die Verwaltung ergeben;
 - e. dringliche Beschlüsse, sofern mindestens 2/3 der anwesenden, jedenfalls aber die Hälfte sämtlicher Mitglieder des Einwohnerrates dem Referendumsausschluss zustimmen;
 - f. Ablehnungsbeschlüsse;
@@ -1396,12 +1460,12 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 ###### § 122 \* Initiative
 
-<sup>1</sup> 10% der Stimmberechtigten können
+<sup>1</sup> 10% der Stimmberechtigten können:
 
 - a. das formulierte oder nichtformulierte Begehren auf Erlass, Änderung oder Aufhebung von Gemeindeordnungs- oder von Gemeindereglementsbestimmungen stellen;
 - b. das nichtformulierte Begehren auf einen Beschluss des Einwohnerrates stellen, sofern der Gegenstand in dessen Zuständigkeit fällt und referendumsfähig ist.
 
-<sup>2</sup> Bei mehr als 5000 Stimmberechtigten genügen 500 Unterschriften.
+<sup>2</sup> Bei mehr als 5'000 Stimmberechtigten genügen 500 Unterschriften.
 
 <sup>2<sup>bis</sup></sup> Die Gemeinden können durch die Gemeindeordnung den Prozentsatz gemäss Absatz 1 bis auf 3% herabsetzen. \*
 
@@ -1501,13 +1565,13 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 <sup>1</sup> 2 oder mehrere Bürgergemeinden können sich durch Vertrag zu einer neuen Bürgergemeinde zusammenschliessen, sofern die Einwohnergemeinden, denen sie zugeordnet sind, sich zu einer neuen Einwohnergemeinde zusammenschliessen.
 
-<sup>2</sup> Auf den Zeitpunkt des Zusammenschlusses hin
+<sup>2</sup> Auf den Zeitpunkt des Zusammenschlusses hin:
 
-- a. enden die Amtsperioden der bisherigen Behörden und beginnen diejenigen der neuen Behörden für den Rest der laufenden Amtsperioden,
-- b. sind die Rechte und Pflichten aus bisherigem Zusammenwirken gemäss § 34 Absatz 1 aufgehoben,
+- a. enden die Amtsperioden der bisherigen Behörden und beginnen diejenigen der neuen Behörden für den Rest der laufenden Amtsperioden;
+- b. sind die Rechte und Pflichten aus bisherigem Zusammenwirken gemäss § 34 Absatz 1 aufgehoben;
 - c. gehen die übrigen bisherigen Rechte und Pflichten auf die neue Bürgergemeinde über.
 
-<sup>3</sup> Jede am Zusammenschluss beteiligte Bürgergemeinde einigt sich mit den Bürgergemein-den, mit denen sie gemäss § 34 Absatz 1 bisher zusammengewirkt hat, über die Nebenfolgen der Aufhebung gemäss Absatz 2 Buchstabe b (kurz: Nebenfolgenvertrag).
+<sup>3</sup> Jede am Zusammenschluss beteiligte Bürgergemeinde einigt sich mit den Bürgergemeinden, mit denen sie gemäss § 34 Absatz 1 bisher zusammengewirkt hat, über die Nebenfolgen der Aufhebung gemäss Absatz 2 Buchstabe b (kurz: Nebenfolgenvertrag).
 
 <sup>4</sup> Kommt keine Einigung zustande, führt die zuständige Direktion ein Einigungsverfahren durch. Ist dieses erfolglos, regelt der Regierungsrat die Nebenfolgen. Sein Entscheid ist endgültig.
 
@@ -1578,13 +1642,15 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 <sup>3</sup> Einbürgerungsbeschlüsse sind vom Referendum ausgenommen.
 
+<sup>4</sup> Die Einführung des Initiativrechts ist unzulässig. \*
+
 ###### § 142 Wahlen der Bürgergemeinde
 
 <sup>1</sup> Der Bürgergemeindepräsident oder die Bürgergemeindepräsidentin, der Bürgerrat und die Bürgerkommission werden durch Stimmabgabe an der Urne gewählt. \*
 
 <sup>2</sup> In der Bürgergemeinde wird nur nach dem Majorzverfahren gewählt.
 
-<sup>3</sup> Im übrigen sind für die von der Bürgergemeinde vorzunehmenden Wahlen die entsprechenden Bestimmungen über die Einwohnergemeinde sinngemäss anwendbar.
+<sup>3</sup> Im Übrigen sind für die von der Bürgergemeinde vorzunehmenden Wahlen die entsprechenden Bestimmungen über die Einwohnergemeinde sinngemäss anwendbar.
 
 ###### § 143 Durchführung der Bürgergemeindeversammlung
 
@@ -1616,7 +1682,7 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 <sup>2</sup> Wo kein besonderer Bürgerrat besteht, werden die Aufgaben des Bürgergemeindepräsidenten bzw. der Bürgergemeindepräsidentin vom Gemeindepräsidenten bzw. von der Gemeindepräsidentin übernommen. \*
 
-<sup>3</sup> In bezug auf die Aufgaben des Bürgergemeindepräsidiums ist § 86 Absätze 1 und 2 sinngemäss anwendbar. \*
+<sup>3</sup> In Bezug auf die Aufgaben des Bürgergemeindepräsidiums ist § 86 Absätze 1 und 2 sinngemäss anwendbar. \*
 
 <sup>4</sup> Die Stellvertretung des Bürgergemeindepräsidenten bzw. der Bürgergemeindepräsidentin richtet sich nach § 87.
 
@@ -1632,7 +1698,7 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 <sup>2</sup> Die Bürgergemeinde kann eine Geschäftsprüfungskommission wählen. Sie kann auch einen Ausschuss der Bürgerkommission oder die Rechnungsprüfungskommission mit den Aufgaben der Geschäftsprüfungskommission beauftragen. \*
 
-<sup>3</sup> Die §§ 98–103 gelten sinngemäss. \*
+<sup>3</sup> Die §§ 98 bis 103 gelten sinngemäss. \*
 
 ###### § 149 Kollegiale Hilfsorgane
 
@@ -1644,7 +1710,7 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 <sup>1</sup> Die Bürgergemeinde hat, soweit ihre Verwaltung nicht von den entsprechenden Amtsstellen der Einwohnergemeinde geführt wird, eigene Amtsstellen.
 
-<sup>2</sup> Mit Bezug auf den Aufgabenbereich, die Verantwortlichkeit und die Unvereinbarkeit mit anderen Ämtern gelten sinngemäss die Bestimmungen über die Einwohnergemeinde (§§ 107–110).
+<sup>2</sup> Mit Bezug auf den Aufgabenbereich, die Verantwortlichkeit und die Unvereinbarkeit mit anderen Ämtern gelten sinngemäss die Bestimmungen über die Einwohnergemeinde (§§ 107 bis 110).
 
 # 5 Gemeindehaushalt und Rechnungswesen
 
@@ -1656,7 +1722,7 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 ###### § 151 Gemeindesteuern
 
-<sup>1</sup> Die Gemeinden können Steuern nach Massgabe der einschlägigen gesetzlichen Vorschriften[^26] erheben.
+<sup>1</sup> Die Gemeinden können Steuern nach Massgabe der einschlägigen gesetzlichen Vorschriften[^25] erheben.
 
 ###### § 152 \* Gebühren und weitere Abgaben
 
@@ -1672,11 +1738,11 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 ###### § 154 Übrige Gemeindemittel
 
-<sup>1</sup> Den Gemeinden stehen alle weiteren Mittel zur Verfügung, die ihnen auf Grund der Gesetzgebung zustehen oder durch wirtschaftliche Tätigkeit zufliessen.
+<sup>1</sup> Den Gemeinden stehen alle weiteren Mittel zur Verfügung, die ihnen aufgrund der Gesetzgebung zustehen oder durch wirtschaftliche Tätigkeit zufliessen.
 
 ###### § 155 Finanzausgleich und Staatsbeiträge
 
-<sup>1</sup> Gemeinden mit ungenügender Steuerkraft oder mit ausserordentlich hohen, notwendigen Aufwendungen erhalten vom Kanton Mittel nach Massgabe der einschlägigen gesetzlichen Vorschriften.
+<sup>1</sup> Gemeinden erhalten Finanzausgleichsmittel nach Massgabe der Gesetzgebung. \*
 
 <sup>2</sup> Die Beiträge des Kantons an besondere Aufgaben der Gemeinden nach Massgabe der Gesetzgebung bleiben vorbehalten.
 
@@ -1700,7 +1766,7 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 <sup>1</sup> Ausgaben sind gebunden oder ungebunden.
 
-<sup>2</sup> Eine Ausgabe ist eine gebundene, wenn betreffend ihrer Tätigung, ihrer Höhe oder ihres Vornahmezeitpunkts keine Handlungsfreiheit besteht. Andernfalls ist sie eine ungebundene.
+<sup>2</sup> Eine Ausgabe ist eine gebundene, wenn betreffend ihrer Tätigung keine Handlungsfreiheit besteht. Andernfalls ist sie eine ungebundene. \*
 
 ###### § 157b \* Rechtsgrundlage
 
@@ -1710,7 +1776,7 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 - a. Erlass- und Vertragsbestimmungen, die zwingend angewendet werden müssen;
 - b. Beschlüsse des Gemeinderats über die Vornahme einer Tätigkeit, die aus Gründen der Schadensminderung unverzüglich vorgenommen werden muss;
-- c. Rechtsentscheide und -vergleiche.
+- c. \* Rechtsentscheide und -vergleiche für alle damit verbundenen Ausgaben.
 
 <sup>3</sup> Rechtliche Grundlagen für ungebundene Ausgaben sind: \*
 
@@ -1723,7 +1789,7 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 <sup>1</sup> Die Einwohnergemeinde gibt sich jährlich einen Aufgaben- und Finanzplan.
 
-<sup>2</sup> Der Aufgaben- und Finanzplan wird vom Gemeinderat erstellt und
+<sup>2</sup> Der Aufgaben- und Finanzplan wird vom Gemeinderat erstellt und:
 
 - a. beschreibt für die nächsten 5 Jahre die voraussichtliche Entwicklung der Gemeindeaufgaben mit ihren Auswirkungen auf den Finanzbedarf,
 - b. zeigt die Massnahmen zur Beibehaltung oder Erreichung eines auf die Dauer ausgeglichenen Finanzhaushalts auf.
@@ -1738,15 +1804,17 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 <sup>2</sup> An derselben Versammlung oder Sitzung ist auch der Steuerfuss der Gemeinde für das kommende Rechnungsjahr zu beschliessen.
 
-<sup>3</sup> Das Budget mit dem Antrag zum Steuerfuss ist zusammen mit den Erläuterungen des Gemeinderates und dem Bericht der Rechnungsprüfungskommission spätestens 10 Tage vor der Beratung den Stimmberechtigten zuzustellen oder für sie zur Abholung bereitzuhalten. Auch bei der ausserordentlichen Gemeindeorganisation ist es allen Stimmberechtigten, die es verlangen, auszuhändigen. In Einwohnergemeinden mit weniger als 1000 Einwohnern und Einwohnerinnen und in den Bürgergemeinden kann an die Stelle der Zustellung die öffentliche Auflage treten. \*
+<sup>3</sup> Das Budget mit dem Antrag zum Steuerfuss ist zusammen mit den Erläuterungen des Gemeinderates und dem Bericht der Rechnungsprüfungskommission spätestens 10 Tage vor der Beratung den Stimmberechtigten zuzustellen oder für sie zur Abholung bereitzuhalten. Auch bei der ausserordentlichen Gemeindeorganisation ist es allen Stimmberechtigten, die es verlangen, auszuhändigen. In Einwohnergemeinden mit weniger als 1'000 Einwohnern und Einwohnerinnen und in den Bürgergemeinden kann an die Stelle der Zustellung die öffentliche Auflage treten. \*
 
 <sup>4</sup> ... \*
 
 ###### § 159 \* Sondervorlagen
 
-<sup>1</sup> Unter Vorbehalt von Absatz 2 sind ungebundene Ausgaben in Form von Sondervorlagen ausserhalb des Budgets zu beschliessen.
+<sup>1</sup> Ungebundene Ausgaben werden in Form von Sondervorlagen ausserhalb des Budgets beschlossen. Vorbehalten bleibt Absatz 2. \*
 
-<sup>2</sup> Die Gemeindeordnung legt fest, bis zu welcher Höhe ungebundene Ausgaben im Budget beschlossen werden dürfen. Zudem kann die Gemeindeordnung für ungebundene Ausgaben Abstufungen je nach Ausgabenzweck vorsehen.
+<sup>2</sup> Die Gemeindeordnung kann vorsehen, dass ungebundene Ausgaben bis zu einer bestimmten Höhe im Budget beschlossen werden. Sie kann zudem deren Höhe nach Ausgabenarten abstufen. \*
+
+<sup>3</sup> Der Gemeinderat kann ausnahmsweise ungebundene Ausgaben unterhalb der Höhe gemäss Absatz 2 als Sondervorlage gemäss Absatz 1 vorlegen. \*
 
 ###### § 160 Finanzkompetenzen \*
 
@@ -1754,7 +1822,7 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 - a. \* ungebundene Ausgaben (Einzelausgabe und gesamter jährlicher Höchstbetrag),
 - b. Erwerb und Veräusserung von Grundstücken (gesamter jährlicher Höchstbetrag),
-- c. Errichtung oder Aufhebung von Baurechten zugunsten oder zulasten der Gemeinde (gesamter jährlicher Höchstbetrag).
+- c. \* Errichtung oder Aufhebung von Baurechten zugunsten oder zulasten der Gemeinde (gesamter jährlicher Höchstbetrag der Kapitalwerte oder der Baurechtszinsen).
 
 <sup>2</sup> ... \*
 
@@ -1766,9 +1834,9 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 <sup>1</sup> Soweit das Budget die Verwendung der Mittel nicht im einzelnen festlegt, entscheidet darüber unter Vorbehalt abweichender gesetzlicher Bestimmungen der Gemeinderat. \*
 
-<sup>2</sup> Die Sozialhilfebehörde und die Vormundschaftsbehörde beschliessen im Rahmen ihrer Zuständigkeit über die Verwendung der Mittel. \*
+<sup>2</sup> Die Sozialhilfebehörde beschliesst im Rahmen ihrer Zuständigkeit über die Verwendung der Mittel. \*
 
-<sup>3</sup> Durch Gemeindereglement kann weiteren Gemeindebehörden die Kompetenz eingeräumt werden, über die Verwendung der Mittel zu beschliessen, die im Rahmen des Budgets für ihr Fachgebiet zur Verfügung stehen. \*
+<sup>3</sup> Durch Gemeindereglement kann weiteren Gemeindeorganen die Zuständigkeit eingeräumt werden, über die Verwendung der Mittel zu beschliessen, die im Rahmen des Budgets für ihr Fachgebiet zur Verfügung stehen. \*
 
 ###### § 162 \* Nachtragskredite
 
@@ -1808,9 +1876,9 @@ Soweit der oder die Verurteilte die Busse trotz verlängerter Zahlungsfrist oder
 
 <sup>1</sup> Im eigenen Wirkungskreis und in dem diesem gleichgestellten Teil des übertragenen Wirkungskreises (§ 3 Absatz 3) der Gemeinden übt der Kanton bei festgestellten Rechtswidrigkeiten und bei nicht ordnungsgemässer Führung der Verwaltung seine Aufsicht durch die folgenden Massnahmen aus: \*
 
-- 1. Nichtgenehmigung bzw. Aufhebung von Beschlüssen und Verfügungen
-- 2. Erteilung verbindlicher Weisungen
-- 3. Beschränkung oder Aufhebung der Selbstverwaltung gemäss den gesetzlichen Bestimmungen.
+- 1. Nichtgenehmigung bzw. Aufhebung von Beschlüssen und Verfügungen;
+- 2. Erteilung verbindlicher Weisungen;
+- 3. Beschränkung oder Aufhebung der Selbstverwaltung gemäss den gesetzlichen Bestimmungen;
 - 4 \* Kürzung oder Verweigerung des Finanzausgleichs.
 
 Derselben Aufsicht unterstehen auch die Zweckverbände und die Burgerkorporationen.
@@ -1837,6 +1905,8 @@ Derselben Aufsicht unterstehen auch die Zweckverbände und die Burgerkorporation
 - e. \* der Beitritt zu einem ausserkantonalen Zweckverband,
 - f. \* die Burgerkorporationsstatuten.
 
+<sup>2</sup> Der Regierungsrat kann durch Verordnung die Zuständigkeit zur Genehmigung von Gemeindereglementen sowie von Verträgen mit reglementswesentlichem Inhalt (Absatz 1 Buchstaben b und c) den Direktionen der kantonalen Verwaltung übertragen. \*
+
 ###### § 168a \* Finanzaufsicht
 
 <sup>1</sup> Die Einwohnergemeinden reichen der zuständigen Direktion zur Kenntnis ein:
@@ -1851,26 +1921,26 @@ Derselben Aufsicht unterstehen auch die Zweckverbände und die Burgerkorporation
 
 <sup>4</sup> Die zuständige Direktion kann den Körperschaften Bericht über die Kenntnisnahme erstatten.
 
-<sup>5</sup> Der Regierungsrat
+<sup>5</sup> Der Regierungsrat:
 
 - a. eröffnet der Körperschaft einen Bericht über deren Finanzlage, wenn diese zu Besorgnis Anlass gibt;
 - b. ist zu Aufsichtsmassnahmen gemäss § 166 befugt, wenn ein Bilanzfehlbetrag droht oder besteht.
 
 ###### § 169 Akteneinsicht
 
-<sup>1</sup> Den mit der Aufsicht über die Gemeinden betrauten Beamten und Beamtinnen des Kantons ist Einsicht in die Akten zu gewähren. \*
+<sup>1</sup> Den mit der Aufsicht über die Gemeinden betrauten Mitarbeitenden des Kantons ist Einsicht in die Akten zu gewähren. \*
 
 ###### § 170 \* …
 
 ###### § 171 Beschränkung und Entzug der Selbstverwaltung
 
-<sup>1</sup> Gegenüber Gemeinden, die sich beharrlich weigern, den Anordnungen des Regierungsrates Folge zu leisten, oder bei denen aus anderen Gründen, insbesondere wegen der Unmöglichkeit, die Behörden zu bestellen oder die finanziellen Verpflichtungen zu erfüllen, eine ge-setzmässige und geordnete Verwaltung nicht gewährleistet ist, kann der Regierungsrat auf Kosten der Gemeinde die folgenden Massnahmen verfügen: \*
+<sup>1</sup> Gegenüber Gemeinden, die sich beharrlich weigern, den Anordnungen des Regierungsrates Folge zu leisten, oder bei denen aus anderen Gründen, insbesondere wegen der Unmöglichkeit, die Behörden zu bestellen oder die finanziellen Verpflichtungen zu erfüllen, eine gesetzmässige und geordnete Verwaltung nicht gewährleistet ist, kann der Regierungsrat auf Kosten der Gemeinde die folgenden Massnahmen verfügen: \*
 
 - 1. \* Ersatzvornahme durch Dritte, soweit sich die auszuführenden Handlungen dafür eignen;
-- 2. teilweisen Entzug der Selbstverwaltung
+- 2. teilweisen Entzug der Selbstverwaltung;
 - 3. gänzlichen Entzug der Selbstverwaltung für höchstens 2 Jahre.
 
-<sup>2</sup> Werden Massnahmen im Sinne von Absatz 1 Ziffern 2 und 3 getroffen, so setzt der Regierungsrat eine oder mehrere kantonal bevollmächtigte Personen zur Besorgung der Gemeindegeschäfte ein. \*
+<sup>2</sup> Werden Massnahmen im Sinne von Absatz 1 Ziffern 2 und 3 getroffen, so setzt der Regierungsrat 1 oder mehrere kantonal bevollmächtigte Personen zur Besorgung der Gemeindegeschäfte ein. \*
 
 <sup>3</sup> Die Bestimmungen des Disziplinar-, des Straf-, des Strafprozess- sowie des Haftungsrechts bleiben vorbehalten. \*
 
@@ -1878,11 +1948,11 @@ Derselben Aufsicht unterstehen auch die Zweckverbände und die Burgerkorporation
 
 ###### § 171a \* Anwendbare Bestimmungen
 
-<sup>1</sup> Die Bestimmungen des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^27] gelten sinngemäss wie folgt:
+<sup>1</sup> Die Bestimmungen des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^26] gelten sinngemäss wie folgt:
 
-- a. für den Erlass von Verfügungen durch Behörden und Organe der Gemeinde: § 2 Absätze 1 und 2, §§ 3 - 19, §§ 21 - 23, sowie §§ 25 und 26;
-- b. für die innerkommunale Anfechtung von Verfügungen: § 27 Absatz 1 Buchstabe a sowie Absatz 2, §§ 28 und 31, § 32 Absätze 1 und 2 sowie §§ 33 - 38;
-- c. für besondere innerkommunale Verwaltungsverfahren: §§ 39 - 44.
+- a. für den Erlass von Verfügungen durch Behörden und Organe der Gemeinde: § 2 Absätze 1 und 2, §§ 3 bis 19, §§ 21 bis 23, sowie §§ 25 und 26;
+- b. für die innerkommunale Anfechtung von Verfügungen: § 27 Absatz 1 Buchstabe a sowie Absatz 2, §§ 28 und 31, § 32 Absätze 1 und 2 sowie §§ 33 bis 38;
+- c. für besondere innerkommunale Verwaltungsverfahren: §§ 39 bis 44.
 
 <sup>2</sup> Die vom Regierungsrat gestützt auf § 14 Absatz 3 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988 erlassenen Vorschriften über das Akteneinsichtsrecht und die Herausgabe von Akten gelten sinngemäss auch in den Gemeinden.
 
@@ -1938,7 +2008,7 @@ Derselben Aufsicht unterstehen auch die Zweckverbände und die Burgerkorporation
 
 <sup>2</sup> Für den Vollzug ist die Gemeinde zuständig. Soweit notwendig, ist die Polizei Basel-Landschaft der Gemeinde dabei ohne Kostenverrechnung behilflich. \*
 
-<sup>3</sup> Für den Vollzug gelten § 45 Absatz 1 sowie § 46 Absätze 1 und 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^28] sinngemäss. \*
+<sup>3</sup> Für den Vollzug gelten § 45 Absatz 1 sowie § 46 Absätze 1 und 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^27] sinngemäss. \*
 
 <sup>4</sup> Bei Verfügungen, die nicht zur Geldzahlung oder Sicherheitsleistung verpflichten, lässt die Behörde bei Verzug des oder der Pflichtigen den durch die Verfügung angeordneten Zustand durch einen Dritten auf Kosten des Pflichtigen herstellen (Ersatzvornahme). \*
 
@@ -1956,7 +2026,7 @@ Derselben Aufsicht unterstehen auch die Zweckverbände und die Burgerkorporation
 
 ###### § 172a \* Kosten der Beschwerdeverfahren
 
-<sup>1</sup> Das Beschwerdeverfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^29] kostenlos bei:
+<sup>1</sup> Das Beschwerdeverfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^28] kostenlos bei:
 
 - a. Beschwerden gegen Erlasse und Entscheide der Gemeindeversammlung oder des Einwohnerrates,
 - b. Beschwerden gemäss § 172 Absatz 2.
@@ -1965,23 +2035,23 @@ Derselben Aufsicht unterstehen auch die Zweckverbände und die Burgerkorporation
 
 ###### § 173 Legitimation
 
-<sup>1</sup> Zur Beschwerdeerhebung berechtigt sind
+<sup>1</sup> Zur Beschwerdeerhebung berechtigt sind:
 
-- 1. bei allgemein verbindlichen Erlassen die Stimmberechtigten und die Betroffenen
-- 2. in den Fällen von § 172 Absatz 2 die Stimmberechtigten
+- 1. bei allgemein verbindlichen Erlassen die Stimmberechtigten und die Betroffenen,
+- 2. in den Fällen von § 172 Absatz 2 die Stimmberechtigten,
 - 3. in den übrigen Fällen die Betroffenen.
 
 <sup>2</sup> Gegen Verfügungen und Entscheide der kantonalen Aufsichtsorgane hat in jedem Falle auch die vollziehende Behörde der Gemeinde (Gemeinderat oder Bürgerrat) das Beschwerderecht. ... \*
 
 ###### § 174 Beschwerdeinstanz
 
-<sup>1</sup> Beschwerdeinstanz ist
+<sup>1</sup> Beschwerdeinstanz ist:
 
-- 1. bei Beschwerden gegen Entscheide der Stimmberechtigten und des Einwohnerrates der Regierungsrat
-- 2. bei Beschwerden wegen Missachtung der Rechte der Stimmberechtigten der Regierungsrat
+- 1. bei Beschwerden gegen Entscheide der Stimmberechtigten und des Einwohnerrates der Regierungsrat,
+- 2. bei Beschwerden wegen Missachtung der Rechte der Stimmberechtigten der Regierungsrat,
 - 3. bei den übrigen Beschwerden die Aufsichtsinstanz (§ 15), sofern die Gesetzgebung nicht ein besonderes Beschwerdeverfahren vorsieht.
 
-<sup>2</sup> Wo der Regierungsrat Aufsichtsinstanz ist, kann er die Beschwerdebeurteilung der Direktion des Innern[^30] oder der sachlich zuständigen Direktion übertragen.
+<sup>2</sup> Wo der Regierungsrat Aufsichtsinstanz ist, kann er die Beschwerdebeurteilung der Direktion des Innern[^29] oder der sachlich zuständigen Direktion übertragen.
 
 <sup>3</sup> Ist die Gemeindeversammlung Aufsichtsinstanz, so entscheidet der Regierungsrat oder die von ihm beauftragte Direktion über die Beschwerde.
 
@@ -2020,65 +2090,65 @@ Derselben Aufsicht unterstehen auch die Zweckverbände und die Burgerkorporation
 
 ###### § 179 Änderung des EG zum ZGB
 
-<sup>1</sup> Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 30. Mai 1911[^31] wird wie folgt geändert: ...[^32]
+<sup>1</sup> Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 30. Mai 1911[^30] wird wie folgt geändert: ...[^31]
 
 ###### § 180 Änderung des EG zum StGB
 
-<sup>1</sup> § 75 des Gesetzes betreffend die Einführung des Schweizerischen Strafgesetzbuches vom 30. Oktober 1941 wird wie folgt geändert: ...[^33]
+<sup>1</sup> § 75 des Gesetzes betreffend die Einführung des Schweizerischen Strafgesetzbuches vom 30. Oktober 1941 wird wie folgt geändert: ...[^32]
 
 ###### § 181 Änderung des Organisationsgesetzes
 
-<sup>1</sup> § 47 Absatz 3 des Gesetzes über die Organisation der Staats- und Bezirksverwaltung und das Verfahren vor den Verwaltungsbehörden des Kantons und der Bezirke vom 28. April 1958 erhält folgenden neuen Wortlaut: ...[^34]
+<sup>1</sup> § 47 Absatz 3 des Gesetzes über die Organisation der Staats- und Bezirksverwaltung und das Verfahren vor den Verwaltungsbehörden des Kantons und der Bezirke vom 28. April 1958 erhält folgenden neuen Wortlaut: ...[^33]
 
 ###### § 182 Änderung des Wahlgesetzes
 
-<sup>1</sup> Das Gesetz über die Wahlen und Abstimmungen (Wahlgesetz) vom 26. November 1959[^35] wird wie folgt geändert: ...[^36]
+<sup>1</sup> Das Gesetz über die Wahlen und Abstimmungen (Wahlgesetz) vom 26. November 1959[^34] wird wie folgt geändert: ...[^35]
 
 ###### § 182a \* Änderung des Gesetzes über die politischen Rechte
 
-<sup>1</sup> Das Gesetz vom 7. September 1981[^37] über die politischen Rechte wird wie folgt geändert: ...[^38]
+<sup>1</sup> Das Gesetz vom 7. September 1981[^36] über die politischen Rechte wird wie folgt geändert: ...[^37]
 
 ###### § 182b \* Änderung des Verwaltungsorganisationsgesetzes
 
-<sup>1</sup> Das Gesetz vom 6. Juni 1983[^39] über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ...[^40]
+<sup>1</sup> Das Gesetz vom 6. Juni 1983[^38] über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ...[^39]
 
 ###### § 182c \* Änderung des Verwaltungsverfahrensgesetzes
 
-<sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^41] wird wie folgt geändert: ...[^42]
+<sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^40] wird wie folgt geändert: ...[^41]
 
 ###### § 182d \* Änderung des EG ZGB
 
-<sup>1</sup> Das Gesetz vom 30. Mai 1911[^43] über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^44]
+<sup>1</sup> Das Gesetz vom 30. Mai 1911[^42] über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^43]
 
 ###### § 182e \* Änderung des Schulgesetzes
 
-<sup>1</sup> Das Schulgesetz vom 26. April 1979[^45] wird wie folgt geändert: ...[^46]
+<sup>1</sup> Das Schulgesetz vom 26. April 1979[^44] wird wie folgt geändert: ...[^45]
 
 ###### § 182f \* Änderung des Feuerschutzgesetzes
 
-<sup>1</sup> Das Gesetz vom 12. Januar 1981[^47] über den Feuerschutz wird wie folgt geändert: ...[^48]
+<sup>1</sup> Das Gesetz vom 12. Januar 1981[^46] über den Feuerschutz wird wie folgt geändert: ...[^47]
 
 ###### § 182g \* Änderung des Fürsorgegesetzes
 
-<sup>1</sup> Das Fürsorgegesetz vom 6. Mai 1974[^49] wird wie folgt geändert: ...[^50]
+<sup>1</sup> Das Fürsorgegesetz vom 6. Mai 1974[^48] wird wie folgt geändert: ...[^49]
 
 ###### § 182h \* Änderung des Bürgerrechtsgesetzes
 
-<sup>1</sup> Das Bürgerrechtsgesetz vom 21. Januar 1993[^51] wird wie folgt geändert: ...[^52]
+<sup>1</sup> Das Bürgerrechtsgesetz vom 21. Januar 1993[^50] wird wie folgt geändert: ...[^51]
 
 ###### § 182i \* Änderung des Datenschutzgesetzes
 
-<sup>1</sup> Das Gesetz vom 7. März 1991[^53] über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...[^54]
+<sup>1</sup> Das Gesetz vom 7. März 1991[^52] über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...[^53]
 
 ###### § 183 Stimm- und Wahlrecht der Frauen
 
-<sup>1</sup> § 2 des Gesetzes über die Wahlen und Abstimmungen (Wahlgesetz) vom 26. November 1959[^55] erhält folgenden 2. Absatz: ...[^56]
+<sup>1</sup> § 2 des Gesetzes über die Wahlen und Abstimmungen (Wahlgesetz) vom 26. November 1959[^54] erhält folgenden 2. Absatz: ...[^55]
 
-<sup>2</sup> § 3 des Gesetzes über die Wählbarkeit in Behörden und Beamtungen vom 4. April 1968[^57] wird aufgehoben.
+<sup>2</sup> § 3 des Gesetzes über die Wählbarkeit in Behörden und Beamtungen vom 4. April 1968[^56] wird aufgehoben.
 
 ###### § 184 Gemeindesteuerrecht
 
-<sup>1</sup> Bis zum Inkrafttreten neuer gesetzlicher Bestimmungen über die Gemeindesteuern können die Gemeinden in bisheriger Weise auf Grund ihrer Steuerreglemente Gemeindesteuern erheben.
+<sup>1</sup> Bis zum Inkrafttreten neuer gesetzlicher Bestimmungen über die Gemeindesteuern können die Gemeinden in bisheriger Weise aufgrund ihrer Steuerreglemente Gemeindesteuern erheben.
 
 <sup>2</sup> Die Bestimmungen des Gesetzes über die kantonalen Steuern bleiben vorbehalten.
 
@@ -2086,33 +2156,37 @@ Derselben Aufsicht unterstehen auch die Zweckverbände und die Burgerkorporation
 
 <sup>1</sup> Solange nicht eine Bürgergemeinde Birsfelden geschaffen ist, übernimmt die Einwohnergemeinde deren Aufgaben.
 
-<sup>2</sup> Die Einwohnergemeinden Benken und Biel können sich durch zustimmenden Urnenentscheid in beiden Gemeinden jederzeit zu einer einzigen Einwohnergemeinde vereinigen[^58], ohne dass hiefür eine kantonale Volksabstimmung erforderlich ist. Solange sie getrennt sind, bilden sie nur eine Bürgergemeinde.
+<sup>2</sup> Die Einwohnergemeinden Benken und Biel können sich durch zustimmenden Urnenentscheid in beiden Gemeinden jederzeit zu einer einzigen Einwohnergemeinde vereinigen[^57], ohne dass hiefür eine kantonale Volksabstimmung erforderlich ist. Solange sie getrennt sind, bilden sie nur eine Bürgergemeinde.
 
 <sup>3</sup> Die Bürgergemeinde Basel-Olsberg kann sich mit einer anderen basellandschaftlichen Bürgergemeinde zusammenschliessen, wenn dies je 2/3 der Stimmenden an der Urne beschliessen. \*
 
 <sup>4</sup> Eine Burgergemeinde oder Burgerkorporation und eine Bürgergemeinde derselben Gemeinde wie auch 2 Burgergemeinden der gleichen Gemeinde können sich jederzeit zusammenschliessen, wenn dies je 2/3 der Stimmenden an der Urne beschliessen. Besteht keine Bürgergemeinde, kann sich eine Burgergemeinde oder eine Burgerkorporation mit der Einwohnergemeinde zusammenschliessen, wenn dies je 2/3 der Stimmenden an der Urne beschliessen. \*
 
+###### § 185a \* Unvereinbarkeit für Gemeindeangestellte
+
+<sup>1</sup> Die Unvereinbarkeitsregelung gemäss § 9 Absatz 1 Satz 1 in der Fassung vom 1. Juni 2017 gilt für Gemeindeangestellte, die am 1. Januar 2016 davon betroffen sind, erst mit Ablauf deren Amtsperiode.
+
 ###### § 186 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere
 
-- 1. das Gesetz betreffend die Organisation und Verwaltung der Gemeinden vom 14. März 1881[^59], mit Ausnahme der §§ 92–112[^60]
-- 2. §§ 74 und 75 Absatz 4 des Gesetzes betreffend die Einführung des Schweizerischen Strafgesetzbuches vom 30. Oktober 1941[^61]
-- 3. § 82 des Gesetzes über die Organisation der Staats- und Bezirksverwaltung und das Verfahren vor den Verwaltungsbehörden des Kantons und der Bezirke vom 28. April 1958[^62]
-- 4. §§ 7, 21 und 44 Absatz 1 des Gesetzes über die Wahlen und Abstimmungen vom 26. November 1959[^63]
-- 5. der Regierungsratsbeschluss betreffend die Verwaltung der Bürgergemeinde Olsberg vom 17. Februar 1883[^64].
+- 1. das Gesetz betreffend die Organisation und Verwaltung der Gemeinden vom 14. März 1881[^58], mit Ausnahme der §§ 92–112[^59]
+- 2. §§ 74 und 75 Absatz 4 des Gesetzes betreffend die Einführung des Schweizerischen Strafgesetzbuches vom 30. Oktober 1941[^60]
+- 3. § 82 des Gesetzes über die Organisation der Staats- und Bezirksverwaltung und das Verfahren vor den Verwaltungsbehörden des Kantons und der Bezirke vom 28. April 1958[^61]
+- 4. §§ 7, 21 und 44 Absatz 1 des Gesetzes über die Wahlen und Abstimmungen vom 26. November 1959[^62]
+- 5. der Regierungsratsbeschluss betreffend die Verwaltung der Bürgergemeinde Olsberg vom 17. Februar 1883[^63].
 
 <sup>2</sup> Wird in anderen Erlassen auf Bestimmungen hingewiesen, die durch dieses Gesetz aufgehoben werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
 
 ###### § 187 Inkrafttreten
 
-<sup>1</sup> Das Gesetz unterliegt der Volksabstimmung und tritt durch Beschluss des Landrates in Kraft.[^65]
+<sup>1</sup> Das Gesetz unterliegt der Volksabstimmung und tritt durch Beschluss des Landrates in Kraft.[^64]
 
 GS 24.293
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3334)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3925)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -2615,6 +2689,77 @@ GS 24.293
 | 23.10.2014 | 01.07.2015 | § 81c | eingefügt | GS 2015.038 |
 | 23.10.2014 | 01.07.2015 | § 145 Abs. 3 | geändert | GS 2015.038 |
 | 23.10.2014 | 01.07.2015 | Anhang 1 | Inhalt geändert | GS 2015.038 |
+| 01.06.2017 | 01.01.2018 | § 9 Abs. 1 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 9 Abs. 2 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 12a Abs. 1, Bst. a. | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 12a Abs. 2 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 34b Abs. 1 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 34b<sup>bis</sup> Abs. 4, Bst. c. | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 34m | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 46b | Titel geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 46b Abs. 1 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 46b Abs. 1, Bst. a. | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 46b Abs. 1, Bst. b. | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 46b Abs. 1, Bst. c. | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 46b Abs. 2 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 46b Abs. 2, Bst. a. | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 46b Abs. 2, Bst. b. | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 47a | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 49 Abs. 3, Bst. a. | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 49a | Titel geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 49a Abs. 1 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 49a Abs. 1, Bst. a. | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 49a Abs. 1, Bst. b. | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 49a Abs. 2 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 49a Abs. 3 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 49a Abs. 4 | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 49b | Titel geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 49b Abs. 1 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 49b Abs. 2 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 49b Abs. 3 | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 49c | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 49d | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 49e | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 49f | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 54a | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 55 | Titel geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 55 Abs. 1 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 55 Abs. 2 | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 56 | aufgehoben | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 57 | Titel geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 57 Abs. 1 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 57 Abs. 2 | aufgehoben | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 57 Abs. 3 | aufgehoben | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 63 Abs. 1 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 65 Abs. 1 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 68 Abs. 4<sup>bis</sup> | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 71 | Titel geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 71 Abs. 1 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 76 Abs. 2 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 87 Abs. 1 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 119 | aufgehoben | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 120 Abs. 2 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 121 Abs. 1<sup>bis</sup> | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 121 Abs. 2 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 121 Abs. 3 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 121 Abs. 4, Bst. a. | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 141 Abs. 4 | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 155 Abs. 1 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 157a Abs. 2 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 157b Abs. 2, Bst. c. | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 159 Abs. 1 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 159 Abs. 2 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 159 Abs. 3 | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 160 Abs. 1, Bst. c. | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 161 Abs. 2 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 161 Abs. 3 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 169 Abs. 1 | geändert | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | § 185a | eingefügt | GS 2017.041 |
+| 01.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.041 |
+| 28.09.2017 | 01.01.2018 | § 2 | Titel geändert | GS 2017.083 |
+| 28.09.2017 | 01.01.2018 | § 2 Abs. 2 | eingefügt | GS 2017.083 |
+| 28.09.2017 | 01.01.2018 | § 168 Abs. 2 | eingefügt | GS 2017.083 |
+| 28.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.083 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -2623,6 +2768,8 @@ GS 24.293
 | Erlass | 28.05.1970 | 01.01.1972 | Erstfassung | GS 24.293 |
 | Ingress | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 1 | 06.06.1983 | 01.01.1994 | totalrevidiert | GS 31.470 |
+| § 2 | 28.09.2017 | 01.01.2018 | Titel geändert | GS 2017.083 |
+| § 2 Abs. 2 | 28.09.2017 | 01.01.2018 | eingefügt | GS 2017.083 |
 | § 3 Abs. 3 | 23.06.1982 | 01.01.1983 | eingefügt | GS 28.153 |
 | § 5 Abs. 3 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 6 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
@@ -2632,13 +2779,17 @@ GS 24.293
 | § 8 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 9 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 9 Abs. 1 | 22.02.2001 | 01.04.2002 | geändert | GS 34.186 |
+| § 9 Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 9 Abs. 2 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 9 Abs. 2 | 22.09.2011 | 01.01.2012 | eingefügt | GS 37.749 |
+| § 9 Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 9 Abs. 3 | 22.09.2011 | 01.01.2012 | geändert | GS 37.749 |
 | § 10 | 12.06.1995 | 01.01.1996 | aufgehoben | GS 32.266 |
 | § 12 Abs. 2 | 07.09.1981 | 01.07.1982 | aufgehoben | GS 27.840 |
 | § 12a | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
+| § 12a Abs. 1, Bst. a. | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 12a Abs. 2 | 08.03.2012 | 01.01.2013 | geändert | wg. GS 37.893 |
+| § 12a Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 13 | 12.06.1995 | 01.01.1996 | totalrevidiert | GS 32.266 |
 | § 14 | 24.04.2008 | 01.09.2008 | totalrevidiert | GS 36.737 |
 | § 14 Abs. 2 | 08.03.2012 | 01.01.2013 | aufgehoben | wg. GS 37.893 |
@@ -2681,7 +2832,9 @@ GS 24.293
 | § 34a | 19.06.2003 | 01.01.2004 | totalrevidiert | GS 34.1211 |
 | § 34b | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
 | § 34b Abs. 1 | 08.03.2012 | 01.01.2013 | geändert | wg. GS 37.893 |
+| § 34b Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 34b<sup>bis</sup> | 08.03.2012 | 01.01.2013 | eingefügt | wg. GS 37.893 |
+| § 34b<sup>bis</sup> Abs. 4, Bst. c. | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | Titel 2.4.2 | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
 | § 34c | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
 | § 34d | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
@@ -2694,6 +2847,7 @@ GS 24.293
 | § 34k | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
 | § 34k Abs. 2 | 22.09.2011 | 01.01.2012 | geändert | GS 37.749 |
 | § 34l | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
+| § 34m | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
 | Titel 3.1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 35 | 22.03.2012 | 01.01.2014 | totalrevidiert | GS 37.1081 |
 | § 36 | 12.06.1995 | 01.01.1996 | aufgehoben | GS 32.266 |
@@ -2759,6 +2913,14 @@ GS 24.293
 | § 46a Abs. 3 | 23.10.2014 | 01.07.2015 | geändert | GS 2015.038 |
 | § 46a Abs. 4 | 16.01.2014 | 01.01.2015 | eingefügt | GS 2014.045 |
 | § 46b | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
+| § 46b | 01.06.2017 | 01.01.2018 | Titel geändert | GS 2017.041 |
+| § 46b Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
+| § 46b Abs. 1, Bst. a. | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
+| § 46b Abs. 1, Bst. b. | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
+| § 46b Abs. 1, Bst. c. | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
+| § 46b Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
+| § 46b Abs. 2, Bst. a. | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
+| § 46b Abs. 2, Bst. b. | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
 | § 47 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 47 Abs. 1, Bst. 2. | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 47 Abs. 1, Bst. 3. | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
@@ -2785,14 +2947,31 @@ GS 24.293
 | § 47 Abs. 1, Bst. 20. | 12.06.1995 | 01.01.1996 | eingefügt | GS 32.266 |
 | § 47 Abs. 1, Bst. 21. | 12.06.1995 | 01.01.1996 | eingefügt | GS 32.266 |
 | § 47 Abs. 2 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
+| § 47a | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
 | § 48 | 12.06.1995 | 01.01.1996 | totalrevidiert | GS 32.266 |
 | § 48 Abs. 1, Bst. a<sup>bis</sup>. | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
 | § 48 Abs. 1, Bst. b. | 22.09.2011 | 01.01.2012 | geändert | GS 37.749 |
 | § 49 | 12.06.1995 | 01.01.1996 | totalrevidiert | GS 32.266 |
 | § 49 Abs. 3, Bst. a. | 22.09.2011 | 01.01.2012 | geändert | GS 37.749 |
+| § 49 Abs. 3, Bst. a. | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 49a | 12.06.1995 | 01.01.1996 | eingefügt | GS 32.266 |
+| § 49a | 01.06.2017 | 01.01.2018 | Titel geändert | GS 2017.041 |
+| § 49a Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
+| § 49a Abs. 1, Bst. a. | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
+| § 49a Abs. 1, Bst. b. | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
+| § 49a Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
+| § 49a Abs. 3 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
+| § 49a Abs. 4 | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
 | § 49b | 12.06.1995 | 01.01.1996 | eingefügt | GS 32.266 |
+| § 49b | 01.06.2017 | 01.01.2018 | Titel geändert | GS 2017.041 |
 | § 49b Abs. 1 | 08.03.2012 | 01.01.2013 | geändert | wg. GS 37.893 |
+| § 49b Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
+| § 49b Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
+| § 49b Abs. 3 | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
+| § 49c | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
+| § 49d | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
+| § 49e | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
+| § 49f | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
 | § 50 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 51 Abs. 1 | 07.09.1981 | 01.07.1982 | geändert | GS 27.841 |
 | § 51 Abs. 3 | 26.04.1979 | 14.04.1980 | geändert | GS 27.202 |
@@ -2804,9 +2983,18 @@ GS 24.293
 | § 53 Abs. 3 | 12.06.1995 | 01.01.1996 | eingefügt | GS 32.266 |
 | § 53a | 12.06.1995 | 01.01.1996 | eingefügt | GS 32.266 |
 | § 54 | 12.06.1995 | 01.01.1996 | totalrevidiert | GS 32.266 |
+| § 54a | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
 | § 55 | 12.06.1995 | 01.01.1996 | totalrevidiert | GS 32.266 |
+| § 55 | 01.06.2017 | 01.01.2018 | Titel geändert | GS 2017.041 |
+| § 55 Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
+| § 55 Abs. 2 | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
+| § 56 | 01.06.2017 | 01.01.2018 | aufgehoben | GS 2017.041 |
 | § 56 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 56 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
+| § 57 | 01.06.2017 | 01.01.2018 | Titel geändert | GS 2017.041 |
+| § 57 Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
+| § 57 Abs. 2 | 01.06.2017 | 01.01.2018 | aufgehoben | GS 2017.041 |
+| § 57 Abs. 3 | 01.06.2017 | 01.01.2018 | aufgehoben | GS 2017.041 |
 | § 58 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 58 Abs. 2 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 58 Abs. 3 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
@@ -2821,9 +3009,11 @@ GS 24.293
 | § 62 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 62 Abs. 2 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 63 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
+| § 63 Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 64 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 64 Abs. 2 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 65 Abs. 1 | 19.06.2003 | 01.01.2004 | geändert | GS 34.1211 |
+| § 65 Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 65 Abs. 1<sup>bis</sup> | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
 | § 66 | 19.06.2003 | 01.01.2004 | totalrevidiert | GS 34.1211 |
 | § 67 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
@@ -2836,6 +3026,7 @@ GS 24.293
 | § 68 Abs. 2 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 68 Abs. 3 | 12.06.1995 | 01.01.1996 | aufgehoben | GS 32.266 |
 | § 68 Abs. 4 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
+| § 68 Abs. 4<sup>bis</sup> | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
 | § 68 Abs. 5 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 68 Abs. 6 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 69 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
@@ -2851,7 +3042,9 @@ GS 24.293
 | § 70b Abs. 3 | 23.10.2014 | 01.07.2015 | geändert | GS 2015.038 |
 | § 70b Abs. 4 | 23.10.2014 | 01.07.2015 | eingefügt | GS 2015.038 |
 | § 70b Abs. 5 | 23.10.2014 | 01.07.2015 | eingefügt | GS 2015.038 |
+| § 71 | 01.06.2017 | 01.01.2018 | Titel geändert | GS 2017.041 |
 | § 71 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
+| § 71 Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 71 Abs. 2 | 19.06.2003 | 01.01.2004 | aufgehoben | GS 34.1211 |
 | § 72 Abs. 1, Bst. 2. | 28.11.1996 | 01.01.1998 | geändert | GS 32.793 |
 | § 72 Abs. 1, Bst. 2. | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
@@ -2861,6 +3054,7 @@ GS 24.293
 | § 74 | 19.06.2003 | 01.01.2004 | aufgehoben | GS 34.1211 |
 | § 75 | 12.06.1995 | 01.01.1996 | totalrevidiert | GS 32.266 |
 | § 76 | 12.06.1995 | 01.01.1996 | totalrevidiert | GS 32.266 |
+| § 76 Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 77 | 12.06.1995 | 01.01.1996 | totalrevidiert | GS 32.266 |
 | § 77 Abs. 1 | 22.09.2011 | 01.01.2012 | geändert | GS 37.749 |
 | § 77 Abs. 2 | 19.06.2003 | 01.01.2004 | geändert | GS 34.1211 |
@@ -2914,6 +3108,7 @@ GS 24.293
 | § 86 Abs. 2 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 86 Abs. 3 | 27.10.1977 | 01.01.1979 | aufgehoben | GS 26.717 |
 | § 87 | 12.06.1995 | 01.01.1996 | totalrevidiert | GS 32.266 |
+| § 87 Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 88 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 88 Abs. 3 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 88 Abs. 5 | 12.06.1995 | 01.01.1996 | aufgehoben | GS 32.266 |
@@ -2974,11 +3169,17 @@ GS 24.293
 | § 117 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 117 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 118 Abs. 2 | 19.06.2003 | 01.01.2004 | geändert | GS 34.1211 |
+| § 119 | 01.06.2017 | 01.01.2018 | aufgehoben | GS 2017.041 |
 | § 119 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 119 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 120 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
+| § 120 Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 121 | 12.06.1995 | 01.01.1996 | totalrevidiert | GS 32.266 |
 | § 121 Abs. 1<sup>bis</sup> | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
+| § 121 Abs. 1<sup>bis</sup> | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
+| § 121 Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
+| § 121 Abs. 3 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
+| § 121 Abs. 4, Bst. a. | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 122 | 12.06.1995 | 01.01.1996 | totalrevidiert | GS 32.266 |
 | § 122 Abs. 2<sup>bis</sup> | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
 | § 123 | 12.06.1995 | 01.01.1996 | totalrevidiert | GS 32.266 |
@@ -3002,6 +3203,7 @@ GS 24.293
 | § 138 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 141 | 12.06.1995 | 01.01.1996 | totalrevidiert | GS 32.266 |
 | § 141 Abs. 2 | 19.06.2003 | 01.01.2004 | geändert | GS 34.1211 |
+| § 141 Abs. 4 | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
 | § 142 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | Titel 4.3.2.1 Bürgerrat und Bürgergemeindepräsident bzw. | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 144 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
@@ -3020,12 +3222,15 @@ GS 24.293
 | § 150a | 22.09.2011 | 01.01.2012 | eingefügt | GS 37.749 |
 | Titel 5.1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 152 | 22.09.2011 | 01.01.2012 | totalrevidiert | GS 37.749 |
+| § 155 Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 156 Abs. 2 | 12.06.1995 | 01.01.1996 | aufgehoben | GS 32.266 |
 | Titel 5.2 | 12.06.1995 | 01.01.1996 | eingefügt | GS 32.266 |
 | § 157 | 12.06.1995 | 01.01.1996 | Titel geändert | GS 32.266 |
 | § 157a | 22.09.2011 | 01.01.2012 | totalrevidiert | GS 37.749 |
+| § 157a Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 157b | 12.06.1995 | 01.01.1996 | eingefügt | GS 32.266 |
 | § 157b Abs. 2 | 22.09.2011 | 01.01.2012 | geändert | GS 37.749 |
+| § 157b Abs. 2, Bst. c. | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 157b Abs. 3 | 22.09.2011 | 01.01.2012 | eingefügt | GS 37.749 |
 | § 157c | 22.09.2011 | 01.01.2012 | totalrevidiert | GS 37.749 |
 | Titel 5.3 | 12.06.1995 | 01.01.1996 | aufgehoben | GS 32.266 |
@@ -3034,15 +3239,21 @@ GS 24.293
 | § 158 Abs. 3 | 22.09.2011 | 01.01.2012 | geändert | GS 37.749 |
 | § 158 Abs. 4 | 12.06.1995 | 01.01.1996 | aufgehoben | GS 32.266 |
 | § 159 | 22.09.2011 | 01.01.2012 | totalrevidiert | GS 37.749 |
+| § 159 Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
+| § 159 Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
+| § 159 Abs. 3 | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
 | § 160 | 12.06.1995 | 01.01.1996 | Titel geändert | GS 32.266 |
 | § 160 Abs. 1 | 22.09.2011 | 01.01.2012 | geändert | GS 37.749 |
 | § 160 Abs. 1, Bst. a. | 22.09.2011 | 01.01.2012 | geändert | GS 37.749 |
+| § 160 Abs. 1, Bst. c. | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 160 Abs. 2 | 12.06.1995 | 01.01.1996 | aufgehoben | GS 32.266 |
 | § 160 Abs. 4 | 22.09.2011 | 01.01.2012 | aufgehoben | GS 37.749 |
 | § 161 | 12.06.1995 | 01.01.1996 | totalrevidiert | GS 32.266 |
 | § 161 Abs. 1 | 22.09.2011 | 01.01.2012 | geändert | GS 37.749 |
 | § 161 Abs. 2 | 19.06.2003 | 01.01.2004 | geändert | GS 34.1211 |
+| § 161 Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 161 Abs. 3 | 22.09.2011 | 01.01.2012 | geändert | GS 37.749 |
+| § 161 Abs. 3 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 162 | 12.06.1995 | 01.01.1996 | totalrevidiert | GS 32.266 |
 | § 162 Abs. 1 | 22.09.2011 | 01.01.2012 | geändert | GS 37.749 |
 | § 162 Abs. 3 | 22.09.2011 | 01.01.2012 | aufgehoben | GS 37.749 |
@@ -3064,9 +3275,11 @@ GS 24.293
 | § 168 Abs. 1, Bst. d. | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
 | § 168 Abs. 1, Bst. e. | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
 | § 168 Abs. 1, Bst. f. | 19.06.2003 | 01.01.2004 | eingefügt | GS 34.1211 |
+| § 168 Abs. 2 | 28.09.2017 | 01.01.2018 | eingefügt | GS 2017.083 |
 | § 168a | 22.09.2011 | 01.01.2012 | totalrevidiert | GS 37.749 |
 | § 169 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 169 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
+| § 169 Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 170 | 12.06.1995 | 01.01.1996 | aufgehoben | GS 32.266 |
 | § 171 Abs. 1 | 22.09.2011 | 01.01.2012 | geändert | GS 37.749 |
 | § 171 Abs. 1, Bst. 1. | 22.09.2011 | 01.01.2012 | geändert | GS 37.749 |
@@ -3115,8 +3328,11 @@ GS 24.293
 | § 182i | 12.06.1995 | 01.01.1996 | totalrevidiert | GS 32.266 |
 | § 185 Abs. 3 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 185 Abs. 4 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
+| § 185a | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
 | Anhang 1 | 16.01.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.045 |
 | Anhang 1 | 23.10.2014 | 01.07.2015 | Inhalt geändert | GS 2015.038 |
+| Anhang 1 | 01.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.041 |
+| Anhang 1 | 28.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.083 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 27. September 1970 angenommen.
@@ -3141,45 +3357,44 @@ GS 24.293
 [^21]: SR 312.0
 [^22]: GS 34.0143, SGS 850
 [^23]: Instruktion vom 10. Dezember 1884 (SGS 180.10).
-[^24]: GS 27.820, SGS 120
-[^25]: GS 29.276, SGS 100
-[^26]: Steuer- und Finanzgesetz vom 7. Februar 1974 (GS 25.427, SGS 331); in Kraft seit 1. Januar 1975.
+[^24]: GS 29.276, SGS 100
+[^25]: Steuer- und Finanzgesetz vom 7. Februar 1974 (GS 25.427, SGS 331); in Kraft seit 1. Januar 1975.
+[^26]: GS 29.677, SGS 175
 [^27]: GS 29.677, SGS 175
 [^28]: GS 29.677, SGS 175
-[^29]: GS 29.677, SGS 175
-[^30]: Heute: Volkswirtschafts- und Gesundheitsdirektion.
+[^29]: Heute: Volkswirtschafts- und Gesundheitsdirektion.
+[^30]: SGS 211: §§ 19, 20 und 133
 [^31]: SGS 211: §§ 19, 20 und 133
-[^32]: SGS 211: §§ 19, 20 und 133
-[^33]: SGS 241
-[^34]: GS 24.337, aufgehoben (GS 28.444) mit Wirkung ab 1. Januar 1984.
-[^35]: GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
-[^36]: §§ 9, 33,34 und 77 (GS 24.337).
-[^37]: GS 27.820, SGS 120, 30.763
-[^38]: GS 32.285
-[^39]: GS 28.436, SGS 140
-[^40]: GS 32.285
-[^41]: GS 29.677, SGS 175
-[^42]: GS 32.285
-[^43]: SGS 211, GS 16.104
-[^44]: GS 32.285
-[^45]: SGS 640, GS 27.169
-[^46]: GS 32.286
-[^47]: GS 27.704, SGS 761
-[^48]: GS 32.286
-[^49]: SGS 851, GS 25.568
-[^50]: GS 32.286
-[^51]: GS 31.262, SGS 110
-[^52]: GS 32.286
-[^53]: SGS 162, GS 30.625
-[^54]: GS 32.287
-[^55]: GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
-[^56]: GS 24.338
-[^57]: GS 23.701, aufgehoben (27.840) mit Wirkung ab 1. Juli 1982.
-[^58]: Die Vereinigung zur Einwohnergemeinde Biel-Benken erfolgte durch Volksabstimmungen am 15. November 1970 mit Wirkung ab 1. Januar 1972.
-[^59]: GS 11.535
-[^60]: Aufgehoben (GS 24.748) mit Wirkung ab 1. Juli 1972.
-[^61]: GS 18.592; SGS 241
-[^62]: GS 21.303
-[^63]: GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
-[^64]: GS 12.296
-[^65]: Durch LRB vom 19. Oktober 1970 wie folgt in Kraft gesetzt: 1. Die Bestimmung über die Einführung des Frauenstimmrechts, die Übergangsbestimmung betreffend die Gemeinden Benken und Biel sowie die Bestimmungen über die Gemeindeordnung, soweit sie sich auf den Inhalt, die Ausarbeitung, die Beschlussfassung und die Genehmigung beziehen, treten am 1. November 1970 in Kraft. - 2. Die Neuwahlen für die Amtsperiode 1972–1975 erfolgen nach den Bestimmungen des neuen Gemeindegesetzes. - 3. Im übrigen tritt das Gesetz am 1. Januar 1972 in Kraft.
+[^32]: SGS 241
+[^33]: GS 24.337, aufgehoben (GS 28.444) mit Wirkung ab 1. Januar 1984.
+[^34]: GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
+[^35]: §§ 9, 33,34 und 77 (GS 24.337).
+[^36]: GS 27.820, SGS 120, 30.763
+[^37]: GS 32.285
+[^38]: GS 28.436, SGS 140
+[^39]: GS 32.285
+[^40]: GS 29.677, SGS 175
+[^41]: GS 32.285
+[^42]: SGS 211, GS 16.104
+[^43]: GS 32.285
+[^44]: SGS 640, GS 27.169
+[^45]: GS 32.286
+[^46]: GS 27.704, SGS 761
+[^47]: GS 32.286
+[^48]: SGS 851, GS 25.568
+[^49]: GS 32.286
+[^50]: GS 31.262, SGS 110
+[^51]: GS 32.286
+[^52]: SGS 162, GS 30.625
+[^53]: GS 32.287
+[^54]: GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
+[^55]: GS 24.338
+[^56]: GS 23.701, aufgehoben (27.840) mit Wirkung ab 1. Juli 1982.
+[^57]: Die Vereinigung zur Einwohnergemeinde Biel-Benken erfolgte durch Volksabstimmungen am 15. November 1970 mit Wirkung ab 1. Januar 1972.
+[^58]: GS 11.535
+[^59]: Aufgehoben (GS 24.748) mit Wirkung ab 1. Juli 1972.
+[^60]: GS 18.592; SGS 241
+[^61]: GS 21.303
+[^62]: GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
+[^63]: GS 12.296
+[^64]: Durch LRB vom 19. Oktober 1970 wie folgt in Kraft gesetzt: 1. Die Bestimmung über die Einführung des Frauenstimmrechts, die Übergangsbestimmung betreffend die Gemeinden Benken und Biel sowie die Bestimmungen über die Gemeindeordnung, soweit sie sich auf den Inhalt, die Ausarbeitung, die Beschlussfassung und die Genehmigung beziehen, treten am 1. November 1970 in Kraft. - 2. Die Neuwahlen für die Amtsperiode 1972–1975 erfolgen nach den Bestimmungen des neuen Gemeindegesetzes. - 3. Im übrigen tritt das Gesetz am 1. Januar 1972 in Kraft.
