@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "814.011"
 title: "Verordnung des Regierungsrates zur Umweltverträglichkeitsprüfung"
 lang: "de"
-version: "2017-01-28"
-source: "https://www.lexfind.ch/tolv/89334/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/214313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18040"
 format: "pdf"
 ---
@@ -13,28 +13,26 @@ format: "pdf"
 
 Verordnung des Regierungsrates zur
 Umweltverträglichkeitsprüfung
-vom 15. Dezember 1992 (Stand 28. Januar 2017)
+vom 15. Dezember 1992 (Stand 1. Januar 2018)
 
 1. Allgemeines, Zuständigkeit
 § 1*
 Zuständige Behörde
-1 Die Prüfung der Umweltverträglichkeit gemäss Artikel 10a des Bundesgesetzes
-über den Umweltschutz1) wird von der Behörde durchgeführt, die im Rahmen des
-massgeblichen Verfahrens über das Projekt entscheidet.
+1 Die Prüfung der Umweltverträglichkeit gemäss Art. 10a des Bundesgesetzes über
+den Umweltschutz1) wird von der Behörde durchgeführt, die im Rahmen des massgeblichen Verfahrens über das Projekt entscheidet.
 § 2
 Massgebliches Verfahren
 1 Das für die Prüfung massgebliche Verfahren ist im Anhang festgelegt, soweit es
 nicht durch die Verordnung des Bundesrates über die Umweltverträglichkeitsprüfung (UVPV)2) geregelt wird.
-2 Wird für eine UVP-pflichtige Anlage ein Gestaltungsplan oder eine kantonale Nutzungszone nach Planungs- und Baugesetz 3) erstellt, und ist bei der Planfestsetzung
-eine umfassende Prüfung der Umweltverträglichkeit möglich, erfolgt die Prüfung in
-diesem Verfahren. *
+2 Wird für eine UVP-pflichtige Anlage ein Gestaltungsplan oder eine kantonale Nutzungszone nach Planungs- und Baugesetz (PBG)3) erstellt, und ist bei der Planfestsetzung eine umfassende Prüfung der Umweltverträglichkeit möglich, erfolgt die
+Prüfung in diesem Verfahren. *
 3 Ist eine umfassende Prüfung bei der Festsetzung des Gestaltungsplanes oder der
 kantonalen Nutzungszone noch nicht möglich, wird jedoch die UVP-pflichtige Anlage durch den Plan derart vorbestimmt, dass das Projekt in dem gemäss Anhang
 massgeblichen Verfahren nicht mehr umfassend überprüft werden kann, findet eine
 mehrstufige UVP statt. *
-4 Die Behörde, die gemäss Absatz 1 im Rahmen des massgeblichen Verfahrens über
+4 Die Behörde, die gemäss Abs. 1 im Rahmen des massgeblichen Verfahrens über
 das Projekt entscheidet, bestimmt nach Anhören der Umweltschutzfachstelle, ob das
-spezielle Verfahren gemäss den Absätzen 2 und 3 Anwendung findet.
+spezielle Verfahren gemäss Abs. 2 und Abs. 3 Anwendung findet.
 
 1)
 2)
@@ -42,7 +40,7 @@ spezielle Verfahren gemäss den Absätzen 2 und 3 Anwendung findet.
 
 SR 814.01
 SR 814.011
-700
+RB 700
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -54,9 +52,7 @@ RRV Umweltverträglichkeitsprüfung
 
 Legt der Anhang für die Prüfung einer Anlage das Baubewilligungsverfahren als
 das massgebliche Verfahren fest und ist für das Vorhaben zusätzlich ein Entscheid
-des Kantons nach Artikel 25 Absatz 2 des Bundesgesetzes über die Raumplanung 1)
-erforderlich, wird die Prüfung unabhängig von der Festlegung im Anhang in diesem
-Verfahren durchgeführt. Zuständige Behörde ist in diesen Fällen das Amt für Raumentwicklung. *
+des Kantons nach Art. 25 Abs. 2 des Bundesgesetzes über die Raumplanung 1) erforderlich, wird die Prüfung unabhängig von der Festlegung im Anhang in diesem Verfahren durchgeführt. Zuständige Behörde ist in diesen Fällen das Amt für Raumentwicklung. *
 5
 
 § 3*
@@ -65,13 +61,12 @@ Umweltschutzfachstelle des Kantons
 die Gesamtbeurteilung der Umweltverträglichkeit.
 2 Im Rahmen der Beurteilung der Umweltverträglichkeitsberichte holt die Umweltschutzfachstelle, soweit erforderlich, Fachberichte anderer kantonaler Amtsstellen
 ein.
-3 Die Umweltschutzfachstelle nimmt die Koordinationsaufgaben gemäss Artikel 14
-UVPV2) wahr. Sie lädt bei UVP-pflichtigen Projekten mit kantonsüberschreitenden
+3 Die Umweltschutzfachstelle nimmt die Koordinationsaufgaben gemäss Art. 14
+UVPV wahr. Sie lädt bei UVP-pflichtigen Projekten mit kantonsüberschreitenden
 Umwelteinwirkungen die betreffenden Kantone zur Stellungnahme ein.
 4 Ist ein Umweltverträglichkeitsbericht zusätzlich durch das Bundesamt zu beurteilen, sorgt die kantonale Umweltschutzfachstelle für die Übermittlung der erforderlichen Unterlagen. Sie gibt dem Bundesamt von ihrer Beurteilung Kenntnis. *
-5 Soweit nicht der Bund nach Artikel 6a UVPV zuständig ist, nimmt im Kanton
-Thurgau bei Projekten mit grenzüberschreitenden Auswirkungen die kantonale Umweltschutzfachstelle die Rechte und Pflichten der Schweiz als betroffener Partei
-oder als Ursprungspartei nach der Espoo-Konvention wahr.
+5 Soweit nicht der Bund nach Art. 6a UVPV zuständig ist, nimmt im Kanton Thurgau bei Projekten mit grenzüberschreitenden Auswirkungen die kantonale Umweltschutzfachstelle die Rechte und Pflichten der Schweiz als betroffener Partei oder als
+Ursprungspartei nach der Espoo-Konvention wahr.
 § 3a *
 Fristen für die Umweltschutzfachstelle
 1 Die kantonale Umweltschutzfachstelle nimmt zum Pflichtenheft innerhalb von
@@ -83,39 +78,40 @@ Berichte zu Projekten.
 § 4*
 
 1)
-2)
 
 2
 
-…
-
 SR 700
-SR 814.011
+
+…
 
 RRV Umweltverträglichkeitsprüfung
 
+§ 5
+
 814.011
 
-§ 5
 Koordination mit anderen Bewilligungen
-1 Stellt die zuständige Behörde fest, dass die Verwirklichung eines Projektes weitere
-umweltrelevante Bewilligungen nach Artikel 21 UVPV1) oder nach dem kantonalen
+
+Stellt die zuständige Behörde fest, dass die Verwirklichung eines Projektes weitere
+umweltrelevante Bewilligungen nach Art. 21 UVPV oder nach dem kantonalen
 Recht erfordert, so stellt sie der Bewilligungsbehörde alle nötigen Unterlagen zu,
 fordert sie zur Stellungnahme auf und leitet diese an die Umweltschutzfachstelle
 weiter.
-2 Hat eine kantonale Bewilligungsbehörde im Verfahren nach Absatz 1 eine Stellungnahme abgegeben, ist sie bei der von ihr zu erteilenden Bewilligung daran gebunden, sofern sich die Voraussetzungen für die Beurteilung in der Zwischenzeit nicht
+2 Hat eine kantonale Bewilligungsbehörde im Verfahren nach Abs. 1 eine Stellungnahme abgegeben, ist sie bei der von ihr zu erteilenden Bewilligung daran gebunden, sofern sich die Voraussetzungen für die Beurteilung in der Zwischenzeit nicht
 geändert haben.
+1
+
 § 6
 Koordination mit Subventionsentscheiden
-1 Kantonale Behörden, die Subventionen für den Bau oder die Änderung von
-UVP-pflichtigen Anlagen gewähren, entscheiden erst nach Abschluss der Prüfung
-über die Subventionierung.
+1 Kantonale Behörden, die Subventionen für den Bau oder die Änderung von UVPpflichtigen Anlagen gewähren, entscheiden erst nach Abschluss der Prüfung über die
+Subventionierung.
 2 Sie berücksichtigen bei ihrem Entscheid das Ergebnis der Prüfung.
 § 7
 Publikation
-1 Die Zugänglichkeit des Berichtes nach Artikel 15 UVPV sowie die Zugänglichkeit
-des Entscheides nach Artikel 20 UVPV ist durch Veröffentlichung im Amtsblatt und
-im Publikationsorgan der Standortgemeinde bekanntzumachen. *
+1 Die Zugänglichkeit des Berichtes nach Art. 15 UVPV sowie die Zugänglichkeit des
+Entscheides nach Art. 20 UVPV ist durch Veröffentlichung im Amtsblatt und im
+Publikationsorgan der Standortgemeinde bekanntzumachen. *
 2 Weitere selbständig anfechtbare Zwischenentscheide betreffend die Durchführung
 der Umweltverträglichkeitsprüfung sind in gleicher Weise bekanntzumachen.
 § 8
@@ -129,24 +125,21 @@ Hängige Verfahren
 1 Gesuche, die bei Inkrafttreten dieser Änderung hängig sind, werden nach altem
 Recht beurteilt. *
 § 10
-1)
-2)
 
-...2)
-
-SR 814.011
-Aufhebung bisherigen Rechtes, ABl. 1993, Seite 124.
+…
 
 3
 
 814.011
+§ 11
 
 RRV Umweltverträglichkeitsprüfung
 
-§ 11
 Inkrafttreten
-1 Diese Verordnung tritt nach Genehmigung durch den Bund mit der Publikation im
+
+Diese Verordnung tritt nach Genehmigung durch den Bund mit der Publikation im
 Amtsblatt in Kraft1).
+1
 
 1)
 
@@ -177,6 +170,7 @@ Erlass
 § 9 Abs. 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 15.12.1992
@@ -196,6 +190,7 @@ Beschluss
 18.01.2016
 18.01.2016
 25.10.2016
+12.12.2017
 
 Inkrafttreten
 30.01.1993
@@ -215,6 +210,7 @@ Inkrafttreten
 23.04.2016
 23.04.2016
 28.01.2017
+01.01.2018
 
 Änderung
 Erstfassung
@@ -232,6 +228,7 @@ aufgehoben
 geändert
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -253,12 +250,13 @@ Amtsblatt
 16/2016
 16/2016
 4/2017
+50/2017
 
 5
 
 814.011
 
-Anhang1)
+Anhang
 Bei der Ermittlung des massgeblichen Verfahrens sind die Vorbehalte in § 2 Absätze
 2, 3 und 5 der Verordnung zu beachten.
 
@@ -281,10 +279,10 @@ Behörde
 * Hauptstrassen, die mit Bundeshilfe ausgebaut werden
 (Art. 12 des Bundesgesetzes
 über die Verwendung der
-zweckgebundenen Mineralölsteuer und der Nationalstrassenabgabe2))
+zweckgebundenen Mineralölsteuer und der Nationalstrassenabgabe1))
 
 Genehmigungsverfahren
-(§ 21 des Gesetzes über Strassen und Wege3))
+(§ 21 des Gesetzes über Strassen und Wege2))
 
 Departement für
 Bau und Umwelt
@@ -302,18 +300,17 @@ mehr als 500 Motorwagen
 
 Baubewilligungsverfahren
 (§§ 98 ff. des Planungs- und
-Baugesetzes4))
+Baugesetzes3))
 
 Gemeinde
 
 * Bei diesen Anlagetypen muss im massgeblichen Verfahren im Sinne von Artikel 12 Absatz 3
-UVPV5) auch das Bundesamt angehört werden.
+UVPV4) auch das Bundesamt angehört werden.
 
-1) Fassung gemäss RRV vom 25. Oktober 2016, vom Bund genehmigt am 17. Januar 2017.
-2) SR 725.116.2
-3) 725.1
-4) 700
-5) SR 814.011
+1) SR 725.116.2
+2) 725.1
+3) 700
+4) SR 814.011
 
 1
 
@@ -529,8 +526,9 @@ wie Verbauungen, Eindämmungen, Korrektionen, Geschiebe- und Hochwasserrückhalt
 10 Mio. Franken
 
 Korrektionsverfahren
-(§ 11 des Gesetzes über den
-Wasserbau2))
+(§ 18 des Gesetzes über den
+Wasserbau und den Schutz vor
+gravitativen Naturgefahren2))
 
 Flüsse: Departement für Bau und
 Umwelt
@@ -542,6 +540,9 @@ als 10 000 m³
 
 Konzessionsverfahren
 (§§ 13 ff. des Wassernutzungsgesetzes)
+
+Departement für
+Bau und Umwelt
 
 30.4
 
@@ -557,9 +558,6 @@ der Hochwassersicherheit)
 6
 
 Bäche: Gemeinde
-
-Departement für
-Bau und Umwelt
 
 814.011
 Bei der Ermittlung des massgeblichen Verfahrens sind die Vorbehalte in § 2 Absätze
