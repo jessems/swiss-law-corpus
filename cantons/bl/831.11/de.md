@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "831.11"
 title: "Verordnung zum Einführungsgesetz über die Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/14682/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/14684/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3499"
 format: "pdf"
 ---
@@ -14,9 +14,8 @@ format: "pdf"
 831.11
 
 Verordnung
-zum Einführungsgesetz über die Alters-, Hinterlassenenund Invalidenversicherung (EG AHVG/IVG- BL)
-Vom 20. Dezember 1994 (Stand 1. Januar 2017)
-
+zum Einführungsgesetz über die Alters-, Hinterlassenenund Invalidenversicherung (EG AHVG/IVG-BL)
+Vom 20. Dezember 1994 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf das kantonale Einführungsgesetz vom 22. September 19941) zum
 Bundesgesetz über die Alters- und Hinterlassenenversicherung und Invalidenversicherung,
@@ -24,9 +23,10 @@ beschliesst:
 § 1*
 Aufsichtskommission
 1
-Die Aufsichtskommission besteht aus 5 Mitgliedern. Der Vorsteher oder die
-Vorsteherin der zuständigen Direktion gehört ihr von Amtes wegen an und führt
-den Vorsitz. Die übrigen 4 MitgIieder werden für 4 Jahre gewähIt. Die Mitglieder der Geschäftsleitung nehmen an den Sitzungen mit beratender Stimme teil.
+Die Aufsichtskommission besteht aus 5 Mitgliedern. Der Regierungsrat wählt
+die vorsitzende Person und die übrigen 4 Mitglieder für eine Amtsdauer von
+4 Jahren. Die Mitglieder der Geschäftsleitung nehmen an den Sitzungen mit
+beratender Stimme teil. *
 2
 Die Aufsichtskommission erlässt das Geschäftsreglement der Sozialversicherungsanstalt. Sie ist zuständig für Anstellung und Entlassung der Mitglieder der
 Geschäftsleitung.
@@ -113,11 +113,11 @@ GS 31.888
 
 831.11
 
-2
-
 Der Leiter oder die Leiterin der IV-Stelle führt für aIIe Korrespondenzen und
 Verfügungen Einzelunterschrift. Er oder sie regelt die Unterschriftsberechtigung
 der übrigen Mitarbeiter oder Mitarbeiterinnen der IV-Stelle. *
+2
+
 § 5
 Der Leiter oder die Leiterin Verwaltungsdienste
 1
@@ -275,13 +275,9 @@ sie unterstützen die öffentliche Information für die Versicherten im
 Gemeindegebiet gemäss den Instruktionen der Sozialversicherungsanstalt.
 
 e.
-
 f.
-
 g.
-
 h.
-
 i.
 
 § 9
@@ -296,8 +292,8 @@ Aufgaben. Die dabei entstehenden Mehrkosten gehen zulasten der betreffenden Geme
 § 10
 Arbeitgeberkontrolle
 1
-Die Kontrolle bei den Arbeitgebern werden von der Finanzkontrolle Basel-Landschaft, von der Revisionsstelle für die Ausgleichskassen, von der
-SUVA oder von einer anderen vom Bund zugelassenen Revisionsstelle durchgeführt.
+Die Kontrolle bei den Arbeitgebern werden von der Finanzkontrolle BaselLandschaft, von der Revisionsstelle für die Ausgleichskassen, von der SUVA
+oder von einer anderen vom Bund zugelassenen Revisionsstelle durchgeführt.
 2
 Die Ausgleichskasse kann auch eine eigene Revisionsstelle einsetzen.
 § 11
@@ -328,7 +324,7 @@ Festsetzung des Verwaltungskostenbeitrages in der AHV.
 Inkrafttreten
 1
 Diese Verordnung tritt zusammen mit dem Einführungsgesetz über die
-AHV/IV in Kraft. Sie unterliegt der Genehmigung durch die Bundesbehörden4).
+AHV/IV in Kraft. Sie unterliegt der Genehmigung durch die Bundesbehörden 4).
 
 1)
 2)
@@ -679,6 +675,16 @@ geändert
 
 GS 2016.055
 
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2017.078
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.888
@@ -717,6 +723,16 @@ GS 31.888
 totalrevidiert
 
 GS 35.91
+
+§ 1 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.078
 
 § 2 Abs. 2
 
