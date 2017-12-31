@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "413.110"
 title: "Regolamento della pedagogia speciale"
 lang: "it"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/130749/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/130760/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23238"
 format: "pdf"
 ---
 
-5.1.2.1.1
+413.110
+
 Regolamento
 della pedagogia speciale
 (del 14 giugno 2017)
@@ -44,31 +45,41 @@ la pianificazione cantonale.
 2La Divisione della scuola è inoltre competente per fornire, in collaborazione con i servizi del
 Dipartimento della sanità e della socialità, le indicazioni inerenti alla stipulazione dei contratti di
 prestazione.
-Ufficio della pedagogia speciale
-1L’Ufficio della pedagogia speciale (UPS) è preposto all’applicazione delle direttive
-Art. 3
+Sezione della pedagogia speciale1
+1La Sezione della pedagogia speciale (SPS) è preposto all’applicazione delle direttive
+Art. 32
 emanate dal Dipartimento o delle decisioni della Divisione della scuola concernenti la pedagogia
 speciale.
 2Esso vigila e sovrintende all’insegnamento e all’organizzazione scolastica sia nel settore pubblico
-che in quello privato e all’esecuzione dei provvedimenti di pedagogia speciale; l’UPS può avvalersi
-della collaborazione dei direttori di scuola speciale, dei capiservizio dell’educazione precoce
-speciale e degli operatori scolastici di ogni ordine e grado.
+che in quello privato e all’esecuzione dei provvedimenti di pedagogia speciale; la SPS può
+avvalersi della collaborazione dei direttori di scuola speciale, dei capiservizio dell’educazione
+precoce speciale e degli operatori scolastici di ogni ordine e grado.
 3Per i beneficiari delle misure di pedagogia speciale che frequentano una scuola postobbligatoria
-fino al raggiungimento del ventesimo anno di età l’UPS opera anche in collaborazione con l’Ufficio
-cantonale dell’assicurazione invalidità e, per coloro che frequentano le scuole professionali, con la
-Divisione della formazione professionale.
-4In particolare l’UPS:
+fino al raggiungimento del ventesimo anno di età la SPS opera anche in collaborazione con
+l’Ufficio cantonale dell’assicurazione invalidità e, per coloro che frequentano le scuole
+professionali, con la Divisione della formazione professionale.
+4In particolare la SPS:
 a) coordina e pianifica le risorse per un’adeguata copertura dei bisogni in collaborazione con i
 servizi cantonali competenti;
 b) studia ed esamina l’evoluzione della pedagogia speciale e promuove iniziative e innovazioni
 nel rispetto delle disposizioni della legge della scuola del 1° febbraio 1990;
-c) decide le misure di pedagogia speciale e preavvisa quelle svolte presso istituti riconosciuti di
-altri cantoni o presso istituti all’estero;
-d) definisce i compiti dei prestatari qualificati della pedagogia speciale se non già precisati
-altrove;
 
+1
+2
+
+Nota marginale modificata dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+1
+
+413.110
+c)
+d)
 e)
 
+decide le misure di pedagogia speciale e preavvisa quelle svolte presso istituti riconosciuti di
+altri cantoni o presso istituti all’estero;
+definisce i compiti dei prestatari qualificati della pedagogia speciale se non già precisati
+altrove;
 verifica periodicamente le condizioni per il rilascio dell’autorizzazione per le scuole speciali
 private e vigila sull’attività dei docenti.
 Capitolo secondo
@@ -118,29 +129,37 @@ La durata delle unità d’intervento è stabilita dal Dipartimento.
 Sezione 2
 Procedura per l’attribuzione delle misure
 Misure di base
-1Le misure di base sono decise dall’UPS in seguito alla valutazione dei bisogni.
-Art. 7
-2La valutazione dei bisogni deve essere in precedenza autorizzata dall’UPS per il settore privato e
-per quello pubblico postobbligatorio, dal Servizio dell’educazione precoce speciale per il settore
+1Le misure di base sono decise dalla SPS in seguito alla valutazione dei bisogni.
+Art. 73
+2La valutazione dei bisogni deve essere in precedenza autorizzata dalla SPS per il settore privato
+e per quello pubblico postobbligatorio, dal Servizio dell’educazione precoce speciale per il settore
 pubblico prescolastico e dal Servizio di sostegno pedagogico per il settore pubblico della scuola
 dell’obbligo.
-3L’UPS assicura la consulenza ai richiedenti, determina le modalità di presentazione della
+3
+
+2
+
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+
+413.110
+3La
+
+SPS assicura la consulenza ai richiedenti, determina le modalità di presentazione della
 richiesta, la tempistica e la documentazione necessaria.
 Misure supplementari
 1Per la valutazione delle misure supplementari è istituita la Commissione consultiva.
-Art. 8
-
+Art. 84
 2La Commissione consultiva dà il suo preavviso in base alla valutazione dei bisogni segnalati per il
-
 tramite della procedura di valutazione standard (di seguito PVS), prevista dall’Accordo
 intercantonale sulla collaborazione nel settore della pedagogia speciale del 25 ottobre 2007 (di
 seguito Accordo).
-3Prima di attuare la PVS è necessaria l’autorizzazione dell’UPS o, per delega, dei servizi di cui
-all’art. 7 cpv. 2; l’UPS ne determina le modalità di utilizzo.
-4Le misure supplementari sono decise dall’UPS, sentito il preavviso della Commissione consultiva.
+3Prima di attuare la PVS è necessaria l’autorizzazione della SPS o, per delega, dei servizi di cui
+all’art. 7 cpv. 2; la SPS ne determina le modalità di utilizzo.
+4Le misure supplementari sono decise dalla SPS, sentito il preavviso della Commissione
+consultiva.
 5Le decisioni non possono avere carattere retroattivo.
 6Le misure supplementari sono rivalutate periodicamente; i tempi di verifica sono indicati nella
-decisione dell’UPS.
+decisione della SPS.
 Compiti della Commissione consultiva
 Art. 9
 La Commissione consultiva, nel rispetto dei principi definiti dall’Accordo e dalla
@@ -151,15 +170,15 @@ b) propone, se del caso, i prestatari riconosciuti per l’attribuzione delle mi
 Composizione della Commissione consultiva
 1La Commissione consultiva è composta di un pedopsichiatra, di uno psicologo e di un
 Art. 10
-pedagogista specializzato, esterni al Dipartimento e formati all’uso della PVS. L’UPS assicura il
-coordinamento.
+pedagogista specializzato, esterni al Dipartimento e formati all’uso della PVS. La SPS assicura il
+coordinamento.5
 2La Commissione consultiva può avvalersi della collaborazione di consulenti esterni, previo
 consenso della Divisione della scuola.
 3Il funzionamento e le modalità operative sono definiti dal Dipartimento.
 Provvedimenti particolari
 1Prima di attuare i provvedimenti particolari previsti agli art. 10 e 11 della legge, è
 Art. 11
-necessario inoltrare la richiesta di autorizzazione all’UPS.
+necessario inoltrare la richiesta di autorizzazione alla SPS.6
 2In assenza di autorizzazione i costi non sono riconosciuti.
 3La partecipazione finanziaria, le modalità e le procedure inerenti all’art. 11 della legge sono
 regolate dalla convenzione intercantonale degli istituti sociali del 13 dicembre 2002.
@@ -179,6 +198,16 @@ spese dello Stato, alla PVS.
 5In caso di nuovo disaccordo, il Dipartimento decide in merito.
 Capitolo terzo
 Prestatari
+
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+6 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+4
+5
+
+3
+
+413.110
 Pianificazione
 Art. 13
 Nell’ambito della pianificazione dei bisogni rilevati, il Consiglio di Stato può richiedere ai
@@ -191,17 +220,11 @@ b) forniscono interventi specialistici nell’educazione precoce speciale, nei d
 nelle forme di presa a carico educative per bambini e giovani non scolarizzabili e nei disturbi
 generalizzati dello sviluppo.
 2I Centri di competenza devono:
-
-a)
-b)
-c)
-
-disporre di conoscenza ed esperienza negli ambiti specifici di intervento;
-far capo a prestatari qualificati nell’ambito della pedagogia speciale, ai quali è assicurata una
+a) disporre di conoscenza ed esperienza negli ambiti specifici di intervento;
+b) far capo a prestatari qualificati nell’ambito della pedagogia speciale, ai quali è assicurata una
 supervisione regolare;
-svolgere attività di approfondimento nel proprio ambito di intervento e offrire una formazione
+c) svolgere attività di approfondimento nel proprio ambito di intervento e offrire una formazione
 continua al personale.
-
 Scolarizzazione speciale
 1La scolarizzazione speciale, che può essere organizzata in esternato o in internato,
 Art. 15
@@ -217,8 +240,8 @@ Professionisti qualificati
 Art. 16
 della scolarizzazione speciale devono disporre delle qualifiche professionali previste dai
 regolamenti di riconoscimento della Conferenza dei direttori cantonali della pubblica educazione.
-2Per le misure previste all’art. 7 lett. c), d) ed e) della legge, l’UPS può richiedere l’assunzione di
-operatori con profili formativi definiti di volta in volta dal Dipartimento.
+2Per le misure previste all’art. 7 lett. c), d) ed e) della legge, la SPS può richiedere l’assunzione di
+operatori con profili formativi definiti di volta in volta dal Dipartimento.7
 3Agli operatori di cui al cpv. 2, a dipendenza dell’onere di lavoro e del genere di attività svolta, si
 applica lo statuto lavorativo previsto dall’art. 79b della legge sull’ordinamento degli impiegati dello
 Stato e dei docenti del 15 marzo 1995, rispettivamente dal regolamento sui corsi di lingua italiana
@@ -231,8 +254,8 @@ Frequenza
 1La frequenza della scuola speciale in età d’obbligo scolastico è, di regola, a tempo
 Art. 17
 pieno.
-2Per decisione dell’UPS la frequenza può avvenire a tempo parziale, tenuto conto dei limiti posti
-dalla disabilità dell’allievo e dalle finalità dell’insegnamento speciale.
+2Per decisione della SPS la frequenza può avvenire a tempo parziale, tenuto conto dei limiti posti
+dalla disabilità dell’allievo e dalle finalità dell’insegnamento speciale.8
 Scolarizzazione a domicilio
 Art. 18
 La scolarizzazione individuale a domicilio può essere concessa da una a dieci ore alla
@@ -241,6 +264,16 @@ Organizzazione delle sezioni di scuola speciale
 Art. 19
 Nell’ambito dell’organizzazione circondariale delle sezioni di scuola speciale possono
 essere attuate modalità collaborative fra le scuole speciali pubbliche e private.
+
+7
+8
+
+4
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+
+413.110
 Docente di classe
 1Ogni sezione di scuola speciale ha almeno un docente di classe, che definisce gli
 Art. 20
@@ -257,7 +290,6 @@ Art. 21
 L’insegnamento e l’attività della sezione di scuola speciale possono essere completati
 da periodi di scuola fuori sede, da attività didattiche particolari e da corsi preprofessionali.
 Sezione 2
-
 Scuole speciali pubbliche
 Istituti scolastici
 1Giusta gli art. 24 e segg. della legge della scuola del 1° febbraio 1990, sono istituiti:
@@ -298,25 +330,30 @@ Art. 25
 modo da favorire la collaborazione tra i docenti nonché il contatto e la socializzazione tra gli allievi.
 2Le sezioni di scuola speciale inserite negli istituti scolastici cantonali usufruiscono gratuitamente
 delle loro strutture logistiche e organizzative.
-3Le autorità scolastiche comunali e le direzioni di istituto cantonali collaborano con l’UPS per la
+3Le autorità scolastiche comunali e le direzioni di istituto cantonali collaborano con la SPS per la
 sistemazione logistica delle sezioni di scuola speciale; in caso di divergenze per gli istituti
-cantonali decide il Dipartimento.
+cantonali decide il Dipartimento.9
+9
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+5
+
+413.110
+
 Sezione 3
 Scuole speciali private
 Ammissione e dimissione degli allievi
-Art. 26
-Le ammissioni e le dimissioni degli allievi devono essere preavvisate dall’UPS.
+Art. 2610 Le ammissioni e le dimissioni degli allievi devono essere preavvisate dalla SPS.
 Direttore e docenti
 1Il direttore della scuola speciale privata deve disporre degli stessi requisiti e assumere
 Art. 27
 gli stessi compiti previsti per il direttore dell’istituto della scuola speciale pubblica.
 2I docenti e i prestatari qualificati sono assunti dalla scuola speciale previo esame degli atti di
-concorso da parte dell’UPS.
+concorso da parte della SPS.11
 3Ai docenti e ai prestatari qualificati si applicano i requisiti e i compiti previsti per i corrispondenti
 operatori del settore pubblico.
 Capitolo quinto
 Servizio dell’educazione precoce speciale
-
 Istituzione e scopi
 1È istituito il Servizio dell’educazione precoce speciale (di seguito Servizio); esso è
 Art. 28
@@ -343,22 +380,39 @@ nascita fino all’inizio dell’obbligo scolastico.
 eccezionali e nei casi in cui un accompagnamento all’integrazione scolastica fosse necessario,
 esso può estendersi oltre la fine della scuola dell’infanzia.
 3Il Servizio garantisce la consulenza terapeutica necessaria agli allievi di scuola speciale e le
-valutazioni specialistiche su richiesta dell’UPS.
+valutazioni specialistiche su richiesta della SPS.12
 Organizzazione del Servizio
 1Il Servizio è costituito da un caposervizio e da operatori scolastici specializzati,
 Art. 31
 qualificati nella presa a carico pedagogica e terapeutica.
 2Nella gestione dell’attività, il caposervizio può essere coadiuvato a tempo parziale dal personale
-in dotazione al Servizio designato dall’UPS. L’onere di lavoro e i compiti sono stabiliti dall’UPS.
+in dotazione al Servizio designato dalla SPS. L’onere di lavoro e i compiti sono stabiliti dalla
+SPS.13
 Compiti del caposervizio
 Art. 32
 Il caposervizio assicura il coordinamento e la gestione dell’attività del Servizio e in
 particolare:
 a) l’ammissione e la dimissione dei bambini (osservazione e valutazione);
-b) l’assegnazione dei bambini ai singoli operatori e la verifica dei piani pedagogici;
-c) la consulenza, la supervisione e le riunioni di sintesi diagnostiche con gli operatori;
-d) i contatti con altri servizi cantonali, medici specialisti e cliniche universitarie;
-e) il sostegno alle famiglie confrontate con la nascita di un figlio disabile.
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+12 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+13 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+10
+11
+
+6
+
+413.110
+b)
+c)
+d)
+e)
+
+l’assegnazione dei bambini ai singoli operatori e la verifica dei piani pedagogici;
+la consulenza, la supervisione e le riunioni di sintesi diagnostiche con gli operatori;
+i contatti con altri servizi cantonali, medici specialisti e cliniche universitarie;
+il sostegno alle famiglie confrontate con la nascita di un figlio disabile.
+
 Compiti degli operatori scolastici specializzati
 del Servizio
 Art. 33
@@ -375,7 +429,6 @@ lavoro messo in atto, l’evoluzione raggiunta nelle varie fasi di sviluppo e ne
 regolarmente con l’autorità parentale;
 f) collaborano tra loro all’interno del Servizio e partecipano agli incontri di rete;
 g) propongono al caposervizio momenti di formazione continua e formazioni specifiche.
-
 Onere di lavoro degli operatori scolastici specializzati
 del Servizio
 Art. 34
@@ -402,7 +455,7 @@ devono disporre delle qualifiche professionali e degli standard di qualità prev
 dei direttori cantonali della pubblica educazione.
 2Il riconoscimento avviene a seguito della stipulazione di una convenzione individuale o di
 categoria nella quale sono indicate le tariffe e la durata delle unità d’intervento.
-3L’elenco dei prestatari privati riconosciuti è reso pubblico dall’UPS.
+3L’elenco dei prestatari privati riconosciuti è reso pubblico dalla SPS.14
 Commissioni e vigilanza sulle convenzioni
 1È istituita la Commissione di vigilanza sulle convenzioni (di seguito Commissione).
 Art. 37
@@ -414,12 +467,19 @@ Disdetta della convenzione
 Art. 38
 della convenzione sottoscritta, il Dipartimento può imporre un periodo di tempo per il necessario
 adeguamento.
-2In casi gravi di mancato adempimento e in tutti i casi in cui, malgrado diffida, il mancato
+14
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+7
+
+413.110
+2In
+
+casi gravi di mancato adempimento e in tutti i casi in cui, malgrado diffida, il mancato
 adempimento persista, il Dipartimento può disdire la convenzione.
 Finanziamento delle misure
-Art. 39
-Il finanziamento delle misure di base o supplementari è a carico del Cantone ed è
-regolamentato tramite la concessione di una garanzia rilasciata preventivamente dall’UPS.
+Art. 3915 Il finanziamento delle misure di base o supplementari è a carico del Cantone ed è
+regolamentato tramite la concessione di una garanzia rilasciata preventivamente dalla SPS.
 Finanziamento delle spese d’esercizio, l’acquisto
 di arredamento, attrezzature e simili delle
 scuole speciali private
@@ -436,9 +496,7 @@ scuole speciali private
 Art. 41
 art. 16 cpv. 1 e 2 e 19 della legge sull’integrazione sociale e professionale degli invalidi del 14
 marzo 1979 e dal relativo regolamento di applicazione.
-
 2I due dipartimenti si accordano sull’attribuzione dei compiti previsti al cpv. 1 come pure sulla
-
 ripartizione dei costi di propria competenza.
 Capitolo settimo
 Disposizioni finali
@@ -453,3 +511,9 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 il 1° agosto 2017.
 
 Pubblicato nel BU 2017, 166.
+
+15
+
+8
+
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
