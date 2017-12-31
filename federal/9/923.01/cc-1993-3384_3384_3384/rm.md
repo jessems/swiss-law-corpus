@@ -4,8 +4,8 @@ sr: "923.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei (VBGF)"
 lang: "rm"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20170501/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20170501-rm-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20180101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20180101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nag
 Ordinaziun
 tar la lescha federala davart la pestga
 (OLFP)
-dals 24 da nov. 1993 (versiun dal 1. da matg 2017)
+dals 24 da nov. 1993 (versiun dal 1. da schaner 2018)
 
 Il Cussegl federal svizzer,
 sa basond sin ils artitgels 4 alineas 1 e 2, 5 alinea 1, 6 alinea 3 e 21 alinea 1 da la
@@ -140,14 +140,14 @@ giomber d’aual (Austropotamobius torrentium)
 9.11
 
 2 Ils peschs vegnan mesirads da sisum il gnif fin tar ils pizs da la nudaglia davos
+
 rasada ora natiralmain, ils giombers dal piz dal frunt fin tar la fin da la cua.
 3 Per la pestga a rait fixeschan ils chantuns l’avertura da las anzas, uschia che peschs
 
 sut la mesira èn ina part uschè pitschna sco pussaivel da la pestga.
-4 Ils chantuns pon augmentar las mesiras minimalas e las extender sin ulteriuras spe-
-
-zias da peschs e da giombers. Els èn obligads da far quai, sche quai è necessari per
+4 Ils chantuns pon augmentar las mesiras minimalas e las extender sin ulteriuras spezias da peschs e da giombers. Els èn obligads da far quai, sche quai è necessari per
 mantegnair l’utilisaziun duraivla dals effectivs dals peschs e dals giombers indigens.
+
 Art. 2a12
 
 Scumond da pestga
@@ -206,6 +206,7 @@ Mesiras per proteger spezias e razzas periclitadas
 1 Sco spezias e razzas periclitadas (art. 5 al. 1 da la lescha) valan ils peschs ed ils
 
 giombers che figureschan en l’agiunta 1 cun il stadi da periclitaziun 1–4.
+
 2 Las mesiras per proteger las spezias e las razzas periclitadas (art. 5 al. 2 da la lescha)
 
 vegnan realisadas resguardond il stadi da periclitaziun e da protecziun svizzer ed
@@ -240,7 +241,6 @@ vegnir mazzads uschè baud sco pussaivel, il pli tard dentant suenter il return
 en il manaschi.
 
 2 Ils peschs ch’èn vegnids pigliads a la pertga e ch’èn destinads per la consumaziun,
-
 ma che na correspundan betg a las disposiziuns da schanetg e che vegnan giuditgads
 sco betg pli abels da viver, ston vegnir mazzads immediatamain e mess enavos en
 l’aua. Sch’els vegnan giuditgads sco abels da viver, na dastgan els – divergentamain
@@ -351,10 +351,11 @@ consumaziun.
 
 qualas na vegnan betg tegnids peschs u giombers che vegnan duvrads sco peschs
 d’estga u sco peschs u giombers da consumaziun.26
+
 5 Sco introducziun vala mintga apport da peschs e da giombers en auas natiralas u
+
 artifizialas, publicas u privatas, inclusiv en stabiliments per l’allevament da peschs,
 puzs ed aquaris.27
-
 Art. 7
 
 Premissas per la permissiun
@@ -449,9 +450,7 @@ Procedura
 1 La permissiun per importar e per introducir spezias, razzas e varietads da peschs e
 
 da giombers esters al lieu sa drizza tenor l’artitgel 20 da l’Ordinaziun dals 4 da settember 201333 davart il traffic cun spezias d’animals e cun plantas protegidas.34
-2 Ina permissiun da l’Uffizi federal d’ambient (Uffizi federal) è necessaria per intro-
-
-ducir spezias, razzas e varietads da peschs e da giombers esters al lieu.35
+2 Ina permissiun da l’Uffizi federal d’ambient (Uffizi federal) è necessaria per introducir spezias, razzas e varietads da peschs e da giombers esters al lieu.35
 3 Las dumondas da permissiun per l’introducziun ston vegnir inoltradas a l’autoritad
 
 chantunala cun ina proposta motivada. L’autoritad chantunala la transmetta cun sia
@@ -484,7 +483,6 @@ Pestga
 2a. secziun36 Cumbat cunter peschs e giombers esters al lieu
 Art. 9a
 1 Ils chantuns prendan mesiras per ch’ils peschs ed ils giombers esters al lieu tenor
-
 l’agiunta 3 ch’èn arrivads en las auas na sa derasian betg; uschenavant che pussaivel
 als allontaneschan els.
 2 L’Uffizi federal coordinescha questas mesiras sche necessari.
@@ -551,11 +549,12 @@ Lescha federala davart la pestga. O
 
 gnir fixadas definitivamain en la planisaziun, taidla l’autoritad l’Uffizi federal avant
 che decider davart il project da sanaziun. L’Uffizi federal controlla – en vista a la
-dumonda tenor l’artitgel 17d alinea 1 da l’Ordinaziun d’energia dals 7 da december
-199838 (OEn) – sche las pretensiuns tenor l’agiunta 1.7 cifra 2 OEn èn ademplidas.
+dumonda tenor l’artitgel 30 alinea 1 da l’Ordinaziun d’energia dal 1. da november
+201738 (OEn) – sch’ils criteris tenor l’agiunta 3 cifra 2 OEn èn ademplids.39
 3 Sin ordinaziun da l’autoritad controllan ils possessurs da las ovras idraulicas, sche
 
 las mesiras prendidas èn efficazias.
+
 4 Ils chantuns procuran che las mesiras tenor l’artitgel 10 da la lescha vegnian pren-
 
 didas fin ils 31 da december 2030.
@@ -571,10 +570,11 @@ Procuraziun da la basa
 1 Ils chantuns inditgeschan ils trajects da las auas sin lur territori, en ils quals vivan
 
 ils peschs ed ils giombers cun in stadi da periclitaziun dad 1–3.
-2 Fin la fin d’avust dattan els a l’Uffizi federal las indicaziuns davart ils peschs ed ils
 
+2 Fin la fin d’avust dattan els a l’Uffizi federal las indicaziuns davart ils peschs ed ils
 giombers introducids e pigliads durant l’onn precedent. Els classifitgeschan quellas
 tenor:
+
 a.
 
 lais ed auas currentas;
@@ -589,7 +589,8 @@ pestga professiunala e sportiva.
 
 3 Ultra da quai communitgeschan els a l’Uffizi federal ils resultats da lur retschertgas
 
-davart la cumposiziun dals effectivs da peschs e da giombers sco er davart lur mesiras tenor l’artitgel 9a.39
+davart la cumposiziun dals effectivs da peschs e da giombers sco er davart lur mesiras tenor l’artitgel 9a.40
+
 Art. 11
 
 Retschertgas davart ils effectivs da peschs e da giombers
@@ -600,6 +601,7 @@ ficas per la pestga, fan els las suandantas indicaziuns a l’Uffizi federal:
 
 38
 39
+40
 
 a.
 
@@ -620,29 +622,30 @@ las designaziuns en cas d’ina marcaziun individuala;
 e.
 
 il cumenzament e la durada da la retschertga;
-
-f.
-
-l’organisaziun da l’evaluaziun.
 SR 730.01
+Versiun da la segunda frasa tenor la cifra II 3 da l’agiunta 7 da l’O d’energia dal
+1. da nov. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 6889).
 Versiun tenor l’agiunta 5 cifra 18 da l’O dals 10 da sett. 2008 davart la libra emissiun en
 l’ambient, en vigur dapi il 1. d’oct. 2008 (AS 2008 4377).
 
 9
 
 923.01
+f.
 
 Pestga
+
+l’organisaziun da l’evaluaziun.
 
 2 En enclegientscha cun l’Uffizi federal da segirezza alimentara e fatgs veterinars
 
 decretescha l’Uffizi federal directivas davart las metodas da marcaziun che n’èn betg
 suttamessas a l’obligaziun da dumandar ina permissiun tenor l’artitgel 18 da la
-Lescha federala dals 16 da december 200540 davart la protecziun dals animals.41
+Lescha federala dals 16 da december 200541 davart la protecziun dals animals.42
 3 Ils apparats electrics da pestgar che vegnan duvrads per las retschertgas dastgan
-
 vegnir utilisads mo cun current cuntinuà u ad impuls.
-Art. 1242
+
+Art. 1243
 
 Agids finanzials
 
@@ -697,11 +700,12 @@ sch’in chaschunader sto surpigliar ils custs.
 zial las infurmaziuns concernent il gener dal project, l’effect intenziunà, ils custs
 totals previs, la repartiziun dals custs e la data da la realisaziun. En cas da dumondas
 da terzas persunas sto vegnir agiuntada ultra da quai la posiziun dal servetsch chantunal da pestga.
+
 5 L’Uffizi federal conceda ils agids finanzials.
 
-40
 41
 42
+43
 
 10
 
@@ -717,7 +721,7 @@ Lescha federala davart la pestga. O
 
 923.01
 
-4. secziun43 Auas internaziunalas
+4. secziun44 Auas internaziunalas
 Art. 13
 
 Represchentanza da la Svizra en organs internaziunals
@@ -726,33 +730,32 @@ Represchentanza da la Svizra en organs internaziunals
 
 pestga en las auas svizras da cunfin tenor l’artitgel 25 da la lescha (Cunvegnas davart
 la pestga) prevesan, sco suonda:
-a. Lai da Genevra44:
+a. Lai da Genevra45:
 en la Cumissiun consultativa tras ina persuna nominada da la Confederaziun
 e tras mintgamai ina persuna nominada dals chantuns Vad, Vallais e Genevra;
-b. Doubs45:
+b. Doubs46:
 en la Cumissiun maschadada tras ina persuna nominada da la Confederaziun
 e tras mintgamai ina persuna nominada dals chantuns Neuchâtel e Giura;
-c. Lai Superiur da Constanza46:
+c. Lai Superiur da Constanza47:
 en la Cumissiun mandataria internaziunala tras ina persuna nominada da la
 Confederaziun e tras ina persuna nominada da mintgin dals chantuns Son
 Gagl e Turgovia;
-d. Lai Inferiur da Constanza e Rain da lai47:
+d. Lai Inferiur da Constanza e Rain da lai48:
 1. tras ina persuna nominada da la Confederaziun,
 2. en la Cumissiun da pestga tras ina persuna cumpetenta per la surveglianza chantunala da pestga nominada dal chantun Turgovia sco er tras
 las ulteriuras persunas tenor il paragraf 33 dal contract;
-e. Rain Aut48:
+e. Rain Aut49:
 1. tras ina persuna nominada da la Confederaziun,
-2. en la Cumissiun da pestga per il Rain Aut tras ina persuna nominada da
-la Confederaziun e tras mintgamai ina persuna nominada dals chantuns
-43
+
 44
 45
-
 46
 
 47
 
 48
+
+49
 
 Integrà tras la cifra I da l’O dals 10 da sett. 1997, en vigur dapi ils 15 da nov. 1997
 (AS 1997 2278).
@@ -779,30 +782,36 @@ il current dal Rain (SR 0.923.414).
 
 Pestga
 
+2.
+
+en la Cumissiun da pestga per il Rain Aut tras ina persuna nominada da
+la Confederaziun e tras mintgamai ina persuna nominada dals chantuns
 Turitg, Basilea-Citad, Basilea-Champagna, Argovia, Schaffusa e Turgovia,
 3. en il Comité da cultivaziun per la pestga en las stagnaziuns tar Rheinau
 tras ina persuna nominada da mintgin dals chantuns Turitg e Schaffusa;
-Lago Maggiore, Lago di Lugano e Tresa49:
+Lago Maggiore, Lago di Lugano e Tresa50:
 1. en la Cumissiun da pestga italo-svizra tras ina persuna nominada da la
 Confederaziun e tras duas persunas nominadas dal chantun Tessin,
 2. en la sutcumissiun tras las persunas nominadas da la persuna che represchenta la Confederaziun.
 
 f.
 
-2 Il Departament federal d’ambient, traffic, energia e communicaziun50 (Departa-
+2 Il Departament federal d’ambient, traffic, energia e communicaziun51 (Departa-
 
 ment) nominescha la persuna che represchenta la Confederaziun e communitgescha
 la nominaziun a las parts contractantas. La persuna che represchenta la Confederaziun communitgescha a las parts contractantas las persunas ch’èn vegnidas nominadas dals chantuns.
+
 3 La persuna che represchenta la Confederaziun è autorisada da contractar e maina la
 
 delegaziun svizra.
-4 Sch’in conclus d’in organ internaziunal concerna in sectur che pertutga, tenor la
 
+4 Sch’in conclus d’in organ internaziunal concerna in sectur che pertutga, tenor la
 lescha, la cumpetenza regulativa dals chantuns, è la persuna che represchenta la
 Confederaziun liada, a chaschun da la votaziun, ad ina posiziun consensuala da las
 persunas che represchentan ils chantuns. Sche questas persunas na pon betg s’unir e
 sch’i dat motivs impurtants, po la persuna che represchenta la Confederaziun decider
 davart la votaziun.
+
 Art. 14
 
 Approvaziun e decret da disposiziuns
@@ -817,6 +826,7 @@ Collecziun uffiziala da las leschas federalas. Il chantun Turgovia publitgescha 
 da cultivaziun approvà per la pestga en il Lai Inferiur da Constanza ed en il Rain da
 lai ed il chantun Tessin las Disposiziuns executivas approvadas davart la pestga en il
 Lago Maggiore, en il Lago di Lugano ed en la Tresa.
+
 3 Il Departament decretescha per il Lai Superiur da Constanza las prescripziuns
 
 davart l’applicaziun da las disposiziuns approvadas tenor l’alinea 1.
@@ -825,8 +835,8 @@ davart l’applicaziun da las disposiziuns approvadas tenor l’alinea 1.
 chantuns pertutgads decreteschan per il Rain Aut las prescripziuns davart
 l’applicaziun da las disposiziuns approvadas tenor l’alinea 1.
 
-49
 50
+51
 
 12
 
@@ -847,7 +857,7 @@ Art. 15
 Applicaziun da dretg federal
 
 La lescha e questa ordinaziun èn applitgablas, sch’ellas na cuntrafan betg a las Cunvegnas davart la pestga ed a lur disposiziuns executivas.
-Art. 1651
+Art. 1652
 Art. 17
 
 Disposiziuns penalas
@@ -859,16 +869,16 @@ chantuns tenor l’artitgel 14 alineas 3–5 vegnan chastiadas tenor ils artitge
 la lescha.
 2 La persecuziun penala è chaussa dals chantuns.
 
-4a. secziun52 Execuziun
+4a. secziun53 Execuziun
 Art. 17a
 
-Execuziun tras ils chantuns e tras la Confederaziun53
+Execuziun tras ils chantuns e tras la Confederaziun54
 
 1 Ils chantuns exequeschan questa ordinaziun e las Cunvegnas davart la pestga, nun
 
 che questa ordinaziun surdettia l’execuziun a la Confederaziun.
-2 Sche autoritads federalas applitgeschan autras leschas federalas ubain cunvegnas u
 
+2 Sche autoritads federalas applitgeschan autras leschas federalas ubain cunvegnas u
 conclus internaziunals che pertutgan objects da questa ordinaziun u da las Cunvegnas
 davart la pestga, exequeschan ellas er questa ordinaziun u las Cunvegnas davart la
 pestga. Per la cooperaziun da l’Uffizi federal e dals chantuns vala l’artitgel 21 alinea
@@ -881,15 +891,17 @@ las mesiras dals chantuns, nun che quai impedeschia u difficulteschia sproporziu
 vas u instrucziuns che pertutgan la pestga, consulteschan ellas l’Uffizi federal.
 5 Il Departament surveglia l’execuziun da las Cunvegnas davart la pestga.
 
-51
-
 52
 
 53
 
-Abolì tras la cifra II 22 da l’O dals 2 da favr. 2000 tar la Lescha federala davart la coordinaziun e la simplificaziun da las proceduras da decisiun, cun effect dapi il 1. da mars 2000
+54
+
+Abolì tras la cifra II 22 da l’O dals 2 da favr. 2000 tar la LF davart la coordinaziun
+e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000
 (AS 2000 703).
-Integrà tras la cifra II 22 da l’O dals 2 da favr. 2000 tar la Lescha federala davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000
+Integrà tras la cifra II 22 da l’O dals 2 da favr. 2000 tar la LF davart la coordinaziun
+e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da mars 2000
 (AS 2000 703).
 Integrà tenor l’agiunta cifra 3 da l’O dals 4 da matg 2011, en vigur dapi il 1. da zer. 2011
 (AS 2011 1955).
@@ -903,9 +915,9 @@ Pestga
 6 L’Uffizi federal prescriva ils models minimals da geodatas e da represchentaziun
 
 per las geodatas da basa tenor questa ordinaziun, per ils quals el è designà sco post
-federal spezialisà en l’agiunta 1 da l’Ordinaziun dals 21 da matg 200854 davart la
-geoinfurmaziun.55
-Art. 17b56
+federal spezialisà en l’agiunta 1 da l’Ordinaziun dals 21 da matg 200855 davart la
+geoinfurmaziun.56
+Art. 17b57
 
 Infurmaziun
 
@@ -914,13 +926,13 @@ Infurmaziun
 stadi da las auas da peschs sco er davart l’explotaziun e davart la periclitaziun dals
 effectivs da peschs e da giombers, sche quai è d’in interess naziunal. Ils chantuns al
 mettan a disposiziun las indicaziuns necessarias.
-2 Ils chantuns infurmeschan davart l’impurtanza e davart il stadi da las auas da
 
+2 Ils chantuns infurmeschan davart l’impurtanza e davart il stadi da las auas da
 peschs en lur territori; els infurmeschan davart las mesiras a favur dals peschs e dals
 giombers sco er davart l’efficacitad da quellas.
 
-5. secziun57 Disposiziuns finalas
-Art. 1858
+5. secziun58 Disposiziuns finalas
+Art. 1859
 
 Aboliziun e midada dal dretg vertent
 
@@ -928,26 +940,25 @@ Aboliziun e midada dal dretg vertent
 
 a.
 
-l’Ordinaziun dals 8 da december 197559 tar la Lescha federala davart la
+l’Ordinaziun dals 8 da december 197560 tar la Lescha federala davart la
 pestga;
 
 b.
 
-l’Ordinaziun dals 27 da settember 197660 concernent l’emissiun da peschs
+l’Ordinaziun dals 27 da settember 197661 concernent l’emissiun da peschs
 erbivors en las auas svizras;
 
 c.
 
-l’Ordinaziun dal DFI dals 11 da nov. 197661 concernent il perfecziunament
+l’Ordinaziun dal DFI dals 11 da nov. 197662 concernent il perfecziunament
 dals pestgaders professiunals;
 
 d.
 
-l’Ordinaziun dal DFI dals 7 da nov. 197762 davart la pestga electrica.
+l’Ordinaziun dal DFI dals 7 da nov. 197763 davart la pestga electrica.
 
-2 …63
+2 …64
 
-54
 55
 56
 57
@@ -957,6 +968,7 @@ l’Ordinaziun dal DFI dals 7 da nov. 197762 davart la pestga electrica.
 61
 62
 63
+64
 
 14
 
@@ -972,11 +984,11 @@ Oriundamain art. 13.
 [AS 1976 2558]
 [AS 1977 1974, 1980 1010
 Abolì tras l’agiunta 5 cifra 18 da l’O dals 10 da sett. 2008 davart la libra emissiun en
-l’ambient, cun effect dapi il 1. d’oct. 2008 (AS 2008 4377).
+l’ambient, en vigur dapi il 1. d’oct. 2008 (AS 2008 4377).
 
 Lescha federala davart la pestga. O
 
-Art. 1964
+Art. 1965
 
 923.01
 
@@ -984,7 +996,7 @@ Entrada en vigur
 
 Questa ordinaziun entra en vigur il 1. da schaner 1994.
 
-64
+65
 
 Oriundamain art. 14.
 
@@ -994,7 +1006,7 @@ Oriundamain art. 14.
 
 Pestga
 
-Agiunta 165
+Agiunta 166
 (Art. 2a, 5, 5b, 6–8)
 
 Spezias indigenas da peschs e da giombers
@@ -1040,7 +1052,7 @@ Frilla
 Amarin
 Plotra mediterrana
 
-65
+66
 
 16
 
@@ -1388,9 +1400,9 @@ Num scientific
 Intschess natiralsa
 
 Astacidae:
+Giomber nobel
 Astacus astacus
 Rain, Rodan, Doubs, En
-Giomber nobel
 Giomber a pattas albas Austropotamobius pallipes
 Rain, Rodan, Doubs, Ticino
 Giomber d’aual
@@ -1420,7 +1432,7 @@ plaun europeic tenor la Convenziun da Berna.
 
 Lescha federala davart la pestga. O
 
-Agiunta 266
+Agiunta 267
 (Art. 7 ed 8)
 
 Peschs, per ils quals croda davent l’obligaziun da dumandar ina
@@ -1500,7 +1512,7 @@ Alet gob
 Leuciscus idus (furma
 d’allevament)
 
-66
+67
 
 Versiun tenor la cifra II da l’O dals 22 da mars 2017, en vigur dapi il 1. da matg 2017
 (AS 2017 2613).
@@ -1511,7 +1523,7 @@ Versiun tenor la cifra II da l’O dals 22 da mars 2017, en vigur dapi il 1. da 
 
 Pestga
 
-Agiunta 367
+Agiunta 368
 (Art. 7, 8 e 9a)
 
 Spezias, razzas e varietads da peschs e da giombers, dals quals la
@@ -1554,7 +1566,7 @@ Proterorhinus semilunaris
 Reptantia senza Astacus astacus, Austropotamobius pallipes ed Austropotamobius
 torrentium
 
-67
+68
 
 20
 
@@ -1564,7 +1576,7 @@ Versiun tenor la cifra II da l’O dals 22 da mars 2017, en vigur dapi il 1. da 
 Lescha federala davart la pestga. O
 
 923.01
-Agiunta 468
+Agiunta 469
 
 Planisaziun e mesiras tar ovras idraulicas existentas
 1 Ils chantuns inoltreschan in rapport intermediar a l’Uffizi federal fin ils 31 da
@@ -1589,7 +1601,7 @@ sch’ins resguarda las relaziuns natiralas ed eventuals auters interess.
 
 2014. Ella cuntegna:
 
-68
+69
 
 a.
 
