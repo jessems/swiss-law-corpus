@@ -4,27 +4,27 @@ sr: "412.101.220.34"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/842"
 title: "Verordnung des SBFI vom 25. Oktober 2006 über die berufliche Grundbildung Landmaschinenmechanikerin/Landmaschinenmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/842/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2006-842-20130101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/842/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2006-842-20180101-de-xml-5.xml"
 format: "akn"
 ---
 
 412.101.220.34
 
-Verordnung des SBFI**<sup>[^1]</sup>**<br>über die berufliche Grundbildung<br>Landmaschinenmechanikerin/Landmaschinenmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Landmaschinenmechanikerin/Landmaschinenmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 25. Oktober 2006 (Stand am 1. Januar 2013)
+vom 25. Oktober 2006 (Stand am 1. Januar 2018)
 
 | 43905 | Landmaschinenmechanikerin EFZ/Landmaschinenmechaniker EFZ |
 |---|---|
 |  | Mécanicienne en machines agricoles CFC/ Mécanicien en machines agricoles CFC |
 |  | Meccanica di macchine agricole AFC/ Meccanico di macchine agricole AFC |
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG), auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV) und auf Artikel 50 der Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz[^4] (ArGV1),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:[^4]
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -81,19 +81,17 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 7
+###### Art. 7[^5]
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup> In Abweichung von Artikel 47 Buchstabe a, b und d ArGV 1 können die Lernenden entsprechend ihrem Ausbildungsstand herangezogen werden für die Bedienung und den Unterhalt von Betriebseinrichtungen, wie Maschinen, Antrieben und Transporteinrichtungen, und die Handhabung von Werkzeugen, die mit einer erheblichen Unfallgefahr verbunden sind.
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-Für Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-Für Bedienung und Unterhalt von Druckbehältern mit gesundheitsschädlichem, brand- oder explosionsgefährlichem Inhalt.
-
-Voraussetzung dafür ist eine der erhöhten Unfallgefahr angepasste verstärkte Ausbildung, Anleitung und Überwachung; diese sollen sich in Leistungszielen zu Arbeitssicherheit und Gesundheitsschutz niederschlagen.
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -147,7 +145,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^5] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der Bildung im Lehrbetrieb
 
@@ -219,7 +217,7 @@ In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie fol
 - c. Berufskenntnisse
 - Die Berufskenntnisse werden mittels einer 4 Stunden dauernder Prüfung geprüft; davon insgesamt höchstens 1 Stunde mündlich. Die Erfahrungsnote berufskundlicher Unterricht ist das Mittel aller Semesternoten in den Fächern Grundlagen/Facharbeiten 1 und Grundlagen/Facharbeiten 2. Die Erfahrungsnote wird im Qualifikationsbereich Berufskenntnisse mitgewertet.
 - d. Allgemeinbildung
-- Die Abschlussprüfung im Qualifikationsbereich Allgemeinbildung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- Die Abschlussprüfung im Qualifikationsbereich Allgemeinbildung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 ###### Art. 18 Bestehen
 
@@ -278,7 +276,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für Landmasc
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^7]. Sie konstituiert sich selbst.
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^8]. Sie konstituiert sich selbst.
 
 <sup>4</sup>
 
@@ -295,8 +293,8 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 22. April 1991[^8] über die Ausbildung und die Lehrabschlussprüfung der Landmaschinenmechanikerinnen und Landmaschinenmechaniker;
-- b. der Lehrplan vom 22. April 1991[^9] für den beruflichen Unterricht der Landmaschinenmechanikerinnen und Landmaschinenmechaniker.
+- a. das Reglement vom 22. April 1991[^9] über die Ausbildung und die Lehrabschlussprüfung der Landmaschinenmechanikerinnen und Landmaschinenmechaniker;
+- b. der Lehrplan vom 22. April 1991[^10] für den beruflichen Unterricht der Landmaschinenmechanikerinnen und Landmaschinenmechaniker.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 11. Juni 1991 über die Einführungskurse für Landmaschinemechanikerinnen und Landmaschinenmechaniker wird widerrufen.
 
@@ -312,12 +310,13 @@ Es werden aufgehoben:
 
 <sup>2</sup> Die Bestimmungen über die Teilprüfung (Artikel 17 Absatz 2*a*) treten am 1. Januar 2009, diejenigen über Qualifikationsverfahren, Ausweise und Titel (Artikel 16, 17 Absatz 2*b*, c und d, Artikel 18 bis 21) treten am 1. Januar 2011 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 822.111
-[^5]: SR.412.101.241
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 23 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 23 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^6]: SR.412.101.241
-[^7]: SR 172.31
-[^8]: BBI 1991 III 1214
+[^7]: SR.412.101.241
+[^8]: SR 172.31
 [^9]: BBI 1991 III 1214
+[^10]: BBI 1991 III 1214
