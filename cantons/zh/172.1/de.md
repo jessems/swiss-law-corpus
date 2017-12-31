@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.1"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2017-05-01"
-source: "https://zh.odat.ch/cc/172.1-097.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/172.1-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22116"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -82,11 +82,12 @@ Der Regierungsrat prüft seine finanzwirksamen Beschlüsse auf ihre Wirtschaftli
 
 - a. Abkommen über den Vollzug von Erlassen,
 - b. Verträge, zu deren Abschluss er durch ein Gesetz oder den Kantonsrat ermächtigt ist,
-- c. Verträge über Gegenstände, zu deren Regelung er im innerkantonalen Bereich allein zuständig wäre.
+- c. Verträge über Gegenstände, zu deren Regelung er im innerkantonalen Bereich allein zuständig wäre,
+- d. [^5] Verträge, welche die Zusammenarbeit von Gemeinden mit Gemeinden anderer Kantone gemäss § 82 des Gemeindegesetzes vom 20. April 2015[^6] betreffen.
 
-<sup>4</sup> Die Information und die Konsultation des Kantonsrates richten sich nach dem Kantonsratsgesetz vom 5. April 1981[^5].
+<sup>4</sup> Die Information und die Konsultation des Kantonsrates richten sich nach dem Kantonsratsgesetz vom 5. April 1981[^7].
 
-###### § 7a[^6] b. Verhandlungsmandate
+###### § 7a[^8] b. Verhandlungsmandate
 
 Der Regierungsrat erteilt der zuständigen Direktion ein Verhandlungsmandat für:
 
@@ -114,9 +115,9 @@ Der Regierungsrat erteilt der zuständigen Direktion ein Verhandlungsmandat für
 
 <sup>1</sup> Die Mitglieder des Regierungsrates versammeln sich unmittelbar nach Ablegung des Amtsgelübdes zur konstituierenden Sitzung. Sie treten damit ihr Amt an.
 
-<sup>2</sup> Nach einer Erneuerungswahl konstituiert sich der Regierungsrat vorläufig, sobald vier Mitglieder rechtskräftig gewählt sind.[^7]
+<sup>2</sup> Nach einer Erneuerungswahl konstituiert sich der Regierungsrat vorläufig, sobald vier Mitglieder rechtskräftig gewählt sind.[^9]
 
-<sup>3</sup> Sind alle Mitglieder rechtskräftig gewählt, konstituiert sich der Regierungsrat definitiv.[^7]
+<sup>3</sup> Sind alle Mitglieder rechtskräftig gewählt, konstituiert sich der Regierungsrat definitiv.[^9]
 
 ###### § 11 Kollegium und Direktionen
 
@@ -176,19 +177,19 @@ Der Regierungsrat erteilt der zuständigen Direktion ein Verhandlungsmandat für
 
 <sup>1</sup> Mitglieder des Regierungsrates sowie die Staatsschreiberin oder der Staatsschreiber treten bei der Beratung und Beschlussfassung in den Ausstand, wenn Anordnungen der von ihnen geleiteten Direktionen, der Staatskanzlei oder von Gremien, in denen sie Einsitz haben, vor dem Regierungsrat angefochten werden.
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes[^8].
+<sup>2</sup> Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes[^10].
 
 ###### § 19 Ausschluss der Öffentlichkeit
 
 Die Verhandlungen des Regierungsrates sind nicht öffentlich.
 
-### V. Weitere Rechte und Pflichten der Mitglieder des Regierungsrates[^9]
+### V. Weitere Rechte und Pflichten der Mitglieder des Regierungsrates[^11]
 
 ###### § 20 Entschädigung
 
 Die Entschädigung der Mitglieder des Regierungsrates wird durch den Kantonsrat festgesetzt.
 
-###### § 20a[^9] Offenlegung der Interessenbindungen
+###### § 20a[^11] Offenlegung der Interessenbindungen
 
 <sup>1</sup> Die Mitglieder des Regierungsrates unterrichten die Staatskanzlei beim Amtsantritt und zu Beginn jedes Amtsjahres schriftlich über:
 
@@ -318,7 +319,7 @@ Die Übertragung von Aufgaben des Regierungsrates auf Kommissionen mit Entscheid
 
 ## B. Führungsinstrumente
 
-###### § 34 Führung und Steuerung
+###### § 34 Führung und Steuerung – a. im Allgemeinen
 
 <sup>1</sup> Mit der Aufgabenplanung und der Finanzplanung stellen Regierungsrat und Verwaltung die Verbindung von Leistungserbringung und Finanzierung sicher.
 
@@ -328,6 +329,15 @@ Die Übertragung von Aufgaben des Regierungsrates auf Kommissionen mit Entscheid
 - b. der Umsetzung der Zielfestlegung und der Steuerung auf Stufe der Direktionen und nachgeordneten Verwaltungseinheiten.
 
 <sup>3</sup> Die Planungen für die in Absatz 2 genannten hierarchischen Stufen sind aufeinander abzustimmen.
+
+###### § 34a[^12] b. Immobilienplanung
+
+Der Regierungsrat erstellt jährlich eine langfristige, strategische Planung für die Immobilien des Kantons und seiner öffentlich-rechtlichen Anstalten und leitet sie dem Kantonsrat zur Genehmigung weiter. Ausgenommen sind die Immobilien:
+
+- a. der Zürcher Kantonalbank,
+- b. der Elektrizitätswerke des Kantons Zürich,
+- c. der Sozialversicherungsanstalt des Kantons Zürich,
+- d. der Gebäudeversicherung.
 
 ###### § 35 Leistungsfestlegung
 
@@ -347,7 +357,7 @@ Der Regierungsrat berichtet dem Kantonsrat jährlich über seine Geschäftsführ
 
 <sup>1</sup> Der Regierungsrat weist den Direktionen Zuständigkeitsbereiche und Aufgaben zu.
 
-<sup>2</sup> Er regelt die Grundzüge der Organisation in einer Verordnung[^10].
+<sup>2</sup> Er regelt die Grundzüge der Organisation in einer Verordnung[^13].
 
 <sup>3</sup> Er beachtet dabei insbesondere folgende Kriterien:
 
@@ -365,11 +375,37 @@ Der Regierungsrat berichtet dem Kantonsrat jährlich über seine Geschäftsführ
 
 <sup>3</sup> Kein Mitglied ist verpflichtet, länger als zwei aufeinander folgende Amtsdauern der gleichen Direktion vorzustehen.
 
-###### § 40 Organisation der Verwaltungseinheiten und Selbsteintritt
+###### § 40 Organisation der Verwaltungseinheiten und Selbsteintritt – a. im Allgemeinen
 
 <sup>1</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher bestimmt den Aufbau der Verwaltungseinheiten und legt die Geschäftsabläufe fest. Vorbehalten bleiben besondere Bestimmungen für einzelne Verwaltungseinheiten und durch die Gesetzgebung besonders geregelte Zuständigkeiten.
 
-<sup>2</sup> Im Rahmen der Verordnung[^10] nach § 38 verfügt die Direktionsvorsteherin oder der Direktionsvorsteher im Einzelfall über uneingeschränkte Weisungs-, Überwachungs- und Selbsteintrittsrechte. Das entsprechende Recht hat die Chefin oder der Chef einer Verwaltungseinheit.
+<sup>2</sup> Im Rahmen der Verordnung[^13] nach § 38 verfügt die Direktionsvorsteherin oder der Direktionsvorsteher im Einzelfall über uneingeschränkte Weisungs-, Überwachungs- und Selbsteintrittsrechte. Das entsprechende Recht hat die Chefin oder der Chef einer Verwaltungseinheit.
+
+###### § 40a[^12] b. bei der Immobilienplanung
+
+<sup>1</sup> Die Baudirektion ist für die Immobilien im Eigentum des Kantons zuständig. Sie bezeichnet hierfür eine Verwaltungseinheit. Die Baudirektion setzt die Immobilienplanung gemäss § 34 a um und setzt die Investitionsmittel entsprechend der Immobilienplanung ein. Sie erfüllt folgende Aufgaben:
+
+- a. angemessene Versorgung der kantonalen Verwaltung und der öffentlich-rechtlichen Anstalten mit Immobilien,
+- b. Projektentwicklung, Projektplanung und Projektausführung,
+- c. optimale Ausschöpfung der Investitionsmittel für Immobilien,
+- d. Vertretung der Eigentümerinteressen des Kantons,
+- e. Sicherung der Werterhaltung der Immobilien.
+
+<sup>2</sup> Der Regierungsrat kann das kaufmännische, technische und infrastrukturelle Gebäudemanagement oder Teile davon an die Nutzer delegieren.
+
+<sup>3</sup> Der Regierungsrat legt für die kantonalen Immobilien Standards fest, welche die Grundsätze der Wirtschaftlichkeit und der Nachhaltigkeit berücksichtigen.
+
+<sup>4</sup> Die Direktionen und die öffentlich-rechtlichen Anstalten legen ihre Raumbedürfnisse fest und melden diese im Rahmen der langfristigen, strategischen Planung der Verwaltungseinheit. Diese überlässt ihnen Immobilien zur entgeltlichen Nutzung. Die Kosten für die Nutzung sind auszuweisen.
+
+<sup>5</sup> Abs. 1–4 sind nicht anwendbar auf:
+
+- a. die Zürcher Kantonalbank,
+- b. die Elektrizitätswerke des Kantons Zürich,
+- c. die Sozialversicherungsanstalt des Kantons Zürich,
+- d. die Gebäudeversicherung,
+- e. die Universität Zürich.
+
+<sup>6</sup> Der Regierungsrat erlässt eine Verordnung zum Vollzug dieser Bestimmungen. Die Verordnung bedarf der Genehmigung des Kantonsrates.
 
 ###### § 41 Generalsekretariat
 
@@ -415,7 +451,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann im eigenen Zuständi
 
 <sup>1</sup> Die Bezirksverwaltung steht unter der Leitung des Regierungsrates.
 
-<sup>2</sup> Die Vorschriften dieses Gesetzes gelten sinngemäss für die Bezirksverwaltung, sofern das Gesetz über die Bezirksverwaltung[^11] keine abweichenden Bestimmungen enthält.
+<sup>2</sup> Die Vorschriften dieses Gesetzes gelten sinngemäss für die Bezirksverwaltung, sofern das Gesetz über die Bezirksverwaltung[^14] keine abweichenden Bestimmungen enthält.
 
 # Dritter Teil: Übergangs- und Schlussbestimmungen
 
@@ -437,10 +473,10 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz betreffend die Organisation un
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Kantonsratsgesetz vom 5. April 1981[^5]: . . .[^12]
-- b. Das Planungs- und Baugesetz vom 7. September 1975[^13]: . . .[^12]
+- a. Das Kantonsratsgesetz vom 5. April 1981[^7]: . . .[^15]
+- b. Das Planungs- und Baugesetz vom 7. September 1975[^16]: . . .[^15]
 
-## Übergangsbestimmung zur Änderung vom 2. November 2015[^14]
+## Übergangsbestimmung zur Änderung vom 2. November 2015[^17]
 
 (OS 71, 153)
 
@@ -454,14 +490,16 @@ bis zum 1. Juli 2016 zur Genehmigung vor.
 [^2]: Inkrafttreten: 1. September 2007 (OS 62, 272). § 48 lit. b in Kraft seit 1. Januar 2006 (OS 60, 344).
 [^3]: ABl 2004, 41.
 [^4]: Fassung gemäss G über den verstärkten Einbezug des Kantonsrates im Bereich der interkantonalen und internationalen Zusammenarbeit vom 10. September 2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
-[^5]: LS 171.1.
-[^6]: Eingefügt durch G über den verstärkten Einbezug des Kantonsrates im Bereich der interkantonalen und internationalen Zusammenarbeit vom 10. September 2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
-[^7]: Eingefügt durch G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
-[^8]: LS 175.2.
-[^9]: Eingefügt durch G vom 24. Oktober 2016 (OS 72, 148; ABl 2015-08-28). In Kraft seit 1. Mai 2017.
-[^10]: LS 172.11.
-[^11]: LS 173.1. Heute: Bezirksverwaltungsgesetz (BezVG).
-[^12]: Text siehe OS 60, 334.
-[^13]: LS 700.1.
-[^14]: Eingefügt durch G vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2016.
-[^15]: LS 131.1.
+[^5]: Eingefügt durch Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^6]: LS 131.1.
+[^7]: LS 171.1.
+[^8]: Eingefügt durch G über den verstärkten Einbezug des Kantonsrates im Bereich der interkantonalen und internationalen Zusammenarbeit vom 10. September 2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
+[^9]: Eingefügt durch G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^10]: LS 175.2.
+[^11]: Eingefügt durch G vom 24. Oktober 2016 (OS 72, 148; ABl 2015-08-28). In Kraft seit 1. Mai 2017.
+[^12]: Eingefügt durch G vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2018.
+[^13]: LS 172.11.
+[^14]: LS 173.1. Heute: Bezirksverwaltungsgesetz (BezVG).
+[^15]: Text siehe OS 60, 334.
+[^16]: LS 700.1.
+[^17]: Eingefügt durch G vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2016.
