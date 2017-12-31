@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.200"
 title: "Gesetz über die Einwohner- und Objektregister sowie das Meldewesen"
 lang: "de"
-version: "2009-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.200/versions/515/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.200/versions/2580/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1413"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einwohner- und Objektregister sowie das Meldewesen
 
 (Register- und Meldegesetz, RMG)
 
-Vom 18.11.2008 (Stand 01.05.2009)
+Vom 18.11.2008 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -29,10 +29,10 @@ beschliesst:
 
 <sup>1</sup> Gegenstand des Gesetzes sind
 
-- a) die Vereinfachung des Verkehrs zwischen Einwohnerinnen und Ein-wohnern und den öffentlichen Organen gemäss § 3 lit. c des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^2],
+- a) die Vereinfachung des Verkehrs zwischen Einwohnerinnen und Einwohnern und den öffentlichen Organen gemäss § 3 lit. c des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^2],
 - b) die Regelung des Meldewesens,
 - c) die Registrierung von Einwohnerinnen und Einwohnern sowie von Objekten,
-- d) der Vollzug der Registerharmonisierung des Bundes und die Bereit-stellung der Grundlagen für statistische Aufgaben des Bundes und des Kantons.
+- d) der Vollzug der Registerharmonisierung des Bundes und die Bereitstellung der Grundlagen für statistische Aufgaben des Bundes und des Kantons.
 
 ###### § 2 Hauptwohnsitz
 
@@ -136,6 +136,14 @@ beschliesst:
 <sup>3</sup> Die in den Einwohner- und Objektregistern zu führenden Merkmale sind mit ihren Ausprägungen, Nomenklaturen und Codierungen in den Merkmalskatalogen des Bundes beschrieben. Der Regierungsrat kann zusätzliche Merkmale festlegen, die zur Erfüllung der kantonalen Aufgaben notwendig sind.
 
 <sup>4</sup> Die Gemeinden können weitere Merkmale festlegen, die zur Erfüllung der kommunalen Aufgaben notwendig sind.
+
+###### § 15a \* Zugriff durch öffentliche Organe
+
+<sup>1</sup> Die Gemeinden dürfen kommunalen öffentlichen Organen Zugriff auf das Einwohnerregister ihrer Gemeinde erteilen, soweit dies zur Erfüllung von deren Aufgaben nötig und verhältnismässig ist. Der Gemeinderat ist auf begründeten Antrag des kommunalen öffentlichen Organs für die Erteilung der Nutzungsberechtigung zuständig. Die Vorschriften über die Erteilung der Zugriffsberechtigungen auf das kantonale Einwohner- und Objektregister gelten sinngemäss.
+
+<sup>2</sup> Landeskirchen und Kirchgemeinden dürfen die Daten von Angehörigen ihrer Konfession abrufen oder sich die entsprechenden Mutationen zustellen lassen.
+
+<sup>3</sup> Der Zugriff auf die kommunalen Einwohner- und Objektregister ist unentgeltlich.
 
 ###### § 16 Verantwortlichkeit und Aufgaben
 
@@ -285,12 +293,14 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 18.11.2008 | 01.05.2009 | Erlass | Erstfassung | 2009 S. 49 |
+| 27.06.2017 | 01.01.2018 | § 15a | eingefügt | 2017/9-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.11.2008 | 01.05.2009 | Erstfassung | 2009 S. 49 |
+| § 15a | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-09 |
 
 [^1]: SR 431.02
 [^2]: SAR 150.700
