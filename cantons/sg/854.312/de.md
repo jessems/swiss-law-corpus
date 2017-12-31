@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "854.312"
 title: "Verordnung über die Fischerei im Bodensee-Obersee"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/854.312/versions/1075/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/854.312/versions/2354/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13841"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Fischerei im Bodensee-Obersee
 
-vom 27.03.1984 (Stand 21.12.2010)
+vom 27.03.1984 (Stand 01.01.2018)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -55,79 +55,109 @@ als Verordnung:[^2]
 
 ###### Art. 6 Ergänzendes Recht
 
-<sup>1</sup> Die Voraussetzungen, die Geltungsdauer und die Ausübung der Berechtigung, die Patentabgabe sowie die Folgen von Übertretungen richten sich nach der Fischereiverordnung[^6], soweit diese Verordnung nichts anderes bestimmt.
+<sup>1</sup> Die Voraussetzungen, die Geltungsdauer und die Ausübung der Berechtigung, die Patentabgabe sowie die Folgen von Übertretungen richten sich nach dem Fischereigesetz[^6] und der Fischereiverordnung[^7], soweit diese Verordnung nichts anderes bestimmt.\*
 
 # (3.) III. Berufsfischerei
 
-###### Art. 7 Patente a) Arten
+###### Art. 7 Berufsfischereipatente a) Arten\*
 
 <sup>1</sup> Es werden ausgegeben:
 
-- a) Berufsfischerpatent;
-- b) Trappnetzpatent;
-- c) Gehilfenpatent.[^7]
+- a)\* Hochseepatent;
+- b)\* Haldenpatent;
+- c)\* Alterspatent;
+- d)\* Ausbildungspatent.
 
-###### Art. 8 b) Berufsfischerpatent
+###### Art. 7<sup>bis</sup>\* a<sup>bis</sup>) Voraussetzungen
 
-<sup>1</sup> Das Berufsfischerpatent berechtigt zur Ausübung der Berufs- und Sportfischerei[^8] auf der st.gallischen Halde und auf dem Hohen See.[^9]
+<sup>1</sup> Die Voraussetzungen für die Ausgabe des Hochsee-, Halden- und Ausbildungspatents richten sich nach dem Fischereigesetz[^8] und der Fischereiverordnung[^9].
 
-<sup>2</sup> Berufsfischer können zu Bewirtschaftungsaufgaben, insbesondere zum Laichfischfang, verpflichtet werden.\*
+<sup>2</sup> Das Alterspatent wird ausgegeben, wenn der Antragsteller:
 
-###### Art. 9 c) Trappnetzpatent
+- a) die Voraussetzungen nach der Verordnung des UVEK über die Fischerei im Bodensee-Obersee[^10] erfüllt und
+- b) als Berufsfischer am Bodensee-Obersee tätig war.
 
-<sup>1</sup> Das Trappnetzpatent berechtigt den Inhaber des Berufsfischerpatentes zur Verwendung eines Trappnetzes.[^10]
+###### Art. 8 b) allgemeine Rechte und Pflichten\*
 
-###### Art. 10 Beschränkung[^11]
+<sup>1</sup> Berufsfischereipatente berechtigen zur Ausübung der Berufs- und Angelfischerei.\*
 
-<sup>1</sup> Es werden höchstens 16 Berufsfischer- und 16 Trappnetzpatente ausgegeben.
+<sup>2</sup> Inhaber von Hochsee-, Halden- oder Ausbildungspatenten können zu Bewirtschaftungsaufgaben, insbesondere zum Laichfischfang, verpflichtet werden.\*
+
+###### Art. 8<sup>bis</sup>\* c) erlaubte Fanggeräte und Fangarten
+
+<sup>1</sup> Das Hochseepatent berechtigt, alle auf dem Hohen See und der Halde zugelassenen Fanggeräte und Fangarten zu verwenden.
+
+<sup>2</sup> Das Haldenpatent berechtigt, alle auf der Halde zugelassenen Fanggeräte und Fangarten mit Ausnahme des Spannsatzes zu verwenden.
+
+<sup>3</sup> Inhaber von Alterspatenten dürfen:
+
+- a) auf dem Hohen See ein Schwebnetz verwenden;
+- b) auf der Halde höchstens sechs Bodennetze (Barsch-, Felchen-, Hecht-/Zander- oder Brachsennetze) sowie Reusen und Legschnüre verwenden;
+- c) keine Trappnetze, Forellensätze oder Spannsätze verwenden.
+
+<sup>4</sup> Das Ausbildungspatent berechtigt, auf dem Hohen See in Begleitung des Inhabers eines Hochseepatents zwei zusätzliche Schwebnetze zu verwenden.
+
+###### Art. 9\* …
+
+###### Art. 10 Beschränkung\*
+
+<sup>1</sup> Es werden höchstens acht Hochsee- und drei Haldenpatente ausgegeben.\*
+
+<sup>2</sup> Die Höchstzahl der ausgegebenen Hochseepatente kann mit Zustimmung des Kantons Thurgau überschritten werden, soweit die nach der Verordnung des UVEK über die Fischerei im Bodensee-Obersee zulässige Anzahl der Schwebnetze eingehalten wird.[^11]\*
 
 ###### Art. 11\* Zuteilung
 
-<sup>1</sup> Das Amt für Natur, Jagd und Fischerei teilt die Patente zu. Die Ausgabe ist Sache der politischen Gemeinde Rorschach.
+<sup>1</sup> Das Amt für Natur, Jagd und Fischerei teilt die Berufsfischereipatente zu.\*
 
-<sup>2</sup> Gesuche sind dem Amt für Natur, Jagd und Fischerei einzureichen.
+<sup>1<sup>bis</sup></sup> Können aufgrund der Höchstzahl der Hochseepatente oder der höchstens zulässigen Anzahl Schwebnetze nicht alle bewilligungsfähigen Gesuche berücksichtigt werden, erfolgt die Zuteilung der Hochsee- und Alterspatente in folgender Reihenfolge:\*
+
+- a) Hochseepatente für bisherige Inhaber des St.Galler Hochseepatents;
+- b) Hochseepatente für bisherige Inhaber des St.Galler Haldenpatents;
+- c) Hochseepatente für im Kanton St.Gallen ausgebildete Fischer;
+- d) Hochseepatente für übrige Gesuchsteller;
+- e) Alterspatente, wobei jüngere gegenüber älteren Gesuchstellern den Vorrang erhalten.
+
+<sup>2</sup> Gesuche sind dem Amt für Natur, Jagd und Fischerei jeweils bis 31. Oktober einzureichen.\*
 
 ###### Art. 12\* Stellvertretung
 
-<sup>1</sup> Das Amt für Natur, Jagd und Fischerei kann bei Arbeitsunfähigkeit des Patentinhabers die Stellvertretung bewilligen.
+<sup>1</sup> Das Amt für Natur, Jagd und Fischerei bewilligt die Stellvertretung von Inhabern des Hochsee- oder Haldenpatents.\*
 
-<sup>2</sup> Es kann bei anderer Abwesenheit des Patentinhabers die Stellvertretung im Umfang von höchstens zwölf Wochen je Kalenderjahr gestatten sowie deren Art und Umfang regeln. Die Stellvertretung beträgt in der Zeit vom 1. April bis 31. Dezember höchstens drei Wochen.
+<sup>2</sup> Die Stellvertretung von Inhabern des Alters- oder Ausbildungspatents ist nicht zulässig.\*
 
 <sup>3</sup> Der zuständige Fischereiaufseher kann bei unvorhergesehener Arbeitsunfähigkeit oder dringender Abwesenheit des Patentinhabers dessen Gehilfen oder einem anderen Berufsfischer das Einholen der Fanggeräte gestatten.
 
-###### Art. 13 Öffentliche Ruhetage (Art. 2 Abs. 5 lit. f BFV)[^12]
+###### Art. 13 Öffentliche Ruhetage\*
 
-<sup>1</sup> Die Ausübung der Berufsfischerei ist an öffentlichen Ruhetagen[^13] verboten.
+<sup>1</sup> Die Ausübung der Berufsfischerei ist an öffentlichen Ruhetagen[^12] verboten.\*
 
 <sup>2</sup> Gestattet sind:
 
-- a)\* das Setzen von freitreibenden Schwebsätzen[^14] an Ostermontag, Auffahrt, Pfingstmontag und 1. August, wenn dieser auf einen Wochentag zwischen Montag und Freitag fällt;
-- b)\* das Setzen von Bodennetzen[^15] ab 17.00 Uhr, ausgenommen an Karfreitag, Ostersonntag, Pfingstsonntag und an Weihnachten;
-- c)\* das Leeren von Trappnetzen und Reusen[^16] bis 9.00 Uhr;
-- d) der Laichfischfang auf Felchen;[^17]
+- a)\* das Setzen von freitreibenden Schwebsätzen an Ostermontag, Auffahrt, Pfingstmontag und Bundesfeiertag, wenn dieser auf einen Wochentag zwischen Montag und Freitag fällt;
+- b)\* das Setzen von Bodennetzen ab 17.00 Uhr, ausgenommen an Karfreitag, Ostersonntag, Pfingstsonntag und an Weihnachten;
+- c)\* das Leeren von Trappnetzen und Reusen bis 9.00 Uhr;
+- d)\* der Laichfischfang auf Felchen;
 - e) das Bergen der durch Sturm bedrohten oder abgetriebenen Netze nach Meldung an einen Fischereiaufseher.
 
-###### Art. 14 Bodennetze[^18]
+###### Art. 14 Bodennetze\*
 
 <sup>1</sup> Sätze von Bodennetzen müssen wenigstens 50 m von anderen Sätzen und von Trappnetzen entfernt sein.
 
-<sup>2</sup> Ein Satz ist mit wenigstens einer Bauche zu kennzeichnen. Besteht ein Satz aus mehr als zwei Bodennetzen, so ist der Anfang des dritten und jedes übernächsten Netzes mit einer weiteren Bauche zu kennzeichnen.
+<sup>2</sup> Ein Satz ist an beiden Enden mit gut sichtbaren Bojen oder Bauchen zu kennzeichnen. Besteht ein Satz aus mehr als zwei Bodennetzen, so ist der Anfang des dritten und jedes übernächsten Netzes mit einer weiteren Boje oder Bauche zu kennzeichnen.\*
 
-<sup>3</sup> Bodennetze sind von der Bauche aus seewärts zu setzen.
+<sup>3</sup> …\*
 
 ###### Art. 14<sup>bis</sup>\* Leerung der Fanggeräte
 
 <sup>1</sup> Trappnetze und Reusen dürfen vom 1. März bis 30. November verwendet werden. Vom 1. Mai bis 15. September werden sie täglich geleert.
 
-<sup>2</sup> Bodennetze werden vom 15. Oktober bis 15. November wenigstens jeden zweiten Tag, Bodennetze und Ankersätze vom 10. Januar bis 31. März wenigstens jeden dritten Tag gehoben. In der übrigen Zeit werden die Netze täglich gehoben.
+<sup>2</sup> Bodennetze werden vom 15. Oktober bis 15. November, Bodennetze und Ankersätze vom 10. Januar bis 31. März wenigstens jeden zweiten Tag gehoben. In der übrigen Zeit werden die Netze täglich gehoben.\*
 
 ###### Art. 14<sup>ter</sup>\* Bauchen
 
 <sup>1</sup> Bauchen werden nur zur Markierung von Fanggeräten verwendet. Sie weisen die Mindestmasse 12 x 16 x 5 cm auf.
 
-###### Art. 14<sup>quater</sup>\* Zusätzliche Geräte
-
-<sup>1</sup> Das Amt für Natur, Jagd und Fischerei kann ausbildenden Patentinhabern die Verwendung zusätzlicher Geräte bewilligen.
+###### Art. 14<sup>quater</sup>\* …
 
 # (4.) IV. Angelfischerei
 
@@ -159,11 +189,11 @@ als Verordnung:[^2]
 
 ###### Art. 16<sup>quinquies</sup>\* Mitführen gefangener Fische
 
-<sup>1</sup> Es dürfen höchstens 50 Barsche mitgeführt werden.
+<sup>1</sup> Es dürfen höchstens 30 Barsche mitgeführt werden.\*
 
 # (5.) V. Verschiedene Bestimmungen
 
-###### Art. 17 Abgabestelle für Fischlaich (Art. 20 Abs. 6 BFV)[^19]
+###### Art. 17 Abgabestelle für Fischlaich (Art. 20 Abs. 6 BFV)[^13]
 
 <sup>1</sup> Gefangene laichreife Forellen, Saiblinge und Hechte sowie das Fortpflanzungsmaterial der während der Schonzeit gefangenen Felchen sind der Fischzuchtanstalt Rorschach zu übergeben.
 
@@ -182,23 +212,23 @@ als Verordnung:[^2]
 
 <sup>2</sup> Das Amt für Natur, Jagd und Fischerei kann Ausnahmen bewilligen.
 
-###### Art. 18\* Geschonte Tiere[^20]
+###### Art. 18\* Geschonte Tiere[^14]
 
 <sup>1</sup> Das Amt für Natur, Jagd und Fischerei kann anordnen, dass gefangene geschonte Fische und Krebse, die tot oder nicht mehr lebensfähig sind, dem für den Bodensee zuständigen Fischereiaufseher vorgeführt werden.
 
-###### Art. 19\* Massnahmen bei Massenfängen (Art. 26 Abs. 2 BFV)[^21]
+###### Art. 19\* Massnahmen bei Massenfängen\*
 
 <sup>1</sup> Bei Massenfängen von Felchen oder anderen für die Bewirtschaftung des Bodensees wichtigen Fischarten ordnet das Amt für Natur, Jagd und Fischerei kurzfristige Beschränkungen der Fischereiausübung an.
 
-<sup>2</sup> Der für den Bodensee zuständige Fischereiaufseher ist berechtigt, bei Massenfängen von kleinen Barschen und bei anderen unerwünschten Fängen das Versetzen von Trappnetzen anzuordnen.
+<sup>2</sup> Der für den Bodensee zuständige Fischereiaufseher ist berechtigt, bei Massenfängen von kleinen Barschen und bei anderen unerwünschten Fängen das Versetzen von Netzen anzuordnen.\*
 
-###### Art. 20 Anzeigepflichten[^22]
+###### Art. 20 Anzeigepflichten[^15]
 
 <sup>1</sup> Der Fischer ist verpflichtet, Fischsterben unverzüglich einem Fischereiaufseher anzuzeigen.
 
-<sup>2</sup> Marken von gefangenen Fischen sind mit den bundesrechtlich vorgeschriebenen Angaben[^23] einem Fischereiaufseher abzuliefern.[^24]
+<sup>2</sup> Marken von gefangenen Fischen sind mit den bundesrechtlich vorgeschriebenen Angaben[^16] einem Fischereiaufseher abzuliefern.[^17]
 
-###### Art. 21\* Fangstatistik (Art. 27 Abs. 2 und 3 BFV)[^25]
+###### Art. 21\* Fangstatistik (Art. 27 Abs. 2 und 3 BFV)[^18]
 
 <sup>1</sup> Der Patentinhaber ist verpflichtet, eine Fangstatistik zu führen.
 
@@ -210,23 +240,23 @@ als Verordnung:[^2]
 
 ###### Art. 22 Übertretungen
 
-<sup>1</sup> Wer Vorschriften nach Art. 3 Abs. 1, Art. 13 lit. e, Art. 14, 16<sup>quinquies</sup>, 17<sup>ter</sup>, 18 und Art. 21 Abs 2 dieser Verordnung verletzt, wird mit Busse bis Fr. 1000.– bestraft, soweit nicht Bundesrecht[^26] anzuwenden ist.\*
+<sup>1</sup> Wer Vorschriften nach Art. 3 Abs. 1, Art. 13 lit. e, Art. 14, 16<sup>quinquies</sup>, 17<sup>ter</sup>, 18 und Art. 21 Abs 2 dieser Verordnung verletzt, wird mit Busse bis Fr. 1000.– bestraft, soweit nicht Bundesrecht[^19] anzuwenden ist.\*
 
-<sup>2</sup> Wer einer gestützt auf diese Verordnung erlassenen Verfügung zuwiderhandelt, wird mit Busse bis Fr. 2500.– bestraft, soweit keine andere Strafbestimmung anzuwenden ist.[^27]
+<sup>2</sup> Wer einer gestützt auf diese Verordnung erlassenen Verfügung zuwiderhandelt, wird mit Busse bis Fr. 2500.– bestraft, soweit keine andere Strafbestimmung anzuwenden ist.[^20]
 
 ###### Art. 23\* Patententzug
 
 <sup>1</sup> Bei schweren oder wiederholten Verstössen gegen fischereiliche Vorschriften kann das Amt für Natur, Jagd und Fischerei das Patent entziehen und die Wiedererteilung für längstens fünf Jahre ausschliessen.
 
-<sup>2</sup> Wird die Fangstatistik[^28] nicht oder nicht weisungsgemäss geführt, so kann das Amt für Natur, Jagd und Fischerei das Patent entziehen und die Wiedererteilung für längstens zwei Jahre ausschliessen.
+<sup>2</sup> Wird die Fangstatistik[^21] nicht oder nicht weisungsgemäss geführt, so kann das Amt für Natur, Jagd und Fischerei das Patent entziehen und die Wiedererteilung für längstens zwei Jahre ausschliessen.
 
 # (7.) VII. Schlussbestimmungen
 
-###### Art. 24 [^29]
+###### Art. 24 [^22]
 
 ###### Art. 25 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Fischerei im Bodensee vom 15. November 1955[^30] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Fischerei im Bodensee vom 15. November 1955[^23] wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen
 
@@ -250,15 +280,46 @@ nGS 19–48
 | Art. 2 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 3 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 5 | geändert | 30–100 | 29.08.1995 | *keine Angabe* |
+| Art. 6, Abs. 1 | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 7 | Artikeltitel geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 7, Abs. 1, a) | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 7, Abs. 1, b) | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 7, Abs. 1, c) | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 7, Abs. 1, d) | eingefügt | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 7<sup>bis</sup> | eingefügt | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 8 | Artikeltitel geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 8, Abs. 1 | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
 | Art. 8, Abs. 2 | eingefügt | 30–100 | 29.08.1995 | *keine Angabe* |
+| Art. 8, Abs. 2 | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 8<sup>bis</sup> | eingefügt | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 9 | aufgehoben | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 10 | Artikeltitel geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 10, Abs. 1 | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 10, Abs. 2 | eingefügt | 2018-016 | 05.12.2017 | 01.01.2018 |
 | Art. 11 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 11, Abs. 1 | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 11, Abs. 1<sup>bis</sup> | eingefügt | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 11, Abs. 2 | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
 | Art. 12 | geändert | 46–34 | 21.12.2010 | *keine Angabe* |
+| Art. 12, Abs. 1 | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 12, Abs. 2 | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 13 | Artikeltitel geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 13, Abs. 1 | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
 | Art. 13, Abs. 2, a) | geändert | 30–100 | 29.08.1995 | *keine Angabe* |
+| Art. 13, Abs. 2, a) | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
 | Art. 13, Abs. 2, b) | geändert | 30–100 | 29.08.1995 | *keine Angabe* |
+| Art. 13, Abs. 2, b) | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
 | Art. 13, Abs. 2, c) | geändert | 30–100 | 29.08.1995 | *keine Angabe* |
+| Art. 13, Abs. 2, c) | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 13, Abs. 2, d) | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 14 | Artikeltitel geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 14, Abs. 2 | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 14, Abs. 3 | aufgehoben | 2018-016 | 05.12.2017 | 01.01.2018 |
 | Art. 14<sup>bis</sup> | geändert | 38–87 | 12.08.2003 | *keine Angabe* |
+| Art. 14<sup>bis</sup>, Abs. 2 | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
 | Art. 14<sup>ter</sup> | eingefügt | 30–100 | 29.08.1995 | *keine Angabe* |
 | Art. 14<sup>quater</sup> | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 14<sup>quater</sup> | aufgehoben | 2018-016 | 05.12.2017 | 01.01.2018 |
 | Art. 15 | geändert | 30–100 | 29.08.1995 | *keine Angabe* |
 | Art. 16 | geändert | 30–100 | 29.08.1995 | *keine Angabe* |
 | Art. 16<sup>bis</sup> | eingefügt | 21–63 | 25.02.1986 | *keine Angabe* |
@@ -267,10 +328,13 @@ nGS 19–48
 | Art. 16<sup>quater</sup> | eingefügt | 30–100 | 29.08.1995 | *keine Angabe* |
 | Art. 16<sup>quater</sup>, Abs. 2 | geändert | 34–116 | 02.11.1999 | *keine Angabe* |
 | Art. 16<sup>quinquies</sup> | eingefügt | 30–100 | 29.08.1995 | *keine Angabe* |
+| Art. 16<sup>quinquies</sup>, Abs. 1 | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
 | Art. 17<sup>bis</sup> | eingefügt | 30–100 | 29.08.1995 | *keine Angabe* |
 | Art. 17<sup>ter</sup> | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 18 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 19 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 19 | Artikeltitel geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
+| Art. 19, Abs. 2 | geändert | 2018-016 | 05.12.2017 | 01.01.2018 |
 | Art. 21 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 22, Abs. 1 | geändert | 30–100 | 29.08.1995 | *keine Angabe* |
 | Art. 22, Abs. 1 | geändert | 34–116 | 02.11.1999 | *keine Angabe* |
@@ -309,34 +373,61 @@ nGS 19–48
 | 30.10.2007 | *keine Angabe* | Art. 21 | geändert | 42–101 |
 | 30.10.2007 | *keine Angabe* | Art. 23 | geändert | 42–101 |
 | 21.12.2010 | *keine Angabe* | Art. 12 | geändert | 46–34 |
+| 05.12.2017 | 01.01.2018 | Art. 6, Abs. 1 | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 7 | Artikeltitel geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 7, Abs. 1, a) | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 7, Abs. 1, b) | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 7, Abs. 1, c) | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 7, Abs. 1, d) | eingefügt | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 7<sup>bis</sup> | eingefügt | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 8 | Artikeltitel geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 8, Abs. 1 | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 8, Abs. 2 | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 8<sup>bis</sup> | eingefügt | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 9 | aufgehoben | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 10 | Artikeltitel geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 10, Abs. 1 | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 10, Abs. 2 | eingefügt | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 11, Abs. 1 | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 11, Abs. 1<sup>bis</sup> | eingefügt | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 11, Abs. 2 | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 12, Abs. 1 | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 12, Abs. 2 | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 13 | Artikeltitel geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 13, Abs. 1 | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 13, Abs. 2, a) | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 13, Abs. 2, b) | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 13, Abs. 2, c) | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 13, Abs. 2, d) | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 14 | Artikeltitel geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 14, Abs. 2 | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 14, Abs. 3 | aufgehoben | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 14<sup>bis</sup>, Abs. 2 | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 14<sup>quater</sup> | aufgehoben | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 16<sup>quinquies</sup>, Abs. 1 | geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 19 | Artikeltitel geändert | 2018-016 |
+| 05.12.2017 | 01.01.2018 | Art. 19, Abs. 2 | geändert | 2018-016 |
 
 [^1]: Aufgehoben, nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
 [^2]: nGS 19–48; nGS 30–105. Vom Eidgenössischen Departement des Innern genehmigt am 12. April 1984; in Vollzug ab 1. Juli 1984.
 [^3]: Vgl. Art. 1 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
 [^4]: BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31; FV, sGS 854.11.
 [^5]: Art. 2 ff. BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
-[^6]: sGS 854.11.
-[^7]: Art. 2 Abs. 3 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
-[^8]: Art. 2 und 3 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
-[^9]: Vgl. Art. 1 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31; vgl. auch Art. 26 dieser V.
-[^10]: Vgl. Art. 14 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
-[^11]: Art. 2 Abs. 4 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
-[^12]: (Aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
-[^13]: Nach Art. 2 des RTG, sGS 454.1, sind öffentliche Ruhetage: die Sonntage sowie die Feiertage Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, 1. November, Weihnachten und Stephanstag.
-[^14]: Art. 9 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
-[^15]: Art. 13 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
-[^16]: Art. 14 und 15 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
-[^17]: Art. 17 und 18 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
-[^18]: Art. 13 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
-[^19]: EidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
-[^20]: Vgl. Art. 20 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31 und Art. 39FV, sGS 854.11.
-[^21]: EidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
-[^22]: Art. 27a BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
-[^23]: Art. 27a Abs. 2 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
-[^24]: Vgl. auch Art. 44 Abs. 2 FV, sGS 854.11.
-[^25]: EidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
-[^26]: Art. 30 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31 sowie Art. 16 und 17 des BG über die Fischerei vom 21. Juni 1991, SR 923.0.
-[^27]: Vgl. auch Art. 17 des BG über die Fischerei vom 21. Juni 1991, SR 923.0, und Art. 56FV, sGS 854.11.
-[^28]: Art. 27 Abs. 2 und 3 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31 und Art. 21 dieser V.
-[^29]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^30]: bGS 4, 380; nGS 1, 199 und 256; nGS 3, 566 (sGS 854.312).
+[^6]: sGS 854.1.
+[^7]: sGS 854.11.
+[^8]: Art. 18 des Fischereigesetzes, sGS 854.1.
+[^9]: Art. 22 und 23 der Fischereiverordnung, sGS 854.11.
+[^10]: SR 923.31.
+[^11]: Art. 2d Abs. 1 der Verordnung des UVEK über die Fischerei im Bodensee-Obersee, SR 923.31.
+[^12]: Nach Art. 2 des Gesetzes über Ruhetag und Ladenöffnung, sGS 552.1, sind öffentliche Ruhetage: die Sonntage sowie die Feiertage Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Bundesfeiertag, Allerheiligen, Weihnachten und Stephanstag.
+[^13]: EidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
+[^14]: Vgl. Art. 20 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31 und Art. 39FV, sGS 854.11.
+[^15]: Art. 27a BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
+[^16]: Art. 27a Abs. 2 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
+[^17]: Vgl. auch Art. 44 Abs. 2 FV, sGS 854.11.
+[^18]: EidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31.
+[^19]: Art. 30 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31 sowie Art. 16 und 17 des BG über die Fischerei vom 21. Juni 1991, SR 923.0.
+[^20]: Vgl. auch Art. 17 des BG über die Fischerei vom 21. Juni 1991, SR 923.0, und Art. 56FV, sGS 854.11.
+[^21]: Art. 27 Abs. 2 und 3 BFV (aufgehoben), nunmehr eidgV über die Fischerei im Bodensee-Obersee vom 9. Oktober 1997, SR 923.31 und Art. 21 dieser V.
+[^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^23]: bGS 4, 380; nGS 1, 199 und 256; nGS 3, 566 (sGS 854.312).
