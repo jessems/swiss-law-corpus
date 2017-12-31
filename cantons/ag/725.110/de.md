@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "725.110"
 title: "Dekret über die Grundbuchgebühren"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/725.110/versions/1363/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/725.110/versions/3795/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/742"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Dekret<br>über die Grundbuchgebühren
 
-Vom 07.05.1980 (Stand 01.01.2012)
+Vom 07.05.1980 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf Art. 954 des Schweizerischen Zivilgesetzbuches[^1], Art. 33 Abs. 1 lit. e der Staatsverfassung[^2], § 140 des Einführungsgesetzes vom 27. März 1911 zum Schweizerischen Zivilgesetzbuch[^3] und § 39 der Grossratsverordnung vom 5. Juli 1911 über die Einführung des Grundbuches[^4],
+gestützt auf Art. 954 des Schweizerischen Zivilgesetzbuches[^1], § 82 Abs. 1 lit. f der Kantonsverfassung und § 39 der Grossratsverordnung vom 5. Juli 1911 über die Einführung des Grundbuches[^2], \*
 
 beschliesst:
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### § 2 Ersatz der Auslagen, Befreiung von Gebühren, etc.
 
-<sup>1</sup> Bezüglich Ersatz der Auslagen, Befreiung von Gebühren, Gebührenerlass, Zahlungsart und Haftung sowie Eintrag in mehreren Bezirken gelten sinngemäss die Bestimmungen des Gesetzes über die Grundbuchabgaben vom 7. Mai 1980 (§§ 1, 2, 3, 5 und 6)[^5].
+<sup>1</sup> Bezüglich Ersatz der Auslagen, Befreiung von Gebühren, Gebührenerlass, Zahlungsart und Haftung sowie Eintrag in mehreren Bezirken gelten sinngemäss die Bestimmungen des Gesetzes über die Grundbuchabgaben vom 7. Mai 1980 (§§ 1, 2, 3, 5 und 6)[^3].
 
 ###### § 3 Gebührenfestsetzung
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### § 4 \* Vereinigung von Parzellen
 
-<sup>1</sup> Für die Vereinigung von Parzellen werden pro Blattabschluss Fr. 40.– erhoben. Art. 954 Abs. 2 des Schweizerischen Zivilgesetzbuches[^6] bleibt vorbehalten.
+<sup>1</sup> Für die Vereinigung von Parzellen werden pro Blattabschluss Fr. 40.– erhoben. Art. 954 Abs. 2 des Schweizerischen Zivilgesetzbuches[^4] bleibt vorbehalten.
 
 ## 2.1<sup>bis</sup>. Handänderungen bei Umstrukturierungen von Unternehmen \*
 
@@ -51,8 +51,8 @@ beschliesst:
 
 <sup>2</sup> Als Handänderungen im Zusammenhang mit Umstrukturierungen gelten Handänderungen
 
-- a) bei Umstrukturierungen gemäss den §§ 28 Abs. 1 sowie 71 Abs. 1 und 3 des Steuergesetzes (StG) vom 15. Dezember 1998[^7],
-- b) infolge von Umstrukturierungen gemäss Art. 88 und 98 des Bundesgesetzes über Fusion, Spaltung, Umwandlung und Vermögensübertragung (Fusionsgesetz, FusG) vom 3. Oktober 2003[^8], beschränkt auf Personalvorsorgestiftungen des gleichen Unternehmens oder der gleichen Unternehmensgruppe,
+- a) bei Umstrukturierungen gemäss den §§ 28 Abs. 1 sowie 71 Abs. 1 und 3 des Steuergesetzes (StG) vom 15. Dezember 1998[^5],
+- b) infolge von Umstrukturierungen gemäss Art. 88 und 98 des Bundesgesetzes über Fusion, Spaltung, Umwandlung und Vermögensübertragung (Fusionsgesetz, FusG) vom 3. Oktober 2003[^6], beschränkt auf Personalvorsorgestiftungen des gleichen Unternehmens oder der gleichen Unternehmensgruppe,
 - c) an Grundstücken im Eigentum von juristischen Personen, die wertmässig von der gleichen Person beherrscht werden, wenn diese Beherrschung seit mindestens einem Jahr besteht.
 
 <sup>3</sup> Absatz 1 und 2 gelten sinngemäss für Anstalten und Körperschaften des öffentlichen Rechts, mit Ausnahme der in Absatz 2 lit. c enthaltenen zeitlichen Beschränkung.
@@ -155,11 +155,11 @@ beschliesst:
 
 ###### § 21 Vollstreckbarkeit der Gebührenrechnungen
 
-<sup>1</sup> Rechtskräftige Gebührenrechnungen bilden Rechtsöffnungstitel im Sinne von Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^9].
+<sup>1</sup> Rechtskräftige Gebührenrechnungen bilden Rechtsöffnungstitel im Sinne von Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^7].
 
 ###### § 22 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Dekret über den Grundbuchtarif vom 15. Dezember 1970[^10] ist aufgehoben.
+<sup>1</sup> Das Dekret über den Grundbuchtarif vom 15. Dezember 1970[^8] ist aufgehoben.
 
 ###### § 23 Inkrafttreten
 
@@ -181,7 +181,7 @@ Staatsschreiber
 
 Sieber
 
-*Inkrafttreten: 1. Januar 1981*[^11]
+*Inkrafttreten: 1. Januar 1981*[^9]
 
 Bd. 10 S. 251
 
@@ -215,12 +215,14 @@ Bd. 10 S. 251
 | 25.11.2008 | 01.07.2009 | § 6 Abs. 4 | geändert | 2009 S. 107 |
 | 25.11.2008 | 01.07.2009 | § 6 Abs. 5 | aufgehoben | 2009 S. 107 |
 | 24.05.2011 | 01.01.2012 | § 6a | eingefügt | 2011/6-09 |
+| 27.06.2017 | 01.01.2018 | Ingress | geändert | 2017/9-11 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.05.1980 | 01.01.1981 | Erstfassung | Bd. 10 S. 251 |
+| Ingress | 27.06.2017 | 01.01.2018 | geändert | 2017/9-11 |
 | § 4 | 13.01.2004 | 01.05.2004 | totalrevidiert | 2004 S. 29 |
 | Titel 2.1<sup>bis</sup>. | 25.11.2008 | 01.07.2009 | eingefügt | 2009 S. 107 |
 | § 4a | 25.11.2008 | 01.07.2009 | eingefügt | 2009 S. 107 |
@@ -248,13 +250,11 @@ Bd. 10 S. 251
 | § 24 Abs. 2 | 13.01.2004 | 01.05.2004 | eingefügt | 2004 S. 29 |
 
 [^1]: SR 210
-[^2]: AGS Bd. 1 S. 1; der genannten Bestimmung entspricht heute § 82 Abs. 1 lit. f der Verfassung des Kantons Aargau vom 25. Juni 1980, in Kraft seit 1. Januar 1982 (SAR 110.000).
-[^3]: SAR 210.100
-[^4]: SAR 720.110
-[^5]: SAR 725.100
-[^6]: SR 210
-[^7]: SAR 651.100
-[^8]: SR 221.301
-[^9]: SR 281.1
-[^10]: AGS Bd. 7 S. 533; Bd. 10 S. 61
-[^11]: RRB vom 20. Oktober 1980 (AGS Bd. 10 S. 257).
+[^2]: SAR 720.110
+[^3]: SAR 725.100
+[^4]: SR 210
+[^5]: SAR 651.100
+[^6]: SR 221.301
+[^7]: SR 281.1
+[^8]: AGS Bd. 7 S. 533; Bd. 10 S. 61
+[^9]: RRB vom 20. Oktober 1980 (AGS Bd. 10 S. 257).
