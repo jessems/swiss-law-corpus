@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "144.110"
 title: "Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/85249/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/85253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17287"
 format: "pdf"
 ---
@@ -20,6 +20,7 @@ Der Kantonsrat des Kantons Schwyz,
 gestützt auf §§ 34 Abs. 2 Bst. c, 35 Abs. 1 Bst. b, 53, 58 und 78 f. der Kantonsverfassung, 2 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §1
 
@@ -51,15 +52,15 @@ ordnungsgemässen Rechnungslegung.
 
 b) Wirkungsorientierung
 
-1
 Die Bevölkerung ist bedarfsgerecht und qualitätsbezogen mit öffentlichen Gütern und Dienstleistungen zu versorgen.
 2
 Öffentliche Leistungen sind auf ihre Wirkung hin auszurichten.
 3
 Die Wirkung einer Leistung ist im Rahmen der gesetzlichen Vorgaben anhand
 von Indikatoren nach der Zielerreichung zu messen und bei Bedarf zu evaluieren.
+1
 
-SRSZ 1.2.2016
+SRSZ 1.2.2018
 
 1
 
@@ -92,7 +93,7 @@ B.
 
 Finanzpolitische Steuerung
 
-§6
+§63
 
 1. Haushaltsgleichgewicht
 a) Mittelfristiger Ausgleich
@@ -100,35 +101,35 @@ a) Mittelfristiger Ausgleich
 Das Gesamtergebnis der Erfolgsrechnungen ist mittelfristig auszugleichen.
 Der Kantonsrat kann in begründeten Fällen bestimmte Aufwände und Erträge
 von der Berechnung ausnehmen.
-3
-Ist der mittelfristige Ausgleich gefährdet, unterbreitet der Regierungsrat dem
-Kantonsrat Vorschläge für eine nachhaltige Verminderung der Aufwände oder eine Steigerung der Einnahmen.
 1
 2
 
-§7
+§74
 
-b) Sicherung einer Schwankungsreserve
+b) Sicherung des mittelfristigen Haushaltsgleichgewichts
 
-Das Eigenkapital soll mindestens 100% des Ertrages der einfachen Einkommens- und Vermögenssteuern von natürlichen Personen nach der letzten abgeschlossenen Jahresrechnung betragen.
+Ist der mittelfristige Ausgleich gefährdet, unterbreitet der Regierungsrat dem
+Kantonsrat Vorschläge für eine nachhaltige Verminderung der Aufwände oder
+Steigerung der Einnahmen.
 2
-Unterschreitet das Eigenkapital die Grenze nach Abs. 1, ist der fehlende Betrag durch Überschüsse in der Erfolgsrechnung auszugleichen.
+Ein Bilanzfehlbetrag ist durch Überschüsse in der Erfolgsrechnung auszugleichen.
 3
 Der Ausgleich gemäss Abs. 2 soll nur in begründeten Fällen mehr als fünf Jahre beanspruchen.
 1
 
-2
-
-144.110
 §8
 
 2. Aufgaben- und Finanzplan
 a) Begriff
 
+1
 Der Aufgaben- und Finanzplan dient der Planung und Steuerung der Leistungen und Finanzen.
+
+2
+
+144.110
 2
 Wegleitend für die Erstellung des Aufgaben- und Finanzplans sind das Regierungsprogramm, das Gesetzgebungsprogramm sowie bestehende Sachbereichsplanungen.
-1
 
 §9
 
@@ -176,21 +177,19 @@ b) Inhalt
 
 Der Voranschlag enthält für jede Verwaltungseinheit einen Voranschlagskredit
 der Erfolgsrechnung und der Investitionsrechnung sowie den Leistungsauftrag.
-
-1
-
-SRSZ 1.2.2016
-
-3
-
-144.110
 2
 Der Voranschlagskredit der Erfolgsrechnung wird als Saldo zwischen Aufwand
 und Ertrag angegeben (Globalbudget). Die leistungsunabhängigen Aufwände und
 Erträge können vom Globalbudget ausgenommen werden.
 3
 Der Voranschlagskredit der Investitionsrechnung umfasst die Investitionsausgaben. Die Investitionseinnahmen werden separat ausgewiesen.
+1
 
+SRSZ 1.2.2018
+
+3
+
+144.110
 § 14
 
 c) Leistungsauftrag
@@ -216,7 +215,6 @@ nicht befunden haben.
 
 e) Vorberatung
 
-1
 Die zuständige Kommission prüft den Voranschlag und stellt dem Kantonsrat
 Antrag.
 2
@@ -225,6 +223,7 @@ Sie kann dem Regierungsrat spätestens 30 Tage vor der Behandlung im Kantonsrat 
 Der Regierungsrat entscheidet innert zehn Tagen, ob er aufgrund der Anträge
 der zuständigen Kommission dem Kantonsrat veränderte Voranschlagskredite
 oder Leistungsaufträge zur Genehmigung unterbreiten will.
+1
 
 § 17
 
@@ -245,22 +244,21 @@ g) Nachtragskredit
 
 Reicht ein Voranschlagskredit nicht aus, kann der Regierungsrat dem Kantonsrat einen Nachtragskredit beantragen. Ein Nachtragskredit ist vor dem Eingehen
 neuer Verpflichtungen einzuholen.
-
-1
-
-4
-
-144.110
+2
 Der Nachtragskredit ist nur zulässig, wenn eine Kompensation innerhalb des
 bewilligten Voranschlagskredites gewichtige Nachteile zur Folge hätte.
-
-2
+1
 
 § 19
 
 h) Kreditüberschreitung
 
+1
 Für Aufwand, für den im Voranschlag kein oder kein ausreichender Kredit bewilligt ist, kann der Regierungsrat eine Kreditüberschreitung beschliessen bei:
+
+4
+
+144.110
 a) Ausgaben, die sich aus einem Bundeserlass oder einem kantonalen Erlass
 zwingend ergeben;
 b) Mehrausgaben aufgrund der Teuerung;
@@ -274,13 +272,10 @@ Die Kreditüberschreitung ist nur zulässig, wenn eine Kompensation innerhalb
 des bewilligten Voranschlagskredites gewichtige Nachteile zur Folge hätte.
 3
 Kreditüberschreitungen sind dem Kantonsrat mit dem Jahresbericht zur Genehmigung zu unterbreiten.
-1
-
 § 20
 
 4. Jahresbericht
 
-1
 Der Regierungsrat legt im Jahresbericht Rechenschaft ab über die Leistungen
 und Finanzen des Kantons im vergangenen Jahr.
 2
@@ -293,6 +288,7 @@ Voranschlagskredite und die Erfüllung der Leistungsaufträge;
 e) den Status und die Abrechnung der vom Kantonsrat beschlossenen Ausgabenbewilligungen.
 3
 Der Regierungsrat unterbreitet dem Kantonsrat den Jahresbericht zur Genehmigung.
+1
 
 C.
 
@@ -307,11 +303,6 @@ Die Departemente und Verwaltungseinheiten sorgen für ein internes Kontrollsyste
 Das interne Kontrollsystem umfasst regulatorische, organisatorische und technische Massnahmen.
 1
 
-SRSZ 1.2.2016
-
-5
-
-144.110
 § 22
 
 2. Kostenkontrolle
@@ -328,6 +319,11 @@ Leistungsrechnung führen müssen.
 3. Interne Verrechnungen
 
 Interne Verrechnungen sind vorzunehmen, soweit sie für die Aufwand- und Ertragsermittlung in Leistungsaufträgen und Sonderrechnungen wesentlich sind.
+SRSZ 1.2.2018
+
+5
+
+144.110
 § 24
 
 4. Berichterstattung
@@ -354,6 +350,7 @@ d) Einnahmenverzichte.
 
 2. Neue, gebundene und notwendige Ausgaben
 
+1
 Eine Ausgabe gilt als neu, wenn hinsichtlich ihrer Höhe, des Zeitpunkts ihrer
 Vornahme oder anderer wesentlicher Umstände eine verhältnismässig grosse
 Handlungsfreiheit besteht.
@@ -365,7 +362,6 @@ a) sowohl in Bezug auf ihre Höhe wie auch in Bezug auf den Zeitpunkt ihrer
 Vornahme durch einen Rechtssatz oder einen anderen rechtsverbindlichen
 Akt zwingend vorgeschrieben oder
 b) zur Gefahrenabwehr oder zur Schadensbehebung unaufschiebbar erforderlich ist.
-1
 
 § 27
 
@@ -373,15 +369,9 @@ b) zur Gefahrenabwehr oder zur Schadensbehebung unaufschiebbar erforderlich ist.
 
 Jede Ausgabe setzt eine Rechtsgrundlage, einen Voranschlagskredit und eine
 Ausgabenbewilligung voraus.
-
-1
-
-6
-
-144.110
-Dem Voranschlagskredit gleichgestellt sind Nachtragskredite und Kreditüberschreitungen.
-
 2
+Dem Voranschlagskredit gleichgestellt sind Nachtragskredite und Kreditüberschreitungen.
+1
 
 § 28
 
@@ -391,7 +381,12 @@ a) Zuständigkeit
 Der Kantonsrat beschliesst unter Vorbehalt von Absatz 2 Bst. c und d über:
 a) einmalige Ausgaben über 1 Mio. Franken;
 b) jährlich wiederkehrende Ausgaben über Fr. 100 000.--.
-2
+
+1
+
+6
+
+144.110
 Der Regierungsrat beschliesst unter Vorbehalt der Zuständigkeiten der Gerichte
 über:
 a) einmalige Ausgaben bis 1 Mio. Franken;
@@ -399,7 +394,8 @@ b) jährlich wiederkehrende Ausgaben bis Fr. 100 000.--;
 c) Ausgaben bis 2 Mio. Franken für Neubauten und bedeutende Ausbauten von
 Kantonsstrassen;
 d) alle notwendigen Ausgaben.
-1
+
+2
 
 § 29
 
@@ -441,11 +437,6 @@ Ausgabenbewilligungen sind abzurechnen, sobald das Vorhaben abgeschlossen
 ist und die Beiträge Dritter im Wesentlichen eingegangen sind. Über das Ergebnis ist das Bewilligungsorgan zu informieren.
 1
 
-SRSZ 1.2.2016
-
-7
-
-144.110
 IV. Rechnungslegung
 
 A.
@@ -457,6 +448,11 @@ Allgemeines
 1. Zweck
 
 Die Rechnungslegung soll ein Bild des Finanzhaushalts geben, welches der tatsächlichen Vermögens-, Finanz- und Ertragslage entspricht.
+SRSZ 1.2.2018
+
+7
+
+144.110
 § 34
 
 2. Grundsätze
@@ -507,9 +503,6 @@ Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar der
 4
 Spezialfinanzierungen und Spezialfonds werden nach ihrem Charakter dem Eigen- oder Fremdkapital zugeordnet.
 
-8
-
-144.110
 § 38
 
 3. Erfolgsrechnung
@@ -521,6 +514,10 @@ Die Erfolgsrechnung gliedert sich in:
 a) das Ergebnis aus betrieblicher Tätigkeit;
 b) das Finanzergebnis;
 c) das ausserordentliche Ergebnis.
+
+8
+
+144.110
 3
 Das Ergebnis aus betrieblicher Tätigkeit und das Finanzergebnis ergeben das
 ordentliche Ergebnis. Dieses wird zusammen mit dem ausserordentlichen Ergebnis dem Bilanzüberschuss oder Bilanzfehlbetrag gutgeschrieben beziehungsweise belastet.
@@ -571,11 +568,6 @@ f) den Anlagespiegel;
 g) Ausweis über die Spezialfonds;
 h) zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und
 Ertragslage des Kantons von Bedeutung sind.
-SRSZ 1.2.2016
-
-9
-
-144.110
 
 C.
 
@@ -590,6 +582,11 @@ Spezialfinanzierungen sind zweckgebundene Mittel zur Erfüllung einer bestimmten
 Die Errichtung einer Spezialfinanzierung bedarf einer gesetzlichen Grundlage.
 1
 
+SRSZ 1.2.2018
+
+9
+
+144.110
 § 44
 
 2. Spezialfonds
@@ -640,21 +637,21 @@ Das Fremdkapital wird zum Nominalwert in die Bilanz eingestellt.
 3. Abschreibungen und Wertminderungen
 
 Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden nach der angenommenen Nutzungsdauer degressiv abgeschrieben.
-1
-
-10
-
-144.110
+2
 Es ist eine Anlagebuchhaltung zu führen. Der Regierungsrat bestimmt die Anlagekategorien und die Abschreibungssätze.
 3
 Ist bei einer Position des Verwaltungsvermögens eine dauerhafte Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
-2
+1
 
 § 48
 
 4. Zusätzliche Abschreibungen
 
 Der Regierungsrat regelt die Zulässigkeit von zusätzlichen Abschreibungen.
+
+10
+
+144.110
 V. Zuständigkeiten
 § 49
 
@@ -681,6 +678,7 @@ Der Regierungsrat kann die ihm gemäss diesem Gesetz zustehenden Kompetenzen an 
 
 3. Departemente
 
+1
 Die Departemente sind für das Controlling in ihrem Bereich zuständig, indem
 sie:
 a) Ziele festlegen, Massnahmen planen und das staatliche Handeln steuern
@@ -691,7 +689,6 @@ c) die Berichterstattung der Verwaltungseinheiten überwachen und koordinieren.
 2
 Die Departemente stellen in ihren Anträgen zu Erlassen und Beschlüssen die
 finanziellen Auswirkungen dar.
-1
 
 § 52
 
@@ -699,20 +696,20 @@ finanziellen Auswirkungen dar.
 
 Das für die Finanzen zuständigen Departement ist insbesondere zuständig für:
 a) die Organisation des Rechnungswesens;
-
-1
-
-SRSZ 1.2.2016
-
-11
-
-144.110
 b) den Erlass von Weisungen zum Finanzwesen, soweit dies nicht dem Regierungsrat zusteht;
 c) Vorlage des Aufgaben- und Finanzplans sowie des Jahresberichts an den Regierungsrat;
 d) die Anlage und die Verwaltung des Finanzvermögens nach den Vorgaben des
 Regierungsrates;
 e) die Erstellung der Finanzstatistik;
 f) die Führung von Prozessen über finanzielle Ansprüche, soweit sie nicht anderen Stellen vorbehalten ist;
+
+1
+
+SRSZ 1.2.2018
+
+11
+
+144.110
 g) die Bewilligung separater Buchführungen für bedeutende Verwaltungseinheiten.
 2
 Der Regierungsrat kann einzelne dieser Aufgaben an das zuständige Amt übertragen.
@@ -737,14 +734,10 @@ Schlussbestimmungen
 1. Übergangsbestimmungen
 a) Geltungsdauer
 
-Die Verordnung über den Finanzhaushalt vom 22. Oktober 1986 3 bleibt anwendbar auf:
+Die Verordnung über den Finanzhaushalt vom 22. Oktober 1986 5 bleibt anwendbar auf:
 a) den Vollzug des letzten vor Inkrafttreten dieses Gesetzes beschlossenen Voranschlages;
 b) den Entwurf und die Genehmigung der dazugehörenden Jahresrechnung.
-§ 55
-
-b) Haushaltsgleichgewicht
-
-Die §§ 6 und 7 treten am 1. Januar 2018 in Kraft.
+§ 55 6
 § 56
 
 c) Eröffnungsbilanz
@@ -757,9 +750,6 @@ Anstalten ist auf den Zeitpunkt des Inkrafttretens nach dem Restbuchwert in die
 Anlagebilanz aufzunehmen und auf die Restnutzungsdauer abzuschreiben.
 1
 
-12
-
-144.110
 § 57
 
 d) Abschreibung Strassenrechnung
@@ -776,15 +766,18 @@ Der Regierungsrat legt die Schritte für die Absenkung fest.
 
 Unter Vorbehalt von § 54 und § 55 werden mit Inkrafttreten dieses Gesetzes
 aufgehoben:
-a) die Verordnung über den Finanzhaushalt vom 22. Oktober 1986; 4
+a) die Verordnung über den Finanzhaushalt vom 22. Oktober 1986; 7
+12
+
+144.110
 b) die Verordnung über die wirkungsorientierte Verwaltungsführung (WOV) vom
-17. März 1999. 5
+17. März 1999. 8
 § 59
 
 3. Änderung bisherigen Rechts
 
 1. Die Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April
-1977 6 wird wie folgt geändert:
+1977 9 wird wie folgt geändert:
 
 § 8 Abs. 2
 2
@@ -806,12 +799,6 @@ dreissig Tage vor der Wintersitzung zuzustellen.
 § 49 Abs. 2 Bst. b
 (2 Die weiteren Beratungsgegenstände sind:)
 b) der Aufgaben- und Finanzplan inklusive des Voranschlages, der Jahresbericht des Regierungsrates, des Kantonsgerichtes und des Verwaltungsgerichtes sowie die Geschäftsberichte der Kantonalbank und des Bürgschaftsfonds;
-SRSZ 1.2.2016
-
-13
-
-144.110
-
 § 50a (neu)
 Erklärungen zum Aufgaben- und Finanzplan
 1
@@ -823,20 +810,26 @@ derselben Wintersitzung oder verwirft sie.
 2
 Zu Beginn der Beratung über den Aufgaben- und Finanzplan inklusive des Voranschlages und über den Jahresbericht hält der Vorsteher des Finanzdepartements ein Eintretensreferat. Im Übrigen referieren die Berichterstatter der
 Staatswirtschaftskommission.
+SRSZ 1.2.2018
+
+13
+
+144.110
+
 Anhang:
 Aufgabenbereiche der ständigen Kommissionen des Kantonsrates
 Staatswirtschaftskommission
 − Vorberatung des Aufgaben- und Finanzplans inklusive des Voranschlages,
 der Nachtragskredite und des Jahresberichts
 
-2. Die Justizverordnung vom 18. November 2009 7 wird wie folgt geändert:
+2. Die Justizverordnung vom 18. November 2009 10 wird wie folgt geändert:
 
 § 46a (neu)
 
 Controlling und Rechnungslegung, Ausgabenbewilligung
 1
 Die kantonalen Gerichte sind dem Gesetz über den kantonalen Finanzhaushalt
-(FHG) vom 20. November 2013 8 und den dazugehörenden Vollzugserlassen unterstellt.
+(FHG) vom 20. November 2013 11 und den dazugehörenden Vollzugserlassen unterstellt.
 2
 Das Kantonsgericht und das Verwaltungsgericht unterbreiten dem Kantonsrat
 jährlich eine Übersicht über die Entwicklung der Finanzen und Leistungen, einen Voranschlagsentwurf sowie die Rechnung, die in den Aufgaben- und Finanzplan, den Voranschlag und in die Jahresrechnung integriert werden. Sie
@@ -845,20 +838,17 @@ können dafür die Unterstützung der kantonalen Verwaltung beanspruchen.
 Die kantonalen Gerichte sind bezüglich Ausgabenbewilligungskompetenz dem
 Regierungsrat gleichgestellt. §§ 25-31 FHG gelten sinngemäss.
 
-3. Die Spitalverordnung vom 22. Oktober 2003 9 wird wie folgt geändert:
+3. Die Spitalverordnung vom 22. Oktober 2003 12 wird wie folgt geändert:
 
 § 17 Abs. 2 und 3
 b) Globalkredit
 2
 Er umfasst eine ganze Leistungsperiode und hat die Wirkung einer Ausgabenbewilligung im Sinne von § 29 Gesetz über den kantonalen Finanzhaushalt vom
-20. November 2013 10.
+20. November 2013 13.
 3
 Wird ein Leistungsauftrag während der Leistungsperiode geändert und reicht
 dafür der bewilligte Globalkredit nicht aus, ist beim Kantonsrat eine Erhöhung
 der Ausgabenbewilligung zu beantragen.
-14
-
-144.110
 § 60
 
 4. Referendum, Inkrafttreten, Vollzug
@@ -867,33 +857,45 @@ Dieser Beschluss wird dem fakultativen Referendum gemäss § 35 der Kantonsverfa
 2
 Er wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens. 11
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens. 14
 1
 
 1
 
-GS 23-83.
+GS 23-83 mit Änderungen vom 13. Dezember 2017 (GS 25-18).
 SRSZ 100.100.
 3
-SRSZ 144.110.
-4
-SRSZ 144.110.
-5
-SRSZ 143.210.
-6
-SRSZ 142.110.
-7
-SRSZ 231.110.
-8
-SRSZ 144.110.
-9
-SRSZ 574.110.
-10
-SRSZ 144.110.
-11
-1. Januar 2016 (Abl 2015 2211).
+Abs. 3 aufgehoben am 13. Dezember 2017.
 2
 
-SRSZ 1.2.2016
+14
+
+144.110
+4
+
+Überschrift, Abs. 1, 2 und 3 in der Fassung vom 13. Dezember 2017.
+SRSZ 144.110.
+6
+Aufgehoben am 13. Dezember 2017.
+7
+SRSZ 144.110.
+8
+SRSZ 143.210.
+9
+SRSZ 142.110.
+10
+SRSZ 231.110.
+11
+SRSZ 144.110.
+12
+SRSZ 574.110.
+13
+SRSZ 144.110.
+14
+1. Januar 2016 (Abl 2015 2211); Änderungen vom 13. Dezember 2017 am 1. Januar 2018
+(Abl 2018 499) in Kraft getreten.
+5
+
+SRSZ 1.2.2018
 
 15
