@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20160101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 172.056.1
 
 (BöB)
-vom 16. Dezember 1994 (Stand am 1. Januar 2016)
+vom 16. Dezember 1994 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
@@ -291,9 +291,9 @@ a.
 4
 
 Die Auftraggeberin achtet in allen Phasen des Verfahrens auf die Gleichbehandlung der inländischen und der ausländischen Anbieter und Anbieterinnen.
-Bereinigt gemäss Art. 1 der V des WBF vom 23. Nov. 2015 über die Anpassung der
-Schwellenwerte im öffentlichen Beschaffungswesen für die Jahre 2016 und 2017, in Kraft
-vom 1. Jan. 2016 bis 31. Dez. 2017 (AS 2015 4743).
+Bereinigt gemäss Art. 1 der V des WBF vom 22. Nov. 2017 über die Anpassung der
+Schwellenwerte im öffentlichen Beschaffungswesen für die Jahre 2018 und 2019, in Kraft
+vom 1. Jan. 2018 bis 31. Dez. 2019 (AS 2017 7267).
 Ausdruck gemäss Ziff. I 2 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
 Kraft seit 1. Jan. 2013 (AS 2012 3655).
 
@@ -585,7 +585,7 @@ berechtigte wirtschaftliche Interessen der Anbieter und Anbieterinnen beeinträc
 Eingefügt durch Anhang Ziff. 1 des BG vom 18. März 2011 (6. IV-Revision, erstes
 Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Öffentliches Beschaffungswesen. BG
 
@@ -650,9 +650,9 @@ erteilen.18
 
 SR 172.021
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 9
 
@@ -728,9 +728,9 @@ deren Rechtswidrigkeit im Verfahren nach Artikel 32 Absatz 2 oder Artikel 33 fes
 10
 
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Öffentliches Beschaffungswesen. BG
 
@@ -787,7 +787,7 @@ Datum des Inkrafttretens: 1. Januar 199624
 
 SR 170.32
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Die Änderung kann unter AS 1996 508 konsultiert werden.
 BRB vom 11. Dez. 1995
 

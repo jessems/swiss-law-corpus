@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20160101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli acquisti pubblici
 172.056.1
 
 (LAPub)
-del 16 dicembre 1994 (Stato 1° gennaio 2016)
+del 16 dicembre 1994 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 173 capoverso 2 della Costituzione federale1;
@@ -232,7 +232,7 @@ c.
 d.
 
 700 000 franchi per:
-1. forniture e servizi su incarico di un committente di cui all’articolo 2
+1. forniture e servizi su incarico di un committente giusta l’articolo 2
 capoverso 2 LAPub,
 
 3
@@ -304,9 +304,9 @@ b.
 il committente aggiudica la commessa per prestazioni in Svizzera solo ad
 offerenti che garantiscono il rispetto delle disposizioni in materia di protezione del lavoro e delle condizioni di lavoro della manodopera. Sono determinanti le disposizioni vigenti nel luogo della prestazione;
 
-Aggiornato dall’art. 1 dell’O del DEFR del 23 nov. 2015 sull’adeguamento dei valori
-soglia degli acquisti pubblici per gli anni 2016 e 2017, in vigore il 1° gen. 2016 al 31 dic.
-2017 (RU 2015 4743).
+Aggiornato dall’art. 1 dell’O del DEFR del 22 nov. 2017 sull’adeguamento dei valori
+soglia degli acquisti pubblici per gli anni 2018 e 2019, in vigore il 1° gen. 2018 al 31 dic.
+2019 (RU 2017 7267).
 Nuova espr. giusta il n. I 2 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
 vigore dal 1° gen. 2013 (RU 2012 3655).
 
@@ -607,7 +607,7 @@ GPA e la trasmette al servizio federale competente.
 8
 
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 Acquisti pubblici. LF
 
@@ -680,9 +680,9 @@ I ricorsi devono essere proposti entro 20 giorni dalla notifica della decisione.
 
 RS 172.021
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 9
 
@@ -742,12 +742,12 @@ Il Consiglio federale designa il servizio cui spetta la decisione.
 10
 
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 RS 170.32
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 Acquisti pubblici. LF
 
@@ -780,7 +780,7 @@ Data dell’entrata in vigore: 1° gennaio 199625
 25
 
 La mod. può essere consultata alla RU 1996 508.
-DCF dell’11 dic. 1995
+DCF dell’11 dic. 1995.
 
 11
 

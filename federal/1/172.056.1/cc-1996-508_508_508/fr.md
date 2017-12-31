@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Loi fédérale du 16 décembre 1994 sur les marchés publics (LMP)"
 short: "LMP"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20160101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les marchés publics
 172.056.1
 
 (LMP)
-du 16 décembre 1994 (Etat le 1er janvier 2016)
+du 16 décembre 1994 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution1,
@@ -314,11 +314,10 @@ b.
 
 pour les prestations fournies en Suisse, il n’adjuge le marché qu’à un soumissionnaire observant les dispositions relatives à la protection des travail-
 
-Mis à jour selon l’art. 1 de l’O du DEFR du 23 nov. 2015 sur l’adaptation des valeurs
-seuils des marchés publics pour les années 2016 et 2017, en vigueur du 1er janv. 2016 au
-31 déc. 2017 (RO 2015 4743).
-Nouvelle expression selon le ch. I 2 de l’O du 15 juin 2012 (Réorganisation des
-départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
+Mis à jour selon l’art. 1 de l’O du DEFR du 22 nov. 2017 sur l’adaptation des valeurs
+seuils des marchés publics pour les années 2018 et 2019, en vigueur du 1er janv. 2018 au
+31 déc. 2019 (RO 2017 7267).
+Nouvelle expression selon le ch. I 2 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
 
 Marchés publics. LF
 
@@ -613,8 +612,7 @@ Publications
 
 Introduit par le ch. 1 de l’annexe à la LF du 18 mars 2011 (6e révision de l’AI, premier
 volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
-vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 Marchés publics. LF
 
@@ -681,10 +679,8 @@ a.
 
 l’adjudication ou l’interruption d’une procédure d’adjudication;
 RS 172.021
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
-vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
-vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 9
 
@@ -762,10 +758,8 @@ dicateur. Le Conseil fédéral désigne l’organe compétent pour statuer.
 
 10
 
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
-vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
-vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 RS 170.32
 
 Marchés publics. LF
@@ -811,8 +805,7 @@ Date de l’entrée en vigueur: 1er janvier 199624
 23
 24
 
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
-vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 La mod. peut être consultée au RO 1996 508.
 ACF du 11 déc. 1995
 
