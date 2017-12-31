@@ -1,130 +1,92 @@
 ---
 jurisdiction: "BS"
 number: "812.350"
-title: "Verordnung betreffend Arbeits- und Ruhezeit der Taxiführer im Kanton Basel-Stadt"
+title: "Verordnung betreffend Arbeits- und Ruhezeit der Taxifahrerinnen und Taxifahrer im Kanton Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/812.350/versions/3980/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/812.350/versions/4309/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3414"
 format: "lexwork"
 ---
 
 812.350
 
-Verordnung betreffend Arbeits- und Ruhezeit der Taxiführer im Kanton Basel-Stadt[^1]
+Verordnung betreffend Arbeits- und Ruhezeit der Taxifahrerinnen und Taxifahrer im Kanton Basel-Stadt
 
-Vom 9. März 1982 (Stand 1. Januar 2009)
+(Taxi-ARV)
 
-Der Regierungsrat des Kantons Basel-Stadt
+Vom 19. Dezember 2017 (Stand 1. Januar 2018)
 
-erlässt, gestützt auf Art. 16 Abs. 2 und Art. 25 der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer (Chauffeurverordnung [ARV]) vom 6. Mai 1981[^2], die nachfolgenden Sonderbestimmungen:
+Der Regierungsrat des Kantons Basel-Stadt,
 
-###### § 1 Geltungsbereich
+gestützt auf Art. 25 der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 2) vom 6. Mai 1981[^1], unter Verweis auf seine Erläuterungen Nr. P171951,
 
-<sup>1</sup> Die Sonderbestimmungen für Taxiführer gelten für alle Arbeitgeber, die Inhaber einer Taxihalterbewilligung des Kantons Basel-Stadt sind, sowie für deren Arbeitnehmer.
+beschliesst:
 
-<sup>2</sup> Wo die Chauffeurverordnung (ARV) in den Art. 5, 6, 8, 9 und 11 zwischen selbständigerwerbenden Führern und Arbeitnehmern unterscheidet, haben auch selbständigerwerbende Führer für sich die Bestimmungen für Arbeitnehmer einzuhalten.
+###### § 1 Geltungsbereich und Zuständigkeit
 
-<sup>3</sup> Im Übrigen sind die eidgenössischen Vorschriften anwendbar.
+<sup>1</sup> Diese Verordnung gilt für Taxibetriebe mit Bewilligungen des Kantons Basel-Stadt sowie deren Taxifahrerinnen und Taxifahrern und legt in Abweichung der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 2) vom 6. Mai 1981 besondere Bestimmungen fest.
+
+<sup>2</sup> Wo die ARV 2 in den Art. 5, 6, 8 und 11 zwischen selbständigerwerbenden Führern und Arbeitnehmern unterscheidet, haben auch selbständigerwerbende Führer die Bestimmungen für Arbeitnehmer einzuhalten.
+
+<sup>3</sup> Für den Vollzug der bundesrechtlichen und kantonalen Arbeits- und Ruhezeitbestimmungen ist die Abteilung Verkehr der Kantonspolizei zuständig.
 
 ###### § 2 Kontrollmittel
 
-<sup>1</sup> Kontrollmittel sind der Fahrtschreiber und die Kontrollkarte.
+<sup>1</sup> Anstelle eines Arbeitsbuches führen Taxifahrerinnen und Taxifahrer persönliche und nicht übertragbare Kontrollkarten. Vollständig ausgefüllte Kontrollkarten gelten als Aufstellung über die Arbeits-, Lenk- und Ruhezeit.
 
-###### § 3 Kontrollkarten
+<sup>2</sup> Kontrollkarten sind von den Taxibetrieben jährlich bei der Vollzugsbehörde gegen Gebühr zu beziehen (§ 23 B. Ziff. 3 der Verordnung über den Strassenverkehr, Strassenverkehrsverordnung, StVO, vom 17. Mai 2011). Die Taxibetriebe haben ihren Taxifahrerinnen und Taxifahrern die Kontrollkarten unentgeltlich zur Verwendung abzugeben. Den Verlust von Kontrollkarten haben die Taxibetriebe der Vollzugsbehörde zu melden und gegen Gebühr Ersatzkontrollkarten zu beziehen.
 
-<sup>1</sup> Die Taxiführer haben die vorgeschriebenen Kontrollkarten zu verwenden. Sie sind persönlich und nicht übertragbar.
+<sup>3</sup> Taxibetriebe überwachen laufend anhand der Kontrollmittel, namentlich Kontrollkarten und Einlageblättern des Fahrtschreibers, ob die Bestimmungen über die Arbeits-, Lenk- und Ruhezeit eingehalten worden sind. Sie sind gemäss Art. 21 ARV 2 für die Richtigkeit der Angaben verantwortlich.
 
-<sup>2</sup> Die vollständig ausgefüllte Kontrollkarte gilt als Aufstellung über die Arbeits- und Ruhezeit (Arbeitgeber siehe § 7). \*
+###### § 3 Verwendung der Kontrollmittel
 
-<sup>3</sup> Die persönliche Kontrollkarte der laufenden und der vorangegangenen Woche ist während des Dienstes mitzuführen. Anschliessend ist die Kontrollkarte innert einer Woche unterzeichnet dem Arbeitgeber abzugeben \*
+<sup>1</sup> Taxifahrerinnen und Taxifahrer haben die folgenden Angaben unveränderbar in die entsprechenden Rubriken der Kontrollkarte einzutragen:
 
-###### § 4 Bezug der Kontrollkarten
+- a) Name und Vorname;
+- b) bei Arbeitsbeginn: die zusammenhängende Ruhezeit vor Arbeitsbeginn, die Kontrollschildnummer des Fahrzeugs und die Zeit des Arbeitsbeginns;
+- c) bei Arbeitsende: die Zeit des Arbeitsendes und das Total der täglichen Gesamtarbeitszeit;
+- d) am Wochenende: das Total der wöchentlichen Gesamtarbeitszeit.
 
-<sup>1</sup> Die Kontrollkarten sind durch die Arbeitgeber jährlich bei der kantonalen Vollzugsbehörde gegen Gebühr zu beziehen.
+<sup>2</sup> Für Zeiteintragungen sind die Ziffern 0000-2400 zu verwenden. Fehlerhafte Einträge sind durchzustreichen und auf der Rückseite der Kontrollkarte in der Rubrik «Bemerkungen» zu korrigieren.
 
-<sup>2</sup> Der Arbeitgeber hat dem Arbeitnehmer die Kontrollkarten unentgeltlich abzugeben und ihn zum Führen derselben anzuhalten.
-
-<sup>3</sup> Der Verlust von Kontrollkarten ist der kantonalen Vollzugsbehörde zu melden. Daselbst können auch Ersatzkontrollkarten bezogen werden.
-
-###### § 5 \* Führung der Kontrollkarte
-
-<sup>1</sup> Die Kontrollkarten sind mit unverwischbarer Schrift auszufüllen.
-
-<sup>2</sup> Der Taxiführer trägt die folgenden Angaben in die Rubriken der Kontrollkarte ein:
-
-- a) bei Arbeitsbeginn: Name und Vorname, die zusammenhängende Ruhezeit vor Arbeitsbeginn, die Kontrollschildnummer des Fahrzeugs und die Zeit des Arbeitsbeginns;
-- b) am Ende des Arbeitstages: die Zeit des Arbeitsendes und das Total der täglichen Gesamtarbeitszeit;
-- c) am Wochenende: das Total der wöchentlichen Gesamtarbeitszeit.
-
-<sup>3</sup> Für Zeiteintragungen sind die Ziffern 0000–2400 zu verwenden. Verschriebe sind durchzustreichen und in der Rubrik «Bemerkungen» zu berichtigen.
-
-<sup>4</sup> Tage, an denen keine Taxifahrten ausgeführt werden, sind wie folgt zu bezeichnen:[^3]
+<sup>3</sup> Tage, an denen keine Taxifahrten ausgeführt werden, sind in der Rubrik «Ruhezeit vor Arbeitsbeginn» wie folgt zu bezeichnen:
 
 - a) R = wöchentlicher Ruhetag
 - b) R/2 = wöchentlicher freier Halbtag
 - c) F = Ferien
 - d) K = Krankheit
 - e) U = Unfall
-- f) M = Militärdienst, Zivilschutz
+- f) M = Militärdienst; Zivilschutz
 
-<sup>5</sup> Bei schadhaftem Fahrtschreiber hat der Taxiführer zusätzlich die Rückseite der Kontrollkarte zu führen und für jeden Tag die Kontrollschildnummer des Fahrzeugs, den Kilometerstand bei Dienstbeginn und Dienstende, das Total der gefahrenen Kilometer sowie die Fahrstrecke bei Privatfahrten einzutragen.
+<sup>4</sup> Ist der Fahrtschreiber defekt, haben die Taxifahrerinnen und Taxifahrer auf der Rückseite der verwendeten Kontrollkarte zusätzlich die Kontrollschildnummer des Fahrzeugs, für jeden Tag den Kilometerstand bei Dienstbeginn und Dienstende und das Total der gefahrenen Kilometer für Taxifahrten sowie für Privatfahrten einzutragen.
 
-<sup>6</sup> Taxiführer, die noch weitere Berufstätigkeiten ausüben, haben die Kontrollkarte vor Arbeitsaufnahme wie folgt zu ergänzen:
+<sup>5</sup> Taxifahrerinnen und Taxifahrer, die noch weitere Berufstätigkeiten ausüben, haben die Kontrollkarte vor Arbeitsbeginn mit der Berufsbezeichnung, der Arbeitgeberin bzw. dem Arbeitgeber und der täglichen Arbeitszeit der anderen Berufstätigkeit zu ergänzen.
 
-- a) Berufsbezeichnung,
-- b) Arbeitgeber,
-- c) die tägliche Arbeitszeit der übrigen Berufstätigkeit.
+<sup>6</sup> Unterstehen sie in ihrer anderen Berufstätigkeit ebenso der ARV, müssen sie zusätzlich im Arbeitsbuch oder in einem anderen zugelassenen Kontrollmittel die Beschäftigung als Taxifahrerin bzw. Taxifahrer festhalten. Während der Tätigkeit als Taxifahrerin bzw. Taxifahrer ist auf der Kontrollkarte unter der Rubrik «Bemerkungen» auf die andere der ARV unterstehende Berufstätigkeit zu verweisen.
 
-<sup>7</sup> Taxiführer, die auch in ihrer übrigen Berufstätigkeit der ARV unterstehen, haben zudem im Arbeitsbuch unter der Rubrik «Bemerkungen» auf den zusätzlichen Dienst als Taxichauffeur hinzuweisen. Während der Tätigkeit als Taxiführer ist die Kontrollkarte zu führen und auf dieser unter der Rubrik «Bemerkungen» auf das Arbeitsbuch zu verweisen.
+<sup>7</sup> Die persönliche Kontrollkarte der laufenden Woche und der vorangehenden vier Wochen (28 Tage) sind während der Arbeitszeit mitzuführen. Kontrollkarten, die nicht mehr mitgeführt werden müssen, sind innert einer Woche unterzeichnet dem Taxibetrieb abzugeben.
 
-###### § 6 Fahrtschreiber
+###### § 4 Strafbestimmung
 
-<sup>1</sup> Leisten mehr als zwei Führer ihre gesamte Tagesarbeit auf dem gleichen, mit einem Eintage-Fahrtschreiber ausgerüsteten Fahrzeug (Schichtbetrieb), haben der dritte und weitere Führer ein separates Einlageblatt zu verwenden, auf welchem die gesamte Tagesarbeit des Führers aufgezeichnet wird.
+<sup>1</sup> Wer Vorschriften dieser Verordnung verletzt, wird nach Art. 28 ARV 2 bestraft.
 
-###### § 7 \* Kontrollpflicht des Arbeitgebers
+Schlussbestimmung
 
-<sup>1</sup> Der Arbeitgeber überwacht laufend anhand der verfügbaren Unterlagen, wie Kontrollkarten und Einlageblätter des Fahrtschreibers, ob die Bestimmungen über die Arbeits-, Lenk- und Ruhezeit eingehalten worden sind. Er führt die Aufstellung gemäss Art. 21 der Chauffeurverordnung (ARV) und hat deren Richtigkeit zu bestätigen.
+Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2018 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung betreffend Arbeits- und Ruhezeit der Taxiführer im Kanton Basel-Stadt vom 9. März 1982 aufgehoben.
 
-###### § 8 Strafbestimmung
-
-<sup>1</sup> Widerhandlungen gegen diese Sonderbestimmungen werden nach Art. 28 der Chauffeurverordnung (ARV) geahndet.
-
-###### § 9 \* Vollzugsbehörde
-
-<sup>1</sup> Der Vollzug dieser Sonderbestimmungen und der Verordnung vom 6. Mai 1981 über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer (Chauffeurverordnung [ARV]) obliegt dem Justiz- und Sicherheitsdepartement.
-
-###### § 10 Schlussbestimmungen
-
-<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^4]
-
-<sup>2</sup> Die Verordnung über die Arbeits- und Ruhezeit der Taxiführer im Kanton Basel-Stadt vom 30. Juni 1970 ist mit Inkrafttreten der neuen Verordnung aufgehoben.
-
-KB 13.03.1982
+KB 23.12.2017
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 09.03.1982 | 14.03.1982 | Erlass | Erstfassung | KB 13.03.1982 |
-| 11.09.1984 | 01.01.1985 | § 3 Abs. 2 | geändert | - |
-| 11.09.1984 | 01.01.1985 | § 3 Abs. 3 | geändert | - |
-| 11.09.1984 | 01.01.1985 | § 5 | totalrevidiert | - |
-| 11.09.1984 | 01.01.1985 | § 7 | totalrevidiert | - |
-| 09.12.2008 | 01.01.2009 | § 9 | totalrevidiert | - |
+| 19.12.2017 | 01.01.2018 | Erlass | Erstfassung | KB 23.12.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 09.03.1982 | 14.03.1982 | Erstfassung | KB 13.03.1982 |
-| § 3 Abs. 2 | 11.09.1984 | 01.01.1985 | geändert | - |
-| § 3 Abs. 3 | 11.09.1984 | 01.01.1985 | geändert | - |
-| § 5 | 11.09.1984 | 01.01.1985 | totalrevidiert | - |
-| § 7 | 11.09.1984 | 01.01.1985 | totalrevidiert | - |
-| § 9 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+| Erlass | 19.12.2017 | 01.01.2018 | Erstfassung | KB 23.12.2017 |
 
-[^1]: Vom Bundesamt für Polizeiwesen genehmigt am 22. 1. 1982.
-[^2]: Gemeint ist die eidgenössische Chauffeurverordnung (SR 822.22).
-[^3]: Softwarebedingte, redaktionelle Einfügung von Gliederzungsbuchstaben oder -ziffern.
-[^4]: Wirksam seit 14. 3. 1982.
+[^1]: SR 822.222
