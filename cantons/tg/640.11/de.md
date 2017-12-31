@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/1330/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/1465/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern
 
-vom 10.11.1992 (Stand 01.01.2017)
+vom 10.11.1992 (Stand 01.01.2018)
 
 # 1. Allgemeine Bestimmungen
 
@@ -102,6 +102,13 @@ vom 10.11.1992 (Stand 01.01.2017)
 
 <sup>1</sup> Zu den Kernaufgaben der Feuerwehr im Sinn von § 26 Ziffer 12 des Gesetzes gehören die Teilnahme an Übungen, Kursen, Inspektionen, Pikettdienste sowie Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen.
 
+###### § 4a \* Vereinfachtes Abrechnungsverfahren
+
+<sup>1</sup> Das vereinfachte Verfahren nach § 38a des Gesetzes ist nicht anwendbar für:
+
+- 1. Kapitalgesellschaften und Genossenschaften;
+- 2. die Mitarbeit des Ehegatten sowie der Kinder im eigenen Betrieb.
+
 ###### § 5 \* Liquidationsgewinne
 
 <sup>1</sup> Bei der Festsetzung der Liquidationsgewinne nach § 38b Absatz 1 des Gesetzes ist die Verordnung des Bundesrates über die Besteuerung der Liquidationsgewinne bei definitiver Aufgabe der selbständigen Erwerbstätigkeit (LGBV)[^1] sinngemäss anwendbar.
@@ -149,7 +156,7 @@ vom 10.11.1992 (Stand 01.01.2017)
 
 ###### § 10a \* Vermögensverwaltungskosten
 
-<sup>1</sup> Für die Verwahrung und Verwaltung von Wertschriften (ohne Darlehen, Bankguthaben aller Art und Beteiligungen nach § 22 Absatz 2 des Gesetzes) durch Dritte können für sämtliche abzugsfähigen Kosten pauschal 2,5 Promille des Steuerwertes der durch Dritte verwalteten Wertschriften des Privatvermögens, maximal Fr. 6 000.– abgezogen werden. Der Nachweis höherer abzugsfähiger Kosten bleibt vorbehalten. \*
+<sup>1</sup> Für die Verwahrung und Verwaltung von Wertschriften (ohne Darlehen, Bankguthaben aller Art und Beteiligungen nach § 22 Absatz 2 des Gesetzes) durch Dritte können für sämtliche abzugsfähigen Kosten pauschal 2 Promille des Steuerwertes der durch Dritte verwalteten Wertschriften des Privatvermögens, maximal Fr. 6 000.– abgezogen werden. Der Nachweis höherer abzugsfähiger Kosten bleibt vorbehalten. \*
 
 ###### § 11 Anlagekosten
 
@@ -189,10 +196,10 @@ vom 10.11.1992 (Stand 01.01.2017)
 
 <sup>2</sup> Bei getrennt besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge ohne gemeinsamem Haushalt wird der Kinderabzug nach § 36 Absatz 2 Ziffer 1 des Gesetzes wie folgt zugeteilt:
 
-- 1. Befindet sich das Kind in alternierender Obhut beider Elternteile und fliessen keine Beiträge von einem zum anderen Elternteil für den Unterhalt des Kindes oder sind die Beiträge beider Elternteile gleich hoch, dann ist das Ausmass der Obhut jedes Elternteils massgebend;
+- 1. \* Befindet sich das Kind in alternierender Obhut beider Elternteile und fliessen keine Unterhaltsbeiträge nach § 34 Absatz 1 Ziffer 5 des Gesetzes, wird der Kinderabzug hälftig aufgeteilt;
 - 2. Befindet sich das Kind nicht in alternierender Obhut, dann steht der Abzug dem mit dem Kind im gleichen Haushalt lebenden Elternteil zu.
 
-<sup>3</sup> Der Vermögensfreibetrag gemäss § 53 Absatz 1 Ziffer 3 des Gesetzes steht jenem Elternteil zu, der den Kinderabzug nach § 36 Absatz 2 Ziffer 1 des Gesetzes beanspruchen kann.
+<sup>3</sup> Der Vermögensfreibetrag gemäss § 53 Absatz 1 Ziffer 3 des Gesetzes steht jenem Elternteil zu, der den Kinderabzug nach § 36 Absatz 2 Ziffer 1 des Gesetzes beanspruchen kann. Bei hälftiger Teilung des Kinderabzuges wird auch der Vermögensfreibetrag entsprechend aufgeteilt. \*
 
 ## 2.3. Vermögenssteuer \*
 
@@ -407,11 +414,7 @@ vom 10.11.1992 (Stand 01.01.2017)
 
 <sup>1</sup> Nicht als wertvermehrende Aufwendungen gelten namentlich Unterhaltskosten sowie Investitionen, die den Unterhaltskosten gleichgestellt sind, Betriebsverluste, Zinsausfall auf dem Eigenkapital, Mietzinsausfälle, Kosten nicht ausgeführter Projekte und nicht als Einkommen versteuerte eigene Arbeit.
 
-###### § 29a \* Dauerhaftigkeit bei selbstgenutzter Wohnliegenschaft
-
-<sup>1</sup> Eine dauernd und ausschliesslich selbstgenutzte Wohnliegenschaft im Sinne von § 129 Absatz 1 Ziffer 9 des Gesetzes liegt vor, wenn die Selbstbewohnung während mindestens drei Jahren ununterbrochen angedauert hat.
-
-<sup>2</sup> Von der Mindestdauer von drei Jahren kann abgewichen werden, wenn für die Veräusserung unverschuldete Gründe vorliegen und keine spekulativen Motive erkennbar sind.
+###### § 29a \* …
 
 ###### § 30 Berechnung der Eigentumsdauer
 
@@ -811,6 +814,7 @@ ABl. 51/1992
 | § 3a | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 4 | 18.08.1998 | 01.01.1999 | aufgehoben | ABl. 33/1998 |
 | § 4 | 27.11.2012 | 01.01.2013 | eingefügt | ABl. 48/2012 |
+| § 4a | 28.11.2017 | 01.01.2018 | eingefügt | ABl. 48/2017 |
 | § 5 | 23.10.2001 | 01.01.2002 | geändert | ABl. 44/2001 |
 | § 5 | 02.12.2008 | 01.01.2009 | aufgehoben | ABl. 49/2008 |
 | § 5 | 30.11.2010 | 01.01.2011 | eingefügt | ABl. 48/2010 |
@@ -819,6 +823,7 @@ ABl. 51/1992
 | § 9 Abs. 2, 1. | 28.11.2000 | 01.01.2001 | geändert | ABl. 48/2000 |
 | § 10a | 02.12.2008 | 01.01.2009 | eingefügt | ABl. 49/2008 |
 | § 10a Abs. 1 | 02.12.2014 | 01.01.2015 | geändert | ABl. 49/2014 |
+| § 10a Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | ABl. 48/2017 |
 | § 11a | 18.08.1998 | 01.01.1999 | eingefügt | ABl. 33/1998 |
 | § 11a | 07.12.2004 | 01.01.2005 | geändert | ABl. 49/2004 |
 | § 11b | 23.10.2001 | 01.01.2002 | eingefügt | ABl. 44/2001 |
@@ -831,6 +836,8 @@ ABl. 51/1992
 | § 11c Abs. 1 | 29.11.2011 | 01.01.2012 | geändert | ABl. 48/2011 |
 | § 12 Abs. 2 | 11.11.2003 | 01.01.2004 | eingefügt | ABl. 45/2003 |
 | § 12a | 07.12.2004 | 01.01.2005 | eingefügt | ABl. 49/2004 |
+| § 12a Abs. 2, 1. | 28.11.2017 | 01.01.2018 | geändert | ABl. 48/2017 |
+| § 12a Abs. 3 | 28.11.2017 | 01.01.2018 | geändert | ABl. 48/2017 |
 | Titel 2.3. | 18.08.1998 | 01.01.1999 | aufgehoben | ABl. 33/1998 |
 | Titel 2.3. | 02.12.2008 | 01.01.2009 | eingefügt | ABl. 49/2008 |
 | § 13 | 18.08.1998 | 01.01.1999 | aufgehoben | ABl. 33/1998 |
@@ -900,6 +907,7 @@ ABl. 51/1992
 | § 26c | 02.12.2008 | 01.01.2009 | geändert | ABl. 49/2008 |
 | § 26c Abs. 2 | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 29a | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 29a | 28.11.2017 | 01.01.2018 | aufgehoben | ABl. 48/2017 |
 | § 31a | 07.12.2004 | 01.01.2005 | eingefügt | ABl. 49/2004 |
 | § 31a | 26.11.2013 | 01.01.2014 | Titel geändert | ABl. 48/2013 |
 | § 31a Abs. 1 | 26.11.2013 | 01.01.2014 | geändert | ABl. 48/2013 |
