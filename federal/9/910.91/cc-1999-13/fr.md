@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Ordonnance du 7 décembre 1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation (Ordonnance sur la terminologie agricole, OTerm)"
 short: "OTerm"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des formes d’exploitation
 910.91
 
 (Ordonnance sur la terminologie agricole, OTerm)
-du 7 décembre 1998 (Etat le 1er janvier 2017)
+du 7 décembre 1998 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,2
@@ -118,7 +118,7 @@ c.7 suppléments valables dans toutes les zones
 déclivité supérieure à 35 %, jusqu’à
 50 %
 3. les terrains en pente présentant une déclivité supérieure à 50 %
-4. l’agriculture biologique
+
 5
 6
 7
@@ -137,7 +137,6 @@ déclivité supérieure à 35 %, jusqu’à
 0,016 UMOS par ha
 0,027 UMOS par ha
 0,054 UMOS par ha
-facteurs let. a majorés de 20 %
 
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 4525).
@@ -150,18 +149,21 @@ Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1
 
 O sur la terminologie agricole
 
+4.
 5.
 
+l’agriculture biologique
 les arbres fruitiers haute-tige
 
+facteurs let. a majorés de 20 %
 0,001 UMOS par arbre
 
 3 Le calcul des suppléments visés à l’al. 2, let. c, ch. 1 à 4, ne tient compte que des
-
 surfaces donnant droit aux paiements directs respectifs. Le calcul du supplément
 pour les arbres fruitiers haute-tige visés à l’al. 2, let. c, ch. 5, ne tient compte que des
 arbres pour lesquels des contributions à la biodiversité pour la qualité du niveau I
 sont versées.8
+
 Art. 4
 
 Utilisateur de lait
@@ -210,14 +212,11 @@ est exploitée toute l’année.
 2 Par unité de production, on entend un ensemble de terres, de bâtiments et d’instal-
 
 lations:
-a.
 
 8
 9
 10
 
-que les limites désignent visiblement comme tel et qui est séparé d’autres
-unités de production;
 Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 3315).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
@@ -230,6 +229,11 @@ teneur du 10 nov. 2004 (RS 910.18).
 910.91
 
 Promotion de l’agriculture en général
+
+a.
+
+que les limites désignent visiblement comme tel et qui est séparé d’autres
+unités de production;
 
 b.
 
@@ -269,11 +273,6 @@ sociétaires, actionnaires ou représentants, détiennent une part de 25 % ou
 plus du capital propre ou du capital total de l’exploitation; ou
 c.
 
-les travaux à effectuer dans l’exploitation sont exécutés en majeure partie par
-d’autres exploitations sans qu’une communauté au sens des art. 10 ou 12 soit
-reconnue.19
-
-Art. 720
 11
 12
 13
@@ -283,9 +282,12 @@ Art. 720
 17
 18
 19
-20
 
 4
+
+les travaux à effectuer dans l’exploitation sont exécutés en majeure partie par
+d’autres exploitations sans qu’une communauté au sens des art. 10 ou 12 soit
+reconnue.19
 
 Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2381).
@@ -302,13 +304,13 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 (RO 2013 3901).
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4873).
-Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3901).
 
 O sur la terminologie agricole
 
-Art. 8
-
 910.91
+
+Art. 720
+Art. 8
 
 Exploitation de pâturages communautaires
 
@@ -369,6 +371,7 @@ Par communauté d’exploitation, on entend le groupement de deux ou plusieurs
 exploitations formant une seule exploitation lorsque les conditions suivantes sont
 remplies:
 
+20
 21
 22
 23
@@ -386,12 +389,7 @@ c.
 
 les exploitants des exploitations concernées travaillent pour la communauté
 d’exploitation et ne sont pas occupés à plus de 75 % en dehors de la communauté d’exploitation;
-
-d.
-
-les centres d’exploitation des exploitations concernées sont éloignés, par la
-route, de 15 km au maximum;
-
+Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3901).
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 3813).
 Nouvelle teneur selon le ch. I de l’O du 24 avr. 2002, en vigueur depuis le 1er juin 2002
@@ -402,9 +400,15 @@ Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1
 5
 
 910.91
-e.
 
 Promotion de l’agriculture en général
+
+d.
+
+les centres d’exploitation des exploitations concernées sont éloignés, par la
+route, de 15 km au maximum;
+
+e.
 
 avant de constituer la communauté, chaque exploitation atteint la charge de
 travail minimale de 0,20 UMOS.
@@ -450,18 +454,12 @@ les exploitants au sens de l’art. 2, qui élèvent des animaux;
 
 b.28 les exploitants d’exploitations d’estivage et de pâturages communautaires,
 qui élèvent des animaux.
-Art. 1229
 
-Communauté partielle d’exploitation
-
-Une communauté partielle d’exploitation existe lorsque les conditions suivantes sont
-remplies:
 24
 25
 26
 27
 28
-29
 
 6
 
@@ -475,13 +473,17 @@ Introduit par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2
 (RO 2011 2381).
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
-Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3315).
 
 O sur la terminologie agricole
 
+Art. 1229
+
 910.91
 
+Communauté partielle d’exploitation
+
+Une communauté partielle d’exploitation existe lorsque les conditions suivantes sont
+remplies:
 a.
 
 plusieurs exploitations gardent ensemble des animaux de rente ou gèrent en
@@ -533,8 +535,11 @@ vente de produits issus de la propre production agricole, pour autant que ces ac
 soient exercées par l’exploitant, par sa famille ou par les employés de l’exploitation
 ou de la communauté et qu’elles soient en rapport avec l’exploitation.
 
+29
 30
 
+Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 3315).
 Introduite par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 
@@ -1307,7 +1312,7 @@ par animal
 
 1.
 
-Bovins (genre Bos) et buffles d’Asie (Bubalus bubalis)
+Bovins (genre Bos) et buffles d’Asie (Bubalus arnee)
 
 1.1
 
@@ -1338,18 +1343,32 @@ jusqu’à 160 jours
 Equidés
 
 2.1
+2.1.1
+2.1.2
+2.1.3
 2.2
-2.3
-2.4
-2.5
-2.6
 
-Juments allaitantes et juments portantes
-Poulains sous la mère (compris dans le coefficient de la mère)
-Autres chevaux de plus de 30 mois
-Autres poulains jusqu’à 30 mois
-Mulets et bardots de tout âge
-Poneys, petits chevaux et ânes de tout âge
+Hauteur au garrot 148 cm ou plus
+de plus de 900 jours
+de plus de 180 à 900 jours
+jusqu’à 180 jours
+Hauteur au garrot jusqu’à 148 cm
+
+0,70
+0,50
+0,30
+
+2.2.1
+2.2.2
+2.2.3
+
+de plus de 900 jours
+de plus de 180 à 900 jours
+jusqu’à 180 jours
+
+0,35
+0,25
+0,15
 
 3.
 
@@ -1379,10 +1398,6 @@ Chèvres traites
 Autres chèvres de plus d’un an
 Chevreaux de moins d’un an (compris dans le coefficient
 des chèvres)
-Chèvres naines de plus d’un an: garde d’animaux de rente
-(effectifs importants, à des fins lucratives)
-
-4.4
 
 71
 
@@ -1394,12 +1409,7 @@ Chèvres naines de plus d’un an: garde d’animaux de rente
 0,40
 0,33
 0,13
-1,00
-0,00
-0,70
-0,50
-0,40
-0,25
+
 0,25
 0,17
 0,00
@@ -1407,16 +1417,17 @@ Chèvres naines de plus d’un an: garde d’animaux de rente
 0,20
 0,17
 0,00
-0,085
 
 Nouvelle teneur selon le ch. II de l’O du 23 oct. 2013 (RO 2013 3901). Mise à jour selon
-le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1753).
+le ch. I de l’O du 20 mai 2015 (RO 2015 1753) et le ch. II de l’O du 16 sept. 2016,
+en vigueur depuis le 1er janv. 2018 (RO 2016 3315).
 
 O sur la terminologie agricole
 
-910.91
-Coefficient
-par animal
+4.4
+
+Chèvres naines de plus d’un an: garde d’animaux de rente
+(effectifs importants, à des fins lucratives)
 
 5.
 
@@ -1431,8 +1442,8 @@ Autres animaux consommant des fourrages grossiers
 5.7
 5.8
 
-Bisons de plus de trois ans (adultes destinés à l’élevage)
-Bisons de moins de trois ans (élevage et engraissement)
+Bisons de plus de 900 jours (adultes destinés à l’élevage)
+Bisons jusqu’à 900 jours (élevage et engraissement)
 Daims de tout âge
 Cerfs rouges de tout âge
 Lamas de plus de deux ans
@@ -1499,6 +1510,11 @@ Autruches de plus de treize mois
 8.7
 8.8
 
+910.91
+Coefficient
+par animal
+
+0,085
 1,00
 0,40
 0,10
