@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "641.11"
 title: "Verordnung für den Kindergarten und die Primarschule"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/7464/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/191004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2057"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Verordnung
 für den Kindergarten und die Primarschule
-Vom 13. Mai 2003 (Stand 1. August 2016)
+Vom 13. Mai 2003 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
 beschliesst:
 
@@ -46,7 +46,7 @@ Stundenplan unterrichtet.
 3
 Die Bildungs-, Kultur- und Sportdirektion kann vor oder nach öffentlichen Ruhetagen einzelne Tage für die Schulen des Kantons und der Einwohnergemeinden für schulfrei erklären.
 
-1) GS 29.276, SGS 100
+1) SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -112,7 +112,9 @@ GS 34.0947
 
 8
 
-Die Schulen organisieren die wöchentliche Unterrichtszeit von Montag Morgen bis und mit Freitag Nachmittag. Am Mittwoch Nachmittag findet in der Regel kein Unterricht statt. *
+Die Schulen organisieren die wöchentliche Unterrichtszeit von Montagmorgen
+bis und mit Freitagnachmittag. Am Mittwochnachmittag findet in der Regel kein
+Unterricht statt. *
 § 6
 Haus- und Absenzenordnung
 1
@@ -125,7 +127,8 @@ Hauswarts einzuholen.
 § 7
 Schul- und Büromaterialverwaltung
 1
-Die Schul- und Büromaterialverwaltung hat in Bezug auf die Volksschulen insbesondere folgende Aufgaben:
+Die Schul- und Büromaterialverwaltung hat in Bezug auf die Volksschulen
+insbesondere folgende Aufgaben:
 a.
 den Einkauf, die Lagerung und die Abgabe von Lehrmitteln, Schulmaterialien und Büroartikeln;
 b.
@@ -192,19 +195,24 @@ richten eine entsprechende Mitteilung an die Schulleitung. *
 Schulbesuch am Tagesaufenthaltsort
 1
 Erziehungsberechtigte, die ihr Kind den Kindergarten anstatt in der Wohngemeinde in der Tagesaufenthaltsgemeinde besuchen lassen möchten, stellen
-ein entsprechendes Gesuch an die Schulleitung der Tagesaufenthaltsgemeinde.
+ein entsprechendes Gesuch an den Gemeinderat der Wohnortgemeinde. *
 2
-Die Schulleitung der Tagesaufenthaltsgemeinde informiert die Gemeinderäte
-der Wohn- und Tagesaufenthaltsgemeinde sowie die Schulleitung der Wohngemeinde über die Bewilligungserteilung. *
-3
-Wird dem Gesuch entsprochen, melden die Erziehungsberechtigten ihr Kind
-bei der Schulleitung ihrer Wohngemeinde ab.
-4
-Das Schulgeld, das die Wohngemeinde an die Tagesaufenthaltsgemeinde
-entrichtet, darf 80% des im Regionalen Schulabkommen festgesetzten Beitrags
-nicht übersteigen, der pro Schuljahr für den ausserkantonalen Besuch des Kindergartens erhoben wird.
-5
-Eine Tagesaufenthaltsgemeinde ist eine Gemeinde, in der ein Kind regelmässig während mindestens der Hälfte einer Arbeitswoche von einer verantwortlichen Person betreut wird. *
+Der Gemeinderat bewilligt das Gesuch, den Kindergarten in der Tagesaufenthaltsgemeinde zu besuchen, sofern: *
+a. * in der Wohngemeinde oder am Schulort kein Angebot gemäss § 2 des
+Gesetzes über die familienergänzende Kinderbetreuung vom
+21. Mai 20151) zur Verfügung steht,
+*
+b.
+das Kind während mindestens der Hälfte einer Arbeitswoche in der Tagesaufenthaltsgemeinde von einer verantwortlichen Person oder Einrichtung betreut wird,
+*
+c.
+die externe Tagesbetreuung der Vereinbarkeit von Familie und Beruf
+dient und
+*
+d.
+die Aufnahme des Kindes nicht die Bildung einer zusätzlichen Klasse erfordert.
+
+1) SGS 852
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -213,7 +221,24 @@ GS 34.0947
 641.11
 
 5
+3
 
+Der Gemeinderat der Wohnortgemeinde informiert umgehend die Schulleitung der Tagesaufenthaltsgemeinde, sofern in der Wohnortgemeinde oder am
+Schulort kein Angebot gemäss Abs. 2 Bst. a zur Verfügung steht. *
+4
+Der Gemeinderat klärt gegebenfalls die Bedingungen gemäss Abs. 2 Bst. b–d
+ab. *
+5
+Der Gemeinderat beachtet bei seiner Entscheidung das Wohl des Kindes. *
+6
+Der Gemeinderat der Wohnortgemeinde informiert die Schulleitung der Tagesaufenthalts- und Wohnortgemeinde sowie den Gemeinderat der Tagesaufenthaltsgemeinde über seinen Entscheid. *
+7
+Wird das Gesuch bewilligt, melden die Erziehungsberechtigten ihr Kind bei
+der Schulleitung ihrer Wohnortgemeinde ab. *
+8
+Das Schulgeld, das die Wohngemeinde an die Tagesaufenthaltsgemeinde
+entrichtet, darf 80 % des im Regionalen Schulabkommen festgesetzten Beitrags nicht übersteigen, der pro Schuljahr für den ausserkantonalen Besuch
+des Kindergartens erhoben wird. *
 § 10a * Besuch der Spitalschule
 1
 Kinder, die sich länger als 5 Werktage im Universitätskinderspital beider Basel bzw. länger als 3 Werktage in der Universitären Psychiatrischen Klinik Basel aufhalten, besuchen in der Regel die interne Schule, sofern ihr Gesundheitszustand einen Schulbesuch zulässt.
@@ -225,18 +250,16 @@ a.
 Universitätskinderspital beider Basel:
 1.
 Stundenansatz
-CHF 120
+CHF 120.–;
 2.
-jährliches Kostendach für die gesamte Primarstufe
-CHF 120'000
+jährliches Kostendach für die gesamte Primarstufe CHF 120'000.–;
 b.
 Universitäre Psychiatrische Klinik Basel:
 1.
 Stundenansatz
-CHF 165
+CHF 165.–;
 2.
-jährliches Kostendach für die gesamte Primarstufe
-CHF 100'000
+jährliches Kostendach für die gesamte Primarstufe CHF 100'000.–.
 4
 Die Kosten im Vorjahr werden nach Massgabe der Einwohnerzahl auf die
 Gemeinden verteilt.
@@ -245,6 +268,14 @@ Gemeinden verteilt.
 § 11 *
 
 …
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+6
+
+641.11
 
 § 12
 Übertrittsverfahren
@@ -267,16 +298,7 @@ Vorzeitiger Übertritt in die Primarschule
 1
 Erziehungsberechtigte, welche den Schuleintritt ihres Kindes um 1 Jahr vorverlegen wollen, holen bei der Lehrerin oder dem Lehrer des Kindergartens
 eine schriftliche Empfehlung ein.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-6
-
-641.11
-
 2
-
 Gestützt auf diese oder aufgrund der Abklärung einer vom Kanton anerkannten Fachstelle stellen sie bei der Schulleitung der Primarschule ein schriftliches
 Gesuch für einen vorzeitigen Übertritt ihres Kindes in die Primarschule. *
 3
@@ -291,20 +313,50 @@ zugewiesen wird, erhalten von der Schulleitung der Primarschule einen schriftlic
 § 16 *
 Schulbesuch am Tagesaufenthaltsort
 1
-Erziehungsberechtigte, die ihr Kind die Primarschule anstatt in der Wohngemeinde in der Tagesaufenthaltsgemeinde besuchen lassen möchten, richten
-ein entsprechendes Gesuch an die Schulleitung der Tagesaufenthaltsgemeinde.
+Erziehungsberechtigte, die ihr Kind die Primarschule anstatt in der Wohngemeinde in der Tagesaufenthaltsgemeinde besuchen lassen möchten, stellen
+ein entsprechendes Gesuch an den Gemeinderat der Wohnortgemeinde. *
 2
-Die Schulleitung der Tagesaufenthaltsgemeinde informiert die Gemeinderäte
-der Wohn- und Tagesaufenthaltsgemeinde sowie die Schulleitung der Wohngemeinde über die Bewilligungserteilung. *
+Der Gemeinderat bewilligt das Gesuch, die Primarschule in der Tagesaufenthaltsgemeinde zu besuchen, sofern: *
+a. * in der Wohngemeinde oder am Schulort kein Angebot gemäss § 2 des
+Gesetzes über die familienergänzende Kinderbetreuung vom
+21. Mai 20151) zur Verfügung steht,
+1) SGS 852
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+7
+
+641.11
+
+b. *
+
+das Kind während mindestens der Hälfte einer Arbeitswoche in der Tagesaufenthaltsgemeinde von einer verantwortlichen Person oder Einrichtung betreut wird,
+*
+c.
+die externe Tagesbetreuung der Vereinbarkeit von Familie und Beruf
+dient und
+*
+d.
+die Aufnahme des Kindes nicht die Bildung einer zusätzlichen Klasse erfordert.
 3
-Wird dem Gesuch entsprochen, melden die Erziehungsberechtigten ihr Kind
-bei der Schulleitung ihrer Wohngemeinde ab.
+Der Gemeinderat der Wohnortgemeinde informiert umgehend die Schulleitung der Tagesaufenthaltsgemeinde, sofern in der Wohnortgemeinde oder am
+Schulort kein Angebot gemäss Abs. 2 Bst. a zur Verfügung steht. *
 4
-Das Schulgeld, das die Wohngemeinde an die Tagesaufenthaltsgemeinde
-entrichtet, darf 80% des im Regionalen Schulabkommen festgesetzten Beitrags
-nicht übersteigen, der pro Schuljahr für den ausserkantonalen Besuch der Primarschule erhoben wird.
+Der Gemeinderat klärt gegebenfalls die Bedingungen gemäss Abs. 2 Bst. b–d
+ab. *
 5
-Eine Tagesaufenthaltsgemeinde ist eine Gemeinde, in der ein Kind regelmässig während mindestens der Hälfte einer Arbeitswoche von einer verantwortlichen Person betreut wird. *
+Der Gemeinderat beachtet bei seiner Entscheidung das Wohl des Kindes. *
+6
+Der Gemeinderat der Wohnortgemeinde informiert die Schulleitung der Tagesaufenthalts- und Wohnortgemeinde sowie den Gemeinderat der Tagesaufenthaltsgemeinde über seinen Entscheid. *
+7
+Wird das Gesuch bewilligt, melden die Erziehungsberechtigten ihr Kind bei
+der Schulleitung ihrer Wohnortgemeinde ab. *
+8
+Das Schulgeld, das die Wohngemeinde an die Tagesaufenthaltsgemeinde
+entrichtet, darf 80 % des im Regionalen Schulabkommen festgesetzten Beitrags nicht übersteigen, der pro Schuljahr für den ausserkantonalen Besuch
+der Primarschule erhoben wird. *
 § 16a * Besuch der Spitalschule
 1
 Kinder, die sich länger als 5 Werktage im Universitätskinderspital beider Basel bzw. länger als 3 Werktage in der Universitären Psychiatrischen Klinik Basel aufhalten, besuchen in der Regel die interne Schule, sofern ihr Gesundheitszustand einen Schulbesuch zulässt.
@@ -316,29 +368,27 @@ a.
 Universitätskinderspital beider Basel:
 1.
 Stundenansatz
-CHF 120
+CHF 120.–;
+2.
+jährliches Kostendach für die gesamte Primarstufe CHF 120'000.–;
+b.
+Universitäre Psychiatrische Klinik Basel
+1.
+Stundenansatz
+CHF 165.–;
+2.
+jährliches Kostendach für die gesamte Primarstufe CHF 100'000.–.
+4
+Die Kosten im Vorjahr werden nach Massgabe der Einwohnerzahl auf die
+Gemeinden verteilt.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
 
-7
+8
 
 641.11
-
-2.
-jährliches Kostendach für die gesamte Primarstufe
-CHF 120'000
-Universitäre Psychiatrische Klinik Basel
-1.
-Stundenansatz
-CHF 165
-2.
-jährliches Kostendach für die gesamte Primarstufe
-CHF 100'000
-4
-Die Kosten im Vorjahr werden nach Massgabe der Einwohnerzahl auf die
-Gemeinden verteilt.
-b.
 
 4 Klassenbildung
 4.1 Allgemeine Bestimmungen
@@ -372,15 +422,6 @@ beim Wechsel in die 4. Primarschulklasse durch die Schulleitung überprüft.
 3
 Ausnahmeregelungen werden zwischen dem Schulträger und dem Amt für
 Volksschulen vereinbart. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-8
-
-641.11
-
 § 20a * Klassen mit erweitertem Musikunterricht
 1
 Klassen mit erweitertem Musikunterricht können gebildet werden, wenn die
@@ -392,6 +433,15 @@ Berücksichtigung von Schülerinnen und Schülern der Einführungsklassen
 Die voraussichtliche Zahl der Schülerinnen und Schüler, die nach dem 2. Jahr
 der Einführungsklasse in die 2. Primarklasse eintreten werden, kann bei der
 Bildung der 1. Klassen berücksichtigt werden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+9
+
+641.11
+
 § 21
 Verfahren, Zuständigkeiten
 1
@@ -424,16 +474,7 @@ Schüler oder darunter, ist eine Pensenreduktion vorzunehmen.
 3
 Sinkt die Klassengrösse bei einstufigen Einführungs- oder Kleinklassen auf 7
 Schülerinnen und Schüler, ist eine Pensenreduktion vorzunehmen. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-9
 4
-
 In Einführungs- und Kleinklassen beträgt die maximale Abteilungsgrösse im
 Textilen und im Technischen Gestalten sowie im Musikalischen Grundkurs
 9 Schülerinnen und Schüler. *
@@ -444,20 +485,24 @@ Für Schulen mit 100 oder weniger Schülerinnen und Schülern gelten folgende
 Klassenzahlen: *
 a. * bis 20 Schülerinnen und Schüler
 1 Klasse;
-*
-b.
-21 - 40 Schülerinnen und Schüler
+b. * 21–40 Schülerinnen und Schüler
 2 Klassen;
-c. * 41 - 60 Schülerinnen und Schüler
+c. * 41–60 Schülerinnen und Schüler
 3 Klassen;
-d. * 61 - 80 Schülerinnen und Schüler
-4 Klassen;
-e. * 81 - 100 Schülerinnen und Schüler
-5 Klassen;
 *
-f.
-101 und mehr Schülerinnen und Schüler
-6 Klassen.
+d.
+61–80 Schülerinnen und Schüler
+4 Klassen;
+e. * 81–100 Schülerinnen und Schüler
+5 Klassen;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+10
+f. * 101 und mehr Schülerinnen und Schüler
 2
 ... *
 3
@@ -466,6 +511,8 @@ f.
 …*
 4
 …*
+
+6 Klassen.
 
 5 Unterrichtsorganisation *
 5.1 Allgemeine Bestimmungen *
@@ -477,10 +524,10 @@ f.
 Rhythmisierung des Unterrichts *
 1
 Die Schülerinnen und Schüler erhalten pro Schulwoche Unterricht: *
-a. * im Kindergarten an 5 Vormittagen und 1 bis 2 Nachmittagen;
-b. * in der Primarschule an 5 Vormittagen und 1 bis 3 Nachmittagen.
+a. * im Kindergarten an 5 Vormittagen und 1–2 Nachmittagen;
+b. * in der Primarschule an 5 Vormittagen und 1–3 Nachmittagen.
 2
-Im Kindergarten ist im Anschluss an die Eingangslektion eine andere Rhyth misierung als mit 45-Minuten-Lektionen üblich. *
+Im Kindergarten ist im Anschluss an die Eingangslektion eine andere Rhythmisierung als mit 45-Minuten-Lektionen üblich. *
 3
 An der Primarschule wird der Unterricht mit 45-Minuten-Lektionen sowie am
 Vormittag zusätzlich mit einer Eingangslektion rhythmisiert. *
@@ -492,14 +539,6 @@ ihre Kosten zusätzliche Angebote am Kindergarten und an der Primarschule
 einrichten. *
 2
 Der Besuch dieser Angebote ist für die Schülerinnen und Schüler freiwillig.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-10
-
-641.11
-
 5.2 Kindergarten
 § 29
 Unterrichtsbeginn
@@ -513,17 +552,24 @@ Wöchentliche Unterrichtszeit *
 1
 Die wöchentliche Unterrichtszeit beträgt für Schülerinnen und Schüler: *
 a. * im 1. Kindergartenjahr
-22-23 Lektionen;
+22–23 Lektionen;
 b. * im 2. Kindergartenjahr
-22,5-25 Lektionen.
+22,5–25 Lektionen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+11
+
+641.11
+
 2
+
 Falls die Schülerinnen und Schüler die freiwillige Eingangslektion ganz oder
 teilweise besuchen, erhöht sich ihre wöchentliche Unterrichtszeit: *
 a. * im 1. Kindergartenjahr
 auf bis 26 Lektionen;
-*
-b.
-im 2. Kindergartenjahr
+b. * im 2. Kindergartenjahr
 auf bis 28 Lektionen.
 § 31 *
 Lektionendeputat *
@@ -539,9 +585,7 @@ a. * in der 1. und 2. Klasse
 26 Lektionen;
 b. * in der 3. und 4. Klasse
 29 Lektionen;
-*
-c.
-in der 5. und 6. Klasse
+c. * in der 5. und 6. Klasse
 30 Lektionen.
 2
 Wird der kirchliche Religionsunterricht innerhalb des regulären Stundenplans
@@ -563,15 +607,7 @@ c.
 d.
 6. Klasse
 34 Lektionen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-11
 2
-
 Für mehrstufige Primar- und Kleinklassen gilt die Lektionenzahl der beteiligten Klassenstufe mit dem höchsten Lektionendeputat.
 3
 Die Schulleitung kann für mehrstufige Primar- und Kleinklassen beim Schulrat
@@ -591,7 +627,16 @@ d.
 e.
 6-stufige Klassen
 5 Lektionen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+12
 4
+
 Falls der kirchliche Religionsunterricht ausserhalb des regulären Stundenplans erteilt wird, kann die Schulleitung beim Schulrat für mehrstufige Primarund Kleinklassen folgende Zusatzlektionen beantragen:
 a.
 mehrstufige Klassen mit 1 Fremdsprache
@@ -633,15 +678,7 @@ Dienstes, soweit sie Schulfragen betreffen;
 c.
 die Abklärungen, Beratungen und die entsprechenden Massnahmen der
 logopädischen und vorschulheilpädagogischen Dienste.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-12
 6.2 Kleinklassen, Integrative Schulungsform
-
 § 37
 Einführungsklasse
 1
@@ -650,6 +687,15 @@ Die Einführungsklasse bereitet Schülerinnen und Schüler während 2 Schuljahre
 Sie wird in der Regel als altersgemischte Kleinklasse geführt.
 3
 Der Besuch der Einführungsklasse zählt als 1 Schuljahr.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+13
+
 § 38
 Kleinklasse
 1
@@ -660,10 +706,10 @@ Die Kleinklassen an der Primarschule werden in der Regel als altersgemischte Ler
 § 39
 Integrative Schulungsform in der Primarschule *
 1
-Werden Schülerinnen und Schüler anstatt in einer Kleinklasse im Rahmen der
-Integrativen Schulungsform heilpädagogisch gefördert, so stehen dafür folgende Zusatzlektionen zur Verfügung:
+Werden Schülerinnen und Schüler anstatt in einer Kleinklasse im Rahmen
+der Integrativen Schulungsform heilpädagogisch gefördert, so stehen dafür folgende Zusatzlektionen zur Verfügung:
 a.
-bei 1 oder 2 geförderten Schülerinnen und Schülern in einer Klasse 4 - 6
+bei 1 oder 2 geförderten Schülerinnen und Schülern in einer Klasse 4–6
 Lektionen;
 b.
 für jede weitere geförderte Schülerin und jeden weiteren geförderten
@@ -677,7 +723,7 @@ Bereich
 Der Förderunterricht für Schülerinnen und Schüler mit besonderen Bedürfnissen im schriftsprachlichen und/oder mathematischen Bereich (ehemals Legasthenie und Dyskalkulie) findet in der Regel in einer Gruppe von 2 bis 4 Kindern statt.
 2
 Die Aufnahme des Förderunterrichts setzt eine fachliche Abklärung voraus.
-Für die Abklärung und die Aufnahme des Förderunterrichts ist das Einverständnis der Erziehungsberechtigten nötig.
+Für die Abklärung und die Aufnahme des Förderunterrichts ist das Einver ständnis der Erziehungsberechtigten nötig.
 3
 In besonderen Fällen kann die Schulleitung auf Antrag einer Fachstelle Einzelförderung bewilligen.
 4
@@ -687,13 +733,6 @@ nach oben begrenzen.
 
 …
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-13
 § 42 *
 
 Förderung besonderer kognitiver, musischer oder sportlicher
@@ -701,7 +740,16 @@ Leistungsfähigkeit
 1
 Bei vermuteter besonderer Leistungsfähigkeit von Primarschülerinnen und
 Primarschülern im kognitiven oder musischen Bereich richten die Erziehungsberechtigten ein Gesuch um Abklärung an die Schulleitung, welche das Gesuch nach ihrer Zustimmung an das Amt für Volksschulen weiter leitet.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+14
 2
+
 Das Amt für Volksschulen bestimmt im Einzelfall eine Fachperson oder eine
 Fachstelle mit speziellen Kenntnissen, die mit der Abklärung beauftragt wird.
 Die Kosten der Abklärung trägt der Kanton.
@@ -739,13 +787,14 @@ Die Schulleitung kann im Einzelfall Einzelunterricht bewilligen.
 Die Kurse können im Kindergarten während 2 und anschliessend an der Primarschule während 3 weiterer Schuljahre besucht werden.
 4
 Pro Kurs stehen pro Schulwoche 2 Lektionen zur Verfügung.
-1) GS 35.233, SGS 640.51
+
+1) SGS 640.51
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
 
-14
+15
 
 641.11
 
@@ -757,15 +806,18 @@ der in Gruppen von 2 bis 4 Schülerinnen und Schülern erteilt wird. Die Schulle
 2
 Der Intensivkurs umfasst pro Schulwoche:
 a.
-im Kindergarten: 4 Lektionen;
+im Kindergarten
+4 Lektionen;
 b.
-in der 1. und 2. Klasse der Primarschule: 4 bis 6 Lektionen;
+in der 1. und 2. Klasse der Primarschule
+4 bis 6 Lektionen;
 c.
-in der 3. bis 5. Klasse der Primarschule: 4 bis 8 Lektionen.
+in der 3. bis 5. Klasse der Primarschule
+4 bis 8 Lektionen.
 3
 Er dauert längstens 1 Jahr.
 4
-Im Anschluss an den Intensivkurs können die Schülerinnen und Schüler während 3 Schuljahren Kurse in Deutsch als Zweitsprache besuchen.
+Im Anschluss an den Intensivkurs können die Schülerinnen und Schüler wäh rend 3 Schuljahren Kurse in Deutsch als Zweitsprache besuchen.
 § 46
 Integrationsklassen an der Primarschule
 1
@@ -788,8 +840,7 @@ Kurse zur Vermittlung heimatlicher Sprache und Kultur
 Die Kurse zur Vermittlung heimatlicher Sprache und Kultur werden durch
 Lehrbeauftragte von Konsulaten oder von Institutionen der Erziehungsberechtigten erteilt und verantwortet.
 2
-Der für die Kurse benötigte Schulraum wird den Kursanbieterinnen und
--anbietern unentgeltlich zur Verfügung gestellt. Das nötige Verbrauchsmaterial
+Der für die Kurse benötigte Schulraum wird den Kursanbieterinnen und anbietern unentgeltlich zur Verfügung gestellt. Das nötige Verbrauchsmaterial
 wird von der Schule gratis abgegeben. Die übrigen Kosten, insbesondere die
 Entschädigung der Lehrbeauftragten, sind von den Konsulaten oder den Erziehungsberechtigten zu tragen. *
 3
@@ -802,7 +853,7 @@ Stimme teilnehmen.
 
 GS 34.0947
 
-15
+16
 
 641.11
 
@@ -862,7 +913,7 @@ die Arbeit der Schulleitung.
 
 GS 34.0947
 
-16
+17
 
 641.11
 
@@ -871,13 +922,13 @@ Durchführung
 1
 Die Schülerinnen und Schüler, Erziehungsberechtigten, das nichtunterrichtende Schulpersonal, die Behörden und die abnehmenden Schulen und Institutionen werden in angemessener Form in die interne Evaluation einbezogen.
 2
-Die Schulleitung führt die interne Evaluation im Auftrag des Schulrates durch.
+Die Schulleitung führt die interne Evaluation im Auftrag des Schulrats durch.
 3
 Das System der internen Evaluation wird im Rahmen des Schulprogramms
 durch die Schulleitung in Zusammenarbeit mit dem Lehrerinnen- und Lehrerkonvent festgelegt.
 4
 Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des
-Schulrates aus und setzt vom Schulrat beschlossene Massnahmen um.
+Schulrats aus und setzt vom Schulrat beschlossene Massnahmen um.
 7.3 Externe Evaluation
 § 52
 Zielsetzung
@@ -919,7 +970,7 @@ die Integration der Genderthematik als Querschnittsaufgabe.
 
 GS 34.0947
 
-17
+18
 
 641.11
 
@@ -947,12 +998,15 @@ Gründe vorliegen.
 2
 Für die Bewilligung von Beurlaubungen sind zuständig:
 a.
-die Klassenlehrerin oder der Klassenlehrer bis zu 1 Tag;
+bis zu 1 Tag
+die Klassenlehrerin oder der Klassenlehrer;
 b.
-die Schulleitung ab 1 Tag bis zu 2 Wochen sowie bei der Verlängerung
-von Wochenenden oder Ferien;
+ab 1 Tag bis zu 2 Wochen sowie bei der Verlängerung von
+Wochenenden oder Ferien
+die Schulleitung;
 c.
-der Schulrat auf Antrag der Schulleitung bei mehr als 2 Wochen.
+bei mehr als 2 Wochen
+der Schulrat auf Antrag der Schulleitung,
 3
 Die Schulleitung sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent
 für eine einheitliche Praxis innerhalb der Schule.
@@ -967,7 +1021,7 @@ Schülerinnen und Schüler können aus triftigen Gründen vom Besuch einzelner B
 
 GS 34.0947
 
-18
+19
 
 641.11
 
@@ -998,14 +1052,14 @@ Aufgaben des Lehrerinnen- und Lehrerkonvents
 1
 Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
 a.
-er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung;
+Er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung.
 b.
-er arbeitet unter der Federführung der Schulleitung das Schulprogramm
-und schulinterne Erlasse aus;
+Er arbeitet unter der Federführung der Schulleitung das Schulprogramm
+und schulinterne Erlasse aus.
 c.
-er wählt die Lehrerinnen- und Lehrervertretung im Schulrat;
+Er wählt die Lehrerinnen- und Lehrervertretung im Schulrat.
 d.
-er nimmt zu wichtigen Fragen der Schule Stellung.
+Er nimmt zu wichtigen Fragen der Schule Stellung.
 § 62
 Geschäftsordnung des Lehrerinnen- und Lehrerkonvents
 1
@@ -1020,7 +1074,7 @@ weitere Rechte und Pflichten der Mitglieder;
 
 GS 34.0947
 
-19
+20
 
 641.11
 
@@ -1040,20 +1094,21 @@ Amtsauftrag
 1
 Die Schulleitungen haben folgenden Auftrag:
 a.
-sie sind für die pädagogischen, personellen, organisatorischen und
-administrativen Belange ihrer Schulen zuständig;
+Sie sind für die pädagogischen, personellen, organisatorischen und
+administrativen Belange ihrer Schulen zuständig.
 b.
-sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
+Sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen.
 c.
-sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler an wichtigen Entscheidungsprozessen ihrer Schulen;
+Sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und
+Schüler an wichtigen Entscheidungsprozessen ihrer Schulen.
 d.
-sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen;
+Sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen.
 e.
-sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
+Sie arbeiten mit den kommunalen und kantonalen Stellen und Behörden
 zusammen.
 2
 Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem
-nichtunterrichtenden Schulpersonal in personellen, organisatorischen und
+nicht unterrichtenden Schulpersonal in personellen, organisatorischen und
 administrativen Fragen weisungsbefugt.
 3
 Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
@@ -1075,7 +1130,7 @@ Im Übrigen konstituiert sich die Schulleitung selbst.
 
 GS 34.0947
 
-20
+21
 
 641.11
 
@@ -1084,51 +1139,51 @@ Pflichtenheft
 1
 Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
 a.
-sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume
-zu;
+Sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume
+zu.
 b.
-sie genehmigt die Stundenpläne;
+Sie genehmigt die Stundenpläne,
 c.
-sie besucht die Lehrerinnen und Lehrer im Unterricht;
+Sie besucht die Lehrerinnen und Lehrer im Unterricht.
 d.
-sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt
-die Personalakten;
+Sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt
+die Personalakten.
 e.
-sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf;
+Sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf.
 f.
-sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das
-Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung;
+Sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das
+Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung.
 g.
-sie führt im Auftrag des Schulrates die interne Evaluation der Schule
-durch;
+Sie führt im Auftrag des Schulrates die interne Evaluation der Schule
+durch.
 h.
-sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen Evaluation um;
+Sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen Evaluation um.
 i.
-sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und
-Mentoren bei;
+Sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und
+Mentoren bei.
 j.
-sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht;
+Sie bewilligt Reisen, Lager, Schulverlegungen und weiteren Spezialunterricht.
 k.
-sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten
-in Schulfragen;
+Sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten
+in Schulfragen.
 l.
-sie sorgt zusammen mit den zuständigen Fachstellen für die Integration
-von Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen;
-m. sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen
-und Anlässen beurlauben;
+Sie sorgt zusammen mit den zuständigen Fachstellen für die Integration
+von Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen.
+m. Sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen
+und Anlässen beurlauben.
 n.
-sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
+Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
 einheitliche Beurlaubungspraxis für Schülerinnen und Schüler innerhalb
-der Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab;
+der Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab.
 o.
-sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
-einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern;
+Sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
+einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern.
 p.
-sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle;
+Sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle.
 q.
-sie leitet das Sekretariat der Schule;
+Sie leitet das Sekretariat der Schule.
 r.
-sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
+Sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
 Busse gegenüber den Erziehungsberechtigten.
 2
 Der Aufgabenkatalog kann nach den Bedürfnissen der Schulen ergänzt werden.
@@ -1137,7 +1192,7 @@ Der Aufgabenkatalog kann nach den Bedürfnissen der Schulen ergänzt werden.
 
 GS 34.0947
 
-21
+22
 
 641.11
 
@@ -1146,17 +1201,16 @@ Schulleitungskonferenz
 1
 Die Schulleitungen der Primarstufe sowie die Schulleitungen der Sonderschuleinrichtungen bilden eine Schulleitungskonferenz.
 2
-Die Schulleitungen der Sonderschulen und Einrichtungen der Sonderschulung
-geniessen ein permanentes Gastrecht.
+Die Schulleitungen der Sonderschulen und Einrichtungen der Sonderschulung geniessen ein permanentes Gastrecht.
 3
 Sie dient der Zusammenarbeit und der Orientierung der Schulleitungen zu geplanten und laufenden Aktivitäten und hat folgende Aufgaben:
 a.
-sie nimmt zuhanden der Bildungs-, Kultur- und Sportdirektion zu allen die
-Primarstufe betreffenden Erlassen Stellung;
+Sie nimmt zuhanden der Bildungs-, Kultur- und Sportdirektion zu allen die
+Primarstufe betreffenden Erlassen Stellung.
 b.
-sie wählt einen Konferenzvorstand, der aus maximal 7 Mitgliedern besteht. Dabei beachtet sie eine regional angemessene Vertretung in Anlehnung an die Sekundarschulkreise;
+Sie wählt einen Konferenzvorstand, der aus maximal 7 Mitgliedern besteht. Dabei beachtet sie eine regional angemessene Vertretung in Anlehnung an die Sekundarschulkreise.
 c.
-sie erlässt eine Geschäftsordnung, welche durch den Präsidialausschuss
+Sie erlässt eine Geschäftsordnung, welche durch den Präsidialausschuss
 der Schulleitungskonferenzen im Amt für Volksschulen genehmigt wird,
 wobei mindestens 4 Konferenzen im Jahr vorgesehen sind.
 4
@@ -1164,36 +1218,36 @@ Eine Vertretung des Amtes für Volksschulen nimmt an den Konferenzen teil.
 5
 Der Konferenzvorstand hat folgende Aufgaben:
 a.
-er orientiert die Schulleitungen über geplante und laufende Aktivitäten und
-unterstützt sie in Zusammenarbeit mit dem Amt für Volksschulen bei der
-operativen Unsetzung des Bildungsauftrags;
+Er orientiert die Schulleitungen über geplante und laufende Aktivitäten
+und unterstützt sie in Zusammenarbeit mit dem Amt für Volksschulen bei
+der operativen Unsetzung des Bildungsauftrags.
 b.
-er bestimmt ein Präsidium aus maximal 3 seiner Vorstandsmitglieder;
+Er bestimmt ein Präsidium aus maximal 3 seiner Vorstandsmitglieder.
 c.
-er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zu Lasten des Kantons zu.
+Er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zu Lasten des Kantons zu.
 9.2 Schulrat
 § 67
 Aufgaben
 1
 Der Schulrat hat insbesondere folgende Aufgaben:
 a.
-er verabschiedet das Budget und die Abrechnung der Schule zuhanden
-des Gemeinderates;
+Er verabschiedet das Budget und die Abrechnung der Schule zuhanden
+des Gemeinderats.
 b.
-er legt auf Antrag der Schulleitung deren Organisation fest;
+Er legt auf Antrag der Schulleitung deren Organisation fest.
 c.
-er unterstützt die Lehrkräfte in ihrem Auftrag.
+Er unterstützt die Lehrkräfte in ihrem Auftrag.
 § 68
 Vertretung der Lehrerinnen und Lehrer
 1
-Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1 bis
-2 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wieder wahl ist möglich.
+Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1–2 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wiederwahl ist
+möglich.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
 
-22
+23
 
 641.11
 
@@ -1229,7 +1283,8 @@ die inhaltliche Verantwortung und Mitwirkung bei der Aus- und Weiterbildung der 
 g.
 die Antragsstellung zu Lehrmitteln und Lehrplänen zu Handen des Bildungsrates;
 h.
-die Koordination der Inhalte der Schulfächer, der fachübergreifenden Themen und der überfachlichen Kompetenzen;
+die Koordination der Inhalte der Schulfächer, der fachübergreifenden
+Themen und der überfachlichen Kompetenzen;
 i.
 die Koordination der kantonalen Leistungstests (Checks) und die Durchführung der Übertrittsprüfung;
 j.
@@ -1249,7 +1304,7 @@ Förderung;
 
 GS 34.0947
 
-23
+24
 
 641.11
 
@@ -1305,12 +1360,11 @@ Versetzung in eine andere Klasse;
 d. * Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8
 Wochen für Schülerinnen und Schüler der Primarschule mit gleichzeitiger
 Information der Kindes- und Erwachsenenschutzbehörde.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
 
-24
+25
 
 641.11
 
@@ -1322,11 +1376,13 @@ a.
 Der befristete Schulausschluss mittels Besuch von TimeOut bedarf der
 vorgängigen Kostengutsprache durch den Gemeinderat der Wohngemeinde der Schülerin oder des Schülers.
 b.
-Die Tagespauschale von TimeOut zu Lasten der Gemeinde beträgt
-160 Fr. Sie wird gemäss Rechenlegung zweier Jahre periodisch überprüft.
+Die Tagespauschale von TimeOut zulasten der Gemeinde beträgt CHF
+160.–. Sie wird gemäss Rechenlegung zweier Jahre periodisch überprüft.
 c.
-Die Transportkosten zum TimeOut gehen zu Lasten der Erziehungsberechtigten. Sie können von der Gemeinde mitgetragen werden.
-d. * Zur Sicherstellung der angemessenen Betreuung und Beschäftigung der
+Die Transportkosten zum TimeOut gehen zulasten der Erziehungsberechtigten. Sie können von der Gemeinde mitgetragen werden.
+*
+d.
+Zur Sicherstellung der angemessenen Betreuung und Beschäftigung der
 Schülerin oder des Schülers mit dem Ziel der Wiedereingliederung hört
 der Schulrat vorgängig die Kindes- und Erwachsenenschutzbehörde an.
 2
@@ -1340,38 +1396,42 @@ Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin
 oder des Schülers, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebs festgesetzt.
 § 72c * Rechtliches Gehör
 1
-Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 71 Absatz 1 Buchstaben d-h, § 72 und § 72a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel
-mündlich.
+Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 71 Abs. 1 Bst. d–h, § 72 und § 72a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
 2
 Vor der Verfügung von Disziplinarmassnahmen durch die Schulleitung und
 den Schulrat gemäss § 72 und § 72a sind auch die Erziehungsberechtigten anzuhören.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-25
 11 Schlussbestimmungen
-
 § 73
 Aufhebung bisherigen Rechts
 1
 Mit dieser Verordnung werden aufgehoben:
 a.
-Verordnung vom 22. Februar 2000 1) über die Ausrichtung von Staatsbeiträgen an die Kosten des Privatschulbesuchs;
+Verordnung vom 22. Februar 20001) über die Ausrichtung von Staatsbeiträgen an die Kosten des Privatschulbesuchs;
+1) GS 33.1153
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+26
+
+641.11
+
 b.
-Schulordnung vom 4. Dezember 1984 2) für die Volksschulen und IVSonderschulen;
-c.
-Reglement vom 14. März 20003) über die Bildung von Klassen, Kursen
+
+Schulordnung vom 4. Dezember 19842) für die Volksschulen und IVSonderschulen;
+Reglement vom 14. März 2000 3) über die Bildung von Klassen, Kursen
 und Abteilungen an den Volksschulen (Klassenbildungsreglement);
-d.
-Verordnung vom 3. Juli 1973 4) über die Behandlung von Sprachgebrechen;
-e.
+Verordnung vom 3. Juli 19734) über die Behandlung von Sprachgebrechen;
 Reglement vom 6. Januar 19395) betreffend die Lehrvikariate;
+Regierungsratverordnung vom 8. Mai 19846) über die Pflichten und Rechte der Kindergarteninspektorin.
+
+c.
+d.
+e.
 f.
-Regierungsratverordnung vom 8. Mai 1984 6) über die Pflichten und Rechte der Kindergarteninspektorin.
+
 § 73a * Übergangsbestimmung zur Änderung vom 16. August 2011
 1
 Für das Schuljahr 2011/2012 gelten die §§ 8, 9, 13 und 31 in der Fassung
@@ -1380,15 +1440,17 @@ vom 13. Mai 20037), § 30 in der Fassung vom 10. Januar 20068).
 1
 An Primarschulen (inkl. Kleinklassen) mit umfassenden Blockzeiten beträgt
 die
-wöchentliche Unterrichtszeit
+wöchentliche Unterrichtszeit:
 a.
-im Schuljahr 2012/13 in der 4. und 5. Klasse: 26 bis 27 Lektionen;
+im Schuljahr 2012/13 in der 4. und 5. Klasse
+26–27 Lektionen;
 b.
-im Schuljahr 2013/14 in der 5. Klasse: 26 bis 27 Lektionen.
+im Schuljahr 2013/14 in der 5. Klasse
+26–27 Lektionen.
 2
 An Primarschulen (inkl. Kleinklassen) ohne umfassende Blockzeiten beträgt
 die
-wöchentliche Unterrichtszeit ohne Religionsunterricht
+wöchentliche Unterrichtszeit ohne Religionsunterricht:
 a.
 im Schuljahr 2012/13 in der 4. Klasse mindestens 25 Lektionen und in der
 5. Klasse mindestens 26 Lektionen;
@@ -1396,10 +1458,18 @@ b.
 im Schuljahr 2013/14 in der 5. Klasse mindestens 26 Lektionen.
 3
 An Schulen mit oder ohne umfassende Blockzeiten beträgt die wöchentliche
-Lektionenzahl, einschliesslich Abteilungsunterricht,
+Lektionenzahl, einschliesslich Abteilungsunterricht:
 a.
-im Schuljahr 2012/13 für die 4. und 5. Klasse: 31 Lektionen;
-1)
+im Schuljahr 2012/13 für die 4. und 5. Klasse
+31 Lektionen;
+b.
+im Schuljahr 2013/14 für die 5. Klasse
+31 Lektionen.
+§ 74
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. August 2003 in Kraft.
+
 2)
 3)
 4)
@@ -1408,30 +1478,13 @@ im Schuljahr 2012/13 für die 4. und 5. Klasse: 31 Lektionen;
 7)
 8)
 
-GS 33.1153, SGS 640.44
-GS 28.776, SGS 642.11
-GS 33.1187, SGS 642.111
-GS 25.157, SGS 645.31
-GS 18.281, SGS 646.13
-GS 28.547, SGS 647.33
+GS 28.776
+GS 33.1187
+GS 25.157
+GS 18.281
+GS 28.547
 GS 34.947
 GS 35.857
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-26
-b.
-
-im Schuljahr 2013/14 für die 5. Klasse: 31 Lektionen.
-
-§ 74
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. August 2003 in Kraft.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2676,6 +2729,16 @@ aufgehoben
 
 GS 2016.036
 
+19.12.2017
+
+01.01.2018
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2017.088
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
@@ -2683,6 +2746,253 @@ GS 34.0947
 641.11
 
 30
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+19.12.2017
+
+01.01.2018
+
+§ 10 Abs. 2
+
+geändert
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 10 Abs. 2, lit. a.
+
+eingefügt
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 10 Abs. 2, lit. b.
+
+eingefügt
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 10 Abs. 2, lit. c.
+
+eingefügt
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 10 Abs. 2, lit. d.
+
+eingefügt
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 10 Abs. 3
+
+geändert
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 10 Abs. 4
+
+geändert
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 10 Abs. 5
+
+geändert
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 10 Abs. 6
+
+eingefügt
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 10 Abs. 7
+
+eingefügt
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 10 Abs. 8
+
+eingefügt
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 16 Abs. 1
+
+geändert
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 16 Abs. 2
+
+geändert
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 16 Abs. 2, lit. a.
+
+eingefügt
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 16 Abs. 2, lit. b.
+
+eingefügt
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 16 Abs. 2, lit. c.
+
+eingefügt
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 16 Abs. 2, lit. d.
+
+eingefügt
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 16 Abs. 3
+
+geändert
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 16 Abs. 4
+
+geändert
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 16 Abs. 5
+
+geändert
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 16 Abs. 6
+
+eingefügt
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 16 Abs. 7
+
+eingefügt
+
+GS 2017.088
+
+19.12.2017
+
+01.01.2018
+
+§ 16 Abs. 8
+
+eingefügt
+
+GS 2017.088
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+31
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2865,7 +3175,97 @@ totalrevidiert
 
 GS 35.857
 
+§ 10 Abs. 1
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.088
+
 § 10 Abs. 2
+
+02.12.2008
+
+01.02.2009
+
+geändert
+
+GS 36.846
+
+§ 10 Abs. 2
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.088
+
+§ 10 Abs. 2, lit. a.
+
+19.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.088
+
+§ 10 Abs. 2, lit. b.
+
+19.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.088
+
+§ 10 Abs. 2, lit. c.
+
+19.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.088
+
+§ 10 Abs. 2, lit. d.
+
+19.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.088
+
+§ 10 Abs. 3
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.088
+
+§ 10 Abs. 4
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.088
+
+§ 10 Abs. 5
 
 02.12.2008
 
@@ -2877,13 +3277,43 @@ GS 36.846
 
 § 10 Abs. 5
 
-02.12.2008
+19.12.2017
 
-01.02.2009
+01.01.2018
 
 geändert
 
-GS 36.846
+GS 2017.088
+
+§ 10 Abs. 6
+
+19.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.088
+
+§ 10 Abs. 7
+
+19.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.088
+
+§ 10 Abs. 8
+
+19.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.088
 
 § 10a
 
@@ -2945,7 +3375,114 @@ totalrevidiert
 
 GS 35.857
 
+§ 16 Abs. 1
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.088
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+32
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 16 Abs. 2
+
+02.12.2008
+
+01.02.2009
+
+geändert
+
+GS 36.846
+
+§ 16 Abs. 2
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.088
+
+§ 16 Abs. 2, lit. a.
+
+19.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.088
+
+§ 16 Abs. 2, lit. b.
+
+19.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.088
+
+§ 16 Abs. 2, lit. c.
+
+19.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.088
+
+§ 16 Abs. 2, lit. d.
+
+19.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.088
+
+§ 16 Abs. 3
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.088
+
+§ 16 Abs. 4
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.088
+
+§ 16 Abs. 5
 
 02.12.2008
 
@@ -2957,13 +3494,43 @@ GS 36.846
 
 § 16 Abs. 5
 
-02.12.2008
+19.12.2017
 
-01.02.2009
+01.01.2018
 
 geändert
 
-GS 36.846
+GS 2017.088
+
+§ 16 Abs. 6
+
+19.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.088
+
+§ 16 Abs. 7
+
+19.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.088
+
+§ 16 Abs. 8
+
+19.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.088
 
 § 16a
 
@@ -3074,23 +3641,6 @@ GS 38.0192
 geändert
 
 GS 35.857
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-31
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 25 Abs. 1
 
@@ -3261,6 +3811,23 @@ GS 38.0192
 geändert
 
 GS 35.857
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+33
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 26 Abs. 1, lit. 2.
 
@@ -3502,23 +4069,6 @@ Titel geändert
 
 GS 38.0192
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-32
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 31 Abs. 1
 
 18.06.2013
@@ -3688,6 +4238,23 @@ GS 37.661
 geändert
 
 GS 37.661
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+34
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 39
 
