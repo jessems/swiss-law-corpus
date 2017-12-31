@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "621"
 title: "Steuerverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/2921/show_as_json"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/3169/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9794"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung
 
 (StV)
 
-vom 12.12.2000 (Stand 01.01.2017)
+vom 12.12.2000 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -128,24 +128,11 @@ beschliesst:
 
 <sup>2</sup> Das Finanzdepartement erlässt Richtlinien zu den behinderungsbedingten Kosten unter Berücksichtigung der entsprechenden Vollzugsbestimmungen des Bundesrechts.
 
-###### § 12b \* Aus- und Weiterbildungskosten
+###### § 12b \* …
 
-<sup>1</sup> Die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der Umschulungskosten, sind bis zum Gesamtbetrag von 12 000 Franken abziehbar, sofern
+###### § 12c \* …
 
-- a. ein erster Abschluss auf der Sekundarstufe II vorliegt oder
-- b. das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis zum ersten Abschluss auf der Sekundarstufe II handelt.
-
-###### § 12c \* Gewinne aus Lotterien
-
-<sup>1</sup> Die einzelnen Gewinne bis zu einem Betrag von 1000 Franken aus Lotterien oder lotterieähnlichen Veranstaltungen sind steuerfrei.
-
-<sup>2</sup> Von den einzelnen Gewinnen aus Lotterien oder lotterieähnlichen Veranstaltungen werden 5 Prozent, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen.
-
-###### § 12d \* Sold der Milizfeuerwehrleute
-
-<sup>1</sup> Der Sold der Milizfeuerwehrleute für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr, namentlich Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenabwehr, Elementarschadenbewältigung und dergleichen, ist bis zum Betrag von jährlich 5000 Franken steuerfrei.
-
-<sup>2</sup> Zu versteuern sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt.
+###### § 12d \* …
 
 ###### § 13 Berechnung des Zweitverdienerabzugs
 
@@ -163,9 +150,9 @@ beschliesst:
 
 <sup>1</sup> Bei getrennter Besteuerung der Eltern werden der Versicherungsabzug für Kinder nach § 40 Absatz 1g StG, der Kinderabzug nach § 42 Absatz 1a StG und der steuerfreie Betrag nach § 52 Absatz 1c StG hälftig geteilt, wenn das Kind unter gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge nach § 40 Absatz 1c StG für das Kind geltend gemacht werden.
 
-###### § 14b \* Kinderbetreuungskosten
+###### § 14b \* Kosten für die Drittbetreuung von Kindern \*
 
-<sup>1</sup> Erfüllen beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 1000 Franken für die eigene Betreuung abziehen; der Abzug erhöht sich auf höchstens 3350 Franken für Fremdbetreuungskosten, die infolge Berufstätigkeit der steuerpflichtigen Person entstehen. Eine andere Aufteilung der Fremdbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Fremdbetreuungskosten beider Elternteile zusammen mehr als 4700 Franken, werden die Abzüge im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt.
+<sup>1</sup> Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 500 Franken für die eigene Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 2850 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 4700 Franken, werden die Abzüge der Elternteile im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt. \*
 
 ###### § 15 Geschäftsjahr
 
@@ -489,11 +476,16 @@ G 2000 430
 | § 12 | 07.12.2004 | 01.01.2005 | geändert | G 2004 580 |
 | § 12a | 07.12.2004 | 01.01.2005 | eingefügt | G 2004 580 |
 | § 12b | 03.03.2015 | 01.01.2016 | eingefügt | G 2015 89 |
+| § 12b | 14.03.2017 | 01.01.2018 | aufgehoben | G 2017-051 |
 | § 12c | 03.03.2015 | 01.01.2016 | eingefügt | G 2015 89 |
+| § 12c | 14.03.2017 | 01.01.2018 | aufgehoben | G 2017-051 |
 | § 12d | 03.03.2015 | 01.01.2015 | eingefügt | G 2015 89 |
+| § 12d | 14.03.2017 | 01.01.2018 | aufgehoben | G 2017-051 |
 | § 13 Abs. 3 | 01.12.2006 | 01.01.2007 | geändert | G 2006 377 |
 | § 14a | 08.06.2010 | 01.01.2011 | eingefügt | G 2010 101 |
 | § 14b | 08.06.2010 | 01.01.2011 | eingefügt | G 2010 101 |
+| § 14b | 14.03.2017 | 01.01.2018 | Titel geändert | G 2017-051 |
+| § 14b Abs. 1 | 14.03.2017 | 01.01.2018 | geändert | G 2017-051 |
 | § 19 | 03.04.2007 | 01.01.2007 | aufgehoben | G 2007 42 |
 | § 20 | 03.04.2007 | 01.01.2007 | aufgehoben | G 2007 42 |
 | Titel 1.2.4 | 07.12.2004 | 01.01.2005 | eingefügt | G 2004 580 |
@@ -570,6 +562,11 @@ G 2000 430
 | 15.11.2016 | 01.01.2017 | § 33 Abs. 1 | geändert | G 2016-51 |
 | 15.11.2016 | 01.01.2017 | § 33 Abs. 2 | geändert | G 2016-51 |
 | 15.11.2016 | 01.01.2017 | § 33 Abs. 3 | aufgehoben | G 2016-51 |
+| 14.03.2017 | 01.01.2018 | § 12b | aufgehoben | G 2017-051 |
+| 14.03.2017 | 01.01.2018 | § 12c | aufgehoben | G 2017-051 |
+| 14.03.2017 | 01.01.2018 | § 12d | aufgehoben | G 2017-051 |
+| 14.03.2017 | 01.01.2018 | § 14b | Titel geändert | G 2017-051 |
+| 14.03.2017 | 01.01.2018 | § 14b Abs. 1 | geändert | G 2017-051 |
 
 [^1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 645
