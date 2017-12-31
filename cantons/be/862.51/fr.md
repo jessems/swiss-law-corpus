@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.51"
 title: "Verordnung über die Betreuung und Pflege von Personen in Heimen und privaten Haushalten"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/101922/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/101924/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19810"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les foyers et les ménages privés prenant en charge des personnes
 tributaires de soins (Ordonnance sur les foyers, OFoy)
-du 18.09.1996 (état au 01.01.2017)
+du 18.09.1996 (état au 01.01.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 65 de la loi du 11 juin 2001 sur l'aide sociale (loi sur l'aide sociale,
@@ -35,23 +35,18 @@ Art. 2
 Définitions
 1. Foyer
 1
-Est réputé foyer tout établissement de droit privé ou de droit public, ou toute
-division le composant, qui accueille en mode résidentiel des pensionnaires
-auxquels il offre logement, nourriture, prise en charge et soins.
-2
+Est réputé foyer tout établissement, ou toute division le composant, qui accueille en mode résidentiel des pensionnaires auxquels il offre, en plus du logement et de la nourriture, au moins une des prestations suivantes: *
+a*
+b*
+c*
+d*
 
-Les dispositions sur les foyers s'appliquent également aux communautés prenant en charge des personnes tributaires de soins, quel que soit le nombre de
-ces dernières et pour autant que les logements soient mis à disposition par un
-organe responsable de l'exploitation de la communauté.
-Art. 3
-2. Ménage privé
-1
-Est réputé ménage privé tout ménage d'une famille, d'un individu ou d'une
-communauté de type familial.
-2
-
-Les ménages privés prenant en charge et soignant plus de trois pensionnaires sont soumis aux dispositions régissant les foyers.
 1)
+
+prise en charge d’enfants et d’adolescents nécessitant un soutien en raison d’un handicap ou d’autres besoins particuliers;
+prise en charge d’adultes ayant besoin de soutien en raison d’un handicap;
+prise en charge d’adultes ayant besoin de soutien en raison d’une addiction ou de problèmes psychosociaux;
+prise en charge de personnes tributaires de soins.
 
 RSB 860.1
 * Tableaux des modifications à la fin du document
@@ -61,6 +56,18 @@ RSB 860.1
 
 2
 
+2
+
+Les dispositions sur les foyers s'appliquent également aux communautés prenant en charge des personnes tributaires d’au moins une des prestations citées à l’alinéa 1, quel que soit le nombre de pensionnaires et pour autant que
+les logements soient mis à disposition par un organe responsable de l'exploitation de la communauté. *
+Art. 3
+2. Ménage privé
+1
+Est réputé ménage privé tout ménage d'une famille, d'un individu ou d'une
+communauté de type familial.
+2
+
+Les ménages privés prenant en charge et soignant plus de trois pensionnaires sont soumis aux dispositions régissant les foyers.
 Art. 4 *
 Exceptions
 1
@@ -85,8 +92,12 @@ aux personnes prises en charge et soignées par des membres de leur famille ou p
 Art. 5
 Autorisation obligatoire
 1
-Quiconque entend exploiter un foyer et prendre en charge des personnes tributaires de soins ou accueillir de telles personnes dans un ménage privé doit
-être titulaire d'une autorisation.
+Quiconque entend exploiter un foyer au sens de l’article 2, alinéa 1 ou accueillir des personnes tributaires d’au moins une des prestations citées à l’article 2, alinéa 1 dans un ménage privé doit être titulaire d'une autorisation. *
+
+3
+
+862.51
+
 Art. 6
 Autorités délivrant les autorisations
 1
@@ -107,10 +118,6 @@ pour l'obtention d'une autorisation d'exercer selon la procédure ordinaire. *
 4
 
 Elle peut mandater des tiers pour procéder à cet examen. *
-
-3
-
-862.51
 
 5
 
@@ -137,6 +144,18 @@ Si l'autorisation est délivrée à une personne physique, celle-ci assume la re
 3
 
 L'autorisation peut également être délivrée à deux personnes physiques assumant conjointement la responsabilité du foyer.
+1)
+2)
+3)
+
+RS 832.1
+Ancien alinéa 4
+Ancien alinéa 5
+
+862.51
+
+4
+
 4
 
 Les personnes morales doivent prouver que la responsabilité du foyer a été
@@ -158,18 +177,6 @@ formation équivalente. *
 Lorsque la taille du foyer, son offre de prestations ou les besoins spécifiques
 de ses pensionnaires le requièrent, l'autorité délivrant les autorisations peut
 exiger que les responsables du foyer accomplissent une formation complémentaire ou spécialisée.
-1)
-2)
-3)
-
-RS 832.1
-Ancien alinéa 4
-Ancien alinéa 5
-
-862.51
-
-4
-
 4
 
 Les personnes dirigeant un foyer pour enfants ou un foyer pour adolescents
@@ -198,7 +205,14 @@ L'assistance médicale doit être assurée par un médecin lié au foyer par voi
 contractuelle.
 2
 
+1)
+
 Les pensionnaires disposent en principe du libre choix du médecin. *
+Ancien alinéa 4
+
+5
+
+862.51
 
 3
 
@@ -224,14 +238,6 @@ doivent être respectées.
 
 Il est possible, dans des circonstances particulières, de déroger à ces normes
 dans les vieux bâtiments, pour autant que les locaux collectifs mis à la disposition des pensionnaires soient suffisamment grands et adaptés à leurs besoins.
-1)
-
-Ancien alinéa 4
-
-5
-
-862.51
-
 5
 
 Les dispositions de la police du feu, de la police des denrées alimentaires, de
@@ -258,6 +264,11 @@ structure dirigeante et l'organisation du foyer.
 
 L'autorité délivrant les autorisations peut édicter des directives concernant les
 exigences minimales posées aux programmes d'exploitation. *
+
+862.51
+
+6
+
 Art. 13
 7. Demande d'autorisation
 1
@@ -265,34 +276,26 @@ La demande d'autorisation doit être accompagnée de tous les renseignements et 
 conditions décrites aux articles 7 à 12 sont remplies, en particulier en ce qui
 concerne
 a
-b
-c
-d*
-e
-f
-g
-h
-i*
 
 l'emplacement du foyer, le bâtiment l'abritant et les installations dont il est
 doté (plans, indications sur le taux d'occupation et l'affectation des locaux);
+b
 le programme d'exploitation;
+c
 le nombre de places d'accueil;
-l'identité, l'état de santé, la formation et les activités professionnelles de la
+d * l'identité, l'état de santé, la formation et les activités professionnelles de la
 personne désirant assumer la responsabilité du foyer, ainsi que l'organisation de la suppléance;
+e
 l'effectif du personnel, sa formation et son affectation (organigramme, plan
 du personnel);
+f
 le système de l'assistance médicale et pharmaceutique;
+g
 le système de ravitaillement;
+h
 l'organe compétent pour traiter les plaintes.
-l'assistance spirituelle des pensionnaires.
-
-862.51
-
-6
-
+i * l'assistance spirituelle des pensionnaires.
 2
-
 Les foyers ayant présenté une demande de subvention de construction ou
 d'exploitation doivent ajouter au dossier de demande des indications sur
 a
@@ -318,6 +321,11 @@ lorsqu'il y a projet de construction. *
 2
 
 Pour les foyers pour enfants et adolescents, l'autorité doit également consulter l'Office des mineurs. *
+
+7
+
+862.51
+
 Art. 15
 
 Ménages privés
@@ -339,11 +347,6 @@ des pensionnaires.
 4
 
 Les ménages privés tiennent compte des dispositions de l'article 11 concernant la grandeur des locaux.
-
-7
-
-862.51
-
 Art. 16
 2. Demande d'autorisation
 1
@@ -376,7 +379,10 @@ articles 7 à 12 ou à l'article 15 sont réunies.
 
 …*
 
+862.51
 3
+
+8
 
 L'autorisation contient les charges requises dans chaque cas particulier.
 
@@ -398,11 +404,6 @@ Art. 20
 Autorisation provisoire
 1
 L'autorité peut délivrer une autorisation provisoire assortie de charges. *
-
-862.51
-
-8
-
 2
 
 L'autorisation provisoire devient définitive une fois que l'autorité compétente
@@ -434,6 +435,11 @@ de disparition.
 Le contrat conclu avec la nouvelle personne responsable du foyer ainsi que la
 preuve que celle-ci est à même d'assumer cette tâche au sens de l'article 8
 doivent être soumis à l'autorité délivrant l'autorisation.
+
+9
+
+862.51
+
 3
 
 L'autorité délivrant l'autorisation doit donner son accord quant au successeur
@@ -446,28 +452,23 @@ par écrit à l'autorité qui a délivré l'autorisation toute modification des 
 régissant l'octroi de cette dernière.
 2
 
-a
-b
-c
-d
-e
-f
-
 Doivent notamment être annoncés
+
+a
+
 tout changement dans le personnel responsable de la prise en charge et
 des soins,
+b
 toute modification du programme d'exploitation,
+c
 toute sous-dotation en personnel par rapport à l'effectif minimal,
+d
 toute augmentation ou baisse du nombre de places d'accueil,
+e
 toute rénovation, toute installation nouvelle,
+f
 tout changement dans la personne du médecin du foyer.
-
-9
-
-862.51
-
 3
-
 L'autorité ayant délivré l'autorisation la modifie ou la renouvelle selon l'importance des changements, dans la mesure où les exigences légales sont remplies.
 
 3 Exploitation et surveillance
@@ -486,6 +487,11 @@ la prise en charge et des soins dans un ménage privé doivent respecter la dign
 2
 
 Les pensionnaires doivent pouvoir participer à l'organisation de leur vie quotidienne dans la mesure de leurs possibilités.
+
+862.51
+
+10
+
 Art. 26
 Plaintes
 1
@@ -511,11 +517,6 @@ Art. 27
 Dénonciation à l'autorité de surveillance
 1
 Les faits qui justifient l'appel à l'autorité de surveillance peuvent lui être annoncés en tout temps.
-
-862.51
-
-10
-
 2
 
 L'autorité de surveillance examine le cas, prend les mesures qui s'imposent et
@@ -540,6 +541,11 @@ Supervision
 Lorsque le type de prise en charge et de soins l'exige, l'autorité délivrant les
 autorisations peut imposer une supervision externe aux responsables et au
 personnel du foyer. *
+
+11
+
+862.51
+
 Art. 32
 Registre
 1
@@ -557,11 +563,6 @@ Les organes responsables veillent à ce que les foyers soient dirigés conformé
 
 L'autorité communale compétente s'assure, sous la haute surveillance de l'Office des personnes âgées et handicapées, que les conditions de prise en
 charge et de soins sont conformes aux autorisations qu'elle a délivrées.
-
-11
-
-862.51
-
 3
 
 L'autorité cantonale délivrant les autorisations exerce la surveillance sur l'exploitation des foyers ainsi que sur les conditions de prise en charge et de soins
@@ -589,15 +590,19 @@ et au registre établi conformément à l'article 32.
 Les autorités de surveillance peuvent demander des rapports et ordonner que
 des contrôles soient effectués par des spécialistes.
 Art. 38 *
+Art. 39 *
 
 …
-
-Art. 39 *
 
 Mesures
 1. Principe
 1
 Les autorités délivrant les autorisations adoptent les prescriptions nécessaires à la suppression de défauts.
+
+862.51
+
+12
+
 Art. 40
 2. Retrait de l'autorisation
 1
@@ -611,11 +616,6 @@ charges et limitée dans le temps. *
 Lorsque les pensionnaires se trouvent dans une situation de danger immédiat
 et considérable, l'autorité compétente peut décider immédiatement la fermeture
 provisoire du foyer et le retrait de l'autorisation.
-
-862.51
-
-12
-
 3
 
 Dans la mesure du possible, elle se charge de placer les pensionnaires en un
@@ -647,16 +647,16 @@ Art. 44
 Les décisions des autorités compétentes peuvent faire l'objet d'un recours
 conformément aux dispositions de la loi sur la procédure et la juridiction administratives.
 
+13
+
+862.51
+
 5 Dispositions pénales
 Art. 45 *
 1
 Quiconque contrevient aux prescriptions de la présente ordonnance ou aux
 charges contenues dans une autorisation sera puni d'une amende. Dans les
 cas graves, l'amende peut être portée jusqu'à 50 000 francs.
-
-13
-
-862.51
 
 6 Dispositions transitoires et finales
 Art. 46
@@ -697,19 +697,19 @@ Les prescriptions réglementant l'exploitation et la surveillance ainsi que les
 voies de droit et les dispositions pénales sont également applicables aux
 foyers et aux ménages privés dont l'autorisation est valable jusqu'à son
 échéance conformément à l'article 46 ou qui sont considérés comme étant titulaires d'une autorisation provisoire au sens de l'article 47.
+
+862.51
+
+14
+
 Art. 50
 Abrogation d'actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
-
-ordonnance du 18 mai 1937 concernant l'internement de malades mentaux dans des établissements privés,
-
-862.51
 2.
 
-14
-
+ordonnance du 18 mai 1937 concernant l'internement de malades mentaux dans des établissements privés,
 ordonnance du 18 septembre 1973 sur les soins donnés à titre professionnel dans des foyers et des familles à des personnes âgées ou handicapées.
 
 Art. 51
@@ -971,8 +971,58 @@ introduit
 16-070
 
 862.51
+Décision
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
 
 16
+Entrée en vigueur
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 2 al. 1
+Art. 2 al. 1, a
+Art. 2 al. 1, b
+Art. 2 al. 1, c
+Art. 2 al. 1, d
+Art. 2 al. 2
+Art. 5 al. 1
+
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+
+17-056
+17-056
+17-056
+17-056
+17-056
+17-056
+17-056
+
+17
+
+862.51
 
 Tableau des modifications par disposition
 Elément
@@ -981,8 +1031,15 @@ Décision
 
 Texte législatif
 Préambule
+Art. 2 al. 1
+Art. 2 al. 1, a
+Art. 2 al. 1, b
+Art. 2 al. 1, c
+Art. 2 al. 1, d
+Art. 2 al. 2
 Art. 4
 Art. 4 al. 1, e
+Art. 5 al. 1
 Art. 6 al. 1
 Art. 6 al. 2
 Art. 6 al. 3
@@ -1013,18 +1070,18 @@ Art. 35
 Art. 36
 Art. 38
 Art. 39
-Art. 40 al. 1
-Art. 42
-Art. 45
-Titre T1
-Art. T1-1
-Titre T2
-Art. T2-1
 
 18.09.1996
 24.10.2001
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
 26.10.2005
 26.10.2016
+08.11.2017
 24.10.2001
 24.01.2001
 24.01.2001
@@ -1055,19 +1112,19 @@ Art. T2-1
 24.10.2001
 24.10.2001
 24.01.2001
-24.10.2001
-24.10.2001
-26.04.2006
-24.10.2001
-24.10.2001
-26.10.2016
-26.10.2016
 
 Entrée en vigueur
 01.01.1997
 01.01.2002
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2006
 01.01.2017
+01.01.2018
 01.01.2002
 01.02.2001
 01.02.2001
@@ -1098,13 +1155,6 @@ Entrée en vigueur
 01.01.2002
 01.01.2002
 01.02.2001
-01.01.2002
-01.01.2002
-01.01.2007
-01.01.2002
-01.01.2002
-01.01.2017
-01.01.2017
 
 Modification
 
@@ -1113,6 +1163,12 @@ Référence ROB
 première version
 modifié
 modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -1122,6 +1178,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 introduit
@@ -1144,18 +1201,18 @@ abrogé
 abrogé
 abrogé
 modifié
-modifié
-abrogé
-modifié
-introduit
-introduit
-introduit
-introduit
 
 96-71
 01-78
+17-056
+17-056
+17-056
+17-056
+17-056
+17-056
 05-122
 16-070
+17-056
 01-78
 01-15
 01-15
@@ -1186,6 +1243,52 @@ introduit
 01-78
 01-78
 01-15
+
+862.51
+
+18
+
+Elément
+
+Décision
+
+Art. 40 al. 1
+Art. 42
+Art. 45
+Titre T1
+Art. T1-1
+Titre T2
+Art. T2-1
+
+24.10.2001
+24.10.2001
+26.04.2006
+24.10.2001
+24.10.2001
+26.10.2016
+26.10.2016
+
+Entrée en vigueur
+01.01.2002
+01.01.2002
+01.01.2007
+01.01.2002
+01.01.2002
+01.01.2017
+01.01.2017
+
+Modification
+
+Référence ROB
+
+modifié
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+
 01-78
 01-78
 06-56
@@ -1193,7 +1296,3 @@ introduit
 01-78
 16-070
 16-070
-
-17
-
-862.51
