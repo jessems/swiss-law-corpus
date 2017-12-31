@@ -3,253 +3,229 @@ jurisdiction: "FR"
 number: "122.3.1"
 title: "Gesetz über die Oberamtmänner"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/21567/fr"
+version: "2018-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.3.1/versions/5013/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4918"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.3.1
-Loi
-du 20 novembre 1975
 
-sur les préfets
+Loi sur les préfets
+
+du 20.11.1975 (version entrée en vigueur le 01.01.2018)
 
 Le Grand Conseil du canton de Fribourg
-Vu l’article 29 al. 1er ch. 5 et l’article 54 de la Constitution cantonale ;
-Vu le message du Conseil d’Etat du 18 mars 1975 ;
+
+Vu l'article 29 al. 1<sup>er</sup> ch. 5 et l'article 54 de la Constitution cantonale;
+
+Vu le message du Conseil d'Etat du 18 mars 1975;
+
 Sur la proposition de cette autorité,
 
-Décrète :
-Disposition générale
-Art. 1
-Le préfet représente le Conseil d’Etat et chacune de ses Directions dans le
-district.
-CHAPITRE PREMIER
-Etablissement du préfet
-Art. 2
-Eligibilité
-Les conditions d’éligibilité à la fonction de préfet sont fixées par la
-Constitution.
-Art. 3
+Décrète:
 
-Election
+###### Art. 1 Disposition générale
 
-1 Le préfet est élu pour cinq ans, par l’assemblée électorale de district, au
+<sup>1</sup> Le préfet représente le Conseil d'Etat et chacune de ses Directions dans le district.
 
-système majoritaire, en même temps que le Conseil d’Etat.
-2 L’élection est réglée par la loi sur l’exercice des droits politiques.
-3 En cas de vacance, il est pourvu à l’office pour la fin de la période en
+# 1 Etablissement du préfet
 
-cours.
-Art. 4
+###### Art. 2 Eligibilité
 
-Statut
+<sup>1</sup> Les conditions d'éligibilité à la fonction de préfet sont fixées par la Constitution.
 
-1 Le préfet est assermenté par le Conseil d’Etat.
-2 La loi spéciale fixe son traitement et sa pension.
+###### Art. 3 Election
 
-1
+<sup>1</sup> Le préfet est élu pour cinq ans, par l'assemblée électorale de district, au système majoritaire, en même temps que le Conseil d'Etat.
 
-122.3.1
+<sup>2</sup> L'élection est réglée par la loi sur l'exercice des droits politiques.
 
-Préfets – L
+<sup>3</sup> En cas de vacance, il est pourvu à l'office pour la fin de la période en cours.
 
-3 Le préfet est au surplus et par analogie soumis à la loi sur le statut du
+###### Art. 4 Statut
 
-personnel de l’Etat.
-Art. 5
+<sup>1</sup> Le préfet est assermenté par le Conseil d'Etat.
 
-Droit disciplinaire
+<sup>2</sup> La loi spéciale fixe son traitement et sa pension.
 
-Le Conseil d’Etat exerce la surveillance et le pouvoir disciplinaire
-conformément à la loi sur le statut du personnel de l’Etat.
-Art. 6
+<sup>3</sup> Le préfet est au surplus et par analogie soumis à la législation sur le personnel de l'Etat.
 
-Résidence, domicile, absence
+###### Art. 5 Droit disciplinaire
 
-1 Le préfet réside en principe au chef-lieu du district, dans l’appartement
+<sup>1</sup> Le Conseil d'Etat exerce la surveillance et le pouvoir disciplinaire conformément à la législation sur le personnel de l'Etat.
 
-que peut lui assigner le Conseil d’Etat.
-2 Il ne peut s’absenter de son district plus de trois jours consécutifs sans en
+###### Art. 6 Résidence, domicile, absence
 
-aviser la Direction à laquelle sont rattachées les préfectures 1) qui, au
-besoin, limite l’éloignement ou sa durée.
-1) Actuellement : Direction des institutions, de l'agriculture et des forêts.
+<sup>1</sup> Le préfet réside dans le district. Le Conseil d'Etat peut autoriser des dérogations temporaires à cette règle, à la condition qu'il n'en résulte aucun préjudice pour l'administration préfectorale.
 
-Art. 7
+<sup>2</sup> ...
 
-Hiérarchie
+###### Art. 7 Hiérarchie
 
-1 Le préfet relève directement du Conseil d’Etat et de ses Directions.
-2 Il est placé sous l’autorité administrative de la Direction à laquelle sont
+<sup>1</sup> Le préfet relève directement du Conseil d'Etat et de ses Directions.
 
-rattachées les préfectures.
-Art. 8
+<sup>2</sup> Il est placé sous l'autorité administrative de la Direction à laquelle sont rattachées les préfectures.
 
-Incompatibilités, fonctions accessoires
+###### Art. 8 Incompatibilités, fonctions accessoires
 
-1 La fonction de préfet est incompatible avec l’exercice d’un mandat public
+<sup>1</sup> La fonction de préfet est incompatible avec l'exercice d'un mandat public dans une commune ou une paroisse; elle est également incompatible avec un mandat au sein de l'Assemblée fédérale, à moins que ce ne soit pour la fin de la législature cantonale en cours.
 
-dans une commune ou une paroisse ; elle est également incompatible avec
-un mandat au sein de l’Assemblée fédérale, à moins que ce ne soit pour la
-fin de la législature cantonale en cours.
-2 Au surplus, la loi sur l’exercice des droits politiques et la loi sur le statut
-du personnel de l’Etat sont applicables.
-3 La publicité des liens qui rattachent les préfets à des intérêts privés ou
-publics est régie par la législation sur l’information et l’accès aux
-documents.
-Art. 9
+<sup>2</sup> Au surplus, la loi sur l'exercice des droits politiques et la législation sur le personnel de l'Etat sont applicables.
 
-Récusation et surveillance
+<sup>3</sup> La publicité des liens qui rattachent les préfets à des intérêts privés ou publics est régie par la législation sur l'information et l'accès aux documents.
 
-1 En matière juridictionnelle, la récusation et la surveillance sont réglées
+###### Art. 9 Récusation et surveillance
 
-par les lois d’organisation judiciaire et de procédure.
-2 Dans les autres cas, la récusation peut être spontanée ou prononcée par la
+<sup>1</sup> En matière juridictionnelle, la récusation et la surveillance sont réglées par les lois d'organisation judiciaire et de procédure.
 
-Direction à laquelle sont rattachées les préfectures, qui désigne au besoin le
-suppléant.
+<sup>2</sup> Dans les autres cas, la récusation peut être spontanée ou prononcée par la Direction à laquelle sont rattachées les préfectures, qui désigne au besoin le suppléant.
 
-2
+###### Art. 10 Lieutenant de préfet
 
-122.3.1
+<sup>1</sup> Sur la proposition du préfet, le Conseil d'Etat approuve l'engagement d'au moins un lieutenant de préfet par district et l'assermente.
 
-Préfets – L
+<sup>2</sup> Lorsque le lieutenant seconde le préfet, il lui est subordonné; lorsqu'il le remplace, il agit de manière autonome.
 
-Art. 10
+###### Art. 10a Conférence des préfets
 
-Lieutenant de préfet
+<sup>1</sup> La Conférence des préfets assure la concertation et la coordination entre préfectures. Elle transmet au Conseil d'Etat son règlement d'organisation pour approbation.
 
-1 Le Conseil d’Etat nomme et assermente, pour la période de cinq ans, un
+<sup>2</sup> Elle assure la coordination des procédures entre les préfectures afin que soit garanti un traitement efficace et efficient des affaires relevant de leur compétence. Elle formule, à l'intention du Conseil d'Etat, des propositions de décloisonnement, de synergie et de rationalisation des tâches ainsi que d'optimisation de l'utilisation des ressources mises à la disposition des préfectures.
 
-lieutenant de préfet par district ; celui-là peut être désigné à plein temps, là
-où le volume des affaires l’exige.
-2 Lorsque le lieutenant seconde le préfet, il lui est subordonné ; lorsqu’il le
-remplace, il agit de manière autonome.
-CHAPITRE II
-Organisation de la préfecture
-Art. 11
+<sup>3</sup> Elle édicte au besoin les recommandations nécessaires à l'exercice coordonné de l'action publique dans les domaines relevant de la compétence préfectorale.
 
-Responsabilité
+# 2 Organisation de la préfecture
 
-1 Le préfet est responsable de la bonne marche de la préfecture.
-2 Il veille particulièrement à la tenue de la comptabilité, à la perception des
+###### Art. 11 Responsabilité
 
-montants facturés et à leur versement.
-3 Le Conseil d’Etat attribue à chaque préfecture le personnel nécessaire.
+<sup>1</sup> Le préfet est responsable de la bonne marche de la préfecture.
 
-Art. 12
+<sup>1<sup>bis</sup></sup> La Direction à laquelle sont rattachées les préfectures[^1] peut déléguer au préfet des compétences en matière de gestion du personnel, conformément à la législation sur le personnel de l'Etat.
 
-Inspection
+<sup>2</sup> Il veille particulièrement à la tenue de la comptabilité, à la perception des montants facturés et à leur versement.
 
-1 La Direction à laquelle sont rattachées les préfectures inspecte celles-ci au
+<sup>3</sup> Le Conseil d'Etat attribue à chaque préfecture le personnel nécessaire.
 
-moins une fois par année.
-2 La vérification de la comptabilité ressortit à la Direction chargée de la
+###### Art. 12 Inspection
 
-comptabilité de l’Etat 1).
-1) Actuellement : Direction des finances.
+<sup>1</sup> La Direction à laquelle sont rattachées les préfectures inspecte celles-ci au moins une fois par année.
 
-Art. 13
+<sup>2</sup> La vérification de la comptabilité ressortit à la Direction chargée de la comptabilité de l'Etat[^2].
 
-Passation des pouvoirs
+###### Art. 13 Passation des pouvoirs
 
-1 Lorsqu’un préfet entre en fonction, la passation des pouvoirs se fait sous
+<sup>1</sup> Lorsqu'un préfet entre en fonction, la passation des pouvoirs se fait sous l'autorité de délégués de la Direction à laquelle sont rattachées les préfectures et de la Direction chargée de la comptabilité de l'Etat.
 
-l’autorité de délégués de la Direction à laquelle sont rattachées les
-préfectures et de la Direction chargée de la comptabilité de l’Etat.
-2 Il est dressé un inventaire et un procès-verbal.
-3 Un rapport sur l’état de la comptabilité est adressé à la Direction chargée
-de la comptabilité de l’Etat.
-CHAPITRE III
-Les attributions du préfet
-Art. 14
+<sup>2</sup> Il est dressé un inventaire et un procès-verbal.
 
-Renvoi général
+<sup>3</sup> Un rapport sur l'état de la comptabilité est adressé à la Direction chargée de la comptabilité de l'Etat.
 
-1
+# 3 Les attributions du préfet
 
-Le préfet exerce les attributions que les lois et les règlements lui
-confèrent.
+###### Art. 14 Renvoi général
 
-3
+<sup>1</sup> Le préfet exerce les attributions que les lois et les règlements lui confèrent.
 
-122.3.1
+<sup>2</sup> Il exécute les ordres et les instructions du Conseil d'Etat et de ses Directions.
 
-Préfets – L
-2
+###### Art. 15 Collaboration régionale
 
-Il exécute les ordres et les instructions du Conseil d’Etat et de ses
-Directions.
-Art. 15
+<sup>1</sup> Le préfet contribue au développement de son district; en particulier il suscite et favorise la collaboration régionale et intercommunale.
 
-Collaboration régionale
+<sup>2</sup> Si plusieurs districts ou des districts de plusieurs cantons sont intéressés à une réalisation d'intérêt régional, le Conseil d'Etat désigne le préfet compétent ou celui qui représente le canton.
 
-1 Le préfet contribue au développement de son district ; en particulier il
+###### Art. 16 Relations avec les autorités et la population
 
-suscite et favorise la collaboration régionale et intercommunale.
-2 Si plusieurs districts ou des districts de plusieurs cantons sont intéressés à
+<sup>1</sup> Le préfet renseigne le Conseil d'Etat et les services qui en dépendent sur les faits qui les concernent ou requièrent leur intervention.
 
-une réalisation d’intérêt régional, le Conseil d’Etat désigne le préfet
-compétent ou celui qui représente le canton.
-Art. 16
+<sup>2</sup> Il renseigne les habitants dans leurs relations avec les autorités cantonales ou communales.
 
-Relations avec les autorités et la population
+###### Art. 17 Coordination administrative
 
-1 Le préfet renseigne le Conseil d’Etat et les services qui en dépendent sur
+<sup>1</sup> Le préfet peut être appelé par le Conseil d'Etat ou ses Directions à coordonner les activités de l'administration cantonale dans l'exécution d'actions déterminées.
 
-les faits qui les concernent ou requièrent leur intervention.
-2 Il renseigne les habitants dans leurs relations avec les autorités cantonales
+###### Art. 18 Surveillance de l'administration
 
-ou communales.
-Art. 17
+<sup>1</sup> Le préfet exerce la haute surveillance des fonctionnaires dans le district; au besoin il signale au Conseil d'Etat ou à la Direction intéressée les défaillances constatées dans leur comportement.
 
-Coordination administrative
+###### Art. 19 Ordre public
 
-Le préfet peut être appelé par le Conseil d’Etat ou ses Directions à
-coordonner les activités de l’administration cantonale dans l’exécution
-d’actions déterminées.
-Art. 18
+<sup>1</sup> Le préfet est responsable du maintien de l'ordre public.
 
-Surveillance de l’administration
+<sup>2</sup> Il dispose, pour l'exécution des mesures qu'il prend à cet effet, de la Police cantonale.
 
-Le préfet exerce la haute surveillance des fonctionnaires dans le district ; au
-besoin il signale au Conseil d’Etat ou à la Direction intéressée les
-défaillances constatées dans leur comportement.
-Art. 19
+<sup>3</sup> Il est informé par celle-là de tout ce qui intéresse l'ordre public dans le district.
 
-Ordre public
+###### Art. 20 Manifestations publiques
 
-1 Le préfet est responsable du maintien de l’ordre public.
-2 Il dispose, pour l’exécution des mesures qu’il prend à cet effet, de la
+<sup>1</sup> Lorsqu'il en est requis, le préfet représente le Conseil d'Etat dans les manifestations publiques.
 
-Police cantonale.
-3 Il est informé par celle-là de tout ce qui intéresse l’ordre public dans le
+###### Art. 21 Rapport
 
-district.
-Art. 20
+<sup>1</sup> La Conférence des préfets adresse au Conseil d'Etat, chaque année jusqu'au 31 janvier, un rapport sur son activité et sur la situation dans les districts.
 
-Manifestations publiques
+# 4 Dispositions finales
 
-Lorsqu’il en est requis, le préfet représente le Conseil d’Etat dans les
-manifestations publiques.
-Art. 21
+###### Art. 22
 
-Rapport
+<sup>1</sup> Le Conseil d'Etat est chargé d'exécuter la présente loi, qui abroge la loi du 9 mai 1848 sur les préfets et entre en vigueur le 1<sup>er</sup> janvier 1977.
 
-Le préfet adresse au Conseil d’Etat, chaque année jusqu’au 31 janvier, un
-rapport sur son activité et sur la situation dans le district.
+BL/AGS 1975 f 292 | d 299
 
-4
+# Tableau des modifications – Par date d'adoption
 
-Préfets – L
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 20.11.1975 | Acte | acte de base | 01.01.1977 | BL/AGS 1975 f 292 \| d 299 |
+| 15.11.1990 | Art. 19 | modifié | 01.01.1992 | BL/AGS 1990 f 477 / d 485 |
+| 06.04.2001 | Art. 3 | modifié | 01.08.2001 | AGS 2001 d 141 |
+| 06.04.2001 | Art. 8 | modifié | 01.08.2001 | AGS 2001 d 141 |
+| 14.11.2002 | Art. 6 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 7 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 9 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 12 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 12 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 13 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 13 | modifié | 01.01.2003 | 2002_120 |
+| 16.03.2005 | Art. 2 | modifié | 01.01.2006 | 2005_026 |
+| 05.09.2006 | Art. 8 | modifié | 01.01.2007 | 2006_083 |
+| 09.09.2009 | Art. 8 | modifié | 01.01.2011 | 2009_096 |
+| 13.12.2017 | Art. 4 | modifié | 01.01.2018 | 2017_117 |
+| 13.12.2017 | Art. 5 | modifié | 01.01.2018 | 2017_117 |
+| 13.12.2017 | Art. 6 | modifié | 01.01.2018 | 2017_117 |
+| 13.12.2017 | Art. 8 | modifié | 01.01.2018 | 2017_117 |
+| 13.12.2017 | Art. 10 | modifié | 01.01.2018 | 2017_117 |
+| 13.12.2017 | Art. 10a | introduit | 01.01.2018 | 2017_117 |
+| 13.12.2017 | Art. 11 | modifié | 01.01.2018 | 2017_117 |
+| 13.12.2017 | Art. 21 | modifié | 01.01.2018 | 2017_117 |
 
-122.3.1
+# Tableau des modifications – Par article
 
-Dispositions finales
-Art. 22
-Le Conseil d’Etat est chargé d’exécuter la présente loi, qui abroge la loi du
-9 mai 1848 sur les préfets et entre en vigueur le 1er janvier 1977.
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 20.11.1975 | 01.01.1977 | BL/AGS 1975 f 292 \| d 299 |
+| Art. 2 | modifié | 16.03.2005 | 01.01.2006 | 2005_026 |
+| Art. 3 | modifié | 06.04.2001 | 01.08.2001 | AGS 2001 d 141 |
+| Art. 4 | modifié | 13.12.2017 | 01.01.2018 | 2017_117 |
+| Art. 5 | modifié | 13.12.2017 | 01.01.2018 | 2017_117 |
+| Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 6 | modifié | 13.12.2017 | 01.01.2018 | 2017_117 |
+| Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 8 | modifié | 06.04.2001 | 01.08.2001 | AGS 2001 d 141 |
+| Art. 8 | modifié | 05.09.2006 | 01.01.2007 | 2006_083 |
+| Art. 8 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
+| Art. 8 | modifié | 13.12.2017 | 01.01.2018 | 2017_117 |
+| Art. 9 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 10 | modifié | 13.12.2017 | 01.01.2018 | 2017_117 |
+| Art. 10a | introduit | 13.12.2017 | 01.01.2018 | 2017_117 |
+| Art. 11 | modifié | 13.12.2017 | 01.01.2018 | 2017_117 |
+| Art. 12 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 12 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 13 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 13 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 19 | modifié | 15.11.1990 | 01.01.1992 | BL/AGS 1990 f 477 / d 485 |
+| Art. 21 | modifié | 13.12.2017 | 01.01.2018 | 2017_117 |
 
-5
+[^1]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
+[^2]: Actuellement: Direction des finances.

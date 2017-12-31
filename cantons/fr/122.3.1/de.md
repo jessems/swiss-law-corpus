@@ -3,252 +3,229 @@ jurisdiction: "FR"
 number: "122.3.1"
 title: "Gesetz über die Oberamtmänner"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/21567/de"
+version: "2018-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.3.1/versions/5013/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4918"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.3.1
-Gesetz
-vom 20. November 1975
 
-über die Oberamtmänner
+Gesetz über die Oberamtmänner
+
+vom 20.11.1975 (Fassung in Kraft getreten am 01.01.2018)
 
 Der Grosse Rat des Kantons Freiburg
+
 gestützt auf Artikel 29 Abs. 1 Ziff. 5 und Artikel 54 der Staatsverfassung;
+
 gestützt auf die Botschaft des Staatsrates vom 18. März 1975;
+
 auf Antrag dieser Behörde,
 
 beschliesst:
-Allgemeine Bestimmung
-Art. 1
-Der Oberamtmann vertritt den Staatsrat und jede seiner Direktionen im
-Bezirk.
-KAPITEL I
-Die Bestellung des Oberamtmanns
-Art. 2
-Wählbarkeit
-Die Wählbarkeitsvoraussetzungen für das Amt des Oberamtmanns sind in
-der Verfassung festgelegt.
-Art. 3
 
-Wahl
+###### Art. 1 Allgemeine Bestimmung
 
-1
+<sup>1</sup> Der Oberamtmann vertritt den Staatsrat und jede seiner Direktionen im Bezirk.
 
-Der Oberamtmann wird gleichzeitig wie der Staatsrat nach dem
-Majorzsystem für die Dauer von fünf Jahren durch die Wahlversammlung
-des Bezirks gewählt.
-2 Die Wahl wird durch das Gesetz über die Ausübung der politischen
-Rechte geregelt.
-3 Scheidet ein Oberamtmann während der Legislaturperiode aus, so wird
-das Amt bis zum Ende dieser Periode neu bestellt.
+# 1 Die Bestellung des Oberamtmanns
 
-1
+###### Art. 2 Wählbarkeit
 
-Oberamtmänner – G
+<sup>1</sup> Die Wählbarkeitsvoraussetzungen für das Amt des Oberamtmanns sind in der Verfassung festgelegt.
 
-Art. 4
+###### Art. 3 Wahl
 
-122.3.1
+<sup>1</sup> Der Oberamtmann wird gleichzeitig wie der Staatsrat nach dem Majorzsystem für die Dauer von fünf Jahren durch die Wahlversammlung des Bezirks gewählt.
 
-Statut
+<sup>2</sup> Die Wahl wird durch das Gesetz über die Ausübung der politischen Rechte geregelt.
 
-1 Der Oberamtmann wird durch den Staatsrat vereidigt.
-2 Das Sondergesetz setzt sein Gehalt und seine Pension fest.
-3 Der Oberamtmann untersteht zudem und sinngemäss dem Gesetz über das
+<sup>3</sup> Scheidet ein Oberamtmann während der Legislaturperiode aus, so wird das Amt bis zum Ende dieser Periode neu bestellt.
 
-Dienstverhältnis des Staatspersonals.
-Art. 5
+###### Art. 4 Statut
 
-Disziplinarrecht
+<sup>1</sup> Der Oberamtmann wird durch den Staatsrat vereidigt.
 
-Der Staatsrat übt die Aufsicht und die Disziplinargewalt gemäss dem
-Gesetz über das Dienstverhältnis des Staatspersonals aus.
-Art. 6
+<sup>2</sup> Das Sondergesetz setzt sein Gehalt und seine Pension fest.
 
-Amtssitz, Wohnsitz, Abwesenheit
+<sup>3</sup> Der Oberamtmann untersteht zudem und sinngemäss der Gesetzgebung über das Staatspersonal.
 
-1 Der Oberamtmann wohnt grundsätzlich im Hauptort des Bezirks, in der
+###### Art. 5 Disziplinarrecht
 
-Wohnung, die ihm vom Staatsrat zugewiesen werden kann.
-2 Er darf sich nicht länger als drei aufeinanderfolgende Tage aus seinem
+<sup>1</sup> Der Staatsrat übt die Aufsicht und die Disziplinargewalt gemäss der Gesetzgebung über das Staatspersonal aus.
 
-Bezirk entfernen, ohne die Direktion, der die Oberämter zugewiesen sind 1),
-zu benachrichtigen, die nötigenfalls die Abwesenheit örtlich oder zeitlich
-begrenzt.
-1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+###### Art. 6 Amtssitz, Wohnsitz, Abwesenheit
 
-Art. 7
+<sup>1</sup> Der Oberamtmann wohnt im Bezirk. Der Staatsrat kann befristete Abweichungen von dieser Vorschrift genehmigen, wenn dadurch für die oberamtliche Verwaltung keine Nachteile entstehen.
 
-Unterstellung
+<sup>2</sup> ...
 
-1 Der Oberamtmann ist unmittelbar dem Staatsrat und seinen Direktionen
+###### Art. 7 Unterstellung
 
-unterstellt.
-Er untersteht verwaltungsmässig der Direktion, der die Oberämter
-zugewiesen sind.
+<sup>1</sup> Der Oberamtmann ist unmittelbar dem Staatsrat und seinen Direktionen unterstellt.
 
-2
+<sup>2</sup> Er untersteht verwaltungsmässig der Direktion, der die Oberämter zugewiesen sind.
 
-Art. 8
-Unvereinbarkeiten, Nebenbeschäftigungen
-Das Amt des Oberamtmanns ist unvereinbar mit der Ausübung eines
-öffentlichen Amtes in einer Gemeinde oder in einer Pfarrei. Es ist zudem
-unvereinbar mit einem Mandat in der Bundesversammlung; ausgenommen
-ist die Beendigung der laufenden kantonalen Amtszeit.
-2 Im Übrigen sind das Gesetz über die Ausübung der politischen Rechte
-und das Gesetz über das Dienstverhältnis des Staatspersonals anwendbar.
-3 Die Offenlegung der Verbindungen der Oberamtmänner zu privaten oder
-öffentlichen Interessen richtet sich nach der Gesetzgebung über die
-Information und den Zugang zu Dokumenten.
-1
+###### Art. 8 Unvereinbarkeiten, Nebenbeschäftigungen
 
-Art. 9
+<sup>1</sup> Das Amt des Oberamtmanns ist unvereinbar mit der Ausübung eines öffentlichen Amtes in einer Gemeinde oder in einer Pfarrei. Es ist zudem unvereinbar mit einem Mandat in der Bundesversammlung; ausgenommen ist die Beendigung der laufenden kantonalen Amtszeit.
 
-Ausstand und Aufsicht
+<sup>2</sup> Im Übrigen sind das Gesetz über die Ausübung der politischen Rechte und die Gesetzgebung über das Staatspersonal anwendbar.
 
-1 In Bezug auf die richterliche Tätigkeit sind Ausstand und Aufsicht durch
+<sup>3</sup> Die Offenlegung der Verbindungen der Oberamtmänner zu privaten oder öffentlichen Interessen richtet sich nach der Gesetzgebung über die Information und den Zugang zu Dokumenten.
 
-die Gesetze über die Gerichtsorganisation und die Prozessordnung geregelt.
+###### Art. 9 Ausstand und Aufsicht
 
-2
+<sup>1</sup> In Bezug auf die richterliche Tätigkeit sind Ausstand und Aufsicht durch die Gesetze über die Gerichtsorganisation und die Prozessordnung geregelt.
 
-Oberamtmänner – G
+<sup>2</sup> In den anderen Fällen kann der Oberamtmann aus persönlichen Gründen in Ausstand treten, oder der Ausstand kann durch die Direktion, der die Oberämter zugewiesen sind, verfügt werden. Sie bezeichnet nötigenfalls den Stellvertreter.
 
-122.3.1
+###### Art. 10 Vizeoberamtmann
 
-2 In den anderen Fällen kann der Oberamtmann aus persönlichen Gründen
+<sup>1</sup> Auf Vorschlag des Oberamtmanns genehmigt der Staatsrat die Anstellung mindestens eines Vizeoberamtmanns pro Bezirk und vereidigt ihn.
 
-in Ausstand treten, oder der Ausstand kann durch die Direktion, der die
-Oberämter zugewiesen sind, verfügt werden. Sie bezeichnet nötigenfalls
-den Stellvertreter.
-Art. 10
+<sup>2</sup> Wenn der Vizeoberamtmann dem Oberamtmann beisteht, ist er ihm untergeordnet; wenn er ihn ersetzt, handelt er selbständig.
 
-Stellvertreter des Oberamtmanns
+###### Art. 10a Oberamtmännerkonferenz
 
-1 Der Staatsrat ernennt und vereidigt für die Dauer von fünf Jahren in jedem
+<sup>1</sup> Die Oberamtmännerkonferenz gewährleistet die Absprache und die Koordination zwischen den Oberämtern. Sie überweist ihr Organisationsreglement dem Staatsrat zur Genehmigung.
 
-Bezirk einen Stellvertreter des Oberamtmanns; dieser kann vollamtlich
-bestellt werden, wenn der Umfang der Geschäfte es erfordert.
-2 Wenn der Stellvertreter dem Oberamtmann beisteht, ist er ihm
-untergeordnet; wenn er ihn ersetzt, handelt er selbständig.
-KAPITEL II
-Die Organisation des Oberamtes
-Art. 11
-Verantwortung
-Der Oberamtmann ist für die gute Geschäftsführung des Oberamts
-verantwortlich.
-2 Er wacht namentlich über die Führung der Buchhaltung, den Einzug der
-fakturierten Beträge und deren Überweisung.
-3 Der Staatsrat weist jedem Oberamt das notwendige Personal zu.
-1
+<sup>2</sup> Sie stellt die Verfahrenskoordination zwischen den Oberämtern sicher, damit eine effektive und effiziente Behandlung der Geschäfte in deren Zuständigkeitsbereich gewährleistet ist. Sie formuliert zuhanden des Staatsrats Vorschläge zu ämterübergreifendem Arbeiten, zur Nutzung von Synergien und zur Rationalisierung von Aufgaben sowie zur Optimierung der Nutzung der den Oberämtern zur Verfügung stehenden Ressourcen.
 
-Art. 12
-Inspektion
-Die Direktion, der die Oberämter zugewiesen sind, inspiziert diese
-mindestens einmal pro Jahr.
-2 Die Prüfung der Buchhaltung ist Aufgabe der für die Staatsbuchhaltung
-zuständigen Direktion 1).
-1
+<sup>3</sup> Bei Bedarf erlässt sie die Empfehlungen, die für die Koordination des staatlichen Handelns in den Bereichen, die in die Zuständigkeit der Oberamtmänner fallen, nötig sind.
 
-1) Heute: Finanzdirektion.
+# 2 Die Organisation des Oberamtes
 
-Art. 13
+###### Art. 11 Verantwortung
 
-Amtsübergabe
+<sup>1</sup> Der Oberamtmann ist für die gute Geschäftsführung des Oberamts verantwortlich.
 
-1 Wenn ein Oberamtmann sein Amt antritt, erfolgt die Amtsübergabe unter
+<sup>1<sup>bis</sup></sup> Die Direktion, der die Oberämter zugewiesen sind[^1], kann dem Oberamtmann gemäss der Gesetzgebung über das Staatspersonal Kompetenzen in der Personalbewirtschaftung übertragen.
 
-Aufsicht von Vertretern der Direktion, der die Oberämter zugewiesen sind,
-und der für die Staatsbuchhaltung zuständigen Direktion.
-2 Es wird ein Inventar und ein Protokoll erstellt.
-3 Zuhanden der für die Staatsbuchhaltung zuständigen Direktion ist ein
-Bericht über den Stand der Buchhaltung zu erstellen.
+<sup>2</sup> Er wacht namentlich über die Führung der Buchhaltung, den Einzug der fakturierten Beträge und deren Überweisung.
 
-3
+<sup>3</sup> Der Staatsrat weist jedem Oberamt das notwendige Personal zu.
 
-Oberamtmänner – G
+###### Art. 12 Inspektion
 
-122.3.1
+<sup>1</sup> Die Direktion, der die Oberämter zugewiesen sind, inspiziert diese mindestens einmal pro Jahr.
 
-KAPITEL III
-Die Aufgaben und Befugnisse des Oberamtmanns
-Art. 14
-Allgemeine Verweisung
-1 Der Oberamtmann übt die Aufgaben und Befugnisse aus, die ihm durch
-die Gesetze und Reglemente auferlegt werden.
-2 Er führt die Befehle und Weisungen des Staatsrats und seiner Direktionen
-aus.
-Art. 15
-Regionale Zusammenarbeit
-Der Oberamtmann trägt zur Entwicklung seines Bezirks bei; im
-besonderen veranlasst und fördert er die regionale und interkommunale
-Zusammenarbeit.
-2 Wenn mehrere Bezirke oder Bezirke mehrerer Kantone an der
-Verwirklichung einer Aufgabe von regionalem Interesse beteiligt sind,
-bezeichnet der Staatsrat den zuständigen Oberamtmann oder denjenigen,
-welcher den Kanton vertritt.
-1
+<sup>2</sup> Die Prüfung der Buchhaltung ist Aufgabe der für die Staatsbuchhaltung zuständigen Direktion[^2].
 
-Art. 16
+###### Art. 13 Amtsübergabe
 
-Beziehungen mit den Behörden und der Bevölkerung
+<sup>1</sup> Wenn ein Oberamtmann sein Amt antritt, erfolgt die Amtsübergabe unter Aufsicht von Vertretern der Direktion, der die Oberämter zugewiesen sind, und der für die Staatsbuchhaltung zuständigen Direktion.
 
-1
+<sup>2</sup> Es wird ein Inventar und ein Protokoll erstellt.
 
-Der Oberamtmann berichtet dem Staatsrat und den Dienststellen der
-Verwaltung über Tatsachen, die sie betreffen oder ihr Eingreifen erfordern.
-2 Er unterstützt die Bewohner in ihren Beziehungen zu den Kantons- und
-Gemeindebehörden.
-Art. 17
+<sup>3</sup> Zuhanden der für die Staatsbuchhaltung zuständigen Direktion ist ein Bericht über den Stand der Buchhaltung zu erstellen.
 
-Koordinierung der Verwaltungsaufgaben
+# 3 Die Aufgaben und Befugnisse des Oberamtmanns
 
-Der Oberamtmann kann vom Staatsrat und seinen Direktionen dazu
-aufgefordert werden, die Tätigkeiten der kantonalen Verwaltung für die
-Ausführung bestimmter Aufgaben zu koordinieren.
-Art. 18
-Aufsicht über die Verwaltung
-Der Oberamtmann übt die Oberaufsicht über die Beamten in seinem Bezirk
-aus; wenn notwendig berichtet er dem Staatsrat oder der zuständigen
-Direktion über Mängel, die in ihrem Verhalten festgestellt wurden.
-Art. 19
+###### Art. 14 Allgemeine Verweisung
 
-Öffentliche Ordnung
+<sup>1</sup> Der Oberamtmann übt die Aufgaben und Befugnisse aus, die ihm durch die Gesetze und Reglemente auferlegt werden.
 
-1 Der Oberamtmann ist für die Aufrechterhaltung der öffentlichen Ordnung
+<sup>2</sup> Er führt die Befehle und Weisungen des Staatsrats und seiner Direktionen aus.
 
-verantwortlich.
-2 Er verfügt für den Vollzug der Anordnungen, die er zu diesem Zwecke
-trifft, über die Kantonspolizei.
+###### Art. 15 Regionale Zusammenarbeit
 
-4
+<sup>1</sup> Der Oberamtmann trägt zur Entwicklung seines Bezirks bei; im besonderen veranlasst und fördert er die regionale und interkommunale Zusammenarbeit.
 
-Oberamtmänner – G
+<sup>2</sup> Wenn mehrere Bezirke oder Bezirke mehrerer Kantone an der Verwirklichung einer Aufgabe von regionalem Interesse beteiligt sind, bezeichnet der Staatsrat den zuständigen Oberamtmann oder denjenigen, welcher den Kanton vertritt.
 
-122.3.1
+###### Art. 16 Beziehungen mit den Behörden und der Bevölkerung
 
-3 Er wird von ihr über alles informiert, was die öffentliche Ordnung im
+<sup>1</sup> Der Oberamtmann berichtet dem Staatsrat und den Dienststellen der Verwaltung über Tatsachen, die sie betreffen oder ihr Eingreifen erfordern.
 
-Bezirk betrifft.
-Art. 20
+<sup>2</sup> Er unterstützt die Bewohner in ihren Beziehungen zu den Kantons- und Gemeindebehörden.
 
-Öffentliche Veranstaltungen
+###### Art. 17 Koordinierung der Verwaltungsaufgaben
 
-Wenn er dazu aufgefordert wird, vertritt der Oberamtmann den Staatsrat bei
-öffentlichen Veranstaltungen.
-Art. 21
+<sup>1</sup> Der Oberamtmann kann vom Staatsrat und seinen Direktionen dazu aufgefordert werden, die Tätigkeiten der kantonalen Verwaltung für die Ausführung bestimmter Aufgaben zu koordinieren.
 
-Bericht
+###### Art. 18 Aufsicht über die Verwaltung
 
-Der Oberamtmann übermittelt dem Staatsrat jährlich bis zum 31. Januar
-einen Bericht über seine Tätigkeit und die Lage in seinem Bezirk.
-Schlussbestimmungen
-Art. 22
-Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt, welches das
-Gesetz vom 9. Mai 1848 über die Oberamtmänner aufhebt. Es tritt am 1.
-Januar 1977 in Kraft.
+<sup>1</sup> Der Oberamtmann übt die Oberaufsicht über die Beamten in seinem Bezirk aus; wenn notwendig berichtet er dem Staatsrat oder der zuständigen Direktion über Mängel, die in ihrem Verhalten festgestellt wurden.
 
-5
+###### Art. 19 Öffentliche Ordnung
+
+<sup>1</sup> Der Oberamtmann ist für die Aufrechterhaltung der öffentlichen Ordnung verantwortlich.
+
+<sup>2</sup> Er verfügt für den Vollzug der Anordnungen, die er zu diesem Zwecke trifft, über die Kantonspolizei.
+
+<sup>3</sup> Er wird von ihr über alles informiert, was die öffentliche Ordnung im Bezirk betrifft.
+
+###### Art. 20 Öffentliche Veranstaltungen
+
+<sup>1</sup> Wenn er dazu aufgefordert wird, vertritt der Oberamtmann den Staatsrat bei öffentlichen Veranstaltungen.
+
+###### Art. 21 Bericht
+
+<sup>1</sup> Die Oberamtmännerkonferenz übermittelt dem Staatsrat jährlich bis 31. Januar einen Bericht über ihre Tätigkeit und die Lage in den Bezirken.
+
+# 4 Schlussbestimmungen
+
+###### Art. 22
+
+<sup>1</sup> Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt, welches das Gesetz vom 9. Mai 1848 über die Oberamtmänner aufhebt. Es tritt am 1. Januar 1977 in Kraft.
+
+BL/AGS 1975 f 292 | d 299
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 20.11.1975 | Erlass | Grunderlass | 01.01.1977 | BL/AGS 1975 f 292 \| d 299 |
+| 15.11.1990 | Art. 19 | geändert | 01.01.1992 | BL/AGS 1990 f 477 / d 485 |
+| 06.04.2001 | Art. 3 | geändert | 01.08.2001 | AGS 2001 d 141 |
+| 06.04.2001 | Art. 8 | geändert | 01.08.2001 | AGS 2001 d 141 |
+| 14.11.2002 | Art. 6 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 7 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 9 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 12 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 12 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 13 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 13 | geändert | 01.01.2003 | 2002_120 |
+| 16.03.2005 | Art. 2 | geändert | 01.01.2006 | 2005_026 |
+| 05.09.2006 | Art. 8 | geändert | 01.01.2007 | 2006_083 |
+| 09.09.2009 | Art. 8 | geändert | 01.01.2011 | 2009_096 |
+| 13.12.2017 | Art. 4 | geändert | 01.01.2018 | 2017_117 |
+| 13.12.2017 | Art. 5 | geändert | 01.01.2018 | 2017_117 |
+| 13.12.2017 | Art. 6 | geändert | 01.01.2018 | 2017_117 |
+| 13.12.2017 | Art. 8 | geändert | 01.01.2018 | 2017_117 |
+| 13.12.2017 | Art. 10 | geändert | 01.01.2018 | 2017_117 |
+| 13.12.2017 | Art. 10a | eingefügt | 01.01.2018 | 2017_117 |
+| 13.12.2017 | Art. 11 | geändert | 01.01.2018 | 2017_117 |
+| 13.12.2017 | Art. 21 | geändert | 01.01.2018 | 2017_117 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 20.11.1975 | 01.01.1977 | BL/AGS 1975 f 292 \| d 299 |
+| Art. 2 | geändert | 16.03.2005 | 01.01.2006 | 2005_026 |
+| Art. 3 | geändert | 06.04.2001 | 01.08.2001 | AGS 2001 d 141 |
+| Art. 4 | geändert | 13.12.2017 | 01.01.2018 | 2017_117 |
+| Art. 5 | geändert | 13.12.2017 | 01.01.2018 | 2017_117 |
+| Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 6 | geändert | 13.12.2017 | 01.01.2018 | 2017_117 |
+| Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 8 | geändert | 06.04.2001 | 01.08.2001 | AGS 2001 d 141 |
+| Art. 8 | geändert | 05.09.2006 | 01.01.2007 | 2006_083 |
+| Art. 8 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
+| Art. 8 | geändert | 13.12.2017 | 01.01.2018 | 2017_117 |
+| Art. 9 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 10 | geändert | 13.12.2017 | 01.01.2018 | 2017_117 |
+| Art. 10a | eingefügt | 13.12.2017 | 01.01.2018 | 2017_117 |
+| Art. 11 | geändert | 13.12.2017 | 01.01.2018 | 2017_117 |
+| Art. 12 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 12 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 13 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 13 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 19 | geändert | 15.11.1990 | 01.01.1992 | BL/AGS 1990 f 477 / d 485 |
+| Art. 21 | geändert | 13.12.2017 | 01.01.2018 | 2017_117 |
+
+[^1]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+[^2]: Heute: Finanzdirektion.
