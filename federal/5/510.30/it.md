@@ -5,1083 +5,615 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1949/1093_1185_1137"
 title: "Ordinanza dell'Assemblea federale del 30 marzo 1949 sull'amministrazione dell'esercito (OAE-AF)"
 short: "OAE-AF"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1093_1185_1137/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1949-1093_1185_1137-20070101-it-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1093_1185_1137/20180101/it/xml/fedlex-data-admin-ch-eli-cc-1949-1093_1185_1137-20180101-it-xml-5.xml"
+format: "akn"
 ---
 
-Ordinanza dell’Assemblea federale
-sull’amministrazione dell’esercito
-
 510.30
 
-(OAE-AF)1
-del 30 marzo 1949 (Stato 27 dicembre 2006)
+Ordinanza dell’Assemblea federale<br>sull’amministrazione dell’esercito
+
+(OAE-AF)[^1]
+
+del 30 marzo 1949 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 29 e 149 della legge militare del 3 febbraio 19952 (LM),3
-visto il messaggio del Consiglio federale del 10 agosto 1948,
+
+visto l’articolo 29 capoverso 2 della legge militare del 3 febbraio 1995[^2] (LM) [^3];
+
+visto il messaggio del Consiglio federale del 10 agosto 1948[^4],
+
 decreta:
 
-I. Servizio del Commissariato4
-1. Competenza5
-Art. 1
-1 L’Ufficio federale delle intendenze delle forze terrestri6 è l’organo centrale per il
-servizio del commissariato. A questo servizio competono la contabilità, la sussistenza, i carburanti e l’alloggio dell’esercito.7
-2 Nei rapporti con Cantoni, Comuni e privati, il Commissariato centrale di guerra
+# I. Servizio del Commissariato[^5]
 
-può far capo, secondo il bisogno, alle autorità militari cantonali.
-Art. 2
-1 L’Amministrazione federale delle finanze è l’ufficio centrale per il servizio di
+## 1. Competenza[^6]
 
-cassa.
-2 Il Controllo federale delle finanze è l’organo superiore di revisione.
+###### Art. 1
 
-RU 1949 II 1137
-1
-Nuovo testo giusta il n. I del O dell’AF del 4 ott. 2002, in vigore dal 1° gen. 2004
-(RU 2002 3641, 2003 4005; FF 2002 768).
-2
-RS 510.10
-3
-Nuovo testo giusta il n. I del O dell’AF del 4 ott. 2002, in vigore dal 1° gen. 2004
-(RU 2002 3641, 2003 4005; FF 2002 768).
-4
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-5
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-6
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
-7
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
+<sup>1</sup> La Base logistica dell’esercit<sup>o</sup>[^7] è l’organo centrale per il servizio del commissariato. A questo servizio competono la contabilità, la sussistenza, i carburanti e l’alloggio dell’esercito.[^8]
 
-1
+<sup>2</sup> Nei rapporti con Cantoni, Comuni e privati, la Contabilità della truppa[^9] può far capo, secondo il bisogno, alle autorità militari cantonali.
 
-510.30
+###### Art. 2
 
-Organizzazione e amministrazione
+<sup>1</sup> L’Amministrazione federale delle finanze è l’ufficio centrale per il servizio di cassa.
 
-Art. 38
-1 L’Ufficio federale delle intendenze delle forze terrestri ha l’alta direzione del servi-
+<sup>2</sup> Il Controllo federale delle finanze è l’organo superiore di revisione.
 
-zio del commissariato nel servizio d’istruzione, nel servizio d’appoggio e nel servizio attivo.9
-2 I capi del servizio del commissariato10, gli ufficiali del commissariato, i quartiermastri, i furieri, ...11 e gli aiuti furieri, per quanto incaricati della contabilità e della
-gestione, dirigono e assumono il servizio del commissariato degli stati maggiori e
-delle unità dell’esercito, nonché delle scuole e dei corsi.
+###### Art. 3[^10]
 
-Art. 412
-1 I comandanti sorvegliano il servizio del commissariato nell’ambito del loro coman-
+<sup>1</sup> La Base logistica dell’esercito ha l’alta direzione del servizio del commissariato nel servizio d’istruzione, nel servizio d’appoggio e nel servizio attivo.[^11]
 
-do.
-2 L’Ufficio federale delle intendenze delle forze terrestri, i capi del servizio del com-
+<sup>2</sup> I capi del servizio del commissariato, i quartiermastri, i furieri e i contabili della truppa incaricati della contabilità e della gestione dirigono e assumono il servizio del commissariato degli stati maggiori e delle unità dell’esercito nonché delle scuole e dei corsi.[^12]
 
-missariato e i quartiermastri controllano, in qualità di organi tecnici di vigilanza, il
-servizio del commissariato dell’esercito, delle grandi unità e dei corpi di truppa. I
-comandanti delle grandi unità e dei corpi di truppa provvedono affinché i capi del
-servizio del commissariato e i quartiermastri loro subordinati esercitino l’attività di
-controllo.
+###### Art. 4[^13]
 
-2. Contabilità13
-Art. 514
-1 Gli stati maggiori e le unità sono amministrativamente autonomi. Il contabile dello
+<sup>1</sup> I comandanti sorvegliano il servizio del commissariato nell’ambito del loro comando.
 
-stato maggiore o dell’unità tiene la contabilità della truppa.
-2 Le formazioni del sostegno tengono inoltre la contabilità del servizio tecnico.
+<sup>2</sup> La Base logistica dell’esercito, i capi del servizio del commissariato[^14] e i quartiermastri controllano, in qualità di organi tecnici di vigilanza, il servizio del commissariato dell’esercito, delle grandi unità e dei corpi di truppa. I comandanti delle grandi unità e dei corpi di truppa provvedono affinché i capi del servizio del commissariato e i quartiermastri loro subordinati esercitino l’attività di controllo.
 
-Art. 6
-1 In servizio, le spese vanno fatte con la massima parsimonia. Tutte le spese non
+## 2. Contabilità[^15]
 
-indispensabili devono essere evitate.
+###### Art. 5[^16]
 
-8
-9
-10
-11
-12
-13
-14
+<sup>1</sup> Gli stati maggiori e le unità sono amministrativamente autonomi. Il contabile dello stato maggiore o dell’unità tiene la contabilità della truppa.
 
-2
+<sup>2</sup> …[^17]
 
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal
-1° gen. 1996 (RS 510.10).
-Nuova locuzione giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal
-1° gen. 1996 (RS 510.10). Di tale modificazione è tenuto conto in tutto il presente testo.
-Espressione stralciata dal n. 3 dell’all. alla LF del 22 giu. 1990 (RU 1990 1882;
-FF 1989 II 942).
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
+###### Art. 6
 
-Amministrazione dell’esercito – O dell’AF
+<sup>1</sup> In servizio, le spese vanno fatte con la massima parsimonia. Tutte le spese non indispensabili devono essere evitate.
 
-510.30
+<sup>2</sup> La Base logistica dell’esercito può emanare direttive per l’esecuzione di detto principio.[^18]
 
-2 L’Ufficio federale delle intendenze delle forze terrestri può emanare direttive per
+###### Art. 7
 
-l’esecuzione di detto principio.15
+<sup>1</sup> LA Base logistica dell’esercito procede alla revisione delle contabilità delle truppe. La revisione superiore, da parte del Controllo federale delle finanze, deve essere ultimata nel termine di un anno a contare dalla presentazione delle contabilità alla Contabilità della truppa.[^19]
 
-...16
-Art. 7
-1 L’Ufficio federale delle intendenze delle forze terrestri procede alla revisione delle
+<sup>2</sup> Qualora le vengano comunicate osservazioni di revisione, la truppa deve inviare per scritto il suo parere alla Base logistica dell’esercito entro due mesi. Ognuno è tenuto a dare le informazioni necessarie.[^20]
 
-contabilità delle truppe. La revisione superiore, da parte del Controllo federale delle
-finanze, deve essere ultimata nel termine di un anno a contare dalla presentazione
-delle contabilità al Commissariato centrale di guerra.17
-2 Qualora le vengano comunicate osservazioni di revisione, la truppa deve inviare
+<sup>3</sup> Le controversie inerenti a pretese sorte dalle osservazioni di revisione sono decise dalla Base logistica dell’esercito.[^21]
 
-per scritto il suo parere all’Ufficio federale delle intendenze delle forze terrestri entro
-due mesi. Ognuno è tenuto a dare le informazioni necessarie.18
-3 Le controversie inerenti a pretese sorte dalle osservazioni di revisione sono decise
+###### Art. 8[^22]
 
-dalla Base logistica dell’esercito.19
-Art. 820
-L’Ufficio federale delle intendenze delle forze terrestri conserva, durante cinque
-anni, la contabilità degli stati maggiori e delle unità, nonché delle scuole e dei corsi.
+La Base logistica dell’esercito conserva per cinque anni tutta la contabilità e la relativa documentazione.
 
-3.21 Inventari
-Art. 9
-1 Di tutti gli oggetti di valore duraturo (oggetti d’inventario) acquistati dalle truppe
-va tenuto un inventario.
-2 All’Ufficio federale delle intendenze delle forze terrestri spetta l’alta vigilanza sulla
+## 3.[^23] Inventari
 
-tenuta degli inventari nell’esercito.
-3 I comandanti di truppe devono accertarsi che gli inventari siano tenuti e controllati
+###### Art. 9
 
-in modo irreprensibile.
-15
-16
-17
-18
-19
+<sup>1</sup> Di tutti gli oggetti di valore duraturo (oggetti d’inventario) acquistati dalle truppe va tenuto un inventario.
 
-20
-21
+<sup>2</sup> Alla Base logistica dell’esercito spetta l’alta vigilanza sulla tenuta degli inventari nell’esercito.
 
-Introdotto dal n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-Tit. abrogato dal n. I del DF del 21 mar. 1986 (RU 1986 1716; FF 1985 II 1105).
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-Nuovo testo giusta il n. I 9 dell'O dell’AF del 20 dic. 2006 che adegua taluni atti normativi
-alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
-federale (RU 2006 5599; FF 2006 7109).
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-Originario n. 4.
+<sup>3</sup> I comandanti di truppe devono accertarsi che gli inventari siano tenuti e controllati in modo irreprensibile.
 
-3
+<sup>4</sup> I capi del servizio del commissariato e i quartiermastri procedono, in occasione delle revisioni di cassa prescritte, anche alla revisione degli inventari.[^24]
 
-510.30
+###### Art. 10
 
-Organizzazione e amministrazione
+Dopo la partenza della truppa, i Comuni hanno l’obbligo di prendere in consegna e di custodire le istallazioni negli accantonamenti.
 
-4 I capi del servizio del commissariato, gli ufficiali del Commissariato ed i quartier-
+# II. Soldo
 
-mastri procedono, in occasione delle revisioni di cassa prescritte, anche alla revisione
-degli inventari.
-Art. 10
-Dopo la partenza della truppa, i Comuni hanno l’obbligo di prendere in consegna e
-di custodire le istallazioni negli accantonamenti.
+## 1. Disposizioni generali
 
-II. Soldo
-1. Disposizioni generali
-Art. 11
-1 I militari ricevono il soldo secondo il loro grado. È fatto salvo l’articolo 18.22
-2 Il diritto al soldo nasce con il giorno dell’entrata in servizio fissato dall’ordine di
+###### Art. 11
 
-marcia e si estingue con il giorno del licenziamento.
-3 Il Consiglio federale stabilisce il soldo.23
+<sup>1</sup> I militari ricevono il soldo secondo il loro grado.[^25]
 
-Art. 1224
+<sup>2</sup> Il diritto al soldo nasce con il giorno dell’entrata in servizio fissato dall’ordine di marcia e si estingue con il giorno del licenziamento.
+
+<sup>2bis</sup> L’intervallo tra la scuola reclute e i servizi d’istruzione per il conseguimento del grado di sergente, sergente maggiore, sergente maggiore capo, furiere o tenente oppure l’intervallo tra detti servizi d’istruzione danno diritto al soldo, sempre che l’intervallo tra i corrispondenti servizi non sia superiore a sei settimane.[^26]
+
+<sup>3</sup> Il Consiglio federale stabilisce il soldo.[^27]
+
+###### Art. 12[^28]
+
 Non hanno diritto al soldo:
 
-22
-23
-24
-25
-26
-27
+- 1. [^29] …
+- 2.
+  le persone soggette all’obbligo di prestare servizio militare:[^30]
+  - a.[^31] …
+  - b. che prendono parte all’ispezione dell’armamento e dell’equipaggiamento personale;
+  - c. che consegnano, ritirano o sostituiscono l’armamento e l’equipaggiamento, …[^32];
+  - d.[^33] che consegnano o ritirano cavalli di servizio;
+  - e. che partecipano a corsi speciali per l’adempimento del tiro obbligatorio;
+  - f. che si trovano in detenzione preventiva o scontano pene fuori servizio;
+  - g. che devono presentarsi a un’autorità militare;
+  - h.[^34] che beneficiano di una rendita di vecchiaia dell’assicurazione per la vecchiaia e per i superstiti o che hanno raggiunto l’età ordinaria di pensionamento secondo l’articolo 21 della legge federale del 20 dicembre 1946[^35] sull’assicurazione per la vecchiaia e per i superstiti;
+  - i.[^36] che, durante un rapporto di lavoro presso la Confederazione, prestano il loro servizio militare in seno all’amministrazione militare;
+  - j.[^37] per le quali è ordinato un impiego secondo l’articolo 65*c* LM.
+- 3. i piloti e gli osservatori istruiti, per l’allenamento individuale.
 
-4
+###### Art. 13[^38]
 
-1.
+###### Art. 14[^39]
 
-...25
+Eventuali controversie concernenti il diritto al soldo sono decise dalla Base logistica dell’esercito.
 
-2.
+###### Art. 15
 
-i militari:
-a. che devono presentarsi davanti a una commissione per la visita sanitaria
-fuori servizio;
-b. che prendono parte all’ispezione dell’armamento e dell’equipaggiamento personale;
-c. che consegnano, ritirano o sostituiscono l’armamento e l’equipaggiamento, ...26;
-d.27 che consegnano o ritirano cavalli di servizio;
-e. che partecipano a corsi speciali per l’adempimento del tiro obbligatorio;
+Il diritto del militare al soldo e ad altre indennità si prescrive in un anno a contare dal giorno in cui la pretesa è divenuta esigibile.
 
-Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 1990, in vigore dal 1° gen. 1991
-(RU 1990 1882 1892; FF 1989 II 942).
-Introdotto dal n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996
-(RS 510.10).
-Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966
-(RU 1965 887 895; FF 1965 II 353).
-Abrogato dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2003
-(RU 2002 3641 3642; FF 2002 768).
-Espressione stralciata dal n. 3 dell’all. alla LF del 22 giu. 1990 (RU 1990 1882;
-FF 1989 II 942).
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
+## 2. Soldo del grado
 
-Amministrazione dell’esercito – O dell’AF
+###### Art. 16[^40]
 
-f.
-g.
-3.
+###### Art. 17[^41]
 
-510.30
+<sup>1</sup> Gli ufficiali subalterni, gli aspiranti ufficiali, i sottufficiali, gli appuntati e i soldati ricevono un supplemento di soldo per i servizi non computati sulla durata dei corsi di ripetizione e richiesti per conseguire un grado superiore o per la loro formazione speciale.[^42]
 
-che si trovano in detenzione preventiva o scontano pene fuori servizio;
-che devono presentarsi a un’autorità militare;
+<sup>2</sup> Gli allievi piloti, gli allievi osservatori e gli allievi operatori di bordo ricevono un’indennità di volo durante la scuola sottufficiali, la scuola d’aviazione e per i giorni di allenamento che devono assolvere durante il periodo d’istruzione di volo.[^43]
 
-i piloti e gli osservatori istruiti, per l’allenamento individuale.
+<sup>2bis</sup> I militari che prestano all’estero un servizio di promovimento della pace con diritto al soldo o un servizio d’appoggio con diritto al soldo ricevono un supplemento di soldo durante tali servizi.[^44]
 
-Art. 1328
-Art. 1429
-Eventuali controversie concernenti il diritto al soldo sono decise dalla Base logistica
-dell’esercito.
-Art. 15
-Il diritto del militare al soldo e ad altre indennità si prescrive in un anno a contare dal
-giorno in cui la pretesa è divenuta esigibile.
+<sup>3</sup> L’ammontare del supplemento di soldo e dell’indennità di volo è stabilito dal Consiglio federale.
 
-2. Soldo del grado
-Art. 1630
-Art. 1731
-1 Gli ufficiali subalterni, gli aspiranti ufficiali, i sottufficiali, gli appuntati e i soldati
-ricevono un supplemento di soldo per i servizi non computati sulla durata dei corsi di
-ripetizione e richiesti per conseguire un grado superiore o per la loro formazione
-speciale.32
-2 Gli allievi piloti, gli allievi osservatori e gli allievi operatori di bordo ricevono
+###### Art. 18 e 19[^45]
 
-un’indennità di volo durante la scuola sottufficiali, la scuola d’aviazione e per i
-giorni di allenamento che devono assolvere durante il periodo d’istruzione di volo.33
-3 L’ammontare del supplemento di soldo e dell’indennità di volo è stabilito dal Consiglio federale.
+###### Art. 20 a 22[^46]
 
-28
-29
+# III. Sussistenza
 
-30
-31
-32
-33
+## 1. Sussistenza dei militari[^47]
 
-Abrogato dal n. I del DF del 21 mar. 1986 (RU 1986 1716; FF 1985 II 1105).
-Nuovo testo giusta il n. I 9 dell'O dell’AF del 20 dic. 2006 che adegua taluni atti normativi
-alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
-federale (RU 2006 5599; FF 2006 7109).
-Abrogato dal n. 8 dell’all. alla L militare del 3 feb. 1995 (RS 510.10).
-Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966
-(RU 1965 887 895; FF 1965 II 353).
-Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal
-1° gen. 1996 (RS 510.10).
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
+###### Art. 23
 
-5
+<sup>1</sup> Ogni militare che riceve il soldo ha diritto alla sussistenza.
 
-510.30
+<sup>2</sup> …[^48]
 
-Organizzazione e amministrazione
+###### Art. 24[^49]
 
-3. Soldo di funzione
-Art. 1834
-Gli ufficiali specialisti ricevono un soldo a seconda della loro funzione.
-Art. 1935
-1 I volontari non obbligati al servizio militare (cadetti, esploratori e altri) non rice-
-
-vono il soldo per il servizio volontario prestato.36 Hanno però diritto all’indennità di
-vestiario.37 Ove non sia loro possibile prendere i pasti e pernottare a casa hanno
-diritto anche alla sussistenza e all’alloggio. La Confederazione assume la responsabilità delle conseguenze di malattie e infortuni verificatisi durante l’adempimento del
-loro servizio.
-2 La Confederazione assume, nello stesso modo, la responsabilità per malattie e
-
-infortuni subiti, nell’esercizio delle loro funzioni, dalle persone designate dai Cantoni e dai Comuni per eseguire la mobilitazione38 e gli esercizi rispettivi, in quanto
-queste persone non siano obbligate al servizio militare ...39.
-3 È riservato il diritto di regresso della Confederazione verso l’autore del danno.
-4 Il Consiglio federale può mettere al beneficio dell’assicurazione militare le persone
-
-menzionate ai capoversi 1 e 2.
-Art. 20 a 2240
-
-34
-35
-36
-37
-38
-39
-40
-
-6
-
-Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal
-1° gen. 1996 (RS 510.10).
-Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966
-(RU 1965 887 895; FF 1965 II 353).
-Nuovo testo del per. 1 giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-Nuovo testo del per. 2 giusta il n. 3 dell’all. alla LF del 22 giu. 1990, in vigore dal
-1° gen. 1991 (RU 1990 1882 1892; FF 1989 II 942).
-Nuova denominazione giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal
-1° gen. 1996 (RS 510.10).
-Espressione stralciata dal n. 3 dell’all. alla LF del 22 giu. 1990 (RU 1990 1882;
-FF 1989 II 942).
-Abrogati dal n. 3 dell’all. della LF del 22 giu. 1990 (RU 1990 1882; FF 1989 II 942).
-
-Amministrazione dell’esercito – O dell’AF
-
-510.30
-
-III. Sussistenza
-1. Sussistenza dei militari41
-...42
-Art. 23
-1 Ogni militare che riceve il soldo ha diritto alla sussistenza.
-2 ...43
-
-Art. 2444
 I seguenti militari che non ricevono il soldo hanno diritto alla sussistenza:
-a.
 
-militari che devono viaggiare la vigilia per poter entrare in servizio all’ora
-prestabilita, per i pasti consumati fuori;
+- a.[^50] …
+- b. i partecipanti a corsi di tiro per ritardatari, per l’intera giornata;
+- c. per i militari agli arresti al di fuori del servizio, per l’intera giornata.
 
-b.
+###### Art. 25[^51]
 
-i partecipanti a corsi di tiro per ritardatari, per l’intera giornata;
+<sup>1</sup> I militari ricevono la sussistenza in natura o in pensione.
 
-c.
+<sup>2</sup> La sussistenza in natura costituisce la regola. Per determinati servizi può essere completata da un supplemento.
 
-per i militari agli arresti al di fuori del servizio, per l’intera giornata.
+<sup>3</sup> Se la truppa o singoli militari non possono ricevere la sussistenza in natura, viene loro corrisposta la sussistenza in pensione.
 
-Art. 2545
-1 I militari ricevono la sussistenza in natura o in pensione.
-2 La sussistenza in natura costituisce la regola. Per determinati servizi può essere
+<sup>4</sup> Il Consiglio federale stabilisce crediti quadro per la sussistenza in natura e la sussistenza in pensione.
 
-completata da un supplemento.
-3 Se la truppa o singoli militari non possono ricevere la sussistenza in natura, viene
+<sup>5</sup> La Base logistica dell’esercito stabilisce il credito di base per la sussistenza in natura, per persona e per giorno, nonché eventuali supplementi a seconda dell’evoluzione dei prezzi di mercato. Stabilisce le aliquote per la sussistenza in pensione.
 
-loro corrisposta la sussistenza in pensione.
-4 Il Consiglio federale stabilisce crediti quadro per la sussistenza in natura e la sus-
+###### Art. 26 e 27[^52]
 
-sistenza in pensione.
-5 L’Ufficio federale delle intendenze delle forze terrestri stabilisce il credito di base
+## 2. Sussistenza dei cavalli e dei muli
 
-per la sussistenza in natura, per persona e per giorno, nonché eventuali supplementi a
-seconda dell’evoluzione dei prezzi di mercato. Stabilisce le aliquote per la sussistenza in pensione.
+###### Art. 28
 
-41
-42
-43
-44
-45
+<sup>1</sup> Tutti i cavalli ed i muli stimati per il servizio, i cavalli ed i muli del deposito militare federale, come pure i cavalli privati degli istruttori, hanno diritto al foraggio dal giorno della presa in consegna da parte della truppa fino a quello della resa.[^53]
 
-Nuova denominazione giusta il n. I del DF del 21 mar. 1986 (RU 1986 1716;
-FF 1985 II 1105).
-Abrogato dal n. 8 dell’all. alla L militare del 3 feb. 1995 (RS 510.10).
-Abrogato dal n. I del DF del 13 ott. 1965 (RU 1965 887; FF 1965 II 353).
-Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal
-1° gen. 1996 (RS 510.10).
-Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal
-1° gen. 1996 (RS 510.10).
+<sup>2</sup> Il diritto al foraggio per questi cavalli e muli si estende parimente alla durata della loro permanenza in un deposito di cavalli o in una infermeria veterinaria.
 
-7
+<sup>3</sup> Il Consiglio federale fissa la razione di foraggio e l’aliquota dell’indennità di foraggio.[^54]
 
-510.30
+## 3. Approvvigionamento con viveri e foraggi
 
-Organizzazione e amministrazione
+###### Art. 29
 
-...46
-Art. 2647
-
-...48
-Art. 2749
-
-2. Sussistenza dei cavalli e dei muli
-Art. 28
-1 Tutti i cavalli ed i muli stimati per il servizio, i cavalli ed i muli del deposito mili-
-
-tare federale, come pure i cavalli privati degli istruttori, hanno diritto al foraggio dal
-giorno della presa in consegna da parte della truppa fino a quello della resa.50
-2 Il diritto al foraggio per questi cavalli e muli si estende parimente alla durata della
-
-loro permanenza in un deposito di cavalli o in una infermeria veterinaria.
-3 Il Consiglio federale fissa la razione di foraggio e l’aliquota dell’indennità di fo-
-
-raggio.51
-
-3. Approvvigionamento con viveri e foraggi
-Art. 29
 L’approvvigionamento con sussistenza e foraggi ha luogo:
-1.
 
-a cura della truppa stessa;
+- 1. a cura della truppa stessa;
+- 2.[^55] a cura dei magazzini di sussistenza dell’esercito o di altre truppe;
+- 3.[^56] a cura dei comandanti delle piazze di mobilitazione.
+- 4.[^57] …
 
-2.52
+###### Art. 30
 
-a cura dei magazzini di sussistenza dell’esercito, delle truppe del sostegno o
-di altre truppe;
+<sup>1</sup> Durante il servizio attivo, i depositi di viveri, di foraggi, di legna e di ogni altro genere di merce che non possono esser consegnati ad un’altra truppa o liquidati saranno affidati all’autorità comunale competente.
 
-3.53 a cura dei comandanti delle piazze di mobilitazione;
-4.
-46
-47
-48
-49
-50
-51
-52
-53
+<sup>2</sup> Le autorità comunali hanno l’obbligo di amministrare questi depositi. Esse sono tenute a prendere tutte le misure atte ad evitare il deterioramento delle merci e a provvedere alla loro sicurezza. Se ne derivano spese straordinarie, queste sono a carico della Confederazione.
 
-8
+# IV. Alloggio
 
-a cura dei Comuni.
+## 1. Disposizioni generali
 
-Abrogato dal n. 8 dell’all. alla L militare del 3 feb. 1995 (RS 510.10).
-Abrogato dal n. 8 dell’all. alla L militare del 3 feb. 1995 (RS 510.10).
-Abrogato dal n. 8 dell’all. alla L militare del 3 feb. 1995 (RS 510.10).
-Abrogato dal n. 8 dell’all. alla L militare del 3 feb. 1995 (RS 510.10).
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal
-1° gen. 1996 (RS 510.10).
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
+###### Art. 31
 
-Amministrazione dell’esercito – O dell’AF
+<sup>1</sup> La Confederazione provvede all’alloggio delle truppe.
 
-510.30
+<sup>2</sup>
 
-Art. 30
-1 Durante il servizio attivo, i depositi di viveri, di foraggi, di legna e di ogni altro
+L’alloggio delle truppe ha luogo:
 
-genere di merce che non possono esser consegnati ad un’altra truppa o liquidati
-saranno affidati all’autorità comunale competente.
-2 Le autorità comunali hanno l’obbligo di amministrare questi depositi. Esse sono
+- a.[^58] in caserme o edifici adattati a caserma (accasermamento);
+- b. in accantonamenti appartenenti ai Comuni ed agli abitanti;
+- c. in bivacchi;
+- d. presso gli abitanti.
 
-tenute a prendere tutte le misure atte ad evitare il deterioramento delle merci e a
-provvedere alla loro sicurezza. Se ne derivano spese straordinarie, queste sono a
-carico della Confederazione.
+<sup>3</sup> Il Consiglio federale fissa le indennità per l’alloggio delle truppe.
 
-IV. Alloggio
-1. Disposizioni generali
-Art. 31
-1 La Confederazione provvede all’alloggio delle truppe.
-2 L’alloggio delle truppe ha luogo:
+## 2. Casermaggio
 
-a.54 in caserme o edifici adattati a caserma (accasermamento);
-b.
+###### Art. 32[^59]
 
-in accantonamenti appartenenti ai Comuni ed agli abitanti;
-
-c.
-
-in bivacchi;
-
-d.
-
-presso gli abitanti.
-
-3 Il Consiglio federale fissa le indennità per l’alloggio delle truppe.
-
-2. Casermaggio
-Art. 3255
 Per l’uso di caserme o edifici adattati a caserma che non le appartengono, la Confederazione stipula contratti con i proprietari.
 
-3. Accantonamenti
-Art. 33
-1 I Comuni e i loro abitanti hanno l’obbligo di mettere a disposizione della truppa i
+## 3. Accantonamenti
 
-locali e le piazze adatti, con le installazioni e gli utensili necessari per l’alloggio
+###### Art. 33
 
-54
-55
+<sup>1</sup> I Comuni e i loro abitanti hanno l’obbligo di mettere a disposizione della truppa i locali e le piazze adatti, con le installazioni e gli utensili necessari per l’alloggio degli uomini, il ricovero degli animali dell’esercito e l’allogamento dei veicoli e del materiale.[^60]
 
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
+<sup>2</sup> …[^61]
 
-9
+<sup>3</sup> Gli abitanti sono obbligati, su istruzioni delle autorità comunali, a mettere a disposizione i locali d’alloggio e le piazze richiesti ed a preparare le prestazioni loro imposte.
 
-510.30
+###### Art. 34
 
-Organizzazione e amministrazione
+<sup>1</sup> Trattandosi di occupare una località, si dovrà tener conto delle condizioni igieniche di essa. Le località in cui si accertano malattie contagiose per l’uomo o gli animali, potranno essere occupate soltanto con il consenso dell’ufficiale preposto al servizio sanitario o veterinario.
 
-degli uomini, il ricovero degli animali dell’esercito e l’allogamento dei veicoli e del
-materiale.56
-2 ...57
-3 Gli abitanti sono obbligati, su istruzioni delle autorità comunali, a mettere a dispo-
+<sup>2</sup> Le autorità comunali sono tenute a notificare l’esistenza di tali malattie ai comandanti di truppe o ai loro organi incaricati di preparare gli accantonamenti.
 
-sizione i locali d’alloggio e le piazze richiesti ed a preparare le prestazioni loro
-imposte.
-Art. 34
-1 Trattandosi di occupare una località, si dovrà tener conto delle condizioni igieniche
+<sup>3</sup> Salva restando l’azione penale, le autorità comunali rispondono verso l’amministrazione militare di tutti i danni che potessero risultare dall’occultamento o dalla dissimulazione di malattie contagiose.
 
-di essa. Le località in cui si accertano malattie contagiose per l’uomo o gli animali,
-potranno essere occupate soltanto con il consenso dell’ufficiale preposto al servizio
-sanitario o veterinario.
-2 Le autorità comunali sono tenute a notificare l’esistenza di tali malattie ai coman-
+###### Art. 35
 
-danti di truppe o ai loro organi incaricati di preparare gli accantonamenti.
-3 Salva restando l’azione penale, le autorità comunali rispondono verso l’ammini-
+<sup>1</sup> I comandanti di truppe che intendono occupare accantonamenti o alloggi presso gli abitanti devono rivolgersi il più presto possibile alle autorità comunali, le quali sono tenute a fare i necessari preparativi.
 
-strazione militare di tutti i danni che potessero risultare dall’occultamento o dalla
-dissimulazione di malattie contagiose.
-Art. 35
-1 I comandanti di truppe che intendono occupare accantonamenti o alloggi presso gli
+<sup>2</sup> La truppa può domandare i locali d’alloggio direttamente agli abitanti solo quando non possa raggiungere a tempo le autorità comunali, oppure quando queste ultime non adempiano affatto o solo parzialmente i propri obblighi. In questi casi, i comandanti di truppe informano immediatamente delle disposizioni prese le autorità comunali e il comandante da cui dipendono.
 
-abitanti devono rivolgersi il più presto possibile alle autorità comunali, le quali sono
-tenute a fare i necessari preparativi.
-2 La truppa può domandare i locali d’alloggio direttamente agli abitanti solo quando
+<sup>3</sup> I comandanti vigilano, sotto la loro responsabilità, che la truppa domandi e occupi soltanto i locali di cui essa ha realmente bisogno.
 
-non possa raggiungere a tempo le autorità comunali, oppure quando queste ultime
-non adempiano affatto o solo parzialmente i propri obblighi. In questi casi, i comandanti di truppe informano immediatamente delle disposizioni prese le autorità comunali e il comandante da cui dipendono.
-3 I comandanti vigilano, sotto la loro responsabilità, che la truppa domandi e occupi
+###### Art. 36
 
-soltanto i locali di cui essa ha realmente bisogno.
-Art. 36
-1 Prima di occupare o di lasciare un accantonamento, la truppa verificherà lo stato
+<sup>1</sup> Prima di occupare o di lasciare un accantonamento, la truppa verificherà lo stato dei locali, delle istallazioni e degli utensili in presenza del proprietario o del suo mandatario o, in loro assenza, di un rappresentante dell’autorità comunale.
 
-dei locali, delle istallazioni e degli utensili in presenza del proprietario o del suo
-mandatario o, in loro assenza, di un rappresentante dell’autorità comunale.
-2 Dei difetti e dei danni sarà steso un verbale, firmato dal rappresentante della truppa
+<sup>2</sup> Dei difetti e dei danni sarà steso un verbale, firmato dal rappresentante della truppa e dal proprietario o suo mandatario, o dal rappresentante dell’autorità comunale.
 
-e dal proprietario o suo mandatario, o dal rappresentante dell’autorità comunale.
+<sup>3</sup> Quando lascia un accantonamento, la truppa deve riconsegnare in buon ordine le piazze, i locali, le installazioni ed i beni mobili da essa utilizzati; essa domanderà un’attestazione scritta.
 
-56
-57
+<sup>4</sup> Per i danni causati dall’occupazione da parte della truppa, sono applicabili le disposizioni concernenti la liquidazione delle pretese per danni cagionati alle colture ed alla proprietà.
 
-10
+###### Art. 37
 
-Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal
-1° gen. 1996 (RS 510.10).
-Abrogato dal n. 8 dell’all. alla L militare del 3 feb. 1995 (RS 510.10).
+<sup>1</sup> La truppa deve accettare i locali e le istallazioni assegnatile dalle autorità comunali, per quanto essi siano adatti per l’alloggio.
 
-Amministrazione dell’esercito – O dell’AF
+<sup>2</sup> Sulle divergenze fra comandanti di truppa e autorità comunali circa l’idoneità e l’uso di locali d’alloggio e installazioni decide il comandante della divisione territoriale.[^62]
 
-510.30
+<sup>3</sup> I locali riservati al culto, come pure i locali di lusso e gli edifici che non potrebbero essere occupati senza correre il rischio di subire danni e causare spese sproporzionate o altri gravi svantaggi (per esempio i locali d’interesse artistico o storico, gli alberghi di prima categoria, ecc.), non devono essere occupati che in caso di assoluta necessità.
 
-3 Quando lascia un accantonamento, la truppa deve riconsegnare in buon ordine le
+###### Art. 38[^63]
 
-piazze, i locali, le installazioni ed i beni mobili da essa utilizzati; essa domanderà
-un’attestazione scritta.
-4 Per i danni causati dall’occupazione da parte della truppa, sono applicabili le di-
+<sup>1</sup> Gli ufficiali, i sottufficiali superiori e singoli militari donne vengono di regola alloggiati in camere con letti.[^64]
 
-sposizioni concernenti la liquidazione delle pretese per danni cagionati alle colture
-ed alla proprietà.
-Art. 37
-1 La truppa deve accettare i locali e le istallazioni assegnatile dalle autorità comunali,
+<sup>2</sup> I sergenti capi, i sergenti e i caporali sono alloggiati, per quanto possibile, in locali separati da quelli della truppa.[^65]
 
-per quanto essi siano adatti per l’alloggio.
-2 Sulle divergenze fra comandanti di truppa e autorità comunali circa l’idoneità e
+<sup>3</sup> In mancanza di ufficiali o sottufficiali superiori, i militari che ne assumono le funzioni hanno lo stesso diritto d’alloggio degli ufficiali e dei sottufficiali superiori.[^66] Gli appuntati e i soldati che prestano servizio come sottufficiali hanno lo stesso diritto di questi ultimi. Detto diritto esiste unicamente se l’effettivo regolamentare secondo le prescrizioni concernenti l’organizzazione dell’esercito non è raggiunto e non è possibile procedere a un conguaglio nell’ambito del corpo di truppa.[^67]
 
-l’uso di locali d’alloggio e installazioni decide il comandante della divisione o brigata territoriale.58
-3 I locali riservati al culto, come pure i locali di lusso e gli edifici che non potrebbero
-essere occupati senza correre il rischio di subire danni e causare spese sproporzionate
-o altri gravi svantaggi (per esempio i locali d’interesse artistico o storico, gli alberghi
-di prima categoria, ecc.), non devono essere occupati che in caso di assoluta necessità.
+<sup>4</sup> Gli ufficiali superiori ed i comandanti di unità hanno diritto, per quanto possibile, a camere singole.
 
-Art. 3859
-1 Gli ufficiali, i sottufficiali superiori e singoli militari donne vengono di regola
+###### Art. 39
 
-alloggiati in camere con letti.60
-2 I sergenti e i caporali vengono alloggiati, per quanto possibile, in locali separati da
+<sup>1</sup> Le indennità per l’uso di locali sono corrisposte a contare dal giorno della presa in consegna fino a quello della restituzione. Il fatto di lasciare temporaneamente dei locali inutilizzati non sospende l’obbligo di pagare l’indennità.
 
-quelli della truppa.61
-3 In mancanza di ufficiali o sottufficiali superiori, i sergenti e i caporali che ne assu-
+<sup>2</sup> Per il calcolo delle indennità fanno norma gli effettivi della truppa e dei quadrupedi (senza deduzione degli uomini che si trovano in congedo per breve durata).
 
-mono le funzioni hanno lo stesso diritto d’alloggio degli ufficiali e dei sottufficiali
-superiori. Gli appuntati e i soldati che prestano servizio come sottufficiali hanno lo
-stesso diritto di questi ultimi. Detto diritto esiste unicamente se l’effettivo regolamentare secondo le prescrizioni concernenti l’organizzazione dell’esercito non è
-raggiunto e non è possibile procedere a un conguaglio nell’ambito del corpo di
-truppa.62
-4 Gli ufficiali superiori ed i comandanti di unità hanno diritto, per quanto possibile, a
-
-camere singole.
+<sup>3</sup> Nelle indennità versate per l’uso di locali è compreso il compenso per l’utilizzazione e l’usura normale dei locali, delle installazioni e delle apparecchiature, per lo sgombero e la sistemazione, come pure per la pulizia.[^68]
 
-58
-59
-60
-61
-62
-
-Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal
-1° gen. 1996 (RS 510.10).
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal
-1° gen. 1996 (RS 510.10).
-Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal
-1° gen. 1996 (RS 510.10).
-Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal
-1° gen. 1996 (RS 510.10).
+<sup>4</sup> Le controversie inerenti a pretese avanzate dal datore dell’accantonamento verso la Confederazione sono decise dalla Base logistica dell’esercito.[^69]
 
-11
+###### Art. 40[^70]
 
-510.30
+<sup>1</sup> La truppa regola i conti delle indennità di alloggio con l’autorità comunale. Questa è tenuta a pagare ai proprietari dei locali utilizzati, l’indennità loro spettante, subito dopo aver ricevuto l’importo dalla truppa.
 
-Organizzazione e amministrazione
+<sup>2</sup> Se i proprietari dei locali lo domandano, l’autorità comunale deve presentare loro il conteggio, allestito dalla truppa, delle indennità cui essi hanno diritto.
 
-Art. 39
-1 Le indennità per l’uso di locali sono corrisposte a contare dal giorno della presa in
-
-consegna fino a quello della restituzione. Il fatto di lasciare temporaneamente dei
-locali inutilizzati non sospende l’obbligo di pagare l’indennità.
-2 Per il calcolo delle indennità fanno norma gli effettivi della truppa e dei quadrupedi
+<sup>3</sup> L’autorità comunale o le persone da essa incaricate non hanno diritto ad alcuna indennità per i lavori necessari alla preparazione dell’alloggio della truppa.
 
-(senza deduzione degli uomini che si trovano in congedo per breve durata).
-3 Nelle indennità versate per l’uso di locali è compreso il compenso per l’utilizza-
+<sup>4</sup> I Comuni devono indennizzare a loro spese, entro i limiti delle aliquote stabilite dal Consiglio federale per l’alloggio della truppa, i proprietari dei locali che devono essere messi a disposizione gratuitamente giusta l’articolo 132 della LM[^71].
 
-zione e l’usura normale dei locali, delle installazioni e delle apparecchiature, per lo
-sgombero e la sistemazione, come pure per la pulizia.63
-4 Le controversie inerenti a pretese avanzate dal datore dell’accantonamento verso la
+<sup>5</sup> <sup>°°</sup>Le controversie inerenti a pretese avanzate dal datore dell’accantonamento verso i Comuni sono decise dalla Base logistica dell’esercito.[^72]
 
-Confederazione sono decise dalla Base logistica dell’esercito.64
-Art. 4065
-1 La truppa regola i conti delle indennità di alloggio con l’autorità comunale. Questa
+###### Art. 41[^73]
 
-è tenuta a pagare ai proprietari dei locali utilizzati, l’indennità loro spettante, subito
-dopo aver ricevuto l’importo dalla truppa.
-2 Se i proprietari dei locali lo domandano, l’autorità comunale deve presentare loro il
+## 4. Bivacco
 
-conteggio, allestito dalla truppa, delle indennità cui essi hanno diritto.
-3 L’autorità comunale o le persone da essa incaricate non hanno diritto ad alcuna
+###### Art. 42
 
-indennità per i lavori necessari alla preparazione dell’alloggio della truppa.
-4 I Comuni devono indennizzare a loro spese, entro i limiti delle aliquote stabilite dal
+<sup>1</sup> I Comuni ed i loro abitanti hanno l’obbligo di mettere a disposizione della truppa il terreno necessario per il bivacco.
 
-Consiglio federale per l’alloggio della truppa, i proprietari dei locali che devono
-essere messi a disposizione gratuitamente giusta l’articolo 132 della LM66.
-Le controversie inerenti a pretese avanzate dal datore dell’accantonamento verso i
-Comuni sono decise dalla Base logistica dell’esercito.67
+<sup>2</sup> I Comuni sono inoltre tenuti a fornire la paglia necessaria verso indennità.
 
-5
-
-Art. 4168
+<sup>3</sup> È permesso far uso dei campeggi organizzati e di campi sportivi soltanto d’intesa con i proprietari.[^74]
 
-63
-64
+## 5. Acquartieramento presso gli abitanti
 
-65
-66
-67
-
-68
-
-12
-
-Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-Nuovo testo giusta il n. I 9 dell'O dell’AF del 20 dic. 2006 che adegua taluni atti normativi
-alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
-federale (RU 2006 5599; FF 2006 7109).
-Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966
-(RU 1965 887 895; FF 1965 II 353).
-Nuovo riferimento giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal
-1° gen. 1996 (RS 510.10).
-Nuovo testo giusta il n. I 9 dell'O dell’AF del 20 dic. 2006 che adegua taluni atti normativi
-alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
-federale (RU 2006 5599; FF 2006 7109).
-Abrogato dal n. I del DF del 21 mar. 1986 (RU 1986 1716; FF 1985 II 1105).
+###### Art. 43
 
-Amministrazione dell’esercito – O dell’AF
-
-510.30
+<sup>1</sup> L’acquartieramento presso gli abitanti costituisce l’eccezione. In questi casi gli uomini ed i quadrupedi dell’esercito vengono ripartiti fra le diverse economie domestiche a seconda delle possibilità di esse. La ripartizione è fatta dall’autorità comunale d’intesa con il comandante di truppe. L’articolo 38 è applicabile per analogia.
 
-4. Bivacco
-Art. 42
-1 I Comuni ed i loro abitanti hanno l’obbligo di mettere a disposizione della truppa il
-terreno necessario per il bivacco.
-2 I Comuni sono inoltre tenuti a fornire la paglia necessaria verso indennità.
-3 È permesso far uso dei campeggi organizzati e di campi sportivi soltanto d’intesa
-
-con i proprietari.69
-
-5. Acquartieramento presso gli abitanti
-Art. 43
-1 L’acquartieramento presso gli abitanti costituisce l’eccezione. In questi casi gli
-uomini ed i quadrupedi dell’esercito vengono ripartiti fra le diverse economie domestiche a seconda delle possibilità di esse. La ripartizione è fatta dall’autorità comunale d’intesa con il comandante di truppe. L’articolo 38 è applicabile per analogia.
-2 In caso di acquartieramento presso gli abitanti, l’alloggiatore può essere obbligato a
-
-fornire, verso indennità, la sussistenza per uomini e quadrupedi.
-3 I locali d’abitazione, le camere e le cucine necessari dovranno essere lasciati a
-
-disposizione degli abitanti.
+<sup>2</sup> In caso di acquartieramento presso gli abitanti, l’alloggiatore può essere obbligato a fornire, verso indennità, la sussistenza per uomini e quadrupedi.
 
-6.70 Prescrizione
-Art. 43a71
-Tutte le pretese concernenti le indennità per l’alloggio della truppa si prescrivono in
-un anno a contare dal giorno della partenza della truppa.
-
-69
-
-70
-71
-
-Introdotto dal n. I del DF del 13 ott. 1965 (RU 1965 887; FF 1965 II 353). Nuovo testo
-giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716 1723;
-FF 1985 II 1105).
-Introdotto dal n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-Introdotto dal n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-
-13
-
-510.30
-
-Organizzazione e amministrazione
-
-V. Viaggi e trasporti
-1. Ferrovie, battelli, posta e altre imprese pubbliche di trasporto
-Art. 4472
-La Confederazione assume le spese del trasporto con mezzi pubblici per l’entrata in
-servizio e il licenziamento delle truppe, dei viaggi di servizio e di tutti i trasporti di
-truppe, veicoli, animali dell’esercito e materiale per le esigenze di servizio
-dell’esercito. Il Consiglio federale può prevedere che i costi per viaggi di congedo
-siano assunti del tutto o parzialmente dalla Confederazione.
-Art. 45 a 5673
-
-2. ...
-Art. 57 e 5874
-
-VI. ...
-Art. 59 a 7975
-
-VII. ...
-Art. 80 a 8576
-
-72
-73
-74
-75
-76
-
-14
-
-Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal
-1° gen. 1996 (RS 510.10).
-Abrogati dal n. I del DF del 13 ott. 1965 (RU 1965 887; FF 1965 II 353).
-Vedi nondimeno RU 1966 671 n. 1 e RU 1968 521 art. 128 cpv. 2 lett. c.
-Abrogati dal n. I del DF del 13 ott. 1965 (RU 1965 887; FF 1965 II 353).
-Vedi nondimeno RU 1966 671 n. 1 e RU 1968 521 art. 128 cpv. 2 lett. c.
-Abrogati dal n. I del DF del 13 ott. 1965 (RU 1965 887; FF 1965 II 353).
-Vedi nondimeno RU 1966 671 n. 1 e RU 1968 521 art. 128 cpv. 2 lett. c.
-Abrogati dal n. I del DF del 13 ott. 1965 (RU 1965 887; FF 1965 II 353).
-Vedi nondimeno RU 1966 671 n. 1 e RU 1968 521 art. 128 cpv. 2 lett. c.
-
-Amministrazione dell’esercito – O dell’AF
-
-510.30
-
-VIII. Danni alle colture e alla proprietà
-1. Disposizioni generali
-Art. 86 e 8777
-Art. 88
-1 e 2 ... 78
-3 La truppa prende in consegna e restituisce le piazze di tiro se possibile in presenza
-
-del proprietario o del suo rappresentante. A costui può essere corrisposta un’indennità forfettaria, stabilita dal Consiglio federale.79
-
-2. ...
-a. ...
-Art. 89 a 9780
-
-VIIIa. Impianti militari81
-Art. 98
-1 Il diritto di acquistare fondi per impianti militari, o di costituire a tal fine diritti reali
+<sup>3</sup> I locali d’abitazione, le camere e le cucine necessari dovranno essere lasciati a disposizione degli abitanti.
 
-su beni immobili, spetta al Dipartimento federale della difesa, della protezione della
-popolazione e dello sport (DDPS)82.
-2 Il DDPS è autorizzato, se è necessario, a procedere all’espropriazione.
+## 6.[^75] Prescrizione
 
-Art. 9983
+###### Art. 43a
 
-77
-78
-79
-80
-81
-82
+Tutte le pretese concernenti le indennità per l’alloggio della truppa si prescrivono in un anno a contare dal giorno della partenza della truppa.
 
-83
+# V. Viaggi e trasporti
 
-Abrogato dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004
-(RU 2002 3641, 2003 4005; FF 2002 768).
-Abrogato dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004
-(RU 2002 3641, 2003 4005; FF 2002 768).
-Introdotto dal n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1716 1723; FF 1985 II 1105).
-Abrogati dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004
-(RU 2002 3641, 2003 4005; FF 2002 768).
-Originario titolo b. Nuovo testo giusta il n. I del O dell’AF del 4 ott. 2002, in vigore dal 1°
-gen. 2004 (RU 2002 3641, 2003 4005; FF 2002 768).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
-Abrogato dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004
-(RU 2002 3641, 2003 4005; FF 2002 768).
+## 1. Ferrovie, battelli, posta e altre imprese pubbliche di trasporto
 
-15
+###### Art. 44[^76]
 
-510.30
+La Confederazione assume le spese del trasporto con mezzi pubblici per l’entrata in servizio e il licenziamento delle truppe, dei viaggi di servizio e di tutti i trasporti di truppe, veicoli, animali dell’esercito e materiale per le esigenze di servizio dell’esercito. Il Consiglio federale può prevedere che i costi per viaggi di congedo siano assunti del tutto o parzialmente dalla Confederazione.
 
-Organizzazione e amministrazione
+###### Art. 45 a 56[^77]
 
-c. ...
-Art. 10084
+## 2. …
 
-IX. ...
-1. ....
-Art. 101 a 10385
+###### Art. 57 e 58[^78]
 
-2. ...
-Art. 10486
-Art. 10587
-Art. 106 a 10888
+# VI. …
 
-X. Requisizione
-Art. 10989
-1 In caso di servizio attivo, gli stati maggiori e la truppa possono procurarsi, median-
+###### Art. 59 a 79[^79]
 
-te requisizione, i mezzi ausiliari di cui abbisognano per l’adempimento dei loro
-compiti. Sono riservati gli accordi speciali conchiusi con Stati esteri.
-2 La requisizione può estendersi a beni mobili e immobili.
-3 Ove un diritto di requisizione spetti agli organi della protezione civile e dell’economia di guerra, le disposizioni seguenti si applicano, per analogia, anche a queste
-requisizioni. Il Consiglio federale emana le prescrizioni che disciplinano la coordinazione e la procedura.
+# VII. …
 
-84
-85
-86
-87
-88
-89
+###### Art. 80 a 85[^80]
 
-16
+# VIII. Danni alle colture e alla proprietà
 
-Abrogato dal n. II della LF del 22 giu. 1984 che modifica l’OM (RU 1984 1324;
-FF 1983 II 446).
-Abrogati dal n. V cpv. 2 della LF del 5 ott. 1967 che modifica l’OM (RU 1968 74;
-FF 1966 II 285).
-Abrogato dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004
-(RU 2002 3641, 2003 4005; FF 2002 768).
-Abrogato dal. n. 21 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
-Abrogati dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004
-(RU 2002 3641, 2003 4005; FF 2002 768).
-Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966
-(RU 1965 887 895; FF 1965 II 353).
+## 1. Disposizioni generali
 
-Amministrazione dell’esercito – O dell’AF
+###### Art. 86 e 87[^81]
 
-510.30
+###### Art. 88
 
-Art. 11090
-1 La preparazione della requisizione comprende in modo particolare:
+<sup>1 e<sup>2</sup></sup> … [^82]
 
-a.
+<sup>3</sup> La truppa prende in consegna e restituisce le piazze di tiro se possibile in presenza del proprietario o del suo rappresentante. A costui può essere corrisposta un’indennità forfettaria, stabilita dal Consiglio federale.[^83]
 
-l’accertamento dell’effettivo delle diverse categorie di beni requisibili;
+## 2. …
 
-b.
+###### Art. 89 a 97[^84]
 
-l’obbligo per i Cantoni o i Comuni e, con il loro consenso, per degli organismi privati, di tenere un controllo di questi beni;
+# VIIIa. Impianti militari[^85]
 
-c.
+###### Art. 98
 
-l’allestimento degli ordini di fornitura per questi beni;
+<sup>1</sup> Il diritto di acquistare fondi per impianti militari, o di costituire a tal fine diritti reali su beni immobili, spetta al Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS)[^86].
 
-d.
+<sup>2</sup> Il DDPS è autorizzato, se è necessario, a procedere all’espropriazione.
 
-l’obbligo per il detentore di beni assoggettati a un ordine di fornitura di notificarne le mutazioni e di presentarli gratuitamente alle ispezioni periodiche.
+###### Art. 99[^87]
 
-2 Il Consiglio federale emana le prescrizioni concernenti i controlli, le notificazioni
-obbligatorie e le ispezioni.
+###### Art. 100[^88]
 
-Art. 11191
-1 L’ordine di messa di picchetto dell’esercito vale anche per i beni assoggettati a un
+# IX. …
 
-ordine di fornitura.
-2 Dopo che è stata ordinata la messa di picchetto, il commercio di questi beni e la
+###### Art. 101 a 103[^89]
 
-loro esportazione sono vietati senza autorizzazione del DDPS.
-3 Il detentore dei beni assoggettati a un ordine di fornitura deve tenerli pronti per
+###### Art. 104[^90]
 
-essere presentati in ogni momento.
-Art. 11292
-1 I detentori sono tenuti a presentare, senza indennità, i beni assoggettati a un ordine
+###### Art. 105[^91]
 
-di fornitura conformemente alle indicazioni dell’affisso di mobilitazione o alle istruzioni particolari.
-2 Quando dei beni assoggettati a un ordine di fornitura devono essere presentati su
+###### Art. 106 a 108[^92]
 
-una polizza di fornitura o d’ispezione, la Confederazione assume la responsabilità
-dei danni in cui potesse incorrere il conducente durante il tragitto diretto di andata e
-ritorno e durante la stima di entrata e di uscita o l’ispezione, sempre che alcuna colpa
-non sia imputabile al conducente o a un terzo. L’articolo 135 capoversi 2 a 4 LM è
-applicabile per analogia.93
+# X. Requisizione
 
-90
-91
-92
-93
+###### Art. 109[^93]
 
-Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966
-(RU 1965 887 895; FF 1965 II 353).
-Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966
-(RU 1965 887 895; FF 1965 II 353).
-Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966
-(RU 1965 887 895; FF 1965 II 353).
-Nuovo testo del per. giusta il n. I del O dell’AF del 4 ott. 2002, in vigore dal 1° gen. 2004
-(RU 2002 3641, 2003 4005; FF 2002 768).
-
-17
-
-510.30
-
-Organizzazione e amministrazione
+<sup>1</sup> In caso di servizio attivo, gli stati maggiori e la truppa possono procurarsi, mediante requisizione, i mezzi ausiliari di cui abbisognano per l’adempimento dei loro compiti. Sono riservati gli accordi speciali conchiusi con Stati esteri.
 
-Art. 11394
-1 Durante la requisizione, il detentore ha diritto a un’indennità adeguata.
-2 La Confederazione assume la responsabilità per i danni e le perdite che si verifi-
+<sup>2</sup> La requisizione può estendersi a beni mobili e immobili.
 
-cassero durante la requisizione, a meno che essi siano imputabili all’usura normale
-oppure a difetti o a insufficienze esistenti prima della requisizione.
-3 La
+<sup>3</sup> Ove un diritto di requisizione spetti agli organi della protezione civile e dell’economia di guerra, le disposizioni seguenti si applicano, per analogia, anche a queste requisizioni. Il Consiglio federale emana le prescrizioni che disciplinano la coordinazione e la procedura.
 
-Confederazione assume la responsabilità anche dei danni che si verificano
-durante la stima d’entrata e d’uscita o le ispezioni. L’articolo 135 capoversi 2–4 LM
-è applicabile per analogia.95
+###### Art. 110[^94]
 
-4 Il Consiglio federale emana le prescrizioni concernenti le stime di entrata e di
+<sup>1</sup>
 
-uscita; stabilisce le quote massime di stima e d’indennità per i beni requisiti.
+La preparazione della requisizione comprende in modo particolare:
 
-XI. ...
-1. ...
-Art. 114 a 11896
+- a. l’accertamento dell’effettivo delle diverse categorie di beni requisibili;
+- b. l’obbligo per i Cantoni o i Comuni e, con il loro consenso, per degli organismi privati, di tenere un controllo di questi beni;
+- c. l’allestimento degli ordini di fornitura per questi beni;
+- d. l’obbligo per il detentore di beni assoggettati a un ordine di fornitura di notificarne le mutazioni e di presentarli gratuitamente alle ispezioni periodiche.
 
-2. ...
-Art. 119 a 12297
+<sup>2</sup> Il Consiglio federale emana le prescrizioni concernenti i controlli, le notificazioni obbligatorie e le ispezioni.
 
-3. ...
-Art. 123 e 12498
+###### Art. 111[^95]
 
-94
-95
-96
-97
-98
+<sup>1</sup> L’ordine di messa di picchetto dell’esercito vale anche per i beni assoggettati a un ordine di fornitura.
 
-18
+<sup>2</sup> Dopo che è stata ordinata la messa di picchetto, il commercio di questi beni e la loro esportazione sono vietati senza autorizzazione del DDPS.
 
-Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966
-(RU 1965 887 895; FF 1965 II 353).
-Nuovo testo giusta il n. I del O dell’AF del 4 ott. 2002, in vigore dal 1° gen. 2004
-(RU 2002 3641, 2003 4005; FF 2002 768).
-Abrogati dal n. V cpv. 2 della LF del 5 ott. 1967 che modifica l’OM (RU 1968 74;
-FF 1966 II 285).
-Abrogati dal n. II della LF del 22 giu. 1984 che modifica l’OM (RU 1984 1324;
-FF 1983 II 446).
-Abrogati dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004
-(RU 2002 3641, 2003 4005; FF 2002 768).
+<sup>3</sup> Il detentore dei beni assoggettati a un ordine di fornitura deve tenerli pronti per essere presentati in ogni momento.
 
-Amministrazione dell’esercito – O dell’AF
+###### Art. 112[^96]
 
-510.30
+<sup>1</sup> I detentori sono tenuti a presentare, senza indennità, i beni assoggettati a un ordine di fornitura conformemente alle indicazioni dell’affisso di mobilitazione o alle istruzioni particolari.
 
-XII. ...
-1. ...
-Art. 12599
+<sup>2</sup> Quando dei beni assoggettati a un ordine di fornitura devono essere presentati su una polizza di fornitura o d’ispezione, la Confederazione assume la responsabilità dei danni in cui potesse incorrere il conducente durante il tragitto diretto di andata e ritorno e durante la stima di entrata e di uscita o l’ispezione, sempre che alcuna colpa non sia imputabile al conducente o a un terzo. L’articolo 135 capoversi 2 a 4 LM è applicabile per analogia.[^97]
 
-2. ...
-Art. 126 e 127100
+###### Art. 113[^98]
 
-3. ...
-Art. 128 a 131101
-Art. 132 a 164102
+<sup>1</sup> Durante la requisizione, il detentore ha diritto a un’indennità adeguata.
 
-XIII. Disposizioni transitorie e finali
-Art. 165103
-Art. 166104
-Art. 167
-1 Il Consiglio federale fissa la data dell’entrata in vigore del presente decreto105.106
-2 A contare da questa data sono abrogate tutte le disposizioni ad esso contrarie e
+<sup>2</sup> La Confederazione assume la responsabilità per i danni e le perdite che si verificassero durante la requisizione, a meno che essi siano imputabili all’usura normale oppure a difetti o a insufficienze esistenti prima della requisizione.
 
-segnatamente:
+<sup>3</sup> La Confederazione assume la responsabilità anche dei danni che si verificano durante la stima d’entrata e d’uscita o le ispezioni. L’articolo 135 capoversi 2–4 LM è applicabile per analogia.[^99]
 
-99
-100
-101
-102
-103
-104
-105
-106
+<sup>4</sup> Il Consiglio federale emana le prescrizioni concernenti le stime di entrata e di uscita; stabilisce le quote massime di stima e d’indennità per i beni requisiti.
 
-Abrogati dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004
-(RU 2002 3641, 2003 4005; FF 2002 768).
-Abrogati dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004
-(RU 2002 3641, 2003 4005; FF 2002 768).
-Abrogati dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004
-(RU 2002 3641, 2003 4005; FF 2002 768).
-Abrogati dal n. I del DF del 10 ago. 1971 (RU 1971 936; FF 1970 II 949).
-Abrogato dal n. I del DF del 13 ott. 1965 (RU 1965 887; FF 1965 II 353).
-Abrogato dall’art. 22 cpv. 2 lett. c della LF del 4 ott. 1963 sull’edilizia di protezione civile
-(RS 520.2).
-Oggi: Ordinanza dell’Assemblea federale (art. 163 cpv. 1 Cost., RS 101).
-Nuovo testo giusta il n. I del O dell’AF del 4 ott. 2002, in vigore dal 1° gen. 2004
-(RU 2002 3641, 2003 4005; FF 2002 768).
+# XI. …
 
-19
+## 1. …
 
-510.30
+###### Art. 114 a 118[^100]
 
-Organizzazione e amministrazione
+## 2. …
 
-a.
+###### Art. 119 a 122[^101]
 
-la risoluzione federale del 27 marzo 1885107 sulla introduzione definitiva del
-regolamento d’amministrazione per l’armata svizzera e il regolamento di amministrazione per l’armata svizzera, della stessa data108;
+## 3. …
 
-b.
+###### Art. 123 e 124[^102]
 
-il decreto dell’Assemblea federale del 19 dicembre 1946109 che approva la
-modificazione del regolamento d’amministrazione per l’armata svizzera.
+# XII. …
 
-3 Il Consiglio federale è incaricato di eseguirlo.
+## 1. …
 
-Data dell’entrata in vigore: 1° gennaio 1950110
+###### Art. 125[^103]
 
-107
-108
-109
-110
+## 2. …
 
-20
+###### Art. 126 e 127[^104]
 
-[RU 8 196]
-[RU 8 198, 62 1082]
-[RU 8 198, 62 1082]
-DCF del 22 ago. 1949 (RU 1949 II 1177).
+## 3. …
+
+###### Art. 128 a 131[^105]
+
+###### Art. 132 a 164[^106]
+
+# XIII. Disposizioni transitorie e finali
+
+###### Art. 165[^107]
+
+###### Art. 166[^108]
+
+###### Art. 167
+
+<sup>1</sup> Il Consiglio federale fissa la data dell’entrata in vigore del presente decreto[^109].[^110]
+
+<sup>2</sup>
+
+A contare da questa data sono abrogate tutte le disposizioni ad esso contrarie e segnatamente:
+
+- a. la risoluzione federale del 27 marzo 1885[^111] sulla introduzione definitiva del regolamento d’amministrazione per l’armata svizzera e il regolamento di amministrazione per l’armata svizzera, della stessa data[^112];
+- b. il decreto dell’Assemblea federale del 19 dicembre 1946[^113] che approva la modificazione del regolamento d’amministrazione per l’armata svizzera.
+
+<sup>3</sup> Il Consiglio federale è incaricato di eseguirlo.
+
+Data dell’entrata in vigore: 1° gennaio 1950[^114]
+
+[^1]: Nuovo testo giusta il n. I dell’O dell’AF del 4 ott. 2002, in vigore dal 1° gen. 2004 (RU 2002 3641, 2003 4005; FF 2002 768).
+[^2]: RS 510.10
+[^3]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^4]: BBl 1948 II 1053 ediz. ted.; FF 1948 II 997 ediz. franc.
+[^5]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^6]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^7]: Nuova espressione giusta il n. I dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939). Di detta mod. è tenuto conto in tutte il presente testo.
+[^8]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^9]: Nuova espressione giusta il n. I dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939). Di detta mod. è tenuto conto in tutte il presente testo.
+[^10]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^11]: Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1).
+[^12]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^13]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^14]: Nuova locuzione giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1). Di tale mod. è tenuto conto in tutto il presente testo.
+[^15]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^16]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^17]: Abrogato dal n. I dell’O dell’AF del 18 mar. 2016, con effetto dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^18]: Introdotto dal n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^19]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^20]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^21]: Nuovo testo giusta il n. I 9 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 5599; FF 2006 7109).
+[^22]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^23]: Originario n. 4.
+[^24]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^25]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^26]: Introdotto dal n. I d dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^27]: Introdotto dal n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1).
+[^28]: Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966 (RU 1965 887 895; FF 1965 II 353).
+[^29]: Abrogato dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3641; FF 2002 768).
+[^30]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^31]: Abrogata dal n. I dell’O dell’AF del 18 mar. 2016, con effetto dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^32]: Espr. stralciata dal n. 3 dell’all. alla LF del 22 giu. 1990, con effetto dal 1° gen. 1991 (RU 1990 1882; FF 1989 II 942).
+[^33]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^34]: Introdotta dal n. I dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^35]: RS 831.10
+[^36]: Introdotta dal n. I dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^37]: Introdotta dal n. I dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^38]: Abrogato dal n. I del DF del 21 mar. 1986, con effetto dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^39]: Nuovo testo giusta il n. I 9 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 5599; FF 2006 7109).
+[^40]: Abrogato dal n. 8 dell’all. alla L militare del 3 feb. 1995, con effetto dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1).
+[^41]: Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966 (RU 1965 887; FF 1965 II 353).
+[^42]: Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1).
+[^43]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^44]: Introdotto dal n. I dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^45]: Abrogati dal n. I dell’O dell’AF del 18 mar. 2016, con effetto dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^46]: Abrogati dal n. 3 dell’all. della LF del 22 giu. 1990, con effetto dal 1° gen. 1991 (RU 1990 1882; FF 1989 II 942).
+[^47]: Nuova denominazione giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^48]: Abrogato dal n. I del DF del 13 ott. 1965, con effetto dal 1° gen. 1966 (RU 1965 887; FF 1965 II 353).
+[^49]: Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1).
+[^50]: Abrogata dal n. I dell’O dell’AF del 18 mar. 2016, con effetto dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^51]: Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1).
+[^52]: Abrogati dal n. 8 dell’all. alla L militare del 3 feb. 1995, con effetto dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1).
+[^53]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^54]: Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1).
+[^55]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^56]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^57]: Abrogato dal n. I dell’O dell’AF del 18 mar. 2016, con effetto dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^58]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^59]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^60]: Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1).
+[^61]: Abrogato dal n. 8 dell’all. alla L militare del 3 feb. 1995, con effetto dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1).
+[^62]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^63]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^64]: Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1).
+[^65]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^66]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2299; FF 2014 5939).
+[^67]: Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1).
+[^68]: Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^69]: Nuovo testo giusta il n. I 9 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 5599; FF 2006 7109).
+[^70]: Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966 (RU 1965 887; FF 1965 II 353).
+[^71]: Nuovo riferimento giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1).
+[^72]: Nuovo testo giusta il n. I 9 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 5599; FF 2006 7109).
+[^73]: Abrogato dal n. I del DF del 21 mar. 1986, con effetto dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^74]: Introdotto dal n. I del DF del 13 ott. 1965 (RU 1965 887; FF 1965 II 353). Nuovo testo giusta il n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^75]: Introdotto dal n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^76]: Nuovo testo giusta il n. 8 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1).
+[^77]: Abrogati dal n. I del DF del 13 ott. 1965, con effetto dal 1° gen. 1966 (RU 1965 887; FF 1965 II 353). Vedi nondimeno RU 1966 671 n. 1 e RU 1968 521 art. 128 cpv. 2 lett. c.
+[^78]: Abrogati dal n. I del DF del 13 ott. 1965, con effetto dal 1° gen. 1966 (RU 1965 887; FF 1965 II 353). Vedi nondimeno RU 1966 671 n. 1 e RU 1968 521 art. 128 cpv. 2 lett. c.
+[^79]: Abrogati dal n. I del DF del 13 ott. 1965, con effetto dal 1° gen. 1966 (RU 1965 887; FF 1965 II 353). Vedi nondimeno RU 1966 671 n. 1 e RU 1968 521 art. 128 cpv. 2 lett. c.
+[^80]: Abrogati dal n. I del DF del 13 ott. 1965, con effetto dal 1° gen. 1966 (RU 1965 887; FF 1965 II 353). Vedi nondimeno RU 1966 671 n. 1 e RU 1968 521 art. 128 cpv. 2 lett. c.
+[^81]: Abrogato dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004 (RU 2002 3641, 2003 4005; FF 2002 768).
+[^82]: Abrogato dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004 (RU 2002 3641, 2003 4005; FF 2002 768).
+[^83]: Introdotto dal n. I del DF del 21 mar. 1986, in vigore dal 1° gen. 1987 (RU 1986 1716; FF 1985 II 1105).
+[^84]: Abrogati dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004 (RU 2002 3641, 2003 4005; FF 2002 768).
+[^85]: Originario titolo b. Nuovo testo giusta il n. I dell’O dell’AF del 4 ott. 2002, in vigore dal 1° gen. 2004 (RU 2002 3641, 2003 4005; FF 2002 768).
+[^86]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è stato tenuto conto in tutto il presente testo.
+[^87]: Abrogato dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004 (RU 2002 3641, 2003 4005; FF 2002 768).
+[^88]: Abrogato dal n. II della LF del 22 giu. 1984 che modifica l’OM, con effetto dal 1° gen. 1985 (RU 1984 1324; FF 1983 II 446).
+[^89]: Abrogati dal n. V cpv. 2 della LF del 5 ott. 1967 che modifica l’OM, con effetto dal 1° feb. 1968 (RU 1968 74; FF 1966 II 285).
+[^90]: Abrogato dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004 (RU 2002 3641, 2003 4005; FF 2002 768).
+[^91]: Abrogato dal. n. 21 dell’all. alla LF del 4 ott. 1991, con effetto dal 15 feb. 1992 (RU 1992 288; FF 1991 II 413).
+[^92]: Abrogati dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004 (RU 2002 3641, 2003 4005; FF 2002 768).
+[^93]: Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966 (RU 1965 887; FF 1965 II 353).
+[^94]: Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966 (RU 1965 887; FF 1965 II 353).
+[^95]: Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966 (RU 1965 887; FF 1965 II 353).
+[^96]: Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966 (RU 1965 887; FF 1965 II 353).
+[^97]: Nuovo testo del per. giusta il n. I dell’O dell’AF del 4 ott. 2002, in vigore dal 1° gen. 2004 (RU 2002 3641, 2003 4005; FF 2002 768).
+[^98]: Nuovo testo giusta il n. I del DF del 13 ott. 1965, in vigore dal 1° gen. 1966 (RU 1965 887; FF 1965 II 353).
+[^99]: Nuovo testo giusta il n. I dell’O dell’AF del 4 ott. 2002, in vigore dal 1° gen. 2004 (RU 2002 3641, 2003 4005; FF 2002 768).
+[^100]: Abrogati dal n. V cpv. 2 della LF del 5 ott. 1967 che modifica l’OM, con effetto dal 1° feb. 1968 (RU 1968 74; FF 1966 II 285).
+[^101]: Abrogati dal n. II della LF del 22 giu. 1984 che modifica l’OM, con effetto dal 1° gen. 1985 (RU 1984 1324; FF 1983 II 446).
+[^102]: Abrogati dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004 (RU 2002 3641, 2003 4005; FF 2002 768).
+[^103]: Abrogati dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004 (RU 2002 3641, 2003 4005; FF 2002 768).
+[^104]: Abrogati dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004 (RU 2002 3641, 2003 4005; FF 2002 768).
+[^105]: Abrogati dal n. I dell’O dell’AF del 4 ott. 2002, con effetto dal 1° gen. 2004 (RU 2002 3641, 2003 4005; FF 2002 768).
+[^106]: Abrogati dal n. I del DF del 10 ago. 1971, con effetto dal 1° gen. 1972 (RU 1971 936; FF 1970 II 949).
+[^107]: Abrogato dal n. I del DF del 13 ott. 1965, con effetto dal 1° gen. 1966 (RU 1965 887; FF 1965 II 353).
+[^108]: Abrogato dall’art. 22 cpv. 2 lett. c della LF del 4 ott. 1963 sull’edilizia di protezione civile, con effetto dal 25 ott. 1964 (RU 1964 485; FF 1962 1429).
+[^109]: Oggi: O dell’AF (art. 163 cpv. 1 Cost., RS 101).
+[^110]: Nuovo testo giusta il n. I dell’O dell’AF del 4 ott. 2002, in vigore dal 1° gen. 2004 (RU 2002 3641, 2003 4005; FF 2002 768).
+[^111]: [RU 8 196]
+[^112]: [RU 8 198, 62 1082]
+[^113]: [RU 8 198, 62 1082]
+[^114]: DCF del 22 ago. 1949 (RU 1949 II 1177).
