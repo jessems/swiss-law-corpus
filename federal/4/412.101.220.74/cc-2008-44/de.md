@@ -4,350 +4,736 @@ sr: "412.101.220.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/44"
 title: "Verordnung des SBFI vom 12. Dezember 2007 über die berufliche Grundbildung Heizungsinstallateurin/Heizungsinstallateur mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/44/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2008-44-20130101-de-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/44/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-44-20180101-de-pdf-a.pdf"
+format: "pdf"
 ---
 
 412.101.220.74
+Verordnung des SBFI
+über die berufliche Grundbildung
+Heizungsinstallateurin/Heizungsinstallateur
+mit eidgenössischem Fähigkeitszeugnis (EFZ)
+vom 12. Dezember 2007 (Stand am 1. Januar 2018)
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Heizungsinstallateurin/Heizungsinstallateur <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+47604
 
-vom 12. Dezember 2007 (Stand am 1. Januar 2013)
-
-| 47604 | Heizungsinstallateurin EFZ/Heizungsinstallateur EFZ |
-|---|---|
-|  | Installatrice en chauffage CFC/Installateur en chauffage CFC |
-|  | Installatrice di riscaldamenti AFC/Installatore di riscaldamenti AFC |
+Heizungsinstallateurin EFZ/Heizungsinstallateur EFZ
+Installatrice en chauffage CFC/Installateur en chauffage CFC
+Installatrice di riscaldamenti AFC/Installatore di riscaldamenti AFC
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
+auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
+und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
+vom 28. September 20073 (ArGV 5),
+verordnet:4
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG) und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV), und auf Artikel 50 der Verordnung 1 vom 10. Mai 2000[^4] zum Arbeitsgesetz (ArGV 1),
+1. Abschnitt: Gegenstand und Dauer
+Art. 1
 
-verordnet:
+Berufsbezeichnung und Berufsbild
 
-# 1. Abschnitt: Gegenstand und Dauer
+1 Die Berufsbezeichnung ist Heizungsinstallateurin EFZ oder Heizungsinstallateur
 
-###### Art. 1 Berufsbezeichnung und Berufsbild
+EFZ.
+2 Heizungsinstallateurinnen
 
-<sup>1</sup> Die Berufsbezeichnung ist Heizungsinstallateurin EFZ oder Heizungsinstallateur EFZ.
+EFZ und Heizungsinstallateure EFZ beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
+a.
 
-<sup>2</sup>
+Sie sind Fachleute für die Montage von Heizungsanlagen und anderen wärmetechnischen Installationen sowie Kühlwasserleitungen. Sie verrichten
+auch Unterhalts-, Wartungs- und Reparaturarbeiten.
 
-Heizungsinstallateurinnen EFZ und Heizungsinstallateure EFZ beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
+b.
 
-- a. Sie sind Fachleute für die Montage von Heizungsanlagen und anderen wärmetechnischen Installationen sowie Kühlwasserleitungen. Sie verrichten auch Unterhalts-, Wartungs- und Reparaturarbeiten.
-- b. Sie arbeiten selbständig und kompetent sowie energieeffizient und umweltschonend und verfügen über praktisch-technisches Geschick und Interesse an arbeitsorganisatorischen Aufgaben. Sie handeln kundenfreundlich und verfügen über angemessene Flexibilität.
-- c. Sie sind fähig, Probleme und Aufgaben ganzheitlich und handlungsorientiert zu lösen sowie angemessene Führungsaufgaben verantwortungsvoll zu übernehmen.
+Sie arbeiten selbständig und kompetent sowie energieeffizient und umweltschonend und verfügen über praktisch-technisches Geschick und Interesse
+an arbeitsorganisatorischen Aufgaben. Sie handeln kundenfreundlich und
+verfügen über angemessene Flexibilität.
 
-###### Art. 2 Dauer und Beginn
+AS 2008 111
+1
+SR 412.10
+2
+SR 412.101
+3
+SR 822.115
+4
+Fassung gemäss Ziff. I 50 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
-<sup>1</sup> Die berufliche Grundbildung dauert 3 Jahre.
+1
 
-<sup>2</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
+412.101.220.74
+c.
 
-<sup>3</sup> Inhaberinnen und Inhabern eines eidgenössischen Berufsattests Haustechnikpraktikerin EBA/Haustechnikpraktiker EBA wird das erste Jahr der beruflichen Grundbildung im Schwerpunkt Heizung angerechnet.
+Art. 2
 
-# 2. Abschnitt: Ziele und Anforderungen
+Berufsbildung
 
-###### Art. 3 Kompetenzen
+Sie sind fähig, Probleme und Aufgaben ganzheitlich und handlungsorientiert
+zu lösen sowie angemessene Führungsaufgaben verantwortungsvoll zu übernehmen.
+Dauer und Beginn
 
-<sup>1</sup> Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen nach den Artikeln 4–6 beschrieben.
+1 Die berufliche Grundbildung dauert 3 Jahre.
+2 Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der
 
-<sup>2</sup> Sie gelten für alle Lernorte.
+zuständigen Berufsfachschule.
+3 Inhaberinnen und Inhabern eines eidgenössischen Berufsattests Haustechnikprakti-
 
-###### Art. 4 Fachkompetenz
+kerin EBA/Haustechnikpraktiker EBA wird das erste Jahr der beruflichen Grundbildung im Schwerpunkt Heizung angerechnet.
+
+2. Abschnitt: Ziele und Anforderungen
+Art. 3
+
+Kompetenzen
+
+1 Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von
+
+Handlungskompetenzen nach den Artikeln 4–6 beschrieben.
+2 Sie gelten für alle Lernorte.
+
+Art. 4
+
+Fachkompetenz
 
 Die Fachkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
+a.
 
-- a. Administration;
-- b. Nachhaltigkeit;
-- c. Arbeitssicherheit;
-- d. Werkzeuge und Maschinen;
-- e. Rechnen;
-- f. Grundlagen Chemie;
-- g. Grundlagen Physik;
-- h. Werkstoffe;
-- i. Wärmelehre;
-- j. Strömungslehre;
-- k. Elektrotechnik;
-- l. Messen, Steuern, Regeln;
-- m. Fachzeichnen;
-- n. Arbeitsvorbereitung;
-- o. Bearbeitungs- und Montagetechniken;
-- p. Heizungssysteme und ihre Komponenten.
+Administration;
 
-###### Art. 5 Methodenkompetenz
+b.
+
+Nachhaltigkeit;
+
+c.
+
+Arbeitssicherheit;
+
+d.
+
+Werkzeuge und Maschinen;
+
+e.
+
+Rechnen;
+
+f.
+
+Grundlagen Chemie;
+
+g.
+
+Grundlagen Physik;
+
+h.
+
+Werkstoffe;
+
+i.
+
+Wärmelehre;
+
+j.
+
+Strömungslehre;
+
+k.
+
+Elektrotechnik;
+
+l.
+
+Messen, Steuern, Regeln;
+
+m. Fachzeichnen;
+
+2
+
+Berufliche Grundbildung Heizungsinstallateurin/Heizungsinstallateur
+mit EFZ. V des SBFI
+
+n.
+
+Arbeitsvorbereitung;
+
+o.
+
+Bearbeitungs- und Montagetechniken;
+
+p.
+
+Heizungssysteme und ihre Komponenten.
+
+Art. 5
+
+412.101.220.74
+
+Methodenkompetenz
 
 Die Methodenkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
+a.
 
-- a. Informationsmanagement;
-- b. Lernstrategien;
-- c. Problemlösungsfähigkeit;
-- d. ökologisches Verhalten.
+Informationsmanagement;
 
-###### Art. 6 Sozial- und Selbstkompetenz
+b.
 
-Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
+Lernstrategien;
 
-- a. Kommunikationsfähigkeit;
-- b. Konfliktfähigkeit;
-- c. Teamfähigkeit;
-- d. Eigenverantwortung;
-- e. Selbständigkeit;
-- f. Urteils- und Entscheidungsfähigkeit;
-- g. Umgangsformen.
+c.
 
-# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+Problemlösungsfähigkeit;
 
-###### Art. 7
+d.
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+ökologisches Verhalten.
 
-<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
+Art. 6
 
-<sup>3</sup> In Abweichung von Artikel 47 Buchstaben a, b und d ArGV 1 können die Lernenden entsprechend ihrem Ausbildungsstand herangezogen werden für die Bedienung und den Unterhalt von Betriebseinrichtungen und die Handhabung von Werkzeugen, die mit einer erheblichen Unfallgefahr verbunden sind. Voraussetzung dafür ist eine der erhöhten Unfallgefahr oder dem erhöhten gesundheitlichen Risiko angepasste verstärkte Ausbildung, Anleitung und Überwachung; diese müssen sich in Leistungszielen zu Arbeitssicherheit und Gesundheitsschutz niederschlagen.
+Sozial- und Selbstkompetenz
 
-# 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
+Bereichen:
+a.
 
-###### Art. 8 Anteile der Lernorte
+Kommunikationsfähigkeit;
 
-<sup>1</sup> Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+b.
 
-<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 1080 Lektionen. Davon entfallen auf den Sportunterricht 120 Lektionen.
+Konfliktfähigkeit;
 
-<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 32 und höchstens 40 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
+c.
 
-###### Art. 9 Unterrichtssprache
+Teamfähigkeit;
 
-<sup>1</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+d.
 
-<sup>2</sup> Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weiteren Landessprache oder in Englisch ist empfohlen.
+Eigenverantwortung;
 
-<sup>3</sup> Die Kantone können andere Unterrichtssprachen zulassen.
+e.
 
-# 5. Abschnitt: Bildungsplan und Allgemeinbildung
+Selbständigkeit;
 
-###### Art. 10 Bildungsplan
+f.
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt ist.
+Urteils- und Entscheidungsfähigkeit;
 
-<sup>2</sup>
+g.
 
-Der Bildungsplan führt die Handlungskompetenzen nach den Artikeln 4–6 wie folgt näher aus:
+Umgangsformen.
 
-- a. Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
-- b. Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am Arbeitsplatz erwartet wird.
-- c. Er differenziert sie in konkrete Leistungsziele aus.
-- d. Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
+3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+Art. 75
+1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
 
-<sup>3</sup>
+dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
+und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie
+ihnen.
+2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
 
-Der Bildungsplan legt überdies fest:
+den Qualifikationsverfahren berücksichtigt.
 
-- a. die curriculare Gliederung der beruflichen Grundbildung;
-- b. die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
-- c. die Qualifikationsbereiche und die Erfahrungsnote, die im Notenausweis nach Artikel 22 Absatz 3 genannt werden und für die Wiederholungen nach Artikel 20 zählen;
-- d. die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
+5
 
-<sup>4</sup> Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruflichen Grundbildung für Heizungsinstallateurin EFZ und Heizungsinstallateur EFZ mit Titel, Datum und Bezugsquelle.
+Fassung gemäss Ziff. II 50 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
-###### Art. 11 Allgemeinbildung
+3
 
-Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+412.101.220.74
 
-# 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
+Berufsbildung
 
-###### Art. 12 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
+3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
 
-<sup>1</sup>
+insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
+wirtschaftlichen Interessen, vermittelt.
+4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
 
-Die fachlichen Mindestanforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
+werden.
+5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
 
-- a. Chefmonteurin Heizung oder Chefmonteur Heizung mit eidgenössischem Fachausweis;
-- d. einschlägiger Abschluss der höheren Berufsbildung auf der Tertiärstufe.
-- c. einschlägiger Hochschulabschluss auf der Tertiärstufe und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet.
+chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
+diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
-<sup>2</sup> Berufsbildnerinnen und Berufsbildner, die bei Inkrafttreten dieser Verordnung über keinen Abschluss der höheren Berufsbildung verfügen, können weiterhin ausbilden, wenn sie die Anforderungen nach Art 44 BBV erfüllen.
+4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+Art. 8
 
-###### Art. 13 Höchstzahl der Lernenden
+Anteile der Lernorte
 
-<sup>1</sup>
+1 Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen
 
-In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+2 Die schulische Bildung im obligatorischen Unterricht erfolgt in 1080 Lektionen.
 
-- a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
-- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+Davon entfallen auf den Sportunterricht 120 Lektionen.
+3 Die
 
-<sup>2</sup> Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so kann eine weitere lernende Person ihre Bildung beginnen.
+überbetrieblichen Kurse umfassen insgesamt mindestens 32 und höchstens
+40 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden
+keine überbetrieblichen Kurse mehr statt.
+Art. 9
 
-<sup>3</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von 2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
+Unterrichtssprache
 
-<sup>4</sup> Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis oder über ein eidgenössisches Berufsattest im Fachbereich der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
+1 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+2 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
 
-<sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+ren Landessprache oder in Englisch ist empfohlen.
+3 Die Kantone können andere Unterrichtssprachen zulassen.
 
-# 7. Abschnitt: Lern- und Leistungsdokumentation
+5. Abschnitt: Bildungsplan und Allgemeinbildung
+Art. 10
 
-###### Art. 14 Im Betrieb
+Bildungsplan
 
-<sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
 
-<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation mindestens einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt
+ist.
+2 Der Bildungsplan führt die Handlungskompetenzen nach den Artikeln 4–6 wie
 
-<sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
+folgt näher aus:
+a.
 
-<sup>4</sup> Sie oder er dokumentiert die Leistungen der Lernenden in der beruflichen Praxis in der Form von Kompetenznachweisen am Ende jedes Semesters.
+4
 
-<sup>5</sup> Diese Kompetenznachweise werden in Noten ausgedrückt und fliessen ein in die Berechnung der Erfahrungsnote nach Artikel 19 Absatz 4–6.
+Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
 
-###### Art. 15 In der schulischen Bildung und in der schulisch organisierten Grundbildung
+Berufliche Grundbildung Heizungsinstallateurin/Heizungsinstallateur
+mit EFZ. V des SBFI
 
-Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+b.
 
-###### Art. 16 Im überbetrieblichen Kurs
+412.101.220.74
 
-<sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in der Form von Kompetenznachweisen nach jedem überbetrieblichen Kurs.
+Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am
+Arbeitsplatz erwartet wird.
 
-<sup>2</sup> Diese Kompetenznachweise werden in Noten ausgedrückt und fliessen ein in die Berechnung der Erfahrungsnote nach Artikel 19 Absatz 4–6.
+c.
 
-# 8. Abschnitt: Qualifikationsverfahren
+Er differenziert sie in konkrete Leistungsziele aus.
 
-###### Art. 17 Zulassung zum Qualifikationsverfahren
+d.
 
-<sup>1</sup>
+Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
 
-Zum Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erworben hat:
+3 Der Bildungsplan legt überdies fest:
 
-- a. nach den Bestimmungen dieser Verordnung;
-- b. in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
-- c. ausserhalb eines geregelten Bildungsganges und glaubhaft macht, den Anforderungen der Abschlussprüfung gewachsen zu sein.
+a.
 
-<sup>2</sup> Von der beruflichen Praxis, die nach Artikel 32 BBV für die Zulassung zu einem Qualifikationsverfahren verlangt ist, müssen mindestens 3 Jahre im Bereich der Heizungsinstallateurin EFZ oder des Heizungsinstallateurs EFZ erworben worden sein.
+die curriculare Gliederung der beruflichen Grundbildung;
 
-###### Art. 18 Gegenstand, Umfang und Durchführung <br>des Qualifikationsverfahrens
+b.
 
-<sup>1</sup> Im Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach den Artikeln 4–6 erworben worden sind.
+die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung
+und ihre Organisation;
 
-<sup>2</sup>
+c.
 
-In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
+die Qualifikationsbereiche und die Erfahrungsnote, die im Notenausweis
+nach Artikel 22 Absatz 3 genannt werden und für die Wiederholungen nach
+Artikel 20 zählen;
 
-- a. Praktische Arbeit im Umfang von 16 Stunden. Die lernende Person muss im Rahmen einer vorgegebenen Arbeit oder in gestellten Situationen zeigen, dass sie fähig ist, die geforderten Tätigkeiten bedarfs- und situationsgerecht sowie fachlich korrekt auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-- b. Berufskenntnisse im Umfang von 5 Stunden. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- c. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+d.
 
-###### Art. 19 Bestehen, Notenberechnung, Notengewichtung
+die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
 
-<sup>1</sup>
+4 Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruf-
 
-Die Abschlussprüfung ist bestanden, wenn:
+lichen Grundbildung für Heizungsinstallateurin EFZ und Heizungsinstallateur EFZ
+mit Titel, Datum und Bezugsquelle.
+Art. 11
 
-- a. der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird; und
-- b. die Gesamtnote 4 oder höher erreicht wird.
+Allgemeinbildung
 
-<sup>2</sup>
+Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April
+20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen
+Grundbildung.
 
-Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der Erfahrungsnote. Dabei gilt folgende Gewichtung:
+6. Abschnitt:
+Anforderungen an die Anbieter der betrieblich organisierten
+Grundbildung
+Art. 12
 
-- a. praktische Arbeit: 30 %;
-- b. Berufskenntnisse: 20 %;
-- c. Allgemeinbildung: 20 %;
-- d. Erfahrungsnote: 30 %.
+Fachliche Mindestanforderungen an Berufsbildnerinnen
+und Berufsbildner
 
-<sup>3</sup>
+1 Die fachlichen Mindestanforderungen an eine Berufsbildnerin oder einen Berufs-
 
-Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der Noten für:
+bildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
 
-- a. die Bildung in beruflicher Praxis: 20 %;
-- b. den berufskundlichen Unterricht: 50 %;
-- c. die überbetrieblichen Kurse: 30 %.
+6
 
-<sup>4</sup> Die Note für die Bildung in beruflicher Praxis ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
+a.
 
-<sup>5</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+Chefmonteurin Heizung oder Chefmonteur Heizung mit eidgenössischem
+Fachausweis;
 
-<sup>6</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
+d.
 
-###### Art. 20 Wiederholungen
+einschlägiger Abschluss der höheren Berufsbildung auf der Tertiärstufe.
 
-<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV. Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
+c.
 
-<sup>2</sup> Wird das Qualifikationsverfahren ohne erneuten Besuch der beruflichen Praxis, des berufskundlichen Unterrichts und der überbetrieblichen Kurse wiederholt, so werden die bisherigen Noten für die Berechnung der Erfahrungsnote beibehalten. Werden die berufliche Praxis und der berufskundliche Unterricht während mindestens 2 Semestern sowie die letzten zwei überbetrieblichen Kurse wiederholt, so zählen nur die neuen Noten.
+einschlägiger Hochschulabschluss auf der Tertiärstufe und mit mindestens
+3 Jahren beruflicher Praxis im Lehrgebiet.
 
-###### Art. 21 Spezialfall
+SR 412.101.241
 
-Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung nach dieser Verordnung erworben, so wird statt der Erfahrungsnote der Qualifikationsbereich Berufskenntnisse eingesetzt.
+5
 
-# 9. Abschnitt: Ausweise und Titel
+412.101.220.74
 
-###### Art. 22
+Berufsbildung
 
-<sup>1</sup> Wer das Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
+2 Berufsbildnerinnen und Berufsbildner, die bei Inkrafttreten dieser Verordnung über
 
-<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Heizungsinstallateurin EFZ»/«Heizungsinstallateur EFZ» zu führen.
+keinen Abschluss der höheren Berufsbildung verfügen, können weiterhin ausbilden,
+wenn sie die Anforderungen nach Art 44 BBV erfüllen.
+Art. 13
 
-<sup>3</sup>
+Höchstzahl der Lernenden
 
-Im Notenausweis werden aufgeführt:
+1 In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
 
-- a. die Gesamtnote;
-- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie die Erfahrungsnote.
+a.
 
-# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität <br>für Gebäudetechnikberufe
+eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
 
-###### Art. 23
+b.
 
-<sup>1</sup>
+zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
 
-Die Schweizerische Kommission für Berufsentwicklung und Qualität für Gebäudetechnikberufe setzt sich zusammen aus:
+2 Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so
 
-- a. 5–7 Vertreterinnen oder Vertretern des Verbandes suissetec;
-- b. je 1 Vertreterin oder 1 Vertreter der Fachlehrerschaft und der Anbieter überbetrieblicher Kurse;
-- c. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+kann eine weitere lernende Person ihre Bildung beginnen.
+3 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von
 
-<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
+2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
+Betrieb ausgebildet werden.
+4 Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis oder über ein
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^7]. Sie konstituiert sich selbst.
+eidgenössisches Berufsattest im Fachbereich der lernenden Person oder über eine
+gleichwertige Qualifikation verfügt.
+5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
 
-<sup>4</sup>
+Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-Die Kommission hat folgende Aufgaben:
+7. Abschnitt: Lern- und Leistungsdokumentation
+Art. 14
 
-- a. Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone.
-- b. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen Regelungen dieser Verordnung, namentlich die Handlungskompetenzen nach den Artikeln 4–6, betreffen.
+Im Betrieb
 
-# 11. Abschnitt: Schlussbestimmungen
+1 Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesent-
 
-###### Art. 24 Aufhebung bisherigen Rechts
+lichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+2 Die
 
-<sup>1</sup>
+Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die
+Lerndokumentation mindestens einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
 
-Es werden aufgehoben:
+3 Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person
 
-- a. das Reglement vom 15. Februar 1994[^8] über die Ausbildung und die Lehrabschlussprüfung der Heizungsmonteurin/Heizungsmonteur;
-- b. der Lehrplan vom 15. Februar 1994[^9] für den beruflichen Unterricht der Heizungsmonteurin/Heizungsmonteur.
+in einem Bildungsbericht fest.
+4 Sie oder er dokumentiert die Leistungen der Lernenden in der beruflichen Praxis in
 
-<sup>2</sup> Die Genehmigung des Reglements vom 27. April 1987 über die Durchführung von Einführungskursen für Heizungsmonteur-Lehrlinge wird widerrufen.
+der Form von Kompetenznachweisen am Ende jedes Semesters.
+5 Diese Kompetenznachweise werden in Noten ausgedrückt und fliessen ein in die
 
-###### Art. 25 Übergangsbestimmungen
+Berechnung der Erfahrungsnote nach Artikel 19 Absatz 4–6.
 
-<sup>1</sup> Lernende, die ihre Bildung als Heizungsmonteurin/Heizungsmonteur vor dem 1. Februar 2008 begonnen haben, schliessen sie nach dem bisherigen Recht ab.
+6
 
-<sup>2</sup> Wer die Lehrabschlussprüfung für Heizungsmonteurin/Heizungsmonteur bis zum 31. Dezember 2012 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
+Berufliche Grundbildung Heizungsinstallateurin/Heizungsinstallateur
+mit EFZ. V des SBFI
 
-###### Art. 26 Inkrafttreten
+Art. 15
 
-<sup>1</sup> Diese Verordnung tritt am 1. Februar 2008 in Kraft.
+412.101.220.74
 
-<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 17–22) treten am 1. Januar 2011 in Kraft.
+In der schulischen Bildung und in der schulisch organisierten
+Grundbildung
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 822.111
-[^5]: SR 412.101.241
-[^6]: SR 412.101.241
-[^7]: SR 172.31
-[^8]: BBl 1994 II 713
-[^9]: BBl 1994 II 713
+Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter
+Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten
+Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+Art. 16
+
+Im überbetrieblichen Kurs
+
+1 Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Ler-
+
+nenden in der Form von Kompetenznachweisen nach jedem überbetrieblichen Kurs.
+2 Diese Kompetenznachweise werden in Noten ausgedrückt und fliessen ein in die
+
+Berechnung der Erfahrungsnote nach Artikel 19 Absatz 4–6.
+
+8. Abschnitt: Qualifikationsverfahren
+Art. 17
+
+Zulassung zum Qualifikationsverfahren
+
+1 Zum Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
+
+erworben hat:
+a.
+
+nach den Bestimmungen dieser Verordnung;
+
+b.
+
+in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
+
+c.
+
+ausserhalb eines geregelten Bildungsganges und glaubhaft macht, den Anforderungen der Abschlussprüfung gewachsen zu sein.
+
+2 Von der beruflichen Praxis, die nach Artikel 32 BBV für die Zulassung zu einem
+
+Qualifikationsverfahren verlangt ist, müssen mindestens 3 Jahre im Bereich der
+Heizungsinstallateurin EFZ oder des Heizungsinstallateurs EFZ erworben worden
+sein.
+Art. 18
+
+Gegenstand, Umfang und Durchführung
+des Qualifikationsverfahrens
+
+1 Im
+
+Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
+nach den Artikeln 4–6 erworben worden sind.
+
+2 In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie
+
+folgt geprüft:
+a.
+
+Praktische Arbeit im Umfang von 16 Stunden. Die lernende Person muss im
+Rahmen einer vorgegebenen Arbeit oder in gestellten Situationen zeigen,
+dass sie fähig ist, die geforderten Tätigkeiten bedarfs- und situationsgerecht
+sowie fachlich korrekt auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+
+7
+
+412.101.220.74
+
+Berufsbildung
+
+b.
+
+Berufskenntnisse im Umfang von 5 Stunden. Die lernende Person wird
+schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
+
+c.
+
+Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung
+des SBFI vom 27. April 20067 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+
+Art. 19
+
+Bestehen, Notenberechnung, Notengewichtung
+
+1 Die Abschlussprüfung ist bestanden, wenn:
+
+a.
+
+der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher
+bewertet wird; und
+
+b.
+
+die Gesamtnote 4 oder höher erreicht wird.
+
+2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten
+
+Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der Erfahrungsnote. Dabei gilt folgende Gewichtung:
+a.
+
+praktische Arbeit: 30 %;
+
+b.
+
+Berufskenntnisse: 20 %;
+
+c.
+
+Allgemeinbildung: 20 %;
+
+d.
+
+Erfahrungsnote: 30 %.
+
+3 Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
+
+der Noten für:
+a.
+
+die Bildung in beruflicher Praxis: 20 %;
+
+b.
+
+den berufskundlichen Unterricht: 50 %;
+
+c.
+
+die überbetrieblichen Kurse: 30 %.
+
+4 Die Note für die Bildung in beruflicher Praxis ist das auf eine ganze oder halbe
+
+Note gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
+5 Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe
+
+Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+6 Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note
+
+gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
+Art. 20
+
+Wiederholungen
+
+1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
+
+Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu
+wiederholen.
+
+7
+
+8
+
+SR 412.101.241
+
+Berufliche Grundbildung Heizungsinstallateurin/Heizungsinstallateur
+mit EFZ. V des SBFI
+
+412.101.220.74
+
+2 Wird das Qualifikationsverfahren ohne erneuten Besuch der beruflichen Praxis,
+
+des berufskundlichen Unterrichts und der überbetrieblichen Kurse wiederholt, so
+werden die bisherigen Noten für die Berechnung der Erfahrungsnote beibehalten.
+Werden die berufliche Praxis und der berufskundliche Unterricht während mindestens 2 Semestern sowie die letzten zwei überbetrieblichen Kurse wiederholt, so
+zählen nur die neuen Noten.
+Art. 21
+
+Spezialfall
+
+Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
+Grundbildung nach dieser Verordnung erworben, so wird statt der Erfahrungsnote
+der Qualifikationsbereich Berufskenntnisse eingesetzt.
+
+9. Abschnitt: Ausweise und Titel
+Art. 22
+1 Wer das Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenös-
+
+sische Fähigkeitszeugnis EFZ.
+2 Das
+
+Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Heizungsinstallateurin EFZ»/«Heizungsinstallateur EFZ» zu führen.
+
+3 Im Notenausweis werden aufgeführt:
+
+a.
+
+die Gesamtnote;
+
+b.
+
+die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie die Erfahrungsnote.
+
+10. Abschnitt:
+Schweizerische Kommission für Berufsentwicklung und Qualität
+für Gebäudetechnikberufe
+Art. 23
+1 Die Schweizerische Kommission für Berufsentwicklung und Qualität für Gebäude-
+
+technikberufe setzt sich zusammen aus:
+a.
+
+5–7 Vertreterinnen oder Vertretern des Verbandes suissetec;
+
+b.
+
+je 1 Vertreterin oder 1 Vertreter der Fachlehrerschaft und der Anbieter überbetrieblicher Kurse;
+
+c.
+
+je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+
+2 Die Sprachregionen müssen gebührend vertreten sein.
+
+9
+
+412.101.220.74
+
+Berufsbildung
+
+3 Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung
+
+vom 3. Juni 19968. Sie konstituiert sich selbst.
+4 Die Kommission hat folgende Aufgaben:
+
+a.
+
+Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens
+aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen
+der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone.
+
+b.
+
+Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen Regelungen dieser Verordnung, namentlich die
+Handlungskompetenzen nach den Artikeln 4–6, betreffen.
+
+11. Abschnitt: Schlussbestimmungen
+Art. 24
+
+Aufhebung bisherigen Rechts
+
+1 Es werden aufgehoben:
+
+a.
+
+das Reglement vom 15. Februar 19949 über die Ausbildung und die Lehrabschlussprüfung der Heizungsmonteurin/Heizungsmonteur;
+
+b.
+
+der Lehrplan vom 15. Februar 199410 für den beruflichen Unterricht der
+Heizungsmonteurin/Heizungsmonteur.
+
+2 Die Genehmigung des Reglements vom 27. April 1987 über die Durchführung von
+
+Einführungskursen für Heizungsmonteur-Lehrlinge wird widerrufen.
+Art. 25
+
+Übergangsbestimmungen
+
+1 Lernende,
+
+die ihre Bildung als Heizungsmonteurin/Heizungsmonteur vor dem
+1. Februar 2008 begonnen haben, schliessen sie nach dem bisherigen Recht ab.
+
+2 Wer die Lehrabschlussprüfung für Heizungsmonteurin/Heizungsmonteur bis zum
+
+31. Dezember 2012 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu
+werden.
+Art. 26
+
+Inkrafttreten
+
+1 Diese Verordnung tritt am 1. Februar 2008 in Kraft.
+2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 17–22)
+
+treten am 1. Januar 2011 in Kraft.
+
+8
+9
+10
+
+10
+
+SR 172.31
+BBl 1994 II 713
+BBl 1994 II 713
