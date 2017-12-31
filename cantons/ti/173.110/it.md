@@ -3,78 +3,86 @@ jurisdiction: "TI"
 number: "173.110"
 title: "Regolamento dei dipendenti dello Stato"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/107015/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/107022/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20292"
 format: "pdf"
 ---
 
-2.5.4.1.1
+173.110
+
 Regolamento
 dei dipendenti dello Stato
-(del 2 luglio 2014)
+(dell’11 luglio 2017)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-viste
-–
-la legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995
-–
-la legge sugli stipendi degli impiegati dello Stato e dei docenti del 5 novembre 1954
-–
-la legge sulle competenze organizzative del Consiglio di Stato e dei suoi dipartimenti del 25
-giugno 1928
+viste la legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 e la
+legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio 2017,
 decreta:
+Capitolo primo
+Disposizioni generali
 Campo d’applicazione
-1Il presente regolamento si applica a tutti i dipendenti del Cantone sottoposti alla legge
+1Questo regolamento si applica a tutti i dipendenti del Cantone sottoposti alla legge
 Art. 1
-sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 (di seguito LORD) e
-retribuiti secondo la legge sugli stipendi degli impiegati dello Stato e dei docenti del 5 novembre
-1954 (di seguito LStip).
+sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 (LORD) e retribuiti
+secondo la legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio 2017
+(LStip).
 2Sono riservate le disposizioni concernenti singole categorie di dipendenti contenute nella
 legislazione speciale.
 3Le seguenti disposizioni si applicano per analogia e nel limite delle norme settoriali anche ai
 docenti comunali.
-Funzionario dirigente
-1Funzionario dirigente è il responsabile di una o più unità amministrative così previste
-Art. 2
-dagli organigrammi dei dipartimenti. Queste funzioni sono elencate nel regolamento concernente
-le funzioni e le classificazioni dei dipendenti dello Stato.
-2Ogni dipendente ha un proprio funzionario dirigente. Il Consigliere di Stato esercita direttamente
-tale funzione nei confronti dei direttori di divisione, dei segretari generali e degli altri dipendenti a
-lui direttamente subordinati, con facoltà di delega.
-3In mancanza di un supplente predesignato, spetta al funzionario dirigente superiore assicurare
-senza interruzione l’esercizio della funzione dirigente presso ciascuna unità.
-4Al funzionario dirigente compete la gestione del personale attribuito. I servizi centrali
-intervengono sussidiariamente.
-5Al funzionario dirigente è data la competenza di richiamare verbalmente o per iscritto i propri
-collaboratori in caso di inadempienze minime.
+4Per gli operatori scolastici specializzati, se non diversamente indicato nel presente regolamento,
+valgono le disposizioni previste per i docenti.
+Capitolo secondo
+Responsabilità
 Servizi centrali del personale
-1Sono servizi centrali per la gestione del personale ai sensi del presente regolamento:
-Art. 3
+1Sono servizi centrali per la gestione del personale ai sensi di questo regolamento:
+Art. 2
 a) per gli impiegati secondo l’art. 1 cpv. 1 lett. a) LORD: la Sezione delle risorse umane del
 Dipartimento delle finanze e dell’economia;
 b) per i docenti cantonali secondo l’art. 1 cpv. 1 lett. b) LORD: la Sezione amministrativa del
-Dipartimento dell’educazione, della cultura e dello sport.
-c) per i dipendenti dell’Istituto delle assicurazioni sociali: la relativa direzione.
+Dipartimento dell’educazione, della cultura e dello sport;
+c) per i dipendenti dell’Istituto delle assicurazioni sociali (di seguito IAS): la relativa direzione.
 2Ai servizi centrali compete la formulazione di proposte relative alla politica generale del
 personale, la consulenza e il supporto ai funzionari dirigenti nonché il controllo in generale
 dell’applicazione delle norme.
 3In caso di mancato rispetto delle norme del diritto del personale da parte dei funzionari dirigenti,
 ai servizi centrali è data la competenza di effettuare una segnalazione al rispettivo funzionario
 dirigente superiore.
+4L’Ufficio delle scuole comunali del Dipartimento dell’educazione, della cultura e dello sport,
+nell’ambito della gestione del personale docente comunale, svolge un ruolo di coordinamento e di
+consulenza secondo le leggi specifiche.
+Funzionario dirigente
+1Funzionario dirigente è il responsabile di una o più unità amministrative così previste
+Art. 3
+dagli organigrammi dei dipartimenti, delle Magistrature permanenti e dell’Ufficio presidenziale del
+Gran Consiglio. Queste funzioni sono elencate nel regolamento concernente le funzioni e le
+classificazioni dei dipendenti dello Stato.
+2Ogni dipendente ha un proprio funzionario dirigente. Il Consigliere di Stato esercita direttamente
+tale funzione nei confronti dei Direttori di divisione, dei Segretari generali e degli altri dipendenti a
+lui direttamente subordinati, con facoltà di delega.
+3In mancanza di un supplente predesignato, spetta al funzionario dirigente superiore assicurare
+senza interruzione l’esercizio della funzione dirigente presso ciascuna unità.
+4Al funzionario dirigente compete la gestione del personale attribuito. I servizi centrali
+intervengono sussidiariamente.
+1
+
+173.110
+5Al funzionario dirigente è data la competenza di richiamare verbalmente o per iscritto i propri
+
+collaboratori in caso di inadempienze di poco conto.
+Capitolo terzo
+Concorsi
 Procedura di concorso
-a) In generale
-1I servizi centrali curano la pubblicazione su Foglio ufficiale o interna dei bandi di
+In generale
+1I servizi centrali curano la pubblicazione sul Foglio ufficiale o interna dei bandi di
 Art. 4
 concorso; raccolgono e sottopongono all’autorità di nomina tutti i documenti relativi.
 2Nel bando di concorso sono indicati la funzione con i relativi compiti, i requisiti che devono essere
 soddisfatti e le condizioni di assunzione.
-
-3Le
-
-funzioni sono elencate nel regolamento concernente le funzioni e le classificazioni dei
+3Le funzioni sono elencate nel regolamento concernente le funzioni e le classificazioni dei
 dipendenti dello Stato.
-4Ogni funzione messa a concorso è per principio designata al maschile e al femminile.
+4Ogni funzione messa a concorso è designata al maschile e al femminile.
 5Non sono sottoposti alla pubblicazione del concorso:
 a) le promozioni per le funzioni di carriera interna alle singole unità amministrative;
 b) i trasferimenti interni a pari funzione;
@@ -82,215 +90,273 @@ c) i casi specifici dove l’autorità di nomina decide di rinunciare al pubblic
 d) una quota di almeno 1/6 dei posti di apprendistato, dedicati a minorenni con problemi di
 formazione, da individuare da parte dei servizi centrali in collaborazione con la Divisione della
 formazione professionale o la Divisione della scuola.
-b) Docenti
+Docenti
 1La graduatoria per il passaggio dall’incarico alla nomina dei docenti cantonali è
 Art. 5
 allestita sulla base della valutazione dell’attività del docente.
 2A parità di risultato della graduatoria per i docenti cantonali fa stato, di regola, l’anzianità di
 servizio.
 3La nomina dei docenti comunali avviene in conformità alla procedura di assunzione.
-4Per quanto riguarda il criterio della nazionalità straniera, l’autorizzazione di cui all’art. 4 LORD
-deve essere chiesta unicamente per i candidati che sono cittadini dei paesi non aderenti all’Unione
-europea o all’Associazione europea di libero scambio.
-5Per quanto riguarda il criterio dell’abilitazione non ottenuta in Ticino, l’autorizzazione è
+4Per i docenti di nazionalità straniera, l’autorizzazione di cui all’art. 4 LORD deve essere chiesta
+unicamente per i candidati che sono cittadini dei paesi non aderenti all’Unione europea o
+all’Associazione europea di libero scambio.
+5Nel caso di abilitazione non ottenuta in Ticino, l’autorizzazione di cui all’art. 4 LORD è
 subordinata a una buona conoscenza della lingua italiana.
 Documentazione
-1
 1Il bando di concorso definisce le condizioni di partecipazione e di assunzione, le
 Art. 6
 modalità di presentazione della candidatura e i documenti richiesti.
 2Quando il bando stabilisce la presentazione della candidatura in forma elettronica, la stessa va
 sottoposta tramite l’apposito sistema informatico.
-3Le autocertificazioni richieste dai Servizi centrali del personale devono essere firmate in originale;
+3Le autocertificazioni richieste dai servizi centrali del personale devono essere firmate in originale;
 possono essere trasmesse dal candidato, in forma elettronica, sotto forma di scansione oppure
 immagine.
 4I servizi centrali possono richiedere in ogni tempo la presentazione dei documenti originali, che in
 tal caso saranno restituiti al concorrente.
-Preavviso medico
+Titoli di studio
+1Le funzioni di collaboratore scientifico di I, giurista di I, giurista redattore di I,
 Art. 7
-In caso d’inidoneità di candidati dal profilo medico, il servizio medico del personale
-fornisce un preavviso negativo d’assunzione all’attenzione dell’autorità di nomina.
+economista di I, psicologo di I, specialista in scienze forensi di I e perito organizzatore di I possono
+essere attribuite unicamente a candidati in possesso di titoli di studio accademici completi: licenza
+universitaria, laurea, master universitario consecutivo oppure scuola universitaria professionale
+(Bachelor + Master 270/300 crediti ECTS).
+2La funzione di funzionario tecnico, collaboratore scientifico di II, economista di II, psicologo di II e
+perito organizzatore di II può essere attribuita unicamente a candidati in possesso di almeno un
+bachelor oppure di una laurea breve.
+Preavviso medico
+Art. 8
+In caso di elementi sullo stato di salute dei candidati che possono comportare delle
+criticità in relazione all’esercizio della funzione, il Servizio medico del personale fornisce un
+preavviso sull’idoneità all’attenzione dell’autorità di nomina.
+
+2
+
+173.110
+Capitolo quarto
+Gestione del personale
 Atto di nomina o d’incarico
 1L’atto di nomina o d’incarico indica la funzione, la classe con i relativi aumenti di
-Art. 8
+Art. 9
 stipendio, la relativa voce contabile e il grado d’occupazione.
 2Esso prevede inoltre la sede e l’attribuzione di servizio iniziali, gli eventuali obblighi e le
-condizioni particolari relativi alla funzione, nonché se la funzione è svolta in lavoro ripartito.
+condizioni particolari relativi alla funzione, nonché se la funzione è svolta in lavoro ripartito (job
+sharing).
 3Per l’incarico è inoltre indicata la durata dello stesso.
-a) Stipendio iniziale
-Art. 9
-L’autorità di nomina può riconoscere, nella definizione dello stipendio iniziale, la
-precedente esperienza professionale di rilievo per l’esercizio della funzione con un riferimento
-equilibrato allo stipendio precedente e alle situazioni esistenti nella medesima unità
-amministrativa.
-b) Sede di servizio
-1Per sede di servizio s’intende il luogo dove il dipendente svolge le proprie funzioni.
+Sede di servizio
+1Per sede di servizio s’intende il luogo dove il dipendente svolge regolarmente le
 Art. 10
-2Gli impiegati possono avere più sedi di servizio a dipendenza del luogo in cui svolgono le proprie
-funzioni.
-3Per i docenti la sede di servizio è dove prestano la maggior parte delle ore di attività.
-4Il domicilio civile diverso dalla sede di servizio non conferisce alcun diritto a facilitazioni d’orario, a
+proprie funzioni.
+2Il domicilio civile diverso dalla sede di servizio non conferisce alcun diritto a facilitazioni d’orario, a
 indennità o ad altre agevolazioni.
-5La modifica della sede di servizio è di competenza del funzionario dirigente.
-1
-
-Art. modificato dal R 30.9.2015; in vigore dal 2.10.2015 - BU 2015, 470.
-
+3Gli impiegati possono avere più sedi di servizio a dipendenza del luogo in cui svolgono le proprie
+funzioni; ciò non conferisce alcun diritto a facilitazioni d’orario, a indennità o ad altre agevolazioni.
+4Per i docenti la sede di servizio è dove prestano la maggior parte delle ore di attività.
+5La modifica della sede di servizio è di competenza del funzionario dirigente dell’unità
+amministrativa di riferimento; la comunicazione del cambiamento di sede di servizio deve avvenire
+con un preavviso corrispondente almeno al termine di disdetta.
 Descrizione della funzione
 1Il funzionario dirigente è responsabile dell’allestimento della descrizione della
 Art. 11
 funzione.
-2La descrizione della funzione è documento integrativo dell’atto di nomina o d’incarico e deve
+2La descrizione della funzione è un documento integrativo dell’atto di nomina o d’incarico e deve
 essere presentata dal funzionario dirigente al dipendente entro un mese dall’entrata in servizio. La
-descrizione della funzione deve essere tramessa, firmata da entrambi, ai servizi centrali.
+descrizione della funzione deve essere trasmessa, firmata da entrambi, ai servizi centrali.
 3Per i docenti la descrizione della funzione tiene conto dell’art. 78 LORD.
 4La descrizione della funzione deve essere tempestivamente adeguata alle mutazioni dei compiti
 richiesti dalla funzione. La procedura è analoga a quella definita dal cpv. 2.
 5La descrizione della funzione è inoltre parte integrante della documentazione di richiesta di
 pubblicazione del bando di concorso.
-Persone disabili e casi sociali
-1Le persone disabili o con problemi sociali che possono essere integrate
-Art. 12
-professionalmente nell’Amministrazione cantonale, ma non rispondono o non rispondono appieno
-ai requisiti della funzione, sono assunte con un contratto di lavoro di durata indeterminata in base
-2
-al regolamento sul personale ausiliario dello Stato.
-2I dipendenti dello Stato che successivamente al periodo di prova divengono persone disabili o
-con problemi sociali devono essere mantenuti nella medesima funzione o reintegrati in un’altra
-funzione per quanto ciò sia ragionevolmente esigibile, grazie anche alle misure di cui all’art. 5a
-della legge; se non rispondono o non rispondono appieno ai requisiti della funzione il loro rapporto
-d’impiego è mutato in contratto ausiliario e trattato in base al Regolamento sul personale ausiliario
-dello Stato del 3 aprile 1990.
-3La quota delle persone di cui ai cpv. 1 e 2 deve tendere al 3% del totale del personale.
-4Le spese salariali per questa categoria di dipendenti sono gestite separatamente in base a una
-pianificazione pluriennale volta a raggiungere l’obiettivo di cui al cpv. 3. I salari sono definiti
-tenendo in considerazione le ordinarie scale salariali, l’effettiva produttività della persona disabile o
-con problemi sociali, nonché le singole situazioni inerenti ai redditi percepiti dalle assicurazioni
-sociali.
 Tempo parziale e lavoro ripartito
 1Chi occupa un posto a tempo parziale, deve assoggettarsi alla necessità di presenza
-Art. 13
-secondo le esigenze di servizio stabilite dal funzionario dirigente.
+Art. 12
+secondo le esigenze di servizio.
 2Il lavoro ripartito (job sharing) consiste nella divisione complementare e consensuale del
 medesimo posto di lavoro.
 3In questo caso la ripartizione dell’attività lavorativa così come la presenza alternativa sul posto di
 lavoro è concordata tra i dipendenti che si dividono i compiti e soggiace all’approvazione del
 funzionario dirigente.
+4Il cambiamento perdurante e significativo dei piani di presenza deve essere comunicato da parte
+del funzionario dirigente con preavviso corrispondente almeno al termine di disdetta.
+Persone disabili e casi sociali
+1Le persone disabili o con problemi sociali che possono essere integrate
+Art. 13
+professionalmente nell’Amministrazione cantonale, ma non rispondono o non rispondono appieno
+ai requisiti della funzione, sono assunte con un contratto di lavoro di durata indeterminata in base
+al regolamento sul personale ausiliario dello Stato del 3 aprile 1990.
+2I dipendenti dello Stato che successivamente al periodo di prova divengono persone disabili o
+con problemi sociali devono essere mantenuti nella medesima funzione o reintegrati in un’altra
+funzione per quanto ciò sia ragionevolmente esigibile, grazie anche alle misure di cui all’art. 5a
+LORD; se non rispondono o non rispondono appieno ai requisiti della funzione il loro rapporto
+d’impiego è mutato in contratto ausiliario come da cpv. 1.
+3La quota delle persone di cui ai cpv. 1 e 2 deve tendere al 3% del totale del personale.
+4Le spese salariali per questa categoria di dipendenti sono gestite separatamente in base a una
+pianificazione pluriennale volta a raggiungere l’obiettivo di cui al cpv. 3. I salari sono definiti
+tenendo in considerazione le ordinarie scale salariali, l’effettiva produttività della persona disabile o
+
+3
+
+173.110
+con problemi sociali, nonché le singole situazioni inerenti ai redditi percepiti dalle assicurazioni
+sociali.
 Mobilità interna
-1Per mobilità interna s’intende il cambiamento di sede di servizio con il mantenimento
+1Per mobilità interna s’intende il trasferimento a un’altra unità amministrativa o autorità
 Art. 14
-della stessa funzione o il cambiamento di funzione nell’ambito di una stessa classificazione
-salariale, nella medesima sede di servizio o in altra sede.
-2Per favorire la mobilità interna, i servizi centrali indicono un concorso interno o coordinano un
-trasferimento interno nel caso in cui vi sia l’accordo delle parti in causa.
-3I trasferimenti all’interno dello stesso dipartimento, a parità di funzione, sono consentiti senza
-concorso.
-4In questi casi, per i trasferimenti all’interno della stessa unità amministrativa, è competente il
-rispettivo funzionario dirigente; tra unità all’interno della stessa divisione, è competente il Direttore
-di divisione o il Segretario generale; per i trasferimenti tra divisioni, è competente il Direttore del
-dipartimento.
-Valutazione periodica
-1La valutazione periodica degli impiegati è applicata unicamente al personale nominato
+giudiziaria a parità di funzione e classificazione; questo può avvenire tramite concorso interno
+oppure trasferimento concordato tra le parti.
+2Per i trasferimenti all’interno della stessa unità amministrativa, è competente il rispettivo
+funzionario dirigente; tra unità all’interno della stessa divisione, è competente il Direttore di
+divisione; tra sezioni direttamente subordinate al Direttore del dipartimento, è competente il
+Direttore del dipartimento o il Segretario generale; tra divisioni, è competente il Direttore del
+dipartimento; tra dipartimenti è competente il Consiglio di Stato; tra le Magistrature permanenti
+sono competenti la Commissione amministrativa per il Tribunale d’appello, il Procuratore generale,
+il presidente del Tribunale cantonale di espropriazione, il presidente della Pretura penale, il
+presidente dei Giudici dei provvedimenti coercitivi, i Pretori ad eccezione della Pretura di Lugano,
+il presidente della Pretura di Lugano, il Magistrato dei minorenni.
+Sostituzione di impiegati
+1Per periodi di assenza di impiegati inferiori a 90 giorni non viene concessa alcuna
 Art. 15
-e a quello incaricato.
-2Ai docenti si applicano le disposizioni per i loro rispettivi ordini di scuola.
-
-2
-
-Cpv. modificato dal R 18.5.2016; in vigore dal 1.1.2017 - BU 2016, 234.
-
-Occupazione accessoria
-a) Per gli impiegati
-1L’autorizzazione per l’esercizio di un’occupazione accessoria è di competenza del
+sostituzione.
+2Per periodi superiori, la sostituzione può essere concessa dalla Sezione delle risorse umane, su
+richiesta motivata e preavvisata dal rispettivo Direttore di divisione, dal Segretario generale, e
+dalla Direzione IAS per la propria unità amministrativa.
+3Deroghe al cpv. 1 sono decise di volta in volta dalla Sezione delle risorse umane, sentito il
+rispettivo Direttore di divisione e Segretario generale, dalla Direzione IAS per la propria unità
+amministrativa e, per le Magistrature permanenti, dalla Commissione amministrativa per il
+Tribunale d’appello, dal Procuratore generale, dal presidente del Tribunale cantonale di
+espropriazione, dal presidente della Pretura penale, dal presidente dei Giudici dei provvedimenti
+coercitivi, dai Pretori ad eccezione della Pretura di Lugano, dal presidente della Pretura di Lugano,
+dal Magistrato dei minorenni.
+Capitolo quinto
+Doveri di servizio
+Occupazione accessoria per gli impiegati
+1L’autorizzazione e la revoca per l’esercizio di un’occupazione accessoria sono di
 Art. 16
-Direttore di divisione o del Segretario generale, sentito il rispettivo funzionario dirigente. È
-riservata la facoltà dell’Autorità di nomina di revocare in ogni tempo l’autorizzazione se dovessero
-manifestarsi ragioni di opportunità contrarie.
+competenza del Direttore di divisione o del Segretario generale, sentito il rispettivo funzionario
+dirigente, oppure, in mancanza di essi, dall’autorità di nomina.
 2L’autorizzazione deve essere trasmessa ai servizi centrali.
-b) Per i docenti
-1Per i docenti cantonali l’autorizzazione è di competenza del servizio centrale, sentiti i
+Occupazione accessoria per i docenti
+1Per i docenti cantonali l’autorizzazione e la revoca per l’esercizio di un’occupazione
 Art. 17
-direttori scolastici o gli ispettori e il superiore diretto.
-2Per i docenti comunali l’autorizzazione è di competenza dell’autorità di nomina, sentiti i direttori
-scolastici o gli ispettorati scolastici.
+accessoria sono di competenza del servizio centrale sentiti i Direttori scolastici per i docenti o i
+capogruppo per i docenti di sostegno ed in entrambi i casi il superiore diretto.
+2Per i docenti comunali l’autorizzazione e la revoca sono di competenza dell’autorità di nomina,
+sentiti i Direttori scolastici.
 Carica pubblica
-1L’autorizzazione per l’esercizio di una carica pubblica è di competenza del Direttore di
+1La carica pubblica va esercitata nel limite del possibile durante il tempo libero; in tal
 Art. 18
-divisione o del Segretario generale, sentito il rispettivo funzionario dirigente. È riservata la facoltà
-dell’autorità di nomina di revocare in ogni tempo l’autorizzazione se dovessero manifestarsi ragioni
-di opportunità contrarie.
-2L’autorizzazione deve essere trasmessa ai servizi centrali.
-3L’esercizio di una carica pubblica durante il tempo libero non dà diritto a compenso o a recupero
-alcuno.
-4Per i docenti comunali l’autorizzazione è di competenza dell’autorità di nomina, sentiti i direttori
+caso non dà diritto a nessun compenso o recupero.
+2La candidatura a una carica pubblica che può implicare un particolare impegno durante il tempo
+di lavoro, in particolare quella di municipale, deve essere preventivamente comunicata al
+funzionario dirigente che formula un preavviso.
+3L’autorizzazione e la revoca per l’esercizio di una carica pubblica ad elezione avvenuta sono di
+competenza del Direttore di divisione o del Segretario generale in caso di subordinazione diretta
+delle Sezioni al Direttore del dipartimento, sentito il rispettivo funzionario dirigente, oppure, in
+mancanza di essi, dell’autorità di nomina.
+4L’autorizzazione deve essere trasmessa ai servizi centrali.
+5Per i docenti comunali l’autorizzazione è di competenza dell’autorità di nomina, sentiti i Direttori
 scolastici o gli ispettorati scolastici.
-Accettazione doni o inviti
+
+4
+
+173.110
+Servizio militare, servizio di protezione civile,
+servizio sostitutivo e G+S;
+indennità perdita di guadagno (IPG)
+1In caso di servizio militare obbligatorio, servizio protezione civile obbligatorio o servizio
 Art. 19
-I dipendenti rifiutano doni, profitti pecuniari o inviti suscettibili di compromettere la loro
-indipendenza o capacità di agire.
+civile sostitutivo svizzero il dipendente deve avvertire il funzionario dirigente non appena gli è nota
+la chiamata, producendo su richiesta l’ordine di marcia.
+2Per le assenze, dovute a congedo pagato, per le quali è previsto il pagamento dell’indennità per
+perdita di guadagno, il dipendente è tenuto a trasmettere all’Ufficio degli stipendi e delle
+assicurazioni il formulario IPG entro 15 giorni dal termine del servizio comandato.
+Accettazione di doni o inviti
 a) doni
-1È ammessa da parte del dipendente l’accettazione di piccoli doni o altri profitti
+1I dipendenti rifiutano doni, profitti pecuniari o inviti suscettibili di compromettere la loro
 Art. 20
-pecuniari rientranti negli usi sociali il cui valore non supera fr. 50.–.
-2Ai dipendenti che partecipano a un processo di acquisto o decisionale è vietato accettare anche
+indipendenza o capacità di agire.
+2È ammessa da parte del dipendente l’accettazione di piccoli doni o altri profitti pecuniari rientranti
+negli usi sociali il cui valore non supera fr. 50.–.
+3Ai dipendenti che partecipano a un processo di acquisto o decisionale è vietato accettare anche
 piccoli doni, altri profitti o inviti se:
 a) sono proposti da un offerente effettivo o potenziale o da una persona che partecipa al
 processo decisionale o che è interessata da quest’ultimo;
 b) non può essere esclusa una relazione tra il dono, il profitto o l’invito e il processo di acquisto o
 decisionale.
-3In caso di dubbio, i dipendenti accertano con il proprio funzionario dirigente l’ammissibilità
+4In caso di dubbio, i dipendenti accertano con il proprio funzionario dirigente l’ammissibilità
 dell’accettazione di doni o profitti.
-b) inviti
-1I dipendenti devono rifiutare inviti suscettibili di compromettere la loro indipendenza o
-Art. 21
-capacità di agire. Gli inviti all’estero devono essere rifiutati, salvo autorizzazione scritta del
-rispettivo funzionario dirigente almeno a livello di direttore di divisione o segretario generale.
-2Ai dipendenti che partecipano a un processo di acquisto o decisionale è vietato accettare inviti
+5I dipendenti rifiutano inviti suscettibili di compromettere la loro indipendenza o capacità di agire.
+Gli inviti all’estero devono essere rifiutati, salvo autorizzazione scritta del rispettivo funzionario
+dirigente almeno a livello di Direttore di divisione, Segretario generale oppure, in assenza di
+quest’ultimi, dall’autorità di nomina.
+6Ai dipendenti che partecipano a un processo di acquisto o decisionale è vietato accettare inviti
 se:
 a) sono proposti da un offerente effettivo o potenziale o da una persona che partecipa al
 processo decisionale o che è interessata da quest’ultimo;
 b) non può essere esclusa una relazione tra l’invito e il processo di acquisto o decisionale.
-3In caso di dubbio, i dipendenti accertano con il proprio funzionario dirigente l’ammissibilità
+7In caso di dubbio, i dipendenti accertano con il proprio funzionario dirigente l’ammissibilità
 dell’accettazione di inviti.
 Obbligo di notifica e d’informazione
 1Tutti i dipendenti sono tenuti a notificare e a documentare ai servizi centrali i fatti
-Art. 22
+Art. 21
 rilevanti per il rapporto d’impiego e di retribuzione quali, segnatamente, i cambiamenti dello stato
 di famiglia, di domicilio o d’indirizzo.
 2I beneficiari delle indennità definite da leggi o regolamenti sono tenuti a notificare
 immediatamente all’Ufficio degli stipendi e delle assicurazioni i fatti suscettibili di fondare,
 modificare o estinguere il diritto alla percezione. Le indennità indebitamente percepite sono
 compensate sullo stipendio, riservate le eventuali sanzioni disciplinari.
-
 3I beneficiari di indennità che omettono la notifica, perdono il diritto al rimborso trascorsi sei mesi
-
 dalla fine del mese in cui si è verificato l’evento.
 Fumo
-1All’interno dell’Amministrazione cantonale e nei veicoli dello Stato è vietato fumare.
-Art. 23
+1All’interno dell’Amministrazione cantonale e delle Magistrature permanenti così come
+Art. 22
+nei veicoli dello Stato è vietato fumare.
 2È permesso fumare solo negli appositi spazi fumatori, separati fisicamente dal resto
 dell’ambiente, debitamente contrassegnati e adeguatamente ventilati.
-3Il divieto non si applica ai locali e uffici non frequentati dall’utenza che hanno carattere
-esclusivamente o prevalentemente individuale.
-Assenze e presenze
+Capitolo sesto
+Assenze / Presenze
+In generale
 1I funzionari dirigenti sono responsabili del controllo delle presenze/assenze dei loro
-Art. 24
+Art. 23
 collaboratori.
 2Il dipendente deve chiedere l’autorizzazione al suo funzionario dirigente per tutte le assenze
 programmabili, quali congedi, scali ore, affari personali e per ragioni di servizio (missioni).
+5
+
+173.110
 3Ai docenti delle scuole cantonali, in caso di assenza per affari personali autorizzata dal rispettivo
+
 funzionario dirigente, non viene effettuata alcuna riduzione sullo stipendio per le assenze fino a un
-massimo di tre giorni, se nel corso dell’anno scolastico recuperano le ore perse d’insegnamento.
+massimo di tre giorni, se nel corso dell’anno scolastico le ore perse d’insegnamento vengono
+recuperate.
 4Per i docenti cantonali la direzione di istituto comunica alla Sezione amministrativa quando e
 come sono state recuperate le ore perse.
-Assenze arbitrarie
-1Le assenze effettuate senza autorizzazione o giustificazione sono considerate
+Medico del personale
+1Il Medico del personale, come pure il servizio corrispettivo dello IAS per la propria
+Art. 24
+unità amministrativa:
+a) autorizzano eccezioni ai divieti prescritti all’art. 26 cpv. 1 lett. b);
+b) autorizzano preventivamente la fisioterapia e le altre cure mediche riconosciute
+dall’assicurazione di base contro le malattie (LAMal); la domanda va presentata con la
+necessaria documentazione medica almeno 15 giorni prima dell’inizio delle stesse;
+c) decidono previa richiesta scritta, con l’allegazione di un certificato medico dal primo giorno
+della presa a carico, il recupero di vacanze o di congedi per gratifica sensibilmente turbati da
+malattia o da infortunio del dipendente, ammesso che ciò abbia causato il rientro anticipato al
+domicilio per problemi di salute o l’ospedalizzazione; per i docenti il recupero è limitato ai
+congedi per gratifica;
+d) possono chiedere al dipendente l’invio, tramite il suo medico curante, di un certificato medico
+particolareggiato o altra documentazione medica che specifichi l’inabilità lavorativa;
+e) eseguono autonomamente visite mediche di controllo o ne dispongono l’esecuzione d’intesa
+con i servizi centrali del personale;
+f) valutano se un’assenza per malattia è giustificata; nel caso contrario informano il funzionario
+dirigente ed il servizio centrale.
+2Il dipendente può essere tenuto a sottoporsi a visite mediche che permettano la valutazione della
+sua abilità lavorativa.
+3Il Consiglio di Stato può designare, a sostegno del Medico del personale, dei medici di fiducia.
+Assenze per visita medica o simili
+1Le assenze programmabili di visite mediche, fisioterapia e simili devono tenere conto
 Art. 25
-arbitrarie.
-2La competenza a stabilire l’assenza arbitraria spetta al funzionario dirigente.
-3Il dipendente deve essere sentito.
-4Le assenze arbitrarie sono computate sullo stipendio del mese successivo all’accertamento,
-riservate le sanzioni disciplinari.
+delle esigenze di servizio.
+2Chi lavora a tempo parziale deve di regola programmare queste assenze durante il tempo libero.
 Assenze per malattia e infortunio
 1Il dipendente, in caso di malattia o di infortunio:
 Art. 26
@@ -300,70 +366,38 @@ lavorativa è del 100%;
 c) può effettuare periodi di vacanza durante un periodo di malattia e/o infortunio (totale o
 parziale) usufruendo dei propri giorni di vacanza o di gratifica, previa autorizzazione del
 medico curante e per i casi d’infortunio anche dell’assicurazione LAINF, in ogni caso con
-comunicazione al servizio medico del personale; i giorni di assenza per il periodo di vacanza
+comunicazione al Servizio medico del personale; i giorni di assenza per il periodo di vacanza
 sono computati quali giorni interi, di vacanza o di gratifica, anche in caso di inabilità lavorativa
-3
 parziale;
 d) deve, se l’assenza supera tre giorni consecutivi (festivi compresi), esibire un certificato
 d’inabilità lavorativa su modulo ufficiale redatto da un medico autorizzato a esercitare in
-Svizzera. Impiegati e docenti devono far pervenire, il modulo ufficiale al Servizio medico del
+Svizzera. Impiegati e docenti devono far pervenire il modulo ufficiale al Servizio medico del
 personale entro una settimana dall’inizio dell’assenza.
 2Il primo certificato medico d’inabilità lavorativa ha una validità massima di 15 giorni (festivi
 compresi); ulteriori certificati medici inerenti allo stesso evento hanno una validità massima di 30
 giorni (festivi compresi) e devono pervenire entro la scadenza del certificato medico antecedente.
-3Il funzionario dirigente deve mantenere regolarmente i contatti con il collaboratore assente e
-documentarli.
+3Il funzionario dirigente deve mantenere regolarmente, documentandoli, i contatti con il
+collaboratore assente.
 4Il funzionario dirigente o i servizi centrali del personale possono richiedere il certificato medico
 d’inabilità lavorativa già dal primo giorno di assenza quando le assenze inferiori ai tre giorni si
 ripetono con frequenza.
 5I servizi centrali del personale possono, autonomamente o su richiesta dei funzionari dirigenti,
 procedere a controlli diretti delle assenze.
 
-3
+6
 
-Lett. modificata dal R 13.5.2015; in vigore dal 1.6.2015 - BU 2015, 243.
-
-Medico del personale
-1Il Medico del personale:
+173.110
+Assenze arbitrarie
+1Le assenze effettuate senza autorizzazione o giustificazione sono considerate
 Art. 27
-a) autorizza eccezioni ai divieti prescritti all’art. 26 cpv. 1 lett. b;
-b) autorizza preventivamente la fisioterapia e le altre cure mediche riconosciute
-dall’assicurazione di base contro le malattie (LAMal); la domanda va presentata con la
-necessaria documentazione medica almeno 15 giorni prima dell’inizio delle stesse;
-c) decide previa richiesta scritta, con l’allegazione di un certificato medico dal primo giorno della
-presa a carico, il recupero di vacanze o di congedi per gratifica sensibilmente turbati da
-malattia o da infortunio del dipendente, ammesso che ciò abbia causato il rientro anticipato al
-domicilio per problemi di salute o l’ospedalizzazione. Per i docenti il recupero è limitato ai
-congedi per gratifica;
-d) può chiedere al dipendente di voler far pervenire al Medico del personale, tramite il proprio
-medico curante, un certificato medico particolareggiato o altra documentazione medica che
-specifichi l’inabilità lavorativa;
-e) esegue autonomamente visite mediche di controllo o ne dispone l’esecuzione d’intesa con i
-servizi centrali del personale.
-2Il dipendente può essere tenuto a sottoporsi a visite mediche che permettano la valutazione della
-sua abilità lavorativa.
-3L’assenza per malattia del dipendente che per decisione del Medico del personale non è
-giustificata è considerata arbitraria. Resta riservata la procedura disciplinare.
-4Il Consiglio di Stato può designare, a sostegno del Medico del personale, dei medici di fiducia.
-Assenze per visita medica o simili
-1Le assenze programmabili di visite mediche, fisioterapia e simili devono tenere conto
-Art. 28
-delle esigenze di servizio.
-2Chi lavora a tempo parziale deve di regola programmare queste assenze durante il tempo libero.
-Servizio militare, di protezione civile,
-servizio sostitutivo e G+S;
-indennità perdita di guadagno (IPG)
-1In caso di servizio militare obbligatorio, protezione civile obbligatorio o servizio civile
-Art. 29
-sostitutivo svizzero il dipendente deve avvertire il funzionario dirigente non appena gli è nota la
-chiamata, producendo su richiesta l’ordine di marcia.
-2Per le assenze, dovute a congedo pagato, per le quali è previsto il pagamento dell’indennità per
-perdita di guadagno, il dipendente è tenuto a trasmettere all’Ufficio degli stipendi e delle
-assicurazioni il formulario IPG entro 15 giorni dal termine dell’assenza.
-Vacanze
-a) impiegati
+arbitrarie.
+2La competenza a stabilire l’assenza arbitraria spetta al funzionario dirigente.
+3Il dipendente deve essere sentito.
+4Le assenze arbitrarie sono computate sullo stipendio del mese successivo all’accertamento.
+5Resta riservata la procedura disciplinare.
+Vacanze impiegati
 1Per gli impiegati la data e la durata delle vacanze, entro i limiti previsti dall’art. 41
-Art. 30
+Art. 28
 LORD, devono essere preventivamente autorizzate dal funzionario dirigente tenuto conto delle
 esigenze di servizio e dei desideri dell’interessato.
 2Le vacanze non possono essere compensate in denaro riservati i casi di cessazione del rapporto
@@ -373,41 +407,67 @@ ancora estinte, non hanno potuto essere godute.
 non vi è colpa del dipendente, entro l’anno in cui si è verificato l’evento che comporta la riduzione
 con la deduzione del corrispettivo importo sullo stipendio. Nel caso in cui il dipendente, per sua
 colpa o negligenza, abbia superato il limite dei giorni di vacanza di diritto previsto dall’art. 41
-LORD, la compensazione avviene entro l’anno successivo quale riduzione del nuovo diritto.
+LORD, la compensazione avviene entro l’anno successivo con corrispondente riduzione del nuovo
+diritto.
 4Nei casi di cessazione del rapporto d’impiego, la riduzione è operata in forma pecuniaria.
-5Nei casi in cui il dipendente è sospeso dalla funzione esso non matura il diritto alle vacanze.
-b) docenti
+5Nel caso di sospensione dalla funzione il dipendente non matura il diritto alle vacanze.
+Vacanze docenti
 1La cessazione del rapporto d’impiego del docente coincide di regola con la fine
-Art. 31
+Art. 29
 dell’anno scolastico.
 2Nel caso di cessazione nel corso dell’anno scolastico il diritto al pagamento per vacanze non
-godute è dato, fino a un massimo di quattro settimane, soltanto se interviene:
+godute dal docente è dato, fino a un massimo di quattro settimane, soltanto se interviene:
 a) nel corso del primo anno d’impiego;
 b) da aprile a giugno negli anni successivi.
-
+3Agli operatori scolastici specializzati sono applicabili i disposti di cui all’art. 79b LORD.
+Capitolo settimo
+Congedi
+Congedi in generale
+1I congedi totali o parziali, pagati o non pagati, devono essere effettuati nei termini
+Art. 30
+massimi previsti dalla legge o dal presente regolamento.
+2Il ritardo nella presentazione della domanda può essere considerato per la negazione o il rinvio
+dell’autorizzazione.
+3Copia delle decisioni va tempestivamente trasmessa ai servizi centrali del personale e all’Ufficio
+degli stipendi e delle assicurazioni.
+4La concessione è subordinata alle esigenze di servizio.
+5L’eventuale congedo non pagato giusta l’art. 47 cpv. 3 LORD inizia a decorrere dal termine del
+congedo maternità. Il posticipo di tale congedo è concesso per il consumo di diritti maturati, che
+decadrebbero nel corso del congedo. Per i docenti, tale congedo è di regola concesso per l’intero
+anno scolastico.
+6Il dipendente può beneficiare di un congedo non pagato totale di tre anni al massimo nell’arco
+dell’intero rapporto d’impiego o, in via eccezionale previa autorizzazione dei servizi centrali,
+l’equivalente per un massimo di 6 anni se il congedo è preso parzialmente.
+7Il diritto al congedo non pagato è proporzionato al grado d’occupazione del dipendente al
+momento della relativa decisione.
 Congedi pagati
-A. In generale
 1Il diritto al congedo pagato è proporzionato al grado d’occupazione del momento in cui
-Art. 32
+Art. 31
 inizia l’evento.
 2La richiesta dei congedi di cui all’art. 46 cpv. 1 lett. a), b), c), d) LORD deve essere sottoposta
 con ragionevole anticipo al proprio funzionario dirigente, accompagnata dalla relativa attestazione.
-3Il congedo è concesso nella misura in cui sia compatibile con le esigenze di servizio.
-4Per gli impiegati i congedi pagati vengono decisi dal servizio centrale su preavviso dei funzionari
-dirigenti.
-5Per i docenti cantonali i congedi dell’art. 47 e 48 LORD vengono decisi dal servizio centrale su
-preavviso del direttore dell’istituto scolastico sede di servizio e del superiore diretto, mentre i
-congedi dell’art. 46 LORD vengono decisi dal direttore dell’istituto scolastico.
-6Per i docenti comunali i congedi dell’art. 46, 47 e 48 LORD vengono decisi dall’autorità di nomina
-su preavviso del direttore scolastico o dell’ispettorato scolastico.
-7Le assenze giustificate dei congedi pagati di cui agli articoli 46 cpv. 1 lett. e), f), g), h), i), l), m), 47
-e 48 LORD devono essere comunicati tempestivamente al proprio funzionario dirigente o al
-direttore dell’istituto scolastico.
-B. In particolare
-I. Affari sindacali
-4
+3Per gli impiegati i congedi pagati vengono decisi dal servizio centrale su preavviso dei funzionari
+dirigenti, rispettivamente, per le Magistrature permanenti, dalla Commissione amministrativa per il
+7
+
+173.110
+Tribunale d’appello, dal Procuratore generale, dal presidente del Tribunale cantonale di
+espropriazione, dal presidente della Pretura penale, dal presidente dei Giudici dei provvedimenti
+coercitivi, dai Pretori ad eccezione della Pretura di Lugano, dal presidente della Pretura di Lugano,
+dal Magistrato dei minorenni.
+4Per i docenti cantonali i congedi dell’art. 47 e 48 LORD vengono decisi dal servizio centrale su
+preavviso del Direttore dell’istituto scolastico della sede di servizio, o per i docenti di sostegno su
+preavviso del capogruppo, e del superiore diretto, mentre i congedi dell’art. 46 LORD vengono
+decisi dal Direttore dell’istituto scolastico della sede di servizio o per i docenti di sostegno dal
+capogruppo.
+5Per i docenti comunali i congedi dell’art. 46, 47 e 48 LORD vengono decisi dall’autorità di nomina
+su preavviso del Direttore scolastico o dell’Ispettorato scolastico.
+6Le assenze giustificate dei congedi pagati di cui agli articoli 46 cpv. 1 lett. e), f), g), h), i), l), m),
+n), 47 e 48 LORD devono essere comunicate tempestivamente al proprio funzionario dirigente o al
+Direttore dell’istituto scolastico.
+Congedi pagati per affari sindacali
 1Per gli impiegati i congedi per affari o per formazione sindacale riconosciuti sono
-Art. 33
+Art. 32
 concessi nel seguente modo:
 a) per i membri di comitato fino a 12 giorni all’anno;
 b) per gli affiliati ordinari fino a 5 giorni all’anno.
@@ -417,11 +477,11 @@ a) per i membri di comitato: fino a 12 giorni all’anno se non vi è cumulo dei
 vi è cumulo dei giorni di congedo, fino ad un massimo del 20% di un’unità a tempo pieno
 attribuibile annualmente ad una persona per sindacato; la percentuale viene stabilita in base
 al numero di affiliati docenti cantonali e comunali attivi il 1° marzo dell’anno che precede
-l’anno scolastico per il quale è chiesto il congedo.
+l’anno scolastico per il quale è chiesto il congedo;
 b) per gli affiliati ordinari fino a 2 giorni all’anno.
-II. Volontariato o volontariato svolto nelle colonie
-Art. 34
-Per volontariato sociale s’intende:
+Congedi pagati per volontariato
+1Per volontariato sociale s’intende:
+Art. 33
 a) prestazioni a favore di persone degenti in case di cura, ospedali, case per anziani o
 prestazioni a favore di persone che beneficiano di cure a domicilio e nell’ambito della relativa
 organizzazione per la cura a domicilio;
@@ -431,95 +491,34 @@ d) trasporti a scopo umanitario;
 e) prestazioni a favore della formazione e dell’animazione di colonie di vacanza riconosciute ai
 sensi della legge sul promovimento e il coordinamento delle colonie di vacanza del 17
 dicembre 1973.
-III. Sportivo d’élite
+2Le prestazioni indicate al cpv. 1 sono intese non remunerate dall’ente o associazione
+responsabile dell’organizzazione del volontariato.
+Congedi pagati per sportivi d’élite
+Art. 34
+Possono beneficiare del congedo per l’attività di sportivo d’élite i possessori della Swiss
+Olympic Card.
+Congedi pagati per matrimonio, unione registrata,
+decessi, nascite figli
+1Per gli impiegati i congedi pagati di cui agli art. 46 cpv. 1 lett. e), g), h) e l) LORD
 Art. 35
-Possono beneficiare del congedo per sportivo d’élite i possessori della swiss olympic
-card.
-IV. Matrimonio, unione registrata, decessi,
-nascite figli
-1Il congedo per il proprio matrimonio civile o religioso o per l’unione registrata, per
-Art. 36
-decesso, nascita di figli deve essere consumato entro 30 giorni dall’evento che lo ha generato.
-2Per i docenti il congedo per il proprio matrimonio civile o religioso o per l’unione registrata, per
-decesso, nascita di figli può essere consumato, a titolo eccezionale e solo per esigenze di
-servizio, entro 30 giorni dall’evento.
+devono essere consumati entro 30 giorni dall’evento.
+2Per i docenti i congedi pagati di cui all’art. 46 cpv. 1 lett. e), g), h) e l) LORD devono essere
+consumati subito. Solo per giustificati motivi e se non si oppongono esigenze di servizio, previa
+autorizzazione del servizio centrale, possono essere consumati entro 30 giorni dall’evento.
 3Per i docenti il diritto al recupero decade se l’evento si verifica durante le vacanze scolastiche e i
 giorni di diritto si estinguono all’interno delle stesse. Se i giorni di diritto non si estinguono, i giorni
 rimanenti prolungano le vacanze scolastiche.
-4
+Congedi diversi
+Art. 36
+I congedi pagati di cui agli art. 46 cpv. 1 lett. m) e n) LORD non sono differibili.
 
-Art. modificato dal R 2.9.2015; in vigore dal 4.9.2015 - BU 2015, 454.
+8
 
-V. Trasloco
-Art. 37
-
-Il congedo per trasloco non è differibile.
-
-Gratifica per anzianità di servizio
-1Per gli impiegati e i docenti la gratifica corrisponde a un mese di congedo pagato ed è
-Art. 38
-pari a 20 giorni lavorativi.
-2Il diritto alla gratifica è ridotto proporzionalmente al grado d’occupazione del giorno in cui matura
-il diritto.
-3Per gli impiegati la gratifica deve essere consumata entro i quattro anni successivi all’anno in cui
-è maturata.
-4Per i docenti il congedo pagato per gratifica può essere frazionato, al massimo, in 4 blocchi di
-una settimana ed è da consumare entro i 5 anni successivi.
-5La decisione relativa alla concessione del congedo pagato compete ai servizi centrali.
-6Per gli impiegati la data e la durata della gratifica devono essere preventivamente autorizzate dal
-funzionario dirigente tenuto conto delle esigenze di servizio e dei desideri dell’interessato.
-7La gratifica per anzianità di servizio non può essere compensata in denaro riservati i casi di
-cessazione del rapporto d’impiego ove, per esigenze di servizio e senza colpa del dipendente, il
-diritto maturato e non ancora estinto, non ha potuto essere goduto.
-Congedi non pagati per aggiornamento
-e perfezionamento
-Art. 39
-Per i congedi non pagati richiesti per l’aggiornamento, il perfezionamento e la
-riqualificazione professionale, valgono le disposizioni dello specifico regolamento.
-Altri congedi non pagati
-a) per gli impiegati
-1Per gli impiegati la concessione di congedi non pagati che non sono di diritto è decisa
-Art. 40
-dal funzionario dirigente.
-2Per i congedi non pagati superiori a 3 mesi consecutivi la decisione spetta al Direttore della
-rispettiva divisione o al Segretario generale.
-3La richiesta di un congedo non pagato deve essere presentata al funzionario dirigente almeno 2
-mesi prima dell’inizio del congedo.
-b) per i docenti
-1Per i docenti cantonali la concessione di congedi non pagati è decisa dal direttore
-Art. 41
-dell’istituto scolastico sede di servizio.
-2Per i congedi superiori a 3 mesi consecutivi la concessione è di competenza della Sezione
-amministrativa sentiti il direttore dell’istituto scolastico sede di servizio e i superiori diretti.
-3Per i docenti comunali la concessione di congedi non pagati è decisa dall’autorità di nomina,
-sentiti il direttore o l’ispettorato scolastico.
-4Per i docenti che intendono usufruire di un congedo non pagato superiore a 3 mesi, la richiesta
-deve essere inoltrata entro il 31 marzo dell’anno scolastico che precede il congedo.
-c) norme comuni
-1Il ritardo nella presentazione della domanda può essere considerato per la negazione
-Art. 42
-o il rinvio dell’autorizzazione.
-2Copia delle decisioni va tempestivamente trasmessa ai servizi centrali del personale e all’Ufficio
-degli stipendi e delle assicurazioni.
-3La concessione è subordinata alle esigenze di servizio e/o agli interessi dell’Amministrazione.
-4L’eventuale congedo non pagato giusta l’art. 47 cpv. 3 LORD, inizia a decorrere dal termine del
-congedo maternità. Il posticipo di tale congedo è concesso per il consumo di diritti maturati, che
-decadrebbero nel corso del congedo.
-5Il dipendente può beneficiare di un congedo totale di tre anni al massimo nell’arco dell’intero
-rapporto d’impiego o, in via eccezionale previa autorizzazione dell’autorità di nomina, l’equivalente
-per un massimo di 6 anni se il congedo è preso parzialmente.
-6Il diritto al congedo non pagato è proporzionato al grado d’occupazione del dipendente al
-momento della relativa decisione.
-
-Congedi pagati o non pagati a tempo parziale
-Art. 43
-I congedi devono essere effettuati nei termini massimi previsti dalla legge,
-indipendentemente dal fatto che gli stessi vengano effettuati al 100% o in una percentuale
-inferiore.
+173.110
 Congedo per dipendenti occupati a turni
 1I dipendenti occupati a turni hanno diritto almeno a 102 giorni di congedo all’anno
-Art. 44
-comprese le festività previste dall’art. 46 cpv. 3 LORD.
+Art. 37
+comprese le festività previste dalla legge concernente i giorni festivi ufficiali nel Cantone Ticino.
 2Le singole unità amministrative regolano, in modo autonomo, la compensazione dei congedi
 annuali, ritenuto che il dipendente goda di regola 8,5 giorni effettivi di congedo al mese equamente
 ripartiti.
@@ -527,128 +526,732 @@ ripartiti.
 di congedo annuale proporzionale alla durata del servizio prestato.
 4Il diritto ai congedi si estingue il 31 agosto dell’anno successivo.
 5I congedi sono ridotti in proporzione di un giorno ogni quattro di assenza.
-Recupero del lavoro straordinario
-1Il diritto al ricupero del lavoro straordinario per gli impiegati è riconosciuto dal
-Art. 45
-funzionario dirigente e comunicato dallo stesso ai servizi centrali, al più tardi entro 30 giorni dalla
-prestazione che lo ha originato. Trascorso questo termine il diritto al ricupero decade.
-2Il diritto al recupero decade dopo sei mesi dall’evento che lo ha originato.
-3Restano riservate le possibilità di pagamento delle ore di lavoro straordinario alle condizioni di cui
-agli articoli 71 cpv. 3 LORD e 17 LStip.
+Congedi non pagati per aggiornamento
+e perfezionamento
+Art. 38
+Per i congedi non pagati richiesti per l’aggiornamento, il perfezionamento e la
+riqualificazione professionale, valgono le disposizioni dello specifico regolamento.
+Altri congedi non pagati per gli impiegati
+1Per gli impiegati la concessione di congedi non pagati che non sono di diritto è decisa
+Art. 39
+dal funzionario dirigente.
+2Per i congedi non pagati superiori a 3 mesi consecutivi la decisione spetta al Direttore della
+rispettiva divisione o al Segretario generale, rispettivamente, per le Magistrature permanenti, alla
+Commissione amministrativa per il Tribunale d’appello, al Procuratore generale, al presidente del
+Tribunale cantonale di espropriazione, al presidente della Pretura penale, al presidente dei Giudici
+dei provvedimenti coercitivi, ai Pretori ad eccezione della Pretura di Lugano, al presidente della
+Pretura di Lugano, al Magistrato dei minorenni.
+3La richiesta di un congedo non pagato deve essere presentata al funzionario dirigente almeno 2
+mesi prima dell’inizio del congedo.
+Altri congedi non pagati per i docenti
+1Per i docenti cantonali la concessione di congedi non pagati è decisa dal Direttore
+Art. 40
+dell’istituto scolastico della sede di servizio o, per i docenti di sostegno, dal capogruppo.
+2Per i congedi superiori a tre mesi consecutivi la concessione è di competenza della Sezione
+amministrativa, sentiti il Direttore dell’istituto scolastico della sede di servizio, o il capogruppo per i
+docenti di sostegno, e i superiori diretti.
+3Per i docenti comunali la concessione di congedi non pagati è decisa dall’autorità di nomina,
+sentiti il Direttore o l’Ispettorato scolastico.
+4Per i docenti che intendono usufruire di un congedo non pagato superiore a 3 mesi, la richiesta
+deve essere inoltrata entro il 31 marzo dell’anno scolastico che precede il congedo.
+Capitolo ottavo
+Procedura disciplinare
 Inchiesta disciplinare
-a) procedura
 1Le informazioni preliminari in materia disciplinare sono raccolte dal funzionario
-Art. 46
+Art. 41
 dirigente; i servizi centrali possono prestare assistenza o subentrare, se richiesto, nell’esecuzione.
-2Quando dalle informazioni preliminari i fatti risultino evidenti o ammessi e siano stati rispettati i
-diritti del dipendente di cui all’art. 36 cpv. 2 LORD, la decisione di sanzione disciplinare di
-competenza del funzionario dirigente, del Direttore di divisione o dei Segretari generali è resa
-senza formale apertura di un’inchiesta e con motivazione sommaria. Sono riservati più formali
-accertamenti e una motivazione sostanziata in sede di ricorso.
+2Quando dalle informazioni preliminari i fatti risultino evidenti o ammessi e siano stati rispettati i diritti
+del dipendente di cui all’art. 36 cpv. 2 LORD, la decisione di sanzione disciplinare di competenza del
+funzionario dirigente, del Direttore di divisione o dei Segretari generali è resa senza formale apertura di
+un’inchiesta e con motivazione sommaria. Sono riservati più formali accertamenti e una motivazione
+sostanziata in sede di ricorso.
 3Il dipendente interpellato a titolo di informazioni preliminari può chiedere che sia aperta una
 formale inchiesta a suo carico.
 4Quando dalle informazioni preliminari il caso appaia di una gravità che eccede l’adeguatezza
-delle sanzioni delegate all’art. 47 del presente regolamento, il funzionario dirigente,
+delle sanzioni delegate all’art. 42 del presente regolamento, il funzionario dirigente,
 rispettivamente il Direttore divisione o il Segretario generale, è tenuto a coinvolgere il servizio
 centrale interessato, che richiede all’Autorità di nomina la formale apertura d’inchiesta.
 5La formale apertura d’inchiesta compete al Consiglio di Stato, che designa chi la conduce. La
 delega a specialisti esterni rimane eccezionale e dev’essere giustificata da interessi preminenti
 dell’Amministrazione.
 6Copia delle decisioni disciplinari va trasmessa al servizio centrale e al dipartimento interessato.
-b) Autorità competenti
+
+9
+
+173.110
+Autorità competenti
 1Nei casi in cui l’inchiesta non è aperta dall’Autorità di nomina il funzionario dirigente ha
-Art. 47
+Art. 42
 la competenza di infliggere un ammonimento.
 2La competenza di infliggere una multa fino a fr. 500.– spetta al Direttore di divisione o al
 Segretario generale.
 3In caso di esclusione o di ricusazione, la competenza è attribuita al livello dirigente superiore o,
-se del caso, esercitata dal Autorità di nomina.
+se del caso, esercitata dall’Autorità di nomina.
 4Sono riservate le attribuzioni speciali di competenze previste da altre norme.
 5Le decisioni di sanzioni disciplinari prese in delega di competenze devono in ogni caso rispettare
 i diritti del dipendente di cui all’art. 36 cpv. 2 LORD.
 6Copia delle decisioni disciplinari deve essere trasmessa al servizio centrale e al dipartimento
 interessato.
-
+Capitolo nono
+Attestato di servizio e Commissione conciliativa
 Attestato di servizio
 1L’attestato di servizio, steso dal rispettivo funzionario dirigente, è controfirmato e
-Art. 48
-trasmesso al dipendente dai servizi centrali del personale.
+Art. 43
+trasmesso al dipendente dai servizi centrali del personale; per le Magistrature permanenti,
+l’attestato è allestito dalla Commissione amministrativa per il Tribunale d’appello, dal Procuratore
+generale, dal presidente del Tribunale cantonale di espropriazione, dal presidente della Pretura
+penale, dal presidente dei Giudici dei provvedimenti coercitivi, dai Pretori ad eccezione della
+Pretura di Lugano, dal presidente della Pretura di Lugano, dal Magistrato dei minorenni.
 2Nel caso in cui vi fossero più funzionari dirigenti interessati alla stesura del documento, il
 coordinamento e la redazione finale sono assicurati dai servizi centrali del personale.
 3Il dipendente può richiedere in ogni momento un attestato intermedio.
 Commissione conciliativa
 1La commissione è composta da cinque membri, due designati dal Consiglio di Stato,
-Art. 49
+Art. 44
 due designati dalle Associazioni del personale e da un presidente designato di comune accordo.
 2La commissione resta in carica quattro anni. La sua elezione avviene entro il 31 dicembre
 dell’anno in cui è eletto il Consiglio di Stato e con effetto a contare dal 1° gennaio dell’anno
 successivo.
-3Il presidente è tenuto a indire entro un termine di 15 giorni, a decorrere dalla prospettazione di
-disdetta, un’udienza di conciliazione e a comunicare al più presto all’Autorità di nomina se le parti
-hanno raggiunto un accordo.
-4In caso di mancata conciliazione il verbale d’udienza consegnato immediatamente alle parti vale
-quale formale comunicazione.
-Durata e calcolo del diritto allo stipendio
-1Il diritto allo stipendio e a eventuali indennità decorre dal giorno dell’entrata in funzione
-Art. 50
-e non dalla nomina o dal conferimento dell’incarico. I giorni festivi e i sabati all’inizio del mese
-sono considerati giorni di servizio effettivo per il dipendente che inizia effettivamente il servizio il
-giorno lavorativo successivo al giorno festivo.
-2Esso si estingue al momento della cessazione del rapporto di impiego.
-3Esso è sospeso durante i periodi di sospensione dalla carica, congedo non pagato, assenza per
-malattia e infortunio, superiori ai limiti stabiliti dall’art. 23 LStip, o durante le assenze arbitrarie.
-4Per gli impiegati le riduzioni di stipendio sono calcolate nel seguente modo:
-ore effettive di assenza x salario mensile lordo
-ore dovute
-5La retribuzione delle vacanze non godute avviene secondo la seguente formula:
-giorni di vacanza x 1.4 x stipendio mensile
-30
-6Per i docenti le riduzioni di stipendio sono calcolate nel seguente modo:
-giorni di assenza x stipendio mensile lordo
-giorni dell’anno scolastico/12
-Conversione della tredicesima mensilità
-in tempo libero
-1L’impiegato può richiedere la conversione della tredicesima mensilità in un congedo
-Art. 51
-non pagato totale o parziale.
-2Il congedo totale corrisponde a 20 giorni lavorativi ridotti proporzionalmente al grado
-d’occupazione.
-3La concessione di questo congedo non pagato è subordinata al preavviso favorevole del
-funzionario dirigente, che ne verifica la compatibilità con le esigenze di servizio e con il consumo
-di altri diritti del dipendente.
-4La decisione, su preavviso del funzionario dirigente, è di competenza dei servizi centrali.
-5I diritti concessi ma non consumati vengono computati sul salario del mese di gennaio dell’anno
-seguente.
-Diritto allo stipendio in caso di assenza per malattia
-o infortunio
-1Per inizio del periodo biennale di assenza ai sensi dell’art. 23 LStip, si intende
-Art. 52
-l’assenza superiore ai 15 giorni consecutivi. Durante il periodo biennale tutte le assenze sono
-computate per stabilire il diritto allo stipendio secondo l’art. 23 cpv. 1 LStip.
-2La decisione di riduzione o di soppressione del diritto allo stipendio secondo l’art. 23 cpv. 8 LStip
-spetta ai servizi centrali.
-
-Trattenute sullo stipendio
-1La compensazione per pretese dello Stato sullo stipendio del dipendente può avvenire
-Art. 53
-solo previa diffida posteriore all’esigibilità.
-2Al dipendente è in ogni caso garantito il minimo vitale previsto dalla legge federale
-sull’esecuzione e sul fallimento dell’11 aprile 1889.
-Trattenuta e supplementi di stipendio
-1Sullo stipendio annuo riconosciuto alle docenti e ai docenti di scuola dell’infanzia con
-Art. 54
-refezione è applicata una trattenuta di fr. 1440.– per il pranzo, a esclusione dei docenti per i quali
-si applica l’art. 7 cpv. 3 della LStip.
-2Alle docenti e ai docenti di scuola elementare, speciale e media per l’assistenza alla refezione
-degli allievi è riconosciuto, oltre al pasto gratuito, un supplemento di stipendio di fr. 16.– per 1 ora
-effettiva di assistenza.
+3Il presidente indice l’udienza di conciliazione e comunica al più presto all’Autorità di nomina l’esito
+della stessa.
+4In caso di mancata conciliazione il verbale d’udienza va consegnato immediatamente alle parti
+vale quale formale comunicazione.
+Capitolo decimo
+Stipendio
+Classificazione delle funzioni
+1Per gli impiegati la classe di stipendio è proposta al Consiglio di Stato dalla Sezione
+Art. 45
+delle risorse umane sulla base di uno strumento di valutazione analitica delle funzioni basato su
+criteri quali: la formazione, l’esperienza professionale, la responsabilità, le esigenze a livello di
+comunicazione, le esigenze a livello di capacità e autonomia nella risoluzione di problemi, la
+specificità delle attività e le condizioni di esercizio della funzione.
+2Per i docenti cantonali la classe di stipendio è proposta al Consiglio di Stato dalla Sezione
+amministrativa del DECS tenuto conto della formazione e dell’esperienza nell’ambito formativo e/o
+professionale.
+3Per i docenti delle scuole comunali la classe di stipendio è stabilita dall’Ufficio delle scuole
+comunali.
 Modalità di pagamento dello stipendio
-Art. 55
+Art. 46
 Lo stipendio viene accreditato su di un conto corrente personale postale o bancario in
-Svizzera. L’Ufficio degli stipendi e delle assicurazioni può accordare eccezioni.
+Svizzera. L’Ufficio degli stipendi e delle assicurazioni, rispettivamente la Direzione IAS per la
+propria unità amministrativa, possono accordare eccezioni.
+
+10
+
+173.110
+Trattenute sullo stipendio
+Art. 47
+Sullo stipendio annuo riconosciuto ai docenti di scuola dell’infanzia con refezione è
+applicata una trattenuta di 1440 franchi per il pranzo, a esclusione dei docenti per i quali si applica
+l’art. 10 della LStip.
+Indennità di refezione per docenti
+Art. 48
+Ai docenti di scuola elementare, speciale e media per l’assistenza alla refezione degli
+allievi è riconosciuto, oltre al pasto gratuito, un supplemento di stipendio di 16 franchi per un’ora
+effettiva di assistenza.
+Supplementi di stipendio
+1I supplementi di stipendio, proposti dal funzionario dirigente, sono valutati e
+Art. 49
+preavvisati preventivamente dalla Sezione delle risorse umane, dalla Sezione amministrativa del
+DECS e dalla Direzione IAS per la propria unità amministrativa se i seguenti criteri sono soddisfatti
+in modo cumulativo:
+a) estensione temporanea di responsabilità che esulano in modo evidente dalle mansioni
+contenute nella descrizione della funzione;
+b) aumento significativo della complessità di compiti aggiuntivi assunti;
+c) i compiti assunti non rientrano nel novero delle supplenze di cui all’art. 26 LStip.
+2I supplementi di stipendio coprono unicamente la durata dell’estensione temporale delle
+responsabilità di cui al cpv. 1.
+Durata e calcolo del diritto allo stipendio
+1Il diritto allo stipendio è sospeso o ridotto durante i periodi di sospensione dalla carica
+Art. 50
+con privazione totale o parziale dello stipendio, durante i congedi totali o parziali non pagati e nei
+casi di assenza arbitraria. Il diritto allo stipendio è ridotto o cessa nei casi di assenza per malattia e
+infortunio superiori ai limiti stabiliti dall’art. 30 LStip.
+2I giorni festivi e i sabati all’inizio del mese sono considerati giorni di servizio effettivo per il
+dipendente che inizia il servizio il giorno lavorativo successivo al giorno festivo.
+3Per gli impiegati le riduzioni di stipendio sono calcolate nel seguente modo:
+ore effettive di assenza x salario mensile lordo
+ore dovute mensili.
+4Per gli impiegati, la retribuzione delle vacanze non godute avviene secondo la seguente formula:
+giorni di vacanza x 1.4 x stipendio mensile
+30.
+5Per i docenti le riduzioni di stipendio sono calcolate nel seguente modo:
+ore effettive di assenza x stipendio mensile lordo
+ore dovute nell’anno scolastico / 12.
+Stipendio iniziale
+1Di principio, gli impiegati alla prima esperienza lavorativa, riservati i casi regolati ai
+Art. 51
+cpv. 8 e 9, sono inseriti nella classe di riferimento con zero aumenti; fanno eccezione gli impiegati
+attribuiti alla classe 1, che sono inseriti al secondo aumento.
+2L’autorità di nomina può riconoscere, ai candidati con esperienza professionale, degli aumenti
+annuali calcolati secondo i criteri indicati nei capoversi seguenti.
+3Gli anni interi di esperienza utile alla funzione determinano il numero degli aumenti a partire dal
+minimo salariale previsto per la classe di riferimento.
+4Per gli impiegati gli anni di esperienza utile sono conteggiati nel seguente modo:
+–
+Esperienza analoga alla funzione: coefficiente 1;
+–
+Esperienza parzialmente analoga alla funzione: coefficiente 0,4 – 0,6 in base alla valutazione
+del servizio centrale.
+Gli anni di esperienza senza relazione alla funzione sono ponderati con un coefficiente 0.
+5Gli anni di esperienza pregressa riconosciuti danno diritto ad un numero corrispondente di
+aumenti rispetto allo stipendio iniziale valido di cui al cpv. 8.
+6La Sezione delle risorse umane, rispettivamente la Direzione IAS per la propria unità
+amministrativa, in base a quanto prospettato dal funzionario dirigente, determinano la proposta di
+stipendio iniziale degli impiegati all’indirizzo dell’Autorità di nomina.
+7Il Consiglio di Stato considera i minimi salariali di una categoria professionale se essi
+corrispondono a funzioni che esercitano compiti strettamente analoghi e in condizioni quadro
+lavorative paragonabili al contesto dell’Amministrazione cantonale.
+8Per le seguenti funzioni lo stipendio iniziale minimo è definito secondo la tabella sottostante:
+Funzione
+
+Classe
+
+Aumenti
+
+11
+
+173.110
+Aiuto cucina
+1
+3
+Personale ai servizi alberghieri
+1
+3
+Personale ai servizi generali
+1
+3
+Ausiliario (a) d’ospedale
+2
+1
+Cuoco (a)
+2
+3
+Operaio (a)
+2
+3
+Aiuto infermiere (a)
+3
+3
+Operatore socioassistenziale
+3
+3
+Cuoco per la dieta
+3
+5
+Infermiere (a)
+4
+5
+Tecnico (a) in analisi biomediche
+4
+4
+Operatore sociale I
+6
+5
+9Il salario iniziale dei docenti senza esperienza è definito secondo la tabella sottostante:1
+Funzione
+Classe
+Aumenti
+Collaboratore(trice) per l’insegnamento delle parti
+4
+4
+pratiche integrate
+Docente di scuola comunale senza refezione
+5
+2
+Docente di scuola comunale
+6
+5
+Docente per unità scolastiche differenziate senza
+6
+5
+titolo accademico
+Operatore(trice) della differenziazione curricolare
+6
+5
+Educatore(trice) (con diploma)
+6
+5
+Ergoterapista
+7
+2
+Collaboratore(trice) per il laboratorio informatico
+7
+3
+Operatore pedagogico per l’integrazione
+7
+3
+Ispettore(trice) di formazione senza titolo
+7
+3
+Docente SP senza titolo
+7
+5
+Docente SSS senza titolo
+8
+4
+Docente per unità scolastiche differenziate con
+8
+4
+master
+Docente SP con titolo terziario B
+8
+3
+Logopedista della pedagogia speciale
+8
+4
+Pedagogista con orientamento pedagogia precoce
+8
+4
+Psicopedagogista
+8
+4
+Psicomotricista della pedagogia speciale
+8
+4
+Ispettore(trice) di formazione con titolo terziario B
+8
+3
+Docente di sostegno pedagogico scuole comunali
+8
+4
+Logopedista SI SE
+8
+4
+Psicomotricista SI SE
+8
+4
+Docente di sostegno pedagogico SME
+8
+4
+Docente SME
+8
+4
+Docente di scuola speciale
+8
+4
+Assistente delle scuole comunali
+9
+2
+Capo laboratorio SAM SSA con titolo SSS (senza
+9
+2
+titolo specifico)
+Vicedirettore(trice) SME
+9
+2
+Vicedirettore/trice di scuola speciale
+9
+2
+Docente di musica strumentale
+9
+2
+Ispettore(trice) di formazione con titolo accademico
+9
+2
+(BA o MA)
+Docente SSS con titolo terziario B
+9
+2
+Docente SP con titolo accademico (BA o MA)
+9
+2
+Vicedirettore(trice) di centro professionale
+10
+2
+Capo laboratorio SAM
+10
+2
+Consulente didattico/a
+10
+3
+Docente SSS con titolo accademico (BA o MA)
+10
+3
+Docente SMS
+10
+3
+Esperto(a)
+10
+3
+Esperto(a) di scuola media
+10
+3
+Direttore/trice di scuola speciale
+11
+2
+Direttore(trice) SME (FD)
+11
+2
+Vicedirettore(trice) di centro professionale con SSS
+11
+2
+Direttore(trice) di centro professionale (FD)
+11
+3
+Vicedirettore/trice) SMS
+11
+3
+Direttore(trice) di centro professionale con SSS (FD)
+12
+2
+Direttore/trice SMS (FD)
+13
+1
+10Ai docenti cantonali con esperienza nel settore dell’insegnamento in scuole pubbliche o private
+
+in Svizzera o all’estero o in settori professionali o aziendali affini alla disciplina di insegnamento ed
+assunti nel rispetto del bando di concorso, gli anni di esperienza vengono riconosciuti sulla base
+dei seguenti criteri:
+–
+esperienza d’insegnamento affine alla materia insegnata: coefficiente 1;
+1
+
+12
+
+Cpv. modificato dal R 20.12.2017; in vigore dal 1.1.2018 - BU 2017, 483.
+
+173.110
+–
+
+esperienza in settori professionali o aziendali affini come pure esperienza d’insegnamento
+non affine alla materia insegnata: coefficiente 0,5 per un massimo di 10 anni. Per i docenti di
+materie di conoscenze professionali senza titolo di studio terziario A, i primi 5 anni di
+esperienza non vengono conteggiati.
+L’esperienza senza relazione con la disciplina d’insegnamento è ponderata con coefficiente 0.
+Non sono riconosciuti periodi di supplenza o di mandato.
+L’esperienza pregressa non è considerata nel caso di docenti assunti senza un titolo pedagogico
+così come definito dalla Conferenza svizzera dei direttori cantonali della pubblica educazione per i
+settori ove quest’ultimo è requisito di assunzione, e più in generale nel caso di assunzioni sulla
+base dell’art. 12 cpv. 4 LORD.
+Gli anni di esperienza pregressa riconosciuti danno diritto ad un numero corrispondente di aumenti
+rispetto allo stipendio iniziale valido per i docenti senza esperienza di cui al cpv. 9.
+Il Consiglio di Stato fissa tramite risoluzione governativa i dettagli di applicazione della norma.
+Riduzione stipendio iniziale dei docenti
+1Per i docenti l’assenza di un titolo di studio pedagogico così come definito dalla
+Art. 52
+Conferenza svizzera dei direttori cantonali della pubblica educazione comporta una riduzione
+corrispondente a due aumenti di stipendio per rapporto a quanto indicato nell’art. 51 cpv. 9 per i
+settori ove il titolo è requisito di assunzione.
+2Nel caso la funzione prevedesse una classe di stipendio minima con meno di due aumenti, la
+riduzione di cui al cpv. 1 va applicata ricercando l’importo in una classe di riferimento inferiore.
+3L’autorità di nomina fissa il termine entro il quale il docente deve acquisire il necessario titolo di
+studio pedagogico.
+Valutazione periodica
+1La valutazione periodica degli impiegati, giusta l’art. 21 LORD, è applicata unicamente
+Art. 53
+al personale nominato e a quello incaricato.
+2Il funzionario dirigente valuta regolarmente la qualità e quantità del lavoro svolto in base a criteri
+predefiniti, come pure il comportamento del dipendente sull’arco dell’anno, dandone riscontro a
+quest’ultimo.
+3Una volta all’anno, si effettua la valutazione periodica.
+4Oggetto della valutazione periodica sono le prestazioni dell’impiegato, segnatamente i compiti
+previsti dalla descrizione della funzione, nonché il comportamento.
+5La valutazione periodica è elemento determinante per la decisione in merito alla mancata
+concessione dell’aumento annuo all’impiegato e alle promozioni di cui all’art. 54.
+6Ai docenti si applicano le disposizioni della legge della scuola del 1° febbraio 1990 inerenti alle
+loro valutazioni; il rapporto di valutazione è elemento determinante per la decisione in merito alla
+mancata concessione dell’aumento annuo al docente e alle promozioni di cui all’art. 54.
+Promozioni
+Art. 542 1Il passaggio a una funzione superiore può avvenire tramite concorso, rivalutazione
+individuale della posizione oppure promozione di carriera ai sensi dell’art. 15 cpv. 2 LStip.
+2Le rivalutazioni individuali della posizione sono proposte dal funzionario dirigente; le promozioni
+di carriera possono avvenire:
+–
+su proposta della Sezione delle risorse umane per i funzionari;
+–
+su proposta della Sezione amministrativa per i docenti;
+–
+su proposta della Direzione dell’IAS per la propria unità amministrativa, sentito il funzionario
+dirigente;
+–
+per le Magistrature permanenti, su proposta della Commissione amministrativa per il
+Tribunale d’appello, del Procuratore generale, del presidente del Tribunale cantonale di
+espropriazione, del presidente della Pretura penale, del presidente dei Giudici dei
+provvedimenti coercitivi, dei Pretori ad eccezione della Pretura di Lugano, del presidente della
+Pretura di Lugano, del Magistrato dei minorenni.
+3Le promozioni di cui all’art.15 cpv. 2 lett. a) LStip avvengono su concorso, al quale è possibile
+partecipare unicamente se sono soddisfatti i requisiti del presente articolo.
+4In caso di promozione, il nuovo stipendio è calcolato in base all’importo dell’ultimo stipendio
+annuale maggiorato di un aumento, poi arrotondato all’aumento superiore previsto dalla nuova
+classe.
+
+2
+
+Art. modificato dal R 17.11.2017; in vigore dal 1.1.2018 - BU 2017, 401.
+13
+
+173.110
+5La Sezione delle risorse umane per gli impiegati, della Sezione amministrativa per i docenti,
+
+rispettivamente della Direzione IAS per la propria unità amministrativa, in base alla proposta del
+funzionario dirigente, determinano nei casi di promozione lo stipendio degli impiegati all’indirizzo
+dell’autorità di nomina competente.
+6Le rivalutazioni individuali e promozioni di carriera ai sensi dell’art. 15 cpv. 2 lett. b) LStip hanno
+luogo unicamente al 1. gennaio.
+7Le condizioni di promozione della Divisione delle contribuzioni, della Polizia cantonale, delle
+Strutture carcerarie cantonali e dell’Istituto delle assicurazioni sociali sono fissate in base a
+specifica regolamentazione del Consiglio di Stato.
+8Il passaggio dalla funzione di II alla funzione di I, sia su concorso sia a seguito della promozione
+di carriera, può avvenire se cumulativamente sono soddisfatti - per le funzioni sottoelencate - i
+seguenti principi:
+–
+il collaboratore soddisfa i requisiti dell’art. 7 del presente regolamento;
+–
+il collaboratore ha raggiunto almeno 15 aumenti;
+–
+il collaboratore ha raggiunto in modo particolarmente soddisfacente i risultati attesi dalla
+funzione e ha assunto un comportamento corretto.
+Funzione
+Segretario(a) assessore II
+Segretario(a) giudiziario(a) II
+Vice cancelliere(a) II
+Capo équipe II
+Capo progetto II
+Capo settore II
+Collaboratore(trice) scientifico(a) II
+Consulente informatico II
+Delegato(a) polizia fuoco II
+Economista II
+Giurista II
+Giurista redattore(trice) II
+Informatico aziendale II
+Ispettore(trice) enti locali II
+Perito(a) organizzatore(trice) II
+Pianificatore(trice) di architetture II
+Pianificatore(trice) in logistica II
+Progettista II
+Psicologo(a) II
+Relationship manager II
+Sistemista II
+Specialista scienze forensi II
+
+Classe
+10
+10
+10
+9
+9
+9
+9
+9
+9
+9
+9
+9
+9
+9
+9
+9
+9
+9
+9
+9
+9
+9
+
+9Le promozioni tramite concorso oppure rivalutazione individuale, per il passaggio alla funzione
+
+superiore, possono avvenire se cumulativamente sono soddisfatti, per le funzioni sottoelencate, i
+seguenti principi:
+–
+il collaboratore ha raggiunto almeno 12 aumenti;
+–
+il collaboratore ha raggiunto in modo particolarmente soddisfacente i risultati attesi dalla
+funzione e ha assunto un comportamento corretto;
+–
+il collaboratore assume il ruolo previsto dalla funzione superiore in base alla relativa
+descrizione che indica le responsabilità accresciute aggiunte;
+–
+per il passaggio alla funzione superiore di Ufficiale dello Stato civile, se il collaboratore ha
+ottenuto l’attestato federale di Ufficiale dello Stato civile.
+Funzione
+Consulente informatico III
+Perito(a) organizzatore(trice) III
+Pianificatore(trice) di architetture III
+Progettista III
+Relationship manager III
+Sistemista III
+Consulente informatico IV
+Ufficiale dello Stato civile di II
+Segretario(a) II
+Ufficiale dello Stato civile di III
+Gestore fallimentare di II
+Disegnatore
+Segretario(a) aggiunto(a)
+Ufficiale dello Stato civile di IV
+
+14
+
+Classe
+7
+7
+7
+7
+7
+7
+6
+5
+4
+4
+3
+3
+3
+2
+
+173.110
+Collaboratore(trice) amministrativo
+Operaio(a)
+
+2
+2
+
+Trasferimento a funzione inferiore
+1In caso di soppressione di posto, derivante dall’abbandono del compito, da
+Art. 55
+riorganizzazione interna, da inabilità lavorativa o da un trasferimento del compito all’esterno
+dell’Amministrazione cantonale, oppure in caso di situazioni conflittuali, il titolare che viene
+trasferito a funzione di classe inferiore mantiene lo stipendio precedente per un massimo di 2 anni,
+indi viene inserito nella classe della nuova funzione con gli aumenti maturati.
+2In caso di trasferimento a una funzione inferiore in seguito a incapacità, inadempienze,
+mancanza di produttività, valutazione periodica insufficiente, il titolare viene inserito nella classe
+della nuova funzione con gli aumenti maturati.
+Premio per prestazioni eccezionali
+1La modalità di fruizione del premio per prestazioni eccezionali nella forma del congedo
+Art. 56
+è da comunicare da parte del dipendente ai servizi centrali, entro 15 giorni dalla comunicazione
+del riconoscimento.
+2Il Consiglio di Stato può stabilire annualmente l’importo complessivo disponibile a scopo di
+premio per prestazioni eccezionali.
+3Il premio versato, convertito in corsi o perfezionamento professionale oppure consumato in tempo
+libero, non può superare il 5% del salario annuo del destinatario, riferito al periodo in cui è stata
+prodotta la prestazione eccezionale, rispettivamente 10 giorni di congedo pagato.
+Conversione tredicesima in giorni di congedo
+1Il congedo totale corrisponde a 22 giorni lavorativi rapportati al grado d’occupazione.
+Art. 57
+2La concessione è subordinata al preavviso favorevole del funzionario dirigente, che ne verifica la
+compatibilità con le esigenze di servizio e con il consumo di altri diritti del dipendente.
+3La decisione su preavviso del funzionario dirigente è di competenza dei servizi centrali; per le
+Magistrature permanenti la competenza è della Commissione amministrativa per il Tribunale
+d’appello, del Procuratore generale, del presidente del Tribunale cantonale di espropriazione, del
+presidente della Pretura penale, del presidente dei Giudici dei provvedimenti coercitivi, dei Pretori
+ad eccezione della Pretura di Lugano, del presidente della Pretura di Lugano, del Magistrato dei
+minorenni.
+4I diritti concessi, ma non consumati, vengono computati sul salario del mese di gennaio dell’anno
+seguente.
+Gratifica per anzianità di servizio
+1Il diritto alla gratifica è proporzionale al grado d’occupazione del giorno in cui matura il
+Art. 58
+diritto.
+2Per i docenti il congedo pagato per gratifica può essere frazionato, al massimo, in 4 blocchi di
+una settimana ed è da consumare entro i 5 anni successivi.
+3La decisione relativa alla concessione del congedo pagato compete ai servizi centrali.
+4I dipendenti che hanno maturato il diritto alla gratifica, comunicano ai servizi centrali, entro un
+mese dalla nascita del diritto, se intendono beneficiare del compenso in denaro totale o parziale.
+Lavoro straordinario
+1Il diritto al ricupero del lavoro straordinario per gli impiegati è riconosciuto dal
+Art. 59
+funzionario dirigente, che deve prendere a carico l’organizzazione del recupero, e comunicato
+dallo stesso ai servizi centrali, al più tardi entro 30 giorni dal termine della prestazione che lo ha
+originato.
+2Il diritto al consumo delle ore straordinarie decade dopo dodici mesi dall’evento che lo ha
+originato.
+3Restano riservate le possibilità di pagamento delle ore di lavoro straordinario alle condizioni di cui
+agli articoli 71 cpv. 3 LORD e 23 LStip.
+Indennità per supplenze
+1Con la supplenza di cui all’art. 26 LStip, un impiegato assume transitoriamente le
+Art. 60
+responsabilità di una funzione di categoria superiore, oltre a quelle previste per la propria
+funzione.
+2La supplenza degli impiegati è subordinata all’autorizzazione della Sezione delle risorse umane.
+
+15
+
+173.110
+3Una
+
+funzione può essere supplita anche da più impiegati; in tal caso l’indennità è ridotta
+proporzionalmente alla supplenza prestata.
+4L’indennità per supplenza non è assicurabile ai fini della previdenza professionale e non crea
+diritti acquisiti.
+5Il conferimento dell’indennità di supplenza esclude la sostituzione del supplito e del supplente con
+personale ausiliario.
+6In caso di supplenze che si concludono nel corso di un mese, la relativa remunerazione avviene
+pro rata temporis.
+7La supplenza temporanea di un dipendente comporta il diritto per il supplente a un’indennità
+mensile stabilita in base alle seguenti fasce di classificazione della funzione del supplito:
+–
+dalla classe di funzione 2 alla classe di funzione 5: fr. 200.– mensili;
+–
+dalla classe di funzione 6 alla classe di funzione 8: fr. 300.– mensili;
+–
+dalla classe di funzione 9 alla classe di funzione 11: fr. 400.– mensili;
+–
+dalla classe di funzione 12 alla classe di funzione 20: fr. 500.– mensili.
+8Per i docenti restano riservate le disposizioni del regolamento sulle supplenze dei docenti del 13
+febbraio 1996 e le altre norme applicabili.
+Indennità d’uscita in caso di scioglimento
+del rapporto d’impiego
+1Per il calcolo dell’indennità di uscita fanno stato gli anni interi di servizio prestati. I
+Art. 61
+congedi non pagati non vengono computati.
+2Nei casi di grado d’occupazione parziale durante gli anni di servizio prestati, per il calcolo
+dell’indennità di uscita giusta l’art. 27 LStip, viene computato il grado di occupazione medio.
+Rifiuto indennità di uscita
+1Le prestazioni di cui all’art. 27 LStip sono rifiutate nei casi in cui al dipendente venga
+Art. 62
+offerto un posto di lavoro adeguato nel settore pubblico o privato.
+2Per posto di lavoro adeguato si intende quello conforme alle capacità, e/o qualifiche professionali
+del dipendente.
+3Le prestazioni di cui all’art. 27 LStip sono ridotte quando alternativamente o cumulativamente:
+a) al dipendente viene offerto un posto parzialmente adeguato;
+b) quando il posto di lavoro adeguato o parzialmente adeguato è a tempo parziale;
+c) quando il dipendente intraprende un’attività indipendente.
+4La riduzione tiene conto della presumibile differenza di stipendio tra il posto di lavoro precedente
+e quello nuovo; quando il posto di lavoro offerto è a tempo parziale sia esso adeguato o
+parzialmente adeguato l’indennità è ridotta fino ad un massimo del 50%, tenendo conto del
+presumibile guadagno.
+Diritto allo stipendio in caso di assenza per malattia
+o infortunio non professionale
+1Il computo dei giorni di assenza inizia a partire dal primo giorno di inabilità lavorativa
+Art. 63
+totale o parziale, causata da malattia o infortunio non professionale.
+2Durante il periodo di osservazione sono computate tutte le inabilità lavorative, anche parziali; ogni
+evento di malattia, infortunio non professionale come pure ogni cura medica autorizzata dal
+Servizio medico del personale corrispondono a un giorno di assenza.
+3Il diritto allo stipendio viene determinato in base alla differenza tra il massimo dei giorni di
+pagamento previsti dalla legge e i giorni calcolati in base al cpv. 1. La decisione di riduzione del
+diritto allo stipendio secondo l’art. 34 LStip spetta ai servizi centrali; la stessa è applicata alla parte
+di stipendio corrispondente al grado d’inabilità lavorativa.
+Diritto allo stipendio in caso di assenza per malattia
+o infortunio professionale
+1I giorni di inabilità lavorativa per infortunio o malattia professionale non vengono
+Art. 64
+sommati ai giorni di inabilità lavorativa per malattia o infortunio non professionale, ma conteggiati
+separatamente.
+2In caso di riduzione, fa stato l’indicazione dell’art. 63 cpv. 3.
+Stipendi e indennità in caso di rendimento ridotto
+1La determinazione della capacità di rendimento avviene sulla base di una decisione AI
+Art. 65
+cresciuta in giudicato.
+2Il rapporto d’impiego viene modificato adottando una delle due seguenti varianti:
+16
+
+173.110
+a)
+
+aumento del grado di occupazione parziale (sino al max. del 100%) mantenendo invariato lo
+stipendio;
+b) mantenimento del grado di occupazione invariato, con uno stipendio inferiore corrispondente
+alla capacità di rendimento.
+3Il riesame periodico dell’evoluzione del rendimento è di competenza del funzionario dirigente.
+Recupero in caso di compensi non dovuti
+Art. 66
+La procedura per il recupero di compensi non dovuti è di competenza dell’Ufficio degli
+stipendi e delle assicurazioni.
 Surrogazione
 1I dipendenti interessati sono tenuti a collaborare attivamente con lo Stato nell’esercizio
-Art. 56
+Art. 67
 del diritto di regresso segnatamente tramite l’immediata notifica all’Ufficio degli stipendi e delle
 assicurazioni dell’evento e dei fatti rilevanti quali il terzo responsabile e le circostanze
 dell’infortunio, il corretto adempimento degli obblighi di informazione nei confronti delle
@@ -658,134 +1261,22 @@ Stato fino a concorrenza dello stipendio ricevuto.
 2L’omissione colpevole di tali obblighi da parte del dipendente interessato può comportare
 l’obbligo di risarcimento nei confronti dello Stato.
 3La surrogazione è limitata alle prestazioni e pretese connesse all’incapacità lavorativa o di
-guadagno nella sua funzione o in una funzione sostitutiva del dipendente.
-Aumenti straordinari di stipendio
-1L’aumento straordinario previsto dall’art. 7a cpv. 1 lett. a) LStip è concesso, sulla base
-Art. 57
-delle qualificazioni periodiche, solo quando sia già stato raggiunto il massimo della classe di
-stipendio della funzione corrispondente. Esso può essere concesso agli impiegati che dimostrano
-durevolmente un impegno o un rendimento tangibilmente superiore alla media o alla descrizione
-della funzione. La decisione viene motivata e, tramite il funzionario dirigente, comunicata al
-dipendente.
-2La gratifica straordinaria di cui all’art. 7a cpv. 1 lett. c) LStip può essere concessa, sulla base
-delle qualificazioni periodiche, agli impiegati che durante l’anno precedente in modo straordinario
-e significativo hanno effettuato delle prestazioni eccezionali.
-3La concessione della gratifica straordinaria non conferisce alcun diritto acquisito per gli anni
-successivi.
-4La regolamentazione delle modalità di godimento della gratifica straordinaria è analoga a quanto
-previsto dall’art. 38 del presente regolamento.
-5La gratifica di cui all’art. 7a cpv. 1 lett. c) LStip può essere concessa annualmente fino a un
-massimo del 5% degli impiegati, mentre l’aumento straordinario di stipendio di cui all’art. 7a cpv. 1
-lett. a) LStip può essere concesso fino a un massimo del 25% degli impiegati globalmente.
-Promozione, avanzamento e riclassificazione
-a) in generale
-1La promozione consiste nel passaggio da una funzione a un’altra di grado superiore,
-Art. 58
-oppure nell’ambito della medesima funzione, il passaggio nelle classi indicate tra parentesi.
-2L’avanzamento consiste nel passaggio da una classe alternativa all’altra nell’ambito della
-medesima funzione.
-3La riclassificazione consiste nell’assegnazione di una nuova classe di stipendio a una
-determinata funzione.
-
-b) Stipendio
-1Nei casi di promozione o di riclassificazione, il nuovo stipendio corrisponde almeno
-Art. 59
-all’importo dell’ultimo stipendio annuale percepito maggiorato di un aumento e arrotondato
-all’aumento superiore previsto dalla nuova classe.
-2Se il massimo della nuova classe risulta inferiore all’ultimo stipendio percepito, il nuovo stipendio
-può essere adeguato al precedente tramite l’applicazione dell’art. 7a cpv. 1 lett. a) LStip.
-3Nei casi di avanzamento gli impiegati mantengono gli aumenti annuali della classe precedente.
-4Per il calcolo degli anni di servizio per l’avanzamento o per la promozione, i periodi di congedo
-non pagati superiori a 30 giorni non vengono computati.
-5La relativa decisione indica in ogni caso il nuovo stipendio o la nuova classe di stipendio.
-Sostituzione
-1Per periodi di assenza di impiegati inferiori a 90 giorni non viene concessa alcuna
-Art. 60
-sostituzione.
-2Per periodi superiori, la sostituzione può essere concessa dalla Sezione delle risorse umane su
-richiesta motivata e preavvisata dal rispettivo Direttore di Divisione e dei segretari generali.
-3Deroghe al cpv. 1 sono decise di volta in volta dalla Sezione delle risorse umane, sentito il
-rispettivo Direttore di divisione e dei segretari generali.
-Supplenze
-a) in generale
-1La supplenza consiste nell’assunzione delle responsabilità del supplito oltre a quelle
-Art. 61
-previste dalla propria funzione.
-2La supplenza degli impiegati è subordinata all’autorizzazione della Sezione delle risorse umane e
-l’indennità è concessa agli impiegati, a contare dal primo giorno, per supplenze effettive di durata
-superiore a 3 mesi.
-3Una funzione può essere supplita anche da più impiegati.
-4L’indennità per supplenza non è assicurabile ai fini della previdenza professionale e non crea
-diritti acquisiti.
-5Il conferimento dell’indennità di supplenza esclude la sostituzione del supplito e del supplente con
-personale ausiliario.
-6Per i docenti restano riservate le disposizioni del regolamento sulle supplenze dei docenti del 13
-febbraio 1996 e le altre norme applicabili.
-b) indennità
-1La supplenza temporanea di un dipendente comporta il diritto per il supplente a
-Art. 62
-un’indennità mensile stabilita in base alle seguenti fasce di classificazione minima della funzione
-del supplito:
-–
-dalla classe minima di funzione 21 alla classe minima di funzione 25: fr. 200.– mensili;
-–
-dalla classe minima di funzione 26 alla classe minima di funzione 27: fr. 300.– mensili;
-–
-dalla classe minima di funzione 28 alla classe minima di funzione 31: fr. 400.– mensili;
-–
-dalla classe minima di funzione 32 alla classe minima di funzione 36: fr. 500.– mensili.
-2Per i casi in cui la supplenza è autorizzata a più impiegati l’indennità è ridotta proporzionalmente
-alla supplenza prestata.
-Indennità d’uscita
-1Per il calcolo dell’indennità di uscita fanno stato gli anni interi di servizio prestati. I
-Art. 63
-congedi non pagati non vengono computati.
-2Nei casi di grado d’occupazione parziale durante gli anni di servizio prestati, per il calcolo
-dell’indennità di uscita giusta l’art. 18 LStip, viene computato il grado di occupazione medio.
-3Le prestazioni di cui all’art. 18 LStip sono rifiutate nei casi in cui al dipendente o beneficiario
-venga offerto un posto di lavoro adeguato nel settore pubblico o privato.
-4Le prestazioni di cui all’art. 18 LStip sono ridotte nei casi in cui al dipendente o beneficiario possa
-venir offerto un posto di lavoro parzialmente adeguato. La riduzione tiene conto della presumibile
-differenza rispetto al posto precedentemente occupato.
-5Le prestazioni di cui all’art. 18 cpv. 3 LStip sono ridotte proporzionalmente al guadagno
-conseguito o presumibile, fino a un massimo del 50% di riduzione, quando il posto di lavoro offerto
-è a tempo parziale oppure quando il dipendente o beneficiario intraprende un’attività indipendente.
-6Per posto di lavoro adeguato ai sensi dell’art. 18a LStip si intende quello conforme alle capacità,
-e/o alle qualifiche professionali del dipendente.
-
-7Le prestazioni di cui all’art. 18 cpv. 3 LStip sono sospese quando il dipendente o il beneficiario
-
-accetta o trova un posto di lavoro nel settore privato; essa ricomincia a decorrere qualora
-l’interessato sia licenziato senza sua colpa.
-Trasferimento in funzione inferiore
-1In caso di soppressione di posto, derivante da un trasferimento del compito all’esterno
-Art. 64
-dell’Amministrazione cantonale, il titolare che viene trasferito a funzione di classe inferiore
-mantiene lo stipendio precedente per un massimo di 2 anni, indi viene inserito nella classe della
-nuova funzione con gli aumenti maturati.
-2In caso di trasferimento a una funzione inferiore in seguito a inabilità lavorativa oppure a una
-riorganizzazione interna il titolare che viene trasferito a funzione di classe inferiore viene inserito
-nella classe della nuova funzione con gli aumenti maturati maggiorati dell’indennità d’uscita
-calcolata come differenziale fra i massimi delle due classi. L’indennità d’uscita viene corrisposta
-giusta l’art. 18 LStip (indennità unica per dipendenti fino al 49° anno d’età; indennità ricorrente per
-i dipendenti dal 50° al 59° anno d’età compreso).
-3In caso di trasferimento a una funzione inferiore in seguito a incapacità, inadempienze e
-mancanza di produttività, situazioni conflittuali, il titolare viene inserito nella classe della nuova
-funzione con gli aumenti maturati.
+guadagno nella funzione o in una funzione sostitutiva del dipendente.
 Protezione giuridica
 1Nell’ambito di un procedimento penale aperto contro dipendenti dello Stato a seguito
-Art. 65
+Art. 68
 di atti o omissioni legati allo svolgimento delle proprie funzioni, lo Stato può assumere, fino a
-concorrenza massima di fr. 20’000.- per singolo caso, la copertura delle spese necessarie per la
-difesa del dipendente. Questa disposizione si applica anche in caso di querela penale sporta da
-un pubblico dipendente per danni subiti nell’esercizio della sua funzione.
+concorrenza massima di 30'000.-- franchi per singolo caso, la copertura delle spese necessarie
+per la difesa del dipendente. Questa disposizione si applica anche in caso di querela o denuncia
+penale sporta da un pubblico dipendente per danni subiti nell’esercizio della sua funzione.
 2La prestazione di cui al cpv. 1 è sempre subordinata all’assenza di possibilità di copertura di tali
 spese da parte di terzi privati o assicurazioni, e in particolare dell’assicurazione RC dello Stato o
 della protezione giuridica privata; essa non è cedibile.
 3Le spese di cui al cpv. 1 vengono rimborsate integralmente al momento in cui sono cresciuti in
 giudicato il decreto di non luogo a procedere, il decreto di abbandono o la sentenza di totale
-proscioglimento dall’accusa. In caso di querela penale sporta da un pubblico dipendente, il
-rimborso interviene al momento della decisione definitiva pronunciata nei confronti del querelato.
+proscioglimento dall’accusa. In caso di querela o denuncia penale sporta da un pubblico
+dipendente, il rimborso interviene al momento della decisione definitiva pronunciata nei confronti
+del querelato.
 4In caso di parziale responsabilità del dipendente, se ne tiene conto nel calcolo del rimborso. Lo
 stesso vale nei casi in cui la vertenza non si conclude con una decisione giudiziale.
 5È riservata la facoltà del Consiglio di Stato di concedere acconti sulle spese di patrocinio penale.
@@ -795,14 +1286,42 @@ b) il personale ausiliario ai sensi dell’art. 20 LORD;
 c) i collaboratori personali dei Consiglieri di Stato ai sensi dell’art. 19 LORD.
 7I cpv. 1 e 3 del presente articolo non si applicano agli agenti di polizia, per i quali fanno stato le
 norme sulla protezione giuridica fissate nel regolamento sulla polizia del 6 marzo 1990.
-Abrogazione
-Art. 66
+Capitolo undicesimo
+Disposizioni transitorie e finali
+Periodo malattia
+Art. 69
+Il periodo di osservazione inizia con il primo evento di malattia, dalla data di entrata in
+vigore della LStip.
+Promozioni in nuova funzione
+Art. 703 In caso di promozione del dipendente con cambio di funzione, su concorso, in seguito
+alla rivalutazione della funzione e secondo regolamenti specifici della Polizia cantonale, della
+Divisione delle contribuzioni, delle Strutture carcerarie cantonali e dell’Istituto delle assicurazioni
+sociali, il dipendente è agganciato alla nuova funzione e classe corrispondente.
+3
 
-Il regolamento dei dipendenti dello Stato del 13 dicembre 1995 è abrogato.
+Art. modificato dal R 17.11.2017; in vigore dal 1.1.2018 - BU 2017, 401.
+17
+
+173.110
+
+Funzioni al beneficio di un’indennità manuale
+Art. 71
+Dipendenti in funzioni che beneficiano di un’indennità per la funzione manuale sono
+agganciati alla nuova classe considerando tale importo supplementare sul salario attuale.
+Salario determinante per l’aggancio alla nuova classe
+Art. 72
+L’ultimo salario versato costituisce lo stipendio determinante per posizionare il
+dipendente nella nuova scala stipendi.
+Abrogazione
+Art. 73
+
+Il regolamento dei dipendenti dello Stato del 2 luglio 2014 è abrogato.
 
 Entrata in vigore
-Art. 67
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-esecutivi del Cantone Ticino ed entra in vigore il 1° settembre 2014.
+Art. 74
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
+il 1° gennaio 2018.
 
-Pubblicato nel BU 2014, 367.
+Pubblicato nel BU 2017, 233.
+
+18
