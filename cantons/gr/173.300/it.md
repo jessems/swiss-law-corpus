@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.300"
 title: "Verordnung über die Organisation des Verwaltungsgerichtes"
 lang: "it"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/50912/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/50917/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9621"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sull'organizzazione del Tribunale
 amministrativo (OOTA)
-del 5 dicembre 2008 (stato 1 maggio 2013)
+del 5 dicembre 2008 (stato 1 gennaio 2018)
 
 emanata dal Tribunale amministrativo il 5 dicembre 2008
 visto l'art. 14 LOG1)
@@ -172,8 +172,7 @@ g)
 tasse di soggiorno e di promozione turistica;
 h)
 espropriazione;
-i)
-stime ufficiali;
+i) * valutazione ufficiale;
 j)
 aiuto in caso di catastrofi, pompieri, protezione civile.
 Art. 7
@@ -521,6 +520,7 @@ Decisione
 09.04.2013
 09.04.2013
 09.04.2013
+26.09.2017
 
 10
 
@@ -534,6 +534,7 @@ Entrata in vigore
 01.05.2013
 01.05.2013
 01.05.2013
+01.01.2018
 
 Elemento
 atto normativo
@@ -545,6 +546,7 @@ Art. 17 cpv. 1, j)
 Art. 17 cpv. 2
 Art. 20 cpv. 1
 Art. 26 cpv. 1, e)
+Art. 6 cpv. 1, i)
 
 Cambiamento
 prima versione
@@ -556,15 +558,17 @@ modifica
 introduzione
 modifica
 introduzione
+modifica
 
 Rimando AGS
--
+2017-035
 
 173.300
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 6 cpv. 1, i)
 Art. 12 cpv. 1, a)
 Art. 13
 Art. 14
@@ -576,6 +580,7 @@ Art. 26 cpv. 1, e)
 
 Decisione
 05.12.2008
+26.09.2017
 09.04.2013
 09.04.2013
 09.04.2013
@@ -587,6 +592,7 @@ Decisione
 
 Entrata in vigore
 01.01.2009
+01.01.2018
 01.05.2013
 01.05.2013
 01.05.2013
@@ -598,6 +604,7 @@ Entrata in vigore
 
 Cambiamento
 prima versione
+modifica
 abrogazione
 abrogazione
 abrogazione
@@ -608,6 +615,7 @@ modifica
 introduzione
 
 Rimando AGS
+2017-035
 -
 
 11

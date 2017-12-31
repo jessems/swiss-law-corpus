@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.300"
 title: "Verordnung über die Organisation des Verwaltungsgerichtes"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/50912/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/50917/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9621"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über die Organisation des
 Verwaltungsgerichtes (VGV)
-Vom 5. Dezember 2008 (Stand 1. Mai 2013)
+Vom 5. Dezember 2008 (Stand 1. Januar 2018)
 
 Gestützt auf Art. 14 GOG1)
 vom Verwaltungsgericht erlassen am 5. Dezember 2008
@@ -177,8 +177,7 @@ g)
 Kurtaxen und Tourismusförderungsabgabe;
 h)
 Enteignung;
-i)
-amtliche Schätzung;
+i) * amtliche Bewertung;
 j)
 Katastrophenhilfe, Feuerwehr, Zivilschutz.
 Art. 7
@@ -347,8 +346,7 @@ Die Präsidentin oder der Präsident kann Aufgaben gemäss Absatz 1 der Vizeprä
 Art. 18
 Entlastung
 1
-Die Präsidentin oder der Präsident wird in zeitlichem Umfang der präsidialen
-Tätigkeiten von Rechtsprechungsaufgaben entlastet.
+Die Präsidentin oder der Präsident wird in zeitlichem Umfang der präsidialen Tätigkeiten von Rechtsprechungsaufgaben entlastet.
 2
 Die Vizepräsidentin oder der Vizepräsident unterstützt die Präsidentin oder den
 Präsidenten bei der Erfüllung ihrer oder seiner Aufgaben und übernimmt ihre oder
@@ -384,11 +382,9 @@ Art. 20
 Besoldung
 1. Aktuarinnen und Aktuare
 1
-Die festangestellten Aktuarinnen und Aktuare werden in die Gehaltsklasse 24
-gemäss kantonalem Personalgesetz1) eingereiht. *
+Die festangestellten Aktuarinnen und Aktuare werden in die Gehaltsklasse 24 gemäss kantonalem Personalgesetz1) eingereiht. *
 2
-Das Gesamtgericht legt zu Beginn des Arbeitsverhältnisses den Anfangslohn
-gemäss den Bestimmungen des kantonalen Personalrechts fest.
+Das Gesamtgericht legt zu Beginn des Arbeitsverhältnisses den Anfangslohn gemäss den Bestimmungen des kantonalen Personalrechts fest.
 3
 Die Präsidentin oder der Präsident entscheidet jährlich gemäss kantonalem Personalrecht über den Lohnanstieg sowie Leistungs- und Spontanprämien.
 Art. 21
@@ -536,6 +532,7 @@ Beschluss
 09.04.2013
 09.04.2013
 09.04.2013
+26.09.2017
 
 10
 
@@ -549,6 +546,7 @@ Inkrafttreten
 01.05.2013
 01.05.2013
 01.05.2013
+01.01.2018
 
 Element
 Erlass
@@ -560,6 +558,7 @@ Art. 17 Abs. 1, j)
 Art. 17 Abs. 2
 Art. 20 Abs. 1
 Art. 26 Abs. 1, e)
+Art. 6 Abs. 1, i)
 
 Änderung
 Erstfassung
@@ -571,15 +570,17 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 
 AGS Fundstelle
--
+2017-035
 
 173.300
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 6 Abs. 1, i)
 Art. 12 Abs. 1, a)
 Art. 13
 Art. 14
@@ -591,6 +592,7 @@ Art. 26 Abs. 1, e)
 
 Beschluss
 05.12.2008
+26.09.2017
 09.04.2013
 09.04.2013
 09.04.2013
@@ -602,6 +604,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2009
+01.01.2018
 01.05.2013
 01.05.2013
 01.05.2013
@@ -613,6 +616,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -623,6 +627,7 @@ geändert
 eingefügt
 
 AGS Fundstelle
+2017-035
 -
 
 11
