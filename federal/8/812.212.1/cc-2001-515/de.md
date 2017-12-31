@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/515"
 title: "Verordnung vom 17. Oktober 2001 über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung, AMBV)"
 short: "AMBV"
 lang: "de"
-version: "2017-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/515/20171126/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-515-20171126-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/515/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-515-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ im Arzneimittelbereich
 812.212.1
 
 (Arzneimittel-Bewilligungsverordnung, AMBV)
-vom 17. Oktober 2001 (Stand am 26. November 2017)
+vom 17. Oktober 2001 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absatz 2, 5 Absatz 2, 7 Absatz 2, 18 Absatz 3 Buchstabe a,
@@ -337,6 +337,12 @@ hergestellten Arzneimittel
 Die Kantone können bei Herstellern Erhebungen bezüglich der nach Artikel 9 Absatz 2 Buchstaben a–cbis und 2bis HMG hergestellten Arzneimittel durchführen. Die
 Hersteller sind verpflichtet, den Kantonen auf Anfrage hin die dafür notwendigen
 Angaben mitzuteilen.
+Art. 6b13
+
+Kantonal zugelassene Arzneimittel
+
+Die Herstellung von Arzneimitteln nach Artikel 9 Absatz 2 Buchstabe f HMG ist
+von der Bewilligungspflicht durch das Institut ausgenommen.
 
 2. Abschnitt:
 Bewilligung für die Einfuhr, den Grosshandel und die Ausfuhr
@@ -350,6 +356,20 @@ muss nachweisen, dass:
 
 11
 12
+13
+
+Fassung gemäss Ziff. I der V vom 8. Sept. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 4031).
+Eingefügt durch Ziff. I der V vom 8. Sept. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 4031).
+Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 2785).
+
+5
+
+812.212.1
+
+Heilmittel
 
 a.
 
@@ -359,17 +379,6 @@ b.
 
 jedem Bereich so viele sachkundige, für die jeweiligen Aufgaben ausgebildete Personen zur Verfügung stehen, dass die Ziele der Qualitätssicherung
 erreicht werden;
-
-Fassung gemäss Ziff. I der V vom 8. Sept. 2010, in Kraft seit 1. Okt. 2010
-(AS 2010 4031).
-Eingefügt durch Ziff. I der V vom 8. Sept. 2010, in Kraft seit 1. Okt. 2010
-(AS 2010 4031).
-
-5
-
-812.212.1
-
-Heilmittel
 
 c.
 
@@ -413,8 +422,6 @@ verwendungsfertiger Arzneimittel beantragt, muss die Voraussetzungen nach Absatz
 
 gung für die Einfuhr verwendungsfertiger Arzneimittel beantragt und zudem verwendungsfertige Arzneimittel für den Markt freigeben will, muss zusätzlich sicherstellen, dass:
 
-13
-
 6
 
 a.
@@ -436,6 +443,10 @@ d.
 
 für jede Charge ein Ansichtsmuster verfügbar ist;
 
+Arzneimittel-Bewilligungsverordnung
+
+812.212.1
+
 e.
 
 generelle sowie chargenspezifische Dokumente betreffend Herstellung und
@@ -444,16 +455,10 @@ Prüfung eines Arzneimittels vorhanden sind;
 f.
 
 für die Pharmacovigilance eine Person zur Verfügung steht, welche die entsprechenden Fachkenntnisse besitzt und die Pflicht, unerwünschte Arzneimittelwirkungen nach den Artikeln 35 und 39 der Arzneimittelverordnung
-vom 17. Oktober 200113 (VAM) zu melden, wahrnimmt. Diese Person muss
-
-SR 812.212.21
-
-Arzneimittel-Bewilligungsverordnung
-
-812.212.1
-
+vom 17. Oktober 200114 (VAM) zu melden, wahrnimmt. Diese Person muss
 nicht zwingend dem Unternehmen angehören, die Verantwortlichkeiten sind
 jedoch in jedem Falle schriftlich zu regeln.
+
 4 Das Institut kann technische Anforderungen und Einzelheiten näher umschreiben.
 
 Art. 8
@@ -490,10 +495,20 @@ und vertrauenswürdig sein. Das Institut kann einen Strafregisterauszug verlange
 nisch verantwortliche Person zudem folgende Anforderungen und Aufgaben erfüllen:
 a.
 
+14
+
 Sie muss ein Apothekerdiplom sowie die für die Herstellung verwendungsfertiger Arzneimittel notwendige Erfahrung besitzen. Wenn sie nachweist,
 dass ihre Kenntnisse und Erfahrungen im Arzneimittelbereich ausreichend
 sind, kann das Institut auch andere Ausbildungen als das Apothekerdiplom
 anerkennen.
+
+SR 812.212.21
+
+7
+
+812.212.1
+
+Heilmittel
 
 b.
 
@@ -506,13 +521,6 @@ c.
 Sie entscheidet über die Freigabe oder Nichtfreigabe einer Charge unabhängig von der Geschäftsleitung.
 
 4 Sofern Umfang und Art des Betriebs die Ausübung dieser Tätigkeit im Teilzeitverhältnis zulassen, sind die Verantwortlichkeiten schriftlich zu regeln und die minimale Präsenzzeit festzulegen.
-
-7
-
-812.212.1
-
-Heilmittel
-
 5 Die
 
 Stellvertretung der fachtechnisch verantwortlichen Person durch Fachleute
@@ -563,16 +571,6 @@ Sorgfaltspflichten
 
 für den sicheren Ablauf des Handels mit Arzneimitteln und die Rückverfolgbarkeit
 der An- und Verkäufe von Arzneimitteln.
-2 Sie muss insbesondere Unterlagen aufbewahren, die mindestens Datum, Menge,
-
-Chargennummer und genaue Bezeichnung des Arzneimittels belegen sowie Name
-und Adresse der Lieferantin und der Empfängerin enthalten.
-
-3 Sie muss sämtliche qualitäts- und behördenrelevanten Informationen, die ihr von
-
-einer Lieferantin oder einer Empfängerin mitgeteilt werden, an die Empfängerin
-oder die Lieferantin weiterleiten.
-4 Sie muss der Empfängerin in jedem Fall die Originalherstellerin und die OriginalChargennummer der gelieferten Ware mitteilen.
 
 8
 
@@ -580,6 +578,15 @@ Arzneimittel-Bewilligungsverordnung
 
 812.212.1
 
+2 Sie muss insbesondere Unterlagen aufbewahren, die mindestens Datum, Menge,
+
+Chargennummer und genaue Bezeichnung des Arzneimittels belegen sowie Name
+und Adresse der Lieferantin und der Empfängerin enthalten.
+3 Sie muss sämtliche qualitäts- und behördenrelevanten Informationen, die ihr von
+
+einer Lieferantin oder einer Empfängerin mitgeteilt werden, an die Empfängerin
+oder die Lieferantin weiterleiten.
+4 Sie muss der Empfängerin in jedem Fall die Originalherstellerin und die OriginalChargennummer der gelieferten Ware mitteilen.
 5 Sie
 
 muss ein wirksames Verfahren für allfällige Rückrufe von Arzneimitteln
@@ -630,28 +637,22 @@ die nachfolgenden Sorgfaltspflichten eingehalten werden.
 
 2 Das Institut kann technische Anforderungen und Einzelheiten näher umschreiben.
 
-Art. 1614
+9
+
+812.212.1
+Art. 1615
+
+Heilmittel
 
 Hämovigilanz
 
 1 Wer eine Bewilligung für Tätigkeiten mit Blut und labilen Blutprodukten innehat,
 
 muss eine Person bezeichnen, die für die Hämovigilanz verantwortlich ist.
+
 2 Die verantwortliche Person muss eine Ärztin oder ein Arzt sein, die entsprechen-
 
-den Fachkenntnisse besitzen und die Pflicht wahrnehmen, unerwünschte Arzneimittelwirkungen gemäss den Artikeln 35 und 39 der VAM15 zu melden.
-14
-15
-
-Fassung gemäss Ziff. I 2 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
-(AS 2004 4037).
-SR 812.212.21
-
-9
-
-812.212.1
-
-Heilmittel
+den Fachkenntnisse besitzen und die Pflicht wahrnehmen, unerwünschte Arzneimittelwirkungen gemäss den Artikeln 35 und 39 der VAM16 zu melden.
 
 3 Das Institut kann als verantwortliche Personen auch Personen mit einer anderen
 beruflichen Ausbildung anerkennen, sofern diese sich über genügend Kenntnisse
@@ -699,12 +700,28 @@ Personen, die ein spezifisches Risiko für Prionenerkrankungen aufweisen;
 
 f.
 
-Personen, denen tierische Transplantate übertragen wurden, sowie ihre Kontaktpersonen nach Artikel 28e der Verordnung vom 26. Juni 199616 über die
+Personen, denen tierische Transplantate übertragen wurden, sowie ihre Kontaktpersonen nach Artikel 28e der Verordnung vom 26. Juni 199617 über die
 Kontrolle von Transplantaten.
 
 4 Die Beurteilung der Spendetauglichkeit richtet sich im Übrigen nach Anhang 3.
 
+15
+16
+17
+
+10
+
+Fassung gemäss Ziff. I 2 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+SR 812.212.21
+[AS 1996 2309, 1999 1403, 2001 1508 3294 Ziff. II 10, 2002 82. AS 2007 1961 Art. 54].
+Siehe heute: die V vom 16. März 2007 über die Transplantation (SR 810.211).
+
+Arzneimittel-Bewilligungsverordnung
+
 Art. 18
+
+812.212.1
 
 Testpflicht
 
@@ -712,26 +729,11 @@ Testpflicht
 
 2, das Hepatitis-B-Virus (HBV), das Hepatitis-C-Virus (HCV) sowie auf Treponema
 pallidum getestet werden.
-
 2 Von jeder entnommenen Fremdblutspende, die zur Transfusion oder zur Herstel-
 
 lung labiler Blutprodukte verwendet wird, muss zusätzlich eine Probe vermischt
 oder unvermischt auf das HI-Virus (HIV-1) und das Hepatitis-C-Virus (HCV)
-getestet werden. Der Test muss mittels einer geeigneten Nukleinsäuren-Amplifikationstechnik erfolgen, die nach dem Stand von Wissenschaft und Technik validiert ist.17
-16
-17
-
-10
-
-[AS 1996 2309, 1999 1403, 2001 1508 3294 Ziff. II 10, 2002 82. AS 2007 1961 Art. 54].
-Siehe heute: die V vom 16. März 2007 über die Transplantation (SR 810.211).
-Fassung gemäss Ziff. I 2 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
-(AS 2004 4037).
-
-Arzneimittel-Bewilligungsverordnung
-
-812.212.1
-
+getestet werden. Der Test muss mittels einer geeigneten Nukleinsäuren-Amplifikationstechnik erfolgen, die nach dem Stand von Wissenschaft und Technik validiert ist.18
 3 Bei den Tests muss Folgendes bestimmt werden:
 
 a.
@@ -750,22 +752,20 @@ d.
 
 Antikörper gegen Treponema pallidum.
 
-e.18 …
+e.19 …
 4 Bei jeder entnommenen Blutspende müssen die Blutgruppe AB0 und der Rhesus-
 
 faktor D bestimmt werden.
-
 5 Bei Plasma, das für die Fraktionierung verwendet werden soll, muss von jeder ent-
 
 nommenen Blutspende eine Probe unvermischt auf HIV 1 und 2, HBV und HCV
 getestet werden. Es müssen dafür Tests nach Absatz 3 Buchstaben a–c durchgeführt
 werden. Absatz 4 gilt nicht für Plasma, das für die Fraktionierung verwendet werden
 soll.
-
 6 Bevor Blut oder Erythrozytenpräparate transfundiert werden, muss ihre Kompati-
 
 bilität mit der Empfängerin oder dem Empfänger mit geeigneten Methoden überprüft werden.
-7 …19
+7 …20
 
 Art. 19
 
@@ -774,17 +774,32 @@ Geeignete Tests und Testverfahren
 1 Es dürfen nur Tests verwendet werden, die vom Institut für die Untersuchung von
 
 Spenderblut und Plasma als geeignet bezeichnet worden sind.
-
 2 Werden die Tests im Ausland durchgeführt, so muss nachgewiesen werden, dass
 
 sie dem Stand von Wissenschaft und Technik entsprechen.
-
 3 Das Institut kann technische Anforderungen und Einzelheiten in Bezug auf die
 Durchführung der Tests und Testverfahren näher umschreiben.
+18
+19
+20
+
+Fassung gemäss Ziff. I 2 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+Aufgehoben durch Ziff. I der V vom 8. Sept. 2010, mit Wirkung seit 1. Okt. 2010
+(AS 2010 4031).
+Aufgehoben durch Ziff. I 2 der V vom 18. Aug. 2004, mit Wirkung seit 1. Sept. 2004
+(AS 2004 4037).
+
+11
+
+812.212.1
+
+Heilmittel
+
 4 Bei der Durchführung der Tests von Blut oder labilen Blutprodukten für Transfusi-
 
 onen oder zur Herstellung von Arzneimitteln sind die Regeln der Guten Praxis nach
-Anhang 1 der Verordnung vom 29. April 201520 über mikrobiologische Laboratorien einzuhalten.21
+Anhang 1 der Verordnung vom 29. April 201521 über mikrobiologische Laboratorien einzuhalten.22
 Art. 20
 
 Vorgehen bei positivem Testergebnis
@@ -793,28 +808,11 @@ Vorgehen bei positivem Testergebnis
 
 Transfusion oder für die Herstellung von Blutprodukten verwendet werden.
 
-18
-19
-20
-21
+2 Ergeben bei Blut, das zur Eigenbluttransfusion verwendet werden soll, die weite-
 
-Aufgehoben durch Ziff. I der V vom 8. Sept. 2010, mit Wirkung seit 1. Okt. 2010
-(AS 2010 4031).
-Aufgehoben durch Ziff. I 2 der V vom 18. Aug. 2004, mit Wirkung seit 1. Sept. 2004
-(AS 2004 4037).
-SR 818.101.32
-Fassung gemäss Art. 27 Ziff. 2 der V vom 29. April 2015 über mikrobiologische Laboratorien, in Kraft seit 1. Jan. 2016 (AS 2015 1497).
-
-11
-
-812.212.1
-
-Heilmittel
-
-2 Ergeben bei Blut, das zur Eigenbluttransfusion verwendet werden soll, die weiteren Bestätigungstests ein negatives Resultat oder weichen die Befunde bei Tests
+ren Bestätigungstests ein negatives Resultat oder weichen die Befunde bei Tests
 nach Artikel 18 Absatz 3 Buchstaben d und e von der Norm ab, so entscheidet die
 behandelnde Ärztin oder der behandelnde Arzt über die Transfusion.
-
 Art. 21
 
 Mitteilung an die spendende Person
@@ -822,11 +820,9 @@ Mitteilung an die spendende Person
 1 Ein positives Testergebnis darf der spendenden Person nur mitgeteilt werden, wenn
 
 es durch geeignete Methoden bestätigt worden ist.
-
 2 Die Mitteilung eines positiven Testergebnisses an die spendende Person muss mit
 
 dem Angebot einer Beratung und Betreuung verbunden sein.
-
 3 Die spendende Person kann auf die Mitteilung eines positiven Testergebnisses ver-
 
 zichten.
@@ -836,14 +832,14 @@ Kennzeichnung
 
 1 Blut und labile Blutprodukte sowie die dazugehörigen Blutproben müssen nach
 
-den Regeln der Guten Herstellungspraxis (GMP) und der Guten Praxis nach Anhang 1 der Verordnung vom 26. Juni 199622 über die mikrobiologischen und serologischen Laboratorien gekennzeichnet sein.
+den Regeln der Guten Herstellungspraxis (GMP) und der Guten Praxis nach Anhang 1 der Verordnung vom 26. Juni 199623 über die mikrobiologischen und serologischen Laboratorien gekennzeichnet sein.
 2 Bei Eigenbluttransfusionen muss die Etikette zusätzlich den Namen der spenden-
 
 den Person enthalten und von dieser die Etikette unmittelbar vor der Spende unterschrieben werden.
+
 3 Eigenbluttransfusionen müssen getrennt von Fremdblutspenden aufbewahrt wer-
 
 den.
-
 Art. 23
 
 Aufzeichnung und Rückverfolgbarkeit
@@ -852,15 +848,25 @@ Aufzeichnung und Rückverfolgbarkeit
 
 Blutprodukten innehat, muss alle für die Sicherheit bedeutsamen Vorgänge aufzeichnen, insbesondere die Blutentnahme, die Herstellung und die Freigabe, die
 Auslieferung, die Vernichtung und den Rückruf von Blut oder von labilen Blutprodukten.
+21
+22
+23
+
+12
+
+SR 818.101.32
+Fassung gemäss Art. 27 Ziff. 2 der V vom 29. April 2015 über mikrobiologische Laboratorien, in Kraft seit 1. Jan. 2016 (AS 2015 1497).
+SR 818.123.1
+
+Arzneimittel-Bewilligungsverordnung
+
+812.212.1
+
 2 Sie muss sicherstellen, dass Blut oder labile Blutprodukte bis zu den Daten der
 Person, die das Blut gespendet hat, zurückverfolgt werden können. Dazu muss jede
 Blutspende mit einer Spendennummer versehen sein, die es erlaubt, die Blutspende
 der spendenden Person, deren medizinische Geschichte, allen aus deren Spende hergestellten Blutprodukten und allen Dokumenten über diese Produkte jederzeit eindeutig zuzuordnen.
 3 Bei jeder Blutentnahme müssen folgende Daten vollständig protokolliert werden:
-
-22
-
-12
 
 a.
 
@@ -871,13 +877,7 @@ b.
 Angaben zum Entscheid der Spendetauglichkeit und gegebenenfalls der
 Grund für die Abweisung einer Spenderin oder eines Spenders;
 
-SR 818.123.1
-
-Arzneimittel-Bewilligungsverordnung
-
 c.
-
-812.212.1
 
 Testergebnisse und deren Interpretation.
 
@@ -927,6 +927,13 @@ schwerwiegende Mängel in Bezug auf die Gute Herstellungspraxis (GMP)
 aufgetreten sind.
 
 2 Bei Feststellungen nach Absatz 1 Buchstaben b–e sind die getroffenen Massnahmen dem Institut zu melden.
+
+13
+
+812.212.1
+
+Heilmittel
+
 3 Die Massnahmen bei Feststellungen nach Absatz 1 Buchstaben c und d können
 
 Abklärungen zu früheren Spenden oder zu anderen Blutspenderinnen oder Blutspendern beinhalten.
@@ -939,12 +946,6 @@ Zusätzliche Sicherheitsmassnahmen
 den, wenn die Leukozyten in einem validierten Verfahren nach dem Stand von Wissenschaft und Technik entfernt (Leukozytendepletion) worden sind.
 2 Plasma darf zur Fremdbluttransfusion nur verwendet werden, wenn es zusätzlich
 zur Leukozytendepletion und zu den Tests nach Artikel 18:
-
-13
-
-812.212.1
-
-Heilmittel
 
 a.
 
@@ -991,10 +992,15 @@ Inhalt und Geltungsdauer der Bewilligung
 
 bewilligten Tätigkeiten und die Betriebsstandorte. Sie ist weder auf andere Personen
 noch auf andere Betriebsstandorte übertragbar.
-
 2 Sie ist auf höchstens fünf Jahre befristet und kann auf Gesuch hin erneuert werden.
 
+14
+
+Arzneimittel-Bewilligungsverordnung
+
 Art. 29
+
+812.212.1
 
 Erneuerung der Bewilligung
 
@@ -1015,12 +1021,6 @@ Art. 30
 1 Die Person, die eine Bewilligung innehat, muss dem Institut für jede Änderung des
 
 Inhalts der Bewilligung ein Gesuch mit den erforderlichen Unterlagen einreichen.
-
-14
-
-Arzneimittel-Bewilligungsverordnung
-
-812.212.1
 
 2 Sie muss wesentliche Änderungen an Anlagen, Ausrüstung oder Abläufen, die zur
 
@@ -1044,6 +1044,7 @@ Bewilligung für die Einzeleinfuhr
 1 Wer immunologische Arzneimittel oder Blut und Blutprodukte in die Schweiz
 
 einführt, bedarf für jede einzelne Sendung einer Bewilligung für die Einzeleinfuhr.
+
 2 Keine Bewilligung ist erforderlich für die Einzeleinfuhr von Blut oder Blutprodukten, wenn diese:
 
 a.
@@ -1053,7 +1054,7 @@ werden; oder
 
 b.
 
-nicht zur Anwendung am Menschen bestimmt sind.23
+nicht zur Anwendung am Menschen bestimmt sind.24
 
 Art. 33
 
@@ -1061,7 +1062,16 @@ Voraussetzungen für die Erteilung der Bewilligung
 
 Die Person, die eine Bewilligung nach Artikel 32 Absatz 1 beantragt, muss nachweisen, dass:
 
-23
+24
+
+Fassung gemäss Ziff. I 2 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+
+15
+
+812.212.1
+
+Heilmittel
 
 a.
 
@@ -1086,29 +1096,13 @@ die Arzneimittel nach anerkannten Regeln der Guten Herstellungspraxis
 e.
 
 bei Blut und Blutprodukten für die Anwendung am Menschen:
-
-Fassung gemäss Ziff. I 2 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
-(AS 2004 4037).
-
-15
-
-812.212.1
-
-Heilmittel
-
-1.
-
-keine Krankheitserreger oder Hinweise auf Krankheitserreger feststellbar sind;
-die Untersuchungen an jeder einzelnen Blutspende und mit Tests
+1. keine Krankheitserreger oder Hinweise auf Krankheitserreger feststellbar sind;
+2. die Untersuchungen an jeder einzelnen Blutspende und mit Tests
 durchgeführt werden, die dem Stand von Wissenschaft und Technik
 entsprechen;
-Blut und Plasma nur unvermischt eingeführt wird, es sei denn, das
+3. Blut und Plasma nur unvermischt eingeführt wird, es sei denn, das
 Institut habe ausnahmsweise einer vermischten Einfuhr zugestimmt;
-die Anforderungen nach Artikel 15 Absatz 1 Buchstabe c sowie den Artikeln 22, 23 und 25 eingehalten sind.
-
-2.
-3.
-4.
+4. die Anforderungen nach Artikel 15 Absatz 1 Buchstabe c sowie den Artikeln 22, 23 und 25 eingehalten sind.
 
 Art. 34
 
@@ -1117,12 +1111,13 @@ Verfahren
 1 Das Gesuch um Erteilung einer Bewilligung für die Einzeleinfuhr ist mit den
 
 erforderlichen Unterlagen an das Institut zu richten.
+
 2 Die Bewilligung ist einen Monat gültig.
 3 Die Gesuchstellerin muss dafür sorgen, dass die Bewilligung bei der Einfuhr der
-Zollstelle vorgelegt wird.24
+Zollstelle vorgelegt wird.25
 4 Bei der Zollveranlagung löscht die Zollstelle die Bewilligung und stellt sie dem
 
-Institut zu.25
+Institut zu.26
 
 5 Sendungen von Arzneimitteln ohne Bewilligung für die Einzeleinfuhr nach Arti-
 
@@ -1132,19 +1127,10 @@ Art. 35
 Einzeleinfuhr immunologischer Arzneimittel
 für den tierärztlichen Gebrauch
 
-1 Für die Einzeleinfuhr immunologischer Arzneimittel für den tierärztlichen Gebrauch ist das Gesuch nach Artikel 34 Absatz 1 an das Bundesamt für Lebensmittelsicherheit und Veterinärwesen26 zu richten.
-2 Die Gesuchstellerin muss dafür sorgen, dass die Bewilligung bei der Einfuhr der
-Zollstelle vorgelegt wird.27
-3 Bei der Zollveranlagung löscht die Zollstelle die Bewilligung und stellt sie dem
+1 Für die Einzeleinfuhr immunologischer Arzneimittel für den tierärztlichen Gebrauch ist das Gesuch nach Artikel 34 Absatz 1 an das Bundesamt für Lebensmittelsicherheit und Veterinärwesen27 zu richten.
 
-Institut für Virologie und Immunologie28 des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen zu.29
-
-24
 25
 26
-
-27
-28
 
 16
 
@@ -1152,18 +1138,17 @@ Fassung gemäss Anhang 4 Ziff. 40 der Zollverordnung vom 1. Nov. 2006, in Kraft 
 1. Mai 2007 (AS 2007 1469).
 Fassung gemäss Anhang 4 Ziff. 40 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (AS 2007 1469).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-Fassung gemäss Anhang 3 Ziff. 2 der V vom 18. April 2007 über die Ein-, Durch- und
-Ausfuhr von Tieren und Tierprodukten, in Kraft seit 1. Juli 2007 (AS 2007 1847).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Mai 2013 angepasst.
 
 Arzneimittel-Bewilligungsverordnung
 
-Art. 3630
-
 812.212.1
+
+2 Die Gesuchstellerin muss dafür sorgen, dass die Bewilligung bei der Einfuhr der
+Zollstelle vorgelegt wird.28
+3 Bei der Zollveranlagung löscht die Zollstelle die Bewilligung und stellt sie dem
+
+Institut für Virologie und Immunologie29 des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen zu.30
+Art. 3631
 
 Einfuhr nicht zugelassener verwendungsfertiger Arzneimittel
 
@@ -1188,34 +1173,34 @@ Medizinalperson bedarf zur Einfuhr eines verwendungsfertigen Humanarzneimittels,
 im Einzelfall. Diese wird zur Behandlung einer bestimmten Patientin oder eines
 bestimmten Patienten erteilt.
 3 Eine Medizinalperson, die über eine Detailhandelsbewilligung des zuständigen
-Kantons verfügt, darf solche Humanarzneimittel in kleinen Mengen ohne Bewilligung einführen, sofern:31
+Kantons verfügt, darf solche Humanarzneimittel in kleinen Mengen ohne Bewilligung einführen, sofern:32
 
 a.
 
 das Arzneimittel für eine bestimmte Patientin oder einen bestimmten Patienten oder aber für Notfälle bestimmt ist;
 
-b.32 das Arzneimittel von einem Staat mit einem vom Institut als gleichwertig
+b.33 das Arzneimittel von einem Staat mit einem vom Institut als gleichwertig
 anerkannten Zulassungssystem zugelassen ist oder eine Touristin oder ein
 Tourist ein im Wohnsitzstaat zugelassenes Arzneimittel benötigt; und
-c.33 …
-d.34 für das betreffende Arzneimittel:
-1. in der Schweiz kein alternativ einsetzbares Arzneimittel zugelassen ist,
-2. ein alternativ einsetzbares Arzneimittel in der Schweiz zugelassen, aber
-auf dem schweizerischen Markt nicht erhältlich ist, oder
-3. eine Umstellung der Medikation nicht angemessen ist.
-3bis In Spitalapotheken darf die Medizinalperson, die die pharmazeutische Verant-
+c.34 …
+d.35 für das betreffende Arzneimittel:
+27
 
-wortung innehat, solche Humanarzneimittel für die Versorgung der eigenen Kundschaft in kleinen Mengen ohne Bewilligung einführen, wenn die Voraussetzungen
-nach Absatz 3 Buchstaben b–d erfüllt sind.35
-
+28
 29
+
 30
 31
 32
 33
 34
-35
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Fassung gemäss Anhang 3 Ziff. 2 der V vom 18. April 2007 über die Ein-, Durch- und
+Ausfuhr von Tieren und Tierprodukten, in Kraft seit 1. Juli 2007 (AS 2007 1847).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Mai 2013 angepasst.
 Eingefügt durch Anhang 3 Ziff. 2 der V vom 18. April 2007 über die Ein-, Durch- und
 Ausfuhr von Tieren und Tierprodukten, in Kraft seit 1. Juli 2007 (AS 2007 1847).
 Fassung gemäss Ziff. I 2 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
@@ -1226,16 +1211,27 @@ Fassung gemäss Ziff. I der V vom 8. Sept. 2010, in Kraft seit 1. Okt. 2010
 (AS 2010 4031).
 Aufgehoben durch Ziff. I der V vom 8. Sept. 2010, mit Wirkung seit 1. Okt. 2010
 (AS 2010 4031).
-Fassung gemäss Ziff. I der V vom 8. Sept. 2010, in Kraft seit 1. Okt. 2010
-(AS 2010 4031).
-Eingefügt durch Ziff. I der V vom 8. Sept. 2010, in Kraft seit 1. Okt. 2010
-(AS 2010 4031).
 
 17
 
 812.212.1
 
 Heilmittel
+
+1.
+2.
+
+in der Schweiz kein alternativ einsetzbares Arzneimittel zugelassen ist,
+ein alternativ einsetzbares Arzneimittel in der Schweiz zugelassen, aber
+auf dem schweizerischen Markt nicht erhältlich ist, oder
+eine Umstellung der Medikation nicht angemessen ist.
+
+3.
+
+3bis In Spitalapotheken darf die Medizinalperson, die die pharmazeutische Verant-
+
+wortung innehat, solche Humanarzneimittel für die Versorgung der eigenen Kundschaft in kleinen Mengen ohne Bewilligung einführen, wenn die Voraussetzungen
+nach Absatz 3 Buchstaben b–d erfüllt sind.36
 
 4 Die einführende Medizinalperson prüft diese Voraussetzungen und führt darüber
 
@@ -1248,7 +1244,7 @@ immer einer Bewilligung.
 
 6 Die Einfuhr von Arzneimitteln für Tiere durch Medizinalpersonen richtet sich nach
 
-Artikel 7 der Tierarzneimittelverordnung vom 18. August 200436
+Artikel 7 der Tierarzneimittelverordnung vom 18. August 200437
 Art. 37
 
 Durchfuhr
@@ -1269,11 +1265,27 @@ Anforderungen an die Inspektorinnen und Inspektoren
 1 Inspektorinnen und Inspektoren müssen im entsprechenden Fachgebiet über eine
 
 geeignete abgeschlossene Hochschulausbildung oder eine vergleichbare Qualifikation sowie über Erfahrung verfügen und sich laufend fortbilden.
-
 2 Sie müssen von den Unternehmen, die sie inspizieren, unabhängig sein. Ist dies im
 
 Einzelfall nicht gewährleistet, so müssen sie in den Ausstand treten.
+
+35
+36
+37
+
+18
+
+Fassung gemäss Ziff. I der V vom 8. Sept. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 4031).
+Eingefügt durch Ziff. I der V vom 8. Sept. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 4031).
+SR 812.212.27
+
+Arzneimittel-Bewilligungsverordnung
+
 Art. 40
+
+812.212.1
 
 Delegation von Inspektionen
 
@@ -1287,18 +1299,7 @@ Art. 41
 Meldepflicht der Kantone
 
 Die Kantone melden dem Institut Änderungen innerhalb ihrer Inspektorate.
-
-36
-
-18
-
-SR 812.212.27
-
-Arzneimittel-Bewilligungsverordnung
-
 Art. 42
-
-812.212.1
 
 Anordnung von Inspektionen und Durchführung von Inspektionen
 im Ausland
@@ -1306,7 +1307,6 @@ im Ausland
 1 Die zuständige Behörde kann jederzeit Inspektionen anordnen oder selbst durch-
 
 führen, wenn sie dies für erforderlich erachtet.
-
 2 Das Institut kann Herstellerinnen von Arzneimitteln im Ausland zu Lasten des
 
 importierenden Unternehmens inspizieren, wobei dieses vorgängig zu informieren
@@ -1339,13 +1339,24 @@ d.
 
 Muster von Arzneimitteln, Ausgangsstoffen, Zwischenprodukten, Verpackungsmaterialien oder in der Produktion verwendeten Materialien erheben;
 
-e.37 die erforderlichen Sofortmassnahmen treffen.
+e.38 die erforderlichen Sofortmassnahmen treffen.
 Art. 44
 
 Richtlinien über das schweizerische Inspektionswesen
 
 Das Institut erlässt nach Anhörung der Kantone Richtlinien zur Gewährleistung
 einer einheitlichen Inspektionspraxis im schweizerischen Inspektionswesen.
+
+38
+
+Eingefügt durch Ziff. I 2 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 4037).
+
+19
+
+812.212.1
+
+Heilmittel
 
 2. Abschnitt: Zusammenarbeit zwischen Institut und anderen
 Behörden
@@ -1358,17 +1369,7 @@ Zusammenarbeit zwischen Institut und Kantonen
 gaben zusammen und können insbesondere vertrauliche Informationen austauschen.
 2 Sie informieren sich gegenseitig über:
 
-37
-
-Eingefügt durch Ziff. I 2 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
-(AS 2004 4037).
-
-19
-
-812.212.1
 a.
-
-Heilmittel
 
 die Erteilung, die Änderung, die Sistierung oder den Widerruf einer Betriebsbewilligung;
 
@@ -1383,6 +1384,7 @@ Inspektionen.
 3 Die kantonalen Behörden übermitteln dem Institut ihnen zur Kenntnis gebrachte
 
 Informationen, die auf Qualitäts- oder Sicherheitsmängel hinweisen.
+
 4 Das Institut kann die Inspektorate der Kantone in der Weiterbildung und Fortbil-
 
 dung ihrer Inspektorinnen und Inspektoren unterstützen.
@@ -1392,15 +1394,17 @@ Zusammenarbeit mit Zollbehörden
 
 1 Die Zollveranlagung bei der Einfuhr, der Ausfuhr und der Durchfuhr richtet sich
 
-nach den Bestimmungen der Zollgesetzgebung.38
+nach den Bestimmungen der Zollgesetzgebung.39
+
 2 Die Zollbehörden erteilen dem Institut Auskünfte über die Einfuhr, die Ausfuhr
 
 und die Durchfuhr von Arzneimitteln.
+
 3 Das Institut kann die Zollbehörden beauftragen, Arzneimittel zur weiteren Abklä-
 
 rung anzuhalten und Probematerial zu beschaffen.
 
-3. Abschnitt:39 Datenschutz und Information der Öffentlichkeit
+3. Abschnitt:40 Datenschutz und Information der Öffentlichkeit
 Art. 46a
 
 Bearbeiten von Personendaten
@@ -1408,6 +1412,12 @@ Bearbeiten von Personendaten
 1 Die für den Vollzug zuständigen Organe sind befugt, die Personendaten zu bear-
 
 beiten, die sie benötigen, um alle ihnen nach dieser Verordnung übertragenen Aufgaben zu erfüllen. Dazu gehören auch:
+
+39
+40
+
+20
+
 a.
 
 Daten über die Gesundheit, die im Zusammenhang mit der behördlichen
@@ -1417,29 +1427,22 @@ erhoben werden;
 b.
 
 Daten über administrative und strafrechtliche Verfolgungen und Sanktionen,
-die für die Beurteilung von Bewilligungsgesuchen, namentlich bei der Beurteilung, ob eine fachtechnisch verantwortliche Person für diese Aufgabe geeignet ist, wesentlich sind.
-
-2 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199240 über
-
-den Datenschutz.
-
-38
-39
-40
-
-20
+die für die Beurteilung von Bewilligungsgesuchen, namentlich bei der Beur-
 
 Fassung gemäss Anhang 4 Ziff. 40 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (AS 2007 1469).
 Eingefügt durch Ziff. I 2 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
 (AS 2004 4037).
-SR 235.1
 
 Arzneimittel-Bewilligungsverordnung
 
-Art. 46b41
-
 812.212.1
+
+teilung, ob eine fachtechnisch verantwortliche Person für diese Aufgabe geeignet ist, wesentlich sind.
+2 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199241 über
+
+den Datenschutz.
+Art. 46b42
 
 Information der Öffentlichkeit über Bewilligungen
 
@@ -1457,7 +1460,7 @@ nung der internationalen oder technischen Entwicklung anpassen.
 
 die sich als technische Handelshemmnisse auswirken können,
 nimmt es im Einvernehmen mit dem Eidgenössische Departement für Wirtschaft,
-Bildung und Forschung42 vor.
+Bildung und Forschung43 vor.
 Art. 48
 
 Übergangsbestimmungen
@@ -1468,51 +1471,45 @@ Artikel 95 Absatz 5 HMG weiterhin gültig sind, ist ab Inkrafttreten dieser Vero
 2 Das Institut und die kantonalen Behörden regeln die gegenseitige Übergabe von
 
 Unterlagen, die sich aus Änderungen der bisherigen Zuständigkeiten ergibt.
-
 3 Die Kantone bezeichnen innerhalb von drei Monaten nach Inkrafttreten dieser
 
 Verordnung die Inspektorate, denen das Institut Inspektionen übertragen soll.
-
 4 Bis zum Entscheid des Instituts über die Anerkennung der gemeldeten Inspektorate
 
 können die Inspektorate ihre Inspektionstätigkeiten weiterhin ausüben.
-
 5 Das Institut kann den Inspektoraten eine Frist von maximal fünf Jahren gewähren,
 
 um die Anforderungen nach den Artikeln 38 und 39 zu erfüllen.
-Art. 48a43
+
+41
+42
+43
+
+SR 235.1
+Fassung gemäss Anhang Ziff. 2 der V vom 25. Okt. 2017, in Kraft seit 26. Nov. 2017
+(AS 2017 5935).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+
+21
+
+812.212.1
+Art. 48a44
+
+Heilmittel
 
 Übergangsbestimmung für Transplantatprodukte
 
 Wer eine bewilligungspflichtige Tätigkeit mit Transplantatprodukten bereits aufgenommen hat, muss dem Institut das Gesuch um Erteilung der Bewilligung bis zum
 31. Dezember 2007 einreichen. Sie oder er darf die Tätigkeit bis zum Entscheid des
 Instituts weiter ausüben.
-
-41
-42
-
-43
-
-Fassung gemäss Anhang Ziff. 2 der V vom 25. Okt. 2017, in Kraft seit 26. Nov. 2017
-(AS 2017 5935).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-Eingefügt durch Anhang 7 Ziff. 1 der Transplantationsverordnung vom 16. März 2007,
-in Kraft seit 1. Juli 2007 (AS 2007 1961).
-
-21
-
-812.212.1
-Art. 48b44
-
-Heilmittel
+Art. 48b45
 
 Übergangsbestimmung zur Änderung vom 8. September 2010
 
 1 Die Dokumentation der Risikoprüfung nach Artikel 6 Absatz 4 hat spätestens ab
 
 dem 1. Januar 2011 zu erfolgen.
-
 2 Kantonale
 
 Herstellungsbewilligungen nach bisherigem Recht bleiben bis zum
@@ -1524,9 +1521,12 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
 44
+45
 
 22
 
+Eingefügt durch Anhang 7 Ziff. 1 der Transplantationsverordnung vom 16. März 2007,
+in Kraft seit 1. Juli 2007 (AS 2007 1961).
 Eingefügt durch Ziff. I der V vom 8. Sept. 2010, in Kraft seit 1. Okt. 2010
 (AS 2010 4031).
 
@@ -1534,7 +1534,7 @@ Eingefügt durch Ziff. I der V vom 8. Sept. 2010, in Kraft seit 1. Okt. 2010
 
 Arzneimittel-Bewilligungsverordnung
 
-Anhang 145
+Anhang 146
 (Art. 4 Abs. 2, 15 Abs. 1 Bst. c)
 
 Internationale Regeln der Guten Herstellungspraxis
@@ -1542,14 +1542,14 @@ Internationale Regeln der Guten Herstellungspraxis
 
 Als Regeln der Guten Herstellungspraxis (Good Manufacturing Practice;
 GMP) sind folgende Bestimmungen anwendbar:
-a. Richtlinie 2003/94/EG der Kommission vom 8. Oktober 200346 zur
+a. Richtlinie 2003/94/EG der Kommission vom 8. Oktober 200347 zur
 Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis
 für Humanarzneimittel und für zur Anwendung beim Menschen bestimmte Prüfpräparate;
-b. Richtlinie 91/412/EWG der Kommission vom 23. Juni 199147 zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für
+b. Richtlinie 91/412/EWG der Kommission vom 23. Juni 199148 zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für
 zur Anwendung beim Tier bestimmte Arzneimittel;
-c. Leitfaden für die gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)48;
+c. Leitfaden für die gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)49;
 d. Grundsätze und Leitlinien der Guten Herstellungspraxis nach dem
-Übereinkommen vom 8. Oktober 197049 zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer
+Übereinkommen vom 8. Oktober 197050 zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer
 Produkte.
 
 2.
@@ -1559,10 +1559,10 @@ Produkte.
 3.
 
 Besondere Bestimmungen für Fütterungsarzneimittel: Richtlinie 90/167/EWG
-des Rates vom 26. März 199050 zur Festlegung der Bedingungen für die
+des Rates vom 26. März 199051 zur Festlegung der Bedingungen für die
 Herstellung, das Inverkehrbringen und die Verwendung von Fütterungsarzneimitteln in der Gemeinschaft.
 
-45
+46
 
 Bereinigt gemäss Ziff. I 2 der V vom 18. Aug. 2004 (AS 2004 4037) und I der V des EDI
 vom 7. Juli 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2945).
@@ -1575,13 +1575,13 @@ SR 0.812.101. Der Text dieser Grundsätze und Leitlinien kann beim PIC/S-Secrét
 case postale 5695, CH-1211 Genève 11, bezogen oder unter www.picscheme.org abgerufen werden.
 ABl. L 092 vom 7.4.1990, S. 42.
 
-46
 47
 48
-
 49
 
 50
+
+51
 
 23
 
@@ -1589,7 +1589,7 @@ ABl. L 092 vom 7.4.1990, S. 42.
 
 Heilmittel
 
-Anhang 1a51
+Anhang 1a52
 (Art. 6 Abs. 3)
 
 Regeln der Guten Herstellungspraxis für Arzneimittel
@@ -1598,7 +1598,7 @@ Als Regeln der Guten Herstellungspraxis für Arzneimittel in kleinen Mengen sind
 die Bestimmungen der Kapitel 20.1. und 20.2 der Pharmacopoea Helvetica (Ph.
 Helv.) anwendbar.
 
-51
+52
 
 24
 
@@ -1609,7 +1609,7 @@ Eingefügt durch Ziff. II der V vom 8. Sept. 2010, in Kraft seit 1. Okt. 2010
 
 Arzneimittel-Bewilligungsverordnung
 
-Anhang 1b52
+Anhang 1b53
 (Art. 6 Abs. 1)
 
 Risikoprüfung bei der Herstellung von Arzneimitteln
@@ -1674,7 +1674,7 @@ a.
 
 b.
 
-52
+53
 
 flüssige Arzneiformen in üblichen Packungseinheiten oder
 Applikationseinheiten in Liter
@@ -1782,7 +1782,12 @@ Bei der Einstufung des Risikos eines Wirkstoffs werden mindestens folgende
 Kriterien beurteilt: Kanzerogenität, Mutagenität, Umwelttoxizität, Allergierisiko,
 therapeutische Breite, Dosierungseinheit, Stabilität (Licht, Sauerstoff, Temperatur,
 ph-Wert Änderungen), pharmazeutische Qualität (Pharmakopöekonformität).
+Faktor
+
 4. Herstellungsprozess:
+
+26
+
 a.
 
 aseptische Herstellung
@@ -1813,18 +1818,16 @@ abfüllen nicht steriler Arzneiformen
 
 1
 
-5. Mengenverhältnis: im Lohnauftrag hergestellte Arzneimittel – für die Abgabe an
-die eigene Kundschaft hergestellte Arzneimittel:
-5
-a. ausschliesslich im Lohnauftrag
-26
-
 Arzneimittel-Bewilligungsverordnung
 
 812.212.1
 
 Faktor
 
+5. Mengenverhältnis: im Lohnauftrag hergestellte Arzneimittel – für die Abgabe an
+die eigene Kundschaft hergestellte Arzneimittel:
+5
+a. ausschliesslich im Lohnauftrag
 b.
 
 hauptsächlich im Lohnauftrag (Verhältnis: rund 2:1)
@@ -1843,11 +1846,11 @@ hauptsächlich für die eigene Kundschaft (Verhältnis: rund 1:2)
 
 2
 
+e.
+
 ausschliesslich für die eigene Kundschaft
 
 0,2
-
-e.
 
 27
 
@@ -1855,7 +1858,7 @@ e.
 
 Heilmittel
 
-Anhang 253
+Anhang 254
 (Art. 9 Abs. 2)
 
 Internationale Regeln der Guten Vertriebspraxis
@@ -1863,27 +1866,27 @@ Internationale Regeln der Guten Vertriebspraxis
 Als Regeln der Guten Vertriebspraxis (Good Distribution Practice; GDP) sind folgende Bestimmungen anwendbar:
 a.
 
-Leitlinien der Europäischen Kommission vom 5. November 201354 für die
+Leitlinien der Europäischen Kommission vom 5. November 201355 für die
 Gute Vertriebspraxis von Humanarzneimitteln;
 
 b.
 
 besondere Bestimmungen für pharmazeutische Wirkstoffe: EudraLex,
-Band 4, Teil II55;
+Band 4, Teil II56;
 
 c.
 
 besondere Bestimmungen für Fütterungsarzneimittel: Richtlinie 90/167/
-EWG56.
+EWG57.
 
 2. Übergangsbestimmung zur Änderung vom 10. Juni 2015
 Arzneimittel dürfen noch bis zum 1. Januar 2016 nach bisherigem Recht vermittelt
 werden.
 
-53
 54
 55
 56
+57
 
 28
 
@@ -1902,9 +1905,9 @@ Anhang 3
 (Art. 17 Abs. 4)
 
 Beurteilung der Spendetauglichkeit
-Empfehlung des Europarats vom 12. Oktober 1995 (inkl. Appendices)57 für die Herstellung, Verwendung und Qualitätssicherung von Blutkomponenten.
+Empfehlung des Europarats vom 12. Oktober 1995 (inkl. Appendices)58 für die Herstellung, Verwendung und Qualitätssicherung von Blutkomponenten.
 
-57
+58
 
 Der Text dieser Empfehlung kann beim Europarat, F-67075 Strassburg bezogen werden.
 
@@ -1914,13 +1917,13 @@ Der Text dieser Empfehlung kann beim Europarat, F-67075 Strassburg bezogen werde
 
 Heilmittel
 
-Anhang 458
+Anhang 459
 (Art. 46b)
 
 Information der Öffentlichkeit über Bewilligungen
 Die Verzeichnisse enthalten folgende Informationen:
 
-58
+59
 
 30
 
