@@ -4,27 +4,27 @@ sr: "412.101.220.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/664"
 title: "Verordnung des SBFI vom 12. Juli 2007 über die berufliche Grundbildung Verpackungstechnologin/Verpackungstechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/664/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2007-664-20130101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/664/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2007-664-20180101-de-xml-1.xml"
 format: "akn"
 ---
 
 412.101.220.56
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Verpackungstechnologin/Verpackungstechnologe <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Verpackungstechnologin/Verpackungstechnologe <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 12. Juli 2007 (Stand am 1. Januar 2013)
+vom 12. Juli 2007 (Stand am 1. Januar 2018)
 
 | 33313 | Verpackungstechnologin EFZ/Verpackungstechnologe EFZ |
 |---|---|
 |  | Technologue en emballage CFC |
 |  | Tecnologa d’imballaggio AFC/Tecnologo d’imballaggio AFC |
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG),<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV) und auf Artikel 50 der Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz[^4] (ArGV1),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:*[^4]*
 
 # 1. Abschnitt: Gegenstand, Schwerpunkte und Dauer
 
@@ -104,13 +104,17 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 7
+###### Art. 7[^5]
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup> In Abweichung von Artikel 47 Buchstabe a der ArGV 1 können die Lernenden entsprechend ihrem Ausbildungsstand herangezogen werden für die Bedienung und den Unterhalt von Betriebseinrichtungen wie Maschinen, Antrieben und Transporteinrichtungen sowie die Handhabung von Werkzeugen, die mit einer erheblichen Unfallgefahr verbunden sind. Voraussetzung dafür ist eine der erhöhten Unfallgefahr angepasste verstärkte Ausbildung, Anleitung und Überwachung; diese müssen sich in Leistungszielen zu Arbeitssicherheit und Gesundheitsschutz niederschlagen.
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
+
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -158,7 +162,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^5] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der Bildung im Lehrbetrieb
 
@@ -225,7 +229,7 @@ In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie fol
 
 - a. Praktische Arbeit im Umfang von 16 Stunden. Die lernende Person muss im Rahmen einer vorgegebenen Arbeit oder in gestellten Situationen zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse im Umfang von 4 Stunden. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so nimmt sie höchstens 1 Stunde ein.
-- c. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 ###### Art. 18 Bestehen
 
@@ -238,7 +242,7 @@ Die Abschlussprüfung ist bestanden, wenn:
 
 <sup>2</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus den gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der Erfahrungsnote.
 
-<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder eine halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.[^7]
+<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder eine halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.[^8]
 
 <sup>4</sup>
 
@@ -290,7 +294,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für Verpacku
 
 <sup>3</sup> Beide Schwerpunkte müssen vertreten sein.
 
-<sup>4</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^8]. Sie konstituiert sich selbst.
+<sup>4</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^9]. Sie konstituiert sich selbst.
 
 <sup>5</sup>
 
@@ -305,8 +309,8 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 16. Mai 1995[^9] über die Ausbildung und die Lehrabschlussprüfung der Verpackungstechnologinnen und Verpackungstechnologen;
-- b. der Lehrplan vom 16. Mai 1995[^10] für den beruflichen Unterricht der Verpackungstechnologinnen und Verpackungstechnologen.
+- a. das Reglement vom 16. Mai 1995[^10] über die Ausbildung und die Lehrabschlussprüfung der Verpackungstechnologinnen und Verpackungstechnologen;
+- b. der Lehrplan vom 16. Mai 1995[^11] für den beruflichen Unterricht der Verpackungstechnologinnen und Verpackungstechnologen.
 
 ###### Art. 24 Übergangsbestimmungen
 
@@ -320,13 +324,14 @@ Es werden aufgehoben:
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–21) treten am 1. Januar 2012 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 822.111
-[^5]: SR 412.101.241
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 36 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 36 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^6]: SR 412.101.241
-[^7]: Fassung vom 1. November 2009
-[^8]: SR 172.31
-[^9]: BBl 1995 III 1100
+[^7]: SR 412.101.241
+[^8]: Fassung vom 1. November 2009
+[^9]: SR 172.31
 [^10]: BBl 1995 III 1100
+[^11]: BBl 1995 III 1100
