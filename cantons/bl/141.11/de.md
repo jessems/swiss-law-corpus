@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "141.11"
 title: "Geschäftsordnung des Regierungsrates"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/12854/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/12857/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3178"
 format: "pdf"
 ---
@@ -14,9 +14,11 @@ format: "pdf"
 141.11
 
 Geschäftsordnung des Regierungsrates
-Vom 15. Dezember 1992 (Stand 1. Januar 1993)
+Vom 15. Dezember 1992 (Stand 1. Januar 2018)
 Der Regierungsrat,
-gestützt auf § 24 des Verwaltungsorganisationsgesetzes vom 6. Juni 1983 1),
+gestützt auf § 11 und § 24 des Gesetzes vom 28. September 2017 1) über die
+Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft,
+RVOG BL), *
 beschliesst:
 
 1 Sitzungen
@@ -45,8 +47,7 @@ Präsidentin und der Landeskanzlei unter Angabe der Gründe mit.
 2
 Kein Mitglied des Regierungsrates darf sich ohne vorherige Mitteilung an den
 Präsidenten oder die Präsidentin vor Schluss der Sitzung entfernen.
-
-1) GS 28.436, SGS 140
+1) GS 2017.083, SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -137,7 +138,7 @@ Genehmigung durch den Regierungsrat.
 Mitberichtsverfahren
 1
 Wenn ein Geschäft den Aufgabenbereich mehrerer Direktionen berührt oder
-wenn zentrale Dienste sich dazu zu äussern haben, hat das Mitberichtsverfahren Platz zu greifen.2)
+wenn zentrale Dienste sich dazu zu äussern haben, hat das Mitberichtsverfahren Platz zu greifen.2) *
 § 12
 Aktenauflage
 1
@@ -151,7 +152,8 @@ Die Landeskanzlei erstellt ein Geschäftsverzeichnis und legt die Akten am
 Vortag des Sitzungstages ab 11 Uhr im Sitzungszimmer auf.
 1) Regierungsratsverordnung vom 20. Dezember 1977 (GS 26.638) in der Fassung vom 28. März 1978 (GS 26.728) über
 die Information.
-2) Weisung über das Mitberichtsverfahren vom 13. Dezember 1977 (GS 26.638)
+2) Verordnung vom 16. Mai 2006 über das Mitberichtsverfahren und das Vernehmlassungsverfahren (GS 35.0929, SGS
+140.31).
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -165,23 +167,20 @@ Geschäfte, die nach 9 Uhr auf der Landeskanzlei eintreffen, werden als Nachträ
 4
 
 § 13
-
-Amtsbericht, Rechnung, Budget, Jahresprogramm und Regierungsprogramm
+Regierungsprogramm *
 1
-Die Direktionen und die Landeskanzlei unterbreiten ihre Amtsberichte bis spätestens Ende Februar des der Berichtsperiode folgenden Jahres.
+Das Regierungsprogramm wird von den kantonalen Behörden gemäss
+§ 2 Absatz 2 Buchstaben c-h des Finanzhaushaltsgesetzes vom 1. Juni 20171)
+unter Federführung der Finanz- und Kirchendirektion erarbeitet und bis Ende
+Dezember des 1. Amtsjahres einer neuen Legislaturperiode zuhanden des
+Landrates verabschiedet. *
 2
-Die Finanz- und Kirchendirektion unterbreitet die Jahresrechnung des Vorjahres jeweils bis spätestens Mitte April, den Entwurf des Budgets des nächsten
-Jahres zur 1. Lesung (Rohbudget) bis spätestens Ende Juni, das definitive
-Budget bis spätestens Ende September.
+Bis Ende Dezember des letzten Amtsjahres einer Legislaturperiode wird der
+Bericht über die Ausführung des Regierungsprogramms zuhanden des Landrates verabschiedet. *
 3
-Das Regierungsprogramm mit Finanzplan wird von den Direktionen und der
-Landeskanzlei unter Federführung der Finanz- und Kirchendirektion erarbeitet
-und bis Ende Dezember des ersten Amtsjahres einer neuen Legislaturperiode
-zuhanden des Landrates verabschiedet. Bis Ende Dezember des letzten Amtsjahres einer Legislaturperiode wird der Bericht über die Ausführung des Regierungsprogrammes zuhanden des Landrates verabschiedet.
+…*
 4
-Das Jahresprogramm des Regierungsrates wird von den Direktionen und der
-Landeskanzlei unter Federführung der Landeskanzlei erarbeitet und anfangs
-November zuhanden des Landrates verabschiedet.
+…*
 § 14
 Eingaben an den Regierungsrat
 1
@@ -200,6 +199,8 @@ Eingaben informatorischer Natur, die keiner Beschlussfassung bedürfen, werden v
 Urteile des Bundesrates und des Bundesgerichtes sowie Aufforderungen zu
 Vernehmlassungen zu Vorlagen des Bundes werden von der Landeskanzlei
 dem Regierungsrat als schriftliche Anträge unterbreitet.
+
+1) GS 2017.063, SGS 310
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -250,6 +251,76 @@ Erstfassung
 
 GS 31.157
 
+14.11.2017
+
+01.01.2018
+
+§ 13
+
+Titel geändert
+
+GS 2017.064
+
+14.11.2017
+
+01.01.2018
+
+§ 13 Abs. 1
+
+geändert
+
+GS 2017.064
+
+14.11.2017
+
+01.01.2018
+
+§ 13 Abs. 2
+
+geändert
+
+GS 2017.064
+
+14.11.2017
+
+01.01.2018
+
+§ 13 Abs. 3
+
+aufgehoben
+
+GS 2017.064
+
+14.11.2017
+
+01.01.2018
+
+§ 13 Abs. 4
+
+aufgehoben
+
+GS 2017.064
+
+19.12.2017
+
+01.01.2018
+
+Ingress
+
+geändert
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2017.086
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.157
@@ -278,6 +349,76 @@ Erlass
 Erstfassung
 
 GS 31.157
+
+Ingress
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
+
+§ 11 Abs. 1
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
+
+§ 13
+
+14.11.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.064
+
+§ 13 Abs. 1
+
+14.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.064
+
+§ 13 Abs. 2
+
+14.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.064
+
+§ 13 Abs. 3
+
+14.11.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.064
+
+§ 13 Abs. 4
+
+14.11.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.064
 
 * Änderungstabellen am Schluss des Erlasses
 
