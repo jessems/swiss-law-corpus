@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "104"
 title: "Gesetz über die Gewaltentrennung"
 lang: "de"
-version: "2015-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/104/versions/1815/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/104/versions/2285/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3684"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Gewaltentrennung
 
-Vom 23.06.1999 (Stand 01.07.2015)
+Vom 23.06.1999 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -25,9 +25,11 @@ beschliesst:[^2]
 
 <sup>1</sup> Mit Ausnahme der Friedensrichter und Friedensrichterinnen können die Mitglieder, Ersatzrichter und Ersatzrichterinnen sowie die Gerichtsschreiber und Gerichtsschreiberinnen der erstinstanzlichen Gerichte dem Landrat nicht angehören.
 
-###### § 2 Selbständige kantonale Betriebe
+###### § 2 Beteiligungen \*
 
-<sup>1</sup> Die Mitglieder des Bankrates und der Direktion der Basellandschaftlichen Kantonalbank, der Verwaltungskommission und der Direktion der Basellandschaftlichen Gebäudeversicherung, des Verwaltungsrates und der Geschäftsleitung der Basellandschaftlichen Pensionskasse sowie der Aufsichtskommission und der Geschäftsleitung der Sozialversicherungsanstalt Basel-Landschaft, der Geschäftsleitung der BLT Baselland Transport AG, der Fachhochschuldirektion sowie der Direktion des Universitäts-Kinderspitals beider Basel können dem Landrat nicht angehören. \*
+<sup>1</sup> Mitglieder der strategischen Führungsorgane von Beteiligungen im Sinne des Gesetzes vom 15. Juni 2017[^3] über die Beteiligungen (PCGG) können dem Landrat nicht angehören. \*
+
+<sup>2</sup> Mitglieder der operativen Führungsorgane der strategisch wichtigen Beteiligung im Sinne des Gesetzes vom 15. Juni 2017[^4] über die Beteiligungen (PCGG) können dem Landrat nicht angehören. \*
 
 ###### § 3 Kantonale Verwaltung
 
@@ -58,13 +60,13 @@ beschliesst:[^2]
 
 <sup>1</sup> Dieses Gesetz tritt am 1. Juli 2003 in Kraft.
 
-<sup>2</sup> Das Gesetz vom 14. Februar 1977[^3] über die Gewaltentrennung wird auf diesen Zeitpunkt aufgehoben.
+<sup>2</sup> Das Gesetz vom 14. Februar 1977[^5] über die Gewaltentrennung wird auf diesen Zeitpunkt aufgehoben.
 
 GS 33.0823
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2950)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2954)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -74,16 +76,26 @@ GS 33.0823
 | 16.05.2013 | 01.01.2015 | § 2 Abs. 1 | geändert | GS 38.0273 |
 | 16.05.2013 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 38.0273 |
 | 10.04.2014 | 01.07.2015 | § 3 Abs. 1, Bst. c. | geändert | GS 2014.099 |
+| 15.06.2017 | 01.01.2018 | § 2 | Titel geändert | 2017.077 |
+| 15.06.2017 | 01.01.2018 | § 2 Abs. 1 | geändert | 2017.077 |
+| 15.06.2017 | 01.01.2018 | § 2 Abs. 2 | eingefügt | 2017.077 |
+| 15.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | 2017.077 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 23.06.1999 | 01.07.2003 | Erstfassung | GS 33.0823 |
+| § 2 | 15.06.2017 | 01.01.2018 | Titel geändert | 2017.077 |
 | § 2 Abs. 1 | 16.05.2013 | 01.01.2015 | geändert | GS 38.0273 |
+| § 2 Abs. 1 | 15.06.2017 | 01.01.2018 | geändert | 2017.077 |
+| § 2 Abs. 2 | 15.06.2017 | 01.01.2018 | eingefügt | 2017.077 |
 | § 3 Abs. 1, Bst. c. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | Anhang 1 | 16.05.2013 | 01.01.2015 | Name und Inhalt geändert | GS 38.0273 |
+| Anhang 1 | 15.06.2017 | 01.01.2018 | Inhalt geändert | 2017.077 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 26. September 1999 angenommen.
-[^3]: GS 26.450, SGS 104
+[^3]: GS 2017.077, SGS 314
+[^4]: GS 2017.077, SGS 314
+[^5]: GS 26.450, SGS 104
