@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "25a"
 title: "Verordnung zum Registergesetz"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/62223/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/62224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11757"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 25a
 Verordnung
 zum Registergesetz
 (Registerverordnung)
-vom 27. November 2009 (Stand 1. April 2017)
+vom 27. November 2009 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes
@@ -171,6 +171,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 3
 
@@ -181,6 +182,7 @@ Beschlussdatum
 17.11.2015
 22.11.2016
 14.03.2017
+21.11.2017
 11.11.2014
 11.11.2014
 
@@ -191,12 +193,14 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.04.2017
+01.01.2018
 01.01.2015
 01.01.2015
 
 Änderung
 Erstfassung
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -211,6 +215,7 @@ G 2014 374
 G 2015 329
 G 2016-53
 G 2017-049
+G 2017-106
 G 2014 374
 G 2014 374
 
@@ -228,6 +233,7 @@ Beschlussdatum
 17.11.2015
 22.11.2016
 14.03.2017
+21.11.2017
 
 Inkrafttreten
 01.01.2010
@@ -238,6 +244,7 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.04.2017
+01.01.2018
 
 Element
 Erlass
@@ -248,10 +255,12 @@ Anhang 3
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderung
 Erstfassung
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -268,12 +277,14 @@ G 2014 374
 G 2015 329
 G 2016-53
 G 2017-049
+G 2017-106
 
-Nr. 25a_A1
+Nr. 25a-A1
 
 1
+
 Anhang 1
-(Stand 01.04.2017)
+(Stand 01.01.2018)
 
 Zugriffsberechtigungen kantonale Einwohnerplattform
 (§ 9 Registergesetz; § 4 Registerverordnung)
@@ -763,9 +774,9 @@ X
 
 X = Berechtigung
 
-2
+Nr. 25a-A1
 
-Nr. 25a_A1
+2
 
 A1-2 Ereignisgruppen
 Ereignisgruppen
@@ -841,7 +852,7 @@ Spezial
 
 Konfessionswechsel
 
-Nr. 25a_A1
+Nr. 25a-A1
 
 3
 
@@ -921,7 +932,7 @@ Kindes- und Erwachsenenschutzbehörden
 
 M2
 
-–
+X
 
 X
 
@@ -975,6 +986,10 @@ M1
 
 X
 
+X
+
+X
+
 A, B, C,
 D, E, G
 
@@ -987,14 +1002,9 @@ X
 X
 
 Lustat Statistik Luzern
-
 Zentrale Statistikstelle und registerführende Stelle
 
 Gemeinden
-
-X
-
-X
 
 Departemente/Dienststellen (DS)/Abteilungen/öffentlich-rechtliche Anstalten
 Bau-, Umwelt- und Wirtschaftsdepartement
@@ -1048,11 +1058,15 @@ X
 
 –
 
-X
+KT
 
 X
 
 X
+
+X
+
+DS Gymnasialbildung
 
 M2
 
@@ -1107,19 +1121,12 @@ B bis F
 
 KT
 
-DS Gymnasialbildung
-
-KT
-
 X
 
 X
 
 X
 
-Bildungs- und Kulturdepartement
-
-Finanzdepartement
 DS Finanzen
 
 M5
@@ -1252,7 +1259,7 @@ M4
 
 KT
 
-–
+X
 
 –
 
@@ -1286,7 +1293,7 @@ M6
 
 –
 
-B, C, D
+B, C, D, E
 A, B, D,
 E, F
 B, E
@@ -1600,6 +1607,7 @@ X
 –
 
 DS Handelsregister und Staatsarchiv: Handelsregister
+Staatsanwaltschaft
 
 M5
 M2
@@ -1629,7 +1637,6 @@ X
 X
 
 Gebäudeversicherung Luzern
-Gerichte
 
 M7
 
@@ -1689,15 +1696,19 @@ X
 
 –
 
+Bildungs- und Kulturdepartement
+
+Finanzdepartement
+
 Gesundheits- und Sozialdepartement
 
 Justiz- und Sicherheitsdepartement
 
-Staatsanwaltschaft
+Gerichte
+
+Nr. 25a-A1
 
 4
-
-Nr. 25a_A1
 
 Grundbuchämter, Leitung Gruppe Grundbuch
 
