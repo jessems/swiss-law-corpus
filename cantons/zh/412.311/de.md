@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/127542/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/127544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ tung der Gemeinde. Er liegt zwischen den Werten 100 für die tiefste
 soziale Belastung und 120 für die höchste soziale Belastung und wird
 auf eine Stelle nach dem Komma berechnet.
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 1
 
@@ -127,7 +127,7 @@ mehrklassigen Klassen, die zumindest teilweise aus solchen Klassen gebildet werd
 h. den zusätzlichen Mittelbedarf aufgrund des erhöhten Ferienanspruchs für Lehrpersonen vom Beginn des Schuljahres an, in
 dem sie das 50. Altersjahr vollenden.
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 3
 
@@ -210,7 +210,7 @@ Schulleiter können nicht zur Erhöhung ihres Pensums verpflichtet werden.
 personen
 2 Der Beschäftigungsgrad einer Lehrperson bestimmt die zu leistende Arbeitszeit.
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 5
 
@@ -314,7 +314,7 @@ auf das nächste
 b. die Lehrperson in Bezug auf die Tätigkeitsbereiche gemäss §§ 10 a Schuljahr
 und 10 b ausserordentliche, nicht vorgesehene Leistungen erbringen muss und darüber die Schulleitung innert zweier Wochen informiert hat.
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 7
 
@@ -402,7 +402,7 @@ ab dem vollendeten 22. (Kindergartenstufe), dem vollendeten 23. (Primarstufe) od
 schriftlichen Nachweis wie folgt angerechnet24
 a. zu 100%: Unterrichtstätigkeiten in Klassen und als Förderlehrpersonen sowie Schulleitungstätigkeit an der Volksschule, an Privatschulen gemäss § 68 VSG4, an Sonderschulen oder in Sonderschulheimen,
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 9
 
@@ -482,7 +482,7 @@ teilweise vergüten.31
 3 Es bestimmt die Ansätze; es kann Spesen pauschal abgelten.31
 4 Bei freiwilligen Weiterbildungsveranstaltungen kann die Schulpflege13 die Spesen vergüten.
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 11
 
@@ -572,7 +572,7 @@ die Schulpflege von der Stellvertretung absehen, insbesondere bei
 Aussenwachtschulen oder nicht in eine Schulanlage integrierten Kindergärten.
 4 Die Gemeinde sorgt unverzüglich für einen Ersatz.
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 13
 
@@ -659,7 +659,7 @@ Urlaub
 2 Für die Bewilligung von unbezahltem Urlaub ist die Schulpflege
 zuständig.
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 15
 
@@ -742,7 +742,7 @@ der bisherigen Altersentlastung. Bei Änderung des Beschäftigungsgrads entfäll
 treten am 1. Januar 2001 in Kraft.
 4 Die Lehrerbesoldungsverordnung vom 5. März 1986 wird mit Ausnahme von § 33, der bis 15. August 2009 in Kraft bleibt, aufgehoben.17
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 17
 
@@ -813,7 +813,7 @@ Lohneinstufung übernommen. Die weitere Lohnentwicklung wird ausgesetzt, bis die
 3 Hat die Gemeinde eine Lehrperson gegenüber den kantonalen
 Vorgaben betragsmässig tiefer eingestuft, wird die Lehrperson gemäss
 den kantonalen Vorgaben eingestuft.
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 19
 
@@ -859,7 +859,6 @@ Lehrpersonalverordnung (LPVO)
 (OS 71, 79)
 Bei einer Anstellung an Regelklassen der Kindergartenstufe vor
 Inkraftsetzung der Änderung vom 18. März 2015 der Lehrpersonalverordnung wird der Beschäftigungsgrad für das erste nach deren Inkraftsetzung fällige Dienstaltersgeschenk zu 87% berücksichtigt.
-
 1
 
 OS 56, 309.
@@ -896,20 +895,20 @@ Kraft seit 16. August 2009.
 seit 1. Januar 2011.
 22 Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 882; ABl 2010, 2623). In Kraft
 seit 1. Januar 2011.
+23 Eingefügt durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In
+Kraft seit 1. Mai 2011.
 2
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 21
 
 412.311
-23
+24
 
 Lehrpersonalverordnung (LPVO)
 
-Eingefügt durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In
-Kraft seit 1. Mai 2011.
-24 Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In
+Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In
 Kraft seit 1. Mai 2011.
 25 Eingefügt durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In
 Kraft seit 1. August 2011.
@@ -950,6 +949,8 @@ seit 1. August 2017.
 seit 1. August 2017.
 44 Aufgehoben durch RRB vom 18. März 2015 (OS 71, 79; ABl 2015-03-27). In
 Kraft seit 1. August 2017.
+45 Fassung gemäss RRB vom 1. November 2017 (OS 73, 20; ABl 2017-11-10). In
+Kraft seit 1. Januar 2018.
 
 22
 
@@ -957,7 +958,7 @@ Kraft seit 1. August 2017.
 
 Lehrpersonalverordnung (LPVO)
 
-Anhang zur Lehrpersonalverordnung
+Anhang zur Lehrpersonalverordnung45
 A. Lohnskala (§§ 14–29 d)43
 
 2. Lohnmaximum
@@ -966,7 +967,7 @@ A. Lohnskala (§§ 14–29 d)43
 
 Anlaufstufen
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 Stufe
 
@@ -1010,117 +1011,117 @@ in Franken
 2
 1
 
-136 402
-135 057
-133 711
-132 367
-131 022
-129 675
-128 329
-126 983
-125 635
-124 291
-122 946
-121 598
-120 252
-118 907
-117 559
-116 214
-114 868
-112 522
-109 380
-106 240
-103 097
-99 956
-96 818
-94 469
-91 327
-88 185
-85 047
+137 084
+135 732
+134 380
+133 029
+131 677
+130 323
+128 971
+127 618
+126 263
+124 912
+123 561
+122 206
+120 853
+119 502
+118 147
+116 795
+115 442
+113 085
+109 927
+106 771
+103 612
+100 456
+97 302
+94 941
+91 784
+88 626
+85 472
 
-145 735
-144 296
-142 858
-141 420
-139 980
-138 542
-137 106
-135 667
-134 228
-132 791
-131 351
-129 913
-128 474
-127 039
-125 600
-124 162
-122 723
-119 366
-116 010
-112 655
-110 095
-106 739
-103 382
-100 028
-96 672
-94 109
-90 754
+146 464
+145 017
+143 572
+142 127
+140 680
+139 235
+137 792
+136 345
+134 899
+133 455
+132 008
+130 563
+129 116
+127 674
+126 228
+124 783
+123 337
+119 963
+116 590
+113 218
+110 645
+107 273
+103 899
+100 528
+97 155
+94 580
+91 208
 
-155 881
-154 343
-152 806
-151 268
-149 730
-148 190
-146 652
-145 114
-143 573
-142 036
-140 498
-138 960
-137 422
-135 883
-134 346
-132 808
-131 270
-127 680
-124 089
-120 499
-116 911
-113 322
-110 527
-106 936
-103 350
-99 758
-96 168
+156 660
+155 115
+153 570
+152 024
+150 479
+148 931
+147 385
+145 840
+144 291
+142 746
+141 200
+139 655
+138 109
+136 562
+135 018
+133 472
+131 926
+128 318
+124 709
+121 102
+117 496
+113 889
+111 080
+107 471
+103 867
+100 257
+96 649
 
-166 892
-165 244
-163 596
-161 949
-160 302
-158 657
-157 010
-155 362
-153 714
-152 068
-150 421
-148 774
-147 127
-145 482
-143 834
-142 186
-140 538
-136 697
-132 852
-129 011
-125 169
-121 325
-117 482
-113 641
-110 590
-106 749
-102 905
+167 726
+166 070
+164 414
+162 759
+161 104
+159 450
+157 795
+156 139
+154 483
+152 828
+151 173
+149 518
+147 863
+146 209
+144 553
+142 897
+141 241
+137 380
+133 516
+129 656
+125 795
+121 932
+118 069
+114 209
+111 143
+107 283
+103 420
 
 23
 
@@ -1132,7 +1133,7 @@ B.36
 
 C. Vikariate, Lektionenansatz29
 1 Vikarinnen und Vikare mit Lehrdiplom erhalten bei einem Ferienanspruch ab Beginn des Schuljahres, in dem sie das 21. Altersjahr
-vollenden, folgenden Lohn:43
+vollenden, folgenden Lohn:45
 
 Anstellung
 
@@ -1163,22 +1164,22 @@ in Schulischer Heilpädagogik
 Lohn pro Unterrichtslektion
 in Franken
 
-83.98
-81.80
-87.29
+84.40
+82.21
+87.73
 
-87.29
-87.29
+87.73
+87.73
 
-87.29
+87.73
 
-92.50
-92.50
-92.50
+92.96
+92.96
+92.96
 
-92.50
+92.96
 
-98.98
+99.47
 
 Lehrpersonalverordnung (LPVO)
 
@@ -1194,6 +1195,6 @@ c. zu 80% in den übrigen Fällen.
 
 D.27
 
-1. 7. 17 - 97
+1. 4. 18 - 100
 
 25
