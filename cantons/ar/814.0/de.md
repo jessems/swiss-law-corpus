@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "814.0"
 title: "Gesetz über die Einführung der Bundesgesetze über den Umweltschutz und über den Schutz der Gewässer"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/814.0/versions/1050/show_as_json"
+version: "2018-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/814.0/versions/1247/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2454"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einführung der Bundesgesetze über den Umweltschutz und üb
 
 (Umwelt- und Gewässerschutzgesetz; UGsG)
 
-vom 16.02.2004 (Stand 01.01.2016)
+vom 16.02.2004 (Stand 01.01.2018)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -71,7 +71,7 @@ beschliesst:
 
 <sup>4</sup> Er kann im Rahmen seiner Finanzkompetenzen den Entscheid über die Gewährung von Kantonsbeiträgen nach diesem Gesetz[^3] an das Departement Bau und Volkswirtschaft delegieren. \*
 
-<sup>5</sup> Der Regierungsrat vereinbart mit dem Bund mehrjährige Programmvereinbarungen im Bereich von Lärm- und Schallschutzmassnahmen bei Sanierungenvon Strassen. Beträgt der Kantonsanteil an den Programmmkosten mehr als 1,2 Mio. Franken, ist die Genehmigung des Kantonsrates erforderlich. \*
+<sup>5</sup> Der Regierungsrat vereinbart mit dem Bund mehrjährige Programmvereinbarungen im Bereich von Lärm- und Schallschutzmassnahmen bei Sanierungen von Strassen. Beträgt der Kantonsanteil an den Programmkosten mehr als 1,2 Mio. Franken, ist die Genehmigung des Kantonsrates erforderlich. \*
 
 <sup>6</sup> Er kann bei einer ausserordentlich hohen Luftbelastung zeitlich begrenzte Massnahmen anordnen. \*
 
@@ -665,7 +665,7 @@ bemessen. Für wirksame Retentionsmassnahmen werden Reduktionen der Gebühren ge
 
 <sup>1</sup> Wird eine gestützt auf die eidgenössische oder kantonale Umwelt- und Gewässerschutzgesetzgebung erlassene Verfügung nicht befolgt, kann die zuständige Behörde die erforderlichen Massnahmen auf Kosten der Pflichtigen ergreifen oder von Dritten durchführen lassen.
 
-<sup>2</sup> Für die Kosten der Ersatzvornahme besteht ohne Eintragung im Grundbuch ein Grundpfandrecht, das allen eingetragenen Belastungen vorgeht.
+<sup>2</sup> Für die Kosten der Ersatzvornahme besteht ohne Eintragung im Grundbuch ein Grundpfandrecht, das allen eingetragenen Belastungen vorgeht. Pfandrechte im Betrag von über 1'000 Franken stehen unter dem Vorbehalt des Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2 ZGB. \*
 
 <sup>3</sup> Wenn nicht Gefahr im Verzug liegt, muss die Ersatzvornahme unter Ansetzung einer angemessenen Frist und unter Angabe der zu erwartenden Kosten angedroht werden.
 
@@ -763,6 +763,7 @@ Lf. Nr. / Abl. 913
 | 11.05.2015 | 01.01.2016 | Art. 82 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 86 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 86 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 20.03.2017 | 01.01.2018 | Art. 83 Abs. 2 | geändert | 1334 / 2017, S. 325 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -802,6 +803,7 @@ Lf. Nr. / Abl. 913
 | Art. 77 | 05.05.2008 | 01.01.2009 | aufgehoben | 1087 / 2007, S. 1280; 2008, S. 395 |
 | Art. 78 | 05.05.2008 | 01.01.2009 | aufgehoben | 1087 / 2007, S. 1280; 2008, S. 395 |
 | Art. 82 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 83 Abs. 2 | 20.03.2017 | 01.01.2018 | geändert | 1334 / 2017, S. 325 |
 | Art. 85 Abs. 1 | 26.06.2006 | 01.01.2007 | geändert | 950 / 2006, S. 541 |
 | Art. 85 Abs. 3 | 26.06.2006 | 01.01.2007 | geändert | 950 / 2006, S. 541 |
 | Art. 85 Abs. 4 | 26.06.2006 | 01.01.2007 | aufgehoben | 950 / 2006, S. 541 |
