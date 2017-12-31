@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2017-04-15"
-source: "https://www.lexfind.ch/tolv/174202/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/174203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ vu l'ordonnance fédérale sur la protection contre le bruit, du 15 décembre 19
 vu l'ordonnance fédérale sur la protection contre les nuisances sonores et les rayons laser lors de manifestations, du 28 février 2007 (ci-après : l'ordonnance son et laser);
 vu la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015; (20)
 vu les articles 18 et 19 de la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997 (ci-après : la loi cantonale);
-vu le règlement concernant la tranquillité publique, du 8 août 1956;
+vu le règlement sur la salubrité et la tranquillité publiques, du 20 décembre 2017; (23)
 vu le règlement sur les chantiers, du 30 juillet 1958, (12)
 arrête :
 
@@ -183,8 +183,8 @@ Chapitre V Appareils et machines mobiles
 Art. 16 Protection contre le bruit des machines mobiles
 1 L’office des autorisations de construire prend toutes les décisions nécessaires à l'exécution de l'OPB lorsqu'il s'agit de nuisances sonores et de vibrations produites par des
 chantiers.(18)
-2 Le service spécialisé (12) est l'autorité compétente pour l'exécution de l'OPB (12) lorsqu'il s'agit de nuisances sonores et de vibrations produites par d'autres machines mobiles. Il
-octroie notamment les dérogations exceptionnelles en matière d'utilisation des souffleuses à feuilles selon le règlement concernant la tranquillité publique(11), du 8 août 1956.
+2 Le service spécialisé est l'autorité compétente pour l'exécution de l'OPB lorsqu'il s'agit de nuisances sonores et de vibrations produites par d'autres machines mobiles. Il octroie
+notamment les dérogations exceptionnelles en matière d'utilisation des souffleuses à feuilles selon le règlement sur la salubrité et la tranquillité publiques, du 20 décembre 2017. (23)
 3 Le service cantonal des véhicules ainsi que les services de gendarmerie (22) prennent les mesures découlant de la limitation du bruit excessif des véhicules à moteur qui a une origine
 technique ou qui relève du comportement inapproprié du conducteur.(16)
 
@@ -239,6 +239,41 @@ vigueur
 12.02.2003
 
 20.02.2003
+
+1. n. : 7/3g, (d. : 9/2 >> 9/3) 9/2; n.t. : 4/1g
+2. n.t. : rectification selon 7C/1, B 2 05 (4, 5, 6, 12, 14, 17)
+3. n.t. : 8/1
+4. n.t. : 3°cons., 7/3d, 7/3e
+5. n.t. : rectification selon 7C/1, B 2 05 (4/1, 6/2c, 6/3a, 6/3b, 6/3c, 6/3d, 6/3e, 6/3g, 6/4, 7/3a, 7/3b, 7/3f, 7/4, 8/2, 9/1, 9/2, 10/1, 10/4, 12/1, 13, 14/1, 15/3, 15/4, 16/1,
+16/2, 16/3, 17/2, 17/3)
+6. n.t. : rectification selon 7C/1, B 2 05 (4/1, 4/2, 5, 12/2, 17/1)
+7. n.t. : rectification selon 7C/1, B 2 05 (7/3f)
+8. n. : 20/3; n.t. : 7/3c, 10/3, 15/1; a. : 10/4
+9. n.t. : rectification selon 7C/1, B 2 05 (21 (note), 21/1)
+10. n.t. : 6/3c; a. : 6/3e (d. : 6/3g-k >> 6/3e-i)
+11. n.t. : rectification selon 7C/1, B 2 05 (7/3b, 7/4, 10/1, 12/1, 13, 16/1, 16/2, 17/1)
+12. n. : 6/5, 14/4, 15A, ( d. : 18/2 >> 18/3) 18/2, 19/2;
+n.t. : cons., 3, 4, 6/2b, 6/2c, 6/4, 7/2a, 7/4, 8/2, 12/2, 14/2, 15 (note), 15/1, 15/2, 15/3, 17 (note), 18/1, 21;
+a. : 6/3f ( d. : 6/3g-i >> 6/3f-h), 7/3c ( d. : 7/3d-g >> 7/3c-f), section 1 du chap. VII, section 2 du chap. VII;
+Remplacement de « service de protection contre le bruit et les rayonnements non ionisants » par « service spécialisé » : 6/3a, 7/3a, 9/1, 9/2, 10/3, 15/4, 16/2, 17/2,
+17/3;
+Remplacement de « ordonnance sur la protection contre le bruit » par « OPB » : 12/1, 13, 14/1, 16/1, 16/2
+(approbation par la Confédération
+le 20.02.2013)
+13. n.t. : Remplacement de « service de protection contre le bruit et les rayonnements non ionisants » par « service de l’air, du bruit et des rayonnements non
+ionisants » : 4 (note), 4/1
+14. n.t. : rectification selon 7C/1, B 2 05 (7/3e, 16/3)
+15. n. : 7/3g;
+n.t. : 4/2h, 7/2a, 15, 15A, 18/2;
+a. : 4/4 (d. : 4/5-6 >> 4/4-5), 20/3
+16. n.t. : 16/3
+17. n.t. : rectification selon 7C/1, B 2 05 (6/3b, 6/3e, 14/1, 17/1, 21/2)
+18. n. : (d. : 6/3d-h >> 6/3e-i) 6/3d;
+n.t. : 7/3b, 10/1, 12/1, 13, 16/1
+19. n.t. : 7/3
+20. n.t. : 5°cons., 3/2, 15A/1
+21. n.t. : 6/3h, 7/3e, 15A/3
+22. n.t. : rectification selon 7C/1, B 2 05 (16/3, 17/3)
 
 27.04.2005
 30.05.2006
@@ -296,38 +331,10 @@ vigueur
 01.07.2016
 15.04.2017
 
+23. n.t. : 7°cons., 16/2
+
+20.12.2017
+
+01.01.2018
+
 Modifications :
-1. n. : 7/3g, (d. : 9/2 >> 9/3) 9/2; n.t. : 4/1g
-2. n.t. : rectification selon 7C/1, B 2 05 (4, 5, 6, 12, 14, 17)
-3. n.t. : 8/1
-4. n.t. : 3°cons., 7/3d, 7/3e
-5. n.t. : rectification selon 7C/1, B 2 05 (4/1, 6/2c, 6/3a, 6/3b, 6/3c, 6/3d, 6/3e, 6/3g, 6/4, 7/3a, 7/3b, 7/3f, 7/4, 8/2, 9/1, 9/2, 10/1, 10/4, 12/1, 13, 14/1, 15/3, 15/4, 16/1,
-16/2, 16/3, 17/2, 17/3)
-6. n.t. : rectification selon 7C/1, B 2 05 (4/1, 4/2, 5, 12/2, 17/1)
-7. n.t. : rectification selon 7C/1, B 2 05 (7/3f)
-8. n. : 20/3; n.t. : 7/3c, 10/3, 15/1; a. : 10/4
-9. n.t. : rectification selon 7C/1, B 2 05 (21 (note), 21/1)
-10. n.t. : 6/3c; a. : 6/3e (d. : 6/3g-k >> 6/3e-i)
-11. n.t. : rectification selon 7C/1, B 2 05 (7/3b, 7/4, 10/1, 12/1, 13, 16/1, 16/2, 17/1)
-12. n. : 6/5, 14/4, 15A, ( d. : 18/2 >> 18/3) 18/2, 19/2;
-n.t. : cons., 3, 4, 6/2b, 6/2c, 6/4, 7/2a, 7/4, 8/2, 12/2, 14/2, 15 (note), 15/1, 15/2, 15/3, 17 (note), 18/1, 21;
-a. : 6/3f ( d. : 6/3g-i >> 6/3f-h), 7/3c ( d. : 7/3d-g >> 7/3c-f), section 1 du chap. VII, section 2 du chap. VII;
-Remplacement de « service de protection contre le bruit et les rayonnements non ionisants » par « service spécialisé » : 6/3a, 7/3a, 9/1, 9/2, 10/3, 15/4, 16/2, 17/2,
-17/3;
-Remplacement de « ordonnance sur la protection contre le bruit » par « OPB » : 12/1, 13, 14/1, 16/1, 16/2
-(approbation par la Confédération
-le 20.02.2013)
-13. n.t. : Remplacement de « service de protection contre le bruit et les rayonnements non ionisants » par « service de l’air, du bruit et des rayonnements non
-ionisants » : 4 (note), 4/1
-14. n.t. : rectification selon 7C/1, B 2 05 (7/3e, 16/3)
-15. n. : 7/3g;
-n.t. : 4/2h, 7/2a, 15, 15A, 18/2;
-a. : 4/4 (d. : 4/5-6 >> 4/4-5), 20/3
-16. n.t. : 16/3
-17. n.t. : rectification selon 7C/1, B 2 05 (6/3b, 6/3e, 14/1, 17/1, 21/2)
-18. n. : (d. : 6/3d-h >> 6/3e-i) 6/3d;
-n.t. : 7/3b, 10/1, 12/1, 13, 16/1
-19. n.t. : 7/3
-20. n.t. : 5°cons., 3/2, 15A/1
-21. n.t. : 6/3h, 7/3e, 15A/3
-22. n.t. : rectification selon 7C/1, B 2 05 (16/3, 17/3)
