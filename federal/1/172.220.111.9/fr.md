@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Ordonnance du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l'homme et à l'aide humanitaire (OPers-PDHH)"
 short: "OPers-PDHH"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le personnel affecté à la promotion de la paix,
 au renforcement des droits de l’homme et à
 l’aide humanitaire
 (OPers-PDHH)
-du 2 décembre 2005 (Etat le 1er janvier 2017)
+du 2 décembre 2005 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 37, al. 1, de la loi du 24 mars 2000 sur le personnel de la Confédération
@@ -229,91 +229,20 @@ Documents de voyage et de légitimation
 
 L’autorité compétente se charge, en collaboration avec le DFAE, de fournir les
 documents de voyage et de légitimation nécessaires à l’engagement.
-Art. 9
+Art. 916
 
-Attribution d’un grade pour une durée déterminée
+Remise d’un grade à titre temporaire
 
-Dans le cadre de leurs compétences, les départements peuvent attribuer à des personnes, pour la durée de leur engagement, les grades nécessaires à l’exercice de leur
-fonction.
-Art. 10
-
-Données personnelles
-
-1 L’autorité compétente établit un fichier électronique ou manuel pour la gestion de
-
-son personnel.
-2 Elle peut traiter les données suivantes:
-
-a.
-
-nom, prénom et date de naissance;
-
-b.
-
-lieu d’origine et nationalité;
-
-c.
-
-religion;
-
-d.
-
-état civil;
-
-e.
-
-numéro AVS;
-
-f.
-
-numéro du passeport;
-
-g.
-
-cursus professionnel et militaire;
-
-h.
-
-adresse du domicile et contact en cas d’urgence;
-
-i.
-
-données concernant les rapports de travail, en particulier le contrat de travail,
-le cahier des charges ou les décisions fondées sur une évaluation personnelle;
-
-j.
-
-qualifications établies par des organisations partenaires.
-
-3 Elle peut exploiter les fichiers informatisés comme un système fermé ne disposant
-
-d’aucune interface avec d’autres fichiers ou systèmes ou encore prévoir une interface avec le système System BV Plus au sens de l’art. 29, al. 3, de l’ordonnance du
-
-4
-
-Personnel affecté à la promotion de la paix,
-au renforcement des droits de l’homme et à l’aide humanitaire. O
-
-172.220.111.9
-
-3 juillet 2001 concernant la protection des données personnelles dans l’administration fédérale16.
-4 Elle peut aussi permettre à d’autres autorités compétentes de consulter des données
-
-personnelles en ligne et leur donner le droit d’introduire des données qui ne sont ni
-des données personnelles ni des profils de personnalité nécessitant une protection
-particulière.
-5 L’ordonnance du 3 juillet 2001 concernant la protection des données personnelles
-
-dans l’administration fédérale est applicable, en particulier ce qui concerne le droit
-d’accès et la rectification des données, la communication des données, les données
-concernant les candidats à un emploi, les fichiers du personnel exploités manuellement et les données relatives à la santé.
+L’attribution d’un grade pour une durée limitée à celle de l’engagement est régie par
+l’art. 75 de l’ordonnance du 22 novembre 2017 sur les obligations militaires17.
+Art. 1018
 Art. 11
 
 Examens médicaux
 
 Toute personne engagée doit remplir un questionnaire médical. Elle doit se faire
 examiner par un médecin et prendre des mesures de prévention et de traitement si le
-service médical de l’administration fédérale17 ou l’autorité compétente pour
+service médical de l’administration fédérale19 ou l’autorité compétente pour
 l’engagement le juge nécessaire.
 
 Chapitre 3
@@ -331,7 +260,28 @@ déterminée ou indéterminée.
 
 sont engagés pour une durée déterminée. Les rapports de service existants sont
 maintenus. Les parties fixent ensemble les conditions. Les dispositions de la présente ordonnance sont applicables à l’engagement des employés de la Confédération.
+16
+17
+18
+
+19
+
+4
+
+Nouvelle teneur selon le ch. II 1 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations
+militaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+RS 512.21
+Abrogé par le ch. II 3 de l’annexe 8 à l’O du 22 nov. 2017 concernant la protection des
+données personnelles du personnel de la Confédération, avec effet au 1er janv. 2018
+(RO 2017 7271).
+MedicalService (AeD)
+
+Personnel affecté à la promotion de la paix,
+au renforcement des droits de l’homme et à l’aide humanitaire. O
+
 Art. 13
+
+172.220.111.9
 
 Conditions particulières
 
@@ -340,21 +290,6 @@ Conditions particulières
 engagée ne soit pas suivie par des membres de sa famille lorsqu’elle est en mission.
 Elle tient compte à cet effet des conditions de vie et de travail ainsi que des possibilités de formation pour les enfants. La possibilité d’un regroupement familial doit
 être expressément mentionnée dans le contrat de travail.
-
-16
-
-17
-
-[RO 2001 2251, 2009 5101 art. 17. RO 2011 5589 art 42 al. 2]. Voir actuellement l’O du
-26 oct. 2011 concernant la protection des données personnelles du personnel de la Confédération (RS 172.220.111.4).
-MedicalService (AeD)
-
-5
-
-172.220.111.9
-
-Conseil fédéral et administration fédérale
-
 2 L’autorité compétente peut limiter le recrutement aux personnes de nationalité
 
 suisse si l’accomplissement de tâches impliquant l’exercice de la puissance publique
@@ -384,9 +319,8 @@ soumise à l’approbation du DFF.
 3 Le département compétent fait rapport chaque année au DFF sur le nombre de per-
 
 sonnes par classe de salaire.
-4 Les dispositions d’exécution sur les stagiaires du DFF sont applicables aux per-
+4 Les dispositions d’exécution sur les stagiaires du DFF sont applicables aux personnes qui sont engagées pour une durée déterminée et à des fins de formation.
 
-sonnes qui sont engagées pour une durée déterminée et à des fins de formation.
 Art. 15
 
 Fixation du salaire
@@ -402,7 +336,13 @@ compétente peut rétrocéder à ce dernier le salaire qu’elle toucherait, mai
 
 prévu sans qu’il y ait faute de la personne engagée, l’autorité compétente est habilitée à confier à la personne d’autres tâches jugées acceptables. Tout revenu provenant
 d’une autre activité lucrative exercée pendant cette période est imputé sur le salaire.
+
+5
+
+172.220.111.9
 Art. 16
+
+Conseil fédéral et administration fédérale
 
 Augmentations de salaire
 
@@ -412,21 +352,10 @@ salaire au plus tôt après une année d’engagement à moins qu’elle ne pren
 fonction affectée à une classe de salaire supérieure.
 2 Les augmentations de salaire ne doivent pas dépasser la progression du salaire
 
-correspondant à l’échelon d’évaluation 3 définie à l’art. 39, al. 3, OPers18. L’autorité
-18
-
-6
-
-RS 172.220.111.3
-
-Personnel affecté à la promotion de la paix,
-au renforcement des droits de l’homme et à l’aide humanitaire. O
-
-172.220.111.9
-
+correspondant à l’échelon d’évaluation 3 définie à l’art. 39, al. 3, OPers20. L’autorité
 compétente peut déroger à cette règle si la personne engagée assume une fonction
 affectée à une classe de salaire supérieure et que son salaire soit trop bas, compte
-tenu de la valeur de la fonction.19
+tenu de la valeur de la fonction.21
 3 Pour les employés de la Confédération visés à l’art. 12, al. 2, une augmentation de
 
 salaire selon l’al. 2 n’est accordée que si l’engagement se prolonge au-delà de la
@@ -465,7 +394,22 @@ par mois.
 4 Il fait rapport chaque année au DFF sur le montant des indemnités d’engagement
 
 allouées par lieu d’affectation.
+
+20
+21
+
+6
+
+RS 172.220.111.3
+Nouvelle teneur selon le ch. I 5 de l’O du 5 nov. 2008 sur l’optimisation du système
+salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
+
+Personnel affecté à la promotion de la paix,
+au renforcement des droits de l’homme et à l’aide humanitaire. O
+
 Art. 19
+
+172.220.111.9
 
 Indemnité de risques
 
@@ -479,29 +423,19 @@ mois.
 3 Il fait rapport chaque année au DFF sur le montant des indemnités de risques
 
 allouées par lieu d’affectation.
-19
-
-Nouvelle teneur selon le ch. I 5 de l’O du 5 nov. 2008 sur l’optimisation du système
-salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
-
-7
-
-172.220.111.9
 Art. 20
-
-Conseil fédéral et administration fédérale
 
 Indemnités versées par des tiers
 
 Si un Etat, une organisation internationale ou des tiers versent des indemnités,
 l’autorité compétente doit en être immédiatement avisée. Ces indemnités sont imputées sur les primes et allocations versées en vertu de la présente ordonnance et des
-art. 44 et 51 de l’OPers20.
+art. 44 et 51 de l’OPers22.
 
 Section 3
 
 Prestations sociales
 
-Art. 2121
+Art. 2123
 
 Caisse de pensions
 
@@ -509,7 +443,7 @@ Caisse de pensions
 
 la Caisse fédérale de pensions PUBLICA selon les dispositions du règlement de
 prévoyance du 15 juin 2007 pour les employés et les bénéficiaires de rente de la
-Caisse de prévoyance de la Confédération22.
+Caisse de prévoyance de la Confédération24.
 2 Si le salaire annuel déterminant d’une personne personne employée par la Confé-
 
 dération change, en raison de son engagement, le montant assuré est nouvellement
@@ -523,35 +457,34 @@ qu’elle devrait verser à PUBLICA pour cette personne.
 
 indemnités versées par des tiers selon l’art. 20 ne sont pas assurées par
 PUBLICA.
-Art. 22
-
-Assurances
-
-1 La personne engagée est assurée contre la maladie, les accidents et l’invalidité
-
-conformément à la loi fédérale du 19 juin 1992 sur l’assurance militaire23.
-2 Le DFAE coordonne, en entente avec le DFF, la conclusion d’éventuelles assuran-
-
-ces complémentaires couvrant les frais médicaux, l’invalidité et le décès qui vont
-au-delà des prestations de l’assurance militaire.
-
-20
-21
 
 22
 23
 
-8
+24
 
 RS 172.220.111.3
 Nouvelle teneur selon le ch. II 4 de l’O du 21 mai 2008 modifiant le droit fédéral à la
 suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
 1er juil. 2008 (RO 2008 2181).
 RS 172.220.141.1.
-RS 833.1
 
-Personnel affecté à la promotion de la paix,
-au renforcement des droits de l’homme et à l’aide humanitaire. O
+7
+
+172.220.111.9
+Art. 22
+
+Conseil fédéral et administration fédérale
+
+Assurances
+
+1 La personne engagée est assurée contre la maladie, les accidents et l’invalidité
+
+conformément à la loi fédérale du 19 juin 1992 sur l’assurance militaire25.
+2 Le DFAE coordonne, en entente avec le DFF, la conclusion d’éventuelles assuran-
+
+ces complémentaires couvrant les frais médicaux, l’invalidité et le décès qui vont
+au-delà des prestations de l’assurance militaire.
 
 Section 4
 
@@ -560,8 +493,6 @@ Temps de travail, vacances, congés
 Art. 23
 
 Temps de travail
-
-172.220.111.9
 
 Le temps de travail et le tableau de service sont fixés en fonction des besoins de
 l’engagement. Le tableau de service est établi sur place par l’autorité compétente
@@ -602,6 +533,17 @@ une nouvelle prétention ou que l’engagement a pris fin.
 4 L’autorité compétente prend en charge les frais du voyage de vacances jusqu’à
 
 concurrence de l’arrangement le plus avantageux en classe économique pour le
+25
+
+8
+
+RS 833.1
+
+Personnel affecté à la promotion de la paix,
+au renforcement des droits de l’homme et à l’aide humanitaire. O
+
+172.220.111.9
+
 voyage direct entre le lieu d’affectation et le pays de domicile ou d’origine.
 L’art. 29, al. 3, est réservé.
 5 Les membres de la famille de la personne engagée ont droit à un voyage de vacan-
@@ -613,12 +555,6 @@ au lieu d’affectation.
 
 sieurs voyages de vacances payés, le droit aux voyages de vacances payés est réduit
 en conséquence.
-9
-
-172.220.111.9
-
-Conseil fédéral et administration fédérale
-
 7 En lieu et place d’un voyage de vacances payé auquel a droit la personne engagée,
 
 l’autorité compétente peut prendre en charge les frais du voyage de visite d’un
@@ -676,16 +612,17 @@ Voyages de congé
 engagée dans les cas prévus à l’art. 26, let. c à e et g. Dans la mesure où le contrat de
 travail mentionne expressément le regroupement familial au lieu d’affectation, les
 frais de voyage dûment attestés de la personne accompagnante et des enfants peuvent être remboursés.
+9
+
+172.220.111.9
+
+Conseil fédéral et administration fédérale
+
 2 L’autorité compétente peut, en cas de congé de la personne engagée visé à l’art. 26,
 
 let. h, lui rembourser les frais de voyage vers un lieu de repos qu’elle, l’autorité, a
 choisi.
 3 Pour le calcul des frais de voyage, l’art. 25, al. 4, est applicable par analogie.
-
-10
-
-Personnel affecté à la promotion de la paix,
-au renforcement des droits de l’homme et à l’aide humanitaire. O
 
 Section 5
 
@@ -694,8 +631,6 @@ Autres prestations de l’employeur
 Art. 28
 
 Equipement personnel
-
-172.220.111.9
 
 1 L’autorité compétente désigne l’équipement que la Confédération met à la disposi-
 
@@ -709,7 +644,7 @@ Frais de voyage
 1 L’autorité compétente assume les frais des trajets d’aller et de retour directs. Ces
 
 frais sont calculés conformément aux art. 45, 46 et 47, al. 1 et 2, de l’ordonnance du
-DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération (O-OPers)24.25
+DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération (O-OPers)26.27
 2 Si les frais effectifs, y compris les nuitées et les repas, d’un voyage effectué, avec
 
 autorisation, en véhicule privé sont supérieurs à ceux d’un vol direct, l’autorité compétente rembourse au maximum le prix du billet d’avion conformément à l’al. 1.
@@ -740,24 +675,24 @@ Frais d’hébergement et de repas
 1 L’autorité compétente peut rembourser en partie ou en totalité les frais effectifs
 
 d’un hébergement raisonnable et adapté sur place.
-2 Les frais d’hébergement dans un hôtel ne sont payés que durant les 60 premiers
+26
+27
 
-jours de l’engagement. Il peut être dérogé à ce principe pour des raisons de sécurité
-ou lorsque les circonstances l’exigent.
-
-24
-25
+10
 
 RS 172.220.111.31
 Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1631).
 
-11
+Personnel affecté à la promotion de la paix,
+au renforcement des droits de l’homme et à l’aide humanitaire. O
 
 172.220.111.9
 
-Conseil fédéral et administration fédérale
+2 Les frais d’hébergement dans un hôtel ne sont payés que durant les 60 premiers
 
+jours de l’engagement. Il peut être dérogé à ce principe pour des raisons de sécurité
+ou lorsque les circonstances l’exigent.
 3 L’autorité compétente peut verser une indemnité journalière pour les repas qui cor-
 
 responde aux prix locaux en usage. Elle peut la réduire après 60 jours d’engagement.
@@ -777,10 +712,10 @@ Frais de formation des enfants
 1 L’autorité compétente assume les frais effectifs de la formation des enfants jusqu’à
 
 un montant maximal de 24 000 francs par année et par enfant à condition que le
-contrat de travail mentionne expressément le regroupement familial et qu’une allocation familiale selon l’art. 51 OPers26 soit versée.27
+contrat de travail mentionne expressément le regroupement familial et qu’une allocation familiale selon l’art. 51 OPers28 soit versée.29
 2 Les art. 128 et 129 de l’ordonnance du DFAE du 20 septembre 2002 concernant
 
-l’ordonnance sur le personnel de la Confédération (OPers-DFAE)28 sont applicables
+l’ordonnance sur le personnel de la Confédération (OPers-DFAE)30 sont applicables
 par analogie.
 Art. 34
 
@@ -799,18 +734,13 @@ Autres indemnités
 sans qu’il y ait faute de la personne engagée, une indemnité de 5000 francs au
 maximum peut lui être accordée dans la mesure où le dommage n’est pas couvert
 par l’assurance militaire, une assurance privée, ni une tiers personne responsable.
-2 …29
+2 …31
 3 L’autorité compétente peut, sur demande, verser aux indépendants une indemnité
 
-pour les frais de bureaux ou de cabinet qui continuent à courir pendant leur engagement s’ils sont dûment attestés. Elle en fixe, dans le cas d’espèce, le montant mensuel. Celui-ci ne peut être supérieur à 5000 francs et n’est versé que pendant une
-année.
-
-26
-27
-28
+pour les frais de bureaux ou de cabinet qui continuent à courir pendant leur engage28
 29
-
-12
+30
+31
 
 RS 172.220.111.3
 Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
@@ -819,12 +749,15 @@ RS 172.220.111.343.3
 Abrogé par le ch. III 2 de l’O du 2 déc. 2016, avec effet au 1er janv. 2017
 (RO 2016 4507).
 
-Personnel affecté à la promotion de la paix,
-au renforcement des droits de l’homme et à l’aide humanitaire. O
-
-Art. 36
+11
 
 172.220.111.9
+
+Conseil fédéral et administration fédérale
+
+ment s’ils sont dûment attestés. Elle en fixe, dans le cas d’espèce, le montant mensuel. Celui-ci ne peut être supérieur à 5000 francs et n’est versé que pendant une
+année.
+Art. 36
 
 Dédommagements de tiers
 
@@ -843,8 +776,8 @@ Responsabilité
 La responsabilité découlant d’un dommage et la responsabilité pénale sont régies,
 pour le personnel engagé dans des actions militaires, par la loi fédérale du 3 février
 1995 sur l’armée et l’administration militaire et par le code pénal militaire du 13 juin
-192730; pour tous les autres engagements, elles sont régies par la loi du 14 mars
-1958 sur la responsabilité31.
+192732; pour tous les autres engagements, elles sont régies par la loi du 14 mars
+1958 sur la responsabilité33.
 Art. 38
 
 Secret de fonction
@@ -864,8 +797,10 @@ Taxe d’exemption de l’obligation de servir
 En cas d’engagement militaire, l’autorité compétente prend à sa charge le paiement
 de la taxe d’exemption de l’obligation de servir des personnes non astreintes au service militaire pour:
 
-30
-31
+32
+33
+
+12
 
 a.
 
@@ -879,11 +814,8 @@ ininterrompu de six à douze mois.
 RS 321.0
 RS 170.32
 
-13
-
-172.220.111.9
-
-Conseil fédéral et administration fédérale
+Personnel affecté à la promotion de la paix,
+au renforcement des droits de l’homme et à l’aide humanitaire. O
 
 Chapitre 6
 
@@ -893,6 +825,8 @@ Art. 40
 
 Exécution
 
+172.220.111.9
+
 Les départements compétents édictent les dispositions d’exécution dans leur
 domaine de compétence et appliquent la présente ordonnance.
 Art. 41
@@ -900,12 +834,12 @@ Art. 41
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 avril 1996 sur l’engagement de personnel dans des actions de
-maintien de la paix et de bons offices32 est abrogée.
+maintien de la paix et de bons offices34 est abrogée.
 Art. 42
 
 Modification du droit en vigueur
 
-…33
+…35
 Art. 43
 
 Dispositions transitoires
@@ -929,18 +863,17 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-32
-33
-
-14
+34
+35
 
 [RO 1996 1343, 1999 2449, 2001 121]
 Les mod. peuvent être consultées au RO 2005 5607.
 
-Personnel affecté à la promotion de la paix,
-au renforcement des droits de l’homme et à l’aide humanitaire. O
+13
 
 172.220.111.9
+
+Conseil fédéral et administration fédérale
 
 Annexe 1
 (art. 30, al. 3)
@@ -954,6 +887,8 @@ ou
 
 Par enfant
 ou
+
+14
 
 Jusqu’à 3 mois
 
@@ -1019,11 +954,10 @@ terrestre
 + 50 kg de fret
 aérien
 
-15
-
 172.220.111.9
 
-Conseil fédéral et administration fédérale
+Personnel affecté à la promotion de la paix,
+au renforcement des droits de l’homme et à l’aide humanitaire. O
 
 Pays d’affectation – Pays d’origine ou pays d’affectation –
 Pays d’affectation
@@ -1034,8 +968,6 @@ ou
 
 Par enfant
 ou
-
-16
 
 Jusqu’à 3 mois
 
@@ -1100,10 +1032,11 @@ terrestre
 + 50 kg de fret
 aérien
 
-Personnel affecté à la promotion de la paix,
-au renforcement des droits de l’homme et à l’aide humanitaire. O
+15
 
 172.220.111.9
+
+Conseil fédéral et administration fédérale
 
 Annexe 2
 (art. 14, al. 2)
@@ -1136,15 +1069,15 @@ Bande de fonction 4
 Classes de salaire de référence 18–21
 Employés possédant la formation et l’expérience requises ainsi qu’une formation ad
 hoc, à qui sont confiées des fonctions techniques ou de conduite dans le domaine
+militaire, scientifique, technique, logistique ou administratif qu’ils remplissent de
+façon indépendante dans un environnement international.
+16
 
-17
+Personnel affecté à la promotion de la paix,
+au renforcement des droits de l’homme et à l’aide humanitaire. O
 
 172.220.111.9
 
-Conseil fédéral et administration fédérale
-
-militaire, scientifique, technique, logistique ou administratif qu’ils remplissent de
-façon indépendante dans un environnement international.
 Entrent par exemple dans cette bande de fonction les catégories de personnel suivantes: observateurs/trices électoraux/ales, conseillers/ères en matière de police,
 experts/es des douanes, superviseurs/ses de déminage 1, officiers de réparation, officiers automobilistes.
 
@@ -1173,12 +1106,11 @@ Entrent par exemple dans cette bande de fonction les catégories de personnel su
 de promotion de la paix, experts/es en médiation et en gestion des conflits, coordinateurs/trices de l’aide humanitaire, scientifiques, experts/es en réforme de la police,
 experts/tes en matière de police, chef/fes de police, experts/tes des douanes, commandant/e de la Swisscoy, commandant/e suppléant/e de la Swisscoy, médecin-chef.
 
-18
-
-Personnel affecté à la promotion de la paix,
-au renforcement des droits de l’homme et à l’aide humanitaire. O
+17
 
 172.220.111.9
+
+Conseil fédéral et administration fédérale
 
 Bande de fonction 7
 Classes de salaire de référence 30–31
@@ -1187,10 +1119,4 @@ formation ad hoc et ayant prouvé leurs compétences techniques et de direction,
 est confiée la responsabilité politique, technique, en matière de personnel et d’organisation, d’un grand domaine important dans une organisation ou une mission internationale, ou qui interviennent en qualité de spécialistes hautement qualifiés reconnus au niveau international.
 Entrent par exemple dans cette bande de fonction les catégories de personnel suivantes: représentants/es spéciaux/les du Secrétaire général des Nations Unies, scientifiques, experts/es en matière de police, chef/fes de police, experts/tes des douanes.
 
-19
-
-172.220.111.9
-
-20
-
-Conseil fédéral et administration fédérale
+18
