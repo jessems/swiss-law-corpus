@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.700"
 title: "Gesetz über die BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.700/versions/2158/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.700/versions/2499/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1649"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die BVG- und Stiftungsaufsicht
 
 (G-BVSA)
 
-Vom 15.01.2013 (Stand 01.01.2016)
+Vom 15.01.2013 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -36,7 +36,7 @@ beschliesst:
 <sup>1</sup> Die BVSA ist die gemäss Bundesgesetzgebung zuständige Aufsichtsbehörde über
 
 - a) Vorsorgeeinrichtungen und Einrichtungen, die ihrem Zweck nach der beruflichen Vorsorge dienen, mit Sitz im Kanton,
-- b) Stiftungen mit Sitz im Kanton, die nicht auf dem Gebiet der Personalvorsorge tätig sind.
+- b) \* Stiftungen, die nach ihren Bestimmungen dem Kanton Aargau oder einer aargauischen Gemeinde angehören und die nicht auf dem Gebiet der Personalvorsorge tätig sind.
 
 # 2. Organisation, Zuständigkeit, Finanzen
 
@@ -161,6 +161,8 @@ beschliesst:
 
 <sup>3</sup> Sie trifft die zur Behebung festgestellter Mängel erforderlichen Massnahmen, wenn die Stiftungsorgane nicht im Rahmen des pflichtgemässen Ermessens handeln.
 
+<sup>4</sup> Sie kann die Organisation oder den Zweck einer Stiftung (Art. 85, 86 und 86a ZGB) ändern und entscheidet über die Auflösung solcher Stiftungen (Art. 88 Abs. 1 ZGB). \*
+
 # 4. Anwendbares Recht und Rechtspflege
 
 ###### § 16 Anwendbares Recht
@@ -208,14 +210,18 @@ Schmid
 | 15.01.2013 | 01.08.2013 | Erlass | Erstfassung | 2013/4-01 |
 | 30.06.2015 | 01.01.2016 | § 4 Abs. 2 | geändert | 2015/6-10 |
 | 30.06.2015 | 01.01.2016 | § 4 Abs. 2<sup>bis</sup> | eingefügt | 2015/6-10 |
+| 27.06.2017 | 01.01.2018 | § 2 Abs. 1, lit. b) | geändert | 2017/9-09 |
+| 27.06.2017 | 01.01.2018 | § 15 Abs. 4 | eingefügt | 2017/9-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.01.2013 | 01.08.2013 | Erstfassung | 2013/4-01 |
+| § 2 Abs. 1, lit. b) | 27.06.2017 | 01.01.2018 | geändert | 2017/9-09 |
 | § 4 Abs. 2 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
 | § 4 Abs. 2<sup>bis</sup> | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 15 Abs. 4 | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-09 |
 
 [^1]: SR 831.40
 [^2]: SR 210
