@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.200"
 title: "Perimetergesetz des Kantons Graubünden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/42163/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/245049/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7974"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 803.200
 
 Perimetergesetz des Kantons Graubünden
-Vom 28. September 1980 (Stand 1. Januar 2011)
+Vom 28. September 1980 (Stand 1. Januar 2018)
 
 Gestützt auf Art. 40 Abs. 5 der Kantonsverfassung1) und Art. 7 des Bundesgesetzes
 über die Wasserbaupolizei2)
@@ -37,8 +37,8 @@ durchgeführt werden, gelten ausschliesslich die Bestimmungen der Raumplanungsge
 Art. 2
 Beitragserhebung
 1
-Der Kanton, die politischen Gemeinden und die nach Gemeindegesetz organisier ten Gemeindeverbände sind befugt, von den Grundeigentümern, denen durch die Erstellung, den Ausbau, die Änderung oder den Unterhalt von öffentlichen Werken und
-Einrichtungen ein wirtschaftlicher Sondervorteil erwächst, Beiträge zu erheben.
+Der Kanton, die politischen Gemeinden und die nach Gemeindegesetz organisierten Gemeindeverbände sind befugt, von den Grundeigentümern, denen durch die Erstellung, den Ausbau, die Änderung oder den Unterhalt von öffentlichen Werken
+und Einrichtungen ein wirtschaftlicher Sondervorteil erwächst, Beiträge zu erheben.
 1)
 
 2)
@@ -65,8 +65,8 @@ Bemessung
 1. Grundsatz
 1
 Die Beiträge der Grundeigentümer sind grundsätzlich nach schematischen Massstäben, welche soweit als möglich eine genaue Berücksichtigung der verschiedenen
-Vor- und Nachteile gestatten, zu berechnen. Bei der Bemessung der Beiträge sind
-alle für das öffentliche Werk nötigen Aufwendungen zu berücksichtigen, insbesondere auch Projektierungs-, Landerwerbs-, Bauleitungs- und Bauzinskosten sowie die
+Vor- und Nachteile gestatten, zu berechnen. Bei der Bemessung der Beiträge sind alle für das öffentliche Werk nötigen Aufwendungen zu berücksichtigen, insbesondere
+auch Projektierungs-, Landerwerbs-, Bauleitungs- und Bauzinskosten sowie die
 Auslagen für das Perimeterverfahren. Den Interessen der öffentlichen Hand und der
 Grundeigentümer ist angemessen Rechnung zu tragen.
 2
@@ -86,8 +86,8 @@ zu berechnen. Wird ein landwirtschaftlich genutztes Grundstück innerhalb von 20
 Jahren nach Abschluss des Perimeterverfahrens der landwirtschaftlichen Nutzung
 entzogen, ist die Differenz zu dem nach dem Verkehrswert zur Zeit der Durchführung des Perimeterverfahrens berechneten Beitrag nachzuzahlen.
 3
-Für überbaute Grundstücke ist der entsprechende Wert der amtlichen Schätzungen
-massgebend.
+Für bebaute Grundstücke ist der entsprechende Wert der amtlichen Bewertung
+massgebend. *
 Art. 5
 Erstattungspflicht
 1
@@ -115,12 +115,9 @@ Art. 8 *
 Gesetzliches Pfandrecht, Zahlung
 1
 Für die Beiträge besteht ein gesetzliches, allen anderen Pfandrechten vorgehendes
-Pfandrecht gemäss Artikel 130 ff. EGzZGB1).
+Pfandrecht gemäss Artikel 130 ff. EGzZGB4).
 2
-Die Zahlung kann in Härtefällen, insbesondere für Grundstücke, die für den
-Eigentümer oder einen seiner gesetzlichen Erben einen wesentlichen Bestandteil der
-bäuerlichen Existenz bilden, mit oder ohne Verzinsung teilweise oder ganz um
-höchstens 15 Jahre aufgeschoben werden.
+Die Zahlung kann in Härtefällen, insbesondere für Grundstücke, die für den Eigentümer oder einen seiner gesetzlichen Erben einen wesentlichen Bestandteil der bäuerlichen Existenz bilden, mit oder ohne Verzinsung teilweise oder ganz um höchstens 15 Jahre aufgeschoben werden.
 Art. 9 *
 Rechtsmittel
 1
@@ -145,10 +142,10 @@ Zuständigkeit
 1
 Zuständig zur Durchführung des Perimeterverfahrens ist jenes Gemeinwesen, welches das öffentliche Werk baut, ändert oder unterhält.
 2
-Treten mehrere Gemeinwesen als Träger des öffentlichen Werkes auf, haben sie das
-Perimeterverfahren gemeinsam durchzuführen. Wenn keine Einigung stattfindet,
+Treten mehrere Gemeinwesen als Träger des öffentlichen Werkes auf, haben sie
+das Perimeterverfahren gemeinsam durchzuführen. Wenn keine Einigung stattfindet,
 entscheidet die Regierung.
-1)
+4)
 
 BR 210.100
 
@@ -168,7 +165,7 @@ Einleitungsbeschluss
 Im Einleitungsbeschluss wird das Perimetergebiet festgesetzt. Ferner enthält er
 einen Antrag an die Perimeterkommission betreffend die Höhe der öffentlichen Interessenz.
 2
-Der Einleitungsbeschluss ist in geeigneter Weise bekanntzugeben und den betroffe nen Grundeigentümern, bei Stockwerkeigentümergemeinschaften dem Verwalter,
+Der Einleitungsbeschluss ist in geeigneter Weise bekanntzugeben und den betroffenen Grundeigentümern, bei Stockwerkeigentümergemeinschaften dem Verwalter,
 schriftlich mitzuteilen mit dem Hinweis, dass gegen die Anwendung des Perimeterverfahrens an sich und die Abgrenzung des Perimetergebietes innert 30 Tagen beim
 Verwaltungsgericht Beschwerde erhoben werden kann. *
 3
@@ -177,10 +174,7 @@ Art. 14
 Perimeterkommission
 1
 Die Regierung wählt auf Grund eines Vorschlages der Bauherrschaft die Perimeterkommission, bestehend aus einem Präsidenten, zwei Mitgliedern und zwei Stellvertretern. Es kann auch eine ständige Perimeterkommission für die Dauer von vier
-Jahren bestellt werden. Für Ausschluss und Ausstand sind die Vorschriften des Gerichtsorganisations1)
-– beziehungsweise
-des
-Verwaltungsrechtspflegegesetzes2) sinngemäss anwendbar. *
+Jahren bestellt werden. Für Ausschluss und Ausstand sind die Vorschriften des Gerichtsorganisations5) – beziehungsweise des Verwaltungsrechtspflegegesetzes6) sinngemäss anwendbar. *
 2
 Die Perimeterkommission verfügt über alle einschlägigen Akten und kann in die
 öffentlichen Bücher Einsicht nehmen. Die Grundeigentümer, die Baurechtnehmer
@@ -194,8 +188,8 @@ Sie kann die Durchführung des Perimeterverfahrens im Grundbuch anmerken lassen.
 5
 Sie ist ein Organ jenes Gemeinwesens, das die öffentlichen Werke ausführt, verbessert oder unterhält.
 
-1)
-2)
+5)
+6)
 
 4
 
@@ -242,7 +236,8 @@ der Perimeterkommission schriftlich Einsprache erhoben werden.
 Die Kommission bereinigt die eingegangenen Einsprachen nach Möglichkeit auf
 gütlichem Wege. Wenn ihr dies nicht gelingt, erlässt sie einen schriftlichen Einspracheentscheid, der allen betroffenen Grundeigentümern, bei Stockwerkeigentümergemeinschaften dem Verwalter, und dem Träger des Werkes schriftlich mitzuteilen ist.
 3
-Gegen den Einspracheentscheid kann innert 30 Tagen beim Verwaltungsgericht Beschwerde erhoben werden. *
+Gegen den Einspracheentscheid kann innert 30 Tagen beim Verwaltungsgericht
+Beschwerde erhoben werden. *
 4
 Zur Einsprache und Beschwerde ist auch der Träger des Werkes legitimiert. *
 Art. 18
@@ -261,21 +256,21 @@ Der Vollzug dieses Gesetzes obliegt der Regierung. Diese stellt Richtlinien für
 von ihr bezeichneten Perimeterkommissionen auf.
 Art. 20
 
-Aufhebung und Änderung bisherigen Rechts1)
+Aufhebung und Änderung bisherigen Rechts7)
 
 Art. 21
 Übergangsbestimmungen
 1
-Dieses Gesetz ist auf alle bei seinem Inkrafttreten noch nicht eingeleiteten Perime terverfahren anzuwenden.
+Dieses Gesetz ist auf alle bei seinem Inkrafttreten noch nicht eingeleiteten Perimeterverfahren anzuwenden.
 Art. 22
 Inkrafttreten
 1
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 2) nach
-seiner Genehmigung durch den Bundesrat3).
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 8) nach
+seiner Genehmigung durch den Bundesrat9).
 
-1)
-2)
-3)
+7)
+8)
+9)
 
 6
 
@@ -296,6 +291,7 @@ Beschluss
 31.08.2006
 31.08.2006
 16.06.2010
+07.12.2016
 
 Inkrafttreten
 01.01.1981
@@ -307,6 +303,7 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2011
+01.01.2018
 
 Element
 Erlass
@@ -318,6 +315,7 @@ Art. 17
 Art. 17 Abs. 3
 Art. 17 Abs. 4
 Art. 14 Abs. 1
+Art. 4 Abs. 3
 
 Änderung
 Erstfassung
@@ -329,6 +327,7 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2006, 3324
@@ -337,6 +336,7 @@ AGS Fundstelle
 2006, 3324
 2006, 3324
 2010, 2554
+2017-034
 
 7
 
@@ -346,6 +346,7 @@ AGS Fundstelle
 Element
 Erlass
 Art. 1 Abs. 4
+Art. 4 Abs. 3
 Art. 8
 Art. 9
 Art. 13 Abs. 2
@@ -359,6 +360,7 @@ Art. 17 Abs. 4
 Beschluss
 28.09.1980
 06.12.2004
+07.12.2016
 31.08.2006
 31.08.2006
 31.08.2006
@@ -370,6 +372,7 @@ Beschluss
 Inkrafttreten
 01.01.1981
 01.11.2005
+01.01.2018
 01.01.2007
 01.01.2007
 01.01.2007
@@ -381,6 +384,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
 totalrevidiert
 totalrevidiert
 geändert
@@ -390,6 +394,7 @@ geändert
 geändert
 
 AGS Fundstelle
+2017-034
 2006, 3324
 2006, 3324
 2010, 2554
