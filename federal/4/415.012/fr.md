@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/566"
 title: "Ordonnance du DDPS du 3 août 2012 sur la Haute école fédérale de sport de Macolin (Ordonnance sur la HEFSM, O-HEFSM)"
 short: "O-HEFSM"
 lang: "fr"
-version: "2016-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20160503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20160503-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur la Haute école fédérale de sport de Macolin
 415.012
 
 (Ordonnance sur la HEFSM, O-HEFSM)
-du 3 août 2012 (Etat le 3 mai 2016)
+du 3 août 2012 (Etat le 1er janvier 2018)
 
-Le Département fédéral de la défense, de la protection de la population et
-des sports (DDPS),
+Le Département fédéral de la défense, de la protection de la population et des sports
+(DDPS),
 vu les art. 56, al. 2, 60, al. 3, 61, 62, al. 6, 63, al. 4, de l’ordonnance du 23 mai 2012
 sur l’encouragement du sport (OESp)1,
 arrête:
@@ -363,13 +363,20 @@ Inscription
 2 L’inscription à un cours inclut l’inscription à l’évaluation de compétences correspondante.
 
 Art. 14 et 159
-Art. 15
 
-Réalisation de filières d’études, de spécialisations et de cours
+Section 2
 
-La HEFSM peut subordonner la réalisation de filières d’études, de spécialisations et
-de cours à un nombre minimal d’étudiants.
+Admission aux études
 
+Art. 16
+
+Aptitude générale pour la filière bachelor
+
+1 La HEFSM organise le test d’aptitude une fois par année.
+2 Ne sont pas admis au test d’aptitude les candidats qui:
+
+a.10 n’apportent pas dans les délais figurant dans le calendrier académique la
+preuve qu’ils peuvent remplir les conditions définies à l’art. 21;
 6
 7
 8
@@ -387,23 +394,9 @@ Abrogés par ch. I de l’O du DDPS du 12 mars 2016, avec effet au 1er avr. 2016
 5
 
 415.012
+b.
 
 Sport et activité physique
-
-Section 2
-
-Admission aux études
-
-Art. 16
-
-Aptitude générale pour la filière bachelor
-
-1 La HEFSM organise le test d’aptitude une fois par année.
-2 Ne sont pas admis au test d’aptitude les candidats qui:
-
-a.10 n’apportent pas dans les délais figurant dans le calendrier académique la
-preuve qu’ils peuvent remplir les conditions définies à l’art. 21;
-b.
 
 ont déjà été admis dans une haute école pour suivre une filière bachelor dans
 les domaines des sciences du sport et du mouvement, de l’enseignement du
@@ -454,21 +447,6 @@ domaines.
 ciation faîtière du sport suisse (Swiss Olympic) ou qui ont détenu une carte de ce
 type jusqu’à un an avant leur inscription au test d’aptitude, sont admis dans la filière
 bachelor sans test d’aptitude pour autant qu’ils remplissent les conditions d’admission visées aux art. 16 et 21.11
-
-10
-11
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
-(RO 2016 939).
-
-415.012
-
-O sur la HEFSM
-
 Art. 1812
 Art. 1913
 
@@ -477,6 +455,27 @@ Limitation du nombre d’étudiants
 1 Si le nombre de candidats ayant réussi le test d’aptitude est supérieur au nombre de
 
 places d’études disponibles, celles-ci sont attribuées dans l’ordre des résultats obtenus au test.
+
+10
+11
+12
+13
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 939).
+Abrogé par le ch. I de l’O du DDPS du 12 mars 2016, avec effet au 1er avr. 2016
+(RO 2016 939).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+
+415.012
+
+O sur la HEFSM
+
 2 Les candidats visés à l’art. 17, al. 5, ont la priorité sur les candidats qui ont réussi
 le test d’aptitude.
 
@@ -529,21 +528,7 @@ le nombre de postulations pertinentes est supérieur au nombre de places
 d’études disponibles, celles-ci sont attribuées selon l’ordre suivant:
 a.
 
-12
-13
-
 lauréats d’une filière bachelor à la HEFSM;
-
-Abrogé par le ch. I de l’O du DDPS du 12 mars 2016, avec effet au 1er avr. 2016
-(RO 2016 939).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-
-7
-
-415.012
-
-Sport et activité physique
 
 b.
 
@@ -564,6 +549,12 @@ conditions.
 
 en sport et en sciences du sport, en enseignement du sport ou en management du
 sport d’une haute école et ne l’ont pas achevée avec succès.
+
+7
+
+415.012
+
+Sport et activité physique
 
 Section 3
 
@@ -602,20 +593,6 @@ de quatre semestres au plus, et de huit semestres au plus pour les sportifs d’
 activité.
 3 Tout étudiant qui dépasse la durée maximale des études est exclu des études.
 
-14
-15
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
-(RO 2016 939).
-
-415.012
-
-O sur la HEFSM
-
 Art. 23b16
 
 Interruption de la filière d’études
@@ -632,6 +609,24 @@ présenter aux évaluations de compétences.
 5 Aucune interruption n’est autorisée durant les prolongations d’études accordées
 
 conformément à l’art. 23a, al. 2.
+
+14
+15
+16
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 939).
+Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 939).
+
+415.012
+
+O sur la HEFSM
+
 Art. 2417
 
 Contenu des études
@@ -660,27 +655,6 @@ fourniront.
 acquis au moins la moitié des points ECTS exigés à la HEFSM pour l’obtention du
 diplôme de fin d’études, dont ceux pour le travail de bachelor conformément à
 l’annexe 1, let. A, ch. 9, et ceux pour le travail de master conformément à l’annexe 2, let. A, ch. 6.19
-
-16
-17
-18
-19
-
-Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
-(RO 2016 939).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-Abrogé par le ch. I de l’O du DDPS du 12 mars 2016, avec effet au 1er avr. 2016
-(RO 2016 939). Erratum du 3 mai 2016 (RO 2016 1281).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-
-9
-
-415.012
-
-Sport et activité physique
-
 Art. 2720
 Art. 2821
 
@@ -694,6 +668,33 @@ Art. 2922
 Réussite de la filière d’études
 
 La filière est réputée réussie lorsque l’étudiant:
+
+17
+18
+19
+20
+21
+22
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Abrogé par le ch. I de l’O du DDPS du 12 mars 2016, avec effet au 1er avr. 2016
+(RO 2016 939). Erratum du 3 mai 2016 (RO 2016 1281).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Abrogé par le ch. I de l’O du DDPS du 12 mars 2016, avec effet au 1er avr. 2016
+(RO 2016 939).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+
+9
+
+415.012
+
+Sport et activité physique
+
 a.
 
 a obtenu la validation de tous les modules des études de base et de la spécialisation choisie, et qu’il
@@ -742,29 +743,15 @@ Evaluations de compétences supplémentaires
 Si un étudiant obtient plus de points ECTS que le nombre requis pour l’obtention du
 diplôme, ceux-ci sont notifiés séparément dans le relevé de prestations.
 
-20
-21
-22
-
-10
-
-Abrogé par le ch. I de l’O du DDPS du 12 mars 2016, avec effet au 1er avr. 2016
-(RO 2016 939).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-
-415.012
-
-O sur la HEFSM
-
 Section 4
 
 Filières de formation continue
 
 Art. 32
 Les filières de formation continue permettent d’obtenir les points ECTS suivants:
+
+10
+
 a.
 
 filières avec certificat de formation continue (Certificate of Advanced
@@ -779,6 +766,10 @@ c.
 
 filières avec diplôme master de formation continue (Master of Advanced
 Studies): au moins 60 points ECTS.
+
+415.012
+
+O sur la HEFSM
 
 Section 5
 
@@ -822,20 +813,7 @@ gnement.
 2 Lorsqu’un cours a été dispensé entièrement ou partiellement en anglais, la direc-
 
 tion des études peut autoriser ou ordonner que la langue d’examen soit l’anglais.
-23
-24
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-
-11
-
-415.012
 Art. 35
-
-Sport et activité physique
 
 Examinateurs
 
@@ -846,6 +824,10 @@ Art. 36
 Informations sur les évaluations de compétences
 
 Les examinateurs indiquent aux étudiants en temps utile:
+
+23
+24
+
 a.
 
 la nature des prestations à fournir;
@@ -862,7 +844,17 @@ d.
 
 le lieu et la date de l’évaluation;
 
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+
+11
+
+415.012
 e.
+
+Sport et activité physique
 
 la publicité des évaluations de compétences, le cas échéant.
 
@@ -917,12 +909,6 @@ une convocation, les maladies et accidents attestés par un certificat médical 
 le décès d’un proche.
 3 La direction des études peut accepter d’autres raisons fondées.
 
-12
-
-415.012
-
-O sur la HEFSM
-
 Art. 39
 
 Tricherie
@@ -943,6 +929,17 @@ Note de module
 
 notes obtenues dans tous les cours de ce module, pondérée par les points ECTS
 associés à ces cours. Le calcul est arrondi au centième de point.25
+25
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+
+415.012
+
+O sur la HEFSM
+
 2 Si un étudiant suit plus de cours qu’il n’est nécessaire pour atteindre le nombre de
 
 points ECTS minimal dans un module, les cours pris en compte sont ceux où il
@@ -981,18 +978,6 @@ Répétition de l’examen
 3 La répétition de l’examen doit avoir lieu dans les limites de la durée totale prévue
 
 pour les études.
-
-25
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-
-13
-
-415.012
-
-Sport et activité physique
-
 4 Si l’évaluation de compétences est répétée, c’est la meilleure note qui est retenue.
 5 L’examinateur fixe la forme de l’examen à répéter. Celui-ci peut prendre une
 
@@ -1013,6 +998,13 @@ Conservation des documents
 moins jusqu’à la fin du délai de recours contre la décision portant sur la remise du
 diplôme et la note décernée ou jusqu’à la clôture définitive de l’éventuelle procédure
 de recours, mais dans tous les cas pendant au moins trois ans.
+
+13
+
+415.012
+
+Sport et activité physique
+
 2 Si un étudiant n’achève pas la filière d’études dans la durée autorisée, les docu-
 
 ments relatifs aux évaluations de compétences doivent être conservés jusqu’à
@@ -1045,34 +1037,21 @@ entraîneur de sport d’élite diplômé.
 performance et de sport d’élite, l’organisation du monde du travail compétente pour
 l’édiction des règlements selon l’art. 28, al. 2, de la loi fédérale du 13 décembre
 2002 sur la formation professionnelle29.30
+Art. 47a31
+
+Autres filières de formation
+
+La HEFSM peut proposer les autres filières de formation suivantes:
 
 26
 27
 28
 29
 30
+31
 
 14
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
-(RO 2016 939).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-RS 412.10
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-
-415.012
-
-O sur la HEFSM
-
-Art. 47a31
-
-Autres filières de formation
-
-La HEFSM peut proposer les autres filières de formation suivantes:
 a.
 
 pour les étudiants des hautes écoles pédagogiques ou les étudiants qui étudient les sciences du sport ou une discipline apparentée dans les hautes
@@ -1090,14 +1069,31 @@ pour les moniteurs de sport, des filières de formation continue dans le
 domaine de la formation des formateurs, notamment les filières qui mènent
 au certificat de la Fédération suisse pour la formation continue.
 
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 939).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+RS 412.10
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 939).
+
+415.012
+
+O sur la HEFSM
+
 Chapitre 4
 
 Emoluments
 
 Art. 48
-1 Pour les filières d’études à la HEFSM ainsi que pour les filières de formation des
+1 Pour les filières d’études et les filières de formation, les cours et les évaluations de
 
-entraîneurs, des émoluments sont prélevés.
+compétences à la HEFSM ainsi que pour les filières de formation des entraîneurs,
+des émoluments sont prélevés conformément à l’annexe 3.32
 2 Les étudiants qui n’acquittent pas les taxes d’études ou qui les acquittent avec du
 
 retard sont exclus de l’ensemble des cours du semestre correspondant.
@@ -1114,43 +1110,27 @@ Art. 49
 Abrogation du droit en vigueur
 
 Sont abrogées:
-
-31
-32
-33
-34
-
 1.
 
 l’ordonnance du 1er juin 1978 concernant l’éducation physique dans les
-écoles professionelles32;
+écoles professionelles33;
 
 2.
 
 l’ordonnance du 11 décembre 1987 concernant les exigences minimales des
-examens pour l’obtention des diplômes I et II de maître d’éducation physique33;
+examens pour l’obtention des diplômes I et II de maître d’éducation physique34;
 
 3.
 
-l’ordonnance du 21 janvier 1992 fixant les indemnités des cours de perfectionnement pour l’enseignement de la gymnastique et des sports34;
+l’ordonnance du 21 janvier 1992 fixant les indemnités des cours de perfectionnement pour l’enseignement de la gymnastique et des sports35;
 
-Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
-(RO 2016 939).
-[RO 1978 1240, 1998 1833 art. 2 let. p]
-[RO 1988 243, 1996 3113]
-[RO 1992 492, 1996 3114]
-
-15
-
-415.012
 4.
+
+l’ordonnance du DDPS du 14 janvier 2005 sur les filières d’études bachelor
+et master en sport de la haute école fédérale de sport36.
 
 Art. 50
 
-Sport et activité physique
-
-l’ordonnance du DDPS du 14 janvier 2005 sur les filières d’études bachelor
-et master en sport de la haute école fédérale de sport35.
 Droit transitoire
 
 1 Les personnes qui ont obtenu le diplôme de maître ou de maîtresse de sport EFSM
@@ -1161,9 +1141,29 @@ de cinq ans ou de la fréquentation d’un cours postgrade de niveau universitai
 sont autorisées à porter le titre de «Bachelor of Science Haute école fédérale de sport
 de Macolin in Sport» ou de «Bachelor of Science Haute école fédérale de sport de
 Macolin in Sports».
+
+32
+33
+34
+35
+36
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 nov. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 7379).
+[RO 1978 1240, 1998 1833 art. 2 let. p]
+[RO 1988 243, 1996 3113]
+[RO 1992 492, 1996 3114]
+[RO 2005 487, 2006 4787 ch. II, 2007 4299, 2010 3869]
+
+15
+
+415.012
+
+Sport et activité physique
+
 2 Jusqu’à l’entrée en vigueur de la loi du 30 septembre 2011 sur l’encouragement et
 
-la coordination des hautes écoles36, les diplômes des filières d’études sont délivrés
+la coordination des hautes écoles37, les diplômes des filières d’études sont délivrés
 conjointement par la HEFSM et par la Haute école spécialisée bernoise.
 3 Le droit actuel reste applicable aux personnes qui ont déjà commencé leurs études
 
@@ -1172,22 +1172,20 @@ s’applique dans tous les cas aux personnes qui commencent leurs études au sem
 d’hiver 2012/2013.
 4 Pour les personnes ayant déjà entamé une filière d’études lors de l’entrée en
 
-vigueur de la modification du 12 mars 201637 de la présente ordonnance, le droit
-applicable est le droit qui était en vigueur au début de leurs études dans ladite filière.38
+vigueur de la modification du 12 mars 201638 de la présente ordonnance, le droit
+applicable est le droit qui était en vigueur au début de leurs études dans ladite filière.39
 Art. 51
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2012.
 
-35
-36
 37
 38
+39
 
 16
 
-[RO 2005 487, 2006 4787 ch. II, 2007 4299, 2010 3869]
 FF 2011 6863
 RO 2016 939
 Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
@@ -1196,7 +1194,7 @@ Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1e
 O sur la HEFSM
 
 415.012
-Annexe 139
+Annexe 140
 (art. 24, al. 1)
 
 Contenu des études dans la filière bachelor
@@ -1262,7 +1260,7 @@ Spécialisation en management du sport
 «Management du sport», avec des cours sur la direction et l’organisation, le
 marketing, les événements sportifs et les installations sportives.
 
-39
+40
 
 Nouvelle teneur selon le ch. II de l’O du DDPS du 12 mars 2016, en vigueur depuis le
 1er avr. 2016 (RO 2016 939).
@@ -1273,7 +1271,7 @@ Nouvelle teneur selon le ch. II de l’O du DDPS du 12 mars 2016, en vigueur dep
 
 Sport et activité physique
 
-Annexe 240
+Annexe 241
 (art. 24, al. 2)
 
 Contenu des études dans la filière master
@@ -1341,7 +1339,7 @@ Spécialisation en management du sport
 fédérations sportives à l’échelle internationale, la politique du sport d’élite à
 l’échelle internationale et le management des événements sportifs internationaux.
 
-40
+41
 
 18
 
@@ -1365,6 +1363,90 @@ ressources, la gestion de l’innovation et les méthodes de recherche en écono
 
 415.012
 
+Sport et activité physique
+
+Annexe 342
+(art. 48, al. 1)
+
+Emoluments
+Emoluments en francs
+
+Unité
+
+Inscription au test d’aptitude de la filière d’études
+bachelor de la HEFSM
+
+100
+
+Inscription à la filière d’études master et aux
+filières d’études postgrades de la HEFSM
+
+100
+
+Taxe semestrielle de la HEFSM (filières d’études
+bachelor et master)
+
+900
+
+Inscription aux cours de la HEFSM en tant
+qu’auditeur/auditrice
+
+100 par point ECTS
+
+Etudes postgrades CAS, DAS, MAS
+(sur la base de la comptabilité analytique)
+
+600 à 1000 par point ECTS
+
+par filière
+d’études
+
+par filière
+d’études
+
+Taxe d’examen dans les filières de la HEFSM
+
+100
+
+Désistement ou non-participation aux examens et
+aux évaluations de compétences dans les filières
+d’études et de formation de la HEFSM
+
+50
+
+Examen de l’équivalence de diplômes de hautes
+écoles
+
+50
+
+par diplôme
+
+Cours et modules de la formation des entraîneurs
+
+50 à 250
+
+par journée
+de cours
+
+Examen de l’équivalence de diplômes étrangers
+dans le domaine de la formation des entraîneurs
+
+250
+
+par diplôme
+
+50 à 250
+
+par journée
+de cours
+
+Autres offres de formation et de formation
+continue (en fonction de la durée et du travail
+que cela représente)
+
+42
+
 20
 
-Sport et activité physique
+Introduite par le ch. II de l’O du DDPS du 16 nov. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 7379).

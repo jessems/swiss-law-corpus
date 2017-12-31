@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/566"
 title: "Ordinanza del DDPS del 3 agosto 2012 sulla Scuola universitaria federale dello sport di Macolin (Ordinanza SUFSM, O-SUFSM)"
 short: "O-SUFSM"
 lang: "it"
-version: "2016-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20160503/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20160503-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DDPS
 sulla Scuola universitaria federale dello sport di Macolin
 (Ordinanza SUFSM, O-SUFSM)
-del 3 agosto 2012 (Stato 3 maggio 2016)
+del 3 agosto 2012 (Stato 1° gennaio 2018)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport (DDPS),
@@ -293,7 +293,7 @@ dei corsi;
 
 k.
 
-il totale dei punti ETCS che devono essere acquisiti nei corsi obbligatori a
+il totale dei punti ECTS che devono essere acquisiti nei corsi obbligatori a
 scelta;
 
 l.
@@ -974,6 +974,16 @@ Art. 47a31
 Altri cicli di formazione
 
 La SUFSM può offrire gli ulteriori cicli di formazione seguenti:
+
+26
+27
+28
+29
+30
+31
+
+14
+
 a.
 
 formazione in singole discipline sportive per gli studenti delle alte scuole
@@ -988,20 +998,6 @@ c.
 
 cicli di perfezionamento per sportivi nel campo della formazione dei formatori, che portano all’ottenimento del certificato della Federazione svizzera
 per la formazione continua.
-
-Capitolo 4: Emolumenti
-Art. 48
-1 Per i cicli di studio alla SUFSM e per i cicli di formazione destinati agli allenatori
-
-sono percepiti emolumenti.
-26
-27
-28
-29
-30
-31
-
-14
 
 Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
 (RU 2016 939).
@@ -1019,6 +1015,12 @@ Ordinanza SUFSM
 
 415.012
 
+Capitolo 4: Emolumenti
+Art. 48
+1 Per i cicli di studio e di formazione, i corsi e le verifiche delle competenze alla
+
+SUFSM, nonché per i cicli di formazione destinati agli allenatori sono percepiti gli
+emolumenti di cui all’allegato 3.32
 2 Il mancato pagamento o il pagamento ritardato di un emolumento dopo l’avvenuto
 
 richiamo comporta l’esclusione da tutte le attività didattiche e dalle verifiche delle
@@ -1033,20 +1035,20 @@ Abrogazione del diritto vigente
 Sono abrogate:
 1.
 
-l’ordinanza del 1° giugno 197832 sull’educazione fisica nelle scuole professionali;
+l’ordinanza del 1° giugno 197833 sull’educazione fisica nelle scuole professionali;
 
 2.
 
-l’ordinanza dell’11 dicembre 198733 sulle esigenze minime degli esami di
+l’ordinanza dell’11 dicembre 198734 sulle esigenze minime degli esami di
 diploma federale I e II per maestri di ginnastica e sport;
 
 3.
 
-l’ordinanza del 21 gennaio 199234 che regola le indennità dei corsi di perfezionamento per l’insegnamento della ginnastica e dello sport;
+l’ordinanza del 21 gennaio 199235 che regola le indennità dei corsi di perfezionamento per l’insegnamento della ginnastica e dello sport;
 
 4.
 
-l’ordinanza del DDPS del 14 gennaio 200535 sui cicli di studio di bachelor e
+l’ordinanza del DDPS del 14 gennaio 200536 sui cicli di studio di bachelor e
 di master presso la Scuola universitaria federale dello sport.
 
 Art. 50
@@ -1060,22 +1062,18 @@ sempre che siano in grado di dimostrare di aver frequentato un corso post-diplom
 livello universitario o di possedere un’esperienza professionale di almeno cinque
 anni in ambito sportivo. Esse sono autorizzate a utilizzare il titolo «Bachelor of
 Science in Sport della Scuola universitaria federale dello sport Macolin» o «Bachelor of Science in Sports della Scuola universitaria federale dello sport Macolin»
-2 Fino all’entrata in vigore della legge federale del 30 settembre 201136 sulla promo-
+2 Fino all’entrata in vigore della legge federale del 30 settembre 201137 sulla promo-
 
 zione e sul coordinamento del settore universitario svizzero, i diplomi dei cicli di
-studio sono rilasciati congiuntamente dalla SUFSM e dalla Scuola universitaria
-professionale di Berna.
-3 Il diritto anteriore è applicabile alle persone che hanno già iniziato gli studi al
-
-momento dell’entrata in vigore della presente ordinanza; per quanti iniziano gli studi
-nel semestre invernale 2012/2013 vale in ogni caso la presente ordinanza.
-
 32
 33
 34
 35
 36
+37
 
+Nuovo testo giusta il n. I dell’O del DDPS del 16 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7379).
 [RU 1978 1240, 1998 1833 art. 2 lett. p]
 [RU 1988 243 1063, 1996 3113]
 [RU 1992 492, 1996 3114]
@@ -1088,18 +1086,24 @@ FF 2011 6629
 
 Sport e attività fisica
 
+studio sono rilasciati congiuntamente dalla SUFSM e dalla Scuola universitaria
+professionale di Berna.
+3 Il diritto anteriore è applicabile alle persone che hanno già iniziato gli studi al
+
+momento dell’entrata in vigore della presente ordinanza; per quanti iniziano gli studi
+nel semestre invernale 2012/2013 vale in ogni caso la presente ordinanza.
 4 Alle persone che al momento dell’entrata in vigore della modifica del 12 marzo
 
-201637 della presente ordinanza hanno già iniziato un ciclo di studio si applica il
-diritto che era in vigore al momento dell’inizio di tale ciclo di studio.38
+201638 della presente ordinanza hanno già iniziato un ciclo di studio si applica il
+diritto che era in vigore al momento dell’inizio di tale ciclo di studio.39
 Art. 51
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2012.
 
-37
 38
+39
 
 16
 
@@ -1111,7 +1115,7 @@ Introdotto dal n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2
 
 Ordinanza SUFSM
 
-Allegato 139
+Allegato 140
 (art. 24 cpv. 1)
 
 Contenuti del ciclo di studio di bachelor
@@ -1174,7 +1178,7 @@ C.
 Approfondimento nel management dello sport
 «Management dello sport», con corsi su direzione e organizzazione, marketing, eventi sportivi e impianti sportivi.
 
-39
+40
 
 Nuovo testo giusta il n. II dell’O del DDPS del 12 mar. 2016, in vigore dal
 1° apr. 2016 (RU 2016 939).
@@ -1185,7 +1189,7 @@ Nuovo testo giusta il n. II dell’O del DDPS del 12 mar. 2016, in vigore dal
 
 Sport e attività fisica
 
-Allegato 240
+Allegato 241
 (art. 24 cpv. 2)
 
 Contenuti del ciclo di studio di master
@@ -1257,9 +1261,103 @@ delle risorse, management delle innovazioni e metodi di ricerca nell’economia 
 
 «Periodo di tirocinio», dedicato alla pratica nel management dello sport.
 
-40
+41
 
 18
 
 Nuovo testo giusta il n. II dell’O del DDPS del 12 mar. 2016, in vigore dal
 1° apr. 2016 (RU 2016 939).
+
+415.012
+
+Ordinanza SUFSM
+
+Allegato 342
+(art. 48 cpv. 1)
+
+Emolumenti
+Emolumenti
+in franchi
+
+Unità
+
+Iscrizione all’esame attitudinale per corso
+di bachelor della SUFSM
+
+100
+
+Iscrizione al ciclo di studio di master e ai cicli
+di studio post diploma della SUFSM
+
+100 per ciclo di studio
+
+Tassa d’iscrizione semestrale alla SUFSM
+(cicli di studi di bachelor e di master)
+
+900
+
+Iscrizione come uditore alle attività didattiche
+della SUFSM
+
+100
+
+per punto ECTS
+
+Cicli di studi post diploma CAS, DAS, MAS
+(sulla base della contabilità analitica)
+
+600–1000
+
+per punto ECTS
+
+Tasse d’esame nei cicli di studio della SUFSM
+
+100 per ciclo di studio
+
+Rinuncia o mancata presentazione a esami
+e verifiche delle competenze nei cicli di studio
+e nelle formazioni della SUFSM
+
+50
+
+Valutazione dell’equivalenza di diplomi
+universitari
+
+50
+
+per diploma
+
+50–250
+
+per giorno
+di corso
+
+Valutazione dell’equivalenza di diplomi esteri
+della formazione degli allenatori
+
+250
+
+per diploma
+
+Altre offerte di formazione e perfezionamento
+(a seconda della durata e del lavoro richiesti)
+
+50–250
+
+per giorno
+di corso
+
+Corsi e moduli della formazione degli allenatori
+
+42
+
+Introdotto dal n. II dell’O del DDPS del 16 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7379).
+
+19
+
+415.012
+
+20
+
+Sport e attività fisica
