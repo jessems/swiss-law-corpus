@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.211"
 title: "Verordnung über die Anstellung und Löhne der Lehrpersonen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/4610/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/4611/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1283"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung und Löhne der Lehrpersonen (VALL)
-Vom 13. Oktober 2004 (Stand 1. August 2017)
+Vom 13. Oktober 2004 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3 Abs. 3, 4 Abs. 1, 6, 17 Abs. 2, 24 Abs. 2, 26 Abs. 3, 28 Abs. 2,
@@ -236,8 +236,8 @@ die Festlegung eines durchschnittlichen Beschäftigungsgrads deshalb von vornher
 maximalen Beschäftigungsgrad abgeschlossen werden.
 2
 Die Differenz zwischen dem vom Arbeitgeber beziehungsweise von der Arbeitgeberin garantierten minimalen Beschäftigungsgrad und dem von der Lehrperson zu
-leistenden maximalen Beschäftigungsrad darf nicht mehr als 500 Arbeitsstunden
-betragen, gemessen an einem vollen Beschäftigungsgrad als obere Grenze des Rahmenvertrags. *
+leistenden maximalen Beschäftigungsgrad darf umgerechnet auf die Unterrichtszeit
+nicht mehr als sechs Unterrichtslektionen betragen. *
 
 4. Beendigung des Anstellungsverhältnisses
 § 14
@@ -262,11 +262,11 @@ Tod.
 
 § 15
 Formvorschriften
+1
 Die Auflösung im gegenseitigen Einvernehmen ist schriftlich zu vereinbaren.
 2
 Die Anstellungsbehörde hat die Kündigung und die fristlose Auflösung gegenüber
 der betroffenen Lehrperson schriftlich begründet zu eröffnen und mit einer Rechtsmittelbelehrung zu versehen.
-1
 
 5
 
@@ -366,10 +366,11 @@ Lehrpersonen haben Anspruch auf eine schriftliche Stellungnahme ihres Arbeitgebe
 Gesundheitsschutzes.
 § 25
 Vertrauensärztliche Untersuchung
-1
 Die Anstellungsbehörde kann eine vertrauensärztliche Untersuchung anordnen,
 wenn berechtigte Zweifel an der Arbeitsfähigkeit oder der Arbeitsunfähigkeit der
 Lehrperson bestehen.
+1
+
 § 26 *
 
 …
@@ -949,8 +950,8 @@ DR. GRÜNENFELDER
 
 18
 
-AGS Bd. 13 S. 600; Bd. 14 S. 696; 1996 S. 385; 1998 S. 47; 2001 S. 109; 2003 S. 78
-(SAR 453.111)
+AGS Bd. 13 S. 600; Bd. 14 S. 696; 1996 S. 385; 1998 S. 47; 2001 S. 109; 2003 S. 78 (SAR
+453.111)
 
 411.211
 
@@ -1344,6 +1345,7 @@ Anhang I
 10.08.2016
 26.10.2016
 03.05.2017
+18.10.2017
 
 01.08.2013
 01.08.2013
@@ -1372,6 +1374,7 @@ Anhang I
 01.08.2017
 01.01.2017
 01.08.2017
+01.01.2018
 
 § 1 Abs. 2
 § 23 Abs. 1
@@ -1400,6 +1403,7 @@ Anhang I
 Anhang I
 § 3 Abs. 1, lit. f)
 Anhang I
+§ 13 Abs. 2
 
 20
 
@@ -1443,6 +1447,7 @@ Inhalt geändert
 Inhalt geändert
 geändert
 Inhalt geändert
+geändert
 
 AGS Fundstelle
 AGS 2011/3-30
@@ -1483,6 +1488,7 @@ AGS 2016/3-15
 AGS 2017/5-4
 AGS 2016/7-29
 AGS 2017/5-21
+AGS 2017/9-17
 
 411.211
 
@@ -1499,6 +1505,7 @@ Element
 § 9 Abs. 3
 § 12 Abs. 2
 § 12 Abs. 3
+§ 13 Abs. 2
 § 13 Abs. 2
 § 14 Abs. 1, lit. e)
 § 18 Abs. 1
@@ -1549,7 +1556,6 @@ Element
 § 37 Abs. 1, lit. a)
 § 37 Abs. 1, lit. b)
 § 37 Abs. 1, lit. c)
-§ 37 Abs. 2
 
 Beschluss
 11.05.2011
@@ -1564,6 +1570,7 @@ Beschluss
 26.03.2008
 24.10.2012
 11.05.2011
+18.10.2017
 26.03.2008
 24.10.2012
 11.05.2011
@@ -1613,7 +1620,6 @@ Beschluss
 11.05.2011
 11.05.2011
 11.05.2011
-11.05.2011
 
 Inkrafttreten
 01.08.2011
@@ -1628,6 +1634,7 @@ Inkrafttreten
 01.08.2008
 01.01.2013
 01.08.2011
+01.01.2018
 01.08.2008
 01.01.2013
 01.08.2011
@@ -1677,7 +1684,6 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
-01.08.2011
 
 Änderung
 geändert
@@ -1692,6 +1698,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1702,39 +1709,32 @@ aufgehoben
 geändert
 aufgehoben
 Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
 geändert
 geändert
 geändert
 Titel geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
 geändert
-aufgehoben
-eingefügt
-aufgehoben
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 aufgehoben
+eingefügt
 aufgehoben
 Titel geändert
 geändert
@@ -1742,6 +1742,12 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS 2011/3-30
@@ -1756,6 +1762,7 @@ AGS 2006 S. 50
 AGS 2008 S. 112
 AGS 2012/7-24
 AGS 2011/3-30
+AGS 2017/9-17
 AGS 2008 S. 112
 AGS 2012/7-24
 AGS 2011/3-30
@@ -1805,12 +1812,12 @@ AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
-AGS 2011/3-30
 
 21
 
 411.211
 Element
+§ 37 Abs. 2
 § 38
 § 38 Abs. 1
 § 38 Abs. 1, lit. a)
@@ -1860,6 +1867,7 @@ Beschluss
 11.05.2011
 11.05.2011
 11.05.2011
+11.05.2011
 16.08.2006
 16.08.2006
 16.08.2006
@@ -1881,6 +1889,7 @@ Beschluss
 11.05.2011
 
 Inkrafttreten
+01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
@@ -1936,6 +1945,7 @@ Anhang I
 22
 
 Änderung
+aufgehoben
 Titel geändert
 geändert
 eingefügt
@@ -1977,6 +1987,7 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
