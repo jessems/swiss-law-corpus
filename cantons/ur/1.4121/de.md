@@ -1,291 +1,211 @@
 ---
 jurisdiction: "UR"
 number: "1.4121"
-title: "GESETZ über das Kantons- und Gemeindebürgerrecht"
+title: "Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/87864/de"
+version: "2018-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/1.4121/versions/946/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17813"
-format: "pdf"
+format: "lexwork"
 ---
 
 1.4121
-GESETZ
-über das Kantons- und Gemeindebürgerrecht
+
+Gesetz<br>über das Kantons- und Gemeindebürgerrecht
+
 (Kantonales Bürgerrechtsgesetz, KBüG)
-(vom 28. November 2010 1 ; Stand am 1. Januar 2011)
+
+Vom 28.11.2010 (Stand 01.01.2018)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 15a des Bundesgesetzes vom 29. September 1952 über
-den Erwerb und Verlust des Schweizer Bürgerrechts (Bürgerrechtsgesetz,
-BüG) 2 sowie Artikel 3 Absatz 2 und Artikel 90 Absatz 1 der Verfassung des
-Kantons Uri 3 ,
+
+gestützt auf Artikel 15 des Bundesgesetzes über das Schweizer Bürgerrecht (Bürgerrechtsgesetz, BüG, SR 141.0) sowie Artikel 3 Absatz 2 und Artikel 90 Absatz 1 der Verfassung des Kantons Uri (1.1101), \*
+
 beschliesst:
-1. Abschnitt:
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Dieses Gesetz regelt im Rahmen des Bundesrechts den Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts.
 
-Dieses Gesetz regelt im Rahmen des Bundesrechts den Erwerb und Verlust
-des Kantons- und des Gemeindebürgerrechts.
-Artikel 2
+###### Artikel 2 Kantons- und Gemeindebürgerrecht
 
-Kantons- und Gemeindebürgerrecht
+<sup>1</sup> Das Kantons- und das Gemeindebürgerrecht sind untrennbar miteinander verbunden.
 
-Das Kantons- und das Gemeindebürgerrecht sind untrennbar miteinander
-verbunden.
-2. Abschnitt:
+# 2 Erwerb von Gesetzes wegen
 
-Erwerb von Gesetzes wegen
+###### Artikel 3
 
-Artikel 3
-Das Findelkind erwirbt das Bürgerrecht der Gemeinde, in der es gefunden
-wird.
+<sup>1</sup> Das Findelkind erwirbt das Bürgerrecht der Gemeinde, in der es gefunden wird.
 
-___________
-1
-2
-3
+# 3 Erwerb durch ordentliche Einbürgerung
 
-AB vom 10. September 2010
-SR 141.0
-RB 1.1101
+###### Artikel 4 Voraussetzungen: Wohnsitzerfordernis
 
-1
+<sup>1</sup> Wer sich um die Erteilung des Kantons- und Gemeindebürgerrechts bewirbt, muss in den letzten fünf Jahren in der betreffenden Gemeinde ununterbrochen Wohnsitz haben.
 
-1.4121
-3. Abschnitt: Erwerb durch ordentliche Einbürgerung
-Artikel 4
+###### Artikel 5 \* Voraussetzungen: materielle Voraussetzungen
 
-Voraussetzungen
-a) Wohnsitzerfordernis
+<sup>1</sup> Wer sich um die Erteilung des Kantons- und Gemeindebürgerrechts bewirbt, muss:
 
-Wer sich um die Erteilung des Kantons- und Gemeindebürgerrechts bewirbt,
-muss in den letzten fünf Jahren in der betreffenden Gemeinde ununterbrochen Wohnsitz haben.
-Artikel 5
+- a) erfolgreich integriert sein
+- b) mit den schweizerischen, kantonalen und kommunalen Lebensverhältnissen vertraut sein und
+- c) keine Gefährdung der inneren und äusseren Sicherheit der Schweiz darstellen
 
-b) Eignung
+###### Artikel 5a \* Integrationskriterien
 
-1 Wer sich um die Erteilung des Kantons- und Gemeindebürgerrechts be-
+<sup>1</sup> Eine erfolgreiche Integration zeigt sich insbesondere:
 
-wirbt, muss hierzu geeignet sein.
-2 Geeignet ist insbesondere, wer:
+- a) im Beachten der öffentlichen Sicherheit und Ordnung
+- b) in der Respektierung der Werte der Bundesverfassung
+- c) in der Fähigkeit, sich im Alltag in Wort und Schrift in der deutschen Sprache zu verständigen
+- d) in der Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung und
+- e) in der Förderung und Unterstützung der Integration der Ehefrau oder des Ehemanns, der eingetragenen Partnerin oder des eingetragenen Partners oder der minderjährigen Kinder, über welche die elterliche Sorge ausgeübt wird
 
-a) in die kommunalen, kantonalen und schweizerischen Verhältnissen
-eingegliedert ist;
-b) mit den Lebensgewohnheiten, Sitten und Gebräuchen vertraut ist;
-c) einen guten Leumund besitzt, die schweizerische Rechtsordnung
-beachtet und die innere und äussere Sicherheit der Schweiz nicht gefährdet;
-d) die mit dem Bürgerrecht verbundenen Rechte und Pflichten kennt;
-e) ausreichende Kenntnisse der deutschen Sprache zur Verständigung mit
-Behörden, Mitbürgerinnen und Mitbürgern besitzt;
-f) geordnete finanzielle Verhältnisse aufweist.
-3 Der Situation von Personen, welche die Eignungsvoraussetzungen von
-Absatz 2 Buchstabe e und f aus psychischen oder physischen Gründen
-nicht erfüllen können, ist angemessen Rechnung zu tragen.
-4 Der Landrat erlässt durch Verordnung nähere Bestimmungen über die
-Eignungsvoraussetzungen.
-Artikel 6
+<sup>2</sup> Der Situation von Personen, welche die Integrationskriterien von Absatz 1 Buchstaben c und d aufgrund einer Behinderung oder Krankheit oder anderen gewichtigen persönlichen Umständen nicht oder nur unter erschwerten Bedingungen erfüllen können, ist angemessen Rechnung zu tragen.
 
-Gesuch
+<sup>3</sup> Der Landrat regelt durch Verordnung die Voraussetzungen für die Erteilung des Kantons- und Gemeindebürgerrechts.
 
-Das Gesuch um Erteilung des Gemeinde- und Kantonsbürgerrechts ist bei
-der zuständigen kantonalen Amtsstelle 4 einzureichen.
-Artikel 7
+###### Artikel 6 Gesuch
 
-Mitwirkungspflicht
+<sup>1</sup> Das Gesuch um Erteilung des Gemeinde- und Kantonsbürgerrechts ist bei der zuständigen kantonalen Amtsstelle[^1] einzureichen.
 
-Die gesuchstellende Person ist verpflichtet, den zuständigen kantonalen
-und gemeindlichen Behörden über alles, was für den Einbürgerungsentscheid massgebend sein kann, wahrheitsgetreu und vollständig
-Auskunft zu geben.
+<sup>2</sup> Die zuständige kantonale Amtsstelle[^2] unterstützt die Gemeindebehörde bei der Abklärung der Voraussetzungen nach Artikel 5 Buchstabe c und Artikel 5a Absatz 1 Buchstabe a und erlässt die erforderlichen Vollzugshilfen. \*
 
-___________
-4
+###### Artikel 7 Mitwirkungspflicht
 
-Amt für Justiz; siehe Organisationsreglement (RB 2.3322).
+<sup>1</sup> Die gesuchstellende Person ist verpflichtet, den zuständigen kantonalen und gemeindlichen Behörden über alles, was für den Einbürgerungsentscheid massgebend sein kann, wahrheitsgetreu und vollständig Auskunft zu geben.
 
-2
+###### Artikel 8 Bearbeitung von Personendaten
 
-1.4121
-Artikel 8
+<sup>1</sup> Die zuständigen kantonalen und gemeindlichen Behörden können für die Erfüllung ihrer Aufgaben nach diesem Gesetz Personendaten bearbeiten, einschliesslich der Persönlichkeitsprofile und der besonders geschützten Personendaten über:
 
-Bearbeitung von Personendaten
+- a) religiöse Ansichten
+- b) politische Tätigkeiten
+- c) Gesundheit
+- d) Beachtung von familienrechtlichen Unterhaltspflichten
+- e) Massnahmen der sozialen Hilfe
+- f) Betreibungs- und Konkursverfahren
+- g) Steuerakten, insbesondere Steuerrückstände und Steuerstrafen
+- h) administrative oder strafrechtliche Verfolgungen und Sanktionen
+- i) schulisches Verhalten
 
-1 Die zuständigen kantonalen und gemeindlichen Behörden können für die
+<sup>2</sup> Kantonale und gemeindliche Behörden sind ermächtigt und verpflichtet, die dafür erforderlichen Auskünfte zu erteilen.
 
-Erfüllung ihrer Aufgaben nach diesem Gesetz Personendaten bearbeiten,
-einschliesslich der Persönlichkeitsprofile und der besonders geschützten
-Personendaten über:
-a) religiöse Ansichten;
-b) politische Tätigkeiten;
-c) Gesundheit;
-d) Beachtung von familienrechtlichen Unterhaltspflichten;
-e) Massnahmen der sozialen Hilfe;
-f) Betreibungs- und Konkursverfahren;
-g) Steuerakten, insbesondere Steuerrückstände und Steuerstrafen;
-h) administrative oder strafrechtliche Verfolgungen und Sanktionen;
-i) schulisches Verhalten.
-2 Kantonale und gemeindliche Behörden sind ermächtigt und verpflichtet,
-die dafür erforderlichen Auskünfte zu erteilen.
-3 Die kantonalen und gemeindlichen Behörden, die sich mit Bürgerrechtsangelegenheiten befassen, sind ermächtigt, sich gegenseitig und den
-zuständigen Stellen des Bundes alle Personendaten bekannt zu geben, die
-zur Erfüllung dieser Aufgabe notwendig sind.
-4 Im Übrigen gelten die Bestimmungen des Gesetzes über den Schutz von
-Personendaten 5 .
-Artikel 9
+<sup>3</sup> Die kantonalen und gemeindlichen Behörden, die sich mit Bürgerrechtsangelegenheiten befassen, sind ermächtigt, sich gegenseitig und den zuständigen Stellen des Bundes alle Personendaten bekannt zu geben, die zur Erfüllung dieser Aufgabe notwendig sind.
 
-Erteilung des Gemeindebürgerrechts
-a) Zuständige Gemeindebehörde
+<sup>4</sup> Legt der Gemeinderat das Einbürgerungsgesuch den Stimmberechtigten an der Gemeindeversammlung zum Entscheid vor, hat er die folgenden Daten bekannt zu geben: \*
 
-1 Soweit
+- a) Staatsangehörigkeit
+- b) Aufenthaltsdauer
+- c) Angaben, die erforderlich sind zur Beurteilung der Einbürgerungsvoraussetzungen, insbesondere der erfolgreichen Integration
 
-das Recht der Gemeinde nichts anderes bestimmt, ist die Gemeindeversammlung (offene Dorfgemeinde) für die Erteilung des Gemeindebürgerrechts zuständig.
-2 Das Recht der Gemeinde kann die Zuständigkeit zur Erteilung des Gemeindebürgerrechts dem Gemeinderat oder einer besonderen Bürgerrechtskommission übertragen.
-3 Die Bürgerrechtskommission besteht aus einem Mitglied des Gemeinderats als Präsidentin oder Präsident und mindestens vier weiteren von
-der Gemeindeversammlung gewählten Mitgliedern. Sie handelt nach den
-Regeln der Verordnung über die Verwaltungsrechtspflege 6 .
-Artikel 10
+<sup>5</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über den Schutz von Personendaten (RB 2.2511). \*
 
-b) Beschlussfassung durch die Gemeindeversammlung
+###### Artikel 9 Erteilung des Gemeindebürgerrechts: Zuständige Gemeindebehörde
 
-1 Der Antrag des Gemeinderats an die Gemeindeversammlung zum Einbür-
+<sup>1</sup> Soweit das Recht der Gemeinde nichts anderes bestimmt, ist die Gemeindeversammlung (offene Dorfgemeinde) für die Erteilung des Gemeindebürgerrechts zuständig.
 
-gerungsgesuch gilt als angenommen, wenn aus der Versammlungsmitte
-___________
-5
-6
+<sup>2</sup> Das Recht der Gemeinde kann die Zuständigkeit zur Erteilung des Gemeindebürgerrechts dem Gemeinderat oder einer besonderen Bürgerrechtskommission übertragen.
 
-RB 2.2511
-RB 2.2345
+<sup>3</sup> Die Bürgerrechtskommission besteht aus einem Mitglied des Gemeinderats als Präsidentin oder Präsident und mindestens vier weiteren von der Gemeindeversammlung gewählten Mitgliedern. Sie handelt nach den Regeln der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-3
+###### Artikel 10 Erteilung des Gemeindebürgerrechts: Beschlussfassung durch die Gemeindeversammlung
 
-1.4121
-kein Gegenantrag gestellt wird, wenn sich der Gegenantrag als unzulässig
-erweist oder wenn er abgelehnt wird.
-2 Gegenanträge sind zulässig und werden zur Abstimmung gebracht, wenn
-sie:
-a) begründet sind und die Begründung sich auf gesetzliche Einbürgerungsvoraussetzungen bezieht, zu deren Beurteilung die Gemeinde zuständig
-ist;
-b) nicht gegen verfassungsmässige Rechte verstossen;
-c) sich auf konkrete Gesuche oder Personen beziehen.
-Artikel 11
+<sup>1</sup> Der Antrag des Gemeinderats an die Gemeindeversammlung zum Einbürgerungsgesuch gilt als angenommen, wenn aus der Versammlungsmitte kein Gegenantrag gestellt wird, wenn sich der Gegenantrag als unzulässig erweist oder wenn er abgelehnt wird.
 
-Erteilung des Kantonsbürgerrechts
+<sup>2</sup> Gegenanträge sind zulässig und werden zur Abstimmung gebracht, wenn sie:
 
-Der Regierungsrat entscheidet über die Erteilung des Kantonsbürgerrechts,
-wenn die eidgenössische Einbürgerungsbewilligung vorliegt und das Gemeindebürgerrecht erteilt ist.
-Artikel 12
+- a) begründet sind und die Begründung sich auf gesetzliche Einbürgerungsvoraussetzungen bezieht, zu deren Beurteilung die Gemeinde zuständig ist
+- b) nicht gegen verfassungsmässige Rechte verstossen
+- c) sich auf konkrete Gesuche oder Personen beziehen
 
-Ehrenbürgerrecht
+###### Artikel 11 Erteilung des Kantonsbürgerrechts
 
-1 Personen, die sich um die Öffentlichkeit besonders verdient gemacht ha-
+<sup>1</sup> Der Regierungsrat entscheidet über die Erteilung des Kantonsbürgerrechts, wenn die eidgenössische Einbürgerungsbewilligung vorliegt und das Gemeindebürgerrecht erteilt ist.
 
-ben, kann das Ehrenbürgerrecht erteilt werden.
-2 Die Gemeindeversammlung erteilt das Ehrenbürgerrecht der Gemeinde,
+###### Artikel 12 Ehrenbürgerrecht
 
-soweit das Gemeinderecht nichts anderes bestimmt. Der Landrat erteilt das
-Ehrenbürgerrecht des Kantons.
-3 Das Ehrenbürgerrecht hat nicht die Rechtswirkungen einer ordentlichen
-Einbürgerung.
-4. Abschnitt:
+<sup>1</sup> Personen, die sich um die Öffentlichkeit besonders verdient gemacht haben, kann das Ehrenbürgerrecht erteilt werden.
 
-Entlassung aus dem Bürgerrecht
+<sup>2</sup> Die Gemeindeversammlung erteilt das Ehrenbürgerrecht der Gemeinde, soweit das Gemeinderecht nichts anderes bestimmt. Der Landrat erteilt das Ehrenbürgerrecht des Kantons.
 
-Artikel 13
-Der Gemeinderat hat die gesuchstellende Person aus dem Gemeindebürgerrecht zu entlassen, wenn sie das Bürgerrecht einer anderen Gemeinde
-besitzt. Mit diesem Entscheid verliert die gesuchstellende Person auch das
-Kantonsbürgerrecht, soweit sie das Gemeindebürgerrecht in einem anderen
-Kanton besitzt.
+<sup>3</sup> Das Ehrenbürgerrecht hat nicht die Rechtswirkungen einer ordentlichen Einbürgerung.
 
-4
+# 4 Entlassung aus dem Bürgerrecht
 
-1.4121
-5. Abschnitt:
+###### Artikel 13
 
-Rechtspflege, Gebühren
+<sup>1</sup> Der Gemeinderat hat die gesuchstellende Person aus dem Gemeindebürgerrecht zu entlassen, wenn sie das Bürgerrecht einer anderen Gemeinde besitzt. Mit diesem Entscheid verliert die gesuchstellende Person auch das Kantonsbürgerrecht, soweit sie das Gemeindebürgerrecht in einem anderen Kanton besitzt.
 
-Artikel 14
+# 5 Rechtspflege, Gebühren
 
-Rechtspflege
+###### Artikel 14 Rechtspflege
 
-1 Entscheide
+<sup>1</sup> Entscheide und Verfügungen, die sich auf dieses Gesetz stützen, sind nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege (RB 2.2345) anfechtbar.
 
-und Verfügungen, die sich auf dieses Gesetz stützen, sind
-nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege 7 anfechtbar.
-2 Der Entscheid der Einbürgerungskommission ist direkt beim Regierungsrat
-anfechtbar.
-Artikel 15
+<sup>2</sup> Der Entscheid der Einbürgerungskommission ist direkt beim Regierungsrat anfechtbar.
 
-Gebühren
+###### Artikel 15 Gebühren
 
-Die Gebühren für Entscheidungen und Verfügungen nach diesem Gesetz
-richten sich nach der Gebührenverordnung 8 und dem Gebührenreglement 9 .
-6. Abschnitt:
+<sup>1</sup> Die Gebühren für Entscheidungen und Verfügungen nach diesem Gesetz richten sich nach der Gebührenverordnung (RB 3.2512) und dem Gebührenreglement (RB 3.2521).
 
-Schlussbestimmungen
+# 6 Schlussbestimmungen
 
-Artikel 16
+###### Artikel 16 Vollzug
 
-Vollzug
+<sup>1</sup> Soweit dieses Gesetz nicht den Landrat beauftragt, nähere Bestimmungen zu erlassen, vollzieht der Regierungsrat dieses Gesetz. Er erlässt dazu die erforderlichen Bestimmungen in einem Reglement.
 
-1 Soweit dieses Gesetz nicht den Landrat beauftragt, nähere Bestimmungen
+<sup>2</sup> Er bestimmt das Gemeindebürgerrecht für Personen, die nach Artikel 29 des Bundesgesetzes über den Erwerb und den Verlust des Schweizer Bürgerrechts (SR 141.0) erleichtert eingebürgert werden.
 
-zu erlassen, vollzieht der Regierungsrat dieses Gesetz. Er erlässt dazu die
-erforderlichen Bestimmungen in einem Reglement.
-2 Er bestimmt das Gemeindebürgerrecht für Personen, die nach Artikel 29
-des Bundesgesetzes über den Erwerb und den Verlust des Schweizer Bürgerrechts 10 erleichtert eingebürgert werden.
-Artikel 17
+###### Artikel 17 Aufhebung bisherigen Rechts
 
-Aufhebung bisherigen Rechts
+<sup>1</sup> Das Gesetz vom 5. Mai 1935 über den Erwerb des Landrechtes des Kantons Uri wird aufgehoben.
 
-Das Gesetz vom 5. Mai 1935 über den Erwerb des Landrechtes des Kantons Uri 11 wird aufgehoben.
-Artikel 18
+###### Artikel 18 Änderung bisherigen Rechts[^3]
 
-Änderung bisherigen Rechts
+###### Artikel 19 \* Nichtrückwirkung
 
-Die Änderungen wurden in den entsprechenden Erlass eingefügt.
-Artikel 19
+<sup>1</sup> Erwerb und Verlust des Kantons- und Gemeindebürgerrechts richten sich nach dem Recht, das bei Eintritt des massgebenden Tatbestands in Kraft steht.
 
-Übergangsrecht
+<sup>2</sup> Vor dem Inkrafttreten dieses Gesetzes eingereichte Gesuche werden bis zum Entscheid über das Gesuch nach den Bestimmungen des bisherigen Rechts behandelt.
 
-Die bei Inkrafttreten dieses Gesetzes hängigen Einbürgerungsgesuche werden nach neuem Recht beurteilt.
-___________
-7
+###### Artikel 20 Inkrafttreten
 
-RB 2.2345
-RB 3.2512
-9
-RB 3.2521
-10
-SR 141.0
-11
-RB 1.4121
-8
+<sup>1</sup> Dieses Gesetz unterliegt der Volksabstimmung. Es wird dem Volk gleichzeitig mit der entsprechenden Änderung der Verfassung des Kantons Uri zur Abstimmung unterbreitet. Wird diese abgelehnt, so fällt es dahin.
 
-5
+<sup>2</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt[^4].
 
-1.4121
-Artikel 20
+AB 10.09.2010
 
-Inkrafttreten
+# Änderungstabelle - Nach Beschluss
 
-1 Dieses Gesetz unterliegt der Volksabstimmung. Es wird dem Volk gleich-
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 28.11.2010 | 01.01.2011 | Erlass | Erstfassung | AB 10.09.2010 |
+| 21.05.2017 | 01.01.2018 | Ingress | geändert | AB 10.02.2017 |
+| 21.05.2017 | 01.01.2018 | Artikel 5 | totalrevidiert | AB 10.02.2017 |
+| 21.05.2017 | 01.01.2018 | Artikel 5a | eingefügt | AB 10.02.2017 |
+| 21.05.2017 | 01.01.2018 | Artikel 6 Abs. 2 | geändert | AB 10.02.2017 |
+| 21.05.2017 | 01.01.2018 | Artikel 8 Abs. 4 | geändert | AB 10.02.2017 |
+| 21.05.2017 | 01.01.2018 | Artikel 8 Abs. 5 | eingefügt | AB 10.02.2017 |
+| 21.05.2017 | 01.01.2018 | Artikel 19 | totalrevidiert | AB 10.02.2017 |
 
-zeitig mit der entsprechenden Änderung der Verfassung des Kantons Uri
-zur Abstimmung unterbreitet. Wird diese abgelehnt, so fällt es dahin.
-2 Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt 12 .
-Im Namen des Volkes
-Der Landammann: Markus Züst
-Der Kanzleidirektor: Dr. Peter Huber
+# Änderungstabelle - Nach Artikel
 
-___________
-12
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.11.2010 | 01.01.2011 | Erstfassung | AB 10.09.2010 |
+| Ingress | 21.05.2017 | 01.01.2018 | geändert | AB 10.02.2017 |
+| Artikel 5 | 21.05.2017 | 01.01.2018 | totalrevidiert | AB 10.02.2017 |
+| Artikel 5a | 21.05.2017 | 01.01.2018 | eingefügt | AB 10.02.2017 |
+| Artikel 6 Abs. 2 | 21.05.2017 | 01.01.2018 | geändert | AB 10.02.2017 |
+| Artikel 8 Abs. 4 | 21.05.2017 | 01.01.2018 | geändert | AB 10.02.2017 |
+| Artikel 8 Abs. 5 | 21.05.2017 | 01.01.2018 | eingefügt | AB 10.02.2017 |
+| Artikel 19 | 21.05.2017 | 01.01.2018 | totalrevidiert | AB 10.02.2017 |
 
-Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 24. Dezember 2010).
-
-6
+[^1]: Amt für Justiz; siehe Organisationsreglement (RB 2.3322).
+[^2]: Amt für Justiz; siehe Organisationsreglement (RB 2.3322).
+[^3]: Die Änderungen wurden in den entsprechenden Erlass eingefügt.
+[^4]: Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2011 (AB vom 24. Dezember 2010).
