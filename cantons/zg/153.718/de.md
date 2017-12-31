@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.718"
 title: "Verfügung über die Delegation der Entscheidungsbefugnis der Direktion des Innern über Anträge zur Sperrung von Personenangaben aus dem Grundbuch im Internet und zum Vollzug der Sperrung an das Grundbuch- und Vermessungsamt"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/118401/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/118402/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21497"
 format: "pdf"
 ---
@@ -16,28 +16,33 @@ Kanton Zug
 Verfügung über die Delegation der Entscheidungsbefugnis
 der Direktion des Innern über Anträge zur Sperrung von
 Personenangaben aus dem Grundbuch im Internet und
-zum Vollzug der Sperrung an das Grundbuch- und
+zum Vollzug der Sperrung an das Grundbuch­ und
 Vermessungsamt
-Vom 19. Dezember 2012 (Stand 1. Januar 2013)
+Vom 19. Dezember 2012 (Stand 1. Januar 2018)
 
 Die Direktion des Innern des Kantons Zug,
-gestützt auf § 149a des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911 (EG
-ZGB)1), § 4 Abs. 1 Bst. u der Delegationsverordnung vom 23. November
-1999 (DelV)2),
+gestützt auf § 149a des Gesetzes betreffend die Einführung des Schweizeri­
+schen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911 (EG
+ZGB)1), § 4 Abs. 1 Ziff. 14 der Delegationsverordnung (DelV) vom 28. No­
+vember 20172), *
 verfügt:
 § 1
 1
-Die der Direktion des Innern gemäss § 4 Abs. 1 Bst. u der Delegationsverordnung zustehende Entscheidungsbefugnis über den Antrag zur Sperrung
-der Veröffentlichung von Personenangaben im Internet gemäss § 149a
-Abs. 2 EG ZGB und zum Vollzug der Sperrung werden an das Grundbuchund Vermessungsamt delegiert.
+Die der Direktion des Innern gemäss § 4 Abs. 1 Ziff. 14 der Delegations­
+verordnung (DelV) vom 28. November 20173) zustehende Entscheidungsbe­
+fugnis über den Antrag zur Sperrung der Veröffentlichung von Personenan­
+gaben im Internet gemäss § 149a Abs. 2 EG ZGB und zum Vollzug der
+Sperrung werden an das Grundbuch­ und Vermessungsamt delegiert. *
 § 2
 1
 Diese Verfügung tritt am 1. Januar 2013 in Kraft.
 
 1)
 2)
+3)
 
 BGS 211.1
+BGS 153.3
 BGS 153.3
 
 GS 2013/003
@@ -46,40 +51,60 @@ GS 2013/003
 
 153.718
 
-Änderungstabelle - Nach Beschluss
+Änderungstabelle ­ Nach Beschluss
 Beschluss
 19.12.2012
+28.11.2017
+28.11.2017
 
 2
 
 Inkrafttreten
 01.01.2013
+01.01.2018
+01.01.2018
 
 Element
 Erlass
+Ingress
+§ 1 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 GS Fundstelle
 GS 2013/003
+GS 2017/076
+GS 2017/076
 
 153.718
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+Ingress
+§ 1 Abs. 1
 
 Beschluss
 19.12.2012
+28.11.2017
+28.11.2017
 
 Inkrafttreten
 01.01.2013
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 GS Fundstelle
 GS 2013/003
+GS 2017/076
+GS 2017/076
 
 3
